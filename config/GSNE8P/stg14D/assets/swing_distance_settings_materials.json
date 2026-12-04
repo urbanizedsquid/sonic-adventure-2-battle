@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_stage_ginja_materials!.data:0x88a38",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_radical_highway_stage_ginja_materials"
+    },
+    {
+      "symbol": "radical_highway_stage_points_1!.data:0x888a8",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_radical_highway_stage_points_1"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_unsigned_words_bank!.data:0x889b0",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_radical_highway_stage_resource_unsigned_words_bank"
+    }
+  ]
+}

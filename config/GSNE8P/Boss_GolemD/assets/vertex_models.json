@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "pipe_colli_info!.data:0xd5104",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pipe_colli_info"
+    },
+    {
+      "symbol": "pipe_src_point!.data:0xd50f0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_pipe_src_point"
+    },
+    {
+      "symbol": "egg_golem_vertex_models_signed_halfwords!.data:0xd4678",
+      "format": "asset:Sint16:553",
+      "name": "ASSET_egg_golem_vertex_models_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_vertex_models_vertex_list!.data:0xd4acc",
+      "format": "asset:CnkNormalStream64",
+      "name": "ASSET_egg_golem_vertex_models_vertex_list"
+    }
+  ]
+}

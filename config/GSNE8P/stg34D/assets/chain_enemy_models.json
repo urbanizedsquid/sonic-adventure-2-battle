@@ -1,0 +1,199 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vectors_01!.data:0x1cf4e0",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vectors_02!.data:0x1cf7f8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vectors_03!.data:0x1cfb10",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vectors_04!.data:0x1cfe28",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vectors_05!.data:0x1d0140",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vectors_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vectors_06!.data:0x1d0458",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vectors_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_01_model_polygon_commands!.data:0x1caf60",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_01!.data:0x1cb2d0",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_02_model_polygon_commands!.data:0x1cb734",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_02!.data:0x1cbb10",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_03_model_polygon_commands!.data:0x1cc094",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_03!.data:0x1cc2fc",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_model_01_polygon_commands!.data:0x1cc6b8",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_04!.data:0x1cc79c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_01!.data:0x1cc900",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_02!.data:0x1cc950",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_03!.data:0x1cc9c0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_04!.data:0x1cca5c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_05!.data:0x1cca9c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_06!.data:0x1ccadc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_07!.data:0x1ccb1c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_08!.data:0x1ccb5c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_09!.data:0x1ccb9c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_09"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_04_model_polygon_commands!.data:0x1ccc98",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_05!.data:0x1cd008",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_05_model_polygon_commands!.data:0x1cd46c",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_06!.data:0x1cd848",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_06_model_polygon_commands!.data:0x1cddcc",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_07!.data:0x1ce034",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_07_model_polygon_commands!.data:0x1ce3f0",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_08!.data:0x1ce4d4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_08"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_18!.data:0x1ce638",
+      "format": "asset:Sint16:424",
+      "name": "ASSET_chain_enemy_signed_halfword_18"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_vertex_commands_09!.data:0x1ce988",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_float_keys_01!.data:0x1cf014",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_10!.data:0x1cf0d4",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_10"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_11!.data:0x1cf194",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_11"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_float_keys_02!.data:0x1cf254",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_float_keys_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_12!.data:0x1cf314",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_12"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_models_angle_keys_13!.data:0x1cf3d4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_models_angle_keys_13"
+    }
+  ]
+}

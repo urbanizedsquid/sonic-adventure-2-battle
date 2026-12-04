@@ -1,0 +1,309 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_body_parts_collision_shapes_1!.rodata:0x910",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_body_parts_collision_shapes_1"
+    },
+    {
+      "symbol": "egg_golem_body_parts_collision_shapes_2!.rodata:0x95c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_body_parts_collision_shapes_2"
+    },
+    {
+      "symbol": "golemShockwaveSizeRandomRange!.data:0x5e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5E8"
+    },
+    {
+      "symbol": "golemShockwaveSecondScaleFactor!.data:0x5e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5E4"
+    },
+    {
+      "symbol": "golemShockwaveBaseSize!.data:0x5ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5EC"
+    },
+    {
+      "symbol": "egg_golem_body_parts_float_values_2!.data:0x528",
+      "format": "asset:f32:4",
+      "name": "ASSET_egg_golem_body_parts_float_values_2"
+    },
+    {
+      "symbol": "egg_golem_body_parts_float_values_3!.data:0x600",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_body_parts_float_values_3"
+    },
+    {
+      "symbol": "golemShardInitialAlpha!.data:0x610",
+      "format": "asset:f32",
+      "name": "ASSET_golemShardInitialAlpha"
+    },
+    {
+      "symbol": "egg_golem_body_parts_float_values_5!.data:0x61c",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_body_parts_float_values_5"
+    },
+    {
+      "symbol": "golemShardEmissionProbability!.data:0x634",
+      "format": "asset:f32",
+      "name": "ASSET_golemShardEmissionProbability"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_1!.data:0x588",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_1"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_10!.data:0x5f8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_10"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_11!.data:0x604",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_11"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_12!.data:0x608",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_12"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_13!.data:0x630",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_13"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_14!.data:0x640",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_14"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_2!.data:0x58c",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_2"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_3!.data:0x5a8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_3"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_4!.data:0x5c8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_4"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_5!.data:0x5cc",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_5"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_7!.data:0x5d0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_7"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_8!.data:0x5d4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_8"
+    },
+    {
+      "symbol": "egg_golem_body_parts_signed_words_9!.data:0x5f4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_body_parts_signed_words_9"
+    },
+    {
+      "symbol": "egg_golem_body_parts_unsigned_words!.data:0x5ac",
+      "format": "asset:u32",
+      "name": "ASSET_egg_golem_body_parts_unsigned_words"
+    },
+    {
+      "symbol": "golemBodyPartDisplayAlpha!.data:0x574",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_574"
+    },
+    {
+      "symbol": "golemBodyPartMaterialIntensity!.data:0x59c",
+      "format": "asset:f32",
+      "name": "ASSET_golemBodyPartMaterialIntensity"
+    },
+    {
+      "symbol": "golemBodyPartFlutterRadius!.data:0x5a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5A0"
+    },
+    {
+      "symbol": "golemBodyPartFlutterSpeed!.data:0x5a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5A4"
+    },
+    {
+      "symbol": "egg_golem_golem_create_body_parts_position_y!.data:0x580",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_body_parts_position_y"
+    },
+    {
+      "symbol": "egg_golem_golem_create_body_parts_position_z!.data:0x578",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_body_parts_position_z"
+    },
+    {
+      "symbol": "golemLastBodyPartInitialBound!.data:0x540",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_540"
+    },
+    {
+      "symbol": "golemBodyPartHitCollisionExtentA!.data:0x538",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_538"
+    },
+    {
+      "symbol": "egg_golem_golem_create_body_parts_position_x!.data:0x57c",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_body_parts_position_x"
+    },
+    {
+      "symbol": "golemFirstBodyPartInitialBound!.data:0x53c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_53C"
+    },
+    {
+      "symbol": "golemLastBodyPartScale!.data:0x54c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_54C"
+    },
+    {
+      "symbol": "golemFirstBodyPartScale!.data:0x544",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_544"
+    },
+    {
+      "symbol": "golemMiddleBodyPartScale!.data:0x548",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_548"
+    },
+    {
+      "symbol": "golemMiddleBodyPartDepth!.data:0x584",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_584"
+    },
+    {
+      "symbol": "golemJointShardBurstChance!.data:0x62c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_62C"
+    },
+    {
+      "symbol": "golemJointShardInheritedVelocityScale!.data:0x628",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_628"
+    },
+    {
+      "symbol": "golemJointShardLocalOffsetZ!.data:0x5fc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5FC"
+    },
+    {
+      "symbol": "golemJointShardDustRateBase!.data:0x620",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_620"
+    },
+    {
+      "symbol": "golemJointShardDustOffsetScale!.data:0x614",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_614"
+    },
+    {
+      "symbol": "golemShardEmissionVelocityFactor!.data:0x618",
+      "format": "asset:f32",
+      "name": "ASSET_golemShardEmissionVelocityFactor"
+    },
+    {
+      "symbol": "golemShardBaseScale!.data:0x60c",
+      "format": "asset:f32",
+      "name": "ASSET_golemShardBaseScale"
+    },
+    {
+      "symbol": "golemShardMotionDeltaThreshold!.data:0x624",
+      "format": "asset:f32",
+      "name": "ASSET_golemShardMotionDeltaThreshold"
+    },
+    {
+      "symbol": "golemVisualShockwaveVerticalRate!.data:0x5bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5BC"
+    },
+    {
+      "symbol": "golemCollidingShockwaveVerticalRate!.data:0x5b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5B4"
+    },
+    {
+      "symbol": "golemCollidingShockwaveRadialRate!.data:0x5b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5B0"
+    },
+    {
+      "symbol": "golemShockwaveSpawnOffsetY!.data:0x5e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5E0"
+    },
+    {
+      "symbol": "golemShockwaveInitialRadialRate!.data:0x5b8",
+      "format": "asset:f32",
+      "name": "ASSET_golemShockwaveInitialRadialRate"
+    },
+    {
+      "symbol": "golemShockwaveInitialRadius!.data:0x5d8",
+      "format": "asset:f32",
+      "name": "ASSET_golemShockwaveInitialRadius"
+    },
+    {
+      "symbol": "golemShockwaveInitialHeight!.data:0x5dc",
+      "format": "asset:f32",
+      "name": "ASSET_golemShockwaveInitialHeight"
+    },
+    {
+      "symbol": "egg_golem_golem_shard_burst_exec_velocity_y_step!.data:0x590",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_shard_burst_exec_velocity_y_step"
+    },
+    {
+      "symbol": "golemShardTrailDustChance!.data:0x638",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_638"
+    },
+    {
+      "symbol": "golemShardAngularVelocityDamping!.data:0x598",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_598"
+    },
+    {
+      "symbol": "golemShardVelocityDamping!.data:0x594",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_594"
+    },
+    {
+      "symbol": "golemShardTrailDustRateBase!.data:0x63c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_63C"
+    },
+    {
+      "symbol": "golemVisualShockwaveAlphaScale!.data:0x5f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5F0"
+    },
+    {
+      "symbol": "golemCollidingShockwaveFallStep!.data:0x5c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5C0"
+    },
+    {
+      "symbol": "golemVisualShockwaveFallStep!.data:0x5c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_5C4"
+    }
+  ]
+}

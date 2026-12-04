@@ -1,0 +1,433 @@
+#include "assets/stg04D/jungle_surface_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+extern char white_jungle_jungle128_13_label_2[13];
+extern char white_jungle_jungle128_5_label_2[12];
+extern char white_jungle_jungle256_6_label_2[12];
+extern NJS_TEXNAME white_jungle_jungle_surface_models_texture_list_1_names[3];
+extern NJS_TEXLIST white_jungle_jungle_surface_models_texture_list_1;
+extern NJS_POINT3 white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_1_components[20];
+extern Uint32 white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_2_components[20];
+extern NJS_TEX white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_3_components[60];
+extern GJS_ARRAY white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_1_2_materials[1];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_1_3_materials[1];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_1_1_display_list[32];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_1_2_display_list[160];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_1_3_display_list[96];
+extern GJS_MESHSET white_jungle_jungle_surface_models_geometry_meshes_1[3];
+extern GJS_MODEL white_jungle_jungle_surface_models_geometry_model_1;
+extern NJS_MATERIAL white_jungle_jungle_surface_models_ninja_materials_1[1];
+extern Sint16 white_jungle_jungle_surface_models_object_1_model_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 white_jungle_jungle_surface_models_object_1_model_meshes[1];
+extern NJS_POINT3 white_jungle_jungle_surface_models_object_1_model_points[8];
+extern NJS_VECTOR white_jungle_jungle_surface_models_object_1_model_normals[8];
+extern NJS_MODEL white_jungle_jungle_surface_models_object_1_model;
+extern NJS_OBJECT white_jungle_jungle_surface_models_object_1;
+extern NJS_TEXNAME white_jungle_jungle_surface_models_texture_list_2_names[3];
+extern NJS_TEXLIST white_jungle_jungle_surface_models_texture_list_2;
+extern NJS_POINT3 white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_1_components[20];
+extern Uint32 white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_2_components[20];
+extern NJS_TEX white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_3_components[62];
+extern GJS_ARRAY white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_2_1_materials[10];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_2_2_materials[1];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_2_3_materials[1];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_2_1_display_list[32];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_2_2_display_list[160];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_2_3_display_list[96];
+extern GJS_MESHSET white_jungle_jungle_surface_models_geometry_meshes_2[3];
+extern GJS_MODEL white_jungle_jungle_surface_models_geometry_model_2;
+extern NJS_MATERIAL white_jungle_jungle_surface_models_ninja_materials_2[1];
+extern Sint16 white_jungle_jungle_surface_models_object_2_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 white_jungle_jungle_surface_models_object_2_model_meshes[1];
+extern NJS_POINT3 white_jungle_jungle_surface_models_object_2_model_points[8];
+extern NJS_VECTOR white_jungle_jungle_surface_models_object_2_model_normals[8];
+extern NJS_MODEL white_jungle_jungle_surface_models_object_2_model;
+extern NJS_OBJECT white_jungle_jungle_surface_models_object_2;
+extern char white_jungle_miu64_green007_label_1[15];
+extern NJS_TEXNAME white_jungle_jungle_surface_models_texture_list_3_names[4];
+extern NJS_TEXLIST white_jungle_jungle_surface_models_texture_list_3;
+extern NJS_POINT3 white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_1_components[82];
+extern Uint32 white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_2_components[82];
+extern NJS_TEX white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_3_components[158];
+extern GJS_ARRAY white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_1_materials[10];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_2_materials[1];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_3_materials[1];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_4_materials[1];
+extern GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_6_materials[1];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_1_display_list[128];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_2_display_list[96];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_3_display_list[288];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_4_display_list[64];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_5_display_list[96];
+extern Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_6_display_list[32];
+extern GJS_MESHSET white_jungle_jungle_surface_models_geometry_meshes_3[6];
+extern GJS_MODEL white_jungle_jungle_surface_models_geometry_model_3;
+extern NJS_MATERIAL white_jungle_jungle_surface_models_ninja_materials_3[1];
+extern Sint16 white_jungle_jungle_surface_models_object_3_model_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 white_jungle_jungle_surface_models_object_3_model_meshes[1];
+extern NJS_POINT3 white_jungle_jungle_surface_models_object_3_model_points[12];
+extern NJS_VECTOR white_jungle_jungle_surface_models_object_3_model_normals[12];
+extern NJS_MODEL white_jungle_jungle_surface_models_object_3_model;
+extern NJS_OBJECT white_jungle_jungle_surface_models_object_3;
+
+char white_jungle_jungle128_13_label_2[13] __attribute__((aligned(4))) = "jungle128_13";
+
+char white_jungle_jungle128_5_label_2[12] __attribute__((aligned(4))) = "jungle128_5";
+
+char white_jungle_jungle256_6_label_2[12] __attribute__((aligned(4))) = "jungle256_6";
+
+NJS_TEXNAME white_jungle_jungle_surface_models_texture_list_1_names[3] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_texture_list_1_names.inc"
+    { white_jungle_jungle_surface_models_texture_list_1_names_fields_0(white_jungle_jungle128_13_label_2) },
+    { white_jungle_jungle_surface_models_texture_list_1_names_fields_1(white_jungle_jungle128_5_label_2) },
+    { white_jungle_jungle_surface_models_texture_list_1_names_fields_2(white_jungle_jungle256_6_label_2) },
+};
+
+NJS_TEXLIST white_jungle_jungle_surface_models_texture_list_1 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_texture_list_1.inc"
+    white_jungle_jungle_surface_models_texture_list_1_fields_0(white_jungle_jungle_surface_models_texture_list_1_names)
+};
+
+NJS_POINT3 white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_1_components[20] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_1_components
+};
+
+Uint32 white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_2_components[20] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_3_components[60] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_3_components
+};
+
+GJS_ARRAY white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg04D/white/jungle_jungle_surface_models_geometry_model_1_vertex_arrays.inc"
+    jungle_jungle_surface_models_geometry_model_1_vertex_arrays_fields_0(white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_1_components, white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_2_components, white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_1_1_materials[10] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_1_2_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_1_2_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_1_3_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_1_3_materials
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_1_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_1_2_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_1_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_1_3_display_list
+};
+
+GJS_MESHSET white_jungle_jungle_surface_models_geometry_meshes_1[3] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_geometry_meshes_1.inc"
+    { white_jungle_jungle_surface_models_geometry_meshes_1_fields_0(white_jungle_jungle_surface_models_geometry_meshes_1_1_materials, white_jungle_jungle_surface_models_geometry_meshes_1_1_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_1_fields_1(white_jungle_jungle_surface_models_geometry_meshes_1_2_materials, white_jungle_jungle_surface_models_geometry_meshes_1_2_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_1_fields_2(white_jungle_jungle_surface_models_geometry_meshes_1_3_materials, white_jungle_jungle_surface_models_geometry_meshes_1_3_display_list) },
+};
+
+GJS_MODEL white_jungle_jungle_surface_models_geometry_model_1 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_geometry_model_1.inc"
+    white_jungle_jungle_surface_models_geometry_model_1_fields_0(white_jungle_jungle_surface_models_geometry_model_1_vertex_arrays, NULL, white_jungle_jungle_surface_models_geometry_meshes_1, NULL)
+};
+
+NJS_MATERIAL white_jungle_jungle_surface_models_ninja_materials_1[1] = {
+ASSET_white_jungle_jungle_surface_models_ninja_materials_1
+};
+
+Sint16 white_jungle_jungle_surface_models_object_1_model_meshes_1_indices[24] = {
+ASSET_white_jungle_jungle_surface_models_object_1_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 white_jungle_jungle_surface_models_object_1_model_meshes[1] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_1_model_meshes.inc"
+    { white_jungle_jungle_surface_models_object_1_model_meshes_fields_0(white_jungle_jungle_surface_models_object_1_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 white_jungle_jungle_surface_models_object_1_model_points[8] = {
+ASSET_white_jungle_jungle_surface_models_object_1_model_points
+};
+
+NJS_VECTOR white_jungle_jungle_surface_models_object_1_model_normals[8] = {
+ASSET_white_jungle_jungle_surface_models_object_1_model_normals
+};
+
+NJS_MODEL white_jungle_jungle_surface_models_object_1_model = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_1_model.inc"
+    white_jungle_jungle_surface_models_object_1_model_fields_0(white_jungle_jungle_surface_models_object_1_model_points, white_jungle_jungle_surface_models_object_1_model_normals, (NJS_MESHSET*)&white_jungle_jungle_surface_models_object_1_model_meshes, white_jungle_jungle_surface_models_ninja_materials_1)
+};
+
+NJS_OBJECT white_jungle_jungle_surface_models_object_1 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_1.inc"
+    white_jungle_jungle_surface_models_object_1_fields_0(&white_jungle_jungle_surface_models_object_1_model, NULL, NULL)
+};
+
+NJS_TEXNAME white_jungle_jungle_surface_models_texture_list_2_names[3] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_texture_list_2_names.inc"
+    { white_jungle_jungle_surface_models_texture_list_2_names_fields_0(white_jungle_jungle128_13_label_2) },
+    { white_jungle_jungle_surface_models_texture_list_2_names_fields_1(white_jungle_jungle128_5_label_2) },
+    { white_jungle_jungle_surface_models_texture_list_2_names_fields_2(white_jungle_jungle256_6_label_2) },
+};
+
+NJS_TEXLIST white_jungle_jungle_surface_models_texture_list_2 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_texture_list_2.inc"
+    white_jungle_jungle_surface_models_texture_list_2_fields_0(white_jungle_jungle_surface_models_texture_list_2_names)
+};
+
+NJS_POINT3 white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_1_components[20] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_1_components
+};
+
+Uint32 white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_2_components[20] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_3_components[62] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_3_components
+};
+
+GJS_ARRAY white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg04D/white/jungle_jungle_surface_models_geometry_model_2_vertex_arrays.inc"
+    jungle_jungle_surface_models_geometry_model_2_vertex_arrays_fields_0(white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_1_components, white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_2_components, white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_2_1_materials[10] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_2_1_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_2_2_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_2_2_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_2_3_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_2_3_materials
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_2_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_2_2_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_2_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_2_3_display_list
+};
+
+GJS_MESHSET white_jungle_jungle_surface_models_geometry_meshes_2[3] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_geometry_meshes_2.inc"
+    { white_jungle_jungle_surface_models_geometry_meshes_2_fields_0(white_jungle_jungle_surface_models_geometry_meshes_2_1_materials, white_jungle_jungle_surface_models_geometry_meshes_2_1_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_2_fields_1(white_jungle_jungle_surface_models_geometry_meshes_2_2_materials, white_jungle_jungle_surface_models_geometry_meshes_2_2_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_2_fields_2(white_jungle_jungle_surface_models_geometry_meshes_2_3_materials, white_jungle_jungle_surface_models_geometry_meshes_2_3_display_list) },
+};
+
+GJS_MODEL white_jungle_jungle_surface_models_geometry_model_2 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_geometry_model_2.inc"
+    white_jungle_jungle_surface_models_geometry_model_2_fields_0(white_jungle_jungle_surface_models_geometry_model_2_vertex_arrays, NULL, white_jungle_jungle_surface_models_geometry_meshes_2, NULL)
+};
+
+NJS_MATERIAL white_jungle_jungle_surface_models_ninja_materials_2[1] = {
+ASSET_white_jungle_jungle_surface_models_ninja_materials_2
+};
+
+Sint16 white_jungle_jungle_surface_models_object_2_model_meshes_1_indices[22] = {
+ASSET_white_jungle_jungle_surface_models_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 white_jungle_jungle_surface_models_object_2_model_meshes[1] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_2_model_meshes.inc"
+    { white_jungle_jungle_surface_models_object_2_model_meshes_fields_0(white_jungle_jungle_surface_models_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 white_jungle_jungle_surface_models_object_2_model_points[8] = {
+ASSET_white_jungle_jungle_surface_models_object_2_model_points
+};
+
+NJS_VECTOR white_jungle_jungle_surface_models_object_2_model_normals[8] = {
+ASSET_white_jungle_jungle_surface_models_object_2_model_normals
+};
+
+NJS_MODEL white_jungle_jungle_surface_models_object_2_model = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_2_model.inc"
+    white_jungle_jungle_surface_models_object_2_model_fields_0(white_jungle_jungle_surface_models_object_2_model_points, white_jungle_jungle_surface_models_object_2_model_normals, (NJS_MESHSET*)&white_jungle_jungle_surface_models_object_2_model_meshes, white_jungle_jungle_surface_models_ninja_materials_2)
+};
+
+NJS_OBJECT white_jungle_jungle_surface_models_object_2 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_2.inc"
+    white_jungle_jungle_surface_models_object_2_fields_0(&white_jungle_jungle_surface_models_object_2_model, NULL, NULL)
+};
+
+char white_jungle_miu64_green007_label_1[15] __attribute__((aligned(4))) = "miu64_green007";
+
+NJS_TEXNAME white_jungle_jungle_surface_models_texture_list_3_names[4] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_texture_list_3_names.inc"
+    { white_jungle_jungle_surface_models_texture_list_3_names_fields_0(white_jungle_jungle128_13_label_2) },
+    { white_jungle_jungle_surface_models_texture_list_3_names_fields_1(white_jungle_jungle128_5_label_2) },
+    { white_jungle_jungle_surface_models_texture_list_3_names_fields_2(white_jungle_jungle256_6_label_2) },
+    { white_jungle_jungle_surface_models_texture_list_3_names_fields_3(white_jungle_miu64_green007_label_1) },
+};
+
+NJS_TEXLIST white_jungle_jungle_surface_models_texture_list_3 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_texture_list_3.inc"
+    white_jungle_jungle_surface_models_texture_list_3_fields_0(white_jungle_jungle_surface_models_texture_list_3_names)
+};
+
+NJS_POINT3 white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_1_components[82] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_1_components
+};
+
+Uint32 white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_2_components[82] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_3_components[158] = {
+ASSET_white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg04D/white/jungle_jungle_surface_models_geometry_model_3_vertex_arrays.inc"
+    jungle_jungle_surface_models_geometry_model_3_vertex_arrays_fields_0(white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_1_components, white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_2_components, white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_1_materials[10] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_1_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_2_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_2_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_3_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_3_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_4_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_4_materials
+};
+
+GJS_MATERIAL white_jungle_jungle_surface_models_geometry_meshes_3_6_materials[1] = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_6_materials
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_1_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_2_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_3_display_list[288] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_3_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_4_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_5_display_list
+};
+
+Uint8 white_jungle_jungle_surface_models_geometry_meshes_3_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_white_jungle_jungle_surface_models_geometry_meshes_3_6_display_list
+};
+
+GJS_MESHSET white_jungle_jungle_surface_models_geometry_meshes_3[6] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_geometry_meshes_3.inc"
+    { white_jungle_jungle_surface_models_geometry_meshes_3_fields_0(white_jungle_jungle_surface_models_geometry_meshes_3_1_materials, white_jungle_jungle_surface_models_geometry_meshes_3_1_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_3_fields_1(white_jungle_jungle_surface_models_geometry_meshes_3_2_materials, white_jungle_jungle_surface_models_geometry_meshes_3_2_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_3_fields_2(white_jungle_jungle_surface_models_geometry_meshes_3_3_materials, white_jungle_jungle_surface_models_geometry_meshes_3_3_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_3_fields_3(white_jungle_jungle_surface_models_geometry_meshes_3_4_materials, white_jungle_jungle_surface_models_geometry_meshes_3_4_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_3_fields_4(NULL, white_jungle_jungle_surface_models_geometry_meshes_3_5_display_list) },
+    { white_jungle_jungle_surface_models_geometry_meshes_3_fields_5(white_jungle_jungle_surface_models_geometry_meshes_3_6_materials, white_jungle_jungle_surface_models_geometry_meshes_3_6_display_list) },
+};
+
+GJS_MODEL white_jungle_jungle_surface_models_geometry_model_3 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_geometry_model_3.inc"
+    white_jungle_jungle_surface_models_geometry_model_3_fields_0(white_jungle_jungle_surface_models_geometry_model_3_vertex_arrays, NULL, white_jungle_jungle_surface_models_geometry_meshes_3, NULL)
+};
+
+NJS_MATERIAL white_jungle_jungle_surface_models_ninja_materials_3[1] = {
+ASSET_white_jungle_jungle_surface_models_ninja_materials_3
+};
+
+Sint16 white_jungle_jungle_surface_models_object_3_model_meshes_1_indices[30] = {
+ASSET_white_jungle_jungle_surface_models_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 white_jungle_jungle_surface_models_object_3_model_meshes[1] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_3_model_meshes.inc"
+    { white_jungle_jungle_surface_models_object_3_model_meshes_fields_0(white_jungle_jungle_surface_models_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 white_jungle_jungle_surface_models_object_3_model_points[12] = {
+ASSET_white_jungle_jungle_surface_models_object_3_model_points
+};
+
+NJS_VECTOR white_jungle_jungle_surface_models_object_3_model_normals[12] = {
+ASSET_white_jungle_jungle_surface_models_object_3_model_normals
+};
+
+NJS_MODEL white_jungle_jungle_surface_models_object_3_model = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_3_model.inc"
+    white_jungle_jungle_surface_models_object_3_model_fields_0(white_jungle_jungle_surface_models_object_3_model_points, white_jungle_jungle_surface_models_object_3_model_normals, (NJS_MESHSET*)&white_jungle_jungle_surface_models_object_3_model_meshes, white_jungle_jungle_surface_models_ninja_materials_3)
+};
+
+NJS_OBJECT white_jungle_jungle_surface_models_object_3 = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_object_3.inc"
+    white_jungle_jungle_surface_models_object_3_fields_0(&white_jungle_jungle_surface_models_object_3_model, NULL, NULL)
+};
+
+NJS_OBJECT *white_jungle_jungle_surface_models_objects[3] = {
+    &white_jungle_jungle_surface_models_object_1, &white_jungle_jungle_surface_models_object_2, &white_jungle_jungle_surface_models_object_3,
+};
+GJS_MODEL *white_jungle_jungle_surface_models_ginja_model_table[3] = {
+    &white_jungle_jungle_surface_models_geometry_model_1, &white_jungle_jungle_surface_models_geometry_model_2, &white_jungle_jungle_surface_models_geometry_model_3,
+};
+NJS_TEXLIST *white_jungle_jungle_surface_models_texture_lists[] = {
+#include "assets/stg04D/white_jungle_jungle_surface_models_texture_lists.inc"
+    white_jungle_jungle_surface_models_texture_lists_fields_0(&white_jungle_jungle_surface_models_texture_list_1, &white_jungle_jungle_surface_models_texture_list_2, &white_jungle_jungle_surface_models_texture_list_3),
+};

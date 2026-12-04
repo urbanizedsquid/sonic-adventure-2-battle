@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_spring_platform_models_points_02!.data:0xa5e9c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_meteor_herd_spring_platform_models_points_02"
+    },
+    {
+      "symbol": "meteor_herd_spring_platform_models_vectors_02!.data:0xa5ee4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_meteor_herd_spring_platform_models_vectors_02"
+    },
+    {
+      "symbol": "meteor_herd_spring_platform_models_texcoords_02!.data:0xa5f2c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_meteor_herd_spring_platform_models_texcoords_02"
+    },
+    {
+      "symbol": "meteor_herd_spring_platform_models_ginja_materials_03!.data:0xa5f9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_spring_platform_models_ginja_materials_03"
+    }
+  ]
+}

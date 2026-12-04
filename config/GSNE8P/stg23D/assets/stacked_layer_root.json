@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_layer_debris_height!.data:0x83fb4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83FB4"
+    },
+    {
+      "symbol": "hidden_base_layer_debris_speed!.data:0x83fb0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83FB0"
+    },
+    {
+      "symbol": "hidden_base_layer_particle_size!.data:0x83fb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83FB8"
+    },
+    {
+      "symbol": "hidden_base_layer_particle_height!.data:0x83fbc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83FBC"
+    },
+    {
+      "symbol": "hidden_base_layer_break_volume!.data:0x83f98",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_explosion_controls_signed_words_1"
+    },
+    {
+      "symbol": "hidden_base_layer_child_break_volume!.data:0x83f9c",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_explosion_controls_signed_words_2"
+    },
+    {
+      "symbol": "hidden_base_layer_impact_volume!.data:0x83fa0",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_explosion_controls_signed_words_3"
+    },
+    {
+      "symbol": "hidden_base_placement_target_setup_unsigned_words!.data:0x83f70",
+      "format": "asset:u32",
+      "name": "ASSET_hidden_base_placement_target_setup_unsigned_words"
+    },
+    {
+      "symbol": "hidden_base_stacked_layer_draw_unsigned_words!.data:0x83f6c",
+      "format": "asset:u32",
+      "name": "ASSET_hidden_base_stacked_layer_draw_unsigned_words"
+    },
+    {
+      "symbol": "hidden_base_layer_bounce_factor!.data:0x83f60",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83F60"
+    },
+    {
+      "symbol": "hidden_base_stacked_layer_tint_unsigned_words_1!.data:0x83f64",
+      "format": "asset:u32",
+      "name": "ASSET_hidden_base_stacked_layer_tint_unsigned_words_1"
+    },
+    {
+      "symbol": "hidden_base_stacked_layer_tint_unsigned_words_2!.data:0x83f68",
+      "format": "asset:u32",
+      "name": "ASSET_hidden_base_stacked_layer_tint_unsigned_words_2"
+    },
+    {
+      "symbol": "hidden_base_stage_collision_shapes_1!.data:0x83f00",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hidden_base_stage_collision_shapes_1"
+    },
+    {
+      "symbol": "hidden_base_stage_collision_shapes_2!.data:0x83f30",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hidden_base_stage_collision_shapes_2"
+    },
+    {
+      "symbol": "hidden_base_stage_collision_shapes_3!.data:0x83fc0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_hidden_base_stage_collision_shapes_3"
+    },
+    {
+      "symbol": "hidden_base_stage_collision_shapes_4!.data:0x83ff0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hidden_base_stage_collision_shapes_4"
+    },
+    {
+      "symbol": "stacked_layer_particle_base_speed!.data:0x83f78",
+      "format": "asset:f32",
+      "name": "ASSET_shared_explosion_controls_float_values_1"
+    },
+    {
+      "symbol": "stacked_layer_particle_speed_range!.data:0x83f7c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_explosion_controls_float_values_2"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_float_value!.data:0x83f8c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_explosion_controls_float_values_3"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_float_value_2!.data:0x83f90",
+      "format": "asset:f32",
+      "name": "ASSET_shared_explosion_controls_float_values_4"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_angle!.data:0x83f94",
+      "format": "asset:s32",
+      "name": "ASSET_shared_explosion_controls_signed_words"
+    },
+    {
+      "symbol": "hidden_base_stacked_layer_particle_probability!.data:0x83f74",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83F74"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_vectors!.data:0x83f80",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_lbl_23_data_83F80"
+    }
+  ]
+}

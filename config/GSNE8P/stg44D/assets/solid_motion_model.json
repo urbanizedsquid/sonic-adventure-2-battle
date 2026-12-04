@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x74fd4",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x74fd8",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x74fdc",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceActivationGCRadiusBase"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x74fe0",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceActivationGCRadiusFactor"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x74fe4",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceActivationGCWidth"
+    },
+    {
+      "symbol": "MadSpaceF066FragmentBaseScale!.data:0x74f7c",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceF066FragmentBaseScale"
+    },
+    {
+      "symbol": "MadSpaceF066FragmentRandomScale!.data:0x74f80",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceF066FragmentRandomScale"
+    },
+    {
+      "symbol": "MadSpaceF066FragmentSpeed!.data:0x74f84",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceF066FragmentSpeed"
+    },
+    {
+      "symbol": "MadSpaceSolidMotionModelCollisionShapes_01!.data:0x74d9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_MadSpaceSolidMotionModelCollisionShapes_01"
+    },
+    {
+      "symbol": "MadSpaceSolidMotionModelCollisionShapes_02!.data:0x74e8c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_MadSpaceSolidMotionModelCollisionShapes_02"
+    },
+    {
+      "symbol": "MadSpaceSolidMotionModelHarmonicValues_01!.data:0x74d54",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_MadSpaceSolidMotionModelHarmonicValues_01"
+    },
+    {
+      "symbol": "MadSpaceSolidMotionModelHarmonicValues_02!.data:0x74d6c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_MadSpaceSolidMotionModelHarmonicValues_02"
+    },
+    {
+      "symbol": "MadSpaceSolidMotionModelHarmonicValues_03!.data:0x74d84",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_MadSpaceSolidMotionModelHarmonicValues_03"
+    }
+  ]
+}

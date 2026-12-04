@@ -1,0 +1,66 @@
+#include "src/STAGE/stg13_city_escape/assets/spring_platform_geometry_and_textures.inc"
+
+s32 spring_player_platform_signed_word_state;
+
+#include "assets/stg13D/spring_platform_runti.inc"
+
+#include "common/spring_player_platform.h"
+
+#include <samt/ninja/njbasic.h>
+
+Float spring_player_platform_rider_y_offset_character_0 =
+ASSET_spring_player_platform_rider_y_offset_character_0
+;
+
+Float spring_player_platform_rider_y_offset_character_1 =
+ASSET_spring_player_platform_rider_y_offset_character_1
+;
+
+Float spring_player_platform_rider_y_offset_character_4 =
+ASSET_spring_player_platform_rider_y_offset_character_4
+;
+
+Float spring_player_platform_rider_y_offset_character_5 =
+ASSET_spring_player_platform_rider_y_offset_character_5
+;
+
+Float spring_player_platform_rider_y_offset_character_7 =
+ASSET_spring_player_platform_rider_y_offset_character_7
+;
+
+Float spring_player_platform_rider_y_offset_character_6 =
+ASSET_spring_player_platform_rider_y_offset_character_6
+;
+
+Float spring_player_platform_rider_y_offset_character_8 =
+ASSET_spring_player_platform_rider_y_offset_character_8
+;
+
+Float spring_player_platform_rider_y_offset_character_12 =
+ASSET_spring_player_platform_rider_y_offset_character_12
+;
+
+Float spring_player_platform_rider_y_offset_character_15 =
+ASSET_spring_player_platform_rider_y_offset_character_15
+;
+
+Float spring_player_platform_rider_y_offset_character_16 =
+ASSET_spring_player_platform_rider_y_offset_character_16
+;
+
+Float spring_player_platform_rider_y_offset_character_14 =
+ASSET_spring_player_platform_rider_y_offset_character_14
+;
+
+Float spring_player_platform_rider_y_offset_character_13 =
+ASSET_spring_player_platform_rider_y_offset_character_13
+;
+
+#include "src/STAGE/stg13_city_escape/assets/spring_platform_render_and_collision.inc"
+
+f32 spring_player_platform_max_vertical_speed =
+ASSET_spring_player_platform_max_vertical_speed
+;
+f32 spring_player_platform_vertical_acceleration_scale =
+ASSET_spring_player_platform_vertical_acceleration_scale
+;

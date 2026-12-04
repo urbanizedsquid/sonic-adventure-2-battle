@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_hint_box_textures_signed_halfwords_bank!.data:0xe9e1c",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_shared_hint_box_textures_signed_halfwords_bank"
+    },
+    {
+      "symbol": "shared_hint_box_textures_signed_words_bank!.data:0xea37c",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_shared_hint_box_textures_signed_words_bank"
+    }
+  ]
+}

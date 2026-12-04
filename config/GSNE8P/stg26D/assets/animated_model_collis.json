@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_animated_model_collision_and_light_collision_shapes_1!.data:0x5a550",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_egg_quarters_animated_model_collision_and_light_collision_shapes_1"
+    },
+    {
+      "symbol": "egg_quarters_animated_model_collision_and_light_collision_shapes_2!.data:0x5a5b8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_egg_quarters_animated_model_collision_and_light_collision_shapes_2"
+    },
+    {
+      "symbol": "egg_quarters_animated_model_collision_and_light_collision_shapes_3!.data:0x5a678",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_egg_quarters_animated_model_collision_and_light_collision_shapes_3"
+    },
+    {
+      "symbol": "egg_quarters_animated_model_collision_and_light_lights!.data:0x5a738",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:3",
+      "name": "ASSET_egg_quarters_animated_model_collision_and_light_lights"
+    },
+    {
+      "symbol": "eggquater_firepot_models_float_value!.data:0x5a5b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_5A5B4"
+    }
+  ]
+}

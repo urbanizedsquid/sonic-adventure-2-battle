@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_enemy_bomb_chunk_model_01_polygon_commands!.data:0xc6988",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_35_data_C6988"
+    },
+    {
+      "symbol": "cannons_core_eggman_enemy_bomb_models_vertex_commands_01!.data:0xc6bbc",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_cannons_core_eggman_enemy_bomb_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_enemy_bomb_chunk_model_02_polygon_commands!.data:0xc6f10",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_35_data_C6F10"
+    },
+    {
+      "symbol": "cannons_core_eggman_enemy_bomb_models_vertex_commands_02!.data:0xc705c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_eggman_enemy_bomb_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_enemy_bomb_chunk_model_03_polygon_commands!.data:0xc7260",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_35_data_C7260"
+    },
+    {
+      "symbol": "cannons_core_eggman_enemy_bomb_models_vertex_commands_03!.data:0xc73ac",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_eggman_enemy_bomb_models_vertex_commands_03"
+    }
+  ]
+}

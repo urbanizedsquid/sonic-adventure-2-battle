@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hintBoxModelVertices!.data:0x8ee78",
+      "format": "asset:Fields_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_hintBoxModelVertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_hint_box_overlay_models_model_02_polygon_commands!.data:0x8ee44",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_eggman_hint_box_overlay_models_model_02_polygon_commands"
+    }
+  ]
+}

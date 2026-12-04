@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "ghost_enemy_collision_shapes!.data:0x1f4fc4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_ghost_enemy_collision_shapes"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex2_name!.data:0x1f5124",
+      "format": "asset:u8:11",
+      "name": "ASSET_ghost_enemy_e_ghostex2_name"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex3_name!.data:0x1f5130",
+      "format": "asset:u8:11",
+      "name": "ASSET_ghost_enemy_e_ghostex3_name"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex_name!.data:0x1f5118",
+      "format": "asset:u8:10",
+      "name": "ASSET_ghost_enemy_e_ghostex_name"
+    },
+    {
+      "symbol": "ghost_enemy_man_tex_name!.data:0x1f513c",
+      "format": "asset:u8:7",
+      "name": "ASSET_ghost_enemy_man_tex_name"
+    },
+    {
+      "symbol": "CannonsCoreSonicGhostEnemyAngleKeys!.data:0x1f4f58",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_CannonsCoreSonicGhostEnemyAngleKeys"
+    },
+    {
+      "symbol": "cannons_core_sonic_ghost_vector_motion_vectors_01!.data:0x1f4118",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_cannons_core_sonic_ghost_vector_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_ghost_vector_motion_vectors_02!.data:0x1f45bc",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_cannons_core_sonic_ghost_vector_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_ghost_vector_motion_vectors_03!.data:0x1f4a60",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_cannons_core_sonic_ghost_vector_motion_vectors_03"
+    }
+  ]
+}

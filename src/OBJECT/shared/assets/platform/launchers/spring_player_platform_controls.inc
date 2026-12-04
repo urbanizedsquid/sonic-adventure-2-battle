@@ -1,0 +1,53 @@
+#include "assets/stg11D/spring_player_platform_controls.inc"
+
+#include "common/spring_player_platform.h"
+
+Float spring_player_platform_rider_y_offset_character_0 =
+ASSET_spring_player_platform_rider_y_offset_character_0
+;
+
+Float spring_player_platform_rider_y_offset_character_1 =
+ASSET_spring_player_platform_rider_y_offset_character_1
+;
+
+Float spring_player_platform_rider_y_offset_character_4 =
+ASSET_spring_player_platform_rider_y_offset_character_4
+;
+
+Float spring_player_platform_rider_y_offset_character_5 =
+ASSET_spring_player_platform_rider_y_offset_character_5
+;
+
+Float spring_player_platform_rider_y_offset_character_7 =
+ASSET_spring_player_platform_rider_y_offset_character_7
+;
+
+Float spring_player_platform_rider_y_offset_character_6 =
+ASSET_spring_player_platform_rider_y_offset_character_6
+;
+
+Float spring_player_platform_rider_y_offset_character_8 =
+ASSET_spring_player_platform_rider_y_offset_character_8
+;
+
+Float spring_player_platform_rider_y_offset_character_12 =
+ASSET_spring_player_platform_rider_y_offset_character_12
+;
+
+Float spring_player_platform_rider_y_offset_character_15 =
+ASSET_spring_player_platform_rider_y_offset_character_15
+;
+
+Float spring_player_platform_rider_y_offset_character_16 =
+ASSET_spring_player_platform_rider_y_offset_character_16
+;
+
+Float spring_player_platform_rider_y_offset_character_14 =
+ASSET_spring_player_platform_rider_y_offset_character_14
+;
+
+Float spring_player_platform_rider_y_offset_character_13 =
+ASSET_spring_player_platform_rider_y_offset_character_13
+;
+
+NJS_TEXLIST* iron_gate_spring_player_platform_controls_texture_list_table[2] = { &spring_player_platform_texture_list, NULL };

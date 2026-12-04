@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_3!.data:0x99d50",
+      "format": "asset:Sint16:123",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_7!.data:0x9ac70",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_9!.data:0x9b170",
+      "format": "asset:Sint16:123",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_10!.data:0x9b3cc",
+      "format": "asset:Sint16:239",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_11!.data:0x9b818",
+      "format": "asset:Sint16:163",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_12!.data:0x9badc",
+      "format": "asset:Sint16:245",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_12"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_13!.data:0x9c0cc",
+      "format": "asset:Sint16:135",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_13"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_14!.data:0x9c358",
+      "format": "asset:Sint16:251",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_14"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_4!.data:0x99fac",
+      "format": "asset:Sint16:239",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_5!.data:0x9a3f8",
+      "format": "asset:Sint16:163",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_6!.data:0x9a6bc",
+      "format": "asset:Sint16:287",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_8!.data:0x9aed8",
+      "format": "asset:Sint16:141",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_10!.data:0x9b5ac",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_object_meshes_vertex_commands_10"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_11!.data:0x9b960",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_object_meshes_vertex_commands_11"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_12!.data:0x9bcc8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_shared_object_meshes_vertex_commands_12"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_13!.data:0x9c1dc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_object_meshes_vertex_commands_13"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_14!.data:0x9c550",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_object_meshes_vertex_commands_14"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_3!.data:0x99e48",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_object_meshes_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_4!.data:0x9a18c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_object_meshes_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_5!.data:0x9a540",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_object_meshes_vertex_commands_5"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_6!.data:0x9a8fc",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_shared_object_meshes_vertex_commands_6"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_7!.data:0x9ad2c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_object_meshes_vertex_commands_7"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_8!.data:0x9aff4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_object_meshes_vertex_commands_8"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_9!.data:0x9b268",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_object_meshes_vertex_commands_9"
+    }
+  ]
+}

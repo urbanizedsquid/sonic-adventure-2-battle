@@ -1,0 +1,604 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_truck_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x1433d4",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_city_escape_truck_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x143524",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_city_escape_truck_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x143674",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_city_escape_truck_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_1_1_materials!.data:0x14372c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_1_1_display_list!.data:0x143780",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_2_1_materials!.data:0x1437f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_2_1_display_list!.data:0x143840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x1438ec",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_city_escape_truck_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x143a3c",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_city_escape_truck_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x143b8c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_city_escape_truck_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_3_1_materials!.data:0x143c44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_3_1_display_list!.data:0x143ca0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_4_1_materials!.data:0x143d10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_4_1_display_list!.data:0x143d60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_3_model_vertex_arrays_1_components!.data:0x143e0c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_city_escape_truck_models_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_3_model_vertex_arrays_2_components!.data:0x144214",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_city_escape_truck_models_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_3_model_vertex_arrays_3_components!.data:0x14461c",
+      "format": "asset:NJS_TEX:182",
+      "name": "ASSET_city_escape_truck_models_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_1_materials!.data:0x144934",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_2_materials!.data:0x144984",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_4_materials!.data:0x14499c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_4_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_5_materials!.data:0x1449a4",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_5_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_1_display_list!.data:0x1449c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_2_display_list!.data:0x144a20",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_3_display_list!.data:0x144c00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_3_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_4_display_list!.data:0x144ca0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_4_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_5_5_display_list!.data:0x144cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_5_5_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_6_1_materials!.data:0x144d50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_6_2_materials!.data:0x144da0",
+      "format": "asset:GJS_MATERIAL:5",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_6_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_6_1_display_list!.data:0x144de0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_6_2_display_list!.data:0x144e00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_6_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_4_model_vertex_arrays_1_components!.data:0x144fbc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_city_escape_truck_models_geometry_object_4_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_4_model_vertex_arrays_2_components!.data:0x1450ac",
+      "format": "asset:NJS_VECTOR:20",
+      "name": "ASSET_city_escape_truck_models_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_4_model_vertex_arrays_3_components!.data:0x14519c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_city_escape_truck_models_geometry_object_4_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_7_1_materials!.data:0x145234",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_7_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_7_1_display_list!.data:0x1452a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_8_1_materials!.data:0x1452f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_8_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_8_1_display_list!.data:0x145340",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_5_model_vertex_arrays_1_components!.data:0x1453cc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_city_escape_truck_models_geometry_object_5_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_5_model_vertex_arrays_2_components!.data:0x14557c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_city_escape_truck_models_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_5_model_vertex_arrays_3_components!.data:0x14572c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_city_escape_truck_models_geometry_object_5_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_9_1_materials!.data:0x145824",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_9_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_9_2_materials!.data:0x145874",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_9_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_9_1_display_list!.data:0x145880",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_9_2_display_list!.data:0x145920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_6_model_vertex_arrays_1_components!.data:0x1459dc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_city_escape_truck_models_geometry_object_6_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_6_model_vertex_arrays_2_components!.data:0x145afc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_city_escape_truck_models_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_6_model_vertex_arrays_3_components!.data:0x145c1c",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_city_escape_truck_models_geometry_object_6_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_10_1_materials!.data:0x145cfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_10_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_10_2_materials!.data:0x145d4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_10_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_10_1_display_list!.data:0x145d60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_10_2_display_list!.data:0x145e00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_7_model_vertex_arrays_1_components!.data:0x145ebc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_city_escape_truck_models_geometry_object_7_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_7_model_vertex_arrays_2_components!.data:0x145fac",
+      "format": "asset:NJS_VECTOR:20",
+      "name": "ASSET_city_escape_truck_models_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_7_model_vertex_arrays_3_components!.data:0x14609c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_city_escape_truck_models_geometry_object_7_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_11_1_materials!.data:0x146134",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_11_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_11_1_display_list!.data:0x1461a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_12_1_materials!.data:0x1461f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_12_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_12_1_display_list!.data:0x146240",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_8_model_vertex_arrays_1_components!.data:0x1462cc",
+      "format": "asset:NJS_POINT3:122",
+      "name": "ASSET_city_escape_truck_models_geometry_object_8_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_8_model_vertex_arrays_2_components!.data:0x146884",
+      "format": "asset:NJS_VECTOR:122",
+      "name": "ASSET_city_escape_truck_models_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_8_model_vertex_arrays_3_components!.data:0x146e3c",
+      "format": "asset:NJS_TEX:229",
+      "name": "ASSET_city_escape_truck_models_geometry_object_8_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_13_1_materials!.data:0x147210",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_13_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_13_2_materials!.data:0x147260",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_13_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_13_4_materials!.data:0x147278",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_13_4_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_13_1_display_list!.data:0x147280",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_13_2_display_list!.data:0x147300",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_13_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_13_3_display_list!.data:0x1474c0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_13_3_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_13_4_display_list!.data:0x147600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_13_4_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_14_1_materials!.data:0x147660",
+      "format": "asset:GJS_MATERIAL:9",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_14_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_14_2_materials!.data:0x1476a8",
+      "format": "asset:GJS_MATERIAL:6",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_14_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_14_1_display_list!.data:0x1476e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_14_2_display_list!.data:0x147820",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_1_model_polygons!.data:0x1478bc",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_city_escape_truck_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_1_model_vertices!.data:0x14799c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_city_escape_truck_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_2_model_polygons!.data:0x147c98",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_city_escape_truck_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_2_model_vertices!.data:0x147d78",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_city_escape_truck_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_3_model_polygons!.data:0x148074",
+      "format": "asset:Sint16:802",
+      "name": "ASSET_city_escape_truck_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_3_model_vertices!.data:0x1486b8",
+      "format": "asset:CnkNormalStream86",
+      "name": "ASSET_city_escape_truck_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_4_model_polygons!.data:0x148f24",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_city_escape_truck_models_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_4_model_vertices!.data:0x148fd0",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_city_escape_truck_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_5_model_polygons!.data:0x14920c",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_city_escape_truck_models_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_5_model_vertices!.data:0x149358",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_city_escape_truck_models_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_6_model_polygons!.data:0x149714",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_city_escape_truck_models_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_6_model_vertices!.data:0x149840",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_city_escape_truck_models_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_7_model_polygons!.data:0x149adc",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_city_escape_truck_models_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_7_model_vertices!.data:0x149b88",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_city_escape_truck_models_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_8_model_polygons!.data:0x149dc4",
+      "format": "asset:Sint16:940",
+      "name": "ASSET_city_escape_truck_models_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "city_escape_truck_models_chunk_object_8_model_vertices!.data:0x14a51c",
+      "format": "asset:CnkNormalStream122",
+      "name": "ASSET_city_escape_truck_models_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_9_model_vertex_arrays_1_components!.data:0x14b114",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_city_escape_truck_models_geometry_object_9_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_9_model_vertex_arrays_2_components!.data:0x14b1a4",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_city_escape_truck_models_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_9_model_vertex_arrays_3_components!.data:0x14b234",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_city_escape_truck_models_geometry_object_9_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_15_1_materials!.data:0x14b364",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_15_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_15_2_materials!.data:0x14b3b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_15_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_15_1_display_list!.data:0x14b3c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_15_2_display_list!.data:0x14b440",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_15_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_16_1_materials!.data:0x14b480",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_16_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_16_2_materials!.data:0x14b4d0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_16_2_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_16_1_display_list!.data:0x14b4e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_16_2_display_list!.data:0x14b560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_10_model_vertex_arrays_1_components!.data:0x14b624",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_city_escape_truck_models_geometry_object_10_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_10_model_vertex_arrays_2_components!.data:0x14b66c",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_city_escape_truck_models_geometry_object_10_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_10_model_vertex_arrays_3_components!.data:0x14b6b4",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_city_escape_truck_models_geometry_object_10_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_17_1_materials!.data:0x14b724",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_17_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_17_1_display_list!.data:0x14b780",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_18_1_materials!.data:0x14b7b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_18_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_18_1_display_list!.data:0x14b800",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_11_model_vertex_arrays_1_components!.data:0x14b8ac",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_city_escape_truck_models_geometry_object_11_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_11_model_vertex_arrays_2_components!.data:0x14b8dc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_city_escape_truck_models_geometry_object_11_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_11_model_vertex_arrays_3_components!.data:0x14b90c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_city_escape_truck_models_geometry_object_11_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_19_1_materials!.data:0x14b96c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_19_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_19_1_display_list!.data:0x14b9c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_20_1_materials!.data:0x14b9f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_20_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_20_1_display_list!.data:0x14ba40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_12_model_vertex_arrays_1_components!.data:0x14baec",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_city_escape_truck_models_geometry_object_12_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_12_model_vertex_arrays_2_components!.data:0x14bb1c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_city_escape_truck_models_geometry_object_12_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_object_12_model_vertex_arrays_3_components!.data:0x14bb4c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_city_escape_truck_models_geometry_object_12_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_21_1_materials!.data:0x14bbac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_21_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_21_1_display_list!.data:0x14bc00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_22_1_materials!.data:0x14bc30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_22_1_materials"
+    },
+    {
+      "symbol": "city_escape_truck_models_geometry_meshes_22_1_display_list!.data:0x14bc80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_truck_models_geometry_meshes_22_1_display_list"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_arena_surface_and_title_glyphs_biolizard_surface_params!.data:0x932e8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_f32_f32_f32_f32_f32_f32_s32_s32_E",
+      "name": "ASSET_boss_last1_arena_surface_and_title_glyphs_biolizard_surface_params"
+    },
+    {
+      "symbol": "boss_last1_arena_surface_and_title_glyphs_glyphs_01!.data:0x93328",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_Z2_E:15",
+      "name": "ASSET_boss_last1_arena_surface_and_title_glyphs_glyphs_01"
+    },
+    {
+      "symbol": "boss_last1_arena_surface_and_title_glyphs_glyphs_02!.data:0x93418",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_Z2_E:13",
+      "name": "ASSET_boss_last1_arena_surface_and_title_glyphs_glyphs_02"
+    }
+  ]
+}

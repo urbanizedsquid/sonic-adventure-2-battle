@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "kingBoomBooArenaClampRadius!.rodata:0xa5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_rodata_A5C"
+    },
+    {
+      "symbol": "king_boom_boo_stage_main_points_1!.rodata:0xa50",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_king_boom_boo_stage_main_points_1"
+    },
+    {
+      "symbol": "king_boom_boo_stage_main_points_2!.rodata:0xa6c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_king_boom_boo_stage_main_points_2"
+    },
+    {
+      "symbol": "king_boom_boo_stage_main_sound_table!.rodata:0x9a8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:20",
+      "name": "ASSET_king_boom_boo_stage_main_sound_table"
+    }
+  ]
+}

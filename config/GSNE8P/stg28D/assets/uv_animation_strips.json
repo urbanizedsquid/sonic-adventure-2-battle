@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_uv_animation_strips_uv_program!.data:0xe4070",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_pyramid_cave_uv_animation_strips_uv_program"
+    },
+    {
+      "symbol": "pyramid_cave_sdk_scene_assets_chunk_object_1_model_polygon_list!.data:0xe411c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_pyramid_cave_sdk_scene_assets_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

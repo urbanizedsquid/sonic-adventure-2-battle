@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "RunTriggeredAnimationAltHeightFactor!.data:0x9001c",
+      "format": "asset:f32",
+      "name": "ASSET_RunTriggeredAnimationAltHeightFactor"
+    },
+    {
+      "symbol": "RunTriggeredAnimationAltRadiusFactor!.data:0x90020",
+      "format": "asset:f32",
+      "name": "ASSET_RunTriggeredAnimationAltRadiusFactor"
+    },
+    {
+      "symbol": "RunTriggeredAnimationAltSoundVolume!.data:0x90024",
+      "format": "asset:s32",
+      "name": "ASSET_RunTriggeredAnimationAltSoundVolume"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_chunk_object_1_model_polygon_list!.data:0x8d624",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_chunk_object_2_model_polygon_list!.data:0x8eb18",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_vertex_list_1!.data:0x8d878",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_vertex_list_1"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_vertex_list_2!.data:0x8ed6c",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_vertex_list_2"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_points_1_storage!.data:0x8dcb0",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_points_1_storage"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_points_2_storage!.data:0x8df80",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_points_2_storage"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_points_3_storage!.data:0x8e250",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_points_3_storage"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_points_4_storage!.data:0x8e520",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_points_4_storage"
+    },
+    {
+      "symbol": "dry_lagoon_run_triggered_animation_assets_points_5_storage!.data:0x8e7f0",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_dry_lagoon_run_triggered_animation_assets_points_5_storage"
+    }
+  ]
+}

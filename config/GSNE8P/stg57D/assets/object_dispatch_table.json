@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_01!.data:0x139148",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:50",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_02!.data:0x139540",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:50",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_03!.data:0x139938",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:50",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_04!.data:0x139d30",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:20",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_05!.data:0x139ed0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_06!.data:0x13a020",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_06"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_07!.data:0x13a170",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_07"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_08!.data:0x13a2c0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_2p_stage_paths_and_sea_texture_key_path_table_08"
+    }
+  ]
+}

@@ -1,0 +1,884 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_polygon_list_01!.data:0x594dc",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_594DC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_01!.data:0x59510",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_polygon_list_02!.data:0x59574",
+      "format": "asset:Sint16:1808",
+      "name": "ASSET_lbl_35_data_59574"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_02!.data:0x5a394",
+      "format": "asset:CnkDiffuseStream428",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_01_polygon_list!.data:0x5beec",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_lbl_35_data_5BEEC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_03!.data:0x5c3c0",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_02_polygon_list!.data:0x5cb9c",
+      "format": "asset:Sint16:1646",
+      "name": "ASSET_lbl_35_data_5CB9C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_04!.data:0x5d878",
+      "format": "asset:CnkDiffuseStream388",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_03_polygon_list!.data:0x5f114",
+      "format": "asset:Sint16:312",
+      "name": "ASSET_lbl_35_data_5F114"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_05!.data:0x5f384",
+      "format": "asset:CnkDiffuseStream69",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_05_polygon_list!.data:0x5f87c",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_5F87C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_06!.data:0x5f8c0",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_06_polygon_list!.data:0x5f97c",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_35_data_5F97C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_07!.data:0x5f9cc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_07_polygon_list!.data:0x5faa8",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_5FAA8"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_08!.data:0x5fad8",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_08"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_08_polygon_list!.data:0x5fb64",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_5FB64"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_09!.data:0x5fb98",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_09_polygon_list!.data:0x5fc34",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_5FC34"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_10!.data:0x5fc68",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_10"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_10_polygon_list!.data:0x5fd04",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_5FD04"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_11!.data:0x5fd34",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_11"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_11_polygon_list!.data:0x5fdc0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_5FDC0"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_12!.data:0x5fdf0",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_12"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_12_polygon_list!.data:0x5fe7c",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_5FE7C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_13!.data:0x5feac",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_13"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_13_polygon_list!.data:0x5ff38",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_5FF38"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_14!.data:0x5ff7c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_14"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_14_polygon_list!.data:0x60018",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_lbl_35_data_60018"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_15!.data:0x60060",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_15"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_15_polygon_list!.data:0x6010c",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_6010C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_16!.data:0x60150",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_16"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_16_polygon_list!.data:0x6020c",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_6020C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_17!.data:0x60250",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_17"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_17_polygon_list!.data:0x602ec",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_602EC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_18!.data:0x60330",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_18"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_18_polygon_list!.data:0x603cc",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_603CC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_19!.data:0x60400",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_19"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_19_polygon_list!.data:0x6049c",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_6049C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_20!.data:0x604cc",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_20"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_20_polygon_list!.data:0x60558",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_60558"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_21!.data:0x60588",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_21"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_21_polygon_list!.data:0x60614",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_60614"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_22!.data:0x60644",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_22"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_22_polygon_list!.data:0x606d0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_606D0"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_23!.data:0x60700",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_23"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_23_polygon_list!.data:0x6078c",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_6078C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_24!.data:0x607d0",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_24"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_24_polygon_list!.data:0x6088c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_6088C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_25!.data:0x608c0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_25"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_25_polygon_list!.data:0x6095c",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_6095C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_26!.data:0x609a0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_26"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_27_polygon_list!.data:0x60a88",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_60A88"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_27!.data:0x60abc",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_27"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_28_polygon_list!.data:0x60b58",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_lbl_35_data_60B58"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_28!.data:0x60bb4",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_28"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_29_polygon_list!.data:0x60c90",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_60C90"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_29!.data:0x60ccc",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_29"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_30_polygon_list!.data:0x60d78",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_60D78"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_30!.data:0x60db4",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_30"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_31_polygon_list!.data:0x60e60",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_60E60"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_31!.data:0x60e9c",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_31"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_32_polygon_list!.data:0x60f48",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_60F48"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_32!.data:0x60f7c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_32"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_33_polygon_list!.data:0x61018",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_61018"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_33!.data:0x61054",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_33"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_34_polygon_list!.data:0x61100",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_61100"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_34!.data:0x6113c",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_34"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_35_polygon_list!.data:0x611e8",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_lbl_35_data_611E8"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_35!.data:0x61244",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_35"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_36_polygon_list!.data:0x61310",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_35_data_61310"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_36!.data:0x61360",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_36"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_38_polygon_list!.data:0x614b0",
+      "format": "asset:Sint16:206",
+      "name": "ASSET_lbl_35_data_614B0"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_37!.data:0x6164c",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_37"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_39_polygon_list!.data:0x61a48",
+      "format": "asset:Sint16:1494",
+      "name": "ASSET_lbl_35_data_61A48"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_38!.data:0x625f4",
+      "format": "asset:CnkDiffuseStream363",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_38"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_40_polygon_list!.data:0x63d00",
+      "format": "asset:Sint16:410",
+      "name": "ASSET_lbl_35_data_63D00"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_39!.data:0x64034",
+      "format": "asset:CnkDiffuseStream98",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_39"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_42_polygon_list!.data:0x646fc",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_646FC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_40!.data:0x64738",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_40"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_43_polygon_list!.data:0x647e4",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_647E4"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_41!.data:0x64814",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_41"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_44_polygon_list!.data:0x648a0",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_648A0"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_42!.data:0x648dc",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_42"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_45_polygon_list!.data:0x64988",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_64988"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_43!.data:0x649bc",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_43"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_46_polygon_list!.data:0x64a58",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_64A58"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_44!.data:0x64a94",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_44"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_47_polygon_list!.data:0x64b40",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_64B40"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_45!.data:0x64b7c",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_45"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_48_polygon_list!.data:0x64c28",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_lbl_35_data_64C28"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_46!.data:0x64c70",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_46"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_49_polygon_list!.data:0x64d1c",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_64D1C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_47!.data:0x64d4c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_47"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_50_polygon_list!.data:0x64dd8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_35_data_64DD8"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_48!.data:0x64e28",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_48"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_51_polygon_list!.data:0x64ee4",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_35_data_64EE4"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_49!.data:0x64f34",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_49"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_52_polygon_list!.data:0x64ff0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_64FF0"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_50!.data:0x65020",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_50"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_53_polygon_list!.data:0x650ac",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_650AC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_51!.data:0x650e0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_51"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_54_polygon_list!.data:0x6517c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_6517C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_52!.data:0x651b8",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_52"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_55_polygon_list!.data:0x65264",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_65264"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_53!.data:0x65294",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_53"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_56_polygon_list!.data:0x65320",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_65320"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_54!.data:0x65350",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_54"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_57_polygon_list!.data:0x653dc",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_653DC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_55!.data:0x6540c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_55"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_58_polygon_list!.data:0x65498",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_lbl_35_data_65498"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_56!.data:0x654ec",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_56"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_59_polygon_list!.data:0x655a8",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_lbl_35_data_655A8"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_57!.data:0x655e8",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_57"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_61_polygon_list!.data:0x6573c",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_lbl_35_data_6573C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_58!.data:0x658f4",
+      "format": "asset:CnkDiffuseStream50",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_58"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_62_polygon_list!.data:0x65c70",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_lbl_35_data_65C70"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_59!.data:0x65e28",
+      "format": "asset:CnkDiffuseStream50",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_59"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_63_polygon_list!.data:0x661a4",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_661A4"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_60!.data:0x661e0",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_60"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_64_polygon_list!.data:0x6628c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_6628C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_61!.data:0x662c8",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_61"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_65_polygon_list!.data:0x66374",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_35_data_66374"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_62!.data:0x663c4",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_62"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_66_polygon_list!.data:0x66480",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_66480"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_63!.data:0x664b4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_63"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_67_polygon_list!.data:0x66550",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_35_data_66550"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_64!.data:0x665a0",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_64"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_68_polygon_list!.data:0x6665c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_6665C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_65!.data:0x66690",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_65"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_69_polygon_list!.data:0x6672c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_6672C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_66!.data:0x66768",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_66"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_70_polygon_list!.data:0x66814",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_lbl_35_data_66814"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_67!.data:0x66854",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_67"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_72_polygon_list!.data:0x669bc",
+      "format": "asset:Sint16:306",
+      "name": "ASSET_lbl_35_data_669BC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_68!.data:0x66c20",
+      "format": "asset:CnkDiffuseStream71",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_68"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_73_polygon_list!.data:0x670ec",
+      "format": "asset:Sint16:572",
+      "name": "ASSET_lbl_35_data_670EC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_69!.data:0x67564",
+      "format": "asset:CnkDiffuseStream123",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_69"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_74_polygon_list!.data:0x67d70",
+      "format": "asset:Sint16:306",
+      "name": "ASSET_lbl_35_data_67D70"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_70!.data:0x67fd4",
+      "format": "asset:CnkDiffuseStream72",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_70"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_75_polygon_list!.data:0x684b0",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_lbl_35_data_684B0"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_71!.data:0x6890c",
+      "format": "asset:CnkDiffuseStream124",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_71"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_76_polygon_list!.data:0x69128",
+      "format": "asset:Sint16:866",
+      "name": "ASSET_lbl_35_data_69128"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_72!.data:0x697ec",
+      "format": "asset:CnkDiffuseStream204",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_72"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_77_polygon_list!.data:0x6a508",
+      "format": "asset:Sint16:396",
+      "name": "ASSET_lbl_35_data_6A508"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_73!.data:0x6a820",
+      "format": "asset:CnkDiffuseStream85",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_73"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_78_polygon_list!.data:0x6adcc",
+      "format": "asset:Sint16:568",
+      "name": "ASSET_lbl_35_data_6ADCC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_74!.data:0x6b23c",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_74"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_79_polygon_list!.data:0x6ba98",
+      "format": "asset:Sint16:654",
+      "name": "ASSET_lbl_35_data_6BA98"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_75!.data:0x6bfb4",
+      "format": "asset:CnkDiffuseStream138",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_75"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_polygon_list_76!.data:0x6c8fc",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_lbl_35_data_6C8FC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_76!.data:0x6c97c",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_76"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_polygon_list_77!.data:0x6ca74",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_lbl_35_data_6CA74"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_77!.data:0x6cb78",
+      "format": "asset:CnkDiffuseStream29",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_77"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_81_polygon_list!.data:0x6cd80",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_6CD80"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_78!.data:0x6cdc4",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_78"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_82_polygon_list!.data:0x6ce80",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_6CE80"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_79!.data:0x6ceb4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_79"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_83_polygon_list!.data:0x6cf50",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_6CF50"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_80!.data:0x6cf80",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_80"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_84_polygon_list!.data:0x6d00c",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_35_data_6D00C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_81!.data:0x6d050",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_81"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_85_polygon_list!.data:0x6d0ec",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_6D0EC"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_82!.data:0x6d11c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_82"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_86_polygon_list!.data:0x6d1a8",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_6D1A8"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_83!.data:0x6d1d8",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_83"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_87_polygon_list!.data:0x6d264",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_35_data_6D264"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_84!.data:0x6d294",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_84"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_89_polygon_list!.data:0x6d36c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_6D36C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_85!.data:0x6d3a0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_85"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_90_polygon_list!.data:0x6d43c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_6D43C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_86!.data:0x6d478",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_86"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_91_polygon_list!.data:0x6d524",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_lbl_35_data_6D524"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_87!.data:0x6d580",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_87"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_92_polygon_list!.data:0x6d64c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_lbl_35_data_6D64C"
+    },
+    {
+      "symbol": "cannons_core_eggman_goal_door_models_vertex_commands_88!.data:0x6d688",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_goal_door_models_vertex_commands_88"
+    }
+  ]
+}

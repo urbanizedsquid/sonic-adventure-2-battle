@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_jungle_resource_bank_materials_1!.data:0x338",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_jungle_resource_bank_materials_1"
+    },
+    {
+      "symbol": "sonic_shadow_jungle_resource_bank_materials_2!.data:0x58c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_jungle_resource_bank_materials_2"
+    },
+    {
+      "symbol": "sonic_shadow_jungle_resource_bank_points!.data:0x3ac",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_sonic_shadow_jungle_resource_bank_points"
+    }
+  ]
+}

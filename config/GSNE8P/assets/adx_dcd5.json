@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "adxHighNibbleSampleValues!.rodata:0x80177f10",
+      "format": "asset:f32:256",
+      "name": "ASSET_adxHighNibbleSampleValues"
+    },
+    {
+      "symbol": "adxLowNibbleSampleValues!.rodata:0x80178310",
+      "format": "asset:f32:256",
+      "name": "ASSET_adxLowNibbleSampleValues"
+    }
+  ]
+}

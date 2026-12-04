@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_background_models_model_01_polygon_commands!.data:0xa99dc",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_death_chamber_2p_background_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_background_models_vertex_commands_01!.data:0xa9ad4",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_2p_background_models_vertex_commands_01"
+    }
+  ]
+}

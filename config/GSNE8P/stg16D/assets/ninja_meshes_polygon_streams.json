@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_ninja_meshes_chunk_object_model_polygon_list!.data:0x7ee58",
+      "format": "asset:Sint16:2293",
+      "name": "ASSET_wild_canyon_ninja_meshes_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_ninja_meshes_vertex_list!.data:0x80044",
+      "format": "asset:CnkDiffuseStream256",
+      "name": "ASSET_wild_canyon_ninja_meshes_vertex_list"
+    }
+  ]
+}

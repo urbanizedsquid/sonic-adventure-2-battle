@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_vertical_warpwall_model_points!.data:0x32a8c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_death_chamber_2p_vertical_warpwall_model_points"
+    },
+    {
+      "symbol": "death_chamber_2p_vertical_warpwall_model_unsigned_words!.data:0x32aec",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_death_chamber_2p_vertical_warpwall_model_unsigned_words"
+    },
+    {
+      "symbol": "death_chamber_2p_vertical_warpwall_model_texcoords!.data:0x32b0c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_death_chamber_2p_vertical_warpwall_model_texcoords"
+    },
+    {
+      "symbol": "death_chamber_2p_vertical_warpwall_model_ginja_materials!.data:0x32b9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_vertical_warpwall_model_ginja_materials"
+    },
+    {
+      "symbol": "death_chamber_2p_vertical_warpwall_model_byte_stream!.data:0x32c00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_death_chamber_2p_vertical_warpwall_model_byte_stream"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1ArenaPositionDoubleConstant!.rodata:0x3d8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_BossLast1ArenaPositionDoubleConstant"
+    },
+    {
+      "symbol": "BossLast1ArenaPositionFloatConstant!.rodata:0x3d0",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast1ArenaPositionFloatConstant"
+    }
+  ]
+}

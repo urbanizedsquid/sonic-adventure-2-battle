@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_proximity_reward_base_textures_and_parts_signed_halfwords!.data:0x2e270",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_hot_shot_proximity_reward_base_textures_and_parts_signed_halfwords"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_base_textures_and_parts_vertex_commands!.data:0x2e2e8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_hot_shot_proximity_reward_base_textures_and_parts_vertex_commands"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_base_array_bindings_vertex_arrays_1_components!.data:0x2e578",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_hot_shot_proximity_reward_base_array_bindings_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_base_array_bindings_vertex_arrays_2_components!.data:0x2e620",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_hot_shot_proximity_reward_base_array_bindings_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_base_array_bindings_vertex_arrays_3_components!.data:0x2e6c8",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_hot_shot_proximity_reward_base_array_bindings_vertex_arrays_3_components"
+    }
+  ]
+}

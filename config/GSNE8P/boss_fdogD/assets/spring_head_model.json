@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_spring_head_models_geometry_materials_1!.data:0x169d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_spring_head_models_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_geometry_materials_2!.data:0x16a24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_spring_head_models_geometry_materials_2"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_geometry_materials_3!.data:0x16a2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_spring_head_models_geometry_materials_3"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_bytes_1!.data:0x16a40",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_flying_dog_spring_head_models_bytes_1"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_bytes_2!.data:0x16b60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_flying_dog_spring_head_models_bytes_2"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_bytes_3!.data:0x16bc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_spring_head_models_bytes_3"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_points!.data:0x164c4",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_flying_dog_spring_head_models_points"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_textures!.data:0x16854",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_flying_dog_spring_head_models_textures"
+    },
+    {
+      "symbol": "flying_dog_spring_head_models_vectors!.data:0x1668c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_flying_dog_spring_head_models_vectors"
+    }
+  ]
+}

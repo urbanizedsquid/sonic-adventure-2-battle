@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_flare_color!.data:0xa145c",
+      "format": "asset:u32",
+      "name": "ASSET_radical_highway_flare_color"
+    },
+    {
+      "symbol": "radical_highway_camera_flare_size!.data:0xa1458",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_A1458"
+    }
+  ]
+}

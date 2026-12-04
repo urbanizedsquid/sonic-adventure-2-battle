@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_storebox_models_points_01!.data:0x2968c",
+      "format": "asset:NJS_POINT3:57",
+      "name": "ASSET_death_chamber_2p_storebox_models_points_01"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_unsigned_words_01!.data:0x29938",
+      "format": "asset:Uint32:57",
+      "name": "ASSET_death_chamber_2p_storebox_models_unsigned_words_01"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_texcoords_01!.data:0x29a1c",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_death_chamber_2p_storebox_models_texcoords_01"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_01!.data:0x29bdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_01"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_02!.data:0x29c2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_02"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_01!.data:0x29c40",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_01"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_02!.data:0x29d80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_02"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_03!.data:0x29e00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_03"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_03!.data:0x29e60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_03"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_points_02!.data:0x29ee0",
+      "format": "asset:NJS_POINT3:57",
+      "name": "ASSET_death_chamber_2p_storebox_models_points_02"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_unsigned_words_02!.data:0x2a18c",
+      "format": "asset:Uint32:57",
+      "name": "ASSET_death_chamber_2p_storebox_models_unsigned_words_02"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_texcoords_02!.data:0x2a270",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_death_chamber_2p_storebox_models_texcoords_02"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_04!.data:0x2a430",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_04"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_05!.data:0x2a480",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_05"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_04!.data:0x2a4a0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_04"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_05!.data:0x2a5e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_05"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_06!.data:0x2a660",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_06"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_06!.data:0x2a6c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_06"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_points_03!.data:0x2a740",
+      "format": "asset:NJS_POINT3:57",
+      "name": "ASSET_death_chamber_2p_storebox_models_points_03"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_unsigned_words_03!.data:0x2a9ec",
+      "format": "asset:Uint32:57",
+      "name": "ASSET_death_chamber_2p_storebox_models_unsigned_words_03"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_texcoords_03!.data:0x2aad0",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_death_chamber_2p_storebox_models_texcoords_03"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_07!.data:0x2ac90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_07"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_08!.data:0x2ace0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_08"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_07!.data:0x2ad00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_07"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_08!.data:0x2ae40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_08"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ginja_materials_09!.data:0x2aec0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_storebox_models_ginja_materials_09"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_byte_stream_09!.data:0x2af20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_death_chamber_2p_storebox_models_byte_stream_09"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_ninja_materials!.data:0x2af74",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_storebox_models_ninja_materials"
+    },
+    {
+      "symbol": "death_chamber_storebox_models_model_mesh_sets_polygon_indices!.data:0x2af88",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_storebox_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_points_04!.data:0x2afd4",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_death_chamber_2p_storebox_models_points_04"
+    },
+    {
+      "symbol": "death_chamber_2p_storebox_models_vectors!.data:0x2b064",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_death_chamber_2p_storebox_models_vectors"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "playerActionButtonMask!.sdata:0x803ad378",
+      "format": "asset:u32",
+      "name": "ASSET_playerActionButtonMask"
+    },
+    {
+      "symbol": "playerJumpButtonMask!.sdata:0x803ad37c",
+      "format": "asset:u32",
+      "name": "ASSET_playerJumpButtonMask"
+    },
+    {
+      "symbol": "physicalControllerPorts!.data:0x8019511c",
+      "format": "asset:s32:4",
+      "name": "ASSET_physicalControllerPorts"
+    }
+  ]
+}

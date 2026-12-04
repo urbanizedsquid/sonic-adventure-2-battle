@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdShrinkingSpriteTaskFloatConstant_01!.rodata:0x1570",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdShrinkingSpriteTaskFloatConstant_01"
+    },
+    {
+      "symbol": "MeteorHerdShrinkingSpriteTaskFloatConstant_02!.rodata:0x1574",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdShrinkingSpriteTaskFloatConstant_02"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "DeviceCollision!.data:0x5a168",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_DeviceCollision"
+    },
+    {
+      "symbol": "DeviceColorA!.data:0x5a148",
+      "format": "asset:u32",
+      "name": "ASSET_DeviceColorA"
+    },
+    {
+      "symbol": "DeviceColorB!.data:0x5a14c",
+      "format": "asset:u32",
+      "name": "ASSET_DeviceColorB"
+    },
+    {
+      "symbol": "DeviceSmokeBase!.data:0x5a154",
+      "format": "asset:f32",
+      "name": "ASSET_DeviceSmokeBase"
+    },
+    {
+      "symbol": "DeviceSmokeChance!.data:0x5a150",
+      "format": "asset:f32",
+      "name": "ASSET_DeviceSmokeChance"
+    },
+    {
+      "symbol": "DeviceSmokeRange!.data:0x5a158",
+      "format": "asset:f32",
+      "name": "ASSET_DeviceSmokeRange"
+    },
+    {
+      "symbol": "DeviceSmokeVelocity!.data:0x5a15c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_DeviceSmokeVelocity"
+    }
+  ]
+}

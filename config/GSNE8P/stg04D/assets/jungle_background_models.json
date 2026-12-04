@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_bgtex04_texture_name!.data:0x73cfc",
+      "format": "asset:u8:8",
+      "name": "ASSET_white_jungle_bgtex04_texture_name"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_materials_1!.data:0x73d14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_jungle_background_models_materials_1"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_materials_2!.data:0x73e0c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_jungle_background_models_materials_2"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_object_model_meshes_1_indices!.data:0x73d28",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_white_jungle_jungle_background_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_points!.data:0x73d4c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_white_jungle_jungle_background_models_points"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_vectors!.data:0x73d7c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_white_jungle_jungle_background_models_vectors"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_chunk_object_model_polygons!.data:0x7279c",
+      "format": "asset:Sint16:248",
+      "name": "ASSET_white_jungle_jungle_background_models_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_chunk_object_model_vertices!.data:0x7298c",
+      "format": "asset:CnkDiffuseStream45",
+      "name": "ASSET_white_jungle_jungle_background_models_chunk_object_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_chunk_model_2_polygons!.data:0x72cd8",
+      "format": "asset:Sint16:472",
+      "name": "ASSET_white_jungle_jungle_background_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_chunk_model_2_vertices!.data:0x73088",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_white_jungle_jungle_background_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_chunk_model_3_polygons!.data:0x73478",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_white_jungle_jungle_background_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "white_jungle_jungle_background_models_chunk_model_3_vertices!.data:0x738a0",
+      "format": "asset:CnkDiffuseStream66",
+      "name": "ASSET_white_jungle_jungle_background_models_chunk_model_3_vertices"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ginjaAngleUnitsToRadians!.sdata2:0x803b0e10",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_gj_set_perspective_clip_angle_to_radians"
+    },
+    {
+      "symbol": "ginjaFullFrustumWidthFactor!.sdata2:0x803b0e08",
+      "format": "asset:f32",
+      "name": "ASSET_ginjaFullFrustumWidthFactor"
+    }
+  ]
+}

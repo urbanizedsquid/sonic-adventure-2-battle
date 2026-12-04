@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_texture_model_signed_halfwords!.data:0x12d27c",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_texture_model_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_texture_model_vertex_commands!.data:0x12d37c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_texture_model_vertex_commands"
+    }
+  ]
+}

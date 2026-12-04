@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_01_vertex_arrays_colors_01!.data:0x47334",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mission_2p_rh_prop_texture_models_positions!.data:0x47244",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_mission_2p_rh_prop_texture_models_positions"
+    },
+    {
+      "symbol": "mission_2p_rh_prop_texture_models_uvs!.data:0x47384",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mission_2p_rh_prop_texture_models_uvs"
+    }
+  ]
+}

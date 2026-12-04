@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "hiddenbase_render_float_value_5!.data:0x8a194",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_8A194"
+    },
+    {
+      "symbol": "hiddenbase_render_float_value_4!.data:0x8a190",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_8A190"
+    },
+    {
+      "symbol": "hiddenbase_render_float_value_3!.data:0x8a188",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_8A188"
+    },
+    {
+      "symbol": "hiddenbase_render_float_value_2!.data:0x8a184",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_8A184"
+    },
+    {
+      "symbol": "hiddenbase_render_float_value_6!.data:0x8a198",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_8A198"
+    },
+    {
+      "symbol": "hiddenbase_render_float_value!.data:0x8a170",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_8A170"
+    },
+    {
+      "symbol": "hidden_base_render_objects_collision_shapes!.data:0x8a108",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_hidden_base_render_objects_collision_shapes"
+    },
+    {
+      "symbol": "hidden_base_pillar_intact_lower_section_height!.data:0x8a138",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_8A138"
+    },
+    {
+      "symbol": "hidden_base_render_objects_signed_words_1!.data:0x8a160",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_render_objects_signed_words_1"
+    },
+    {
+      "symbol": "hidden_base_render_objects_signed_words_2!.data:0x8a174",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_render_objects_signed_words_2"
+    },
+    {
+      "symbol": "hidden_base_render_objects_signed_words_3!.data:0x8a178",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_render_objects_signed_words_3"
+    },
+    {
+      "symbol": "hidden_base_render_objects_signed_words_4!.data:0x8a17c",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_render_objects_signed_words_4"
+    },
+    {
+      "symbol": "hidden_base_render_objects_signed_words_5!.data:0x8a180",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_render_objects_signed_words_5"
+    },
+    {
+      "symbol": "hidden_base_render_objects_signed_words_6!.data:0x8a18c",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_render_objects_signed_words_6"
+    },
+    {
+      "symbol": "hidden_base_render_objects_vectors!.data:0x8a13c",
+      "format": "asset:NJS_VECTOR:3",
+      "name": "ASSET_hidden_base_render_objects_vectors"
+    }
+  ]
+}

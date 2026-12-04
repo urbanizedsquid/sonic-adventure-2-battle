@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_model_06_polygons!.data:0x83a40",
+      "format": "asset:Sint16:119",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_model_06_polygons"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_01_model_polygons!.data:0x825a8",
+      "format": "asset:Sint16:245",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_01_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_01_vertices!.data:0x82794",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_01_vertices"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_02_model_polygons!.data:0x82a48",
+      "format": "asset:Sint16:165",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_02_vertices!.data:0x82b94",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_02_vertices"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_03_model_polygons!.data:0x82e30",
+      "format": "asset:Sint16:161",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_03_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_03_vertices!.data:0x82f74",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_03_vertices"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_04_model_polygons!.data:0x831e0",
+      "format": "asset:Sint16:223",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_04_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_04_vertices!.data:0x833a0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_04_vertices"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_05_model_polygons!.data:0x8363c",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_05_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_05_vertices!.data:0x837d4",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_05_vertices"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_06_vertices!.data:0x83b30",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_06_vertices"
+    },
+    {
+      "symbol": "lost_colony_2p_textured_ground_enemy_chunk_model_02_polygon_commands!.data:0x83cdc",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_lbl_55_data_83CDC"
+    },
+    {
+      "symbol": "lost_colony_2p_ninja_meshes_vertices_07!.data:0x83e4c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_lost_colony_2p_ninja_meshes_vertices_07"
+    }
+  ]
+}

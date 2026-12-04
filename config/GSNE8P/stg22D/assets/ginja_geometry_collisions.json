@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "crazygadget_ginja_float_value!.data:0xb0c6c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_data_B0C6C"
+    },
+    {
+      "symbol": "crazygadget_ginja_float_value_2!.data:0xb0c74",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_data_B0C74"
+    },
+    {
+      "symbol": "crazy_gadget_stage_collision_shapes_1!.data:0xb0b7c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_crazy_gadget_stage_collision_shapes_1"
+    },
+    {
+      "symbol": "crazy_gadget_stage_collision_shapes_2!.data:0xb0bac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_crazy_gadget_stage_collision_shapes_2"
+    },
+    {
+      "symbol": "crazy_gadget_stage_collision_shapes_3!.data:0xb0c3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_crazy_gadget_stage_collision_shapes_3"
+    },
+    {
+      "symbol": "crazy_gadget_stg22_d_19_signed_words_2!.data:0xb0c70",
+      "format": "asset:s32",
+      "name": "ASSET_crazy_gadget_stg22_d_19_signed_words_2"
+    },
+    {
+      "symbol": "crazy_gadget_stg22_d_19_signed_words_3!.data:0xb0c78",
+      "format": "asset:s32",
+      "name": "ASSET_crazy_gadget_stg22_d_19_signed_words_3"
+    },
+    {
+      "symbol": "crazy_gadget_stg22_d_19_signed_words_4!.data:0xb0c7c",
+      "format": "asset:s32",
+      "name": "ASSET_crazy_gadget_stg22_d_19_signed_words_4"
+    },
+    {
+      "symbol": "crazy_gadget_stg22_d_19_signed_words_5!.data:0xb0c80",
+      "format": "asset:s32",
+      "name": "ASSET_crazy_gadget_stg22_d_19_signed_words_5"
+    },
+    {
+      "symbol": "crazy_gadget_stage_resource_signed_halfwords_bank_18!.data:0xb09d4",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_crazy_gadget_stage_resource_signed_halfwords_bank_18"
+    },
+    {
+      "symbol": "crazy_gadget_stage_resource_signed_halfwords_bank_19!.data:0xb0a6c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_crazy_gadget_stage_resource_signed_halfwords_bank_19"
+    },
+    {
+      "symbol": "crazy_gadget_stage_vertex_commands_18!.data:0xb0a04",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_crazy_gadget_stage_vertex_commands_18"
+    },
+    {
+      "symbol": "crazy_gadget_stage_vertex_commands_19!.data:0xb0aa0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_crazy_gadget_stage_vertex_commands_19"
+    }
+  ]
+}

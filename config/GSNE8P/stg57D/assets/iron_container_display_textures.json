@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "iron_container_ginja_mesh_00_display_list!.data:0x1448c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_iron_container_geometry_display_list_copy_1"
+    },
+    {
+      "symbol": "iron_container_ginja_mesh_01_display_list!.data:0x1448e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_iron_container_geometry_display_list_copy_2"
+    },
+    {
+      "symbol": "iron_container_ginja_mesh_00_materials!.data:0x144850",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_iron_container_geometry_ginja_materials_1"
+    },
+    {
+      "symbol": "iron_container_ginja_mesh_01_materials!.data:0x1448a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_iron_container_geometry_ginja_materials_2"
+    },
+    {
+      "symbol": "iron_container_mesh_chunk_models_1_polygon_commands!.data:0x144998",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_shared_iron_container_geometry_polygon_list_1"
+    },
+    {
+      "symbol": "iron_container_mesh_chunk_models_2_polygon_commands!.data:0x144c88",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_shared_iron_container_geometry_polygon_list_2"
+    },
+    {
+      "symbol": "iron_container_mesh_chunk_models_3_polygon_commands!.data:0x144ff4",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_shared_iron_container_geometry_polygon_list_3"
+    },
+    {
+      "symbol": "finalchase_iron_container_display_textures_data!.data:0x144ac4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_iron_container_geometry_vertex_commands_1"
+    },
+    {
+      "symbol": "finalchase_iron_container_display_textures_data_2!.data:0x144df4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_shared_iron_container_geometry_vertex_commands_2"
+    },
+    {
+      "symbol": "finalchase_iron_container_display_textures_data_3!.data:0x14512c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_shared_iron_container_geometry_vertex_commands_3"
+    }
+  ]
+}

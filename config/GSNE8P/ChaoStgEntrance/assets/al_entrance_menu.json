@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "AL_EntranceMenuManagerExecutorTaskName!.data:0xd8",
+      "format": "asset:u8:31",
+      "name": "ASSET_AL_EntranceMenuManagerExecutorTaskName"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuSignedWordValues!.data:0x60",
+      "format": "asset:int:7",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuSignedWordValues"
+    },
+    {
+      "symbol": "EntranceChaoPoolPositions!.data:0x0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_EntranceChaoPoolPositions"
+    }
+  ]
+}

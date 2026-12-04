@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "bigFootTurnFirstFootstepStartFrame!.rodata:0x3a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_3A0"
+    },
+    {
+      "symbol": "bigFootMissileAndEffectLaunchSpeed!.rodata:0x39c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_39C"
+    },
+    {
+      "symbol": "bigFootBodyHeightAndCollapseExtent!.rodata:0x438",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_438"
+    },
+    {
+      "symbol": "bigFootVoicePitchRandomRange!.rodata:0x454",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_454"
+    },
+    {
+      "symbol": "bigFootVoicePanRandomRange!.rodata:0x45c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_45C"
+    },
+    {
+      "symbol": "bigFootVoicePitchBase!.rodata:0x450",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_450"
+    },
+    {
+      "symbol": "bigFootCollapseOffsetAndEngineVolumeBase!.rodata:0x448",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_448"
+    },
+    {
+      "symbol": "bigFootVoicePanBase!.rodata:0x458",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_458"
+    },
+    {
+      "symbol": "bigFootBodyRenderOffsetY!.rodata:0x4e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4E4"
+    },
+    {
+      "symbol": "bigFootShadowProjectionFar!.rodata:0x4f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4F4"
+    },
+    {
+      "symbol": "bigFootShadowLightProjectionNear!.rodata:0x4f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4F8"
+    },
+    {
+      "symbol": "bigFootEngineSpeedToPitch!.rodata:0x4d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4D0"
+    },
+    {
+      "symbol": "big_foot_boss_big_foot_exec_velocity_x!.rodata:0x4d4",
+      "format": "asset:f32",
+      "name": "ASSET_big_foot_boss_big_foot_exec_velocity_x"
+    },
+    {
+      "symbol": "bigFootMissileLaunchAngleBias!.rodata:0x390",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_390"
+    },
+    {
+      "symbol": "bigFootMissileLaunchAngleRandomRange!.rodata:0x394",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_394"
+    },
+    {
+      "symbol": "bigFootCollapseMotionSpeedStep!.rodata:0x444",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_444"
+    },
+    {
+      "symbol": "bigFootCollapseDebrisOffsetYBase!.rodata:0x44c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_44C"
+    },
+    {
+      "symbol": "bigFootCollapseCollisionCenterZ!.rodata:0x43c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_43C"
+    },
+    {
+      "symbol": "bigFootCollapseParticleOffsetCenter!.rodata:0x440",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_440"
+    },
+    {
+      "symbol": "bigFootDescentAccelerationStep!.rodata:0x4a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4A0"
+    },
+    {
+      "symbol": "bigFootLandingFloorHeight!.rodata:0x4a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4A8"
+    },
+    {
+      "symbol": "bigFootCrashHeightAndParticleSpread!.rodata:0x4a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4A4"
+    },
+    {
+      "symbol": "bigFootDescentAccelerationStartTimer!.rodata:0x49c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_49C"
+    },
+    {
+      "symbol": "bigFootReboundVelocityDamping!.rodata:0x4b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4B0"
+    },
+    {
+      "symbol": "bigFootReboundPassThresholdX!.rodata:0x4b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4B4"
+    },
+    {
+      "symbol": "bigFootReboundVerticalSpeed!.rodata:0x4ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_4AC"
+    },
+    {
+      "symbol": "bigFootTurnSecondFootstepStartFrame!.rodata:0x3a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_3A4"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_points_1!.rodata:0x3cc",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_points_1"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_points_2!.rodata:0x3fc",
+      "format": "asset:NJS_POINT3:5",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_points_2"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_points_3!.rodata:0x478",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_points_3"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_points_4!.rodata:0x4d8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_points_4"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_points_5!.rodata:0x4e8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_points_5"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_vectors_1!.rodata:0x3a8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_vectors_1"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_vectors_2!.rodata:0x3b4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_vectors_2"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_vectors_3!.rodata:0x3c0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_vectors_3"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_vectors_4!.rodata:0x3f0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_vectors_4"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_vectors_5!.rodata:0x460",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_vectors_5"
+    },
+    {
+      "symbol": "big_foot_attack_and_shadow_parameters_vectors_6!.rodata:0x46c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_attack_and_shadow_parameters_vectors_6"
+    }
+  ]
+}

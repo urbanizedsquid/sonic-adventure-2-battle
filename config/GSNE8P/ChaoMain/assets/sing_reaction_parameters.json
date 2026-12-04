@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "chaoListenToSongExitDurationRange!.rodata:0x91b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_91B8"
+    },
+    {
+      "symbol": "chaoLongSongPhraseRepeatChance!.rodata:0x91c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_91C4"
+    },
+    {
+      "symbol": "chaoSongShortPhraseAndDislikeChance!.rodata:0x91a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_91A8"
+    },
+    {
+      "symbol": "chaoSongReactionPriority!.rodata:0x91ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_91AC"
+    },
+    {
+      "symbol": "chaoLevelThreeAndParrotPhraseRange!.rodata:0x91bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_91BC"
+    },
+    {
+      "symbol": "chaoSongReactionDurationRange!.rodata:0x91b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_91B4"
+    },
+    {
+      "symbol": "chaoLevelFourAndFivePhraseRange!.rodata:0x91c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_91C0"
+    },
+    {
+      "symbol": "sing_reaction_parameters_float_half!.rodata:0x91b0",
+      "format": "asset:f32",
+      "name": "ASSET_sing_reaction_parameters_float_half"
+    },
+    {
+      "symbol": "sing_reaction_parameters_float_one!.rodata:0x91a4",
+      "format": "asset:f32",
+      "name": "ASSET_sing_reaction_parameters_float_one"
+    }
+  ]
+}

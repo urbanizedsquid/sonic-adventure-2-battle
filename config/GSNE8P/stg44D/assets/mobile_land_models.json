@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_mobile_land_models_points_1!.data:0x629bc",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_mobile_land_models_points_1"
+    },
+    {
+      "symbol": "shared_mobile_land_models_vectors_1!.data:0x62af4",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_shared_mobile_land_models_vectors_1"
+    },
+    {
+      "symbol": "shared_mobile_land_models_vertex_commands!.data:0x624a0",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_mobile_land_models_vertex_commands"
+    }
+  ]
+}

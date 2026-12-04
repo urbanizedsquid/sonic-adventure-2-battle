@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_object_secondary_vectors_01!.data:0x1bb094",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_object_secondary_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_object_secondary_vectors_02!.data:0x1bb0f4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_object_secondary_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_object_secondary_vectors_03!.data:0x1bb154",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_object_secondary_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_object_secondary_vectors_04!.data:0x1bb1b4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_object_secondary_vectors_04"
+    }
+  ]
+}

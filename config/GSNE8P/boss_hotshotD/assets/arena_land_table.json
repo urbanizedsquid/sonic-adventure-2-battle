@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_bosstx_guard0_label!.data:0x1c210",
+      "format": "asset:u8:14",
+      "name": "ASSET_hot_shot_bosstx_guard0_label"
+    }
+  ]
+}

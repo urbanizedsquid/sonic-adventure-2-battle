@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_bullet_chunk_models_signed_halfwords!.data:0x56f04",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_flying_dog_bullet_chunk_models_signed_halfwords"
+    },
+    {
+      "symbol": "flying_dog_bullet_chunk_models_vertex_list!.data:0x56fac",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_flying_dog_bullet_chunk_models_vertex_list"
+    }
+  ]
+}

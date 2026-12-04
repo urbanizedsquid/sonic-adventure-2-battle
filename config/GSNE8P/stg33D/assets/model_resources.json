@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_model_01_vertices!.data:0x7b7c",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_knuckles_vs_rouge_model_01_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_model_02_vertices!.data:0x7dec",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_knuckles_vs_rouge_model_02_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_model_model_01_polygons!.data:0x7ab0",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_knuckles_vs_rouge_model_model_01_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_model_model_02_polygons!.data:0x7d18",
+      "format": "asset:Sint16:106",
+      "name": "ASSET_knuckles_vs_rouge_model_model_02_polygons"
+    }
+  ]
+}

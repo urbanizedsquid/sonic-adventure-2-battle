@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_kyoko_models_signed_halfwords!.data:0x98944",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_hot_shot_kyoko_models_signed_halfwords"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_uv_animated_model_sikake_06_64_name!.data:0x62284",
+      "format": "asset:u8:13",
+      "name": "ASSET_mad_space_uv_animated_model_sikake_06_64_name"
+    },
+    {
+      "symbol": "mad_space_uv_animated_model_uvprogram_strips4_4_4!.data:0x62220",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_mad_space_uv_animated_model_uvprogram_strips4_4_4"
+    },
+    {
+      "symbol": "cannons_core_eggman_mobile_land_static_chunk_model_polygon_stream!.data:0x622c4",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_lbl_35_data_81F04"
+    },
+    {
+      "symbol": "stg44_uv_animated_model_signed_halfwords!.data:0x62114",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_stg44_uv_animated_model_signed_halfwords"
+    },
+    {
+      "symbol": "stg44_uv_animated_model_cnk_diffuse_stream8_storage!.data:0x6217c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_stg44_uv_animated_model_cnk_diffuse_stream8_storage"
+    }
+  ]
+}

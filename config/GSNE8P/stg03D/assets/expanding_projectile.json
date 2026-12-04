@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_expanding_projectile_assets_signed_halfwords_1!.data:0x124620",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_green_forest_expanding_projectile_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "green_forest_expanding_projectile_models_vertex_commands_1!.data:0x124774",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_green_forest_expanding_projectile_models_vertex_commands_1"
+    }
+  ]
+}

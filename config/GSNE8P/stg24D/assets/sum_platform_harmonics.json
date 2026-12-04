@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_projectile_initial_range!.rodata:0x1ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_1EC"
+    },
+    {
+      "symbol": "eternal_engine_drr_projectile_ramp_step!.rodata:0x1f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_1F0"
+    },
+    {
+      "symbol": "eternalengine_sum_platform_harmonics_float_value_4!.rodata:0x200",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_200"
+    },
+    {
+      "symbol": "eternalengine_sum_platform_harmonics_float_value_3!.rodata:0x1f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_1F8"
+    },
+    {
+      "symbol": "eternal_engine_drr_projectile_yaw_rate!.rodata:0x1f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_1F4"
+    },
+    {
+      "symbol": "eternal_engine_drr_projectile_degrees_to_angle_units!.rodata:0x1e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_1E4"
+    },
+    {
+      "symbol": "eternal_engine_drr_tama_exec_float_three!.rodata:0x1fc",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_drr_tama_exec_float_three"
+    },
+    {
+      "symbol": "eternalengine_sum_platform_harmonics_float_value_2!.rodata:0x1e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_1E8"
+    },
+    {
+      "symbol": "eternalengine_sum_platform_harmonics_float_value_5!.rodata:0x204",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_rodata_204"
+    },
+    {
+      "symbol": "eternal_engine_object_mujingun_exec_position_x!.rodata:0x208",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_object_mujingun_exec_position_x"
+    }
+  ]
+}

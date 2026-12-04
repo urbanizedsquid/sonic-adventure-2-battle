@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "SonicVsShadowFinalTriggeredParticleBurstSeTblValues!.rodata:0x160",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:9",
+      "name": "ASSET_SonicVsShadowFinalTriggeredParticleBurstSeTblValues"
+    }
+  ]
+}

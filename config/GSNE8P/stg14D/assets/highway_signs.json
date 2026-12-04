@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_highway_signs_signed_words!.data:0x978d0",
+      "format": "asset:s32",
+      "name": "ASSET_radical_highway_highway_signs_signed_words"
+    },
+    {
+      "symbol": "radical_highway_highway_sign_texture_scroll_rate!.data:0x978d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_978D4"
+    }
+  ]
+}

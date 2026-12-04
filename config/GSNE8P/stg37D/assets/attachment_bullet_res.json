@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_enemy_bullet_trail_chunk_model_polygon_stream!.data:0xe2648",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_37_data_E2648"
+    },
+    {
+      "symbol": "cannons_core_rouge_attachment_bullet_vertices_02!.data:0xe2698",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_cannons_core_rouge_attachment_bullet_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_enemy_bullet_core_chunk_model_polygon_stream!.data:0xe2474",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_37_data_E2474"
+    },
+    {
+      "symbol": "cannons_core_rouge_attachment_bullet_vertices_01!.data:0xe251c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_cannons_core_rouge_attachment_bullet_vertices_01"
+    }
+  ]
+}

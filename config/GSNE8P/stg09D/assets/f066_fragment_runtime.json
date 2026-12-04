@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "F066FragmentRandomScale!.data:0x60fc0",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentRandomScale"
+    },
+    {
+      "symbol": "F066FragmentSpeed!.data:0x60fc4",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentSpeed"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cosmicwall_contact_resolve_ceiling_word_values!.data:0x50c94",
+      "format": "asset:s32:5",
+      "name": "ASSET_lbl_43_data_50C94"
+    },
+    {
+      "symbol": "cosmic_wall_contact_effect_settings_vectors!.data:0x50c88",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_contact_effect_settings_vectors"
+    }
+  ]
+}

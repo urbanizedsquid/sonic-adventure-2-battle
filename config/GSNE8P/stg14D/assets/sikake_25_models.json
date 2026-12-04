@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_sikake_25_models_signed_halfwords!.data:0x1041a4",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_radical_highway_sikake_25_models_signed_halfwords"
+    },
+    {
+      "symbol": "radical_highway_sikake_25_models_vertex_list!.data:0x1045dc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_radical_highway_sikake_25_models_vertex_list"
+    }
+  ]
+}

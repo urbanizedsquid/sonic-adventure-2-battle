@@ -1,0 +1,19 @@
+#ifndef STAGE_STG20_TAILS_VS_EGGMAN_1_OBJECTS_ASSETS_H
+#define STAGE_STG20_TAILS_VS_EGGMAN_1_OBJECTS_ASSETS_H
+
+#include <samt/ninja/gjmodel.h>
+#include <samt/ninja/njbasic.h>
+#include <samt/ninja/njtexture.h>
+
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_21;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_8;
+extern GJS_OBJECT eggman_tails_render_objects_geometry_object_1;
+extern GJS_OBJECT eggman_tails_render_objects_geometry_object_2;
+extern GJS_OBJECT eggman_tails_render_objects_geometry_object_3;
+extern GJS_OBJECT eggman_tails_render_objects_geometry_object_4;
+extern GJS_OBJECT eggman_tails_render_objects_geometry_object_5;
+extern GJS_OBJECT eggman_tails_render_objects_geometry_object_6;
+extern NJS_OBJECT eggman_tails_render_objects_object;
+extern NJS_TEXLIST eggman_tails_platform_rotation_texture_list;
+
+#endif

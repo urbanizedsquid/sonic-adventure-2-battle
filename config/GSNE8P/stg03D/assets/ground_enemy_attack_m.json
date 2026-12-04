@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_ground_enemy_attack_motion_uv_program!.data:0x13d274",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_green_forest_ground_enemy_attack_motion_uv_program"
+    },
+    {
+      "symbol": "green_forest_ground_enemy_attack_motion_node_1_position_keys!.data:0x13d1a8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_green_forest_ground_enemy_attack_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "green_forest_ground_enemy_attack_motion_node_3_position_keys!.data:0x13d1c8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_green_forest_ground_enemy_attack_motion_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "green_forest_ground_enemy_attack_motion_node_4_position_keys!.data:0x13d1e8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_green_forest_ground_enemy_attack_motion_motion_node_4_position_keys"
+    }
+  ]
+}

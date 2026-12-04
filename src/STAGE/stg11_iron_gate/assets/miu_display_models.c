@@ -1,0 +1,99 @@
+#include "assets/stg58D/miu_display_models_46.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+extern GJS_ARRAY iron_gate_miu_display_models_46280_geometry_object_model_vertex_arrays[4];
+extern GJS_MATERIAL iron_gate_miu_display_models_46280_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL iron_gate_miu_display_models_46280_geometry_meshes_1_2_materials[1];
+extern GJS_MATERIAL iron_gate_miu_display_models_46280_geometry_meshes_1_3_materials[1];
+extern GJS_MATERIAL iron_gate_miu_display_models_46280_geometry_meshes_1_5_materials[1];
+extern GJS_MATERIAL iron_gate_miu_display_models_46280_geometry_meshes_1_6_materials[1];
+extern GJS_MATERIAL iron_gate_miu_display_models_46280_geometry_meshes_1_7_materials[1];
+
+Uint8 iron_gate_miu_display_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_01
+};
+
+Uint8 iron_gate_miu_display_models_46280_geometry_meshes_1_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_02
+};
+
+Uint8 iron_gate_miu_display_models_46280_geometry_meshes_1_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_03
+};
+
+Uint8 iron_gate_miu_display_models_46280_geometry_meshes_1_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_04
+};
+
+Uint8 iron_gate_miu_display_models_46280_geometry_meshes_1_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_05
+};
+
+Uint8 iron_gate_miu_display_models_46280_geometry_meshes_1_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_06
+};
+
+Uint8 iron_gate_miu_display_models_46280_geometry_meshes_1_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_07
+};
+
+GJS_MESHSET iron_gate_miu_display_models_46280_geometry_meshes_1[7] = {
+#include "assets/stg11D/iron_gate_miu_display_models_46280_geometry_meshes_1.inc"
+    { iron_gate_miu_display_models_46280_geometry_meshes_1_fields_0(iron_gate_miu_display_models_46280_geometry_meshes_1_1_materials, iron_gate_miu_display_models_geometry_meshes_1_1_display_list) },
+    { iron_gate_miu_display_models_46280_geometry_meshes_1_fields_1(iron_gate_miu_display_models_46280_geometry_meshes_1_2_materials, iron_gate_miu_display_models_46280_geometry_meshes_1_2_display_list) },
+    { iron_gate_miu_display_models_46280_geometry_meshes_1_fields_2(iron_gate_miu_display_models_46280_geometry_meshes_1_3_materials, iron_gate_miu_display_models_46280_geometry_meshes_1_3_display_list) },
+    { iron_gate_miu_display_models_46280_geometry_meshes_1_fields_3(NULL, iron_gate_miu_display_models_46280_geometry_meshes_1_4_display_list) },
+    { iron_gate_miu_display_models_46280_geometry_meshes_1_fields_4(iron_gate_miu_display_models_46280_geometry_meshes_1_5_materials, iron_gate_miu_display_models_46280_geometry_meshes_1_5_display_list) },
+    { iron_gate_miu_display_models_46280_geometry_meshes_1_fields_5(iron_gate_miu_display_models_46280_geometry_meshes_1_6_materials, iron_gate_miu_display_models_46280_geometry_meshes_1_6_display_list) },
+    { iron_gate_miu_display_models_46280_geometry_meshes_1_fields_6(iron_gate_miu_display_models_46280_geometry_meshes_1_7_materials, iron_gate_miu_display_models_46280_geometry_meshes_1_7_display_list) },
+};
+
+GJS_MATERIAL iron_gate_miu_display_models_46280_geometry_materials[10] = {
+ASSET_iron_gate_2p_miu_additional_scene_ginja_materials_07
+};
+
+Uint8 iron_gate_miu_display_models_46280_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_iron_gate_2p_miu_additional_scene_byte_stream_08
+};
+
+GJS_MESHSET iron_gate_miu_display_models_46280_geometry_meshes_2[1] = {
+#include "assets/stg11D/iron_gate_miu_display_models_46280_geometry_meshes_2.inc"
+    { iron_gate_miu_display_models_46280_geometry_meshes_2_fields_0(iron_gate_miu_display_models_46280_geometry_materials, iron_gate_miu_display_models_46280_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL iron_gate_miu_display_models_46280_geometry_object_model = {
+#include "assets/stg11D/iron_gate_miu_display_models_46280_geometry_object_model.inc"
+    iron_gate_miu_display_models_46280_geometry_object_model_fields_0(iron_gate_miu_display_models_46280_geometry_object_model_vertex_arrays, NULL, iron_gate_miu_display_models_46280_geometry_meshes_1, iron_gate_miu_display_models_46280_geometry_meshes_2)
+};
+
+GJS_OBJECT iron_gate_miu_display_models_46280_geometry_object = {
+#include "assets/stg11D/iron_gate_miu_display_models_46280_geometry_object.inc"
+    iron_gate_miu_display_models_46280_geometry_object_fields_0(&iron_gate_miu_display_models_46280_geometry_object_model, NULL, NULL)
+};
+
+NJS_MATERIAL iron_gate_miu_display_models_46280_materials[1] = {
+ASSET_iron_gate_2p_miu_additional_scene_ninja_materials
+};
+
+Sint16 iron_gate_miu_display_models_46280_model_meshes_1_indices[16] = {
+ASSET_iron_gate_2p_miu_additional_scene_02_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 iron_gate_miu_display_models_46280_model_meshes[1] = {
+#include "assets/stg11D/iron_gate_miu_display_models_46280_model_meshes.inc"
+    { iron_gate_miu_display_models_46280_model_meshes_fields_0(iron_gate_miu_display_models_46280_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 iron_gate_miu_display_models_46280_points[8] = {
+ASSET_iron_gate_2p_miu_additional_scene_points_02
+};
+
+NJS_VECTOR iron_gate_miu_display_models_46280_vectors[8] = {
+ASSET_iron_gate_2p_miu_additional_scene_vectors_02
+};
+
+NJS_MODEL iron_gate_miu_display_models_46280_model = {
+#include "assets/stg11D/iron_gate_miu_display_models_46280_model.inc"
+    iron_gate_miu_display_models_46280_model_fields_0(iron_gate_miu_display_models_46280_points, iron_gate_miu_display_models_46280_vectors, (NJS_MESHSET*)&iron_gate_miu_display_models_46280_model_meshes, iron_gate_miu_display_models_46280_materials)
+};

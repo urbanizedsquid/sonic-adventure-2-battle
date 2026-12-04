@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_flying_enemy_textures_motion_node_1_rotation_keys!.data:0x1b692c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_metal_harbor_flying_enemy_textures_motion_node_1_rotation_keys"
+    },
+    {
+      "symbol": "metal_harbor_flying_enemy_textures_motion_node_5_position_keys!.data:0x1b695c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_metal_harbor_flying_enemy_textures_motion_node_5_position_keys"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0x1b5de0",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0x1b6704",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0x1b4ec0",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0x1b55e8",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0x1b591c",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "metal_harbor_flying_enemy_textures_vertex_list_1!.data:0x1b519c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_metal_harbor_flying_enemy_textures_vertex_list_1"
+    },
+    {
+      "symbol": "metal_harbor_flying_enemy_textures_vertex_list_2!.data:0x1b5740",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_metal_harbor_flying_enemy_textures_vertex_list_2"
+    },
+    {
+      "symbol": "metal_harbor_flying_enemy_textures_vertex_list_3!.data:0x1b5b44",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_metal_harbor_flying_enemy_textures_vertex_list_3"
+    },
+    {
+      "symbol": "metal_harbor_flying_enemy_textures_vertex_list_4!.data:0x1b6210",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_metal_harbor_flying_enemy_textures_vertex_list_4"
+    },
+    {
+      "symbol": "metal_harbor_flying_enemy_textures_vertex_list_5!.data:0x1b67c0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_metal_harbor_flying_enemy_textures_vertex_list_5"
+    }
+  ]
+}

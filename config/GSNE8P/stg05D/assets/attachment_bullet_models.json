@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0x91908",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "shared_attachment_bullet_assets_collision_shapes!.data:0x91cdc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_attachment_bullet_assets_collision_shapes"
+    },
+    {
+      "symbol": "pumpkin_hill_attachment_bullet_models_signed_halfwords_2!.data:0x91bb8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pumpkin_hill_attachment_bullet_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "pumpkin_hill_attachment_bullet_models_vertex_list_2!.data:0x91c08",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_pumpkin_hill_attachment_bullet_models_vertex_list_2"
+    },
+    {
+      "symbol": "pumpkin_hill_attachment_bullet_models_polygon_commands!.data:0x91d38",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_pumpkin_hill_attachment_bullet_models_polygon_commands"
+    },
+    {
+      "symbol": "pumpkin_hill_attachment_bullet_models_signed_halfwords_1!.data:0x919e4",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_pumpkin_hill_attachment_bullet_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "pumpkin_hill_attachment_bullet_models_vertex_list_1!.data:0x91a8c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_pumpkin_hill_attachment_bullet_models_vertex_list_1"
+    },
+    {
+      "symbol": "pumpkin_hill_attachment_bullet_models_vertex_list_3!.data:0x91e8c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_pumpkin_hill_attachment_bullet_models_vertex_list_3"
+    }
+  ]
+}

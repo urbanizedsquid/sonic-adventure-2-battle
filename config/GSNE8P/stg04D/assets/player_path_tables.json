@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_jungle64_6_label!.data:0x72578",
+      "format": "asset:u8:11",
+      "name": "ASSET_white_jungle_jungle64_6_label"
+    },
+    {
+      "symbol": "white_jungle_player_path_tables_route_points_1!.data:0x71700",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:60",
+      "name": "ASSET_white_jungle_player_path_tables_route_points_1"
+    },
+    {
+      "symbol": "white_jungle_player_path_tables_route_points_2!.data:0x71bc0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:61",
+      "name": "ASSET_white_jungle_player_path_tables_route_points_2"
+    },
+    {
+      "symbol": "white_jungle_player_path_tables_route_points_3!.data:0x72094",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:61",
+      "name": "ASSET_white_jungle_player_path_tables_route_points_3"
+    },
+    {
+      "symbol": "white_jungle_t_junglenbg2_label!.data:0x72630",
+      "format": "asset:u8:13",
+      "name": "ASSET_white_jungle_t_junglenbg2_label"
+    },
+    {
+      "symbol": "white_jungle_t_junglenbg_text!.data:0x72624",
+      "format": "asset:u8:12",
+      "name": "ASSET_white_jungle_t_junglenbg_text"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain002_label!.data:0x72594",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain002_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain003_label!.data:0x725a4",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain003_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain004_label!.data:0x725b4",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain004_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain005_label!.data:0x725c4",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain005_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain006_label!.data:0x725d4",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain006_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain007_label!.data:0x725e4",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain007_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain008_label!.data:0x725f4",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain008_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain009_label!.data:0x72604",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain009_label"
+    },
+    {
+      "symbol": "white_jungle_tx_whiterain010_label!.data:0x72614",
+      "format": "asset:u8:16",
+      "name": "ASSET_white_jungle_tx_whiterain010_label"
+    }
+  ]
+}

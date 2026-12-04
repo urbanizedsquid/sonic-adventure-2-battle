@@ -1,0 +1,4 @@
+NJS_TEXLIST ChaostgstadiumAlStadiumEventTexturesTextureList = {
+#include "assets/ChaoStgStadium/ChaostgstadiumAlStadiumEventTexturesTextureList.inc"
+    ChaostgstadiumAlStadiumEventTexturesTextureList_fields_0(stadiumEventTextureNames)
+};

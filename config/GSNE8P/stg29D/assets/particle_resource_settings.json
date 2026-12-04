@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "SnowParticleColor!.data:0x2c1d8",
+      "format": "asset:u32",
+      "name": "ASSET_SnowParticleColor"
+    },
+    {
+      "symbol": "shared_stop_lockon_collision_shapes_copy!.data:0x2c058",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_stop_lockon_collision_shapes_copy"
+    }
+  ]
+}

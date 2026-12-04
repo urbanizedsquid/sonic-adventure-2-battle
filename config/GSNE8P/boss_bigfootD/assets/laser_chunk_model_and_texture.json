@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_laser_chunk_model_and_texture_signed_halfwords!.data:0x885c0",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_big_foot_laser_chunk_model_and_texture_signed_halfwords"
+    },
+    {
+      "symbol": "big_foot_laser_chunk_model_and_texture_vertex_list!.data:0x88688",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_big_foot_laser_chunk_model_and_texture_vertex_list"
+    }
+  ]
+}

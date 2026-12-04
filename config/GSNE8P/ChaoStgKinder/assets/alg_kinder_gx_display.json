@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "KinderSolidMenuFogColor!.rodata:0x3134",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_KinderSolidMenuFogColor"
+    },
+    {
+      "symbol": "KinderTexturedMenuFogColor!.rodata:0x3130",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_KinderTexturedMenuFogColor"
+    }
+  ]
+}

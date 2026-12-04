@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "pipe_src_point!.data:0x32d40",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_pipe_src_point"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_1_model_polygons!.data:0x99bc0",
+      "format": "asset:Sint16:206",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_1_model_vertices!.data:0x99d5c",
+      "format": "asset:CnkNormalStream60",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_2_model_polygons!.data:0x9a358",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_2_model_vertices!.data:0x9a38c",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_3_model_polygons!.data:0x9a448",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_3_model_vertices!.data:0x9a47c",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_4_model_polygons!.data:0x9a538",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_object_4_model_vertices!.data:0x9a56c",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_float_keys_1!.data:0x9a840",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_hot_shot_grobo_follower_float_keys_1"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_angle_keys_1!.data:0x9a8ac",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_hot_shot_grobo_follower_angle_keys_1"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_angle_keys_2!.data:0x9a8dc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_hot_shot_grobo_follower_angle_keys_2"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_angle_keys_3!.data:0x9a90c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_hot_shot_grobo_follower_angle_keys_3"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_float_keys_2!.data:0x9a93c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_hot_shot_grobo_follower_float_keys_2"
+    }
+  ]
+}

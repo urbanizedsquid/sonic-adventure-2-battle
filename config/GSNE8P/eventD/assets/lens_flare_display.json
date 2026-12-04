@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "EventLensFlareDisplayFloatValues!.rodata:0x270",
+      "format": "asset:float:2",
+      "name": "ASSET_EventLensFlareDisplayFloatValues"
+    }
+  ]
+}

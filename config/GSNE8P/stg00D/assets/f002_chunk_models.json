@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_19_model_polygons!.data:0x39128",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_19_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_19_model_vertices!.data:0x39d98",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_19_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_1_model_polygons!.data:0x2b000",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_1_model_vertices!.data:0x2b05c",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_2_model_polygons!.data:0x2b160",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_2_model_vertices!.data:0x2b2d0",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_3_model_polygons!.data:0x2b4f4",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_3_model_vertices!.data:0x2c1e8",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_4_model_polygons!.data:0x2d414",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_4_model_vertices!.data:0x2da0c",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_5_model_polygons!.data:0x2e428",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_5_model_vertices!.data:0x2eb00",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_6_model_polygons!.data:0x2f5c4",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_6_model_vertices!.data:0x2f6c4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_7_model_polygons!.data:0x2f960",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_7_model_vertices!.data:0x2ff58",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_8_model_polygons!.data:0x308e4",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_8_model_vertices!.data:0x30fd4",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_9_model_polygons!.data:0x319f0",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_9_model_vertices!.data:0x31e08",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_10_model_polygons!.data:0x3259c",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_10_model_vertices!.data:0x32a70",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_11_model_polygons!.data:0x33234",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_11_model_vertices!.data:0x33388",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_12_model_polygons!.data:0x33624",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_12_model_vertices!.data:0x33e50",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_13_model_polygons!.data:0x34adc",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_13_model_vertices!.data:0x35298",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_14_model_polygons!.data:0x35ad4",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_14_model_vertices!.data:0x35cd8",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_15_model_polygons!.data:0x362a4",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_15_model_vertices!.data:0x36454",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_16_model_polygons!.data:0x36630",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_16_model_vertices!.data:0x367a8",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_17_model_polygons!.data:0x36bc4",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_17_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_17_model_vertices!.data:0x36dd0",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_17_model_vertices"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_18_model_polygons!.data:0x3709c",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_18_model_polygons"
+    },
+    {
+      "symbol": "basic_test_normal_chunk_bank_chunk_object_18_model_vertices!.data:0x37bcc",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_basic_test_normal_chunk_bank_chunk_object_18_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_points!.data:0x93904",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_golem_child_points"
+    },
+    {
+      "symbol": "short_deck_2p_golem_child_spawn_points_angles!.data:0x938cc",
+      "format": "asset:Angle:9",
+      "name": "ASSET_short_deck_2p_golem_child_spawn_points_angles"
+    },
+    {
+      "symbol": "short_deck_2p_golem_child_spawn_points_vectors!.data:0x93860",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_short_deck_2p_golem_child_spawn_points_vectors"
+    }
+  ]
+}

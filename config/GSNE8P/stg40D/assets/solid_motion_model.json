@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationGCWidth!.data:0x8f464",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCWidth"
+    }
+  ]
+}

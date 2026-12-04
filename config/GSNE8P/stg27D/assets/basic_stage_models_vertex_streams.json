@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_basic_stage_models_ninja_materials_1!.data:0x67064",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_basic_stage_models_ninja_materials_1"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_ninja_materials_2!.data:0x6715c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_basic_stage_models_ninja_materials_2"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_points_1_storage!.data:0x66fa4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_lost_colony_basic_stage_models_points_1_storage"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_points_2_storage!.data:0x6709c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_lost_colony_basic_stage_models_points_2_storage"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_points_3!.data:0x67194",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_lost_colony_basic_stage_models_points_3"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_signed_halfwords_1!.data:0x66f80",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lost_colony_basic_stage_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_signed_halfwords_2!.data:0x67078",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lost_colony_basic_stage_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_signed_halfwords_3!.data:0x67170",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lost_colony_basic_stage_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_vectors_1!.data:0x66fd4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_lost_colony_basic_stage_models_vectors_1"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_vectors_2!.data:0x670cc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_lost_colony_basic_stage_models_vectors_2"
+    },
+    {
+      "symbol": "lost_colony_basic_stage_models_vectors_3!.data:0x671c4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_lost_colony_basic_stage_models_vectors_3"
+    }
+  ]
+}

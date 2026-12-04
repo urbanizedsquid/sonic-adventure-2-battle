@@ -1,0 +1,148 @@
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+char green_forest_miu64_gf001_label_1[12] __attribute__((aligned(32))) = "miu64_gf001";
+
+NJS_TEXNAME green_forest_scene_texture_name_fb00_texture_names[1] = {
+#include "assets/stg03D/green_forest_scene_texture_name_fb00_texture_names.inc"
+    { green_forest_scene_texture_name_fb00_texture_names_fields_0(green_forest_miu64_gf001_label_1) },
+};
+/* Keep the Stage03 bindings for the shared provider. */
+#define white_jungle_single_texture_list_texture_lists green_forest_texture_list_fb18_texture_lists
+#define white_jungle_single_texture_list_texture_names green_forest_scene_texture_name_fb00_texture_names
+#include "src/STAGE/shared/assets/scene/texture_banks/single_texture_list.inc"
+
+#include "assets/stg03D/ginja_model_hierarchy.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+NJS_POINT3 green_forest_ginja_model_hierarchy_points_1[12] = {
+ASSET_green_forest_ginja_model_hierarchy_points_1
+};
+
+Uint32 green_forest_ginja_model_hierarchy_geometry_object_1_model_vertex_arrays_2_components[12] = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_model_hierarchy_textures_1[12] = {
+ASSET_green_forest_ginja_model_hierarchy_textures_1
+};
+
+GJS_ARRAY green_forest_ginja_model_hierarchy_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg03D/green_forest/ginja_model_hierarchy_geometry_object_1_model_vertex_arrays.inc"
+    ginja_model_hierarchy_geometry_object_1_model_vertex_arrays_fields_0(green_forest_ginja_model_hierarchy_points_1, green_forest_ginja_model_hierarchy_geometry_object_1_model_vertex_arrays_2_components, green_forest_ginja_model_hierarchy_textures_1),
+};
+
+GJS_MATERIAL green_forest_ginja_model_hierarchy_geometry_materials_1[10] = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_materials_1
+};
+
+Uint8 green_forest_ginja_model_hierarchy_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_model_hierarchy_geometry_meshes_1[1] = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_meshes_1.inc"
+    { green_forest_ginja_model_hierarchy_geometry_meshes_1_fields_0(green_forest_ginja_model_hierarchy_geometry_materials_1, green_forest_ginja_model_hierarchy_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_model_hierarchy_geometry_object_1_model = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_object_1_model.inc"
+    green_forest_ginja_model_hierarchy_geometry_object_1_model_fields_0(green_forest_ginja_model_hierarchy_geometry_object_1_model_vertex_arrays, NULL, NULL, green_forest_ginja_model_hierarchy_geometry_meshes_1)
+};
+
+GJS_OBJECT green_forest_ginja_model_hierarchy_geometry_object_1 = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_object_1.inc"
+    green_forest_ginja_model_hierarchy_geometry_object_1_fields_0(&green_forest_ginja_model_hierarchy_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 green_forest_ginja_model_hierarchy_points_2[12] = {
+ASSET_green_forest_ginja_model_hierarchy_points_2
+};
+
+Uint32 green_forest_ginja_model_hierarchy_geometry_object_2_model_vertex_arrays_2_components[12] = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_model_hierarchy_textures_2[12] = {
+ASSET_green_forest_ginja_model_hierarchy_textures_2
+};
+
+GJS_ARRAY green_forest_ginja_model_hierarchy_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg03D/green_forest/ginja_model_hierarchy_geometry_object_2_model_vertex_arrays.inc"
+    ginja_model_hierarchy_geometry_object_2_model_vertex_arrays_fields_0(green_forest_ginja_model_hierarchy_points_2, green_forest_ginja_model_hierarchy_geometry_object_2_model_vertex_arrays_2_components, green_forest_ginja_model_hierarchy_textures_2),
+};
+
+GJS_MATERIAL green_forest_ginja_model_hierarchy_geometry_materials_2[10] = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_materials_2
+};
+
+Uint8 green_forest_ginja_model_hierarchy_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_model_hierarchy_geometry_meshes_2[1] = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_meshes_2.inc"
+    { green_forest_ginja_model_hierarchy_geometry_meshes_2_fields_0(green_forest_ginja_model_hierarchy_geometry_materials_2, green_forest_ginja_model_hierarchy_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_model_hierarchy_geometry_object_2_model = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_object_2_model.inc"
+    green_forest_ginja_model_hierarchy_geometry_object_2_model_fields_0(green_forest_ginja_model_hierarchy_geometry_object_2_model_vertex_arrays, NULL, NULL, green_forest_ginja_model_hierarchy_geometry_meshes_2)
+};
+
+GJS_OBJECT green_forest_ginja_model_hierarchy_geometry_object_2 = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_object_2.inc"
+    green_forest_ginja_model_hierarchy_geometry_object_2_fields_0(&green_forest_ginja_model_hierarchy_geometry_object_2_model, NULL, &green_forest_ginja_model_hierarchy_geometry_object_1)
+};
+
+NJS_POINT3 green_forest_ginja_model_hierarchy_points_3[52] = {
+ASSET_green_forest_ginja_model_hierarchy_points_3
+};
+
+Uint32 green_forest_ginja_model_hierarchy_geometry_object_3_model_vertex_arrays_2_components[52] = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_model_hierarchy_textures_3[82] = {
+ASSET_green_forest_ginja_model_hierarchy_textures_3
+};
+
+GJS_ARRAY green_forest_ginja_model_hierarchy_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg03D/green_forest/ginja_model_hierarchy_geometry_object_3_model_vertex_arrays.inc"
+    ginja_model_hierarchy_geometry_object_3_model_vertex_arrays_fields_0(green_forest_ginja_model_hierarchy_points_3, green_forest_ginja_model_hierarchy_geometry_object_3_model_vertex_arrays_2_components, green_forest_ginja_model_hierarchy_textures_3),
+};
+
+GJS_MATERIAL green_forest_ginja_model_hierarchy_geometry_materials_3[10] = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_materials_3
+};
+
+Uint8 green_forest_ginja_model_hierarchy_geometry_meshes_3_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_model_hierarchy_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_model_hierarchy_geometry_meshes_3[1] = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_meshes_3.inc"
+    { green_forest_ginja_model_hierarchy_geometry_meshes_3_fields_0(green_forest_ginja_model_hierarchy_geometry_materials_3, green_forest_ginja_model_hierarchy_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_model_hierarchy_geometry_object_3_model = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_object_3_model.inc"
+    green_forest_ginja_model_hierarchy_geometry_object_3_model_fields_0(green_forest_ginja_model_hierarchy_geometry_object_3_model_vertex_arrays, NULL, green_forest_ginja_model_hierarchy_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT green_forest_ginja_model_hierarchy_geometry_object_3 = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_geometry_object_3.inc"
+    green_forest_ginja_model_hierarchy_geometry_object_3_fields_0(&green_forest_ginja_model_hierarchy_geometry_object_3_model, &green_forest_ginja_model_hierarchy_geometry_object_2, NULL)
+};
+
+extern NJS_TEXLIST green_forest_texture_list_fb18_texture_lists;
+
+NJS_TEXLIST *green_forest_ginja_model_hierarchy_texture_lists[3] = {
+#include "assets/stg03D/green_forest_ginja_model_hierarchy_texture_lists.inc"
+    green_forest_ginja_model_hierarchy_texture_lists_fields_0(&green_forest_texture_list_fb18_texture_lists),
+};

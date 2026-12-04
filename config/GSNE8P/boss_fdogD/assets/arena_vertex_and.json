@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_1!.data:0x7e90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_10!.data:0x7f28",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_10"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_11!.data:0x7f30",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_11"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_12!.data:0x7f40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_12"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_13!.data:0x7f48",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_13"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_14!.data:0x7f50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_14"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_15!.data:0x7f58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_15"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_16!.data:0x7f60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_16"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_17!.data:0x7f68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_17"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_18!.data:0x7f70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_18"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_19!.data:0x7f78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_19"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_2!.data:0x7ee0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_2"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_20!.data:0x7f80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_20"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_21!.data:0x7f88",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_21"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_22!.data:0x7f90",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_22"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_23!.data:0x7f98",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_23"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_3!.data:0x7ef0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_3"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_4!.data:0x7ef8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_4"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_5!.data:0x7f00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_5"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_6!.data:0x7f08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_6"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_7!.data:0x7f10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_7"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_8!.data:0x7f18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_8"
+    },
+    {
+      "symbol": "flying_dog_arena_vertex_and_materials_geometry_materials_9!.data:0x7f20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_9"
+    }
+  ]
+}

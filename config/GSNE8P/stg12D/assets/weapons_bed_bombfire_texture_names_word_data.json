@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_bombfire_texture_names_word_data!.data:0x52b4c",
+      "format": "asset:u32",
+      "name": "ASSET_weapons_bed_bombfire_texture_names_word_data"
+    }
+  ]
+}

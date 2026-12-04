@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailDecay!.data:0x373fc",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailDecay"
+    },
+    {
+      "symbol": "ActivationTrailMinimumSpeed!.data:0x37410",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailMinimumSpeed"
+    },
+    {
+      "symbol": "ActivationTrailPasses!.data:0x37418",
+      "format": "asset:u32",
+      "name": "ASSET_ActivationTrailPasses"
+    },
+    {
+      "symbol": "ActivationTrailRotateX!.data:0x37404",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateX"
+    },
+    {
+      "symbol": "ActivationTrailRotateY!.data:0x37400",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateY"
+    },
+    {
+      "symbol": "ActivationTrailRotateZ!.data:0x37408",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateZ"
+    },
+    {
+      "symbol": "ActivationTrailSizeDecay!.data:0x3740c",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailSizeDecay"
+    },
+    {
+      "symbol": "ActivationTrailSpread!.data:0x37414",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailSpread"
+    },
+    {
+      "symbol": "StageLanguageLetters!.data:0x37460",
+      "format": "asset:u8:8",
+      "name": "ASSET_StageLanguageLetters"
+    }
+  ]
+}

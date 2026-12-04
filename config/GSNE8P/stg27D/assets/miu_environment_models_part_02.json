@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_miu_environment_models_points_2!.data:0x56eac",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_lost_colony_miu_environment_models_points_2"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_points_3!.data:0x5756c",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_lost_colony_miu_environment_models_points_3"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_points_6!.data:0x582cc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_lost_colony_miu_environment_models_points_6"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_2!.data:0x5714c",
+      "format": "asset:NJS_TEX:74",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_2"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_3!.data:0x5789c",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_3"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_6!.data:0x5862c",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_6"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_vectors_2!.data:0x56ffc",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_lost_colony_miu_environment_models_vectors_2"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_vectors_3!.data:0x57704",
+      "format": "asset:NJS_VECTOR:34",
+      "name": "ASSET_lost_colony_miu_environment_models_vectors_3"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_vectors_6!.data:0x5847c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_lost_colony_miu_environment_models_vectors_6"
+    }
+  ]
+}

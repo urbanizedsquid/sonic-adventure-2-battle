@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "AquaticMine2pKumiThirdVariantEmitterF015Uvprogram!.data:0xa2290",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_AquaticMine2pKumiThirdVariantEmitterF015Uvprogram"
+    },
+    {
+      "symbol": "enemy_variant_four_chunk_models_1_polygon_commands!.data:0xa237c",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_enemy_variant_four_chunk_models_1_polygon_commands"
+    },
+    {
+      "symbol": "shared_third_ground_enemy_material_animation_vertices_copy!.data:0xa24dc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_third_ground_enemy_material_animation_vertices_copy"
+    }
+  ]
+}

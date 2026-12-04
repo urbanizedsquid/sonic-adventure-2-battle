@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_water_ripple_model_chunk_model_polygons!.data:0x9bb14",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_egg_quarters_water_ripple_model_chunk_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_water_ripple_model_chunk_model_vertices!.data:0x9bcc8",
+      "format": "asset:CnkNormalStream48",
+      "name": "ASSET_egg_quarters_water_ripple_model_chunk_model_vertices"
+    }
+  ]
+}

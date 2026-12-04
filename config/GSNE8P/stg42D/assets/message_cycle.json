@@ -1,0 +1,179 @@
+{
+  "members": [
+    {
+      "symbol": "TextureNameSikake01128!.data:0x1b1e0",
+      "format": "asset:u8:14",
+      "name": "ASSET_TextureNameSikake01128"
+    },
+    {
+      "symbol": "TextureNameSikake0464!.data:0x1b210",
+      "format": "asset:u8:13",
+      "name": "ASSET_TextureNameSikake0464"
+    },
+    {
+      "symbol": "TextureNameSikake1264!.data:0x1b220",
+      "format": "asset:u8:13",
+      "name": "ASSET_TextureNameSikake1264"
+    },
+    {
+      "symbol": "TextureNameSikake1364!.data:0x1b230",
+      "format": "asset:u8:13",
+      "name": "ASSET_TextureNameSikake1364"
+    },
+    {
+      "symbol": "TextureNameSikake1664!.data:0x1b240",
+      "format": "asset:u8:13",
+      "name": "ASSET_TextureNameSikake1664"
+    },
+    {
+      "symbol": "rotating_pickup_unsigned_word!.data:0x1c854",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_rotating_pickup_unsigned_word"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_05_transparent_mesh_sets_display_list!.data:0x1e260",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_05_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_01!.data:0x1d074",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_02!.data:0x1d0c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_03!.data:0x1ddb8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_03"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_04!.data:0x1de08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_04"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_05!.data:0x1de10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_05"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_06!.data:0x1de18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_06"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_07!.data:0x1de20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_07"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_08!.data:0x1de28",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_08"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_materials_09!.data:0x1e200",
+      "format": "asset:GJS_MATERIAL:9",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_materials_09"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_model_02_polygons!.data:0x1c820",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_model_02_polygons"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_01_model_polygons!.data:0x1b2ac",
+      "format": "asset:Sint16:520",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_01_model_polygons"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_01_vertices!.data:0x1b6bc",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_01_vertices"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_02_vertices!.data:0x1c108",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_02_vertices"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_04_opaque_mesh_sets_display_list!.data:0x1d0e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_04_opaque_mesh_sets_display_list_01!.data:0x1d120",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_04_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list!.data:0x1de40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_01!.data:0x1dee0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_02!.data:0x1dfa0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_03!.data:0x1e0a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_04!.data:0x1e0e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_05!.data:0x1e180",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_model_01_polygons!.data:0x1bbf8",
+      "format": "asset:Sint16:648",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_model_01_polygons"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_positions_01!.data:0x1c8f0",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_positions_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_positions_02!.data:0x1d3fc",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_positions_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_uvs_01!.data:0x1cdd0",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_uvs_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_uvs_02!.data:0x1daa4",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_uvs_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_vectors_01!.data:0x1cb60",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_vectors_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_sikake_12_13_16_models_vectors_02!.data:0x1d750",
+      "format": "asset:NJS_VECTOR:71",
+      "name": "ASSET_sonic_vs_shadow_final_sikake_12_13_16_models_vectors_02"
+    }
+  ]
+}

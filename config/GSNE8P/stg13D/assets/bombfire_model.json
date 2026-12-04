@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_bombfire_model_polygons!.data:0x20df18",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_city_escape_bombfire_model_polygons"
+    },
+    {
+      "symbol": "city_escape_bombfire_model_vertices!.data:0x20e000",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_city_escape_bombfire_model_vertices"
+    }
+  ]
+}

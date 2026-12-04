@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_dgg0114_vertex_list!.data:0x13fadc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_crazy_gadget_dgg0114_vertex_list"
+    },
+    {
+      "symbol": "crazy_gadget_kumi_variant_models_and_motions_chunk_object_model_polygon_list!.data:0x13fa20",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_lbl_22_data_13FA20"
+    }
+  ]
+}

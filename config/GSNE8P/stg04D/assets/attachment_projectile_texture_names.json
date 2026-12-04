@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_attachment_bullet_assets_collision_shapes!.data:0xbd064",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_attachment_bullet_assets_collision_shapes"
+    },
+    {
+      "symbol": "white_jungle_chunk_motion_resources_signed_halfwords_2!.data:0xbcf40",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_white_jungle_chunk_motion_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "white_jungle_chunk_motion_resources_vertex_list_2!.data:0xbcf90",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_white_jungle_chunk_motion_resources_vertex_list_2"
+    },
+    {
+      "symbol": "white_jungle_chunk_motion_resources_signed_halfwords_1!.data:0xbcd6c",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_white_jungle_chunk_motion_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "white_jungle_chunk_motion_resources_vertex_list_1!.data:0xbce14",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_white_jungle_chunk_motion_resources_vertex_list_1"
+    }
+  ]
+}

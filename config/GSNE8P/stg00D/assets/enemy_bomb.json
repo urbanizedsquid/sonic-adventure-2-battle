@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_enemy_bomb_resource_payload!.data:0x500c8",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A18_A2_s16_E_E",
+      "name": "ASSET_shared_enemy_bomb_attachment_uv_program_records"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0x5013c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0x501cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0x5025c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    }
+  ]
+}

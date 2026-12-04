@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_blended_radius_chunk_float_value!.rodata:0x458",
+      "format": "asset:float:2",
+      "name": "ASSET_lbl_12_rodata_458"
+    }
+  ]
+}

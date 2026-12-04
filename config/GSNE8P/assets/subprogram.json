@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "bigBogyModule!.rodata:0x80174098",
+      "format": "asset:u8:13",
+      "name": "ASSET_bigBogyModule"
+    },
+    {
+      "symbol": "bigfootModule!.rodata:0x8017406c",
+      "format": "asset:u8:13",
+      "name": "ASSET_bigfootModule"
+    },
+    {
+      "symbol": "bssLog!.rodata:0x801740fc",
+      "format": "asset:u8:11",
+      "name": "ASSET_bssLog"
+    },
+    {
+      "symbol": "cameraArchive!.rodata:0x80174114",
+      "format": "asset:u8:15",
+      "name": "ASSET_cameraArchive"
+    },
+    {
+      "symbol": "cameraLine!.rodata:0x8017414c",
+      "format": "asset:u8:17",
+      "name": "ASSET_cameraLine"
+    },
+    {
+      "symbol": "cameraSet!.rodata:0x80174124",
+      "format": "asset:u8:17",
+      "name": "ASSET_cameraSet"
+    },
+    {
+      "symbol": "characterCameraSet!.rodata:0x80174138",
+      "format": "asset:u8:19",
+      "name": "ASSET_characterCameraSet"
+    },
+    {
+      "symbol": "demoFile!.rodata:0x8017404c",
+      "format": "asset:u8:15",
+      "name": "ASSET_demoFile"
+    },
+    {
+      "symbol": "flyingDogModule!.rodata:0x8017408c",
+      "format": "asset:u8:10",
+      "name": "ASSET_flyingDogModule"
+    },
+    {
+      "symbol": "golemEModule!.rodata:0x801740b4",
+      "format": "asset:u8:12",
+      "name": "ASSET_golemEModule"
+    },
+    {
+      "symbol": "golemModule!.rodata:0x801740a8",
+      "format": "asset:u8:11",
+      "name": "ASSET_golemModule"
+    },
+    {
+      "symbol": "heapLog!.rodata:0x80174108",
+      "format": "asset:u8:12",
+      "name": "ASSET_heapLog"
+    },
+    {
+      "symbol": "hotshotModule!.rodata:0x8017407c",
+      "format": "asset:u8:13",
+      "name": "ASSET_hotshotModule"
+    },
+    {
+      "symbol": "last1Module!.rodata:0x801740c0",
+      "format": "asset:u8:11",
+      "name": "ASSET_last1Module"
+    },
+    {
+      "symbol": "last2Module!.rodata:0x801740cc",
+      "format": "asset:u8:11",
+      "name": "ASSET_last2Module"
+    },
+    {
+      "symbol": "moduleLog!.rodata:0x801740f0",
+      "format": "asset:u8:11",
+      "name": "ASSET_moduleLog"
+    },
+    {
+      "symbol": "packedDemo!.rodata:0x8017405c",
+      "format": "asset:u8:15",
+      "name": "ASSET_packedDemo"
+    },
+    {
+      "symbol": "readResultLog!.rodata:0x801740d8",
+      "format": "asset:u8:22",
+      "name": "ASSET_readResultLog"
+    },
+    {
+      "symbol": "subprogram_chaomain_text!.rodata:0x80174040",
+      "format": "asset:u8:9",
+      "name": "ASSET_subprogram_chaomain_text"
+    }
+  ]
+}

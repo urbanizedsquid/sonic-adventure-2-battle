@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cri_video_convert_init_version_banner!.rodata:0x8017aaa8",
+      "format": "asset:u8:49",
+      "name": "ASSET_cri_video_convert_init_version_banner"
+    },
+    {
+      "symbol": "videoConversionChannelMaximum!.sdata2:0x803b1430",
+      "format": "asset:f32",
+      "name": "ASSET_videoConversionChannelMaximum"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+#include "assets/stg35D/monitor_texture_names.inc"
+
+char cannons_core_eggman_monitor_texture_names_bombfire_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_bombfire_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_10ring_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_10ring_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_1up_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_1up2_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up2_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_1up3_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up3_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_1up4_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up4_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_1up5_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up5_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_1up6_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up6_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_20ring_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_20ring_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_5ring_name[] = {
+ASSET_cannons_core_eggman_monitor_texture_names_itemp_5ring_name
+};
+char cannons_core_eggman_monitor_texture_names_itemp_barrier_name[] = "itemp_barrier";

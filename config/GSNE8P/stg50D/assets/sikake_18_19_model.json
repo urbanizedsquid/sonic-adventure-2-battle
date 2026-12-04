@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_sikake_18_19_model_polygons!.data:0x16a80",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_mad_space_2p_sikake_18_19_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_18_19_model_vertices!.data:0x16b50",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_mad_space_2p_sikake_18_19_model_vertices"
+    }
+  ]
+}

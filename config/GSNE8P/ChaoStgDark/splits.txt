@@ -1,0 +1,35 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgDark/auto_00_0000004C_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgDark/auto_00_00000C44_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgDark/auto_00_00000C90_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgDark/auto_00_00000CDC_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgDark/auto_00_00000D28_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgDark/auto_00_00000D74_text.c; complete allocated sections retained.
+
+chao/garden/dark/al_dark_garden.c:
+	.text       start:0x00000000 end:0x00000E40
+	.bss        start:0x00000000 end:0x00000004 align:8
+	.rodata     start:0x00000000 end:0x00000188 align:8
+	.data       start:0x00000000 end:0x000148E4 align:32

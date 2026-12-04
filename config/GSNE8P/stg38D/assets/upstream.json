@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFloatConstant_01!.rodata:0xf0",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFloatConstant_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFloatConstant_02!.rodata:0xf4",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFloatConstant_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFloatConstant_03!.rodata:0xf8",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFloatConstant_03"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFloatValue_01!.data:0x77710",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFloatValue_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFloatValue_02!.data:0x7771c",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFloatValue_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFloatValue_03!.data:0x77720",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFloatValue_03"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFloatValue_04!.data:0x77724",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFloatValue_04"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_01!.data:0x77714",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_02!.data:0x77718",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_03!.data:0x77728",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_03"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_04!.data:0x7772c",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_04"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_05!.data:0x77730",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_05"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_06!.data:0x77734",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_06"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_07!.data:0x77738",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_07"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamSignedWord_08!.data:0x7773c",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamSignedWord_08"
+    }
+  ]
+}

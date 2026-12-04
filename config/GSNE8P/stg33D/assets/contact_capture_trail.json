@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "KnucklesVsRougeContactCaptureTrailDoubleConstant_01!.rodata:0x1b0",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_KnucklesVsRougeContactCaptureTrailDoubleConstant_01"
+    },
+    {
+      "symbol": "KnucklesVsRougeContactCaptureTrailDoubleConstant_02!.rodata:0x1b8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_KnucklesVsRougeContactCaptureTrailDoubleConstant_02"
+    }
+  ]
+}

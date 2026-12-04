@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_materials_1!.data:0x7db7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_materials_1"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_materials_2!.data:0x7dbcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_materials_2"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_materials_3!.data:0x7dbd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_materials_3"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_materials_4!.data:0x7dbdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_materials_4"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_materials_5!.data:0x7dbe4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_materials_5"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_materials_6!.data:0x7dbec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_materials_6"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_chunk_model_polygon_list!.data:0x7cbd0",
+      "format": "asset:Sint16:272",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_meshes_1_display_list!.data:0x7dc00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_meshes_2_display_list!.data:0x7dc60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_meshes_3_display_list!.data:0x7dc80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_meshes_4_display_list!.data:0x7dca0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_meshes_5_display_list!.data:0x7dd40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_meshes_6_display_list!.data:0x7de20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_meshes_6_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_geometry_model_vertex_arrays_2_components!.data:0x7d7b4",
+      "format": "asset:Uint32:108",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_points!.data:0x7d2a4",
+      "format": "asset:NJS_POINT3:108",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_points"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_textures!.data:0x7d964",
+      "format": "asset:NJS_TEX:118",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_textures"
+    },
+    {
+      "symbol": "mission_street_miu_chunk_and_ginja_models_vertex_list!.data:0x7cdf0",
+      "format": "asset:CnkDiffuseStream65",
+      "name": "ASSET_mission_street_miu_chunk_and_ginja_models_vertex_list"
+    }
+  ]
+}

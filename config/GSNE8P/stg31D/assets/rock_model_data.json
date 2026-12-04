@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_rock_model_04_opaque_mesh_sets_display_list!.data:0x7ac40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_rock_model_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_rock_model_materials_02!.data:0x7a7c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_rock_model_materials_02"
+    },
+    {
+      "symbol": "green_hill_rock_model_materials_03!.data:0x7abe8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_rock_model_materials_03"
+    },
+    {
+      "symbol": "green_hill_rock_model_01_opaque_mesh_sets_display_list!.data:0x79c20",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_green_hill_rock_model_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_rock_model_02_transparent_mesh_sets_display_list!.data:0x7a240",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_hill_rock_model_02_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_rock_model_02_vertex_arrays_colors_01!.data:0x7a018",
+      "format": "asset:Uint32:41",
+      "name": "ASSET_green_hill_rock_model_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_rock_model_03_opaque_mesh_sets_display_list!.data:0x7a820",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_hill_rock_model_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_rock_model_03_vertex_arrays_colors_01!.data:0x7a5cc",
+      "format": "asset:Uint32:43",
+      "name": "ASSET_green_hill_rock_model_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_rock_model_04_vertex_arrays_colors_01!.data:0x7aab4",
+      "format": "asset:Uint32:23",
+      "name": "ASSET_green_hill_rock_model_04_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_rock_model_materials_01!.data:0x7a1f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_rock_model_materials_01"
+    },
+    {
+      "symbol": "green_hill_rock_model_positions_01!.data:0x79e2c",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_green_hill_rock_model_positions_01"
+    },
+    {
+      "symbol": "green_hill_rock_model_positions_02!.data:0x7a3c8",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_green_hill_rock_model_positions_02"
+    },
+    {
+      "symbol": "green_hill_rock_model_positions_03!.data:0x7a9a0",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_green_hill_rock_model_positions_03"
+    },
+    {
+      "symbol": "green_hill_rock_model_uvs_01!.data:0x7a0bc",
+      "format": "asset:NJS_TEX:61",
+      "name": "ASSET_green_hill_rock_model_uvs_01"
+    },
+    {
+      "symbol": "green_hill_rock_model_uvs_02!.data:0x7a678",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_green_hill_rock_model_uvs_02"
+    },
+    {
+      "symbol": "green_hill_rock_model_uvs_03!.data:0x7ab10",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_green_hill_rock_model_uvs_03"
+    }
+  ]
+}

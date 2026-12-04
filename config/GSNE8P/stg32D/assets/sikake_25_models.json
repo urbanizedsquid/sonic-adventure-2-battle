@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_display_collision_collision_shapes_copy!.data:0xa1530",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_chunk_display_collision_collision_shapes_copy"
+    },
+    {
+      "symbol": "stg32_sikake_46_128_name!.data:0xa1590",
+      "format": "asset:u8:14",
+      "name": "ASSET_stg32_sikake_46_128_name"
+    }
+  ]
+}

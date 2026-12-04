@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_dgg0215_model_polygons!.data:0x6da48",
+      "format": "asset:Sint16:286",
+      "name": "ASSET_cannons_core_sonic_dgg0215_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_dgg0215_vertices!.data:0x6dc84",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_cannons_core_sonic_dgg0215_vertices"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_chain_enemy_geometry_motion_polygons_01!.data:0xc907c",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_mad_space_chain_enemy_geometry_motion_polygons_01"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_alternate_model_vertices!.data:0xc8cc0",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_mad_space_chain_enemy_alternate_model_vertices"
+    }
+  ]
+}

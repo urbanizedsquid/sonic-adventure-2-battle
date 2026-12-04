@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_01!.data:0x1cc20",
+      "format": "asset:Fields_R_f32_f32_f32_E:2",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_01"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_02!.data:0x1cc38",
+      "format": "asset:Fields_R_f32_f32_f32_E:2",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_02"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_03!.data:0x1cc50",
+      "format": "asset:Fields_R_f32_f32_f32_E:1",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_03"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_04!.data:0x1cc5c",
+      "format": "asset:Fields_R_f32_f32_f32_E:1",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_04"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_05!.data:0x1cc68",
+      "format": "asset:Fields_R_f32_f32_f32_E:3",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_05"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_06!.data:0x1cc8c",
+      "format": "asset:Fields_R_f32_f32_f32_E:3",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_06"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_07!.data:0x1ccb0",
+      "format": "asset:Fields_R_f32_f32_f32_E:1",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_07"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_08!.data:0x1ccbc",
+      "format": "asset:Fields_R_f32_f32_f32_E:2",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_08"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_09!.data:0x1ccd4",
+      "format": "asset:Fields_R_f32_f32_f32_E:2",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_09"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceRoutingRaceWaterIntervalValues_10!.data:0x1ccec",
+      "format": "asset:Fields_R_f32_f32_f32_E:4",
+      "name": "ASSET_ChaostgraceAlRaceRoutingRaceWaterIntervalValues_10"
+    }
+  ]
+}

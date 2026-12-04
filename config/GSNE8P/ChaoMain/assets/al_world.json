@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alWorldPreviousPlayerMode!.data:0x99118",
+      "format": "asset:s32:2",
+      "name": "ASSET_alWorldPreviousPlayerMode"
+    }
+  ]
+}

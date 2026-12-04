@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_mesh_materials_03!.data:0x8944",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_mesh_materials_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_materials!.data:0x8b7c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_mesh_materials!.data:0x88e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_mesh_materials_01!.data:0x8934",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_mesh_materials_02!.data:0x893c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_mesh_materials_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_polygons!.data:0x8d9c",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_mesh_sets_polygon_indices!.data:0x8b90",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_vertices!.data:0x8dec",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_colors_01!.data:0x8638",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_colors_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_display_list!.data:0x8960",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_display_list_01!.data:0x8a40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_display_list_02!.data:0x8a60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_display_list_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_display_list_03!.data:0x8ac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_display_list_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_normals!.data:0x8c84",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_normals"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_positions_01!.data:0x82cc",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_positions_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_positions_02!.data:0x8bdc",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_positions_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mine_loco_models_uvs_02!.data:0x875c",
+      "format": "asset:NJS_TEX:82",
+      "name": "ASSET_aquatic_mine_2p_mine_loco_models_uvs_02"
+    }
+  ]
+}

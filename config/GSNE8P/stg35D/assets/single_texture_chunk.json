@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_mobile_land_animated_chunk_model_polygons!.data:0x81d54",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_35_data_81D54"
+    },
+    {
+      "symbol": "cannons_core_eggman_single_texture_chunk_model_vertex_commands!.data:0x81dbc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_eggman_single_texture_chunk_model_vertex_commands"
+    }
+  ]
+}

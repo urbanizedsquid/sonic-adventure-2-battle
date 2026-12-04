@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_swing_bar_camera_vertical_amplitude!.data:0x888a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_888A4"
+    },
+    {
+      "symbol": "radical_highway_swing_bar_camera_horizontal_radius!.data:0x888a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_888A0"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_float_value!.data:0x466a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_11_data_466A4"
+    },
+    {
+      "symbol": "iron_gate_secondary_object_46640_harmonic_term_records!.data:0x46684",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_iron_gate_secondary_object_46640_harmonic_term_records"
+    }
+  ]
+}

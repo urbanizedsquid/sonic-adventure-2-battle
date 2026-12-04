@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0x84a44",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "weapons_bed_2p_angle_keys!.data:0x84c6c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_angle_keys"
+    },
+    {
+      "symbol": "weapons_bed_2p_motion_keys!.data:0x84c9c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_weapons_bed_2p_motion_keys"
+    },
+    {
+      "symbol": "weapons_bed_2p_kumi_enemy_chunk_object_01_child_model_vertex_list!.data:0x84b00",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_lbl_15_data_84B00"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0x84120",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0x83200",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0x83928",
+      "format": "asset:Sint16:171",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0x83c5c",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_4_model_vertex_list!.data:0x834dc",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lbl_15_data_834DC"
+    },
+    {
+      "symbol": "weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_3_model_vertex_list!.data:0x83a80",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_15_data_83A80"
+    },
+    {
+      "symbol": "weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_2_model_vertex_list!.data:0x83e84",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_15_data_83E84"
+    },
+    {
+      "symbol": "weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_model_vertex_list!.data:0x84550",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_lbl_15_data_84550"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "title_aquatic_mine_name!.data:0xc0c",
+      "format": "asset:u8:13",
+      "name": "ASSET_title_aquatic_mine_name"
+    },
+    {
+      "symbol": "title_death_chamber_name!.data:0xc1c",
+      "format": "asset:u8:14",
+      "name": "ASSET_title_death_chamber_name"
+    },
+    {
+      "symbol": "title_dry_lagoon_name!.data:0xcbc",
+      "format": "asset:u8:11",
+      "name": "ASSET_title_dry_lagoon_name"
+    },
+    {
+      "symbol": "title_egg_quarter_name!.data:0xcc8",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_egg_quarter_name"
+    },
+    {
+      "symbol": "title_flying_dog_name!.data:0xce4",
+      "format": "asset:u8:11",
+      "name": "ASSET_title_flying_dog_name"
+    },
+    {
+      "symbol": "title_king_boom_boo_name!.data:0xc2c",
+      "format": "asset:u8:14",
+      "name": "ASSET_title_king_boom_boo_name"
+    },
+    {
+      "symbol": "title_knuckles_test_name!.data:0xbe0",
+      "format": "asset:u8:14",
+      "name": "ASSET_title_knuckles_test_name"
+    },
+    {
+      "symbol": "title_knuckles_vs_rouge_name!.data:0xc48",
+      "format": "asset:u8:18",
+      "name": "ASSET_title_knuckles_vs_rouge_name"
+    },
+    {
+      "symbol": "title_mad_space_name!.data:0xcfc",
+      "format": "asset:u8:10",
+      "name": "ASSET_title_mad_space_name"
+    },
+    {
+      "symbol": "title_meteor_herd_name!.data:0xc3c",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_meteor_herd_name"
+    },
+    {
+      "symbol": "title_pumpkin_hill_name!.data:0xbfc",
+      "format": "asset:u8:13",
+      "name": "ASSET_title_pumpkin_hill_name"
+    },
+    {
+      "symbol": "title_route_280_name!.data:0xcf0",
+      "format": "asset:u8:10",
+      "name": "ASSET_title_route_280_name"
+    },
+    {
+      "symbol": "title_security_hall_name!.data:0xcd4",
+      "format": "asset:u8:14",
+      "name": "ASSET_title_security_hall_name"
+    },
+    {
+      "symbol": "title_wild_canyon_name!.data:0xbf0",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_wild_canyon_name"
+    },
+    {
+      "symbol": "title_character_choices_integer_value!.data:0xbb0",
+      "format": "asset:int:12",
+      "name": "ASSET_lbl_1_data_BB0"
+    },
+    {
+      "symbol": "title_character_choices_integer_value_2!.data:0xc8c",
+      "format": "asset:int:12",
+      "name": "ASSET_lbl_1_data_C8C"
+    }
+  ]
+}

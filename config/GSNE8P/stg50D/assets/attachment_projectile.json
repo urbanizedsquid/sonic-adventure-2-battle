@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0x77b88",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "mad_space_2p_attachment_gc_flight_model_polygons!.data:0x76e4c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_50_data_76E4C"
+    },
+    {
+      "symbol": "mad_space_2p_attachment_gc_collapse_model_polygons!.data:0x7708c",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_50_data_7708C"
+    },
+    {
+      "symbol": "mad_space_2p_attachment_gc_attached_model_polygons!.data:0x775f8",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_50_data_775F8"
+    },
+    {
+      "symbol": "mad_space_2p_attachment_projectile_vertices_01!.data:0x76f78",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_mad_space_2p_attachment_projectile_vertices_01"
+    },
+    {
+      "symbol": "mad_space_2p_attachment_projectile_vertices_02!.data:0x772d4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_mad_space_2p_attachment_projectile_vertices_02"
+    },
+    {
+      "symbol": "mad_space_2p_attachment_projectile_vertices_03!.data:0x778c4",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_mad_space_2p_attachment_projectile_vertices_03"
+    }
+  ]
+}

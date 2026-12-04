@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "chaoMessageWindowPromptBottomOffset!.rodata:0x6210",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6210"
+    },
+    {
+      "symbol": "chaoMessageWindowPromptRectangleHalfWidth!.rodata:0x6214",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6214"
+    },
+    {
+      "symbol": "message_window_geometry_float_zero!.rodata:0x6218",
+      "format": "asset:f32",
+      "name": "ASSET_message_window_geometry_float_zero"
+    }
+  ]
+}

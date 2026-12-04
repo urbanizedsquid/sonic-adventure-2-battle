@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreTailsE1000EnemyFloatValues_01!.rodata:0x1d00",
+      "format": "asset:float:1",
+      "name": "ASSET_CannonsCoreTailsE1000EnemyFloatValues_01"
+    },
+    {
+      "symbol": "CannonsCoreTailsE1000EnemyFloatValues_02!.rodata:0x1d30",
+      "format": "asset:float:2",
+      "name": "ASSET_CannonsCoreTailsE1000EnemyFloatValues_02"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "nswAdxLogoArchive!.data:0x3b50",
+      "format": "asset:u8:8",
+      "name": "ASSET_nswAdxLogoArchive"
+    },
+    {
+      "symbol": "nswAdxLogoTaskName!.data:0x3b58",
+      "format": "asset:u8:18",
+      "name": "ASSET_nswAdxLogoTaskName"
+    },
+    {
+      "symbol": "nswComingSoonArchive!.data:0x3830",
+      "format": "asset:u8:7",
+      "name": "ASSET_nswComingSoonArchive"
+    },
+    {
+      "symbol": "nswComingSoonTaskName!.data:0x3838",
+      "format": "asset:u8:21",
+      "name": "ASSET_nswComingSoonTaskName"
+    }
+  ]
+}

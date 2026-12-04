@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_textured_ground_enemy_model_02_vertices!.data:0x108e14",
+      "format": "asset:Fields_R_u32_u16_u16_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_ground_enemy_models_mesh_02_cnk_normal_vertex_list28"
+    },
+    {
+      "symbol": "death_chamber_2p_textured_ground_enemy_chunk_object_02_child_object_model_vertex_stream!.data:0x108af8",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_ground_enemy_models_mesh_02_model_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_textured_ground_enemy_chunk_model_02_polygon_commands!.data:0x108ca4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_ground_enemy_models_mesh_02_signed_short_values"
+    }
+  ]
+}

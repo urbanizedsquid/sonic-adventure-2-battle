@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0xef454",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0xef458",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    }
+  ]
+}

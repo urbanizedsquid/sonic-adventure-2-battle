@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_background_model_byte_stream_01!.data:0x17ad00",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_background_model_byte_stream_01"
+    },
+    {
+      "symbol": "short_city_2p_background_model_byte_stream_02!.data:0x17ade0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_short_city_2p_background_model_byte_stream_02"
+    },
+    {
+      "symbol": "short_city_2p_background_model_byte_stream_03!.data:0x17afa0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_city_2p_background_model_byte_stream_03"
+    }
+  ]
+}

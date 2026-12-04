@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x88f14",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x88f18",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "cannons_core_tails_sikake_31_model_collision_shapes_01!.data:0x88cdc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_tails_sikake_31_model_collision_shapes_02!.data:0x88dcc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_tails_kd_door_fragment_scale!.data:0x88ebc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_88EBC"
+    },
+    {
+      "symbol": "cannons_core_tails_kd_door_fragment_spread!.data:0x88ec0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_88EC0"
+    },
+    {
+      "symbol": "cannons_core_tails_kd_door_fragment_velocity!.data:0x88ec4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_88EC4"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x88f1c",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_float_value_04"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x88f20",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_float_value_05"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x88f24",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_float_value_06"
+    },
+    {
+      "symbol": "cannons_core_tails_sikake_31_model_harmonic_term_values_01!.data:0x88c94",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_harmonic_term_values_01"
+    },
+    {
+      "symbol": "cannons_core_tails_sikake_31_model_harmonic_term_values_02!.data:0x88cac",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_harmonic_term_values_02"
+    },
+    {
+      "symbol": "cannons_core_tails_sikake_31_model_harmonic_term_values_03!.data:0x88cc4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_cannons_core_tails_sikake_31_model_harmonic_term_values_03"
+    }
+  ]
+}

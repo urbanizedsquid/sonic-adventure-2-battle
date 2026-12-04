@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_demo_menu_texture_bank_texture_animation_values!.data:0x20422c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:23",
+      "name": "ASSET_advertise_demo_menu_texture_bank_texture_animation_values"
+    },
+    {
+      "symbol": "Tgs1pbarOffTextureName!.data:0x203e70",
+      "format": "asset:u8:29",
+      "name": "ASSET_Tgs1pbarOffTextureName"
+    },
+    {
+      "symbol": "Tgs1pbarOnTextureName!.data:0x203e90",
+      "format": "asset:u8:29",
+      "name": "ASSET_Tgs1pbarOnTextureName"
+    },
+    {
+      "symbol": "Tgs2pbarOffTextureName!.data:0x203eb0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Tgs2pbarOffTextureName"
+    },
+    {
+      "symbol": "Tgs2pbarOnTextureName!.data:0x203ed0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Tgs2pbarOnTextureName"
+    },
+    {
+      "symbol": "TgsBackgATextureName!.data:0x203ef0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsBackgATextureName"
+    },
+    {
+      "symbol": "TgsBackgBTextureName!.data:0x203f10",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsBackgBTextureName"
+    },
+    {
+      "symbol": "TgsBackgCTextureName!.data:0x203f30",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsBackgCTextureName"
+    },
+    {
+      "symbol": "TgsBackgDTextureName!.data:0x203f50",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsBackgDTextureName"
+    },
+    {
+      "symbol": "TgsBackgETextureName!.data:0x203f70",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsBackgETextureName"
+    },
+    {
+      "symbol": "TgsBackgFTextureName!.data:0x203f90",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsBackgFTextureName"
+    },
+    {
+      "symbol": "TgsComingsoonATextureName!.data:0x203fb0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonATextureName"
+    },
+    {
+      "symbol": "TgsComingsoonBTextureName!.data:0x203fd0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonBTextureName"
+    },
+    {
+      "symbol": "TgsComingsoonCTextureName!.data:0x203ff0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonCTextureName"
+    },
+    {
+      "symbol": "TgsComingsoonDTextureName!.data:0x204010",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonDTextureName"
+    },
+    {
+      "symbol": "TgsComingsoonETextureName!.data:0x204030",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonETextureName"
+    },
+    {
+      "symbol": "TgsComingsoonFTextureName!.data:0x204050",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonFTextureName"
+    },
+    {
+      "symbol": "TgsComingsoonGTextureName!.data:0x204070",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonGTextureName"
+    },
+    {
+      "symbol": "TgsComingsoonHTextureName!.data:0x204090",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsComingsoonHTextureName"
+    },
+    {
+      "symbol": "TgsLogoATextureName!.data:0x2040b0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsLogoATextureName"
+    },
+    {
+      "symbol": "TgsLogoBTextureName!.data:0x2040d0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsLogoBTextureName"
+    },
+    {
+      "symbol": "TgsPreviewTextureName!.data:0x2040f0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TgsPreviewTextureName"
+    },
+    {
+      "symbol": "advertise_demo_menu_texture_bank_texture_names_texture_name!.data:0x203e30",
+      "format": "asset:u8:29",
+      "name": "ASSET_advertise_demo_menu_texture_bank_texture_names_texture_name"
+    }
+  ]
+}

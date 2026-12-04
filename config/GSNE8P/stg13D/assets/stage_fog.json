@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "FogGCExecutorName!.data:0x20e8d8",
+      "format": "asset:u8:12",
+      "name": "ASSET_FogGCExecutorName"
+    },
+    {
+      "symbol": "FogManagerTaskName!.data:0x20e8e4",
+      "format": "asset:u8:15",
+      "name": "ASSET_FogManagerTaskName"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0x20e8c0",
+      "format": "asset:u32:6",
+      "name": "ASSET_FogGCDensityModes"
+    }
+  ]
+}

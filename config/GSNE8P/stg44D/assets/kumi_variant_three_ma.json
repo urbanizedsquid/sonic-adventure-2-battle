@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_kumi_variant_three_linked_mesh_model_polygons!.data:0xe73a4",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_mad_space_kumi_variant_three_linked_mesh_model_polygons"
+    },
+    {
+      "symbol": "mad_space_kumi_variant_three_main_models_vertices!.data:0xe7108",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_kumi_variant_three_main_models_vertices"
+    }
+  ]
+}

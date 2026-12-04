@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "KinderDoorLabelExpandedRectDeltas!.rodata:0x1174",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_KinderDoorLabelExpandedRectDeltas"
+    },
+    {
+      "symbol": "KinderDoorLabelExpandedRects!.rodata:0x1144",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_KinderDoorLabelExpandedRects"
+    },
+    {
+      "symbol": "KinderDoorLabelOpeningRectDeltas!.rodata:0x1124",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:2",
+      "name": "ASSET_KinderDoorLabelOpeningRectDeltas"
+    },
+    {
+      "symbol": "KinderDoorLabelOpeningRects!.rodata:0x1104",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:2",
+      "name": "ASSET_KinderDoorLabelOpeningRects"
+    },
+    {
+      "symbol": "KinderEntryPanelBodyRects!.rodata:0x12e4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:9",
+      "name": "ASSET_KinderEntryPanelBodyRects"
+    },
+    {
+      "symbol": "KinderEntryPanelFrameRects!.rodata:0x11a4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:20",
+      "name": "ASSET_KinderEntryPanelFrameRects"
+    },
+    {
+      "symbol": "KinderHallDoorLabels!.rodata:0x10cc",
+      "format": "asset:Fields_R_s32_u32_E:7",
+      "name": "ASSET_KinderHallDoorLabels"
+    },
+    {
+      "symbol": "KinderHallDoors!.rodata:0x1024",
+      "format": "asset:Fields_R_s32_s32_s32_R_f32_f32_f32_E_s32_E:6",
+      "name": "ASSET_KinderHallDoors"
+    },
+    {
+      "symbol": "KinderHallSpawnPoints!.rodata:0xfd0",
+      "format": "asset:Fields_R_f32_f32_s32_E:7",
+      "name": "ASSET_KinderHallSpawnPoints"
+    }
+  ]
+}

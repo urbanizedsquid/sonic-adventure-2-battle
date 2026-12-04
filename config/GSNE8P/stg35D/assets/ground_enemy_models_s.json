@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_01!.data:0x107860",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_02_model_polygon_commands!.data:0x107afc",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_02!.data:0x107c30",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_03_model_polygon_commands!.data:0x107ecc",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_03!.data:0x108140",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_04_model_polygon_commands!.data:0x1084fc",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_04!.data:0x108610",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_05_model_polygon_commands!.data:0x1087ec",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_05!.data:0x1088f4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_05"
+    },
+    {
+      "symbol": "textured_ground_enemy_chunk_model_03_polygon_commands!.data:0x108ad0",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_textured_ground_enemy_chunk_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_06!.data:0x108c40",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_float_keys_01!.data:0x108f3c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_secondary_float_keys_02!.data:0x108f5c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_secondary_float_keys_02"
+    }
+  ]
+}

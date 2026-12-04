@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "FogGCExecutorName!.data:0x15f98",
+      "format": "asset:u8:12",
+      "name": "ASSET_FogGCExecutorName"
+    },
+    {
+      "symbol": "FogManagerTaskName!.data:0x15fa4",
+      "format": "asset:u8:15",
+      "name": "ASSET_FogManagerTaskName"
+    },
+    {
+      "symbol": "WorldItemIconVertices!.data:0x15e74",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_WorldItemIconVertices"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0x15f80",
+      "format": "asset:u32:6",
+      "name": "ASSET_FogGCDensityModes"
+    },
+    {
+      "symbol": "HUDItemIconTasks!.data:0x15ed4",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_HUDItemIconTasks"
+    }
+  ]
+}

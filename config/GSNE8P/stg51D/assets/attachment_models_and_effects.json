@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0x7dfa8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "deck_race_bullet_gc_model_polygons!.data:0x7e084",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_51_data_7E084"
+    },
+    {
+      "symbol": "short_deck_2p_attachment_models_and_effects_vertices!.data:0x7e12c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_short_deck_2p_attachment_models_and_effects_vertices"
+    }
+  ]
+}

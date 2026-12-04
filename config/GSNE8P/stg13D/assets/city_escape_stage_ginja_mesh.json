@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_swing_launcher_light_records!.data:0x13b234",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_shared_swing_launcher_light_records"
+    }
+  ]
+}

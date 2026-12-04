@@ -1,0 +1,359 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_sdk_scene_vertices!.data:0xb3ef4",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_meteor_herd_sdk_scene_vertices"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model4_polygon_commands!.data:0xab2ac",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_32_data_AB2AC"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_01!.data:0xab578",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model5_polygon_commands!.data:0xab91c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lbl_32_data_AB91C"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_02!.data:0xabe0c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model6_polygon_commands!.data:0xac378",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_32_data_AC378"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_03!.data:0xac648",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_03"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model0_polygon_commands!.data:0xacacc",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_lbl_32_data_ACACC"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_04!.data:0xacfd0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_04"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model1_polygon_commands!.data:0xad554",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_32_data_AD554"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_05!.data:0xad708",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_05"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model2_polygon_commands!.data:0xad9bc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_lbl_32_data_AD9BC"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_06!.data:0xadd60",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_06"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model3_polygon_commands!.data:0xae284",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_32_data_AE284"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_07!.data:0xae554",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_07"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model7_polygon_commands!.data:0xae9d8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_32_data_AE9D8"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_08!.data:0xaeaa4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_08"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model8_polygon_commands!.data:0xaec20",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_32_data_AEC20"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_09!.data:0xaed5c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_09"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model9_polygon_commands!.data:0xaef80",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_32_data_AEF80"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_10!.data:0xaf0c8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_10"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model10_polygon_commands!.data:0xaf2ec",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_32_data_AF2EC"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_11!.data:0xaf3b8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_11"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model11_polygon_commands!.data:0xaf534",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_32_data_AF534"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_12!.data:0xaf7f8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_12"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model12_polygon_commands!.data:0xafc74",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_32_data_AFC74"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_13!.data:0xafce8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_13"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model13_polygon_commands!.data:0xafdd4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_32_data_AFDD4"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_14!.data:0xafe48",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_14"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model14_polygon_commands!.data:0xaff34",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_32_data_AFF34"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_15!.data:0xb01f8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_15"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model15_polygon_commands!.data:0xb0674",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_32_data_B0674"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_16!.data:0xb06f8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_16"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model16_polygon_commands!.data:0xb0874",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_32_data_B0874"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_17!.data:0xb0a14",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_17"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model17_polygon_commands!.data:0xb0c50",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_32_data_B0C50"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_18!.data:0xb0fcc",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_18"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model18_polygon_commands!.data:0xb1430",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_32_data_B1430"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_19!.data:0xb14fc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_19"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model19_polygon_commands!.data:0xb1678",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_32_data_B1678"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_20!.data:0xb17b4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_20"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model20_polygon_commands!.data:0xb19d8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_32_data_B19D8"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_21!.data:0xb1b20",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_21"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model21_polygon_commands!.data:0xb1d44",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_32_data_B1D44"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_22!.data:0xb1e10",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_22"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model22_polygon_commands!.data:0xb1f8c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_32_data_B1F8C"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_23!.data:0xb2250",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_23"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model23_polygon_commands!.data:0xb26cc",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_32_data_B26CC"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_24!.data:0xb2990",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_24"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model24_polygon_commands!.data:0xb2e0c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_32_data_B2E0C"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_25!.data:0xb2e80",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_25"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model25_polygon_commands!.data:0xb2f6c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_32_data_B2F6C"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_26!.data:0xb2fe0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_26"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model26_polygon_commands!.data:0xb30cc",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_32_data_B30CC"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_27!.data:0xb3150",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_27"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model27_polygon_commands!.data:0xb32cc",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_32_data_B32CC"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_28!.data:0xb346c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_28"
+    },
+    {
+      "symbol": "meteor_herd_path_enemy_damage_model28_polygon_commands!.data:0xb36a8",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_32_data_B36A8"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_vertex_commands_29!.data:0xb3a24",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_meteor_herd_sdk_scene_vertex_commands_29"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_model_polygon_commands!.data:0xb3e88",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_meteor_herd_sdk_scene_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_01!.data:0xb3fc8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_01"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_02!.data:0xb4044",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_02"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_03!.data:0xb4094",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_03"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_04!.data:0xb40e4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_04"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_05!.data:0xb4190",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_05"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_06!.data:0xb422c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_06"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_07!.data:0xb426c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_07"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_08!.data:0xb42ac",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_08"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_09!.data:0xb43a8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_09"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_10!.data:0xb43e8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_10"
+    },
+    {
+      "symbol": "meteor_herd_sdk_scene_float_keys_11!.data:0xb4428",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_meteor_herd_sdk_scene_float_keys_11"
+    }
+  ]
+}

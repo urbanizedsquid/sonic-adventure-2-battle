@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_kyoko_texture_and_motion_resources_motion_node_0_position_keys!.data:0xd9b94",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_kyoko_texture_and_motion_resources_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "iron_gate_kyoko_texture_and_motion_resources_motion_node_3_position_keys!.data:0xd9bb4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_kyoko_texture_and_motion_resources_motion_node_3_position_keys"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_33!.data:0x96a08",
+      "format": "asset:Sint16:432",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_33"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_35!.data:0x96d68",
+      "format": "asset:CnkDiffuseStream88",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_35"
+    }
+  ]
+}

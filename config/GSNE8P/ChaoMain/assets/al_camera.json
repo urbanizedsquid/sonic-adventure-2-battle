@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoCameraManagerTaskName!.rodata:0x118",
+      "format": "asset:u8:28",
+      "name": "ASSET_ChaoCameraManagerTaskName"
+    },
+    {
+      "symbol": "ChaoCameraTuning!.data:0x800",
+      "format": "asset:f32",
+      "name": "ASSET_ChaoCameraTuning"
+    },
+    {
+      "symbol": "ChaoNormalCameraTaskName!.rodata:0x13c",
+      "format": "asset:u8:24",
+      "name": "ASSET_ChaoNormalCameraTaskName"
+    },
+    {
+      "symbol": "ChaoCameraEggmanTargetOffsetY!.rodata:0x160",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_160"
+    },
+    {
+      "symbol": "al_camera_float_zero!.rodata:0x134",
+      "format": "asset:f32",
+      "name": "ASSET_al_camera_float_zero"
+    },
+    {
+      "symbol": "ChaoCameraEggmanPositionOffsetY!.rodata:0x168",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_168"
+    },
+    {
+      "symbol": "ChaoCameraDefaultTreeTargetOffsetY!.rodata:0x158",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_158"
+    },
+    {
+      "symbol": "ChaoCameraEggmanTreeTargetOffsetY!.rodata:0x164",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_164"
+    },
+    {
+      "symbol": "ChaoCameraDefaultTargetOffsetY!.rodata:0x154",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_154"
+    },
+    {
+      "symbol": "ChaoCameraDefaultPositionOffsetY!.rodata:0x15c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_15C"
+    },
+    {
+      "symbol": "ChaoCameraCollisionBottom!.rodata:0x170",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_170"
+    },
+    {
+      "symbol": "al_create_normal_camera_task_float_one!.rodata:0x16c",
+      "format": "asset:f32",
+      "name": "ASSET_al_create_normal_camera_task_float_one"
+    },
+    {
+      "symbol": "ChaoCameraStopStepThreshold!.rodata:0x1a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_1A4"
+    },
+    {
+      "symbol": "ChaoCameraPositionRatioRiseStep!.rodata:0x198",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_198"
+    },
+    {
+      "symbol": "ChaoCameraWallPositionRatio!.rodata:0x190",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_190"
+    },
+    {
+      "symbol": "ChaoCameraObjectTargetRatio!.rodata:0x174",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_174"
+    },
+    {
+      "symbol": "ChaoCameraOdekakePositionRatio!.rodata:0x194",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_194"
+    },
+    {
+      "symbol": "ChaoCameraGroundedDescentScale!.rodata:0x1a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_1A0"
+    },
+    {
+      "symbol": "ChaoCameraPlayerTargetVerticalRatio!.rodata:0x17c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_17C"
+    },
+    {
+      "symbol": "ChaoCameraPlayerTargetHorizontalRatio!.rodata:0x178",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_178"
+    },
+    {
+      "symbol": "ChaoCameraOdekakePositionOffsetY!.rodata:0x18c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_18C"
+    },
+    {
+      "symbol": "ChaoCameraDestinationPanelPositionOffsetY!.rodata:0x184",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_184"
+    },
+    {
+      "symbol": "ChaoCameraGroundedDescentThreshold!.rodata:0x19c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_19C"
+    },
+    {
+      "symbol": "ChaoCameraOdekakeOrbitRadius!.rodata:0x188",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_188"
+    },
+    {
+      "symbol": "ChaoCameraDestinationPanelOrbitRadius!.rodata:0x180",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_180"
+    },
+    {
+      "symbol": "chaoFallbackCameraTargetZ!.rodata:0x138",
+      "format": "asset:f32",
+      "name": "ASSET_chaoFallbackCameraTargetZ"
+    },
+    {
+      "symbol": "colli_info_alcam!.rodata:0xb8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_colli_info_alcam"
+    }
+  ]
+}

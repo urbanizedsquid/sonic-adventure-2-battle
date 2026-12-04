@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_hint_box_model_polygons!.data:0x16b13c",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_metal_harbor_hint_box_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_hint_box_model_vertices!.data:0x16b69c",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_metal_harbor_hint_box_model_vertices"
+    }
+  ]
+}

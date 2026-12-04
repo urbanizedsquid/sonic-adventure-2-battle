@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "AlItemIconTaskExecTaskName!.rodata:0x1ce0",
+      "format": "asset:u8:19",
+      "name": "ASSET_AlItemIconTaskExecTaskName"
+    },
+    {
+      "symbol": "alBlackMarketCategory16Items!.rodata:0x1c20",
+      "format": "asset:Fields_R_s32_s32_s16_s16_s16_Z2_E:3",
+      "name": "ASSET_alBlackMarketCategory16Items"
+    },
+    {
+      "symbol": "alBlackMarketEggItems!.rodata:0x1090",
+      "format": "asset:Fields_R_s32_s32_s16_s16_s16_Z2_E:69",
+      "name": "ASSET_alBlackMarketEggItems"
+    },
+    {
+      "symbol": "alBlackMarketFruitItems!.rodata:0x1550",
+      "format": "asset:Fields_R_s32_s32_s16_s16_s16_Z2_E:24",
+      "name": "ASSET_alBlackMarketFruitItems"
+    },
+    {
+      "symbol": "alBlackMarketMaskItems!.rodata:0x16d0",
+      "format": "asset:Fields_R_s32_s32_s16_s16_s16_Z2_E:85",
+      "name": "ASSET_alBlackMarketMaskItems"
+    },
+    {
+      "symbol": "alBlackMarketSeedItems!.rodata:0x14e0",
+      "format": "asset:Fields_R_s32_s32_s16_s16_s16_Z2_E:7",
+      "name": "ASSET_alBlackMarketSeedItems"
+    },
+    {
+      "symbol": "chaoItemIconScreenYFlipBase!.rodata:0x1cfc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_1CFC"
+    },
+    {
+      "symbol": "al_draw_item_icons_float_one!.rodata:0x1cf8",
+      "format": "asset:f32",
+      "name": "ASSET_al_draw_item_icons_float_one"
+    },
+    {
+      "symbol": "al_item_shop_catalog_float_zero!.rodata:0x1cf4",
+      "format": "asset:f32",
+      "name": "ASSET_al_item_shop_catalog_float_zero"
+    }
+  ]
+}

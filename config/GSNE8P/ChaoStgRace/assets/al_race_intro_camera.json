@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "RaceIntroCameraEyePoints!.data:0x1cbc0",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_RaceIntroCameraEyePoints"
+    },
+    {
+      "symbol": "RaceIntroCameraLongPanEndEye!.data:0x1cc08",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_RaceIntroCameraLongPanEndEye"
+    },
+    {
+      "symbol": "RaceIntroCameraLongPanEndTarget!.data:0x1cc14",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_RaceIntroCameraLongPanEndTarget"
+    },
+    {
+      "symbol": "RaceIntroCameraShortPanEndEye!.data:0x1cbf0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_RaceIntroCameraShortPanEndEye"
+    },
+    {
+      "symbol": "RaceIntroCameraShortPanEndTarget!.data:0x1cbfc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_RaceIntroCameraShortPanEndTarget"
+    },
+    {
+      "symbol": "RaceIntroCameraTargetPoints!.data:0x1cbd8",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_RaceIntroCameraTargetPoints"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_sikake_02_texture_names_collision_shapes!.data:0x864a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_green_hill_sikake_02_texture_names_collision_shapes"
+    },
+    {
+      "symbol": "green_hill_sikake_02_texture_names_speed_pad_uvkeys!.data:0x8643c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_R_s16_s16_E_E",
+      "name": "ASSET_green_hill_sikake_02_texture_names_speed_pad_uvkeys"
+    },
+    {
+      "symbol": "green_hill_sikake_02_texture_names_01_vertices!.data:0x85f58",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_green_hill_sikake_02_texture_names_01_vertices"
+    },
+    {
+      "symbol": "green_hill_sikake_02_texture_names_02_vertices!.data:0x86328",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_green_hill_sikake_02_texture_names_02_vertices"
+    },
+    {
+      "symbol": "green_hill_sikake_02_texture_names_model_01_polygons!.data:0x85cbc",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_green_hill_sikake_02_texture_names_model_01_polygons"
+    },
+    {
+      "symbol": "green_hill_sikake_02_texture_names_model_02_polygons!.data:0x862d0",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_green_hill_sikake_02_texture_names_model_02_polygons"
+    }
+  ]
+}

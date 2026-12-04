@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "CardWarningSlotA!.data:0x2b4",
+      "format": "asset:u8:2",
+      "name": "ASSET_CardWarningSlotA"
+    },
+    {
+      "symbol": "CardWarningSlotB!.data:0x2b8",
+      "format": "asset:u8:2",
+      "name": "ASSET_CardWarningSlotB"
+    },
+    {
+      "symbol": "CardWarningSlotC!.data:0x368",
+      "format": "asset:u8:2",
+      "name": "ASSET_CardWarningSlotC"
+    },
+    {
+      "symbol": "CardWarningSlotD!.data:0x36c",
+      "format": "asset:u8:2",
+      "name": "ASSET_CardWarningSlotD"
+    },
+    {
+      "symbol": "McWarnArchiveLoadError!.data:0x22c",
+      "format": "asset:u8:16",
+      "name": "ASSET_McWarnArchiveLoadError"
+    },
+    {
+      "symbol": "McWarnEnglishArchive!.data:0x1d0",
+      "format": "asset:u8:13",
+      "name": "ASSET_McWarnEnglishArchive"
+    },
+    {
+      "symbol": "McWarnFrenchArchive!.data:0x1e0",
+      "format": "asset:u8:13",
+      "name": "ASSET_McWarnFrenchArchive"
+    },
+    {
+      "symbol": "McWarnGermanArchive!.data:0x200",
+      "format": "asset:u8:13",
+      "name": "ASSET_McWarnGermanArchive"
+    },
+    {
+      "symbol": "McWarnJapaneseArchive!.data:0x1c0",
+      "format": "asset:u8:13",
+      "name": "ASSET_McWarnJapaneseArchive"
+    },
+    {
+      "symbol": "McWarnSpanishArchive!.data:0x1f0",
+      "format": "asset:u8:13",
+      "name": "ASSET_McWarnSpanishArchive"
+    },
+    {
+      "symbol": "McWarnTextTaskName!.data:0x224",
+      "format": "asset:u8:7",
+      "name": "ASSET_McWarnTextTaskName"
+    },
+    {
+      "symbol": "MultiCardWarningTaskName!.data:0x380",
+      "format": "asset:u8:27",
+      "name": "ASSET_MultiCardWarningTaskName"
+    },
+    {
+      "symbol": "NoCapacityWarningTaskName!.data:0x2e8",
+      "format": "asset:u8:32",
+      "name": "ASSET_NoCapacityWarningTaskName"
+    },
+    {
+      "symbol": "NoCardWarningTaskName!.data:0x2c4",
+      "format": "asset:u8:28",
+      "name": "ASSET_NoCardWarningTaskName"
+    },
+    {
+      "symbol": "NoFileCapacityWarningTaskName!.data:0x310",
+      "format": "asset:u8:39",
+      "name": "ASSET_NoFileCapacityWarningTaskName"
+    },
+    {
+      "symbol": "WrongSectorSizeWarningTaskName!.data:0x340",
+      "format": "asset:u8:37",
+      "name": "ASSET_WrongSectorSizeWarningTaskName"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "__MIXAIVolumeTable!.data:0x801d24bc",
+      "format": "asset:u8:50",
+      "name": "ASSET___MIXAIVolumeTable"
+    },
+    {
+      "symbol": "__MIXPanTableL!.data:0x801d20bc",
+      "format": "asset:int:128",
+      "name": "ASSET___MIXPanTableL"
+    },
+    {
+      "symbol": "__MIXPanTableR!.data:0x801d22bc",
+      "format": "asset:int:128",
+      "name": "ASSET___MIXPanTableR"
+    },
+    {
+      "symbol": "__MIXVolumeTable!.data:0x801d1930",
+      "format": "asset:u16:965",
+      "name": "ASSET___MIXVolumeTable"
+    }
+  ]
+}

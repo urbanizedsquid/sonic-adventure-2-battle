@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_golem_child_uv_models_uvprogram_strips14!.data:0x10d360",
+      "format": "asset:UVProgramStrips14",
+      "name": "ASSET_final_chase_golem_child_uv_models_uvprogram_strips14"
+    },
+    {
+      "symbol": "final_chase_scene_polygons_58!.data:0x10d3c4",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_final_chase_scene_polygons_58"
+    }
+  ]
+}

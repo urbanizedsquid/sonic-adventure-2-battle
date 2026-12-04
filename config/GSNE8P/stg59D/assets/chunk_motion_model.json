@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_render_objects_01_model_polygons!.data:0x117488",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_death_chamber_2p_render_objects_01_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_render_objects_01_vertices!.data:0x1174d4",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_death_chamber_2p_render_objects_01_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_chunk_motion_model_model_polygons!.data:0x11712c",
+      "format": "asset:Sint16:192",
+      "name": "ASSET_death_chamber_2p_chunk_motion_model_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_chunk_motion_model_vertices!.data:0x1172ac",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_death_chamber_2p_chunk_motion_model_vertices"
+    }
+  ]
+}

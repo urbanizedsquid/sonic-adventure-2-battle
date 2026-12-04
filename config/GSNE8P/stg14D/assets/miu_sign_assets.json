@@ -1,0 +1,1319 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_1!.data:0x89114",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_10!.data:0x8b93c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_10"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_12!.data:0x8c4ec",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_12"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_13!.data:0x8c9c8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_13"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_14!.data:0x8cc1c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_14"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_16!.data:0x8d7cc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_16"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_18!.data:0x8dd3c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_18"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_2!.data:0x8937c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_2"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_26!.data:0x8efb4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_26"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_27!.data:0x8f320",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_27"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_28!.data:0x8f518",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_28"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_29!.data:0x8f69c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_29"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_32!.data:0x8fcfc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_32"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_33!.data:0x8ffd4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_33"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_34!.data:0x9015c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_34"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_37!.data:0x90a64",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_37"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_39!.data:0x91568",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_39"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_4!.data:0x89f2c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_4"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_46!.data:0x927cc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_46"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_5!.data:0x8a408",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_5"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_54!.data:0x93e6c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_54"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_55!.data:0x944e8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_55"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_56!.data:0x9465c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_56"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_6!.data:0x8a65c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_6"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_62!.data:0x955a4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_62"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_63!.data:0x95b28",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_63"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_64!.data:0x95c9c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_64"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_65!.data:0x95e1c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_65"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_66!.data:0x9616c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_66"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_67!.data:0x963cc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_67"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_68!.data:0x965ac",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_68"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_69!.data:0x9678c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_69"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_70!.data:0x96d0c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_70"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_8!.data:0x8b20c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_8"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_9!.data:0x8b6e8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_9"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_1!.data:0x97108",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_1"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_10!.data:0x97730",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_10"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_11!.data:0x9782c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_11"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_2!.data:0x97138",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:7",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_2"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_3!.data:0x97288",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:7",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_3"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_4!.data:0x973d8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_4"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_5!.data:0x97498",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_5"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_6!.data:0x974c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_6"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_7!.data:0x97528",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_7"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_8!.data:0x97580",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_8"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_collision_shapes_9!.data:0x97640",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_radical_highway_miu_sign_assets_collision_shapes_9"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_11!.data:0x8c49c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_11"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_15!.data:0x8d77c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_15"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_17!.data:0x8dcec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_17"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_19!.data:0x8e088",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_19"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_20!.data:0x8e0d8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_20"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_21!.data:0x8ef44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_21"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_22!.data:0x8ef94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_22"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_23!.data:0x8ef9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_23"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_24!.data:0x8efa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_24"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_25!.data:0x8efac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_25"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_3!.data:0x89edc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_3"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_30!.data:0x8fca4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_30"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_31!.data:0x8fcf4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_31"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_35!.data:0x90a0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_35"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_36!.data:0x90a5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_36"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_38!.data:0x91518",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_38"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_40!.data:0x92754",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_40"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_41!.data:0x927a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_41"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_42!.data:0x927ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_42"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_43!.data:0x927b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_43"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_44!.data:0x927bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_44"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_45!.data:0x927c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_45"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_47!.data:0x93dec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_47"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_48!.data:0x93e3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_48"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_49!.data:0x93e44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_49"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_50!.data:0x93e4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_50"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_51!.data:0x93e54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_51"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_52!.data:0x93e5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_52"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_53!.data:0x93e64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_53"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_57!.data:0x95534",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_57"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_58!.data:0x95584",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_58"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_59!.data:0x9558c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_59"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_60!.data:0x95594",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_60"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_61!.data:0x9559c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_61"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_materials_7!.data:0x8b1bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_materials_7"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_10_1_display_list!.data:0x8ca20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_11_1_display_list!.data:0x8cc80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_13_1_display_list!.data:0x8dd60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_13_2_display_list!.data:0x8ddc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_13_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_14_1_display_list!.data:0x8e0e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_14_2_display_list!.data:0x8e100",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_16_1_display_list!.data:0x8f380",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_17_1_display_list!.data:0x8f580",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_18_1_display_list!.data:0x8f700",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_1_1_display_list!.data:0x89180",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_20_1_display_list!.data:0x90040",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_21_1_display_list!.data:0x901c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_26_1_display_list!.data:0x94540",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_26_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_27_1_display_list!.data:0x946c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_27_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_29_1_display_list!.data:0x95b80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_29_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_2_1_display_list!.data:0x893e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_30_1_display_list!.data:0x95d00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_30_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_31_1_display_list!.data:0x95e80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_31_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_32_1_display_list!.data:0x961c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_32_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_33_1_display_list!.data:0x96420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_33_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_34_1_display_list!.data:0x96600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_34_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_35_1_display_list!.data:0x967e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_35_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_4_1_display_list!.data:0x8a460",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_5_1_display_list!.data:0x8a6c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_7_1_display_list!.data:0x8b740",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_8_1_display_list!.data:0x8b9a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_11_model_vertex_arrays_2_components!.data:0x8cb7c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_11_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_16_model_vertex_arrays_2_components!.data:0x8f4b8",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_16_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_17_model_vertex_arrays_2_components!.data:0x8f63c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_17_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_19_model_vertex_arrays_2_components!.data:0x8ff74",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_19_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_20_model_vertex_arrays_2_components!.data:0x900fc",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_20_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_25_model_vertex_arrays_2_components!.data:0x94488",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_25_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_26_model_vertex_arrays_2_components!.data:0x945fc",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_26_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_28_model_vertex_arrays_2_components!.data:0x95ac8",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_28_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_29_model_vertex_arrays_2_components!.data:0x95c3c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_29_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_2_model_vertex_arrays_2_components!.data:0x892dc",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_30_model_vertex_arrays_2_components!.data:0x95dbc",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_30_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_32_model_vertex_arrays_2_components!.data:0x9634c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_32_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_33_model_vertex_arrays_2_components!.data:0x9652c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_33_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_34_model_vertex_arrays_2_components!.data:0x9670c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_34_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_5_model_vertex_arrays_2_components!.data:0x8a5bc",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_8_model_vertex_arrays_2_components!.data:0x8b89c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_materials!.data:0x96f0c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_sign_assets_materials"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_object_model_meshes_1_indices!.data:0x96f20",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_radical_highway_miu_sign_assets_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_11!.data:0x8caec",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_11"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_16!.data:0x8f488",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_16"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_17!.data:0x8f60c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_17"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_19!.data:0x8ff44",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_19"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_2!.data:0x8924c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_2"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_20!.data:0x900cc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_20"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_25!.data:0x94458",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_25"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_26!.data:0x945cc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_26"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_28!.data:0x95a98",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_28"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_29!.data:0x95c0c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_29"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_30!.data:0x95d8c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_30"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_32!.data:0x962ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_32"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_33!.data:0x964cc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_33"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_34!.data:0x966ac",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_34"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_36!.data:0x96f64",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_36"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_5!.data:0x8a52c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_5"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_8!.data:0x8b80c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_8"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_signed_words_1!.data:0x97864",
+      "format": "asset:Sint32:10",
+      "name": "ASSET_radical_highway_miu_sign_assets_signed_words_1"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_signed_words_2!.data:0x9788c",
+      "format": "asset:Sint32:3",
+      "name": "ASSET_radical_highway_miu_sign_assets_signed_words_2"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_signed_words_3!.data:0x97898",
+      "format": "asset:Sint32:2",
+      "name": "ASSET_radical_highway_miu_sign_assets_signed_words_3"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_11!.data:0x8cbac",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_11"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_16!.data:0x8f4c8",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_16"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_17!.data:0x8f64c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_17"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_19!.data:0x8ff84",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_19"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_2!.data:0x8930c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_2"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_20!.data:0x9010c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_20"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_25!.data:0x94498",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_25"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_26!.data:0x9460c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_26"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_28!.data:0x95ad8",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_28"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_29!.data:0x95c4c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_29"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_30!.data:0x95dcc",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_30"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_32!.data:0x9636c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_32"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_33!.data:0x9654c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_33"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_34!.data:0x9672c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_34"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_5!.data:0x8a5ec",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_5"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_8!.data:0x8b8cc",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_8"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_vectors!.data:0x96fc4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_radical_highway_miu_sign_assets_vectors"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_12_1_display_list!.data:0x8d7e0",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_12_2_display_list!.data:0x8d9e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_12_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_15_1_display_list!.data:0x8efc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_15_2_display_list!.data:0x8efe0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_15_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_15_3_display_list!.data:0x8f160",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_15_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_15_4_display_list!.data:0x8f180",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_15_4_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_15_5_display_list!.data:0x8f200",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_15_5_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_15_6_display_list!.data:0x8f260",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_15_6_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_19_1_display_list!.data:0x8fd20",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_19_2_display_list!.data:0x8fde0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_19_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_19_3_display_list!.data:0x8fe20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_19_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_22_1_display_list!.data:0x90a80",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_22_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_22_2_display_list!.data:0x90be0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_22_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_22_3_display_list!.data:0x90c20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_22_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_23_1_display_list!.data:0x91580",
+      "format": "asset:Uint8:640",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_23_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_23_2_display_list!.data:0x91800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_23_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_24_1_display_list!.data:0x927e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_24_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_24_2_display_list!.data:0x92860",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_24_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_24_3_display_list!.data:0x92920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_24_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_24_4_display_list!.data:0x92940",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_24_4_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_24_5_display_list!.data:0x92a20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_24_5_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_24_6_display_list!.data:0x92a80",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_24_6_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_24_7_display_list!.data:0x92b80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_24_7_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_1_display_list!.data:0x93e80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_2_display_list!.data:0x93ec0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_3_display_list!.data:0x93f20",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_4_display_list!.data:0x94020",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_4_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_5_display_list!.data:0x94120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_5_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_6_display_list!.data:0x94140",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_6_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_7_display_list!.data:0x942c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_7_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_25_8_display_list!.data:0x942e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_25_8_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_28_1_display_list!.data:0x955c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_28_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_28_2_display_list!.data:0x95600",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_28_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_28_3_display_list!.data:0x956e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_28_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_28_4_display_list!.data:0x95740",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_28_4_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_28_5_display_list!.data:0x95840",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_28_5_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_28_6_display_list!.data:0x95960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_28_6_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_36_1_display_list!.data:0x96d60",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_36_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_3_1_display_list!.data:0x89f40",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_3_2_display_list!.data:0x8a140",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_6_1_display_list!.data:0x8b220",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_6_2_display_list!.data:0x8b420",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_6_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_9_1_display_list!.data:0x8c500",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_meshes_9_2_display_list!.data:0x8c700",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_10_model_vertex_arrays_2_components!.data:0x8c908",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_10_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_12_model_vertex_arrays_2_components!.data:0x8d314",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_12_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_13_model_vertex_arrays_2_components!.data:0x8dc10",
+      "format": "asset:Uint32:19",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_13_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_14_model_vertex_arrays_2_components!.data:0x8dfc8",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_14_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_15_model_vertex_arrays_2_components!.data:0x8e980",
+      "format": "asset:Uint32:163",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_15_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_18_model_vertex_arrays_2_components!.data:0x8fa68",
+      "format": "asset:Uint32:61",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_18_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_1_model_vertex_arrays_2_components!.data:0x89054",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_21_model_vertex_arrays_2_components!.data:0x906b4",
+      "format": "asset:Uint32:94",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_21_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_22_model_vertex_arrays_2_components!.data:0x910f0",
+      "format": "asset:Uint32:78",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_22_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_23_model_vertex_arrays_2_components!.data:0x92134",
+      "format": "asset:Uint32:166",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_23_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_24_model_vertex_arrays_2_components!.data:0x936a4",
+      "format": "asset:Uint32:208",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_24_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_27_model_vertex_arrays_2_components!.data:0x94f2c",
+      "format": "asset:Uint32:168",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_27_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_31_model_vertex_arrays_2_components!.data:0x96044",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_31_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_35_model_vertex_arrays_2_components!.data:0x96afc",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_35_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_3_model_vertex_arrays_2_components!.data:0x89a74",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_4_model_vertex_arrays_2_components!.data:0x8a348",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_6_model_vertex_arrays_2_components!.data:0x8ad54",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_7_model_vertex_arrays_2_components!.data:0x8b628",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_geometry_object_9_model_vertex_arrays_2_components!.data:0x8c034",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_1!.data:0x88f94",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_1"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_10!.data:0x8c848",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_10"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_12!.data:0x8cd2c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_12"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_13!.data:0x8db2c",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_13"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_14!.data:0x8df38",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_14"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_15!.data:0x8e1dc",
+      "format": "asset:NJS_POINT3:163",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_15"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_18!.data:0x8f78c",
+      "format": "asset:NJS_POINT3:61",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_18"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_21!.data:0x9024c",
+      "format": "asset:NJS_POINT3:94",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_21"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_22!.data:0x90d48",
+      "format": "asset:NJS_POINT3:78",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_22"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_23!.data:0x9196c",
+      "format": "asset:NJS_POINT3:166",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_23"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_24!.data:0x92ce4",
+      "format": "asset:NJS_POINT3:208",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_24"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_27!.data:0x9474c",
+      "format": "asset:NJS_POINT3:168",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_27"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_3!.data:0x8948c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_3"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_31!.data:0x95f0c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_31"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_35!.data:0x9688c",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_35"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_4!.data:0x8a288",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_4"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_6!.data:0x8a76c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_6"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_7!.data:0x8b568",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_7"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_points_9!.data:0x8ba4c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_radical_highway_miu_sign_assets_points_9"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_1!.data:0x89094",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_1"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_10!.data:0x8c948",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_10"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_12!.data:0x8d50c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_12"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_13!.data:0x8dc5c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_13"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_14!.data:0x8dff8",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_14"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_15!.data:0x8ec0c",
+      "format": "asset:NJS_TEX:190",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_15"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_18!.data:0x8fb5c",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_18"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_21!.data:0x9082c",
+      "format": "asset:NJS_TEX:104",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_21"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_22!.data:0x91228",
+      "format": "asset:NJS_TEX:172",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_22"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_23!.data:0x923cc",
+      "format": "asset:NJS_TEX:210",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_23"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_24!.data:0x939e4",
+      "format": "asset:NJS_TEX:242",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_24"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_27!.data:0x951cc",
+      "format": "asset:NJS_TEX:202",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_27"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_3!.data:0x89c6c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_3"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_31!.data:0x960ac",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_31"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_35!.data:0x96bcc",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_35"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_4!.data:0x8a388",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_4"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_6!.data:0x8af4c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_6"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_7!.data:0x8b668",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_7"
+    },
+    {
+      "symbol": "radical_highway_miu_sign_assets_textures_9!.data:0x8c22c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_radical_highway_miu_sign_assets_textures_9"
+    }
+  ]
+}

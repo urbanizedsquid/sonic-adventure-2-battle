@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_ninja_meshes_chunk_object_1_model_polygon_list!.data:0x13b4c",
+      "format": "asset:Sint16:845",
+      "name": "ASSET_weapons_bed_2p_ninja_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_ninja_meshes_chunk_object_2_model_polygon_list!.data:0x14b4c",
+      "format": "asset:Sint16:677",
+      "name": "ASSET_weapons_bed_2p_ninja_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_ninja_meshes_vertex_list_1!.data:0x141e8",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_weapons_bed_2p_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_ninja_meshes_vertex_list_2!.data:0x15098",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_weapons_bed_2p_ninja_meshes_vertex_list_2"
+    }
+  ]
+}

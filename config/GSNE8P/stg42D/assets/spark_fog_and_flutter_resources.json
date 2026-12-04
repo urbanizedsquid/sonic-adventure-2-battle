@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "RingSeedBounce!.data:0xdabc",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0xdab8",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0xdac0",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0xda78",
+      "format": "asset:Sint32:6",
+      "name": "ASSET_FogGCDensityModes"
+    },
+    {
+      "symbol": "sonic_vs_shadow_2_ring_seed_color!.data:0xdab0",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_lbl_42_data_DAB0"
+    }
+  ]
+}

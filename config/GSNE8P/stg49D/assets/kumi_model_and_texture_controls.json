@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_kumi_model_and_texture_controls_angle_keys!.data:0x98d28",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_aquatic_mine_2p_kumi_model_and_texture_controls_angle_keys"
+    },
+    {
+      "symbol": "aquatic_mine_2p_kumi_model_and_texture_controls_vector_keys_01!.data:0x98d58",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_aquatic_mine_2p_kumi_model_and_texture_controls_vector_keys_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_kumi_model_and_texture_controls_vector_keys_02!.data:0x98e04",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_aquatic_mine_2p_kumi_model_and_texture_controls_vector_keys_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_kumi_model_and_texture_controls_vector_keys_03!.data:0x98e54",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_aquatic_mine_2p_kumi_model_and_texture_controls_vector_keys_03"
+    }
+  ]
+}

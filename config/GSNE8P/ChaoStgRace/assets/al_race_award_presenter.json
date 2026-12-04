@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "ToyPresenterExecutorTaskName!.data:0x1c8c4",
+      "format": "asset:u8:21",
+      "name": "ASSET_ToyPresenterExecutorTaskName"
+    },
+    {
+      "symbol": "chao_stg_race_chao_r_item_get_adx_name!.data:0x1c8b0",
+      "format": "asset:u8:20",
+      "name": "ASSET_chao_stg_race_chao_r_item_get_adx_name"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_01!.data:0x118d8",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A51_s16_E_R_u16_u16_E_R_u16_u16_u16_A95_s16_E_R_u16_u16_E_R_u16_u16_u16_A77_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_01"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_02!.data:0x11f64",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_R_u16_u16_u16_A19_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A51_s16_E_R_u16_u16_E_R_u16_u16_u16_A113_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_02"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_03!.data:0x124c8",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A297_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_03"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_04!.data:0x12b84",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A65_s16_E_R_u16_u16_E_R_u16_u16_u16_A59_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A171_s16_E_R_u16_u16_E_R_u16_u16_u16_A105_s16_E_R_u16_u16_E_R_u16_u16_u16_A129_s16_E_R_u16_u16_E_R_u16_u16_u16_A97_s16_E_R_u16_u16_E_R_u16_u16_u16_A33_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A7_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_04"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_05!.data:0x13988",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A127_s16_E_R_u16_u16_u16_A95_s16_E_R_u16_u16_E_R_u16_u16_u16_A139_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_05"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_06!.data:0x1414c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A149_s16_E_R_u16_u16_E_R_u16_u16_u16_A205_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_06"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_07!.data:0x14884",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A57_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A11_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A195_s16_E_R_u16_u16_E_R_u16_u16_u16_A37_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A89_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_07"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_08!.data:0x153c8",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A157_s16_E_R_u16_u16_E_R_u16_u16_u16_A69_s16_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_R_u16_u16_E_R_u16_u16_u16_A31_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A9_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A35_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A43_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_08"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_09!.data:0x15ef0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A71_s16_E_R_u16_u16_E_R_u16_u16_u16_A31_s16_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_R_u16_u16_E_R_u16_u16_u16_A217_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_09"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_10!.data:0x16724",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A133_s16_E_R_u16_u16_E_R_u16_u16_u16_A65_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A17_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A55_s16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A7_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A5_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_10"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_11!.data:0x17468",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A367_s16_E_R_u16_u16_E_R_u16_u16_u16_A53_s16_E_R_u16_u16_u32_E_R_u16_u16_E_R_u16_u16_u16_A39_s16_E_R_u16_u16_E_R_u16_u16_u16_A11_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_11"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_12!.data:0x17f08",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A151_s16_E_R_u16_u16_E_R_u16_u16_u16_A51_s16_E_R_u16_u16_u32_u32_u32_E_R_u16_u16_u16_A5_s16_E_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A121_s16_E_R_u16_u16_E_R_u16_u16_u16_A53_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_12"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_13!.data:0x18890",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A39_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A143_s16_E_R_u16_u16_E_R_u16_u16_u16_A39_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_u32_E_R_u16_u16_E_R_u16_u16_u16_A81_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_13"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_14!.data:0x19414",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A63_s16_E_R_u16_u16_E_R_u16_u16_u16_A93_s16_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_R_u16_u16_E_R_u16_u16_u16_A219_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A41_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_u16_A91_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_14"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_15!.data:0x1a2e8",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A221_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A39_s16_E_R_u16_u16_E_R_u16_u16_u16_A33_s16_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A21_s16_E_R_u16_u16_E_R_u16_u16_u16_A19_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_15"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_16!.data:0x1ad9c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A115_s16_E_R_u16_u16_E_R_u16_u16_u16_A65_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_16"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_17!.data:0x1b1f8",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A73_s16_E_R_u16_u16_u32_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A59_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A21_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_u16_A5_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_17"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_polygons_18!.data:0x1b884",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A77_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A59_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A19_s16_E_R_u16_u16_u16_A35_s16_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_R_u16_u16_u32_E_R_u16_u16_E_R_u16_u16_u16_A165_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A39_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_polygons_18"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_01!.data:0x11ae8",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A44_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_01"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_02!.data:0x12124",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A35_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_02"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_03!.data:0x12738",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_03"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_04!.data:0x131ac",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A80_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_04"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_05!.data:0x13c88",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A47_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_05"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_06!.data:0x14438",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_06"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_07!.data:0x14c7c",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A74_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_07"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_08!.data:0x1575c",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A77_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_08"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_09!.data:0x16200",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A51_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_09"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_10!.data:0x16a94",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A101_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_10"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_11!.data:0x17894",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A65_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_11"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_12!.data:0x18264",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A62_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_12"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_13!.data:0x18c38",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A80_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_13"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_14!.data:0x198e4",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A103_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_14"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_15!.data:0x1a710",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A66_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_15"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_16!.data:0x1af2c",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_16"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_17!.data:0x1b390",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A49_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_17"
+    },
+    {
+      "symbol": "chaostgrace_al_race_award_presenter_vertices_18!.data:0x1bd74",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A110_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_award_presenter_vertices_18"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_scene_render_tables_collision_shapes_01!.data:0x5e6e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_rouge_scene_render_tables_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_scene_render_tables_collision_shapes_02!.data:0x5e724",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_rouge_scene_render_tables_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_bg_exec_range_threshold!.data:0x5e6bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_5E6BC"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_float_value!.data:0x5e6c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_5E6C0"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_float_value_2!.data:0x5e6c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_5E6C4"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_float_value_3!.data:0x5e6d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_5E6D0"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_float_value_4!.data:0x5e6d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_5E6D4"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_float_value_5!.data:0x5e6d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_5E6D8"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values!.data:0x5e6b4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E6B4"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values_2!.data:0x5e6b8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E6B8"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values_3!.data:0x5e6c8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E6C8"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values_4!.data:0x5e6cc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E6CC"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values_5!.data:0x5e76c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E76C"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values_6!.data:0x5e770",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E770"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values_7!.data:0x5e774",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E774"
+    },
+    {
+      "symbol": "cannonscorerouge_background_scene_callbacks_word_values_8!.data:0x5e794",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_37_data_5E794"
+    }
+  ]
+}

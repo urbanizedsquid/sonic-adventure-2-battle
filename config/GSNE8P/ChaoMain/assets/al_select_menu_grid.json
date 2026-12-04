@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoSelectWindowExecutorTaskName!.rodata:0x99e8",
+      "format": "asset:u8:25",
+      "name": "ASSET_ChaoSelectWindowExecutorTaskName"
+    },
+    {
+      "symbol": "al_select_menu_grid_float_one!.rodata:0x9a10",
+      "format": "asset:f32",
+      "name": "ASSET_al_select_menu_grid_float_one"
+    },
+    {
+      "symbol": "chao_select_window_delayed_display_float_half!.rodata:0x9a08",
+      "format": "asset:f32",
+      "name": "ASSET_chao_select_window_delayed_display_float_half"
+    },
+    {
+      "symbol": "chao_select_window_delayed_display_float_minus_34!.rodata:0x9a04",
+      "format": "asset:f32",
+      "name": "ASSET_chao_select_window_delayed_display_float_minus_34"
+    },
+    {
+      "symbol": "chao_select_window_delayed_display_float_two!.rodata:0x9a0c",
+      "format": "asset:f32",
+      "name": "ASSET_chao_select_window_delayed_display_float_two"
+    },
+    {
+      "symbol": "alSelectGridCellOffsets!.rodata:0x99a8",
+      "format": "asset:f32:16",
+      "name": "ASSET_alSelectGridCellOffsets"
+    }
+  ]
+}

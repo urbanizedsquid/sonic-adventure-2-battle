@@ -1,0 +1,134 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_path_enemy_models_model_vertices!.data:0xcf714",
+      "format": "asset:Fields_R_u32_u32_A10_R_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_chase_path_enemy_models_model_vertices"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_01!.data:0xcfd44",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_01"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_02!.data:0xcfea8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_02"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_03!.data:0xcffbc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_03"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_04!.data:0xd01e8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_04"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_05!.data:0xd0338",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_05"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_06!.data:0xd0884",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_06"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_07!.data:0xd0b14",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_07"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_08!.data:0xd0b74",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_08"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_09!.data:0xd0c60",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_09"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_10!.data:0xd0e64",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_10"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_11!.data:0xd0fc8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_11"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_path_table_12!.data:0xd10b4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_final_chase_path_enemy_models_path_table_12"
+    },
+    {
+      "symbol": "shared_path_enemy_collision_shapes_collision_shapes_copy!.data:0xd12e0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_shared_path_enemy_collision_shapes_collision_shapes_copy"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_model_polygons!.data:0xcf6a8",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_final_chase_path_enemy_models_model_polygons"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_01!.data:0xcf7e8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_01"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_02!.data:0xcf864",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_02"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_03!.data:0xcf8b4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_03"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_04!.data:0xcf904",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_04"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_05!.data:0xcf9b0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_05"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_06!.data:0xcfa4c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_06"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_07!.data:0xcfa8c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_07"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_08!.data:0xcfacc",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_08"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_09!.data:0xcfbc8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_09"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_10!.data:0xcfc08",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_10"
+    },
+    {
+      "symbol": "final_chase_path_enemy_models_vector_keys_11!.data:0xcfc48",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_final_chase_path_enemy_models_vector_keys_11"
+    }
+  ]
+}

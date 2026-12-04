@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_effect_float_value!.data:0x3bb4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_55_data_3BB4"
+    },
+    {
+      "symbol": "lost_colony_2p_effect_float_value_2!.data:0x3bb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_55_data_3BB8"
+    },
+    {
+      "symbol": "lost_colony_2p_effect_float_value_3!.data:0x3bbc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_55_data_3BBC"
+    },
+    {
+      "symbol": "lost_colony_2p_lost_colony_fog_settings_vectors!.data:0x3bc0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_lost_colony_2p_lost_colony_fog_settings_vectors"
+    }
+  ]
+}

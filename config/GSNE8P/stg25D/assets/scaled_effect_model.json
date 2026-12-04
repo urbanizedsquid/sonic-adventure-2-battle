@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "basictest_scaled_effect_model_float_value!.rodata:0x800",
+      "format": "asset:float:2",
+      "name": "ASSET_lbl_2_rodata_F8"
+    }
+  ]
+}

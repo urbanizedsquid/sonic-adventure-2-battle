@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_golem_child_linked_models_polygons_01!.data:0x11d838",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_rush_golem_child_linked_signed_halfwords"
+    }
+  ]
+}

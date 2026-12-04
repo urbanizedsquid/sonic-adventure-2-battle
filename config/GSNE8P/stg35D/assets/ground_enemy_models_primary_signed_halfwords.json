@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_mode_1_assets_chunk_models_1_polygon_stream!.data:0x1094d0",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_ground_enemy_models_primary_signed_halfwords"
+    }
+  ]
+}

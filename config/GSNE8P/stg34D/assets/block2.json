@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreSonicBlock2CollisionShapes_01!.data:0x146560",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_CannonsCoreSonicBlock2CollisionShapes_01"
+    },
+    {
+      "symbol": "CannonsCoreSonicBlock2CollisionShapes_02!.data:0x146590",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_CannonsCoreSonicBlock2CollisionShapes_02"
+    },
+    {
+      "symbol": "CannonsCoreSonicBlock2FloatConstant_01!.rodata:0x180",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicBlock2FloatConstant_01"
+    },
+    {
+      "symbol": "CannonsCoreSonicBlock2FloatConstant_02!.rodata:0x184",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicBlock2FloatConstant_02"
+    },
+    {
+      "symbol": "CannonsCoreSonicBlock2FloatConstant_03!.rodata:0x188",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicBlock2FloatConstant_03"
+    },
+    {
+      "symbol": "CannonsCoreSonicBlock2FloatValue!.data:0x1466b4",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicBlock2FloatValue"
+    },
+    {
+      "symbol": "CannonsCoreSonicBlock2SignedWord!.data:0x1466b0",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreSonicBlock2SignedWord"
+    }
+  ]
+}

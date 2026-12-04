@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ninjaDebugFontTiles!.data:0x801d30e0",
+      "format": "asset:Fields_R_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_R_A8_u32_E_E:16",
+      "name": "ASSET_ninjaDebugFontTiles"
+    },
+    {
+      "symbol": "debug_uppercase_hex_digits!.data:0x801d50e0",
+      "format": "asset:u8:16",
+      "name": "ASSET_debug_uppercase_hex_digits"
+    },
+    {
+      "symbol": "nj_queue_print_float_output_format!.sdata:0x803ad6b8",
+      "format": "asset:u8:6",
+      "name": "ASSET_nj_queue_print_float_output_format"
+    }
+  ]
+}

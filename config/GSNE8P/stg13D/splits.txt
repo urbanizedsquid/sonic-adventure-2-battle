@@ -1,0 +1,938 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+stg13D/assets/ginja_scene_display_lists.c:
+	.data       start:0x00105040 end:0x0010A428 align:32
+
+stg13D/assets/ninja_meshes.c:
+	.data start:0x0026DF18 end:0x0026EFF0 align:8
+
+
+stg13D/assets/cosmic_wall_2p_object_meshes.c:
+	.data       start:0x0026BC18 end:0x0026DF18 align:8
+
+stg13D/assets/path_bomber_gun_models.c:
+	.data       start:0x00267C80 end:0x002697F8 align:8
+
+stg13D/assets/chunk_models.c:
+	.data start:0x002697F8 end:0x0026BC18 align:8
+
+stg13D/assets/model_resources.c:
+	.data       start:0x00246A40 end:0x00247EC8 align:32
+
+stg13D/assets/ginja_scene_materials.c:
+	.data       start:0x0010A428 end:0x0010A478 align:8
+# Linker alignment before the Ginja scene display lists.
+	.data       start:0x0010A478 end:0x0010A480 align:1 skip
+
+stg13D/assets/ginja_scene_assets.c:
+	.data start:0x0010A480 end:0x0010D27C align:32
+
+stg13D/assets/sikake_01_texture_mesh.c:
+	.data       start:0x002442A0 end:0x00244588 align:32
+
+
+
+stg13D/assets/scene_geometry.c:
+	.data       start:0x00000000 end:0x00104FFC align:32
+
+
+stg13D/assets/item_monitor_collision_and_textures.c:
+	.data       start:0x00222138 end:0x00222178 align:8
+
+
+
+stg13D/assets/car_crash_geometry.c:
+	.data       start:0x0010D280 end:0x0013A5FF align:32
+
+
+stg13D/assets/basic_chunk_geometry.c:
+	.data       start:0x0013A600 end:0x0013B1B0 align:8
+
+
+
+
+
+stg13D/assets/scity_16_model.c:
+	.data       start:0x0013EF40 end:0x0013F9D2 align:32
+
+
+stg13D/assets/miu_11_model.c:
+	.data       start:0x0013F9E0 end:0x0013FF9D align:32
+
+stg13D/assets/shadow_and_nights_textures.c:
+	.data       start:0x0013FFA0 end:0x001412A0 align:32
+
+
+
+
+
+stg13D/assets/city_mesh_pair_alternate.c:
+	.data       start:0x00142640 end:0x00142E20 align:32
+
+
+stg13D/assets/city_scenery_route.c:
+	.data       start:0x00142E20 end:0x00143250 align:8
+
+stg13D/assets/truck_textures.c:
+	.data       start:0x00143250 end:0x00143340
+
+stg13D/assets/truck_models.c:
+	.data       start:0x00143340 end:0x0014BF94 align:32
+	.bss        start:0x00000070 end:0x00000074
+
+
+
+
+
+stg13D/assets/player_motion_table.c:
+	.data       start:0x0014BF98 end:0x00200E3E align:8
+
+
+
+
+
+
+
+
+
+STAGE/stg13_cityescape/o_ce_board.c:
+	.text       start:0x00000000 end:0x0000096C
+	.data       start:0x00105000 end:0x00105030
+# Linker alignment between the City Escape board and Ginja vertex models.
+	.data       start:0x00105030 end:0x00105040 align:1 skip
+	.rodata     start:0x00000000 end:0x0000000C
+	.bss        start:0x00000000 end:0x00000030
+
+STAGE/stg13_cityescape/o_ce_board_col.c:
+	.text       start:0x0000096C end:0x00000C70
+	.rodata     start:0x00000010 end:0x00000014
+
+
+stg13_cityescape/o_ce_car.c:
+	.text       start:0x00000C70 end:0x0000796C
+	.text       start:0x0000796C end:0x000079F8
+	.text       start:0x000079F8 end:0x00007A00
+	.rodata     start:0x00000018 end:0x00000104
+	.bss        start:0x00000030 end:0x0000003C
+
+stg13_cityescape/o_ce_crashobj.c:
+	.text       start:0x00007A00 end:0x00008A34
+	.rodata     start:0x00000108 end:0x00000170
+
+STAGE/stg13/steering_volume.c:
+	.text       start:0x00008A34 end:0x00008D34
+	.rodata     start:0x00000170 end:0x00000190
+
+STAGE/stg13/oscillating_platform.c:
+	.rodata      start:0x00000190 end:0x000001CC
+	.text        start:0x00008D34 end:0x0000918C
+	.text        start:0x0000918C end:0x000092F4
+	.text       start:0x000092F4 end:0x00009350
+
+
+
+STAGE/stg13_cityescape/swing_launcher.c:
+	.data       start:0x0013B1C0 end:0x0013B2C0 align:32
+	.text       start:0x00009350 end:0x0000AC48
+	.rodata     start:0x000001D0 end:0x0000023C
+	.bss        start:0x00000040 end:0x00000060
+
+STAGE/stg13/placement_quads.c:
+	.text       start:0x0000B250 end:0x0000B900
+	.rodata     start:0x00000240 end:0x0000024C
+
+
+
+
+
+STAGE/stg13_city_escape/draw_catalog_object_layers.c:
+	.text       start:0x0000C220 end:0x0000C5C4
+	.rodata     start:0x00000268 end:0x00000280
+
+stg13_cityescape/o_ce_tjumpdai.c:
+	.text       start:0x0000C5C4 end:0x0000CB70
+	.rodata     start:0x00000280 end:0x00000298
+	.data       start:0x001412A0 end:0x00142624 align:32
+# Linker alignment before the alternate City Escape mesh.
+	.data       start:0x00142624 end:0x00142640 align:1 skip
+
+
+
+
+
+
+
+
+stg13D/assets/splash_texture_names.c:
+	.data       start:0x0020F170 end:0x0020F19F align:8
+
+
+
+
+stg13D/assets/dust_texture_name.c:
+	.data       start:0x002537D8 end:0x002537DF align:8
+
+
+
+
+STAGE/stg13_cityescape/treestnb.c:
+	.text       start:0x0000CB70 end:0x0000CCE8
+	.rodata     start:0x00000298 end:0x000002A0
+
+stg13_cityescape/o_ce_truck.c:
+	.text       start:0x0000CCE8 end:0x000116C4
+	.rodata     start:0x000002A0 end:0x00000398
+
+stg13_cityescape/cityescape.c:
+	.text       start:0x000116C4 end:0x0001251C
+	.rodata     start:0x00000398 end:0x00000458
+	.data       start:0x00200E40 end:0x00202868 align:32
+	.bss        start:0x00000078 end:0x00000294
+
+
+stg13D/assets/city_background_models.c:
+	.data start:0x00202880 end:0x00204EB0 align:32
+
+stg13D/assets/city_prop_geometry.c:
+	.data       start:0x00204EC0 end:0x0020DDE0 align:32
+
+
+
+stg13D/assets/bombfire_model.c:
+	.data       start:0x0020DEF8 end:0x0020E340 align:8
+	.bss        start:0x000006B8 end:0x000006C0
+
+OBJECT/stg13D/data/crash_fragment_axis_map.c:
+	.data       start:0x0020E340 end:0x0020E388 align:8
+
+
+stg13D/assets/flash_and_explosion_particles.c:
+	.data       start:0x0020E4E0 end:0x0020E5FD align:8
+
+stg13D/assets/item_icon_textures.c:
+	.data       start:0x0020E600 end:0x0020E830
+
+stg13D/assets/glint_textures.c:
+	.data       start:0x0020E830 end:0x0020E888
+
+
+stg13D/assets/lens_flare_textures.c:
+	.data       start:0x0020E900 end:0x0020EB90
+
+
+
+
+stg13D/assets/ring_group_textures.c:
+	.data       start:0x0020ED48 end:0x0020EDF0
+
+
+stg13D/assets/rocket_thrust_textures.c:
+	.data       start:0x0020EE60 end:0x0020EF48
+
+
+stg13D/assets/snow_textures.c:
+	.data       start:0x0020F018 end:0x0020F0C0
+
+
+
+stg13D/assets/splash_textures.c:
+	.data       start:0x0020F1A0 end:0x0020F2A8
+
+
+
+
+stg13D/assets/sikake_08_geometry.c:
+	.data       start:0x0020F420 end:0x00210D5D align:32
+
+
+stg13D/assets/uv_animated_model.c:
+	.data       start:0x00210D60 end:0x00211A88
+
+
+
+
+
+
+stg13D/assets/chao_pipe_model.c:
+	.data       start:0x00213688 end:0x00214160
+
+STAGE/stg13/scenery_groups.c:
+	.text       start:0x0001251C end:0x0001294C
+
+STAGE/stg13_cityescape/record_object.c:
+	.text       start:0x0001294C end:0x00012A98
+	.rodata     start:0x00000458 end:0x00000468
+
+STAGE/stg13_city_escape/draw_scaled_city_scenery_model.c:
+	.text       start:0x00012A98 end:0x00012B98
+	.text       start:0x00012B98 end:0x00012D0C
+	.rodata     start:0x00000468 end:0x0000046C
+	.bss        start:0x00000298 end:0x0000029C
+
+
+STAGE/stg13_cityescape/task_light_controller.c:
+	.text        start:0x00012D0C end:0x00013DC8
+	.rodata      start:0x00000470 end:0x00000478
+
+STAGE/stg13_city_escape/contact_runtime.c:
+	.text       start:0x00013DC8 end:0x00018B74
+	.rodata     start:0x00000478 end:0x0000057C
+	.bss        start:0x000002A0 end:0x000006A4
+	.data       start:0x0020DDE0 end:0x0020DEF4
+
+
+STAGE/stg13_cityescape/region_query.c:
+	.text       start:0x00018B74 end:0x00018CA0
+	.rodata     start:0x00000580 end:0x0000058C
+	.bss        start:0x000006A8 end:0x000006AC
+
+
+STAGE/stg13_cityescape/blended_radius_draw.c:
+	.text       start:0x00018CA0 end:0x00018D70
+	.rodata     start:0x00000590 end:0x00000598
+
+STAGE/stg13_cityescape/ef_crash3d.c:
+	.text       start:0x00018D70 end:0x0001ACAC
+	.rodata     start:0x00000598 end:0x000005FC
+
+
+
+STAGE/stg13_cityescape/camera_shake.c:
+	.text       start:0x0001ACAC end:0x0001B274
+	.rodata     start:0x00000600 end:0x00000628
+	.data       start:0x0020E398 end:0x0020E4DE align:8
+	.bss        start:0x000006C0 end:0x000006C4
+
+common/falling_particle.c:
+	.text       start:0x0001B274 end:0x0001B4D0
+	.rodata     start:0x00000628 end:0x00000650
+
+common/flash_manager.c:
+	.text       start:0x0001B4D0 end:0x0001BC04
+	.rodata     start:0x00000650 end:0x00000688
+
+common/item_icons.c:
+	.text       start:0x0001BC04 end:0x0001C678
+	.rodata     start:0x00000688 end:0x000006D0
+
+STAGE/stg13_cityescape/spark_particle.c:
+	.text       start:0x0001C678 end:0x0001C984
+	.rodata     start:0x000006D0 end:0x000006F8
+	.data       start:0x0020E888 end:0x0020E8C0
+
+STAGE/stg13_cityescape/stage_fog.c:
+	.text       start:0x0001C984 end:0x0001D0AC
+	.rodata     start:0x000006F8 end:0x00000720
+	.data       start:0x0020E8C0 end:0x0020E8F8 align:8
+	.bss        start:0x000006C8 end:0x000006E0
+
+
+common/lens_flare.c:
+	.text       start:0x0001D0AC end:0x0001D93C
+	.rodata     start:0x00000720 end:0x00000764
+
+STAGE/stg13_cityescape/ring_seed_effect.c:
+	.text       start:0x0001D93C end:0x0001DFE4
+	.rodata     start:0x00000768 end:0x00000784
+	.bss        start:0x000006E0 end:0x000006E8
+	.data       start:0x0020EB90 end:0x0020EBA8 align:8
+
+STAGE/stg13_cityescape/flutter_particle_emission.c:
+	.text       start:0x0001DFE4 end:0x0001E89C
+	.rodata     start:0x00000788 end:0x000007D0
+	.data       start:0x0020EBA8 end:0x0020EC58 align:8
+
+
+STAGE/stg13_cityescape/collision_volume.c:
+	.text       start:0x0001E89C end:0x0001EC40
+	.rodata     start:0x000007D0 end:0x000007D8
+	.data       start:0x0020EC58 end:0x0020ED48 align:8
+
+STAGE/stg13_cityescape/sine_particle.c:
+	.text       start:0x0001EC40 end:0x0001F2A8
+	.rodata     start:0x000007D8 end:0x0000080C
+	.data       start:0x0020EDF0 end:0x0020EE60
+
+STAGE/stg13_cityescape/drift_particle.c:
+	.text       start:0x0001F2A8 end:0x0001FA78
+	.text       start:0x0001FA78 end:0x0001FBE8
+	.rodata     start:0x00000810 end:0x0000084C
+	.data       start:0x0020EF48 end:0x0020F018 align:8
+
+STAGE/stg13_cityescape/snow_particle.c:
+	.text       start:0x0001FBE8 end:0x00020600
+	.rodata     start:0x00000850 end:0x00000890
+	.data       start:0x0020F0C0 end:0x0020F16C
+
+common/randomized_particle.c:
+	.text       start:0x00020600 end:0x00020A24
+	.rodata     start:0x00000890 end:0x000008BC
+
+STAGE/stg13_cityescape/six_point_particle.c:
+	.text       start:0x00020A24 end:0x0002122C
+	.rodata     start:0x000008C0 end:0x000008E4
+	.data       start:0x0020F2A8 end:0x0020F2E0 align:8
+	.bss        start:0x000006E8 end:0x000006F4
+
+STAGE/stg13_cityescape/ef_tsuchi.c:
+	.text       start:0x0002122C end:0x000213E8
+	.rodata     start:0x000008E8 end:0x00000910
+	.data       start:0x0020F2E0 end:0x0020F378
+
+
+STAGE/stg13_cityescape/wphole.c:
+	.data       start:0x0020F378 end:0x0020F400
+	.text       start:0x000213E8 end:0x00022428
+	.rodata     start:0x00000910 end:0x00000960
+
+STAGE/stg13_cityescape/stage_message_files.c:
+	.text       start:0x00022428 end:0x000225CC
+	.data       start:0x0020F400 end:0x0020F40D
+
+
+OBJECT/triple_spring.c:
+	.text       start:0x000225CC end:0x00022EF0
+	.rodata     start:0x00000960 end:0x000009A0
+	.bss        start:0x000006F8 end:0x000006FC
+
+
+STAGE/stg13_cityescape/large_jump_ramp.c:
+	.text       start:0x00022EF0 end:0x00023510
+	.rodata     start:0x000009A0 end:0x000009C0
+
+OBJECT/o_bunchin.c:
+	.text       start:0x00023510 end:0x00024A68
+	.rodata     start:0x000009C0 end:0x00000A04
+	.data       start:0x00211AA0 end:0x00212E34 align:32
+	.bss        start:0x00000700 end:0x00000704
+
+STAGE/stg13_cityescape/chao_key.c:
+	.text       start:0x00024A68 end:0x00025528
+	.rodata     start:0x00000A08 end:0x00000A54
+	.data       start:0x00212E38 end:0x00213688 align:8
+	.bss        start:0x00000708 end:0x0000070C
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00025528 end:0x000258DC
+	.rodata     start:0x00000A58 end:0x00000A78
+
+stg13D/assets/chao_pipe_collision.c:
+	.data       start:0x00214160 end:0x002141A4 align:8
+# Linker alignment before the Chao container data.
+	.data       start:0x002141A4 end:0x002141C0 align:1 skip
+
+OBJECT/o_container_chao.c:
+	.text       start:0x000258DC end:0x0002624C
+	.rodata     start:0x00000A78 end:0x00000AC0
+	.data       start:0x002141C0 end:0x00214950 align:32
+	.bss        start:0x00000710 end:0x00000714
+
+OBJECT/o_container_iron.c:
+	.text       start:0x0002624C end:0x00026E64
+	.rodata     start:0x00000AC0 end:0x00000B08
+	.data       start:0x00214960 end:0x00215648
+	.bss        start:0x00000718 end:0x0000071C
+
+OBJECT/o_container_wood.c:
+	.text       start:0x00026E64 end:0x00027CA8
+	.rodata     start:0x00000B08 end:0x00000B5C
+	.data       start:0x00215660 end:0x00216638
+	.bss        start:0x00000720 end:0x00000724
+
+OBJECT/ring_placement.c:
+	.text       start:0x00027CA8 end:0x000285F8
+	.rodata     start:0x00000B60 end:0x00000B74
+	.data       start:0x00216638 end:0x0021663D
+
+STAGE/stg13_cityescape/placement_target.c:
+	.data        start:0x00216640 end:0x002176E4
+	.text        start:0x00028FFC end:0x00029A20
+	.rodata      start:0x00000B98 end:0x00000BB8
+	.bss         start:0x00000730 end:0x00000D78
+
+stg13D/assets/emerald_models.c:
+	.data       start:0x00217768 end:0x002184C0 align:8
+
+
+stg13D/assets/emerald_transform_labels.c:
+	.data       start:0x002184C0 end:0x002184E8
+
+stg21D/assets/collectible_collision.c:
+	.data       start:0x002184E8 end:0x00218518
+
+stg13D/assets/goal_ring_models.c:
+	.data       start:0x00218560 end:0x0021ECC0
+
+
+
+
+
+
+stg13D/assets/item_monitor_models.c:
+	.data       start:0x00221760 end:0x00222138
+
+STAGE/stg13_city_escape/floating_reward_with_grants.c:
+	.text       start:0x000318FC end:0x000325CC
+	.data       start:0x002221F8 end:0x00222B50
+	.rodata     start:0x00000D68 end:0x00000DAC
+
+stg13D/assets/sikake_31_32_geometry.c:
+	.data       start:0x00222B60 end:0x0022351C align:32
+
+stg13D/assets/sikake_31_model.c:
+	.data       start:0x00223520 end:0x00223C18
+
+
+
+STAGE/stg13_cityescape/activation_radius_settings.c:
+	.data       start:0x00223C18 end:0x00223C28 align:8
+
+stg13D/assets/interaction_models.c:
+	.data       start:0x00223C40 end:0x00226C30 align:32
+
+
+
+STAGE/stg13_cityescape/upgrade_item.c:
+	.data        start:0x00226C30 end:0x0023B638 align:8
+	.text        start:0x00036ADC end:0x00038C2C
+	.rodata      start:0x00000EC0 end:0x00000F30
+
+
+
+
+
+
+STAGE/stg13_cityescape/omochao.c:
+	.data       start:0x0023B6E0 end:0x00240564 align:32
+	.text       start:0x00038F2C end:0x00038F8C
+	.text       start:0x00038F8C end:0x0003D510
+	.rodata     start:0x00000F30 end:0x00001014
+
+STAGE/stg13/stage_resources.c:
+	.text       start:0x000285F8 end:0x00028FFC
+	.rodata     start:0x00000B78 end:0x00000B98
+	.bss        start:0x00000728 end:0x0000072C
+
+
+
+
+STAGE/shared/emerald.c:
+	.text       start:0x0002A3F4 end:0x0002CFA4
+	.rodata     start:0x00000BE8 end:0x00000C38
+	.bss        start:0x00000D78 end:0x00000D7C align:8
+
+STAGE/stg13_cityescape/emerald.c:
+	.text       start:0x0002CFA4 end:0x0002D060
+	.text       start:0x0002D060 end:0x0002D208
+	.rodata     start:0x00000C38 end:0x00000C40
+
+OBJECT/o_goalring.c:
+	.text       start:0x0002D208 end:0x0002E520
+	.rodata     start:0x00000C40 end:0x00000C98
+	.bss        start:0x00000D80 end:0x00000D84
+
+STAGE/stg13_cityescape/hint_box.c:
+	.text       start:0x0002E520 end:0x0002EF40
+	.rodata     start:0x00000C98 end:0x00000CC4
+	.data       start:0x0021ECC0 end:0x0021ED28
+	.bss        start:0x00000D88 end:0x00000D8C align:8
+
+STAGE/stg13_city_escape/rotating_platform_local_state.c:
+	.text       start:0x0002EF40 end:0x0002FAAC
+	.rodata     start:0x00000CC8 end:0x00000CF0
+	.data       start:0x0021ED28 end:0x00220774 align:8
+	.bss        start:0x00000D90 end:0x00000D94 align:8
+
+STAGE/stg13_cityescape/o_itembox.c:
+	.text       start:0x0002FAAC end:0x00030C54
+	.rodata     start:0x00000CF0 end:0x00000D28
+	.bss        start:0x00000D98 end:0x00000D9C
+	.data       start:0x00220780 end:0x0022175D align:32
+
+
+
+
+
+
+STAGE/stg13_cityescape/item_monitor.c:
+	.text       start:0x00030C54 end:0x000317D0
+	.text       start:0x000317D0 end:0x000318FC
+	.rodata     start:0x00000D28 end:0x00000D64
+	.data       start:0x00222178 end:0x002221F8
+
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x000325CC end:0x00032F80
+	.rodata     start:0x00000DB0 end:0x00000DFC
+
+STAGE/stg13_cityescape/kd_door.c:
+	.text       start:0x00032F80 end:0x0003399C
+	.rodata     start:0x00000E00 end:0x00000E38
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00033BB4 end:0x00034B28
+	.rodata     start:0x00000E38 end:0x00000E68
+
+common/conditional_spring.c:
+	.text       start:0x00034B28 end:0x00034E5C
+
+common/activation_field.c:
+	.text       start:0x00034E5C end:0x00036078
+	.rodata     start:0x00000E68 end:0x00000E90
+
+common/stage_interaction.c:
+	.text       start:0x00036078 end:0x00036ADC
+	.rodata     start:0x00000E90 end:0x00000EC0
+
+
+STAGE/stg13_cityescape/timed_score_trigger.c:
+	.text       start:0x00038C2C end:0x00038F2C
+
+STAGE/stg13_cityescape/messenger_state.c:
+	.bss        start:0x00000DA0 end:0x00000DB8
+
+
+
+stg13D/assets/sikake_17_models.c:
+	.data       start:0x00240580 end:0x00242A20 align:32
+
+OBJECT/o_ori.c:
+	.text       start:0x0003D510 end:0x0003DFDC
+	.rodata     start:0x00001018 end:0x00001060
+	.bss        start:0x00000DB8 end:0x00000DC0
+
+OBJECT/o_ring.c:
+	.text       start:0x0003E038 end:0x000402F4
+	.rodata     start:0x00001060 end:0x000010F8
+	.data       start:0x00242A20 end:0x002442A0
+	.bss        start:0x00000DC0 end:0x00000DD0
+
+
+
+common/range_task_idle.c:
+	.text       start:0x000402F4 end:0x0004031C
+
+
+
+common/launcher_with_owned_collision/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0004031C end:0x00041F80
+	.rodata     start:0x000010F8 end:0x00001190
+	.data       start:0x00247EC8 end:0x00247F6C
+
+
+
+
+
+
+STAGE/stg13_cityescape/movable_skull.c:
+	.data       start:0x00250440 end:0x00250E50 align:8
+	.text       start:0x000467D0 end:0x00047028
+	.rodata     start:0x000012A8 end:0x000012E0
+
+
+
+
+stg13D/assets/spring_collision_and_models.c:
+	.data       start:0x002510C0 end:0x002537D4 align:32
+
+stg13D/assets/dust_textures.c:
+	.data       start:0x002537E0 end:0x00253880
+
+
+stg13D/assets/ring_textures.c:
+	.data       start:0x00253970 end:0x00253B40
+
+
+
+stg13D/assets/spring_platform_models.c:
+	.data       start:0x002549E0 end:0x00256688 align:32
+	.bss        start:0x00000DF0 end:0x00000DF4
+
+STAGE/stg13_city_escape/switch_movable.c:
+	.text       start:0x00041F80 end:0x00043C2C
+	.text       start:0x00043C2C end:0x00043C30
+	.rodata     start:0x00001190 end:0x00001220
+	.data       start:0x00247F80 end:0x0024AF00 align:32
+
+
+
+
+STAGE/stg13_city_escape/savepoint.c:
+	.text       start:0x00043C30 end:0x00044CC0
+	.rodata     start:0x00001220 end:0x00001254
+	.data       start:0x0024AF00 end:0x0024D25C align:8
+
+STAGE/stg13_cityescape/savepoint_hint_and_pickup_state.c:
+	.bss        start:0x00000DD0 end:0x00000DE8
+
+STAGE/stg13_cityescape/rotating_pickup.c:
+	.text       start:0x00045324 end:0x000467D0
+	.rodata     start:0x00001258 end:0x000012A8
+	.data       start:0x0024D260 end:0x0025043F align:32
+
+
+
+
+
+
+
+STAGE/stg13/falling_placement.c:
+	.text       start:0x00047028 end:0x000475B8
+	.rodata     start:0x000012E0 end:0x00001304
+	.data       start:0x00250E50 end:0x002510B4 align:8
+
+OBJECT/o_spring.c:
+	.text       start:0x000475B8 end:0x000486DC
+	.rodata     start:0x00001308 end:0x00001364
+	.bss        start:0x00000DE8 end:0x00000DEC
+
+
+STAGE/stg13_cityescape/phase_particle.c:
+	.text       start:0x000486DC end:0x00049A30
+	.rodata     start:0x00001368 end:0x000013C4
+	.data       start:0x00253880 end:0x00253970 align:8
+
+STAGE/stg13_cityescape/ring_group.c:
+	.text       start:0x00049A30 end:0x0004A988
+	.rodata     start:0x000013C8 end:0x000013F4
+
+
+STAGE/stg13_cityescape/pressure_switch.c:
+	.text       start:0x0004A988 end:0x0004AA1C
+	.text       start:0x0004AA1C end:0x0004C1CC
+	.rodata     start:0x000013F8 end:0x0000147C
+	.data       start:0x00253B40 end:0x002549CC align:8
+
+common/spring_player_platform.c:
+	.text       start:0x0004C1CC end:0x0004D714
+	.rodata     start:0x00001480 end:0x000014E0
+	.data       start:0x00256688 end:0x002566CC
+
+
+
+
+
+
+
+stg13D/assets/attachment_textures_and_models.c:
+	.data       start:0x00257B30 end:0x00258C9F align:8
+
+
+
+
+stg13D/assets/enemy_bullet_task_name.c:
+	.data       start:0x00258CA0 end:0x00258CB4
+
+
+stg13D/assets/expanding_projectile_assets.c:
+	.data       start:0x00258CB8 end:0x00259268 align:8
+	.bss        start:0x00000E18 end:0x00000E1C
+
+
+
+
+STAGE/stg13_cityescape/player_reward_trigger.c:
+	.text       start:0x0004D714 end:0x0004D9CC
+	.rodata     start:0x000014E0 end:0x000014E8
+
+
+STAGE/stg13_cityescape/chunk_prop.c:
+	.text       start:0x0004D9CC end:0x0004DB2C
+	.rodata     start:0x000014E8 end:0x000014EC
+	.data       start:0x002566D0 end:0x00256C28
+
+STAGE/stg13_cityescape/streak.c:
+	.text       start:0x0004DB2C end:0x0004E0E0
+	.rodata     start:0x000014F0 end:0x00001518
+	.data       start:0x00256C28 end:0x00256C38 align:8
+
+
+STAGE/stg13_cityescape/enemy_bomb.c:
+	.text       start:0x0004E0E0 end:0x0004FB5C
+	.rodata     start:0x00001518 end:0x000015AC
+	.data       start:0x00256C40 end:0x00257B2E
+	.bss        start:0x00000DF8 end:0x00000DFC align:8
+
+STAGE/stg13_cityescape/attachment_projectile.c:
+	.text       start:0x0004FB5C end:0x00050AFC
+	.rodata     start:0x000015B0 end:0x00001608
+	.bss        start:0x00000E00 end:0x00000E04
+
+
+
+
+STAGE/stg13_cityescape/shrinking_sprite_with_texture_task.c:
+	.text       start:0x00050AFC end:0x0005106C
+	.rodata     start:0x00001608 end:0x00001648
+	.bss        start:0x00000E08 end:0x00000E0C align:8
+
+STAGE/stg13_cityescape/enemy_bullet_with_cache.c:
+	.text       start:0x0005106C end:0x00051DD4
+	.rodata     start:0x00001648 end:0x00001690
+	.bss        start:0x00000E10 end:0x00000E14 align:8
+
+OBJECT/shared/expanding_projectile/enemy_laser.c:
+	.text       start:0x00051DD4 end:0x000527CC
+	.rodata     start:0x00001690 end:0x000016C8
+
+
+
+STAGE/stg13_city_escape/enemy_light_billboard/enemy_light.c:
+	.rodata      start:0x000016C8 end:0x0000175C
+	.data        start:0x00259268 end:0x00259283 align:8
+	.bss         start:0x00000E20 end:0x00002E2C
+	.text        start:0x000527CC end:0x00052AE8
+	.text        start:0x00052AE8 end:0x00052F38
+
+
+STAGE/stg13_cityescape/timed_burst.c:
+	.text       start:0x00052F38 end:0x000544A8
+	.data       start:0x00259288 end:0x0025B1EB
+	.bss        start:0x00002E30 end:0x00002E34
+	.rodata     start:0x00001760 end:0x0000181C
+
+
+
+
+stg13D/assets/goldk_models.c:
+	.data       start:0x00265D40 end:0x00267C0F align:8
+	.bss        start:0x00002E40 end:0x00002E44
+
+
+
+
+
+
+OBJECT/shared/animated_enemy/animated_enemy.c:
+	.text       start:0x000563C0 end:0x000571DC
+	.rodata     start:0x000018B8 end:0x00001900
+	.data       start:0x00267C10 end:0x00267C2C
+
+
+
+stg13D/assets/enemy_num01_textures.c:
+	.data       start:0x00267C30 end:0x00267C80
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x000571DC end:0x00059724
+	.rodata     start:0x00001900 end:0x0000199C
+	.data       start:0x0026FFF0 end:0x0027003C
+	.bss        start:0x00002E48 end:0x00002E5C
+
+stg13D/assets/kumi_texture_and_uv_program.c:
+	.data       start:0x0026EFF0 end:0x0026FFEE align:8
+
+
+
+stg13D/assets/enemy_animated_models.c:
+	.data       start:0x00270040 end:0x0027F9B0
+
+stg13D/assets/patrol_shooter_model_and_motion_tables.c:
+	.data       start:0x0027FA70 end:0x0027FBCF align:8
+
+
+STAGE/shared/ai_enemy.c:
+	.text       start:0x00059724 end:0x0005C1D0
+	.rodata     start:0x000019A0 end:0x00001A78
+	.data       start:0x0027FBD0 end:0x0027FC28
+	.bss        start:0x00002E60 end:0x00002E98
+
+
+STAGE/stg13_cityescape/proximity_resources.c:
+	.text       start:0x0000AC48 end:0x0000B250
+	.bss        start:0x00000060 end:0x00000068
+	.data       start:0x0013B2C0 end:0x0013EF34 align:32
+
+common/message_cycle.c:
+	.text       start:0x00044CC0 end:0x00045324
+
+
+STAGE/stg13/particle_emitter.c:
+	.text       start:0x00029A20 end:0x0002A3F4
+	.rodata     start:0x00000BB8 end:0x00000BE8
+	.data       start:0x002176E8 end:0x00217764 align:8
+
+
+
+STAGE/stg13/conditional_item.c:
+	.text       start:0x0003399C end:0x00033BB4
+
+
+
+
+
+STAGE/stg13_cityescape/sound_emitters.c:
+	.text       start:0x0000B900 end:0x0000C220
+	.rodata     start:0x00000250 end:0x00000268
+	.bss        start:0x00000068 end:0x00000070
+
+
+common/ring_group_binding.c:
+	.text       start:0x0003DFDC end:0x0003E038
+
+STAGE/stg13_city_escape/path_enemy.c:
+	.text       start:0x000544A8 end:0x000563C0
+	.rodata     start:0x00001820 end:0x000018B4
+	.data       start:0x0025B1F0 end:0x00265D28 align:8
+	.bss        start:0x00002E38 end:0x00002E40
+
+stg13D/assets/object_fog_state.c:
+	.bss        start:0x000006B0 end:0x000006B4 align:8
+
+
+
+
+
+
+
+stg13D/assets/weapons_bed_launcher_root.c:
+	.data       start:0x00244588 end:0x00246A40 align:8
+
+
+
+stg13D/assets/crash_effect_name.c:
+	.data       start:0x0020E388 end:0x0020E396 align:8
+
+
+stg13D/assets/first_lens_texture_name.c:
+	.data       start:0x0020E8F8 end:0x0020E8FF align:8
+
+
+
+stg13D/assets/goal_ring_debug_labels.c:
+	.data       start:0x00218518 end:0x0021855D align:8
+
+
+
+stg13D/assets/upgrade_effect_and_score_trigger_data.c:
+	.data       start:0x0023B638 end:0x0023B6CF align:8
+
+
+
+stg13D/assets/hanging_enemy_texture_name.c:
+	.data       start:0x00256C38 end:0x00256C3F align:8
+
+
+stg13D/assets/gun_logo_texture_names.c:
+	.data       start:0x00265D28 end:0x00265D3E align:8
+
+stg13D/assets/patrol_shooter_collision_shapes.c:
+	.data       start:0x0027F9B0 end:0x0027FA70 align:8

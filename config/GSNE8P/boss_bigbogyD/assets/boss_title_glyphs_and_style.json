@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "kingBoomBooHoverAttackDistance!.data:0x1fc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_1FC"
+    },
+    {
+      "symbol": "king_boom_boo_boss_title_glyphs_and_style_glyph_records_1!.data:0x0",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_s16_E:16",
+      "name": "ASSET_king_boom_boo_boss_title_glyphs_and_style_glyph_records_1"
+    },
+    {
+      "symbol": "king_boom_boo_boss_title_glyphs_and_style_glyph_records_2!.data:0x100",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_s16_E:13",
+      "name": "ASSET_king_boom_boo_boss_title_glyphs_and_style_glyph_records_2"
+    }
+  ]
+}

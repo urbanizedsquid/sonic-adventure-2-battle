@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_boss_shape_motion_vectors_1!.data:0x41940",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_king_boom_boo_boss_shape_motion_vectors_1"
+    },
+    {
+      "symbol": "king_boom_boo_boss_shape_motion_vectors_2!.data:0x419c4",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_king_boom_boo_boss_shape_motion_vectors_2"
+    },
+    {
+      "symbol": "king_boom_boo_boss_shape_motion_vectors_3!.data:0x41a48",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_king_boom_boo_boss_shape_motion_vectors_3"
+    },
+    {
+      "symbol": "king_boom_boo_boss_shape_motion_vectors_4!.data:0x41acc",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_king_boom_boo_boss_shape_motion_vectors_4"
+    }
+  ]
+}

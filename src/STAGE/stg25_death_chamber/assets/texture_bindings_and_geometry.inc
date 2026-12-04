@@ -1,0 +1,5701 @@
+NJS_TEXNAME death_chamber_stage_texture_names_1[1] = {
+#include "assets/stg25D/death_chamber_stage_texture_names_1.inc"
+    { death_chamber_stage_texture_names_1_fields_0(death_chamber_miu32_mi001_label) },
+};
+
+NJS_TEXLIST MizugomiTextures = {
+#include "assets/stg25D/MizugomiTextures.inc"
+    MizugomiTextures_fields_0(death_chamber_stage_texture_names_1)
+};
+
+typedef char NJS_TEXNAMESize[(sizeof(NJS_TEXNAME) == 12) ? 1 : -1];
+
+typedef char NJS_TEXLISTSize[(sizeof(NJS_TEXLIST) == 8) ? 1 : -1];
+
+#include "assets/stg25D/mizugomi_rotation_rate.inc"
+
+
+f32 MizugomiRadius =
+ASSET_MizugomiRadius
+;
+f32 MizugomiPointSize =
+ASSET_MizugomiPointSize
+;
+
+MizugomiHarmonic MizugomiWaves[3] = {
+ASSET_MizugomiWaves
+};
+
+f32 MizugomiRotationRate =
+ASSET_MizugomiRotationRate
+;
+
+char MizugomiName[13] __attribute__((aligned(4))) = "MizugomiExec";
+
+u32 MizugomiColor =
+ASSET_MizugomiColor
+;
+
+#include "assets/stg25D/death_chamber_stage_texture.inc"
+
+
+#include "OBJECT/chunk_geometry.h"
+typedef char CnkDiffuseVertexLayout[(
+    sizeof(CnkDiffuseVertex) == 16 &&
+    offsetof(CnkDiffuseVertex, position) == 0 &&
+    offsetof(CnkDiffuseVertex, diffuse) == 12
+) ? 1 : -1];
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+typedef char CnkDiffuseStream4Layout[(
+    sizeof(CnkDiffuseStream4) == 76 &&
+    offsetof(CnkDiffuseStream4, header) == 0 &&
+    offsetof(CnkDiffuseStream4, range) == 4 &&
+    offsetof(CnkDiffuseStream4, vertices) == 8 &&
+    offsetof(CnkDiffuseStream4, end) == 72
+) ? 1 : -1];
+extern NJS_TEXNAME death_chamber_stage_texture_names_3[1];
+extern NJS_TEXLIST death_chamber_stage_texture_lists_2;
+extern Sint16 death_chamber_stage_resource_signed_halfwords_bank_2[26];
+extern CnkDiffuseStream4 death_chamber_stage_vertex_commands_2;
+extern NJS_CNK_MODEL death_chamber_stage_chunk_models_2;
+extern NJS_TEXNAME death_chamber_stage_texture_names_4[1];
+extern NJS_TEXLIST death_chamber_stage_texture_lists_3;
+extern Sint16 death_chamber_stage_resource_signed_halfwords_bank_3[26];
+extern CnkDiffuseStream4 death_chamber_stage_vertex_commands_3;
+extern NJS_CNK_MODEL death_chamber_stage_chunk_models_3;
+extern char death_chamber_kd_dc_yuka4_label[12];
+extern NJS_TEXNAME death_chamber_stage_texture_names_2[1];
+extern NJS_TEXLIST death_chamber_stage_texture_lists_1;
+extern Sint16 death_chamber_stage_resource_signed_halfwords_bank_1[26];
+extern CnkDiffuseStream4 death_chamber_stage_vertex_commands_1;
+extern NJS_CNK_MODEL death_chamber_stage_chunk_models_1;
+
+char death_chamber_kd_dc_yuka4_label[12] ATTRIBUTE_ALIGN(4) = "kd_dc_yuka4";
+
+NJS_TEXNAME death_chamber_stage_texture_names_2[1] = {
+#include "assets/stg25D/death_chamber_stage_texture_names_2.inc"
+    { death_chamber_stage_texture_names_2_fields_0(death_chamber_kd_dc_yuka4_label) },
+};
+
+NJS_TEXLIST death_chamber_stage_texture_lists_1 = {
+#include "assets/stg25D/death_chamber_stage_texture_lists_1.inc"
+    death_chamber_stage_texture_lists_1_fields_0(death_chamber_stage_texture_names_2)
+};
+
+Sint16 death_chamber_stage_resource_signed_halfwords_bank_1[26] = {
+ASSET_death_chamber_stage_resource_signed_halfwords_bank_1
+};
+
+CnkDiffuseStream4 death_chamber_stage_vertex_commands_1 = {
+ASSET_death_chamber_stage_vertex_commands_1
+};
+
+NJS_CNK_MODEL death_chamber_stage_chunk_models_1 = {
+#include "assets/stg25D/death_chamber_stage_chunk_models_1.inc"
+    death_chamber_stage_chunk_models_1_fields_0((Sint32*)&death_chamber_stage_vertex_commands_1, death_chamber_stage_resource_signed_halfwords_bank_1)
+};
+
+NJS_TEXNAME death_chamber_stage_texture_names_3[1] = {
+#include "assets/stg25D/death_chamber_stage_texture_names_3.inc"
+    { death_chamber_stage_texture_names_3_fields_0(death_chamber_kd_dc_yuka4_label) },
+};
+
+NJS_TEXLIST death_chamber_stage_texture_lists_2 = {
+#include "assets/stg25D/death_chamber_stage_texture_lists_2.inc"
+    death_chamber_stage_texture_lists_2_fields_0(death_chamber_stage_texture_names_3)
+};
+
+Sint16 death_chamber_stage_resource_signed_halfwords_bank_2[26] = {
+ASSET_death_chamber_stage_resource_signed_halfwords_bank_2
+};
+
+CnkDiffuseStream4 death_chamber_stage_vertex_commands_2 = {
+ASSET_death_chamber_stage_vertex_commands_2
+};
+
+NJS_CNK_MODEL death_chamber_stage_chunk_models_2 = {
+#include "assets/stg25D/death_chamber_stage_chunk_models_2.inc"
+    death_chamber_stage_chunk_models_2_fields_0((Sint32*)&death_chamber_stage_vertex_commands_2, death_chamber_stage_resource_signed_halfwords_bank_2)
+};
+
+NJS_TEXNAME death_chamber_stage_texture_names_4[1] = {
+#include "assets/stg25D/death_chamber_stage_texture_names_4.inc"
+    { death_chamber_stage_texture_names_4_fields_0(death_chamber_kd_dc_yuka4_label) },
+};
+
+NJS_TEXLIST death_chamber_stage_texture_lists_3 = {
+#include "assets/stg25D/death_chamber_stage_texture_lists_3.inc"
+    death_chamber_stage_texture_lists_3_fields_0(death_chamber_stage_texture_names_4)
+};
+
+Sint16 death_chamber_stage_resource_signed_halfwords_bank_3[26] = {
+ASSET_death_chamber_stage_resource_signed_halfwords_bank_3
+};
+
+CnkDiffuseStream4 death_chamber_stage_vertex_commands_3 = {
+ASSET_death_chamber_stage_vertex_commands_3
+};
+
+NJS_CNK_MODEL death_chamber_stage_chunk_models_3 = {
+#include "assets/stg25D/death_chamber_stage_chunk_models_3.inc"
+    death_chamber_stage_chunk_models_3_fields_0((Sint32*)&death_chamber_stage_vertex_commands_3, death_chamber_stage_resource_signed_halfwords_bank_3)
+};
+
+typedef char NJS_CNK_MODELSize[(sizeof(NJS_CNK_MODEL) == 24) ? 1 : -1];
+
+typedef char NJS_TEXNAMESize[(sizeof(NJS_TEXNAME) == 12) ? 1 : -1];
+
+typedef char NJS_TEXLISTSize[(sizeof(NJS_TEXLIST) == 8) ? 1 : -1];
+
+NJS_CNK_MODEL *death_chamber_stage_chunk_model_table_1[3] = {
+    &death_chamber_stage_chunk_models_1, &death_chamber_stage_chunk_models_2, &death_chamber_stage_chunk_models_3,
+};
+NJS_TEXLIST *death_chamber_stage_texture_list_table_1[4] = {
+#include "assets/stg25D/death_chamber_stage_texture_list_table_1.inc"
+    death_chamber_stage_texture_list_table_1_fields_0(&death_chamber_stage_texture_lists_1, &death_chamber_stage_texture_lists_2, &death_chamber_stage_texture_lists_3),
+};
+
+u8 death_chamber_floor_display_bytes_1[3][8] = {
+ASSET_death_chamber_floor_display_bytes_1
+};
+u8 death_chamber_floor_display_bytes_2[3][8] = {
+ASSET_death_chamber_floor_display_bytes_2
+};
+u8 death_chamber_floor_display_bytes_3[3][8] = {
+ASSET_death_chamber_floor_display_bytes_3
+};
+char ObjectFloorExecTaskName[16] __attribute__((aligned(4))) = "ObjectFloorExec";
+u32 death_chamber_floor_display_unsigned_words =
+ASSET_death_chamber_floor_display_unsigned_words
+;
+
+#include "assets/stg25D/render_objects.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char TextureNameKdDcAmi1[11];
+extern char death_chamber_kd_dc_ckabe1_label_1[13];
+extern char TextureNameKdDcCkabe2[13];
+extern char TextureNameKdDcCkabe3[13];
+extern char TextureNameKdDcDkabe1[13];
+extern char TextureNameKdDcGc121[12];
+extern char TextureNameKdDcGc123[12];
+extern char TextureNameKdDcGc131[12];
+extern char TextureNameKdDcGc141[12];
+extern char TextureNameKdDcGc151[12];
+extern char TextureNameKdDcGc152[12];
+extern char TextureNameKdDcGc161[12];
+extern char TextureNameKdDcGc162[12];
+extern char TextureNameKdDcGc181[12];
+extern char TextureNameKdDcGc191[12];
+extern char TextureNameKdDcGc201[12];
+extern char TextureNameKdDcGc202[12];
+extern char TextureNameKdDcGc203[12];
+extern char TextureNameKdDcGc211[12];
+extern char TextureNameKdDcGc212[12];
+extern char TextureNameKdDcGc213[12];
+extern char TextureNameKdDcGc221[12];
+extern char TextureNameKdDcGc222[12];
+extern char TextureNameKdDcGc223[12];
+extern char TextureNameKdDcGc231[12];
+extern char TextureNameKdDcGctori1[14];
+extern char TextureNameKdDcHasira1[14];
+extern char TextureNameKdDcHasira10[15];
+extern char TextureNameKdDcHasira3[14];
+extern char TextureNameKdDcHasira6[14];
+extern char TextureNameKdDcHasira91[15];
+extern char TextureNameKdDcKabe1[12];
+extern char TextureNameKdDcKabe3[12];
+extern char TextureNameKdDcKabe4[12];
+extern char TextureNameKdDcLion1[12];
+extern char TextureNameKdDcOther116[15];
+extern char TextureNameKdDcOther135[15];
+extern char TextureNameKdDcOther3[13];
+extern char TextureNameKdDcSekizo2[14];
+extern char TextureNameKdDcSika1[12];
+extern char TextureNameKdDcYuka3[12];
+extern char TextureNameKdDcGc122[12];
+extern NJS_TEXNAME death_chamber_render_objects_texture_list_names[42];
+extern NJS_TEXLIST death_chamber_render_objects_texture_list;
+extern NJS_MATERIAL death_chamber_render_objects_materials_1[1];
+extern Sint16 death_chamber_render_objects_object_1_model_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_1_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_1[6];
+extern NJS_MODEL death_chamber_render_objects_object_1_model;
+extern NJS_OBJECT death_chamber_render_objects_object_1;
+extern NJS_MATERIAL death_chamber_render_objects_materials_2[1];
+extern Sint16 death_chamber_render_objects_object_2_model_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_2_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_2[6];
+extern NJS_MODEL death_chamber_render_objects_object_2_model;
+extern NJS_OBJECT death_chamber_render_objects_object_2;
+extern NJS_MATERIAL death_chamber_render_objects_materials_3[1];
+extern Sint16 death_chamber_render_objects_object_3_model_meshes_1_indices[122];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_3_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_3[78];
+extern NJS_MODEL death_chamber_render_objects_object_3_model;
+extern NJS_OBJECT death_chamber_render_objects_object_3;
+extern NJS_MATERIAL death_chamber_render_objects_materials_4[1];
+extern Sint16 death_chamber_render_objects_object_4_model_meshes_1_indices[118];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_4_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_4[78];
+extern NJS_MODEL death_chamber_render_objects_object_4_model;
+extern NJS_OBJECT death_chamber_render_objects_object_4;
+extern NJS_MATERIAL death_chamber_render_objects_materials_5[1];
+extern Sint16 death_chamber_render_objects_model_5_meshes_1_indices[12];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_5_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_5[8];
+extern NJS_MODEL death_chamber_render_objects_model_5;
+extern NJS_OBJECT death_chamber_render_objects_object_5;
+extern NJS_MATERIAL death_chamber_render_objects_materials_6[1];
+extern Sint16 death_chamber_render_objects_object_6_model_meshes_1_indices[290];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_6_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_6[204];
+extern NJS_MODEL death_chamber_render_objects_object_6_model;
+extern NJS_OBJECT death_chamber_render_objects_object_6;
+extern NJS_MATERIAL death_chamber_render_objects_materials_7[1];
+extern Sint16 death_chamber_render_objects_object_7_model_meshes_1_indices[528];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_7_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_7[352];
+extern NJS_MODEL death_chamber_render_objects_object_7_model;
+extern NJS_OBJECT death_chamber_render_objects_object_7;
+extern NJS_MATERIAL death_chamber_render_objects_materials_8[1];
+extern Sint16 death_chamber_render_objects_object_8_model_meshes_1_indices[502];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_8_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_8[355];
+extern NJS_MODEL death_chamber_render_objects_object_8_model;
+extern NJS_OBJECT death_chamber_render_objects_object_8;
+extern NJS_MATERIAL death_chamber_render_objects_materials_9[1];
+extern Sint16 death_chamber_render_objects_model_9_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_9_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_9[12];
+extern NJS_MODEL death_chamber_render_objects_model_9;
+extern NJS_OBJECT death_chamber_render_objects_object_9;
+extern NJS_MATERIAL death_chamber_render_objects_materials_10[1];
+extern Sint16 death_chamber_render_objects_model_10_meshes_1_indices[52];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_10_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_10[38];
+extern NJS_MODEL death_chamber_render_objects_model_10;
+extern NJS_OBJECT death_chamber_render_objects_object_10;
+extern NJS_MATERIAL death_chamber_render_objects_materials_11[1];
+extern Sint16 death_chamber_render_objects_object_11_model_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_11_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_11[40];
+extern NJS_MODEL death_chamber_render_objects_object_11_model;
+extern NJS_OBJECT death_chamber_render_objects_object_11;
+extern NJS_MATERIAL death_chamber_render_objects_materials_12[1];
+extern Sint16 death_chamber_render_objects_object_12_model_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_12_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_12[40];
+extern NJS_MODEL death_chamber_render_objects_object_12_model;
+extern NJS_OBJECT death_chamber_render_objects_object_12;
+extern NJS_MATERIAL death_chamber_render_objects_materials_13[1];
+extern Sint16 death_chamber_render_objects_object_13_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_13_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_13[36];
+extern NJS_MODEL death_chamber_render_objects_object_13_model;
+extern NJS_OBJECT death_chamber_render_objects_object_13;
+extern NJS_MATERIAL death_chamber_render_objects_materials_14[1];
+extern Sint16 death_chamber_render_objects_object_14_model_meshes_1_indices[86];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_14_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_14[68];
+extern NJS_MODEL death_chamber_render_objects_object_14_model;
+extern NJS_OBJECT death_chamber_render_objects_object_14;
+extern NJS_MATERIAL death_chamber_render_objects_materials_15[1];
+extern Sint16 death_chamber_render_objects_model_15_meshes_1_indices[112];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_15_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_15[80];
+extern NJS_MODEL death_chamber_render_objects_model_15;
+extern NJS_OBJECT death_chamber_render_objects_object_15;
+extern NJS_MATERIAL death_chamber_render_objects_materials_16[1];
+extern Sint16 death_chamber_render_objects_object_16_model_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_16_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_16[4];
+extern NJS_MODEL death_chamber_render_objects_object_16_model;
+extern NJS_OBJECT death_chamber_render_objects_object_16;
+extern NJS_MATERIAL death_chamber_render_objects_materials_17[1];
+extern Sint16 death_chamber_render_objects_object_17_model_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_17_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_17[4];
+extern NJS_MODEL death_chamber_render_objects_object_17_model;
+extern NJS_OBJECT death_chamber_render_objects_object_17;
+extern NJS_MATERIAL death_chamber_render_objects_materials_18[1];
+extern Sint16 death_chamber_render_objects_object_18_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_18_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_18[17];
+extern NJS_MODEL death_chamber_render_objects_object_18_model;
+extern NJS_OBJECT death_chamber_render_objects_object_18;
+extern NJS_MATERIAL death_chamber_render_objects_materials_19[1];
+extern Sint16 death_chamber_render_objects_object_19_model_meshes_1_indices[94];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_19_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_19[46];
+extern NJS_MODEL death_chamber_render_objects_object_19_model;
+extern NJS_OBJECT death_chamber_render_objects_object_19;
+extern NJS_MATERIAL death_chamber_render_objects_materials_20[1];
+extern Sint16 death_chamber_render_objects_object_20_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_20_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_20[24];
+extern NJS_MODEL death_chamber_render_objects_object_20_model;
+extern NJS_OBJECT death_chamber_render_objects_object_20;
+extern NJS_MATERIAL death_chamber_render_objects_materials_21[1];
+extern Sint16 death_chamber_render_objects_model_21_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_21_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_21[16];
+extern NJS_MODEL death_chamber_render_objects_model_21;
+extern NJS_OBJECT death_chamber_render_objects_object_21;
+extern NJS_MATERIAL death_chamber_render_objects_materials_22[1];
+extern Sint16 death_chamber_render_objects_object_22_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_22_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_22[44];
+extern NJS_MODEL death_chamber_render_objects_object_22_model;
+extern NJS_OBJECT death_chamber_render_objects_object_22;
+extern NJS_MATERIAL death_chamber_render_objects_materials_23[1];
+extern Sint16 death_chamber_render_objects_object_23_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_23_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_23[26];
+extern NJS_MODEL death_chamber_render_objects_object_23_model;
+extern NJS_OBJECT death_chamber_render_objects_object_23;
+extern NJS_MATERIAL death_chamber_render_objects_materials_24[1];
+extern Sint16 death_chamber_render_objects_object_24_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_24_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_24[26];
+extern NJS_MODEL death_chamber_render_objects_object_24_model;
+extern NJS_OBJECT death_chamber_render_objects_object_24;
+extern NJS_MATERIAL death_chamber_render_objects_materials_25[1];
+extern Sint16 death_chamber_render_objects_object_25_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_25_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_25[27];
+extern NJS_MODEL death_chamber_render_objects_object_25_model;
+extern NJS_OBJECT death_chamber_render_objects_object_25;
+extern NJS_MATERIAL death_chamber_render_objects_materials_26[1];
+extern Sint16 death_chamber_render_objects_object_26_model_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_26_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_26[33];
+extern NJS_MODEL death_chamber_render_objects_object_26_model;
+extern NJS_OBJECT death_chamber_render_objects_object_26;
+extern NJS_MATERIAL death_chamber_render_objects_materials_27[1];
+extern Sint16 death_chamber_render_objects_object_27_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_27_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_27[22];
+extern NJS_MODEL death_chamber_render_objects_object_27_model;
+extern NJS_OBJECT death_chamber_render_objects_object_27;
+extern NJS_MATERIAL death_chamber_render_objects_materials_28[1];
+extern Sint16 death_chamber_render_objects_object_28_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_28_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_28[22];
+extern NJS_MODEL death_chamber_render_objects_object_28_model;
+extern NJS_OBJECT death_chamber_render_objects_object_28;
+extern NJS_MATERIAL death_chamber_render_objects_materials_29[1];
+extern Sint16 death_chamber_render_objects_object_29_model_meshes_1_indices[156];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_29_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_29[110];
+extern NJS_MODEL death_chamber_render_objects_object_29_model;
+extern NJS_OBJECT death_chamber_render_objects_object_29;
+extern NJS_MATERIAL death_chamber_render_objects_materials_30[1];
+extern Sint16 death_chamber_render_objects_object_30_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_30_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_30[28];
+extern NJS_MODEL death_chamber_render_objects_object_30_model;
+extern NJS_OBJECT death_chamber_render_objects_object_30;
+extern NJS_MATERIAL death_chamber_render_objects_materials_31[1];
+extern Sint16 death_chamber_render_objects_object_31_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_31_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_31[24];
+extern NJS_MODEL death_chamber_render_objects_object_31_model;
+extern NJS_OBJECT death_chamber_render_objects_object_31;
+extern NJS_MATERIAL death_chamber_render_objects_materials_32[1];
+extern Sint16 death_chamber_render_objects_object_32_model_meshes_1_indices[64];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_32_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_32[48];
+extern NJS_MODEL death_chamber_render_objects_object_32_model;
+extern NJS_OBJECT death_chamber_render_objects_object_32;
+extern NJS_MATERIAL death_chamber_render_objects_materials_33[1];
+extern Sint16 death_chamber_render_objects_object_33_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_33_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_33[48];
+extern NJS_MODEL death_chamber_render_objects_object_33_model;
+extern NJS_OBJECT death_chamber_render_objects_object_33;
+extern NJS_MATERIAL death_chamber_render_objects_materials_34[1];
+extern Sint16 death_chamber_render_objects_object_34_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_34_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_34[48];
+extern NJS_MODEL death_chamber_render_objects_object_34_model;
+extern NJS_OBJECT death_chamber_render_objects_object_34;
+extern NJS_MATERIAL death_chamber_render_objects_materials_35[1];
+extern Sint16 death_chamber_render_objects_model_35_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_35_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_35[8];
+extern NJS_MODEL death_chamber_render_objects_model_35;
+extern NJS_OBJECT death_chamber_render_objects_object_35;
+extern NJS_MATERIAL death_chamber_render_objects_materials_36[1];
+extern Sint16 death_chamber_render_objects_object_36_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_36_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_36[19];
+extern NJS_MODEL death_chamber_render_objects_object_36_model;
+extern NJS_OBJECT death_chamber_render_objects_object_36;
+extern NJS_MATERIAL death_chamber_render_objects_materials_37[1];
+extern Sint16 death_chamber_render_objects_object_37_model_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_37_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_37[19];
+extern NJS_MODEL death_chamber_render_objects_object_37_model;
+extern NJS_OBJECT death_chamber_render_objects_object_37;
+extern NJS_MATERIAL death_chamber_render_objects_materials_38[1];
+extern Sint16 death_chamber_render_objects_object_38_model_meshes_1_indices[106];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_38_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_38[62];
+extern NJS_MODEL death_chamber_render_objects_object_38_model;
+extern NJS_OBJECT death_chamber_render_objects_object_38;
+extern NJS_MATERIAL death_chamber_render_objects_materials_39[1];
+extern Sint16 death_chamber_render_objects_object_39_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_39_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_39[28];
+extern NJS_MODEL death_chamber_render_objects_object_39_model;
+extern NJS_OBJECT death_chamber_render_objects_object_39;
+extern NJS_MATERIAL death_chamber_render_objects_materials_40[1];
+extern Sint16 death_chamber_render_objects_model_40_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_40_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_40[24];
+extern NJS_MODEL death_chamber_render_objects_model_40;
+extern NJS_OBJECT death_chamber_render_objects_object_40;
+extern NJS_MATERIAL death_chamber_render_objects_materials_41[1];
+extern Sint16 death_chamber_render_objects_object_41_model_meshes_1_indices[62];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_41_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_41[49];
+extern NJS_MODEL death_chamber_render_objects_object_41_model;
+extern NJS_OBJECT death_chamber_render_objects_object_41;
+extern NJS_MATERIAL death_chamber_render_objects_materials_42[1];
+extern Sint16 death_chamber_render_objects_model_42_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_42_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_42[20];
+extern NJS_MODEL death_chamber_render_objects_model_42;
+extern NJS_OBJECT death_chamber_render_objects_object_42;
+extern NJS_MATERIAL death_chamber_render_objects_materials_43[1];
+extern Sint16 death_chamber_render_objects_model_43_meshes_1_indices[118];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_43_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_43[88];
+extern NJS_MODEL death_chamber_render_objects_model_43;
+extern NJS_OBJECT death_chamber_render_objects_object_43;
+extern NJS_MATERIAL death_chamber_render_objects_materials_44[1];
+extern Sint16 death_chamber_render_objects_model_44_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_44_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_44[18];
+extern NJS_MODEL death_chamber_render_objects_model_44;
+extern NJS_OBJECT death_chamber_render_objects_object_44;
+extern NJS_MATERIAL death_chamber_render_objects_materials_45[1];
+extern Sint16 death_chamber_render_objects_object_45_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_45_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_45[48];
+extern NJS_MODEL death_chamber_render_objects_object_45_model;
+extern NJS_OBJECT death_chamber_render_objects_object_45;
+extern NJS_MATERIAL death_chamber_render_objects_materials_46[1];
+extern Sint16 death_chamber_render_objects_object_46_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_46_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_46[12];
+extern NJS_MODEL death_chamber_render_objects_object_46_model;
+extern NJS_OBJECT death_chamber_render_objects_object_46;
+extern NJS_MATERIAL death_chamber_render_objects_materials_47[1];
+extern Sint16 death_chamber_render_objects_object_47_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_47_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_47[12];
+extern NJS_MODEL death_chamber_render_objects_object_47_model;
+extern NJS_OBJECT death_chamber_render_objects_object_47;
+extern NJS_MATERIAL death_chamber_render_objects_materials_48[1];
+extern Sint16 death_chamber_render_objects_object_48_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_48_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_48[23];
+extern NJS_MODEL death_chamber_render_objects_object_48_model;
+extern NJS_OBJECT death_chamber_render_objects_object_48;
+extern NJS_MATERIAL death_chamber_render_objects_materials_49[1];
+extern Sint16 death_chamber_render_objects_object_49_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_49_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_49[16];
+extern NJS_MODEL death_chamber_render_objects_object_49_model;
+extern NJS_OBJECT death_chamber_render_objects_object_49;
+extern NJS_MATERIAL death_chamber_render_objects_materials_50[1];
+extern Sint16 death_chamber_render_objects_object_50_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_50_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_50[24];
+extern NJS_MODEL death_chamber_render_objects_object_50_model;
+extern NJS_OBJECT death_chamber_render_objects_object_50;
+extern NJS_MATERIAL death_chamber_render_objects_materials_51[1];
+extern Sint16 death_chamber_render_objects_model_51_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_51_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_51[14];
+extern NJS_MODEL death_chamber_render_objects_model_51;
+extern NJS_OBJECT death_chamber_render_objects_object_51;
+extern NJS_MATERIAL death_chamber_render_objects_materials_52[1];
+extern Sint16 death_chamber_render_objects_model_52_meshes_1_indices[54];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_52_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_52[34];
+extern NJS_MODEL death_chamber_render_objects_model_52;
+extern NJS_OBJECT death_chamber_render_objects_object_52;
+extern NJS_MATERIAL death_chamber_render_objects_materials_53[1];
+extern Sint16 death_chamber_render_objects_model_53_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_53_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_53[32];
+extern NJS_MODEL death_chamber_render_objects_model_53;
+extern NJS_OBJECT death_chamber_render_objects_object_53;
+extern NJS_MATERIAL death_chamber_render_objects_materials_54[1];
+extern Sint16 death_chamber_render_objects_model_54_meshes_1_indices[156];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_54_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_54[106];
+extern NJS_MODEL death_chamber_render_objects_model_54;
+extern NJS_OBJECT death_chamber_render_objects_object_54;
+extern NJS_MATERIAL death_chamber_render_objects_materials_55[1];
+extern Sint16 death_chamber_render_objects_object_55_model_meshes_1_indices[150];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_55_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_55[64];
+extern NJS_MODEL death_chamber_render_objects_object_55_model;
+extern NJS_OBJECT death_chamber_render_objects_object_55;
+extern NJS_MATERIAL death_chamber_render_objects_materials_56[1];
+extern Sint16 death_chamber_render_objects_object_56_model_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_56_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_56[12];
+extern NJS_MODEL death_chamber_render_objects_object_56_model;
+extern NJS_OBJECT death_chamber_render_objects_object_56;
+extern NJS_MATERIAL death_chamber_render_objects_materials_57[1];
+extern Sint16 death_chamber_render_objects_model_57_meshes_1_indices[54];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_57_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_57[24];
+extern NJS_MODEL death_chamber_render_objects_model_57;
+extern NJS_OBJECT death_chamber_render_objects_object_57;
+extern NJS_MATERIAL death_chamber_render_objects_materials_58[1];
+extern Sint16 death_chamber_render_objects_object_58_model_meshes_1_indices[104];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_58_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_58[64];
+extern NJS_MODEL death_chamber_render_objects_object_58_model;
+extern NJS_OBJECT death_chamber_render_objects_object_58;
+extern NJS_MATERIAL death_chamber_render_objects_materials_59[1];
+extern Sint16 death_chamber_render_objects_object_59_model_meshes_1_indices[112];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_59_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_59[44];
+extern NJS_MODEL death_chamber_render_objects_object_59_model;
+extern NJS_OBJECT death_chamber_render_objects_object_59;
+extern NJS_MATERIAL death_chamber_render_objects_materials_60[1];
+extern Sint16 death_chamber_render_objects_model_60_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_60_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_60[36];
+extern NJS_MODEL death_chamber_render_objects_model_60;
+extern NJS_OBJECT death_chamber_render_objects_object_60;
+extern NJS_MATERIAL death_chamber_render_objects_materials_61[1];
+extern Sint16 death_chamber_render_objects_model_61_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_61_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_61[8];
+extern NJS_MODEL death_chamber_render_objects_model_61;
+extern NJS_OBJECT death_chamber_render_objects_object_61;
+extern NJS_MATERIAL death_chamber_render_objects_materials_62[1];
+extern Sint16 death_chamber_render_objects_object_62_model_meshes_1_indices[80];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_62_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_62[30];
+extern NJS_MODEL death_chamber_render_objects_object_62_model;
+extern NJS_OBJECT death_chamber_render_objects_object_62;
+extern NJS_MATERIAL death_chamber_render_objects_materials_63[1];
+extern Sint16 death_chamber_render_objects_object_63_model_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_63_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_63[32];
+extern NJS_MODEL death_chamber_render_objects_object_63_model;
+extern NJS_OBJECT death_chamber_render_objects_object_63;
+extern NJS_MATERIAL death_chamber_render_objects_materials_64[1];
+extern Sint16 death_chamber_render_objects_object_64_model_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_64_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_64[32];
+extern NJS_MODEL death_chamber_render_objects_object_64_model;
+extern NJS_OBJECT death_chamber_render_objects_object_64;
+extern NJS_MATERIAL death_chamber_render_objects_materials_65[1];
+extern Sint16 death_chamber_render_objects_object_65_model_meshes_1_indices[86];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_65_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_65[30];
+extern NJS_MODEL death_chamber_render_objects_object_65_model;
+extern NJS_OBJECT death_chamber_render_objects_object_65;
+extern NJS_MATERIAL death_chamber_render_objects_materials_66[1];
+extern Sint16 death_chamber_render_objects_model_66_meshes_1_indices[86];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_66_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_66[30];
+extern NJS_MODEL death_chamber_render_objects_model_66;
+extern NJS_OBJECT death_chamber_render_objects_object_66;
+extern NJS_MATERIAL death_chamber_render_objects_materials_67[1];
+extern Sint16 death_chamber_render_objects_object_67_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_67_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_67[24];
+extern NJS_MODEL death_chamber_render_objects_object_67_model;
+extern NJS_OBJECT death_chamber_render_objects_object_67;
+extern NJS_MATERIAL death_chamber_render_objects_materials_68[1];
+extern Sint16 death_chamber_render_objects_model_68_meshes_1_indices[80];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_68_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_68[68];
+extern NJS_MODEL death_chamber_render_objects_model_68;
+extern NJS_OBJECT death_chamber_render_objects_object_68;
+extern NJS_MATERIAL death_chamber_render_objects_materials_69[1];
+extern Sint16 death_chamber_render_objects_model_69_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_69_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_69[22];
+extern NJS_MODEL death_chamber_render_objects_model_69;
+extern NJS_OBJECT death_chamber_render_objects_object_69;
+extern NJS_MATERIAL death_chamber_render_objects_materials_70[1];
+extern Sint16 death_chamber_render_objects_model_70_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_70_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_70[22];
+extern NJS_MODEL death_chamber_render_objects_model_70;
+extern NJS_OBJECT death_chamber_render_objects_object_70;
+extern NJS_MATERIAL death_chamber_render_objects_materials_71[1];
+extern Sint16 death_chamber_render_objects_object_71_model_meshes_1_indices[290];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_71_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_71[198];
+extern NJS_MODEL death_chamber_render_objects_object_71_model;
+extern NJS_OBJECT death_chamber_render_objects_object_71;
+extern NJS_MATERIAL death_chamber_render_objects_materials_72[1];
+extern Sint16 death_chamber_render_objects_object_72_model_meshes_1_indices[158];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_72_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_72[104];
+extern NJS_MODEL death_chamber_render_objects_object_72_model;
+extern NJS_OBJECT death_chamber_render_objects_object_72;
+extern NJS_MATERIAL death_chamber_render_objects_materials_73[1];
+extern Sint16 death_chamber_render_objects_object_73_model_meshes_1_indices[100];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_73_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_73[52];
+extern NJS_MODEL death_chamber_render_objects_object_73_model;
+extern NJS_OBJECT death_chamber_render_objects_object_73;
+extern NJS_MATERIAL death_chamber_render_objects_materials_74[1];
+extern Sint16 death_chamber_render_objects_object_74_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_74_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_74[24];
+extern NJS_MODEL death_chamber_render_objects_object_74_model;
+extern NJS_OBJECT death_chamber_render_objects_object_74;
+extern NJS_MATERIAL death_chamber_render_objects_materials_75[1];
+extern Sint16 death_chamber_render_objects_object_75_model_meshes_1_indices[316];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_75_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_75[236];
+extern NJS_MODEL death_chamber_render_objects_object_75_model;
+extern NJS_OBJECT death_chamber_render_objects_object_75;
+extern NJS_MATERIAL death_chamber_render_objects_materials_76[1];
+extern Sint16 death_chamber_render_objects_object_76_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_76_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_76[8];
+extern NJS_MODEL death_chamber_render_objects_object_76_model;
+extern NJS_OBJECT death_chamber_render_objects_object_76;
+extern NJS_MATERIAL death_chamber_render_objects_materials_77[1];
+extern Sint16 death_chamber_render_objects_object_77_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_77_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_77[8];
+extern NJS_MODEL death_chamber_render_objects_object_77_model;
+extern NJS_OBJECT death_chamber_render_objects_object_77;
+extern NJS_MATERIAL death_chamber_render_objects_materials_78[1];
+extern Sint16 death_chamber_render_objects_object_78_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_78_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_78[8];
+extern NJS_MODEL death_chamber_render_objects_object_78_model;
+extern NJS_OBJECT death_chamber_render_objects_object_78;
+extern NJS_MATERIAL death_chamber_render_objects_materials_79[1];
+extern Sint16 death_chamber_render_objects_object_79_model_meshes_1_indices[146];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_79_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_79[66];
+extern NJS_MODEL death_chamber_render_objects_object_79_model;
+extern NJS_OBJECT death_chamber_render_objects_object_79;
+extern NJS_MATERIAL death_chamber_render_objects_materials_80[1];
+extern Sint16 death_chamber_render_objects_object_80_model_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_80_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_80[4];
+extern NJS_MODEL death_chamber_render_objects_object_80_model;
+extern NJS_OBJECT death_chamber_render_objects_object_80;
+extern NJS_MATERIAL death_chamber_render_objects_materials_81[1];
+extern Sint16 death_chamber_render_objects_model_81_meshes_1_indices[132];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_81_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_81[63];
+extern NJS_MODEL death_chamber_render_objects_model_81;
+extern NJS_OBJECT death_chamber_render_objects_object_81;
+extern NJS_MATERIAL death_chamber_render_objects_materials_82[1];
+extern Sint16 death_chamber_render_objects_object_82_model_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_82_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_82[4];
+extern NJS_MODEL death_chamber_render_objects_object_82_model;
+extern NJS_OBJECT death_chamber_render_objects_object_82;
+extern NJS_MATERIAL death_chamber_render_objects_materials_83[1];
+extern Sint16 death_chamber_render_objects_object_83_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_83_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_83[30];
+extern NJS_MODEL death_chamber_render_objects_object_83_model;
+extern NJS_OBJECT death_chamber_render_objects_object_83;
+extern NJS_MATERIAL death_chamber_render_objects_materials_84[1];
+extern Sint16 death_chamber_render_objects_object_84_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_84_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_84[24];
+extern NJS_MODEL death_chamber_render_objects_object_84_model;
+extern NJS_OBJECT death_chamber_render_objects_object_84;
+extern NJS_MATERIAL death_chamber_render_objects_materials_85[1];
+extern Sint16 death_chamber_render_objects_object_85_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_85_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_85[14];
+extern NJS_MODEL death_chamber_render_objects_object_85_model;
+extern NJS_OBJECT death_chamber_render_objects_object_85;
+extern NJS_MATERIAL death_chamber_render_objects_materials_86[1];
+extern Sint16 death_chamber_render_objects_object_86_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_86_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_86[14];
+extern NJS_MODEL death_chamber_render_objects_object_86_model;
+extern NJS_OBJECT death_chamber_render_objects_object_86;
+extern NJS_MATERIAL death_chamber_render_objects_materials_87[1];
+extern Sint16 death_chamber_render_objects_object_87_model_meshes_1_indices[44];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_87_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_87[18];
+extern NJS_MODEL death_chamber_render_objects_object_87_model;
+extern NJS_OBJECT death_chamber_render_objects_object_87;
+extern NJS_MATERIAL death_chamber_render_objects_materials_88[1];
+extern Sint16 death_chamber_render_objects_object_88_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_88_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_88[8];
+extern NJS_MODEL death_chamber_render_objects_object_88_model;
+extern NJS_OBJECT death_chamber_render_objects_object_88;
+extern NJS_MATERIAL death_chamber_render_objects_materials_89[1];
+extern Sint16 death_chamber_render_objects_object_89_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_89_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_89[34];
+extern NJS_MODEL death_chamber_render_objects_object_89_model;
+extern NJS_OBJECT death_chamber_render_objects_object_89;
+extern NJS_MATERIAL death_chamber_render_objects_materials_90[1];
+extern Sint16 death_chamber_render_objects_model_90_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_90_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_90[20];
+extern NJS_MODEL death_chamber_render_objects_model_90;
+extern NJS_OBJECT death_chamber_render_objects_object_90;
+extern NJS_MATERIAL death_chamber_render_objects_materials_91[1];
+extern Sint16 death_chamber_render_objects_model_91_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_91_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_91[14];
+extern NJS_MODEL death_chamber_render_objects_model_91;
+extern NJS_OBJECT death_chamber_render_objects_object_91;
+extern NJS_MATERIAL death_chamber_render_objects_materials_92[1];
+extern Sint16 death_chamber_render_objects_model_92_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_92_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_92[20];
+extern NJS_MODEL death_chamber_render_objects_model_92;
+extern NJS_OBJECT death_chamber_render_objects_object_92;
+extern NJS_MATERIAL death_chamber_render_objects_materials_93[1];
+extern Sint16 death_chamber_render_objects_object_93_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_93_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_93[14];
+extern NJS_MODEL death_chamber_render_objects_object_93_model;
+extern NJS_OBJECT death_chamber_render_objects_object_93;
+extern NJS_MATERIAL death_chamber_render_objects_materials_94[1];
+extern Sint16 death_chamber_render_objects_object_94_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_94_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_94[15];
+extern NJS_MODEL death_chamber_render_objects_object_94_model;
+extern NJS_OBJECT death_chamber_render_objects_object_94;
+extern NJS_MATERIAL death_chamber_render_objects_materials_95[1];
+extern Sint16 death_chamber_render_objects_object_95_model_meshes_1_indices[44];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_95_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_95[18];
+extern NJS_MODEL death_chamber_render_objects_object_95_model;
+extern NJS_OBJECT death_chamber_render_objects_object_95;
+extern NJS_MATERIAL death_chamber_render_objects_materials_96[1];
+extern Sint16 death_chamber_render_objects_object_96_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_96_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_96[8];
+extern NJS_MODEL death_chamber_render_objects_object_96_model;
+extern NJS_OBJECT death_chamber_render_objects_object_96;
+extern NJS_MATERIAL death_chamber_render_objects_materials_97[1];
+extern Sint16 death_chamber_render_objects_object_97_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_97_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_97[10];
+extern NJS_MODEL death_chamber_render_objects_object_97_model;
+extern NJS_OBJECT death_chamber_render_objects_object_97;
+extern NJS_MATERIAL death_chamber_render_objects_materials_98[1];
+extern Sint16 death_chamber_render_objects_model_98_meshes_1_indices[234];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_98_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_98[87];
+extern NJS_MODEL death_chamber_render_objects_model_98;
+extern NJS_OBJECT death_chamber_render_objects_object_98;
+extern NJS_MATERIAL death_chamber_render_objects_materials_99[1];
+extern Sint16 death_chamber_render_objects_model_99_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_99_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_99[20];
+extern NJS_MODEL death_chamber_render_objects_model_99;
+extern NJS_OBJECT death_chamber_render_objects_object_99;
+extern NJS_MATERIAL death_chamber_render_objects_materials_100[1];
+extern Sint16 death_chamber_render_objects_model_100_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_100_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_100[23];
+extern NJS_MODEL death_chamber_render_objects_model_100;
+extern NJS_OBJECT death_chamber_render_objects_object_100;
+extern NJS_MATERIAL death_chamber_render_objects_materials_101[1];
+extern Sint16 death_chamber_render_objects_object_101_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_101_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_101[12];
+extern NJS_MODEL death_chamber_render_objects_object_101_model;
+extern NJS_OBJECT death_chamber_render_objects_object_101;
+extern NJS_MATERIAL death_chamber_render_objects_materials_102[1];
+extern Sint16 death_chamber_render_objects_object_102_model_meshes_1_indices[64];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_102_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_102[22];
+extern NJS_MODEL death_chamber_render_objects_object_102_model;
+extern NJS_OBJECT death_chamber_render_objects_object_102;
+extern NJS_MATERIAL death_chamber_render_objects_materials_103[1];
+extern Sint16 death_chamber_render_objects_object_103_model_meshes_1_indices[62];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_103_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_103[22];
+extern NJS_MODEL death_chamber_render_objects_object_103_model;
+extern NJS_OBJECT death_chamber_render_objects_object_103;
+extern NJS_MATERIAL death_chamber_render_objects_materials_104[1];
+extern Sint16 death_chamber_render_objects_object_104_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_104_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_104[16];
+extern NJS_MODEL death_chamber_render_objects_object_104_model;
+extern NJS_OBJECT death_chamber_render_objects_object_104;
+extern NJS_MATERIAL death_chamber_render_objects_materials_105[1];
+extern Sint16 death_chamber_render_objects_model_105_meshes_1_indices[70];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_105_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_105[32];
+extern NJS_MODEL death_chamber_render_objects_model_105;
+extern NJS_OBJECT death_chamber_render_objects_object_105;
+extern NJS_MATERIAL death_chamber_render_objects_materials_106[1];
+extern Sint16 death_chamber_render_objects_model_106_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_106_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_106[16];
+extern NJS_MODEL death_chamber_render_objects_model_106;
+extern NJS_OBJECT death_chamber_render_objects_object_106;
+extern NJS_MATERIAL death_chamber_render_objects_materials_107[1];
+extern Sint16 death_chamber_render_objects_object_107_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_107_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_107[20];
+extern NJS_MODEL death_chamber_render_objects_object_107_model;
+extern NJS_OBJECT death_chamber_render_objects_object_107;
+extern NJS_MATERIAL death_chamber_render_objects_materials_108[1];
+extern Sint16 death_chamber_render_objects_model_108_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_108_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_108[32];
+extern NJS_MODEL death_chamber_render_objects_model_108;
+extern NJS_OBJECT death_chamber_render_objects_object_108;
+extern NJS_MATERIAL death_chamber_render_objects_materials_109[1];
+extern Sint16 death_chamber_render_objects_model_109_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_109_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_109[8];
+extern NJS_MODEL death_chamber_render_objects_model_109;
+extern NJS_OBJECT death_chamber_render_objects_object_109;
+extern NJS_MATERIAL death_chamber_render_objects_materials_110[1];
+extern Sint16 death_chamber_render_objects_model_110_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_110_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_110[8];
+extern NJS_MODEL death_chamber_render_objects_model_110;
+extern NJS_OBJECT death_chamber_render_objects_object_110;
+extern NJS_MATERIAL death_chamber_render_objects_materials_111[1];
+extern Sint16 death_chamber_render_objects_model_111_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_111_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_111[24];
+extern NJS_MODEL death_chamber_render_objects_model_111;
+extern NJS_OBJECT death_chamber_render_objects_object_111;
+extern NJS_MATERIAL death_chamber_render_objects_materials_112[1];
+extern Sint16 death_chamber_render_objects_object_112_model_meshes_1_indices[116];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_112_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_112[52];
+extern NJS_MODEL death_chamber_render_objects_object_112_model;
+extern NJS_OBJECT death_chamber_render_objects_object_112;
+extern NJS_MATERIAL death_chamber_render_objects_materials_113[1];
+extern Sint16 death_chamber_render_objects_model_113_meshes_1_indices[334];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_113_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_113[240];
+extern NJS_MODEL death_chamber_render_objects_model_113;
+extern NJS_OBJECT death_chamber_render_objects_object_113;
+extern NJS_MATERIAL death_chamber_render_objects_materials_114[1];
+extern Sint16 death_chamber_render_objects_object_114_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_114_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_114[12];
+extern NJS_MODEL death_chamber_render_objects_object_114_model;
+extern NJS_OBJECT death_chamber_render_objects_object_114;
+extern NJS_MATERIAL death_chamber_render_objects_materials_115[1];
+extern Sint16 death_chamber_render_objects_object_115_model_meshes_1_indices[106];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_115_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_115[48];
+extern NJS_MODEL death_chamber_render_objects_object_115_model;
+extern NJS_OBJECT death_chamber_render_objects_object_115;
+extern NJS_MATERIAL death_chamber_render_objects_materials_116[1];
+extern Sint16 death_chamber_render_objects_object_116_model_meshes_1_indices[112];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_116_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_116[52];
+extern NJS_MODEL death_chamber_render_objects_object_116_model;
+extern NJS_OBJECT death_chamber_render_objects_object_116;
+extern NJS_MATERIAL death_chamber_render_objects_materials_117[1];
+extern Sint16 death_chamber_render_objects_object_117_model_meshes_1_indices[232];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_117_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_117[152];
+extern NJS_MODEL death_chamber_render_objects_object_117_model;
+extern NJS_OBJECT death_chamber_render_objects_object_117;
+extern NJS_MATERIAL death_chamber_render_objects_materials_118[1];
+extern Sint16 death_chamber_render_objects_object_118_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_118_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_118[26];
+extern NJS_MODEL death_chamber_render_objects_object_118_model;
+extern NJS_OBJECT death_chamber_render_objects_object_118;
+extern NJS_MATERIAL death_chamber_render_objects_materials_119[1];
+extern Sint16 death_chamber_render_objects_object_119_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_119_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_119[24];
+extern NJS_MODEL death_chamber_render_objects_object_119_model;
+extern NJS_OBJECT death_chamber_render_objects_object_119;
+extern NJS_MATERIAL death_chamber_render_objects_materials_120[1];
+extern Sint16 death_chamber_render_objects_model_120_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_120_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_120[24];
+extern NJS_MODEL death_chamber_render_objects_model_120;
+extern NJS_OBJECT death_chamber_render_objects_object_120;
+extern NJS_MATERIAL death_chamber_render_objects_materials_121[1];
+extern Sint16 death_chamber_render_objects_model_121_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_121_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_121[16];
+extern NJS_MODEL death_chamber_render_objects_model_121;
+extern NJS_OBJECT death_chamber_render_objects_object_121;
+extern NJS_MATERIAL death_chamber_render_objects_materials_122[1];
+extern Sint16 death_chamber_render_objects_model_122_meshes_1_indices[126];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_122_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_122[59];
+extern NJS_MODEL death_chamber_render_objects_model_122;
+extern NJS_OBJECT death_chamber_render_objects_object_122;
+extern NJS_MATERIAL death_chamber_render_objects_materials_123[1];
+extern Sint16 death_chamber_render_objects_object_123_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_123_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_123[12];
+extern NJS_MODEL death_chamber_render_objects_object_123_model;
+extern NJS_OBJECT death_chamber_render_objects_object_123;
+extern NJS_MATERIAL death_chamber_render_objects_materials_124[1];
+extern Sint16 death_chamber_render_objects_model_124_meshes_1_indices[120];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_124_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_124[90];
+extern NJS_MODEL death_chamber_render_objects_model_124;
+extern NJS_OBJECT death_chamber_render_objects_object_124;
+extern NJS_MATERIAL death_chamber_render_objects_materials_125[1];
+extern Sint16 death_chamber_render_objects_object_125_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_125_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_125[20];
+extern NJS_MODEL death_chamber_render_objects_object_125_model;
+extern NJS_OBJECT death_chamber_render_objects_object_125;
+extern NJS_MATERIAL death_chamber_render_objects_materials_126[1];
+extern Sint16 death_chamber_render_objects_object_126_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_126_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_126[14];
+extern NJS_MODEL death_chamber_render_objects_object_126_model;
+extern NJS_OBJECT death_chamber_render_objects_object_126;
+extern NJS_MATERIAL death_chamber_render_objects_materials_127[1];
+extern Sint16 death_chamber_render_objects_object_127_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_127_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_127[20];
+extern NJS_MODEL death_chamber_render_objects_object_127_model;
+extern NJS_OBJECT death_chamber_render_objects_object_127;
+extern NJS_MATERIAL death_chamber_render_objects_materials_128[1];
+extern Sint16 death_chamber_render_objects_model_128_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_128_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_128[8];
+extern NJS_MODEL death_chamber_render_objects_model_128;
+extern NJS_OBJECT death_chamber_render_objects_object_128;
+extern NJS_MATERIAL death_chamber_render_objects_materials_129[1];
+extern Sint16 death_chamber_render_objects_model_129_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_129_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_129[16];
+extern NJS_MODEL death_chamber_render_objects_model_129;
+extern NJS_OBJECT death_chamber_render_objects_object_129;
+extern NJS_MATERIAL death_chamber_render_objects_materials_130[1];
+extern Sint16 death_chamber_render_objects_model_130_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_130_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_130[16];
+extern NJS_MODEL death_chamber_render_objects_model_130;
+extern NJS_OBJECT death_chamber_render_objects_object_130;
+extern NJS_MATERIAL death_chamber_render_objects_materials_131[1];
+extern Sint16 death_chamber_render_objects_model_131_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_131_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_131[48];
+extern NJS_MODEL death_chamber_render_objects_model_131;
+extern NJS_OBJECT death_chamber_render_objects_object_131;
+extern NJS_MATERIAL death_chamber_render_objects_materials_132[1];
+extern Sint16 death_chamber_render_objects_model_132_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_model_132_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_132[30];
+extern NJS_MODEL death_chamber_render_objects_model_132;
+extern NJS_OBJECT death_chamber_render_objects_object_132;
+extern NJS_MATERIAL death_chamber_render_objects_materials_133[1];
+extern Sint16 death_chamber_render_objects_object_133_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_133_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_133[14];
+extern NJS_MODEL death_chamber_render_objects_object_133_model;
+extern NJS_OBJECT death_chamber_render_objects_object_133;
+extern NJS_MATERIAL death_chamber_render_objects_materials_134[1];
+extern Sint16 death_chamber_render_objects_object_134_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_134_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_134[14];
+extern NJS_MODEL death_chamber_render_objects_object_134_model;
+extern NJS_OBJECT death_chamber_render_objects_object_134;
+extern NJS_MATERIAL death_chamber_render_objects_materials_135[1];
+extern Sint16 death_chamber_render_objects_object_135_model_meshes_1_indices[66];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_135_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_135[27];
+extern NJS_MODEL death_chamber_render_objects_object_135_model;
+extern NJS_OBJECT death_chamber_render_objects_object_135;
+extern NJS_MATERIAL death_chamber_render_objects_materials_136[1];
+extern Sint16 death_chamber_render_objects_object_136_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 death_chamber_render_objects_object_136_model_meshes[1];
+extern NJS_POINT3 death_chamber_render_objects_points_136[8];
+extern NJS_MODEL death_chamber_render_objects_object_136_model;
+extern NJS_OBJECT death_chamber_render_objects_object_136;
+extern NJS_POINT3 death_chamber_render_objects_points_137[12];
+extern Uint32 death_chamber_render_objects_geometry_model_1_vertex_arrays_2_components[12];
+extern NJS_TEX death_chamber_render_objects_textures_1[14];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_1[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_1_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_1[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_1;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_1;
+extern NJS_POINT3 death_chamber_render_objects_points_138[37];
+extern Uint32 death_chamber_render_objects_geometry_object_2_model_vertex_arrays_2_components[37];
+extern NJS_TEX death_chamber_render_objects_textures_2[59];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_2[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_3[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_4[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_5[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_6[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_7[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_2_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_2_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_2_3_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_2_4_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_2_5_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_2_6_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_2[6];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_2_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_2;
+extern NJS_POINT3 death_chamber_render_objects_points_139[12];
+extern Uint32 death_chamber_render_objects_geometry_model_3_vertex_arrays_2_components[12];
+extern NJS_TEX death_chamber_render_objects_textures_3[18];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_8[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_9[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_3_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_3_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_3[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_3;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_3;
+extern NJS_POINT3 death_chamber_render_objects_points_140[37];
+extern Uint32 death_chamber_render_objects_geometry_object_4_model_vertex_arrays_2_components[37];
+extern NJS_TEX death_chamber_render_objects_textures_4[57];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_4_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_10[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_11[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_12[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_13[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_14[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_15[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_4_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_4_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_4_3_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_4_4_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_4_5_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_4_6_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_4[6];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_4_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_4;
+extern NJS_POINT3 death_chamber_render_objects_points_141[10];
+extern Uint32 death_chamber_render_objects_geometry_object_5_model_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_5[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_16[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_17[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_5_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_5_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_5[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_5_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_5;
+extern NJS_POINT3 death_chamber_render_objects_points_142[4];
+extern Uint32 death_chamber_render_objects_geometry_object_6_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_6[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_6_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_18[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_6_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_6[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_6_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_6;
+extern NJS_POINT3 death_chamber_render_objects_points_143[4];
+extern Uint32 death_chamber_render_objects_geometry_object_7_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_7[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_7_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_19[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_7_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_7[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_7_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_7;
+extern NJS_POINT3 death_chamber_render_objects_points_144[16];
+extern Uint32 death_chamber_render_objects_geometry_object_8_model_vertex_arrays_2_components[16];
+extern NJS_TEX death_chamber_render_objects_textures_8[26];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_8_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_20[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_21[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_8_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_8_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_8[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_8_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_8;
+extern NJS_POINT3 death_chamber_render_objects_points_145[4];
+extern Uint32 death_chamber_render_objects_geometry_model_9_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_9[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_9_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_22[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_9_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_9[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_9;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_9;
+extern NJS_POINT3 death_chamber_render_objects_points_146[8];
+extern Uint32 death_chamber_render_objects_geometry_object_10_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_10[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_10_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_23[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_10_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_10[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_10_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_10;
+extern NJS_POINT3 death_chamber_render_objects_points_147[14];
+extern Uint32 death_chamber_render_objects_geometry_object_11_model_vertex_arrays_2_components[14];
+extern NJS_TEX death_chamber_render_objects_textures_11[23];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_11_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_24[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_25[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_26[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_11_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_11_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_11_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_11[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_11_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_11;
+extern NJS_POINT3 death_chamber_render_objects_points_148[16];
+extern Uint32 death_chamber_render_objects_geometry_object_12_model_vertex_arrays_2_components[16];
+extern NJS_TEX death_chamber_render_objects_textures_12[23];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_12_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_27[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_28[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_29[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_12_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_12_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_12_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_12[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_12_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_12;
+extern NJS_POINT3 death_chamber_render_objects_points_149[123];
+extern Uint32 death_chamber_render_objects_geometry_object_13_model_vertex_arrays_2_components[123];
+extern NJS_TEX death_chamber_render_objects_textures_13[291];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_13_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_30[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_31[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_32[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_33[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_34[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_35[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_36[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_37[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_38[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_39[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_3_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_4_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_5_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_6_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_7_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_8_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_9_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_13_10_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_13[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_40[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_14_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_14[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_13_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_13;
+extern NJS_POINT3 death_chamber_render_objects_points_150[124];
+extern Uint32 death_chamber_render_objects_geometry_object_14_model_vertex_arrays_2_components[124];
+extern NJS_TEX death_chamber_render_objects_textures_14[291];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_14_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_41[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_42[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_43[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_44[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_45[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_46[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_47[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_48[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_49[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_50[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_3_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_4_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_5_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_6_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_7_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_8_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_9_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_15_10_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_15[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_51[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_16_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_16[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_14_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_14;
+extern NJS_POINT3 death_chamber_render_objects_points_151[36];
+extern Uint32 death_chamber_render_objects_geometry_object_15_model_vertex_arrays_2_components[36];
+extern NJS_TEX death_chamber_render_objects_textures_15[88];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_15_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_52[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_53[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_17_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_17_2_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_17[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_15_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_15;
+extern NJS_POINT3 death_chamber_render_objects_points_152[12];
+extern Uint32 death_chamber_render_objects_geometry_object_16_model_vertex_arrays_2_components[12];
+extern NJS_TEX death_chamber_render_objects_textures_16[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_16_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_54[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_18_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_18[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_16_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_16;
+extern NJS_POINT3 death_chamber_render_objects_points_153[8];
+extern Uint32 death_chamber_render_objects_geometry_object_17_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_17[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_17_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_55[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_19_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_19[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_17_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_17;
+extern NJS_POINT3 death_chamber_render_objects_points_154[14];
+extern Uint32 death_chamber_render_objects_geometry_model_18_vertex_arrays_2_components[14];
+extern NJS_TEX death_chamber_render_objects_textures_18[14];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_18_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_56[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_57[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_20_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_20_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_20[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_18;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_18;
+extern NJS_POINT3 death_chamber_render_objects_points_155[26];
+extern Uint32 death_chamber_render_objects_geometry_model_19_vertex_arrays_2_components[26];
+extern NJS_TEX death_chamber_render_objects_textures_19[34];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_19_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_58[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_59[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_21_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_21_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_21[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_19;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_19;
+extern NJS_POINT3 death_chamber_render_objects_points_156[8];
+extern Uint32 death_chamber_render_objects_geometry_model_20_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_20[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_20_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_60[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_22_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_22[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_20;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_20;
+extern NJS_POINT3 death_chamber_render_objects_points_157[253];
+extern Uint32 death_chamber_render_objects_geometry_object_21_model_vertex_arrays_2_components[253];
+extern NJS_TEX death_chamber_render_objects_textures_21[414];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_21_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_61[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_62[3];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_63[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_64[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_23_1_display_list[576];
+extern Uint8 death_chamber_render_objects_geometry_meshes_23_2_display_list[928];
+extern Uint8 death_chamber_render_objects_geometry_meshes_23_3_display_list[448];
+extern Uint8 death_chamber_render_objects_geometry_meshes_23_4_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_23[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_21_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_21;
+extern NJS_POINT3 death_chamber_render_objects_points_158[80];
+extern Uint32 death_chamber_render_objects_geometry_object_22_model_vertex_arrays_2_components[80];
+extern NJS_TEX death_chamber_render_objects_textures_22[100];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_22_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_65[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_66[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_24_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_24_2_display_list[256];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_24[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_22_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_22;
+extern NJS_POINT3 death_chamber_render_objects_points_159[9];
+extern Uint32 death_chamber_render_objects_geometry_object_23_model_vertex_arrays_2_components[9];
+extern NJS_TEX death_chamber_render_objects_textures_23[14];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_23_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_67[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_25_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_25[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_23_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_23;
+extern NJS_POINT3 death_chamber_render_objects_points_160[4];
+extern Uint32 death_chamber_render_objects_geometry_object_24_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_24[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_24_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_68[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_26_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_26[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_24_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_24;
+extern NJS_POINT3 death_chamber_render_objects_points_161[384];
+extern Uint32 death_chamber_render_objects_geometry_object_25_model_vertex_arrays_2_components[384];
+extern NJS_TEX death_chamber_render_objects_textures_25[874];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_25_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_69[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_70[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_27_1_display_list[5280];
+extern Uint8 death_chamber_render_objects_geometry_meshes_27_2_display_list[512];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_27[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_25_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_25;
+extern NJS_POINT3 death_chamber_render_objects_points_162[20];
+extern Uint32 death_chamber_render_objects_geometry_object_26_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_26[40];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_26_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_71[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_28_1_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_28[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_26_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_26;
+extern NJS_POINT3 death_chamber_render_objects_points_163[48];
+extern Uint32 death_chamber_render_objects_geometry_model_27_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_render_objects_textures_27[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_27_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_72[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_29_1_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_29[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_27;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_27;
+extern NJS_POINT3 death_chamber_render_objects_points_164[48];
+extern Uint32 death_chamber_render_objects_geometry_model_28_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_render_objects_textures_28[54];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_28_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_73[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_74[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_30_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_30_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_30[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_28;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_28;
+extern NJS_POINT3 death_chamber_render_objects_points_165[66];
+extern Uint32 death_chamber_render_objects_geometry_model_29_vertex_arrays_2_components[66];
+extern NJS_TEX death_chamber_render_objects_textures_29[86];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_29_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_75[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_76[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_31_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_31_2_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_31[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_29;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_29;
+extern NJS_POINT3 death_chamber_render_objects_points_166[6];
+extern Uint32 death_chamber_render_objects_geometry_object_30_model_vertex_arrays_2_components[6];
+extern NJS_TEX death_chamber_render_objects_textures_30[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_30_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_77[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_32_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_32[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_30_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_30;
+extern NJS_POINT3 death_chamber_render_objects_points_167[10];
+extern Uint32 death_chamber_render_objects_geometry_object_31_model_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_31[14];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_31_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_78[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_33_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_33[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_31_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_31;
+extern NJS_POINT3 death_chamber_render_objects_points_168[14];
+extern Uint32 death_chamber_render_objects_geometry_model_32_vertex_arrays_2_components[14];
+extern NJS_TEX death_chamber_render_objects_textures_32[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_32_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_79[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_80[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_34_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_34_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_34[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_32;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_32;
+extern NJS_POINT3 death_chamber_render_objects_points_169[14];
+extern Uint32 death_chamber_render_objects_geometry_model_33_vertex_arrays_2_components[14];
+extern NJS_TEX death_chamber_render_objects_textures_33[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_33_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_81[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_82[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_35_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_35_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_35[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_33;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_33;
+extern NJS_POINT3 death_chamber_render_objects_points_170[10];
+extern Uint32 death_chamber_render_objects_geometry_model_34_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_34[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_34_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_83[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_84[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_36_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_36_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_36[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_34;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_34;
+extern NJS_POINT3 death_chamber_render_objects_points_171[16];
+extern Uint32 death_chamber_render_objects_geometry_model_35_vertex_arrays_2_components[16];
+extern NJS_TEX death_chamber_render_objects_textures_35[28];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_35_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_85[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_86[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_37_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_37_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_37[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_35;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_35;
+extern NJS_POINT3 death_chamber_render_objects_points_172[35];
+extern Uint32 death_chamber_render_objects_geometry_model_36_vertex_arrays_2_components[35];
+extern NJS_TEX death_chamber_render_objects_textures_36[64];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_36_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_87[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_38_1_display_list[288];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_38[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_36;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_36;
+extern NJS_POINT3 death_chamber_render_objects_points_173[100];
+extern Uint32 death_chamber_render_objects_geometry_object_37_model_vertex_arrays_2_components[100];
+extern NJS_TEX death_chamber_render_objects_textures_37[226];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_37_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_88[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_89[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_90[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_91[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_92[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_93[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_94[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_39_1_display_list[320];
+extern Uint8 death_chamber_render_objects_geometry_meshes_39_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_39_3_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_39_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_39_5_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_39_6_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_39_7_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_39[7];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_37_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_37;
+extern NJS_POINT3 death_chamber_render_objects_points_174[57];
+extern Uint32 death_chamber_render_objects_geometry_object_38_model_vertex_arrays_2_components[57];
+extern NJS_TEX death_chamber_render_objects_textures_38[98];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_38_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_95[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_96[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_40_1_display_list[320];
+extern Uint8 death_chamber_render_objects_geometry_meshes_40_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_40[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_38_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_38;
+extern NJS_POINT3 death_chamber_render_objects_points_175[56];
+extern Uint32 death_chamber_render_objects_geometry_object_39_model_vertex_arrays_2_components[56];
+extern NJS_TEX death_chamber_render_objects_textures_39[122];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_39_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_97[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_98[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_41_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_41_2_display_list[288];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_41[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_39_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_39;
+extern NJS_POINT3 death_chamber_render_objects_points_176[4];
+extern Uint32 death_chamber_render_objects_geometry_object_40_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_40[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_40_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_99[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_42_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_42[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_40_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_40;
+extern NJS_POINT3 death_chamber_render_objects_points_177[40];
+extern Uint32 death_chamber_render_objects_geometry_model_41_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_41[56];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_41_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_100[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_101[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_43_1_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_43_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_43[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_41;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_41;
+extern NJS_POINT3 death_chamber_render_objects_points_178[66];
+extern Uint32 death_chamber_render_objects_geometry_object_42_model_vertex_arrays_2_components[66];
+extern NJS_TEX death_chamber_render_objects_textures_42[110];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_42_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_102[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_103[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_104[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_44_1_display_list[352];
+extern Uint8 death_chamber_render_objects_geometry_meshes_44_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_44_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_44[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_42_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_42;
+extern NJS_POINT3 death_chamber_render_objects_points_179[14];
+extern Uint32 death_chamber_render_objects_geometry_object_43_model_vertex_arrays_2_components[14];
+extern NJS_TEX death_chamber_render_objects_textures_43[18];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_43_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_105[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_106[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_45_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_45_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_45[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_43_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_43;
+extern NJS_POINT3 death_chamber_render_objects_points_180[10];
+extern Uint32 death_chamber_render_objects_geometry_model_44_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_44[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_44_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_107[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_108[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_46_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_46_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_46[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_44;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_44;
+extern NJS_POINT3 death_chamber_render_objects_points_181[10];
+extern Uint32 death_chamber_render_objects_geometry_model_45_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_45[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_45_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_109[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_110[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_47_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_47_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_47[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_45;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_45;
+extern NJS_POINT3 death_chamber_render_objects_points_182[60];
+extern Uint32 death_chamber_render_objects_geometry_object_46_model_vertex_arrays_2_components[60];
+extern NJS_TEX death_chamber_render_objects_textures_46[143];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_46_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_111[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_112[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_113[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_114[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_115[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_48_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_48_2_display_list[288];
+extern Uint8 death_chamber_render_objects_geometry_meshes_48_3_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_48_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_48_5_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_48[5];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_46_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_46;
+extern NJS_POINT3 death_chamber_render_objects_points_183[10];
+extern Uint32 death_chamber_render_objects_geometry_model_47_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_47[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_47_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_116[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_117[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_49_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_49_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_49[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_47;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_47;
+extern NJS_POINT3 death_chamber_render_objects_points_184[58];
+extern Uint32 death_chamber_render_objects_geometry_object_48_model_vertex_arrays_2_components[58];
+extern NJS_TEX death_chamber_render_objects_textures_48[143];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_48_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_118[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_119[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_120[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_121[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_122[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_50_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_50_2_display_list[288];
+extern Uint8 death_chamber_render_objects_geometry_meshes_50_3_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_50_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_50_5_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_50[5];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_48_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_48;
+extern NJS_POINT3 death_chamber_render_objects_points_185[109];
+extern Uint32 death_chamber_render_objects_geometry_model_49_vertex_arrays_2_components[109];
+extern NJS_TEX death_chamber_render_objects_textures_49[170];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_49_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_123[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_124[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_125[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_126[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_51_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_51_2_display_list[288];
+extern Uint8 death_chamber_render_objects_geometry_meshes_51_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_51_4_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_51[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_127[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_52_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_52[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_49;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_49;
+extern NJS_POINT3 death_chamber_render_objects_points_186[42];
+extern Uint32 death_chamber_render_objects_geometry_object_50_model_vertex_arrays_2_components[42];
+extern NJS_TEX death_chamber_render_objects_textures_50[82];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_50_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_128[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_129[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_53_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_53_2_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_53[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_50_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_50;
+extern NJS_POINT3 death_chamber_render_objects_points_187[22];
+extern Uint32 death_chamber_render_objects_geometry_object_51_model_vertex_arrays_2_components[22];
+extern NJS_TEX death_chamber_render_objects_textures_51[60];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_51_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_130[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_131[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_54_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_54_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_54[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_51_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_51;
+extern NJS_POINT3 death_chamber_render_objects_points_188[39];
+extern Uint32 death_chamber_render_objects_geometry_model_52_vertex_arrays_2_components[39];
+extern NJS_TEX death_chamber_render_objects_textures_52[88];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_52_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_132[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_133[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_55_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_55_2_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_55[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_52;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_52;
+extern NJS_POINT3 death_chamber_render_objects_points_189[40];
+extern Uint32 death_chamber_render_objects_geometry_model_53_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_53[86];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_53_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_134[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_135[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_56_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_56_2_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_56[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_53;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_53;
+extern NJS_POINT3 death_chamber_render_objects_points_190[36];
+extern Uint32 death_chamber_render_objects_geometry_model_54_vertex_arrays_2_components[36];
+extern NJS_TEX death_chamber_render_objects_textures_54[88];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_54_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_136[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_137[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_57_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_57_2_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_57[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_54;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_54;
+extern NJS_POINT3 death_chamber_render_objects_points_191[10];
+extern Uint32 death_chamber_render_objects_geometry_model_55_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_55[10];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_55_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_138[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_58_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_58[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_55;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_55;
+extern NJS_POINT3 death_chamber_render_objects_points_192[12];
+extern Uint32 death_chamber_render_objects_geometry_model_56_vertex_arrays_2_components[12];
+extern NJS_TEX death_chamber_render_objects_textures_56[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_56_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_139[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_59_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_59[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_56;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_56;
+extern NJS_POINT3 death_chamber_render_objects_points_193[10];
+extern Uint32 death_chamber_render_objects_geometry_model_57_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_57[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_57_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_140[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_141[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_60_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_60_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_60[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_57;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_57;
+extern NJS_POINT3 death_chamber_render_objects_points_194[14];
+extern Uint32 death_chamber_render_objects_geometry_model_58_vertex_arrays_2_components[14];
+extern NJS_TEX death_chamber_render_objects_textures_58[22];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_58_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_142[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_143[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_61_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_61_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_61[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_58;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_58;
+extern NJS_POINT3 death_chamber_render_objects_points_195[18];
+extern Uint32 death_chamber_render_objects_geometry_model_59_vertex_arrays_2_components[18];
+extern NJS_TEX death_chamber_render_objects_textures_59[22];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_59_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_144[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_145[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_62_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_62_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_62[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_59;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_59;
+extern NJS_POINT3 death_chamber_render_objects_points_196[17];
+extern Uint32 death_chamber_render_objects_geometry_model_60_vertex_arrays_2_components[17];
+extern NJS_TEX death_chamber_render_objects_textures_60[32];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_60_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_146[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_147[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_63_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_63_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_63[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_60;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_60;
+extern NJS_POINT3 death_chamber_render_objects_points_197[12];
+extern Uint32 death_chamber_render_objects_geometry_model_61_vertex_arrays_2_components[12];
+extern NJS_TEX death_chamber_render_objects_textures_61[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_61_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_148[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_64_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_64[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_61;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_61;
+extern NJS_POINT3 death_chamber_render_objects_points_198[100];
+extern Uint32 death_chamber_render_objects_geometry_object_62_model_vertex_arrays_2_components[100];
+extern NJS_TEX death_chamber_render_objects_textures_62[226];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_62_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_149[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_150[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_151[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_152[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_153[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_154[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_155[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_65_1_display_list[320];
+extern Uint8 death_chamber_render_objects_geometry_meshes_65_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_65_3_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_65_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_65_5_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_65_6_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_65_7_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_65[7];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_62_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_62;
+extern NJS_POINT3 death_chamber_render_objects_points_199[20];
+extern Uint32 death_chamber_render_objects_geometry_object_63_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_63[32];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_63_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_156[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_66_1_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_66[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_63_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_63;
+extern NJS_POINT3 death_chamber_render_objects_points_200[16];
+extern Uint32 death_chamber_render_objects_geometry_object_64_model_vertex_arrays_2_components[16];
+extern NJS_TEX death_chamber_render_objects_textures_64[22];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_64_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_157[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_67_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_67[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_64_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_64;
+extern NJS_POINT3 death_chamber_render_objects_points_201[13];
+extern Uint32 death_chamber_render_objects_geometry_object_65_model_vertex_arrays_2_components[13];
+extern NJS_TEX death_chamber_render_objects_textures_65[17];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_65_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_158[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_68_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_68[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_65_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_65;
+extern NJS_POINT3 death_chamber_render_objects_points_202[32];
+extern Uint32 death_chamber_render_objects_geometry_object_66_model_vertex_arrays_2_components[32];
+extern NJS_TEX death_chamber_render_objects_textures_66[84];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_66_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_159[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_160[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_69_1_display_list[320];
+extern Uint8 death_chamber_render_objects_geometry_meshes_69_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_69[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_66_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_66;
+extern NJS_POINT3 death_chamber_render_objects_points_203[9];
+extern Uint32 death_chamber_render_objects_geometry_object_67_model_vertex_arrays_2_components[9];
+extern NJS_TEX death_chamber_render_objects_textures_67[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_67_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_161[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_162[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_70_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_70_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_70[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_67_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_67;
+extern NJS_POINT3 death_chamber_render_objects_points_204[45];
+extern Uint32 death_chamber_render_objects_geometry_object_68_model_vertex_arrays_2_components[45];
+extern NJS_TEX death_chamber_render_objects_textures_68[74];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_68_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_163[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_164[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_71_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_71_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_71[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_68_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_68;
+extern NJS_POINT3 death_chamber_render_objects_points_205[54];
+extern Uint32 death_chamber_render_objects_geometry_object_69_model_vertex_arrays_2_components[54];
+extern NJS_TEX death_chamber_render_objects_textures_69[54];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_69_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_165[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_166[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_167[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_72_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_72_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_72_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_72[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_69_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_69;
+extern NJS_POINT3 death_chamber_render_objects_points_206[48];
+extern Uint32 death_chamber_render_objects_geometry_object_70_model_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_render_objects_textures_70[72];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_70_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_168[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_169[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_170[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_171[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_73_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_73_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_73_3_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_73_4_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_73[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_70_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_70;
+extern NJS_POINT3 death_chamber_render_objects_points_207[131];
+extern Uint32 death_chamber_render_objects_geometry_object_71_model_vertex_arrays_2_components[131];
+extern NJS_TEX death_chamber_render_objects_textures_71[154];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_71_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_172[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_173[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_174[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_175[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_74_1_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_74_2_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_74_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_74_4_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_74[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_71_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_71;
+extern NJS_POINT3 death_chamber_render_objects_points_208[178];
+extern Uint32 death_chamber_render_objects_geometry_model_72_vertex_arrays_2_components[178];
+extern NJS_TEX death_chamber_render_objects_textures_72[220];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_72_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_176[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_177[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_178[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_179[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_180[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_75_1_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_75_2_display_list[320];
+extern Uint8 death_chamber_render_objects_geometry_meshes_75_3_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_75_4_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_75_5_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_75[5];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_72;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_72;
+extern NJS_POINT3 death_chamber_render_objects_points_209[164];
+extern Uint32 death_chamber_render_objects_geometry_object_73_model_vertex_arrays_2_components[164];
+extern NJS_TEX death_chamber_render_objects_textures_73[232];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_73_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_181[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_182[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_183[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_184[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_76_1_display_list[352];
+extern Uint8 death_chamber_render_objects_geometry_meshes_76_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_76_3_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_76_4_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_76[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_73_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_73;
+extern NJS_POINT3 death_chamber_render_objects_points_210[78];
+extern Uint32 death_chamber_render_objects_geometry_object_74_model_vertex_arrays_2_components[78];
+extern NJS_TEX death_chamber_render_objects_textures_74[182];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_74_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_185[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_186[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_187[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_188[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_189[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_190[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_191[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_192[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_193[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_5_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_6_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_7_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_8_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_77_9_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_77[9];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_74_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_74;
+extern NJS_POINT3 death_chamber_render_objects_points_211[82];
+extern Uint32 death_chamber_render_objects_geometry_object_75_model_vertex_arrays_2_components[82];
+extern NJS_TEX death_chamber_render_objects_textures_75[186];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_75_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_194[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_195[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_196[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_197[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_198[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_199[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_200[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_201[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_202[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_5_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_6_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_7_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_8_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_78_9_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_78[9];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_75_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_75;
+extern NJS_POINT3 death_chamber_render_objects_points_212[104];
+extern Uint32 death_chamber_render_objects_geometry_object_76_model_vertex_arrays_2_components[104];
+extern NJS_TEX death_chamber_render_objects_textures_76[122];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_76_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_203[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_204[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_205[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_79_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_79_2_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_79_3_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_79[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_76_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_76;
+extern NJS_POINT3 death_chamber_render_objects_points_213[18];
+extern Uint32 death_chamber_render_objects_geometry_model_77_vertex_arrays_2_components[18];
+extern NJS_TEX death_chamber_render_objects_textures_77[28];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_77_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_206[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_207[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_80_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_80_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_80[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_77;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_77;
+extern NJS_POINT3 death_chamber_render_objects_points_214[83];
+extern Uint32 death_chamber_render_objects_geometry_object_78_model_vertex_arrays_2_components[83];
+extern NJS_TEX death_chamber_render_objects_textures_78[120];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_78_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_208[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_81_1_display_list[448];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_81[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_78_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_78;
+extern NJS_POINT3 death_chamber_render_objects_points_215[64];
+extern Uint32 death_chamber_render_objects_geometry_object_79_model_vertex_arrays_2_components[64];
+extern NJS_TEX death_chamber_render_objects_textures_79[70];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_79_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_209[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_210[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_82_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_82_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_82[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_79_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_79;
+extern NJS_POINT3 death_chamber_render_objects_points_216[16];
+extern Uint32 death_chamber_render_objects_geometry_object_80_model_vertex_arrays_2_components[16];
+extern NJS_TEX death_chamber_render_objects_textures_80[34];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_80_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_211[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_83_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_83[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_80_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_80;
+extern NJS_POINT3 death_chamber_render_objects_points_217[10];
+extern Uint32 death_chamber_render_objects_geometry_object_81_model_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_81[22];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_81_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_212[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_213[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_84_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_84_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_84[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_81_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_81;
+extern NJS_POINT3 death_chamber_render_objects_points_218[11];
+extern Uint32 death_chamber_render_objects_geometry_object_82_model_vertex_arrays_2_components[11];
+extern NJS_TEX death_chamber_render_objects_textures_82[22];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_82_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_214[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_215[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_85_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_85_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_85[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_82_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_82;
+extern NJS_POINT3 death_chamber_render_objects_points_219[54];
+extern Uint32 death_chamber_render_objects_geometry_object_83_model_vertex_arrays_2_components[54];
+extern NJS_TEX death_chamber_render_objects_textures_83[93];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_83_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_216[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_217[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_218[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_86_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_86_2_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_86_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_86[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_83_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_83;
+extern NJS_POINT3 death_chamber_render_objects_points_220[238];
+extern Uint32 death_chamber_render_objects_geometry_model_84_vertex_arrays_2_components[238];
+extern NJS_TEX death_chamber_render_objects_textures_84[496];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_84_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_219[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_220[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_221[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_87_1_display_list[768];
+extern Uint8 death_chamber_render_objects_geometry_meshes_87_2_display_list[640];
+extern Uint8 death_chamber_render_objects_geometry_meshes_87_3_display_list[672];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_87[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_84;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_84;
+extern NJS_POINT3 death_chamber_render_objects_points_221[36];
+extern Uint32 death_chamber_render_objects_geometry_object_85_model_vertex_arrays_2_components[36];
+extern NJS_TEX death_chamber_render_objects_textures_85[48];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_85_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_222[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_88_1_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_88[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_85_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_85;
+extern NJS_POINT3 death_chamber_render_objects_points_222[20];
+extern Uint32 death_chamber_render_objects_geometry_object_86_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_86[24];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_86_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_223[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_224[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_89_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_89_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_89[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_86_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_86;
+extern NJS_POINT3 death_chamber_render_objects_points_223[35];
+extern Uint32 death_chamber_render_objects_geometry_object_87_model_vertex_arrays_2_components[35];
+extern NJS_TEX death_chamber_render_objects_textures_87[44];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_87_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_225[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_226[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_90_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_90_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_90[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_87_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_87;
+extern NJS_POINT3 death_chamber_render_objects_points_224[17];
+extern Uint32 death_chamber_render_objects_geometry_object_88_model_vertex_arrays_2_components[17];
+extern NJS_TEX death_chamber_render_objects_textures_88[24];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_88_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_227[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_228[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_91_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_91_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_91[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_88_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_88;
+extern NJS_POINT3 death_chamber_render_objects_points_225[69];
+extern Uint32 death_chamber_render_objects_geometry_object_89_model_vertex_arrays_2_components[69];
+extern NJS_TEX death_chamber_render_objects_textures_89[110];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_89_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_229[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_230[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_231[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_92_1_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_92_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_92_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_92[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_89_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_89;
+extern NJS_POINT3 death_chamber_render_objects_points_226[69];
+extern Uint32 death_chamber_render_objects_geometry_object_90_model_vertex_arrays_2_components[69];
+extern NJS_TEX death_chamber_render_objects_textures_90[106];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_90_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_232[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_233[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_234[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_93_1_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_93_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_93_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_93[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_90_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_90;
+extern NJS_POINT3 death_chamber_render_objects_points_227[69];
+extern Uint32 death_chamber_render_objects_geometry_object_91_model_vertex_arrays_2_components[69];
+extern NJS_TEX death_chamber_render_objects_textures_91[108];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_91_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_235[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_236[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_237[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_94_1_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_94_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_94_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_94[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_91_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_91;
+extern NJS_POINT3 death_chamber_render_objects_points_228[69];
+extern Uint32 death_chamber_render_objects_geometry_object_92_model_vertex_arrays_2_components[69];
+extern NJS_TEX death_chamber_render_objects_textures_92[108];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_92_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_238[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_239[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_240[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_95_1_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_95_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_95_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_95[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_92_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_92;
+extern NJS_POINT3 death_chamber_render_objects_points_229[142];
+extern Uint32 death_chamber_render_objects_geometry_object_93_model_vertex_arrays_2_components[142];
+extern NJS_TEX death_chamber_render_objects_textures_93[240];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_93_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_241[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_242[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_96_1_display_list[736];
+extern Uint8 death_chamber_render_objects_geometry_meshes_96_2_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_96[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_93_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_93;
+extern NJS_POINT3 death_chamber_render_objects_points_230[55];
+extern Uint32 death_chamber_render_objects_geometry_object_94_model_vertex_arrays_2_components[55];
+extern NJS_TEX death_chamber_render_objects_textures_94[60];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_94_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_243[7];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_244[6];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_245[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_246[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_97_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_97_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_97_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_97_4_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_97[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_94_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_94;
+extern NJS_POINT3 death_chamber_render_objects_points_231[13];
+extern Uint32 death_chamber_render_objects_geometry_object_95_model_vertex_arrays_2_components[13];
+extern NJS_TEX death_chamber_render_objects_textures_95[22];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_95_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_247[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_98_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_98[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_95_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_95;
+extern NJS_POINT3 death_chamber_render_objects_points_232[55];
+extern Uint32 death_chamber_render_objects_geometry_object_96_model_vertex_arrays_2_components[55];
+extern NJS_TEX death_chamber_render_objects_textures_96[60];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_96_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_248[7];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_249[6];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_250[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_251[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_99_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_99_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_99_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_99_4_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_99[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_96_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_96;
+extern NJS_POINT3 death_chamber_render_objects_points_233[39];
+extern Uint32 death_chamber_render_objects_geometry_object_97_model_vertex_arrays_2_components[39];
+extern NJS_TEX death_chamber_render_objects_textures_97[76];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_97_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_252[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_253[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_100_1_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_100_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_100[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_97_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_97;
+extern NJS_POINT3 death_chamber_render_objects_points_234[54];
+extern Uint32 death_chamber_render_objects_geometry_object_98_model_vertex_arrays_2_components[54];
+extern NJS_TEX death_chamber_render_objects_textures_98[60];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_98_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_254[7];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_255[6];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_256[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_257[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_101_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_101_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_101_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_101_4_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_101[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_98_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_98;
+extern NJS_POINT3 death_chamber_render_objects_points_235[39];
+extern Uint32 death_chamber_render_objects_geometry_object_99_model_vertex_arrays_2_components[39];
+extern NJS_TEX death_chamber_render_objects_textures_99[76];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_99_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_258[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_259[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_102_1_display_list[256];
+extern Uint8 death_chamber_render_objects_geometry_meshes_102_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_102[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_99_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_99;
+extern NJS_POINT3 death_chamber_render_objects_points_236[56];
+extern Uint32 death_chamber_render_objects_geometry_object_100_model_vertex_arrays_2_components[56];
+extern NJS_TEX death_chamber_render_objects_textures_100[62];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_100_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_260[7];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_261[6];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_262[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_263[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_103_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_103_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_103_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_103_4_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_103[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_100_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_100;
+extern NJS_POINT3 death_chamber_render_objects_points_237[8];
+extern Uint32 death_chamber_render_objects_geometry_object_101_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_101[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_101_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_264[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_104_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_104[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_101_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_101;
+extern NJS_POINT3 death_chamber_render_objects_points_238[30];
+extern Uint32 death_chamber_render_objects_geometry_object_102_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_102[47];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_102_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_265[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_266[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_105_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_105_2_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_105[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_102_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_102;
+extern NJS_POINT3 death_chamber_render_objects_points_239[4];
+extern Uint32 death_chamber_render_objects_geometry_object_103_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_103[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_103_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_267[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_106_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_106[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_103_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_103;
+extern NJS_POINT3 death_chamber_render_objects_points_240[4];
+extern Uint32 death_chamber_render_objects_geometry_object_104_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_104[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_104_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_268[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_107_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_107[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_104_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_104;
+extern NJS_POINT3 death_chamber_render_objects_points_241[21];
+extern Uint32 death_chamber_render_objects_geometry_object_105_model_vertex_arrays_2_components[21];
+extern NJS_TEX death_chamber_render_objects_textures_105[37];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_105_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_269[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_108_1_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_108[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_105_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_105;
+extern NJS_POINT3 death_chamber_render_objects_points_242[4];
+extern Uint32 death_chamber_render_objects_geometry_object_106_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_106[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_106_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_270[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_109_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_109[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_106_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_106;
+extern NJS_POINT3 death_chamber_render_objects_points_243[26];
+extern Uint32 death_chamber_render_objects_geometry_object_107_model_vertex_arrays_2_components[26];
+extern NJS_TEX death_chamber_render_objects_textures_107[36];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_107_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_271[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_272[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_273[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_110_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_110_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_110_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_110[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_107_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_107;
+extern NJS_POINT3 death_chamber_render_objects_points_244[19];
+extern Uint32 death_chamber_render_objects_geometry_object_108_model_vertex_arrays_2_components[19];
+extern NJS_TEX death_chamber_render_objects_textures_108[26];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_108_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_274[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_275[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_111_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_111_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_111[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_108_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_108;
+extern NJS_POINT3 death_chamber_render_objects_points_245[10];
+extern Uint32 death_chamber_render_objects_geometry_object_109_model_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_109[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_109_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_276[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_277[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_112_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_112_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_112[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_109_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_109;
+extern NJS_POINT3 death_chamber_render_objects_points_246[6];
+extern Uint32 death_chamber_render_objects_geometry_model_110_vertex_arrays_2_components[6];
+extern NJS_TEX death_chamber_render_objects_textures_110[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_110_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_278[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_113_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_113[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_110;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_110;
+extern NJS_POINT3 death_chamber_render_objects_points_247[38];
+extern Uint32 death_chamber_render_objects_geometry_object_111_model_vertex_arrays_2_components[38];
+extern NJS_TEX death_chamber_render_objects_textures_111[56];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_111_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_279[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_280[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_281[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_114_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_114_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_114_3_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_114[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_111_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_111;
+extern NJS_POINT3 death_chamber_render_objects_points_248[30];
+extern Uint32 death_chamber_render_objects_geometry_object_112_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_112[54];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_112_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_282[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_283[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_284[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_115_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_115_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_115_3_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_115[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_112_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_112;
+extern NJS_POINT3 death_chamber_render_objects_points_249[8];
+extern Uint32 death_chamber_render_objects_geometry_object_113_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_113[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_113_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_285[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_116_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_116[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_113_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_113;
+extern NJS_POINT3 death_chamber_render_objects_points_250[4];
+extern Uint32 death_chamber_render_objects_geometry_object_114_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_114[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_114_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_286[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_117_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_117[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_114_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_114;
+extern NJS_POINT3 death_chamber_render_objects_points_251[46];
+extern Uint32 death_chamber_render_objects_geometry_object_115_model_vertex_arrays_2_components[46];
+extern NJS_TEX death_chamber_render_objects_textures_115[74];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_115_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_287[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_288[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_118_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_118_2_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_118[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_115_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_115;
+extern NJS_POINT3 death_chamber_render_objects_points_252[115];
+extern Uint32 death_chamber_render_objects_geometry_object_116_model_vertex_arrays_2_components[115];
+extern NJS_TEX death_chamber_render_objects_textures_116[209];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_116_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_289[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_290[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_291[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_292[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_293[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_294[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_119_1_display_list[288];
+extern Uint8 death_chamber_render_objects_geometry_meshes_119_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_119_3_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_119_4_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_119_5_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_119_6_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_119[6];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_116_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_116;
+extern NJS_POINT3 death_chamber_render_objects_points_253[40];
+extern Uint32 death_chamber_render_objects_geometry_object_117_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_117[72];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_117_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_295[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_296[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_120_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_120_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_120[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_117_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_117;
+extern NJS_POINT3 death_chamber_render_objects_points_254[30];
+extern Uint32 death_chamber_render_objects_geometry_object_118_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_118[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_118_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_297[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_298[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_121_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_121_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_121[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_118_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_118;
+extern NJS_POINT3 death_chamber_render_objects_points_255[28];
+extern Uint32 death_chamber_render_objects_geometry_object_119_model_vertex_arrays_2_components[28];
+extern NJS_TEX death_chamber_render_objects_textures_119[32];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_119_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_299[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_300[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_122_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_122_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_122[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_119_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_119;
+extern NJS_POINT3 death_chamber_render_objects_points_256[30];
+extern Uint32 death_chamber_render_objects_geometry_object_120_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_120[48];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_120_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_301[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_302[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_123_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_123_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_123[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_120_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_120;
+extern NJS_POINT3 death_chamber_render_objects_points_257[43];
+extern Uint32 death_chamber_render_objects_geometry_object_121_model_vertex_arrays_2_components[43];
+extern NJS_TEX death_chamber_render_objects_textures_121[91];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_121_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_303[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_304[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_305[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_306[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_124_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_124_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_124_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_124_4_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_124[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_121_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_121;
+extern NJS_POINT3 death_chamber_render_objects_points_258[17];
+extern Uint32 death_chamber_render_objects_geometry_object_122_model_vertex_arrays_2_components[17];
+extern NJS_TEX death_chamber_render_objects_textures_122[36];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_122_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_307[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_308[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_125_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_125_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_125[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_122_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_122;
+extern NJS_POINT3 death_chamber_render_objects_points_259[116];
+extern Uint32 death_chamber_render_objects_geometry_object_123_model_vertex_arrays_2_components[116];
+extern NJS_TEX death_chamber_render_objects_textures_123[234];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_123_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_309[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_310[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_311[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_312[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_313[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_126_1_display_list[512];
+extern Uint8 death_chamber_render_objects_geometry_meshes_126_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_126_3_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_126_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_126_5_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_126[5];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_123_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_123;
+extern NJS_POINT3 death_chamber_render_objects_points_260[40];
+extern Uint32 death_chamber_render_objects_geometry_object_124_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_124[74];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_124_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_314[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_315[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_127_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_127_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_127[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_124_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_124;
+extern NJS_POINT3 death_chamber_render_objects_points_261[17];
+extern Uint32 death_chamber_render_objects_geometry_object_125_model_vertex_arrays_2_components[17];
+extern NJS_TEX death_chamber_render_objects_textures_125[24];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_125_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_316[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_128_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_128[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_125_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_125;
+extern NJS_POINT3 death_chamber_render_objects_points_262[16];
+extern Uint32 death_chamber_render_objects_geometry_object_126_model_vertex_arrays_2_components[16];
+extern NJS_TEX death_chamber_render_objects_textures_126[18];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_126_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_317[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_129_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_129[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_126_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_126;
+extern NJS_POINT3 death_chamber_render_objects_points_263[20];
+extern Uint32 death_chamber_render_objects_geometry_object_127_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_127[42];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_127_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_318[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_319[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_130_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_130_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_130[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_127_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_127;
+extern NJS_POINT3 death_chamber_render_objects_points_264[63];
+extern Uint32 death_chamber_render_objects_geometry_object_128_model_vertex_arrays_2_components[63];
+extern NJS_TEX death_chamber_render_objects_textures_128[114];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_128_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_320[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_321[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_322[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_323[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_131_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_131_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_131_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_131_4_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_131[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_128_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_128;
+extern NJS_POINT3 death_chamber_render_objects_points_265[6];
+extern Uint32 death_chamber_render_objects_geometry_object_129_model_vertex_arrays_2_components[6];
+extern NJS_TEX death_chamber_render_objects_textures_129[9];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_129_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_324[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_132_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_132[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_129_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_129;
+extern NJS_POINT3 death_chamber_render_objects_points_266[40];
+extern Uint32 death_chamber_render_objects_geometry_object_130_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_130[68];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_130_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_325[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_326[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_327[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_133_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_133_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_133_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_133[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_130_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_130;
+extern NJS_POINT3 death_chamber_render_objects_points_267[19];
+extern Uint32 death_chamber_render_objects_geometry_object_131_model_vertex_arrays_2_components[19];
+extern NJS_TEX death_chamber_render_objects_textures_131[29];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_131_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_328[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_134_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_134[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_131_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_131;
+extern NJS_POINT3 death_chamber_render_objects_points_268[132];
+extern Uint32 death_chamber_render_objects_geometry_object_132_model_vertex_arrays_2_components[132];
+extern NJS_TEX death_chamber_render_objects_textures_132[312];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_132_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_329[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_330[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_135_1_display_list[672];
+extern Uint8 death_chamber_render_objects_geometry_meshes_135_2_display_list[608];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_135[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_132_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_132;
+extern NJS_POINT3 death_chamber_render_objects_points_269[25];
+extern Uint32 death_chamber_render_objects_geometry_object_133_model_vertex_arrays_2_components[25];
+extern NJS_TEX death_chamber_render_objects_textures_133[49];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_133_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_331[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_332[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_136_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_136_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_136[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_133_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_133;
+extern NJS_POINT3 death_chamber_render_objects_points_270[72];
+extern Uint32 death_chamber_render_objects_geometry_model_134_vertex_arrays_2_components[72];
+extern NJS_TEX death_chamber_render_objects_textures_134[104];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_134_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_333[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_334[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_335[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_336[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_137_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_137_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_137_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_137_4_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_137[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_134;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_134;
+extern NJS_POINT3 death_chamber_render_objects_points_271[72];
+extern Uint32 death_chamber_render_objects_geometry_object_135_model_vertex_arrays_2_components[72];
+extern NJS_TEX death_chamber_render_objects_textures_135[100];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_135_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_337[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_338[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_339[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_340[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_138_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_138_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_138_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_138_4_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_138[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_135_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_135;
+extern NJS_POINT3 death_chamber_render_objects_points_272[71];
+extern Uint32 death_chamber_render_objects_geometry_model_136_vertex_arrays_2_components[71];
+extern NJS_TEX death_chamber_render_objects_textures_136[100];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_136_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_341[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_342[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_343[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_344[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_139_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_139_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_139_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_139_4_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_139[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_136;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_136;
+extern NJS_POINT3 death_chamber_render_objects_points_273[22];
+extern Uint32 death_chamber_render_objects_geometry_object_137_model_vertex_arrays_2_components[22];
+extern NJS_TEX death_chamber_render_objects_textures_137[39];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_137_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_345[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_346[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_347[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_140_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_140_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_140_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_140[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_137_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_137;
+extern NJS_POINT3 death_chamber_render_objects_points_274[22];
+extern Uint32 death_chamber_render_objects_geometry_object_138_model_vertex_arrays_2_components[22];
+extern NJS_TEX death_chamber_render_objects_textures_138[39];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_138_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_348[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_349[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_350[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_141_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_141_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_141_3_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_141[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_138_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_138;
+extern NJS_POINT3 death_chamber_render_objects_points_275[47];
+extern Uint32 death_chamber_render_objects_geometry_object_139_model_vertex_arrays_2_components[47];
+extern NJS_TEX death_chamber_render_objects_textures_139[85];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_139_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_351[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_352[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_353[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_142_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_142_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_142_3_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_142[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_139_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_139;
+extern NJS_POINT3 death_chamber_render_objects_points_276[29];
+extern Uint32 death_chamber_render_objects_geometry_object_140_model_vertex_arrays_2_components[29];
+extern NJS_TEX death_chamber_render_objects_textures_140[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_140_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_354[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_355[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_143_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_143_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_143[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_140_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_140;
+extern NJS_POINT3 death_chamber_render_objects_points_277[29];
+extern Uint32 death_chamber_render_objects_geometry_object_141_model_vertex_arrays_2_components[29];
+extern NJS_TEX death_chamber_render_objects_textures_141[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_141_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_356[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_357[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_144_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_144_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_144[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_141_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_141;
+extern NJS_POINT3 death_chamber_render_objects_points_278[29];
+extern Uint32 death_chamber_render_objects_geometry_object_142_model_vertex_arrays_2_components[29];
+extern NJS_TEX death_chamber_render_objects_textures_142[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_142_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_358[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_359[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_145_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_145_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_145[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_142_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_142;
+extern NJS_POINT3 death_chamber_render_objects_points_279[8];
+extern Uint32 death_chamber_render_objects_geometry_object_143_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_143[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_143_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_360[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_146_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_146[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_143_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_143;
+extern NJS_POINT3 death_chamber_render_objects_points_280[12];
+extern Uint32 death_chamber_render_objects_geometry_object_144_model_vertex_arrays_2_components[12];
+extern NJS_TEX death_chamber_render_objects_textures_144[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_144_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_361[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_147_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_147[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_144_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_144;
+extern NJS_POINT3 death_chamber_render_objects_points_281[8];
+extern Uint32 death_chamber_render_objects_geometry_object_145_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_145[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_145_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_362[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_148_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_148[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_145_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_145;
+extern NJS_POINT3 death_chamber_render_objects_points_282[26];
+extern Uint32 death_chamber_render_objects_geometry_object_146_model_vertex_arrays_2_components[26];
+extern NJS_TEX death_chamber_render_objects_textures_146[38];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_146_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_363[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_364[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_149_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_149_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_149[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_146_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_146;
+extern NJS_POINT3 death_chamber_render_objects_points_283[4];
+extern Uint32 death_chamber_render_objects_geometry_object_147_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_147[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_147_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_365[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_150_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_150[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_147_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_147;
+extern NJS_POINT3 death_chamber_render_objects_points_284[4];
+extern Uint32 death_chamber_render_objects_geometry_object_148_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_148[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_148_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_366[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_151_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_151[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_148_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_148;
+extern NJS_POINT3 death_chamber_render_objects_points_285[21];
+extern Uint32 death_chamber_render_objects_geometry_object_149_model_vertex_arrays_2_components[21];
+extern NJS_TEX death_chamber_render_objects_textures_149[37];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_149_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_367[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_152_1_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_152[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_149_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_149;
+extern NJS_POINT3 death_chamber_render_objects_points_286[6];
+extern Uint32 death_chamber_render_objects_geometry_model_150_vertex_arrays_2_components[6];
+extern NJS_TEX death_chamber_render_objects_textures_150[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_150_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_368[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_153_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_153[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_150;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_150;
+extern NJS_POINT3 death_chamber_render_objects_points_287[36];
+extern Uint32 death_chamber_render_objects_geometry_object_151_model_vertex_arrays_2_components[36];
+extern NJS_TEX death_chamber_render_objects_textures_151[52];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_151_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_369[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_370[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_371[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_154_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_154_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_154_3_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_154[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_151_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_151;
+extern NJS_POINT3 death_chamber_render_objects_points_288[30];
+extern Uint32 death_chamber_render_objects_geometry_object_152_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_152[54];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_152_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_372[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_373[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_374[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_155_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_155_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_155_3_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_155[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_152_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_152;
+extern NJS_POINT3 death_chamber_render_objects_points_289[4];
+extern Uint32 death_chamber_render_objects_geometry_object_153_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_153[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_153_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_375[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_156_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_156[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_153_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_153;
+extern NJS_POINT3 death_chamber_render_objects_points_290[8];
+extern Uint32 death_chamber_render_objects_geometry_object_154_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_154[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_154_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_376[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_157_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_157[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_154_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_154;
+extern NJS_POINT3 death_chamber_render_objects_points_291[11];
+extern Uint32 death_chamber_render_objects_geometry_model_155_vertex_arrays_2_components[11];
+extern NJS_TEX death_chamber_render_objects_textures_155[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_155_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_377[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_378[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_158_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_158_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_158[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_155;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_155;
+extern NJS_POINT3 death_chamber_render_objects_points_292[12];
+extern Uint32 death_chamber_render_objects_geometry_model_156_vertex_arrays_2_components[12];
+extern NJS_TEX death_chamber_render_objects_textures_156[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_156_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_379[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_380[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_159_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_159_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_159[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_156;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_156;
+extern NJS_POINT3 death_chamber_render_objects_points_293[59];
+extern Uint32 death_chamber_render_objects_geometry_object_157_model_vertex_arrays_2_components[59];
+extern NJS_TEX death_chamber_render_objects_textures_157[124];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_157_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_381[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_382[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_383[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_384[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_385[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_160_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_160_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_160_3_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_160_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_160_5_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_160[5];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_157_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_157;
+extern NJS_POINT3 death_chamber_render_objects_points_294[34];
+extern Uint32 death_chamber_render_objects_geometry_object_158_model_vertex_arrays_2_components[34];
+extern NJS_TEX death_chamber_render_objects_textures_158[86];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_158_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_386[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_387[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_161_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_161_2_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_161[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_158_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_158;
+extern NJS_POINT3 death_chamber_render_objects_points_295[22];
+extern Uint32 death_chamber_render_objects_geometry_model_159_vertex_arrays_2_components[22];
+extern NJS_TEX death_chamber_render_objects_textures_159[64];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_159_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_388[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_389[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_390[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_162_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_162_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_162_3_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_162[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_159;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_159;
+extern NJS_POINT3 death_chamber_render_objects_points_296[56];
+extern Uint32 death_chamber_render_objects_geometry_object_160_model_vertex_arrays_2_components[56];
+extern NJS_TEX death_chamber_render_objects_textures_160[64];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_160_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_391[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_392[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_393[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_163_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_163_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_163_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_163[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_160_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_160;
+extern NJS_POINT3 death_chamber_render_objects_points_297[48];
+extern Uint32 death_chamber_render_objects_geometry_object_161_model_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_render_objects_textures_161[58];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_161_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_394[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_395[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_396[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_164_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_164_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_164_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_164[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_161_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_161;
+extern NJS_POINT3 death_chamber_render_objects_points_298[55];
+extern Uint32 death_chamber_render_objects_geometry_object_162_model_vertex_arrays_2_components[55];
+extern NJS_TEX death_chamber_render_objects_textures_162[84];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_162_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_397[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_398[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_399[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_165_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_165_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_165_3_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_165[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_162_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_162;
+extern NJS_POINT3 death_chamber_render_objects_points_299[135];
+extern Uint32 death_chamber_render_objects_geometry_object_163_model_vertex_arrays_2_components[135];
+extern NJS_TEX death_chamber_render_objects_textures_163[233];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_163_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_400[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_401[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_402[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_403[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_404[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_405[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_166_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_166_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_166_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_166_4_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_166_5_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_166_6_display_list[160];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_166[6];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_163_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_163;
+extern NJS_POINT3 death_chamber_render_objects_points_300[40];
+extern Uint32 death_chamber_render_objects_geometry_model_164_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_164[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_164_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_406[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_407[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_167_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_167_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_167[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_164;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_164;
+extern NJS_POINT3 death_chamber_render_objects_points_301[40];
+extern Uint32 death_chamber_render_objects_geometry_model_165_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_165[68];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_165_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_408[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_409[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_168_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_168_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_168[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_165;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_165;
+extern NJS_POINT3 death_chamber_render_objects_points_302[40];
+extern Uint32 death_chamber_render_objects_geometry_model_166_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_166[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_166_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_410[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_411[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_169_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_169_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_169[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_166;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_166;
+extern NJS_POINT3 death_chamber_render_objects_points_303[40];
+extern Uint32 death_chamber_render_objects_geometry_model_167_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_167[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_167_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_412[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_413[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_170_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_170_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_170[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_167;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_167;
+extern NJS_POINT3 death_chamber_render_objects_points_304[19];
+extern Uint32 death_chamber_render_objects_geometry_object_168_model_vertex_arrays_2_components[19];
+extern NJS_TEX death_chamber_render_objects_textures_168[41];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_168_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_414[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_415[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_171_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_171_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_171[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_168_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_168;
+extern NJS_POINT3 death_chamber_render_objects_points_305[113];
+extern Uint32 death_chamber_render_objects_geometry_object_169_model_vertex_arrays_2_components[113];
+extern NJS_TEX death_chamber_render_objects_textures_169[203];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_169_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_416[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_417[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_418[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_419[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_420[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_421[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_172_1_display_list[288];
+extern Uint8 death_chamber_render_objects_geometry_meshes_172_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_172_3_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_172_4_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_172_5_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_172_6_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_172[6];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_169_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_169;
+extern NJS_POINT3 death_chamber_render_objects_points_306[30];
+extern Uint32 death_chamber_render_objects_geometry_object_170_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_170[48];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_170_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_422[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_173_1_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_173[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_170_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_170;
+extern NJS_POINT3 death_chamber_render_objects_points_307[38];
+extern Uint32 death_chamber_render_objects_geometry_object_171_model_vertex_arrays_2_components[38];
+extern NJS_TEX death_chamber_render_objects_textures_171[80];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_171_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_423[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_424[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_174_1_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_174_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_174[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_171_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_171;
+extern NJS_POINT3 death_chamber_render_objects_points_308[40];
+extern Uint32 death_chamber_render_objects_geometry_object_172_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_172[70];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_172_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_425[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_426[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_175_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_175_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_175[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_172_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_172;
+extern NJS_POINT3 death_chamber_render_objects_points_309[31];
+extern Uint32 death_chamber_render_objects_geometry_object_173_model_vertex_arrays_2_components[31];
+extern NJS_TEX death_chamber_render_objects_textures_173[54];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_173_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_427[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_428[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_176_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_176_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_176[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_173_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_173;
+extern NJS_POINT3 death_chamber_render_objects_points_310[26];
+extern Uint32 death_chamber_render_objects_geometry_object_174_model_vertex_arrays_2_components[26];
+extern NJS_TEX death_chamber_render_objects_textures_174[32];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_174_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_429[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_430[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_177_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_177_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_177[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_174_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_174;
+extern NJS_POINT3 death_chamber_render_objects_points_311[30];
+extern Uint32 death_chamber_render_objects_geometry_object_175_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_175[48];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_175_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_431[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_432[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_178_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_178_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_178[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_175_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_175;
+extern NJS_POINT3 death_chamber_render_objects_points_312[17];
+extern Uint32 death_chamber_render_objects_geometry_object_176_model_vertex_arrays_2_components[17];
+extern NJS_TEX death_chamber_render_objects_textures_176[36];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_176_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_433[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_434[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_179_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_179_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_179[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_176_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_176;
+extern NJS_POINT3 death_chamber_render_objects_points_313[43];
+extern Uint32 death_chamber_render_objects_geometry_object_177_model_vertex_arrays_2_components[43];
+extern NJS_TEX death_chamber_render_objects_textures_177[93];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_177_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_435[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_436[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_437[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_438[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_180_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_180_2_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_180_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_180_4_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_180[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_177_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_177;
+extern NJS_POINT3 death_chamber_render_objects_points_314[114];
+extern Uint32 death_chamber_render_objects_geometry_object_178_model_vertex_arrays_2_components[114];
+extern NJS_TEX death_chamber_render_objects_textures_178[224];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_178_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_439[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_440[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_441[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_442[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_181_1_display_list[512];
+extern Uint8 death_chamber_render_objects_geometry_meshes_181_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_181_3_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_181_4_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_181[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_178_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_178;
+extern NJS_POINT3 death_chamber_render_objects_points_315[40];
+extern Uint32 death_chamber_render_objects_geometry_object_179_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_179[76];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_179_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_443[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_444[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_182_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_182_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_182[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_179_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_179;
+extern NJS_POINT3 death_chamber_render_objects_points_316[19];
+extern Uint32 death_chamber_render_objects_geometry_object_180_model_vertex_arrays_2_components[19];
+extern NJS_TEX death_chamber_render_objects_textures_180[24];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_180_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_445[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_183_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_183[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_180_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_180;
+extern NJS_POINT3 death_chamber_render_objects_points_317[16];
+extern Uint32 death_chamber_render_objects_geometry_object_181_model_vertex_arrays_2_components[16];
+extern NJS_TEX death_chamber_render_objects_textures_181[18];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_181_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_446[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_184_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_184[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_181_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_181;
+extern NJS_POINT3 death_chamber_render_objects_points_318[20];
+extern Uint32 death_chamber_render_objects_geometry_object_182_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_182[42];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_182_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_447[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_448[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_185_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_185_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_185[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_182_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_182;
+extern NJS_POINT3 death_chamber_render_objects_points_319[62];
+extern Uint32 death_chamber_render_objects_geometry_object_183_model_vertex_arrays_2_components[62];
+extern NJS_TEX death_chamber_render_objects_textures_183[114];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_183_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_449[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_450[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_451[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_452[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_186_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_186_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_186_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_186_4_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_186[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_183_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_183;
+extern NJS_POINT3 death_chamber_render_objects_points_320[22];
+extern Uint32 death_chamber_render_objects_geometry_model_184_vertex_arrays_2_components[22];
+extern NJS_TEX death_chamber_render_objects_textures_184[64];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_184_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_453[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_454[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_455[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_187_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_187_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_187_3_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_187[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_184;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_184;
+extern NJS_POINT3 death_chamber_render_objects_points_321[58];
+extern Uint32 death_chamber_render_objects_geometry_object_185_model_vertex_arrays_2_components[58];
+extern NJS_TEX death_chamber_render_objects_textures_185[68];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_185_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_456[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_457[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_458[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_188_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_188_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_188_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_188[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_185_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_185;
+extern NJS_POINT3 death_chamber_render_objects_points_322[48];
+extern Uint32 death_chamber_render_objects_geometry_object_186_model_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_render_objects_textures_186[58];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_186_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_459[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_460[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_461[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_189_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_189_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_189_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_189[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_186_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_186;
+extern NJS_POINT3 death_chamber_render_objects_points_323[10];
+extern Uint32 death_chamber_render_objects_geometry_object_187_model_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_187[16];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_187_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_462[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_463[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_190_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_190_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_190[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_187_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_187;
+extern NJS_POINT3 death_chamber_render_objects_points_324[4];
+extern Uint32 death_chamber_render_objects_geometry_object_188_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_188[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_188_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_464[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_191_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_191[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_188_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_188;
+extern NJS_POINT3 death_chamber_render_objects_points_325[8];
+extern Uint32 death_chamber_render_objects_geometry_object_189_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_189[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_189_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_465[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_192_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_192[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_189_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_189;
+extern NJS_POINT3 death_chamber_render_objects_points_326[26];
+extern Uint32 death_chamber_render_objects_geometry_object_190_model_vertex_arrays_2_components[26];
+extern NJS_TEX death_chamber_render_objects_textures_190[38];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_190_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_466[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_467[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_193_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_193_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_193[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_190_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_190;
+extern NJS_POINT3 death_chamber_render_objects_points_327[4];
+extern Uint32 death_chamber_render_objects_geometry_object_191_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_191[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_191_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_468[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_194_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_194[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_191_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_191;
+extern NJS_POINT3 death_chamber_render_objects_points_328[4];
+extern Uint32 death_chamber_render_objects_geometry_object_192_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_192[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_192_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_469[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_195_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_195[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_192_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_192;
+extern NJS_POINT3 death_chamber_render_objects_points_329[23];
+extern Uint32 death_chamber_render_objects_geometry_object_193_model_vertex_arrays_2_components[23];
+extern NJS_TEX death_chamber_render_objects_textures_193[44];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_193_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_470[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_196_1_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_196[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_193_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_193;
+extern NJS_POINT3 death_chamber_render_objects_points_330[18];
+extern Uint32 death_chamber_render_objects_geometry_object_194_model_vertex_arrays_2_components[18];
+extern NJS_TEX death_chamber_render_objects_textures_194[34];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_194_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_471[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_197_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_197[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_194_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_194;
+extern NJS_POINT3 death_chamber_render_objects_points_331[4];
+extern Uint32 death_chamber_render_objects_geometry_object_195_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_195[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_195_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_472[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_198_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_198[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_195_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_195;
+extern NJS_POINT3 death_chamber_render_objects_points_332[13];
+extern Uint32 death_chamber_render_objects_geometry_object_196_model_vertex_arrays_2_components[13];
+extern NJS_TEX death_chamber_render_objects_textures_196[21];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_196_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_473[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_199_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_199[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_196_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_196;
+extern NJS_POINT3 death_chamber_render_objects_points_333[10];
+extern Uint32 death_chamber_render_objects_geometry_model_197_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_197[18];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_197_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_474[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_200_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_200[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_197;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_197;
+extern NJS_POINT3 death_chamber_render_objects_points_334[6];
+extern Uint32 death_chamber_render_objects_geometry_model_198_vertex_arrays_2_components[6];
+extern NJS_TEX death_chamber_render_objects_textures_198[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_198_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_475[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_201_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_201[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_198;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_198;
+extern NJS_POINT3 death_chamber_render_objects_points_335[10];
+extern Uint32 death_chamber_render_objects_geometry_model_199_vertex_arrays_2_components[10];
+extern NJS_TEX death_chamber_render_objects_textures_199[12];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_199_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_476[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_477[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_202_1_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_202_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_202[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_199;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_199;
+extern NJS_POINT3 death_chamber_render_objects_points_336[36];
+extern Uint32 death_chamber_render_objects_geometry_object_200_model_vertex_arrays_2_components[36];
+extern NJS_TEX death_chamber_render_objects_textures_200[52];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_200_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_478[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_479[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_480[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_203_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_203_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_203_3_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_203[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_200_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_200;
+extern NJS_POINT3 death_chamber_render_objects_points_337[4];
+extern Uint32 death_chamber_render_objects_geometry_object_201_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_201[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_201_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_481[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_204_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_204[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_201_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_201;
+extern NJS_POINT3 death_chamber_render_objects_points_338[26];
+extern Uint32 death_chamber_render_objects_geometry_object_202_model_vertex_arrays_2_components[26];
+extern NJS_TEX death_chamber_render_objects_textures_202[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_202_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_482[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_483[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_205_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_205_2_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_205[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_202_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_202;
+extern NJS_POINT3 death_chamber_render_objects_points_339[8];
+extern Uint32 death_chamber_render_objects_geometry_object_203_model_vertex_arrays_2_components[8];
+extern NJS_TEX death_chamber_render_objects_textures_203[8];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_203_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_484[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_206_1_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_206[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_203_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_203;
+extern NJS_POINT3 death_chamber_render_objects_points_340[4];
+extern Uint32 death_chamber_render_objects_geometry_object_204_model_vertex_arrays_2_components[4];
+extern NJS_TEX death_chamber_render_objects_textures_204[4];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_204_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_485[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_207_1_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_207[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_204_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_204;
+extern NJS_POINT3 death_chamber_render_objects_points_341[41];
+extern Uint32 death_chamber_render_objects_geometry_object_205_model_vertex_arrays_2_components[41];
+extern NJS_TEX death_chamber_render_objects_textures_205[68];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_205_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_486[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_487[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_208_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_208_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_208[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_205_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_205;
+extern NJS_POINT3 death_chamber_render_objects_points_342[65];
+extern Uint32 death_chamber_render_objects_geometry_object_206_model_vertex_arrays_2_components[65];
+extern NJS_TEX death_chamber_render_objects_textures_206[138];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_206_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_488[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_489[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_490[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_491[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_209_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_209_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_209_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_209_4_display_list[352];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_209[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_206_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_206;
+extern NJS_POINT3 death_chamber_render_objects_points_343[139];
+extern Uint32 death_chamber_render_objects_geometry_object_207_model_vertex_arrays_2_components[139];
+extern NJS_TEX death_chamber_render_objects_textures_207[255];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_207_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_492[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_493[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_494[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_495[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_496[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_497[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_498[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_210_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_210_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_210_3_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_210_4_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_210_5_display_list[288];
+extern Uint8 death_chamber_render_objects_geometry_meshes_210_6_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_210_7_display_list[256];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_210[7];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_207_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_207;
+extern NJS_POINT3 death_chamber_render_objects_points_344[40];
+extern Uint32 death_chamber_render_objects_geometry_object_208_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_208[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_208_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_499[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_500[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_211_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_211_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_211[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_208_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_208;
+extern NJS_POINT3 death_chamber_render_objects_points_345[40];
+extern Uint32 death_chamber_render_objects_geometry_object_209_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_209[68];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_209_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_501[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_502[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_212_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_212_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_212[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_209_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_209;
+extern NJS_POINT3 death_chamber_render_objects_points_346[40];
+extern Uint32 death_chamber_render_objects_geometry_object_210_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_210[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_210_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_503[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_504[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_213_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_213_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_213[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_210_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_210;
+extern NJS_POINT3 death_chamber_render_objects_points_347[49];
+extern Uint32 death_chamber_render_objects_geometry_object_211_model_vertex_arrays_2_components[49];
+extern NJS_TEX death_chamber_render_objects_textures_211[106];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_211_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_505[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_506[2];
+extern Uint8 death_chamber_render_objects_geometry_meshes_214_1_display_list[320];
+extern Uint8 death_chamber_render_objects_geometry_meshes_214_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_214[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_211_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_211;
+extern NJS_POINT3 death_chamber_render_objects_points_348[91];
+extern Uint32 death_chamber_render_objects_geometry_object_212_model_vertex_arrays_2_components[91];
+extern NJS_TEX death_chamber_render_objects_textures_212[138];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_212_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_507[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_508[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_509[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_510[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_511[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_215_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_215_2_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_215_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_215_4_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_215_5_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_215[5];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_212_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_212;
+extern NJS_POINT3 death_chamber_render_objects_points_349[37];
+extern Uint32 death_chamber_render_objects_geometry_object_213_model_vertex_arrays_2_components[37];
+extern NJS_TEX death_chamber_render_objects_textures_213[54];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_213_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_512[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_513[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_216_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_216_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_216[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_213_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_213;
+extern NJS_POINT3 death_chamber_render_objects_points_350[42];
+extern Uint32 death_chamber_render_objects_geometry_object_214_model_vertex_arrays_2_components[42];
+extern NJS_TEX death_chamber_render_objects_textures_214[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_214_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_514[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_515[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_217_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_217_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_217[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_214_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_214;
+extern NJS_POINT3 death_chamber_render_objects_points_351[40];
+extern Uint32 death_chamber_render_objects_geometry_object_215_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_215[68];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_215_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_516[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_517[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_218_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_218_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_218[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_215_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_215;
+extern NJS_POINT3 death_chamber_render_objects_points_352[30];
+extern Uint32 death_chamber_render_objects_geometry_object_216_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_216[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_216_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_518[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_519[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_219_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_219_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_219[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_216_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_216;
+extern NJS_POINT3 death_chamber_render_objects_points_353[24];
+extern Uint32 death_chamber_render_objects_geometry_object_217_model_vertex_arrays_2_components[24];
+extern NJS_TEX death_chamber_render_objects_textures_217[32];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_217_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_520[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_521[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_220_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_220_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_220[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_217_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_217;
+extern NJS_POINT3 death_chamber_render_objects_points_354[30];
+extern Uint32 death_chamber_render_objects_geometry_object_218_model_vertex_arrays_2_components[30];
+extern NJS_TEX death_chamber_render_objects_textures_218[50];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_218_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_522[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_523[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_221_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_221_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_221[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_218_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_218;
+extern NJS_POINT3 death_chamber_render_objects_points_355[17];
+extern Uint32 death_chamber_render_objects_geometry_object_219_model_vertex_arrays_2_components[17];
+extern NJS_TEX death_chamber_render_objects_textures_219[36];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_219_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_524[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_525[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_222_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_222_2_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_222[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_219_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_219;
+extern NJS_POINT3 death_chamber_render_objects_points_356[20];
+extern Uint32 death_chamber_render_objects_geometry_object_220_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_220[39];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_220_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_526[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_527[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_528[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_529[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_223_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_223_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_223_3_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_223_4_display_list[32];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_223[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_220_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_220;
+extern NJS_POINT3 death_chamber_render_objects_points_357[26];
+extern Uint32 death_chamber_render_objects_geometry_object_221_model_vertex_arrays_2_components[26];
+extern NJS_TEX death_chamber_render_objects_textures_221[52];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_221_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_530[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_531[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_532[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_533[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_224_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_224_2_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_224_3_display_list[32];
+extern Uint8 death_chamber_render_objects_geometry_meshes_224_4_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_224[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_221_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_221;
+extern NJS_POINT3 death_chamber_render_objects_points_358[13];
+extern Uint32 death_chamber_render_objects_geometry_object_222_model_vertex_arrays_2_components[13];
+extern NJS_TEX death_chamber_render_objects_textures_222[18];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_222_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_534[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_225_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_225[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_222_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_222;
+extern NJS_POINT3 death_chamber_render_objects_points_359[127];
+extern Uint32 death_chamber_render_objects_geometry_object_223_model_vertex_arrays_2_components[127];
+extern NJS_TEX death_chamber_render_objects_textures_223[316];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_223_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_535[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_226_1_display_list[1472];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_226[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_223_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_223;
+extern NJS_POINT3 death_chamber_render_objects_points_360[111];
+extern Uint32 death_chamber_render_objects_geometry_object_224_model_vertex_arrays_2_components[111];
+extern NJS_TEX death_chamber_render_objects_textures_224[222];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_224_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_536[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_537[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_538[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_539[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_227_1_display_list[512];
+extern Uint8 death_chamber_render_objects_geometry_meshes_227_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_227_3_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_227_4_display_list[64];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_227[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_224_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_224;
+extern NJS_POINT3 death_chamber_render_objects_points_361[40];
+extern Uint32 death_chamber_render_objects_geometry_object_225_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_225[74];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_225_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_540[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_541[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_228_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_228_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_228[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_225_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_225;
+extern NJS_POINT3 death_chamber_render_objects_points_362[20];
+extern Uint32 death_chamber_render_objects_geometry_object_226_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_226[28];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_226_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_542[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_229_1_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_229[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_226_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_226;
+extern NJS_POINT3 death_chamber_render_objects_points_363[18];
+extern Uint32 death_chamber_render_objects_geometry_object_227_model_vertex_arrays_2_components[18];
+extern NJS_TEX death_chamber_render_objects_textures_227[18];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_227_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_543[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_230_1_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_230[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_227_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_227;
+extern NJS_POINT3 death_chamber_render_objects_points_364[20];
+extern Uint32 death_chamber_render_objects_geometry_object_228_model_vertex_arrays_2_components[20];
+extern NJS_TEX death_chamber_render_objects_textures_228[42];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_228_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_544[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_545[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_231_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_231_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_231[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_228_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_228;
+extern NJS_POINT3 death_chamber_render_objects_points_365[66];
+extern Uint32 death_chamber_render_objects_geometry_object_229_model_vertex_arrays_2_components[66];
+extern NJS_TEX death_chamber_render_objects_textures_229[122];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_229_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_546[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_547[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_548[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_549[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_232_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_232_2_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_232_3_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_232_4_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_232[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_229_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_229;
+extern NJS_POINT3 death_chamber_render_objects_points_366[96];
+extern Uint32 death_chamber_render_objects_geometry_object_230_model_vertex_arrays_2_components[96];
+extern NJS_TEX death_chamber_render_objects_textures_230[204];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_230_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_550[10];
+extern Uint8 death_chamber_render_objects_geometry_meshes_233_1_display_list[736];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_233[1];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_230_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_230;
+extern NJS_POINT3 death_chamber_render_objects_points_367[29];
+extern Uint32 death_chamber_render_objects_geometry_object_231_model_vertex_arrays_2_components[29];
+extern NJS_TEX death_chamber_render_objects_textures_231[47];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_231_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_551[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_552[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_234_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_234_2_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_234[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_231_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_231;
+extern NJS_POINT3 death_chamber_render_objects_points_368[31];
+extern Uint32 death_chamber_render_objects_geometry_object_232_model_vertex_arrays_2_components[31];
+extern NJS_TEX death_chamber_render_objects_textures_232[70];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_232_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_553[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_554[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_555[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_235_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_235_2_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_235_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_235[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_232_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_232;
+extern NJS_POINT3 death_chamber_render_objects_points_369[22];
+extern Uint32 death_chamber_render_objects_geometry_model_233_vertex_arrays_2_components[22];
+extern NJS_TEX death_chamber_render_objects_textures_233[58];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_233_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_556[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_557[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_236_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_236_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_236[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_233;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_233;
+extern NJS_POINT3 death_chamber_render_objects_points_370[42];
+extern Uint32 death_chamber_render_objects_geometry_model_234_vertex_arrays_2_components[42];
+extern NJS_TEX death_chamber_render_objects_textures_234[82];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_234_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_558[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_559[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_237_1_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_237_2_display_list[224];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_237[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_234;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_234;
+extern NJS_POINT3 death_chamber_render_objects_points_371[33];
+extern Uint32 death_chamber_render_objects_geometry_model_235_vertex_arrays_2_components[33];
+extern NJS_TEX death_chamber_render_objects_textures_235[86];
+extern GJS_ARRAY death_chamber_render_objects_geometry_model_235_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_560[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_561[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_238_1_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_238_2_display_list[192];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_238[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_model_235;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_235;
+extern NJS_POINT3 death_chamber_render_objects_points_372[56];
+extern Uint32 death_chamber_render_objects_geometry_object_236_model_vertex_arrays_2_components[56];
+extern NJS_TEX death_chamber_render_objects_textures_236[64];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_236_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_562[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_563[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_564[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_239_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_239_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_239_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_239[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_236_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_236;
+extern NJS_POINT3 death_chamber_render_objects_points_373[50];
+extern Uint32 death_chamber_render_objects_geometry_object_237_model_vertex_arrays_2_components[50];
+extern NJS_TEX death_chamber_render_objects_textures_237[58];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_237_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_565[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_566[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_567[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_240_1_display_list[64];
+extern Uint8 death_chamber_render_objects_geometry_meshes_240_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_240_3_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_240[3];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_237_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_237;
+extern NJS_POINT3 death_chamber_render_objects_points_374[74];
+extern Uint32 death_chamber_render_objects_geometry_object_238_model_vertex_arrays_2_components[74];
+extern NJS_TEX death_chamber_render_objects_textures_238[144];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_238_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_568[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_569[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_570[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_571[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_241_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_241_2_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_241_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_241_4_display_list[352];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_241[4];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_238_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_238;
+extern NJS_POINT3 death_chamber_render_objects_points_375[130];
+extern Uint32 death_chamber_render_objects_geometry_object_239_model_vertex_arrays_2_components[130];
+extern NJS_TEX death_chamber_render_objects_textures_239[237];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_239_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_572[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_573[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_574[1];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_575[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_576[2];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_577[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_242_1_display_list[96];
+extern Uint8 death_chamber_render_objects_geometry_meshes_242_2_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_242_3_display_list[128];
+extern Uint8 death_chamber_render_objects_geometry_meshes_242_4_display_list[192];
+extern Uint8 death_chamber_render_objects_geometry_meshes_242_5_display_list[224];
+extern Uint8 death_chamber_render_objects_geometry_meshes_242_6_display_list[128];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_242[6];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_239_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_239;
+extern NJS_POINT3 death_chamber_render_objects_points_376[40];
+extern Uint32 death_chamber_render_objects_geometry_object_240_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_240[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_240_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_578[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_579[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_243_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_243_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_243[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_240_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_240;
+extern NJS_POINT3 death_chamber_render_objects_points_377[40];
+extern Uint32 death_chamber_render_objects_geometry_object_241_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_241[68];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_241_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_580[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_581[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_244_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_244_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_244[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_241_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_241;
+extern NJS_POINT3 death_chamber_render_objects_points_378[40];
+extern Uint32 death_chamber_render_objects_geometry_object_242_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_242[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_242_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_582[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_583[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_245_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_245_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_245[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_242_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_242;
+extern NJS_POINT3 death_chamber_render_objects_points_379[40];
+extern Uint32 death_chamber_render_objects_geometry_object_243_model_vertex_arrays_2_components[40];
+extern NJS_TEX death_chamber_render_objects_textures_243[66];
+extern GJS_ARRAY death_chamber_render_objects_geometry_object_243_model_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_584[10];
+extern GJS_MATERIAL death_chamber_render_objects_geometry_materials_585[1];
+extern Uint8 death_chamber_render_objects_geometry_meshes_246_1_display_list[160];
+extern Uint8 death_chamber_render_objects_geometry_meshes_246_2_display_list[96];
+extern GJS_MESHSET death_chamber_render_objects_geometry_meshes_246[2];
+extern GJS_MODEL death_chamber_render_objects_geometry_object_243_model;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_243;
+extern NJS_OBJECT death_chamber_render_objects_object_137;
+extern NJS_OBJECT death_chamber_render_objects_object_138;
+extern NJS_OBJECT death_chamber_render_objects_object_139;
+extern NJS_OBJECT death_chamber_render_objects_object_140;
+extern NJS_OBJECT death_chamber_render_objects_object_141;
+extern NJS_OBJECT death_chamber_render_objects_object_142;
+extern NJS_OBJECT death_chamber_render_objects_object_143;
+extern NJS_OBJECT death_chamber_render_objects_object_144;
+extern NJS_OBJECT death_chamber_render_objects_object_145;
+extern NJS_OBJECT death_chamber_render_objects_object_146;
+extern NJS_OBJECT death_chamber_render_objects_object_147;
+extern NJS_OBJECT death_chamber_render_objects_object_148;
+extern NJS_OBJECT death_chamber_render_objects_object_149;
+extern NJS_OBJECT death_chamber_render_objects_object_150;
+extern NJS_OBJECT death_chamber_render_objects_object_151;
+extern NJS_OBJECT death_chamber_render_objects_object_152;
+extern NJS_OBJECT death_chamber_render_objects_object_153;
+extern NJS_OBJECT death_chamber_render_objects_object_154;
+extern NJS_OBJECT death_chamber_render_objects_object_155;
+extern NJS_OBJECT death_chamber_render_objects_object_156;
+extern NJS_OBJECT death_chamber_render_objects_object_157;
+extern NJS_OBJECT death_chamber_render_objects_object_158;
+extern NJS_OBJECT death_chamber_render_objects_object_159;
+extern NJS_OBJECT death_chamber_render_objects_object_160;
+extern NJS_OBJECT death_chamber_render_objects_object_161;
+extern NJS_OBJECT death_chamber_render_objects_object_162;
+extern NJS_OBJECT death_chamber_render_objects_object_163;
+extern NJS_OBJECT death_chamber_render_objects_object_164;
+extern NJS_OBJECT death_chamber_render_objects_object_165;
+extern NJS_OBJECT death_chamber_render_objects_object_166;
+extern NJS_OBJECT death_chamber_render_objects_object_167;
+extern NJS_OBJECT death_chamber_render_objects_object_168;
+extern NJS_OBJECT death_chamber_render_objects_object_169;
+extern NJS_OBJECT death_chamber_render_objects_object_170;
+extern NJS_OBJECT death_chamber_render_objects_object_171;
+extern NJS_OBJECT death_chamber_render_objects_object_172;
+extern NJS_OBJECT death_chamber_render_objects_object_173;
+extern NJS_OBJECT death_chamber_render_objects_object_174;
+extern NJS_OBJECT death_chamber_render_objects_object_175;
+extern NJS_OBJECT death_chamber_render_objects_object_176;
+extern NJS_OBJECT death_chamber_render_objects_object_177;
+extern NJS_OBJECT death_chamber_render_objects_object_178;
+extern NJS_OBJECT death_chamber_render_objects_object_179;
+extern NJS_OBJECT death_chamber_render_objects_object_180;
+extern NJS_OBJECT death_chamber_render_objects_object_181;
+extern NJS_OBJECT death_chamber_render_objects_object_182;
+extern NJS_OBJECT death_chamber_render_objects_object_183;
+extern NJS_OBJECT death_chamber_render_objects_object_184;
+extern NJS_OBJECT death_chamber_render_objects_object_185;
+extern NJS_OBJECT death_chamber_render_objects_object_186;
+extern NJS_OBJECT death_chamber_render_objects_object_187;
+extern NJS_OBJECT death_chamber_render_objects_object_188;
+extern NJS_OBJECT death_chamber_render_objects_object_189;
+extern NJS_OBJECT death_chamber_render_objects_object_190;
+extern NJS_OBJECT death_chamber_render_objects_object_191;
+extern NJS_OBJECT death_chamber_render_objects_object_192;
+extern NJS_OBJECT death_chamber_render_objects_object_193;
+extern NJS_OBJECT death_chamber_render_objects_object_194;
+extern NJS_OBJECT death_chamber_render_objects_object_195;
+extern NJS_OBJECT death_chamber_render_objects_object_196;
+extern NJS_OBJECT death_chamber_render_objects_object_197;
+extern NJS_OBJECT death_chamber_render_objects_object_198;
+extern NJS_OBJECT death_chamber_render_objects_object_199;
+extern NJS_OBJECT death_chamber_render_objects_object_200;
+extern NJS_OBJECT death_chamber_render_objects_object_201;
+extern NJS_OBJECT death_chamber_render_objects_object_202;
+extern NJS_OBJECT death_chamber_render_objects_object_203;
+extern NJS_OBJECT death_chamber_render_objects_object_204;
+extern NJS_OBJECT death_chamber_render_objects_object_205;
+extern NJS_OBJECT death_chamber_render_objects_object_206;
+extern NJS_OBJECT death_chamber_render_objects_object_207;
+extern NJS_OBJECT death_chamber_render_objects_object_208;
+extern NJS_OBJECT death_chamber_render_objects_object_209;
+extern NJS_OBJECT death_chamber_render_objects_object_210;
+extern NJS_OBJECT death_chamber_render_objects_object_211;
+extern NJS_OBJECT death_chamber_render_objects_object_212;
+extern NJS_OBJECT death_chamber_render_objects_object_213;
+extern NJS_OBJECT death_chamber_render_objects_object_214;
+extern NJS_OBJECT death_chamber_render_objects_object_215;
+extern NJS_OBJECT death_chamber_render_objects_object_216;
+extern NJS_OBJECT death_chamber_render_objects_object_217;
+extern NJS_OBJECT death_chamber_render_objects_object_218;
+extern NJS_OBJECT death_chamber_render_objects_object_219;
+extern NJS_OBJECT death_chamber_render_objects_object_220;
+extern NJS_OBJECT death_chamber_render_objects_object_221;
+extern NJS_OBJECT death_chamber_render_objects_object_222;
+extern NJS_OBJECT death_chamber_render_objects_object_223;
+extern NJS_OBJECT death_chamber_render_objects_object_224;
+extern NJS_OBJECT death_chamber_render_objects_object_225;
+extern NJS_OBJECT death_chamber_render_objects_object_226;
+extern NJS_OBJECT death_chamber_render_objects_object_227;
+extern NJS_OBJECT death_chamber_render_objects_object_228;
+extern NJS_OBJECT death_chamber_render_objects_object_229;
+extern NJS_OBJECT death_chamber_render_objects_object_230;
+extern NJS_OBJECT death_chamber_render_objects_object_231;
+extern NJS_OBJECT death_chamber_render_objects_object_232;
+extern NJS_OBJECT death_chamber_render_objects_object_233;
+extern NJS_OBJECT death_chamber_render_objects_object_234;
+extern NJS_OBJECT death_chamber_render_objects_object_235;
+extern NJS_OBJECT death_chamber_render_objects_object_236;
+extern NJS_OBJECT death_chamber_render_objects_object_237;
+extern NJS_OBJECT death_chamber_render_objects_object_238;
+extern NJS_OBJECT death_chamber_render_objects_object_239;
+extern NJS_OBJECT death_chamber_render_objects_object_240;
+extern NJS_OBJECT death_chamber_render_objects_object_241;
+extern NJS_OBJECT death_chamber_render_objects_object_242;
+extern NJS_OBJECT death_chamber_render_objects_object_243;
+extern NJS_OBJECT death_chamber_render_objects_object_244;
+extern NJS_OBJECT death_chamber_render_objects_object_245;
+extern NJS_OBJECT death_chamber_render_objects_object_246;
+extern NJS_OBJECT death_chamber_render_objects_object_247;
+extern NJS_OBJECT death_chamber_render_objects_object_248;
+extern NJS_OBJECT death_chamber_render_objects_object_249;
+extern NJS_OBJECT death_chamber_render_objects_object_250;
+extern NJS_OBJECT death_chamber_render_objects_object_251;
+extern NJS_OBJECT death_chamber_render_objects_object_252;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_244;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_245;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_246;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_247;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_248;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_249;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_250;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_251;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_252;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_253;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_254;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_255;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_256;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_257;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_258;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_259;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_260;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_261;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_262;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_263;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_264;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_265;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_266;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_267;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_268;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_269;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_270;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_271;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_272;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_273;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_274;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_275;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_276;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_277;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_278;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_279;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_280;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_281;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_282;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_283;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_284;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_285;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_286;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_287;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_288;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_289;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_290;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_291;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_292;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_293;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_294;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_295;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_296;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_297;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_298;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_299;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_300;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_301;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_302;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_303;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_304;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_305;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_306;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_307;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_308;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_309;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_310;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_311;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_312;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_313;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_314;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_315;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_316;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_317;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_318;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_319;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_320;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_321;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_322;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_323;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_324;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_325;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_326;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_327;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_328;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_329;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_330;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_331;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_332;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_333;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_334;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_335;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_336;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_337;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_338;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_339;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_340;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_341;
+extern GJS_OBJECT death_chamber_render_objects_geometry_object_342;
+
+char TextureNameKdDcAmi1[11] __attribute__((aligned(4))) = "kd_dc_ami1";
+
+char death_chamber_kd_dc_ckabe1_label_1[13] __attribute__((aligned(4))) = "kd_dc_ckabe1";
+
+char TextureNameKdDcCkabe2[13] __attribute__((aligned(4))) = "kd_dc_ckabe2";
+
+char TextureNameKdDcCkabe3[13] __attribute__((aligned(4))) = "kd_dc_ckabe3";
+
+char TextureNameKdDcDkabe1[13] __attribute__((aligned(4))) = "kd_dc_dkabe1";
+
+char TextureNameKdDcGc121[12] __attribute__((aligned(4))) = "kd_dc_gc121";
+
+char TextureNameKdDcGc123[12] __attribute__((aligned(4))) = "kd_dc_gc123";
+
+char TextureNameKdDcGc131[12] __attribute__((aligned(4))) = "kd_dc_gc131";
+
+char TextureNameKdDcGc141[12] __attribute__((aligned(4))) = "kd_dc_gc141";
+
+char TextureNameKdDcGc151[12] __attribute__((aligned(4))) = "kd_dc_gc151";
+
+char TextureNameKdDcGc152[12] __attribute__((aligned(4))) = "kd_dc_gc152";
+
+char TextureNameKdDcGc161[12] __attribute__((aligned(4))) = "kd_dc_gc161";
+
+char TextureNameKdDcGc162[12] __attribute__((aligned(4))) = "kd_dc_gc162";
+
+char TextureNameKdDcGc181[12] __attribute__((aligned(4))) = "kd_dc_gc181";
+
+char TextureNameKdDcGc191[12] __attribute__((aligned(4))) = "kd_dc_gc191";
+
+char TextureNameKdDcGc201[12] __attribute__((aligned(4))) = "kd_dc_gc201";
+
+char TextureNameKdDcGc202[12] __attribute__((aligned(4))) = "kd_dc_gc202";
+
+char TextureNameKdDcGc203[12] __attribute__((aligned(4))) = "kd_dc_gc203";
+
+char TextureNameKdDcGc211[12] __attribute__((aligned(4))) = "kd_dc_gc211";
+
+char TextureNameKdDcGc212[12] __attribute__((aligned(4))) = "kd_dc_gc212";
+
+char TextureNameKdDcGc213[12] __attribute__((aligned(4))) = "kd_dc_gc213";
+
+char TextureNameKdDcGc221[12] __attribute__((aligned(4))) = "kd_dc_gc221";
+
+char TextureNameKdDcGc222[12] __attribute__((aligned(4))) = "kd_dc_gc222";
+
+char TextureNameKdDcGc223[12] __attribute__((aligned(4))) = "kd_dc_gc223";
+
+char TextureNameKdDcGc231[12] __attribute__((aligned(4))) = "kd_dc_gc231";
+
+char TextureNameKdDcGctori1[14] __attribute__((aligned(4))) = "kd_dc_gctori1";
+
+char TextureNameKdDcHasira1[14] __attribute__((aligned(4))) = "kd_dc_hasira1";
+
+char TextureNameKdDcHasira10[15] __attribute__((aligned(4))) = "kd_dc_hasira10";
+
+char TextureNameKdDcHasira3[14] __attribute__((aligned(4))) = "kd_dc_hasira3";
+
+char TextureNameKdDcHasira6[14] __attribute__((aligned(4))) = "kd_dc_hasira6";
+
+char TextureNameKdDcHasira91[15] __attribute__((aligned(4))) = "kd_dc_hasira91";
+
+char TextureNameKdDcKabe1[12] __attribute__((aligned(4))) = "kd_dc_kabe1";
+
+char TextureNameKdDcKabe3[12] __attribute__((aligned(4))) = "kd_dc_kabe3";
+
+char TextureNameKdDcKabe4[12] __attribute__((aligned(4))) = "kd_dc_kabe4";
+
+char TextureNameKdDcLion1[12] __attribute__((aligned(4))) = "kd_dc_lion1";
+
+char TextureNameKdDcOther116[15] __attribute__((aligned(4))) = "kd_dc_other116";
+
+char TextureNameKdDcOther135[15] __attribute__((aligned(4))) = "kd_dc_other135";
+
+char TextureNameKdDcOther3[13] __attribute__((aligned(4))) = "kd_dc_other3";
+
+char TextureNameKdDcSekizo2[14] __attribute__((aligned(4))) = "kd_dc_sekizo2";
+
+char TextureNameKdDcSika1[12] __attribute__((aligned(4))) = "kd_dc_sika1";
+
+char TextureNameKdDcYuka3[12] __attribute__((aligned(4))) = "kd_dc_yuka3";
+
+char TextureNameKdDcGc122[12] __attribute__((aligned(4))) = "kd_dc_gc122";
+
+NJS_TEXNAME death_chamber_render_objects_texture_list_names[42] = {
+#include "assets/stg25D/death_chamber_render_objects_texture_list_names.inc"
+    { death_chamber_render_objects_texture_list_names_fields_0(TextureNameKdDcAmi1) },
+    { death_chamber_render_objects_texture_list_names_fields_1(death_chamber_kd_dc_ckabe1_label_1) },
+    { death_chamber_render_objects_texture_list_names_fields_2(TextureNameKdDcCkabe2) },
+    { death_chamber_render_objects_texture_list_names_fields_3(TextureNameKdDcCkabe3) },
+    { death_chamber_render_objects_texture_list_names_fields_4(TextureNameKdDcDkabe1) },
+    { death_chamber_render_objects_texture_list_names_fields_5(TextureNameKdDcGc121) },
+    { death_chamber_render_objects_texture_list_names_fields_6(TextureNameKdDcGc123) },
+    { death_chamber_render_objects_texture_list_names_fields_7(TextureNameKdDcGc131) },
+    { death_chamber_render_objects_texture_list_names_fields_8(TextureNameKdDcGc141) },
+    { death_chamber_render_objects_texture_list_names_fields_9(TextureNameKdDcGc151) },
+    { death_chamber_render_objects_texture_list_names_fields_10(TextureNameKdDcGc152) },
+    { death_chamber_render_objects_texture_list_names_fields_11(TextureNameKdDcGc161) },
+    { death_chamber_render_objects_texture_list_names_fields_12(TextureNameKdDcGc162) },
+    { death_chamber_render_objects_texture_list_names_fields_13(TextureNameKdDcGc181) },
+    { death_chamber_render_objects_texture_list_names_fields_14(TextureNameKdDcGc191) },
+    { death_chamber_render_objects_texture_list_names_fields_15(TextureNameKdDcGc201) },
+    { death_chamber_render_objects_texture_list_names_fields_16(TextureNameKdDcGc202) },
+    { death_chamber_render_objects_texture_list_names_fields_17(TextureNameKdDcGc203) },
+    { death_chamber_render_objects_texture_list_names_fields_18(TextureNameKdDcGc211) },
+    { death_chamber_render_objects_texture_list_names_fields_19(TextureNameKdDcGc212) },
+    { death_chamber_render_objects_texture_list_names_fields_20(TextureNameKdDcGc213) },
+    { death_chamber_render_objects_texture_list_names_fields_21(TextureNameKdDcGc221) },
+    { death_chamber_render_objects_texture_list_names_fields_22(TextureNameKdDcGc222) },
+    { death_chamber_render_objects_texture_list_names_fields_23(TextureNameKdDcGc223) },
+    { death_chamber_render_objects_texture_list_names_fields_24(TextureNameKdDcGc231) },
+    { death_chamber_render_objects_texture_list_names_fields_25(TextureNameKdDcGctori1) },
+    { death_chamber_render_objects_texture_list_names_fields_26(TextureNameKdDcHasira1) },
+    { death_chamber_render_objects_texture_list_names_fields_27(TextureNameKdDcHasira10) },
+    { death_chamber_render_objects_texture_list_names_fields_28(TextureNameKdDcHasira3) },
+    { death_chamber_render_objects_texture_list_names_fields_29(TextureNameKdDcHasira6) },
+    { death_chamber_render_objects_texture_list_names_fields_30(TextureNameKdDcHasira91) },
+    { death_chamber_render_objects_texture_list_names_fields_31(TextureNameKdDcKabe1) },
+    { death_chamber_render_objects_texture_list_names_fields_32(TextureNameKdDcKabe3) },
+    { death_chamber_render_objects_texture_list_names_fields_33(TextureNameKdDcKabe4) },
+    { death_chamber_render_objects_texture_list_names_fields_34(TextureNameKdDcLion1) },
+    { death_chamber_render_objects_texture_list_names_fields_35(TextureNameKdDcOther116) },
+    { death_chamber_render_objects_texture_list_names_fields_36(TextureNameKdDcOther135) },
+    { death_chamber_render_objects_texture_list_names_fields_37(TextureNameKdDcOther3) },
+    { death_chamber_render_objects_texture_list_names_fields_38(TextureNameKdDcSekizo2) },
+    { death_chamber_render_objects_texture_list_names_fields_39(TextureNameKdDcSika1) },
+    { death_chamber_render_objects_texture_list_names_fields_40(TextureNameKdDcYuka3) },
+    { death_chamber_render_objects_texture_list_names_fields_41(TextureNameKdDcGc122) },
+};
+
+NJS_TEXLIST death_chamber_render_objects_texture_list = {
+#include "assets/stg25D/death_chamber_render_objects_texture_list.inc"
+    death_chamber_render_objects_texture_list_fields_0(death_chamber_render_objects_texture_list_names)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_1[1] = {
+ASSET_death_chamber_render_objects_materials_1
+};
+
+Sint16 death_chamber_render_objects_object_1_model_meshes_1_indices[8] = {
+ASSET_death_chamber_render_objects_object_1_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_1_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_1_model_meshes.inc"
+    { death_chamber_render_objects_object_1_model_meshes_fields_0(death_chamber_render_objects_object_1_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_1[6] = {
+ASSET_death_chamber_render_objects_points_1
+};
+
+NJS_MODEL death_chamber_render_objects_object_1_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_1_model.inc"
+    death_chamber_render_objects_object_1_model_fields_0(death_chamber_render_objects_points_1, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_1_model_meshes, death_chamber_render_objects_materials_1)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_1 = {
+#include "assets/stg25D/death_chamber_render_objects_object_1.inc"
+    death_chamber_render_objects_object_1_fields_0(&death_chamber_render_objects_object_1_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_2[1] = {
+ASSET_death_chamber_render_objects_materials_2
+};
+
+Sint16 death_chamber_render_objects_object_2_model_meshes_1_indices[8] = {
+ASSET_death_chamber_render_objects_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_2_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_2_model_meshes.inc"
+    { death_chamber_render_objects_object_2_model_meshes_fields_0(death_chamber_render_objects_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_2[6] = {
+ASSET_death_chamber_render_objects_points_2
+};
+
+NJS_MODEL death_chamber_render_objects_object_2_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_2_model.inc"
+    death_chamber_render_objects_object_2_model_fields_0(death_chamber_render_objects_points_2, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_2_model_meshes, death_chamber_render_objects_materials_2)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_2 = {
+#include "assets/stg25D/death_chamber_render_objects_object_2.inc"
+    death_chamber_render_objects_object_2_fields_0(&death_chamber_render_objects_object_2_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_3[1] = {
+ASSET_death_chamber_render_objects_materials_3
+};
+
+Sint16 death_chamber_render_objects_object_3_model_meshes_1_indices[122] = {
+ASSET_death_chamber_render_objects_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_3_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_3_model_meshes.inc"
+    { death_chamber_render_objects_object_3_model_meshes_fields_0(death_chamber_render_objects_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_3[78] = {
+ASSET_death_chamber_render_objects_points_3
+};
+
+NJS_MODEL death_chamber_render_objects_object_3_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_3_model.inc"
+    death_chamber_render_objects_object_3_model_fields_0(death_chamber_render_objects_points_3, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_3_model_meshes, death_chamber_render_objects_materials_3)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_3 = {
+#include "assets/stg25D/death_chamber_render_objects_object_3.inc"
+    death_chamber_render_objects_object_3_fields_0(&death_chamber_render_objects_object_3_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_4[1] = {
+ASSET_death_chamber_render_objects_materials_4
+};
+
+Sint16 death_chamber_render_objects_object_4_model_meshes_1_indices[118] = {
+ASSET_death_chamber_render_objects_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_4_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_4_model_meshes.inc"
+    { death_chamber_render_objects_object_4_model_meshes_fields_0(death_chamber_render_objects_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_4[78] = {
+ASSET_death_chamber_render_objects_points_4
+};
+
+NJS_MODEL death_chamber_render_objects_object_4_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_4_model.inc"
+    death_chamber_render_objects_object_4_model_fields_0(death_chamber_render_objects_points_4, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_4_model_meshes, death_chamber_render_objects_materials_4)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_4 = {
+#include "assets/stg25D/death_chamber_render_objects_object_4.inc"
+    death_chamber_render_objects_object_4_fields_0(&death_chamber_render_objects_object_4_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_5[1] = {
+ASSET_death_chamber_render_objects_materials_5
+};
+
+Sint16 death_chamber_render_objects_model_5_meshes_1_indices[12] = {
+ASSET_death_chamber_render_objects_model_5_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_5_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_5_meshes.inc"
+    { death_chamber_render_objects_model_5_meshes_fields_0(death_chamber_render_objects_model_5_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_5[8] = {
+ASSET_death_chamber_render_objects_points_5
+};
+
+NJS_MODEL death_chamber_render_objects_model_5 = {
+#include "assets/stg25D/death_chamber_render_objects_model_5.inc"
+    death_chamber_render_objects_model_5_fields_0(death_chamber_render_objects_points_5, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_5_meshes, death_chamber_render_objects_materials_5)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_5 = {
+#include "assets/stg25D/death_chamber_render_objects_object_5.inc"
+    death_chamber_render_objects_object_5_fields_0(&death_chamber_render_objects_model_5, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_6[1] = {
+ASSET_death_chamber_render_objects_materials_6
+};
+
+Sint16 death_chamber_render_objects_object_6_model_meshes_1_indices[290] = {
+ASSET_death_chamber_render_objects_object_6_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_6_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_6_model_meshes.inc"
+    { death_chamber_render_objects_object_6_model_meshes_fields_0(death_chamber_render_objects_object_6_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_6[204] = {
+ASSET_death_chamber_render_objects_points_6
+};
+
+NJS_MODEL death_chamber_render_objects_object_6_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_6_model.inc"
+    death_chamber_render_objects_object_6_model_fields_0(death_chamber_render_objects_points_6, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_6_model_meshes, death_chamber_render_objects_materials_6)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_6 = {
+#include "assets/stg25D/death_chamber_render_objects_object_6.inc"
+    death_chamber_render_objects_object_6_fields_0(&death_chamber_render_objects_object_6_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_7[1] = {
+ASSET_death_chamber_render_objects_materials_7
+};
+
+Sint16 death_chamber_render_objects_object_7_model_meshes_1_indices[528] = {
+ASSET_death_chamber_render_objects_object_7_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_7_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_7_model_meshes.inc"
+    { death_chamber_render_objects_object_7_model_meshes_fields_0(death_chamber_render_objects_object_7_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_7[352] = {
+ASSET_death_chamber_render_objects_points_7
+};
+
+NJS_MODEL death_chamber_render_objects_object_7_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_7_model.inc"
+    death_chamber_render_objects_object_7_model_fields_0(death_chamber_render_objects_points_7, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_7_model_meshes, death_chamber_render_objects_materials_7)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_7 = {
+#include "assets/stg25D/death_chamber_render_objects_object_7.inc"
+    death_chamber_render_objects_object_7_fields_0(&death_chamber_render_objects_object_7_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_8[1] = {
+ASSET_death_chamber_render_objects_materials_8
+};
+
+Sint16 death_chamber_render_objects_object_8_model_meshes_1_indices[502] = {
+ASSET_death_chamber_render_objects_object_8_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_8_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_8_model_meshes.inc"
+    { death_chamber_render_objects_object_8_model_meshes_fields_0(death_chamber_render_objects_object_8_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_8[355] = {
+ASSET_death_chamber_render_objects_points_8
+};
+
+NJS_MODEL death_chamber_render_objects_object_8_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_8_model.inc"
+    death_chamber_render_objects_object_8_model_fields_0(death_chamber_render_objects_points_8, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_8_model_meshes, death_chamber_render_objects_materials_8)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_8 = {
+#include "assets/stg25D/death_chamber_render_objects_object_8.inc"
+    death_chamber_render_objects_object_8_fields_0(&death_chamber_render_objects_object_8_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_9[1] = {
+ASSET_death_chamber_render_objects_materials_9
+};
+
+Sint16 death_chamber_render_objects_model_9_meshes_1_indices[16] = {
+ASSET_death_chamber_render_objects_model_9_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_9_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_9_meshes.inc"
+    { death_chamber_render_objects_model_9_meshes_fields_0(death_chamber_render_objects_model_9_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_9[12] = {
+ASSET_death_chamber_render_objects_points_9
+};
+
+NJS_MODEL death_chamber_render_objects_model_9 = {
+#include "assets/stg25D/death_chamber_render_objects_model_9.inc"
+    death_chamber_render_objects_model_9_fields_0(death_chamber_render_objects_points_9, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_9_meshes, death_chamber_render_objects_materials_9)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_9 = {
+#include "assets/stg25D/death_chamber_render_objects_object_9.inc"
+    death_chamber_render_objects_object_9_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_10[1] = {
+ASSET_death_chamber_render_objects_materials_10
+};
+
+Sint16 death_chamber_render_objects_model_10_meshes_1_indices[52] = {
+ASSET_death_chamber_render_objects_model_10_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_10_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_10_meshes.inc"
+    { death_chamber_render_objects_model_10_meshes_fields_0(death_chamber_render_objects_model_10_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_10[38] = {
+ASSET_death_chamber_render_objects_points_10
+};
+
+NJS_MODEL death_chamber_render_objects_model_10 = {
+#include "assets/stg25D/death_chamber_render_objects_model_10.inc"
+    death_chamber_render_objects_model_10_fields_0(death_chamber_render_objects_points_10, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_10_meshes, death_chamber_render_objects_materials_10)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_10 = {
+#include "assets/stg25D/death_chamber_render_objects_object_10.inc"
+    death_chamber_render_objects_object_10_fields_0(&death_chamber_render_objects_model_10, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_11[1] = {
+ASSET_death_chamber_render_objects_materials_11
+};
+
+Sint16 death_chamber_render_objects_object_11_model_meshes_1_indices[50] = {
+ASSET_death_chamber_render_objects_object_11_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_11_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_11_model_meshes.inc"
+    { death_chamber_render_objects_object_11_model_meshes_fields_0(death_chamber_render_objects_object_11_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_11[40] = {
+ASSET_death_chamber_render_objects_points_11
+};
+
+NJS_MODEL death_chamber_render_objects_object_11_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_11_model.inc"
+    death_chamber_render_objects_object_11_model_fields_0(death_chamber_render_objects_points_11, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_11_model_meshes, death_chamber_render_objects_materials_11)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_11 = {
+#include "assets/stg25D/death_chamber_render_objects_object_11.inc"
+    death_chamber_render_objects_object_11_fields_0(&death_chamber_render_objects_object_11_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_12[1] = {
+ASSET_death_chamber_render_objects_materials_12
+};
+
+Sint16 death_chamber_render_objects_object_12_model_meshes_1_indices[50] = {
+ASSET_death_chamber_render_objects_object_12_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_12_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_12_model_meshes.inc"
+    { death_chamber_render_objects_object_12_model_meshes_fields_0(death_chamber_render_objects_object_12_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_12[40] = {
+ASSET_death_chamber_render_objects_points_12
+};
+
+NJS_MODEL death_chamber_render_objects_object_12_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_12_model.inc"
+    death_chamber_render_objects_object_12_model_fields_0(death_chamber_render_objects_points_12, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_12_model_meshes, death_chamber_render_objects_materials_12)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_12 = {
+#include "assets/stg25D/death_chamber_render_objects_object_12.inc"
+    death_chamber_render_objects_object_12_fields_0(&death_chamber_render_objects_object_12_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_13[1] = {
+ASSET_death_chamber_render_objects_materials_13
+};
+
+Sint16 death_chamber_render_objects_object_13_model_meshes_1_indices[46] = {
+ASSET_death_chamber_render_objects_object_13_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_13_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_13_model_meshes.inc"
+    { death_chamber_render_objects_object_13_model_meshes_fields_0(death_chamber_render_objects_object_13_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_13[36] = {
+ASSET_death_chamber_render_objects_points_13
+};
+
+NJS_MODEL death_chamber_render_objects_object_13_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_13_model.inc"
+    death_chamber_render_objects_object_13_model_fields_0(death_chamber_render_objects_points_13, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_13_model_meshes, death_chamber_render_objects_materials_13)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_13 = {
+#include "assets/stg25D/death_chamber_render_objects_object_13.inc"
+    death_chamber_render_objects_object_13_fields_0(&death_chamber_render_objects_object_13_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_14[1] = {
+ASSET_death_chamber_render_objects_materials_14
+};
+
+Sint16 death_chamber_render_objects_object_14_model_meshes_1_indices[86] = {
+ASSET_death_chamber_render_objects_object_14_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_14_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_14_model_meshes.inc"
+    { death_chamber_render_objects_object_14_model_meshes_fields_0(death_chamber_render_objects_object_14_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_14[68] = {
+ASSET_death_chamber_render_objects_points_14
+};
+
+NJS_MODEL death_chamber_render_objects_object_14_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_14_model.inc"
+    death_chamber_render_objects_object_14_model_fields_0(death_chamber_render_objects_points_14, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_14_model_meshes, death_chamber_render_objects_materials_14)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_14 = {
+#include "assets/stg25D/death_chamber_render_objects_object_14.inc"
+    death_chamber_render_objects_object_14_fields_0(&death_chamber_render_objects_object_14_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_15[1] = {
+ASSET_death_chamber_render_objects_materials_15
+};
+
+Sint16 death_chamber_render_objects_model_15_meshes_1_indices[112] = {
+ASSET_death_chamber_render_objects_model_15_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_15_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_15_meshes.inc"
+    { death_chamber_render_objects_model_15_meshes_fields_0(death_chamber_render_objects_model_15_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_15[80] = {
+ASSET_death_chamber_render_objects_points_15
+};
+
+NJS_MODEL death_chamber_render_objects_model_15 = {
+#include "assets/stg25D/death_chamber_render_objects_model_15.inc"
+    death_chamber_render_objects_model_15_fields_0(death_chamber_render_objects_points_15, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_15_meshes, death_chamber_render_objects_materials_15)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_15 = {
+#include "assets/stg25D/death_chamber_render_objects_object_15.inc"
+    death_chamber_render_objects_object_15_fields_0(&death_chamber_render_objects_model_15, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_16[1] = {
+ASSET_death_chamber_render_objects_materials_16
+};
+
+Sint16 death_chamber_render_objects_object_16_model_meshes_1_indices[6] = {
+ASSET_death_chamber_render_objects_object_16_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_16_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_16_model_meshes.inc"
+    { death_chamber_render_objects_object_16_model_meshes_fields_0(death_chamber_render_objects_object_16_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_16[4] = {
+ASSET_death_chamber_render_objects_points_16
+};
+
+NJS_MODEL death_chamber_render_objects_object_16_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_16_model.inc"
+    death_chamber_render_objects_object_16_model_fields_0(death_chamber_render_objects_points_16, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_16_model_meshes, death_chamber_render_objects_materials_16)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_16 = {
+#include "assets/stg25D/death_chamber_render_objects_object_16.inc"
+    death_chamber_render_objects_object_16_fields_0(&death_chamber_render_objects_object_16_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_17[1] = {
+ASSET_death_chamber_render_objects_materials_17
+};
+
+Sint16 death_chamber_render_objects_object_17_model_meshes_1_indices[6] = {
+ASSET_death_chamber_render_objects_object_17_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_17_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_17_model_meshes.inc"
+    { death_chamber_render_objects_object_17_model_meshes_fields_0(death_chamber_render_objects_object_17_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_17[4] = {
+ASSET_death_chamber_render_objects_points_17
+};
+
+NJS_MODEL death_chamber_render_objects_object_17_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_17_model.inc"
+    death_chamber_render_objects_object_17_model_fields_0(death_chamber_render_objects_points_17, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_17_model_meshes, death_chamber_render_objects_materials_17)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_17 = {
+#include "assets/stg25D/death_chamber_render_objects_object_17.inc"
+    death_chamber_render_objects_object_17_fields_0(&death_chamber_render_objects_object_17_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_18[1] = {
+ASSET_death_chamber_render_objects_materials_18
+};
+
+Sint16 death_chamber_render_objects_object_18_model_meshes_1_indices[40] = {
+ASSET_death_chamber_render_objects_object_18_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_18_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_18_model_meshes.inc"
+    { death_chamber_render_objects_object_18_model_meshes_fields_0(death_chamber_render_objects_object_18_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_18[17] = {
+ASSET_death_chamber_render_objects_points_18
+};
+
+NJS_MODEL death_chamber_render_objects_object_18_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_18_model.inc"
+    death_chamber_render_objects_object_18_model_fields_0(death_chamber_render_objects_points_18, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_18_model_meshes, death_chamber_render_objects_materials_18)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_18 = {
+#include "assets/stg25D/death_chamber_render_objects_object_18.inc"
+    death_chamber_render_objects_object_18_fields_0(&death_chamber_render_objects_object_18_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_19[1] = {
+ASSET_death_chamber_render_objects_materials_19
+};
+
+Sint16 death_chamber_render_objects_object_19_model_meshes_1_indices[94] = {
+ASSET_death_chamber_render_objects_object_19_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_19_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_19_model_meshes.inc"
+    { death_chamber_render_objects_object_19_model_meshes_fields_0(death_chamber_render_objects_object_19_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_19[46] = {
+ASSET_death_chamber_render_objects_points_19
+};
+
+NJS_MODEL death_chamber_render_objects_object_19_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_19_model.inc"
+    death_chamber_render_objects_object_19_model_fields_0(death_chamber_render_objects_points_19, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_19_model_meshes, death_chamber_render_objects_materials_19)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_19 = {
+#include "assets/stg25D/death_chamber_render_objects_object_19.inc"
+    death_chamber_render_objects_object_19_fields_0(&death_chamber_render_objects_object_19_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_20[1] = {
+ASSET_death_chamber_render_objects_materials_20
+};
+
+Sint16 death_chamber_render_objects_object_20_model_meshes_1_indices[38] = {
+ASSET_death_chamber_render_objects_object_20_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_20_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_20_model_meshes.inc"
+    { death_chamber_render_objects_object_20_model_meshes_fields_0(death_chamber_render_objects_object_20_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_20[24] = {
+ASSET_death_chamber_render_objects_points_20
+};
+
+NJS_MODEL death_chamber_render_objects_object_20_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_20_model.inc"
+    death_chamber_render_objects_object_20_model_fields_0(death_chamber_render_objects_points_20, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_20_model_meshes, death_chamber_render_objects_materials_20)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_20 = {
+#include "assets/stg25D/death_chamber_render_objects_object_20.inc"
+    death_chamber_render_objects_object_20_fields_0(&death_chamber_render_objects_object_20_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_21[1] = {
+ASSET_death_chamber_render_objects_materials_21
+};
+
+Sint16 death_chamber_render_objects_model_21_meshes_1_indices[24] = {
+ASSET_death_chamber_render_objects_model_21_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_21_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_21_meshes.inc"
+    { death_chamber_render_objects_model_21_meshes_fields_0(death_chamber_render_objects_model_21_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_21[16] = {
+ASSET_death_chamber_render_objects_points_21
+};
+
+NJS_MODEL death_chamber_render_objects_model_21 = {
+#include "assets/stg25D/death_chamber_render_objects_model_21.inc"
+    death_chamber_render_objects_model_21_fields_0(death_chamber_render_objects_points_21, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_21_meshes, death_chamber_render_objects_materials_21)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_21 = {
+#include "assets/stg25D/death_chamber_render_objects_object_21.inc"
+    death_chamber_render_objects_object_21_fields_0(&death_chamber_render_objects_model_21, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_22[1] = {
+ASSET_death_chamber_render_objects_materials_22
+};
+
+Sint16 death_chamber_render_objects_object_22_model_meshes_1_indices[58] = {
+ASSET_death_chamber_render_objects_object_22_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_22_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_22_model_meshes.inc"
+    { death_chamber_render_objects_object_22_model_meshes_fields_0(death_chamber_render_objects_object_22_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_22[44] = {
+ASSET_death_chamber_render_objects_points_22
+};
+
+NJS_MODEL death_chamber_render_objects_object_22_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_22_model.inc"
+    death_chamber_render_objects_object_22_model_fields_0(death_chamber_render_objects_points_22, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_22_model_meshes, death_chamber_render_objects_materials_22)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_22 = {
+#include "assets/stg25D/death_chamber_render_objects_object_22.inc"
+    death_chamber_render_objects_object_22_fields_0(&death_chamber_render_objects_object_22_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_23[1] = {
+ASSET_death_chamber_render_objects_materials_23
+};
+
+Sint16 death_chamber_render_objects_object_23_model_meshes_1_indices[34] = {
+ASSET_death_chamber_render_objects_object_23_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_23_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_23_model_meshes.inc"
+    { death_chamber_render_objects_object_23_model_meshes_fields_0(death_chamber_render_objects_object_23_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_23[26] = {
+ASSET_death_chamber_render_objects_points_23
+};
+
+NJS_MODEL death_chamber_render_objects_object_23_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_23_model.inc"
+    death_chamber_render_objects_object_23_model_fields_0(death_chamber_render_objects_points_23, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_23_model_meshes, death_chamber_render_objects_materials_23)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_23 = {
+#include "assets/stg25D/death_chamber_render_objects_object_23.inc"
+    death_chamber_render_objects_object_23_fields_0(&death_chamber_render_objects_object_23_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_24[1] = {
+ASSET_death_chamber_render_objects_materials_24
+};
+
+Sint16 death_chamber_render_objects_object_24_model_meshes_1_indices[40] = {
+ASSET_death_chamber_render_objects_object_24_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_24_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_24_model_meshes.inc"
+    { death_chamber_render_objects_object_24_model_meshes_fields_0(death_chamber_render_objects_object_24_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_24[26] = {
+ASSET_death_chamber_render_objects_points_24
+};
+
+NJS_MODEL death_chamber_render_objects_object_24_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_24_model.inc"
+    death_chamber_render_objects_object_24_model_fields_0(death_chamber_render_objects_points_24, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_24_model_meshes, death_chamber_render_objects_materials_24)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_24 = {
+#include "assets/stg25D/death_chamber_render_objects_object_24.inc"
+    death_chamber_render_objects_object_24_fields_0(&death_chamber_render_objects_object_24_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_25[1] = {
+ASSET_death_chamber_render_objects_materials_25
+};
+
+Sint16 death_chamber_render_objects_object_25_model_meshes_1_indices[40] = {
+ASSET_death_chamber_render_objects_object_25_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_25_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_25_model_meshes.inc"
+    { death_chamber_render_objects_object_25_model_meshes_fields_0(death_chamber_render_objects_object_25_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_25[27] = {
+ASSET_death_chamber_render_objects_points_25
+};
+
+NJS_MODEL death_chamber_render_objects_object_25_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_25_model.inc"
+    death_chamber_render_objects_object_25_model_fields_0(death_chamber_render_objects_points_25, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_25_model_meshes, death_chamber_render_objects_materials_25)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_25 = {
+#include "assets/stg25D/death_chamber_render_objects_object_25.inc"
+    death_chamber_render_objects_object_25_fields_0(&death_chamber_render_objects_object_25_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_26[1] = {
+ASSET_death_chamber_render_objects_materials_26
+};
+
+Sint16 death_chamber_render_objects_object_26_model_meshes_1_indices[60] = {
+ASSET_death_chamber_render_objects_object_26_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_26_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_26_model_meshes.inc"
+    { death_chamber_render_objects_object_26_model_meshes_fields_0(death_chamber_render_objects_object_26_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_26[33] = {
+ASSET_death_chamber_render_objects_points_26
+};
+
+NJS_MODEL death_chamber_render_objects_object_26_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_26_model.inc"
+    death_chamber_render_objects_object_26_model_fields_0(death_chamber_render_objects_points_26, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_26_model_meshes, death_chamber_render_objects_materials_26)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_26 = {
+#include "assets/stg25D/death_chamber_render_objects_object_26.inc"
+    death_chamber_render_objects_object_26_fields_0(&death_chamber_render_objects_object_26_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_27[1] = {
+ASSET_death_chamber_render_objects_materials_27
+};
+
+Sint16 death_chamber_render_objects_object_27_model_meshes_1_indices[32] = {
+ASSET_death_chamber_render_objects_object_27_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_27_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_27_model_meshes.inc"
+    { death_chamber_render_objects_object_27_model_meshes_fields_0(death_chamber_render_objects_object_27_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_27[22] = {
+ASSET_death_chamber_render_objects_points_27
+};
+
+NJS_MODEL death_chamber_render_objects_object_27_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_27_model.inc"
+    death_chamber_render_objects_object_27_model_fields_0(death_chamber_render_objects_points_27, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_27_model_meshes, death_chamber_render_objects_materials_27)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_27 = {
+#include "assets/stg25D/death_chamber_render_objects_object_27.inc"
+    death_chamber_render_objects_object_27_fields_0(&death_chamber_render_objects_object_27_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_28[1] = {
+ASSET_death_chamber_render_objects_materials_28
+};
+
+Sint16 death_chamber_render_objects_object_28_model_meshes_1_indices[32] = {
+ASSET_death_chamber_render_objects_object_28_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_28_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_28_model_meshes.inc"
+    { death_chamber_render_objects_object_28_model_meshes_fields_0(death_chamber_render_objects_object_28_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_28[22] = {
+ASSET_death_chamber_render_objects_points_28
+};
+
+NJS_MODEL death_chamber_render_objects_object_28_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_28_model.inc"
+    death_chamber_render_objects_object_28_model_fields_0(death_chamber_render_objects_points_28, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_28_model_meshes, death_chamber_render_objects_materials_28)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_28 = {
+#include "assets/stg25D/death_chamber_render_objects_object_28.inc"
+    death_chamber_render_objects_object_28_fields_0(&death_chamber_render_objects_object_28_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_29[1] = {
+ASSET_death_chamber_render_objects_materials_29
+};
+
+Sint16 death_chamber_render_objects_object_29_model_meshes_1_indices[156] = {
+ASSET_death_chamber_render_objects_object_29_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_29_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_29_model_meshes.inc"
+    { death_chamber_render_objects_object_29_model_meshes_fields_0(death_chamber_render_objects_object_29_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_29[110] = {
+ASSET_death_chamber_render_objects_points_29
+};
+
+NJS_MODEL death_chamber_render_objects_object_29_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_29_model.inc"
+    death_chamber_render_objects_object_29_model_fields_0(death_chamber_render_objects_points_29, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_29_model_meshes, death_chamber_render_objects_materials_29)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_29 = {
+#include "assets/stg25D/death_chamber_render_objects_object_29.inc"
+    death_chamber_render_objects_object_29_fields_0(&death_chamber_render_objects_object_29_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_30[1] = {
+ASSET_death_chamber_render_objects_materials_30
+};
+
+Sint16 death_chamber_render_objects_object_30_model_meshes_1_indices[42] = {
+ASSET_death_chamber_render_objects_object_30_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_30_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_30_model_meshes.inc"
+    { death_chamber_render_objects_object_30_model_meshes_fields_0(death_chamber_render_objects_object_30_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_30[28] = {
+ASSET_death_chamber_render_objects_points_30
+};
+
+NJS_MODEL death_chamber_render_objects_object_30_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_30_model.inc"
+    death_chamber_render_objects_object_30_model_fields_0(death_chamber_render_objects_points_30, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_30_model_meshes, death_chamber_render_objects_materials_30)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_30 = {
+#include "assets/stg25D/death_chamber_render_objects_object_30.inc"
+    death_chamber_render_objects_object_30_fields_0(&death_chamber_render_objects_object_30_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_31[1] = {
+ASSET_death_chamber_render_objects_materials_31
+};
+
+Sint16 death_chamber_render_objects_object_31_model_meshes_1_indices[36] = {
+ASSET_death_chamber_render_objects_object_31_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_31_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_31_model_meshes.inc"
+    { death_chamber_render_objects_object_31_model_meshes_fields_0(death_chamber_render_objects_object_31_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_31[24] = {
+ASSET_death_chamber_render_objects_points_31
+};
+
+NJS_MODEL death_chamber_render_objects_object_31_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_31_model.inc"
+    death_chamber_render_objects_object_31_model_fields_0(death_chamber_render_objects_points_31, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_31_model_meshes, death_chamber_render_objects_materials_31)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_31 = {
+#include "assets/stg25D/death_chamber_render_objects_object_31.inc"
+    death_chamber_render_objects_object_31_fields_0(&death_chamber_render_objects_object_31_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_32[1] = {
+ASSET_death_chamber_render_objects_materials_32
+};
+
+Sint16 death_chamber_render_objects_object_32_model_meshes_1_indices[64] = {
+ASSET_death_chamber_render_objects_object_32_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_32_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_32_model_meshes.inc"
+    { death_chamber_render_objects_object_32_model_meshes_fields_0(death_chamber_render_objects_object_32_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_32[48] = {
+ASSET_death_chamber_render_objects_points_32
+};
+
+NJS_MODEL death_chamber_render_objects_object_32_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_32_model.inc"
+    death_chamber_render_objects_object_32_model_fields_0(death_chamber_render_objects_points_32, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_32_model_meshes, death_chamber_render_objects_materials_32)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_32 = {
+#include "assets/stg25D/death_chamber_render_objects_object_32.inc"
+    death_chamber_render_objects_object_32_fields_0(&death_chamber_render_objects_object_32_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_33[1] = {
+ASSET_death_chamber_render_objects_materials_33
+};
+
+Sint16 death_chamber_render_objects_object_33_model_meshes_1_indices[68] = {
+ASSET_death_chamber_render_objects_object_33_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_33_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_33_model_meshes.inc"
+    { death_chamber_render_objects_object_33_model_meshes_fields_0(death_chamber_render_objects_object_33_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_33[48] = {
+ASSET_death_chamber_render_objects_points_33
+};
+
+NJS_MODEL death_chamber_render_objects_object_33_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_33_model.inc"
+    death_chamber_render_objects_object_33_model_fields_0(death_chamber_render_objects_points_33, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_33_model_meshes, death_chamber_render_objects_materials_33)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_33 = {
+#include "assets/stg25D/death_chamber_render_objects_object_33.inc"
+    death_chamber_render_objects_object_33_fields_0(&death_chamber_render_objects_object_33_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_34[1] = {
+ASSET_death_chamber_render_objects_materials_34
+};
+
+Sint16 death_chamber_render_objects_object_34_model_meshes_1_indices[68] = {
+ASSET_death_chamber_render_objects_object_34_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_34_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_34_model_meshes.inc"
+    { death_chamber_render_objects_object_34_model_meshes_fields_0(death_chamber_render_objects_object_34_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_34[48] = {
+ASSET_death_chamber_render_objects_points_34
+};
+
+NJS_MODEL death_chamber_render_objects_object_34_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_34_model.inc"
+    death_chamber_render_objects_object_34_model_fields_0(death_chamber_render_objects_points_34, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_34_model_meshes, death_chamber_render_objects_materials_34)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_34 = {
+#include "assets/stg25D/death_chamber_render_objects_object_34.inc"
+    death_chamber_render_objects_object_34_fields_0(&death_chamber_render_objects_object_34_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_35[1] = {
+ASSET_death_chamber_render_objects_materials_35
+};
+
+Sint16 death_chamber_render_objects_model_35_meshes_1_indices[10] = {
+ASSET_death_chamber_render_objects_model_35_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_35_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_35_meshes.inc"
+    { death_chamber_render_objects_model_35_meshes_fields_0(death_chamber_render_objects_model_35_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_35[8] = {
+ASSET_death_chamber_render_objects_points_35
+};
+
+NJS_MODEL death_chamber_render_objects_model_35 = {
+#include "assets/stg25D/death_chamber_render_objects_model_35.inc"
+    death_chamber_render_objects_model_35_fields_0(death_chamber_render_objects_points_35, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_35_meshes, death_chamber_render_objects_materials_35)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_35 = {
+#include "assets/stg25D/death_chamber_render_objects_object_35.inc"
+    death_chamber_render_objects_object_35_fields_0(&death_chamber_render_objects_model_35, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_36[1] = {
+ASSET_death_chamber_render_objects_materials_36
+};
+
+Sint16 death_chamber_render_objects_object_36_model_meshes_1_indices[34] = {
+ASSET_death_chamber_render_objects_object_36_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_36_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_36_model_meshes.inc"
+    { death_chamber_render_objects_object_36_model_meshes_fields_0(death_chamber_render_objects_object_36_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_36[19] = {
+ASSET_death_chamber_render_objects_points_36
+};
+
+NJS_MODEL death_chamber_render_objects_object_36_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_36_model.inc"
+    death_chamber_render_objects_object_36_model_fields_0(death_chamber_render_objects_points_36, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_36_model_meshes, death_chamber_render_objects_materials_36)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_36 = {
+#include "assets/stg25D/death_chamber_render_objects_object_36.inc"
+    death_chamber_render_objects_object_36_fields_0(&death_chamber_render_objects_object_36_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_37[1] = {
+ASSET_death_chamber_render_objects_materials_37
+};
+
+Sint16 death_chamber_render_objects_object_37_model_meshes_1_indices[30] = {
+ASSET_death_chamber_render_objects_object_37_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_37_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_37_model_meshes.inc"
+    { death_chamber_render_objects_object_37_model_meshes_fields_0(death_chamber_render_objects_object_37_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_37[19] = {
+ASSET_death_chamber_render_objects_points_37
+};
+
+NJS_MODEL death_chamber_render_objects_object_37_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_37_model.inc"
+    death_chamber_render_objects_object_37_model_fields_0(death_chamber_render_objects_points_37, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_37_model_meshes, death_chamber_render_objects_materials_37)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_37 = {
+#include "assets/stg25D/death_chamber_render_objects_object_37.inc"
+    death_chamber_render_objects_object_37_fields_0(&death_chamber_render_objects_object_37_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_38[1] = {
+ASSET_death_chamber_render_objects_materials_38
+};
+
+Sint16 death_chamber_render_objects_object_38_model_meshes_1_indices[106] = {
+ASSET_death_chamber_render_objects_object_38_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_38_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_38_model_meshes.inc"
+    { death_chamber_render_objects_object_38_model_meshes_fields_0(death_chamber_render_objects_object_38_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_38[62] = {
+ASSET_death_chamber_render_objects_points_38
+};
+
+NJS_MODEL death_chamber_render_objects_object_38_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_38_model.inc"
+    death_chamber_render_objects_object_38_model_fields_0(death_chamber_render_objects_points_38, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_38_model_meshes, death_chamber_render_objects_materials_38)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_38 = {
+#include "assets/stg25D/death_chamber_render_objects_object_38.inc"
+    death_chamber_render_objects_object_38_fields_0(&death_chamber_render_objects_object_38_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_39[1] = {
+ASSET_death_chamber_render_objects_materials_39
+};
+
+Sint16 death_chamber_render_objects_object_39_model_meshes_1_indices[42] = {
+ASSET_death_chamber_render_objects_object_39_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_39_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_39_model_meshes.inc"
+    { death_chamber_render_objects_object_39_model_meshes_fields_0(death_chamber_render_objects_object_39_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_39[28] = {
+ASSET_death_chamber_render_objects_points_39
+};
+
+NJS_MODEL death_chamber_render_objects_object_39_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_39_model.inc"
+    death_chamber_render_objects_object_39_model_fields_0(death_chamber_render_objects_points_39, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_39_model_meshes, death_chamber_render_objects_materials_39)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_39 = {
+#include "assets/stg25D/death_chamber_render_objects_object_39.inc"
+    death_chamber_render_objects_object_39_fields_0(&death_chamber_render_objects_object_39_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_40[1] = {
+ASSET_death_chamber_render_objects_materials_40
+};
+
+Sint16 death_chamber_render_objects_model_40_meshes_1_indices[36] = {
+ASSET_death_chamber_render_objects_model_40_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_40_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_40_meshes.inc"
+    { death_chamber_render_objects_model_40_meshes_fields_0(death_chamber_render_objects_model_40_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_40[24] = {
+ASSET_death_chamber_render_objects_points_40
+};
+
+NJS_MODEL death_chamber_render_objects_model_40 = {
+#include "assets/stg25D/death_chamber_render_objects_model_40.inc"
+    death_chamber_render_objects_model_40_fields_0(death_chamber_render_objects_points_40, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_40_meshes, death_chamber_render_objects_materials_40)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_40 = {
+#include "assets/stg25D/death_chamber_render_objects_object_40.inc"
+    death_chamber_render_objects_object_40_fields_0(&death_chamber_render_objects_model_40, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_41[1] = {
+ASSET_death_chamber_render_objects_materials_41
+};
+
+Sint16 death_chamber_render_objects_object_41_model_meshes_1_indices[62] = {
+ASSET_death_chamber_render_objects_object_41_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_41_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_41_model_meshes.inc"
+    { death_chamber_render_objects_object_41_model_meshes_fields_0(death_chamber_render_objects_object_41_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_41[49] = {
+ASSET_death_chamber_render_objects_points_41
+};
+
+NJS_MODEL death_chamber_render_objects_object_41_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_41_model.inc"
+    death_chamber_render_objects_object_41_model_fields_0(death_chamber_render_objects_points_41, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_41_model_meshes, death_chamber_render_objects_materials_41)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_41 = {
+#include "assets/stg25D/death_chamber_render_objects_object_41.inc"
+    death_chamber_render_objects_object_41_fields_0(&death_chamber_render_objects_object_41_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_42[1] = {
+ASSET_death_chamber_render_objects_materials_42
+};
+
+Sint16 death_chamber_render_objects_model_42_meshes_1_indices[28] = {
+ASSET_death_chamber_render_objects_model_42_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_42_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_42_meshes.inc"
+    { death_chamber_render_objects_model_42_meshes_fields_0(death_chamber_render_objects_model_42_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_42[20] = {
+ASSET_death_chamber_render_objects_points_42
+};
+
+NJS_MODEL death_chamber_render_objects_model_42 = {
+#include "assets/stg25D/death_chamber_render_objects_model_42.inc"
+    death_chamber_render_objects_model_42_fields_0(death_chamber_render_objects_points_42, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_42_meshes, death_chamber_render_objects_materials_42)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_42 = {
+#include "assets/stg25D/death_chamber_render_objects_object_42.inc"
+    death_chamber_render_objects_object_42_fields_0(&death_chamber_render_objects_model_42, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_43[1] = {
+ASSET_death_chamber_render_objects_materials_43
+};
+
+Sint16 death_chamber_render_objects_model_43_meshes_1_indices[118] = {
+ASSET_death_chamber_render_objects_model_43_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_43_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_43_meshes.inc"
+    { death_chamber_render_objects_model_43_meshes_fields_0(death_chamber_render_objects_model_43_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_43[88] = {
+ASSET_death_chamber_render_objects_points_43
+};
+
+NJS_MODEL death_chamber_render_objects_model_43 = {
+#include "assets/stg25D/death_chamber_render_objects_model_43.inc"
+    death_chamber_render_objects_model_43_fields_0(death_chamber_render_objects_points_43, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_43_meshes, death_chamber_render_objects_materials_43)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_43 = {
+#include "assets/stg25D/death_chamber_render_objects_object_43.inc"
+    death_chamber_render_objects_object_43_fields_0(&death_chamber_render_objects_model_43, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_44[1] = {
+ASSET_death_chamber_render_objects_materials_44
+};
+
+Sint16 death_chamber_render_objects_model_44_meshes_1_indices[24] = {
+ASSET_death_chamber_render_objects_model_44_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_44_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_44_meshes.inc"
+    { death_chamber_render_objects_model_44_meshes_fields_0(death_chamber_render_objects_model_44_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_44[18] = {
+ASSET_death_chamber_render_objects_points_44
+};
+
+NJS_MODEL death_chamber_render_objects_model_44 = {
+#include "assets/stg25D/death_chamber_render_objects_model_44.inc"
+    death_chamber_render_objects_model_44_fields_0(death_chamber_render_objects_points_44, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_44_meshes, death_chamber_render_objects_materials_44)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_44 = {
+#include "assets/stg25D/death_chamber_render_objects_object_44.inc"
+    death_chamber_render_objects_object_44_fields_0(&death_chamber_render_objects_model_44, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_45[1] = {
+ASSET_death_chamber_render_objects_materials_45
+};
+
+Sint16 death_chamber_render_objects_object_45_model_meshes_1_indices[68] = {
+ASSET_death_chamber_render_objects_object_45_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_45_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_45_model_meshes.inc"
+    { death_chamber_render_objects_object_45_model_meshes_fields_0(death_chamber_render_objects_object_45_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_45[48] = {
+ASSET_death_chamber_render_objects_points_45
+};
+
+NJS_MODEL death_chamber_render_objects_object_45_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_45_model.inc"
+    death_chamber_render_objects_object_45_model_fields_0(death_chamber_render_objects_points_45, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_45_model_meshes, death_chamber_render_objects_materials_45)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_45 = {
+#include "assets/stg25D/death_chamber_render_objects_object_45.inc"
+    death_chamber_render_objects_object_45_fields_0(&death_chamber_render_objects_object_45_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_46[1] = {
+ASSET_death_chamber_render_objects_materials_46
+};
+
+Sint16 death_chamber_render_objects_object_46_model_meshes_1_indices[16] = {
+ASSET_death_chamber_render_objects_object_46_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_46_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_46_model_meshes.inc"
+    { death_chamber_render_objects_object_46_model_meshes_fields_0(death_chamber_render_objects_object_46_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_46[12] = {
+ASSET_death_chamber_render_objects_points_46
+};
+
+NJS_MODEL death_chamber_render_objects_object_46_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_46_model.inc"
+    death_chamber_render_objects_object_46_model_fields_0(death_chamber_render_objects_points_46, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_46_model_meshes, death_chamber_render_objects_materials_46)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_46 = {
+#include "assets/stg25D/death_chamber_render_objects_object_46.inc"
+    death_chamber_render_objects_object_46_fields_0(&death_chamber_render_objects_object_46_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_47[1] = {
+ASSET_death_chamber_render_objects_materials_47
+};
+
+Sint16 death_chamber_render_objects_object_47_model_meshes_1_indices[16] = {
+ASSET_death_chamber_render_objects_object_47_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_47_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_47_model_meshes.inc"
+    { death_chamber_render_objects_object_47_model_meshes_fields_0(death_chamber_render_objects_object_47_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_47[12] = {
+ASSET_death_chamber_render_objects_points_47
+};
+
+NJS_MODEL death_chamber_render_objects_object_47_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_47_model.inc"
+    death_chamber_render_objects_object_47_model_fields_0(death_chamber_render_objects_points_47, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_47_model_meshes, death_chamber_render_objects_materials_47)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_47 = {
+#include "assets/stg25D/death_chamber_render_objects_object_47.inc"
+    death_chamber_render_objects_object_47_fields_0(&death_chamber_render_objects_object_47_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_48[1] = {
+ASSET_death_chamber_render_objects_materials_48
+};
+
+Sint16 death_chamber_render_objects_object_48_model_meshes_1_indices[40] = {
+ASSET_death_chamber_render_objects_object_48_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_48_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_48_model_meshes.inc"
+    { death_chamber_render_objects_object_48_model_meshes_fields_0(death_chamber_render_objects_object_48_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_48[23] = {
+ASSET_death_chamber_render_objects_points_48
+};
+
+NJS_MODEL death_chamber_render_objects_object_48_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_48_model.inc"
+    death_chamber_render_objects_object_48_model_fields_0(death_chamber_render_objects_points_48, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_48_model_meshes, death_chamber_render_objects_materials_48)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_48 = {
+#include "assets/stg25D/death_chamber_render_objects_object_48.inc"
+    death_chamber_render_objects_object_48_fields_0(&death_chamber_render_objects_object_48_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_49[1] = {
+ASSET_death_chamber_render_objects_materials_49
+};
+
+Sint16 death_chamber_render_objects_object_49_model_meshes_1_indices[32] = {
+ASSET_death_chamber_render_objects_object_49_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_49_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_49_model_meshes.inc"
+    { death_chamber_render_objects_object_49_model_meshes_fields_0(death_chamber_render_objects_object_49_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_49[16] = {
+ASSET_death_chamber_render_objects_points_49
+};
+
+NJS_MODEL death_chamber_render_objects_object_49_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_49_model.inc"
+    death_chamber_render_objects_object_49_model_fields_0(death_chamber_render_objects_points_49, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_49_model_meshes, death_chamber_render_objects_materials_49)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_49 = {
+#include "assets/stg25D/death_chamber_render_objects_object_49.inc"
+    death_chamber_render_objects_object_49_fields_0(&death_chamber_render_objects_object_49_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_50[1] = {
+ASSET_death_chamber_render_objects_materials_50
+};
+
+Sint16 death_chamber_render_objects_object_50_model_meshes_1_indices[36] = {
+ASSET_death_chamber_render_objects_object_50_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_object_50_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_object_50_model_meshes.inc"
+    { death_chamber_render_objects_object_50_model_meshes_fields_0(death_chamber_render_objects_object_50_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_50[24] = {
+ASSET_death_chamber_render_objects_points_50
+};
+
+NJS_MODEL death_chamber_render_objects_object_50_model = {
+#include "assets/stg25D/death_chamber_render_objects_object_50_model.inc"
+    death_chamber_render_objects_object_50_model_fields_0(death_chamber_render_objects_points_50, NULL, (NJS_MESHSET*)&death_chamber_render_objects_object_50_model_meshes, death_chamber_render_objects_materials_50)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_50 = {
+#include "assets/stg25D/death_chamber_render_objects_object_50.inc"
+    death_chamber_render_objects_object_50_fields_0(&death_chamber_render_objects_object_50_model, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_51[1] = {
+ASSET_death_chamber_render_objects_materials_51
+};
+
+Sint16 death_chamber_render_objects_model_51_meshes_1_indices[32] = {
+ASSET_death_chamber_render_objects_model_51_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_51_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_51_meshes.inc"
+    { death_chamber_render_objects_model_51_meshes_fields_0(death_chamber_render_objects_model_51_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_51[14] = {
+ASSET_death_chamber_render_objects_points_51
+};
+
+NJS_MODEL death_chamber_render_objects_model_51 = {
+#include "assets/stg25D/death_chamber_render_objects_model_51.inc"
+    death_chamber_render_objects_model_51_fields_0(death_chamber_render_objects_points_51, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_51_meshes, death_chamber_render_objects_materials_51)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_51 = {
+#include "assets/stg25D/death_chamber_render_objects_object_51.inc"
+    death_chamber_render_objects_object_51_fields_0(&death_chamber_render_objects_model_51, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_52[1] = {
+ASSET_death_chamber_render_objects_materials_52
+};
+
+Sint16 death_chamber_render_objects_model_52_meshes_1_indices[54] = {
+ASSET_death_chamber_render_objects_model_52_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_52_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_52_meshes.inc"
+    { death_chamber_render_objects_model_52_meshes_fields_0(death_chamber_render_objects_model_52_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_52[34] = {
+ASSET_death_chamber_render_objects_points_52
+};
+
+NJS_MODEL death_chamber_render_objects_model_52 = {
+#include "assets/stg25D/death_chamber_render_objects_model_52.inc"
+    death_chamber_render_objects_model_52_fields_0(death_chamber_render_objects_points_52, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_52_meshes, death_chamber_render_objects_materials_52)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_52 = {
+#include "assets/stg25D/death_chamber_render_objects_object_52.inc"
+    death_chamber_render_objects_object_52_fields_0(&death_chamber_render_objects_model_52, NULL, NULL)
+};
+
+NJS_MATERIAL death_chamber_render_objects_materials_53[1] = {
+ASSET_death_chamber_render_objects_materials_53
+};
+
+Sint16 death_chamber_render_objects_model_53_meshes_1_indices[50] = {
+ASSET_death_chamber_render_objects_model_53_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_render_objects_model_53_meshes[1] = {
+#include "assets/stg25D/death_chamber_render_objects_model_53_meshes.inc"
+    { death_chamber_render_objects_model_53_meshes_fields_0(death_chamber_render_objects_model_53_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_render_objects_points_53[32] = {
+ASSET_death_chamber_render_objects_points_53
+};
+
+NJS_MODEL death_chamber_render_objects_model_53 = {
+#include "assets/stg25D/death_chamber_render_objects_model_53.inc"
+    death_chamber_render_objects_model_53_fields_0(death_chamber_render_objects_points_53, NULL, (NJS_MESHSET*)&death_chamber_render_objects_model_53_meshes, death_chamber_render_objects_materials_53)
+};

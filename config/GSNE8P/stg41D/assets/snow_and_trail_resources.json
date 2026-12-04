@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailDecay!.data:0x65ca4",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailDecay"
+    },
+    {
+      "symbol": "ActivationTrailMinimumSpeed!.data:0x65cb8",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailMinimumSpeed"
+    },
+    {
+      "symbol": "ActivationTrailPasses!.data:0x65cc0",
+      "format": "asset:u32",
+      "name": "ASSET_ActivationTrailPasses"
+    },
+    {
+      "symbol": "ActivationTrailRotateX!.data:0x65cac",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailRotateX"
+    },
+    {
+      "symbol": "ActivationTrailRotateY!.data:0x65ca8",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateY"
+    },
+    {
+      "symbol": "ActivationTrailRotateZ!.data:0x65cb0",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateZ"
+    },
+    {
+      "symbol": "ActivationTrailSizeDecay!.data:0x65cb4",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailSizeDecay"
+    },
+    {
+      "symbol": "ActivationTrailSpread!.data:0x65cbc",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailSpread"
+    },
+    {
+      "symbol": "SnowParticleColor!.data:0x65a70",
+      "format": "asset:u32",
+      "name": "ASSET_SnowParticleColor"
+    },
+    {
+      "symbol": "six_point_bounce!.data:0x65bd0",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_bounce"
+    },
+    {
+      "symbol": "six_point_drag!.data:0x65bcc",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_drag"
+    },
+    {
+      "symbol": "six_point_gravity!.data:0x65bd4",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_gravity"
+    },
+    {
+      "symbol": "six_point_size!.data:0x65bd8",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_size"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "PlacementTargetCollision!.data:0x2176a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_PlacementTargetCollision"
+    },
+    {
+      "symbol": "PlacementTargetFlareSize!.data:0x2176dc",
+      "format": "asset:f32",
+      "name": "ASSET_PlacementTargetFlareSize"
+    },
+    {
+      "symbol": "PlacementTargetFlarePoint!.data:0x2176d0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_PlacementTargetFlarePoint"
+    },
+    {
+      "symbol": "city_escape_placement_target_models_chunk_model_polygons!.data:0x216680",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_city_escape_placement_target_models_chunk_model_polygons"
+    },
+    {
+      "symbol": "city_escape_placement_target_models_chunk_model_vertices!.data:0x216920",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_city_escape_placement_target_models_chunk_model_vertices"
+    },
+    {
+      "symbol": "city_escape_placement_target_models_signed_halfwords!.data:0x217074",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_city_escape_placement_target_models_signed_halfwords"
+    },
+    {
+      "symbol": "city_escape_placement_target_models_vertex_commands!.data:0x217284",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_city_escape_placement_target_models_vertex_commands"
+    }
+  ]
+}

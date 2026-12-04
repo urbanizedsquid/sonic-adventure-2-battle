@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkarateAlKarateHintKarateHintMessageValues!.data:0x1d48",
+      "format": "asset:Fields_R_s8_s8_E:30",
+      "name": "ASSET_ChaostgkarateAlKarateHintKarateHintMessageValues"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateHintKarateMenuLineValues_01!.data:0x1c3c",
+      "format": "asset:Fields_R_u8_u8_s8_Z1_s16_s16_R_f32_f32_E_R_f32_f32_E_E:3",
+      "name": "ASSET_ChaostgkarateAlKarateHintKarateMenuLineValues_01"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateHintKarateMenuLineValues_02!.data:0x1c84",
+      "format": "asset:Fields_R_u8_u8_s8_Z1_s16_s16_R_f32_f32_E_R_f32_f32_E_E:5",
+      "name": "ASSET_ChaostgkarateAlKarateHintKarateMenuLineValues_02"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateHintKarateMenuLineValues_03!.data:0x1cfc",
+      "format": "asset:Fields_R_u8_u8_s8_Z1_s16_s16_R_f32_f32_E_R_f32_f32_E_E:2",
+      "name": "ASSET_ChaostgkarateAlKarateHintKarateMenuLineValues_03"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateHintTextureAnimationValues!.data:0x1980",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:35",
+      "name": "ASSET_ChaostgkarateAlKarateHintTextureAnimationValues"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateHintFloatValues!.data:0x1970",
+      "format": "asset:f32:4",
+      "name": "ASSET_ChaostgkarateAlKarateHintFloatValues"
+    }
+  ]
+}

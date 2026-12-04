@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_05_model_vertex_stream!.data:0xbe964",
+      "format": "asset:Fields_R_R_u32_u16_u16_A55_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_chunk_vertex_streams"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_05_model_polygons!.data:0xbe588",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_chain_enemy_chunk_vertex_streams_polygon_stream"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "HUDItemIconTaskName!.data:0x6866c",
+      "format": "asset:u8:15",
+      "name": "ASSET_HUDItemIconTaskName"
+    }
+  ]
+}

@@ -1,0 +1,778 @@
+#include "assets/stg25D/treasure_chest_models.inc"
+
+/* Death Chamber treasure chest models and their texture bindings. */
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+size_assert(NJS_MESHSET_GC24, 24);
+typedef struct {
+    NJS_POINT3 position;
+    Uint32 diffuse;
+} CnkDiffuseVertex;
+size_assert(CnkDiffuseVertex, 16);
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[10];
+    Uint32 end;
+} CnkDiffuseStream10;
+size_assert(CnkDiffuseStream10, 172);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[14];
+    Uint32 end;
+} CnkDiffuseStream14;
+size_assert(CnkDiffuseStream14, 236);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[20];
+    Uint32 end;
+} CnkDiffuseStream20;
+size_assert(CnkDiffuseStream20, 332);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[34];
+    Uint32 end;
+} CnkDiffuseStream34;
+size_assert(CnkDiffuseStream34, 556);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[32];
+    Uint32 end;
+} CnkDiffuseStream32;
+size_assert(CnkDiffuseStream32, 524);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[17];
+    Uint32 end;
+} CnkDiffuseStream17;
+size_assert(CnkDiffuseStream17, 284);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[12];
+    Uint32 end;
+} CnkDiffuseStream12;
+size_assert(CnkDiffuseStream12, 204);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[18];
+    Uint32 end;
+} CnkDiffuseStream18;
+size_assert(CnkDiffuseStream18, 300);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[9];
+    Uint32 end;
+} CnkDiffuseStream9;
+size_assert(CnkDiffuseStream9, 156);
+extern char TextureNameDzDcTakarabako128[20];
+extern NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_1_names[1];
+extern NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_1;
+extern NJS_POINT3 death_chamber_treasure_chest_models_points_1[48];
+extern Uint32 death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_treasure_chest_models_textures_1[76];
+extern GJS_ARRAY death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_treasure_chest_models_geometry_materials_1[10];
+extern Uint8 death_chamber_treasure_chest_models_geometry_meshes_1_1_display_list[288];
+extern GJS_MESHSET death_chamber_treasure_chest_models_geometry_meshes_1[1];
+extern GJS_MODEL death_chamber_treasure_chest_models_geometry_model_1;
+extern NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_2_names[1];
+extern NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_2;
+extern NJS_POINT3 death_chamber_treasure_chest_models_points_2[48];
+extern Uint32 death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_treasure_chest_models_textures_2[76];
+extern GJS_ARRAY death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_treasure_chest_models_geometry_materials_2[10];
+extern Uint8 death_chamber_treasure_chest_models_geometry_meshes_2_1_display_list[288];
+extern GJS_MESHSET death_chamber_treasure_chest_models_geometry_meshes_2[1];
+extern GJS_MODEL death_chamber_treasure_chest_models_geometry_model_2;
+extern NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_3_names[1];
+extern NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_3;
+extern NJS_POINT3 death_chamber_treasure_chest_models_points_3[48];
+extern Uint32 death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays_2_components[48];
+extern NJS_TEX death_chamber_treasure_chest_models_textures_3[76];
+extern GJS_ARRAY death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_treasure_chest_models_geometry_materials_3[10];
+extern Uint8 death_chamber_treasure_chest_models_geometry_meshes_3_1_display_list[288];
+extern GJS_MESHSET death_chamber_treasure_chest_models_geometry_meshes_3[1];
+extern GJS_MODEL death_chamber_treasure_chest_models_geometry_model_3;
+extern NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_4_names[1];
+extern NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_4;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_1_polygon_list[46];
+extern CnkDiffuseStream10 death_chamber_treasure_chest_models_vertex_list_1;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_1;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_2_polygon_list[58];
+extern CnkDiffuseStream14 death_chamber_treasure_chest_models_vertex_list_2;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_2;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_3_polygon_list[78];
+extern CnkDiffuseStream20 death_chamber_treasure_chest_models_vertex_list_3;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_3;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_4_polygon_list[222];
+extern CnkDiffuseStream34 death_chamber_treasure_chest_models_vertex_list_4;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_4;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_5_polygon_list[116];
+extern CnkDiffuseStream32 death_chamber_treasure_chest_models_vertex_list_5;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_5;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_6_polygon_list[78];
+extern CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_6;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_6;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_7_polygon_list[70];
+extern CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_7;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_7;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_8_polygon_list[66];
+extern CnkDiffuseStream12 death_chamber_treasure_chest_models_vertex_list_8;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_8;
+extern NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_5_names[1];
+extern NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_5;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_9_polygon_list[46];
+extern CnkDiffuseStream10 death_chamber_treasure_chest_models_vertex_list_9;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_9;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_10_polygon_list[58];
+extern CnkDiffuseStream14 death_chamber_treasure_chest_models_vertex_list_10;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_10;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_11_polygon_list[222];
+extern CnkDiffuseStream34 death_chamber_treasure_chest_models_vertex_list_11;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_11;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_12_polygon_list[78];
+extern CnkDiffuseStream20 death_chamber_treasure_chest_models_vertex_list_12;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_12;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_13_polygon_list[116];
+extern CnkDiffuseStream32 death_chamber_treasure_chest_models_vertex_list_13;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_13;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_14_polygon_list[78];
+extern CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_14;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_14;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_15_polygon_list[70];
+extern CnkDiffuseStream18 death_chamber_treasure_chest_models_vertex_list_15;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_15;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_16_polygon_list[66];
+extern CnkDiffuseStream12 death_chamber_treasure_chest_models_vertex_list_16;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_16;
+extern NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_6_names[1];
+extern NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_6;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_17_polygon_list[46];
+extern CnkDiffuseStream9 death_chamber_treasure_chest_models_vertex_list_17;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_17;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_18_polygon_list[222];
+extern CnkDiffuseStream34 death_chamber_treasure_chest_models_vertex_list_18;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_18;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_19_polygon_list[58];
+extern CnkDiffuseStream14 death_chamber_treasure_chest_models_vertex_list_19;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_19;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_20_polygon_list[78];
+extern CnkDiffuseStream20 death_chamber_treasure_chest_models_vertex_list_20;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_20;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_21_polygon_list[116];
+extern CnkDiffuseStream32 death_chamber_treasure_chest_models_vertex_list_21;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_21;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_22_polygon_list[78];
+extern CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_22;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_22;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_23_polygon_list[70];
+extern CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_23;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_23;
+extern Sint16 death_chamber_treasure_chest_models_chunk_model_24_polygon_list[66];
+extern CnkDiffuseStream12 death_chamber_treasure_chest_models_vertex_list_24;
+extern NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_24;
+extern NJS_MATERIAL death_chamber_treasure_chest_models_materials[1];
+extern Sint16 death_chamber_treasure_chest_models_object_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 death_chamber_treasure_chest_models_object_model_meshes[1];
+extern NJS_POINT3 death_chamber_treasure_chest_models_points_4[14];
+extern NJS_VECTOR death_chamber_treasure_chest_models_vectors[14];
+extern NJS_MODEL death_chamber_treasure_chest_models_object_model;
+extern NJS_OBJECT death_chamber_treasure_chest_models_object;
+
+char TextureNameDzDcTakarabako128[20] __attribute__((aligned(4))) = "dz_dc_takarabako128";
+
+NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_1_names[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_1_names.inc"
+    { death_chamber_treasure_chest_models_texture_list_1_names_fields_0(TextureNameDzDcTakarabako128) },
+};
+
+NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_1 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_1.inc"
+    death_chamber_treasure_chest_models_texture_list_1_fields_0(death_chamber_treasure_chest_models_texture_list_1_names)
+};
+
+NJS_POINT3 death_chamber_treasure_chest_models_points_1[48] = {
+ASSET_death_chamber_treasure_chest_models_points_1
+};
+
+Uint32 death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays_2_components[48] = {
+ASSET_death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_treasure_chest_models_textures_1[76] = {
+ASSET_death_chamber_treasure_chest_models_textures_1
+};
+
+GJS_ARRAY death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/treasure_chest_models_geometry_model_1_vertex_arrays.inc"
+    treasure_chest_models_geometry_model_1_vertex_arrays_fields_0(death_chamber_treasure_chest_models_points_1, death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays_2_components, death_chamber_treasure_chest_models_textures_1),
+};
+
+GJS_MATERIAL death_chamber_treasure_chest_models_geometry_materials_1[10] = {
+ASSET_death_chamber_treasure_chest_models_geometry_materials_1
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 death_chamber_treasure_chest_models_geometry_meshes_1_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_death_chamber_treasure_chest_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET death_chamber_treasure_chest_models_geometry_meshes_1[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_geometry_meshes_1.inc"
+    { death_chamber_treasure_chest_models_geometry_meshes_1_fields_0(death_chamber_treasure_chest_models_geometry_materials_1, death_chamber_treasure_chest_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL death_chamber_treasure_chest_models_geometry_model_1 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_geometry_model_1.inc"
+    death_chamber_treasure_chest_models_geometry_model_1_fields_0(death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays, NULL, death_chamber_treasure_chest_models_geometry_meshes_1, NULL)
+};
+
+NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_2_names[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_2_names.inc"
+    { death_chamber_treasure_chest_models_texture_list_2_names_fields_0(TextureNameDzDcTakarabako128) },
+};
+
+NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_2 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_2.inc"
+    death_chamber_treasure_chest_models_texture_list_2_fields_0(death_chamber_treasure_chest_models_texture_list_2_names)
+};
+
+NJS_POINT3 death_chamber_treasure_chest_models_points_2[48] = {
+ASSET_death_chamber_treasure_chest_models_points_2
+};
+
+Uint32 death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays_2_components[48] = {
+ASSET_death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_treasure_chest_models_textures_2[76] = {
+ASSET_death_chamber_treasure_chest_models_textures_2
+};
+
+GJS_ARRAY death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/treasure_chest_models_geometry_model_2_vertex_arrays.inc"
+    treasure_chest_models_geometry_model_2_vertex_arrays_fields_0(death_chamber_treasure_chest_models_points_2, death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays_2_components, death_chamber_treasure_chest_models_textures_2),
+};
+
+GJS_MATERIAL death_chamber_treasure_chest_models_geometry_materials_2[10] = {
+ASSET_death_chamber_treasure_chest_models_geometry_materials_2
+};
+
+Uint8 death_chamber_treasure_chest_models_geometry_meshes_2_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_death_chamber_treasure_chest_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET death_chamber_treasure_chest_models_geometry_meshes_2[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_geometry_meshes_2.inc"
+    { death_chamber_treasure_chest_models_geometry_meshes_2_fields_0(death_chamber_treasure_chest_models_geometry_materials_2, death_chamber_treasure_chest_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL death_chamber_treasure_chest_models_geometry_model_2 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_geometry_model_2.inc"
+    death_chamber_treasure_chest_models_geometry_model_2_fields_0(death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays, NULL, death_chamber_treasure_chest_models_geometry_meshes_2, NULL)
+};
+
+NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_3_names[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_3_names.inc"
+    { death_chamber_treasure_chest_models_texture_list_3_names_fields_0(TextureNameDzDcTakarabako128) },
+};
+
+NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_3 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_3.inc"
+    death_chamber_treasure_chest_models_texture_list_3_fields_0(death_chamber_treasure_chest_models_texture_list_3_names)
+};
+
+NJS_POINT3 death_chamber_treasure_chest_models_points_3[48] = {
+ASSET_death_chamber_treasure_chest_models_points_3
+};
+
+Uint32 death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays_2_components[48] = {
+ASSET_death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_treasure_chest_models_textures_3[76] = {
+ASSET_death_chamber_treasure_chest_models_textures_3
+};
+
+GJS_ARRAY death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/treasure_chest_models_geometry_model_3_vertex_arrays.inc"
+    treasure_chest_models_geometry_model_3_vertex_arrays_fields_0(death_chamber_treasure_chest_models_points_3, death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays_2_components, death_chamber_treasure_chest_models_textures_3),
+};
+
+GJS_MATERIAL death_chamber_treasure_chest_models_geometry_materials_3[10] = {
+ASSET_death_chamber_treasure_chest_models_geometry_materials_3
+};
+
+Uint8 death_chamber_treasure_chest_models_geometry_meshes_3_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_death_chamber_treasure_chest_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET death_chamber_treasure_chest_models_geometry_meshes_3[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_geometry_meshes_3.inc"
+    { death_chamber_treasure_chest_models_geometry_meshes_3_fields_0(death_chamber_treasure_chest_models_geometry_materials_3, death_chamber_treasure_chest_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL death_chamber_treasure_chest_models_geometry_model_3 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_geometry_model_3.inc"
+    death_chamber_treasure_chest_models_geometry_model_3_fields_0(death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays, NULL, death_chamber_treasure_chest_models_geometry_meshes_3, NULL)
+};
+
+NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_4_names[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_4_names.inc"
+    { death_chamber_treasure_chest_models_texture_list_4_names_fields_0(TextureNameDzDcTakarabako128) },
+};
+
+NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_4 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_4.inc"
+    death_chamber_treasure_chest_models_texture_list_4_fields_0(death_chamber_treasure_chest_models_texture_list_4_names)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_1_polygon_list[46] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_1_polygon_list
+};
+
+CnkDiffuseStream10 death_chamber_treasure_chest_models_vertex_list_1 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_1
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_1 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_1.inc"
+    death_chamber_treasure_chest_models_chunk_model_1_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_1, death_chamber_treasure_chest_models_chunk_model_1_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_2_polygon_list[58] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_2_polygon_list
+};
+
+CnkDiffuseStream14 death_chamber_treasure_chest_models_vertex_list_2 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_2
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_2 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_2.inc"
+    death_chamber_treasure_chest_models_chunk_model_2_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_2, death_chamber_treasure_chest_models_chunk_model_2_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_3_polygon_list[78] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_3_polygon_list
+};
+
+CnkDiffuseStream20 death_chamber_treasure_chest_models_vertex_list_3 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_3
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_3 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_3.inc"
+    death_chamber_treasure_chest_models_chunk_model_3_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_3, death_chamber_treasure_chest_models_chunk_model_3_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_4_polygon_list[222] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_4_polygon_list
+};
+
+CnkDiffuseStream34 death_chamber_treasure_chest_models_vertex_list_4 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_4
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_4 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_4.inc"
+    death_chamber_treasure_chest_models_chunk_model_4_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_4, death_chamber_treasure_chest_models_chunk_model_4_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_5_polygon_list[116] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_5_polygon_list
+};
+
+CnkDiffuseStream32 death_chamber_treasure_chest_models_vertex_list_5 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_5
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_5 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_5.inc"
+    death_chamber_treasure_chest_models_chunk_model_5_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_5, death_chamber_treasure_chest_models_chunk_model_5_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_6_polygon_list[78] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_6_polygon_list
+};
+
+CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_6 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_6
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_6 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_6.inc"
+    death_chamber_treasure_chest_models_chunk_model_6_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_6, death_chamber_treasure_chest_models_chunk_model_6_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_7_polygon_list[70] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_7_polygon_list
+};
+
+CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_7 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_7
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_7 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_7.inc"
+    death_chamber_treasure_chest_models_chunk_model_7_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_7, death_chamber_treasure_chest_models_chunk_model_7_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_8_polygon_list[66] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_8_polygon_list
+};
+
+CnkDiffuseStream12 death_chamber_treasure_chest_models_vertex_list_8 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_8
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_8 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_8.inc"
+    death_chamber_treasure_chest_models_chunk_model_8_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_8, death_chamber_treasure_chest_models_chunk_model_8_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_5_names[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_5_names.inc"
+    { death_chamber_treasure_chest_models_texture_list_5_names_fields_0(TextureNameDzDcTakarabako128) },
+};
+
+NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_5 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_5.inc"
+    death_chamber_treasure_chest_models_texture_list_5_fields_0(death_chamber_treasure_chest_models_texture_list_5_names)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_9_polygon_list[46] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_9_polygon_list
+};
+
+CnkDiffuseStream10 death_chamber_treasure_chest_models_vertex_list_9 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_9
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_9 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_9.inc"
+    death_chamber_treasure_chest_models_chunk_model_9_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_9, death_chamber_treasure_chest_models_chunk_model_9_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_10_polygon_list[58] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_10_polygon_list
+};
+
+CnkDiffuseStream14 death_chamber_treasure_chest_models_vertex_list_10 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_10
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_10 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_10.inc"
+    death_chamber_treasure_chest_models_chunk_model_10_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_10, death_chamber_treasure_chest_models_chunk_model_10_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_11_polygon_list[222] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_11_polygon_list
+};
+
+CnkDiffuseStream34 death_chamber_treasure_chest_models_vertex_list_11 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_11
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_11 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_11.inc"
+    death_chamber_treasure_chest_models_chunk_model_11_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_11, death_chamber_treasure_chest_models_chunk_model_11_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_12_polygon_list[78] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_12_polygon_list
+};
+
+CnkDiffuseStream20 death_chamber_treasure_chest_models_vertex_list_12 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_12
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_12 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_12.inc"
+    death_chamber_treasure_chest_models_chunk_model_12_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_12, death_chamber_treasure_chest_models_chunk_model_12_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_13_polygon_list[116] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_13_polygon_list
+};
+
+CnkDiffuseStream32 death_chamber_treasure_chest_models_vertex_list_13 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_13
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_13 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_13.inc"
+    death_chamber_treasure_chest_models_chunk_model_13_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_13, death_chamber_treasure_chest_models_chunk_model_13_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_14_polygon_list[78] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_14_polygon_list
+};
+
+CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_14 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_14
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_14 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_14.inc"
+    death_chamber_treasure_chest_models_chunk_model_14_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_14, death_chamber_treasure_chest_models_chunk_model_14_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_15_polygon_list[70] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_15_polygon_list
+};
+
+CnkDiffuseStream18 death_chamber_treasure_chest_models_vertex_list_15 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_15
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_15 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_15.inc"
+    death_chamber_treasure_chest_models_chunk_model_15_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_15, death_chamber_treasure_chest_models_chunk_model_15_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_16_polygon_list[66] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_16_polygon_list
+};
+
+CnkDiffuseStream12 death_chamber_treasure_chest_models_vertex_list_16 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_16
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_16 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_16.inc"
+    death_chamber_treasure_chest_models_chunk_model_16_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_16, death_chamber_treasure_chest_models_chunk_model_16_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_treasure_chest_models_texture_list_6_names[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_6_names.inc"
+    { death_chamber_treasure_chest_models_texture_list_6_names_fields_0(TextureNameDzDcTakarabako128) },
+};
+
+NJS_TEXLIST death_chamber_treasure_chest_models_texture_list_6 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_list_6.inc"
+    death_chamber_treasure_chest_models_texture_list_6_fields_0(death_chamber_treasure_chest_models_texture_list_6_names)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_17_polygon_list[46] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_17_polygon_list
+};
+
+CnkDiffuseStream9 death_chamber_treasure_chest_models_vertex_list_17 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_17
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_17 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_17.inc"
+    death_chamber_treasure_chest_models_chunk_model_17_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_17, death_chamber_treasure_chest_models_chunk_model_17_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_18_polygon_list[222] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_18_polygon_list
+};
+
+CnkDiffuseStream34 death_chamber_treasure_chest_models_vertex_list_18 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_18
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_18 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_18.inc"
+    death_chamber_treasure_chest_models_chunk_model_18_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_18, death_chamber_treasure_chest_models_chunk_model_18_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_19_polygon_list[58] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_19_polygon_list
+};
+
+CnkDiffuseStream14 death_chamber_treasure_chest_models_vertex_list_19 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_19
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_19 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_19.inc"
+    death_chamber_treasure_chest_models_chunk_model_19_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_19, death_chamber_treasure_chest_models_chunk_model_19_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_20_polygon_list[78] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_20_polygon_list
+};
+
+CnkDiffuseStream20 death_chamber_treasure_chest_models_vertex_list_20 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_20
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_20 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_20.inc"
+    death_chamber_treasure_chest_models_chunk_model_20_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_20, death_chamber_treasure_chest_models_chunk_model_20_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_21_polygon_list[116] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_21_polygon_list
+};
+
+CnkDiffuseStream32 death_chamber_treasure_chest_models_vertex_list_21 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_21
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_21 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_21.inc"
+    death_chamber_treasure_chest_models_chunk_model_21_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_21, death_chamber_treasure_chest_models_chunk_model_21_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_22_polygon_list[78] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_22_polygon_list
+};
+
+CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_22 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_22
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_22 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_22.inc"
+    death_chamber_treasure_chest_models_chunk_model_22_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_22, death_chamber_treasure_chest_models_chunk_model_22_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_23_polygon_list[70] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_23_polygon_list
+};
+
+CnkDiffuseStream17 death_chamber_treasure_chest_models_vertex_list_23 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_23
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_23 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_23.inc"
+    death_chamber_treasure_chest_models_chunk_model_23_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_23, death_chamber_treasure_chest_models_chunk_model_23_polygon_list)
+};
+
+Sint16 death_chamber_treasure_chest_models_chunk_model_24_polygon_list[66] = {
+ASSET_death_chamber_treasure_chest_models_chunk_model_24_polygon_list
+};
+
+CnkDiffuseStream12 death_chamber_treasure_chest_models_vertex_list_24 = {
+ASSET_death_chamber_treasure_chest_models_vertex_list_24
+};
+
+NJS_CNK_MODEL death_chamber_treasure_chest_models_chunk_model_24 = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_chunk_model_24.inc"
+    death_chamber_treasure_chest_models_chunk_model_24_fields_0((Sint32*)&death_chamber_treasure_chest_models_vertex_list_24, death_chamber_treasure_chest_models_chunk_model_24_polygon_list)
+};
+
+NJS_MATERIAL death_chamber_treasure_chest_models_materials[1] = {
+ASSET_death_chamber_treasure_chest_models_materials
+};
+
+Sint16 death_chamber_treasure_chest_models_object_model_meshes_1_indices[32] = {
+ASSET_death_chamber_treasure_chest_models_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_treasure_chest_models_object_model_meshes[1] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_object_model_meshes.inc"
+    { death_chamber_treasure_chest_models_object_model_meshes_fields_0(death_chamber_treasure_chest_models_object_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_treasure_chest_models_points_4[14] = {
+ASSET_death_chamber_treasure_chest_models_points_4
+};
+
+NJS_VECTOR death_chamber_treasure_chest_models_vectors[14] = {
+ASSET_death_chamber_treasure_chest_models_vectors
+};
+
+NJS_MODEL death_chamber_treasure_chest_models_object_model = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_object_model.inc"
+    death_chamber_treasure_chest_models_object_model_fields_0(death_chamber_treasure_chest_models_points_4, death_chamber_treasure_chest_models_vectors, (NJS_MESHSET*)&death_chamber_treasure_chest_models_object_model_meshes, death_chamber_treasure_chest_models_materials)
+};
+
+NJS_OBJECT death_chamber_treasure_chest_models_object = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_object.inc"
+    death_chamber_treasure_chest_models_object_fields_0(&death_chamber_treasure_chest_models_object_model, NULL, NULL)
+};
+
+#include <OBJECT/ef_crash3D.h>
+
+extern GJS_MODEL *death_chamber_treasure_chest_models_ginja_model_table[3];
+extern NJS_TEXLIST *death_chamber_treasure_chest_models_texture_lists_1[4];
+extern NJS_TEXLIST *death_chamber_treasure_chest_models_texture_lists_2[4];
+extern ExplosionPiece_t death_chamber_treasure_chest_models_debris_pieces_1[8];
+extern ExplosionPiece_t death_chamber_treasure_chest_models_debris_pieces_2[8];
+extern ExplosionPiece_t death_chamber_treasure_chest_models_debris_pieces_3[8];
+
+GJS_MODEL *death_chamber_treasure_chest_models_ginja_model_table[3] = { &death_chamber_treasure_chest_models_geometry_model_1, &death_chamber_treasure_chest_models_geometry_model_2, &death_chamber_treasure_chest_models_geometry_model_3 };
+
+NJS_TEXLIST *death_chamber_treasure_chest_models_texture_lists_1[4] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_lists_1.inc"
+    death_chamber_treasure_chest_models_texture_lists_1_fields_0(&death_chamber_treasure_chest_models_texture_list_1, &death_chamber_treasure_chest_models_texture_list_2, &death_chamber_treasure_chest_models_texture_list_3),
+};
+
+NJS_TEXLIST *death_chamber_treasure_chest_models_texture_lists_2[4] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_texture_lists_2.inc"
+    death_chamber_treasure_chest_models_texture_lists_2_fields_0(&death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_texture_list_6),
+};
+
+ExplosionPiece_t death_chamber_treasure_chest_models_debris_pieces_1[8] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_debris_pieces_1.inc"
+death_chamber_treasure_chest_models_debris_pieces_1_fields_0(&death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_8, &death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_7, &death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_6, &death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_5, &death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_4, &death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_3, &death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_2, &death_chamber_treasure_chest_models_texture_list_4, &death_chamber_treasure_chest_models_chunk_model_1)
+};
+
+ExplosionPiece_t death_chamber_treasure_chest_models_debris_pieces_2[8] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_debris_pieces_2.inc"
+death_chamber_treasure_chest_models_debris_pieces_2_fields_0(&death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_16, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_15, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_14, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_13, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_11, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_12, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_10, &death_chamber_treasure_chest_models_texture_list_5, &death_chamber_treasure_chest_models_chunk_model_9)
+};
+
+ExplosionPiece_t death_chamber_treasure_chest_models_debris_pieces_3[8] = {
+#include "assets/stg25D/death_chamber_treasure_chest_models_debris_pieces_3.inc"
+death_chamber_treasure_chest_models_debris_pieces_3_fields_0(&death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_24, &death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_23, &death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_22, &death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_21, &death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_18, &death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_20, &death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_19, &death_chamber_treasure_chest_models_texture_list_6, &death_chamber_treasure_chest_models_chunk_model_17)
+};
+
+ExplosionPiece_t *death_chamber_treasure_chest_models_pointer_table[3] = { death_chamber_treasure_chest_models_debris_pieces_1, death_chamber_treasure_chest_models_debris_pieces_2, death_chamber_treasure_chest_models_debris_pieces_3 };
+
+#include "samt/ninja/njdraw.h"
+#include <stddef.h>
+/* Original CCL_Init consumers supply these exact table pointers/counts.
+ * The original callee allocates and copies count*48 bytes. Every descriptor
+ * member is preserved through the SDK CCL_INFO declaration. */
+
+CCL_INFO death_chamber_treasure_chest_models_collision_shapes[1] = {
+ASSET_death_chamber_treasure_chest_models_collision_shapes
+};

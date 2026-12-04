@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "ControlRougeTaskName!.data:0x3bd4",
+      "format": "asset:u8:13",
+      "name": "ASSET_ControlRougeTaskName"
+    },
+    {
+      "symbol": "EffectSpriteKvsRManTaskName!.data:0x3c68",
+      "format": "asset:u8:20",
+      "name": "ASSET_EffectSpriteKvsRManTaskName"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerFloatValue_01!.data:0x3b70",
+      "format": "asset:f32",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerFloatValue_01"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerFloatValue_02!.data:0x3b74",
+      "format": "asset:f32",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerFloatValue_02"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerFloatValue_03!.data:0x3b78",
+      "format": "asset:f32",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerFloatValue_03"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerNjsTextureVtxValues!.data:0x3c08",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerNjsTextureVtxValues"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerSignedWord!.data:0x3a44",
+      "format": "asset:s32",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerSignedWord"
+    },
+    {
+      "symbol": "stg33_rival_stage_controller_glyphs_01!.data:0x3a48",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_s16_E:8",
+      "name": "ASSET_stg33_rival_stage_controller_glyphs_01"
+    },
+    {
+      "symbol": "stg33_rival_stage_controller_glyphs_02!.data:0x3ac8",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_s16_E:5",
+      "name": "ASSET_stg33_rival_stage_controller_glyphs_02"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerPositions_01!.data:0x39fc",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerPositions_01"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerPositions_02!.data:0x3a14",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerPositions_02"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectors!.data:0x39f0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectors"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_01!.data:0x2f34",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_01"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_02!.data:0x3094",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_02"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_03!.data:0x31b4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_03"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_04!.data:0x3314",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_04"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_05!.data:0x3434",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_05"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_06!.data:0x3594",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_06"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_07!.data:0x36b4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_07"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_08!.data:0x3814",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_08"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerAngleKeys_09!.data:0x3934",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerAngleKeys_09"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_01!.data:0x2f14",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_01"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_02!.data:0x2f54",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_02"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_03!.data:0x30b4",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_03"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_04!.data:0x31d4",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_04"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_05!.data:0x3334",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_05"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_06!.data:0x3454",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_06"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_07!.data:0x35b4",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_07"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_08!.data:0x36d4",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_08"
+    },
+    {
+      "symbol": "KnucklesVsRougeRivalStageControllerVectorKeys_09!.data:0x3834",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_KnucklesVsRougeRivalStageControllerVectorKeys_09"
+    }
+  ]
+}

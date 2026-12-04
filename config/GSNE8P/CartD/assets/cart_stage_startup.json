@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cart_cart_stage_startup_lighting_values!.data:0x1420",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_cart_cart_stage_startup_lighting_values"
+    },
+    {
+      "symbol": "cart_race_scene_initialization_pending!.data:0x1460",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_81_data_1460"
+    },
+    {
+      "symbol": "cart_number_icon_mapping_pending!.data:0x1554",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_81_data_1554"
+    }
+  ]
+}

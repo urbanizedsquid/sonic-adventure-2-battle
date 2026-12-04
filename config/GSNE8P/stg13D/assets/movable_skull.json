@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "movable_skull_despawn_aux_threshold!.rodata:0x12d4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_13_rodata_12D4"
+    },
+    {
+      "symbol": "movable_skull_drop_chance_bias!.rodata:0x12c8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_13_rodata_12C8"
+    },
+    {
+      "symbol": "movable_skull_velocity_damping!.rodata:0x12c0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_13_rodata_12C0"
+    },
+    {
+      "symbol": "movable_skull_drop_random_scale!.rodata:0x12b0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_13_rodata_12B0"
+    },
+    {
+      "symbol": "movable_skull_despawn_player_range!.rodata:0x12d0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_13_rodata_12D0"
+    },
+    {
+      "symbol": "city_escape_movable_object_update_float_three!.rodata:0x12cc",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_city_escape_movable_object_update_float_three"
+    },
+    {
+      "symbol": "city_escape_movable_object_update_float_two!.rodata:0x12c4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_city_escape_movable_object_update_float_two"
+    },
+    {
+      "symbol": "city_escape_movable_skull_aligned_scalar_records!.rodata:0x12d8",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_city_escape_movable_skull_aligned_scalar_records"
+    },
+    {
+      "symbol": "city_escape_movable_skull_collision_shapes_1!.data:0x250d90",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_city_escape_movable_skull_collision_shapes_1"
+    },
+    {
+      "symbol": "city_escape_movable_skull_collision_shapes_2!.data:0x250e20",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_city_escape_movable_skull_collision_shapes_2"
+    }
+  ]
+}

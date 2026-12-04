@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_bullet_gc_model_polygons!.data:0x69564",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_55_data_69564"
+    },
+    {
+      "symbol": "lost_colony_2p_enemy_projectile_lights_vertex_commands!.data:0x6960c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_lost_colony_2p_enemy_projectile_lights_vertex_commands"
+    }
+  ]
+}

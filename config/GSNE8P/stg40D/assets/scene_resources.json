@@ -1,0 +1,284 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_scene_model_01_polygon_commands!.data:0x2e7fc",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_final_chase_scene_model_01_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_01!.data:0x2e9f4",
+      "format": "asset:CnkDiffuseStream39",
+      "name": "ASSET_final_chase_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "final_chase_scene_model_02_polygon_commands!.data:0x2ecc0",
+      "format": "asset:Sint16:666",
+      "name": "ASSET_final_chase_scene_model_02_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_02!.data:0x2f1f4",
+      "format": "asset:CnkDiffuseStream107",
+      "name": "ASSET_final_chase_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "final_chase_scene_model_01_01_polygon_commands!.data:0x2f900",
+      "format": "asset:Sint16:286",
+      "name": "ASSET_final_chase_scene_model_01_01_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_03!.data:0x2fb3c",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_final_chase_scene_vertex_commands_03"
+    },
+    {
+      "symbol": "final_chase_scene_model_02_01_polygon_commands!.data:0x2fe58",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_final_chase_scene_model_02_01_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_04!.data:0x300cc",
+      "format": "asset:CnkDiffuseStream47",
+      "name": "ASSET_final_chase_scene_vertex_commands_04"
+    },
+    {
+      "symbol": "final_chase_scene_model_03_polygon_commands!.data:0x30418",
+      "format": "asset:Sint16:268",
+      "name": "ASSET_final_chase_scene_model_03_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_05!.data:0x30630",
+      "format": "asset:CnkDiffuseStream41",
+      "name": "ASSET_final_chase_scene_vertex_commands_05"
+    },
+    {
+      "symbol": "final_chase_scene_model_06_polygon_commands!.data:0x3091c",
+      "format": "asset:Sint16:484",
+      "name": "ASSET_final_chase_scene_model_06_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_06!.data:0x30ce4",
+      "format": "asset:CnkDiffuseStream76",
+      "name": "ASSET_final_chase_scene_vertex_commands_06"
+    },
+    {
+      "symbol": "final_chase_scene_model_04_polygon_commands!.data:0x31200",
+      "format": "asset:Sint16:492",
+      "name": "ASSET_final_chase_scene_model_04_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_07!.data:0x315d8",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_final_chase_scene_vertex_commands_07"
+    },
+    {
+      "symbol": "final_chase_scene_model_05_polygon_commands!.data:0x31b04",
+      "format": "asset:Sint16:1260",
+      "name": "ASSET_final_chase_scene_model_05_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_08!.data:0x324dc",
+      "format": "asset:CnkDiffuseStream206",
+      "name": "ASSET_final_chase_scene_vertex_commands_08"
+    },
+    {
+      "symbol": "final_chase_scene_09_model_polygon_commands!.data:0x33218",
+      "format": "asset:Sint16:274",
+      "name": "ASSET_final_chase_scene_09_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_09!.data:0x3343c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_final_chase_scene_vertex_commands_09"
+    },
+    {
+      "symbol": "final_chase_scene_model_10_polygon_commands!.data:0x336d8",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_final_chase_scene_model_10_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_10!.data:0x337fc",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_final_chase_scene_vertex_commands_10"
+    },
+    {
+      "symbol": "final_chase_scene_model_11_polygon_commands!.data:0x33958",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_final_chase_scene_model_11_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_11!.data:0x33994",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_final_chase_scene_vertex_commands_11"
+    },
+    {
+      "symbol": "final_chase_scene_model_12_polygon_commands!.data:0x33a50",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_final_chase_scene_model_12_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_12!.data:0x33ab4",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_final_chase_scene_vertex_commands_12"
+    },
+    {
+      "symbol": "final_chase_scene_model_13_polygon_commands!.data:0x33bd0",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_final_chase_scene_model_13_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_13!.data:0x33d88",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_final_chase_scene_vertex_commands_13"
+    },
+    {
+      "symbol": "final_chase_scene_14_model_polygon_commands!.data:0x33f64",
+      "format": "asset:Sint16:698",
+      "name": "ASSET_final_chase_scene_14_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_14!.data:0x344d8",
+      "format": "asset:CnkDiffuseStream104",
+      "name": "ASSET_final_chase_scene_vertex_commands_14"
+    },
+    {
+      "symbol": "final_chase_scene_15_model_polygon_commands!.data:0x34bb4",
+      "format": "asset:Sint16:270",
+      "name": "ASSET_final_chase_scene_15_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_15!.data:0x34dd0",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_final_chase_scene_vertex_commands_15"
+    },
+    {
+      "symbol": "final_chase_scene_16_model_polygon_commands!.data:0x3506c",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_final_chase_scene_16_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_16!.data:0x35190",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_final_chase_scene_vertex_commands_16"
+    },
+    {
+      "symbol": "final_chase_scene_17_model_polygon_commands!.data:0x352ac",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_final_chase_scene_17_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_17!.data:0x35714",
+      "format": "asset:CnkDiffuseStream85",
+      "name": "ASSET_final_chase_scene_vertex_commands_17"
+    },
+    {
+      "symbol": "final_chase_scene_18_model_polygon_commands!.data:0x35cc0",
+      "format": "asset:Sint16:594",
+      "name": "ASSET_final_chase_scene_18_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_18!.data:0x36164",
+      "format": "asset:CnkDiffuseStream90",
+      "name": "ASSET_final_chase_scene_vertex_commands_18"
+    },
+    {
+      "symbol": "final_chase_scene_model_19_polygon_commands!.data:0x36760",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_final_chase_scene_model_19_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_19!.data:0x36be4",
+      "format": "asset:CnkDiffuseStream84",
+      "name": "ASSET_final_chase_scene_vertex_commands_19"
+    },
+    {
+      "symbol": "final_chase_scene_20_model_polygon_commands!.data:0x37180",
+      "format": "asset:Sint16:274",
+      "name": "ASSET_final_chase_scene_20_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_20!.data:0x373a4",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_final_chase_scene_vertex_commands_20"
+    },
+    {
+      "symbol": "final_chase_scene_21_model_polygon_commands!.data:0x37640",
+      "format": "asset:Sint16:492",
+      "name": "ASSET_final_chase_scene_21_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_21!.data:0x37a18",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_final_chase_scene_vertex_commands_21"
+    },
+    {
+      "symbol": "final_chase_scene_22_model_polygon_commands!.data:0x37f44",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_final_chase_scene_22_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_22!.data:0x383ac",
+      "format": "asset:CnkDiffuseStream82",
+      "name": "ASSET_final_chase_scene_vertex_commands_22"
+    },
+    {
+      "symbol": "final_chase_scene_23_model_polygon_commands!.data:0x38928",
+      "format": "asset:Sint16:636",
+      "name": "ASSET_final_chase_scene_23_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_23!.data:0x38e20",
+      "format": "asset:CnkDiffuseStream97",
+      "name": "ASSET_final_chase_scene_vertex_commands_23"
+    },
+    {
+      "symbol": "final_chase_scene_24_model_polygon_commands!.data:0x3948c",
+      "format": "asset:Sint16:1020",
+      "name": "ASSET_final_chase_scene_24_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_24!.data:0x39c84",
+      "format": "asset:CnkDiffuseStream161",
+      "name": "ASSET_final_chase_scene_vertex_commands_24"
+    },
+    {
+      "symbol": "final_chase_scene_25_model_polygon_commands!.data:0x3a6f0",
+      "format": "asset:Sint16:1086",
+      "name": "ASSET_final_chase_scene_25_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_25!.data:0x3af6c",
+      "format": "asset:CnkDiffuseStream171",
+      "name": "ASSET_final_chase_scene_vertex_commands_25"
+    },
+    {
+      "symbol": "final_chase_scene_26_model_polygon_commands!.data:0x3ba78",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_final_chase_scene_26_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_26!.data:0x3bc04",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_final_chase_scene_vertex_commands_26"
+    },
+    {
+      "symbol": "final_chase_scene_27_model_polygon_commands!.data:0x3bde0",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_final_chase_scene_27_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_27!.data:0x3be90",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_final_chase_scene_vertex_commands_27"
+    },
+    {
+      "symbol": "final_chase_scene_model_28_polygon_commands!.data:0x3bfac",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_final_chase_scene_model_28_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_scene_vertex_commands_28!.data:0x3c164",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_final_chase_scene_vertex_commands_28"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_contact_capture_direction_vectors!.data:0x2064c0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_advertise_contact_capture_direction_vectors"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_6!.data:0x39474",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_crazy_gadget_mobile_land_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_7!.data:0x394e8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_crazy_gadget_mobile_land_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_8!.data:0x394f4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_crazy_gadget_mobile_land_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_9!.data:0x39510",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_crazy_gadget_mobile_land_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_19!.data:0x39960",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_crazy_gadget_mobile_land_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_5!.data:0x39424",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_crazy_gadget_mobile_land_models_ninja_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_18!.data:0x3994c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_crazy_gadget_mobile_land_models_ninja_materials_2"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_15!.data:0x3967c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_crazy_gadget_mobile_land_models_points_1"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_22!.data:0x399c8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_crazy_gadget_mobile_land_models_points_2"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_16!.data:0x397b4",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_crazy_gadget_mobile_land_models_vectors_1"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_23!.data:0x39a28",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_crazy_gadget_mobile_land_models_vectors_2"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_4!.data:0x39160",
+      "format": "asset:Fields_R_u32_u32_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_crazy_gadget_mobile_land_models_vertex_commands"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_10!.data:0x3951c",
+      "format": "asset:Fields_R_s16_s16_E:46",
+      "name": "ASSET_crazy_gadget_mobile_land_models_texcoords_1"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_11!.data:0x395d4",
+      "format": "asset:Fields_R_s16_s16_E:4",
+      "name": "ASSET_crazy_gadget_mobile_land_models_texcoords_2"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_12!.data:0x395e4",
+      "format": "asset:Fields_R_s16_s16_E:10",
+      "name": "ASSET_crazy_gadget_mobile_land_models_texcoords_3"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_13!.data:0x3960c",
+      "format": "asset:Fields_R_s16_s16_E:4",
+      "name": "ASSET_crazy_gadget_mobile_land_models_texcoords_4"
+    },
+    {
+      "symbol": "weapons_bed_mobile_land_models_resource_payload_20!.data:0x39980",
+      "format": "asset:Fields_R_s16_s16_E:12",
+      "name": "ASSET_crazy_gadget_mobile_land_models_texcoords_5"
+    }
+  ]
+}

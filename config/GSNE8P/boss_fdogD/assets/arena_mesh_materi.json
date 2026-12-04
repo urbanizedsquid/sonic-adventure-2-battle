@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_arena_mesh_materials_geometry_materials_1!.data:0xb2f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_arena_mesh_materials_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_arena_mesh_materials_geometry_materials_2!.data:0xb340",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_arena_mesh_materials_geometry_materials_2"
+    },
+    {
+      "symbol": "flying_dog_arena_mesh_materials_geometry_materials_3!.data:0xb348",
+      "format": "asset:GJS_MATERIAL:5",
+      "name": "ASSET_flying_dog_arena_mesh_materials_geometry_materials_3"
+    }
+  ]
+}

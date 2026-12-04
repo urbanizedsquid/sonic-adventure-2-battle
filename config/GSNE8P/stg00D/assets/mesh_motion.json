@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_mesh_motion_float_keys_1!.data:0x92f88",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_basic_test_mesh_motion_float_keys_1"
+    },
+    {
+      "symbol": "basic_test_mesh_motion_float_keys_2!.data:0x92fd8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_basic_test_mesh_motion_float_keys_2"
+    },
+    {
+      "symbol": "basic_test_mesh_motion_float_keys_3!.data:0x93028",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_basic_test_mesh_motion_float_keys_3"
+    },
+    {
+      "symbol": "basic_test_mesh_motion_float_keys_4!.data:0x93078",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_basic_test_mesh_motion_float_keys_4"
+    },
+    {
+      "symbol": "basic_test_mesh_motion_angle_keys!.data:0x930c8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_basic_test_mesh_motion_angle_keys"
+    },
+    {
+      "symbol": "basic_test_mesh_motion_float_keys_5!.data:0x93194",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_mesh_motion_float_keys_5"
+    },
+    {
+      "symbol": "basic_test_mesh_motion_float_keys_6!.data:0x931b4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_mesh_motion_float_keys_6"
+    },
+    {
+      "symbol": "basic_test_mesh_motion_float_keys_7!.data:0x931d4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_mesh_motion_float_keys_7"
+    }
+  ]
+}

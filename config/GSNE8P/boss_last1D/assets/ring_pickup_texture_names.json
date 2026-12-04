@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "item_monitor_chunk_polygon_list_02!.data:0xbea8c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_86_data_BEA8C"
+    },
+    {
+      "symbol": "item_monitor_chunk_polygon_list_01!.data:0xbee18",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_86_data_BEE18"
+    },
+    {
+      "symbol": "item_monitor_chunk_polygon_list_00!.data:0xbf0f0",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_86_data_BF0F0"
+    },
+    {
+      "symbol": "boss_last1_ring_pickup_texture_names_vertices_01!.data:0xbeb24",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_boss_last1_ring_pickup_texture_names_vertices_01"
+    },
+    {
+      "symbol": "boss_last1_ring_pickup_texture_names_vertices_02!.data:0xbef7c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_boss_last1_ring_pickup_texture_names_vertices_02"
+    },
+    {
+      "symbol": "boss_last1_ring_pickup_texture_names_vertices_03!.data:0xbf2a4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_boss_last1_ring_pickup_texture_names_vertices_03"
+    }
+  ]
+}

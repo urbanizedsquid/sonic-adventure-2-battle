@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_skull_object_models_model_polygons!.data:0x9aac4",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_dry_lagoon_2p_skull_object_models_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_skull_object_models_vertices!.data:0x9aefc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_dry_lagoon_2p_skull_object_models_vertices"
+    }
+  ]
+}

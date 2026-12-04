@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_kyoko_enemy_chunk_object_6_child_2_sibling_model_vertex_stream!.data:0x126164",
+      "format": "asset:Fields_R_u32_u16_u16_A44_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shouko_weapon_vertices_vertex_stream"
+    }
+  ]
+}

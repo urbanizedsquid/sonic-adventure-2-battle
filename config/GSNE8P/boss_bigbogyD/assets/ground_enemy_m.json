@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_uv_program!.data:0x96024",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_uv_program"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_node_1_position_keys!.data:0x95f78",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_node_2_position_keys!.data:0x95f98",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_node_2_position_keys"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_chunk_object_2_model_polygon_list!.data:0x94b8c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_chunk_object_3_model_polygon_list!.data:0x95154",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_chunk_object_4_model_polygon_list!.data:0x95434",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_signed_halfwords!.data:0x95b0c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_signed_halfwords"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_vertex_list_1!.data:0x949e0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_vertex_list_1"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_vertex_list_2!.data:0x94e28",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_vertex_list_2"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_vertex_list_3!.data:0x95258",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_vertex_list_3"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_vertex_list_4!.data:0x95690",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_vertex_list_4"
+    },
+    {
+      "symbol": "king_boom_boo_ground_enemy_motion_vertex_list_5!.data:0x95c7c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_king_boom_boo_ground_enemy_motion_vertex_list_5"
+    }
+  ]
+}

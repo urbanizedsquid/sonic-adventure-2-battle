@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_tubo_chunk_models_chunk_models_5_polygon_commands!.data:0xe72f8",
+      "format": "asset:Sint16:280",
+      "name": "ASSET_hidden_base_tubo_chunk_models_chunk_models_5_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_tubo_chunk_models_chunk_models_6_polygon_commands!.data:0xe77cc",
+      "format": "asset:Sint16:254",
+      "name": "ASSET_hidden_base_tubo_chunk_models_chunk_models_6_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_tubo_chunk_models_vertex_commands_4!.data:0xe7528",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_hidden_base_tubo_chunk_models_vertex_commands_4"
+    },
+    {
+      "symbol": "hidden_base_tubo_chunk_models_vertex_commands_5!.data:0xe79c8",
+      "format": "asset:CnkDiffuseStream39",
+      "name": "ASSET_hidden_base_tubo_chunk_models_vertex_commands_5"
+    }
+  ]
+}

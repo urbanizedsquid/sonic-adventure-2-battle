@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_miu_render_tables_geometry_materials_1!.data:0x138c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_miu_render_tables_geometry_materials_1"
+    },
+    {
+      "symbol": "green_forest_miu_render_tables_geometry_materials_2!.data:0x13dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_miu_render_tables_geometry_materials_2"
+    },
+    {
+      "symbol": "green_forest_miu_render_tables_points!.data:0x103c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_green_forest_miu_render_tables_points"
+    },
+    {
+      "symbol": "green_forest_miu_render_tables_textures!.data:0x123c",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_green_forest_miu_render_tables_textures"
+    },
+    {
+      "symbol": "green_forest_wj001_display_mesh_geometry_model_vertex_arrays_2_components!.data:0x11bc",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_green_forest_wj001_display_mesh_geometry_model_vertex_arrays_2_components"
+    }
+  ]
+}

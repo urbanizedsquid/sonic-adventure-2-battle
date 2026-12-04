@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "criMpsVersionString!.rodata:0x8017a180",
+      "format": "asset:u8:50",
+      "name": "ASSET_criMpsVersionString"
+    }
+  ]
+}

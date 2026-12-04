@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CameraLinearBlendPath!.data:0xa170",
+      "format": "asset:Fields_R_s32_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_E",
+      "name": "ASSET_CameraLinearBlendPath"
+    },
+    {
+      "symbol": "iron_gate_2p_lift_and_camera_settings_collision_shapes!.data:0xa140",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_iron_gate_2p_lift_and_camera_settings_collision_shapes"
+    },
+    {
+      "symbol": "iron_gate_lift_motion_effects_float_value!.data:0xa13c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_11_data_4E4BC"
+    }
+  ]
+}

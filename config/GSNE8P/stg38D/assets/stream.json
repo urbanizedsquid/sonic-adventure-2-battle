@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersFloatValue_01!.data:0x776f8",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersFloatValue_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersFloatValue_02!.data:0x77704",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersFloatValue_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersSignedWord_01!.data:0x776e8",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersSignedWord_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersSignedWord_02!.data:0x776ec",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersSignedWord_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersSignedWord_03!.data:0x776f0",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersSignedWord_03"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersSignedWord_04!.data:0x776f4",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersSignedWord_04"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersSignedWord_05!.data:0x776fc",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersSignedWord_05"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesUpstreamFlowParametersSignedWord_06!.data:0x77700",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesUpstreamFlowParametersSignedWord_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_upstream_acceleration_float_value!.data:0x77708",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_knuckles_upstream_acceleration_float_value"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesSceneFloatValues_01!.rodata:0xb8",
+      "format": "asset:f32:1",
+      "name": "ASSET_CannonsCoreKnucklesSceneFloatValues_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesSceneFloatValues_02!.rodata:0xbc",
+      "format": "asset:f32:1",
+      "name": "ASSET_CannonsCoreKnucklesSceneFloatValues_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesSceneFloatValues_03!.rodata:0xc0",
+      "format": "asset:f32:1",
+      "name": "ASSET_CannonsCoreKnucklesSceneFloatValues_03"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesSceneFloatValues_04!.rodata:0xc4",
+      "format": "asset:f32:1",
+      "name": "ASSET_CannonsCoreKnucklesSceneFloatValues_04"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_FruitExecutorTaskName!.rodata:0x8408",
+      "format": "asset:u8:18",
+      "name": "ASSET_ALO_FruitExecutorTaskName"
+    },
+    {
+      "symbol": "alo_fruit_create_collision_shapes!.rodata:0x8378",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_alo_fruit_create_collision_shapes"
+    },
+    {
+      "symbol": "alo_fruit_create_float_0_65!.rodata:0x8424",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_create_float_0_65"
+    },
+    {
+      "symbol": "alo_fruit_create_float_3!.rodata:0x8420",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_create_float_3"
+    },
+    {
+      "symbol": "alo_fruit_create_float_minus_0_05!.rodata:0x841c",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_create_float_minus_0_05"
+    },
+    {
+      "symbol": "alo_fruit_create_float_one!.rodata:0x842c",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_create_float_one"
+    },
+    {
+      "symbol": "alo_fruit_displayer_float_0_3!.rodata:0x8438",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_displayer_float_0_3"
+    },
+    {
+      "symbol": "alo_fruit_displayer_float_0_4!.rodata:0x8444",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_displayer_float_0_4"
+    },
+    {
+      "symbol": "alo_fruit_displayer_float_0_55!.rodata:0x8448",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_displayer_float_0_55"
+    },
+    {
+      "symbol": "alo_fruit_displayer_float_0_8!.rodata:0x843c",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_displayer_float_0_8"
+    },
+    {
+      "symbol": "alo_fruit_displayer_float_minus_1_85!.rodata:0x844c",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_displayer_float_minus_1_85"
+    },
+    {
+      "symbol": "alo_fruit_displayer_float_minus_one!.rodata:0x8450",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_displayer_float_minus_one"
+    },
+    {
+      "symbol": "alo_fruit_float_0_7!.rodata:0x8428",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_float_0_7"
+    },
+    {
+      "symbol": "alo_fruit_float_2_5!.rodata:0x8434",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_float_2_5"
+    },
+    {
+      "symbol": "alo_fruit_float_two!.rodata:0x8430",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_float_two"
+    },
+    {
+      "symbol": "alo_fruit_float_zero!.rodata:0x8440",
+      "format": "asset:f32",
+      "name": "ASSET_alo_fruit_float_zero"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cart_sea_geometry_01_model_polygon_commands!.data:0x16b0",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_cart_sea_geometry_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cart_sea_geometry_vertex_commands_01!.data:0x1c08",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_cart_sea_geometry_vertex_commands_01"
+    },
+    {
+      "symbol": "cart_sea_geometry_02_model_polygon_commands!.data:0x276c",
+      "format": "asset:Sint16:906",
+      "name": "ASSET_cart_sea_geometry_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cart_sea_geometry_vertex_commands_02!.data:0x2e80",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_cart_sea_geometry_vertex_commands_02"
+    }
+  ]
+}

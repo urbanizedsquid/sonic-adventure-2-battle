@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "WoodContainerMeshset0DisplayList!.data:0x145740",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_wood_container_texture_list_display_list_copy_1"
+    },
+    {
+      "symbol": "WoodContainerMeshset1DisplayList!.data:0x145760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_wood_container_texture_list_display_list_copy_2"
+    },
+    {
+      "symbol": "wood_container_meshset0_materials!.data:0x1456e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wood_container_texture_list_ginja_materials_1"
+    },
+    {
+      "symbol": "boss_last1_wood_container_texture_list_halfwords!.data:0x145818",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_wood_container_texture_list_polygon_list_1"
+    },
+    {
+      "symbol": "boss_last1_wood_container_texture_list_halfwords_2!.data:0x145c70",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_wood_container_texture_list_polygon_list_2"
+    },
+    {
+      "symbol": "boss_last1_wood_container_texture_list_halfwords_3!.data:0x145f30",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_wood_container_texture_list_polygon_list_3"
+    },
+    {
+      "symbol": "boss_last1_wood_container_texture_list_data!.data:0x1459c8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_wood_container_texture_list_vertex_commands_2"
+    },
+    {
+      "symbol": "boss_last1_wood_container_texture_list_data_2!.data:0x145d78",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_wood_container_texture_list_vertex_commands_3"
+    },
+    {
+      "symbol": "boss_last1_wood_container_texture_list_data_3!.data:0x1460bc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_wood_container_texture_list_vertex_commands_4"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_sikake_02_06_models_stage11_speed_pad_uvkeys_records!.data:0x60c3c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_A2_s16_E",
+      "name": "ASSET_iron_gate_sikake_02_06_models_stage11_speed_pad_uvkeys_records"
+    }
+  ]
+}

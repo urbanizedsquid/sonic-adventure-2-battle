@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_sliding_platform_texture_models_geometry_materials_1!.data:0x37ac8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_sliding_platform_texture_models_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_sliding_platform_texture_models_geometry_materials_2!.data:0x37b18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_sliding_platform_texture_models_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_sliding_platform_texture_models_geometry_materials_3!.data:0x37b20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_sliding_platform_texture_models_geometry_materials_3"
+    },
+    {
+      "symbol": "eggman_tails_sliding_platform_texture_models_points!.data:0x374b8",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_eggman_tails_sliding_platform_texture_models_points"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x378c0",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_eggman_tails_sliding_platform_texture_models_textures"
+    },
+    {
+      "symbol": "eggman_tails_sliding_platform_texture_models_vectors!.data:0x376bc",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_eggman_tails_sliding_platform_texture_models_vectors"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_scene_collision_shapes_03!.data:0x5fb34",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_2p_scene_collision_shapes_03"
+    },
+    {
+      "symbol": "parent_collision_info_1!.data:0x5f900",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_scene_geometry_and_materials_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "parent_collision_info_0!.data:0x5f930",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_scene_geometry_and_materials_collision_shapes_copy_2"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_velocity_jitter!.data:0x5f8f0",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_velocity_jitter"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_floor_y_offset!.data:0x5f8f4",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_floor_y_offset"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_base_size!.data:0x5f8f8",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_base_size"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_size_variation!.data:0x5f8fc",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_size_variation"
+    },
+    {
+      "symbol": "switch_movable_vectors!.data:0x5f8e4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_switch_movable_vectors"
+    },
+    {
+      "symbol": "ChunkDisplayModel_polygon_commands!.data:0x5f9a0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_ChunkDisplayModel_polygon_commands"
+    },
+    {
+      "symbol": "mission_2p_scene_vertices_03!.data:0x5fa48",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_mission_2p_scene_vertices_03"
+    }
+  ]
+}

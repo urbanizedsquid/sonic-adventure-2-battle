@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_1_model_vertex_arrays_2_components!.data:0x2e8",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_textures_and_vertex_attributes_geometry_materials!.data:0x348",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_scenery_textures_and_vertex_attributes_geometry_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_textures_and_vertex_attributes_points!.data:0x2b8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_aquatic_mine_scenery_textures_and_vertex_attributes_points"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_textures_and_vertex_attributes_textures!.data:0x2f8",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_aquatic_mine_scenery_textures_and_vertex_attributes_textures"
+    }
+  ]
+}

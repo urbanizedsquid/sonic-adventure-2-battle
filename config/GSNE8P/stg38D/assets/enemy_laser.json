@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesEnemyLaserSignedShortValues!.data:0xddba0",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_CannonsCoreKnucklesEnemyLaserSignedShortValues"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesEnemyLaserVertices!.data:0xddcf4",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_CannonsCoreKnucklesEnemyLaserVertices"
+    }
+  ]
+}

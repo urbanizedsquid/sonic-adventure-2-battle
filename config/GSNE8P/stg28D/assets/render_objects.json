@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_snake_dish_sound_max_distance!.data:0xa9200",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_A9200"
+    },
+    {
+      "symbol": "pyramid_cave_render_objects_collision_shapes!.data:0xa901c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:10",
+      "name": "ASSET_pyramid_cave_render_objects_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_render_objects_signed_words!.data:0xa91fc",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_render_objects_signed_words"
+    },
+    {
+      "symbol": "pyramid_cave_render_objects_chunk_model_1_polygon_list!.data:0xa7a60",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_pyramid_cave_render_objects_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_render_objects_vertex_list_1!.data:0xa7a94",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_render_objects_vertex_list_1"
+    },
+    {
+      "symbol": "pyramid_cave_render_objects_chunk_model_2_polygon_list!.data:0xa7ba4",
+      "format": "asset:Sint16:1293",
+      "name": "ASSET_pyramid_cave_render_objects_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_render_objects_vertex_list_2!.data:0xa85c0",
+      "format": "asset:CnkDiffuseStream162",
+      "name": "ASSET_pyramid_cave_render_objects_vertex_list_2"
+    }
+  ]
+}

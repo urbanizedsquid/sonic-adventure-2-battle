@@ -1,0 +1,214 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_01!.data:0x62750",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_01!.data:0x62850",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_02!.data:0x62870",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_02!.data:0x62890",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_03!.data:0x628b0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_04!.data:0x628d0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_03!.data:0x628f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_04!.data:0x62910",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_05!.data:0x62a10",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_06!.data:0x62b10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_07!.data:0x62b30",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_07"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_08!.data:0x62b50",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_08"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_09!.data:0x62c10",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_09"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_10!.data:0x62d10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_10"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_11!.data:0x62d30",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_11"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_12!.data:0x62d50",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_12"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_13!.data:0x62e50",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_13"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_14!.data:0x62e70",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_14"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_15!.data:0x62e90",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_15"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_16!.data:0x62f90",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_16"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_05!.data:0x63090",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_17!.data:0x630b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_17"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_18!.data:0x630d0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_18"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_19!.data:0x631d0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_19"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_06!.data:0x632d0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_20!.data:0x632f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_20"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_07!.data:0x6352c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_07"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_21!.data:0x6354c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_21"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_float_keys_08!.data:0x6393c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_motion_pair_float_keys_08"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_22!.data:0x6395c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_22"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_23!.data:0x63d4c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_23"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_24!.data:0x6413c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_24"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_25!.data:0x6452c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_25"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_26!.data:0x6491c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_26"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_27!.data:0x64d0c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_27"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_28!.data:0x650fc",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_28"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_29!.data:0x654ec",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_29"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_30!.data:0x658dc",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_30"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_31!.data:0x65ccc",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_31"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_32!.data:0x660bc",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_32"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_33!.data:0x664ac",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_33"
+    },
+    {
+      "symbol": "short_pyramid_2p_motion_pair_angle_keys_34!.data:0x6689c",
+      "format": "asset:NJS_MKEY_A:63",
+      "name": "ASSET_short_pyramid_2p_motion_pair_angle_keys_34"
+    }
+  ]
+}

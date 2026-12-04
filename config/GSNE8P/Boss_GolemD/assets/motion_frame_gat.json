@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_motion_frame_gate_parameters!.rodata:0x858",
+      "format": "asset:float:2",
+      "name": "ASSET_egg_golem_motion_frame_gate_parameters"
+    }
+  ]
+}

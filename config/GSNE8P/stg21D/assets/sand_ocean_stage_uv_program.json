@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_stage_resources_uv_program_2!.data:0xd50d8",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_sand_ocean_stage_resources_uv_program_2"
+    },
+    {
+      "symbol": "sand_ocean_stg21_d_d52_d8_chunk_object_model_polygon_list!.data:0xd5174",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_sand_ocean_stg21_d_d52_d8_chunk_object_model_polygon_list"
+    }
+  ]
+}

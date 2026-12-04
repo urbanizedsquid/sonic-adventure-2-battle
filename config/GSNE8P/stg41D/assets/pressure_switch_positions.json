@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_bouncing_switch_collision_shapes!.data:0xac874",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pressure_switch_positions_collision_shapes"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_attachment_geometry_chunk_model_1_vertex_stream!.data:0xabf30",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_pressure_switch_positions_vertex_stream"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_attachment_geometry_chunk_model_2_vertex_stream!.data:0xac5c4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pressure_switch_positions_vertex_stream_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_attachment_geometry_chunk_model_2_polygons!.data:0xac404",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_pressure_switch_positions_polygon_stream"
+    }
+  ]
+}

@@ -1,0 +1,199 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_basic_scenery_models_land_palette_row_records!.data:0x836b4",
+      "format": "asset:Fields_R_u32_u32_E:9",
+      "name": "ASSET_mission_street_basic_scenery_models_land_palette_row_records"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_lights!.data:0x8365c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_mission_street_basic_scenery_models_lights"
+    },
+    {
+      "symbol": "mission_street_backdrop_vertical_offset!.data:0x83784",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_83784"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_1!.data:0x82dd8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_1"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_2!.data:0x82f3c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_2"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_3!.data:0x83034",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_3"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_4!.data:0x8312c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_4"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_5!.data:0x83224",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_5"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_6!.data:0x8331c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_6"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_7!.data:0x83414",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_7"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_materials_8!.data:0x8350c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_scenery_models_materials_8"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_2_model_meshes_1_indices!.data:0x82dec",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_mission_street_basic_scenery_models_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_3_model_meshes_1_indices!.data:0x82f50",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_scenery_models_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_4_model_meshes_1_indices!.data:0x83048",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_scenery_models_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_5_model_meshes_1_indices!.data:0x83140",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_scenery_models_object_5_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_6_model_meshes_1_indices!.data:0x83238",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_scenery_models_object_6_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_7_model_meshes_1_indices!.data:0x83330",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_scenery_models_object_7_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_8_model_meshes_1_indices!.data:0x83428",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_scenery_models_object_8_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_object_9_model_meshes_1_indices!.data:0x83520",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_scenery_models_object_9_model_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_1!.data:0x82cb8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mission_street_basic_scenery_models_points_1"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_10!.data:0x836fc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_mission_street_basic_scenery_models_points_10"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_11!.data:0x83708",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_mission_street_basic_scenery_models_points_11"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_2!.data:0x82e1c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mission_street_basic_scenery_models_points_2"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_3!.data:0x82f74",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mission_street_basic_scenery_models_points_3"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_4!.data:0x8306c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mission_street_basic_scenery_models_points_4"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_5!.data:0x83164",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mission_street_basic_scenery_models_points_5"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_6!.data:0x8325c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mission_street_basic_scenery_models_points_6"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_7!.data:0x83354",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mission_street_basic_scenery_models_points_7"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_8!.data:0x8344c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mission_street_basic_scenery_models_points_8"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_points_9!.data:0x83544",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mission_street_basic_scenery_models_points_9"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_1!.data:0x82d18",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_1"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_2!.data:0x82e7c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_2"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_3!.data:0x82fa4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_3"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_4!.data:0x8309c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_4"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_5!.data:0x83194",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_5"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_6!.data:0x8328c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_6"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_7!.data:0x83384",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_7"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_8!.data:0x8347c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_8"
+    },
+    {
+      "symbol": "mission_street_basic_scenery_models_vectors_9!.data:0x83574",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mission_street_basic_scenery_models_vectors_9"
+    }
+  ]
+}

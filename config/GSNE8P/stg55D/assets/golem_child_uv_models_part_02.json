@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_golem_child_uv_models_uv_program_strips!.data:0x87f78",
+      "format": "asset:UVProgramStrips14",
+      "name": "ASSET_lost_colony_2p_golem_child_uv_models_uv_program_strips"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_uv_models_model_polygon_commands!.data:0x87fdc",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_lbl_55_data_87FDC"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_uv_models_vertex_commands_01!.data:0x88558",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_lost_colony_2p_golem_child_uv_models_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_01_model_polygon_commands!.data:0x88bfc",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_lost_colony_2p_golem_child_01_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_uv_models_vertex_commands_02!.data:0x88cec",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_2p_golem_child_uv_models_vertex_commands_02"
+    }
+  ]
+}

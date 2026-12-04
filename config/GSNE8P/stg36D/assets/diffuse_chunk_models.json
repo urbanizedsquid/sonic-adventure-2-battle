@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_diffuse_chunk_models_collision_shapes_01!.data:0x73e50",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_tails_diffuse_chunk_models_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_tails_diffuse_chunk_models_collision_shapes_02!.data:0x73e80",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_tails_diffuse_chunk_models_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_tails_diffuse_chunk_models_signed_word!.data:0x73eb0",
+      "format": "asset:s32",
+      "name": "ASSET_cannons_core_tails_diffuse_chunk_models_signed_word"
+    }
+  ]
+}

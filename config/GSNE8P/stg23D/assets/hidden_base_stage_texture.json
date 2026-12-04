@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_8!.data:0x8a1d8",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_8"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_9!.data:0x8a368",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_9"
+    },
+    {
+      "symbol": "hidden_base_stage_vertex_commands_8!.data:0x8a270",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_hidden_base_stage_vertex_commands_8"
+    },
+    {
+      "symbol": "hidden_base_stage_vertex_commands_9!.data:0x8a3dc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_hidden_base_stage_vertex_commands_9"
+    }
+  ]
+}

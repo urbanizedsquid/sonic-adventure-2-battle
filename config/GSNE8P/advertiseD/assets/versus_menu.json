@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseVersusMenuMenuMotion_02!.data:0x3b28",
+      "format": "asset:Fields_R_A5_f32_s32_s32_s32_s32_E",
+      "name": "ASSET_AdvertiseVersusMenuMenuMotion_02"
+    },
+    {
+      "symbol": "advertise_two_pvs_name!.data:0x3b58",
+      "format": "asset:u8:7",
+      "name": "ASSET_advertise_two_pvs_name"
+    },
+    {
+      "symbol": "advertise_two_pvsbg_name!.data:0x3b60",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_two_pvsbg_name"
+    },
+    {
+      "symbol": "advertise_two_pvsexec_name!.data:0x3b4c",
+      "format": "asset:u8:11",
+      "name": "ASSET_advertise_two_pvsexec_name"
+    }
+  ]
+}

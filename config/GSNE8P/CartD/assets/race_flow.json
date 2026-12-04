@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cartBackdropTextureArchive!.data:0x2ed2c8",
+      "format": "asset:u8:7",
+      "name": "ASSET_cartBackdropTextureArchive"
+    },
+    {
+      "symbol": "cartDistantTextureArchive!.data:0x2ed2d0",
+      "format": "asset:u8:8",
+      "name": "ASSET_cartDistantTextureArchive"
+    },
+    {
+      "symbol": "cartRaceMusic!.data:0x2ed2d8",
+      "format": "asset:u8:9",
+      "name": "ASSET_cartRaceMusic"
+    },
+    {
+      "symbol": "CartStartingGridFloatValues_01!.rodata:0x358",
+      "format": "asset:float:1",
+      "name": "ASSET_CartStartingGridFloatValues_01"
+    },
+    {
+      "symbol": "CartStartingGridFloatValues_02!.rodata:0x35c",
+      "format": "asset:float:1",
+      "name": "ASSET_CartStartingGridFloatValues_02"
+    },
+    {
+      "symbol": "CartStartingGridFloatValues_03!.rodata:0x360",
+      "format": "asset:float:1",
+      "name": "ASSET_CartStartingGridFloatValues_03"
+    },
+    {
+      "symbol": "CartStartingGridFloatValues_04!.rodata:0x364",
+      "format": "asset:float:1",
+      "name": "ASSET_CartStartingGridFloatValues_04"
+    }
+  ]
+}

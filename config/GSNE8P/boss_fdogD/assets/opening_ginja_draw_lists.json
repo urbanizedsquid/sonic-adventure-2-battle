@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_scene_model_mesh_bindings_geometry_meshes_1_display_list!.data:0xc60",
+      "format": "asset:u8:32",
+      "name": "ASSET_flying_dog_scene_model_mesh_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_scene_model_mesh_bindings_geometry_meshes_2_display_list!.data:0xc80",
+      "format": "asset:u8:96",
+      "name": "ASSET_flying_dog_scene_model_mesh_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "flying_dog_scene_model_mesh_bindings_geometry_meshes_3_display_list!.data:0xce0",
+      "format": "asset:u8:192",
+      "name": "ASSET_flying_dog_scene_model_mesh_bindings_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "flying_dog_scene_model_mesh_bindings_geometry_meshes_4_display_list!.data:0xda0",
+      "format": "asset:u8:64",
+      "name": "ASSET_flying_dog_scene_model_mesh_bindings_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "flying_dog_scene_model_mesh_bindings_geometry_meshes_5_display_list!.data:0xde0",
+      "format": "asset:u8:288",
+      "name": "ASSET_flying_dog_scene_model_mesh_bindings_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "flying_dog_scene_model_mesh_bindings_geometry_meshes_6_display_list!.data:0xf00",
+      "format": "asset:u8:96",
+      "name": "ASSET_flying_dog_scene_model_mesh_bindings_geometry_meshes_6_display_list"
+    }
+  ]
+}

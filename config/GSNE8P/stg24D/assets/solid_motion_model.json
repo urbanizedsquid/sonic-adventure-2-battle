@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "F066FragmentBaseScale!.data:0x90b3c",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentBaseScale"
+    },
+    {
+      "symbol": "F066FragmentRandomScale!.data:0x90b40",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentRandomScale"
+    },
+    {
+      "symbol": "F066FragmentSpeed!.data:0x90b44",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentSpeed"
+    },
+    {
+      "symbol": "F066HorizontalCollision!.data:0x90a4c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_F066HorizontalCollision"
+    },
+    {
+      "symbol": "F066ShakeFirst!.data:0x90914",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeFirst"
+    },
+    {
+      "symbol": "F066ShakeSecond!.data:0x9092c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeSecond"
+    },
+    {
+      "symbol": "F066ShakeZ!.data:0x90944",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeZ"
+    },
+    {
+      "symbol": "F066VerticalCollision!.data:0x9095c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_F066VerticalCollision"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cart_launch_pad_model_ninja_materials!.data:0x2eda18",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cart_launch_pad_model_ninja_materials"
+    },
+    {
+      "symbol": "cart_launch_pad_model_mesh_sets_polygon_indices!.data:0x2eda2c",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_cart_launch_pad_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cart_launch_pad_model_points!.data:0x2eda58",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cart_launch_pad_model_points"
+    },
+    {
+      "symbol": "cart_launch_pad_model_vectors!.data:0x2edaa0",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_cart_launch_pad_model_vectors"
+    }
+  ]
+}

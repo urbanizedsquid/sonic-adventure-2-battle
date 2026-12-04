@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_ring_seed_gravity!.data:0x8ddc0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8DDC0"
+    },
+    {
+      "symbol": "wild_canyon_ring_seed_bounce!.data:0x8ddbc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8DDBC"
+    },
+    {
+      "symbol": "wild_canyon_ring_seed_drag!.data:0x8ddb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8DDB8"
+    },
+    {
+      "symbol": "wild_canyon_ring_seed_color!.data:0x8ddb0",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_wild_canyon_ring_seed_color"
+    }
+  ]
+}

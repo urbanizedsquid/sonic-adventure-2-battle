@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_model_resources_materials!.data:0x12caec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_model_resources_materials"
+    }
+  ]
+}

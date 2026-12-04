@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailDecay!.data:0x5f9fc",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailDecay"
+    },
+    {
+      "symbol": "ActivationTrailMinimumSpeed!.data:0x5fa10",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailMinimumSpeed"
+    },
+    {
+      "symbol": "ActivationTrailPasses!.data:0x5fa18",
+      "format": "asset:u32",
+      "name": "ASSET_ActivationTrailPasses"
+    },
+    {
+      "symbol": "ActivationTrailRotateX!.data:0x5fa04",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateX"
+    },
+    {
+      "symbol": "ActivationTrailRotateY!.data:0x5fa00",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateY"
+    },
+    {
+      "symbol": "ActivationTrailRotateZ!.data:0x5fa08",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateZ"
+    },
+    {
+      "symbol": "ActivationTrailSizeDecay!.data:0x5fa0c",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailSizeDecay"
+    },
+    {
+      "symbol": "ActivationTrailSpread!.data:0x5fa14",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailSpread"
+    },
+    {
+      "symbol": "meteor_herd_ripple_and_activation_trail_model_polygons!.data:0x5f334",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_meteor_herd_ripple_and_activation_trail_model_polygons"
+    },
+    {
+      "symbol": "meteor_herd_ripple_and_activation_trail_vertices!.data:0x5f4e8",
+      "format": "asset:CnkNormalStream48",
+      "name": "ASSET_meteor_herd_ripple_and_activation_trail_vertices"
+    }
+  ]
+}

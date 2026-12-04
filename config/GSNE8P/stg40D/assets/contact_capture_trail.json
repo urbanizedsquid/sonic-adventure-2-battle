@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_scene_collision_vectors!.data:0x79668",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_final_chase_scene_collision_vectors"
+    }
+  ]
+}

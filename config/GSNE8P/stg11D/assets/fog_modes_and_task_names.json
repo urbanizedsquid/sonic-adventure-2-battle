@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FogGCDensityModes!.data:0x5e3e8",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_FogGCDensityModes"
+    },
+    {
+      "symbol": "iron_gate_ring_seed_color!.data:0x5e420",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_iron_gate_ring_seed_color"
+    }
+  ]
+}

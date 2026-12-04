@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_upgrade_item_uv_and_polygons_uvprogram_one_strip32!.data:0x118990",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_hidden_base_2p_upgrade_item_uv_and_polygons_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "hidden_base_2p_chunk_scene_01_model_polygons!.data:0x118a3c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_hidden_base_2p_chunk_scene_01_model_polygons"
+    }
+  ]
+}

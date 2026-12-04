@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "TitlePressstartText!.data:0x8dc",
+      "format": "asset:u8:11",
+      "name": "ASSET_TitlePressstartText"
+    },
+    {
+      "symbol": "TitleSonic10thlogoText!.data:0x7d8",
+      "format": "asset:u8:14",
+      "name": "ASSET_TitleSonic10thlogoText"
+    },
+    {
+      "symbol": "TitleTailsText!.data:0x92c",
+      "format": "asset:u8:6",
+      "name": "ASSET_TitleTailsText"
+    },
+    {
+      "symbol": "TitleWeeklytitleText!.data:0x8bc",
+      "format": "asset:u8:12",
+      "name": "ASSET_TitleWeeklytitleText"
+    },
+    {
+      "symbol": "title_e_walker_name!.data:0x95c",
+      "format": "asset:u8:9",
+      "name": "ASSET_title_e_walker_name"
+    },
+    {
+      "symbol": "title_t_walker_name!.data:0x950",
+      "format": "asset:u8:9",
+      "name": "ASSET_title_t_walker_name"
+    },
+    {
+      "symbol": "title_title_display_textures_eggman_name!.data:0x934",
+      "format": "asset:u8:7",
+      "name": "ASSET_title_title_display_textures_eggman_name"
+    },
+    {
+      "symbol": "title_title_display_textures_knuckles_name!.data:0x93c",
+      "format": "asset:u8:9",
+      "name": "ASSET_title_title_display_textures_knuckles_name"
+    },
+    {
+      "symbol": "title_title_display_textures_rouge_name!.data:0x948",
+      "format": "asset:u8:6",
+      "name": "ASSET_title_title_display_textures_rouge_name"
+    },
+    {
+      "symbol": "title_title_display_textures_shadow_name!.data:0x924",
+      "format": "asset:u8:7",
+      "name": "ASSET_title_title_display_textures_shadow_name"
+    },
+    {
+      "symbol": "title_title_display_textures_sonic_name!.data:0x91c",
+      "format": "asset:u8:6",
+      "name": "ASSET_title_title_display_textures_sonic_name"
+    },
+    {
+      "symbol": "TitleMenuPlayerSlots!.data:0x8fc",
+      "format": "asset:int:8",
+      "name": "ASSET_TitleMenuPlayerSlots"
+    }
+  ]
+}

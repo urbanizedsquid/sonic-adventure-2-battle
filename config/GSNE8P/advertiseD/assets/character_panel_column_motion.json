@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "storyCharacterPanelColumnTargets!.data:0x48b4",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_E:3",
+      "name": "ASSET_advertise_character_panel_positions"
+    },
+    {
+      "symbol": "storyCharacterPanelInitialColumnMotions!.data:0x4830",
+      "format": "asset:Fields_R_f32_A3_R_f32_f32_R_f32_f32_f32_E_s32_f32_s32_s32_s32_E_E",
+      "name": "ASSET_advertise_character_panel_column_motions"
+    },
+    {
+      "symbol": "storyCharacterPanelBossClearIconScale!.data:0x482c",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_character_panel_float_value"
+    },
+    {
+      "symbol": "storyCharacterPanelSelectionMessages!.data:0x48ac",
+      "format": "asset:int:2",
+      "name": "ASSET_advertise_character_panel_signed_word_values"
+    },
+    {
+      "symbol": "storyCharacterPanelBossClearIconOffset!.data:0x4820",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_advertise_character_panel_vectors"
+    }
+  ]
+}

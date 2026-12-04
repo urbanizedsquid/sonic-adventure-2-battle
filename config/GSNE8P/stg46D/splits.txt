@@ -1,0 +1,892 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+
+
+
+STAGE/stg46_drylagoon_2p/assets/modmod_cnk_position_stream8.c:
+	.data       start:0x00000000 end:0x00000568
+
+
+
+STAGE/stg46_drylagoon_2p/assets/bombfire_model.c:
+	.data       start:0x0005C0E8 end:0x0005CBFC align:8
+
+
+STAGE/stg46_drylagoon_2p/assets/spinning_particle_textures.c:
+	.data       start:0x0005D288 end:0x0005D320 align:8
+
+STAGE/stg46_drylagoon_2p/assets/activation_trail_minimum_speed.c:
+	.data       start:0x0005D320 end:0x0005DA70
+
+
+
+
+STAGE/stg46_drylagoon_2p/assets/enemy_bomb_enemy_bomb.c:
+	.data       start:0x000A2398 end:0x000A3110
+
+
+
+
+STAGE/stg46_drylagoon_2p/stage_render_resources_with_file_state.c:
+	.text       start:0x0001CE98 end:0x0001D89C
+	.rodata     start:0x00000A98 end:0x00000AB8
+	.bss        start:0x000006D0 end:0x000006D4
+
+STAGE/stg46_drylagoon_2p/assets/skull_object_models.c:
+	.data       start:0x0009AAA0 end:0x0009B714 align:32
+
+
+stg46D/assets/ginja_scene_assets.c:
+	.data start:0x0009B720 end:0x0009E554 align:32
+
+
+stg46D/assets/sdk_scene_assets.c:
+	.data       start:0x00044640 end:0x00051D78 align:8
+
+STAGE/stg46_drylagoon_2p/assets/pool_quest_palmetto_models.c:
+	.data       start:0x00019CC0 end:0x0001BAC4 align:32
+
+
+
+STAGE/stg46_drylagoon_2p/assets/wall_paint_models.c:
+	.data       start:0x000232D0 end:0x000236D8 align:8
+
+stg46D/assets/scenery.c:
+	.data       start:0x000236E0 end:0x000435CC align:32
+
+STAGE/stg46_drylagoon_2p/modmod.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+
+common/global_light_volume_owned_shapes.c:
+	.text       start:0x00000160 end:0x000004AC
+	.data       start:0x00000568 end:0x00000641 align:8
+	.bss        start:0x00000000 end:0x00000004
+
+
+STAGE/stg46_drylagoon_2p/rising_point_field.c:
+	.text       start:0x000004AC end:0x00000CD0
+	.rodata     start:0x00000008 end:0x00000040
+
+
+
+STAGE/stg46_dry_lagoon_2p/fabsf.c:
+	.text       start:0x00000CD0 end:0x00000F6C
+	.rodata     start:0x00000040 end:0x00000050
+
+STAGE/stg46_dry_lagoon_2p/o_plant3.c:
+	.text       start:0x00000F6C end:0x00001200
+	.rodata     start:0x00000050 end:0x00000060
+
+
+STAGE/stg46_dry_lagoon_2p/o_canoe.c:
+	.text       start:0x00001200 end:0x00001808
+	.rodata     start:0x00000060 end:0x00000080
+	.bss        start:0x00000008 end:0x0000000C
+	.data       start:0x00003180 end:0x00004ACC align:32
+
+
+common/breakable_rock.c:
+	.text       start:0x00001808 end:0x0000254C
+	.rodata     start:0x00000080 end:0x000000D8
+	.bss        start:0x00000010 end:0x00000014
+	.data       start:0x00004AD0 end:0x0000A094 align:8
+
+common/swarm.c:
+	.text       start:0x0000254C end:0x000035C4
+	.text       start:0x000035C4 end:0x00003650
+	.rodata     start:0x000000D8 end:0x00000150
+
+STAGE/stg46_dry_lagoon_2p/o_flower.c:
+	.text       start:0x00003650 end:0x000036B8
+	.text       start:0x000036B8 end:0x00003AAC
+	.rodata     start:0x00000150 end:0x00000164
+	.data       start:0x0000A388 end:0x00014904 align:8
+
+
+STAGE/stg46_dry_lagoon_2p/o_tsubo.c:
+	.text       start:0x00003AAC end:0x00003EA4
+	.rodata     start:0x00000168 end:0x00000170
+	.data       start:0x00014920 end:0x00016854 align:32
+
+
+common/run_triggered_animation_secondary/run_triggered_animation.c:
+	.text       start:0x00003EA4 end:0x00004298
+	.rodata     start:0x00000170 end:0x00000184
+
+STAGE/stg46_dry_lagoon_2p/o_minitsubo.c:
+	.text       start:0x00004298 end:0x0000459C
+	.rodata     start:0x00000188 end:0x000001A8
+	.data       start:0x00016858 end:0x00019C9C align:8
+
+
+STAGE/stg46_drylagoon_2p/scaled_model_draw.c:
+	.text       start:0x00004744 end:0x00004980
+
+STAGE/stg46_drylagoon_2p/tinted_chunk_draw/planar_effect_helpers.c:
+	.text       start:0x00004980 end:0x000049F4
+
+STAGE/stg46_dry_lagoon_2p/dry_lagoon_get_camera_region.c:
+	.text       start:0x000049F4 end:0x00004EF8
+	.rodata     start:0x000001A8 end:0x00000200
+
+STAGE/stg46_drylagoon_2p/stage_repeat_rumble.c:
+	.text       start:0x00004EF8 end:0x0000503C
+	.data       start:0x00019CA0 end:0x00019CAE align:8
+
+STAGE/stg46_dry_lagoon_2p/o_palm.c:
+	.text       start:0x0000503C end:0x0000539C
+	.rodata     start:0x00000200 end:0x00000210
+	.data       start:0x0001BAC8 end:0x0001C120 align:8
+
+STAGE/stg46_drylagoon_2p/scaled_collision_actor.c:
+	.text       start:0x0000539C end:0x00005ADC
+	.rodata     start:0x00000210 end:0x00000220
+	.bss        start:0x00000018 end:0x0000001C
+	.data       start:0x0001C120 end:0x0001FC60 align:32
+
+STAGE/stg46_drylagoon_2p/sasa.c:
+	.text       start:0x00005ADC end:0x00005F30
+	.rodata     start:0x00000220 end:0x00000234
+	.data       start:0x0001FC60 end:0x00022340 align:8
+
+
+STAGE/stg46_dry_lagoon_2p/o_shelf.c:
+	.text       start:0x00005F30 end:0x00006210
+	.rodata     start:0x00000238 end:0x00000248
+
+STAGE/stg46_dry_lagoon_2p/o_stake.c:
+	.text       start:0x00006210 end:0x00006484
+	.rodata     start:0x00000248 end:0x00000250
+
+STAGE/stg46_drylagoon_2p/wind_volume.c:
+	.text       start:0x00006484 end:0x00006D98
+	.rodata     start:0x00000250 end:0x00000278
+	.bss        start:0x00000020 end:0x00000024
+	.data       start:0x00022340 end:0x000232CC align:32
+
+
+common/transport_device.c:
+	.text       start:0x00006D98 end:0x00007618
+	.rodata     start:0x00000278 end:0x000002A4
+
+STAGE/stg46_drylagoon_2p/stage_main.c:
+	.text       start:0x00007618 end:0x00008B74
+	.text       start:0x00008B74 end:0x00008DD0
+	.rodata     start:0x000002A8 end:0x00000350
+	.bss        start:0x00000028 end:0x0000024C
+	.data       start:0x000435D0 end:0x0004463C align:8
+
+
+
+STAGE/stg46_dry_lagoon_2p/o_butterfly.c:
+	.text       start:0x00008DD0 end:0x000096A8
+	.rodata     start:0x00000350 end:0x0000038C
+	.bss        start:0x00000250 end:0x00000254 align:8
+	.data       start:0x00059F90 end:0x0005A844 align:8
+
+
+
+
+
+STAGE/stg46_dry_lagoon_2p/contact_resolve_ceiling.c:
+	.bss        start:0x00000258 end:0x00000660
+	.text       start:0x00009A28 end:0x0000D850
+	.rodata     start:0x00000390 end:0x0000047C
+
+
+stg46D/assets/object_fog_state.c:
+	.bss        start:0x00000668 end:0x0000066C
+
+
+
+STAGE/stg46_drylagoon_2p/region_query.c:
+	.text       start:0x0000D850 end:0x0000D97C
+	.rodata     start:0x00000480 end:0x0000048C
+	.bss        start:0x00000660 end:0x00000664
+
+common/stage_particle_advance.c:
+	.text       start:0x0000D97C end:0x0000DA4C
+
+STAGE/stg46_dry_lagoon_2p/big_splash.c:
+	.text       start:0x0000DA4C end:0x0000E4AC
+	.rodata     start:0x00000490 end:0x00000518
+	.data       start:0x0005B2C8 end:0x0005C0E1 align:8
+	.bss        start:0x00000670 end:0x00000674
+
+STAGE/stg46_drylagoon_2p/scaled_effect_model.c:
+	.text       start:0x0000E4AC end:0x0000E574
+	.rodata     start:0x00000518 end:0x00000520
+
+STAGE/stg46_drylagoon_2p/ef_crash3d.c:
+	.text       start:0x0000E574 end:0x000104B0
+	.rodata     start:0x00000520 end:0x00000584
+	.bss        start:0x00000678 end:0x00000680
+
+common/falling_particle.c:
+	.text       start:0x000104B0 end:0x0001070C
+	.rodata     start:0x00000588 end:0x000005B0
+
+
+
+
+
+common/flash_effect.c:
+	.text       start:0x0001070C end:0x00010D68
+	.rodata     start:0x000005B0 end:0x000005E8
+
+common/item_icons.c:
+	.text       start:0x00010D68 end:0x000117DC
+	.rodata     start:0x000005E8 end:0x00000630
+
+common/spark_particle.c:
+	.text       start:0x000117DC end:0x00011AE8
+	.rodata     start:0x00000630 end:0x00000658
+
+
+
+
+STAGE/stg46_dry_lagoon_2p/fog_gc_data_init.c:
+	.text       start:0x00011AE8 end:0x00011D44
+	.rodata     start:0x00000658 end:0x00000668
+	.bss        start:0x00000680 end:0x00000684 align:8
+
+STAGE/stg46_drylagoon_2p/ring_seed_effect.c:
+	.text       start:0x00011D44 end:0x000123EC
+	.rodata     start:0x00000668 end:0x00000684
+	.bss        start:0x00000688 end:0x00000690
+
+STAGE/stg46_dry_lagoon_2p/flutter_particle.c:
+	.text       start:0x000123EC end:0x00012CA4
+	.rodata     start:0x00000688 end:0x000006D0
+
+
+STAGE/stg46_drylagoon_2p/collision_volume.c:
+	.text       start:0x00012CA4 end:0x00013048
+	.rodata     start:0x000006D0 end:0x000006D8
+	.data       start:0x0005CC00 end:0x0005CCF0 align:8
+
+common/sine_particle.c:
+	.text       start:0x00013048 end:0x000136B0
+	.rodata     start:0x000006D8 end:0x0000070C
+
+common/drift_particle.c:
+	.text       start:0x000136B0 end:0x00013E80
+	.rodata     start:0x00000710 end:0x0000074C
+
+STAGE/stg46_drylagoon_2p/assets/sine_particle_and_flare_resources.c:
+	.data       start:0x0005CD98 end:0x0005CF60 align:8
+
+STAGE/stg46/collision_marker.c:
+	.text       start:0x00013E80 end:0x00013FF0
+	.data       start:0x0005CF60 end:0x0005CFC0
+
+common/snow_particle.c:
+	.text       start:0x00013FF0 end:0x00014A08
+	.rodata     start:0x00000750 end:0x00000790
+
+common/randomized_particle.c:
+	.text       start:0x00014A08 end:0x00014E2C
+	.rodata     start:0x00000790 end:0x000007BC
+
+STAGE/stg46_drylagoon_2p/assets/snow_and_splash_particles.c:
+	.data       start:0x0005CFC0 end:0x0005D250 align:8
+
+STAGE/stg46_drylagoon_2p/six_point_particle.c:
+	.text       start:0x00014E2C end:0x00015634
+	.rodata     start:0x000007C0 end:0x000007E4
+	.data       start:0x0005D250 end:0x0005D288 align:8
+	.bss        start:0x00000690 end:0x0000069C
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00015634 end:0x000157F0
+	.rodata     start:0x000007E8 end:0x00000810
+
+common/expanding_effect.c:
+	.text       start:0x000157F0 end:0x00015AEC
+	.rodata     start:0x00000810 end:0x00000830
+
+OBJECT/wphole.c:
+	.text       start:0x00015AEC end:0x00016B2C
+	.rodata     start:0x00000830 end:0x00000880
+
+STAGE/stg46_dry_lagoon_2p/stage_message_files_with_dense_tables.c:
+	.text       start:0x00016B2C end:0x00016E6C
+	.data       start:0x0005DA70 end:0x0005DA80 align:8
+
+
+stg46D/triple_spring.c:
+	.text       start:0x00016E6C end:0x00017308
+	.rodata     start:0x00000880 end:0x0000089C
+
+STAGE/stg46_dry_lagoon_2p/dash_pad_draw_chunk.c:
+	.text       start:0x00017308 end:0x0001782C
+	.rodata     start:0x000008A0 end:0x000008C0
+	.bss        start:0x000006A0 end:0x000006A4 align:8
+
+
+common/mobile_land_repeat.c:
+	.text       start:0x0001782C end:0x00017CB0
+	.rodata     start:0x000008C0 end:0x000008DC
+
+
+common/model_box_helpers.c:
+	.text       start:0x00017CB0 end:0x00017EAC
+
+
+
+
+
+
+STAGE/stg46_drylagoon_2p/bunchin.c:
+	.text       start:0x00017EAC end:0x00019308
+	.rodata     start:0x000008E0 end:0x00000924
+	.bss        start:0x000006A8 end:0x000006AC
+	.data       start:0x00060100 end:0x00061498 align:32
+
+
+stg46D/assets/hint_box_message_state.c:
+	.bss        start:0x00000D30 end:0x00000D34
+
+
+
+
+
+stg46D/assets/savepoint_hint_and_pickup_state.c:
+	.bss        start:0x00000D70 end:0x00000D88
+
+STAGE/stg46_drylagoon_2p/chao_key.c:
+	.text       start:0x00019308 end:0x00019DC8
+	.rodata     start:0x00000928 end:0x00000974
+	.bss        start:0x000006B0 end:0x000006B4
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00019DC8 end:0x0001A17C
+	.rodata     start:0x00000978 end:0x00000998
+
+STAGE/stg46_dry_lagoon_2p/o_chao_container.c:
+	.text       start:0x0001A17C end:0x0001AA00
+	.text       start:0x0001AA00 end:0x0001AAEC
+	.rodata     start:0x00000998 end:0x000009E0
+	.data       start:0x00062820 end:0x00062FB0 align:32
+	.bss        start:0x000006B8 end:0x000006BC align:8
+
+STAGE/stg46_dry_lagoon_2p/iron_container_with_cache_state.c:
+	.text       start:0x0001AAEC end:0x0001B704
+	.rodata     start:0x000009E0 end:0x00000A28
+	.bss        start:0x000006C0 end:0x000006C4
+	.data       start:0x00062FC0 end:0x00063CA8 align:32
+
+STAGE/shared/containers/wood_container_with_state.c:
+	.text       start:0x0001B704 end:0x0001C548
+	.rodata     start:0x00000A28 end:0x00000A7C
+	.bss        start:0x000006C8 end:0x000006CC
+
+common/ring_placement.c:
+	.text       start:0x0001C548 end:0x0001CE98
+	.rodata     start:0x00000A80 end:0x00000A94
+
+
+
+STAGE/stg46_drylagoon_2p/placement_target.c:
+	.text       start:0x0001D89C end:0x0001E2C0
+	.rodata     start:0x00000AB8 end:0x00000AD8
+	.bss        start:0x000006D8 end:0x00000D20
+
+
+
+STAGE/stg46_drylagoon_2p/particle_emitter.c:
+	.text       start:0x0001E2C0 end:0x0001EC94
+	.rodata     start:0x00000AD8 end:0x00000B08
+	.data       start:0x00065D48 end:0x00065DC4
+
+STAGE/stg46_drylagoon_2p/emerald_paths.c:
+	.text       start:0x0001EC94 end:0x00021E08
+	.rodata     start:0x00000B08 end:0x00000B68
+	.bss        start:0x00000D20 end:0x00000D24
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x00021E08 end:0x00022068
+	.rodata     start:0x00000B68 end:0x00000B70
+
+STAGE/stg46_drylagoon_2p/goal_ring.c:
+	.text       start:0x00022068 end:0x00023384
+	.rodata     start:0x00000B70 end:0x00000BC8
+	.bss        start:0x00000D28 end:0x00000D2C
+
+
+
+common/message_file_cache.c:
+	.text       start:0x00023384 end:0x0002344C
+
+common/hint_box.c:
+	.text       start:0x0002344C end:0x00023E6C
+	.rodata     start:0x00000BC8 end:0x00000BF4
+
+STAGE/stg46_drylagoon_2p/rotating_platform_with_runtime_state.c:
+	.text       start:0x00023E6C end:0x000249D8
+	.rodata     start:0x00000BF8 end:0x00000C20
+	.bss        start:0x00000D38 end:0x00000D3C
+	.data       start:0x0006ED18 end:0x0006EDFC align:8
+
+STAGE/stg46_dry_lagoon_2p/ground_monitor_update.c:
+	.text       start:0x000249D8 end:0x00025F48
+	.text       start:0x00025F48 end:0x000261C8
+	.rodata     start:0x00000C20 end:0x00000C58
+	.bss        start:0x00000D40 end:0x00000D44
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x000261C8 end:0x00026D44
+	.text       start:0x00026D44 end:0x00026E70
+	.data       start:0x00071640 end:0x00071668
+	.rodata     start:0x00000C58 end:0x00000C94
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x00026E70 end:0x00027B40
+	.data       start:0x00071668 end:0x00071FC0
+	.rodata     start:0x00000C98 end:0x00000CDC
+
+
+
+
+STAGE/stg46_dry_lagoon_2p/o_kdasiba.c:
+	.text       start:0x00027B40 end:0x000284F4
+	.rodata     start:0x00000CE0 end:0x00000D2C
+	.data       start:0x00072420 end:0x00072968 align:8
+
+STAGE/stg46_dry_lagoon_2p/sum_solid_harmonics.c:
+	.text       start:0x000284F4 end:0x00028F10
+	.rodata     start:0x00000D30 end:0x00000D68
+
+stg46D/conditional_item.c:
+	.text       start:0x00028F10 end:0x00029128
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00029128 end:0x0002A09C
+	.rodata     start:0x00000D68 end:0x00000D98
+
+common/conditional_spring.c:
+	.text       start:0x0002A09C end:0x0002A3D0
+
+common/activation_field.c:
+	.text       start:0x0002A3D0 end:0x0002B5EC
+	.rodata     start:0x00000D98 end:0x00000DC0
+
+common/stage_interaction.c:
+	.text       start:0x0002B5EC end:0x0002C050
+	.rodata     start:0x00000DC0 end:0x00000DF0
+
+STAGE/stg46_drylagoon_2p/upgrade_item.c:
+	.text       start:0x0002C050 end:0x0002E1A0
+	.rodata     start:0x00000DF0 end:0x00000E60
+	.bss        start:0x00000D48 end:0x00000D50
+	.data       start:0x0008A4B8 end:0x0008AAB8 align:8
+
+STAGE/stg46_drylagoon_2p/fragment_collapse.c:
+	.text       start:0x0002E8B8 end:0x0002F384
+	.rodata     start:0x00000E60 end:0x00000EA8
+	.bss        start:0x00000D58 end:0x00000D60
+
+OBJECT/o_ring.c:
+	.text       start:0x0002F3E0 end:0x00031DAC
+	.rodata     start:0x00000EA8 end:0x00000F48
+	.data       start:0x0008D020 end:0x0008E8A0
+	.bss        start:0x00000D60 end:0x00000D70
+
+STAGE/stg46_dry_lagoon_2p/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00031DAC end:0x00033A10
+	.rodata     start:0x00000F48 end:0x00000FE0
+	.data       start:0x0008E8A0 end:0x0009256C align:32
+
+STAGE/shared/switch_movable_with_parent/switch_movable.c:
+	.text       start:0x00033A10 end:0x000356C0
+	.rodata     start:0x00000FE0 end:0x00001070
+	.data       start:0x000954A0 end:0x00095500
+
+STAGE/stg46_dry_lagoon_2p/savepoint.c:
+	.text       start:0x000356C0 end:0x00036750
+	.rodata     start:0x00001070 end:0x000010A4
+	.data       start:0x00095500 end:0x0009785C align:8
+
+
+STAGE/stg46_drylagoon_2p/proximity_reward_dispatch.c:
+	.text       start:0x000383E4 end:0x00038510
+
+common/proximity_reward.c:
+	.text       start:0x00038510 end:0x00038CF4
+	.rodata     start:0x000010F8 end:0x00001124
+
+STAGE/stg46_drylagoon_2p/proximity_reward_grants.c:
+	.text       start:0x00038CF4 end:0x00038DE0
+
+STAGE/stg46_dry_lagoon_2p/oscillating_spring_update.c:
+	.text       start:0x00038DE0 end:0x00039C10
+	.rodata     start:0x00001128 end:0x00001188
+
+common/qfabsf.c:
+	.text       start:0x00039C10 end:0x00039C30
+
+STAGE/stg46_dry_lagoon_2p/movable_object_initialize.c:
+	.text       start:0x00039C30 end:0x0003A468
+	.rodata     start:0x00001188 end:0x000011C0
+
+stg46D/soap_switch.c:
+	.text       start:0x0003A468 end:0x0003A654
+
+STAGE/stg46_dry_lagoon_2p/o_solid_box.c:
+	.text       start:0x0003A654 end:0x0003A98C
+	.rodata     start:0x000011C0 end:0x000011E8
+
+
+common/chunk_model_display.c:
+	.text       start:0x0003A98C end:0x0003A9F8
+
+OBJECT/o_spring.c:
+	.text       start:0x0003A9F8 end:0x0003BB1C
+	.rodata     start:0x000011E8 end:0x00001244
+	.bss        start:0x00000D88 end:0x00000D8C
+
+common/surface_particles/phase_particle.c:
+	.text       start:0x0003BB1C end:0x0003D720
+	.rodata     start:0x00001248 end:0x000012D4
+
+common/pressure_point_registry.c:
+	.text       start:0x0003D720 end:0x0003D7B4
+
+STAGE/stg46_drylagoon_2p/bouncing_switch_dispatch.c:
+	.text       start:0x0003D7B4 end:0x0003D82C
+
+
+STAGE/stg46_drylagoon_2p/bouncing_switch.c:
+	.text       start:0x0003D82C end:0x0003EF64
+	.rodata     start:0x000012D8 end:0x00001360
+
+STAGE/stg46_drylagoon_2p/assets/spring_platform_runtime_records.c:
+	.data       start:0x000A13C8 end:0x000A1468 align:8
+
+common/spring_player_platform.c:
+	.text       start:0x0003EF64 end:0x000404AC
+	.rodata     start:0x00001360 end:0x000013C0
+	.data       start:0x000A1468 end:0x000A14AC
+
+common/streak.c:
+	.text       start:0x000404AC end:0x00040A60
+	.rodata     start:0x000013C0 end:0x000013E8
+
+
+STAGE/stg46_drylagoon_2p/enemy_bomb.c:
+	.text       start:0x00040A60 end:0x000424DC
+	.rodata     start:0x000013E8 end:0x0000147C
+	.data       start:0x000A2130 end:0x000A2398 align:8
+
+common/attachment_projectile.c:
+	.text       start:0x000424DC end:0x0004347C
+	.rodata     start:0x00001480 end:0x000014D8
+
+
+
+
+common/shrinking_sprite.c:
+	.text       start:0x0004347C end:0x000439EC
+	.rodata     start:0x000014D8 end:0x00001518
+
+STAGE/stg46/enemy_bullet.c:
+	.text       start:0x000439EC end:0x00044754
+	.rodata     start:0x00001518 end:0x00001560
+
+STAGE/stg46/enemy_laser.c:
+	.text       start:0x00044754 end:0x000452C4
+	.rodata     start:0x00001560 end:0x00001598
+	.data       start:0x000A3540 end:0x000A37A8 align:8
+
+
+STAGE/stg46_drylagoon_2p/fade_sprite.c:
+	.text       start:0x000452C4 end:0x000458D4
+	.rodata     start:0x00001598 end:0x0000162C
+	.bss        start:0x00000D90 end:0x00002DC8 align:8
+
+
+
+
+
+
+stg46D/assets/patrol_shooter_state.c:
+	.bss        start:0x00002E00 end:0x00002E38
+
+
+STAGE/stg46_drylagoon_2p/enemy_light_with_texture_task.c:
+	.text       start:0x000458D4 end:0x00045A30
+	.bss        start:0x00002DC8 end:0x00002DCC
+
+STAGE/stg46_dry_lagoon_2p/timed_burst.c:
+	.text       start:0x00045A30 end:0x00046E74
+	.text       start:0x00046E74 end:0x00046FA0
+	.rodata     start:0x00001630 end:0x000016EC
+	.data       start:0x000A3B10 end:0x000A5A73 align:8
+	.bss        start:0x00002DD0 end:0x00002DD4
+
+
+
+STAGE/stg46_dry_lagoon_2p/animated_enemy.c:
+	.text       start:0x00046FA0 end:0x00046FDC
+	.text       start:0x00046FDC end:0x00047DBC
+	.rodata     start:0x000016F0 end:0x00001738
+	.data       start:0x000A5A78 end:0x000A797C align:8
+	.bss        start:0x00002DD8 end:0x00002DDC
+
+
+
+
+STAGE/stg46_dry_lagoon_2p/kumi_enemy.c:
+	.text       start:0x00047DBC end:0x0004A304
+	.rodata     start:0x00001738 end:0x000017D4
+	.data       start:0x000AFD40 end:0x000AFD8C
+	.bss        start:0x00002DE0 end:0x00002DF4
+
+
+STAGE/stg46_dry_lagoon_2p/textured_ground_enemy.c:
+	.text       start:0x0004A304 end:0x0004C3E0
+	.rodata     start:0x000017D8 end:0x000018A8
+	.data       start:0x000B6D88 end:0x000B6DC4
+	.bss        start:0x00002DF8 end:0x00002E00
+
+
+
+common/patrol_shooter_texture_tasks.c:
+	.text       start:0x0004C3E0 end:0x0004C41C
+
+STAGE/stg46_dry_lagoon_2p/patrol_shooter_task.c:
+	.text       start:0x0004C41C end:0x0004EE8C
+	.rodata     start:0x000018A8 end:0x00001980
+	.data       start:0x000B6DC8 end:0x000C69B0 align:8
+
+STAGE/stg46_dry_lagoon_2p/kyoko_actor.c:
+	.text       start:0x0004EE8C end:0x000512EC
+	.rodata     start:0x00001980 end:0x00001A40
+	.data       start:0x000C69B0 end:0x000CA41C align:8
+	.bss        start:0x00002E38 end:0x00002E3C
+
+
+STAGE/stg46/lighting.c:
+	.text       start:0x000096A8 end:0x00009A28
+
+STAGE/stg46_drylagoon_2p/stage_services.c:
+	.text       start:0x0002E1A0 end:0x0002E8B8
+	.bss        start:0x00000D50 end:0x00000D58 align:8
+
+
+STAGE/shared/hint_monitor.c:
+	.text       start:0x00036750 end:0x00036DB4
+	.text       start:0x00036DB4 end:0x000383E4
+	.rodata     start:0x000010A8 end:0x000010F8
+
+
+stg46D/assets/ginja_geometry.c:
+	.data start:0x0008AB80 end:0x0008D020 align:32
+
+
+
+
+STAGE/stg46_drylagoon_2p/assets/kumi_motion_and_textures.c:
+	.data       start:0x000A9548 end:0x000AFD3E align:8
+
+
+
+
+
+
+
+
+stg46D/assets/movable_switch_models.c:
+	.data start:0x00092580 end:0x000953E8 align:32
+
+stg46D/assets/sikake_12_13_16_models.c:
+	.data start:0x00097860 end:0x0009AA98 align:32
+
+
+
+
+STAGE/stg46_drylagoon_2p/assets/metal_harbor_2p_model_uv_polygon_stream.c:
+	.data       start:0x00076090 end:0x00076400 align:8
+
+stg46D/assets/normal_chunk_bank.c:
+	.data start:0x00076400 end:0x0008A4B8 align:8
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+STAGE/stg46_drylagoon_2p/assets/point_field_settings.c:
+	.data       start:0x00000648 end:0x0000316C align:8
+
+
+
+
+
+
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+STAGE/stg46_drylagoon_2p/planar_offset.c:
+	.text       start:0x000046D8 end:0x00004744
+
+common/ring_group_binding.c:
+	.text        start:0x0002F384 end:0x0002F3E0
+
+STAGE/stg46_drylagoon_2p/planar_effect_helpers.c:
+	.text       start:0x0000459C end:0x000046D8
+
+
+
+STAGE/stg46_drylagoon_2p/assets/stage_texture_and_set_catalog.c:
+	.data       start:0x00051D78 end:0x00059F8C align:8
+
+
+
+
+STAGE/stg46_drylagoon_2p/assets/iron_box_model.c:
+	.data       start:0x0005A848 end:0x0005B2AC align:8
+
+
+STAGE/stg46_drylagoon_2p/assets/sikake_01_02_models.c:
+	.data       start:0x0005DA80 end:0x0005DF00 align:8
+
+STAGE/stg46_drylagoon_2p/assets/spring_sikake_models.c:
+	.data       start:0x0005DF00 end:0x000600E8 align:32
+
+STAGE/stg46_drylagoon_2p/assets/chao_key_models.c:
+	.data       start:0x00061498 end:0x00061C98 align:8
+
+
+
+STAGE/stg46_drylagoon_2p/assets/wood_container_texture_list.c:
+	.data       start:0x00063CC0 end:0x00064BF0 align:32
+
+STAGE/stg46_drylagoon_2p/assets/wood_container_model_bindings.c:
+	.data       start:0x00064BF0 end:0x00065D44 align:8
+
+
+STAGE/stg46_drylagoon_2p/assets/sikake_09_chunk_models.c:
+	.data       start:0x00065DC8 end:0x0006C4D0 align:8
+
+STAGE/stg46_drylagoon_2p/assets/hint_box_textures.c:
+	.data       start:0x0006C4D0 end:0x0006D208 align:8
+
+STAGE/stg46_drylagoon_2p/assets/hint_box_models.c:
+	.data       start:0x0006D208 end:0x0006ED18 align:8
+
+
+STAGE/stg46_drylagoon_2p/assets/interaction_messages.c:
+	.data       start:0x00074E30 end:0x00074EC8 align:8
+
+STAGE/stg46_drylagoon_2p/assets/upgrade_item_model.c:
+	.data       start:0x00074EC8 end:0x00076090 align:8
+
+STAGE/stg46_drylagoon_2p/assets/switch_launcher_runtime_records.c:
+	.data       start:0x000953E8 end:0x000954A0 align:8
+
+
+STAGE/stg46_drylagoon_2p/assets/enemy_bomb_models.c:
+	.data       start:0x000A14B0 end:0x000A2130 align:8
+
+STAGE/stg46_drylagoon_2p/assets/expanding_projectile_resources.c:
+	.data       start:0x000A37A8 end:0x000A3B10 align:8
+
+
+
+
+STAGE/stg46_drylagoon_2p/assets/ground_enemy_variant_one.c:
+	.data       start:0x000AFD90 end:0x000B16F8 align:8
+
+STAGE/stg46_drylagoon_2p/assets/ground_enemy_models_and_motions.c:
+	.data       start:0x000B16F8 end:0x000B3580 align:8
+
+
+stg46D/assets/ring_group_textures.c:
+	.data       start:0x0005CCF0 end:0x0005CD98
+
+
+
+
+stg46D/assets/interaction_models.c:
+	.data       start:0x000730A0 end:0x00074E30 align:32
+
+
+
+STAGE/stg46_drylagoon_2p/assets/surface_particles_and_display_model.c:
+	.data       start:0x0009E558 end:0x0009E948 align:8
+
+
+STAGE/stg46_drylagoon_2p/assets/pressure_switch_models.c:
+	.data       start:0x0009E948 end:0x0009F7BC align:8
+
+stg46D/assets/spring_player_platform_texture.c:
+	.data       start:0x0009F7C0 end:0x000A13C8 align:32
+
+
+stg46D/assets/kumi_linked_models.c:
+	.data       start:0x000A7980 end:0x000A9548 align:8
+
+STAGE/stg46_drylagoon_2p/assets/ground_enemy_uv_models.c:
+	.data       start:0x000B3580 end:0x000B49F0 align:8
+
+
+
+STAGE/stg46_drylagoon_2p/assets/ground_enemy_mode_1_assets.c:
+	.data       start:0x000B53F0 end:0x000B6D87 align:8
+
+
+
+
+STAGE/stg46_drylagoon_2p/assets/monitor_and_reward_resources.c:
+	.data       start:0x0006EE00 end:0x00071640 align:32
+
+STAGE/stg46_drylagoon_2p/assets/ground_enemy_variant.c:
+	.data       start:0x000B49F0 end:0x000B53F0 align:8
+
+STAGE/stg46_drylagoon_2p/assets/platform_and_ring_effects.c:
+	.data       start:0x00072968 end:0x00073088 align:8
+
+
+
+STAGE/stg46_drylagoon_2p/assets/kdasiba_model_and_textures.c:
+	.data       start:0x00071FC0 end:0x00072420 align:32
+
+STAGE/stg46_drylagoon_2p/assets/attachment_bullet_resources.c:
+	.data       start:0x000A3110 end:0x000A3540 align:8
+
+
+
+STAGE/stg46_drylagoon_2p/assets/fish_models_and_textures.c:
+	.data       start:0x0000A098 end:0x0000A384 align:8
+
+
+STAGE/stg46_drylagoon_2p/assets/sikake_and_dialog_resources.c:
+	.data       start:0x0008AAC0 end:0x0008AB6C align:32
+
+STAGE/stg46_drylagoon_2p/assets/chao_key_runtime_controls.c:
+	.data       start:0x00061C98 end:0x00062804 align:8
+
+
+
+STAGE/stg46_drylagoon_2p/assets/stage_light_and_contact_direction.c:
+	.data       start:0x0005B2B0 end:0x0005B2C8 align:8

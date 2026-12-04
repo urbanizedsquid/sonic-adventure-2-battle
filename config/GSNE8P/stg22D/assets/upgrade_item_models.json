@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_upgrade_item_models_signed_halfwords_2!.data:0xdc1a4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_crazy_gadget_upgrade_item_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "crazy_gadget_upgrade_item_models_vertex_list_2!.data:0xdc1d8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_crazy_gadget_upgrade_item_models_vertex_list_2"
+    },
+    {
+      "symbol": "crazy_gadget_upgrade_item_models_signed_halfwords_1!.data:0xdb4ac",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_crazy_gadget_upgrade_item_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "crazy_gadget_upgrade_item_models_signed_halfwords_3!.data:0xdc280",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_crazy_gadget_upgrade_item_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "crazy_gadget_upgrade_item_models_vertex_list_1!.data:0xdb9dc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_crazy_gadget_upgrade_item_models_vertex_list_1"
+    },
+    {
+      "symbol": "crazy_gadget_upgrade_item_models_vertex_list_3!.data:0xdc35c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_crazy_gadget_upgrade_item_models_vertex_list_3"
+    }
+  ]
+}

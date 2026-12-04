@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "EventAnimatedParticleHelpersFloatValues!.rodata:0x2a8",
+      "format": "asset:float:2",
+      "name": "ASSET_EventAnimatedParticleHelpersFloatValues"
+    }
+  ]
+}

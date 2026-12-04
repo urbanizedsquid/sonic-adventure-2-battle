@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_sliding_panel_vectors_1!.data:0xaa900",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_crazy_gadget_sliding_panel_vectors_1"
+    },
+    {
+      "symbol": "crazy_gadget_sliding_panel_vectors_2!.data:0xaa90c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_crazy_gadget_sliding_panel_vectors_2"
+    }
+  ]
+}

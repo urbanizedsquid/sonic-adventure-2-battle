@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_signed_halfword_01!.data:0x92e50",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_animated_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_02!.data:0x935d4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_animated_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_03!.data:0x93920",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_animated_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_04!.data:0x93de4",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_animated_enemy_signed_halfword_04"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_05!.data:0x94708",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_animated_enemy_signed_halfword_05"
+    },
+    {
+      "symbol": "aquatic_mine_2p_goldk_models_angle_keys!.data:0x94930",
+      "format": "asset:NJS_MKEY_A:23",
+      "name": "ASSET_aquatic_mine_2p_goldk_models_angle_keys"
+    },
+    {
+      "symbol": "aquatic_mine_2p_goldk_models_vector_keys!.data:0x94aa0",
+      "format": "asset:NJS_MKEY_F:23",
+      "name": "ASSET_aquatic_mine_2p_goldk_models_vector_keys"
+    },
+    {
+      "symbol": "aquatic_mine_2p_goldk_models_vertices_01!.data:0x93188",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_aquatic_mine_2p_goldk_models_vertices_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_goldk_models_vertices_02!.data:0x93744",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_aquatic_mine_2p_goldk_models_vertices_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_goldk_models_vertices_03!.data:0x93b48",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_2p_goldk_models_vertices_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_goldk_models_vertices_04!.data:0x94214",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_aquatic_mine_2p_goldk_models_vertices_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_goldk_models_vertices_05!.data:0x947c4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_aquatic_mine_2p_goldk_models_vertices_05"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_pressure_switch_models_collision_shapes!.data:0x1178fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_death_chamber_pressure_switch_models_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_pressure_switch_models_unsigned_words_1!.data:0x1178f0",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_pressure_switch_models_unsigned_words_1"
+    },
+    {
+      "symbol": "death_chamber_pressure_switch_models_unsigned_words_2!.data:0x1178f4",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_pressure_switch_models_unsigned_words_2"
+    },
+    {
+      "symbol": "death_chamber_pressure_switch_models_unsigned_words_3!.data:0x1178f8",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_pressure_switch_models_unsigned_words_3"
+    },
+    {
+      "symbol": "death_chamber_pressure_switch_models_chunk_models_1_polygon_commands!.data:0x116ae8",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_lbl_25_data_116AE8"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+stg19D/assets/ripple_and_trail_resources.c:
+	.data       start:0x00018810 end:0x00018F34 align:8
+
+STAGE/stg19_sonicvsshadow/assets/sikake_20_21_models.c:
+	.data       start:0x00018F60 end:0x00019BA0 align:32
+
+STAGE/stg19_sonicvsshadow/assets/render_objects.c:
+	.data       start:0x00013580 end:0x00014FC4 align:32
+
+
+stg19D/assets/jungle_surface_models.c:
+	.data       start:0x00006C00 end:0x00007290 align:32
+
+
+stg19D/assets/vertex_models.c:
+	.data       start:0x00027DA0 end:0x00028AF0 align:32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg19D/assets/articulated_chain_root.c:
+	.data       start:0x00012390 end:0x00013578 align:8
+
+
+
+STAGE/stg19_sonic_vs_shadow_1/stage_mesh_resources.c:
+	.data       start:0x000072A0 end:0x00012368 align:32
+	.text       start:0x00001880 end:0x00001B44
+	.rodata     start:0x00000090 end:0x0000009C
+
+
+
+STAGE/stg19_sonicvsshadow/stage_lifecycle.c:
+	.text       start:0x00000E78 end:0x00001880
+	.rodata     start:0x00000060 end:0x00000090
+	.data       start:0x00000280 end:0x0000457C align:32
+	.bss        start:0x00000000 end:0x00000214 align:8
+
+STAGE/stg19/terrain_motion.c:
+	.text       start:0x00001B44 end:0x00002FE0
+	.rodata     start:0x000000A0 end:0x00000118
+	.data       start:0x00012368 end:0x0001238C align:8
+
+STAGE/stg19/articulated_chain.c:
+	.text       start:0x00002FE0 end:0x00004238
+	.rodata     start:0x00000118 end:0x00000178
+
+STAGE/stg19_sonicvsshadow/vertical_mover.c:
+	.text       start:0x00004238 end:0x000048C0
+	.rodata     start:0x00000178 end:0x00000198
+
+STAGE/stg19/stage_props.c:
+	.text       start:0x00005208 end:0x00005418
+	.rodata     start:0x000001C0 end:0x00000220
+
+STAGE/stg19_sonicvsshadow/contact_capture_trail.c:
+	.text        start:0x00005418 end:0x00009158
+	.rodata      start:0x00000220 end:0x0000030C
+
+STAGE/stg19_sonicvsshadow/region_query_omochao.c:
+	.text       start:0x00009158 end:0x00009284
+	.rodata     start:0x00000310 end:0x0000031C
+	.bss        start:0x00000620 end:0x00000624 align:8
+
+STAGE/stg19_sonicvsshadow/big_splash.c:
+	.rodata      start:0x00000320 end:0x000003A8
+	.data        start:0x000168C0 end:0x000176D9
+	.bss         start:0x00000630 end:0x00000634 align:8
+	.text        start:0x00009284 end:0x00009354
+	.text        start:0x00009354 end:0x00009DB4
+
+STAGE/stg19_sonicvsshadow/scaled_effect_model.c:
+	.text       start:0x00009DB4 end:0x00009E7C
+	.rodata     start:0x000003A8 end:0x000003B0
+
+STAGE/stg19_sonicvsshadow/ef_crash3d_parameters.c:
+	.text       start:0x00009E7C end:0x0000B650
+	.rodata     start:0x000003B0 end:0x00000414
+	.data       start:0x00017B18 end:0x00017B7E align:8
+	.bss        start:0x00000638 end:0x00000640 align:8
+
+STAGE/stg19_sonicvsshadow/falling_particle.c:
+	.text       start:0x0000B650 end:0x0000B8AC
+	.rodata     start:0x00000418 end:0x00000440
+	.data       start:0x00017B80 end:0x00017C88 align:8
+
+STAGE/stg19_sonicvsshadow/flash_effect.c:
+	.data       start:0x00017C88 end:0x00017D84 align:8
+	.text       start:0x0000B8AC end:0x0000BE20
+	.rodata     start:0x00000440 end:0x00000478
+
+common/item_icons.c:
+	.text       start:0x0000BE20 end:0x0000C894
+	.rodata     start:0x00000478 end:0x000004C0
+
+STAGE/stg19_sonicvsshadow/spark_particle.c:
+	.text       start:0x0000C894 end:0x0000CBA0
+	.rodata     start:0x000004C0 end:0x000004E8
+	.data       start:0x00017FC8 end:0x00018058 align:8
+
+STAGE/stg19_sonicvsshadow/stage_fog.c:
+	.text       start:0x0000CBA0 end:0x0000D2C8
+	.rodata     start:0x000004E8 end:0x00000510
+	.data       start:0x00018058 end:0x0001808B align:8
+	.bss        start:0x00000640 end:0x00000658 align:8
+
+
+STAGE/stg19_sonicvsshadow/ring_seed_effect.c:
+	.text       start:0x0000D2C8 end:0x0000D970
+	.rodata     start:0x00000510 end:0x0000052C
+	.bss        start:0x00000658 end:0x00000660
+	.data       start:0x00018090 end:0x000180B0 align:8
+
+STAGE/stg19_sonicvsshadow/flutter_particle.c:
+	.text       start:0x0000D970 end:0x0000E0AC
+	.rodata     start:0x00000530 end:0x00000560
+	.data       start:0x000180B0 end:0x0001815C align:8
+
+STAGE/stg19_sonicvsshadow/collision_volume.c:
+	.text       start:0x0000E0AC end:0x0000E450
+	.rodata     start:0x00000560 end:0x00000568
+	.data       start:0x00018160 end:0x00018250 align:8
+
+STAGE/stg19_sonicvsshadow/sine_particle.c:
+	.text       start:0x0000E450 end:0x0000EAB8
+	.rodata     start:0x00000568 end:0x0000059C
+	.data       start:0x00018250 end:0x00018368 align:8
+
+STAGE/stg19_sonicvsshadow/drift_particle.c:
+	.text       start:0x0000EAB8 end:0x0000EDA4
+	.rodata     start:0x000005A0 end:0x000005C8
+	.data       start:0x00018368 end:0x00018488 align:8
+
+STAGE/stg19/collision_marker.c:
+	.text       start:0x0000EDA4 end:0x0000EF14
+	.data       start:0x00018488 end:0x000184E8
+
+
+STAGE/stg19_sonicvsshadow/snow_particle.c:
+	.text       start:0x0000EF14 end:0x0000F92C
+	.rodata     start:0x000005C8 end:0x00000608
+	.data       start:0x000184E8 end:0x0001863C align:8
+
+STAGE/stg19_sonicvsshadow/randomized_particle.c:
+	.text       start:0x0000F92C end:0x0000FB88
+	.rodata     start:0x00000608 end:0x00000630
+	.data       start:0x00018640 end:0x00018740 align:8
+
+STAGE/stg19_sonicvsshadow/six_point_particle.c:
+	.text       start:0x0000FB88 end:0x00010390
+	.rodata     start:0x00000630 end:0x00000654
+	.data       start:0x00018740 end:0x00018778 align:8
+	.bss        start:0x00000660 end:0x0000066C align:8
+
+STAGE/stg19_sonicvsshadow/ef_tsuchi.c:
+	.text       start:0x00010390 end:0x0001054C
+	.rodata     start:0x00000658 end:0x00000680
+	.data       start:0x00018778 end:0x0001880C align:8
+
+common/expanding_effect.c:
+	.text       start:0x0001054C end:0x00010848
+	.rodata     start:0x00000680 end:0x000006A0
+
+common/drifting_particle.c:
+	.text       start:0x00010848 end:0x00010BF8
+	.rodata     start:0x000006A0 end:0x000006D0
+
+STAGE/shared/iron_container.c:
+	.text       start:0x00010D9C end:0x000119B4
+	.rodata     start:0x000006D0 end:0x00000718
+	.bss        start:0x00000670 end:0x00000674 align:8
+
+OBJECT/shared/wood_container/wood_container.c:
+	.text       start:0x000119B4 end:0x000127F8
+	.rodata     start:0x00000718 end:0x0000076C
+	.bss        start:0x00000678 end:0x0000067C align:8
+
+STAGE/stg19_sonicvsshadow/ring_placement.c:
+	.text       start:0x000127F8 end:0x00013148
+	.rodata     start:0x00000770 end:0x00000784
+	.data       start:0x0001AC38 end:0x0001AC3D align:8
+
+STAGE/stg19_sonicvsshadow/particle_emitter.c:
+	.text       start:0x00013148 end:0x00013B1C
+	.rodata     start:0x00000788 end:0x000007B8
+	.data       start:0x0001AC40 end:0x0001ACBC
+
+STAGE/stg19_sonicvsshadow/hint_box.c:
+	.text       start:0x00013B1C end:0x0001453C
+	.rodata     start:0x000007B8 end:0x000007E4
+	.data       start:0x0001ACC0 end:0x0001BBA0 align:8
+	.bss        start:0x00000680 end:0x00000684 align:8
+
+STAGE/stg19_sonicvsshadow/ground_item_controller.c:
+	.text       start:0x0001453C end:0x000154E4
+	.rodata     start:0x000007E8 end:0x00000820
+	.bss        start:0x00000688 end:0x0000068C align:8
+
+
+
+
+stg19D/assets/ground_monitor_reward_models.c:
+	.data       start:0x0001BBA0 end:0x0001D5F0 align:32
+
+STAGE/stg19_sonic_vs_shadow_1/duel_item_monitor.c:
+	.text       start:0x000154E4 end:0x00016060
+	.text       start:0x00016060 end:0x00016118
+	.data       start:0x0001D5F0 end:0x0001D618 align:8
+	.rodata     start:0x00000820 end:0x0000085C
+
+
+
+STAGE/stg19_sonicvsshadow/omochao.c:
+	.text       start:0x000166CC end:0x0001AF98
+	.rodata     start:0x00000860 end:0x00000944
+	.data       start:0x0001D620 end:0x000224C8 align:32
+	.bss        start:0x00000690 end:0x000006A0 align:8
+
+STAGE/stg19_sonicvsshadow/fragment_collapse.c:
+	.text       start:0x0001AF98 end:0x0001BA64
+	.rodata     start:0x00000948 end:0x00000990
+	.bss        start:0x000006A0 end:0x000006A8 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x0001BAC0 end:0x0001DD10
+	.rodata     start:0x00000990 end:0x00000A28
+	.data       start:0x00024980 end:0x00025E20
+	.bss        start:0x000006A8 end:0x000006B8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0001E448 end:0x0001F8F4
+	.rodata     start:0x00000A28 end:0x00000A78
+
+STAGE/stg19_sonicvsshadow/carryable_fading_prop.c:
+	.text       start:0x0001F8F4 end:0x0002012C
+	.rodata     start:0x00000A78 end:0x00000AB0
+
+STAGE/stg19_sonicvsshadow/phase_particle.c:
+	.text       start:0x0002012C end:0x000212DC
+	.rodata     start:0x00000AB0 end:0x00000AF0
+
+STAGE/stg19_sonicvsshadow/spring_player_platform.c:
+	.text       start:0x000212DC end:0x00022824
+	.rodata     start:0x00000AF0 end:0x00000B50
+	.data       start:0x00029C20 end:0x0002B90C align:32
+	.bss        start:0x000006C8 end:0x000006CC align:8
+
+STAGE/stg19_sonicvsshadow/boss_gauge.c:
+	.text       start:0x00022984 end:0x000232E8
+	.rodata     start:0x00000B58 end:0x00000BC0
+	.data       start:0x0002BE68 end:0x0002BFFB
+
+STAGE/stg19_sonicvsshadow/boss_title.c:
+	.text       start:0x000232E8 end:0x0002499C
+	.rodata     start:0x00000BC0 end:0x00000CAC
+	.bss        start:0x000006D0 end:0x000006D8 align:8
+	.data       start:0x0002C000 end:0x0002C00E align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg19D/auto_00_00010BF8_text.c; complete allocated sections retained.
+STAGE/stg19_sonicvsshadow/stage_message_files.c:
+	.text       start:0x00010BF8 end:0x00010D9C
+	.data       start:0x00018F38 end:0x00018F45
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg19D/auto_00_00022824_text.c; complete allocated sections retained.
+STAGE/stg19_sonicvsshadow/chunk_prop.c:
+	.text        start:0x00022824 end:0x00022984
+	.rodata     start:0x00000B50 end:0x00000B54
+	.data       start:0x0002B910 end:0x0002BE68 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg19D/auto_00_000232E8_text.c; complete allocated sections retained.
+
+STAGE/stg19_sonicvsshadow/stage_services.c:
+	.text       start:0x00016118 end:0x000166CC
+
+STAGE/stg19_sonicvsshadow/message_cycle.c:
+	.text       start:0x0001DD10 end:0x0001E448
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x0001BA64 end:0x0001BAC0
+
+
+stg19D/assets/jungle9_model.c:
+	.data       start:0x00016200 end:0x000168BC align:32
+
+
+STAGE/stg19_sonicvsshadow/assets/bombfire_model.c:
+	.data       start:0x000176E0 end:0x00017B14 align:8
+
+
+
+
+
+
+
+
+STAGE/stg19_sonicvsshadow/assets/item_icon_textures.c:
+	.data       start:0x00017D88 end:0x00017FC3 align:8
+
+STAGE/stg19_sonicvsshadow/assets/wood_container_texture_list.c:
+	.data       start:0x00019C60 end:0x0001AB90 align:32
+
+
+STAGE/stg19_sonicvsshadow/assets/object_meshes.c:
+	.data       start:0x000224E0 end:0x00024980 align:32
+
+
+
+
+
+
+stg19D/assets/skull_object_models.c:
+	.data       start:0x00029080 end:0x00029C18 align:8
+
+stg19D/assets/iron_container_collision_shapes.c:
+	.data       start:0x00019BA0 end:0x00019C48 align:8
+
+stg19D/assets/wood_container_fragment_settings.c:
+	.data       start:0x0001AB90 end:0x0001AC38 align:8
+
+
+
+
+stg19D/assets/rotating_pickup_hint_settings.c:
+	.data       start:0x00029048 end:0x0002907F align:8
+
+
+
+
+
+stg19D/assets/jungle_texture_and_model_records.c:
+	.data       start:0x00004580 end:0x00006274 align:8
+
+stg19D/assets/hint_message_cycle_state.c:
+	.bss        start:0x000006B8 end:0x000006C8 align:8
+
+
+stg19D/assets/jungle_model_geometry.c:
+	.data       start:0x00006278 end:0x00006BF5 align:8
+
+
+
+
+stg19D/assets/jungle_model_textures.c:
+	.data       start:0x00014FE0 end:0x000161EC align:32
+	.text       start:0x000048C0 end:0x00005208
+	.rodata     start:0x00000198 end:0x000001C0
+
+
+
+
+
+
+
+
+
+
+
+
+stg19D/assets/ring_and_object_models.c:
+	.data       start:0x00025E20 end:0x00027D8C align:32
+
+
+
+
+
+
+
+
+stg19D/assets/stage_attachment_models.c:
+	.data       start:0x00028B00 end:0x00029048 align:32
+
+
+STAGE/stg19_sonicvsshadow/arena_controller.c:
+	.data       start:0x00000000 end:0x0000026C align:8
+	.text       start:0x00000000 end:0x00000E78
+	.rodata     start:0x00000000 end:0x00000060
+
+
+
+
+
+stg19D/assets/wood_container_registry.c:
+	.bss        start:0x00000218 end:0x00000620 align:8
+
+stg19D/assets/object_fog_state.c:
+	.bss        start:0x00000628 end:0x0000062C align:8

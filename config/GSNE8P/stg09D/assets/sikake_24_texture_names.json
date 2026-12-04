@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_position_y_offset!.data:0x7d61c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_position_y_offset"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_05!.data:0x7d5fc",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_05"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_06!.data:0x7d600",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_06"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_08!.data:0x7d614",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_08"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_09!.data:0x7d618",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_09"
+    },
+    {
+      "symbol": "prison_lane_mhsys_text!.data:0x7d604",
+      "format": "asset:u8:6",
+      "name": "ASSET_prison_lane_mhsys_text"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_07!.data:0x7d60c",
+      "format": "asset:s32:2",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_07"
+    }
+  ]
+}

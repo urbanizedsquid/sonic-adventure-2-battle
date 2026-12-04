@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_angle_keys_01_02!.data:0x105220",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_angle_keys_01_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_angle_keys_02_02!.data:0x105260",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_angle_keys_02_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_shape!.data:0x10530c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_shape"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_shape_01!.data:0x10563c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_shape_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_shape_02!.data:0x10596c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_shape_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_shape_03!.data:0x105c9c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_shape_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_float_keys!.data:0x105190",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_float_keys"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_angle_keys_01_01!.data:0x1051b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_angle_keys_01_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_keyframe_tracks_angle_keys_02_01!.data:0x1051d0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_keyframe_tracks_angle_keys_02_01"
+    }
+  ]
+}

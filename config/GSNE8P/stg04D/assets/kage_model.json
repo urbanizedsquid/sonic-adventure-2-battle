@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_kage_model_geometry_model_vertex_arrays_1_components!.data:0x61fe0",
+      "format": "asset:NJS_POINT3:114",
+      "name": "ASSET_white_jungle_kage_model_geometry_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_kage_model_geometry_model_vertex_arrays_2_components!.data:0x62538",
+      "format": "asset:Uint32:114",
+      "name": "ASSET_white_jungle_kage_model_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_kage_model_geometry_model_vertex_arrays_3_components!.data:0x62700",
+      "format": "asset:NJS_TEX:136",
+      "name": "ASSET_white_jungle_kage_model_geometry_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_kage_model_geometry_meshes_1_1_materials!.data:0x62960",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_kage_model_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "white_jungle_kage_model_geometry_meshes_1_1_display_list!.data:0x629c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_white_jungle_kage_model_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_kage_model_geometry_meshes_1_2_display_list!.data:0x62aa0",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_white_jungle_kage_model_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_kage_model_geometry_meshes_2_1_materials!.data:0x62c60",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_kage_model_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "white_jungle_kage_model_geometry_meshes_2_1_display_list!.data:0x62cc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_white_jungle_kage_model_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_kage_model_ninja_materials!.data:0x62d14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_kage_model_ninja_materials"
+    },
+    {
+      "symbol": "white_jungle_kage_model_object_model_meshes_1_indices!.data:0x62d28",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_white_jungle_kage_model_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "white_jungle_kage_model_object_model_points!.data:0x62d98",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_white_jungle_kage_model_object_model_points"
+    },
+    {
+      "symbol": "white_jungle_kage_model_object_model_normals!.data:0x62e58",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_white_jungle_kage_model_object_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "HUDItemIconTaskName!.data:0xc2564",
+      "format": "asset:u8:15",
+      "name": "ASSET_HUDItemIconTaskName"
+    },
+    {
+      "symbol": "TextureNameItemp10ring!.data:0xc2338",
+      "format": "asset:u8:13",
+      "name": "ASSET_TextureNameItemp10ring"
+    },
+    {
+      "symbol": "TextureNameItemp20ring!.data:0xc2348",
+      "format": "asset:u8:13",
+      "name": "ASSET_TextureNameItemp20ring"
+    },
+    {
+      "symbol": "TextureNameItemp5ring!.data:0xc2358",
+      "format": "asset:u8:12",
+      "name": "ASSET_TextureNameItemp5ring"
+    },
+    {
+      "symbol": "TextureNameItempBarrier!.data:0xc2364",
+      "format": "asset:u8:14",
+      "name": "ASSET_TextureNameItempBarrier"
+    },
+    {
+      "symbol": "TextureNameItempBomb!.data:0xc2374",
+      "format": "asset:u8:11",
+      "name": "ASSET_TextureNameItempBomb"
+    },
+    {
+      "symbol": "WorldItemIconVertices!.data:0xc24fc",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_WorldItemIconVertices"
+    }
+  ]
+}

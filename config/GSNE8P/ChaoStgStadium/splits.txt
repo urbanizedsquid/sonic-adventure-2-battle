@@ -1,0 +1,47 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+chao/stadium/al_cave_menu_label.c:
+	.text       start:0x00000000 end:0x00000758
+	.rodata     start:0x00000000 end:0x00000038
+	.data       start:0x00000000 end:0x0000003A align:8
+
+chao/stadium/al_cave_menu_highlight.c:
+	.text       start:0x00000758 end:0x00000DB4
+	.rodata     start:0x00000038 end:0x00000064
+	.data       start:0x00000040 end:0x0000007B align:8
+
+chao/stadium/al_cave_menu.c:
+	.text       start:0x00000DB4 end:0x000011D8
+	.rodata     start:0x00000068 end:0x0000007C align:8
+	.data       start:0x000004E0 end:0x000004F2 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+chao/stadium/al_cave_menu_images.c:
+	.data       start:0x00000080 end:0x000004DC align:8
+
+chao/stadium/al_stadium_event_textures.c:
+	.data       start:0x000004F8 end:0x00000500 align:8
+	.bss        start:0x00000008 end:0x0000002C align:8
+
+chao/stadium/al_cave_menu_message.c:
+	.text       start:0x000011D8 end:0x000017C4
+	.rodata     start:0x00000080 end:0x000000B4
+	.data       start:0x00000500 end:0x00000528
+
+chao/stadium/al_stadium.c:
+	.text       start:0x000017C4 end:0x00001D80
+	.rodata     start:0x000000B8 end:0x000000E8 align:8
+	.data       start:0x00000528 end:0x00002E5C align:8
+
+
+chao/stadium/al_stadium_landtable.c:
+	.data       start:0x00011C70 end:0x00011DA4 align:8
+
+chao/stadium/al_stadium_land.c:
+	.data       start:0x00002E60 end:0x00011C6C align:32

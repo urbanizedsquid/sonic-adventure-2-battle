@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_arena_setup_archive_names_signed_words!.data:0x1494c",
+      "format": "asset:s32",
+      "name": "ASSET_flying_dog_arena_setup_archive_names_signed_words"
+    },
+    {
+      "symbol": "flying_dog_mh0062_label!.data:0x14934",
+      "format": "asset:u8:7",
+      "name": "ASSET_flying_dog_mh0062_label"
+    }
+  ]
+}

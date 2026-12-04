@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xb36bc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xb36e4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xb36e8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xb36ec",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xb36f0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0xb36c0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xb36cc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xb36d8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "final_chase_model_materials!.data:0xb2f0c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lbl_40_data_B2F0C"
+    },
+    {
+      "symbol": "final_chase_family_f004_models_model_mesh_sets_polygon_indices!.data:0xb2f20",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_final_chase_family_f004_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_02_node_01_vector_keys!.data:0xb3640",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_40_data_B3640"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_02_node_02_vector_keys!.data:0xb3660",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_40_data_B3660"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_03_angle_keys!.data:0xb31e4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_lbl_40_data_B31E4"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_05_angle_keys!.data:0xb3294",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_40_data_B3294"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_06_angle_keys!.data:0xb3374",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_40_data_B3374"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_07_angle_keys!.data:0xb3454",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_40_data_B3454"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_08_angle_keys!.data:0xb3534",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_40_data_B3534"
+    },
+    {
+      "symbol": "final_chase_vectors!.data:0xb3058",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_final_chase_vectors"
+    },
+    {
+      "symbol": "final_chase_points!.data:0xb2f8c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_final_chase_points"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_01_vector_keys!.data:0xb3184",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_lbl_40_data_B3184"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_05_vector_keys!.data:0xb3224",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_40_data_B3224"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_06_vector_keys!.data:0xb3304",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_40_data_B3304"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_07_vector_keys!.data:0xb33e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_40_data_B33E4"
+    },
+    {
+      "symbol": "final_chase_trajectory_launcher_motion_01_node_08_vector_keys!.data:0xb34c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_40_data_B34C4"
+    }
+  ]
+}

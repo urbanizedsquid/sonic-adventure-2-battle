@@ -1,0 +1,28 @@
+/* Bind the shared resource definitions to the Stage27 symbols. */
+#define shared_enemy_bomb_attachment_uv_program_records lost_colony_attachment_flight_and_uv_assets_resource_payload
+#define meteor_herd_attachment_flight_and_uv_jet1_name lost_colony_jet1_label
+#define meteor_herd_attachment_flight_and_uv_texture_names lost_colony_meteor_herd_attachment_flight_and_uv_texture_names
+#define meteor_herd_attachment_flight_and_uv_texture_list ShrinkingTextures
+#define meteor_herd_attachment_flight_and_uv_mantex_name ShrinkingTextureName
+#define EnemyJetExecutorTaskName ShrinkingSpriteName
+#define meteor_herd_attachment_flight_and_uv_enemy5_name lost_colony_enemy5_label_1
+#define meteor_herd_attachment_flight_and_uv_texture_names_01 lost_colony_meteor_herd_attachment_flight_and_uv_texture_names_01
+#define meteor_herd_bullet_gc_model_polygons lost_colony_bullet_gc_model_polygons
+#define meteor_herd_attachment_flight_and_uv_vertices lost_colony_meteor_herd_attachment_flight_and_uv_vertices
+#include "src/STAGE/shared/assets/effects/lighting/attachment_flight_and_uv_assets.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njcommon.h"
+
+extern NJS_CNK_MODEL BulletGCModel;
+
+NJS_CNK_OBJECT BulletGCObject = {
+#include "assets/stg27D/B/ulletGCObject.inc"
+    ulletGCObject_fields_0(&BulletGCModel)
+};
+
+/* Bind the shared data to the native Lost Colony references. */
+#define BulletGCTrailModel_polygon_commands lost_colony_projectile_trail_and_collision_resource_payload_1
+#define shared_cnk_vertex_normal5_records lost_colony_projectile_trail_and_collision_resource_payload_2
+#include "src/OBJECT/shared/assets/enemy/actors/enemy_bullet_trail_and_collision.inc"

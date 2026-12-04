@@ -1,0 +1,4873 @@
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_22 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_22.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_22_fields_0(egg_golem_eggman_basic_models_and_motions_motion_22_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_463[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_463
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_464[18] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_464
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_465[14] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_465
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_466[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_466
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_467[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_467
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_468[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_468
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_469[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_469
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_470[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_470
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_471[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_471
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_472[27] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_472
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_473[29] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_473
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_474[29] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_474
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_475[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_475
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_476[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_476
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_477[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_477
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_478[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_478
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_479[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_479
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_480[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_480
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_481[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_481
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_482[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_482
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_483[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_483
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_23_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_23_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_0(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_463, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_1(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_464, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_2(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_465, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_3(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_466, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_4(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_467, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_5(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_468, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_6(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_469, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_7(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_470, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_8(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_471, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_9(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_472, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_10(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_473, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_11(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_474, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_12(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_475, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_13(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_476, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_14(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_477, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_15(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_478, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_16(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_479, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_17(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_480, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_18(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_481, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_19(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_482, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_23_tracks_fields_20(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_483, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_23 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_23.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_23_fields_0(egg_golem_eggman_basic_models_and_motions_motion_23_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_484[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_484
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_485[51] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_485
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_486[38] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_486
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_487[47] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_487
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_488[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_488
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_489[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_489
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_490[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_490
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_491[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_491
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_492[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_492
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_493[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_493
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_494[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_494
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_495[52] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_495
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_496[50] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_496
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_497[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_497
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_498[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_498
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_499[44] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_499
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_500[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_500
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_501[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_501
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_502[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_502
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_503[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_503
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_504[54] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_504
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_24_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_24_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_0(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_484, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_1(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_485, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_2(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_486, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_3(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_487, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_4(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_488, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_5(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_489, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_6(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_490, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_7(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_491, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_8(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_492, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_9(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_493, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_10(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_494, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_11(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_495, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_12(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_496, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_13(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_497, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_14(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_498, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_15(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_499, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_16(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_500, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_17(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_501, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_18(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_502, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_19(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_503, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_24_tracks_fields_20(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_504, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_24 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_24.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_24_fields_0(egg_golem_eggman_basic_models_and_motions_motion_24_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_505[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_505
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_506[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_506
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_507[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_507
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_508[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_508
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_509[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_509
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_510[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_510
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_511[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_511
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_512[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_512
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_513[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_513
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_514[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_514
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_515[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_515
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_516[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_516
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_517[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_517
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_518[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_518
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_519[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_519
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_520[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_520
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_521[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_521
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_522[19] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_522
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_523[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_523
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_524[17] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_524
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_525[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_525
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_25_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_25_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_0(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_505, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_1(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_506, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_2(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_507, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_3(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_508, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_4(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_509, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_5(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_510, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_6(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_511, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_7(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_512, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_8(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_513, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_9(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_514, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_10(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_515, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_11(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_516, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_12(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_517, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_13(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_518, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_14(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_519, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_15(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_520, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_16(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_521, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_17(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_522, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_18(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_523, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_19(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_524, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_25_tracks_fields_20(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_525, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_25 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_25.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_25_fields_0(egg_golem_eggman_basic_models_and_motions_motion_25_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_526[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_526
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_527[40] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_527
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_528[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_528
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_529[41] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_529
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_530[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_530
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_531[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_531
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_532[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_532
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_533[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_533
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_534[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_534
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_535[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_535
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_536[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_536
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_537[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_537
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_538[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_538
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_539[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_539
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_540[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_540
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_541[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_541
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_542[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_542
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_543[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_543
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_544[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_544
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_545[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_545
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_546[46] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_546
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_26_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_26_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_0(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_526, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_1(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_527, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_2(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_528, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_3(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_529, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_4(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_530, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_5(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_531, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_6(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_532, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_7(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_533, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_8(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_534, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_9(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_535, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_10(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_536, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_11(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_537, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_12(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_538, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_13(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_539, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_14(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_540, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_15(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_541, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_16(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_542, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_17(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_543, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_18(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_544, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_19(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_545, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_26_tracks_fields_20(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_546, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_26 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_26.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_26_fields_0(egg_golem_eggman_basic_models_and_motions_motion_26_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_547[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_547
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_548[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_548
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_549[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_549
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_550[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_550
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_551[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_551
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_552[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_552
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_553[19] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_553
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_554[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_554
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_555[22] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_555
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_556[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_556
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_557[16] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_557
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_558[16] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_558
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_559[17] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_559
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_560[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_560
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_561[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_561
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_562[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_562
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_563[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_563
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_564[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_564
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_565[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_565
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_566[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_566
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_567[23] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_567
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_27_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_27_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_0(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_547, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_1(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_548, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_2(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_549, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_3(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_550, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_4(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_551, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_5(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_552, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_6(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_553, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_7(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_554, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_8(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_555, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_9(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_556, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_10(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_557, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_11(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_558, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_12(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_559, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_13(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_560, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_14(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_561, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_15(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_562, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_16(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_563, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_17(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_564, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_18(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_565, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_19(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_566, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_27_tracks_fields_20(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_567, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_27 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_27.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_27_fields_0(egg_golem_eggman_basic_models_and_motions_motion_27_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_568[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_568
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_569[19] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_569
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_570[28] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_570
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_571[29] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_571
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_572[2] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_572
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_573[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_573
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_574[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_574
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_575[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_575
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_576[29] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_576
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_577[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_577
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_578[28] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_578
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_579[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_579
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_580[29] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_580
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_581[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_581
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_582[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_582
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_583[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_583
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_584[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_584
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_585[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_585
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_586[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_586
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_587[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_587
+};
+
+NJS_MKEY_A egg_golem_eggman_basic_models_and_motions_angle_keys_588[30] = {
+ASSET_egg_golem_eggman_basic_models_and_motions_angle_keys_588
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_28_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_28_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_0(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_568, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_1(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_569, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_2(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_570, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_3(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_571, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_4(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_572, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_5(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_573, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_6(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_574, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_7(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_575, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_8(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_576, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_9(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_577, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_10(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_578, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_11(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_579, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_12(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_580, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_13(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_581, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_14(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_582, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_15(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_583, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_16(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_584, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_17(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_585, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_18(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_586, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_19(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_587, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_28_tracks_fields_20(NULL, egg_golem_eggman_basic_models_and_motions_angle_keys_588, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_28 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_28.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_28_fields_0(egg_golem_eggman_basic_models_and_motions_motion_28_tracks)
+};
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_1[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_2[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_3[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_4[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_5[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_6[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_7[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_8[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_9[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_10[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_11[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_12[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_13[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_14[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_15[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_16[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_17[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_18[19];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_19[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_20[17];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_21[23];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_29_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_29;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_22[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_23[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_24[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_25[41];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_26[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_27[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_28[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_29[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_30[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_31[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_32[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_33[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_34[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_35[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_36[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_37[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_38[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_39[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_40[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_41[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_42[46];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_30_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_30;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_43[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_44[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_45[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_46[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_47[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_48[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_49[19];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_50[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_51[20];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_52[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_53[16];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_54[16];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_55[17];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_56[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_57[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_58[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_59[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_60[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_61[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_62[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_63[23];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_31_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_31;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_64[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_65[19];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_66[28];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_67[29];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_68[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_69[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_70[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_71[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_72[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_73[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_74[28];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_75[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_76[29];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_77[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_78[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_79[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_80[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_81[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_82[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_83[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_84[30];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_32_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_32;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_85[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_86[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_87[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_88[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_89[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_90[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_91[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_92[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_93[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_94[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_95[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_96[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_97[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_98[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_99[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_100[19];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_101[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_102[19];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_103[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_104[17];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_105[23];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_33_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_33;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_106[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_107[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_108[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_109[41];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_110[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_111[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_112[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_113[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_114[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_115[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_116[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_117[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_118[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_119[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_120[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_121[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_122[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_123[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_124[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_125[46];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_126[46];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_34_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_34;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_127[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_128[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_129[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_130[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_131[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_132[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_133[19];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_134[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_135[18];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_136[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_137[16];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_138[16];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_139[17];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_140[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_141[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_142[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_143[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_144[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_145[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_146[23];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_147[23];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_35_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_35;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_148[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_149[19];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_150[28];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_151[29];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_152[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_153[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_154[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_155[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_156[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_157[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_158[28];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_159[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_160[29];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_161[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_162[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_163[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_164[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_165[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_166[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_167[30];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_168[30];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_36_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_36;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_169[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_170[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_171[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_172[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_173[26];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_174[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_175[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_176[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_177[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_178[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_179[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_180[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_181[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_182[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_183[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_184[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_185[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_186[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_187[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_188[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_189[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_37_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_37;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_190[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_191[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_192[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_193[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_194[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_195[45];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_196[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_197[139];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_198[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_199[85];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_200[87];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_201[104];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_202[92];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_203[74];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_204[94];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_205[117];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_206[42];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_207[99];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_208[21];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_209[13];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_210[116];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_38_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_38;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_211[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_212[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_213[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_214[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_215[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_216[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_217[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_218[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_219[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_220[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_221[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_222[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_223[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_224[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_225[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_226[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_227[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_228[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_229[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_230[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_231[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_39_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_39;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_232[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_233[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_234[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_235[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_236[26];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_237[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_238[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_239[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_240[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_241[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_242[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_243[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_244[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_245[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_246[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_247[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_248[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_249[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_250[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_251[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_252[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_40_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_40;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_253[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_254[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_255[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_256[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_257[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_258[45];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_259[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_260[139];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_261[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_262[85];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_263[87];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_264[104];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_265[92];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_266[67];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_267[94];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_268[124];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_269[42];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_270[99];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_271[21];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_272[13];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_273[116];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_41_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_41;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_274[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_275[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_276[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_277[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_278[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_279[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_280[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_281[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_282[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_283[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_284[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_285[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_286[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_287[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_288[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_289[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_290[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_291[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_292[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_293[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_294[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_42_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_42;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_295[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_296[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_297[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_298[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_299[26];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_300[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_301[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_302[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_303[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_304[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_305[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_306[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_307[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_308[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_309[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_310[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_311[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_312[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_313[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_314[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_315[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_43_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_43;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_316[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_317[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_318[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_319[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_320[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_321[45];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_322[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_323[139];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_324[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_325[85];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_326[87];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_327[104];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_328[92];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_329[74];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_330[94];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_331[137];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_332[42];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_333[99];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_334[21];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_335[13];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_336[116];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_44_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_44;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_337[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_338[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_339[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_340[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_341[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_342[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_343[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_344[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_345[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_346[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_347[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_348[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_349[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_350[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_351[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_352[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_353[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_354[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_355[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_356[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_357[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_45_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_45;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_358[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_359[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_360[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_361[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_362[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_363[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_364[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_365[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_366[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_367[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_368[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_369[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_370[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_371[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_372[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_373[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_374[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_375[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_376[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_377[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_378[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_46_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_46;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_379[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_380[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_381[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_382[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_383[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_384[73];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_385[129];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_386[135];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_387[140];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_388[122];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_389[33];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_390[131];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_391[135];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_392[73];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_393[104];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_394[136];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_395[125];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_396[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_397[115];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_398[123];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_399[33];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_47_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_47;
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_400[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_401[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_402[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_403[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_404[2];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_405[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_406[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_407[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_408[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_409[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_410[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_411[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_412[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_413[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_414[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_415[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_416[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_417[34];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_418[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_419[40];
+extern NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_420[12];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_48_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_48;
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_1[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_1
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_2[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_2
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_3[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_3
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_4[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_4
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_5[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_5
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_6[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_6
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_7[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_7
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_8[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_8
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_9[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_9
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_10[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_10
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_11[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_11
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_12[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_12
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_13[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_13
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_14[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_14
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_15[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_15
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_16[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_16
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_17[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_17
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_18[19] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_18
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_19[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_19
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_20[17] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_20
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_21[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_21
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_29_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_29_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_1, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_2, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_3, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_4, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_5, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_6, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_7, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_8, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_9, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_10, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_11, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_12, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_13, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_14, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_15, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_16, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_17, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_18, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_19, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_20, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_29_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_21, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_29 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_29.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_29_fields_0(egg_golem_eggman_basic_models_and_motions_motion_29_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_22[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_22
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_23[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_23
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_24[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_24
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_25[41] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_25
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_26[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_26
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_27[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_27
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_28[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_28
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_29[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_29
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_30[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_30
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_31[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_31
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_32[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_32
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_33[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_33
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_34[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_34
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_35[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_35
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_36[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_36
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_37[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_37
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_38[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_38
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_39[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_39
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_40[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_40
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_41[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_41
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_42[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_42
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_30_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_30_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_22, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_23, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_24, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_25, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_26, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_27, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_28, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_29, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_30, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_31, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_32, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_33, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_34, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_35, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_36, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_37, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_38, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_39, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_40, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_41, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_30_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_42, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_30 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_30.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_30_fields_0(egg_golem_eggman_basic_models_and_motions_motion_30_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_43[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_43
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_44[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_44
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_45[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_45
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_46[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_46
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_47[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_47
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_48[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_48
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_49[19] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_49
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_50[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_50
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_51[20] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_51
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_52[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_52
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_53[16] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_53
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_54[16] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_54
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_55[17] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_55
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_56[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_56
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_57[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_57
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_58[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_58
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_59[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_59
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_60[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_60
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_61[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_61
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_62[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_62
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_63[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_63
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_31_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_31_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_43, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_44, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_45, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_46, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_47, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_48, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_49, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_50, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_51, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_52, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_53, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_54, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_55, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_56, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_57, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_58, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_59, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_60, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_61, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_62, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_31_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_63, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_31 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_31.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_31_fields_0(egg_golem_eggman_basic_models_and_motions_motion_31_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_64[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_64
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_65[19] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_65
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_66[28] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_66
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_67[29] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_67
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_68[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_68
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_69[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_69
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_70[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_70
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_71[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_71
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_72[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_72
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_73[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_73
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_74[28] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_74
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_75[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_75
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_76[29] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_76
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_77[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_77
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_78[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_78
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_79[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_79
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_80[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_80
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_81[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_81
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_82[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_82
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_83[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_83
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_84[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_84
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_32_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_32_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_64, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_65, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_66, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_67, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_68, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_69, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_70, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_71, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_72, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_73, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_74, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_75, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_76, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_77, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_78, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_79, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_80, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_81, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_82, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_83, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_32_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_84, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_32 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_32.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_32_fields_0(egg_golem_eggman_basic_models_and_motions_motion_32_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_85[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_85
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_86[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_86
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_87[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_87
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_88[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_88
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_89[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_89
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_90[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_90
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_91[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_91
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_92[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_92
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_93[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_93
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_94[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_94
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_95[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_95
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_96[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_96
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_97[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_97
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_98[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_98
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_99[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_99
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_100[19] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_100
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_101[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_101
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_102[19] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_102
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_103[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_103
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_104[17] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_104
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_105[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_105
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_33_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_33_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_85, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_86, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_87, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_88, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_89, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_90, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_91, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_92, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_93, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_94, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_95, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_96, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_97, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_98, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_99, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_100, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_101, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_102, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_103, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_104, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_33_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_105, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_33 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_33.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_33_fields_0(egg_golem_eggman_basic_models_and_motions_motion_33_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_106[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_106
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_107[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_107
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_108[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_108
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_109[41] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_109
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_110[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_110
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_111[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_111
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_112[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_112
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_113[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_113
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_114[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_114
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_115[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_115
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_116[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_116
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_117[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_117
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_118[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_118
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_119[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_119
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_120[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_120
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_121[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_121
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_122[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_122
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_123[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_123
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_124[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_124
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_125[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_125
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_126[46] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_126
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_34_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_34_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_106, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_107, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_108, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_109, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_110, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_111, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_112, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_113, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_114, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_115, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_116, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_117, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_118, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_119, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_120, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_121, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_122, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_123, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_124, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_125, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_34_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_126, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_34 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_34.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_34_fields_0(egg_golem_eggman_basic_models_and_motions_motion_34_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_127[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_127
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_128[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_128
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_129[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_129
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_130[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_130
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_131[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_131
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_132[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_132
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_133[19] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_133
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_134[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_134
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_135[18] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_135
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_136[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_136
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_137[16] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_137
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_138[16] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_138
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_139[17] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_139
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_140[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_140
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_141[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_141
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_142[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_142
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_143[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_143
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_144[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_144
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_145[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_145
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_146[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_146
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_147[23] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_147
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_35_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_35_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_127, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_128, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_129, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_130, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_131, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_132, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_133, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_134, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_135, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_136, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_137, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_138, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_139, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_140, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_141, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_142, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_143, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_144, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_145, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_146, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_35_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_147, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_35 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_35.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_35_fields_0(egg_golem_eggman_basic_models_and_motions_motion_35_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_148[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_148
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_149[19] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_149
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_150[28] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_150
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_151[29] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_151
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_152[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_152
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_153[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_153
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_154[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_154
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_155[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_155
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_156[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_156
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_157[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_157
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_158[28] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_158
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_159[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_159
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_160[29] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_160
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_161[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_161
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_162[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_162
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_163[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_163
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_164[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_164
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_165[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_165
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_166[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_166
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_167[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_167
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_168[30] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_168
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_36_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_36_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_148, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_149, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_150, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_151, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_152, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_153, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_154, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_155, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_156, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_157, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_158, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_159, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_160, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_161, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_162, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_163, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_164, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_165, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_166, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_167, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_36_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_168, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_36 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_36.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_36_fields_0(egg_golem_eggman_basic_models_and_motions_motion_36_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_169[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_169
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_170[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_170
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_171[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_171
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_172[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_172
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_173[26] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_173
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_174[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_174
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_175[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_175
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_176[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_176
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_177[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_177
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_178[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_178
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_179[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_179
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_180[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_180
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_181[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_181
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_182[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_182
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_183[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_183
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_184[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_184
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_185[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_185
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_186[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_186
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_187[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_187
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_188[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_188
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_189[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_189
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_37_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_37_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_169, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_170, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_171, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_172, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_173, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_174, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_175, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_176, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_177, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_178, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_179, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_180, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_181, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_182, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_183, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_184, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_185, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_186, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_187, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_188, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_37_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_189, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_37 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_37.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_37_fields_0(egg_golem_eggman_basic_models_and_motions_motion_37_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_190[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_190
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_191[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_191
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_192[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_192
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_193[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_193
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_194[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_194
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_195[45] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_195
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_196[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_196
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_197[139] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_197
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_198[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_198
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_199[85] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_199
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_200[87] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_200
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_201[104] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_201
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_202[92] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_202
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_203[74] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_203
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_204[94] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_204
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_205[117] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_205
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_206[42] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_206
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_207[99] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_207
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_208[21] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_208
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_209[13] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_209
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_210[116] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_210
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_38_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_38_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_190, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_191, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_192, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_193, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_194, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_195, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_196, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_197, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_198, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_199, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_200, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_201, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_202, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_203, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_204, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_205, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_206, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_207, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_208, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_209, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_38_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_210, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_38 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_38.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_38_fields_0(egg_golem_eggman_basic_models_and_motions_motion_38_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_211[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_211
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_212[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_212
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_213[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_213
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_214[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_214
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_215[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_215
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_216[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_216
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_217[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_217
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_218[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_218
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_219[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_219
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_220[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_220
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_221[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_221
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_222[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_222
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_223[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_223
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_224[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_224
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_225[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_225
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_226[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_226
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_227[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_227
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_228[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_228
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_229[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_229
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_230[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_230
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_231[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_231
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_39_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_39_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_211, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_212, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_213, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_214, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_215, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_216, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_217, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_218, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_219, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_220, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_221, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_222, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_223, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_224, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_225, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_226, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_227, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_228, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_229, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_230, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_39_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_231, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_39 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_39.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_39_fields_0(egg_golem_eggman_basic_models_and_motions_motion_39_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_232[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_232
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_233[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_233
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_234[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_234
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_235[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_235
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_236[26] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_236
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_237[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_237
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_238[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_238
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_239[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_239
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_240[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_240
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_241[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_241
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_242[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_242
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_243[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_243
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_244[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_244
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_245[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_245
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_246[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_246
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_247[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_247
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_248[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_248
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_249[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_249
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_250[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_250
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_251[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_251
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_252[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_252
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_40_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_40_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_232, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_233, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_234, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_235, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_236, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_237, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_238, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_239, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_240, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_241, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_242, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_243, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_244, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_245, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_246, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_247, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_248, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_249, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_250, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_251, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_40_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_252, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_40 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_40.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_40_fields_0(egg_golem_eggman_basic_models_and_motions_motion_40_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_253[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_253
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_254[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_254
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_255[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_255
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_256[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_256
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_257[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_257
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_258[45] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_258
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_259[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_259
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_260[139] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_260
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_261[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_261
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_262[85] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_262
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_263[87] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_263
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_264[104] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_264
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_265[92] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_265
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_266[67] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_266
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_267[94] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_267
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_268[124] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_268
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_269[42] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_269
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_270[99] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_270
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_271[21] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_271
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_272[13] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_272
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_273[116] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_273
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_41_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_41_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_253, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_254, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_255, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_256, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_257, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_258, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_259, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_260, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_261, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_262, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_263, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_264, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_265, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_266, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_267, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_268, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_269, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_270, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_271, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_272, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_41_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_273, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_41 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_41.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_41_fields_0(egg_golem_eggman_basic_models_and_motions_motion_41_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_274[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_274
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_275[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_275
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_276[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_276
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_277[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_277
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_278[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_278
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_279[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_279
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_280[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_280
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_281[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_281
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_282[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_282
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_283[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_283
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_284[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_284
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_285[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_285
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_286[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_286
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_287[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_287
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_288[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_288
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_289[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_289
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_290[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_290
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_291[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_291
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_292[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_292
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_293[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_293
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_294[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_294
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_42_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_42_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_274, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_275, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_276, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_277, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_278, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_279, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_280, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_281, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_282, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_283, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_284, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_285, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_286, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_287, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_288, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_289, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_290, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_291, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_292, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_293, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_42_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_294, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_42 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_42.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_42_fields_0(egg_golem_eggman_basic_models_and_motions_motion_42_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_295[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_295
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_296[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_296
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_297[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_297
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_298[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_298
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_299[26] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_299
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_300[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_300
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_301[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_301
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_302[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_302
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_303[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_303
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_304[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_304
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_305[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_305
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_306[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_306
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_307[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_307
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_308[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_308
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_309[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_309
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_310[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_310
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_311[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_311
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_312[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_312
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_313[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_313
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_314[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_314
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_315[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_315
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_43_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_43_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_295, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_296, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_297, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_298, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_299, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_300, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_301, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_302, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_303, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_304, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_305, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_306, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_307, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_308, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_309, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_310, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_311, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_312, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_313, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_314, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_43_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_315, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_43 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_43.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_43_fields_0(egg_golem_eggman_basic_models_and_motions_motion_43_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_316[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_316
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_317[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_317
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_318[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_318
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_319[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_319
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_320[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_320
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_321[45] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_321
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_322[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_322
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_323[139] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_323
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_324[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_324
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_325[85] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_325
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_326[87] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_326
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_327[104] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_327
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_328[92] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_328
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_329[74] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_329
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_330[94] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_330
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_331[137] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_331
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_332[42] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_332
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_333[99] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_333
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_334[21] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_334
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_335[13] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_335
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_336[116] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_336
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_44_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_44_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_316, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_317, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_318, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_319, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_320, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_321, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_322, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_323, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_324, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_325, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_326, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_327, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_328, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_329, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_330, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_331, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_332, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_333, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_334, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_335, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_44_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_336, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_44 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_44.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_44_fields_0(egg_golem_eggman_basic_models_and_motions_motion_44_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_337[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_337
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_338[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_338
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_339[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_339
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_340[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_340
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_341[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_341
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_342[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_342
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_343[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_343
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_344[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_344
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_345[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_345
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_346[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_346
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_347[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_347
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_348[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_348
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_349[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_349
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_350[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_350
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_351[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_351
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_352[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_352
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_353[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_353
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_354[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_354
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_355[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_355
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_356[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_356
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_357[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_357
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_45_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_45_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_337, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_338, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_339, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_340, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_341, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_342, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_343, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_344, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_345, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_346, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_347, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_348, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_349, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_350, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_351, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_352, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_353, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_354, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_355, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_356, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_45_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_357, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_45 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_45.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_45_fields_0(egg_golem_eggman_basic_models_and_motions_motion_45_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_358[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_358
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_359[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_359
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_360[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_360
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_361[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_361
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_362[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_362
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_363[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_363
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_364[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_364
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_365[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_365
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_366[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_366
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_367[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_367
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_368[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_368
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_369[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_369
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_370[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_370
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_371[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_371
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_372[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_372
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_373[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_373
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_374[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_374
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_375[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_375
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_376[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_376
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_377[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_377
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_378[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_378
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_46_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_46_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_358, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_359, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_360, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_361, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_362, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_363, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_364, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_365, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_366, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_367, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_368, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_369, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_370, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_371, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_372, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_373, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_374, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_375, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_376, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_377, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_46_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_378, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_46 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_46.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_46_fields_0(egg_golem_eggman_basic_models_and_motions_motion_46_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_379[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_379
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_380[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_380
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_381[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_381
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_382[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_382
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_383[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_383
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_384[73] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_384
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_385[129] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_385
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_386[135] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_386
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_387[140] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_387
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_388[122] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_388
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_389[33] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_389
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_390[131] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_390
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_391[135] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_391
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_392[73] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_392
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_393[104] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_393
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_394[136] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_394
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_395[125] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_395
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_396[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_396
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_397[115] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_397
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_398[123] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_398
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_399[33] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_399
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_47_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_47_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_379, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_380, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_381, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_382, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_383, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_384, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_385, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_386, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_387, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_388, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_389, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_390, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_391, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_392, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_393, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_394, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_395, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_396, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_397, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_398, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_47_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_399, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_47 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_47.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_47_fields_0(egg_golem_eggman_basic_models_and_motions_motion_47_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_400[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_400
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_401[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_401
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_402[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_402
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_403[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_403
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_404[2] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_404
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_405[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_405
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_406[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_406
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_407[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_407
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_408[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_408
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_409[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_409
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_410[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_410
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_411[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_411
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_412[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_412
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_413[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_413
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_414[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_414
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_415[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_415
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_416[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_416
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_417[34] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_417
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_418[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_418
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_419[40] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_419
+};
+
+NJS_MKEY_A egg_golem_eggman_twenty_rotation_motions_angle_keys_420[12] = {
+ASSET_egg_golem_eggman_twenty_rotation_motions_angle_keys_420
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_48_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_48_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_0(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_400, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_1(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_401, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_2(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_402, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_3(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_403, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_4(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_404, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_5(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_405, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_6(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_406, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_7(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_407, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_8(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_408, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_9(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_409, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_10(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_410, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_11(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_411, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_12(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_412, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_13(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_413, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_14(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_414, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_15(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_415, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_16(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_416, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_17(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_417, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_18(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_418, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_19(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_419, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_48_tracks_fields_20(NULL, egg_golem_eggman_twenty_rotation_motions_angle_keys_420, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_48 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_48.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_48_fields_0(egg_golem_eggman_basic_models_and_motions_motion_48_tracks)
+};
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_1[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_2[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_3[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_4[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_5[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_6[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_7[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_8[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_9[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_10[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_11[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_12[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_13[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_14[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_15[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_16[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_17[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_18[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_19[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_20[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_21[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_49_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_49;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_22[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_23[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_24[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_25[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_26[140];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_27[73];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_28[129];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_29[135];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_30[126];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_31[122];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_32[33];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_33[81];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_34[135];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_35[65];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_36[104];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_37[140];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_38[125];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_39[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_40[115];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_41[123];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_42[33];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_50_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_50;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_43[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_44[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_45[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_46[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_47[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_48[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_49[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_50[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_51[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_52[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_53[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_54[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_55[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_56[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_57[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_58[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_59[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_60[34];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_61[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_62[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_63[12];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_51_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_51;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_64[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_65[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_66[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_67[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_68[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_69[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_70[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_71[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_72[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_73[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_74[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_75[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_76[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_77[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_78[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_79[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_80[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_81[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_82[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_83[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_84[40];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_52_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_52;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_85[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_86[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_87[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_88[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_89[140];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_90[73];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_91[138];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_92[135];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_93[137];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_94[122];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_95[33];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_96[139];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_97[136];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_98[63];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_99[104];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_100[133];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_101[125];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_102[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_103[115];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_104[123];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_105[33];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_53_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_53;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_106[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_107[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_108[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_109[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_110[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_111[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_112[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_113[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_114[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_115[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_116[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_117[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_118[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_119[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_120[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_121[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_122[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_123[34];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_124[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_125[40];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_126[12];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_54_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_54;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_127[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_128[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_129[8];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_130[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_131[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_132[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_133[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_134[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_135[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_136[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_137[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_138[9];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_139[9];
+extern NJS_MDATA2 egg_golem_eggman_basic_models_and_motions_motion_55_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_55;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_140[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_141[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_142[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_143[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_144[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_145[112];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_146[113];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_147[118];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_148[82];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_149[84];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_150[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_151[101];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_152[59];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_153[128];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_154[114];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_155[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_156[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_157[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_158[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_159[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_160[124];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_56_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_56;
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_161[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_162[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_163[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_164[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_165[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_166[101];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_167[113];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_168[113];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_169[56];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_170[87];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_171[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_172[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_173[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_174[116];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_175[115];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_176[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_177[67];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_178[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_179[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_180[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_181[103];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_57_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_57;
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_1[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_182[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_2[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_183[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_3[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_184[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_4[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_185[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_5[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_186[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_6[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_187[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_7[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_188[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_8[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_189[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_9[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_190[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_10[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_191[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_11[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_192[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_12[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_193[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_13[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_194[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_14[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_195[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_15[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_196[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_16[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_197[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_17[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_198[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_18[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_199[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_19[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_200[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_20[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_201[2];
+extern NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_21[2];
+extern NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_202[2];
+extern NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_58_tracks[21];
+extern NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_58;
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_1[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_1
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_2[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_2
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_3[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_3
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_4[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_4
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_5[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_5
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_6[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_6
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_7[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_7
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_8[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_8
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_9[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_9
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_10[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_10
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_11[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_11
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_12[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_12
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_13[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_13
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_14[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_14
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_15[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_15
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_16[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_16
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_17[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_17
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_18[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_18
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_19[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_19
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_20[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_20
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_21[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_21
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_49_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_49_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_1, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_2, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_3, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_4, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_5, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_6, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_7, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_8, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_9, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_10, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_11, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_12, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_13, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_14, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_15, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_16, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_17, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_18, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_19, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_20, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_49_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_21, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_49 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_49.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_49_fields_0(egg_golem_eggman_basic_models_and_motions_motion_49_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_22[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_22
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_23[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_23
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_24[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_24
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_25[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_25
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_26[140] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_26
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_27[73] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_27
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_28[129] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_28
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_29[135] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_29
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_30[126] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_30
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_31[122] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_31
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_32[33] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_32
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_33[81] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_33
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_34[135] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_34
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_35[65] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_35
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_36[104] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_36
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_37[140] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_37
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_38[125] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_38
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_39[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_39
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_40[115] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_40
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_41[123] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_41
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_42[33] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_42
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_50_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_50_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_22, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_23, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_24, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_25, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_26, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_27, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_28, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_29, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_30, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_31, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_32, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_33, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_34, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_35, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_36, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_37, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_38, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_39, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_40, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_41, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_50_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_42, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_50 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_50.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_50_fields_0(egg_golem_eggman_basic_models_and_motions_motion_50_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_43[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_43
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_44[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_44
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_45[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_45
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_46[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_46
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_47[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_47
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_48[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_48
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_49[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_49
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_50[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_50
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_51[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_51
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_52[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_52
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_53[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_53
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_54[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_54
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_55[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_55
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_56[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_56
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_57[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_57
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_58[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_58
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_59[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_59
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_60[34] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_60
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_61[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_61
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_62[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_62
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_63[12] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_63
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_51_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_51_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_43, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_44, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_45, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_46, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_47, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_48, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_49, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_50, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_51, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_52, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_53, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_54, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_55, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_56, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_57, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_58, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_59, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_60, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_61, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_62, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_51_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_63, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_51 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_51.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_51_fields_0(egg_golem_eggman_basic_models_and_motions_motion_51_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_64[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_64
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_65[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_65
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_66[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_66
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_67[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_67
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_68[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_68
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_69[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_69
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_70[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_70
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_71[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_71
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_72[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_72
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_73[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_73
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_74[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_74
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_75[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_75
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_76[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_76
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_77[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_77
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_78[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_78
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_79[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_79
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_80[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_80
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_81[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_81
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_82[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_82
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_83[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_83
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_84[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_84
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_52_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_52_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_64, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_65, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_66, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_67, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_68, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_69, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_70, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_71, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_72, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_73, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_74, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_75, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_76, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_77, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_78, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_79, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_80, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_81, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_82, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_83, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_52_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_84, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_52 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_52.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_52_fields_0(egg_golem_eggman_basic_models_and_motions_motion_52_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_85[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_85
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_86[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_86
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_87[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_87
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_88[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_88
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_89[140] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_89
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_90[73] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_90
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_91[138] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_91
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_92[135] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_92
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_93[137] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_93
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_94[122] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_94
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_95[33] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_95
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_96[139] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_96
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_97[136] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_97
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_98[63] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_98
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_99[104] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_99
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_100[133] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_100
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_101[125] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_101
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_102[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_102
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_103[115] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_103
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_104[123] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_104
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_105[33] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_105
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_53_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_53_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_85, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_86, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_87, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_88, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_89, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_90, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_91, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_92, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_93, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_94, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_95, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_96, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_97, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_98, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_99, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_100, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_101, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_102, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_103, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_104, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_53_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_105, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_53 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_53.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_53_fields_0(egg_golem_eggman_basic_models_and_motions_motion_53_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_106[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_106
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_107[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_107
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_108[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_108
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_109[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_109
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_110[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_110
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_111[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_111
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_112[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_112
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_113[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_113
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_114[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_114
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_115[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_115
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_116[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_116
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_117[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_117
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_118[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_118
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_119[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_119
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_120[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_120
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_121[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_121
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_122[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_122
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_123[34] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_123
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_124[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_124
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_125[40] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_125
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_126[12] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_126
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_54_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_54_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_106, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_107, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_108, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_109, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_110, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_111, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_112, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_113, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_114, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_115, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_116, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_117, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_118, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_119, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_120, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_121, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_122, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_123, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_124, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_125, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_54_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_126, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_54 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_54.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_54_fields_0(egg_golem_eggman_basic_models_and_motions_motion_54_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_127[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_127
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_128[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_128
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_129[8] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_129
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_130[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_130
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_131[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_131
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_132[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_132
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_133[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_133
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_134[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_134
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_135[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_135
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_136[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_136
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_137[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_137
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_138[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_138
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_139[9] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_139
+};
+
+NJS_MDATA2 egg_golem_eggman_basic_models_and_motions_motion_55_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_55_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_0(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_1(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_2(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_3(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_4(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_127) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_128) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_129) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_130) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_131) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_10(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_11(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_132) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_133) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_134) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_135) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_136) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_17(NULL, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_137) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_138) },
+    { egg_golem_eggman_basic_models_and_motions_motion_55_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_139) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_55 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_55.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_55_fields_0(egg_golem_eggman_basic_models_and_motions_motion_55_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_140[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_140
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_141[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_141
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_142[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_142
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_143[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_143
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_144[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_144
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_145[112] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_145
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_146[113] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_146
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_147[118] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_147
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_148[82] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_148
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_149[84] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_149
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_150[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_150
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_151[101] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_151
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_152[59] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_152
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_153[128] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_153
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_154[114] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_154
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_155[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_155
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_156[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_156
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_157[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_157
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_158[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_158
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_159[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_159
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_160[124] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_160
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_56_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_56_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_140, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_141, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_142, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_143, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_144, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_145, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_146, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_147, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_148, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_149, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_150, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_151, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_152, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_153, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_154, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_155, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_156, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_157, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_158, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_159, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_56_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_160, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_56 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_56.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_56_fields_0(egg_golem_eggman_basic_models_and_motions_motion_56_tracks)
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_161[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_161
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_162[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_162
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_163[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_163
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_164[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_164
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_165[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_165
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_166[101] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_166
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_167[113] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_167
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_168[113] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_168
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_169[56] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_169
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_170[87] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_170
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_171[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_171
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_172[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_172
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_173[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_173
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_174[116] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_174
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_175[115] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_175
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_176[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_176
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_177[67] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_177
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_178[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_178
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_179[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_179
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_180[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_180
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_181[103] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_181
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_57_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_57_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_0(NULL, egg_golem_eggman_ten_motions_angle_keys_161, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_1(NULL, egg_golem_eggman_ten_motions_angle_keys_162, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_2(NULL, egg_golem_eggman_ten_motions_angle_keys_163, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_3(NULL, egg_golem_eggman_ten_motions_angle_keys_164, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_4(NULL, egg_golem_eggman_ten_motions_angle_keys_165, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_5(NULL, egg_golem_eggman_ten_motions_angle_keys_166, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_6(NULL, egg_golem_eggman_ten_motions_angle_keys_167, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_7(NULL, egg_golem_eggman_ten_motions_angle_keys_168, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_8(NULL, egg_golem_eggman_ten_motions_angle_keys_169, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_9(NULL, egg_golem_eggman_ten_motions_angle_keys_170, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_10(NULL, egg_golem_eggman_ten_motions_angle_keys_171, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_11(NULL, egg_golem_eggman_ten_motions_angle_keys_172, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_12(NULL, egg_golem_eggman_ten_motions_angle_keys_173, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_13(NULL, egg_golem_eggman_ten_motions_angle_keys_174, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_14(NULL, egg_golem_eggman_ten_motions_angle_keys_175, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_15(NULL, egg_golem_eggman_ten_motions_angle_keys_176, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_16(NULL, egg_golem_eggman_ten_motions_angle_keys_177, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_17(NULL, egg_golem_eggman_ten_motions_angle_keys_178, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_18(NULL, egg_golem_eggman_ten_motions_angle_keys_179, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_19(NULL, egg_golem_eggman_ten_motions_angle_keys_180, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_57_tracks_fields_20(NULL, egg_golem_eggman_ten_motions_angle_keys_181, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_57 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_57.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_57_fields_0(egg_golem_eggman_basic_models_and_motions_motion_57_tracks)
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_1[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_1
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_182[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_182
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_2[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_2
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_183[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_183
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_3[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_3
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_184[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_184
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_4[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_4
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_185[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_185
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_5[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_5
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_186[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_186
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_6[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_6
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_187[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_187
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_7[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_7
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_188[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_188
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_8[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_8
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_189[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_189
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_9[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_9
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_190[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_190
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_10[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_10
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_191[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_191
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_11[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_11
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_192[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_192
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_12[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_12
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_193[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_193
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_13[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_13
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_194[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_194
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_14[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_14
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_195[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_195
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_15[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_15
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_196[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_196
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_16[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_16
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_197[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_197
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_17[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_17
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_198[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_198
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_18[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_18
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_199[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_199
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_19[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_19
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_200[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_200
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_20[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_20
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_201[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_201
+};
+
+NJS_MKEY_F egg_golem_eggman_ten_motions_float_keys_21[2] = {
+ASSET_egg_golem_eggman_ten_motions_float_keys_21
+};
+
+NJS_MKEY_A egg_golem_eggman_ten_motions_angle_keys_202[2] = {
+ASSET_egg_golem_eggman_ten_motions_angle_keys_202
+};
+
+NJS_MDATA3 egg_golem_eggman_basic_models_and_motions_motion_58_tracks[21] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_58_tracks.inc"
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_0(egg_golem_eggman_ten_motions_float_keys_1, egg_golem_eggman_ten_motions_angle_keys_182, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_1(egg_golem_eggman_ten_motions_float_keys_2, egg_golem_eggman_ten_motions_angle_keys_183, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_2(egg_golem_eggman_ten_motions_float_keys_3, egg_golem_eggman_ten_motions_angle_keys_184, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_3(egg_golem_eggman_ten_motions_float_keys_4, egg_golem_eggman_ten_motions_angle_keys_185, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_4(egg_golem_eggman_ten_motions_float_keys_5, egg_golem_eggman_ten_motions_angle_keys_186, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_5(egg_golem_eggman_ten_motions_float_keys_6, egg_golem_eggman_ten_motions_angle_keys_187, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_6(egg_golem_eggman_ten_motions_float_keys_7, egg_golem_eggman_ten_motions_angle_keys_188, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_7(egg_golem_eggman_ten_motions_float_keys_8, egg_golem_eggman_ten_motions_angle_keys_189, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_8(egg_golem_eggman_ten_motions_float_keys_9, egg_golem_eggman_ten_motions_angle_keys_190, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_9(egg_golem_eggman_ten_motions_float_keys_10, egg_golem_eggman_ten_motions_angle_keys_191, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_10(egg_golem_eggman_ten_motions_float_keys_11, egg_golem_eggman_ten_motions_angle_keys_192, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_11(egg_golem_eggman_ten_motions_float_keys_12, egg_golem_eggman_ten_motions_angle_keys_193, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_12(egg_golem_eggman_ten_motions_float_keys_13, egg_golem_eggman_ten_motions_angle_keys_194, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_13(egg_golem_eggman_ten_motions_float_keys_14, egg_golem_eggman_ten_motions_angle_keys_195, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_14(egg_golem_eggman_ten_motions_float_keys_15, egg_golem_eggman_ten_motions_angle_keys_196, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_15(egg_golem_eggman_ten_motions_float_keys_16, egg_golem_eggman_ten_motions_angle_keys_197, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_16(egg_golem_eggman_ten_motions_float_keys_17, egg_golem_eggman_ten_motions_angle_keys_198, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_17(egg_golem_eggman_ten_motions_float_keys_18, egg_golem_eggman_ten_motions_angle_keys_199, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_18(egg_golem_eggman_ten_motions_float_keys_19, egg_golem_eggman_ten_motions_angle_keys_200, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_19(egg_golem_eggman_ten_motions_float_keys_20, egg_golem_eggman_ten_motions_angle_keys_201, NULL) },
+    { egg_golem_eggman_basic_models_and_motions_motion_58_tracks_fields_20(egg_golem_eggman_ten_motions_float_keys_21, egg_golem_eggman_ten_motions_angle_keys_202, NULL) },
+};
+
+NJS_MOTION egg_golem_eggman_basic_models_and_motions_motion_58 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_basic_models_and_motions_motion_58.inc"
+    egg_golem_eggman_basic_models_and_motions_motion_58_fields_0(egg_golem_eggman_basic_models_and_motions_motion_58_tracks)
+};

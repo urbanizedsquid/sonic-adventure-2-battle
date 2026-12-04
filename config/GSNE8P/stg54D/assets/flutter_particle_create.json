@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pSceneVectors_01!.rodata:0x4b8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_PyramidCave2pSceneVectors_01"
+    },
+    {
+      "symbol": "PyramidCave2pSceneVectors_02!.rodata:0x4c4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_PyramidCave2pSceneVectors_02"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_golem_child_variant_model_vertices_02!.data:0xfbe7c",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_mad_space_golem_child_variant_model_vertices_02"
+    },
+    {
+      "symbol": "mad_space_golem_child_variant_model_polygons_02!.data:0xfbd8c",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_mad_space_golem_child_variant_model_polygons_02"
+    },
+    {
+      "symbol": "mad_space_golem_child_variant_model_polygons_01!.data:0xfb728",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_mad_space_golem_child_variant_model_polygons_01"
+    },
+    {
+      "symbol": "mad_space_golem_child_variant_model_vertices_01!.data:0xfb988",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_mad_space_golem_child_variant_model_vertices_01"
+    }
+  ]
+}

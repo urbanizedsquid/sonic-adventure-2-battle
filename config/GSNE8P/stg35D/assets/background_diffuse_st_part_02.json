@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_background_object_02_model_polygon_commands!.data:0x45b58",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_cannons_core_eggman_background_object_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_diffuse_stream_02_vertex_commands!.data:0x45bc4",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_cannons_core_eggman_background_diffuse_stream_02_vertex_commands"
+    }
+  ]
+}

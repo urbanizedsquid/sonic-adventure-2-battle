@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_ninja_meshes_chunk_object_6_model_polygon_list!.data:0xa4c20",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_aquatic_mine_ninja_meshes_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_vertex_list_6!.data:0xa4cdc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_aquatic_mine_ninja_meshes_vertex_list_6"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_chunk_object_1_model_polygon_list!.data:0xa29f0",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_aquatic_mine_ninja_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_chunk_object_2_model_polygon_list!.data:0xa3118",
+      "format": "asset:Sint16:457",
+      "name": "ASSET_aquatic_mine_ninja_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_chunk_object_3_model_polygon_list!.data:0xa39d0",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_aquatic_mine_ninja_meshes_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_chunk_object_4_model_polygon_list!.data:0xa3e38",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_aquatic_mine_ninja_meshes_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_chunk_object_5_model_polygon_list!.data:0xa42fc",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_aquatic_mine_ninja_meshes_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_vertex_list_1!.data:0xa2ccc",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_aquatic_mine_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_vertex_list_2!.data:0xa34ac",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_aquatic_mine_ninja_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_vertex_list_3!.data:0xa3b84",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_aquatic_mine_ninja_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_vertex_list_4!.data:0xa4060",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_ninja_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "aquatic_mine_ninja_meshes_vertex_list_5!.data:0xa472c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_aquatic_mine_ninja_meshes_vertex_list_5"
+    }
+  ]
+}

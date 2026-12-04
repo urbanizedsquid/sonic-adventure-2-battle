@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "textured_ground_enemy_collision_shapes!.data:0x968a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_textured_ground_enemy_collision_shapes"
+    },
+    {
+      "symbol": "textured_ground_enemy_e_t_emitex_name!.data:0x96a64",
+      "format": "asset:u8:11",
+      "name": "ASSET_textured_ground_enemy_e_t_emitex_name"
+    },
+    {
+      "symbol": "textured_ground_enemy_man_tex_name!.data:0x96a70",
+      "format": "asset:u8:7",
+      "name": "ASSET_textured_ground_enemy_man_tex_name"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_metal_harbor_sequence_resources_scene_camera_band_records_1!.data:0x9c848",
+      "format": "asset:Fields_R_s32_f32_f32_u32_u32_R_f32_f32_f32_E_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_metal_harbor_metal_harbor_sequence_resources_scene_camera_band_records_1"
+    },
+    {
+      "symbol": "metal_harbor_metal_harbor_sequence_resources_scene_camera_band_records_2!.data:0x9c8f8",
+      "format": "asset:Fields_R_s32_f32_f32_u32_u32_R_f32_f32_f32_E_R_f32_f32_f32_E_E:1",
+      "name": "ASSET_metal_harbor_metal_harbor_sequence_resources_scene_camera_band_records_2"
+    },
+    {
+      "symbol": "metal_harbor_m_harb1_adx_filename_1!.data:0x9c92c",
+      "format": "asset:u8:12",
+      "name": "ASSET_metal_harbor_m_harb1_adx_filename_1"
+    },
+    {
+      "symbol": "metal_harbor_metal_harbor_sequence_resources_signed_words!.data:0x9c840",
+      "format": "asset:s32",
+      "name": "ASSET_metal_harbor_metal_harbor_sequence_resources_signed_words"
+    },
+    {
+      "symbol": "metal_harbor_missile_particle_floor_minimum!.data:0x9c928",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C928"
+    },
+    {
+      "symbol": "metal_harbor_keyed_camera_center_height_offset!.data:0x9c924",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C924"
+    },
+    {
+      "symbol": "metal_harbor_orbit_camera_target_height_step!.data:0x9c844",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C844"
+    },
+    {
+      "symbol": "metal_harbor_metal_harbor_sequence_resources_vectors_1!.data:0x9c828",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_metal_harbor_metal_harbor_sequence_resources_vectors_1"
+    },
+    {
+      "symbol": "metal_harbor_metal_harbor_sequence_resources_vectors_2!.data:0x9c834",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_metal_harbor_metal_harbor_sequence_resources_vectors_2"
+    }
+  ]
+}

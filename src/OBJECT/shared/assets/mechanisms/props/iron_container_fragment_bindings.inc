@@ -1,0 +1,56 @@
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_IRON_CONTAINER_RENDER_RECORDS_VARIANT)
+#define shared_sikake_20_21_models_texture_lists_1 iron_container_mesh_texture_list_1
+#define shared_sikake_20_21_models_texture_lists_2 iron_container_mesh_texture_list_2
+#define shared_sikake_20_21_models_texture_lists_3 iron_container_mesh_texture_list_3
+#define shared_sikake_20_21_models_chunk_models_1 finalchase_iron_container_display_textures_chunk_model
+#define shared_sikake_20_21_models_chunk_models_2 finalchase_iron_container_display_textures_chunk_model_2
+#define shared_sikake_20_21_models_chunk_models_3 finalchase_iron_container_display_textures_chunk_model_3
+#define knuckles_vs_rouge_iron_container_fragment_bindings_texture_list_table final_chase_iron_container_render_records_texture_list_table
+#endif
+
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_IRON_CONTAINER_RENDER_RECORDS_VARIANT)
+#include "assets/stg40D/iron_container_render_records.inc"
+#else
+#include "assets/stg33D/iron_container_fragment_bindings.inc"
+#endif
+
+/* Iron container fragment resources. */
+
+#include "common/iron_container.h"
+
+extern NJS_TEXLIST IronContainerDisplayTextures;
+extern NJS_TEXLIST shared_sikake_20_21_models_texture_lists_1;
+extern NJS_TEXLIST shared_sikake_20_21_models_texture_lists_2;
+extern NJS_TEXLIST shared_sikake_20_21_models_texture_lists_3;
+extern NJS_CNK_MODEL shared_sikake_20_21_models_chunk_models_1;
+extern NJS_CNK_MODEL shared_sikake_20_21_models_chunk_models_2;
+extern NJS_CNK_MODEL shared_sikake_20_21_models_chunk_models_3;
+
+NJS_TEXLIST *knuckles_vs_rouge_iron_container_fragment_bindings_texture_list_table[5]={&IronContainerDisplayTextures,&shared_sikake_20_21_models_texture_lists_1,&shared_sikake_20_21_models_texture_lists_2,&shared_sikake_20_21_models_texture_lists_3,NULL};
+
+IronFragmentSpec iron_container_resource_descriptor[3]={
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_IRON_CONTAINER_RENDER_RECORDS_VARIANT)
+#include "assets/stg40D/iron_container_resource_descriptor.inc"
+#else
+#include "assets/stg33D/iron_container_resource_descriptor.inc"
+#endif
+    { iron_container_resource_descriptor_fields_0(&shared_sikake_20_21_models_texture_lists_1, &shared_sikake_20_21_models_chunk_models_1) },
+    { iron_container_resource_descriptor_fields_1(&shared_sikake_20_21_models_texture_lists_2, &shared_sikake_20_21_models_chunk_models_2) },
+    { iron_container_resource_descriptor_fields_2(&shared_sikake_20_21_models_texture_lists_3, &shared_sikake_20_21_models_chunk_models_3) },
+};
+
+IronRenderInfo iron_container_render_bindings[4]={
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_IRON_CONTAINER_RENDER_RECORDS_VARIANT)
+#include "assets/stg40D/iron_container_word_values.inc"
+#else
+#include "assets/stg33D/iron_container_word_values.inc"
+#endif
+    { iron_container_word_values_fields_0(&IronContainerDisplayTextures, NULL) },
+    { iron_container_word_values_fields_1(&shared_sikake_20_21_models_texture_lists_1, NULL) },
+    { iron_container_word_values_fields_2(&shared_sikake_20_21_models_texture_lists_2, NULL) },
+    { iron_container_word_values_fields_3(&shared_sikake_20_21_models_texture_lists_3, NULL) },
+};
+
+CCL_INFO iron_container_collision_shapes={
+ASSET_iron_container_collision_shapes
+};

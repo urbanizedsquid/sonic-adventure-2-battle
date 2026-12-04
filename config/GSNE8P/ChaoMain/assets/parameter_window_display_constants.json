@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "AL_ChaoParamWindowExecutorTaskName!.rodata:0x9a94",
+      "format": "asset:u8:27",
+      "name": "ASSET_AL_ChaoParamWindowExecutorTaskName"
+    },
+    {
+      "symbol": "chaoParamWindowTypeIconTintGreen!.rodata:0x9ac0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AC0"
+    },
+    {
+      "symbol": "chaoParamWindowNameInsetX!.rodata:0x9af8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AF8"
+    },
+    {
+      "symbol": "chaoParamWindowNameInsetY!.rodata:0x9afc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AFC"
+    },
+    {
+      "symbol": "chaoParamWindowSkillBarHeight!.rodata:0x9af4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AF4"
+    },
+    {
+      "symbol": "chaoParamWindowSkillNumberOffsetX!.rodata:0x9ae8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AE8"
+    },
+    {
+      "symbol": "chaoParamWindowSkillValueOffsetY!.rodata:0x9ad8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AD8"
+    },
+    {
+      "symbol": "chaoParamWindowNameGlyphScale!.rodata:0x9b00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B00"
+    },
+    {
+      "symbol": "chaoParamWindowLevelTensOffsetX!.rodata:0x9ae0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AE0"
+    },
+    {
+      "symbol": "chaoParamWindowLevelOnesOffsetX!.rodata:0x9ae4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AE4"
+    },
+    {
+      "symbol": "chaoParamWindowSkillBarOffsetX!.rodata:0x9aec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AEC"
+    },
+    {
+      "symbol": "chaoParamWindowTypeIconInsetY!.rodata:0x9acc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9ACC"
+    },
+    {
+      "symbol": "chaoParamWindowTypeVariantIconInsetY!.rodata:0x9ac8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AC8"
+    },
+    {
+      "symbol": "chaoParamWindowSkillBarWidth!.rodata:0x9af0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AF0"
+    },
+    {
+      "symbol": "chaoParamWindowTypeIconInsetX!.rodata:0x9ac4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AC4"
+    },
+    {
+      "symbol": "al_chao_param_window_delayed_display_float_half!.rodata:0x9ab4",
+      "format": "asset:f32",
+      "name": "ASSET_al_chao_param_window_delayed_display_float_half"
+    },
+    {
+      "symbol": "chaoParamWindowDrawDepth!.rodata:0x9ab0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AB0"
+    },
+    {
+      "symbol": "chaoParamWindowSkillRowsOffsetY!.rodata:0x9ad4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AD4"
+    },
+    {
+      "symbol": "chaoParamWindowSkillColumnOffsetX!.rodata:0x9ad0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9AD0"
+    },
+    {
+      "symbol": "al_chao_param_window_delayed_display_float_two!.rodata:0x9ab8",
+      "format": "asset:f32",
+      "name": "ASSET_al_chao_param_window_delayed_display_float_two"
+    },
+    {
+      "symbol": "al_parameter_color!.rodata:0x9a90",
+      "format": "asset:Fields_R_u32_E",
+      "name": "ASSET_al_parameter_color"
+    },
+    {
+      "symbol": "parameter_window_display_constants_float_one!.rodata:0x9abc",
+      "format": "asset:f32",
+      "name": "ASSET_parameter_window_display_constants_float_one"
+    },
+    {
+      "symbol": "parameter_window_display_constants_float_zero!.rodata:0x9adc",
+      "format": "asset:f32",
+      "name": "ASSET_parameter_window_display_constants_float_zero"
+    }
+  ]
+}

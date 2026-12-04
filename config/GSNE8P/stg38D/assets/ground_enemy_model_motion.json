@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_textured_ground_enemy_chunk_model_03_polygon_commands!.data:0x113178",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_38_data_113178"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_model_motion_vertex_commands!.data:0x1132e8",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_model_motion_vertex_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_model_motion_float_keys_01!.data:0x1135e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_model_motion_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_model_motion_float_keys_02!.data:0x113604",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_model_motion_float_keys_02"
+    }
+  ]
+}

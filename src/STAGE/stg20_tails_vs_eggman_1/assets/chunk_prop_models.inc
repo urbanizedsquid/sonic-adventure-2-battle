@@ -1,0 +1,61 @@
+#include "assets/stg20D/timed_burst_texture_names.inc"
+
+Sint16 eggman_tails_spring_platform_and_chunk_models_chunk_model_1_polygon_list[42] = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_chunk_model_1_polygon_list
+};
+
+CnkPositionStream8 eggman_tails_spring_platform_and_chunk_models_vertex_list_1 = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_vertex_list_1
+};
+
+NJS_CNK_MODEL eggman_tails_spring_platform_and_chunk_models_chunk_model_1 = {
+#include "assets/stg20D/eggman_tails_spring_platform_and_chunk_models_chunk_model_1.inc"
+    eggman_tails_spring_platform_and_chunk_models_chunk_model_1_fields_0((Sint32*)&eggman_tails_spring_platform_and_chunk_models_vertex_list_1, eggman_tails_spring_platform_and_chunk_models_chunk_model_1_polygon_list)
+};
+
+Sint16 eggman_tails_spring_platform_and_chunk_models_chunk_model_2_polygon_list[78] = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_chunk_model_2_polygon_list
+};
+
+CnkPositionStream14 eggman_tails_spring_platform_and_chunk_models_vertex_list_2 = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_vertex_list_2
+};
+
+NJS_CNK_MODEL eggman_tails_spring_platform_and_chunk_models_chunk_model_2 = {
+#include "assets/stg20D/eggman_tails_spring_platform_and_chunk_models_chunk_model_2.inc"
+    eggman_tails_spring_platform_and_chunk_models_chunk_model_2_fields_0((Sint32*)&eggman_tails_spring_platform_and_chunk_models_vertex_list_2, eggman_tails_spring_platform_and_chunk_models_chunk_model_2_polygon_list)
+};
+
+Sint16 eggman_tails_spring_platform_and_chunk_models_chunk_model_3_polygon_list[34] = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_chunk_model_3_polygon_list
+};
+
+CnkNormalStream8 eggman_tails_spring_platform_and_chunk_models_vertex_list_3 = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_vertex_list_3
+};
+
+NJS_CNK_MODEL eggman_tails_spring_platform_and_chunk_models_chunk_model_3 = {
+#include "assets/stg20D/eggman_tails_spring_platform_and_chunk_models_chunk_model_3.inc"
+    eggman_tails_spring_platform_and_chunk_models_chunk_model_3_fields_0((Sint32*)&eggman_tails_spring_platform_and_chunk_models_vertex_list_3, eggman_tails_spring_platform_and_chunk_models_chunk_model_3_polygon_list)
+};
+
+Sint16 eggman_tails_spring_platform_and_chunk_models_chunk_model_4_polygon_list[52] = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_chunk_model_4_polygon_list
+};
+
+CnkNormalStream14 eggman_tails_spring_platform_and_chunk_models_vertex_list_4 = {
+ASSET_eggman_tails_spring_platform_and_chunk_models_vertex_list_4
+};
+
+NJS_CNK_MODEL eggman_tails_spring_platform_and_chunk_models_chunk_model_4 = {
+#include "assets/stg20D/eggman_tails_spring_platform_and_chunk_models_chunk_model_4.inc"
+    eggman_tails_spring_platform_and_chunk_models_chunk_model_4_fields_0((Sint32*)&eggman_tails_spring_platform_and_chunk_models_vertex_list_4, eggman_tails_spring_platform_and_chunk_models_chunk_model_4_polygon_list)
+};
+
+ChunkPropModelTable eggman_tails_spring_platform_and_chunk_models_chunk_model_table = {
+    {
+        {{ &eggman_tails_spring_platform_and_chunk_models_chunk_model_4, &eggman_tails_spring_platform_and_chunk_models_chunk_model_2 }},
+        {{ &eggman_tails_spring_platform_and_chunk_models_chunk_model_3, &eggman_tails_spring_platform_and_chunk_models_chunk_model_1 }},
+    },
+    0,
+};

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "StreakGCTaskName!.data:0x122590",
+      "format": "asset:u8:13",
+      "name": "ASSET_StreakGCTaskName"
+    }
+  ]
+}

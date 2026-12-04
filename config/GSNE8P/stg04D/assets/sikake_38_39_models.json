@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_sikake_38_39_models_vertex_arrays_1_components!.data:0x7bdc0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_white_jungle_sikake_38_39_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_vertex_arrays_2_components!.data:0x7be20",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_white_jungle_sikake_38_39_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_vertex_arrays_3_components!.data:0x7be80",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_white_jungle_sikake_38_39_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_geometry_meshes_1_materials!.data:0x7bf10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_sikake_38_39_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_geometry_meshes_2_materials!.data:0x7bf60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_sikake_38_39_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_geometry_meshes_1_display_list!.data:0x7bf80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_white_jungle_sikake_38_39_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_geometry_meshes_2_display_list!.data:0x7bfa0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_sikake_38_39_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_polygons_1!.data:0x7c064",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_white_jungle_sikake_38_39_models_polygons_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_vertices_1!.data:0x7c0fc",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_white_jungle_sikake_38_39_models_vertices_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_polygons_2!.data:0x7c1f4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_white_jungle_sikake_38_39_models_polygons_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_vertices_2!.data:0x7c228",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_white_jungle_sikake_38_39_models_vertices_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_polygons_3!.data:0x7c2c0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_white_jungle_sikake_38_39_models_polygons_3"
+    },
+    {
+      "symbol": "white_jungle_sikake_38_39_models_vertices_3!.data:0x7c2f4",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_white_jungle_sikake_38_39_models_vertices_3"
+    }
+  ]
+}

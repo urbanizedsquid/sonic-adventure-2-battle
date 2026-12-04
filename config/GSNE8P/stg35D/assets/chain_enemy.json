@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_e_chaostex_name_02!.data:0xf9488",
+      "format": "asset:u8:11",
+      "name": "ASSET_chain_enemy_e_chaostex_name_02"
+    },
+    {
+      "symbol": "chain_enemy_man_tex_name_02!.data:0xf9494",
+      "format": "asset:u8:7",
+      "name": "ASSET_chain_enemy_man_tex_name_02"
+    }
+  ]
+}

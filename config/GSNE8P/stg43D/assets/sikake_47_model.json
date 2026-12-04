@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_sikake_47_model_collision_shapes!.data:0x93e44",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cosmic_wall_sikake_47_model_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_sikake_47_model_signed_halfwords!.data:0x93cb0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_43_data_93CB0"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_47_model_vertex_commands!.data:0x93d58",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cosmic_wall_sikake_47_model_vertex_commands"
+    }
+  ]
+}

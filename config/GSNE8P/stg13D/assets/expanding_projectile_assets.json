@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "ExpandingProjectileCollision!.data:0x2591a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_ExpandingProjectileCollision"
+    },
+    {
+      "symbol": "city_escape_expanding_projectile_assets_signed_halfwords_2!.data:0x258f20",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_city_escape_expanding_projectile_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "city_escape_expanding_projectile_model_vertex_commands!.data:0x258fe8",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_city_escape_expanding_projectile_model_vertex_commands"
+    },
+    {
+      "symbol": "city_escape_expanding_projectile_assets_signed_halfwords_1!.data:0x258cb8",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_city_escape_expanding_projectile_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "city_escape_expanding_projectile_mesh_vertex_commands!.data:0x258e0c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_city_escape_expanding_projectile_mesh_vertex_commands"
+    }
+  ]
+}

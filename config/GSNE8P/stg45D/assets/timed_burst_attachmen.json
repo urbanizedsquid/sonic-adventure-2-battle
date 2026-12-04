@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_timed_burst_attachment_models_uvattribute_program!.data:0x4237c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_sand_ocean_2p_timed_burst_attachment_models_uvattribute_program"
+    },
+    {
+      "symbol": "sand_ocean_2p_timed_burst_attachment_models_model_polygons!.data:0x41f70",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_sand_ocean_2p_timed_burst_attachment_models_model_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_timed_burst_attachment_models_vertices!.data:0x42058",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_sand_ocean_2p_timed_burst_attachment_models_vertices"
+    }
+  ]
+}

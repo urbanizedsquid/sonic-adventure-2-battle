@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_transform_motion_secondary_angle_keys_01!.data:0xdb908",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_tails_transform_motion_secondary_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_tails_transform_motion_secondary_angle_keys_02!.data:0xdb938",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_tails_transform_motion_secondary_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_tails_transform_motion_secondary_shape_keys_shape",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_tails_transform_motion_secondary_shape_keys_shape"
+    },
+    {
+      "symbol": "cannons_core_tails_transform_motion_secondary_shape_keys_shape_01",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_tails_transform_motion_secondary_shape_keys_shape_01"
+    },
+    {
+      "symbol": "cannons_core_tails_transform_motion_secondary_shape_keys_shape_02",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_tails_transform_motion_secondary_shape_keys_shape_02"
+    }
+  ]
+}

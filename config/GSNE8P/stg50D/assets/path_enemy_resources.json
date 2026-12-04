@@ -1,0 +1,419 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_01!.data:0x83824",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_01"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_02!.data:0x83988",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:13",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_02"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_03!.data:0x83a9c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_03"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_04!.data:0x83cc8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_04"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_05!.data:0x83e18",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:67",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_05"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_06!.data:0x84364",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:32",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_06"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_07!.data:0x845f4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_07"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_08!.data:0x84654",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_08"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_09!.data:0x84740",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:25",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_09"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_10!.data:0x84944",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_10"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_11!.data:0x84aa8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_11"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_short_angle_path_points_12!.data:0x84b94",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_mad_space_2p_path_enemy_short_angle_path_points_12"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices!.data:0x831f4",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_polygons!.data:0x83188",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_mad_space_2p_path_enemy_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model7_polygon_commands!.data:0x7dcd8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_50_data_7DCD8"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model10_polygon_commands!.data:0x7e5ec",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_50_data_7E5EC"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model12_polygon_commands!.data:0x7ef74",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_50_data_7EF74"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model13_polygon_commands!.data:0x7f0d4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_50_data_7F0D4"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model15_polygon_commands!.data:0x7f974",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_50_data_7F974"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model18_polygon_commands!.data:0x80730",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_50_data_80730"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model21_polygon_commands!.data:0x81044",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_50_data_81044"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model24_polygon_commands!.data:0x8210c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_50_data_8210C"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model25_polygon_commands!.data:0x8226c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_50_data_8226C"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model26_polygon_commands!.data:0x823cc",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_50_data_823CC"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_01!.data:0x832c8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_02!.data:0x83344",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_03!.data:0x83394",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_03"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_04!.data:0x833e4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_04"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_05!.data:0x83490",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_05"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_06!.data:0x8352c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_06"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_07!.data:0x8356c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_07"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_08!.data:0x835ac",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_08"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_09!.data:0x836a8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_09"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_10!.data:0x836e8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_10"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vector_keys_11!.data:0x83728",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_2p_path_enemy_vector_keys_11"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_13!.data:0x7efe8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_13"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_14!.data:0x7f148",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_14"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_25!.data:0x82180",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_25"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_26!.data:0x822e0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_26"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model4_polygon_commands!.data:0x7a5ac",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_50_data_7A5AC"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model5_polygon_commands!.data:0x7ac1c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lbl_50_data_7AC1C"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model6_polygon_commands!.data:0x7b678",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_50_data_7B678"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model0_polygon_commands!.data:0x7bdcc",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_lbl_50_data_7BDCC"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model1_polygon_commands!.data:0x7c854",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_50_data_7C854"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model2_polygon_commands!.data:0x7ccbc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_lbl_50_data_7CCBC"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model3_polygon_commands!.data:0x7d584",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_50_data_7D584"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model8_polygon_commands!.data:0x7df20",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_50_data_7DF20"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model9_polygon_commands!.data:0x7e280",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_50_data_7E280"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model11_polygon_commands!.data:0x7e834",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_50_data_7E834"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model14_polygon_commands!.data:0x7f234",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_50_data_7F234"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model16_polygon_commands!.data:0x7fb74",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_50_data_7FB74"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model17_polygon_commands!.data:0x7ff50",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_50_data_7FF50"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model19_polygon_commands!.data:0x80978",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_50_data_80978"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model20_polygon_commands!.data:0x80cd8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_50_data_80CD8"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model22_polygon_commands!.data:0x8128c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_50_data_8128C"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model23_polygon_commands!.data:0x819cc",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_50_data_819CC"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model27_polygon_commands!.data:0x825cc",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_50_data_825CC"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_damage_model28_polygon_commands!.data:0x829a8",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_50_data_829A8"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_01!.data:0x7a878",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_01"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_02!.data:0x7b10c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_02"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_03!.data:0x7b948",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_03"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_04!.data:0x7c2d0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_04"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_05!.data:0x7ca08",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_05"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_06!.data:0x7d060",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_06"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_07!.data:0x7d854",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_07"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_08!.data:0x7dda4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_08"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_09!.data:0x7e05c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_09"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_10!.data:0x7e3c8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_10"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_11!.data:0x7e6b8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_11"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_12!.data:0x7eaf8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_12"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_15!.data:0x7f4f8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_15"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_16!.data:0x7f9f8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_16"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_17!.data:0x7fd14",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_17"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_18!.data:0x802cc",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_18"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_19!.data:0x807fc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_19"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_20!.data:0x80ab4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_20"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_21!.data:0x80e20",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_21"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_22!.data:0x81110",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_22"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_23!.data:0x81550",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_23"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_24!.data:0x81c90",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_24"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_27!.data:0x82450",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_27"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_28!.data:0x8276c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_28"
+    },
+    {
+      "symbol": "mad_space_2p_path_enemy_vertices_29!.data:0x82d24",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_mad_space_2p_path_enemy_vertices_29"
+    }
+  ]
+}

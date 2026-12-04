@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "ALR_CameraManagerTaskName!.data:0x1cb04",
+      "format": "asset:u8:18",
+      "name": "ASSET_ALR_CameraManagerTaskName"
+    },
+    {
+      "symbol": "RaceCameraCourseBegFly!.data:0x1cb20",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseBegFly"
+    },
+    {
+      "symbol": "RaceCameraCourseBegPow!.data:0x1cb30",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseBegPow"
+    },
+    {
+      "symbol": "RaceCameraCourseBegRun!.data:0x1cb28",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseBegRun"
+    },
+    {
+      "symbol": "RaceCameraCourseBegSwm!.data:0x1cb18",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseBegSwm"
+    },
+    {
+      "symbol": "RaceCameraCourseJwlFly!.data:0x1cb40",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseJwlFly"
+    },
+    {
+      "symbol": "RaceCameraCourseJwlIL!.data:0x1cb58",
+      "format": "asset:u8:6",
+      "name": "ASSET_RaceCameraCourseJwlIL"
+    },
+    {
+      "symbol": "RaceCameraCourseJwlLng!.data:0x1cb60",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseJwlLng"
+    },
+    {
+      "symbol": "RaceCameraCourseJwlPow!.data:0x1cb50",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseJwlPow"
+    },
+    {
+      "symbol": "RaceCameraCourseJwlRun!.data:0x1cb48",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseJwlRun"
+    },
+    {
+      "symbol": "RaceCameraCourseJwlSwm!.data:0x1cb38",
+      "format": "asset:u8:7",
+      "name": "ASSET_RaceCameraCourseJwlSwm"
+    },
+    {
+      "symbol": "RaceCameraFileExtension!.data:0x1cb9c",
+      "format": "asset:u8:5",
+      "name": "ASSET_RaceCameraFileExtension"
+    },
+    {
+      "symbol": "RaceCameraFilePrefix!.data:0x1cb90",
+      "format": "asset:u8:12",
+      "name": "ASSET_RaceCameraFilePrefix"
+    },
+    {
+      "symbol": "RaceCameraPendingFinisher!.data:0x1c900",
+      "format": "asset:s32",
+      "name": "ASSET_RaceCameraPendingFinisher"
+    }
+  ]
+}

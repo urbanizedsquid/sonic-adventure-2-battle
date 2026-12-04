@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "chao_shadow_capture_texture_max_lod!.rodata:0x9b7c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B7C"
+    },
+    {
+      "symbol": "chao_trail_sine_degrees_to_angle_units!.rodata:0x9b80",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B80"
+    },
+    {
+      "symbol": "trails_float_half!.rodata:0x9b78",
+      "format": "asset:f32",
+      "name": "ASSET_trails_float_half"
+    },
+    {
+      "symbol": "trails_float_one!.rodata:0x9b74",
+      "format": "asset:f32",
+      "name": "ASSET_trails_float_one"
+    },
+    {
+      "symbol": "trails_float_zero!.rodata:0x9b70",
+      "format": "asset:f32",
+      "name": "ASSET_trails_float_zero"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_attachment_projectile_assets_vertex_list!.data:0x2585c4",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A42_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_city_escape_attachment_projectile_assets_vertex_list"
+    },
+    {
+      "symbol": "city_escape_paired_chunk_models_polygons!.data:0x2582f8",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_city_escape_paired_chunk_models_polygons"
+    },
+    {
+      "symbol": "city_escape_attachment_projectile_assets_signed_halfwords_2!.data:0x258b38",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_city_escape_attachment_projectile_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "city_escape_enemy_jet_models_vertex_commands_2!.data:0x258b88",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_city_escape_enemy_jet_models_vertex_commands_2"
+    }
+  ]
+}

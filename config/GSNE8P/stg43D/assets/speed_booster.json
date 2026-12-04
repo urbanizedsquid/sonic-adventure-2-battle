@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWallDashPadDepthLimit!.rodata:0x810",
+      "format": "asset:f32",
+      "name": "ASSET_CosmicWallDashPadDepthLimit"
+    },
+    {
+      "symbol": "CosmicWallSpeedBoosterFloatConstant_01!.rodata:0x820",
+      "format": "asset:f32",
+      "name": "ASSET_CosmicWallSpeedBoosterFloatConstant_01"
+    },
+    {
+      "symbol": "CosmicWallSpeedBoosterFloatConstant_02!.rodata:0x824",
+      "format": "asset:f32",
+      "name": "ASSET_CosmicWallSpeedBoosterFloatConstant_02"
+    },
+    {
+      "symbol": "CosmicWallSpeedBoosterVectors!.rodata:0x814",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_CosmicWallSpeedBoosterVectors"
+    },
+    {
+      "symbol": "CosmicWallSpeedBoosterFloatValues!.rodata:0x828",
+      "format": "asset:float:2",
+      "name": "ASSET_CosmicWallSpeedBoosterFloatValues"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0xae414",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0xae418",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_points_01!.data:0xada90",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_points_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_vectors_01!.data:0xadb50",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_texcoords!.data:0xadc10",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_texcoords"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_ginja_materials_01!.data:0xadcf0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_ginja_materials_02!.data:0xadd40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_ginja_materials_03!.data:0xadd48",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_ginja_materials_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_byte_stream_01!.data:0xadd60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_byte_stream_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_byte_stream_02!.data:0xadda0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_byte_stream_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_byte_stream_03!.data:0xadde0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_byte_stream_03"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_signed_halfwords_2!.data:0xadec0",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_lbl_37_data_ADEC0"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_vertex_commands!.data:0xadff4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_vertex_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_ninja_materials!.data:0xae198",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_ninja_materials"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_model_mesh_sets_polygon_indices!.data:0xae1ac",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_points_02!.data:0xae228",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_points_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_sikake_22_31_32_models_vectors_02!.data:0xae2e8",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_cannons_core_rouge_sikake_22_31_32_models_vectors_02"
+    }
+  ]
+}

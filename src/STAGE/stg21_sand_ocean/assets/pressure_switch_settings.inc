@@ -1,0 +1,11 @@
+#include "assets/stg21D/pressure_switch_settings.inc"
+
+#define shared_bouncing_switch_unsigned_words_1 sand_ocean_pressure_switch_settings_word_data_1
+#define shared_bouncing_switch_unsigned_words_2 sand_ocean_pressure_switch_settings_word_data_2
+#define shared_bouncing_switch_unsigned_words_3 sand_ocean_pressure_switch_settings_word_data_3
+#include "src/OBJECT/shared/assets/gate/switches/pressure_switch_registry_and_colors.inc"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+CCL_INFO sand_ocean_pressure_switch_settings_collision_shapes[2] = {
+ASSET_sand_ocean_pressure_switch_settings_collision_shapes
+};

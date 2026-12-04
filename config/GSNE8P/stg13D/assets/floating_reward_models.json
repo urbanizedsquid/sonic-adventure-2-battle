@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_floating_reward_models_signed_halfwords!.data:0x22221c",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_city_escape_floating_reward_models_signed_halfwords"
+    },
+    {
+      "symbol": "city_escape_floating_reward_models_vertex_commands!.data:0x2225f0",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_city_escape_floating_reward_models_vertex_commands"
+    }
+  ]
+}

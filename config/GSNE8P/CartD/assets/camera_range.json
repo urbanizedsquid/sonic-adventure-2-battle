@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CartCameraRangeFloatValues!.rodata:0x1c0",
+      "format": "asset:float:2",
+      "name": "ASSET_CartCameraRangeFloatValues"
+    }
+  ]
+}

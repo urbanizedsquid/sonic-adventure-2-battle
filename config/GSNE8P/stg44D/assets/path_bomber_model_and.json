@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_path_bomber_model_and_collision_polygons!.data:0xe03b0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_mad_space_path_bomber_model_and_collision_polygons"
+    },
+    {
+      "symbol": "mad_space_path_bomber_model_and_collision_vertices!.data:0xe046c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_mad_space_path_bomber_model_and_collision_vertices"
+    }
+  ]
+}

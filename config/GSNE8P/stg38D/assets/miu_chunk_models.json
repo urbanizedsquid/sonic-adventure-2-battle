@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_miu_chunk_models_model_01_polygon_commands!.data:0x923e4",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_knuckles_miu_chunk_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_miu_chunk_models_vertex_commands_01!.data:0x92540",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_knuckles_miu_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_miu_chunk_models_model_02_polygon_commands!.data:0x9273c",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_knuckles_miu_chunk_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_miu_chunk_models_vertex_commands_02!.data:0x92898",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_knuckles_miu_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_miu_chunk_models_model_03_polygon_commands!.data:0x92a94",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_cannons_core_knuckles_miu_chunk_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_miu_chunk_models_vertex_commands_03!.data:0x92ac4",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_cannons_core_knuckles_miu_chunk_models_vertex_commands_03"
+    }
+  ]
+}

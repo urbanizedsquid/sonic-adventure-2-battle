@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardTextureName!.data:0x54158",
+      "format": "asset:u8:14",
+      "name": "ASSET_FloatingRewardTextureName"
+    }
+  ]
+}

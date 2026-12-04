@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_placement_target_models_polygon_list_2!.data:0x2b140",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_shared_placement_target_models_polygon_list_2"
+    },
+    {
+      "symbol": "shared_placement_target_models_signed_halfwords_4!.data:0x2bb34",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_shared_placement_target_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_placement_target_models_vertex_commands_3!.data:0x2b3e0",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_shared_placement_target_models_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_placement_target_models_vertex_commands_4!.data:0x2bd44",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_shared_placement_target_models_vertex_commands_4"
+    }
+  ]
+}

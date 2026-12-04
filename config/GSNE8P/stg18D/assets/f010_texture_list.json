@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "TextureNameGunNum02!.data:0x132df0",
+      "format": "asset:u8:10",
+      "name": "ASSET_TextureNameGunNum02"
+    },
+    {
+      "symbol": "dry_lagoon_enemy2_label_1!.data:0x132dc8",
+      "format": "asset:u8:7",
+      "name": "ASSET_dry_lagoon_enemy2_label_1"
+    },
+    {
+      "symbol": "dry_lagoon_enemy_01_label_1!.data:0x132dd0",
+      "format": "asset:u8:9",
+      "name": "ASSET_dry_lagoon_enemy_01_label_1"
+    },
+    {
+      "symbol": "dry_lagoon_gun01_label_2!.data:0x132ddc",
+      "format": "asset:u8:6",
+      "name": "ASSET_dry_lagoon_gun01_label_2"
+    },
+    {
+      "symbol": "dry_lagoon_gun_logo001_label_1!.data:0x132de4",
+      "format": "asset:u8:12",
+      "name": "ASSET_dry_lagoon_gun_logo001_label_1"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdBreakableMobilePropFloatConstant_02!.rodata:0xa4",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdBreakableMobilePropFloatConstant_02"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropFloatConstant_03!.rodata:0xa8",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdBreakableMobilePropFloatConstant_03"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropFloatConstant_04!.rodata:0xac",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdBreakableMobilePropFloatConstant_04"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropUpdateFloatValues_01!.rodata:0xb0",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdBreakableMobilePropUpdateFloatValues_01"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropUpdateFloatValues_02!.rodata:0xb4",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdBreakableMobilePropUpdateFloatValues_02"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropUpdateFloatValues_03!.rodata:0xb8",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdBreakableMobilePropUpdateFloatValues_03"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropUpdateFloatValues_04!.rodata:0xbc",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdBreakableMobilePropUpdateFloatValues_04"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropUpdateFloatValues_05!.rodata:0xc0",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdBreakableMobilePropUpdateFloatValues_05"
+    },
+    {
+      "symbol": "MeteorHerdBreakableMobilePropUpdateFloatValues_06!.rodata:0xc4",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdBreakableMobilePropUpdateFloatValues_06"
+    }
+  ]
+}

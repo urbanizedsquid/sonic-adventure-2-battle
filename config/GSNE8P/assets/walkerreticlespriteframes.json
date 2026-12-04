@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "walkerReticleSpriteFrames!.data:0x801c8114",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_walkerReticleSpriteFrames"
+    }
+  ]
+}

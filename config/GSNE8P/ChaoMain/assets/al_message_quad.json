@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alMessageQuadFlipHeight!.rodata:0x62c0",
+      "format": "asset:f32:2",
+      "name": "ASSET_alMessageQuadFlipHeight"
+    }
+  ]
+}

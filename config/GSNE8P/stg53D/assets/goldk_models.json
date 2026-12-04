@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_signed_halfword_01!.data:0x6e9a8",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_animated_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_02!.data:0x6f12c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_animated_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_03!.data:0x6f478",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_animated_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_04!.data:0x6f93c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_animated_enemy_signed_halfword_04"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_05!.data:0x70260",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_animated_enemy_signed_halfword_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goldk_models_01_vertices!.data:0x6ece0",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_cosmic_wall_2p_goldk_models_01_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goldk_models_02_vertices!.data:0x6f29c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_2p_goldk_models_02_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goldk_models_03_vertices!.data:0x6f6a0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cosmic_wall_2p_goldk_models_03_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goldk_models_04_vertices!.data:0x6fd6c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_cosmic_wall_2p_goldk_models_04_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goldk_models_05_vertices!.data:0x7031c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cosmic_wall_2p_goldk_models_05_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goldk_models_angle_keys!.data:0x70488",
+      "format": "asset:NJS_MKEY_A:23",
+      "name": "ASSET_cosmic_wall_2p_goldk_models_angle_keys"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goldk_models_vector_keys!.data:0x705f8",
+      "format": "asset:NJS_MKEY_F:23",
+      "name": "ASSET_cosmic_wall_2p_goldk_models_vector_keys"
+    }
+  ]
+}

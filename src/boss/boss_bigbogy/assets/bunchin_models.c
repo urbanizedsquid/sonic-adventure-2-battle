@@ -1,0 +1,39 @@
+#if defined(BOSS_BOSS_FLYINGDOG_ASSETS_BUNCHIN_MODELS_VARIANT)
+#define king_boom_boo_bunchin_models_texture_lists flying_dog_bunchin_models_texture_lists
+#define king_boom_boo_bunchin_models_texture_lists_fields_0 flying_dog_bunchin_models_texture_lists_fields_0
+#define king_boom_boo_phase_particle_settings_texture_list flying_dog_phase_particle_settings_texture_list
+#endif
+
+#if defined(BOSS_BOSS_HOTSHOT_CONTINUATIONS_BUNCHIN_MODELS_VARIANT)
+#define king_boom_boo_bunchin_models_texture_lists hot_shot_bunchin_models_texture_lists
+#define king_boom_boo_bunchin_models_texture_lists_fields_0 hot_shot_bunchin_models_texture_lists_fields_0
+#define king_boom_boo_phase_particle_settings_texture_list hot_shot_phase_particle_settings_texture_list
+#endif
+
+#include "src/OBJECT/shared/assets/mechanisms/props/big_foot_bunchin_models.inc"
+
+#include <common/bunchin.h>
+
+extern NJS_TEXLIST king_boom_boo_phase_particle_settings_texture_list;
+
+BunchinModelBinding BunchinCompiledModelBinding = {
+#if defined(BOSS_BOSS_FLYINGDOG_ASSETS_BUNCHIN_MODELS_VARIANT)
+#include "assets/boss_fdogD/BunchinCompiledModelBinding.inc"
+#elif defined(BOSS_BOSS_HOTSHOT_CONTINUATIONS_BUNCHIN_MODELS_VARIANT)
+#include "assets/boss_hotshotD/BunchinCompiledModelBinding.inc"
+#else
+#include "assets/boss_bigbogyD/BunchinCompiledModelBinding.inc"
+#endif
+    BunchinCompiledModelBinding_fields_0(&BunchinMainTextureList, NULL)
+};
+
+NJS_TEXLIST *king_boom_boo_bunchin_models_texture_lists[5] = {
+#if defined(BOSS_BOSS_FLYINGDOG_ASSETS_BUNCHIN_MODELS_VARIANT)
+#include "assets/boss_fdogD/flying_dog_bunchin_models_texture_lists.inc"
+#elif defined(BOSS_BOSS_HOTSHOT_CONTINUATIONS_BUNCHIN_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_bunchin_models_texture_lists.inc"
+#else
+#include "assets/boss_bigbogyD/king_boom_boo_bunchin_models_texture_lists.inc"
+#endif
+    king_boom_boo_bunchin_models_texture_lists_fields_0(&BunchinFrameTextureList, &BunchinMainTextureList, &king_boom_boo_phase_particle_settings_texture_list, &BunchinSurfaceTextureList),
+};

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_basic_chunk_geometry_polygons!.data:0x13a62c",
+      "format": "asset:Sint16:430",
+      "name": "ASSET_city_escape_basic_chunk_geometry_polygons"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_geometry_vertices!.data:0x13a988",
+      "format": "asset:CnkDiffuseStream67",
+      "name": "ASSET_city_escape_basic_chunk_geometry_vertices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_geometry_ninja_materials!.data:0x13addc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_city_escape_basic_chunk_geometry_ninja_materials"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_geometry_object_model_meshes_1_indices!.data:0x13adf0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_city_escape_basic_chunk_geometry_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_geometry_object_model_points!.data:0x13ae50",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_city_escape_basic_chunk_geometry_object_model_points"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_geometry_object_model_normals!.data:0x13aee0",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_city_escape_basic_chunk_geometry_object_model_normals"
+    }
+  ]
+}

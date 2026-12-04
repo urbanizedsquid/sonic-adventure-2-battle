@@ -1,0 +1,373 @@
+#include "assets/stg04D/launcher_with_collisi.inc"
+#include "assets/stg41D/launcher_geometry_and_motions.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern NJS_POINT3 wild_canyon_2p_launcher_geometry_and_motions_positions_01[6];
+extern NJS_VECTOR wild_canyon_2p_launcher_geometry_and_motions_vectors_01[6];
+extern NJS_TEX wild_canyon_2p_launcher_geometry_and_motions_uvs_01[8];
+extern GJS_ARRAY wild_canyon_2p_launcher_geometry_and_motions_01_vertex_arrays[4];
+extern GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_01[10];
+extern Uint8 wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets[1];
+extern GJS_MODEL wild_canyon_2p_launcher_geometry_and_motions_01_model;
+extern GJS_OBJECT wild_canyon_2p_launcher_geometry_and_motions_object_01;
+extern NJS_POINT3 wild_canyon_2p_launcher_geometry_and_motions_positions_02[6];
+extern NJS_VECTOR wild_canyon_2p_launcher_geometry_and_motions_vectors_02[6];
+extern NJS_TEX wild_canyon_2p_launcher_geometry_and_motions_uvs_02[8];
+extern GJS_ARRAY wild_canyon_2p_launcher_geometry_and_motions_02_vertex_arrays[4];
+extern GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_02[10];
+extern Uint8 wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets[1];
+extern GJS_MODEL wild_canyon_2p_launcher_geometry_and_motions_02_model;
+extern GJS_OBJECT wild_canyon_2p_launcher_geometry_and_motions_object_02;
+extern NJS_POINT3 wild_canyon_2p_launcher_geometry_and_motions_positions_03[36];
+extern NJS_VECTOR wild_canyon_2p_launcher_geometry_and_motions_vectors_03[36];
+extern NJS_TEX wild_canyon_2p_launcher_geometry_and_motions_uvs_03[112];
+extern GJS_ARRAY wild_canyon_2p_launcher_geometry_and_motions_03_vertex_arrays[4];
+extern GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_03[10];
+extern GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_04[1];
+extern GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_05[1];
+extern Uint8 wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list[256];
+extern Uint8 wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_01[96];
+extern Uint8 wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_02[192];
+extern GJS_MESHSET wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets[3];
+extern GJS_MODEL wild_canyon_2p_launcher_geometry_and_motions_model_01;
+
+NJS_POINT3 wild_canyon_2p_launcher_geometry_and_motions_positions_01[6] = {
+ASSET_shared_ginja_scene_model_bank_points_1
+};
+
+NJS_VECTOR wild_canyon_2p_launcher_geometry_and_motions_vectors_01[6] = {
+ASSET_shared_ginja_scene_model_bank_vectors_1
+};
+
+NJS_TEX wild_canyon_2p_launcher_geometry_and_motions_uvs_01[8] = {
+ASSET_shared_ginja_scene_model_bank_texture_coords_1
+};
+
+GJS_ARRAY wild_canyon_2p_launcher_geometry_and_motions_01_vertex_arrays[4] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_01_vertex_arrays.inc"
+    canyon_2p_launcher_geometry_and_motions_01_vertex_arrays_fields_0(wild_canyon_2p_launcher_geometry_and_motions_positions_01, wild_canyon_2p_launcher_geometry_and_motions_vectors_01, wild_canyon_2p_launcher_geometry_and_motions_uvs_01),
+};
+
+GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_01[10] = {
+ASSET_shared_ginja_scene_model_bank_ginja_materials_1
+};
+
+Uint8 wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets[1] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets.inc"
+    { canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets_fields_0(wild_canyon_2p_launcher_geometry_and_motions_materials_01, wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL wild_canyon_2p_launcher_geometry_and_motions_01_model = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_01_model.inc"
+    wild_canyon_2p_launcher_geometry_and_motions_01_model_fields_0(wild_canyon_2p_launcher_geometry_and_motions_01_vertex_arrays, NULL, wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT wild_canyon_2p_launcher_geometry_and_motions_object_01 = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_object_01.inc"
+    wild_canyon_2p_launcher_geometry_and_motions_object_01_fields_0(&wild_canyon_2p_launcher_geometry_and_motions_01_model, NULL, NULL)
+};
+
+NJS_POINT3 wild_canyon_2p_launcher_geometry_and_motions_positions_02[6] = {
+ASSET_shared_ginja_scene_model_bank_points_2
+};
+
+NJS_VECTOR wild_canyon_2p_launcher_geometry_and_motions_vectors_02[6] = {
+ASSET_shared_ginja_scene_model_bank_vectors_2
+};
+
+NJS_TEX wild_canyon_2p_launcher_geometry_and_motions_uvs_02[8] = {
+ASSET_shared_ginja_scene_model_bank_texture_coords_2
+};
+
+GJS_ARRAY wild_canyon_2p_launcher_geometry_and_motions_02_vertex_arrays[4] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_02_vertex_arrays.inc"
+    canyon_2p_launcher_geometry_and_motions_02_vertex_arrays_fields_0(wild_canyon_2p_launcher_geometry_and_motions_positions_02, wild_canyon_2p_launcher_geometry_and_motions_vectors_02, wild_canyon_2p_launcher_geometry_and_motions_uvs_02),
+};
+
+GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_02[10] = {
+ASSET_shared_ginja_scene_model_bank_ginja_materials_1_group_2
+};
+
+Uint8 wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets[1] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets.inc"
+    { canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets_fields_0(wild_canyon_2p_launcher_geometry_and_motions_materials_02, wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL wild_canyon_2p_launcher_geometry_and_motions_02_model = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_02_model.inc"
+    wild_canyon_2p_launcher_geometry_and_motions_02_model_fields_0(wild_canyon_2p_launcher_geometry_and_motions_02_vertex_arrays, NULL, wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT wild_canyon_2p_launcher_geometry_and_motions_object_02 = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_object_02.inc"
+    wild_canyon_2p_launcher_geometry_and_motions_object_02_fields_0(&wild_canyon_2p_launcher_geometry_and_motions_02_model, NULL, &wild_canyon_2p_launcher_geometry_and_motions_object_01)
+};
+
+NJS_POINT3 wild_canyon_2p_launcher_geometry_and_motions_positions_03[36] = {
+ASSET_shared_ginja_scene_model_bank_points_3
+};
+
+NJS_VECTOR wild_canyon_2p_launcher_geometry_and_motions_vectors_03[36] = {
+ASSET_shared_ginja_scene_model_bank_vectors_3
+};
+
+NJS_TEX wild_canyon_2p_launcher_geometry_and_motions_uvs_03[112] = {
+ASSET_shared_ginja_scene_model_bank_texture_coords_3
+};
+
+GJS_ARRAY wild_canyon_2p_launcher_geometry_and_motions_03_vertex_arrays[4] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_03_vertex_arrays.inc"
+    canyon_2p_launcher_geometry_and_motions_03_vertex_arrays_fields_0(wild_canyon_2p_launcher_geometry_and_motions_positions_03, wild_canyon_2p_launcher_geometry_and_motions_vectors_03, wild_canyon_2p_launcher_geometry_and_motions_uvs_03),
+};
+
+GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_03[10] = {
+ASSET_shared_ginja_scene_model_bank_ginja_materials_2
+};
+
+GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_04[1] = {
+ASSET_shared_ginja_scene_model_bank_ginja_materials_3
+};
+
+GJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_materials_05[1] = {
+ASSET_shared_ginja_scene_model_bank_ginja_materials_2_group_2
+};
+
+Uint8 wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list
+};
+
+Uint8 wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_01
+};
+
+Uint8 wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_02[192] __attribute__((aligned(32))) = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets[3] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets.inc"
+    { canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_fields_0(wild_canyon_2p_launcher_geometry_and_motions_materials_03, wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list) },
+    { canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_fields_1(wild_canyon_2p_launcher_geometry_and_motions_materials_04, wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_01) },
+    { canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_fields_2(wild_canyon_2p_launcher_geometry_and_motions_materials_05, wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL wild_canyon_2p_launcher_geometry_and_motions_model_01 = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_model_01.inc"
+    wild_canyon_2p_launcher_geometry_and_motions_model_01_fields_0(wild_canyon_2p_launcher_geometry_and_motions_03_vertex_arrays, NULL, wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets, NULL)
+};
+
+
+
+#undef shared_ginja_scene_model_bank_points_1
+#undef shared_ginja_scene_model_bank_vectors_1
+#undef shared_ginja_scene_model_bank_texture_coords_1
+#undef shared_launcher_with_collision_presets_ginja_models_1_vertex_arrays
+#undef shared_ginja_scene_model_bank_ginja_materials_1
+#undef shared_launcher_with_collision_presets_mesh_sets_1_mesh_entry_00_display_list
+#undef shared_launcher_with_collision_presets_ginja_models_1_opaque_mesh_sets
+#undef shared_launcher_with_collision_presets_ginja_objects_1_ginja_model
+#undef shared_launcher_with_collision_presets_ginja_objects_2_sibling
+#undef shared_ginja_scene_model_bank_points_2
+#undef shared_ginja_scene_model_bank_vectors_2
+#undef shared_ginja_scene_model_bank_texture_coords_2
+#undef shared_launcher_with_collision_presets_ginja_models_2_vertex_arrays
+#undef shared_ginja_scene_model_bank_ginja_materials_1_group_2
+#undef shared_launcher_with_collision_presets_mesh_sets_2_mesh_entry_00_display_list
+#undef shared_launcher_with_collision_presets_ginja_models_2_opaque_mesh_sets
+#undef shared_launcher_with_collision_presets_ginja_objects_2_ginja_model
+#undef family_object_01_child
+#undef shared_ginja_scene_model_bank_points_3
+#undef shared_ginja_scene_model_bank_vectors_3
+#undef shared_ginja_scene_model_bank_texture_coords_3
+#undef shared_launcher_with_collision_presets_ginja_models_3_vertex_arrays
+#undef shared_ginja_scene_model_bank_ginja_materials_2
+#undef shared_ginja_scene_model_bank_ginja_materials_3
+#undef shared_ginja_scene_model_bank_ginja_materials_2_group_2
+#undef shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_00_display_list
+#undef shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_01_display_list
+#undef shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_02_display_list
+#undef shared_launcher_with_collision_presets_ginja_models_3_opaque_mesh_sets
+#undef family_object_01_ginja_model
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+size_assert(CCL_INFO, 48);
+size_assert(NJS_MDATA2, 16);
+size_assert(NJS_MOTION, 12);
+
+extern char green_forest_sikake_02_128_texture_name[14];
+extern char green_forest_sikake_03_64_texture_name[13];
+extern NJS_TEXLIST family_texture_list_01;
+extern NJS_TEXLIST wild_canyon_2p_ring_and_thrust_particles_texture_list;
+#include <MAIN/particle_textures_api.h>
+
+GJS_OBJECT family_object_01 = {
+#include "assets/stg41D/family_object_01.inc"
+    family_object_01_fields_0(&wild_canyon_2p_launcher_geometry_and_motions_model_01, &wild_canyon_2p_launcher_geometry_and_motions_object_02, NULL)
+};
+
+NJS_TEXNAME wild_canyon_2p_launcher_geometry_and_motions_texture_names[2] = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_texture_names.inc"
+    { wild_canyon_2p_launcher_geometry_and_motions_texture_names_fields_0(green_forest_sikake_02_128_texture_name) },
+    { wild_canyon_2p_launcher_geometry_and_motions_texture_names_fields_1(green_forest_sikake_03_64_texture_name) },
+};
+
+NJS_TEXLIST family_texture_list_02 = {
+#include "assets/stg41D/family_texture_list_02.inc"
+    family_texture_list_02_fields_0(wild_canyon_2p_launcher_geometry_and_motions_texture_names)
+};
+
+NJS_MATERIAL wild_canyon_2p_launcher_geometry_and_motions_04_materials[1] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_04_materials
+};
+
+Sint16 wild_canyon_2p_launcher_geometry_and_motions_model_02_face_indices[42] = {
+ASSET_lbl_41_data_9ED60
+};
+
+NJS_MESHSET_GC24 wild_canyon_2p_launcher_geometry_and_motions_model_02_mesh_sets[1] = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_l_02_mesh_sets.inc"
+wild_canyon_2p_launcher_geometry_and_motions_l_02_mesh_sets_fields_0(wild_canyon_2p_launcher_geometry_and_motions_model_02_face_indices)
+};
+
+NJS_POINT3 wild_canyon_2p_launcher_geometry_and_motions_04_positions[17] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_04_positions
+};
+
+NJS_VECTOR wild_canyon_2p_launcher_geometry_and_motions_04_normals[17] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_04_normals
+};
+
+NJS_MODEL wild_canyon_2p_launcher_geometry_and_motions_model_02 = {
+#include "assets/stg41D/wild_canyon_2p_launcher_geometry_and_motions_model_02.inc"
+    wild_canyon_2p_launcher_geometry_and_motions_model_02_fields_0(wild_canyon_2p_launcher_geometry_and_motions_04_positions, wild_canyon_2p_launcher_geometry_and_motions_04_normals, (NJS_MESHSET*)&wild_canyon_2p_launcher_geometry_and_motions_model_02_mesh_sets, wild_canyon_2p_launcher_geometry_and_motions_04_materials)
+};
+
+NJS_OBJECT family_object_02 = {
+#include "assets/stg41D/family_object_02.inc"
+    family_object_02_fields_0(&wild_canyon_2p_launcher_geometry_and_motions_model_02, NULL, NULL)
+};
+
+NJS_MKEY_F wild_canyon_2p_launcher_geometry_and_motions_vector_keys_01[6] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_01
+};
+
+NJS_MKEY_A wild_canyon_2p_launcher_geometry_and_motions_angle_keys_01[4] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_01
+};
+
+NJS_MKEY_F wild_canyon_2p_launcher_geometry_and_motions_vector_keys_02[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_02
+};
+
+NJS_MKEY_A wild_canyon_2p_launcher_geometry_and_motions_angle_keys_02[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_02
+};
+
+NJS_MKEY_F wild_canyon_2p_launcher_geometry_and_motions_vector_keys_03[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_03
+};
+
+NJS_MKEY_A wild_canyon_2p_launcher_geometry_and_motions_angle_keys_03[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_03
+};
+
+NJS_MKEY_F wild_canyon_2p_launcher_geometry_and_motions_vector_keys_04[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_04
+};
+
+NJS_MKEY_A wild_canyon_2p_launcher_geometry_and_motions_angle_keys_04[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_04
+};
+
+NJS_MKEY_F wild_canyon_2p_launcher_geometry_and_motions_vector_keys_05[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_05
+};
+
+NJS_MKEY_A wild_canyon_2p_launcher_geometry_and_motions_angle_keys_05[7] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_05
+};
+
+NJS_MDATA2 wild_canyon_2p_launcher_geometry_and_motions_motion_tracks_01[9] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_motion_tracks_01.inc"
+    canyon_2p_launcher_geometry_and_motions_motion_tracks_01_fields_0(wild_canyon_2p_launcher_geometry_and_motions_vector_keys_01, wild_canyon_2p_launcher_geometry_and_motions_angle_keys_01, wild_canyon_2p_launcher_geometry_and_motions_vector_keys_02, wild_canyon_2p_launcher_geometry_and_motions_angle_keys_02, wild_canyon_2p_launcher_geometry_and_motions_vector_keys_03, wild_canyon_2p_launcher_geometry_and_motions_angle_keys_03, wild_canyon_2p_launcher_geometry_and_motions_vector_keys_04, wild_canyon_2p_launcher_geometry_and_motions_angle_keys_04, wild_canyon_2p_launcher_geometry_and_motions_vector_keys_05, wild_canyon_2p_launcher_geometry_and_motions_angle_keys_05),
+};
+
+NJS_MOTION family_motion_01 = {
+#include "assets/stg41D/family_motion_01.inc"
+    family_motion_01_fields_0(wild_canyon_2p_launcher_geometry_and_motions_motion_tracks_01)
+};
+
+NJS_MKEY_F wild_canyon_2p_launcher_geometry_and_motions_vector_keys_06[2] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_06
+};
+
+NJS_MKEY_F wild_canyon_2p_launcher_geometry_and_motions_vector_keys_07[2] = {
+ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_07
+};
+
+NJS_MDATA2 wild_canyon_2p_launcher_geometry_and_motions_motion_tracks_02[3] = {
+#include "assets/stg41D/wild/canyon_2p_launcher_geometry_and_motions_motion_tracks_02.inc"
+    canyon_2p_launcher_geometry_and_motions_motion_tracks_02_fields_0(wild_canyon_2p_launcher_geometry_and_motions_vector_keys_06, wild_canyon_2p_launcher_geometry_and_motions_vector_keys_07),
+};
+
+NJS_MOTION family_motion_02 = {
+#include "assets/stg41D/family_motion_02.inc"
+    family_motion_02_fields_0(wild_canyon_2p_launcher_geometry_and_motions_motion_tracks_02)
+};
+
+f32 trajectory_launcher_child_travel_limit_y =
+ASSET_trajectory_launcher_child_travel_limit_y
+;
+NJS_POINT3 family_points_01 = {
+ASSET_family_points_01
+};
+NJS_POINT3 family_points_02 = {
+ASSET_family_points_02
+};
+NJS_VECTOR family_vectors = {
+ASSET_family_vectors
+};
+f32 trajectory_launcher_drift_particle_velocity_jitter =
+ASSET_trajectory_launcher_drift_particle_velocity_jitter
+;
+f32 trajectory_launcher_drift_particle_floor_y_offset =
+ASSET_trajectory_launcher_drift_particle_floor_y_offset
+;
+f32 trajectory_launcher_drift_particle_base_size =
+ASSET_trajectory_launcher_drift_particle_base_size
+;
+f32 trajectory_launcher_drift_particle_size_variation =
+ASSET_trajectory_launcher_drift_particle_size_variation
+;
+
+NJS_TEXLIST *wild_canyon_2p_launcher_geometry_and_motions_texture_list_table[5] = {
+    &family_texture_list_01, &family_texture_list_02, &wild_canyon_2p_ring_and_thrust_particles_texture_list, &al_fast_animated_particle_textures, NULL,
+};
+
+CCL_INFO family_collision_shapes[2] = {
+ASSET_family_collision_shapes
+};

@@ -1,0 +1,876 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+
+
+stg14D/assets/lens_flare_data.c:
+	.data       start:0x000C2640 end:0x000C2D00 align:8
+
+stg14D/assets/iron_container_models.c:
+	.data start:0x000C86A0 end:0x000C9388 align:32
+
+
+stg14D/assets/ginja_sikake_22_32_models.c:
+	.data       start:0x000D68A0 end:0x000D725C align:32
+
+stg14D/assets/upgrade_item_models.c:
+	.data start:0x000D97A8 end:0x000DA970 align:8
+
+
+
+
+stg14D/assets/sikake_01_models.c:
+	.data start:0x001076A0 end:0x001086F4 align:8
+
+
+
+STAGE/stg14_highway/stage_render_resources.c:
+	.text       start:0x0001CAE0 end:0x0001D4E4
+	.rodata     start:0x000009B0 end:0x000009D0
+	.bss        start:0x000006F0 end:0x000006F4 align:8
+
+
+
+
+STAGE/stg14_radical_highway/enemy_shouko.c:
+	.text       start:0x0004E0D0 end:0x0005077C
+	.rodata     start:0x000017E8 end:0x00001878
+	.data       start:0x0012A138 end:0x0012C984 align:8
+	.bss        start:0x00002E58 end:0x00002E5C align:8
+
+STAGE/stg14_highway/capture_swing_fixture.c:
+	.text       start:0x00000000 end:0x00001A90
+	.text       start:0x00001A90 end:0x00001B1C
+	.rodata     start:0x00000000 end:0x00000080
+
+
+
+STAGE/stg14_highway/miu_capture_setup.c:
+	.text       start:0x00001B24 end:0x00001B64
+
+STAGE/stg14_highway/highway_signs.c:
+	.text       start:0x00001B64 end:0x000028D8
+	.rodata     start:0x00000080 end:0x000000D0
+	.data       start:0x000978A0 end:0x000978D8 align:8
+
+STAGE/stg14_radical_highway/o_wind.c:
+	.text       start:0x000029C8 end:0x00002DA0
+	.rodata     start:0x000000D0 end:0x000000D8
+	.data       start:0x000978D8 end:0x000978E0 align:8
+
+
+STAGE/stg14_highway/airship_lifecycle.c:
+	.text       start:0x00002DA0 end:0x00002F80
+	.text       start:0x00002F80 end:0x00003118
+	.rodata     start:0x000000D8 end:0x000000E4
+	.data       start:0x000978E0 end:0x0009C98C align:32
+
+STAGE/stg14_highway/oscillating_platform.c:
+	.text       start:0x00003118 end:0x000035F8
+	.text       start:0x000035F8 end:0x00003760
+	.rodata     start:0x000000E8 end:0x00000118
+
+
+
+STAGE/stg14_highway/rotating_collision_prop.c:
+	.text       start:0x00003760 end:0x00003DAC
+	.rodata     start:0x00000118 end:0x00000160
+
+
+
+STAGE/stg14_highway/cycling_model_prop.c:
+	.text       start:0x0000416C end:0x000044CC
+	.rodata     start:0x00000180 end:0x00000190
+	.data start:0x000A13F8 end:0x000A1460 align:8
+
+STAGE/stg14_highway/poster_sprite.c:
+	.text       start:0x000044CC end:0x000046D8
+	.rodata     start:0x00000190 end:0x00000198
+
+STAGE/stg14_highway/roadblock.c:
+	.text       start:0x000046D8 end:0x00004B14
+	.rodata     start:0x00000198 end:0x000001AC
+	.data start:0x000A3360 end:0x000A553C align:32
+
+STAGE/stg14_highway/glow_prop_path.c:
+	.text       start:0x00004B14 end:0x00004DF8
+	.text       start:0x00004DF8 end:0x00004E38
+
+
+STAGE/stg14_highway/rlight_lifecycle.c:
+	.text       start:0x00004E38 end:0x00004F64
+	.text       start:0x00004F64 end:0x000050D8
+	.text       start:0x000050D8 end:0x0000513C
+	.rodata     start:0x000001B0 end:0x000001D0
+
+
+
+STAGE/stg14_highway/tjumpdai.c:
+	.text       start:0x00006DFC end:0x00007244
+	.rodata     start:0x00000250 end:0x00000260
+	.data start:0x000AA000 end:0x000AAA58 align:32
+
+
+STAGE/stg14_highway/player_motion_shutdown.c:
+	.text       start:0x00007244 end:0x0000741C
+	.data       start:0x000AAA58 end:0x000B9950
+
+common/stage_entry.c:
+	.text       start:0x0000741C end:0x00007448
+
+
+STAGE/stg14_radical_highway/contact_runtime.c:
+	.text       start:0x0000832C end:0x0000D7EC
+	.rodata     start:0x000002D8 end:0x000003DC
+	.data       start:0x000C1B90 end:0x000C1C8C align:8
+
+STAGE/stg14_highway/region_query.c:
+	.text       start:0x0000D7EC end:0x0000D918
+	.rodata     start:0x000003E0 end:0x000003EC
+	.bss        start:0x00000678 end:0x0000067C align:8
+
+STAGE/stg14_highway/scaled_effect_model.c:
+	.text       start:0x0000D918 end:0x0000D9E0
+	.rodata     start:0x000003F0 end:0x000003F8
+
+STAGE/stg14_highway/ef_crash3d.c:
+	.text       start:0x0000D9E0 end:0x0000F91C
+	.rodata     start:0x000003F8 end:0x0000045C
+	.bss        start:0x00000688 end:0x00000690 align:8
+
+common/falling_particle.c:
+	.text       start:0x0000F91C end:0x0000FB78
+	.rodata     start:0x00000460 end:0x00000488
+
+common/flash_effect_core/flash_effect.c:
+	.text       start:0x0000FB78 end:0x000100EC
+	.rodata     start:0x00000488 end:0x000004C0
+
+common/item_icons.c:
+	.text       start:0x000100EC end:0x00010B60
+	.rodata     start:0x000004C0 end:0x00000508
+
+common/spark_particle.c:
+	.text       start:0x00010B60 end:0x00010E6C
+	.rodata     start:0x00000508 end:0x00000530
+
+STAGE/stg14_highway/stage_fog.c:
+	.text       start:0x00010E6C end:0x00011594
+	.rodata     start:0x00000530 end:0x00000558
+	.bss        start:0x00000690 end:0x000006A8 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x00011594 end:0x00011E24
+	.rodata     start:0x00000558 end:0x0000059C
+
+STAGE/stg14_highway/ring_seed_effect.c:
+	.text       start:0x00011E24 end:0x000124CC
+	.rodata     start:0x000005A0 end:0x000005BC
+	.bss        start:0x000006A8 end:0x000006B0
+
+
+
+common/flutter_particle_emission.c:
+	.text       start:0x000124CC end:0x00012D84
+	.rodata     start:0x000005C0 end:0x00000608
+
+
+common/collision_volume.c:
+	.text       start:0x00012D84 end:0x00013128
+	.rodata     start:0x00000608 end:0x00000610
+
+common/sine_particle.c:
+	.text       start:0x00013128 end:0x00013790
+	.rodata     start:0x00000610 end:0x00000644
+
+common/drift_particle.c:
+	.text       start:0x00013790 end:0x00013F60
+	.rodata     start:0x00000648 end:0x00000684
+
+STAGE/stg14/collision_marker.c:
+	.text       start:0x00013F60 end:0x000140D0
+	.data       start:0x000C2D00 end:0x000C2D60
+
+common/snow_particle.c:
+	.text       start:0x000140D0 end:0x00014AE8
+	.rodata     start:0x00000688 end:0x000006C8
+
+common/randomized_particle.c:
+	.text       start:0x00014AE8 end:0x00014F0C
+	.rodata     start:0x000006C8 end:0x000006F4
+
+STAGE/stg14_highway/six_point_particle.c:
+	.text       start:0x00014F0C end:0x00015714
+	.rodata     start:0x000006F8 end:0x0000071C
+	.data       start:0x000C2FF0 end:0x000C3028 align:8
+	.bss        start:0x000006B0 end:0x000006BC align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00015714 end:0x000158D0
+	.rodata     start:0x00000720 end:0x00000748
+
+OBJECT/wphole.c:
+	.text       start:0x000158D0 end:0x00016910
+	.rodata     start:0x00000748 end:0x00000798
+
+
+
+STAGE/stg14_highway/launch_platform.c:
+	.text       start:0x00016AB4 end:0x00017474
+	.text       start:0x00017474 end:0x000178F8
+	.rodata     start:0x00000798 end:0x000007F4
+	.bss        start:0x000006C0 end:0x000006C4 align:8
+	.text       start:0x000178F8 end:0x00017AF4
+
+STAGE/stg14_radical_highway/bunchin_physics.c:
+	.text       start:0x00017AF4 end:0x00018F50
+	.rodata     start:0x000007F8 end:0x0000083C
+	.data       start:0x000C57E0 end:0x000C6B74 align:32
+	.bss        start:0x000006C8 end:0x000006CC align:8
+
+STAGE/stg14_highway/chao_key.c:
+	.text       start:0x00018F50 end:0x00019A10
+	.rodata     start:0x00000840 end:0x0000088C
+	.bss        start:0x000006D0 end:0x000006D4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00019A10 end:0x00019DC4
+	.rodata     start:0x00000890 end:0x000008B0
+
+STAGE/stg14_highway/o_container_chao.c:
+	.text       start:0x00019DC4 end:0x0001A734
+	.rodata     start:0x000008B0 end:0x000008F8
+	.bss        start:0x000006D8 end:0x000006DC align:8
+	.data start:0x000C8660 end:0x000C8690 align:8
+
+STAGE/shared/iron_container.c:
+	.text       start:0x0001A734 end:0x0001B34C
+	.rodata     start:0x000008F8 end:0x00000940
+	.bss        start:0x000006E0 end:0x000006E4 align:8
+
+OBJECT/shared/wood_container/wood_container.c:
+	.text       start:0x0001B34C end:0x0001C190
+	.rodata     start:0x00000940 end:0x00000994
+	.bss        start:0x000006E8 end:0x000006EC align:8
+
+common/ring_placement.c:
+	.text       start:0x0001C190 end:0x0001CAE0
+	.rodata     start:0x00000998 end:0x000009AC
+
+
+STAGE/stg14_highway/placement_target.c:
+	.text       start:0x0001D4E4 end:0x0001DF08
+	.rodata     start:0x000009D0 end:0x000009F0
+	.bss        start:0x000006F8 end:0x00000D40 align:8
+
+
+
+STAGE/stg14_highway/particle_emitter.c:
+	.text       start:0x0001DF08 end:0x0001E8DC
+	.rodata     start:0x000009F0 end:0x00000A20
+	.data       start:0x000CB428 end:0x000CB4A4
+
+stg14D/assets/collectible_models.c:
+	.data       start:0x000CB4A8 end:0x000CC29D align:8
+
+STAGE/shared/emerald_with_pickup/emerald.c:
+	.text       start:0x0001E8DC end:0x000216EC
+	.rodata     start:0x00000A20 end:0x00000A78
+	.bss        start:0x00000D40 end:0x00000D44 align:8
+
+
+STAGE/stg14_highway/goal_ring.c:
+	.text       start:0x000216EC end:0x00022A08
+	.rodata     start:0x00000A78 end:0x00000AD0
+	.data       start:0x000CC2A0 end:0x000D1B88 align:8
+	.bss        start:0x00000D48 end:0x00000D4C
+
+
+STAGE/stg14_highway/hint_box.c:
+	.text       start:0x00022A08 end:0x00023428
+	.rodata     start:0x00000AD0 end:0x00000AFC
+	.bss        start:0x00000D50 end:0x00000D54 align:8
+
+STAGE/stg14_highway/rotating_platform.c:
+	.text       start:0x00023428 end:0x00023F94
+	.rodata     start:0x00000B00 end:0x00000B28
+	.data       start:0x000D2A68 end:0x000D44B4 align:8
+	.bss        start:0x00000D58 end:0x00000D5C align:8
+
+STAGE/stg14_highway/ground_item_controller.c:
+	.text       start:0x00023F94 end:0x0002513C
+	.rodata     start:0x00000B28 end:0x00000B60
+	.data       start:0x000D44C0 end:0x000D548B align:32
+	.bss        start:0x00000D60 end:0x00000D64 align:8
+
+
+
+
+STAGE/stg14_highway/item_monitor.c:
+	.text       start:0x0002513C end:0x00025CB8
+	.text       start:0x00025CB8 end:0x00025DE4
+	.data       start:0x000D5490 end:0x000D5F38 align:8
+	.rodata     start:0x00000B60 end:0x00000B9C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x00025DE4 end:0x00026AB4
+	.data       start:0x000D5F38 end:0x000D6890
+	.rodata     start:0x00000BA0 end:0x00000BE4
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x00026AB4 end:0x00027468
+	.rodata     start:0x00000BE8 end:0x00000C34
+
+common/triggered_solid_motion.c:
+	.text       start:0x00027468 end:0x00027E84
+	.rodata     start:0x00000C38 end:0x00000C6C
+
+STAGE/stg14_highway/conditional_item.c:
+	.text       start:0x00027E84 end:0x0002809C
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002809C end:0x00029010
+	.rodata     start:0x00000C70 end:0x00000CA0
+
+common/conditional_spring.c:
+	.text       start:0x00029010 end:0x00029344
+
+common/activation_field.c:
+	.text       start:0x00029344 end:0x0002A560
+	.rodata     start:0x00000CA0 end:0x00000CC8
+
+common/stage_interaction.c:
+	.text       start:0x0002A560 end:0x0002AFC4
+	.rodata     start:0x00000CC8 end:0x00000CF8
+
+STAGE/stg14_highway/upgrade_item.c:
+	.text       start:0x0002AFC4 end:0x0002D114
+	.rodata     start:0x00000CF8 end:0x00000D68
+	.data start:0x000EED98 end:0x000EF398 align:8
+	.bss        start:0x00000D68 end:0x00000D70 align:8
+
+STAGE/stg14_radical_highway/omochao_fallback_dialogue.c:
+	.text       start:0x0002DB2C end:0x00031F38
+	.rodata     start:0x00000D68 end:0x00000E4C
+	.data       start:0x000EF420 end:0x000F42A4 align:32
+
+STAGE/stg14_highway/fragment_collapse.c:
+	.data       start:0x000F42C0 end:0x000F6760 align:32
+	.text       start:0x00031F38 end:0x00032A04
+	.rodata     start:0x00000E50 end:0x00000E98
+	.bss        start:0x00000D80 end:0x00000D88 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00032A60 end:0x00034D1C
+	.rodata     start:0x00000E98 end:0x00000F30
+	.data       start:0x000F6760 end:0x000F7FE0
+	.bss        start:0x00000D88 end:0x00000D98
+
+
+common/range_task_idle.c:
+	.text       start:0x00034D1C end:0x00034D44
+
+STAGE/stg14_radical_highway/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00034D44 end:0x000369A8
+	.rodata     start:0x00000F30 end:0x00000FC8
+	.data       start:0x000F7FE0 end:0x000FBCAC align:32
+
+STAGE/stg14_radical_highway/switch_movable.c:
+	.text       start:0x000369A8 end:0x00038658
+	.rodata     start:0x00000FC8 end:0x00001058
+	.data start:0x000FBCC0 end:0x000FEC40 align:32
+
+STAGE/stg14_radical_highway/savepoint.c:
+	.text       start:0x00038658 end:0x000396E8
+	.rodata     start:0x00001058 end:0x0000108C
+	.data       start:0x000FEC40 end:0x00100F9C
+	.bss        start:0x00000D98 end:0x00000D9C align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x00039D4C end:0x0003B1F8
+	.rodata     start:0x00001090 end:0x000010E0
+
+STAGE/stg14_highway/o_skull.c:
+	.text       start:0x0003B218 end:0x0003BA50
+	.rodata     start:0x000010E0 end:0x00001118
+
+STAGE/stg14_highway/soap_switch.c:
+	.text       start:0x0003BA50 end:0x0003BC3C
+
+STAGE/stg14_highway/falling_placement.c:
+	.text       start:0x0003BC3C end:0x0003BFE0
+	.rodata     start:0x00001118 end:0x00001140
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x0003BFE0 end:0x0003D104
+	.rodata     start:0x00001140 end:0x0000119C
+	.bss        start:0x00000DB0 end:0x00000DB4
+
+
+
+
+STAGE/stg14_highway/bouncing_switch.c:
+	.text        start:0x0003E7A0 end:0x0003E834
+	.text       start:0x0003E834 end:0x0003E8AC
+	.text       start:0x0003E8AC end:0x0003FFE4
+	.rodata     start:0x00001200 end:0x00001288
+
+
+
+
+STAGE/stg14_highway/streak.c:
+	.text       start:0x00041944 end:0x00041EF8
+	.rodata     start:0x000012F8 end:0x00001320
+	.data       start:0x0010A948 end:0x0010A958 align:8
+
+
+STAGE/stg14_highway/enemy_bomb.c:
+	.text       start:0x00041EF8 end:0x00043974
+	.rodata     start:0x00001320 end:0x000013B4
+	.data       start:0x0010A958 end:0x0010B5C8 align:8
+	.bss        start:0x00000DC0 end:0x00000DC4 align:8
+
+STAGE/stg14_highway/attachment_projectile.c:
+	.text       start:0x00043974 end:0x00044914
+	.rodata     start:0x000013B8 end:0x00001410
+	.data       start:0x0010C000 end:0x0010C5D8
+	.bss        start:0x00000DC8 end:0x00000DCC align:8
+
+
+
+STAGE/stg14_highway/shrinking_sprite_with_texture_task.c:
+	.text       start:0x00044914 end:0x00044E84
+	.rodata     start:0x00001410 end:0x00001450
+	.bss        start:0x00000DD0 end:0x00000DD4 align:8
+
+STAGE/stg14_highway/enemy_bullet.c:
+	.text       start:0x00044E84 end:0x00045BEC
+	.rodata     start:0x00001450 end:0x00001494
+	.bss        start:0x00000DD8 end:0x00000DDC align:8
+
+STAGE/stg14_highway/enemy_laser.c:
+	.text       start:0x00045BEC end:0x000465E4
+	.rodata     start:0x00001498 end:0x000014D0
+
+
+
+OBJECT/shared/enemy_light/queue/enemy_light_sprite_queue.c:
+	.text       start:0x000465E4 end:0x00046D50
+	.rodata     start:0x000014D0 end:0x00001564
+	.bss        start:0x00000DF0 end:0x00002DF4 align:8
+
+
+STAGE/stg14_highway/timed_burst.c:
+	.text       start:0x00046D50 end:0x000482C0
+	.data start:0x0010CFA8 end:0x0010EF0B align:8
+	.rodata     start:0x00001568 end:0x00001624
+	.bss        start:0x00002DF8 end:0x00002DFC align:8
+
+
+
+stg14D/assets/phasing_enemy_models.c:
+	.data start:0x0010EF10 end:0x00110DF7 align:8
+
+stg14D/assets/radical_highway_kumi_models.c:
+	.data start:0x00110E18 end:0x001129A0 align:8
+
+
+OBJECT/shared/animated_enemy/with_texture_state/animated_enemy.c:
+	.text       start:0x000482C0 end:0x000490DC
+	.rodata     start:0x00001628 end:0x00001670
+	.data       start:0x00110DF8 end:0x00110E14
+	.bss        start:0x00002E00 end:0x00002E04 align:8
+
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x000490DC end:0x0004B624
+	.rodata     start:0x00001670 end:0x0000170C
+	.data       start:0x001191D8 end:0x00119224 align:8
+	.bss        start:0x00002E08 end:0x00002E1C align:8
+
+
+OBJECT/sole_owner_original/stg14D/kumi_effect_model_and_bindings.c:
+	.data       start:0x00118220 end:0x001191D6 align:8
+
+
+
+
+STAGE/stg14_radical_highway/ai_enemy.c:
+	.data        start:0x00119228 end:0x0012A138 align:8
+	.bss         start:0x00002E20 end:0x00002E58 align:8
+	.text        start:0x0004B624 end:0x0004E0D0
+	.rodata      start:0x00001710 end:0x000017E8
+
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg14D/auto_00_00007AB0_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg14D/auto_00_00007BDC_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg14D/auto_00_00016910_text.c; complete allocated sections retained.
+common/stage_message_files.c:
+	.text        start:0x00016910 end:0x00016AB4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg14D/auto_00_000173D8_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg14D/auto_00_0003B1F8_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x0003B1F8 end:0x0003B218
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg14D/auto_00_0003E7A0_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg14D/auto_00_0004152C_text.c; complete allocated sections retained.
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text        start:0x0004152C end:0x000417E4
+	.rodata     start:0x000012E8 end:0x000012F0
+
+
+stg14D/assets/swing_distance_settings.c:
+	.data       start:0x000888A0 end:0x00088A70 align:8
+
+
+
+
+
+
+
+
+
+stg14D/assets/gun_texture_names.c:
+	.data       start:0x001129A0 end:0x001129E0 align:8
+
+
+STAGE/stg14_highway/stage_lifecycle.c:
+	.bss        start:0x00000000 end:0x00000268 align:8
+	.rodata     start:0x00000260 end:0x000002D8 align:8
+	.text       start:0x00007448 end:0x00007BDC
+	.data       start:0x000BBCF8 end:0x000C1B78 align:8
+
+
+
+
+stg14D/assets/projectile_and_sprite_queue_state.c:
+	.bss        start:0x00000DE0 end:0x00000DF0 align:8
+
+
+stg14D/assets/sdk_scene_assets.c:
+	.data start:0x00000000 end:0x0008889C align:32
+
+STAGE/stg14_highway/platform.c:
+	.data       start:0x000A6AC0 end:0x000A9FF0 align:32
+	.text       start:0x0000513C end:0x00006DFC
+	.rodata     start:0x000001D0 end:0x00000250
+
+
+
+
+
+# Original unit src/OBJECT/stg14D/assets/data100_AAA58.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_C0820.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_10C000.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_10A3F0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_888A8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_C4AA0.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg14D/assets/animation_animated_textures.c:
+	.data       start:0x000C4AA0 end:0x000C57C8 align:8
+
+
+
+stg14D/assets/chao_key_models.c:
+	.data       start:0x000C6B78 end:0x000C7EE4 align:8
+
+
+# Original unit src/OBJECT/stg14D/assets/data100_C2D60.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg14D/assets/snow_puff_texture_list.c:
+	.data       start:0x000C2D60 end:0x000C2FF0 align:8
+
+# Original unit src/OBJECT/stg14D/assets/data100_88A80.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg14D/assets/radical_highway_miu_sign.c:
+	.data       start:0x00088A80 end:0x000978A0 align:32
+
+# Original unit src/OBJECT/stg14D/assets/data100_FEBE0.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg14D/assets/data100_C2580.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg14D/assets/radical_highway_stage_texture.c:
+	.data       start:0x000C2578 end:0x000C263B align:8
+
+# Original unit src/OBJECT/stg14D/assets/data100_88B18.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_A54F8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_BB3D0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_10C5A8.c; typed stock Raw and final PLF exports exact.
+
+STAGE/stg14_highway/assets/attachment_bullet_assets.c:
+	.data start:0x0010C5D8 end:0x0010C9D8 align:8
+
+STAGE/stg14_highway/assets/expanding_projectile_resources.c:
+	.data start:0x0010C9D8 end:0x0010CFA8 align:8
+
+
+# Original unit src/OBJECT/stg14D/assets/data100_D5480.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_C1B78.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg14D/assets/nocon_task_name.c:
+	.data start:0x000C1B78 end:0x000C1B82 align:8
+
+# Original unit src/OBJECT/stg14D/assets/data100_C1B88.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_C2578.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg14D/assets/data100_C3040.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg14D/assets/activation_trail_minimum_speed.c:
+	.data start:0x000C3028 end:0x000C3155 align:8
+
+stg14D/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x000C3160 end:0x000C4A9D align:32
+
+
+# Original unit src/OBJECT/bulk_geometry/ggm0025.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0081.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0110.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0075.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0028.c; typed stock Raw and final PLF exports exact.
+
+
+stg14D/assets/highway_glow_prop_assets.c:
+	.data start:0x000A5540 end:0x000A6AA8 align:32
+
+
+STAGE/stg14_highway/lighting.c:
+	.text       start:0x00007BDC end:0x0000832C
+	.data       start:0x000C1B88 end:0x000C1B90
+	.bss        start:0x00000268 end:0x00000270
+
+STAGE/stg14_highway/stage_services.c:
+	.text       start:0x0002D114 end:0x0002DB2C
+	.data       start:0x000EF398 end:0x000EF40F
+
+common/message_cycle.c:
+	.text       start:0x000396E8 end:0x00039D4C
+
+
+stg14D/assets/ginja_geometry.c:
+	.data start:0x0009C9A0 end:0x000A13F4 align:32
+
+
+
+STAGE/stg14_highway/assets/model_prop_assets.c:
+	.data start:0x000A1460 end:0x000A3360 align:32
+
+
+STAGE/stg14_highway/assets/sikake_38_39_models.c:
+	.data start:0x000C7F00 end:0x000C84F8 align:32
+
+STAGE/stg14_highway/assets/chao_key_box_display_resources.c:
+	.data start:0x000C84F8 end:0x000C8660 align:8
+
+
+stg14D/assets/breakable_container_models.c:
+	.data       start:0x000C93A0 end:0x000CA37D align:32
+
+stg14D/assets/placement_target_models.c:
+	.data start:0x000CA380 end:0x000CB424 align:8
+
+
+
+
+
+
+
+
+stg14D/assets/ninja_meshes.c:
+	.data start:0x001129E0 end:0x00114E00 align:8
+
+
+stg14D/assets/interaction_models.c:
+	.data start:0x000D7980 end:0x000D9710 align:32
+
+STAGE/stg14_highway/assets/stage_interaction_messages.c:
+	.data       start:0x000D9710 end:0x000D97A8 align:8
+
+
+
+
+stg14D/assets/rotating_pickup_models.c:
+	.data start:0x00100FA0 end:0x0010417F align:32
+
+stg14D/assets/sikake_25_models.c:
+	.data       start:0x00104180 end:0x00104DF4 align:8
+
+stg14D/assets/render_objects.c:
+	.data start:0x00104E00 end:0x00107514 align:32
+
+stg14D/assets/normal_chunk_bank.c:
+	.data start:0x000DACE0 end:0x000EEA97 align:8
+
+
+
+
+
+
+
+
+STAGE/stg14_highway/assets/hint_box_textures.c:
+	.data start:0x000D1B88 end:0x000D28C0 align:8
+
+STAGE/stg14_highway/assets/hint_box_overlay_assets.c:
+	.data start:0x000D28C0 end:0x000D2A68 align:8
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00032A04 end:0x00032A60
+
+
+STAGE/stg14_highway/chunk_prop.c:
+	.text       start:0x000417E4 end:0x00041944
+	.rodata     start:0x000012F0 end:0x000012F4
+	.data       start:0x0010A3F0 end:0x0010A948 align:8
+
+STAGE/stg14_highway/collision_model_setup.c:
+	.text       start:0x00003DAC end:0x00003DF4
+
+STAGE/stg14_highway/forked_panel.c:
+	.text       start:0x00003DF4 end:0x00003E70
+
+STAGE/stg14_radical_highway/camera_flare_trail.c:
+	.text       start:0x00003E70 end:0x0000416C
+	.rodata     start:0x00000160 end:0x0000017C
+
+STAGE/stg14_highway/timed_placement_sound.c:
+	.text       start:0x000028D8 end:0x000029C8
+
+
+
+stg14D/fabsf.c:
+	.text       start:0x00001B1C end:0x00001B24
+
+# Radical Highway model, motion, and texture providers.
+STAGE/stg14_highway/assets/stage_texture_registrations.c:
+	.data       start:0x000B9950 end:0x000BBCF4 align:8
+
+STAGE/stg14_highway/assets/crash_effect_models_and_particles.c:
+	.data       start:0x000C1C90 end:0x000C2334 align:8
+
+
+
+
+STAGE/stg14_highway/assets/solid_motion_model.c:
+	.data start:0x000D7260 end:0x000D7968 align:8
+
+STAGE/stg14_highway/assets/upgrade_item_uv_and_polygons.c:
+	.data start:0x000DA970 end:0x000DACE0 align:8
+
+
+
+STAGE/stg14_highway/phase_dust.c:
+	.data       start:0x00107518 end:0x001076A0 align:8
+	.text       start:0x0003D104 end:0x0003E7A0
+	.rodata     start:0x000011A0 end:0x000011FC
+
+STAGE/stg14_highway/assets/metal_harbor_flight_and_uv_assets.c:
+	.data start:0x0010B5C8 end:0x0010C000 align:8
+
+STAGE/stg14_highway/assets/kumi_root_models_and_motions.c:
+	.data       start:0x00114E00 end:0x0011821F align:8
+
+
+
+
+
+
+
+
+
+STAGE/stg14_highway/assets/hud_item_icon_resources.c:
+	.data       start:0x000C2338 end:0x000C2578 align:8
+
+
+STAGE/stg14_highway/assets/upgrade_item_pickup_effect_assets.c:
+	.data       start:0x000EEA98 end:0x000EED96 align:8
+
+
+
+
+
+STAGE/stg14_highway/spring_player_platform.c:
+	.data       start:0x00108700 end:0x0010A3EC align:32
+	.text       start:0x0003FFE4 end:0x0004152C
+	.rodata     start:0x00001288 end:0x000012E8
+	.bss        start:0x00000DB8 end:0x00000DBC align:8
+
+
+
+
+
+
+
+
+
+
+
+stg14D/assets/capture_registry_storage.c:
+	.bss        start:0x00000270 end:0x00000678 align:8
+
+
+stg14D/assets/object_fog_state.c:
+	.bss        start:0x00000680 end:0x00000684 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000D70 end:0x00000D80 align:8
+
+
+
+stg19D/assets/hint_message_cycle_state.c:
+	.bss        start:0x00000DA0 end:0x00000DB0 align:8

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sandocean_ggc0155_data!.data:0xd1ecc",
+      "format": "asset:Fields_R_u32_u16_u16_A22_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_ecc_polygon_list_copy_vertex_stream"
+    },
+    {
+      "symbol": "sandocean_ggc0155_halfwords!.data:0xd1d70",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_ecc_polygon_list_copy_polygon_stream"
+    }
+  ]
+}

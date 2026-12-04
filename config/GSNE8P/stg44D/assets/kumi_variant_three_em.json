@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "madspace_textured_ground_enemy_data!.data:0xe8890",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_lbl_44_data_E8890"
+    },
+    {
+      "symbol": "mad_space_kumi_variant_three_emitter_polygons!.data:0xe897c",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_mad_space_kumi_variant_three_emitter_polygons"
+    },
+    {
+      "symbol": "mad_space_kumi_variant_three_emitter_vertices!.data:0xe8adc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_kumi_variant_three_emitter_vertices"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_variant_three_polygon_list_1!.data:0x96cfc",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_shared_ground_enemy_variant_three_polygon_list_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_polygon_list_2!.data:0x9732c",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_shared_ground_enemy_variant_three_polygon_list_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_polygon_list_3!.data:0x9761c",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_shared_ground_enemy_variant_three_polygon_list_3"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_signed_halfwords_1!.data:0x97900",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_shared_ground_enemy_variant_three_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_vertex_commands_1!.data:0x96690",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ground_enemy_variant_three_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_vertex_commands_2!.data:0x96a60",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ground_enemy_variant_three_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_vertex_commands_3!.data:0x96f70",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_shared_ground_enemy_variant_three_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_vertex_commands_4!.data:0x97440",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_ground_enemy_variant_three_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_vertex_commands_5!.data:0x97724",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_ground_enemy_variant_three_vertex_commands_5"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_vertex_commands_6!.data:0x97a70",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_ground_enemy_variant_three_vertex_commands_6"
+    }
+  ]
+}

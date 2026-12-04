@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_spring_head_materials_geometry_materials_1!.data:0x16208",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_spring_head_materials_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_spring_head_materials_geometry_materials_2!.data:0x16258",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_spring_head_materials_geometry_materials_2"
+    },
+    {
+      "symbol": "flying_dog_spring_head_materials_geometry_materials_3!.data:0x16260",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_spring_head_materials_geometry_materials_3"
+    }
+  ]
+}

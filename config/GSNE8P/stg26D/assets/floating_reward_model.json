@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_floating_reward_model_signed_halfwords!.data:0xad3dc",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_egg_quarters_floating_reward_model_signed_halfwords"
+    },
+    {
+      "symbol": "egg_quarters_floating_reward_model_vertex_commands!.data:0xad7b0",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_egg_quarters_floating_reward_model_vertex_commands"
+    }
+  ]
+}

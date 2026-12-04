@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ComObjDmySeTaskName!.data:0x5de40",
+      "format": "asset:u8:12",
+      "name": "ASSET_ComObjDmySeTaskName"
+    },
+    {
+      "symbol": "MeteorHerdContactCaptureTrailSignedWordValues!.data:0x5de2c",
+      "format": "asset:s32:5",
+      "name": "ASSET_MeteorHerdContactCaptureTrailSignedWordValues"
+    },
+    {
+      "symbol": "MeteorHerdContactCaptureTrailVectors!.data:0x5de20",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdContactCaptureTrailVectors"
+    }
+  ]
+}

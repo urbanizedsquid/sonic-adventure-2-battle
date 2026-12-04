@@ -1,0 +1,17 @@
+{
+  "sources_sha256": "906e5ff680bb8063d21e193020245e864ccac0594ca32cf3a199733a13eefbf5",
+  "authenticated_inline_asset_bytes": 0,
+  "measured_inline_bytes_at_least": 1180586,
+  "largest_measured_span": {
+    "source": "src/MAIN/stage_status.c",
+    "symbol": "stageResultAssets",
+    "full_span_bytes": 5048,
+    "authored_scalar_bytes": 5004,
+    "code_like": true,
+    "disposition": "Display and voice parameters for the stage results screen"
+  },
+  "evidence_sha256": {
+    "census": "9099058854d541bc724a975d5b02e43e8e4d00773a2180c9057f7e1c2cf78fc8",
+    "release_binding": "560303761c5d10683d15aeadd1ffe58d6930602a8a1a112973b309dc035c0d88"
+  }
+}

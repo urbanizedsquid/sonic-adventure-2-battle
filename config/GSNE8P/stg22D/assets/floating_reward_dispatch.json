@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardPolygons!.data:0xd7c3c",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_FloatingRewardPolygons"
+    }
+  ]
+}

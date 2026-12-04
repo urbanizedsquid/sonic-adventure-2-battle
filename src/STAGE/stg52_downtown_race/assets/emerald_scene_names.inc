@@ -1,0 +1,851 @@
+#define green_forest_sikake_14_32_label_2 short_city_2p_sikake_05_10_43_45_models_sikake_14_32_texture_name
+#include "src/OBJECT/shared/assets/collectible/emeralds/emerald_scene_names.inc"
+
+#include "assets/stg52D/emerald_scene_names.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[137];
+    Uint32 end;
+} CnkNormalStream137;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[16];
+    Uint32 end;
+} CnkNormalStream16;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[14];
+    Uint32 end;
+} CnkNormalStream14;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[11];
+    Uint32 end;
+} CnkNormalStream11;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[4];
+    Uint32 end;
+} CnkNormalStream4;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[39];
+    Uint32 end;
+} CnkNormalStream39;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[23];
+    Uint32 end;
+} CnkNormalStream23;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkNormalStream137[(sizeof(CnkNormalStream137)==3300)?1:-1];
+typedef char CheckSize_CnkNormalStream8[(sizeof(CnkNormalStream8)==204)?1:-1];
+typedef char CheckSize_CnkNormalStream16[(sizeof(CnkNormalStream16)==396)?1:-1];
+typedef char CheckSize_CnkNormalStream14[(sizeof(CnkNormalStream14)==348)?1:-1];
+typedef char CheckSize_CnkNormalStream11[(sizeof(CnkNormalStream11)==276)?1:-1];
+typedef char CheckSize_CnkNormalStream4[(sizeof(CnkNormalStream4)==108)?1:-1];
+typedef char CheckSize_CnkNormalStream39[(sizeof(CnkNormalStream39)==948)?1:-1];
+typedef char CheckSize_CnkNormalStream23[(sizeof(CnkNormalStream23)==564)?1:-1];
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_14_32_texture_name[13];
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_05_64_name[13];
+extern NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_01[2];
+extern NJS_TEXLIST GoalRingGCBaseTextureList;
+extern Sint16 downtown_race_goal_ring_gcbase_model_polygon_commands[360];
+extern CnkNormalStream137 short_city_2p_sikake_05_10_43_45_models_vertex_commands_01;
+extern NJS_CNK_MODEL GoalRingGCBaseModel;
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_10_128_name[14];
+extern NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_02[1];
+extern NJS_TEXLIST GoalRingGCStandardMissionIndicatorTextureList;
+extern Sint16 downtown_race_goal_ring_gcstandard_mission_indicator_model_polygon_commands[40];
+extern CnkNormalStream8 short_city_2p_sikake_05_10_43_45_models_vertex_commands_02;
+extern NJS_CNK_MODEL GoalRingGCStandardMissionIndicatorModel;
+extern NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_03[1];
+extern NJS_TEXLIST GoalRingGCAlternateMissionIndicatorTextureList;
+extern Sint16 downtown_race_goal_ring_gcalternate_mission_indicator_model_polygon_commands[40];
+extern CnkNormalStream8 short_city_2p_sikake_05_10_43_45_models_vertex_commands_03;
+extern NJS_CNK_MODEL GoalRingGCAlternateMissionIndicatorModel;
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_43_32_name[13];
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_44_32_name[13];
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_45_64_name[13];
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_49_64_name[13];
+extern NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_04[4];
+extern NJS_TEXLIST GoalRingGCIdleAnimatedTextureList;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_01_model_polygon_commands[132];
+extern CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_04;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_01_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_01;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_02_model_polygon_commands[128];
+extern CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_05;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_02_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_02;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_03_model_polygon_commands[134];
+extern CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_06;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_03_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_03;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_04_model_polygon_commands[96];
+extern CnkNormalStream11 short_city_2p_sikake_05_10_43_45_models_vertex_commands_07;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_04_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_04;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_05_model_polygon_commands[132];
+extern CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_08;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_05_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_05;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_06_model_polygon_commands[26];
+extern CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_09;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_06_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_06;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_07_model_polygon_commands[26];
+extern CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_10;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_07_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_07;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_model_01_polygon_commands[344];
+extern CnkNormalStream39 short_city_2p_sikake_05_10_43_45_models_vertex_commands_11;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_01;
+extern NJS_CNK_OBJECT GoalRingGCIdleBillboardNode;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_model_02_polygon_commands[186];
+extern CnkNormalStream23 short_city_2p_sikake_05_10_43_45_models_vertex_commands_12;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_02;
+extern NJS_CNK_OBJECT GoalRingGCIdleAnimatedObject;
+extern NJS_MKEY_F short_city_2p_sikake_05_10_43_45_models_float_keys_01[2];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_01[2];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_02[10];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_03[10];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_04[10];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_05[10];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_06[10];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_07[2];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_08[2];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_09[10];
+extern NJS_MDATA2 short_city_2p_sikake_05_10_43_45_models_motion_tracks_01[9];
+extern NJS_MOTION GoalRingGCIdleMotion;
+extern char short_city_2p_sikake_05_10_43_45_models_sikake_48_64_name[13];
+extern NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_05[4];
+extern NJS_TEXLIST GoalRingGCActiveAnimatedTextureList;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_08_model_polygon_commands[132];
+extern CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_13;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_08_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_08;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_09_model_polygon_commands[128];
+extern CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_14;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_09_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_09;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_10_model_polygon_commands[134];
+extern CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_15;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_10_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_10;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_11_model_polygon_commands[96];
+extern CnkNormalStream11 short_city_2p_sikake_05_10_43_45_models_vertex_commands_16;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_11_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_11;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_12_model_polygon_commands[132];
+extern CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_17;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_12_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_12;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_13_model_polygon_commands[26];
+extern CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_18;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_13_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_13;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_14_model_polygon_commands[26];
+extern CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_19;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_14_model;
+extern NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_14;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_model_03_polygon_commands[344];
+extern CnkNormalStream39 short_city_2p_sikake_05_10_43_45_models_vertex_commands_20;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_03;
+extern NJS_CNK_OBJECT GoalRingGCActiveBillboardNode;
+extern Sint16 short_city_2p_sikake_05_10_43_45_models_model_04_polygon_commands[186];
+extern CnkNormalStream23 short_city_2p_sikake_05_10_43_45_models_vertex_commands_21;
+extern NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_04;
+extern NJS_CNK_OBJECT GoalRingGCActiveAnimatedObject;
+extern NJS_MKEY_F short_city_2p_sikake_05_10_43_45_models_float_keys_02[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_10[2];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_11[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_12[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_13[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_14[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_15[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_16[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_17[20];
+extern NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_18[20];
+extern NJS_MDATA2 short_city_2p_sikake_05_10_43_45_models_motion_tracks_02[9];
+extern NJS_MOTION GoalRingGCActiveMotion;
+
+char short_city_2p_sikake_05_10_43_45_models_sikake_05_64_name[13] __attribute__((aligned(4))) = "sikake_05_64";
+
+NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_01[2] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_texture_names_01.inc"
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_01_fields_0(short_city_2p_sikake_05_10_43_45_models_sikake_14_32_texture_name) },
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_01_fields_1(short_city_2p_sikake_05_10_43_45_models_sikake_05_64_name) },
+};
+
+NJS_TEXLIST GoalRingGCBaseTextureList = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_1_fields_0(short_city_2p_sikake_05_10_43_45_models_texture_names_01)
+};
+
+Sint16 downtown_race_goal_ring_gcbase_model_polygon_commands[360] = {
+ASSET_lbl_52_data_185AB0
+};
+
+CnkNormalStream137 short_city_2p_sikake_05_10_43_45_models_vertex_commands_01 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL GoalRingGCBaseModel = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_chunk_models_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_models_copy_1_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_01, downtown_race_goal_ring_gcbase_model_polygon_commands)
+};
+
+char short_city_2p_sikake_05_10_43_45_models_sikake_10_128_name[14] __attribute__((aligned(4))) = "sikake_10_128";
+
+NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_02[1] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_texture_names_02.inc"
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_02_fields_0(short_city_2p_sikake_05_10_43_45_models_sikake_10_128_name) },
+};
+
+NJS_TEXLIST GoalRingGCStandardMissionIndicatorTextureList = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_2_fields_0(short_city_2p_sikake_05_10_43_45_models_texture_names_02)
+};
+
+Sint16 downtown_race_goal_ring_gcstandard_mission_indicator_model_polygon_commands[40] = {
+ASSET_lbl_52_data_186AA0
+};
+
+CnkNormalStream8 short_city_2p_sikake_05_10_43_45_models_vertex_commands_02 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL GoalRingGCStandardMissionIndicatorModel = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_chunk_models_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_models_copy_2_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_02, downtown_race_goal_ring_gcstandard_mission_indicator_model_polygon_commands)
+};
+
+NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_03[1] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_texture_names_03.inc"
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_03_fields_0(short_city_2p_sikake_05_10_43_45_models_sikake_10_128_name) },
+};
+
+NJS_TEXLIST GoalRingGCAlternateMissionIndicatorTextureList = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_3.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_3_fields_0(short_city_2p_sikake_05_10_43_45_models_texture_names_03)
+};
+
+Sint16 downtown_race_goal_ring_gcalternate_mission_indicator_model_polygon_commands[40] = {
+ASSET_lbl_52_data_186BE8
+};
+
+CnkNormalStream8 short_city_2p_sikake_05_10_43_45_models_vertex_commands_03 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL GoalRingGCAlternateMissionIndicatorModel = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_chunk_models_copy_3.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_models_copy_3_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_03, downtown_race_goal_ring_gcalternate_mission_indicator_model_polygon_commands)
+};
+
+char short_city_2p_sikake_05_10_43_45_models_sikake_43_32_name[13] __attribute__((aligned(4))) = "sikake_43_32";
+
+char short_city_2p_sikake_05_10_43_45_models_sikake_44_32_name[13] __attribute__((aligned(4))) = "sikake_44_32";
+
+char short_city_2p_sikake_05_10_43_45_models_sikake_45_64_name[13] __attribute__((aligned(4))) = "sikake_45_64";
+
+char short_city_2p_sikake_05_10_43_45_models_sikake_49_64_name[13] __attribute__((aligned(4))) = "sikake_49_64";
+
+NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_04[4] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_texture_names_04.inc"
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_04_fields_0(short_city_2p_sikake_05_10_43_45_models_sikake_43_32_name) },
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_04_fields_1(short_city_2p_sikake_05_10_43_45_models_sikake_44_32_name) },
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_04_fields_2(short_city_2p_sikake_05_10_43_45_models_sikake_45_64_name) },
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_04_fields_3(short_city_2p_sikake_05_10_43_45_models_sikake_49_64_name) },
+};
+
+NJS_TEXLIST GoalRingGCIdleAnimatedTextureList = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_4.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_4_fields_0(short_city_2p_sikake_05_10_43_45_models_texture_names_04)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_01_model_polygon_commands[132] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_01_model_polygon_commands
+};
+
+CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_04 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_01_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_01_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_01_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_04, short_city_2p_sikake_05_10_43_45_models_01_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_01 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_01.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_01_fields_0(&short_city_2p_sikake_05_10_43_45_models_01_model, NULL, NULL)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_02_model_polygon_commands[128] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_02_model_polygon_commands
+};
+
+CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_05 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_02_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_02_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_02_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_05, short_city_2p_sikake_05_10_43_45_models_02_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_02 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_02.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_02_fields_0(&short_city_2p_sikake_05_10_43_45_models_02_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_01)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_03_model_polygon_commands[134] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_03_model_polygon_commands
+};
+
+CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_06 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_06
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_03_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_03_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_03_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_06, short_city_2p_sikake_05_10_43_45_models_03_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_03 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_03.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_03_fields_0(&short_city_2p_sikake_05_10_43_45_models_03_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_02)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_04_model_polygon_commands[96] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_04_model_polygon_commands
+};
+
+CnkNormalStream11 short_city_2p_sikake_05_10_43_45_models_vertex_commands_07 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_07
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_04_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_04_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_04_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_07, short_city_2p_sikake_05_10_43_45_models_04_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_04 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_04.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_04_fields_0(&short_city_2p_sikake_05_10_43_45_models_04_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_03)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_05_model_polygon_commands[132] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_05_model_polygon_commands
+};
+
+CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_08 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_08
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_05_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_05_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_05_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_08, short_city_2p_sikake_05_10_43_45_models_05_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_05 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_05.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_05_fields_0(&short_city_2p_sikake_05_10_43_45_models_05_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_04)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_06_model_polygon_commands[26] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_06_model_polygon_commands
+};
+
+CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_09 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_09
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_06_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_06_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_06_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_09, short_city_2p_sikake_05_10_43_45_models_06_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_06 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_06.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_06_fields_0(&short_city_2p_sikake_05_10_43_45_models_06_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_05)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_07_model_polygon_commands[26] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_07_model_polygon_commands
+};
+
+CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_10 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_10
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_07_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_07_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_07_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_10, short_city_2p_sikake_05_10_43_45_models_07_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_07 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_07.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_07_fields_0(&short_city_2p_sikake_05_10_43_45_models_07_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_06)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_model_01_polygon_commands[344] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_model_01_polygon_commands
+};
+
+CnkNormalStream39 short_city_2p_sikake_05_10_43_45_models_vertex_commands_11 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_11
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_01 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_model_01.inc"
+    short_city_2p_sikake_05_10_43_45_models_model_01_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_11, short_city_2p_sikake_05_10_43_45_models_model_01_polygon_commands)
+};
+
+NJS_CNK_OBJECT GoalRingGCIdleBillboardNode = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_1_fields_0(&short_city_2p_sikake_05_10_43_45_models_model_01, NULL, &short_city_2p_sikake_05_10_43_45_models_object_07)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_model_02_polygon_commands[186] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_model_02_polygon_commands
+};
+
+CnkNormalStream23 short_city_2p_sikake_05_10_43_45_models_vertex_commands_12 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_12
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_02 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_model_02.inc"
+    short_city_2p_sikake_05_10_43_45_models_model_02_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_12, short_city_2p_sikake_05_10_43_45_models_model_02_polygon_commands)
+};
+
+NJS_CNK_OBJECT GoalRingGCIdleAnimatedObject = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_2_fields_0(&short_city_2p_sikake_05_10_43_45_models_model_02, &GoalRingGCIdleBillboardNode, NULL)
+};
+
+NJS_MKEY_F short_city_2p_sikake_05_10_43_45_models_float_keys_01[2] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_float_keys_01
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_01[2] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_01
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_02[10] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_02
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_03[10] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_03
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_04[10] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_04
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_05[10] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_05
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_06[10] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_06
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_07[2] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_07
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_08[2] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_08
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_09[10] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_09
+};
+
+NJS_MDATA2 short_city_2p_sikake_05_10_43_45_models_motion_tracks_01[9] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_motion_tracks_01.inc"
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_0(short_city_2p_sikake_05_10_43_45_models_float_keys_01, short_city_2p_sikake_05_10_43_45_models_angle_keys_01) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_1(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_02) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_2(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_03) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_3(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_04) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_4(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_05) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_5(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_06) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_6(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_07) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_7(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_08) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_01_fields_8(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_09) },
+};
+
+NJS_MOTION GoalRingGCIdleMotion = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_motions_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_motions_copy_1_fields_0(short_city_2p_sikake_05_10_43_45_models_motion_tracks_01)
+};
+
+char short_city_2p_sikake_05_10_43_45_models_sikake_48_64_name[13] __attribute__((aligned(4))) = "sikake_48_64";
+
+NJS_TEXNAME short_city_2p_sikake_05_10_43_45_models_texture_names_05[4] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_texture_names_05.inc"
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_05_fields_0(short_city_2p_sikake_05_10_43_45_models_sikake_43_32_name) },
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_05_fields_1(short_city_2p_sikake_05_10_43_45_models_sikake_44_32_name) },
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_05_fields_2(short_city_2p_sikake_05_10_43_45_models_sikake_45_64_name) },
+    { short_city_2p_sikake_05_10_43_45_models_texture_names_05_fields_3(short_city_2p_sikake_05_10_43_45_models_sikake_48_64_name) },
+};
+
+NJS_TEXLIST GoalRingGCActiveAnimatedTextureList = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_5.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_5_fields_0(short_city_2p_sikake_05_10_43_45_models_texture_names_05)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_08_model_polygon_commands[132] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_08_model_polygon_commands
+};
+
+CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_13 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_13
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_08_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_08_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_08_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_13, short_city_2p_sikake_05_10_43_45_models_08_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_08 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_08.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_08_fields_0(&short_city_2p_sikake_05_10_43_45_models_08_model, NULL, NULL)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_09_model_polygon_commands[128] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_09_model_polygon_commands
+};
+
+CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_14 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_14
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_09_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_09_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_09_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_14, short_city_2p_sikake_05_10_43_45_models_09_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_09 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_09.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_09_fields_0(&short_city_2p_sikake_05_10_43_45_models_09_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_08)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_10_model_polygon_commands[134] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_10_model_polygon_commands
+};
+
+CnkNormalStream14 short_city_2p_sikake_05_10_43_45_models_vertex_commands_15 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_15
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_10_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_10_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_10_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_15, short_city_2p_sikake_05_10_43_45_models_10_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_10 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_10.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_10_fields_0(&short_city_2p_sikake_05_10_43_45_models_10_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_09)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_11_model_polygon_commands[96] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_11_model_polygon_commands
+};
+
+CnkNormalStream11 short_city_2p_sikake_05_10_43_45_models_vertex_commands_16 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_16
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_11_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_11_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_11_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_16, short_city_2p_sikake_05_10_43_45_models_11_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_11 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_11.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_11_fields_0(&short_city_2p_sikake_05_10_43_45_models_11_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_10)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_12_model_polygon_commands[132] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_12_model_polygon_commands
+};
+
+CnkNormalStream16 short_city_2p_sikake_05_10_43_45_models_vertex_commands_17 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_17
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_12_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_12_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_12_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_17, short_city_2p_sikake_05_10_43_45_models_12_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_12 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_12.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_12_fields_0(&short_city_2p_sikake_05_10_43_45_models_12_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_11)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_13_model_polygon_commands[26] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_13_model_polygon_commands
+};
+
+CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_18 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_18
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_13_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_13_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_13_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_18, short_city_2p_sikake_05_10_43_45_models_13_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_13 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_13.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_13_fields_0(&short_city_2p_sikake_05_10_43_45_models_13_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_12)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_14_model_polygon_commands[26] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_14_model_polygon_commands
+};
+
+CnkNormalStream4 short_city_2p_sikake_05_10_43_45_models_vertex_commands_19 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_19
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_14_model = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_14_model.inc"
+    short_city_2p_sikake_05_10_43_45_models_14_model_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_19, short_city_2p_sikake_05_10_43_45_models_14_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT short_city_2p_sikake_05_10_43_45_models_object_14 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_object_14.inc"
+    short_city_2p_sikake_05_10_43_45_models_object_14_fields_0(&short_city_2p_sikake_05_10_43_45_models_14_model, NULL, &short_city_2p_sikake_05_10_43_45_models_object_13)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_model_03_polygon_commands[344] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_model_03_polygon_commands
+};
+
+CnkNormalStream39 short_city_2p_sikake_05_10_43_45_models_vertex_commands_20 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_20
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_03 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_model_03.inc"
+    short_city_2p_sikake_05_10_43_45_models_model_03_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_20, short_city_2p_sikake_05_10_43_45_models_model_03_polygon_commands)
+};
+
+NJS_CNK_OBJECT GoalRingGCActiveBillboardNode = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_3.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_3_fields_0(&short_city_2p_sikake_05_10_43_45_models_model_03, NULL, &short_city_2p_sikake_05_10_43_45_models_object_14)
+};
+
+Sint16 short_city_2p_sikake_05_10_43_45_models_model_04_polygon_commands[186] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_model_04_polygon_commands
+};
+
+CnkNormalStream23 short_city_2p_sikake_05_10_43_45_models_vertex_commands_21 = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_vertex_commands_21
+};
+
+NJS_CNK_MODEL short_city_2p_sikake_05_10_43_45_models_model_04 = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_model_04.inc"
+    short_city_2p_sikake_05_10_43_45_models_model_04_fields_0((Sint32*)&short_city_2p_sikake_05_10_43_45_models_vertex_commands_21, short_city_2p_sikake_05_10_43_45_models_model_04_polygon_commands)
+};
+
+NJS_CNK_OBJECT GoalRingGCActiveAnimatedObject = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_4.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_4_fields_0(&short_city_2p_sikake_05_10_43_45_models_model_04, &GoalRingGCActiveBillboardNode, NULL)
+};
+
+NJS_MKEY_F short_city_2p_sikake_05_10_43_45_models_float_keys_02[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_float_keys_02
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_10[2] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_10
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_11[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_11
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_12[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_12
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_13[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_13
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_14[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_14
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_15[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_15
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_16[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_16
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_17[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_17
+};
+
+NJS_MKEY_A short_city_2p_sikake_05_10_43_45_models_angle_keys_18[20] = {
+ASSET_short_city_2p_sikake_05_10_43_45_models_angle_keys_18
+};
+
+NJS_MDATA2 short_city_2p_sikake_05_10_43_45_models_motion_tracks_02[9] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_motion_tracks_02.inc"
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_0(short_city_2p_sikake_05_10_43_45_models_float_keys_02, short_city_2p_sikake_05_10_43_45_models_angle_keys_10) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_1(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_11) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_2(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_12) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_3(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_13) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_4(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_14) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_5(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_15) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_6(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_16) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_7(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_17) },
+    { short_city_2p_sikake_05_10_43_45_models_motion_tracks_02_fields_8(NULL, short_city_2p_sikake_05_10_43_45_models_angle_keys_18) },
+};
+
+NJS_MOTION GoalRingGCActiveMotion = {
+#include "assets/stg52D/shared_sikake_05_10_14_43_44_models_motions_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_motions_copy_2_fields_0(short_city_2p_sikake_05_10_43_45_models_motion_tracks_02)
+};
+
+extern NJS_TEXLIST GoalRingGCBaseTextureList;
+extern NJS_TEXLIST GoalRingGCStandardMissionIndicatorTextureList;
+extern NJS_TEXLIST GoalRingGCAlternateMissionIndicatorTextureList;
+extern NJS_TEXLIST GoalRingGCIdleAnimatedTextureList;
+extern NJS_TEXLIST GoalRingGCActiveAnimatedTextureList;
+extern NJS_TEXLIST RingGroupTextures;
+
+NJS_TEXLIST *short_city_2p_sikake_05_10_43_45_models_texture_list_table[7] = {
+#include "assets/stg52D/short_city_2p_sikake_05_10_43_45_models_texture_list_table.inc"
+    short_city_2p_sikake_05_10_43_45_models_texture_list_table_fields_0(&GoalRingGCBaseTextureList, &GoalRingGCStandardMissionIndicatorTextureList, &GoalRingGCAlternateMissionIndicatorTextureList, &GoalRingGCIdleAnimatedTextureList, &GoalRingGCActiveAnimatedTextureList, &RingGroupTextures),
+};
+
+
+#include "src/OBJECT/shared/assets/cannons_core_knuckles/cannons_core_knuckles_goal_ring_parameters.inc"
+
+#include "assets/stg52D/emerald_scene_names_part_02.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+#include <OBJECT/chunk_normal_stream77.h>
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkNormalStream77[(sizeof(CnkNormalStream77)==1860)?1:-1];
+extern char short_city_2p_hint_box_textures_sikake_02_128_name[14];
+extern char short_city_2p_hint_box_textures_sikake_03_64_name[13];
+extern char short_city_2p_hint_box_textures_sikake_04_64_name[13];
+extern char short_city_2p_hint_box_textures_sikake_11_64_name[13];
+extern char short_city_2p_hint_box_textures_sikake_12_64_texture_name[13];
+extern NJS_TEXNAME short_city_2p_hint_box_textures_texture_names[5];
+extern NJS_TEXLIST hintBoxBaseTextures;
+extern Sint16 downtown_race_hint_box_overlay_models_chunk_models_1_polygon_stream[688];
+extern CnkNormalStream77 short_city_2p_hint_box_textures_vertex_commands;
+
+char short_city_2p_hint_box_textures_sikake_02_128_name[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char short_city_2p_hint_box_textures_sikake_03_64_name[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+char short_city_2p_hint_box_textures_sikake_04_64_name[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+char short_city_2p_hint_box_textures_sikake_11_64_name[13] __attribute__((aligned(4))) = "sikake_11_64";
+
+char short_city_2p_hint_box_textures_sikake_12_64_texture_name[13] __attribute__((aligned(4))) = "sikake_12_64";
+
+NJS_TEXNAME short_city_2p_hint_box_textures_texture_names[5] = {
+#include "assets/stg52D/short_city_2p_hint_box_textures_texture_names.inc"
+    { short_city_2p_hint_box_textures_texture_names_fields_0(short_city_2p_hint_box_textures_sikake_02_128_name) },
+    { short_city_2p_hint_box_textures_texture_names_fields_1(short_city_2p_hint_box_textures_sikake_03_64_name) },
+    { short_city_2p_hint_box_textures_texture_names_fields_2(short_city_2p_hint_box_textures_sikake_04_64_name) },
+    { short_city_2p_hint_box_textures_texture_names_fields_3(short_city_2p_hint_box_textures_sikake_11_64_name) },
+    { short_city_2p_hint_box_textures_texture_names_fields_4(short_city_2p_hint_box_textures_sikake_12_64_texture_name) },
+};
+
+NJS_TEXLIST hintBoxBaseTextures = {
+#include "assets/stg52D/F033_base_textures.inc"
+    F033_base_textures_fields_0(short_city_2p_hint_box_textures_texture_names)
+};
+
+Sint16 downtown_race_hint_box_overlay_models_chunk_models_1_polygon_stream[688] = {
+ASSET_lbl_52_data_18B3FC
+};
+
+CnkNormalStream77 short_city_2p_hint_box_textures_vertex_commands = {
+ASSET_short_city_2p_hint_box_textures_vertex_commands
+};
+
+#define shared_hint_box_overlay_models_chunk_models_1 downtown_race_hint_box_overlay_models_chunk_models_1
+#define shared_hint_box_overlay_models_texture_names downtown_race_hint_box_overlay_models_texture_names
+#define shared_hint_box_overlay_models_polygon_list downtown_race_hint_box_overlay_models_polygon_list
+#define shared_hint_box_overlay_models_chunk_models_2 downtown_race_hint_box_overlay_models_chunk_models_2
+#define shared_hint_box_overlay_models_texture_lists stg52_short_city_2p_barrier_and_board_textures_texture_list_table_02_pointer_table_03
+#define shared_hint_box_textures_signed_words_bank short_city_2p_hint_box_textures_vertex_commands
+#define shared_hint_box_textures_signed_halfwords_bank downtown_race_hint_box_overlay_models_chunk_models_1_polygon_stream
+#define shared_hint_box_textures_sikake_12_64_text_bank short_city_2p_hint_box_textures_sikake_12_64_texture_name
+/* Keep the Stage03 bindings for the shared provider. */
+#define cannons_core_knuckles_hint_box_geometry_vertex_commands shared_hint_box_textures_signed_words_bank
+#define shared_hint_box_overlay_models_chunk_models_1_polygon_commands shared_hint_box_textures_signed_halfwords_bank
+#define cannons_core_knuckles_hint_box_geometry_sikake_12_64_texture_name shared_hint_box_textures_sikake_12_64_text_bank
+#include "src/OBJECT/shared/assets/effects/sprites/cannons_core_hint_box_overlay_models.inc"

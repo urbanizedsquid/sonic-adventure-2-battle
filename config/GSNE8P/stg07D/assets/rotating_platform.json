@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_sikake_01_128_label_2!.data:0x58250",
+      "format": "asset:u8:14",
+      "name": "ASSET_aquatic_mine_sikake_01_128_label_2"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_01_128_label_3!.data:0x594e0",
+      "format": "asset:u8:14",
+      "name": "ASSET_aquatic_mine_sikake_01_128_label_3"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_04_64_label_2!.data:0x58260",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_04_64_label_2"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_04_64_label_3!.data:0x594f0",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_04_64_label_3"
+    },
+    {
+      "symbol": "rotating_platform_collision_shapes!.data:0x59bb8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_rotating_platform_collision_shapes"
+    },
+    {
+      "symbol": "rotatingPlatformCenterShadowScale!.data:0x59c78",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformCenterShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformEndShadowScale!.data:0x59c7c",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformEndShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformParticleScalar!.data:0x59c80",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformParticleScalar"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_platform_models_signed_halfwords_2!.data:0x59520",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_aquatic_mine_rotating_platform_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_platform_models_signed_words_2!.data:0x59558",
+      "format": "asset:Sint32:39",
+      "name": "ASSET_aquatic_mine_rotating_platform_models_signed_words_2"
+    },
+    {
+      "symbol": "rotating_platform_vectors_01!.data:0x59c84",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_01"
+    },
+    {
+      "symbol": "rotating_platform_vectors_02!.data:0x59c90",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_02"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_platform_models_signed_halfwords_1!.data:0x58290",
+      "format": "asset:Sint16:898",
+      "name": "ASSET_aquatic_mine_rotating_platform_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_platform_models_signed_halfwords_3!.data:0x5960c",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_aquatic_mine_rotating_platform_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_platform_models_signed_words_1!.data:0x58994",
+      "format": "asset:Sint32:717",
+      "name": "ASSET_aquatic_mine_rotating_platform_models_signed_words_1"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_platform_models_signed_words_3!.data:0x598cc",
+      "format": "asset:Sint32:165",
+      "name": "ASSET_aquatic_mine_rotating_platform_models_signed_words_3"
+    }
+  ]
+}

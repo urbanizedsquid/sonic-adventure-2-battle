@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_mechanical_surface_model_chunk_model_polygons!.data:0x54318",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_egg_quarters_mechanical_surface_model_chunk_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_surface_model_chunk_model_vertices!.data:0x5441c",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_egg_quarters_mechanical_surface_model_chunk_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sonicvsshadow_lifecycle_float_value!.rodata:0x88",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_rodata_88"
+    },
+    {
+      "symbol": "sonic_shadow_log_long_range_cull_limit!.rodata:0x80",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_rodata_80"
+    },
+    {
+      "symbol": "sonic_vs_shadow_1_stage_lifecycle_radius_threshold!.rodata:0x84",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_rodata_84"
+    },
+    {
+      "symbol": "sonic_shadow_toboku_init_float_three!.rodata:0x8c",
+      "format": "asset:f32",
+      "name": "ASSET_sonic_shadow_toboku_init_float_three"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+#include <include/menu/advertise/title_menu.h>
+
+TitleMenuOpacity advertise_title_menu_panel_state_title_menu_opacity;
+MenuEntry advertise_title_menu_panel_state_menu_entry_values[5];
+MenuState advertise_title_menu_panel_state_menu_state;

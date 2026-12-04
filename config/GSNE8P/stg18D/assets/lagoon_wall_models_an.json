@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_geometry_materials_3!.data:0x99580",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_geometry_materials_3"
+    },
+    {
+      "symbol": "dry_lagoon_side_wind_base_amplitude!.data:0x99a70",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_99A70"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_signed_words_1!.data:0x99a60",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_signed_words_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_signed_words_2!.data:0x99a64",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_signed_words_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_signed_words_3!.data:0x99a68",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_signed_words_3"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_signed_words_4!.data:0x99a6c",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_signed_words_4"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_signed_words_5!.data:0x99a74",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_signed_words_5"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_signed_words_6!.data:0x99a78",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_signed_words_6"
+    },
+    {
+      "symbol": "dry_lagoon_side_wind_falloff_distance!.data:0x99a7c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_99A7C"
+    },
+    {
+      "symbol": "dry_lagoon_side_wind_update_float_three_quarters!.data:0x99a80",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_side_wind_update_float_three_quarters"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_parameters!.data:0x99a84",
+      "format": "asset:f32:7",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_parameters"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_geometry_materials_1!.data:0x99528",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_geometry_materials_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_geometry_materials_2!.data:0x99578",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_geometry_materials_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_materials!.data:0x99734",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_materials"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_object_model_meshes_1_indices!.data:0x99748",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_geometry_meshes_1_display_list!.data:0x995a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_geometry_meshes_2_display_list!.data:0x99640",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_geometry_meshes_3_display_list!.data:0x996a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_geometry_model_vertex_arrays_2_components!.data:0x9931c",
+      "format": "asset:Uint32:40",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_points_1!.data:0x9913c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_points_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_points_2!.data:0x997e4",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_points_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_textures!.data:0x993bc",
+      "format": "asset:NJS_TEX:75",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_textures"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_wall_models_and_settings_vectors!.data:0x998ec",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_dry_lagoon_lagoon_wall_models_and_settings_vectors"
+    }
+  ]
+}

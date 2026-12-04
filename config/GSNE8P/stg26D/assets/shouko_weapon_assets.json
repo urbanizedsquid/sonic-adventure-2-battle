@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "kyoko_enemy_collision_shapes!.data:0x110bbc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kyoko_enemy_collision_shapes"
+    },
+    {
+      "symbol": "egg_quarters_shouko_weapon_assets_chunk_model_2_polygon_list!.data:0x10fb18",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_egg_quarters_shouko_weapon_assets_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "egg_quarters_shouko_weapon_assets_chunk_object_model_polygon_list!.data:0x10f718",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_egg_quarters_shouko_weapon_assets_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "egg_quarters_shouko_weapon_assets_chunk_object_model_vertices!.data:0x10f8c4",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_egg_quarters_shouko_weapon_assets_chunk_object_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_shouko_weapon_assets_chunk_model_2_vertices!.data:0x10fbb8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_egg_quarters_shouko_weapon_assets_chunk_model_2_vertices"
+    }
+  ]
+}

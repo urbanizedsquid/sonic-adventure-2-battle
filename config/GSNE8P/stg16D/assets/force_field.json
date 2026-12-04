@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_get_canyon_wind_strength_float_quarter!.rodata:0x2b4",
+      "format": "asset:float:1",
+      "name": "ASSET_wild_canyon_get_canyon_wind_strength_float_quarter"
+    }
+  ]
+}

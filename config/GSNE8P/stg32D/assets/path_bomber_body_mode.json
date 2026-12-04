@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_path_bomber_body_model_vertices!.data:0xe0388",
+      "format": "asset:Fields_R_u32_u16_u16_A83_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_path_bomber_body_model_vertices"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_body_model_vector_keys!.data:0xe0bac",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_meteor_herd_path_bomber_body_model_vector_keys"
+    }
+  ]
+}

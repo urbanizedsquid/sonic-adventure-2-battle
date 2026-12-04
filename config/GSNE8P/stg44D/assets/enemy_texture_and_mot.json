@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "kyoko_enemy_collision_shapes!.data:0x1070b4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kyoko_enemy_collision_shapes"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_09!.data:0x106f28",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_09"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_10!.data:0x106f68",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_10"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_11!.data:0x106f88",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_11"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_12!.data:0x106fa8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_12"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_13!.data:0x106fc8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_13"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_01!.data:0x1069c4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_02!.data:0x1069e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_07!.data:0x106f08",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_07"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_08!.data:0x106f48",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_08"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_01!.data:0x106b50",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_01"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_02!.data:0x106b90",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_02"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_03!.data:0x106bd0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_03"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_04!.data:0x106c10",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_04"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_05!.data:0x106d7c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_05"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_06!.data:0x106dac",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_06"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_07!.data:0x106ddc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_07"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_angle_keys_08!.data:0x106e0c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_mad_space_enemy_texture_angle_keys_08"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_03!.data:0x106ad0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_03"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_04!.data:0x106b10",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_04"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_05!.data:0x106d1c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_05"
+    },
+    {
+      "symbol": "mad_space_enemy_texture_vector_keys_06!.data:0x106d4c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_mad_space_enemy_texture_vector_keys_06"
+    }
+  ]
+}

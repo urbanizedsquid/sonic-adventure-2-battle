@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "AkahigeChildSpawnAngles!.data:0xd10dc",
+      "format": "asset:Angle:6",
+      "name": "ASSET_mad_space_2p_bounded_golem_child_models_angles"
+    },
+    {
+      "symbol": "AkahigeChildSpawnPositions!.data:0xd1094",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_mad_space_2p_bounded_golem_child_models_vectors"
+    }
+  ]
+}

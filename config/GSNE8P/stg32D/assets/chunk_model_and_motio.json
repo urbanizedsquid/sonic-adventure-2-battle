@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chunk_model_vertices!.data:0xc6a14",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_meteor_herd_chunk_model_vertices"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_angle_keys_01!.data:0xc5c48",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_meteor_herd_chunk_model_angle_keys_01"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_angle_keys_02!.data:0xc5cf8",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_meteor_herd_chunk_model_angle_keys_02"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_angle_keys_03!.data:0xc5d58",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_meteor_herd_chunk_model_angle_keys_03"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_model_polygon_commands!.data:0xc5e64",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_meteor_herd_chunk_model_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_vertex_commands!.data:0xc61d4",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_meteor_herd_chunk_model_vertex_commands"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_model_02_polygon_commands!.data:0xc6638",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_meteor_herd_chunk_model_model_02_polygon_commands"
+    }
+  ]
+}

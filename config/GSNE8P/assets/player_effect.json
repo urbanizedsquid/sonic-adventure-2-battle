@@ -1,0 +1,344 @@
+{
+  "members": [
+    {
+      "symbol": "create_spin_charge_attack_trail_collision_shapes!.data:0x801be460",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_create_spin_charge_attack_trail_collision_shapes"
+    },
+    {
+      "symbol": "playerEffectTextureCcGlight!.rodata:0x80174b2c",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureCcGlight"
+    },
+    {
+      "symbol": "playerEffectTextureCcParticle0!.rodata:0x80174b38",
+      "format": "asset:u8:13",
+      "name": "ASSET_playerEffectTextureCcParticle0"
+    },
+    {
+      "symbol": "playerEffectTextureEfFiresum!.rodata:0x80174b48",
+      "format": "asset:u8:11",
+      "name": "ASSET_playerEffectTextureEfFiresum"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs01!.rodata:0x80174acc",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs01"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs02!.rodata:0x80174ad8",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs02"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs03!.rodata:0x80174ae4",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs03"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs04!.rodata:0x80174af0",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs04"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs05!.rodata:0x80174afc",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs05"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs06!.rodata:0x80174b08",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs06"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs07!.rodata:0x80174b14",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs07"
+    },
+    {
+      "symbol": "playerEffectTextureFireSs08!.rodata:0x80174b20",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureFireSs08"
+    },
+    {
+      "symbol": "playerEffectTextureLcharge01!.rodata:0x80174ab4",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureLcharge01"
+    },
+    {
+      "symbol": "playerEffectTextureLcharge02!.rodata:0x80174ac0",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureLcharge02"
+    },
+    {
+      "symbol": "playerEffectTextureLcharge03!.rodata:0x80174c80",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureLcharge03"
+    },
+    {
+      "symbol": "playerEffectTextureLcharge04!.rodata:0x80174c8c",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureLcharge04"
+    },
+    {
+      "symbol": "playerEffectTextureSBallA!.rodata:0x80174988",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSBallA"
+    },
+    {
+      "symbol": "playerEffectTextureSBallB!.rodata:0x80174994",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSBallB"
+    },
+    {
+      "symbol": "playerEffectTextureSDash01!.rodata:0x801749a0",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash01"
+    },
+    {
+      "symbol": "playerEffectTextureSDash02!.rodata:0x801749ac",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash02"
+    },
+    {
+      "symbol": "playerEffectTextureSDash03!.rodata:0x801749b8",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash03"
+    },
+    {
+      "symbol": "playerEffectTextureSDash04!.rodata:0x801749c4",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash04"
+    },
+    {
+      "symbol": "playerEffectTextureSDash05!.rodata:0x801749d0",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash05"
+    },
+    {
+      "symbol": "playerEffectTextureSDash06!.rodata:0x801749dc",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash06"
+    },
+    {
+      "symbol": "playerEffectTextureSDash07!.rodata:0x801749e8",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash07"
+    },
+    {
+      "symbol": "playerEffectTextureSDash08!.rodata:0x801749f4",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash08"
+    },
+    {
+      "symbol": "playerEffectTextureSDash09!.rodata:0x80174a00",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash09"
+    },
+    {
+      "symbol": "playerEffectTextureSDash10!.rodata:0x80174a0c",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash10"
+    },
+    {
+      "symbol": "playerEffectTextureSDash11!.rodata:0x80174a18",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash11"
+    },
+    {
+      "symbol": "playerEffectTextureSDash12!.rodata:0x80174a24",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash12"
+    },
+    {
+      "symbol": "playerEffectTextureSDash13!.rodata:0x80174a30",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash13"
+    },
+    {
+      "symbol": "playerEffectTextureSDash14!.rodata:0x80174a3c",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash14"
+    },
+    {
+      "symbol": "playerEffectTextureSDash15!.rodata:0x80174a48",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash15"
+    },
+    {
+      "symbol": "playerEffectTextureSDash16!.rodata:0x80174a54",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash16"
+    },
+    {
+      "symbol": "playerEffectTextureSDash17!.rodata:0x80174a60",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash17"
+    },
+    {
+      "symbol": "playerEffectTextureSDash18!.rodata:0x80174a6c",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash18"
+    },
+    {
+      "symbol": "playerEffectTextureSDash19!.rodata:0x80174a78",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash19"
+    },
+    {
+      "symbol": "playerEffectTextureSDash20!.rodata:0x80174a84",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash20"
+    },
+    {
+      "symbol": "playerEffectTextureSDash21!.rodata:0x80174a90",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash21"
+    },
+    {
+      "symbol": "playerEffectTextureSDash22!.rodata:0x80174a9c",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash22"
+    },
+    {
+      "symbol": "playerEffectTextureSDash23!.rodata:0x80174aa8",
+      "format": "asset:u8:9",
+      "name": "ASSET_playerEffectTextureSDash23"
+    },
+    {
+      "symbol": "playerEffectTextureShBallA!.rodata:0x80174b54",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShBallA"
+    },
+    {
+      "symbol": "playerEffectTextureShBallB!.rodata:0x80174b60",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShBallB"
+    },
+    {
+      "symbol": "playerEffectTextureShDash01!.rodata:0x80174b6c",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash01"
+    },
+    {
+      "symbol": "playerEffectTextureShDash02!.rodata:0x80174b78",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash02"
+    },
+    {
+      "symbol": "playerEffectTextureShDash03!.rodata:0x80174b84",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash03"
+    },
+    {
+      "symbol": "playerEffectTextureShDash04!.rodata:0x80174b90",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash04"
+    },
+    {
+      "symbol": "playerEffectTextureShDash05!.rodata:0x80174b9c",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash05"
+    },
+    {
+      "symbol": "playerEffectTextureShDash06!.rodata:0x80174ba8",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash06"
+    },
+    {
+      "symbol": "playerEffectTextureShDash07!.rodata:0x80174bb4",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash07"
+    },
+    {
+      "symbol": "playerEffectTextureShDash08!.rodata:0x80174bc0",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash08"
+    },
+    {
+      "symbol": "playerEffectTextureShDash09!.rodata:0x80174bcc",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash09"
+    },
+    {
+      "symbol": "playerEffectTextureShDash10!.rodata:0x80174bd8",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash10"
+    },
+    {
+      "symbol": "playerEffectTextureShDash11!.rodata:0x80174be4",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash11"
+    },
+    {
+      "symbol": "playerEffectTextureShDash12!.rodata:0x80174bf0",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash12"
+    },
+    {
+      "symbol": "playerEffectTextureShDash13!.rodata:0x80174bfc",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash13"
+    },
+    {
+      "symbol": "playerEffectTextureShDash14!.rodata:0x80174c08",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash14"
+    },
+    {
+      "symbol": "playerEffectTextureShDash15!.rodata:0x80174c14",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash15"
+    },
+    {
+      "symbol": "playerEffectTextureShDash16!.rodata:0x80174c20",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash16"
+    },
+    {
+      "symbol": "playerEffectTextureShDash17!.rodata:0x80174c2c",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash17"
+    },
+    {
+      "symbol": "playerEffectTextureShDash18!.rodata:0x80174c38",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash18"
+    },
+    {
+      "symbol": "playerEffectTextureShDash19!.rodata:0x80174c44",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash19"
+    },
+    {
+      "symbol": "playerEffectTextureShDash20!.rodata:0x80174c50",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash20"
+    },
+    {
+      "symbol": "playerEffectTextureShDash21!.rodata:0x80174c5c",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash21"
+    },
+    {
+      "symbol": "playerEffectTextureShDash22!.rodata:0x80174c68",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash22"
+    },
+    {
+      "symbol": "playerEffectTextureShDash23!.rodata:0x80174c74",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerEffectTextureShDash23"
+    },
+    {
+      "symbol": "player_effect_exec_text!.sdata2:0x803af780",
+      "format": "asset:u8:5",
+      "name": "ASSET_player_effect_exec_text"
+    },
+    {
+      "symbol": "player_effect_mantex_text!.sdata2:0x803af83c",
+      "format": "asset:u8:7",
+      "name": "ASSET_player_effect_mantex_text"
+    }
+  ]
+}

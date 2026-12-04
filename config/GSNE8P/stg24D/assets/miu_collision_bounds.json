@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_miu_collision_bounds_points_1!.data:0x71660",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_miu_collision_bounds_points_1"
+    },
+    {
+      "symbol": "eternal_engine_miu_collision_bounds_points_2!.data:0x7166c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_miu_collision_bounds_points_2"
+    }
+  ]
+}

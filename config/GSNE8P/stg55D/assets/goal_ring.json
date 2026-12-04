@@ -1,0 +1,314 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_goal_ring_gcbase_model_polygon_commands!.data:0x29f90",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_55_data_29F90"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_01!.data:0x2a260",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_gcstandard_mission_indicator_model_polygon_commands!.data:0x2af80",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_55_data_2AF80"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_02!.data:0x2afd0",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_gcalternate_mission_indicator_model_polygon_commands!.data:0x2b0c8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_55_data_2B0C8"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_03!.data:0x2b118",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_03"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_01_model_polygon_commands!.data:0x2b274",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_2p_goal_ring_01_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_04!.data:0x2b37c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_04"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_02_model_polygon_commands!.data:0x2b558",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lost_colony_2p_goal_ring_02_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_05!.data:0x2b658",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_05"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_03_model_polygon_commands!.data:0x2b804",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_lost_colony_2p_goal_ring_03_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_06!.data:0x2b910",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_06"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_04_model_polygon_commands!.data:0x2babc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_lost_colony_2p_goal_ring_04_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_07!.data:0x2bb7c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_07"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_05_model_polygon_commands!.data:0x2bce0",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_2p_goal_ring_05_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_08!.data:0x2bde8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_08"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_06_model_polygon_commands!.data:0x2bfc4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_2p_goal_ring_06_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_09!.data:0x2bff8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_09"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_07_model_polygon_commands!.data:0x2c0b4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_2p_goal_ring_07_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_10!.data:0x2c0e8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_10"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_model_08_polygon_commands!.data:0x2c1a4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_lost_colony_2p_goal_ring_model_08_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_11!.data:0x2c454",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_11"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_model_09_polygon_commands!.data:0x2c858",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_lost_colony_2p_goal_ring_model_09_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_12!.data:0x2c9cc",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_12"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_float_keys_01!.data:0x2cc50",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_2p_goal_ring_float_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_01!.data:0x2cc70",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_02!.data:0x2cc90",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_03!.data:0x2cd30",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_03"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_04!.data:0x2cdd0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_04"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_05!.data:0x2ce70",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_05"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_06!.data:0x2cf10",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_06"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_07!.data:0x2cfb0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_07"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_08!.data:0x2cfd0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_08"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_09!.data:0x2cff0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_09"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_08_model_polygon_commands!.data:0x2d174",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_2p_goal_ring_08_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_13!.data:0x2d27c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_13"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_09_model_polygon_commands!.data:0x2d458",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lost_colony_2p_goal_ring_09_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_14!.data:0x2d558",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_14"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_10_model_polygon_commands!.data:0x2d704",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_lost_colony_2p_goal_ring_10_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_15!.data:0x2d810",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_15"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_11_model_polygon_commands!.data:0x2d9bc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_lost_colony_2p_goal_ring_11_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_16!.data:0x2da7c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_16"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_12_model_polygon_commands!.data:0x2dbe0",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_2p_goal_ring_12_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_17!.data:0x2dce8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_17"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_13_model_polygon_commands!.data:0x2dec4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_2p_goal_ring_13_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_18!.data:0x2def8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_18"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_14_model_polygon_commands!.data:0x2dfb4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_2p_goal_ring_14_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_19!.data:0x2dfe8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_19"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_model_17_polygon_commands!.data:0x2e0a4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_lost_colony_2p_goal_ring_model_17_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_20!.data:0x2e354",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_20"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_model_18_polygon_commands!.data:0x2e758",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_lost_colony_2p_goal_ring_model_18_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_vertex_commands_21!.data:0x2e8cc",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_lost_colony_2p_goal_ring_vertex_commands_21"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_float_keys_02!.data:0x2eb50",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_float_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_10!.data:0x2ec90",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_10"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_11!.data:0x2ecb0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_11"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_12!.data:0x2edf0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_12"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_13!.data:0x2ef30",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_13"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_14!.data:0x2f070",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_14"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_15!.data:0x2f1b0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_15"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_16!.data:0x2f2f0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_16"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_17!.data:0x2f430",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_17"
+    },
+    {
+      "symbol": "lost_colony_2p_goal_ring_angle_keys_18!.data:0x2f570",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_2p_goal_ring_angle_keys_18"
+    }
+  ]
+}

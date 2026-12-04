@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_ggm0146_model_polygons!.data:0x1970e0",
+      "format": "asset:Sint16:758",
+      "name": "ASSET_metal_harbor_2p_ggm0146_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_2p_ggm0146_continuation_vertex_commands!.data:0x1976cc",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_metal_harbor_2p_ggm0146_continuation_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_background_configuration_lights!.data:0x15997c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_metal_harbor_background_configuration_lights"
+    },
+    {
+      "symbol": "metal_harbor_bgtex10_texture_name!.data:0x15985c",
+      "format": "asset:u8:8",
+      "name": "ASSET_metal_harbor_bgtex10_texture_name"
+    },
+    {
+      "symbol": "metal_harbor_background_configuration_ninja_materials!.data:0x159874",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_background_configuration_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_background_configuration_object_model_meshes_indices!.data:0x159888",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_metal_harbor_background_configuration_object_model_meshes_indices"
+    },
+    {
+      "symbol": "metal_harbor_background_configuration_object_model_points!.data:0x1598ac",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_metal_harbor_background_configuration_object_model_points"
+    },
+    {
+      "symbol": "metal_harbor_background_configuration_object_model_normals!.data:0x1598dc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_metal_harbor_background_configuration_object_model_normals"
+    }
+  ]
+}

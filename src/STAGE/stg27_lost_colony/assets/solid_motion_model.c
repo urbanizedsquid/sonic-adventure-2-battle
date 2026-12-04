@@ -1,0 +1,143 @@
+#if defined(STAGE_STG47_PYRAMID_RACE_SOLID_MOTION_MODEL_VARIANT)
+#define ASSET_ActivationGCRadiusBase ASSET_short_pyramid_2p_solid_motion_model_float_value_04
+#define ASSET_ActivationGCRadiusFactor ASSET_short_pyramid_2p_solid_motion_model_float_value_05
+#define ASSET_ActivationGCWidth ASSET_short_pyramid_2p_solid_motion_model_float_value_06
+#define ASSET_F066FragmentBaseScale ASSET_lbl_47_data_9F87C
+#define ASSET_F066FragmentRandomScale ASSET_lbl_47_data_9F880
+#define ASSET_F066FragmentSpeed ASSET_lbl_47_data_9F884
+#define ASSET_F066HorizontalCollision ASSET_short_pyramid_2p_solid_motion_model_collision_shapes_02
+#define ASSET_F066ShakeFirst ASSET_short_pyramid_2p_solid_motion_model_harmonic_term_values_01
+#define ASSET_F066ShakeSecond ASSET_short_pyramid_2p_solid_motion_model_harmonic_term_values_02
+#define ASSET_F066ShakeZ ASSET_short_pyramid_2p_solid_motion_model_harmonic_term_values_03
+#define ASSET_F066VerticalCollision ASSET_short_pyramid_2p_solid_motion_model_collision_shapes_01
+#define F066FragmentBaseScale pyramid_race_kd_door_fragment_scale
+#define F066FragmentRandomScale pyramid_race_kd_door_fragment_spread
+#define F066FragmentSpeed pyramid_race_kd_door_fragment_velocity
+#define F066HorizontalCollision short_pyramid_2p_solid_motion_model_collision_shapes_02
+#define F066ShakeFirst short_pyramid_2p_solid_motion_model_harmonic_term_values_01
+#define F066ShakeSecond short_pyramid_2p_solid_motion_model_harmonic_term_values_02
+#define F066ShakeZ short_pyramid_2p_solid_motion_model_harmonic_term_values_03
+#define F066VerticalCollision short_pyramid_2p_solid_motion_model_collision_shapes_01
+#define lost_colony_phase_particle_settings_texture_lists short_pyramid_2p_scene_texture_list_01
+#define lost_colony_sikake_33_128_label_2 short_pyramid_2p_solid_motion_model_sikake_33_128_name
+#define lost_colony_solid_motion_model_texture_lists_1 short_pyramid_2p_solid_motion_model_texture_list_table_01
+#define lost_colony_solid_motion_model_texture_lists_1_fields_0 short_pyramid_2p_solid_motion_model_texture_list_table_01_fields_0
+#define lost_colony_solid_motion_model_texture_lists_2 short_pyramid_2p_solid_motion_model_texture_list_table_02
+#define lost_colony_solid_motion_model_texture_lists_2_fields_0 short_pyramid_2p_solid_motion_model_texture_list_table_02_fields_0
+#define lost_colony_solid_motion_model_texture_lists_3 short_pyramid_2p_solid_motion_model_texture_list_table_03
+#define lost_colony_solid_motion_model_texture_lists_3_fields_0 short_pyramid_2p_solid_motion_model_texture_list_table_03_fields_0
+#define lost_colony_solid_motion_model_texture_names short_pyramid_2p_solid_motion_model_texture_names
+#define lost_colony_solid_motion_model_texture_names_fields_0 short_pyramid_2p_solid_motion_model_texture_names_fields_0
+#endif
+
+#if defined(STAGE_STG47_PYRAMID_RACE_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg47D/solid_motion_model.inc"
+#else
+#include "assets/stg27D/solid_motion_model.inc"
+#endif
+
+#include "src/OBJECT/shared/assets/scene/fixture_models/solid_motion_model.inc"
+
+#include "common/harmonic_term_gc.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_TEXLIST F066Textures;
+extern NJS_TEXLIST RingGroupTextures;
+extern NJS_TEXLIST lost_colony_phase_particle_settings_texture_lists;
+#include <OBJECT/ring_textures.h>
+
+extern NJS_TEXLIST ActivationTrailTextures;
+
+NJS_TEXLIST *lost_colony_solid_motion_model_texture_lists_1[4] = {
+#if defined(STAGE_STG47_PYRAMID_RACE_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg47D/short_pyramid_2p_solid_motion_model_texture_list_table_01.inc"
+#else
+#include "assets/stg27D/lost_colony_solid_motion_model_texture_lists_1.inc"
+#endif
+    lost_colony_solid_motion_model_texture_lists_1_fields_0(&F066Textures, &RingGroupTextures, &lost_colony_phase_particle_settings_texture_lists),
+};
+
+HarmonicTerm F066ShakeFirst[3] = {
+ASSET_F066ShakeFirst
+};
+HarmonicTerm F066ShakeSecond[3] = {
+ASSET_F066ShakeSecond
+};
+HarmonicTerm F066ShakeZ[3] = {
+ASSET_F066ShakeZ
+};
+
+CCL_INFO F066VerticalCollision[5] = {
+ASSET_F066VerticalCollision
+};
+
+CCL_INFO F066HorizontalCollision[5] = {
+ASSET_F066HorizontalCollision
+};
+
+f32 F066FragmentBaseScale =
+ASSET_F066FragmentBaseScale
+;
+f32 F066FragmentRandomScale =
+ASSET_F066FragmentRandomScale
+;
+f32 F066FragmentSpeed =
+ASSET_F066FragmentSpeed
+;
+
+NJS_TEXLIST *lost_colony_solid_motion_model_texture_lists_2[4] = {
+#if defined(STAGE_STG47_PYRAMID_RACE_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg47D/short_pyramid_2p_solid_motion_model_texture_list_table_02.inc"
+#else
+#include "assets/stg27D/lost_colony_solid_motion_model_texture_lists_2.inc"
+#endif
+    lost_colony_solid_motion_model_texture_lists_2_fields_0(&RingChunkTextureList, &RingGinjaTextureList, &RingGroupTextures),
+};
+
+char RingTriggerTaskName[5] __attribute__((aligned(4))) = "Ring";
+
+char lost_colony_sikake_33_128_label_2[14] __attribute__((aligned(4))) = "sikake_33_128";
+
+NJS_TEXNAME lost_colony_solid_motion_model_texture_names[1] = {
+#if defined(STAGE_STG47_PYRAMID_RACE_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg47D/short_pyramid_2p_solid_motion_model_texture_names.inc"
+#else
+#include "assets/stg27D/lost_colony_solid_motion_model_texture_names.inc"
+#endif
+    { lost_colony_solid_motion_model_texture_names_fields_0(lost_colony_sikake_33_128_label_2) },
+};
+
+NJS_TEXLIST ActivationTrailGlowTextures = {
+#if defined(STAGE_STG47_PYRAMID_RACE_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg47D/ActivationTrailGlowTextures.inc"
+#else
+#include "assets/stg27D/ActivationTrailGlowTextures.inc"
+#endif
+    ActivationTrailGlowTextures_fields_0(lost_colony_solid_motion_model_texture_names)
+};
+
+NJS_TEXLIST *lost_colony_solid_motion_model_texture_lists_3[4] = {
+#if defined(STAGE_STG47_PYRAMID_RACE_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg47D/short_pyramid_2p_solid_motion_model_texture_list_table_03.inc"
+#else
+#include "assets/stg27D/lost_colony_solid_motion_model_texture_lists_3.inc"
+#endif
+    lost_colony_solid_motion_model_texture_lists_3_fields_0(&ActivationTrailGlowTextures, &RingGroupTextures, &ActivationTrailTextures),
+};
+
+int ActivationTrailGlowRate0 =
+ASSET_ActivationTrailGlowRate0
+;
+int ActivationTrailGlowRate1 =
+ASSET_ActivationTrailGlowRate1
+;
+
+f32 ActivationGCRadiusBase =
+ASSET_ActivationGCRadiusBase
+;
+f32 ActivationGCRadiusFactor =
+ASSET_ActivationGCRadiusFactor
+;
+f32 ActivationGCWidth =
+ASSET_ActivationGCWidth
+;

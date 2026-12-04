@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_variant_polygons_polygon_list!.data:0x9692c",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_shared_ground_enemy_variant_polygons_polygon_list"
+    }
+  ]
+}

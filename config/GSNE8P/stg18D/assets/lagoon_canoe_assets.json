@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_materials_6!.data:0x59888",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_materials_6"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_materials_1!.data:0x59818",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_materials_2!.data:0x59868",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_materials_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_materials_3!.data:0x59870",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_materials_3"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_materials_4!.data:0x59878",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_materials_4"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_materials_5!.data:0x59880",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_materials_5"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_1_display_list!.data:0x598a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_2_display_list!.data:0x59900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_3_display_list!.data:0x59960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_4_display_list!.data:0x599a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_5_display_list!.data:0x59a40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_6_display_list!.data:0x59a80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_6_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_7_display_list!.data:0x59ac0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_7_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_meshes_8_display_list!.data:0x59b40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_meshes_8_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_geometry_model_vertex_arrays_2_components!.data:0x59414",
+      "format": "asset:Uint32:75",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_materials!.data:0x59c24",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_materials"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_object_model_meshes_1_indices!.data:0x59c38",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_points_1!.data:0x59090",
+      "format": "asset:NJS_POINT3:75",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_points_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_points_2!.data:0x59dcc",
+      "format": "asset:NJS_POINT3:49",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_points_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_textures!.data:0x59540",
+      "format": "asset:NJS_TEX:166",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_textures"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_canoe_assets_vectors!.data:0x5a018",
+      "format": "asset:NJS_VECTOR:49",
+      "name": "ASSET_dry_lagoon_lagoon_canoe_assets_vectors"
+    }
+  ]
+}

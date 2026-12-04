@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_sikake_25_model_signed_halfwords!.data:0x1053c4",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_egg_golem_eggman_sikake_25_model_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_sikake_25_model_vertex_commands!.data:0x1057fc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_egg_golem_eggman_sikake_25_model_vertex_commands"
+    }
+  ]
+}

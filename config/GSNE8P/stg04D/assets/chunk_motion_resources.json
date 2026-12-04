@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_vine_swing_offset_speed_scale!.data:0x55bec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_55BEC"
+    },
+    {
+      "symbol": "white_jungle_vine_swing_restoring_scale!.data:0x55bd4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_55BD4"
+    },
+    {
+      "symbol": "white_jungle_vine_swing_damping_radius_squared!.data:0x55bdc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_55BDC"
+    },
+    {
+      "symbol": "white_jungle_vine_horizontal_velocity_limit!.data:0x55be4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_55BE4"
+    },
+    {
+      "symbol": "white_jungle_vine_large_swing_damping_scale!.data:0x55bd8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_55BD8"
+    },
+    {
+      "symbol": "white_jungle_vine_swing_limit!.data:0x55be0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_55BE0"
+    },
+    {
+      "symbol": "white_jungle_bangie_tuta_update_swing_float_two!.data:0x55be8",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_bangie_tuta_update_swing_float_two"
+    },
+    {
+      "symbol": "white_jungle_chunk_motion_resources_angles!.data:0x55bf0",
+      "format": "asset:s32",
+      "name": "ASSET_white_jungle_chunk_motion_resources_angles"
+    },
+    {
+      "symbol": "white_jungle_chunk_motion_resources_points!.data:0x55bf4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_white_jungle_chunk_motion_resources_points"
+    }
+  ]
+}

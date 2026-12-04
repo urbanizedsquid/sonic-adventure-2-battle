@@ -1,0 +1,715 @@
+#include "assets/stg10D/ginja_scene_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern NJS_MATERIAL metal_harbor_ginja_scene_assets_ninja_materials[1];
+extern Sint16 metal_harbor_ginja_scene_assets_object_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 metal_harbor_ginja_scene_assets_object_model_meshes[1];
+extern NJS_POINT3 metal_harbor_ginja_scene_assets_object_model_points[32];
+extern NJS_VECTOR metal_harbor_ginja_scene_assets_object_model_normals[32];
+extern NJS_MODEL metal_harbor_ginja_scene_assets_object_model;
+extern NJS_OBJECT metal_harbor_ginja_scene_assets_object;
+extern char metal_harbor_miu64_mh001_label_1[12];
+extern char metal_harbor_miu64_mh005_label_4[12];
+extern char metal_harbor_pr128_14_label_2[9];
+extern char metal_harbor_pr128_15_label_2[9];
+extern char metal_harbor_pr128_17_label_2[9];
+extern NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_1_names[5];
+extern NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_1;
+extern NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components[184];
+extern Uint32 metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components[184];
+extern NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components[224];
+extern GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_2_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_3_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_4_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_5_materials[1];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_1_display_list[320];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_2_display_list[160];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_3_display_list[224];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_4_display_list[224];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_5_display_list[96];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_1[5];
+extern GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_1_model;
+extern GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_1;
+extern char metal_harbor_miu128_mh001_label_4[13];
+extern char metal_harbor_miu256_mh001_label_1[13];
+extern char metal_harbor_miu256_mh002_label_1[13];
+extern char metal_harbor_miu32_mh001_label_1[12];
+extern char metal_harbor_miu64_mh002_label_1[12];
+extern char metal_harbor_miu64_mh007_label_1[12];
+extern char metal_harbor_miu64_mh008_label_1[12];
+extern char metal_harbor_pr128_27_label_2[9];
+extern char metal_harbor_pr128_6_label_2[8];
+extern char metal_harbor_pr64_19_label_2[8];
+extern NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_2_names[11];
+extern NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_2;
+extern NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components[189];
+extern Uint32 metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components[189];
+extern NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components[328];
+extern GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_1_materials[10];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_2_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_3_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_4_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_5_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_6_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_7_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_8_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_9_materials[2];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_10_materials[1];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_1_display_list[96];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_2_display_list[96];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_3_display_list[96];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_4_display_list[128];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_5_display_list[96];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_6_display_list[256];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_7_display_list[224];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_8_display_list[64];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_9_display_list[224];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_10_display_list[224];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_2[10];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_3_1_materials[10];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_3_1_display_list[128];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_3[1];
+extern GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_2_model;
+extern GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_2;
+extern char metal_harbor_miu64_mh003_label_1[12];
+extern char metal_harbor_pr_3kage32_label_2[11];
+extern NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_3_names[3];
+extern NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_3;
+extern NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components[50];
+extern Uint32 metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components[50];
+extern NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components[78];
+extern GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_4_1_materials[10];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_4_2_materials[1];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_4_1_display_list[256];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_4_2_display_list[32];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_4[2];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_5_1_materials[10];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_5_1_display_list[64];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_5[1];
+extern GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_3_model;
+extern GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_3;
+extern char metal_harbor_miu128_wb001_label_1[13];
+extern char metal_harbor_miu32_wb001_label_1[12];
+extern char metal_harbor_miu64_wb001_label_1[12];
+extern char metal_harbor_miu64_wb010_label_1[12];
+extern NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_4_names[4];
+extern NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_4;
+extern NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_1_components[70];
+extern Uint32 metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_2_components[70];
+extern NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_3_components[132];
+extern GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_6_1_materials[10];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_6_2_materials[1];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_6_3_materials[1];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_6_1_display_list[192];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_6_2_display_list[192];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_6_3_display_list[96];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_6[3];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_7_1_materials[10];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_7_1_display_list[96];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_7[1];
+extern GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_4_model;
+extern GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_4;
+extern char metal_harbor_miu64_ig007_label_1[12];
+extern char metal_harbor_pr64_11_label_2[8];
+extern NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_5_names[3];
+extern NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_5;
+extern NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components[20];
+extern Uint32 metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components[20];
+extern NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components[20];
+extern GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_8_1_materials[10];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_8_2_materials[1];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_8_1_display_list[64];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_8_2_display_list[32];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_8[2];
+extern GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_9_1_materials[10];
+extern Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_9_1_display_list[32];
+extern GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_9[1];
+extern GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_5_model;
+extern GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_5;
+
+NJS_MATERIAL metal_harbor_ginja_scene_assets_ninja_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_ninja_materials
+};
+
+Sint16 metal_harbor_ginja_scene_assets_object_model_meshes_1_indices[36] = {
+ASSET_metal_harbor_ginja_scene_assets_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 metal_harbor_ginja_scene_assets_object_model_meshes[1] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_object_model_meshes.inc"
+    { metal_harbor_ginja_scene_assets_object_model_meshes_fields_0(metal_harbor_ginja_scene_assets_object_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 metal_harbor_ginja_scene_assets_object_model_points[32] = {
+ASSET_metal_harbor_ginja_scene_assets_object_model_points
+};
+
+NJS_VECTOR metal_harbor_ginja_scene_assets_object_model_normals[32] = {
+ASSET_metal_harbor_ginja_scene_assets_object_model_normals
+};
+
+NJS_MODEL metal_harbor_ginja_scene_assets_object_model = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_object_model.inc"
+    metal_harbor_ginja_scene_assets_object_model_fields_0(metal_harbor_ginja_scene_assets_object_model_points, metal_harbor_ginja_scene_assets_object_model_normals, (NJS_MESHSET*)&metal_harbor_ginja_scene_assets_object_model_meshes, metal_harbor_ginja_scene_assets_ninja_materials)
+};
+
+NJS_OBJECT metal_harbor_ginja_scene_assets_object = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_object.inc"
+    metal_harbor_ginja_scene_assets_object_fields_0(&metal_harbor_ginja_scene_assets_object_model, NULL, NULL)
+};
+
+char metal_harbor_miu64_mh001_label_1[12] __attribute__((aligned(4))) = "miu64_mh001";
+
+char metal_harbor_miu64_mh005_label_4[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char metal_harbor_pr128_14_label_2[9] __attribute__((aligned(4))) = "pr128_14";
+
+char metal_harbor_pr128_15_label_2[9] __attribute__((aligned(4))) = "pr128_15";
+
+char metal_harbor_pr128_17_label_2[9] __attribute__((aligned(4))) = "pr128_17";
+
+NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_1_names[5] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_1_names.inc"
+    { metal_harbor_ginja_scene_assets_texture_list_1_names_fields_0(metal_harbor_miu64_mh001_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_1_names_fields_1(metal_harbor_miu64_mh005_label_4) },
+    { metal_harbor_ginja_scene_assets_texture_list_1_names_fields_2(metal_harbor_pr128_14_label_2) },
+    { metal_harbor_ginja_scene_assets_texture_list_1_names_fields_3(metal_harbor_pr128_15_label_2) },
+    { metal_harbor_ginja_scene_assets_texture_list_1_names_fields_4(metal_harbor_pr128_17_label_2) },
+};
+
+NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_1 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_1.inc"
+    metal_harbor_ginja_scene_assets_texture_list_1_fields_0(metal_harbor_ginja_scene_assets_texture_list_1_names)
+};
+
+NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components[184] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components[184] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components[224] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harb/or_ginja_scene_assets_geometry_object_1_model_vertex_arrays.inc"
+    or_ginja_scene_assets_geometry_object_1_model_vertex_arrays_fields_0(metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components, metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components, metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_2_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_2_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_3_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_3_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_4_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_4_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_1_5_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_5_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_1_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_2_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_3_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_4_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_1_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_1_5_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_1[5] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_1.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_1_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_1_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_1_1_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_1_fields_1(metal_harbor_ginja_scene_assets_geometry_meshes_1_2_materials, metal_harbor_ginja_scene_assets_geometry_meshes_1_2_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_1_fields_2(metal_harbor_ginja_scene_assets_geometry_meshes_1_3_materials, metal_harbor_ginja_scene_assets_geometry_meshes_1_3_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_1_fields_3(metal_harbor_ginja_scene_assets_geometry_meshes_1_4_materials, metal_harbor_ginja_scene_assets_geometry_meshes_1_4_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_1_fields_4(metal_harbor_ginja_scene_assets_geometry_meshes_1_5_materials, metal_harbor_ginja_scene_assets_geometry_meshes_1_5_display_list) },
+};
+
+GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_1_model = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_1_model.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_1_model_fields_0(metal_harbor_ginja_scene_assets_geometry_object_1_model_vertex_arrays, NULL, metal_harbor_ginja_scene_assets_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_1 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_1.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_1_fields_0(&metal_harbor_ginja_scene_assets_geometry_object_1_model, NULL, NULL)
+};
+
+char metal_harbor_miu128_mh001_label_4[13] __attribute__((aligned(4))) = "miu128_mh001";
+
+char metal_harbor_miu256_mh001_label_1[13] __attribute__((aligned(4))) = "miu256_mh001";
+
+char metal_harbor_miu256_mh002_label_1[13] __attribute__((aligned(4))) = "miu256_mh002";
+
+char metal_harbor_miu32_mh001_label_1[12] __attribute__((aligned(4))) = "miu32_mh001";
+
+char metal_harbor_miu64_mh002_label_1[12] __attribute__((aligned(4))) = "miu64_mh002";
+
+char metal_harbor_miu64_mh007_label_1[12] __attribute__((aligned(4))) = "miu64_mh007";
+
+char metal_harbor_miu64_mh008_label_1[12] __attribute__((aligned(4))) = "miu64_mh008";
+
+char metal_harbor_pr128_27_label_2[9] __attribute__((aligned(4))) = "pr128_27";
+
+char metal_harbor_pr128_6_label_2[8] __attribute__((aligned(4))) = "pr128_6";
+
+char metal_harbor_pr64_19_label_2[8] __attribute__((aligned(4))) = "pr64_19";
+
+NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_2_names[11] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_2_names.inc"
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_0(metal_harbor_miu128_mh001_label_4) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_1(metal_harbor_miu256_mh001_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_2(metal_harbor_miu256_mh002_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_3(metal_harbor_miu32_mh001_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_4(metal_harbor_miu64_mh002_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_5(metal_harbor_miu64_mh007_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_6(metal_harbor_miu64_mh008_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_7(metal_harbor_pr128_14_label_2) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_8(metal_harbor_pr128_27_label_2) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_9(metal_harbor_pr128_6_label_2) },
+    { metal_harbor_ginja_scene_assets_texture_list_2_names_fields_10(metal_harbor_pr64_19_label_2) },
+};
+
+NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_2 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_2.inc"
+    metal_harbor_ginja_scene_assets_texture_list_2_fields_0(metal_harbor_ginja_scene_assets_texture_list_2_names)
+};
+
+NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components[189] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components[189] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components[328] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harb/or_ginja_scene_assets_geometry_object_2_model_vertex_arrays.inc"
+    or_ginja_scene_assets_geometry_object_2_model_vertex_arrays_fields_0(metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components, metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components, metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_1_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_2_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_2_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_3_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_3_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_4_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_4_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_5_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_5_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_6_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_6_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_7_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_7_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_8_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_8_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_9_materials[2] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_9_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_2_10_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_10_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_1_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_2_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_3_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_4_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_5_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_6_display_list[256] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_6_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_7_display_list[224] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_7_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_8_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_9_display_list[224] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_9_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_2_10_display_list[224] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_2_10_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_2[10] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_2.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_2_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_1_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_1(metal_harbor_ginja_scene_assets_geometry_meshes_2_2_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_2_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_2(metal_harbor_ginja_scene_assets_geometry_meshes_2_3_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_3_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_3(metal_harbor_ginja_scene_assets_geometry_meshes_2_4_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_4_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_4(metal_harbor_ginja_scene_assets_geometry_meshes_2_5_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_5_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_5(metal_harbor_ginja_scene_assets_geometry_meshes_2_6_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_6_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_6(metal_harbor_ginja_scene_assets_geometry_meshes_2_7_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_7_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_7(metal_harbor_ginja_scene_assets_geometry_meshes_2_8_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_8_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_8(metal_harbor_ginja_scene_assets_geometry_meshes_2_9_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_9_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_2_fields_9(metal_harbor_ginja_scene_assets_geometry_meshes_2_10_materials, metal_harbor_ginja_scene_assets_geometry_meshes_2_10_display_list) },
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_3_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_3_1_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_3_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_3[1] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_3.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_3_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_3_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_2_model = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_2_model.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_2_model_fields_0(metal_harbor_ginja_scene_assets_geometry_object_2_model_vertex_arrays, NULL, metal_harbor_ginja_scene_assets_geometry_meshes_2, metal_harbor_ginja_scene_assets_geometry_meshes_3)
+};
+
+GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_2 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_2.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_2_fields_0(&metal_harbor_ginja_scene_assets_geometry_object_2_model, NULL, NULL)
+};
+
+char metal_harbor_miu64_mh003_label_1[12] __attribute__((aligned(4))) = "miu64_mh003";
+
+char metal_harbor_pr_3kage32_label_2[11] __attribute__((aligned(4))) = "pr_3kage32";
+
+NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_3_names[3] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_3_names.inc"
+    { metal_harbor_ginja_scene_assets_texture_list_3_names_fields_0(metal_harbor_miu64_mh003_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_3_names_fields_1(metal_harbor_pr128_6_label_2) },
+    { metal_harbor_ginja_scene_assets_texture_list_3_names_fields_2(metal_harbor_pr_3kage32_label_2) },
+};
+
+NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_3 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_3.inc"
+    metal_harbor_ginja_scene_assets_texture_list_3_fields_0(metal_harbor_ginja_scene_assets_texture_list_3_names)
+};
+
+NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components[50] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components[50] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components[78] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harb/or_ginja_scene_assets_geometry_object_3_model_vertex_arrays.inc"
+    or_ginja_scene_assets_geometry_object_3_model_vertex_arrays_fields_0(metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components, metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components, metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_4_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_4_1_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_4_2_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_4_2_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_4_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_4_1_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_4_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_4_2_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_4[2] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_4.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_4_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_4_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_4_1_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_4_fields_1(metal_harbor_ginja_scene_assets_geometry_meshes_4_2_materials, metal_harbor_ginja_scene_assets_geometry_meshes_4_2_display_list) },
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_5_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_5_1_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_5_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_5[1] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_5.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_5_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_5_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_3_model = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_3_model.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_3_model_fields_0(metal_harbor_ginja_scene_assets_geometry_object_3_model_vertex_arrays, NULL, metal_harbor_ginja_scene_assets_geometry_meshes_4, metal_harbor_ginja_scene_assets_geometry_meshes_5)
+};
+
+GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_3 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_3.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_3_fields_0(&metal_harbor_ginja_scene_assets_geometry_object_3_model, NULL, NULL)
+};
+
+char metal_harbor_miu128_wb001_label_1[13] __attribute__((aligned(4))) = "miu128_wb001";
+
+char metal_harbor_miu32_wb001_label_1[12] __attribute__((aligned(4))) = "miu32_wb001";
+
+char metal_harbor_miu64_wb001_label_1[12] __attribute__((aligned(4))) = "miu64_wb001";
+
+char metal_harbor_miu64_wb010_label_1[12] __attribute__((aligned(4))) = "miu64_wb010";
+
+NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_4_names[4] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_4_names.inc"
+    { metal_harbor_ginja_scene_assets_texture_list_4_names_fields_0(metal_harbor_miu128_wb001_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_4_names_fields_1(metal_harbor_miu32_wb001_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_4_names_fields_2(metal_harbor_miu64_wb001_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_4_names_fields_3(metal_harbor_miu64_wb010_label_1) },
+};
+
+NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_4 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_4.inc"
+    metal_harbor_ginja_scene_assets_texture_list_4_fields_0(metal_harbor_ginja_scene_assets_texture_list_4_names)
+};
+
+NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_1_components[70] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_2_components[70] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_3_components[132] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harb/or_ginja_scene_assets_geometry_object_4_model_vertex_arrays.inc"
+    or_ginja_scene_assets_geometry_object_4_model_vertex_arrays_fields_0(metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_1_components, metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_2_components, metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_6_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_6_1_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_6_2_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_6_2_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_6_3_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_6_3_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_6_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_6_1_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_6_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_6_2_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_6_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_6_3_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_6[3] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_6.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_6_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_6_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_6_1_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_6_fields_1(metal_harbor_ginja_scene_assets_geometry_meshes_6_2_materials, metal_harbor_ginja_scene_assets_geometry_meshes_6_2_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_6_fields_2(metal_harbor_ginja_scene_assets_geometry_meshes_6_3_materials, metal_harbor_ginja_scene_assets_geometry_meshes_6_3_display_list) },
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_7_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_7_1_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_7_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_7_1_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_7[1] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_7.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_7_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_7_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_7_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_4_model = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_4_model.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_4_model_fields_0(metal_harbor_ginja_scene_assets_geometry_object_4_model_vertex_arrays, NULL, metal_harbor_ginja_scene_assets_geometry_meshes_6, metal_harbor_ginja_scene_assets_geometry_meshes_7)
+};
+
+GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_4 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_4.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_4_fields_0(&metal_harbor_ginja_scene_assets_geometry_object_4_model, NULL, NULL)
+};
+
+char metal_harbor_miu64_ig007_label_1[12] __attribute__((aligned(4))) = "miu64_ig007";
+
+char metal_harbor_pr64_11_label_2[8] __attribute__((aligned(4))) = "pr64_11";
+
+NJS_TEXNAME metal_harbor_ginja_scene_assets_texture_list_5_names[3] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_5_names.inc"
+    { metal_harbor_ginja_scene_assets_texture_list_5_names_fields_0(metal_harbor_miu64_ig007_label_1) },
+    { metal_harbor_ginja_scene_assets_texture_list_5_names_fields_1(metal_harbor_pr128_6_label_2) },
+    { metal_harbor_ginja_scene_assets_texture_list_5_names_fields_2(metal_harbor_pr64_11_label_2) },
+};
+
+NJS_TEXLIST metal_harbor_ginja_scene_assets_texture_list_5 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_list_5.inc"
+    metal_harbor_ginja_scene_assets_texture_list_5_fields_0(metal_harbor_ginja_scene_assets_texture_list_5_names)
+};
+
+NJS_POINT3 metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components[20] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components[20] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components[20] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harb/or_ginja_scene_assets_geometry_object_5_model_vertex_arrays.inc"
+    or_ginja_scene_assets_geometry_object_5_model_vertex_arrays_fields_0(metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components, metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components, metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_8_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_8_1_materials
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_8_2_materials[1] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_8_2_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_8_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_8_1_display_list
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_8_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_8_2_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_8[2] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_8.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_8_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_8_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_8_1_display_list) },
+    { metal_harbor_ginja_scene_assets_geometry_meshes_8_fields_1(metal_harbor_ginja_scene_assets_geometry_meshes_8_2_materials, metal_harbor_ginja_scene_assets_geometry_meshes_8_2_display_list) },
+};
+
+GJS_MATERIAL metal_harbor_ginja_scene_assets_geometry_meshes_9_1_materials[10] = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_9_1_materials
+};
+
+Uint8 metal_harbor_ginja_scene_assets_geometry_meshes_9_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_ginja_scene_assets_geometry_meshes_9_1_display_list
+};
+
+GJS_MESHSET metal_harbor_ginja_scene_assets_geometry_meshes_9[1] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_meshes_9.inc"
+    { metal_harbor_ginja_scene_assets_geometry_meshes_9_fields_0(metal_harbor_ginja_scene_assets_geometry_meshes_9_1_materials, metal_harbor_ginja_scene_assets_geometry_meshes_9_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_ginja_scene_assets_geometry_object_5_model = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_5_model.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_5_model_fields_0(metal_harbor_ginja_scene_assets_geometry_object_5_model_vertex_arrays, NULL, metal_harbor_ginja_scene_assets_geometry_meshes_8, metal_harbor_ginja_scene_assets_geometry_meshes_9)
+};
+
+GJS_OBJECT metal_harbor_ginja_scene_assets_geometry_object_5 = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_geometry_object_5.inc"
+    metal_harbor_ginja_scene_assets_geometry_object_5_fields_0(&metal_harbor_ginja_scene_assets_geometry_object_5_model, NULL, NULL)
+};
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+NJS_TEXLIST *metal_harbor_ginja_scene_assets_texture_lists[6] = {
+#include "assets/stg10D/metal_harbor_ginja_scene_assets_texture_lists.inc"
+    metal_harbor_ginja_scene_assets_texture_lists_fields_0(&metal_harbor_ginja_scene_assets_texture_list_1, &metal_harbor_ginja_scene_assets_texture_list_2, &metal_harbor_ginja_scene_assets_texture_list_3, &metal_harbor_ginja_scene_assets_texture_list_5, &metal_harbor_ginja_scene_assets_texture_list_4),
+};
+
+CCL_INFO metal_harbor_ginja_scene_assets_collision_shapes_1[2] = {
+ASSET_metal_harbor_ginja_scene_assets_collision_shapes_1
+};
+
+CCL_INFO metal_harbor_ginja_scene_assets_collision_shapes_2 = {
+ASSET_metal_harbor_ginja_scene_assets_collision_shapes_2
+};

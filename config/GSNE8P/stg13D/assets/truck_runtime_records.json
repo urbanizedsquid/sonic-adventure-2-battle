@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "cityescape_truck_models_float_value!.data:0x14bf48",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BF48"
+    },
+    {
+      "symbol": "city_escape_truck_suspension_compression_response!.data:0x14bdb0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDB0"
+    },
+    {
+      "symbol": "city_escape_truck_bounce_speed_feedback_scale!.data:0x14bd9c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BD9C"
+    },
+    {
+      "symbol": "city_escape_object_ce_truck_exec_velocity_y_step!.data:0x14bdac",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_object_ce_truck_exec_velocity_y_step"
+    },
+    {
+      "symbol": "city_escape_truck_bounce_yaw_speed_scale!.data:0x14bda0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDA0"
+    },
+    {
+      "symbol": "city_escape_truck_suspension_rebound_scale!.data:0x14bdb4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDB4"
+    },
+    {
+      "symbol": "city_escape_truck_speed_damping_scale!.data:0x14bdb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDB8"
+    },
+    {
+      "symbol": "city_escape_truck_crash_particle_base_scale!.data:0x14bdd0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDD0"
+    },
+    {
+      "symbol": "city_escape_truck_crash_particle_scale_variation!.data:0x14bdd4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDD4"
+    },
+    {
+      "symbol": "city_escape_truck_alternate_follow_distance!.data:0x14bde4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDE4"
+    },
+    {
+      "symbol": "city_escape_truck_speed_control_player_distance!.data:0x14bdd8",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_truck_speed_control_player_distance"
+    },
+    {
+      "symbol": "city_escape_truck_ground_catchup_distance!.data:0x14bddc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDDC"
+    },
+    {
+      "symbol": "city_escape_truck_alternate_airborne_catchup_distance!.data:0x14bde8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDE8"
+    },
+    {
+      "symbol": "city_escape_truck_airborne_catchup_distance!.data:0x14bde0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDE0"
+    },
+    {
+      "symbol": "city_escape_truck_pitch_speed_lower_reference!.data:0x14bd8c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BD8C"
+    },
+    {
+      "symbol": "city_escape_truck_alternate_ground_speed_threshold!.data:0x14bda8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDA8"
+    },
+    {
+      "symbol": "city_escape_truck_crash_particle_forward_speed_variation!.data:0x14bdcc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDCC"
+    },
+    {
+      "symbol": "city_escape_truck_roll_height_offset!.data:0x14bdec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDEC"
+    },
+    {
+      "symbol": "city_escape_truck_texture_scroll_distance_scale!.data:0x14bdbc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDBC"
+    },
+    {
+      "symbol": "city_escape_truck_crash_particle_radius_scale!.data:0x14bdc8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDC8"
+    },
+    {
+      "symbol": "city_escape_truck_pitch_speed_upper_reference!.data:0x14bd88",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BD88"
+    },
+    {
+      "symbol": "city_escape_truck_bounce_roll_speed_scale!.data:0x14bda4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDA4"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_collision_shapes_1!.data:0x14bdf0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_city_escape_truck_runtime_records_collision_shapes_1"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_collision_shapes_2!.data:0x14be50",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_city_escape_truck_runtime_records_collision_shapes_2"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_collision_shapes_3!.data:0x14be80",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_city_escape_truck_runtime_records_collision_shapes_3"
+    },
+    {
+      "symbol": "city_escape_truck_suspension_travel_limit!.data:0x14bdc0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDC0"
+    },
+    {
+      "symbol": "city_escape_truck_render_height_offset!.data:0x14bdc4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_14BDC4"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_harmonics_1!.data:0x14bee8",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_city_escape_truck_runtime_records_harmonics_1"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_harmonics_2!.data:0x14bf00",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_city_escape_truck_runtime_records_harmonics_2"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_harmonics_3!.data:0x14bf18",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_city_escape_truck_runtime_records_harmonics_3"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_signed_words_1!.data:0x14bd90",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_truck_runtime_records_signed_words_1"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_signed_words_2!.data:0x14bd94",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_truck_runtime_records_signed_words_2"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_signed_words_3!.data:0x14bd98",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_truck_runtime_records_signed_words_3"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_points!.data:0x14bf4c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_city_escape_truck_runtime_records_points"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_vectors_1!.data:0x14bed4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_city_escape_truck_runtime_records_vectors_1"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_vectors_2!.data:0x14bf30",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_city_escape_truck_runtime_records_vectors_2"
+    },
+    {
+      "symbol": "city_escape_truck_runtime_records_vectors_3!.data:0x14bf3c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_city_escape_truck_runtime_records_vectors_3"
+    }
+  ]
+}

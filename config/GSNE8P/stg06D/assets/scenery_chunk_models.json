@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_scenery_chunk_models_chunk_model_polygon_list!.data:0x66a00",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_sky_rail_scenery_chunk_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "sky_rail_scenery_chunk_models_vertex_list!.data:0x66df8",
+      "format": "asset:CnkDiffuseStream66",
+      "name": "ASSET_sky_rail_scenery_chunk_models_vertex_list"
+    }
+  ]
+}

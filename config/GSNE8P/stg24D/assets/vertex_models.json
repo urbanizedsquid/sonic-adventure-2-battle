@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_vertex_models_chunk_object_8!.data:0xe528c",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_eternal_engine_vertex_models_chunk_object_8"
+    },
+    {
+      "symbol": "eternal_engine_vertex_models_vertex_list_1!.data:0xe3fe8",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_vertex_models_vertex_list_1"
+    },
+    {
+      "symbol": "eternal_engine_vertex_models_vertex_list_2!.data:0xe4244",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_vertex_models_vertex_list_2"
+    },
+    {
+      "symbol": "eternal_engine_vertex_models_vertex_list_3!.data:0xe44a0",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_vertex_models_vertex_list_3"
+    },
+    {
+      "symbol": "eternal_engine_vertex_models_vertex_list_4!.data:0xe47a4",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_vertex_models_vertex_list_4"
+    },
+    {
+      "symbol": "eternal_engine_vertex_models_vertex_list_5!.data:0xe4ae0",
+      "format": "asset:Fields_R_R_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_vertex_models_vertex_list_5"
+    },
+    {
+      "symbol": "eternal_engine_vertex_models_vertex_list_6!.data:0xe4d58",
+      "format": "asset:Fields_R_R_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A37_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_vertex_models_vertex_list_6"
+    },
+    {
+      "symbol": "eternal_engine_vertex_models_vertex_list_7!.data:0xe52c4",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_eternal_engine_vertex_models_vertex_list_7"
+    }
+  ]
+}

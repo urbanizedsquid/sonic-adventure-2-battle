@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_snow_particle_horizontal_velocity_range!.data:0x32c94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_5_data_32C94"
+    },
+    {
+      "symbol": "pumpkin_hill_snow_particle_base_size!.data:0x32ca0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_5_data_32CA0"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_snow_emitter_exec_float_one_1!.data:0x32c98",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_pumpkin_snow_emitter_exec_float_one_1"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_snow_emitter_exec_float_one_2!.data:0x32c9c",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_pumpkin_snow_emitter_exec_float_one_2"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_snow_emitter_exec_float_three!.data:0x32ca4",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_pumpkin_snow_emitter_exec_float_three"
+    },
+    {
+      "symbol": "pumpkin_hill_snow_emitter_unsigned_words_1!.data:0x32ca8",
+      "format": "asset:u32",
+      "name": "ASSET_pumpkin_hill_snow_emitter_unsigned_words_1"
+    },
+    {
+      "symbol": "pumpkin_hill_snow_emitter_unsigned_words_2!.data:0x32cac",
+      "format": "asset:u32",
+      "name": "ASSET_pumpkin_hill_snow_emitter_unsigned_words_2"
+    },
+    {
+      "symbol": "pumpkin_hill_snow_emitter_unsigned_words_3!.data:0x32cb0",
+      "format": "asset:u32",
+      "name": "ASSET_pumpkin_hill_snow_emitter_unsigned_words_3"
+    }
+  ]
+}

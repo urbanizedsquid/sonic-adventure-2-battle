@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "BigSplashFadeMultiplier!.data:0x3ad88",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFadeMultiplier"
+    },
+    {
+      "symbol": "BigSplashFirstFrameOpacity!.data:0x3ad90",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFirstFrameOpacity"
+    },
+    {
+      "symbol": "BigSplashFrameStep!.data:0x3ad80",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFrameStep"
+    },
+    {
+      "symbol": "BigSplashHeightScale!.data:0x3ad7c",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashHeightScale"
+    },
+    {
+      "symbol": "BigSplashInitialOpacity!.data:0x3ad84",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashInitialOpacity"
+    },
+    {
+      "symbol": "BigSplashOpacityStep!.data:0x3ad8c",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashOpacityStep"
+    },
+    {
+      "symbol": "BigSplashPolygonMaterial!.data:0x3a058",
+      "format": "asset:Fields_R_u16_u16_u32_u32_u16_s16_A84_s16_E",
+      "name": "ASSET_BigSplashPolygonMaterial"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape!.data:0x3a3ac",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape_01!.data:0x3a4cc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape_02!.data:0x3a5ec",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape_03!.data:0x3a70c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape_04!.data:0x3a82c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape_05!.data:0x3a94c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape_05"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape_06!.data:0x3aa6c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape_06"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_shape_07!.data:0x3ab8c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_shape_07"
+    },
+    {
+      "symbol": "aquatic_mine_2p_big_splash_vertices!.data:0x3a110",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_2p_big_splash_vertices"
+    }
+  ]
+}

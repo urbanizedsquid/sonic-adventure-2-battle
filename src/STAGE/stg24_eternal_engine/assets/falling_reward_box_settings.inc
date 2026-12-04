@@ -1,0 +1,47 @@
+#include "src/OBJECT/shared/assets/sikake_38_39/sikake_38_39_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "OBJECT/ef_crash3D.h"
+
+#include "common/model_render_info.h"
+
+extern NJS_TEXLIST ModelDisplayTextures;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_4;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_5;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_6;
+extern NJS_TEXLIST chaoKeyTextures;
+
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_4;
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_5;
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_6;
+
+extern NJS_TEXLIST ModelDisplayTextures;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_4;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_5;
+
+NJS_TEXLIST *eternal_engine_container_resource_bindings_texture_lists[6] = {
+#include "assets/stg24D/eternal_engine_container_resource_bindings_texture_lists.inc"
+    eternal_engine_container_resource_bindings_texture_lists_fields_0(&ModelDisplayTextures, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_texture_lists_6, &chaoKeyTextures),
+};
+
+ExplosionPiece_t eternal_engine_container_resource_bindings_explosion_pieces[9] = {
+#include "assets/stg24D/eternal_engine_container_resource_bindings_explosion_pieces.inc"
+eternal_engine_container_resource_bindings_explosion_pieces_fields_0(&shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_chunk_models_5, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_chunk_models_5, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_chunk_models_5, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_6, &shared_sikake_38_39_models_chunk_models_6)
+};
+
+ModelRenderInfo ModelDisplayCache[3] = {
+#include "assets/stg24D/ModelDisplayCache.inc"
+    { ModelDisplayCache_fields_0(&ModelDisplayTextures, NULL) },
+    { ModelDisplayCache_fields_1(&shared_sikake_38_39_models_texture_lists_4, NULL) },
+    { ModelDisplayCache_fields_2(&shared_sikake_38_39_models_texture_lists_5, NULL) },
+};
+
+#define FALLING_REWARD_WITH_DISPLAY
+#define FallingRewardBoxCreate ObjectChaoContainer
+#define FallingRewardBoxUpdate ChaoKeyBoxUpdate
+#define FallingRewardBoxCacheReady eternal_engine_eternal_engine_model_cache_state_word_state
+#define FallingRewardBoxCollision eternal_engine_sikake_20_collision_collision_shapes
+#define FallingRewardBoxFragments eternal_engine_container_resource_bindings_explosion_pieces
+#define FallingRewardBoxCreateDebris CreateExplosionEffect

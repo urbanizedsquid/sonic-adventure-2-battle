@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_collision_shapes!.data:0x279c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_collision_shapes"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_signed_word!.data:0x282c",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_signed_word"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_03_materials!.data:0x1054",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_03_materials"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_03_normals!.data:0x1114",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_03_normals"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_03_positions!.data:0x10b4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_03_positions"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_model_mesh_sets_polygon_indices!.data:0x1068",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_01_vertices!.data:0x3a8",
+      "format": "asset:CnkDiffuseStream80",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_01_vertices"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_02_vertices!.data:0xb50",
+      "format": "asset:CnkDiffuseStream78",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_02_vertices"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_04_vertices!.data:0x13d4",
+      "format": "asset:CnkDiffuseStream34",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_04_vertices"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_05_vertices!.data:0x17cc",
+      "format": "asset:CnkDiffuseStream35",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_05_vertices"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_06_vertices!.data:0x1bd4",
+      "format": "asset:CnkDiffuseStream34",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_06_vertices"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_model_01_polygons!.data:0x138",
+      "format": "asset:Sint16:312",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_model_01_polygons"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_model_02_polygons!.data:0x8e0",
+      "format": "asset:Sint16:312",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_model_02_polygons"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_model_03_polygons!.data:0x124c",
+      "format": "asset:Sint16:196",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_model_03_polygons"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_model_04_polygons!.data:0x1644",
+      "format": "asset:Sint16:196",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_model_04_polygons"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_model_05_polygons!.data:0x1a4c",
+      "format": "asset:Sint16:196",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_model_05_polygons"
+    },
+    {
+      "symbol": "CanyonSceneryModel_polygon_commands!.data:0x1e58",
+      "format": "asset:Sint16:324",
+      "name": "ASSET_CanyonSceneryModel_polygon_commands"
+    },
+    {
+      "symbol": "wild_canyon_2p_canyon_scenery_models_vertices!.data:0x20e0",
+      "format": "asset:CnkNormalStream70",
+      "name": "ASSET_wild_canyon_2p_canyon_scenery_models_vertices"
+    }
+  ]
+}

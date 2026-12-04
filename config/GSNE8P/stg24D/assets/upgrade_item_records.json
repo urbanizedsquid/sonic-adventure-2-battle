@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_trigger_active!.data:0xa864e",
+      "format": "asset:u8",
+      "name": "ASSET_eternal_engine_trigger_active"
+    },
+    {
+      "symbol": "eternal_engine_trigger_actions!.data:0xa8638",
+      "format": "asset:s16:11",
+      "name": "ASSET_eternal_engine_trigger_actions"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_motion_resources_signed_halfwords_1!.data:0xc5a74",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_shared_chunk_motion_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_signed_halfwords_2!.data:0xc70ac",
+      "format": "asset:Sint16:544",
+      "name": "ASSET_shared_chunk_motion_resources_signed_halfwords_2"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0x18765c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0x1876ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0x18777c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_attachment_flight_and_uv_uv_program_strips!.data:0x1875e8",
+      "format": "asset:UVProgramStrips18",
+      "name": "ASSET_metal_harbor_2p_attachment_flight_and_uv_uv_program_strips"
+    },
+    {
+      "symbol": "metal_harbor_2p_attachment_gc_flight_model_polygons!.data:0x18788c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_14_data_10B86C"
+    },
+    {
+      "symbol": "metal_harbor_2p_attachment_flight_and_uv_vertex_commands_01!.data:0x1879b8",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_metal_harbor_2p_attachment_flight_and_uv_vertex_commands_01"
+    },
+    {
+      "symbol": "metal_harbor_attachment_flight_and_uv_assets_signed_halfwords_bank!.data:0x187acc",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_14_data_10BAAC"
+    },
+    {
+      "symbol": "metal_harbor_2p_attachment_flight_and_uv_vertex_commands_02!.data:0x187d14",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_metal_harbor_2p_attachment_flight_and_uv_vertex_commands_02"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_stage_sound_bank_se_tbl_values!.rodata:0x268",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:8",
+      "name": "ASSET_short_deck_2p_stage_sound_bank_se_tbl_values"
+    }
+  ]
+}

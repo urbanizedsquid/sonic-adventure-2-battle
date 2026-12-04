@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_float_08!.data:0x3c49c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_08"
+    },
+    {
+      "symbol": "omochao_signed_word_01!.data:0x3c47c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_01"
+    },
+    {
+      "symbol": "omochao_signed_word_02!.data:0x3c480",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_02"
+    },
+    {
+      "symbol": "omochao_signed_word_04!.data:0x3c494",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_04"
+    },
+    {
+      "symbol": "omochao_signed_word_05!.data:0x3c498",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_05"
+    },
+    {
+      "symbol": "omochao_signed_word_03!.data:0x3c48c",
+      "format": "asset:s32:2",
+      "name": "ASSET_omochao_signed_word_03"
+    }
+  ]
+}

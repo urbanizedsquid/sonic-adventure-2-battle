@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "RingPlacementTaskName!.data:0x95858",
+      "format": "asset:u8:5",
+      "name": "ASSET_RingPlacementTaskName"
+    }
+  ]
+}

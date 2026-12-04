@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_1!.data:0x113f1c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_1!.data:0x113fd4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_2!.data:0x114108",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_2!.data:0x1141c0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_3!.data:0x1142f4",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_3!.data:0x1143ac",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_4!.data:0x1144e0",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream76_records!.data:0x114ad0",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream76_records"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_1_storage!.data:0x11524c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_1_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_2_storage!.data:0x1152cc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_2_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_3_storage!.data:0x11534c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_3_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_5!.data:0x11542c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_4!.data:0x1154e8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_6!.data:0x115624",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream17_records!.data:0x115778",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream17_records"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_4_storage!.data:0x11596c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_movable_switch_models_float_keys_4_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_5_storage!.data:0x11598c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_movable_switch_models_float_keys_5_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_1_storage!.data:0x115a18",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_movable_switch_models_points_1_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_1_storage!.data:0x115a60",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_movable_switch_models_vectors_1_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_texture_coords_1!.data:0x115aa8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_movable_switch_models_texture_coords_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_1_storage!.data:0x115b08",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_1_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_1!.data:0x115b60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_movable_switch_models_bytes_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_2_storage!.data:0x115c0c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_movable_switch_models_points_2_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_2_storage!.data:0x115c54",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_movable_switch_models_vectors_2_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_texture_coords_2!.data:0x115c9c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_movable_switch_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_2_storage!.data:0x115cfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_2_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_2!.data:0x115d60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_movable_switch_models_bytes_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_3_storage!.data:0x115e0c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_shared_movable_switch_models_points_3_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_3_storage!.data:0x1160dc",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_shared_movable_switch_models_vectors_3_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_texture_coords_3!.data:0x1163ac",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_shared_movable_switch_models_texture_coords_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_3_storage!.data:0x116678",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_3_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_4_storage!.data:0x1166c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_4_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_5_storage!.data:0x1166d0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_5_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_3!.data:0x1166e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_movable_switch_models_bytes_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_4!.data:0x116740",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_movable_switch_models_bytes_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_5!.data:0x116840",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_shared_movable_switch_models_bytes_5"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ninja_materials_storage!.data:0x116a6c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_movable_switch_models_ninja_materials_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_7!.data:0x116a80",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_4_storage!.data:0x116b18",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_shared_movable_switch_models_points_4_storage"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_4_storage!.data:0x116bf0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_shared_movable_switch_models_vectors_4_storage"
+    }
+  ]
+}

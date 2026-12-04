@@ -1,0 +1,2124 @@
+#include "assets/stg16D/scene_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* SDK scene geometry and resource records, in original order. */
+typedef struct CnkNormalStream30 {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[30];
+    Uint32 end;
+} CnkNormalStream30;
+size_assert(CnkNormalStream30, 732);
+
+extern char wild_canyon_dz_hata_long_low_text_1[17];
+extern char wild_canyon_dz_hata_longhook32a_label_3[20];
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_1_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_1;
+extern Sint16 wild_canyon_scene_resources_chunk_model_1_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_1_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_1;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_2_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_2;
+extern Sint16 wild_canyon_scene_resources_chunk_model_2_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_2_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_2;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_3_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_3;
+extern Sint16 wild_canyon_scene_resources_chunk_model_3_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_3_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_3;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_4_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_4;
+extern Sint16 wild_canyon_scene_resources_chunk_model_4_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_4_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_4;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_5_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_5;
+extern Sint16 wild_canyon_scene_resources_chunk_model_5_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_5_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_5;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_6_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_6;
+extern Sint16 wild_canyon_scene_resources_chunk_model_6_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_6_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_6;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_7_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_7;
+extern Sint16 wild_canyon_scene_resources_chunk_model_7_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_7_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_7;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_8_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_8;
+extern Sint16 wild_canyon_scene_resources_chunk_model_8_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_8_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_8;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_9_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_9;
+extern Sint16 wild_canyon_scene_resources_chunk_model_9_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_9_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_9;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_10_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_10;
+extern Sint16 wild_canyon_scene_resources_chunk_model_10_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_10_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_10;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_11_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_11;
+extern Sint16 wild_canyon_scene_resources_chunk_model_11_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_11_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_11;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_12_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_12;
+extern Sint16 wild_canyon_scene_resources_chunk_model_12_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_12_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_12;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_13_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_13;
+extern Sint16 wild_canyon_scene_resources_chunk_model_13_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_13_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_13;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_14_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_14;
+extern Sint16 wild_canyon_scene_resources_chunk_model_14_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_14_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_14;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_15_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_15;
+extern Sint16 wild_canyon_scene_resources_chunk_model_15_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_15_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_15;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_16_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_16;
+extern Sint16 wild_canyon_scene_resources_chunk_model_16_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_16_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_16;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_17_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_17;
+extern Sint16 wild_canyon_scene_resources_chunk_model_17_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_17_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_17;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_18_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_18;
+extern Sint16 wild_canyon_scene_resources_chunk_model_18_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_18_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_18;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_19_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_19;
+extern Sint16 wild_canyon_scene_resources_chunk_model_19_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_19_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_19;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_20_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_20;
+extern Sint16 wild_canyon_scene_resources_chunk_model_20_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_20_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_20;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_21_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_21;
+extern Sint16 wild_canyon_scene_resources_chunk_model_21_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_21_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_21;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_22_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_22;
+extern Sint16 wild_canyon_scene_resources_chunk_model_22_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_22_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_22;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_23_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_23;
+extern Sint16 wild_canyon_scene_resources_chunk_model_23_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_23_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_23;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_24_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_24;
+extern Sint16 wild_canyon_scene_resources_chunk_model_24_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_24_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_24;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_25_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_25;
+extern Sint16 wild_canyon_scene_resources_chunk_model_25_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_25_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_25;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_26_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_26;
+extern Sint16 wild_canyon_scene_resources_chunk_model_26_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_26_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_26;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_27_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_27;
+extern Sint16 wild_canyon_scene_resources_chunk_model_27_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_27_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_27;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_28_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_28;
+extern Sint16 wild_canyon_scene_resources_chunk_model_28_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_28_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_28;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_29_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_29;
+extern Sint16 wild_canyon_scene_resources_chunk_model_29_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_29_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_29;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_30_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_30;
+extern Sint16 wild_canyon_scene_resources_chunk_model_30_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_30_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_30;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_31_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_31;
+extern Sint16 wild_canyon_scene_resources_chunk_model_31_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_31_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_31;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_32_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_32;
+extern Sint16 wild_canyon_scene_resources_chunk_model_32_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_32_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_32;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_33_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_33;
+extern Sint16 wild_canyon_scene_resources_chunk_model_33_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_33_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_33;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_34_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_34;
+extern Sint16 wild_canyon_scene_resources_chunk_model_34_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_34_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_34;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_35_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_35;
+extern Sint16 wild_canyon_scene_resources_chunk_model_35_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_35_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_35;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_36_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_36;
+extern Sint16 wild_canyon_scene_resources_chunk_model_36_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_36_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_36;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_37_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_37;
+extern Sint16 wild_canyon_scene_resources_chunk_model_37_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_37_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_37;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_38_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_38;
+extern Sint16 wild_canyon_scene_resources_chunk_model_38_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_38_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_38;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_39_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_39;
+extern Sint16 wild_canyon_scene_resources_chunk_model_39_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_39_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_39;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_40_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_40;
+extern Sint16 wild_canyon_scene_resources_chunk_model_40_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_40_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_40;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_41_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_41;
+extern Sint16 wild_canyon_scene_resources_chunk_model_41_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_41_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_41;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_42_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_42;
+extern Sint16 wild_canyon_scene_resources_chunk_model_42_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_42_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_42;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_43_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_43;
+extern Sint16 wild_canyon_scene_resources_chunk_model_43_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_43_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_43;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_44_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_44;
+extern Sint16 wild_canyon_scene_resources_chunk_model_44_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_44_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_44;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_45_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_45;
+extern Sint16 wild_canyon_scene_resources_chunk_model_45_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_45_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_45;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_46_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_46;
+extern Sint16 wild_canyon_scene_resources_chunk_model_46_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_46_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_46;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_47_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_47;
+extern Sint16 wild_canyon_scene_resources_chunk_model_47_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_47_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_47;
+extern NJS_TEXNAME wild_canyon_scene_resources_texture_list_48_names[2];
+extern NJS_TEXLIST wild_canyon_scene_resources_texture_list_48;
+extern Sint16 wild_canyon_scene_resources_chunk_model_48_polygons[204];
+extern CnkNormalStream30 wild_canyon_scene_resources_chunk_model_48_vertices;
+extern NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_48;
+
+char wild_canyon_dz_hata_long_low_text_1[17] __attribute__((aligned(4))) = "dz_hata_long_low";
+
+char wild_canyon_dz_hata_longhook32a_label_3[20] __attribute__((aligned(4))) = "dz_hata_longhook32a";
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_1_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_1_names.inc"
+    { wild_canyon_scene_resources_texture_list_1_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_1_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_1 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_1.inc"
+    wild_canyon_scene_resources_texture_list_1_fields_0(wild_canyon_scene_resources_texture_list_1_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_1_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_1_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_1_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_1_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_1 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_1.inc"
+    wild_canyon_scene_resources_chunk_model_1_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_1_vertices, wild_canyon_scene_resources_chunk_model_1_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_2_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_2_names.inc"
+    { wild_canyon_scene_resources_texture_list_2_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_2_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_2 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_2.inc"
+    wild_canyon_scene_resources_texture_list_2_fields_0(wild_canyon_scene_resources_texture_list_2_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_2_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_2_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_2_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_2 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_2.inc"
+    wild_canyon_scene_resources_chunk_model_2_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_2_vertices, wild_canyon_scene_resources_chunk_model_2_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_3_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_3_names.inc"
+    { wild_canyon_scene_resources_texture_list_3_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_3_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_3 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_3.inc"
+    wild_canyon_scene_resources_texture_list_3_fields_0(wild_canyon_scene_resources_texture_list_3_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_3_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_3_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_3_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_3_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_3 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_3.inc"
+    wild_canyon_scene_resources_chunk_model_3_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_3_vertices, wild_canyon_scene_resources_chunk_model_3_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_4_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_4_names.inc"
+    { wild_canyon_scene_resources_texture_list_4_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_4_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_4 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_4.inc"
+    wild_canyon_scene_resources_texture_list_4_fields_0(wild_canyon_scene_resources_texture_list_4_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_4_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_4_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_4_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_4_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_4 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_4.inc"
+    wild_canyon_scene_resources_chunk_model_4_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_4_vertices, wild_canyon_scene_resources_chunk_model_4_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_5_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_5_names.inc"
+    { wild_canyon_scene_resources_texture_list_5_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_5_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_5 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_5.inc"
+    wild_canyon_scene_resources_texture_list_5_fields_0(wild_canyon_scene_resources_texture_list_5_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_5_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_5_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_5_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_5_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_5 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_5.inc"
+    wild_canyon_scene_resources_chunk_model_5_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_5_vertices, wild_canyon_scene_resources_chunk_model_5_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_6_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_6_names.inc"
+    { wild_canyon_scene_resources_texture_list_6_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_6_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_6 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_6.inc"
+    wild_canyon_scene_resources_texture_list_6_fields_0(wild_canyon_scene_resources_texture_list_6_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_6_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_6_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_6_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_6_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_6 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_6.inc"
+    wild_canyon_scene_resources_chunk_model_6_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_6_vertices, wild_canyon_scene_resources_chunk_model_6_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_7_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_7_names.inc"
+    { wild_canyon_scene_resources_texture_list_7_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_7_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_7 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_7.inc"
+    wild_canyon_scene_resources_texture_list_7_fields_0(wild_canyon_scene_resources_texture_list_7_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_7_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_7_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_7_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_7_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_7 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_7.inc"
+    wild_canyon_scene_resources_chunk_model_7_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_7_vertices, wild_canyon_scene_resources_chunk_model_7_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_8_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_8_names.inc"
+    { wild_canyon_scene_resources_texture_list_8_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_8_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_8 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_8.inc"
+    wild_canyon_scene_resources_texture_list_8_fields_0(wild_canyon_scene_resources_texture_list_8_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_8_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_8_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_8_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_8_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_8 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_8.inc"
+    wild_canyon_scene_resources_chunk_model_8_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_8_vertices, wild_canyon_scene_resources_chunk_model_8_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_9_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_9_names.inc"
+    { wild_canyon_scene_resources_texture_list_9_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_9_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_9 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_9.inc"
+    wild_canyon_scene_resources_texture_list_9_fields_0(wild_canyon_scene_resources_texture_list_9_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_9_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_9_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_9_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_9_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_9 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_9.inc"
+    wild_canyon_scene_resources_chunk_model_9_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_9_vertices, wild_canyon_scene_resources_chunk_model_9_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_10_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_10_names.inc"
+    { wild_canyon_scene_resources_texture_list_10_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_10_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_10 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_10.inc"
+    wild_canyon_scene_resources_texture_list_10_fields_0(wild_canyon_scene_resources_texture_list_10_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_10_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_10_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_10_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_10_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_10 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_10.inc"
+    wild_canyon_scene_resources_chunk_model_10_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_10_vertices, wild_canyon_scene_resources_chunk_model_10_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_11_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_11_names.inc"
+    { wild_canyon_scene_resources_texture_list_11_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_11_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_11 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_11.inc"
+    wild_canyon_scene_resources_texture_list_11_fields_0(wild_canyon_scene_resources_texture_list_11_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_11_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_11_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_11_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_11_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_11 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_11.inc"
+    wild_canyon_scene_resources_chunk_model_11_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_11_vertices, wild_canyon_scene_resources_chunk_model_11_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_12_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_12_names.inc"
+    { wild_canyon_scene_resources_texture_list_12_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_12_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_12 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_12.inc"
+    wild_canyon_scene_resources_texture_list_12_fields_0(wild_canyon_scene_resources_texture_list_12_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_12_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_12_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_12_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_12_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_12 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_12.inc"
+    wild_canyon_scene_resources_chunk_model_12_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_12_vertices, wild_canyon_scene_resources_chunk_model_12_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_13_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_13_names.inc"
+    { wild_canyon_scene_resources_texture_list_13_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_13_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_13 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_13.inc"
+    wild_canyon_scene_resources_texture_list_13_fields_0(wild_canyon_scene_resources_texture_list_13_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_13_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_13_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_13_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_13_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_13 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_13.inc"
+    wild_canyon_scene_resources_chunk_model_13_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_13_vertices, wild_canyon_scene_resources_chunk_model_13_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_14_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_14_names.inc"
+    { wild_canyon_scene_resources_texture_list_14_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_14_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_14 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_14.inc"
+    wild_canyon_scene_resources_texture_list_14_fields_0(wild_canyon_scene_resources_texture_list_14_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_14_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_14_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_14_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_14_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_14 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_14.inc"
+    wild_canyon_scene_resources_chunk_model_14_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_14_vertices, wild_canyon_scene_resources_chunk_model_14_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_15_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_15_names.inc"
+    { wild_canyon_scene_resources_texture_list_15_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_15_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_15 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_15.inc"
+    wild_canyon_scene_resources_texture_list_15_fields_0(wild_canyon_scene_resources_texture_list_15_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_15_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_15_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_15_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_15_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_15 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_15.inc"
+    wild_canyon_scene_resources_chunk_model_15_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_15_vertices, wild_canyon_scene_resources_chunk_model_15_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_16_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_16_names.inc"
+    { wild_canyon_scene_resources_texture_list_16_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_16_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_16 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_16.inc"
+    wild_canyon_scene_resources_texture_list_16_fields_0(wild_canyon_scene_resources_texture_list_16_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_16_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_16_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_16_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_16_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_16 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_16.inc"
+    wild_canyon_scene_resources_chunk_model_16_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_16_vertices, wild_canyon_scene_resources_chunk_model_16_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_17_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_17_names.inc"
+    { wild_canyon_scene_resources_texture_list_17_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_17_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_17 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_17.inc"
+    wild_canyon_scene_resources_texture_list_17_fields_0(wild_canyon_scene_resources_texture_list_17_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_17_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_17_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_17_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_17_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_17 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_17.inc"
+    wild_canyon_scene_resources_chunk_model_17_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_17_vertices, wild_canyon_scene_resources_chunk_model_17_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_18_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_18_names.inc"
+    { wild_canyon_scene_resources_texture_list_18_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_18_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_18 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_18.inc"
+    wild_canyon_scene_resources_texture_list_18_fields_0(wild_canyon_scene_resources_texture_list_18_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_18_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_18_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_18_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_18_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_18 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_18.inc"
+    wild_canyon_scene_resources_chunk_model_18_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_18_vertices, wild_canyon_scene_resources_chunk_model_18_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_19_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_19_names.inc"
+    { wild_canyon_scene_resources_texture_list_19_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_19_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_19 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_19.inc"
+    wild_canyon_scene_resources_texture_list_19_fields_0(wild_canyon_scene_resources_texture_list_19_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_19_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_19_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_19_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_19_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_19 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_19.inc"
+    wild_canyon_scene_resources_chunk_model_19_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_19_vertices, wild_canyon_scene_resources_chunk_model_19_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_20_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_20_names.inc"
+    { wild_canyon_scene_resources_texture_list_20_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_20_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_20 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_20.inc"
+    wild_canyon_scene_resources_texture_list_20_fields_0(wild_canyon_scene_resources_texture_list_20_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_20_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_20_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_20_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_20_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_20 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_20.inc"
+    wild_canyon_scene_resources_chunk_model_20_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_20_vertices, wild_canyon_scene_resources_chunk_model_20_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_21_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_21_names.inc"
+    { wild_canyon_scene_resources_texture_list_21_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_21_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_21 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_21.inc"
+    wild_canyon_scene_resources_texture_list_21_fields_0(wild_canyon_scene_resources_texture_list_21_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_21_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_21_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_21_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_21_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_21 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_21.inc"
+    wild_canyon_scene_resources_chunk_model_21_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_21_vertices, wild_canyon_scene_resources_chunk_model_21_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_22_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_22_names.inc"
+    { wild_canyon_scene_resources_texture_list_22_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_22_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_22 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_22.inc"
+    wild_canyon_scene_resources_texture_list_22_fields_0(wild_canyon_scene_resources_texture_list_22_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_22_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_22_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_22_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_22_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_22 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_22.inc"
+    wild_canyon_scene_resources_chunk_model_22_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_22_vertices, wild_canyon_scene_resources_chunk_model_22_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_23_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_23_names.inc"
+    { wild_canyon_scene_resources_texture_list_23_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_23_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_23 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_23.inc"
+    wild_canyon_scene_resources_texture_list_23_fields_0(wild_canyon_scene_resources_texture_list_23_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_23_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_23_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_23_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_23_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_23 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_23.inc"
+    wild_canyon_scene_resources_chunk_model_23_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_23_vertices, wild_canyon_scene_resources_chunk_model_23_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_24_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_24_names.inc"
+    { wild_canyon_scene_resources_texture_list_24_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_24_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_24 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_24.inc"
+    wild_canyon_scene_resources_texture_list_24_fields_0(wild_canyon_scene_resources_texture_list_24_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_24_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_24_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_24_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_24_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_24 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_24.inc"
+    wild_canyon_scene_resources_chunk_model_24_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_24_vertices, wild_canyon_scene_resources_chunk_model_24_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_25_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_25_names.inc"
+    { wild_canyon_scene_resources_texture_list_25_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_25_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_25 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_25.inc"
+    wild_canyon_scene_resources_texture_list_25_fields_0(wild_canyon_scene_resources_texture_list_25_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_25_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_25_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_25_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_25_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_25 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_25.inc"
+    wild_canyon_scene_resources_chunk_model_25_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_25_vertices, wild_canyon_scene_resources_chunk_model_25_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_26_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_26_names.inc"
+    { wild_canyon_scene_resources_texture_list_26_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_26_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_26 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_26.inc"
+    wild_canyon_scene_resources_texture_list_26_fields_0(wild_canyon_scene_resources_texture_list_26_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_26_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_26_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_26_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_26_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_26 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_26.inc"
+    wild_canyon_scene_resources_chunk_model_26_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_26_vertices, wild_canyon_scene_resources_chunk_model_26_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_27_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_27_names.inc"
+    { wild_canyon_scene_resources_texture_list_27_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_27_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_27 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_27.inc"
+    wild_canyon_scene_resources_texture_list_27_fields_0(wild_canyon_scene_resources_texture_list_27_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_27_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_27_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_27_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_27_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_27 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_27.inc"
+    wild_canyon_scene_resources_chunk_model_27_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_27_vertices, wild_canyon_scene_resources_chunk_model_27_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_28_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_28_names.inc"
+    { wild_canyon_scene_resources_texture_list_28_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_28_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_28 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_28.inc"
+    wild_canyon_scene_resources_texture_list_28_fields_0(wild_canyon_scene_resources_texture_list_28_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_28_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_28_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_28_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_28_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_28 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_28.inc"
+    wild_canyon_scene_resources_chunk_model_28_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_28_vertices, wild_canyon_scene_resources_chunk_model_28_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_29_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_29_names.inc"
+    { wild_canyon_scene_resources_texture_list_29_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_29_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_29 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_29.inc"
+    wild_canyon_scene_resources_texture_list_29_fields_0(wild_canyon_scene_resources_texture_list_29_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_29_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_29_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_29_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_29_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_29 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_29.inc"
+    wild_canyon_scene_resources_chunk_model_29_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_29_vertices, wild_canyon_scene_resources_chunk_model_29_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_30_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_30_names.inc"
+    { wild_canyon_scene_resources_texture_list_30_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_30_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_30 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_30.inc"
+    wild_canyon_scene_resources_texture_list_30_fields_0(wild_canyon_scene_resources_texture_list_30_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_30_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_30_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_30_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_30_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_30 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_30.inc"
+    wild_canyon_scene_resources_chunk_model_30_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_30_vertices, wild_canyon_scene_resources_chunk_model_30_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_31_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_31_names.inc"
+    { wild_canyon_scene_resources_texture_list_31_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_31_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_31 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_31.inc"
+    wild_canyon_scene_resources_texture_list_31_fields_0(wild_canyon_scene_resources_texture_list_31_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_31_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_31_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_31_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_31_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_31 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_31.inc"
+    wild_canyon_scene_resources_chunk_model_31_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_31_vertices, wild_canyon_scene_resources_chunk_model_31_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_32_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_32_names.inc"
+    { wild_canyon_scene_resources_texture_list_32_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_32_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_32 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_32.inc"
+    wild_canyon_scene_resources_texture_list_32_fields_0(wild_canyon_scene_resources_texture_list_32_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_32_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_32_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_32_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_32_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_32 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_32.inc"
+    wild_canyon_scene_resources_chunk_model_32_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_32_vertices, wild_canyon_scene_resources_chunk_model_32_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_33_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_33_names.inc"
+    { wild_canyon_scene_resources_texture_list_33_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_33_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_33 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_33.inc"
+    wild_canyon_scene_resources_texture_list_33_fields_0(wild_canyon_scene_resources_texture_list_33_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_33_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_33_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_33_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_33_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_33 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_33.inc"
+    wild_canyon_scene_resources_chunk_model_33_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_33_vertices, wild_canyon_scene_resources_chunk_model_33_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_34_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_34_names.inc"
+    { wild_canyon_scene_resources_texture_list_34_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_34_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_34 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_34.inc"
+    wild_canyon_scene_resources_texture_list_34_fields_0(wild_canyon_scene_resources_texture_list_34_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_34_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_34_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_34_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_34_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_34 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_34.inc"
+    wild_canyon_scene_resources_chunk_model_34_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_34_vertices, wild_canyon_scene_resources_chunk_model_34_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_35_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_35_names.inc"
+    { wild_canyon_scene_resources_texture_list_35_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_35_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_35 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_35.inc"
+    wild_canyon_scene_resources_texture_list_35_fields_0(wild_canyon_scene_resources_texture_list_35_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_35_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_35_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_35_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_35_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_35 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_35.inc"
+    wild_canyon_scene_resources_chunk_model_35_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_35_vertices, wild_canyon_scene_resources_chunk_model_35_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_36_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_36_names.inc"
+    { wild_canyon_scene_resources_texture_list_36_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_36_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_36 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_36.inc"
+    wild_canyon_scene_resources_texture_list_36_fields_0(wild_canyon_scene_resources_texture_list_36_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_36_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_36_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_36_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_36_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_36 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_36.inc"
+    wild_canyon_scene_resources_chunk_model_36_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_36_vertices, wild_canyon_scene_resources_chunk_model_36_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_37_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_37_names.inc"
+    { wild_canyon_scene_resources_texture_list_37_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_37_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_37 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_37.inc"
+    wild_canyon_scene_resources_texture_list_37_fields_0(wild_canyon_scene_resources_texture_list_37_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_37_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_37_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_37_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_37_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_37 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_37.inc"
+    wild_canyon_scene_resources_chunk_model_37_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_37_vertices, wild_canyon_scene_resources_chunk_model_37_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_38_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_38_names.inc"
+    { wild_canyon_scene_resources_texture_list_38_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_38_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_38 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_38.inc"
+    wild_canyon_scene_resources_texture_list_38_fields_0(wild_canyon_scene_resources_texture_list_38_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_38_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_38_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_38_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_38_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_38 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_38.inc"
+    wild_canyon_scene_resources_chunk_model_38_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_38_vertices, wild_canyon_scene_resources_chunk_model_38_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_39_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_39_names.inc"
+    { wild_canyon_scene_resources_texture_list_39_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_39_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_39 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_39.inc"
+    wild_canyon_scene_resources_texture_list_39_fields_0(wild_canyon_scene_resources_texture_list_39_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_39_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_39_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_39_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_39_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_39 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_39.inc"
+    wild_canyon_scene_resources_chunk_model_39_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_39_vertices, wild_canyon_scene_resources_chunk_model_39_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_40_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_40_names.inc"
+    { wild_canyon_scene_resources_texture_list_40_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_40_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_40 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_40.inc"
+    wild_canyon_scene_resources_texture_list_40_fields_0(wild_canyon_scene_resources_texture_list_40_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_40_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_40_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_40_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_40_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_40 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_40.inc"
+    wild_canyon_scene_resources_chunk_model_40_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_40_vertices, wild_canyon_scene_resources_chunk_model_40_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_41_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_41_names.inc"
+    { wild_canyon_scene_resources_texture_list_41_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_41_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_41 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_41.inc"
+    wild_canyon_scene_resources_texture_list_41_fields_0(wild_canyon_scene_resources_texture_list_41_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_41_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_41_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_41_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_41_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_41 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_41.inc"
+    wild_canyon_scene_resources_chunk_model_41_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_41_vertices, wild_canyon_scene_resources_chunk_model_41_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_42_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_42_names.inc"
+    { wild_canyon_scene_resources_texture_list_42_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_42_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_42 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_42.inc"
+    wild_canyon_scene_resources_texture_list_42_fields_0(wild_canyon_scene_resources_texture_list_42_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_42_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_42_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_42_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_42_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_42 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_42.inc"
+    wild_canyon_scene_resources_chunk_model_42_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_42_vertices, wild_canyon_scene_resources_chunk_model_42_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_43_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_43_names.inc"
+    { wild_canyon_scene_resources_texture_list_43_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_43_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_43 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_43.inc"
+    wild_canyon_scene_resources_texture_list_43_fields_0(wild_canyon_scene_resources_texture_list_43_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_43_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_43_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_43_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_43_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_43 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_43.inc"
+    wild_canyon_scene_resources_chunk_model_43_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_43_vertices, wild_canyon_scene_resources_chunk_model_43_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_44_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_44_names.inc"
+    { wild_canyon_scene_resources_texture_list_44_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_44_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_44 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_44.inc"
+    wild_canyon_scene_resources_texture_list_44_fields_0(wild_canyon_scene_resources_texture_list_44_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_44_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_44_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_44_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_44_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_44 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_44.inc"
+    wild_canyon_scene_resources_chunk_model_44_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_44_vertices, wild_canyon_scene_resources_chunk_model_44_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_45_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_45_names.inc"
+    { wild_canyon_scene_resources_texture_list_45_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_45_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_45 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_45.inc"
+    wild_canyon_scene_resources_texture_list_45_fields_0(wild_canyon_scene_resources_texture_list_45_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_45_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_45_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_45_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_45_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_45 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_45.inc"
+    wild_canyon_scene_resources_chunk_model_45_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_45_vertices, wild_canyon_scene_resources_chunk_model_45_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_46_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_46_names.inc"
+    { wild_canyon_scene_resources_texture_list_46_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_46_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_46 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_46.inc"
+    wild_canyon_scene_resources_texture_list_46_fields_0(wild_canyon_scene_resources_texture_list_46_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_46_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_46_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_46_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_46_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_46 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_46.inc"
+    wild_canyon_scene_resources_chunk_model_46_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_46_vertices, wild_canyon_scene_resources_chunk_model_46_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_47_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_47_names.inc"
+    { wild_canyon_scene_resources_texture_list_47_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_47_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_47 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_47.inc"
+    wild_canyon_scene_resources_texture_list_47_fields_0(wild_canyon_scene_resources_texture_list_47_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_47_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_47_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_47_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_47_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_47 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_47.inc"
+    wild_canyon_scene_resources_chunk_model_47_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_47_vertices, wild_canyon_scene_resources_chunk_model_47_polygons)
+};
+
+NJS_TEXNAME wild_canyon_scene_resources_texture_list_48_names[2] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_48_names.inc"
+    { wild_canyon_scene_resources_texture_list_48_names_fields_0(wild_canyon_dz_hata_long_low_text_1) },
+    { wild_canyon_scene_resources_texture_list_48_names_fields_1(wild_canyon_dz_hata_longhook32a_label_3) },
+};
+
+NJS_TEXLIST wild_canyon_scene_resources_texture_list_48 = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_list_48.inc"
+    wild_canyon_scene_resources_texture_list_48_fields_0(wild_canyon_scene_resources_texture_list_48_names)
+};
+
+Sint16 wild_canyon_scene_resources_chunk_model_48_polygons[204] = {
+ASSET_wild_canyon_scene_resources_chunk_model_48_polygons
+};
+
+CnkNormalStream30 wild_canyon_scene_resources_chunk_model_48_vertices = {
+ASSET_wild_canyon_scene_resources_chunk_model_48_vertices
+};
+
+NJS_CNK_MODEL wild_canyon_scene_resources_chunk_model_48 = {
+#include "assets/stg16D/wild_canyon_scene_resources_chunk_model_48.inc"
+    wild_canyon_scene_resources_chunk_model_48_fields_0((Sint32*)&wild_canyon_scene_resources_chunk_model_48_vertices, wild_canyon_scene_resources_chunk_model_48_polygons)
+};
+
+NJS_CNK_MODEL *wild_canyon_scene_resources_chunk_model_table_1[24] = {
+    &wild_canyon_scene_resources_chunk_model_1, &wild_canyon_scene_resources_chunk_model_2, &wild_canyon_scene_resources_chunk_model_3,
+    &wild_canyon_scene_resources_chunk_model_4, &wild_canyon_scene_resources_chunk_model_5, &wild_canyon_scene_resources_chunk_model_6,
+    &wild_canyon_scene_resources_chunk_model_7, &wild_canyon_scene_resources_chunk_model_8, &wild_canyon_scene_resources_chunk_model_9,
+    &wild_canyon_scene_resources_chunk_model_10, &wild_canyon_scene_resources_chunk_model_11, &wild_canyon_scene_resources_chunk_model_12,
+    &wild_canyon_scene_resources_chunk_model_13, &wild_canyon_scene_resources_chunk_model_14, &wild_canyon_scene_resources_chunk_model_15,
+    &wild_canyon_scene_resources_chunk_model_16, &wild_canyon_scene_resources_chunk_model_17, &wild_canyon_scene_resources_chunk_model_18,
+    &wild_canyon_scene_resources_chunk_model_19, &wild_canyon_scene_resources_chunk_model_20, &wild_canyon_scene_resources_chunk_model_21,
+    &wild_canyon_scene_resources_chunk_model_22, &wild_canyon_scene_resources_chunk_model_23, &wild_canyon_scene_resources_chunk_model_24,
+};
+
+NJS_CNK_MODEL *wild_canyon_scene_resources_chunk_model_table_2[24] = {
+    &wild_canyon_scene_resources_chunk_model_25, &wild_canyon_scene_resources_chunk_model_26, &wild_canyon_scene_resources_chunk_model_27,
+    &wild_canyon_scene_resources_chunk_model_28, &wild_canyon_scene_resources_chunk_model_29, &wild_canyon_scene_resources_chunk_model_30,
+    &wild_canyon_scene_resources_chunk_model_31, &wild_canyon_scene_resources_chunk_model_32, &wild_canyon_scene_resources_chunk_model_33,
+    &wild_canyon_scene_resources_chunk_model_34, &wild_canyon_scene_resources_chunk_model_35, &wild_canyon_scene_resources_chunk_model_36,
+    &wild_canyon_scene_resources_chunk_model_37, &wild_canyon_scene_resources_chunk_model_38, &wild_canyon_scene_resources_chunk_model_39,
+    &wild_canyon_scene_resources_chunk_model_40, &wild_canyon_scene_resources_chunk_model_41, &wild_canyon_scene_resources_chunk_model_42,
+    &wild_canyon_scene_resources_chunk_model_43, &wild_canyon_scene_resources_chunk_model_44, &wild_canyon_scene_resources_chunk_model_45,
+    &wild_canyon_scene_resources_chunk_model_46, &wild_canyon_scene_resources_chunk_model_47, &wild_canyon_scene_resources_chunk_model_48,
+};
+
+NJS_TEXLIST *wild_canyon_scene_resources_texture_lists_1[25] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_lists_1.inc"
+    wild_canyon_scene_resources_texture_lists_1_fields_0(&wild_canyon_scene_resources_texture_list_1, &wild_canyon_scene_resources_texture_list_2, &wild_canyon_scene_resources_texture_list_3, &wild_canyon_scene_resources_texture_list_4, &wild_canyon_scene_resources_texture_list_5, &wild_canyon_scene_resources_texture_list_6, &wild_canyon_scene_resources_texture_list_7, &wild_canyon_scene_resources_texture_list_8, &wild_canyon_scene_resources_texture_list_9, &wild_canyon_scene_resources_texture_list_10, &wild_canyon_scene_resources_texture_list_11, &wild_canyon_scene_resources_texture_list_12, &wild_canyon_scene_resources_texture_list_13, &wild_canyon_scene_resources_texture_list_14, &wild_canyon_scene_resources_texture_list_15, &wild_canyon_scene_resources_texture_list_16, &wild_canyon_scene_resources_texture_list_17, &wild_canyon_scene_resources_texture_list_18, &wild_canyon_scene_resources_texture_list_19, &wild_canyon_scene_resources_texture_list_20, &wild_canyon_scene_resources_texture_list_21, &wild_canyon_scene_resources_texture_list_22, &wild_canyon_scene_resources_texture_list_23, &wild_canyon_scene_resources_texture_list_24),
+};
+
+NJS_TEXLIST *wild_canyon_scene_resources_texture_lists_2[25] = {
+#include "assets/stg16D/wild_canyon_scene_resources_texture_lists_2.inc"
+    wild_canyon_scene_resources_texture_lists_2_fields_0(&wild_canyon_scene_resources_texture_list_25, &wild_canyon_scene_resources_texture_list_26, &wild_canyon_scene_resources_texture_list_27, &wild_canyon_scene_resources_texture_list_28, &wild_canyon_scene_resources_texture_list_29, &wild_canyon_scene_resources_texture_list_30, &wild_canyon_scene_resources_texture_list_31, &wild_canyon_scene_resources_texture_list_32, &wild_canyon_scene_resources_texture_list_33, &wild_canyon_scene_resources_texture_list_34, &wild_canyon_scene_resources_texture_list_35, &wild_canyon_scene_resources_texture_list_36, &wild_canyon_scene_resources_texture_list_37, &wild_canyon_scene_resources_texture_list_38, &wild_canyon_scene_resources_texture_list_39, &wild_canyon_scene_resources_texture_list_40, &wild_canyon_scene_resources_texture_list_41, &wild_canyon_scene_resources_texture_list_42, &wild_canyon_scene_resources_texture_list_43, &wild_canyon_scene_resources_texture_list_44, &wild_canyon_scene_resources_texture_list_45, &wild_canyon_scene_resources_texture_list_46, &wild_canyon_scene_resources_texture_list_47, &wild_canyon_scene_resources_texture_list_48),
+};
+
+#include "assets/stg16D/particle_split_parameters.inc"
+
+#include "common/particle_chain.h"
+
+ParticleSplitSeed wild_canyon_particle_split_parameters_particle_split_seed_records[5] = {
+    { { -1.0187f, 3.7468f, 0.668f }, 1 },
+    { { 2.874f, -0.0612f, -2.0064f }, 2 },
+    { { -2.8207f, 0.1629f, -2.1638f }, 3 },
+    { { -2.2171f, -0.7693f, 2.0971f }, 4 },
+    { { -0.5516f, 3.1947f, -0.4371f }, 5 },
+};
+
+NJS_POINT3 wild_canyon_particle_split_parameters_points = {
+ASSET_wild_canyon_particle_split_parameters_points
+};
+
+f32 wild_canyon_particle_split_parameters_float_values_1[6] = {
+ASSET_wild_canyon_particle_split_parameters_float_values_1
+};
+f32 wild_canyon_particle_split_parameters_float_values_2[6] = {
+ASSET_wild_canyon_particle_split_parameters_float_values_2
+};
+f32 wildcanyon_scene_float_value =
+ASSET_lbl_16_data_73E6C
+;
+
+f32 wild_canyon_spawn_canyon_particle_fragment_float_four =
+ASSET_wild_canyon_spawn_canyon_particle_fragment_float_four
+;
+
+char wild_canyon_vib_slight_exec_text[14] __attribute__((aligned(8))) = "VibSlightExec";
+
+#include "assets/stg16D/shadow_and_wall_texture_resources.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njtexture.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+#include <STAGE/stage_texture_binding.h>
+typedef struct {
+    Uint16 count;
+    Uint16 countPadding;
+    OBJ_ITEMENTRY *entries;
+} StageItemTableGC;
+typedef struct {
+    Uint32 flags;
+    void *entries;
+} StagePlayerRegion;
+typedef struct {Sint32 axis[3];} StageAxisMap;
+typedef struct {
+    Uint32 bindingWord;
+    NJS_TEXLIST *textures;
+    Uint32 runtime8;
+    void *drawModel;
+} SpringAssetBinding;
+typedef struct {
+    Uint32 flags;
+    NJS_TEXLIST *textures;
+    Uint32 runtime8;
+    void *clip;
+} ClipTextureBinding;
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+typedef struct {
+    Uint32 packed;
+    NJS_POINT3 **slot;
+} CONTROL_SLOT;
+typedef struct {
+    NJS_TEXLIST *list;
+    Uint32 reserved;
+} TextureListReference;
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[19];
+    Uint32 end;
+} CnkDiffuseStream19;
+extern char wild_canyon_vib_slight_exec_text[14];
+extern char wild_canyon_dz_wc_shadow_sq32_label_2[18];
+extern char wild_canyon_kd_nde_hasira1_vq_label_2[18];
+extern char wild_canyon_kd_nde_kabepic2_vq_label_2[19];
+extern NJS_TEXNAME wild_canyon_shadow_and_wall_texture_resources_texture_names[3];
+extern NJS_TEXLIST scaled_pole_texture_list;
+extern Sint16 wild_canyon_shadow_and_wall_texture_resources_signed_halfwords[132];
+extern CnkDiffuseStream19 wild_canyon_shadow_and_wall_texture_resources_vertex_list;
+extern NJS_CNK_MODEL scaled_pole_chunk_model;
+extern NJS_MATERIAL wild_canyon_shadow_and_wall_texture_resources_materials[1];
+
+char wild_canyon_dz_wc_shadow_sq32_label_2[18] __attribute__((aligned(4))) = "dz_wc_shadow_sq32";
+char wild_canyon_kd_nde_hasira1_vq_label_2[18] __attribute__((aligned(4))) = "kd_nde_hasira1_VQ";
+char wild_canyon_kd_nde_kabepic2_vq_label_2[19] __attribute__((aligned(4))) = "kd_nde_kabepic2_VQ";
+
+NJS_TEXNAME wild_canyon_shadow_and_wall_texture_resources_texture_names[3] = {
+#include "assets/stg16D/wild_canyon_shadow_and_wall_texture_resources_texture_names.inc"
+    { wild_canyon_shadow_and_wall_texture_resources_texture_names_fields_0(wild_canyon_dz_wc_shadow_sq32_label_2) },
+    { wild_canyon_shadow_and_wall_texture_resources_texture_names_fields_1(wild_canyon_kd_nde_hasira1_vq_label_2) },
+    { wild_canyon_shadow_and_wall_texture_resources_texture_names_fields_2(wild_canyon_kd_nde_kabepic2_vq_label_2) },
+};
+
+NJS_TEXLIST scaled_pole_texture_list = {
+#include "assets/stg16D/shared_shadow_and_wall_texture_resources_texture_lists_copy.inc"
+    shared_shadow_and_wall_texture_resources_texture_lists_copy_fields_0(wild_canyon_shadow_and_wall_texture_resources_texture_names)
+};
+
+Sint16 wild_canyon_shadow_and_wall_texture_resources_signed_halfwords[132] = {
+ASSET_wild_canyon_shadow_and_wall_texture_resources_signed_halfwords
+};
+
+CnkDiffuseStream19 wild_canyon_shadow_and_wall_texture_resources_vertex_list = {
+ASSET_wild_canyon_shadow_and_wall_texture_resources_vertex_list
+};
+
+NJS_CNK_MODEL scaled_pole_chunk_model = {
+#include "assets/stg16D/shared_shadow_and_wall_texture_resources_chunk_models_copy.inc"
+    shared_shadow_and_wall_texture_resources_chunk_models_copy_fields_0((Sint32*)&wild_canyon_shadow_and_wall_texture_resources_vertex_list, wild_canyon_shadow_and_wall_texture_resources_signed_halfwords)
+};
+
+NJS_MATERIAL wild_canyon_shadow_and_wall_texture_resources_materials[1] = {
+ASSET_wild_canyon_shadow_and_wall_texture_resources_materials
+};
+
+#include "assets/stg16D/shadow_and_wall_texture_resources_vertex_streams.inc"
+
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern NJS_MATERIAL wild_canyon_shadow_and_wall_texture_resources_materials[1];
+extern Sint16 wild_canyon_stone_joint_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 wild_canyon_stone_joint_model_meshes[1];
+extern NJS_POINT3 wild_canyon_stone_joint_model_points[8];
+extern NJS_VECTOR wild_canyon_stone_joint_model_vectors[8];
+extern NJS_MODEL wild_canyon_stone_joint_model;
+extern NJS_OBJECT shared_canyon_prop_and_stage_models_objects_copy;
+
+Sint16 wild_canyon_stone_joint_model_meshes_1_indices[20] = {
+ASSET_wild_canyon_stone_joint_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 wild_canyon_stone_joint_model_meshes[1] = {
+#include "assets/stg16D/wild_canyon_stone_joint_model_meshes.inc"
+    { wild_canyon_stone_joint_model_meshes_fields_0(wild_canyon_stone_joint_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 wild_canyon_stone_joint_model_points[8] = {
+ASSET_wild_canyon_stone_joint_model_points
+};
+
+NJS_VECTOR wild_canyon_stone_joint_model_vectors[8] = {
+ASSET_wild_canyon_stone_joint_model_vectors
+};
+
+NJS_MODEL wild_canyon_stone_joint_model = {
+#include "assets/stg16D/wild_canyon_stone_joint_model.inc"
+    wild_canyon_stone_joint_model_fields_0(wild_canyon_stone_joint_model_points, wild_canyon_stone_joint_model_vectors, (NJS_MESHSET*)&wild_canyon_stone_joint_model_meshes, wild_canyon_shadow_and_wall_texture_resources_materials)
+};
+
+NJS_OBJECT shared_canyon_prop_and_stage_models_objects_copy = {
+#include "assets/stg16D/shared_canyon_prop_and_stage_models_objects_copy.inc"
+    shared_canyon_prop_and_stage_models_objects_copy_fields_0(&wild_canyon_stone_joint_model, NULL, NULL)
+};
+
+
+extern NJS_TEXLIST scaled_pole_texture_list;
+
+NJS_TEXLIST *wild_canyon_shadow_and_wall_model_data_texture_lists[2] = {
+#include "assets/stg16D/wild_canyon_shadow_and_wall_model_data_texture_lists.inc"
+    wild_canyon_shadow_and_wall_model_data_texture_lists_fields_0(&scaled_pole_texture_list),
+};
+
+
+#include "assets/stg16D/stone_texture_names.inc"
+
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+
+
+
+
+
+
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern char wild_canyon_dz_isi_text_1[7];
+extern NJS_TEXNAME wild_canyon_stone_texture_names_texture_list_names[1];
+extern NJS_TEXLIST wild_canyon_stone_texture_names_texture_list;
+extern Sint16 wild_canyon_stone_chunk_models_chunk_model_1_polygon_list[126];
+
+char wild_canyon_dz_isi_text_1[7] __attribute__((aligned(4))) = "dz_isi";
+NJS_TEXNAME wild_canyon_stone_texture_names_texture_list_names[1] = {
+#include "assets/stg16D/wild_canyon_stone_texture_names_texture_list_names.inc"
+    { wild_canyon_stone_texture_names_texture_list_names_fields_0(wild_canyon_dz_isi_text_1) },
+};
+NJS_TEXLIST wild_canyon_stone_texture_names_texture_list = {
+#include "assets/stg16D/wild_canyon_stone_texture_names_texture_list.inc"
+    wild_canyon_stone_texture_names_texture_list_fields_0(wild_canyon_stone_texture_names_texture_list_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_1_polygon_list[126] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_1_polygon_list
+};
+
+#include "assets/stg16D/stone_chunk_models.inc"
+
+#include "common/floating_breakable.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[9];
+    Uint32 end;
+} CnkDiffuseStream9;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[7];
+    Uint32 end;
+} CnkDiffuseStream7;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[5];
+    Uint32 end;
+} CnkDiffuseStream5;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[6];
+    Uint32 end;
+} CnkDiffuseStream6;
+extern char wild_canyon_dz_isi_text_1[7];
+extern Sint16 wild_canyon_stone_chunk_models_chunk_model_1_polygon_list[126];
+extern CnkDiffuseStream9 wild_canyon_stone_chunk_models_vertex_list_1;
+extern NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_1;
+extern NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_1_names[1];
+extern NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_1;
+extern Sint16 wild_canyon_stone_chunk_models_chunk_model_2_polygon_list[72];
+extern CnkDiffuseStream7 wild_canyon_stone_chunk_models_vertex_list_2;
+extern NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_2;
+extern NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_2_names[1];
+extern NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_2;
+extern Sint16 wild_canyon_stone_chunk_models_chunk_model_3_polygon_list[60];
+extern CnkDiffuseStream5 wild_canyon_stone_chunk_models_vertex_list_3;
+extern NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_3;
+extern NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_3_names[1];
+extern NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_3;
+extern Sint16 wild_canyon_stone_chunk_models_chunk_model_4_polygon_list[52];
+extern CnkDiffuseStream5 wild_canyon_stone_chunk_models_vertex_list_4;
+extern NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_4;
+extern NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_4_names[1];
+extern NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_4;
+extern Sint16 wild_canyon_stone_chunk_models_chunk_model_5_polygon_list[46];
+extern CnkDiffuseStream6 wild_canyon_stone_chunk_models_vertex_list_5;
+extern NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_5;
+extern NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_5_names[1];
+extern NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_5;
+extern Sint16 wild_canyon_stone_chunk_models_chunk_model_6_polygon_list[54];
+extern CnkDiffuseStream7 wild_canyon_stone_chunk_models_vertex_list_6;
+extern NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_6;
+
+CnkDiffuseStream9 wild_canyon_stone_chunk_models_vertex_list_1 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_1
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_1 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_1.inc"
+    wild_canyon_stone_chunk_models_chunk_model_1_fields_0((Sint32*)&wild_canyon_stone_chunk_models_vertex_list_1, wild_canyon_stone_chunk_models_chunk_model_1_polygon_list)
+};
+
+NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_1_names[1] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_1_names.inc"
+    { wild_canyon_stone_chunk_models_texture_list_1_names_fields_0(wild_canyon_dz_isi_text_1) },
+};
+
+NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_1 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_1.inc"
+    wild_canyon_stone_chunk_models_texture_list_1_fields_0(wild_canyon_stone_chunk_models_texture_list_1_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_2_polygon_list[72] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_2_polygon_list
+};
+
+CnkDiffuseStream7 wild_canyon_stone_chunk_models_vertex_list_2 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_2
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_2 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_2.inc"
+    wild_canyon_stone_chunk_models_chunk_model_2_fields_0((Sint32*)&wild_canyon_stone_chunk_models_vertex_list_2, wild_canyon_stone_chunk_models_chunk_model_2_polygon_list)
+};
+
+NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_2_names[1] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_2_names.inc"
+    { wild_canyon_stone_chunk_models_texture_list_2_names_fields_0(wild_canyon_dz_isi_text_1) },
+};
+
+NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_2 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_2.inc"
+    wild_canyon_stone_chunk_models_texture_list_2_fields_0(wild_canyon_stone_chunk_models_texture_list_2_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_3_polygon_list[60] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_3_polygon_list
+};
+
+CnkDiffuseStream5 wild_canyon_stone_chunk_models_vertex_list_3 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_3
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_3 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_3.inc"
+    wild_canyon_stone_chunk_models_chunk_model_3_fields_0((Sint32*)&wild_canyon_stone_chunk_models_vertex_list_3, wild_canyon_stone_chunk_models_chunk_model_3_polygon_list)
+};
+
+NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_3_names[1] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_3_names.inc"
+    { wild_canyon_stone_chunk_models_texture_list_3_names_fields_0(wild_canyon_dz_isi_text_1) },
+};
+
+NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_3 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_3.inc"
+    wild_canyon_stone_chunk_models_texture_list_3_fields_0(wild_canyon_stone_chunk_models_texture_list_3_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_4_polygon_list[52] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_4_polygon_list
+};
+
+CnkDiffuseStream5 wild_canyon_stone_chunk_models_vertex_list_4 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_4
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_4 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_4.inc"
+    wild_canyon_stone_chunk_models_chunk_model_4_fields_0((Sint32*)&wild_canyon_stone_chunk_models_vertex_list_4, wild_canyon_stone_chunk_models_chunk_model_4_polygon_list)
+};
+
+NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_4_names[1] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_4_names.inc"
+    { wild_canyon_stone_chunk_models_texture_list_4_names_fields_0(wild_canyon_dz_isi_text_1) },
+};
+
+NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_4 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_4.inc"
+    wild_canyon_stone_chunk_models_texture_list_4_fields_0(wild_canyon_stone_chunk_models_texture_list_4_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_5_polygon_list[46] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_5_polygon_list
+};
+
+CnkDiffuseStream6 wild_canyon_stone_chunk_models_vertex_list_5 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_5
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_5 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_5.inc"
+    wild_canyon_stone_chunk_models_chunk_model_5_fields_0((Sint32*)&wild_canyon_stone_chunk_models_vertex_list_5, wild_canyon_stone_chunk_models_chunk_model_5_polygon_list)
+};
+
+NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_5_names[1] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_5_names.inc"
+    { wild_canyon_stone_chunk_models_texture_list_5_names_fields_0(wild_canyon_dz_isi_text_1) },
+};
+
+NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_5 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_5.inc"
+    wild_canyon_stone_chunk_models_texture_list_5_fields_0(wild_canyon_stone_chunk_models_texture_list_5_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_6_polygon_list[54] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_6_polygon_list
+};
+
+CnkDiffuseStream7 wild_canyon_stone_chunk_models_vertex_list_6 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_6
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_6 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_6.inc"
+    wild_canyon_stone_chunk_models_chunk_model_6_fields_0((Sint32*)&wild_canyon_stone_chunk_models_vertex_list_6, wild_canyon_stone_chunk_models_chunk_model_6_polygon_list)
+};
+
+extern NJS_TEXLIST wild_canyon_stone_texture_names_texture_list;
+
+NJS_CNK_MODEL *wild_canyon_stone_chunk_models_chunk_model_table_1[6] = {
+    &wild_canyon_stone_chunk_models_chunk_model_1, &wild_canyon_stone_chunk_models_chunk_model_2, &wild_canyon_stone_chunk_models_chunk_model_3, &wild_canyon_stone_chunk_models_chunk_model_4,
+    &wild_canyon_stone_chunk_models_chunk_model_5, &wild_canyon_stone_chunk_models_chunk_model_6
+};
+
+NJS_TEXLIST *wild_canyon_stone_chunk_models_texture_lists_1[6] = {
+    &wild_canyon_stone_texture_names_texture_list, &wild_canyon_stone_chunk_models_texture_list_1, &wild_canyon_stone_chunk_models_texture_list_2, &wild_canyon_stone_chunk_models_texture_list_3,
+    &wild_canyon_stone_chunk_models_texture_list_4, &wild_canyon_stone_chunk_models_texture_list_5
+};
+
+f32 wild_canyon_stone_chunk_models_float_values_1[6] = {
+ASSET_wild_canyon_stone_chunk_models_float_values_1
+};
+
+f32 wild_canyon_stone_chunk_models_float_values_2[6] = {
+ASSET_wild_canyon_stone_chunk_models_float_values_2
+};
+
+char TextureNameDzFloatrock[13] __attribute__((aligned(4))) = "dz_floatrock";
+
+char TextureNameKdNdeHasira5VQ[18] __attribute__((aligned(4))) = "kd_nde_hasira5_VQ";
+
+NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_6_names[2] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_6_names.inc"
+    { wild_canyon_stone_chunk_models_texture_list_6_names_fields_0(TextureNameDzFloatrock) },
+    { wild_canyon_stone_chunk_models_texture_list_6_names_fields_1(TextureNameKdNdeHasira5VQ) },
+};
+
+NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_6 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_6.inc"
+    wild_canyon_stone_chunk_models_texture_list_6_fields_0(wild_canyon_stone_chunk_models_texture_list_6_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_7_polygon_list[164] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_7_polygon_list
+};
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[12];
+    Uint32 end;
+} CnkNormalStream12;
+size_assert(CnkNormalStream12, 300);
+
+CnkNormalStream12 wild_canyon_stone_chunk_models_vertex_list_7 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_7
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_7 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_7.inc"
+    wild_canyon_stone_chunk_models_chunk_model_7_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_7, wild_canyon_stone_chunk_models_chunk_model_7_polygon_list)
+};
+
+NJS_TEXNAME wild_canyon_stone_chunk_models_texture_list_7_names[2] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_7_names.inc"
+    { wild_canyon_stone_chunk_models_texture_list_7_names_fields_0(TextureNameDzFloatrock) },
+    { wild_canyon_stone_chunk_models_texture_list_7_names_fields_1(TextureNameKdNdeHasira5VQ) },
+};
+
+NJS_TEXLIST wild_canyon_stone_chunk_models_texture_list_7 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_list_7.inc"
+    wild_canyon_stone_chunk_models_texture_list_7_fields_0(wild_canyon_stone_chunk_models_texture_list_7_names)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_8_polygon_list[64] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_8_polygon_list
+};
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+size_assert(CnkNormalStream8, 204);
+
+CnkNormalStream8 wild_canyon_stone_chunk_models_vertex_list_8 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_8
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_8 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_8.inc"
+    wild_canyon_stone_chunk_models_chunk_model_8_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_8, wild_canyon_stone_chunk_models_chunk_model_8_polygon_list)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_9_polygon_list[70] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_9_polygon_list
+};
+
+CnkNormalStream8 wild_canyon_stone_chunk_models_vertex_list_9 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_9
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_9 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_9.inc"
+    wild_canyon_stone_chunk_models_chunk_model_9_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_9, wild_canyon_stone_chunk_models_chunk_model_9_polygon_list)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_10_polygon_list[64] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_10_polygon_list
+};
+
+CnkNormalStream8 wild_canyon_stone_chunk_models_vertex_list_10 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_10
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_10 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_10.inc"
+    wild_canyon_stone_chunk_models_chunk_model_10_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_10, wild_canyon_stone_chunk_models_chunk_model_10_polygon_list)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_11_polygon_list[64] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_11_polygon_list
+};
+
+CnkNormalStream8 wild_canyon_stone_chunk_models_vertex_list_11 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_11
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_11 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_11.inc"
+    wild_canyon_stone_chunk_models_chunk_model_11_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_11, wild_canyon_stone_chunk_models_chunk_model_11_polygon_list)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_12_polygon_list[118] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_12_polygon_list
+};
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[9];
+    Uint32 end;
+} CnkNormalStream9;
+size_assert(CnkNormalStream9, 228);
+
+CnkNormalStream9 wild_canyon_stone_chunk_models_vertex_list_12 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_12
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_12 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_12.inc"
+    wild_canyon_stone_chunk_models_chunk_model_12_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_12, wild_canyon_stone_chunk_models_chunk_model_12_polygon_list)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_13_polygon_list[110] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_13_polygon_list
+};
+
+CnkNormalStream8 wild_canyon_stone_chunk_models_vertex_list_13 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_13
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_13 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_13.inc"
+    wild_canyon_stone_chunk_models_chunk_model_13_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_13, wild_canyon_stone_chunk_models_chunk_model_13_polygon_list)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_14_polygon_list[130] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_14_polygon_list
+};
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[10];
+    Uint32 end;
+} CnkNormalStream10;
+size_assert(CnkNormalStream10, 252);
+
+CnkNormalStream10 wild_canyon_stone_chunk_models_vertex_list_14 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_14
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_14 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_14.inc"
+    wild_canyon_stone_chunk_models_chunk_model_14_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_14, wild_canyon_stone_chunk_models_chunk_model_14_polygon_list)
+};
+
+Sint16 wild_canyon_stone_chunk_models_chunk_model_15_polygon_list[118] = {
+ASSET_wild_canyon_stone_chunk_models_chunk_model_15_polygon_list
+};
+
+CnkNormalStream9 wild_canyon_stone_chunk_models_vertex_list_15 = {
+ASSET_wild_canyon_stone_chunk_models_vertex_list_15
+};
+
+NJS_CNK_MODEL wild_canyon_stone_chunk_models_chunk_model_15 = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_chunk_model_15.inc"
+    wild_canyon_stone_chunk_models_chunk_model_15_fields_0((Sint32 *)&wild_canyon_stone_chunk_models_vertex_list_15, wild_canyon_stone_chunk_models_chunk_model_15_polygon_list)
+};
+
+NJS_CNK_MODEL *wild_canyon_stone_chunk_models_chunk_model_table_2[9] = {
+    &wild_canyon_stone_chunk_models_chunk_model_7, &wild_canyon_stone_chunk_models_chunk_model_15, &wild_canyon_stone_chunk_models_chunk_model_14, &wild_canyon_stone_chunk_models_chunk_model_13,
+    &wild_canyon_stone_chunk_models_chunk_model_12, &wild_canyon_stone_chunk_models_chunk_model_11, &wild_canyon_stone_chunk_models_chunk_model_10, &wild_canyon_stone_chunk_models_chunk_model_9,
+    &wild_canyon_stone_chunk_models_chunk_model_8
+};
+
+NJS_TEXLIST *wild_canyon_stone_chunk_models_texture_lists_2[9] = {
+    &wild_canyon_stone_chunk_models_texture_list_6, &wild_canyon_stone_chunk_models_texture_list_7, &wild_canyon_stone_chunk_models_texture_list_7, &wild_canyon_stone_chunk_models_texture_list_7,
+    &wild_canyon_stone_chunk_models_texture_list_7, &wild_canyon_stone_chunk_models_texture_list_7, &wild_canyon_stone_chunk_models_texture_list_7, &wild_canyon_stone_chunk_models_texture_list_7,
+    &wild_canyon_stone_chunk_models_texture_list_7
+};
+
+f32 wild_canyon_stone_chunk_models_float_values_3[9] = {
+ASSET_wild_canyon_stone_chunk_models_float_values_3
+};
+
+f32 wild_canyon_stone_chunk_models_float_values_4[9] = {
+ASSET_wild_canyon_stone_chunk_models_float_values_4
+};
+
+BreakableFragment wild_canyon_stone_chunk_models_breakable_fragment_records[8] = {
+ASSET_wild_canyon_stone_chunk_models_breakable_fragment_records
+};
+
+NJS_TEXLIST *wild_canyon_stone_chunk_models_texture_lists_3[7] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_lists_3.inc"
+    wild_canyon_stone_chunk_models_texture_lists_3_fields_0(&wild_canyon_stone_texture_names_texture_list, &wild_canyon_stone_chunk_models_texture_list_1, &wild_canyon_stone_chunk_models_texture_list_2, &wild_canyon_stone_chunk_models_texture_list_3, &wild_canyon_stone_chunk_models_texture_list_4, &wild_canyon_stone_chunk_models_texture_list_5),
+};
+
+NJS_TEXLIST *wild_canyon_stone_chunk_models_texture_lists_4[3] = {
+#include "assets/stg16D/wild_canyon_stone_chunk_models_texture_lists_4.inc"
+    wild_canyon_stone_chunk_models_texture_lists_4_fields_0(&wild_canyon_stone_chunk_models_texture_list_6, &wild_canyon_stone_chunk_models_texture_list_7),
+};
+
+CCL_INFO wild_canyon_stone_chunk_models_collision_shapes = {
+ASSET_wild_canyon_stone_chunk_models_collision_shapes
+};
+
+s32 wild_canyon_stone_chunk_models_signed_words =
+ASSET_wild_canyon_stone_chunk_models_signed_words
+;
+
+extern void FloatingBreakableUpdateFloating(task *);
+extern void FloatingBreakableUpdateFragments(task *);
+
+task_exec wild_canyon_stone_chunk_models_task_callbacks[2] = { FloatingBreakableUpdateFloating, FloatingBreakableUpdateFragments };
+
+f32 wild_canyon_rock_breakup_radial_particle_scale =
+ASSET_lbl_16_data_75BCC
+;
+
+f32 wild_canyon_rock_fragment_outward_velocity_scale =
+ASSET_lbl_16_data_75BD0
+;
+
+f32 wild_canyon_rock_fragment_heading_impulse = -0.25f;
+
+f32 wild_canyon_rock_fragment_motion_inheritance =
+ASSET_lbl_16_data_75BD8
+;
+
+f32 wild_canyon_rock_fragment_player_velocity_inheritance =
+ASSET_lbl_16_data_75BDC
+;
+
+f32 wild_canyon_rock_fragment_spin_scale =
+ASSET_lbl_16_data_75BE0
+;

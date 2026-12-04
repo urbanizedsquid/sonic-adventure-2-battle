@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_blended_radius_draw_parameters!.rodata:0xae8",
+      "format": "asset:float:2",
+      "name": "ASSET_shared_blended_radius_draw_parameters"
+    }
+  ]
+}

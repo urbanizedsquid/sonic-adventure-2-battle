@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "chaoSplashInitialFrameRandomRange!.rodata:0x9c30",
+      "format": "asset:f32",
+      "name": "ASSET_chaoSplashInitialFrameRandomRange"
+    }
+  ]
+}

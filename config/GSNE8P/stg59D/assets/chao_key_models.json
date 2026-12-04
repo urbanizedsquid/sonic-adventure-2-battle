@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_chao_key_models_model_polygon_commands!.data:0xb4cb4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_2p_chao_key_models_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_chao_key_models_vertex_commands_01!.data:0xb4ce8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_death_chamber_2p_chao_key_models_vertex_commands_01"
+    },
+    {
+      "symbol": "chao_key_model_signed_halfwords_2!.data:0xb4da4",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_lbl_59_data_B4DA4"
+    },
+    {
+      "symbol": "death_chamber_2p_chao_key_models_vertex_commands_02!.data:0xb4f1c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_death_chamber_2p_chao_key_models_vertex_commands_02"
+    }
+  ]
+}

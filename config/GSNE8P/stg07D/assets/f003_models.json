@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xa1d98",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xa26bc",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xa0e78",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xa15a0",
+      "format": "asset:Sint16:171",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xa18d4",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "coalmine_kumi_enemy_motion_keys!.data:0xa28e4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_lbl_7_data_A28E4"
+    },
+    {
+      "symbol": "coalmine_kumi_enemy_motion_keys_2!.data:0xa2914",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_lbl_7_data_A2914"
+    },
+    {
+      "symbol": "coalmine_kumi_enemy_data!.data:0xa1154",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lbl_7_data_A1154"
+    },
+    {
+      "symbol": "coalmine_kumi_enemy_data_2!.data:0xa16f8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_7_data_A16F8"
+    },
+    {
+      "symbol": "coalmine_kumi_enemy_data_3!.data:0xa1afc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_7_data_A1AFC"
+    },
+    {
+      "symbol": "coalmine_kumi_enemy_data_4!.data:0xa21c8",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_lbl_7_data_A21C8"
+    },
+    {
+      "symbol": "coalmine_kumi_enemy_data_5!.data:0xa2778",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_lbl_7_data_A2778"
+    }
+  ]
+}

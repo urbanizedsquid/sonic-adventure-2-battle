@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x93e74",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x93e78",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    }
+  ]
+}

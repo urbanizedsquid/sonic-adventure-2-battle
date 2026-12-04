@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stage_collision_shapes_5!.data:0x87bec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_hidden_base_stage_collision_shapes_5"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_7!.data:0x84fd0",
+      "format": "asset:Sint16:1726",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_7"
+    },
+    {
+      "symbol": "hidden_base_stage_vertex_commands_7!.data:0x85d4c",
+      "format": "asset:CnkDiffuseStream487",
+      "name": "ASSET_hidden_base_stage_vertex_commands_7"
+    }
+  ]
+}

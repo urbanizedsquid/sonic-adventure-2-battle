@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_transform_motion_secondary_vectors_1",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_basic_test_transform_motion_secondary_vectors_1"
+    },
+    {
+      "symbol": "basic_test_transform_motion_secondary_vectors_2",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_basic_test_transform_motion_secondary_vectors_2"
+    },
+    {
+      "symbol": "basic_test_transform_motion_secondary_vectors_3",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_basic_test_transform_motion_secondary_vectors_3"
+    }
+  ]
+}

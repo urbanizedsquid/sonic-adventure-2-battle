@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorKinderSkillUvValues!.rodata:0x2738",
+      "format": "asset:Fields_R_s16_s16_E:6",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorKinderSkillUvValues"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorLighting_01!.rodata:0x2928",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorLighting_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorLighting_02!.rodata:0x2948",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorLighting_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorMenuRectangleValues_01!.rodata:0x1da4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:52",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorMenuRectangleValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorMenuRectangleValues_02!.rodata:0x20e4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:5",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorMenuRectangleValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorMenuRectangleValues_03!.rodata:0x2134",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:51",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorMenuRectangleValues_03"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorMenuRectangleValues_04!.rodata:0x2464",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:44",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorMenuRectangleValues_04"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorPositions_01!.rodata:0x2724",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorPositions_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorPositions_02!.rodata:0x2750",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorPositions_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorSignedByteValues_01!.rodata:0x1d6c",
+      "format": "asset:s8:10",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorSignedByteValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorSignedByteValues_02!.rodata:0x2730",
+      "format": "asset:s8:5",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorSignedByteValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorSignedShortValues_01!.rodata:0x1d78",
+      "format": "asset:s16:6",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorSignedShortValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorSignedShortValues_02!.rodata:0x1d84",
+      "format": "asset:s16:6",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorSignedShortValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorSignedShortValues_03!.rodata:0x1d90",
+      "format": "asset:s16:6",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorSignedShortValues_03"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDoctorSignedShortValues_04!.rodata:0x1d9c",
+      "format": "asset:s16:4",
+      "name": "ASSET_ChaostgkinderAlgKinderDoctorSignedShortValues_04"
+    }
+  ]
+}

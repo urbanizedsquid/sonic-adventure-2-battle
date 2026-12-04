@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_09!.data:0x128e30",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_09"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_10!.data:0x128e70",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_10"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_11!.data:0x128e90",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_11"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_12!.data:0x128eb0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_12"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_13!.data:0x128ed0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_13"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_01!.data:0x1288cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_01"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_02!.data:0x1288ec",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_02"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_07!.data:0x128e10",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_07"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_08!.data:0x128e50",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_08"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_01!.data:0x128a58",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_01"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_02!.data:0x128a98",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_02"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_03!.data:0x128ad8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_03"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_04!.data:0x128b18",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_04"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_05!.data:0x128c84",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_05"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_06!.data:0x128cb4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_06"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_07!.data:0x128ce4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_07"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_angle_keys_08!.data:0x128d14",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_boss_last1_f013_texture_bindings_angle_keys_08"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_03!.data:0x1289d8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_03"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_04!.data:0x128a18",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_04"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_05!.data:0x128c24",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_05"
+    },
+    {
+      "symbol": "boss_last1_f013_texture_bindings_vector_keys_06!.data:0x128c54",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_boss_last1_f013_texture_bindings_vector_keys_06"
+    }
+  ]
+}

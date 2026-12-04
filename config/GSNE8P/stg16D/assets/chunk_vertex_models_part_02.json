@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_vertex_models_vertex_commands_1!.data:0xe1e44",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_chunk_vertex_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_chunk_vertex_models_vertex_commands_2!.data:0xe25b4",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_chunk_vertex_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_chunk_vertex_models_vertex_commands_4!.data:0xe2dd8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_chunk_vertex_models_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_chunk_vertex_models_vertex_commands_5!.data:0xe3520",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_shared_chunk_vertex_models_vertex_commands_5"
+    }
+  ]
+}

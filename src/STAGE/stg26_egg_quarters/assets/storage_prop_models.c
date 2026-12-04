@@ -1,0 +1,320 @@
+#include "assets/stg26D/storage_prop_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/sonic/texture.h"
+#include "samt/ninja/njbasic.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+
+
+
+extern char egg_quarters_dz_eq_marukage64_label_2[17];
+extern char egg_quarters_dz_eq_storebox128_label_1[18];
+extern char egg_quarters_dz_eq_storebox_top128_label_1[22];
+extern NJS_TEXNAME egg_quarters_storage_prop_models_texture_list_1_names[3];
+extern NJS_TEXLIST egg_quarters_storage_prop_models_texture_list_1;
+extern NJS_POINT3 egg_quarters_storage_prop_models_points_1[57];
+extern Uint32 egg_quarters_storage_prop_models_geometry_model_1_vertex_arrays_2_components[57];
+extern NJS_TEX egg_quarters_storage_prop_models_textures_1[96];
+extern GJS_ARRAY egg_quarters_storage_prop_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_1[10];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_2[1];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_1_1_display_list[320];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_1_2_display_list[96];
+extern GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_1[2];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_3[10];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_2_1_display_list[32];
+extern GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_2[1];
+extern GJS_MODEL egg_quarters_storage_prop_models_geometry_model_1;
+extern NJS_TEXNAME egg_quarters_storage_prop_models_texture_list_2_names[3];
+extern NJS_TEXLIST egg_quarters_storage_prop_models_texture_list_2;
+extern NJS_POINT3 egg_quarters_storage_prop_models_points_2[57];
+extern Uint32 egg_quarters_storage_prop_models_geometry_model_2_vertex_arrays_2_components[57];
+extern NJS_TEX egg_quarters_storage_prop_models_textures_2[96];
+extern GJS_ARRAY egg_quarters_storage_prop_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_4[10];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_5[1];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_3_1_display_list[320];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_3_2_display_list[96];
+extern GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_3[2];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_6[10];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_4_1_display_list[32];
+extern GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_4[1];
+extern GJS_MODEL egg_quarters_storage_prop_models_geometry_model_2;
+extern NJS_TEXNAME egg_quarters_storage_prop_models_texture_list_3_names[3];
+extern NJS_TEXLIST egg_quarters_storage_prop_models_texture_list_3;
+extern NJS_POINT3 egg_quarters_storage_prop_models_points_3[57];
+extern Uint32 egg_quarters_storage_prop_models_geometry_model_3_vertex_arrays_2_components[57];
+extern NJS_TEX egg_quarters_storage_prop_models_textures_3[96];
+extern GJS_ARRAY egg_quarters_storage_prop_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_7[10];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_8[1];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_5_1_display_list[320];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_5_2_display_list[96];
+extern GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_5[2];
+extern GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_9[10];
+extern Uint8 egg_quarters_storage_prop_models_geometry_meshes_6_1_display_list[32];
+extern GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_6[1];
+extern GJS_MODEL egg_quarters_storage_prop_models_geometry_model_3;
+extern NJS_MATERIAL egg_quarters_storage_prop_models_materials[1];
+extern Sint16 egg_quarters_storage_prop_models_object_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 egg_quarters_storage_prop_models_object_model_meshes[1];
+extern NJS_POINT3 egg_quarters_storage_prop_models_points_4[12];
+extern NJS_VECTOR egg_quarters_storage_prop_models_vectors[12];
+extern NJS_MODEL egg_quarters_storage_prop_models_object_model;
+extern NJS_OBJECT egg_quarters_storage_prop_models_object;
+
+char egg_quarters_dz_eq_marukage64_label_2[17] __attribute__((aligned(4))) = "dz_eq_marukage64";
+
+char egg_quarters_dz_eq_storebox128_label_1[18] __attribute__((aligned(4))) = "dz_eq_storebox128";
+
+char egg_quarters_dz_eq_storebox_top128_label_1[22] __attribute__((aligned(4))) = "dz_eq_storebox_top128";
+
+NJS_TEXNAME egg_quarters_storage_prop_models_texture_list_1_names[3] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_texture_list_1_names.inc"
+    { egg_quarters_storage_prop_models_texture_list_1_names_fields_0(egg_quarters_dz_eq_marukage64_label_2) },
+    { egg_quarters_storage_prop_models_texture_list_1_names_fields_1(egg_quarters_dz_eq_storebox128_label_1) },
+    { egg_quarters_storage_prop_models_texture_list_1_names_fields_2(egg_quarters_dz_eq_storebox_top128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_storage_prop_models_texture_list_1 = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_texture_list_1.inc"
+    egg_quarters_storage_prop_models_texture_list_1_fields_0(egg_quarters_storage_prop_models_texture_list_1_names)
+};
+
+NJS_POINT3 egg_quarters_storage_prop_models_points_1[57] = {
+ASSET_egg_quarters_storage_prop_models_points_1
+};
+
+Uint32 egg_quarters_storage_prop_models_geometry_model_1_vertex_arrays_2_components[57] = {
+ASSET_egg_quarters_storage_prop_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_storage_prop_models_textures_1[96] = {
+ASSET_egg_quarters_storage_prop_models_textures_1
+};
+
+GJS_ARRAY egg_quarters_storage_prop_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg26D/egg/quarters_storage_prop_models_geometry_model_1_vertex_arrays.inc"
+    quarters_storage_prop_models_geometry_model_1_vertex_arrays_fields_0(egg_quarters_storage_prop_models_points_1, egg_quarters_storage_prop_models_geometry_model_1_vertex_arrays_2_components, egg_quarters_storage_prop_models_textures_1),
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_1[10] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_1
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_2[1] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_2
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_1_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_1_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_1[2] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_meshes_1.inc"
+    { egg_quarters_storage_prop_models_geometry_meshes_1_fields_0(egg_quarters_storage_prop_models_geometry_materials_1, egg_quarters_storage_prop_models_geometry_meshes_1_1_display_list) },
+    { egg_quarters_storage_prop_models_geometry_meshes_1_fields_1(egg_quarters_storage_prop_models_geometry_materials_2, egg_quarters_storage_prop_models_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_3[10] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_3
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_2[1] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_meshes_2.inc"
+    { egg_quarters_storage_prop_models_geometry_meshes_2_fields_0(egg_quarters_storage_prop_models_geometry_materials_3, egg_quarters_storage_prop_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_storage_prop_models_geometry_model_1 = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_model_1.inc"
+    egg_quarters_storage_prop_models_geometry_model_1_fields_0(egg_quarters_storage_prop_models_geometry_model_1_vertex_arrays, NULL, egg_quarters_storage_prop_models_geometry_meshes_1, egg_quarters_storage_prop_models_geometry_meshes_2)
+};
+
+NJS_TEXNAME egg_quarters_storage_prop_models_texture_list_2_names[3] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_texture_list_2_names.inc"
+    { egg_quarters_storage_prop_models_texture_list_2_names_fields_0(egg_quarters_dz_eq_marukage64_label_2) },
+    { egg_quarters_storage_prop_models_texture_list_2_names_fields_1(egg_quarters_dz_eq_storebox128_label_1) },
+    { egg_quarters_storage_prop_models_texture_list_2_names_fields_2(egg_quarters_dz_eq_storebox_top128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_storage_prop_models_texture_list_2 = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_texture_list_2.inc"
+    egg_quarters_storage_prop_models_texture_list_2_fields_0(egg_quarters_storage_prop_models_texture_list_2_names)
+};
+
+NJS_POINT3 egg_quarters_storage_prop_models_points_2[57] = {
+ASSET_egg_quarters_storage_prop_models_points_2
+};
+
+Uint32 egg_quarters_storage_prop_models_geometry_model_2_vertex_arrays_2_components[57] = {
+ASSET_egg_quarters_storage_prop_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_storage_prop_models_textures_2[96] = {
+ASSET_egg_quarters_storage_prop_models_textures_2
+};
+
+GJS_ARRAY egg_quarters_storage_prop_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg26D/egg/quarters_storage_prop_models_geometry_model_2_vertex_arrays.inc"
+    quarters_storage_prop_models_geometry_model_2_vertex_arrays_fields_0(egg_quarters_storage_prop_models_points_2, egg_quarters_storage_prop_models_geometry_model_2_vertex_arrays_2_components, egg_quarters_storage_prop_models_textures_2),
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_4[10] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_4
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_5[1] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_5
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_3_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_3_1_display_list
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_3_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_3_2_display_list
+};
+
+GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_3[2] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_meshes_3.inc"
+    { egg_quarters_storage_prop_models_geometry_meshes_3_fields_0(egg_quarters_storage_prop_models_geometry_materials_4, egg_quarters_storage_prop_models_geometry_meshes_3_1_display_list) },
+    { egg_quarters_storage_prop_models_geometry_meshes_3_fields_1(egg_quarters_storage_prop_models_geometry_materials_5, egg_quarters_storage_prop_models_geometry_meshes_3_2_display_list) },
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_6[10] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_6
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_4_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_4[1] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_meshes_4.inc"
+    { egg_quarters_storage_prop_models_geometry_meshes_4_fields_0(egg_quarters_storage_prop_models_geometry_materials_6, egg_quarters_storage_prop_models_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_storage_prop_models_geometry_model_2 = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_model_2.inc"
+    egg_quarters_storage_prop_models_geometry_model_2_fields_0(egg_quarters_storage_prop_models_geometry_model_2_vertex_arrays, NULL, egg_quarters_storage_prop_models_geometry_meshes_3, egg_quarters_storage_prop_models_geometry_meshes_4)
+};
+
+NJS_TEXNAME egg_quarters_storage_prop_models_texture_list_3_names[3] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_texture_list_3_names.inc"
+    { egg_quarters_storage_prop_models_texture_list_3_names_fields_0(egg_quarters_dz_eq_marukage64_label_2) },
+    { egg_quarters_storage_prop_models_texture_list_3_names_fields_1(egg_quarters_dz_eq_storebox128_label_1) },
+    { egg_quarters_storage_prop_models_texture_list_3_names_fields_2(egg_quarters_dz_eq_storebox_top128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_storage_prop_models_texture_list_3 = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_texture_list_3.inc"
+    egg_quarters_storage_prop_models_texture_list_3_fields_0(egg_quarters_storage_prop_models_texture_list_3_names)
+};
+
+NJS_POINT3 egg_quarters_storage_prop_models_points_3[57] = {
+ASSET_egg_quarters_storage_prop_models_points_3
+};
+
+Uint32 egg_quarters_storage_prop_models_geometry_model_3_vertex_arrays_2_components[57] = {
+ASSET_egg_quarters_storage_prop_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_storage_prop_models_textures_3[96] = {
+ASSET_egg_quarters_storage_prop_models_textures_3
+};
+
+GJS_ARRAY egg_quarters_storage_prop_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg26D/egg/quarters_storage_prop_models_geometry_model_3_vertex_arrays.inc"
+    quarters_storage_prop_models_geometry_model_3_vertex_arrays_fields_0(egg_quarters_storage_prop_models_points_3, egg_quarters_storage_prop_models_geometry_model_3_vertex_arrays_2_components, egg_quarters_storage_prop_models_textures_3),
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_7[10] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_7
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_8[1] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_8
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_5_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_5_1_display_list
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_5_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_5_2_display_list
+};
+
+GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_5[2] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_meshes_5.inc"
+    { egg_quarters_storage_prop_models_geometry_meshes_5_fields_0(egg_quarters_storage_prop_models_geometry_materials_7, egg_quarters_storage_prop_models_geometry_meshes_5_1_display_list) },
+    { egg_quarters_storage_prop_models_geometry_meshes_5_fields_1(egg_quarters_storage_prop_models_geometry_materials_8, egg_quarters_storage_prop_models_geometry_meshes_5_2_display_list) },
+};
+
+GJS_MATERIAL egg_quarters_storage_prop_models_geometry_materials_9[10] = {
+ASSET_egg_quarters_storage_prop_models_geometry_materials_9
+};
+
+Uint8 egg_quarters_storage_prop_models_geometry_meshes_6_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_storage_prop_models_geometry_meshes_6_1_display_list
+};
+
+GJS_MESHSET egg_quarters_storage_prop_models_geometry_meshes_6[1] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_meshes_6.inc"
+    { egg_quarters_storage_prop_models_geometry_meshes_6_fields_0(egg_quarters_storage_prop_models_geometry_materials_9, egg_quarters_storage_prop_models_geometry_meshes_6_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_storage_prop_models_geometry_model_3 = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_geometry_model_3.inc"
+    egg_quarters_storage_prop_models_geometry_model_3_fields_0(egg_quarters_storage_prop_models_geometry_model_3_vertex_arrays, NULL, egg_quarters_storage_prop_models_geometry_meshes_5, egg_quarters_storage_prop_models_geometry_meshes_6)
+};
+
+NJS_MATERIAL egg_quarters_storage_prop_models_materials[1] = {
+ASSET_egg_quarters_storage_prop_models_materials
+};
+
+Sint16 egg_quarters_storage_prop_models_object_model_meshes_1_indices[26] = {
+ASSET_egg_quarters_storage_prop_models_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 egg_quarters_storage_prop_models_object_model_meshes[1] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_object_model_meshes.inc"
+    { egg_quarters_storage_prop_models_object_model_meshes_fields_0(egg_quarters_storage_prop_models_object_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 egg_quarters_storage_prop_models_points_4[12] = {
+ASSET_egg_quarters_storage_prop_models_points_4
+};
+
+NJS_VECTOR egg_quarters_storage_prop_models_vectors[12] = {
+ASSET_egg_quarters_storage_prop_models_vectors
+};
+
+NJS_MODEL egg_quarters_storage_prop_models_object_model = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_object_model.inc"
+    egg_quarters_storage_prop_models_object_model_fields_0(egg_quarters_storage_prop_models_points_4, egg_quarters_storage_prop_models_vectors, (NJS_MESHSET*)&egg_quarters_storage_prop_models_object_model_meshes, egg_quarters_storage_prop_models_materials)
+};
+
+NJS_OBJECT egg_quarters_storage_prop_models_object = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_object.inc"
+    egg_quarters_storage_prop_models_object_fields_0(&egg_quarters_storage_prop_models_object_model, NULL, NULL)
+};
+
+GJS_MODEL *egg_quarters_storage_prop_models_ginja_model_table[3] = {
+    &egg_quarters_storage_prop_models_geometry_model_1, &egg_quarters_storage_prop_models_geometry_model_2, &egg_quarters_storage_prop_models_geometry_model_3,
+};
+
+NJS_TEXLIST *egg_quarters_storage_prop_models_texture_lists[4] = {
+#include "assets/stg26D/egg_quarters_storage_prop_models_texture_lists.inc"
+    egg_quarters_storage_prop_models_texture_lists_fields_0(&egg_quarters_storage_prop_models_texture_list_1, &egg_quarters_storage_prop_models_texture_list_2, &egg_quarters_storage_prop_models_texture_list_3),
+};

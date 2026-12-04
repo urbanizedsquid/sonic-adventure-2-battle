@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "RaceDarkOpponentRoster!.data:0x96cb8",
+      "format": "asset:Fields_R_A16_R_s32_s32_A7_s32_E_A10_A8_u8_A10_A8_u8_E",
+      "name": "ASSET_RaceDarkOpponentRoster"
+    },
+    {
+      "symbol": "RaceHeroOpponentSelections!.data:0x96c28",
+      "format": "asset:Fields_R_s32_s32_A7_s32_E:4",
+      "name": "ASSET_RaceHeroOpponentSelections"
+    },
+    {
+      "symbol": "RaceJewelOpponentSelections!.data:0x96a78",
+      "format": "asset:Fields_R_s32_s32_A7_s32_E:12",
+      "name": "ASSET_RaceJewelOpponentSelections"
+    },
+    {
+      "symbol": "RaceOpponentAppearanceChoices!.data:0x93e98",
+      "format": "asset:Fields_R_A8_u16_A10_u16_A6_u16_A6_u16_E",
+      "name": "ASSET_RaceOpponentAppearanceChoices"
+    },
+    {
+      "symbol": "RaceOpponentPresets!.data:0x93ed4",
+      "format": "asset:Fields_R_A115_R_u8_u8_u8_u8_u8_u8_u8_u8_u8_u8_u8_u8_u8_Z3_R_f32_f32_E_R_f32_f32_E_R_f32_f32_E_R_f32_f32_E_u16_Z2_u32_A7_R_u16_u16_E_E_A4_A3_R_s32_s32_A7_s32_E_A6_A5_R_s32_s32_A7_s32_E_E",
+      "name": "ASSET_RaceOpponentPresets"
+    }
+  ]
+}

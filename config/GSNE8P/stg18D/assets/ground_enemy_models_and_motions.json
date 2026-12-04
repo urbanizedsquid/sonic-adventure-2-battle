@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_12!.data:0x12f4a4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_12"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_13!.data:0x12f4c4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_13"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_14!.data:0x12f4e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_14"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_angle_keys_2!.data:0x12f3d8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_angle_keys_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_2!.data:0x12ec80",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_2!.data:0x12ef9c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_10!.data:0x12f338",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_10"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_11!.data:0x12f388",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_11"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_8!.data:0x12f298",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_8"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_9!.data:0x12f2e8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_9"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_8!.data:0x12ee2c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_8"
+    }
+  ]
+}

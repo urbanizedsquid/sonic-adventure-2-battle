@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_object_1_model_vertex_arrays_2_components!.data:0xaa238",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_materials_1!.data:0xaa2b8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_materials_1"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_materials_4!.data:0xaa88c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_materials_4"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_meshes_1_1_display_list!.data:0xaa320",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_materials_2!.data:0xaa834",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_materials_2"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_materials_3!.data:0xaa884",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_materials_3"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_materials!.data:0xaa000",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_miu_platform_models_materials"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_model_meshes_1_indices!.data:0xaa014",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_radical_highway_miu_platform_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_points_1!.data:0xaa048",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_miu_platform_models_points_1"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_points_2!.data:0xaa1d8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_miu_platform_models_points_2"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_textures_1!.data:0xaa258",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_radical_highway_miu_platform_models_textures_1"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_vectors!.data:0xaa0a8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_radical_highway_miu_platform_models_vectors"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_meshes_2_1_display_list!.data:0xaa8a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_meshes_2_2_display_list!.data:0xaa960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_meshes_2_3_display_list!.data:0xaa980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_geometry_object_2_model_vertex_arrays_2_components!.data:0xaa63c",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_radical_highway_miu_platform_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_points_3!.data:0xaa3cc",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_radical_highway_miu_platform_models_points_3"
+    },
+    {
+      "symbol": "radical_highway_miu_platform_models_textures_2!.data:0xaa70c",
+      "format": "asset:NJS_TEX:58",
+      "name": "ASSET_radical_highway_miu_platform_models_textures_2"
+    }
+  ]
+}

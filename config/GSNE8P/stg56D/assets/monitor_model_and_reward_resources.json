@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "EternalEngine2pGroundMonitorBrokenCollision!.data:0x36130",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_EternalEngine2pGroundMonitorBrokenCollision"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_byte_values!.data:0x36200",
+      "format": "asset:u8:11",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_byte_values"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_collision_shapes_01!.data:0x360d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_collision_shapes_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_01_vertices!.data:0x3675c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_01_vertices"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_02_vertices!.data:0x36a84",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_02_vertices"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_model_01_polygons!.data:0x365f8",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_model_01_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_model_02_polygons!.data:0x368d0",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_model_02_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_model_table_polygons!.data:0x3626c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_model_table_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_monitor_model_and_reward_vertices_01!.data:0x36304",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_eternal_engine_2p_monitor_model_and_reward_vertices_01"
+    }
+  ]
+}

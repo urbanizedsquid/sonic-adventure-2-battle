@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_bunchin_models_geometry_materials!.data:0xc8740",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_crazy_gadget_bunchin_models_geometry_materials"
+    },
+    {
+      "symbol": "BunchinBounceDamping!.data:0xc8f64",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0xc8f6c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0xc8ffc",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0xc9004",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0xc9000",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0xc8f60",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0xc8f5c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0xc900c",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinPulseStep!.data:0xc9010",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinPulseStep"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0xc8f58",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0xc8f68",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0xc9008",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_geometry_meshes_1_display_list!.data:0xc8780",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_crazy_gadget_bunchin_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_materials!.data:0xc8854",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_crazy_gadget_bunchin_models_materials"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_model_meshes_1_indices!.data:0xc8868",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_crazy_gadget_bunchin_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_points_2!.data:0xc88ac",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_crazy_gadget_bunchin_models_points_2"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_signed_halfwords_4!.data:0xc8eb0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_crazy_gadget_bunchin_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_vectors_2!.data:0xc890c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_crazy_gadget_bunchin_models_vectors_2"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_vertex_list_4!.data:0xc8ed0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_crazy_gadget_bunchin_models_vertex_list_4"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_points_1!.data:0xc84d0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_crazy_gadget_bunchin_models_points_1"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_signed_halfwords_1!.data:0xc7cc0",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_crazy_gadget_bunchin_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_signed_halfwords_2!.data:0xc81bc",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_crazy_gadget_bunchin_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_signed_halfwords_3!.data:0xc89f0",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_crazy_gadget_bunchin_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_vectors_1!.data:0xc85f0",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_crazy_gadget_bunchin_models_vectors_1"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_vertex_list_1!.data:0xc7e54",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_crazy_gadget_bunchin_models_vertex_list_1"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_vertex_list_2!.data:0xc826c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_crazy_gadget_bunchin_models_vertex_list_2"
+    },
+    {
+      "symbol": "crazy_gadget_bunchin_models_vertex_list_3!.data:0xc8c4c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_crazy_gadget_bunchin_models_vertex_list_3"
+    }
+  ]
+}

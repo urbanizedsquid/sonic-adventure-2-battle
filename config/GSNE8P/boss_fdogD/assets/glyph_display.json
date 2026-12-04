@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_glyph_display_glyph_step_records_1!.data:0x968c8",
+      "format": "asset:Uint8:28",
+      "name": "ASSET_flying_dog_glyph_display_glyph_step_records_1"
+    },
+    {
+      "symbol": "flying_dog_glyph_display_glyph_step_records_2!.data:0x968e4",
+      "format": "asset:Uint8:28",
+      "name": "ASSET_flying_dog_glyph_display_glyph_step_records_2"
+    },
+    {
+      "symbol": "flying_dog_glyph_display_glyph_step_records_3!.data:0x96900",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_glyph_display_glyph_step_records_3"
+    }
+  ]
+}

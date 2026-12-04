@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_player_miss_particle_base_size!.data:0x2ca44",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CA44"
+    },
+    {
+      "symbol": "mad_space_2p_player_miss_particle_size_range!.data:0x2ca48",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CA48"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_03_y_offset!.data:0x2cab0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CAB0"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_03_horizontal_scale!.data:0x2cab4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CAB4"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_04_y_offset!.data:0x2cab8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CAB8"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_04_horizontal_scale!.data:0x2cabc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CABC"
+    },
+    {
+      "symbol": "mad_space_2p_background_objects_01_02_uniform_scale!.data:0x2cac0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CAC0"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_05_uniform_scale!.data:0x2cac4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_50_data_2CAC4"
+    },
+    {
+      "symbol": "mad_space_2p_sky_stage_initialization_lighting_values!.data:0x2c950",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_mad_space_2p_sky_stage_initialization_lighting_values"
+    },
+    {
+      "symbol": "mad_space_2p_sky_tint_phase_step!.data:0x2ca3c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_50_data_2CA3C"
+    },
+    {
+      "symbol": "mad_space_2p_sky_uv_phase_step!.data:0x2ca40",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_50_data_2CA40"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_02_pitch_per_frame!.data:0x2ca9c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_50_data_2CA9C"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_02_yaw_per_frame!.data:0x2caa0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_50_data_2CAA0"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_01_pitch_per_frame!.data:0x2caa4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_50_data_2CAA4"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_01_yaw_per_frame!.data:0x2caa8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_50_data_2CAA8"
+    },
+    {
+      "symbol": "mad_space_2p_background_object_05_yaw_per_frame!.data:0x2caac",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_50_data_2CAAC"
+    },
+    {
+      "symbol": "mad_space_2p_sky_tint_first_color!.data:0x2ca34",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_50_data_2CA34"
+    },
+    {
+      "symbol": "mad_space_2p_sky_tint_second_color!.data:0x2ca38",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_50_data_2CA38"
+    }
+  ]
+}

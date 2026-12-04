@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "HINT_TIMER_TASK_NAME!.data:0x135834",
+      "format": "asset:u8:17",
+      "name": "ASSET_HINT_TIMER_TASK_NAME"
+    }
+  ]
+}

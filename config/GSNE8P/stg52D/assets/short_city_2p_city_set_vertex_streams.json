@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "shared_swing_launcher_unsigned_words_1!.data:0x362b8",
+      "format": "asset:u32",
+      "name": "ASSET_shared_swing_launcher_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_swing_launcher_unsigned_words_2!.data:0x362bc",
+      "format": "asset:u32",
+      "name": "ASSET_shared_swing_launcher_unsigned_words_2"
+    },
+    {
+      "symbol": "swing_launcher_held_local_point!.data:0x36288",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_1"
+    },
+    {
+      "symbol": "shared_swing_launcher_points_copy_2!.data:0x36294",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_2"
+    },
+    {
+      "symbol": "shared_swing_launcher_points_copy_3!.data:0x362a0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_3"
+    },
+    {
+      "symbol": "swing_launcher_final_launch_phase_point!.data:0x362ac",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_4"
+    }
+  ]
+}

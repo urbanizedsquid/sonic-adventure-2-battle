@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_arena_platform_display_streams_geometry_materials_2!.data:0xe0700",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_egg_golem_arena_platform_display_streams_geometry_materials_2"
+    },
+    {
+      "symbol": "egg_golem_arena_platform_display_streams_geometry_materials_1!.data:0xe06b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_golem_arena_platform_display_streams_geometry_materials_1"
+    },
+    {
+      "symbol": "egg_golem_proximity_reward_base_model_bindings_geometry_meshes_1_display_list!.data:0xe0720",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_egg_golem_proximity_reward_base_model_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_golem_proximity_reward_base_model_bindings_geometry_meshes_2_display_list!.data:0xe07c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_golem_proximity_reward_base_model_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "egg_golem_arena_platform_display_streams_points!.data:0xe0458",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_egg_golem_arena_platform_display_streams_points"
+    },
+    {
+      "symbol": "egg_golem_arena_platform_display_streams_signed_halfwords!.data:0xe0150",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_egg_golem_arena_platform_display_streams_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_arena_platform_display_streams_textures!.data:0xe05a8",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_egg_golem_arena_platform_display_streams_textures"
+    },
+    {
+      "symbol": "egg_golem_arena_platform_display_streams_vectors!.data:0xe0500",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_egg_golem_arena_platform_display_streams_vectors"
+    },
+    {
+      "symbol": "egg_golem_arena_platform_display_streams_vertex_list!.data:0xe01c8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_golem_arena_platform_display_streams_vertex_list"
+    }
+  ]
+}

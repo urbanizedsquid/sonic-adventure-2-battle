@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sofdecRefreshRateRoundingBias!.sdata2:0x803b1338",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_sofdecRefreshRateRoundingBias"
+    },
+    {
+      "symbol": "sofdecMillihertzPerHertz!.sdata2:0x803b1340",
+      "format": "asset:f32",
+      "name": "ASSET_sofdecMillihertzPerHertz"
+    },
+    {
+      "symbol": "sofdecPalRefreshRate!.sdata2:0x803b1334",
+      "format": "asset:f32",
+      "name": "ASSET_sofdecPalRefreshRate"
+    },
+    {
+      "symbol": "sofdecNtscRefreshRate!.sdata2:0x803b1330",
+      "format": "asset:f32",
+      "name": "ASSET_sofdecNtscRefreshRate"
+    }
+  ]
+}

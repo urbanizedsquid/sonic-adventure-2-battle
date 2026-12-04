@@ -1,0 +1,219 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_collision_shapes_1!.data:0x191d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_collision_shapes_1"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_collision_shapes_2!.data:0x1ab48",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_collision_shapes_2"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_materials_4!.data:0x1a3a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_materials_4"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_materials_5!.data:0x1a3f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_materials_5"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_materials_6!.data:0x1a3fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_materials_6"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_materials_7!.data:0x1a404",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_materials_7"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_materials_8!.data:0x1a40c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_materials_8"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_materials_9!.data:0x1a414",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_materials_9"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_2_1_display_list!.data:0x19000",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_2_1_materials!.data:0x18fb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_3_1_materials!.data:0x19774",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_3_2_materials!.data:0x197c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_ninja_materials_1!.data:0x19054",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_ninja_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_ninja_materials_2!.data:0x1a77c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_ninja_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_object_1_model_meshes_1_indices!.data:0x19068",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_object_2_model_meshes_1_indices!.data:0x1a790",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_object_3_model_materials!.data:0x1a9cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_object_3_model_materials"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_object_3_model_meshes_1_indices!.data:0x1a9e0",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_points_1!.data:0x190a8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_points_1"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_points_5!.data:0x1aa14",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_points_5"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_vectors_1!.data:0x19108",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_vectors_1"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_vectors_3!.data:0x1aa74",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_vectors_3"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_1_1_display_list!.data:0x18d80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_1_2_display_list!.data:0x18dc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_1_3_display_list!.data:0x18e00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_1_4_display_list!.data:0x18e20",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_1_5_display_list!.data:0x18f20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_1_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_3_1_display_list!.data:0x197e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_3_2_display_list!.data:0x19840",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_4_1_display_list!.data:0x1a420",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_4_2_display_list!.data:0x1a4c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_4_3_display_list!.data:0x1a540",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_4_4_display_list!.data:0x1a5e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_4_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_4_5_display_list!.data:0x1a640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_4_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_meshes_4_6_display_list!.data:0x1a680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_meshes_4_6_display_list"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_points_2!.data:0x192a4",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_points_2"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_points_3!.data:0x1997c",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_points_3"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_points_4!.data:0x1a7ec",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_points_4"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_textures_1!.data:0x19624",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_textures_1"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_textures_2!.data:0x1a10c",
+      "format": "asset:NJS_TEX:150",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_textures_2"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_vectors_2!.data:0x1a8ac",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_vectors_2"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_vertex_arrays_1_2_components!.data:0x19544",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_vertex_arrays_1_2_components"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_vertex_arrays_2_2_components!.data:0x19f28",
+      "format": "asset:Uint32:121",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_vertex_arrays_2_2_components"
+    }
+  ]
+}

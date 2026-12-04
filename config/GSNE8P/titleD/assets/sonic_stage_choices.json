@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "TitleBigFootStageLabel!.data:0x9f0",
+      "format": "asset:u8:9",
+      "name": "ASSET_TitleBigFootStageLabel"
+    },
+    {
+      "symbol": "TitleCityEscapeStageLabel!.data:0x9e4",
+      "format": "asset:u8:12",
+      "name": "ASSET_TitleCityEscapeStageLabel"
+    },
+    {
+      "symbol": "TitleCrazyGadgetStageLabel!.data:0xa48",
+      "format": "asset:u8:13",
+      "name": "ASSET_TitleCrazyGadgetStageLabel"
+    },
+    {
+      "symbol": "TitleFinalRushStageLabel!.data:0xa58",
+      "format": "asset:u8:11",
+      "name": "ASSET_TitleFinalRushStageLabel"
+    },
+    {
+      "symbol": "TitleGreenForestStageLabel!.data:0xa1c",
+      "format": "asset:u8:13",
+      "name": "ASSET_TitleGreenForestStageLabel"
+    },
+    {
+      "symbol": "TitleGreenHillStageLabel!.data:0xa98",
+      "format": "asset:u8:11",
+      "name": "ASSET_TitleGreenHillStageLabel"
+    },
+    {
+      "symbol": "TitleMetalHarborStageLabel!.data:0x9fc",
+      "format": "asset:u8:13",
+      "name": "ASSET_TitleMetalHarborStageLabel"
+    },
+    {
+      "symbol": "TitlePyramidCaveStageLabel!.data:0xa2c",
+      "format": "asset:u8:13",
+      "name": "ASSET_TitlePyramidCaveStageLabel"
+    },
+    {
+      "symbol": "TitleSonicTestStageLabel!.data:0x9d8",
+      "format": "asset:u8:11",
+      "name": "ASSET_TitleSonicTestStageLabel"
+    },
+    {
+      "symbol": "title_basic_test_name!.data:0x9cc",
+      "format": "asset:u8:11",
+      "name": "ASSET_title_basic_test_name"
+    },
+    {
+      "symbol": "title_cart_mini_name!.data:0xaa4",
+      "format": "asset:u8:10",
+      "name": "ASSET_title_cart_mini_name"
+    },
+    {
+      "symbol": "title_chao_warld_name!.data:0xab0",
+      "format": "asset:u8:11",
+      "name": "ASSET_title_chao_warld_name"
+    },
+    {
+      "symbol": "title_egg_golem_name!.data:0xa3c",
+      "format": "asset:u8:10",
+      "name": "ASSET_title_egg_golem_name"
+    },
+    {
+      "symbol": "title_final_hazard_name!.data:0xa88",
+      "format": "asset:u8:13",
+      "name": "ASSET_title_final_hazard_name"
+    },
+    {
+      "symbol": "title_sonic_stage_choices_characters_05!.data:0xa78",
+      "format": "asset:u8:14",
+      "name": "ASSET_title_sonic_stage_choices_characters_05"
+    },
+    {
+      "symbol": "title_sonic_vs_shadow_2_name!.data:0xa64",
+      "format": "asset:u8:18",
+      "name": "ASSET_title_sonic_vs_shadow_2_name"
+    },
+    {
+      "symbol": "title_sonic_vs_shadow_name!.data:0xa0c",
+      "format": "asset:u8:16",
+      "name": "ASSET_title_sonic_vs_shadow_name"
+    },
+    {
+      "symbol": "title_sonic_choices_integer_value!.data:0x988",
+      "format": "asset:int:17",
+      "name": "ASSET_lbl_1_data_988"
+    }
+  ]
+}

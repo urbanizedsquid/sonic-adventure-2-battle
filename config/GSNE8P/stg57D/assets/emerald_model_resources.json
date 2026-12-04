@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_emerald_chunk_model_polygons!.data:0x147514",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_lbl_57_data_147514"
+    },
+    {
+      "symbol": "metal_harbor_2p_emerald_model_vertex_commands!.data:0x147664",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_metal_harbor_2p_emerald_model_vertex_commands"
+    }
+  ]
+}

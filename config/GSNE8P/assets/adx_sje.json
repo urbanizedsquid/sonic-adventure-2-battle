@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "adxEncoderPcmPeakTarget!.sdata2:0x803b1168",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_adxEncoderPcmPeakTarget"
+    },
+    {
+      "symbol": "criAdpcmScaleLimit!.sdata:0x803ad738",
+      "format": "asset:s32",
+      "name": "ASSET_criAdpcmScaleLimit"
+    },
+    {
+      "symbol": "criAudioCopyrightTag!.sdata2:0x803b1158",
+      "format": "asset:u8:7",
+      "name": "ASSET_criAudioCopyrightTag"
+    }
+  ]
+}

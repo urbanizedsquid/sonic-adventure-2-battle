@@ -1,0 +1,864 @@
+{
+  "members": [
+    {
+      "symbol": "ai_enemy_collision_shapes!.data:0xa9648",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_ai_enemy_collision_shapes"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_chunk_model_2_polygon_list!.data:0xa3a68",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_big_foot_ai_enemy_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_chunk_object_model_polygon_list!.data:0xa3248",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_big_foot_ai_enemy_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_0_position_keys!.data:0xa79c8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_0_rotation_keys!.data:0xa7a08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_11_rotation_keys!.data:0xa7bc8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_12_rotation_keys!.data:0xa7c08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_13_rotation_keys!.data:0xa7c48",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_1_position_keys!.data:0xa7a48",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_3_rotation_keys!.data:0xa7a88",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_4_rotation_keys!.data:0xa7ac8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_5_rotation_keys!.data:0xa7b08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_6_rotation_keys!.data:0xa7b48",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_10_node_7_rotation_keys!.data:0xa7b88",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_10_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_0_position_keys!.data:0xa7d74",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_0_rotation_keys!.data:0xa7e44",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_10_position_keys!.data:0xa8594",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_10_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_11_rotation_keys!.data:0xa85c4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_12_rotation_keys!.data:0xa8694",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_13_rotation_keys!.data:0xa8764",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_1_position_keys!.data:0xa7f14",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_3_rotation_keys!.data:0xa7fe4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_4_rotation_keys!.data:0xa80b4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_5_rotation_keys!.data:0xa8184",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_6_rotation_keys!.data:0xa8254",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_7_rotation_keys!.data:0xa8324",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_8_rotation_keys!.data:0xa83f4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_11_node_9_rotation_keys!.data:0xa84c4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_11_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_0_position_keys!.data:0xa8920",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_0_rotation_keys!.data:0xa89b0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_10_position_keys!.data:0xa8ec0",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_10_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_11_rotation_keys!.data:0xa8f50",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_12_rotation_keys!.data:0xa8fe0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_13_rotation_keys!.data:0xa9070",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_1_position_keys!.data:0xa8a40",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_3_rotation_keys!.data:0xa8ad0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_4_rotation_keys!.data:0xa8b60",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_5_rotation_keys!.data:0xa8bf0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_6_rotation_keys!.data:0xa8c80",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_7_rotation_keys!.data:0xa8d10",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_8_rotation_keys!.data:0xa8da0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_12_node_9_rotation_keys!.data:0xa8e30",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_12_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_0_position_keys!.data:0xa91ec",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_0_rotation_keys!.data:0xa923c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_11_rotation_keys!.data:0xa946c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_12_rotation_keys!.data:0xa94bc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_13_rotation_keys!.data:0xa950c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_1_position_keys!.data:0xa928c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_3_rotation_keys!.data:0xa92dc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_4_rotation_keys!.data:0xa932c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_5_rotation_keys!.data:0xa937c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_6_rotation_keys!.data:0xa93cc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_13_node_7_rotation_keys!.data:0xa941c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_13_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_0_position_keys!.data:0xa3dbc",
+      "format": "asset:NJS_MKEY_F:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_0_rotation_keys!.data:0xa3e9c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_11_rotation_keys!.data:0xa45fc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_12_rotation_keys!.data:0xa46dc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_13_rotation_keys!.data:0xa47ac",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_1_position_keys!.data:0xa3f7c",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_3_rotation_keys!.data:0xa3fec",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_4_rotation_keys!.data:0xa40cc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_5_rotation_keys!.data:0xa41ac",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_6_rotation_keys!.data:0xa428c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_7_rotation_keys!.data:0xa435c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_8_rotation_keys!.data:0xa443c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_1_node_9_rotation_keys!.data:0xa451c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_big_foot_ai_enemy_motion_1_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_0_position_keys!.data:0xa4978",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_0_rotation_keys!.data:0xa49f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_10_position_keys!.data:0xa4df8",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_10_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_11_rotation_keys!.data:0xa4e78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_12_rotation_keys!.data:0xa4ef8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_13_rotation_keys!.data:0xa4f78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_3_rotation_keys!.data:0xa4a78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_4_rotation_keys!.data:0xa4af8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_5_rotation_keys!.data:0xa4b78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_6_rotation_keys!.data:0xa4bf8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_7_rotation_keys!.data:0xa4c78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_8_rotation_keys!.data:0xa4cf8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_2_node_9_rotation_keys!.data:0xa4d78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_2_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_0_rotation_keys!.data:0xa50e4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_10_position_keys!.data:0xa55f4",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_10_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_11_rotation_keys!.data:0xa5684",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_12_rotation_keys!.data:0xa5714",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_13_rotation_keys!.data:0xa57a4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_1_position_keys!.data:0xa5174",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_3_rotation_keys!.data:0xa5204",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_4_rotation_keys!.data:0xa5294",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_5_rotation_keys!.data:0xa5324",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_6_rotation_keys!.data:0xa53b4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_7_rotation_keys!.data:0xa5444",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_8_rotation_keys!.data:0xa54d4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_3_node_9_rotation_keys!.data:0xa5564",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_big_foot_ai_enemy_motion_3_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_0_rotation_keys!.data:0xa5920",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_11_rotation_keys!.data:0xa5a10",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_12_rotation_keys!.data:0xa5a40",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_13_rotation_keys!.data:0xa5a70",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_1_position_keys!.data:0xa5950",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_5_rotation_keys!.data:0xa5980",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_6_rotation_keys!.data:0xa59b0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_4_node_7_rotation_keys!.data:0xa59e0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ai_enemy_motion_4_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_0_position_keys!.data:0xa5b8c",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_0_rotation_keys!.data:0xa5c3c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_10_position_keys!.data:0xa627c",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_10_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_11_position_keys!.data:0xa631c",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_11_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_11_rotation_keys!.data:0xa63cc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_12_rotation_keys!.data:0xa647c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_13_rotation_keys!.data:0xa652c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_1_position_keys!.data:0xa5cec",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_2_position_keys!.data:0xa5d8c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_2_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_3_rotation_keys!.data:0xa5dac",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_4_rotation_keys!.data:0xa5e5c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_5_rotation_keys!.data:0xa5f0c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_6_rotation_keys!.data:0xa5fbc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_7_rotation_keys!.data:0xa606c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_8_rotation_keys!.data:0xa611c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_5_node_9_rotation_keys!.data:0xa61cc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_big_foot_ai_enemy_motion_5_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_0_position_keys!.data:0xa66c8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_0_rotation_keys!.data:0xa66e8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_11_position_keys!.data:0xa6808",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_11_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_11_rotation_keys!.data:0xa6828",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_12_rotation_keys!.data:0xa6848",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_13_rotation_keys!.data:0xa6868",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_2_position_keys!.data:0xa6708",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_2_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_3_rotation_keys!.data:0xa6728",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_4_rotation_keys!.data:0xa6748",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_5_rotation_keys!.data:0xa6768",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_6_rotation_keys!.data:0xa6788",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_7_rotation_keys!.data:0xa67a8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_8_rotation_keys!.data:0xa67c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_6_node_9_rotation_keys!.data:0xa67e8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_6_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_0_position_keys!.data:0xa6974",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_0_rotation_keys!.data:0xa69c4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_11_rotation_keys!.data:0xa6cb4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_12_rotation_keys!.data:0xa6d04",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_13_rotation_keys!.data:0xa6d54",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_1_position_keys!.data:0xa6a14",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_2_position_keys!.data:0xa6a64",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_2_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_3_rotation_keys!.data:0xa6a84",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_4_rotation_keys!.data:0xa6ad4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_5_rotation_keys!.data:0xa6b24",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_6_rotation_keys!.data:0xa6b74",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_7_rotation_keys!.data:0xa6bc4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_8_rotation_keys!.data:0xa6c14",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_7_node_9_rotation_keys!.data:0xa6c64",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_big_foot_ai_enemy_motion_7_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_0_position_keys!.data:0xa6e90",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_0_rotation_keys!.data:0xa6ed0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_11_rotation_keys!.data:0xa7110",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_12_rotation_keys!.data:0xa7150",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_13_rotation_keys!.data:0xa7190",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_1_position_keys!.data:0xa6f10",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_1_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_3_rotation_keys!.data:0xa6f50",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_4_rotation_keys!.data:0xa6f90",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_5_rotation_keys!.data:0xa6fd0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_6_rotation_keys!.data:0xa7010",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_7_rotation_keys!.data:0xa7050",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_8_rotation_keys!.data:0xa7090",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_8_node_9_rotation_keys!.data:0xa70d0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_ai_enemy_motion_8_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_0_position_keys!.data:0xa72bc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_0_rotation_keys!.data:0xa733c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_0_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_11_rotation_keys!.data:0xa775c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_11_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_12_rotation_keys!.data:0xa77dc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_12_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_13_rotation_keys!.data:0xa785c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_13_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_2_position_keys!.data:0xa73bc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_2_position_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_3_rotation_keys!.data:0xa73dc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_3_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_4_rotation_keys!.data:0xa745c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_5_rotation_keys!.data:0xa74dc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_6_rotation_keys!.data:0xa755c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_7_rotation_keys!.data:0xa75dc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_8_rotation_keys!.data:0xa765c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_8_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_motion_9_node_9_rotation_keys!.data:0xa76dc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_big_foot_ai_enemy_motion_9_node_9_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_vertex_list_1!.data:0xa35bc",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_big_foot_ai_enemy_vertex_list_1"
+    },
+    {
+      "symbol": "big_foot_ai_enemy_vertex_list_2!.data:0xa3bb0",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_big_foot_ai_enemy_vertex_list_2"
+    }
+  ]
+}

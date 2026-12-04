@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_bomber_texture_list_bytes!.data:0xe9e48",
+      "format": "asset:u8:6",
+      "name": "ASSET_egg_quarters_bomber_texture_list_bytes"
+    }
+  ]
+}

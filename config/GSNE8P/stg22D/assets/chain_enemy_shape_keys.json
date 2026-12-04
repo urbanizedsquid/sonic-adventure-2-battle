@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_chain_enemy_shape_keys_angle_keys_1!.data:0x13a104",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_crazy_gadget_chain_enemy_shape_keys_angle_keys_1"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_shape_keys_angle_keys_2!.data:0x13a124",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_crazy_gadget_chain_enemy_shape_keys_angle_keys_2"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_shape_keys_angle_keys_3!.data:0x13a1b4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_crazy_gadget_chain_enemy_shape_keys_angle_keys_3"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_shape_keys_angle_keys_4!.data:0x13a224",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_crazy_gadget_chain_enemy_shape_keys_angle_keys_4"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_shape_keys_float_keys_1!.data:0x13a094",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_crazy_gadget_chain_enemy_shape_keys_float_keys_1"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_shape_keys_float_keys_2!.data:0x13a194",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_crazy_gadget_chain_enemy_shape_keys_float_keys_2"
+    }
+  ]
+}

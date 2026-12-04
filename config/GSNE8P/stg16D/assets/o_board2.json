@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_o_board2_float_one!.rodata:0x10",
+      "format": "asset:float:1",
+      "name": "ASSET_wild_canyon_o_board2_float_one"
+    },
+    {
+      "symbol": "WildCanyon2pSceneFloatValues_02!.rodata:0x14",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_16_rodata_14"
+    }
+  ]
+}

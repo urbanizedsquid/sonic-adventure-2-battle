@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_jungle_surface_models_components_1!.data:0x5b8",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_green_forest_jungle_surface_models_components_1"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_components_2!.data:0x708",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_green_forest_jungle_surface_models_components_2"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_components_3!.data:0x778",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_green_forest_jungle_surface_models_components_3"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_materials_1!.data:0x890",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_surface_models_materials_1"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_materials_2!.data:0x8e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_surface_models_materials_2"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_materials_3!.data:0x8e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_surface_models_materials_3"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_display_list_1!.data:0x900",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_surface_models_display_list_1"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_display_list_2!.data:0x940",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_surface_models_display_list_2"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_display_list_3!.data:0x980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_surface_models_display_list_3"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_materials_4!.data:0x9f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_surface_models_materials_4"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_display_list_4!.data:0xa40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_surface_models_display_list_4"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_ninja_materials!.data:0xab4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_surface_models_ninja_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_indices!.data:0xac8",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_green_forest_jungle_surface_models_indices"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_points!.data:0xaf8",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_green_forest_jungle_surface_models_points"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_models_normals!.data:0xb40",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_green_forest_jungle_surface_models_normals"
+    }
+  ]
+}

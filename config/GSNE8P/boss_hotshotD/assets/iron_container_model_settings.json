@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_iron_container_model_settings_points!.data:0x23340",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_hot_shot_iron_container_model_settings_points"
+    },
+    {
+      "symbol": "hot_shot_iron_container_model_settings_textures!.data:0x23400",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_hot_shot_iron_container_model_settings_textures"
+    },
+    {
+      "symbol": "hot_shot_iron_container_model_settings_vectors!.data:0x233a0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_hot_shot_iron_container_model_settings_vectors"
+    }
+  ]
+}

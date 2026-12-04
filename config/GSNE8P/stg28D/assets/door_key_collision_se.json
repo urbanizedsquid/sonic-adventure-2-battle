@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "pyramidcave_key_lifecycle_float_value_6!.data:0x9a5b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9A5B8"
+    },
+    {
+      "symbol": "pyramidcave_key_lifecycle_float_value_5!.data:0x9a5b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9A5B4"
+    },
+    {
+      "symbol": "pyramidcave_key_lifecycle_distance_threshold!.data:0x9a56c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9A56C"
+    },
+    {
+      "symbol": "pyramid_cave_door_key_collision_settings_signed_words_1!.data:0x9a568",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_door_key_collision_settings_signed_words_1"
+    },
+    {
+      "symbol": "pyramid_cave_door_key_collision_settings_signed_words_2!.data:0x9a570",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_door_key_collision_settings_signed_words_2"
+    },
+    {
+      "symbol": "pyramid_cave_door_key_collision_settings_signed_words_3!.data:0x9a574",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_door_key_collision_settings_signed_words_3"
+    },
+    {
+      "symbol": "pyramid_cave_door_key_collision_settings_signed_words_4!.data:0x9a5a8",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_door_key_collision_settings_signed_words_4"
+    },
+    {
+      "symbol": "pyramid_cave_door_key_collision_settings_signed_words_5!.data:0x9a5ac",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_door_key_collision_settings_signed_words_5"
+    },
+    {
+      "symbol": "pyramid_cave_door_key_collision_settings_signed_words_6!.data:0x9a5b0",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_door_key_collision_settings_signed_words_6"
+    },
+    {
+      "symbol": "pyramidcave_key_lifecycle_float_value!.data:0x9a560",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9A560"
+    },
+    {
+      "symbol": "pyramidcave_key_lifecycle_float_value_2!.data:0x9a564",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9A564"
+    },
+    {
+      "symbol": "pyramidcave_key_lifecycle_float_value_4!.data:0x9a5a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9A5A4"
+    },
+    {
+      "symbol": "pyramidcave_key_lifecycle_float_value_3!.data:0x9a5a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9A5A0"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_golem_child_chunk_model_polygon_commands!.data:0xe1ce4",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lbl_32_data_E1CE4"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_texture_model_vertex_commands!.data:0xe1de4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_meteor_herd_composite_enemy_texture_model_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,625 @@
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#define white_jungle_sikake_01_128_label_2 death_chamber_2p_triple_spring_models_sikake_01_128_name
+#define white_jungle_sikake_02_128_label_2 death_chamber_2p_triple_spring_models_sikake_02_128_name
+#define white_jungle_sikake_08_64_label_2 death_chamber_2p_triple_spring_models_sikake_08_64_name
+#define white_jungle_sikake_15_64_label_2 death_chamber_2p_triple_spring_models_sikake_15_64_name
+#define white_jungle_triple_spring_models_texture_list_names death_chamber_2p_triple_spring_models_texture_names
+#define white_jungle_triple_spring_models_texture_list death_chamber_2p_triple_spring_models_texture_list
+#define white_jungle_triple_spring_models_points_1 death_chamber_2p_triple_spring_models_positions_01
+#define white_jungle_triple_spring_models_vectors_1 death_chamber_2p_triple_spring_models_vectors_01
+
+#define white_jungle_triple_spring_models_vertex_arrays_1 death_chamber_2p_triple_spring_models_01_vertex_arrays
+#define white_jungle_triple_spring_models_geometry_materials_1 death_chamber_2p_triple_spring_models_materials_01
+#define white_jungle_triple_spring_models_geometry_materials_2 death_chamber_2p_triple_spring_models_materials_02
+#define white_jungle_triple_spring_models_geometry_materials_3 death_chamber_2p_triple_spring_models_materials_03
+#define white_jungle_triple_spring_models_geometry_meshes_1_1_display_list death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list
+#define white_jungle_triple_spring_models_geometry_meshes_1_2_display_list death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list_01
+#define white_jungle_triple_spring_models_geometry_meshes_1_3_display_list death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list_02
+#define white_jungle_triple_spring_models_geometry_meshes_1_4_display_list death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list_03
+#define white_jungle_triple_spring_models_geometry_meshes_1 death_chamber_2p_triple_spring_models_01_opaque_mesh_sets
+#define white_jungle_triple_spring_models_geometry_model_1 death_chamber_2p_triple_spring_models_model_01
+#define white_jungle_triple_spring_models_points_2 death_chamber_2p_triple_spring_models_positions_02
+#define white_jungle_triple_spring_models_vectors_2 death_chamber_2p_triple_spring_models_vectors_02
+#define white_jungle_triple_spring_models_textures_2 death_chamber_2p_triple_spring_models_uvs_02
+#define white_jungle_triple_spring_models_vertex_arrays_2 death_chamber_2p_triple_spring_models_02_vertex_arrays
+#define white_jungle_triple_spring_models_geometry_materials_4 death_chamber_2p_triple_spring_models_materials_04
+#define white_jungle_triple_spring_models_geometry_materials_5 death_chamber_2p_triple_spring_models_materials_05
+#define white_jungle_triple_spring_models_geometry_materials_6 death_chamber_2p_triple_spring_models_materials_06
+#define white_jungle_triple_spring_models_geometry_meshes_2_1_display_list death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_display_list
+#define white_jungle_triple_spring_models_geometry_meshes_2_2_display_list death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_display_list_01
+#define white_jungle_triple_spring_models_geometry_meshes_2_3_display_list death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_display_list_02
+#define white_jungle_triple_spring_models_geometry_meshes_2 death_chamber_2p_triple_spring_models_02_opaque_mesh_sets
+#define white_jungle_triple_spring_models_geometry_model_2 death_chamber_2p_triple_spring_models_model_02
+#define white_jungle_triple_spring_models_texture_list_names_fields_0 death_chamber_2p_triple_spring_models_texture_names_fields_0
+#define white_jungle_triple_spring_models_texture_list_names_fields_1 death_chamber_2p_triple_spring_models_texture_names_fields_1
+#define white_jungle_triple_spring_models_texture_list_names_fields_2 death_chamber_2p_triple_spring_models_texture_names_fields_2
+#define white_jungle_triple_spring_models_texture_list_names_fields_3 death_chamber_2p_triple_spring_models_texture_names_fields_3
+#define white_jungle_triple_spring_models_texture_list_fields_0 death_chamber_2p_triple_spring_models_texture_list_fields_0
+#define ASSET_white_jungle_triple_spring_models_points_1 ASSET_death_chamber_2p_triple_spring_models_positions_01
+#define ASSET_white_jungle_triple_spring_models_vectors_1 ASSET_death_chamber_2p_triple_spring_models_vectors_01
+#define ASSET_white_jungle_triple_spring_models_textures_1 ASSET_death_chamber_2p_triple_spring_models_uvs_01
+#define white_jungle_triple_spring_models_vertex_arrays_1_fields_0 death_chamber_2p_triple_spring_models_01_vertex_arrays_fields_0
+#define white_jungle_triple_spring_models_vertex_arrays_1_fields_1 death_chamber_2p_triple_spring_models_01_vertex_arrays_fields_1
+#define white_jungle_triple_spring_models_vertex_arrays_1_fields_2 death_chamber_2p_triple_spring_models_01_vertex_arrays_fields_2
+#define white_jungle_triple_spring_models_vertex_arrays_1_fields_3 death_chamber_2p_triple_spring_models_01_vertex_arrays_fields_3
+#define ASSET_white_jungle_triple_spring_models_geometry_materials_1 ASSET_death_chamber_2p_triple_spring_models_materials_01
+#define ASSET_white_jungle_triple_spring_models_geometry_materials_2 ASSET_death_chamber_2p_triple_spring_models_materials_02
+#define ASSET_white_jungle_triple_spring_models_geometry_materials_3 ASSET_death_chamber_2p_triple_spring_models_materials_03
+#define ASSET_white_jungle_triple_spring_models_geometry_meshes_1_1_display_list ASSET_death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list
+#define ASSET_white_jungle_triple_spring_models_geometry_meshes_1_2_display_list ASSET_death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list_01
+#define ASSET_white_jungle_triple_spring_models_geometry_meshes_1_3_display_list ASSET_death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list_02
+#define ASSET_white_jungle_triple_spring_models_geometry_meshes_1_4_display_list ASSET_death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_display_list_03
+#define white_jungle_triple_spring_models_geometry_meshes_1_fields_0 death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_fields_0
+#define white_jungle_triple_spring_models_geometry_meshes_1_fields_1 death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_fields_1
+#define white_jungle_triple_spring_models_geometry_meshes_1_fields_2 death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_fields_2
+#define white_jungle_triple_spring_models_geometry_meshes_1_fields_3 death_chamber_2p_triple_spring_models_01_opaque_mesh_sets_fields_3
+#define white_jungle_triple_spring_models_geometry_model_1_fields_0 death_chamber_2p_triple_spring_models_model_01_fields_0
+#define ASSET_white_jungle_triple_spring_models_points_2 ASSET_death_chamber_2p_triple_spring_models_positions_02
+#define ASSET_white_jungle_triple_spring_models_vectors_2 ASSET_death_chamber_2p_triple_spring_models_vectors_02
+#define ASSET_white_jungle_triple_spring_models_textures_2 ASSET_death_chamber_2p_triple_spring_models_uvs_02
+#define white_jungle_triple_spring_models_vertex_arrays_2_fields_0 death_chamber_2p_triple_spring_models_02_vertex_arrays_fields_0
+#define white_jungle_triple_spring_models_vertex_arrays_2_fields_1 death_chamber_2p_triple_spring_models_02_vertex_arrays_fields_1
+#define white_jungle_triple_spring_models_vertex_arrays_2_fields_2 death_chamber_2p_triple_spring_models_02_vertex_arrays_fields_2
+#define white_jungle_triple_spring_models_vertex_arrays_2_fields_3 death_chamber_2p_triple_spring_models_02_vertex_arrays_fields_3
+#define ASSET_white_jungle_triple_spring_models_geometry_materials_4 ASSET_death_chamber_2p_triple_spring_models_materials_04
+#define ASSET_white_jungle_triple_spring_models_geometry_materials_5 ASSET_death_chamber_2p_triple_spring_models_materials_05
+#define ASSET_white_jungle_triple_spring_models_geometry_materials_6 ASSET_death_chamber_2p_triple_spring_models_materials_06
+#define ASSET_white_jungle_triple_spring_models_geometry_meshes_2_1_display_list ASSET_death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_display_list
+#define ASSET_white_jungle_triple_spring_models_geometry_meshes_2_2_display_list ASSET_death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_display_list_01
+#define ASSET_white_jungle_triple_spring_models_geometry_meshes_2_3_display_list ASSET_death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_display_list_02
+#define white_jungle_triple_spring_models_geometry_meshes_2_fields_0 death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_fields_0
+#define white_jungle_triple_spring_models_geometry_meshes_2_fields_1 death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_fields_1
+#define white_jungle_triple_spring_models_geometry_meshes_2_fields_2 death_chamber_2p_triple_spring_models_02_opaque_mesh_sets_fields_2
+#define white_jungle_triple_spring_models_geometry_model_2_fields_0 death_chamber_2p_triple_spring_models_model_02_fields_0
+#endif
+
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/triple_spring_models.inc"
+#else
+#include "assets/stg04D/triple_spring_models.inc"
+#endif
+
+#include "samt/core.h"
+#include "samt/ninja/ninja.h"
+#include "samt/ninja/gjmodel.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+extern char white_jungle_sikake_01_128_label_2[14];
+extern char white_jungle_sikake_02_128_label_2[14];
+extern char white_jungle_sikake_08_64_label_2[13];
+extern char white_jungle_sikake_15_64_label_2[13];
+extern NJS_TEXNAME white_jungle_triple_spring_models_texture_list_names[4];
+extern NJS_TEXLIST white_jungle_triple_spring_models_texture_list;
+extern NJS_POINT3 white_jungle_triple_spring_models_points_1[43];
+extern NJS_VECTOR white_jungle_triple_spring_models_vectors_1[43];
+extern NJS_TEX triple_spring_head_texcoords[114];
+extern GJS_ARRAY white_jungle_triple_spring_models_vertex_arrays_1[4];
+extern GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_1[10];
+extern GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_2[1];
+extern GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_3[1];
+extern Uint8 white_jungle_triple_spring_models_geometry_meshes_1_1_display_list[192];
+extern Uint8 white_jungle_triple_spring_models_geometry_meshes_1_2_display_list[96];
+extern Uint8 white_jungle_triple_spring_models_geometry_meshes_1_3_display_list[64];
+extern Uint8 white_jungle_triple_spring_models_geometry_meshes_1_4_display_list[128];
+extern GJS_MESHSET white_jungle_triple_spring_models_geometry_meshes_1[4];
+extern GJS_MODEL white_jungle_triple_spring_models_geometry_model_1;
+extern NJS_POINT3 white_jungle_triple_spring_models_points_2[38];
+extern NJS_VECTOR white_jungle_triple_spring_models_vectors_2[38];
+extern NJS_TEX white_jungle_triple_spring_models_textures_2[80];
+extern GJS_ARRAY white_jungle_triple_spring_models_vertex_arrays_2[4];
+extern GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_4[10];
+extern GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_5[1];
+extern GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_6[1];
+extern Uint8 white_jungle_triple_spring_models_geometry_meshes_2_1_display_list[288];
+extern Uint8 white_jungle_triple_spring_models_geometry_meshes_2_2_display_list[96];
+extern Uint8 white_jungle_triple_spring_models_geometry_meshes_2_3_display_list[32];
+extern GJS_MESHSET white_jungle_triple_spring_models_geometry_meshes_2[3];
+extern GJS_MODEL white_jungle_triple_spring_models_geometry_model_2;
+
+char white_jungle_sikake_01_128_label_2[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+char white_jungle_sikake_02_128_label_2[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char white_jungle_sikake_08_64_label_2[13] __attribute__((aligned(4))) = "sikake_08_64";
+
+char white_jungle_sikake_15_64_label_2[13] __attribute__((aligned(4))) = "sikake_15_64";
+
+NJS_TEXNAME white_jungle_triple_spring_models_texture_list_names[4] = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_texture_names.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_texture_list_names.inc"
+#endif
+    { white_jungle_triple_spring_models_texture_list_names_fields_0(white_jungle_sikake_01_128_label_2) },
+    { white_jungle_triple_spring_models_texture_list_names_fields_1(white_jungle_sikake_02_128_label_2) },
+    { white_jungle_triple_spring_models_texture_list_names_fields_2(white_jungle_sikake_08_64_label_2) },
+    { white_jungle_triple_spring_models_texture_list_names_fields_3(white_jungle_sikake_15_64_label_2) },
+};
+
+NJS_TEXLIST white_jungle_triple_spring_models_texture_list = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_texture_list.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_texture_list.inc"
+#endif
+    white_jungle_triple_spring_models_texture_list_fields_0(white_jungle_triple_spring_models_texture_list_names)
+};
+
+NJS_POINT3 white_jungle_triple_spring_models_points_1[43] = {
+ASSET_white_jungle_triple_spring_models_points_1
+};
+
+NJS_VECTOR white_jungle_triple_spring_models_vectors_1[43] = {
+ASSET_white_jungle_triple_spring_models_vectors_1
+};
+
+NJS_TEX triple_spring_head_texcoords[114] = {
+ASSET_white_jungle_triple_spring_models_textures_1
+};
+
+GJS_ARRAY white_jungle_triple_spring_models_vertex_arrays_1[4] = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_01_vertex_arrays.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_vertex_arrays_1.inc"
+#endif
+    { white_jungle_triple_spring_models_vertex_arrays_1_fields_0(white_jungle_triple_spring_models_points_1) },
+    { white_jungle_triple_spring_models_vertex_arrays_1_fields_1(white_jungle_triple_spring_models_vectors_1) },
+    { white_jungle_triple_spring_models_vertex_arrays_1_fields_2(triple_spring_head_texcoords) },
+    { white_jungle_triple_spring_models_vertex_arrays_1_fields_3(NULL) },
+};
+
+GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_1[10] = {
+ASSET_white_jungle_triple_spring_models_geometry_materials_1
+};
+
+GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_2[1] = {
+ASSET_white_jungle_triple_spring_models_geometry_materials_2
+};
+
+GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_3[1] = {
+ASSET_white_jungle_triple_spring_models_geometry_materials_3
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 white_jungle_triple_spring_models_geometry_meshes_1_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_white_jungle_triple_spring_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 white_jungle_triple_spring_models_geometry_meshes_1_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_white_jungle_triple_spring_models_geometry_meshes_1_2_display_list
+};
+
+Uint8 white_jungle_triple_spring_models_geometry_meshes_1_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_white_jungle_triple_spring_models_geometry_meshes_1_3_display_list
+};
+
+Uint8 white_jungle_triple_spring_models_geometry_meshes_1_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_white_jungle_triple_spring_models_geometry_meshes_1_4_display_list
+};
+
+GJS_MESHSET white_jungle_triple_spring_models_geometry_meshes_1[4] = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_01_opaque_mesh_sets.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_geometry_meshes_1.inc"
+#endif
+    { white_jungle_triple_spring_models_geometry_meshes_1_fields_0(white_jungle_triple_spring_models_geometry_materials_1, white_jungle_triple_spring_models_geometry_meshes_1_1_display_list) },
+    { white_jungle_triple_spring_models_geometry_meshes_1_fields_1(white_jungle_triple_spring_models_geometry_materials_2, white_jungle_triple_spring_models_geometry_meshes_1_2_display_list) },
+    { white_jungle_triple_spring_models_geometry_meshes_1_fields_2(NULL, white_jungle_triple_spring_models_geometry_meshes_1_3_display_list) },
+    { white_jungle_triple_spring_models_geometry_meshes_1_fields_3(white_jungle_triple_spring_models_geometry_materials_3, white_jungle_triple_spring_models_geometry_meshes_1_4_display_list) },
+};
+
+GJS_MODEL white_jungle_triple_spring_models_geometry_model_1 = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_model_01.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_geometry_model_1.inc"
+#endif
+    white_jungle_triple_spring_models_geometry_model_1_fields_0(white_jungle_triple_spring_models_vertex_arrays_1, NULL, white_jungle_triple_spring_models_geometry_meshes_1, NULL)
+};
+
+NJS_POINT3 white_jungle_triple_spring_models_points_2[38] = {
+ASSET_white_jungle_triple_spring_models_points_2
+};
+
+NJS_VECTOR white_jungle_triple_spring_models_vectors_2[38] = {
+ASSET_white_jungle_triple_spring_models_vectors_2
+};
+
+NJS_TEX white_jungle_triple_spring_models_textures_2[80] = {
+ASSET_white_jungle_triple_spring_models_textures_2
+};
+
+GJS_ARRAY white_jungle_triple_spring_models_vertex_arrays_2[4] = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_02_vertex_arrays.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_vertex_arrays_2.inc"
+#endif
+    { white_jungle_triple_spring_models_vertex_arrays_2_fields_0(white_jungle_triple_spring_models_points_2) },
+    { white_jungle_triple_spring_models_vertex_arrays_2_fields_1(white_jungle_triple_spring_models_vectors_2) },
+    { white_jungle_triple_spring_models_vertex_arrays_2_fields_2(white_jungle_triple_spring_models_textures_2) },
+    { white_jungle_triple_spring_models_vertex_arrays_2_fields_3(NULL) },
+};
+
+GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_4[10] = {
+ASSET_white_jungle_triple_spring_models_geometry_materials_4
+};
+
+GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_5[1] = {
+ASSET_white_jungle_triple_spring_models_geometry_materials_5
+};
+
+GJS_MATERIAL white_jungle_triple_spring_models_geometry_materials_6[1] = {
+ASSET_white_jungle_triple_spring_models_geometry_materials_6
+};
+
+Uint8 white_jungle_triple_spring_models_geometry_meshes_2_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_white_jungle_triple_spring_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 white_jungle_triple_spring_models_geometry_meshes_2_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_white_jungle_triple_spring_models_geometry_meshes_2_2_display_list
+};
+
+Uint8 white_jungle_triple_spring_models_geometry_meshes_2_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_white_jungle_triple_spring_models_geometry_meshes_2_3_display_list
+};
+
+GJS_MESHSET white_jungle_triple_spring_models_geometry_meshes_2[3] = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_02_opaque_mesh_sets.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_geometry_meshes_2.inc"
+#endif
+    { white_jungle_triple_spring_models_geometry_meshes_2_fields_0(white_jungle_triple_spring_models_geometry_materials_4, white_jungle_triple_spring_models_geometry_meshes_2_1_display_list) },
+    { white_jungle_triple_spring_models_geometry_meshes_2_fields_1(white_jungle_triple_spring_models_geometry_materials_5, white_jungle_triple_spring_models_geometry_meshes_2_2_display_list) },
+    { white_jungle_triple_spring_models_geometry_meshes_2_fields_2(white_jungle_triple_spring_models_geometry_materials_6, white_jungle_triple_spring_models_geometry_meshes_2_3_display_list) },
+};
+
+GJS_MODEL white_jungle_triple_spring_models_geometry_model_2 = {
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_model_02.inc"
+#else
+#include "assets/stg04D/white_jungle_triple_spring_models_geometry_model_2.inc"
+#endif
+    white_jungle_triple_spring_models_geometry_model_2_fields_0(white_jungle_triple_spring_models_vertex_arrays_2, NULL, white_jungle_triple_spring_models_geometry_meshes_2, NULL)
+};
+
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#undef white_jungle_sikake_01_128_label_2
+#undef white_jungle_sikake_02_128_label_2
+#undef white_jungle_sikake_08_64_label_2
+#undef white_jungle_sikake_15_64_label_2
+#undef white_jungle_triple_spring_models_texture_list_names
+#undef white_jungle_triple_spring_models_texture_list
+#undef white_jungle_triple_spring_models_points_1
+#undef white_jungle_triple_spring_models_vectors_1
+#undef triple_spring_head_texcoords
+#undef white_jungle_triple_spring_models_vertex_arrays_1
+#undef white_jungle_triple_spring_models_geometry_materials_1
+#undef white_jungle_triple_spring_models_geometry_materials_2
+#undef white_jungle_triple_spring_models_geometry_materials_3
+#undef white_jungle_triple_spring_models_geometry_meshes_1_1_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_1_2_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_1_3_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_1_4_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_1
+#undef white_jungle_triple_spring_models_geometry_model_1
+#undef white_jungle_triple_spring_models_points_2
+#undef white_jungle_triple_spring_models_vectors_2
+#undef white_jungle_triple_spring_models_textures_2
+#undef white_jungle_triple_spring_models_vertex_arrays_2
+#undef white_jungle_triple_spring_models_geometry_materials_4
+#undef white_jungle_triple_spring_models_geometry_materials_5
+#undef white_jungle_triple_spring_models_geometry_materials_6
+#undef white_jungle_triple_spring_models_geometry_meshes_2_1_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_2_2_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_2_3_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_2
+#undef white_jungle_triple_spring_models_geometry_model_2
+#undef white_jungle_triple_spring_models_texture_list_names_fields_0
+#undef white_jungle_triple_spring_models_texture_list_names_fields_1
+#undef white_jungle_triple_spring_models_texture_list_names_fields_2
+#undef white_jungle_triple_spring_models_texture_list_names_fields_3
+#undef white_jungle_triple_spring_models_texture_list_fields_0
+#undef ASSET_white_jungle_triple_spring_models_points_1
+#undef ASSET_white_jungle_triple_spring_models_vectors_1
+#undef ASSET_white_jungle_triple_spring_models_textures_1
+#undef white_jungle_triple_spring_models_vertex_arrays_1_fields_0
+#undef white_jungle_triple_spring_models_vertex_arrays_1_fields_1
+#undef white_jungle_triple_spring_models_vertex_arrays_1_fields_2
+#undef white_jungle_triple_spring_models_vertex_arrays_1_fields_3
+#undef ASSET_white_jungle_triple_spring_models_geometry_materials_1
+#undef ASSET_white_jungle_triple_spring_models_geometry_materials_2
+#undef ASSET_white_jungle_triple_spring_models_geometry_materials_3
+#undef ASSET_white_jungle_triple_spring_models_geometry_meshes_1_1_display_list
+#undef ASSET_white_jungle_triple_spring_models_geometry_meshes_1_2_display_list
+#undef ASSET_white_jungle_triple_spring_models_geometry_meshes_1_3_display_list
+#undef ASSET_white_jungle_triple_spring_models_geometry_meshes_1_4_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_1_fields_0
+#undef white_jungle_triple_spring_models_geometry_meshes_1_fields_1
+#undef white_jungle_triple_spring_models_geometry_meshes_1_fields_2
+#undef white_jungle_triple_spring_models_geometry_meshes_1_fields_3
+#undef white_jungle_triple_spring_models_geometry_model_1_fields_0
+#undef ASSET_white_jungle_triple_spring_models_points_2
+#undef ASSET_white_jungle_triple_spring_models_vectors_2
+#undef ASSET_white_jungle_triple_spring_models_textures_2
+#undef white_jungle_triple_spring_models_vertex_arrays_2_fields_0
+#undef white_jungle_triple_spring_models_vertex_arrays_2_fields_1
+#undef white_jungle_triple_spring_models_vertex_arrays_2_fields_2
+#undef white_jungle_triple_spring_models_vertex_arrays_2_fields_3
+#undef ASSET_white_jungle_triple_spring_models_geometry_materials_4
+#undef ASSET_white_jungle_triple_spring_models_geometry_materials_5
+#undef ASSET_white_jungle_triple_spring_models_geometry_materials_6
+#undef ASSET_white_jungle_triple_spring_models_geometry_meshes_2_1_display_list
+#undef ASSET_white_jungle_triple_spring_models_geometry_meshes_2_2_display_list
+#undef ASSET_white_jungle_triple_spring_models_geometry_meshes_2_3_display_list
+#undef white_jungle_triple_spring_models_geometry_meshes_2_fields_0
+#undef white_jungle_triple_spring_models_geometry_meshes_2_fields_1
+#undef white_jungle_triple_spring_models_geometry_meshes_2_fields_2
+#undef white_jungle_triple_spring_models_geometry_model_2_fields_0
+#endif
+
+#if defined(TRIPLE_SPRING_MODELS_DEATH_CHAMBER_2P)
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_TEXLIST death_chamber_2p_triple_spring_models_texture_list;
+
+NJS_TEXLIST *death_chamber_2p_triple_spring_models_texture_list_table[2] = {
+#include "assets/stg59D/death_chamber_2p_triple_spring_models_texture_list_table.inc"
+    death_chamber_2p_triple_spring_models_texture_list_table_fields_0(&death_chamber_2p_triple_spring_models_texture_list),
+};
+
+CCL_INFO death_chamber_2p_triple_spring_models_collision_shapes = {
+ASSET_death_chamber_2p_triple_spring_models_collision_shapes
+};
+
+f32 DeathChamber2pSpringStiffness =
+ASSET_DeathChamber2pSpringStiffness
+;
+f32 DeathChamber2pSpringImpulse =
+ASSET_DeathChamber2pSpringImpulse
+;
+f32 DeathChamber2pSpringDamping =
+ASSET_DeathChamber2pSpringDamping
+;
+
+#include "assets/stg59D/sikake_06_models.inc"
+
+#include "common/model_render_info.h"
+#include "include/MAIN/chunk_texture_animation.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/core.h"
+#include "samt/ninja/ninja.h"
+
+#include "OBJECT/chunk_geometry.h"
+
+size_assert(CnkNormalVertex, 24);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[34];
+    Uint32 end;
+} CnkNormalStream34;
+
+size_assert(CnkNormalStream34, 828);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[10];
+    Uint32 end;
+} CnkNormalStream10;
+
+size_assert(CnkNormalStream10, 252);
+
+extern char death_chamber_2p_sikake_06_models_sikake_02_128_name[14];
+extern NJS_TEXNAME death_chamber_2p_sikake_06_models_01_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_sikake_06_models_texture_list_01;
+extern Sint16 death_chamber_2p_sikake_06_models_model_01_polygons[334];
+extern CnkNormalStream34 death_chamber_2p_sikake_06_models_01_vertices;
+extern NJS_CNK_MODEL death_chamber_2p_sikake_06_models_model_01;
+extern char death_chamber_2p_sikake_06_models_sikake_06_64_name[13];
+extern NJS_TEXNAME death_chamber_2p_sikake_06_models_02_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_sikake_06_models_texture_list_02;
+extern Sint16 death_chamber_2p_sikake_06_models_model_02_polygons[44];
+extern CnkNormalStream10 death_chamber_2p_sikake_06_models_02_vertices;
+extern NJS_CNK_MODEL death_chamber_2p_sikake_06_models_model_02;
+
+char death_chamber_2p_sikake_06_models_sikake_02_128_name[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+NJS_TEXNAME death_chamber_2p_sikake_06_models_01_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_01_texture_names.inc"
+    { death_chamber_2p_sikake_06_models_01_texture_names_fields_0(death_chamber_2p_sikake_06_models_sikake_02_128_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_sikake_06_models_texture_list_01 = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_texture_list_01.inc"
+    death_chamber_2p_sikake_06_models_texture_list_01_fields_0(death_chamber_2p_sikake_06_models_01_texture_names)
+};
+
+Sint16 death_chamber_2p_sikake_06_models_model_01_polygons[334] = {
+ASSET_death_chamber_2p_sikake_06_models_model_01_polygons
+};
+
+CnkNormalStream34 death_chamber_2p_sikake_06_models_01_vertices = {
+ASSET_death_chamber_2p_sikake_06_models_01_vertices
+};
+
+NJS_CNK_MODEL death_chamber_2p_sikake_06_models_model_01 = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_model_01.inc"
+    death_chamber_2p_sikake_06_models_model_01_fields_0((Sint32*)&death_chamber_2p_sikake_06_models_01_vertices, death_chamber_2p_sikake_06_models_model_01_polygons)
+};
+
+char death_chamber_2p_sikake_06_models_sikake_06_64_name[13] __attribute__((aligned(4))) = "sikake_06_64";
+
+NJS_TEXNAME death_chamber_2p_sikake_06_models_02_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_02_texture_names.inc"
+    { death_chamber_2p_sikake_06_models_02_texture_names_fields_0(death_chamber_2p_sikake_06_models_sikake_06_64_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_sikake_06_models_texture_list_02 = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_texture_list_02.inc"
+    death_chamber_2p_sikake_06_models_texture_list_02_fields_0(death_chamber_2p_sikake_06_models_02_texture_names)
+};
+
+Sint16 death_chamber_2p_sikake_06_models_model_02_polygons[44] = {
+ASSET_death_chamber_2p_sikake_06_models_model_02_polygons
+};
+
+CnkNormalStream10 death_chamber_2p_sikake_06_models_02_vertices = {
+ASSET_death_chamber_2p_sikake_06_models_02_vertices
+};
+
+NJS_CNK_MODEL death_chamber_2p_sikake_06_models_model_02 = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_model_02.inc"
+    death_chamber_2p_sikake_06_models_model_02_fields_0((Sint32*)&death_chamber_2p_sikake_06_models_02_vertices, death_chamber_2p_sikake_06_models_model_02_polygons)
+};
+
+ChunkAnimationKeys death_chamber_2p_sikake_06_models_chunk_animation_keys = {
+ASSET_death_chamber_2p_sikake_06_models_chunk_animation_keys
+};
+
+ChunkMaterialAnimationGC death_chamber_2p_sikake_06_models_chunk_material_animation = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_chunk_material_animation.inc"
+    death_chamber_2p_sikake_06_models_chunk_material_animation_fields_0(NULL, &death_chamber_2p_sikake_06_models_chunk_animation_keys, NULL, NULL, NULL)
+};
+
+ModelRenderInfo death_chamber_2p_sikake_06_models_render_info = {
+#include "assets/stg59D/death_chamber_2p_sikake_06_models_render_info.inc"
+    death_chamber_2p_sikake_06_models_render_info_fields_0(&death_chamber_2p_sikake_06_models_texture_list_01, NULL)
+};
+
+CCL_INFO death_chamber_2p_sikake_06_models_collision_shapes = {
+ASSET_death_chamber_2p_sikake_06_models_collision_shapes
+};
+
+char death_chamber_2p_sikake_06_models_sikake_07_64_name[13] __attribute__((aligned(4))) = "sikake_07_64";
+#else
+NJS_TEXLIST *white_jungle_triple_spring_models_texture_lists[] = {
+#include "assets/stg04D/white_jungle_triple_spring_models_texture_lists.inc"
+    white_jungle_triple_spring_models_texture_lists_fields_0(&white_jungle_triple_spring_models_texture_list),
+};
+#include <samt/sonic/c_colli/ccl_info.h>
+
+CCL_INFO white_jungle_triple_spring_models_collision_shapes = {
+ASSET_white_jungle_triple_spring_models_collision_shapes
+};
+f32 white_jungle_update_triple_spring_float_quarter =
+ASSET_white_jungle_update_triple_spring_float_quarter
+;
+f32 white_jungle_update_triple_spring_float_one =
+ASSET_white_jungle_update_triple_spring_float_one
+;
+f32 white_jungle_triple_spring_damping =
+ASSET_lbl_4_data_780D4
+;
+
+#include "assets/stg04D/sikake_06_models.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/ninja.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[34];
+    Uint32 end;
+} CnkNormalStream34;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[10];
+    Uint32 end;
+} CnkNormalStream10;
+
+size_assert(CnkNormalVertex, 24);
+extern char white_jungle_sikake_02_128_label_3[14];
+extern NJS_TEXNAME white_jungle_sikake_06_models_texture_list_1_names[1];
+extern NJS_TEXLIST white_jungle_sikake_06_models_texture_list_1;
+extern Sint16 white_jungle_sikake_06_models_chunk_model_1_polygon_list[334];
+extern CnkNormalStream34 white_jungle_sikake_06_models_vertex_list_1;
+extern NJS_CNK_MODEL white_jungle_sikake_06_models_chunk_model_1;
+extern char white_jungle_sikake_06_64_label_2[13];
+extern NJS_TEXNAME white_jungle_sikake_06_models_texture_list_2_names[1];
+extern NJS_TEXLIST white_jungle_sikake_06_models_texture_list_2;
+extern Sint16 white_jungle_sikake_06_models_chunk_model_2_polygon_list[44];
+extern CnkNormalStream10 white_jungle_sikake_06_models_vertex_list_2;
+extern NJS_CNK_MODEL white_jungle_sikake_06_models_chunk_model_2;
+
+char white_jungle_sikake_02_128_label_3[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+NJS_TEXNAME white_jungle_sikake_06_models_texture_list_1_names[1] = {
+#include "assets/stg04D/white_jungle_sikake_06_models_texture_list_1_names.inc"
+    { white_jungle_sikake_06_models_texture_list_1_names_fields_0(white_jungle_sikake_02_128_label_3) },
+};
+
+NJS_TEXLIST white_jungle_sikake_06_models_texture_list_1 = {
+#include "assets/stg04D/white_jungle_sikake_06_models_texture_list_1.inc"
+    white_jungle_sikake_06_models_texture_list_1_fields_0(white_jungle_sikake_06_models_texture_list_1_names)
+};
+
+Sint16 white_jungle_sikake_06_models_chunk_model_1_polygon_list[334] = {
+ASSET_white_jungle_sikake_06_models_chunk_model_1_polygon_list
+};
+
+CnkNormalStream34 white_jungle_sikake_06_models_vertex_list_1 = {
+ASSET_white_jungle_sikake_06_models_vertex_list_1
+};
+
+NJS_CNK_MODEL white_jungle_sikake_06_models_chunk_model_1 = {
+#include "assets/stg04D/white_jungle_sikake_06_models_chunk_model_1.inc"
+    white_jungle_sikake_06_models_chunk_model_1_fields_0((Sint32*)&white_jungle_sikake_06_models_vertex_list_1, white_jungle_sikake_06_models_chunk_model_1_polygon_list)
+};
+
+char white_jungle_sikake_06_64_label_2[13] __attribute__((aligned(4))) = "sikake_06_64";
+
+NJS_TEXNAME white_jungle_sikake_06_models_texture_list_2_names[1] = {
+#include "assets/stg04D/white_jungle_sikake_06_models_texture_list_2_names.inc"
+    { white_jungle_sikake_06_models_texture_list_2_names_fields_0(white_jungle_sikake_06_64_label_2) },
+};
+
+NJS_TEXLIST white_jungle_sikake_06_models_texture_list_2 = {
+#include "assets/stg04D/white_jungle_sikake_06_models_texture_list_2.inc"
+    white_jungle_sikake_06_models_texture_list_2_fields_0(white_jungle_sikake_06_models_texture_list_2_names)
+};
+
+Sint16 white_jungle_sikake_06_models_chunk_model_2_polygon_list[44] = {
+ASSET_white_jungle_sikake_06_models_chunk_model_2_polygon_list
+};
+
+CnkNormalStream10 white_jungle_sikake_06_models_vertex_list_2 = {
+ASSET_white_jungle_sikake_06_models_vertex_list_2
+};
+
+NJS_CNK_MODEL white_jungle_sikake_06_models_chunk_model_2 = {
+#include "assets/stg04D/white_jungle_sikake_06_models_chunk_model_2.inc"
+    white_jungle_sikake_06_models_chunk_model_2_fields_0((Sint32*)&white_jungle_sikake_06_models_vertex_list_2, white_jungle_sikake_06_models_chunk_model_2_polygon_list)
+};
+
+#include <common/model_render_info.h>
+#include <samt/sonic/uvcng.h>
+
+/* One frame and one strip of ten texture coordinates. */
+s16 white_jungle_sikake_06_models_signed_halfwords[] = {
+ASSET_white_jungle_sikake_06_models_signed_halfwords
+};
+
+UVCHANGEINFO white_jungle_sikake_06_models_uv_program = {
+#include "assets/stg04D/white_jungle_sikake_06_models_uv_program.inc"
+    white_jungle_sikake_06_models_uv_program_fields_0(NULL, white_jungle_sikake_06_models_signed_halfwords, NULL, NULL, NULL)
+};
+ModelRenderInfo white_jungle_dash_pad_cached_model = {
+#include "assets/stg04D/white_jungle_dash_pad_cached_model.inc"
+    white_jungle_dash_pad_cached_model_fields_0(&white_jungle_sikake_06_models_texture_list_1, NULL)
+};
+#include <samt/sonic/c_colli/ccl_info.h>
+
+CCL_INFO white_jungle_sikake_06_models_collision_shapes = {
+ASSET_white_jungle_sikake_06_models_collision_shapes
+};
+#endif

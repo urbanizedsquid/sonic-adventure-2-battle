@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x9f8d4",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x9f8d8",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "short_pyramid_2p_solid_motion_model_collision_shapes_01!.data:0x9f69c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_collision_shapes_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_solid_motion_model_collision_shapes_02!.data:0x9f78c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_collision_shapes_02"
+    },
+    {
+      "symbol": "pyramid_race_kd_door_fragment_scale!.data:0x9f87c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_9F87C"
+    },
+    {
+      "symbol": "pyramid_race_kd_door_fragment_spread!.data:0x9f880",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_9F880"
+    },
+    {
+      "symbol": "pyramid_race_kd_door_fragment_velocity!.data:0x9f884",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_9F884"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x9f8dc",
+      "format": "asset:f32",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_float_value_04"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x9f8e0",
+      "format": "asset:f32",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_float_value_05"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x9f8e4",
+      "format": "asset:f32",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_float_value_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_solid_motion_model_harmonic_term_values_01!.data:0x9f654",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_harmonic_term_values_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_solid_motion_model_harmonic_term_values_02!.data:0x9f66c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_harmonic_term_values_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_solid_motion_model_harmonic_term_values_03!.data:0x9f684",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_short_pyramid_2p_solid_motion_model_harmonic_term_values_03"
+    }
+  ]
+}

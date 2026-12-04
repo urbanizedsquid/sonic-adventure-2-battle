@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_fragment_collapse_mesh_materials!.data:0x66fa4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_fragment_collapse_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_fragment_collapse_mesh_materials_01!.data:0x66ff4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_fragment_collapse_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_object_meshes_positions!.data:0x65ce4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_short_deck_2p_object_meshes_positions"
+    },
+    {
+      "symbol": "short_deck_2p_object_meshes_uvs!.data:0x66b24",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_short_deck_2p_object_meshes_uvs"
+    },
+    {
+      "symbol": "short_deck_2p_object_meshes_vectors!.data:0x66404",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_short_deck_2p_object_meshes_vectors"
+    }
+  ]
+}

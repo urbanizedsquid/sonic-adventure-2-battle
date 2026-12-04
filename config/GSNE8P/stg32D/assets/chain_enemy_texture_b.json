@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_texture_bank_vertices!.data:0xb808c",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_chain_enemy_texture_bank_vertices"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_texture_bank_polygons!.data:0xb7d1c",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_meteor_herd_chain_enemy_texture_bank_polygons"
+    }
+  ]
+}

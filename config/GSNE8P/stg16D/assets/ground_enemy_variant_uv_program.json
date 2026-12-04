@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_ground_enemy_variant_uv_program_uv_program!.data:0xeaea0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_A2_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_wild_canyon_ground_enemy_variant_uv_program_uv_program"
+    },
+    {
+      "symbol": "wild_canyon_ground_enemy_variant_uv_program_motion_node_1_position_keys!.data:0xeadf4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_wild_canyon_ground_enemy_variant_uv_program_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "wild_canyon_ground_enemy_variant_uv_program_motion_node_3_position_keys!.data:0xeae14",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_wild_canyon_ground_enemy_variant_uv_program_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "groundEnemyVariantPolygonCommands!.data:0xea988",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_ground_enemy_variant_uv_program_signed_halfwords"
+    },
+    {
+      "symbol": "wild_canyon_ground_enemy_variant_uv_program_vertex_list!.data:0xeaaf8",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_wild_canyon_ground_enemy_variant_uv_program_vertex_list"
+    }
+  ]
+}

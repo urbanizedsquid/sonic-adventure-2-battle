@@ -1,0 +1,3 @@
+const NJS_POINT3 big_foot_grobo_particle_placement_points = {
+ASSET_big_foot_grobo_particle_placement_points
+};

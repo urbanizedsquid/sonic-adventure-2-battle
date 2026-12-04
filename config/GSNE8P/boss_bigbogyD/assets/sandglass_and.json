@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_sandglass_and_contact_settings_signed_words_1!.data:0x41e1c",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_sandglass_and_contact_settings_signed_words_1"
+    },
+    {
+      "symbol": "king_boom_boo_sandglass_and_contact_settings_signed_words_2!.data:0x41e20",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_sandglass_and_contact_settings_signed_words_2"
+    },
+    {
+      "symbol": "king_boom_boo_sandglass_and_contact_settings_signed_words_3!.data:0x41e24",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_sandglass_and_contact_settings_signed_words_3"
+    },
+    {
+      "symbol": "kingBoomBooSandglassCountdownScale!.data:0x41e28",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_41E28"
+    },
+    {
+      "symbol": "captureContactDirection!.data:0x41e30",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_captureContactDirection"
+    }
+  ]
+}

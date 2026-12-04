@@ -1,0 +1,169 @@
+#include "assets/stg10D/miu_mh001_surface_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "OBJECT/ef_crash3D.h"
+#include "samt/sonic/task.h"
+#include "samt/sonic/c_colli.h"
+
+char metal_harbor_miu128_mh001_label_1[13] __attribute__((aligned(4))) = "miu128_mh001";
+
+NJS_TEXNAME metal_harbor_miu_mh001_surface_models_texture_list_1_names[1] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_texture_list_1_names.inc"
+    { metal_harbor_miu_mh001_surface_models_texture_list_1_names_fields_0(metal_harbor_miu128_mh001_label_1) },
+};
+
+NJS_TEXLIST metal_harbor_miu_mh001_surface_models_texture_list_1 = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_texture_list_1.inc"
+    metal_harbor_miu_mh001_surface_models_texture_list_1_fields_0(metal_harbor_miu_mh001_surface_models_texture_list_1_names)
+};
+
+NJS_POINT3 metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_1_components[24] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_2_components[24] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_3_components[27] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor/miu_mh001_surface_models_geometry_model_1_vertex_arrays.inc"
+    miu_mh001_surface_models_geometry_model_1_vertex_arrays_fields_0(metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_1_components, metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_2_components, metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_materials[10] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_materials
+};
+
+Uint8 metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET metal_harbor_miu_mh001_surface_models_geometry_meshes_1[1] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_geometry_meshes_1.inc"
+    { metal_harbor_miu_mh001_surface_models_geometry_meshes_1_fields_0(metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_materials, metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_miu_mh001_surface_models_geometry_model_1 = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_geometry_model_1.inc"
+    metal_harbor_miu_mh001_surface_models_geometry_model_1_fields_0(metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays, NULL, metal_harbor_miu_mh001_surface_models_geometry_meshes_1, NULL)
+};
+
+NJS_TEXNAME metal_harbor_miu_mh001_surface_models_texture_list_2_names[1] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_texture_list_2_names.inc"
+    { metal_harbor_miu_mh001_surface_models_texture_list_2_names_fields_0(metal_harbor_miu128_mh001_label_1) },
+};
+
+NJS_TEXLIST metal_harbor_miu_mh001_surface_models_texture_list_2 = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_texture_list_2.inc"
+    metal_harbor_miu_mh001_surface_models_texture_list_2_fields_0(metal_harbor_miu_mh001_surface_models_texture_list_2_names)
+};
+
+NJS_POINT3 metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_1_components[14] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_2_components[14] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_3_components[16] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor/miu_mh001_surface_models_geometry_model_2_vertex_arrays.inc"
+    miu_mh001_surface_models_geometry_model_2_vertex_arrays_fields_0(metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_1_components, metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_2_components, metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_materials[10] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_materials
+};
+
+Uint8 metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET metal_harbor_miu_mh001_surface_models_geometry_meshes_2[1] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_geometry_meshes_2.inc"
+    { metal_harbor_miu_mh001_surface_models_geometry_meshes_2_fields_0(metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_materials, metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_miu_mh001_surface_models_geometry_model_2 = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_geometry_model_2.inc"
+    metal_harbor_miu_mh001_surface_models_geometry_model_2_fields_0(metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays, NULL, metal_harbor_miu_mh001_surface_models_geometry_meshes_2, NULL)
+};
+
+NJS_TEXNAME metal_harbor_miu_mh001_surface_models_texture_list_3_names[1] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_texture_list_3_names.inc"
+    { metal_harbor_miu_mh001_surface_models_texture_list_3_names_fields_0(metal_harbor_miu128_mh001_label_1) },
+};
+
+NJS_TEXLIST metal_harbor_miu_mh001_surface_models_texture_list_3 = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_texture_list_3.inc"
+    metal_harbor_miu_mh001_surface_models_texture_list_3_fields_0(metal_harbor_miu_mh001_surface_models_texture_list_3_names)
+};
+
+NJS_POINT3 metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_1_components[20] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_2_components[20] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_3_components[20] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_miu/mh001_surface_models_geometry_object_model_vertex_arrays.inc"
+    mh001_surface_models_geometry_object_model_vertex_arrays_fields_0(metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_1_components, metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_2_components, metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_materials[10] = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_materials
+};
+
+Uint8 metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET metal_harbor_miu_mh001_surface_models_geometry_meshes_3[1] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_geometry_meshes_3.inc"
+    { metal_harbor_miu_mh001_surface_models_geometry_meshes_3_fields_0(metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_materials, metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_miu_mh001_surface_models_geometry_object_model = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_geometry_object_model.inc"
+    metal_harbor_miu_mh001_surface_models_geometry_object_model_fields_0(metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays, NULL, metal_harbor_miu_mh001_surface_models_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT metal_harbor_miu_mh001_surface_models_geometry_object = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_geometry_object.inc"
+    metal_harbor_miu_mh001_surface_models_geometry_object_fields_0(&metal_harbor_miu_mh001_surface_models_geometry_object_model, NULL, NULL)
+};
+
+#include <MAIN/particle_textures_api.h>
+extern NJS_TEXLIST DustTextureList;
+
+NJS_TEXLIST *metal_harbor_miu_mh001_surface_models_texture_lists[6] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_texture_lists.inc"
+    metal_harbor_miu_mh001_surface_models_texture_lists_fields_0(&metal_harbor_miu_mh001_surface_models_texture_list_3, &metal_harbor_miu_mh001_surface_models_texture_list_1, &metal_harbor_miu_mh001_surface_models_texture_list_2, &al_fast_animated_particle_textures, &DustTextureList),
+};
+
+size_assert(ExplosionPiece_t, 0x20);
+size_assert(CCL_INFO, 0x30);
+
+ExplosionPiece_t metal_harbor_miu_mh001_surface_models_explosion_pieces[7] = {
+#include "assets/stg10D/metal_harbor_miu_mh001_surface_models_explosion_pieces.inc"
+metal_harbor_miu_mh001_surface_models_explosion_pieces_fields_0(&metal_harbor_miu_mh001_surface_models_texture_list_1, (NJS_CNK_MODEL *)&metal_harbor_miu_mh001_surface_models_geometry_model_1, &metal_harbor_miu_mh001_surface_models_texture_list_1, (NJS_CNK_MODEL *)&metal_harbor_miu_mh001_surface_models_geometry_model_1, &metal_harbor_miu_mh001_surface_models_texture_list_1, (NJS_CNK_MODEL *)&metal_harbor_miu_mh001_surface_models_geometry_model_1, &metal_harbor_miu_mh001_surface_models_texture_list_2, (NJS_CNK_MODEL *)&metal_harbor_miu_mh001_surface_models_geometry_model_2, &metal_harbor_miu_mh001_surface_models_texture_list_2, (NJS_CNK_MODEL *)&metal_harbor_miu_mh001_surface_models_geometry_model_2, &metal_harbor_miu_mh001_surface_models_texture_list_2, (NJS_CNK_MODEL *)&metal_harbor_miu_mh001_surface_models_geometry_model_2, &metal_harbor_miu_mh001_surface_models_texture_list_2, (NJS_CNK_MODEL *)&metal_harbor_miu_mh001_surface_models_geometry_model_2)
+};
+
+CCL_INFO metal_harbor_miu_mh001_surface_models_collision_shapes[2] = {
+ASSET_metal_harbor_miu_mh001_surface_models_collision_shapes
+};

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "ghost_enemy_collision_shapes!.data:0x120184",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_ghost_enemy_collision_shapes"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex2_name!.data:0x1202e4",
+      "format": "asset:u8:11",
+      "name": "ASSET_ghost_enemy_e_ghostex2_name"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex3_name!.data:0x1202f0",
+      "format": "asset:u8:11",
+      "name": "ASSET_ghost_enemy_e_ghostex3_name"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex_name!.data:0x1202d8",
+      "format": "asset:u8:10",
+      "name": "ASSET_ghost_enemy_e_ghostex_name"
+    },
+    {
+      "symbol": "ghost_enemy_man_tex_name!.data:0x1202fc",
+      "format": "asset:u8:7",
+      "name": "ASSET_ghost_enemy_man_tex_name"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_enemy_angle_keys!.data:0x120118",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_ghost_enemy_angle_keys"
+    }
+  ]
+}

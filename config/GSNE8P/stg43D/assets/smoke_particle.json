@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "BlackSmokeGeneratorName!.data:0x51a24",
+      "format": "asset:u8:24",
+      "name": "ASSET_BlackSmokeGeneratorName"
+    },
+    {
+      "symbol": "BrokenDownSmokeName!.data:0x51a44",
+      "format": "asset:u8:20",
+      "name": "ASSET_BrokenDownSmokeName"
+    }
+  ]
+}

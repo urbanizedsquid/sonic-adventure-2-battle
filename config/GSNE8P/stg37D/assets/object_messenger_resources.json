@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_signed_word_06!.data:0xcb3e0",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_06"
+    },
+    {
+      "symbol": "omochao_vectors_01!.data:0xcb3c8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_vectors_01"
+    },
+    {
+      "symbol": "omochao_vectors_02!.data:0xcb3d4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_vectors_02"
+    }
+  ]
+}

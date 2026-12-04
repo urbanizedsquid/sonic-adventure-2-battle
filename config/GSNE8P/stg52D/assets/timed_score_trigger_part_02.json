@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_timed_score_table_and_active_flag_signed_byte!.data:0x1a8bee",
+      "format": "asset:s8",
+      "name": "ASSET_short_city_2p_timed_score_table_and_active_flag_signed_byte"
+    },
+    {
+      "symbol": "shortcity_2p_timed_score_trigger_halfwords!.data:0x1a8bd8",
+      "format": "asset:s16:11",
+      "name": "ASSET_lbl_52_data_1A8BD8"
+    }
+  ]
+}

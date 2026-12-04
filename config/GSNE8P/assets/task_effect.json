@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "pathTriggerTaskName!.sdata2:0x803aef08",
+      "format": "asset:u8:5",
+      "name": "ASSET_pathTriggerTaskName"
+    }
+  ]
+}

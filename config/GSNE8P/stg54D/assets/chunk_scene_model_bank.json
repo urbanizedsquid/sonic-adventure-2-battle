@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_model_bank_02_model_polygons!.data:0x17249c",
+      "format": "asset:Sint16:79",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_model_bank_02_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_model_bank_01_vertices!.data:0x1722d8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_model_bank_01_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_model_bank_02_vertices!.data:0x17253c",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_model_bank_02_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_model_bank_03_model_polygons!.data:0x172700",
+      "format": "asset:Sint16:873",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_model_bank_03_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_model_bank_03_vertices!.data:0x172dd4",
+      "format": "asset:CnkNormalStream101",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_model_bank_03_vertices"
+    }
+  ]
+}

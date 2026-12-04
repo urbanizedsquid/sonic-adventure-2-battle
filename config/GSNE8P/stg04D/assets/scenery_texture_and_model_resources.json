@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_scenery_texture_and_model_resources_uvattribute_program_102_be0_records!.data:0x78a40",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_white_jungle_scenery_texture_and_model_resources_uvattribute_program_records"
+    },
+    {
+      "symbol": "white_jungle_scenery_texture_and_model_resources_signed_halfwords!.data:0x78934",
+      "format": "asset:s16:52",
+      "name": "ASSET_white_jungle_scenery_texture_and_model_resources_signed_halfwords"
+    },
+    {
+      "symbol": "MobileLandChildMeshset0Indices!.data:0x794c0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_5"
+    },
+    {
+      "symbol": "MobileLandChildModelMaterials!.data:0x794ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_ninja_materials_copy_2"
+    },
+    {
+      "symbol": "MobileLandChildModelPositions!.data:0x79528",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_points_copy_2"
+    },
+    {
+      "symbol": "MobileLandChildMeshset0Texcoords!.data:0x794e0",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_5"
+    },
+    {
+      "symbol": "MobileLandChildModelNormals!.data:0x79588",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_vectors_copy_2"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset0Indices!.data:0x78fd4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_1"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset1Indices!.data:0x79048",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_2"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset2Indices!.data:0x79054",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_3"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset3Indices!.data:0x79070",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_4"
+    },
+    {
+      "symbol": "MobileLandTemplateModelMaterials!.data:0x78f84",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_ninja_materials_copy_1"
+    },
+    {
+      "symbol": "MobileLandTemplateModelPositions!.data:0x791dc",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_points_copy_1"
+    },
+    {
+      "symbol": "shared_scenery_texture_and_model_resources_signed_halfwords!.data:0x78ae4",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_signed_halfwords"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset0Texcoords!.data:0x7907c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_1"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset1Texcoords!.data:0x79134",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_2"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset2Texcoords!.data:0x79144",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_3"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset3Texcoords!.data:0x7916c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_4"
+    },
+    {
+      "symbol": "MobileLandTemplateModelNormals!.data:0x79314",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_vectors_copy_1"
+    },
+    {
+      "symbol": "white_jungle_model_animation_static_model_vertex_list!.data:0x78cc0",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_lbl_4_data_78CC0"
+    },
+    {
+      "symbol": "white_jungle_scenery_texture_and_model_resources_cnk_diffuse_stream8_records!.data:0x7899c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_white_jungle_scenery_texture_and_model_resources_cnk_diffuse_stream8_records"
+    }
+  ]
+}

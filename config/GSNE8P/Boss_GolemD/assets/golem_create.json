@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "golemPlayerSpawnZ!.rodata:0x81c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_rodata_81C"
+    },
+    {
+      "symbol": "golemInitialHealth!.rodata:0x820",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_rodata_820"
+    },
+    {
+      "symbol": "golemBossGravity!.rodata:0x818",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_rodata_818"
+    },
+    {
+      "symbol": "egg_golem_golem_create_collision_shapes_1!.rodata:0x720",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_golem_create_collision_shapes_1"
+    },
+    {
+      "symbol": "egg_golem_golem_create_collision_shapes_2!.rodata:0x750",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_golem_create_collision_shapes_2"
+    },
+    {
+      "symbol": "egg_golem_golem_create_collision_shapes_3!.rodata:0x780",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_golem_create_collision_shapes_3"
+    },
+    {
+      "symbol": "egg_golem_golem_create_collision_shapes_4!.rodata:0x7b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_egg_golem_golem_create_collision_shapes_4"
+    },
+    {
+      "symbol": "egg_golem_golem_create_float_one!.rodata:0x814",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_float_one"
+    },
+    {
+      "symbol": "egg_golem_golem_create_float_two!.rodata:0x824",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_float_two"
+    },
+    {
+      "symbol": "golemBossZero!.rodata:0x810",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_rodata_810"
+    }
+  ]
+}

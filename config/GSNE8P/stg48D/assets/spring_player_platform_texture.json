@@ -1,0 +1,209 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_0!.data:0x148308",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_0"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_1!.data:0x14830c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_1"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_4!.data:0x148310",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_4"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_5!.data:0x148314",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_5"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_7!.data:0x148318",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_7"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_6!.data:0x14831c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_6"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_8!.data:0x148320",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_8"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_12!.data:0x148324",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_12"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_15!.data:0x148328",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_15"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_16!.data:0x14832c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_16"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_14!.data:0x148330",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_14"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_13!.data:0x148334",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_13"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_01_opaque_materials!.data:0x146b90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_01_opaque_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_01_opaque_materials_01!.data:0x146be0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_01_opaque_materials_01"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_02_opaque_display_list!.data:0x146f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_02_opaque_display_list"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_02_opaque_materials!.data:0x146edc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_02_opaque_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_02_vertex_normals!.data:0x146e24",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_02_vertex_normals"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_02_vertex_positions!.data:0x146ddc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_02_vertex_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_02_vertex_uvs!.data:0x146e6c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_02_vertex_uvs"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_materials!.data:0x147c2c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_materials_01!.data:0x147c7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_materials_01"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_materials_02!.data:0x147c84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_materials_02"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_materials_03!.data:0x147c8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_materials_03"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_materials_04!.data:0x147c94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_materials_04"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_04_materials!.data:0x14818c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_04_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_04_normals!.data:0x148248",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_04_normals"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_04_positions!.data:0x1481e8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_04_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_04_face_indices!.data:0x1481a0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_48_data_1481A0"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_01_opaque_display_list!.data:0x146c00",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_01_opaque_display_list"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_01_opaque_display_list_01!.data:0x146d00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_01_opaque_display_list_01"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_01_vertex_normals!.data:0x1468e8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_01_vertex_normals"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_01_vertex_positions!.data:0x1467b0",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_01_vertex_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_01_vertex_uvs!.data:0x146a20",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_01_vertex_uvs"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_display_list!.data:0x147ca0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_display_list"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_display_list_01!.data:0x147de0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_display_list_01"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_display_list_02!.data:0x147f40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_display_list_02"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_display_list_03!.data:0x147f60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_display_list_03"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_opaque_display_list_04!.data:0x147fa0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_opaque_display_list_04"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_vertex_normals!.data:0x1473f4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_vertex_normals"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_vertex_positions!.data:0x146fec",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_vertex_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_spring_platform_model_03_vertex_uvs!.data:0x1477fc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_hidden_base_2p_spring_platform_model_03_vertex_uvs"
+    }
+  ]
+}

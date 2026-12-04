@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_radius_child_geometry_01_opaque_mesh_sets_mesh_materials!.data:0x1897c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_radius_child_geometry_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_radius_child_geometry_01_opaque_mesh_sets_mesh_materials_01!.data:0x189cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_radius_child_geometry_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_radius_child_geometry_01_vertex_arrays_colors_01!.data:0x188fc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_deck_2p_radius_child_geometry_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_radius_child_geometry_01_vertex_arrays_positions!.data:0x1889c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_deck_2p_radius_child_geometry_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_radius_child_geometry_01_vertex_arrays_uvs_02!.data:0x1891c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_deck_2p_radius_child_geometry_01_vertex_arrays_uvs_02"
+    }
+  ]
+}

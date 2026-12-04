@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_collision_shapes!.data:0x66ddc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_collision_shapes"
+    },
+    {
+      "symbol": "wild_canyon_2p_spring_return_scale!.data:0x66e0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_66E0C"
+    },
+    {
+      "symbol": "wild_canyon_2p_spring_launch_speed!.data:0x66e10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_66E10"
+    },
+    {
+      "symbol": "wild_canyon_2p_spring_damping_scale!.data:0x66e14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_66E14"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_materials_01!.data:0x663a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_materials_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_materials_02!.data:0x663f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_materials_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_materials_03!.data:0x66400",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_materials_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_materials_04!.data:0x66b74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_materials_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_materials_05!.data:0x66bc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_materials_05"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_materials_06!.data:0x66bcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_materials_06"
+    },
+    {
+      "symbol": "wild_canyon_2p_sikake_platform_and_chunk_models_model_01_polygons!.data:0x66e3c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_wild_canyon_2p_sikake_platform_and_chunk_models_model_01_polygons"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list!.data:0x66420",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list_01!.data:0x664e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list_02!.data:0x66540",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list_03!.data:0x66580",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_02_opaque_mesh_sets_display_list!.data:0x66be0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_02_opaque_mesh_sets_display_list_01!.data:0x66d00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_02_opaque_mesh_sets_display_list_02!.data:0x66d60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_positions!.data:0x66664",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_positions"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x661a0",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_uvs_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_uvs_02!.data:0x669f4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_uvs_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_speed_booster_ginja_models_vectors!.data:0x6682c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_wild_canyon_2p_speed_booster_ginja_models_vectors"
+    }
+  ]
+}

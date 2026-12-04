@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "Mission2pCameraFlareFloatConstant_01!.rodata:0x8c0",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pCameraFlareFloatConstant_01"
+    },
+    {
+      "symbol": "Mission2pCameraFlareFloatConstant_02!.rodata:0x8c4",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pCameraFlareFloatConstant_02"
+    },
+    {
+      "symbol": "Mission2pCameraFlareVectors!.rodata:0x8b4",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_Mission2pCameraFlareVectors"
+    },
+    {
+      "symbol": "Mission2pDashPadDepthLimit!.rodata:0x8b0",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pDashPadDepthLimit"
+    },
+    {
+      "symbol": "Mission2pCameraFlareFloatValues!.rodata:0x8c8",
+      "format": "asset:float:2",
+      "name": "ASSET_Mission2pCameraFlareFloatValues"
+    }
+  ]
+}

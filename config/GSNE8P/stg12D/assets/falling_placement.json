@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_falling_placement_aligned_scalar_records!.rodata:0x11e8",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_weapons_bed_falling_placement_aligned_scalar_records"
+    },
+    {
+      "symbol": "weapons_bed_falling_placement_collision_shapes!.data:0x95fc4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_weapons_bed_falling_placement_collision_shapes"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+#include "assets/stg21D/spring_platform_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+extern char sand_ocean_sikake_02_128_label_5[14];
+extern char sand_ocean_sikake_03_64_label_4[13];
+extern char sand_ocean_sikake_06_64_label_3[13];
+extern char sand_ocean_sikake_11_64_label_3[13];
+extern char sand_ocean_sikake_17_64_label_3[13];
+extern char sand_ocean_sikake_21_128_label_3[14];
+extern NJS_TEXNAME sand_ocean_spring_platform_models_texture_names[6];
+#include <common/spring_player_platform.h>
+extern NJS_POINT3 sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components[26];
+extern NJS_VECTOR sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components[26];
+extern NJS_TEX sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components[76];
+extern GJS_ARRAY sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_1_2_materials[2];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_1_1_display_list[256];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_1_2_display_list[96];
+extern GJS_MESHSET sand_ocean_spring_platform_models_geometry_meshes_1[2];
+extern GJS_MODEL sand_ocean_spring_platform_models_geometry_object_1_model;
+extern GJS_OBJECT sand_ocean_spring_platform_models_geometry_object_1;
+extern NJS_POINT3 sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components[6];
+extern NJS_VECTOR sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components[6];
+extern NJS_TEX sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components[12];
+extern GJS_ARRAY sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_2_1_materials[10];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_2_1_display_list[64];
+extern GJS_MESHSET sand_ocean_spring_platform_models_geometry_meshes_2[1];
+extern GJS_MODEL sand_ocean_spring_platform_models_geometry_object_2_model;
+extern GJS_OBJECT sand_ocean_spring_platform_models_geometry_object_2;
+extern NJS_POINT3 sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_1_components[86];
+extern NJS_VECTOR sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_2_components[86];
+extern NJS_TEX sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_3_components[252];
+extern GJS_ARRAY sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_1_materials[10];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_2_materials[1];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_3_materials[1];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_4_materials[1];
+extern GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_5_materials[1];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_1_display_list[320];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_2_display_list[352];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_3_display_list[32];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_4_display_list[64];
+extern Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_5_display_list[320];
+extern GJS_MESHSET sand_ocean_spring_platform_models_geometry_meshes_3[5];
+extern GJS_MODEL sand_ocean_spring_platform_models_geometry_model_3;
+
+extern NJS_MATERIAL sand_ocean_spring_platform_models_ninja_materials[1];
+extern Sint16 sand_ocean_spring_platform_models_model_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 sand_ocean_spring_platform_models_model_meshes[1];
+extern NJS_POINT3 sand_ocean_spring_platform_models_model_points[8];
+extern NJS_VECTOR sand_ocean_spring_platform_models_model_normals[8];
+extern NJS_MODEL sand_ocean_spring_platform_models_model;
+
+char sand_ocean_sikake_02_128_label_5[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char sand_ocean_sikake_03_64_label_4[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+char sand_ocean_sikake_06_64_label_3[13] __attribute__((aligned(4))) = "sikake_06_64";
+
+char sand_ocean_sikake_11_64_label_3[13] __attribute__((aligned(4))) = "sikake_11_64";
+
+char sand_ocean_sikake_17_64_label_3[13] __attribute__((aligned(4))) = "sikake_17_64";
+
+char sand_ocean_sikake_21_128_label_3[14] __attribute__((aligned(4))) = "sikake_21_128";
+
+NJS_TEXNAME sand_ocean_spring_platform_models_texture_names[6] = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_texture_names.inc"
+    { sand_ocean_spring_platform_models_texture_names_fields_0(sand_ocean_sikake_02_128_label_5) },
+    { sand_ocean_spring_platform_models_texture_names_fields_1(sand_ocean_sikake_03_64_label_4) },
+    { sand_ocean_spring_platform_models_texture_names_fields_2(sand_ocean_sikake_06_64_label_3) },
+    { sand_ocean_spring_platform_models_texture_names_fields_3(sand_ocean_sikake_11_64_label_3) },
+    { sand_ocean_spring_platform_models_texture_names_fields_4(sand_ocean_sikake_17_64_label_3) },
+    { sand_ocean_spring_platform_models_texture_names_fields_5(sand_ocean_sikake_21_128_label_3) },
+};
+
+NJS_TEXLIST spring_player_platform_texture_list = {
+#include "assets/stg21D/spring_player_platform_texture_list.inc"
+    spring_player_platform_texture_list_fields_0(sand_ocean_spring_platform_models_texture_names)
+};
+
+NJS_POINT3 sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components[26] = {
+ASSET_sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components[26] = {
+ASSET_sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components[76] = {
+ASSET_sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean_spring/platform_models_geometry_object_1_model_vertex_arrays.inc"
+    platform_models_geometry_object_1_model_vertex_arrays_fields_0(sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components, sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components, sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_1_1_materials[10] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_1_2_materials[2] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_2_materials
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_1_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_1_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET sand_ocean_spring_platform_models_geometry_meshes_1[2] = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_meshes_1.inc"
+    { sand_ocean_spring_platform_models_geometry_meshes_1_fields_0(sand_ocean_spring_platform_models_geometry_meshes_1_1_materials, sand_ocean_spring_platform_models_geometry_meshes_1_1_display_list) },
+    { sand_ocean_spring_platform_models_geometry_meshes_1_fields_1(sand_ocean_spring_platform_models_geometry_meshes_1_2_materials, sand_ocean_spring_platform_models_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_spring_platform_models_geometry_object_1_model = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_object_1_model.inc"
+    sand_ocean_spring_platform_models_geometry_object_1_model_fields_0(sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays, NULL, sand_ocean_spring_platform_models_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT sand_ocean_spring_platform_models_geometry_object_1 = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_object_1.inc"
+    sand_ocean_spring_platform_models_geometry_object_1_fields_0(&sand_ocean_spring_platform_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components[6] = {
+ASSET_sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components[6] = {
+ASSET_sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components[12] = {
+ASSET_sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean_spring/platform_models_geometry_object_2_model_vertex_arrays.inc"
+    platform_models_geometry_object_2_model_vertex_arrays_fields_0(sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components, sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components, sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_2_1_materials[10] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_2_1_materials
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET sand_ocean_spring_platform_models_geometry_meshes_2[1] = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_meshes_2.inc"
+    { sand_ocean_spring_platform_models_geometry_meshes_2_fields_0(sand_ocean_spring_platform_models_geometry_meshes_2_1_materials, sand_ocean_spring_platform_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_spring_platform_models_geometry_object_2_model = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_object_2_model.inc"
+    sand_ocean_spring_platform_models_geometry_object_2_model_fields_0(sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays, NULL, sand_ocean_spring_platform_models_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT sand_ocean_spring_platform_models_geometry_object_2 = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_object_2.inc"
+    sand_ocean_spring_platform_models_geometry_object_2_fields_0(&sand_ocean_spring_platform_models_geometry_object_2_model, &sand_ocean_spring_platform_models_geometry_object_1, NULL)
+};
+
+NJS_POINT3 sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_1_components[86] = {
+ASSET_sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_1_components
+};
+
+NJS_VECTOR sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_2_components[86] = {
+ASSET_sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_3_components[252] = {
+ASSET_sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_spring_platform_models_geometry_model_3_vertex_arrays.inc"
+    ocean_spring_platform_models_geometry_model_3_vertex_arrays_fields_0(sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_1_components, sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_2_components, sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_1_materials[10] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_1_materials
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_2_materials[1] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_2_materials
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_3_materials[1] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_3_materials
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_4_materials[1] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_4_materials
+};
+
+GJS_MATERIAL sand_ocean_spring_platform_models_geometry_meshes_3_5_materials[1] = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_5_materials
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_1_display_list
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_2_display_list[352] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_2_display_list
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_3_display_list
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_4_display_list
+};
+
+Uint8 sand_ocean_spring_platform_models_geometry_meshes_3_5_display_list[320] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_5_display_list
+};
+
+GJS_MESHSET sand_ocean_spring_platform_models_geometry_meshes_3[5] = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_meshes_3.inc"
+    { sand_ocean_spring_platform_models_geometry_meshes_3_fields_0(sand_ocean_spring_platform_models_geometry_meshes_3_1_materials, sand_ocean_spring_platform_models_geometry_meshes_3_1_display_list) },
+    { sand_ocean_spring_platform_models_geometry_meshes_3_fields_1(sand_ocean_spring_platform_models_geometry_meshes_3_2_materials, sand_ocean_spring_platform_models_geometry_meshes_3_2_display_list) },
+    { sand_ocean_spring_platform_models_geometry_meshes_3_fields_2(sand_ocean_spring_platform_models_geometry_meshes_3_3_materials, sand_ocean_spring_platform_models_geometry_meshes_3_3_display_list) },
+    { sand_ocean_spring_platform_models_geometry_meshes_3_fields_3(sand_ocean_spring_platform_models_geometry_meshes_3_4_materials, sand_ocean_spring_platform_models_geometry_meshes_3_4_display_list) },
+    { sand_ocean_spring_platform_models_geometry_meshes_3_fields_4(sand_ocean_spring_platform_models_geometry_meshes_3_5_materials, sand_ocean_spring_platform_models_geometry_meshes_3_5_display_list) },
+};
+
+GJS_MODEL sand_ocean_spring_platform_models_geometry_model_3 = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_geometry_model_3.inc"
+    sand_ocean_spring_platform_models_geometry_model_3_fields_0(sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays, NULL, sand_ocean_spring_platform_models_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT spring_player_platform_object_01 = {
+#include "assets/stg21D/spring_player_platform_object_01.inc"
+    spring_player_platform_object_01_fields_0(&sand_ocean_spring_platform_models_geometry_model_3, &sand_ocean_spring_platform_models_geometry_object_2, NULL)
+};
+
+NJS_MATERIAL sand_ocean_spring_platform_models_ninja_materials[1] = {
+ASSET_sand_ocean_spring_platform_models_ninja_materials
+};
+
+Sint16 sand_ocean_spring_platform_models_model_meshes_1_indices[24] = {
+ASSET_sand_ocean_spring_platform_models_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sand_ocean_spring_platform_models_model_meshes[1] = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_model_meshes.inc"
+    { sand_ocean_spring_platform_models_model_meshes_fields_0(sand_ocean_spring_platform_models_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sand_ocean_spring_platform_models_model_points[8] = {
+ASSET_sand_ocean_spring_platform_models_model_points
+};
+
+NJS_VECTOR sand_ocean_spring_platform_models_model_normals[8] = {
+ASSET_sand_ocean_spring_platform_models_model_normals
+};
+
+NJS_MODEL sand_ocean_spring_platform_models_model = {
+#include "assets/stg21D/sand_ocean_spring_platform_models_model.inc"
+    sand_ocean_spring_platform_models_model_fields_0(sand_ocean_spring_platform_models_model_points, sand_ocean_spring_platform_models_model_normals, (NJS_MESHSET*)&sand_ocean_spring_platform_models_model_meshes, sand_ocean_spring_platform_models_ninja_materials)
+};
+
+NJS_OBJECT spring_player_platform_object_02 = {
+#include "assets/stg21D/spring_player_platform_object_02.inc"
+    spring_player_platform_object_02_fields_0(&sand_ocean_spring_platform_models_model, NULL, NULL)
+};
+
+#include "assets/stg21D/spring_player_platfor.inc"
+
+#define iron_gate_spring_player_platform_controls_texture_list_table sand_ocean_spring_player_platform_controls_texture_list_table
+#include "src/OBJECT/shared/assets/platform/launchers/spring_player_platform_controls.inc"
+
+#include "src/OBJECT/shared/assets/platform/launchers/spring_platform_render_records.inc"
+#include "src/STAGE/shared/assets/platform/launchers/spring_platform_collision.inc"
+
+f32 spring_player_platform_max_vertical_speed =
+ASSET_spring_player_platform_max_vertical_speed
+;
+f32 spring_player_platform_vertical_acceleration_scale =
+ASSET_spring_player_platform_vertical_acceleration_scale
+;

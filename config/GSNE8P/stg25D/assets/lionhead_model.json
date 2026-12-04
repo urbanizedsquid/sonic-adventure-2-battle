@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_lionhead_model_geometry_materials!.data:0x93538",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_death_chamber_lionhead_model_geometry_materials"
+    },
+    {
+      "symbol": "death_chamber_lion_head_parameter!.data:0x9378c",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_lion_head_parameter"
+    },
+    {
+      "symbol": "death_chamber_lionhead_model_collision_shapes!.data:0x936fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_death_chamber_lionhead_model_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_lionhead_model_geometry_meshes_1_display_list!.data:0x935a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_death_chamber_lionhead_model_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_lionhead_model_points!.data:0x931e8",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_death_chamber_lionhead_model_points"
+    },
+    {
+      "symbol": "death_chamber_lionhead_model_textures!.data:0x933c8",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_death_chamber_lionhead_model_textures"
+    },
+    {
+      "symbol": "death_chamber_lionhead_model_vertex_arrays_2_components!.data:0x93350",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_death_chamber_lionhead_model_vertex_arrays_2_components"
+    }
+  ]
+}

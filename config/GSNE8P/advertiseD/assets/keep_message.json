@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "keepMessageBackgroundColor!.data:0x20b700",
+      "format": "asset:u32",
+      "name": "ASSET_keepMessageBackgroundColor"
+    },
+    {
+      "symbol": "keepMessageTaskName!.data:0x20b704",
+      "format": "asset:u8:12",
+      "name": "ASSET_keepMessageTaskName"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_ground_enemy_uvprogram!.data:0xb2824",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_ground_enemy_uvprogram"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_vector_keys_01!.data:0xb2758",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_vector_keys_02!.data:0xb2778",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_vector_keys_03!.data:0xb2798",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_vector_keys_03"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_01_vertices!.data:0xb153c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_02_vertices!.data:0xb1968",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_03_model_polygons!.data:0xb1c04",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_03_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_03_vertices!.data:0xb1d9c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_03_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_04_vertices!.data:0xb2110",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_04_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_textured_ground_enemy_chunk_model_01_polygon_commands!.data:0xb22ec",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_lbl_50_data_B22EC"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_vertices!.data:0xb245c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_vertices"
+    }
+  ]
+}

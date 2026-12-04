@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_01_02_models_points_copy!.data:0x34bd8",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_shared_sikake_01_02_models_points_copy"
+    },
+    {
+      "symbol": "shared_sikake_01_02_models_vectors_copy!.data:0x34ddc",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_shared_sikake_01_02_models_vectors_copy"
+    }
+  ]
+}

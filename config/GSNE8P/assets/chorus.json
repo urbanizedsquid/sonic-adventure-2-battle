@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "rsmpTab12khz!.data:0x801d1130",
+      "format": "asset:f32:512",
+      "name": "ASSET_rsmpTab12khz"
+    }
+  ]
+}

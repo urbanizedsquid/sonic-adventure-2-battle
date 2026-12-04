@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ParticleChainSize!.rodata:0x15b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_rodata_15B8"
+    },
+    {
+      "symbol": "ParticleChainOpacity!.rodata:0x15bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_rodata_15BC"
+    }
+  ]
+}

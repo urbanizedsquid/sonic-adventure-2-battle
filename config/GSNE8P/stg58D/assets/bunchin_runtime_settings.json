@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "BunchinBounceDamping!.data:0x27844",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0x2784c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0x278dc",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0x278e4",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0x278e0",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0x27840",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0x2783c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0x278ec",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinPulseStep!.data:0x278f0",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinPulseStep"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0x27838",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0x27848",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0x278e8",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    }
+  ]
+}

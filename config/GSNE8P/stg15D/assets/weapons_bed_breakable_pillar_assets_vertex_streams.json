@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_vertex_arrays_2_components!.data:0x26e5c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_chunk_model_1_polygon_list!.data:0x27010",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_chunk_model_2_polygon_list!.data:0x27170",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_geometry_meshes_1_display_list!.data:0x26f40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_geometry_meshes_2_display_list!.data:0x26f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_vertex_list_1!.data:0x27098",
+      "format": "asset:Fields_R_u32_u32_A10_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_vertex_list_2!.data:0x271e0",
+      "format": "asset:Fields_R_u32_u32_A9_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_vertex_list_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_geometry_materials_1!.data:0x26edc",
+      "format": "asset:Fields_R_u8_Z3_u32_E:10",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_points!.data:0x26dfc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_points"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_pillar_assets_textures!.data:0x26e7c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_pillar_assets_textures"
+    }
+  ]
+}

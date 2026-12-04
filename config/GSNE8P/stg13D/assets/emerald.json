@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_emerald_parameters!.rodata:0xc38",
+      "format": "asset:float:2",
+      "name": "ASSET_city_escape_emerald_parameters"
+    }
+  ]
+}

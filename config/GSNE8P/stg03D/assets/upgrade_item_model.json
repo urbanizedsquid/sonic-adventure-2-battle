@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "shared_upgrade_item_model_signed_halfwords_7!.data:0xf19cc",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_shared_upgrade_item_model_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_upgrade_item_model_cnk_normal_stream80_records_3!.data:0xf1efc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_shared_upgrade_item_model_cnk_normal_stream80_records_3"
+    },
+    {
+      "symbol": "shared_upgrade_item_model_signed_halfwords_8!.data:0xf26c4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_shared_upgrade_item_model_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_upgrade_item_model_cnk_normal_stream4_records_3!.data:0xf26f8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_shared_upgrade_item_model_cnk_normal_stream4_records_3"
+    },
+    {
+      "symbol": "shared_upgrade_item_model_signed_halfwords_9!.data:0xf27a0",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_shared_upgrade_item_model_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_upgrade_item_model_cnk_normal_stream30_records_3!.data:0xf287c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_shared_upgrade_item_model_cnk_normal_stream30_records_3"
+    }
+  ]
+}

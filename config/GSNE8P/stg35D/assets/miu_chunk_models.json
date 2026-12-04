@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_collision_shapes!.data:0x734f4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_float_value!.data:0x73528",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_float_value"
+    },
+    {
+      "symbol": "cannons_core_eggman_object_laststep_exec_sound_volume!.data:0x734f0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_35_data_734F0"
+    },
+    {
+      "symbol": "cannonscoreeggman_moving_object_word_values!.data:0x73524",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_35_data_73524"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_01_model_polygon_commands!.data:0x71c54",
+      "format": "asset:Sint16:244",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_vertex_commands_01!.data:0x71e3c",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_02_model_polygon_commands!.data:0x72198",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_vertex_commands_02!.data:0x722e8",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_03_model_polygon_commands!.data:0x72504",
+      "format": "asset:Sint16:244",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_vertex_commands_03!.data:0x726ec",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_model_04_polygon_commands!.data:0x72a48",
+      "format": "asset:Sint16:414",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_vertex_commands_04!.data:0x72d84",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_ninja_materials!.data:0x73278",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_ninja_materials"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_04_model_mesh_sets_polygon_indices!.data:0x7328c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_04_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_points!.data:0x73308",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_points"
+    },
+    {
+      "symbol": "cannons_core_eggman_miu_chunk_models_vectors!.data:0x733c8",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_cannons_core_eggman_miu_chunk_models_vectors"
+    }
+  ]
+}

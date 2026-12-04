@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xfd55c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xfd584",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xfd588",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xfd58c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xfd590",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_float_keys_6!.data:0xfd4e0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_float_keys_6"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_float_keys_7!.data:0xfd500",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_float_keys_7"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_model_meshes_1_indices!.data:0xfcdc0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_model_meshes_1_indices"
+    },
+    {
+      "symbol": "family_points_01!.data:0xfd560",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xfd56c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xfd578",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_angle_keys_1!.data:0xfd084",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_angle_keys_1"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_angle_keys_2!.data:0xfd134",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_angle_keys_2"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_angle_keys_3!.data:0xfd214",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_angle_keys_3"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_angle_keys_4!.data:0xfd2f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_angle_keys_4"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_angle_keys_5!.data:0xfd3d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_angle_keys_5"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_float_keys_1!.data:0xfd024",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_float_keys_1"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_float_keys_2!.data:0xfd0c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_float_keys_2"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_float_keys_3!.data:0xfd1a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_float_keys_3"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_float_keys_4!.data:0xfd284",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_float_keys_4"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_float_keys_5!.data:0xfd364",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_float_keys_5"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_points!.data:0xfce2c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_points"
+    },
+    {
+      "symbol": "crazy_gadget_f004_basic_model_and_motions_vectors!.data:0xfcef8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_crazy_gadget_f004_basic_model_and_motions_vectors"
+    }
+  ]
+}

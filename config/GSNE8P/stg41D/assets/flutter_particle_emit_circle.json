@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "WildCanyon2pSceneVectors_01!.rodata:0x6d8",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_WildCanyon2pSceneVectors_01"
+    },
+    {
+      "symbol": "WildCanyon2pSceneVectors_02!.rodata:0x6e4",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_WildCanyon2pSceneVectors_02"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_attachment_models_uv_keyframes!.data:0x11d354",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_A2_s16_E_R_s16_s16_A1_A7_A2_s16_E_R_s16_s16_A1_A7_A2_s16_E_E",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_attachment_models_uv_keyframes"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_attachment_models_motion_node_1_position_keys!.data:0x11d2a8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_attachment_models_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_attachment_models_motion_node_2_position_keys!.data:0x11d2c8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_attachment_models_motion_node_2_position_keys"
+    }
+  ]
+}

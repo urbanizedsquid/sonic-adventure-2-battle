@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "DashPadDefaultSpeed!.rodata:0x874",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_15_rodata_874"
+    },
+    {
+      "symbol": "weapons_bed_2p_object_kasoku_float_zero!.rodata:0x870",
+      "format": "asset:f32",
+      "name": "ASSET_weapons_bed_2p_object_kasoku_float_zero"
+    },
+    {
+      "symbol": "DashPadDepthLimit!.rodata:0x860",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_15_rodata_860"
+    },
+    {
+      "symbol": "weapons_bed_2p_dash_pad_scale_constants!.rodata:0x878",
+      "format": "asset:float:2",
+      "name": "ASSET_weapons_bed_2p_dash_pad_scale_constants"
+    }
+  ]
+}

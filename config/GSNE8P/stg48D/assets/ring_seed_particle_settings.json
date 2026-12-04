@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "RingSeedBounce!.data:0x100874",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x100870",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x100878",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    }
+  ]
+}

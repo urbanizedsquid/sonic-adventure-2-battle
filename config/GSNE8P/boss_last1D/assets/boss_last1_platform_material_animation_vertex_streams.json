@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_18_materials!.data:0xb0acc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_boss_last1_scene_18_materials"
+    },
+    {
+      "symbol": "boss_last1_scene_model_03_normals!.data:0xb0ba8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_boss_last1_scene_model_03_normals"
+    },
+    {
+      "symbol": "boss_last1_scene_model_03_positions!.data:0xb0b48",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_boss_last1_scene_model_03_positions"
+    },
+    {
+      "symbol": "boss_last1_scene_model_03_mesh_sets_polygon_indices!.data:0xb0ae0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_boss_last1_scene_model_03_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "boss_last1_scene_uvs_05!.data:0xb0b00",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_boss_last1_scene_uvs_05"
+    },
+    {
+      "symbol": "boss_last1_scene_17_materials!.data:0xb05a4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_boss_last1_scene_17_materials"
+    },
+    {
+      "symbol": "boss_last1_scene_model_02_normals!.data:0xb0934",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_boss_last1_scene_model_02_normals"
+    },
+    {
+      "symbol": "boss_last1_scene_model_02_positions!.data:0xb07fc",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_boss_last1_scene_model_02_positions"
+    },
+    {
+      "symbol": "boss_last1_scene_model_02_face_indices_01!.data:0xb05f4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_86_data_B05F4"
+    },
+    {
+      "symbol": "boss_last1_scene_model_02_face_indices_02!.data:0xb0668",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_86_data_B0668"
+    },
+    {
+      "symbol": "boss_last1_scene_model_02_face_indices_03!.data:0xb0674",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_86_data_B0674"
+    },
+    {
+      "symbol": "boss_last1_scene_model_02_face_indices_04!.data:0xb0690",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_86_data_B0690"
+    },
+    {
+      "symbol": "boss_last1_scene_uvs_01!.data:0xb069c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_boss_last1_scene_uvs_01"
+    },
+    {
+      "symbol": "boss_last1_scene_uvs_02!.data:0xb0754",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_boss_last1_scene_uvs_02"
+    },
+    {
+      "symbol": "boss_last1_scene_uvs_03!.data:0xb0764",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_boss_last1_scene_uvs_03"
+    },
+    {
+      "symbol": "boss_last1_scene_uvs_04!.data:0xb078c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_boss_last1_scene_uvs_04"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_02!.data:0xb02e0",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_boss_last1_scene_vertices_02"
+    }
+  ]
+}

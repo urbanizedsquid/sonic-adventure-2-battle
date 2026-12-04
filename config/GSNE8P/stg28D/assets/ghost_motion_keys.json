@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_angle_keys_1!.data:0x11ef90",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_angle_keys_1"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_angle_keys_2!.data:0x11eff0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_angle_keys_2"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_angle_keys_3!.data:0x11f050",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_angle_keys_3"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_angle_keys_4!.data:0x11f104",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_angle_keys_4"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_angle_keys_5!.data:0x11f184",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_angle_keys_5"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_angle_keys_6!.data:0x11f204",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_angle_keys_6"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_float_keys_1!.data:0x11efc0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_float_keys_1"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_float_keys_2!.data:0x11f020",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_float_keys_2"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_float_keys_3!.data:0x11f080",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_float_keys_3"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_float_keys_4!.data:0x11f144",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_float_keys_4"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_float_keys_5!.data:0x11f1c4",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_float_keys_5"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_motion_keys_float_keys_6!.data:0x11f244",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_ghost_motion_keys_float_keys_6"
+    }
+  ]
+}

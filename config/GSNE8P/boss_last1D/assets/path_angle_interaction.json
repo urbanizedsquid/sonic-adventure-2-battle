@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1PathAngleInteractionFloatValues_01!.rodata:0x2a8",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1PathAngleInteractionFloatValues_01"
+    },
+    {
+      "symbol": "BossLast1PathAngleInteractionFloatValues_02!.rodata:0x2ac",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1PathAngleInteractionFloatValues_02"
+    },
+    {
+      "symbol": "BossLast1PathAngleInteractionFloatValues_03!.rodata:0x2b0",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1PathAngleInteractionFloatValues_03"
+    }
+  ]
+}

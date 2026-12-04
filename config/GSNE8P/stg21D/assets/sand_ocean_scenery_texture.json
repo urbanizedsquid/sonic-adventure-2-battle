@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_scenery_texture_resources_signed_halfwords!.data:0x670e0",
+      "format": "asset:Sint16:192",
+      "name": "ASSET_sand_ocean_scenery_texture_resources_signed_halfwords"
+    },
+    {
+      "symbol": "sand_ocean_stage_vertex_commands_10!.data:0x67260",
+      "format": "asset:CnkDiffuseStream37",
+      "name": "ASSET_sand_ocean_stage_vertex_commands_10"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_shouko_textures_and_motion_node_0_position_keys!.data:0xb5224",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pumpkin_hill_shouko_textures_and_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "pumpkin_hill_shouko_textures_and_motion_node_3_position_keys!.data:0xb5244",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pumpkin_hill_shouko_textures_and_motion_node_3_position_keys"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "members": [
+    {
+      "symbol": "upgrade_item_collision_shapes!.data:0x3c82c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_upgrade_item_collision_shapes"
+    },
+    {
+      "symbol": "upgrade_item_animated_billboard_size!.data:0x3c93c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_animated_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_pickup_glow_y_offset!.data:0x3c944",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_pickup_glow_y_offset"
+    },
+    {
+      "symbol": "upgrade_item_particle_velocity_jitter!.data:0x3c948",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_particle_velocity_jitter"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_initial_size!.data:0x3c94c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_fast_growing_particle_initial_size!.data:0x3c950",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_fast_growing_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_indexed_particle_initial_size!.data:0x3c954",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_indexed_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_base_y_velocity!.data:0x3c958",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_base_y_velocity"
+    },
+    {
+      "symbol": "upgrade_item_orbit_center_billboard_size!.data:0x3c968",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_orbit_center_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_orbiting_billboard_size!.data:0x3c96c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_orbiting_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_radius_z!.data:0x3c974",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_sprite_orbit_radius_z"
+    },
+    {
+      "symbol": "upgrade_item_animated_billboard_color!.data:0x3c940",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_animated_billboard_color"
+    },
+    {
+      "symbol": "upgrade_item_orbit_center_billboard_color!.data:0x3c970",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_orbit_center_billboard_color"
+    },
+    {
+      "symbol": "upgrade_item_orbiting_sprite_count!.data:0x3c978",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_orbiting_sprite_count"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_pitch_rate!.data:0x3c97c",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_pitch_rate"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_yaw_rate!.data:0x3c980",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_yaw_rate"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_pitch_spacing!.data:0x3c984",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_pitch_spacing"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_yaw_spacing!.data:0x3c988",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_yaw_spacing"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_interval!.data:0x3c95c",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_interval"
+    },
+    {
+      "symbol": "upgrade_item_fast_growing_particle_interval!.data:0x3c960",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_fast_growing_particle_interval"
+    },
+    {
+      "symbol": "upgrade_item_indexed_particle_interval!.data:0x3c964",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_indexed_particle_interval"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_2_model_polygon_list!.data:0x28d64",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_3_model_polygon_list!.data:0x2b314",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_4_model_polygon_list!.data:0x2b474",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_5_model_polygon_list!.data:0x2b808",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_vertex_list_1!.data:0x288e8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_vertex_list_1"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_vertex_list_2!.data:0x29cf8",
+      "format": "asset:CnkNormalStream232",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_vertex_list_2"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_vertex_list_3!.data:0x2b370",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_vertex_list_3"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_vertex_list_4!.data:0x2b5e4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_vertex_list_4"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_vertex_list_5!.data:0x2bb5c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_vertex_list_5"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_6_model_polygons!.data:0x2bf60",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_6_model_vertices!.data:0x2bfbc",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_7_model_polygons!.data:0x2c0c0",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_7_model_vertices!.data:0x2c230",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_8_model_polygons!.data:0x2c454",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_8_model_vertices!.data:0x2d148",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_9_model_polygons!.data:0x2e374",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_9_model_vertices!.data:0x2e96c",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_10_model_polygons!.data:0x2f388",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_10_model_vertices!.data:0x2fa60",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_11_model_polygons!.data:0x30524",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_11_model_vertices!.data:0x30624",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_12_model_polygons!.data:0x308c0",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_12_model_vertices!.data:0x30eb8",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_13_model_polygons!.data:0x31844",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_13_model_vertices!.data:0x31f34",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_14_model_polygons!.data:0x32950",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_14_model_vertices!.data:0x32d68",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_15_model_polygons!.data:0x334fc",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_15_model_vertices!.data:0x339d0",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_16_model_polygons!.data:0x34194",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_16_model_vertices!.data:0x342e8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_17_model_polygons!.data:0x34584",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_17_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_17_model_vertices!.data:0x34db0",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_17_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_18_model_polygons!.data:0x35a3c",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_18_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_18_model_vertices!.data:0x361f8",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_18_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_19_model_polygons!.data:0x36a34",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_19_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_19_model_vertices!.data:0x36c38",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_19_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_20_model_polygons!.data:0x37204",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_20_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_20_model_vertices!.data:0x373b4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_20_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_21_model_polygons!.data:0x37590",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_21_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_21_model_vertices!.data:0x37708",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_21_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_22_model_polygons!.data:0x37b24",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_22_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_22_model_vertices!.data:0x37d30",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_22_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_23_model_polygons!.data:0x37ffc",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_23_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_23_model_vertices!.data:0x38b2c",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_23_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_24_model_polygons!.data:0x3a088",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_24_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_ninja_vertex_assets_chunk_object_24_model_vertices!.data:0x3acf8",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_flying_dog_ninja_vertex_assets_chunk_object_24_model_vertices"
+    }
+  ]
+}

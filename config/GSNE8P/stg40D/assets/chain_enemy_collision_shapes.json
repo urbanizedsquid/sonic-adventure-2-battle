@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_collision_shapes_05!.data:0xf5034",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_chain_enemy_collision_shapes_05"
+    },
+    {
+      "symbol": "chain_enemy_e_chaostex_name_01!.data:0xf4fa0",
+      "format": "asset:u8:11",
+      "name": "ASSET_chain_enemy_e_chaostex_name_01"
+    },
+    {
+      "symbol": "chain_enemy_man_tex_name_01!.data:0xf4fac",
+      "format": "asset:u8:7",
+      "name": "ASSET_chain_enemy_man_tex_name_01"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_shape_and_collision_shape_keys_shape!.data:0xf3730",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_final_chase_chain_enemy_shape_and_collision_shape_keys_shape"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_shape_and_collision_shape_keys_shape_01!.data:0xf3a48",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_final_chase_chain_enemy_shape_and_collision_shape_keys_shape_01"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "SchoolAcceleration!.data:0x10664",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolAcceleration"
+    },
+    {
+      "symbol": "SchoolInitialSpeed!.data:0x1065c",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolInitialSpeed"
+    },
+    {
+      "symbol": "SchoolPositionStep!.data:0x10658",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolPositionStep"
+    },
+    {
+      "symbol": "SchoolRandomSpeed!.data:0x10660",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolRandomSpeed"
+    },
+    {
+      "symbol": "SchoolSpeedDamping!.data:0x10670",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolSpeedDamping"
+    },
+    {
+      "symbol": "SchoolVelocityDamping!.data:0x1066c",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolVelocityDamping"
+    },
+    {
+      "symbol": "SchoolVelocityLimit!.data:0x10678",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolVelocityLimit"
+    },
+    {
+      "symbol": "SchoolVerticalAcceleration!.data:0x10674",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolVerticalAcceleration"
+    },
+    {
+      "symbol": "SchoolWanderSpeed!.data:0x10668",
+      "format": "asset:f32",
+      "name": "ASSET_SchoolWanderSpeed"
+    }
+  ]
+}

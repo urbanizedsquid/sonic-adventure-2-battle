@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_chunk_models_chunk_object_1_model_polygon_list!.data:0x13b7c",
+      "format": "asset:Sint16:845",
+      "name": "ASSET_eggman_tails_chunk_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "eggman_tails_chunk_models_chunk_object_2_model_polygon_list!.data:0x14b7c",
+      "format": "asset:Sint16:683",
+      "name": "ASSET_eggman_tails_chunk_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "eggman_tails_chunk_models_vertex_list_1!.data:0x14218",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_eggman_tails_chunk_models_vertex_list_1"
+    },
+    {
+      "symbol": "eggman_tails_chunk_models_vertex_list_2!.data:0x150d4",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_eggman_tails_chunk_models_vertex_list_2"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "eggmanGolemWeakPointHitFlashOffsetZ!.data:0xbae40",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_BAE40"
+    },
+    {
+      "symbol": "egg_golem_eggman_limbs_collision_shapes!.rodata:0x960",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_egg_golem_eggman_limbs_collision_shapes"
+    },
+    {
+      "symbol": "egg_golem_eggman_limbs_collision_shapes_storage!.data:0xbae0c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_egg_golem_eggman_limbs_collision_shapes_storage"
+    },
+    {
+      "symbol": "egg_golem_eggman_limbs_signed_words_1!.data:0xbae08",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_limbs_signed_words_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_limbs_signed_words_2!.data:0xbae3c",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_limbs_signed_words_2"
+    }
+  ]
+}

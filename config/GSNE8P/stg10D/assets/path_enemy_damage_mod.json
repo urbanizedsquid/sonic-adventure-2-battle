@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_signed_halfwords_1!.data:0x1a95b8",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_signed_halfwords_1"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_vertex_commands_1!.data:0x1a9888",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_vertex_commands_1"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_signed_halfwords_2!.data:0x1a9d0c",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_signed_halfwords_2"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_vertex_commands_2!.data:0x1aa210",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_vertex_commands_2"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_signed_halfwords_3!.data:0x1aa794",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_signed_halfwords_3"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_vertex_commands_3!.data:0x1aa948",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_vertex_commands_3"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_signed_halfwords_4!.data:0x1aabfc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_signed_halfwords_4"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_vertex_commands_4!.data:0x1aafa0",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_vertex_commands_4"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_signed_halfwords_5!.data:0x1ab4c4",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_signed_halfwords_5"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_model_tree_vertex_commands_5!.data:0x1ab794",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_metal_harbor_path_enemy_damage_model_tree_vertex_commands_5"
+    }
+  ]
+}

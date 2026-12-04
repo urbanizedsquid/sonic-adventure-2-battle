@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "chaoThinkingRandUnitScale!.rodata:0x9270",
+      "format": "asset:f32",
+      "name": "ASSET_chaoThinkingRandUnitScale"
+    }
+  ]
+}

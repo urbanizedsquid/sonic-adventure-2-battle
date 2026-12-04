@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_arena_runtime_settings_signed_halfwords!.data:0xcaf20",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_golem_eggman_arena_runtime_settings_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_arena_runtime_settings_vertex_commands!.data:0xcb008",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_egg_golem_eggman_arena_runtime_settings_vertex_commands"
+    }
+  ]
+}

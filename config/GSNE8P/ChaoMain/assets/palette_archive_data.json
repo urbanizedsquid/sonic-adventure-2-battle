@@ -1,0 +1,219 @@
+{
+  "members": [
+    {
+      "symbol": "PaletteArchiveDC!.rodata:0x6368",
+      "format": "asset:u8:10",
+      "name": "ASSET_PaletteArchiveDC"
+    },
+    {
+      "symbol": "PaletteArchiveHCF!.rodata:0x6344",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHCF"
+    },
+    {
+      "symbol": "PaletteArchiveHCN!.rodata:0x632c",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHCN"
+    },
+    {
+      "symbol": "PaletteArchiveHCP!.rodata:0x635c",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHCP"
+    },
+    {
+      "symbol": "PaletteArchiveHCR!.rodata:0x6350",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHCR"
+    },
+    {
+      "symbol": "PaletteArchiveHCS!.rodata:0x6338",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHCS"
+    },
+    {
+      "symbol": "PaletteArchiveHCZ!.rodata:0x6320",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHCZ"
+    },
+    {
+      "symbol": "PaletteArchiveHFF!.rodata:0x6428",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHFF"
+    },
+    {
+      "symbol": "PaletteArchiveHFN!.rodata:0x6410",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHFN"
+    },
+    {
+      "symbol": "PaletteArchiveHFP!.rodata:0x6440",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHFP"
+    },
+    {
+      "symbol": "PaletteArchiveHFR!.rodata:0x6434",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHFR"
+    },
+    {
+      "symbol": "PaletteArchiveHFS!.rodata:0x641c",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHFS"
+    },
+    {
+      "symbol": "PaletteArchiveHFZ!.rodata:0x6404",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHFZ"
+    },
+    {
+      "symbol": "PaletteArchiveHNF!.rodata:0x6398",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHNF"
+    },
+    {
+      "symbol": "PaletteArchiveHNN!.rodata:0x6380",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHNN"
+    },
+    {
+      "symbol": "PaletteArchiveHNP!.rodata:0x63b0",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHNP"
+    },
+    {
+      "symbol": "PaletteArchiveHNR!.rodata:0x63a4",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHNR"
+    },
+    {
+      "symbol": "PaletteArchiveHNS!.rodata:0x638c",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHNS"
+    },
+    {
+      "symbol": "PaletteArchiveHNZ!.rodata:0x6374",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHNZ"
+    },
+    {
+      "symbol": "PaletteArchiveHPF!.rodata:0x64b8",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHPF"
+    },
+    {
+      "symbol": "PaletteArchiveHPN!.rodata:0x64a0",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHPN"
+    },
+    {
+      "symbol": "PaletteArchiveHPP!.rodata:0x64d0",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHPP"
+    },
+    {
+      "symbol": "PaletteArchiveHPR!.rodata:0x64c4",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHPR"
+    },
+    {
+      "symbol": "PaletteArchiveHPS!.rodata:0x64ac",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHPS"
+    },
+    {
+      "symbol": "PaletteArchiveHPZ!.rodata:0x6494",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHPZ"
+    },
+    {
+      "symbol": "PaletteArchiveHRF!.rodata:0x6470",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHRF"
+    },
+    {
+      "symbol": "PaletteArchiveHRN!.rodata:0x6458",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHRN"
+    },
+    {
+      "symbol": "PaletteArchiveHRP!.rodata:0x6488",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHRP"
+    },
+    {
+      "symbol": "PaletteArchiveHRR!.rodata:0x647c",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHRR"
+    },
+    {
+      "symbol": "PaletteArchiveHRS!.rodata:0x6464",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHRS"
+    },
+    {
+      "symbol": "PaletteArchiveHRZ!.rodata:0x644c",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHRZ"
+    },
+    {
+      "symbol": "PaletteArchiveHSF!.rodata:0x63e0",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHSF"
+    },
+    {
+      "symbol": "PaletteArchiveHSN!.rodata:0x63c8",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHSN"
+    },
+    {
+      "symbol": "PaletteArchiveHSP!.rodata:0x63f8",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHSP"
+    },
+    {
+      "symbol": "PaletteArchiveHSR!.rodata:0x63ec",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHSR"
+    },
+    {
+      "symbol": "PaletteArchiveHSS!.rodata:0x63d4",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHSS"
+    },
+    {
+      "symbol": "PaletteArchiveHSZ!.rodata:0x63bc",
+      "format": "asset:u8:11",
+      "name": "ASSET_PaletteArchiveHSZ"
+    },
+    {
+      "symbol": "PaletteArchiveNC00!.rodata:0x6308",
+      "format": "asset:u8:12",
+      "name": "ASSET_PaletteArchiveNC00"
+    },
+    {
+      "symbol": "PaletteArchiveNC01!.rodata:0x6314",
+      "format": "asset:u8:12",
+      "name": "ASSET_PaletteArchiveNC01"
+    },
+    {
+      "symbol": "PaletteMaximumBlendRatio!.rodata:0x64dc",
+      "format": "asset:f32",
+      "name": "ASSET_PaletteMaximumBlendRatio"
+    },
+    {
+      "symbol": "PaletteMinimumAxisRatio!.rodata:0x64e8",
+      "format": "asset:f32",
+      "name": "ASSET_PaletteMinimumAxisRatio"
+    },
+    {
+      "symbol": "PaletteNonzeroBlendMinimum!.rodata:0x64e4",
+      "format": "asset:f32",
+      "name": "ASSET_PaletteNonzeroBlendMinimum"
+    },
+    {
+      "symbol": "PaletteZeroBlendRatio!.rodata:0x64e0",
+      "format": "asset:f32",
+      "name": "ASSET_PaletteZeroBlendRatio"
+    }
+  ]
+}

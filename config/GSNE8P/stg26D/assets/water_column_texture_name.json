@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_watercolumn01_label!.data:0x9baf0",
+      "format": "asset:u8:14",
+      "name": "ASSET_egg_quarters_watercolumn01_label"
+    }
+  ]
+}

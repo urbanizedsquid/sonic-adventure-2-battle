@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "SignEndHalf!.rodata:0x1c8",
+      "format": "asset:f32:1",
+      "name": "ASSET_SignEndHalf"
+    },
+    {
+      "symbol": "SignEndOne!.rodata:0x1cc",
+      "format": "asset:f32:1",
+      "name": "ASSET_SignEndOne"
+    }
+  ]
+}

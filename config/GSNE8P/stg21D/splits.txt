@@ -1,0 +1,1034 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+OBJECT/shared/enemy_shouko/enemy_shouko.c:
+	.text       start:0x00051E80 end:0x0005452C
+	.rodata     start:0x00001990 end:0x00001A20
+	.data       start:0x000D8920 end:0x000DC494 align:8
+	.bss        start:0x00002DE8 end:0x00002DF0 align:8
+
+stg21D/assets/render_objects.c:
+	.data start:0x000B2E60 end:0x000B557F align:32
+
+
+
+
+
+stg21D/assets/land_scene_models.c:
+	.data start:0x000005A0 end:0x0003CFE4 align:32
+
+
+
+stg21D/assets/saku_chunk_model_pair.c:
+	.data       start:0x0003D000 end:0x0004691E align:32
+
+
+
+
+
+
+
+
+stg21D/assets/grave_mesh.c:
+	.data       start:0x00046920 end:0x0004A294 align:8
+
+
+OBJECT/stg21D/assets/sand_ocean_stage_texture.c:
+	.data       start:0x0004A298 end:0x0004A6DC
+
+
+stg21D/assets/saku_shadow_models.c:
+	.data start:0x0004A6E0 end:0x0004A9D4 align:8
+
+stg21D/assets/layered_frame_chunk_models.c:
+	.data       start:0x0004A9D8 end:0x000530C8 align:8
+
+
+
+
+
+
+
+
+
+
+
+OBJECT/stg21D/assets/sand_ocean_stage_ninja.c:
+	.data       start:0x00059D20 end:0x0005A800
+
+stg21D/assets/diffuse_chunk_object.c:
+	.data       start:0x0005A800 end:0x0005EADD align:8
+
+
+
+
+
+
+
+stg21D/assets/diffuse_chunk_model_pair.c:
+	.data       start:0x0005EAE0 end:0x00065140 align:8
+	.text       start:0x00007A60 end:0x00008130
+	.rodata     start:0x00000220 end:0x00000250
+
+
+
+
+
+
+
+OBJECT/stg21D/assets/sand_ocean_stage_vertex_commands.c:
+	.data       start:0x00065EA8 end:0x00067514 align:8
+
+
+
+
+
+
+
+stg21D/assets/two_motions.c:
+	.data start:0x00067518 end:0x0006C3BE align:8
+
+stg21D/assets/sand_ocean_texture_lists.c:
+	.data       start:0x0006C3C0 end:0x0006E116
+
+stg21D/assets/stage_texture_and_set_catalog.c:
+	.data       start:0x0006E118 end:0x0006E4AF align:8
+
+STAGE/stg21_sandocean/stage_setup.c:
+	.data       start:0x0006E4B0 end:0x0006FD01 align:8
+	.text       start:0x00009AF0 end:0x0000A628
+	.rodata     start:0x00000300 end:0x0000039C
+	.bss        start:0x00000860 end:0x00000864 align:8
+
+
+
+
+stg21D/assets/task_light_file_strings.c:
+	.data       start:0x0006FD08 end:0x0006FD2C
+
+STAGE/stg21_sandocean/assets/bombfire_model.c:
+	.data       start:0x0006FD30 end:0x000702DE align:8
+
+
+
+
+
+stg21D/assets/item_icon_textures.c:
+	.data start:0x000703E0 end:0x0007061B align:8
+
+stg21D/assets/glint_textures.c:
+	.data start:0x00070620 end:0x00070678 align:8
+
+
+stg21D/assets/lens_flare_textures.c:
+	.data       start:0x00070700 end:0x00070998 align:8
+
+
+STAGE/stg21_sandocean/chunk_prop.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+	.data       start:0x00000000 end:0x00000558
+
+STAGE/stg21_sandocean/opaque_explosion.c:
+	.text       start:0x00000160 end:0x000006F0
+	.rodata     start:0x00000008 end:0x00000028
+	.data       start:0x00000558 end:0x00000590 align:8
+
+STAGE/stg21_sandocean/oscillating_platform_surface.c:
+	.text       start:0x000006F0 end:0x00000D94
+	.rodata     start:0x00000028 end:0x00000038
+
+STAGE/stg21_sandocean/chimney_initialize.c:
+	.text       start:0x00000D94 end:0x00001170
+	.rodata     start:0x00000038 end:0x00000058
+
+
+
+STAGE/stg21_sandocean/o_dai.c:
+	.text       start:0x00001170 end:0x00002704
+	.rodata     start:0x00000058 end:0x000000C0
+
+STAGE/stg21_sand_ocean/placement_draw/placement_target_disp.c:
+	.text       start:0x00002E8C end:0x00003218
+	.rodata     start:0x000000C8 end:0x000000E0
+
+
+STAGE/stg21_sand_ocean/placement_registry_reset.c:
+	.text       start:0x00002704 end:0x00002844
+
+
+STAGE/stg21_sandocean/placement_registry.c:
+	.text       start:0x00002844 end:0x00002E8C
+	.rodata     start:0x000000C0 end:0x000000C8
+	.bss        start:0x00000000 end:0x00000648 align:8
+
+
+
+
+
+
+STAGE/stg21_sandocean/fence.c:
+	.text       start:0x00003218 end:0x00003618
+	.rodata     start:0x000000E0 end:0x00000100
+
+STAGE/stg21_sandocean/corner_initializer.c:
+	.text       start:0x00003618 end:0x00003760
+
+
+
+
+
+STAGE/stg21_sandocean/grave.c:
+	.text       start:0x00003760 end:0x000039D0
+	.rodata     start:0x00000100 end:0x00000108
+
+STAGE/stg21_sand_ocean/o_hako.c:
+	.text        start:0x000039D0 end:0x00003DC4
+	.rodata      start:0x00000108 end:0x00000118
+
+
+STAGE/stg21_sandocean/trigger_collision_entry.c:
+	.text       start:0x00003DC4 end:0x00003DE4
+
+STAGE/stg21_sandocean/hatadai.c:
+	.text       start:0x00003DE4 end:0x00003FDC
+	.rodata     start:0x00000118 end:0x00000120
+
+
+STAGE/stg21_sandocean/o_hata2.c:
+	.text       start:0x00003FDC end:0x00004238
+	.rodata     start:0x00000120 end:0x00000138
+
+
+
+
+
+STAGE/stg21_sandocean/o_hata.c:
+	.text       start:0x00004238 end:0x0000441C
+	.rodata     start:0x00000138 end:0x0000014C
+
+
+
+
+STAGE/stg21/rotating_platform.c:
+	.text       start:0x0000441C end:0x00004D10
+	.rodata     start:0x00000150 end:0x00000164
+	.data       start:0x000530E0 end:0x00056CEC align:32
+
+
+STAGE/stg21_sandocean/o_light.c:
+	.text       start:0x00004D10 end:0x00004F5C
+	.rodata     start:0x00000168 end:0x00000184
+
+
+
+
+STAGE/stg21_sandocean/planar_offset.c:
+	.text       start:0x00004F5C end:0x00004FC8
+
+STAGE/stg21_sandocean/scaled_model_draw.c:
+	.text       start:0x00004FC8 end:0x000054FC
+
+STAGE/stg21_sandocean/tint_vertices.c:
+	.text       start:0x000054FC end:0x00005588
+
+STAGE/stg21_sand_ocean/rumble_players_near_point.c:
+	.text       start:0x00005588 end:0x000056D8
+	.rodata     start:0x00000188 end:0x00000198
+
+STAGE/stg21/pillar.c:
+	.data       start:0x00056D00 end:0x0005923E align:32
+	.text       start:0x000056D8 end:0x00007310
+	.rodata     start:0x00000198 end:0x000001FC
+
+STAGE/stg21_sandocean/pillar2.c:
+	.text       start:0x00007310 end:0x00007514
+	.rodata     start:0x00000200 end:0x00000208
+	.data       start:0x00059240 end:0x000595C0 align:8
+
+STAGE/stg21_sandocean/pillar3.c:
+	.text       start:0x00007514 end:0x00007784
+	.rodata     start:0x00000208 end:0x00000210
+	.data       start:0x000595C0 end:0x00059CE8 align:8
+
+STAGE/stg21_sandocean/pillar4.c:
+	.text       start:0x00007784 end:0x00007A60
+	.rodata     start:0x00000210 end:0x00000220
+
+
+STAGE/stg21_sandocean/breakable_prop.c:
+	.text       start:0x00008244 end:0x00008450
+	.text       start:0x00008450 end:0x0000856C
+	.rodata     start:0x00000250 end:0x00000260
+	.data       start:0x00065160 end:0x00065EA4 align:8
+
+
+
+STAGE/stg21_sandocean/wall_fire.c:
+	.text       start:0x0000856C end:0x00008A30
+	.rodata     start:0x00000260 end:0x00000288
+
+STAGE/stg21_sandocean/o_fire2.c:
+	.text       start:0x00008A30 end:0x00008ED8
+	.rodata     start:0x00000288 end:0x000002B0
+
+STAGE/stg21_sandocean/o_fire3.c:
+	.text       start:0x00008ED8 end:0x00009434
+	.rodata     start:0x000002B0 end:0x000002D8
+
+STAGE/stg21_sandocean/fire_pedestal.c:
+	.text       start:0x00009434 end:0x000098EC
+	.rodata     start:0x000002D8 end:0x00000300
+
+STAGE/stg21_sandocean/player_motion_shutdown.c:
+	.text       start:0x000098EC end:0x00009AC4
+
+common/stage_entry.c:
+	.text       start:0x00009AC4 end:0x00009AF0
+
+
+
+
+STAGE/stg21_sandocean/task_light_lifecycle.c:
+	.text       start:0x0000A628 end:0x0000B848
+	.rodata     start:0x000003A0 end:0x000003C8
+	.bss        start:0x00000868 end:0x0000086C align:8
+
+
+
+STAGE/stg21_sandocean/periodic_scalar.c:
+	.text       start:0x0000BBC8 end:0x0000FAC0
+	.rodata     start:0x000003C8 end:0x000004C4
+
+
+
+
+
+
+
+stg21D/assets/stage_scene_storage.c:
+	.bss        start:0x00000648 end:0x0000085C align:8
+
+
+
+
+stg21D/assets/object_fog_state.c:
+	.bss        start:0x00000C80 end:0x00000C84 align:8
+
+stg21D/assets/item_and_message_cache_state.c:
+	.bss        start:0x00000D18 end:0x00000D40 align:8
+
+stg21D/assets/savepoint_and_hint_tasks.c:
+	.bss        start:0x00000D50 end:0x00000D68 align:8
+
+stg21D/assets/projectile_effect_task_state.c:
+	.bss        start:0x00000D80 end:0x00000D9C align:8
+
+
+
+stg21D/assets/ruin_texture_names.c:
+	.data       start:0x00059CE8 end:0x00059D1E align:8
+
+stg21D/assets/sikake_46_texture_name.c:
+	.data       start:0x000B2C50 end:0x000B2C5E align:8
+
+stg21D/assets/snow_tint_and_splash_texture_names.c:
+	.data       start:0x00070FF0 end:0x0007101F align:8
+
+
+stg21D/assets/lens_flare_texture_names.c:
+	.data       start:0x000706E8 end:0x000706FF align:8
+
+
+stg21D/assets/capture_registry_storage.c:
+	.bss        start:0x00000870 end:0x00000C78 align:8
+
+STAGE/stg21_sandocean/region_query.c:
+	.text       start:0x0000FAC0 end:0x0000FBEC
+	.rodata     start:0x000004C8 end:0x000004D4
+	.bss        start:0x00000C78 end:0x00000C7C align:8
+
+STAGE/stg21_sandocean/scaled_effect_model.c:
+	.text       start:0x0000FBEC end:0x0000FCB4
+	.rodata     start:0x000004D8 end:0x000004E0
+
+STAGE/stg21_sandocean/ef_crash3d.c:
+	.text       start:0x0000FCB4 end:0x00011BF0
+	.rodata     start:0x000004E0 end:0x00000544
+	.bss        start:0x00000C88 end:0x00000C90 align:8
+
+common/falling_particle.c:
+	.text       start:0x00011BF0 end:0x00011E4C
+	.rodata     start:0x00000548 end:0x00000570
+
+STAGE/stg21_sandocean/flash_effect.c:
+	.data       start:0x000702E0 end:0x000703E0 align:8
+	.text       start:0x00011E4C end:0x000124A8
+	.rodata     start:0x00000570 end:0x000005A8
+
+common/item_icons.c:
+	.text       start:0x000124A8 end:0x00012F1C
+	.rodata     start:0x000005A8 end:0x000005F0
+
+STAGE/stg21_sandocean/spark_particle.c:
+	.text       start:0x00012F1C end:0x00013228
+	.rodata     start:0x000005F0 end:0x00000618
+	.data       start:0x00070678 end:0x000706B0
+
+STAGE/stg21_sandocean/stage_fog.c:
+	.text       start:0x00013228 end:0x00013950
+	.rodata     start:0x00000618 end:0x0000063C
+	.data       start:0x000706B0 end:0x000706E3 align:8
+	.bss        start:0x00000C90 end:0x00000CA8 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x00013950 end:0x000141E0
+	.rodata     start:0x00000640 end:0x00000684
+
+STAGE/stg21_sandocean/ring_seed_effect.c:
+	.text       start:0x000141E0 end:0x00014888
+	.rodata     start:0x00000688 end:0x000006A4
+	.bss        start:0x00000CA8 end:0x00000CB0 align:8
+
+STAGE/stg21_sandocean/smoke_particle.c:
+	.text       start:0x00014888 end:0x000157AC
+	.rodata     start:0x000006A8 end:0x00000710
+	.data       start:0x00070998 end:0x00070AA8
+
+
+STAGE/stg21_sandocean/drift_particle.c:
+	.data       start:0x00070CC0 end:0x00070E08 align:8
+	.text       start:0x000161B8 end:0x00016988
+	.rodata     start:0x00000750 end:0x0000078C
+
+
+
+
+stg21D/assets/snow_textures.c:
+	.data start:0x00070E98 end:0x00070F40 align:8
+
+
+
+stg21D/assets/splash_textures.c:
+	.data       start:0x00071020 end:0x00071128 align:8
+
+
+stg21D/assets/earth_textures.c:
+	.data start:0x00071160 end:0x00071180 align:8
+
+OBJECT/existing_graphics_gc/eg0167.c:
+	.data       start:0x00071180 end:0x00071247 align:8
+
+OBJECT/existing_pointer_gc/activation_drifting_style.c:
+	.data       start:0x00071248 end:0x00071280 align:8
+
+
+
+
+stg21D/assets/mobile_land_model.c:
+	.data       start:0x00072BE0 end:0x00072F80 align:8
+
+
+stg21D/assets/mobile_land_models.c:
+	.data       start:0x00072F80 end:0x00073908
+
+
+stg21D/assets/bunchin_models.c:
+	.data start:0x00073920 end:0x00074CB4 align:32
+
+
+
+
+
+STAGE/stg21_sandocean/assets/chao_pipe_models.c:
+	.data start:0x00075560 end:0x00076024 align:8
+
+
+
+
+
+
+
+
+
+stg21D/assets/placement_target_models.c:
+	.data start:0x000784C0 end:0x000794FC align:8
+
+STAGE/stg21_sandocean/collision_volume.c:
+	.text       start:0x000157AC end:0x00015B50
+	.rodata     start:0x00000710 end:0x00000718
+	.data       start:0x00070AA8 end:0x00070B98 align:8
+
+STAGE/stg21_sandocean/sine_particle.c:
+	.text       start:0x00015B50 end:0x000161B8
+	.rodata     start:0x00000718 end:0x0000074C
+	.data       start:0x00070C40 end:0x00070CBE align:8
+
+
+STAGE/stg21_sandocean/stage_collision_volumes.c:
+	.data       start:0x00070E08 end:0x00070E98 align:8
+	.text       start:0x00016988 end:0x00016C08
+
+STAGE/stg21_sandocean/snow_particle.c:
+	.text       start:0x00016C08 end:0x00017620
+	.rodata     start:0x00000790 end:0x000007D0
+	.data       start:0x00070F40 end:0x00070FF0
+
+common/randomized_particle.c:
+	.text       start:0x00017620 end:0x00017A44
+	.rodata     start:0x000007D0 end:0x000007FC
+
+STAGE/stg21_sandocean/six_point_particle.c:
+	.text       start:0x00017A44 end:0x0001824C
+	.rodata     start:0x00000800 end:0x00000824
+	.data       start:0x00071128 end:0x00071160 align:8
+	.bss        start:0x00000CB0 end:0x00000CBC align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001824C end:0x00018408
+	.rodata     start:0x00000828 end:0x00000850
+
+OBJECT/wphole.c:
+	.text       start:0x00018408 end:0x00019448
+	.rodata     start:0x00000850 end:0x000008A0
+
+STAGE/stg21_sandocean/stage_message_files.c:
+	.text       start:0x00019448 end:0x000195EC
+	.data       start:0x00071280 end:0x0007128D align:8
+
+
+
+STAGE/stg21_sandocean/launch_platform.c:
+	.text       start:0x000195EC end:0x00019FAC
+	.text       start:0x00019FAC end:0x0001A430
+	.rodata     start:0x000008A0 end:0x000008FC
+	.bss        start:0x00000CC0 end:0x00000CC4 align:8
+	.data       start:0x000712A0 end:0x00072BDD align:32
+	.text       start:0x0001A430 end:0x0001A62C
+
+
+
+STAGE/shared/bunchin.c:
+	.text       start:0x0001A62C end:0x0001BA88
+	.rodata     start:0x00000900 end:0x00000944
+	.bss        start:0x00000CC8 end:0x00000CCC align:8
+
+STAGE/stg21_sandocean/chao_key.c:
+	.text       start:0x0001BA88 end:0x0001C548
+	.rodata     start:0x00000948 end:0x00000994
+	.data start:0x00074CB8 end:0x00075560 align:8
+	.bss        start:0x00000CD0 end:0x00000CD4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001C548 end:0x0001C8FC
+	.rodata     start:0x00000998 end:0x000009B8
+
+STAGE/stg21_sandocean/falling_reward_box.c:
+	.data       start:0x00076040 end:0x000767D0 align:32
+	.text       start:0x0001C8FC end:0x0001D26C
+	.rodata     start:0x000009B8 end:0x00000A00
+	.bss        start:0x00000CD8 end:0x00000CDC align:8
+
+STAGE/stg21_sand_ocean/iron_container.c:
+	.text       start:0x0001D26C end:0x0001DE84
+	.rodata     start:0x00000A00 end:0x00000A48
+	.data       start:0x000767E0 end:0x000774C8 align:32
+	.bss        start:0x00000CE0 end:0x00000CE4 align:8
+
+STAGE/stg21_sand_ocean/wood_container.c:
+	.text       start:0x0001DE84 end:0x0001ECC8
+	.rodata     start:0x00000A48 end:0x00000A9C
+	.data       start:0x000774E0 end:0x000784B8 align:32
+	.bss        start:0x00000CE8 end:0x00000CEC align:8
+
+STAGE/stg21_sandocean/ring_placement.c:
+	.text       start:0x0001ECC8 end:0x0001F618
+	.rodata     start:0x00000AA0 end:0x00000AB4
+	.data       start:0x000784B8 end:0x000784BD align:8
+
+
+
+
+STAGE/stg21_sandocean/particle_emitter.c:
+	.text       start:0x0002001C end:0x000209F0
+	.rodata     start:0x00000AD8 end:0x00000B08
+	.data       start:0x00079500 end:0x0007957C
+
+stg21D/assets/sikake_09_chunk_models.c:
+	.data       start:0x00079580 end:0x0007A2D8 align:8
+
+
+stg21D/assets/emerald_transform_labels.c:
+	.data       start:0x0007A2D8 end:0x0007A300
+
+stg21D/assets/collectible_collision.c:
+	.data start:0x0007A300 end:0x0007A330 align:8
+
+STAGE/stg21_sandocean/goal_ring.c:
+	.data       start:0x0007A368 end:0x0007FC60 align:8
+	.text       start:0x00023800 end:0x00024B1C
+	.rodata     start:0x00000B60 end:0x00000BB8
+	.bss        start:0x00000D00 end:0x00000D04 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg21_sandocean/item_monitor.c:
+	.text       start:0x00027250 end:0x00027DCC
+	.text       start:0x00027DCC end:0x00027EF8
+	.data       start:0x00083580 end:0x00084018 align:8
+	.rodata     start:0x00000C48 end:0x00000C84
+
+STAGE/stg21_sand_ocean/floating_reward_with_grants.c:
+	.text       start:0x00027EF8 end:0x00028BC8
+	.data start:0x00084018 end:0x00084970 align:8
+	.rodata     start:0x00000C88 end:0x00000CCC
+
+
+
+
+stg21D/assets/sikake_22_31_32_models.c:
+	.data start:0x00084980 end:0x0008533C align:32
+
+STAGE/stg21_sandocean/assets/solid_motion_model.c:
+	.data       start:0x00085340 end:0x000859FD align:8
+
+stg21D/assets/sand_ocean_activation_trail_glow.c:
+	.data       start:0x00085A00 end:0x00085A48 align:8
+
+stg21D/assets/interaction_models.c:
+	.data start:0x00085A60 end:0x000877F0 align:32
+
+stg21D/assets/interaction_messages.c:
+	.data       start:0x000877F0 end:0x00088A50 align:8
+
+
+
+OBJECT/stg21D/assets/sand_ocean_stage_uv.c:
+	.data       start:0x00088A50 end:0x00088DC0
+
+stg21D/assets/upgrade_item_models.c:
+	.data start:0x00088DC0 end:0x0009CEBE align:8
+
+STAGE/stg21_sandocean/upgrade_item.c:
+	.data       start:0x0009CEC0 end:0x0009D478 align:8
+	.text       start:0x0002D0D8 end:0x0002F228
+	.rodata     start:0x00000DE0 end:0x00000E50
+
+
+
+STAGE/stg21_sand_ocean/emerald.c:
+	.text       start:0x000209F0 end:0x00023800
+	.rodata     start:0x00000B08 end:0x00000B60
+	.bss        start:0x00000CF8 end:0x00000CFC align:8
+	.data       start:0x0007A340 end:0x0007A368 align:8
+
+
+
+
+STAGE/stg21_sandocean/hint_box.c:
+	.text       start:0x00024B1C end:0x0002553C
+	.rodata     start:0x00000BB8 end:0x00000BE4
+	.data start:0x0007FC60 end:0x00080B40 align:8
+	.bss        start:0x00000D08 end:0x00000D0C align:8
+
+STAGE/stg21_sand_ocean/rotating_platform_local_state.c:
+	.text       start:0x0002553C end:0x000260A8
+	.rodata     start:0x00000BE8 end:0x00000C10
+	.data       start:0x00080B40 end:0x0008258C align:8
+	.bss        start:0x00000D10 end:0x00000D14 align:8
+
+STAGE/stg21_sandocean/ground_item_controller.c:
+	.text       start:0x000260A8 end:0x00027250
+	.rodata     start:0x00000C10 end:0x00000C48
+	.data       start:0x000825A0 end:0x0008357D align:32
+
+
+
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x00028BC8 end:0x0002957C
+	.rodata     start:0x00000CD0 end:0x00000D1C
+
+STAGE/stg21_sandocean/kd_door.c:
+	.text       start:0x0002957C end:0x00029F98
+	.rodata     start:0x00000D20 end:0x00000D58
+
+stg21D/conditional_item.c:
+	.text       start:0x00029F98 end:0x0002A1B0
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002A1B0 end:0x0002B124
+	.rodata     start:0x00000D58 end:0x00000D88
+
+common/conditional_spring.c:
+	.text       start:0x0002B124 end:0x0002B458
+
+STAGE/stg21_sandocean/kd_warp_hole.c:
+	.text       start:0x0002B458 end:0x0002C674
+	.rodata     start:0x00000D88 end:0x00000DB0
+
+common/stage_interaction.c:
+	.text       start:0x0002C674 end:0x0002D0D8
+	.rodata     start:0x00000DB0 end:0x00000DE0
+
+
+STAGE/stg21_sand_ocean/omochao_fallback_dialogue.c:
+	.text       start:0x0002F228 end:0x0002F940
+	.text       start:0x0002F940 end:0x00033D4C
+	.rodata     start:0x00000E50 end:0x00000F34
+	.data       start:0x0009D480 end:0x000A2304 align:32
+
+
+
+OBJECT/existing_scene_gc/es0696.c:
+	.data       start:0x000A2320 end:0x000A47C0 align:32
+
+
+
+
+
+stg21D/assets/emerald_path_id_label.c:
+	.data       start:0x0007A330 end:0x0007A33F align:8
+
+
+
+
+
+
+
+
+
+
+
+
+common/fragment_collapse.c:
+	.text       start:0x00033D4C end:0x00034818
+	.rodata     start:0x00000F38 end:0x00000F80
+
+OBJECT/o_ring.c:
+	.text       start:0x00034874 end:0x00036B30
+	.rodata     start:0x00000F80 end:0x00001018
+	.data       start:0x000A47C0 end:0x000A6040
+	.bss        start:0x00000D40 end:0x00000D50
+
+
+
+STAGE/stg21_sand_ocean/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00036B30 end:0x00038794
+	.rodata     start:0x00001018 end:0x000010B0
+	.data       start:0x000A6040 end:0x000A9D0C align:32
+
+
+
+
+
+
+
+
+STAGE/stg21_sandocean/assets/sikake_12_13_16_models.c:
+	.data       start:0x000AF000 end:0x000B21DF align:32
+
+OBJECT/stg21D/assets/savepoint_and_spring_texture.c:
+	.data       start:0x000B21E0 end:0x000B2BF0
+
+
+
+stg21D/assets/sikake_47_model.c:
+	.data start:0x000B2C60 end:0x000B2E54 align:8
+
+
+stg21D/assets/dust_textures.c:
+	.data start:0x000B5580 end:0x000B5620 align:8
+
+stg21D/assets/sand_ocean_player_dust_style.c:
+	.data       start:0x000B5620 end:0x000B5786 align:8
+
+
+
+
+
+
+
+
+
+STAGE/stg21_sand_ocean/switch_movable.c:
+	.text       start:0x00038794 end:0x0003A444
+	.rodata     start:0x000010B0 end:0x00001140
+	.data start:0x000A9D20 end:0x000ACCA0 align:32
+
+STAGE/stg21_sand_ocean/savepoint.c:
+	.text       start:0x0003A444 end:0x0003B4D4
+	.rodata     start:0x00001140 end:0x00001174
+	.data       start:0x000ACCA0 end:0x000AEFFC
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0003BB38 end:0x0003CFE4
+	.rodata     start:0x00001178 end:0x000011C8
+
+common/qfabsf.c:
+	.text       start:0x0003CFE4 end:0x0003D004
+
+STAGE/stg21_sandocean/movable_throw_object.c:
+	.text       start:0x0003D004 end:0x0003D83C
+	.rodata     start:0x000011C8 end:0x00001200
+
+STAGE/stg21_sandocean/soap_switch.c:
+	.text       start:0x0003D83C end:0x0003DA28
+	.data       start:0x000B2BF0 end:0x000B2C50 align:8
+
+STAGE/stg21_sandocean/falling_placement.c:
+	.text       start:0x0003DA28 end:0x0003DDCC
+	.rodata     start:0x00001200 end:0x00001228
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x0003DDCC end:0x0003EEF0
+	.rodata     start:0x00001228 end:0x00001284
+	.bss        start:0x00000D68 end:0x00000D6C
+
+
+
+common/player_dust.c:
+	.text       start:0x0003EEF0 end:0x00040FF0
+	.rodata     start:0x00001288 end:0x0000131C
+
+
+
+STAGE/stg21_sandocean/bouncing_switch.c:
+	.text       start:0x00040FF0 end:0x00041084
+	.text       start:0x00041084 end:0x000410FC
+	.text       start:0x000410FC end:0x00042834
+	.rodata     start:0x00001320 end:0x000013A8
+	.data       start:0x000B5788 end:0x000B67DC align:8
+
+
+STAGE/stg21_sandocean/spring_player_platform.c:
+	.text       start:0x00042834 end:0x00043D7C
+	.rodata     start:0x000013A8 end:0x00001408
+	.data       start:0x000B67E0 end:0x000B84CC align:32
+	.bss        start:0x00000D70 end:0x00000D74 align:8
+
+
+
+
+
+
+
+OBJECT/stg21D/assets/enemy_light_texture_task.c:
+	.data       start:0x000BA560 end:0x000BAB2B align:8
+
+STAGE/stg21_sandocean/assets/timed_burst_model.c:
+	.data       start:0x000BAB30 end:0x000BCA58
+
+
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text       start:0x00043D7C end:0x00044034
+	.rodata     start:0x00001408 end:0x00001410
+
+
+
+STAGE/stg21_sandocean/streak_with_task_name.c:
+	.text       start:0x00044034 end:0x000445E8
+	.rodata     start:0x00001410 end:0x00001438
+	.data       start:0x000B84D0 end:0x000B84DD align:8
+
+
+STAGE/stg21_sandocean/enemy_bomb.c:
+	.text       start:0x000445E8 end:0x00046064
+	.rodata     start:0x00001438 end:0x000014CC
+	.data       start:0x000B84E0 end:0x000B93DF align:8
+	.bss        start:0x00000D78 end:0x00000D7C align:8
+
+STAGE/stg21_sandocean/attachment_projectile.c:
+	.text       start:0x00046064 end:0x00047004
+	.rodata     start:0x000014D0 end:0x00001528
+	.data       start:0x000B93E0 end:0x000BA53D align:8
+
+
+
+
+common/shrinking_sprite.c:
+	.text       start:0x00047004 end:0x00047574
+	.rodata     start:0x00001528 end:0x00001568
+
+STAGE/stg21_sandocean/enemy_bullet.c:
+	.text       start:0x00047574 end:0x000482DC
+	.rodata     start:0x00001568 end:0x000015B0
+	.data       start:0x000BA540 end:0x000BA55C
+
+STAGE/stg21_sandocean/enemy_laser.c:
+	.text       start:0x000482DC end:0x00048E4C
+	.rodata     start:0x000015B0 end:0x000015E8
+
+STAGE/stg21_sand_ocean/enemy_light.c:
+	.text       start:0x00048E4C end:0x000495B8
+	.rodata     start:0x000015E8 end:0x0000167C
+	.bss        start:0x00000DA0 end:0x00002DB0 align:8
+
+
+
+STAGE/shared/timed_burst_with_texture_names.c:
+	.text       start:0x000495B8 end:0x0004A9FC
+	.rodata     start:0x00001680 end:0x0000173C
+	.data       start:0x000BCA58 end:0x000BCA93 align:8
+	.text       start:0x0004A9FC end:0x0004AB28
+
+
+
+STAGE/stg21_sandocean/path_enemy.c:
+	.text        start:0x0004AB28 end:0x0004CA40
+	.rodata      start:0x00001740 end:0x000017D8
+	.data        start:0x000BCA98 end:0x000C75D0 align:8
+
+
+OBJECT/shared/animated_enemy/animated_enemy.c:
+	.text       start:0x0004CA40 end:0x0004D85C
+	.rodata     start:0x000017D8 end:0x00001820
+	.data       start:0x000C94B8 end:0x000C94D4
+
+
+
+
+stg21D/assets/kumi_model_resources.c:
+	.data       start:0x000C94D8 end:0x000D1896 align:8
+
+
+STAGE/stg21_sandocean/assets/sand_ocean_ground_enemy_variant_textures.c:
+	.data start:0x000D18E8 end:0x000D1988 align:8
+
+OBJECT/bulk_geometry/ggc0155.c:
+	.data       start:0x000D1988 end:0x000D6548 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OBJECT/shared/kumi_enemy.c:
+	.text       start:0x0004D85C end:0x0004FDA4
+	.rodata     start:0x00001820 end:0x000018BC
+	.data       start:0x000D1898 end:0x000D18E4 align:8
+
+
+
+common/textured_ground_enemy/textured_ground_enemy_local_state.c:
+	.text       start:0x0004FDA4 end:0x00051E80
+	.rodata     start:0x000018C0 end:0x00001990
+	.data       start:0x000D88E0 end:0x000D891C
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg21_sand_ocean/kyoko_enemy.c:
+	.text        start:0x0005452C end:0x0005698C
+	.rodata      start:0x00001A20 end:0x00001AE0
+	.data        start:0x000DC498 end:0x000DFF04 align:8
+	.bss        start:0x00002DF0 end:0x00002DF4 align:8
+
+
+STAGE/stg21_sandocean/lighting.c:
+	.text       start:0x0000B848 end:0x0000BBC8
+
+
+common/message_cycle.c:
+	.text       start:0x0003B4D4 end:0x0003BB38
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg21_sandocean/stage_render_resources.c:
+	.text       start:0x0001F618 end:0x0002001C
+	.rodata     start:0x00000AB8 end:0x00000AD8
+	.bss        start:0x00000CF0 end:0x00000CF4 align:8
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text       start:0x00034818 end:0x00034874
+
+STAGE/stg21_sandocean/torch_light.c:
+	.text       start:0x00008130 end:0x00008244
+	.data       start:0x00065140 end:0x00065160 align:8
+
+stg21D/assets/phasing_enemy_models.c:
+	.data       start:0x000C75D0 end:0x000C9440 align:8
+
+stg21D/assets/goldk_runtime_records.c:
+	.data       start:0x000C9440 end:0x000C94B7 align:8
+
+
+stg21D/assets/ring_group_textures.c:
+	.data       start:0x00070B98 end:0x00070C40
+
+
+STAGE/stg21_sandocean/assets/ground_enemy_models_motion_and_uv.c:
+	.data start:0x000D6548 end:0x000D6F48 align:8
+
+
+stg21D/assets/ground_enemy_mode_1_assets.c:
+	.data start:0x000D6F48 end:0x000D88DF align:8
+
+
+
+
+
+stg21D/assets/sand_ocean_enemy_task_state.c:
+	.bss        start:0x00002DB0 end:0x00002DE8 align:8

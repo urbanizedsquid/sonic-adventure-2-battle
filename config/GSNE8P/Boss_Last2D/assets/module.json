@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2ModuleFloatValue_02!.data:0x3c7ec",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2ModuleFloatValue_02"
+    },
+    {
+      "symbol": "BossLast2ModuleFloatValue_03!.data:0x3c7f0",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2ModuleFloatValue_03"
+    },
+    {
+      "symbol": "BossLast2ModuleFloatValue_04!.data:0x3c7f4",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2ModuleFloatValue_04"
+    },
+    {
+      "symbol": "BossLast2ModuleNjsPolygonVtxValues!.data:0x3c818",
+      "format": "asset:Fields_R_f32_f32_f32_u32_E:4",
+      "name": "ASSET_BossLast2ModuleNjsPolygonVtxValues"
+    },
+    {
+      "symbol": "BossLast2ModuleSeTblValues!.rodata:0x3f8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:19",
+      "name": "ASSET_BossLast2ModuleSeTblValues"
+    },
+    {
+      "symbol": "BossLast2ModuleSignedWord_01!.data:0x3c7e0",
+      "format": "asset:s32",
+      "name": "ASSET_BossLast2ModuleSignedWord_01"
+    },
+    {
+      "symbol": "BossLast2ModuleSignedWord_02!.data:0x3c7e4",
+      "format": "asset:s32",
+      "name": "ASSET_BossLast2ModuleSignedWord_02"
+    },
+    {
+      "symbol": "BossLast2ModuleSignedWord_03!.data:0x3c7e8",
+      "format": "asset:s32",
+      "name": "ASSET_BossLast2ModuleSignedWord_03"
+    },
+    {
+      "symbol": "BossLast2ModuleUnsignedWord_01!.data:0x3c810",
+      "format": "asset:u32",
+      "name": "ASSET_BossLast2ModuleUnsignedWord_01"
+    },
+    {
+      "symbol": "BossLast2ModuleUnsignedWord_02!.data:0x3c814",
+      "format": "asset:u32",
+      "name": "ASSET_BossLast2ModuleUnsignedWord_02"
+    },
+    {
+      "symbol": "BossLast2ModuleVectors_01!.data:0x3c7f8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2ModuleVectors_01"
+    },
+    {
+      "symbol": "BossLast2ModuleVectors_02!.data:0x3c804",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2ModuleVectors_02"
+    }
+  ]
+}

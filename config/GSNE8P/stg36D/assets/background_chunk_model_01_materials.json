@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_background_chunk_model_04_uvprogram_strips4_4_4_4_4!.data:0x40df8",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_cannons_core_tails_background_chunk_model_04_uvprogram_strips4_4_4_4_4"
+    },
+    {
+      "symbol": "cannons_core_tails_background_chunk_model_04_model_polygon_commands!.data:0x40c40",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_cannons_core_tails_background_chunk_model_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_background_chunk_model_04_vertex_commands!.data:0x40cdc",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_cannons_core_tails_background_chunk_model_04_vertex_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_background_chunk_model_05_model_polygon_commands!.data:0x40e84",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_cannons_core_tails_background_chunk_model_05_model_polygon_commands"
+    }
+  ]
+}

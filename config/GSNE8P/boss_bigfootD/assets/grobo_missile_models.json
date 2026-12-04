@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_grobo_missile_models_chunk_model_1_polygon_list!.data:0xc2eb4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_big_foot_grobo_missile_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "big_foot_grobo_missile_models_chunk_model_2_polygon_list!.data:0xc33b0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_big_foot_grobo_missile_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "big_foot_grobo_missile_models_chunk_model_3_polygon_list!.data:0xc3574",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_big_foot_grobo_missile_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "big_foot_grobo_missile_models_chunk_model_4_polygon_list!.data:0xc3738",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_big_foot_grobo_missile_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "big_foot_grobo_missile_models_vertex_list_1!.data:0xc3024",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_big_foot_grobo_missile_models_vertex_list_1"
+    },
+    {
+      "symbol": "big_foot_grobo_missile_models_vertex_list_2!.data:0xc33f8",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_big_foot_grobo_missile_models_vertex_list_2"
+    },
+    {
+      "symbol": "big_foot_grobo_missile_models_vertex_list_3!.data:0xc35bc",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_big_foot_grobo_missile_models_vertex_list_3"
+    },
+    {
+      "symbol": "big_foot_grobo_missile_models_vertex_list_4!.data:0xc3780",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_big_foot_grobo_missile_models_vertex_list_4"
+    }
+  ]
+}

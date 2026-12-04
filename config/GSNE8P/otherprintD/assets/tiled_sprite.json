@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "splashTileOffsets!.data:0x18",
+      "format": "asset:Fields_R_s16_s16_E:8",
+      "name": "ASSET_splashTileOffsets"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_tgg0115_model_polygons!.data:0x199f20",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_metal_harbor_2p_tgg0115_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_2p_shouko_linked_model_right_vertex_commands!.data:0x199f94",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_metal_harbor_2p_shouko_linked_model_right_vertex_commands"
+    }
+  ]
+}

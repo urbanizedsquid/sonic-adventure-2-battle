@@ -1,0 +1,67 @@
+#if defined(SIKAKE_01_TEXTURE_MESH_VARIANT_STG14_RADICAL_HIGHWAY)
+#define shared_sikake_01_texture_mesh_sikake_01_128_text radical_highway_sikake_01_128_label_4
+#define green_forest_sikake_02_128_texture_name radical_highway_sikake_02_128_label_3
+#define green_forest_sikake_03_64_texture_name radical_highway_sikake_03_64_label_2
+#define shared_sikake_01_texture_mesh_texture_names radical_highway_shared_sikake_01_texture_mesh_texture_names
+#define shared_sikake_01_texture_mesh_signed_halfwords radical_highway_object_meshes_chunk_object_1_model_polygon_list
+#endif
+
+#if defined(SIKAKE_01_TEXTURE_MESH_VARIANT_STG18_DRY_LAGOON)
+#define shared_sikake_01_texture_mesh_sikake_01_128_text dry_lagoon_sikake_01_128_label_4
+#define green_forest_sikake_02_128_texture_name dry_lagoon_sikake_02_128_label_3
+#define green_forest_sikake_03_64_texture_name dry_lagoon_sikake_03_64_label
+#define shared_sikake_01_texture_mesh_texture_names dry_lagoon_shared_sikake_01_texture_mesh_texture_names
+#define shared_sikake_01_texture_mesh_signed_halfwords dry_lagoon_object_meshes_chunk_object_1_model_polygon_list
+#endif
+
+#if defined(SIKAKE_01_TEXTURE_MESH_VARIANT_STG04_WHITE_JUNGLE)
+#define shared_sikake_01_texture_mesh_sikake_01_128_text white_jungle_sikake_01_128_label_8
+#define green_forest_sikake_02_128_texture_name white_jungle_sikake_02_128_label_5
+#define green_forest_sikake_03_64_texture_name white_jungle_sikake_03_64_label_3
+#define shared_sikake_01_texture_mesh_texture_names white_jungle_shared_sikake_01_texture_mesh_texture_names
+#endif
+
+#if defined(SIKAKE_TEXTURE_MESH_SAND_OCEAN)
+#define shared_sikake_01_texture_mesh_sikake_01_128_text sand_ocean_sikake_01_128_label_7
+#define green_forest_sikake_02_128_texture_name sand_ocean_sikake_02_128_label_3
+#define green_forest_sikake_03_64_texture_name sand_ocean_sikake_03_64_label_2
+#define shared_sikake_01_texture_mesh_texture_names sand_ocean_shared_sikake_01_texture_mesh_texture_names
+#endif
+
+#include "assets/stg32D/sikake_01_texture_mesh.inc"
+
+#include "OBJECT/chunk_geometry.h"
+
+char shared_sikake_01_texture_mesh_sikake_01_128_text[14] __attribute__((aligned(32))) = "sikake_01_128";
+
+char green_forest_sikake_02_128_texture_name[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char green_forest_sikake_03_64_texture_name[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+NJS_TEXNAME shared_sikake_01_texture_mesh_texture_names[3] = {
+#include "assets/stg06D/shared_sikake_01_texture_mesh_texture_names.inc"
+    { shared_sikake_01_texture_mesh_texture_names_fields_0(shared_sikake_01_texture_mesh_sikake_01_128_text) },
+    { shared_sikake_01_texture_mesh_texture_names_fields_1(green_forest_sikake_02_128_texture_name) },
+    { shared_sikake_01_texture_mesh_texture_names_fields_2(green_forest_sikake_03_64_texture_name) },
+};
+
+NJS_TEXLIST family_texture_list_01 = {
+#include "assets/stg06D/family_texture_list_01.inc"
+    family_texture_list_01_fields_0(shared_sikake_01_texture_mesh_texture_names)
+};
+
+Sint16 shared_sikake_01_texture_mesh_signed_halfwords[326] = {
+ASSET_shared_sikake_01_texture_mesh_signed_halfwords
+};
+
+#if defined(SIKAKE_01_TEXTURE_MESH_VARIANT_STG14_RADICAL_HIGHWAY)
+#include "src/STAGE/stg14_radical_highway/assets/sikake_01_texture_mesh.inc"
+#endif
+
+#if defined(SIKAKE_01_TEXTURE_MESH_VARIANT_STG18_DRY_LAGOON)
+#include "src/STAGE/stg18_dry_lagoon/assets/sikake_01_texture_mesh.inc"
+#endif
+
+#if defined(SIKAKE_01_TEXTURE_MESH_VARIANT_STG04_WHITE_JUNGLE)
+#include "src/STAGE/stg04_white_jungle/assets/sikake_01_texture_mesh.inc"
+#endif

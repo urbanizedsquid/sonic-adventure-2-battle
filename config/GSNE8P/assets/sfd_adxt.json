@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sofdecSemitonesPerCent!.sdata2:0x803b13d0",
+      "format": "asset:f32",
+      "name": "ASSET_sofdecSemitonesPerCent"
+    },
+    {
+      "symbol": "sofdecCentsPerNaturalLogRatio!.sdata2:0x803b13c8",
+      "format": "asset:f32",
+      "name": "ASSET_sofdecCentsPerNaturalLogRatio"
+    },
+    {
+      "symbol": "sofdecLogNormalPlaybackSpeed!.sdata2:0x803b13cc",
+      "format": "asset:f32",
+      "name": "ASSET_sofdecLogNormalPlaybackSpeed"
+    },
+    {
+      "symbol": "sofdecEmptyAdxFrame!.rodata:0x8017a4d0",
+      "format": "asset:u8:24",
+      "name": "ASSET_sofdecEmptyAdxFrame"
+    }
+  ]
+}

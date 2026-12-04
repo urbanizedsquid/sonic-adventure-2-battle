@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "extra_extra_exec_text!.rodata:0x80174034",
+      "format": "asset:u8:11",
+      "name": "ASSET_extra_extra_exec_text"
+    },
+    {
+      "symbol": "stockItemTextureIds!.rodata:0x80173fd0",
+      "format": "asset:s32:25",
+      "name": "ASSET_stockItemTextureIds"
+    }
+  ]
+}

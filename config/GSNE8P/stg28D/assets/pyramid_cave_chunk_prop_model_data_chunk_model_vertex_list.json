@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_chunk_prop_model_data_chunk_model_vertex_list!.data:0x110c20",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_pyramid_cave_chunk_prop_model_data_chunk_model_vertex_list"
+    }
+  ]
+}

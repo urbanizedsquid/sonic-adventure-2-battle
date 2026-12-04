@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "al_deform_nonzero_scale_fallback!.rodata:0xa18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_A18"
+    },
+    {
+      "symbol": "al_deform_float_one!.rodata:0xa1c",
+      "format": "asset:f32",
+      "name": "ASSET_al_deform_float_one"
+    },
+    {
+      "symbol": "al_deform_position_scales_float_minus_one!.rodata:0xa14",
+      "format": "asset:f32",
+      "name": "ASSET_al_deform_position_scales_float_minus_one"
+    },
+    {
+      "symbol": "al_deform_position_scales_float_zero!.rodata:0xa10",
+      "format": "asset:f32",
+      "name": "ASSET_al_deform_position_scales_float_zero"
+    }
+  ]
+}

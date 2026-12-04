@@ -1,0 +1,269 @@
+{
+  "members": [
+    {
+      "symbol": "texname_al_stadium_cave01!.data:0x2e60",
+      "format": "asset:u8:7",
+      "name": "ASSET_texname_al_stadium_cave01"
+    },
+    {
+      "symbol": "texname_al_stadium_cave02!.data:0x2e90",
+      "format": "asset:u8:7",
+      "name": "ASSET_texname_al_stadium_cave02"
+    },
+    {
+      "symbol": "texname_al_stadium_ghero08!.data:0x2e68",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_stadium_ghero08"
+    },
+    {
+      "symbol": "texname_al_stadium_gneut02!.data:0x2e70",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_stadium_gneut02"
+    },
+    {
+      "symbol": "texname_al_stadium_gneut09!.data:0x2e78",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_stadium_gneut09"
+    },
+    {
+      "symbol": "texname_al_stadium_lamp03!.data:0x2e80",
+      "format": "asset:u8:7",
+      "name": "ASSET_texname_al_stadium_lamp03"
+    },
+    {
+      "symbol": "texname_al_stadium_mad01!.data:0x2e88",
+      "format": "asset:u8:6",
+      "name": "ASSET_texname_al_stadium_mad01"
+    },
+    {
+      "symbol": "opaque_materials_al_stadium_land_002_mesh0!.data:0xa598",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_stadium_land_002_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_stadium_land_003_mesh0!.data:0x8664",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_stadium_land_003_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_stadium_land_004_mesh0!.data:0x62fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_stadium_land_004_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_stadium_land_005_mesh0!.data:0x550c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_stadium_land_005_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_stadium_land_006_mesh0!.data:0x4654",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_stadium_land_006_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_stadium_land_007_mesh0!.data:0x384c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_stadium_land_007_mesh0"
+    },
+    {
+      "symbol": "transparent_display_list_al_stadium_land_003_mesh0!.data:0x9ac0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_transparent_display_list_al_stadium_land_003_mesh0"
+    },
+    {
+      "symbol": "transparent_materials_al_stadium_land_000_mesh0!.data:0xfa34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_transparent_materials_al_stadium_land_000_mesh0"
+    },
+    {
+      "symbol": "transparent_materials_al_stadium_land_000_mesh1!.data:0xfa84",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_transparent_materials_al_stadium_land_000_mesh1"
+    },
+    {
+      "symbol": "transparent_materials_al_stadium_land_000_mesh2!.data:0xfa94",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_transparent_materials_al_stadium_land_000_mesh2"
+    },
+    {
+      "symbol": "transparent_materials_al_stadium_land_003_mesh0!.data:0x9a70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_transparent_materials_al_stadium_land_003_mesh0"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_000!.data:0xdaa8",
+      "format": "asset:Uint32:765",
+      "name": "ASSET_colors0_al_stadium_land_000"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_001!.data:0xae20",
+      "format": "asset:Uint32:103",
+      "name": "ASSET_colors0_al_stadium_land_001"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_002!.data:0xa0a0",
+      "format": "asset:Uint32:103",
+      "name": "ASSET_colors0_al_stadium_land_002"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_003!.data:0x7640",
+      "format": "asset:Uint32:335",
+      "name": "ASSET_colors0_al_stadium_land_003"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_004!.data:0x5dfc",
+      "format": "asset:Uint32:116",
+      "name": "ASSET_colors0_al_stadium_land_004"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_005!.data:0x5020",
+      "format": "asset:Uint32:111",
+      "name": "ASSET_colors0_al_stadium_land_005"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_006!.data:0x40ec",
+      "format": "asset:Uint32:88",
+      "name": "ASSET_colors0_al_stadium_land_006"
+    },
+    {
+      "symbol": "colors0_al_stadium_land_007!.data:0x32fc",
+      "format": "asset:Uint32:86",
+      "name": "ASSET_colors0_al_stadium_land_007"
+    },
+    {
+      "symbol": "opaque_display_list_al_stadium_land_001_mesh0!.data:0xb380",
+      "format": "asset:Uint8:736",
+      "name": "ASSET_opaque_display_list_al_stadium_land_001_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_stadium_land_002_mesh0!.data:0xa600",
+      "format": "asset:Uint8:736",
+      "name": "ASSET_opaque_display_list_al_stadium_land_002_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_stadium_land_003_mesh0!.data:0x86c0",
+      "format": "asset:Uint8:5024",
+      "name": "ASSET_opaque_display_list_al_stadium_land_003_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_stadium_land_004_mesh0!.data:0x6360",
+      "format": "asset:Uint8:704",
+      "name": "ASSET_opaque_display_list_al_stadium_land_004_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_stadium_land_005_mesh0!.data:0x5560",
+      "format": "asset:Uint8:704",
+      "name": "ASSET_opaque_display_list_al_stadium_land_005_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_stadium_land_006_mesh0!.data:0x46c0",
+      "format": "asset:Uint8:960",
+      "name": "ASSET_opaque_display_list_al_stadium_land_006_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_stadium_land_007_mesh0!.data:0x38a0",
+      "format": "asset:Uint8:960",
+      "name": "ASSET_opaque_display_list_al_stadium_land_007_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_stadium_land_001_mesh0!.data:0xb330",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_stadium_land_001_mesh0"
+    },
+    {
+      "symbol": "positions_al_stadium_land_000!.data:0xb6cc",
+      "format": "asset:NJS_POINT3:765",
+      "name": "ASSET_positions_al_stadium_land_000"
+    },
+    {
+      "symbol": "positions_al_stadium_land_001!.data:0xa94c",
+      "format": "asset:NJS_POINT3:103",
+      "name": "ASSET_positions_al_stadium_land_001"
+    },
+    {
+      "symbol": "positions_al_stadium_land_002!.data:0x9bcc",
+      "format": "asset:NJS_POINT3:103",
+      "name": "ASSET_positions_al_stadium_land_002"
+    },
+    {
+      "symbol": "positions_al_stadium_land_003!.data:0x668c",
+      "format": "asset:NJS_POINT3:335",
+      "name": "ASSET_positions_al_stadium_land_003"
+    },
+    {
+      "symbol": "positions_al_stadium_land_004!.data:0x588c",
+      "format": "asset:NJS_POINT3:116",
+      "name": "ASSET_positions_al_stadium_land_004"
+    },
+    {
+      "symbol": "positions_al_stadium_land_005!.data:0x4aec",
+      "format": "asset:NJS_POINT3:111",
+      "name": "ASSET_positions_al_stadium_land_005"
+    },
+    {
+      "symbol": "positions_al_stadium_land_006!.data:0x3ccc",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_positions_al_stadium_land_006"
+    },
+    {
+      "symbol": "positions_al_stadium_land_007!.data:0x2ef4",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_positions_al_stadium_land_007"
+    },
+    {
+      "symbol": "transparent_display_list_al_stadium_land_000_mesh0!.data:0xfac0",
+      "format": "asset:Uint8:2176",
+      "name": "ASSET_transparent_display_list_al_stadium_land_000_mesh0"
+    },
+    {
+      "symbol": "transparent_display_list_al_stadium_land_000_mesh1!.data:0x10340",
+      "format": "asset:Uint8:3072",
+      "name": "ASSET_transparent_display_list_al_stadium_land_000_mesh1"
+    },
+    {
+      "symbol": "transparent_display_list_al_stadium_land_000_mesh2!.data:0x10f40",
+      "format": "asset:Uint8:3232",
+      "name": "ASSET_transparent_display_list_al_stadium_land_000_mesh2"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_000!.data:0xe69c",
+      "format": "asset:NJS_TEX:1238",
+      "name": "ASSET_uv0_al_stadium_land_000"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_001!.data:0xafbc",
+      "format": "asset:NJS_TEX:205",
+      "name": "ASSET_uv0_al_stadium_land_001"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_002!.data:0xa23c",
+      "format": "asset:NJS_TEX:199",
+      "name": "ASSET_uv0_al_stadium_land_002"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_003!.data:0x7b7c",
+      "format": "asset:NJS_TEX:682",
+      "name": "ASSET_uv0_al_stadium_land_003"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_004!.data:0x5fcc",
+      "format": "asset:NJS_TEX:188",
+      "name": "ASSET_uv0_al_stadium_land_004"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_005!.data:0x51dc",
+      "format": "asset:NJS_TEX:188",
+      "name": "ASSET_uv0_al_stadium_land_005"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_006!.data:0x424c",
+      "format": "asset:NJS_TEX:242",
+      "name": "ASSET_uv0_al_stadium_land_006"
+    },
+    {
+      "symbol": "uv0_al_stadium_land_007!.data:0x3454",
+      "format": "asset:NJS_TEX:238",
+      "name": "ASSET_uv0_al_stadium_land_007"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "WindmillCollisionInfo!.data:0xbaff0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_WindmillCollisionInfo"
+    },
+    {
+      "symbol": "pyramid_cave_windmill_parameters!.rodata:0x5d0",
+      "format": "asset:f32:2",
+      "name": "ASSET_pyramid_cave_windmill_parameters"
+    }
+  ]
+}

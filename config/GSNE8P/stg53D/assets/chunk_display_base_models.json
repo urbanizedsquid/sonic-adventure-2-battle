@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cosmicwall_2p_chunk_display_base_models_halfwords!.data:0x64fe4",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_lbl_53_data_64FE4"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_display_base_models_vertex_commands!.data:0x6541c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_cosmic_wall_2p_chunk_display_base_models_vertex_commands"
+    }
+  ]
+}

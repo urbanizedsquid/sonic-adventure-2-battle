@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_object_meshes_geometry_materials!.data:0x23814",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_object_meshes_geometry_materials"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_chunk_model_1_polygon_list!.data:0x23d38",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_sonic_shadow_object_meshes_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_geometry_meshes_1_display_list!.data:0x23820",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_sonic_shadow_object_meshes_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_geometry_meshes_2_display_list!.data:0x23ac0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_sonic_shadow_object_meshes_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_signed_halfwords_1!.data:0x23fb8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_sonic_shadow_object_meshes_signed_halfwords_1"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_vertex_list_1!.data:0x23e18",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_sonic_shadow_object_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_vertex_list_2!.data:0x240d8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_sonic_shadow_object_meshes_vertex_list_2"
+    }
+  ]
+}

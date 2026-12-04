@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_render_objects_colors_01_01!.data:0x1c558",
+      "format": "asset:Uint32:88",
+      "name": "ASSET_dry_lagoon_2p_render_objects_colors_01_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_colors_01_02!.data:0x1cf94",
+      "format": "asset:Uint32:88",
+      "name": "ASSET_dry_lagoon_2p_render_objects_colors_01_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_display_list_01!.data:0x1c960",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_dry_lagoon_2p_render_objects_display_list_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_display_list_02!.data:0x1d3a0",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_dry_lagoon_2p_render_objects_display_list_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_mesh_materials_01!.data:0x1c908",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_2p_render_objects_mesh_materials_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_mesh_materials_02!.data:0x1d344",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_2p_render_objects_mesh_materials_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_polygons!.data:0x1d5c8",
+      "format": "asset:Sint16:431",
+      "name": "ASSET_dry_lagoon_2p_render_objects_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_positions_01!.data:0x1c138",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_dry_lagoon_2p_render_objects_positions_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_positions_02!.data:0x1cb74",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_dry_lagoon_2p_render_objects_positions_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_uvs_02_01!.data:0x1c6b8",
+      "format": "asset:NJS_TEX:132",
+      "name": "ASSET_dry_lagoon_2p_render_objects_uvs_02_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_uvs_02_02!.data:0x1d0f4",
+      "format": "asset:NJS_TEX:132",
+      "name": "ASSET_dry_lagoon_2p_render_objects_uvs_02_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_render_objects_vertices!.data:0x1d928",
+      "format": "asset:CnkDiffuseStream88",
+      "name": "ASSET_dry_lagoon_2p_render_objects_vertices"
+    }
+  ]
+}

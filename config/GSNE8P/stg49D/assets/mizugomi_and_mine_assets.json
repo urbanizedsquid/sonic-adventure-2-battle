@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_mesh_materials_01!.data:0x664",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "MizugomiPointSize!.data:0x24",
+      "format": "asset:f32",
+      "name": "ASSET_MizugomiPointSize"
+    },
+    {
+      "symbol": "MizugomiRadius!.data:0x20",
+      "format": "asset:f32",
+      "name": "ASSET_MizugomiRadius"
+    },
+    {
+      "symbol": "MizugomiRotationRate!.data:0x40",
+      "format": "asset:f32",
+      "name": "ASSET_MizugomiRotationRate"
+    },
+    {
+      "symbol": "MizugomiWaves!.data:0x28",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_MizugomiWaves"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_collision_shapes!.data:0x8ac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_collision_shapes"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_mesh_materials!.data:0x614",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_display_list!.data:0x680",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_display_list_01!.data:0x780",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_vertex_arrays_colors_01!.data:0x338",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_vertex_arrays_positions!.data:0x98",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_mizugomi_and_mine_vertex_arrays_uvs_02!.data:0x418",
+      "format": "asset:NJS_TEX:111",
+      "name": "ASSET_aquatic_mine_2p_mizugomi_and_mine_vertex_arrays_uvs_02"
+    }
+  ]
+}

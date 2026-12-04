@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "BunchinBounceDamping!.data:0xc2644",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0xc264c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0xc26dc",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0xc26e4",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0xc26e0",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0xc2640",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0xc263c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0xc26ec",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0xc2638",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0xc2648",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0xc26e8",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_materials!.data:0xc1f34",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_bunchin_models_materials"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_mesh_sets_display_list!.data:0xc1e60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_bunchin_models_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_mesh_sets_mesh_materials!.data:0xc1e20",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_final_rush_bunchin_models_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_normals!.data:0xc1fec",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_rush_bunchin_models_normals"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_positions!.data:0xc1f8c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_bunchin_models_positions"
+    },
+    {
+      "symbol": "final_rush_bunchin_frame_chunk_model_polygons!.data:0xc189c",
+      "format": "asset:Sint16:87",
+      "name": "ASSET_lbl_30_data_C189C"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_model_mesh_sets_polygon_indices!.data:0xc1f48",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_final_rush_bunchin_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_bunchin_upper_surface_model_polygons!.data:0xc2590",
+      "format": "asset:Sint16:15",
+      "name": "ASSET_lbl_30_data_C2590"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_vertices_04!.data:0xc25b0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_final_rush_bunchin_models_vertices_04"
+    },
+    {
+      "symbol": "final_rush_bunchin_top_chunk_model_polygons!.data:0xc13a0",
+      "format": "asset:Sint16:201",
+      "name": "ASSET_lbl_30_data_C13A0"
+    },
+    {
+      "symbol": "final_rush_bunchin_lower_surface_model_polygons!.data:0xc20d0",
+      "format": "asset:Sint16:301",
+      "name": "ASSET_lbl_30_data_C20D0"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_vectors!.data:0xc1cd0",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_final_rush_bunchin_models_vectors"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_vertex_arrays_positions!.data:0xc1bb0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_final_rush_bunchin_models_vertex_arrays_positions"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_vertices_01!.data:0xc1534",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_final_rush_bunchin_models_vertices_01"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_vertices_02!.data:0xc194c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_final_rush_bunchin_models_vertices_02"
+    },
+    {
+      "symbol": "final_rush_bunchin_models_vertices_03!.data:0xc232c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_final_rush_bunchin_models_vertices_03"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_scenery_texture_and_model_resources_signed_halfwords!.data:0x15e184",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_signed_halfwords"
+    }
+  ]
+}

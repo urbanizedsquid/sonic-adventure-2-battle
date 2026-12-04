@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_sikake_01_02_models_geometry_materials_1!.data:0x43908",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_sikake_01_02_models_geometry_materials_1"
+    },
+    {
+      "symbol": "king_boom_boo_sikake_01_02_models_geometry_materials_2!.data:0x43958",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_sikake_01_02_models_geometry_materials_2"
+    },
+    {
+      "symbol": "king_boom_boo_sikake_01_02_models_geometry_materials_3!.data:0x43960",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_sikake_01_02_models_geometry_materials_3"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x43700",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_king_boom_boo_sikake_01_02_models_textures"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_mesh_bindings_geometry_meshes_1_display_list!.data:0x43980",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_king_boom_boo_spring_head_mesh_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_mesh_bindings_geometry_meshes_2_display_list!.data:0x43a40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_king_boom_boo_spring_head_mesh_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_mesh_bindings_geometry_meshes_3_display_list!.data:0x43aa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_king_boom_boo_spring_head_mesh_bindings_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_mesh_bindings_geometry_meshes_4_display_list!.data:0x43ae0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_spring_head_mesh_bindings_geometry_meshes_4_display_list"
+    }
+  ]
+}

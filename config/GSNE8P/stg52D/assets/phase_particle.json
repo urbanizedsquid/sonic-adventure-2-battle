@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "PhaseDustRadialOrigin!.rodata:0x13a0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_PhaseDustRadialOrigin"
+    },
+    {
+      "symbol": "PhaseDustRadialVelocity!.rodata:0x1394",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_PhaseDustRadialVelocity"
+    }
+  ]
+}

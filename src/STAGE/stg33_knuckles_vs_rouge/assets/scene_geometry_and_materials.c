@@ -1,0 +1,266 @@
+#include "assets/stg33D/scene_geometry_and_materials.inc"
+
+/* Aligned geometry commands and material bindings for the arena scenery. */
+
+#include "OBJECT/chunk_geometry.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+typedef struct {
+    Uint32 packed;
+    NJS_POINT3 **slot;
+} CONTROL_SLOT;
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern NJS_TEXLIST knuckles_vs_rouge_scenery_motion_settings_texture_list;
+extern NJS_TEXLIST switch_movable_texture_list_01;
+#include <MAIN/particle_textures_api.h>
+extern NJS_TEXLIST switch_movable_texture_list_02;
+extern NJS_TEXLIST switch_movable_texture_list_03;
+extern NJS_TEXLIST switch_movable_texture_list_04;
+extern GJS_ARRAY knuckles_vs_rouge_scene_geometry_and_materials_01_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_chunk_models_materials[10];
+extern Uint8 knuckles_vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET knuckles_vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets[1];
+extern GJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_01_model;
+extern GJS_OBJECT knuckles_vs_rouge_scene_geometry_and_materials_object_01;
+extern NJS_POINT3 knuckles_vs_rouge_scene_geometry_and_materials_positions_01[6];
+extern NJS_VECTOR knuckles_vs_rouge_scene_geometry_and_materials_vectors_01[6];
+extern NJS_TEX knuckles_vs_rouge_scene_geometry_and_materials_uvs_01[8];
+extern GJS_ARRAY knuckles_vs_rouge_scene_geometry_and_materials_02_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_01[10];
+extern Uint8 knuckles_vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET knuckles_vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets[1];
+extern GJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_02_model;
+extern GJS_OBJECT knuckles_vs_rouge_scene_geometry_and_materials_object_02;
+extern NJS_POINT3 knuckles_vs_rouge_scene_geometry_and_materials_positions_02[60];
+extern NJS_VECTOR knuckles_vs_rouge_scene_geometry_and_materials_vectors_02[60];
+extern NJS_TEX knuckles_vs_rouge_scene_geometry_and_materials_uvs_02[163];
+extern GJS_ARRAY knuckles_vs_rouge_scene_geometry_and_materials_03_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_02[10];
+extern GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_03[1];
+extern GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_04[1];
+extern Uint8 knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list[96];
+extern Uint8 knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_01[256];
+extern Uint8 knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_02[416];
+extern GJS_MESHSET knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets[3];
+extern GJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_model_01;
+extern GJS_OBJECT switch_movable_object_01;
+extern NJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_04_materials[1];
+extern Sint16 knucklesvsrouge_scene_and_materials_halfwords[64];
+extern NJS_MESHSET_GC24 knuckles_vs_rouge_scene_geometry_and_materials_model_02_mesh_sets;
+extern NJS_POINT3 knuckles_vs_rouge_scene_geometry_and_materials_04_positions[18];
+extern NJS_VECTOR knuckles_vs_rouge_scene_geometry_and_materials_04_normals[18];
+extern NJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_model_02;
+extern NJS_OBJECT switch_movable_object_02;
+extern NJS_TEXLIST* knuckles_vs_rouge_scene_geometry_and_materials_texture_list_table[7];
+extern CONTROL_SLOT switch_movable_control_slots[16];
+extern NJS_POINT3 switch_movable_vectors[1];
+extern Float switch_movable_aim_particle_velocity_jitter;
+extern Float switch_movable_aim_particle_floor_y_offset;
+extern Float switch_movable_aim_particle_base_size;
+extern Float switch_movable_aim_particle_size_variation;
+extern CCL_INFO parent_collision_info_1;
+extern CCL_INFO parent_collision_info_0;
+
+Uint8 knuckles_vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET knuckles_vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets[1] = {
+#include "assets/stg33D/knuckles/vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets.inc"
+    { vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets_fields_0(knuckles_vs_rouge_chunk_models_materials, knuckles_vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_01_model = {
+#include "assets/stg33D/knuckles_vs_rouge_scene_geometry_and_materials_01_model.inc"
+    knuckles_vs_rouge_scene_geometry_and_materials_01_model_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_01_vertex_arrays, NULL, knuckles_vs_rouge_scene_geometry_and_materials_01_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_scene_geometry_and_materials_object_01 = {
+#include "assets/stg33D/knuckles_vs_rouge_scene_geometry_and_materials_object_01.inc"
+    knuckles_vs_rouge_scene_geometry_and_materials_object_01_fields_0(&knuckles_vs_rouge_scene_geometry_and_materials_01_model, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_scene_geometry_and_materials_positions_01[6] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_positions_01
+};
+
+NJS_VECTOR knuckles_vs_rouge_scene_geometry_and_materials_vectors_01[6] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_vectors_01
+};
+
+NJS_TEX knuckles_vs_rouge_scene_geometry_and_materials_uvs_01[8] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_uvs_01
+};
+
+GJS_ARRAY knuckles_vs_rouge_scene_geometry_and_materials_02_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles/vs_rouge_scene_geometry_and_materials_02_vertex_arrays.inc"
+    vs_rouge_scene_geometry_and_materials_02_vertex_arrays_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_positions_01, knuckles_vs_rouge_scene_geometry_and_materials_vectors_01, knuckles_vs_rouge_scene_geometry_and_materials_uvs_01),
+};
+
+GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_01[10] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_materials_01
+};
+
+Uint8 knuckles_vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET knuckles_vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets[1] = {
+#include "assets/stg33D/knuckles/vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets.inc"
+    { vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_materials_01, knuckles_vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_02_model = {
+#include "assets/stg33D/knuckles_vs_rouge_scene_geometry_and_materials_02_model.inc"
+    knuckles_vs_rouge_scene_geometry_and_materials_02_model_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_02_vertex_arrays, NULL, knuckles_vs_rouge_scene_geometry_and_materials_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_scene_geometry_and_materials_object_02 = {
+#include "assets/stg33D/knuckles_vs_rouge_scene_geometry_and_materials_object_02.inc"
+    knuckles_vs_rouge_scene_geometry_and_materials_object_02_fields_0(&knuckles_vs_rouge_scene_geometry_and_materials_02_model, NULL, &knuckles_vs_rouge_scene_geometry_and_materials_object_01)
+};
+
+NJS_POINT3 knuckles_vs_rouge_scene_geometry_and_materials_positions_02[60] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_positions_02
+};
+
+NJS_VECTOR knuckles_vs_rouge_scene_geometry_and_materials_vectors_02[60] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_vectors_02
+};
+
+NJS_TEX knuckles_vs_rouge_scene_geometry_and_materials_uvs_02[163] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_uvs_02
+};
+
+GJS_ARRAY knuckles_vs_rouge_scene_geometry_and_materials_03_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles/vs_rouge_scene_geometry_and_materials_03_vertex_arrays.inc"
+    vs_rouge_scene_geometry_and_materials_03_vertex_arrays_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_positions_02, knuckles_vs_rouge_scene_geometry_and_materials_vectors_02, knuckles_vs_rouge_scene_geometry_and_materials_uvs_02),
+};
+
+GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_02[10] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_materials_02
+};
+
+GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_03[1] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_materials_03
+};
+
+GJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_materials_04[1] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_materials_04
+};
+
+Uint8 knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_01[256] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_01
+};
+
+Uint8 knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_02[416] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets[3] = {
+#include "assets/stg33D/knuckles/vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets.inc"
+    { vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_materials_02, knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list) },
+    { vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_fields_1(knuckles_vs_rouge_scene_geometry_and_materials_materials_03, knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_01) },
+    { vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_fields_2(knuckles_vs_rouge_scene_geometry_and_materials_materials_04, knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_model_01 = {
+#include "assets/stg33D/knuckles_vs_rouge_scene_geometry_and_materials_model_01.inc"
+    knuckles_vs_rouge_scene_geometry_and_materials_model_01_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_03_vertex_arrays, NULL, knuckles_vs_rouge_scene_geometry_and_materials_03_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT switch_movable_object_01 = {
+#include "assets/stg33D/switch_movable_object_01.inc"
+    switch_movable_object_01_fields_0(&knuckles_vs_rouge_scene_geometry_and_materials_model_01, &knuckles_vs_rouge_scene_geometry_and_materials_object_02, NULL)
+};
+
+NJS_MATERIAL knuckles_vs_rouge_scene_geometry_and_materials_04_materials[1] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_04_materials
+};
+
+Sint16 knucklesvsrouge_scene_and_materials_halfwords[64] = {
+ASSET_lbl_33_data_31000
+};
+
+NJS_MESHSET_GC24 knuckles_vs_rouge_scene_geometry_and_materials_model_02_mesh_sets = {
+#include "assets/stg33D/knuckles_vs_rouge_scene_geometry_and_materia_l_02_mesh_sets.inc"
+knuckles_vs_rouge_scene_geometry_and_materia_l_02_mesh_sets_fields_0(knucklesvsrouge_scene_and_materials_halfwords)
+};
+
+NJS_POINT3 knuckles_vs_rouge_scene_geometry_and_materials_04_positions[18] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_04_positions
+};
+
+NJS_VECTOR knuckles_vs_rouge_scene_geometry_and_materials_04_normals[18] = {
+ASSET_knuckles_vs_rouge_scene_geometry_and_materials_04_normals
+};
+
+NJS_MODEL knuckles_vs_rouge_scene_geometry_and_materials_model_02 = {
+#include "assets/stg33D/knuckles_vs_rouge_scene_geometry_and_materials_model_02.inc"
+    knuckles_vs_rouge_scene_geometry_and_materials_model_02_fields_0(knuckles_vs_rouge_scene_geometry_and_materials_04_positions, knuckles_vs_rouge_scene_geometry_and_materials_04_normals, (NJS_MESHSET*)&knuckles_vs_rouge_scene_geometry_and_materials_model_02_mesh_sets, knuckles_vs_rouge_scene_geometry_and_materials_04_materials)
+};
+
+NJS_OBJECT switch_movable_object_02 = {
+#include "assets/stg33D/switch_movable_object_02.inc"
+    switch_movable_object_02_fields_0(&knuckles_vs_rouge_scene_geometry_and_materials_model_02, NULL, NULL)
+};
+
+NJS_TEXLIST* knuckles_vs_rouge_scene_geometry_and_materials_texture_list_table[7] = { &switch_movable_texture_list_01, &switch_movable_texture_list_02, &switch_movable_texture_list_04, &switch_movable_texture_list_03, &al_fast_animated_particle_textures, &knuckles_vs_rouge_scenery_motion_settings_texture_list, NULL };
+
+CONTROL_SLOT switch_movable_control_slots[16] = {
+#include "assets/stg33D/switch_movable_word_values.inc"
+    { switch_movable_word_values_fields_0(NULL) },
+    { switch_movable_word_values_fields_1(NULL) },
+    { switch_movable_word_values_fields_2(NULL) },
+    { switch_movable_word_values_fields_3(NULL) },
+    { switch_movable_word_values_fields_4(NULL) },
+    { switch_movable_word_values_fields_5(NULL) },
+    { switch_movable_word_values_fields_6(NULL) },
+    { switch_movable_word_values_fields_7(NULL) },
+    { switch_movable_word_values_fields_8(NULL) },
+    { switch_movable_word_values_fields_9(NULL) },
+    { switch_movable_word_values_fields_10(NULL) },
+    { switch_movable_word_values_fields_11(NULL) },
+    { switch_movable_word_values_fields_12(NULL) },
+    { switch_movable_word_values_fields_13(NULL) },
+    { switch_movable_word_values_fields_14(NULL) },
+    { switch_movable_word_values_fields_15(NULL) },
+};
+
+NJS_POINT3 switch_movable_vectors[1] = {
+ASSET_switch_movable_vectors
+};
+
+Float switch_movable_aim_particle_velocity_jitter =
+ASSET_switch_movable_aim_particle_velocity_jitter
+;
+
+Float switch_movable_aim_particle_floor_y_offset =
+ASSET_switch_movable_aim_particle_floor_y_offset
+;
+
+Float switch_movable_aim_particle_base_size =
+ASSET_switch_movable_aim_particle_base_size
+;
+
+Float switch_movable_aim_particle_size_variation =
+ASSET_switch_movable_aim_particle_size_variation
+;
+
+CCL_INFO parent_collision_info_1 = {
+ASSET_shared_scene_geometry_and_materials_collision_shapes_copy_1
+};
+
+CCL_INFO parent_collision_info_0 = {
+ASSET_shared_scene_geometry_and_materials_collision_shapes_copy_2
+};

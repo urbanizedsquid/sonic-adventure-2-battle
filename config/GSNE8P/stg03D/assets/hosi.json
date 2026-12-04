@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_hosi_particle_size_per_layer!.data:0x106a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_106A8"
+    },
+    {
+      "symbol": "green_forest_hosi_base_particle_size!.data:0x106a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_106A4"
+    },
+    {
+      "symbol": "green_forest_hosi_billboard_pulse_amplitude!.data:0x106e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_106E0"
+    },
+    {
+      "symbol": "green_forest_hosi_vertical_drift_per_layer!.data:0x106d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_106D8"
+    },
+    {
+      "symbol": "green_forest_hosi_vertical_drift!.data:0x106d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_106D4"
+    },
+    {
+      "symbol": "green_forest_hosi_exec_text!.data:0x106c8",
+      "format": "asset:u8:9",
+      "name": "ASSET_green_forest_hosi_exec_text"
+    },
+    {
+      "symbol": "green_forest_hosi_field_radius!.data:0x106a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_106A0"
+    },
+    {
+      "symbol": "green_forest_hosi_harmonic_term_records!.data:0x106ac",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_green_forest_hosi_harmonic_term_records"
+    },
+    {
+      "symbol": "green_forest_hosi_signed_words_1!.data:0x106c4",
+      "format": "asset:s32",
+      "name": "ASSET_green_forest_hosi_signed_words_1"
+    },
+    {
+      "symbol": "green_forest_hosi_signed_words_2!.data:0x106e4",
+      "format": "asset:s32",
+      "name": "ASSET_green_forest_hosi_signed_words_2"
+    },
+    {
+      "symbol": "green_forest_hosi_unsigned_words!.data:0x106dc",
+      "format": "asset:u32",
+      "name": "ASSET_green_forest_hosi_unsigned_words"
+    }
+  ]
+}

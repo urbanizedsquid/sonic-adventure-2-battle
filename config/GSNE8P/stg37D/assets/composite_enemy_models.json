@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_collision_shapes_01!.data:0x120bf0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:8",
+      "name": "ASSET_golem_child_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_02_model_polygon_commands!.data:0x11baf0",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_01!.data:0x11bbd4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_model_03_polygon_commands!.data:0x11bd08",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_02!.data:0x11bf68",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_03_model_polygon_commands!.data:0x11c36c",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_03!.data:0x11c45c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_04_model_polygon_commands!.data:0x11c5c0",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_04!.data:0x11c6a4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_05_model_polygon_commands!.data:0x11c7d8",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_05!.data:0x11cb20",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_model_07_polygon_commands!.data:0x11d05c",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_model_07_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_06!.data:0x11d2bc",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_06_model_polygon_commands!.data:0x11d6c0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_07!.data:0x11d7b0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_07_model_polygon_commands!.data:0x11d914",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_08!.data:0x11db68",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_08"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_08_model_polygon_commands!.data:0x11dec4",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_08_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_09!.data:0x11e20c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_model_11_polygon_commands!.data:0x11e748",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_model_11_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_10!.data:0x11e9a8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_10"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_09_model_polygon_commands!.data:0x11edac",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_09_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_11!.data:0x11f0b4",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_11"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_10_model_polygon_commands!.data:0x11f500",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_10_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_12!.data:0x11fa7c",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_12"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_11_model_polygon_commands!.data:0x120120",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_11_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_13!.data:0x120210",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_13"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_12_model_polygon_commands!.data:0x120374",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_12_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_14!.data:0x120458",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_14"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_model_16_polygon_commands!.data:0x12058c",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_model_16_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_models_vertex_commands_15!.data:0x1207ec",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_models_vertex_commands_15"
+    }
+  ]
+}

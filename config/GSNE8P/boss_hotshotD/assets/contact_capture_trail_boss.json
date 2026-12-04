@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "captureContactDirection!.data:0x1dc28",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_captureContactDirection"
+    }
+  ]
+}

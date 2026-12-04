@@ -1,0 +1,6 @@
+/* Keep the Stage03 bindings for the shared provider. */
+#define movable_object_collision_shapes green_forest_carryable_prop_collision_shapes
+#define skull_collision_shapes green_forest_carryable_prop_small_collision_shape
+#define stg38_sikake_46_128_name green_forest_sikake_46_128_label_2
+#define dry_lagoon_opacity_chunk_textures green_forest_opacity_chunk_textures
+#include "src/STAGE/shared/assets/terrain/collision/sikake_25_collision_and_textures_bindings.inc"

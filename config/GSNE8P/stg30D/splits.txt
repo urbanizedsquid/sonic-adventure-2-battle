@@ -1,0 +1,1011 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+
+stg30D/assets/bombfire_model.c:
+	.data       start:0x000BD7D0 end:0x000BDD7E align:8
+
+
+STAGE/stg30_final_rush/assets/huditem_icon_task.c:
+	.data       start:0x000BDE80 end:0x000BE0BB
+
+stg30D/assets/spark_and_fog_resources.c:
+	.data       start:0x000BE118 end:0x000BE183 align:8
+
+stg30D/assets/lens_flare_textures.c:
+	.data       start:0x000BE188 end:0x000BE5D8 align:8
+
+stg30D/assets/ring_group_textures.c:
+	.data       start:0x000BE5D8 end:0x000BE680
+
+stg30D/assets/emerald_models.c:
+	.data       start:0x000C7608 end:0x000C7D80 align:8
+
+STAGE/stg30_finalrush/assets/ginja_ring_and_sikake_models.c:
+	.data       start:0x000D0040 end:0x000D0ED0 align:32
+
+stg30D/assets/ground_monitor_runtime_assets.c:
+	.data       start:0x000D0ED0 end:0x000D1A90 align:8
+
+
+
+
+
+stg30D/assets/solid_motion_model.c:
+	.data       start:0x000D2DE0 end:0x000D3488 align:8
+
+
+
+
+
+
+
+stg30D/assets/ggs0129.c:
+	.data       start:0x0013BD18 end:0x00141DE6 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg30D/assets/ggs0108.c:
+	.data       start:0x00157FF8 end:0x0015B9D8 align:8
+
+
+
+
+
+
+STAGE/stg30_finalrush/bobbing_variant_factory.c:
+	.text       start:0x00005FFC end:0x0000608C
+	.text       start:0x0000608C end:0x000062A8
+	.rodata     start:0x00000198 end:0x000001A4
+	.data       start:0x00091BE0 end:0x0009359C align:32
+
+STAGE/stg30_finalrush/color_scroll_lifecycle.c:
+	.text       start:0x000062A8 end:0x00006380
+
+STAGE/stg30_finalrush/stage_render_resources.c:
+	.text       start:0x0001D714 end:0x0001E118
+	.rodata     start:0x00000990 end:0x000009B0
+	.bss        start:0x00000AE8 end:0x00000AEC align:8
+
+
+
+
+
+
+
+common/animated_enemy.c:
+	.text       start:0x0004AE04 end:0x0004AE40
+	.text       start:0x0004AE40 end:0x0004BC20
+	.rodata     start:0x000016A0 end:0x000016E8
+	.data       start:0x00117DF0 end:0x00117E0C
+
+
+
+STAGE/stg30_finalrush/stage_scene_hooks.c:
+	.text        start:0x0000E17C end:0x0000E184
+
+
+
+
+stg30D/assets/emerald_scene_names.c:
+	.data       start:0x000C7DD8 end:0x000C7E1D align:8
+
+stg30D/assets/sdk_scene_assets.c:
+	.data       start:0x000C7E20 end:0x000CE580 align:8
+
+
+stg30D/assets/land_chunk_models.c:
+	.data start:0x0004BE20 end:0x0006F0DC align:8
+
+stg30D/assets/land_tables.c:
+	.data start:0x0006F0E0 end:0x0007AFEC align:8
+
+stg30D/assets/land_chunk_entries.c:
+	.data       start:0x0007AFF0 end:0x0007F05C align:8
+
+
+
+stg30D/assets/miu_geometry.c:
+	.text       start:0x00002430 end:0x00002CF8
+	.rodata     start:0x000000A8 end:0x000000B8
+	.data start:0x00083A00 end:0x0008795C align:32
+
+stg30D/assets/miu_scene_models.c:
+	.data start:0x00087960 end:0x0008C340 align:32
+
+
+
+stg30D/assets/scenery_render_assets.c:
+	.data start:0x0008FFE0 end:0x00091B78 align:32
+
+
+
+stg30D/assets/color_scroll_models.c:
+	.data start:0x000935A0 end:0x000946F4 align:32
+
+
+
+
+
+
+
+stg30D/assets/background_texture_archive.c:
+	.data       start:0x000A5420 end:0x000BD6B0 align:32
+
+
+
+
+
+
+
+stg30D/assets/glint_textures.c:
+	.data start:0x000BE0C0 end:0x000BE118 align:8
+
+stg30D/assets/sine_particle_resources.c:
+	.data       start:0x000BE680 end:0x000BE6FE align:8
+
+
+
+stg30D/assets/snow_textures.c:
+	.data start:0x000BE8D8 end:0x000BEA5F align:8
+
+
+
+stg30D/assets/randomized_splash_particles.c:
+	.data       start:0x000BEA60 end:0x000BEB68 align:8
+
+stg30D/assets/activation_particle_resources.c:
+	.data       start:0x000BEBA0 end:0x000BECCD align:8
+
+stg30D/assets/diffuse_model.c:
+	.data       start:0x000C0620 end:0x000C1348 align:8
+
+
+
+
+
+stg30D/assets/sand_ocean_chao_key_models.c:
+	.data       start:0x000C26F8 end:0x000C2F08 align:8
+
+
+
+
+
+stg30D/assets/chao_key_resources.c:
+	.data       start:0x000C2F48 end:0x000C2FA0
+
+
+stg30D/assets/sikake_20_21_models.c:
+	.data       start:0x000C4220 end:0x000C4F08 align:32
+
+
+stg30D/assets/breakable_container_models.c:
+	.data       start:0x000C4F20 end:0x000C5EFD align:32
+
+STAGE/stg30_finalrush/burst_effect.c:
+	.text       start:0x00000200 end:0x00001F9C
+	.rodata     start:0x00000008 end:0x000000A0
+	.data       start:0x00080520 end:0x000836C0 align:32
+
+STAGE/stg30_finalrush/continuous_path.c:
+	.text       start:0x00002130 end:0x00002430
+
+
+STAGE/stg30_finalrush/glindrb.c:
+	.text       start:0x00002CF8 end:0x0000303C
+	.text       start:0x0000303C end:0x000031F4
+	.rodata     start:0x000000B8 end:0x000000C0
+
+common/lightbar.c:
+	.text       start:0x000031F4 end:0x000035F4
+	.rodata     start:0x000000C0 end:0x000000D8
+	.data       start:0x0008E0E8 end:0x0008E0F4 align:8
+
+STAGE/stg30_finalrush/meteor_placement.c:
+	.text       start:0x000035F4 end:0x00003F5C
+	.rodata     start:0x000000D8 end:0x00000120
+	.data       start:0x0008E0F8 end:0x0008FFE0 align:8
+
+STAGE/stg30_finalrush/ringkaz.c:
+	.text       start:0x00003F5C end:0x0000402C
+	.text       start:0x0000402C end:0x00004248
+	.rodata     start:0x00000120 end:0x00000128
+
+STAGE/stg30_finalrush/strocket.c:
+	.text       start:0x00004248 end:0x00005DE8
+	.rodata     start:0x00000128 end:0x0000018C
+	.data start:0x00091B78 end:0x00091BD8 align:8
+
+STAGE/stg30_finalrush/sound_tunnel.c:
+	.text       start:0x00005DE8 end:0x00005FFC
+	.rodata     start:0x00000190 end:0x00000198
+
+
+common/color_scroll_display.c:
+	.text       start:0x00006380 end:0x000064C0
+	.rodata     start:0x000001A8 end:0x000001B0
+
+STAGE/stg30_finalrush/frstage.c:
+	.text       start:0x00006628 end:0x0000691C
+	.rodata     start:0x000001B0 end:0x000001CC align:8
+	.text       start:0x0000691C end:0x00006AF4
+	.data start:0x00094B80 end:0x000989C4 align:32
+
+STAGE/stg30/player_motion_lifecycle.c:
+	.text       start:0x00006AF4 end:0x00006D84
+
+common/stage_entry.c:
+	.text       start:0x00006D84 end:0x00006DB0
+
+STAGE/stg30/background_controller.c:
+	.text       start:0x00006DB0 end:0x00008D34
+	.rodata     start:0x000001D0 end:0x000002B8
+	.bss        start:0x00000028 end:0x00000664 align:8
+	.data       start:0x0009A740 end:0x0009C8F4 align:8
+
+
+
+STAGE/stg30_finalrush/stage_light_file_default_suffix.c:
+	.text       start:0x00008D34 end:0x00008F94
+	.data       start:0x000BD6B0 end:0x000BD6B8
+
+STAGE/stg30_finalrush/contact_shadow_query.c:
+	.text       start:0x00008F94 end:0x000090B4
+
+STAGE/stg30_finalrush/contact_capture_trail.c:
+	.text       start:0x000090B4 end:0x0000E050
+	.rodata     start:0x000002B8 end:0x000003BC
+	.data       start:0x000BD6B8 end:0x000BD7CA align:8
+
+stg30D/assets/land_scene_and_background_scroll.c:
+	.bss        start:0x00000000 end:0x00000028 align:8
+	.data start:0x00000000 end:0x0004BE1C align:32
+
+
+stg30D/assets/capture_registry_storage.c:
+	.bss        start:0x00000668 end:0x00000A88 align:8
+
+
+common/region_query.c:
+	.text       start:0x0000E050 end:0x0000E17C
+	.rodata     start:0x000003C0 end:0x000003CC
+
+STAGE/stg30_finalrush/scaled_effect_model.c:
+	.text       start:0x0000E184 end:0x0000E24C
+	.rodata     start:0x000003D0 end:0x000003D8
+
+common/ef_crash3d.c:
+	.text       start:0x0000E24C end:0x00010188
+	.rodata     start:0x000003D8 end:0x0000043C
+
+common/falling_particle.c:
+	.text       start:0x00010188 end:0x000103E4
+	.rodata     start:0x00000440 end:0x00000468
+
+STAGE/stg30_finalrush/flash_effect.c:
+	.data       start:0x000BDD80 end:0x000BDE80 align:8
+	.text       start:0x000103E4 end:0x00010A40
+	.rodata     start:0x00000468 end:0x000004A0
+
+common/item_icons.c:
+	.text       start:0x00010A40 end:0x000114B4
+	.rodata     start:0x000004A0 end:0x000004E8
+
+common/spark_particle.c:
+	.text       start:0x000114B4 end:0x000117C0
+	.rodata     start:0x000004E8 end:0x00000510
+
+
+stg30D/assets/particle_and_cache_state.c:
+	.bss        start:0x00000AA0 end:0x00000ADC align:8
+
+
+
+STAGE/stg30_finalrush/stage_fog.c:
+	.text       start:0x000117C0 end:0x00011F1C
+	.rodata     start:0x00000510 end:0x00000538
+	.bss        start:0x00000A88 end:0x00000AA0 align:8
+
+common/lens_flare.c:
+	.text       start:0x00011F1C end:0x000127AC
+	.rodata     start:0x00000538 end:0x0000057C
+
+STAGE/stg30_finalrush/ring_particle_seed.c:
+	.text       start:0x000127AC end:0x00012E54
+	.rodata     start:0x00000580 end:0x0000059C
+
+
+
+STAGE/stg30_finalrush/flutter_particle.c:
+	.text       start:0x00012E54 end:0x0001370C
+	.rodata     start:0x000005A0 end:0x000005E8
+
+
+common/collision_volume.c:
+	.text       start:0x0001370C end:0x00013AB0
+	.rodata     start:0x000005E8 end:0x000005F0
+
+common/sine_particle.c:
+	.text       start:0x00013AB0 end:0x00014118
+	.rodata     start:0x000005F0 end:0x00000624
+
+common/drift_particle.c:
+	.text       start:0x00014118 end:0x000148E8
+	.rodata     start:0x00000628 end:0x00000664
+
+
+STAGE/stg30_finalrush/stage_collision_volumes.c:
+	.data       start:0x000BE700 end:0x000BE8D8 align:8
+	.text       start:0x000148E8 end:0x00014B68
+
+common/snow_particle.c:
+	.text       start:0x00014B68 end:0x00015580
+	.rodata     start:0x00000668 end:0x000006A8
+
+common/randomized_particle.c:
+	.text       start:0x00015580 end:0x000159A4
+	.rodata     start:0x000006A8 end:0x000006D4
+
+
+common/six_point/six_point_particle.c:
+	.text       start:0x000159A4 end:0x000161AC
+	.rodata     start:0x000006D8 end:0x000006FC
+	.data       start:0x000BEB68 end:0x000BEBA0 align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x000161AC end:0x00016368
+	.rodata     start:0x00000700 end:0x00000728
+
+OBJECT/wphole.c:
+	.text       start:0x00016368 end:0x000173A8
+	.rodata     start:0x00000728 end:0x00000778
+
+common/stage_message_files_with_dense_tables.c:
+	.text       start:0x000173A8 end:0x000176E8
+
+
+
+STAGE/stg30_finalrush/launch_platform.c:
+	.text       start:0x000176E8 end:0x000180A8
+	.rodata     start:0x00000778 end:0x000007B8
+
+
+stg30D/mobile_land_repeat.c:
+	.text       start:0x000180A8 end:0x0001852C
+	.rodata     start:0x000007B8 end:0x000007D4
+
+STAGE/stg30_finalrush/model_animation.c:
+	.text       start:0x0001852C end:0x00018728
+
+STAGE/stg30_finalrush/bunchin.c:
+	.data       start:0x000C1360 end:0x000C26F8 align:32
+	.text       start:0x00018728 end:0x00019B84
+	.rodata     start:0x000007D8 end:0x0000081C
+
+common/chao_key_with_collision/chao_key.c:
+	.text       start:0x00019B84 end:0x0001A644
+	.rodata     start:0x00000820 end:0x0000086C
+	.data       start:0x000C2F08 end:0x000C2F48 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001A644 end:0x0001A9F8
+	.rodata     start:0x00000870 end:0x00000890
+
+STAGE/stg30_finalrush/falling_reward_box.c:
+	.text       start:0x0001A9F8 end:0x0001B27C
+	.text       start:0x0001B27C end:0x0001B368
+	.rodata     start:0x00000890 end:0x000008D8
+	.data       start:0x000C3A80 end:0x000C4210 align:32
+
+common/iron_container.c:
+	.text       start:0x0001B368 end:0x0001BF80
+	.rodata     start:0x000008D8 end:0x00000920
+
+STAGE/shared/wood_container_with_cache/wood_container.c:
+	.text       start:0x0001BF80 end:0x0001CDC4
+	.rodata     start:0x00000920 end:0x00000974
+	.bss        start:0x00000AE0 end:0x00000AE4 align:8
+
+common/ring_placement.c:
+	.text       start:0x0001CDC4 end:0x0001D714
+	.rodata     start:0x00000978 end:0x0000098C
+
+
+STAGE/shared/placement_target.c:
+	.text       start:0x0001E118 end:0x0001EB3C
+	.rodata     start:0x000009B0 end:0x000009D0
+	.bss        start:0x00000AF0 end:0x00001138 align:8
+	.data       start:0x000C6FA0 end:0x000C6FA8 align:8
+
+
+
+STAGE/stg30_finalrush/particle_emitter.c:
+	.text       start:0x0001EB3C end:0x0001F510
+	.rodata     start:0x000009D0 end:0x00000A00
+	.data       start:0x000C6FA8 end:0x000C7024
+
+
+
+stg30D/assets/sikake_09_textures.c:
+	.data start:0x000C7028 end:0x000C7060 align:8
+
+stg30D/assets/collectible_texture_model.c:
+	.data start:0x000C7060 end:0x000C7608 align:8
+
+
+
+
+
+stg30D/assets/hint_box_fallback_message.c:
+	.data       start:0x000CE5B0 end:0x000CE5E8 align:8
+
+stg30D/assets/city_escape_rotating_platform.c:
+	.data       start:0x000CE5E8 end:0x000D0010 align:8
+
+STAGE/stg30_finalrush/o_kdasiba.c:
+	.text       start:0x000277B0 end:0x00028164
+	.rodata     start:0x00000BC8 end:0x00000C14
+	.data       start:0x000D2420 end:0x000D2DDC align:32
+
+stg30D/assets/ring_and_activation_controls.c:
+	.data       start:0x000D3488 end:0x000D34E8 align:8
+
+stg30D/assets/interaction_models.c:
+	.data start:0x000D3500 end:0x000D5290 align:32
+
+
+
+OBJECT/stg30D/assets/upgrade_pickup_info.c:
+	.data       start:0x000EA960 end:0x000EAF78 align:8
+
+STAGE/stg30_finalrush/emerald.c:
+	.text       start:0x0001F510 end:0x000220C0
+	.rodata     start:0x00000A00 end:0x00000A50
+	.data       start:0x000C7D80 end:0x000C7DD8
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x000220C0 end:0x00022320
+	.rodata     start:0x00000A50 end:0x00000A58
+
+STAGE/shared/sorted_goal_ring/goal_ring_task.c:
+	.text       start:0x00022320 end:0x0002363C
+	.rodata     start:0x00000A58 end:0x00000AB0
+
+
+common/message_file_cache.c:
+	.text       start:0x0002363C end:0x00023704
+
+STAGE/stg30_finalrush/hint_box.c:
+	.text       start:0x00023704 end:0x00024124
+	.rodata     start:0x00000AB0 end:0x00000ADC
+	.data       start:0x000CE580 end:0x000CE5B0 align:8
+
+common/rotating_platform_local_state.c:
+	.text       start:0x00024124 end:0x00024C90
+	.rodata     start:0x00000AE0 end:0x00000B08
+	.data       start:0x000D0010 end:0x000D0034 align:8
+	.bss        start:0x00001150 end:0x00001154 align:8
+
+STAGE/shared/ground_item_controller.c:
+	.text       start:0x00024C90 end:0x00025E38
+	.rodata     start:0x00000B08 end:0x00000B40
+
+
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x00025E38 end:0x000269B4
+	.text       start:0x000269B4 end:0x00026AE0
+	.data       start:0x000D1A90 end:0x000D1AB8
+	.rodata     start:0x00000B40 end:0x00000B7C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x00026AE0 end:0x000277B0
+	.data       start:0x000D1AB8 end:0x000D2410
+	.rodata     start:0x00000B80 end:0x00000BC4
+
+
+
+
+common/triggered_solid_motion.c:
+	.text       start:0x00028164 end:0x00028B80
+	.rodata     start:0x00000C18 end:0x00000C4C
+
+stg30D/conditional_item.c:
+	.text       start:0x00028B80 end:0x00028D98
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00028D98 end:0x00029D0C
+	.rodata     start:0x00000C50 end:0x00000C80
+
+common/conditional_spring.c:
+	.text       start:0x00029D0C end:0x0002A040
+
+common/activation_field.c:
+	.text       start:0x0002A040 end:0x0002B25C
+	.rodata     start:0x00000C80 end:0x00000CA8
+
+common/stage_interaction.c:
+	.text       start:0x0002B25C end:0x0002BCC0
+	.rodata     start:0x00000CA8 end:0x00000CD8
+
+STAGE/stg30_finalrush/upgrade_item.c:
+	.text       start:0x0002BCC0 end:0x0002DE10
+	.rodata     start:0x00000CD8 end:0x00000D48
+
+STAGE/stg30_final_rush/omochao_fallback_dialogue.c:
+	.data       start:0x000EAFA0 end:0x000EFE24 align:32
+	.text       start:0x0002E828 end:0x00032C34
+	.rodata     start:0x00000D48 end:0x00000E2C
+
+
+
+stg30D/assets/sikake_17_models.c:
+	.data start:0x000EFE40 end:0x000F22E0 align:32
+
+common/fragment_collapse.c:
+	.text       start:0x00032C34 end:0x00033700
+	.rodata     start:0x00000E30 end:0x00000E78
+
+stg30D/assets/object_interaction_state.c:
+	.bss        start:0x00001158 end:0x00001180 align:8
+
+stg30D/assets/emerald_goal_and_hint_state.c:
+	.bss        start:0x00001138 end:0x0000114C align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x0003375C end:0x00035A18
+	.rodata     start:0x00000E78 end:0x00000F10
+	.data       start:0x000F22E0 end:0x000F3B60
+	.bss        start:0x00001180 end:0x00001190
+
+
+common/range_task_idle.c:
+	.text       start:0x00035A18 end:0x00035A40
+
+STAGE/stg30_finalrush/launcher_with_collision_presets.c:
+	.data       start:0x000F6300 end:0x000F8170 align:32
+	.text       start:0x00035A40 end:0x000376A4
+	.rodata     start:0x00000F10 end:0x00000FA8
+
+stg30D/assets/movable_switch_models.c:
+	.data       start:0x000F8180 end:0x000FB0A0 align:32
+
+
+
+stg30D/assets/dust_textures.c:
+	.data start:0x001039E0 end:0x00103A80 align:8
+
+
+
+common/switch_movable.c:
+	.text       start:0x000376A4 end:0x00039148
+	.rodata     start:0x00000FA8 end:0x00001038
+
+common/savepoint.c:
+	.text       start:0x00039354 end:0x0003A3E4
+	.rodata     start:0x00001038 end:0x0000106C
+	.data       start:0x000FD410 end:0x000FD45C
+
+STAGE/stg30_finalrush/rotating_pickup.c:
+	.text       start:0x0003AA48 end:0x0003BEF4
+	.rodata     start:0x00001070 end:0x000010C0
+
+common/qfabsf.c:
+	.text       start:0x0003BEF4 end:0x0003BF14
+
+STAGE/stg30_finalrush/o_skull.c:
+	.text       start:0x0003BF14 end:0x0003C74C
+	.rodata     start:0x000010C0 end:0x000010F8
+
+stg30D/soap_switch.c:
+	.text       start:0x0003C74C end:0x0003C938
+
+STAGE/stg30_finalrush/falling_placement.c:
+	.text       start:0x0003C938 end:0x0003CCDC
+	.rodata     start:0x000010F8 end:0x00001120
+
+
+stg30D/assets/savepoint_hint_and_pickup_state.c:
+	.bss        start:0x00001190 end:0x000011A8 align:8
+
+OBJECT/o_spring.c:
+	.text       start:0x0003CCDC end:0x0003DE00
+	.rodata     start:0x00001120 end:0x0000117C
+	.bss        start:0x000011A8 end:0x000011AC
+
+
+stg30D/assets/projectile_effect_task_state.c:
+	.bss        start:0x000011C0 end:0x000011E8 align:8
+
+
+stg30D/assets/enemy_texture_task_state.c:
+	.bss        start:0x000031E8 end:0x00003204 align:8
+
+common/phase_particle.c:
+	.text       start:0x0003DE00 end:0x0003F154
+	.rodata     start:0x00001180 end:0x000011DC
+
+common/pressure_point_registry.c:
+	.text       start:0x0003F154 end:0x0003F1E8
+
+STAGE/stg30_finalrush/bouncing_switch.c:
+	.text       start:0x0003F1E8 end:0x0003F260
+	.text       start:0x0003F260 end:0x00040998
+	.rodata     start:0x000011E0 end:0x00001268
+
+
+
+
+STAGE/stg30_finalrush/spring_player_platform.c:
+	.data       start:0x00103A80 end:0x001068AC align:32
+	.text       start:0x00040998 end:0x00041EE0
+	.rodata     start:0x00001268 end:0x000012C8
+	.bss        start:0x000011B0 end:0x000011B4 align:8
+
+stg30D/assets/chunk_prop_linked_model.c:
+	.data       start:0x001068B0 end:0x001084C0 align:8
+
+
+
+
+
+
+
+stg30D/assets/expanding_projectile_meshes.c:
+	.data       start:0x00108E98 end:0x00109448 align:8
+
+
+
+
+
+
+
+STAGE/stg30_finalrush/wsmmls.c:
+	.text       start:0x00041EE0 end:0x00041F68
+
+common/player_reward_trigger.c:
+	.text       start:0x00041F68 end:0x00042194
+	.rodata     start:0x000012C8 end:0x000012D0
+
+
+common/streak.c:
+	.text       start:0x000422F8 end:0x000428AC
+	.rodata     start:0x000012D8 end:0x00001300
+
+
+common/enemy_bomb_with_texture_task/enemy_bomb.c:
+	.text       start:0x000428AC end:0x00044328
+	.rodata     start:0x00001300 end:0x00001394
+	.bss        start:0x000011B8 end:0x000011BC align:8
+
+STAGE/stg30_finalrush/attachment_projectile.c:
+	.text       start:0x00044328 end:0x000452C8
+	.rodata     start:0x00001398 end:0x000013F0
+	.data       start:0x001084C0 end:0x00108D18 align:8
+
+
+
+common/shrinking_sprite.c:
+	.text       start:0x000452C8 end:0x00045838
+	.rodata     start:0x000013F0 end:0x00001430
+
+STAGE/stg30_finalrush/enemy_bullet.c:
+	.text       start:0x00045838 end:0x000465A0
+	.rodata     start:0x00001430 end:0x00001474
+	.data       start:0x00108D18 end:0x00108E94 align:8
+
+STAGE/stg30/enemy_laser.c:
+	.text       start:0x000465A0 end:0x00047210
+	.rodata     start:0x00001478 end:0x000014B0
+
+STAGE/stg30_finalrush/enemy_light_particle_queue.c:
+	.text       start:0x00047210 end:0x0004752C
+	.rodata     start:0x000014B0 end:0x00001520
+	.bss        start:0x000011E8 end:0x000031E8
+
+
+common/fade_sprite.c:
+	.text       start:0x0004752C end:0x00047820
+	.rodata     start:0x00001520 end:0x00001544
+
+STAGE/stg32_meteorherd/enemy_light.c:
+	.text       start:0x00047820 end:0x0004797C
+	.data       start:0x00109448 end:0x00109463
+
+STAGE/stg30_finalrush/timed_burst.c:
+	.text       start:0x0004797C end:0x00048DC0
+	.rodata     start:0x00001548 end:0x00001604
+	.data       start:0x00109468 end:0x0010B3B8 align:8
+	.text       start:0x00048DC0 end:0x00048EEC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg30D/assets/animated_enemy_polygon_commands.c:
+	.data       start:0x00116A28 end:0x00117DEF align:8
+
+
+
+
+
+STAGE/stg30_finalrush/path_enemy.c:
+	.data       start:0x0010B3B8 end:0x00116A28 align:8
+	.text       start:0x00048EEC end:0x0004AE04
+	.rodata     start:0x00001608 end:0x000016A0
+
+
+
+stg30D/chain_enemy_stage_state.c:
+	.bss        start:0x00003208 end:0x00003270 align:8
+
+stg30D/assets/chain_enemy_texture_and_model.c:
+	.data start:0x00117E10 end:0x001186D0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg30_finalrush/chain_enemy_stage_texture_tasks.c:
+	.text       start:0x0004BC20 end:0x0004BC5C
+
+STAGE/stg30_finalrush/chain_enemy.c:
+	.text       start:0x0004BC5C end:0x000514EC
+	.rodata     start:0x000016E8 end:0x000017AC
+	.data       start:0x001186D0 end:0x00139A24 align:8
+
+STAGE/stg30_final_rush/assets/patrol_shooter_texture_literals.c:
+	.data       start:0x00139A28 end:0x0013BD18 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+common/kumi_enemy_texture_tasks.c:
+	.text       start:0x000514EC end:0x00051608
+
+STAGE/stg30_finalrush/kumi_enemy.c:
+	.text       start:0x00051608 end:0x00053A34
+	.rodata     start:0x000017B0 end:0x0000184C
+	.data       start:0x00141DE8 end:0x00141E34 align:8
+
+
+
+
+STAGE/stg30_finalrush/ai_enemy.c:
+	.bss        start:0x00003288 end:0x000032C0 align:8
+	.text       start:0x00053A34 end:0x000564E0
+	.data       start:0x00141E38 end:0x00151A20 align:8
+	.rodata     start:0x00001850 end:0x00001928
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg30_finalrush/golem_child.c:
+	.text       start:0x000564E0 end:0x00059090
+	.text       start:0x00059090 end:0x000591E0
+	.rodata     start:0x00001928 end:0x000019D8
+	.data       start:0x00151A20 end:0x00157FF8 align:8
+	.bss        start:0x000032C0 end:0x000032C8 align:8
+
+
+
+stg30D/kyoko_actor.c:
+	.text       start:0x000591E0 end:0x0005B604
+	.rodata     start:0x000019D8 end:0x00001A98
+	.data       start:0x0015B9D8 end:0x0015BA64
+
+STAGE/stg30_finalrush/stage_services.c:
+	.text       start:0x0002DE10 end:0x0002E828
+	.data       start:0x000EAF78 end:0x000EAF8F align:8
+
+common/message_cycle.c:
+	.text       start:0x0003A3E4 end:0x0003AA48
+
+
+
+stg30D/assets/ginja_geometry.c:
+	.data start:0x001012C0 end:0x001039DF align:32
+
+
+stg30D/assets/chunk_models.c:
+	.data start:0x000989C8 end:0x0009A73F align:8
+
+
+
+
+
+
+
+stg30D/assets/render_objects.c:
+	.data start:0x0008C340 end:0x0008E0E8 align:32
+
+stg30D/assets/upgrade_item_model.c:
+	.data       start:0x000D64F0 end:0x000EA95E align:8
+
+
+stg30D/assets/ring_texture_chunk_model.c:
+	.data       start:0x000F3B60 end:0x000F3E48 align:32
+
+
+# Parent-owned collision lifecycle.
+STAGE/shared/capsule/capsule_parent_collision/switch_movable.c:
+	.text        start:0x00039148 end:0x00039354
+	.data start:0x000FB0A0 end:0x000FB100 align:8
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00033700 end:0x0003375C
+
+stg30D/reward_trigger_display.c:
+	.text       start:0x00042194 end:0x00042198
+
+common/chunk_prop.c:
+	.text       start:0x00042198 end:0x000422F8
+	.rodata     start:0x000012D0 end:0x000012D4
+
+stg30D/assets/sikake_12_13_16_models.c:
+	.data start:0x000FD460 end:0x000FEAA0 align:8
+
+stg30D/assets/rotating_pickup_models.c:
+	.data       start:0x000FEAA0 end:0x0010063F align:32
+
+stg30D/assets/savepoint_models.c:
+	.data       start:0x000FB100 end:0x000FD410 align:8
+
+
+
+stg30D/assets/placement_target_models.c:
+	.data       start:0x000C5F00 end:0x000C6FA0 align:8
+
+stg30D/assets/stage_paths.c:
+	.data       start:0x0009C900 end:0x000A541F align:32
+
+
+
+
+
+
+
+
+
+stg30D/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x000BECE0 end:0x000C061D align:32
+
+
+
+
+stg30D/assets/weapons_bed_launcher_root.c:
+	.data       start:0x000F3E48 end:0x000F6300 align:8
+
+
+stg30D/assets/chao_pipe_models.c:
+	.data       start:0x000C2FA0 end:0x000C3A64 align:8
+
+stg30D/assets/stage_chunk_display_models.c:
+	.data       start:0x00100640 end:0x001012B4 align:8
+
+
+
+
+
+
+
+
+
+STAGE/stg30_finalrush/glow_range_lifecycle.c:
+	.text       start:0x00000000 end:0x000000B8
+	.text       start:0x000000B8 end:0x00000200
+	.rodata     start:0x00000000 end:0x00000004
+	.data start:0x0007F060 end:0x00080520 align:32
+
+STAGE/stg30_finalrush/uv_range_lifecycle.c:
+	.text       start:0x00001F9C end:0x00002054
+	.text       start:0x00002054 end:0x00002130
+	.rodata     start:0x000000A0 end:0x000000A4
+	.data       start:0x000836C0 end:0x000839FC align:32
+
+STAGE/stg30_finalrush/scrolling_model.c:
+	.text       start:0x000064C0 end:0x00006628
+	.data start:0x00094700 end:0x00094B78 align:32
+
+
+
+
+
+stg30D/assets/interaction_messages.c:
+	.data       start:0x000D5290 end:0x000D64F0 align:8
+
+
+stg30D/assets/kumi_texture_task_handles.c:
+	.bss        start:0x00003270 end:0x00003284 align:8
+
+
+stg30D/assets/kyoko_texture_state.c:
+	.bss        start:0x000032C8 end:0x000032CC align:8

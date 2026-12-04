@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_ninja_meshes_materials_02!.data:0x566f4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_mission_2p_ninja_meshes_materials_02"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_mesh_sets_mesh_materials!.data:0x566a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_ninja_meshes_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_01_vertices!.data:0x56cf8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_mission_2p_ninja_meshes_01_vertices"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_02_vertices!.data:0x56fb8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_mission_2p_ninja_meshes_02_vertices"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_mesh_sets_display_list!.data:0x56700",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_mission_2p_ninja_meshes_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_mesh_sets_display_list_01!.data:0x569a0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_mission_2p_ninja_meshes_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_model_01_polygons!.data:0x56c18",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_mission_2p_ninja_meshes_model_01_polygons"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_model_02_polygons!.data:0x56e98",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_mission_2p_ninja_meshes_model_02_polygons"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_normals_01!.data:0x55b04",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_mission_2p_ninja_meshes_normals_01"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_positions!.data:0x553e4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_mission_2p_ninja_meshes_positions"
+    },
+    {
+      "symbol": "mission_2p_ninja_meshes_uvs_02!.data:0x56224",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_mission_2p_ninja_meshes_uvs_02"
+    }
+  ]
+}

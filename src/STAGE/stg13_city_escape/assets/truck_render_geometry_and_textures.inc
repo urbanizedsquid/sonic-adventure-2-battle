@@ -1,0 +1,1233 @@
+#include "assets/stg13D/truck_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include <OBJECT/chunk_geometry.h>
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[28];
+    Uint32 end;
+} CnkNormalStream28;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[86];
+    Uint32 end;
+} CnkNormalStream86;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[20];
+    Uint32 end;
+} CnkNormalStream20;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[36];
+    Uint32 end;
+} CnkNormalStream36;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[24];
+    Uint32 end;
+} CnkNormalStream24;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[122];
+    Uint32 end;
+} CnkNormalStream122;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkNormalStream28[(sizeof(CnkNormalStream28)==684)?1:-1];
+typedef char CheckSize_CnkNormalStream86[(sizeof(CnkNormalStream86)==2076)?1:-1];
+typedef char CheckSize_CnkNormalStream20[(sizeof(CnkNormalStream20)==492)?1:-1];
+typedef char CheckSize_CnkNormalStream36[(sizeof(CnkNormalStream36)==876)?1:-1];
+typedef char CheckSize_CnkNormalStream24[(sizeof(CnkNormalStream24)==588)?1:-1];
+typedef char CheckSize_CnkNormalStream122[(sizeof(CnkNormalStream122)==2940)?1:-1];
+extern char city_escape_gun_logo001_label_1[12];
+extern char city_escape_gun_t1_label[7];
+extern char city_escape_light1_label[7];
+extern char city_escape_miu32_ce002_label_3[12];
+extern char city_escape_miu32_ce006_label_2[12];
+extern char city_escape_sikake_20_128_label_1[14];
+extern char city_escape_truck1_label[7];
+extern char city_escape_truck2_label[7];
+extern char city_escape_truck3_label[7];
+extern char city_escape_wheel1_label[7];
+extern char city_escape_light2_label[7];
+extern NJS_TEXNAME city_escape_truck_models_texture_list_1_names[11];
+#include <STAGE/stg13_city_escape/truck_runtime.h>
+extern NJS_POINT3 city_escape_truck_models_geometry_object_1_model_vertex_arrays_1_components[28];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_1_model_vertex_arrays_2_components[28];
+extern NJS_TEX city_escape_truck_models_geometry_object_1_model_vertex_arrays_3_components[30];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_1_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_1_1_display_list[96];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_1[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_2_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_2_1_display_list[64];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_2[1];
+extern GJS_MODEL city_escape_truck_models_geometry_object_1_model;
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_2_model_vertex_arrays_1_components[28];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_2_model_vertex_arrays_2_components[28];
+extern NJS_TEX city_escape_truck_models_geometry_object_2_model_vertex_arrays_3_components[30];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_3_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_3_1_display_list[96];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_3[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_4_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_4_1_display_list[64];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_4[1];
+extern GJS_MODEL city_escape_truck_models_geometry_object_2_model;
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_3_model_vertex_arrays_1_components[86];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_3_model_vertex_arrays_2_components[86];
+extern NJS_TEX city_escape_truck_models_geometry_object_3_model_vertex_arrays_3_components[182];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_3_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_1_materials[10];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_2_materials[3];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_4_materials[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_5_materials[3];
+extern Uint8 city_escape_truck_models_geometry_meshes_5_1_display_list[96];
+extern Uint8 city_escape_truck_models_geometry_meshes_5_2_display_list[480];
+extern Uint8 city_escape_truck_models_geometry_meshes_5_3_display_list[160];
+extern Uint8 city_escape_truck_models_geometry_meshes_5_4_display_list[32];
+extern Uint8 city_escape_truck_models_geometry_meshes_5_5_display_list[64];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_5[5];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_6_1_materials[10];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_6_2_materials[5];
+extern Uint8 city_escape_truck_models_geometry_meshes_6_1_display_list[32];
+extern Uint8 city_escape_truck_models_geometry_meshes_6_2_display_list[320];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_6[2];
+extern GJS_MODEL city_escape_truck_models_geometry_object_3_model;
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_4_model_vertex_arrays_1_components[20];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_4_model_vertex_arrays_2_components[20];
+extern NJS_TEX city_escape_truck_models_geometry_object_4_model_vertex_arrays_3_components[22];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_4_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_7_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_7_1_display_list[64];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_7[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_8_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_8_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_8[1];
+extern GJS_MODEL city_escape_truck_models_geometry_object_4_model;
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_5_model_vertex_arrays_1_components[36];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_5_model_vertex_arrays_2_components[36];
+extern NJS_TEX city_escape_truck_models_geometry_object_5_model_vertex_arrays_3_components[46];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_9_1_materials[10];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_9_2_materials[1];
+extern Uint8 city_escape_truck_models_geometry_meshes_9_1_display_list[160];
+extern Uint8 city_escape_truck_models_geometry_meshes_9_2_display_list[64];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_9[2];
+extern GJS_MODEL city_escape_truck_models_geometry_object_5_model;
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_6_model_vertex_arrays_1_components[24];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_6_model_vertex_arrays_2_components[24];
+extern NJS_TEX city_escape_truck_models_geometry_object_6_model_vertex_arrays_3_components[40];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_6_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_10_1_materials[10];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_10_2_materials[1];
+extern Uint8 city_escape_truck_models_geometry_meshes_10_1_display_list[160];
+extern Uint8 city_escape_truck_models_geometry_meshes_10_2_display_list[64];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_10[2];
+extern GJS_MODEL city_escape_truck_models_geometry_object_6_model;
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_7_model_vertex_arrays_1_components[20];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_7_model_vertex_arrays_2_components[20];
+extern NJS_TEX city_escape_truck_models_geometry_object_7_model_vertex_arrays_3_components[22];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_7_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_11_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_11_1_display_list[64];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_11[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_12_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_12_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_12[1];
+extern GJS_MODEL city_escape_truck_models_geometry_object_7_model;
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_8_model_vertex_arrays_1_components[122];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_8_model_vertex_arrays_2_components[122];
+extern NJS_TEX city_escape_truck_models_geometry_object_8_model_vertex_arrays_3_components[229];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_8_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_13_1_materials[10];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_13_2_materials[3];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_13_4_materials[1];
+extern Uint8 city_escape_truck_models_geometry_meshes_13_1_display_list[128];
+extern Uint8 city_escape_truck_models_geometry_meshes_13_2_display_list[448];
+extern Uint8 city_escape_truck_models_geometry_meshes_13_3_display_list[320];
+extern Uint8 city_escape_truck_models_geometry_meshes_13_4_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_13[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_14_1_materials[9];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_14_2_materials[6];
+extern Uint8 city_escape_truck_models_geometry_meshes_14_1_display_list[320];
+extern Uint8 city_escape_truck_models_geometry_meshes_14_2_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_14[2];
+extern GJS_MODEL city_escape_truck_models_geometry_object_8_model;
+
+extern Sint16 city_escape_truck_models_chunk_object_1_model_polygons[112];
+extern CnkNormalStream28 city_escape_truck_models_chunk_object_1_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_1_model;
+extern NJS_CNK_OBJECT city_escape_truck_models_chunk_object_1;
+extern Sint16 city_escape_truck_models_chunk_object_2_model_polygons[112];
+extern CnkNormalStream28 city_escape_truck_models_chunk_object_2_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_2_model;
+extern NJS_CNK_OBJECT city_escape_truck_models_chunk_object_2;
+extern Sint16 city_escape_truck_models_chunk_object_3_model_polygons[802];
+extern CnkNormalStream86 city_escape_truck_models_chunk_object_3_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_3_model;
+
+extern Sint16 city_escape_truck_models_chunk_object_4_model_polygons[86];
+extern CnkNormalStream20 city_escape_truck_models_chunk_object_4_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_4_model;
+extern NJS_CNK_OBJECT city_escape_truck_models_chunk_object_4;
+extern Sint16 city_escape_truck_models_chunk_object_5_model_polygons[166];
+extern CnkNormalStream36 city_escape_truck_models_chunk_object_5_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_5_model;
+extern NJS_CNK_OBJECT city_escape_truck_models_chunk_object_5;
+extern Sint16 city_escape_truck_models_chunk_object_6_model_polygons[150];
+extern CnkNormalStream24 city_escape_truck_models_chunk_object_6_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_6_model;
+extern NJS_CNK_OBJECT city_escape_truck_models_chunk_object_6;
+extern Sint16 city_escape_truck_models_chunk_object_7_model_polygons[86];
+extern CnkNormalStream20 city_escape_truck_models_chunk_object_7_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_7_model;
+extern NJS_CNK_OBJECT city_escape_truck_models_chunk_object_7;
+extern Sint16 city_escape_truck_models_chunk_object_8_model_polygons[940];
+extern CnkNormalStream122 city_escape_truck_models_chunk_object_8_model_vertices;
+extern NJS_CNK_MODEL city_escape_truck_models_chunk_object_8_model;
+
+extern char city_escape_truck_tes02_label[12];
+extern NJS_TEXNAME city_escape_truck_models_texture_list_2_names[2];
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_9_model_vertex_arrays_1_components[12];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_9_model_vertex_arrays_2_components[12];
+extern NJS_TEX city_escape_truck_models_geometry_object_9_model_vertex_arrays_3_components[60];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_9_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_15_1_materials[10];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_15_2_materials[1];
+extern Uint8 city_escape_truck_models_geometry_meshes_15_1_display_list[128];
+extern Uint8 city_escape_truck_models_geometry_meshes_15_2_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_15[2];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_16_1_materials[10];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_16_2_materials[2];
+extern Uint8 city_escape_truck_models_geometry_meshes_16_1_display_list[128];
+extern Uint8 city_escape_truck_models_geometry_meshes_16_2_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_16[2];
+extern GJS_MODEL city_escape_truck_models_geometry_object_9_model;
+
+extern char city_escape_truck5_label[7];
+extern NJS_TEXNAME city_escape_truck_models_texture_list_3_names[2];
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_10_model_vertex_arrays_1_components[6];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_10_model_vertex_arrays_2_components[6];
+extern NJS_TEX city_escape_truck_models_geometry_object_10_model_vertex_arrays_3_components[12];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_10_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_17_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_17_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_17[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_18_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_18_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_18[1];
+extern GJS_MODEL city_escape_truck_models_geometry_object_10_model;
+
+extern NJS_TEXNAME city_escape_truck_models_texture_list_4_names[2];
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_11_model_vertex_arrays_1_components[4];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_11_model_vertex_arrays_2_components[4];
+extern NJS_TEX city_escape_truck_models_geometry_object_11_model_vertex_arrays_3_components[8];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_11_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_19_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_19_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_19[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_20_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_20_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_20[1];
+extern GJS_MODEL city_escape_truck_models_geometry_object_11_model;
+
+extern NJS_TEXNAME city_escape_truck_models_texture_list_5_names[2];
+
+extern NJS_POINT3 city_escape_truck_models_geometry_object_12_model_vertex_arrays_1_components[4];
+extern NJS_VECTOR city_escape_truck_models_geometry_object_12_model_vertex_arrays_2_components[4];
+extern NJS_TEX city_escape_truck_models_geometry_object_12_model_vertex_arrays_3_components[8];
+extern GJS_ARRAY city_escape_truck_models_geometry_object_12_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_21_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_21_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_21[1];
+extern GJS_MATERIAL city_escape_truck_models_geometry_meshes_22_1_materials[10];
+extern Uint8 city_escape_truck_models_geometry_meshes_22_1_display_list[32];
+extern GJS_MESHSET city_escape_truck_models_geometry_meshes_22[1];
+extern GJS_MODEL city_escape_truck_models_geometry_object_12_model;
+
+extern char city_escape_miu128_rh004_label[13];
+extern char city_escape_miu32_rh003_label[12];
+extern NJS_TEXNAME city_escape_truck_models_texture_list_6_names[2];
+
+char city_escape_light2_label[7] __attribute__((aligned(4))) = "light2";
+
+NJS_TEXNAME city_escape_truck_models_texture_list_1_names[11] = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_1_names.inc"
+    { city_escape_truck_models_texture_list_1_names_fields_0(city_escape_gun_logo001_label_1) },
+    { city_escape_truck_models_texture_list_1_names_fields_1(city_escape_gun_t1_label) },
+    { city_escape_truck_models_texture_list_1_names_fields_2(city_escape_light1_label) },
+    { city_escape_truck_models_texture_list_1_names_fields_3(city_escape_miu32_ce002_label_3) },
+    { city_escape_truck_models_texture_list_1_names_fields_4(city_escape_miu32_ce006_label_2) },
+    { city_escape_truck_models_texture_list_1_names_fields_5(city_escape_sikake_20_128_label_1) },
+    { city_escape_truck_models_texture_list_1_names_fields_6(city_escape_truck1_label) },
+    { city_escape_truck_models_texture_list_1_names_fields_7(city_escape_truck2_label) },
+    { city_escape_truck_models_texture_list_1_names_fields_8(city_escape_truck3_label) },
+    { city_escape_truck_models_texture_list_1_names_fields_9(city_escape_wheel1_label) },
+    { city_escape_truck_models_texture_list_1_names_fields_10(city_escape_light2_label) },
+};
+
+NJS_TEXLIST city_escape_truck_models_texture_list_1 = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_1.inc"
+    city_escape_truck_models_texture_list_1_fields_0(city_escape_truck_models_texture_list_1_names)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_1_model_vertex_arrays_1_components[28] = {
+ASSET_city_escape_truck_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_1_model_vertex_arrays_2_components[28] = {
+ASSET_city_escape_truck_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_1_model_vertex_arrays_3_components[30] = {
+ASSET_city_escape_truck_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_1_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_1_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_1_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_1_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_1_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_1_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_1_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_1[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_1.inc"
+    { city_escape_truck_models_geometry_meshes_1_fields_0(city_escape_truck_models_geometry_meshes_1_1_materials, city_escape_truck_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_2_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_2_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_2[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_2.inc"
+    { city_escape_truck_models_geometry_meshes_2_fields_0(city_escape_truck_models_geometry_meshes_2_1_materials, city_escape_truck_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_1_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_1_model.inc"
+    city_escape_truck_models_geometry_object_1_model_fields_0(city_escape_truck_models_geometry_object_1_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_1, city_escape_truck_models_geometry_meshes_2)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_1 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_1.inc"
+    city_escape_truck_models_geometry_object_1_fields_0(&city_escape_truck_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_2_model_vertex_arrays_1_components[28] = {
+ASSET_city_escape_truck_models_geometry_object_2_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_2_model_vertex_arrays_2_components[28] = {
+ASSET_city_escape_truck_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_2_model_vertex_arrays_3_components[30] = {
+ASSET_city_escape_truck_models_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_2_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_2_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_2_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_2_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_3_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_3_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_3[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_3.inc"
+    { city_escape_truck_models_geometry_meshes_3_fields_0(city_escape_truck_models_geometry_meshes_3_1_materials, city_escape_truck_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_4_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_4_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_4_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_4[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_4.inc"
+    { city_escape_truck_models_geometry_meshes_4_fields_0(city_escape_truck_models_geometry_meshes_4_1_materials, city_escape_truck_models_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_2_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_2_model.inc"
+    city_escape_truck_models_geometry_object_2_model_fields_0(city_escape_truck_models_geometry_object_2_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_3, city_escape_truck_models_geometry_meshes_4)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_2 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_2.inc"
+    city_escape_truck_models_geometry_object_2_fields_0(&city_escape_truck_models_geometry_object_2_model, NULL, &city_escape_truck_models_geometry_object_1)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_3_model_vertex_arrays_1_components[86] = {
+ASSET_city_escape_truck_models_geometry_object_3_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_3_model_vertex_arrays_2_components[86] = {
+ASSET_city_escape_truck_models_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_3_model_vertex_arrays_3_components[182] = {
+ASSET_city_escape_truck_models_geometry_object_3_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_3_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_3_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_3_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_3_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_3_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_5_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_2_materials[3] = {
+ASSET_city_escape_truck_models_geometry_meshes_5_2_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_4_materials[1] = {
+ASSET_city_escape_truck_models_geometry_meshes_5_4_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_5_5_materials[3] = {
+ASSET_city_escape_truck_models_geometry_meshes_5_5_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_5_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_5_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_5_2_display_list[480] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_5_2_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_5_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_5_3_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_5_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_5_4_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_5_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_5_5_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_5[5] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_5.inc"
+    { city_escape_truck_models_geometry_meshes_5_fields_0(city_escape_truck_models_geometry_meshes_5_1_materials, city_escape_truck_models_geometry_meshes_5_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_5_fields_1(city_escape_truck_models_geometry_meshes_5_2_materials, city_escape_truck_models_geometry_meshes_5_2_display_list) },
+    { city_escape_truck_models_geometry_meshes_5_fields_2(NULL, city_escape_truck_models_geometry_meshes_5_3_display_list) },
+    { city_escape_truck_models_geometry_meshes_5_fields_3(city_escape_truck_models_geometry_meshes_5_4_materials, city_escape_truck_models_geometry_meshes_5_4_display_list) },
+    { city_escape_truck_models_geometry_meshes_5_fields_4(city_escape_truck_models_geometry_meshes_5_5_materials, city_escape_truck_models_geometry_meshes_5_5_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_6_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_6_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_6_2_materials[5] = {
+ASSET_city_escape_truck_models_geometry_meshes_6_2_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_6_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_6_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_6_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_6_2_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_6[2] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_6.inc"
+    { city_escape_truck_models_geometry_meshes_6_fields_0(city_escape_truck_models_geometry_meshes_6_1_materials, city_escape_truck_models_geometry_meshes_6_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_6_fields_1(city_escape_truck_models_geometry_meshes_6_2_materials, city_escape_truck_models_geometry_meshes_6_2_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_3_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_3_model.inc"
+    city_escape_truck_models_geometry_object_3_model_fields_0(city_escape_truck_models_geometry_object_3_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_5, city_escape_truck_models_geometry_meshes_6)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_3 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_3.inc"
+    city_escape_truck_models_geometry_object_3_fields_0(&city_escape_truck_models_geometry_object_3_model, NULL, &city_escape_truck_models_geometry_object_2)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_4_model_vertex_arrays_1_components[20] = {
+ASSET_city_escape_truck_models_geometry_object_4_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_4_model_vertex_arrays_2_components[20] = {
+ASSET_city_escape_truck_models_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_4_model_vertex_arrays_3_components[22] = {
+ASSET_city_escape_truck_models_geometry_object_4_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_4_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_4_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_4_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_4_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_4_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_7_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_7_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_7_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_7_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_7[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_7.inc"
+    { city_escape_truck_models_geometry_meshes_7_fields_0(city_escape_truck_models_geometry_meshes_7_1_materials, city_escape_truck_models_geometry_meshes_7_1_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_8_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_8_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_8_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_8_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_8[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_8.inc"
+    { city_escape_truck_models_geometry_meshes_8_fields_0(city_escape_truck_models_geometry_meshes_8_1_materials, city_escape_truck_models_geometry_meshes_8_1_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_4_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_4_model.inc"
+    city_escape_truck_models_geometry_object_4_model_fields_0(city_escape_truck_models_geometry_object_4_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_7, city_escape_truck_models_geometry_meshes_8)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_4 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_4.inc"
+    city_escape_truck_models_geometry_object_4_fields_0(&city_escape_truck_models_geometry_object_4_model, NULL, &city_escape_truck_models_geometry_object_3)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_5_model_vertex_arrays_1_components[36] = {
+ASSET_city_escape_truck_models_geometry_object_5_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_5_model_vertex_arrays_2_components[36] = {
+ASSET_city_escape_truck_models_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_5_model_vertex_arrays_3_components[46] = {
+ASSET_city_escape_truck_models_geometry_object_5_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_5_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_5_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_5_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_5_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_5_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_9_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_9_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_9_2_materials[1] = {
+ASSET_city_escape_truck_models_geometry_meshes_9_2_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_9_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_9_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_9_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_9_2_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_9[2] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_9.inc"
+    { city_escape_truck_models_geometry_meshes_9_fields_0(city_escape_truck_models_geometry_meshes_9_1_materials, city_escape_truck_models_geometry_meshes_9_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_9_fields_1(city_escape_truck_models_geometry_meshes_9_2_materials, city_escape_truck_models_geometry_meshes_9_2_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_5_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_5_model.inc"
+    city_escape_truck_models_geometry_object_5_model_fields_0(city_escape_truck_models_geometry_object_5_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_9, NULL)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_5 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_5.inc"
+    city_escape_truck_models_geometry_object_5_fields_0(&city_escape_truck_models_geometry_object_5_model, NULL, &city_escape_truck_models_geometry_object_4)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_6_model_vertex_arrays_1_components[24] = {
+ASSET_city_escape_truck_models_geometry_object_6_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_6_model_vertex_arrays_2_components[24] = {
+ASSET_city_escape_truck_models_geometry_object_6_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_6_model_vertex_arrays_3_components[40] = {
+ASSET_city_escape_truck_models_geometry_object_6_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_6_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_6_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_6_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_6_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_6_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_6_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_10_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_10_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_10_2_materials[1] = {
+ASSET_city_escape_truck_models_geometry_meshes_10_2_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_10_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_10_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_10_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_10_2_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_10[2] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_10.inc"
+    { city_escape_truck_models_geometry_meshes_10_fields_0(city_escape_truck_models_geometry_meshes_10_1_materials, city_escape_truck_models_geometry_meshes_10_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_10_fields_1(city_escape_truck_models_geometry_meshes_10_2_materials, city_escape_truck_models_geometry_meshes_10_2_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_6_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_6_model.inc"
+    city_escape_truck_models_geometry_object_6_model_fields_0(city_escape_truck_models_geometry_object_6_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_10, NULL)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_6 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_6.inc"
+    city_escape_truck_models_geometry_object_6_fields_0(&city_escape_truck_models_geometry_object_6_model, NULL, &city_escape_truck_models_geometry_object_5)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_7_model_vertex_arrays_1_components[20] = {
+ASSET_city_escape_truck_models_geometry_object_7_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_7_model_vertex_arrays_2_components[20] = {
+ASSET_city_escape_truck_models_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_7_model_vertex_arrays_3_components[22] = {
+ASSET_city_escape_truck_models_geometry_object_7_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_7_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_7_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_7_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_7_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_7_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_11_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_11_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_11_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_11_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_11[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_11.inc"
+    { city_escape_truck_models_geometry_meshes_11_fields_0(city_escape_truck_models_geometry_meshes_11_1_materials, city_escape_truck_models_geometry_meshes_11_1_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_12_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_12_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_12_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_12_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_12[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_12.inc"
+    { city_escape_truck_models_geometry_meshes_12_fields_0(city_escape_truck_models_geometry_meshes_12_1_materials, city_escape_truck_models_geometry_meshes_12_1_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_7_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_7_model.inc"
+    city_escape_truck_models_geometry_object_7_model_fields_0(city_escape_truck_models_geometry_object_7_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_11, city_escape_truck_models_geometry_meshes_12)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_7 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_7.inc"
+    city_escape_truck_models_geometry_object_7_fields_0(&city_escape_truck_models_geometry_object_7_model, NULL, &city_escape_truck_models_geometry_object_6)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_8_model_vertex_arrays_1_components[122] = {
+ASSET_city_escape_truck_models_geometry_object_8_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_8_model_vertex_arrays_2_components[122] = {
+ASSET_city_escape_truck_models_geometry_object_8_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_8_model_vertex_arrays_3_components[229] = {
+ASSET_city_escape_truck_models_geometry_object_8_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_8_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_8_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_8_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_8_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_8_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_8_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_13_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_13_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_13_2_materials[3] = {
+ASSET_city_escape_truck_models_geometry_meshes_13_2_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_13_4_materials[1] = {
+ASSET_city_escape_truck_models_geometry_meshes_13_4_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_13_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_13_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_13_2_display_list[448] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_13_2_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_13_3_display_list[320] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_13_3_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_13_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_13_4_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_13[4] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_13.inc"
+    { city_escape_truck_models_geometry_meshes_13_fields_0(city_escape_truck_models_geometry_meshes_13_1_materials, city_escape_truck_models_geometry_meshes_13_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_13_fields_1(city_escape_truck_models_geometry_meshes_13_2_materials, city_escape_truck_models_geometry_meshes_13_2_display_list) },
+    { city_escape_truck_models_geometry_meshes_13_fields_2(NULL, city_escape_truck_models_geometry_meshes_13_3_display_list) },
+    { city_escape_truck_models_geometry_meshes_13_fields_3(city_escape_truck_models_geometry_meshes_13_4_materials, city_escape_truck_models_geometry_meshes_13_4_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_14_1_materials[9] = {
+ASSET_city_escape_truck_models_geometry_meshes_14_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_14_2_materials[6] = {
+ASSET_city_escape_truck_models_geometry_meshes_14_2_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_14_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_14_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_14_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_14_2_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_14[2] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_14.inc"
+    { city_escape_truck_models_geometry_meshes_14_fields_0(city_escape_truck_models_geometry_meshes_14_1_materials, city_escape_truck_models_geometry_meshes_14_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_14_fields_1(city_escape_truck_models_geometry_meshes_14_2_materials, city_escape_truck_models_geometry_meshes_14_2_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_8_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_8_model.inc"
+    city_escape_truck_models_geometry_object_8_model_fields_0(city_escape_truck_models_geometry_object_8_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_13, city_escape_truck_models_geometry_meshes_14)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_8 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_8.inc"
+    city_escape_truck_models_geometry_object_8_fields_0(&city_escape_truck_models_geometry_object_8_model, &city_escape_truck_models_geometry_object_7, NULL)
+};
+
+Sint16 city_escape_truck_models_chunk_object_1_model_polygons[112] = {
+ASSET_city_escape_truck_models_chunk_object_1_model_polygons
+};
+
+CnkNormalStream28 city_escape_truck_models_chunk_object_1_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_1_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_1_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_1_model.inc"
+    city_escape_truck_models_chunk_object_1_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_1_model_vertices, city_escape_truck_models_chunk_object_1_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_1 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_1.inc"
+    city_escape_truck_models_chunk_object_1_fields_0(&city_escape_truck_models_chunk_object_1_model, NULL, NULL)
+};
+
+Sint16 city_escape_truck_models_chunk_object_2_model_polygons[112] = {
+ASSET_city_escape_truck_models_chunk_object_2_model_polygons
+};
+
+CnkNormalStream28 city_escape_truck_models_chunk_object_2_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_2_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_2_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_2_model.inc"
+    city_escape_truck_models_chunk_object_2_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_2_model_vertices, city_escape_truck_models_chunk_object_2_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_2 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_2.inc"
+    city_escape_truck_models_chunk_object_2_fields_0(&city_escape_truck_models_chunk_object_2_model, NULL, &city_escape_truck_models_chunk_object_1)
+};
+
+Sint16 city_escape_truck_models_chunk_object_3_model_polygons[802] = {
+ASSET_city_escape_truck_models_chunk_object_3_model_polygons
+};
+
+CnkNormalStream86 city_escape_truck_models_chunk_object_3_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_3_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_3_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_3_model.inc"
+    city_escape_truck_models_chunk_object_3_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_3_model_vertices, city_escape_truck_models_chunk_object_3_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_3 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_3.inc"
+    city_escape_truck_models_chunk_object_3_fields_0(&city_escape_truck_models_chunk_object_3_model, NULL, &city_escape_truck_models_chunk_object_2)
+};
+
+Sint16 city_escape_truck_models_chunk_object_4_model_polygons[86] = {
+ASSET_city_escape_truck_models_chunk_object_4_model_polygons
+};
+
+CnkNormalStream20 city_escape_truck_models_chunk_object_4_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_4_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_4_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_4_model.inc"
+    city_escape_truck_models_chunk_object_4_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_4_model_vertices, city_escape_truck_models_chunk_object_4_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_4 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_4.inc"
+    city_escape_truck_models_chunk_object_4_fields_0(&city_escape_truck_models_chunk_object_4_model, NULL, &city_escape_truck_models_chunk_object_3)
+};
+
+Sint16 city_escape_truck_models_chunk_object_5_model_polygons[166] = {
+ASSET_city_escape_truck_models_chunk_object_5_model_polygons
+};
+
+CnkNormalStream36 city_escape_truck_models_chunk_object_5_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_5_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_5_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_5_model.inc"
+    city_escape_truck_models_chunk_object_5_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_5_model_vertices, city_escape_truck_models_chunk_object_5_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_5 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_5.inc"
+    city_escape_truck_models_chunk_object_5_fields_0(&city_escape_truck_models_chunk_object_5_model, NULL, &city_escape_truck_models_chunk_object_4)
+};
+
+Sint16 city_escape_truck_models_chunk_object_6_model_polygons[150] = {
+ASSET_city_escape_truck_models_chunk_object_6_model_polygons
+};
+
+CnkNormalStream24 city_escape_truck_models_chunk_object_6_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_6_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_6_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_6_model.inc"
+    city_escape_truck_models_chunk_object_6_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_6_model_vertices, city_escape_truck_models_chunk_object_6_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_6 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_6.inc"
+    city_escape_truck_models_chunk_object_6_fields_0(&city_escape_truck_models_chunk_object_6_model, NULL, &city_escape_truck_models_chunk_object_5)
+};
+
+Sint16 city_escape_truck_models_chunk_object_7_model_polygons[86] = {
+ASSET_city_escape_truck_models_chunk_object_7_model_polygons
+};
+
+CnkNormalStream20 city_escape_truck_models_chunk_object_7_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_7_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_7_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_7_model.inc"
+    city_escape_truck_models_chunk_object_7_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_7_model_vertices, city_escape_truck_models_chunk_object_7_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_7 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_7.inc"
+    city_escape_truck_models_chunk_object_7_fields_0(&city_escape_truck_models_chunk_object_7_model, NULL, &city_escape_truck_models_chunk_object_6)
+};
+
+Sint16 city_escape_truck_models_chunk_object_8_model_polygons[940] = {
+ASSET_city_escape_truck_models_chunk_object_8_model_polygons
+};
+
+CnkNormalStream122 city_escape_truck_models_chunk_object_8_model_vertices = {
+ASSET_city_escape_truck_models_chunk_object_8_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_truck_models_chunk_object_8_model = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_8_model.inc"
+    city_escape_truck_models_chunk_object_8_model_fields_0((Sint32*)&city_escape_truck_models_chunk_object_8_model_vertices, city_escape_truck_models_chunk_object_8_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_truck_models_chunk_object_8 = {
+#include "assets/stg13D/city_escape_truck_models_chunk_object_8.inc"
+    city_escape_truck_models_chunk_object_8_fields_0(&city_escape_truck_models_chunk_object_8_model, &city_escape_truck_models_chunk_object_7, NULL)
+};
+
+char city_escape_truck_tes02_label[12] __attribute__((aligned(4))) = "truck_tes02";
+
+NJS_TEXNAME city_escape_truck_models_texture_list_2_names[2] = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_2_names.inc"
+    { city_escape_truck_models_texture_list_2_names_fields_0(city_escape_truck3_label) },
+    { city_escape_truck_models_texture_list_2_names_fields_1(city_escape_truck_tes02_label) },
+};
+
+NJS_TEXLIST city_escape_truck_models_texture_list_2 = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_2.inc"
+    city_escape_truck_models_texture_list_2_fields_0(city_escape_truck_models_texture_list_2_names)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_9_model_vertex_arrays_1_components[12] = {
+ASSET_city_escape_truck_models_geometry_object_9_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_9_model_vertex_arrays_2_components[12] = {
+ASSET_city_escape_truck_models_geometry_object_9_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_9_model_vertex_arrays_3_components[60] = {
+ASSET_city_escape_truck_models_geometry_object_9_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_9_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_9_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_9_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_9_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_9_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_9_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_15_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_15_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_15_2_materials[1] = {
+ASSET_city_escape_truck_models_geometry_meshes_15_2_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_15_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_15_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_15_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_15_2_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_15[2] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_15.inc"
+    { city_escape_truck_models_geometry_meshes_15_fields_0(city_escape_truck_models_geometry_meshes_15_1_materials, city_escape_truck_models_geometry_meshes_15_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_15_fields_1(city_escape_truck_models_geometry_meshes_15_2_materials, city_escape_truck_models_geometry_meshes_15_2_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_16_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_16_1_materials
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_16_2_materials[2] = {
+ASSET_city_escape_truck_models_geometry_meshes_16_2_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_16_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_16_1_display_list
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_16_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_16_2_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_16[2] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_16.inc"
+    { city_escape_truck_models_geometry_meshes_16_fields_0(city_escape_truck_models_geometry_meshes_16_1_materials, city_escape_truck_models_geometry_meshes_16_1_display_list) },
+    { city_escape_truck_models_geometry_meshes_16_fields_1(city_escape_truck_models_geometry_meshes_16_2_materials, city_escape_truck_models_geometry_meshes_16_2_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_9_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_9_model.inc"
+    city_escape_truck_models_geometry_object_9_model_fields_0(city_escape_truck_models_geometry_object_9_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_15, city_escape_truck_models_geometry_meshes_16)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_9 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_9.inc"
+    city_escape_truck_models_geometry_object_9_fields_0(&city_escape_truck_models_geometry_object_9_model, NULL, NULL)
+};
+
+char city_escape_truck5_label[7] __attribute__((aligned(4))) = "truck5";
+
+NJS_TEXNAME city_escape_truck_models_texture_list_3_names[2] = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_3_names.inc"
+    { city_escape_truck_models_texture_list_3_names_fields_0(city_escape_truck5_label) },
+    { city_escape_truck_models_texture_list_3_names_fields_1(city_escape_truck_tes02_label) },
+};
+
+NJS_TEXLIST city_escape_truck_models_texture_list_3 = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_3.inc"
+    city_escape_truck_models_texture_list_3_fields_0(city_escape_truck_models_texture_list_3_names)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_10_model_vertex_arrays_1_components[6] = {
+ASSET_city_escape_truck_models_geometry_object_10_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_10_model_vertex_arrays_2_components[6] = {
+ASSET_city_escape_truck_models_geometry_object_10_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_10_model_vertex_arrays_3_components[12] = {
+ASSET_city_escape_truck_models_geometry_object_10_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_10_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_10_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_10_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_10_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_10_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_10_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_17_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_17_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_17_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_17_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_17[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_17.inc"
+    { city_escape_truck_models_geometry_meshes_17_fields_0(city_escape_truck_models_geometry_meshes_17_1_materials, city_escape_truck_models_geometry_meshes_17_1_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_18_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_18_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_18_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_18_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_18[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_18.inc"
+    { city_escape_truck_models_geometry_meshes_18_fields_0(city_escape_truck_models_geometry_meshes_18_1_materials, city_escape_truck_models_geometry_meshes_18_1_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_10_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_10_model.inc"
+    city_escape_truck_models_geometry_object_10_model_fields_0(city_escape_truck_models_geometry_object_10_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_17, city_escape_truck_models_geometry_meshes_18)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_10 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_10.inc"
+    city_escape_truck_models_geometry_object_10_fields_0(&city_escape_truck_models_geometry_object_10_model, NULL, NULL)
+};
+
+NJS_TEXNAME city_escape_truck_models_texture_list_4_names[2] = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_4_names.inc"
+    { city_escape_truck_models_texture_list_4_names_fields_0(city_escape_truck5_label) },
+    { city_escape_truck_models_texture_list_4_names_fields_1(city_escape_truck_tes02_label) },
+};
+
+NJS_TEXLIST city_escape_truck_models_texture_list_4 = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_4.inc"
+    city_escape_truck_models_texture_list_4_fields_0(city_escape_truck_models_texture_list_4_names)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_11_model_vertex_arrays_1_components[4] = {
+ASSET_city_escape_truck_models_geometry_object_11_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_11_model_vertex_arrays_2_components[4] = {
+ASSET_city_escape_truck_models_geometry_object_11_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_11_model_vertex_arrays_3_components[8] = {
+ASSET_city_escape_truck_models_geometry_object_11_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_11_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_11_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_11_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_11_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_11_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_19_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_19_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_19_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_19_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_19[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_19.inc"
+    { city_escape_truck_models_geometry_meshes_19_fields_0(city_escape_truck_models_geometry_meshes_19_1_materials, city_escape_truck_models_geometry_meshes_19_1_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_20_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_20_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_20_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_20_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_20[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_20.inc"
+    { city_escape_truck_models_geometry_meshes_20_fields_0(city_escape_truck_models_geometry_meshes_20_1_materials, city_escape_truck_models_geometry_meshes_20_1_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_11_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_11_model.inc"
+    city_escape_truck_models_geometry_object_11_model_fields_0(city_escape_truck_models_geometry_object_11_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_19, city_escape_truck_models_geometry_meshes_20)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_11 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_11.inc"
+    city_escape_truck_models_geometry_object_11_fields_0(&city_escape_truck_models_geometry_object_11_model, NULL, NULL)
+};
+
+NJS_TEXNAME city_escape_truck_models_texture_list_5_names[2] = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_5_names.inc"
+    { city_escape_truck_models_texture_list_5_names_fields_0(city_escape_truck5_label) },
+    { city_escape_truck_models_texture_list_5_names_fields_1(city_escape_truck_tes02_label) },
+};
+
+NJS_TEXLIST city_escape_truck_models_texture_list_5 = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_5.inc"
+    city_escape_truck_models_texture_list_5_fields_0(city_escape_truck_models_texture_list_5_names)
+};
+
+NJS_POINT3 city_escape_truck_models_geometry_object_12_model_vertex_arrays_1_components[4] = {
+ASSET_city_escape_truck_models_geometry_object_12_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_truck_models_geometry_object_12_model_vertex_arrays_2_components[4] = {
+ASSET_city_escape_truck_models_geometry_object_12_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_truck_models_geometry_object_12_model_vertex_arrays_3_components[8] = {
+ASSET_city_escape_truck_models_geometry_object_12_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_truck_models_geometry_object_12_model_vertex_arrays[4] = {
+#include "assets/stg13D/city/escape_truck_models_geometry_object_12_model_vertex_arrays.inc"
+    escape_truck_models_geometry_object_12_model_vertex_arrays_fields_0(city_escape_truck_models_geometry_object_12_model_vertex_arrays_1_components, city_escape_truck_models_geometry_object_12_model_vertex_arrays_2_components, city_escape_truck_models_geometry_object_12_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_21_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_21_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_21_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_21_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_21[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_21.inc"
+    { city_escape_truck_models_geometry_meshes_21_fields_0(city_escape_truck_models_geometry_meshes_21_1_materials, city_escape_truck_models_geometry_meshes_21_1_display_list) },
+};
+
+GJS_MATERIAL city_escape_truck_models_geometry_meshes_22_1_materials[10] = {
+ASSET_city_escape_truck_models_geometry_meshes_22_1_materials
+};
+
+Uint8 city_escape_truck_models_geometry_meshes_22_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_truck_models_geometry_meshes_22_1_display_list
+};
+
+GJS_MESHSET city_escape_truck_models_geometry_meshes_22[1] = {
+#include "assets/stg13D/city_escape_truck_models_geometry_meshes_22.inc"
+    { city_escape_truck_models_geometry_meshes_22_fields_0(city_escape_truck_models_geometry_meshes_22_1_materials, city_escape_truck_models_geometry_meshes_22_1_display_list) },
+};
+
+GJS_MODEL city_escape_truck_models_geometry_object_12_model = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_12_model.inc"
+    city_escape_truck_models_geometry_object_12_model_fields_0(city_escape_truck_models_geometry_object_12_model_vertex_arrays, NULL, city_escape_truck_models_geometry_meshes_21, city_escape_truck_models_geometry_meshes_22)
+};
+
+GJS_OBJECT city_escape_truck_models_geometry_object_12 = {
+#include "assets/stg13D/city_escape_truck_models_geometry_object_12.inc"
+    city_escape_truck_models_geometry_object_12_fields_0(&city_escape_truck_models_geometry_object_12_model, NULL, NULL)
+};
+
+char city_escape_miu128_rh004_label[13] __attribute__((aligned(4))) = "miu128_rh004";
+
+char city_escape_miu32_rh003_label[12] __attribute__((aligned(4))) = "miu32_rh003";
+
+NJS_TEXNAME city_escape_truck_models_texture_list_6_names[2] = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_6_names.inc"
+    { city_escape_truck_models_texture_list_6_names_fields_0(city_escape_miu128_rh004_label) },
+    { city_escape_truck_models_texture_list_6_names_fields_1(city_escape_miu32_rh003_label) },
+};
+
+NJS_TEXLIST city_escape_truck_models_texture_list_6 = {
+#include "assets/stg13D/city_escape_truck_models_texture_list_6.inc"
+    city_escape_truck_models_texture_list_6_fields_0(city_escape_truck_models_texture_list_6_names)
+};

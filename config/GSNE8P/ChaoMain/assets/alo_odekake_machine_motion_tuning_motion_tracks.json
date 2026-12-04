@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "chaoOdekakeMachineBodyWobbleAmplitude!.rodata:0x881c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_881C"
+    },
+    {
+      "symbol": "chaoOdekakeMachineAmbientLight!.rodata:0x8838",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8838"
+    },
+    {
+      "symbol": "chaoOdekakeMachineDefaultLightDirectionXZ!.rodata:0x8828",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8828"
+    },
+    {
+      "symbol": "chaoOdekakeMachineLightIntensity!.rodata:0x8834",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8834"
+    },
+    {
+      "symbol": "chaoOdekakeMachineCoverRotationMultiplier!.rodata:0x8844",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8844"
+    },
+    {
+      "symbol": "chaoOdekakeMachineCoverPivotY!.rodata:0x8840",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8840"
+    },
+    {
+      "symbol": "chaoOdekakeMachineDarkGardenLightDirectionXZ!.rodata:0x8830",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8830"
+    },
+    {
+      "symbol": "chaoOdekakeMachineCoverPivotX!.rodata:0x883c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_883C"
+    },
+    {
+      "symbol": "chaoOdekakeMachineCoverFrameToRotationScale!.rodata:0x8848",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8848"
+    },
+    {
+      "symbol": "alo_odekake_machine_displayer_neut_float_two!.rodata:0x8820",
+      "format": "asset:f32",
+      "name": "ASSET_alo_odekake_machine_displayer_neut_float_two"
+    },
+    {
+      "symbol": "chaoOdekakeMachineCoverFrameStep!.rodata:0x8854",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8854"
+    },
+    {
+      "symbol": "chaoOdekakeMachineButtonPressStep!.rodata:0x884c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_884C"
+    },
+    {
+      "symbol": "chaoOdekakeMachineButtonReleaseStep!.rodata:0x8850",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8850"
+    },
+    {
+      "symbol": "chaoOdekakeMachinePlayerApproachFraction!.rodata:0x8858",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8858"
+    },
+    {
+      "symbol": "chaoOdekakeMachinePlayerPlacementHeight!.rodata:0x885c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_885C"
+    },
+    {
+      "symbol": "alo_odekake_machine_motion_tuning_float_half!.rodata:0x882c",
+      "format": "asset:f32",
+      "name": "ASSET_alo_odekake_machine_motion_tuning_float_half"
+    },
+    {
+      "symbol": "chaoOdekakeMachineButtonPressedY!.rodata:0x8814",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8814"
+    },
+    {
+      "symbol": "alo_odekake_machine_motion_tuning_float_one!.rodata:0x8818",
+      "format": "asset:f32",
+      "name": "ASSET_alo_odekake_machine_motion_tuning_float_one"
+    },
+    {
+      "symbol": "alo_odekake_machine_motion_tuning_float_zero!.rodata:0x8824",
+      "format": "asset:f32",
+      "name": "ASSET_alo_odekake_machine_motion_tuning_float_zero"
+    }
+  ]
+}

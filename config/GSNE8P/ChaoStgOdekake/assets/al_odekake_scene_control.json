@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "AL_OdekakeStageTaskName!.data:0x17b8",
+      "format": "asset:u8:16",
+      "name": "ASSET_AL_OdekakeStageTaskName"
+    },
+    {
+      "symbol": "ChaoStgOdekakeEpilogMessage!.data:0x17c8",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoStgOdekakeEpilogMessage"
+    },
+    {
+      "symbol": "ChaoStgOdekakePrologMessage!.data:0x17a0",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoStgOdekakePrologMessage"
+    },
+    {
+      "symbol": "OdekakeBgmStream!.data:0x18ac",
+      "format": "asset:u8:13",
+      "name": "ASSET_OdekakeBgmStream"
+    },
+    {
+      "symbol": "OdekakeMenuEnglishArchive!.data:0x1894",
+      "format": "asset:u8:23",
+      "name": "ASSET_OdekakeMenuEnglishArchive"
+    },
+    {
+      "symbol": "OdekakeMenuJapaneseArchive!.data:0x187c",
+      "format": "asset:u8:23",
+      "name": "ASSET_OdekakeMenuJapaneseArchive"
+    },
+    {
+      "symbol": "OdekakeMessageBankName!.data:0x18bc",
+      "format": "asset:u8:15",
+      "name": "ASSET_OdekakeMessageBankName"
+    },
+    {
+      "symbol": "OdekakeOtherGardenCrcFailedMessage!.data:0x184c",
+      "format": "asset:u8:18",
+      "name": "ASSET_OdekakeOtherGardenCrcFailedMessage"
+    },
+    {
+      "symbol": "OdekakeOtherGardenCrcOkMessage!.data:0x17f8",
+      "format": "asset:u8:18",
+      "name": "ASSET_OdekakeOtherGardenCrcOkMessage"
+    },
+    {
+      "symbol": "OdekakeOtherGardenIdMatchesMessage!.data:0x1824",
+      "format": "asset:u8:40",
+      "name": "ASSET_OdekakeOtherGardenIdMatchesMessage"
+    },
+    {
+      "symbol": "OdekakeOtherGardenIdOkMessage!.data:0x180c",
+      "format": "asset:u8:24",
+      "name": "ASSET_OdekakeOtherGardenIdOkMessage"
+    },
+    {
+      "symbol": "OdekakeOtherGardenLoadDoneMessage!.data:0x17e0",
+      "format": "asset:u8:24",
+      "name": "ASSET_OdekakeOtherGardenLoadDoneMessage"
+    },
+    {
+      "symbol": "OdekakeOtherGardenLoadFailedMessage!.data:0x1860",
+      "format": "asset:u8:26",
+      "name": "ASSET_OdekakeOtherGardenLoadFailedMessage"
+    },
+    {
+      "symbol": "OdekakeSceneLights!.data:0x1760",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_OdekakeSceneLights"
+    }
+  ]
+}

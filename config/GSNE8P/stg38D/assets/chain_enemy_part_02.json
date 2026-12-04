@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_scene_shape!.data:0xfbaa4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_knuckles_scene_shape"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_shape_01!.data:0xfbdd4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_knuckles_scene_shape_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_shape_02!.data:0xfc104",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_knuckles_scene_shape_02"
+    }
+  ]
+}

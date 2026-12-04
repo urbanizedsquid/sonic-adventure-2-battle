@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_scenery_vertex_and_collision_models_chunk_model_polygon_list!.data:0x1401e8",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_city_escape_scenery_vertex_and_collision_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "city_escape_scenery_vertex_and_collision_models_vertex_list!.data:0x140444",
+      "format": "asset:CnkDiffuseStream80",
+      "name": "ASSET_city_escape_scenery_vertex_and_collision_models_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_spring_texture_list_geometry_materials_1!.data:0x47208",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_big_foot_spring_texture_list_geometry_materials_1"
+    },
+    {
+      "symbol": "big_foot_spring_texture_list_geometry_materials_2!.data:0x47258",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_big_foot_spring_texture_list_geometry_materials_2"
+    },
+    {
+      "symbol": "big_foot_spring_texture_list_geometry_materials_3!.data:0x47260",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_big_foot_spring_texture_list_geometry_materials_3"
+    },
+    {
+      "symbol": "big_foot_spring_head_mesh_bindings_geometry_meshes_1_display_list!.data:0x47280",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_big_foot_spring_head_mesh_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "big_foot_spring_head_mesh_bindings_geometry_meshes_2_display_list!.data:0x47340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_big_foot_spring_head_mesh_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "big_foot_spring_head_mesh_bindings_geometry_meshes_3_display_list!.data:0x473a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_big_foot_spring_head_mesh_bindings_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "big_foot_spring_head_mesh_bindings_geometry_meshes_4_display_list!.data:0x473e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_big_foot_spring_head_mesh_bindings_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "big_foot_spring_texture_list_points!.data:0x46bf8",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_big_foot_spring_texture_list_points"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x47000",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_big_foot_spring_texture_list_textures"
+    },
+    {
+      "symbol": "big_foot_spring_texture_list_vectors!.data:0x46dfc",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_big_foot_spring_texture_list_vectors"
+    }
+  ]
+}

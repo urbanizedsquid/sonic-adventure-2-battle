@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0xae6d4",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0xae6d8",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "egg_quarters_kd_door_fragment_velocity!.data:0xaed84",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_AED84"
+    },
+    {
+      "symbol": "egg_quarters_emit_solid_motion_fragments_float_one_1!.data:0xaed7c",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "egg_quarters_emit_solid_motion_fragments_float_one_2!.data:0xaed80",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "egg_quarters_kdasiba_platform_resources_collision_shapes_1!.data:0xaeb9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_egg_quarters_kdasiba_platform_resources_collision_shapes_1"
+    },
+    {
+      "symbol": "egg_quarters_kdasiba_platform_resources_collision_shapes_2!.data:0xaec8c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_egg_quarters_kdasiba_platform_resources_collision_shapes_2"
+    },
+    {
+      "symbol": "egg_quarters_kdasiba_platform_resources_harmonics_1!.data:0xaeb54",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_egg_quarters_kdasiba_platform_resources_harmonics_1"
+    },
+    {
+      "symbol": "egg_quarters_kdasiba_platform_resources_harmonics_2!.data:0xaeb6c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_egg_quarters_kdasiba_platform_resources_harmonics_2"
+    },
+    {
+      "symbol": "egg_quarters_kdasiba_platform_resources_harmonics_3!.data:0xaeb84",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_egg_quarters_kdasiba_platform_resources_harmonics_3"
+    },
+    {
+      "symbol": "egg_quarters_kdasiba_platform_resources_chunk_model_polygons!.data:0xae720",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_egg_quarters_kdasiba_platform_resources_chunk_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_kdasiba_platform_resources_chunk_model_vertices!.data:0xae8e0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_quarters_kdasiba_platform_resources_chunk_model_vertices"
+    }
+  ]
+}

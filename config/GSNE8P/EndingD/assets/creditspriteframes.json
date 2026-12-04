@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CreditSpriteFrames!.data:0x1078",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:117",
+      "name": "ASSET_CreditSpriteFrames"
+    }
+  ]
+}

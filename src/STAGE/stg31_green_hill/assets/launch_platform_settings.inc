@@ -1,0 +1,48 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "assets/stg31D/launch_platform.inc"
+#define LAUNCH_PLATFORM_SPRING_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_COLLISION_ARRAY
+#define SpringZero GreenHillLaunchPlatformFloatValues_01
+#define SpringCollision GreenHillSpringCollision
+#define SpringTextures GreenHillSikakeSharedTextureNamesTextureList
+#define SpringBase GreenHillSpringBase
+#define SpringHead GreenHillSpringHead
+#define SpringImpulse GreenHillSpringImpulse
+#define SpringDamping GreenHillSpringDamping
+#define SpringStiffness GreenHillSpringStiffness
+#define DashPadPassesDepth CapturePointPassesDepth
+#define DashPadAnimatedModel green_hill_sikake_02_texture_names_model_02
+#define DashPadMaterialAnimation green_hill_sikake_02_texture_names_chunk_material_animation
+#define DashPadAnimatedTexture green_hill_sikake_02_texture_names_texture_list_02
+#define DashPadBaseTexture green_hill_sikake_02_texture_names_texture_list_01
+#define DashPadBaseModel green_hill_sikake_02_texture_names_model_01
+#define DashPadCachedModel green_hill_sikake_02_texture_names_pad_clip_record_gc
+#define DashPadCollision green_hill_sikake_02_texture_names_collision_shapes
+#define DashPadUseCachedModel green_hill_dash_pad_use_cached_model
+#define DashPadDepthLimit GreenHillDashPadDepthLimit
+#define DashPadZeroVelocity GreenHillLaunchPlatformVectors
+#define DashPadZero GreenHillLaunchPlatformFloatConstant_01
+#define DashPadDefaultSpeed GreenHillLaunchPlatformFloatConstant_02
+#define DashPadDefaultCooldown GreenHillLaunchPlatformFloatValues_02
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float GreenHillLaunchPlatformFloatValues_01[2] = {
+ASSET_GreenHillLaunchPlatformFloatValues_01
+};
+#else
+const float GreenHillDashPadDepthLimit =
+ASSET_GreenHillDashPadDepthLimit
+;
+const Vec3 GreenHillLaunchPlatformVectors = {
+ASSET_GreenHillLaunchPlatformVectors
+};
+const float GreenHillLaunchPlatformFloatConstant_01 =
+ASSET_GreenHillLaunchPlatformFloatConstant_01
+;
+const float GreenHillLaunchPlatformFloatConstant_02 =
+ASSET_GreenHillLaunchPlatformFloatConstant_02
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float GreenHillLaunchPlatformFloatValues_02[2] = {
+ASSET_GreenHillLaunchPlatformFloatValues_02
+};
+#endif

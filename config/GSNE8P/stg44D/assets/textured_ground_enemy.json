@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_uvprogram_f4bc5efd591d_02!.data:0xea49c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_mad_space_scene_uvprogram_02"
+    },
+    {
+      "symbol": "textured_ground_enemy_collision_shapes!.data:0xea538",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_textured_ground_enemy_collision_shapes"
+    },
+    {
+      "symbol": "mad_space_scene_vector_keys_01!.data:0xea3f0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_scene_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_scene_vector_keys_02!.data:0xea410",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_scene_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_scene_47_model_polygons!.data:0xe8d78",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_mad_space_scene_47_model_polygons"
+    },
+    {
+      "symbol": "mad_space_scene_48_model_polygons!.data:0xe9004",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_mad_space_scene_48_model_polygons"
+    },
+    {
+      "symbol": "mad_space_scene_49_model_polygons!.data:0xe95cc",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_mad_space_scene_49_model_polygons"
+    },
+    {
+      "symbol": "mad_space_scene_50_model_polygons!.data:0xe98ac",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_mad_space_scene_50_model_polygons"
+    },
+    {
+      "symbol": "mad_space_scene_64_vertices!.data:0xe8e58",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_mad_space_scene_64_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_65_vertices!.data:0xe92a0",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_mad_space_scene_65_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_66_vertices!.data:0xe96d0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mad_space_scene_66_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_67_vertices!.data:0xe9b08",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_mad_space_scene_67_vertices"
+    },
+    {
+      "symbol": "mad_space_textured_ground_enemy_chunk_model_04_polygon_commands!.data:0xe9f84",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_44_data_E9F84"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_07!.data:0xea0f4",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_mad_space_scene_vertices_07"
+    }
+  ]
+}

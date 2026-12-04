@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_composite_enemy_attachment_models_chunk_object_1_model_polygon_list!.data:0x10064c",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_eternal_engine_composite_enemy_attachment_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_model_single_signed_halfwords!.data:0x100374",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_eternal_engine_composite_enemy_model_single_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_model_single_vertex_commands!.data:0x100474",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_eternal_engine_composite_enemy_model_single_vertex_commands"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_model_single_uvprogram_strips14_records!.data:0x1005e8",
+      "format": "asset:UVProgramStrips14",
+      "name": "ASSET_eternal_engine_composite_enemy_model_single_uvprogram_strips14_records"
+    }
+  ]
+}

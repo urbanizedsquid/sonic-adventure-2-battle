@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_diffuse_surface_model_signed_halfwords!.data:0xd2a54",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_pyramid_cave_diffuse_surface_model_signed_halfwords"
+    },
+    {
+      "symbol": "pyramid_cave_diffuse_surface_model_vertex_commands!.data:0xd2abc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_pyramid_cave_diffuse_surface_model_vertex_commands"
+    }
+  ]
+}

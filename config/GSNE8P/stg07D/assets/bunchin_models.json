@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bunchin_models_mesh_sets_3_mesh_entry_00_display_list!.data:0x4baa0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_bunchin_models_display_list_copy_1"
+    },
+    {
+      "symbol": "shared_bunchin_models_ginja_materials_group_2!.data:0x4ba60",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_shared_bunchin_models_ginja_materials_group_2"
+    },
+    {
+      "symbol": "shared_bunchin_models_indices!.data:0x4bb88",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_shared_bunchin_models_indices"
+    },
+    {
+      "symbol": "shared_bunchin_models_ninja_materials!.data:0x4bb74",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_bunchin_models_ninja_materials"
+    },
+    {
+      "symbol": "shared_bunchin_models_points_1!.data:0x4b7f0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_shared_bunchin_models_points_1"
+    },
+    {
+      "symbol": "shared_bunchin_models_points_2!.data:0x4bbcc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_bunchin_models_points_2"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_10!.data:0x4afe0",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_11!.data:0x4b4dc",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_12!.data:0x4bd10",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_12"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_13!.data:0x4c1d0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_13"
+    },
+    {
+      "symbol": "shared_bunchin_models_vectors_1!.data:0x4b910",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_shared_bunchin_models_vectors_1"
+    },
+    {
+      "symbol": "shared_bunchin_models_vectors_2!.data:0x4bc2c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_bunchin_models_vectors_2"
+    },
+    {
+      "symbol": "shared_bunchin_models_vertex_commands_1!.data:0x4b174",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_bunchin_models_vertex_commands_2!.data:0x4b58c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_bunchin_models_vertex_commands_3!.data:0x4bf6c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_bunchin_models_vertex_commands_4!.data:0x4c1f0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_4"
+    }
+  ]
+}

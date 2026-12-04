@@ -1,0 +1,279 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_ginja_geometry_harmonic_term_records!.data:0x3f534",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_prison_lane_ginja_geometry_harmonic_term_records"
+    },
+    {
+      "symbol": "prison_lane_elevator_near_gate_height_step!.data:0x3f558",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_9_data_3F558"
+    },
+    {
+      "symbol": "prison_lane_elevator_far_gate_opening_step!.data:0x3f55c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_9_data_3F55C"
+    },
+    {
+      "symbol": "prison_lane_elevator_maximum_travel_step!.data:0x3f554",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_9_data_3F554"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials!.data:0x3f2bc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_5!.data:0x3d020",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_5"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_6!.data:0x3d64c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_6"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_7!.data:0x3d7d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_7"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_2_1_display_list!.data:0x3d080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_4_1_display_list!.data:0x3d820",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_object_model_meshes_1_indices!.data:0x3f2d0",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_prison_lane_ginja_geometry_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_1!.data:0x3cdb8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_1"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_10!.data:0x3eba0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_10"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_11!.data:0x3eba8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_11"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_12!.data:0x3ebb0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_12"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_13!.data:0x3ebb8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_13"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_14!.data:0x3ebc0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_14"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_15!.data:0x3ebd0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_15"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_16!.data:0x3ebe0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_16"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_17!.data:0x3ebf0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_17"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_18!.data:0x3ec00",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_18"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_19!.data:0x3ec10",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_19"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_2!.data:0x3ce08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_2"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_3!.data:0x3ce10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_3"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_4!.data:0x3ce18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_4"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_8!.data:0x3eb48",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_8"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_materials_9!.data:0x3eb98",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_geometry_materials_9"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_1_1_display_list!.data:0x3ce20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_1_2_display_list!.data:0x3ce40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_1_3_display_list!.data:0x3ce60",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_1_4_display_list!.data:0x3cf40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_3_1_display_list!.data:0x3d6a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_10_display_list!.data:0x3f0c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_10_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_11_display_list!.data:0x3f160",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_11_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_12_display_list!.data:0x3f180",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_12_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_1_display_list!.data:0x3ec20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_2_display_list!.data:0x3ecc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_3_display_list!.data:0x3ed60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_3_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_4_display_list!.data:0x3ee00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_4_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_5_display_list!.data:0x3ee40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_5_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_6_display_list!.data:0x3eee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_6_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_7_display_list!.data:0x3ef40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_7_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_8_display_list!.data:0x3ef60",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_8_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_meshes_5_9_display_list!.data:0x3f080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_prison_lane_ginja_geometry_meshes_5_9_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_object_1_model_vertex_arrays_2_components!.data:0x3cae0",
+      "format": "asset:Uint32:68",
+      "name": "ASSET_prison_lane_ginja_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_object_2_model_vertex_arrays_2_components!.data:0x3d3cc",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_prison_lane_ginja_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_object_3_model_vertex_arrays_2_components!.data:0x3e344",
+      "format": "asset:Uint32:218",
+      "name": "ASSET_prison_lane_ginja_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_points_1!.data:0x3c7b0",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_prison_lane_ginja_geometry_points_1"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_points_2!.data:0x3d12c",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_prison_lane_ginja_geometry_points_2"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_points_3!.data:0x3d90c",
+      "format": "asset:NJS_POINT3:218",
+      "name": "ASSET_prison_lane_ginja_geometry_points_3"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_points_4!.data:0x3f334",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_prison_lane_ginja_geometry_points_4"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_textures_1!.data:0x3cbf0",
+      "format": "asset:NJS_TEX:98",
+      "name": "ASSET_prison_lane_ginja_geometry_textures_1"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_textures_2!.data:0x3d4ac",
+      "format": "asset:NJS_TEX:88",
+      "name": "ASSET_prison_lane_ginja_geometry_textures_2"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_textures_3!.data:0x3e6ac",
+      "format": "asset:NJS_TEX:279",
+      "name": "ASSET_prison_lane_ginja_geometry_textures_3"
+    },
+    {
+      "symbol": "prison_lane_ginja_geometry_vectors!.data:0x3f3f4",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_prison_lane_ginja_geometry_vectors"
+    }
+  ]
+}

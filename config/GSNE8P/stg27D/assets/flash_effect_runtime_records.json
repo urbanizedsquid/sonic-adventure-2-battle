@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0x6c248",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x6c240",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x6c23c",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x6c244",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_1!.data:0x6c2c0",
+      "format": "asset:f32",
+      "name": "ASSET_shared_earth_shake_settings_float_values_1"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_2!.data:0x6c2c4",
+      "format": "asset:f32",
+      "name": "ASSET_shared_earth_shake_settings_float_values_2"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_3!.data:0x6c2c8",
+      "format": "asset:f32",
+      "name": "ASSET_shared_earth_shake_settings_float_values_3"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_word_data!.data:0x6c2a0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_earth_shake_settings_word_data"
+    }
+  ]
+}

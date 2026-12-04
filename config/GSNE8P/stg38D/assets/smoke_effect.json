@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ParticleGCDustRadialOrigin!.rodata:0x13e0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ParticleGCDustRadialOrigin"
+    },
+    {
+      "symbol": "ParticleGCDustRadialVelocity!.rodata:0x13d4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ParticleGCDustRadialVelocity"
+    }
+  ]
+}

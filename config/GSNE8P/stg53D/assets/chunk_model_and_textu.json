@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_savepoint_models_resource_payload_1!.data:0x6183c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_lbl_53_data_6183C"
+    },
+    {
+      "symbol": "shared_savepoint_models_resource_payload_2!.data:0x61ac8",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_lbl_53_data_61AC8"
+    }
+  ]
+}

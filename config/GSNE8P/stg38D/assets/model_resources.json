@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xcd1fc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xcd224",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xcd228",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xcd22c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xcd230",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_materials!.data:0xcca4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_knuckles_model_materials"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_model_mesh_sets_polygon_indices!.data:0xcca60",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_cannons_core_knuckles_model_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_vector_keys_06!.data:0xcd180",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_model_vector_keys_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_vector_keys_07!.data:0xcd1a0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_model_vector_keys_07"
+    },
+    {
+      "symbol": "family_points_01!.data:0xcd200",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xcd20c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xcd218",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_angle_keys_01!.data:0xccd24",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_model_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_angle_keys_02!.data:0xccdd4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_model_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_angle_keys_03!.data:0xcceb4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_model_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_angle_keys_04!.data:0xccf94",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_model_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_angle_keys_05!.data:0xcd074",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_model_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_normals!.data:0xccb98",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_cannons_core_knuckles_model_normals"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_positions!.data:0xccacc",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_cannons_core_knuckles_model_positions"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_vector_keys_01!.data:0xcccc4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_cannons_core_knuckles_model_vector_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_vector_keys_02!.data:0xccd64",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cannons_core_knuckles_model_vector_keys_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_vector_keys_03!.data:0xcce44",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cannons_core_knuckles_model_vector_keys_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_vector_keys_04!.data:0xccf24",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cannons_core_knuckles_model_vector_keys_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_model_vector_keys_05!.data:0xcd004",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cannons_core_knuckles_model_vector_keys_05"
+    }
+  ]
+}

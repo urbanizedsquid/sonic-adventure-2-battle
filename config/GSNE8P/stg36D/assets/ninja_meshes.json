@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_ninja_meshes_02_vertices!.data:0xd36c8",
+      "format": "asset:Fields_R_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_tails_ninja_meshes_02_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_ninja_meshes_03_vertices!.data:0xd3a3c",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_tails_ninja_meshes_03_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_ninja_meshes_04_vertices!.data:0xd3c98",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_tails_ninja_meshes_04_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_ninja_meshes_05_vertices!.data:0xd3ef4",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_tails_ninja_meshes_05_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_ninja_meshes_06_vertices!.data:0xd41f8",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_tails_ninja_meshes_06_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_ninja_meshes_07_vertices!.data:0xd4534",
+      "format": "asset:Fields_R_R_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_tails_ninja_meshes_07_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_ninja_meshes_08_vertices!.data:0xd47ac",
+      "format": "asset:Fields_R_R_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A37_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_tails_ninja_meshes_08_vertices"
+    }
+  ]
+}

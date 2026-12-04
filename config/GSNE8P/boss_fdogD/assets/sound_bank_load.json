@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sound_bank_load_se_ac_bf_mlt_text!.data:0x96920",
+      "format": "asset:u8:13",
+      "name": "ASSET_shared_sound_bank_load_se_ac_bf_mlt_text"
+    },
+    {
+      "symbol": "shared_sound_bank_load_se_tbl_records!.rodata:0x1e68",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:20",
+      "name": "ASSET_shared_sound_bank_load_se_tbl_records"
+    }
+  ]
+}

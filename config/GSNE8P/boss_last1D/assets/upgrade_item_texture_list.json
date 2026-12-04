@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_uvprogram_one_strip32!.data:0xc0ff8",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_boss_last1_scene_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "biolizardUpgradeItemSecondModelPolygons!.data:0xc0b4c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_86_data_C0B4C"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_07!.data:0xc0b80",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_boss_last1_scene_vertices_07"
+    },
+    {
+      "symbol": "biolizardUpgradeItemFirstModelPolygons!.data:0xbfe54",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_lbl_86_data_BFE54"
+    },
+    {
+      "symbol": "biolizardUpgradeItemThirdModelPolygons!.data:0xc0c28",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_lbl_86_data_C0C28"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_06!.data:0xc0384",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_boss_last1_scene_vertices_06"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_08!.data:0xc0d04",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_boss_last1_scene_vertices_08"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "criFsThreadConfig!.data:0x801daff0",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_E",
+      "name": "ASSET_criFsThreadConfig"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_chunk_models_chunk_object_5_model_polygon_list!.data:0xd2388",
+      "format": "asset:Sint16:73",
+      "name": "ASSET_hidden_base_chunk_models_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_vertex_list_3!.data:0xd1f88",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_hidden_base_chunk_models_vertex_list_3"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_vertex_list_5!.data:0xd241c",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_hidden_base_chunk_models_vertex_list_5"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_chunk_object_1_model_polygon_list!.data:0xd12a0",
+      "format": "asset:Sint16:289",
+      "name": "ASSET_hidden_base_chunk_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_chunk_object_2_model_polygon_list!.data:0xd17c0",
+      "format": "asset:Sint16:381",
+      "name": "ASSET_hidden_base_chunk_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_chunk_object_3_model_polygon_list!.data:0xd1e78",
+      "format": "asset:Sint16:135",
+      "name": "ASSET_hidden_base_chunk_models_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_chunk_object_4_model_polygon_list!.data:0xd20a4",
+      "format": "asset:Sint16:131",
+      "name": "ASSET_hidden_base_chunk_models_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_chunk_object_6_model_polygon_list!.data:0xd24e8",
+      "format": "asset:Sint16:399",
+      "name": "ASSET_hidden_base_chunk_models_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_motion_node_2_rotation_keys!.data:0xd2c04",
+      "format": "asset:NJS_MKEY_A:98",
+      "name": "ASSET_hidden_base_chunk_models_motion_node_2_rotation_keys"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_motion_node_3_rotation_keys!.data:0xd3224",
+      "format": "asset:NJS_MKEY_A:100",
+      "name": "ASSET_hidden_base_chunk_models_motion_node_3_rotation_keys"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_motion_node_4_rotation_keys!.data:0xd3864",
+      "format": "asset:NJS_MKEY_A:100",
+      "name": "ASSET_hidden_base_chunk_models_motion_node_4_rotation_keys"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_vertex_list_1!.data:0xd14e4",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_hidden_base_chunk_models_vertex_list_1"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_vertex_list_2!.data:0xd1abc",
+      "format": "asset:CnkDiffuseStream54",
+      "name": "ASSET_hidden_base_chunk_models_vertex_list_2"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_vertex_list_4!.data:0xd21ac",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_hidden_base_chunk_models_vertex_list_4"
+    },
+    {
+      "symbol": "hidden_base_chunk_models_vertex_list_6!.data:0xd2808",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_hidden_base_chunk_models_vertex_list_6"
+    }
+  ]
+}

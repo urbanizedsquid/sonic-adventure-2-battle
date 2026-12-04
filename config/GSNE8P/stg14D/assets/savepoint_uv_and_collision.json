@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_savepoint_uv_and_collision_signed_halfwords!.data:0x100c88",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_radical_highway_savepoint_uv_and_collision_signed_halfwords"
+    }
+  ]
+}

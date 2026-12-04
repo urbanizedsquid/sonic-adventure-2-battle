@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_scene_chunk_hierarchy_signed_halfwords!.data:0xc6288",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_shared_scene_chunk_hierarchy_signed_halfwords"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_hierarchy_chunk_object_1_model_vertices!.data:0xc64d0",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_basic_test_scene_chunk_hierarchy_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_hierarchy_chunk_object_2_model_polygons!.data:0xc691c",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_basic_test_scene_chunk_hierarchy_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_hierarchy_chunk_object_2_model_vertices!.data:0xc6b14",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_basic_test_scene_chunk_hierarchy_chunk_object_2_model_vertices"
+    }
+  ]
+}

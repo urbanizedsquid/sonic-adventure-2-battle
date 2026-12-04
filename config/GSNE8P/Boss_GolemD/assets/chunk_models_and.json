@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_chunk_models_and_texture_list_chunk_model_polygon_list!.data:0xd6f00",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_egg_golem_chunk_models_and_texture_list_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_chunk_models_and_texture_list_signed_halfwords!.data:0xd78f4",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_egg_golem_chunk_models_and_texture_list_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_chunk_models_and_texture_list_vertex_list_1!.data:0xd71a0",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_egg_golem_chunk_models_and_texture_list_vertex_list_1"
+    },
+    {
+      "symbol": "egg_golem_chunk_models_and_texture_list_vertex_list_2!.data:0xd7b04",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_egg_golem_chunk_models_and_texture_list_vertex_list_2"
+    }
+  ]
+}

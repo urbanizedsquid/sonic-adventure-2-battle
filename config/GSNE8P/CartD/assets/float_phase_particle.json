@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "CartFloatPhaseParticleFloatValues_01!.rodata:0x4f0",
+      "format": "asset:float:1",
+      "name": "ASSET_CartFloatPhaseParticleFloatValues_01"
+    },
+    {
+      "symbol": "CartFloatPhaseParticleFloatValues_02!.rodata:0x4f4",
+      "format": "asset:float:1",
+      "name": "ASSET_CartFloatPhaseParticleFloatValues_02"
+    },
+    {
+      "symbol": "CartFloatPhaseParticleFloatValues_03!.rodata:0x4f8",
+      "format": "asset:float:1",
+      "name": "ASSET_CartFloatPhaseParticleFloatValues_03"
+    },
+    {
+      "symbol": "CartFloatPhaseParticleFloatValues_04!.rodata:0x508",
+      "format": "asset:float:1",
+      "name": "ASSET_CartFloatPhaseParticleFloatValues_04"
+    },
+    {
+      "symbol": "CartFloatPhaseParticleFloatValues_05!.rodata:0x518",
+      "format": "asset:float:2",
+      "name": "ASSET_CartFloatPhaseParticleFloatValues_05"
+    }
+  ]
+}

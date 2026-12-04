@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_ring_seed_gravity!.data:0xd2b78",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_D2B78"
+    },
+    {
+      "symbol": "death_chamber_ring_seed_bounce!.data:0xd2b74",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_D2B74"
+    },
+    {
+      "symbol": "death_chamber_ring_seed_drag!.data:0xd2b70",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_D2B70"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0xd2a80",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_FogGCDensityModes"
+    },
+    {
+      "symbol": "death_chamber_ring_seed_color!.data:0xd2b68",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_death_chamber_ring_seed_color"
+    }
+  ]
+}

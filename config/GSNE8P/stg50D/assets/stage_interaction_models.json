@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_display_list!.data:0x439a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_display_list_01!.data:0x43a80",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_display_list_02!.data:0x43c40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_display_list_03!.data:0x43ce0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_display_list_03"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_display_list_04!.data:0x43e20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_display_list_04"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_materials!.data:0x43ef4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_materials"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_mesh_materials!.data:0x43928",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_mesh_materials_01!.data:0x43978",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_mesh_materials_02!.data:0x43980",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_mesh_materials_03!.data:0x43988",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_mesh_materials_03"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_mesh_materials_04!.data:0x43998",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_mesh_materials_04"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_normals!.data:0x442d0",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_normals"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_normals_01!.data:0x42eb8",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_positions!.data:0x44030",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_positions"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_positions_01!.data:0x428b8",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_positions_01"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_mesh_sets_polygon_indices!.data:0x43f08",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_2p_stage_interaction_models_uvs_02!.data:0x434b8",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_mad_space_2p_stage_interaction_models_uvs_02"
+    }
+  ]
+}

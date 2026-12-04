@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoMessageWindowUnwrappedWidth!.rodata:0x6228",
+      "format": "asset:f32",
+      "name": "ASSET_ChaoMessageWindowUnwrappedWidth"
+    }
+  ]
+}

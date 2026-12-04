@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "shared_wood_container_models_points!.data:0x4ed30",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_wood_container_models_points"
+    },
+    {
+      "symbol": "shared_wood_container_models_polygon_list_1!.data:0x4efb8",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_shared_wood_container_models_polygon_list_1"
+    },
+    {
+      "symbol": "shared_wood_container_models_polygon_list_2!.data:0x4f410",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_shared_wood_container_models_polygon_list_2"
+    },
+    {
+      "symbol": "shared_wood_container_models_polygon_list_3!.data:0x4f6d0",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_shared_wood_container_models_polygon_list_3"
+    },
+    {
+      "symbol": "shared_wood_container_models_signed_halfwords!.data:0x4eba0",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_shared_wood_container_models_signed_halfwords"
+    },
+    {
+      "symbol": "shared_wood_container_models_texcoords!.data:0x4edf0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_wood_container_models_texcoords"
+    },
+    {
+      "symbol": "shared_wood_container_models_vectors!.data:0x4ed90",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_wood_container_models_vectors"
+    },
+    {
+      "symbol": "shared_wood_container_models_vertex_commands_1!.data:0x4ec4c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_shared_wood_container_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_wood_container_models_vertex_commands_2!.data:0x4f168",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_shared_wood_container_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_wood_container_models_vertex_commands_3!.data:0x4f518",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_wood_container_models_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_wood_container_models_vertex_commands_4!.data:0x4f85c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_wood_container_models_vertex_commands_4"
+    }
+  ]
+}

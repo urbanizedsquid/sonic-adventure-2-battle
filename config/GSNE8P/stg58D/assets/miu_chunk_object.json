@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_miu_chunk_object_polygon_list!.data:0xa278",
+      "format": "asset:Sint16:742",
+      "name": "ASSET_shared_miu_chunk_object_polygon_list"
+    },
+    {
+      "symbol": "shared_miu_chunk_object_vertex_commands!.data:0xa844",
+      "format": "asset:CnkDiffuseStream156",
+      "name": "ASSET_shared_miu_chunk_object_vertex_commands"
+    }
+  ]
+}

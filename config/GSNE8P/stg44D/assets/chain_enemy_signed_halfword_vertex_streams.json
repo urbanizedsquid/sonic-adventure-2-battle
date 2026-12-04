@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_signed_halfword_03!.data:0xc5878",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_chain_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_43!.data:0xc3ed8",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_mad_space_scene_polygons_43"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_44!.data:0xc46ac",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_mad_space_scene_polygons_44"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_45!.data:0xc500c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_mad_space_scene_polygons_45"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_46!.data:0xc5630",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_mad_space_scene_polygons_46"
+    },
+    {
+      "symbol": "mad_space_scene_shape_01_02!.data:0xc668c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_01_02"
+    },
+    {
+      "symbol": "mad_space_scene_shape_02!.data:0xc635c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_02"
+    },
+    {
+      "symbol": "mad_space_scene_shape_02_01!.data:0xc69bc",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_02_01"
+    },
+    {
+      "symbol": "mad_space_scene_shape_03_02!.data:0xc6cec",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_03_02"
+    },
+    {
+      "symbol": "mad_space_scene_shape_04_01!.data:0xc701c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_04_01"
+    },
+    {
+      "symbol": "mad_space_scene_shape_05_01!.data:0xc734c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_05_01"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_43_02!.data:0xc4248",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_mad_space_scene_vertices_43_02"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_44_02!.data:0xc4a88",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_mad_space_scene_vertices_44_02"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_45!.data:0xc5274",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_mad_space_scene_vertices_45"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_46!.data:0xc5714",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_mad_space_scene_vertices_46"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_47!.data:0xc5ca0",
+      "format": "asset:CnkNormalStream68",
+      "name": "ASSET_mad_space_scene_vertices_47"
+    }
+  ]
+}

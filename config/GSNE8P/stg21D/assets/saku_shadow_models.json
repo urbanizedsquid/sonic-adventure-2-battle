@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_saku_shadow_models_chunk_model_1_polygons!.data:0x4a718",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_sand_ocean_saku_shadow_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "sand_ocean_saku_shadow_models_chunk_model_1_vertices!.data:0x4a7b0",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_sand_ocean_saku_shadow_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "sand_ocean_saku_shadow_models_chunk_model_2_polygons!.data:0x4a8a8",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_sand_ocean_saku_shadow_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "sand_ocean_saku_shadow_models_chunk_model_2_vertices!.data:0x4a91c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_saku_shadow_models_chunk_model_2_vertices"
+    }
+  ]
+}

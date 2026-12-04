@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0x8b0d4",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0x8b0d8",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_vertex_arrays_1_components!.data:0x8a750",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_vertex_arrays_2_components!.data:0x8a810",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_vertex_arrays_3_components!.data:0x8a8d0",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_1_materials!.data:0x8a9b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_2_materials!.data:0x8aa00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_3_materials!.data:0x8aa08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_1_display_list!.data:0x8aa20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_2_display_list!.data:0x8aa60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_3_display_list!.data:0x8aaa0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_signed_halfwords!.data:0x8ab80",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_signed_halfwords"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_vertex_commands!.data:0x8acb4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_vertex_commands"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_ninja_materials!.data:0x8ae58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_ninja_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_model_meshes_1_indices!.data:0x8ae6c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_model_points!.data:0x8aee8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_model_points"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_model_normals!.data:0x8afa8",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_model_normals"
+    }
+  ]
+}

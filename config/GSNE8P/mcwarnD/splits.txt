@@ -1,0 +1,31 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/mcwarnD/auto_00_00000000_text.c; complete allocated sections retained.
+MCWARN/card_warning_mode.c:
+	.text       start:0x00000000 end:0x000010FC align:4
+	.data       start:0x00000000 end:0x0000016E align:8
+	.bss        start:0x00000000 end:0x00000010 align:8
+	.rodata     start:0x00000000 end:0x00000008 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/mcwarnD/auto_00_00001FF4_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/mcwarnD/auto_00_00002008_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/mcwarnD/auto_00_0000209C_text.c; complete allocated sections retained.
+# Whole progressive-mode/card-format dialogs and their local switch table.
+MCWARN/card_dialog.c:
+	.text       start:0x000010FC end:0x00002198 align:4
+	.data       start:0x00000170 end:0x000001B9 align:8
+	.bss        start:0x00000010 end:0x0000002C align:8
+
+MCWARN/card_warning_display.c:
+	.data       start:0x000001C0 end:0x0000039B align:8
+	.text       start:0x00002198 end:0x00003128 align:4

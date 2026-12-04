@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_radial_collision_collision_shapes!.data:0x3bcd0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_meteor_herd_radial_collision_collision_shapes"
+    },
+    {
+      "symbol": "meteor_herd_radial_collision_model_polygon_commands!.data:0x3bd40",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_meteor_herd_radial_collision_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_sikake_18_19_model_vertex_commands!.data:0x3be10",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_meteor_herd_sikake_18_19_model_vertex_commands"
+    }
+  ]
+}

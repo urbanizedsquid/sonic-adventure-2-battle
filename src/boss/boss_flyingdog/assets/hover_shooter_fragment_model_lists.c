@@ -1,0 +1,26 @@
+#include <samt/core.h>
+#include <samt/ninja/njchunk.h>
+
+extern NJS_CNK_MODEL flying_dog_kyoko_chunk_models_chunk_object_model;
+extern NJS_CNK_MODEL flying_dog_kyoko_chunk_models_chunk_model_3;
+extern NJS_CNK_MODEL flying_dog_kyoko_chunk_models_chunk_model_2;
+extern NJS_CNK_MODEL flying_dog_render_objects_chunk_object_1_model;
+extern NJS_CNK_MODEL flying_dog_render_objects_chunk_object_2_model;
+extern NJS_CNK_MODEL flying_dog_render_objects_chunk_object_3_model;
+extern NJS_CNK_MODEL flying_dog_render_objects_chunk_object_4_model;
+extern NJS_CNK_MODEL flying_dog_render_objects_chunk_object_5_model;
+extern NJS_CNK_MODEL flying_dog_render_objects_chunk_object_6_model;
+extern NJS_CNK_MODEL flying_dog_render_objects_chunk_model_6;
+extern NJS_CNK_MODEL kyoko_enemy_chunk_model;
+
+NJS_CNK_MODEL *kyoko_enemy_chunk_model_pointers_03[11] = {
+    &flying_dog_kyoko_chunk_models_chunk_object_model, &flying_dog_kyoko_chunk_models_chunk_model_3, &flying_dog_render_objects_chunk_object_1_model, &flying_dog_render_objects_chunk_object_2_model,
+    &flying_dog_render_objects_chunk_object_3_model, &flying_dog_render_objects_chunk_object_4_model, &flying_dog_render_objects_chunk_object_5_model, &flying_dog_render_objects_chunk_object_6_model,
+    &flying_dog_render_objects_chunk_model_6, &kyoko_enemy_chunk_model, NULL,
+};
+
+NJS_CNK_MODEL *kyoko_enemy_chunk_model_pointers_04[11] = {
+    &flying_dog_kyoko_chunk_models_chunk_object_model, &flying_dog_kyoko_chunk_models_chunk_model_2, &flying_dog_render_objects_chunk_object_1_model, &flying_dog_render_objects_chunk_object_2_model,
+    &flying_dog_render_objects_chunk_object_3_model, &flying_dog_render_objects_chunk_object_4_model, &flying_dog_render_objects_chunk_object_5_model, &flying_dog_render_objects_chunk_object_6_model,
+    &flying_dog_render_objects_chunk_model_6, &kyoko_enemy_chunk_model, NULL,
+};

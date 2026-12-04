@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_interaction_models_points_01!.data:0x9f978",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_short_pyramid_2p_interaction_models_points_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_vectors_01!.data:0x9ff78",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_short_pyramid_2p_interaction_models_vectors_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_texcoords!.data:0xa0578",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_short_pyramid_2p_interaction_models_texcoords"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_ginja_materials_01!.data:0xa09e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_pyramid_2p_interaction_models_ginja_materials_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_ginja_materials_02!.data:0xa0a38",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_interaction_models_ginja_materials_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_ginja_materials_03!.data:0xa0a40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_interaction_models_ginja_materials_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_ginja_materials_04!.data:0xa0a48",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_pyramid_2p_interaction_models_ginja_materials_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_ginja_materials_05!.data:0xa0a58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_interaction_models_ginja_materials_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_byte_stream_01!.data:0xa0a60",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_pyramid_2p_interaction_models_byte_stream_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_byte_stream_02!.data:0xa0b40",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_short_pyramid_2p_interaction_models_byte_stream_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_byte_stream_03!.data:0xa0d00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_pyramid_2p_interaction_models_byte_stream_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_byte_stream_04!.data:0xa0da0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_pyramid_2p_interaction_models_byte_stream_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_byte_stream_05!.data:0xa0ee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_pyramid_2p_interaction_models_byte_stream_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_ninja_materials!.data:0xa0fb4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_interaction_models_ninja_materials"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_model_mesh_sets_polygon_indices!.data:0xa0fc8",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_short_pyramid_2p_interaction_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_points_02!.data:0xa10f0",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_short_pyramid_2p_interaction_models_points_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_interaction_models_vectors_02!.data:0xa1390",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_short_pyramid_2p_interaction_models_vectors_02"
+    }
+  ]
+}

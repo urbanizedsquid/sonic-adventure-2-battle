@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1ParticlePulseCollisionShapes!.data:0x30",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_BossLast1ParticlePulseCollisionShapes"
+    },
+    {
+      "symbol": "biolizardParticlePulsePhaseStep!.rodata:0x30",
+      "format": "asset:float:1",
+      "name": "ASSET_biolizardParticlePulsePhaseStep"
+    },
+    {
+      "symbol": "biolizardParticlePulsePhasePeriod!.rodata:0x34",
+      "format": "asset:float:1",
+      "name": "ASSET_biolizardParticlePulsePhasePeriod"
+    },
+    {
+      "symbol": "particle_pulse_collision_shapes!.data:0x0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_particle_pulse_collision_shapes"
+    },
+    {
+      "symbol": "particle_pulse_vectors!.rodata:0x0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_particle_pulse_vectors"
+    }
+  ]
+}

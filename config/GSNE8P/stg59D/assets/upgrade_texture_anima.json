@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_upgrade_texture_animation_and_polygons_upgrade_texture_uvprogram!.data:0xc6dd0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_A2_s16_E_E",
+      "name": "ASSET_death_chamber_2p_upgrade_texture_animation_and_polygons_upgrade_texture_uvprogram"
+    },
+    {
+      "symbol": "death_chamber_2p_upgrade_item_models_01_model_polygons!.data:0xc6e7c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_death_chamber_2p_upgrade_item_models_01_model_polygons"
+    }
+  ]
+}

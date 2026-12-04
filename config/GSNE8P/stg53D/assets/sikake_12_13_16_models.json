@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_01_01!.data:0x63cc4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_01_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_03_02!.data:0x64e00",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_03_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_05!.data:0x64a28",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_03_02!.data:0x64e60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_03_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_01!.data:0x63c74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_01_02!.data:0x64a08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_01_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_02_01!.data:0x649b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_02_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_02_02!.data:0x64a10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_02_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_03_01!.data:0x64a18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_03_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_04!.data:0x64a20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_mesh_materials_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_polygons_03!.data:0x63420",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_polygons_03"
+    },
+    {
+      "symbol": "rotating_pickup_unsigned_word!.data:0x63454",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_rotating_pickup_unsigned_word"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_01!.data:0x63ce0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_01_01!.data:0x63d20",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_01_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_01_02!.data:0x64ae0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_01_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_02_01!.data:0x64a40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_02_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_02_02!.data:0x64ba0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_02_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_03_01!.data:0x64ca0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_03_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_04!.data:0x64ce0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_display_list_05!.data:0x64d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_display_list_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_normals_01_01!.data:0x63760",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_normals_01_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_normals_01_02!.data:0x64350",
+      "format": "asset:NJS_VECTOR:71",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_normals_01_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_polygons_01!.data:0x61eac",
+      "format": "asset:Sint16:520",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_polygons_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_polygons_02!.data:0x627f8",
+      "format": "asset:Sint16:648",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_polygons_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_positions_01!.data:0x634f0",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_positions_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_positions_02!.data:0x63ffc",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_positions_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_uvs_02_01!.data:0x639d0",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_uvs_02_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_uvs_02_02!.data:0x646a4",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_uvs_02_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_vertices_01!.data:0x622bc",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_vertices_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_12_13_16_models_vertices_02!.data:0x62d08",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_cosmic_wall_2p_sikake_12_13_16_models_vertices_02"
+    }
+  ]
+}

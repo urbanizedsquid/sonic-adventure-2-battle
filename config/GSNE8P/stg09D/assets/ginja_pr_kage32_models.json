@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_pr_kage32_models_collision_shapes!.data:0x40504",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_ginja_pr_kage32_models_collision_shapes"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_1!.data:0x404f4",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_1"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_2!.data:0x404f8",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_2"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_3!.data:0x404fc",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_3"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_4!.data:0x40500",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_4"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_materials_1!.data:0x3f8c8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_materials_1"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_materials_2!.data:0x401ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_materials_2"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_materials_3!.data:0x401fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_materials_3"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_materials_4!.data:0x403e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_materials_4"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_meshes_1_1_display_list!.data:0x3f920",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_meshes_3_1_display_list!.data:0x40440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_meshes_2_1_display_list!.data:0x40220",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_meshes_2_2_display_list!.data:0x40320",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x3f7dc",
+      "format": "asset:Uint32:21",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x3fe54",
+      "format": "asset:Uint32:94",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_points_1!.data:0x3f6e0",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_points_1"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_points_2!.data:0x3f9ec",
+      "format": "asset:NJS_POINT3:94",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_points_2"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_textures_1!.data:0x3f830",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_textures_1"
+    },
+    {
+      "symbol": "prison_lane_ginja_pr_kage32_models_textures_2!.data:0x3ffcc",
+      "format": "asset:NJS_TEX:104",
+      "name": "ASSET_prison_lane_ginja_pr_kage32_models_textures_2"
+    }
+  ]
+}

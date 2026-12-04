@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_collision_shapes!.data:0xd96c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_materials_01!.data:0xd830",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_materials_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_materials_02!.data:0xd880",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_materials_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_opaque_mesh_sets_display_list!.data:0xd8a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_opaque_mesh_sets_display_list_01!.data:0xd8c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_positions!.data:0xd6e0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_positions"
+    },
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_uvs!.data:0xd7a0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_uvs"
+    },
+    {
+      "symbol": "pyramid_cave_2p_sikake_mesh_and_texture_program_vectors!.data:0xd740",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_pyramid_cave_2p_sikake_mesh_and_texture_program_vectors"
+    }
+  ]
+}

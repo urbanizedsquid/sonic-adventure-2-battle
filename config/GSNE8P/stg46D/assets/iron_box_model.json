@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_iron_box_model_model_polygons!.data:0x5a880",
+      "format": "asset:Sint16:350",
+      "name": "ASSET_dry_lagoon_2p_iron_box_model_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_iron_box_model_vertices!.data:0x5ab3c",
+      "format": "asset:CnkDiffuseStream65",
+      "name": "ASSET_dry_lagoon_2p_iron_box_model_vertices"
+    }
+  ]
+}

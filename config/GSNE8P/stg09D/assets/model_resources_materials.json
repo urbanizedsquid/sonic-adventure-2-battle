@@ -1,0 +1,174 @@
+{
+  "members": [
+    {
+      "symbol": "shared_model_resources_display_list_copy_11!.data:0x8f480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_model_resources_display_list_copy_11"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet8Entry1DisplayList!.data:0x8f4c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_model_resources_display_list_copy_12"
+    },
+    {
+      "symbol": "shared_model_resources_display_list_copy_13!.data:0x8f880",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_model_resources_display_list_copy_13"
+    },
+    {
+      "symbol": "shared_model_resources_display_list_copy_17!.data:0x90620",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_model_resources_display_list_copy_17"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet13Entry0DisplayList!.data:0x90a00",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_model_resources_display_list_copy_18"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_11!.data:0x8f40c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_11"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_12!.data:0x8f45c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_12"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_13!.data:0x8f81c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_13"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_14!.data:0x8fcbc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_14"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_15!.data:0x90174",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_15"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_16!.data:0x901c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_16"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_17!.data:0x905bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_17"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_18!.data:0x909ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_18"
+    },
+    {
+      "symbol": "shared_model_resources_display_list_copy_15!.data:0x901e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_model_resources_display_list_copy_15"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet11Entry1DisplayList!.data:0x90220",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_model_resources_display_list_copy_16"
+    },
+    {
+      "symbol": "shared_model_resources_points_10!.data:0x8f98c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_shared_model_resources_points_10"
+    },
+    {
+      "symbol": "shared_model_resources_points_11!.data:0x8fe94",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_shared_model_resources_points_11"
+    },
+    {
+      "symbol": "shared_model_resources_points_12!.data:0x9037c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_model_resources_points_12"
+    },
+    {
+      "symbol": "shared_model_resources_points_13!.data:0x9072c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_model_resources_points_13"
+    },
+    {
+      "symbol": "shared_model_resources_points_8!.data:0x8f17c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_shared_model_resources_points_8"
+    },
+    {
+      "symbol": "shared_model_resources_points_9!.data:0x8f5dc",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_model_resources_points_9"
+    },
+    {
+      "symbol": "shared_model_resources_polygon_list_11!.data:0x8e82c",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_shared_model_resources_polygon_list_11"
+    },
+    {
+      "symbol": "shared_model_resources_polygon_list_13!.data:0x8eeb0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_shared_model_resources_polygon_list_13"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_11!.data:0x90044",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_shared_model_resources_texcoords_11"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_12!.data:0x904fc",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_model_resources_texcoords_12"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_13!.data:0x9087c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_shared_model_resources_texcoords_13"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_8!.data:0x8f314",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_shared_model_resources_texcoords_8"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_9!.data:0x8f75c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_model_resources_texcoords_9"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_10!.data:0x8fa64",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_shared_model_resources_vectors_10"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_11!.data:0x8ff6c",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_shared_model_resources_vectors_11"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_12!.data:0x9043c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_shared_model_resources_vectors_12"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_13!.data:0x907d4",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_model_resources_vectors_13"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_8!.data:0x8f248",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_shared_model_resources_vectors_8"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_9!.data:0x8f69c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_shared_model_resources_vectors_9"
+    }
+  ]
+}

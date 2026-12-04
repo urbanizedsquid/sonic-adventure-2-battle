@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_linked_chunk_models_vertex_commands_01!.data:0x196570",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_metal_harbor_2p_linked_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_linked_chunk_models_02_model_polygon_commands!.data:0x19683c",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_metal_harbor_2p_linked_chunk_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_linked_chunk_models_vertex_commands_02!.data:0x196988",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_metal_harbor_2p_linked_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_linked_chunk_models_03_model_polygon_stream!.data:0x196bc4",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_lbl_57_data_196BC4"
+    },
+    {
+      "symbol": "metal_harbor_2p_linked_chunk_models_vertex_commands_03!.data:0x196e14",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_metal_harbor_2p_linked_chunk_models_vertex_commands_03"
+    }
+  ]
+}

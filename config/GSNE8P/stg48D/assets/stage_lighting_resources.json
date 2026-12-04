@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_stage_lighting_collision_shapes!.data:0xffc24",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_hidden_base_2p_stage_lighting_collision_shapes"
+    },
+    {
+      "symbol": "hidden_base_2p_stage_lighting_vectors!.data:0xffc18",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_hidden_base_2p_stage_lighting_vectors"
+    }
+  ]
+}

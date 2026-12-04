@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "rotating_pickup_unsigned_word!.data:0xa8734",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_rotating_pickup_unsigned_word"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_03_display_list_00!.data:0xaa140",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_9"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_01_material_00!.data:0xa8f54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_12_13_16_models_ginja_materials_copy_1"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_material_00!.data:0xa9c98",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_12_13_16_models_ginja_materials_copy_3"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_material_01!.data:0xa9ce8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_12_13_16_models_ginja_materials_copy_4"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_material_02!.data:0xa9cf0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_12_13_16_models_ginja_materials_copy_5"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_material_03!.data:0xa9cf8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_12_13_16_models_ginja_materials_copy_6"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_material_04!.data:0xa9d00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_12_13_16_models_ginja_materials_copy_7"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_chunk_object_02_polygon_list!.data:0xa8700",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_shared_sikake_12_13_16_models_polygon_list_copy_3"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_01_display_list_01!.data:0xa9000",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_2"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_display_list_02!.data:0xa9e80",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_5"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_ginja_child_positions!.data:0xa87d0",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_shared_sikake_12_13_16_models_points_copy_1"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_ginja_root_positions!.data:0xa92dc",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_shared_sikake_12_13_16_models_points_copy_2"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_chunk_object_01_child_polygon_list!.data:0xa718c",
+      "format": "asset:Sint16:520",
+      "name": "ASSET_shared_sikake_12_13_16_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_chunk_object_01_polygon_list!.data:0xa7ad8",
+      "format": "asset:Sint16:648",
+      "name": "ASSET_shared_sikake_12_13_16_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_ginja_child_texcoords!.data:0xa8cb0",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_shared_sikake_12_13_16_models_texcoords_copy_1"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_ginja_root_texcoords!.data:0xa9984",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_shared_sikake_12_13_16_models_texcoords_copy_2"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_ginja_child_normals!.data:0xa8a40",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_shared_sikake_12_13_16_models_vectors_copy_1"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_ginja_root_normals!.data:0xa9630",
+      "format": "asset:NJS_VECTOR:71",
+      "name": "ASSET_shared_sikake_12_13_16_models_vectors_copy_2"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_chunk_object_01_child_vertex_commands!.data:0xa759c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_shared_sikake_12_13_16_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_chunk_object_01_vertex_commands!.data:0xa7fe8",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_shared_sikake_12_13_16_models_vertex_commands_copy_2"
+    }
+  ]
+}

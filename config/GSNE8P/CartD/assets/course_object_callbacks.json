@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CartCourseVariantDrawFloatValues!.rodata:0x408",
+      "format": "asset:float:2",
+      "name": "ASSET_CartCourseVariantDrawFloatValues"
+    }
+  ]
+}

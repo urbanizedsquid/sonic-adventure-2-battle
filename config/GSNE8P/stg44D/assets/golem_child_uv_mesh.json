@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_golem_child_linked_mesh_auxiliary_polygons_01!.data:0xffd94",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_mad_space_golem_child_linked_mesh_auxiliary_polygons_01"
+    },
+    {
+      "symbol": "mad_space_golem_child_uv_mesh_vertices!.data:0xffc30",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_mad_space_golem_child_uv_mesh_vertices"
+    }
+  ]
+}

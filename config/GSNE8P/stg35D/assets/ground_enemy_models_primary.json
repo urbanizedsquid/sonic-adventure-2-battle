@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_ground_enemy_attack_uv_program!.data:0x10573c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_ground_enemy_attack_uv_program"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_01_model_polygon_commands!.data:0x103f10",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_02_model_polygon_commands!.data:0x1042f8",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_03_model_polygon_commands!.data:0x1046c0",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_04_model_polygon_commands!.data:0x104b1c",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_05_model_polygon_commands!.data:0x104f20",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_textured_ground_enemy_chunk_model_01_polygon_commands!.data:0x105204",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_35_data_105204"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_float_keys_01!.data:0x105670",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_float_keys_02!.data:0x105690",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_float_keys_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_float_keys_03!.data:0x1056b0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_float_keys_03"
+    }
+  ]
+}

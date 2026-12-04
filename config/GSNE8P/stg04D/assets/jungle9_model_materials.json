@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "shared_jungle9_model_points!.data:0x740d8",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_shared_jungle9_model_points"
+    },
+    {
+      "symbol": "shared_jungle9_model_unsigned_words!.data:0x742d0",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_shared_jungle9_model_unsigned_words"
+    },
+    {
+      "symbol": "shared_jungle9_model_texture_coords!.data:0x74378",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_shared_jungle9_model_texture_coords"
+    },
+    {
+      "symbol": "shared_jungle9_model_ginja_materials!.data:0x744b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_jungle9_model_ginja_materials"
+    },
+    {
+      "symbol": "shared_jungle9_model_ginja_materials_1!.data:0x74508",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_jungle9_model_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_jungle9_model_bytes_1!.data:0x74520",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_jungle9_model_bytes_1"
+    },
+    {
+      "symbol": "shared_jungle9_model_bytes_2!.data:0x745a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_jungle9_model_bytes_2"
+    },
+    {
+      "symbol": "shared_jungle9_model_ginja_materials_2!.data:0x74640",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_jungle9_model_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_jungle9_model_bytes_3!.data:0x746a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_jungle9_model_bytes_3"
+    }
+  ]
+}

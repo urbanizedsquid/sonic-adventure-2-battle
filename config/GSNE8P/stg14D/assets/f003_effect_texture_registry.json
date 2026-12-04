@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_18!.data:0x118294",
+      "format": "asset:Sint16:498",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_18"
+    }
+  ]
+}

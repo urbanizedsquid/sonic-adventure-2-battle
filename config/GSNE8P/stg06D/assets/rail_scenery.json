@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "SkyRailPropFenceCollision!.data:0x58c3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SkyRailPropFenceCollision"
+    },
+    {
+      "symbol": "SkyRailPropKakasiCollision!.data:0x58c0c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SkyRailPropKakasiCollision"
+    },
+    {
+      "symbol": "SkyRailPropRCrossCollision!.data:0x58b4c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_SkyRailPropRCrossCollision"
+    },
+    {
+      "symbol": "SkyRailPropSwayRate!.data:0x58b30",
+      "format": "asset:s32",
+      "name": "ASSET_SkyRailPropSwayRate"
+    },
+    {
+      "symbol": "SkyRailPropSwayScaleXZ!.data:0x58b38",
+      "format": "asset:f32",
+      "name": "ASSET_SkyRailPropSwayScaleXZ"
+    },
+    {
+      "symbol": "SkyRailPropSwayScaleY!.data:0x58b34",
+      "format": "asset:f32",
+      "name": "ASSET_SkyRailPropSwayScaleY"
+    },
+    {
+      "symbol": "SkyRailPropTimCollision!.data:0x58bac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_SkyRailPropTimCollision"
+    },
+    {
+      "symbol": "SkyRailPropWoodDeadCollision!.data:0x58c6c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SkyRailPropWoodDeadCollision"
+    },
+    {
+      "symbol": "SkyRailPropWoodSwayRate!.data:0x58b3c",
+      "format": "asset:s32",
+      "name": "ASSET_SkyRailPropWoodSwayRate"
+    },
+    {
+      "symbol": "SkyRailPropWoodSwayScaleX!.data:0x58b44",
+      "format": "asset:f32",
+      "name": "ASSET_SkyRailPropWoodSwayScaleX"
+    },
+    {
+      "symbol": "SkyRailPropWoodSwayScaleY!.data:0x58b40",
+      "format": "asset:f32",
+      "name": "ASSET_SkyRailPropWoodSwayScaleY"
+    },
+    {
+      "symbol": "SkyRailPropWoodSwayScaleZ!.data:0x58b48",
+      "format": "asset:f32",
+      "name": "ASSET_SkyRailPropWoodSwayScaleZ"
+    }
+  ]
+}

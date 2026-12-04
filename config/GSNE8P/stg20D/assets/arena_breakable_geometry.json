@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_signed_words!.data:0x29a58",
+      "format": "asset:s32",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_signed_words"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_unsigned_words_1!.data:0x29a5c",
+      "format": "asset:u32",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_unsigned_words_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_unsigned_words_2!.data:0x29a60",
+      "format": "asset:u32",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_unsigned_words_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_materials_1!.data:0x2912c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_materials_2!.data:0x293ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_materials_3!.data:0x2984c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_materials_3"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_meshes_1_1_display_list!.data:0x28fa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_meshes_2_1_display_list!.data:0x29180",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_meshes_3_1_display_list!.data:0x29440",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_object_2_model_vertex_arrays_2_components!.data:0x2908c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_points_1!.data:0x2902c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_points_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_textures_1!.data:0x290ac",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_textures_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_meshes_4_1_display_list!.data:0x298a0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_object_3_model_vertex_arrays_2_components!.data:0x2932c",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_object_4_model_vertex_arrays_2_components!.data:0x2968c",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_points_2!.data:0x2926c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_points_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_points_3!.data:0x2950c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_points_3"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_textures_2!.data:0x2936c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_textures_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_textures_3!.data:0x2970c",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_textures_3"
+    }
+  ]
+}

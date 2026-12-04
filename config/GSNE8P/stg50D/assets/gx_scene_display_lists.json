@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list!.data:0x75280",
+      "format": "asset:u8:320",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_01!.data:0x753c0",
+      "format": "asset:u8:352",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_02!.data:0x75520",
+      "format": "asset:u8:32",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_03!.data:0x75540",
+      "format": "asset:u8:64",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_04!.data:0x75580",
+      "format": "asset:u8:320",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_display_list_04"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_ambient_sound_min_repeat_delay!.rodata:0x320",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_rodata_320"
+    },
+    {
+      "symbol": "sky_rail_ambient_sound_variant_random_scale!.rodata:0x31c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_rodata_31C"
+    },
+    {
+      "symbol": "sky_rail_capture_ribbon_signed_words!.data:0x67d4c",
+      "format": "asset:s32:5",
+      "name": "ASSET_sky_rail_capture_ribbon_signed_words"
+    },
+    {
+      "symbol": "sky_rail_capture_ribbon_vectors!.data:0x67d40",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sky_rail_capture_ribbon_vectors"
+    }
+  ]
+}

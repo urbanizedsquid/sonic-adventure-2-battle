@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "hintBoxCollisionShapes!.data:0x575a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hintBoxCollisionShapes"
+    },
+    {
+      "symbol": "hintBoxMessageCount!.data:0x575d8",
+      "format": "asset:s32",
+      "name": "ASSET_hintBoxMessageCount"
+    },
+    {
+      "symbol": "hintBoxModelVertices!.data:0x57500",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hintBoxModelVertices"
+    },
+    {
+      "symbol": "pumpkin_hill_hint_box_overlay_and_message_chunk_model_2_polygon_list!.data:0x574cc",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_pumpkin_hill_hint_box_overlay_and_message_chunk_model_2_polygon_list"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "FinalRushDashPadDepthLimit!.rodata:0x798",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushDashPadDepthLimit"
+    },
+    {
+      "symbol": "FinalRushLaunchPlatformFloatConstant_01!.rodata:0x7a8",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushLaunchPlatformFloatConstant_01"
+    },
+    {
+      "symbol": "FinalRushLaunchPlatformFloatConstant_02!.rodata:0x7ac",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushLaunchPlatformFloatConstant_02"
+    },
+    {
+      "symbol": "FinalRushLaunchPlatformVectors!.rodata:0x79c",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_FinalRushLaunchPlatformVectors"
+    },
+    {
+      "symbol": "FinalRushLaunchPlatformFloatValues_01!.rodata:0x790",
+      "format": "asset:float:2",
+      "name": "ASSET_FinalRushLaunchPlatformFloatValues_01"
+    },
+    {
+      "symbol": "FinalRushLaunchPlatformFloatValues_02!.rodata:0x7b0",
+      "format": "asset:float:2",
+      "name": "ASSET_FinalRushLaunchPlatformFloatValues_02"
+    }
+  ]
+}

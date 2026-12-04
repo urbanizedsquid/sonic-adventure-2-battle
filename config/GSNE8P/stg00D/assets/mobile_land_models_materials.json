@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_mobile_land_models_vertex_commands_1!.data:0x165fc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_basic_test_mobile_land_models_vertex_commands_1"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_vertex_commands_2!.data:0x16920",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_basic_test_mobile_land_models_vertex_commands_2"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_ninja_materials_1!.data:0x16be4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_basic_test_mobile_land_models_ninja_materials_1"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_indices_1!.data:0x16c34",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_basic_test_mobile_land_models_indices_1"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_indices_2!.data:0x16ca8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_basic_test_mobile_land_models_indices_2"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_indices_3!.data:0x16cb4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_basic_test_mobile_land_models_indices_3"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_indices_4!.data:0x16cd0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_basic_test_mobile_land_models_indices_4"
+    }
+  ]
+}

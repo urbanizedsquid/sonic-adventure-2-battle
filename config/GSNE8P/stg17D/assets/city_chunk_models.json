@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_city_chunk_models_chunk_object_model_vertex_list!.data:0x7a314",
+      "format": "asset:Fields_R_u32_u16_u16_A185_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_mission_street_city_chunk_models_chunk_object_model_vertex_list"
+    },
+    {
+      "symbol": "mission_street_city_chunk_models_chunk_object_model_polygon_list!.data:0x79d48",
+      "format": "asset:Sint16:742",
+      "name": "ASSET_mission_street_city_chunk_models_chunk_object_model_polygon_list"
+    }
+  ]
+}

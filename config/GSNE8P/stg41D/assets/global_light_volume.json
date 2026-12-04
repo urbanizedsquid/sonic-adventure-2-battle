@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "GlobalLightPlayerHits!.data:0x0",
+      "format": "asset:s32:2",
+      "name": "ASSET_GlobalLightPlayerHits"
+    },
+    {
+      "symbol": "GlobalLightPreviousHits!.data:0x8",
+      "format": "asset:s32:2",
+      "name": "ASSET_GlobalLightPreviousHits"
+    }
+  ]
+}

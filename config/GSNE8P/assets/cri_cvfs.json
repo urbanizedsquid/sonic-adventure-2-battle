@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cvfs_device_path_format!.sdata2:0x803b106c",
+      "format": "asset:u8:6",
+      "name": "ASSET_cvfs_device_path_format"
+    }
+  ]
+}

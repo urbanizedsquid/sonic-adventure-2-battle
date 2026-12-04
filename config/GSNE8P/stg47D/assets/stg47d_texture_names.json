@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_scene_cnk_normal_vertex_list42!.data:0xf4e0c",
+      "format": "asset:Fields_R_u32_u16_u16_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_short_pyramid_2p_scene_cnk_normal_vertex_list42"
+    },
+    {
+      "symbol": "shared_gora_model_links_chunk_models_polygon_commands!.data:0xf4bc4",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_shared_gora_model_links_chunk_models_polygon_commands"
+    }
+  ]
+}

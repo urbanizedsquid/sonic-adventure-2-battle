@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cardWarningModeTaskName!.data:0xe0",
+      "format": "asset:u8:21",
+      "name": "ASSET_cardWarningModeTaskName"
+    },
+    {
+      "symbol": "multiCardWarningModeTaskName!.data:0x140",
+      "format": "asset:u8:20",
+      "name": "ASSET_multiCardWarningModeTaskName"
+    }
+  ]
+}

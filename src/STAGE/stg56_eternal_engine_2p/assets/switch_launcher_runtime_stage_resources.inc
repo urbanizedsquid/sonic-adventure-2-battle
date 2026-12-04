@@ -1,0 +1,63 @@
+#ifndef SWITCH_LAUNCHER_RUNTIME_BOUND_RUNTIME
+#define security_hall_switch_launcher_runtime_texture_lists eternal_engine_2p_object_meshes_texture_list_values_pointer_02
+#define ParentCollisionInfo0 EternalEngine2pParentCollisionInfo0
+#define ParentCollisionInfo1 EternalEngine2pParentCollisionInfo1
+#define security_hall_ring_particle_models_texture_list eternal_engine_2p_chunk_scene_texture_list
+#else
+/* Stage56 symbol names for the shared chunk display models. */
+#define cosmic_wall_2p_chunk_display_base_models_sikake_25_64_texture_name stg56_sikake_25_64_name
+#define cosmic_wall_2p_chunk_display_base_models_texture_names eternal_engine_2p_chunk_display_base_models_texture_names
+#define white_jungle_skull_textures EternalEngine2pOpacityChunkTextures
+#define cosmicwall_2p_chunk_display_base_models_halfwords eternal_engine_2p_eternal_engine2p_opacity_chunk_model_polygon_stream
+#define cosmic_wall_2p_chunk_display_base_models_vertex_commands eternal_engine_2p_chunk_display_base_models_vertex_commands
+#define white_jungle_skull_model EternalEngine2pOpacityChunkModel
+#define cosmic_wall_2p_chunk_display_base_models_texture_list_table eternal_engine_2p_object_meshes_texture_list_values_pointer_03
+#include "src/OBJECT/shared/assets/scene/models/chunk_display_base_models.inc"
+
+#include "assets/stg56D/switch_launcher_runtime.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+
+size_assert(CnkNormalStream8, 204);
+
+CCL_INFO eternal_engine_2p_falling_placement_and_collision_collision_shapes_01[1] = {
+ASSET_eternal_engine_2p_falling_placement_and_collision_collision_shapes_01
+};
+
+char eternal_engine_2p_falling_placement_and_collision_sikake_46_128_name[] __attribute__((aligned(4))) = "sikake_46_128";
+char eternal_engine_2p_falling_placement_and_collision_sikake_47_128_name[] __attribute__((aligned(4))) = "sikake_47_128";
+
+NJS_TEXNAME eternal_engine_2p_falling_placement_and_collision_texture_names[2] = {
+    { eternal_engine_2p_falling_placement_and_collision_sikake_46_128_name, 0, 0 },
+    { eternal_engine_2p_falling_placement_and_collision_sikake_47_128_name, 0, 0 },
+};
+
+NJS_TEXLIST eternal_engine_2p_falling_placement_and_collision_texture_list = { eternal_engine_2p_falling_placement_and_collision_texture_names, 2 };
+
+Sint16 eternal_engine_2p_falling_placement_and_collision_model_polygon_commands[84] = {
+ASSET_eternal_engine_2p_falling_placement_and_collision_model_polygon_commands
+};
+
+CnkNormalStream8 eternal_engine_2p_falling_placement_vertex_commands = {
+ASSET_eternal_engine_2p_falling_placement_vertex_commands
+};
+
+NJS_CNK_MODEL eternal_engine_2p_falling_placement_and_collision_model = {
+#include "assets/stg56D/eternal_engine_2p_falling_placement_and_collision_model.inc"
+    eternal_engine_2p_falling_placement_and_collision_model_fields_0((Sint32 *)&eternal_engine_2p_falling_placement_vertex_commands, eternal_engine_2p_falling_placement_and_collision_model_polygon_commands)
+};
+
+NJS_TEXLIST *eternal_engine_2p_falling_placement_and_collision_texture_list_table[2] = { &eternal_engine_2p_falling_placement_and_collision_texture_list, NULL };
+
+CCL_INFO eternal_engine_2p_falling_placement_and_collision_collision_shapes_02[1] = {
+ASSET_eternal_engine_2p_falling_placement_and_collision_collision_shapes_02
+};
+#endif

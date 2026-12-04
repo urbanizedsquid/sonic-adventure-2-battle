@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0xfbc08",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xfbbbc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xfbbe4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xfbbe8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xfbbec",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xfbbf0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0xfbbc0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xfbbcc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xfbbd8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "shared_collision_and_motion_float_keys_6!.data:0xfbb40",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_collision_and_motion_float_keys_6"
+    },
+    {
+      "symbol": "shared_collision_and_motion_float_keys_7!.data:0xfbb60",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_collision_and_motion_float_keys_7"
+    },
+    {
+      "symbol": "shared_stage_resource_signed_halfwords_bank_23!.data:0xfb420",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_shared_stage_resource_signed_halfwords_bank_23"
+    },
+    {
+      "symbol": "shared_collision_and_motion_angle_keys_1!.data:0xfb6e4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_collision_and_motion_angle_keys_1"
+    },
+    {
+      "symbol": "shared_collision_and_motion_angle_keys_2!.data:0xfb794",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_shared_collision_and_motion_angle_keys_2"
+    },
+    {
+      "symbol": "shared_collision_and_motion_angle_keys_3!.data:0xfb874",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_shared_collision_and_motion_angle_keys_3"
+    },
+    {
+      "symbol": "shared_collision_and_motion_angle_keys_4!.data:0xfb954",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_shared_collision_and_motion_angle_keys_4"
+    },
+    {
+      "symbol": "shared_collision_and_motion_angle_keys_5!.data:0xfba34",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_shared_collision_and_motion_angle_keys_5"
+    },
+    {
+      "symbol": "shared_collision_and_motion_float_keys_1!.data:0xfb684",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_shared_collision_and_motion_float_keys_1"
+    },
+    {
+      "symbol": "shared_collision_and_motion_float_keys_2!.data:0xfb724",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_shared_collision_and_motion_float_keys_2"
+    },
+    {
+      "symbol": "shared_collision_and_motion_float_keys_3!.data:0xfb804",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_shared_collision_and_motion_float_keys_3"
+    },
+    {
+      "symbol": "shared_collision_and_motion_float_keys_4!.data:0xfb8e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_shared_collision_and_motion_float_keys_4"
+    },
+    {
+      "symbol": "shared_collision_and_motion_float_keys_5!.data:0xfb9c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_shared_collision_and_motion_float_keys_5"
+    },
+    {
+      "symbol": "shared_collision_and_motion_points!.data:0xfb48c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_shared_collision_and_motion_points"
+    },
+    {
+      "symbol": "shared_collision_and_motion_vectors!.data:0xfb558",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_shared_collision_and_motion_vectors"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_missile_flight_object_chunk_model_vertices!.data:0x9d498",
+      "format": "asset:Fields_R_u32_u32_A29_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_hot_shot_grobo_missile_flight_object_chunk_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_flight_object_chunk_model_polygon_list!.data:0x9d348",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_hot_shot_grobo_missile_flight_object_chunk_model_polygon_list"
+    }
+  ]
+}

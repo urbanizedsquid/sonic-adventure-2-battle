@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_proximity_reward_base_model_bindings_geometry_materials_1!.data:0x25c24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_proximity_reward_base_model_bindings_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_base_model_bindings_geometry_materials_2!.data:0x25c74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_proximity_reward_base_model_bindings_geometry_materials_2"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_base_model_bindings_points!.data:0x25704",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_flying_dog_proximity_reward_base_model_bindings_points"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_base_model_bindings_textures!.data:0x25a7c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_flying_dog_proximity_reward_base_model_bindings_textures"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_base_model_bindings_vectors!.data:0x258c0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_flying_dog_proximity_reward_base_model_bindings_vectors"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_cover_model_bindings_geometry_meshes_1_display_list!.data:0x25c80",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_flying_dog_proximity_reward_cover_model_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_cover_model_bindings_geometry_meshes_2_display_list!.data:0x25dc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_flying_dog_proximity_reward_cover_model_bindings_geometry_meshes_2_display_list"
+    }
+  ]
+}

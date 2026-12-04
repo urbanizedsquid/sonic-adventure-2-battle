@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_trigger_actions!.data:0x74bd8",
+      "format": "asset:s16:11",
+      "name": "ASSET_aquatic_mine_trigger_actions"
+    }
+  ]
+}

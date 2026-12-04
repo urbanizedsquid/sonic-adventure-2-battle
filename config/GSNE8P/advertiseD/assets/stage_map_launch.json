@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseStageMapLaunchSignedWordValues!.data:0x71a8",
+      "format": "asset:s32:6",
+      "name": "ASSET_AdvertiseStageMapLaunchSignedWordValues"
+    }
+  ]
+}

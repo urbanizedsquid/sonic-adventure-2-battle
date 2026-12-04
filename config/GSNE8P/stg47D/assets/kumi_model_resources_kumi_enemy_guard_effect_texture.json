@@ -1,0 +1,229 @@
+{
+  "members": [
+    {
+      "symbol": "shared_kumi_model_resources_angle_keys_copy_1!.data:0xe4e14",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kumi_model_resources_angle_keys_copy_1"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_angle_keys_copy_2!.data:0xe7378",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kumi_model_resources_angle_keys_copy_2"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_angle_keys_copy_3!.data:0xe9534",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kumi_model_resources_angle_keys_copy_3"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_float_keys_copy_1!.data:0xe4e44",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_model_resources_float_keys_copy_1"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_float_keys_copy_2!.data:0xe73a8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_model_resources_float_keys_copy_2"
+    },
+    {
+      "symbol": "kumi_resource_02_motion_slot_03_track_04_float_keys!.data:0xe7454",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_kumi_model_resources_float_keys_copy_3"
+    },
+    {
+      "symbol": "kumi_resource_02_motion_slot_03_track_05_float_keys!.data:0xe74a4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_kumi_model_resources_float_keys_copy_4"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_float_keys_copy_5!.data:0xe9564",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_model_resources_float_keys_copy_5"
+    },
+    {
+      "symbol": "kumi_resource_02_motion_slot_04_track_01_float_keys!.data:0xea6bc",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_model_resources_float_keys_copy_6"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xe4bec",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_model_table_02_model_05_polygons!.data:0xe7150",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_lbl_21_data_CD2D0"
+    },
+    {
+      "symbol": "kumi_enemy_model_table_03_model_01_polygons!.data:0xe8400",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_lbl_21_data_CE580"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_11_vertex_commands!.data:0xe720c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_11"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_14_vertex_commands!.data:0xe84bc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_14"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_5_vertex_commands!.data:0xe4ca8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_5"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xe42c8",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xe33a8",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xe3ad0",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xe3e04",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "kumi_enemy_model_table_02_model_03_polygons!.data:0xe4f20",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_lbl_21_data_CB0A0"
+    },
+    {
+      "symbol": "kumi_enemy_model_table_03_model_02_polygons!.data:0xe85f0",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_lbl_21_data_CE770"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_16_polygon_list!.data:0xe8ab4",
+      "format": "asset:Sint16:598",
+      "name": "ASSET_shared_kumi_model_resources_polygon_list_copy_11"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_17_polygon_list!.data:0xe9640",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_shared_kumi_model_resources_polygon_list_copy_12"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_18_polygon_list!.data:0xe9984",
+      "format": "asset:Sint16:650",
+      "name": "ASSET_shared_kumi_model_resources_polygon_list_copy_13"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_7_polygon_list!.data:0xe5648",
+      "format": "asset:Sint16:458",
+      "name": "ASSET_shared_kumi_model_resources_polygon_list_copy_2"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_8_polygon_list!.data:0xe5f00",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_shared_kumi_model_resources_polygon_list_copy_3"
+    },
+    {
+      "symbol": "kumi_enemy_model_table_02_model_02_polygons!.data:0xe6368",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_lbl_21_data_CC4E8"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_10_polygon_list!.data:0xe682c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_shared_kumi_model_resources_polygon_list_copy_5"
+    },
+    {
+      "symbol": "kumi_enemy_model_table_03_model_03_polygons!.data:0xe75a8",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_lbl_21_data_CD728"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_13_polygon_list!.data:0xe7cd0",
+      "format": "asset:Sint16:402",
+      "name": "ASSET_shared_kumi_model_resources_polygon_list_copy_8"
+    },
+    {
+      "symbol": "sand_ocean_kumi_enemy_model_table_01_model_03_vertex_list!.data:0xe3684",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lbl_21_data_C9804"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_10_vertex_commands!.data:0xe6c5c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_10"
+    },
+    {
+      "symbol": "sand_ocean_kumi_enemy_model_table_03_model_03_vertex_list!.data:0xe7884",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lbl_21_data_CDA04"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_13_vertex_commands!.data:0xe7ff4",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_13"
+    },
+    {
+      "symbol": "sand_ocean_kumi_enemy_model_table_03_model_02_vertex_list!.data:0xe8818",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_21_data_CE998"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_16_vertex_commands!.data:0xe8f60",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_16"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_17_vertex_commands!.data:0xe9790",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_17"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_18_vertex_commands!.data:0xe9e98",
+      "format": "asset:CnkNormalStream83",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_18"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_2_vertex_commands!.data:0xe3c28",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "sand_ocean_kumi_enemy_model_table_01_model_02_vertex_list!.data:0xe402c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_21_data_CA1AC"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_4_vertex_commands!.data:0xe46f8",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_4"
+    },
+    {
+      "symbol": "sand_ocean_kumi_enemy_model_table_02_model_03_vertex_list!.data:0xe51fc",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lbl_21_data_CB37C"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_7_vertex_commands!.data:0xe59dc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_7"
+    },
+    {
+      "symbol": "shared_kumi_model_resources_chunk_models_8_vertex_commands!.data:0xe60b4",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_shared_kumi_model_resources_vertex_commands_copy_8"
+    },
+    {
+      "symbol": "sand_ocean_kumi_enemy_model_table_02_model_02_vertex_list!.data:0xe6590",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_21_data_CC710"
+    }
+  ]
+}

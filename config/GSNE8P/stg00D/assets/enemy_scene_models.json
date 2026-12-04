@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_1_model_vertices!.data:0x61e20",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_2_model_vertices!.data:0x620a4",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_3_model_vertices!.data:0x62478",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_4_model_vertices!.data:0x62e0c",
+      "format": "asset:CnkNormalStream61",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_angle_keys_1!.data:0x63420",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_enemy_scene_models_angle_keys_1"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_angle_keys_2!.data:0x63450",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_enemy_scene_models_angle_keys_2"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_1_model_polygons!.data:0x61d64",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_2_model_polygons!.data:0x61fe4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_3_model_polygons!.data:0x621a8",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "basic_test_enemy_scene_models_chunk_object_4_model_polygons!.data:0x62a44",
+      "format": "asset:Sint16:484",
+      "name": "ASSET_basic_test_enemy_scene_models_chunk_object_4_model_polygons"
+    }
+  ]
+}

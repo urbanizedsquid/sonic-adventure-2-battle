@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_materials!.data:0x39db4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_materials"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_materials_01!.data:0x397e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_materials_01"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_materials_02!.data:0x39838",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_materials_02"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_materials_03!.data:0x39840",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_materials_03"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_materials_04!.data:0x39848",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_materials_04"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_materials_05!.data:0x39858",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_materials_05"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_mesh_sets_display_list!.data:0x39860",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_mesh_sets_display_list"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_mesh_sets_display_list_01!.data:0x39940",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_mesh_sets_display_list_02!.data:0x39b00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_mesh_sets_display_list_03!.data:0x39ba0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_mesh_sets_display_list_04!.data:0x39ce0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_normals!.data:0x3a190",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_normals"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_positions!.data:0x39ef0",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_positions"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_positions_01!.data:0x38778",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_positions_01"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_model_mesh_sets_polygon_indices!.data:0x39dc8",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_uvs!.data:0x39378",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_uvs"
+    },
+    {
+      "symbol": "iron_gate_2p_stage_interaction_models_vectors_01!.data:0x38d78",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_iron_gate_2p_stage_interaction_models_vectors_01"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_01!.data:0x625c0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:85",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_01"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_02!.data:0x62c74",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:140",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_02"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_03!.data:0x63774",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_03"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_04!.data:0x637d4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:24",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_04"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_05!.data:0x639c4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:64",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_05"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_06!.data:0x63ed4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:20",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_06"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_07!.data:0x64074",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:41",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_07"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_08!.data:0x643b8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:26",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_08"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_09!.data:0x645d0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:5",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_09"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_10!.data:0x64644",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:21",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_10"
+    },
+    {
+      "symbol": "final_chase_stage_angle_paths_path_table_11!.data:0x647f8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:34",
+      "name": "ASSET_final_chase_stage_angle_paths_path_table_11"
+    }
+  ]
+}

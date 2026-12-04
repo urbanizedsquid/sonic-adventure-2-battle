@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_1_model_polygon_list!.data:0x55020",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_2_model_polygon_list!.data:0x55110",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_3_model_polygon_list!.data:0x55200",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_4_model_polygon_list!.data:0x552f0",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_5_model_polygon_list!.data:0x553e0",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_6_model_polygon_list!.data:0x554d0",
+      "format": "asset:Sint16:51",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_7_model_polygon_list!.data:0x55684",
+      "format": "asset:Sint16:51",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_7_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_8_model_polygon_list!.data:0x55838",
+      "format": "asset:Sint16:51",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_8_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_9_model_polygon_list!.data:0x559ec",
+      "format": "asset:Sint16:51",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_9_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_1!.data:0x55054",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_2!.data:0x55144",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_3!.data:0x55234",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_4!.data:0x55324",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_5!.data:0x55414",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_5"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_6!.data:0x55538",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_6"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_7!.data:0x556ec",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_7"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_8!.data:0x558a0",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_8"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_9!.data:0x55a54",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_9"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_model_11_polygon_list!.data:0x56cfc",
+      "format": "asset:Sint16:177",
+      "name": "ASSET_iron_gate_object_meshes_chunk_model_11_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_chunk_object_10_model_polygon_list!.data:0x55ba0",
+      "format": "asset:Sint16:949",
+      "name": "ASSET_iron_gate_object_meshes_chunk_object_10_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_10!.data:0x5630c",
+      "format": "asset:CnkNormalStream100",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_10"
+    },
+    {
+      "symbol": "iron_gate_object_meshes_vertex_list_11!.data:0x56e60",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_iron_gate_object_meshes_vertex_list_11"
+    }
+  ]
+}

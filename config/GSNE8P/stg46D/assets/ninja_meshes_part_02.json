@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_kumi_third_variant_assets_signed_halfwords_1!.data:0xadc68",
+      "format": "asset:Sint16:167",
+      "name": "ASSET_shared_kumi_third_variant_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_kumi_third_variant_assets_signed_halfwords_2!.data:0xadfac",
+      "format": "asset:Sint16:649",
+      "name": "ASSET_shared_kumi_third_variant_assets_signed_halfwords_2"
+    }
+  ]
+}

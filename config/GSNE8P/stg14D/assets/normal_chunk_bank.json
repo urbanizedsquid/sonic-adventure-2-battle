@@ -1,0 +1,239 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_24_model_polygons!.data:0xec480",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_24_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_24_model_vertices!.data:0xed0f0",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_24_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_1_model_vertices!.data:0xdace0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_2_model_polygons!.data:0xdb15c",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_2_model_vertices!.data:0xdc0f0",
+      "format": "asset:CnkNormalStream232",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_3_model_polygons!.data:0xdd70c",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_3_model_vertices!.data:0xdd768",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_4_model_polygons!.data:0xdd86c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_4_model_vertices!.data:0xdd9dc",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_5_model_polygons!.data:0xddc00",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_5_model_vertices!.data:0xddf54",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_6_model_polygons!.data:0xde358",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_6_model_vertices!.data:0xde3b4",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_7_model_polygons!.data:0xde4b8",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_7_model_vertices!.data:0xde628",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_8_model_polygons!.data:0xde84c",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_8_model_vertices!.data:0xdf540",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_9_model_polygons!.data:0xe076c",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_9_model_vertices!.data:0xe0d64",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_10_model_polygons!.data:0xe1780",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_10_model_vertices!.data:0xe1e58",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_11_model_polygons!.data:0xe291c",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_11_model_vertices!.data:0xe2a1c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_12_model_polygons!.data:0xe2cb8",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_12_model_vertices!.data:0xe32b0",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_13_model_polygons!.data:0xe3c3c",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_13_model_vertices!.data:0xe432c",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_14_model_polygons!.data:0xe4d48",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_14_model_vertices!.data:0xe5160",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_15_model_polygons!.data:0xe58f4",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_15_model_vertices!.data:0xe5dc8",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_16_model_polygons!.data:0xe658c",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_16_model_vertices!.data:0xe66e0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_17_model_polygons!.data:0xe697c",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_17_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_17_model_vertices!.data:0xe71a8",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_17_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_18_model_polygons!.data:0xe7e34",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_18_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_18_model_vertices!.data:0xe85f0",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_18_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_19_model_polygons!.data:0xe8e2c",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_19_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_19_model_vertices!.data:0xe9030",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_19_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_20_model_polygons!.data:0xe95fc",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_20_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_20_model_vertices!.data:0xe97ac",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_20_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_21_model_polygons!.data:0xe9988",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_21_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_21_model_vertices!.data:0xe9b00",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_21_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_22_model_polygons!.data:0xe9f1c",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_22_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_22_model_vertices!.data:0xea128",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_22_model_vertices"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_23_model_polygons!.data:0xea3f4",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_23_model_polygons"
+    },
+    {
+      "symbol": "radical_highway_normal_chunk_bank_chunk_object_23_model_vertices!.data:0xeaf24",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_radical_highway_normal_chunk_bank_chunk_object_23_model_vertices"
+    }
+  ]
+}

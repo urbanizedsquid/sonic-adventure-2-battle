@@ -1,0 +1,164 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_collision_shapes!.data:0x37470",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_spring_player_platform_collision_shapes"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_0!.data:0x37408",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_0"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_1!.data:0x3740c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_1"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_4!.data:0x37410",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_4"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_5!.data:0x37414",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_5"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_7!.data:0x37418",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_7"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_6!.data:0x3741c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_6"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_8!.data:0x37420",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_8"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_12!.data:0x37424",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_12"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_15!.data:0x37428",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_15"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_16!.data:0x3742c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_16"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_14!.data:0x37430",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_14"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_13!.data:0x37434",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_13"
+    },
+    {
+      "symbol": "spring_player_platform_max_vertical_speed!.data:0x374a0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_max_vertical_speed"
+    },
+    {
+      "symbol": "spring_player_platform_vertical_acceleration_scale!.data:0x374a4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_vertical_acceleration_scale"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_03_materials!.data:0x3728c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_03_materials"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_03_normals!.data:0x37348",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_03_normals"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_03_positions!.data:0x372e8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_03_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_materials_01!.data:0x36d2c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_materials_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_materials_02!.data:0x36d7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_materials_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_materials_03!.data:0x36d84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_materials_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_materials_04!.data:0x36d8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_materials_04"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_materials_05!.data:0x36d94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_materials_05"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_model_02_mesh_sets_polygon_indices!.data:0x372a0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list!.data:0x36da0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_01!.data:0x36ee0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_02!.data:0x37040",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_03!.data:0x37060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_04!.data:0x370a0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_02_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_positions!.data:0x360ec",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_uvs!.data:0x368fc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_uvs"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_vectors!.data:0x364f4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_vectors"
+    }
+  ]
+}

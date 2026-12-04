@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "EmeraldPickupCollision!.data:0x1618a4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_EmeraldPickupCollision"
+    },
+    {
+      "symbol": "emerald_path_count!.data:0x16164c",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_path_count"
+    },
+    {
+      "symbol": "emerald_signed_word_02!.data:0x161894",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_signed_word_02"
+    },
+    {
+      "symbol": "emerald_unsigned_word!.data:0x161890",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_unsigned_word"
+    },
+    {
+      "symbol": "emerald_points!.data:0x1618d4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_emerald_points"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_0_polygon_list!.data:0x161168",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_1_polygon_list!.data:0x1612f4",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_2_polygon_list!.data:0x1614b8",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_3"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_0_vertex_commands!.data:0x1611b0",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_1_vertex_commands!.data:0x161344",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_2_vertex_commands!.data:0x161500",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_3"
+    }
+  ]
+}

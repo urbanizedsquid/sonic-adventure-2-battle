@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_01_geometry_signed_halfwords_1!.data:0xde708",
+      "format": "asset:Sint16:898",
+      "name": "ASSET_shared_sikake_01_geometry_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_sikake_01_geometry_cnk_normal_stream119_records!.data:0xdee0c",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_shared_sikake_01_geometry_cnk_normal_stream119_records"
+    },
+    {
+      "symbol": "shared_sikake_01_geometry_signed_halfwords_2!.data:0xdf998",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_shared_sikake_01_geometry_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_sikake_01_geometry_cnk_normal_stream6_records!.data:0xdf9d0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_shared_sikake_01_geometry_cnk_normal_stream6_records"
+    },
+    {
+      "symbol": "shared_sikake_01_geometry_signed_halfwords_3!.data:0xdfa84",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_shared_sikake_01_geometry_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_sikake_01_geometry_cnk_normal_stream27_records!.data:0xdfd44",
+      "format": "asset:CnkNormalStream27",
+      "name": "ASSET_shared_sikake_01_geometry_cnk_normal_stream27_records"
+    }
+  ]
+}

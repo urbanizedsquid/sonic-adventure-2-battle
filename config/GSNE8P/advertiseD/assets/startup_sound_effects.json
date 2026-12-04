@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_startup_sound_effects_se_tbl_values!.rodata:0x40",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:9",
+      "name": "ASSET_advertise_startup_sound_effects_se_tbl_values"
+    }
+  ]
+}

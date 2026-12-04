@@ -1,0 +1,814 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_1!.data:0x2b154",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_1"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_10!.data:0x2d984",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_10"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_11!.data:0x2f12c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_11"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_12!.data:0x2f17c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_12"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_13!.data:0x2f18c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_13"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_14!.data:0x2fdbc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_14"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_15!.data:0x2fe0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_15"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_16!.data:0x30f34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_16"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_17!.data:0x30f84",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_17"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_18!.data:0x3241c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_18"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_19!.data:0x3246c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_19"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_2!.data:0x2b1a4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_2"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_20!.data:0x3247c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_20"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_21!.data:0x32484",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_21"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_22!.data:0x3248c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_22"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_23!.data:0x32e14",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_23"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_24!.data:0x32e64",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_24"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_25!.data:0x3356c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_25"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_26!.data:0x335bc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_26"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_27!.data:0x3403c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_27"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_28!.data:0x3408c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_28"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_29!.data:0x34094",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_29"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_3!.data:0x2be1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_3"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_30!.data:0x3409c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_30"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_31!.data:0x35b24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_31"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_32!.data:0x35b74",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_32"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_33!.data:0x35b84",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_33"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_34!.data:0x35b94",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_34"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_35!.data:0x3735c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_35"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_36!.data:0x373ac",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_36"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_37!.data:0x373bc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_37"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_38!.data:0x37fdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_38"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_39!.data:0x3802c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_39"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_4!.data:0x2be6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_4"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_40!.data:0x39044",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_40"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_41!.data:0x39094",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_41"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_42!.data:0x3a53c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_42"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_43!.data:0x3a58c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_43"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_44!.data:0x3a59c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_44"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_45!.data:0x3a5a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_45"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_46!.data:0x3a5ac",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_46"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_47!.data:0x3af34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_47"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_48!.data:0x3af84",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_48"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_49!.data:0x3b9c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_49"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_5!.data:0x2be74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_5"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_50!.data:0x3ba14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_50"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_51!.data:0x3ba1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_51"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_6!.data:0x2be7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_6"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_7!.data:0x2d914",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_7"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_8!.data:0x2d964",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_8"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_materials_9!.data:0x2d974",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_king_boom_boo_scenery_geometry_materials_9"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_materials_1!.data:0x29d5c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_materials_1"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_materials_2!.data:0x2a1bc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_materials_2"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_object_1_model_meshes_1_indices!.data:0x29d70",
+      "format": "asset:Sint16:106",
+      "name": "ASSET_king_boom_boo_scenery_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_object_2_model_meshes_1_indices!.data:0x2a1d0",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_king_boom_boo_scenery_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_10_1_display_list!.data:0x340c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_10_2_display_list!.data:0x341a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_10_3_display_list!.data:0x34280",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_10_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_10_4_display_list!.data:0x34380",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_10_4_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_11_1_display_list!.data:0x35bc0",
+      "format": "asset:Uint8:640",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_11_2_display_list!.data:0x35e40",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_11_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_11_3_display_list!.data:0x36060",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_11_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_11_4_display_list!.data:0x361c0",
+      "format": "asset:Uint8:768",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_11_4_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_12_1_display_list!.data:0x373e0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_12_2_display_list!.data:0x37600",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_12_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_12_3_display_list!.data:0x37760",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_12_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_13_1_display_list!.data:0x38040",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_13_2_display_list!.data:0x380e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_13_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_14_1_display_list!.data:0x390c0",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_14_2_display_list!.data:0x39260",
+      "format": "asset:Uint8:992",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_15_1_display_list!.data:0x3a5c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_15_2_display_list!.data:0x3a640",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_15_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_15_3_display_list!.data:0x3a7c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_15_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_15_4_display_list!.data:0x3a8c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_15_4_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_15_5_display_list!.data:0x3a940",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_15_5_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_16_1_display_list!.data:0x3afa0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_16_2_display_list!.data:0x3b060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_17_1_display_list!.data:0x3ba40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_17_2_display_list!.data:0x3bac0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_17_3_display_list!.data:0x3bb40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_17_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_1_1_display_list!.data:0x2b1c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_1_2_display_list!.data:0x2b240",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_2_1_display_list!.data:0x2bea0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_2_2_display_list!.data:0x2bf80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_2_3_display_list!.data:0x2c060",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_2_4_display_list!.data:0x2c160",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_3_1_display_list!.data:0x2d9a0",
+      "format": "asset:Uint8:640",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_3_2_display_list!.data:0x2dc20",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_3_3_display_list!.data:0x2de40",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_3_4_display_list!.data:0x2dfa0",
+      "format": "asset:Uint8:768",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_4_1_display_list!.data:0x2f1a0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_4_2_display_list!.data:0x2f3c0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_4_3_display_list!.data:0x2f540",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_5_1_display_list!.data:0x2fe20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_5_2_display_list!.data:0x2fec0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_6_1_display_list!.data:0x30fa0",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_6_2_display_list!.data:0x31140",
+      "format": "asset:Uint8:992",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_6_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_7_1_display_list!.data:0x324a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_7_2_display_list!.data:0x32520",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_7_3_display_list!.data:0x326a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_7_3_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_7_4_display_list!.data:0x327a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_7_4_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_7_5_display_list!.data:0x32820",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_7_5_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_8_1_display_list!.data:0x32e80",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_8_2_display_list!.data:0x32f40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_9_1_display_list!.data:0x335e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_meshes_9_2_display_list!.data:0x33660",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_king_boom_boo_scenery_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_model_12_vertex_arrays_2_components!.data:0x36c10",
+      "format": "asset:Uint32:143",
+      "name": "ASSET_king_boom_boo_scenery_geometry_model_12_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_model_4_vertex_arrays_2_components!.data:0x2e9e4",
+      "format": "asset:Uint32:142",
+      "name": "ASSET_king_boom_boo_scenery_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_10_model_vertex_arrays_2_components!.data:0x33b7c",
+      "format": "asset:Uint32:88",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_10_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_11_model_vertex_arrays_2_components!.data:0x35100",
+      "format": "asset:Uint32:267",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_11_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_13_model_vertex_arrays_2_components!.data:0x37ccc",
+      "format": "asset:Uint32:80",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_13_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_14_model_vertex_arrays_2_components!.data:0x38940",
+      "format": "asset:Uint32:147",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_14_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_15_model_vertex_arrays_2_components!.data:0x39e3c",
+      "format": "asset:Uint32:160",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_15_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_16_model_vertex_arrays_2_components!.data:0x3ad0c",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_16_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_17_model_vertex_arrays_2_components!.data:0x3b61c",
+      "format": "asset:Uint32:104",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_17_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_1_model_vertex_arrays_2_components!.data:0x2af04",
+      "format": "asset:Uint32:64",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_2_model_vertex_arrays_2_components!.data:0x2b8dc",
+      "format": "asset:Uint32:120",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_3_model_vertex_arrays_2_components!.data:0x2ceec",
+      "format": "asset:Uint32:268",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_5_model_vertex_arrays_2_components!.data:0x2faac",
+      "format": "asset:Uint32:80",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_6_model_vertex_arrays_2_components!.data:0x307ec",
+      "format": "asset:Uint32:164",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_7_model_vertex_arrays_2_components!.data:0x31d1c",
+      "format": "asset:Uint32:160",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_8_model_vertex_arrays_2_components!.data:0x32bec",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_geometry_object_9_model_vertex_arrays_2_components!.data:0x3331c",
+      "format": "asset:Uint32:64",
+      "name": "ASSET_king_boom_boo_scenery_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_materials_3!.data:0x2a514",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_scenery_materials_3"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_object_3_model_meshes_1_indices!.data:0x2a528",
+      "format": "asset:Sint16:242",
+      "name": "ASSET_king_boom_boo_scenery_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_1!.data:0x29e5c",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_king_boom_boo_scenery_points_1"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_10!.data:0x3159c",
+      "format": "asset:NJS_POINT3:160",
+      "name": "ASSET_king_boom_boo_scenery_points_10"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_11!.data:0x329ac",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_king_boom_boo_scenery_points_11"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_12!.data:0x3301c",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_king_boom_boo_scenery_points_12"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_13!.data:0x3375c",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_king_boom_boo_scenery_points_13"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_14!.data:0x3447c",
+      "format": "asset:NJS_POINT3:267",
+      "name": "ASSET_king_boom_boo_scenery_points_14"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_15!.data:0x3655c",
+      "format": "asset:NJS_POINT3:143",
+      "name": "ASSET_king_boom_boo_scenery_points_15"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_16!.data:0x3790c",
+      "format": "asset:NJS_POINT3:80",
+      "name": "ASSET_king_boom_boo_scenery_points_16"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_17!.data:0x3825c",
+      "format": "asset:NJS_POINT3:147",
+      "name": "ASSET_king_boom_boo_scenery_points_17"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_18!.data:0x396bc",
+      "format": "asset:NJS_POINT3:160",
+      "name": "ASSET_king_boom_boo_scenery_points_18"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_19!.data:0x3aacc",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_king_boom_boo_scenery_points_19"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_2!.data:0x2a274",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_king_boom_boo_scenery_points_2"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_20!.data:0x3b13c",
+      "format": "asset:NJS_POINT3:104",
+      "name": "ASSET_king_boom_boo_scenery_points_20"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_3!.data:0x2a724",
+      "format": "asset:NJS_POINT3:96",
+      "name": "ASSET_king_boom_boo_scenery_points_3"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_4!.data:0x2ac04",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_king_boom_boo_scenery_points_4"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_5!.data:0x2b33c",
+      "format": "asset:NJS_POINT3:120",
+      "name": "ASSET_king_boom_boo_scenery_points_5"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_6!.data:0x2c25c",
+      "format": "asset:NJS_POINT3:268",
+      "name": "ASSET_king_boom_boo_scenery_points_6"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_7!.data:0x2e33c",
+      "format": "asset:NJS_POINT3:142",
+      "name": "ASSET_king_boom_boo_scenery_points_7"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_8!.data:0x2f6ec",
+      "format": "asset:NJS_POINT3:80",
+      "name": "ASSET_king_boom_boo_scenery_points_8"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_points_9!.data:0x3003c",
+      "format": "asset:NJS_POINT3:164",
+      "name": "ASSET_king_boom_boo_scenery_points_9"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_1!.data:0x2b004",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_king_boom_boo_scenery_textures_1"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_10!.data:0x33cdc",
+      "format": "asset:NJS_TEX:200",
+      "name": "ASSET_king_boom_boo_scenery_textures_10"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_11!.data:0x3552c",
+      "format": "asset:NJS_TEX:366",
+      "name": "ASSET_king_boom_boo_scenery_textures_11"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_12!.data:0x36e4c",
+      "format": "asset:NJS_TEX:308",
+      "name": "ASSET_king_boom_boo_scenery_textures_12"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_13!.data:0x37e0c",
+      "format": "asset:NJS_TEX:100",
+      "name": "ASSET_king_boom_boo_scenery_textures_13"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_14!.data:0x38b8c",
+      "format": "asset:NJS_TEX:286",
+      "name": "ASSET_king_boom_boo_scenery_textures_14"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_15!.data:0x3a0bc",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_king_boom_boo_scenery_textures_15"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_16!.data:0x3adcc",
+      "format": "asset:NJS_TEX:74",
+      "name": "ASSET_king_boom_boo_scenery_textures_16"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_17!.data:0x3b7bc",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_king_boom_boo_scenery_textures_17"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_2!.data:0x2babc",
+      "format": "asset:NJS_TEX:200",
+      "name": "ASSET_king_boom_boo_scenery_textures_2"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_3!.data:0x2d31c",
+      "format": "asset:NJS_TEX:366",
+      "name": "ASSET_king_boom_boo_scenery_textures_3"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_4!.data:0x2ec1c",
+      "format": "asset:NJS_TEX:308",
+      "name": "ASSET_king_boom_boo_scenery_textures_4"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_5!.data:0x2fbec",
+      "format": "asset:NJS_TEX:100",
+      "name": "ASSET_king_boom_boo_scenery_textures_5"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_6!.data:0x30a7c",
+      "format": "asset:NJS_TEX:286",
+      "name": "ASSET_king_boom_boo_scenery_textures_6"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_7!.data:0x31f9c",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_king_boom_boo_scenery_textures_7"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_8!.data:0x32cac",
+      "format": "asset:NJS_TEX:74",
+      "name": "ASSET_king_boom_boo_scenery_textures_8"
+    },
+    {
+      "symbol": "king_boom_boo_scenery_textures_9!.data:0x3341c",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_king_boom_boo_scenery_textures_9"
+    }
+  ]
+}

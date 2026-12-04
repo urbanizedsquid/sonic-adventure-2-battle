@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "chaoAngerPunchChoiceCutoff!.rodata:0x8ac8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AC8"
+    },
+    {
+      "symbol": "chaoAngerAttackVoiceChance!.rodata:0x8ad4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AD4"
+    },
+    {
+      "symbol": "chaoAngerPokaPokaChoiceCutoff!.rodata:0x8ad0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AD0"
+    },
+    {
+      "symbol": "chaoAngerFollowLimitSquared!.rodata:0x8ae4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AE4"
+    },
+    {
+      "symbol": "chaoAngerAttackDistanceSquared!.rodata:0x8ac0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AC0"
+    },
+    {
+      "symbol": "chaoAngerVoiceFirstChoiceCutoff!.rodata:0x8ad8",
+      "format": "asset:f32",
+      "name": "ASSET_chaoAngerVoiceFirstChoiceCutoff"
+    },
+    {
+      "symbol": "albhv_anger_follow_player_float_three_quarters!.rodata:0x8ae0",
+      "format": "asset:f32",
+      "name": "ASSET_albhv_anger_follow_player_float_three_quarters"
+    },
+    {
+      "symbol": "chaoBodyHeadMidpointFactor!.rodata:0x8ab4",
+      "format": "asset:f32",
+      "name": "ASSET_chaoBodyHeadMidpointFactor"
+    },
+    {
+      "symbol": "chaoAngerKickAndPlayerReactionCutoff!.rodata:0x8acc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8ACC"
+    },
+    {
+      "symbol": "chao_task_constants_float_half!.rodata:0x8adc",
+      "format": "asset:f32",
+      "name": "ASSET_chao_task_constants_float_half"
+    },
+    {
+      "symbol": "chaoTaskCollisionTop!.rodata:0x8aac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AAC"
+    },
+    {
+      "symbol": "chaoTaskMoveOffsetY!.rodata:0x8aa8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AA8"
+    },
+    {
+      "symbol": "chaoTaskGravity!.rodata:0x8aa4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AA4"
+    },
+    {
+      "symbol": "chaoTaskCollisionBottom!.rodata:0x8ab0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AB0"
+    },
+    {
+      "symbol": "create_chao_extra_float_zero!.rodata:0x8aa0",
+      "format": "asset:f32",
+      "name": "ASSET_create_chao_extra_float_zero"
+    },
+    {
+      "symbol": "alChaoCenterDrawRadius!.rodata:0x8ab8",
+      "format": "asset:f32:2",
+      "name": "ASSET_alChaoCenterDrawRadius"
+    }
+  ]
+}

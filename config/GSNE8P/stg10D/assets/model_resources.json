@@ -1,0 +1,289 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_model_resources_unsigned_words_1!.data:0x9c104",
+      "format": "asset:u32",
+      "name": "ASSET_metal_harbor_model_resources_unsigned_words_1"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_unsigned_words_2!.data:0x9c108",
+      "format": "asset:u32",
+      "name": "ASSET_metal_harbor_model_resources_unsigned_words_2"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_unsigned_words_3!.data:0x9c10c",
+      "format": "asset:u32",
+      "name": "ASSET_metal_harbor_model_resources_unsigned_words_3"
+    },
+    {
+      "symbol": "metal_harbor_missile_particle_horizontal_speed_scale!.data:0x9c124",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C124"
+    },
+    {
+      "symbol": "metal_harbor_missile_release_horizontal_speed!.data:0x9c120",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C120"
+    },
+    {
+      "symbol": "metal_harbor_missile_particle_vertical_speed_variation!.data:0x9c128",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C128"
+    },
+    {
+      "symbol": "metal_harbor_missile_particle_vertical_speed_offset!.data:0x9c12c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C12C"
+    },
+    {
+      "symbol": "metal_harbor_missile_scene_speed_limit!.data:0x9c110",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C110"
+    },
+    {
+      "symbol": "metal_harbor_missile_particle_size_variation!.data:0x9c134",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C134"
+    },
+    {
+      "symbol": "metal_harbor_missile_particle_base_size!.data:0x9c130",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_9C130"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_1!.data:0x99f40",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_1"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_10!.data:0x9ac70",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_10"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_11!.data:0x9ac80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_11"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_12!.data:0x9b708",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_12"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_13!.data:0x9b758",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_13"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_14!.data:0x9b768",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_14"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_15!.data:0x9b770",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_15"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_16!.data:0x9bf0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_16"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_17!.data:0x9bf5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_17"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_2!.data:0x99f90",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_2"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_3!.data:0x99fa0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_3"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_4!.data:0x99fa8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_4"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_5!.data:0x99fb0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_5"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_6!.data:0x99fb8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_6"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_7!.data:0x99fc0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_7"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_8!.data:0x99fc8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_8"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_materials_9!.data:0x9ac20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_model_resources_geometry_materials_9"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_1_display_list!.data:0x99fe0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_2_display_list!.data:0x9a000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_3_display_list!.data:0x9a040",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_4_display_list!.data:0x9a080",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_5_display_list!.data:0x9a0e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_5_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_6_display_list!.data:0x9a140",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_6_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_7_display_list!.data:0x9a1e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_7_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_1_8_display_list!.data:0x9a280",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_1_8_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_2_1_display_list!.data:0x9aca0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_2_2_display_list!.data:0x9ad40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_2_3_display_list!.data:0x9ae20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_3_1_display_list!.data:0x9b780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_3_2_display_list!.data:0x9b7c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_3_3_display_list!.data:0x9b860",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_3_4_display_list!.data:0x9b8a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_4_1_display_list!.data:0x9bf80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_meshes_4_2_display_list!.data:0x9bfe0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_metal_harbor_model_resources_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_model_1_vertex_arrays_2_components!.data:0x99af0",
+      "format": "asset:Uint32:124",
+      "name": "ASSET_metal_harbor_model_resources_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_model_2_vertex_arrays_2_components!.data:0x9a870",
+      "format": "asset:Uint32:104",
+      "name": "ASSET_metal_harbor_model_resources_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_model_3_vertex_arrays_2_components!.data:0x9b3b8",
+      "format": "asset:Uint32:94",
+      "name": "ASSET_metal_harbor_model_resources_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_geometry_model_4_vertex_arrays_2_components!.data:0x9bcec",
+      "format": "asset:Uint32:58",
+      "name": "ASSET_metal_harbor_model_resources_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_points_1!.data:0x99520",
+      "format": "asset:NJS_POINT3:124",
+      "name": "ASSET_metal_harbor_model_resources_points_1"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_points_2!.data:0x9a390",
+      "format": "asset:NJS_POINT3:104",
+      "name": "ASSET_metal_harbor_model_resources_points_2"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_points_3!.data:0x9af50",
+      "format": "asset:NJS_POINT3:94",
+      "name": "ASSET_metal_harbor_model_resources_points_3"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_points_4!.data:0x9ba34",
+      "format": "asset:NJS_POINT3:58",
+      "name": "ASSET_metal_harbor_model_resources_points_4"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_textures_1!.data:0x99ce0",
+      "format": "asset:NJS_TEX:136",
+      "name": "ASSET_metal_harbor_model_resources_textures_1"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_textures_2!.data:0x9aa10",
+      "format": "asset:NJS_TEX:116",
+      "name": "ASSET_metal_harbor_model_resources_textures_2"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_textures_3!.data:0x9b530",
+      "format": "asset:NJS_TEX:102",
+      "name": "ASSET_metal_harbor_model_resources_textures_3"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_textures_4!.data:0x9bdd4",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_metal_harbor_model_resources_textures_4"
+    },
+    {
+      "symbol": "metal_harbor_model_resources_values!.data:0x9c114",
+      "format": "asset:f32:3",
+      "name": "ASSET_metal_harbor_model_resources_values"
+    }
+  ]
+}

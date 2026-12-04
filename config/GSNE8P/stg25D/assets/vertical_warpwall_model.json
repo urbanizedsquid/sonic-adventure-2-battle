@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_vertical_warpwall_model_collision_shapes_1!.data:0xb125c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_death_chamber_vertical_warpwall_model_collision_shapes_1"
+    },
+    {
+      "symbol": "death_chamber_vertical_warpwall_model_collision_shapes_2!.data:0xb12a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_death_chamber_vertical_warpwall_model_collision_shapes_2"
+    },
+    {
+      "symbol": "death_chamber_vertical_warpwall_model_vectors_1!.data:0xb128c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_death_chamber_vertical_warpwall_model_vectors_1"
+    },
+    {
+      "symbol": "death_chamber_vertical_warpwall_model_vectors_2!.data:0xb12d0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_death_chamber_vertical_warpwall_model_vectors_2"
+    }
+  ]
+}

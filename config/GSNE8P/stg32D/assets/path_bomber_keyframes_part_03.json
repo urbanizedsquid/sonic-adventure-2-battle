@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_path_bomber_sibling_link_sibling_chunk_object_model_polygon_stream!.data:0xde1c0",
+      "format": "asset:Sint16:402",
+      "name": "ASSET_path_bomber_keyframes_part_03_polygon_stream"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_sibling_link_sibling_chunk_object_model_vertex_stream!.data:0xde4e4",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_path_bomber_keyframes_part_03_vertex_stream"
+    }
+  ]
+}

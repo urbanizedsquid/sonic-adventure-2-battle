@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannonscoreknuckles_chain_enemy_data_28!.data:0xf75f8",
+      "format": "asset:Fields_R_R_u32_u16_u16_A72_R_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_lbl_38_data_F75F8"
+    },
+    {
+      "symbol": "cannonscoreknuckles_chain_enemy_data_29!.data:0xf7e30",
+      "format": "asset:Fields_R_R_u32_u16_u16_A74_R_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_lbl_38_data_F7E30"
+    },
+    {
+      "symbol": "cannonscoreknuckles_chain_enemy_data_30!.data:0xf8684",
+      "format": "asset:Fields_R_R_u32_u16_u16_A58_R_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_lbl_38_data_F8684"
+    },
+    {
+      "symbol": "cannonscoreknuckles_chain_enemy_data_31!.data:0xfa83c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A68_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_lbl_38_data_FA83C"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_sibling_child_vertex_commands!.data:0xf8db8",
+      "format": "asset:Fields_R_R_u32_u16_u16_A43_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_sibling_vertex_commands!.data:0xf95f8",
+      "format": "asset:Fields_R_R_u32_u16_u16_A55_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_vertex_commands!.data:0xf9de4",
+      "format": "asset:Fields_R_R_u32_u16_u16_A36_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_3"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_vertex_commands!.data:0xfa284",
+      "format": "asset:Fields_R_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_4"
+    }
+  ]
+}

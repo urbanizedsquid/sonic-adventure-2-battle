@@ -1,0 +1,112 @@
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#define Harmonic SolidShakeHarmonic
+#define DustTextureList eternal_engine_dust_textures_texture_list
+#define sand_ocean_solid_motion_model_texture_lists_1 eternal_engine_solid_motion_model_texture_lists_1
+#define sand_ocean_solid_motion_model_texture_lists_1_fields_0 eternal_engine_solid_motion_model_texture_lists_1_fields_0
+#define sand_ocean_solid_motion_model_harmonics_1 F066ShakeFirst
+#define ASSET_sand_ocean_solid_motion_model_harmonics_1 ASSET_F066ShakeFirst
+#define sand_ocean_solid_motion_model_harmonics_2 F066ShakeSecond
+#define ASSET_sand_ocean_solid_motion_model_harmonics_2 ASSET_F066ShakeSecond
+#define sand_ocean_solid_motion_model_harmonics_3 F066ShakeZ
+#define ASSET_sand_ocean_solid_motion_model_harmonics_3 ASSET_F066ShakeZ
+#define sand_ocean_solid_motion_model_collision_shapes_1 F066VerticalCollision
+#define ASSET_sand_ocean_solid_motion_model_collision_shapes_1 ASSET_F066VerticalCollision
+#define sand_ocean_solid_motion_model_collision_shapes_2 F066HorizontalCollision
+#define ASSET_sand_ocean_solid_motion_model_collision_shapes_2 ASSET_F066HorizontalCollision
+#define sand_ocean_emit_solid_motion_fragments_float_one_1 F066FragmentBaseScale
+#define ASSET_sand_ocean_emit_solid_motion_fragments_float_one_1 ASSET_F066FragmentBaseScale
+#define sand_ocean_emit_solid_motion_fragments_float_one_2 F066FragmentRandomScale
+#define ASSET_sand_ocean_emit_solid_motion_fragments_float_one_2 ASSET_F066FragmentRandomScale
+#define sand_ocean_kd_door_fragment_velocity F066FragmentSpeed
+#define ASSET_lbl_21_data_859E4 ASSET_F066FragmentSpeed
+#define sand_ocean_solid_motion_model_texture_lists_2 eternal_engine_solid_motion_model_texture_lists_2
+#define sand_ocean_solid_motion_model_texture_lists_2_fields_0 eternal_engine_solid_motion_model_texture_lists_2_fields_0
+#endif
+
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg24D/solid_motion_model.inc"
+#else
+#include "assets/stg21D/solid_motion_model.inc"
+#endif
+
+#include "src/OBJECT/shared/assets/scene/fixture_models/solid_motion_model.inc"
+
+typedef struct Harmonic {
+    int frequency;
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+    f32 amplitude;
+#else
+    float amplitude;
+#endif
+} Harmonic;
+
+size_assert(Harmonic, 8);
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#else
+size_assert(CCL_INFO, 48);
+#endif
+
+extern NJS_TEXLIST RingGroupTextures;
+extern NJS_TEXLIST DustTextureList;
+
+NJS_TEXLIST *sand_ocean_solid_motion_model_texture_lists_1[4] = {
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg24D/eternal_engine_solid_motion_model_texture_lists_1.inc"
+#else
+#include "assets/stg21D/sand_ocean_solid_motion_model_texture_lists_1.inc"
+#endif
+    sand_ocean_solid_motion_model_texture_lists_1_fields_0(&F066Textures, &RingGroupTextures, &DustTextureList),
+};
+
+Harmonic sand_ocean_solid_motion_model_harmonics_1[3] = {
+ASSET_sand_ocean_solid_motion_model_harmonics_1
+};
+
+Harmonic sand_ocean_solid_motion_model_harmonics_2[3] = {
+ASSET_sand_ocean_solid_motion_model_harmonics_2
+};
+
+Harmonic sand_ocean_solid_motion_model_harmonics_3[3] = {
+ASSET_sand_ocean_solid_motion_model_harmonics_3
+};
+
+CCL_INFO sand_ocean_solid_motion_model_collision_shapes_1[5] = {
+ASSET_sand_ocean_solid_motion_model_collision_shapes_1
+};
+CCL_INFO sand_ocean_solid_motion_model_collision_shapes_2[5] = {
+ASSET_sand_ocean_solid_motion_model_collision_shapes_2
+};
+
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#else
+#include <OBJECT/ring_textures.h>
+
+#endif
+
+f32 sand_ocean_emit_solid_motion_fragments_float_one_1 =
+ASSET_sand_ocean_emit_solid_motion_fragments_float_one_1
+;
+f32 sand_ocean_emit_solid_motion_fragments_float_one_2 =
+ASSET_sand_ocean_emit_solid_motion_fragments_float_one_2
+;
+f32 sand_ocean_kd_door_fragment_velocity =
+ASSET_lbl_21_data_859E4
+;
+
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include <OBJECT/ring_textures.h>
+
+extern NJS_TEXLIST RingGroupTextures;
+#else
+
+#endif
+NJS_TEXLIST *sand_ocean_solid_motion_model_texture_lists_2[4] = {
+#if defined(STAGE_STG24_ETERNAL_ENGINE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg24D/eternal_engine_solid_motion_model_texture_lists_2.inc"
+#else
+#include "assets/stg21D/sand_ocean_solid_motion_model_texture_lists_2.inc"
+#endif
+    sand_ocean_solid_motion_model_texture_lists_2_fields_0(&RingChunkTextureList, &RingGinjaTextureList, &RingGroupTextures),
+};
+
+char RingTriggerTaskName[5] ATTRIBUTE_ALIGN(4) = "Ring";

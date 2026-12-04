@@ -1,0 +1,289 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_10!.data:0x984e4",
+      "format": "asset:Sint16:101",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_10"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_12!.data:0x98e6c",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_12"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_13!.data:0x98fcc",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_13"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_15!.data:0x9986c",
+      "format": "asset:Sint16:65",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_15"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_18!.data:0x9a628",
+      "format": "asset:Sint16:101",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_18"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_21!.data:0x9af3c",
+      "format": "asset:Sint16:101",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_21"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_24!.data:0x9c004",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_24"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_25!.data:0x9c164",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_25"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_26!.data:0x9c2c4",
+      "format": "asset:Sint16:65",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_26"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_7!.data:0x97bd0",
+      "format": "asset:Sint16:101",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_7"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_13!.data:0x98ee0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_13"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_14!.data:0x99040",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_14"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_25!.data:0x9c078",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_25"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_26!.data:0x9c1d8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_26"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_1!.data:0x94b14",
+      "format": "asset:Sint16:631",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_1"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_11!.data:0x9872c",
+      "format": "asset:Sint16:353",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_11"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_14!.data:0x9912c",
+      "format": "asset:Sint16:353",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_14"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_16!.data:0x99a6c",
+      "format": "asset:Sint16:207",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_16"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_17!.data:0x99e48",
+      "format": "asset:Sint16:445",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_17"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_19!.data:0x9a870",
+      "format": "asset:Sint16:157",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_19"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_2!.data:0x95570",
+      "format": "asset:Sint16:359",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_2"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_20!.data:0x9abd0",
+      "format": "asset:Sint16:163",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_20"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_22!.data:0x9b184",
+      "format": "asset:Sint16:353",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_22"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_23!.data:0x9b8c4",
+      "format": "asset:Sint16:353",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_23"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_27!.data:0x9c4c4",
+      "format": "asset:Sint16:207",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_27"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_28!.data:0x9c8a0",
+      "format": "asset:Sint16:445",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_28"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_3!.data:0x95cc4",
+      "format": "asset:Sint16:641",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_3"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_4!.data:0x9674c",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_4"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_5!.data:0x96bb4",
+      "format": "asset:Sint16:465",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_5"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_6!.data:0x9747c",
+      "format": "asset:Sint16:359",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_6"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_8!.data:0x97e18",
+      "format": "asset:Sint16:157",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_8"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_signed_halfwords_9!.data:0x98178",
+      "format": "asset:Sint16:163",
+      "name": "ASSET_aquatic_mine_path_enemy_signed_halfwords_9"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_1!.data:0x94770",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_1"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_10!.data:0x982c0",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_10"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_11!.data:0x985b0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_11"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_12!.data:0x989f0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_12"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_15!.data:0x993f0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_15"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_16!.data:0x998f0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_16"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_17!.data:0x99c0c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_17"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_18!.data:0x9a1c4",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_18"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_19!.data:0x9a6f4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_19"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_2!.data:0x95004",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_2"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_20!.data:0x9a9ac",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_20"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_21!.data:0x9ad18",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_21"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_22!.data:0x9b008",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_22"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_23!.data:0x9b448",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_23"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_24!.data:0x9bb88",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_24"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_27!.data:0x9c348",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_27"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_28!.data:0x9c664",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_28"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_29!.data:0x9cc1c",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_29"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_3!.data:0x95840",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_3"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_4!.data:0x961c8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_4"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_5!.data:0x96900",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_5"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_6!.data:0x96f58",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_6"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_7!.data:0x9774c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_7"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_8!.data:0x97c9c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_8"
+    },
+    {
+      "symbol": "aquatic_mine_path_enemy_vertex_list_9!.data:0x97f54",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_aquatic_mine_path_enemy_vertex_list_9"
+    }
+  ]
+}

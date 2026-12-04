@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_collision_shapes_1!.data:0x7acd4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_collision_shapes_1"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_collision_shapes_2!.data:0x7ad04",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_collision_shapes_2"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_materials_1!.data:0x7a4d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_materials_1"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_materials_2!.data:0x7a524",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_materials_2"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_materials_3!.data:0x7a52c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_materials_3"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_materials_4!.data:0x7a94c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_materials_4"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_materials_5!.data:0x7a99c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_materials_5"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_materials_6!.data:0x7a9a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_materials_6"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_materials_7!.data:0x7abfc",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_materials_7"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_1_1_display_list!.data:0x7a540",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_1_2_display_list!.data:0x7a580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_1_3_display_list!.data:0x7a5c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_2_1_display_list!.data:0x7a9c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_2_2_display_list!.data:0x7aa00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_2_3_display_list!.data:0x7aa40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_3_1_display_list!.data:0x7ac40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_object_3_model_vertex_arrays_2_components!.data:0x7aba4",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_points_3!.data:0x7ab2c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_points_3"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_object_1_model_vertex_arrays_2_components!.data:0x7a36c",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_geometry_object_2_model_vertex_arrays_2_components!.data:0x7a7e4",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_points_1!.data:0x7a234",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_points_1"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_points_2!.data:0x7a6ac",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_points_2"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_textures_1!.data:0x7a3d4",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_textures_1"
+    },
+    {
+      "symbol": "eternal_engine_scene_ginja_and_miu_resources_textures_2!.data:0x7a84c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_eternal_engine_scene_ginja_and_miu_resources_textures_2"
+    }
+  ]
+}

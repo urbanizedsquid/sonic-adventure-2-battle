@@ -1,0 +1,849 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_1!.data:0x393e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_1"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_2!.data:0x394e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_2"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_3!.data:0x395e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_3"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_4!.data:0x396e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_4"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_5!.data:0x397e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_5"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_6!.data:0x398e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_6"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_7!.data:0x399e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_7"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_8!.data:0x39ae8",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_8"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_9!.data:0x39bc8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_9"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_10!.data:0x39cc8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_10"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_11!.data:0x39dc8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_11"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_12!.data:0x39ec8",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_12"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_13!.data:0x39f98",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_13"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_14!.data:0x3a098",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_14"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_15!.data:0x3a198",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_15"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_16!.data:0x3a268",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_16"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_17!.data:0x3a368",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_17"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_18!.data:0x3a468",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_18"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_19!.data:0x3a568",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_19"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_20!.data:0x3a668",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_20"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_21!.data:0x3a768",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_21"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_22!.data:0x3a868",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_22"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_23!.data:0x3a968",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_23"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_24!.data:0x3aa68",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_24"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_25!.data:0x3ab38",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_25"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_26!.data:0x3ac08",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_26"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_float_keys_1!.data:0x3b0f4",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_float_keys_1"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_27!.data:0x3b184",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_27"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_28!.data:0x3b214",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_28"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_29!.data:0x3b2a4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_29"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_30!.data:0x3b334",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_30"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_31!.data:0x3b3c4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_31"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_32!.data:0x3b454",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_32"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_33!.data:0x3b4e4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_33"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_34!.data:0x3b574",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_34"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_35!.data:0x3b604",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_35"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_36!.data:0x3b694",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_36"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_37!.data:0x3b724",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_37"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_38!.data:0x3b7a4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_38"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_39!.data:0x3b834",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_39"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_40!.data:0x3b8c4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_40"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_41!.data:0x3b914",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_41"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_42!.data:0x3b9a4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_42"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_43!.data:0x3ba34",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_43"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_44!.data:0x3bac4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_44"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_45!.data:0x3bb54",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_45"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_46!.data:0x3bbe4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_46"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_47!.data:0x3bc74",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_47"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_48!.data:0x3bd04",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_48"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_49!.data:0x3bd94",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_49"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_float_keys_2!.data:0x3c210",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_float_keys_2"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_50!.data:0x3c290",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_50"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_51!.data:0x3c310",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_51"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_52!.data:0x3c390",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_52"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_53!.data:0x3c410",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_53"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_54!.data:0x3c490",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_54"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_55!.data:0x3c510",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_55"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_56!.data:0x3c570",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_56"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_57!.data:0x3c5f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_57"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_58!.data:0x3c670",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_58"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_59!.data:0x3c6f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_59"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_60!.data:0x3c770",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_60"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_61!.data:0x3c7c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_61"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_62!.data:0x3c840",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_62"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_63!.data:0x3c8c0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_63"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_64!.data:0x3c910",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_64"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_65!.data:0x3c990",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_65"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_66!.data:0x3c9e0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_66"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_67!.data:0x3ca30",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_67"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_68!.data:0x3cab0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_68"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_69!.data:0x3cb30",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_69"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_70!.data:0x3cbb0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_70"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_71!.data:0x3cc00",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_71"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_72!.data:0x3cc50",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_72"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_float_keys_3!.data:0x3d0bc",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_float_keys_3"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_73!.data:0x3d0fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_73"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_74!.data:0x3d13c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_74"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_75!.data:0x3d17c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_75"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_76!.data:0x3d1bc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_76"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_77!.data:0x3d1fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_77"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_78!.data:0x3d23c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_78"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_79!.data:0x3d27c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_79"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_80!.data:0x3d2bc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_80"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_81!.data:0x3d2fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_81"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_82!.data:0x3d33c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_82"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_83!.data:0x3d37c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_83"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_84!.data:0x3d3bc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_84"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_85!.data:0x3d3fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_85"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_86!.data:0x3d43c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_86"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_87!.data:0x3d47c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_87"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_88!.data:0x3d4bc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_88"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_89!.data:0x3d4fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_89"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_90!.data:0x3d53c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_90"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_91!.data:0x3d57c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_91"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_92!.data:0x3d5bc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_92"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_93!.data:0x3d5dc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_93"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_94!.data:0x3d5fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_94"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_float_keys_4!.data:0x3da28",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_float_keys_4"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_95!.data:0x3db28",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_95"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_96!.data:0x3dc28",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_96"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_97!.data:0x3dd28",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_97"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_98!.data:0x3de28",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_98"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_99!.data:0x3df28",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_99"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_100!.data:0x3e028",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_100"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_101!.data:0x3e0e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_101"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_102!.data:0x3e1e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_102"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_103!.data:0x3e2e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_103"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_104!.data:0x3e3e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_104"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_105!.data:0x3e4e8",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_105"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_106!.data:0x3e5a8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_106"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_107!.data:0x3e6a8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_107"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_108!.data:0x3e7a8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_108"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_109!.data:0x3e8a8",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_109"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_110!.data:0x3e968",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_110"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_111!.data:0x3ea68",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_111"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_112!.data:0x3eb68",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_112"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_113!.data:0x3ec68",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_113"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_114!.data:0x3ed68",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_114"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_115!.data:0x3ee68",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_115"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_116!.data:0x3ef68",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_116"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_117!.data:0x3f068",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_117"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_118!.data:0x3f168",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_118"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_float_keys_5!.data:0x3f654",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_vertex_resources_float_keys_5"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_119!.data:0x3f674",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_119"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_120!.data:0x3f6f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_120"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_121!.data:0x3f774",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_121"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_122!.data:0x3f7f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_122"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_123!.data:0x3f874",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_123"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_124!.data:0x3f8f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_124"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_125!.data:0x3f974",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_125"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_126!.data:0x3f9f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_126"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_127!.data:0x3fa74",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_127"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_128!.data:0x3faf4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_128"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_129!.data:0x3fb74",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_129"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_130!.data:0x3fbf4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_130"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_131!.data:0x3fc74",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_131"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_132!.data:0x3fcf4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_132"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_133!.data:0x3fd74",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_133"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_134!.data:0x3fdf4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_134"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_135!.data:0x3fe74",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_135"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_136!.data:0x3fef4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_136"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_137!.data:0x3ff74",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_137"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_138!.data:0x3fff4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_138"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_139!.data:0x40074",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_139"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_140!.data:0x400f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_140"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_141!.data:0x40174",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_141"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_float_keys_6!.data:0x405e0",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_float_keys_6"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_142!.data:0x40660",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_142"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_143!.data:0x40680",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_143"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_144!.data:0x40700",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_144"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_145!.data:0x40780",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_145"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_146!.data:0x40800",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_146"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_147!.data:0x40880",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_147"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_148!.data:0x40900",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_148"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_149!.data:0x40980",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_149"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_150!.data:0x40a00",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_150"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_151!.data:0x40a80",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_151"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_152!.data:0x40b00",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_152"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_153!.data:0x40b20",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_153"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_154!.data:0x40ba0",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_154"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_155!.data:0x40c10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_155"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_156!.data:0x40c90",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_156"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_157!.data:0x40cb0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_157"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_158!.data:0x40cd0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_158"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_159!.data:0x40d50",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_159"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_160!.data:0x40dd0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_160"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_161!.data:0x40e50",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_161"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_162!.data:0x40ed0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_162"
+    },
+    {
+      "symbol": "aquatic_mine_vertex_resources_angle_keys_163!.data:0x40f50",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_vertex_resources_angle_keys_163"
+    }
+  ]
+}

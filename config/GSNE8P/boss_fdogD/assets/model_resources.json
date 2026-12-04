@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_model_resources_polygon_list_1!.data:0x436b8",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_shared_model_resources_polygon_list_1"
+    }
+  ]
+}

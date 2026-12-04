@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_background_morph_motion_vectors_01!.data:0x53550",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_eggman_background_morph_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_morph_motion_vectors_02!.data:0x53580",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_eggman_background_morph_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_morph_motion_vectors_03!.data:0x535b0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_eggman_background_morph_motion_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_morph_motion_vectors_04!.data:0x535e0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_eggman_background_morph_motion_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_morph_motion_vectors_05!.data:0x53610",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_eggman_background_morph_motion_vectors_05"
+    }
+  ]
+}

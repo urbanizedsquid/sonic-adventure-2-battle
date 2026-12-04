@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_03_child_8_model_vertex_stream!.data:0xbaffc",
+      "format": "asset:Fields_R_R_u32_u16_u16_A8_R_A3_f32_A3_f32_E_E_R_u32_u16_u16_A12_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_signed_halfword_vertex_stream"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_03_child_9!.data:0xbafc0",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chain_enemy_signed_halfword_models"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_02_child_5_model_vertex_stream!.data:0xb9860",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_signed_halfword_vertex_stream_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_02_child_4_model_vertex_stream!.data:0xb9bd4",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_signed_halfword_vertex_stream_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_02_child_3_model_vertex_stream!.data:0xba028",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_signed_halfword_vertex_stream_04"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_02_child_model_vertex_stream!.data:0xba444",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_signed_halfword_vertex_stream_05"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_03_child_8_model_polygon_stream!.data:0xbaff8",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_chain_enemy_signed_halfword_polygon_stream"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_01!.data:0xba688",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_chain_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_motion_angle_keys_01!.data:0xbaa2c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_signed_halfword_angle_tracks"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_motion_angle_keys_02!.data:0xbaaec",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_signed_halfword_angle_tracks_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_motion_angle_keys_03!.data:0xbabac",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_signed_halfword_angle_tracks_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_motion_angle_keys_04!.data:0xbac6c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_signed_halfword_angle_tracks_04"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_motion_angle_keys_05!.data:0xbad2c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_signed_halfword_angle_tracks_05"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_motion_angle_keys_06!.data:0xbadec",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_signed_halfword_angle_tracks_06"
+    }
+  ]
+}

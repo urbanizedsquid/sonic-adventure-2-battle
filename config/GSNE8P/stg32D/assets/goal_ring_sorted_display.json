@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdGoalRingCollisionShapes!.data:0x6e3f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_MeteorHerdGoalRingCollisionShapes"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingFloatValue_01!.data:0x6e458",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdGoalRingFloatValue_01"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingFloatValue_02!.data:0x6e45c",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdGoalRingFloatValue_02"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingFloatValue_03!.data:0x6e460",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdGoalRingFloatValue_03"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingFloatValue_04!.data:0x6e46c",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdGoalRingFloatValue_04"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingFloatValue_05!.data:0x6e470",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdGoalRingFloatValue_05"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingFloatValue_06!.data:0x6e474",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdGoalRingFloatValue_06"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingUnsignedWord_01!.data:0x6e450",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdGoalRingUnsignedWord_01"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingUnsignedWord_02!.data:0x6e454",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdGoalRingUnsignedWord_02"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingUnsignedWord_03!.data:0x6e464",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdGoalRingUnsignedWord_03"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingUnsignedWord_04!.data:0x6e468",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdGoalRingUnsignedWord_04"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingUnsignedWord_05!.data:0x6e4b4",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdGoalRingUnsignedWord_05"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingVectors_01!.data:0x6e478",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdGoalRingVectors_01"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingVectors_02!.data:0x6e484",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdGoalRingVectors_02"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingVectors_03!.data:0x6e490",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdGoalRingVectors_03"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingVectors_04!.data:0x6e49c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdGoalRingVectors_04"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingVectors_05!.data:0x6e4a8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdGoalRingVectors_05"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingVectors_06!.data:0x6e4b8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdGoalRingVectors_06"
+    },
+    {
+      "symbol": "MeteorHerdGoalRingVectors_07!.data:0x6e4c4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MeteorHerdGoalRingVectors_07"
+    }
+  ]
+}

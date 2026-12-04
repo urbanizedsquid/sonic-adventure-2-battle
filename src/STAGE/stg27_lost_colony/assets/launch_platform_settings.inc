@@ -1,0 +1,49 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "assets/stg27D/launch_platform.inc"
+#define LAUNCH_PLATFORM_SPRING_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_OWNS_CACHE
+#define SpringZero lost_colony_launch_platform_float_values_1
+#define SpringCollision lost_colony_ginja_speed_booster_models_collision_shapes
+#define SpringTextures lost_colony_ginja_speed_booster_models_texture_lists
+#define SpringBase lost_colony_ginja_speed_booster_models_ginja_models_2
+#define SpringHead lost_colony_ginja_speed_booster_models_ginja_models_1
+#define SpringImpulse lost_colony_update_triple_spring_float_one
+#define SpringDamping lost_colony_triple_spring_damping
+#define SpringStiffness lost_colony_update_triple_spring_float_quarter
+#define DashPadPassesDepth BeaconPositionVisible
+#define DashPadAnimatedModel lost_colony_dash_pad_animated_chunk_model
+#define DashPadMaterialAnimation lost_colony_sikake_02_06_models_uv_program
+#define DashPadAnimatedTexture lost_colony_dash_pad_animated_texture_list
+#define DashPadBaseTexture lost_colony_dash_pad_base_texture_list
+#define DashPadBaseModel lost_colony_dash_pad_base_chunk_model
+#define DashPadCachedModel lost_colony_sikake_02_06_models_pad_render_records
+#define DashPadCollision lost_colony_sikake_02_06_models_collision_shapes
+#define DashPadUseCachedModel lost_colony_platform_display_state_signed_words
+#define DashPadDepthLimit lost_colony_dash_pad_depth_limit
+#define DashPadZeroVelocity lost_colony_launch_platform_vec3_records
+#define DashPadZero lost_colony_dash_pad_update_float_zero
+#define DashPadDefaultSpeed lost_colony_dash_pad_default_speed
+#define DashPadDefaultCooldown lost_colony_launch_platform_float_values_2
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float lost_colony_launch_platform_float_values_1[2] = {
+ASSET_lost_colony_launch_platform_float_values_1
+};
+#else
+const float lost_colony_dash_pad_depth_limit =
+ASSET_lbl_27_rodata_8D8
+;
+const Vec3 lost_colony_launch_platform_vec3_records = {
+ASSET_lost_colony_launch_platform_vec3_records
+};
+const float lost_colony_dash_pad_update_float_zero =
+ASSET_lost_colony_dash_pad_update_float_zero
+;
+const float lost_colony_dash_pad_default_speed =
+ASSET_lbl_27_rodata_8EC
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float lost_colony_launch_platform_float_values_2[2] = {
+ASSET_lost_colony_launch_platform_float_values_2
+};
+#endif

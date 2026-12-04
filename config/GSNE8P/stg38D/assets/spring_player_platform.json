@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_max_vertical_speed!.data:0xdbac0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_max_vertical_speed"
+    },
+    {
+      "symbol": "spring_player_platform_vertical_acceleration_scale!.data:0xdbac4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_vertical_acceleration_scale"
+    }
+  ]
+}

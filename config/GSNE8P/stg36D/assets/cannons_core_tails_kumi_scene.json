@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xe6078",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "cannons_core_tails_kumi_scene_models_vertex_commands_01!.data:0xe6354",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_cannons_core_tails_kumi_scene_models_vertex_commands_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xe67a0",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "cannons_core_tails_kumi_scene_models_vertex_commands_02!.data:0xe68f8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_tails_kumi_scene_models_vertex_commands_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xe6ad4",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "cannons_core_tails_kumi_scene_models_vertex_commands_03!.data:0xe6cfc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_tails_kumi_scene_models_vertex_commands_03"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xe6f98",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "cannons_core_tails_kumi_scene_models_vertex_commands_04!.data:0xe73c8",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_cannons_core_tails_kumi_scene_models_vertex_commands_04"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xe78bc",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "cannons_core_tails_kumi_scene_models_vertex_commands_05!.data:0xe7978",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_tails_kumi_scene_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_tails_kumi_scene_models_angle_keys!.data:0xe7ae4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_tails_kumi_scene_models_angle_keys"
+    },
+    {
+      "symbol": "cannons_core_tails_kumi_scene_models_float_keys!.data:0xe7b14",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_cannons_core_tails_kumi_scene_models_float_keys"
+    }
+  ]
+}

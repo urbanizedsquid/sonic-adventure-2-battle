@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "EntranceGateOpenJingle!.data:0x3e28",
+      "format": "asset:u8:21",
+      "name": "ASSET_EntranceGateOpenJingle"
+    }
+  ]
+}

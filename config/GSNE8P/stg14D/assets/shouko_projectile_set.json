@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_shouko_points!.data:0x12c8d8",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_enemy_shouko_points"
+    },
+    {
+      "symbol": "enemy_shouko_unsigned_word!.data:0x12c8d0",
+      "format": "asset:u32:2",
+      "name": "ASSET_enemy_shouko_unsigned_word"
+    }
+  ]
+}

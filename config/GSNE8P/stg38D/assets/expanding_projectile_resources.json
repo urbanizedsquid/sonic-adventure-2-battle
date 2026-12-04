@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "EnemyLaserExecutorCollisionShape!.data:0xde090",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_expanding_projectile_resources_collision_shapes_copy_3"
+    },
+    {
+      "symbol": "shared_expanding_projectile_resources_njs_texanim_records!.data:0xde11c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_shared_expanding_projectile_resources_njs_texanim_records"
+    }
+  ]
+}

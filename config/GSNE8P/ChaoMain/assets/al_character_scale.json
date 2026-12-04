@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "chao_character_scale_table!.data:0x0",
+      "format": "asset:Fields_R_A6_f32_A6_s32_E",
+      "name": "ASSET_chao_character_scale_table"
+    }
+  ]
+}

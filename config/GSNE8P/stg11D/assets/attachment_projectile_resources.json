@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_attachment_projectile_resources_signed_halfwords!.data:0xa87a4",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_shared_attachment_projectile_resources_signed_halfwords"
+    },
+    {
+      "symbol": "shared_attachment_projectile_resources_vertex_commands!.data:0xa884c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_shared_attachment_projectile_resources_vertex_commands"
+    }
+  ]
+}

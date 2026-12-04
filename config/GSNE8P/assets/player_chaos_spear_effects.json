@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "chaosSpearLocalLaunchVelocity!.rodata:0x801751e0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_create_chaos_spear_effect_z_offset_minus_6"
+    }
+  ]
+}

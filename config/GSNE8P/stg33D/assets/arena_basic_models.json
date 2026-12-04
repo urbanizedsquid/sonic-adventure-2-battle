@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_01_positions!.data:0x6900",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_01_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_02_materials!.data:0x6a20",
+      "format": "asset:NJS_MATERIAL",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_02_materials"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_02_positions!.data:0x6a78",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_02_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_03_materials!.data:0x6b68",
+      "format": "asset:NJS_MATERIAL",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_03_materials"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_03_positions!.data:0x6bb0",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_03_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_04_materials!.data:0x6c7c",
+      "format": "asset:NJS_MATERIAL",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_04_materials"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_04_positions!.data:0x6cc4",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_04_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets_polygon_indices!.data:0x68b0",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets_polygon_indices!.data:0x6a34",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets_polygon_indices!.data:0x6b7c",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets_polygon_indices!.data:0x6c90",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets_polygon_indices"
+    }
+  ]
+}

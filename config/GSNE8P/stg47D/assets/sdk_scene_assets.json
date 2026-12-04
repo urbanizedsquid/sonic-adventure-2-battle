@@ -1,0 +1,419 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_01!.data:0xdfc4c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_02!.data:0xdfdb0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:13",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_03!.data:0xdfec4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_04!.data:0xe00f0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_05!.data:0xe0240",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:67",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_06!.data:0xe078c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:32",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_07!.data:0xe0a1c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_07"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_08!.data:0xe0a7c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_08"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_09!.data:0xe0b68",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:25",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_09"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_10!.data:0xe0d6c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_10"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_11!.data:0xe0ed0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_11"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_short_angle_path_points_12!.data:0xe0fbc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_short_angle_path_points_12"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertices!.data:0xdf61c",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertices"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model4_polygon_commands!.data:0xd69d4",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_47_data_D69D4"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_01!.data:0xd6ca0",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model5_polygon_commands!.data:0xd7044",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lbl_47_data_D7044"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_02!.data:0xd7534",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model6_polygon_commands!.data:0xd7aa0",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_47_data_D7AA0"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_03!.data:0xd7d70",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_03"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model0_polygon_commands!.data:0xd81f4",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_lbl_47_data_D81F4"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_04!.data:0xd86f8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_04"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model1_polygon_commands!.data:0xd8c7c",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_47_data_D8C7C"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_05!.data:0xd8e30",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_05"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model2_polygon_commands!.data:0xd90e4",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_lbl_47_data_D90E4"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_06!.data:0xd9488",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_06"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model3_polygon_commands!.data:0xd99ac",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_47_data_D99AC"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_07!.data:0xd9c7c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_07"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model7_polygon_commands!.data:0xda100",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_47_data_DA100"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_08!.data:0xda1cc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_08"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model8_polygon_commands!.data:0xda348",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_47_data_DA348"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_09!.data:0xda484",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_09"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model9_polygon_commands!.data:0xda6a8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_47_data_DA6A8"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_10!.data:0xda7f0",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_10"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model10_polygon_commands!.data:0xdaa14",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_47_data_DAA14"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_11!.data:0xdaae0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_11"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model11_polygon_commands!.data:0xdac5c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_47_data_DAC5C"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_12!.data:0xdaf20",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_12"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model12_polygon_commands!.data:0xdb39c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_47_data_DB39C"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_13!.data:0xdb410",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_13"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model13_polygon_commands!.data:0xdb4fc",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_47_data_DB4FC"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_14!.data:0xdb570",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_14"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model14_polygon_commands!.data:0xdb65c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_47_data_DB65C"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_15!.data:0xdb920",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_15"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model15_polygon_commands!.data:0xdbd9c",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_47_data_DBD9C"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_16!.data:0xdbe20",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_16"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model16_polygon_commands!.data:0xdbf9c",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_47_data_DBF9C"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_17!.data:0xdc13c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_17"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model17_polygon_commands!.data:0xdc378",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_47_data_DC378"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_18!.data:0xdc6f4",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_18"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model18_polygon_commands!.data:0xdcb58",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_47_data_DCB58"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_19!.data:0xdcc24",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_19"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model19_polygon_commands!.data:0xdcda0",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_47_data_DCDA0"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_20!.data:0xdcedc",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_20"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model20_polygon_commands!.data:0xdd100",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_47_data_DD100"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_21!.data:0xdd248",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_21"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model21_polygon_commands!.data:0xdd46c",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_47_data_DD46C"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_22!.data:0xdd538",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_22"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model22_polygon_commands!.data:0xdd6b4",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_47_data_DD6B4"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_23!.data:0xdd978",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_23"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model23_polygon_commands!.data:0xdddf4",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_47_data_DDDF4"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_24!.data:0xde0b8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_24"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model24_polygon_commands!.data:0xde534",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_47_data_DE534"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_25!.data:0xde5a8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_25"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model25_polygon_commands!.data:0xde694",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_47_data_DE694"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_26!.data:0xde708",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_26"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model26_polygon_commands!.data:0xde7f4",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_47_data_DE7F4"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_27!.data:0xde878",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_27"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model27_polygon_commands!.data:0xde9f4",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_47_data_DE9F4"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_28!.data:0xdeb94",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_28"
+    },
+    {
+      "symbol": "pyramid_race_path_enemy_damage_model28_polygon_commands!.data:0xdedd0",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_47_data_DEDD0"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_vertex_commands_29!.data:0xdf14c",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_vertex_commands_29"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_model_polygon_commands!.data:0xdf5b0",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_01!.data:0xdf6f0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_02!.data:0xdf76c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_03!.data:0xdf7bc",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_04!.data:0xdf80c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_05!.data:0xdf8b8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_06!.data:0xdf954",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_07!.data:0xdf994",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_07"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_08!.data:0xdf9d4",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_08"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_09!.data:0xdfad0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_09"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_10!.data:0xdfb10",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_10"
+    },
+    {
+      "symbol": "short_pyramid_2p_sdk_scene_float_keys_11!.data:0xdfb50",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_short_pyramid_2p_sdk_scene_float_keys_11"
+    }
+  ]
+}

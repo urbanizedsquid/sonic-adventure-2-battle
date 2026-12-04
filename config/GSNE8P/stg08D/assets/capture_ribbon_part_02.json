@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_stg08_d_14_signed_words!.data:0x52384",
+      "format": "asset:s32:5",
+      "name": "ASSET_security_hall_stg08_d_14_signed_words"
+    },
+    {
+      "symbol": "security_hall_stg08_d_14_vectors!.data:0x52288",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_security_hall_stg08_d_14_vectors"
+    }
+  ]
+}

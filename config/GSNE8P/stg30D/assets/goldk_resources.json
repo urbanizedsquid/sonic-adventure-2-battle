@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_signed_halfword_01!.data:0x115f58",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_animated_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_02!.data:0x1166dc",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_animated_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "final_rush_goldk_vertices_01!.data:0x116290",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_final_rush_goldk_vertices_01"
+    },
+    {
+      "symbol": "final_rush_goldk_vertices_02!.data:0x11684c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_final_rush_goldk_vertices_02"
+    }
+  ]
+}

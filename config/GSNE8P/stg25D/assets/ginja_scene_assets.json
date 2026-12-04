@@ -1,0 +1,244 @@
+{
+  "members": [
+    {
+      "symbol": "spr_colli_info!.data:0x116634",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_spr_colli_info"
+    },
+    {
+      "symbol": "spr_colli_info_b!.data:0x116664",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_spr_colli_info_b"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_1_1_display_list!.data:0x114fa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_1_2_display_list!.data:0x114fe0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_2_1_display_list!.data:0x1153a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_5_1_display_list!.data:0x116140",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_6_1_display_list!.data:0x116520",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_3_1_display_list!.data:0x115840",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_4_1_display_list!.data:0x115d00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_4_2_display_list!.data:0x115d40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_1_polygons!.data:0x1138e4",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_1_vertices!.data:0x113a38",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_2_polygons!.data:0x113c2c",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_2_vertices!.data:0x113d1c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_3_polygons!.data:0x113ef8",
+      "format": "asset:Sint16:280",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_3_vertices!.data:0x114128",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_4_polygons!.data:0x1142fc",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_4_vertices!.data:0x1144a8",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_5_polygons!.data:0x1146b4",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_5_vertices!.data:0x1147a4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_6_polygons!.data:0x114980",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_6_polygons"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_chunk_model_6_vertices!.data:0x114b2c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_death_chamber_ginja_scene_assets_chunk_model_6_vertices"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components!.data:0x114ca0",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components!.data:0x114d6c",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components!.data:0x114e38",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_1_1_materials!.data:0x114f30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_1_2_materials!.data:0x114f80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components!.data:0x1150fc",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components!.data:0x1151bc",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components!.data:0x11527c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_2_1_materials!.data:0x11533c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_vertex_arrays_1_1_components!.data:0x1154ac",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_death_chamber_ginja_scene_assets_vertex_arrays_1_1_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_vertex_arrays_1_2_components!.data:0x115584",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_death_chamber_ginja_scene_assets_vertex_arrays_1_2_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_vertex_arrays_1_3_components!.data:0x11565c",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_death_chamber_ginja_scene_assets_vertex_arrays_1_3_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_3_1_materials!.data:0x1157dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components!.data:0x1159b4",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components!.data:0x115a8c",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components!.data:0x115b64",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_4_1_materials!.data:0x115c94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_4_2_materials!.data:0x115ce4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_4_2_materials"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components!.data:0x115e9c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components!.data:0x115f5c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components!.data:0x11601c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_5_1_materials!.data:0x1160dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_vertex_arrays_2_1_components!.data:0x11624c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_death_chamber_ginja_scene_assets_vertex_arrays_2_1_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_vertex_arrays_2_2_components!.data:0x1162f4",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_death_chamber_ginja_scene_assets_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_vertex_arrays_2_3_components!.data:0x11639c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_death_chamber_ginja_scene_assets_vertex_arrays_2_3_components"
+    },
+    {
+      "symbol": "death_chamber_ginja_scene_assets_geometry_meshes_6_1_materials!.data:0x1164cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_ginja_scene_assets_geometry_meshes_6_1_materials"
+    }
+  ]
+}

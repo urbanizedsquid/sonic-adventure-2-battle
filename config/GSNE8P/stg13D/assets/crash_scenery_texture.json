@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_crash_scenery_texture_settings_float_values_1!.data:0x13afe0",
+      "format": "asset:f32",
+      "name": "ASSET_shared_crash_scenery_texture_settings_float_values_1"
+    },
+    {
+      "symbol": "shared_crash_scenery_texture_settings_float_values_2!.data:0x13afe4",
+      "format": "asset:f32",
+      "name": "ASSET_shared_crash_scenery_texture_settings_float_values_2"
+    }
+  ]
+}

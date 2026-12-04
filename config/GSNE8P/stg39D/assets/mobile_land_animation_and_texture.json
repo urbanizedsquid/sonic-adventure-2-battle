@@ -1,0 +1,244 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_scene_materials_03!.data:0x4b420",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_mission_2p_scene_materials_03"
+    },
+    {
+      "symbol": "mission_2p_scene_materials_06!.data:0x4bbec",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_mission_2p_scene_materials_06"
+    },
+    {
+      "symbol": "SpringCollision!.data:0x4bdfc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SpringCollision"
+    },
+    {
+      "symbol": "SpringDamping!.data:0x4be34",
+      "format": "asset:f32",
+      "name": "ASSET_SpringDamping"
+    },
+    {
+      "symbol": "SpringImpulse!.data:0x4be30",
+      "format": "asset:f32",
+      "name": "ASSET_SpringImpulse"
+    },
+    {
+      "symbol": "SpringStiffness!.data:0x4be2c",
+      "format": "asset:f32",
+      "name": "ASSET_SpringStiffness"
+    },
+    {
+      "symbol": "mission_2p_scene_collision_shapes_02!.data:0x4c640",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_mission_2p_scene_collision_shapes_02"
+    },
+    {
+      "symbol": "mission_2p_scene_sikake_uv_keys!.data:0x4c5dc",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_R_s16_s16_E_E",
+      "name": "ASSET_mission_2p_scene_sikake_uv_keys"
+    },
+    {
+      "symbol": "mission_2p_scene_uvattribute_program_102_be0!.data:0x4c7a0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_mission_2p_scene_uvattribute_program"
+    },
+    {
+      "symbol": "mission_2p_scene_05_materials!.data:0x4d20c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_scene_05_materials"
+    },
+    {
+      "symbol": "mission_2p_scene_materials_01!.data:0x4b3c8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_scene_materials_01"
+    },
+    {
+      "symbol": "mission_2p_scene_materials_02!.data:0x4b418",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_scene_materials_02"
+    },
+    {
+      "symbol": "mission_2p_scene_materials_04!.data:0x4bb94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_scene_materials_04"
+    },
+    {
+      "symbol": "mission_2p_scene_materials_05!.data:0x4bbe4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_scene_materials_05"
+    },
+    {
+      "symbol": "mission_2p_scene_model_05_normals!.data:0x4d2e8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mission_2p_scene_model_05_normals"
+    },
+    {
+      "symbol": "mission_2p_scene_model_05_positions!.data:0x4d288",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mission_2p_scene_model_05_positions"
+    },
+    {
+      "symbol": "mission_street_2p_mobile_land_animated_chunk_model_polygons!.data:0x4c694",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_39_data_4C694"
+    },
+    {
+      "symbol": "mission_2p_scene_model_05_mesh_sets_polygon_indices!.data:0x4d220",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_mission_2p_scene_model_05_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mission_2p_scene_uvs_07!.data:0x4d240",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_mission_2p_scene_uvs_07"
+    },
+    {
+      "symbol": "mission_2p_scene_vertices_01!.data:0x4c6fc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_mission_2p_scene_vertices_01"
+    },
+    {
+      "symbol": "mission_2p_scene_02_vertices!.data:0x4c0f8",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_mission_2p_scene_02_vertices"
+    },
+    {
+      "symbol": "mission_2p_scene_03_vertices!.data:0x4c4c8",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_mission_2p_scene_03_vertices"
+    },
+    {
+      "symbol": "mission_2p_scene_04_materials!.data:0x4cce4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_mission_2p_scene_04_materials"
+    },
+    {
+      "symbol": "mission_2p_scene_mesh_sets_01_display_list!.data:0x4b440",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_mission_2p_scene_mesh_sets_01_display_list"
+    },
+    {
+      "symbol": "mission_2p_scene_mesh_sets_01_display_list_01!.data:0x4b500",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_2p_scene_mesh_sets_01_display_list_01"
+    },
+    {
+      "symbol": "mission_2p_scene_mesh_sets_01_display_list_02!.data:0x4b560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_2p_scene_mesh_sets_01_display_list_02"
+    },
+    {
+      "symbol": "mission_2p_scene_mesh_sets_01_display_list_03!.data:0x4b5a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mission_2p_scene_mesh_sets_01_display_list_03"
+    },
+    {
+      "symbol": "mission_2p_scene_mesh_sets_02_display_list!.data:0x4bc00",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_mission_2p_scene_mesh_sets_02_display_list"
+    },
+    {
+      "symbol": "mission_2p_scene_mesh_sets_02_display_list_01!.data:0x4bd20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_2p_scene_mesh_sets_02_display_list_01"
+    },
+    {
+      "symbol": "mission_2p_scene_mesh_sets_02_display_list_02!.data:0x4bd80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mission_2p_scene_mesh_sets_02_display_list_02"
+    },
+    {
+      "symbol": "mission_2p_scene_model_02_polygons!.data:0x4be5c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_mission_2p_scene_model_02_polygons"
+    },
+    {
+      "symbol": "mission_2p_scene_model_03_polygons!.data:0x4c470",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_mission_2p_scene_model_03_polygons"
+    },
+    {
+      "symbol": "mission_2p_scene_model_04_normals!.data:0x4d074",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_mission_2p_scene_model_04_normals"
+    },
+    {
+      "symbol": "mission_2p_scene_model_04_positions!.data:0x4cf3c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_mission_2p_scene_model_04_positions"
+    },
+    {
+      "symbol": "mission_street_2p_mobile_land_static_chunk_model_polygons!.data:0x4c844",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_lbl_39_data_4C844"
+    },
+    {
+      "symbol": "mission_2p_scene_model_04_face_indices_01!.data:0x4cd34",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_39_data_4CD34"
+    },
+    {
+      "symbol": "mission_2p_scene_model_04_face_indices_02!.data:0x4cda8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_39_data_4CDA8"
+    },
+    {
+      "symbol": "mission_2p_scene_model_04_face_indices_03!.data:0x4cdb4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_39_data_4CDB4"
+    },
+    {
+      "symbol": "mission_2p_scene_model_04_face_indices_04!.data:0x4cdd0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_39_data_4CDD0"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x4b1c0",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_mission_2p_scene_uvs_01"
+    },
+    {
+      "symbol": "mission_2p_scene_uvs_02!.data:0x4ba14",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_mission_2p_scene_uvs_02"
+    },
+    {
+      "symbol": "mission_2p_scene_uvs_03!.data:0x4cddc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_mission_2p_scene_uvs_03"
+    },
+    {
+      "symbol": "mission_2p_scene_uvs_04!.data:0x4ce94",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_mission_2p_scene_uvs_04"
+    },
+    {
+      "symbol": "mission_2p_scene_uvs_05!.data:0x4cea4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_mission_2p_scene_uvs_05"
+    },
+    {
+      "symbol": "mission_2p_scene_uvs_06!.data:0x4cecc",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_mission_2p_scene_uvs_06"
+    },
+    {
+      "symbol": "mission_2p_scene_vertex_arrays_02_normals_01!.data:0x4b84c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_mission_2p_scene_vertex_arrays_02_normals_01"
+    },
+    {
+      "symbol": "mission_2p_scene_vertex_arrays_02_positions!.data:0x4b684",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_mission_2p_scene_vertex_arrays_02_positions"
+    },
+    {
+      "symbol": "mission_2p_scene_vertices_02!.data:0x4ca20",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_mission_2p_scene_vertices_02"
+    }
+  ]
+}

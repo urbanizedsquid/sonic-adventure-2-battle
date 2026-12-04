@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_bullet_gc_model_polygons!.data:0xc4184",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_40_data_C4184"
+    },
+    {
+      "symbol": "final_chase_attachment_projectile_vertices!.data:0xc422c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_final_chase_attachment_projectile_vertices"
+    }
+  ]
+}

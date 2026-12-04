@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_stonehead_rail_textures_materials!.data:0x7686c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_stonehead_rail_textures_materials"
+    },
+    {
+      "symbol": "wild_canyon_stonehead_rail_textures_object_model_meshes_1_indices!.data:0x76880",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_stonehead_rail_textures_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_stonehead_rail_textures_points!.data:0x768c0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_wild_canyon_stonehead_rail_textures_points"
+    },
+    {
+      "symbol": "wild_canyon_stonehead_rail_textures_vectors!.data:0x76920",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_wild_canyon_stonehead_rail_textures_vectors"
+    },
+    {
+      "symbol": "wild_canyon_stonehead_rail_textures_chunk_model_polygon_list!.data:0x76754",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_wild_canyon_stonehead_rail_textures_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_stonehead_rail_textures_vertex_list!.data:0x767c8",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_wild_canyon_stonehead_rail_textures_vertex_list"
+    }
+  ]
+}

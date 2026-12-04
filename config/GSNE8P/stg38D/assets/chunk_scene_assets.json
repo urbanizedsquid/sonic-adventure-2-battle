@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_polygons_03!.data:0x87c78",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_polygons_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_polygons_04!.data:0x87d48",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_polygons_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_polygons_05!.data:0x87e18",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_polygons_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_vertices_03!.data:0x87cac",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_vertices_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_vertices_04!.data:0x87d7c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_vertices_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_vertices_05!.data:0x87e4c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_vertices_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_polygons_01!.data:0x86160",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_polygons_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_polygons_02!.data:0x86a14",
+      "format": "asset:Sint16:1012",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_polygons_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_polygons_06!.data:0x87f18",
+      "format": "asset:Sint16:236",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_polygons_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_polygons_07!.data:0x8840c",
+      "format": "asset:Sint16:236",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_polygons_07"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_vertices_01!.data:0x86598",
+      "format": "asset:CnkDiffuseStream61",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_vertices_02!.data:0x871fc",
+      "format": "asset:CnkDiffuseStream162",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_vertices_06!.data:0x880f0",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_vertices_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_scene_vertices_07!.data:0x885e4",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_knuckles_chunk_scene_vertices_07"
+    }
+  ]
+}

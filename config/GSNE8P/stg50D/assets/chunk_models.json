@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_chunk_models_06_model_polygons!.data:0xb3d58",
+      "format": "asset:Sint16:119",
+      "name": "ASSET_mad_space_2p_chunk_models_06_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_01_model_polygons!.data:0xb28c0",
+      "format": "asset:Sint16:245",
+      "name": "ASSET_mad_space_2p_chunk_models_01_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_01_vertices!.data:0xb2aac",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_mad_space_2p_chunk_models_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_02_vertices!.data:0xb2eac",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_chunk_models_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_03_model_polygons!.data:0xb3148",
+      "format": "asset:Sint16:161",
+      "name": "ASSET_mad_space_2p_chunk_models_03_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_03_vertices!.data:0xb328c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_mad_space_2p_chunk_models_03_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_04_model_polygons!.data:0xb34f8",
+      "format": "asset:Sint16:223",
+      "name": "ASSET_mad_space_2p_chunk_models_04_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_04_vertices!.data:0xb36b8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_chunk_models_04_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_05_vertices!.data:0xb3aec",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_mad_space_2p_chunk_models_05_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_06_vertices!.data:0xb3e48",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_mad_space_2p_chunk_models_06_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_textured_ground_enemy_chunk_model_02_polygon_commands!.data:0xb3ff4",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_lbl_50_data_B3FF4"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_vertices!.data:0xb4164",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_mad_space_2p_chunk_models_vertices"
+    }
+  ]
+}

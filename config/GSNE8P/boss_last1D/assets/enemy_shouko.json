@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_75_vertices!.data:0x11a930",
+      "format": "asset:Fields_R_u32_u32_A25_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_boss_last1_scene_75_vertices"
+    },
+    {
+      "symbol": "boss_last1_scene_74_vertices!.data:0x11a544",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_boss_last1_scene_74_vertices"
+    },
+    {
+      "symbol": "boss_last1_scene_model_13_polygons!.data:0x11a418",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_boss_last1_scene_model_13_polygons"
+    },
+    {
+      "symbol": "boss_last1_scene_model_14_polygons!.data:0x11a810",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_boss_last1_scene_model_14_polygons"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_01!.data:0x11787c",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_boss_last1_scene_polygons_01"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_02!.data:0x118378",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_boss_last1_scene_polygons_02"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_03!.data:0x118634",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_boss_last1_scene_polygons_03"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_04!.data:0x1188f0",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_boss_last1_scene_polygons_04"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_05!.data:0x118e0c",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_boss_last1_scene_polygons_05"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_06!.data:0x119194",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_boss_last1_scene_polygons_06"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_07!.data:0x1196b0",
+      "format": "asset:Sint16:758",
+      "name": "ASSET_boss_last1_scene_polygons_07"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_15!.data:0x117c74",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_boss_last1_scene_vertices_15"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_16!.data:0x118458",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_scene_vertices_16"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_17!.data:0x118714",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_scene_vertices_17"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_18!.data:0x118b40",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_boss_last1_scene_vertices_18"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_19!.data:0x118f58",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_boss_last1_scene_vertices_19"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_20!.data:0x1193e4",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_boss_last1_scene_vertices_20"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_21!.data:0x119c9c",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_boss_last1_scene_vertices_21"
+    }
+  ]
+}

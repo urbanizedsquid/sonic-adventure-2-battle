@@ -1,0 +1,244 @@
+{
+  "members": [
+    {
+      "symbol": "shared_map_surface_models_signed_halfwords_1!.data:0xaa23c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_shared_map_surface_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_map_surface_models_cnk_diffuse_stream12_records!.data:0xaa2b0",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_shared_map_surface_models_cnk_diffuse_stream12_records"
+    },
+    {
+      "symbol": "shared_map_surface_models_signed_halfwords_2!.data:0xaa3cc",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_shared_map_surface_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_map_surface_models_cnk_diffuse_stream8_records_1!.data:0xaa41c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_shared_map_surface_models_cnk_diffuse_stream8_records_1"
+    },
+    {
+      "symbol": "shared_map_surface_models_signed_halfwords_3!.data:0xaa4f8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_shared_map_surface_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_map_surface_models_cnk_diffuse_stream8_records_2!.data:0xaa548",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_shared_map_surface_models_cnk_diffuse_stream8_records_2"
+    },
+    {
+      "symbol": "shared_map_surface_models_points_1!.data:0xaa624",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_shared_map_surface_models_points_1"
+    },
+    {
+      "symbol": "shared_map_surface_models_unsigned_words_1!.data:0xaa6b4",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_shared_map_surface_models_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_map_surface_models_texture_coords_1!.data:0xaa6e4",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_map_surface_models_texture_coords_1"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_1!.data:0xaa754",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_1!.data:0xaa7c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_map_surface_models_bytes_1"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_2!.data:0xaa810",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_2!.data:0xaa860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_map_surface_models_bytes_2"
+    },
+    {
+      "symbol": "shared_map_surface_models_points_2!.data:0xaa8ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_map_surface_models_points_2"
+    },
+    {
+      "symbol": "shared_map_surface_models_unsigned_words_2!.data:0xaa94c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_shared_map_surface_models_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_map_surface_models_texture_coords_2!.data:0xaa96c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_map_surface_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_3!.data:0xaa9cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_3!.data:0xaaa20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_map_surface_models_bytes_3"
+    },
+    {
+      "symbol": "shared_map_surface_models_points_3!.data:0xaaacc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_map_surface_models_points_3"
+    },
+    {
+      "symbol": "shared_map_surface_models_unsigned_words_3!.data:0xaab2c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_shared_map_surface_models_unsigned_words_3"
+    },
+    {
+      "symbol": "shared_map_surface_models_texture_coords_3!.data:0xaab4c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_map_surface_models_texture_coords_3"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_4!.data:0xaabac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_4!.data:0xaac00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_map_surface_models_bytes_4"
+    },
+    {
+      "symbol": "shared_map_surface_models_points_4!.data:0xaacac",
+      "format": "asset:NJS_POINT3:154",
+      "name": "ASSET_shared_map_surface_models_points_4"
+    },
+    {
+      "symbol": "shared_map_surface_models_unsigned_words_4!.data:0xab3e4",
+      "format": "asset:Uint32:154",
+      "name": "ASSET_shared_map_surface_models_unsigned_words_4"
+    },
+    {
+      "symbol": "shared_map_surface_models_texture_coords_4!.data:0xab64c",
+      "format": "asset:NJS_TEX:188",
+      "name": "ASSET_shared_map_surface_models_texture_coords_4"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_5!.data:0xab97c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_6!.data:0xab9cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_7!.data:0xab9d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_8!.data:0xab9dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_8"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_9!.data:0xab9e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_10!.data:0xab9ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_10"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_11!.data:0xab9f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_11"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_5!.data:0xaba00",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_shared_map_surface_models_bytes_5"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_6!.data:0xabb20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_map_surface_models_bytes_6"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_7!.data:0xabb60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_map_surface_models_bytes_7"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_8!.data:0xabbe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_map_surface_models_bytes_8"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_9!.data:0xabc20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_map_surface_models_bytes_9"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_10!.data:0xabc40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_map_surface_models_bytes_10"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_11!.data:0xabca0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_map_surface_models_bytes_11"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_12!.data:0xabdd0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_12"
+    },
+    {
+      "symbol": "shared_map_surface_models_ginja_materials_13!.data:0xabe20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ginja_materials_13"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_12!.data:0xabe40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_map_surface_models_bytes_12"
+    },
+    {
+      "symbol": "shared_map_surface_models_bytes_13!.data:0xabe60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_map_surface_models_bytes_13"
+    },
+    {
+      "symbol": "shared_map_surface_models_ninja_materials!.data:0xabefc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_map_surface_models_ninja_materials"
+    },
+    {
+      "symbol": "shared_map_surface_models_signed_halfwords_4!.data:0xabf10",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_shared_map_surface_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_map_surface_models_points_5!.data:0xabf68",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_map_surface_models_points_5"
+    },
+    {
+      "symbol": "shared_map_surface_models_vectors!.data:0xac010",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_map_surface_models_vectors"
+    }
+  ]
+}

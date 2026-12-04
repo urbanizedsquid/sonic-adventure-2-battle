@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ShortCity2pSceneFloatValues_01!.rodata:0x1c0",
+      "format": "asset:float:1",
+      "name": "ASSET_ShortCity2pSceneFloatValues_01"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValues_02!.rodata:0x1c4",
+      "format": "asset:float:1",
+      "name": "ASSET_ShortCity2pSceneFloatValues_02"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValues_03!.rodata:0x1c8",
+      "format": "asset:float:2",
+      "name": "ASSET_ShortCity2pSceneFloatValues_03"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "hintBoxModelVertices!.data:0x10dd0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hintBoxModelVertices"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_hint_box_textures_polygons_02!.data:0x10d9c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sonic_vs_shadow_final_hint_box_textures_polygons_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_hint_box_textures_polygons_01!.data:0x10094",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_sonic_vs_shadow_final_hint_box_textures_polygons_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_hint_box_textures_vertices!.data:0x105f4",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_sonic_vs_shadow_final_hint_box_textures_vertices"
+    }
+  ]
+}

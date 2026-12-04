@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_grave_mesh_collision_shapes!.data:0x489f8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:7",
+      "name": "ASSET_sand_ocean_grave_mesh_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_grave_mesh_chunk_model_polygon_list!.data:0x4699c",
+      "format": "asset:Sint16:1600",
+      "name": "ASSET_sand_ocean_grave_mesh_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_grave_mesh_vertex_list!.data:0x4761c",
+      "format": "asset:CnkDiffuseStream315",
+      "name": "ASSET_sand_ocean_grave_mesh_vertex_list"
+    }
+  ]
+}

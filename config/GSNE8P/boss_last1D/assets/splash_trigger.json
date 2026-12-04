@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1SplashTriggerFloatValues_01!.rodata:0x298",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1SplashTriggerFloatValues_01"
+    },
+    {
+      "symbol": "BossLast1SplashTriggerFloatValues_02!.rodata:0x29c",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1SplashTriggerFloatValues_02"
+    },
+    {
+      "symbol": "BossLast1SplashTriggerFloatValues_03!.rodata:0x2a0",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1SplashTriggerFloatValues_03"
+    },
+    {
+      "symbol": "BossLast1SplashTriggerFloatValues_04!.rodata:0x2a4",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1SplashTriggerFloatValues_04"
+    }
+  ]
+}

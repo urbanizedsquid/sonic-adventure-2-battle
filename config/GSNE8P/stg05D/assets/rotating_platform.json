@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_sikake_01_128_label_4!.data:0x588a0",
+      "format": "asset:u8:14",
+      "name": "ASSET_pumpkin_hill_sikake_01_128_label_4"
+    },
+    {
+      "symbol": "pumpkin_hill_sikake_04_64_label_3!.data:0x588b0",
+      "format": "asset:u8:13",
+      "name": "ASSET_pumpkin_hill_sikake_04_64_label_3"
+    },
+    {
+      "symbol": "rotating_platform_collision_shapes!.data:0x58f78",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_rotating_platform_collision_shapes"
+    },
+    {
+      "symbol": "rotatingPlatformCenterShadowScale!.data:0x59038",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformCenterShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformEndShadowScale!.data:0x5903c",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformEndShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformParticleScalar!.data:0x59040",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformParticleScalar"
+    },
+    {
+      "symbol": "pumpkin_hill_rotating_platform_models_signed_halfwords_1!.data:0x588e0",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_pumpkin_hill_rotating_platform_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "pumpkin_hill_rotating_platform_models_signed_words_1!.data:0x58918",
+      "format": "asset:Sint32:39",
+      "name": "ASSET_pumpkin_hill_rotating_platform_models_signed_words_1"
+    },
+    {
+      "symbol": "rotating_platform_vectors_01!.data:0x59044",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_01"
+    },
+    {
+      "symbol": "rotating_platform_vectors_02!.data:0x59050",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_02"
+    },
+    {
+      "symbol": "pumpkin_hill_rotating_platform_models_signed_halfwords_2!.data:0x589cc",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_pumpkin_hill_rotating_platform_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "pumpkin_hill_rotating_platform_models_signed_words_2!.data:0x58c8c",
+      "format": "asset:Sint32:165",
+      "name": "ASSET_pumpkin_hill_rotating_platform_models_signed_words_2"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_models_signed_halfwords!.data:0x57650",
+      "format": "asset:Sint16:897",
+      "name": "ASSET_pumpkin_hill_vertex_models_signed_halfwords"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_models_vertex_list!.data:0x57d54",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_pumpkin_hill_vertex_models_vertex_list"
+    }
+  ]
+}

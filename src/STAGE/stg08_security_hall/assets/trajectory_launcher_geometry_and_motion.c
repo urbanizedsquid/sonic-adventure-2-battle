@@ -1,0 +1,308 @@
+#include "assets/stg08D/f004_launcher_geometry_and_motions.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+
+
+extern NJS_TEXLIST family_texture_list_01;
+#include <MAIN/particle_textures_api.h>
+extern NJS_TEXLIST security_hall_ring_particle_models_texture_list;
+extern char green_forest_sikake_02_128_texture_name[14];
+extern char green_forest_sikake_03_64_texture_name[13];
+
+NJS_POINT3 security_hall_f004_launcher_geometry_and_motions_points_1[6] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_points_1
+};
+
+NJS_VECTOR security_hall_launcher_geometry_and_motions_vectors_1[6] = {
+ASSET_security_hall_launcher_geometry_and_motions_vectors_1
+};
+
+NJS_TEX security_hall_f004_launcher_geometry_and_motions_textures_1[8] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_textures_1
+};
+
+GJS_ARRAY security_hall_f004_launcher_geometry_and_motions_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_f004_launcher_geometry_and/motions_geometry_object_1_model_vertex_arrays.inc"
+    motions_geometry_object_1_model_vertex_arrays_fields_0(security_hall_f004_launcher_geometry_and_motions_points_1, security_hall_launcher_geometry_and_motions_vectors_1, security_hall_f004_launcher_geometry_and_motions_textures_1),
+};
+
+GJS_MATERIAL security_hall_f004_launcher_geometry_and_motions_geometry_materials_1[10] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_materials_1
+};
+
+Uint8 security_hall_f004_launcher_geometry_and_motions_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET security_hall_f004_launcher_geometry_and_motions_geometry_meshes_1[1] = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_geometry_meshes_1.inc"
+    { hall_f004_launcher_geometry_and_motions_geometry_meshes_1_fields_0(security_hall_f004_launcher_geometry_and_motions_geometry_materials_1, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL security_hall_f004_launcher_geometry_and_motions_geometry_object_1_model = {
+#include "assets/stg08D/security_hall/f004_launcher_geometry_and_motions_geometry_object_1_model.inc"
+    f004_launcher_geometry_and_motions_geometry_object_1_model_fields_0(security_hall_f004_launcher_geometry_and_motions_geometry_object_1_model_vertex_arrays, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_1)
+};
+
+GJS_OBJECT security_hall_f004_launcher_geometry_and_motions_geometry_object_1 = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_geometry_object_1.inc"
+    hall_f004_launcher_geometry_and_motions_geometry_object_1_fields_0(&security_hall_f004_launcher_geometry_and_motions_geometry_object_1_model)
+};
+
+NJS_POINT3 security_hall_f004_launcher_geometry_and_motions_points_2[6] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_points_2
+};
+
+NJS_VECTOR security_hall_launcher_geometry_and_motions_vectors_2[6] = {
+ASSET_security_hall_launcher_geometry_and_motions_vectors_2
+};
+
+NJS_TEX security_hall_f004_launcher_geometry_and_motions_textures_2[8] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_textures_2
+};
+
+GJS_ARRAY security_hall_f004_launcher_geometry_and_motions_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_f004_launcher_geometry_and/motions_geometry_object_2_model_vertex_arrays.inc"
+    motions_geometry_object_2_model_vertex_arrays_fields_0(security_hall_f004_launcher_geometry_and_motions_points_2, security_hall_launcher_geometry_and_motions_vectors_2, security_hall_f004_launcher_geometry_and_motions_textures_2),
+};
+
+GJS_MATERIAL security_hall_f004_launcher_geometry_and_motions_geometry_materials_2[10] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_materials_2
+};
+
+Uint8 security_hall_f004_launcher_geometry_and_motions_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET security_hall_f004_launcher_geometry_and_motions_geometry_meshes_2[1] = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_geometry_meshes_2.inc"
+    { hall_f004_launcher_geometry_and_motions_geometry_meshes_2_fields_0(security_hall_f004_launcher_geometry_and_motions_geometry_materials_2, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL security_hall_f004_launcher_geometry_and_motions_geometry_object_2_model = {
+#include "assets/stg08D/security_hall/f004_launcher_geometry_and_motions_geometry_object_2_model.inc"
+    f004_launcher_geometry_and_motions_geometry_object_2_model_fields_0(security_hall_f004_launcher_geometry_and_motions_geometry_object_2_model_vertex_arrays, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_2)
+};
+
+GJS_OBJECT security_hall_f004_launcher_geometry_and_motions_geometry_object_2 = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_geometry_object_2.inc"
+    hall_f004_launcher_geometry_and_motions_geometry_object_2_fields_0(&security_hall_f004_launcher_geometry_and_motions_geometry_object_2_model, &security_hall_f004_launcher_geometry_and_motions_geometry_object_1)
+};
+
+NJS_POINT3 security_hall_f004_launcher_geometry_and_motions_points_3[36] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_points_3
+};
+
+NJS_VECTOR security_hall_launcher_geometry_and_motions_vectors_3[36] = {
+ASSET_security_hall_launcher_geometry_and_motions_vectors_3
+};
+
+NJS_TEX security_hall_f004_launcher_geometry_and_motions_textures_3[112] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_textures_3
+};
+
+GJS_ARRAY security_hall_launcher_geometry_and_motions_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_f004_launcher_geometry/and_motions_geometry_model_3_vertex_arrays.inc"
+    and_motions_geometry_model_3_vertex_arrays_fields_0(security_hall_f004_launcher_geometry_and_motions_points_3, security_hall_launcher_geometry_and_motions_vectors_3, security_hall_f004_launcher_geometry_and_motions_textures_3),
+};
+
+GJS_MATERIAL security_hall_f004_launcher_geometry_and_motions_geometry_materials_3[10] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_materials_3
+};
+
+GJS_MATERIAL security_hall_f004_launcher_geometry_and_motions_geometry_materials_4[1] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_materials_4
+};
+
+GJS_MATERIAL security_hall_f004_launcher_geometry_and_motions_geometry_materials_5[1] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_materials_5
+};
+
+Uint8 security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_1_display_list
+};
+
+Uint8 security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_2_display_list
+};
+
+Uint8 security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_3_display_list
+};
+
+GJS_MESHSET security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3[3] = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_geometry_meshes_3.inc"
+    { hall_f004_launcher_geometry_and_motions_geometry_meshes_3_fields_0(security_hall_f004_launcher_geometry_and_motions_geometry_materials_3, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_1_display_list) },
+    { hall_f004_launcher_geometry_and_motions_geometry_meshes_3_fields_1(security_hall_f004_launcher_geometry_and_motions_geometry_materials_4, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_2_display_list) },
+    { hall_f004_launcher_geometry_and_motions_geometry_meshes_3_fields_2(security_hall_f004_launcher_geometry_and_motions_geometry_materials_5, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3_3_display_list) },
+};
+
+GJS_MODEL security_hall_launcher_geometry_and_motions_geometry_model_3 = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_geometry_model_3.inc"
+    hall_f004_launcher_geometry_and_motions_geometry_model_3_fields_0(security_hall_launcher_geometry_and_motions_geometry_model_3_vertex_arrays, security_hall_f004_launcher_geometry_and_motions_geometry_meshes_3)
+};
+
+GJS_OBJECT family_object_01 = {
+#include "assets/stg08D/family_object_01.inc"
+    family_object_01_fields_0(&security_hall_launcher_geometry_and_motions_geometry_model_3, &security_hall_f004_launcher_geometry_and_motions_geometry_object_2, NULL)
+};
+
+NJS_TEXNAME security_hall_f004_launcher_geometry_and_motions_texture_names[2] = { { green_forest_sikake_02_128_texture_name, 0x0u, 0x0u }, { green_forest_sikake_03_64_texture_name, 0x0u, 0x0u } };
+
+NJS_TEXLIST family_texture_list_02 = {
+#include "assets/stg08D/family_texture_list_02.inc"
+    family_texture_list_02_fields_0(security_hall_f004_launcher_geometry_and_motions_texture_names)
+};
+
+NJS_MATERIAL security_hall_f004_launcher_geometry_and_motions_materials[1] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_materials
+};
+
+Sint16 security_hall_f004_launcher_geometry_and_motions_model_meshes_1_indices[42] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_f004_launcher_geometry_and_motions_model_meshes[1] = {
+#include "assets/stg08D/security_hall_f004_launcher_geometry_and_mot_s_model_meshes.inc"
+security_hall_f004_launcher_geometry_and_mot_s_model_meshes_fields_0(security_hall_f004_launcher_geometry_and_motions_model_meshes_1_indices)
+};
+
+NJS_POINT3 security_hall_f004_launcher_geometry_and_motions_points_4[17] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_points_4
+};
+
+NJS_VECTOR security_hall_launcher_geometry_and_motions_vectors_4[17] = {
+ASSET_security_hall_launcher_geometry_and_motions_vectors_4
+};
+
+NJS_MODEL security_hall_f004_launcher_geometry_and_motions_model = {
+#include "assets/stg08D/security_hall_f004_launcher_geometry_and_motions_model.inc"
+    security_hall_f004_launcher_geometry_and_motions_model_fields_0(security_hall_f004_launcher_geometry_and_motions_points_4, security_hall_launcher_geometry_and_motions_vectors_4, (NJS_MESHSET*)&security_hall_f004_launcher_geometry_and_motions_model_meshes, security_hall_f004_launcher_geometry_and_motions_materials)
+};
+
+NJS_OBJECT family_object_02 = {
+#include "assets/stg08D/family_object_02.inc"
+    family_object_02_fields_0(&security_hall_f004_launcher_geometry_and_motions_model, NULL, NULL)
+};
+
+NJS_MKEY_F security_hall_f004_launcher_geometry_and_motions_float_keys_1[6] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_float_keys_1
+};
+
+NJS_MKEY_A security_hall_f004_launcher_geometry_and_motions_angle_keys_1[4] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_angle_keys_1
+};
+
+NJS_MKEY_F security_hall_f004_launcher_geometry_and_motions_float_keys_2[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_float_keys_2
+};
+
+NJS_MKEY_A security_hall_f004_launcher_geometry_and_motions_angle_keys_2[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_angle_keys_2
+};
+
+NJS_MKEY_F security_hall_f004_launcher_geometry_and_motions_float_keys_3[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_float_keys_3
+};
+
+NJS_MKEY_A security_hall_f004_launcher_geometry_and_motions_angle_keys_3[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_angle_keys_3
+};
+
+NJS_MKEY_F security_hall_f004_launcher_geometry_and_motions_float_keys_4[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_float_keys_4
+};
+
+NJS_MKEY_A security_hall_f004_launcher_geometry_and_motions_angle_keys_4[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_angle_keys_4
+};
+
+NJS_MKEY_F security_hall_f004_launcher_geometry_and_motions_float_keys_5[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_float_keys_5
+};
+
+NJS_MKEY_A security_hall_f004_launcher_geometry_and_motions_angle_keys_5[7] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_angle_keys_5
+};
+
+NJS_MDATA2 security_hall_f004_launcher_geometry_and_motions_motion_tracks_1[9] = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_motion_tracks_1.inc"
+    hall_f004_launcher_geometry_and_motions_motion_tracks_1_fields_0(security_hall_f004_launcher_geometry_and_motions_float_keys_1, security_hall_f004_launcher_geometry_and_motions_angle_keys_1, security_hall_f004_launcher_geometry_and_motions_float_keys_2, security_hall_f004_launcher_geometry_and_motions_angle_keys_2, security_hall_f004_launcher_geometry_and_motions_float_keys_3, security_hall_f004_launcher_geometry_and_motions_angle_keys_3, security_hall_f004_launcher_geometry_and_motions_float_keys_4, security_hall_f004_launcher_geometry_and_motions_angle_keys_4, security_hall_f004_launcher_geometry_and_motions_float_keys_5, security_hall_f004_launcher_geometry_and_motions_angle_keys_5),
+};
+
+NJS_MOTION family_motion_01 = {
+#include "assets/stg08D/family_motion_01.inc"
+    family_motion_01_fields_0(security_hall_f004_launcher_geometry_and_motions_motion_tracks_1)
+};
+
+NJS_MKEY_F security_hall_f004_launcher_geometry_and_motions_float_keys_6[2] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_float_keys_6
+};
+
+NJS_MKEY_F security_hall_f004_launcher_geometry_and_motions_float_keys_7[2] = {
+ASSET_security_hall_f004_launcher_geometry_and_motions_float_keys_7
+};
+
+NJS_MDATA2 security_hall_f004_launcher_geometry_and_motions_motion_tracks_2[3] = {
+#include "assets/stg08D/security/hall_f004_launcher_geometry_and_motions_motion_tracks_2.inc"
+    hall_f004_launcher_geometry_and_motions_motion_tracks_2_fields_0(security_hall_f004_launcher_geometry_and_motions_float_keys_6, security_hall_f004_launcher_geometry_and_motions_float_keys_7),
+};
+
+NJS_MOTION family_motion_02 = {
+#include "assets/stg08D/family_motion_02.inc"
+    family_motion_02_fields_0(security_hall_f004_launcher_geometry_and_motions_motion_tracks_2)
+};
+
+f32 trajectory_launcher_child_travel_limit_y =
+ASSET_trajectory_launcher_child_travel_limit_y
+;
+
+NJS_POINT3 family_points_01 = {
+ASSET_family_points_01
+};
+
+NJS_POINT3 family_points_02 = {
+ASSET_family_points_02
+};
+
+NJS_VECTOR family_vectors = {
+ASSET_family_vectors
+};
+
+f32 trajectory_launcher_drift_particle_velocity_jitter =
+ASSET_trajectory_launcher_drift_particle_velocity_jitter
+;
+
+f32 trajectory_launcher_drift_particle_floor_y_offset =
+ASSET_trajectory_launcher_drift_particle_floor_y_offset
+;
+
+f32 trajectory_launcher_drift_particle_base_size =
+ASSET_trajectory_launcher_drift_particle_base_size
+;
+
+f32 trajectory_launcher_drift_particle_size_variation =
+ASSET_trajectory_launcher_drift_particle_size_variation
+;
+
+NJS_TEXLIST *securityhall_trajectory_launcher_and_motion_texture_list_pointers[5] = {
+    &family_texture_list_01, &family_texture_list_02, &security_hall_ring_particle_models_texture_list, &al_fast_animated_particle_textures, NULL,
+};
+
+CCL_INFO family_collision_shapes[2] = {
+ASSET_family_collision_shapes
+};

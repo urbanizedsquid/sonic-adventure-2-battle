@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreEggmanHorizontalPlatformFloatConstant_01!.rodata:0x218",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreEggmanHorizontalPlatformFloatConstant_01"
+    },
+    {
+      "symbol": "CannonsCoreEggmanHorizontalPlatformFloatConstant_02!.rodata:0x21c",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreEggmanHorizontalPlatformFloatConstant_02"
+    },
+    {
+      "symbol": "CannonsCoreEggmanHorizontalPlatformFloatConstant_03!.rodata:0x220",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreEggmanHorizontalPlatformFloatConstant_03"
+    }
+  ]
+}

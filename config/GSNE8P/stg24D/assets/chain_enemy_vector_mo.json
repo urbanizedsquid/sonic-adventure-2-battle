@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chain_enemy_vector_motion_tertiary_vectors_1!.data:0xde020",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_chain_enemy_vector_motion_tertiary_vectors_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_vector_motion_tertiary_vectors_2!.data:0xde080",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_chain_enemy_vector_motion_tertiary_vectors_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_vector_motion_tertiary_vectors_3!.data:0xde0e0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_chain_enemy_vector_motion_tertiary_vectors_3"
+    },
+    {
+      "symbol": "shared_chain_enemy_vector_motion_tertiary_vectors_4!.data:0xde140",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_chain_enemy_vector_motion_tertiary_vectors_4"
+    }
+  ]
+}

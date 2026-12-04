@@ -1,0 +1,8 @@
+#define radical_highway_rotating_platform_state_texture_lists basic_test_rotating_platform_state_texture_lists
+#define radical_highway_dust_textures_texture_lists shared_dust_texture_list
+
+#include "src/OBJECT/shared/assets/radical_highway/radical_highway_platform_state.inc"
+
+NJS_VECTOR rotating_platform_vectors_02 = {
+ASSET_rotating_platform_vectors_02
+};

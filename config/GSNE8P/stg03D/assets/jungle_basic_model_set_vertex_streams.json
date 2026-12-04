@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "shared_jungle_basic_model_set_points_1!.data:0xed04",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_jungle_basic_model_set_points_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_unsigned_words_1!.data:0xedc4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_jungle_basic_model_set_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_texture_coords_1!.data:0xee04",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_shared_jungle_basic_model_set_texture_coords_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_ginja_materials_1!.data:0xeecc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_jungle_basic_model_set_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_bytes_1!.data:0xef20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_jungle_basic_model_set_bytes_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_points_2!.data:0xf008",
+      "format": "asset:NJS_POINT3:27",
+      "name": "ASSET_shared_jungle_basic_model_set_points_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_unsigned_words_2!.data:0xf14c",
+      "format": "asset:Uint32:27",
+      "name": "ASSET_shared_jungle_basic_model_set_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_texture_coords_2!.data:0xf1b8",
+      "format": "asset:NJS_TEX:65",
+      "name": "ASSET_shared_jungle_basic_model_set_texture_coords_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_ginja_materials_2!.data:0xf2fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_jungle_basic_model_set_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_bytes_2!.data:0xf360",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_jungle_basic_model_set_bytes_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_ninja_materials_1!.data:0xf494",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_jungle_basic_model_set_ninja_materials_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_signed_halfwords_1!.data:0xf4a8",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_shared_jungle_basic_model_set_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_points_3!.data:0xf51c",
+      "format": "asset:NJS_POINT3:13",
+      "name": "ASSET_shared_jungle_basic_model_set_points_3"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_vectors_1!.data:0xf5b8",
+      "format": "asset:NJS_VECTOR:13",
+      "name": "ASSET_shared_jungle_basic_model_set_vectors_1"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_ninja_materials_2!.data:0xf6b4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_jungle_basic_model_set_ninja_materials_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_signed_halfwords_2!.data:0xf6c8",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_shared_jungle_basic_model_set_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_points_4!.data:0xf728",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_shared_jungle_basic_model_set_points_4"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_vectors_2!.data:0xf7f4",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_shared_jungle_basic_model_set_vectors_2"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_ninja_materials_3!.data:0xf920",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_jungle_basic_model_set_ninja_materials_3"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_signed_halfwords_3!.data:0xf934",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_shared_jungle_basic_model_set_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_points_5!.data:0xf978",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_shared_jungle_basic_model_set_points_5"
+    },
+    {
+      "symbol": "shared_jungle_basic_model_set_vectors_3!.data:0xf9e4",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_shared_jungle_basic_model_set_vectors_3"
+    }
+  ]
+}

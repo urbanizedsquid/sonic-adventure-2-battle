@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_chain_enemy_halfwords!.data:0x1186d0",
+      "format": "asset:Sint16:496",
+      "name": "ASSET_chain_enemy_mesh_polygons_signed_halfwords"
+    }
+  ]
+}

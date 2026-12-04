@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_ggc0110_02_vertices!.data:0xee880",
+      "format": "asset:Fields_R_u32_u32_A25_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_short_pyramid_2p_ggc0110_02_vertices"
+    },
+    {
+      "symbol": "short_pyramid_2p_ggc0110_01_vertices!.data:0xee494",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_short_pyramid_2p_ggc0110_01_vertices"
+    },
+    {
+      "symbol": "short_pyramid_2p_ggc0110_model_02_polygons!.data:0xee760",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_short_pyramid_2p_ggc0110_model_02_polygons"
+    }
+  ]
+}

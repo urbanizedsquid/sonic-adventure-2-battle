@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootFloatValue_01!.data:0x7e70",
+      "format": "asset:f32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootFloatValue_01"
+    },
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootFloatValue_02!.data:0x7e74",
+      "format": "asset:f32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootFloatValue_02"
+    },
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootFloatValue_03!.data:0x7e78",
+      "format": "asset:f32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootFloatValue_03"
+    },
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootFloatValue_04!.data:0x7e7c",
+      "format": "asset:f32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootFloatValue_04"
+    },
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootSignedWord_01!.data:0x7e58",
+      "format": "asset:s32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootSignedWord_01"
+    },
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootSignedWord_02!.data:0x7e5c",
+      "format": "asset:s32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootSignedWord_02"
+    },
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootSignedWord_03!.data:0x7e60",
+      "format": "asset:s32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootSignedWord_03"
+    },
+    {
+      "symbol": "ShortPyramid2pStackedLayerRootUnsignedWord!.data:0x7e30",
+      "format": "asset:u32",
+      "name": "ASSET_ShortPyramid2pStackedLayerRootUnsignedWord"
+    },
+    {
+      "symbol": "stacked_layer_particle_base_speed!.data:0x7e38",
+      "format": "asset:f32",
+      "name": "ASSET_stacked_layer_particle_base_speed"
+    },
+    {
+      "symbol": "stacked_layer_particle_speed_range!.data:0x7e3c",
+      "format": "asset:f32",
+      "name": "ASSET_stacked_layer_particle_speed_range"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_float_value!.data:0x7e4c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83F8C"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_float_value_2!.data:0x7e50",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83F90"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_angle!.data:0x7e54",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_23_data_83F94"
+    },
+    {
+      "symbol": "hidden_base_stacked_layer_particle_probability!.data:0x7e34",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83F74"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_vectors!.data:0x7e40",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_lbl_23_data_83F80"
+    }
+  ]
+}

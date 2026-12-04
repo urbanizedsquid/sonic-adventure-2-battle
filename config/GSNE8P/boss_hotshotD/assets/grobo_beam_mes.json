@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_beam_mesh_polygons!.data:0x9e980",
+      "format": "asset:Sint16:657",
+      "name": "ASSET_hot_shot_grobo_beam_mesh_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_beam_mesh_vertices!.data:0x9eea4",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_hot_shot_grobo_beam_mesh_vertices"
+    }
+  ]
+}

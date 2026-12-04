@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_5!.data:0x14734",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_8!.data:0x14efc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_8"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet3Entry0DisplayList!.data:0x150c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_9"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_1!.data:0x146cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_2!.data:0x1471c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_3!.data:0x14724",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_4!.data:0x1472c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_6!.data:0x14ea4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_7!.data:0x14ef4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_device_model_resources_ginja_materials_9!.data:0x15070",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_device_model_resources_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_device_model_resources_points_1!.data:0x13ed4",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_shared_device_model_resources_points_1"
+    },
+    {
+      "symbol": "shared_device_model_resources_points_2!.data:0x149ac",
+      "format": "asset:NJS_POINT3:39",
+      "name": "ASSET_shared_device_model_resources_points_2"
+    },
+    {
+      "symbol": "shared_device_model_resources_polygon_list_2!.data:0x153d8",
+      "format": "asset:Sint16:226",
+      "name": "ASSET_shared_device_model_resources_polygon_list_2"
+    },
+    {
+      "symbol": "shared_device_model_resources_polygon_list_3!.data:0x15850",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_shared_device_model_resources_polygon_list_3"
+    },
+    {
+      "symbol": "shared_device_model_resources_texcoords_1!.data:0x14504",
+      "format": "asset:NJS_TEX:98",
+      "name": "ASSET_shared_device_model_resources_texcoords_1"
+    },
+    {
+      "symbol": "shared_device_model_resources_texcoords_2!.data:0x14d54",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_shared_device_model_resources_texcoords_2"
+    },
+    {
+      "symbol": "shared_device_model_resources_vectors_1!.data:0x141ec",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_device_model_resources_vectors_1"
+    },
+    {
+      "symbol": "shared_device_model_resources_vectors_2!.data:0x14b80",
+      "format": "asset:NJS_VECTOR:39",
+      "name": "ASSET_shared_device_model_resources_vectors_2"
+    },
+    {
+      "symbol": "shared_device_model_resources_vertex_commands_1!.data:0x15248",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_shared_device_model_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_device_model_resources_vertex_commands_2!.data:0x1559c",
+      "format": "asset:CnkDiffuseStream39",
+      "name": "ASSET_shared_device_model_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_device_model_resources_vertex_commands_3!.data:0x159cc",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_shared_device_model_resources_vertex_commands_3"
+    }
+  ]
+}

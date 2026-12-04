@@ -1,0 +1,364 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_scene_resources_angle_route_points!.data:0xa1904",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_prison_lane_scene_resources_angle_route_points"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_list!.data:0xa12d4",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_prison_lane_scene_resources_vertex_list"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_1!.data:0x9868c",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_1!.data:0x98958",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_2!.data:0x98cfc",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_2!.data:0x991ec",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_3!.data:0x99758",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_3!.data:0x99a28",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_3"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_4!.data:0x99eac",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_4"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_4!.data:0x9a3b0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_4"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_5!.data:0x9a934",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_5"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_5!.data:0x9aae8",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_5"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_6!.data:0x9ad9c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_6"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_6!.data:0x9b140",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_6"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_7!.data:0x9b664",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_7"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_7!.data:0x9b934",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_7"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_8!.data:0x9bdb8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_8"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_8!.data:0x9be84",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_8"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_9!.data:0x9c000",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_9"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_9!.data:0x9c13c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_9"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_10!.data:0x9c360",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_10"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_10!.data:0x9c4a8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_10"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_11!.data:0x9c6cc",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_11"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_11!.data:0x9c798",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_11"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_12!.data:0x9c914",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_12"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_12!.data:0x9cbd8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_12"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_13!.data:0x9d054",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_13"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_13!.data:0x9d0c8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_13"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_14!.data:0x9d1b4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_14"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_14!.data:0x9d228",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_14"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_15!.data:0x9d314",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_15"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_15!.data:0x9d5d8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_15"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_16!.data:0x9da54",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_16"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_16!.data:0x9dad8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_16"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_17!.data:0x9dc54",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_17"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_17!.data:0x9ddf4",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_17"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_18!.data:0x9e030",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_18"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_18!.data:0x9e3ac",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_18"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_19!.data:0x9e810",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_19"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_19!.data:0x9e8dc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_19"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_20!.data:0x9ea58",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_20"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_20!.data:0x9eb94",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_20"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_21!.data:0x9edb8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_21"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_21!.data:0x9ef00",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_21"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_22!.data:0x9f124",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_22"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_22!.data:0x9f1f0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_22"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_23!.data:0x9f36c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_23"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_23!.data:0x9f630",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_23"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_24!.data:0x9faac",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_24"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_24!.data:0x9fd70",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_24"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_25!.data:0xa01ec",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_25"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_25!.data:0xa0260",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_25"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_26!.data:0xa034c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_26"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_26!.data:0xa03c0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_26"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_27!.data:0xa04ac",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_27"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_27!.data:0xa0530",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_27"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_28!.data:0xa06ac",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_28"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_28!.data:0xa084c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_28"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_signed_halfwords_29!.data:0xa0a88",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_prison_lane_scene_resources_signed_halfwords_29"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_vertex_commands_29!.data:0xa0e04",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_prison_lane_scene_resources_vertex_commands_29"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_chunk_model_polygons!.data:0xa1268",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_prison_lane_scene_resources_chunk_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_1!.data:0xa13a8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_1"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_2!.data:0xa1424",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_2"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_3!.data:0xa1474",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_3"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_4!.data:0xa14c4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_4"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_5!.data:0xa1570",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_5"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_6!.data:0xa160c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_6"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_7!.data:0xa164c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_7"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_8!.data:0xa168c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_8"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_9!.data:0xa1788",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_9"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_10!.data:0xa17c8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_10"
+    },
+    {
+      "symbol": "prison_lane_scene_resources_float_keys_11!.data:0xa1808",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_prison_lane_scene_resources_float_keys_11"
+    }
+  ]
+}

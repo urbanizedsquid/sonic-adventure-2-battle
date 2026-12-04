@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternalengine_chain_enemy_data_2!.data:0xdaae4",
+      "format": "asset:Fields_R_u32_u16_u16_A55_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_part_02_vertex_stream"
+    },
+    {
+      "symbol": "eternalengine_chain_enemy_halfwords_2!.data:0xda708",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_chain_enemy_weighted_geometry_part_02_polygon_stream"
+    }
+  ]
+}

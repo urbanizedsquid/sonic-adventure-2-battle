@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_kd_door_fragment_velocity!.data:0xefb04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_EFB04"
+    },
+    {
+      "symbol": "green_forest_emit_solid_motion_fragments_float_one_2!.data:0xefb00",
+      "format": "asset:f32",
+      "name": "ASSET_green_forest_emit_solid_motion_fragments_float_one_2"
+    }
+  ]
+}

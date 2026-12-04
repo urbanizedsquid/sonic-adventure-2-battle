@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_body_texture_and_polygon_model_polygons!.data:0x8d0c",
+      "format": "asset:Sint16:4288",
+      "name": "ASSET_boss_last1_body_texture_and_polygon_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_ninja_vertex_01_model_polygons!.data:0xaedc",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_boss_last1_ninja_vertex_01_model_polygons"
+    }
+  ]
+}

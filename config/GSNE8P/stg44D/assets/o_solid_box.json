@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceSceneAlignedScalar!.rodata:0x1290",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_MadSpaceSceneAlignedScalar"
+    }
+  ]
+}

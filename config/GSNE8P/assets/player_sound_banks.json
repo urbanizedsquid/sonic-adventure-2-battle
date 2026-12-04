@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "sound_common_slot0_effects!.rodata:0x80175758",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:34",
+      "name": "ASSET_sound_common_slot0_effects"
+    },
+    {
+      "symbol": "sound_common_slot1_effects!.rodata:0x80175868",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:37",
+      "name": "ASSET_sound_common_slot1_effects"
+    },
+    {
+      "symbol": "sound_common_slot4_effects!.rodata:0x80175cd0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:38",
+      "name": "ASSET_sound_common_slot4_effects"
+    },
+    {
+      "symbol": "sound_common_slot7_effects!.rodata:0x80175e00",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:9",
+      "name": "ASSET_sound_common_slot7_effects"
+    },
+    {
+      "symbol": "sound_knuckles_rouge_character_effects!.rodata:0x80175a78",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:30",
+      "name": "ASSET_sound_knuckles_rouge_character_effects"
+    },
+    {
+      "symbol": "sound_sonic_shadow_character_effects!.rodata:0x80175990",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:29",
+      "name": "ASSET_sound_sonic_shadow_character_effects"
+    },
+    {
+      "symbol": "sound_tails_eggman_character_effects!.rodata:0x80175c70",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:12",
+      "name": "ASSET_sound_tails_eggman_character_effects"
+    },
+    {
+      "symbol": "sound_walker_character_effects!.rodata:0x80175b68",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:33",
+      "name": "ASSET_sound_walker_character_effects"
+    }
+  ]
+}

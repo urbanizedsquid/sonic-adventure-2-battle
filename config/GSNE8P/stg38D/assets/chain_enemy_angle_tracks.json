@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_motion_track_02_angle_keys!.data:0xfb9e8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_chain_enemy_motion_angle_keys_copy_1"
+    },
+    {
+      "symbol": "chain_enemy_motion_track_04_angle_keys!.data:0xfba18",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_chain_enemy_motion_angle_keys_copy_2"
+    }
+  ]
+}

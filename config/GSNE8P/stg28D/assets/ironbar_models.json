@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_1_polygons!.data:0x98a50",
+      "format": "asset:Sint16:226",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_1_vertices!.data:0x98c14",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_2_polygons!.data:0x98e18",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_2_vertices!.data:0x98ea4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_3_polygons!.data:0x99128",
+      "format": "asset:Sint16:226",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_3_vertices!.data:0x992ec",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_4_polygons!.data:0x994f0",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_4_vertices!.data:0x9957c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_5_polygons!.data:0x99820",
+      "format": "asset:Sint16:356",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_5_vertices!.data:0x99ae8",
+      "format": "asset:CnkDiffuseStream49",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_6_polygons!.data:0x99e3c",
+      "format": "asset:Sint16:356",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_6_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ironbar_models_chunk_model_6_vertices!.data:0x9a104",
+      "format": "asset:CnkDiffuseStream49",
+      "name": "ASSET_pyramid_cave_ironbar_models_chunk_model_6_vertices"
+    }
+  ]
+}

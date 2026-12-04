@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "patrolShooterAttachmentPolygonCommands!.data:0x122fb8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_patrol_shooter_attachment_polygons_polygon_stream"
+    }
+  ]
+}

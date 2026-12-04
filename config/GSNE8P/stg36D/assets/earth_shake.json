@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreTailsEarthShakeFloatValue_01!.data:0x743f0",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreTailsEarthShakeFloatValue_01"
+    },
+    {
+      "symbol": "CannonsCoreTailsEarthShakeFloatValue_02!.data:0x743f4",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreTailsEarthShakeFloatValue_02"
+    },
+    {
+      "symbol": "CannonsCoreTailsEarthShakeFloatValue_03!.data:0x743f8",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreTailsEarthShakeFloatValue_03"
+    },
+    {
+      "symbol": "stg36_earth_shake_vec_storage!.data:0x743d0",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_stg36_earth_shake_vec_storage"
+    }
+  ]
+}

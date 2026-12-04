@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_collision_shapes!.data:0x26320",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_collision_shapes"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_points!.data:0x263a0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_points"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_vectors!.data:0x26400",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_vectors"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_texcoords!.data:0x26460",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_texcoords"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_ginja_materials_01!.data:0x264f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_ginja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_ginja_materials_02!.data:0x26540",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_ginja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_byte_stream_01!.data:0x26560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_byte_stream_01"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_byte_stream_02!.data:0x26580",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_byte_stream_02"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_model_01_polygon_commands!.data:0x26638",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_vertex_commands_01!.data:0x26764",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_model_02_polygon_commands!.data:0x26928",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_vertex_commands_02!.data:0x26a94",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_model_03_polygon_commands!.data:0x26c94",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_sikake_20_21_models_vertex_commands_03!.data:0x26dcc",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_lost_colony_2p_sikake_20_21_models_vertex_commands_03"
+    }
+  ]
+}

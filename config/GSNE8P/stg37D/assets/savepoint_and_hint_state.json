@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_launcher_texture_mesh_sikake_02_128_name!.data:0xcf150",
+      "format": "asset:u8:14",
+      "name": "ASSET_cannons_core_rouge_launcher_texture_mesh_sikake_02_128_name"
+    },
+    {
+      "symbol": "cannons_core_rouge_launcher_texture_mesh_sikake_03_64_name!.data:0xcf160",
+      "format": "asset:u8:13",
+      "name": "ASSET_cannons_core_rouge_launcher_texture_mesh_sikake_03_64_name"
+    },
+    {
+      "symbol": "shared_sikake_01_texture_mesh_signed_halfwords!.data:0xcf19c",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_shared_sikake_01_texture_mesh_signed_halfwords"
+    }
+  ]
+}

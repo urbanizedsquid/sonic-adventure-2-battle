@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_model_30_polygons_02!.data:0x147aac",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_final_rush_model_30_polygons_02"
+    },
+    {
+      "symbol": "final_rush_model_30_polygons_03!.data:0x147fe8",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_final_rush_model_30_polygons_03"
+    },
+    {
+      "symbol": "final_rush_model_30_vertices_01!.data:0x147930",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_final_rush_model_30_vertices_01"
+    },
+    {
+      "symbol": "final_rush_model_30_vertices_02!.data:0x147ca4",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_final_rush_model_30_vertices_02"
+    },
+    {
+      "symbol": "final_rush_model_30_vertices_03!.data:0x14835c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_final_rush_model_30_vertices_03"
+    }
+  ]
+}

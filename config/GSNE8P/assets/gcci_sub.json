@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "gc_ci_access_state!.sdata:0x803ad758",
+      "format": "asset:Fields_R_s32_E",
+      "name": "ASSET_gc_ci_access_state"
+    }
+  ]
+}

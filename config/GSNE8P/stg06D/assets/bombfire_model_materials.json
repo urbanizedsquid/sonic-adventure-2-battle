@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x681d8",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x681d4",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x681dc",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "shared_bombfire_blend_end_color!.data:0x681c8",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_blend_end_color"
+    },
+    {
+      "symbol": "shared_bombfire_model_unsigned_words!.data:0x681c4",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_model_unsigned_words"
+    }
+  ]
+}

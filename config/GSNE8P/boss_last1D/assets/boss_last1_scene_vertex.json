@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_materials_02!.data:0xdbc14",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_boss_last1_scene_materials_02"
+    },
+    {
+      "symbol": "boss_last1_scene_materials_01!.data:0xdbbc4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_boss_last1_scene_materials_01"
+    },
+    {
+      "symbol": "boss_last1_scene_19_vertices!.data:0xdc218",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_boss_last1_scene_19_vertices"
+    },
+    {
+      "symbol": "boss_last1_scene_20_vertices!.data:0xdc4d8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_boss_last1_scene_20_vertices"
+    },
+    {
+      "symbol": "boss_last1_scene_21_vertices!.data:0xdc93c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_boss_last1_scene_21_vertices"
+    },
+    {
+      "symbol": "boss_last1_scene_mesh_sets_display_list!.data:0xdbc20",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_boss_last1_scene_mesh_sets_display_list"
+    },
+    {
+      "symbol": "boss_last1_scene_mesh_sets_display_list_01!.data:0xdbec0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_boss_last1_scene_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "boss_last1_scene_model_04_polygons!.data:0xdc138",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_boss_last1_scene_model_04_polygons"
+    },
+    {
+      "symbol": "boss_last1_scene_model_05_polygons!.data:0xdc3b8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_boss_last1_scene_model_05_polygons"
+    },
+    {
+      "symbol": "boss_last1_scene_model_06_polygons!.data:0xdc708",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_boss_last1_scene_model_06_polygons"
+    },
+    {
+      "symbol": "boss_last1_scene_uvs_06!.data:0xdb744",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_boss_last1_scene_uvs_06"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_arrays_normals_01!.data:0xdb024",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_boss_last1_scene_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_arrays_positions!.data:0xda904",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_boss_last1_scene_vertex_arrays_positions"
+    }
+  ]
+}

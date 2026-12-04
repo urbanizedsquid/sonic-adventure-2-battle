@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_pressure_switch_texture_model_signed_halfwords!.data:0x138e2c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_shared_pressure_switch_texture_model_signed_halfwords"
+    }
+  ]
+}

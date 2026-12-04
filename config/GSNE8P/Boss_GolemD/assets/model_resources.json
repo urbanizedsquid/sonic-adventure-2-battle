@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "PlatformRanges!.data:0xc6fc4",
+      "format": "asset:f32:6",
+      "name": "ASSET_PlatformRanges"
+    }
+  ]
+}

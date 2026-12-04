@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_placement_target_models_chunk_model_polygons!.data:0x83600",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_eternal_engine_placement_target_models_chunk_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_placement_target_models_chunk_model_vertices!.data:0x838a0",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_eternal_engine_placement_target_models_chunk_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_placement_target_models_signed_halfwords!.data:0x83ff4",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_eternal_engine_placement_target_models_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_placement_target_models_vertex_commands!.data:0x84204",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_eternal_engine_placement_target_models_vertex_commands"
+    }
+  ]
+}

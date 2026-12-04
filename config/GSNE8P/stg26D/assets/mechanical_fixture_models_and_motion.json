@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_mechanical_fixture_models_and_motion_chunk_object_1_model_polygons!.data:0x6e840",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_mechanical_fixture_models_and_motion_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_fixture_models_and_motion_chunk_object_1_model_vertices!.data:0x6e874",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_mechanical_fixture_models_and_motion_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_fixture_models_and_motion_chunk_object_2_model_polygons!.data:0x6e910",
+      "format": "asset:Sint16:430",
+      "name": "ASSET_egg_quarters_mechanical_fixture_models_and_motion_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_fixture_models_and_motion_chunk_object_2_model_vertices!.data:0x6ec6c",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_egg_quarters_mechanical_fixture_models_and_motion_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_fixture_models_and_motion_angle_keys!.data:0x6f480",
+      "format": "asset:NJS_MKEY_A:100",
+      "name": "ASSET_egg_quarters_mechanical_fixture_models_and_motion_angle_keys"
+    }
+  ]
+}

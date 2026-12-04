@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_mobile_land_animated_chunk_model_polygons!.data:0x22774",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_55_data_22774"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_vertex_commands_01!.data:0x227dc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_lost_colony_2p_mobile_land_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_data!.data:0x22880",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_lbl_55_data_22880"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_static_chunk_model_polygons!.data:0x22924",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_lbl_55_data_22924"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_vertex_commands_02!.data:0x22b00",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_lost_colony_2p_mobile_land_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_ninja_materials_01!.data:0x22dc4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_lost_colony_2p_mobile_land_ninja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_model_01_face_indices_01!.data:0x22e14",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_55_data_22E14"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_model_01_face_indices_02!.data:0x22e88",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_55_data_22E88"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_model_01_face_indices_03!.data:0x22e94",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_55_data_22E94"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_model_01_face_indices_04!.data:0x22eb0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_55_data_22EB0"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_texcoords_01!.data:0x22ebc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_lost_colony_2p_mobile_land_texcoords_01"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_texcoords_02!.data:0x22f74",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_lost_colony_2p_mobile_land_texcoords_02"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_texcoords_03!.data:0x22f84",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_lost_colony_2p_mobile_land_texcoords_03"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_texcoords_04!.data:0x22fac",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_lost_colony_2p_mobile_land_texcoords_04"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_points_01!.data:0x2301c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_lost_colony_2p_mobile_land_points_01"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_vectors_01!.data:0x23154",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_lost_colony_2p_mobile_land_vectors_01"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_ninja_materials_02!.data:0x232ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_mobile_land_ninja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_model_02_mesh_sets_polygon_indices!.data:0x23300",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_lost_colony_2p_mobile_land_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_texcoords_05!.data:0x23320",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_lost_colony_2p_mobile_land_texcoords_05"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_points_02!.data:0x23368",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_2p_mobile_land_points_02"
+    },
+    {
+      "symbol": "lost_colony_2p_mobile_land_vectors_02!.data:0x233c8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_lost_colony_2p_mobile_land_vectors_02"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "bigFootCatalogHitFlashSecondScale!.rodata:0x774",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_774"
+    },
+    {
+      "symbol": "bigFootCatalogHitParticleSize!.rodata:0x778",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_778"
+    }
+  ]
+}

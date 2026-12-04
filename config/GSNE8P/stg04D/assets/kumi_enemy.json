@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_signed_bytes!.data:0xd4418",
+      "format": "asset:s8",
+      "name": "ASSET_kumi_enemy_signed_bytes"
+    }
+  ]
+}

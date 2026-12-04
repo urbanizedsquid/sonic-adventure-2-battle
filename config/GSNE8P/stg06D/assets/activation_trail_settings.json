@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailTaskName!.data:0x6920c",
+      "format": "asset:u8:11",
+      "name": "ASSET_ActivationTrailTaskName"
+    }
+  ]
+}

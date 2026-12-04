@@ -1,0 +1,434 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_01!.data:0xefb0c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_02!.data:0xefb6c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_03!.data:0xefbcc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_04!.data:0xefbfc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_acceleration_step!.data:0xef9ac",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_acceleration_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_progress_threshold!.data:0xef9b0",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_progress_threshold"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_acceleration_damping!.data:0xef9b4",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_acceleration_damping"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_growth_step!.data:0xef9c8",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_growth_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_shrink_step!.data:0xef9cc",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_shrink_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_step!.data:0xef9d0",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_scale!.data:0xef9d4",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_scale"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_position_y_offset!.data:0xefadc",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_position_y_offset"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_takeoff_vertical_impulse!.data:0xefb08",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_takeoff_vertical_impulse"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_01!.data:0xef9b8",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_02!.data:0xef9bc",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_03!.data:0xef9c0",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_04!.data:0xef9c4",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_10!.data:0xefc2c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_10"
+    },
+    {
+      "symbol": "final_rush_omochao_models_10_opaque_mesh_sets_display_list!.data:0xed360",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_omochao_models_10_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_12_opaque_mesh_sets_display_list!.data:0xedc00",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_omochao_models_12_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_14_transparent_mesh_sets_display_list!.data:0xee380",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_omochao_models_14_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_15_opaque_mesh_sets_display_list!.data:0xee640",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_omochao_models_15_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_17_opaque_mesh_sets_display_list!.data:0xef3c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_omochao_models_17_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_18_opaque_mesh_sets_display_list!.data:0xef860",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_omochao_models_18_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_01!.data:0xed2fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_01"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_02!.data:0xed764",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_02"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_03!.data:0xedb94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_03"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_04!.data:0xee004",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_04"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_05!.data:0xee324",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_05"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_06!.data:0xee5dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_06"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_07!.data:0xeed84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_07"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_08!.data:0xeedd4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_final_rush_omochao_models_materials_08"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_09!.data:0xeede4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_final_rush_omochao_models_materials_09"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_10!.data:0xef360",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_10"
+    },
+    {
+      "symbol": "final_rush_omochao_models_materials_11!.data:0xef800",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_omochao_models_materials_11"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_07!.data:0xefacc",
+      "format": "asset:Sint32:2",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_07"
+    },
+    {
+      "symbol": "final_rush_omochao_models_01_vertices!.data:0xeb178",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_final_rush_omochao_models_01_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_02_vertices!.data:0xeb4d4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_final_rush_omochao_models_02_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_03_vertices!.data:0xeb82c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_final_rush_omochao_models_03_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_04_vertices!.data:0xebb88",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_final_rush_omochao_models_04_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_05_vertices!.data:0xebdc0",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_final_rush_omochao_models_05_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_06_vertices!.data:0xebfd4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_final_rush_omochao_models_06_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_07_vertices!.data:0xec580",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_final_rush_omochao_models_07_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_08_vertices!.data:0xecab0",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_final_rush_omochao_models_08_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_09_vertices!.data:0xece28",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_final_rush_omochao_models_09_vertices"
+    },
+    {
+      "symbol": "final_rush_omochao_models_11_opaque_mesh_sets_display_list!.data:0xed7c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_final_rush_omochao_models_11_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_13_opaque_mesh_sets_display_list!.data:0xee060",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_final_rush_omochao_models_13_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_16_opaque_mesh_sets_display_list!.data:0xeee00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_final_rush_omochao_models_16_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_omochao_models_16_opaque_mesh_sets_display_list_01!.data:0xeee80",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_final_rush_omochao_models_16_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "final_rush_omochao_models_16_opaque_mesh_sets_display_list_02!.data:0xeefc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_omochao_models_16_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_01_polygons!.data:0xeaffc",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_final_rush_omochao_models_model_01_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_02_polygons!.data:0xeb324",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_final_rush_omochao_models_model_02_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_03_polygons!.data:0xeb6b0",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_final_rush_omochao_models_model_03_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_04_polygons!.data:0xeb9d8",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_final_rush_omochao_models_model_04_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_05_polygons!.data:0xebd64",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_final_rush_omochao_models_model_05_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_06_polygons!.data:0xebf0c",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_final_rush_omochao_models_model_06_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_07_polygons!.data:0xec138",
+      "format": "asset:Sint16:548",
+      "name": "ASSET_final_rush_omochao_models_model_07_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_08_polygons!.data:0xec99c",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_final_rush_omochao_models_model_08_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_model_09_polygons!.data:0xecca4",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_final_rush_omochao_models_model_09_polygons"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_01!.data:0xed094",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_final_rush_omochao_models_positions_01"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_02!.data:0xed4ac",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_final_rush_omochao_models_positions_02"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_03!.data:0xed92c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_final_rush_omochao_models_positions_03"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_04!.data:0xedd4c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_final_rush_omochao_models_positions_04"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_05!.data:0xee1cc",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_final_rush_omochao_models_positions_05"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_06!.data:0xee42c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_final_rush_omochao_models_positions_06"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_07!.data:0xee70c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_final_rush_omochao_models_positions_07"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_08!.data:0xef0ec",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_final_rush_omochao_models_positions_08"
+    },
+    {
+      "symbol": "final_rush_omochao_models_positions_09!.data:0xef4cc",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_final_rush_omochao_models_positions_09"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_01!.data:0xed1e4",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_final_rush_omochao_models_uvs_01"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_02!.data:0xed62c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_final_rush_omochao_models_uvs_02"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_03!.data:0xeda7c",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_final_rush_omochao_models_uvs_03"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_04!.data:0xedecc",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_final_rush_omochao_models_uvs_04"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_05!.data:0xee2bc",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_final_rush_omochao_models_uvs_05"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_06!.data:0xee534",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_final_rush_omochao_models_uvs_06"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_07!.data:0xeeacc",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_final_rush_omochao_models_uvs_07"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_08!.data:0xef284",
+      "format": "asset:NJS_TEX:39",
+      "name": "ASSET_final_rush_omochao_models_uvs_08"
+    },
+    {
+      "symbol": "final_rush_omochao_models_uvs_09!.data:0xef6dc",
+      "format": "asset:NJS_TEX:57",
+      "name": "ASSET_final_rush_omochao_models_uvs_09"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_01!.data:0xed13c",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_final_rush_omochao_models_vectors_01"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_02!.data:0xed56c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_final_rush_omochao_models_vectors_02"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_03!.data:0xed9d4",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_final_rush_omochao_models_vectors_03"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_04!.data:0xede0c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_final_rush_omochao_models_vectors_04"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_05!.data:0xee244",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_final_rush_omochao_models_vectors_05"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_06!.data:0xee4b0",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_final_rush_omochao_models_vectors_06"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_07!.data:0xee8ec",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_final_rush_omochao_models_vectors_07"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_08!.data:0xef1b8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_final_rush_omochao_models_vectors_08"
+    },
+    {
+      "symbol": "final_rush_omochao_models_vectors_09!.data:0xef5d4",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_final_rush_omochao_models_vectors_09"
+    }
+  ]
+}

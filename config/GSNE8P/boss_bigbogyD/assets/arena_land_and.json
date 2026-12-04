@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_arena_land_and_chunk_resources_chunk_model_1_polygon_list!.data:0x3c158",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_king_boom_boo_arena_land_and_chunk_resources_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_arena_land_and_chunk_resources_chunk_model_2_polygon_list!.data:0x3c388",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_king_boom_boo_arena_land_and_chunk_resources_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_arena_land_and_chunk_resources_vertex_list_1!.data:0x3c210",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_king_boom_boo_arena_land_and_chunk_resources_vertex_list_1"
+    },
+    {
+      "symbol": "king_boom_boo_arena_land_and_chunk_resources_vertex_list_2!.data:0x3c440",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_king_boom_boo_arena_land_and_chunk_resources_vertex_list_2"
+    }
+  ]
+}

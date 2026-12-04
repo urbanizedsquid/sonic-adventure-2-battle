@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "DeathChamber2pMovableObjectCollisions!.data:0xf0f10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_DeathChamber2pMovableObjectCollisions"
+    },
+    {
+      "symbol": "death_chamber_2p_skull_and_soap_collision_collision_shapes_02!.data:0xf0fb0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_death_chamber_2p_skull_and_soap_collision_collision_shapes_02"
+    },
+    {
+      "symbol": "shared_chunk_display_collision_collision_shapes_copy!.data:0xf0fe0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_chunk_display_collision_collision_shapes_copy"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_object_meshes_vertex_list_2!.data:0x94f4c",
+      "format": "asset:Fields_R_u32_u32_A52_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_flying_dog_object_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_chunk_model_3_polygon_list!.data:0x95218",
+      "format": "asset:Sint16:35",
+      "name": "ASSET_flying_dog_object_meshes_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_chunk_model_4_polygon_list!.data:0x953dc",
+      "format": "asset:Sint16:35",
+      "name": "ASSET_flying_dog_object_meshes_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_chunk_model_5_polygon_list!.data:0x955a0",
+      "format": "asset:Sint16:35",
+      "name": "ASSET_flying_dog_object_meshes_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_chunk_model_1_polygon_list!.data:0x9481c",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_flying_dog_object_meshes_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_chunk_model_6_polygon_list!.data:0x95c20",
+      "format": "asset:Sint16:657",
+      "name": "ASSET_flying_dog_object_meshes_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_chunk_object_model_polygon_list!.data:0x94d18",
+      "format": "asset:Sint16:281",
+      "name": "ASSET_flying_dog_object_meshes_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_vertex_list_1!.data:0x9498c",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_flying_dog_object_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_vertex_list_3!.data:0x95260",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_flying_dog_object_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_vertex_list_4!.data:0x95424",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_flying_dog_object_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_vertex_list_5!.data:0x955e8",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_flying_dog_object_meshes_vertex_list_5"
+    },
+    {
+      "symbol": "flying_dog_object_meshes_vertex_list_6!.data:0x96144",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_flying_dog_object_meshes_vertex_list_6"
+    }
+  ]
+}

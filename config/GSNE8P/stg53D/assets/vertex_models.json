@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_02!.data:0xa540",
+      "format": "asset:Sint16:115",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_03!.data:0xa794",
+      "format": "asset:Sint16:91",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_07!.data:0xb6e8",
+      "format": "asset:Sint16:89",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_08!.data:0xb908",
+      "format": "asset:Sint16:127",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_02!.data:0xa628",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_03!.data:0xa84c",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_07!.data:0xb79c",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_01!.data:0x9fd4",
+      "format": "asset:Sint16:319",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_04!.data:0xa978",
+      "format": "asset:Sint16:351",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_05!.data:0xafb4",
+      "format": "asset:Sint16:249",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_polygons_06!.data:0xb434",
+      "format": "asset:Sint16:133",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_polygons_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_01!.data:0xa254",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_04!.data:0xac38",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_05!.data:0xb1a8",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_06!.data:0xb540",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_vertex_models_vertices_08!.data:0xba08",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cosmic_wall_2p_vertex_models_vertices_08"
+    }
+  ]
+}

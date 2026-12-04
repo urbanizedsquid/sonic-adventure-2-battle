@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_e_beeton_parameters!.rodata:0xf98",
+      "format": "asset:float:2",
+      "name": "ASSET_basic_test_e_beeton_parameters"
+    },
+    {
+      "symbol": "BeetonCollision!.data:0x61c54",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_BeetonCollision"
+    }
+  ]
+}

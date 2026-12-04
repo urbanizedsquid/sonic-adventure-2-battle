@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkarateAlKarateHudTextureAnimationValues!.data:0xc58",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:45",
+      "name": "ASSET_ChaostgkarateAlKarateHudTextureAnimationValues"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateHudFloatValues_01!.data:0xfdc",
+      "format": "asset:f32:5",
+      "name": "ASSET_ChaostgkarateAlKarateHudFloatValues_01"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateHudFloatValues_02!.data:0xff0",
+      "format": "asset:f32:6",
+      "name": "ASSET_ChaostgkarateAlKarateHudFloatValues_02"
+    }
+  ]
+}

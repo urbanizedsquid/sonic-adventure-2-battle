@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_sikake_01_models_sikake_01_128_name!.data:0x3dc28",
+      "format": "asset:u8:14",
+      "name": "ASSET_sand_ocean_2p_sikake_01_models_sikake_01_128_name"
+    },
+    {
+      "symbol": "sandocean_2p_bouncing_switch_halfwords!.data:0x3dc4c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_lbl_45_data_3DC4C"
+    },
+    {
+      "symbol": "sand_ocean_2p_bouncing_switch_pulsing_chunk_model_polygon_commands!.data:0x3de08",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_lbl_45_data_3DE08"
+    },
+    {
+      "symbol": "sand_ocean_2p_bouncing_switch_base_chunk_model_polygon_commands!.data:0x3e7ac",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_lbl_45_data_3E7AC"
+    },
+    {
+      "symbol": "sand_ocean_2p_sikake_01_models_vertices_01!.data:0x3dd0c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_sand_ocean_2p_sikake_01_models_vertices_01"
+    },
+    {
+      "symbol": "sand_ocean_2p_sikake_01_models_vertices_02!.data:0x3e2d8",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_sand_ocean_2p_sikake_01_models_vertices_02"
+    },
+    {
+      "symbol": "sand_ocean_2p_sikake_01_models_vertices_03!.data:0x3e96c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_sand_ocean_2p_sikake_01_models_vertices_03"
+    }
+  ]
+}

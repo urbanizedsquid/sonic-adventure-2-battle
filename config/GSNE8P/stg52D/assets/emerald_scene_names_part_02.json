@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "downtown_race_hint_box_overlay_models_chunk_models_1_polygon_stream!.data:0x18b3fc",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_lbl_52_data_18B3FC"
+    },
+    {
+      "symbol": "short_city_2p_hint_box_textures_vertex_commands!.data:0x18b95c",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_short_city_2p_hint_box_textures_vertex_commands"
+    }
+  ]
+}

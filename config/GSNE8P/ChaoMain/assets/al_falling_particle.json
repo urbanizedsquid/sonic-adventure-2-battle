@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "chao_flame_particle_angle_scale!.rodata:0x9bb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9BB8"
+    },
+    {
+      "symbol": "chao_flame_particle_initial_angle_center!.rodata:0x9bc4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9BC4"
+    },
+    {
+      "symbol": "chao_flame_particle_initial_angle_range!.rodata:0x9bbc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9BBC"
+    },
+    {
+      "symbol": "al_create_flame_particle_float_half!.rodata:0x9bc8",
+      "format": "asset:f32",
+      "name": "ASSET_al_create_flame_particle_float_half"
+    },
+    {
+      "symbol": "chaoFlameParticleRandUnitScale!.rodata:0x9bc0",
+      "format": "asset:f32",
+      "name": "ASSET_chaoFlameParticleRandUnitScale"
+    },
+    {
+      "symbol": "al_create_flame_particle_float_quarter!.rodata:0x9bcc",
+      "format": "asset:f32",
+      "name": "ASSET_al_create_flame_particle_float_quarter"
+    },
+    {
+      "symbol": "chaoFlameParticleInitialFrame!.rodata:0x9bd0",
+      "format": "asset:f32",
+      "name": "ASSET_chaoFlameParticleInitialFrame"
+    },
+    {
+      "symbol": "al_falling_particle_flame01_text!.data:0x38f520",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame01_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame02_text!.data:0x38f528",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame02_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame03_text!.data:0x38f530",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame03_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame04_text!.data:0x38f538",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame04_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame05_text!.data:0x38f540",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame05_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame06_text!.data:0x38f548",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame06_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame07_text!.data:0x38f550",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame07_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame08_text!.data:0x38f558",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame08_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame09_text!.data:0x38f560",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame09_text"
+    },
+    {
+      "symbol": "al_falling_particle_flame10_text!.data:0x38f568",
+      "format": "asset:u8:8",
+      "name": "ASSET_al_falling_particle_flame10_text"
+    }
+  ]
+}

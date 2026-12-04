@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_vectors_10_storage!.data:0xc4bcc",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_10_storage"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_vectors_11_storage!.data:0xc4efc",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_11_storage"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_vectors_12_storage!.data:0xc522c",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_12_storage"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_vectors_13_storage!.data:0xc555c",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_13_storage"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_vectors_14_storage!.data:0xc588c",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_14_storage"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_vectors_9_storage!.data:0xc489c",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_9_storage"
+    }
+  ]
+}

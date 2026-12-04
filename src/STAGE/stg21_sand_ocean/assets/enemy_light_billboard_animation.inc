@@ -1,0 +1,4 @@
+NJS_TEXANIM sand_ocean_enemy_light_and_laser_settings_texture_animation = {
+ASSET_sand_ocean_enemy_light_and_laser_settings_texture_animation
+};
+

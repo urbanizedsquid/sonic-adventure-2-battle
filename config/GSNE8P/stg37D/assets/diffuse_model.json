@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_mobile_land_animated_chunk_model_polygons!.data:0x9c9f4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_37_data_9C9F4"
+    },
+    {
+      "symbol": "cannons_core_rouge_diffuse_model_vertex_commands!.data:0x9ca5c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_rouge_diffuse_model_vertex_commands"
+    }
+  ]
+}

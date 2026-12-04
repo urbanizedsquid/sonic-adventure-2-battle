@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_geometry_materials_1!.data:0xbe0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_geometry_materials_2!.data:0xc30",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_2"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_geometry_materials_3!.data:0xc38",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_3"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_geometry_materials_4!.data:0xc40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_4"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_geometry_materials_5!.data:0xc48",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_5"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_geometry_materials_6!.data:0xc50",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_6"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_points!.data:0x2f8",
+      "format": "asset:NJS_POINT3:63",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_points"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_textures!.data:0x8e0",
+      "format": "asset:NJS_TEX:176",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_textures"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_vertices_and_materials_vectors!.data:0x5ec",
+      "format": "asset:NJS_VECTOR:63",
+      "name": "ASSET_flying_dog_opening_ginja_vertices_and_materials_vectors"
+    }
+  ]
+}

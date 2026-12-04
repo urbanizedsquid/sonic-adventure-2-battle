@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_collision_shapes!.data:0x4a44",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_float_value!.data:0x4a7c",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_float_value"
+    },
+    {
+      "symbol": "chimney_burst_start_sound_volume!.data:0x4a74",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_54_data_4A74"
+    },
+    {
+      "symbol": "chimney_burst_active_sound_volume!.data:0x4a78",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_54_data_4A78"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_07_vertices!.data:0x4324",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_07_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_08_vertices!.data:0x43d0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_08_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_09_vertices!.data:0x447c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_09_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_10_vertices!.data:0x4528",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_10_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_11_vertices!.data:0x45d4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_11_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_12_vertices!.data:0x4680",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_12_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_13_vertices!.data:0x472c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_13_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_14_vertices!.data:0x47d8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_14_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_15_vertices!.data:0x4884",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_15_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_16_vertices!.data:0x4930",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_16_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_07!.data:0x42f0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_07"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_08!.data:0x439c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_08"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_09!.data:0x4448",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_09"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_10!.data:0x44f4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_10"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_11!.data:0x45a0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_11"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_12!.data:0x464c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_12"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_13!.data:0x46f8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_13"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_14!.data:0x47a4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_14"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_15!.data:0x4850",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_15"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_16!.data:0x48fc",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_16"
+    },
+    {
+      "symbol": "chimney_burst_frame_resource_indices!.data:0x4a1c",
+      "format": "asset:s32:10",
+      "name": "ASSET_lbl_54_data_4A1C"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_01_vertices!.data:0x1f24",
+      "format": "asset:CnkDiffuseStream56",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_01_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_02_vertices!.data:0x256c",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_02_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_03_vertices!.data:0x2bd4",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_03_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_04_vertices!.data:0x323c",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_04_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_05_vertices!.data:0x38a4",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_05_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_06_vertices!.data:0x3f0c",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_06_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_01!.data:0x1ca0",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_02!.data:0x22e8",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_03!.data:0x2950",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_04!.data:0x2fb8",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_05!.data:0x3620",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_scene_polygons_06!.data:0x3c88",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_pyramid_cave_2p_chunk_scene_polygons_06"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_fog_model_points_01!.data:0x25bc",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_lost_colony_2p_fog_model_points_01"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_vectors_01!.data:0x27fc",
+      "format": "asset:NJS_VECTOR:48",
+      "name": "ASSET_lost_colony_2p_fog_model_vectors_01"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_texcoords_01!.data:0x2a3c",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_lost_colony_2p_fog_model_texcoords_01"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_01!.data:0x2bbc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_02!.data:0x2c0c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_03!.data:0x2c1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_03"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_04!.data:0x2c24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_04"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_05!.data:0x2c2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_05"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_06!.data:0x2c34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_06"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_01!.data:0x2c40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_01"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_02!.data:0x2c60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_02"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_03!.data:0x2ca0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_03"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_04!.data:0x2d00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_04"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_05!.data:0x2d60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_05"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_06!.data:0x2d80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_06"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_points_02!.data:0x2ee8",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_lost_colony_2p_fog_model_points_02"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_unsigned_words!.data:0x3188",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_lost_colony_2p_fog_model_unsigned_words"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_texcoords_02!.data:0x3268",
+      "format": "asset:NJS_TEX:84",
+      "name": "ASSET_lost_colony_2p_fog_model_texcoords_02"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_07!.data:0x33f8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_07"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_08!.data:0x3448",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_08"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_09!.data:0x3458",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_09"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ginja_materials_10!.data:0x3460",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ginja_materials_10"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_07!.data:0x3480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_07"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_08!.data:0x34e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_08"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_09!.data:0x3540",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_09"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_byte_stream_10!.data:0x35a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_2p_fog_model_byte_stream_10"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ninja_materials_01!.data:0x36a4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ninja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_mesh_sets_01_02_polygon_indices!.data:0x36b8",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_lost_colony_2p_fog_model_mesh_sets_01_02_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_points_03!.data:0x36e4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_2p_fog_model_points_03"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_vectors_02!.data:0x3744",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_lost_colony_2p_fog_model_vectors_02"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ninja_materials_02!.data:0x3804",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ninja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_mesh_sets_02_02_polygon_indices!.data:0x3818",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_lost_colony_2p_fog_model_mesh_sets_02_02_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_points_04!.data:0x3854",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_lost_colony_2p_fog_model_points_04"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_vectors_03!.data:0x3914",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_lost_colony_2p_fog_model_vectors_03"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_ninja_materials_03!.data:0x3a34",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_fog_model_ninja_materials_03"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_mesh_sets_03_polygon_indices!.data:0x3a48",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_lost_colony_2p_fog_model_mesh_sets_03_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_points_05!.data:0x3a88",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_2p_fog_model_points_05"
+    },
+    {
+      "symbol": "lost_colony_2p_fog_model_vectors_04!.data:0x3ae8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_lost_colony_2p_fog_model_vectors_04"
+    }
+  ]
+}

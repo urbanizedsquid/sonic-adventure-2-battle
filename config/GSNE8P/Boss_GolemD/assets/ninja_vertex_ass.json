@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_materials_1!.data:0xbc324",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_materials_2!.data:0xbc374",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_materials_2"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_materials_3!.data:0xbc37c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_materials_3"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_materials_4!.data:0xbc38c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_materials_4"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_materials_5!.data:0xbc394",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_materials_5"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_materials_6!.data:0xbc39c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_materials_6"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_points!.data:0xba2ac",
+      "format": "asset:NJS_POINT3:352",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_points"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_textures!.data:0xbb8ac",
+      "format": "asset:NJS_TEX:654",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_textures"
+    },
+    {
+      "symbol": "egg_golem_render_objects_geometry_object_1_model_vertex_arrays_2_components!.data:0xbb32c",
+      "format": "asset:Uint32:352",
+      "name": "ASSET_egg_golem_render_objects_geometry_object_1_model_vertex_arrays_2_components"
+    }
+  ]
+}

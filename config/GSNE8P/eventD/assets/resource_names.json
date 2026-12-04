@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "event_resource_names_singlemodeleffectexec_name!.data:0x156c",
+      "format": "asset:u8:22",
+      "name": "ASSET_event_resource_names_singlemodeleffectexec_name"
+    },
+    {
+      "symbol": "event_resource_names_texture_names_texture_name!.data:0x197c",
+      "format": "asset:u8:29",
+      "name": "ASSET_event_resource_names_texture_names_texture_name"
+    },
+    {
+      "symbol": "event_resource_names_01_model_polygons!.data:0x1588",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_event_resource_names_01_model_polygons"
+    },
+    {
+      "symbol": "event_resource_names_02_model_polygons!.data:0x17ac",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_event_resource_names_02_model_polygons"
+    },
+    {
+      "symbol": "event_resource_names_02_model_vertices!.data:0x17d8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_event_resource_names_02_model_vertices"
+    },
+    {
+      "symbol": "event_resource_names_03_model_polygons!.data:0x1894",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_event_resource_names_03_model_polygons"
+    },
+    {
+      "symbol": "event_resource_names_03_model_vertices!.data:0x18c0",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_event_resource_names_03_model_vertices"
+    },
+    {
+      "symbol": "event_resource_names_01_model_vertices!.data:0x1630",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_event_resource_names_01_model_vertices"
+    }
+  ]
+}

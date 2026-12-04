@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "spr_colli_info!.data:0xc0694",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_spr_colli_info"
+    },
+    {
+      "symbol": "spr_colli_info_b!.data:0xc06c4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_spr_colli_info_b"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_1_1_display_list!.data:0xbf000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_1_2_display_list!.data:0xbf040",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_2_1_display_list!.data:0xbf400",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_5_1_display_list!.data:0xc01a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_6_1_display_list!.data:0xc0580",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_3_1_display_list!.data:0xbf8a0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_4_1_display_list!.data:0xbfd60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_4_2_display_list!.data:0xbfda0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_1_polygons!.data:0xbe064",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_1_vertices!.data:0xbe1b8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_2_polygons!.data:0xbe3ac",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_2_vertices!.data:0xbe49c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_3_polygons!.data:0xbe678",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_3_vertices!.data:0xbe824",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_4_polygons!.data:0xbea30",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_chunk_model_4_vertices!.data:0xbeb20",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components!.data:0xbecfc",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components!.data:0xbedc8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components!.data:0xbee94",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_1_1_materials!.data:0xbef8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_1_2_materials!.data:0xbefdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components!.data:0xbf15c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components!.data:0xbf21c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components!.data:0xbf2dc",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_2_1_materials!.data:0xbf39c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_vertex_arrays_1_1_components!.data:0xbf50c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_vertex_arrays_1_1_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_vertex_arrays_1_2_components!.data:0xbf5e4",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_vertex_arrays_1_2_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_vertex_arrays_1_3_components!.data:0xbf6bc",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_vertex_arrays_1_3_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_3_1_materials!.data:0xbf83c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components!.data:0xbfa14",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components!.data:0xbfaec",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components!.data:0xbfbc4",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_4_1_materials!.data:0xbfcf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_4_2_materials!.data:0xbfd44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_4_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components!.data:0xbfefc",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components!.data:0xbffbc",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components!.data:0xc007c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_5_1_materials!.data:0xc013c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_vertex_arrays_2_1_components!.data:0xc02ac",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_vertex_arrays_2_1_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_vertex_arrays_2_2_components!.data:0xc0354",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_vertex_arrays_2_3_components!.data:0xc03fc",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_vertex_arrays_2_3_components"
+    },
+    {
+      "symbol": "eternal_engine_ginja_scene_assets_geometry_meshes_6_1_materials!.data:0xc052c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_ginja_scene_assets_geometry_meshes_6_1_materials"
+    }
+  ]
+}

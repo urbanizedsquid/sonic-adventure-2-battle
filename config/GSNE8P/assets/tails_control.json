@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "tailsAccelerationPitchFactor!.sdata:0x803ad518",
+      "format": "asset:s32",
+      "name": "ASSET_tailsAccelerationPitchFactor"
+    },
+    {
+      "symbol": "tailsActions!.data:0x801c2c70",
+      "format": "asset:Fields_R_u16_u16_u16_s16_f32_f32_E:118",
+      "name": "ASSET_tailsActions"
+    },
+    {
+      "symbol": "tailsLateralSpeedRollFactor!.sdata:0x803ad520",
+      "format": "asset:s32",
+      "name": "ASSET_tailsLateralSpeedRollFactor"
+    },
+    {
+      "symbol": "tailsPosePitchMaxStep!.sdata:0x803ad51c",
+      "format": "asset:s32",
+      "name": "ASSET_tailsPosePitchMaxStep"
+    },
+    {
+      "symbol": "tailsPoseRollMaxStep!.sdata:0x803ad524",
+      "format": "asset:s32",
+      "name": "ASSET_tailsPoseRollMaxStep"
+    },
+    {
+      "symbol": "tailsRandomTailSpeedMinimum!.sdata:0x803ad528",
+      "format": "asset:s32",
+      "name": "ASSET_tailsRandomTailSpeedMinimum"
+    },
+    {
+      "symbol": "tailsRandomTailSpeedRange!.sdata:0x803ad52c",
+      "format": "asset:s32",
+      "name": "ASSET_tailsRandomTailSpeedRange"
+    },
+    {
+      "symbol": "tails_create_collision_shapes!.data:0x801c33d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_tails_create_collision_shapes"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "KumiEnemyObject03Child3PolygonList!.data:0x88258",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_3"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child3VertexCommands!.data:0x88314",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_object_meshes_motion_node_3_rotation_keys!.data:0x8938c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_object_meshes_motion_node_3_rotation_keys"
+    },
+    {
+      "symbol": "weapons_bed_2p_object_meshes_motion_node_6_position_keys!.data:0x893bc",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_weapons_bed_2p_object_meshes_motion_node_6_position_keys"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child6PolygonList!.data:0x87400",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_1"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child5PolygonList!.data:0x87b28",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_2"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child2PolygonList!.data:0x88448",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_4"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child1PolygonList!.data:0x8890c",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_5"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child6VertexCommands!.data:0x876dc",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child5VertexCommands!.data:0x87e4c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child2VertexCommands!.data:0x88670",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_4"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child1VertexCommands!.data:0x88db8",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_5"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_emitter_assets_material_uv_animation!.data:0x113690",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_shared_ground_enemy_emitter_assets_material_uv_animation"
+    },
+    {
+      "symbol": "shared_ground_enemy_emitter_assets_signed_halfwords!.data:0x11377c",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_shared_ground_enemy_emitter_assets_signed_halfwords"
+    },
+    {
+      "symbol": "shared_ground_enemy_emitter_assets_vertex_commands!.data:0x1138dc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ground_enemy_emitter_assets_vertex_commands"
+    }
+  ]
+}

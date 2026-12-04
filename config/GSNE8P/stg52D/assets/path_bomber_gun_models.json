@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_path_bomber_gun_models_angle_keys!.data:0x1d6c0c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_short_city_2p_path_bomber_gun_models_angle_keys"
+    },
+    {
+      "symbol": "short_city_2p_path_bomber_gun_models_vector_keys!.data:0x1d6c3c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_short_city_2p_path_bomber_gun_models_vector_keys"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0x1d60c0",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0x1d69e4",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0x1d51a0",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0x1d58c8",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0x1d5bfc",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "short_city_2p_path_bomber_gun_models_01_vertices!.data:0x1d547c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_short_city_2p_path_bomber_gun_models_01_vertices"
+    },
+    {
+      "symbol": "short_city_2p_path_bomber_gun_models_02_vertices!.data:0x1d5a20",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_city_2p_path_bomber_gun_models_02_vertices"
+    },
+    {
+      "symbol": "short_city_2p_path_bomber_gun_models_03_vertices!.data:0x1d5e24",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_short_city_2p_path_bomber_gun_models_03_vertices"
+    },
+    {
+      "symbol": "short_city_2p_path_bomber_gun_models_04_vertices!.data:0x1d64f0",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_short_city_2p_path_bomber_gun_models_04_vertices"
+    },
+    {
+      "symbol": "short_city_2p_path_bomber_gun_models_05_vertices!.data:0x1d6aa0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_short_city_2p_path_bomber_gun_models_05_vertices"
+    }
+  ]
+}

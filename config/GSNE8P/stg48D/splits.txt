@@ -1,0 +1,880 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg48_hiddenbase_2p/stage_render_resources_with_file_state.c:
+	.text       start:0x0001DFC0 end:0x0001E9C4
+	.rodata     start:0x00000AB0 end:0x00000AD0
+	.bss        start:0x00000488 end:0x0000048C align:8
+
+
+OBJECT/stg48D/data/falling_placement_secondary_assets.c:
+	.data       start:0x00002140 end:0x0000243C align:32
+	.data       start:0x0000243C end:0x00002440 align:1 skip
+
+OBJECT/stg48D/data/breakable_wall_models_and_debris.c:
+	.data       start:0x00002440 end:0x0000A248
+
+OBJECT/stg48D/data/stage_prop_flare_and_fence_assets.c:
+	.data       start:0x0000A248 end:0x00010434 align:8
+
+
+
+
+OBJECT/stg48D/data/rotating_and_tilting_platform_models.c:
+	.data       start:0x00057A20 end:0x00057C84 align:32
+
+OBJECT/stg48D/data/koteidai_models_and_textures.c:
+	.data       start:0x00057CA0 end:0x000598C4 align:32
+
+
+
+
+
+
+OBJECT/stg48D/native_neighbors/breakable_prop_and_scene_objects.c:
+	.data       start:0x00064760 end:0x00066860 align:32
+
+OBJECT/stg48D/data/explosion_and_player_motion_resources.c:
+	.data       start:0x00066860 end:0x0006B818
+
+
+
+
+
+OBJECT/stg48D/data/crash_flame_and_flash_effect_resources.c:
+	.data       start:0x001000E8 end:0x00100308 align:8
+
+
+OBJECT/stg48D/data/huditem_icon_task.c:
+	.data       start:0x00100308 end:0x00100543
+	.data       start:0x00100543 end:0x00100548 align:1 skip
+
+
+
+STAGE/stg48_hiddenbase_2p/modmod.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+	.data       start:0x00000000 end:0x00000554 align:8
+
+STAGE/stg48_hiddenbase_2p/global_light_volume.c:
+	.text       start:0x00000160 end:0x000004AC
+	.data       start:0x00000558 end:0x00000641 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+
+STAGE/stg48_hiddenbase_2p/iron_container_direct.c:
+	.text       start:0x000004AC end:0x00000EBC
+	.rodata     start:0x00000008 end:0x00000050
+	.data       start:0x00000660 end:0x00001308 align:32
+
+STAGE/stg48_hidden_base_2p/o_contwood.c:
+	.text       start:0x00000EC4 end:0x00001A28
+	.rodata     start:0x00000050 end:0x000000A8
+
+common/falling_placement_secondary.c:
+	.text       start:0x00001A28 end:0x00001D60
+	.text       start:0x00001D60 end:0x00001DCC
+	.rodata     start:0x000000A8 end:0x000000CC
+
+
+
+STAGE/stg48_hiddenbase_2p/stacked_layer_children.c:
+	.text       start:0x00003DF4 end:0x000042E0
+
+
+
+common/collision_mode_callbacks.c:
+	.text       start:0x00001DCC end:0x00002584
+	.rodata     start:0x000000D0 end:0x000000E4
+
+STAGE/stg48_hiddenbase_2p/breakable_wall.c:
+	.text       start:0x00002584 end:0x00003060
+	.text       start:0x00003060 end:0x00003064
+	.rodata     start:0x000000E8 end:0x000000F8
+
+
+OBJECT/stg48D/data/stacked_motion_constants32.c:
+	.rodata     start:0x00000108 end:0x00000110
+
+
+
+
+STAGE/stg48_hiddenbase_2p/stacked_layer_root_callbacks.c:
+	.text       start:0x00003064 end:0x00003444
+	.rodata     start:0x000000F8 end:0x00000108
+
+
+STAGE/stg48_hiddenbase_2p/stacked_layer_init_child.c:
+	.text       start:0x00003444 end:0x00003DF4
+	.rodata     start:0x00000110 end:0x00000160
+
+
+
+
+
+STAGE/stg48_hidden_base_2p/placement_target_actor.c:
+	.text       start:0x000042E0 end:0x00004D60
+	.rodata     start:0x00000160 end:0x00000180
+	.bss        start:0x00000008 end:0x0000000C align:8
+
+STAGE/stg48_hiddenbase_2p/fence.c:
+	.text       start:0x00004D60 end:0x00005160
+	.rodata     start:0x00000180 end:0x000001A0
+
+STAGE/stg48_hiddenbase_2p/corner_initializer.c:
+	.text       start:0x00005160 end:0x000052A8
+
+
+
+STAGE/stg48_hidden_base_2p/o_hashira.c:
+	.text       start:0x000052A8 end:0x0000564C
+	.rodata     start:0x000001A0 end:0x000001B0 align:8
+
+
+
+STAGE/stg48_hiddenbase_2p/hashira_condition.c:
+	.text       start:0x0000564C end:0x000062BC
+	.rodata     start:0x000001B0 end:0x000001EC
+
+
+
+
+
+
+STAGE/stg48_hidden_base_2p/o_hata2.c:
+	.text       start:0x000062BC end:0x0000639C
+	.text       start:0x0000639C end:0x000065D8
+	.rodata     start:0x000001F0 end:0x00000204
+
+
+
+
+
+STAGE/stg48_hidden_base_2p/o_hata.c:
+	.text       start:0x000065D8 end:0x000066B8
+	.text       start:0x000066B8 end:0x0000688C
+	.rodata     start:0x00000208 end:0x00000220
+
+
+
+
+STAGE/stg48_hiddenbase_2p/tilting_platform.c:
+	.text       start:0x0000688C end:0x000070F4
+	.text       start:0x000070F4 end:0x000071B8
+	.rodata     start:0x00000220 end:0x00000254
+
+
+STAGE/stg48/koteidai.c:
+	.text       start:0x000071B8 end:0x0000758C
+	.rodata     start:0x00000258 end:0x00000260
+
+
+STAGE/stg48_hidden_base_2p/display_task_lifecycle.c:
+	.text       start:0x0000758C end:0x00007714
+	.rodata     start:0x00000260 end:0x00000270
+
+
+STAGE/stg48/planar_offset.c:
+	.text       start:0x00007714 end:0x00007780
+
+STAGE/stg48_hiddenbase_2p/scaled_model_draw.c:
+	.text       start:0x00007780 end:0x00007B44
+
+STAGE/stg48_hiddenbase_2p/tint_vertices.c:
+	.text       start:0x00007B44 end:0x00007BD0
+
+STAGE/stg48/oil.c:
+	.text       start:0x00007BD0 end:0x00007F34
+	.rodata     start:0x00000270 end:0x0000028C
+
+common/pillar.c:
+	.text       start:0x00007F34 end:0x00008148
+	.rodata     start:0x00000290 end:0x00000294
+
+STAGE/stg48_hidden_base_2p/o_staff.c:
+	.text       start:0x00008148 end:0x000088A4
+	.rodata     start:0x00000298 end:0x000002DC
+	.data       start:0x0005CD40 end:0x0006475C
+
+
+STAGE/stg48_hiddenbase_2p/breakable_prop.c:
+	.text       start:0x000088A4 end:0x000089A0
+	.text       start:0x000089A0 end:0x00008CB8
+	.rodata     start:0x000002E0 end:0x000002F0
+
+
+
+STAGE/stg48_hiddenbase_2p/ugokidai.c:
+	.text       start:0x00008CB8 end:0x0000928C
+	.rodata     start:0x000002F0 end:0x00000300
+
+
+STAGE/stg48_hidden_base_2p/scaled_variant_chunk.c:
+	.text       start:0x0000928C end:0x00009414
+	.rodata     start:0x00000300 end:0x00000304
+
+STAGE/stg48_hiddenbase_2p/player_motion_shutdown.c:
+	.text       start:0x00009414 end:0x000095EC
+
+common/opaque_explosion.c:
+	.text       start:0x000095EC end:0x00009B7C
+	.rodata     start:0x00000358 end:0x00000378
+
+STAGE/stg48_hidden_base_2p/prolog.c:
+	.text       start:0x00009B7C end:0x0000A0DC
+	.text       start:0x0000A0DC end:0x0000A620
+	.rodata     start:0x00000378 end:0x000003C8
+	.data       start:0x0006B820 end:0x0007E6E4 align:32
+	.bss        start:0x00000010 end:0x00000014 align:8
+
+
+
+STAGE/stg48_hiddenbase_2p/bg_exec2.c:
+	.text       start:0x0000A620 end:0x0000A628
+
+STAGE/stg48_hidden_base_2p/bg_exec2_disp_sort.c:
+	.text       start:0x0000A628 end:0x0000A764
+	.rodata     start:0x000003C8 end:0x000003D8
+
+STAGE/stg48_hidden_base_2p/contact_resolve_ceiling.c:
+	.text       start:0x0000AAE4 end:0x0000EC20
+	.text       start:0x0000EC20 end:0x0000ECAC
+	.rodata     start:0x000003D8 end:0x000004DC
+
+STAGE/stg48_hiddenbase_2p/region_query.c:
+	.text       start:0x0000ECAC end:0x0000EDD8
+	.rodata     start:0x000004E0 end:0x000004EC
+	.bss        start:0x00000420 end:0x00000424 align:8
+
+common/blended_radius_chunk.c:
+	.text       start:0x0000EDD8 end:0x0000EEA0
+	.rodata     start:0x000004F0 end:0x000004F4
+
+STAGE/stg48_hidden_base_2p/ef_crash3d.c:
+	.text       start:0x0000EEA0 end:0x00010DDC
+	.rodata     start:0x000004F8 end:0x0000055C
+	.data       start:0x001000A0 end:0x001000E8
+	.bss        start:0x00000430 end:0x00000438 align:8
+
+common/falling_particle.c:
+	.text       start:0x00010DDC end:0x00011038
+	.rodata     start:0x00000560 end:0x00000588
+
+common/flash_effect.c:
+	.text       start:0x00011038 end:0x00011694
+	.rodata     start:0x00000588 end:0x000005C0
+
+common/item_icons.c:
+	.text       start:0x00011694 end:0x00012108
+	.rodata     start:0x000005C0 end:0x00000608
+
+STAGE/stg48_hidden_base_2p/spark_particle.c:
+	.text       start:0x00012108 end:0x00012414
+	.rodata     start:0x00000608 end:0x00000630
+	.data       start:0x00100548 end:0x001005D8 align:8
+
+STAGE/stg48_hidden_base_2p/fog_gc_manager_free.c:
+	.text       start:0x00012414 end:0x0001249C
+	.rodata     start:0x00000630 end:0x00000638
+	.bss        start:0x00000438 end:0x0000043C align:8
+
+common/lens_flare.c:
+	.text       start:0x0001249C end:0x00012D2C
+	.rodata     start:0x00000638 end:0x0000067C
+
+STAGE/stg48_hiddenbase_2p/ring_seed_effect.c:
+	.text       start:0x00012D2C end:0x000133D4
+	.rodata     start:0x00000680 end:0x0000069C
+	.bss        start:0x00000440 end:0x00000448 align:8
+
+STAGE/stg48_hiddenbase_2p/smoke_particle.c:
+	.text       start:0x000133D4 end:0x000142F8
+	.rodata     start:0x000006A0 end:0x00000708
+	.data       start:0x00100888 end:0x00100A88
+
+OBJECT/stg48D/data/ring_group_textures.c:
+	.data       start:0x00100A88 end:0x00100B30
+
+
+
+
+OBJECT/stg48D/data/six_point_texture_list.c:
+	.data       start:0x00100EE0 end:0x00101170 align:8
+
+
+OBJECT/stg48D/data/mobile_land_geometry_and_materials.c:
+	.data       start:0x00102AB0 end:0x001037E8
+	.data       start:0x001037E8 end:0x00103800 align:1 skip
+
+
+
+common/collision_volume.c:
+	.text       start:0x000142F8 end:0x0001469C
+	.rodata     start:0x00000708 end:0x00000710
+
+STAGE/stg48_hidden_base_2p/sine_particle.c:
+	.text       start:0x0001469C end:0x00014D04
+	.rodata     start:0x00000710 end:0x00000744
+	.data       start:0x00100B30 end:0x00100BA0 align:8
+
+STAGE/stg48_hidden_base_2p/drift_particle.c:
+	.text       start:0x00014D04 end:0x000154D4
+	.rodata     start:0x00000748 end:0x00000784
+	.data       start:0x00100BA0 end:0x00100CF8 align:8
+
+STAGE/stg48_hidden_base_2p/stage_volume_create.c:
+	.text       start:0x000154D4 end:0x00015754
+	.text       start:0x00015754 end:0x0001616C
+	.data       start:0x00100CF8 end:0x00100EDC align:8
+	.data       start:0x00100EDC end:0x00100EE0 align:1 skip
+	.rodata     start:0x00000788 end:0x000007C8
+
+
+common/randomized_particle.c:
+	.text       start:0x0001616C end:0x00016590
+	.rodata     start:0x000007C8 end:0x000007F4
+
+STAGE/stg48_hiddenbase_2p/six_point_particle.c:
+	.text       start:0x00016590 end:0x00016D98
+	.rodata     start:0x000007F8 end:0x0000081C
+	.bss        start:0x00000448 end:0x00000454 align:8
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00016D98 end:0x00016F54
+	.rodata     start:0x00000820 end:0x00000848
+
+OBJECT/wphole.c:
+	.text       start:0x00016F54 end:0x00017F94
+	.rodata     start:0x00000848 end:0x00000898
+
+
+
+STAGE/stg48_hiddenbase_2p/speed_booster.c:
+	.text       start:0x00017F94 end:0x00018954
+	.rodata     start:0x00000898 end:0x000008D8
+	.bss        start:0x00000458 end:0x0000045C align:8
+
+
+common/mobile_land_repeat.c:
+	.text       start:0x00018954 end:0x00018DD8
+	.rodata     start:0x000008D8 end:0x000008F4
+
+
+common/model_box_helpers.c:
+	.text       start:0x00018DD8 end:0x00018FD4
+
+STAGE/stg48_hiddenbase_2p/bunchin.c:
+	.text       start:0x00018FD4 end:0x0001A430
+	.rodata     start:0x000008F8 end:0x0000093C
+	.bss        start:0x00000460 end:0x00000464 align:8
+	.data       start:0x00103800 end:0x00104B94 align:32
+
+STAGE/stg48_hiddenbase_2p/chao_key.c:
+	.text       start:0x0001A430 end:0x0001AEF0
+	.rodata     start:0x00000940 end:0x0000098C
+	.bss        start:0x00000468 end:0x0000046C align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001AEF0 end:0x0001B2A4
+	.rodata     start:0x00000990 end:0x000009B0
+
+STAGE/stg48_hiddenbase_2p/falling_reward_box.c:
+	.text       start:0x0001B2A4 end:0x0001BB28
+	.text       start:0x0001BB28 end:0x0001BC14
+	.rodata     start:0x000009B0 end:0x000009F8
+	.bss        start:0x00000470 end:0x00000474 align:8
+
+STAGE/stg48_hidden_base_2p/iron_container.c:
+	.text       start:0x0001BC14 end:0x0001C82C
+	.rodata     start:0x000009F8 end:0x00000A40
+	.bss        start:0x00000478 end:0x0000047C align:8
+
+STAGE/stg48_hidden_base_2p/wood_container.c:
+	.text       start:0x0001C82C end:0x0001D670
+	.rodata     start:0x00000A40 end:0x00000A94
+	.bss        start:0x00000480 end:0x00000484 align:8
+
+common/ring_placement.c:
+	.text       start:0x0001D670 end:0x0001DFC0
+	.rodata     start:0x00000A98 end:0x00000AAC
+
+
+STAGE/stg48_hidden_base_2p/placement_target.c:
+	.text       start:0x0001E9C4 end:0x0001F3E8
+	.rodata     start:0x00000AD0 end:0x00000AF0
+	.bss        start:0x00000490 end:0x00000AD8 align:8
+
+stg48D/assets/capture_registry_storage.c:
+	.bss        start:0x00000018 end:0x00000420 align:8
+
+
+
+
+STAGE/stg48_hiddenbase_2p/particle_emitter.c:
+	.text       start:0x0001F3E8 end:0x0001FDBC
+	.rodata     start:0x00000AF0 end:0x00000B20
+	.data       start:0x00109448 end:0x001094C4
+
+OBJECT/stg48D/data/hidden_base_2p_ninja_vertex.c:
+	.data       start:0x001094C8 end:0x0010FBA8 align:8
+
+OBJECT/stg48D/data/rotating_platform_collision_shapes.c:
+	.data       start:0x001123F0 end:0x001124D4
+	.data       start:0x001124D4 end:0x001124E0 align:1 skip
+
+
+OBJECT/stg48D/native_neighbors/proximity_reward_and_monitor_resources.c:
+	.data       start:0x001124E0 end:0x00113F30 align:32
+
+
+STAGE/stg48_hiddenbase_2p/emerald.c:
+	.text       start:0x0001FDBC end:0x0002296C
+	.rodata     start:0x00000B20 end:0x00000B70
+	.bss        start:0x00000AD8 end:0x00000ADC align:8
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x0002296C end:0x00022BCC
+	.rodata     start:0x00000B70 end:0x00000B78
+
+STAGE/stg48_hiddenbase_2p/goal_ring_task.c:
+	.text       start:0x00022BCC end:0x00022BD0
+
+STAGE/stg48_hiddenbase_2p/goal_ring.c:
+	.text       start:0x00022BD0 end:0x00023EE8
+	.rodata     start:0x00000B78 end:0x00000BD0
+	.bss        start:0x00000AE0 end:0x00000AE4 align:8
+
+STAGE/stg48_hiddenbase_2p/hint_box.c:
+	.text       start:0x00023EE8 end:0x00024908
+	.rodata     start:0x00000BD0 end:0x00000BFC
+	.bss        start:0x00000AE8 end:0x00000AEC align:8
+
+STAGE/stg48_hiddenbase_2p/rotating_platform_with_runtime_state.c:
+	.text       start:0x00024908 end:0x00025474
+	.rodata     start:0x00000C00 end:0x00000C28
+	.bss        start:0x00000AF0 end:0x00000AF4 align:8
+
+STAGE/shared/item_growth/ground_item_controller.c:
+	.text       start:0x00025474 end:0x0002661C
+	.rodata     start:0x00000C28 end:0x00000C60
+	.bss        start:0x00000AF8 end:0x00000AFC align:8
+
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x0002661C end:0x00027198
+	.text       start:0x00027198 end:0x000272C4
+	.data       start:0x00113F30 end:0x00113F58
+	.rodata     start:0x00000C60 end:0x00000C9C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x000272C4 end:0x00027F94
+	.data       start:0x00113F58 end:0x001148B0
+	.rodata     start:0x00000CA0 end:0x00000CE4
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x00027F94 end:0x00028948
+	.rodata     start:0x00000CE8 end:0x00000D34
+
+common/triggered_solid_motion.c:
+	.text       start:0x00028948 end:0x00029364
+	.rodata     start:0x00000D38 end:0x00000D6C
+
+stg48D/conditional_item.c:
+	.text       start:0x00029364 end:0x0002957C
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002957C end:0x0002A4F0
+	.rodata     start:0x00000D70 end:0x00000DA0
+
+common/conditional_spring.c:
+	.text       start:0x0002A4F0 end:0x0002A824
+
+STAGE/stg48_hiddenbase_2p/kd_warp_hole.c:
+	.text       start:0x0002A824 end:0x0002BA40
+	.rodata     start:0x00000DA0 end:0x00000DC8
+
+STAGE/stg48_hidden_base_2p/stage_interaction.c:
+	.text       start:0x0002BA40 end:0x0002C4A4
+	.rodata     start:0x00000DC8 end:0x00000DF8
+	.data       start:0x001159A0 end:0x001177C8 align:32
+
+STAGE/stg48_hiddenbase_2p/upgrade_item.c:
+	.text       start:0x0002C4A4 end:0x0002E5F4
+	.rodata     start:0x00000DF8 end:0x00000E68
+	.bss        start:0x00000B00 end:0x00000B08 align:8
+	.data       start:0x001177C8 end:0x0012D3B8 align:8
+
+STAGE/stg48_hidden_base_2p/omochao_fallback_dialogue.c:
+	.text       start:0x0002EBBC end:0x00032FC8
+	.rodata     start:0x00000E68 end:0x00000F4C
+	.data       start:0x0012D3C0 end:0x0013223C align:32
+
+
+STAGE/stg48_hiddenbase_2p/fragment_collapse.c:
+	.data       start:0x00133580 end:0x001346E0 align:32
+	.text       start:0x00032FC8 end:0x00033A94
+	.rodata     start:0x00000F50 end:0x00000F98
+	.bss        start:0x00000B18 end:0x00000B20 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00033AF0 end:0x00035DAC
+	.rodata     start:0x00000F98 end:0x00001030
+	.data       start:0x001346E0 end:0x00135F60
+	.bss        start:0x00000B20 end:0x00000B30
+
+OBJECT/stg48D/data/savepoint_hint_and_pickup_state.c:
+	.bss        start:0x00000B30 end:0x00000B48
+
+OBJECT/stg48D/data/hidden_base_2p_launcher_and.c:
+	.data       start:0x00135F60 end:0x00139B88 align:32
+
+
+STAGE/stg48_hidden_base_2p/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00035DAC end:0x00037A10
+	.rodata     start:0x00001030 end:0x000010C8
+	.data       start:0x00139B88 end:0x00139C2C
+
+
+
+OBJECT/shared/switch_movable/switch_movable.c:
+	.text       start:0x00037A10 end:0x000396C0
+	.rodata     start:0x000010C8 end:0x00001158
+
+STAGE/stg48_hidden_base_2p/savepoint.c:
+	.text       start:0x000396C0 end:0x0003A750
+	.rodata     start:0x00001158 end:0x0000118C
+	.data       start:0x0013CBC0 end:0x0013EF1C align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0003ADB4 end:0x0003C260
+	.rodata     start:0x00001190 end:0x000011E0
+
+common/qfabsf.c:
+	.text       start:0x0003C260 end:0x0003C280
+
+common/movable_object.c:
+	.text       start:0x0003C280 end:0x0003CAB8
+	.rodata     start:0x000011E0 end:0x00001214
+
+stg48D/soap_switch.c:
+	.text       start:0x0003CAB8 end:0x0003CCA4
+
+common/falling_placement.c:
+	.text       start:0x0003CCA4 end:0x0003CFDC
+	.rodata     start:0x00001218 end:0x0000123C
+
+
+STAGE/stg48_hiddenbase_2p/chunk_model_display.c:
+	.text       start:0x0003CFDC end:0x0003D048
+
+OBJECT/o_spring.c:
+	.text       start:0x0003D048 end:0x0003E16C
+	.rodata     start:0x00001240 end:0x0000129C
+	.bss        start:0x00000B48 end:0x00000B4C
+
+STAGE/stg48_hiddenbase_2p/smoke_effect.c:
+	.text       start:0x0003E16C end:0x000400C8
+	.rodata     start:0x000012A0 end:0x0000131C
+	.data       start:0x00145498 end:0x001456A8 align:8
+
+STAGE/stg48_hiddenbase_2p/bouncing_switch_dispatch.c:
+	.text       start:0x0004015C end:0x000401D4
+
+common/pressure_switch.c:
+	.text       start:0x000401D4 end:0x00040220
+	.text       start:0x00040220 end:0x0004190C
+	.rodata     start:0x00001320 end:0x000013A4
+
+
+STAGE/stg48_hiddenbase_2p/spring_player_platform.c:
+	.text       start:0x0004190C end:0x00042E54
+	.rodata     start:0x000013A8 end:0x00001408
+	.bss        start:0x00000B50 end:0x00000B54 align:8
+	.data       start:0x00146700 end:0x001483EC align:32
+
+common/streak.c:
+	.text       start:0x00042E54 end:0x00043408
+	.rodata     start:0x00001408 end:0x00001430
+
+
+STAGE/stg48_hiddenbase_2p/enemy_bomb.c:
+	.text       start:0x00043408 end:0x00044E84
+	.rodata     start:0x00001430 end:0x000014C4
+	.bss        start:0x00000B58 end:0x00000B5C align:8
+
+STAGE/stg48_hiddenbase_2p/enemy_bullet.c:
+	.text       start:0x00044E84 end:0x00045BEC
+	.rodata     start:0x000014C8 end:0x00001510
+	.bss        start:0x00000B60 end:0x00000B64 align:8
+
+
+STAGE/stg48_hiddenbase_2p/fade_sprite_with_queue.c:
+	.text       start:0x00045BEC end:0x000461FC
+	.rodata     start:0x00001510 end:0x000015A4
+	.bss        start:0x00000B68 end:0x00002B70 align:8
+
+common/enemy_light/enemy_light_with_texture_task.c:
+	.text       start:0x000461FC end:0x00046358
+	.bss        start:0x00002B70 end:0x00002B74
+
+STAGE/stg48_hidden_base_2p/timed_burst_with_spawn.c:
+	.text       start:0x00046358 end:0x0004779C
+	.text       start:0x0004779C end:0x000478C8
+	.rodata     start:0x000015A8 end:0x00001664
+	.data       start:0x0014B618 end:0x0014B658 align:8
+	.bss        start:0x00002B78 end:0x00002B7C
+
+
+
+STAGE/stg48_hidden_base_2p/animated_enemy.c:
+	.text       start:0x000478C8 end:0x00047904
+	.text       start:0x00047904 end:0x000486E4
+	.rodata     start:0x00001668 end:0x000016B0
+	.data       start:0x0014B658 end:0x0014D55C align:8
+	.bss        start:0x00002B80 end:0x00002B84
+
+
+
+
+STAGE/stg48_hidden_base_2p/kumi_enemy.c:
+	.text       start:0x000486E4 end:0x00048800
+	.text       start:0x00048800 end:0x0004AC2C
+	.rodata     start:0x000016B0 end:0x0000174C
+	.data       start:0x0014D560 end:0x0015596C align:8
+	.bss        start:0x00002B88 end:0x00002B9C
+
+
+STAGE/stg48_hiddenbase_2p/lighting.c:
+	.text       start:0x0000A764 end:0x0000AAE4
+
+STAGE/stg48_hiddenbase_2p/stage_services.c:
+	.text       start:0x0002E5F4 end:0x0002EBBC
+
+common/message_cycle.c:
+	.text       start:0x0003A750 end:0x0003ADB4
+
+
+
+
+stg48D/assets/model_resources.c:
+	.data start:0x000599E0 end:0x0005CD3C align:8
+	.data       start:0x0005CD3C end:0x0005CD40 align:1 skip
+
+
+
+
+
+
+
+
+stg48D/assets/vertex_models.c:
+	.data start:0x00132240 end:0x0013357C align:8
+
+
+stg48D/assets/render_objects.c:
+	.data start:0x00142D80 end:0x00145494 align:32
+
+stg48D/assets/normal_chunk_bank.c:
+	.data start:0x00012C78 end:0x000576A8 align:8
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text       start:0x00033A94 end:0x00033AF0
+
+common/pressure_point_registry.c:
+	.text       start:0x000400C8 end:0x0004015C
+
+stg48D/assets/hidden_base_sound_bank.c:
+	.rodata     start:0x00000308 end:0x00000358 align:8
+
+
+
+
+stg48D/assets/wood_container_ginja_models.c:
+	.data       start:0x00001320 end:0x00002138 align:32
+
+
+
+stg48D/assets/opening_ginja_models.c:
+	.data       start:0x00010440 end:0x0001297C align:32
+
+stg48D/assets/opening_shadow_models.c:
+	.data       start:0x00012980 end:0x00012C74 align:8
+
+stg48D/assets/stage_prop_texture_and_parts.c:
+	.data       start:0x000576C0 end:0x00057A1C align:32
+
+stg48D/assets/sarumat_chunk_geometry.c:
+	.data       start:0x000598C8 end:0x00059994 align:8
+
+stg48D/assets/stage_item_strings.c:
+	.data       start:0x00059998 end:0x000599E0 align:8
+
+
+stg48D/assets/stage_object_editor_settings.c:
+	.data       start:0x0007E6E8 end:0x000FFC10 align:8
+
+
+
+stg48D/assets/stage_lighting_resources.c:
+	.data       start:0x000FFC10 end:0x000FFC54 align:8
+
+stg48D/assets/blended_chunk_and_debris_resources.c:
+	.data       start:0x000FFC58 end:0x001000A0 align:8
+
+
+
+
+
+
+
+
+
+stg48D/assets/scenery_fixture_ginja_models.c:
+	.data       start:0x00101180 end:0x00102AB0 align:32
+
+
+stg48D/assets/chao_key_runtime_controls.c:
+	.data       start:0x00105398 end:0x001053E8 align:8
+
+stg48D/assets/pipe_and_container_models.c:
+	.data       start:0x00105EC0 end:0x001073A8 align:32
+
+stg48D/assets/wood_container_collision_shapes.c:
+	.data       start:0x001082F0 end:0x00109444 align:8
+
+
+
+stg48D/assets/hint_box_overlay_and_message.c:
+	.data       start:0x001108E0 end:0x00110A88 align:8
+
+stg48D/assets/rotating_platform_texture_entries.c:
+	.data       start:0x001123B0 end:0x001123F0 align:8
+
+stg48D/assets/scenery_fixture_and_solid_models.c:
+	.data       start:0x001148C0 end:0x00115988 align:32
+
+
+
+
+
+
+
+stg48D/assets/switch_launcher_runtime_records.c:
+	.data       start:0x0013CAA8 end:0x0013CBC0 align:8
+
+
+stg48D/assets/pressure_switch_positions.c:
+	.data       start:0x00146650 end:0x001466FC align:8
+
+
+stg48D/assets/attachment_flight_and_projectile_resources.c:
+	.data       start:0x00149070 end:0x00149664 align:8
+
+stg48D/assets/projectile_billboard_resources.c:
+	.data       start:0x00149668 end:0x001496F0 align:8
+
+stg48D/assets/timed_burst_texture_registry.c:
+	.data       start:0x001496F0 end:0x0014AD38 align:8
+
+stg48D/assets/timed_burst_models.c:
+	.data       start:0x0014AD38 end:0x0014B618 align:8
+
+
+
+
+
+STAGE/stg48_hiddenbase_2p/assets/lens_flare_textures.c:
+	.data       start:0x001005D8 end:0x00100888 align:8
+
+STAGE/stg48_hiddenbase_2p/assets/chao_key_models.c:
+	.data       start:0x00104B98 end:0x00105398 align:8
+
+STAGE/stg48_hiddenbase_2p/assets/chao_pipe_model.c:
+	.data       start:0x001053E8 end:0x00105EC0 align:8
+
+STAGE/stg48_hiddenbase_2p/assets/wood_container_texture_list.c:
+	.data       start:0x001073C0 end:0x001082F0 align:32
+
+
+
+STAGE/stg48_hiddenbase_2p/assets/hint_box_textures.c:
+	.data       start:0x0010FBA8 end:0x001108E0 align:8
+
+STAGE/stg48_hiddenbase_2p/assets/sikake_01_geometry.c:
+	.data       start:0x00110A88 end:0x001123B0 align:8
+
+
+
+
+
+STAGE/stg48_hiddenbase_2p/assets/switch_movable_texture_list.c:
+	.data       start:0x00139C40 end:0x0013CAA8 align:32
+
+
+STAGE/stg48_hiddenbase_2p/assets/sikake_12_13_16_models.c:
+	.data       start:0x0013EF20 end:0x00142D74 align:32
+
+STAGE/stg48_hiddenbase_2p/assets/ginja_and_particle_settings.c:
+	.data       start:0x001456A8 end:0x00146650 align:8
+
+STAGE/stg48_hiddenbase_2p/assets/enemy_bomb_models.c:
+	.data       start:0x001483F0 end:0x00149070 align:8
+
+
+STAGE/stg48_hiddenbase_2p/fabsf.c:
+	.text       start:0x00000EBC end:0x00000EC4
+
+
+
+
+
+
+
+
+
+stg48D/assets/object_fog_state.c:
+	.bss        start:0x00000428 end:0x0000042C align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg48D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000B08 end:0x00000B18 align:8

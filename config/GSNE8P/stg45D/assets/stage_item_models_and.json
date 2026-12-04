@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_stage_item_models_and_names_uvattribute_program!.data:0x1e1c8",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A11_R_s16_s16_E_E_R_s16_s16_A37_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A24_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A10_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_E",
+      "name": "ASSET_sand_ocean_2p_stage_item_models_and_names_uvattribute_program"
+    },
+    {
+      "symbol": "sand_ocean_2p_stage_item_models_and_names_materials!.data:0x1e4e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_2p_stage_item_models_and_names_materials"
+    },
+    {
+      "symbol": "sand_ocean_2p_stage_item_models_and_names_normals!.data:0x1e548",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_sand_ocean_2p_stage_item_models_and_names_normals"
+    },
+    {
+      "symbol": "sand_ocean_2p_stage_item_models_and_names_positions!.data:0x1e518",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_sand_ocean_2p_stage_item_models_and_names_positions"
+    },
+    {
+      "symbol": "sand_ocean_2p_stage_item_models_and_names_model_mesh_sets_polygon_indices!.data:0x1e4f4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_sand_ocean_2p_stage_item_models_and_names_model_mesh_sets_polygon_indices"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_phase_particle_and_sikake_models_model_polygons!.data:0xbf1c4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_final_chase_phase_particle_and_sikake_models_model_polygons"
+    },
+    {
+      "symbol": "final_chase_phase_particle_and_sikake_models_vertices!.data:0xbf284",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_final_chase_phase_particle_and_sikake_models_vertices"
+    }
+  ]
+}

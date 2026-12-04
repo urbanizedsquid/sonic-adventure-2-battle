@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sarumat_diffuse_model_signed_halfwords!.data:0x54fd0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_shared_sarumat_diffuse_model_signed_halfwords"
+    },
+    {
+      "symbol": "shared_sarumat_diffuse_model_cnk_diffuse_stream4_records!.data:0x55004",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_shared_sarumat_diffuse_model_cnk_diffuse_stream4_records"
+    }
+  ]
+}

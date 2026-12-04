@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_points!.data:0x6a0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_points"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_vectors!.data:0x700",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_vectors"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_texcoords!.data:0x760",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_texcoords"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_ginja_materials_01!.data:0x7f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_ginja_materials_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_ginja_materials_02!.data:0x840",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_ginja_materials_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_byte_stream_01!.data:0x860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_byte_stream_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_byte_stream_02!.data:0x880",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_byte_stream_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_model_02_polygon_commands!.data:0x938",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_vertex_commands_01!.data:0xa64",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_model_03_polygon_commands!.data:0xc28",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_vertex_commands_02!.data:0xd94",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_vertex_commands_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_model_04_polygon_commands!.data:0xf94",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_20_21_e_models_vertex_commands_03!.data:0x10cc",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_short_pyramid_2p_sikake_20_21_e_models_vertex_commands_03"
+    }
+  ]
+}

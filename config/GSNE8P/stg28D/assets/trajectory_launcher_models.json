@@ -1,0 +1,219 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x1052bc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x1052e4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x1052e8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x1052ec",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x1052f0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0x1052c0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x1052cc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x1052d8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_float_keys_6!.data:0x105240",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_float_keys_6"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_float_keys_7!.data:0x105260",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_float_keys_7"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_materials_1!.data:0x103f70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_materials_1"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_materials_2!.data:0x10415c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_materials_2"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_materials_3!.data:0x1047cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_materials_3"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_materials_4!.data:0x10481c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_materials_4"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_materials_5!.data:0x104824",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_materials_5"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_meshes_1_1_display_list!.data:0x103fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_meshes_2_1_display_list!.data:0x1041c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_materials!.data:0x104b0c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_materials"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_model_meshes_1_indices!.data:0x104b20",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_points_1!.data:0x103e80",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_points_1"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_points_2!.data:0x10406c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_points_2"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_textures_1!.data:0x103f10",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_textures_1"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_textures_2!.data:0x1040fc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_textures_2"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_vectors_1!.data:0x103ec8",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_vectors_1"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_vectors_2!.data:0x1040b4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_vectors_2"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_angle_keys_1!.data:0x104de4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_angle_keys_1"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_angle_keys_2!.data:0x104e94",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_angle_keys_2"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_angle_keys_3!.data:0x104f74",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_angle_keys_3"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_angle_keys_4!.data:0x105054",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_angle_keys_4"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_angle_keys_5!.data:0x105134",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_angle_keys_5"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_float_keys_1!.data:0x104d84",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_float_keys_1"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_float_keys_2!.data:0x104e24",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_float_keys_2"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_float_keys_3!.data:0x104f04",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_float_keys_3"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_float_keys_4!.data:0x104fe4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_float_keys_4"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_float_keys_5!.data:0x1050c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_float_keys_5"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_meshes_3_1_display_list!.data:0x104840",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_meshes_3_2_display_list!.data:0x104940",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_geometry_meshes_3_3_display_list!.data:0x1049a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_points_3!.data:0x10426c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_points_3"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_points_4!.data:0x104b8c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_points_4"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_textures_3!.data:0x1045cc",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_textures_3"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_vectors_3!.data:0x10441c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_vectors_3"
+    },
+    {
+      "symbol": "pyramid_cave_trajectory_launcher_models_vectors_4!.data:0x104c58",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_pyramid_cave_trajectory_launcher_models_vectors_4"
+    }
+  ]
+}

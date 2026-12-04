@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_object_sandglass_exec_float_four!.rodata:0x2d0",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_object_sandglass_exec_float_four"
+    },
+    {
+      "symbol": "death_chamber_death_chamber2p_spring_motion_spring_motion_constant_03!.rodata:0x2d4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_25_rodata_2D4"
+    },
+    {
+      "symbol": "death_chamber_spring_motion_float_one!.rodata:0x2c0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_death_chamber_spring_motion_float_one"
+    },
+    {
+      "symbol": "death_chamber_spring_motion_float_zero!.rodata:0x2c4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_death_chamber_spring_motion_float_zero"
+    }
+  ]
+}

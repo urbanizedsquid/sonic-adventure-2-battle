@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_floor_models_objectfloorexec_name!.data:0x2cc",
+      "format": "asset:u8:16",
+      "name": "ASSET_death_chamber_2p_floor_models_objectfloorexec_name"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_unsigned_word!.data:0x2dc",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_2p_floor_models_unsigned_word"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_byte_values_01!.data:0x284",
+      "format": "asset:u8:24",
+      "name": "ASSET_death_chamber_2p_floor_models_byte_values_01"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_byte_values_02!.data:0x29c",
+      "format": "asset:u8:24",
+      "name": "ASSET_death_chamber_2p_floor_models_byte_values_02"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_byte_values_03!.data:0x2b4",
+      "format": "asset:u8:24",
+      "name": "ASSET_death_chamber_2p_floor_models_byte_values_03"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_model_01_polygon_commands!.data:0x78",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_2p_floor_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_vertex_commands_01!.data:0xac",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_2p_floor_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_model_02_polygon_commands!.data:0x124",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_2p_floor_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_vertex_commands_02!.data:0x158",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_2p_floor_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_model_03_polygon_commands!.data:0x1d0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_2p_floor_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_floor_models_vertex_commands_03!.data:0x204",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_2p_floor_models_vertex_commands_03"
+    }
+  ]
+}

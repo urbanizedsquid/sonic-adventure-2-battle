@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_miu_and_platform_models_geometry_materials_2!.data:0x31284",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_weapons_bed_2p_miu_and_platform_models_geometry_materials_2"
+    },
+    {
+      "symbol": "weapons_bed_miu_and_platform_models_geometry_materials_8!.data:0x31ed4",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_weapons_bed_2p_miu_and_platform_models_geometry_materials_8"
+    }
+  ]
+}

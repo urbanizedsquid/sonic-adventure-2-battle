@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_1_vertices!.data:0x21574c",
+      "format": "asset:Fields_R_s32_u16_u16_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_s32_E",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_2_vertices!.data:0x215c68",
+      "format": "asset:Fields_R_s32_u16_u16_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_s32_E",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_3_vertices!.data:0x216018",
+      "format": "asset:Fields_R_s32_u16_u16_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_s32_E",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_4_vertices!.data:0x21635c",
+      "format": "asset:Fields_R_s32_u16_u16_A22_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_s32_E",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_collision_shapes!.data:0x216608",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_city_escape_o_container_wood_collision_shapes"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_1_polygon_list!.data:0x2156a0",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_geometry_materials_1!.data:0x215980",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_o_container_wood_geometry_materials_1"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_geometry_materials_2!.data:0x2159d0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_city_escape_o_container_wood_geometry_materials_2"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_geometry_meshes_1_display_list!.data:0x2159e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_o_container_wood_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_geometry_meshes_2_display_list!.data:0x215a00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_o_container_wood_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_2_polygon_list!.data:0x215ab8",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_3_polygon_list!.data:0x215f10",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_chunk_model_4_polygon_list!.data:0x2161d0",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_city_escape_o_container_wood_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_textures!.data:0x2158f0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_city_escape_o_container_wood_textures"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_vectors_1!.data:0x215830",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_city_escape_o_container_wood_vectors_1"
+    },
+    {
+      "symbol": "city_escape_o_container_wood_vectors_2!.data:0x215890",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_city_escape_o_container_wood_vectors_2"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_particle_uv_and_runtime_controls_signed_word!.data:0x33368",
+      "format": "asset:s32",
+      "name": "ASSET_short_deck_2p_particle_uv_and_runtime_controls_signed_word"
+    }
+  ]
+}

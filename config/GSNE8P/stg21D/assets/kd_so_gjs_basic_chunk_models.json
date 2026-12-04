@@ -1,0 +1,259 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_collision_shapes!.data:0x5915c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_signed_words_1!.data:0x59190",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_signed_words_1"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_signed_words_2!.data:0x59194",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_signed_words_2"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_signed_words_3!.data:0x59198",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_signed_words_3"
+    },
+    {
+      "symbol": "sand_ocean_pillar_fragments_exec_velocity_y_step!.data:0x59150",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_pillar_fragments_exec_velocity_y_step"
+    },
+    {
+      "symbol": "sand_ocean_pillar_fragment_velocity_retention!.data:0x59154",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_59154"
+    },
+    {
+      "symbol": "sand_ocean_pillar_fragment_spin_retention!.data:0x59158",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_59158"
+    },
+    {
+      "symbol": "sand_ocean_pillar_collapse_rumble_offset!.data:0x5918c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_5918C"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_motion_node_0_position_keys!.data:0x582e4",
+      "format": "asset:NJS_MKEY_F:104",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_motion_node_0_rotation_keys!.data:0x58964",
+      "format": "asset:NJS_MKEY_A:123",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_motion_node_0_rotation_keys"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_object_model_vertex_arrays_1_components!.data:0x56d5c",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_object_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_object_model_vertex_arrays_2_components!.data:0x56fcc",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_object_model_vertex_arrays_3_components!.data:0x5709c",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_object_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_1_materials!.data:0x571b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_2_materials!.data:0x57204",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_3_materials!.data:0x5720c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_1_display_list!.data:0x57220",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_2_display_list!.data:0x572c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_3_display_list!.data:0x572e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_2_vertex_arrays_1_components!.data:0x573e8",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_2_vertex_arrays_2_components!.data:0x574f0",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_2_vertex_arrays_3_components!.data:0x57548",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_1_materials!.data:0x57608",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_2_materials!.data:0x57658",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_1_display_list!.data:0x57660",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_2_display_list!.data:0x576c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_3_vertex_arrays_1_components!.data:0x577a4",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_3_vertex_arrays_2_components!.data:0x5784c",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_3_vertex_arrays_3_components!.data:0x57884",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_1_materials!.data:0x57914",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_2_materials!.data:0x57964",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_1_display_list!.data:0x57980",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_2_display_list!.data:0x579a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_1_polygons!.data:0x57a58",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_1_vertices!.data:0x57a98",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_2_polygons!.data:0x57afc",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_2_vertices!.data:0x57b3c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_3_polygons!.data:0x57ba0",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_3_vertices!.data:0x57be0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_ninja_materials_1!.data:0x57c44",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_ninja_materials_1"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_object_1_model_meshes_1_indices!.data:0x57c58",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_object_1_model_points!.data:0x57c98",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_object_1_model_points"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_object_1_model_normals!.data:0x57cf8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_object_1_model_normals"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_ninja_materials_2!.data:0x57db8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_ninja_materials_2"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_object_2_model_meshes_1_indices!.data:0x57dcc",
+      "format": "asset:Sint16:62",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_object_2_model_points!.data:0x57e60",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_object_2_model_points"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_object_2_model_normals!.data:0x57f38",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_object_2_model_normals"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_4_polygons!.data:0x58084",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_4_vertices!.data:0x58110",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_5_polygons!.data:0x581b4",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_5_vertices!.data:0x58240",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_kd_so_gjs_basic_chunk_models_chunk_model_5_vertices"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_sikake_02_06_models_stage06_speed_pad_uvkeys_records!.data:0x6aafc",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_A2_s16_E",
+      "name": "ASSET_sky_rail_sikake_02_06_models_stage06_speed_pad_uvkeys_records"
+    },
+    {
+      "symbol": "sky_rail_sikake_02_06_models_collision_shapes!.data:0x6ab60",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_sky_rail_sikake_02_06_models_collision_shapes"
+    }
+  ]
+}

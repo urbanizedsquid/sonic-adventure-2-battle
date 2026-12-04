@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "alParrotPhraseSoundIds!.data:0xe87a0",
+      "format": "asset:s32:3",
+      "name": "ASSET_alParrotPhraseSoundIds"
+    },
+    {
+      "symbol": "alSingingPhraseSoundIds!.data:0xe87ac",
+      "format": "asset:s32:5",
+      "name": "ASSET_alSingingPhraseSoundIds"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_light_bomb_intensity_scale!.data:0x5d974",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_11_data_5D974"
+    },
+    {
+      "symbol": "iron_gate_land_palette_land_palette_row_records!.data:0x5d868",
+      "format": "asset:Fields_R_u32_u32_E:16",
+      "name": "ASSET_iron_gate_land_palette_land_palette_row_records"
+    },
+    {
+      "symbol": "iron_gate_land_palette_points_1!.data:0x5d8e8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_iron_gate_land_palette_points_1"
+    },
+    {
+      "symbol": "iron_gate_land_palette_points_2!.data:0x5d8f4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_iron_gate_land_palette_points_2"
+    }
+  ]
+}

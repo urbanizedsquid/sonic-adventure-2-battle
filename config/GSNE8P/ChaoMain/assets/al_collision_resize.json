@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "AL_StageCollisionCylinder!.data:0x38f6e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_AL_StageCollisionCylinder"
+    },
+    {
+      "symbol": "AL_StageCollisionRectangle!.data:0x38f718",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_AL_StageCollisionRectangle"
+    },
+    {
+      "symbol": "AL_StageCollisionSphere!.data:0x38f6b8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_AL_StageCollisionSphere"
+    },
+    {
+      "symbol": "AL_StageCollisionWallPlane!.data:0x38f748",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_AL_StageCollisionWallPlane"
+    }
+  ]
+}

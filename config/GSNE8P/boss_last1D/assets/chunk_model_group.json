@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_chunk_model_group_02_vertices!.data:0xedac0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_boss_last1_chunk_model_group_02_vertices"
+    },
+    {
+      "symbol": "boss_last1_chunk_model_group_model_02_polygons!.data:0xeda58",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_boss_last1_chunk_model_group_model_02_polygons"
+    }
+  ]
+}

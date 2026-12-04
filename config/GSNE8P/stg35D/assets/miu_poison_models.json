@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_short_values_01!.data:0x6ef18",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_short_values_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_vertices_01!.data:0x6ef4c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_short_values_02!.data:0x6efb0",
+      "format": "asset:Sint16:320",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_short_values_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_vertices_02!.data:0x6f230",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_short_values_03!.data:0x6f54c",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_short_values_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_vertices_03!.data:0x6f7d8",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_vertices_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_short_values_04!.data:0x6fafc",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_short_values_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_poison_models_vertices_04!.data:0x6fb30",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_sonic_miu_poison_models_vertices_04"
+    }
+  ]
+}

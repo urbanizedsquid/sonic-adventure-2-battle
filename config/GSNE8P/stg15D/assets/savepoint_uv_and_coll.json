@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_savepoint_uv_and_collision_savepoint_uv_frames_records!.data:0x74f28",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A2_A10_R_s16_s16_E_E_R_s16_s16_A2_A9_R_s16_s16_E_E_R_s16_s16_A2_A4_R_s16_s16_E_E_R_s16_s16_A2_A7_R_s16_s16_E_E_R_s16_s16_A2_A20_R_s16_s16_E_E_R_s16_s16_A2_A3_R_s16_s16_E_E_R_s16_s16_A2_A8_R_s16_s16_E_E_R_s16_s16_A2_A5_R_s16_s16_E_E_R_s16_s16_A2_A6_R_s16_s16_E_E_E",
+      "name": "ASSET_weapons_bed_2p_savepoint_uv_and_collision_savepoint_uv_frames_records"
+    }
+  ]
+}

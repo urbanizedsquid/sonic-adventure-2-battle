@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_rotating_pickup_models_02_opaque_mesh_sets_display_list_01!.data:0xff3a0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_mad_space_2p_rotating_pickup_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_rotating_pickup_models_03_opaque_mesh_sets_display_list_02!.data:0x100220",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_mad_space_2p_rotating_pickup_models_03_opaque_mesh_sets_display_list_02"
+    }
+  ]
+}

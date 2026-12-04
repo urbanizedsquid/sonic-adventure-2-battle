@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_ninja_meshes_chunk_object_4_model_polygon_list!.data:0xbcb18",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_iron_gate_ninja_meshes_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_vertex_list_3!.data:0xbcbd4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_iron_gate_ninja_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_chunk_object_1_model_polygon_list!.data:0xbbcc0",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_iron_gate_ninja_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_chunk_object_2_model_polygon_list!.data:0xbc3e8",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_iron_gate_ninja_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_chunk_object_5_model_polygon_list!.data:0xbcd08",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_iron_gate_ninja_meshes_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_chunk_object_6_model_polygon_list!.data:0xbd1cc",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_iron_gate_ninja_meshes_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_vertex_list_1!.data:0xbbf9c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_iron_gate_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_vertex_list_2!.data:0xbc70c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_iron_gate_ninja_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_vertex_list_4!.data:0xbcf30",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_iron_gate_ninja_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_vertex_list_5!.data:0xbd678",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_iron_gate_ninja_meshes_vertex_list_5"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "switch_movable_aim_particle_velocity_jitter!.data:0xfebd0",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_velocity_jitter"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_floor_y_offset!.data:0xfebd4",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_floor_y_offset"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_base_size!.data:0xfebd8",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_base_size"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_size_variation!.data:0xfebdc",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_size_variation"
+    },
+    {
+      "symbol": "switch_movable_vectors!.data:0xfebc4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_switch_movable_vectors"
+    }
+  ]
+}

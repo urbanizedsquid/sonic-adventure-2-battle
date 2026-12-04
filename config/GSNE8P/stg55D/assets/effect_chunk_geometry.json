@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_effect_chunk_float_value!.data:0x1b664",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_55_data_1B664"
+    },
+    {
+      "symbol": "lost_colony_2p_update_stage_light_intensity_work_f_multiplier!.data:0x1b678",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_55_data_1B678"
+    },
+    {
+      "symbol": "lost_colony_2p_update_stage_light_intensity_scl_x_gain!.data:0x1b67c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_55_data_1B67C"
+    },
+    {
+      "symbol": "lost_colony_2p_effect_chunk_float_value_2!.data:0x1b680",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_55_data_1B680"
+    },
+    {
+      "symbol": "lost_colony_2p_effect_chunk_geometry_lighting_values!.data:0x1b5bc",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_lost_colony_2p_effect_chunk_geometry_lighting_values"
+    },
+    {
+      "symbol": "lost_colony_2p_effect_chunk_geometry_model_polygon_commands!.data:0x1b314",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_lost_colony_2p_effect_chunk_geometry_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_effect_texture_model_vertex_commands!.data:0x1b420",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_lost_colony_2p_effect_texture_model_vertex_commands"
+    }
+  ]
+}

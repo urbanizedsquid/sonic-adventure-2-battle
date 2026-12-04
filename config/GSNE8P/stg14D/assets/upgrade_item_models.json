@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_upgrade_item_models_signed_halfwords_2!.data:0xda4c4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_radical_highway_upgrade_item_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "radical_highway_upgrade_item_models_vertex_list_2!.data:0xda4f8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_radical_highway_upgrade_item_models_vertex_list_2"
+    },
+    {
+      "symbol": "radical_highway_upgrade_item_models_signed_halfwords_1!.data:0xd97cc",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_radical_highway_upgrade_item_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "radical_highway_upgrade_item_models_signed_halfwords_3!.data:0xda5a0",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_radical_highway_upgrade_item_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "radical_highway_upgrade_item_models_vertex_list_1!.data:0xd9cfc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_radical_highway_upgrade_item_models_vertex_list_1"
+    },
+    {
+      "symbol": "radical_highway_upgrade_item_models_vertex_list_3!.data:0xda67c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_radical_highway_upgrade_item_models_vertex_list_3"
+    }
+  ]
+}

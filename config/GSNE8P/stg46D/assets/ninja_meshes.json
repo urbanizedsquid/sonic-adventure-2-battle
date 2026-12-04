@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_ninja_meshes_vectors_01!.data:0x1df20",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_ninja_meshes_vectors_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_ninja_meshes_vectors_02!.data:0x1e340",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_ninja_meshes_vectors_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_ninja_meshes_vectors_03!.data:0x1e760",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_ninja_meshes_vectors_03"
+    },
+    {
+      "symbol": "dry_lagoon_2p_ninja_meshes_vectors_04!.data:0x1eb80",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_ninja_meshes_vectors_04"
+    },
+    {
+      "symbol": "dry_lagoon_2p_ninja_meshes_vectors_05!.data:0x1efa0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_ninja_meshes_vectors_05"
+    },
+    {
+      "symbol": "dry_lagoon_2p_ninja_meshes_vectors_06!.data:0x1f3c0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_ninja_meshes_vectors_06"
+    },
+    {
+      "symbol": "dry_lagoon_2p_ninja_meshes_vectors_07!.data:0x1f7e0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_ninja_meshes_vectors_07"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "SpriteQueueScale0!.rodata:0xd70",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale0"
+    },
+    {
+      "symbol": "SpriteQueueScale1!.rodata:0xd74",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale1"
+    },
+    {
+      "symbol": "SpriteQueueScale2!.rodata:0xd78",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale2"
+    },
+    {
+      "symbol": "SpriteQueueScale3!.rodata:0xd7c",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale3"
+    }
+  ]
+}

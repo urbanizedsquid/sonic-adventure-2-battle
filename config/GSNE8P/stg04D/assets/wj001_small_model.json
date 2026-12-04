@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_roltuta_rider_capture_speed_limit!.data:0x5fb30",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_5FB30"
+    },
+    {
+      "symbol": "white_jungle_roltuta_update_float_one!.data:0x5fb38",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_roltuta_update_float_one"
+    },
+    {
+      "symbol": "white_jungle_roltuta_update_float_three!.data:0x5fb34",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_roltuta_update_float_three"
+    },
+    {
+      "symbol": "white_jungle_wj001_small_model_geometry_model_vertex_arrays_1_components!.data:0x5f5fc",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_white_jungle_wj001_small_model_geometry_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_wj001_small_model_geometry_model_vertex_arrays_2_components!.data:0x5f77c",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_white_jungle_wj001_small_model_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_wj001_small_model_geometry_model_vertex_arrays_3_components!.data:0x5f7fc",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_white_jungle_wj001_small_model_geometry_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_wj001_small_model_geometry_meshes_1_materials!.data:0x5f94c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_wj001_small_model_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "white_jungle_wj001_small_model_geometry_meshes_2_materials!.data:0x5f99c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_wj001_small_model_geometry_meshes_2_materials"
+    }
+  ]
+}

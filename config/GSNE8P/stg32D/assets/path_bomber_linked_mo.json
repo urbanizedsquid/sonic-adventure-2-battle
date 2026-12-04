@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xd9fc0",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xda2f4",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_linked_models_vertices_01!.data:0xda118",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_meteor_herd_path_bomber_linked_models_vertices_01"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_linked_models_vertices_02!.data:0xda51c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_meteor_herd_path_bomber_linked_models_vertices_02"
+    }
+  ]
+}

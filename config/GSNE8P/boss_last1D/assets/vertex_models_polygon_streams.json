@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_vertex_models_01_model_polygons!.data:0x1267d8",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_boss_last1_vertex_models_01_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_01_vertices!.data:0x12684c",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_boss_last1_vertex_models_01_vertices"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_02_model_polygons!.data:0x126938",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_boss_last1_vertex_models_02_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_02_vertices!.data:0x1269ac",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_boss_last1_vertex_models_02_vertices"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_05_model_polygons!.data:0x127918",
+      "format": "asset:Sint16:65",
+      "name": "ASSET_boss_last1_vertex_models_05_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_model_polygons!.data:0x127f18",
+      "format": "asset:Sint16:79",
+      "name": "ASSET_boss_last1_vertex_models_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_03_model_polygons!.data:0x126a98",
+      "format": "asset:Sint16:353",
+      "name": "ASSET_boss_last1_vertex_models_03_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_03_vertices!.data:0x126d5c",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_boss_last1_vertex_models_03_vertices"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_04_model_polygons!.data:0x1271d8",
+      "format": "asset:Sint16:353",
+      "name": "ASSET_boss_last1_vertex_models_04_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_04_vertices!.data:0x12749c",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_boss_last1_vertex_models_04_vertices"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_05_vertices!.data:0x12799c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_boss_last1_vertex_models_05_vertices"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_06_model_polygons!.data:0x127b18",
+      "format": "asset:Sint16:213",
+      "name": "ASSET_boss_last1_vertex_models_06_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_06_vertices!.data:0x127cc4",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_boss_last1_vertex_models_06_vertices"
+    },
+    {
+      "symbol": "boss_last1_vertex_models_07_vertices!.data:0x127fb8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_boss_last1_vertex_models_07_vertices"
+    }
+  ]
+}

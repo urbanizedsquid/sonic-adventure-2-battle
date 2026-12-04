@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_ground_enemy_linked_models_and_animation_vector_keys_01!.data:0x1012f8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_boss_last1_ground_enemy_linked_models_and_animation_vector_keys_01"
+    },
+    {
+      "symbol": "boss_last1_ground_enemy_linked_models_and_animation_vector_keys_02!.data:0x101318",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_boss_last1_ground_enemy_linked_models_and_animation_vector_keys_02"
+    },
+    {
+      "symbol": "boss_last1_ground_enemy_linked_models_and_animation_model_uv_program!.data:0x1013a4",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_boss_last1_ground_enemy_linked_models_and_animation_model_uv_program"
+    }
+  ]
+}

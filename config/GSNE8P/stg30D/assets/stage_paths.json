@@ -1,0 +1,309 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_01!.data:0x9c900",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:24",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_01"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_02!.data:0x9caf0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:5",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_02"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_03!.data:0x9cb64",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:21",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_03"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_04!.data:0x9cd18",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:5",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_04"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_05!.data:0x9cd8c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:21",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_05"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_06!.data:0x9cf40",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:40",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_06"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_07!.data:0x9d270",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:40",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_07"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_08!.data:0x9d5a0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:25",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_08"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_09!.data:0x9d7a4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:22",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_09"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_10!.data:0x9d96c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:22",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_10"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_11!.data:0x9db34",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:5",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_11"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_12!.data:0x9dba8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:96",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_12"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_13!.data:0x9e338",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:5",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_13"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_14!.data:0x9e3ac",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:21",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_14"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_15!.data:0x9e560",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_15"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_16!.data:0x9e624",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_16"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_17!.data:0x9e6e8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_17"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_18!.data:0x9e7ac",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:100",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_18"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_19!.data:0x9ef8c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:12",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_19"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_20!.data:0x9f08c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_20"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_21!.data:0x9f178",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:26",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_21"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_22!.data:0x9f390",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:46",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_22"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_23!.data:0x9f738",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:60",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_23"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_24!.data:0x9fbf8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:18",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_24"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_25!.data:0x9fd70",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_25"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_26!.data:0x9fe34",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_26"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_27!.data:0x9fef8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_27"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_28!.data:0x9ffbc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_28"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_29!.data:0xa0080",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_29"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_30!.data:0xa0144",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:34",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_30"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_31!.data:0xa03fc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:21",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_31"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_32!.data:0xa05b0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:5",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_32"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_33!.data:0xa0624",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:13",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_33"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_34!.data:0xa0738",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:26",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_34"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_35!.data:0xa0950",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:19",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_35"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_36!.data:0xa0adc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:41",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_36"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_37!.data:0xa0e20",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:38",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_37"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_38!.data:0xa1128",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:45",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_38"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_39!.data:0xa14bc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:13",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_39"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_40!.data:0xa15d0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:50",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_40"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_41!.data:0xa19c8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:64",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_41"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_42!.data:0xa1ed8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:135",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_42"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_43!.data:0xa2974",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:21",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_43"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_44!.data:0xa2b28",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:19",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_44"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_45!.data:0xa2cb4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:21",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_45"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_46!.data:0xa2e68",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:15",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_46"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_47!.data:0xa2fa4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:15",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_47"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_48!.data:0xa30e0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:35",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_48"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_49!.data:0xa33ac",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:64",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_49"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_50!.data:0xa38bc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_50"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_51!.data:0xa3980",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:14",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_51"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_52!.data:0xa3aa8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:24",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_52"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_53!.data:0xa3c98",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:15",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_53"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_54!.data:0xa3dd4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:83",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_54"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_55!.data:0xa4460",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:83",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_55"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_56!.data:0xa4aec",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:19",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_56"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_57!.data:0xa4c78",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:19",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_57"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_58!.data:0xa4e04",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_58"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_59!.data:0xa4ec8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:29",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_59"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_60!.data:0xa511c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:20",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_60"
+    },
+    {
+      "symbol": "final_rush_stage_paths_short_angle_path_points_61!.data:0xa52bc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_final_rush_stage_paths_short_angle_path_points_61"
+    }
+  ]
+}

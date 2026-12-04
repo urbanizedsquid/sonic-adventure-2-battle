@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CategoryBarExecutorTaskName!.data:0xc8",
+      "format": "asset:u8:20",
+      "name": "ASSET_CategoryBarExecutorTaskName"
+    }
+  ]
+}

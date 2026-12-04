@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alDeformZeroMeshBlendFallback!.rodata:0xa20",
+      "format": "asset:f32",
+      "name": "ASSET_alDeformZeroMeshBlendFallback"
+    }
+  ]
+}

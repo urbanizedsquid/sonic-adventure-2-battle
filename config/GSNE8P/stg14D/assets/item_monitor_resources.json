@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0xd5e78",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "radical_highway_item_monitor_resources_signed_halfwords_1!.data:0xd54ec",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_radical_highway_item_monitor_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "radical_highway_item_monitor_resources_signed_halfwords_2!.data:0xd5878",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_radical_highway_item_monitor_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "radical_highway_item_monitor_resources_signed_halfwords_3!.data:0xd5b50",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_radical_highway_item_monitor_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "radical_highway_item_monitor_resources_vertex_list_1!.data:0xd5584",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_radical_highway_item_monitor_resources_vertex_list_1"
+    },
+    {
+      "symbol": "radical_highway_item_monitor_resources_vertex_list_2!.data:0xd59dc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_radical_highway_item_monitor_resources_vertex_list_2"
+    },
+    {
+      "symbol": "radical_highway_item_monitor_resources_vertex_list_3!.data:0xd5d04",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_radical_highway_item_monitor_resources_vertex_list_3"
+    }
+  ]
+}

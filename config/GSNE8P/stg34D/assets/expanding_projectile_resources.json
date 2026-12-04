@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_expanding_projectile_texture_animation!.data:0x1a209c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_cannons_core_sonic_expanding_projectile_texture_animation"
+    },
+    {
+      "symbol": "EnemyLaserChargedCollisionShape!.data:0x1a2010",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_expanding_projectile_resources_collision_shapes_copy_2"
+    }
+  ]
+}

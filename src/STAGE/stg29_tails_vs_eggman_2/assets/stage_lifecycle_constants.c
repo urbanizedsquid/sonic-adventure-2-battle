@@ -1,0 +1,40 @@
+#include "assets/stg29D/stage_lifecycle_constants.inc"
+
+const float tails_vs_eggman_2_capsule_bomb_item_box_growth_limit __attribute__((aligned(8))) = 80.0f;
+const float eggman_tails_2_capsule_bomb_exec_float_half =
+ASSET_eggman_tails_2_capsule_bomb_exec_float_half
+;
+const float eggman_tails_2_capsule_bomb_exec_float_two =
+ASSET_eggman_tails_2_capsule_bomb_exec_float_two
+;
+const float tails_vs_eggman_2_capsule_bomb_vertical_scatter_range =
+ASSET_lbl_29_rodata_2C
+;
+const float tails_vs_eggman_2_capsule_bomb_random_sample_scale = 3.0517578125e-05f;
+const float ewvstw2_lifecycle_constants_float_value =
+ASSET_lbl_29_rodata_34
+;
+const float eggman_tails_2_capsule_bomb_exec_float_three =
+ASSET_eggman_tails_2_capsule_bomb_exec_float_three
+;
+const float tails_vs_eggman_2_capsule_bomb_layer_vertical_offset =
+ASSET_lbl_29_rodata_3C
+;
+const float ewvstw2_lifecycle_constants_float_value_2 =
+ASSET_lbl_29_rodata_40
+;
+const float ewvstw2_lifecycle_constants_float_value_3 =
+ASSET_lbl_29_rodata_44
+;
+const float eggman_tails_2_stage_lifecycle_constants_float_zero =
+ASSET_eggman_tails_2_stage_lifecycle_constants_float_zero
+;
+const float eggman_tails_2_capsule_bomb_explosion_shake_radius =
+ASSET_lbl_29_rodata_4C
+;
+const float ewvstw2_lifecycle_constants_float_value_4 =
+ASSET_lbl_29_rodata_50
+;
+const float eggman_tails_2_capsule_bomb_delayed_shake_radius =
+ASSET_lbl_29_rodata_54
+;

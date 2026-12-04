@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "stageLightConstantDistanceAttenuation!.sdata2:0x803aeaa8",
+      "format": "asset:f32",
+      "name": "ASSET_stageLightConstantDistanceAttenuation"
+    },
+    {
+      "symbol": "stageLightDirectionScale!.sdata2:0x803aeab0",
+      "format": "asset:f32",
+      "name": "ASSET_stageLightDirectionScale"
+    },
+    {
+      "symbol": "stageLightQuadraticDistanceAttenuation!.sdata2:0x803aeaac",
+      "format": "asset:f32",
+      "name": "ASSET_stageLightQuadraticDistanceAttenuation"
+    },
+    {
+      "symbol": "lighting_float_one!.sdata2:0x803aeaa4",
+      "format": "asset:f32",
+      "name": "ASSET_lighting_float_one"
+    },
+    {
+      "symbol": "lighting_float_zero!.sdata2:0x803aeaa0",
+      "format": "asset:f32",
+      "name": "ASSET_lighting_float_zero"
+    }
+  ]
+}

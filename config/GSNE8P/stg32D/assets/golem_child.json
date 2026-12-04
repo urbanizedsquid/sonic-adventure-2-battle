@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_composite_enemy_models_02_model_polygon_commands!.data:0xe2e30",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_meteor_herd_composite_enemy_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_01!.data:0xe2f14",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_model_03_polygon_commands!.data:0xe3048",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_meteor_herd_composite_enemy_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_02!.data:0xe32a8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_02"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_03_model_polygon_commands!.data:0xe36ac",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_meteor_herd_composite_enemy_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_03!.data:0xe379c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_03"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_04_model_polygon_commands!.data:0xe3900",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_meteor_herd_composite_enemy_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_04!.data:0xe39e4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_04"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_05_model_polygon_commands!.data:0xe3b18",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_meteor_herd_composite_enemy_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_05!.data:0xe3e60",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_05"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_model_07_polygon_commands!.data:0xe439c",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_meteor_herd_composite_enemy_models_model_07_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_06!.data:0xe45fc",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_06"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_06_model_polygon_commands!.data:0xe4a00",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_meteor_herd_composite_enemy_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_07!.data:0xe4af0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_07"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_07_model_polygon_commands!.data:0xe4c54",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_meteor_herd_composite_enemy_models_07_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_08!.data:0xe4ea8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_08"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_08_model_polygon_commands!.data:0xe5204",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_meteor_herd_composite_enemy_models_08_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_09!.data:0xe554c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_09"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_model_11_polygon_commands!.data:0xe5a88",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_meteor_herd_composite_enemy_models_model_11_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_10!.data:0xe5ce8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_10"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_09_model_polygon_commands!.data:0xe60ec",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_meteor_herd_composite_enemy_models_09_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_11!.data:0xe63f4",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_11"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_10_model_polygon_commands!.data:0xe6840",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_meteor_herd_composite_enemy_models_10_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_12!.data:0xe6dbc",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_12"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_11_model_polygon_commands!.data:0xe7460",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_meteor_herd_composite_enemy_models_11_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_13!.data:0xe7550",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_13"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_12_model_polygon_commands!.data:0xe76b4",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_meteor_herd_composite_enemy_models_12_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_14!.data:0xe7798",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_14"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_model_16_polygon_commands!.data:0xe78cc",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_meteor_herd_composite_enemy_models_model_16_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertex_commands_15!.data:0xe7b2c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertex_commands_15"
+    }
+  ]
+}

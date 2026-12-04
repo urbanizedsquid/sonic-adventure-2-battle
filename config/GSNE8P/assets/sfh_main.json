@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "criMpegVersionPrefix!.sdata2:0x803b1408",
+      "format": "asset:u8:5",
+      "name": "ASSET_criMpegVersionPrefix"
+    },
+    {
+      "symbol": "sofdecHeaderVersionString!.rodata:0x8017aa58",
+      "format": "asset:u8:49",
+      "name": "ASSET_sofdecHeaderVersionString"
+    },
+    {
+      "symbol": "sofdecStreamSignature!.rodata:0x8017aa8c",
+      "format": "asset:u8:25",
+      "name": "ASSET_sofdecStreamSignature"
+    }
+  ]
+}

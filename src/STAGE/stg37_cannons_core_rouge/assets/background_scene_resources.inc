@@ -1,0 +1,8994 @@
+
+#include "assets/stg37D/scene_resources_part_02.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern char cannons_core_rouge_kd_lk_un111_name[12];
+extern NJS_TEXNAME cannons_core_rouge_scene_01_texture_names[1];
+
+char cannons_core_rouge_kd_lk_un111_name[12] __attribute__((aligned(4))) = "kd_lk_un111";
+
+NJS_TEXNAME cannons_core_rouge_scene_01_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_scene_01_texture_names.inc"
+    { cannons_core_rouge_scene_01_texture_names_fields_0(cannons_core_rouge_kd_lk_un111_name) },
+};
+
+#include "OBJECT/chunk_geometry.h"
+
+/* SDK scene geometry and resource records, in original order. */
+typedef struct CnkDiffuseStream16 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[16];
+    Uint32 end;
+} CnkDiffuseStream16;
+size_assert(CnkDiffuseStream16, 268);
+
+typedef struct CnkDiffuseStream20 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[20];
+    Uint32 end;
+} CnkDiffuseStream20;
+size_assert(CnkDiffuseStream20, 332);
+
+typedef struct CnkDiffuseStream30 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[30];
+    Uint32 end;
+} CnkDiffuseStream30;
+size_assert(CnkDiffuseStream30, 492);
+
+typedef struct CnkDiffuseStream32 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[32];
+    Uint32 end;
+} CnkDiffuseStream32;
+size_assert(CnkDiffuseStream32, 524);
+
+typedef struct CnkDiffuseStream6 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[6];
+    Uint32 end;
+} CnkDiffuseStream6;
+size_assert(CnkDiffuseStream6, 108);
+
+typedef struct CnkDiffuseStream88 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[88];
+    Uint32 end;
+} CnkDiffuseStream88;
+size_assert(CnkDiffuseStream88, 1420);
+
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_01;
+extern Sint16 cannons_core_rouge_scene_model_01_polygon_commands[78];
+extern CnkDiffuseStream20 cannons_core_rouge_scene_vertex_commands_01;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_01;
+extern Sint16 cannons_core_rouge_scene_01_model_polygon_commands[18];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_02;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_01_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_01;
+extern Sint16 cannons_core_rouge_scene_02_model_polygon_commands[18];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_03;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_02_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_02;
+extern Sint16 cannons_core_rouge_scene_03_model_polygon_commands[18];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_04;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_03_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_03;
+extern Sint16 cannons_core_rouge_scene_04_model_polygon_commands[18];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_05;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_04_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_04;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_05;
+extern char cannons_core_rouge_kd_lk_un114_name[12];
+extern Sint16 cannons_core_rouge_scene_06_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_06;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_06_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_06;
+extern Sint16 cannons_core_rouge_scene_07_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_07;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_07_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_07;
+extern Sint16 cannons_core_rouge_scene_08_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_08;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_08_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_08;
+extern Sint16 cannons_core_rouge_scene_09_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_09;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_09_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_09;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_10;
+extern NJS_TEXNAME cannons_core_rouge_scene_02_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_02;
+extern Sint16 cannons_core_rouge_scene_11_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_10;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_11_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_11;
+extern Sint16 cannons_core_rouge_scene_12_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_11;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_12_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_12;
+extern Sint16 cannons_core_rouge_scene_13_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_12;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_13_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_13;
+extern Sint16 cannons_core_rouge_scene_14_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_13;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_14_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_14;
+extern Sint16 cannons_core_rouge_scene_15_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_14;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_15_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_15;
+extern Sint16 cannons_core_rouge_scene_16_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_15;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_16_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_16;
+extern Sint16 cannons_core_rouge_scene_17_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_16;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_17_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_17;
+extern Sint16 cannons_core_rouge_scene_18_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_17;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_18_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_18;
+extern Sint16 cannons_core_rouge_scene_19_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_18;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_19_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_19;
+extern Sint16 cannons_core_rouge_scene_20_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_19;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_20_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_20;
+extern Sint16 cannons_core_rouge_scene_21_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_20;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_21_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_21;
+extern Sint16 cannons_core_rouge_scene_22_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_21;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_22_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_22;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_23;
+extern NJS_TEXNAME cannons_core_rouge_scene_03_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_03;
+extern Sint16 cannons_core_rouge_scene_24_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_22;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_24_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_24;
+extern Sint16 cannons_core_rouge_scene_25_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_23;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_25_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_25;
+extern Sint16 cannons_core_rouge_scene_26_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_24;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_26_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_26;
+extern Sint16 cannons_core_rouge_scene_27_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_25;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_27_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_27;
+extern Sint16 cannons_core_rouge_scene_28_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_26;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_28_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_28;
+extern Sint16 cannons_core_rouge_scene_29_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_27;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_29_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_29;
+extern Sint16 cannons_core_rouge_scene_30_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_28;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_30_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_30;
+extern Sint16 cannons_core_rouge_scene_31_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_29;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_31_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_31;
+extern Sint16 cannons_core_rouge_scene_32_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_30;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_32_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_32;
+extern Sint16 cannons_core_rouge_scene_33_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_31;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_33_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_33;
+extern Sint16 cannons_core_rouge_scene_34_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_32;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_34_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_34;
+extern Sint16 cannons_core_rouge_scene_35_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_33;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_35_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_35;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_36;
+extern char cannons_core_rouge_kd_lk_un1021_name[13];
+extern NJS_TEXNAME cannons_core_rouge_scene_04_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_04;
+extern Sint16 cannons_core_rouge_scene_37_model_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_scene_vertex_commands_34;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_37_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_37;
+extern Sint16 cannons_core_rouge_scene_38_model_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_scene_vertex_commands_35;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_38_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_38;
+extern Sint16 cannons_core_rouge_scene_39_model_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_scene_vertex_commands_36;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_39_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_39;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_40;
+extern char cannons_core_rouge_kd_lk_un101_name[12];
+extern NJS_TEXNAME cannons_core_rouge_scene_05_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_05;
+extern Sint16 cannons_core_rouge_scene_41_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_37;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_41_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_41;
+extern Sint16 cannons_core_rouge_scene_42_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_38;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_42_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_42;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_43;
+extern NJS_TEXNAME cannons_core_rouge_scene_06_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_06;
+extern Sint16 cannons_core_rouge_scene_44_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_39;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_44_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_44;
+extern Sint16 cannons_core_rouge_scene_45_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_40;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_45_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_45;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_46;
+extern Sint16 cannons_core_rouge_scene_47_model_polygon_commands[112];
+extern CnkDiffuseStream32 cannons_core_rouge_scene_vertex_commands_41;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_47_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_47;
+extern Sint16 cannons_core_rouge_scene_48_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_42;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_48_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_48;
+extern Sint16 cannons_core_rouge_scene_49_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_43;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_49_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_49;
+extern Sint16 cannons_core_rouge_scene_50_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_44;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_50_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_50;
+extern Sint16 cannons_core_rouge_scene_51_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_45;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_51_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_51;
+extern Sint16 cannons_core_rouge_scene_52_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_46;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_52_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_52;
+extern Sint16 cannons_core_rouge_scene_53_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_47;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_53_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_53;
+extern Sint16 cannons_core_rouge_scene_54_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_48;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_54_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_54;
+extern Sint16 cannons_core_rouge_scene_55_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_49;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_55_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_55;
+extern Sint16 cannons_core_rouge_scene_56_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_50;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_56_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_56;
+extern Sint16 cannons_core_rouge_scene_57_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_51;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_57_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_57;
+extern Sint16 cannons_core_rouge_scene_58_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_52;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_58_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_58;
+extern Sint16 cannons_core_rouge_scene_59_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_53;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_59_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_59;
+extern Sint16 cannons_core_rouge_scene_60_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_54;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_60_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_60;
+extern Sint16 cannons_core_rouge_scene_61_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_55;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_61_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_61;
+extern Sint16 cannons_core_rouge_scene_62_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_56;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_62_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_62;
+extern Sint16 cannons_core_rouge_scene_63_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_57;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_63_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_63;
+extern Sint16 cannons_core_rouge_scene_64_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_58;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_64_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_64;
+extern Sint16 cannons_core_rouge_scene_65_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_59;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_65_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_65;
+extern Sint16 cannons_core_rouge_scene_66_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_60;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_66_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_66;
+extern Sint16 cannons_core_rouge_scene_67_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_61;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_67_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_67;
+extern Sint16 cannons_core_rouge_scene_68_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_62;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_68_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_68;
+extern Sint16 cannons_core_rouge_scene_69_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_63;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_69_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_69;
+extern Sint16 cannons_core_rouge_scene_70_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_64;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_70_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_70;
+extern Sint16 cannons_core_rouge_scene_71_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_65;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_71_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_71;
+extern Sint16 cannons_core_rouge_scene_72_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_66;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_72_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_72;
+extern Sint16 cannons_core_rouge_scene_73_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_67;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_73_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_73;
+extern Sint16 cannons_core_rouge_scene_74_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_68;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_74_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_74;
+extern Sint16 cannons_core_rouge_scene_75_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_69;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_75_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_75;
+extern Sint16 cannons_core_rouge_scene_76_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_70;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_76_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_76;
+extern Sint16 cannons_core_rouge_scene_77_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_71;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_77_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_77;
+extern Sint16 cannons_core_rouge_scene_78_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_72;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_78_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_78;
+extern Sint16 cannons_core_rouge_scene_79_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_73;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_79_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_79;
+extern Sint16 cannons_core_rouge_scene_80_model_polygon_commands[560];
+extern CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_74;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_80_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_80;
+extern char cannons_core_rouge_kd_lk_water3_name[13];
+extern NJS_TEXNAME cannons_core_rouge_scene_07_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_07;
+extern Sint16 cannons_core_rouge_scene_model_75_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_75;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_75;
+extern Sint16 cannons_core_rouge_scene_model_76_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_76;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_76;
+extern Sint16 cannons_core_rouge_scene_model_77_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_77;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_77;
+extern Sint16 cannons_core_rouge_scene_model_78_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_78;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_78;
+extern Sint16 cannons_core_rouge_scene_model_79_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_79;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_79;
+extern Sint16 cannons_core_rouge_scene_model_80_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_80;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_80;
+extern Sint16 cannons_core_rouge_scene_model_81_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_81;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_81;
+extern Sint16 cannons_core_rouge_scene_model_82_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_82;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_82;
+extern Sint16 cannons_core_rouge_scene_model_83_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_83;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_83;
+extern Sint16 cannons_core_rouge_scene_model_84_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_84;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_84;
+extern Sint16 cannons_core_rouge_scene_model_85_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_85;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_85;
+extern Sint16 cannons_core_rouge_scene_model_86_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_86;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_86;
+extern Sint16 cannons_core_rouge_scene_model_87_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_87;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_87;
+extern Sint16 cannons_core_rouge_scene_model_88_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_88;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_88;
+extern Sint16 cannons_core_rouge_scene_model_89_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_89;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_89;
+extern Sint16 cannons_core_rouge_scene_model_90_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_90;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_90;
+extern Sint16 cannons_core_rouge_scene_model_91_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_91;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_91;
+extern Sint16 cannons_core_rouge_scene_model_92_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_92;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_92;
+extern Sint16 cannons_core_rouge_scene_model_93_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_93;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_93;
+extern Sint16 cannons_core_rouge_scene_model_94_polygon_commands[184];
+extern CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_94;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_94;
+
+NJS_TEXLIST cannons_core_rouge_scene_texture_list_01 = {
+#include "assets/stg37D/cannons_core_rouge_scene_texture_list_01.inc"
+    cannons_core_rouge_scene_texture_list_01_fields_0(cannons_core_rouge_scene_01_texture_names)
+};
+
+Sint16 cannons_core_rouge_scene_model_01_polygon_commands[78] = {
+ASSET_cannons_core_rouge_scene_model_01_polygon_commands
+};
+
+CnkDiffuseStream20 cannons_core_rouge_scene_vertex_commands_01 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_01
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_01 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_01.inc"
+    cannons_core_rouge_scene_model_01_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_01, cannons_core_rouge_scene_model_01_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_01_model_polygon_commands[18] = {
+ASSET_cannons_core_rouge_scene_01_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_02 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_02
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_01_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_01_model.inc"
+    cannons_core_rouge_scene_01_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_02, cannons_core_rouge_scene_01_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_01 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_01.inc"
+    cannons_core_rouge_scene_object_01_fields_0(&cannons_core_rouge_scene_01_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_02_model_polygon_commands[18] = {
+ASSET_cannons_core_rouge_scene_02_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_03 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_03
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_02_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_02_model.inc"
+    cannons_core_rouge_scene_02_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_03, cannons_core_rouge_scene_02_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_02 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_02.inc"
+    cannons_core_rouge_scene_object_02_fields_0(&cannons_core_rouge_scene_02_model, NULL, &cannons_core_rouge_scene_object_01)
+};
+
+Sint16 cannons_core_rouge_scene_03_model_polygon_commands[18] = {
+ASSET_cannons_core_rouge_scene_03_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_04 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_04
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_03_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_03_model.inc"
+    cannons_core_rouge_scene_03_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_04, cannons_core_rouge_scene_03_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_03 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_03.inc"
+    cannons_core_rouge_scene_object_03_fields_0(&cannons_core_rouge_scene_03_model, NULL, &cannons_core_rouge_scene_object_02)
+};
+
+Sint16 cannons_core_rouge_scene_04_model_polygon_commands[18] = {
+ASSET_cannons_core_rouge_scene_04_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_05 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_05
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_04_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_04_model.inc"
+    cannons_core_rouge_scene_04_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_05, cannons_core_rouge_scene_04_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_04 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_04.inc"
+    cannons_core_rouge_scene_object_04_fields_0(&cannons_core_rouge_scene_04_model, NULL, &cannons_core_rouge_scene_object_03)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_05 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_05.inc"
+    cannons_core_rouge_scene_object_05_fields_0(NULL, &cannons_core_rouge_scene_object_04, NULL)
+};
+
+char cannons_core_rouge_kd_lk_un114_name[12] __attribute__((aligned(4))) = "kd_lk_un114";
+
+Sint16 cannons_core_rouge_scene_06_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_06_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_06 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_06
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_06_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_06_model.inc"
+    cannons_core_rouge_scene_06_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_06, cannons_core_rouge_scene_06_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_06 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_06.inc"
+    cannons_core_rouge_scene_object_06_fields_0(&cannons_core_rouge_scene_06_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_07_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_07_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_07 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_07
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_07_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_07_model.inc"
+    cannons_core_rouge_scene_07_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_07, cannons_core_rouge_scene_07_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_07 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_07.inc"
+    cannons_core_rouge_scene_object_07_fields_0(&cannons_core_rouge_scene_07_model, NULL, &cannons_core_rouge_scene_object_06)
+};
+
+Sint16 cannons_core_rouge_scene_08_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_08_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_08 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_08
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_08_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_08_model.inc"
+    cannons_core_rouge_scene_08_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_08, cannons_core_rouge_scene_08_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_08 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_08.inc"
+    cannons_core_rouge_scene_object_08_fields_0(&cannons_core_rouge_scene_08_model, NULL, &cannons_core_rouge_scene_object_07)
+};
+
+Sint16 cannons_core_rouge_scene_09_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_09_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_09 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_09
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_09_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_09_model.inc"
+    cannons_core_rouge_scene_09_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_09, cannons_core_rouge_scene_09_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_09 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_09.inc"
+    cannons_core_rouge_scene_object_09_fields_0(&cannons_core_rouge_scene_09_model, NULL, &cannons_core_rouge_scene_object_08)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_10 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_10.inc"
+    cannons_core_rouge_scene_object_10_fields_0(NULL, &cannons_core_rouge_scene_object_09, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_scene_02_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_scene_02_texture_names.inc"
+    { cannons_core_rouge_scene_02_texture_names_fields_0(cannons_core_rouge_kd_lk_un114_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_scene_texture_list_02 = {
+#include "assets/stg37D/cannons_core_rouge_scene_texture_list_02.inc"
+    cannons_core_rouge_scene_texture_list_02_fields_0(cannons_core_rouge_scene_02_texture_names)
+};
+
+Sint16 cannons_core_rouge_scene_11_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_11_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_10 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_10
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_11_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_11_model.inc"
+    cannons_core_rouge_scene_11_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_10, cannons_core_rouge_scene_11_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_11 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_11.inc"
+    cannons_core_rouge_scene_object_11_fields_0(&cannons_core_rouge_scene_11_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_12_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_12_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_11 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_11
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_12_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_12_model.inc"
+    cannons_core_rouge_scene_12_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_11, cannons_core_rouge_scene_12_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_12 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_12.inc"
+    cannons_core_rouge_scene_object_12_fields_0(&cannons_core_rouge_scene_12_model, NULL, &cannons_core_rouge_scene_object_11)
+};
+
+Sint16 cannons_core_rouge_scene_13_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_13_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_12 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_12
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_13_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_13_model.inc"
+    cannons_core_rouge_scene_13_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_12, cannons_core_rouge_scene_13_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_13 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_13.inc"
+    cannons_core_rouge_scene_object_13_fields_0(&cannons_core_rouge_scene_13_model, NULL, &cannons_core_rouge_scene_object_12)
+};
+
+Sint16 cannons_core_rouge_scene_14_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_14_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_13 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_13
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_14_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_14_model.inc"
+    cannons_core_rouge_scene_14_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_13, cannons_core_rouge_scene_14_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_14 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_14.inc"
+    cannons_core_rouge_scene_object_14_fields_0(&cannons_core_rouge_scene_14_model, NULL, &cannons_core_rouge_scene_object_13)
+};
+
+Sint16 cannons_core_rouge_scene_15_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_15_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_14 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_14
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_15_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_15_model.inc"
+    cannons_core_rouge_scene_15_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_14, cannons_core_rouge_scene_15_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_15 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_15.inc"
+    cannons_core_rouge_scene_object_15_fields_0(&cannons_core_rouge_scene_15_model, NULL, &cannons_core_rouge_scene_object_14)
+};
+
+Sint16 cannons_core_rouge_scene_16_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_16_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_15 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_15
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_16_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_16_model.inc"
+    cannons_core_rouge_scene_16_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_15, cannons_core_rouge_scene_16_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_16 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_16.inc"
+    cannons_core_rouge_scene_object_16_fields_0(&cannons_core_rouge_scene_16_model, NULL, &cannons_core_rouge_scene_object_15)
+};
+
+Sint16 cannons_core_rouge_scene_17_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_17_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_16 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_16
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_17_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_17_model.inc"
+    cannons_core_rouge_scene_17_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_16, cannons_core_rouge_scene_17_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_17 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_17.inc"
+    cannons_core_rouge_scene_object_17_fields_0(&cannons_core_rouge_scene_17_model, NULL, &cannons_core_rouge_scene_object_16)
+};
+
+Sint16 cannons_core_rouge_scene_18_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_18_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_17 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_17
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_18_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_18_model.inc"
+    cannons_core_rouge_scene_18_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_17, cannons_core_rouge_scene_18_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_18 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_18.inc"
+    cannons_core_rouge_scene_object_18_fields_0(&cannons_core_rouge_scene_18_model, NULL, &cannons_core_rouge_scene_object_17)
+};
+
+Sint16 cannons_core_rouge_scene_19_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_19_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_18 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_18
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_19_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_19_model.inc"
+    cannons_core_rouge_scene_19_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_18, cannons_core_rouge_scene_19_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_19 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_19.inc"
+    cannons_core_rouge_scene_object_19_fields_0(&cannons_core_rouge_scene_19_model, NULL, &cannons_core_rouge_scene_object_18)
+};
+
+Sint16 cannons_core_rouge_scene_20_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_20_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_19 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_19
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_20_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_20_model.inc"
+    cannons_core_rouge_scene_20_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_19, cannons_core_rouge_scene_20_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_20 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_20.inc"
+    cannons_core_rouge_scene_object_20_fields_0(&cannons_core_rouge_scene_20_model, NULL, &cannons_core_rouge_scene_object_19)
+};
+
+Sint16 cannons_core_rouge_scene_21_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_21_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_20 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_20
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_21_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_21_model.inc"
+    cannons_core_rouge_scene_21_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_20, cannons_core_rouge_scene_21_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_21 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_21.inc"
+    cannons_core_rouge_scene_object_21_fields_0(&cannons_core_rouge_scene_21_model, NULL, &cannons_core_rouge_scene_object_20)
+};
+
+Sint16 cannons_core_rouge_scene_22_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_22_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_21 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_21
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_22_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_22_model.inc"
+    cannons_core_rouge_scene_22_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_21, cannons_core_rouge_scene_22_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_22 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_22.inc"
+    cannons_core_rouge_scene_object_22_fields_0(&cannons_core_rouge_scene_22_model, NULL, &cannons_core_rouge_scene_object_21)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_23 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_23.inc"
+    cannons_core_rouge_scene_object_23_fields_0(NULL, &cannons_core_rouge_scene_object_22, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_scene_03_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_scene_03_texture_names.inc"
+    { cannons_core_rouge_scene_03_texture_names_fields_0(cannons_core_rouge_kd_lk_un114_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_scene_texture_list_03 = {
+#include "assets/stg37D/cannons_core_rouge_scene_texture_list_03.inc"
+    cannons_core_rouge_scene_texture_list_03_fields_0(cannons_core_rouge_scene_03_texture_names)
+};
+
+Sint16 cannons_core_rouge_scene_24_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_24_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_22 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_22
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_24_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_24_model.inc"
+    cannons_core_rouge_scene_24_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_22, cannons_core_rouge_scene_24_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_24 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_24.inc"
+    cannons_core_rouge_scene_object_24_fields_0(&cannons_core_rouge_scene_24_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_25_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_25_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_23 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_23
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_25_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_25_model.inc"
+    cannons_core_rouge_scene_25_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_23, cannons_core_rouge_scene_25_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_25 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_25.inc"
+    cannons_core_rouge_scene_object_25_fields_0(&cannons_core_rouge_scene_25_model, NULL, &cannons_core_rouge_scene_object_24)
+};
+
+Sint16 cannons_core_rouge_scene_26_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_26_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_24 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_24
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_26_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_26_model.inc"
+    cannons_core_rouge_scene_26_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_24, cannons_core_rouge_scene_26_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_26 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_26.inc"
+    cannons_core_rouge_scene_object_26_fields_0(&cannons_core_rouge_scene_26_model, NULL, &cannons_core_rouge_scene_object_25)
+};
+
+Sint16 cannons_core_rouge_scene_27_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_27_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_25 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_25
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_27_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_27_model.inc"
+    cannons_core_rouge_scene_27_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_25, cannons_core_rouge_scene_27_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_27 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_27.inc"
+    cannons_core_rouge_scene_object_27_fields_0(&cannons_core_rouge_scene_27_model, NULL, &cannons_core_rouge_scene_object_26)
+};
+
+Sint16 cannons_core_rouge_scene_28_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_28_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_26 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_26
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_28_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_28_model.inc"
+    cannons_core_rouge_scene_28_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_26, cannons_core_rouge_scene_28_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_28 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_28.inc"
+    cannons_core_rouge_scene_object_28_fields_0(&cannons_core_rouge_scene_28_model, NULL, &cannons_core_rouge_scene_object_27)
+};
+
+Sint16 cannons_core_rouge_scene_29_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_29_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_27 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_27
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_29_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_29_model.inc"
+    cannons_core_rouge_scene_29_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_27, cannons_core_rouge_scene_29_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_29 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_29.inc"
+    cannons_core_rouge_scene_object_29_fields_0(&cannons_core_rouge_scene_29_model, NULL, &cannons_core_rouge_scene_object_28)
+};
+
+Sint16 cannons_core_rouge_scene_30_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_30_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_28 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_28
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_30_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_30_model.inc"
+    cannons_core_rouge_scene_30_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_28, cannons_core_rouge_scene_30_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_30 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_30.inc"
+    cannons_core_rouge_scene_object_30_fields_0(&cannons_core_rouge_scene_30_model, NULL, &cannons_core_rouge_scene_object_29)
+};
+
+Sint16 cannons_core_rouge_scene_31_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_31_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_29 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_29
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_31_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_31_model.inc"
+    cannons_core_rouge_scene_31_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_29, cannons_core_rouge_scene_31_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_31 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_31.inc"
+    cannons_core_rouge_scene_object_31_fields_0(&cannons_core_rouge_scene_31_model, NULL, &cannons_core_rouge_scene_object_30)
+};
+
+Sint16 cannons_core_rouge_scene_32_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_32_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_30 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_30
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_32_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_32_model.inc"
+    cannons_core_rouge_scene_32_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_30, cannons_core_rouge_scene_32_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_32 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_32.inc"
+    cannons_core_rouge_scene_object_32_fields_0(&cannons_core_rouge_scene_32_model, NULL, &cannons_core_rouge_scene_object_31)
+};
+
+Sint16 cannons_core_rouge_scene_33_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_33_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_31 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_31
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_33_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_33_model.inc"
+    cannons_core_rouge_scene_33_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_31, cannons_core_rouge_scene_33_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_33 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_33.inc"
+    cannons_core_rouge_scene_object_33_fields_0(&cannons_core_rouge_scene_33_model, NULL, &cannons_core_rouge_scene_object_32)
+};
+
+Sint16 cannons_core_rouge_scene_34_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_34_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_32 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_32
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_34_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_34_model.inc"
+    cannons_core_rouge_scene_34_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_32, cannons_core_rouge_scene_34_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_34 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_34.inc"
+    cannons_core_rouge_scene_object_34_fields_0(&cannons_core_rouge_scene_34_model, NULL, &cannons_core_rouge_scene_object_33)
+};
+
+Sint16 cannons_core_rouge_scene_35_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_35_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_33 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_33
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_35_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_35_model.inc"
+    cannons_core_rouge_scene_35_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_33, cannons_core_rouge_scene_35_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_35 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_35.inc"
+    cannons_core_rouge_scene_object_35_fields_0(&cannons_core_rouge_scene_35_model, NULL, &cannons_core_rouge_scene_object_34)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_36 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_36.inc"
+    cannons_core_rouge_scene_object_36_fields_0(NULL, &cannons_core_rouge_scene_object_35, NULL)
+};
+
+char cannons_core_rouge_kd_lk_un1021_name[13] __attribute__((aligned(4))) = "kd_lk_un1021";
+
+NJS_TEXNAME cannons_core_rouge_scene_04_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_scene_04_texture_names.inc"
+    { cannons_core_rouge_scene_04_texture_names_fields_0(cannons_core_rouge_kd_lk_un1021_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_scene_texture_list_04 = {
+#include "assets/stg37D/cannons_core_rouge_scene_texture_list_04.inc"
+    cannons_core_rouge_scene_texture_list_04_fields_0(cannons_core_rouge_scene_04_texture_names)
+};
+
+Sint16 cannons_core_rouge_scene_37_model_polygon_commands[64] = {
+ASSET_cannons_core_rouge_scene_37_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_scene_vertex_commands_34 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_34
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_37_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_37_model.inc"
+    cannons_core_rouge_scene_37_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_34, cannons_core_rouge_scene_37_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_37 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_37.inc"
+    cannons_core_rouge_scene_object_37_fields_0(&cannons_core_rouge_scene_37_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_38_model_polygon_commands[64] = {
+ASSET_cannons_core_rouge_scene_38_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_scene_vertex_commands_35 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_35
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_38_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_38_model.inc"
+    cannons_core_rouge_scene_38_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_35, cannons_core_rouge_scene_38_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_38 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_38.inc"
+    cannons_core_rouge_scene_object_38_fields_0(&cannons_core_rouge_scene_38_model, NULL, &cannons_core_rouge_scene_object_37)
+};
+
+Sint16 cannons_core_rouge_scene_39_model_polygon_commands[64] = {
+ASSET_cannons_core_rouge_scene_39_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_scene_vertex_commands_36 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_36
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_39_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_39_model.inc"
+    cannons_core_rouge_scene_39_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_36, cannons_core_rouge_scene_39_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_39 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_39.inc"
+    cannons_core_rouge_scene_object_39_fields_0(&cannons_core_rouge_scene_39_model, NULL, &cannons_core_rouge_scene_object_38)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_40 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_40.inc"
+    cannons_core_rouge_scene_object_40_fields_0(NULL, &cannons_core_rouge_scene_object_39, NULL)
+};
+
+char cannons_core_rouge_kd_lk_un101_name[12] __attribute__((aligned(4))) = "kd_lk_un101";
+
+NJS_TEXNAME cannons_core_rouge_scene_05_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_scene_05_texture_names.inc"
+    { cannons_core_rouge_scene_05_texture_names_fields_0(cannons_core_rouge_kd_lk_un101_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_scene_texture_list_05 = {
+#include "assets/stg37D/cannons_core_rouge_scene_texture_list_05.inc"
+    cannons_core_rouge_scene_texture_list_05_fields_0(cannons_core_rouge_scene_05_texture_names)
+};
+
+Sint16 cannons_core_rouge_scene_41_model_polygon_commands[274] = {
+ASSET_cannons_core_rouge_scene_41_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_37 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_37
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_41_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_41_model.inc"
+    cannons_core_rouge_scene_41_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_37, cannons_core_rouge_scene_41_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_41 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_41.inc"
+    cannons_core_rouge_scene_object_41_fields_0(&cannons_core_rouge_scene_41_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_42_model_polygon_commands[274] = {
+ASSET_cannons_core_rouge_scene_42_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_38 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_38
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_42_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_42_model.inc"
+    cannons_core_rouge_scene_42_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_38, cannons_core_rouge_scene_42_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_42 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_42.inc"
+    cannons_core_rouge_scene_object_42_fields_0(&cannons_core_rouge_scene_42_model, NULL, &cannons_core_rouge_scene_object_41)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_43 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_43.inc"
+    cannons_core_rouge_scene_object_43_fields_0(NULL, &cannons_core_rouge_scene_object_42, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_scene_06_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_scene_06_texture_names.inc"
+    { cannons_core_rouge_scene_06_texture_names_fields_0(cannons_core_rouge_kd_lk_un101_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_scene_texture_list_06 = {
+#include "assets/stg37D/cannons_core_rouge_scene_texture_list_06.inc"
+    cannons_core_rouge_scene_texture_list_06_fields_0(cannons_core_rouge_scene_06_texture_names)
+};
+
+Sint16 cannons_core_rouge_scene_44_model_polygon_commands[274] = {
+ASSET_cannons_core_rouge_scene_44_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_39 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_39
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_44_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_44_model.inc"
+    cannons_core_rouge_scene_44_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_39, cannons_core_rouge_scene_44_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_44 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_44.inc"
+    cannons_core_rouge_scene_object_44_fields_0(&cannons_core_rouge_scene_44_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_45_model_polygon_commands[274] = {
+ASSET_cannons_core_rouge_scene_45_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_40 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_40
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_45_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_45_model.inc"
+    cannons_core_rouge_scene_45_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_40, cannons_core_rouge_scene_45_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_45 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_45.inc"
+    cannons_core_rouge_scene_object_45_fields_0(&cannons_core_rouge_scene_45_model, NULL, &cannons_core_rouge_scene_object_44)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_46 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_46.inc"
+    cannons_core_rouge_scene_object_46_fields_0(NULL, &cannons_core_rouge_scene_object_45, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_47_model_polygon_commands[112] = {
+ASSET_cannons_core_rouge_scene_47_model_polygon_commands
+};
+
+CnkDiffuseStream32 cannons_core_rouge_scene_vertex_commands_41 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_41
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_47_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_47_model.inc"
+    cannons_core_rouge_scene_47_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_41, cannons_core_rouge_scene_47_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_47 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_47.inc"
+    cannons_core_rouge_scene_object_47_fields_0(&cannons_core_rouge_scene_47_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_48_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_scene_48_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_scene_vertex_commands_42 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_42
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_48_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_48_model.inc"
+    cannons_core_rouge_scene_48_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_42, cannons_core_rouge_scene_48_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_48 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_48.inc"
+    cannons_core_rouge_scene_object_48_fields_0(&cannons_core_rouge_scene_48_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_49_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_49_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_43 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_43
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_49_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_49_model.inc"
+    cannons_core_rouge_scene_49_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_43, cannons_core_rouge_scene_49_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_49 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_49.inc"
+    cannons_core_rouge_scene_object_49_fields_0(&cannons_core_rouge_scene_49_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_scene_50_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_50_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_44 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_44
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_50_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_50_model.inc"
+    cannons_core_rouge_scene_50_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_44, cannons_core_rouge_scene_50_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_50 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_50.inc"
+    cannons_core_rouge_scene_object_50_fields_0(&cannons_core_rouge_scene_50_model, NULL, &cannons_core_rouge_scene_object_49)
+};
+
+Sint16 cannons_core_rouge_scene_51_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_51_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_45 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_45
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_51_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_51_model.inc"
+    cannons_core_rouge_scene_51_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_45, cannons_core_rouge_scene_51_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_51 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_51.inc"
+    cannons_core_rouge_scene_object_51_fields_0(&cannons_core_rouge_scene_51_model, NULL, &cannons_core_rouge_scene_object_50)
+};
+
+Sint16 cannons_core_rouge_scene_52_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_52_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_46 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_46
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_52_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_52_model.inc"
+    cannons_core_rouge_scene_52_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_46, cannons_core_rouge_scene_52_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_52 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_52.inc"
+    cannons_core_rouge_scene_object_52_fields_0(&cannons_core_rouge_scene_52_model, NULL, &cannons_core_rouge_scene_object_51)
+};
+
+Sint16 cannons_core_rouge_scene_53_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_53_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_47 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_47
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_53_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_53_model.inc"
+    cannons_core_rouge_scene_53_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_47, cannons_core_rouge_scene_53_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_53 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_53.inc"
+    cannons_core_rouge_scene_object_53_fields_0(&cannons_core_rouge_scene_53_model, NULL, &cannons_core_rouge_scene_object_52)
+};
+
+Sint16 cannons_core_rouge_scene_54_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_54_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_48 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_48
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_54_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_54_model.inc"
+    cannons_core_rouge_scene_54_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_48, cannons_core_rouge_scene_54_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_54 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_54.inc"
+    cannons_core_rouge_scene_object_54_fields_0(&cannons_core_rouge_scene_54_model, NULL, &cannons_core_rouge_scene_object_53)
+};
+
+Sint16 cannons_core_rouge_scene_55_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_55_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_49 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_49
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_55_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_55_model.inc"
+    cannons_core_rouge_scene_55_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_49, cannons_core_rouge_scene_55_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_55 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_55.inc"
+    cannons_core_rouge_scene_object_55_fields_0(&cannons_core_rouge_scene_55_model, NULL, &cannons_core_rouge_scene_object_54)
+};
+
+Sint16 cannons_core_rouge_scene_56_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_56_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_50 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_50
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_56_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_56_model.inc"
+    cannons_core_rouge_scene_56_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_50, cannons_core_rouge_scene_56_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_56 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_56.inc"
+    cannons_core_rouge_scene_object_56_fields_0(&cannons_core_rouge_scene_56_model, NULL, &cannons_core_rouge_scene_object_55)
+};
+
+Sint16 cannons_core_rouge_scene_57_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_57_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_51 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_51
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_57_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_57_model.inc"
+    cannons_core_rouge_scene_57_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_51, cannons_core_rouge_scene_57_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_57 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_57.inc"
+    cannons_core_rouge_scene_object_57_fields_0(&cannons_core_rouge_scene_57_model, NULL, &cannons_core_rouge_scene_object_56)
+};
+
+Sint16 cannons_core_rouge_scene_58_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_58_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_52 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_52
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_58_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_58_model.inc"
+    cannons_core_rouge_scene_58_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_52, cannons_core_rouge_scene_58_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_58 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_58.inc"
+    cannons_core_rouge_scene_object_58_fields_0(&cannons_core_rouge_scene_58_model, NULL, &cannons_core_rouge_scene_object_57)
+};
+
+Sint16 cannons_core_rouge_scene_59_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_59_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_53 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_53
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_59_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_59_model.inc"
+    cannons_core_rouge_scene_59_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_53, cannons_core_rouge_scene_59_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_59 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_59.inc"
+    cannons_core_rouge_scene_object_59_fields_0(&cannons_core_rouge_scene_59_model, NULL, &cannons_core_rouge_scene_object_58)
+};
+
+Sint16 cannons_core_rouge_scene_60_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_60_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_54 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_54
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_60_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_60_model.inc"
+    cannons_core_rouge_scene_60_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_54, cannons_core_rouge_scene_60_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_60 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_60.inc"
+    cannons_core_rouge_scene_object_60_fields_0(&cannons_core_rouge_scene_60_model, NULL, &cannons_core_rouge_scene_object_59)
+};
+
+Sint16 cannons_core_rouge_scene_61_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_61_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_55 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_55
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_61_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_61_model.inc"
+    cannons_core_rouge_scene_61_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_55, cannons_core_rouge_scene_61_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_61 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_61.inc"
+    cannons_core_rouge_scene_object_61_fields_0(&cannons_core_rouge_scene_61_model, NULL, &cannons_core_rouge_scene_object_60)
+};
+
+Sint16 cannons_core_rouge_scene_62_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_62_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_56 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_56
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_62_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_62_model.inc"
+    cannons_core_rouge_scene_62_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_56, cannons_core_rouge_scene_62_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_62 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_62.inc"
+    cannons_core_rouge_scene_object_62_fields_0(&cannons_core_rouge_scene_62_model, NULL, &cannons_core_rouge_scene_object_61)
+};
+
+Sint16 cannons_core_rouge_scene_63_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_63_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_57 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_57
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_63_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_63_model.inc"
+    cannons_core_rouge_scene_63_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_57, cannons_core_rouge_scene_63_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_63 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_63.inc"
+    cannons_core_rouge_scene_object_63_fields_0(&cannons_core_rouge_scene_63_model, NULL, &cannons_core_rouge_scene_object_62)
+};
+
+Sint16 cannons_core_rouge_scene_64_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_64_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_58 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_58
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_64_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_64_model.inc"
+    cannons_core_rouge_scene_64_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_58, cannons_core_rouge_scene_64_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_64 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_64.inc"
+    cannons_core_rouge_scene_object_64_fields_0(&cannons_core_rouge_scene_64_model, NULL, &cannons_core_rouge_scene_object_63)
+};
+
+Sint16 cannons_core_rouge_scene_65_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_65_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_59 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_59
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_65_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_65_model.inc"
+    cannons_core_rouge_scene_65_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_59, cannons_core_rouge_scene_65_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_65 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_65.inc"
+    cannons_core_rouge_scene_object_65_fields_0(&cannons_core_rouge_scene_65_model, NULL, &cannons_core_rouge_scene_object_64)
+};
+
+Sint16 cannons_core_rouge_scene_66_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_66_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_60 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_60
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_66_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_66_model.inc"
+    cannons_core_rouge_scene_66_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_60, cannons_core_rouge_scene_66_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_66 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_66.inc"
+    cannons_core_rouge_scene_object_66_fields_0(&cannons_core_rouge_scene_66_model, NULL, &cannons_core_rouge_scene_object_65)
+};
+
+Sint16 cannons_core_rouge_scene_67_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_67_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_61 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_61
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_67_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_67_model.inc"
+    cannons_core_rouge_scene_67_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_61, cannons_core_rouge_scene_67_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_67 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_67.inc"
+    cannons_core_rouge_scene_object_67_fields_0(&cannons_core_rouge_scene_67_model, NULL, &cannons_core_rouge_scene_object_66)
+};
+
+Sint16 cannons_core_rouge_scene_68_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_68_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_62 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_62
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_68_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_68_model.inc"
+    cannons_core_rouge_scene_68_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_62, cannons_core_rouge_scene_68_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_68 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_68.inc"
+    cannons_core_rouge_scene_object_68_fields_0(&cannons_core_rouge_scene_68_model, NULL, &cannons_core_rouge_scene_object_67)
+};
+
+Sint16 cannons_core_rouge_scene_69_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_69_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_63 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_63
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_69_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_69_model.inc"
+    cannons_core_rouge_scene_69_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_63, cannons_core_rouge_scene_69_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_69 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_69.inc"
+    cannons_core_rouge_scene_object_69_fields_0(&cannons_core_rouge_scene_69_model, NULL, &cannons_core_rouge_scene_object_68)
+};
+
+Sint16 cannons_core_rouge_scene_70_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_70_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_64 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_64
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_70_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_70_model.inc"
+    cannons_core_rouge_scene_70_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_64, cannons_core_rouge_scene_70_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_70 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_70.inc"
+    cannons_core_rouge_scene_object_70_fields_0(&cannons_core_rouge_scene_70_model, NULL, &cannons_core_rouge_scene_object_69)
+};
+
+Sint16 cannons_core_rouge_scene_71_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_71_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_65 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_65
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_71_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_71_model.inc"
+    cannons_core_rouge_scene_71_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_65, cannons_core_rouge_scene_71_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_71 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_71.inc"
+    cannons_core_rouge_scene_object_71_fields_0(&cannons_core_rouge_scene_71_model, NULL, &cannons_core_rouge_scene_object_70)
+};
+
+Sint16 cannons_core_rouge_scene_72_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_72_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_66 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_66
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_72_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_72_model.inc"
+    cannons_core_rouge_scene_72_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_66, cannons_core_rouge_scene_72_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_72 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_72.inc"
+    cannons_core_rouge_scene_object_72_fields_0(&cannons_core_rouge_scene_72_model, NULL, &cannons_core_rouge_scene_object_71)
+};
+
+Sint16 cannons_core_rouge_scene_73_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_73_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_67 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_67
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_73_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_73_model.inc"
+    cannons_core_rouge_scene_73_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_67, cannons_core_rouge_scene_73_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_73 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_73.inc"
+    cannons_core_rouge_scene_object_73_fields_0(&cannons_core_rouge_scene_73_model, NULL, &cannons_core_rouge_scene_object_72)
+};
+
+Sint16 cannons_core_rouge_scene_74_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_74_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_68 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_68
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_74_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_74_model.inc"
+    cannons_core_rouge_scene_74_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_68, cannons_core_rouge_scene_74_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_74 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_74.inc"
+    cannons_core_rouge_scene_object_74_fields_0(&cannons_core_rouge_scene_74_model, NULL, &cannons_core_rouge_scene_object_73)
+};
+
+Sint16 cannons_core_rouge_scene_75_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_75_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_69 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_69
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_75_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_75_model.inc"
+    cannons_core_rouge_scene_75_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_69, cannons_core_rouge_scene_75_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_75 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_75.inc"
+    cannons_core_rouge_scene_object_75_fields_0(&cannons_core_rouge_scene_75_model, NULL, &cannons_core_rouge_scene_object_74)
+};
+
+Sint16 cannons_core_rouge_scene_76_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_76_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_70 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_70
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_76_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_76_model.inc"
+    cannons_core_rouge_scene_76_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_70, cannons_core_rouge_scene_76_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_76 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_76.inc"
+    cannons_core_rouge_scene_object_76_fields_0(&cannons_core_rouge_scene_76_model, NULL, &cannons_core_rouge_scene_object_75)
+};
+
+Sint16 cannons_core_rouge_scene_77_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_77_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_71 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_71
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_77_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_77_model.inc"
+    cannons_core_rouge_scene_77_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_71, cannons_core_rouge_scene_77_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_77 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_77.inc"
+    cannons_core_rouge_scene_object_77_fields_0(&cannons_core_rouge_scene_77_model, NULL, &cannons_core_rouge_scene_object_76)
+};
+
+Sint16 cannons_core_rouge_scene_78_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_78_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_72 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_72
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_78_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_78_model.inc"
+    cannons_core_rouge_scene_78_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_72, cannons_core_rouge_scene_78_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_78 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_78.inc"
+    cannons_core_rouge_scene_object_78_fields_0(&cannons_core_rouge_scene_78_model, NULL, &cannons_core_rouge_scene_object_77)
+};
+
+Sint16 cannons_core_rouge_scene_79_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_79_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_73 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_73
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_79_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_79_model.inc"
+    cannons_core_rouge_scene_79_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_73, cannons_core_rouge_scene_79_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_79 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_79.inc"
+    cannons_core_rouge_scene_object_79_fields_0(&cannons_core_rouge_scene_79_model, NULL, &cannons_core_rouge_scene_object_78)
+};
+
+Sint16 cannons_core_rouge_scene_80_model_polygon_commands[560] = {
+ASSET_cannons_core_rouge_scene_80_model_polygon_commands
+};
+
+CnkDiffuseStream88 cannons_core_rouge_scene_vertex_commands_74 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_74
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_80_model = {
+#include "assets/stg37D/cannons_core_rouge_scene_80_model.inc"
+    cannons_core_rouge_scene_80_model_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_74, cannons_core_rouge_scene_80_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_80 = {
+#include "assets/stg37D/cannons_core_rouge_scene_object_80.inc"
+    cannons_core_rouge_scene_object_80_fields_0(&cannons_core_rouge_scene_80_model, NULL, &cannons_core_rouge_scene_object_79)
+};
+
+char cannons_core_rouge_kd_lk_water3_name[13] __attribute__((aligned(4))) = "kd_lk_water3";
+
+NJS_TEXNAME cannons_core_rouge_scene_07_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_scene_07_texture_names.inc"
+    { cannons_core_rouge_scene_07_texture_names_fields_0(cannons_core_rouge_kd_lk_water3_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_scene_texture_list_07 = {
+#include "assets/stg37D/cannons_core_rouge_scene_texture_list_07.inc"
+    cannons_core_rouge_scene_texture_list_07_fields_0(cannons_core_rouge_scene_07_texture_names)
+};
+
+Sint16 cannons_core_rouge_scene_model_75_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_75_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_75 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_75
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_75 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_75.inc"
+    cannons_core_rouge_scene_model_75_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_75, cannons_core_rouge_scene_model_75_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_76_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_76_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_76 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_76
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_76 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_76.inc"
+    cannons_core_rouge_scene_model_76_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_76, cannons_core_rouge_scene_model_76_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_77_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_77_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_77 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_77
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_77 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_77.inc"
+    cannons_core_rouge_scene_model_77_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_77, cannons_core_rouge_scene_model_77_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_78_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_78_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_78 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_78
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_78 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_78.inc"
+    cannons_core_rouge_scene_model_78_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_78, cannons_core_rouge_scene_model_78_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_79_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_79_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_79 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_79
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_79 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_79.inc"
+    cannons_core_rouge_scene_model_79_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_79, cannons_core_rouge_scene_model_79_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_80_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_80_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_80 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_80
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_80 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_80.inc"
+    cannons_core_rouge_scene_model_80_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_80, cannons_core_rouge_scene_model_80_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_81_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_81_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_81 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_81
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_81 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_81.inc"
+    cannons_core_rouge_scene_model_81_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_81, cannons_core_rouge_scene_model_81_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_82_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_82_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_82 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_82
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_82 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_82.inc"
+    cannons_core_rouge_scene_model_82_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_82, cannons_core_rouge_scene_model_82_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_83_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_83_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_83 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_83
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_83 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_83.inc"
+    cannons_core_rouge_scene_model_83_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_83, cannons_core_rouge_scene_model_83_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_84_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_84_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_84 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_84
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_84 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_84.inc"
+    cannons_core_rouge_scene_model_84_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_84, cannons_core_rouge_scene_model_84_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_85_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_85_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_85 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_85
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_85 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_85.inc"
+    cannons_core_rouge_scene_model_85_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_85, cannons_core_rouge_scene_model_85_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_86_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_86_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_86 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_86
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_86 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_86.inc"
+    cannons_core_rouge_scene_model_86_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_86, cannons_core_rouge_scene_model_86_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_87_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_87_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_87 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_87
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_87 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_87.inc"
+    cannons_core_rouge_scene_model_87_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_87, cannons_core_rouge_scene_model_87_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_88_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_88_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_88 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_88
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_88 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_88.inc"
+    cannons_core_rouge_scene_model_88_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_88, cannons_core_rouge_scene_model_88_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_89_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_89_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_89 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_89
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_89 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_89.inc"
+    cannons_core_rouge_scene_model_89_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_89, cannons_core_rouge_scene_model_89_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_90_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_90_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_90 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_90
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_90 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_90.inc"
+    cannons_core_rouge_scene_model_90_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_90, cannons_core_rouge_scene_model_90_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_91_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_91_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_91 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_91
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_91 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_91.inc"
+    cannons_core_rouge_scene_model_91_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_91, cannons_core_rouge_scene_model_91_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_92_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_92_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_92 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_92
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_92 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_92.inc"
+    cannons_core_rouge_scene_model_92_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_92, cannons_core_rouge_scene_model_92_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_93_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_93_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_93 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_93
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_93 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_93.inc"
+    cannons_core_rouge_scene_model_93_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_93, cannons_core_rouge_scene_model_93_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_scene_model_94_polygon_commands[184] = {
+ASSET_cannons_core_rouge_scene_model_94_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_scene_vertex_commands_94 = {
+ASSET_cannons_core_rouge_scene_vertex_commands_94
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_model_94 = {
+#include "assets/stg37D/cannons_core_rouge_scene_model_94.inc"
+    cannons_core_rouge_scene_model_94_fields_0((Sint32*)&cannons_core_rouge_scene_vertex_commands_94, cannons_core_rouge_scene_model_94_polygon_commands)
+};
+
+#include "include/MAIN/chunk_texture_animation.h"
+
+typedef struct {
+    s16 stripCount;
+    s16 frameCount;
+    struct {
+        s16 polygonOffset;
+        s16 vertexCount;
+        ChunkAnimationUV offsets[14];
+    } first;
+    struct {
+        s16 polygonOffset;
+        s16 vertexCount;
+        ChunkAnimationUV offsets[3];
+    } second;
+    struct {
+        s16 polygonOffset;
+        s16 vertexCount;
+        ChunkAnimationUV offsets[13];
+    } third;
+} SceneUVKeys;
+size_assert(SceneUVKeys, 136);
+
+SceneUVKeys cannons_core_rouge_scene_scene_uvkeys = {
+ASSET_cannons_core_rouge_scene_scene_uvkeys
+};
+
+ChunkMaterialAnimationGC cannons_core_rouge_scene_chunk_material_animation = {
+#include "assets/stg37D/cannons_core_rouge_scene_chunk_material_animation.inc"
+    cannons_core_rouge_scene_chunk_material_animation_fields_0(NULL, (const ChunkAnimationKeys *)&cannons_core_rouge_scene_scene_uvkeys, NULL, NULL, NULL)
+};
+
+#include "assets/stg37D/ninja_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[21];
+    Uint32 end;
+} CnkDiffuseStream21;
+typedef char CheckSize_CnkDiffuseStream21[(sizeof(CnkDiffuseStream21)==348)?1:-1];
+extern Sint16 cannons_core_rouge_ninja_01_model_polygon_commands[106];
+extern CnkDiffuseStream21 cannons_core_rouge_background_model_vertex_commands;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_01_model;
+
+Sint16 cannons_core_rouge_ninja_01_model_polygon_commands[106] = {
+ASSET_cannons_core_rouge_ninja_01_model_polygon_commands
+};
+
+CnkDiffuseStream21 cannons_core_rouge_background_model_vertex_commands = {
+ASSET_cannons_core_rouge_background_model_vertex_commands
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_01_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_01_model.inc"
+    cannons_core_rouge_ninja_01_model_fields_0((Sint32*)&cannons_core_rouge_background_model_vertex_commands, cannons_core_rouge_ninja_01_model_polygon_commands)
+};
+
+
+/* SDK scene geometry and resource records, in original order. */
+size_assert(CnkDiffuseStream6, 108);
+
+typedef struct CnkDiffuseStream61 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[61];
+    Uint32 end;
+} CnkDiffuseStream61;
+size_assert(CnkDiffuseStream61, 988);
+
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_01;
+extern Sint16 cannons_core_rouge_ninja_02_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_ninja_vertex_commands_01;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_02_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_02;
+extern char cannons_core_rouge_ninja_kd_lk_un113_name[12];
+extern NJS_TEXNAME cannons_core_rouge_ninja_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_ninja_texture_list;
+extern Sint16 cannons_core_rouge_ninja_03_model_polygon_commands[264];
+extern CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_02;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_03_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_03;
+extern Sint16 cannons_core_rouge_ninja_04_model_polygon_commands[264];
+extern CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_03;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_04_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_04;
+extern Sint16 cannons_core_rouge_ninja_05_model_polygon_commands[264];
+extern CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_04;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_05_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_05;
+extern Sint16 cannons_core_rouge_ninja_06_model_polygon_commands[264];
+extern CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_05;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_06_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_06;
+extern Sint16 cannons_core_rouge_ninja_07_model_polygon_commands[264];
+extern CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_06;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_07_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_07;
+extern Sint16 cannons_core_rouge_ninja_08_model_polygon_commands[264];
+extern CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_07;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_08_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_08;
+extern Sint16 cannons_core_rouge_ninja_09_model_polygon_commands[264];
+extern CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_08;
+extern NJS_CNK_MODEL cannons_core_rouge_ninja_09_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_09;
+extern NJS_CNK_OBJECT cannons_core_rouge_ninja_object_10;
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_01[2];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_01[2];
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_02[90];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_02[48];
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_03[134];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_03[2];
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_04[135];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_04[32];
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_05[134];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_05[2];
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_06[90];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_06[48];
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_07[93];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_07[2];
+extern NJS_MKEY_F cannons_core_rouge_ninja_float_keys_08[159];
+extern NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_08[2];
+extern NJS_MDATA3 cannons_core_rouge_ninja_motion_tracks[8];
+extern NJS_MOTION cannons_core_rouge_ninja_motion;
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_01 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_01.inc"
+    cannons_core_rouge_ninja_object_01_fields_0(&cannons_core_rouge_ninja_01_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_ninja_02_model_polygon_commands[32] = {
+ASSET_cannons_core_rouge_ninja_02_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_ninja_vertex_commands_01 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_01
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_02_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_02_model.inc"
+    cannons_core_rouge_ninja_02_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_01, cannons_core_rouge_ninja_02_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_02 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_02.inc"
+    cannons_core_rouge_ninja_object_02_fields_0(&cannons_core_rouge_ninja_02_model, NULL, NULL)
+};
+
+char cannons_core_rouge_ninja_kd_lk_un113_name[12] __attribute__((aligned(4))) = "kd_lk_un113";
+
+NJS_TEXNAME cannons_core_rouge_ninja_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_ninja_texture_names.inc"
+    { cannons_core_rouge_ninja_texture_names_fields_0(cannons_core_rouge_ninja_kd_lk_un113_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_ninja_texture_list = {
+#include "assets/stg37D/cannons_core_rouge_ninja_texture_list.inc"
+    cannons_core_rouge_ninja_texture_list_fields_0(cannons_core_rouge_ninja_texture_names)
+};
+
+Sint16 cannons_core_rouge_ninja_03_model_polygon_commands[264] = {
+ASSET_cannons_core_rouge_ninja_03_model_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_02 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_02
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_03_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_03_model.inc"
+    cannons_core_rouge_ninja_03_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_02, cannons_core_rouge_ninja_03_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_03 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_03.inc"
+    cannons_core_rouge_ninja_object_03_fields_0(&cannons_core_rouge_ninja_03_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_ninja_04_model_polygon_commands[264] = {
+ASSET_cannons_core_rouge_ninja_04_model_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_03 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_03
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_04_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_04_model.inc"
+    cannons_core_rouge_ninja_04_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_03, cannons_core_rouge_ninja_04_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_04 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_04.inc"
+    cannons_core_rouge_ninja_object_04_fields_0(&cannons_core_rouge_ninja_04_model, NULL, &cannons_core_rouge_ninja_object_03)
+};
+
+Sint16 cannons_core_rouge_ninja_05_model_polygon_commands[264] = {
+ASSET_cannons_core_rouge_ninja_05_model_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_04 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_04
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_05_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_05_model.inc"
+    cannons_core_rouge_ninja_05_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_04, cannons_core_rouge_ninja_05_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_05 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_05.inc"
+    cannons_core_rouge_ninja_object_05_fields_0(&cannons_core_rouge_ninja_05_model, NULL, &cannons_core_rouge_ninja_object_04)
+};
+
+Sint16 cannons_core_rouge_ninja_06_model_polygon_commands[264] = {
+ASSET_cannons_core_rouge_ninja_06_model_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_05 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_05
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_06_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_06_model.inc"
+    cannons_core_rouge_ninja_06_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_05, cannons_core_rouge_ninja_06_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_06 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_06.inc"
+    cannons_core_rouge_ninja_object_06_fields_0(&cannons_core_rouge_ninja_06_model, NULL, &cannons_core_rouge_ninja_object_05)
+};
+
+Sint16 cannons_core_rouge_ninja_07_model_polygon_commands[264] = {
+ASSET_cannons_core_rouge_ninja_07_model_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_06 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_06
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_07_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_07_model.inc"
+    cannons_core_rouge_ninja_07_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_06, cannons_core_rouge_ninja_07_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_07 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_07.inc"
+    cannons_core_rouge_ninja_object_07_fields_0(&cannons_core_rouge_ninja_07_model, NULL, &cannons_core_rouge_ninja_object_06)
+};
+
+Sint16 cannons_core_rouge_ninja_08_model_polygon_commands[264] = {
+ASSET_cannons_core_rouge_ninja_08_model_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_07 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_07
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_08_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_08_model.inc"
+    cannons_core_rouge_ninja_08_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_07, cannons_core_rouge_ninja_08_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_08 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_08.inc"
+    cannons_core_rouge_ninja_object_08_fields_0(&cannons_core_rouge_ninja_08_model, NULL, &cannons_core_rouge_ninja_object_07)
+};
+
+Sint16 cannons_core_rouge_ninja_09_model_polygon_commands[264] = {
+ASSET_cannons_core_rouge_ninja_09_model_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_ninja_vertex_commands_08 = {
+ASSET_cannons_core_rouge_ninja_vertex_commands_08
+};
+
+NJS_CNK_MODEL cannons_core_rouge_ninja_09_model = {
+#include "assets/stg37D/cannons_core_rouge_ninja_09_model.inc"
+    cannons_core_rouge_ninja_09_model_fields_0((Sint32*)&cannons_core_rouge_ninja_vertex_commands_08, cannons_core_rouge_ninja_09_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_09 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_09.inc"
+    cannons_core_rouge_ninja_object_09_fields_0(&cannons_core_rouge_ninja_09_model, NULL, &cannons_core_rouge_ninja_object_08)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_ninja_object_10 = {
+#include "assets/stg37D/cannons_core_rouge_ninja_object_10.inc"
+    cannons_core_rouge_ninja_object_10_fields_0(NULL, &cannons_core_rouge_ninja_object_09, NULL)
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_01[2] = {
+ASSET_cannons_core_rouge_ninja_float_keys_01
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_01[2] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_01
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_02[90] = {
+ASSET_cannons_core_rouge_ninja_float_keys_02
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_02[48] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_02
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_03[134] = {
+ASSET_cannons_core_rouge_ninja_float_keys_03
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_03[2] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_03
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_04[135] = {
+ASSET_cannons_core_rouge_ninja_float_keys_04
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_04[32] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_04
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_05[134] = {
+ASSET_cannons_core_rouge_ninja_float_keys_05
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_05[2] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_05
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_06[90] = {
+ASSET_cannons_core_rouge_ninja_float_keys_06
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_06[48] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_06
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_07[93] = {
+ASSET_cannons_core_rouge_ninja_float_keys_07
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_07[2] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_07
+};
+
+NJS_MKEY_F cannons_core_rouge_ninja_float_keys_08[159] = {
+ASSET_cannons_core_rouge_ninja_float_keys_08
+};
+
+NJS_MKEY_A cannons_core_rouge_ninja_angle_keys_08[2] = {
+ASSET_cannons_core_rouge_ninja_angle_keys_08
+};
+
+NJS_MDATA3 cannons_core_rouge_ninja_motion_tracks[8] = {
+#include "assets/stg37D/cannons_core_rouge_ninja_motion_tracks.inc"
+    { cannons_core_rouge_ninja_motion_tracks_fields_0(cannons_core_rouge_ninja_float_keys_01, cannons_core_rouge_ninja_angle_keys_01, NULL) },
+    { cannons_core_rouge_ninja_motion_tracks_fields_1(cannons_core_rouge_ninja_float_keys_02, cannons_core_rouge_ninja_angle_keys_02, NULL) },
+    { cannons_core_rouge_ninja_motion_tracks_fields_2(cannons_core_rouge_ninja_float_keys_03, cannons_core_rouge_ninja_angle_keys_03, NULL) },
+    { cannons_core_rouge_ninja_motion_tracks_fields_3(cannons_core_rouge_ninja_float_keys_04, cannons_core_rouge_ninja_angle_keys_04, NULL) },
+    { cannons_core_rouge_ninja_motion_tracks_fields_4(cannons_core_rouge_ninja_float_keys_05, cannons_core_rouge_ninja_angle_keys_05, NULL) },
+    { cannons_core_rouge_ninja_motion_tracks_fields_5(cannons_core_rouge_ninja_float_keys_06, cannons_core_rouge_ninja_angle_keys_06, NULL) },
+    { cannons_core_rouge_ninja_motion_tracks_fields_6(cannons_core_rouge_ninja_float_keys_07, cannons_core_rouge_ninja_angle_keys_07, NULL) },
+    { cannons_core_rouge_ninja_motion_tracks_fields_7(cannons_core_rouge_ninja_float_keys_08, cannons_core_rouge_ninja_angle_keys_08, NULL) },
+};
+
+NJS_MOTION cannons_core_rouge_ninja_motion = {
+#include "assets/stg37D/cannons_core_rouge_ninja_motion.inc"
+    cannons_core_rouge_ninja_motion_fields_0(cannons_core_rouge_ninja_motion_tracks)
+};
+
+size_assert(NJS_MATERIAL, 0x14);
+
+NJS_MATERIAL cannons_core_rouge_sdk_scene_01_materials[1] = {
+ASSET_cannons_core_rouge_sdk_scene_01_materials
+};
+
+#include "assets/stg37D/scene_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* SDK scene geometry and resource records, in original order. */
+typedef struct CnkDiffuseStream12 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[12];
+    Uint32 end;
+} CnkDiffuseStream12;
+size_assert(CnkDiffuseStream12, 204);
+
+typedef struct CnkDiffuseStream125 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[125];
+    Uint32 end;
+} CnkDiffuseStream125;
+size_assert(CnkDiffuseStream125, 2012);
+
+typedef struct CnkDiffuseStream136 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[136];
+    Uint32 end;
+} CnkDiffuseStream136;
+size_assert(CnkDiffuseStream136, 2188);
+
+size_assert(CnkDiffuseStream16, 268);
+
+size_assert(CnkDiffuseStream21, 348);
+
+typedef struct CnkDiffuseStream25 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[25];
+    Uint32 end;
+} CnkDiffuseStream25;
+size_assert(CnkDiffuseStream25, 412);
+
+typedef struct CnkDiffuseStream26 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[26];
+    Uint32 end;
+} CnkDiffuseStream26;
+size_assert(CnkDiffuseStream26, 428);
+
+typedef struct CnkDiffuseStream29 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[29];
+    Uint32 end;
+} CnkDiffuseStream29;
+size_assert(CnkDiffuseStream29, 476);
+
+size_assert(CnkDiffuseStream30, 492);
+
+typedef struct CnkDiffuseStream33 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[33];
+    Uint32 end;
+} CnkDiffuseStream33;
+size_assert(CnkDiffuseStream33, 540);
+
+typedef struct CnkDiffuseStream34 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[34];
+    Uint32 end;
+} CnkDiffuseStream34;
+size_assert(CnkDiffuseStream34, 556);
+
+typedef struct CnkDiffuseStream37 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[37];
+    Uint32 end;
+} CnkDiffuseStream37;
+size_assert(CnkDiffuseStream37, 604);
+
+typedef struct CnkDiffuseStream38 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[38];
+    Uint32 end;
+} CnkDiffuseStream38;
+size_assert(CnkDiffuseStream38, 620);
+
+typedef struct CnkDiffuseStream4 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+size_assert(CnkDiffuseStream4, 76);
+
+typedef struct CnkDiffuseStream41 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[41];
+    Uint32 end;
+} CnkDiffuseStream41;
+size_assert(CnkDiffuseStream41, 668);
+
+typedef struct CnkDiffuseStream44 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[44];
+    Uint32 end;
+} CnkDiffuseStream44;
+size_assert(CnkDiffuseStream44, 716);
+
+typedef struct CnkDiffuseStream443 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[443];
+    Uint32 end;
+} CnkDiffuseStream443;
+size_assert(CnkDiffuseStream443, 7100);
+
+typedef struct CnkDiffuseStream45 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[45];
+    Uint32 end;
+} CnkDiffuseStream45;
+size_assert(CnkDiffuseStream45, 732);
+
+typedef struct CnkDiffuseStream49 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[49];
+    Uint32 end;
+} CnkDiffuseStream49;
+size_assert(CnkDiffuseStream49, 796);
+
+typedef struct CnkDiffuseStream53 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[53];
+    Uint32 end;
+} CnkDiffuseStream53;
+size_assert(CnkDiffuseStream53, 860);
+
+typedef struct CnkDiffuseStream57 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[57];
+    Uint32 end;
+} CnkDiffuseStream57;
+size_assert(CnkDiffuseStream57, 924);
+
+size_assert(CnkDiffuseStream6, 108);
+
+size_assert(CnkDiffuseStream61, 988);
+
+typedef struct CnkDiffuseStream64 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[64];
+    Uint32 end;
+} CnkDiffuseStream64;
+size_assert(CnkDiffuseStream64, 1036);
+
+typedef struct CnkDiffuseStream65 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[65];
+    Uint32 end;
+} CnkDiffuseStream65;
+size_assert(CnkDiffuseStream65, 1052);
+
+typedef struct CnkDiffuseStream676 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[676];
+    Uint32 end;
+} CnkDiffuseStream676;
+size_assert(CnkDiffuseStream676, 10828);
+
+typedef struct CnkDiffuseStream8 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[8];
+    Uint32 end;
+} CnkDiffuseStream8;
+size_assert(CnkDiffuseStream8, 140);
+
+extern Sint16 cannons_core_rouge_sdk_scene_01_model_mesh_sets_polygon_indices[212];
+extern NJS_MESHSET_GC24 cannons_core_rouge_sdk_scene_01_model_mesh_sets[1];
+extern NJS_POINT3 cannons_core_rouge_sdk_scene_points_01[97];
+extern NJS_VECTOR cannons_core_rouge_sdk_scene_vectors_01[97];
+extern NJS_MODEL cannons_core_rouge_sdk_scene_01_model;
+extern NJS_OBJECT cannons_core_rouge_sdk_scene_object_01;
+extern NJS_MATERIAL cannons_core_rouge_sdk_scene_ninja_materials_01[1];
+extern Sint16 cannons_core_rouge_sdk_scene_02_model_mesh_sets_polygon_indices[380];
+extern NJS_MESHSET_GC24 cannons_core_rouge_sdk_scene_02_model_mesh_sets[1];
+extern NJS_POINT3 cannons_core_rouge_sdk_scene_points_02[144];
+extern NJS_VECTOR cannons_core_rouge_sdk_scene_vectors_02[144];
+extern NJS_MODEL cannons_core_rouge_sdk_scene_02_model;
+extern NJS_OBJECT cannons_core_rouge_sdk_scene_object_02;
+extern NJS_MATERIAL cannons_core_rouge_sdk_scene_ninja_materials_02[1];
+extern Sint16 cannons_core_rouge_sdk_scene_03_model_mesh_sets_polygon_indices[20];
+extern NJS_MESHSET_GC24 cannons_core_rouge_sdk_scene_03_model_mesh_sets[1];
+extern NJS_POINT3 cannons_core_rouge_sdk_scene_points_03[16];
+extern NJS_VECTOR cannons_core_rouge_sdk_scene_vectors_03[16];
+extern NJS_MODEL cannons_core_rouge_sdk_scene_03_model;
+extern NJS_OBJECT cannons_core_rouge_sdk_scene_object_03;
+extern char cannons_core_rouge_sdk_kd_lk_un104_name[12];
+extern char cannons_core_rouge_sdk_kd_lk_un112_name[12];
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_01_texture_names[3];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_01;
+extern Sint16 cannons_core_rouge_sdk_scene_04_model_polygon_commands[2008];
+extern CnkDiffuseStream443 cannons_core_rouge_sdk_scene_vertex_commands_01;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_04_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_04;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_02_texture_names[2];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_02;
+extern Sint16 cannons_core_rouge_sdk_scene_05_model_polygon_commands[2568];
+extern CnkDiffuseStream676 cannons_core_rouge_sdk_scene_vertex_commands_02;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_05_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_05;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_03_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_03;
+extern Sint16 cannons_core_rouge_sdk_scene_model_06_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_03;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_06;
+extern Sint16 cannons_core_rouge_sdk_scene_model_07_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_04;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_07;
+extern Sint16 cannons_core_rouge_sdk_scene_model_08_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_05;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_08;
+extern Sint16 cannons_core_rouge_sdk_scene_model_09_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_06;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_09;
+extern Sint16 cannons_core_rouge_sdk_scene_model_10_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_07;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_10;
+extern Sint16 cannons_core_rouge_sdk_scene_model_11_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_08;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_11;
+extern Sint16 cannons_core_rouge_sdk_scene_model_12_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_09;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_12;
+extern Sint16 cannons_core_rouge_sdk_scene_model_13_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_10;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_13;
+extern Sint16 cannons_core_rouge_sdk_scene_model_14_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_11;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_14;
+extern Sint16 cannons_core_rouge_sdk_scene_model_15_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_12;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_15;
+extern Sint16 cannons_core_rouge_sdk_scene_model_16_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_13;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_16;
+extern Sint16 cannons_core_rouge_sdk_scene_model_17_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_14;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_17;
+extern Sint16 cannons_core_rouge_sdk_scene_model_18_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_15;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_18;
+extern Sint16 cannons_core_rouge_sdk_scene_model_19_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_16;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_19;
+extern Sint16 cannons_core_rouge_sdk_scene_model_20_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_17;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_20;
+extern Sint16 cannons_core_rouge_sdk_scene_model_21_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_18;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_21;
+extern Sint16 cannons_core_rouge_sdk_scene_model_22_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_19;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_22;
+extern Sint16 cannons_core_rouge_sdk_scene_model_23_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_20;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_23;
+extern Sint16 cannons_core_rouge_sdk_scene_model_24_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_21;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_24;
+extern Sint16 cannons_core_rouge_sdk_scene_model_25_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_22;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_25;
+extern Sint16 cannons_core_rouge_sdk_scene_model_26_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_23;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_26;
+extern Sint16 cannons_core_rouge_sdk_scene_model_27_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_24;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_27;
+extern Sint16 cannons_core_rouge_sdk_scene_model_28_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_25;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_28;
+extern Sint16 cannons_core_rouge_sdk_scene_model_29_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_26;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_29;
+extern Sint16 cannons_core_rouge_sdk_scene_model_30_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_27;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_30;
+extern Sint16 cannons_core_rouge_sdk_scene_model_31_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_28;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_31;
+extern Sint16 cannons_core_rouge_sdk_scene_model_32_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_29;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_32;
+extern Sint16 cannons_core_rouge_sdk_scene_model_33_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_30;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_33;
+extern Sint16 cannons_core_rouge_sdk_scene_model_34_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_31;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_34;
+extern Sint16 cannons_core_rouge_sdk_scene_model_35_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_32;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_35;
+extern Sint16 cannons_core_rouge_sdk_scene_model_36_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_33;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_36;
+extern Sint16 cannons_core_rouge_sdk_scene_model_37_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_34;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_37;
+extern Sint16 cannons_core_rouge_sdk_scene_model_38_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_35;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_38;
+extern Sint16 cannons_core_rouge_sdk_scene_model_39_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_36;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_39;
+extern Sint16 cannons_core_rouge_sdk_scene_model_40_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_37;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_40;
+extern Sint16 cannons_core_rouge_sdk_scene_model_41_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_38;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_41;
+extern Sint16 cannons_core_rouge_sdk_scene_model_42_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_39;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_42;
+extern Sint16 cannons_core_rouge_sdk_scene_model_43_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_40;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_43;
+extern Sint16 cannons_core_rouge_sdk_scene_model_44_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_41;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_44;
+extern Sint16 cannons_core_rouge_sdk_scene_model_45_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_42;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_45;
+extern Sint16 cannons_core_rouge_sdk_scene_model_46_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_43;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_46;
+extern Sint16 cannons_core_rouge_sdk_scene_model_47_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_44;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_47;
+extern Sint16 cannons_core_rouge_sdk_scene_model_48_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_45;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_48;
+extern Sint16 cannons_core_rouge_sdk_scene_model_49_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_46;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_49;
+extern Sint16 cannons_core_rouge_sdk_scene_model_50_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_47;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_50;
+extern Sint16 cannons_core_rouge_sdk_scene_model_51_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_48;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_51;
+extern Sint16 cannons_core_rouge_sdk_scene_model_52_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_49;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_52;
+extern Sint16 cannons_core_rouge_sdk_scene_model_53_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_50;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_53;
+extern Sint16 cannons_core_rouge_sdk_scene_model_54_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_51;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_54;
+extern Sint16 cannons_core_rouge_sdk_scene_model_55_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_52;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_55;
+extern Sint16 cannons_core_rouge_sdk_scene_model_56_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_53;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_56;
+extern Sint16 cannons_core_rouge_sdk_scene_model_57_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_54;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_57;
+extern Sint16 cannons_core_rouge_sdk_scene_model_58_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_55;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_58;
+extern Sint16 cannons_core_rouge_sdk_scene_model_59_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_56;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_59;
+extern Sint16 cannons_core_rouge_sdk_scene_model_60_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_57;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_60;
+extern Sint16 cannons_core_rouge_sdk_scene_model_61_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_58;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_61;
+extern Sint16 cannons_core_rouge_sdk_scene_model_62_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_59;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_62;
+extern Sint16 cannons_core_rouge_sdk_scene_model_63_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_60;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_63;
+extern Sint16 cannons_core_rouge_sdk_scene_model_64_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_61;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_64;
+extern Sint16 cannons_core_rouge_sdk_scene_model_65_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_62;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_65;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_04_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_04;
+extern Sint16 cannons_core_rouge_sdk_scene_model_66_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_63;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_66;
+extern Sint16 cannons_core_rouge_sdk_scene_model_67_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_64;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_67;
+extern Sint16 cannons_core_rouge_sdk_scene_model_68_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_65;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_68;
+extern Sint16 cannons_core_rouge_sdk_scene_model_69_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_66;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_69;
+extern Sint16 cannons_core_rouge_sdk_scene_model_70_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_67;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_70;
+extern Sint16 cannons_core_rouge_sdk_scene_model_71_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_68;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_71;
+extern Sint16 cannons_core_rouge_sdk_scene_model_72_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_69;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_72;
+extern Sint16 cannons_core_rouge_sdk_scene_model_73_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_70;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_73;
+extern Sint16 cannons_core_rouge_sdk_scene_model_74_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_71;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_74;
+extern Sint16 cannons_core_rouge_sdk_scene_model_75_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_72;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_75;
+extern Sint16 cannons_core_rouge_sdk_scene_model_76_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_73;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_76;
+extern Sint16 cannons_core_rouge_sdk_scene_model_77_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_74;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_77;
+extern Sint16 cannons_core_rouge_sdk_scene_model_78_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_75;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_78;
+extern Sint16 cannons_core_rouge_sdk_scene_model_79_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_76;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_79;
+extern Sint16 cannons_core_rouge_sdk_scene_model_80_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_77;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_80;
+extern Sint16 cannons_core_rouge_sdk_scene_model_81_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_78;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_81;
+extern Sint16 cannons_core_rouge_sdk_scene_model_82_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_79;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_82;
+extern Sint16 cannons_core_rouge_sdk_scene_model_83_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_80;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_83;
+extern Sint16 cannons_core_rouge_sdk_scene_model_84_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_81;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_84;
+extern Sint16 cannons_core_rouge_sdk_scene_model_85_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_82;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_85;
+extern Sint16 cannons_core_rouge_sdk_scene_model_86_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_83;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_86;
+extern Sint16 cannons_core_rouge_sdk_scene_model_87_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_84;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_87;
+extern Sint16 cannons_core_rouge_sdk_scene_model_88_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_85;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_88;
+extern Sint16 cannons_core_rouge_sdk_scene_model_89_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_86;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_89;
+extern Sint16 cannons_core_rouge_sdk_scene_model_90_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_87;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_90;
+extern Sint16 cannons_core_rouge_sdk_scene_model_91_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_88;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_91;
+extern Sint16 cannons_core_rouge_sdk_scene_model_92_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_89;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_92;
+extern Sint16 cannons_core_rouge_sdk_scene_model_93_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_90;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_93;
+extern Sint16 cannons_core_rouge_sdk_scene_model_94_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_91;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_94;
+extern Sint16 cannons_core_rouge_sdk_scene_model_95_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_92;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_95;
+extern Sint16 cannons_core_rouge_sdk_scene_model_96_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_93;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_96;
+extern Sint16 cannons_core_rouge_sdk_scene_model_97_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_94;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_97;
+extern Sint16 cannons_core_rouge_sdk_scene_model_98_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_95;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_98;
+extern Sint16 cannons_core_rouge_sdk_scene_model_99_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_96;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_99;
+extern Sint16 cannons_core_rouge_sdk_scene_model_100_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_97;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_100;
+extern Sint16 cannons_core_rouge_sdk_scene_model_101_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_98;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_101;
+extern Sint16 cannons_core_rouge_sdk_scene_model_102_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_99;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_102;
+extern Sint16 cannons_core_rouge_sdk_scene_model_103_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_100;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_103;
+extern Sint16 cannons_core_rouge_sdk_scene_model_104_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_101;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_104;
+extern Sint16 cannons_core_rouge_sdk_scene_model_105_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_102;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_105;
+extern Sint16 cannons_core_rouge_sdk_scene_model_106_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_103;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_106;
+extern Sint16 cannons_core_rouge_sdk_scene_model_107_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_104;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_107;
+extern Sint16 cannons_core_rouge_sdk_scene_model_108_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_105;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_108;
+extern Sint16 cannons_core_rouge_sdk_scene_model_109_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_106;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_109;
+extern Sint16 cannons_core_rouge_sdk_scene_model_110_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_107;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_110;
+extern Sint16 cannons_core_rouge_sdk_scene_model_111_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_108;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_111;
+extern Sint16 cannons_core_rouge_sdk_scene_model_112_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_109;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_112;
+extern Sint16 cannons_core_rouge_sdk_scene_model_113_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_110;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_113;
+extern Sint16 cannons_core_rouge_sdk_scene_model_114_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_111;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_114;
+extern Sint16 cannons_core_rouge_sdk_scene_model_115_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_112;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_115;
+extern Sint16 cannons_core_rouge_sdk_scene_model_116_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_113;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_116;
+extern Sint16 cannons_core_rouge_sdk_scene_model_117_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_114;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_117;
+extern Sint16 cannons_core_rouge_sdk_scene_model_118_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_115;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_118;
+extern Sint16 cannons_core_rouge_sdk_scene_model_119_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_116;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_119;
+extern Sint16 cannons_core_rouge_sdk_scene_model_120_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_117;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_120;
+extern Sint16 cannons_core_rouge_sdk_scene_model_121_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_118;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_121;
+extern Sint16 cannons_core_rouge_sdk_scene_model_122_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_119;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_122;
+extern Sint16 cannons_core_rouge_sdk_scene_model_123_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_120;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_123;
+extern Sint16 cannons_core_rouge_sdk_scene_model_124_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_121;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_124;
+extern Sint16 cannons_core_rouge_sdk_scene_model_125_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_122;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_125;
+extern Sint16 cannons_core_rouge_sdk_scene_06_model_polygon_commands[38];
+extern CnkDiffuseStream8 cannons_core_rouge_sdk_scene_vertex_commands_123;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_06_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_06;
+extern Sint16 cannons_core_rouge_sdk_scene_07_model_polygon_commands[38];
+extern CnkDiffuseStream8 cannons_core_rouge_sdk_scene_vertex_commands_124;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_07_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_07;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_08;
+extern char cannons_core_rouge_sdk_kd_lk_un203_name[12];
+extern Sint16 cannons_core_rouge_sdk_scene_09_model_polygon_commands[188];
+extern CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_125;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_09_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_09;
+extern Sint16 cannons_core_rouge_sdk_scene_10_model_polygon_commands[188];
+extern CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_126;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_10_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_10;
+extern Sint16 cannons_core_rouge_sdk_scene_11_model_polygon_commands[188];
+extern CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_127;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_11_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_11;
+extern Sint16 cannons_core_rouge_sdk_scene_12_model_polygon_commands[188];
+extern CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_128;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_12_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_12;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_13;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_05_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_05;
+extern Sint16 cannons_core_rouge_sdk_scene_model_132_polygon_commands[170];
+extern CnkDiffuseStream30 cannons_core_rouge_sdk_scene_vertex_commands_129;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_132;
+extern Sint16 cannons_core_rouge_sdk_scene_14_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_130;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_14_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_14;
+extern Sint16 cannons_core_rouge_sdk_scene_15_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_131;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_15_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_15;
+extern Sint16 cannons_core_rouge_sdk_scene_16_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_132;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_16_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_16;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_17;
+extern Sint16 cannons_core_rouge_sdk_scene_18_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_133;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_18_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_18;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_19;
+extern Sint16 cannons_core_rouge_sdk_scene_20_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_134;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_20_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_20;
+extern Sint16 cannons_core_rouge_sdk_scene_21_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_135;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_21_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_21;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_22;
+extern Sint16 cannons_core_rouge_sdk_scene_23_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_136;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_23_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_23;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_24;
+extern Sint16 cannons_core_rouge_sdk_scene_25_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_137;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_25_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_25;
+extern Sint16 cannons_core_rouge_sdk_scene_26_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_138;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_26_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_26;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_27;
+extern Sint16 cannons_core_rouge_sdk_scene_28_model_polygon_commands[42];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_139;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_28_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_28;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_29;
+extern char cannons_core_rouge_sdk_kd_lk_un301_name[12];
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_06_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_06;
+extern Sint16 cannons_core_rouge_sdk_scene_model_143_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_140;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_143;
+extern Sint16 cannons_core_rouge_sdk_scene_model_144_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_141;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_144;
+extern Sint16 cannons_core_rouge_sdk_scene_model_145_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_142;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_145;
+extern Sint16 cannons_core_rouge_sdk_scene_model_146_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_143;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_146;
+extern Sint16 cannons_core_rouge_sdk_scene_model_147_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_144;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_147;
+extern Sint16 cannons_core_rouge_sdk_scene_model_148_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_145;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_148;
+extern Sint16 cannons_core_rouge_sdk_scene_model_149_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_146;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_149;
+extern Sint16 cannons_core_rouge_sdk_scene_model_150_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_147;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_150;
+extern Sint16 cannons_core_rouge_sdk_scene_model_151_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_148;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_151;
+extern Sint16 cannons_core_rouge_sdk_scene_model_152_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_149;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_152;
+extern Sint16 cannons_core_rouge_sdk_scene_model_153_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_150;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_153;
+extern Sint16 cannons_core_rouge_sdk_scene_model_154_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_151;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_154;
+extern Sint16 cannons_core_rouge_sdk_scene_model_155_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_152;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_155;
+extern Sint16 cannons_core_rouge_sdk_scene_model_156_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_153;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_156;
+extern Sint16 cannons_core_rouge_sdk_scene_model_157_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_154;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_157;
+extern Sint16 cannons_core_rouge_sdk_scene_model_158_polygon_commands[838];
+extern CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_155;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_158;
+extern char cannons_core_rouge_sdk_kd_lk_un302_name[12];
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_07_texture_names[2];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_07;
+extern Sint16 cannons_core_rouge_sdk_scene_model_159_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_156;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_159;
+extern Sint16 cannons_core_rouge_sdk_scene_model_160_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_157;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_160;
+extern Sint16 cannons_core_rouge_sdk_scene_model_161_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_158;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_161;
+extern Sint16 cannons_core_rouge_sdk_scene_model_162_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_159;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_162;
+extern Sint16 cannons_core_rouge_sdk_scene_model_163_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_160;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_163;
+extern Sint16 cannons_core_rouge_sdk_scene_model_164_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_161;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_164;
+extern Sint16 cannons_core_rouge_sdk_scene_model_165_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_162;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_165;
+extern Sint16 cannons_core_rouge_sdk_scene_model_166_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_163;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_166;
+extern Sint16 cannons_core_rouge_sdk_scene_model_167_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_164;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_167;
+extern Sint16 cannons_core_rouge_sdk_scene_model_168_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_165;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_168;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_08_texture_names[2];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_08;
+extern Sint16 cannons_core_rouge_sdk_scene_model_169_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_166;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_169;
+extern Sint16 cannons_core_rouge_sdk_scene_model_170_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_167;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_170;
+extern Sint16 cannons_core_rouge_sdk_scene_model_171_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_168;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_171;
+extern Sint16 cannons_core_rouge_sdk_scene_model_172_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_169;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_172;
+extern Sint16 cannons_core_rouge_sdk_scene_model_173_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_170;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_173;
+extern Sint16 cannons_core_rouge_sdk_scene_model_174_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_171;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_174;
+extern Sint16 cannons_core_rouge_sdk_scene_model_175_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_172;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_175;
+extern Sint16 cannons_core_rouge_sdk_scene_model_176_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_173;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_176;
+extern Sint16 cannons_core_rouge_sdk_scene_model_177_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_174;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_177;
+extern Sint16 cannons_core_rouge_sdk_scene_model_178_polygon_commands[468];
+extern CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_175;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_178;
+extern Sint16 cannons_core_rouge_sdk_scene_30_model_polygon_commands[166];
+extern CnkDiffuseStream34 cannons_core_rouge_sdk_scene_vertex_commands_176;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_30_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_30;
+extern Sint16 cannons_core_rouge_sdk_scene_31_model_polygon_commands[166];
+extern CnkDiffuseStream34 cannons_core_rouge_sdk_scene_vertex_commands_177;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_31_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_31;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_32;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_09_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_09;
+extern Sint16 cannons_core_rouge_sdk_scene_model_181_polygon_commands[144];
+extern CnkDiffuseStream26 cannons_core_rouge_sdk_scene_vertex_commands_178;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_181;
+extern char cannons_core_rouge_sdk_kd_lk_un407_name[12];
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_10_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_10;
+extern Sint16 cannons_core_rouge_sdk_scene_model_182_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_179;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_182;
+extern Sint16 cannons_core_rouge_sdk_scene_model_183_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_180;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_183;
+extern Sint16 cannons_core_rouge_sdk_scene_model_184_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_181;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_184;
+extern Sint16 cannons_core_rouge_sdk_scene_model_185_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_182;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_185;
+extern Sint16 cannons_core_rouge_sdk_scene_model_186_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_183;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_186;
+extern Sint16 cannons_core_rouge_sdk_scene_model_187_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_184;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_187;
+extern Sint16 cannons_core_rouge_sdk_scene_model_188_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_185;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_188;
+extern Sint16 cannons_core_rouge_sdk_scene_model_189_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_186;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_189;
+extern Sint16 cannons_core_rouge_sdk_scene_model_190_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_187;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_190;
+extern Sint16 cannons_core_rouge_sdk_scene_model_191_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_188;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_191;
+extern Sint16 cannons_core_rouge_sdk_scene_model_192_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_189;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_192;
+extern Sint16 cannons_core_rouge_sdk_scene_model_193_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_190;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_193;
+extern Sint16 cannons_core_rouge_sdk_scene_model_194_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_191;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_194;
+extern Sint16 cannons_core_rouge_sdk_scene_model_195_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_192;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_195;
+extern Sint16 cannons_core_rouge_sdk_scene_model_196_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_193;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_196;
+extern Sint16 cannons_core_rouge_sdk_scene_model_197_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_194;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_197;
+extern Sint16 cannons_core_rouge_sdk_scene_model_198_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_195;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_198;
+extern Sint16 cannons_core_rouge_sdk_scene_model_199_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_196;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_199;
+extern Sint16 cannons_core_rouge_sdk_scene_model_200_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_197;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_200;
+extern Sint16 cannons_core_rouge_sdk_scene_model_201_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_198;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_201;
+extern Sint16 cannons_core_rouge_sdk_scene_model_202_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_199;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_202;
+extern Sint16 cannons_core_rouge_sdk_scene_model_203_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_200;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_203;
+extern Sint16 cannons_core_rouge_sdk_scene_model_204_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_201;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_204;
+extern Sint16 cannons_core_rouge_sdk_scene_model_205_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_202;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_205;
+extern Sint16 cannons_core_rouge_sdk_scene_model_206_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_203;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_206;
+extern Sint16 cannons_core_rouge_sdk_scene_model_207_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_204;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_207;
+extern Sint16 cannons_core_rouge_sdk_scene_model_208_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_205;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_208;
+extern Sint16 cannons_core_rouge_sdk_scene_model_209_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_206;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_209;
+extern Sint16 cannons_core_rouge_sdk_scene_model_210_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_207;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_210;
+extern Sint16 cannons_core_rouge_sdk_scene_model_211_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_208;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_211;
+extern Sint16 cannons_core_rouge_sdk_scene_model_212_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_209;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_212;
+extern Sint16 cannons_core_rouge_sdk_scene_model_213_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_210;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_213;
+extern Sint16 cannons_core_rouge_sdk_scene_model_214_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_211;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_214;
+extern Sint16 cannons_core_rouge_sdk_scene_model_215_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_212;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_215;
+extern Sint16 cannons_core_rouge_sdk_scene_model_216_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_213;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_216;
+extern Sint16 cannons_core_rouge_sdk_scene_model_217_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_214;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_217;
+extern Sint16 cannons_core_rouge_sdk_scene_model_218_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_215;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_218;
+extern Sint16 cannons_core_rouge_sdk_scene_model_219_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_216;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_219;
+extern Sint16 cannons_core_rouge_sdk_scene_model_220_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_217;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_220;
+extern Sint16 cannons_core_rouge_sdk_scene_model_221_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_218;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_221;
+extern Sint16 cannons_core_rouge_sdk_scene_model_222_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_219;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_222;
+extern Sint16 cannons_core_rouge_sdk_scene_model_223_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_220;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_223;
+extern Sint16 cannons_core_rouge_sdk_scene_model_224_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_221;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_224;
+extern Sint16 cannons_core_rouge_sdk_scene_model_225_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_222;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_225;
+extern Sint16 cannons_core_rouge_sdk_scene_model_226_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_223;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_226;
+extern Sint16 cannons_core_rouge_sdk_scene_model_227_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_224;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_227;
+extern Sint16 cannons_core_rouge_sdk_scene_model_228_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_225;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_228;
+extern Sint16 cannons_core_rouge_sdk_scene_model_229_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_226;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_229;
+extern Sint16 cannons_core_rouge_sdk_scene_model_230_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_227;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_230;
+extern Sint16 cannons_core_rouge_sdk_scene_model_231_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_228;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_231;
+extern Sint16 cannons_core_rouge_sdk_scene_model_232_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_229;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_232;
+extern Sint16 cannons_core_rouge_sdk_scene_model_233_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_230;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_233;
+extern Sint16 cannons_core_rouge_sdk_scene_model_234_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_231;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_234;
+extern Sint16 cannons_core_rouge_sdk_scene_model_235_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_232;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_235;
+extern Sint16 cannons_core_rouge_sdk_scene_model_236_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_233;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_236;
+extern Sint16 cannons_core_rouge_sdk_scene_model_237_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_234;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_237;
+extern Sint16 cannons_core_rouge_sdk_scene_model_238_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_235;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_238;
+extern Sint16 cannons_core_rouge_sdk_scene_model_239_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_236;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_239;
+extern Sint16 cannons_core_rouge_sdk_scene_model_240_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_237;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_240;
+extern Sint16 cannons_core_rouge_sdk_scene_model_241_polygon_commands[26];
+extern CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_238;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_241;
+extern char cannons_core_rouge_sdk_kd_lk_sibuki1_name[14];
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_11_texture_names[2];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_11;
+extern Sint16 cannons_core_rouge_sdk_scene_model_242_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_239;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_242;
+extern Sint16 cannons_core_rouge_sdk_scene_model_243_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_240;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_243;
+extern Sint16 cannons_core_rouge_sdk_scene_model_244_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_241;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_244;
+extern Sint16 cannons_core_rouge_sdk_scene_model_245_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_242;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_245;
+extern Sint16 cannons_core_rouge_sdk_scene_model_246_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_243;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_246;
+extern Sint16 cannons_core_rouge_sdk_scene_model_247_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_244;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_247;
+extern Sint16 cannons_core_rouge_sdk_scene_model_248_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_245;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_248;
+extern Sint16 cannons_core_rouge_sdk_scene_model_249_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_246;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_249;
+extern Sint16 cannons_core_rouge_sdk_scene_model_250_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_247;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_250;
+extern Sint16 cannons_core_rouge_sdk_scene_model_251_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_248;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_251;
+extern Sint16 cannons_core_rouge_sdk_scene_model_252_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_249;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_252;
+extern Sint16 cannons_core_rouge_sdk_scene_model_253_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_250;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_253;
+extern Sint16 cannons_core_rouge_sdk_scene_model_254_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_251;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_254;
+extern Sint16 cannons_core_rouge_sdk_scene_model_255_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_252;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_255;
+extern Sint16 cannons_core_rouge_sdk_scene_model_256_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_253;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_256;
+extern Sint16 cannons_core_rouge_sdk_scene_model_257_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_254;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_257;
+extern Sint16 cannons_core_rouge_sdk_scene_model_258_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_255;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_258;
+extern Sint16 cannons_core_rouge_sdk_scene_model_259_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_256;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_259;
+extern Sint16 cannons_core_rouge_sdk_scene_model_260_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_257;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_260;
+extern Sint16 cannons_core_rouge_sdk_scene_model_261_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_258;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_261;
+extern Sint16 cannons_core_rouge_sdk_scene_model_262_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_259;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_262;
+extern Sint16 cannons_core_rouge_sdk_scene_model_263_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_260;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_263;
+extern Sint16 cannons_core_rouge_sdk_scene_model_264_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_261;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_264;
+extern Sint16 cannons_core_rouge_sdk_scene_model_265_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_262;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_265;
+extern Sint16 cannons_core_rouge_sdk_scene_model_266_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_263;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_266;
+extern Sint16 cannons_core_rouge_sdk_scene_model_267_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_264;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_267;
+extern Sint16 cannons_core_rouge_sdk_scene_model_268_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_265;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_268;
+extern Sint16 cannons_core_rouge_sdk_scene_model_269_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_266;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_269;
+extern Sint16 cannons_core_rouge_sdk_scene_model_270_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_267;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_270;
+extern Sint16 cannons_core_rouge_sdk_scene_model_271_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_268;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_271;
+extern Sint16 cannons_core_rouge_sdk_scene_model_272_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_269;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_272;
+extern Sint16 cannons_core_rouge_sdk_scene_model_273_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_270;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_273;
+extern Sint16 cannons_core_rouge_sdk_scene_model_274_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_271;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_274;
+extern Sint16 cannons_core_rouge_sdk_scene_model_275_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_272;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_275;
+extern Sint16 cannons_core_rouge_sdk_scene_model_276_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_273;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_276;
+extern Sint16 cannons_core_rouge_sdk_scene_model_277_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_274;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_277;
+extern Sint16 cannons_core_rouge_sdk_scene_model_278_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_275;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_278;
+extern Sint16 cannons_core_rouge_sdk_scene_model_279_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_276;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_279;
+extern Sint16 cannons_core_rouge_sdk_scene_model_280_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_277;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_280;
+extern Sint16 cannons_core_rouge_sdk_scene_model_281_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_278;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_281;
+extern Sint16 cannons_core_rouge_sdk_scene_model_282_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_279;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_282;
+extern Sint16 cannons_core_rouge_sdk_scene_model_283_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_280;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_283;
+extern Sint16 cannons_core_rouge_sdk_scene_model_284_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_281;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_284;
+extern Sint16 cannons_core_rouge_sdk_scene_model_285_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_282;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_285;
+extern Sint16 cannons_core_rouge_sdk_scene_model_286_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_283;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_286;
+extern Sint16 cannons_core_rouge_sdk_scene_model_287_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_284;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_287;
+extern Sint16 cannons_core_rouge_sdk_scene_model_288_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_285;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_288;
+extern Sint16 cannons_core_rouge_sdk_scene_model_289_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_286;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_289;
+extern Sint16 cannons_core_rouge_sdk_scene_model_290_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_287;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_290;
+extern Sint16 cannons_core_rouge_sdk_scene_model_291_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_288;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_291;
+extern Sint16 cannons_core_rouge_sdk_scene_model_292_polygon_commands[64];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_289;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_292;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_12_texture_names[1];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_12;
+extern Sint16 cannons_core_rouge_sdk_scene_model_293_polygon_commands[340];
+extern CnkDiffuseStream65 cannons_core_rouge_sdk_scene_vertex_commands_290;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_293;
+extern Sint16 cannons_core_rouge_sdk_scene_model_294_polygon_commands[340];
+extern CnkDiffuseStream65 cannons_core_rouge_sdk_scene_vertex_commands_291;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_294;
+extern Sint16 cannons_core_rouge_sdk_scene_model_295_polygon_commands[322];
+extern CnkDiffuseStream61 cannons_core_rouge_sdk_scene_vertex_commands_292;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_295;
+extern Sint16 cannons_core_rouge_sdk_scene_model_296_polygon_commands[324];
+extern CnkDiffuseStream57 cannons_core_rouge_sdk_scene_vertex_commands_293;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_296;
+extern Sint16 cannons_core_rouge_sdk_scene_model_297_polygon_commands[286];
+extern CnkDiffuseStream53 cannons_core_rouge_sdk_scene_vertex_commands_294;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_297;
+extern Sint16 cannons_core_rouge_sdk_scene_model_298_polygon_commands[260];
+extern CnkDiffuseStream49 cannons_core_rouge_sdk_scene_vertex_commands_295;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_298;
+extern Sint16 cannons_core_rouge_sdk_scene_model_299_polygon_commands[242];
+extern CnkDiffuseStream45 cannons_core_rouge_sdk_scene_vertex_commands_296;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_299;
+extern Sint16 cannons_core_rouge_sdk_scene_model_300_polygon_commands[218];
+extern CnkDiffuseStream41 cannons_core_rouge_sdk_scene_vertex_commands_297;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_300;
+extern Sint16 cannons_core_rouge_sdk_scene_model_301_polygon_commands[186];
+extern CnkDiffuseStream37 cannons_core_rouge_sdk_scene_vertex_commands_298;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_301;
+extern Sint16 cannons_core_rouge_sdk_scene_model_302_polygon_commands[168];
+extern CnkDiffuseStream33 cannons_core_rouge_sdk_scene_vertex_commands_299;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_302;
+extern Sint16 cannons_core_rouge_sdk_scene_model_303_polygon_commands[150];
+extern CnkDiffuseStream29 cannons_core_rouge_sdk_scene_vertex_commands_300;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_303;
+extern Sint16 cannons_core_rouge_sdk_scene_model_304_polygon_commands[132];
+extern CnkDiffuseStream25 cannons_core_rouge_sdk_scene_vertex_commands_301;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_304;
+extern Sint16 cannons_core_rouge_sdk_scene_model_305_polygon_commands[114];
+extern CnkDiffuseStream21 cannons_core_rouge_sdk_scene_vertex_commands_302;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_305;
+extern Sint16 cannons_core_rouge_sdk_scene_model_306_polygon_commands[88];
+extern CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_303;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_306;
+extern Sint16 cannons_core_rouge_sdk_scene_model_307_polygon_commands[64];
+extern CnkDiffuseStream12 cannons_core_rouge_sdk_scene_vertex_commands_304;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_307;
+extern Sint16 cannons_core_rouge_sdk_scene_model_308_polygon_commands[38];
+extern CnkDiffuseStream8 cannons_core_rouge_sdk_scene_vertex_commands_305;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_308;
+extern Sint16 cannons_core_rouge_sdk_scene_33_model_polygon_commands[126];
+extern CnkDiffuseStream21 cannons_core_rouge_sdk_scene_vertex_commands_306;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_33_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_33;
+extern NJS_TEXNAME cannons_core_rouge_sdk_scene_13_texture_names[2];
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_13;
+extern Sint16 cannons_core_rouge_sdk_scene_34_model_polygon_commands[174];
+extern CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_307;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_34_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_34;
+extern Sint16 cannons_core_rouge_sdk_scene_35_model_polygon_commands[528];
+extern CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_308;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_35_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_35;
+extern Sint16 cannons_core_rouge_sdk_scene_36_model_polygon_commands[174];
+extern CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_309;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_36_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_36;
+extern Sint16 cannons_core_rouge_sdk_scene_37_model_polygon_commands[528];
+extern CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_310;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_37_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_37;
+extern Sint16 cannons_core_rouge_sdk_scene_38_model_polygon_commands[174];
+extern CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_311;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_38_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_38;
+extern Sint16 cannons_core_rouge_sdk_scene_39_model_polygon_commands[528];
+extern CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_312;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_39_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_39;
+extern Sint16 cannons_core_rouge_sdk_scene_40_model_polygon_commands[174];
+extern CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_313;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_40_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_40;
+extern Sint16 cannons_core_rouge_sdk_scene_41_model_polygon_commands[528];
+extern CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_314;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_41_model;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_41;
+extern NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_42;
+extern char cannons_core_rouge_kd_lk_water3_name[13];
+extern NJS_MATERIAL cannons_core_rouge_sdk_scene_01_materials[1];
+extern char cannons_core_rouge_kd_lk_un1021_name[13];
+extern char cannons_core_rouge_kd_lk_un111_name[12];
+extern char cannons_core_rouge_kd_lk_un114_name[12];
+
+Sint16 cannons_core_rouge_sdk_scene_01_model_mesh_sets_polygon_indices[212] = {
+ASSET_cannons_core_rouge_sdk_scene_01_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 cannons_core_rouge_sdk_scene_01_model_mesh_sets[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_01_model_mesh_sets.inc"
+    { cannons_core_rouge_sdk_scene_01_model_mesh_sets_fields_0(cannons_core_rouge_sdk_scene_01_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 cannons_core_rouge_sdk_scene_points_01[97] = {
+ASSET_cannons_core_rouge_sdk_scene_points_01
+};
+
+NJS_VECTOR cannons_core_rouge_sdk_scene_vectors_01[97] = {
+ASSET_cannons_core_rouge_sdk_scene_vectors_01
+};
+
+NJS_MODEL cannons_core_rouge_sdk_scene_01_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_01_model.inc"
+    cannons_core_rouge_sdk_scene_01_model_fields_0(cannons_core_rouge_sdk_scene_points_01, cannons_core_rouge_sdk_scene_vectors_01, (NJS_MESHSET*)&cannons_core_rouge_sdk_scene_01_model_mesh_sets, cannons_core_rouge_sdk_scene_01_materials)
+};
+
+NJS_OBJECT cannons_core_rouge_sdk_scene_object_01 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_01.inc"
+    cannons_core_rouge_sdk_scene_object_01_fields_0(&cannons_core_rouge_sdk_scene_01_model, NULL, NULL)
+};
+
+NJS_MATERIAL cannons_core_rouge_sdk_scene_ninja_materials_01[1] = {
+ASSET_cannons_core_rouge_sdk_scene_ninja_materials_01
+};
+
+Sint16 cannons_core_rouge_sdk_scene_02_model_mesh_sets_polygon_indices[380] = {
+ASSET_cannons_core_rouge_sdk_scene_02_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 cannons_core_rouge_sdk_scene_02_model_mesh_sets[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_02_model_mesh_sets.inc"
+    { cannons_core_rouge_sdk_scene_02_model_mesh_sets_fields_0(cannons_core_rouge_sdk_scene_02_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 cannons_core_rouge_sdk_scene_points_02[144] = {
+ASSET_cannons_core_rouge_sdk_scene_points_02
+};
+
+NJS_VECTOR cannons_core_rouge_sdk_scene_vectors_02[144] = {
+ASSET_cannons_core_rouge_sdk_scene_vectors_02
+};
+
+NJS_MODEL cannons_core_rouge_sdk_scene_02_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_02_model.inc"
+    cannons_core_rouge_sdk_scene_02_model_fields_0(cannons_core_rouge_sdk_scene_points_02, cannons_core_rouge_sdk_scene_vectors_02, (NJS_MESHSET*)&cannons_core_rouge_sdk_scene_02_model_mesh_sets, cannons_core_rouge_sdk_scene_ninja_materials_01)
+};
+
+NJS_OBJECT cannons_core_rouge_sdk_scene_object_02 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_02.inc"
+    cannons_core_rouge_sdk_scene_object_02_fields_0(&cannons_core_rouge_sdk_scene_02_model, NULL, NULL)
+};
+
+NJS_MATERIAL cannons_core_rouge_sdk_scene_ninja_materials_02[1] = {
+ASSET_cannons_core_rouge_sdk_scene_ninja_materials_02
+};
+
+Sint16 cannons_core_rouge_sdk_scene_03_model_mesh_sets_polygon_indices[20] = {
+ASSET_cannons_core_rouge_sdk_scene_03_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 cannons_core_rouge_sdk_scene_03_model_mesh_sets[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_03_model_mesh_sets.inc"
+    { cannons_core_rouge_sdk_scene_03_model_mesh_sets_fields_0(cannons_core_rouge_sdk_scene_03_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 cannons_core_rouge_sdk_scene_points_03[16] = {
+ASSET_cannons_core_rouge_sdk_scene_points_03
+};
+
+NJS_VECTOR cannons_core_rouge_sdk_scene_vectors_03[16] = {
+ASSET_cannons_core_rouge_sdk_scene_vectors_03
+};
+
+NJS_MODEL cannons_core_rouge_sdk_scene_03_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_03_model.inc"
+    cannons_core_rouge_sdk_scene_03_model_fields_0(cannons_core_rouge_sdk_scene_points_03, cannons_core_rouge_sdk_scene_vectors_03, (NJS_MESHSET*)&cannons_core_rouge_sdk_scene_03_model_mesh_sets, cannons_core_rouge_sdk_scene_ninja_materials_02)
+};
+
+NJS_OBJECT cannons_core_rouge_sdk_scene_object_03 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_03.inc"
+    cannons_core_rouge_sdk_scene_object_03_fields_0(&cannons_core_rouge_sdk_scene_03_model, NULL, NULL)
+};
+
+char cannons_core_rouge_sdk_kd_lk_un104_name[12] __attribute__((aligned(4))) = "kd_lk_un104";
+
+char cannons_core_rouge_sdk_kd_lk_un112_name[12] __attribute__((aligned(4))) = "kd_lk_un112";
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_01_texture_names[3] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_01_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_01_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_un104_name) },
+    { cannons_core_rouge_sdk_scene_01_texture_names_fields_1(cannons_core_rouge_kd_lk_un111_name) },
+    { cannons_core_rouge_sdk_scene_01_texture_names_fields_2(cannons_core_rouge_sdk_kd_lk_un112_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_01 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_01.inc"
+    cannons_core_rouge_sdk_scene_texture_list_01_fields_0(cannons_core_rouge_sdk_scene_01_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_04_model_polygon_commands[2008] = {
+ASSET_cannons_core_rouge_sdk_scene_04_model_polygon_commands
+};
+
+CnkDiffuseStream443 cannons_core_rouge_sdk_scene_vertex_commands_01 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_01
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_04_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_04_model.inc"
+    cannons_core_rouge_sdk_scene_04_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_01, cannons_core_rouge_sdk_scene_04_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_04 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_04.inc"
+    cannons_core_rouge_sdk_scene_object_04_fields_0(&cannons_core_rouge_sdk_scene_04_model, NULL, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_02_texture_names[2] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_02_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_02_texture_names_fields_0(cannons_core_rouge_kd_lk_un111_name) },
+    { cannons_core_rouge_sdk_scene_02_texture_names_fields_1(cannons_core_rouge_sdk_kd_lk_un112_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_02 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_02.inc"
+    cannons_core_rouge_sdk_scene_texture_list_02_fields_0(cannons_core_rouge_sdk_scene_02_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_05_model_polygon_commands[2568] = {
+ASSET_cannons_core_rouge_sdk_scene_05_model_polygon_commands
+};
+
+CnkDiffuseStream676 cannons_core_rouge_sdk_scene_vertex_commands_02 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_02
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_05_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_05_model.inc"
+    cannons_core_rouge_sdk_scene_05_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_02, cannons_core_rouge_sdk_scene_05_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_05 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_05.inc"
+    cannons_core_rouge_sdk_scene_object_05_fields_0(&cannons_core_rouge_sdk_scene_05_model, NULL, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_03_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_03_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_03_texture_names_fields_0(cannons_core_rouge_kd_lk_un114_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_03 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_03.inc"
+    cannons_core_rouge_sdk_scene_texture_list_03_fields_0(cannons_core_rouge_sdk_scene_03_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_06_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_06_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_03 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_03
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_06 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_06.inc"
+    cannons_core_rouge_sdk_scene_model_06_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_03, cannons_core_rouge_sdk_scene_model_06_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_07_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_07_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_04 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_04
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_07 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_07.inc"
+    cannons_core_rouge_sdk_scene_model_07_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_04, cannons_core_rouge_sdk_scene_model_07_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_08_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_08_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_05 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_05
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_08 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_08.inc"
+    cannons_core_rouge_sdk_scene_model_08_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_05, cannons_core_rouge_sdk_scene_model_08_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_09_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_09_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_06 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_06
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_09 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_09.inc"
+    cannons_core_rouge_sdk_scene_model_09_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_06, cannons_core_rouge_sdk_scene_model_09_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_10_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_10_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_07 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_07
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_10 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_10.inc"
+    cannons_core_rouge_sdk_scene_model_10_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_07, cannons_core_rouge_sdk_scene_model_10_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_11_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_11_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_08 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_08
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_11 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_11.inc"
+    cannons_core_rouge_sdk_scene_model_11_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_08, cannons_core_rouge_sdk_scene_model_11_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_12_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_12_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_09 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_09
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_12 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_12.inc"
+    cannons_core_rouge_sdk_scene_model_12_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_09, cannons_core_rouge_sdk_scene_model_12_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_13_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_13_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_10 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_10
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_13 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_13.inc"
+    cannons_core_rouge_sdk_scene_model_13_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_10, cannons_core_rouge_sdk_scene_model_13_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_14_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_14_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_11 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_11
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_14 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_14.inc"
+    cannons_core_rouge_sdk_scene_model_14_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_11, cannons_core_rouge_sdk_scene_model_14_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_15_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_15_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_12 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_12
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_15 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_15.inc"
+    cannons_core_rouge_sdk_scene_model_15_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_12, cannons_core_rouge_sdk_scene_model_15_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_16_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_16_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_13 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_13
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_16 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_16.inc"
+    cannons_core_rouge_sdk_scene_model_16_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_13, cannons_core_rouge_sdk_scene_model_16_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_17_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_17_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_14 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_14
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_17 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_17.inc"
+    cannons_core_rouge_sdk_scene_model_17_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_14, cannons_core_rouge_sdk_scene_model_17_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_18_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_18_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_15 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_15
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_18 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_18.inc"
+    cannons_core_rouge_sdk_scene_model_18_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_15, cannons_core_rouge_sdk_scene_model_18_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_19_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_19_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_16 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_16
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_19 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_19.inc"
+    cannons_core_rouge_sdk_scene_model_19_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_16, cannons_core_rouge_sdk_scene_model_19_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_20_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_20_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_17 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_17
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_20 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_20.inc"
+    cannons_core_rouge_sdk_scene_model_20_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_17, cannons_core_rouge_sdk_scene_model_20_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_21_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_21_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_18 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_18
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_21 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_21.inc"
+    cannons_core_rouge_sdk_scene_model_21_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_18, cannons_core_rouge_sdk_scene_model_21_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_22_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_22_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_19 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_19
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_22 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_22.inc"
+    cannons_core_rouge_sdk_scene_model_22_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_19, cannons_core_rouge_sdk_scene_model_22_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_23_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_23_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_20 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_20
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_23 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_23.inc"
+    cannons_core_rouge_sdk_scene_model_23_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_20, cannons_core_rouge_sdk_scene_model_23_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_24_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_24_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_21 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_21
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_24 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_24.inc"
+    cannons_core_rouge_sdk_scene_model_24_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_21, cannons_core_rouge_sdk_scene_model_24_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_25_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_25_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_22 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_22
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_25 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_25.inc"
+    cannons_core_rouge_sdk_scene_model_25_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_22, cannons_core_rouge_sdk_scene_model_25_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_26_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_26_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_23 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_23
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_26 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_26.inc"
+    cannons_core_rouge_sdk_scene_model_26_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_23, cannons_core_rouge_sdk_scene_model_26_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_27_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_27_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_24 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_24
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_27 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_27.inc"
+    cannons_core_rouge_sdk_scene_model_27_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_24, cannons_core_rouge_sdk_scene_model_27_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_28_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_28_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_25 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_25
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_28 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_28.inc"
+    cannons_core_rouge_sdk_scene_model_28_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_25, cannons_core_rouge_sdk_scene_model_28_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_29_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_29_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_26 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_26
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_29 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_29.inc"
+    cannons_core_rouge_sdk_scene_model_29_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_26, cannons_core_rouge_sdk_scene_model_29_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_30_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_30_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_27 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_27
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_30 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_30.inc"
+    cannons_core_rouge_sdk_scene_model_30_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_27, cannons_core_rouge_sdk_scene_model_30_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_31_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_31_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_28 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_28
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_31 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_31.inc"
+    cannons_core_rouge_sdk_scene_model_31_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_28, cannons_core_rouge_sdk_scene_model_31_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_32_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_32_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_29 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_29
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_32 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_32.inc"
+    cannons_core_rouge_sdk_scene_model_32_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_29, cannons_core_rouge_sdk_scene_model_32_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_33_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_33_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_30 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_30
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_33 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_33.inc"
+    cannons_core_rouge_sdk_scene_model_33_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_30, cannons_core_rouge_sdk_scene_model_33_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_34_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_34_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_31 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_31
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_34 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_34.inc"
+    cannons_core_rouge_sdk_scene_model_34_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_31, cannons_core_rouge_sdk_scene_model_34_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_35_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_35_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_32 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_32
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_35 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_35.inc"
+    cannons_core_rouge_sdk_scene_model_35_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_32, cannons_core_rouge_sdk_scene_model_35_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_36_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_36_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_33 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_33
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_36 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_36.inc"
+    cannons_core_rouge_sdk_scene_model_36_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_33, cannons_core_rouge_sdk_scene_model_36_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_37_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_37_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_34 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_34
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_37 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_37.inc"
+    cannons_core_rouge_sdk_scene_model_37_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_34, cannons_core_rouge_sdk_scene_model_37_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_38_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_38_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_35 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_35
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_38 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_38.inc"
+    cannons_core_rouge_sdk_scene_model_38_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_35, cannons_core_rouge_sdk_scene_model_38_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_39_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_39_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_36 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_36
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_39 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_39.inc"
+    cannons_core_rouge_sdk_scene_model_39_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_36, cannons_core_rouge_sdk_scene_model_39_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_40_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_40_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_37 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_37
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_40 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_40.inc"
+    cannons_core_rouge_sdk_scene_model_40_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_37, cannons_core_rouge_sdk_scene_model_40_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_41_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_41_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_38 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_38
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_41 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_41.inc"
+    cannons_core_rouge_sdk_scene_model_41_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_38, cannons_core_rouge_sdk_scene_model_41_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_42_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_42_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_39 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_39
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_42 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_42.inc"
+    cannons_core_rouge_sdk_scene_model_42_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_39, cannons_core_rouge_sdk_scene_model_42_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_43_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_43_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_40 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_40
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_43 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_43.inc"
+    cannons_core_rouge_sdk_scene_model_43_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_40, cannons_core_rouge_sdk_scene_model_43_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_44_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_44_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_41 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_41
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_44 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_44.inc"
+    cannons_core_rouge_sdk_scene_model_44_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_41, cannons_core_rouge_sdk_scene_model_44_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_45_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_45_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_42 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_42
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_45 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_45.inc"
+    cannons_core_rouge_sdk_scene_model_45_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_42, cannons_core_rouge_sdk_scene_model_45_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_46_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_46_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_43 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_43
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_46 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_46.inc"
+    cannons_core_rouge_sdk_scene_model_46_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_43, cannons_core_rouge_sdk_scene_model_46_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_47_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_47_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_44 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_44
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_47 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_47.inc"
+    cannons_core_rouge_sdk_scene_model_47_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_44, cannons_core_rouge_sdk_scene_model_47_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_48_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_48_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_45 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_45
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_48 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_48.inc"
+    cannons_core_rouge_sdk_scene_model_48_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_45, cannons_core_rouge_sdk_scene_model_48_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_49_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_49_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_46 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_46
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_49 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_49.inc"
+    cannons_core_rouge_sdk_scene_model_49_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_46, cannons_core_rouge_sdk_scene_model_49_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_50_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_50_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_47 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_47
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_50 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_50.inc"
+    cannons_core_rouge_sdk_scene_model_50_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_47, cannons_core_rouge_sdk_scene_model_50_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_51_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_51_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_48 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_48
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_51 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_51.inc"
+    cannons_core_rouge_sdk_scene_model_51_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_48, cannons_core_rouge_sdk_scene_model_51_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_52_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_52_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_49 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_49
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_52 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_52.inc"
+    cannons_core_rouge_sdk_scene_model_52_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_49, cannons_core_rouge_sdk_scene_model_52_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_53_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_53_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_50 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_50
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_53 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_53.inc"
+    cannons_core_rouge_sdk_scene_model_53_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_50, cannons_core_rouge_sdk_scene_model_53_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_54_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_54_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_51 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_51
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_54 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_54.inc"
+    cannons_core_rouge_sdk_scene_model_54_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_51, cannons_core_rouge_sdk_scene_model_54_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_55_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_55_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_52 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_52
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_55 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_55.inc"
+    cannons_core_rouge_sdk_scene_model_55_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_52, cannons_core_rouge_sdk_scene_model_55_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_56_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_56_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_53 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_53
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_56 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_56.inc"
+    cannons_core_rouge_sdk_scene_model_56_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_53, cannons_core_rouge_sdk_scene_model_56_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_57_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_57_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_54 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_54
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_57 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_57.inc"
+    cannons_core_rouge_sdk_scene_model_57_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_54, cannons_core_rouge_sdk_scene_model_57_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_58_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_58_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_55 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_55
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_58 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_58.inc"
+    cannons_core_rouge_sdk_scene_model_58_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_55, cannons_core_rouge_sdk_scene_model_58_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_59_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_59_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_56 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_56
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_59 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_59.inc"
+    cannons_core_rouge_sdk_scene_model_59_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_56, cannons_core_rouge_sdk_scene_model_59_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_60_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_60_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_57 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_57
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_60 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_60.inc"
+    cannons_core_rouge_sdk_scene_model_60_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_57, cannons_core_rouge_sdk_scene_model_60_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_61_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_61_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_58 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_58
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_61 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_61.inc"
+    cannons_core_rouge_sdk_scene_model_61_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_58, cannons_core_rouge_sdk_scene_model_61_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_62_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_62_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_59 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_59
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_62 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_62.inc"
+    cannons_core_rouge_sdk_scene_model_62_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_59, cannons_core_rouge_sdk_scene_model_62_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_63_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_63_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_60 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_60
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_63 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_63.inc"
+    cannons_core_rouge_sdk_scene_model_63_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_60, cannons_core_rouge_sdk_scene_model_63_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_64_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_64_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_61 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_61
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_64 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_64.inc"
+    cannons_core_rouge_sdk_scene_model_64_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_61, cannons_core_rouge_sdk_scene_model_64_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_65_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_65_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_62 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_62
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_65 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_65.inc"
+    cannons_core_rouge_sdk_scene_model_65_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_62, cannons_core_rouge_sdk_scene_model_65_polygon_commands)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_04_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_04_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_04_texture_names_fields_0(cannons_core_rouge_kd_lk_un114_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_04 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_04.inc"
+    cannons_core_rouge_sdk_scene_texture_list_04_fields_0(cannons_core_rouge_sdk_scene_04_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_66_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_66_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_63 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_63
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_66 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_66.inc"
+    cannons_core_rouge_sdk_scene_model_66_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_63, cannons_core_rouge_sdk_scene_model_66_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_67_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_67_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_64 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_64
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_67 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_67.inc"
+    cannons_core_rouge_sdk_scene_model_67_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_64, cannons_core_rouge_sdk_scene_model_67_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_68_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_68_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_65 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_65
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_68 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_68.inc"
+    cannons_core_rouge_sdk_scene_model_68_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_65, cannons_core_rouge_sdk_scene_model_68_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_69_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_69_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_66 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_66
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_69 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_69.inc"
+    cannons_core_rouge_sdk_scene_model_69_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_66, cannons_core_rouge_sdk_scene_model_69_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_70_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_70_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_67 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_67
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_70 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_70.inc"
+    cannons_core_rouge_sdk_scene_model_70_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_67, cannons_core_rouge_sdk_scene_model_70_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_71_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_71_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_68 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_68
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_71 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_71.inc"
+    cannons_core_rouge_sdk_scene_model_71_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_68, cannons_core_rouge_sdk_scene_model_71_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_72_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_72_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_69 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_69
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_72 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_72.inc"
+    cannons_core_rouge_sdk_scene_model_72_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_69, cannons_core_rouge_sdk_scene_model_72_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_73_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_73_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_70 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_70
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_73 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_73.inc"
+    cannons_core_rouge_sdk_scene_model_73_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_70, cannons_core_rouge_sdk_scene_model_73_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_74_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_74_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_71 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_71
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_74 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_74.inc"
+    cannons_core_rouge_sdk_scene_model_74_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_71, cannons_core_rouge_sdk_scene_model_74_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_75_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_75_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_72 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_72
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_75 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_75.inc"
+    cannons_core_rouge_sdk_scene_model_75_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_72, cannons_core_rouge_sdk_scene_model_75_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_76_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_76_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_73 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_73
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_76 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_76.inc"
+    cannons_core_rouge_sdk_scene_model_76_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_73, cannons_core_rouge_sdk_scene_model_76_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_77_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_77_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_74 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_74
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_77 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_77.inc"
+    cannons_core_rouge_sdk_scene_model_77_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_74, cannons_core_rouge_sdk_scene_model_77_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_78_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_78_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_75 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_75
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_78 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_78.inc"
+    cannons_core_rouge_sdk_scene_model_78_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_75, cannons_core_rouge_sdk_scene_model_78_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_79_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_79_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_76 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_76
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_79 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_79.inc"
+    cannons_core_rouge_sdk_scene_model_79_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_76, cannons_core_rouge_sdk_scene_model_79_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_80_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_80_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_77 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_77
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_80 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_80.inc"
+    cannons_core_rouge_sdk_scene_model_80_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_77, cannons_core_rouge_sdk_scene_model_80_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_81_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_81_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_78 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_78
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_81 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_81.inc"
+    cannons_core_rouge_sdk_scene_model_81_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_78, cannons_core_rouge_sdk_scene_model_81_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_82_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_82_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_79 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_79
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_82 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_82.inc"
+    cannons_core_rouge_sdk_scene_model_82_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_79, cannons_core_rouge_sdk_scene_model_82_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_83_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_83_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_80 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_80
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_83 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_83.inc"
+    cannons_core_rouge_sdk_scene_model_83_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_80, cannons_core_rouge_sdk_scene_model_83_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_84_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_84_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_81 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_81
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_84 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_84.inc"
+    cannons_core_rouge_sdk_scene_model_84_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_81, cannons_core_rouge_sdk_scene_model_84_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_85_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_85_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_82 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_82
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_85 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_85.inc"
+    cannons_core_rouge_sdk_scene_model_85_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_82, cannons_core_rouge_sdk_scene_model_85_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_86_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_86_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_83 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_83
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_86 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_86.inc"
+    cannons_core_rouge_sdk_scene_model_86_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_83, cannons_core_rouge_sdk_scene_model_86_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_87_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_87_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_84 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_84
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_87 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_87.inc"
+    cannons_core_rouge_sdk_scene_model_87_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_84, cannons_core_rouge_sdk_scene_model_87_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_88_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_88_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_85 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_85
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_88 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_88.inc"
+    cannons_core_rouge_sdk_scene_model_88_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_85, cannons_core_rouge_sdk_scene_model_88_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_89_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_89_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_86 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_86
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_89 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_89.inc"
+    cannons_core_rouge_sdk_scene_model_89_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_86, cannons_core_rouge_sdk_scene_model_89_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_90_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_90_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_87 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_87
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_90 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_90.inc"
+    cannons_core_rouge_sdk_scene_model_90_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_87, cannons_core_rouge_sdk_scene_model_90_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_91_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_91_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_88 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_88
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_91 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_91.inc"
+    cannons_core_rouge_sdk_scene_model_91_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_88, cannons_core_rouge_sdk_scene_model_91_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_92_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_92_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_89 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_89
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_92 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_92.inc"
+    cannons_core_rouge_sdk_scene_model_92_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_89, cannons_core_rouge_sdk_scene_model_92_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_93_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_93_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_90 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_90
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_93 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_93.inc"
+    cannons_core_rouge_sdk_scene_model_93_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_90, cannons_core_rouge_sdk_scene_model_93_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_94_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_94_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_91 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_91
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_94 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_94.inc"
+    cannons_core_rouge_sdk_scene_model_94_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_91, cannons_core_rouge_sdk_scene_model_94_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_95_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_95_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_92 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_92
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_95 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_95.inc"
+    cannons_core_rouge_sdk_scene_model_95_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_92, cannons_core_rouge_sdk_scene_model_95_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_96_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_96_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_93 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_93
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_96 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_96.inc"
+    cannons_core_rouge_sdk_scene_model_96_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_93, cannons_core_rouge_sdk_scene_model_96_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_97_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_97_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_94 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_94
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_97 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_97.inc"
+    cannons_core_rouge_sdk_scene_model_97_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_94, cannons_core_rouge_sdk_scene_model_97_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_98_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_98_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_95 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_95
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_98 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_98.inc"
+    cannons_core_rouge_sdk_scene_model_98_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_95, cannons_core_rouge_sdk_scene_model_98_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_99_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_99_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_96 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_96
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_99 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_99.inc"
+    cannons_core_rouge_sdk_scene_model_99_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_96, cannons_core_rouge_sdk_scene_model_99_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_100_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_100_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_97 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_97
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_100 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_100.inc"
+    cannons_core_rouge_sdk_scene_model_100_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_97, cannons_core_rouge_sdk_scene_model_100_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_101_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_101_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_98 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_98
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_101 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_101.inc"
+    cannons_core_rouge_sdk_scene_model_101_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_98, cannons_core_rouge_sdk_scene_model_101_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_102_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_102_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_99 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_99
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_102 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_102.inc"
+    cannons_core_rouge_sdk_scene_model_102_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_99, cannons_core_rouge_sdk_scene_model_102_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_103_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_103_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_100 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_100
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_103 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_103.inc"
+    cannons_core_rouge_sdk_scene_model_103_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_100, cannons_core_rouge_sdk_scene_model_103_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_104_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_104_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_101 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_101
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_104 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_104.inc"
+    cannons_core_rouge_sdk_scene_model_104_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_101, cannons_core_rouge_sdk_scene_model_104_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_105_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_105_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_102 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_102
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_105 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_105.inc"
+    cannons_core_rouge_sdk_scene_model_105_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_102, cannons_core_rouge_sdk_scene_model_105_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_106_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_106_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_103 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_103
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_106 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_106.inc"
+    cannons_core_rouge_sdk_scene_model_106_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_103, cannons_core_rouge_sdk_scene_model_106_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_107_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_107_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_104 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_104
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_107 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_107.inc"
+    cannons_core_rouge_sdk_scene_model_107_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_104, cannons_core_rouge_sdk_scene_model_107_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_108_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_108_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_105 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_105
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_108 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_108.inc"
+    cannons_core_rouge_sdk_scene_model_108_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_105, cannons_core_rouge_sdk_scene_model_108_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_109_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_109_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_106 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_106
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_109 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_109.inc"
+    cannons_core_rouge_sdk_scene_model_109_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_106, cannons_core_rouge_sdk_scene_model_109_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_110_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_110_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_107 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_107
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_110 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_110.inc"
+    cannons_core_rouge_sdk_scene_model_110_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_107, cannons_core_rouge_sdk_scene_model_110_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_111_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_111_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_108 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_108
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_111 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_111.inc"
+    cannons_core_rouge_sdk_scene_model_111_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_108, cannons_core_rouge_sdk_scene_model_111_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_112_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_112_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_109 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_109
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_112 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_112.inc"
+    cannons_core_rouge_sdk_scene_model_112_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_109, cannons_core_rouge_sdk_scene_model_112_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_113_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_113_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_110 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_110
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_113 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_113.inc"
+    cannons_core_rouge_sdk_scene_model_113_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_110, cannons_core_rouge_sdk_scene_model_113_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_114_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_114_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_111 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_111
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_114 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_114.inc"
+    cannons_core_rouge_sdk_scene_model_114_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_111, cannons_core_rouge_sdk_scene_model_114_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_115_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_115_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_112 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_112
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_115 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_115.inc"
+    cannons_core_rouge_sdk_scene_model_115_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_112, cannons_core_rouge_sdk_scene_model_115_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_116_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_116_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_113 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_113
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_116 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_116.inc"
+    cannons_core_rouge_sdk_scene_model_116_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_113, cannons_core_rouge_sdk_scene_model_116_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_117_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_117_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_114 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_114
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_117 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_117.inc"
+    cannons_core_rouge_sdk_scene_model_117_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_114, cannons_core_rouge_sdk_scene_model_117_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_118_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_118_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_115 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_115
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_118 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_118.inc"
+    cannons_core_rouge_sdk_scene_model_118_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_115, cannons_core_rouge_sdk_scene_model_118_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_119_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_119_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_116 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_116
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_119 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_119.inc"
+    cannons_core_rouge_sdk_scene_model_119_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_116, cannons_core_rouge_sdk_scene_model_119_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_120_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_120_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_117 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_117
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_120 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_120.inc"
+    cannons_core_rouge_sdk_scene_model_120_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_117, cannons_core_rouge_sdk_scene_model_120_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_121_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_121_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_118 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_118
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_121 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_121.inc"
+    cannons_core_rouge_sdk_scene_model_121_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_118, cannons_core_rouge_sdk_scene_model_121_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_122_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_122_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_119 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_119
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_122 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_122.inc"
+    cannons_core_rouge_sdk_scene_model_122_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_119, cannons_core_rouge_sdk_scene_model_122_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_123_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_123_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_120 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_120
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_123 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_123.inc"
+    cannons_core_rouge_sdk_scene_model_123_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_120, cannons_core_rouge_sdk_scene_model_123_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_124_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_124_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_121 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_121
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_124 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_124.inc"
+    cannons_core_rouge_sdk_scene_model_124_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_121, cannons_core_rouge_sdk_scene_model_124_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_125_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_125_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_122 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_122
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_125 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_125.inc"
+    cannons_core_rouge_sdk_scene_model_125_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_122, cannons_core_rouge_sdk_scene_model_125_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_06_model_polygon_commands[38] = {
+ASSET_cannons_core_rouge_sdk_scene_06_model_polygon_commands
+};
+
+CnkDiffuseStream8 cannons_core_rouge_sdk_scene_vertex_commands_123 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_123
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_06_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_06_model.inc"
+    cannons_core_rouge_sdk_scene_06_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_123, cannons_core_rouge_sdk_scene_06_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_06 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_06.inc"
+    cannons_core_rouge_sdk_scene_object_06_fields_0(&cannons_core_rouge_sdk_scene_06_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_07_model_polygon_commands[38] = {
+ASSET_cannons_core_rouge_sdk_scene_07_model_polygon_commands
+};
+
+CnkDiffuseStream8 cannons_core_rouge_sdk_scene_vertex_commands_124 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_124
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_07_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_07_model.inc"
+    cannons_core_rouge_sdk_scene_07_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_124, cannons_core_rouge_sdk_scene_07_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_07 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_07.inc"
+    cannons_core_rouge_sdk_scene_object_07_fields_0(&cannons_core_rouge_sdk_scene_07_model, NULL, &cannons_core_rouge_sdk_scene_object_06)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_08 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_08.inc"
+    cannons_core_rouge_sdk_scene_object_08_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_07, NULL)
+};
+
+char cannons_core_rouge_sdk_kd_lk_un203_name[12] __attribute__((aligned(4))) = "kd_lk_un203";
+
+Sint16 cannons_core_rouge_sdk_scene_09_model_polygon_commands[188] = {
+ASSET_cannons_core_rouge_sdk_scene_09_model_polygon_commands
+};
+
+CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_125 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_125
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_09_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_09_model.inc"
+    cannons_core_rouge_sdk_scene_09_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_125, cannons_core_rouge_sdk_scene_09_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_09 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_09.inc"
+    cannons_core_rouge_sdk_scene_object_09_fields_0(&cannons_core_rouge_sdk_scene_09_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_10_model_polygon_commands[188] = {
+ASSET_cannons_core_rouge_sdk_scene_10_model_polygon_commands
+};
+
+CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_126 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_126
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_10_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_10_model.inc"
+    cannons_core_rouge_sdk_scene_10_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_126, cannons_core_rouge_sdk_scene_10_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_10 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_10.inc"
+    cannons_core_rouge_sdk_scene_object_10_fields_0(&cannons_core_rouge_sdk_scene_10_model, NULL, &cannons_core_rouge_sdk_scene_object_09)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_11_model_polygon_commands[188] = {
+ASSET_cannons_core_rouge_sdk_scene_11_model_polygon_commands
+};
+
+CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_127 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_127
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_11_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_11_model.inc"
+    cannons_core_rouge_sdk_scene_11_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_127, cannons_core_rouge_sdk_scene_11_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_11 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_11.inc"
+    cannons_core_rouge_sdk_scene_object_11_fields_0(&cannons_core_rouge_sdk_scene_11_model, NULL, &cannons_core_rouge_sdk_scene_object_10)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_12_model_polygon_commands[188] = {
+ASSET_cannons_core_rouge_sdk_scene_12_model_polygon_commands
+};
+
+CnkDiffuseStream38 cannons_core_rouge_sdk_scene_vertex_commands_128 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_128
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_12_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_12_model.inc"
+    cannons_core_rouge_sdk_scene_12_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_128, cannons_core_rouge_sdk_scene_12_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_12 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_12.inc"
+    cannons_core_rouge_sdk_scene_object_12_fields_0(&cannons_core_rouge_sdk_scene_12_model, NULL, &cannons_core_rouge_sdk_scene_object_11)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_13 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_13.inc"
+    cannons_core_rouge_sdk_scene_object_13_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_12, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_05_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_05_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_05_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_un203_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_05 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_05.inc"
+    cannons_core_rouge_sdk_scene_texture_list_05_fields_0(cannons_core_rouge_sdk_scene_05_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_132_polygon_commands[170] = {
+ASSET_cannons_core_rouge_sdk_scene_model_132_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_rouge_sdk_scene_vertex_commands_129 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_129
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_132 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_132.inc"
+    cannons_core_rouge_sdk_scene_model_132_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_129, cannons_core_rouge_sdk_scene_model_132_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_14_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_14_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_130 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_130
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_14_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_14_model.inc"
+    cannons_core_rouge_sdk_scene_14_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_130, cannons_core_rouge_sdk_scene_14_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_14 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_14.inc"
+    cannons_core_rouge_sdk_scene_object_14_fields_0(&cannons_core_rouge_sdk_scene_14_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_15_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_15_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_131 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_131
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_15_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_15_model.inc"
+    cannons_core_rouge_sdk_scene_15_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_131, cannons_core_rouge_sdk_scene_15_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_15 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_15.inc"
+    cannons_core_rouge_sdk_scene_object_15_fields_0(&cannons_core_rouge_sdk_scene_15_model, NULL, &cannons_core_rouge_sdk_scene_object_14)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_16_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_16_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_132 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_132
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_16_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_16_model.inc"
+    cannons_core_rouge_sdk_scene_16_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_132, cannons_core_rouge_sdk_scene_16_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_16 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_16.inc"
+    cannons_core_rouge_sdk_scene_object_16_fields_0(&cannons_core_rouge_sdk_scene_16_model, NULL, &cannons_core_rouge_sdk_scene_object_15)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_17 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_17.inc"
+    cannons_core_rouge_sdk_scene_object_17_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_16, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_18_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_18_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_133 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_133
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_18_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_18_model.inc"
+    cannons_core_rouge_sdk_scene_18_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_133, cannons_core_rouge_sdk_scene_18_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_18 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_18.inc"
+    cannons_core_rouge_sdk_scene_object_18_fields_0(&cannons_core_rouge_sdk_scene_18_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_19 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_19.inc"
+    cannons_core_rouge_sdk_scene_object_19_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_18, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_20_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_20_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_134 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_134
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_20_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_20_model.inc"
+    cannons_core_rouge_sdk_scene_20_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_134, cannons_core_rouge_sdk_scene_20_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_20 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_20.inc"
+    cannons_core_rouge_sdk_scene_object_20_fields_0(&cannons_core_rouge_sdk_scene_20_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_21_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_21_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_135 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_135
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_21_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_21_model.inc"
+    cannons_core_rouge_sdk_scene_21_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_135, cannons_core_rouge_sdk_scene_21_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_21 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_21.inc"
+    cannons_core_rouge_sdk_scene_object_21_fields_0(&cannons_core_rouge_sdk_scene_21_model, NULL, &cannons_core_rouge_sdk_scene_object_20)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_22 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_22.inc"
+    cannons_core_rouge_sdk_scene_object_22_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_21, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_23_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_23_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_136 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_136
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_23_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_23_model.inc"
+    cannons_core_rouge_sdk_scene_23_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_136, cannons_core_rouge_sdk_scene_23_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_23 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_23.inc"
+    cannons_core_rouge_sdk_scene_object_23_fields_0(&cannons_core_rouge_sdk_scene_23_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_24 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_24.inc"
+    cannons_core_rouge_sdk_scene_object_24_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_23, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_25_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_25_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_137 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_137
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_25_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_25_model.inc"
+    cannons_core_rouge_sdk_scene_25_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_137, cannons_core_rouge_sdk_scene_25_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_25 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_25.inc"
+    cannons_core_rouge_sdk_scene_object_25_fields_0(&cannons_core_rouge_sdk_scene_25_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_26_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_26_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_138 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_138
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_26_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_26_model.inc"
+    cannons_core_rouge_sdk_scene_26_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_138, cannons_core_rouge_sdk_scene_26_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_26 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_26.inc"
+    cannons_core_rouge_sdk_scene_object_26_fields_0(&cannons_core_rouge_sdk_scene_26_model, NULL, &cannons_core_rouge_sdk_scene_object_25)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_27 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_27.inc"
+    cannons_core_rouge_sdk_scene_object_27_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_26, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_28_model_polygon_commands[42] = {
+ASSET_cannons_core_rouge_sdk_scene_28_model_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_139 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_139
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_28_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_28_model.inc"
+    cannons_core_rouge_sdk_scene_28_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_139, cannons_core_rouge_sdk_scene_28_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_28 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_28.inc"
+    cannons_core_rouge_sdk_scene_object_28_fields_0(&cannons_core_rouge_sdk_scene_28_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_29 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_29.inc"
+    cannons_core_rouge_sdk_scene_object_29_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_28, NULL)
+};
+
+char cannons_core_rouge_sdk_kd_lk_un301_name[12] __attribute__((aligned(4))) = "kd_lk_un301";
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_06_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_06_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_06_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_un301_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_06 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_06.inc"
+    cannons_core_rouge_sdk_scene_texture_list_06_fields_0(cannons_core_rouge_sdk_scene_06_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_143_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_143_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_140 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_140
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_143 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_143.inc"
+    cannons_core_rouge_sdk_scene_model_143_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_140, cannons_core_rouge_sdk_scene_model_143_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_144_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_144_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_141 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_141
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_144 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_144.inc"
+    cannons_core_rouge_sdk_scene_model_144_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_141, cannons_core_rouge_sdk_scene_model_144_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_145_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_145_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_142 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_142
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_145 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_145.inc"
+    cannons_core_rouge_sdk_scene_model_145_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_142, cannons_core_rouge_sdk_scene_model_145_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_146_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_146_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_143 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_143
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_146 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_146.inc"
+    cannons_core_rouge_sdk_scene_model_146_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_143, cannons_core_rouge_sdk_scene_model_146_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_147_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_147_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_144 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_144
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_147 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_147.inc"
+    cannons_core_rouge_sdk_scene_model_147_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_144, cannons_core_rouge_sdk_scene_model_147_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_148_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_148_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_145 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_145
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_148 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_148.inc"
+    cannons_core_rouge_sdk_scene_model_148_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_145, cannons_core_rouge_sdk_scene_model_148_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_149_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_149_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_146 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_146
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_149 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_149.inc"
+    cannons_core_rouge_sdk_scene_model_149_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_146, cannons_core_rouge_sdk_scene_model_149_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_150_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_150_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_147 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_147
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_150 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_150.inc"
+    cannons_core_rouge_sdk_scene_model_150_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_147, cannons_core_rouge_sdk_scene_model_150_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_151_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_151_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_148 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_148
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_151 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_151.inc"
+    cannons_core_rouge_sdk_scene_model_151_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_148, cannons_core_rouge_sdk_scene_model_151_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_152_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_152_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_149 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_149
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_152 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_152.inc"
+    cannons_core_rouge_sdk_scene_model_152_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_149, cannons_core_rouge_sdk_scene_model_152_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_153_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_153_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_150 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_150
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_153 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_153.inc"
+    cannons_core_rouge_sdk_scene_model_153_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_150, cannons_core_rouge_sdk_scene_model_153_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_154_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_154_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_151 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_151
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_154 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_154.inc"
+    cannons_core_rouge_sdk_scene_model_154_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_151, cannons_core_rouge_sdk_scene_model_154_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_155_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_155_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_152 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_152
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_155 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_155.inc"
+    cannons_core_rouge_sdk_scene_model_155_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_152, cannons_core_rouge_sdk_scene_model_155_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_156_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_156_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_153 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_153
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_156 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_156.inc"
+    cannons_core_rouge_sdk_scene_model_156_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_153, cannons_core_rouge_sdk_scene_model_156_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_157_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_157_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_154 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_154
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_157 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_157.inc"
+    cannons_core_rouge_sdk_scene_model_157_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_154, cannons_core_rouge_sdk_scene_model_157_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_158_polygon_commands[838] = {
+ASSET_cannons_core_rouge_sdk_scene_model_158_polygon_commands
+};
+
+CnkDiffuseStream136 cannons_core_rouge_sdk_scene_vertex_commands_155 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_155
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_158 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_158.inc"
+    cannons_core_rouge_sdk_scene_model_158_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_155, cannons_core_rouge_sdk_scene_model_158_polygon_commands)
+};
+
+char cannons_core_rouge_sdk_kd_lk_un302_name[12] __attribute__((aligned(4))) = "kd_lk_un302";
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_07_texture_names[2] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_07_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_07_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_un301_name) },
+    { cannons_core_rouge_sdk_scene_07_texture_names_fields_1(cannons_core_rouge_sdk_kd_lk_un302_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_07 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_07.inc"
+    cannons_core_rouge_sdk_scene_texture_list_07_fields_0(cannons_core_rouge_sdk_scene_07_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_159_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_159_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_156 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_156
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_159 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_159.inc"
+    cannons_core_rouge_sdk_scene_model_159_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_156, cannons_core_rouge_sdk_scene_model_159_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_160_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_160_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_157 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_157
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_160 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_160.inc"
+    cannons_core_rouge_sdk_scene_model_160_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_157, cannons_core_rouge_sdk_scene_model_160_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_161_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_161_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_158 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_158
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_161 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_161.inc"
+    cannons_core_rouge_sdk_scene_model_161_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_158, cannons_core_rouge_sdk_scene_model_161_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_162_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_162_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_159 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_159
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_162 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_162.inc"
+    cannons_core_rouge_sdk_scene_model_162_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_159, cannons_core_rouge_sdk_scene_model_162_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_163_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_163_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_160 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_160
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_163 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_163.inc"
+    cannons_core_rouge_sdk_scene_model_163_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_160, cannons_core_rouge_sdk_scene_model_163_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_164_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_164_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_161 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_161
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_164 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_164.inc"
+    cannons_core_rouge_sdk_scene_model_164_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_161, cannons_core_rouge_sdk_scene_model_164_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_165_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_165_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_162 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_162
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_165 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_165.inc"
+    cannons_core_rouge_sdk_scene_model_165_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_162, cannons_core_rouge_sdk_scene_model_165_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_166_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_166_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_163 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_163
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_166 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_166.inc"
+    cannons_core_rouge_sdk_scene_model_166_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_163, cannons_core_rouge_sdk_scene_model_166_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_167_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_167_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_164 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_164
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_167 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_167.inc"
+    cannons_core_rouge_sdk_scene_model_167_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_164, cannons_core_rouge_sdk_scene_model_167_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_168_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_168_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_165 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_165
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_168 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_168.inc"
+    cannons_core_rouge_sdk_scene_model_168_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_165, cannons_core_rouge_sdk_scene_model_168_polygon_commands)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_08_texture_names[2] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_08_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_08_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_un301_name) },
+    { cannons_core_rouge_sdk_scene_08_texture_names_fields_1(cannons_core_rouge_sdk_kd_lk_un302_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_08 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_08.inc"
+    cannons_core_rouge_sdk_scene_texture_list_08_fields_0(cannons_core_rouge_sdk_scene_08_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_169_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_169_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_166 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_166
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_169 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_169.inc"
+    cannons_core_rouge_sdk_scene_model_169_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_166, cannons_core_rouge_sdk_scene_model_169_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_170_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_170_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_167 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_167
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_170 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_170.inc"
+    cannons_core_rouge_sdk_scene_model_170_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_167, cannons_core_rouge_sdk_scene_model_170_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_171_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_171_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_168 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_168
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_171 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_171.inc"
+    cannons_core_rouge_sdk_scene_model_171_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_168, cannons_core_rouge_sdk_scene_model_171_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_172_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_172_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_169 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_169
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_172 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_172.inc"
+    cannons_core_rouge_sdk_scene_model_172_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_169, cannons_core_rouge_sdk_scene_model_172_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_173_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_173_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_170 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_170
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_173 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_173.inc"
+    cannons_core_rouge_sdk_scene_model_173_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_170, cannons_core_rouge_sdk_scene_model_173_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_174_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_174_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_171 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_171
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_174 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_174.inc"
+    cannons_core_rouge_sdk_scene_model_174_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_171, cannons_core_rouge_sdk_scene_model_174_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_175_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_175_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_172 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_172
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_175 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_175.inc"
+    cannons_core_rouge_sdk_scene_model_175_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_172, cannons_core_rouge_sdk_scene_model_175_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_176_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_176_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_173 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_173
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_176 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_176.inc"
+    cannons_core_rouge_sdk_scene_model_176_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_173, cannons_core_rouge_sdk_scene_model_176_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_177_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_177_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_174 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_174
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_177 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_177.inc"
+    cannons_core_rouge_sdk_scene_model_177_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_174, cannons_core_rouge_sdk_scene_model_177_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_178_polygon_commands[468] = {
+ASSET_cannons_core_rouge_sdk_scene_model_178_polygon_commands
+};
+
+CnkDiffuseStream64 cannons_core_rouge_sdk_scene_vertex_commands_175 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_175
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_178 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_178.inc"
+    cannons_core_rouge_sdk_scene_model_178_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_175, cannons_core_rouge_sdk_scene_model_178_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_30_model_polygon_commands[166] = {
+ASSET_cannons_core_rouge_sdk_scene_30_model_polygon_commands
+};
+
+CnkDiffuseStream34 cannons_core_rouge_sdk_scene_vertex_commands_176 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_176
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_30_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_30_model.inc"
+    cannons_core_rouge_sdk_scene_30_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_176, cannons_core_rouge_sdk_scene_30_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_30 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_30.inc"
+    cannons_core_rouge_sdk_scene_object_30_fields_0(&cannons_core_rouge_sdk_scene_30_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_31_model_polygon_commands[166] = {
+ASSET_cannons_core_rouge_sdk_scene_31_model_polygon_commands
+};
+
+CnkDiffuseStream34 cannons_core_rouge_sdk_scene_vertex_commands_177 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_177
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_31_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_31_model.inc"
+    cannons_core_rouge_sdk_scene_31_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_177, cannons_core_rouge_sdk_scene_31_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_31 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_31.inc"
+    cannons_core_rouge_sdk_scene_object_31_fields_0(&cannons_core_rouge_sdk_scene_31_model, NULL, &cannons_core_rouge_sdk_scene_object_30)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_32 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_32.inc"
+    cannons_core_rouge_sdk_scene_object_32_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_31, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_09_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_09_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_09_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_un203_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_09 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_09.inc"
+    cannons_core_rouge_sdk_scene_texture_list_09_fields_0(cannons_core_rouge_sdk_scene_09_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_181_polygon_commands[144] = {
+ASSET_cannons_core_rouge_sdk_scene_model_181_polygon_commands
+};
+
+CnkDiffuseStream26 cannons_core_rouge_sdk_scene_vertex_commands_178 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_178
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_181 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_181.inc"
+    cannons_core_rouge_sdk_scene_model_181_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_178, cannons_core_rouge_sdk_scene_model_181_polygon_commands)
+};
+
+char cannons_core_rouge_sdk_kd_lk_un407_name[12] __attribute__((aligned(4))) = "kd_lk_un407";
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_10_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_10_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_10_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_un407_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_10 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_10.inc"
+    cannons_core_rouge_sdk_scene_texture_list_10_fields_0(cannons_core_rouge_sdk_scene_10_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_182_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_182_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_179 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_179
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_182 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_182.inc"
+    cannons_core_rouge_sdk_scene_model_182_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_179, cannons_core_rouge_sdk_scene_model_182_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_183_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_183_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_180 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_180
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_183 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_183.inc"
+    cannons_core_rouge_sdk_scene_model_183_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_180, cannons_core_rouge_sdk_scene_model_183_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_184_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_184_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_181 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_181
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_184 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_184.inc"
+    cannons_core_rouge_sdk_scene_model_184_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_181, cannons_core_rouge_sdk_scene_model_184_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_185_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_185_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_182 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_182
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_185 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_185.inc"
+    cannons_core_rouge_sdk_scene_model_185_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_182, cannons_core_rouge_sdk_scene_model_185_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_186_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_186_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_183 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_183
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_186 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_186.inc"
+    cannons_core_rouge_sdk_scene_model_186_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_183, cannons_core_rouge_sdk_scene_model_186_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_187_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_187_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_184 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_184
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_187 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_187.inc"
+    cannons_core_rouge_sdk_scene_model_187_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_184, cannons_core_rouge_sdk_scene_model_187_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_188_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_188_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_185 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_185
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_188 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_188.inc"
+    cannons_core_rouge_sdk_scene_model_188_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_185, cannons_core_rouge_sdk_scene_model_188_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_189_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_189_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_186 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_186
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_189 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_189.inc"
+    cannons_core_rouge_sdk_scene_model_189_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_186, cannons_core_rouge_sdk_scene_model_189_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_190_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_190_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_187 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_187
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_190 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_190.inc"
+    cannons_core_rouge_sdk_scene_model_190_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_187, cannons_core_rouge_sdk_scene_model_190_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_191_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_191_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_188 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_188
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_191 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_191.inc"
+    cannons_core_rouge_sdk_scene_model_191_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_188, cannons_core_rouge_sdk_scene_model_191_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_192_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_192_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_189 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_189
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_192 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_192.inc"
+    cannons_core_rouge_sdk_scene_model_192_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_189, cannons_core_rouge_sdk_scene_model_192_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_193_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_193_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_190 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_190
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_193 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_193.inc"
+    cannons_core_rouge_sdk_scene_model_193_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_190, cannons_core_rouge_sdk_scene_model_193_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_194_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_194_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_191 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_191
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_194 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_194.inc"
+    cannons_core_rouge_sdk_scene_model_194_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_191, cannons_core_rouge_sdk_scene_model_194_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_195_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_195_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_192 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_192
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_195 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_195.inc"
+    cannons_core_rouge_sdk_scene_model_195_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_192, cannons_core_rouge_sdk_scene_model_195_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_196_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_196_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_193 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_193
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_196 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_196.inc"
+    cannons_core_rouge_sdk_scene_model_196_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_193, cannons_core_rouge_sdk_scene_model_196_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_197_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_197_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_194 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_194
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_197 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_197.inc"
+    cannons_core_rouge_sdk_scene_model_197_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_194, cannons_core_rouge_sdk_scene_model_197_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_198_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_198_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_195 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_195
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_198 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_198.inc"
+    cannons_core_rouge_sdk_scene_model_198_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_195, cannons_core_rouge_sdk_scene_model_198_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_199_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_199_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_196 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_196
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_199 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_199.inc"
+    cannons_core_rouge_sdk_scene_model_199_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_196, cannons_core_rouge_sdk_scene_model_199_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_200_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_200_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_197 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_197
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_200 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_200.inc"
+    cannons_core_rouge_sdk_scene_model_200_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_197, cannons_core_rouge_sdk_scene_model_200_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_201_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_201_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_198 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_198
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_201 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_201.inc"
+    cannons_core_rouge_sdk_scene_model_201_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_198, cannons_core_rouge_sdk_scene_model_201_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_202_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_202_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_199 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_199
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_202 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_202.inc"
+    cannons_core_rouge_sdk_scene_model_202_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_199, cannons_core_rouge_sdk_scene_model_202_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_203_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_203_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_200 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_200
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_203 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_203.inc"
+    cannons_core_rouge_sdk_scene_model_203_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_200, cannons_core_rouge_sdk_scene_model_203_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_204_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_204_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_201 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_201
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_204 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_204.inc"
+    cannons_core_rouge_sdk_scene_model_204_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_201, cannons_core_rouge_sdk_scene_model_204_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_205_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_205_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_202 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_202
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_205 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_205.inc"
+    cannons_core_rouge_sdk_scene_model_205_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_202, cannons_core_rouge_sdk_scene_model_205_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_206_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_206_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_203 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_203
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_206 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_206.inc"
+    cannons_core_rouge_sdk_scene_model_206_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_203, cannons_core_rouge_sdk_scene_model_206_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_207_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_207_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_204 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_204
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_207 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_207.inc"
+    cannons_core_rouge_sdk_scene_model_207_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_204, cannons_core_rouge_sdk_scene_model_207_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_208_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_208_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_205 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_205
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_208 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_208.inc"
+    cannons_core_rouge_sdk_scene_model_208_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_205, cannons_core_rouge_sdk_scene_model_208_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_209_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_209_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_206 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_206
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_209 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_209.inc"
+    cannons_core_rouge_sdk_scene_model_209_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_206, cannons_core_rouge_sdk_scene_model_209_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_210_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_210_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_207 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_207
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_210 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_210.inc"
+    cannons_core_rouge_sdk_scene_model_210_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_207, cannons_core_rouge_sdk_scene_model_210_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_211_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_211_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_208 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_208
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_211 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_211.inc"
+    cannons_core_rouge_sdk_scene_model_211_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_208, cannons_core_rouge_sdk_scene_model_211_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_212_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_212_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_209 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_209
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_212 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_212.inc"
+    cannons_core_rouge_sdk_scene_model_212_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_209, cannons_core_rouge_sdk_scene_model_212_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_213_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_213_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_210 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_210
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_213 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_213.inc"
+    cannons_core_rouge_sdk_scene_model_213_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_210, cannons_core_rouge_sdk_scene_model_213_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_214_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_214_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_211 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_211
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_214 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_214.inc"
+    cannons_core_rouge_sdk_scene_model_214_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_211, cannons_core_rouge_sdk_scene_model_214_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_215_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_215_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_212 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_212
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_215 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_215.inc"
+    cannons_core_rouge_sdk_scene_model_215_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_212, cannons_core_rouge_sdk_scene_model_215_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_216_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_216_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_213 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_213
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_216 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_216.inc"
+    cannons_core_rouge_sdk_scene_model_216_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_213, cannons_core_rouge_sdk_scene_model_216_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_217_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_217_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_214 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_214
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_217 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_217.inc"
+    cannons_core_rouge_sdk_scene_model_217_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_214, cannons_core_rouge_sdk_scene_model_217_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_218_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_218_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_215 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_215
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_218 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_218.inc"
+    cannons_core_rouge_sdk_scene_model_218_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_215, cannons_core_rouge_sdk_scene_model_218_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_219_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_219_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_216 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_216
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_219 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_219.inc"
+    cannons_core_rouge_sdk_scene_model_219_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_216, cannons_core_rouge_sdk_scene_model_219_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_220_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_220_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_217 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_217
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_220 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_220.inc"
+    cannons_core_rouge_sdk_scene_model_220_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_217, cannons_core_rouge_sdk_scene_model_220_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_221_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_221_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_218 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_218
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_221 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_221.inc"
+    cannons_core_rouge_sdk_scene_model_221_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_218, cannons_core_rouge_sdk_scene_model_221_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_222_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_222_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_219 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_219
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_222 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_222.inc"
+    cannons_core_rouge_sdk_scene_model_222_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_219, cannons_core_rouge_sdk_scene_model_222_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_223_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_223_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_220 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_220
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_223 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_223.inc"
+    cannons_core_rouge_sdk_scene_model_223_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_220, cannons_core_rouge_sdk_scene_model_223_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_224_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_224_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_221 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_221
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_224 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_224.inc"
+    cannons_core_rouge_sdk_scene_model_224_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_221, cannons_core_rouge_sdk_scene_model_224_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_225_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_225_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_222 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_222
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_225 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_225.inc"
+    cannons_core_rouge_sdk_scene_model_225_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_222, cannons_core_rouge_sdk_scene_model_225_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_226_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_226_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_223 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_223
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_226 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_226.inc"
+    cannons_core_rouge_sdk_scene_model_226_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_223, cannons_core_rouge_sdk_scene_model_226_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_227_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_227_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_224 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_224
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_227 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_227.inc"
+    cannons_core_rouge_sdk_scene_model_227_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_224, cannons_core_rouge_sdk_scene_model_227_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_228_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_228_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_225 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_225
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_228 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_228.inc"
+    cannons_core_rouge_sdk_scene_model_228_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_225, cannons_core_rouge_sdk_scene_model_228_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_229_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_229_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_226 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_226
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_229 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_229.inc"
+    cannons_core_rouge_sdk_scene_model_229_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_226, cannons_core_rouge_sdk_scene_model_229_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_230_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_230_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_227 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_227
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_230 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_230.inc"
+    cannons_core_rouge_sdk_scene_model_230_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_227, cannons_core_rouge_sdk_scene_model_230_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_231_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_231_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_228 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_228
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_231 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_231.inc"
+    cannons_core_rouge_sdk_scene_model_231_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_228, cannons_core_rouge_sdk_scene_model_231_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_232_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_232_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_229 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_229
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_232 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_232.inc"
+    cannons_core_rouge_sdk_scene_model_232_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_229, cannons_core_rouge_sdk_scene_model_232_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_233_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_233_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_230 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_230
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_233 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_233.inc"
+    cannons_core_rouge_sdk_scene_model_233_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_230, cannons_core_rouge_sdk_scene_model_233_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_234_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_234_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_231 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_231
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_234 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_234.inc"
+    cannons_core_rouge_sdk_scene_model_234_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_231, cannons_core_rouge_sdk_scene_model_234_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_235_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_235_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_232 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_232
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_235 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_235.inc"
+    cannons_core_rouge_sdk_scene_model_235_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_232, cannons_core_rouge_sdk_scene_model_235_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_236_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_236_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_233 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_233
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_236 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_236.inc"
+    cannons_core_rouge_sdk_scene_model_236_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_233, cannons_core_rouge_sdk_scene_model_236_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_237_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_237_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_234 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_234
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_237 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_237.inc"
+    cannons_core_rouge_sdk_scene_model_237_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_234, cannons_core_rouge_sdk_scene_model_237_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_238_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_238_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_235 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_235
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_238 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_238.inc"
+    cannons_core_rouge_sdk_scene_model_238_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_235, cannons_core_rouge_sdk_scene_model_238_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_239_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_239_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_236 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_236
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_239 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_239.inc"
+    cannons_core_rouge_sdk_scene_model_239_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_236, cannons_core_rouge_sdk_scene_model_239_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_240_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_240_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_237 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_237
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_240 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_240.inc"
+    cannons_core_rouge_sdk_scene_model_240_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_237, cannons_core_rouge_sdk_scene_model_240_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_241_polygon_commands[26] = {
+ASSET_cannons_core_rouge_sdk_scene_model_241_polygon_commands
+};
+
+CnkDiffuseStream4 cannons_core_rouge_sdk_scene_vertex_commands_238 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_238
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_241 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_241.inc"
+    cannons_core_rouge_sdk_scene_model_241_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_238, cannons_core_rouge_sdk_scene_model_241_polygon_commands)
+};
+
+char cannons_core_rouge_sdk_kd_lk_sibuki1_name[14] __attribute__((aligned(4))) = "kd_lk_sibuki1";
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_11_texture_names[2] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_11_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_11_texture_names_fields_0(cannons_core_rouge_sdk_kd_lk_sibuki1_name) },
+    { cannons_core_rouge_sdk_scene_11_texture_names_fields_1(cannons_core_rouge_kd_lk_un1021_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_11 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_11.inc"
+    cannons_core_rouge_sdk_scene_texture_list_11_fields_0(cannons_core_rouge_sdk_scene_11_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_242_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_242_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_239 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_239
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_242 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_242.inc"
+    cannons_core_rouge_sdk_scene_model_242_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_239, cannons_core_rouge_sdk_scene_model_242_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_243_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_243_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_240 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_240
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_243 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_243.inc"
+    cannons_core_rouge_sdk_scene_model_243_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_240, cannons_core_rouge_sdk_scene_model_243_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_244_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_244_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_241 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_241
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_244 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_244.inc"
+    cannons_core_rouge_sdk_scene_model_244_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_241, cannons_core_rouge_sdk_scene_model_244_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_245_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_245_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_242 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_242
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_245 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_245.inc"
+    cannons_core_rouge_sdk_scene_model_245_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_242, cannons_core_rouge_sdk_scene_model_245_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_246_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_246_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_243 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_243
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_246 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_246.inc"
+    cannons_core_rouge_sdk_scene_model_246_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_243, cannons_core_rouge_sdk_scene_model_246_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_247_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_247_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_244 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_244
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_247 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_247.inc"
+    cannons_core_rouge_sdk_scene_model_247_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_244, cannons_core_rouge_sdk_scene_model_247_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_248_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_248_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_245 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_245
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_248 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_248.inc"
+    cannons_core_rouge_sdk_scene_model_248_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_245, cannons_core_rouge_sdk_scene_model_248_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_249_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_249_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_246 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_246
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_249 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_249.inc"
+    cannons_core_rouge_sdk_scene_model_249_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_246, cannons_core_rouge_sdk_scene_model_249_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_250_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_250_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_247 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_247
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_250 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_250.inc"
+    cannons_core_rouge_sdk_scene_model_250_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_247, cannons_core_rouge_sdk_scene_model_250_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_251_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_251_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_248 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_248
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_251 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_251.inc"
+    cannons_core_rouge_sdk_scene_model_251_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_248, cannons_core_rouge_sdk_scene_model_251_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_252_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_252_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_249 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_249
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_252 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_252.inc"
+    cannons_core_rouge_sdk_scene_model_252_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_249, cannons_core_rouge_sdk_scene_model_252_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_253_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_253_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_250 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_250
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_253 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_253.inc"
+    cannons_core_rouge_sdk_scene_model_253_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_250, cannons_core_rouge_sdk_scene_model_253_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_254_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_254_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_251 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_251
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_254 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_254.inc"
+    cannons_core_rouge_sdk_scene_model_254_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_251, cannons_core_rouge_sdk_scene_model_254_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_255_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_255_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_252 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_252
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_255 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_255.inc"
+    cannons_core_rouge_sdk_scene_model_255_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_252, cannons_core_rouge_sdk_scene_model_255_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_256_polygon_commands[32] = {
+ASSET_cannons_core_rouge_sdk_scene_model_256_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_rouge_sdk_scene_vertex_commands_253 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_253
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_256 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_256.inc"
+    cannons_core_rouge_sdk_scene_model_256_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_253, cannons_core_rouge_sdk_scene_model_256_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_257_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_257_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_254 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_254
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_257 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_257.inc"
+    cannons_core_rouge_sdk_scene_model_257_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_254, cannons_core_rouge_sdk_scene_model_257_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_258_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_258_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_255 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_255
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_258 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_258.inc"
+    cannons_core_rouge_sdk_scene_model_258_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_255, cannons_core_rouge_sdk_scene_model_258_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_259_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_259_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_256 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_256
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_259 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_259.inc"
+    cannons_core_rouge_sdk_scene_model_259_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_256, cannons_core_rouge_sdk_scene_model_259_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_260_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_260_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_257 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_257
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_260 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_260.inc"
+    cannons_core_rouge_sdk_scene_model_260_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_257, cannons_core_rouge_sdk_scene_model_260_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_261_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_261_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_258 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_258
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_261 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_261.inc"
+    cannons_core_rouge_sdk_scene_model_261_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_258, cannons_core_rouge_sdk_scene_model_261_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_262_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_262_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_259 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_259
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_262 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_262.inc"
+    cannons_core_rouge_sdk_scene_model_262_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_259, cannons_core_rouge_sdk_scene_model_262_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_263_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_263_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_260 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_260
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_263 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_263.inc"
+    cannons_core_rouge_sdk_scene_model_263_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_260, cannons_core_rouge_sdk_scene_model_263_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_264_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_264_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_261 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_261
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_264 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_264.inc"
+    cannons_core_rouge_sdk_scene_model_264_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_261, cannons_core_rouge_sdk_scene_model_264_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_265_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_265_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_262 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_262
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_265 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_265.inc"
+    cannons_core_rouge_sdk_scene_model_265_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_262, cannons_core_rouge_sdk_scene_model_265_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_266_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_266_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_263 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_263
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_266 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_266.inc"
+    cannons_core_rouge_sdk_scene_model_266_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_263, cannons_core_rouge_sdk_scene_model_266_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_267_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_267_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_264 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_264
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_267 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_267.inc"
+    cannons_core_rouge_sdk_scene_model_267_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_264, cannons_core_rouge_sdk_scene_model_267_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_268_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_268_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_265 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_265
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_268 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_268.inc"
+    cannons_core_rouge_sdk_scene_model_268_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_265, cannons_core_rouge_sdk_scene_model_268_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_269_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_269_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_266 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_266
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_269 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_269.inc"
+    cannons_core_rouge_sdk_scene_model_269_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_266, cannons_core_rouge_sdk_scene_model_269_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_270_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_270_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_267 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_267
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_270 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_270.inc"
+    cannons_core_rouge_sdk_scene_model_270_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_267, cannons_core_rouge_sdk_scene_model_270_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_271_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_271_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_268 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_268
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_271 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_271.inc"
+    cannons_core_rouge_sdk_scene_model_271_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_268, cannons_core_rouge_sdk_scene_model_271_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_272_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_272_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_269 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_269
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_272 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_272.inc"
+    cannons_core_rouge_sdk_scene_model_272_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_269, cannons_core_rouge_sdk_scene_model_272_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_273_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_273_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_270 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_270
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_273 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_273.inc"
+    cannons_core_rouge_sdk_scene_model_273_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_270, cannons_core_rouge_sdk_scene_model_273_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_274_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_274_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_271 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_271
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_274 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_274.inc"
+    cannons_core_rouge_sdk_scene_model_274_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_271, cannons_core_rouge_sdk_scene_model_274_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_275_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_275_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_272 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_272
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_275 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_275.inc"
+    cannons_core_rouge_sdk_scene_model_275_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_272, cannons_core_rouge_sdk_scene_model_275_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_276_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_276_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_273 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_273
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_276 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_276.inc"
+    cannons_core_rouge_sdk_scene_model_276_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_273, cannons_core_rouge_sdk_scene_model_276_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_277_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_277_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_274 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_274
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_277 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_277.inc"
+    cannons_core_rouge_sdk_scene_model_277_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_274, cannons_core_rouge_sdk_scene_model_277_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_278_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_278_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_275 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_275
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_278 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_278.inc"
+    cannons_core_rouge_sdk_scene_model_278_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_275, cannons_core_rouge_sdk_scene_model_278_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_279_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_279_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_276 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_276
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_279 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_279.inc"
+    cannons_core_rouge_sdk_scene_model_279_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_276, cannons_core_rouge_sdk_scene_model_279_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_280_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_280_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_277 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_277
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_280 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_280.inc"
+    cannons_core_rouge_sdk_scene_model_280_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_277, cannons_core_rouge_sdk_scene_model_280_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_281_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_281_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_278 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_278
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_281 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_281.inc"
+    cannons_core_rouge_sdk_scene_model_281_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_278, cannons_core_rouge_sdk_scene_model_281_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_282_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_282_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_279 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_279
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_282 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_282.inc"
+    cannons_core_rouge_sdk_scene_model_282_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_279, cannons_core_rouge_sdk_scene_model_282_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_283_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_283_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_280 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_280
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_283 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_283.inc"
+    cannons_core_rouge_sdk_scene_model_283_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_280, cannons_core_rouge_sdk_scene_model_283_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_284_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_284_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_281 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_281
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_284 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_284.inc"
+    cannons_core_rouge_sdk_scene_model_284_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_281, cannons_core_rouge_sdk_scene_model_284_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_285_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_285_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_282 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_282
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_285 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_285.inc"
+    cannons_core_rouge_sdk_scene_model_285_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_282, cannons_core_rouge_sdk_scene_model_285_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_286_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_286_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_283 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_283
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_286 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_286.inc"
+    cannons_core_rouge_sdk_scene_model_286_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_283, cannons_core_rouge_sdk_scene_model_286_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_287_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_287_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_284 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_284
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_287 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_287.inc"
+    cannons_core_rouge_sdk_scene_model_287_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_284, cannons_core_rouge_sdk_scene_model_287_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_288_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_288_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_285 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_285
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_288 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_288.inc"
+    cannons_core_rouge_sdk_scene_model_288_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_285, cannons_core_rouge_sdk_scene_model_288_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_289_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_289_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_286 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_286
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_289 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_289.inc"
+    cannons_core_rouge_sdk_scene_model_289_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_286, cannons_core_rouge_sdk_scene_model_289_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_290_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_290_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_287 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_287
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_290 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_290.inc"
+    cannons_core_rouge_sdk_scene_model_290_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_287, cannons_core_rouge_sdk_scene_model_290_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_291_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_291_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_288 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_288
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_291 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_291.inc"
+    cannons_core_rouge_sdk_scene_model_291_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_288, cannons_core_rouge_sdk_scene_model_291_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_292_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_292_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_289 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_289
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_292 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_292.inc"
+    cannons_core_rouge_sdk_scene_model_292_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_289, cannons_core_rouge_sdk_scene_model_292_polygon_commands)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_12_texture_names[1] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_12_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_12_texture_names_fields_0(cannons_core_rouge_kd_lk_water3_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_12 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_12.inc"
+    cannons_core_rouge_sdk_scene_texture_list_12_fields_0(cannons_core_rouge_sdk_scene_12_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_293_polygon_commands[340] = {
+ASSET_cannons_core_rouge_sdk_scene_model_293_polygon_commands
+};
+
+CnkDiffuseStream65 cannons_core_rouge_sdk_scene_vertex_commands_290 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_290
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_293 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_293.inc"
+    cannons_core_rouge_sdk_scene_model_293_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_290, cannons_core_rouge_sdk_scene_model_293_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_294_polygon_commands[340] = {
+ASSET_cannons_core_rouge_sdk_scene_model_294_polygon_commands
+};
+
+CnkDiffuseStream65 cannons_core_rouge_sdk_scene_vertex_commands_291 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_291
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_294 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_294.inc"
+    cannons_core_rouge_sdk_scene_model_294_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_291, cannons_core_rouge_sdk_scene_model_294_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_295_polygon_commands[322] = {
+ASSET_cannons_core_rouge_sdk_scene_model_295_polygon_commands
+};
+
+CnkDiffuseStream61 cannons_core_rouge_sdk_scene_vertex_commands_292 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_292
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_295 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_295.inc"
+    cannons_core_rouge_sdk_scene_model_295_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_292, cannons_core_rouge_sdk_scene_model_295_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_296_polygon_commands[324] = {
+ASSET_cannons_core_rouge_sdk_scene_model_296_polygon_commands
+};
+
+CnkDiffuseStream57 cannons_core_rouge_sdk_scene_vertex_commands_293 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_293
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_296 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_296.inc"
+    cannons_core_rouge_sdk_scene_model_296_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_293, cannons_core_rouge_sdk_scene_model_296_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_297_polygon_commands[286] = {
+ASSET_cannons_core_rouge_sdk_scene_model_297_polygon_commands
+};
+
+CnkDiffuseStream53 cannons_core_rouge_sdk_scene_vertex_commands_294 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_294
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_297 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_297.inc"
+    cannons_core_rouge_sdk_scene_model_297_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_294, cannons_core_rouge_sdk_scene_model_297_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_298_polygon_commands[260] = {
+ASSET_cannons_core_rouge_sdk_scene_model_298_polygon_commands
+};
+
+CnkDiffuseStream49 cannons_core_rouge_sdk_scene_vertex_commands_295 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_295
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_298 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_298.inc"
+    cannons_core_rouge_sdk_scene_model_298_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_295, cannons_core_rouge_sdk_scene_model_298_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_299_polygon_commands[242] = {
+ASSET_cannons_core_rouge_sdk_scene_model_299_polygon_commands
+};
+
+CnkDiffuseStream45 cannons_core_rouge_sdk_scene_vertex_commands_296 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_296
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_299 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_299.inc"
+    cannons_core_rouge_sdk_scene_model_299_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_296, cannons_core_rouge_sdk_scene_model_299_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_300_polygon_commands[218] = {
+ASSET_cannons_core_rouge_sdk_scene_model_300_polygon_commands
+};
+
+CnkDiffuseStream41 cannons_core_rouge_sdk_scene_vertex_commands_297 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_297
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_300 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_300.inc"
+    cannons_core_rouge_sdk_scene_model_300_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_297, cannons_core_rouge_sdk_scene_model_300_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_301_polygon_commands[186] = {
+ASSET_cannons_core_rouge_sdk_scene_model_301_polygon_commands
+};
+
+CnkDiffuseStream37 cannons_core_rouge_sdk_scene_vertex_commands_298 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_298
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_301 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_301.inc"
+    cannons_core_rouge_sdk_scene_model_301_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_298, cannons_core_rouge_sdk_scene_model_301_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_302_polygon_commands[168] = {
+ASSET_cannons_core_rouge_sdk_scene_model_302_polygon_commands
+};
+
+CnkDiffuseStream33 cannons_core_rouge_sdk_scene_vertex_commands_299 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_299
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_302 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_302.inc"
+    cannons_core_rouge_sdk_scene_model_302_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_299, cannons_core_rouge_sdk_scene_model_302_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_303_polygon_commands[150] = {
+ASSET_cannons_core_rouge_sdk_scene_model_303_polygon_commands
+};
+
+CnkDiffuseStream29 cannons_core_rouge_sdk_scene_vertex_commands_300 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_300
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_303 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_303.inc"
+    cannons_core_rouge_sdk_scene_model_303_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_300, cannons_core_rouge_sdk_scene_model_303_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_304_polygon_commands[132] = {
+ASSET_cannons_core_rouge_sdk_scene_model_304_polygon_commands
+};
+
+CnkDiffuseStream25 cannons_core_rouge_sdk_scene_vertex_commands_301 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_301
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_304 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_304.inc"
+    cannons_core_rouge_sdk_scene_model_304_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_301, cannons_core_rouge_sdk_scene_model_304_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_305_polygon_commands[114] = {
+ASSET_cannons_core_rouge_sdk_scene_model_305_polygon_commands
+};
+
+CnkDiffuseStream21 cannons_core_rouge_sdk_scene_vertex_commands_302 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_302
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_305 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_305.inc"
+    cannons_core_rouge_sdk_scene_model_305_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_302, cannons_core_rouge_sdk_scene_model_305_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_306_polygon_commands[88] = {
+ASSET_cannons_core_rouge_sdk_scene_model_306_polygon_commands
+};
+
+CnkDiffuseStream16 cannons_core_rouge_sdk_scene_vertex_commands_303 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_303
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_306 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_306.inc"
+    cannons_core_rouge_sdk_scene_model_306_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_303, cannons_core_rouge_sdk_scene_model_306_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_307_polygon_commands[64] = {
+ASSET_cannons_core_rouge_sdk_scene_model_307_polygon_commands
+};
+
+CnkDiffuseStream12 cannons_core_rouge_sdk_scene_vertex_commands_304 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_304
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_307 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_307.inc"
+    cannons_core_rouge_sdk_scene_model_307_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_304, cannons_core_rouge_sdk_scene_model_307_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_model_308_polygon_commands[38] = {
+ASSET_cannons_core_rouge_sdk_scene_model_308_polygon_commands
+};
+
+CnkDiffuseStream8 cannons_core_rouge_sdk_scene_vertex_commands_305 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_305
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_308 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_model_308.inc"
+    cannons_core_rouge_sdk_scene_model_308_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_305, cannons_core_rouge_sdk_scene_model_308_polygon_commands)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_33_model_polygon_commands[126] = {
+ASSET_cannons_core_rouge_sdk_scene_33_model_polygon_commands
+};
+
+CnkDiffuseStream21 cannons_core_rouge_sdk_scene_vertex_commands_306 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_306
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_33_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_33_model.inc"
+    cannons_core_rouge_sdk_scene_33_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_306, cannons_core_rouge_sdk_scene_33_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_33 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_33.inc"
+    cannons_core_rouge_sdk_scene_object_33_fields_0(&cannons_core_rouge_sdk_scene_33_model, NULL, NULL)
+};
+
+NJS_TEXNAME cannons_core_rouge_sdk_scene_13_texture_names[2] = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_13_texture_names.inc"
+    { cannons_core_rouge_sdk_scene_13_texture_names_fields_0(cannons_core_rouge_kd_lk_un111_name) },
+    { cannons_core_rouge_sdk_scene_13_texture_names_fields_1(cannons_core_rouge_sdk_kd_lk_un112_name) },
+};
+
+NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_13 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_texture_list_13.inc"
+    cannons_core_rouge_sdk_scene_texture_list_13_fields_0(cannons_core_rouge_sdk_scene_13_texture_names)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_34_model_polygon_commands[174] = {
+ASSET_cannons_core_rouge_sdk_scene_34_model_polygon_commands
+};
+
+CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_307 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_307
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_34_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_34_model.inc"
+    cannons_core_rouge_sdk_scene_34_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_307, cannons_core_rouge_sdk_scene_34_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_34 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_34.inc"
+    cannons_core_rouge_sdk_scene_object_34_fields_0(&cannons_core_rouge_sdk_scene_34_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_35_model_polygon_commands[528] = {
+ASSET_cannons_core_rouge_sdk_scene_35_model_polygon_commands
+};
+
+CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_308 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_308
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_35_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_35_model.inc"
+    cannons_core_rouge_sdk_scene_35_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_308, cannons_core_rouge_sdk_scene_35_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_35 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_35.inc"
+    cannons_core_rouge_sdk_scene_object_35_fields_0(&cannons_core_rouge_sdk_scene_35_model, &cannons_core_rouge_sdk_scene_object_34, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_36_model_polygon_commands[174] = {
+ASSET_cannons_core_rouge_sdk_scene_36_model_polygon_commands
+};
+
+CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_309 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_309
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_36_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_36_model.inc"
+    cannons_core_rouge_sdk_scene_36_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_309, cannons_core_rouge_sdk_scene_36_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_36 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_36.inc"
+    cannons_core_rouge_sdk_scene_object_36_fields_0(&cannons_core_rouge_sdk_scene_36_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_37_model_polygon_commands[528] = {
+ASSET_cannons_core_rouge_sdk_scene_37_model_polygon_commands
+};
+
+CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_310 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_310
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_37_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_37_model.inc"
+    cannons_core_rouge_sdk_scene_37_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_310, cannons_core_rouge_sdk_scene_37_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_37 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_37.inc"
+    cannons_core_rouge_sdk_scene_object_37_fields_0(&cannons_core_rouge_sdk_scene_37_model, &cannons_core_rouge_sdk_scene_object_36, &cannons_core_rouge_sdk_scene_object_35)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_38_model_polygon_commands[174] = {
+ASSET_cannons_core_rouge_sdk_scene_38_model_polygon_commands
+};
+
+CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_311 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_311
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_38_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_38_model.inc"
+    cannons_core_rouge_sdk_scene_38_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_311, cannons_core_rouge_sdk_scene_38_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_38 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_38.inc"
+    cannons_core_rouge_sdk_scene_object_38_fields_0(&cannons_core_rouge_sdk_scene_38_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_39_model_polygon_commands[528] = {
+ASSET_cannons_core_rouge_sdk_scene_39_model_polygon_commands
+};
+
+CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_312 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_312
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_39_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_39_model.inc"
+    cannons_core_rouge_sdk_scene_39_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_312, cannons_core_rouge_sdk_scene_39_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_39 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_39.inc"
+    cannons_core_rouge_sdk_scene_object_39_fields_0(&cannons_core_rouge_sdk_scene_39_model, &cannons_core_rouge_sdk_scene_object_38, &cannons_core_rouge_sdk_scene_object_37)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_40_model_polygon_commands[174] = {
+ASSET_cannons_core_rouge_sdk_scene_40_model_polygon_commands
+};
+
+CnkDiffuseStream44 cannons_core_rouge_sdk_scene_vertex_commands_313 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_313
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_40_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_40_model.inc"
+    cannons_core_rouge_sdk_scene_40_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_313, cannons_core_rouge_sdk_scene_40_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_40 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_40.inc"
+    cannons_core_rouge_sdk_scene_object_40_fields_0(&cannons_core_rouge_sdk_scene_40_model, NULL, NULL)
+};
+
+Sint16 cannons_core_rouge_sdk_scene_41_model_polygon_commands[528] = {
+ASSET_cannons_core_rouge_sdk_scene_41_model_polygon_commands
+};
+
+CnkDiffuseStream125 cannons_core_rouge_sdk_scene_vertex_commands_314 = {
+ASSET_cannons_core_rouge_sdk_scene_vertex_commands_314
+};
+
+NJS_CNK_MODEL cannons_core_rouge_sdk_scene_41_model = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_41_model.inc"
+    cannons_core_rouge_sdk_scene_41_model_fields_0((Sint32*)&cannons_core_rouge_sdk_scene_vertex_commands_314, cannons_core_rouge_sdk_scene_41_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_41 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_41.inc"
+    cannons_core_rouge_sdk_scene_object_41_fields_0(&cannons_core_rouge_sdk_scene_41_model, &cannons_core_rouge_sdk_scene_object_40, &cannons_core_rouge_sdk_scene_object_39)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_sdk_scene_object_42 = {
+#include "assets/stg37D/cannons_core_rouge_sdk_scene_object_42.inc"
+    cannons_core_rouge_sdk_scene_object_42_fields_0(NULL, &cannons_core_rouge_sdk_scene_object_41, NULL)
+};
+
+#include "assets/stg37D/scene_resources_motion_channels.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njmotion.h"
+
+/* Rotation keys for the animated scene drawn by fn_37_2DA8. */
+
+size_assert(NJS_MKEY_A, 16);
+size_assert(NJS_MDATA3, 24);
+size_assert(NJS_MOTION, 12);
+
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_01[2];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_02[30];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_03[30];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_04[30];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_05[30];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_06[30];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_07[30];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_08[30];
+extern NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_09[30];
+extern NJS_MDATA3 cannons_core_rouge_scene_rotation_motion_motion_tracks[9];
+extern NJS_MOTION cannons_core_rouge_scene_rotation_motion_motion;
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_01[2] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_01
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_02[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_02
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_03[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_03
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_04[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_04
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_05[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_05
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_06[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_06
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_07[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_07
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_08[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_08
+};
+
+NJS_MKEY_A cannons_core_rouge_scene_rotation_motion_angle_keys_09[30] = {
+ASSET_cannons_core_rouge_scene_rotation_motion_angle_keys_09
+};
+
+NJS_MDATA3 cannons_core_rouge_scene_rotation_motion_motion_tracks[9] = {
+#include "assets/stg37D/cannons_core_rouge_scene_rotation_motion_motion_tracks.inc"
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_0(0, cannons_core_rouge_scene_rotation_motion_angle_keys_01, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_1(0, cannons_core_rouge_scene_rotation_motion_angle_keys_02, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_2(0, cannons_core_rouge_scene_rotation_motion_angle_keys_03, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_3(0, cannons_core_rouge_scene_rotation_motion_angle_keys_04, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_4(0, cannons_core_rouge_scene_rotation_motion_angle_keys_05, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_5(0, cannons_core_rouge_scene_rotation_motion_angle_keys_06, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_6(0, cannons_core_rouge_scene_rotation_motion_angle_keys_07, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_7(0, cannons_core_rouge_scene_rotation_motion_angle_keys_08, 0) },
+    { cannons_core_rouge_scene_rotation_motion_motion_tracks_fields_8(0, cannons_core_rouge_scene_rotation_motion_angle_keys_09, 0) },
+};
+
+NJS_MOTION cannons_core_rouge_scene_rotation_motion_motion = {
+#include "assets/stg37D/cannons_core_rouge_scene_rotation_motion_motion.inc"
+    cannons_core_rouge_scene_rotation_motion_motion_fields_0(cannons_core_rouge_scene_rotation_motion_motion_tracks)
+};
+
+#include "samt/ninja/njtexture.h"
+
+extern char cannons_core_rouge_sdk_kd_lk_sibuki1_name[];
+extern char cannons_core_rouge_kd_lk_un101_name[];
+extern char cannons_core_rouge_sdk_kd_lk_un112_name[];
+extern char cannons_core_rouge_ninja_kd_lk_un113_name[];
+extern char cannons_core_rouge_kd_lk_un114_name[];
+extern char cannons_core_rouge_sdk_kd_lk_un203_name[];
+extern char cannons_core_rouge_sdk_kd_lk_un302_name[];
+extern char cannons_core_rouge_sdk_kd_lk_un407_name[];
+extern char cannons_core_rouge_kd_lk_water3_name[];
+
+NJS_TEXNAME Bgtex37TextureNames[9] = {
+#include "assets/stg37D/Bgtex37TextureNames.inc"
+    { Bgtex37TextureNames_fields_0(cannons_core_rouge_sdk_kd_lk_sibuki1_name) },
+    { Bgtex37TextureNames_fields_1(cannons_core_rouge_kd_lk_un101_name) },
+    { Bgtex37TextureNames_fields_2(cannons_core_rouge_sdk_kd_lk_un112_name) },
+    { Bgtex37TextureNames_fields_3(cannons_core_rouge_ninja_kd_lk_un113_name) },
+    { Bgtex37TextureNames_fields_4(cannons_core_rouge_kd_lk_un114_name) },
+    { Bgtex37TextureNames_fields_5(cannons_core_rouge_sdk_kd_lk_un203_name) },
+    { Bgtex37TextureNames_fields_6(cannons_core_rouge_sdk_kd_lk_un302_name) },
+    { Bgtex37TextureNames_fields_7(cannons_core_rouge_sdk_kd_lk_un407_name) },
+    { Bgtex37TextureNames_fields_8(cannons_core_rouge_kd_lk_water3_name) },
+};
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern NJS_TEXNAME Bgtex37TextureNames[9];
+extern NJS_TEXLIST Bgtex37Textures;
+
+NJS_TEXLIST Bgtex37Textures = {
+#include "assets/stg37D/Bgtex37Textures.inc"
+    Bgtex37Textures_fields_0(Bgtex37TextureNames)
+};
+
+#include "assets/stg37D/scene_render_tables.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_03;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_04;
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_02;
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_03;
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_04;
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_05;
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_06;
+extern NJS_TEXLIST cannons_core_rouge_ninja_texture_list;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_01;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_02;
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_01;
+extern NJS_TEXLIST cannons_core_rouge_scene_texture_list_07;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_05;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_06;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_07;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_08;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_09;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_10;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_11;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_12;
+extern NJS_TEXLIST cannons_core_rouge_sdk_scene_texture_list_13;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_65;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_64;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_63;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_62;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_61;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_60;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_59;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_58;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_57;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_56;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_55;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_54;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_53;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_52;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_51;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_50;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_49;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_48;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_47;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_46;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_45;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_44;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_43;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_42;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_41;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_40;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_39;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_38;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_37;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_36;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_35;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_34;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_33;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_32;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_31;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_30;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_29;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_28;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_27;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_26;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_25;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_24;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_23;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_22;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_21;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_19;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_20;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_18;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_17;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_16;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_15;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_14;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_13;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_12;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_11;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_10;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_09;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_08;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_07;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_06;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_125;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_124;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_123;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_122;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_121;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_120;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_119;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_118;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_117;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_116;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_115;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_114;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_113;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_112;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_111;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_110;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_109;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_108;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_107;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_106;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_105;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_104;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_103;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_102;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_101;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_100;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_99;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_98;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_97;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_96;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_95;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_94;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_93;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_92;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_91;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_90;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_89;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_88;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_87;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_86;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_85;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_84;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_83;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_82;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_81;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_80;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_79;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_78;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_77;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_76;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_75;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_74;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_73;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_72;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_71;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_70;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_69;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_68;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_67;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_66;
+
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_80;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_79;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_78;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_77;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_76;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_75;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_74;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_73;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_72;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_71;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_70;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_69;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_68;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_67;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_66;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_65;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_64;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_63;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_62;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_61;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_60;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_59;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_58;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_57;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_56;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_55;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_54;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_53;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_52;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_51;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_50;
+extern NJS_CNK_OBJECT cannons_core_rouge_scene_object_49;
+
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_94;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_76;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_78;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_80;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_82;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_84;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_86;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_88;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_90;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_92;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_93;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_75;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_77;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_79;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_81;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_83;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_85;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_87;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_89;
+extern NJS_CNK_MODEL cannons_core_rouge_scene_model_91;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_158;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_157;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_156;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_155;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_154;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_153;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_152;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_151;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_150;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_149;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_148;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_147;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_146;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_145;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_144;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_143;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_168;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_167;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_166;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_159;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_160;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_161;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_162;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_163;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_164;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_165;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_178;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_177;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_176;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_175;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_174;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_173;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_172;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_171;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_170;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_169;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_241;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_240;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_239;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_238;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_237;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_236;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_235;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_234;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_233;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_232;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_231;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_230;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_229;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_228;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_227;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_225;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_226;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_224;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_223;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_222;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_221;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_220;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_219;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_218;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_217;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_216;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_215;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_214;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_213;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_212;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_211;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_210;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_209;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_208;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_207;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_206;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_205;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_204;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_203;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_202;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_201;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_200;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_199;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_198;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_197;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_196;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_195;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_194;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_193;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_192;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_191;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_190;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_189;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_188;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_187;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_186;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_185;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_184;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_183;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_182;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_292;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_291;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_290;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_289;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_288;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_287;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_286;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_285;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_284;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_283;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_282;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_281;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_280;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_279;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_278;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_277;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_276;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_275;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_274;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_273;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_272;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_271;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_270;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_269;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_268;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_267;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_266;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_265;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_264;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_263;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_262;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_261;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_260;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_259;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_258;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_257;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_256;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_255;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_254;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_253;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_252;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_251;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_250;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_249;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_248;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_247;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_246;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_245;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_244;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_243;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_242;
+
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_308;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_307;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_306;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_305;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_304;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_303;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_302;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_301;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_300;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_299;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_298;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_297;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_296;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_295;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_294;
+extern NJS_CNK_MODEL cannons_core_rouge_sdk_scene_model_293;
+
+NJS_TEXLIST *cannons_core_rouge_scene_render_tables_texture_list_table[22] = {
+#include "assets/stg37D/cannons_core_rouge_scene_render_tables_texture_list_table.inc"
+    cannons_core_rouge_scene_render_tables_texture_list_table_fields_0(&cannons_core_rouge_sdk_scene_texture_list_03, &cannons_core_rouge_sdk_scene_texture_list_04, &cannons_core_rouge_scene_texture_list_02, &cannons_core_rouge_scene_texture_list_03, &cannons_core_rouge_scene_texture_list_04, &cannons_core_rouge_scene_texture_list_05, &cannons_core_rouge_scene_texture_list_06, &cannons_core_rouge_ninja_texture_list, &cannons_core_rouge_sdk_scene_texture_list_01, &cannons_core_rouge_sdk_scene_texture_list_02, &cannons_core_rouge_scene_texture_list_01, &cannons_core_rouge_scene_texture_list_07, &cannons_core_rouge_sdk_scene_texture_list_05, &cannons_core_rouge_sdk_scene_texture_list_06, &cannons_core_rouge_sdk_scene_texture_list_07, &cannons_core_rouge_sdk_scene_texture_list_08, &cannons_core_rouge_sdk_scene_texture_list_09, &cannons_core_rouge_sdk_scene_texture_list_10, &cannons_core_rouge_sdk_scene_texture_list_11, &cannons_core_rouge_sdk_scene_texture_list_12, &cannons_core_rouge_sdk_scene_texture_list_13),
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_01[60] = {
+    &cannons_core_rouge_sdk_scene_model_65, &cannons_core_rouge_sdk_scene_model_64, &cannons_core_rouge_sdk_scene_model_63, &cannons_core_rouge_sdk_scene_model_62,
+    &cannons_core_rouge_sdk_scene_model_61, &cannons_core_rouge_sdk_scene_model_60, &cannons_core_rouge_sdk_scene_model_59, &cannons_core_rouge_sdk_scene_model_58,
+    &cannons_core_rouge_sdk_scene_model_57, &cannons_core_rouge_sdk_scene_model_56, &cannons_core_rouge_sdk_scene_model_55, &cannons_core_rouge_sdk_scene_model_54,
+    &cannons_core_rouge_sdk_scene_model_53, &cannons_core_rouge_sdk_scene_model_52, &cannons_core_rouge_sdk_scene_model_51, &cannons_core_rouge_sdk_scene_model_50,
+    &cannons_core_rouge_sdk_scene_model_49, &cannons_core_rouge_sdk_scene_model_48, &cannons_core_rouge_sdk_scene_model_47, &cannons_core_rouge_sdk_scene_model_46,
+    &cannons_core_rouge_sdk_scene_model_45, &cannons_core_rouge_sdk_scene_model_44, &cannons_core_rouge_sdk_scene_model_43, &cannons_core_rouge_sdk_scene_model_42,
+    &cannons_core_rouge_sdk_scene_model_41, &cannons_core_rouge_sdk_scene_model_40, &cannons_core_rouge_sdk_scene_model_39, &cannons_core_rouge_sdk_scene_model_38,
+    &cannons_core_rouge_sdk_scene_model_37, &cannons_core_rouge_sdk_scene_model_36, &cannons_core_rouge_sdk_scene_model_35, &cannons_core_rouge_sdk_scene_model_34,
+    &cannons_core_rouge_sdk_scene_model_33, &cannons_core_rouge_sdk_scene_model_32, &cannons_core_rouge_sdk_scene_model_31, &cannons_core_rouge_sdk_scene_model_30,
+    &cannons_core_rouge_sdk_scene_model_29, &cannons_core_rouge_sdk_scene_model_28, &cannons_core_rouge_sdk_scene_model_27, &cannons_core_rouge_sdk_scene_model_26,
+    &cannons_core_rouge_sdk_scene_model_25, &cannons_core_rouge_sdk_scene_model_24, &cannons_core_rouge_sdk_scene_model_23, &cannons_core_rouge_sdk_scene_model_22,
+    &cannons_core_rouge_sdk_scene_model_21, &cannons_core_rouge_sdk_scene_model_19, &cannons_core_rouge_sdk_scene_model_20, &cannons_core_rouge_sdk_scene_model_18,
+    &cannons_core_rouge_sdk_scene_model_17, &cannons_core_rouge_sdk_scene_model_16, &cannons_core_rouge_sdk_scene_model_15, &cannons_core_rouge_sdk_scene_model_14,
+    &cannons_core_rouge_sdk_scene_model_13, &cannons_core_rouge_sdk_scene_model_12, &cannons_core_rouge_sdk_scene_model_11, &cannons_core_rouge_sdk_scene_model_10,
+    &cannons_core_rouge_sdk_scene_model_09, &cannons_core_rouge_sdk_scene_model_08, &cannons_core_rouge_sdk_scene_model_07, &cannons_core_rouge_sdk_scene_model_06,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_02[60] = {
+    &cannons_core_rouge_sdk_scene_model_125, &cannons_core_rouge_sdk_scene_model_124, &cannons_core_rouge_sdk_scene_model_123, &cannons_core_rouge_sdk_scene_model_122,
+    &cannons_core_rouge_sdk_scene_model_121, &cannons_core_rouge_sdk_scene_model_120, &cannons_core_rouge_sdk_scene_model_119, &cannons_core_rouge_sdk_scene_model_118,
+    &cannons_core_rouge_sdk_scene_model_117, &cannons_core_rouge_sdk_scene_model_116, &cannons_core_rouge_sdk_scene_model_115, &cannons_core_rouge_sdk_scene_model_114,
+    &cannons_core_rouge_sdk_scene_model_113, &cannons_core_rouge_sdk_scene_model_112, &cannons_core_rouge_sdk_scene_model_111, &cannons_core_rouge_sdk_scene_model_110,
+    &cannons_core_rouge_sdk_scene_model_109, &cannons_core_rouge_sdk_scene_model_108, &cannons_core_rouge_sdk_scene_model_107, &cannons_core_rouge_sdk_scene_model_106,
+    &cannons_core_rouge_sdk_scene_model_105, &cannons_core_rouge_sdk_scene_model_104, &cannons_core_rouge_sdk_scene_model_103, &cannons_core_rouge_sdk_scene_model_102,
+    &cannons_core_rouge_sdk_scene_model_101, &cannons_core_rouge_sdk_scene_model_100, &cannons_core_rouge_sdk_scene_model_99, &cannons_core_rouge_sdk_scene_model_98,
+    &cannons_core_rouge_sdk_scene_model_97, &cannons_core_rouge_sdk_scene_model_96, &cannons_core_rouge_sdk_scene_model_95, &cannons_core_rouge_sdk_scene_model_94,
+    &cannons_core_rouge_sdk_scene_model_93, &cannons_core_rouge_sdk_scene_model_92, &cannons_core_rouge_sdk_scene_model_91, &cannons_core_rouge_sdk_scene_model_90,
+    &cannons_core_rouge_sdk_scene_model_89, &cannons_core_rouge_sdk_scene_model_88, &cannons_core_rouge_sdk_scene_model_87, &cannons_core_rouge_sdk_scene_model_86,
+    &cannons_core_rouge_sdk_scene_model_85, &cannons_core_rouge_sdk_scene_model_84, &cannons_core_rouge_sdk_scene_model_83, &cannons_core_rouge_sdk_scene_model_82,
+    &cannons_core_rouge_sdk_scene_model_81, &cannons_core_rouge_sdk_scene_model_80, &cannons_core_rouge_sdk_scene_model_79, &cannons_core_rouge_sdk_scene_model_78,
+    &cannons_core_rouge_sdk_scene_model_77, &cannons_core_rouge_sdk_scene_model_76, &cannons_core_rouge_sdk_scene_model_75, &cannons_core_rouge_sdk_scene_model_74,
+    &cannons_core_rouge_sdk_scene_model_73, &cannons_core_rouge_sdk_scene_model_72, &cannons_core_rouge_sdk_scene_model_71, &cannons_core_rouge_sdk_scene_model_70,
+    &cannons_core_rouge_sdk_scene_model_69, &cannons_core_rouge_sdk_scene_model_68, &cannons_core_rouge_sdk_scene_model_67, &cannons_core_rouge_sdk_scene_model_66,
+};
+
+NJS_CNK_OBJECT *cannons_core_rouge_scene_render_tables_object_table[32] = {
+    &cannons_core_rouge_scene_object_80, &cannons_core_rouge_scene_object_79, &cannons_core_rouge_scene_object_78, &cannons_core_rouge_scene_object_77,
+    &cannons_core_rouge_scene_object_76, &cannons_core_rouge_scene_object_75, &cannons_core_rouge_scene_object_74, &cannons_core_rouge_scene_object_73,
+    &cannons_core_rouge_scene_object_72, &cannons_core_rouge_scene_object_71, &cannons_core_rouge_scene_object_70, &cannons_core_rouge_scene_object_69,
+    &cannons_core_rouge_scene_object_68, &cannons_core_rouge_scene_object_67, &cannons_core_rouge_scene_object_66, &cannons_core_rouge_scene_object_65,
+    &cannons_core_rouge_scene_object_64, &cannons_core_rouge_scene_object_63, &cannons_core_rouge_scene_object_62, &cannons_core_rouge_scene_object_61,
+    &cannons_core_rouge_scene_object_60, &cannons_core_rouge_scene_object_59, &cannons_core_rouge_scene_object_58, &cannons_core_rouge_scene_object_57,
+    &cannons_core_rouge_scene_object_56, &cannons_core_rouge_scene_object_55, &cannons_core_rouge_scene_object_54, &cannons_core_rouge_scene_object_53,
+    &cannons_core_rouge_scene_object_52, &cannons_core_rouge_scene_object_51, &cannons_core_rouge_scene_object_50, &cannons_core_rouge_scene_object_49,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_03[20] = {
+    &cannons_core_rouge_scene_model_94, &cannons_core_rouge_scene_model_76, &cannons_core_rouge_scene_model_78, &cannons_core_rouge_scene_model_80,
+    &cannons_core_rouge_scene_model_82, &cannons_core_rouge_scene_model_84, &cannons_core_rouge_scene_model_86, &cannons_core_rouge_scene_model_88,
+    &cannons_core_rouge_scene_model_90, &cannons_core_rouge_scene_model_92, &cannons_core_rouge_scene_model_93, &cannons_core_rouge_scene_model_75,
+    &cannons_core_rouge_scene_model_77, &cannons_core_rouge_scene_model_79, &cannons_core_rouge_scene_model_81, &cannons_core_rouge_scene_model_83,
+    &cannons_core_rouge_scene_model_85, &cannons_core_rouge_scene_model_87, &cannons_core_rouge_scene_model_89, &cannons_core_rouge_scene_model_91,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_04[16] = {
+    &cannons_core_rouge_sdk_scene_model_158, &cannons_core_rouge_sdk_scene_model_157, &cannons_core_rouge_sdk_scene_model_156, &cannons_core_rouge_sdk_scene_model_155,
+    &cannons_core_rouge_sdk_scene_model_154, &cannons_core_rouge_sdk_scene_model_153, &cannons_core_rouge_sdk_scene_model_152, &cannons_core_rouge_sdk_scene_model_151,
+    &cannons_core_rouge_sdk_scene_model_150, &cannons_core_rouge_sdk_scene_model_149, &cannons_core_rouge_sdk_scene_model_148, &cannons_core_rouge_sdk_scene_model_147,
+    &cannons_core_rouge_sdk_scene_model_146, &cannons_core_rouge_sdk_scene_model_145, &cannons_core_rouge_sdk_scene_model_144, &cannons_core_rouge_sdk_scene_model_143,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_05[16] = {
+    &cannons_core_rouge_sdk_scene_model_168, &cannons_core_rouge_sdk_scene_model_167, &cannons_core_rouge_sdk_scene_model_166, &cannons_core_rouge_sdk_scene_model_159,
+    &cannons_core_rouge_sdk_scene_model_159, &cannons_core_rouge_sdk_scene_model_159, &cannons_core_rouge_sdk_scene_model_159, &cannons_core_rouge_sdk_scene_model_159,
+    &cannons_core_rouge_sdk_scene_model_159, &cannons_core_rouge_sdk_scene_model_159, &cannons_core_rouge_sdk_scene_model_160, &cannons_core_rouge_sdk_scene_model_161,
+    &cannons_core_rouge_sdk_scene_model_162, &cannons_core_rouge_sdk_scene_model_163, &cannons_core_rouge_sdk_scene_model_164, &cannons_core_rouge_sdk_scene_model_165,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_06[16] = {
+    &cannons_core_rouge_sdk_scene_model_178, &cannons_core_rouge_sdk_scene_model_177, &cannons_core_rouge_sdk_scene_model_176, &cannons_core_rouge_sdk_scene_model_175,
+    &cannons_core_rouge_sdk_scene_model_174, &cannons_core_rouge_sdk_scene_model_173, &cannons_core_rouge_sdk_scene_model_172, &cannons_core_rouge_sdk_scene_model_171,
+    &cannons_core_rouge_sdk_scene_model_170, &cannons_core_rouge_sdk_scene_model_169, &cannons_core_rouge_sdk_scene_model_169, &cannons_core_rouge_sdk_scene_model_169,
+    &cannons_core_rouge_sdk_scene_model_169, &cannons_core_rouge_sdk_scene_model_169, &cannons_core_rouge_sdk_scene_model_169, &cannons_core_rouge_sdk_scene_model_169,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_07[60] = {
+    &cannons_core_rouge_sdk_scene_model_241, &cannons_core_rouge_sdk_scene_model_240, &cannons_core_rouge_sdk_scene_model_239, &cannons_core_rouge_sdk_scene_model_238,
+    &cannons_core_rouge_sdk_scene_model_237, &cannons_core_rouge_sdk_scene_model_236, &cannons_core_rouge_sdk_scene_model_235, &cannons_core_rouge_sdk_scene_model_234,
+    &cannons_core_rouge_sdk_scene_model_233, &cannons_core_rouge_sdk_scene_model_232, &cannons_core_rouge_sdk_scene_model_231, &cannons_core_rouge_sdk_scene_model_230,
+    &cannons_core_rouge_sdk_scene_model_229, &cannons_core_rouge_sdk_scene_model_228, &cannons_core_rouge_sdk_scene_model_227, &cannons_core_rouge_sdk_scene_model_225,
+    &cannons_core_rouge_sdk_scene_model_226, &cannons_core_rouge_sdk_scene_model_224, &cannons_core_rouge_sdk_scene_model_223, &cannons_core_rouge_sdk_scene_model_222,
+    &cannons_core_rouge_sdk_scene_model_221, &cannons_core_rouge_sdk_scene_model_220, &cannons_core_rouge_sdk_scene_model_219, &cannons_core_rouge_sdk_scene_model_218,
+    &cannons_core_rouge_sdk_scene_model_217, &cannons_core_rouge_sdk_scene_model_216, &cannons_core_rouge_sdk_scene_model_215, &cannons_core_rouge_sdk_scene_model_214,
+    &cannons_core_rouge_sdk_scene_model_213, &cannons_core_rouge_sdk_scene_model_212, &cannons_core_rouge_sdk_scene_model_211, &cannons_core_rouge_sdk_scene_model_210,
+    &cannons_core_rouge_sdk_scene_model_209, &cannons_core_rouge_sdk_scene_model_208, &cannons_core_rouge_sdk_scene_model_207, &cannons_core_rouge_sdk_scene_model_206,
+    &cannons_core_rouge_sdk_scene_model_205, &cannons_core_rouge_sdk_scene_model_204, &cannons_core_rouge_sdk_scene_model_203, &cannons_core_rouge_sdk_scene_model_202,
+    &cannons_core_rouge_sdk_scene_model_201, &cannons_core_rouge_sdk_scene_model_200, &cannons_core_rouge_sdk_scene_model_199, &cannons_core_rouge_sdk_scene_model_198,
+    &cannons_core_rouge_sdk_scene_model_197, &cannons_core_rouge_sdk_scene_model_196, &cannons_core_rouge_sdk_scene_model_195, &cannons_core_rouge_sdk_scene_model_194,
+    &cannons_core_rouge_sdk_scene_model_193, &cannons_core_rouge_sdk_scene_model_192, &cannons_core_rouge_sdk_scene_model_191, &cannons_core_rouge_sdk_scene_model_190,
+    &cannons_core_rouge_sdk_scene_model_189, &cannons_core_rouge_sdk_scene_model_188, &cannons_core_rouge_sdk_scene_model_187, &cannons_core_rouge_sdk_scene_model_186,
+    &cannons_core_rouge_sdk_scene_model_185, &cannons_core_rouge_sdk_scene_model_184, &cannons_core_rouge_sdk_scene_model_183, &cannons_core_rouge_sdk_scene_model_182,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_08[36] = {
+    &cannons_core_rouge_sdk_scene_model_292, &cannons_core_rouge_sdk_scene_model_291, &cannons_core_rouge_sdk_scene_model_290, &cannons_core_rouge_sdk_scene_model_289,
+    &cannons_core_rouge_sdk_scene_model_288, &cannons_core_rouge_sdk_scene_model_287, &cannons_core_rouge_sdk_scene_model_286, &cannons_core_rouge_sdk_scene_model_285,
+    &cannons_core_rouge_sdk_scene_model_284, &cannons_core_rouge_sdk_scene_model_283, &cannons_core_rouge_sdk_scene_model_282, &cannons_core_rouge_sdk_scene_model_281,
+    &cannons_core_rouge_sdk_scene_model_280, &cannons_core_rouge_sdk_scene_model_279, &cannons_core_rouge_sdk_scene_model_278, &cannons_core_rouge_sdk_scene_model_277,
+    &cannons_core_rouge_sdk_scene_model_276, &cannons_core_rouge_sdk_scene_model_275, &cannons_core_rouge_sdk_scene_model_274, &cannons_core_rouge_sdk_scene_model_273,
+    &cannons_core_rouge_sdk_scene_model_272, &cannons_core_rouge_sdk_scene_model_271, &cannons_core_rouge_sdk_scene_model_270, &cannons_core_rouge_sdk_scene_model_269,
+    &cannons_core_rouge_sdk_scene_model_268, &cannons_core_rouge_sdk_scene_model_267, &cannons_core_rouge_sdk_scene_model_266, &cannons_core_rouge_sdk_scene_model_265,
+    &cannons_core_rouge_sdk_scene_model_264, &cannons_core_rouge_sdk_scene_model_263, &cannons_core_rouge_sdk_scene_model_262, &cannons_core_rouge_sdk_scene_model_261,
+    &cannons_core_rouge_sdk_scene_model_260, &cannons_core_rouge_sdk_scene_model_259, &cannons_core_rouge_sdk_scene_model_258, &cannons_core_rouge_sdk_scene_model_257,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_09[15] = {
+    &cannons_core_rouge_sdk_scene_model_256, &cannons_core_rouge_sdk_scene_model_255, &cannons_core_rouge_sdk_scene_model_254, &cannons_core_rouge_sdk_scene_model_253,
+    &cannons_core_rouge_sdk_scene_model_252, &cannons_core_rouge_sdk_scene_model_251, &cannons_core_rouge_sdk_scene_model_250, &cannons_core_rouge_sdk_scene_model_249,
+    &cannons_core_rouge_sdk_scene_model_248, &cannons_core_rouge_sdk_scene_model_247, &cannons_core_rouge_sdk_scene_model_246, &cannons_core_rouge_sdk_scene_model_245,
+    &cannons_core_rouge_sdk_scene_model_244, &cannons_core_rouge_sdk_scene_model_243, &cannons_core_rouge_sdk_scene_model_242,
+};
+
+NJS_CNK_MODEL *cannons_core_rouge_scene_render_tables_model_table_10[16] = {
+    &cannons_core_rouge_sdk_scene_model_308, &cannons_core_rouge_sdk_scene_model_307, &cannons_core_rouge_sdk_scene_model_306, &cannons_core_rouge_sdk_scene_model_305,
+    &cannons_core_rouge_sdk_scene_model_304, &cannons_core_rouge_sdk_scene_model_303, &cannons_core_rouge_sdk_scene_model_302, &cannons_core_rouge_sdk_scene_model_301,
+    &cannons_core_rouge_sdk_scene_model_300, &cannons_core_rouge_sdk_scene_model_299, &cannons_core_rouge_sdk_scene_model_298, &cannons_core_rouge_sdk_scene_model_297,
+    &cannons_core_rouge_sdk_scene_model_296, &cannons_core_rouge_sdk_scene_model_295, &cannons_core_rouge_sdk_scene_model_294, &cannons_core_rouge_sdk_scene_model_293,
+};
+
+char BgExecTaskName[7] __attribute__((aligned(4))) = "BgExec";
+s32 cannonscorerouge_background_scene_callbacks_word_values =
+ASSET_lbl_37_data_5E6B4
+;
+s32 cannonscorerouge_background_scene_callbacks_word_values_2 =
+ASSET_lbl_37_data_5E6B8
+;
+f32 cannons_core_rouge_bg_exec_range_threshold =
+ASSET_lbl_37_data_5E6BC
+;
+f32 cannonscorerouge_background_scene_callbacks_float_value =
+ASSET_lbl_37_data_5E6C0
+;
+f32 cannonscorerouge_background_scene_callbacks_float_value_2 =
+ASSET_lbl_37_data_5E6C4
+;
+s32 cannonscorerouge_background_scene_callbacks_word_values_3 =
+ASSET_lbl_37_data_5E6C8
+;
+s32 cannonscorerouge_background_scene_callbacks_word_values_4 =
+ASSET_lbl_37_data_5E6CC
+;
+f32 cannonscorerouge_background_scene_callbacks_float_value_3 =
+ASSET_lbl_37_data_5E6D0
+;
+f32 cannonscorerouge_background_scene_callbacks_float_value_4 =
+ASSET_lbl_37_data_5E6D4
+;
+f32 cannonscorerouge_background_scene_callbacks_float_value_5 =
+ASSET_lbl_37_data_5E6D8
+;
+char BubbleExecTaskName[11] __attribute__((aligned(4))) = "BubbleExec";
+
+CCL_INFO cannons_core_rouge_scene_render_tables_collision_shapes_01 = {
+ASSET_cannons_core_rouge_scene_render_tables_collision_shapes_01
+};
+
+char PoisonColiTaskName[11] __attribute__((aligned(4))) = "PoisonColi";
+
+CCL_INFO cannons_core_rouge_scene_render_tables_collision_shapes_02 = {
+ASSET_cannons_core_rouge_scene_render_tables_collision_shapes_02
+};
+
+char FallColiTaskName[9] __attribute__((aligned(4))) = "FallColi";
+char BgAnimeExecTaskName[12] __attribute__((aligned(4))) = "BgAnimeExec";
+s32 cannonscorerouge_background_scene_callbacks_word_values_5 =
+ASSET_lbl_37_data_5E76C
+;
+s32 cannonscorerouge_background_scene_callbacks_word_values_6 =
+ASSET_lbl_37_data_5E770
+;
+s32 cannonscorerouge_background_scene_callbacks_word_values_7 =
+ASSET_lbl_37_data_5E774
+;
+char BgCoverOpenExecTaskName[16] __attribute__((aligned(4))) = "BgCoverOpenExec";
+char BgColiExecTaskName[11] __attribute__((aligned(4))) = "BgColiExec";
+s32 cannonscorerouge_background_scene_callbacks_word_values_8 =
+ASSET_lbl_37_data_5E794
+;

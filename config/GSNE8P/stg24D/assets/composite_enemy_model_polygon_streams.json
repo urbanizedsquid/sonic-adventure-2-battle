@@ -1,0 +1,134 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_1_model_polygons!.data:0x1014c0",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_2_polygons!.data:0x1016d8",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_2_vertices!.data:0x101938",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_2_model_polygons!.data:0x101d3c",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_2_model_vertices!.data:0x101e2c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_3_model_polygons!.data:0x101f90",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_4_model_polygons!.data:0x1021a8",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_4_model_vertices!.data:0x1024f0",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_6_polygons!.data:0x102a2c",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_6_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_6_vertices!.data:0x102c8c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_6_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_5_model_polygons!.data:0x103090",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_5_model_vertices!.data:0x103180",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_6_model_polygons!.data:0x1032e4",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_6_model_vertices!.data:0x103538",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_7_model_polygons!.data:0x103894",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_7_model_vertices!.data:0x103bdc",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_10_polygons!.data:0x104118",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_10_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_10_vertices!.data:0x104378",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_10_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_9_model_polygons!.data:0x104ed0",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_9_model_vertices!.data:0x10544c",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_10_model_polygons!.data:0x105af0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_10_model_vertices!.data:0x105be0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_11_model_polygons!.data:0x105d44",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_11_model_vertices!.data:0x105e28",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_15_polygons!.data:0x105f5c",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_15_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_model_15_vertices!.data:0x1061bc",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_model_15_vertices"
+    }
+  ]
+}

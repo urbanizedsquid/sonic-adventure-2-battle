@@ -1,0 +1,132 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+chao/odekake/al_odekake_status_panel.c:
+	.text       start:0x00000000 end:0x0000109C
+	.rodata     start:0x00000000 end:0x00000080
+	.data       start:0x00000000 end:0x00000044 align:8
+
+chao/odekake/al_odekake_status_panel_tasks.c:
+	.text       start:0x0000109C end:0x00001A08
+	.rodata     start:0x00000080 end:0x000000E0
+	.data       start:0x00000048 end:0x0000008E align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+
+
+chao/odekake/al_odekake_scrolling_background.c:
+	.text       start:0x00001A08 end:0x00001FDC
+	.rodata     start:0x000000E0 end:0x00000110
+	.data       start:0x00000090 end:0x0000009B align:8
+
+chao/odekake/al_odekake_transfer_prompt.c:
+	.text       start:0x00001FDC end:0x000025A4
+	.rodata     start:0x00000110 end:0x00000144
+	.data       start:0x000000A0 end:0x000000DC align:8
+
+
+chao/odekake/al_odekake_ui_images.c:
+	.data       start:0x000000E0 end:0x00001448 align:8
+
+chao/odekake/al_odekake_transfer_markers.c:
+	.text       start:0x000025A4 end:0x00002D7C
+	.rodata     start:0x00000148 end:0x0000017C
+	.data       start:0x00001448 end:0x00001485 align:8
+
+
+chao/odekake/al_odekake_status_icons.c:
+	.text       start:0x00002D7C end:0x00003178
+	.rodata     start:0x00000180 end:0x00000194
+	.data       start:0x00001488 end:0x000014C4 align:8
+
+
+chao/odekake/al_odekake_card_selector.c:
+	.text       start:0x00003178 end:0x00003A38
+	.rodata     start:0x00000198 end:0x000001D4
+	.data       start:0x000014C8 end:0x00001504 align:8
+
+chao/odekake/al_odekake_menu_controller.c:
+	.text       start:0x00003A38 end:0x00003E60
+	.data       start:0x00001508 end:0x0000151D align:8
+	.bss        start:0x00000008 end:0x0000000C align:8
+
+chao/odekake/al_odekake_device_panel.c:
+	.text       start:0x00003E60 end:0x000048F0
+	.rodata     start:0x000001D8 end:0x00000228
+	.data       start:0x00001520 end:0x0000155E align:8
+
+
+chao/odekake/al_odekake_message_panel.c:
+	.text       start:0x000048F0 end:0x00005664
+	.rodata     start:0x00000228 end:0x00000294
+	.data       start:0x00001560 end:0x000015A4 align:8
+	.bss        start:0x00000010 end:0x00000014 align:8
+
+
+chao/odekake/al_odekake_card_transfer.c:
+	.text       start:0x00005664 end:0x00005CAC
+	.rodata     start:0x00000298 end:0x000002C0
+	.data       start:0x000015A8 end:0x000015D0 align:8
+	.bss        start:0x00000018 end:0x00000822 align:8
+
+chao/odekake/al_odekake_operation_menu.c:
+	.text       start:0x00005CAC end:0x00006218
+	.rodata     start:0x000002C0 end:0x000002E4
+	.data       start:0x000015D0 end:0x000015F0
+
+chao/odekake/al_odekake_device_export.c:
+	.text       start:0x00006218 end:0x00006DC0
+	.rodata     start:0x000002E8 end:0x00000334 align:8
+	.data start:0x15F0 end:0x1650 align:8
+
+chao/odekake/al_odekake_farewell_menu.c:
+	.text       start:0x00006DC0 end:0x000073F8
+	.rodata     start:0x00000338 end:0x00000370
+	.data       start:0x00001650 end:0x000016BC align:8
+
+chao/odekake/al_odekake_device_import.c:
+	.text       start:0x000073F8 end:0x00007DDC
+	.rodata     start:0x00000370 end:0x000003B4
+	.data       start:0x000016C0 end:0x00001714 align:8
+
+chao/odekake/al_odekake_destination_panel.c:
+	.text       start:0x00007DDC end:0x00008C24
+	.rodata     start:0x000003B8 end:0x00000428
+	.data       start:0x00001720 end:0x0000175F align:8
+
+
+
+chao/odekake/al_odekake_grid_icon.c:
+	.text       start:0x00009158 end:0x00009604
+	.rodata     start:0x00000440 end:0x0000045C align:8
+	.data       start:0x000018D0 end:0x00001909 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgOdekake/auto_00_00001964_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgOdekake/auto_00_000024E8_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgOdekake/auto_00_00002CB4_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgOdekake/auto_00_00003050_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgOdekake/auto_00_0000397C_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgOdekake/auto_00_000073F8_text.c; complete allocated sections retained.
+
+
+chao/odekake/al_odekake_scene_control.c:
+	.text       start:0x00008C24 end:0x00009158
+	.bss        start:0x00000890 end:0x00000894 align:8
+	.rodata     start:0x00000428 end:0x0000043C align:8
+	.data       start:0x00001760 end:0x000018CB align:8
+
+chao/odekake/al_odekake_outing_menu_textures.c:
+	.data       start:0x00001718 end:0x00001720
+	.bss        start:0x00000828 end:0x0000088C

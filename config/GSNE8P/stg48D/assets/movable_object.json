@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "MovableObjectBounce!.rodata:0x11fc",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectBounce"
+    },
+    {
+      "symbol": "MovableObjectDrag!.rodata:0x11f8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectDrag"
+    },
+    {
+      "symbol": "MovableObjectFadeRadius!.rodata:0x1208",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectFadeRadius"
+    },
+    {
+      "symbol": "MovableObjectFadeStep!.rodata:0x1210",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectFadeStep"
+    },
+    {
+      "symbol": "MovableObjectFadeThreshold!.rodata:0x120c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectFadeThreshold"
+    },
+    {
+      "symbol": "MovableObjectRandomScale!.rodata:0x11e8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectRandomScale"
+    },
+    {
+      "symbol": "MovableObjectRewardChance!.rodata:0x1200",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectRewardChance"
+    },
+    {
+      "symbol": "MovableObjectRewardHeight!.rodata:0x1204",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_MovableObjectRewardHeight"
+    }
+  ]
+}

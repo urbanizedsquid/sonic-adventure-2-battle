@@ -1,0 +1,317 @@
+#include "assets/stg00D/transform_motion.inc"
+#include "assets/stg36D/transform_motion.inc"
+
+#define cannons_core_sonic_transform_motion_path_01 basic_test_cannons_core_sonic_transform_motion_path_01
+#define cannons_core_sonic_transform_motion_path_table_01 basic_test_cannons_core_sonic_transform_motion_path_table_01
+#define cannons_core_sonic_transform_motion_path_02 basic_test_cannons_core_sonic_transform_motion_path_02
+#define cannons_core_sonic_transform_motion_path_table_02 basic_test_cannons_core_sonic_transform_motion_path_table_02
+#define cannons_core_sonic_transform_motion_path_03 basic_test_cannons_core_sonic_transform_motion_path_03
+#define cannons_core_sonic_transform_motion_path_table_03 basic_test_cannons_core_sonic_transform_motion_path_table_03
+#define cannons_core_sonic_transform_motion_path_04 basic_test_cannons_core_sonic_transform_motion_path_04
+#define cannons_core_sonic_transform_motion_path_table_04 basic_test_cannons_core_sonic_transform_motion_path_table_04
+#define cannons_core_sonic_transform_motion_path_05 basic_test_cannons_core_sonic_transform_motion_path_05
+#define cannons_core_sonic_transform_motion_path_table_05 basic_test_cannons_core_sonic_transform_motion_path_table_05
+#define cannons_core_sonic_transform_motion_path_06 basic_test_cannons_core_sonic_transform_motion_path_06
+#define cannons_core_sonic_transform_motion_path_table_06 basic_test_cannons_core_sonic_transform_motion_path_table_06
+#define cannons_core_sonic_transform_motion_path_07 basic_test_cannons_core_sonic_transform_motion_path_07
+#define cannons_core_sonic_transform_motion_path_table_07 basic_test_cannons_core_sonic_transform_motion_path_table_07
+#define cannons_core_sonic_transform_motion_path_08 basic_test_cannons_core_sonic_transform_motion_path_08
+#define cannons_core_sonic_transform_motion_path_table_08 basic_test_cannons_core_sonic_transform_motion_path_table_08
+#define cannons_core_sonic_transform_motion_path_09 basic_test_cannons_core_sonic_transform_motion_path_09
+#define cannons_core_sonic_transform_motion_path_table_09 basic_test_cannons_core_sonic_transform_motion_path_table_09
+#define cannons_core_sonic_transform_motion_path_10 basic_test_cannons_core_sonic_transform_motion_path_10
+#define cannons_core_sonic_transform_motion_path_table_10 basic_test_cannons_core_sonic_transform_motion_path_table_10
+#define cannons_core_sonic_transform_motion_path_11 basic_test_cannons_core_sonic_transform_motion_path_11
+#define cannons_core_sonic_transform_motion_path_table_11 basic_test_cannons_core_sonic_transform_motion_path_table_11
+#define cannons_core_sonic_transform_motion_path_12 basic_test_cannons_core_sonic_transform_motion_path_12
+#define CannonsCoreSonicChainEnemyPathTable basic_test_chain_enemy_resource_payload
+
+#include "samt/core.h"
+#include "samt/sonic/path.h"
+
+size_assert(PATH_TABLE, 0x14);
+size_assert(PATH_TAG, 0x10);
+
+/* Alternate Path Enemy routes for Cannon's Core Sonic. */
+
+extern PATH_TABLE CannonsCoreSonicChainEnemyPathTable[17];
+
+PATH_TAG cannons_core_sonic_transform_motion_path_01 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_01.inc"
+    cannons_core_sonic_transform_motion_path_01_fields_0(CannonsCoreSonicChainEnemyPathTable)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_01[13] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_01
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_02 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_02.inc"
+    cannons_core_sonic_transform_motion_path_02_fields_0(cannons_core_sonic_transform_motion_path_table_01)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_02[27] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_02
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_03 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_03.inc"
+    cannons_core_sonic_transform_motion_path_03_fields_0(cannons_core_sonic_transform_motion_path_table_02)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_03[16] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_03
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_04 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_04.inc"
+    cannons_core_sonic_transform_motion_path_04_fields_0(cannons_core_sonic_transform_motion_path_table_03)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_04[67] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_04
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_05 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_05.inc"
+    cannons_core_sonic_transform_motion_path_05_fields_0(cannons_core_sonic_transform_motion_path_table_04)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_05[32] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_05
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_06 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_06.inc"
+    cannons_core_sonic_transform_motion_path_06_fields_0(cannons_core_sonic_transform_motion_path_table_05)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_06[4] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_06
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_07 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_07.inc"
+    cannons_core_sonic_transform_motion_path_07_fields_0(cannons_core_sonic_transform_motion_path_table_06)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_07[11] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_07
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_08 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_08.inc"
+    cannons_core_sonic_transform_motion_path_08_fields_0(cannons_core_sonic_transform_motion_path_table_07)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_08[25] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_08
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_09 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_09.inc"
+    cannons_core_sonic_transform_motion_path_09_fields_0(cannons_core_sonic_transform_motion_path_table_08)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_09[17] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_09
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_10 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_10.inc"
+    cannons_core_sonic_transform_motion_path_10_fields_0(cannons_core_sonic_transform_motion_path_table_09)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_10[11] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_10
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_11 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_11.inc"
+    cannons_core_sonic_transform_motion_path_11_fields_0(cannons_core_sonic_transform_motion_path_table_10)
+};
+
+PATH_TABLE cannons_core_sonic_transform_motion_path_table_11[27] = {
+ASSET_cannons_core_sonic_transform_motion_path_table_11
+};
+
+PATH_TAG cannons_core_sonic_transform_motion_path_12 = {
+#include "assets/stg00D/cannons_core_sonic_transform_motion_path_12.inc"
+    cannons_core_sonic_transform_motion_path_12_fields_0(cannons_core_sonic_transform_motion_path_table_11)
+};
+#undef CannonsCoreSonicChainEnemyPathTable
+#undef cannons_core_sonic_transform_motion_path_12
+#undef cannons_core_sonic_transform_motion_path_table_11
+#undef cannons_core_sonic_transform_motion_path_11
+#undef cannons_core_sonic_transform_motion_path_table_10
+#undef cannons_core_sonic_transform_motion_path_10
+#undef cannons_core_sonic_transform_motion_path_table_09
+#undef cannons_core_sonic_transform_motion_path_09
+#undef cannons_core_sonic_transform_motion_path_table_08
+#undef cannons_core_sonic_transform_motion_path_08
+#undef cannons_core_sonic_transform_motion_path_table_07
+#undef cannons_core_sonic_transform_motion_path_07
+#undef cannons_core_sonic_transform_motion_path_table_06
+#undef cannons_core_sonic_transform_motion_path_06
+#undef cannons_core_sonic_transform_motion_path_table_05
+#undef cannons_core_sonic_transform_motion_path_05
+#undef cannons_core_sonic_transform_motion_path_table_04
+#undef cannons_core_sonic_transform_motion_path_04
+#undef cannons_core_sonic_transform_motion_path_table_03
+#undef cannons_core_sonic_transform_motion_path_03
+#undef cannons_core_sonic_transform_motion_path_table_02
+#undef cannons_core_sonic_transform_motion_path_02
+#undef cannons_core_sonic_transform_motion_path_table_01
+#undef cannons_core_sonic_transform_motion_path_01
+
+#define cannons_core_tails_transform_motion_float_keys shared_transform_motion_float_keys
+#define cannons_core_tails_transform_motion_angle_keys_01 shared_transform_motion_angle_keys_1
+#define cannons_core_tails_transform_motion_angle_keys_02 shared_transform_motion_angle_keys_2
+#define cannons_core_tails_transform_motion_angle_keys_03 shared_transform_motion_angle_keys_3
+#define cannons_core_tails_transform_motion_angle_keys_04 shared_transform_motion_angle_keys_4
+#define cannons_core_tails_transform_motion_motion_tracks_01 shared_transform_motion_motion_tracks
+#define cannons_core_tails_transform_motion_motion_01 shared_transform_motion_motions
+#define cannons_core_tails_transform_motion_vectors_01 basic_test_cannons_core_tails_transform_motion_vectors_01
+#define cannons_core_tails_transform_motion_vectors_02 basic_test_cannons_core_tails_transform_motion_vectors_02
+#define cannons_core_tails_transform_motion_vectors_03 basic_test_cannons_core_tails_transform_motion_vectors_03
+#define cannons_core_tails_transform_motion_vectors_04 basic_test_cannons_core_tails_transform_motion_vectors_04
+#define cannons_core_tails_transform_motion_shape_keys basic_test_cannons_core_tails_transform_motion_shape_keys
+#define cannons_core_tails_transform_motion_motion_tracks_02 basic_test_cannons_core_tails_transform_motion_motion_tracks_02
+#define cannons_core_tails_transform_motion_motion_02 basic_test_cannons_core_tails_transform_motion_motion_02
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern NJS_MKEY_F cannons_core_tails_transform_motion_float_keys[2];
+extern NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_01[2];
+extern NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_02[5];
+extern NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_03[4];
+extern NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_04[5];
+extern NJS_MDATA2 cannons_core_tails_transform_motion_motion_tracks_01[5];
+extern NJS_MOTION cannons_core_tails_transform_motion_motion_01;
+
+NJS_MKEY_F cannons_core_tails_transform_motion_float_keys[2] = {
+ASSET_cannons_core_tails_transform_motion_float_keys
+};
+
+NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_01[2] = {
+ASSET_cannons_core_tails_transform_motion_angle_keys_01
+};
+
+NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_02[5] = {
+ASSET_cannons_core_tails_transform_motion_angle_keys_02
+};
+
+NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_03[4] = {
+ASSET_cannons_core_tails_transform_motion_angle_keys_03
+};
+
+NJS_MKEY_A cannons_core_tails_transform_motion_angle_keys_04[5] = {
+ASSET_cannons_core_tails_transform_motion_angle_keys_04
+};
+
+NJS_MDATA2 cannons_core_tails_transform_motion_motion_tracks_01[5] = {
+#include "assets/stg00D/cannons_core_tails_transform_motion_motion_tracks_01.inc"
+    cannons_core_tails_transform_motion_motion_tracks_01_fields_0(cannons_core_tails_transform_motion_float_keys, cannons_core_tails_transform_motion_angle_keys_01, cannons_core_tails_transform_motion_angle_keys_02, cannons_core_tails_transform_motion_angle_keys_03, cannons_core_tails_transform_motion_angle_keys_04)
+};
+
+NJS_MOTION cannons_core_tails_transform_motion_motion_01 = {
+#include "assets/stg00D/cannons_core_tails_transform_motion_motion_01.inc"
+    cannons_core_tails_transform_motion_motion_01_fields_0(cannons_core_tails_transform_motion_motion_tracks_01)
+};
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+NJS_VECTOR cannons_core_tails_transform_motion_vectors_01[68] = {
+ASSET_cannons_core_tails_transform_motion_vectors_01
+};
+
+NJS_VECTOR cannons_core_tails_transform_motion_vectors_02[68] = {
+ASSET_cannons_core_tails_transform_motion_vectors_02
+};
+
+NJS_VECTOR cannons_core_tails_transform_motion_vectors_03[68] = {
+ASSET_cannons_core_tails_transform_motion_vectors_03
+};
+
+NJS_VECTOR cannons_core_tails_transform_motion_vectors_04[68] = {
+ASSET_cannons_core_tails_transform_motion_vectors_04
+};
+
+NJS_MKEY_P cannons_core_tails_transform_motion_shape_keys[4] = {
+#include "assets/stg00D/cannons_core_tails_transform_motion_shape_keys.inc"
+    cannons_core_tails_transform_motion_shape_keys_fields_0(cannons_core_tails_transform_motion_vectors_01, cannons_core_tails_transform_motion_vectors_02, cannons_core_tails_transform_motion_vectors_03, cannons_core_tails_transform_motion_vectors_04)
+};
+
+NJS_MDATA2 cannons_core_tails_transform_motion_motion_tracks_02[5] = {
+#include "assets/stg00D/cannons_core_tails_transform_motion_motion_tracks_02.inc"
+    cannons_core_tails_transform_motion_motion_tracks_02_fields_0(cannons_core_tails_transform_motion_shape_keys)
+};
+
+NJS_MOTION cannons_core_tails_transform_motion_motion_02 = {
+#include "assets/stg00D/cannons_core_tails_transform_motion_motion_02.inc"
+    cannons_core_tails_transform_motion_motion_02_fields_0(cannons_core_tails_transform_motion_motion_tracks_02)
+};
+
+#include <common/animated_enemy.h>
+#include <samt/sonic/path.h>
+
+CCL_INFO chain_enemy_collision_shapes_11[2] = {
+ASSET_chain_enemy_collision_shapes_11
+};
+
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_01;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_02;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_03;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_04;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_05;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_06;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_07;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_08;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_09;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_10;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_11;
+extern PATH_TAG basic_test_cannons_core_sonic_transform_motion_path_12;
+extern NJS_MOTION shared_transform_motion_motions;
+
+PATH_TAG *chain_enemy_route_pointers[12] = {
+    &basic_test_cannons_core_sonic_transform_motion_path_01, &basic_test_cannons_core_sonic_transform_motion_path_02, &basic_test_cannons_core_sonic_transform_motion_path_03, &basic_test_cannons_core_sonic_transform_motion_path_04,
+    &basic_test_cannons_core_sonic_transform_motion_path_05, &basic_test_cannons_core_sonic_transform_motion_path_06, &basic_test_cannons_core_sonic_transform_motion_path_07, &basic_test_cannons_core_sonic_transform_motion_path_08,
+    &basic_test_cannons_core_sonic_transform_motion_path_09, &basic_test_cannons_core_sonic_transform_motion_path_10, &basic_test_cannons_core_sonic_transform_motion_path_11, &basic_test_cannons_core_sonic_transform_motion_path_12,
+};
+EnemyMotionEntry chain_enemy_resource_descriptor_03[1] = {
+#include "assets/stg00D/chain_enemy_resource_descriptor_03.inc"
+    { chain_enemy_resource_descriptor_03_fields_0(&shared_transform_motion_motions) },
+};
+#undef cannons_core_tails_transform_motion_motion_02
+#undef cannons_core_tails_transform_motion_motion_tracks_02
+#undef cannons_core_tails_transform_motion_shape_keys
+#undef cannons_core_tails_transform_motion_vectors_04
+#undef cannons_core_tails_transform_motion_vectors_03
+#undef cannons_core_tails_transform_motion_vectors_02
+#undef cannons_core_tails_transform_motion_vectors_01
+#undef cannons_core_tails_transform_motion_motion_01
+#undef cannons_core_tails_transform_motion_motion_tracks_01
+#undef cannons_core_tails_transform_motion_angle_keys_04
+#undef cannons_core_tails_transform_motion_angle_keys_03
+#undef cannons_core_tails_transform_motion_angle_keys_02
+#undef cannons_core_tails_transform_motion_angle_keys_01
+#undef cannons_core_tails_transform_motion_float_keys

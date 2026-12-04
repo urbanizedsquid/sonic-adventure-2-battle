@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0x1885c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "metal_harbor_2p_unit_collision_vertices!.data:0x188304",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A42_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_metal_harbor_2p_unit_collision_vertices"
+    },
+    {
+      "symbol": "metal_harbor_2p_attachment_gc_attached_model_polygons!.data:0x188038",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_57_data_188038"
+    }
+  ]
+}

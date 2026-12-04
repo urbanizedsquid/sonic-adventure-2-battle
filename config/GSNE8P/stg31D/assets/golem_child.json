@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_double_constant_01!.rodata:0x14d8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_golem_child_double_constant_01"
+    },
+    {
+      "symbol": "golem_child_float_constant_01!.rodata:0x14d0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_01"
+    },
+    {
+      "symbol": "golem_child_float_constant_02!.rodata:0x14e0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_02"
+    },
+    {
+      "symbol": "golem_child_float_constant_03!.rodata:0x14e4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_03"
+    },
+    {
+      "symbol": "golem_child_float_constant_04!.rodata:0x14e8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_04"
+    },
+    {
+      "symbol": "golem_child_float_constant_05!.rodata:0x14ec",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_05"
+    },
+    {
+      "symbol": "golem_child_float_constant_06!.rodata:0x14f0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_06"
+    },
+    {
+      "symbol": "golem_child_float_constant_07!.rodata:0x14f4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_07"
+    },
+    {
+      "symbol": "golem_child_float_constant_08!.rodata:0x14f8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_08"
+    },
+    {
+      "symbol": "golem_child_float_constant_09!.rodata:0x14fc",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_09"
+    },
+    {
+      "symbol": "golem_child_float_constant_10!.rodata:0x1500",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_10"
+    },
+    {
+      "symbol": "golem_child_float_constant_11!.rodata:0x1504",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_11"
+    },
+    {
+      "symbol": "golem_child_float_constant_12!.rodata:0x1508",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_12"
+    },
+    {
+      "symbol": "golem_child_float_constant_13!.rodata:0x150c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_13"
+    },
+    {
+      "symbol": "golem_child_float_constant_14!.rodata:0x1510",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_14"
+    },
+    {
+      "symbol": "golem_child_float_constant_15!.rodata:0x1514",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_15"
+    },
+    {
+      "symbol": "golem_child_float_constant_16!.rodata:0x1518",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_16"
+    },
+    {
+      "symbol": "golem_child_float_constant_17!.rodata:0x151c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_golem_child_float_constant_17"
+    }
+  ]
+}

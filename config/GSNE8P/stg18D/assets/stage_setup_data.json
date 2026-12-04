@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_bg_exec_display_sorted_float_four!.data:0xd22e0",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_bg_exec_display_sorted_float_four"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_lights!.data:0xd21fc",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_dry_lagoon_stage_setup_data_lights"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_signed_words_1!.data:0xd22d4",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_stage_setup_data_signed_words_1"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_signed_words_2!.data:0xd22d8",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_stage_setup_data_signed_words_2"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_unsigned_words!.data:0xd22dc",
+      "format": "asset:u32",
+      "name": "ASSET_dry_lagoon_stage_setup_data_unsigned_words"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_materials!.data:0xd20f4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_stage_setup_data_materials"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_object_model_meshes_indices!.data:0xd2108",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_dry_lagoon_stage_setup_data_object_model_meshes_indices"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_points!.data:0xd212c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_dry_lagoon_stage_setup_data_points"
+    },
+    {
+      "symbol": "dry_lagoon_stage_setup_data_vectors!.data:0xd215c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_dry_lagoon_stage_setup_data_vectors"
+    }
+  ]
+}

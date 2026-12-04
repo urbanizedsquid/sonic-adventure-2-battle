@@ -1,0 +1,424 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_1!.data:0xa9444",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_1"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_10!.data:0xaa564",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_10"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_11!.data:0xaa6c8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_11"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_12!.data:0xaa7b4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_12"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_2!.data:0xa95a8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:13",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_2"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_3!.data:0xa96bc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_3"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_4!.data:0xa98e8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_4"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_5!.data:0xa9a38",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:67",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_5"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_6!.data:0xa9f84",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:32",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_6"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_7!.data:0xaa214",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_7"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_8!.data:0xaa274",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_8"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_angle_route_points_9!.data:0xaa360",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:25",
+      "name": "ASSET_weapons_bed_path_enemy_resources_angle_route_points_9"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_collision_shapes!.data:0xaa9e0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_weapons_bed_path_enemy_resources_collision_shapes"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_30!.data:0xa8e14",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_30"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_chunk_model_polygon_list!.data:0xa8da8",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_weapons_bed_path_enemy_resources_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_1!.data:0xa8ee8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_1"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_10!.data:0xa9308",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_10"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_11!.data:0xa9348",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_11"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_2!.data:0xa8f64",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_2"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_3!.data:0xa8fb4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_3"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_4!.data:0xa9004",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_4"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_5!.data:0xa90b0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_5"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_6!.data:0xa914c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_6"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_7!.data:0xa918c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_7"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_8!.data:0xa91cc",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_8"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_float_keys_9!.data:0xa92c8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_path_enemy_resources_float_keys_9"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_1!.data:0xa01cc",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_10!.data:0xa3ea0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_10"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_11!.data:0xa420c",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_11"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_12!.data:0xa4454",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_12"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_13!.data:0xa4b94",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_13"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_14!.data:0xa4cf4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_14"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_15!.data:0xa4e54",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_15"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_16!.data:0xa5594",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_16"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_17!.data:0xa5794",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_17"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_18!.data:0xa5b70",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_18"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_19!.data:0xa6350",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_19"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_2!.data:0xa083c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_20!.data:0xa6598",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_20"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_21!.data:0xa68f8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_21"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_22!.data:0xa6c64",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_22"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_23!.data:0xa6eac",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_23"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_24!.data:0xa75ec",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_24"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_25!.data:0xa7d2c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_25"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_26!.data:0xa7e8c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_26"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_27!.data:0xa7fec",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_27"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_28!.data:0xa81ec",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_28"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_29!.data:0xa85c8",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_29"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_3!.data:0xa1298",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_4!.data:0xa19ec",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_4"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_5!.data:0xa2474",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_5"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_6!.data:0xa28dc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_6"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_7!.data:0xa31a4",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_7"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_8!.data:0xa38f8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_8"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_signed_halfwords_9!.data:0xa3b40",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_weapons_bed_path_enemy_resources_signed_halfwords_9"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_1!.data:0xa0498",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_10!.data:0xa3fe8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_10"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_11!.data:0xa42d8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_11"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_12!.data:0xa4718",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_12"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_13!.data:0xa4c08",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_13"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_14!.data:0xa4d68",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_14"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_15!.data:0xa5118",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_15"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_16!.data:0xa5618",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_16"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_17!.data:0xa5934",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_17"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_18!.data:0xa5eec",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_18"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_19!.data:0xa641c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_19"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_2!.data:0xa0d2c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_2"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_20!.data:0xa66d4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_20"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_21!.data:0xa6a40",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_21"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_22!.data:0xa6d30",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_22"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_23!.data:0xa7170",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_23"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_24!.data:0xa78b0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_24"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_25!.data:0xa7da0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_25"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_26!.data:0xa7f00",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_26"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_27!.data:0xa8070",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_27"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_28!.data:0xa838c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_28"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_29!.data:0xa8944",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_29"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_3!.data:0xa1568",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_3"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_4!.data:0xa1ef0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_4"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_5!.data:0xa2628",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_5"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_6!.data:0xa2c80",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_6"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_7!.data:0xa3474",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_7"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_8!.data:0xa39c4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_8"
+    },
+    {
+      "symbol": "weapons_bed_path_enemy_resources_vertex_list_9!.data:0xa3c7c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_weapons_bed_path_enemy_resources_vertex_list_9"
+    }
+  ]
+}

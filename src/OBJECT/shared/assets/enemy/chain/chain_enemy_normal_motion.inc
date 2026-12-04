@@ -1,0 +1,32 @@
+#include "assets/stg00D/chain_enemy_normal_motion.inc"
+
+NJS_VECTOR basic_test_chain_enemy_normal_motion_vectors_1[8] = {
+ASSET_basic_test_chain_enemy_normal_motion_vectors_1
+};
+
+NJS_VECTOR basic_test_chain_enemy_normal_motion_vectors_2[8] = {
+ASSET_basic_test_chain_enemy_normal_motion_vectors_2
+};
+
+NJS_VECTOR basic_test_chain_enemy_normal_motion_vectors_3[8] = {
+ASSET_basic_test_chain_enemy_normal_motion_vectors_3
+};
+
+NJS_VECTOR basic_test_chain_enemy_normal_motion_vectors_4[8] = {
+ASSET_basic_test_chain_enemy_normal_motion_vectors_4
+};
+
+NJS_MKEY_P basic_test_ninja_scene_models_point_keys_2[10] = {
+#include "assets/stg35D/basic_test_ninja_scene_models_point_keys_2.inc"
+    basic_test_ninja_scene_models_point_keys_2_fields_0(basic_test_chain_enemy_normal_motion_vectors_1, basic_test_chain_enemy_normal_motion_vectors_3, basic_test_chain_enemy_normal_motion_vectors_1, basic_test_chain_enemy_normal_motion_vectors_2, basic_test_chain_enemy_normal_motion_vectors_1, basic_test_chain_enemy_normal_motion_vectors_2, basic_test_chain_enemy_normal_motion_vectors_1, basic_test_chain_enemy_normal_motion_vectors_2, basic_test_chain_enemy_normal_motion_vectors_3, basic_test_chain_enemy_normal_motion_vectors_4)
+};
+
+NJS_MDATA2 basic_test_chain_enemy_normal_motion_motion_tracks[1] = {
+#include "assets/stg35D/basic_test_chain_enemy_normal_motion_motion_tracks.inc"
+    basic_test_chain_enemy_normal_motion_motion_tracks_fields_0(basic_test_ninja_scene_models_point_keys_2)
+};
+
+NJS_MOTION chain_enemy_motion_14 = {
+#include "assets/stg35D/chain_enemy_motion_14.inc"
+    chain_enemy_motion_14_fields_0(basic_test_chain_enemy_normal_motion_motion_tracks)
+};

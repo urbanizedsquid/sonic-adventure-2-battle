@@ -1,0 +1,1485 @@
+/** Static jungle placements and a variant that remains active at a longer range. */
+#include <sa2b_types.h>
+#include <samt/sonic/task.h>
+#include <set.h>
+#include <samt/core.h>
+#include <samt/ninja/njmatrix.h>
+#include <samt/ninja/njtexture.h>
+#include <common/stage_task_range.h>
+
+extern GJS_MODEL *green_forest_ginja_scene_assets_ginja_model_table[];
+extern NJS_TEXLIST *green_forest_ginja_scene_assets_texture_lists[];
+extern void late_DrawModel(GJS_MODEL *model);
+
+void CheckStageTaskRange(task *tp);
+void ObjectJpDestructor(task *tp);
+void ObjectJpModelDisp(task *tp);
+
+void ObjectJp(task *tp)
+{
+    taskwk *work = tp->twp;
+
+    if (CheckRangeOut(tp) == 0) {
+        tp->disp = ObjectJpModelDisp;
+        tp->exec = CheckStageTaskRange;
+        tp->dest = ObjectJpDestructor;
+        tp->mwp = (struct motionwk *)
+            green_forest_ginja_scene_assets_ginja_model_table[(u32)work->scl.x % 18];
+        tp->fwp =
+            (struct forcewk *)green_forest_ginja_scene_assets_texture_lists[(u32)work->scl.x % 18];
+    }
+}
+
+void ObjectJpDestructor(task *tp)
+{
+    tp->mwp = NULL;
+    tp->fwp = NULL;
+}
+
+
+void CheckStageTaskRange(task *tp)
+{
+    if (CheckRangeOut(tp))
+        return;
+}
+
+
+void ObjectJpModelDisp(task *tp)
+{
+    taskwk *work = tp->twp;
+    njSetTexture((NJS_TEXLIST *)tp->fwp);
+    njPushMatrixEx();
+    njTranslateEx(&work->pos);
+    njRotateZ(0, work->ang.z);
+    njRotateX(0, work->ang.x);
+    njRotateY(0, work->ang.y);
+    njTranslate(0, 0.0f, 0.5f, 0.0f);
+    late_DrawModel((GJS_MODEL *)tp->mwp);
+    njPopMatrixEx();
+}
+
+void ObjectJpFarExec(task *tp);
+
+void ObjectJpFar(task *tp)
+{
+    taskwk *work = tp->twp;
+
+    if (CheckRangeOutWithR(tp, 2102500.0f) == 0) {
+        tp->disp = ObjectJpModelDisp;
+        tp->exec = ObjectJpFarExec;
+        tp->dest = ObjectJpDestructor;
+        tp->mwp = (struct motionwk *)
+            green_forest_ginja_scene_assets_ginja_model_table[(u32)work->scl.x % 18];
+        tp->fwp =
+            (struct forcewk *)green_forest_ginja_scene_assets_texture_lists[(u32)work->scl.x % 18];
+    }
+}
+
+void ObjectJpFarExec(task *tp)
+{
+    if (CheckRangeOutWithR(tp, 2102500.0f)) {
+        return;
+    }
+}
+
+#include "assets/stg03D/ginja_scene_assets_vertex_streams.inc"
+#include "assets/stg03D/ginja_scene_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char green_forest_miu128_green002_label_1[16];
+extern char green_forest_miu128_green003_label_1[16];
+extern char green_forest_miu128_green004_label_1[16];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_1_names[3];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_1;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components[67];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components[67];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components[86];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_1_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_1_1_display_list[128];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_1_2_display_list[64];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_1[2];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_2_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_2_1_display_list[160];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_2[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_1;
+extern char green_forest_miu128_green007_label_1[16];
+extern char green_forest_miu64_green006_label_1[15];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_2_names[2];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_2;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components[81];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components[81];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components[104];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_3_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_3_1_display_list[96];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_3[1];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_4_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_4_1_display_list[352];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_4[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_2;
+extern char green_forest_miu128_green006_label_1[16];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_3_names[1];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_3;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components[63];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components[63];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components[90];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_5_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_5_1_display_list[352];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_5[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_3;
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_4_names[1];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_4;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components[95];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components[95];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components[154];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_6_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_6_1_display_list[576];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_6[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_4;
+extern char green_forest_miu64_green001_label_1[15];
+extern char green_forest_miu64_green003_label_1[15];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_5_names[2];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_5;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_1_components[56];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_2_components[56];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_3_components[97];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_7_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_7_1_display_list[96];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_7[1];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_8_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_8_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_8_1_display_list[192];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_8_2_display_list[96];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_8[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_5;
+extern char green_forest_miu128_green009_label_1[16];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_6_names[2];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_6;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_1_components[26];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_2_components[26];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_3_components[26];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_9_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_9_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_9_1_display_list[64];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_9_2_display_list[32];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_9[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_6;
+extern char green_forest_miu128_green001_label_1[16];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_7_names[2];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_7;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_1_components[60];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_2_components[60];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_3_components[76];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_10_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_10_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_10_1_display_list[64];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_10_2_display_list[224];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_10[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_7;
+extern char green_forest_miu64_green002_label_1[15];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_8_names[2];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_8;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_1_components[60];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_2_components[60];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_3_components[72];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_11_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_11_1_display_list[288];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_11[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_8;
+extern char green_forest_miu64_green005_label_1[15];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_9_names[1];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_9;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_1_components[56];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_2_components[56];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_3_components[94];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_12_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_12_1_display_list[384];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_12[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_9;
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_10_names[3];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_10;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_1_components[57];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_2_components[57];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_3_components[78];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_13_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_13_1_display_list[64];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_13[1];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_14_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_14_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_14_1_display_list[96];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_14_2_display_list[192];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_14[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_10;
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_11_names[1];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_11;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_1_components[6];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_2_components[6];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_3_components[6];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_15_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_15_1_display_list[32];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_15[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_11;
+extern char green_forest_miu64_green004_label_1[15];
+extern char green_forest_miu64_kage001_label_1[14];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_12_names[4];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_12;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_1_components[85];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_2_components[85];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_3_components[129];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_16_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_16_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_16_1_display_list[160];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_16_2_display_list[64];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_16[2];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_17_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_17_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_17_1_display_list[288];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_17_2_display_list[32];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_17[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_12;
+extern char green_forest_miu32_gf003_label_1[12];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_13_names[4];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_13;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_1_components[124];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_2_components[124];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_3_components[173];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_18_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_18_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_18_1_display_list[128];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_18_2_display_list[64];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_18[2];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_19_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_19_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_19_1_display_list[288];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_19_2_display_list[256];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_19[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_13;
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_14_names[3];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_14;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_1_components[89];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_2_components[89];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_3_components[123];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_20_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_20_1_display_list[192];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_20[1];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_21_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_21_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_21_1_display_list[64];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_21_2_display_list[256];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_21[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_14;
+extern char green_forest_miu128_green008_label_1[16];
+extern char green_forest_miu32_gf004_label_1[12];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_names[5];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_1_components[123];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_2_components[123];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_3_components[171];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_22_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_22_2_materials[1];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_22_3_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_22_1_display_list[128];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_22_2_display_list[128];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_22_3_display_list[64];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_22[3];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_23_1_materials[10];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_23_2_materials[1];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_23_1_display_list[128];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_23_2_display_list[320];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_23[2];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_15;
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_15_names[2];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_15;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_1_components[74];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_2_components[74];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_3_components[103];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_24_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_24_1_display_list[96];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_24[1];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_25_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_25_1_display_list[288];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_25[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_16;
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_16_names[2];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_16;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_1_components[78];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_2_components[78];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_3_components[101];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_26_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_26_1_display_list[128];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_26[1];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_27_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_27_1_display_list[256];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_27[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_17;
+extern char green_forest_jungle128_3_label_1[12];
+extern NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_17_names[1];
+extern NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_17;
+extern NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_1_components[198];
+extern Uint32 green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_2_components[198];
+extern NJS_TEX green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_3_components[372];
+extern GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays[4];
+extern GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_28_1_materials[10];
+extern Uint8 green_forest_ginja_scene_assets_geometry_meshes_28_1_display_list[1632];
+extern GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_28[1];
+extern GJS_MODEL green_forest_ginja_scene_assets_geometry_model_18;
+
+char green_forest_miu128_green002_label_1[16] __attribute__((aligned(4))) = "miu128_green002";
+
+char green_forest_miu128_green003_label_1[16] __attribute__((aligned(4))) = "miu128_green003";
+
+char green_forest_miu128_green004_label_1[16] __attribute__((aligned(4))) = "miu128_green004";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_1_names[3] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_1_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_1_names_fields_0(green_forest_miu128_green002_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_1_names_fields_1(green_forest_miu128_green003_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_1_names_fields_2(green_forest_miu128_green004_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_1 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_1.inc"
+    green_forest_ginja_scene_assets_texture_list_1_fields_0(green_forest_ginja_scene_assets_texture_list_1_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components[67] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components[67] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components[86] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_1_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_1_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_1_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_1_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_1_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_1_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_1[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_1.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_1_fields_0(green_forest_ginja_scene_assets_geometry_meshes_1_1_materials, green_forest_ginja_scene_assets_geometry_meshes_1_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_1_fields_1(green_forest_ginja_scene_assets_geometry_meshes_1_2_materials, green_forest_ginja_scene_assets_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_2_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_2_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_2_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_2[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_2.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_2_fields_0(green_forest_ginja_scene_assets_geometry_meshes_2_1_materials, green_forest_ginja_scene_assets_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_1 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_1.inc"
+    green_forest_ginja_scene_assets_geometry_model_1_fields_0(green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_1, green_forest_ginja_scene_assets_geometry_meshes_2)
+};
+
+char green_forest_miu128_green007_label_1[16] __attribute__((aligned(4))) = "miu128_green007";
+
+char green_forest_miu64_green006_label_1[15] __attribute__((aligned(4))) = "miu64_green006";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_2_names[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_2_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_2_names_fields_0(green_forest_miu128_green007_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_2_names_fields_1(green_forest_miu64_green006_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_2 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_2.inc"
+    green_forest_ginja_scene_assets_texture_list_2_fields_0(green_forest_ginja_scene_assets_texture_list_2_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components[81] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components[81] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components[104] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_2_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_2_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_3_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_3_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_3[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_3.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_3_fields_0(green_forest_ginja_scene_assets_geometry_meshes_3_1_materials, green_forest_ginja_scene_assets_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_4_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_4_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_4_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_4[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_4.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_4_fields_0(green_forest_ginja_scene_assets_geometry_meshes_4_1_materials, green_forest_ginja_scene_assets_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_2 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_2.inc"
+    green_forest_ginja_scene_assets_geometry_model_2_fields_0(green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_3, green_forest_ginja_scene_assets_geometry_meshes_4)
+};
+
+char green_forest_miu128_green006_label_1[16] __attribute__((aligned(4))) = "miu128_green006";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_3_names[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_3_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_3_names_fields_0(green_forest_miu128_green006_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_3 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_3.inc"
+    green_forest_ginja_scene_assets_texture_list_3_fields_0(green_forest_ginja_scene_assets_texture_list_3_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components[63] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components[63] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components[90] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_3_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_3_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_5_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_5_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_5_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_5[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_5.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_5_fields_0(green_forest_ginja_scene_assets_geometry_meshes_5_1_materials, green_forest_ginja_scene_assets_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_3 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_3.inc"
+    green_forest_ginja_scene_assets_geometry_model_3_fields_0(green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays, NULL, NULL, green_forest_ginja_scene_assets_geometry_meshes_5)
+};
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_4_names[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_4_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_4_names_fields_0(green_forest_miu64_green006_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_4 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_4.inc"
+    green_forest_ginja_scene_assets_texture_list_4_fields_0(green_forest_ginja_scene_assets_texture_list_4_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components[95] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components[95] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components[154] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_4_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_4_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_6_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_6_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_6_1_display_list[576] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_6_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_6[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_6.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_6_fields_0(green_forest_ginja_scene_assets_geometry_meshes_6_1_materials, green_forest_ginja_scene_assets_geometry_meshes_6_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_4 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_4.inc"
+    green_forest_ginja_scene_assets_geometry_model_4_fields_0(green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_6, NULL)
+};
+
+char green_forest_miu64_green001_label_1[15] __attribute__((aligned(4))) = "miu64_green001";
+
+char green_forest_miu64_green003_label_1[15] __attribute__((aligned(4))) = "miu64_green003";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_5_names[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_5_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_5_names_fields_0(green_forest_miu64_green001_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_5_names_fields_1(green_forest_miu64_green003_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_5 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_5.inc"
+    green_forest_ginja_scene_assets_texture_list_5_fields_0(green_forest_ginja_scene_assets_texture_list_5_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_1_components[56] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_2_components[56] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_3_components[97] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_5_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_5_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_7_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_7_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_7_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_7_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_7[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_7.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_7_fields_0(green_forest_ginja_scene_assets_geometry_meshes_7_1_materials, green_forest_ginja_scene_assets_geometry_meshes_7_1_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_8_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_8_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_8_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_8_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_8[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_8.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_8_fields_0(green_forest_ginja_scene_assets_geometry_meshes_8_1_materials, green_forest_ginja_scene_assets_geometry_meshes_8_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_8_fields_1(green_forest_ginja_scene_assets_geometry_meshes_8_2_materials, green_forest_ginja_scene_assets_geometry_meshes_8_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_5 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_5.inc"
+    green_forest_ginja_scene_assets_geometry_model_5_fields_0(green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_7, green_forest_ginja_scene_assets_geometry_meshes_8)
+};
+
+char green_forest_miu128_green009_label_1[16] __attribute__((aligned(4))) = "miu128_green009";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_6_names[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_6_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_6_names_fields_0(green_forest_miu128_green004_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_6_names_fields_1(green_forest_miu128_green009_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_6 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_6.inc"
+    green_forest_ginja_scene_assets_texture_list_6_fields_0(green_forest_ginja_scene_assets_texture_list_6_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_1_components[26] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_2_components[26] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_3_components[26] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_6_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_6_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_9_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_9_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_9_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_9_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_9[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_9.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_9_fields_0(green_forest_ginja_scene_assets_geometry_meshes_9_1_materials, green_forest_ginja_scene_assets_geometry_meshes_9_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_9_fields_1(green_forest_ginja_scene_assets_geometry_meshes_9_2_materials, green_forest_ginja_scene_assets_geometry_meshes_9_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_6 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_6.inc"
+    green_forest_ginja_scene_assets_geometry_model_6_fields_0(green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays, NULL, NULL, green_forest_ginja_scene_assets_geometry_meshes_9)
+};
+
+char green_forest_miu128_green001_label_1[16] __attribute__((aligned(4))) = "miu128_green001";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_7_names[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_7_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_7_names_fields_0(green_forest_miu128_green001_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_7_names_fields_1(green_forest_miu128_green009_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_7 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_7.inc"
+    green_forest_ginja_scene_assets_texture_list_7_fields_0(green_forest_ginja_scene_assets_texture_list_7_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_1_components[60] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_2_components[60] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_3_components[76] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_7_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_7_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_10_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_10_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_10_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_10_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_10[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_10.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_10_fields_0(green_forest_ginja_scene_assets_geometry_meshes_10_1_materials, green_forest_ginja_scene_assets_geometry_meshes_10_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_10_fields_1(green_forest_ginja_scene_assets_geometry_meshes_10_2_materials, green_forest_ginja_scene_assets_geometry_meshes_10_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_7 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_7.inc"
+    green_forest_ginja_scene_assets_geometry_model_7_fields_0(green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays, NULL, NULL, green_forest_ginja_scene_assets_geometry_meshes_10)
+};
+
+char green_forest_miu64_green002_label_1[15] __attribute__((aligned(4))) = "miu64_green002";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_8_names[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_8_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_8_names_fields_0(green_forest_miu128_green007_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_8_names_fields_1(green_forest_miu64_green002_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_8 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_8.inc"
+    green_forest_ginja_scene_assets_texture_list_8_fields_0(green_forest_ginja_scene_assets_texture_list_8_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_1_components[60] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_2_components[60] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_3_components[72] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_8_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_8_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_11_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_11_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_11_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_11_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_11[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_11.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_11_fields_0(green_forest_ginja_scene_assets_geometry_meshes_11_1_materials, green_forest_ginja_scene_assets_geometry_meshes_11_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_8 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_8.inc"
+    green_forest_ginja_scene_assets_geometry_model_8_fields_0(green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays, NULL, NULL, green_forest_ginja_scene_assets_geometry_meshes_11)
+};
+
+char green_forest_miu64_green005_label_1[15] __attribute__((aligned(4))) = "miu64_green005";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_9_names[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_9_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_9_names_fields_0(green_forest_miu64_green005_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_9 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_9.inc"
+    green_forest_ginja_scene_assets_texture_list_9_fields_0(green_forest_ginja_scene_assets_texture_list_9_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_1_components[56] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_2_components[56] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_3_components[94] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_9_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_9_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_12_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_12_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_12_1_display_list[384] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_12_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_12[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_12.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_12_fields_0(green_forest_ginja_scene_assets_geometry_meshes_12_1_materials, green_forest_ginja_scene_assets_geometry_meshes_12_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_9 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_9.inc"
+    green_forest_ginja_scene_assets_geometry_model_9_fields_0(green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays, NULL, NULL, green_forest_ginja_scene_assets_geometry_meshes_12)
+};
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_10_names[3] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_10_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_10_names_fields_0(green_forest_miu128_green009_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_10_names_fields_1(green_forest_miu64_green005_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_10_names_fields_2(green_forest_miu64_green006_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_10 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_10.inc"
+    green_forest_ginja_scene_assets_texture_list_10_fields_0(green_forest_ginja_scene_assets_texture_list_10_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_1_components[57] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_2_components[57] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_3_components[78] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_10_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_10_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_13_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_13_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_13_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_13_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_13[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_13.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_13_fields_0(green_forest_ginja_scene_assets_geometry_meshes_13_1_materials, green_forest_ginja_scene_assets_geometry_meshes_13_1_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_14_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_14_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_14_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_14_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_14[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_14.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_14_fields_0(green_forest_ginja_scene_assets_geometry_meshes_14_1_materials, green_forest_ginja_scene_assets_geometry_meshes_14_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_14_fields_1(green_forest_ginja_scene_assets_geometry_meshes_14_2_materials, green_forest_ginja_scene_assets_geometry_meshes_14_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_10 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_10.inc"
+    green_forest_ginja_scene_assets_geometry_model_10_fields_0(green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_13, green_forest_ginja_scene_assets_geometry_meshes_14)
+};
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_11_names[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_11_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_11_names_fields_0(green_forest_miu128_green004_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_11 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_11.inc"
+    green_forest_ginja_scene_assets_texture_list_11_fields_0(green_forest_ginja_scene_assets_texture_list_11_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_1_components[6] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_2_components[6] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_3_components[6] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_11_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_11_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_15_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_15_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_15_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_15_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_15[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_15.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_15_fields_0(green_forest_ginja_scene_assets_geometry_meshes_15_1_materials, green_forest_ginja_scene_assets_geometry_meshes_15_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_11 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_11.inc"
+    green_forest_ginja_scene_assets_geometry_model_11_fields_0(green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays, NULL, NULL, green_forest_ginja_scene_assets_geometry_meshes_15)
+};
+
+char green_forest_miu64_green004_label_1[15] __attribute__((aligned(4))) = "miu64_green004";
+
+char green_forest_miu64_kage001_label_1[14] __attribute__((aligned(4))) = "miu64_kage001";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_12_names[4] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_12_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_12_names_fields_0(green_forest_miu128_green007_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_12_names_fields_1(green_forest_miu64_green002_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_12_names_fields_2(green_forest_miu64_green004_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_12_names_fields_3(green_forest_miu64_kage001_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_12 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_12.inc"
+    green_forest_ginja_scene_assets_texture_list_12_fields_0(green_forest_ginja_scene_assets_texture_list_12_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_1_components[85] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_2_components[85] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_3_components[129] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_12_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_12_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_16_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_16_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_16_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_16_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_16[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_16.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_16_fields_0(green_forest_ginja_scene_assets_geometry_meshes_16_1_materials, green_forest_ginja_scene_assets_geometry_meshes_16_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_16_fields_1(green_forest_ginja_scene_assets_geometry_meshes_16_2_materials, green_forest_ginja_scene_assets_geometry_meshes_16_2_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_17_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_17_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_17_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_17_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_17[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_17.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_17_fields_0(green_forest_ginja_scene_assets_geometry_meshes_17_1_materials, green_forest_ginja_scene_assets_geometry_meshes_17_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_17_fields_1(green_forest_ginja_scene_assets_geometry_meshes_17_2_materials, green_forest_ginja_scene_assets_geometry_meshes_17_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_12 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_12.inc"
+    green_forest_ginja_scene_assets_geometry_model_12_fields_0(green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_16, green_forest_ginja_scene_assets_geometry_meshes_17)
+};
+
+char green_forest_miu32_gf003_label_1[12] __attribute__((aligned(4))) = "miu32_gf003";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_13_names[4] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_13_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_13_names_fields_0(green_forest_miu128_green001_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_13_names_fields_1(green_forest_miu128_green009_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_13_names_fields_2(green_forest_miu32_gf003_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_13_names_fields_3(green_forest_miu64_green002_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_13 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_13.inc"
+    green_forest_ginja_scene_assets_texture_list_13_fields_0(green_forest_ginja_scene_assets_texture_list_13_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_1_components[124] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_2_components[124] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_3_components[173] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_13_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_13_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_18_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_18_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_18_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_18_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_18[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_18.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_18_fields_0(green_forest_ginja_scene_assets_geometry_meshes_18_1_materials, green_forest_ginja_scene_assets_geometry_meshes_18_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_18_fields_1(green_forest_ginja_scene_assets_geometry_meshes_18_2_materials, green_forest_ginja_scene_assets_geometry_meshes_18_2_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_19_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_19_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_19_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_19_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_19[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_19.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_19_fields_0(green_forest_ginja_scene_assets_geometry_meshes_19_1_materials, green_forest_ginja_scene_assets_geometry_meshes_19_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_19_fields_1(green_forest_ginja_scene_assets_geometry_meshes_19_2_materials, green_forest_ginja_scene_assets_geometry_meshes_19_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_13 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_13.inc"
+    green_forest_ginja_scene_assets_geometry_model_13_fields_0(green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_18, green_forest_ginja_scene_assets_geometry_meshes_19)
+};
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_14_names[3] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_14_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_14_names_fields_0(green_forest_miu128_green007_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_14_names_fields_1(green_forest_miu128_green009_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_14_names_fields_2(green_forest_miu64_green003_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_14 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_14.inc"
+    green_forest_ginja_scene_assets_texture_list_14_fields_0(green_forest_ginja_scene_assets_texture_list_14_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_1_components[89] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_2_components[89] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_3_components[123] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_14_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_14_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_20_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_20_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_20_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_20_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_20[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_20.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_20_fields_0(green_forest_ginja_scene_assets_geometry_meshes_20_1_materials, green_forest_ginja_scene_assets_geometry_meshes_20_1_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_21_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_21_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_21_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_21_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_21[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_21.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_21_fields_0(green_forest_ginja_scene_assets_geometry_meshes_21_1_materials, green_forest_ginja_scene_assets_geometry_meshes_21_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_21_fields_1(green_forest_ginja_scene_assets_geometry_meshes_21_2_materials, green_forest_ginja_scene_assets_geometry_meshes_21_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_14 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_14.inc"
+    green_forest_ginja_scene_assets_geometry_model_14_fields_0(green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_20, green_forest_ginja_scene_assets_geometry_meshes_21)
+};
+
+char green_forest_miu128_green008_label_1[16] __attribute__((aligned(4))) = "miu128_green008";
+
+char green_forest_miu32_gf004_label_1[12] __attribute__((aligned(4))) = "miu32_gf004";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_names[5] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_names.inc"
+    { green_forest_ginja_scene_assets_texture_names_fields_0(green_forest_miu128_green008_label_1) },
+    { green_forest_ginja_scene_assets_texture_names_fields_1(green_forest_miu128_green009_label_1) },
+    { green_forest_ginja_scene_assets_texture_names_fields_2(green_forest_miu32_gf004_label_1) },
+    { green_forest_ginja_scene_assets_texture_names_fields_3(green_forest_miu64_green003_label_1) },
+    { green_forest_ginja_scene_assets_texture_names_fields_4(green_forest_miu64_green006_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list.inc"
+    green_forest_ginja_scene_assets_texture_list_fields_0(green_forest_ginja_scene_assets_texture_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_1_components[123] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_2_components[123] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_3_components[171] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_15_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_15_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_22_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_22_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_2_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_22_3_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_3_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_22_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_22_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_2_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_22_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_3_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_22[3] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_22.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_22_fields_0(green_forest_ginja_scene_assets_geometry_meshes_22_1_materials, green_forest_ginja_scene_assets_geometry_meshes_22_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_22_fields_1(green_forest_ginja_scene_assets_geometry_meshes_22_2_materials, green_forest_ginja_scene_assets_geometry_meshes_22_2_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_22_fields_2(green_forest_ginja_scene_assets_geometry_meshes_22_3_materials, green_forest_ginja_scene_assets_geometry_meshes_22_3_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_23_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_1_materials
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_23_2_materials[1] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_2_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_23_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_1_display_list
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_23_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_2_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_23[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_23.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_23_fields_0(green_forest_ginja_scene_assets_geometry_meshes_23_1_materials, green_forest_ginja_scene_assets_geometry_meshes_23_1_display_list) },
+    { green_forest_ginja_scene_assets_geometry_meshes_23_fields_1(green_forest_ginja_scene_assets_geometry_meshes_23_2_materials, green_forest_ginja_scene_assets_geometry_meshes_23_2_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_15 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_15.inc"
+    green_forest_ginja_scene_assets_geometry_model_15_fields_0(green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_22, green_forest_ginja_scene_assets_geometry_meshes_23)
+};
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_15_names[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_15_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_15_names_fields_0(green_forest_miu128_green008_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_15_names_fields_1(green_forest_miu64_green003_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_15 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_15.inc"
+    green_forest_ginja_scene_assets_texture_list_15_fields_0(green_forest_ginja_scene_assets_texture_list_15_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_1_components[74] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_2_components[74] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_3_components[103] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_16_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_16_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_24_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_24_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_24_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_24_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_24[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_24.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_24_fields_0(green_forest_ginja_scene_assets_geometry_meshes_24_1_materials, green_forest_ginja_scene_assets_geometry_meshes_24_1_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_25_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_25_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_25_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_25_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_25[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_25.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_25_fields_0(green_forest_ginja_scene_assets_geometry_meshes_25_1_materials, green_forest_ginja_scene_assets_geometry_meshes_25_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_16 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_16.inc"
+    green_forest_ginja_scene_assets_geometry_model_16_fields_0(green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_24, green_forest_ginja_scene_assets_geometry_meshes_25)
+};
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_16_names[2] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_16_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_16_names_fields_0(green_forest_miu128_green007_label_1) },
+    { green_forest_ginja_scene_assets_texture_list_16_names_fields_1(green_forest_miu64_green003_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_16 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_16.inc"
+    green_forest_ginja_scene_assets_texture_list_16_fields_0(green_forest_ginja_scene_assets_texture_list_16_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_1_components[78] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_2_components[78] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_3_components[101] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_17_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_17_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_26_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_26_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_26_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_26_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_26[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_26.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_26_fields_0(green_forest_ginja_scene_assets_geometry_meshes_26_1_materials, green_forest_ginja_scene_assets_geometry_meshes_26_1_display_list) },
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_27_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_27_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_27_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_27_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_27[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_27.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_27_fields_0(green_forest_ginja_scene_assets_geometry_meshes_27_1_materials, green_forest_ginja_scene_assets_geometry_meshes_27_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_17 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_17.inc"
+    green_forest_ginja_scene_assets_geometry_model_17_fields_0(green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_26, green_forest_ginja_scene_assets_geometry_meshes_27)
+};
+
+char green_forest_jungle128_3_label_1[12] __attribute__((aligned(4))) = "jungle128_3";
+
+NJS_TEXNAME green_forest_ginja_scene_assets_texture_list_17_names[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_17_names.inc"
+    { green_forest_ginja_scene_assets_texture_list_17_names_fields_0(green_forest_jungle128_3_label_1) },
+};
+
+NJS_TEXLIST green_forest_ginja_scene_assets_texture_list_17 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_list_17.inc"
+    green_forest_ginja_scene_assets_texture_list_17_fields_0(green_forest_ginja_scene_assets_texture_list_17_names)
+};
+
+NJS_POINT3 green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_1_components[198] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_1_components
+};
+
+Uint32 green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_2_components[198] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_2_components
+};
+
+NJS_TEX green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_3_components[372] = {
+ASSET_green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_3_components
+};
+
+GJS_ARRAY green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays[4] = {
+#include "assets/stg03D/green/forest_ginja_scene_assets_geometry_model_18_vertex_arrays.inc"
+    forest_ginja_scene_assets_geometry_model_18_vertex_arrays_fields_0(green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_1_components, green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_2_components, green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL green_forest_ginja_scene_assets_geometry_meshes_28_1_materials[10] = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_28_1_materials
+};
+
+Uint8 green_forest_ginja_scene_assets_geometry_meshes_28_1_display_list[1632] __attribute__((aligned(32))) = {
+ASSET_green_forest_ginja_scene_assets_geometry_meshes_28_1_display_list
+};
+
+GJS_MESHSET green_forest_ginja_scene_assets_geometry_meshes_28[1] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_meshes_28.inc"
+    { green_forest_ginja_scene_assets_geometry_meshes_28_fields_0(green_forest_ginja_scene_assets_geometry_meshes_28_1_materials, green_forest_ginja_scene_assets_geometry_meshes_28_1_display_list) },
+};
+
+GJS_MODEL green_forest_ginja_scene_assets_geometry_model_18 = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_geometry_model_18.inc"
+    green_forest_ginja_scene_assets_geometry_model_18_fields_0(green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays, NULL, green_forest_ginja_scene_assets_geometry_meshes_28, NULL)
+};
+
+
+NJS_TEXLIST *green_forest_ginja_scene_assets_texture_lists[19] = {
+#include "assets/stg03D/green_forest_ginja_scene_assets_texture_lists.inc"
+    green_forest_ginja_scene_assets_texture_lists_fields_0(&green_forest_ginja_scene_assets_texture_list_1, &green_forest_ginja_scene_assets_texture_list_2, &green_forest_ginja_scene_assets_texture_list_3, &green_forest_ginja_scene_assets_texture_list_4, &green_forest_ginja_scene_assets_texture_list_5, &green_forest_ginja_scene_assets_texture_list_6, &green_forest_ginja_scene_assets_texture_list_7, &green_forest_ginja_scene_assets_texture_list_8, &green_forest_ginja_scene_assets_texture_list_9, &green_forest_ginja_scene_assets_texture_list_10, &green_forest_ginja_scene_assets_texture_list_12, &green_forest_ginja_scene_assets_texture_list_13, &green_forest_ginja_scene_assets_texture_list_14, &green_forest_ginja_scene_assets_texture_list, &green_forest_ginja_scene_assets_texture_list_15, &green_forest_ginja_scene_assets_texture_list_16, &green_forest_ginja_scene_assets_texture_list_11, &green_forest_ginja_scene_assets_texture_list_17),
+};
+
+GJS_MODEL *green_forest_ginja_scene_assets_ginja_model_table[18] = {
+    &green_forest_ginja_scene_assets_geometry_model_1, &green_forest_ginja_scene_assets_geometry_model_2, &green_forest_ginja_scene_assets_geometry_model_3, &green_forest_ginja_scene_assets_geometry_model_4,
+    &green_forest_ginja_scene_assets_geometry_model_5, &green_forest_ginja_scene_assets_geometry_model_6, &green_forest_ginja_scene_assets_geometry_model_7, &green_forest_ginja_scene_assets_geometry_model_8,
+    &green_forest_ginja_scene_assets_geometry_model_9, &green_forest_ginja_scene_assets_geometry_model_10, &green_forest_ginja_scene_assets_geometry_model_12, &green_forest_ginja_scene_assets_geometry_model_13,
+    &green_forest_ginja_scene_assets_geometry_model_14, &green_forest_ginja_scene_assets_geometry_model_15, &green_forest_ginja_scene_assets_geometry_model_16, &green_forest_ginja_scene_assets_geometry_model_17,
+    &green_forest_ginja_scene_assets_geometry_model_11, &green_forest_ginja_scene_assets_geometry_model_18,
+};

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_arena_lighting_and_center_lighting_values!.data:0xab9a8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:5",
+      "name": "ASSET_boss_last1_arena_lighting_and_center_lighting_values"
+    },
+    {
+      "symbol": "boss_last1_arena_lighting_and_center_parameters!.data:0xaba54",
+      "format": "asset:f32:1",
+      "name": "ASSET_boss_last1_arena_lighting_and_center_parameters"
+    },
+    {
+      "symbol": "boss_last1_arena_lighting_and_center_positions!.data:0xaba48",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_boss_last1_arena_lighting_and_center_positions"
+    }
+  ]
+}

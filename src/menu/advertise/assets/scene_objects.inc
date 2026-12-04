@@ -1,0 +1,5755 @@
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_479 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_479.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_479_fields_0(&advertise_multiplayer_menu_scene_and_motion_479_model, &advertise_multiplayer_menu_scene_and_motion_object_478, NULL)
+};
+
+CnkNormal1_NormalNinja28Stream advertise_multiplayer_menu_scene_and_motion_258_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_258_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_480_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_480_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_480_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_258_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_480 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_480.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_480_fields_0(&advertise_multiplayer_menu_scene_and_motion_480_model, &advertise_multiplayer_menu_scene_and_motion_object_479, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_481 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_481.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_481_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_480, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_482_model_polygons[404] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_482_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_482_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_482_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_482_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_482_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_482 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_482.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_482_fields_0(&advertise_multiplayer_menu_scene_and_motion_482_model, &advertise_multiplayer_menu_scene_and_motion_object_481, &advertise_multiplayer_menu_scene_and_motion_object_474)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_483 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_483.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_483_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_482, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_484_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_484_model_polygons
+};
+
+CnkNormal143_NormalNinja56Stream advertise_multiplayer_menu_scene_and_motion_260_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_260_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_484_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_484_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_484_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_260_vertices, advertise_multiplayer_menu_scene_and_motion_484_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_484 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_484.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_484_fields_0(&advertise_multiplayer_menu_scene_and_motion_484_model, &advertise_multiplayer_menu_scene_and_motion_object_483, NULL)
+};
+
+CnkNormalNinja23_NormalNinja33_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_261_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_261_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_485_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_485_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_485_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_261_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_485 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_485.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_485_fields_0(&advertise_multiplayer_menu_scene_and_motion_485_model, &advertise_multiplayer_menu_scene_and_motion_object_484, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_486 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_486.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_486_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_485, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_487 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_487
+};
+
+CnkNormalNinja13Stream advertise_multiplayer_menu_scene_and_motion_262_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_262_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_488_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_488_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_488_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_262_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_488 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_488.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_488_fields_0(&advertise_multiplayer_menu_scene_and_motion_488_model, &advertise_multiplayer_menu_scene_and_motion_object_487, NULL)
+};
+
+CnkNormalNinja7_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_263_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_263_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_489_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_489_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_489_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_263_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_489 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_489.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_489_fields_0(&advertise_multiplayer_menu_scene_and_motion_489_model, &advertise_multiplayer_menu_scene_and_motion_object_488, NULL)
+};
+
+CnkNormalNinja6_NormalNinja6_NormalNinja5Stream advertise_multiplayer_menu_scene_and_motion_264_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_264_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_490_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_490_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_490_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_264_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_490 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_490.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_490_fields_0(&advertise_multiplayer_menu_scene_and_motion_490_model, &advertise_multiplayer_menu_scene_and_motion_object_489, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_491 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_491.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_491_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_490, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_492 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_492
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_493_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_493_model_polygons
+};
+
+CnkNormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_265_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_265_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_493_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_493_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_493_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_265_vertices, advertise_multiplayer_menu_scene_and_motion_493_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_493 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_493.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_493_fields_0(&advertise_multiplayer_menu_scene_and_motion_493_model, &advertise_multiplayer_menu_scene_and_motion_object_492, NULL)
+};
+
+CnkNormal47_NormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_266_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_266_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_494_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_494_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_494_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_266_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_494 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_494.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_494_fields_0(&advertise_multiplayer_menu_scene_and_motion_494_model, &advertise_multiplayer_menu_scene_and_motion_object_493, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_495 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_495.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_495_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_494, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_496_model_polygons[670] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_496_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_496_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_496_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_496_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_496_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_496 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_496.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_496_fields_0(&advertise_multiplayer_menu_scene_and_motion_496_model, &advertise_multiplayer_menu_scene_and_motion_object_495, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_497 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_497.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_497_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_496, NULL)
+};
+
+CnkNormal9_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_268_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_268_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_498_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_498_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_498_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_268_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_498 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_498.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_498_fields_0(&advertise_multiplayer_menu_scene_and_motion_498_model, &advertise_multiplayer_menu_scene_and_motion_object_497, NULL)
+};
+
+CnkNormalNinja18_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_269_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_269_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_499_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_499_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_499_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_269_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_499 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_499.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_499_fields_0(&advertise_multiplayer_menu_scene_and_motion_499_model, &advertise_multiplayer_menu_scene_and_motion_object_498, NULL)
+};
+
+CnkNormalNinja6_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_270_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_270_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_500_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_500_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_500_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_270_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_500 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_500.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_500_fields_0(&advertise_multiplayer_menu_scene_and_motion_500_model, &advertise_multiplayer_menu_scene_and_motion_object_499, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_501 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_501.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_501_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_500, &advertise_multiplayer_menu_scene_and_motion_object_491)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_502 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_502
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_503_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_503_model_polygons
+};
+
+CnkNormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_271_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_271_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_503_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_503_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_503_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_271_vertices, advertise_multiplayer_menu_scene_and_motion_503_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_503 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_503.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_503_fields_0(&advertise_multiplayer_menu_scene_and_motion_503_model, &advertise_multiplayer_menu_scene_and_motion_object_502, NULL)
+};
+
+CnkNormal47_NormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_272_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_272_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_504_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_504_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_504_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_272_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_504 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_504.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_504_fields_0(&advertise_multiplayer_menu_scene_and_motion_504_model, &advertise_multiplayer_menu_scene_and_motion_object_503, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_505 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_505.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_505_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_504, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_506_model_polygons[670] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_506_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_506_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_506_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_506_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_506_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_506 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_506.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_506_fields_0(&advertise_multiplayer_menu_scene_and_motion_506_model, &advertise_multiplayer_menu_scene_and_motion_object_505, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_507 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_507.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_507_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_506, NULL)
+};
+
+CnkNormal9_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_274_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_274_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_508_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_508_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_508_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_274_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_508 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_508.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_508_fields_0(&advertise_multiplayer_menu_scene_and_motion_508_model, &advertise_multiplayer_menu_scene_and_motion_object_507, NULL)
+};
+
+CnkNormalNinja18_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_275_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_275_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_509_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_509_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_509_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_275_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_509 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_509.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_509_fields_0(&advertise_multiplayer_menu_scene_and_motion_509_model, &advertise_multiplayer_menu_scene_and_motion_object_508, NULL)
+};
+
+CnkNormalNinja6_NormalNinja9Stream advertise_multiplayer_menu_scene_and_motion_276_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_276_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_510_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_510_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_510_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_276_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_510 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_510.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_510_fields_0(&advertise_multiplayer_menu_scene_and_motion_510_model, &advertise_multiplayer_menu_scene_and_motion_object_509, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_511 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_511.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_511_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_510, &advertise_multiplayer_menu_scene_and_motion_object_501)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_512 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_512.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_512_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_511, NULL)
+};
+
+CnkNormalNinja73Stream advertise_multiplayer_menu_scene_and_motion_277_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_277_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_513_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_513_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_513_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_277_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_513 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_513.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_513_fields_0(&advertise_multiplayer_menu_scene_and_motion_513_model, &advertise_multiplayer_menu_scene_and_motion_object_512, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_514 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_514.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_514_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_513, &advertise_multiplayer_menu_scene_and_motion_object_486)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_515_model_polygons[14] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_515_model_polygons
+};
+
+CnkNormalStream4 advertise_multiplayer_menu_scene_and_motion_278_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_278_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_515_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_515_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_515_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_278_vertices, advertise_multiplayer_menu_scene_and_motion_515_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_515 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_515.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_515_fields_0(&advertise_multiplayer_menu_scene_and_motion_515_model, &advertise_multiplayer_menu_scene_and_motion_object_514, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_516_model_polygons[2506] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_516_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_516_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_516_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_516_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_516_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_516 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_516.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_516_fields_0(&advertise_multiplayer_menu_scene_and_motion_516_model, &advertise_multiplayer_menu_scene_and_motion_object_515, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_517 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_517.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_517_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_516, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_518_model_polygons[1286] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_518_model_polygons
+};
+
+CnkNormalStream163 advertise_multiplayer_menu_scene_and_motion_280_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_280_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_518_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_518_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_518_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_280_vertices, advertise_multiplayer_menu_scene_and_motion_518_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_518 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_518.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_518_fields_0(&advertise_multiplayer_menu_scene_and_motion_518_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_519 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_519.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_519_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_518, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_520 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_520.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_520_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_519, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_521_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_521_model_polygons
+};
+
+CnkNormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_281_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_281_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_521_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_521_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_521_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_281_vertices, advertise_multiplayer_menu_scene_and_motion_521_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_521 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_521.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_521_fields_0(&advertise_multiplayer_menu_scene_and_motion_521_model, &advertise_multiplayer_menu_scene_and_motion_object_520, NULL)
+};
+
+CnkNormalNinja18_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_282_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_282_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_522_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_522_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_522_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_282_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_522 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_522.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_522_fields_0(&advertise_multiplayer_menu_scene_and_motion_522_model, &advertise_multiplayer_menu_scene_and_motion_object_521, NULL)
+};
+
+CnkNormal1_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_283_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_283_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_523_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_523_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_523_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_283_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_523 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_523.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_523_fields_0(&advertise_multiplayer_menu_scene_and_motion_523_model, &advertise_multiplayer_menu_scene_and_motion_object_522, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_524 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_524.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_524_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_523, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_525_model_polygons[326] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_525_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_525_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_525_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_525_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_525_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_525 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_525.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_525_fields_0(&advertise_multiplayer_menu_scene_and_motion_525_model, &advertise_multiplayer_menu_scene_and_motion_object_524, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_526_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_526_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_285_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_285_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_526_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_526_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_526_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_285_vertices, advertise_multiplayer_menu_scene_and_motion_526_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_526 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_526.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_526_fields_0(&advertise_multiplayer_menu_scene_and_motion_526_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_527 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_527.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_527_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_526, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_528_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_528_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_286_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_286_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_528_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_528_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_528_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_286_vertices, advertise_multiplayer_menu_scene_and_motion_528_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_528 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_528.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_528_fields_0(&advertise_multiplayer_menu_scene_and_motion_528_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_529 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_529.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_529_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_528, &advertise_multiplayer_menu_scene_and_motion_object_527)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_530_model_polygons[3834] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_530_model_polygons
+};
+
+CnkNormalStream509 advertise_multiplayer_menu_scene_and_motion_287_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_287_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_530_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_530_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_530_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_287_vertices, advertise_multiplayer_menu_scene_and_motion_530_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_530 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_530.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_530_fields_0(&advertise_multiplayer_menu_scene_and_motion_530_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_531 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_531.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_531_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_530, &advertise_multiplayer_menu_scene_and_motion_object_529)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_532_model_polygons[1064] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_532_model_polygons
+};
+
+CnkNormalStream134 advertise_multiplayer_menu_scene_and_motion_288_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_288_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_532_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_532_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_532_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_288_vertices, advertise_multiplayer_menu_scene_and_motion_532_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_532 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_532.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_532_fields_0(&advertise_multiplayer_menu_scene_and_motion_532_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_533 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_533.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_533_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_532, &advertise_multiplayer_menu_scene_and_motion_object_531)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_534 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_534.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_534_fields_0(NULL, NULL, &advertise_multiplayer_menu_scene_and_motion_object_533)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_535 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_535.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_535_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_534, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_536 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_536.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_536_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_535, &advertise_multiplayer_menu_scene_and_motion_object_525)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_537_model_polygons[1288] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_537_model_polygons
+};
+
+CnkNormalStream163 advertise_multiplayer_menu_scene_and_motion_289_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_289_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_537_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_537_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_537_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_289_vertices, advertise_multiplayer_menu_scene_and_motion_537_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_537 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_537.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_537_fields_0(&advertise_multiplayer_menu_scene_and_motion_537_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_538 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_538.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_538_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_537, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_539 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_539.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_539_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_538, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_540_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_540_model_polygons
+};
+
+CnkNormal6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_290_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_290_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_540_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_540_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_540_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_290_vertices, advertise_multiplayer_menu_scene_and_motion_540_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_540 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_540.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_540_fields_0(&advertise_multiplayer_menu_scene_and_motion_540_model, &advertise_multiplayer_menu_scene_and_motion_object_539, NULL)
+};
+
+CnkNormalNinja12_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_291_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_291_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_541_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_541_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_541_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_291_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_541 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_541.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_541_fields_0(&advertise_multiplayer_menu_scene_and_motion_541_model, &advertise_multiplayer_menu_scene_and_motion_object_540, NULL)
+};
+
+CnkNormal1_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_292_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_292_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_542_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_542_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_542_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_292_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_542 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_542.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_542_fields_0(&advertise_multiplayer_menu_scene_and_motion_542_model, &advertise_multiplayer_menu_scene_and_motion_object_541, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_543 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_543.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_543_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_542, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_544_model_polygons[326] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_544_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_544_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_544_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_544_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_544_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_544 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_544.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_544_fields_0(&advertise_multiplayer_menu_scene_and_motion_544_model, &advertise_multiplayer_menu_scene_and_motion_object_543, &advertise_multiplayer_menu_scene_and_motion_object_536)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_545 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_545.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_545_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_544, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_546_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_546_model_polygons
+};
+
+CnkNormal71_NormalNinja41Stream advertise_multiplayer_menu_scene_and_motion_294_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_294_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_546_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_546_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_546_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_294_vertices, advertise_multiplayer_menu_scene_and_motion_546_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_546 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_546.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_546_fields_0(&advertise_multiplayer_menu_scene_and_motion_546_model, &advertise_multiplayer_menu_scene_and_motion_object_545, NULL)
+};
+
+CnkNormalNinja36_NormalNinja5_NormalNinja31Stream advertise_multiplayer_menu_scene_and_motion_295_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_295_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_547_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_547_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_547_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_295_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_547 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_547.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_547_fields_0(&advertise_multiplayer_menu_scene_and_motion_547_model, &advertise_multiplayer_menu_scene_and_motion_object_546, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_548 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_548.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_548_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_547, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_549 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_549
+};
+
+CnkNormalNinja7Stream advertise_multiplayer_menu_scene_and_motion_296_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_296_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_550_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_550_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_550_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_296_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_550 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_550.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_550_fields_0(&advertise_multiplayer_menu_scene_and_motion_550_model, &advertise_multiplayer_menu_scene_and_motion_object_549, NULL)
+};
+
+CnkNormalNinja7_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_297_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_297_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_551_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_551_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_551_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_297_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_551 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_551.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_551_fields_0(&advertise_multiplayer_menu_scene_and_motion_551_model, &advertise_multiplayer_menu_scene_and_motion_object_550, NULL)
+};
+
+CnkNormalNinja6_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_298_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_298_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_552_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_552_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_552_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_298_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_552 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_552.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_552_fields_0(&advertise_multiplayer_menu_scene_and_motion_552_model, &advertise_multiplayer_menu_scene_and_motion_object_551, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_553 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_553.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_553_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_552, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_554 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_554
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_555_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_555_model_polygons
+};
+
+CnkNormal1_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_299_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_299_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_555_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_555_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_555_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_299_vertices, advertise_multiplayer_menu_scene_and_motion_555_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_555 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_555.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_555_fields_0(&advertise_multiplayer_menu_scene_and_motion_555_model, &advertise_multiplayer_menu_scene_and_motion_object_554, NULL)
+};
+
+CnkNormal43_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_300_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_300_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_556_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_556_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_556_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_300_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_556 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_556.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_556_fields_0(&advertise_multiplayer_menu_scene_and_motion_556_model, &advertise_multiplayer_menu_scene_and_motion_object_555, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_557 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_557.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_557_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_556, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_558_model_polygons[620] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_558_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_558_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_558_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_558_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_558_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_558 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_558.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_558_fields_0(&advertise_multiplayer_menu_scene_and_motion_558_model, &advertise_multiplayer_menu_scene_and_motion_object_557, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_559 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_559.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_559_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_558, NULL)
+};
+
+CnkNormal6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_302_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_302_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_560_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_560_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_560_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_302_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_560 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_560.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_560_fields_0(&advertise_multiplayer_menu_scene_and_motion_560_model, &advertise_multiplayer_menu_scene_and_motion_object_559, NULL)
+};
+
+CnkNormalNinja12_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_303_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_303_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_561_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_561_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_561_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_303_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_561 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_561.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_561_fields_0(&advertise_multiplayer_menu_scene_and_motion_561_model, &advertise_multiplayer_menu_scene_and_motion_object_560, NULL)
+};
+
+CnkNormalNinja6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_304_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_304_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_562_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_562_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_562_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_304_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_562 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_562.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_562_fields_0(&advertise_multiplayer_menu_scene_and_motion_562_model, &advertise_multiplayer_menu_scene_and_motion_object_561, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_563 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_563.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_563_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_562, &advertise_multiplayer_menu_scene_and_motion_object_553)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_564 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_564
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_565_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_565_model_polygons
+};
+
+CnkNormal1_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_305_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_305_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_565_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_565_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_565_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_305_vertices, advertise_multiplayer_menu_scene_and_motion_565_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_565 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_565.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_565_fields_0(&advertise_multiplayer_menu_scene_and_motion_565_model, &advertise_multiplayer_menu_scene_and_motion_object_564, NULL)
+};
+
+CnkNormal43_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_306_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_306_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_566_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_566_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_566_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_306_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_566 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_566.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_566_fields_0(&advertise_multiplayer_menu_scene_and_motion_566_model, &advertise_multiplayer_menu_scene_and_motion_object_565, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_567 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_567.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_567_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_566, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_568_model_polygons[648] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_568_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_568_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_568_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_568_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_568_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_568 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_568.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_568_fields_0(&advertise_multiplayer_menu_scene_and_motion_568_model, &advertise_multiplayer_menu_scene_and_motion_object_567, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_569 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_569.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_569_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_568, NULL)
+};
+
+CnkNormal6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_308_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_308_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_570_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_570_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_570_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_308_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_570 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_570.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_570_fields_0(&advertise_multiplayer_menu_scene_and_motion_570_model, &advertise_multiplayer_menu_scene_and_motion_object_569, NULL)
+};
+
+CnkNormalNinja12_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_309_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_309_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_571_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_571_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_571_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_309_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_571 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_571.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_571_fields_0(&advertise_multiplayer_menu_scene_and_motion_571_model, &advertise_multiplayer_menu_scene_and_motion_object_570, NULL)
+};
+
+CnkNormalNinja6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_310_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_310_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_572_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_572_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_572_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_310_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_572 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_572.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_572_fields_0(&advertise_multiplayer_menu_scene_and_motion_572_model, &advertise_multiplayer_menu_scene_and_motion_object_571, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_573 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_573.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_573_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_572, &advertise_multiplayer_menu_scene_and_motion_object_563)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_574 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_574.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_574_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_573, NULL)
+};
+
+CnkNormal2_NormalNinja66Stream advertise_multiplayer_menu_scene_and_motion_311_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_311_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_575_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_575_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_575_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_311_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_575 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_575.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_575_fields_0(&advertise_multiplayer_menu_scene_and_motion_575_model, &advertise_multiplayer_menu_scene_and_motion_object_574, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_576 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_576.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_576_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_575, &advertise_multiplayer_menu_scene_and_motion_object_548)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_577_model_polygons[16] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_577_model_polygons
+};
+
+CnkNormalStream4 advertise_multiplayer_menu_scene_and_motion_312_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_312_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_577_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_577_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_577_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_312_vertices, advertise_multiplayer_menu_scene_and_motion_577_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_577 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_577.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_577_fields_0(&advertise_multiplayer_menu_scene_and_motion_577_model, &advertise_multiplayer_menu_scene_and_motion_object_576, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_578_model_polygons[1854] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_578_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_578_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_578_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_578_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_578_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_578 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_578.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_578_fields_0(&advertise_multiplayer_menu_scene_and_motion_578_model, &advertise_multiplayer_menu_scene_and_motion_object_577, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_579 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_579.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_579_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_578, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_580_model_polygons[1438] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_580_model_polygons
+};
+
+CnkNormalStream174 advertise_multiplayer_menu_scene_and_motion_314_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_314_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_580_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_580_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_580_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_314_vertices, advertise_multiplayer_menu_scene_and_motion_580_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_580 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_580.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_580_fields_0(&advertise_multiplayer_menu_scene_and_motion_580_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_581 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_581.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_581_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_580, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_582 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_582.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_582_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_581, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_583_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_583_model_polygons
+};
+
+CnkNormalNinja30Stream advertise_multiplayer_menu_scene_and_motion_315_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_315_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_583_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_583_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_583_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_315_vertices, advertise_multiplayer_menu_scene_and_motion_583_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_583 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_583.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_583_fields_0(&advertise_multiplayer_menu_scene_and_motion_583_model, &advertise_multiplayer_menu_scene_and_motion_object_582, NULL)
+};
+
+CnkNormalNinja30_NormalNinja28Stream advertise_multiplayer_menu_scene_and_motion_316_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_316_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_584_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_584_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_584_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_316_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_584 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_584.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_584_fields_0(&advertise_multiplayer_menu_scene_and_motion_584_model, &advertise_multiplayer_menu_scene_and_motion_object_583, NULL)
+};
+
+CnkNormal1_NormalNinja28Stream advertise_multiplayer_menu_scene_and_motion_317_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_317_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_585_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_585_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_585_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_317_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_585 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_585.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_585_fields_0(&advertise_multiplayer_menu_scene_and_motion_585_model, &advertise_multiplayer_menu_scene_and_motion_object_584, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_586 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_586.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_586_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_585, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_587_model_polygons[206] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_587_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_587_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_587_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_587_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_587_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_587 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_587.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_587_fields_0(&advertise_multiplayer_menu_scene_and_motion_587_model, &advertise_multiplayer_menu_scene_and_motion_object_586, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_588_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_588_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_319_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_319_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_588_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_588_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_588_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_319_vertices, advertise_multiplayer_menu_scene_and_motion_588_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_588 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_588.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_588_fields_0(&advertise_multiplayer_menu_scene_and_motion_588_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_589 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_589.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_589_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_588, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_590_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_590_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_320_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_320_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_590_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_590_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_590_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_320_vertices, advertise_multiplayer_menu_scene_and_motion_590_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_590 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_590.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_590_fields_0(&advertise_multiplayer_menu_scene_and_motion_590_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_591 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_591.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_591_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_590, &advertise_multiplayer_menu_scene_and_motion_object_589)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_592_model_polygons[2902] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_592_model_polygons
+};
+
+CnkNormalStream803 advertise_multiplayer_menu_scene_and_motion_321_vertices = {
+#include "assets/advertiseD/multiplayer_scene_motion/lbl_91_data_1735F8.inc"
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_592_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_592_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_592_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_321_vertices, advertise_multiplayer_menu_scene_and_motion_592_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_592 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_592.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_592_fields_0(&advertise_multiplayer_menu_scene_and_motion_592_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_593 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_593.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_593_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_592, &advertise_multiplayer_menu_scene_and_motion_object_591)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_594_model_polygons[1064] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_594_model_polygons
+};
+
+CnkNormalStream134 advertise_multiplayer_menu_scene_and_motion_322_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_322_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_594_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_594_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_594_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_322_vertices, advertise_multiplayer_menu_scene_and_motion_594_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_594 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_594.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_594_fields_0(&advertise_multiplayer_menu_scene_and_motion_594_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_595 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_595.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_595_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_594, &advertise_multiplayer_menu_scene_and_motion_object_593)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_596 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_596.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_596_fields_0(NULL, NULL, &advertise_multiplayer_menu_scene_and_motion_object_595)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_597 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_597.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_597_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_596, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_598 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_598.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_598_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_597, &advertise_multiplayer_menu_scene_and_motion_object_587)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_599_model_polygons[1424] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_599_model_polygons
+};
+
+CnkNormalStream174 advertise_multiplayer_menu_scene_and_motion_323_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_323_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_599_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_599_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_599_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_323_vertices, advertise_multiplayer_menu_scene_and_motion_599_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_599 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_599.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_599_fields_0(&advertise_multiplayer_menu_scene_and_motion_599_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_600 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_600.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_600_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_599, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_601 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_601.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_601_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_600, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_602_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_602_model_polygons
+};
+
+CnkNormalNinja30Stream advertise_multiplayer_menu_scene_and_motion_324_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_324_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_602_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_602_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_602_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_324_vertices, advertise_multiplayer_menu_scene_and_motion_602_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_602 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_602.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_602_fields_0(&advertise_multiplayer_menu_scene_and_motion_602_model, &advertise_multiplayer_menu_scene_and_motion_object_601, NULL)
+};
+
+CnkNormalNinja30_NormalNinja28Stream advertise_multiplayer_menu_scene_and_motion_325_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_325_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_603_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_603_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_603_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_325_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_603 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_603.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_603_fields_0(&advertise_multiplayer_menu_scene_and_motion_603_model, &advertise_multiplayer_menu_scene_and_motion_object_602, NULL)
+};
+
+CnkNormal1_NormalNinja28Stream advertise_multiplayer_menu_scene_and_motion_326_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_326_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_604_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_604_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_604_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_326_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_604 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_604.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_604_fields_0(&advertise_multiplayer_menu_scene_and_motion_604_model, &advertise_multiplayer_menu_scene_and_motion_object_603, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_605 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_605.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_605_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_604, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_606_model_polygons[206] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_606_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_606_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_606_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_606_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_606_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_606 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_606.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_606_fields_0(&advertise_multiplayer_menu_scene_and_motion_606_model, &advertise_multiplayer_menu_scene_and_motion_object_605, &advertise_multiplayer_menu_scene_and_motion_object_598)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_607 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_607.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_607_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_606, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_608_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_608_model_polygons
+};
+
+CnkNormal143_NormalNinja56Stream advertise_multiplayer_menu_scene_and_motion_328_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_328_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_608_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_608_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_608_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_328_vertices, advertise_multiplayer_menu_scene_and_motion_608_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_608 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_608.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_608_fields_0(&advertise_multiplayer_menu_scene_and_motion_608_model, &advertise_multiplayer_menu_scene_and_motion_object_607, NULL)
+};
+
+CnkNormalNinja23_NormalNinja33_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_329_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_329_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_609_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_609_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_609_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_329_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_609 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_609.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_609_fields_0(&advertise_multiplayer_menu_scene_and_motion_609_model, &advertise_multiplayer_menu_scene_and_motion_object_608, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_610 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_610.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_610_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_609, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_611 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_611
+};
+
+CnkNormalNinja13Stream advertise_multiplayer_menu_scene_and_motion_330_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_330_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_612_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_612_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_612_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_330_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_612 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_612.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_612_fields_0(&advertise_multiplayer_menu_scene_and_motion_612_model, &advertise_multiplayer_menu_scene_and_motion_object_611, NULL)
+};
+
+CnkNormalNinja7_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_331_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_331_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_613_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_613_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_613_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_331_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_613 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_613.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_613_fields_0(&advertise_multiplayer_menu_scene_and_motion_613_model, &advertise_multiplayer_menu_scene_and_motion_object_612, NULL)
+};
+
+CnkNormalNinja6_NormalNinja6_NormalNinja5Stream advertise_multiplayer_menu_scene_and_motion_332_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_332_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_614_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_614_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_614_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_332_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_614 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_614.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_614_fields_0(&advertise_multiplayer_menu_scene_and_motion_614_model, &advertise_multiplayer_menu_scene_and_motion_object_613, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_615 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_615.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_615_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_614, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_616 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_616
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_617_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_617_model_polygons
+};
+
+CnkNormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_333_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_333_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_617_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_617_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_617_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_333_vertices, advertise_multiplayer_menu_scene_and_motion_617_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_617 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_617.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_617_fields_0(&advertise_multiplayer_menu_scene_and_motion_617_model, &advertise_multiplayer_menu_scene_and_motion_object_616, NULL)
+};
+
+CnkNormal47_NormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_334_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_334_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_618_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_618_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_618_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_334_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_618 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_618.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_618_fields_0(&advertise_multiplayer_menu_scene_and_motion_618_model, &advertise_multiplayer_menu_scene_and_motion_object_617, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_619 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_619.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_619_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_618, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_620_model_polygons[678] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_620_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_620_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_620_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_620_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_620_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_620 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_620.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_620_fields_0(&advertise_multiplayer_menu_scene_and_motion_620_model, &advertise_multiplayer_menu_scene_and_motion_object_619, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_621 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_621.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_621_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_620, NULL)
+};
+
+CnkNormal9_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_336_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_336_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_622_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_622_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_622_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_336_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_622 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_622.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_622_fields_0(&advertise_multiplayer_menu_scene_and_motion_622_model, &advertise_multiplayer_menu_scene_and_motion_object_621, NULL)
+};
+
+CnkNormalNinja18_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_337_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_337_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_623_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_623_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_623_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_337_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_623 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_623.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_623_fields_0(&advertise_multiplayer_menu_scene_and_motion_623_model, &advertise_multiplayer_menu_scene_and_motion_object_622, NULL)
+};
+
+CnkNormalNinja6_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_338_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_338_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_624_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_624_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_624_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_338_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_624 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_624.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_624_fields_0(&advertise_multiplayer_menu_scene_and_motion_624_model, &advertise_multiplayer_menu_scene_and_motion_object_623, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_625 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_625.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_625_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_624, &advertise_multiplayer_menu_scene_and_motion_object_615)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_626 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_626
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_627_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_627_model_polygons
+};
+
+CnkNormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_339_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_339_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_627_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_627_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_627_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_339_vertices, advertise_multiplayer_menu_scene_and_motion_627_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_627 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_627.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_627_fields_0(&advertise_multiplayer_menu_scene_and_motion_627_model, &advertise_multiplayer_menu_scene_and_motion_object_626, NULL)
+};
+
+CnkNormal47_NormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_340_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_340_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_628_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_628_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_628_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_340_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_628 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_628.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_628_fields_0(&advertise_multiplayer_menu_scene_and_motion_628_model, &advertise_multiplayer_menu_scene_and_motion_object_627, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_629 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_629.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_629_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_628, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_630_model_polygons[678] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_630_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_630_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_630_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_630_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_630_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_630 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_630.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_630_fields_0(&advertise_multiplayer_menu_scene_and_motion_630_model, &advertise_multiplayer_menu_scene_and_motion_object_629, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_631 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_631.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_631_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_630, NULL)
+};
+
+CnkNormal9_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_342_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_342_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_632_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_632_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_632_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_342_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_632 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_632.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_632_fields_0(&advertise_multiplayer_menu_scene_and_motion_632_model, &advertise_multiplayer_menu_scene_and_motion_object_631, NULL)
+};
+
+CnkNormalNinja18_NormalNinja6Stream advertise_multiplayer_menu_scene_and_motion_343_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_343_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_633_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_633_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_633_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_343_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_633 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_633.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_633_fields_0(&advertise_multiplayer_menu_scene_and_motion_633_model, &advertise_multiplayer_menu_scene_and_motion_object_632, NULL)
+};
+
+CnkNormalNinja6_NormalNinja9Stream advertise_multiplayer_menu_scene_and_motion_344_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_344_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_634_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_634_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_634_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_344_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_634 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_634.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_634_fields_0(&advertise_multiplayer_menu_scene_and_motion_634_model, &advertise_multiplayer_menu_scene_and_motion_object_633, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_635 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_635.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_635_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_634, &advertise_multiplayer_menu_scene_and_motion_object_625)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_636 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_636.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_636_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_635, NULL)
+};
+
+CnkNormalNinja73Stream advertise_multiplayer_menu_scene_and_motion_345_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_345_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_637_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_637_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_637_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_345_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_637 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_637.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_637_fields_0(&advertise_multiplayer_menu_scene_and_motion_637_model, &advertise_multiplayer_menu_scene_and_motion_object_636, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_638 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_638.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_638_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_637, &advertise_multiplayer_menu_scene_and_motion_object_610)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_639_model_polygons[16] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_639_model_polygons
+};
+
+CnkNormalStream4 advertise_multiplayer_menu_scene_and_motion_346_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_346_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_639_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_639_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_639_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_346_vertices, advertise_multiplayer_menu_scene_and_motion_639_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_639 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_639.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_639_fields_0(&advertise_multiplayer_menu_scene_and_motion_639_model, &advertise_multiplayer_menu_scene_and_motion_object_638, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_640_model_polygons[900] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_640_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_640_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_640_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_640_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_640_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_640 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_640.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_640_fields_0(&advertise_multiplayer_menu_scene_and_motion_640_model, &advertise_multiplayer_menu_scene_and_motion_object_639, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_641 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_641.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_641_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_640, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_642_model_polygons[1286] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_642_model_polygons
+};
+
+CnkNormalStream163 advertise_multiplayer_menu_scene_and_motion_348_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_348_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_642_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_642_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_642_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_348_vertices, advertise_multiplayer_menu_scene_and_motion_642_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_642 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_642.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_642_fields_0(&advertise_multiplayer_menu_scene_and_motion_642_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_643 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_643.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_643_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_642, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_644 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_644.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_644_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_643, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_645_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_645_model_polygons
+};
+
+CnkNormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_349_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_349_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_645_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_645_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_645_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_349_vertices, advertise_multiplayer_menu_scene_and_motion_645_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_645 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_645.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_645_fields_0(&advertise_multiplayer_menu_scene_and_motion_645_model, &advertise_multiplayer_menu_scene_and_motion_object_644, NULL)
+};
+
+CnkNormalNinja18_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_350_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_350_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_646_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_646_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_646_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_350_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_646 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_646.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_646_fields_0(&advertise_multiplayer_menu_scene_and_motion_646_model, &advertise_multiplayer_menu_scene_and_motion_object_645, NULL)
+};
+
+CnkNormal1_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_351_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_351_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_647_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_647_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_647_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_351_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_647 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_647.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_647_fields_0(&advertise_multiplayer_menu_scene_and_motion_647_model, &advertise_multiplayer_menu_scene_and_motion_object_646, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_648 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_648.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_648_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_647, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_649_model_polygons[326] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_649_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_649_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_649_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_649_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_649_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_649 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_649.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_649_fields_0(&advertise_multiplayer_menu_scene_and_motion_649_model, &advertise_multiplayer_menu_scene_and_motion_object_648, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_650_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_650_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_353_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_353_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_650_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_650_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_650_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_353_vertices, advertise_multiplayer_menu_scene_and_motion_650_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_650 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_650.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_650_fields_0(&advertise_multiplayer_menu_scene_and_motion_650_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_651 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_651.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_651_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_650, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_652_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_652_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_354_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_354_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_652_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_652_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_652_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_354_vertices, advertise_multiplayer_menu_scene_and_motion_652_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_652 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_652.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_652_fields_0(&advertise_multiplayer_menu_scene_and_motion_652_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_653 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_653.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_653_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_652, &advertise_multiplayer_menu_scene_and_motion_object_651)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_654_model_polygons[1636] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_654_model_polygons
+};
+
+CnkNormalStream574 advertise_multiplayer_menu_scene_and_motion_355_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_355_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_654_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_654_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_654_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_355_vertices, advertise_multiplayer_menu_scene_and_motion_654_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_654 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_654.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_654_fields_0(&advertise_multiplayer_menu_scene_and_motion_654_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_655 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_655.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_655_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_654, &advertise_multiplayer_menu_scene_and_motion_object_653)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_656_model_polygons[1064] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_656_model_polygons
+};
+
+CnkNormalStream134 advertise_multiplayer_menu_scene_and_motion_356_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_356_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_656_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_656_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_656_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_356_vertices, advertise_multiplayer_menu_scene_and_motion_656_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_656 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_656.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_656_fields_0(&advertise_multiplayer_menu_scene_and_motion_656_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_657 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_657.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_657_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_656, &advertise_multiplayer_menu_scene_and_motion_object_655)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_658 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_658.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_658_fields_0(NULL, NULL, &advertise_multiplayer_menu_scene_and_motion_object_657)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_659 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_659.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_659_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_658, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_660 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_660.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_660_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_659, &advertise_multiplayer_menu_scene_and_motion_object_649)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_661_model_polygons[1288] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_661_model_polygons
+};
+
+CnkNormalStream163 advertise_multiplayer_menu_scene_and_motion_357_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_357_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_661_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_661_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_661_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_357_vertices, advertise_multiplayer_menu_scene_and_motion_661_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_661 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_661.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_661_fields_0(&advertise_multiplayer_menu_scene_and_motion_661_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_662 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_662.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_662_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_661, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_663 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_663.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_663_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_662, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_664_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_664_model_polygons
+};
+
+CnkNormal6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_358_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_358_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_664_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_664_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_664_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_358_vertices, advertise_multiplayer_menu_scene_and_motion_664_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_664 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_664.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_664_fields_0(&advertise_multiplayer_menu_scene_and_motion_664_model, &advertise_multiplayer_menu_scene_and_motion_object_663, NULL)
+};
+
+CnkNormalNinja12_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_359_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_359_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_665_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_665_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_665_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_359_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_665 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_665.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_665_fields_0(&advertise_multiplayer_menu_scene_and_motion_665_model, &advertise_multiplayer_menu_scene_and_motion_object_664, NULL)
+};
+
+CnkNormal1_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_360_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_360_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_666_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_666_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_666_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_360_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_666 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_666.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_666_fields_0(&advertise_multiplayer_menu_scene_and_motion_666_model, &advertise_multiplayer_menu_scene_and_motion_object_665, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_667 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_667.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_667_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_666, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_668_model_polygons[326] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_668_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_668_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_668_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_668_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_668_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_668 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_668.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_668_fields_0(&advertise_multiplayer_menu_scene_and_motion_668_model, &advertise_multiplayer_menu_scene_and_motion_object_667, &advertise_multiplayer_menu_scene_and_motion_object_660)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_669 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_669.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_669_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_668, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_670_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_670_model_polygons
+};
+
+CnkNormal2_NormalNinja134Stream advertise_multiplayer_menu_scene_and_motion_362_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_362_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_670_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_670_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_670_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_362_vertices, advertise_multiplayer_menu_scene_and_motion_670_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_670 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_670.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_670_fields_0(&advertise_multiplayer_menu_scene_and_motion_670_model, &advertise_multiplayer_menu_scene_and_motion_object_669, NULL)
+};
+
+CnkNormalNinja112_NormalNinja22_NormalNinja49Stream advertise_multiplayer_menu_scene_and_motion_363_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_363_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_671_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_671_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_671_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_363_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_671 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_671.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_671_fields_0(&advertise_multiplayer_menu_scene_and_motion_671_model, &advertise_multiplayer_menu_scene_and_motion_object_670, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_672 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_672.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_672_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_671, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_673 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_673
+};
+
+CnkNormalNinja9Stream advertise_multiplayer_menu_scene_and_motion_364_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_364_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_674_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_674_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_674_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_364_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_674 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_674.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_674_fields_0(&advertise_multiplayer_menu_scene_and_motion_674_model, &advertise_multiplayer_menu_scene_and_motion_object_673, NULL)
+};
+
+CnkNormalNinja9_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_365_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_365_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_675_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_675_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_675_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_365_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_675 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_675.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_675_fields_0(&advertise_multiplayer_menu_scene_and_motion_675_model, &advertise_multiplayer_menu_scene_and_motion_object_674, NULL)
+};
+
+CnkNormalNinja8_NormalNinja3Stream advertise_multiplayer_menu_scene_and_motion_366_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_366_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_676_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_676_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_676_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_366_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_676 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_676.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_676_fields_0(&advertise_multiplayer_menu_scene_and_motion_676_model, &advertise_multiplayer_menu_scene_and_motion_object_675, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_677 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_677.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_677_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_676, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_678 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_678
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_679_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_679_model_polygons
+};
+
+CnkNormal1_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_367_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_367_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_679_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_679_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_679_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_367_vertices, advertise_multiplayer_menu_scene_and_motion_679_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_679 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_679.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_679_fields_0(&advertise_multiplayer_menu_scene_and_motion_679_model, &advertise_multiplayer_menu_scene_and_motion_object_678, NULL)
+};
+
+CnkNormal43_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_368_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_368_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_680_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_680_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_680_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_368_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_680 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_680.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_680_fields_0(&advertise_multiplayer_menu_scene_and_motion_680_model, &advertise_multiplayer_menu_scene_and_motion_object_679, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_681 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_681.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_681_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_680, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_682_model_polygons[620] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_682_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_682_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_682_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_682_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_682_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_682 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_682.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_682_fields_0(&advertise_multiplayer_menu_scene_and_motion_682_model, &advertise_multiplayer_menu_scene_and_motion_object_681, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_683 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_683.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_683_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_682, NULL)
+};
+
+CnkNormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_370_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_370_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_684_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_684_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_684_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_370_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_684 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_684.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_684_fields_0(&advertise_multiplayer_menu_scene_and_motion_684_model, &advertise_multiplayer_menu_scene_and_motion_object_683, NULL)
+};
+
+CnkNormalNinja16_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_371_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_371_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_685_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_685_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_685_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_371_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_685 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_685.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_685_fields_0(&advertise_multiplayer_menu_scene_and_motion_685_model, &advertise_multiplayer_menu_scene_and_motion_object_684, NULL)
+};
+
+CnkNormalNinja8_NormalNinja23Stream advertise_multiplayer_menu_scene_and_motion_372_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_372_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_686_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_686_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_686_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_372_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_686 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_686.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_686_fields_0(&advertise_multiplayer_menu_scene_and_motion_686_model, &advertise_multiplayer_menu_scene_and_motion_object_685, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_687 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_687.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_687_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_686, &advertise_multiplayer_menu_scene_and_motion_object_677)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_688 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_688
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_689_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_689_model_polygons
+};
+
+CnkNormal1_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_373_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_373_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_689_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_689_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_689_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_373_vertices, advertise_multiplayer_menu_scene_and_motion_689_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_689 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_689.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_689_fields_0(&advertise_multiplayer_menu_scene_and_motion_689_model, &advertise_multiplayer_menu_scene_and_motion_object_688, NULL)
+};
+
+CnkNormal43_NormalNinja32Stream advertise_multiplayer_menu_scene_and_motion_374_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_374_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_690_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_690_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_690_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_374_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_690 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_690.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_690_fields_0(&advertise_multiplayer_menu_scene_and_motion_690_model, &advertise_multiplayer_menu_scene_and_motion_object_689, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_691 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_691.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_691_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_690, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_692_model_polygons[648] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_692_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_692_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_692_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_692_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_692_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_692 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_692.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_692_fields_0(&advertise_multiplayer_menu_scene_and_motion_692_model, &advertise_multiplayer_menu_scene_and_motion_object_691, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_693 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_693.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_693_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_692, NULL)
+};
+
+CnkNormalNinja16_NormalNinja16Stream advertise_multiplayer_menu_scene_and_motion_376_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_376_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_694_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_694_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_694_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_376_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_694 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_694.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_694_fields_0(&advertise_multiplayer_menu_scene_and_motion_694_model, &advertise_multiplayer_menu_scene_and_motion_object_693, NULL)
+};
+
+CnkNormalNinja16_NormalNinja9Stream advertise_multiplayer_menu_scene_and_motion_377_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_377_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_695_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_695_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_695_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_377_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_695 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_695.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_695_fields_0(&advertise_multiplayer_menu_scene_and_motion_695_model, &advertise_multiplayer_menu_scene_and_motion_object_694, NULL)
+};
+
+CnkNormalNinja11_NormalNinja4_NormalNinja15Stream advertise_multiplayer_menu_scene_and_motion_378_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_378_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_696_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_696_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_696_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_378_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_696 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_696.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_696_fields_0(&advertise_multiplayer_menu_scene_and_motion_696_model, &advertise_multiplayer_menu_scene_and_motion_object_695, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_697 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_697.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_697_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_696, &advertise_multiplayer_menu_scene_and_motion_object_687)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_698 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_698.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_698_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_697, NULL)
+};
+
+CnkNormal12_NormalNinja110Stream advertise_multiplayer_menu_scene_and_motion_379_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_379_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_699_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_699_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_699_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_379_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_699 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_699.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_699_fields_0(&advertise_multiplayer_menu_scene_and_motion_699_model, &advertise_multiplayer_menu_scene_and_motion_object_698, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_700 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_700.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_700_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_699, &advertise_multiplayer_menu_scene_and_motion_object_672)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_701_model_polygons[16] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_701_model_polygons
+};
+
+CnkNormalStream4 advertise_multiplayer_menu_scene_and_motion_380_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_380_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_701_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_701_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_701_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_380_vertices, advertise_multiplayer_menu_scene_and_motion_701_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_701 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_701.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_701_fields_0(&advertise_multiplayer_menu_scene_and_motion_701_model, &advertise_multiplayer_menu_scene_and_motion_object_700, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_702_model_polygons[1062] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_702_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_702_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_702_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_702_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_702_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_702 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_702.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_702_fields_0(&advertise_multiplayer_menu_scene_and_motion_702_model, &advertise_multiplayer_menu_scene_and_motion_object_701, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_703 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_703.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_703_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_702, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_704_model_polygons[884] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_704_model_polygons
+};
+
+CnkNormalStream75 advertise_multiplayer_menu_scene_and_motion_382_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_382_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_704_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_704_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_704_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_382_vertices, advertise_multiplayer_menu_scene_and_motion_704_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_704 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_704.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_704_fields_0(&advertise_multiplayer_menu_scene_and_motion_704_model, NULL, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_705_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_705_model_polygons
+};
+
+CnkNormalNinja40Stream advertise_multiplayer_menu_scene_and_motion_383_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_383_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_705_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_705_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_705_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_383_vertices, advertise_multiplayer_menu_scene_and_motion_705_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_705 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_705.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_705_fields_0(&advertise_multiplayer_menu_scene_and_motion_705_model, &advertise_multiplayer_menu_scene_and_motion_object_704, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_706 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_706.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_706_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_705, NULL)
+};
+
+CnkNormalNinja40_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_384_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_384_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_707_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_707_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_707_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_384_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_707 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_707.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_707_fields_0(&advertise_multiplayer_menu_scene_and_motion_707_model, &advertise_multiplayer_menu_scene_and_motion_object_706, NULL)
+};
+
+CnkNormalNinja6_NormalNinja6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_385_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_385_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_708_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_708_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_708_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_385_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_708 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_708.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_708_fields_0(&advertise_multiplayer_menu_scene_and_motion_708_model, &advertise_multiplayer_menu_scene_and_motion_object_707, NULL)
+};
+
+CnkNormal7_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_386_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_386_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_709_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_709_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_709_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_386_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_709 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_709.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_709_fields_0(&advertise_multiplayer_menu_scene_and_motion_709_model, &advertise_multiplayer_menu_scene_and_motion_object_708, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_710 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_710.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_710_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_709, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_711_model_polygons[394] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_711_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_711_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_711_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_711_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_711_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_711 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_711.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_711_fields_0(&advertise_multiplayer_menu_scene_and_motion_711_model, &advertise_multiplayer_menu_scene_and_motion_object_710, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_712_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_712_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_388_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_388_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_712_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_712_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_712_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_388_vertices, advertise_multiplayer_menu_scene_and_motion_712_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_712 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_712.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_712_fields_0(&advertise_multiplayer_menu_scene_and_motion_712_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_713 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_713.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_713_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_712, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_714_model_polygons[114] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_714_model_polygons
+};
+
+CnkNormalStream21 advertise_multiplayer_menu_scene_and_motion_389_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_389_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_714_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_714_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_714_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_389_vertices, advertise_multiplayer_menu_scene_and_motion_714_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_714 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_714.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_714_fields_0(&advertise_multiplayer_menu_scene_and_motion_714_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_715 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_715.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_715_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_714, &advertise_multiplayer_menu_scene_and_motion_object_713)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_716_model_polygons[4210] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_716_model_polygons
+};
+
+CnkNormalStream562 advertise_multiplayer_menu_scene_and_motion_390_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_390_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_716_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_716_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_716_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_390_vertices, advertise_multiplayer_menu_scene_and_motion_716_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_716 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_716.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_716_fields_0(&advertise_multiplayer_menu_scene_and_motion_716_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_717 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_717.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_717_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_716, &advertise_multiplayer_menu_scene_and_motion_object_715)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_718 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_718
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_719 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_719.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_719_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_718, &advertise_multiplayer_menu_scene_and_motion_object_717)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_720 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_720.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_720_fields_0(NULL, NULL, &advertise_multiplayer_menu_scene_and_motion_object_719)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_721 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_721.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_721_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_720, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_722 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_722.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_722_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_721, &advertise_multiplayer_menu_scene_and_motion_object_711)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_723_model_polygons[934] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_723_model_polygons
+};
+
+CnkNormalStream75 advertise_multiplayer_menu_scene_and_motion_391_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_391_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_723_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_723_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_723_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_391_vertices, advertise_multiplayer_menu_scene_and_motion_723_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_723 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_723.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_723_fields_0(&advertise_multiplayer_menu_scene_and_motion_723_model, NULL, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_724_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_724_model_polygons
+};
+
+CnkNormalNinja40Stream advertise_multiplayer_menu_scene_and_motion_392_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_392_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_724_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_724_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_724_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_392_vertices, advertise_multiplayer_menu_scene_and_motion_724_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_724 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_724.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_724_fields_0(&advertise_multiplayer_menu_scene_and_motion_724_model, &advertise_multiplayer_menu_scene_and_motion_object_723, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_725 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_725.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_725_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_724, NULL)
+};
+
+CnkNormalNinja40_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_393_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_393_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_726_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_726_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_726_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_393_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_726 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_726.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_726_fields_0(&advertise_multiplayer_menu_scene_and_motion_726_model, &advertise_multiplayer_menu_scene_and_motion_object_725, NULL)
+};
+
+CnkNormalNinja6_NormalNinja6_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_394_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_394_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_727_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_727_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_727_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_394_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_727 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_727.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_727_fields_0(&advertise_multiplayer_menu_scene_and_motion_727_model, &advertise_multiplayer_menu_scene_and_motion_object_726, NULL)
+};
+
+CnkNormal7_NormalNinja18Stream advertise_multiplayer_menu_scene_and_motion_395_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_395_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_728_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_728_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_728_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_395_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_728 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_728.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_728_fields_0(&advertise_multiplayer_menu_scene_and_motion_728_model, &advertise_multiplayer_menu_scene_and_motion_object_727, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_729 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_729.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_729_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_728, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_730_model_polygons[390] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_730_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_730_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_730_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_730_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_730_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_730 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_730.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_730_fields_0(&advertise_multiplayer_menu_scene_and_motion_730_model, &advertise_multiplayer_menu_scene_and_motion_object_729, &advertise_multiplayer_menu_scene_and_motion_object_722)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_731 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_731.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_731_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_730, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_732_model_polygons[2] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_732_model_polygons
+};
+
+CnkNormal1_NormalNinja118Stream advertise_multiplayer_menu_scene_and_motion_397_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_397_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_732_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_732_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_732_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_397_vertices, advertise_multiplayer_menu_scene_and_motion_732_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_732 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_732.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_732_fields_0(&advertise_multiplayer_menu_scene_and_motion_732_model, &advertise_multiplayer_menu_scene_and_motion_object_731, NULL)
+};
+
+CnkNormalNinja92_NormalNinja14_NormalNinja12Stream advertise_multiplayer_menu_scene_and_motion_398_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_398_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_733_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_733_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_733_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_398_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_733 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_733.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_733_fields_0(&advertise_multiplayer_menu_scene_and_motion_733_model, &advertise_multiplayer_menu_scene_and_motion_object_732, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_734 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_734.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_734_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_733, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_735 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_735
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_736 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_736.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_736_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_735, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_737 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_737.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_737_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_736, NULL)
+};
+
+CnkNormalNinja4Stream advertise_multiplayer_menu_scene_and_motion_399_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_399_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_738_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_738_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_738_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_399_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_738 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_738.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_738_fields_0(&advertise_multiplayer_menu_scene_and_motion_738_model, &advertise_multiplayer_menu_scene_and_motion_object_737, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_739 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_739.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_739_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_738, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_740 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_740
+};
+
+CnkNormal11_NormalNinja43Stream advertise_multiplayer_menu_scene_and_motion_400_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_400_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_741_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_741_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_741_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_400_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_741 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_741.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_741_fields_0(&advertise_multiplayer_menu_scene_and_motion_741_model, &advertise_multiplayer_menu_scene_and_motion_object_740, NULL)
+};
+
+CnkNormal2_NormalNinja35_NormalNinja8_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_401_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_401_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_742_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_742_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_742_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_401_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_742 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_742.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_742_fields_0(&advertise_multiplayer_menu_scene_and_motion_742_model, &advertise_multiplayer_menu_scene_and_motion_object_741, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_743 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_743.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_743_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_742, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_744 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_744.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_744_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_743, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_745 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_745.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_745_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_744, NULL)
+};
+
+CnkNormalNinja16_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_402_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_402_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_746_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_746_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_746_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_402_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_746 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_746.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_746_fields_0(&advertise_multiplayer_menu_scene_and_motion_746_model, &advertise_multiplayer_menu_scene_and_motion_object_745, NULL)
+};
+
+CnkNormalNinja16_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_403_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_403_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_747_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_747_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_747_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_403_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_747 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_747.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_747_fields_0(&advertise_multiplayer_menu_scene_and_motion_747_model, &advertise_multiplayer_menu_scene_and_motion_object_746, NULL)
+};
+
+CnkNormalNinja8_NormalNinja7_NormalNinja43Stream advertise_multiplayer_menu_scene_and_motion_404_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_404_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_748_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_748_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_748_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_404_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_748 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_748.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_748_fields_0(&advertise_multiplayer_menu_scene_and_motion_748_model, &advertise_multiplayer_menu_scene_and_motion_object_747, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_749 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_749.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_749_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_748, &advertise_multiplayer_menu_scene_and_motion_object_739)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_750 = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_object_750
+};
+
+CnkNormal11_NormalNinja43Stream advertise_multiplayer_menu_scene_and_motion_405_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_405_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_751_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_751_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_751_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_405_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_751 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_751.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_751_fields_0(&advertise_multiplayer_menu_scene_and_motion_751_model, &advertise_multiplayer_menu_scene_and_motion_object_750, NULL)
+};
+
+CnkNormal2_NormalNinja35_NormalNinja8_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_406_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_406_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_752_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_752_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_752_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_406_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_752 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_752.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_752_fields_0(&advertise_multiplayer_menu_scene_and_motion_752_model, &advertise_multiplayer_menu_scene_and_motion_object_751, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_753 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_753.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_753_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_752, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_754 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_754.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_754_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_753, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_755 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_755.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_755_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_754, NULL)
+};
+
+CnkNormalNinja16_NormalNinja24Stream advertise_multiplayer_menu_scene_and_motion_407_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_407_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_756_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_756_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_756_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_407_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_756 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_756.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_756_fields_0(&advertise_multiplayer_menu_scene_and_motion_756_model, &advertise_multiplayer_menu_scene_and_motion_object_755, NULL)
+};
+
+CnkNormalNinja16_NormalNinja8Stream advertise_multiplayer_menu_scene_and_motion_408_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_408_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_757_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_757_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_757_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_408_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_757 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_757.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_757_fields_0(&advertise_multiplayer_menu_scene_and_motion_757_model, &advertise_multiplayer_menu_scene_and_motion_object_756, NULL)
+};
+
+CnkNormalNinja8_NormalNinja24_NormalNinja26Stream advertise_multiplayer_menu_scene_and_motion_409_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_409_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_758_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_758_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_758_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_409_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_758 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_758.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_758_fields_0(&advertise_multiplayer_menu_scene_and_motion_758_model, &advertise_multiplayer_menu_scene_and_motion_object_757, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_759 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_759.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_759_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_758, &advertise_multiplayer_menu_scene_and_motion_object_749)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_760 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_760.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_760_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_759, NULL)
+};
+
+CnkNormal3_NormalNinja111Stream advertise_multiplayer_menu_scene_and_motion_410_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_410_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_761_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_761_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_761_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_410_vertices, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_761 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_761.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_761_fields_0(&advertise_multiplayer_menu_scene_and_motion_761_model, &advertise_multiplayer_menu_scene_and_motion_object_760, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_762 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_762.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_762_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_761, &advertise_multiplayer_menu_scene_and_motion_object_734)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_763_model_polygons[16] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_763_model_polygons
+};
+
+CnkNormalStream4 advertise_multiplayer_menu_scene_and_motion_411_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_411_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_763_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_763_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_763_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_411_vertices, advertise_multiplayer_menu_scene_and_motion_763_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_763 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_763.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_763_fields_0(&advertise_multiplayer_menu_scene_and_motion_763_model, &advertise_multiplayer_menu_scene_and_motion_object_762, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_764_model_polygons[2740] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_764_model_polygons
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_764_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_764_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_764_model_fields_0(NULL, advertise_multiplayer_menu_scene_and_motion_764_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_764 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_764.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_764_fields_0(&advertise_multiplayer_menu_scene_and_motion_764_model, &advertise_multiplayer_menu_scene_and_motion_object_763, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_765 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_765.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_765_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_764, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_766_model_polygons[94] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_766_model_polygons
+};
+
+CnkNormalStream32 advertise_multiplayer_menu_scene_and_motion_413_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_413_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_766_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_766_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_766_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_413_vertices, advertise_multiplayer_menu_scene_and_motion_766_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_766 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_766.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_766_fields_0(&advertise_multiplayer_menu_scene_and_motion_766_model, NULL, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_767_model_polygons[1296] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_767_model_polygons
+};
+
+CnkNormalStream186 advertise_multiplayer_menu_scene_and_motion_414_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_414_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_767_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_767_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_767_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_414_vertices, advertise_multiplayer_menu_scene_and_motion_767_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_767 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_767.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_767_fields_0(&advertise_multiplayer_menu_scene_and_motion_767_model, &advertise_multiplayer_menu_scene_and_motion_object_766, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_768_model_polygons[124] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_768_model_polygons
+};
+
+CnkNormalStream15 advertise_multiplayer_menu_scene_and_motion_415_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_415_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_768_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_768_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_768_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_415_vertices, advertise_multiplayer_menu_scene_and_motion_768_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_768 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_768.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_768_fields_0(&advertise_multiplayer_menu_scene_and_motion_768_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_767)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_769_model_polygons[132] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_769_model_polygons
+};
+
+CnkNormalStream15 advertise_multiplayer_menu_scene_and_motion_416_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_416_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_769_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_769_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_769_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_416_vertices, advertise_multiplayer_menu_scene_and_motion_769_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_769 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_769.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_769_fields_0(&advertise_multiplayer_menu_scene_and_motion_769_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_768)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_770_model_polygons[174] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_770_model_polygons
+};
+
+CnkNormalStream22 advertise_multiplayer_menu_scene_and_motion_417_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_417_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_770_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_770_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_770_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_417_vertices, advertise_multiplayer_menu_scene_and_motion_770_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_770 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_770.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_770_fields_0(&advertise_multiplayer_menu_scene_and_motion_770_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_769)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_771_model_polygons[186] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_771_model_polygons
+};
+
+CnkNormalStream24 advertise_multiplayer_menu_scene_and_motion_418_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_418_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_771_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_771_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_771_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_418_vertices, advertise_multiplayer_menu_scene_and_motion_771_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_771 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_771.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_771_fields_0(&advertise_multiplayer_menu_scene_and_motion_771_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_770)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_772_model_polygons[222] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_772_model_polygons
+};
+
+CnkNormalStream29 advertise_multiplayer_menu_scene_and_motion_419_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_419_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_772_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_772_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_772_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_419_vertices, advertise_multiplayer_menu_scene_and_motion_772_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_772 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_772.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_772_fields_0(&advertise_multiplayer_menu_scene_and_motion_772_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_771)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_773_model_polygons[180] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_773_model_polygons
+};
+
+CnkNormalStream22 advertise_multiplayer_menu_scene_and_motion_420_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_420_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_773_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_773_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_773_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_420_vertices, advertise_multiplayer_menu_scene_and_motion_773_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_773 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_773.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_773_fields_0(&advertise_multiplayer_menu_scene_and_motion_773_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_772)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_774_model_polygons[192] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_774_model_polygons
+};
+
+CnkNormalStream24 advertise_multiplayer_menu_scene_and_motion_421_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_421_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_774_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_774_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_774_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_421_vertices, advertise_multiplayer_menu_scene_and_motion_774_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_774 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_774.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_774_fields_0(&advertise_multiplayer_menu_scene_and_motion_774_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_773)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_775_model_polygons[266] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_775_model_polygons
+};
+
+CnkNormalStream32 advertise_multiplayer_menu_scene_and_motion_422_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_422_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_775_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_775_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_775_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_422_vertices, advertise_multiplayer_menu_scene_and_motion_775_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_775 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_775.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_775_fields_0(&advertise_multiplayer_menu_scene_and_motion_775_model, &advertise_multiplayer_menu_scene_and_motion_object_774, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_776 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_776.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_776_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_775, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_777_model_polygons[226] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_777_model_polygons
+};
+
+CnkNormalStream96 advertise_multiplayer_menu_scene_and_motion_423_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_423_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_777_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_777_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_777_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_423_vertices, advertise_multiplayer_menu_scene_and_motion_777_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_777 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_777.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_777_fields_0(&advertise_multiplayer_menu_scene_and_motion_777_model, NULL, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_778_model_polygons[1186] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_778_model_polygons
+};
+
+CnkNormalStream157 advertise_multiplayer_menu_scene_and_motion_424_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_424_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_778_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_778_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_778_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_424_vertices, advertise_multiplayer_menu_scene_and_motion_778_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_778 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_778.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_778_fields_0(&advertise_multiplayer_menu_scene_and_motion_778_model, &advertise_multiplayer_menu_scene_and_motion_object_777, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_779_model_polygons[124] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_779_model_polygons
+};
+
+CnkNormalStream15 advertise_multiplayer_menu_scene_and_motion_425_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_425_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_779_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_779_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_779_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_425_vertices, advertise_multiplayer_menu_scene_and_motion_779_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_779 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_779.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_779_fields_0(&advertise_multiplayer_menu_scene_and_motion_779_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_778)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_780_model_polygons[124] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_780_model_polygons
+};
+
+CnkNormalStream15 advertise_multiplayer_menu_scene_and_motion_426_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_426_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_780_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_780_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_780_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_426_vertices, advertise_multiplayer_menu_scene_and_motion_780_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_780 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_780.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_780_fields_0(&advertise_multiplayer_menu_scene_and_motion_780_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_779)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_781_model_polygons[174] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_781_model_polygons
+};
+
+CnkNormalStream22 advertise_multiplayer_menu_scene_and_motion_427_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_427_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_781_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_781_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_781_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_427_vertices, advertise_multiplayer_menu_scene_and_motion_781_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_781 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_781.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_781_fields_0(&advertise_multiplayer_menu_scene_and_motion_781_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_780)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_782_model_polygons[206] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_782_model_polygons
+};
+
+CnkNormalStream24 advertise_multiplayer_menu_scene_and_motion_428_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_428_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_782_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_782_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_782_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_428_vertices, advertise_multiplayer_menu_scene_and_motion_782_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_782 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_782.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_782_fields_0(&advertise_multiplayer_menu_scene_and_motion_782_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_781)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_783_model_polygons[168] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_783_model_polygons
+};
+
+CnkNormalStream20 advertise_multiplayer_menu_scene_and_motion_429_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_429_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_783_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_783_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_783_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_429_vertices, advertise_multiplayer_menu_scene_and_motion_783_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_783 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_783.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_783_fields_0(&advertise_multiplayer_menu_scene_and_motion_783_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_782)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_784_model_polygons[174] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_784_model_polygons
+};
+
+CnkNormalStream22 advertise_multiplayer_menu_scene_and_motion_430_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_430_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_784_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_784_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_784_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_430_vertices, advertise_multiplayer_menu_scene_and_motion_784_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_784 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_784.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_784_fields_0(&advertise_multiplayer_menu_scene_and_motion_784_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_783)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_785_model_polygons[206] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_785_model_polygons
+};
+
+CnkNormalStream24 advertise_multiplayer_menu_scene_and_motion_431_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_431_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_785_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_785_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_785_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_431_vertices, advertise_multiplayer_menu_scene_and_motion_785_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_785 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_785.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_785_fields_0(&advertise_multiplayer_menu_scene_and_motion_785_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_784)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_786_model_polygons[266] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_786_model_polygons
+};
+
+CnkNormalStream32 advertise_multiplayer_menu_scene_and_motion_432_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_432_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_786_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_786_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_786_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_432_vertices, advertise_multiplayer_menu_scene_and_motion_786_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_786 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_786.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_786_fields_0(&advertise_multiplayer_menu_scene_and_motion_786_model, &advertise_multiplayer_menu_scene_and_motion_object_785, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_787 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_787.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_787_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_786, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_788_model_polygons[94] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_788_model_polygons
+};
+
+CnkNormalStream32 advertise_multiplayer_menu_scene_and_motion_433_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_433_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_788_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_788_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_788_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_433_vertices, advertise_multiplayer_menu_scene_and_motion_788_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_788 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_788.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_788_fields_0(&advertise_multiplayer_menu_scene_and_motion_788_model, NULL, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_789_model_polygons[1102] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_789_model_polygons
+};
+
+CnkNormalStream131 advertise_multiplayer_menu_scene_and_motion_434_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_434_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_789_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_789_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_789_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_434_vertices, advertise_multiplayer_menu_scene_and_motion_789_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_789 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_789.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_789_fields_0(&advertise_multiplayer_menu_scene_and_motion_789_model, &advertise_multiplayer_menu_scene_and_motion_object_788, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_790_model_polygons[124] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_790_model_polygons
+};
+
+CnkNormalStream15 advertise_multiplayer_menu_scene_and_motion_435_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_435_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_790_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_790_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_790_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_435_vertices, advertise_multiplayer_menu_scene_and_motion_790_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_790 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_790.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_790_fields_0(&advertise_multiplayer_menu_scene_and_motion_790_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_789)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_791_model_polygons[124] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_791_model_polygons
+};
+
+CnkNormalStream15 advertise_multiplayer_menu_scene_and_motion_436_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_436_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_791_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_791_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_791_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_436_vertices, advertise_multiplayer_menu_scene_and_motion_791_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_791 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_791.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_791_fields_0(&advertise_multiplayer_menu_scene_and_motion_791_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_790)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_792_model_polygons[174] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_792_model_polygons
+};
+
+CnkNormalStream22 advertise_multiplayer_menu_scene_and_motion_437_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_437_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_792_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_792_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_792_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_437_vertices, advertise_multiplayer_menu_scene_and_motion_792_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_792 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_792.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_792_fields_0(&advertise_multiplayer_menu_scene_and_motion_792_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_791)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_793_model_polygons[192] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_793_model_polygons
+};
+
+CnkNormalStream24 advertise_multiplayer_menu_scene_and_motion_438_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_438_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_793_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_793_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_793_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_438_vertices, advertise_multiplayer_menu_scene_and_motion_793_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_793 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_793.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_793_fields_0(&advertise_multiplayer_menu_scene_and_motion_793_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_792)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_794_model_polygons[168] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_794_model_polygons
+};
+
+CnkNormalStream20 advertise_multiplayer_menu_scene_and_motion_439_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_439_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_794_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_794_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_794_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_439_vertices, advertise_multiplayer_menu_scene_and_motion_794_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_794 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_794.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_794_fields_0(&advertise_multiplayer_menu_scene_and_motion_794_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_793)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_795_model_polygons[180] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_795_model_polygons
+};
+
+CnkNormalStream22 advertise_multiplayer_menu_scene_and_motion_440_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_440_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_795_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_795_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_795_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_440_vertices, advertise_multiplayer_menu_scene_and_motion_795_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_795 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_795.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_795_fields_0(&advertise_multiplayer_menu_scene_and_motion_795_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_794)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_796_model_polygons[192] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_796_model_polygons
+};
+
+CnkNormalStream24 advertise_multiplayer_menu_scene_and_motion_441_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_441_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_796_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_796_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_796_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_441_vertices, advertise_multiplayer_menu_scene_and_motion_796_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_796 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_796.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_796_fields_0(&advertise_multiplayer_menu_scene_and_motion_796_model, NULL, &advertise_multiplayer_menu_scene_and_motion_object_795)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_797_model_polygons[266] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_797_model_polygons
+};
+
+CnkNormalStream32 advertise_multiplayer_menu_scene_and_motion_442_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_442_vertices
+};
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_797_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_797_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_797_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_442_vertices, advertise_multiplayer_menu_scene_and_motion_797_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_797 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_797.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_797_fields_0(&advertise_multiplayer_menu_scene_and_motion_797_model, &advertise_multiplayer_menu_scene_and_motion_object_796, NULL)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_798 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_798.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_798_fields_0(NULL, &advertise_multiplayer_menu_scene_and_motion_object_797, NULL)
+};
+
+Sint16 advertise_multiplayer_menu_scene_and_motion_799_model_polygons[80] = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_799_model_polygons
+};
+
+CnkNormalStream48 advertise_multiplayer_menu_scene_and_motion_443_vertices = {
+ASSET_advertise_multiplayer_menu_scene_and_motion_443_vertices
+};
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+size_assert(CnkNormalStream48, 1164);
+
+extern NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_799_model;
+extern NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_799;
+extern NJS_MKEY_F advertise_ninja_float_keys_01[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_01[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_02[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_03[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_04[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_05[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_06[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_07[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_08[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_09[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_10[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_11[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_12[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_13[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_14[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_15[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_16[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_02[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_17[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_18[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_19[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_20[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_03[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_21[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_22[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_23[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_24[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_04[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_25[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_26[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_27[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_28[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_29[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_01_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_01;
+extern NJS_MKEY_F advertise_ninja_float_keys_05[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_06[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_07[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_30[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_08[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_09[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_31[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_10[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_32[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_11[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_33[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_12[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_13[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_14[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_34[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_15[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_35[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_16[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_17[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_36[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_18[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_37[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_19[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_38[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_20[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_21[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_22[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_39[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_23[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_40[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_24[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_25[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_41[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_26[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_42[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_27[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_43[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_28[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_44[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_45[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_29[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_46[5];
+extern NJS_MKEY_F advertise_ninja_float_keys_30[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_31[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_32[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_47[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_33[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_48[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_34[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_49[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_35[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_50[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_51[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_52[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_36[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_53[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_37[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_38[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_39[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_40[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_41[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_54[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_42[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_55[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_43[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_56[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_44[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_57[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_58[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_59[2];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_02_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_02;
+extern NJS_MKEY_F advertise_ninja_float_keys_45[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_60[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_61[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_62[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_63[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_64[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_65[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_66[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_03_motion_tracks[33];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_03;
+extern NJS_MKEY_F advertise_ninja_float_keys_46[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_67[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_68[9];
+extern NJS_MKEY_F advertise_ninja_float_keys_47[9];
+extern NJS_MKEY_F advertise_ninja_float_keys_48[9];
+extern NJS_MKEY_F advertise_ninja_float_keys_49[9];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_04_motion_tracks[33];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_04;
+extern NJS_MKEY_F advertise_ninja_float_keys_50[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_69[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_70[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_71[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_72[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_73[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_74[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_75[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_76[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_77[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_78[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_79[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_80[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_05_motion_tracks[33];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_05;
+extern NJS_MKEY_F advertise_ninja_float_keys_51[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_81[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_82[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_83[6];
+extern NJS_MKEY_A advertise_ninja_angle_keys_84[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_85[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_86[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_87[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_88[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_89[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_90[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_91[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_92[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_93[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_94[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_95[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_96[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_97[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_98[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_99[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_100[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_101[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_102[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_103[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_104[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_06_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_06;
+extern NJS_MKEY_F advertise_ninja_float_keys_52[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_105[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_106[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_107[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_108[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_109[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_110[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_111[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_112[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_113[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_114[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_115[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_116[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_117[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_118[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_119[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_120[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_121[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_122[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_123[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_124[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_125[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_126[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_127[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_128[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_129[9];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_07_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_07;
+extern NJS_MKEY_F advertise_ninja_float_keys_53[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_130[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_131[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_132[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_133[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_134[7];
+extern NJS_MKEY_A advertise_ninja_angle_keys_135[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_136[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_137[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_138[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_139[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_140[6];
+extern NJS_MKEY_A advertise_ninja_angle_keys_141[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_142[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_143[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_144[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_145[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_146[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_147[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_148[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_149[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_150[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_151[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_08_motion_tracks[67];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_08;
+extern NJS_MKEY_F advertise_ninja_float_keys_54[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_55[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_152[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_153[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_154[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_155[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_156[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_157[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_158[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_159[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_160[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_161[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_162[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_163[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_164[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_165[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_166[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_167[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_168[6];
+extern NJS_MKEY_F advertise_ninja_float_keys_56[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_169[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_170[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_171[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_172[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_173[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_57[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_174[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_58[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_175[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_176[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_59[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_177[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_178[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_179[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_180[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_181[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_09_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_09;
+extern NJS_MKEY_F advertise_ninja_float_keys_60[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_61[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_62[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_182[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_183[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_184[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_185[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_63[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_186[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_187[3];
+extern NJS_MKEY_A advertise_ninja_angle_keys_188[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_189[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_190[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_64[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_191[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_192[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_193[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_194[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_195[5];
+extern NJS_MKEY_A advertise_ninja_angle_keys_196[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_197[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_198[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_199[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_200[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_201[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_202[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_203[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_204[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_205[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_206[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_10_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_10;
+extern NJS_MKEY_F advertise_ninja_float_keys_65[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_207[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_66[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_208[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_209[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_210[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_211[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_212[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_213[6];
+extern NJS_MKEY_A advertise_ninja_angle_keys_214[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_215[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_216[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_217[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_218[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_219[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_67[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_220[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_221[6];
+extern NJS_MKEY_F advertise_ninja_float_keys_68[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_222[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_69[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_223[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_224[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_225[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_226[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_227[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_70[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_228[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_229[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_230[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_231[8];
+extern NJS_MKEY_F advertise_ninja_float_keys_71[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_232[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_72[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_233[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_234[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_235[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_236[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_237[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_238[2];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_11_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_11;
+extern NJS_MKEY_F advertise_ninja_float_keys_73[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_239[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_240[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_241[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_242[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_243[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_244[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_245[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_246[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_247[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_248[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_249[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_250[8];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_12_motion_tracks[34];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_12;
+extern NJS_MKEY_F advertise_ninja_float_keys_74[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_75[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_251[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_252[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_253[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_254[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_255[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_256[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_257[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_258[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_259[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_260[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_261[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_262[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_263[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_264[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_265[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_266[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_267[8];
+extern NJS_MKEY_A advertise_ninja_angle_keys_268[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_269[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_270[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_271[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_272[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_273[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_274[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_275[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_276[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_277[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_278[9];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_13_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_13;
+extern NJS_MKEY_F advertise_ninja_float_keys_76[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_279[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_280[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_281[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_282[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_283[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_284[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_285[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_286[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_287[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_288[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_289[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_290[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_291[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_292[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_293[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_294[7];
+extern NJS_MKEY_F advertise_ninja_float_keys_77[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_295[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_296[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_297[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_298[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_299[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_300[9];
+extern NJS_MKEY_F advertise_ninja_float_keys_78[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_301[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_302[9];
+extern NJS_MKEY_F advertise_ninja_float_keys_79[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_303[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_304[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_305[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_306[9];
+extern NJS_MKEY_A advertise_ninja_angle_keys_307[9];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_14_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_14;
+extern NJS_MKEY_F advertise_ninja_float_keys_80[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_308[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_309[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_310[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_311[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_312[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_313[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_314[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_315[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_316[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_317[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_318[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_319[27];
+extern NJS_MKEY_A advertise_ninja_angle_keys_320[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_321[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_322[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_323[20];
+extern NJS_MKEY_F advertise_ninja_float_keys_81[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_324[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_325[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_326[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_327[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_82[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_328[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_329[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_330[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_331[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_83[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_332[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_333[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_334[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_335[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_336[32];
+extern NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_15_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_15;
+extern NJS_MKEY_F advertise_ninja_float_keys_84[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_85[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_86[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_337[11];
+extern NJS_MKEY_F advertise_ninja_float_keys_87[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_88[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_338[25];
+extern NJS_MKEY_F advertise_ninja_float_keys_89[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_339[25];
+extern NJS_MKEY_F advertise_ninja_float_keys_90[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_340[25];
+extern NJS_MKEY_F advertise_ninja_float_keys_91[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_92[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_93[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_341[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_94[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_342[31];
+extern NJS_MKEY_F advertise_ninja_float_keys_95[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_96[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_343[16];
+extern NJS_MKEY_F advertise_ninja_float_keys_97[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_344[16];
+extern NJS_MKEY_F advertise_ninja_float_keys_98[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_345[16];
+extern NJS_MKEY_F advertise_ninja_float_keys_99[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_100[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_101[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_346[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_102[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_347[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_103[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_104[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_348[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_105[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_349[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_106[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_350[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_107[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_351[25];
+extern NJS_MKEY_A advertise_ninja_angle_keys_352[29];
+extern NJS_MKEY_F advertise_ninja_float_keys_108[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_353[26];
+extern NJS_MKEY_F advertise_ninja_float_keys_109[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_110[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_111[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_354[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_112[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_113[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_355[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_114[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_356[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_115[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_357[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_358[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_359[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_116[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_360[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_117[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_118[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_119[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_120[2];
+extern NJS_MKEY_F advertise_ninja_float_keys_121[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_361[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_122[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_123[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_362[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_124[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_363[32];
+extern NJS_MKEY_F advertise_ninja_float_keys_125[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_364[2];
+extern NJS_MKEY_A advertise_ninja_angle_keys_365[32];
+extern NJS_MKEY_A advertise_ninja_angle_keys_366[2];
+extern NJS_MDATA3 advertise_multiplayer_menu_scene_and_motion_16_motion_tracks[62];
+extern NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_16;
+extern Sint16 advertise_multiplayer_menu_scene_and_motion_799_model_polygons[80];
+extern CnkNormalStream48 advertise_multiplayer_menu_scene_and_motion_443_vertices;
+
+NJS_CNK_MODEL advertise_multiplayer_menu_scene_and_motion_799_model = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_799_model.inc"
+    advertise_multiplayer_menu_scene_and_motion_799_model_fields_0((Sint32*)&advertise_multiplayer_menu_scene_and_motion_443_vertices, advertise_multiplayer_menu_scene_and_motion_799_model_polygons)
+};
+
+NJS_CNK_OBJECT advertise_multiplayer_menu_scene_and_motion_object_799 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_object_799.inc"
+    advertise_multiplayer_menu_scene_and_motion_object_799_fields_0(&advertise_multiplayer_menu_scene_and_motion_799_model, NULL, NULL)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_01[8] = {
+ASSET_advertise_ninja_float_keys_01
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_01[2] = {
+ASSET_advertise_ninja_angle_keys_01
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_02[2] = {
+ASSET_advertise_ninja_angle_keys_02
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_03[8] = {
+ASSET_advertise_ninja_angle_keys_03
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_04[8] = {
+ASSET_advertise_ninja_angle_keys_04
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_05[8] = {
+ASSET_advertise_ninja_angle_keys_05
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_06[8] = {
+ASSET_advertise_ninja_angle_keys_06
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_07[2] = {
+ASSET_advertise_ninja_angle_keys_07
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_08[8] = {
+ASSET_advertise_ninja_angle_keys_08
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_09[8] = {
+ASSET_advertise_ninja_angle_keys_09
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_10[8] = {
+ASSET_advertise_ninja_angle_keys_10
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_11[8] = {
+ASSET_advertise_ninja_angle_keys_11
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_12[2] = {
+ASSET_advertise_ninja_angle_keys_12
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_13[2] = {
+ASSET_advertise_ninja_angle_keys_13
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_14[2] = {
+ASSET_advertise_ninja_angle_keys_14
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_15[8] = {
+ASSET_advertise_ninja_angle_keys_15
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_16[8] = {
+ASSET_advertise_ninja_angle_keys_16
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_02[2] = {
+ASSET_advertise_ninja_float_keys_02
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_17[8] = {
+ASSET_advertise_ninja_angle_keys_17
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_18[8] = {
+ASSET_advertise_ninja_angle_keys_18
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_19[8] = {
+ASSET_advertise_ninja_angle_keys_19
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_20[2] = {
+ASSET_advertise_ninja_angle_keys_20
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_03[2] = {
+ASSET_advertise_ninja_float_keys_03
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_21[8] = {
+ASSET_advertise_ninja_angle_keys_21
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_22[8] = {
+ASSET_advertise_ninja_angle_keys_22
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_23[8] = {
+ASSET_advertise_ninja_angle_keys_23
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_24[8] = {
+ASSET_advertise_ninja_angle_keys_24
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_04[2] = {
+ASSET_advertise_ninja_float_keys_04
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_25[8] = {
+ASSET_advertise_ninja_angle_keys_25
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_26[8] = {
+ASSET_advertise_ninja_angle_keys_26
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_27[8] = {
+ASSET_advertise_ninja_angle_keys_27
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_28[2] = {
+ASSET_advertise_ninja_angle_keys_28
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_29[8] = {
+ASSET_advertise_ninja_angle_keys_29
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_01_motion_tracks[62] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_01_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_0(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_1(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_2(advertise_ninja_float_keys_01, advertise_ninja_angle_keys_01) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_3(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_4(NULL, advertise_ninja_angle_keys_02) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_5(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_6(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_03) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_8(NULL, advertise_ninja_angle_keys_04) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_9(NULL, advertise_ninja_angle_keys_05) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_11(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_13(NULL, advertise_ninja_angle_keys_06) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_14(NULL, advertise_ninja_angle_keys_07) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_17(NULL, advertise_ninja_angle_keys_08) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_18(NULL, advertise_ninja_angle_keys_09) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_19(NULL, advertise_ninja_angle_keys_10) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_20(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_21(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_22(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_23(NULL, advertise_ninja_angle_keys_11) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_24(NULL, advertise_ninja_angle_keys_12) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_27(NULL, advertise_ninja_angle_keys_13) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_28(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_29(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_30(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_31(NULL, advertise_ninja_angle_keys_14) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_32(NULL, advertise_ninja_angle_keys_15) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_33(NULL, advertise_ninja_angle_keys_16) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_34(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_35(advertise_ninja_float_keys_02, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_36(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_37(NULL, advertise_ninja_angle_keys_17) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_38(NULL, advertise_ninja_angle_keys_18) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_39(NULL, advertise_ninja_angle_keys_19) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_40(NULL, advertise_ninja_angle_keys_20) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_41(advertise_ninja_float_keys_03, advertise_ninja_angle_keys_21) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_42(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_43(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_44(NULL, advertise_ninja_angle_keys_22) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_45(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_46(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_47(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_48(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_49(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_50(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_51(NULL, advertise_ninja_angle_keys_23) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_52(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_53(NULL, advertise_ninja_angle_keys_24) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_54(advertise_ninja_float_keys_04, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_55(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_56(NULL, advertise_ninja_angle_keys_25) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_57(NULL, advertise_ninja_angle_keys_26) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_58(NULL, advertise_ninja_angle_keys_27) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_59(NULL, advertise_ninja_angle_keys_28) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_60(NULL, advertise_ninja_angle_keys_29) },
+    { advertise_multiplayer_menu_scene_and_motion_01_motio_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_01 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_01.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_01_fields_0(advertise_multiplayer_menu_scene_and_motion_01_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_05[2] = {
+ASSET_advertise_ninja_float_keys_05
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_06[8] = {
+ASSET_advertise_ninja_float_keys_06
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_07[2] = {
+ASSET_advertise_ninja_float_keys_07
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_30[2] = {
+ASSET_advertise_ninja_angle_keys_30
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_08[2] = {
+ASSET_advertise_ninja_float_keys_08
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_09[2] = {
+ASSET_advertise_ninja_float_keys_09
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_31[8] = {
+ASSET_advertise_ninja_angle_keys_31
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_10[2] = {
+ASSET_advertise_ninja_float_keys_10
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_32[8] = {
+ASSET_advertise_ninja_angle_keys_32
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_11[2] = {
+ASSET_advertise_ninja_float_keys_11
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_33[8] = {
+ASSET_advertise_ninja_angle_keys_33
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_12[2] = {
+ASSET_advertise_ninja_float_keys_12
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_13[2] = {
+ASSET_advertise_ninja_float_keys_13
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_14[2] = {
+ASSET_advertise_ninja_float_keys_14
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_34[8] = {
+ASSET_advertise_ninja_angle_keys_34
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_15[2] = {
+ASSET_advertise_ninja_float_keys_15
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_35[8] = {
+ASSET_advertise_ninja_angle_keys_35
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_16[2] = {
+ASSET_advertise_ninja_float_keys_16
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_17[2] = {
+ASSET_advertise_ninja_float_keys_17
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_36[8] = {
+ASSET_advertise_ninja_angle_keys_36
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_18[2] = {
+ASSET_advertise_ninja_float_keys_18
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_37[8] = {
+ASSET_advertise_ninja_angle_keys_37
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_19[2] = {
+ASSET_advertise_ninja_float_keys_19
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_38[8] = {
+ASSET_advertise_ninja_angle_keys_38
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_20[2] = {
+ASSET_advertise_ninja_float_keys_20
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_21[2] = {
+ASSET_advertise_ninja_float_keys_21
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_22[2] = {
+ASSET_advertise_ninja_float_keys_22
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_39[8] = {
+ASSET_advertise_ninja_angle_keys_39
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_23[2] = {
+ASSET_advertise_ninja_float_keys_23
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_40[8] = {
+ASSET_advertise_ninja_angle_keys_40
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_24[2] = {
+ASSET_advertise_ninja_float_keys_24
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_25[2] = {
+ASSET_advertise_ninja_float_keys_25
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_41[2] = {
+ASSET_advertise_ninja_angle_keys_41
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_26[2] = {
+ASSET_advertise_ninja_float_keys_26
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_42[2] = {
+ASSET_advertise_ninja_angle_keys_42
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_27[2] = {
+ASSET_advertise_ninja_float_keys_27
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_43[2] = {
+ASSET_advertise_ninja_angle_keys_43
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_28[2] = {
+ASSET_advertise_ninja_float_keys_28
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_44[2] = {
+ASSET_advertise_ninja_angle_keys_44
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_45[8] = {
+ASSET_advertise_ninja_angle_keys_45
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_29[2] = {
+ASSET_advertise_ninja_float_keys_29
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_46[5] = {
+ASSET_advertise_ninja_angle_keys_46
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_30[2] = {
+ASSET_advertise_ninja_float_keys_30
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_31[2] = {
+ASSET_advertise_ninja_float_keys_31
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_32[2] = {
+ASSET_advertise_ninja_float_keys_32
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_47[8] = {
+ASSET_advertise_ninja_angle_keys_47
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_33[2] = {
+ASSET_advertise_ninja_float_keys_33
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_48[8] = {
+ASSET_advertise_ninja_angle_keys_48
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_34[2] = {
+ASSET_advertise_ninja_float_keys_34
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_49[8] = {
+ASSET_advertise_ninja_angle_keys_49
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_35[2] = {
+ASSET_advertise_ninja_float_keys_35
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_50[2] = {
+ASSET_advertise_ninja_angle_keys_50
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_51[8] = {
+ASSET_advertise_ninja_angle_keys_51
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_52[2] = {
+ASSET_advertise_ninja_angle_keys_52
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_36[2] = {
+ASSET_advertise_ninja_float_keys_36
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_53[8] = {
+ASSET_advertise_ninja_angle_keys_53
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_37[2] = {
+ASSET_advertise_ninja_float_keys_37
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_38[2] = {
+ASSET_advertise_ninja_float_keys_38
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_39[2] = {
+ASSET_advertise_ninja_float_keys_39
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_40[2] = {
+ASSET_advertise_ninja_float_keys_40
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_41[2] = {
+ASSET_advertise_ninja_float_keys_41
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_54[8] = {
+ASSET_advertise_ninja_angle_keys_54
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_42[2] = {
+ASSET_advertise_ninja_float_keys_42
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_55[8] = {
+ASSET_advertise_ninja_angle_keys_55
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_43[2] = {
+ASSET_advertise_ninja_float_keys_43
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_56[8] = {
+ASSET_advertise_ninja_angle_keys_56
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_44[2] = {
+ASSET_advertise_ninja_float_keys_44
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_57[2] = {
+ASSET_advertise_ninja_angle_keys_57
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_58[8] = {
+ASSET_advertise_ninja_angle_keys_58
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_59[2] = {
+ASSET_advertise_ninja_angle_keys_59
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_02_motion_tracks[62] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_02_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_0(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_1(advertise_ninja_float_keys_05, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_2(advertise_ninja_float_keys_06, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_3(advertise_ninja_float_keys_07, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_4(NULL, advertise_ninja_angle_keys_30) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_5(advertise_ninja_float_keys_08, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_6(advertise_ninja_float_keys_09, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_31) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_8(advertise_ninja_float_keys_10, advertise_ninja_angle_keys_32) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_9(advertise_ninja_float_keys_11, advertise_ninja_angle_keys_33) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_10(advertise_ninja_float_keys_12, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_11(advertise_ninja_float_keys_13, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_12(advertise_ninja_float_keys_14, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_13(NULL, advertise_ninja_angle_keys_34) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_14(advertise_ninja_float_keys_15, advertise_ninja_angle_keys_35) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_15(advertise_ninja_float_keys_16, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_16(advertise_ninja_float_keys_17, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_17(NULL, advertise_ninja_angle_keys_36) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_18(advertise_ninja_float_keys_18, advertise_ninja_angle_keys_37) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_19(advertise_ninja_float_keys_19, advertise_ninja_angle_keys_38) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_20(advertise_ninja_float_keys_20, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_21(advertise_ninja_float_keys_21, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_22(advertise_ninja_float_keys_22, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_23(NULL, advertise_ninja_angle_keys_39) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_24(advertise_ninja_float_keys_23, advertise_ninja_angle_keys_40) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_25(advertise_ninja_float_keys_24, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_26(advertise_ninja_float_keys_25, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_27(NULL, advertise_ninja_angle_keys_41) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_28(advertise_ninja_float_keys_26, advertise_ninja_angle_keys_42) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_29(advertise_ninja_float_keys_27, advertise_ninja_angle_keys_43) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_30(advertise_ninja_float_keys_28, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_31(NULL, advertise_ninja_angle_keys_44) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_32(NULL, advertise_ninja_angle_keys_45) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_33(advertise_ninja_float_keys_29, advertise_ninja_angle_keys_46) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_34(advertise_ninja_float_keys_30, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_35(advertise_ninja_float_keys_31, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_36(advertise_ninja_float_keys_32, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_37(NULL, advertise_ninja_angle_keys_47) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_38(advertise_ninja_float_keys_33, advertise_ninja_angle_keys_48) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_39(advertise_ninja_float_keys_34, advertise_ninja_angle_keys_49) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_40(advertise_ninja_float_keys_35, advertise_ninja_angle_keys_50) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_41(NULL, advertise_ninja_angle_keys_51) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_42(NULL, advertise_ninja_angle_keys_52) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_43(advertise_ninja_float_keys_36, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_44(NULL, advertise_ninja_angle_keys_53) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_45(advertise_ninja_float_keys_37, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_46(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_47(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_48(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_49(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_50(advertise_ninja_float_keys_38, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_51(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_52(advertise_ninja_float_keys_39, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_53(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_54(advertise_ninja_float_keys_40, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_55(advertise_ninja_float_keys_41, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_56(NULL, advertise_ninja_angle_keys_54) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_57(advertise_ninja_float_keys_42, advertise_ninja_angle_keys_55) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_58(advertise_ninja_float_keys_43, advertise_ninja_angle_keys_56) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_59(advertise_ninja_float_keys_44, advertise_ninja_angle_keys_57) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_60(NULL, advertise_ninja_angle_keys_58) },
+    { advertise_multiplayer_menu_scene_and_motion_02_motio_tracks_fields_61(NULL, advertise_ninja_angle_keys_59) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_02 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_02.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_02_fields_0(advertise_multiplayer_menu_scene_and_motion_02_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_45[8] = {
+ASSET_advertise_ninja_float_keys_45
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_60[8] = {
+ASSET_advertise_ninja_angle_keys_60
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_61[8] = {
+ASSET_advertise_ninja_angle_keys_61
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_62[8] = {
+ASSET_advertise_ninja_angle_keys_62
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_63[8] = {
+ASSET_advertise_ninja_angle_keys_63
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_64[8] = {
+ASSET_advertise_ninja_angle_keys_64
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_65[8] = {
+ASSET_advertise_ninja_angle_keys_65
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_66[8] = {
+ASSET_advertise_ninja_angle_keys_66
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_03_motion_tracks[33] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_03_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_0(advertise_ninja_float_keys_45, advertise_ninja_angle_keys_60) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_1(NULL, advertise_ninja_angle_keys_61) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_2(NULL, advertise_ninja_angle_keys_62) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_3(NULL, advertise_ninja_angle_keys_63) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_4(NULL, advertise_ninja_angle_keys_64) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_5(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_6(NULL, advertise_ninja_angle_keys_65) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_66) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_8(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_9(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_11(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_13(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_14(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_17(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_18(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_19(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_20(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_21(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_22(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_23(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_24(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_27(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_28(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_29(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_30(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_31(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_03_motio_tracks_fields_32(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_03 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_03.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_03_fields_0(advertise_multiplayer_menu_scene_and_motion_03_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_46[9] = {
+ASSET_advertise_ninja_float_keys_46
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_67[9] = {
+ASSET_advertise_ninja_angle_keys_67
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_68[9] = {
+ASSET_advertise_ninja_angle_keys_68
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_47[9] = {
+ASSET_advertise_ninja_float_keys_47
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_48[9] = {
+ASSET_advertise_ninja_float_keys_48
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_49[9] = {
+ASSET_advertise_ninja_float_keys_49
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_04_motion_tracks[33] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_04_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_0(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_1(advertise_ninja_float_keys_46, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_2(NULL, advertise_ninja_angle_keys_67) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_3(NULL, advertise_ninja_angle_keys_68) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_4(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_5(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_6(advertise_ninja_float_keys_47, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_7(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_8(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_9(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_11(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_13(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_14(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_17(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_18(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_19(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_20(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_21(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_22(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_23(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_24(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_27(advertise_ninja_float_keys_48, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_28(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_29(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_30(advertise_ninja_float_keys_49, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_31(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_04_motio_tracks_fields_32(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_04 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_04.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_04_fields_0(advertise_multiplayer_menu_scene_and_motion_04_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_50[8] = {
+ASSET_advertise_ninja_float_keys_50
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_69[8] = {
+ASSET_advertise_ninja_angle_keys_69
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_70[8] = {
+ASSET_advertise_ninja_angle_keys_70
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_71[8] = {
+ASSET_advertise_ninja_angle_keys_71
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_72[8] = {
+ASSET_advertise_ninja_angle_keys_72
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_73[8] = {
+ASSET_advertise_ninja_angle_keys_73
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_74[8] = {
+ASSET_advertise_ninja_angle_keys_74
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_75[8] = {
+ASSET_advertise_ninja_angle_keys_75
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_76[8] = {
+ASSET_advertise_ninja_angle_keys_76
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_77[8] = {
+ASSET_advertise_ninja_angle_keys_77
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_78[8] = {
+ASSET_advertise_ninja_angle_keys_78
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_79[8] = {
+ASSET_advertise_ninja_angle_keys_79
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_80[8] = {
+ASSET_advertise_ninja_angle_keys_80
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_05_motion_tracks[33] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_05_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_0(advertise_ninja_float_keys_50, advertise_ninja_angle_keys_69) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_1(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_2(NULL, advertise_ninja_angle_keys_70) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_3(NULL, advertise_ninja_angle_keys_71) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_4(NULL, advertise_ninja_angle_keys_72) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_5(NULL, advertise_ninja_angle_keys_73) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_6(NULL, advertise_ninja_angle_keys_74) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_75) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_8(NULL, advertise_ninja_angle_keys_76) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_9(NULL, advertise_ninja_angle_keys_77) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_11(NULL, advertise_ninja_angle_keys_78) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_13(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_14(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_17(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_18(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_19(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_20(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_21(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_22(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_23(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_24(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_27(NULL, advertise_ninja_angle_keys_79) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_28(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_29(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_30(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_31(NULL, advertise_ninja_angle_keys_80) },
+    { advertise_multiplayer_menu_scene_and_motion_05_motio_tracks_fields_32(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_05 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_05.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_05_fields_0(advertise_multiplayer_menu_scene_and_motion_05_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_51[8] = {
+ASSET_advertise_ninja_float_keys_51
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_81[2] = {
+ASSET_advertise_ninja_angle_keys_81
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_82[8] = {
+ASSET_advertise_ninja_angle_keys_82
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_83[6] = {
+ASSET_advertise_ninja_angle_keys_83
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_84[8] = {
+ASSET_advertise_ninja_angle_keys_84
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_85[8] = {
+ASSET_advertise_ninja_angle_keys_85
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_86[8] = {
+ASSET_advertise_ninja_angle_keys_86
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_87[8] = {
+ASSET_advertise_ninja_angle_keys_87
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_88[8] = {
+ASSET_advertise_ninja_angle_keys_88
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_89[8] = {
+ASSET_advertise_ninja_angle_keys_89
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_90[8] = {
+ASSET_advertise_ninja_angle_keys_90
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_91[8] = {
+ASSET_advertise_ninja_angle_keys_91
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_92[8] = {
+ASSET_advertise_ninja_angle_keys_92
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_93[2] = {
+ASSET_advertise_ninja_angle_keys_93
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_94[8] = {
+ASSET_advertise_ninja_angle_keys_94
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_95[8] = {
+ASSET_advertise_ninja_angle_keys_95
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_96[8] = {
+ASSET_advertise_ninja_angle_keys_96
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_97[8] = {
+ASSET_advertise_ninja_angle_keys_97
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_98[8] = {
+ASSET_advertise_ninja_angle_keys_98
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_99[8] = {
+ASSET_advertise_ninja_angle_keys_99
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_100[8] = {
+ASSET_advertise_ninja_angle_keys_100
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_101[8] = {
+ASSET_advertise_ninja_angle_keys_101
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_102[8] = {
+ASSET_advertise_ninja_angle_keys_102
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_103[8] = {
+ASSET_advertise_ninja_angle_keys_103
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_104[8] = {
+ASSET_advertise_ninja_angle_keys_104
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_06_motion_tracks[62] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_06_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_0(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_1(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_2(advertise_ninja_float_keys_51, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_3(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_4(NULL, advertise_ninja_angle_keys_81) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_5(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_6(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_82) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_8(NULL, advertise_ninja_angle_keys_83) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_9(NULL, advertise_ninja_angle_keys_84) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_11(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_13(NULL, advertise_ninja_angle_keys_85) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_14(NULL, advertise_ninja_angle_keys_86) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_17(NULL, advertise_ninja_angle_keys_87) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_18(NULL, advertise_ninja_angle_keys_88) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_19(NULL, advertise_ninja_angle_keys_89) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_20(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_21(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_22(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_23(NULL, advertise_ninja_angle_keys_90) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_24(NULL, advertise_ninja_angle_keys_91) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_27(NULL, advertise_ninja_angle_keys_92) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_28(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_29(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_30(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_31(NULL, advertise_ninja_angle_keys_93) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_32(NULL, advertise_ninja_angle_keys_94) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_33(NULL, advertise_ninja_angle_keys_95) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_34(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_35(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_36(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_37(NULL, advertise_ninja_angle_keys_96) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_38(NULL, advertise_ninja_angle_keys_97) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_39(NULL, advertise_ninja_angle_keys_98) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_40(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_41(NULL, advertise_ninja_angle_keys_99) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_42(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_43(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_44(NULL, advertise_ninja_angle_keys_100) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_45(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_46(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_47(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_48(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_49(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_50(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_51(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_52(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_53(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_54(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_55(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_56(NULL, advertise_ninja_angle_keys_101) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_57(NULL, advertise_ninja_angle_keys_102) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_58(NULL, advertise_ninja_angle_keys_103) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_59(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_60(NULL, advertise_ninja_angle_keys_104) },
+    { advertise_multiplayer_menu_scene_and_motion_06_motio_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_06 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_06.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_06_fields_0(advertise_multiplayer_menu_scene_and_motion_06_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_52[9] = {
+ASSET_advertise_ninja_float_keys_52
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_105[9] = {
+ASSET_advertise_ninja_angle_keys_105
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_106[9] = {
+ASSET_advertise_ninja_angle_keys_106
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_107[9] = {
+ASSET_advertise_ninja_angle_keys_107
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_108[9] = {
+ASSET_advertise_ninja_angle_keys_108
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_109[2] = {
+ASSET_advertise_ninja_angle_keys_109
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_110[9] = {
+ASSET_advertise_ninja_angle_keys_110
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_111[9] = {
+ASSET_advertise_ninja_angle_keys_111
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_112[9] = {
+ASSET_advertise_ninja_angle_keys_112
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_113[2] = {
+ASSET_advertise_ninja_angle_keys_113
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_114[2] = {
+ASSET_advertise_ninja_angle_keys_114
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_115[9] = {
+ASSET_advertise_ninja_angle_keys_115
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_116[2] = {
+ASSET_advertise_ninja_angle_keys_116
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_117[9] = {
+ASSET_advertise_ninja_angle_keys_117
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_118[9] = {
+ASSET_advertise_ninja_angle_keys_118
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_119[9] = {
+ASSET_advertise_ninja_angle_keys_119
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_120[9] = {
+ASSET_advertise_ninja_angle_keys_120
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_121[9] = {
+ASSET_advertise_ninja_angle_keys_121
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_122[9] = {
+ASSET_advertise_ninja_angle_keys_122
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_123[9] = {
+ASSET_advertise_ninja_angle_keys_123
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_124[9] = {
+ASSET_advertise_ninja_angle_keys_124
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_125[9] = {
+ASSET_advertise_ninja_angle_keys_125
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_126[9] = {
+ASSET_advertise_ninja_angle_keys_126
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_127[9] = {
+ASSET_advertise_ninja_angle_keys_127
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_128[9] = {
+ASSET_advertise_ninja_angle_keys_128
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_129[9] = {
+ASSET_advertise_ninja_angle_keys_129
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_07_motion_tracks[62] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_07_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_0(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_1(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_2(advertise_ninja_float_keys_52, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_3(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_4(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_5(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_6(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_105) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_8(NULL, advertise_ninja_angle_keys_106) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_9(NULL, advertise_ninja_angle_keys_107) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_11(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_13(NULL, advertise_ninja_angle_keys_108) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_14(NULL, advertise_ninja_angle_keys_109) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_17(NULL, advertise_ninja_angle_keys_110) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_18(NULL, advertise_ninja_angle_keys_111) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_19(NULL, advertise_ninja_angle_keys_112) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_20(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_21(NULL, advertise_ninja_angle_keys_113) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_22(NULL, advertise_ninja_angle_keys_114) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_23(NULL, advertise_ninja_angle_keys_115) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_24(NULL, advertise_ninja_angle_keys_116) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_27(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_28(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_29(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_30(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_31(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_32(NULL, advertise_ninja_angle_keys_117) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_33(NULL, advertise_ninja_angle_keys_118) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_34(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_35(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_36(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_37(NULL, advertise_ninja_angle_keys_119) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_38(NULL, advertise_ninja_angle_keys_120) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_39(NULL, advertise_ninja_angle_keys_121) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_40(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_41(NULL, advertise_ninja_angle_keys_122) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_42(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_43(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_44(NULL, advertise_ninja_angle_keys_123) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_45(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_46(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_47(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_48(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_49(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_50(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_51(NULL, advertise_ninja_angle_keys_124) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_52(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_53(NULL, advertise_ninja_angle_keys_125) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_54(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_55(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_56(NULL, advertise_ninja_angle_keys_126) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_57(NULL, advertise_ninja_angle_keys_127) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_58(NULL, advertise_ninja_angle_keys_128) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_59(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_60(NULL, advertise_ninja_angle_keys_129) },
+    { advertise_multiplayer_menu_scene_and_motion_07_motio_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_07 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_07.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_07_fields_0(advertise_multiplayer_menu_scene_and_motion_07_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_53[8] = {
+ASSET_advertise_ninja_float_keys_53
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_130[8] = {
+ASSET_advertise_ninja_angle_keys_130
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_131[8] = {
+ASSET_advertise_ninja_angle_keys_131
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_132[8] = {
+ASSET_advertise_ninja_angle_keys_132
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_133[8] = {
+ASSET_advertise_ninja_angle_keys_133
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_134[7] = {
+ASSET_advertise_ninja_angle_keys_134
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_135[8] = {
+ASSET_advertise_ninja_angle_keys_135
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_136[8] = {
+ASSET_advertise_ninja_angle_keys_136
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_137[8] = {
+ASSET_advertise_ninja_angle_keys_137
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_138[8] = {
+ASSET_advertise_ninja_angle_keys_138
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_139[8] = {
+ASSET_advertise_ninja_angle_keys_139
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_140[6] = {
+ASSET_advertise_ninja_angle_keys_140
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_141[8] = {
+ASSET_advertise_ninja_angle_keys_141
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_142[8] = {
+ASSET_advertise_ninja_angle_keys_142
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_143[8] = {
+ASSET_advertise_ninja_angle_keys_143
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_144[8] = {
+ASSET_advertise_ninja_angle_keys_144
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_145[8] = {
+ASSET_advertise_ninja_angle_keys_145
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_146[8] = {
+ASSET_advertise_ninja_angle_keys_146
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_147[8] = {
+ASSET_advertise_ninja_angle_keys_147
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_148[8] = {
+ASSET_advertise_ninja_angle_keys_148
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_149[8] = {
+ASSET_advertise_ninja_angle_keys_149
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_150[8] = {
+ASSET_advertise_ninja_angle_keys_150
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_151[8] = {
+ASSET_advertise_ninja_angle_keys_151
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_08_motion_tracks[67] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_08_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_0(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_1(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_2(advertise_ninja_float_keys_53, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_3(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_4(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_5(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_6(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_130) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_8(NULL, advertise_ninja_angle_keys_131) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_9(NULL, advertise_ninja_angle_keys_132) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_11(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_13(NULL, advertise_ninja_angle_keys_133) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_14(NULL, advertise_ninja_angle_keys_134) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_17(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_18(NULL, advertise_ninja_angle_keys_135) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_19(NULL, advertise_ninja_angle_keys_136) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_20(NULL, advertise_ninja_angle_keys_137) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_21(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_22(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_23(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_24(NULL, advertise_ninja_angle_keys_138) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_27(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_28(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_29(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_30(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_31(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_32(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_33(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_34(NULL, advertise_ninja_angle_keys_139) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_35(NULL, advertise_ninja_angle_keys_140) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_36(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_37(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_38(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_39(NULL, advertise_ninja_angle_keys_141) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_40(NULL, advertise_ninja_angle_keys_142) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_41(NULL, advertise_ninja_angle_keys_143) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_42(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_43(NULL, advertise_ninja_angle_keys_144) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_44(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_45(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_46(NULL, advertise_ninja_angle_keys_145) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_47(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_48(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_49(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_50(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_51(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_52(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_53(NULL, advertise_ninja_angle_keys_146) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_54(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_55(NULL, advertise_ninja_angle_keys_147) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_56(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_57(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_58(NULL, advertise_ninja_angle_keys_148) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_59(NULL, advertise_ninja_angle_keys_149) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_60(NULL, advertise_ninja_angle_keys_150) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_61(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_62(NULL, advertise_ninja_angle_keys_151) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_63(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_64(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_65(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_08_motio_tracks_fields_66(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_08 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_08.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_08_fields_0(advertise_multiplayer_menu_scene_and_motion_08_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_54[2] = {
+ASSET_advertise_ninja_float_keys_54
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_55[8] = {
+ASSET_advertise_ninja_float_keys_55
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_152[2] = {
+ASSET_advertise_ninja_angle_keys_152
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_153[8] = {
+ASSET_advertise_ninja_angle_keys_153
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_154[8] = {
+ASSET_advertise_ninja_angle_keys_154
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_155[8] = {
+ASSET_advertise_ninja_angle_keys_155
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_156[8] = {
+ASSET_advertise_ninja_angle_keys_156
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_157[2] = {
+ASSET_advertise_ninja_angle_keys_157
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_158[8] = {
+ASSET_advertise_ninja_angle_keys_158
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_159[8] = {
+ASSET_advertise_ninja_angle_keys_159
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_160[8] = {
+ASSET_advertise_ninja_angle_keys_160
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_161[8] = {
+ASSET_advertise_ninja_angle_keys_161
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_162[2] = {
+ASSET_advertise_ninja_angle_keys_162
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_163[8] = {
+ASSET_advertise_ninja_angle_keys_163
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_164[8] = {
+ASSET_advertise_ninja_angle_keys_164
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_165[8] = {
+ASSET_advertise_ninja_angle_keys_165
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_166[8] = {
+ASSET_advertise_ninja_angle_keys_166
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_167[8] = {
+ASSET_advertise_ninja_angle_keys_167
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_168[6] = {
+ASSET_advertise_ninja_angle_keys_168
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_56[2] = {
+ASSET_advertise_ninja_float_keys_56
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_169[2] = {
+ASSET_advertise_ninja_angle_keys_169
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_170[8] = {
+ASSET_advertise_ninja_angle_keys_170
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_171[8] = {
+ASSET_advertise_ninja_angle_keys_171
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_172[8] = {
+ASSET_advertise_ninja_angle_keys_172
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_173[8] = {
+ASSET_advertise_ninja_angle_keys_173
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_57[2] = {
+ASSET_advertise_ninja_float_keys_57
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_174[8] = {
+ASSET_advertise_ninja_angle_keys_174
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_58[2] = {
+ASSET_advertise_ninja_float_keys_58
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_175[8] = {
+ASSET_advertise_ninja_angle_keys_175
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_176[8] = {
+ASSET_advertise_ninja_angle_keys_176
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_59[2] = {
+ASSET_advertise_ninja_float_keys_59
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_177[2] = {
+ASSET_advertise_ninja_angle_keys_177
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_178[8] = {
+ASSET_advertise_ninja_angle_keys_178
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_179[8] = {
+ASSET_advertise_ninja_angle_keys_179
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_180[8] = {
+ASSET_advertise_ninja_angle_keys_180
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_181[8] = {
+ASSET_advertise_ninja_angle_keys_181
+};
+
+NJS_MDATA2 advertise_multiplayer_menu_scene_and_motion_09_motion_tracks[62] = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_09_motio_tracks.inc"
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_0(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_1(advertise_ninja_float_keys_54, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_2(advertise_ninja_float_keys_55, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_3(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_4(NULL, advertise_ninja_angle_keys_152) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_5(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_6(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_7(NULL, advertise_ninja_angle_keys_153) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_8(NULL, advertise_ninja_angle_keys_154) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_9(NULL, advertise_ninja_angle_keys_155) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_10(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_11(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_12(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_13(NULL, advertise_ninja_angle_keys_156) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_14(NULL, advertise_ninja_angle_keys_157) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_15(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_16(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_17(NULL, advertise_ninja_angle_keys_158) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_18(NULL, advertise_ninja_angle_keys_159) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_19(NULL, advertise_ninja_angle_keys_160) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_20(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_21(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_22(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_23(NULL, advertise_ninja_angle_keys_161) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_24(NULL, advertise_ninja_angle_keys_162) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_25(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_26(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_27(NULL, advertise_ninja_angle_keys_163) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_28(NULL, advertise_ninja_angle_keys_164) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_29(NULL, advertise_ninja_angle_keys_165) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_30(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_31(NULL, advertise_ninja_angle_keys_166) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_32(NULL, advertise_ninja_angle_keys_167) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_33(NULL, advertise_ninja_angle_keys_168) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_34(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_35(advertise_ninja_float_keys_56, advertise_ninja_angle_keys_169) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_36(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_37(NULL, advertise_ninja_angle_keys_170) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_38(NULL, advertise_ninja_angle_keys_171) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_39(NULL, advertise_ninja_angle_keys_172) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_40(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_41(NULL, advertise_ninja_angle_keys_173) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_42(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_43(advertise_ninja_float_keys_57, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_44(NULL, advertise_ninja_angle_keys_174) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_45(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_46(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_47(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_48(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_49(advertise_ninja_float_keys_58, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_50(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_51(NULL, advertise_ninja_angle_keys_175) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_52(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_53(NULL, advertise_ninja_angle_keys_176) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_54(advertise_ninja_float_keys_59, advertise_ninja_angle_keys_177) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_55(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_56(NULL, advertise_ninja_angle_keys_178) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_57(NULL, advertise_ninja_angle_keys_179) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_58(NULL, advertise_ninja_angle_keys_180) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_59(NULL, NULL) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_60(NULL, advertise_ninja_angle_keys_181) },
+    { advertise_multiplayer_menu_scene_and_motion_09_motio_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION advertise_multiplayer_menu_scene_and_motion_motion_09 = {
+#include "assets/advertiseD/advertise_multiplayer_menu_scene_and_motion_motion_09.inc"
+    advertise_multiplayer_menu_scene_and_motion_motion_09_fields_0(advertise_multiplayer_menu_scene_and_motion_09_motion_tracks)
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_60[2] = {
+ASSET_advertise_ninja_float_keys_60
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_61[2] = {
+ASSET_advertise_ninja_float_keys_61
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_62[8] = {
+ASSET_advertise_ninja_float_keys_62
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_182[2] = {
+ASSET_advertise_ninja_angle_keys_182
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_183[8] = {
+ASSET_advertise_ninja_angle_keys_183
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_184[8] = {
+ASSET_advertise_ninja_angle_keys_184
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_185[8] = {
+ASSET_advertise_ninja_angle_keys_185
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_63[2] = {
+ASSET_advertise_ninja_float_keys_63
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_186[8] = {
+ASSET_advertise_ninja_angle_keys_186
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_187[3] = {
+ASSET_advertise_ninja_angle_keys_187
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_188[8] = {
+ASSET_advertise_ninja_angle_keys_188
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_189[8] = {
+ASSET_advertise_ninja_angle_keys_189
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_190[8] = {
+ASSET_advertise_ninja_angle_keys_190
+};
+
+NJS_MKEY_F advertise_ninja_float_keys_64[2] = {
+ASSET_advertise_ninja_float_keys_64
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_191[8] = {
+ASSET_advertise_ninja_angle_keys_191
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_192[2] = {
+ASSET_advertise_ninja_angle_keys_192
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_193[8] = {
+ASSET_advertise_ninja_angle_keys_193
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_194[8] = {
+ASSET_advertise_ninja_angle_keys_194
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_195[5] = {
+ASSET_advertise_ninja_angle_keys_195
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_196[8] = {
+ASSET_advertise_ninja_angle_keys_196
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_197[8] = {
+ASSET_advertise_ninja_angle_keys_197
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_198[8] = {
+ASSET_advertise_ninja_angle_keys_198
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_199[8] = {
+ASSET_advertise_ninja_angle_keys_199
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_200[8] = {
+ASSET_advertise_ninja_angle_keys_200
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_201[2] = {
+ASSET_advertise_ninja_angle_keys_201
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_202[2] = {
+ASSET_advertise_ninja_angle_keys_202
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_203[8] = {
+ASSET_advertise_ninja_angle_keys_203
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_204[8] = {
+ASSET_advertise_ninja_angle_keys_204
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_205[8] = {
+ASSET_advertise_ninja_angle_keys_205
+};
+
+NJS_MKEY_A advertise_ninja_angle_keys_206[8] = {
+ASSET_advertise_ninja_angle_keys_206
+};

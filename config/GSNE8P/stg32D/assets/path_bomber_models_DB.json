@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_path_bomber_linked_models_signed_halfwords!.data:0xdb410",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_shared_path_bomber_linked_models_signed_halfwords"
+    },
+    {
+      "symbol": "shared_path_bomber_models_vertex_commands!.data:0xdb6ec",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_path_bomber_models_vertex_commands"
+    }
+  ]
+}

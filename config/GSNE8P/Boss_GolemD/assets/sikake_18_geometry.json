@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_sikake_18_geometry_signed_halfwords!.data:0xd5f20",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_egg_golem_sikake_18_geometry_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_vertex_commands!.data:0xd5fcc",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_egg_golem_sikake_18_geometry_vertex_commands"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_vertex_arrays_1_components!.data:0xd60b0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_egg_golem_sikake_18_geometry_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_vertex_arrays_2_components!.data:0xd6110",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_egg_golem_sikake_18_geometry_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_vertex_arrays_3_components!.data:0xd6170",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_egg_golem_sikake_18_geometry_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_meshes_1_materials!.data:0xd6200",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_golem_sikake_18_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_meshes_2_materials!.data:0xd6250",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_sikake_18_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_meshes_1_display_list!.data:0xd6260",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_egg_golem_sikake_18_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_meshes_2_display_list!.data:0xd6280",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_egg_golem_sikake_18_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_chunk_model_1_polygons!.data:0xd6338",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_egg_golem_sikake_18_geometry_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_chunk_model_1_vertices!.data:0xd64e8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_egg_golem_sikake_18_geometry_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_chunk_model_2_polygons!.data:0xd6790",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_egg_golem_sikake_18_geometry_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_chunk_model_2_vertices!.data:0xd6898",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_egg_golem_sikake_18_geometry_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_chunk_model_3_polygons!.data:0xd6a50",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_egg_golem_sikake_18_geometry_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "egg_golem_sikake_18_geometry_chunk_model_3_vertices!.data:0xd6bdc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_egg_golem_sikake_18_geometry_chunk_model_3_vertices"
+    }
+  ]
+}

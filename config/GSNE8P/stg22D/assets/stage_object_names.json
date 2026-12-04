@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_bombfire_text_1!.data:0xb79f0",
+      "format": "asset:u8:9",
+      "name": "ASSET_crazy_gadget_bombfire_text_1"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_10ring_label_1!.data:0xb79fc",
+      "format": "asset:u8:13",
+      "name": "ASSET_crazy_gadget_itemp_10ring_label_1"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_1up2_label!.data:0xb7a18",
+      "format": "asset:u8:11",
+      "name": "ASSET_crazy_gadget_itemp_1up2_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_1up3_label!.data:0xb7a24",
+      "format": "asset:u8:11",
+      "name": "ASSET_crazy_gadget_itemp_1up3_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_1up4_label!.data:0xb7a30",
+      "format": "asset:u8:11",
+      "name": "ASSET_crazy_gadget_itemp_1up4_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_1up5_label!.data:0xb7a3c",
+      "format": "asset:u8:11",
+      "name": "ASSET_crazy_gadget_itemp_1up5_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_1up6_label!.data:0xb7a48",
+      "format": "asset:u8:11",
+      "name": "ASSET_crazy_gadget_itemp_1up6_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_1up_label!.data:0xb7a0c",
+      "format": "asset:u8:10",
+      "name": "ASSET_crazy_gadget_itemp_1up_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_20ring_label!.data:0xb7a54",
+      "format": "asset:u8:13",
+      "name": "ASSET_crazy_gadget_itemp_20ring_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_5ring_label!.data:0xb7a64",
+      "format": "asset:u8:12",
+      "name": "ASSET_crazy_gadget_itemp_5ring_label"
+    },
+    {
+      "symbol": "crazy_gadget_itemp_barrier_text!.data:0xb7a70",
+      "format": "asset:u8:14",
+      "name": "ASSET_crazy_gadget_itemp_barrier_text"
+    }
+  ]
+}

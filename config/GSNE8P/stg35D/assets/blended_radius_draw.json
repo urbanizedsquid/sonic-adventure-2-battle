@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreEggmanBlendedRadiusDrawFloatConstant!.rodata:0x6f8",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreEggmanBlendedRadiusDrawFloatConstant"
+    }
+  ]
+}

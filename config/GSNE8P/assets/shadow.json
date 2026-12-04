@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shadowCameraDefaultOffsetY!.sdata:0x803ad474",
+      "format": "asset:f32",
+      "name": "ASSET_shadowCameraDefaultOffsetY"
+    },
+    {
+      "symbol": "shadowCameraOffsetY128!.sdata:0x803ad470",
+      "format": "asset:f32",
+      "name": "ASSET_shadowCameraOffsetY128"
+    },
+    {
+      "symbol": "begin_shadow_texture_positive_z_axis!.rodata:0x80174698",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_begin_shadow_texture_positive_z_axis"
+    },
+    {
+      "symbol": "shadowTextureMapSlots!.data:0x801b644c",
+      "format": "asset:s16:6",
+      "name": "ASSET_shadowTextureMapSlots"
+    },
+    {
+      "symbol": "shadowTextureMatrixSlots!.data:0x801b6440",
+      "format": "asset:s16:6",
+      "name": "ASSET_shadowTextureMatrixSlots"
+    }
+  ]
+}

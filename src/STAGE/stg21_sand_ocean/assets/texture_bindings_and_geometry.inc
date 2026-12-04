@@ -1,0 +1,5694 @@
+char TextureNameKdSoDoor1[12] __attribute__((aligned(4))) = "kd_so_door1";
+
+char sand_ocean_kd_so_hasira1_label_1[14] __attribute__((aligned(4))) = "kd_so_hasira1";
+
+char sand_ocean_kd_so_hasira3_label_1[14] __attribute__((aligned(4))) = "kd_so_hasira3";
+
+char sand_ocean_kd_so_hasira4_label_1[14] __attribute__((aligned(4))) = "kd_so_hasira4";
+
+char sand_ocean_kd_so_hasira5_label_1[14] __attribute__((aligned(4))) = "kd_so_hasira5";
+
+char sand_ocean_kd_so_kabe1_label_1[12] __attribute__((aligned(4))) = "kd_so_kabe1";
+
+char sand_ocean_kd_so_kabe2_label_1[12] __attribute__((aligned(4))) = "kd_so_kabe2";
+
+char TextureNameKdSoKabe3[12] __attribute__((aligned(4))) = "kd_so_kabe3";
+
+char TextureNameKdSoMado1[12] __attribute__((aligned(4))) = "kd_so_mado1";
+
+char sand_ocean_kd_so_sekihi1_label_1[14] __attribute__((aligned(4))) = "kd_so_sekihi1";
+
+char TextureNameKdSoSekizo1[14] __attribute__((aligned(4))) = "kd_so_sekizo1";
+
+char TextureNameKdSoSekizo2[14] __attribute__((aligned(4))) = "kd_so_sekizo2";
+
+char TextureNameKdSoSekizo3[14] __attribute__((aligned(4))) = "kd_so_sekizo3";
+
+char TextureNameKdSoYuka2[12] __attribute__((aligned(4))) = "kd_so_yuka2";
+
+char sand_ocean_kd_so_hasira2_label_1[14] __attribute__((aligned(4))) = "kd_so_hasira2";
+
+NJS_TEXNAME sand_ocean_land_scene_models_texture_list_names[15] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_texture_list_names.inc"
+    { sand_ocean_land_scene_models_texture_list_names_fields_0(TextureNameKdSoDoor1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_1(sand_ocean_kd_so_hasira1_label_1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_2(sand_ocean_kd_so_hasira3_label_1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_3(sand_ocean_kd_so_hasira4_label_1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_4(sand_ocean_kd_so_hasira5_label_1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_5(sand_ocean_kd_so_kabe1_label_1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_6(sand_ocean_kd_so_kabe2_label_1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_7(TextureNameKdSoKabe3) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_8(TextureNameKdSoMado1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_9(sand_ocean_kd_so_sekihi1_label_1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_10(TextureNameKdSoSekizo1) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_11(TextureNameKdSoSekizo2) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_12(TextureNameKdSoSekizo3) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_13(TextureNameKdSoYuka2) },
+    { sand_ocean_land_scene_models_texture_list_names_fields_14(sand_ocean_kd_so_hasira2_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_land_scene_models_texture_list = {
+#include "assets/stg21D/sand_ocean_land_scene_models_texture_list.inc"
+    sand_ocean_land_scene_models_texture_list_fields_0(sand_ocean_land_scene_models_texture_list_names)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_1_components[35] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_2_components[35] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_3_components[52] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_1_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_1_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_1_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_1_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_1_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_1_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_1_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_1_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_1_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_1_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_1_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_1[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_1.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_1_fields_0(sand_ocean_land_scene_models_geometry_meshes_1_1_materials, sand_ocean_land_scene_models_geometry_meshes_1_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_1_fields_1(sand_ocean_land_scene_models_geometry_meshes_1_2_materials, sand_ocean_land_scene_models_geometry_meshes_1_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_1_fields_2(sand_ocean_land_scene_models_geometry_meshes_1_3_materials, sand_ocean_land_scene_models_geometry_meshes_1_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_1_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_1_model.inc"
+    sand_ocean_land_scene_models_geometry_object_1_model_fields_0(sand_ocean_land_scene_models_geometry_object_1_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_1 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_1.inc"
+    sand_ocean_land_scene_models_geometry_object_1_fields_0(&sand_ocean_land_scene_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_1_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_2_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_2_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_2_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_2_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_2_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_2_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_2[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_2.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_2_fields_0(sand_ocean_land_scene_models_geometry_meshes_2_1_materials, sand_ocean_land_scene_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_2_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_2_model.inc"
+    sand_ocean_land_scene_models_geometry_object_2_model_fields_0(sand_ocean_land_scene_models_geometry_object_2_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_2 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_2.inc"
+    sand_ocean_land_scene_models_geometry_object_2_fields_0(&sand_ocean_land_scene_models_geometry_object_2_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_1_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_2_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_3_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_3_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_3_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_3_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_3[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_3.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_3_fields_0(sand_ocean_land_scene_models_geometry_meshes_3_1_materials, sand_ocean_land_scene_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_3_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_3_model.inc"
+    sand_ocean_land_scene_models_geometry_object_3_model_fields_0(sand_ocean_land_scene_models_geometry_object_3_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_3 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_3.inc"
+    sand_ocean_land_scene_models_geometry_object_3_fields_0(&sand_ocean_land_scene_models_geometry_object_3_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_1_components[108] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_2_components[108] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_3_components[108] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_4_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_4_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_4_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_4_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_4_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_4_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_4_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_4_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_4[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_4.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_4_fields_0(sand_ocean_land_scene_models_geometry_meshes_4_1_materials, sand_ocean_land_scene_models_geometry_meshes_4_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_4_fields_1(NULL, sand_ocean_land_scene_models_geometry_meshes_4_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_4_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_4_model.inc"
+    sand_ocean_land_scene_models_geometry_object_4_model_fields_0(sand_ocean_land_scene_models_geometry_object_4_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_4 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_4.inc"
+    sand_ocean_land_scene_models_geometry_object_4_fields_0(&sand_ocean_land_scene_models_geometry_object_4_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_3_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_5_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_5_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_5_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_5_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_5_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_5[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_5.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_5_fields_0(sand_ocean_land_scene_models_geometry_meshes_5_1_materials, sand_ocean_land_scene_models_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_5_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_5_model.inc"
+    sand_ocean_land_scene_models_geometry_object_5_model_fields_0(sand_ocean_land_scene_models_geometry_object_5_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_5, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_5 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_5.inc"
+    sand_ocean_land_scene_models_geometry_object_5_fields_0(&sand_ocean_land_scene_models_geometry_object_5_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_1_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_2_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_3_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_6_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_6_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_6_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_6_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_6_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_6_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_6_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_6_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_6_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_6_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_6[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_6.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_6_fields_0(sand_ocean_land_scene_models_geometry_meshes_6_1_materials, sand_ocean_land_scene_models_geometry_meshes_6_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_6_fields_1(sand_ocean_land_scene_models_geometry_meshes_6_2_materials, sand_ocean_land_scene_models_geometry_meshes_6_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_6_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_6_model.inc"
+    sand_ocean_land_scene_models_geometry_object_6_model_fields_0(sand_ocean_land_scene_models_geometry_object_6_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_6, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_6 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_6.inc"
+    sand_ocean_land_scene_models_geometry_object_6_fields_0(&sand_ocean_land_scene_models_geometry_object_6_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_1_components[103] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_2_components[103] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_3_components[214] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_7_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_7_vertex_arrays.inc"
+    { sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_1_components) },
+    { sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_fields_1(sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_2_components) },
+    { sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_fields_2(sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_3_components) },
+    { sand_ocean_land_scene_models_geometry_model_7_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_7_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_7_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_7_1_display_list[736] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_7_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_7[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_7.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_7_fields_0(sand_ocean_land_scene_models_geometry_meshes_7_1_materials, sand_ocean_land_scene_models_geometry_meshes_7_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_7 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_7.inc"
+    sand_ocean_land_scene_models_geometry_model_7_fields_0(sand_ocean_land_scene_models_geometry_model_7_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_7, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_7 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_7.inc"
+    sand_ocean_land_scene_models_geometry_object_7_fields_0(&sand_ocean_land_scene_models_geometry_model_7, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_1_components[65] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_2_components[65] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_3_components[152] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_8_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_8_vertex_arrays.inc"
+    { sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_1_components) },
+    { sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_fields_1(sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_2_components) },
+    { sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_fields_2(sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_3_components) },
+    { sand_ocean_land_scene_models_geometry_model_8_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_8_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_8_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_8_1_display_list[544] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_8_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_8[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_8.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_8_fields_0(sand_ocean_land_scene_models_geometry_meshes_8_1_materials, sand_ocean_land_scene_models_geometry_meshes_8_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_8 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_8.inc"
+    sand_ocean_land_scene_models_geometry_model_8_fields_0(sand_ocean_land_scene_models_geometry_model_8_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_8, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_8 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_8.inc"
+    sand_ocean_land_scene_models_geometry_object_8_fields_0(&sand_ocean_land_scene_models_geometry_model_8, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_1_components[97] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_2_components[97] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_3_components[122] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_9_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_9_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_9_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_9_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_9_1_display_list[416] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_9_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_9[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_9.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_9_fields_0(sand_ocean_land_scene_models_geometry_meshes_9_1_materials, sand_ocean_land_scene_models_geometry_meshes_9_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_9_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_9_model.inc"
+    sand_ocean_land_scene_models_geometry_object_9_model_fields_0(sand_ocean_land_scene_models_geometry_object_9_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_9, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_9 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_9.inc"
+    sand_ocean_land_scene_models_geometry_object_9_fields_0(&sand_ocean_land_scene_models_geometry_object_9_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_1_components[68] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_2_components[68] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_3_components[102] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_10_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_10_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_10_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_10_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_10_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_10_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_10_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_10_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_10_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_10_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_10[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_10.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_10_fields_0(sand_ocean_land_scene_models_geometry_meshes_10_1_materials, sand_ocean_land_scene_models_geometry_meshes_10_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_10_fields_1(sand_ocean_land_scene_models_geometry_meshes_10_2_materials, sand_ocean_land_scene_models_geometry_meshes_10_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_10_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_10_model.inc"
+    sand_ocean_land_scene_models_geometry_object_10_model_fields_0(sand_ocean_land_scene_models_geometry_object_10_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_10, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_10 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_10.inc"
+    sand_ocean_land_scene_models_geometry_object_10_fields_0(&sand_ocean_land_scene_models_geometry_object_10_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_1_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_2_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_3_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_11_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_11_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_11_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_11_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_11_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_11_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_11[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_11.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_11_fields_0(sand_ocean_land_scene_models_geometry_meshes_11_1_materials, sand_ocean_land_scene_models_geometry_meshes_11_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_11_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_11_model.inc"
+    sand_ocean_land_scene_models_geometry_object_11_model_fields_0(sand_ocean_land_scene_models_geometry_object_11_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_11, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_11 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_11.inc"
+    sand_ocean_land_scene_models_geometry_object_11_fields_0(&sand_ocean_land_scene_models_geometry_object_11_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_1_components[53] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_2_components[53] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_3_components[82] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_12_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_12_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_12_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_12_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_12_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_12_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_12_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_12_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_12_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_12_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_12_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_12_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_12_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_12_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_12[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_12.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_12_fields_0(sand_ocean_land_scene_models_geometry_meshes_12_1_materials, sand_ocean_land_scene_models_geometry_meshes_12_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_12_fields_1(sand_ocean_land_scene_models_geometry_meshes_12_2_materials, sand_ocean_land_scene_models_geometry_meshes_12_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_12_fields_2(sand_ocean_land_scene_models_geometry_meshes_12_3_materials, sand_ocean_land_scene_models_geometry_meshes_12_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_12_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_12_model.inc"
+    sand_ocean_land_scene_models_geometry_object_12_model_fields_0(sand_ocean_land_scene_models_geometry_object_12_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_12, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_12 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_12.inc"
+    sand_ocean_land_scene_models_geometry_object_12_fields_0(&sand_ocean_land_scene_models_geometry_object_12_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_1_components[36] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_2_components[36] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_3_components[46] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_13_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_13_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_13_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_13_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_13_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_13_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_13_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_13_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_13_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_13_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_13_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_13_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_13_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_13_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_13[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_13.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_13_fields_0(sand_ocean_land_scene_models_geometry_meshes_13_1_materials, sand_ocean_land_scene_models_geometry_meshes_13_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_13_fields_1(sand_ocean_land_scene_models_geometry_meshes_13_2_materials, sand_ocean_land_scene_models_geometry_meshes_13_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_13_fields_2(sand_ocean_land_scene_models_geometry_meshes_13_3_materials, sand_ocean_land_scene_models_geometry_meshes_13_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_13_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_13_model.inc"
+    sand_ocean_land_scene_models_geometry_object_13_model_fields_0(sand_ocean_land_scene_models_geometry_object_13_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_13, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_13 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_13.inc"
+    sand_ocean_land_scene_models_geometry_object_13_fields_0(&sand_ocean_land_scene_models_geometry_object_13_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_1_components[26] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_2_components[26] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_3_components[34] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_14_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_14_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_14_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_14_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_14_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_14_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_14_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_14_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_14_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_14_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_14_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_14_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_14_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_14_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_14[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_14.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_14_fields_0(sand_ocean_land_scene_models_geometry_meshes_14_1_materials, sand_ocean_land_scene_models_geometry_meshes_14_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_14_fields_1(sand_ocean_land_scene_models_geometry_meshes_14_2_materials, sand_ocean_land_scene_models_geometry_meshes_14_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_14_fields_2(sand_ocean_land_scene_models_geometry_meshes_14_3_materials, sand_ocean_land_scene_models_geometry_meshes_14_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_14_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_14_model.inc"
+    sand_ocean_land_scene_models_geometry_object_14_model_fields_0(sand_ocean_land_scene_models_geometry_object_14_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_14 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_14.inc"
+    sand_ocean_land_scene_models_geometry_object_14_fields_0(&sand_ocean_land_scene_models_geometry_object_14_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_1_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_2_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_3_components[44] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_15_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_15_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_15_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_15_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_15_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_15_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_15_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_15_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_15_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_15_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_15_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_15_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_15_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_15_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_15[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_15.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_15_fields_0(sand_ocean_land_scene_models_geometry_meshes_15_1_materials, sand_ocean_land_scene_models_geometry_meshes_15_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_15_fields_1(sand_ocean_land_scene_models_geometry_meshes_15_2_materials, sand_ocean_land_scene_models_geometry_meshes_15_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_15_fields_2(sand_ocean_land_scene_models_geometry_meshes_15_3_materials, sand_ocean_land_scene_models_geometry_meshes_15_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_15_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_15_model.inc"
+    sand_ocean_land_scene_models_geometry_object_15_model_fields_0(sand_ocean_land_scene_models_geometry_object_15_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_15, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_15 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_15.inc"
+    sand_ocean_land_scene_models_geometry_object_15_fields_0(&sand_ocean_land_scene_models_geometry_object_15_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_16_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_16_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_16_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_16_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_16_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_16_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_16_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_16_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_16_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_16_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_16_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_16_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_16_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_16_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_16[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_16.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_16_fields_0(sand_ocean_land_scene_models_geometry_meshes_16_1_materials, sand_ocean_land_scene_models_geometry_meshes_16_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_16_fields_1(sand_ocean_land_scene_models_geometry_meshes_16_2_materials, sand_ocean_land_scene_models_geometry_meshes_16_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_16_fields_2(sand_ocean_land_scene_models_geometry_meshes_16_3_materials, sand_ocean_land_scene_models_geometry_meshes_16_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_16_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_16_model.inc"
+    sand_ocean_land_scene_models_geometry_object_16_model_fields_0(sand_ocean_land_scene_models_geometry_object_16_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_16, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_16 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_16.inc"
+    sand_ocean_land_scene_models_geometry_object_16_fields_0(&sand_ocean_land_scene_models_geometry_object_16_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_17_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_17_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_17_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_17_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_17_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_17_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_17_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_17_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_17_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_17_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_17_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_17_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_17_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_17_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_17_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_17_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_17[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_17.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_17_fields_0(sand_ocean_land_scene_models_geometry_meshes_17_1_materials, sand_ocean_land_scene_models_geometry_meshes_17_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_17_fields_1(sand_ocean_land_scene_models_geometry_meshes_17_2_materials, sand_ocean_land_scene_models_geometry_meshes_17_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_17_fields_2(sand_ocean_land_scene_models_geometry_meshes_17_3_materials, sand_ocean_land_scene_models_geometry_meshes_17_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_17 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_17.inc"
+    sand_ocean_land_scene_models_geometry_model_17_fields_0(sand_ocean_land_scene_models_geometry_model_17_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_17, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_17 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_17.inc"
+    sand_ocean_land_scene_models_geometry_object_17_fields_0(&sand_ocean_land_scene_models_geometry_model_17, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_1_components[12] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_2_components[12] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_3_components[12] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_18_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_18_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_18_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_18_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_18_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_18_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_18_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_18_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_18[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_18.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_18_fields_0(sand_ocean_land_scene_models_geometry_meshes_18_1_materials, sand_ocean_land_scene_models_geometry_meshes_18_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_18 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_18.inc"
+    sand_ocean_land_scene_models_geometry_model_18_fields_0(sand_ocean_land_scene_models_geometry_model_18_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_18, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_18 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_18.inc"
+    sand_ocean_land_scene_models_geometry_object_18_fields_0(&sand_ocean_land_scene_models_geometry_model_18, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_1_components[20] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_2_components[20] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_3_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_19_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_19_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_19_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_19_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_19_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_19_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_19_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_19_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_19[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_19.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_19_fields_0(sand_ocean_land_scene_models_geometry_meshes_19_1_materials, sand_ocean_land_scene_models_geometry_meshes_19_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_19 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_19.inc"
+    sand_ocean_land_scene_models_geometry_model_19_fields_0(sand_ocean_land_scene_models_geometry_model_19_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_19, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_19 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_19.inc"
+    sand_ocean_land_scene_models_geometry_object_19_fields_0(&sand_ocean_land_scene_models_geometry_model_19, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_1_components[69] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_2_components[69] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_3_components[123] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_20_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_20_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_20_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_20_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_20_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_20_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_20_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_20_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_20_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_20_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_20_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_20_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_4_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_20_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_5_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_20_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_20_6_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_20[6] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_20.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_20_fields_0(sand_ocean_land_scene_models_geometry_meshes_20_1_materials, sand_ocean_land_scene_models_geometry_meshes_20_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_20_fields_1(sand_ocean_land_scene_models_geometry_meshes_20_2_materials, sand_ocean_land_scene_models_geometry_meshes_20_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_20_fields_2(sand_ocean_land_scene_models_geometry_meshes_20_3_materials, sand_ocean_land_scene_models_geometry_meshes_20_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_20_fields_3(sand_ocean_land_scene_models_geometry_meshes_20_4_materials, sand_ocean_land_scene_models_geometry_meshes_20_4_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_20_fields_4(NULL, sand_ocean_land_scene_models_geometry_meshes_20_5_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_20_fields_5(NULL, sand_ocean_land_scene_models_geometry_meshes_20_6_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_20 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_20.inc"
+    sand_ocean_land_scene_models_geometry_model_20_fields_0(sand_ocean_land_scene_models_geometry_model_20_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_20, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_20 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_20.inc"
+    sand_ocean_land_scene_models_geometry_object_20_fields_0(&sand_ocean_land_scene_models_geometry_model_20, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_1_components[45] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_2_components[45] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_3_components[74] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_21_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_21_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_21_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_21_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_21_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_21_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_21_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_21_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_21_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_21_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_21_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_21_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_21_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_21[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_21.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_21_fields_0(sand_ocean_land_scene_models_geometry_meshes_21_1_materials, sand_ocean_land_scene_models_geometry_meshes_21_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_21_fields_1(sand_ocean_land_scene_models_geometry_meshes_21_2_materials, sand_ocean_land_scene_models_geometry_meshes_21_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_21_fields_2(sand_ocean_land_scene_models_geometry_meshes_21_3_materials, sand_ocean_land_scene_models_geometry_meshes_21_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_21_fields_3(sand_ocean_land_scene_models_geometry_meshes_21_4_materials, sand_ocean_land_scene_models_geometry_meshes_21_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_21 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_21.inc"
+    sand_ocean_land_scene_models_geometry_model_21_fields_0(sand_ocean_land_scene_models_geometry_model_21_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_21, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_21 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_21.inc"
+    sand_ocean_land_scene_models_geometry_object_21_fields_0(&sand_ocean_land_scene_models_geometry_model_21, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_1_components[147] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_2_components[147] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_3_components[168] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_22_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_22_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_22_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_22_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_22_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_22_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_22_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_22_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_22_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_22_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_22_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_22_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_22_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_22_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_22_3_display_list[352] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_22_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_22[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_22.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_22_fields_0(sand_ocean_land_scene_models_geometry_meshes_22_1_materials, sand_ocean_land_scene_models_geometry_meshes_22_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_22_fields_1(sand_ocean_land_scene_models_geometry_meshes_22_2_materials, sand_ocean_land_scene_models_geometry_meshes_22_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_22_fields_2(sand_ocean_land_scene_models_geometry_meshes_22_3_materials, sand_ocean_land_scene_models_geometry_meshes_22_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_22 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_22.inc"
+    sand_ocean_land_scene_models_geometry_model_22_fields_0(sand_ocean_land_scene_models_geometry_model_22_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_22, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_22 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_22.inc"
+    sand_ocean_land_scene_models_geometry_object_22_fields_0(&sand_ocean_land_scene_models_geometry_model_22, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_1_components[46] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_2_components[46] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_3_components[82] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_23_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_23_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_23_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_23_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_23_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_23_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_23_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_23_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_23[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_23.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_23_fields_0(sand_ocean_land_scene_models_geometry_meshes_23_1_materials, sand_ocean_land_scene_models_geometry_meshes_23_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_23 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_23.inc"
+    sand_ocean_land_scene_models_geometry_model_23_fields_0(sand_ocean_land_scene_models_geometry_model_23_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_23, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_23 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_23.inc"
+    sand_ocean_land_scene_models_geometry_object_23_fields_0(&sand_ocean_land_scene_models_geometry_model_23, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_1_components[36] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_2_components[36] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_3_components[61] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_24_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_24_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_24_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_24_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_24_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_24_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_24_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_24_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_24[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_24.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_24_fields_0(sand_ocean_land_scene_models_geometry_meshes_24_1_materials, sand_ocean_land_scene_models_geometry_meshes_24_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_24 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_24.inc"
+    sand_ocean_land_scene_models_geometry_model_24_fields_0(sand_ocean_land_scene_models_geometry_model_24_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_24, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_24 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_24.inc"
+    sand_ocean_land_scene_models_geometry_object_24_fields_0(&sand_ocean_land_scene_models_geometry_model_24, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_1_components[35] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_2_components[35] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_3_components[63] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_25_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_25_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_25_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_25_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_25_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_25_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_25_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_25_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_25[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_25.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_25_fields_0(sand_ocean_land_scene_models_geometry_meshes_25_1_materials, sand_ocean_land_scene_models_geometry_meshes_25_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_25 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_25.inc"
+    sand_ocean_land_scene_models_geometry_model_25_fields_0(sand_ocean_land_scene_models_geometry_model_25_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_25, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_25 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_25.inc"
+    sand_ocean_land_scene_models_geometry_object_25_fields_0(&sand_ocean_land_scene_models_geometry_model_25, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_1_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_2_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_3_components[71] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_26_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_26_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_26_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_26_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_26_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_26_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_26_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_26_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_26[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_26.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_26_fields_0(sand_ocean_land_scene_models_geometry_meshes_26_1_materials, sand_ocean_land_scene_models_geometry_meshes_26_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_26 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_26.inc"
+    sand_ocean_land_scene_models_geometry_model_26_fields_0(sand_ocean_land_scene_models_geometry_model_26_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_26, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_26 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_26.inc"
+    sand_ocean_land_scene_models_geometry_object_26_fields_0(&sand_ocean_land_scene_models_geometry_model_26, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_1_components[50] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_2_components[50] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_3_components[98] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_27_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_27_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_27_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_27_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_27_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_27_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_27_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_27_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_27[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_27.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_27_fields_0(sand_ocean_land_scene_models_geometry_meshes_27_1_materials, sand_ocean_land_scene_models_geometry_meshes_27_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_27 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_27.inc"
+    sand_ocean_land_scene_models_geometry_model_27_fields_0(sand_ocean_land_scene_models_geometry_model_27_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_27, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_27 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_27.inc"
+    sand_ocean_land_scene_models_geometry_object_27_fields_0(&sand_ocean_land_scene_models_geometry_model_27, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_1_components[45] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_2_components[45] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_3_components[83] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_28_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_28_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_28_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_28_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_28_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_28_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_28_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_28_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_28[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_28.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_28_fields_0(sand_ocean_land_scene_models_geometry_meshes_28_1_materials, sand_ocean_land_scene_models_geometry_meshes_28_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_28 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_28.inc"
+    sand_ocean_land_scene_models_geometry_model_28_fields_0(sand_ocean_land_scene_models_geometry_model_28_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_28, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_28 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_28.inc"
+    sand_ocean_land_scene_models_geometry_object_28_fields_0(&sand_ocean_land_scene_models_geometry_model_28, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_1_components[37] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_2_components[37] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_3_components[59] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_29_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_29_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_29_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_29_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_29_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_29_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_29_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_29_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_29_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_29_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_29_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_29_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_29_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_29_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_29[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_29.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_29_fields_0(sand_ocean_land_scene_models_geometry_meshes_29_1_materials, sand_ocean_land_scene_models_geometry_meshes_29_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_29_fields_1(sand_ocean_land_scene_models_geometry_meshes_29_2_materials, sand_ocean_land_scene_models_geometry_meshes_29_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_29_fields_2(sand_ocean_land_scene_models_geometry_meshes_29_3_materials, sand_ocean_land_scene_models_geometry_meshes_29_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_29_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_29_model.inc"
+    sand_ocean_land_scene_models_geometry_object_29_model_fields_0(sand_ocean_land_scene_models_geometry_object_29_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_29, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_29 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_29.inc"
+    sand_ocean_land_scene_models_geometry_object_29_fields_0(&sand_ocean_land_scene_models_geometry_object_29_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_1_components[37] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_2_components[37] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_3_components[59] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_30_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_30_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_30_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_30_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_30_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_30_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_30_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_30_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_30_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_30_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_30_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_30_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_30_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_30_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_30[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_30.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_30_fields_0(sand_ocean_land_scene_models_geometry_meshes_30_1_materials, sand_ocean_land_scene_models_geometry_meshes_30_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_30_fields_1(sand_ocean_land_scene_models_geometry_meshes_30_2_materials, sand_ocean_land_scene_models_geometry_meshes_30_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_30_fields_2(sand_ocean_land_scene_models_geometry_meshes_30_3_materials, sand_ocean_land_scene_models_geometry_meshes_30_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_30_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_30_model.inc"
+    sand_ocean_land_scene_models_geometry_object_30_model_fields_0(sand_ocean_land_scene_models_geometry_object_30_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_30, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_30 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_30.inc"
+    sand_ocean_land_scene_models_geometry_object_30_fields_0(&sand_ocean_land_scene_models_geometry_object_30_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_1_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_2_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_3_components[50] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_31_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_31_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_31_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_31_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_31_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_31_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_31_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_31_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_31_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_31_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_31_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_31_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_31[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_31.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_31_fields_0(sand_ocean_land_scene_models_geometry_meshes_31_1_materials, sand_ocean_land_scene_models_geometry_meshes_31_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_31_fields_1(sand_ocean_land_scene_models_geometry_meshes_31_2_materials, sand_ocean_land_scene_models_geometry_meshes_31_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_31_fields_2(NULL, sand_ocean_land_scene_models_geometry_meshes_31_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_31_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_31_model.inc"
+    sand_ocean_land_scene_models_geometry_object_31_model_fields_0(sand_ocean_land_scene_models_geometry_object_31_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_31, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_31 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_31.inc"
+    sand_ocean_land_scene_models_geometry_object_31_fields_0(&sand_ocean_land_scene_models_geometry_object_31_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_1_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_2_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_3_components[50] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_32_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_32_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_32_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_32_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_32_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_32_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_32_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_32_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_32_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_32_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_32_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_32_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_32[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_32.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_32_fields_0(sand_ocean_land_scene_models_geometry_meshes_32_1_materials, sand_ocean_land_scene_models_geometry_meshes_32_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_32_fields_1(sand_ocean_land_scene_models_geometry_meshes_32_2_materials, sand_ocean_land_scene_models_geometry_meshes_32_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_32_fields_2(NULL, sand_ocean_land_scene_models_geometry_meshes_32_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_32_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_32_model.inc"
+    sand_ocean_land_scene_models_geometry_object_32_model_fields_0(sand_ocean_land_scene_models_geometry_object_32_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_32, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_32 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_32.inc"
+    sand_ocean_land_scene_models_geometry_object_32_fields_0(&sand_ocean_land_scene_models_geometry_object_32_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_1_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_2_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_3_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_33_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_33_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_33_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_33_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_33_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_33_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_33[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_33.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_33_fields_0(sand_ocean_land_scene_models_geometry_meshes_33_1_materials, sand_ocean_land_scene_models_geometry_meshes_33_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_33_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_33_model.inc"
+    sand_ocean_land_scene_models_geometry_object_33_model_fields_0(sand_ocean_land_scene_models_geometry_object_33_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_33, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_33 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_33.inc"
+    sand_ocean_land_scene_models_geometry_object_33_fields_0(&sand_ocean_land_scene_models_geometry_object_33_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_1_components[17] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_2_components[17] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_3_components[34] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_34_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_34_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_34_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_34_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_34_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_34_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_34_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_34_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_34_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_34_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_34[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_34.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_34_fields_0(sand_ocean_land_scene_models_geometry_meshes_34_1_materials, sand_ocean_land_scene_models_geometry_meshes_34_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_34_fields_1(sand_ocean_land_scene_models_geometry_meshes_34_2_materials, sand_ocean_land_scene_models_geometry_meshes_34_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_34_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_34_model.inc"
+    sand_ocean_land_scene_models_geometry_object_34_model_fields_0(sand_ocean_land_scene_models_geometry_object_34_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_34, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_34 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_34.inc"
+    sand_ocean_land_scene_models_geometry_object_34_fields_0(&sand_ocean_land_scene_models_geometry_object_34_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_1_components[17] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_2_components[17] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_3_components[34] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_35_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_35_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_35_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_35_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_35_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_35_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_35_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_35_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_35_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_35_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_35[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_35.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_35_fields_0(sand_ocean_land_scene_models_geometry_meshes_35_1_materials, sand_ocean_land_scene_models_geometry_meshes_35_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_35_fields_1(sand_ocean_land_scene_models_geometry_meshes_35_2_materials, sand_ocean_land_scene_models_geometry_meshes_35_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_35_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_35_model.inc"
+    sand_ocean_land_scene_models_geometry_object_35_model_fields_0(sand_ocean_land_scene_models_geometry_object_35_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_35, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_35 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_35.inc"
+    sand_ocean_land_scene_models_geometry_object_35_fields_0(&sand_ocean_land_scene_models_geometry_object_35_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_1_components[15] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_2_components[15] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_3_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_36_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_36_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_36_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_36_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_36_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_36_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_36[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_36.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_36_fields_0(sand_ocean_land_scene_models_geometry_meshes_36_1_materials, sand_ocean_land_scene_models_geometry_meshes_36_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_36_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_36_model.inc"
+    sand_ocean_land_scene_models_geometry_object_36_model_fields_0(sand_ocean_land_scene_models_geometry_object_36_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_36, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_36 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_36.inc"
+    sand_ocean_land_scene_models_geometry_object_36_fields_0(&sand_ocean_land_scene_models_geometry_object_36_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_1_components[15] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_2_components[15] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_3_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_37_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_37_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_37_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_37_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_37_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_37_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_37[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_37.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_37_fields_0(sand_ocean_land_scene_models_geometry_meshes_37_1_materials, sand_ocean_land_scene_models_geometry_meshes_37_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_37_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_37_model.inc"
+    sand_ocean_land_scene_models_geometry_object_37_model_fields_0(sand_ocean_land_scene_models_geometry_object_37_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_37, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_37 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_37.inc"
+    sand_ocean_land_scene_models_geometry_object_37_fields_0(&sand_ocean_land_scene_models_geometry_object_37_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_1_components[53] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_2_components[53] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_3_components[100] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_38_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_38_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_38_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_38_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_38_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_38_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_38_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_38_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_38_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_38_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_38_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_38_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_38_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_38_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_38_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_38_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_38[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_38.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_38_fields_0(sand_ocean_land_scene_models_geometry_meshes_38_1_materials, sand_ocean_land_scene_models_geometry_meshes_38_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_38_fields_1(sand_ocean_land_scene_models_geometry_meshes_38_2_materials, sand_ocean_land_scene_models_geometry_meshes_38_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_38_fields_2(NULL, sand_ocean_land_scene_models_geometry_meshes_38_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_38_fields_3(sand_ocean_land_scene_models_geometry_meshes_38_4_materials, sand_ocean_land_scene_models_geometry_meshes_38_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_38_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_38_model.inc"
+    sand_ocean_land_scene_models_geometry_object_38_model_fields_0(sand_ocean_land_scene_models_geometry_object_38_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_38, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_38 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_38.inc"
+    sand_ocean_land_scene_models_geometry_object_38_fields_0(&sand_ocean_land_scene_models_geometry_object_38_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_1_components[53] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_2_components[53] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_3_components[100] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_39_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_39_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_39_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_39_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_39_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_39_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_39_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_39_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_39_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_39_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_39_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_39_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_39_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_39_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_39_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_39_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_39[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_39.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_39_fields_0(sand_ocean_land_scene_models_geometry_meshes_39_1_materials, sand_ocean_land_scene_models_geometry_meshes_39_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_39_fields_1(sand_ocean_land_scene_models_geometry_meshes_39_2_materials, sand_ocean_land_scene_models_geometry_meshes_39_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_39_fields_2(NULL, sand_ocean_land_scene_models_geometry_meshes_39_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_39_fields_3(sand_ocean_land_scene_models_geometry_meshes_39_4_materials, sand_ocean_land_scene_models_geometry_meshes_39_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_39_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_39_model.inc"
+    sand_ocean_land_scene_models_geometry_object_39_model_fields_0(sand_ocean_land_scene_models_geometry_object_39_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_39, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_39 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_39.inc"
+    sand_ocean_land_scene_models_geometry_object_39_fields_0(&sand_ocean_land_scene_models_geometry_object_39_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_1_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_2_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_3_components[30] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_40_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_40_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_40_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_40_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_40_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_40_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_40_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_40_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_40_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_40_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_40[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_40.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_40_fields_0(sand_ocean_land_scene_models_geometry_meshes_40_1_materials, sand_ocean_land_scene_models_geometry_meshes_40_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_40_fields_1(sand_ocean_land_scene_models_geometry_meshes_40_2_materials, sand_ocean_land_scene_models_geometry_meshes_40_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_40_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_40_model.inc"
+    sand_ocean_land_scene_models_geometry_object_40_model_fields_0(sand_ocean_land_scene_models_geometry_object_40_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_40, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_40 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_40.inc"
+    sand_ocean_land_scene_models_geometry_object_40_fields_0(&sand_ocean_land_scene_models_geometry_object_40_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_1_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_2_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_3_components[30] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_41_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_41_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_41_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_41_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_41_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_41_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_41_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_41_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_41_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_41_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_41[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_41.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_41_fields_0(sand_ocean_land_scene_models_geometry_meshes_41_1_materials, sand_ocean_land_scene_models_geometry_meshes_41_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_41_fields_1(sand_ocean_land_scene_models_geometry_meshes_41_2_materials, sand_ocean_land_scene_models_geometry_meshes_41_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_41_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_41_model.inc"
+    sand_ocean_land_scene_models_geometry_object_41_model_fields_0(sand_ocean_land_scene_models_geometry_object_41_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_41, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_41 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_41.inc"
+    sand_ocean_land_scene_models_geometry_object_41_fields_0(&sand_ocean_land_scene_models_geometry_object_41_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_1_components[4] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_2_components[4] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_3_components[4] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_42_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_42_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_42_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_42_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_42_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_42_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_42[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_42.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_42_fields_0(sand_ocean_land_scene_models_geometry_meshes_42_1_materials, sand_ocean_land_scene_models_geometry_meshes_42_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_42_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_42_model.inc"
+    sand_ocean_land_scene_models_geometry_object_42_model_fields_0(sand_ocean_land_scene_models_geometry_object_42_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_42, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_42 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_42.inc"
+    sand_ocean_land_scene_models_geometry_object_42_fields_0(&sand_ocean_land_scene_models_geometry_object_42_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_1_components[4] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_2_components[4] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_3_components[4] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_43_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_43_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_43_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_43_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_43_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_43_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_43[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_43.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_43_fields_0(sand_ocean_land_scene_models_geometry_meshes_43_1_materials, sand_ocean_land_scene_models_geometry_meshes_43_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_43_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_43_model.inc"
+    sand_ocean_land_scene_models_geometry_object_43_model_fields_0(sand_ocean_land_scene_models_geometry_object_43_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_43, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_43 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_43.inc"
+    sand_ocean_land_scene_models_geometry_object_43_fields_0(&sand_ocean_land_scene_models_geometry_object_43_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_1_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_2_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_3_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_44_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_44_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_44_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_44_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_44_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_44_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_44[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_44.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_44_fields_0(sand_ocean_land_scene_models_geometry_meshes_44_1_materials, sand_ocean_land_scene_models_geometry_meshes_44_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_44_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_44_model.inc"
+    sand_ocean_land_scene_models_geometry_object_44_model_fields_0(sand_ocean_land_scene_models_geometry_object_44_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_44, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_44 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_44.inc"
+    sand_ocean_land_scene_models_geometry_object_44_fields_0(&sand_ocean_land_scene_models_geometry_object_44_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_1_components[7] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_2_components[7] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_3_components[7] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_45_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_45_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_45_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_45_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_45_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_45_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_45[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_45.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_45_fields_0(sand_ocean_land_scene_models_geometry_meshes_45_1_materials, sand_ocean_land_scene_models_geometry_meshes_45_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_45_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_45_model.inc"
+    sand_ocean_land_scene_models_geometry_object_45_model_fields_0(sand_ocean_land_scene_models_geometry_object_45_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_45, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_45 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_45.inc"
+    sand_ocean_land_scene_models_geometry_object_45_fields_0(&sand_ocean_land_scene_models_geometry_object_45_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_46_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_46_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_46_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_46_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_46_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_46_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_46_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_46_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_46_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_46_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_46_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_46_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_46_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_46_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_46[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_46.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_46_fields_0(sand_ocean_land_scene_models_geometry_meshes_46_1_materials, sand_ocean_land_scene_models_geometry_meshes_46_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_46_fields_1(sand_ocean_land_scene_models_geometry_meshes_46_2_materials, sand_ocean_land_scene_models_geometry_meshes_46_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_46_fields_2(sand_ocean_land_scene_models_geometry_meshes_46_3_materials, sand_ocean_land_scene_models_geometry_meshes_46_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_46_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_46_model.inc"
+    sand_ocean_land_scene_models_geometry_object_46_model_fields_0(sand_ocean_land_scene_models_geometry_object_46_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_46, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_46 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_46.inc"
+    sand_ocean_land_scene_models_geometry_object_46_fields_0(&sand_ocean_land_scene_models_geometry_object_46_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_1_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_2_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_3_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_47_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_47_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_47_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_47_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_47_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_47_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_47[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_47.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_47_fields_0(sand_ocean_land_scene_models_geometry_meshes_47_1_materials, sand_ocean_land_scene_models_geometry_meshes_47_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_47_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_47_model.inc"
+    sand_ocean_land_scene_models_geometry_object_47_model_fields_0(sand_ocean_land_scene_models_geometry_object_47_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_47, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_47 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_47.inc"
+    sand_ocean_land_scene_models_geometry_object_47_fields_0(&sand_ocean_land_scene_models_geometry_object_47_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_1_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_2_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_3_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_48_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_48_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_48_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_48_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_48_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_48_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_48_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_48_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_48_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_48_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_48_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_48_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_48[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_48.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_48_fields_0(sand_ocean_land_scene_models_geometry_meshes_48_1_materials, sand_ocean_land_scene_models_geometry_meshes_48_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_48_fields_1(sand_ocean_land_scene_models_geometry_meshes_48_2_materials, sand_ocean_land_scene_models_geometry_meshes_48_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_48 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_48.inc"
+    sand_ocean_land_scene_models_geometry_model_48_fields_0(sand_ocean_land_scene_models_geometry_model_48_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_48, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_48 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_48.inc"
+    sand_ocean_land_scene_models_geometry_object_48_fields_0(&sand_ocean_land_scene_models_geometry_model_48, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_1_components[52] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_2_components[52] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_3_components[110] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_49_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_49_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_49_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_49_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_49_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_49_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_49_1_display_list[384] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_49_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_49[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_49.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_49_fields_0(sand_ocean_land_scene_models_geometry_meshes_49_1_materials, sand_ocean_land_scene_models_geometry_meshes_49_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_49 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_49.inc"
+    sand_ocean_land_scene_models_geometry_model_49_fields_0(sand_ocean_land_scene_models_geometry_model_49_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_49, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_49 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_49.inc"
+    sand_ocean_land_scene_models_geometry_object_49_fields_0(&sand_ocean_land_scene_models_geometry_model_49, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_1_components[48] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_2_components[48] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_3_components[134] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_50_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_50_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_50_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_50_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_50_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_50_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_50_1_display_list[480] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_50_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_50[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_50.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_50_fields_0(sand_ocean_land_scene_models_geometry_meshes_50_1_materials, sand_ocean_land_scene_models_geometry_meshes_50_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_50 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_50.inc"
+    sand_ocean_land_scene_models_geometry_model_50_fields_0(sand_ocean_land_scene_models_geometry_model_50_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_50, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_50 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_50.inc"
+    sand_ocean_land_scene_models_geometry_object_50_fields_0(&sand_ocean_land_scene_models_geometry_model_50, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_1_components[60] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_2_components[60] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_3_components[138] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_51_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_51_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_51_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_51_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_51_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_51_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_51_1_display_list[544] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_51_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_51[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_51.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_51_fields_0(sand_ocean_land_scene_models_geometry_meshes_51_1_materials, sand_ocean_land_scene_models_geometry_meshes_51_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_51 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_51.inc"
+    sand_ocean_land_scene_models_geometry_model_51_fields_0(sand_ocean_land_scene_models_geometry_model_51_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_51, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_51 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_51.inc"
+    sand_ocean_land_scene_models_geometry_object_51_fields_0(&sand_ocean_land_scene_models_geometry_model_51, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_1_components[117] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_2_components[117] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_3_components[171] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_52_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_52_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_52_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_52_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_52_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_52_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_52_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_52_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_52_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_52_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_52_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_52_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_52_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_52_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_52[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_52.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_52_fields_0(sand_ocean_land_scene_models_geometry_meshes_52_1_materials, sand_ocean_land_scene_models_geometry_meshes_52_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_52_fields_1(sand_ocean_land_scene_models_geometry_meshes_52_2_materials, sand_ocean_land_scene_models_geometry_meshes_52_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_52_fields_2(sand_ocean_land_scene_models_geometry_meshes_52_3_materials, sand_ocean_land_scene_models_geometry_meshes_52_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_52_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_52_model.inc"
+    sand_ocean_land_scene_models_geometry_object_52_model_fields_0(sand_ocean_land_scene_models_geometry_object_52_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_52, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_52 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_52.inc"
+    sand_ocean_land_scene_models_geometry_object_52_fields_0(&sand_ocean_land_scene_models_geometry_object_52_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_1_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_2_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_3_components[54] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_53_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_53_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_53_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_53_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_53_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_53_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_53_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_53_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_53_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_53_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_53_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_53_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_53_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_53_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_53[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_53.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_53_fields_0(sand_ocean_land_scene_models_geometry_meshes_53_1_materials, sand_ocean_land_scene_models_geometry_meshes_53_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_53_fields_1(sand_ocean_land_scene_models_geometry_meshes_53_2_materials, sand_ocean_land_scene_models_geometry_meshes_53_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_53_fields_2(sand_ocean_land_scene_models_geometry_meshes_53_3_materials, sand_ocean_land_scene_models_geometry_meshes_53_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_53_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_53_model.inc"
+    sand_ocean_land_scene_models_geometry_object_53_model_fields_0(sand_ocean_land_scene_models_geometry_object_53_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_53, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_53 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_53.inc"
+    sand_ocean_land_scene_models_geometry_object_53_fields_0(&sand_ocean_land_scene_models_geometry_object_53_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_1_components[44] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_2_components[44] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_3_components[78] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_54_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_54_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_54_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_54_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_54_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_54_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_54_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_54_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_54_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_54_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_54_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_54_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_54_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_54[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_54.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_54_fields_0(sand_ocean_land_scene_models_geometry_meshes_54_1_materials, sand_ocean_land_scene_models_geometry_meshes_54_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_54_fields_1(sand_ocean_land_scene_models_geometry_meshes_54_2_materials, sand_ocean_land_scene_models_geometry_meshes_54_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_54_fields_2(sand_ocean_land_scene_models_geometry_meshes_54_3_materials, sand_ocean_land_scene_models_geometry_meshes_54_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_54_fields_3(sand_ocean_land_scene_models_geometry_meshes_54_4_materials, sand_ocean_land_scene_models_geometry_meshes_54_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_54 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_54.inc"
+    sand_ocean_land_scene_models_geometry_model_54_fields_0(sand_ocean_land_scene_models_geometry_model_54_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_54, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_54 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_54.inc"
+    sand_ocean_land_scene_models_geometry_object_54_fields_0(&sand_ocean_land_scene_models_geometry_model_54, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_1_components[146] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_2_components[146] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_3_components[168] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_55_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_55_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_55_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_55_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_55_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_55_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_55_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_55_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_55_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_55_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_55_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_55_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_55_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_55_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_55_3_display_list[352] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_55_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_55[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_55.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_55_fields_0(sand_ocean_land_scene_models_geometry_meshes_55_1_materials, sand_ocean_land_scene_models_geometry_meshes_55_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_55_fields_1(sand_ocean_land_scene_models_geometry_meshes_55_2_materials, sand_ocean_land_scene_models_geometry_meshes_55_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_55_fields_2(sand_ocean_land_scene_models_geometry_meshes_55_3_materials, sand_ocean_land_scene_models_geometry_meshes_55_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_55 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_55.inc"
+    sand_ocean_land_scene_models_geometry_model_55_fields_0(sand_ocean_land_scene_models_geometry_model_55_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_55, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_55 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_55.inc"
+    sand_ocean_land_scene_models_geometry_object_55_fields_0(&sand_ocean_land_scene_models_geometry_model_55, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_1_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_2_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_3_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_56_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_56_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_56_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_56_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_56_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_56_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_56[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_56.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_56_fields_0(sand_ocean_land_scene_models_geometry_meshes_56_1_materials, sand_ocean_land_scene_models_geometry_meshes_56_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_56_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_56_model.inc"
+    sand_ocean_land_scene_models_geometry_object_56_model_fields_0(sand_ocean_land_scene_models_geometry_object_56_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_56, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_56 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_56.inc"
+    sand_ocean_land_scene_models_geometry_object_56_fields_0(&sand_ocean_land_scene_models_geometry_object_56_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_1_components[91] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_2_components[91] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_3_components[200] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_57_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_57_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_57_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_57_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_57_1_display_list[672] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_57_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_57[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_57.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_57_fields_0(sand_ocean_land_scene_models_geometry_meshes_57_1_materials, sand_ocean_land_scene_models_geometry_meshes_57_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_57_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_57_model.inc"
+    sand_ocean_land_scene_models_geometry_object_57_model_fields_0(sand_ocean_land_scene_models_geometry_object_57_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_57, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_57 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_57.inc"
+    sand_ocean_land_scene_models_geometry_object_57_fields_0(&sand_ocean_land_scene_models_geometry_object_57_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_1_components[91] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_2_components[91] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_3_components[202] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_58_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_58_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_58_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_58_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_58_1_display_list[704] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_58_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_58[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_58.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_58_fields_0(sand_ocean_land_scene_models_geometry_meshes_58_1_materials, sand_ocean_land_scene_models_geometry_meshes_58_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_58_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_58_model.inc"
+    sand_ocean_land_scene_models_geometry_object_58_model_fields_0(sand_ocean_land_scene_models_geometry_object_58_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_58, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_58 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_58.inc"
+    sand_ocean_land_scene_models_geometry_object_58_fields_0(&sand_ocean_land_scene_models_geometry_object_58_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_1_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_2_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_3_components[66] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_59_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_59_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_59_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_59_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_59_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_59_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_59_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_59_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_59_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_59_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_59_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_59_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_59_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_59_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_59[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_59.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_59_fields_0(sand_ocean_land_scene_models_geometry_meshes_59_1_materials, sand_ocean_land_scene_models_geometry_meshes_59_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_59_fields_1(sand_ocean_land_scene_models_geometry_meshes_59_2_materials, sand_ocean_land_scene_models_geometry_meshes_59_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_59_fields_2(sand_ocean_land_scene_models_geometry_meshes_59_3_materials, sand_ocean_land_scene_models_geometry_meshes_59_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_59_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_59_model.inc"
+    sand_ocean_land_scene_models_geometry_object_59_model_fields_0(sand_ocean_land_scene_models_geometry_object_59_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_59, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_59 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_59.inc"
+    sand_ocean_land_scene_models_geometry_object_59_fields_0(&sand_ocean_land_scene_models_geometry_object_59_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_1_components[25] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_2_components[25] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_3_components[40] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_60_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_60_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_60_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_60_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_60_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_60_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_60_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_60_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_60_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_60_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_60[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_60.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_60_fields_0(sand_ocean_land_scene_models_geometry_meshes_60_1_materials, sand_ocean_land_scene_models_geometry_meshes_60_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_60_fields_1(sand_ocean_land_scene_models_geometry_meshes_60_2_materials, sand_ocean_land_scene_models_geometry_meshes_60_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_60_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_60_model.inc"
+    sand_ocean_land_scene_models_geometry_object_60_model_fields_0(sand_ocean_land_scene_models_geometry_object_60_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_60, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_60 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_60.inc"
+    sand_ocean_land_scene_models_geometry_object_60_fields_0(&sand_ocean_land_scene_models_geometry_object_60_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_1_components[51] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_2_components[51] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_3_components[78] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_61_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_61_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_61_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_61_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_61_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_61_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_61_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_61_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_61_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_61_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_61_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_61_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_61[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_61.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_61_fields_0(sand_ocean_land_scene_models_geometry_meshes_61_1_materials, sand_ocean_land_scene_models_geometry_meshes_61_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_61_fields_1(sand_ocean_land_scene_models_geometry_meshes_61_2_materials, sand_ocean_land_scene_models_geometry_meshes_61_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_61 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_61.inc"
+    sand_ocean_land_scene_models_geometry_model_61_fields_0(sand_ocean_land_scene_models_geometry_model_61_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_61, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_61 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_61.inc"
+    sand_ocean_land_scene_models_geometry_object_61_fields_0(&sand_ocean_land_scene_models_geometry_model_61, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_1_components[107] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_2_components[107] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_3_components[132] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_62_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_62_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_62_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_62_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_62_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_62_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_62_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_62_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_62_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_62_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_62_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_62_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_62_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_62[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_62.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_62_fields_0(sand_ocean_land_scene_models_geometry_meshes_62_1_materials, sand_ocean_land_scene_models_geometry_meshes_62_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_62_fields_1(sand_ocean_land_scene_models_geometry_meshes_62_2_materials, sand_ocean_land_scene_models_geometry_meshes_62_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_62_fields_2(sand_ocean_land_scene_models_geometry_meshes_62_3_materials, sand_ocean_land_scene_models_geometry_meshes_62_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_62_fields_3(sand_ocean_land_scene_models_geometry_meshes_62_4_materials, sand_ocean_land_scene_models_geometry_meshes_62_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_62 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_62.inc"
+    sand_ocean_land_scene_models_geometry_model_62_fields_0(sand_ocean_land_scene_models_geometry_model_62_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_62, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_62 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_62.inc"
+    sand_ocean_land_scene_models_geometry_object_62_fields_0(&sand_ocean_land_scene_models_geometry_model_62, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_1_components[46] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_2_components[46] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_3_components[52] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_63_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_63_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_63_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_63_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_63_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_63_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_63_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_63_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_63_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_63_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_63_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_63_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_63_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_63[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_63.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_63_fields_0(sand_ocean_land_scene_models_geometry_meshes_63_1_materials, sand_ocean_land_scene_models_geometry_meshes_63_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_63_fields_1(sand_ocean_land_scene_models_geometry_meshes_63_2_materials, sand_ocean_land_scene_models_geometry_meshes_63_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_63_fields_2(sand_ocean_land_scene_models_geometry_meshes_63_3_materials, sand_ocean_land_scene_models_geometry_meshes_63_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_63_fields_3(sand_ocean_land_scene_models_geometry_meshes_63_4_materials, sand_ocean_land_scene_models_geometry_meshes_63_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_63 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_63.inc"
+    sand_ocean_land_scene_models_geometry_model_63_fields_0(sand_ocean_land_scene_models_geometry_model_63_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_63, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_63 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_63.inc"
+    sand_ocean_land_scene_models_geometry_object_63_fields_0(&sand_ocean_land_scene_models_geometry_model_63, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_1_components[75] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_2_components[75] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_3_components[114] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_64_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_64_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_64_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_64_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_64_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_64_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_64_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_64_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_64_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_64_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_64_2_display_list[288] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_64_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_64[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_64.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_64_fields_0(sand_ocean_land_scene_models_geometry_meshes_64_1_materials, sand_ocean_land_scene_models_geometry_meshes_64_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_64_fields_1(sand_ocean_land_scene_models_geometry_meshes_64_2_materials, sand_ocean_land_scene_models_geometry_meshes_64_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_64 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_64.inc"
+    sand_ocean_land_scene_models_geometry_model_64_fields_0(sand_ocean_land_scene_models_geometry_model_64_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_64, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_64 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_64.inc"
+    sand_ocean_land_scene_models_geometry_object_64_fields_0(&sand_ocean_land_scene_models_geometry_model_64, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_1_components[74] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_2_components[74] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_3_components[110] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_65_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_65_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_65_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_65_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_65_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_65_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_65_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_65_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_65_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_65_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_65_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_65_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_65[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_65.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_65_fields_0(sand_ocean_land_scene_models_geometry_meshes_65_1_materials, sand_ocean_land_scene_models_geometry_meshes_65_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_65_fields_1(sand_ocean_land_scene_models_geometry_meshes_65_2_materials, sand_ocean_land_scene_models_geometry_meshes_65_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_65 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_65.inc"
+    sand_ocean_land_scene_models_geometry_model_65_fields_0(sand_ocean_land_scene_models_geometry_model_65_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_65, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_65 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_65.inc"
+    sand_ocean_land_scene_models_geometry_object_65_fields_0(&sand_ocean_land_scene_models_geometry_model_65, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_1_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_2_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_3_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_66_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_66_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_66_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_66_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_66_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_66_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_66_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_66_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_66[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_66.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_66_fields_0(sand_ocean_land_scene_models_geometry_meshes_66_1_materials, sand_ocean_land_scene_models_geometry_meshes_66_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_66 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_66.inc"
+    sand_ocean_land_scene_models_geometry_model_66_fields_0(sand_ocean_land_scene_models_geometry_model_66_vertex_arrays, NULL, NULL, sand_ocean_land_scene_models_geometry_meshes_66)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_66 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_66.inc"
+    sand_ocean_land_scene_models_geometry_object_66_fields_0(&sand_ocean_land_scene_models_geometry_model_66, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_1_components[140] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_2_components[140] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_3_components[208] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_67_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_67_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_67_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_67_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_67_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_67_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_67_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_67_5_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_5_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_67_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_67_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_67_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_67_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_4_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_67_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_67_5_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_67[5] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_67.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_67_fields_0(sand_ocean_land_scene_models_geometry_meshes_67_1_materials, sand_ocean_land_scene_models_geometry_meshes_67_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_67_fields_1(sand_ocean_land_scene_models_geometry_meshes_67_2_materials, sand_ocean_land_scene_models_geometry_meshes_67_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_67_fields_2(sand_ocean_land_scene_models_geometry_meshes_67_3_materials, sand_ocean_land_scene_models_geometry_meshes_67_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_67_fields_3(NULL, sand_ocean_land_scene_models_geometry_meshes_67_4_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_67_fields_4(sand_ocean_land_scene_models_geometry_meshes_67_5_materials, sand_ocean_land_scene_models_geometry_meshes_67_5_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_67 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_67.inc"
+    sand_ocean_land_scene_models_geometry_model_67_fields_0(sand_ocean_land_scene_models_geometry_model_67_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_67, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_67 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_67.inc"
+    sand_ocean_land_scene_models_geometry_object_67_fields_0(&sand_ocean_land_scene_models_geometry_model_67, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_1_components[12] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_2_components[12] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_3_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_68_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_68_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_68_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_68_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_68_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_68_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_68_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_68_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_68_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_68_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_68_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_68_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_68[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_68.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_68_fields_0(sand_ocean_land_scene_models_geometry_meshes_68_1_materials, sand_ocean_land_scene_models_geometry_meshes_68_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_68_fields_1(sand_ocean_land_scene_models_geometry_meshes_68_2_materials, sand_ocean_land_scene_models_geometry_meshes_68_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_68 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_68.inc"
+    sand_ocean_land_scene_models_geometry_model_68_fields_0(sand_ocean_land_scene_models_geometry_model_68_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_68, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_68 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_68.inc"
+    sand_ocean_land_scene_models_geometry_object_68_fields_0(&sand_ocean_land_scene_models_geometry_model_68, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_1_components[69] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_2_components[69] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_3_components[89] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_69_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_69_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_69_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_69_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_69_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_69_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_69_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_69_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_69_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_69_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_69_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_69_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_69_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_69[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_69.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_69_fields_0(sand_ocean_land_scene_models_geometry_meshes_69_1_materials, sand_ocean_land_scene_models_geometry_meshes_69_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_69_fields_1(sand_ocean_land_scene_models_geometry_meshes_69_2_materials, sand_ocean_land_scene_models_geometry_meshes_69_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_69_fields_2(sand_ocean_land_scene_models_geometry_meshes_69_3_materials, sand_ocean_land_scene_models_geometry_meshes_69_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_69_fields_3(sand_ocean_land_scene_models_geometry_meshes_69_4_materials, sand_ocean_land_scene_models_geometry_meshes_69_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_69 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_69.inc"
+    sand_ocean_land_scene_models_geometry_model_69_fields_0(sand_ocean_land_scene_models_geometry_model_69_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_69, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_69 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_69.inc"
+    sand_ocean_land_scene_models_geometry_object_69_fields_0(&sand_ocean_land_scene_models_geometry_model_69, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_1_components[69] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_2_components[69] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_3_components[89] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_70_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_70_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_70_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_70_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_70_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_70_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_70_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_3_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_70_4_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_4_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_70_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_70_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_70_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_3_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_70_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_70_4_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_70[4] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_70.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_70_fields_0(sand_ocean_land_scene_models_geometry_meshes_70_1_materials, sand_ocean_land_scene_models_geometry_meshes_70_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_70_fields_1(sand_ocean_land_scene_models_geometry_meshes_70_2_materials, sand_ocean_land_scene_models_geometry_meshes_70_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_70_fields_2(sand_ocean_land_scene_models_geometry_meshes_70_3_materials, sand_ocean_land_scene_models_geometry_meshes_70_3_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_70_fields_3(sand_ocean_land_scene_models_geometry_meshes_70_4_materials, sand_ocean_land_scene_models_geometry_meshes_70_4_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_70 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_70.inc"
+    sand_ocean_land_scene_models_geometry_model_70_fields_0(sand_ocean_land_scene_models_geometry_model_70_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_70, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_70 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_70.inc"
+    sand_ocean_land_scene_models_geometry_object_70_fields_0(&sand_ocean_land_scene_models_geometry_model_70, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_1_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_2_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_3_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_71_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_71_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_71_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_71_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_71_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_71_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_71_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_71_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_71[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_71.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_71_fields_0(sand_ocean_land_scene_models_geometry_meshes_71_1_materials, sand_ocean_land_scene_models_geometry_meshes_71_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_71 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_71.inc"
+    sand_ocean_land_scene_models_geometry_model_71_fields_0(sand_ocean_land_scene_models_geometry_model_71_vertex_arrays, NULL, NULL, sand_ocean_land_scene_models_geometry_meshes_71)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_71 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_71.inc"
+    sand_ocean_land_scene_models_geometry_object_71_fields_0(&sand_ocean_land_scene_models_geometry_model_71, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_1_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_2_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_3_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_72_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_72_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_72_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_72_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_72_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_72_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_72_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_72_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_72[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_72.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_72_fields_0(sand_ocean_land_scene_models_geometry_meshes_72_1_materials, sand_ocean_land_scene_models_geometry_meshes_72_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_72 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_72.inc"
+    sand_ocean_land_scene_models_geometry_model_72_fields_0(sand_ocean_land_scene_models_geometry_model_72_vertex_arrays, NULL, NULL, sand_ocean_land_scene_models_geometry_meshes_72)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_72 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_72.inc"
+    sand_ocean_land_scene_models_geometry_object_72_fields_0(&sand_ocean_land_scene_models_geometry_model_72, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_1_components[13] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_2_components[13] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_3_components[20] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_73_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_73_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_73_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_73_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_73_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_73_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_73_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_73_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_73_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_73_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_73_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_73_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_73[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_73.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_73_fields_0(sand_ocean_land_scene_models_geometry_meshes_73_1_materials, sand_ocean_land_scene_models_geometry_meshes_73_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_73_fields_1(sand_ocean_land_scene_models_geometry_meshes_73_2_materials, sand_ocean_land_scene_models_geometry_meshes_73_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_73 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_73.inc"
+    sand_ocean_land_scene_models_geometry_model_73_fields_0(sand_ocean_land_scene_models_geometry_model_73_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_73, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_73 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_73.inc"
+    sand_ocean_land_scene_models_geometry_object_73_fields_0(&sand_ocean_land_scene_models_geometry_model_73, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_1_components[13] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_2_components[13] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_3_components[20] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_74_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_74_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_74_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_74_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_74_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_74_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_74_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_74_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_74_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_74_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_74_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_74_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_74[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_74.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_74_fields_0(sand_ocean_land_scene_models_geometry_meshes_74_1_materials, sand_ocean_land_scene_models_geometry_meshes_74_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_74_fields_1(sand_ocean_land_scene_models_geometry_meshes_74_2_materials, sand_ocean_land_scene_models_geometry_meshes_74_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_74 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_74.inc"
+    sand_ocean_land_scene_models_geometry_model_74_fields_0(sand_ocean_land_scene_models_geometry_model_74_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_74, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_74 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_74.inc"
+    sand_ocean_land_scene_models_geometry_object_74_fields_0(&sand_ocean_land_scene_models_geometry_model_74, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_1_components[17] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_2_components[17] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_3_components[25] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_75_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_75_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_75_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_75_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_75_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_75_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_75_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_75_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_75_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_75_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_75[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_75.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_75_fields_0(sand_ocean_land_scene_models_geometry_meshes_75_1_materials, sand_ocean_land_scene_models_geometry_meshes_75_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_75_fields_1(sand_ocean_land_scene_models_geometry_meshes_75_2_materials, sand_ocean_land_scene_models_geometry_meshes_75_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_75_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_75_model.inc"
+    sand_ocean_land_scene_models_geometry_object_75_model_fields_0(sand_ocean_land_scene_models_geometry_object_75_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_75, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_75 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_75.inc"
+    sand_ocean_land_scene_models_geometry_object_75_fields_0(&sand_ocean_land_scene_models_geometry_object_75_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_1_components[61] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_2_components[61] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_3_components[97] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_76_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_76_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_76_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_76_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_76_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_76_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_76_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_76_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_76_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_76_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_76_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_76_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_76_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_76_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_76[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_76.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_76_fields_0(sand_ocean_land_scene_models_geometry_meshes_76_1_materials, sand_ocean_land_scene_models_geometry_meshes_76_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_76_fields_1(sand_ocean_land_scene_models_geometry_meshes_76_2_materials, sand_ocean_land_scene_models_geometry_meshes_76_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_76_fields_2(sand_ocean_land_scene_models_geometry_meshes_76_3_materials, sand_ocean_land_scene_models_geometry_meshes_76_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_76_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_76_model.inc"
+    sand_ocean_land_scene_models_geometry_object_76_model_fields_0(sand_ocean_land_scene_models_geometry_object_76_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_76, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_76 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_76.inc"
+    sand_ocean_land_scene_models_geometry_object_76_fields_0(&sand_ocean_land_scene_models_geometry_object_76_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_1_components[61] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_2_components[61] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_3_components[97] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_77_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_77_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_77_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_77_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_77_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_77_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_77_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_77_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_77_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_77_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_77_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_77_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_77_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_77_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_77[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_77.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_77_fields_0(sand_ocean_land_scene_models_geometry_meshes_77_1_materials, sand_ocean_land_scene_models_geometry_meshes_77_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_77_fields_1(sand_ocean_land_scene_models_geometry_meshes_77_2_materials, sand_ocean_land_scene_models_geometry_meshes_77_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_77_fields_2(sand_ocean_land_scene_models_geometry_meshes_77_3_materials, sand_ocean_land_scene_models_geometry_meshes_77_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_77_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_77_model.inc"
+    sand_ocean_land_scene_models_geometry_object_77_model_fields_0(sand_ocean_land_scene_models_geometry_object_77_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_77, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_77 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_77.inc"
+    sand_ocean_land_scene_models_geometry_object_77_fields_0(&sand_ocean_land_scene_models_geometry_object_77_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_1_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_2_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_3_components[43] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_78_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_78_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_78_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_78_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_78_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_78_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_78_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_78_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_78_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_78_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_78_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_78_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_78[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_78.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_78_fields_0(sand_ocean_land_scene_models_geometry_meshes_78_1_materials, sand_ocean_land_scene_models_geometry_meshes_78_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_78_fields_1(NULL, sand_ocean_land_scene_models_geometry_meshes_78_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_78_fields_2(sand_ocean_land_scene_models_geometry_meshes_78_3_materials, sand_ocean_land_scene_models_geometry_meshes_78_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_78_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_78_model.inc"
+    sand_ocean_land_scene_models_geometry_object_78_model_fields_0(sand_ocean_land_scene_models_geometry_object_78_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_78, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_78 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_78.inc"
+    sand_ocean_land_scene_models_geometry_object_78_fields_0(&sand_ocean_land_scene_models_geometry_object_78_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_1_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_2_components[27] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_3_components[43] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_79_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_79_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_79_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_79_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_79_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_79_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_79_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_79_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_79_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_79_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_79_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_79_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_79[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_79.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_79_fields_0(sand_ocean_land_scene_models_geometry_meshes_79_1_materials, sand_ocean_land_scene_models_geometry_meshes_79_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_79_fields_1(NULL, sand_ocean_land_scene_models_geometry_meshes_79_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_79_fields_2(sand_ocean_land_scene_models_geometry_meshes_79_3_materials, sand_ocean_land_scene_models_geometry_meshes_79_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_79_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_79_model.inc"
+    sand_ocean_land_scene_models_geometry_object_79_model_fields_0(sand_ocean_land_scene_models_geometry_object_79_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_79, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_79 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_79.inc"
+    sand_ocean_land_scene_models_geometry_object_79_fields_0(&sand_ocean_land_scene_models_geometry_object_79_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_1_components[46] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_2_components[46] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_3_components[70] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_80_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_80_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_80_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_80_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_80_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_80_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_80_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_80_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_80_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_80_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_80_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_80_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_80_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_80_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_80[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_80.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_80_fields_0(sand_ocean_land_scene_models_geometry_meshes_80_1_materials, sand_ocean_land_scene_models_geometry_meshes_80_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_80_fields_1(sand_ocean_land_scene_models_geometry_meshes_80_2_materials, sand_ocean_land_scene_models_geometry_meshes_80_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_80_fields_2(sand_ocean_land_scene_models_geometry_meshes_80_3_materials, sand_ocean_land_scene_models_geometry_meshes_80_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_80_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_80_model.inc"
+    sand_ocean_land_scene_models_geometry_object_80_model_fields_0(sand_ocean_land_scene_models_geometry_object_80_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_80, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_80 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_80.inc"
+    sand_ocean_land_scene_models_geometry_object_80_fields_0(&sand_ocean_land_scene_models_geometry_object_80_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_1_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_2_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_3_components[31] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_81_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_81_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_81_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_81_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_81_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_81_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_81_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_81_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_81_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_81_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_81[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_81.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_81_fields_0(sand_ocean_land_scene_models_geometry_meshes_81_1_materials, sand_ocean_land_scene_models_geometry_meshes_81_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_81_fields_1(sand_ocean_land_scene_models_geometry_meshes_81_2_materials, sand_ocean_land_scene_models_geometry_meshes_81_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_81_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_81_model.inc"
+    sand_ocean_land_scene_models_geometry_object_81_model_fields_0(sand_ocean_land_scene_models_geometry_object_81_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_81, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_81 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_81.inc"
+    sand_ocean_land_scene_models_geometry_object_81_fields_0(&sand_ocean_land_scene_models_geometry_object_81_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_1_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_2_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_3_components[31] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_82_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_82_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_82_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_82_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_82_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_82_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_82_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_82_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_82_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_82_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_82[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_82.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_82_fields_0(sand_ocean_land_scene_models_geometry_meshes_82_1_materials, sand_ocean_land_scene_models_geometry_meshes_82_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_82_fields_1(sand_ocean_land_scene_models_geometry_meshes_82_2_materials, sand_ocean_land_scene_models_geometry_meshes_82_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_82_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_82_model.inc"
+    sand_ocean_land_scene_models_geometry_object_82_model_fields_0(sand_ocean_land_scene_models_geometry_object_82_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_82, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_82 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_82.inc"
+    sand_ocean_land_scene_models_geometry_object_82_fields_0(&sand_ocean_land_scene_models_geometry_object_82_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_1_components[19] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_2_components[19] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_3_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_83_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_83_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_83_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_83_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_83_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_83_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_83_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_83_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_83_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_83_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_83[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_83.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_83_fields_0(sand_ocean_land_scene_models_geometry_meshes_83_1_materials, sand_ocean_land_scene_models_geometry_meshes_83_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_83_fields_1(sand_ocean_land_scene_models_geometry_meshes_83_2_materials, sand_ocean_land_scene_models_geometry_meshes_83_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_83_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_83_model.inc"
+    sand_ocean_land_scene_models_geometry_object_83_model_fields_0(sand_ocean_land_scene_models_geometry_object_83_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_83, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_83 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_83.inc"
+    sand_ocean_land_scene_models_geometry_object_83_fields_0(&sand_ocean_land_scene_models_geometry_object_83_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_1_components[19] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_2_components[19] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_3_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_84_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_84_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_84_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_84_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_84_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_84_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_84_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_84_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_84_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_84_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_84[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_84.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_84_fields_0(sand_ocean_land_scene_models_geometry_meshes_84_1_materials, sand_ocean_land_scene_models_geometry_meshes_84_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_84_fields_1(sand_ocean_land_scene_models_geometry_meshes_84_2_materials, sand_ocean_land_scene_models_geometry_meshes_84_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_84_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_84_model.inc"
+    sand_ocean_land_scene_models_geometry_object_84_model_fields_0(sand_ocean_land_scene_models_geometry_object_84_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_84, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_84 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_84.inc"
+    sand_ocean_land_scene_models_geometry_object_84_fields_0(&sand_ocean_land_scene_models_geometry_object_84_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_1_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_2_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_3_components[44] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_85_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_85_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_85_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_85_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_85_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_85_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_85_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_85_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_85_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_85_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_85[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_85.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_85_fields_0(sand_ocean_land_scene_models_geometry_meshes_85_1_materials, sand_ocean_land_scene_models_geometry_meshes_85_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_85_fields_1(sand_ocean_land_scene_models_geometry_meshes_85_2_materials, sand_ocean_land_scene_models_geometry_meshes_85_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_85_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_85_model.inc"
+    sand_ocean_land_scene_models_geometry_object_85_model_fields_0(sand_ocean_land_scene_models_geometry_object_85_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_85, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_85 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_85.inc"
+    sand_ocean_land_scene_models_geometry_object_85_fields_0(&sand_ocean_land_scene_models_geometry_object_85_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_1_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_2_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_3_components[44] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_86_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_86_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_86_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_86_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_86_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_86_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_86_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_86_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_86_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_86_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_86[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_86.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_86_fields_0(sand_ocean_land_scene_models_geometry_meshes_86_1_materials, sand_ocean_land_scene_models_geometry_meshes_86_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_86_fields_1(sand_ocean_land_scene_models_geometry_meshes_86_2_materials, sand_ocean_land_scene_models_geometry_meshes_86_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_86_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_86_model.inc"
+    sand_ocean_land_scene_models_geometry_object_86_model_fields_0(sand_ocean_land_scene_models_geometry_object_86_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_86, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_86 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_86.inc"
+    sand_ocean_land_scene_models_geometry_object_86_fields_0(&sand_ocean_land_scene_models_geometry_object_86_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_1_components[31] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_2_components[31] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_3_components[44] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_87_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_87_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_87_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_87_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_87_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_87_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_87_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_87_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_87_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_87_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_87[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_87.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_87_fields_0(sand_ocean_land_scene_models_geometry_meshes_87_1_materials, sand_ocean_land_scene_models_geometry_meshes_87_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_87_fields_1(sand_ocean_land_scene_models_geometry_meshes_87_2_materials, sand_ocean_land_scene_models_geometry_meshes_87_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_87_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_87_model.inc"
+    sand_ocean_land_scene_models_geometry_object_87_model_fields_0(sand_ocean_land_scene_models_geometry_object_87_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_87, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_87 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_87.inc"
+    sand_ocean_land_scene_models_geometry_object_87_fields_0(&sand_ocean_land_scene_models_geometry_object_87_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_1_components[31] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_2_components[31] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_3_components[44] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_88_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_88_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_88_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_88_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_88_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_88_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_88_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_88_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_88_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_88_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_88[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_88.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_88_fields_0(sand_ocean_land_scene_models_geometry_meshes_88_1_materials, sand_ocean_land_scene_models_geometry_meshes_88_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_88_fields_1(sand_ocean_land_scene_models_geometry_meshes_88_2_materials, sand_ocean_land_scene_models_geometry_meshes_88_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_88_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_88_model.inc"
+    sand_ocean_land_scene_models_geometry_object_88_model_fields_0(sand_ocean_land_scene_models_geometry_object_88_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_88, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_88 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_88.inc"
+    sand_ocean_land_scene_models_geometry_object_88_fields_0(&sand_ocean_land_scene_models_geometry_object_88_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_1_components[14] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_2_components[14] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_3_components[18] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_89_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_89_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_89_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_89_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_89_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_89_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_89_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_89_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_89_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_89_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_89[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_89.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_89_fields_0(sand_ocean_land_scene_models_geometry_meshes_89_1_materials, sand_ocean_land_scene_models_geometry_meshes_89_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_89_fields_1(sand_ocean_land_scene_models_geometry_meshes_89_2_materials, sand_ocean_land_scene_models_geometry_meshes_89_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_89_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_89_model.inc"
+    sand_ocean_land_scene_models_geometry_object_89_model_fields_0(sand_ocean_land_scene_models_geometry_object_89_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_89, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_89 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_89.inc"
+    sand_ocean_land_scene_models_geometry_object_89_fields_0(&sand_ocean_land_scene_models_geometry_object_89_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_1_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_2_components[6] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_3_components[8] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_90_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_90_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_90_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_90_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_90_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_90_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_90_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_90_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_90_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_90_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_90[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_90.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_90_fields_0(sand_ocean_land_scene_models_geometry_meshes_90_1_materials, sand_ocean_land_scene_models_geometry_meshes_90_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_90_fields_1(sand_ocean_land_scene_models_geometry_meshes_90_2_materials, sand_ocean_land_scene_models_geometry_meshes_90_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_90_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_90_model.inc"
+    sand_ocean_land_scene_models_geometry_object_90_model_fields_0(sand_ocean_land_scene_models_geometry_object_90_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_90, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_90 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_90.inc"
+    sand_ocean_land_scene_models_geometry_object_90_fields_0(&sand_ocean_land_scene_models_geometry_object_90_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_91_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_91_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_91_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_91_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_91_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_91_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_91_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_91_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_91[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_91.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_91_fields_0(sand_ocean_land_scene_models_geometry_meshes_91_1_materials, sand_ocean_land_scene_models_geometry_meshes_91_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_91 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_91.inc"
+    sand_ocean_land_scene_models_geometry_model_91_fields_0(sand_ocean_land_scene_models_geometry_model_91_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_91, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_91 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_91.inc"
+    sand_ocean_land_scene_models_geometry_object_91_fields_0(&sand_ocean_land_scene_models_geometry_model_91, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_92_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_92_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_92_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_92_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_92_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_92_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_92_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_92_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_92[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_92.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_92_fields_0(sand_ocean_land_scene_models_geometry_meshes_92_1_materials, sand_ocean_land_scene_models_geometry_meshes_92_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_92 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_92.inc"
+    sand_ocean_land_scene_models_geometry_model_92_fields_0(sand_ocean_land_scene_models_geometry_model_92_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_92, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_92 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_92.inc"
+    sand_ocean_land_scene_models_geometry_object_92_fields_0(&sand_ocean_land_scene_models_geometry_model_92, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_93_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_93_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_93_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_93_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_93_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_93_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_93_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_93_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_93[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_93.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_93_fields_0(sand_ocean_land_scene_models_geometry_meshes_93_1_materials, sand_ocean_land_scene_models_geometry_meshes_93_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_93 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_93.inc"
+    sand_ocean_land_scene_models_geometry_model_93_fields_0(sand_ocean_land_scene_models_geometry_model_93_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_93, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_93 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_93.inc"
+    sand_ocean_land_scene_models_geometry_object_93_fields_0(&sand_ocean_land_scene_models_geometry_model_93, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_1_components[43] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_2_components[43] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_3_components[88] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_94_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_94_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_94_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_94_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_94_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_94_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_94_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_94_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_94_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_94_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_94_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_94_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_94[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_94.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_94_fields_0(sand_ocean_land_scene_models_geometry_meshes_94_1_materials, sand_ocean_land_scene_models_geometry_meshes_94_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_94_fields_1(sand_ocean_land_scene_models_geometry_meshes_94_2_materials, sand_ocean_land_scene_models_geometry_meshes_94_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_94 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_94.inc"
+    sand_ocean_land_scene_models_geometry_model_94_fields_0(sand_ocean_land_scene_models_geometry_model_94_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_94, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_94 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_94.inc"
+    sand_ocean_land_scene_models_geometry_object_94_fields_0(&sand_ocean_land_scene_models_geometry_model_94, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_95_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_95_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_95_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_95_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_95_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_95_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_95_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_95_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_95[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_95.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_95_fields_0(sand_ocean_land_scene_models_geometry_meshes_95_1_materials, sand_ocean_land_scene_models_geometry_meshes_95_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_95 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_95.inc"
+    sand_ocean_land_scene_models_geometry_model_95_fields_0(sand_ocean_land_scene_models_geometry_model_95_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_95, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_95 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_95.inc"
+    sand_ocean_land_scene_models_geometry_object_95_fields_0(&sand_ocean_land_scene_models_geometry_model_95, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_96_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_96_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_96_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_96_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_96_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_96_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_96_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_96_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_96[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_96.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_96_fields_0(sand_ocean_land_scene_models_geometry_meshes_96_1_materials, sand_ocean_land_scene_models_geometry_meshes_96_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_96 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_96.inc"
+    sand_ocean_land_scene_models_geometry_model_96_fields_0(sand_ocean_land_scene_models_geometry_model_96_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_96, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_96 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_96.inc"
+    sand_ocean_land_scene_models_geometry_object_96_fields_0(&sand_ocean_land_scene_models_geometry_model_96, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_1_components[25] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_2_components[25] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_3_components[43] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_97_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_97_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_97_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_97_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_97_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_97_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_97_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_97_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_97_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_97_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_97_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_97_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_97[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_97.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_97_fields_0(sand_ocean_land_scene_models_geometry_meshes_97_1_materials, sand_ocean_land_scene_models_geometry_meshes_97_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_97_fields_1(sand_ocean_land_scene_models_geometry_meshes_97_2_materials, sand_ocean_land_scene_models_geometry_meshes_97_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_97 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_97.inc"
+    sand_ocean_land_scene_models_geometry_model_97_fields_0(sand_ocean_land_scene_models_geometry_model_97_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_97, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_97 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_97.inc"
+    sand_ocean_land_scene_models_geometry_object_97_fields_0(&sand_ocean_land_scene_models_geometry_model_97, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_98_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_98_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_98_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_98_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_98_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_98_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_98_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_98_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_98[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_98.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_98_fields_0(sand_ocean_land_scene_models_geometry_meshes_98_1_materials, sand_ocean_land_scene_models_geometry_meshes_98_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_98 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_98.inc"
+    sand_ocean_land_scene_models_geometry_model_98_fields_0(sand_ocean_land_scene_models_geometry_model_98_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_98, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_98 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_98.inc"
+    sand_ocean_land_scene_models_geometry_object_98_fields_0(&sand_ocean_land_scene_models_geometry_model_98, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_99_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_99_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_99_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_99_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_99_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_99_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_99_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_99_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_99[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_99.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_99_fields_0(sand_ocean_land_scene_models_geometry_meshes_99_1_materials, sand_ocean_land_scene_models_geometry_meshes_99_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_99 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_99.inc"
+    sand_ocean_land_scene_models_geometry_model_99_fields_0(sand_ocean_land_scene_models_geometry_model_99_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_99, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_99 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_99.inc"
+    sand_ocean_land_scene_models_geometry_object_99_fields_0(&sand_ocean_land_scene_models_geometry_model_99, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_100_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_100_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_100_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_100_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_100_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_100_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_100_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_100_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_100[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_100.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_100_fields_0(sand_ocean_land_scene_models_geometry_meshes_100_1_materials, sand_ocean_land_scene_models_geometry_meshes_100_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_100 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_100.inc"
+    sand_ocean_land_scene_models_geometry_model_100_fields_0(sand_ocean_land_scene_models_geometry_model_100_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_100, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_100 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_100.inc"
+    sand_ocean_land_scene_models_geometry_object_100_fields_0(&sand_ocean_land_scene_models_geometry_model_100, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_1_components[33] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_2_components[33] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_3_components[48] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_101_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_101_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_101_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_101_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_101_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_101_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_101_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_101_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_101_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_101_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_101_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_101_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_101[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_101.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_101_fields_0(sand_ocean_land_scene_models_geometry_meshes_101_1_materials, sand_ocean_land_scene_models_geometry_meshes_101_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_101_fields_1(sand_ocean_land_scene_models_geometry_meshes_101_2_materials, sand_ocean_land_scene_models_geometry_meshes_101_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_101 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_101.inc"
+    sand_ocean_land_scene_models_geometry_model_101_fields_0(sand_ocean_land_scene_models_geometry_model_101_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_101, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_101 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_101.inc"
+    sand_ocean_land_scene_models_geometry_object_101_fields_0(&sand_ocean_land_scene_models_geometry_model_101, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_1_components[63] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_2_components[63] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_3_components[100] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_102_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_102_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_102_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_102_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_102_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_102_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_102_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_102_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_102_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_102_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_102_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_102_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_102[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_102.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_102_fields_0(sand_ocean_land_scene_models_geometry_meshes_102_1_materials, sand_ocean_land_scene_models_geometry_meshes_102_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_102_fields_1(sand_ocean_land_scene_models_geometry_meshes_102_2_materials, sand_ocean_land_scene_models_geometry_meshes_102_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_102 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_102.inc"
+    sand_ocean_land_scene_models_geometry_model_102_fields_0(sand_ocean_land_scene_models_geometry_model_102_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_102, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_102 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_102.inc"
+    sand_ocean_land_scene_models_geometry_object_102_fields_0(&sand_ocean_land_scene_models_geometry_model_102, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_1_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_2_components[16] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_3_components[26] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_103_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_103_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_103_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_103_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_103_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_103_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_103_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_103_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_103_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_103_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_103_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_103_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_103[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_103.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_103_fields_0(sand_ocean_land_scene_models_geometry_meshes_103_1_materials, sand_ocean_land_scene_models_geometry_meshes_103_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_103_fields_1(sand_ocean_land_scene_models_geometry_meshes_103_2_materials, sand_ocean_land_scene_models_geometry_meshes_103_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_103 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_103.inc"
+    sand_ocean_land_scene_models_geometry_model_103_fields_0(sand_ocean_land_scene_models_geometry_model_103_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_103, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_103 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_103.inc"
+    sand_ocean_land_scene_models_geometry_object_103_fields_0(&sand_ocean_land_scene_models_geometry_model_103, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_1_components[59] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_2_components[59] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_3_components[100] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_104_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_104_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_104_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_104_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_104_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_104_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_104_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_104_2_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_104_3_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_104_3_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_104_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_104_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_104_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_104_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_104_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_104_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_104[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_104.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_104_fields_0(sand_ocean_land_scene_models_geometry_meshes_104_1_materials, sand_ocean_land_scene_models_geometry_meshes_104_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_104_fields_1(sand_ocean_land_scene_models_geometry_meshes_104_2_materials, sand_ocean_land_scene_models_geometry_meshes_104_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_104_fields_2(sand_ocean_land_scene_models_geometry_meshes_104_3_materials, sand_ocean_land_scene_models_geometry_meshes_104_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_104 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_104.inc"
+    sand_ocean_land_scene_models_geometry_model_104_fields_0(sand_ocean_land_scene_models_geometry_model_104_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_104, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_104 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_104.inc"
+    sand_ocean_land_scene_models_geometry_object_104_fields_0(&sand_ocean_land_scene_models_geometry_model_104, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_1_components[119] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_2_components[119] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_3_components[199] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_105_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_105_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_105_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_105_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_105_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_105_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_105_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_105_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_105_1_display_list[576] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_105_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_105_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_105_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_105[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_105.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_105_fields_0(sand_ocean_land_scene_models_geometry_meshes_105_1_materials, sand_ocean_land_scene_models_geometry_meshes_105_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_105_fields_1(sand_ocean_land_scene_models_geometry_meshes_105_2_materials, sand_ocean_land_scene_models_geometry_meshes_105_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_105 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_105.inc"
+    sand_ocean_land_scene_models_geometry_model_105_fields_0(sand_ocean_land_scene_models_geometry_model_105_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_105, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_105 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_105.inc"
+    sand_ocean_land_scene_models_geometry_object_105_fields_0(&sand_ocean_land_scene_models_geometry_model_105, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_1_components[60] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_2_components[60] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_3_components[60] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_106_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_106_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_106_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_106_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_106_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_106_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_106_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_106_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_106[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_106.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_106_fields_0(sand_ocean_land_scene_models_geometry_meshes_106_1_materials, sand_ocean_land_scene_models_geometry_meshes_106_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_106 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_106.inc"
+    sand_ocean_land_scene_models_geometry_model_106_fields_0(sand_ocean_land_scene_models_geometry_model_106_vertex_arrays, NULL, NULL, sand_ocean_land_scene_models_geometry_meshes_106)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_106 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_106.inc"
+    sand_ocean_land_scene_models_geometry_object_106_fields_0(&sand_ocean_land_scene_models_geometry_model_106, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_1_components[68] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_2_components[68] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_3_components[68] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_107_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_107_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_107_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_107_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_107_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_107_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_107_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_107_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_107[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_107.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_107_fields_0(sand_ocean_land_scene_models_geometry_meshes_107_1_materials, sand_ocean_land_scene_models_geometry_meshes_107_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_107 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_107.inc"
+    sand_ocean_land_scene_models_geometry_model_107_fields_0(sand_ocean_land_scene_models_geometry_model_107_vertex_arrays, NULL, NULL, sand_ocean_land_scene_models_geometry_meshes_107)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_107 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_107.inc"
+    sand_ocean_land_scene_models_geometry_object_107_fields_0(&sand_ocean_land_scene_models_geometry_model_107, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_1_components[80] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_2_components[80] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_3_components[80] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_108_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_108_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_108_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_108_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_108_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_108_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_108_1_display_list[384] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_108_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_108[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_108.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_108_fields_0(sand_ocean_land_scene_models_geometry_meshes_108_1_materials, sand_ocean_land_scene_models_geometry_meshes_108_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_108 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_108.inc"
+    sand_ocean_land_scene_models_geometry_model_108_fields_0(sand_ocean_land_scene_models_geometry_model_108_vertex_arrays, NULL, NULL, sand_ocean_land_scene_models_geometry_meshes_108)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_108 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_108.inc"
+    sand_ocean_land_scene_models_geometry_object_108_fields_0(&sand_ocean_land_scene_models_geometry_model_108, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_1_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_2_components[22] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_3_components[32] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_109_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_109_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_109_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_109_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_109_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_109_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_109_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_109_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_109_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_109_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_109[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_109.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_109_fields_0(sand_ocean_land_scene_models_geometry_meshes_109_1_materials, sand_ocean_land_scene_models_geometry_meshes_109_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_109_fields_1(sand_ocean_land_scene_models_geometry_meshes_109_2_materials, sand_ocean_land_scene_models_geometry_meshes_109_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_109_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_109_model.inc"
+    sand_ocean_land_scene_models_geometry_object_109_model_fields_0(sand_ocean_land_scene_models_geometry_object_109_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_109, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_109 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_109.inc"
+    sand_ocean_land_scene_models_geometry_object_109_fields_0(&sand_ocean_land_scene_models_geometry_object_109_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_1_components[26] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_2_components[26] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_3_components[38] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_110_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_110_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_110_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_110_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_110_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_110_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_110_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_110_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_110_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_110_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_110[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_110.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_110_fields_0(sand_ocean_land_scene_models_geometry_meshes_110_1_materials, sand_ocean_land_scene_models_geometry_meshes_110_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_110_fields_1(sand_ocean_land_scene_models_geometry_meshes_110_2_materials, sand_ocean_land_scene_models_geometry_meshes_110_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_110_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_110_model.inc"
+    sand_ocean_land_scene_models_geometry_object_110_model_fields_0(sand_ocean_land_scene_models_geometry_object_110_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_110, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_110 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_110.inc"
+    sand_ocean_land_scene_models_geometry_object_110_fields_0(&sand_ocean_land_scene_models_geometry_object_110_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_1_components[20] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_2_components[20] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_3_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_111_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_111_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_111_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_111_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_111_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_111_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_111_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_111_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_111_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_111_2_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_111[2] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_111.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_111_fields_0(sand_ocean_land_scene_models_geometry_meshes_111_1_materials, sand_ocean_land_scene_models_geometry_meshes_111_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_111_fields_1(sand_ocean_land_scene_models_geometry_meshes_111_2_materials, sand_ocean_land_scene_models_geometry_meshes_111_2_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_111_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_111_model.inc"
+    sand_ocean_land_scene_models_geometry_object_111_model_fields_0(sand_ocean_land_scene_models_geometry_object_111_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_111, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_111 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_111.inc"
+    sand_ocean_land_scene_models_geometry_object_111_fields_0(&sand_ocean_land_scene_models_geometry_object_111_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_1_components[38] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_2_components[38] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_3_components[61] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_112_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_112_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_112_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_112_1_materials
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_112_2_materials[1] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_112_2_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_112_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_112_1_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_112_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_112_2_display_list
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_112_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_112_3_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_112[3] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_112.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_112_fields_0(sand_ocean_land_scene_models_geometry_meshes_112_1_materials, sand_ocean_land_scene_models_geometry_meshes_112_1_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_112_fields_1(sand_ocean_land_scene_models_geometry_meshes_112_2_materials, sand_ocean_land_scene_models_geometry_meshes_112_2_display_list) },
+    { sand_ocean_land_scene_models_geometry_meshes_112_fields_2(NULL, sand_ocean_land_scene_models_geometry_meshes_112_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_112_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_112_model.inc"
+    sand_ocean_land_scene_models_geometry_object_112_model_fields_0(sand_ocean_land_scene_models_geometry_object_112_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_112, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_112 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_112.inc"
+    sand_ocean_land_scene_models_geometry_object_112_fields_0(&sand_ocean_land_scene_models_geometry_object_112_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_1_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_2_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_113_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_113_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_113_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_113_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_113_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_113_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_113[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_113.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_113_fields_0(sand_ocean_land_scene_models_geometry_meshes_113_1_materials, sand_ocean_land_scene_models_geometry_meshes_113_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_113_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_113_model.inc"
+    sand_ocean_land_scene_models_geometry_object_113_model_fields_0(sand_ocean_land_scene_models_geometry_object_113_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_113, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_113 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_113.inc"
+    sand_ocean_land_scene_models_geometry_object_113_fields_0(&sand_ocean_land_scene_models_geometry_object_113_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_1_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_2_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_114_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_114_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_114_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_114_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_114_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_114_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_114[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_114.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_114_fields_0(sand_ocean_land_scene_models_geometry_meshes_114_1_materials, sand_ocean_land_scene_models_geometry_meshes_114_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_114_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_114_model.inc"
+    sand_ocean_land_scene_models_geometry_object_114_model_fields_0(sand_ocean_land_scene_models_geometry_object_114_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_114, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_114 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_114.inc"
+    sand_ocean_land_scene_models_geometry_object_114_fields_0(&sand_ocean_land_scene_models_geometry_object_114_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_1_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_2_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/land_scene_models_geometry_object_115_model_vertex_arrays.inc"
+    land_scene_models_geometry_object_115_model_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_115_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_115_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_115_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_115_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_115[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_115.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_115_fields_0(sand_ocean_land_scene_models_geometry_meshes_115_1_materials, sand_ocean_land_scene_models_geometry_meshes_115_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_object_115_model = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_115_model.inc"
+    sand_ocean_land_scene_models_geometry_object_115_model_fields_0(sand_ocean_land_scene_models_geometry_object_115_model_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_115, NULL)
+};
+
+GJS_OBJECT sand_ocean_land_scene_models_geometry_object_115 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_object_115.inc"
+    sand_ocean_land_scene_models_geometry_object_115_fields_0(&sand_ocean_land_scene_models_geometry_object_115_model, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_1_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_2_components[21] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_3_components[28] = {
+ASSET_sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_land_scene_models_geometry_model_116_vertex_arrays[4] = {
+#include "assets/stg21D/sand/ocean_land_scene_models_geometry_model_116_vertex_arrays.inc"
+    ocean_land_scene_models_geometry_model_116_vertex_arrays_fields_0(sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_1_components, sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_2_components, sand_ocean_land_scene_models_geometry_model_116_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_land_scene_models_geometry_meshes_116_1_materials[10] = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_116_1_materials
+};
+
+Uint8 sand_ocean_land_scene_models_geometry_meshes_116_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_land_scene_models_geometry_meshes_116_1_display_list
+};
+
+GJS_MESHSET sand_ocean_land_scene_models_geometry_meshes_116[1] = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_meshes_116.inc"
+    { sand_ocean_land_scene_models_geometry_meshes_116_fields_0(sand_ocean_land_scene_models_geometry_meshes_116_1_materials, sand_ocean_land_scene_models_geometry_meshes_116_1_display_list) },
+};
+
+GJS_MODEL sand_ocean_land_scene_models_geometry_model_116 = {
+#include "assets/stg21D/sand_ocean_land_scene_models_geometry_model_116.inc"
+    sand_ocean_land_scene_models_geometry_model_116_fields_0(sand_ocean_land_scene_models_geometry_model_116_vertex_arrays, NULL, sand_ocean_land_scene_models_geometry_meshes_116, NULL)
+};

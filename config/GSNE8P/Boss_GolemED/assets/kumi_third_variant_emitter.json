@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_kumi_third_variant_emitter_vertex_list!.data:0x11b994",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_golem_eggman_kumi_third_variant_emitter_vertex_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_chunk_object_1_model_polygon_list!.data:0x11b834",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_egg_golem_eggman_render_objects_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

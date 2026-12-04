@@ -1,0 +1,269 @@
+{
+  "members": [
+    {
+      "symbol": "TaikenComingSoonVertices!.data:0x2198",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:72",
+      "name": "ASSET_TaikenComingSoonVertices"
+    },
+    {
+      "symbol": "TitleAnniversaryLogoQuad!.data:0x2880",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_TitleAnniversaryLogoQuad"
+    },
+    {
+      "symbol": "NswTitleBackgroundTileBounds!.data:0x34c0",
+      "format": "asset:Fields_R_f32_f32_E:6",
+      "name": "ASSET_NswTitleBackgroundTileBounds"
+    },
+    {
+      "symbol": "NswTitleConfirmationQuads!.data:0x3770",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:8",
+      "name": "ASSET_NswTitleConfirmationQuads"
+    },
+    {
+      "symbol": "NswTitleFadeQuad!.data:0x3670",
+      "format": "asset:Fields_R_f32_f32_f32_u32_E:4",
+      "name": "ASSET_NswTitleFadeQuad"
+    },
+    {
+      "symbol": "NswTitleIntroDrawQuad!.data:0x3400",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_NswTitleIntroDrawQuad"
+    },
+    {
+      "symbol": "NswTitleLogoDrawQuad!.data:0x34f0",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_NswTitleLogoDrawQuad"
+    },
+    {
+      "symbol": "NswTitleOptionQuads!.data:0x36b0",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:8",
+      "name": "ASSET_NswTitleOptionQuads"
+    },
+    {
+      "symbol": "NswTitleScrollingQuads!.data:0x31c0",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:24",
+      "name": "ASSET_NswTitleScrollingQuads"
+    },
+    {
+      "symbol": "NswTitleTexture10Quad!.data:0x3610",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_NswTitleTexture10Quad"
+    },
+    {
+      "symbol": "NswTitleTexture14Quad!.data:0x35b0",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_NswTitleTexture14Quad"
+    },
+    {
+      "symbol": "TaikenComingSoonBackground!.data:0x2158",
+      "format": "asset:Fields_R_f32_f32_f32_u32_E:4",
+      "name": "ASSET_TaikenComingSoonBackground"
+    },
+    {
+      "symbol": "TaikenTitleLogoTransformedQuad!.data:0x2da8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_TaikenTitleLogoTransformedQuad"
+    },
+    {
+      "symbol": "Title1pOnlyText!.data:0x2964",
+      "format": "asset:u8:8",
+      "name": "ASSET_Title1pOnlyText"
+    },
+    {
+      "symbol": "Title1pText!.data:0x29f0",
+      "format": "asset:u8:4",
+      "name": "ASSET_Title1pText"
+    },
+    {
+      "symbol": "Title2p1pointMatchText!.data:0x2980",
+      "format": "asset:u8:16",
+      "name": "ASSET_Title2p1pointMatchText"
+    },
+    {
+      "symbol": "Title2p3pointsMatchText!.data:0x296c",
+      "format": "asset:u8:17",
+      "name": "ASSET_Title2p3pointsMatchText"
+    },
+    {
+      "symbol": "TitleDemoPlayerCountText!.data:0x29a8",
+      "format": "asset:u8:3",
+      "name": "ASSET_TitleDemoPlayerCountText"
+    },
+    {
+      "symbol": "TitleDemoText!.data:0x29a0",
+      "format": "asset:u8:6",
+      "name": "ASSET_TitleDemoText"
+    },
+    {
+      "symbol": "TitleDisplay10thanniversarylogoTaskName!.data:0x2864",
+      "format": "asset:u8:27",
+      "name": "ASSET_TitleDisplay10thanniversarylogoTaskName"
+    },
+    {
+      "symbol": "TitleDisplaynswtitleTaskName!.data:0x3178",
+      "format": "asset:u8:16",
+      "name": "ASSET_TitleDisplaynswtitleTaskName"
+    },
+    {
+      "symbol": "TitleDisplaytitleTaskName!.data:0x2904",
+      "format": "asset:u8:13",
+      "name": "ASSET_TitleDisplaytitleTaskName"
+    },
+    {
+      "symbol": "TitleDisplaywhftitleTaskName!.data:0x2e44",
+      "format": "asset:u8:16",
+      "name": "ASSET_TitleDisplaywhftitleTaskName"
+    },
+    {
+      "symbol": "TitleEventText!.data:0x2998",
+      "format": "asset:u8:6",
+      "name": "ASSET_TitleEventText"
+    },
+    {
+      "symbol": "TitleFromDarkText!.data:0x29d8",
+      "format": "asset:u8:10",
+      "name": "ASSET_TitleFromDarkText"
+    },
+    {
+      "symbol": "TitleFromHeroText!.data:0x29cc",
+      "format": "asset:u8:10",
+      "name": "ASSET_TitleFromHeroText"
+    },
+    {
+      "symbol": "TitleFromLastText!.data:0x29e4",
+      "format": "asset:u8:10",
+      "name": "ASSET_TitleFromLastText"
+    },
+    {
+      "symbol": "TitleFullEquipmentsText!.data:0x2a00",
+      "format": "asset:u8:17",
+      "name": "ASSET_TitleFullEquipmentsText"
+    },
+    {
+      "symbol": "TitleGameText!.data:0x295c",
+      "format": "asset:u8:6",
+      "name": "ASSET_TitleGameText"
+    },
+    {
+      "symbol": "TitleLookPreviousTakenOneText!.data:0x29ac",
+      "format": "asset:u8:24",
+      "name": "ASSET_TitleLookPreviousTakenOneText"
+    },
+    {
+      "symbol": "TitlePlayText!.data:0x29c4",
+      "format": "asset:u8:6",
+      "name": "ASSET_TitlePlayText"
+    },
+    {
+      "symbol": "TitleSecondPlayerCaption!.data:0x29f4",
+      "format": "asset:u8:4",
+      "name": "ASSET_TitleSecondPlayerCaption"
+    },
+    {
+      "symbol": "TitleStageText!.data:0x29f8",
+      "format": "asset:u8:7",
+      "name": "ASSET_TitleStageText"
+    },
+    {
+      "symbol": "TitleTestText!.data:0x2990",
+      "format": "asset:u8:6",
+      "name": "ASSET_TitleTestText"
+    },
+    {
+      "symbol": "TitleXToChangeMissionNowItSText!.data:0x2a28",
+      "format": "asset:u8:31",
+      "name": "ASSET_TitleXToChangeMissionNowItSText"
+    },
+    {
+      "symbol": "TitleYFullEquipmentsText!.data:0x2a14",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleYFullEquipmentsText"
+    },
+    {
+      "symbol": "nswSelectArchive!.data:0x316c",
+      "format": "asset:u8:11",
+      "name": "ASSET_nswSelectArchive"
+    },
+    {
+      "symbol": "nswTitleArchive!.data:0x3160",
+      "format": "asset:u8:10",
+      "name": "ASSET_nswTitleArchive"
+    },
+    {
+      "symbol": "taikenEnglishTitleArchive!.data:0x28ec",
+      "format": "asset:u8:12",
+      "name": "ASSET_taikenEnglishTitleArchive"
+    },
+    {
+      "symbol": "taikenTitleArchive!.data:0x28e0",
+      "format": "asset:u8:11",
+      "name": "ASSET_taikenTitleArchive"
+    },
+    {
+      "symbol": "titleAnniversaryArchive!.data:0x2858",
+      "format": "asset:u8:9",
+      "name": "ASSET_titleAnniversaryArchive"
+    },
+    {
+      "symbol": "titlePressStartArchive!.data:0x28f8",
+      "format": "asset:u8:11",
+      "name": "ASSET_titlePressStartArchive"
+    },
+    {
+      "symbol": "titleThemeMusic!.data:0x2914",
+      "format": "asset:u8:10",
+      "name": "ASSET_titleThemeMusic"
+    },
+    {
+      "symbol": "title_1_st_name!.data:0x2920",
+      "format": "asset:u8:5",
+      "name": "ASSET_title_1_st_name"
+    },
+    {
+      "symbol": "title_2_nd_name!.data:0x2928",
+      "format": "asset:u8:5",
+      "name": "ASSET_title_2_nd_name"
+    },
+    {
+      "symbol": "title_3_rd_name!.data:0x2930",
+      "format": "asset:u8:5",
+      "name": "ASSET_title_3_rd_name"
+    },
+    {
+      "symbol": "title_4_th_name!.data:0x2938",
+      "format": "asset:u8:5",
+      "name": "ASSET_title_4_th_name"
+    },
+    {
+      "symbol": "title_last_name!.data:0x2940",
+      "format": "asset:u8:6",
+      "name": "ASSET_title_last_name"
+    },
+    {
+      "symbol": "whfTitleArchive!.data:0x2e38",
+      "format": "asset:u8:11",
+      "name": "ASSET_whfTitleArchive"
+    },
+    {
+      "symbol": "whfTitleMusic!.data:0x2e54",
+      "format": "asset:u8:12",
+      "name": "ASSET_whfTitleMusic"
+    },
+    {
+      "symbol": "NswTitleIntroPoints!.data:0x3460",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_NswTitleIntroPoints"
+    },
+    {
+      "symbol": "NswTitleLogoPoints!.data:0x3550",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_NswTitleLogoPoints"
+    },
+    {
+      "symbol": "TaikenTitleLogoPoints!.data:0x2e08",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_TaikenTitleLogoPoints"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_model_and_texture_data_collision_shapes!.data:0xd8314",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_chunk_model_and_texture_data_collision_shapes"
+    },
+    {
+      "symbol": "egg_quarters_savepoint_models_savepoint_uv_program_records!.data:0xd7dfc",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_egg_quarters_savepoint_models_savepoint_uv_program_records"
+    },
+    {
+      "symbol": "egg_quarters_savepoint_models_savepoint_glow_uv_program_records!.data:0xd8088",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_egg_quarters_savepoint_models_savepoint_glow_uv_program_records"
+    }
+  ]
+}

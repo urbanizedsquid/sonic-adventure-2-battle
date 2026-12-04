@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "Mission2pLegacyDebrisFloatValue_01!.data:0x497f0",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pLegacyDebrisFloatValue_01"
+    },
+    {
+      "symbol": "Mission2pLegacyDebrisFloatValue_02!.data:0x497f4",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pLegacyDebrisFloatValue_02"
+    },
+    {
+      "symbol": "Mission2pLegacyDebrisFloatValue_03!.data:0x497f8",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pLegacyDebrisFloatValue_03"
+    },
+    {
+      "symbol": "Mission2pLegacyDebrisFloatValue_04!.data:0x49804",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pLegacyDebrisFloatValue_04"
+    },
+    {
+      "symbol": "Mission2pLegacyDebrisFloatValue_05!.data:0x49808",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pLegacyDebrisFloatValue_05"
+    },
+    {
+      "symbol": "Mission2pLegacyDebrisSignedWord_01!.data:0x497fc",
+      "format": "asset:s32",
+      "name": "ASSET_Mission2pLegacyDebrisSignedWord_01"
+    },
+    {
+      "symbol": "Mission2pLegacyDebrisSignedWord_02!.data:0x49800",
+      "format": "asset:s32",
+      "name": "ASSET_Mission2pLegacyDebrisSignedWord_02"
+    }
+  ]
+}

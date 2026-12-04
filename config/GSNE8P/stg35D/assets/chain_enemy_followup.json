@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_followup_model_and_polygons_model_vertices!.data:0xe6f08",
+      "format": "asset:Fields_R_u32_u16_u16_A36_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_followup_model_and_polygons_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_followup_model_and_polygons_model_polygons!.data:0xe6ca0",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_followup_model_and_polygons_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_01_model_polygon_commands!.data:0xe72c4",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_01_model_polygon_commands"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_attachment_projectile_signed_halfwords_bank_1!.data:0x1234b4",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_green_forest_attachment_projectile_signed_halfwords_bank_1"
+    },
+    {
+      "symbol": "green_forest_attachment_projectile_vertex_commands_bank_1!.data:0x1235e0",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_green_forest_attachment_projectile_vertex_commands_bank_1"
+    },
+    {
+      "symbol": "green_forest_attachment_projectile_signed_halfwords_bank_2!.data:0x1236f4",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_green_forest_attachment_projectile_signed_halfwords_bank_2"
+    },
+    {
+      "symbol": "green_forest_attachment_projectile_vertex_commands_bank_2!.data:0x12393c",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_green_forest_attachment_projectile_vertex_commands_bank_2"
+    }
+  ]
+}

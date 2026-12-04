@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_01!.rodata:0x208",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:156",
+      "name": "ASSET_ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_01"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_02!.rodata:0xe38",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:20",
+      "name": "ASSET_ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_02"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_03!.rodata:0xfc8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:18",
+      "name": "ASSET_ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_03"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_04!.rodata:0x1130",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:37",
+      "name": "ASSET_ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_04"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_05!.rodata:0x1414",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:16",
+      "name": "ASSET_ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_05"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_06!.rodata:0x1554",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:41",
+      "name": "ASSET_ChaostgentranceAlEntranceWidgetRenderTextureAnimationValues_06"
+    }
+  ]
+}

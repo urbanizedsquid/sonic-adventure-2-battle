@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "darkGardenMap!.data:0x5a18",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_E:40",
+      "name": "ASSET_darkGardenMap"
+    },
+    {
+      "symbol": "garden_map_grid!.data:0x3218",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_E:40",
+      "name": "ASSET_garden_map_grid"
+    },
+    {
+      "symbol": "heroGardenMap!.data:0x4618",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_s32_E:40",
+      "name": "ASSET_heroGardenMap"
+    }
+  ]
+}

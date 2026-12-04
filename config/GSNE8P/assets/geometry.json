@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "geometryRadiansToAngleUnits!.sdata2:0x803ae710",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_geometryRadiansToAngleUnits"
+    }
+  ]
+}

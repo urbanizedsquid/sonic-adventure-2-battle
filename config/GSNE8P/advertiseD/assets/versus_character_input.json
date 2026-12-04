@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "versusRosterCharacterIds!.data:0x9c280",
+      "format": "asset:int:15",
+      "name": "ASSET_versusRosterCharacterIds"
+    },
+    {
+      "symbol": "versusRosterSelectionVoices!.data:0x9c2bc",
+      "format": "asset:int:15",
+      "name": "ASSET_versusRosterSelectionVoices"
+    }
+  ]
+}

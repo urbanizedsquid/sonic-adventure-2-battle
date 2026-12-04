@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_hint_box_overlay_models_polygons_01!.data:0x8971c",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_final_chase_hint_box_overlay_models_polygons_01"
+    },
+    {
+      "symbol": "final_chase_hint_box_overlay_models_vertices!.data:0x89c7c",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_final_chase_hint_box_overlay_models_vertices"
+    }
+  ]
+}

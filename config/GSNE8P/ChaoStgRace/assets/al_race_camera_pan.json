@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "RaceFinishCameraEyePoints!.data:0x1cba8",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_RaceFinishCameraEyePoints"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "pulsingPathStripDrawDistanceSquared!.sdata2:0x803aeef4",
+      "format": "asset:f32",
+      "name": "ASSET_pulsingPathStripDrawDistanceSquared"
+    },
+    {
+      "symbol": "pathCurrentTangentScale!.sdata:0x803ad40c",
+      "format": "asset:f32",
+      "name": "ASSET_pathCurrentTangentScale"
+    },
+    {
+      "symbol": "pathCurrentAttractionScale!.sdata:0x803ad408",
+      "format": "asset:f32",
+      "name": "ASSET_pathCurrentAttractionScale"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_pressure_switch_models_collision_shapes!.data:0xd9dbc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_cannons_core_knuckles_pressure_switch_models_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_knuckles_pressure_switch_models_model_02_polygon_stream!.data:0xd994c",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_lbl_38_data_D994C"
+    },
+    {
+      "symbol": "pressure_switch_chunk_model_01_vertex_commands!.data:0xd9478",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_shared_pressure_switch_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "pressure_switch_chunk_model_02_vertex_commands!.data:0xd9b0c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_pressure_switch_models_vertex_commands_copy_2"
+    }
+  ]
+}

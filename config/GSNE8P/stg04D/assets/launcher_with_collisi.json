@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_scene_model_bank_points_1!.data:0xae600",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_ginja_scene_model_bank_points_1"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_vectors_1!.data:0xae648",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_ginja_scene_model_bank_vectors_1"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_texture_coords_1!.data:0xae690",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_ginja_scene_model_bank_texture_coords_1"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_ginja_materials_1!.data:0xae6f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_scene_model_bank_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_points_2!.data:0xae7ec",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_ginja_scene_model_bank_points_2"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_vectors_2!.data:0xae834",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_ginja_scene_model_bank_vectors_2"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_texture_coords_2!.data:0xae87c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_ginja_scene_model_bank_texture_coords_2"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_ginja_materials_1_group_2!.data:0xae8dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_scene_model_bank_ginja_materials_1_group_2"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_points_3!.data:0xae9ec",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_ginja_scene_model_bank_points_3"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_vectors_3!.data:0xaeb9c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_shared_ginja_scene_model_bank_vectors_3"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_texture_coords_3!.data:0xaed4c",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_shared_ginja_scene_model_bank_texture_coords_3"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_ginja_materials_2!.data:0xaef4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_scene_model_bank_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_ginja_materials_3!.data:0xaef9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_scene_model_bank_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_ginja_scene_model_bank_ginja_materials_2_group_2!.data:0xaefa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_scene_model_bank_ginja_materials_2_group_2"
+    }
+  ]
+}

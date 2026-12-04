@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_2!.data:0x1072a0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_3!.data:0x10759c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_8!.data:0x108354",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_8"
+    }
+  ]
+}

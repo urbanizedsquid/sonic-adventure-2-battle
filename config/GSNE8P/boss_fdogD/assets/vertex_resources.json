@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_2_components!.data:0x4398",
+      "format": "asset:NJS_VECTOR:689",
+      "name": "ASSET_flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_3_components!.data:0x63e4",
+      "format": "asset:NJS_TEX:1691",
+      "name": "ASSET_flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_3_components"
+    }
+  ]
+}

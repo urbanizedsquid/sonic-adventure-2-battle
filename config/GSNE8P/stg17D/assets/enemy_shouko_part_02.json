@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_shouko_e_shotex_name!.data:0xf7128",
+      "format": "asset:u8:9",
+      "name": "ASSET_enemy_shouko_e_shotex_name"
+    },
+    {
+      "symbol": "enemy_shouko_man_tex_name!.data:0xf7134",
+      "format": "asset:u8:7",
+      "name": "ASSET_enemy_shouko_man_tex_name"
+    }
+  ]
+}

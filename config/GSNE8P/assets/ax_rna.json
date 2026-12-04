@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "axrnaMixerPanTable!.data:0x801db070",
+      "format": "asset:s32:31",
+      "name": "ASSET_axrnaMixerPanTable"
+    }
+  ]
+}

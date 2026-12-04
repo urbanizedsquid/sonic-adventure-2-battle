@@ -1,0 +1,229 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_sikake_01_128_label_6!.data:0x814a0",
+      "format": "asset:u8:14",
+      "name": "ASSET_aquatic_mine_sikake_01_128_label_6"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_02_128_label_3!.data:0x814b0",
+      "format": "asset:u8:14",
+      "name": "ASSET_aquatic_mine_sikake_02_128_label_3"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_03_64_label_2!.data:0x814c0",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_03_64_label_2"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_04_64_label_5!.data:0x82bc4",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_04_64_label_5"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_15_64_label_2!.data:0x82bd4",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_15_64_label_2"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_float_keys_4!.data:0x82f4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_movable_switch_models_float_keys_4"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_float_keys_5!.data:0x82f6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_movable_switch_models_float_keys_5"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_materials_1!.data:0x830e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_materials_2!.data:0x832dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_materials_3!.data:0x83c58",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_materials_3"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_materials_4!.data:0x83ca8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_materials_4"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_materials_5!.data:0x83cb0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_materials_5"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_meshes_1_1_display_list!.data:0x83140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_meshes_2_1_display_list!.data:0x83340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_materials!.data:0x8404c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_movable_switch_models_materials"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_model_meshes_1_indices!.data:0x84060",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_aquatic_mine_movable_switch_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_points_1!.data:0x82ff8",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_aquatic_mine_movable_switch_models_points_1"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_points_2!.data:0x831ec",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_aquatic_mine_movable_switch_models_points_2"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_textures_1!.data:0x83088",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_aquatic_mine_movable_switch_models_textures_1"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_textures_2!.data:0x8327c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_aquatic_mine_movable_switch_models_textures_2"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vectors_1!.data:0x83040",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vectors_1"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vectors_2!.data:0x83234",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vectors_2"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_chunk_model_4_polygon_list!.data:0x81ac0",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_aquatic_mine_movable_switch_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_chunk_model_5_polygon_list!.data:0x82c04",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_aquatic_mine_movable_switch_models_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_chunk_object_1_model_polygon_list!.data:0x814fc",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_aquatic_mine_movable_switch_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_chunk_object_2_model_polygon_list!.data:0x816e8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_aquatic_mine_movable_switch_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_chunk_object_3_model_polygon_list!.data:0x818d4",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_aquatic_mine_movable_switch_models_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_float_keys_1!.data:0x8282c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_movable_switch_models_float_keys_1"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_float_keys_2!.data:0x828ac",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_movable_switch_models_float_keys_2"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_float_keys_3!.data:0x8292c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_movable_switch_models_float_keys_3"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_meshes_3_1_display_list!.data:0x83cc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_meshes_3_2_display_list!.data:0x83d20",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_geometry_meshes_3_3_display_list!.data:0x83e20",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_aquatic_mine_movable_switch_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_points_3!.data:0x833ec",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_aquatic_mine_movable_switch_models_points_3"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_points_4!.data:0x840f8",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_movable_switch_models_points_4"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_signed_halfwords!.data:0x82a0c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_aquatic_mine_movable_switch_models_signed_halfwords"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_textures_3!.data:0x8398c",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_aquatic_mine_movable_switch_models_textures_3"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vectors_3!.data:0x836bc",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vectors_3"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vectors_4!.data:0x841d0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vectors_4"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vertex_list_1!.data:0x815b4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vertex_list_1"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vertex_list_2!.data:0x817a0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vertex_list_2"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vertex_list_3!.data:0x8198c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vertex_list_3"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vertex_list_4!.data:0x820b0",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vertex_list_4"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vertex_list_5!.data:0x82ac8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vertex_list_5"
+    },
+    {
+      "symbol": "aquatic_mine_movable_switch_models_vertex_list_6!.data:0x82d58",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_aquatic_mine_movable_switch_models_vertex_list_6"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chaoKeyDisplayPitch!.data:0x649e4",
+      "format": "asset:s32",
+      "name": "ASSET_chaoKeyDisplayPitch"
+    },
+    {
+      "symbol": "chaoKeyYawStep!.data:0x649e0",
+      "format": "asset:s32",
+      "name": "ASSET_chaoKeyYawStep"
+    }
+  ]
+}

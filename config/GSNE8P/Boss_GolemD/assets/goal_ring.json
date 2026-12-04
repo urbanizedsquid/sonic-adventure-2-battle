@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "shared_goal_ring_collision_shapes_copy!.data:0xde5e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_goal_ring_collision_shapes_copy"
+    },
+    {
+      "symbol": "GoalRingTrailScale!.data:0xde650",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_1"
+    },
+    {
+      "symbol": "GoalRingParticleSpeed!.data:0xde654",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_2"
+    },
+    {
+      "symbol": "GoalRingParticleRise!.data:0xde658",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_3"
+    },
+    {
+      "symbol": "GoalRingRiseStep!.data:0xde664",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_4"
+    },
+    {
+      "symbol": "GoalRingIdleAnimationStep!.data:0xde668",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_5"
+    },
+    {
+      "symbol": "GoalRingActiveAnimationStep!.data:0xde66c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_6"
+    },
+    {
+      "symbol": "GoalRingIdleRotationStep!.data:0xde648",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_1"
+    },
+    {
+      "symbol": "GoalRingActiveRotationStep!.data:0xde64c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_2"
+    },
+    {
+      "symbol": "GoalRingPulseOnFrames!.data:0xde65c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_3"
+    },
+    {
+      "symbol": "GoalRingPulsePeriod!.data:0xde660",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_4"
+    },
+    {
+      "symbol": "GoalRingCallbackAngle!.data:0xde6ac",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_5"
+    },
+    {
+      "symbol": "GoalRingTrailPointA!.data:0xde670",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_1"
+    },
+    {
+      "symbol": "GoalRingTrailPointB!.data:0xde67c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_2"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionA!.data:0xde688",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_3"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionB!.data:0xde694",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_4"
+    },
+    {
+      "symbol": "GoalRingCallbackPoint!.data:0xde6a0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_5"
+    },
+    {
+      "symbol": "GoalRingRoundShadowScale!.data:0xde6b0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_6"
+    },
+    {
+      "symbol": "GoalRingAnimatedShadowScale!.data:0xde6bc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_7"
+    }
+  ]
+}

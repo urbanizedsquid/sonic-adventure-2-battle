@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_collision_shapes!.data:0x66c68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_collision_shapes"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_points!.data:0x66c5c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_points"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_chunk_object_1_model_polygons!.data:0x65bc8",
+      "format": "asset:Sint16:256",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_chunk_object_1_model_vertices!.data:0x65dc8",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_chunk_object_2_model_polygons!.data:0x66124",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_chunk_object_2_model_vertices!.data:0x66310",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_chunk_object_3_model_polygons!.data:0x6660c",
+      "format": "asset:Sint16:402",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_primary_chunk_object_3_model_vertices!.data:0x66930",
+      "format": "asset:CnkDiffuseStream45",
+      "name": "ASSET_white_jungle_green_chunk_models_primary_chunk_object_3_model_vertices"
+    }
+  ]
+}

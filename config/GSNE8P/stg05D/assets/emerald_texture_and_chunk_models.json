@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_emerald_texture_and_chunk_models_chunk_model_polygon_list!.data:0x50074",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_pumpkin_hill_emerald_texture_and_chunk_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "pumpkin_hill_emerald_texture_and_chunk_models_vertex_list!.data:0x501c4",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_pumpkin_hill_emerald_texture_and_chunk_models_vertex_list"
+    }
+  ]
+}

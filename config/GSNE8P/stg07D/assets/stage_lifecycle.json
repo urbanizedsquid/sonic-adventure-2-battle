@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_stage_lifecycle_sound_table!.rodata:0x230",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:7",
+      "name": "ASSET_aquatic_mine_stage_lifecycle_sound_table"
+    }
+  ]
+}

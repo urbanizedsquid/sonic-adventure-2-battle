@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_vertex_arrays_2_components!.data:0x23dac",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_chunk_model_polygon_list!.data:0x23fb0",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_geometry_meshes_1_display_list!.data:0x23ec0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_geometry_meshes_2_display_list!.data:0x23f00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_vertex_list!.data:0x24064",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_vertex_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_geometry_materials_1!.data:0x23e5c",
+      "format": "asset:Fields_R_u8_Z3_u32_E:10",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_points!.data:0x23d1c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_points"
+    },
+    {
+      "symbol": "weapons_bed_2p_weapons_bed_breakable_column_assets_textures!.data:0x23ddc",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_breakable_column_assets_textures"
+    }
+  ]
+}

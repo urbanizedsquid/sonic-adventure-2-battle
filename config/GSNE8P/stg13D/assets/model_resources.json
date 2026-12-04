@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_model_resources_materials!.data:0x2476cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_city_escape_model_resources_materials"
+    }
+  ]
+}

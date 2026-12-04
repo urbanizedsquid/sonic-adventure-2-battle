@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "shared_enemy_bomb_models_signed_halfwords_1!.data:0xb8528",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_shared_enemy_bomb_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_enemy_bomb_models_cnk_normal_stream34_records_1!.data:0xb875c",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_shared_enemy_bomb_models_cnk_normal_stream34_records_1"
+    },
+    {
+      "symbol": "shared_enemy_bomb_models_signed_halfwords_2!.data:0xb8ab0",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_shared_enemy_bomb_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_enemy_bomb_models_cnk_normal_stream20_records_1!.data:0xb8bfc",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_shared_enemy_bomb_models_cnk_normal_stream20_records_1"
+    },
+    {
+      "symbol": "shared_enemy_bomb_models_signed_halfwords_3!.data:0xb8e00",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_shared_enemy_bomb_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_enemy_bomb_models_cnk_normal_stream20_records_2!.data:0xb8f4c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_shared_enemy_bomb_models_cnk_normal_stream20_records_2"
+    },
+    {
+      "symbol": "shared_enemy_bomb_models_signed_halfwords_4!.data:0xb9150",
+      "format": "asset:UVProgramStrips18",
+      "name": "ASSET_shared_enemy_bomb_models_signed_halfwords_4"
+    }
+  ]
+}

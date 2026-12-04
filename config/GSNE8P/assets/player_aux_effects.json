@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "object_mizuiki_disp_texture_animation!.data:0x801c9b44",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_object_mizuiki_disp_texture_animation"
+    }
+  ]
+}

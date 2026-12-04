@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_transform_motion_secondary_vectors_01!.data:0xf13fc",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_eggman_transform_motion_secondary_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_secondary_vectors_02!.data:0xf172c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_eggman_transform_motion_secondary_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_secondary_vectors_03!.data:0xf1a5c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_eggman_transform_motion_secondary_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_secondary_angle_keys_01!.data:0xf1340",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_eggman_transform_motion_secondary_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_secondary_angle_keys_02!.data:0xf1370",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_eggman_transform_motion_secondary_angle_keys_02"
+    }
+  ]
+}

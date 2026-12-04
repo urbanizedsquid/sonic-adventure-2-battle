@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "coalmine_surface_float_value_5!.rodata:0x1e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_1E0"
+    },
+    {
+      "symbol": "coalmine_surface_float_value_4!.rodata:0x1dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_1DC"
+    },
+    {
+      "symbol": "coalmine_surface_float_value_6!.rodata:0x1e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_1E4"
+    },
+    {
+      "symbol": "coalmine_surface_float_value_3!.rodata:0x1d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_1D8"
+    },
+    {
+      "symbol": "aquatic_mine_sqrtf_double_half!.rodata:0x1e8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_aquatic_mine_sqrtf_double_half"
+    },
+    {
+      "symbol": "aquatic_mine_sqrtf_double_three!.rodata:0x1f0",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_aquatic_mine_sqrtf_double_three"
+    },
+    {
+      "symbol": "coalmine_surface_float_value_2!.rodata:0x1d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_1D0"
+    },
+    {
+      "symbol": "coalmine_surface_float_value!.rodata:0x1cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_1CC"
+    },
+    {
+      "symbol": "aquatic_mine_surface_float_half!.rodata:0x1d4",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_surface_float_half"
+    },
+    {
+      "symbol": "aquatic_mine_surface_float_zero!.rodata:0x1c8",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_surface_float_zero"
+    }
+  ]
+}

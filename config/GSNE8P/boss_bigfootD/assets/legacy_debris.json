@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "LegacyBaseLife!.data:0x45914",
+      "format": "asset:s32",
+      "name": "ASSET_LegacyBaseLife"
+    },
+    {
+      "symbol": "LegacyLifeRange!.data:0x45918",
+      "format": "asset:s32",
+      "name": "ASSET_LegacyLifeRange"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_1!.data:0x45908",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_1"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_2!.data:0x4590c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_2"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_3!.data:0x45910",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_3"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_4!.data:0x4591c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_4"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_5!.data:0x45920",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_5"
+    }
+  ]
+}

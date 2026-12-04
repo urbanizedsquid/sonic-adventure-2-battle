@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_path_enemy_textures_and_polygons_signed_halfwords!.data:0x944a4",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_aquatic_mine_path_enemy_textures_and_polygons_signed_halfwords"
+    }
+  ]
+}

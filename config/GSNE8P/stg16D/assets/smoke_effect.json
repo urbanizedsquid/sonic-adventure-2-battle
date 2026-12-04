@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_smoke_exec_text!.data:0xd4190",
+      "format": "asset:u8:10",
+      "name": "ASSET_wild_canyon_smoke_exec_text"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "LostColony2pSceneFloatValues_01!.rodata:0x1c8",
+      "format": "asset:float:1",
+      "name": "ASSET_LostColony2pSceneFloatValues_01"
+    },
+    {
+      "symbol": "LostColony2pSceneFloatValues_02!.rodata:0x1cc",
+      "format": "asset:float:1",
+      "name": "ASSET_LostColony2pSceneFloatValues_02"
+    }
+  ]
+}

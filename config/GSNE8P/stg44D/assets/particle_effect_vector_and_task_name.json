@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceParticleEffectVectorAndTaskNameIncSignedWordValues!.data:0x5f294",
+      "format": "asset:s32:5",
+      "name": "ASSET_MadSpaceParticleEffectVectorAndTaskNameIncSignedWordValues"
+    },
+    {
+      "symbol": "MadSpaceParticleEffectVectorAndTaskNameIncVectors!.data:0x5f288",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_MadSpaceParticleEffectVectorAndTaskNameIncVectors"
+    }
+  ]
+}

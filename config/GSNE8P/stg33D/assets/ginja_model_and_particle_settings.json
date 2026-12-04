@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "knucklesvsrouge_ginja_model_and_particle_halfwords!.data:0x34824",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_lbl_33_data_34824"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_ginja_model_and_particle_settings_vertices!.data:0x348e4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_knuckles_vs_rouge_ginja_model_and_particle_settings_vertices"
+    }
+  ]
+}

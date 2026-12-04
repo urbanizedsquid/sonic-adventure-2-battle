@@ -1,0 +1,374 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_10_1_display_list!.data:0x3b8c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_2_1_display_list!.data:0x37f00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_4_1_display_list!.data:0x388e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_6_1_display_list!.data:0x39480",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_11_1_display_list!.data:0x3c200",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_1_display_list!.data:0x3cb20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_2_display_list!.data:0x3cba0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_3_display_list!.data:0x3cc60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_4_display_list!.data:0x3cca0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_1_1_display_list!.data:0x37c60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_1_2_display_list!.data:0x37d20",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_1_3_display_list!.data:0x37e40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_3_1_display_list!.data:0x38640",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_3_2_display_list!.data:0x38700",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_3_3_display_list!.data:0x38820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_5_1_display_list!.data:0x39180",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_5_2_display_list!.data:0x39260",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_7_1_display_list!.data:0x39e80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_7_2_display_list!.data:0x39f20",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_8_1_display_list!.data:0x3a900",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_8_2_display_list!.data:0x3a9a0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_1_display_list!.data:0x3b560",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_2_display_list!.data:0x3b600",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_3_display_list!.data:0x3b6c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_4_display_list!.data:0x3b780",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components!.data:0x375e8",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components!.data:0x3787c",
+      "format": "asset:Uint32:55",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components!.data:0x37958",
+      "format": "asset:NJS_TEX:151",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_1_1_materials!.data:0x37bf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_1_2_materials!.data:0x37c44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_1_3_materials!.data:0x37c4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_2_1_materials!.data:0x37eb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components!.data:0x37fd0",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components!.data:0x38264",
+      "format": "asset:Uint32:55",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components!.data:0x38340",
+      "format": "asset:NJS_TEX:149",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_3_1_materials!.data:0x385d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_3_2_materials!.data:0x38624",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_3_3_materials!.data:0x3862c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_4_1_materials!.data:0x38890",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components!.data:0x389a8",
+      "format": "asset:NJS_POINT3:74",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components!.data:0x38d20",
+      "format": "asset:Uint32:74",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components!.data:0x38e48",
+      "format": "asset:NJS_TEX:164",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_5_1_materials!.data:0x39118",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_5_2_materials!.data:0x39168",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_5_2_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_6_1_materials!.data:0x39420",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_4_model_vertex_arrays_1_components!.data:0x3954c",
+      "format": "asset:NJS_POINT3:97",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_4_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_4_model_vertex_arrays_2_components!.data:0x399d8",
+      "format": "asset:Uint32:97",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_4_model_vertex_arrays_3_components!.data:0x39b5c",
+      "format": "asset:NJS_TEX:157",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_4_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_7_1_materials!.data:0x39e10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_7_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_7_2_materials!.data:0x39e60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_7_2_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components!.data:0x3a13c",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components!.data:0x3a508",
+      "format": "asset:Uint32:81",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components!.data:0x3a64c",
+      "format": "asset:NJS_TEX:131",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_8_1_materials!.data:0x3a898",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_8_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_8_2_materials!.data:0x3a8e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_8_2_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_6_model_vertex_arrays_1_components!.data:0x3abe4",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_6_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_6_model_vertex_arrays_2_components!.data:0x3b07c",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_6_model_vertex_arrays_3_components!.data:0x3b204",
+      "format": "asset:NJS_TEX:168",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_6_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_1_materials!.data:0x3b4e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_2_materials!.data:0x3b534",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_2_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_3_materials!.data:0x3b53c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_3_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_9_4_materials!.data:0x3b544",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_9_4_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_10_1_materials!.data:0x3b860",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_10_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components!.data:0x3b960",
+      "format": "asset:NJS_POINT3:97",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components!.data:0x3bdec",
+      "format": "asset:Uint32:97",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components!.data:0x3bf70",
+      "format": "asset:NJS_TEX:124",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_11_1_materials!.data:0x3c1a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_11_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_8_model_vertex_arrays_1_components!.data:0x3c4b8",
+      "format": "asset:NJS_POINT3:63",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_8_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_8_model_vertex_arrays_2_components!.data:0x3c7ac",
+      "format": "asset:Uint32:63",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_object_8_model_vertex_arrays_3_components!.data:0x3c8a8",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_object_8_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_1_materials!.data:0x3cab0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_1_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_2_materials!.data:0x3cb00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_2_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_3_materials!.data:0x3cb08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_3_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_ginja_scene_assets_geometry_meshes_12_4_materials!.data:0x3cb10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_ginja_scene_assets_geometry_meshes_12_4_materials"
+    }
+  ]
+}

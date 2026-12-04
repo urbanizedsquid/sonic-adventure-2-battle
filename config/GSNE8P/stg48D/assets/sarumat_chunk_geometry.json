@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_sarumat_chunk_geometry_polygons!.data:0x598f0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_hidden_base_2p_sarumat_chunk_geometry_polygons"
+    },
+    {
+      "symbol": "hidden_base_2p_sarumat_chunk_geometry_vertices!.data:0x59924",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hidden_base_2p_sarumat_chunk_geometry_vertices"
+    }
+  ]
+}

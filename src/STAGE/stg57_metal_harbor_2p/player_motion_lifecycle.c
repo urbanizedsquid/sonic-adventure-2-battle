@@ -1,0 +1,5891 @@
+
+#include <samt/core.h>
+#include <samt/sonic/player.h>
+#include <MAIN/player_resource_tables_gc.h>
+
+size_assert(playermot, 8);
+extern playermot StagePlayerMotionTable[];
+
+#include <MAIN/player_motion_api.h>
+
+
+/** Fills vacant player animation slots with motions needed by the stage. */
+void RegisterStagePlayerMotions(void)
+{
+    const playermot *entries = StagePlayerMotionTable;
+    int i;
+
+    for (i = 0;; ++i) {
+        if (entries[i].idx == -1)
+            break;
+        if (entries[i].idx >= 0 && entries[i].idx < 300 &&
+            playerMotionCatalog[entries[i].idx].mot == NULL) {
+            NJS_MOTION *motion = entries[i].mot;
+
+            playerMotionCatalog[entries[i].idx].num = entries[i].num;
+            playerMotionCatalog[entries[i].idx].mot = motion;
+        }
+    }
+}
+
+/** Returns active players to standing before removing this stage's animation overrides. */
+void UnregisterStagePlayerMotions(void)
+{
+    const playermot *entries = StagePlayerMotionTable;
+    playerwk *player;
+    int i;
+
+    player = playerpwp[0];
+    if (player) {
+        RestorePlayerActionPlayback(&player->m);
+        playerpwp[player->player]->m.flag |= 4;
+        player_stand(playertwp[0], playermwp[0], player);
+    }
+
+    player = playerpwp[1];
+    if (player) {
+        RestorePlayerActionPlayback(&player->m);
+        playerpwp[player->player]->m.flag |= 4;
+        player_stand(playertwp[1], playermwp[1], player);
+    }
+
+    for (i = 0;; ++i) {
+        if (entries[i].idx == -1)
+            break;
+        if (entries[i].idx >= 0 && entries[i].idx < 300 &&
+            playerMotionCatalog[entries[i].idx].mot == entries[i].mot) {
+            playerMotionCatalog[entries[i].idx].mot = NULL;
+            playerMotionCatalog[entries[i].idx].num = 0;
+        }
+    }
+}
+
+#include "assets/stg57D/motion_bank_twelve.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njdraw.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include <stddef.h>
+
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_01[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_02[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_03[10];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_04[14];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_05[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_06[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_07[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_08[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_09[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_10[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_11[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_12[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_13[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_14[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_15[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_16[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_17[10];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_18[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_19[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_20[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_21[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_22[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_23[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_24[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_25[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_26[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_27[16];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_28[16];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_01_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_01;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_01[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_29[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_30[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_31[6];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_32[6];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_33[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_34[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_35[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_36[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_37[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_38[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_39[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_40[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_41[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_42[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_43[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_44[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_45[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_46[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_47[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_48[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_49[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_50[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_51[4];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_52[4];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_53[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_02_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_02;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_02[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_54[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_55[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_56[30];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_57[30];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_58[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_59[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_60[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_61[25];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_62[25];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_63[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_64[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_65[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_66[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_67[25];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_68[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_69[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_70[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_71[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_72[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_73[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_74[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_75[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_76[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_77[32];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_78[32];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_03_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_03;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_03[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_79[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_80[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_81[130];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_82[131];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_83[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_84[113];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_85[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_86[137];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_87[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_88[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_89[107];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_90[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_91[48];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_92[49];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_93[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_94[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_95[113];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_96[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_97[99];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_98[99];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_99[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_100[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_101[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_102[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_103[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_104[86];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_105[86];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_106[140];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_04_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_04;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_04[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_107[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_108[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_109[106];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_110[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_111[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_112[105];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_113[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_114[94];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_115[94];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_116[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_117[106];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_118[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_119[83];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_120[91];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_121[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_122[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_123[85];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_124[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_125[105];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_126[105];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_127[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_128[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_129[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_130[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_131[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_132[118];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_133[118];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_134[121];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_05_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_05;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_05[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_135[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_136[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_137[76];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_138[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_139[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_140[81];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_141[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_142[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_143[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_144[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_145[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_146[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_147[64];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_148[64];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_149[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_150[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_151[75];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_152[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_153[66];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_154[66];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_155[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_156[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_157[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_158[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_159[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_160[64];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_161[64];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_162[90];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_06_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_06;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_06[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_163[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_164[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_165[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_166[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_167[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_168[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_169[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_170[15];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_171[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_172[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_173[10];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_174[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_175[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_176[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_177[12];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_178[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_179[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_180[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_181[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_182[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_183[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_184[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_185[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_186[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_187[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_188[17];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_07_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_07;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_07[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_189[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_190[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_191[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_192[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_193[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_194[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_195[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_196[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_197[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_198[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_199[12];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_200[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_201[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_202[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_203[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_204[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_205[13];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_206[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_207[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_208[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_209[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_210[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_211[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_212[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_213[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_214[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_215[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_216[17];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_08_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_08;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_08[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_217[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_218[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_219[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_220[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_221[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_222[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_223[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_224[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_225[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_226[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_227[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_228[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_229[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_230[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_231[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_232[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_233[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_234[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_235[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_236[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_237[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_238[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_239[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_240[9];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_09_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_09;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_09[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_241[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_242[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_243[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_244[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_245[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_246[6];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_247[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_248[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_249[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_250[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_251[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_252[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_253[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_254[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_255[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_256[6];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_257[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_258[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_259[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_260[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_261[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_262[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_263[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_264[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_265[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_266[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_267[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_10_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_10;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_10[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_268[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_269[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_270[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_271[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_272[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_273[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_274[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_275[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_276[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_277[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_278[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_279[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_280[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_281[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_282[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_283[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_284[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_285[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_286[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_287[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_288[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_289[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_290[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_291[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_292[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_293[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_294[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_11_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_11;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_11[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_295[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_296[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_297[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_298[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_299[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_300[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_301[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_302[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_303[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_304[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_305[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_306[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_307[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_308[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_309[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_310[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_311[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_312[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_313[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_314[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_315[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_316[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_317[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_318[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_12_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_12;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_12[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_319[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_320[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_321[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_322[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_323[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_324[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_325[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_326[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_327[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_328[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_329[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_330[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_331[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_332[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_333[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_334[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_335[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_336[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_337[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_338[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_339[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_340[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_341[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_342[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_343[9];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_13_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_13;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_13[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_344[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_345[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_346[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_347[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_348[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_349[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_350[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_351[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_352[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_353[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_354[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_355[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_356[14];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_357[14];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_358[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_359[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_360[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_361[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_362[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_363[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_364[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_365[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_366[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_367[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_368[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_369[19];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_370[19];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_371[20];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_14_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_14;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_14[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_372[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_373[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_374[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_375[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_376[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_377[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_378[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_379[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_380[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_381[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_382[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_383[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_384[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_385[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_386[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_387[6];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_388[6];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_389[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_390[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_391[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_392[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_393[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_394[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_395[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_396[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_397[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_398[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_399[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_15_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_15;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_15[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_400[140];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_16_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_16;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_16[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_401[121];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_17_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_17;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_17[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_402[90];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_18_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_18;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_18[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_403[17];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_19_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_19;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_19[17];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_20[17];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_404[17];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_20_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_20;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_21[9];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_405[3];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_21_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_21;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_22[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_406[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_22_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_22;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_23[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_407[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_23_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_23;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_24[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_408[7];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_409[8];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_24_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_24;
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_410[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_411[5];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_25_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_25;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_25[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_412[20];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_26_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_26;
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_01[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_01
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_02[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_02
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_03[10] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_03
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_04[14] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_05[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_06[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_07[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_07
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_08[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_08
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_09[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_09
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_10[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_10
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_11[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_11
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_12[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_12
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_13[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_13
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_14[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_14
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_15[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_15
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_16[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_16
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_17[10] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_17
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_18[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_18
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_19[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_19
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_20[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_20
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_21[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_21
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_22[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_22
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_23[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_23
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_24[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_24
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_25[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_25
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_26[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_26
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_27[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_27
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_28[16] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_28
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_01_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_01_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_2(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_01) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_02) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_03) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_04) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_05) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_06) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_07) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_08) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_09) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_10) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_11) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_12) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_13) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_14) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_15) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_16) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_17) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_18) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_19) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_20) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_21) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_22) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_23) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_24) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_25) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_26) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_27) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_28) },
+    { metal_harbor_2p_motion_bank_twelve_01_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_01 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_01.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_01_fields_0(metal_harbor_2p_motion_bank_twelve_01_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_01[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_01
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_29[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_29
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_30[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_30
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_31[6] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_31
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_32[6] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_32
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_33[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_33
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_34[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_34
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_35[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_35
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_36[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_36
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_37[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_37
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_38[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_38
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_39[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_39
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_40[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_40
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_41[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_41
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_42[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_42
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_43[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_43
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_44[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_44
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_45[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_45
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_46[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_46
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_47[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_47
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_48[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_48
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_49[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_49
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_50[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_50
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_51[4] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_51
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_52[4] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_52
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_53[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_53
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_02_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_02_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_01, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_29) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_30) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_31) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_32) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_33) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_34) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_35) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_36) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_37) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_38) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_39) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_40) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_41) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_42) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_33(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_43) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_44) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_45) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_46) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_47) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_48) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_49) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_50) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_51) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_52) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_53) },
+    { metal_harbor_2p_motion_bank_twelve_02_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_02 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_02.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_02_fields_0(metal_harbor_2p_motion_bank_twelve_02_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_02[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_02
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_54[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_54
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_55[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_55
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_56[30] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_56
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_57[30] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_57
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_58[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_58
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_59[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_59
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_60[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_60
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_61[25] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_61
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_62[25] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_62
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_63[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_63
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_64[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_64
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_65[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_65
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_66[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_66
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_67[25] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_67
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_68[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_68
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_69[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_69
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_70[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_70
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_71[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_71
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_72[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_72
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_73[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_73
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_74[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_74
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_75[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_75
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_76[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_76
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_77[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_77
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_78[32] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_78
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_03_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_03_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_02, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_54) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_55) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_56) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_57) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_58) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_59) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_60) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_61) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_62) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_63) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_24(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_64) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_65) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_66) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_67) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_68) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_69) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_70) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_71) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_72) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_73) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_74) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_75) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_76) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_77) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_78) },
+    { metal_harbor_2p_motion_bank_twelve_03_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_03 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_03.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_03_fields_0(metal_harbor_2p_motion_bank_twelve_03_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_03[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_03
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_79[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_79
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_80[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_80
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_81[130] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_81
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_82[131] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_82
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_83[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_83
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_84[113] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_84
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_85[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_85
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_86[137] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_86
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_87[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_87
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_88[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_88
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_89[107] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_89
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_90[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_90
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_91[48] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_91
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_92[49] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_92
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_93[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_93
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_94[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_94
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_95[113] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_95
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_96[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_96
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_97[99] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_97
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_98[99] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_98
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_99[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_99
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_100[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_100
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_101[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_101
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_102[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_102
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_103[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_103
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_104[86] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_104
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_105[86] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_105
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_106[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_106
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_04_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_04_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_03, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_79) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_80) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_81) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_82) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_83) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_84) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_85) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_86) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_87) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_88) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_89) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_90) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_91) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_92) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_93) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_94) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_95) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_96) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_97) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_98) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_99) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_100) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_101) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_102) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_103) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_104) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_105) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_106) },
+    { metal_harbor_2p_motion_bank_twelve_04_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_04 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_04.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_04_fields_0(metal_harbor_2p_motion_bank_twelve_04_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_04[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_107[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_107
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_108[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_108
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_109[106] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_109
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_110[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_110
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_111[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_111
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_112[105] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_112
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_113[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_113
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_114[94] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_114
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_115[94] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_115
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_116[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_116
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_117[106] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_117
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_118[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_118
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_119[83] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_119
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_120[91] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_120
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_121[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_121
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_122[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_122
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_123[85] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_123
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_124[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_124
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_125[105] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_125
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_126[105] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_126
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_127[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_127
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_128[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_128
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_129[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_129
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_130[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_130
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_131[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_131
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_132[118] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_132
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_133[118] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_133
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_134[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_134
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_05_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_05_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_04, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_107) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_108) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_109) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_110) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_111) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_112) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_113) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_114) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_115) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_116) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_117) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_118) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_119) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_120) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_121) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_122) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_123) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_124) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_125) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_126) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_127) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_128) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_129) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_130) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_131) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_132) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_133) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_134) },
+    { metal_harbor_2p_motion_bank_twelve_05_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_05 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_05.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_05_fields_0(metal_harbor_2p_motion_bank_twelve_05_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_05[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_135[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_135
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_136[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_136
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_137[76] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_137
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_138[87] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_138
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_139[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_139
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_140[81] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_140
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_141[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_141
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_142[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_142
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_143[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_143
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_144[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_144
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_145[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_145
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_146[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_146
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_147[64] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_147
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_148[64] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_148
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_149[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_149
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_150[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_150
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_151[75] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_151
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_152[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_152
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_153[66] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_153
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_154[66] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_154
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_155[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_155
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_156[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_156
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_157[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_157
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_158[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_158
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_159[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_159
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_160[64] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_160
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_161[64] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_161
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_162[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_162
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_06_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_06_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_05, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_135) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_136) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_137) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_138) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_139) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_140) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_141) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_142) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_143) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_144) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_145) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_146) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_147) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_148) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_149) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_150) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_151) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_152) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_153) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_154) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_155) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_156) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_157) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_158) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_159) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_160) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_161) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_162) },
+    { metal_harbor_2p_motion_bank_twelve_06_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_06 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_06.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_06_fields_0(metal_harbor_2p_motion_bank_twelve_06_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_06[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_163[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_163
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_164[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_164
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_165[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_165
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_166[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_166
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_167[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_167
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_168[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_168
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_169[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_169
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_170[15] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_170
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_171[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_171
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_172[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_172
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_173[10] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_173
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_174[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_174
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_175[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_175
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_176[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_176
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_177[12] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_177
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_178[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_178
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_179[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_179
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_180[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_180
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_181[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_181
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_182[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_182
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_183[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_183
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_184[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_184
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_185[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_185
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_186[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_186
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_187[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_187
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_188[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_188
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_07_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_07_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_06, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_163) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_164) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_165) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_166) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_167) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_168) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_169) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_170) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_171) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_172) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_173) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_174) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_175) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_176) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_177) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_178) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_179) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_180) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_181) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_182) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_183) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_184) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_185) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_186) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_187) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_188) },
+    { metal_harbor_2p_motion_bank_twelve_07_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_07 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_07.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_07_fields_0(metal_harbor_2p_motion_bank_twelve_07_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_07[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_07
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_189[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_189
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_190[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_190
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_191[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_191
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_192[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_192
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_193[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_193
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_194[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_194
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_195[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_195
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_196[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_196
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_197[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_197
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_198[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_198
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_199[12] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_199
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_200[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_200
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_201[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_201
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_202[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_202
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_203[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_203
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_204[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_204
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_205[13] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_205
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_206[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_206
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_207[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_207
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_208[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_208
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_209[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_209
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_210[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_210
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_211[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_211
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_212[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_212
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_213[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_213
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_214[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_214
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_215[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_215
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_216[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_216
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_08_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_08_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_07, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_189) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_190) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_191) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_192) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_193) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_194) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_195) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_196) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_197) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_198) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_199) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_200) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_201) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_202) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_203) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_204) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_205) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_206) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_207) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_208) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_209) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_210) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_211) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_212) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_213) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_214) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_215) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_216) },
+    { metal_harbor_2p_motion_bank_twelve_08_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_08 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_08.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_08_fields_0(metal_harbor_2p_motion_bank_twelve_08_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_08[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_08
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_217[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_217
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_218[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_218
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_219[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_219
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_220[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_220
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_221[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_221
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_222[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_222
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_223[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_223
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_224[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_224
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_225[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_225
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_226[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_226
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_227[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_227
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_228[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_228
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_229[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_229
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_230[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_230
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_231[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_231
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_232[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_232
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_233[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_233
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_234[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_234
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_235[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_235
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_236[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_236
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_237[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_237
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_238[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_238
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_239[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_239
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_240[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_240
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_09_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_09_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_08, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_217) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_218) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_219) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_220) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_221) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_14(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_222) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_223) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_224) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_225) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_24(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_226) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_227) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_228) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_229) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_230) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_231) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_232) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_233) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_234) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_235) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_236) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_237) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_238) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_239) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_240) },
+    { metal_harbor_2p_motion_bank_twelve_09_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_09 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_09.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_09_fields_0(metal_harbor_2p_motion_bank_twelve_09_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_09[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_09
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_241[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_241
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_242[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_242
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_243[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_243
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_244[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_244
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_245[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_245
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_246[6] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_246
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_247[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_247
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_248[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_248
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_249[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_249
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_250[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_250
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_251[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_251
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_252[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_252
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_253[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_253
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_254[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_254
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_255[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_255
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_256[6] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_256
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_257[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_257
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_258[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_258
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_259[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_259
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_260[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_260
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_261[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_261
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_262[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_262
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_263[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_263
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_264[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_264
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_265[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_265
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_266[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_266
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_267[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_267
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_10_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_10_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_09, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_241) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_242) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_243) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_244) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_245) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_246) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_247) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_248) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_249) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_250) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_24(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_251) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_252) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_253) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_254) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_255) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_256) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_257) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_258) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_259) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_260) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_261) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_262) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_263) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_264) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_265) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_266) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_267) },
+    { metal_harbor_2p_motion_bank_twelve_10_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_10 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_10.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_10_fields_0(metal_harbor_2p_motion_bank_twelve_10_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_10[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_10
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_268[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_268
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_269[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_269
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_270[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_270
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_271[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_271
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_272[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_272
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_273[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_273
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_274[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_274
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_275[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_275
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_276[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_276
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_277[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_277
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_278[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_278
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_279[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_279
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_280[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_280
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_281[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_281
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_282[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_282
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_283[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_283
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_284[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_284
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_285[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_285
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_286[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_286
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_287[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_287
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_288[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_288
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_289[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_289
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_290[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_290
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_291[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_291
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_292[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_292
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_293[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_293
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_294[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_294
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_11_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_11_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_10, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_268) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_269) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_270) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_271) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_272) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_273) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_274) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_275) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_276) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_277) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_24(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_278) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_279) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_280) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_281) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_282) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_283) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_284) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_285) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_286) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_287) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_288) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_289) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_290) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_291) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_292) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_293) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_294) },
+    { metal_harbor_2p_motion_bank_twelve_11_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_11 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_11.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_11_fields_0(metal_harbor_2p_motion_bank_twelve_11_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_11[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_11
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_295[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_295
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_296[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_296
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_297[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_297
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_298[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_298
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_299[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_299
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_300[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_300
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_301[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_301
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_302[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_302
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_303[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_303
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_304[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_304
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_305[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_305
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_306[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_306
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_307[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_307
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_308[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_308
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_309[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_309
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_310[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_310
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_311[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_311
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_312[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_312
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_313[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_313
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_314[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_314
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_315[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_315
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_316[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_316
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_317[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_317
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_318[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_318
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_12_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_12_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_11, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_295) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_296) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_297) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_298) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_299) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_14(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_300) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_301) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_302) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_303) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_24(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_304) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_305) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_306) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_307) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_308) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_309) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_310) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_311) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_312) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_313) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_314) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_315) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_316) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_317) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_318) },
+    { metal_harbor_2p_motion_bank_twelve_12_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_12 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_12.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_12_fields_0(metal_harbor_2p_motion_bank_twelve_12_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_12[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_12
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_319[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_319
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_320[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_320
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_321[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_321
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_322[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_322
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_323[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_323
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_324[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_324
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_325[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_325
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_326[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_326
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_327[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_327
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_328[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_328
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_329[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_329
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_330[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_330
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_331[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_331
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_332[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_332
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_333[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_333
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_334[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_334
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_335[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_335
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_336[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_336
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_337[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_337
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_338[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_338
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_339[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_339
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_340[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_340
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_341[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_341
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_342[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_342
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_343[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_343
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_13_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_13_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_12, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_319) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_320) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_321) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_322) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_323) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_324) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_325) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_326) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_327) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_328) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_24(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_329) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_330) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_331) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_332) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_333) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_334) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_335) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_336) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_337) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_338) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_339) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_340) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_341) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_342) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_343) },
+    { metal_harbor_2p_motion_bank_twelve_13_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_13 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_13.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_13_fields_0(metal_harbor_2p_motion_bank_twelve_13_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_13[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_13
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_344[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_344
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_345[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_345
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_346[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_346
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_347[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_347
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_348[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_348
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_349[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_349
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_350[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_350
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_351[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_351
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_352[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_352
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_353[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_353
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_354[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_354
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_355[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_355
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_356[14] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_356
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_357[14] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_357
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_358[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_358
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_359[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_359
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_360[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_360
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_361[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_361
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_362[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_362
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_363[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_363
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_364[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_364
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_365[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_365
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_366[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_366
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_367[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_367
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_368[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_368
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_369[19] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_369
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_370[19] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_370
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_371[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_371
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_14_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_14_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_13, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_344) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_345) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_346) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_347) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_348) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_349) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_350) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_351) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_352) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_353) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_354) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_355) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_356) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_357) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_358) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_359) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_360) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_361) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_362) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_363) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_364) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_365) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_366) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_367) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_368) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_369) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_370) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_371) },
+    { metal_harbor_2p_motion_bank_twelve_14_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_14 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_14.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_14_fields_0(metal_harbor_2p_motion_bank_twelve_14_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_14[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_14
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_372[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_372
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_373[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_373
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_374[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_374
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_375[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_375
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_376[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_376
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_377[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_377
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_378[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_378
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_379[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_379
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_380[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_380
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_381[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_381
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_382[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_382
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_383[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_383
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_384[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_384
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_385[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_385
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_386[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_386
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_387[6] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_387
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_388[6] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_388
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_389[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_389
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_390[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_390
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_391[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_391
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_392[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_392
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_393[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_393
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_394[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_394
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_395[2] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_395
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_396[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_396
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_397[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_397
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_398[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_398
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_399[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_399
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_15_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_15_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twenty_six_float_keys_14, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_372) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_373) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_374) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_375) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_376) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_377) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_378) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_379) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_380) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_381) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_382) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_383) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_384) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_385) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_386) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_387) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_388) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_389) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_390) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_391) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_392) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_393) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_394) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_395) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_396) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_397) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_398) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_399) },
+    { metal_harbor_2p_motion_bank_twelve_15_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_15 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_15.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_15_fields_0(metal_harbor_2p_motion_bank_twelve_15_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_15[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_15
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_400[140] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_400
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_16_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_16_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_16_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_15, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_16_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_400) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_16 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_16.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_16_fields_0(metal_harbor_2p_motion_bank_twelve_16_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_16[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_16
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_401[121] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_401
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_17_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_17_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_17_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_16, metal_harbor_2p_motion_bank_twenty_six_angle_keys_401) },
+    { metal_harbor_2p_motion_bank_twelve_17_motion_tracks_fields_1(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_17 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_17.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_17_fields_0(metal_harbor_2p_motion_bank_twelve_17_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_17[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_17
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_402[90] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_402
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_18_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_18_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_18_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_17, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_18_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_402) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_18 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_18.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_18_fields_0(metal_harbor_2p_motion_bank_twelve_18_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_18[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_18
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_403[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_403
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_19_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_19_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_19_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_18, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_19_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_403) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_19 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_19.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_19_fields_0(metal_harbor_2p_motion_bank_twelve_19_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_19[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_19
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_20[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_20
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_404[17] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_404
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_20_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_20_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_20_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_19, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_20_motion_tracks_fields_1(metal_harbor_2p_motion_bank_twenty_six_float_keys_20, metal_harbor_2p_motion_bank_twenty_six_angle_keys_404) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_20 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_20.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_20_fields_0(metal_harbor_2p_motion_bank_twelve_20_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_21[9] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_21
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_405[3] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_405
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_21_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_21_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_21_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_21, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_21_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_405) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_21 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_21.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_21_fields_0(metal_harbor_2p_motion_bank_twelve_21_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_22[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_22
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_406[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_406
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_22_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_22_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_22_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_22, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_22_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_406) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_22 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_22.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_22_fields_0(metal_harbor_2p_motion_bank_twelve_22_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_23[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_23
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_407[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_407
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_23_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_23_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_23_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_23, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_23_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_407) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_23 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_23.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_23_fields_0(metal_harbor_2p_motion_bank_twelve_23_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_24[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_24
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_408[7] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_408
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_409[8] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_409
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_24_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_24_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_24_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_24, metal_harbor_2p_motion_bank_twenty_six_angle_keys_408) },
+    { metal_harbor_2p_motion_bank_twelve_24_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_409) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_24 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_24.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_24_fields_0(metal_harbor_2p_motion_bank_twelve_24_motion_tracks)
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_410[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_410
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_411[5] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_411
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_25_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_25_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_25_motion_tracks_fields_0(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_410) },
+    { metal_harbor_2p_motion_bank_twelve_25_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_411) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_25 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_25.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_25_fields_0(metal_harbor_2p_motion_bank_twelve_25_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twenty_six_float_keys_25[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_float_keys_25
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twenty_six_angle_keys_412[20] = {
+ASSET_metal_harbor_2p_motion_bank_twenty_six_angle_keys_412
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_26_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_26_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_26_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twenty_six_float_keys_25, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_26_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twenty_six_angle_keys_412) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_26 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_26.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_26_fields_0(metal_harbor_2p_motion_bank_twelve_26_motion_tracks)
+};
+
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_27_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_27;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_01[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_01[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_02[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_03[137];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_04[145];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_05[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_06[138];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_07[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_08[143];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_09[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_10[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_11[143];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_12[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_13[40];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_14[40];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_15[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_16[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_17[108];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_18[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_19[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_20[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_21[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_22[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_23[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_24[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_25[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_26[43];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_27[43];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_28[146];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_28_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_28;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_02[146];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_29[38];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_30[146];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_29_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_29;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_03[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_04[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_31[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_32[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_33[137];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_34[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_35[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_36[8];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_37[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_38[130];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_39[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_40[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_41[6];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_42[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_43[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_44[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_45[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_46[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_47[109];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_05[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_48[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_49[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_50[126];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_51[126];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_52[140];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_06[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_53[140];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_07[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_54[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_55[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_08[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_56[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_57[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_58[95];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_59[95];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_60[140];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_30_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_30;
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_27_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_27_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_27_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_27_motion_tracks_fields_1(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_27 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_27.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_27_fields_0(metal_harbor_2p_motion_bank_twelve_27_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_01[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_01
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_01[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_01
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_02[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_02
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_03[137] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_03
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_04[145] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_05[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_06[138] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_07[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_07
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_08[143] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_08
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_09[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_09
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_10[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_10
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_11[143] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_11
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_12[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_12
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_13[40] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_13
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_14[40] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_14
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_15[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_15
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_16[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_16
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_17[108] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_17
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_18[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_18
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_19[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_19
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_20[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_20
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_21[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_21
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_22[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_22
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_23[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_23
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_24[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_24
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_25[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_25
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_26[43] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_26
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_27[43] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_27
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_28[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_28
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_28_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_28_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_2(metal_harbor_2p_motion_bank_four_float_keys_01, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_four_angle_keys_01) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_four_angle_keys_02) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_four_angle_keys_03) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_four_angle_keys_04) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_four_angle_keys_05) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_four_angle_keys_06) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_four_angle_keys_07) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_four_angle_keys_08) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_four_angle_keys_09) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_four_angle_keys_10) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_four_angle_keys_11) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_four_angle_keys_12) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_four_angle_keys_13) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_four_angle_keys_14) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_four_angle_keys_15) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_four_angle_keys_16) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_four_angle_keys_17) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_four_angle_keys_18) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_four_angle_keys_19) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_four_angle_keys_20) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_four_angle_keys_21) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_four_angle_keys_22) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_four_angle_keys_23) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_four_angle_keys_24) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_four_angle_keys_25) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_four_angle_keys_26) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_four_angle_keys_27) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_four_angle_keys_28) },
+    { metal_harbor_2p_motion_bank_twelve_28_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_28 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_28.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_28_fields_0(metal_harbor_2p_motion_bank_twelve_28_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_02[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_02
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_29[38] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_29
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_30[146] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_30
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_29_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_29_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_29_motion_tracks_fields_0(metal_harbor_2p_motion_bank_four_float_keys_02, metal_harbor_2p_motion_bank_four_angle_keys_29) },
+    { metal_harbor_2p_motion_bank_twelve_29_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_four_angle_keys_30) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_29 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_29.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_29_fields_0(metal_harbor_2p_motion_bank_twelve_29_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_03[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_03
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_04[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_31[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_31
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_32[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_32
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_33[137] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_33
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_34[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_34
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_35[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_35
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_36[8] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_36
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_37[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_37
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_38[130] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_38
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_39[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_39
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_40[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_40
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_41[6] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_41
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_42[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_42
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_43[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_43
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_44[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_44
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_45[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_45
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_46[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_46
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_47[109] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_47
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_05[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_48[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_48
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_49[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_49
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_50[126] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_50
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_51[126] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_51
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_52[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_52
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_06[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_53[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_53
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_07[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_07
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_54[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_54
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_55[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_55
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_four_float_keys_08[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_float_keys_08
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_56[2] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_56
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_57[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_57
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_58[95] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_58
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_59[95] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_59
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_four_angle_keys_60[140] = {
+ASSET_metal_harbor_2p_motion_bank_four_angle_keys_60
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_30_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_30_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_1(metal_harbor_2p_motion_bank_four_float_keys_03, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_2(metal_harbor_2p_motion_bank_four_float_keys_04, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_four_angle_keys_31) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_four_angle_keys_32) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_four_angle_keys_33) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_four_angle_keys_34) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_four_angle_keys_35) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_four_angle_keys_36) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_four_angle_keys_37) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_four_angle_keys_38) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_four_angle_keys_39) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_four_angle_keys_40) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_four_angle_keys_41) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_four_angle_keys_42) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_four_angle_keys_43) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_four_angle_keys_44) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_four_angle_keys_45) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_four_angle_keys_46) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_four_angle_keys_47) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_35(metal_harbor_2p_motion_bank_four_float_keys_05, metal_harbor_2p_motion_bank_four_angle_keys_48) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_four_angle_keys_49) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_four_angle_keys_50) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_four_angle_keys_51) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_four_angle_keys_52) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_43(metal_harbor_2p_motion_bank_four_float_keys_06, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_four_angle_keys_53) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_49(metal_harbor_2p_motion_bank_four_float_keys_07, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_four_angle_keys_54) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_four_angle_keys_55) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_54(metal_harbor_2p_motion_bank_four_float_keys_08, metal_harbor_2p_motion_bank_four_angle_keys_56) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_four_angle_keys_57) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_four_angle_keys_58) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_four_angle_keys_59) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_four_angle_keys_60) },
+    { metal_harbor_2p_motion_bank_twelve_30_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_30 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_30.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_30_fields_0(metal_harbor_2p_motion_bank_twelve_30_motion_tracks)
+};
+
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_01[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_01[138];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_31_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_31;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_02[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_03[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_02[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_03[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_04[121];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_05[139];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_06[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_07[13];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_08[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_09[139];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_10[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_11[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_12[18];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_13[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_14[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_15[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_16[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_17[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_18[102];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_04[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_19[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_20[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_21[131];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_22[131];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_23[140];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_05[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_24[140];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_06[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_25[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_26[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_07[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_27[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_28[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_29[117];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_30[117];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_31[140];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_32_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_32;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_08[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_32[131];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_33_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_33;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_09[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_10[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_33[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_34[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_35[73];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_36[78];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_37[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_38[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_39[89];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_11[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_40[17];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_12[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_41[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_42[56];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_43[62];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_44[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_45[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_46[88];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_13[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_47[24];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_14[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_48[82];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_49[81];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_50[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_51[61];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_15[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_16[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_52[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_53[83];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_54[83];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_55[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_56[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_57[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_58[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_17[2];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_18[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_59[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_60[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_61[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_62[90];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_34_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_34;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_19[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_63[80];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_35_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_35;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_20[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_64[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_65[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_66[108];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_67[116];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_68[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_69[29];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_70[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_71[115];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_72[116];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_73[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_74[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_75[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_76[37];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_77[138];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_78[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_79[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_80[107];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_81[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_82[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_83[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_84[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_85[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_86[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_87[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_88[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_89[126];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_90[126];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_91[140];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_36_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_36;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_21[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_92[140];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_37_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_37;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_22[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_93[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_94[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_95[133];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_96[133];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_97[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_98[20];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_99[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_100[124];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_101[125];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_102[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_103[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_104[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_105[26];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_106[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_107[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_108[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_109[122];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_110[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_111[138];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_112[138];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_113[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_114[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_115[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_116[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_117[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_118[133];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_119[133];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_120[141];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_38_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_38;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_23[141];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_121[141];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_39_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_39;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_24[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_122[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_123[81];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_124[65];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_125[72];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_126[69];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_127[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_128[78];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_129[66];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_130[69];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_131[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_132[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_133[69];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_134[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_135[75];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_136[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_137[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_138[69];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_139[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_140[81];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_141[81];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_142[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_143[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_144[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_145[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_146[87];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_147[84];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_148[84];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_149[87];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_40_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_40;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_25[90];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_150[87];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_41_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_41;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_26[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_151[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_152[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_153[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_154[99];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_155[130];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_156[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_157[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_158[103];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_159[139];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_160[138];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_161[5];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_162[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_163[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_164[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_165[103];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_27[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_166[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_167[127];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_168[127];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_28[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_169[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_170[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_171[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_172[140];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_29[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_173[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_174[104];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_175[104];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_176[140];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_42_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_42;
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_01[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_01
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_01[138] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_01
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_31_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_31_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_31_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twelve_float_keys_01, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_31_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_01) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_31 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_31.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_31_fields_0(metal_harbor_2p_motion_bank_twelve_31_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_02[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_02
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_03[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_03
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_02[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_02
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_03[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_03
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_04[121] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_05[139] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_06[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_07[13] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_07
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_08[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_08
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_09[139] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_09
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_10[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_10
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_11[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_11
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_12[18] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_12
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_13[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_13
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_14[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_14
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_15[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_15
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_16[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_16
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_17[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_17
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_18[102] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_18
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_04[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_19[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_19
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_20[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_20
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_21[131] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_21
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_22[131] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_22
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_23[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_23
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_05[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_24[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_24
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_06[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_25[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_25
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_26[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_26
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_07[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_07
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_27[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_27
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_28[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_28
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_29[117] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_29
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_30[117] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_30
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_31[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_31
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_32_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_32_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_1(metal_harbor_2p_motion_bank_twelve_float_keys_02, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twelve_float_keys_03, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_02) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_03) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_04) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_05) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_06) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_07) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_08) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_09) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_10) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_11) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_12) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_13) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_14) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_15) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_16) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_17) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_18) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_35(metal_harbor_2p_motion_bank_twelve_float_keys_04, metal_harbor_2p_motion_bank_twelve_angle_keys_19) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_20) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_21) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_22) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_23) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_43(metal_harbor_2p_motion_bank_twelve_float_keys_05, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_24) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_49(metal_harbor_2p_motion_bank_twelve_float_keys_06, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_25) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_26) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_54(metal_harbor_2p_motion_bank_twelve_float_keys_07, metal_harbor_2p_motion_bank_twelve_angle_keys_27) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_28) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_29) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_30) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_31) },
+    { metal_harbor_2p_motion_bank_twelve_32_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_32 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_32.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_32_fields_0(metal_harbor_2p_motion_bank_twelve_32_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_08[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_08
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_32[131] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_32
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_33_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_33_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_33_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twelve_float_keys_08, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_33_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_32) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_33 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_33.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_33_fields_0(metal_harbor_2p_motion_bank_twelve_33_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_09[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_09
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_10[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_10
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_33[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_33
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_34[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_34
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_35[73] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_35
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_36[78] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_36
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_37[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_37
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_38[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_38
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_39[89] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_39
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_11[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_11
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_40[17] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_40
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_12[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_12
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_41[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_41
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_42[56] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_42
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_43[62] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_43
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_44[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_44
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_45[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_45
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_46[88] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_46
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_13[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_13
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_47[24] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_47
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_14[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_14
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_48[82] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_48
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_49[81] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_49
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_50[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_50
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_51[61] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_51
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_15[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_15
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_16[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_16
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_52[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_52
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_53[83] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_53
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_54[83] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_54
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_55[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_55
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_56[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_56
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_57[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_57
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_58[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_58
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_17[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_17
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_18[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_18
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_59[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_59
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_60[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_60
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_61[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_61
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_62[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_62
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_34_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_34_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_1(metal_harbor_2p_motion_bank_twelve_float_keys_09, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twelve_float_keys_10, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_33) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_34) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_35) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_36) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_11(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_37) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_12(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_38) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_39) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_14(metal_harbor_2p_motion_bank_twelve_float_keys_11, metal_harbor_2p_motion_bank_twelve_angle_keys_40) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_15(metal_harbor_2p_motion_bank_twelve_float_keys_12, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_41) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_42) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_43) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_21(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_44) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_22(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_45) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_46) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_24(metal_harbor_2p_motion_bank_twelve_float_keys_13, metal_harbor_2p_motion_bank_twelve_angle_keys_47) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_25(metal_harbor_2p_motion_bank_twelve_float_keys_14, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_48) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_49) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_50) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_51) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_35(metal_harbor_2p_motion_bank_twelve_float_keys_15, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_36(metal_harbor_2p_motion_bank_twelve_float_keys_16, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_52) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_53) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_54) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_55) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_56) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_57) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_58) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_54(metal_harbor_2p_motion_bank_twelve_float_keys_17, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_55(metal_harbor_2p_motion_bank_twelve_float_keys_18, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_59) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_60) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_61) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_62) },
+    { metal_harbor_2p_motion_bank_twelve_34_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_34 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_34.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_34_fields_0(metal_harbor_2p_motion_bank_twelve_34_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_19[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_19
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_63[80] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_63
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_35_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_35_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_35_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twelve_float_keys_19, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_35_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_63) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_35 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_35.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_35_fields_0(metal_harbor_2p_motion_bank_twelve_35_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_20[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_20
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_64[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_64
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_65[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_65
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_66[108] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_66
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_67[116] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_67
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_68[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_68
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_69[29] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_69
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_70[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_70
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_71[115] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_71
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_72[116] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_72
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_73[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_73
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_74[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_74
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_75[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_75
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_76[37] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_76
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_77[138] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_77
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_78[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_78
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_79[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_79
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_80[107] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_80
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_81[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_81
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_82[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_82
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_83[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_83
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_84[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_84
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_85[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_85
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_86[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_86
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_87[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_87
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_88[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_88
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_89[126] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_89
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_90[126] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_90
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_91[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_91
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_36_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_36_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twelve_float_keys_20, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_64) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_65) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_66) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_67) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_68) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_69) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_70) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_71) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_72) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_21(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_73) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_22(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_74) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_75) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_76) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_77) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_78) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_79) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_80) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_81) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_82) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_83) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_84) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_85) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_86) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_87) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_88) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_89) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_90) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_91) },
+    { metal_harbor_2p_motion_bank_twelve_36_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_36 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_36.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_36_fields_0(metal_harbor_2p_motion_bank_twelve_36_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_21[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_21
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_92[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_92
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_37_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_37_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_37_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twelve_float_keys_21, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_37_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_92) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_37 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_37.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_37_fields_0(metal_harbor_2p_motion_bank_twelve_37_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_22[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_22
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_93[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_93
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_94[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_94
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_95[133] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_95
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_96[133] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_96
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_97[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_97
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_98[20] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_98
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_99[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_99
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_100[124] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_100
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_101[125] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_101
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_102[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_102
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_103[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_103
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_104[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_104
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_105[26] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_105
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_106[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_106
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_107[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_107
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_108[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_108
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_109[122] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_109
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_110[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_110
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_111[138] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_111
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_112[138] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_112
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_113[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_113
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_114[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_114
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_115[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_115
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_116[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_116
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_117[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_117
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_118[133] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_118
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_119[133] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_119
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_120[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_120
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_38_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_38_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twelve_float_keys_22, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_93) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_94) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_95) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_96) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_97) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_98) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_99) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_100) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_101) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_21(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_102) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_22(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_103) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_104) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_105) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_106) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_107) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_108) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_109) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_110) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_111) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_112) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_113) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_114) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_115) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_116) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_117) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_118) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_119) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_120) },
+    { metal_harbor_2p_motion_bank_twelve_38_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_38 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_38.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_38_fields_0(metal_harbor_2p_motion_bank_twelve_38_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_23[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_23
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_121[141] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_121
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_39_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_39_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_39_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twelve_float_keys_23, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_39_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_121) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_39 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_39.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_39_fields_0(metal_harbor_2p_motion_bank_twelve_39_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_24[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_24
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_122[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_122
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_123[81] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_123
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_124[65] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_124
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_125[72] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_125
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_126[69] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_126
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_127[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_127
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_128[78] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_128
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_129[66] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_129
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_130[69] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_130
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_131[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_131
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_132[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_132
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_133[69] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_133
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_134[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_134
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_135[75] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_135
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_136[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_136
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_137[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_137
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_138[69] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_138
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_139[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_139
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_140[81] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_140
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_141[81] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_141
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_142[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_142
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_143[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_143
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_144[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_144
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_145[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_145
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_146[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_146
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_147[84] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_147
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_148[84] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_148
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_149[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_149
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_40_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_40_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twelve_float_keys_24, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_122) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_123) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_124) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_125) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_126) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_14(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_127) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_128) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_129) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_130) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_21(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_131) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_22(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_132) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_133) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_134) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_135) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_136) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_137) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_138) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_35(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_139) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_140) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_141) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_41(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_142) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_143) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_144) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_145) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_54(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_146) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_147) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_148) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_149) },
+    { metal_harbor_2p_motion_bank_twelve_40_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_40 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_40.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_40_fields_0(metal_harbor_2p_motion_bank_twelve_40_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_25[90] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_25
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_150[87] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_150
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_41_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_41_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_41_motion_tracks_fields_0(metal_harbor_2p_motion_bank_twelve_float_keys_25, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_41_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_150) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_41 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_41.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_41_fields_0(metal_harbor_2p_motion_bank_twelve_41_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_26[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_26
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_151[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_151
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_152[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_152
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_153[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_153
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_154[99] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_154
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_155[130] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_155
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_156[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_156
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_157[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_157
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_158[103] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_158
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_159[139] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_159
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_160[138] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_160
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_161[5] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_161
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_162[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_162
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_163[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_163
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_164[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_164
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_165[103] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_165
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_27[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_27
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_166[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_166
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_167[127] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_167
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_168[127] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_168
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_28[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_28
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_169[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_169
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_170[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_170
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_171[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_171
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_172[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_172
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_twelve_float_keys_29[2] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_float_keys_29
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_173[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_173
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_174[104] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_174
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_175[104] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_175
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_twelve_angle_keys_176[140] = {
+ASSET_metal_harbor_2p_motion_bank_twelve_angle_keys_176
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_42_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_42_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_2(metal_harbor_2p_motion_bank_twelve_float_keys_26, metal_harbor_2p_motion_bank_twelve_angle_keys_151) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_152) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_153) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_154) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_155) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_156) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_14(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_157) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_158) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_159) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_160) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_161) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_162) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_28(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_29(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_163) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_164) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_165) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_35(metal_harbor_2p_motion_bank_twelve_float_keys_27, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_166) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_167) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_168) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_41(metal_harbor_2p_motion_bank_twelve_float_keys_28, metal_harbor_2p_motion_bank_twelve_angle_keys_169) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_170) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_171) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_172) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_54(metal_harbor_2p_motion_bank_twelve_float_keys_29, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_173) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_174) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_175) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_twelve_angle_keys_176) },
+    { metal_harbor_2p_motion_bank_twelve_42_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_42 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_42.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_42_fields_0(metal_harbor_2p_motion_bank_twelve_42_motion_tracks)
+};
+
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_01[140];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_01[132];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_43_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_43;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_02[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_02[102];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_03[108];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_04[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_05[119];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_06[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_07[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_08[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_09[115];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_10[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_11[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_12[4];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_13[110];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_14[38];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_15[48];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_16[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_17[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_18[82];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_03[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_19[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_20[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_21[120];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_04[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_22[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_23[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_24[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_25[120];
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_05[2];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_26[120];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_27[118];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_28[119];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_29[120];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_44_motion_tracks[62];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_44;
+extern NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_06[115];
+extern NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_30[96];
+extern NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_45_motion_tracks[2];
+extern NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_45;
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_01[140] = {
+ASSET_metal_harbor_2p_motion_bank_three_float_keys_01
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_01[132] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_01
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_43_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_43_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_43_motion_tracks_fields_0(metal_harbor_2p_motion_bank_three_float_keys_01, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_43_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_three_angle_keys_01) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_43 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_43.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_43_fields_0(metal_harbor_2p_motion_bank_twelve_43_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_02[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_float_keys_02
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_02[102] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_02
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_03[108] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_03
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_04[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_05[119] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_06[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_07[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_07
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_08[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_08
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_09[115] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_09
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_10[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_10
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_11[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_11
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_12[4] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_12
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_13[110] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_13
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_14[38] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_14
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_15[48] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_15
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_16[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_16
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_17[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_17
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_18[82] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_18
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_03[2] = {
+ASSET_metal_harbor_2p_motion_bank_three_float_keys_03
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_19[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_19
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_20[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_20
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_21[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_21
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_04[2] = {
+ASSET_metal_harbor_2p_motion_bank_three_float_keys_04
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_22[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_22
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_23[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_23
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_24[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_24
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_25[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_25
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_05[2] = {
+ASSET_metal_harbor_2p_motion_bank_three_float_keys_05
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_26[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_26
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_27[118] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_27
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_28[119] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_28
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_29[120] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_29
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_44_motion_tracks[62] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_44_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_0(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_1(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_2(metal_harbor_2p_motion_bank_three_float_keys_02, metal_harbor_2p_motion_bank_three_angle_keys_02) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_3(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_4(NULL, metal_harbor_2p_motion_bank_three_angle_keys_03) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_5(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_6(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_7(NULL, metal_harbor_2p_motion_bank_three_angle_keys_04) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_8(NULL, metal_harbor_2p_motion_bank_three_angle_keys_05) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_9(NULL, metal_harbor_2p_motion_bank_three_angle_keys_06) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_10(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_11(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_12(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_13(NULL, metal_harbor_2p_motion_bank_three_angle_keys_07) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_14(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_15(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_16(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_17(NULL, metal_harbor_2p_motion_bank_three_angle_keys_08) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_18(NULL, metal_harbor_2p_motion_bank_three_angle_keys_09) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_19(NULL, metal_harbor_2p_motion_bank_three_angle_keys_10) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_20(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_21(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_22(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_23(NULL, metal_harbor_2p_motion_bank_three_angle_keys_11) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_24(NULL, metal_harbor_2p_motion_bank_three_angle_keys_12) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_25(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_26(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_27(NULL, metal_harbor_2p_motion_bank_three_angle_keys_13) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_28(NULL, metal_harbor_2p_motion_bank_three_angle_keys_14) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_29(NULL, metal_harbor_2p_motion_bank_three_angle_keys_15) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_30(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_31(NULL, metal_harbor_2p_motion_bank_three_angle_keys_16) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_32(NULL, metal_harbor_2p_motion_bank_three_angle_keys_17) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_33(NULL, metal_harbor_2p_motion_bank_three_angle_keys_18) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_34(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_35(metal_harbor_2p_motion_bank_three_float_keys_03, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_36(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_37(NULL, metal_harbor_2p_motion_bank_three_angle_keys_19) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_38(NULL, metal_harbor_2p_motion_bank_three_angle_keys_20) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_39(NULL, metal_harbor_2p_motion_bank_three_angle_keys_21) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_40(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_41(metal_harbor_2p_motion_bank_three_float_keys_04, metal_harbor_2p_motion_bank_three_angle_keys_22) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_42(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_43(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_44(NULL, metal_harbor_2p_motion_bank_three_angle_keys_23) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_45(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_46(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_47(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_48(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_49(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_50(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_51(NULL, metal_harbor_2p_motion_bank_three_angle_keys_24) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_52(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_53(NULL, metal_harbor_2p_motion_bank_three_angle_keys_25) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_54(metal_harbor_2p_motion_bank_three_float_keys_05, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_55(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_56(NULL, metal_harbor_2p_motion_bank_three_angle_keys_26) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_57(NULL, metal_harbor_2p_motion_bank_three_angle_keys_27) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_58(NULL, metal_harbor_2p_motion_bank_three_angle_keys_28) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_59(NULL, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_60(NULL, metal_harbor_2p_motion_bank_three_angle_keys_29) },
+    { metal_harbor_2p_motion_bank_twelve_44_motion_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_44 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_44.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_44_fields_0(metal_harbor_2p_motion_bank_twelve_44_motion_tracks)
+};
+
+NJS_MKEY_F metal_harbor_2p_motion_bank_three_float_keys_06[115] = {
+ASSET_metal_harbor_2p_motion_bank_three_float_keys_06
+};
+
+NJS_MKEY_A metal_harbor_2p_motion_bank_three_angle_keys_30[96] = {
+ASSET_metal_harbor_2p_motion_bank_three_angle_keys_30
+};
+
+NJS_MDATA2 metal_harbor_2p_motion_bank_twelve_45_motion_tracks[2] = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_45_motion_tracks.inc"
+    { metal_harbor_2p_motion_bank_twelve_45_motion_tracks_fields_0(metal_harbor_2p_motion_bank_three_float_keys_06, NULL) },
+    { metal_harbor_2p_motion_bank_twelve_45_motion_tracks_fields_1(NULL, metal_harbor_2p_motion_bank_three_angle_keys_30) },
+};
+
+NJS_MOTION metal_harbor_2p_motion_bank_twelve_motion_45 = {
+#include "assets/stg57D/metal_harbor_2p_motion_bank_twelve_motion_45.inc"
+    metal_harbor_2p_motion_bank_twelve_motion_45_fields_0(metal_harbor_2p_motion_bank_twelve_45_motion_tracks)
+};
+
+#include <samt/sonic/player_resource_records.h>
+
+size_assert(playermot, 8);
+
+playermot StagePlayerMotionTable[52] = {
+#include "assets/stg57D/StagePlayerMotionTable.inc"
+    { StagePlayerMotionTable_fields_0(&metal_harbor_2p_motion_bank_twelve_motion_02) },
+    { StagePlayerMotionTable_fields_1(&metal_harbor_2p_motion_bank_twelve_motion_03) },
+    { StagePlayerMotionTable_fields_2(&metal_harbor_2p_motion_bank_twelve_motion_08) },
+    { StagePlayerMotionTable_fields_3(&metal_harbor_2p_motion_bank_twelve_motion_08) },
+    { StagePlayerMotionTable_fields_4(&metal_harbor_2p_motion_bank_twelve_motion_07) },
+    { StagePlayerMotionTable_fields_5(&metal_harbor_2p_motion_bank_twelve_motion_07) },
+    { StagePlayerMotionTable_fields_6(&metal_harbor_2p_motion_bank_twelve_motion_10) },
+    { StagePlayerMotionTable_fields_7(&metal_harbor_2p_motion_bank_twelve_motion_09) },
+    { StagePlayerMotionTable_fields_8(&metal_harbor_2p_motion_bank_twelve_motion_11) },
+    { StagePlayerMotionTable_fields_9(&metal_harbor_2p_motion_bank_twelve_motion_12) },
+    { StagePlayerMotionTable_fields_10(&metal_harbor_2p_motion_bank_twelve_motion_13) },
+    { StagePlayerMotionTable_fields_11(&metal_harbor_2p_motion_bank_twelve_motion_15) },
+    { StagePlayerMotionTable_fields_12(&metal_harbor_2p_motion_bank_twelve_motion_14) },
+    { StagePlayerMotionTable_fields_13(&metal_harbor_2p_motion_bank_twelve_motion_14) },
+    { StagePlayerMotionTable_fields_14(&metal_harbor_2p_motion_bank_twelve_motion_28) },
+    { StagePlayerMotionTable_fields_15(&metal_harbor_2p_motion_bank_twelve_motion_05) },
+    { StagePlayerMotionTable_fields_16(&metal_harbor_2p_motion_bank_twelve_motion_04) },
+    { StagePlayerMotionTable_fields_17(&metal_harbor_2p_motion_bank_twelve_motion_20) },
+    { StagePlayerMotionTable_fields_18(&metal_harbor_2p_motion_bank_twelve_motion_20) },
+    { StagePlayerMotionTable_fields_19(&metal_harbor_2p_motion_bank_twelve_motion_19) },
+    { StagePlayerMotionTable_fields_20(&metal_harbor_2p_motion_bank_twelve_motion_19) },
+    { StagePlayerMotionTable_fields_21(&metal_harbor_2p_motion_bank_twelve_motion_22) },
+    { StagePlayerMotionTable_fields_22(&metal_harbor_2p_motion_bank_twelve_motion_21) },
+    { StagePlayerMotionTable_fields_23(&metal_harbor_2p_motion_bank_twelve_motion_23) },
+    { StagePlayerMotionTable_fields_24(&metal_harbor_2p_motion_bank_twelve_motion_24) },
+    { StagePlayerMotionTable_fields_25(&metal_harbor_2p_motion_bank_twelve_motion_25) },
+    { StagePlayerMotionTable_fields_26(&metal_harbor_2p_motion_bank_twelve_motion_27) },
+    { StagePlayerMotionTable_fields_27(&metal_harbor_2p_motion_bank_twelve_motion_26) },
+    { StagePlayerMotionTable_fields_28(&metal_harbor_2p_motion_bank_twelve_motion_26) },
+    { StagePlayerMotionTable_fields_29(&metal_harbor_2p_motion_bank_twelve_motion_29) },
+    { StagePlayerMotionTable_fields_30(&metal_harbor_2p_motion_bank_twelve_motion_16) },
+    { StagePlayerMotionTable_fields_31(&metal_harbor_2p_motion_bank_twelve_motion_17) },
+    { StagePlayerMotionTable_fields_32(&metal_harbor_2p_motion_bank_twelve_motion_30) },
+    { StagePlayerMotionTable_fields_33(&metal_harbor_2p_motion_bank_twelve_motion_32) },
+    { StagePlayerMotionTable_fields_34(&metal_harbor_2p_motion_bank_twelve_motion_06) },
+    { StagePlayerMotionTable_fields_35(&metal_harbor_2p_motion_bank_twelve_motion_38) },
+    { StagePlayerMotionTable_fields_36(&metal_harbor_2p_motion_bank_twelve_motion_36) },
+    { StagePlayerMotionTable_fields_37(&metal_harbor_2p_motion_bank_twelve_motion_40) },
+    { StagePlayerMotionTable_fields_38(&metal_harbor_2p_motion_bank_twelve_motion_42) },
+    { StagePlayerMotionTable_fields_39(&metal_harbor_2p_motion_bank_twelve_motion_44) },
+    { StagePlayerMotionTable_fields_40(&metal_harbor_2p_motion_bank_twelve_motion_34) },
+    { StagePlayerMotionTable_fields_41(&metal_harbor_2p_motion_bank_twelve_motion_31) },
+    { StagePlayerMotionTable_fields_42(&metal_harbor_2p_motion_bank_twelve_motion_33) },
+    { StagePlayerMotionTable_fields_43(&metal_harbor_2p_motion_bank_twelve_motion_18) },
+    { StagePlayerMotionTable_fields_44(&metal_harbor_2p_motion_bank_twelve_motion_39) },
+    { StagePlayerMotionTable_fields_45(&metal_harbor_2p_motion_bank_twelve_motion_37) },
+    { StagePlayerMotionTable_fields_46(&metal_harbor_2p_motion_bank_twelve_motion_41) },
+    { StagePlayerMotionTable_fields_47(&metal_harbor_2p_motion_bank_twelve_motion_43) },
+    { StagePlayerMotionTable_fields_48(&metal_harbor_2p_motion_bank_twelve_motion_45) },
+    { StagePlayerMotionTable_fields_49(&metal_harbor_2p_motion_bank_twelve_motion_35) },
+    { StagePlayerMotionTable_fields_50(&metal_harbor_2p_motion_bank_twelve_motion_01) },
+    { StagePlayerMotionTable_fields_51(NULL) },
+};

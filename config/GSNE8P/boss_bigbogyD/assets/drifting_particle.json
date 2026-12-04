@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "DriftingParticleAngleScale!.rodata:0xf48",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DriftingParticleAngleScale"
+    },
+    {
+      "symbol": "DriftingParticleRandomScale!.rodata:0xf40",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DriftingParticleRandomScale"
+    },
+    {
+      "symbol": "DriftingParticleSpinCenter!.rodata:0xf60",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DriftingParticleSpinCenter"
+    },
+    {
+      "symbol": "DriftingParticleSpinRange!.rodata:0xf5c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DriftingParticleSpinRange"
+    },
+    {
+      "symbol": "DriftingParticleTiltRange!.rodata:0xf58",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DriftingParticleTiltRange"
+    },
+    {
+      "symbol": "DriftingParticleTurnDegrees!.rodata:0xf4c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DriftingParticleTurnDegrees"
+    },
+    {
+      "symbol": "DriftingParticleZero!.rodata:0xf44",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DriftingParticleZero"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_arena_wall_positions_and_colors_geometry_materials_1!.data:0xbe704",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_golem_arena_wall_positions_and_colors_geometry_materials_1"
+    },
+    {
+      "symbol": "egg_golem_arena_wall_positions_and_colors_geometry_materials_2!.data:0xbe754",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_arena_wall_positions_and_colors_geometry_materials_2"
+    },
+    {
+      "symbol": "egg_golem_arena_wall_positions_and_colors_geometry_materials_3!.data:0xbe75c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_arena_wall_positions_and_colors_geometry_materials_3"
+    },
+    {
+      "symbol": "egg_golem_arena_wall_positions_and_colors_geometry_materials_4!.data:0xbe764",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_arena_wall_positions_and_colors_geometry_materials_4"
+    },
+    {
+      "symbol": "egg_golem_arena_wall_positions_and_colors_textures!.data:0xbe37c",
+      "format": "asset:NJS_TEX:210",
+      "name": "ASSET_egg_golem_arena_wall_positions_and_colors_textures"
+    }
+  ]
+}

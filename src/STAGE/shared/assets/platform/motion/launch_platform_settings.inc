@@ -1,0 +1,21 @@
+#if defined(LAUNCH_PLATFORM_VARIANT_LOST_COLONY)
+#include "src/STAGE/stg27_lost_colony/assets/launch_platform_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_TAILS_VS_EGGMAN_2)
+#include "src/STAGE/stg29_tails_vs_eggman_2/assets/launch_platform_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_FINAL_RUSH)
+#include "src/STAGE/stg30_final_rush/assets/launch_platform_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_GREEN_HILL)
+#include "src/STAGE/stg31_green_hill/assets/launch_platform_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_KNUCKLES_VS_ROUGE)
+#include "src/STAGE/stg33_knuckles_vs_rouge/assets/launch_platform_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_CANNONS_CORE_SONIC)
+#include "src/STAGE/stg34_cannons_core_sonic/assets/launch_platform_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_CANNONS_CORE_EGGMAN)
+#include "src/STAGE/stg35_cannons_core_eggman/assets/launch_platform_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_PYRAMID_CAVE_SPEED_BOOSTER)
+#include "src/STAGE/stg28_pyramid_cave/assets/speed_booster_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_METEOR_HERD_SPEED_BOOSTER)
+#include "src/STAGE/stg32_meteor_herd/assets/speed_booster_settings.inc"
+#elif defined(LAUNCH_PLATFORM_VARIANT_CANNONS_CORE_KNUCKLES_SPEED_BOOSTER)
+#include "src/STAGE/stg38_cannons_core_knuckles/assets/speed_booster_settings.inc"
+#endif

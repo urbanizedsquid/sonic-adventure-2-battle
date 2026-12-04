@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_cannons_core_rouge_speed_booster_ginja_models_materials_03!.data:0x54a40",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_cannons_core_rouge_speed_booster_ginja_models_materials_03"
+    },
+    {
+      "symbol": "weapons_bed_cannons_core_rouge_speed_booster_ginja_models_materials_06!.data:0x5520c",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_cannons_core_rouge_speed_booster_ginja_models_materials_06"
+    }
+  ]
+}

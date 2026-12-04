@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_3!.data:0xb2c40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_8"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_points_3!.data:0xb266c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_family_f004_models_points_copy_3"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_texture_coordinates_3!.data:0xb29cc",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_shared_family_f004_models_texcoords_copy_3"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_vectors!.data:0xb281c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_shared_family_f004_models_vectors_copy_3"
+    }
+  ]
+}

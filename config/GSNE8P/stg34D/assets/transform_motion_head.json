@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_transform_motion_header_byte!.data:0x14d090",
+      "format": "asset:u8",
+      "name": "ASSET_cannons_core_sonic_transform_motion_header_byte"
+    },
+    {
+      "symbol": "cannons_core_sonic_transform_motion_header_collision_shapes!.data:0x14d0ac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cannons_core_sonic_transform_motion_header_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_minimum_local_height!.data:0x14d08c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_14D08C"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_collision_radius_squared!.data:0x14d098",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_14D098"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_player_contact_y_offset!.data:0x14d0e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_14D0E0"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_trigger_displacement_ratio!.data:0x14d0e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_14D0E4"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_running!.data:0x14d094",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_34_data_14D094"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_volume!.data:0x14d0dc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_34_data_14D0DC"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_cc_switch_disp_blend_end_color!.data:0x14d0e8",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_34_data_14D0E8"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_cc_switch_disp_blend_start_color!.data:0x14d0ec",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_34_data_14D0EC"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_transform_motion_secondary_angle_keys_1!.data:0xed7b8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_transform_motion_secondary_angle_keys_1"
+    },
+    {
+      "symbol": "shared_transform_motion_secondary_angle_keys_2!.data:0xed7e8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_transform_motion_secondary_angle_keys_2"
+    }
+  ]
+}

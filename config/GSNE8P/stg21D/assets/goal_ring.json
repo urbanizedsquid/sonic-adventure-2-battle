@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_goal_ring_collision_shapes!.data:0x7fb80",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_sand_ocean_goal_ring_collision_shapes"
+    },
+    {
+      "symbol": "GoalRingParticleRise_3!.data:0x7fbf0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_7FBF0"
+    },
+    {
+      "symbol": "GoalRingIdleAnimationStep_3!.data:0x7fc00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_7FC00"
+    },
+    {
+      "symbol": "GoalRingTrailScale_3!.data:0x7fbe8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_7FBE8"
+    },
+    {
+      "symbol": "GoalRingParticleSpeed_3!.data:0x7fbec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_7FBEC"
+    },
+    {
+      "symbol": "GoalRingRiseStep_3!.data:0x7fbfc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_7FBFC"
+    },
+    {
+      "symbol": "GoalRingActiveAnimationStep_3!.data:0x7fc04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_7FC04"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_unsigned_words_1!.data:0x7fbe0",
+      "format": "asset:u32",
+      "name": "ASSET_sand_ocean_goal_ring_unsigned_words_1"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_unsigned_words_2!.data:0x7fbe4",
+      "format": "asset:u32",
+      "name": "ASSET_sand_ocean_goal_ring_unsigned_words_2"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_unsigned_words_3!.data:0x7fbf4",
+      "format": "asset:u32",
+      "name": "ASSET_sand_ocean_goal_ring_unsigned_words_3"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_unsigned_words_4!.data:0x7fbf8",
+      "format": "asset:u32",
+      "name": "ASSET_sand_ocean_goal_ring_unsigned_words_4"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_unsigned_words_5!.data:0x7fc44",
+      "format": "asset:u32",
+      "name": "ASSET_sand_ocean_goal_ring_unsigned_words_5"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_vectors_1!.data:0x7fc08",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_goal_ring_vectors_1"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_vectors_2!.data:0x7fc14",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_goal_ring_vectors_2"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_vectors_3!.data:0x7fc20",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_goal_ring_vectors_3"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_vectors_4!.data:0x7fc2c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_goal_ring_vectors_4"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_vectors_5!.data:0x7fc38",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_goal_ring_vectors_5"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_vectors_6!.data:0x7fc48",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_goal_ring_vectors_6"
+    },
+    {
+      "symbol": "sand_ocean_goal_ring_vectors_7!.data:0x7fc54",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_goal_ring_vectors_7"
+    }
+  ]
+}

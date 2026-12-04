@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_variant_four_float_keys_1!.data:0x99978",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_four_float_keys_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_float_keys_2!.data:0x99998",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_four_float_keys_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_polygon_list_1!.data:0x98300",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_shared_ground_enemy_variant_four_polygon_list_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_polygon_list_2!.data:0x9858c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_shared_ground_enemy_variant_four_polygon_list_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_polygon_list_3!.data:0x98b54",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_shared_ground_enemy_variant_four_polygon_list_3"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_polygon_list_4!.data:0x98e34",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_shared_ground_enemy_variant_four_polygon_list_4"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_signed_halfwords!.data:0x9950c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_shared_ground_enemy_variant_four_signed_halfwords"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_vertex_commands_1!.data:0x983e0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_ground_enemy_variant_four_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_vertex_commands_2!.data:0x98828",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_shared_ground_enemy_variant_four_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_vertex_commands_3!.data:0x98c58",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_ground_enemy_variant_four_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_vertex_commands_4!.data:0x99090",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_shared_ground_enemy_variant_four_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_four_vertex_commands_5!.data:0x9967c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_ground_enemy_variant_four_vertex_commands_5"
+    }
+  ]
+}

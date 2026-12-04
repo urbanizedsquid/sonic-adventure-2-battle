@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_model_02_polygons!.data:0xb3708",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_model_02_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_model_01_vertices!.data:0xb2c08",
+      "format": "asset:Fields_R_R_u32_u16_u16_A12_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_model_01_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_model_02_vertices!.data:0xb3770",
+      "format": "asset:Fields_R_R_u32_u16_u16_A8_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_model_02_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_01!.data:0xb2db4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_02!.data:0xb2df4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_03!.data:0xb2e34",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_04!.data:0xb3070",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_05!.data:0xb30b0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_06!.data:0xb32fc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_06"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_07!.data:0xb33ac",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_07"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_transform_models_angle_keys_08!.data:0xb345c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cosmic_wall_chain_enemy_transform_models_angle_keys_08"
+    }
+  ]
+}

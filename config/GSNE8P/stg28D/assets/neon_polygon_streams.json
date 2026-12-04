@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_keyhole_sound_range!.data:0x9e14c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_9E14C"
+    },
+    {
+      "symbol": "pyramid_cave_keyhole_model_and_light_data_lights!.data:0x9e168",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:3",
+      "name": "ASSET_pyramid_cave_keyhole_model_and_light_data_lights"
+    },
+    {
+      "symbol": "pyramid_cave_keyhole_model_and_light_data_chunk_model_3_polygon_list!.data:0x9e8a4",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pyramid_cave_keyhole_model_and_light_data_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_keyhole_model_and_light_data_vertex_list_3!.data:0x9e8f4",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_pyramid_cave_keyhole_model_and_light_data_vertex_list_3"
+    },
+    {
+      "symbol": "pyramid_cave_keyhole_model_and_light_data_chunk_model_1_polygon_list!.data:0x9e1f0",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_pyramid_cave_keyhole_model_and_light_data_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_keyhole_model_and_light_data_chunk_model_2_polygon_list!.data:0x9e364",
+      "format": "asset:Sint16:254",
+      "name": "ASSET_pyramid_cave_keyhole_model_and_light_data_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_keyhole_model_and_light_data_vertex_list_1!.data:0x9e260",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_pyramid_cave_keyhole_model_and_light_data_vertex_list_1"
+    },
+    {
+      "symbol": "pyramid_cave_keyhole_model_and_light_data_vertex_list_2!.data:0x9e560",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_pyramid_cave_keyhole_model_and_light_data_vertex_list_2"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "SavepointTimeNumberScale!.data:0x1ba724",
+      "format": "asset:f32",
+      "name": "ASSET_SavepointTimeNumberScale"
+    },
+    {
+      "symbol": "SavepointTimeSeparatorXStep!.data:0x1ba728",
+      "format": "asset:f32",
+      "name": "ASSET_SavepointTimeSeparatorXStep"
+    },
+    {
+      "symbol": "SavepointTimeSecondNumberXStep!.data:0x1ba72c",
+      "format": "asset:f32",
+      "name": "ASSET_SavepointTimeSecondNumberXStep"
+    }
+  ]
+}

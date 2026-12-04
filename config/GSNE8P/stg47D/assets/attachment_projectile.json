@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_attachment_projectile_collision_shapes!.data:0xd3fb0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_pyramid_2p_attachment_projectile_collision_shapes"
+    },
+    {
+      "symbol": "short_pyramid_2p_attachment_projectile_model_01_polygon_commands!.data:0xd3274",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_short_pyramid_2p_attachment_projectile_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_chunk_model_set_vertex_commands_01!.data:0xd33a0",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_short_pyramid_2p_chunk_model_set_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_attachment_projectile_model_02_polygon_commands!.data:0xd34b4",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_short_pyramid_2p_attachment_projectile_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_chunk_model_set_vertex_commands_02!.data:0xd36fc",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_short_pyramid_2p_chunk_model_set_vertex_commands_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_attachment_projectile_model_03_polygon_commands!.data:0xd3a20",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_short_pyramid_2p_attachment_projectile_model_03_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_chunk_model_set_vertex_commands_03!.data:0xd3cec",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_short_pyramid_2p_chunk_model_set_vertex_commands_03"
+    }
+  ]
+}

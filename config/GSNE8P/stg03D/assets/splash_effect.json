@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_splash_vertical_velocity_scale!.data:0xdab0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_DAB0C"
+    },
+    {
+      "symbol": "green_forest_splash_radius_vertical_scale!.data:0xdab18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_DAB18"
+    },
+    {
+      "symbol": "green_forest_splash_base_radius!.data:0xdab14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_DAB14"
+    },
+    {
+      "symbol": "green_forest_splash_particle_scale!.data:0xdab08",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_DAB08"
+    },
+    {
+      "symbol": "green_forest_splash_exec_float_quarter!.data:0xdab10",
+      "format": "asset:f32",
+      "name": "ASSET_green_forest_splash_exec_float_quarter"
+    },
+    {
+      "symbol": "green_forest_water_splash_particle_records_unsigned_words!.data:0xdaaf0",
+      "format": "asset:u32",
+      "name": "ASSET_green_forest_water_splash_particle_records_unsigned_words"
+    }
+  ]
+}

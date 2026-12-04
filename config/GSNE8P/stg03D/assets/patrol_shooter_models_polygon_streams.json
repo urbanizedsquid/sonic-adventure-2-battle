@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_patrol_shooter_models_polygons_1!.data:0x142a58",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_green_forest_patrol_shooter_models_polygons_1"
+    },
+    {
+      "symbol": "green_forest_patrol_shooter_models_vertices_1!.data:0x142b50",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_green_forest_patrol_shooter_models_vertices_1"
+    },
+    {
+      "symbol": "green_forest_patrol_shooter_models_polygons_2!.data:0x142cb4",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_green_forest_patrol_shooter_models_polygons_2"
+    },
+    {
+      "symbol": "green_forest_patrol_shooter_models_vertices_2!.data:0x142e94",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_green_forest_patrol_shooter_models_vertices_2"
+    }
+  ]
+}

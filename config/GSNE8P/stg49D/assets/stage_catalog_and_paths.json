@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_land_palette_row_values!.data:0x39e60",
+      "format": "asset:Fields_R_u32_u32_E:5",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_land_palette_row_values"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_lighting_values!.data:0x39e08",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_lighting_values"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_treasure_hint_entry_values!.data:0x39960",
+      "format": "asset:Fields_R_s8_s8_A3_s16_E:149",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_treasure_hint_entry_values"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_09!.data:0x39e88",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_09"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_10!.data:0x39e94",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_10"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_01!.data:0x37790",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_02!.data:0x37d4c",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_03!.data:0x37fc0",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_04!.data:0x381bc",
+      "format": "asset:NJS_POINT3:161",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_05!.data:0x38958",
+      "format": "asset:NJS_POINT3:161",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_05"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_06!.data:0x390f4",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_06"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_07!.data:0x392f0",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_07"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_catalog_and_paths_positions_08!.data:0x39564",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_aquatic_mine_2p_stage_catalog_and_paths_positions_08"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_attachment_projectile_assets_signed_halfwords_1!.data:0x258964",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_city_escape_attachment_projectile_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "city_escape_enemy_jet_models_vertex_commands_1!.data:0x258a0c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_city_escape_enemy_jet_models_vertex_commands_1"
+    }
+  ]
+}

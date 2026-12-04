@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_emerald_dispatch_collision_shapes_1!.data:0x1cc2c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_basic_test_emerald_dispatch_collision_shapes_1"
+    },
+    {
+      "symbol": "basic_test_emerald_dispatch_collision_shapes_2!.data:0x1cc90",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_basic_test_emerald_dispatch_collision_shapes_2"
+    },
+    {
+      "symbol": "basic_test_emerald_dispatch_collision_shapes_3!.data:0x1ccf8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_basic_test_emerald_dispatch_collision_shapes_3"
+    },
+    {
+      "symbol": "basic_test_emerald_get_spark_size!.data:0x1cc28",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_2_data_1CC28"
+    },
+    {
+      "symbol": "basic_test_emerald_get_spark_velocity_spread!.data:0x1cc24",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_2_data_1CC24"
+    },
+    {
+      "symbol": "basic_test_emerald_dispatch_points!.data:0x1cc5c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_basic_test_emerald_dispatch_points"
+    }
+  ]
+}

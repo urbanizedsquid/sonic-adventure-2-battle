@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_1_vertex_arrays_1_components!.data:0x56a28",
+      "format": "asset:NJS_POINT3:133",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_1_vertex_arrays_2_components!.data:0x57064",
+      "format": "asset:Uint32:133",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_1_vertex_arrays_3_components!.data:0x57278",
+      "format": "asset:NJS_TEX:260",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_1_1_materials!.data:0x576c8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_1_1_display_list!.data:0x57720",
+      "format": "asset:Uint8:1344",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_2_1_materials!.data:0x57c70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_2_1_display_list!.data:0x57cc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_2_vertex_arrays_1_components!.data:0x57d34",
+      "format": "asset:NJS_POINT3:133",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_2_vertex_arrays_2_components!.data:0x58370",
+      "format": "asset:Uint32:133",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_2_vertex_arrays_3_components!.data:0x58584",
+      "format": "asset:NJS_TEX:260",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_3_1_materials!.data:0x589d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_3_1_display_list!.data:0x58a40",
+      "format": "asset:Uint8:1344",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_4_1_materials!.data:0x58f90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_4_1_display_list!.data:0x58fe0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_3_vertex_arrays_1_components!.data:0x59054",
+      "format": "asset:NJS_POINT3:133",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_3_vertex_arrays_2_components!.data:0x59690",
+      "format": "asset:Uint32:133",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_model_3_vertex_arrays_3_components!.data:0x598a4",
+      "format": "asset:NJS_TEX:260",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_5_1_materials!.data:0x59cf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_5_1_display_list!.data:0x59d60",
+      "format": "asset:Uint8:1344",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_6_1_materials!.data:0x5a2b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_geometry_meshes_6_1_display_list!.data:0x5a300",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_egg_quarters_firepot_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_chunk_model_1_polygons!.data:0x5a354",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_firepot_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_chunk_model_1_vertices!.data:0x5a388",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_firepot_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_chunk_model_2_polygons!.data:0x5a3ec",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_firepot_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_chunk_model_2_vertices!.data:0x5a420",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_firepot_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_chunk_model_3_polygons!.data:0x5a484",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_firepot_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "egg_quarters_firepot_models_chunk_model_3_vertices!.data:0x5a4b8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_firepot_models_chunk_model_3_vertices"
+    }
+  ]
+}

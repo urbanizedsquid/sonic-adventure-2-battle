@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_path_count!.data:0xd8aac",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_path_count"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_chunk_model_1_polygon_list!.data:0xd85c8",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_chunk_model_2_polygon_list!.data:0xd8754",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_chunk_model_3_polygon_list!.data:0xd8918",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_signed_halfwords!.data:0xd8034",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_vertex_list_1!.data:0xd8184",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_vertex_list_1"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_vertex_list_2!.data:0xd8610",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_vertex_list_2"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_vertex_list_3!.data:0xd87a4",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_vertex_list_3"
+    },
+    {
+      "symbol": "egg_golem_texture_and_model_bindings_vertex_list_4!.data:0xd8960",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_egg_golem_texture_and_model_bindings_vertex_list_4"
+    }
+  ]
+}

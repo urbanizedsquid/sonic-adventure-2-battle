@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_signed_halfword_03!.data:0xdf5d8",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_chain_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "final_chase_dgg0110_01_vertices!.data:0xdf474",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_final_chase_dgg0110_01_vertices"
+    },
+    {
+      "symbol": "final_chase_dgg0110_02_vertices!.data:0xdfa00",
+      "format": "asset:CnkNormalStream68",
+      "name": "ASSET_final_chase_dgg0110_02_vertices"
+    },
+    {
+      "symbol": "final_chase_dgg0110_vectors_01!.data:0xe00bc",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_dgg0110_vectors_01"
+    },
+    {
+      "symbol": "final_chase_dgg0110_vectors_02!.data:0xe03ec",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_dgg0110_vectors_02"
+    },
+    {
+      "symbol": "final_chase_dgg0110_vectors_03!.data:0xe071c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_dgg0110_vectors_03"
+    },
+    {
+      "symbol": "final_chase_dgg0110_vectors_04!.data:0xe0a4c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_dgg0110_vectors_04"
+    },
+    {
+      "symbol": "final_chase_dgg0110_vectors_05!.data:0xe0d7c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_dgg0110_vectors_05"
+    },
+    {
+      "symbol": "final_chase_dgg0110_vectors_06!.data:0xe10ac",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_dgg0110_vectors_06"
+    }
+  ]
+}

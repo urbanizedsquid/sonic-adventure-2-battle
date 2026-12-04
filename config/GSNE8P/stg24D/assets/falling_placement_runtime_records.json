@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_falling_placement_signed_halfwords!.data:0xbde70",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_shared_falling_placement_signed_halfwords"
+    },
+    {
+      "symbol": "shared_falling_placement_cnk_normal_stream8_records!.data:0xbdf18",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_shared_falling_placement_cnk_normal_stream8_records"
+    }
+  ]
+}

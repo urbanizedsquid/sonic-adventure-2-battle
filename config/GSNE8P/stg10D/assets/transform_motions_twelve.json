@@ -1,0 +1,3734 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_1!.data:0xfe340",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_1!.data:0xfec00",
+      "format": "asset:NJS_MKEY_A:138",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_2!.data:0xff4cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_3!.data:0xff4ec",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_2!.data:0xffdac",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_3!.data:0x10066c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_4!.data:0x100f2c",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_5!.data:0x1016bc",
+      "format": "asset:NJS_MKEY_A:139",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_6!.data:0x101f6c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_7!.data:0x10282c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_7"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_8!.data:0x1028fc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_8"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_9!.data:0x1031bc",
+      "format": "asset:NJS_MKEY_A:139",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_9"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_10!.data:0x103a6c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_10"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_11!.data:0x10432c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_11"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_12!.data:0x104bec",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_12"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_13!.data:0x104d0c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_13"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_14!.data:0x104d2c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_14"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_15!.data:0x104d4c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_15"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_16!.data:0x104d6c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_16"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_17!.data:0x10562c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_17"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_18!.data:0x105eec",
+      "format": "asset:NJS_MKEY_A:102",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_18"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_4!.data:0x10654c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_19!.data:0x10656c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_19"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_20!.data:0x10658c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_20"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_21!.data:0x106e4c",
+      "format": "asset:NJS_MKEY_A:131",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_21"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_22!.data:0x10767c",
+      "format": "asset:NJS_MKEY_A:131",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_22"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_23!.data:0x107eac",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_23"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_5!.data:0x10876c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_24!.data:0x10878c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_24"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_6!.data:0x10904c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_25!.data:0x10906c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_25"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_26!.data:0x10908c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_26"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_7!.data:0x1090ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_7"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_27!.data:0x1090cc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_27"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_28!.data:0x1090ec",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_28"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_29!.data:0x1099ac",
+      "format": "asset:NJS_MKEY_A:117",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_29"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_30!.data:0x10a0fc",
+      "format": "asset:NJS_MKEY_A:117",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_30"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_31!.data:0x10a84c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_31"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_8!.data:0x10b4f8",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_8"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_32!.data:0x10bdb8",
+      "format": "asset:NJS_MKEY_A:131",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_32"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_9!.data:0x10c614",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_9"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_10!.data:0x10c634",
+      "format": "asset:NJS_MKEY_F:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_10"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_33!.data:0x10cbd4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_33"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_34!.data:0x10d174",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_34"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_35!.data:0x10d714",
+      "format": "asset:NJS_MKEY_A:73",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_35"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_36!.data:0x10dba4",
+      "format": "asset:NJS_MKEY_A:78",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_36"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_37!.data:0x10e084",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_37"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_38!.data:0x10e0a4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_38"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_39!.data:0x10e0c4",
+      "format": "asset:NJS_MKEY_A:89",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_39"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_11!.data:0x10e654",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_11"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_40!.data:0x10e674",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_40"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_12!.data:0x10e784",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_12"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_41!.data:0x10e7a4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_41"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_42!.data:0x10ed44",
+      "format": "asset:NJS_MKEY_A:56",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_42"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_43!.data:0x10f0c4",
+      "format": "asset:NJS_MKEY_A:62",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_43"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_44!.data:0x10f4a4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_44"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_45!.data:0x10f4c4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_45"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_46!.data:0x10f4e4",
+      "format": "asset:NJS_MKEY_A:88",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_46"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_13!.data:0x10fa64",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_13"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_47!.data:0x10fa84",
+      "format": "asset:NJS_MKEY_A:24",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_47"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_14!.data:0x10fc04",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_14"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_48!.data:0x10fc24",
+      "format": "asset:NJS_MKEY_A:82",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_48"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_49!.data:0x110144",
+      "format": "asset:NJS_MKEY_A:81",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_49"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_50!.data:0x110654",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_50"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_51!.data:0x110bf4",
+      "format": "asset:NJS_MKEY_A:61",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_51"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_15!.data:0x110fc4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_15"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_16!.data:0x110fe4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_16"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_52!.data:0x111004",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_52"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_53!.data:0x1115a4",
+      "format": "asset:NJS_MKEY_A:83",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_53"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_54!.data:0x111ad4",
+      "format": "asset:NJS_MKEY_A:83",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_54"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_55!.data:0x112004",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_55"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_56!.data:0x1125a4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_56"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_57!.data:0x112b44",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_57"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_58!.data:0x112b64",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_58"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_17!.data:0x112b84",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_17"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_18!.data:0x112ba4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_18"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_59!.data:0x112bc4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_59"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_60!.data:0x113164",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_60"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_61!.data:0x113704",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_61"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_62!.data:0x113ca4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_62"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_19!.data:0x114630",
+      "format": "asset:NJS_MKEY_F:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_19"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_63!.data:0x114bd0",
+      "format": "asset:NJS_MKEY_A:80",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_63"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_20!.data:0x1150fc",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_20"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_64!.data:0x1159bc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_64"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_65!.data:0x11627c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_65"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_66!.data:0x116b3c",
+      "format": "asset:NJS_MKEY_A:108",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_66"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_67!.data:0x1171fc",
+      "format": "asset:NJS_MKEY_A:116",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_67"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_68!.data:0x11793c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_68"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_69!.data:0x1181fc",
+      "format": "asset:NJS_MKEY_A:29",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_69"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_70!.data:0x1183cc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_70"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_71!.data:0x118c8c",
+      "format": "asset:NJS_MKEY_A:115",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_71"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_72!.data:0x1193bc",
+      "format": "asset:NJS_MKEY_A:116",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_72"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_73!.data:0x119afc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_73"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_74!.data:0x119b1c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_74"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_75!.data:0x119b3c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_75"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_76!.data:0x11a3fc",
+      "format": "asset:NJS_MKEY_A:37",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_76"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_77!.data:0x11a64c",
+      "format": "asset:NJS_MKEY_A:138",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_77"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_78!.data:0x11aeec",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_78"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_79!.data:0x11b7ac",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_79"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_80!.data:0x11c06c",
+      "format": "asset:NJS_MKEY_A:107",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_80"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_81!.data:0x11c71c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_81"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_82!.data:0x11cfdc",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_82"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_83!.data:0x11d57c",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_83"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_84!.data:0x11db1c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_84"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_85!.data:0x11e3dc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_85"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_86!.data:0x11ec9c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_86"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_87!.data:0x11ecbc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_87"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_88!.data:0x11ecdc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_88"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_89!.data:0x11f59c",
+      "format": "asset:NJS_MKEY_A:126",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_89"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_90!.data:0x11fd7c",
+      "format": "asset:NJS_MKEY_A:126",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_90"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_91!.data:0x12055c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_91"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_21!.data:0x121208",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_21"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_92!.data:0x121ac8",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_92"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_22!.data:0x1223b4",
+      "format": "asset:NJS_MKEY_F:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_22"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_93!.data:0x122c84",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_93"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_94!.data:0x123554",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_94"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_95!.data:0x123e24",
+      "format": "asset:NJS_MKEY_A:133",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_95"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_96!.data:0x124674",
+      "format": "asset:NJS_MKEY_A:133",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_96"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_97!.data:0x124ec4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_97"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_98!.data:0x125784",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_98"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_99!.data:0x1258c4",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_99"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_100!.data:0x126194",
+      "format": "asset:NJS_MKEY_A:124",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_100"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_101!.data:0x126954",
+      "format": "asset:NJS_MKEY_A:125",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_101"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_102!.data:0x127124",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_102"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_103!.data:0x127144",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_103"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_104!.data:0x127164",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_104"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_105!.data:0x127a34",
+      "format": "asset:NJS_MKEY_A:26",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_105"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_106!.data:0x127bd4",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_106"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_107!.data:0x1284a4",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_107"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_108!.data:0x128d74",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_108"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_109!.data:0x129644",
+      "format": "asset:NJS_MKEY_A:122",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_109"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_110!.data:0x129de4",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_110"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_111!.data:0x12a6b4",
+      "format": "asset:NJS_MKEY_A:138",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_111"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_112!.data:0x12af54",
+      "format": "asset:NJS_MKEY_A:138",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_112"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_113!.data:0x12b7f4",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_113"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_114!.data:0x12c0c4",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_114"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_115!.data:0x12c994",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_115"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_116!.data:0x12c9b4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_116"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_117!.data:0x12c9d4",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_117"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_118!.data:0x12d2a4",
+      "format": "asset:NJS_MKEY_A:133",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_118"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_119!.data:0x12daf4",
+      "format": "asset:NJS_MKEY_A:133",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_119"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_120!.data:0x12e344",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_120"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_23!.data:0x12f000",
+      "format": "asset:NJS_MKEY_F:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_23"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_121!.data:0x12f8d0",
+      "format": "asset:NJS_MKEY_A:141",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_121"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_24!.data:0x1301cc",
+      "format": "asset:NJS_MKEY_F:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_24"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_122!.data:0x13076c",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_122"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_123!.data:0x130cdc",
+      "format": "asset:NJS_MKEY_A:81",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_123"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_124!.data:0x1311ec",
+      "format": "asset:NJS_MKEY_A:65",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_124"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_125!.data:0x1315fc",
+      "format": "asset:NJS_MKEY_A:72",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_125"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_126!.data:0x131a7c",
+      "format": "asset:NJS_MKEY_A:69",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_126"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_127!.data:0x131ecc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_127"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_128!.data:0x131eec",
+      "format": "asset:NJS_MKEY_A:78",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_128"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_129!.data:0x1323cc",
+      "format": "asset:NJS_MKEY_A:66",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_129"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_130!.data:0x1327ec",
+      "format": "asset:NJS_MKEY_A:69",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_130"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_131!.data:0x132c3c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_131"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_132!.data:0x132c5c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_132"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_133!.data:0x132c7c",
+      "format": "asset:NJS_MKEY_A:69",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_133"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_134!.data:0x1330cc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_134"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_135!.data:0x1330ec",
+      "format": "asset:NJS_MKEY_A:75",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_135"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_136!.data:0x13359c",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_136"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_137!.data:0x133b0c",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_137"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_138!.data:0x13407c",
+      "format": "asset:NJS_MKEY_A:69",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_138"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_139!.data:0x1344cc",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_139"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_140!.data:0x134a3c",
+      "format": "asset:NJS_MKEY_A:81",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_140"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_141!.data:0x134f4c",
+      "format": "asset:NJS_MKEY_A:81",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_141"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_142!.data:0x13545c",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_142"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_143!.data:0x1359cc",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_143"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_144!.data:0x135f3c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_144"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_145!.data:0x135f5c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_145"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_146!.data:0x135f7c",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_146"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_147!.data:0x1364ec",
+      "format": "asset:NJS_MKEY_A:84",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_147"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_148!.data:0x136a2c",
+      "format": "asset:NJS_MKEY_A:84",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_148"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_149!.data:0x136f6c",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_149"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_25!.data:0x1378c8",
+      "format": "asset:NJS_MKEY_F:90",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_25"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_150!.data:0x137e68",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_150"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_26!.data:0x138404",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_26"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_151!.data:0x138cc4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_151"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_152!.data:0x139584",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_152"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_153!.data:0x139e44",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_153"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_154!.data:0x13a704",
+      "format": "asset:NJS_MKEY_A:99",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_154"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_155!.data:0x13ad34",
+      "format": "asset:NJS_MKEY_A:130",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_155"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_156!.data:0x13b554",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_156"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_157!.data:0x13be14",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_157"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_158!.data:0x13c6d4",
+      "format": "asset:NJS_MKEY_A:103",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_158"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_159!.data:0x13cd44",
+      "format": "asset:NJS_MKEY_A:139",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_159"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_160!.data:0x13d5f4",
+      "format": "asset:NJS_MKEY_A:138",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_160"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_161!.data:0x13de94",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_161"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_162!.data:0x13dee4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_162"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_163!.data:0x13e7a4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_163"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_164!.data:0x13f064",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_164"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_165!.data:0x13f924",
+      "format": "asset:NJS_MKEY_A:103",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_165"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_27!.data:0x13ff94",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_27"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_166!.data:0x13ffb4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_166"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_167!.data:0x140874",
+      "format": "asset:NJS_MKEY_A:127",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_167"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_168!.data:0x141064",
+      "format": "asset:NJS_MKEY_A:127",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_168"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_28!.data:0x141854",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_28"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_169!.data:0x141874",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_169"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_170!.data:0x142134",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_170"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_171!.data:0x1429f4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_171"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_172!.data:0x1432b4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_172"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_float_keys_29!.data:0x143b74",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_float_keys_29"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_173!.data:0x143b94",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_173"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_174!.data:0x144454",
+      "format": "asset:NJS_MKEY_A:104",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_174"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_175!.data:0x144ad4",
+      "format": "asset:NJS_MKEY_A:104",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_175"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twelve_angle_keys_176!.data:0x145154",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twelve_angle_keys_176"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_1!.data:0xac158",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_2!.data:0xac258",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_3!.data:0xac358",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_4!.data:0xac3f8",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_5!.data:0xac4d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_6!.data:0xac5d8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_7!.data:0xac5f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_7"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_8!.data:0xac6f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_8"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_9!.data:0xac7f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_9"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_10!.data:0xac8f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_10"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_11!.data:0xac9f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_11"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_12!.data:0xacaf8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_12"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_13!.data:0xacbf8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_13"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_14!.data:0xaccf8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_14"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_15!.data:0xacdf8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_15"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_16!.data:0xace18",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_16"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_17!.data:0xacf18",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_17"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_18!.data:0xacfb8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_18"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_19!.data:0xad0b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_19"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_20!.data:0xad1b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_20"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_21!.data:0xad2b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_21"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_22!.data:0xad3b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_22"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_23!.data:0xad4b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_23"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_24!.data:0xad5b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_24"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_25!.data:0xad6b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_25"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_26!.data:0xad7b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_26"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_27!.data:0xad8b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_27"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_28!.data:0xad9b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_28"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_1!.data:0xadea4",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_29!.data:0xadf24",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_29"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_30!.data:0xadf44",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_30"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_31!.data:0xadfc4",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_31"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_32!.data:0xae024",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_32"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_33!.data:0xae084",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_33"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_34!.data:0xae104",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_34"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_35!.data:0xae184",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_35"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_36!.data:0xae204",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_36"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_37!.data:0xae284",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_37"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_38!.data:0xae304",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_38"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_39!.data:0xae384",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_39"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_40!.data:0xae404",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_40"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_41!.data:0xae424",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_41"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_42!.data:0xae444",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_42"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_43!.data:0xae464",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_43"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_44!.data:0xae4e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_44"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_45!.data:0xae564",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_45"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_46!.data:0xae5e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_46"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_47!.data:0xae664",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_47"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_48!.data:0xae6e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_48"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_49!.data:0xae764",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_49"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_50!.data:0xae7e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_50"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_51!.data:0xae864",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_51"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_52!.data:0xae8a4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_52"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_53!.data:0xae8e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_53"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_2!.data:0xaed50",
+      "format": "asset:NJS_MKEY_F:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_54!.data:0xaef50",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_54"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_55!.data:0xaf150",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_55"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_56!.data:0xaf350",
+      "format": "asset:NJS_MKEY_A:30",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_56"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_57!.data:0xaf530",
+      "format": "asset:NJS_MKEY_A:30",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_57"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_58!.data:0xaf710",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_58"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_59!.data:0xaf910",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_59"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_60!.data:0xafa50",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_60"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_61!.data:0xafc50",
+      "format": "asset:NJS_MKEY_A:25",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_61"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_62!.data:0xafde0",
+      "format": "asset:NJS_MKEY_A:25",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_62"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_63!.data:0xaff70",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_63"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_64!.data:0xb0170",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_64"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_65!.data:0xb01c0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_65"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_66!.data:0xb03c0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_66"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_67!.data:0xb05c0",
+      "format": "asset:NJS_MKEY_A:25",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_67"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_68!.data:0xb0750",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_68"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_69!.data:0xb0950",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_69"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_70!.data:0xb0b50",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_70"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_71!.data:0xb0d50",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_71"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_72!.data:0xb0f50",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_72"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_73!.data:0xb1150",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_73"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_74!.data:0xb1170",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_74"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_75!.data:0xb1190",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_75"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_76!.data:0xb1390",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_76"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_77!.data:0xb1590",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_77"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_78!.data:0xb1790",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_78"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_3!.data:0xb1d7c",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_79!.data:0xb263c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_79"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_80!.data:0xb2efc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_80"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_81!.data:0xb37bc",
+      "format": "asset:NJS_MKEY_A:130",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_81"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_82!.data:0xb3fdc",
+      "format": "asset:NJS_MKEY_A:131",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_82"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_83!.data:0xb480c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_83"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_84!.data:0xb50cc",
+      "format": "asset:NJS_MKEY_A:113",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_84"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_85!.data:0xb57dc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_85"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_86!.data:0xb609c",
+      "format": "asset:NJS_MKEY_A:137",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_86"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_87!.data:0xb692c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_87"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_88!.data:0xb71ec",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_88"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_89!.data:0xb7aac",
+      "format": "asset:NJS_MKEY_A:107",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_89"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_90!.data:0xb815c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_90"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_91!.data:0xb8a1c",
+      "format": "asset:NJS_MKEY_A:48",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_91"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_92!.data:0xb8d1c",
+      "format": "asset:NJS_MKEY_A:49",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_92"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_93!.data:0xb902c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_93"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_94!.data:0xb98ec",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_94"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_95!.data:0xba1ac",
+      "format": "asset:NJS_MKEY_A:113",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_95"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_96!.data:0xba8bc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_96"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_97!.data:0xbb17c",
+      "format": "asset:NJS_MKEY_A:99",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_97"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_98!.data:0xbb7ac",
+      "format": "asset:NJS_MKEY_A:99",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_98"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_99!.data:0xbbddc",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_99"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_100!.data:0xbc69c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_100"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_101!.data:0xbcf5c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_101"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_102!.data:0xbcf7c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_102"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_103!.data:0xbcf9c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_103"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_104!.data:0xbd85c",
+      "format": "asset:NJS_MKEY_A:86",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_104"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_105!.data:0xbddbc",
+      "format": "asset:NJS_MKEY_A:86",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_105"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_106!.data:0xbe31c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_106"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_4!.data:0xbefc8",
+      "format": "asset:NJS_MKEY_F:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_107!.data:0xbf758",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_107"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_108!.data:0xbfee8",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_108"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_109!.data:0xc0678",
+      "format": "asset:NJS_MKEY_A:106",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_109"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_110!.data:0xc0d18",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_110"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_111!.data:0xc14a8",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_111"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_112!.data:0xc1c38",
+      "format": "asset:NJS_MKEY_A:105",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_112"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_113!.data:0xc22c8",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_113"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_114!.data:0xc2a58",
+      "format": "asset:NJS_MKEY_A:94",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_114"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_115!.data:0xc3038",
+      "format": "asset:NJS_MKEY_A:94",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_115"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_116!.data:0xc3618",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_116"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_117!.data:0xc3da8",
+      "format": "asset:NJS_MKEY_A:106",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_117"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_118!.data:0xc4448",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_118"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_119!.data:0xc4bd8",
+      "format": "asset:NJS_MKEY_A:83",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_119"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_120!.data:0xc5108",
+      "format": "asset:NJS_MKEY_A:91",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_120"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_121!.data:0xc56b8",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_121"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_122!.data:0xc5e48",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_122"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_123!.data:0xc65d8",
+      "format": "asset:NJS_MKEY_A:85",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_123"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_124!.data:0xc6b28",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_124"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_125!.data:0xc72b8",
+      "format": "asset:NJS_MKEY_A:105",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_125"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_126!.data:0xc7948",
+      "format": "asset:NJS_MKEY_A:105",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_126"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_127!.data:0xc7fd8",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_127"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_128!.data:0xc8768",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_128"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_129!.data:0xc8ef8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_129"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_130!.data:0xc8f18",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_130"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_131!.data:0xc8f38",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_131"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_132!.data:0xc96c8",
+      "format": "asset:NJS_MKEY_A:118",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_132"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_133!.data:0xc9e28",
+      "format": "asset:NJS_MKEY_A:118",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_133"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_134!.data:0xca588",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_134"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_5!.data:0xcb104",
+      "format": "asset:NJS_MKEY_F:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_135!.data:0xcb6a4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_135"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_136!.data:0xcbc44",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_136"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_137!.data:0xcc1e4",
+      "format": "asset:NJS_MKEY_A:76",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_137"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_138!.data:0xcc6a4",
+      "format": "asset:NJS_MKEY_A:87",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_138"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_139!.data:0xccc14",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_139"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_140!.data:0xcd1b4",
+      "format": "asset:NJS_MKEY_A:81",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_140"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_141!.data:0xcd6c4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_141"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_142!.data:0xcdc64",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_142"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_143!.data:0xce204",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_143"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_144!.data:0xce7a4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_144"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_145!.data:0xced44",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_145"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_146!.data:0xcf2e4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_146"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_147!.data:0xcf884",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_147"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_148!.data:0xcfc84",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_148"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_149!.data:0xd0084",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_149"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_150!.data:0xd0624",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_150"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_151!.data:0xd0bc4",
+      "format": "asset:NJS_MKEY_A:75",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_151"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_152!.data:0xd1074",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_152"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_153!.data:0xd1614",
+      "format": "asset:NJS_MKEY_A:66",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_153"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_154!.data:0xd1a34",
+      "format": "asset:NJS_MKEY_A:66",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_154"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_155!.data:0xd1e54",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_155"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_156!.data:0xd23f4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_156"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_157!.data:0xd2994",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_157"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_158!.data:0xd29b4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_158"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_159!.data:0xd29d4",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_159"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_160!.data:0xd2f74",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_160"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_161!.data:0xd3374",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_161"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_162!.data:0xd3774",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_162"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_6!.data:0xd4100",
+      "format": "asset:NJS_MKEY_F:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_163!.data:0xd4210",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_163"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_164!.data:0xd4320",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_164"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_165!.data:0xd4430",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_165"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_166!.data:0xd4540",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_166"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_167!.data:0xd4650",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_167"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_168!.data:0xd4760",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_168"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_169!.data:0xd47e0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_169"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_170!.data:0xd48f0",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_170"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_171!.data:0xd49e0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_171"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_172!.data:0xd4af0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_172"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_173!.data:0xd4c00",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_173"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_174!.data:0xd4ca0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_174"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_175!.data:0xd4db0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_175"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_176!.data:0xd4ec0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_176"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_177!.data:0xd4fd0",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_177"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_178!.data:0xd5090",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_178"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_179!.data:0xd51a0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_179"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_180!.data:0xd52b0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_180"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_181!.data:0xd53c0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_181"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_182!.data:0xd54d0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_182"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_183!.data:0xd55e0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_183"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_184!.data:0xd5600",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_184"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_185!.data:0xd5620",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_185"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_186!.data:0xd5730",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_186"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_187!.data:0xd5840",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_187"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_188!.data:0xd5950",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_188"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_7!.data:0xd5e4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_7"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_189!.data:0xd5e6c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_189"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_190!.data:0xd5f7c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_190"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_191!.data:0xd608c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_191"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_192!.data:0xd619c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_192"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_193!.data:0xd62ac",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_193"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_194!.data:0xd63bc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_194"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_195!.data:0xd644c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_195"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_196!.data:0xd655c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_196"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_197!.data:0xd666c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_197"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_198!.data:0xd677c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_198"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_199!.data:0xd688c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_199"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_200!.data:0xd694c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_200"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_201!.data:0xd6a5c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_201"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_202!.data:0xd6aac",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_202"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_203!.data:0xd6afc",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_203"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_204!.data:0xd6c0c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_204"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_205!.data:0xd6d1c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_205"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_206!.data:0xd6dec",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_206"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_207!.data:0xd6efc",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_207"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_208!.data:0xd700c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_208"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_209!.data:0xd711c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_209"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_210!.data:0xd722c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_210"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_211!.data:0xd733c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_211"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_212!.data:0xd735c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_212"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_213!.data:0xd737c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_213"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_214!.data:0xd748c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_214"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_215!.data:0xd759c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_215"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_216!.data:0xd76ac",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_216"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_8!.data:0xd7ba8",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_8"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_217!.data:0xd7c38",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_217"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_218!.data:0xd7cc8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_218"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_219!.data:0xd7d58",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_219"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_220!.data:0xd7d78",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_220"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_221!.data:0xd7d98",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_221"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_222!.data:0xd7de8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_222"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_223!.data:0xd7e78",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_223"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_224!.data:0xd7e98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_224"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_225!.data:0xd7f18",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_225"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_226!.data:0xd7fa8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_226"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_227!.data:0xd8038",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_227"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_228!.data:0xd80c8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_228"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_229!.data:0xd8158",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_229"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_230!.data:0xd81e8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_230"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_231!.data:0xd8278",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_231"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_232!.data:0xd8298",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_232"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_233!.data:0xd82b8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_233"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_234!.data:0xd8348",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_234"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_235!.data:0xd83d8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_235"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_236!.data:0xd83f8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_236"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_237!.data:0xd8418",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_237"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_238!.data:0xd84a8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_238"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_239!.data:0xd8528",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_239"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_240!.data:0xd85a8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_240"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_9!.data:0xd8a24",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_9"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_241!.data:0xd8aa4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_241"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_242!.data:0xd8b24",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_242"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_243!.data:0xd8ba4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_243"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_244!.data:0xd8c24",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_244"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_245!.data:0xd8ca4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_245"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_246!.data:0xd8d24",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_246"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_247!.data:0xd8d84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_247"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_248!.data:0xd8e04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_248"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_249!.data:0xd8e84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_249"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_250!.data:0xd8f04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_250"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_251!.data:0xd8f84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_251"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_252!.data:0xd9004",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_252"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_253!.data:0xd9084",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_253"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_254!.data:0xd9104",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_254"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_255!.data:0xd9184",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_255"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_256!.data:0xd9204",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_256"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_257!.data:0xd9264",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_257"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_258!.data:0xd92e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_258"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_259!.data:0xd9364",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_259"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_260!.data:0xd93e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_260"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_261!.data:0xd9464",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_261"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_262!.data:0xd94e4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_262"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_263!.data:0xd9504",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_263"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_264!.data:0xd9524",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_264"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_265!.data:0xd95a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_265"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_266!.data:0xd9624",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_266"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_267!.data:0xd96a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_267"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_10!.data:0xd9b10",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_10"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_268!.data:0xd9b90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_268"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_269!.data:0xd9c10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_269"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_270!.data:0xd9c90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_270"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_271!.data:0xd9d10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_271"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_272!.data:0xd9d90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_272"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_273!.data:0xd9e10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_273"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_274!.data:0xd9e30",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_274"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_275!.data:0xd9eb0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_275"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_276!.data:0xd9f30",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_276"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_277!.data:0xd9fb0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_277"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_278!.data:0xda030",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_278"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_279!.data:0xda0b0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_279"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_280!.data:0xda130",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_280"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_281!.data:0xda1b0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_281"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_282!.data:0xda230",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_282"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_283!.data:0xda2b0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_283"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_284!.data:0xda300",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_284"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_285!.data:0xda380",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_285"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_286!.data:0xda400",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_286"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_287!.data:0xda480",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_287"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_288!.data:0xda500",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_288"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_289!.data:0xda580",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_289"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_290!.data:0xda5a0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_290"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_291!.data:0xda5c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_291"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_292!.data:0xda640",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_292"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_293!.data:0xda6c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_293"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_294!.data:0xda740",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_294"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_11!.data:0xdabac",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_11"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_295!.data:0xdac2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_295"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_296!.data:0xdacac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_296"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_297!.data:0xdad2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_297"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_298!.data:0xdadac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_298"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_299!.data:0xdae2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_299"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_300!.data:0xdaeac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_300"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_301!.data:0xdaf2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_301"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_302!.data:0xdafac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_302"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_303!.data:0xdb02c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_303"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_304!.data:0xdb0ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_304"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_305!.data:0xdb12c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_305"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_306!.data:0xdb1ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_306"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_307!.data:0xdb22c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_307"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_308!.data:0xdb27c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_308"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_309!.data:0xdb2fc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_309"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_310!.data:0xdb37c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_310"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_311!.data:0xdb3fc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_311"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_312!.data:0xdb47c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_312"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_313!.data:0xdb4fc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_313"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_314!.data:0xdb51c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_314"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_315!.data:0xdb53c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_315"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_316!.data:0xdb5bc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_316"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_317!.data:0xdb5dc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_317"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_318!.data:0xdb5fc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_318"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_12!.data:0xdba68",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_12"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_319!.data:0xdba88",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_319"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_320!.data:0xdbaa8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_320"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_321!.data:0xdbac8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_321"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_322!.data:0xdbae8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_322"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_323!.data:0xdbb08",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_323"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_324!.data:0xdbb28",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_324"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_325!.data:0xdbb48",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_325"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_326!.data:0xdbb68",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_326"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_327!.data:0xdbb88",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_327"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_328!.data:0xdbba8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_328"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_329!.data:0xdbbc8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_329"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_330!.data:0xdbbe8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_330"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_331!.data:0xdbc78",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_331"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_332!.data:0xdbd08",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_332"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_333!.data:0xdbd88",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_333"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_334!.data:0xdbe18",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_334"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_335!.data:0xdbea8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_335"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_336!.data:0xdbf38",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_336"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_337!.data:0xdbfc8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_337"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_338!.data:0xdc058",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_338"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_339!.data:0xdc078",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_339"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_340!.data:0xdc098",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_340"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_341!.data:0xdc128",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_341"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_342!.data:0xdc148",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_342"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_343!.data:0xdc168",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_343"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_13!.data:0xdc5e4",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_13"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_344!.data:0xdc724",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_344"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_345!.data:0xdc864",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_345"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_346!.data:0xdc9a4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_346"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_347!.data:0xdcae4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_347"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_348!.data:0xdcc24",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_348"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_349!.data:0xdcd64",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_349"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_350!.data:0xdcea4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_350"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_351!.data:0xdcfe4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_351"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_352!.data:0xdd124",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_352"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_353!.data:0xdd264",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_353"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_354!.data:0xdd3a4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_354"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_355!.data:0xdd4e4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_355"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_356!.data:0xdd624",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_356"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_357!.data:0xdd704",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_357"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_358!.data:0xdd7e4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_358"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_359!.data:0xdd924",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_359"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_360!.data:0xdda64",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_360"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_361!.data:0xddb74",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_361"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_362!.data:0xddcb4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_362"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_363!.data:0xdddf4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_363"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_364!.data:0xddf34",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_364"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_365!.data:0xde074",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_365"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_366!.data:0xde1b4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_366"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_367!.data:0xde1d4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_367"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_368!.data:0xde1f4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_368"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_369!.data:0xde334",
+      "format": "asset:NJS_MKEY_A:19",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_369"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_370!.data:0xde464",
+      "format": "asset:NJS_MKEY_A:19",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_370"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_371!.data:0xde594",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_371"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_14!.data:0xdeac0",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_14"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_372!.data:0xdeb40",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_372"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_373!.data:0xdeb60",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_373"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_374!.data:0xdebe0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_374"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_375!.data:0xdec60",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_375"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_376!.data:0xdece0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_376"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_377!.data:0xded60",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_377"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_378!.data:0xded80",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_378"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_379!.data:0xdee00",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_379"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_380!.data:0xdee80",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_380"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_381!.data:0xdef00",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_381"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_382!.data:0xdef80",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_382"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_383!.data:0xdefa0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_383"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_384!.data:0xdf020",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_384"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_385!.data:0xdf0a0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_385"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_386!.data:0xdf120",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_386"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_387!.data:0xdf140",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_387"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_388!.data:0xdf1a0",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_388"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_389!.data:0xdf200",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_389"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_390!.data:0xdf280",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_390"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_391!.data:0xdf300",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_391"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_392!.data:0xdf380",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_392"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_393!.data:0xdf400",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_393"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_394!.data:0xdf480",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_394"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_395!.data:0xdf4a0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_395"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_396!.data:0xdf4c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_396"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_397!.data:0xdf540",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_397"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_398!.data:0xdf5c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_398"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_399!.data:0xdf640",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_399"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_15!.data:0xdfaac",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_15"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_400!.data:0xe036c",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_400"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_16!.data:0xe0c58",
+      "format": "asset:NJS_MKEY_F:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_16"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_401!.data:0xe13e8",
+      "format": "asset:NJS_MKEY_A:121",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_401"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_17!.data:0xe1ba4",
+      "format": "asset:NJS_MKEY_F:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_17"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_402!.data:0xe2144",
+      "format": "asset:NJS_MKEY_A:90",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_402"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_18!.data:0xe2710",
+      "format": "asset:NJS_MKEY_F:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_18"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_403!.data:0xe2820",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_403"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_19!.data:0xe295c",
+      "format": "asset:NJS_MKEY_F:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_19"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_20!.data:0xe2a6c",
+      "format": "asset:NJS_MKEY_F:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_20"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_404!.data:0xe2b7c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_404"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_21!.data:0xe2cb8",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_21"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_405!.data:0xe2d48",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_405"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_22!.data:0xe2da4",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_22"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_406!.data:0xe2e24",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_406"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_23!.data:0xe2ed0",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_23"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_407!.data:0xe2f50",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_407"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_24!.data:0xe2ffc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_24"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_408!.data:0xe307c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_408"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_409!.data:0xe30ec",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_409"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_410!.data:0xe3198",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_410"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_411!.data:0xe31e8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_411"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_float_keys_25!.data:0xe3264",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_float_keys_25"
+    },
+    {
+      "symbol": "metal_harbor_transform_motions_twenty_six_angle_keys_412!.data:0xe33a4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_metal_harbor_transform_motions_twenty_six_angle_keys_412"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_float_keys_1!.data:0x145e00",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_float_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_1!.data:0x1466c0",
+      "format": "asset:NJS_MKEY_A:132",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_float_keys_2!.data:0x146f2c",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_float_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_2!.data:0x1476ac",
+      "format": "asset:NJS_MKEY_A:102",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_3!.data:0x147d0c",
+      "format": "asset:NJS_MKEY_A:108",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_4!.data:0x1483cc",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_5!.data:0x148b4c",
+      "format": "asset:NJS_MKEY_A:119",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_6!.data:0x1492bc",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_7!.data:0x149a3c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_7"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_8!.data:0x14a1bc",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_8"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_9!.data:0x14a93c",
+      "format": "asset:NJS_MKEY_A:115",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_9"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_10!.data:0x14b06c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_10"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_11!.data:0x14b7ec",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_11"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_12!.data:0x14bf6c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_12"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_13!.data:0x14bfac",
+      "format": "asset:NJS_MKEY_A:110",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_13"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_14!.data:0x14c68c",
+      "format": "asset:NJS_MKEY_A:38",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_14"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_15!.data:0x14c8ec",
+      "format": "asset:NJS_MKEY_A:48",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_15"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_16!.data:0x14cbec",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_16"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_17!.data:0x14d36c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_17"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_18!.data:0x14daec",
+      "format": "asset:NJS_MKEY_A:82",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_18"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_float_keys_3!.data:0x14e00c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_float_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_19!.data:0x14e02c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_19"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_20!.data:0x14e7ac",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_20"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_21!.data:0x14ef2c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_21"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_float_keys_4!.data:0x14f6ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_float_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_22!.data:0x14f6cc",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_22"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_23!.data:0x14fe4c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_23"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_24!.data:0x1505cc",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_24"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_25!.data:0x150d4c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_25"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_float_keys_5!.data:0x1514cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_float_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_26!.data:0x1514ec",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_26"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_27!.data:0x151c6c",
+      "format": "asset:NJS_MKEY_A:118",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_27"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_28!.data:0x1523cc",
+      "format": "asset:NJS_MKEY_A:119",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_28"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_29!.data:0x152b3c",
+      "format": "asset:NJS_MKEY_A:120",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_29"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_float_keys_6!.data:0x1536a8",
+      "format": "asset:NJS_MKEY_F:115",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_float_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_sdk_scene_assets_angle_keys_30!.data:0x153dd8",
+      "format": "asset:NJS_MKEY_A:96",
+      "name": "ASSET_metal_harbor_sdk_scene_assets_angle_keys_30"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_1!.data:0xe353c",
+      "format": "asset:NJS_MKEY_F:146",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_1!.data:0xe3e5c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_2!.data:0xe477c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_3!.data:0xe509c",
+      "format": "asset:NJS_MKEY_A:137",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_4!.data:0xe592c",
+      "format": "asset:NJS_MKEY_A:145",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_5!.data:0xe623c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_6!.data:0xe6b5c",
+      "format": "asset:NJS_MKEY_A:138",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_7!.data:0xe73fc",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_7"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_8!.data:0xe7d1c",
+      "format": "asset:NJS_MKEY_A:143",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_8"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_9!.data:0xe860c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_9"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_10!.data:0xe8f2c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_10"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_11!.data:0xe984c",
+      "format": "asset:NJS_MKEY_A:143",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_11"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_12!.data:0xea13c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_12"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_13!.data:0xeaa5c",
+      "format": "asset:NJS_MKEY_A:40",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_13"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_14!.data:0xeacdc",
+      "format": "asset:NJS_MKEY_A:40",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_14"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_15!.data:0xeaf5c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_15"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_16!.data:0xeb87c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_16"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_17!.data:0xec19c",
+      "format": "asset:NJS_MKEY_A:108",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_17"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_18!.data:0xec85c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_18"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_19!.data:0xed17c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_19"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_20!.data:0xeda9c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_20"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_21!.data:0xee3bc",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_21"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_22!.data:0xeecdc",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_22"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_23!.data:0xef5fc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_23"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_24!.data:0xef61c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_24"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_25!.data:0xef63c",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_25"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_26!.data:0xeff5c",
+      "format": "asset:NJS_MKEY_A:43",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_26"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_27!.data:0xf020c",
+      "format": "asset:NJS_MKEY_A:43",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_27"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_28!.data:0xf04bc",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_28"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_2!.data:0xf11c8",
+      "format": "asset:NJS_MKEY_F:146",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_29!.data:0xf1ae8",
+      "format": "asset:NJS_MKEY_A:38",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_29"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_30!.data:0xf1d48",
+      "format": "asset:NJS_MKEY_A:146",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_30"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_3!.data:0xf2694",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_4!.data:0xf26b4",
+      "format": "asset:NJS_MKEY_F:140",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_31!.data:0xf2f74",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_31"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_32!.data:0xf3834",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_32"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_33!.data:0xf40f4",
+      "format": "asset:NJS_MKEY_A:137",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_33"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_34!.data:0xf4984",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_34"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_35!.data:0xf5244",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_35"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_36!.data:0xf5b04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_36"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_37!.data:0xf5b84",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_37"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_38!.data:0xf6444",
+      "format": "asset:NJS_MKEY_A:130",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_38"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_39!.data:0xf6c64",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_39"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_40!.data:0xf7524",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_40"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_41!.data:0xf7de4",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_41"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_42!.data:0xf7e44",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_42"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_43!.data:0xf7e64",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_43"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_44!.data:0xf7e84",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_44"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_45!.data:0xf7ea4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_45"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_46!.data:0xf8764",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_46"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_47!.data:0xf9024",
+      "format": "asset:NJS_MKEY_A:109",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_47"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_5!.data:0xf96f4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_48!.data:0xf9714",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_48"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_49!.data:0xf9734",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_49"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_50!.data:0xf9ff4",
+      "format": "asset:NJS_MKEY_A:126",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_50"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_51!.data:0xfa7d4",
+      "format": "asset:NJS_MKEY_A:126",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_51"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_52!.data:0xfafb4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_52"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_6!.data:0xfb874",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_6"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_53!.data:0xfb894",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_53"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_7!.data:0xfc154",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_7"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_54!.data:0xfc174",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_54"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_55!.data:0xfc194",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_55"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_float_keys_8!.data:0xfc1b4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_ninja_resources_float_keys_8"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_56!.data:0xfc1d4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_56"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_57!.data:0xfc1f4",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_57"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_58!.data:0xfcab4",
+      "format": "asset:NJS_MKEY_A:95",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_58"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_59!.data:0xfd0a4",
+      "format": "asset:NJS_MKEY_A:95",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_59"
+    },
+    {
+      "symbol": "metal_harbor_ninja_resources_angle_keys_60!.data:0xfd694",
+      "format": "asset:NJS_MKEY_A:140",
+      "name": "ASSET_metal_harbor_ninja_resources_angle_keys_60"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_stage_ginja_materials!.data:0x13b178",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_city_escape_stage_ginja_materials"
+    },
+    {
+      "symbol": "city_escape_stage_points!.data:0x13afe8",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_city_escape_stage_points"
+    },
+    {
+      "symbol": "city_escape_stage_resource_unsigned_words_bank!.data:0x13b0f0",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_city_escape_stage_resource_unsigned_words_bank"
+    }
+  ]
+}

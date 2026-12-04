@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "bounded_golem_child_chunk_polygon_list!.data:0xe82d4",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lbl_32_data_E82D4"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_texture_set_vertex_commands!.data:0xe83d4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_meteor_herd_chunk_model_texture_set_vertex_commands"
+    }
+  ]
+}

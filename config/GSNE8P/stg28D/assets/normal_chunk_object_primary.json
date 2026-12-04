@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_draw_sandglass_overlay_float_three_quarters!.data:0xa2398",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_draw_sandglass_overlay_float_three_quarters"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_collision_shapes_1!.data:0xa2334",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_collision_shapes_1"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_collision_shapes_2!.data:0xa2364",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_collision_shapes_2"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_float_half!.data:0xa2394",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_float_half"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_signed_words_1!.data:0xa239c",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_signed_words_1"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_signed_words_2!.data:0xa23a0",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_signed_words_2"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_signed_words_3!.data:0xa23b8",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_signed_words_3"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_signed_words_4!.data:0xa23bc",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_signed_words_4"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_chunk_model_2_polygon_list!.data:0xa2148",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_vectors_1!.data:0xa1ee8",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_vectors_1"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_vectors_2!.data:0xa1f6c",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_vectors_2"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_vectors_3!.data:0xa1ff0",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_vectors_3"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_vectors_4!.data:0xa2074",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_vectors_4"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_vertex_list!.data:0xa21c0",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_vertex_list"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_chunk_object_model_polygons!.data:0xa1c40",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_object_primary_chunk_object_model_vertices!.data:0xa1d60",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_pyramid_cave_normal_chunk_object_primary_chunk_object_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_secondary_vectors_1!.data:0xa1a80",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_pyramid_cave_vector_morph_secondary_vectors_1"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_secondary_vectors_2!.data:0xa1b04",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_pyramid_cave_vector_morph_secondary_vectors_2"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_secondary_vectors_3!.data:0xa1b88",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_pyramid_cave_vector_morph_secondary_vectors_3"
+    }
+  ]
+}

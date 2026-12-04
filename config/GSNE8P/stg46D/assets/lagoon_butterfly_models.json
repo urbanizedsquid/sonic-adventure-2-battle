@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_01_vertices!.data:0x59ffc",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_01_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_02_vertices!.data:0x5a0d4",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_02_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_03_vertices!.data:0x5a1ac",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_03_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_04_vertices!.data:0x5a29c",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_04_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_05_vertices!.data:0x5a374",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_05_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_06_vertices!.data:0x5a44c",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_06_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_07_vertices!.data:0x5a540",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_07_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_08_vertices!.data:0x5a618",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_08_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_09_vertices!.data:0x5a6f0",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_09_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_01_polygons!.data:0x59fbc",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_01_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_02_polygons!.data:0x5a094",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_02_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_03_polygons!.data:0x5a16c",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_03_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_04_polygons!.data:0x5a25c",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_04_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_05_polygons!.data:0x5a334",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_05_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_06_polygons!.data:0x5a40c",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_06_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_07_polygons!.data:0x5a500",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_07_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_08_polygons!.data:0x5a5d8",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_08_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_lagoon_butterfly_models_model_09_polygons!.data:0x5a6b0",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_dry_lagoon_2p_lagoon_butterfly_models_model_09_polygons"
+    }
+  ]
+}

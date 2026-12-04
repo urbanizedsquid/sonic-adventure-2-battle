@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_1!.data:0xfd908",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_2!.data:0xfdafc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_5!.data:0xfe4d0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_6!.data:0xfd960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_movable_switch_models_bytes_6"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_7!.data:0xfdb60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_movable_switch_models_bytes_7"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_4!.data:0xfd76c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_movable_switch_models_float_keys_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_5!.data:0xfd78c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_movable_switch_models_float_keys_5"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_3!.data:0xfe478",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ginja_materials_4!.data:0xfe4c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_movable_switch_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_ninja_materials!.data:0xfe86c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_movable_switch_models_ninja_materials"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_1!.data:0xfd818",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_movable_switch_models_points_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_2!.data:0xfda0c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_movable_switch_models_points_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_14!.data:0xfe880",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_14"
+    },
+    {
+      "symbol": "shared_movable_switch_models_texcoords_1!.data:0xfd8a8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_movable_switch_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_texcoords_2!.data:0xfda9c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_movable_switch_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_1!.data:0xfd860",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_movable_switch_models_vectors_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_2!.data:0xfda54",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_movable_switch_models_vectors_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_10!.data:0xfe640",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_shared_movable_switch_models_bytes_10"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_8!.data:0xfe4e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_movable_switch_models_bytes_8"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_9!.data:0xfe540",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_movable_switch_models_bytes_9"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_1!.data:0xfd04c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_2!.data:0xfd0cc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_3!.data:0xfd14c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_3!.data:0xfdc0c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_shared_movable_switch_models_points_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_4!.data:0xfe918",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_shared_movable_switch_models_points_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_10!.data:0xfc0f4",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_11!.data:0xfc2e0",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_12!.data:0xfd22c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_12"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_13!.data:0xfd424",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_13"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_8!.data:0xfbd1c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_9!.data:0xfbf08",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_movable_switch_models_texcoords_3!.data:0xfe1ac",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_shared_movable_switch_models_texcoords_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_3!.data:0xfdedc",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_shared_movable_switch_models_vectors_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_4!.data:0xfe9f0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_shared_movable_switch_models_vectors_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vertex_commands_1!.data:0xfbdd4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vertex_commands_2!.data:0xfbfc0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vertex_commands_3!.data:0xfc1ac",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vertex_commands_4!.data:0xfc8d0",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_shared_movable_switch_models_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vertex_commands_5!.data:0xfd2e8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_vertex_commands_5"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vertex_commands_6!.data:0xfd578",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_movable_switch_models_vertex_commands_6"
+    }
+  ]
+}

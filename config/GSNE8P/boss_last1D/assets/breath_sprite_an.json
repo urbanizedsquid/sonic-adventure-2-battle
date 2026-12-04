@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_breath_sprite_and_particle_settings_signed_word!.data:0x81bc",
+      "format": "asset:s32",
+      "name": "ASSET_boss_last1_breath_sprite_and_particle_settings_signed_word"
+    },
+    {
+      "symbol": "boss_last1_breath_sprite_and_particle_settings_texture_animation!.data:0x81c8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_boss_last1_breath_sprite_and_particle_settings_texture_animation"
+    }
+  ]
+}

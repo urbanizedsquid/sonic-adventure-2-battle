@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_01!.data:0x7f1d8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_02!.data:0x7f3e4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_02"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_06!.data:0x7fc2c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_06"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_07!.data:0x8002c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_07"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_10!.data:0x80394",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_10"
+    },
+    {
+      "symbol": "SiblingGlowFirstColor!.data:0x80518",
+      "format": "asset:u32",
+      "name": "ASSET_SiblingGlowFirstColor"
+    },
+    {
+      "symbol": "SiblingGlowSecondColor!.data:0x8051c",
+      "format": "asset:u32",
+      "name": "ASSET_SiblingGlowSecondColor"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_01_transparent_mesh_sets_display_list!.data:0x7f240",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_sibling_glow_models_01_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_01_vertex_arrays_colors_01!.data:0x7f140",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_final_rush_sibling_glow_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_02_transparent_mesh_sets_display_list!.data:0x7f440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_sibling_glow_models_02_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_02_vertex_arrays_colors_01!.data:0x7f34c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_final_rush_sibling_glow_models_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_04_transparent_mesh_sets_display_list!.data:0x80080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_sibling_glow_models_04_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_04_vertex_arrays_colors_01!.data:0x7ff94",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_final_rush_sibling_glow_models_04_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_05_opaque_mesh_sets_display_list!.data:0x803a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_sibling_glow_models_05_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_05_opaque_mesh_sets_display_list_01!.data:0x80400",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_sibling_glow_models_05_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_05_opaque_mesh_sets_display_list_02!.data:0x80460",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_final_rush_sibling_glow_models_05_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_03!.data:0x7fbcc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_03"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_04!.data:0x7fc1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_04"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_05!.data:0x7fc24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_05"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_08!.data:0x8033c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_08"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_materials_09!.data:0x8038c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_sibling_glow_models_materials_09"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_positions_01!.data:0x7f0e0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_sibling_glow_models_positions_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_positions_02!.data:0x7f2ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_sibling_glow_models_positions_02"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_positions_04!.data:0x7ff34",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_sibling_glow_models_positions_04"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_uvs_01!.data:0x7f160",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_final_rush_sibling_glow_models_uvs_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_uvs_02!.data:0x7f36c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_final_rush_sibling_glow_models_uvs_02"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_uvs_04!.data:0x7ffb4",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_final_rush_sibling_glow_models_uvs_04"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list!.data:0x7fc40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list_01!.data:0x7fce0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list_02!.data:0x7fd80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list_03!.data:0x7fe20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_sibling_glow_models_03_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_03_vertex_arrays_colors_01!.data:0x7f894",
+      "format": "asset:Uint32:78",
+      "name": "ASSET_final_rush_sibling_glow_models_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_05_vertex_arrays_colors_01!.data:0x8021c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_final_rush_sibling_glow_models_05_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_positions_03!.data:0x7f4ec",
+      "format": "asset:NJS_POINT3:78",
+      "name": "ASSET_final_rush_sibling_glow_models_positions_03"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_positions_05!.data:0x8012c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_final_rush_sibling_glow_models_positions_05"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_uvs_03!.data:0x7f9cc",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_final_rush_sibling_glow_models_uvs_03"
+    },
+    {
+      "symbol": "final_rush_sibling_glow_models_uvs_05!.data:0x8026c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_final_rush_sibling_glow_models_uvs_05"
+    }
+  ]
+}

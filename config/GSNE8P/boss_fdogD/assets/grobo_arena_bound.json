@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_arena_bounds_parameters!.rodata:0x320",
+      "format": "asset:float:2",
+      "name": "ASSET_flying_dog_arena_bounds_parameters"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_vertex_models_points_copy!.data:0x99618",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_shared_vertex_models_points_copy"
+    },
+    {
+      "symbol": "shared_vertex_models_texcoords_copy!.data:0x9a218",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_shared_vertex_models_texcoords_copy"
+    },
+    {
+      "symbol": "shared_vertex_models_vectors_copy!.data:0x99c18",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_shared_vertex_models_vectors_copy"
+    }
+  ]
+}

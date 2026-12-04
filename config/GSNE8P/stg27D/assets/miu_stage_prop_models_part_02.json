@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_miu_stage_prop_models_bytes_2!.data:0x54080",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_lost_colony_miu_stage_prop_models_bytes_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_models_points_1!.data:0x53270",
+      "format": "asset:NJS_POINT3:105",
+      "name": "ASSET_lost_colony_miu_stage_prop_models_points_1"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_models_points_2!.data:0x54478",
+      "format": "asset:NJS_POINT3:97",
+      "name": "ASSET_lost_colony_miu_stage_prop_models_points_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_models_texcoords_1!.data:0x53c48",
+      "format": "asset:NJS_TEX:200",
+      "name": "ASSET_lost_colony_miu_stage_prop_models_texcoords_1"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_models_texcoords_2!.data:0x54a88",
+      "format": "asset:NJS_TEX:116",
+      "name": "ASSET_lost_colony_miu_stage_prop_models_texcoords_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_models_unsigned_words!.data:0x54904",
+      "format": "asset:Uint32:97",
+      "name": "ASSET_lost_colony_miu_stage_prop_models_unsigned_words"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_models_vectors_1!.data:0x5375c",
+      "format": "asset:NJS_VECTOR:105",
+      "name": "ASSET_lost_colony_miu_stage_prop_models_vectors_1"
+    }
+  ]
+}

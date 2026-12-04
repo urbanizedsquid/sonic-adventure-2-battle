@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "gbakey_gba_unexpected_dsp_call_text!.data:0x801de404",
+      "format": "asset:u8:26",
+      "name": "ASSET_gbakey_gba_unexpected_dsp_call_text"
+    },
+    {
+      "symbol": "gbakey_gbakey_c_text!.data:0x801de3f8",
+      "format": "asset:u8:9",
+      "name": "ASSET_gbakey_gbakey_c_text"
+    }
+  ]
+}

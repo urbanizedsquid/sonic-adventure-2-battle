@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "SharedPlatformGinjaMeshSet2Entry0DisplayList!.data:0x1a2460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_3"
+    },
+    {
+      "symbol": "shared_platform_ginja_mesh_set1_entry0_materials!.data:0x1a20b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_platform_ginja_mesh_set3_entry0_materials!.data:0x1a314c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_platform_ginja_mesh_set3_entry1_materials!.data:0x1a319c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_platform_ginja_mesh_set3_entry2_materials!.data:0x1a31a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_platform_ginja_mesh_set3_entry3_materials!.data:0x1a31ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_7"
+    },
+    {
+      "symbol": "boss_last1_spring_player_platform_texture_halfwords!.data:0x1a36c0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_spring_player_platform_texture_indices"
+    },
+    {
+      "symbol": "spring_player_platform_object_02_model_materials!.data:0x1a36ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_spring_player_platform_texture_ninja_materials"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_child_model_vertex_attribute_0_points!.data:0x1a22fc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_spring_player_platform_texture_points_2"
+    },
+    {
+      "symbol": "spring_player_platform_object_02_model_points!.data:0x1a3708",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_spring_player_platform_texture_points_4"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_child_model_vertex_attribute_2_texcoords!.data:0x1a238c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_spring_player_platform_texture_texcoords_2"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_child_model_vertex_attribute_1_vectors!.data:0x1a2344",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_spring_player_platform_texture_vectors_2"
+    },
+    {
+      "symbol": "spring_player_platform_object_02_model_normals!.data:0x1a3768",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_spring_player_platform_texture_vectors_4"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_collision_shapes!.data:0x22a4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_collision_shapes"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_points_01!.data:0x1944",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_points_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_unsigned_words_01!.data:0x1a64",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_unsigned_words_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_texcoords_01!.data:0x1ac4",
+      "format": "asset:NJS_TEX:27",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_texcoords_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_ginja_materials_01!.data:0x1b70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_ginja_materials_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_byte_stream_01!.data:0x1bc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_byte_stream_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_points_02!.data:0x1c68",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_points_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_unsigned_words_02!.data:0x1d10",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_unsigned_words_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_texcoords_02!.data:0x1d48",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_texcoords_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_ginja_materials_02!.data:0x1dc8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_ginja_materials_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_byte_stream_02!.data:0x1e20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_byte_stream_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_points_03!.data:0x1ea8",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_points_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_unsigned_words_03!.data:0x1f98",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_unsigned_words_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_texcoords_03!.data:0x1fe8",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_texcoords_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_ginja_materials_03!.data:0x2078",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_ginja_materials_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_surface_models_byte_stream_03!.data:0x20e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_surface_models_byte_stream_03"
+    }
+  ]
+}

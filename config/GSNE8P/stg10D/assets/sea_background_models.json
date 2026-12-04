@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_sea_background_models_chunk_object_1_model_polygons!.data:0x157bc4",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_metal_harbor_sea_background_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_sea_background_models_chunk_object_1_model_vertices!.data:0x15811c",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_metal_harbor_sea_background_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_sea_background_models_chunk_object_2_model_polygons!.data:0x15893c",
+      "format": "asset:Sint16:832",
+      "name": "ASSET_metal_harbor_sea_background_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_sea_background_models_chunk_object_2_model_vertices!.data:0x158fbc",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_metal_harbor_sea_background_models_chunk_object_2_model_vertices"
+    }
+  ]
+}

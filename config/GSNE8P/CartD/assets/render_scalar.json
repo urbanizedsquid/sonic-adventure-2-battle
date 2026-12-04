@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cart_render_scalar_float_constant!.rodata:0x4b8",
+      "format": "asset:f32",
+      "name": "ASSET_cart_render_scalar_float_constant"
+    }
+  ]
+}

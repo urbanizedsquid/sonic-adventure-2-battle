@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_polygons_1!.data:0xd5db0",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_polygons_1"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_vertices_1!.data:0xd5f9c",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_vertices_1"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_polygons_2!.data:0xd6250",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_polygons_2"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_vertices_2!.data:0xd639c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_vertices_2"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_polygons_3!.data:0xd6638",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_polygons_3"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_vertices_3!.data:0xd677c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_vertices_3"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_polygons_4!.data:0xd69e8",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_polygons_4"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_polygons_6!.data:0xd7248",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_polygons_6"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_vertices_6!.data:0xd7338",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_vertices_6"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_signed_halfwords!.data:0xd74e4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_signed_halfwords"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_vertex_commands!.data:0xd7654",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_vertex_commands"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_float_keys_1!.data:0xd7950",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_float_keys_1"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_float_keys_2!.data:0xd79a0",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_float_keys_2"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_float_keys_3!.data:0xd79f0",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_float_keys_3"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_float_keys_4!.data:0xd7a40",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_float_keys_4"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_angle_keys!.data:0xd7a90",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_angle_keys"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_float_keys_5!.data:0xd7b5c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_float_keys_5"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_float_keys_6!.data:0xd7b7c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_float_keys_6"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_float_keys_7!.data:0xd7b9c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_float_keys_7"
+    }
+  ]
+}

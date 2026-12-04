@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_04_polygon_commands!.data:0x5c9b8",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_vertex_commands_04!.data:0x5cafc",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_vertex_commands_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_05_polygon_commands!.data:0x5ccb0",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_05_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_vertex_commands_05!.data:0x5ceb4",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_vertex_commands_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_06_polygon_commands!.data:0x5d158",
+      "format": "asset:Sint16:254",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_06_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_vertex_commands_06!.data:0x5d354",
+      "format": "asset:CnkDiffuseStream39",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_vertex_commands_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_09_polygon_commands!.data:0x5f030",
+      "format": "asset:Sint16:192",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_09_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_11_polygon_commands!.data:0x5f4c8",
+      "format": "asset:Sint16:280",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_11_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_vertex_commands_11!.data:0x5f6f8",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_vertex_commands_11"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_12_polygon_commands!.data:0x5f99c",
+      "format": "asset:Sint16:254",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_12_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_vertex_commands_12!.data:0x5fb98",
+      "format": "asset:CnkDiffuseStream39",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_vertex_commands_12"
+    }
+  ]
+}

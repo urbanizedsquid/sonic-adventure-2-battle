@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "chaoParrotSongFieldDurationRange!.rodata:0x9194",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9194"
+    },
+    {
+      "symbol": "chaoSongFieldDurationRange!.rodata:0x9188",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9188"
+    },
+    {
+      "symbol": "chaoSongFieldRadius!.rodata:0x9184",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9184"
+    },
+    {
+      "symbol": "al_decide_behavior_sing_float_minus_half!.rodata:0x9190",
+      "format": "asset:f32",
+      "name": "ASSET_al_decide_behavior_sing_float_minus_half"
+    }
+  ]
+}

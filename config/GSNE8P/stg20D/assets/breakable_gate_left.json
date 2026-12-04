@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_breakable_gate_left_geometry_materials_1!.data:0x2dfdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_breakable_gate_left_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_breakable_gate_left_geometry_materials_2!.data:0x2e02c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_breakable_gate_left_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_breakable_gate_left_points!.data:0x2de9c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eggman_tails_breakable_gate_left_points"
+    },
+    {
+      "symbol": "eggman_tails_breakable_gate_left_textures!.data:0x2df5c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_eggman_tails_breakable_gate_left_textures"
+    },
+    {
+      "symbol": "eggman_tails_service_panel_geometry_object_model_vertex_arrays_2_components!.data:0x2df2c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_eggman_tails_service_panel_geometry_object_model_vertex_arrays_2_components"
+    }
+  ]
+}

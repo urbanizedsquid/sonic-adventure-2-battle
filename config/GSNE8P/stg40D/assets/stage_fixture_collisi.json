@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_stage_fixture_collision_and_offsets_vectors_01!.data:0x538e0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_final_chase_stage_fixture_collision_and_offsets_vectors_01"
+    },
+    {
+      "symbol": "final_chase_stage_fixture_collision_and_offsets_vectors_02!.data:0x53954",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_final_chase_stage_fixture_collision_and_offsets_vectors_02"
+    }
+  ]
+}

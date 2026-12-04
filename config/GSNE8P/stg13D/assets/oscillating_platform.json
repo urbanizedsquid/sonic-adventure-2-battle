@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_object_hammer_disp_float_one!.rodata:0x194",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_object_hammer_disp_float_one"
+    },
+    {
+      "symbol": "city_escape_oscillating_platform_player_range_margin!.rodata:0x1a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_rodata_1A4"
+    },
+    {
+      "symbol": "city_escape_object_hammer_exec_float_half!.rodata:0x1a0",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_object_hammer_exec_float_half"
+    },
+    {
+      "symbol": "city_escape_oscillating_platform_base_half_height!.rodata:0x198",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_rodata_198"
+    },
+    {
+      "symbol": "city_escape_oscillating_platform_horizontal_radius_squared!.rodata:0x19c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_rodata_19C"
+    },
+    {
+      "symbol": "city_escape_oscillating_platform_float_zero!.rodata:0x190",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_oscillating_platform_float_zero"
+    }
+  ]
+}

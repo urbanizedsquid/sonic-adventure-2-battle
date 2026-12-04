@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "BigSplashFadeMultiplier!.data:0x756c8",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFadeMultiplier"
+    },
+    {
+      "symbol": "BigSplashFirstFrameOpacity!.data:0x756d0",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFirstFrameOpacity"
+    },
+    {
+      "symbol": "BigSplashFrameStep!.data:0x756c0",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFrameStep"
+    },
+    {
+      "symbol": "BigSplashHeightScale!.data:0x756bc",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashHeightScale"
+    },
+    {
+      "symbol": "BigSplashInitialOpacity!.data:0x756c4",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashInitialOpacity"
+    },
+    {
+      "symbol": "BigSplashOpacityStep!.data:0x756cc",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashOpacityStep"
+    },
+    {
+      "symbol": "BigSplashPolygonMaterial!.data:0x74998",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_BigSplashPolygonMaterial"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_1!.data:0x74cec",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_1"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_2!.data:0x74e0c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_2"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_3!.data:0x74f2c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_3"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_4!.data:0x7504c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_4"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_5!.data:0x7516c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_5"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_6!.data:0x7528c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_6"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_7!.data:0x753ac",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_7"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vectors_8!.data:0x754cc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vectors_8"
+    },
+    {
+      "symbol": "white_jungle_scenery_models_and_motion_vertex_list!.data:0x74a50",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_white_jungle_scenery_models_and_motion_vertex_list"
+    }
+  ]
+}

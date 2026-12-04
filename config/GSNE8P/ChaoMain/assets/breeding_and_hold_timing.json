@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chaoObakeHeadInspectionDurationRange!.rodata:0x9068",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9068"
+    },
+    {
+      "symbol": "albhv_throw_obake_head_velocity_y!.rodata:0x9064",
+      "format": "asset:f32",
+      "name": "ASSET_albhv_throw_obake_head_velocity_y"
+    }
+  ]
+}

@@ -1,0 +1,256 @@
+Sint16 CannonsCoreSonicChunkObjectModelsModel_01_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_01_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_01 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_01 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_01.inc"
+    CannonsCoreSonicChunkObjectModelsModel_01_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_01, CannonsCoreSonicChunkObjectModelsModel_01_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_01 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_01.inc"
+    CannonsCoreSonicChunkObjectModelsObject_01_fields_0(&CannonsCoreSonicChunkObjectModelsModel_01, NULL, &cannons_core_sonic_dgg0215_object)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_02_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_02_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_02 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_02 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_02.inc"
+    CannonsCoreSonicChunkObjectModelsModel_02_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_02, CannonsCoreSonicChunkObjectModelsModel_02_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_02 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_02.inc"
+    CannonsCoreSonicChunkObjectModelsObject_02_fields_0(&CannonsCoreSonicChunkObjectModelsModel_02, NULL, &CannonsCoreSonicChunkObjectModelsObject_01)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_03_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_03_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_03 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_03 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_03.inc"
+    CannonsCoreSonicChunkObjectModelsModel_03_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_03, CannonsCoreSonicChunkObjectModelsModel_03_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_03 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_03.inc"
+    CannonsCoreSonicChunkObjectModelsObject_03_fields_0(&CannonsCoreSonicChunkObjectModelsModel_03, NULL, &CannonsCoreSonicChunkObjectModelsObject_02)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_04_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_04_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_04 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_04 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_04.inc"
+    CannonsCoreSonicChunkObjectModelsModel_04_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_04, CannonsCoreSonicChunkObjectModelsModel_04_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_04 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_04.inc"
+    CannonsCoreSonicChunkObjectModelsObject_04_fields_0(&CannonsCoreSonicChunkObjectModelsModel_04, NULL, &CannonsCoreSonicChunkObjectModelsObject_03)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_05_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_05_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_05 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_05 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_05.inc"
+    CannonsCoreSonicChunkObjectModelsModel_05_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_05, CannonsCoreSonicChunkObjectModelsModel_05_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_05 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_05.inc"
+    CannonsCoreSonicChunkObjectModelsObject_05_fields_0(&CannonsCoreSonicChunkObjectModelsModel_05, NULL, &CannonsCoreSonicChunkObjectModelsObject_04)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_06_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_06_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_06 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_06
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_06 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_06.inc"
+    CannonsCoreSonicChunkObjectModelsModel_06_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_06, CannonsCoreSonicChunkObjectModelsModel_06_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_06 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_06.inc"
+    CannonsCoreSonicChunkObjectModelsObject_06_fields_0(&CannonsCoreSonicChunkObjectModelsModel_06, NULL, &CannonsCoreSonicChunkObjectModelsObject_05)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_07_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_07_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_07 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_07
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_07 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_07.inc"
+    CannonsCoreSonicChunkObjectModelsModel_07_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_07, CannonsCoreSonicChunkObjectModelsModel_07_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_07 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_07.inc"
+    CannonsCoreSonicChunkObjectModelsObject_07_fields_0(&CannonsCoreSonicChunkObjectModelsModel_07, NULL, &CannonsCoreSonicChunkObjectModelsObject_06)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_08_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_08_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_08 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_08
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_08 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_08.inc"
+    CannonsCoreSonicChunkObjectModelsModel_08_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_08, CannonsCoreSonicChunkObjectModelsModel_08_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_08 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_08.inc"
+    CannonsCoreSonicChunkObjectModelsObject_08_fields_0(&CannonsCoreSonicChunkObjectModelsModel_08, NULL, &CannonsCoreSonicChunkObjectModelsObject_07)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_09_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_09_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_09 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_09
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_09 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_09.inc"
+    CannonsCoreSonicChunkObjectModelsModel_09_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_09, CannonsCoreSonicChunkObjectModelsModel_09_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_09 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_09.inc"
+    CannonsCoreSonicChunkObjectModelsObject_09_fields_0(&CannonsCoreSonicChunkObjectModelsModel_09, NULL, &CannonsCoreSonicChunkObjectModelsObject_08)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_10_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_10_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_10 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_10
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_10 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_10.inc"
+    CannonsCoreSonicChunkObjectModelsModel_10_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_10, CannonsCoreSonicChunkObjectModelsModel_10_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_10 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_10.inc"
+    CannonsCoreSonicChunkObjectModelsObject_10_fields_0(&CannonsCoreSonicChunkObjectModelsModel_10, NULL, &CannonsCoreSonicChunkObjectModelsObject_09)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_11_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_11_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_11 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_11
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_11 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_11.inc"
+    CannonsCoreSonicChunkObjectModelsModel_11_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_11, CannonsCoreSonicChunkObjectModelsModel_11_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_11 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_11.inc"
+    CannonsCoreSonicChunkObjectModelsObject_11_fields_0(&CannonsCoreSonicChunkObjectModelsModel_11, NULL, &CannonsCoreSonicChunkObjectModelsObject_10)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_12_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_12_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_12 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_12
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_12 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_12.inc"
+    CannonsCoreSonicChunkObjectModelsModel_12_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_12, CannonsCoreSonicChunkObjectModelsModel_12_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_12 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_12.inc"
+    CannonsCoreSonicChunkObjectModelsObject_12_fields_0(&CannonsCoreSonicChunkObjectModelsModel_12, NULL, &CannonsCoreSonicChunkObjectModelsObject_11)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_13_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_13_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_13 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_13
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_13 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_13.inc"
+    CannonsCoreSonicChunkObjectModelsModel_13_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_13, CannonsCoreSonicChunkObjectModelsModel_13_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_13 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_13.inc"
+    CannonsCoreSonicChunkObjectModelsObject_13_fields_0(&CannonsCoreSonicChunkObjectModelsModel_13, NULL, &CannonsCoreSonicChunkObjectModelsObject_12)
+};
+
+Sint16 CannonsCoreSonicChunkObjectModelsModel_14_polygon_commands[286] = {
+ASSET_CannonsCoreSonicChunkObjectModelsModel_14_polygon_commands
+};
+
+CnkDiffuseStream24 cannons_core_sonic_chunk_object_models_vertex_commands_14 = {
+ASSET_cannons_core_sonic_chunk_object_models_vertex_commands_14
+};
+
+NJS_CNK_MODEL CannonsCoreSonicChunkObjectModelsModel_14 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsModel_14.inc"
+    CannonsCoreSonicChunkObjectModelsModel_14_fields_0((Sint32 *)&cannons_core_sonic_chunk_object_models_vertex_commands_14, CannonsCoreSonicChunkObjectModelsModel_14_polygon_commands)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_14 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_14.inc"
+    CannonsCoreSonicChunkObjectModelsObject_14_fields_0(&CannonsCoreSonicChunkObjectModelsModel_14, NULL, &CannonsCoreSonicChunkObjectModelsObject_13)
+};
+
+NJS_CNK_OBJECT CannonsCoreSonicChunkObjectModelsObject_15 = {
+#include "assets/stg34D/CannonsCoreSonicChunkObjectModelsObject_15.inc"
+    CannonsCoreSonicChunkObjectModelsObject_15_fields_0(NULL, &CannonsCoreSonicChunkObjectModelsObject_14, NULL)
+};

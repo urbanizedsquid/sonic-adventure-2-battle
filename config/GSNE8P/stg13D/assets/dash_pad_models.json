@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_06_models_polygons_1!.data:0x21053c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_city_escape_sikake_06_models_polygons_1"
+    },
+    {
+      "symbol": "city_escape_sikake_06_models_vertices_1!.data:0x2107d8",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_city_escape_sikake_06_models_vertices_1"
+    },
+    {
+      "symbol": "city_escape_sikake_06_models_polygons_2!.data:0x210b50",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_city_escape_sikake_06_models_polygons_2"
+    },
+    {
+      "symbol": "city_escape_sikake_06_models_vertices_2!.data:0x210ba8",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_city_escape_sikake_06_models_vertices_2"
+    }
+  ]
+}

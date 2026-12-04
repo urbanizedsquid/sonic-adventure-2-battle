@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x1d558",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "sonic_shadow_exp_man_exec_text!.data:0x1cb60",
+      "format": "asset:u8:11",
+      "name": "ASSET_sonic_shadow_exp_man_exec_text"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_collision_shapes_1!.data:0x1ca30",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_collision_shapes_1"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_collision_shapes_2!.data:0x1ca90",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_collision_shapes_2"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_signed_halfwords_1!.data:0x1cbcc",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_signed_halfwords_1"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_signed_halfwords_2!.data:0x1cf58",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_signed_halfwords_2"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_signed_halfwords_3!.data:0x1d230",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_signed_halfwords_3"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_vertex_list_1!.data:0x1cc64",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_vertex_list_1"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_vertex_list_2!.data:0x1d0bc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_vertex_list_2"
+    },
+    {
+      "symbol": "sonic_shadow_ground_monitor_effects_vertex_list_3!.data:0x1d3e4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sonic_shadow_ground_monitor_effects_vertex_list_3"
+    }
+  ]
+}

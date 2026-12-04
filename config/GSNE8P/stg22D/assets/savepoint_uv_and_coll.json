@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_savepoint_uv_and_collision_signed_halfwords!.data:0x102628",
+      "format": "asset:s16:308",
+      "name": "ASSET_crazy_gadget_savepoint_uv_and_collision_signed_halfwords"
+    }
+  ]
+}

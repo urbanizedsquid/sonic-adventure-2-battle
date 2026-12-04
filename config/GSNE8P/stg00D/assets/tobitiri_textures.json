@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_saru_all_text_2!.data:0xc7438",
+      "format": "asset:u8:9",
+      "name": "ASSET_basic_test_saru_all_text_2"
+    },
+    {
+      "symbol": "basic_test_saru_body_text_3!.data:0xc7450",
+      "format": "asset:u8:10",
+      "name": "ASSET_basic_test_saru_body_text_3"
+    },
+    {
+      "symbol": "basic_test_saru_eye_text!.data:0xc7444",
+      "format": "asset:u8:9",
+      "name": "ASSET_basic_test_saru_eye_text"
+    }
+  ]
+}

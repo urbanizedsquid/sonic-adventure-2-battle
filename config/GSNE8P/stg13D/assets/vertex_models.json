@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_vertex_models_geometry_materials_1!.data:0x105e20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_vertex_models_geometry_materials_1"
+    },
+    {
+      "symbol": "city_escape_vertex_models_geometry_materials_2!.data:0x105e70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_vertex_models_geometry_materials_2"
+    },
+    {
+      "symbol": "city_escape_sdk_scene_assets_geometry_object_1_model_vertex_arrays_2_components!.data:0x105b70",
+      "format": "asset:Uint32:74",
+      "name": "ASSET_city_escape_sdk_scene_assets_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_vertex_models_chunk_object_1_model_polygon_list!.data:0x105090",
+      "format": "asset:Sint16:281",
+      "name": "ASSET_city_escape_vertex_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "city_escape_vertex_models_points!.data:0x1057f8",
+      "format": "asset:NJS_POINT3:74",
+      "name": "ASSET_city_escape_vertex_models_points"
+    },
+    {
+      "symbol": "city_escape_vertex_models_textures!.data:0x105c98",
+      "format": "asset:NJS_TEX:82",
+      "name": "ASSET_city_escape_vertex_models_textures"
+    },
+    {
+      "symbol": "city_escape_vertex_models_vertex_list!.data:0x1052c4",
+      "format": "asset:CnkDiffuseStream74",
+      "name": "ASSET_city_escape_vertex_models_vertex_list"
+    }
+  ]
+}

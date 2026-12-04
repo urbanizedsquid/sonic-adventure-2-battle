@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_signed_halfword_01!.data:0xc2e98",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_animated_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_02!.data:0xc361c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_animated_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_03!.data:0xc3968",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_animated_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_04!.data:0xc3e2c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_animated_enemy_signed_halfword_04"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_05!.data:0xc4750",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_animated_enemy_signed_halfword_05"
+    },
+    {
+      "symbol": "lost_colony_animated_enemy_controls_motion_node_1_rotation_keys!.data:0xc4978",
+      "format": "asset:NJS_MKEY_A:23",
+      "name": "ASSET_lost_colony_animated_enemy_controls_motion_node_1_rotation_keys"
+    },
+    {
+      "symbol": "lost_colony_animated_enemy_controls_motion_node_5_position_keys!.data:0xc4ae8",
+      "format": "asset:NJS_MKEY_F:23",
+      "name": "ASSET_lost_colony_animated_enemy_controls_motion_node_5_position_keys"
+    },
+    {
+      "symbol": "lost_colony_phasing_enemy_models_vertex_list_1!.data:0xc31d0",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lost_colony_phasing_enemy_models_vertex_list_1"
+    },
+    {
+      "symbol": "lost_colony_phasing_enemy_models_vertex_list_2!.data:0xc378c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_phasing_enemy_models_vertex_list_2"
+    },
+    {
+      "symbol": "lost_colony_phasing_enemy_models_vertex_list_3!.data:0xc3b90",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_phasing_enemy_models_vertex_list_3"
+    },
+    {
+      "symbol": "lost_colony_phasing_enemy_models_vertex_list_4!.data:0xc425c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_lost_colony_phasing_enemy_models_vertex_list_4"
+    },
+    {
+      "symbol": "lost_colony_phasing_enemy_models_vertex_list_5!.data:0xc480c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_lost_colony_phasing_enemy_models_vertex_list_5"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_sikake_46_47_model_collision_shapes_01!.data:0x169e0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mad_space_2p_sikake_46_47_model_collision_shapes_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_46_47_model_collision_shapes_02!.data:0x16a10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mad_space_2p_sikake_46_47_model_collision_shapes_02"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_46_47_model_polygons!.data:0x16820",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_mad_space_2p_sikake_46_47_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_46_47_model_vertices!.data:0x168e4",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_mad_space_2p_sikake_46_47_model_vertices"
+    }
+  ]
+}

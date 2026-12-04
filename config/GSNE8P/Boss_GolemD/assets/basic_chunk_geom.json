@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_vertex_commands!.data:0xd28a0",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_vertex_commands"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_ninja_materials_1!.data:0xd2b64",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_ninja_materials_1"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_1_indices!.data:0xd2bb4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_2_indices!.data:0xd2c28",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_2_indices"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_3_indices!.data:0xd2c34",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_3_indices"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_4_indices!.data:0xd2c50",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_4_indices"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_1_texcoords!.data:0xd2c5c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_1_texcoords"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_2_texcoords!.data:0xd2d14",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_2_texcoords"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_3_texcoords!.data:0xd2d24",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_3_texcoords"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_meshes_4_texcoords!.data:0xd2d4c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_meshes_4_texcoords"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_points!.data:0xd2dbc",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_points"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_1_normals!.data:0xd2ef4",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_1_normals"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_ninja_materials_2!.data:0xd308c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_ninja_materials_2"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_2_meshes_1_indices!.data:0xd30a0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_2_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_2_meshes_1_texcoords!.data:0xd30c0",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_2_meshes_1_texcoords"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_2_points!.data:0xd3108",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_2_points"
+    },
+    {
+      "symbol": "egg_golem_basic_chunk_geometry_model_2_normals!.data:0xd3168",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_egg_golem_basic_chunk_geometry_model_2_normals"
+    }
+  ]
+}

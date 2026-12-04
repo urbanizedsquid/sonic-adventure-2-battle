@@ -1,0 +1,340 @@
+#include "assets/Boss_GolemED/kd_bs1_gjs_scene_objects.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern char KdBs1Hasira1TextureName[15];
+extern char KdBs1Hasira2TextureName[15];
+extern char KdBs1Hasira5TextureName[15];
+extern char KdBs1Kabe5TextureName[13];
+extern char KdBs1Kabe6TextureName[13];
+extern char KdBs1Tobira1TextureName[15];
+extern char KdBs1Hasira3TextureName[15];
+extern NJS_TEXNAME egg_golem_eggman_kd_bs1_gjs_scene_objects_texture_list_names[7];
+extern NJS_TEXLIST egg_golem_eggman_kd_bs1_gjs_scene_objects_texture_list;
+extern NJS_POINT3 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_1_components[8];
+extern Uint32 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_2_components[8];
+extern NJS_TEX egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_3_components[8];
+extern GJS_ARRAY egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_materials[10];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_display_list[64];
+extern GJS_MESHSET egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1[1];
+extern GJS_MODEL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1;
+extern NJS_POINT3 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_1_components[19];
+extern Uint32 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_2_components[19];
+extern NJS_TEX egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_3_components[34];
+extern GJS_ARRAY egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_materials[10];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_display_list[128];
+extern GJS_MESHSET egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2[1];
+extern GJS_MODEL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_2;
+extern NJS_POINT3 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_1_components[352];
+extern Uint32 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_2_components[352];
+extern NJS_TEX egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_3_components[654];
+extern GJS_ARRAY egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays[4];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_materials[10];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_materials[1];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_materials[2];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_materials[1];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_materials[1];
+extern GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_materials[1];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_display_list[320];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_display_list[288];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_3_display_list[544];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_display_list[480];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_5_display_list[704];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_display_list[320];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_display_list[1472];
+extern Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_display_list[320];
+extern GJS_MESHSET egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3[8];
+extern GJS_MODEL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_4;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_5;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_6;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_7;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_8;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_9;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_10;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_11;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_12;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_13;
+extern GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_14;
+
+char KdBs1Hasira1TextureName[15] __attribute__((aligned(4))) = "kd_bs1_hasira1";
+
+char KdBs1Hasira2TextureName[15] __attribute__((aligned(4))) = "kd_bs1_hasira2";
+
+char KdBs1Hasira5TextureName[15] __attribute__((aligned(4))) = "kd_bs1_hasira5";
+
+char KdBs1Kabe5TextureName[13] __attribute__((aligned(4))) = "kd_bs1_kabe5";
+
+char KdBs1Kabe6TextureName[13] __attribute__((aligned(4))) = "kd_bs1_kabe6";
+
+char KdBs1Tobira1TextureName[15] __attribute__((aligned(4))) = "kd_bs1_tobira1";
+
+char KdBs1Hasira3TextureName[15] __attribute__((aligned(4))) = "kd_bs1_hasira3";
+
+NJS_TEXNAME egg_golem_eggman_kd_bs1_gjs_scene_objects_texture_list_names[7] = {
+    { KdBs1Hasira1TextureName, 0x0u, 0x0u },
+    { KdBs1Hasira2TextureName, 0x0u, 0x0u },
+    { KdBs1Hasira5TextureName, 0x0u, 0x0u },
+    { KdBs1Kabe5TextureName, 0x0u, 0x0u },
+    { KdBs1Kabe6TextureName, 0x0u, 0x0u },
+    { KdBs1Tobira1TextureName, 0x0u, 0x0u },
+    { KdBs1Hasira3TextureName, 0x0u, 0x0u }
+};
+
+NJS_TEXLIST egg_golem_eggman_kd_bs1_gjs_scene_objects_texture_list = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_texture_list.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_texture_list_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_texture_list_names)
+};
+
+NJS_POINT3 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_1_components[8] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_1_components
+};
+
+Uint32 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_2_components[8] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_3_components[8] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd/bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays.inc"
+    bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_1_components, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_2_components, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_materials[10] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_materials
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1[1] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1.inc"
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model = {
+#include "assets/Boss_GolemED/egg_golem/eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model.inc"
+    eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model_vertex_arrays, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_1)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_1_components[19] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_1_components
+};
+
+Uint32 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_2_components[19] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_3_components[34] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_3_components
+};
+
+GJS_ARRAY egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays[4] = {
+#include "assets/Boss_GolemED/egg_golem_eggman/kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays.inc"
+    kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_1_components, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_2_components, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_materials[10] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_materials
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2[1] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2.inc"
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2_vertex_arrays, NULL, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_2 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_2.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_2_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2, NULL, NULL)
+};
+
+NJS_POINT3 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_1_components[352] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_1_components
+};
+
+Uint32 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_2_components[352] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_3_components[654] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd/bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays.inc"
+    bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_1_components, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_2_components, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_materials[10] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_materials
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_materials[1] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_materials
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_materials[2] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_materials
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_materials[1] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_materials
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_materials[1] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_materials
+};
+
+GJS_MATERIAL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_materials[1] = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_materials
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_display_list
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_display_list[288] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_display_list
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_3_display_list[544] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_3_display_list
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_display_list[480] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_display_list
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_5_display_list[704] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_5_display_list
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_display_list[320] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_display_list
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_display_list[1472] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_display_list
+};
+
+Uint8 egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_display_list[320] __attribute__((aligned(32))) = {
+ASSET_egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_display_list
+};
+
+GJS_MESHSET egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3[8] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3.inc"
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_1_display_list) },
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_1(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_2_display_list) },
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_2(NULL, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_3_display_list) },
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_3(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_4_display_list) },
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_4(NULL, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_5_display_list) },
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_5(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_6_display_list) },
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_6(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_7_display_list) },
+    { egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_fields_7(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_materials, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3_8_display_list) },
+};
+
+GJS_MODEL egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model = {
+#include "assets/Boss_GolemED/egg_golem/eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model.inc"
+    eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_fields_0(egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model_vertex_arrays, egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_meshes_3)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_3_model, NULL, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_4 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_4.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_4_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_5 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_5.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_5_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_6 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_6.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_6_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_7 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_7.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_7_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_8 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_8.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_8_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_9 = {
+#include "assets/Boss_GolemED/egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_9.inc"
+    egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_9_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_10 = {
+#include "assets/Boss_GolemED/egg/golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_10.inc"
+    golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_10_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_11 = {
+#include "assets/Boss_GolemED/egg/golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_11.inc"
+    golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_11_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_12 = {
+#include "assets/Boss_GolemED/egg/golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_12.inc"
+    golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_12_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_13 = {
+#include "assets/Boss_GolemED/egg/golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_13.inc"
+    golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_13_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2)
+};
+
+GJS_OBJECT egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_14 = {
+#include "assets/Boss_GolemED/egg/golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_14.inc"
+    golem_eggman_kd_bs1_gjs_scene_objects_geometry_object_14_fields_0(&egg_golem_eggman_kd_bs1_gjs_scene_objects_geometry_model_2)
+};

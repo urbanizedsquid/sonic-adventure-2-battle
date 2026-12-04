@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FixtureSpinScale!.data:0x18ecc",
+      "format": "asset:f32",
+      "name": "ASSET_FixtureSpinScale"
+    }
+  ]
+}

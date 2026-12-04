@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_e1000_limb_probe_x_constants!.rodata:0x1920",
+      "format": "asset:float:2",
+      "name": "ASSET_pyramid_cave_e1000_limb_probe_x_constants"
+    },
+    {
+      "symbol": "pyramid_cave_e1000_enemy_float_zero!.rodata:0x18f0",
+      "format": "asset:float:1",
+      "name": "ASSET_pyramid_cave_e1000_enemy_float_zero"
+    }
+  ]
+}

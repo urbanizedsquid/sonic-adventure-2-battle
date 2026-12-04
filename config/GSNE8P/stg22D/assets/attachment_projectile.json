@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_attachment_gc_attached_model_vertices!.data:0x10a9a4",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A42_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_lbl_22_data_10A9A4"
+    },
+    {
+      "symbol": "crazy_gadget_attachment_gc_attached_model_polygons!.data:0x10a6d8",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_22_data_10A6D8"
+    }
+  ]
+}

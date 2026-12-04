@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "resource_load_console_text!.sdata2:0x803af538",
+      "format": "asset:u8:8",
+      "name": "ASSET_resource_load_console_text"
+    },
+    {
+      "symbol": "resource_load_s_prs_format!.sdata2:0x803af540",
+      "format": "asset:u8:7",
+      "name": "ASSET_resource_load_s_prs_format"
+    }
+  ]
+}

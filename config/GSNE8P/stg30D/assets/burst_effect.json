@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "FinalRushBurstEffectFloatConstant_01!.rodata:0x90",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushBurstEffectFloatConstant_01"
+    },
+    {
+      "symbol": "FinalRushBurstEffectFloatConstant_02!.rodata:0x94",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushBurstEffectFloatConstant_02"
+    },
+    {
+      "symbol": "FinalRushBurstEffectFloatConstant_03!.rodata:0x98",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushBurstEffectFloatConstant_03"
+    },
+    {
+      "symbol": "FinalRushBurstEffectFloatConstant_04!.rodata:0x9c",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushBurstEffectFloatConstant_04"
+    },
+    {
+      "symbol": "FinalRushSphereRadius50CollisionCollisionShapes!.data:0x835f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_FinalRushSphereRadius50CollisionCollisionShapes"
+    }
+  ]
+}

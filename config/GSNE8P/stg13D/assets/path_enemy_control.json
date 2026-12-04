@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "PathEnemyManagerName!.data:0x265cf4",
+      "format": "asset:u8:7",
+      "name": "ASSET_PathEnemyManagerName"
+    },
+    {
+      "symbol": "PathEnemyTextureFile0!.data:0x265ce4",
+      "format": "asset:u8:14",
+      "name": "ASSET_PathEnemyTextureFile0"
+    },
+    {
+      "symbol": "PathEnemyTextureFile1!.data:0x265cfc",
+      "format": "asset:u8:15",
+      "name": "ASSET_PathEnemyTextureFile1"
+    }
+  ]
+}

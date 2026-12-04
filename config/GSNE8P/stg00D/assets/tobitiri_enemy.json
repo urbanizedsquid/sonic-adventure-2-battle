@@ -1,0 +1,259 @@
+{
+  "members": [
+    {
+      "symbol": "shared_scene_mesh_hierarchy_signed_halfwords!.data:0xc7488",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_shared_scene_mesh_hierarchy_signed_halfwords"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_1_model_vertices!.data:0xc77d0",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_2_model_polygons!.data:0xc7bd4",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_2_model_vertices!.data:0xc7d14",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_3_model_polygons!.data:0xc7ec0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_3_model_vertices!.data:0xc7f38",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_4_model_polygons!.data:0xc8024",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_4_model_vertices!.data:0xc8090",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_5_model_polygons!.data:0xc817c",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_5_model_vertices!.data:0xc82bc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_6_model_polygons!.data:0xc8468",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_6_model_vertices!.data:0xc84e0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_7_model_polygons!.data:0xc85cc",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_7_model_vertices!.data:0xc8638",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_8_model_polygons!.data:0xc8724",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_8_model_vertices!.data:0xc8848",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_9_model_polygons!.data:0xc89ac",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_9_model_vertices!.data:0xc8a2c",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_10_model_polygons!.data:0xc8b18",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_10_model_vertices!.data:0xc8b68",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_11_model_polygons!.data:0xc8c54",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_11_model_vertices!.data:0xc8d78",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_12_model_polygons!.data:0xc8edc",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_12_model_vertices!.data:0xc8f5c",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_13_model_polygons!.data:0xc9048",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_13_model_vertices!.data:0xc9098",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_14_model_polygons!.data:0xc9184",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_14_model_vertices!.data:0xc92d8",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_15_model_polygons!.data:0xc9544",
+      "format": "asset:Sint16:126",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_chunk_object_15_model_vertices!.data:0xc9640",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_float_keys_1",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_float_keys_1"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_1",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_1"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_float_keys_2",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_float_keys_2"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_2",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_2"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_float_keys_3",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_float_keys_3"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_3",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_3"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_4"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_5",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_5"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_float_keys_4",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_float_keys_4"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_6",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_6"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_7",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_7"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_8"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_float_keys_5",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_float_keys_5"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_9",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_9"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_10",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_10"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_11",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_11"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_float_keys_6",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_float_keys_6"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_12",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_12"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_13",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_13"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_14",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_14"
+    },
+    {
+      "symbol": "basic_test_scene_mesh_hierarchy_angle_keys_15",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_scene_mesh_hierarchy_angle_keys_15"
+    }
+  ]
+}

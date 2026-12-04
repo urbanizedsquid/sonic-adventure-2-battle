@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_float_value!.data:0x2324",
+      "format": "asset:f32",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_float_value"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_harmonic_term_values!.data:0x2304",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_harmonic_term_values"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_ginja_materials_06!.data:0x1ef4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_ginja_materials_06"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_effects_polygons!.data:0x9b928",
+      "format": "asset:Sint16:658",
+      "name": "ASSET_hot_shot_grobo_effects_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_effects_vertices!.data:0x9be4c",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_hot_shot_grobo_effects_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_explosion_effect_models_chunk_object_1_model_polygons!.data:0x9c530",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_hot_shot_grobo_explosion_effect_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_explosion_effect_models_chunk_object_1_model_vertices!.data:0x9c5d0",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_hot_shot_grobo_explosion_effect_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_explosion_effect_models_chunk_object_2_model_polygons!.data:0x9c80c",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_hot_shot_grobo_explosion_effect_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_explosion_effect_models_chunk_object_2_model_vertices!.data:0x9c8ac",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_hot_shot_grobo_explosion_effect_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_explosion_effect_models_signed_halfwords!.data:0x9cae8",
+      "format": "asset:Sint16:474",
+      "name": "ASSET_hot_shot_grobo_explosion_effect_models_signed_halfwords"
+    }
+  ]
+}

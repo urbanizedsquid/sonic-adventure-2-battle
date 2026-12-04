@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_mobile_land_model_uvattribute_program_102_be0!.data:0x8cb40",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_short_pyramid_2p_mobile_land_model_uvattribute_program"
+    },
+    {
+      "symbol": "short_pyramid_2p_mobile_land_models_model_01_polygons!.data:0x8cbe4",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_short_pyramid_2p_mobile_land_models_model_01_polygons"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_0!.data:0xcbd48",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_0"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_1!.data:0xcbd4c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_1"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_4!.data:0xcbd50",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_4"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_5!.data:0xcbd54",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_5"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_7!.data:0xcbd58",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_7"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_6!.data:0xcbd5c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_6"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_8!.data:0xcbd60",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_8"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_12!.data:0xcbd64",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_12"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_15!.data:0xcbd68",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_15"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_16!.data:0xcbd6c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_16"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_14!.data:0xcbd70",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_14"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_13!.data:0xcbd74",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_13"
+    }
+  ]
+}

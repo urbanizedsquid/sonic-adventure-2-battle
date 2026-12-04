@@ -1,0 +1,180 @@
+#define GroundEnemyAttackUvKeys prison_lane_ground_enemy_attack_uv_keys_1
+#include <src/STAGE/stg09_prison_lane/assets/ground_enemy_attack_uv.inc>
+#undef GroundEnemyAttackUvKeys
+
+#include "assets/stg09D/ground_enemy_variant_polygon_streams.inc"
+
+#include "samt/core.h"
+#include "samt/sonic/uvcng.h"
+
+
+UVCHANGEINFO textured_ground_enemy_bytes_02 = {
+#include "assets/stg09D/textured_ground_enemy_bytes_02.inc"
+    textured_ground_enemy_bytes_02_fields_0(NULL, &prison_lane_ground_enemy_attack_uv_keys_1.stripCount, NULL, NULL, NULL)
+};
+
+#include "OBJECT/chunk_geometry.h"
+
+#define CNK_COLOR(a,r,g,b) (Sint16)(((g)<<8)|(b)), (Sint16)(((a)<<8)|(r))
+#define CNK_MATERIAL(type,blend,halfwords) ((type)|(blend)), (halfwords)
+#define CNK_TEXTURE(state,filter,sample,id) (NJD_CT_TID|(state)), ((filter)|(sample)|(id))
+#define CNK_STRIPS(type,state,halfwords,count) ((type)|(state)), (halfwords), (count)
+#define CNK_STRIP_LENGTH(count,reverse) ((reverse)?-(count):(count))
+#define CNK_INDEX_UV(index,u,v) (index), (u), (v)
+#define CNK_COMMAND_ALIGN 0
+
+Sint16 prison_lane_ground_enemy_variant_three_chunk_object_1_model_polygon_list[178] = {
+ASSET_prison_lane_ground_enemy_variant_three_chunk_object_1_model_polygon_list
+};
+
+/* Keep Prison Lane's retail names when sharing the enemy models. */
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_1_model_polygon_list prison_lane_ground_enemy_variant_three_chunk_object_1_model_polygon_list
+#define aquatic_mine_ground_enemy_variant_three_vertex_list_1 prison_lane_ground_enemy_variant_three_vertex_list_1
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_1_model prison_lane_ground_enemy_variant_three_chunk_object_1_model
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_1 prison_lane_ground_enemy_variant_three_chunk_object_1
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_2_model_polygon_list prison_lane_ground_enemy_variant_three_chunk_object_2_model_polygon_list
+#define aquatic_mine_ground_enemy_variant_three_vertex_list_2 prison_lane_ground_enemy_variant_three_vertex_list_2
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_2_model prison_lane_ground_enemy_variant_three_chunk_object_2_model
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_2 prison_lane_ground_enemy_variant_three_chunk_object_2
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_3_model_polygon_list prison_lane_ground_enemy_variant_three_chunk_object_3_model_polygon_list
+#define aquatic_mine_ground_enemy_variant_three_vertex_list_3 prison_lane_ground_enemy_variant_three_vertex_list_3
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_3_model prison_lane_ground_enemy_variant_three_chunk_object_3_model
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_3 prison_lane_ground_enemy_variant_three_chunk_object_3
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_4_model_polygon_list prison_lane_ground_enemy_variant_three_chunk_object_4_model_polygon_list
+#define aquatic_mine_ground_enemy_variant_three_vertex_list_4 prison_lane_ground_enemy_variant_three_vertex_list_4
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_4_model prison_lane_ground_enemy_variant_three_chunk_object_4_model
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_4 prison_lane_ground_enemy_variant_three_chunk_object_4
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_5_model_polygon_list prison_lane_ground_enemy_variant_three_chunk_object_5_model_polygon_list
+#define aquatic_mine_ground_enemy_variant_three_vertex_list_5 prison_lane_ground_enemy_variant_three_vertex_list_5
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_5_model prison_lane_ground_enemy_variant_three_chunk_object_5_model
+#define aquatic_mine_ground_enemy_variant_three_chunk_object_5 prison_lane_ground_enemy_variant_three_chunk_object_5
+#define aquatic_mine_ground_enemy_variant_three_signed_halfwords prison_lane_ground_enemy_variant_three_resource_payload
+#define aquatic_mine_ground_enemy_variant_three_vertex_list_6 prison_lane_ground_enemy_variant_three_vertex_list_6
+#define aquatic_mine_ground_enemy_variant_three_motion_node_1_position_keys prison_lane_ground_enemy_variant_three_motion_node_1_position_keys
+#define aquatic_mine_ground_enemy_variant_three_motion_node_3_position_keys prison_lane_ground_enemy_variant_three_motion_node_3_position_keys
+#define aquatic_mine_ground_enemy_variant_three_motion_tracks prison_lane_ground_enemy_variant_three_motion_tracks
+#define aquatic_mine_ground_enemy_variant_three_motion prison_lane_ground_enemy_variant_three_motion
+
+#include "src/OBJECT/shared/assets/aquatic_mine/geometry/aquatic_mine_variant_three_models.inc"
+
+#define GroundEnemyAttackUvKeys prison_lane_ground_enemy_attack_uv_keys_2
+#include <src/STAGE/stg09_prison_lane/assets/ground_enemy_attack_uv.inc>
+#undef GroundEnemyAttackUvKeys
+
+#include "assets/stg09D/ground_enemy_variant.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/sonic/uvcng.h"
+
+extern char textured_ground_enemy_archive_name_enemy_01[9];
+extern char textured_ground_enemy_archive_name_gun01[6];
+extern char textured_ground_enemy_archive_name_gun_logo001[12];
+extern char textured_ground_enemy_archive_name_enemy2[7];
+extern char textured_ground_enemy_archive_name_enemy3[7];
+extern char textured_ground_enemy_archive_name_enemy4[7];
+
+UVCHANGEINFO textured_ground_enemy_bytes_03 = {
+#include "assets/stg09D/textured_ground_enemy_bytes_03.inc"
+    textured_ground_enemy_bytes_03_fields_0(NULL, &prison_lane_ground_enemy_attack_uv_keys_2.stripCount, NULL, NULL, NULL)
+};
+
+NJS_TEXNAME prison_lane_ground_enemy_variant_texture_state_texture_names[6] = {
+    { textured_ground_enemy_archive_name_enemy_01, NJD_TEXATTR_TYPE_FILE, 0 },
+    { textured_ground_enemy_archive_name_gun01, NJD_TEXATTR_TYPE_FILE, 0 },
+    { textured_ground_enemy_archive_name_gun_logo001, NJD_TEXATTR_TYPE_FILE, 0 },
+    { textured_ground_enemy_archive_name_enemy2, NJD_TEXATTR_TYPE_FILE, 0 },
+    { textured_ground_enemy_archive_name_enemy3, NJD_TEXATTR_TYPE_FILE, 0 },
+    { textured_ground_enemy_archive_name_enemy4, NJD_TEXATTR_TYPE_FILE, 0 },
+};
+
+NJS_TEXLIST textured_ground_enemy_texture_list_02 = {
+#include "assets/stg09D/textured_ground_enemy_texture_list_02.inc"
+    textured_ground_enemy_texture_list_02_fields_0(prison_lane_ground_enemy_variant_texture_state_texture_names)
+};
+
+#include <OBJECT/kumi_chunk_streams.h>
+
+#define CNK_COLOR(a,r,g,b) (Sint16)(((g)<<8)|(b)), (Sint16)(((a)<<8)|(r))
+#define CNK_MATERIAL(type,blend,halfwords) ((type)|(blend)), (halfwords)
+#define CNK_TEXTURE(state,filter,sample,id) (NJD_CT_TID|(state)), ((filter)|(sample)|(id))
+#define CNK_STRIPS(type,state,halfwords,count) ((type)|(state)), (halfwords), (count)
+#define CNK_STRIP_LENGTH(count,reverse) ((reverse)?-(count):(count))
+#define CNK_INDEX_UV(index,u,v) (index), (u), (v)
+#define CNK_COMMAND_ALIGN 0
+
+Sint16 prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_polygon_list[176] = {
+ASSET_prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_polygon_list
+};
+
+CnkNormalStream24 prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_vertices = {
+ASSET_prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_vertices
+};
+
+#include "assets/stg09D/ground_enemy_mode_1_m.inc"
+
+/* Keep the Prison Lane symbols used by this enemy mode. */
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_1_model_polygon_list prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_polygon_list
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_1_model_vertices prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_vertices
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_1_model prison_lane_ground_enemy_mode_1_models_chunk_object_1_model
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_1 prison_lane_ground_enemy_mode_1_models_chunk_object_1
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_2_model_polygon_list prison_lane_ground_enemy_mode_1_models_chunk_object_2_model_polygon_list
+#define lost_colony_ground_enemy_mode_1_models_vertex_list_1 prison_lane_ground_enemy_mode_1_models_vertex_list_1
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_2_model prison_lane_ground_enemy_mode_1_models_chunk_object_2_model
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_2 prison_lane_ground_enemy_mode_1_models_chunk_object_2
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_3_model_polygon_list prison_lane_ground_enemy_mode_1_models_chunk_object_3_model_polygon_list
+#define lost_colony_ground_enemy_mode_1_models_vertex_list_2 prison_lane_ground_enemy_mode_1_models_vertex_list_2
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_3_model prison_lane_ground_enemy_mode_1_models_chunk_object_3_model
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_3 prison_lane_ground_enemy_mode_1_models_chunk_object_3
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_4_model_polygon_list prison_lane_ground_enemy_mode_1_models_chunk_object_4_model_polygon_list
+#define lost_colony_ground_enemy_mode_1_models_vertex_list_3 prison_lane_ground_enemy_mode_1_models_vertex_list_3
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_4_model prison_lane_ground_enemy_mode_1_models_chunk_object_4_model
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_4 prison_lane_ground_enemy_mode_1_models_chunk_object_4
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_5_model_polygon_list prison_lane_ground_enemy_mode_1_models_chunk_object_5_model_polygon_list
+#define lost_colony_ground_enemy_mode_1_models_vertex_list_4 prison_lane_ground_enemy_mode_1_models_vertex_list_4
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_5_model prison_lane_ground_enemy_mode_1_models_chunk_object_5_model
+#define lost_colony_ground_enemy_mode_1_models_chunk_object_5 prison_lane_ground_enemy_mode_1_models_chunk_object_5
+#define lost_colony_ground_enemy_mode_1_models_signed_halfwords prison_lane_ground_enemy_mode_1_models_resource_payload
+#define lost_colony_ground_enemy_mode_1_models_vertex_list_5 prison_lane_ground_enemy_mode_1_models_vertex_list_5
+#define lost_colony_ground_enemy_mode_1_models_motion_node_1_position_keys prison_lane_ground_enemy_mode_1_models_motion_node_1_position_keys
+#define lost_colony_ground_enemy_mode_1_models_motion_node_2_position_keys prison_lane_ground_enemy_mode_1_models_motion_node_2_position_keys
+#define lost_colony_ground_enemy_mode_1_models_motion_tracks prison_lane_ground_enemy_mode_1_models_motion_tracks
+#define lost_colony_ground_enemy_mode_1_models_motion prison_lane_ground_enemy_mode_1_models_motion
+
+#include "src/OBJECT/shared/assets/enemy/ground/ground_enemy_mode_1_models.inc"
+
+#include "include/MAIN/chunk_texture_animation.h"
+#include "samt/sonic/uvcng.h"
+
+typedef struct {
+    Sint16 plistoff;
+    Sint16 adduvnum;
+    NJS_TEX adduvs[7];
+} UVStrip7;
+typedef struct {
+    Sint16 plistoff;
+    Sint16 adduvnum;
+    NJS_TEX adduvs[12];
+} UVStrip12;
+typedef struct {
+    Sint16 stripnum;
+    Sint16 stride;
+    UVStrip12 strip0;
+    UVStrip7 strip1;
+    UVStrip7 strip2;
+} GroundEnemyModeOneUvProgram;
+size_assert(GroundEnemyModeOneUvProgram, 120);
+size_assert(UVCHANGEINFO, 36);
+
+GroundEnemyModeOneUvProgram prison_lane_ground_enemy_mode_1_models_uv_program = {
+ASSET_prison_lane_ground_enemy_mode_1_models_uv_program
+};
+
+ChunkMaterialAnimationGC textured_ground_enemy_resource_descriptor_01 = {
+#include "assets/stg09D/textured_ground_enemy_resource_descriptor_01.inc"
+    textured_ground_enemy_resource_descriptor_01_fields_0(NULL, (const ChunkAnimationKeys *)&prison_lane_ground_enemy_mode_1_models_uv_program, NULL, NULL, NULL)
+};
+
+#include "src/OBJECT/shared/assets/enemy/ground/ground_enemy_runtime.inc"
+
+char textured_ground_enemy_e_t_emitex_name[] __attribute__((aligned(4))) = "E_T_EMITEX";
+char textured_ground_enemy_man_tex_name[] __attribute__((aligned(4))) = "ManTex";

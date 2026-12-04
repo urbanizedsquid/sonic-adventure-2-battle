@@ -1,0 +1,294 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_RaceKariToyTaskName!.data:0xef20",
+      "format": "asset:u8:16",
+      "name": "ASSET_ALO_RaceKariToyTaskName"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_model_01_polygons!.data:0xe098",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A151_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_toy_models_model_01_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_model_01_vertices!.data:0xe244",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_toy_models_model_01_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_model_02_polygons!.data:0xe540",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A127_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_toy_models_model_02_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_model_02_vertices!.data:0xe6bc",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_toy_models_model_02_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_model_03_polygons!.data:0xe958",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_E_R_u16_u16_u16_A231_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_toy_models_model_03_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_model_03_vertices!.data:0xeba4",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A32_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_toy_models_model_03_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_01!.data:0xf060",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_01"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_02!.data:0xf160",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_02"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_03!.data:0xf260",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_03"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_04!.data:0xf360",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_04"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_05!.data:0xf460",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_05"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_06!.data:0xf560",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_06"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_07!.data:0xf660",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_07"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_08!.data:0xf760",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_08"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_09!.data:0xf860",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_09"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_10!.data:0xfa7c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_10"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_11!.data:0xfafc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_11"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_12!.data:0xfb7c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_12"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_13!.data:0xfbfc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_13"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_14!.data:0xfc7c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_14"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_15!.data:0xfcfc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_15"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_16!.data:0xfd7c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_16"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_17!.data:0xff18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_17"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_18!.data:0xff98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_18"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_19!.data:0x10018",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_19"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_20!.data:0x10098",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_20"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_21!.data:0x10118",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_21"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_22!.data:0x10198",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_22"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_23!.data:0x10218",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_23"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_24!.data:0x103b4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_24"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_25!.data:0x10434",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_25"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_26!.data:0x104b4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_26"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_27!.data:0x10534",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_27"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_28!.data:0x105b4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_28"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_29!.data:0x10634",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_29"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_30!.data:0x10860",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_30"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_31!.data:0x10970",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_31"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_32!.data:0x10a80",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_32"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_33!.data:0x10b90",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_33"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_34!.data:0x10ca0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_34"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_35!.data:0x10db0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_35"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_36!.data:0x10ec0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_36"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_37!.data:0x10fd0",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_37"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_38!.data:0x1119c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_38"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_39!.data:0x1120c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_39"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_40!.data:0x1127c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_40"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_41!.data:0x112ec",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_41"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_42!.data:0x1135c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_42"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_43!.data:0x113cc",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_43"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_44!.data:0x1143c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_44"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_angle_keys_45!.data:0x114ac",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_al_race_al_race_toy_models_angle_keys_45"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_vector_keys_01!.data:0xef60",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_al_race_al_race_toy_models_vector_keys_01"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_vector_keys_02!.data:0xf9fc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_al_race_al_race_toy_models_vector_keys_02"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_vector_keys_03!.data:0xfe98",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_al_race_al_race_toy_models_vector_keys_03"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_vector_keys_04!.data:0x10334",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_al_race_al_race_toy_models_vector_keys_04"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_vector_keys_05!.data:0x10750",
+      "format": "asset:NJS_MKEY_F:17",
+      "name": "ASSET_al_race_al_race_toy_models_vector_keys_05"
+    },
+    {
+      "symbol": "al_race_al_race_toy_models_vector_keys_06!.data:0x1112c",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_al_race_al_race_toy_models_vector_keys_06"
+    }
+  ]
+}

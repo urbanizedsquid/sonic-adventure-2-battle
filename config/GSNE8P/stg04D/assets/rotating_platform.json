@@ -1,0 +1,314 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_signed_halfwords_1!.data:0x80150",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_vertex_commands_1!.data:0x80420",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_vertex_commands_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_signed_halfwords_2!.data:0x81140",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_vertex_commands_2!.data:0x81190",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_vertex_commands_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_signed_halfwords_3!.data:0x81288",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_vertex_commands_3!.data:0x812d8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_vertex_commands_3"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_polygons!.data:0x81434",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_vertices!.data:0x8153c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_polygons!.data:0x81718",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_vertices!.data:0x81818",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_polygons!.data:0x819c4",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_vertices!.data:0x81ad0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_polygons!.data:0x81c7c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_vertices!.data:0x81d3c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_polygons!.data:0x81ea0",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_vertices!.data:0x81fa8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_polygons!.data:0x82184",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_vertices!.data:0x821b8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_polygons!.data:0x82274",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_vertices!.data:0x822a8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_8_polygons!.data:0x82364",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_8_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_8_vertices!.data:0x82614",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_8_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_9_polygons!.data:0x82a18",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_9_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_9_vertices!.data:0x82b8c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_9_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_float_keys_1!.data:0x82e10",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_float_keys_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_1!.data:0x82e30",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_2!.data:0x82e50",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_3!.data:0x82ef0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_3"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_4!.data:0x82f90",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_4"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_5!.data:0x83030",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_5"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_6!.data:0x830d0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_6"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_7!.data:0x83170",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_7"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_8!.data:0x83190",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_8"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_9!.data:0x831b0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_9"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_polygons!.data:0x83334",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_vertices!.data:0x8343c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_polygons!.data:0x83618",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_vertices!.data:0x83718",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_polygons!.data:0x838c4",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_vertices!.data:0x839d0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_polygons!.data:0x83b7c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_vertices!.data:0x83c3c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_polygons!.data:0x83da0",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_vertices!.data:0x83ea8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_polygons!.data:0x84084",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_vertices!.data:0x840b8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_polygons!.data:0x84174",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_vertices!.data:0x841a8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_17_polygons!.data:0x84264",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_17_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_17_vertices!.data:0x84514",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_17_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_18_polygons!.data:0x84918",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_18_polygons"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_chunk_model_18_vertices!.data:0x84a8c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_18_vertices"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_float_keys_2!.data:0x84d10",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_float_keys_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_10!.data:0x84e50",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_10"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_11!.data:0x84e70",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_11"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_12!.data:0x84fb0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_12"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_13!.data:0x850f0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_13"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_14!.data:0x85230",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_14"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_15!.data:0x85370",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_15"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_16!.data:0x854b0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_16"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_17!.data:0x855f0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_17"
+    },
+    {
+      "symbol": "white_jungle_sikake_05_10_43_44_models_angle_keys_18!.data:0x85730",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_18"
+    }
+  ]
+}

@@ -1,0 +1,2165 @@
+#include "assets/stg51D/ginja_geometry.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char short_deck_2p_ginja_geometry_enemy2_name[7];
+extern char short_deck_2p_ginja_geometry_enemy_01_name[9];
+extern char short_deck_2p_ginja_geometry_gun01_name[6];
+extern char short_deck_2p_ginja_geometry_gun_logo001_name[12];
+extern char short_deck_2p_ginja_geometry_gun_num02_name[10];
+extern NJS_TEXNAME short_deck_2p_ginja_geometry_01_texture_names[5];
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_01;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_01_vertex_arrays_positions[30];
+extern Uint32 short_deck_2p_ginja_geometry_01_vertex_arrays_colors_01[30];
+extern NJS_TEX short_deck_2p_ginja_geometry_01_vertex_arrays_uvs_02[62];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_01_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_01_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_01_opaque_mesh_sets_display_list[256];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_01_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_01_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_01;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_02_vertex_arrays_positions[58];
+extern Uint32 short_deck_2p_ginja_geometry_02_vertex_arrays_colors_01[58];
+extern NJS_TEX short_deck_2p_ginja_geometry_02_vertex_arrays_uvs_02[89];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_02_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_03[1];
+extern Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list[96];
+extern Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_01[32];
+extern Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_02[64];
+extern Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_03[256];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_02_opaque_mesh_sets[4];
+extern GJS_MODEL short_deck_2p_ginja_geometry_02_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_02;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_03_vertex_arrays_positions[55];
+extern Uint32 short_deck_2p_ginja_geometry_03_vertex_arrays_colors_01[55];
+extern NJS_TEX short_deck_2p_ginja_geometry_03_vertex_arrays_uvs_02[75];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_03_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_02[1];
+extern Uint8 short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list[96];
+extern Uint8 short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_01[128];
+extern Uint8 short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_02[128];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_03_opaque_mesh_sets[3];
+extern GJS_MODEL short_deck_2p_ginja_geometry_03_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_03;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_04_vertex_arrays_positions[89];
+extern Uint32 short_deck_2p_ginja_geometry_04_vertex_arrays_colors_01[89];
+extern NJS_TEX short_deck_2p_ginja_geometry_04_vertex_arrays_uvs_02[156];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_04_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_02[1];
+extern Uint8 short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list[224];
+extern Uint8 short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_01[320];
+extern Uint8 short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_02[96];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_04_opaque_mesh_sets[3];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials_01[1];
+extern Uint8 short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list[32];
+extern Uint8 short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list_01[32];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_04_transparent_mesh_sets[2];
+extern GJS_MODEL short_deck_2p_ginja_geometry_04_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_04;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_05_vertex_arrays_positions[38];
+extern Uint32 short_deck_2p_ginja_geometry_05_vertex_arrays_colors_01[38];
+extern NJS_TEX short_deck_2p_ginja_geometry_05_vertex_arrays_uvs_02[62];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_05_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_05_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_05_opaque_mesh_sets_display_list[256];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_05_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_05_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_05;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_06_vertex_arrays_positions[40];
+extern Uint32 short_deck_2p_ginja_geometry_06_vertex_arrays_colors_01[40];
+extern NJS_TEX short_deck_2p_ginja_geometry_06_vertex_arrays_uvs_02[80];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_06_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials_01[1];
+extern Uint8 short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list[288];
+extern Uint8 short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list_01[64];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_06_opaque_mesh_sets[2];
+extern GJS_MODEL short_deck_2p_ginja_geometry_06_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_06;
+extern NJS_TEXNAME short_deck_2p_ginja_geometry_02_texture_names[5];
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_02;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_07_vertex_arrays_positions[35];
+extern Uint32 short_deck_2p_ginja_geometry_07_vertex_arrays_colors_01[35];
+extern NJS_TEX short_deck_2p_ginja_geometry_07_vertex_arrays_uvs_02[62];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_07_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_07_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_07_opaque_mesh_sets_display_list[256];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_07_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_07_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_07;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_08_vertex_arrays_positions[11];
+extern Uint32 short_deck_2p_ginja_geometry_08_vertex_arrays_colors_01[11];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_08_vertex_arrays[3];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_08_transparent_mesh_sets_mesh_materials[7];
+extern Uint8 short_deck_2p_ginja_geometry_08_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_08_transparent_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_08_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_08;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_09_vertex_arrays_positions[74];
+extern Uint32 short_deck_2p_ginja_geometry_09_vertex_arrays_colors_01[74];
+extern NJS_TEX short_deck_2p_ginja_geometry_09_vertex_arrays_uvs_02[93];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_09_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_03[1];
+extern Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list[96];
+extern Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_01[64];
+extern Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_02[64];
+extern Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_03[256];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_09_opaque_mesh_sets[4];
+extern GJS_MODEL short_deck_2p_ginja_geometry_09_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_09;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_10_vertex_arrays_positions[71];
+extern Uint32 short_deck_2p_ginja_geometry_10_vertex_arrays_colors_01[71];
+extern NJS_TEX short_deck_2p_ginja_geometry_10_vertex_arrays_uvs_02[75];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_10_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_02[1];
+extern Uint8 short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list[96];
+extern Uint8 short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_01[128];
+extern Uint8 short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_02[160];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_10_opaque_mesh_sets[3];
+extern GJS_MODEL short_deck_2p_ginja_geometry_10_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_10;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_11_vertex_arrays_positions[108];
+extern Uint32 short_deck_2p_ginja_geometry_11_vertex_arrays_colors_01[108];
+extern NJS_TEX short_deck_2p_ginja_geometry_11_vertex_arrays_uvs_02[158];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_11_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_02[1];
+extern Uint8 short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list[224];
+extern Uint8 short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_01[320];
+extern Uint8 short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_02[96];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_11_opaque_mesh_sets[3];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials_01[1];
+extern Uint8 short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list[32];
+extern Uint8 short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list_01[32];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_11_transparent_mesh_sets[2];
+extern GJS_MODEL short_deck_2p_ginja_geometry_11_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_11;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_12_vertex_arrays_positions[35];
+extern Uint32 short_deck_2p_ginja_geometry_12_vertex_arrays_colors_01[35];
+extern NJS_TEX short_deck_2p_ginja_geometry_12_vertex_arrays_uvs_02[62];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_12_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_12_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_12_opaque_mesh_sets_display_list[256];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_12_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_12_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_12;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_13_vertex_arrays_positions[52];
+extern Uint32 short_deck_2p_ginja_geometry_13_vertex_arrays_colors_01[52];
+extern NJS_TEX short_deck_2p_ginja_geometry_13_vertex_arrays_uvs_02[82];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_13_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01[1];
+extern Uint8 short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list[288];
+extern Uint8 short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01[64];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_13_opaque_mesh_sets[2];
+extern GJS_MODEL short_deck_2p_ginja_geometry_13_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_13;
+extern char short_deck_2p_ginja_geometry_airforce_name[9];
+extern char short_deck_2p_ginja_geometry_logo_name[5];
+extern char short_deck_2p_ginja_geometry_pr_2kage32_name[11];
+extern char short_deck_2p_ginja_geometry_pr_3kage32_name[11];
+extern char short_deck_2p_ginja_geometry_pr_kage32_name[10];
+extern NJS_TEXNAME short_deck_2p_ginja_geometry_03_texture_names[8];
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_03;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_14_vertex_arrays_positions[6];
+extern Uint32 short_deck_2p_ginja_geometry_14_vertex_arrays_colors_01[6];
+extern NJS_TEX short_deck_2p_ginja_geometry_14_vertex_arrays_uvs_02[6];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_14_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_14_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_14_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_14_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_14_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_14;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_15_vertex_arrays_positions[16];
+extern Uint32 short_deck_2p_ginja_geometry_15_vertex_arrays_colors_01[16];
+extern NJS_TEX short_deck_2p_ginja_geometry_15_vertex_arrays_uvs_02[16];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_15_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_15_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_15_transparent_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_15_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_15;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_16_vertex_arrays_positions[44];
+extern Uint32 short_deck_2p_ginja_geometry_16_vertex_arrays_colors_01[44];
+extern NJS_TEX short_deck_2p_ginja_geometry_16_vertex_arrays_uvs_02[55];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_16_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01[1];
+extern Uint8 short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list[32];
+extern Uint8 short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01[224];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_16_opaque_mesh_sets[2];
+extern GJS_MODEL short_deck_2p_ginja_geometry_16_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_16;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_17_vertex_arrays_positions[30];
+extern Uint32 short_deck_2p_ginja_geometry_17_vertex_arrays_colors_01[30];
+extern NJS_TEX short_deck_2p_ginja_geometry_17_vertex_arrays_uvs_02[46];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_17_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_01[2];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_03[1];
+extern Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list[64];
+extern Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_01[32];
+extern Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_02[96];
+extern Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_03[32];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_17_transparent_mesh_sets[4];
+extern GJS_MODEL short_deck_2p_ginja_geometry_17_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_17;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_18_vertex_arrays_positions[206];
+extern Uint32 short_deck_2p_ginja_geometry_18_vertex_arrays_colors_01[206];
+extern NJS_TEX short_deck_2p_ginja_geometry_18_vertex_arrays_uvs_02[316];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_18_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_18_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list[1504];
+extern Uint8 short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list_01[192];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_18_opaque_mesh_sets[2];
+extern GJS_MODEL short_deck_2p_ginja_geometry_18_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_18;
+extern NJS_TEXNAME short_deck_2p_ginja_geometry_04_texture_names[9];
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_04;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_19_vertex_arrays_positions[43];
+extern Uint32 short_deck_2p_ginja_geometry_19_vertex_arrays_colors_01[43];
+extern NJS_TEX short_deck_2p_ginja_geometry_19_vertex_arrays_uvs_02[81];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_19_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_19_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_19_opaque_mesh_sets_display_list[320];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_19_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_19_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_19;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_20_vertex_arrays_positions[17];
+extern Uint32 short_deck_2p_ginja_geometry_20_vertex_arrays_colors_01[17];
+extern NJS_TEX short_deck_2p_ginja_geometry_20_vertex_arrays_uvs_02[22];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_20_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_20_opaque_mesh_sets_display_list[96];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_20_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_20_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_20;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_21_vertex_arrays_positions[32];
+extern Uint32 short_deck_2p_ginja_geometry_21_vertex_arrays_colors_01[32];
+extern NJS_TEX short_deck_2p_ginja_geometry_21_vertex_arrays_uvs_02[48];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_21_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_01[2];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_03[1];
+extern Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list[64];
+extern Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_01[32];
+extern Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_02[96];
+extern Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_03[32];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_21_transparent_mesh_sets[4];
+extern GJS_MODEL short_deck_2p_ginja_geometry_21_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_21;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_22_vertex_arrays_positions[8];
+extern Uint32 short_deck_2p_ginja_geometry_22_vertex_arrays_colors_01[8];
+extern NJS_TEX short_deck_2p_ginja_geometry_22_vertex_arrays_uvs_02[8];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_22_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_22_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_22_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_22_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_22;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_23_vertex_arrays_positions[121];
+extern Uint32 short_deck_2p_ginja_geometry_23_vertex_arrays_colors_01[121];
+extern NJS_TEX short_deck_2p_ginja_geometry_23_vertex_arrays_uvs_02[151];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_23_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_23_opaque_mesh_sets_display_list[608];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_23_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_23_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_23;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_24_vertex_arrays_positions[43];
+extern Uint32 short_deck_2p_ginja_geometry_24_vertex_arrays_colors_01[43];
+extern NJS_TEX short_deck_2p_ginja_geometry_24_vertex_arrays_uvs_02[81];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_24_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_24_opaque_mesh_sets_display_list[320];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_24_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_24_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_24;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_25_vertex_arrays_positions[6];
+extern Uint32 short_deck_2p_ginja_geometry_25_vertex_arrays_colors_01[6];
+extern NJS_TEX short_deck_2p_ginja_geometry_25_vertex_arrays_uvs_02[6];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_25_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_25_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_25_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_25_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_25;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_26_vertex_arrays_positions[16];
+extern Uint32 short_deck_2p_ginja_geometry_26_vertex_arrays_colors_01[16];
+extern NJS_TEX short_deck_2p_ginja_geometry_26_vertex_arrays_uvs_02[16];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_26_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_26_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_26_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_26_transparent_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_26_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_26;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_27_vertex_arrays_positions[8];
+extern Uint32 short_deck_2p_ginja_geometry_27_vertex_arrays_colors_01[8];
+extern NJS_TEX short_deck_2p_ginja_geometry_27_vertex_arrays_uvs_02[8];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_27_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_27_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_27_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_27_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_27;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_28_vertex_arrays_positions[20];
+extern Uint32 short_deck_2p_ginja_geometry_28_vertex_arrays_colors_01[20];
+extern NJS_TEX short_deck_2p_ginja_geometry_28_vertex_arrays_uvs_02[28];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_28_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_28_opaque_mesh_sets_display_list[128];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_28_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_28_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_28;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_29_vertex_arrays_positions[92];
+extern Uint32 short_deck_2p_ginja_geometry_29_vertex_arrays_colors_01[92];
+extern NJS_TEX short_deck_2p_ginja_geometry_29_vertex_arrays_uvs_02[131];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_29_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_29_opaque_mesh_sets_display_list[512];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_29_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_29_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_29;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_30_vertex_arrays_positions[17];
+extern Uint32 short_deck_2p_ginja_geometry_30_vertex_arrays_colors_01[17];
+extern NJS_TEX short_deck_2p_ginja_geometry_30_vertex_arrays_uvs_02[22];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_30_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_30_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_30_opaque_mesh_sets_display_list[96];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_30_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_30_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_30;
+extern NJS_POINT3 short_deck_2p_ginja_geometry_31_vertex_arrays_positions[140];
+extern Uint32 short_deck_2p_ginja_geometry_31_vertex_arrays_colors_01[140];
+extern NJS_TEX short_deck_2p_ginja_geometry_31_vertex_arrays_uvs_02[240];
+extern GJS_ARRAY short_deck_2p_ginja_geometry_31_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_ginja_geometry_31_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 short_deck_2p_ginja_geometry_31_opaque_mesh_sets_display_list[896];
+extern GJS_MESHSET short_deck_2p_ginja_geometry_31_opaque_mesh_sets[1];
+extern GJS_MODEL short_deck_2p_ginja_geometry_31_model;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_31;
+extern NJS_MATERIAL short_deck_2p_ginja_geometry_32_materials[4];
+extern Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_01[52];
+extern Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_02[18];
+extern Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_03[68];
+extern Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_04[18];
+extern NJS_TEX short_deck_2p_ginja_geometry_uvs_31[42];
+extern NJS_TEX short_deck_2p_ginja_geometry_uvs_32[14];
+extern NJS_TEX short_deck_2p_ginja_geometry_uvs_33[53];
+extern NJS_TEX short_deck_2p_ginja_geometry_uvs_34[14];
+extern NJS_MESHSET_GC24 short_deck_2p_ginja_geometry_32_model_mesh_sets[4];
+extern NJS_POINT3 short_deck_2p_ginja_geometry_32_positions[75];
+extern NJS_VECTOR short_deck_2p_ginja_geometry_32_normals[75];
+extern NJS_MODEL short_deck_2p_ginja_geometry_32_model;
+extern NJS_OBJECT short_deck_2p_ginja_geometry_object_32;
+
+char short_deck_2p_ginja_geometry_enemy2_name[7] __attribute__((aligned(4))) = "enemy2";
+
+char short_deck_2p_ginja_geometry_enemy_01_name[9] __attribute__((aligned(4))) = "enemy_01";
+
+char short_deck_2p_ginja_geometry_gun01_name[6] __attribute__((aligned(4))) = "gun01";
+
+char short_deck_2p_ginja_geometry_gun_logo001_name[12] __attribute__((aligned(4))) = "gun_logo001";
+
+char short_deck_2p_ginja_geometry_gun_num02_name[10] __attribute__((aligned(4))) = "gun_num02";
+
+NJS_TEXNAME short_deck_2p_ginja_geometry_01_texture_names[5] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_01_texture_names.inc"
+    { short_deck_2p_ginja_geometry_01_texture_names_fields_0(short_deck_2p_ginja_geometry_enemy2_name) },
+    { short_deck_2p_ginja_geometry_01_texture_names_fields_1(short_deck_2p_ginja_geometry_enemy_01_name) },
+    { short_deck_2p_ginja_geometry_01_texture_names_fields_2(short_deck_2p_ginja_geometry_gun01_name) },
+    { short_deck_2p_ginja_geometry_01_texture_names_fields_3(short_deck_2p_ginja_geometry_gun_logo001_name) },
+    { short_deck_2p_ginja_geometry_01_texture_names_fields_4(short_deck_2p_ginja_geometry_gun_num02_name) },
+};
+
+NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_01 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_texture_list_01.inc"
+    short_deck_2p_ginja_geometry_texture_list_01_fields_0(short_deck_2p_ginja_geometry_01_texture_names)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_01_vertex_arrays_positions[30] = {
+ASSET_short_deck_2p_ginja_geometry_01_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_01_vertex_arrays_colors_01[30] = {
+ASSET_short_deck_2p_ginja_geometry_01_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_01_vertex_arrays_uvs_02[62] = {
+ASSET_short_deck_2p_ginja_geometry_01_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_01_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_01_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_01_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_01_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_01_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_01_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_01_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_01_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_01_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_01_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_01_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_01_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_01_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_01_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_01_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_01_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_01_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_01_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_01_model.inc"
+    short_deck_2p_ginja_geometry_01_model_fields_0(short_deck_2p_ginja_geometry_01_vertex_arrays, NULL, short_deck_2p_ginja_geometry_01_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_01 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_01.inc"
+    short_deck_2p_ginja_geometry_object_01_fields_0(&short_deck_2p_ginja_geometry_01_model, NULL, NULL)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_02_vertex_arrays_positions[58] = {
+ASSET_short_deck_2p_ginja_geometry_02_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_02_vertex_arrays_colors_01[58] = {
+ASSET_short_deck_2p_ginja_geometry_02_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_02_vertex_arrays_uvs_02[89] = {
+ASSET_short_deck_2p_ginja_geometry_02_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_02_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_02_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_02_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_02_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_02_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_02_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_02_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_02_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_02_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_03
+};
+
+Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_03[256] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_02_opaque_mesh_sets[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_02_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_02_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_02_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_02_opaque_mesh_sets_fields_2(short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_02) },
+    { short_deck_2p_ginja_geometry_02_opaque_mesh_sets_fields_3(short_deck_2p_ginja_geometry_02_opaque_mesh_sets_mesh_materials_03, short_deck_2p_ginja_geometry_02_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_02_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_02_model.inc"
+    short_deck_2p_ginja_geometry_02_model_fields_0(short_deck_2p_ginja_geometry_02_vertex_arrays, NULL, short_deck_2p_ginja_geometry_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_02 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_02.inc"
+    short_deck_2p_ginja_geometry_object_02_fields_0(&short_deck_2p_ginja_geometry_02_model, NULL, &short_deck_2p_ginja_geometry_object_01)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_03_vertex_arrays_positions[55] = {
+ASSET_short_deck_2p_ginja_geometry_03_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_03_vertex_arrays_colors_01[55] = {
+ASSET_short_deck_2p_ginja_geometry_03_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_03_vertex_arrays_uvs_02[75] = {
+ASSET_short_deck_2p_ginja_geometry_03_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_03_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_03_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_03_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_03_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_03_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_03_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_03_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_03_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_03_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_02[128] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_03_opaque_mesh_sets[3] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_03_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_03_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_03_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_03_opaque_mesh_sets_fields_2(short_deck_2p_ginja_geometry_03_opaque_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_03_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_03_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_03_model.inc"
+    short_deck_2p_ginja_geometry_03_model_fields_0(short_deck_2p_ginja_geometry_03_vertex_arrays, NULL, short_deck_2p_ginja_geometry_03_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_03 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_03.inc"
+    short_deck_2p_ginja_geometry_object_03_fields_0(&short_deck_2p_ginja_geometry_03_model, NULL, &short_deck_2p_ginja_geometry_object_02)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_04_vertex_arrays_positions[89] = {
+ASSET_short_deck_2p_ginja_geometry_04_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_04_vertex_arrays_colors_01[89] = {
+ASSET_short_deck_2p_ginja_geometry_04_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_04_vertex_arrays_uvs_02[156] = {
+ASSET_short_deck_2p_ginja_geometry_04_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_04_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_04_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_04_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_04_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_04_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_04_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_04_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_04_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_04_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list[224] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_01[320] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_04_opaque_mesh_sets[3] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_04_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_04_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_04_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_04_opaque_mesh_sets_fields_2(short_deck_2p_ginja_geometry_04_opaque_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_04_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list_01
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_04_transparent_mesh_sets[2] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_04_transparent_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_04_transparent_mesh_sets_fields_0(short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_04_transparent_mesh_sets_fields_1(short_deck_2p_ginja_geometry_04_transparent_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_04_transparent_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_04_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_04_model.inc"
+    short_deck_2p_ginja_geometry_04_model_fields_0(short_deck_2p_ginja_geometry_04_vertex_arrays, NULL, short_deck_2p_ginja_geometry_04_opaque_mesh_sets, short_deck_2p_ginja_geometry_04_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_04 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_04.inc"
+    short_deck_2p_ginja_geometry_object_04_fields_0(&short_deck_2p_ginja_geometry_04_model, NULL, &short_deck_2p_ginja_geometry_object_03)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_05_vertex_arrays_positions[38] = {
+ASSET_short_deck_2p_ginja_geometry_05_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_05_vertex_arrays_colors_01[38] = {
+ASSET_short_deck_2p_ginja_geometry_05_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_05_vertex_arrays_uvs_02[62] = {
+ASSET_short_deck_2p_ginja_geometry_05_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_05_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_05_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_05_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_05_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_05_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_05_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_05_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_05_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_05_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_05_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_05_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_05_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_05_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_05_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_05_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_05_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_05_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_05_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_05_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_05_model.inc"
+    short_deck_2p_ginja_geometry_05_model_fields_0(short_deck_2p_ginja_geometry_05_vertex_arrays, NULL, short_deck_2p_ginja_geometry_05_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_05 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_05.inc"
+    short_deck_2p_ginja_geometry_object_05_fields_0(&short_deck_2p_ginja_geometry_05_model, NULL, &short_deck_2p_ginja_geometry_object_04)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_06_vertex_arrays_positions[40] = {
+ASSET_short_deck_2p_ginja_geometry_06_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_06_vertex_arrays_colors_01[40] = {
+ASSET_short_deck_2p_ginja_geometry_06_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_06_vertex_arrays_uvs_02[80] = {
+ASSET_short_deck_2p_ginja_geometry_06_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_06_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_06_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_06_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_06_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_06_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_06_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_06_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_06_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_06_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list[288] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_06_opaque_mesh_sets[2] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_06_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_06_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_06_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_06_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_06_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_06_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_06_model.inc"
+    short_deck_2p_ginja_geometry_06_model_fields_0(short_deck_2p_ginja_geometry_06_vertex_arrays, NULL, short_deck_2p_ginja_geometry_06_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_06 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_06.inc"
+    short_deck_2p_ginja_geometry_object_06_fields_0(&short_deck_2p_ginja_geometry_06_model, &short_deck_2p_ginja_geometry_object_05, NULL)
+};
+
+NJS_TEXNAME short_deck_2p_ginja_geometry_02_texture_names[5] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_02_texture_names.inc"
+    { short_deck_2p_ginja_geometry_02_texture_names_fields_0(short_deck_2p_ginja_geometry_enemy2_name) },
+    { short_deck_2p_ginja_geometry_02_texture_names_fields_1(short_deck_2p_ginja_geometry_enemy_01_name) },
+    { short_deck_2p_ginja_geometry_02_texture_names_fields_2(short_deck_2p_ginja_geometry_gun01_name) },
+    { short_deck_2p_ginja_geometry_02_texture_names_fields_3(short_deck_2p_ginja_geometry_gun_logo001_name) },
+    { short_deck_2p_ginja_geometry_02_texture_names_fields_4(short_deck_2p_ginja_geometry_gun_num02_name) },
+};
+
+NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_02 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_texture_list_02.inc"
+    short_deck_2p_ginja_geometry_texture_list_02_fields_0(short_deck_2p_ginja_geometry_02_texture_names)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_07_vertex_arrays_positions[35] = {
+ASSET_short_deck_2p_ginja_geometry_07_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_07_vertex_arrays_colors_01[35] = {
+ASSET_short_deck_2p_ginja_geometry_07_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_07_vertex_arrays_uvs_02[62] = {
+ASSET_short_deck_2p_ginja_geometry_07_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_07_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_07_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_07_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_07_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_07_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_07_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_07_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_07_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_07_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_07_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_07_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_07_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_07_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_07_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_07_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_07_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_07_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_07_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_07_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_07_model.inc"
+    short_deck_2p_ginja_geometry_07_model_fields_0(short_deck_2p_ginja_geometry_07_vertex_arrays, NULL, short_deck_2p_ginja_geometry_07_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_07 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_07.inc"
+    short_deck_2p_ginja_geometry_object_07_fields_0(&short_deck_2p_ginja_geometry_07_model, NULL, NULL)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_08_vertex_arrays_positions[11] = {
+ASSET_short_deck_2p_ginja_geometry_08_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_08_vertex_arrays_colors_01[11] = {
+ASSET_short_deck_2p_ginja_geometry_08_vertex_arrays_colors_01
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_08_vertex_arrays[3] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_08_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_08_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_08_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_08_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_08_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_08_vertex_arrays_fields_2(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_08_transparent_mesh_sets_mesh_materials[7] = {
+ASSET_short_deck_2p_ginja_geometry_08_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_08_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_08_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_08_transparent_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_08_transparent_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_08_transparent_mesh_sets_fields_0(short_deck_2p_ginja_geometry_08_transparent_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_08_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_08_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_08_model.inc"
+    short_deck_2p_ginja_geometry_08_model_fields_0(short_deck_2p_ginja_geometry_08_vertex_arrays, NULL, NULL, short_deck_2p_ginja_geometry_08_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_08 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_08.inc"
+    short_deck_2p_ginja_geometry_object_08_fields_0(&short_deck_2p_ginja_geometry_08_model, NULL, &short_deck_2p_ginja_geometry_object_07)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_09_vertex_arrays_positions[74] = {
+ASSET_short_deck_2p_ginja_geometry_09_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_09_vertex_arrays_colors_01[74] = {
+ASSET_short_deck_2p_ginja_geometry_09_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_09_vertex_arrays_uvs_02[93] = {
+ASSET_short_deck_2p_ginja_geometry_09_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_09_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_09_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_09_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_09_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_09_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_09_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_09_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_09_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_09_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_03
+};
+
+Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_03[256] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_09_opaque_mesh_sets[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_09_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_09_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_09_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_09_opaque_mesh_sets_fields_2(short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_02) },
+    { short_deck_2p_ginja_geometry_09_opaque_mesh_sets_fields_3(short_deck_2p_ginja_geometry_09_opaque_mesh_sets_mesh_materials_03, short_deck_2p_ginja_geometry_09_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_09_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_09_model.inc"
+    short_deck_2p_ginja_geometry_09_model_fields_0(short_deck_2p_ginja_geometry_09_vertex_arrays, NULL, short_deck_2p_ginja_geometry_09_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_09 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_09.inc"
+    short_deck_2p_ginja_geometry_object_09_fields_0(&short_deck_2p_ginja_geometry_09_model, NULL, &short_deck_2p_ginja_geometry_object_08)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_10_vertex_arrays_positions[71] = {
+ASSET_short_deck_2p_ginja_geometry_10_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_10_vertex_arrays_colors_01[71] = {
+ASSET_short_deck_2p_ginja_geometry_10_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_10_vertex_arrays_uvs_02[75] = {
+ASSET_short_deck_2p_ginja_geometry_10_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_10_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_10_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_10_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_10_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_10_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_10_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_10_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_10_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_10_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_02[160] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_10_opaque_mesh_sets[3] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_10_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_10_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_10_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_10_opaque_mesh_sets_fields_2(short_deck_2p_ginja_geometry_10_opaque_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_10_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_10_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_10_model.inc"
+    short_deck_2p_ginja_geometry_10_model_fields_0(short_deck_2p_ginja_geometry_10_vertex_arrays, NULL, short_deck_2p_ginja_geometry_10_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_10 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_10.inc"
+    short_deck_2p_ginja_geometry_object_10_fields_0(&short_deck_2p_ginja_geometry_10_model, NULL, &short_deck_2p_ginja_geometry_object_09)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_11_vertex_arrays_positions[108] = {
+ASSET_short_deck_2p_ginja_geometry_11_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_11_vertex_arrays_colors_01[108] = {
+ASSET_short_deck_2p_ginja_geometry_11_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_11_vertex_arrays_uvs_02[158] = {
+ASSET_short_deck_2p_ginja_geometry_11_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_11_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_11_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_11_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_11_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_11_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_11_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_11_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_11_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_11_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list[224] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_01[320] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_11_opaque_mesh_sets[3] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_11_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_11_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_11_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_11_opaque_mesh_sets_fields_2(short_deck_2p_ginja_geometry_11_opaque_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_11_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list_01
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_11_transparent_mesh_sets[2] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_11_transparent_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_11_transparent_mesh_sets_fields_0(short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_11_transparent_mesh_sets_fields_1(short_deck_2p_ginja_geometry_11_transparent_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_11_transparent_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_11_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_11_model.inc"
+    short_deck_2p_ginja_geometry_11_model_fields_0(short_deck_2p_ginja_geometry_11_vertex_arrays, NULL, short_deck_2p_ginja_geometry_11_opaque_mesh_sets, short_deck_2p_ginja_geometry_11_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_11 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_11.inc"
+    short_deck_2p_ginja_geometry_object_11_fields_0(&short_deck_2p_ginja_geometry_11_model, NULL, &short_deck_2p_ginja_geometry_object_10)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_12_vertex_arrays_positions[35] = {
+ASSET_short_deck_2p_ginja_geometry_12_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_12_vertex_arrays_colors_01[35] = {
+ASSET_short_deck_2p_ginja_geometry_12_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_12_vertex_arrays_uvs_02[62] = {
+ASSET_short_deck_2p_ginja_geometry_12_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_12_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_12_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_12_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_12_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_12_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_12_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_12_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_12_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_12_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_12_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_12_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_12_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_12_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_12_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_12_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_12_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_12_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_12_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_12_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_12_model.inc"
+    short_deck_2p_ginja_geometry_12_model_fields_0(short_deck_2p_ginja_geometry_12_vertex_arrays, NULL, short_deck_2p_ginja_geometry_12_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_12 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_12.inc"
+    short_deck_2p_ginja_geometry_object_12_fields_0(&short_deck_2p_ginja_geometry_12_model, NULL, &short_deck_2p_ginja_geometry_object_11)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_13_vertex_arrays_positions[52] = {
+ASSET_short_deck_2p_ginja_geometry_13_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_13_vertex_arrays_colors_01[52] = {
+ASSET_short_deck_2p_ginja_geometry_13_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_13_vertex_arrays_uvs_02[82] = {
+ASSET_short_deck_2p_ginja_geometry_13_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_13_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_13_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_13_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_13_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_13_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_13_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_13_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_13_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_13_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list[288] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_13_opaque_mesh_sets[2] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_13_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_13_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_13_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_13_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_13_model.inc"
+    short_deck_2p_ginja_geometry_13_model_fields_0(short_deck_2p_ginja_geometry_13_vertex_arrays, NULL, short_deck_2p_ginja_geometry_13_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_13 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_13.inc"
+    short_deck_2p_ginja_geometry_object_13_fields_0(&short_deck_2p_ginja_geometry_13_model, &short_deck_2p_ginja_geometry_object_12, NULL)
+};
+
+char short_deck_2p_ginja_geometry_airforce_name[9] __attribute__((aligned(4))) = "airforce";
+
+char short_deck_2p_ginja_geometry_logo_name[5] __attribute__((aligned(4))) = "logo";
+
+char short_deck_2p_ginja_geometry_pr_2kage32_name[11] __attribute__((aligned(4))) = "pr_2kage32";
+
+char short_deck_2p_ginja_geometry_pr_3kage32_name[11] __attribute__((aligned(4))) = "pr_3kage32";
+
+char short_deck_2p_ginja_geometry_pr_kage32_name[10] __attribute__((aligned(4))) = "pr_kage32";
+
+NJS_TEXNAME short_deck_2p_ginja_geometry_03_texture_names[8] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_03_texture_names.inc"
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_0(short_deck_2p_ginja_geometry_airforce_name) },
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_1(short_deck_2p_ginja_geometry_enemy2_name) },
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_2(short_deck_2p_ginja_geometry_enemy_01_name) },
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_3(short_deck_2p_ginja_geometry_gun_logo001_name) },
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_4(short_deck_2p_ginja_geometry_logo_name) },
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_5(short_deck_2p_ginja_geometry_pr_2kage32_name) },
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_6(short_deck_2p_ginja_geometry_pr_3kage32_name) },
+    { short_deck_2p_ginja_geometry_03_texture_names_fields_7(short_deck_2p_ginja_geometry_pr_kage32_name) },
+};
+
+NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_03 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_texture_list_03.inc"
+    short_deck_2p_ginja_geometry_texture_list_03_fields_0(short_deck_2p_ginja_geometry_03_texture_names)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_14_vertex_arrays_positions[6] = {
+ASSET_short_deck_2p_ginja_geometry_14_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_14_vertex_arrays_colors_01[6] = {
+ASSET_short_deck_2p_ginja_geometry_14_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_14_vertex_arrays_uvs_02[6] = {
+ASSET_short_deck_2p_ginja_geometry_14_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_14_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_14_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_14_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_14_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_14_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_14_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_14_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_14_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_14_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_14_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_14_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_14_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_14_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_14_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_14_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_14_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_14_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_14_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_14_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_14_model.inc"
+    short_deck_2p_ginja_geometry_14_model_fields_0(short_deck_2p_ginja_geometry_14_vertex_arrays, NULL, short_deck_2p_ginja_geometry_14_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_14 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_14.inc"
+    short_deck_2p_ginja_geometry_object_14_fields_0(&short_deck_2p_ginja_geometry_14_model, NULL, NULL)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_15_vertex_arrays_positions[16] = {
+ASSET_short_deck_2p_ginja_geometry_15_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_15_vertex_arrays_colors_01[16] = {
+ASSET_short_deck_2p_ginja_geometry_15_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_15_vertex_arrays_uvs_02[16] = {
+ASSET_short_deck_2p_ginja_geometry_15_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_15_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_15_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_15_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_15_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_15_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_15_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_15_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_15_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_15_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_15_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_15_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_15_transparent_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_15_transparent_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_15_transparent_mesh_sets_fields_0(short_deck_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_15_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_15_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_15_model.inc"
+    short_deck_2p_ginja_geometry_15_model_fields_0(short_deck_2p_ginja_geometry_15_vertex_arrays, NULL, NULL, short_deck_2p_ginja_geometry_15_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_15 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_15.inc"
+    short_deck_2p_ginja_geometry_object_15_fields_0(&short_deck_2p_ginja_geometry_15_model, NULL, &short_deck_2p_ginja_geometry_object_14)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_16_vertex_arrays_positions[44] = {
+ASSET_short_deck_2p_ginja_geometry_16_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_16_vertex_arrays_colors_01[44] = {
+ASSET_short_deck_2p_ginja_geometry_16_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_16_vertex_arrays_uvs_02[55] = {
+ASSET_short_deck_2p_ginja_geometry_16_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_16_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_16_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_16_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_16_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_16_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_16_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_16_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_16_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_16_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01[224] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_16_opaque_mesh_sets[2] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_16_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_16_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_16_opaque_mesh_sets_fields_1(short_deck_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_16_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_16_model.inc"
+    short_deck_2p_ginja_geometry_16_model_fields_0(short_deck_2p_ginja_geometry_16_vertex_arrays, NULL, short_deck_2p_ginja_geometry_16_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_16 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_16.inc"
+    short_deck_2p_ginja_geometry_object_16_fields_0(&short_deck_2p_ginja_geometry_16_model, NULL, &short_deck_2p_ginja_geometry_object_15)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_17_vertex_arrays_positions[30] = {
+ASSET_short_deck_2p_ginja_geometry_17_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_17_vertex_arrays_colors_01[30] = {
+ASSET_short_deck_2p_ginja_geometry_17_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_17_vertex_arrays_uvs_02[46] = {
+ASSET_short_deck_2p_ginja_geometry_17_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_17_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_17_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_17_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_17_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_17_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_17_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_17_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_17_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_17_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_01[2] = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_03[1] = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_03
+};
+
+Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_03
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_17_transparent_mesh_sets[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_17_transparent_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_17_transparent_mesh_sets_fields_0(short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_17_transparent_mesh_sets_fields_1(short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_17_transparent_mesh_sets_fields_2(short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_02) },
+    { short_deck_2p_ginja_geometry_17_transparent_mesh_sets_fields_3(short_deck_2p_ginja_geometry_17_transparent_mesh_sets_mesh_materials_03, short_deck_2p_ginja_geometry_17_transparent_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_17_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_17_model.inc"
+    short_deck_2p_ginja_geometry_17_model_fields_0(short_deck_2p_ginja_geometry_17_vertex_arrays, NULL, NULL, short_deck_2p_ginja_geometry_17_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_17 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_17.inc"
+    short_deck_2p_ginja_geometry_object_17_fields_0(&short_deck_2p_ginja_geometry_17_model, NULL, &short_deck_2p_ginja_geometry_object_16)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_18_vertex_arrays_positions[206] = {
+ASSET_short_deck_2p_ginja_geometry_18_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_18_vertex_arrays_colors_01[206] = {
+ASSET_short_deck_2p_ginja_geometry_18_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_18_vertex_arrays_uvs_02[316] = {
+ASSET_short_deck_2p_ginja_geometry_18_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_18_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_18_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_18_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_18_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_18_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_18_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_18_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_18_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_18_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_18_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_18_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list[1504] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list_01[192] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_18_opaque_mesh_sets[2] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_18_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_18_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_18_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_18_opaque_mesh_sets_fields_1(NULL, short_deck_2p_ginja_geometry_18_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_18_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_18_model.inc"
+    short_deck_2p_ginja_geometry_18_model_fields_0(short_deck_2p_ginja_geometry_18_vertex_arrays, NULL, short_deck_2p_ginja_geometry_18_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_18 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_18.inc"
+    short_deck_2p_ginja_geometry_object_18_fields_0(&short_deck_2p_ginja_geometry_18_model, &short_deck_2p_ginja_geometry_object_17, NULL)
+};
+
+NJS_TEXNAME short_deck_2p_ginja_geometry_04_texture_names[9] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_04_texture_names.inc"
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_0(short_deck_2p_ginja_geometry_airforce_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_1(short_deck_2p_ginja_geometry_enemy2_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_2(short_deck_2p_ginja_geometry_enemy_01_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_3(short_deck_2p_ginja_geometry_gun01_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_4(short_deck_2p_ginja_geometry_gun_logo001_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_5(short_deck_2p_ginja_geometry_logo_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_6(short_deck_2p_ginja_geometry_pr_2kage32_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_7(short_deck_2p_ginja_geometry_pr_3kage32_name) },
+    { short_deck_2p_ginja_geometry_04_texture_names_fields_8(short_deck_2p_ginja_geometry_pr_kage32_name) },
+};
+
+NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_04 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_texture_list_04.inc"
+    short_deck_2p_ginja_geometry_texture_list_04_fields_0(short_deck_2p_ginja_geometry_04_texture_names)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_19_vertex_arrays_positions[43] = {
+ASSET_short_deck_2p_ginja_geometry_19_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_19_vertex_arrays_colors_01[43] = {
+ASSET_short_deck_2p_ginja_geometry_19_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_19_vertex_arrays_uvs_02[81] = {
+ASSET_short_deck_2p_ginja_geometry_19_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_19_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_19_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_19_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_19_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_19_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_19_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_19_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_19_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_19_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_19_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_19_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_19_opaque_mesh_sets_display_list[320] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_19_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_19_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_19_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_19_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_19_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_19_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_19_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_19_model.inc"
+    short_deck_2p_ginja_geometry_19_model_fields_0(short_deck_2p_ginja_geometry_19_vertex_arrays, NULL, short_deck_2p_ginja_geometry_19_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_19 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_19.inc"
+    short_deck_2p_ginja_geometry_object_19_fields_0(&short_deck_2p_ginja_geometry_19_model, NULL, NULL)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_20_vertex_arrays_positions[17] = {
+ASSET_short_deck_2p_ginja_geometry_20_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_20_vertex_arrays_colors_01[17] = {
+ASSET_short_deck_2p_ginja_geometry_20_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_20_vertex_arrays_uvs_02[22] = {
+ASSET_short_deck_2p_ginja_geometry_20_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_20_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_20_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_20_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_20_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_20_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_20_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_20_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_20_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_20_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_20_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_20_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_20_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_20_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_20_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_20_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_20_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_20_model.inc"
+    short_deck_2p_ginja_geometry_20_model_fields_0(short_deck_2p_ginja_geometry_20_vertex_arrays, NULL, short_deck_2p_ginja_geometry_20_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_20 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_20.inc"
+    short_deck_2p_ginja_geometry_object_20_fields_0(&short_deck_2p_ginja_geometry_20_model, NULL, &short_deck_2p_ginja_geometry_object_19)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_21_vertex_arrays_positions[32] = {
+ASSET_short_deck_2p_ginja_geometry_21_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_21_vertex_arrays_colors_01[32] = {
+ASSET_short_deck_2p_ginja_geometry_21_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_21_vertex_arrays_uvs_02[48] = {
+ASSET_short_deck_2p_ginja_geometry_21_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_21_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_21_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_21_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_21_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_21_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_21_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_21_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_21_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_21_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_01[2] = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_03[1] = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_03
+};
+
+Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_02
+};
+
+Uint8 short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_03
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_21_transparent_mesh_sets[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_21_transparent_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_21_transparent_mesh_sets_fields_0(short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list) },
+    { short_deck_2p_ginja_geometry_21_transparent_mesh_sets_fields_1(short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_01, short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_01) },
+    { short_deck_2p_ginja_geometry_21_transparent_mesh_sets_fields_2(short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_02, short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_02) },
+    { short_deck_2p_ginja_geometry_21_transparent_mesh_sets_fields_3(short_deck_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials_03, short_deck_2p_ginja_geometry_21_transparent_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_21_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_21_model.inc"
+    short_deck_2p_ginja_geometry_21_model_fields_0(short_deck_2p_ginja_geometry_21_vertex_arrays, NULL, NULL, short_deck_2p_ginja_geometry_21_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_21 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_21.inc"
+    short_deck_2p_ginja_geometry_object_21_fields_0(&short_deck_2p_ginja_geometry_21_model, NULL, &short_deck_2p_ginja_geometry_object_20)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_22_vertex_arrays_positions[8] = {
+ASSET_short_deck_2p_ginja_geometry_22_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_22_vertex_arrays_colors_01[8] = {
+ASSET_short_deck_2p_ginja_geometry_22_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_22_vertex_arrays_uvs_02[8] = {
+ASSET_short_deck_2p_ginja_geometry_22_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_22_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_22_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_22_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_22_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_22_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_22_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_22_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_22_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_22_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_22_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_22_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_22_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_22_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_22_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_22_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_22_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_22_model.inc"
+    short_deck_2p_ginja_geometry_22_model_fields_0(short_deck_2p_ginja_geometry_22_vertex_arrays, NULL, short_deck_2p_ginja_geometry_22_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_22 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_22.inc"
+    short_deck_2p_ginja_geometry_object_22_fields_0(&short_deck_2p_ginja_geometry_22_model, NULL, &short_deck_2p_ginja_geometry_object_21)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_23_vertex_arrays_positions[121] = {
+ASSET_short_deck_2p_ginja_geometry_23_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_23_vertex_arrays_colors_01[121] = {
+ASSET_short_deck_2p_ginja_geometry_23_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_23_vertex_arrays_uvs_02[151] = {
+ASSET_short_deck_2p_ginja_geometry_23_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_23_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_23_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_23_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_23_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_23_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_23_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_23_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_23_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_23_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_23_opaque_mesh_sets_display_list[608] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_23_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_23_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_23_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_23_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_23_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_23_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_23_model.inc"
+    short_deck_2p_ginja_geometry_23_model_fields_0(short_deck_2p_ginja_geometry_23_vertex_arrays, NULL, short_deck_2p_ginja_geometry_23_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_23 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_23.inc"
+    short_deck_2p_ginja_geometry_object_23_fields_0(&short_deck_2p_ginja_geometry_23_model, NULL, &short_deck_2p_ginja_geometry_object_22)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_24_vertex_arrays_positions[43] = {
+ASSET_short_deck_2p_ginja_geometry_24_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_24_vertex_arrays_colors_01[43] = {
+ASSET_short_deck_2p_ginja_geometry_24_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_24_vertex_arrays_uvs_02[81] = {
+ASSET_short_deck_2p_ginja_geometry_24_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_24_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_24_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_24_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_24_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_24_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_24_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_24_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_24_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_24_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_24_opaque_mesh_sets_display_list[320] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_24_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_24_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_24_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_24_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_24_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_24_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_24_model.inc"
+    short_deck_2p_ginja_geometry_24_model_fields_0(short_deck_2p_ginja_geometry_24_vertex_arrays, NULL, short_deck_2p_ginja_geometry_24_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_24 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_24.inc"
+    short_deck_2p_ginja_geometry_object_24_fields_0(&short_deck_2p_ginja_geometry_24_model, NULL, &short_deck_2p_ginja_geometry_object_23)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_25_vertex_arrays_positions[6] = {
+ASSET_short_deck_2p_ginja_geometry_25_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_25_vertex_arrays_colors_01[6] = {
+ASSET_short_deck_2p_ginja_geometry_25_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_25_vertex_arrays_uvs_02[6] = {
+ASSET_short_deck_2p_ginja_geometry_25_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_25_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_25_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_25_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_25_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_25_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_25_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_25_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_25_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_25_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_25_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_25_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_25_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_25_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_25_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_25_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_25_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_25_model.inc"
+    short_deck_2p_ginja_geometry_25_model_fields_0(short_deck_2p_ginja_geometry_25_vertex_arrays, NULL, short_deck_2p_ginja_geometry_25_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_25 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_25.inc"
+    short_deck_2p_ginja_geometry_object_25_fields_0(&short_deck_2p_ginja_geometry_25_model, NULL, &short_deck_2p_ginja_geometry_object_24)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_26_vertex_arrays_positions[16] = {
+ASSET_short_deck_2p_ginja_geometry_26_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_26_vertex_arrays_colors_01[16] = {
+ASSET_short_deck_2p_ginja_geometry_26_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_26_vertex_arrays_uvs_02[16] = {
+ASSET_short_deck_2p_ginja_geometry_26_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_26_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_26_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_26_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_26_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_26_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_26_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_26_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_26_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_26_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_26_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_26_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_26_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_26_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_26_transparent_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_26_transparent_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_26_transparent_mesh_sets_fields_0(short_deck_2p_ginja_geometry_26_transparent_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_26_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_26_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_26_model.inc"
+    short_deck_2p_ginja_geometry_26_model_fields_0(short_deck_2p_ginja_geometry_26_vertex_arrays, NULL, NULL, short_deck_2p_ginja_geometry_26_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_26 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_26.inc"
+    short_deck_2p_ginja_geometry_object_26_fields_0(&short_deck_2p_ginja_geometry_26_model, NULL, &short_deck_2p_ginja_geometry_object_25)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_27_vertex_arrays_positions[8] = {
+ASSET_short_deck_2p_ginja_geometry_27_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_27_vertex_arrays_colors_01[8] = {
+ASSET_short_deck_2p_ginja_geometry_27_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_27_vertex_arrays_uvs_02[8] = {
+ASSET_short_deck_2p_ginja_geometry_27_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_27_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_27_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_27_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_27_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_27_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_27_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_27_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_27_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_27_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_27_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_27_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_27_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_27_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_27_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_27_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_27_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_27_model.inc"
+    short_deck_2p_ginja_geometry_27_model_fields_0(short_deck_2p_ginja_geometry_27_vertex_arrays, NULL, short_deck_2p_ginja_geometry_27_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_27 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_27.inc"
+    short_deck_2p_ginja_geometry_object_27_fields_0(&short_deck_2p_ginja_geometry_27_model, NULL, &short_deck_2p_ginja_geometry_object_26)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_28_vertex_arrays_positions[20] = {
+ASSET_short_deck_2p_ginja_geometry_28_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_28_vertex_arrays_colors_01[20] = {
+ASSET_short_deck_2p_ginja_geometry_28_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_28_vertex_arrays_uvs_02[28] = {
+ASSET_short_deck_2p_ginja_geometry_28_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_28_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_28_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_28_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_28_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_28_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_28_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_28_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_28_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_28_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_28_opaque_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_28_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_28_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_28_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_28_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_28_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_28_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_28_model.inc"
+    short_deck_2p_ginja_geometry_28_model_fields_0(short_deck_2p_ginja_geometry_28_vertex_arrays, NULL, short_deck_2p_ginja_geometry_28_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_28 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_28.inc"
+    short_deck_2p_ginja_geometry_object_28_fields_0(&short_deck_2p_ginja_geometry_28_model, NULL, &short_deck_2p_ginja_geometry_object_27)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_29_vertex_arrays_positions[92] = {
+ASSET_short_deck_2p_ginja_geometry_29_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_29_vertex_arrays_colors_01[92] = {
+ASSET_short_deck_2p_ginja_geometry_29_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_29_vertex_arrays_uvs_02[131] = {
+ASSET_short_deck_2p_ginja_geometry_29_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_29_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_29_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_29_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_29_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_29_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_29_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_29_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_29_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_29_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_29_opaque_mesh_sets_display_list[512] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_29_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_29_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_29_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_29_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_29_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_29_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_29_model.inc"
+    short_deck_2p_ginja_geometry_29_model_fields_0(short_deck_2p_ginja_geometry_29_vertex_arrays, NULL, short_deck_2p_ginja_geometry_29_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_29 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_29.inc"
+    short_deck_2p_ginja_geometry_object_29_fields_0(&short_deck_2p_ginja_geometry_29_model, NULL, &short_deck_2p_ginja_geometry_object_28)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_30_vertex_arrays_positions[17] = {
+ASSET_short_deck_2p_ginja_geometry_30_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_30_vertex_arrays_colors_01[17] = {
+ASSET_short_deck_2p_ginja_geometry_30_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_30_vertex_arrays_uvs_02[22] = {
+ASSET_short_deck_2p_ginja_geometry_30_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_30_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_30_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_30_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_30_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_30_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_30_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_30_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_30_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_30_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_30_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_30_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_30_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_30_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_30_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_30_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_30_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_30_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_30_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_30_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_30_model.inc"
+    short_deck_2p_ginja_geometry_30_model_fields_0(short_deck_2p_ginja_geometry_30_vertex_arrays, NULL, short_deck_2p_ginja_geometry_30_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_30 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_30.inc"
+    short_deck_2p_ginja_geometry_object_30_fields_0(&short_deck_2p_ginja_geometry_30_model, NULL, &short_deck_2p_ginja_geometry_object_29)
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_31_vertex_arrays_positions[140] = {
+ASSET_short_deck_2p_ginja_geometry_31_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_ginja_geometry_31_vertex_arrays_colors_01[140] = {
+ASSET_short_deck_2p_ginja_geometry_31_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_31_vertex_arrays_uvs_02[240] = {
+ASSET_short_deck_2p_ginja_geometry_31_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_ginja_geometry_31_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_31_vertex_arrays.inc"
+    { short_deck_2p_ginja_geometry_31_vertex_arrays_fields_0(short_deck_2p_ginja_geometry_31_vertex_arrays_positions) },
+    { short_deck_2p_ginja_geometry_31_vertex_arrays_fields_1(short_deck_2p_ginja_geometry_31_vertex_arrays_colors_01) },
+    { short_deck_2p_ginja_geometry_31_vertex_arrays_fields_2(short_deck_2p_ginja_geometry_31_vertex_arrays_uvs_02) },
+    { short_deck_2p_ginja_geometry_31_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_ginja_geometry_31_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_ginja_geometry_31_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_ginja_geometry_31_opaque_mesh_sets_display_list[896] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_ginja_geometry_31_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_ginja_geometry_31_opaque_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_31_opaque_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_31_opaque_mesh_sets_fields_0(short_deck_2p_ginja_geometry_31_opaque_mesh_sets_mesh_materials, short_deck_2p_ginja_geometry_31_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_ginja_geometry_31_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_31_model.inc"
+    short_deck_2p_ginja_geometry_31_model_fields_0(short_deck_2p_ginja_geometry_31_vertex_arrays, NULL, short_deck_2p_ginja_geometry_31_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_ginja_geometry_object_31 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_31.inc"
+    short_deck_2p_ginja_geometry_object_31_fields_0(&short_deck_2p_ginja_geometry_31_model, &short_deck_2p_ginja_geometry_object_30, NULL)
+};
+
+NJS_MATERIAL short_deck_2p_ginja_geometry_32_materials[4] = {
+ASSET_short_deck_2p_ginja_geometry_32_materials
+};
+
+Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_01[52] = {
+ASSET_lbl_51_data_126BC
+};
+
+Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_02[18] = {
+ASSET_lbl_51_data_12724
+};
+
+Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_03[68] = {
+ASSET_lbl_51_data_12748
+};
+
+Sint16 short_deck_2p_ginja_geometry_32_model_face_indices_04[18] = {
+ASSET_lbl_51_data_127D0
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_uvs_31[42] = {
+ASSET_short_deck_2p_ginja_geometry_uvs_31
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_uvs_32[14] = {
+ASSET_short_deck_2p_ginja_geometry_uvs_32
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_uvs_33[53] = {
+ASSET_short_deck_2p_ginja_geometry_uvs_33
+};
+
+NJS_TEX short_deck_2p_ginja_geometry_uvs_34[14] = {
+ASSET_short_deck_2p_ginja_geometry_uvs_34
+};
+
+NJS_MESHSET_GC24 short_deck_2p_ginja_geometry_32_model_mesh_sets[4] = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_32_model_mesh_sets.inc"
+    { short_deck_2p_ginja_geometry_32_model_mesh_sets_fields_0(short_deck_2p_ginja_geometry_32_model_face_indices_01, NULL, NULL, NULL, short_deck_2p_ginja_geometry_uvs_31) },
+    { short_deck_2p_ginja_geometry_32_model_mesh_sets_fields_1(short_deck_2p_ginja_geometry_32_model_face_indices_02, NULL, NULL, NULL, short_deck_2p_ginja_geometry_uvs_32) },
+    { short_deck_2p_ginja_geometry_32_model_mesh_sets_fields_2(short_deck_2p_ginja_geometry_32_model_face_indices_03, NULL, NULL, NULL, short_deck_2p_ginja_geometry_uvs_33) },
+    { short_deck_2p_ginja_geometry_32_model_mesh_sets_fields_3(short_deck_2p_ginja_geometry_32_model_face_indices_04, NULL, NULL, NULL, short_deck_2p_ginja_geometry_uvs_34) },
+};
+
+NJS_POINT3 short_deck_2p_ginja_geometry_32_positions[75] = {
+ASSET_short_deck_2p_ginja_geometry_32_positions
+};
+
+NJS_VECTOR short_deck_2p_ginja_geometry_32_normals[75] = {
+ASSET_short_deck_2p_ginja_geometry_32_normals
+};
+
+NJS_MODEL short_deck_2p_ginja_geometry_32_model = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_32_model.inc"
+    short_deck_2p_ginja_geometry_32_model_fields_0(short_deck_2p_ginja_geometry_32_positions, short_deck_2p_ginja_geometry_32_normals, (NJS_MESHSET*)&short_deck_2p_ginja_geometry_32_model_mesh_sets, short_deck_2p_ginja_geometry_32_materials)
+};
+
+NJS_OBJECT short_deck_2p_ginja_geometry_object_32 = {
+#include "assets/stg51D/short_deck_2p_ginja_geometry_object_32.inc"
+    short_deck_2p_ginja_geometry_object_32_fields_0(&short_deck_2p_ginja_geometry_32_model, NULL, NULL)
+};
+
+#include "assets/stg51D/ginja_geometry_collision.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+#define CONTACT_DEBRIS_TEXTURE void
+#include "common/stage_contact_object.h"
+#undef CONTACT_DEBRIS_TEXTURE
+
+
+
+
+
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_18;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_31;
+extern NJS_OBJECT short_deck_2p_ginja_geometry_object_32;
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_01;
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_02;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_06;
+extern GJS_OBJECT short_deck_2p_ginja_geometry_object_13;
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_03;
+extern NJS_TEXLIST short_deck_2p_ginja_geometry_texture_list_04;
+
+NJS_TEXLIST *short_deck_2p_pulsing_prop_a_geometry_texture_list_table[5] = {
+#include "assets/stg51D/short_deck_2p_pulsing_prop_a_geometry_texture_list_table.inc"
+    short_deck_2p_pulsing_prop_a_geometry_texture_list_table_fields_0(&short_deck_2p_ginja_geometry_texture_list_01, &short_deck_2p_ginja_geometry_texture_list_02, &short_deck_2p_ginja_geometry_texture_list_03, &short_deck_2p_ginja_geometry_texture_list_04),
+};
+
+CCL_INFO short_deck_2p_pulsing_prop_a_geometry_collision_shapes_01 = {
+ASSET_short_deck_2p_pulsing_prop_a_geometry_collision_shapes_01
+};
+
+CCL_INFO short_deck_2p_pulsing_prop_a_geometry_collision_shapes_02 = {
+ASSET_short_deck_2p_pulsing_prop_a_geometry_collision_shapes_02
+};
+
+StageContactDescriptor short_deck_2p_pulsing_prop_a_geometry_stage_contact_descriptor_values[3] = {
+    { 0, 0.0f, &short_deck_2p_ginja_geometry_texture_list_01, &short_deck_2p_ginja_geometry_object_06, &short_deck_2p_ginja_geometry_texture_list_01,
+      &short_deck_2p_ginja_geometry_object_06, &short_deck_2p_pulsing_prop_a_geometry_collision_shapes_01, 1, NULL, NULL, NULL },
+    { 1, 300.0f, &short_deck_2p_ginja_geometry_texture_list_04, &short_deck_2p_ginja_geometry_object_31, &short_deck_2p_ginja_geometry_texture_list_03,
+      &short_deck_2p_ginja_geometry_object_18, &short_deck_2p_pulsing_prop_a_geometry_collision_shapes_02, 1, &short_deck_2p_ginja_geometry_object_32, NULL, NULL },
+    { 0, 0.0f, &short_deck_2p_ginja_geometry_texture_list_02, &short_deck_2p_ginja_geometry_object_13, &short_deck_2p_ginja_geometry_texture_list_02,
+      &short_deck_2p_ginja_geometry_object_13, &short_deck_2p_pulsing_prop_a_geometry_collision_shapes_01, 1, NULL, NULL, NULL },
+};

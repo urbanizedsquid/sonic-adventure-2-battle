@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_hint_box_overlay_models_model_01_polygon_commands!.data:0x8e13c",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_cannons_core_eggman_hint_box_overlay_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_hint_box_textures_vertex_commands!.data:0x8e69c",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_cannons_core_eggman_hint_box_textures_vertex_commands"
+    }
+  ]
+}

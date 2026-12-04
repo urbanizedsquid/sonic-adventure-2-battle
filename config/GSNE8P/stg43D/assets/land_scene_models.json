@@ -1,0 +1,3044 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_01!.data:0x91c",
+      "format": "asset:NJS_MATERIAL:2",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_01_mesh_sets_polygon_indices!.data:0x944",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_01_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_01!.data:0xa44",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_02!.data:0xdbc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_02_mesh_sets_polygon_indices!.data:0xdd0",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_02!.data:0xe78",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_03!.data:0x1040",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_03_mesh_sets_polygon_indices!.data:0x1054",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_03_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_03!.data:0x1124",
+      "format": "asset:NJS_POINT3:45",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_03"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_04!.data:0x13a0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_04"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_04_mesh_sets_polygon_indices!.data:0x13b4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_04_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_04!.data:0x1440",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_04"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_05!.data:0x1620",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_05"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_05_mesh_sets_polygon_indices!.data:0x1634",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_05_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_05!.data:0x1708",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_05"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_06!.data:0x1a08",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_06"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_06_mesh_sets_polygon_indices!.data:0x1a1c",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_06_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_06!.data:0x1ae0",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_06"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_07!.data:0x1d50",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_07"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_07_mesh_sets_polygon_indices!.data:0x1d64",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_07_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_07!.data:0x1e38",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_07"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_08!.data:0x2138",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_08"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_08_model_mesh_sets_polygon_indices!.data:0x214c",
+      "format": "asset:Sint16:82",
+      "name": "ASSET_cosmic_wall_land_scene_models_08_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_08!.data:0x2208",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_08"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_09!.data:0x24a8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_09"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_08_mesh_sets_polygon_indices!.data:0x24bc",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_08_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_09!.data:0x25cc",
+      "format": "asset:NJS_POINT3:70",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_09"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_10!.data:0x2974",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_10"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_10_model_mesh_sets_polygon_indices!.data:0x2988",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_10_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_10!.data:0x29cc",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_10"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_11!.data:0x2ae0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_11"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_09_mesh_sets_polygon_indices!.data:0x2af4",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_09_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_11!.data:0x2b38",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_11"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_12!.data:0x2c4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_12"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_12_model_mesh_sets_polygon_indices!.data:0x2c60",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_cosmic_wall_land_scene_models_12_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_12!.data:0x2d20",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_12"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_13!.data:0x2f90",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_13"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_10_mesh_sets_polygon_indices!.data:0x2fa4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_10_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_13!.data:0x2ff0",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_13"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_14!.data:0x3128",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_14"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_11_mesh_sets_polygon_indices!.data:0x313c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_11_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_14!.data:0x3188",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_14"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_15!.data:0x32c0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_15"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_15_model_mesh_sets_polygon_indices!.data:0x32d4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_cosmic_wall_land_scene_models_15_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_15!.data:0x3348",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_15"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_16!.data:0x3534",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_16"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_12_mesh_sets_polygon_indices!.data:0x3548",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_12_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_16!.data:0x35bc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_16"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_17!.data:0x373c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_17"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_13_mesh_sets_polygon_indices!.data:0x3750",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_13_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_17!.data:0x3790",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_17"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_18!.data:0x3880",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_18"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_14_mesh_sets_polygon_indices!.data:0x3894",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_14_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_18!.data:0x38f4",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_18"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_19!.data:0x3a44",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_19"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_15_mesh_sets_polygon_indices!.data:0x3a58",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_15_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_19!.data:0x3ad8",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_19"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_20!.data:0x3ca0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_20"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_16_mesh_sets_polygon_indices!.data:0x3cb4",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_16_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_20!.data:0x3d18",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_20"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_21!.data:0x3e80",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_21"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_17_mesh_sets_polygon_indices!.data:0x3e94",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_17_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_21!.data:0x3edc",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_21"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_22!.data:0x3ff0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_22"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_18_mesh_sets_polygon_indices!.data:0x4004",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_18_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_22!.data:0x4038",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_22"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_23!.data:0x4128",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_23"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_19_mesh_sets_polygon_indices!.data:0x413c",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_19_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_23!.data:0x419c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_23"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_24!.data:0x431c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_24"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_24_model_mesh_sets_polygon_indices!.data:0x4330",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_cosmic_wall_land_scene_models_24_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_24!.data:0x4364",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_24"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_25!.data:0x4430",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_25"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_25_model_mesh_sets_polygon_indices!.data:0x4444",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_cosmic_wall_land_scene_models_25_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_25!.data:0x4544",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_25"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_26!.data:0x48bc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_26"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_26_model_mesh_sets_polygon_indices!.data:0x48d0",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_cosmic_wall_land_scene_models_26_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_26!.data:0x4aa8",
+      "format": "asset:NJS_POINT3:117",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_26"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_27!.data:0x5084",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_27"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_27_model_mesh_sets_polygon_indices!.data:0x5098",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_cosmic_wall_land_scene_models_27_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_27!.data:0x513c",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_27"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_28!.data:0x52f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_28"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_28_model_mesh_sets_polygon_indices!.data:0x530c",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_cosmic_wall_land_scene_models_28_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_28!.data:0x53b0",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_28"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_29!.data:0x556c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_29"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_20_mesh_sets_polygon_indices!.data:0x5580",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_20_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_29!.data:0x55d4",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_29"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_30!.data:0x5724",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_30"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_30_model_mesh_sets_polygon_indices!.data:0x5738",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_cosmic_wall_land_scene_models_30_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_30!.data:0x576c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_30"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_31!.data:0x5838",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_31"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_21_mesh_sets_polygon_indices!.data:0x584c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_21_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_31!.data:0x58a0",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_31"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_32!.data:0x59d8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_32"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_22_mesh_sets_polygon_indices!.data:0x59ec",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_22_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_32!.data:0x5a30",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_32"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_33!.data:0x5af0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_33"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_23_mesh_sets_polygon_indices!.data:0x5b04",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_23_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_33!.data:0x5b3c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_33"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_34!.data:0x5c20",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_34"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_34_model_mesh_sets_polygon_indices!.data:0x5c34",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cosmic_wall_land_scene_models_34_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_34!.data:0x5c6c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_34"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_35!.data:0x5d50",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_35"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_model_24_mesh_sets_polygon_indices!.data:0x5d64",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_cosmic_wall_land_scene_models_model_24_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_35!.data:0x5de8",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_35"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_36!.data:0x5f68",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_36"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_36_model_mesh_sets_polygon_indices!.data:0x5f7c",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_cosmic_wall_land_scene_models_36_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_36!.data:0x5fb0",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_36"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ninja_materials_37!.data:0x607c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ninja_materials_37"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_37_model_mesh_sets_polygon_indices!.data:0x6090",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_37_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_37!.data:0x60bc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_37"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_38!.data:0x617c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_38"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_01!.data:0x6410",
+      "format": "asset:Uint32:55",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_01"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_01!.data:0x64ec",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_01"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_01!.data:0x66ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_02!.data:0x673c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_03!.data:0x6744",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_04!.data:0x674c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_04"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_01!.data:0x6760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_01"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_02!.data:0x67c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_02"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_03!.data:0x6800",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_03"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_04!.data:0x6880",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_04"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_05!.data:0x68e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_05"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_06!.data:0x6960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_06"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_39!.data:0x6a5c",
+      "format": "asset:NJS_POINT3:112",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_39"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_02!.data:0x6f9c",
+      "format": "asset:Uint32:112",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_02"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_02!.data:0x715c",
+      "format": "asset:NJS_TEX:156",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_02"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_05!.data:0x740c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_05"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_06!.data:0x745c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_06"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_07!.data:0x7464",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_07"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_08!.data:0x746c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_08"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_09!.data:0x7474",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_09"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_10!.data:0x747c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_10"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_11!.data:0x7484",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_11"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_12!.data:0x748c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_12"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_13!.data:0x7494",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_13"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_07!.data:0x74a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_07"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_08!.data:0x74e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_08"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_09!.data:0x7520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_09"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_10!.data:0x7560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_10"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_11!.data:0x75a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_11"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_12!.data:0x7680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_12"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_13!.data:0x76c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_13"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_14!.data:0x7720",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_14"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_15!.data:0x7760",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_15"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_40!.data:0x788c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_40"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_03!.data:0x78ec",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_03"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_03!.data:0x790c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_03"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_14!.data:0x796c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_14"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_15!.data:0x79bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_15"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_16!.data:0x79e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_16"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_17!.data:0x7a00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_17"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_41!.data:0x7a9c",
+      "format": "asset:NJS_POINT3:69",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_41"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_04!.data:0x7dd8",
+      "format": "asset:Uint32:69",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_04"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_04!.data:0x7eec",
+      "format": "asset:NJS_TEX:77",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_04"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_16!.data:0x8060",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_16"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_17!.data:0x80b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_17"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_18!.data:0x80b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_18"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_18!.data:0x80c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_18"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_19!.data:0x8180",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_19"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_20!.data:0x8240",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_20"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_42!.data:0x82ec",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_42"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_05!.data:0x83c4",
+      "format": "asset:Uint32:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_05"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_05!.data:0x840c",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_05"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_19!.data:0x84e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_19"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_21!.data:0x8540",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_21"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_22!.data:0x8560",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_22"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_43!.data:0x867c",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_43"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_06!.data:0x89d0",
+      "format": "asset:Uint32:71",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_06"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_06!.data:0x8aec",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_06"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_20!.data:0x8ca4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_20"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_21!.data:0x8cf4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_21"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_22!.data:0x8d04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_22"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_23!.data:0x8d0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_23"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_24!.data:0x8d14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_24"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_25!.data:0x8d1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_25"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_23!.data:0x8d40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_23"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_24!.data:0x8d80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_24"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_25!.data:0x8dc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_25"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_26!.data:0x8e20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_26"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_27!.data:0x8e60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_27"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_28!.data:0x8ec0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_28"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_44!.data:0x8fbc",
+      "format": "asset:NJS_POINT3:150",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_44"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_07!.data:0x96c4",
+      "format": "asset:Uint32:150",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_07"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_07!.data:0x991c",
+      "format": "asset:NJS_TEX:188",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_07"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_26!.data:0x9c4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_26"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_27!.data:0x9c9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_27"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_28!.data:0x9ca4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_28"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_29!.data:0x9cac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_29"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_30!.data:0x9cb4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_30"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_29!.data:0x9cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_29"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_30!.data:0x9d00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_30"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_31!.data:0x9d20",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_31"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_32!.data:0x9f20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_32"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_33!.data:0x9fa0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_33"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_34!.data:0xa040",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_34"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_45!.data:0xa13c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_45"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_08!.data:0xa184",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_08"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_08!.data:0xa19c",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_08"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_31!.data:0xa1f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_31"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_35!.data:0xa260",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_35"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_46!.data:0xa2ec",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_46"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_09!.data:0xa4b4",
+      "format": "asset:Uint32:38",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_09"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_09!.data:0xa54c",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_09"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_32!.data:0xa63c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_32"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_33!.data:0xa68c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_33"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_34!.data:0xa694",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_34"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_35!.data:0xa69c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_35"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_36!.data:0xa6a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_36"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_36!.data:0xa6c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_36"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_37!.data:0xa6e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_37"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_38!.data:0xa700",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_38"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_39!.data:0xa720",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_39"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_40!.data:0xa780",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_40"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_47!.data:0xa84c",
+      "format": "asset:NJS_POINT3:75",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_47"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_10!.data:0xabd0",
+      "format": "asset:Uint32:75",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_10"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_10!.data:0xacfc",
+      "format": "asset:NJS_TEX:77",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_10"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_37!.data:0xae70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_37"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_38!.data:0xaec0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_38"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_39!.data:0xaec8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_39"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_41!.data:0xaee0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_41"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_42!.data:0xafa0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_42"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_43!.data:0xb060",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_43"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_48!.data:0xb10c",
+      "format": "asset:NJS_POINT3:69",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_48"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_11!.data:0xb448",
+      "format": "asset:Uint32:69",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_11"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_11!.data:0xb55c",
+      "format": "asset:NJS_TEX:102",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_11"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_40!.data:0xb734",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_40"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_41!.data:0xb784",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_41"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_42!.data:0xb78c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_42"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_43!.data:0xb794",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_43"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_44!.data:0xb79c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_44"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_45!.data:0xb7a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_45"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_46!.data:0xb7ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_46"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_47!.data:0xb7b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_47"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_48!.data:0xb7bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_48"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_49!.data:0xb7c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_49"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_44!.data:0xb7e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_44"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_45!.data:0xb820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_45"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_46!.data:0xb860",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_46"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_47!.data:0xb8a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_47"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_48!.data:0xb8c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_48"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_49!.data:0xb920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_49"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_50!.data:0xb960",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_50"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_51!.data:0xb9c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_51"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_52!.data:0xba00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_52"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_53!.data:0xba20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_53"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_49!.data:0xbb5c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_49"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_12!.data:0xbbec",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_12"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_12!.data:0xbc1c",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_12"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_50!.data:0xbccc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_50"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_54!.data:0xbd20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_54"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_50!.data:0xbe0c",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_50"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_13!.data:0xc178",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_13"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_13!.data:0xc29c",
+      "format": "asset:NJS_TEX:110",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_13"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_51!.data:0xc494",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_51"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_52!.data:0xc4e4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_52"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_53!.data:0xc4f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_53"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_54!.data:0xc4fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_54"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_55!.data:0xc504",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_55"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_56!.data:0xc50c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_56"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_55!.data:0xc520",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_55"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_56!.data:0xc540",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_56"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_57!.data:0xc600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_57"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_58!.data:0xc620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_58"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_59!.data:0xc680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_59"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_60!.data:0xc6c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_60"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_61!.data:0xc700",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_61"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_51!.data:0xc7ec",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_51"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_14!.data:0xcb58",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_14"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_14!.data:0xcc7c",
+      "format": "asset:NJS_TEX:106",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_14"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_57!.data:0xce64",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_57"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_58!.data:0xceb4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_58"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_59!.data:0xcec4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_59"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_60!.data:0xcecc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_60"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_61!.data:0xced4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_61"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_62!.data:0xcedc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_62"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_63!.data:0xcee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_63"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_64!.data:0xceec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_64"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_65!.data:0xcef4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_65"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_66!.data:0xcefc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_66"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_62!.data:0xcf20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_62"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_63!.data:0xcf40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_63"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_64!.data:0xcf60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_64"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_65!.data:0xcfa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_65"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_66!.data:0xcfe0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_66"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_67!.data:0xd040",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_67"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_68!.data:0xd060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_68"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_69!.data:0xd0a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_69"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_70!.data:0xd0e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_70"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_71!.data:0xd120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_71"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_72!.data:0xd140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_72"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_73!.data:0xd180",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_73"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_52!.data:0xd2bc",
+      "format": "asset:NJS_POINT3:67",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_52"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_15!.data:0xd5e0",
+      "format": "asset:Uint32:67",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_15"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_15!.data:0xd6ec",
+      "format": "asset:NJS_TEX:102",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_15"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_67!.data:0xd8c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_67"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_68!.data:0xd914",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_68"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_69!.data:0xd91c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_69"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_70!.data:0xd924",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_70"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_71!.data:0xd92c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_71"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_72!.data:0xd934",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_72"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_73!.data:0xd93c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_73"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_74!.data:0xd944",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_74"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_75!.data:0xd94c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_75"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_76!.data:0xd954",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_76"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_74!.data:0xd960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_74"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_75!.data:0xd9a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_75"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_76!.data:0xda00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_76"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_77!.data:0xda40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_77"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_78!.data:0xda60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_78"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_79!.data:0xda80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_79"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_80!.data:0xdac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_80"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_81!.data:0xdae0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_81"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_82!.data:0xdb60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_82"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_83!.data:0xdb80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_83"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_53!.data:0xdc9c",
+      "format": "asset:NJS_POINT3:144",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_53"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_16!.data:0xe35c",
+      "format": "asset:Uint32:144",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_16"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_16!.data:0xe59c",
+      "format": "asset:NJS_TEX:250",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_16"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_77!.data:0xe9c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_77"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_78!.data:0xea14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_78"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_79!.data:0xea1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_79"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_80!.data:0xea24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_80"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_81!.data:0xea2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_81"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_82!.data:0xea34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_82"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_83!.data:0xea3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_83"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_84!.data:0xea60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_84"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_85!.data:0xeb00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_85"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_86!.data:0xeb40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_86"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_87!.data:0xebe0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_87"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_88!.data:0xecc0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_88"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_89!.data:0xede0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_89"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_90!.data:0xee20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_90"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_91!.data:0xef00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_91"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_54!.data:0xf01c",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_54"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_17!.data:0xf1b4",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_17"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_17!.data:0xf23c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_17"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_84!.data:0xf324",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_84"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_85!.data:0xf374",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_85"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_86!.data:0xf37c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_86"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_87!.data:0xf384",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_87"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_88!.data:0xf38c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_88"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_92!.data:0xf3a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_92"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_93!.data:0xf3e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_93"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_94!.data:0xf400",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_94"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_95!.data:0xf420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_95"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_96!.data:0xf460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_96"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_55!.data:0xf54c",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_55"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_18!.data:0xf864",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_18"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_18!.data:0xf96c",
+      "format": "asset:NJS_TEX:70",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_18"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_89!.data:0xfac4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_89"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_90!.data:0xfb14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_90"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_97!.data:0xfb20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_97"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_98!.data:0xfb60",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_98"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_56!.data:0xfcbc",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_56"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_19!.data:0xfeb4",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_19"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_19!.data:0xff5c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_19"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_91!.data:0x10044",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_91"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_99!.data:0x100a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_99"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_57!.data:0x101ac",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_57"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_20!.data:0x1029c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_20"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_20!.data:0x102ec",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_20"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_92!.data:0x1037c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_92"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_100!.data:0x103e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_100"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_58!.data:0x104ac",
+      "format": "asset:NJS_POINT3:50",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_58"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_21!.data:0x10704",
+      "format": "asset:Uint32:50",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_21"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_21!.data:0x107cc",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_21"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_93!.data:0x108d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_93"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_101!.data:0x10940",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_101"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_59!.data:0x10a6c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_59"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_22!.data:0x10b44",
+      "format": "asset:Uint32:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_22"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_22!.data:0x10b8c",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_22"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_94!.data:0x10c14",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_94"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_102!.data:0x10c80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_102"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_60!.data:0x10d4c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_60"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_23!.data:0x10dc4",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_23"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_23!.data:0x10dec",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_23"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_95!.data:0x10e5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_95"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_96!.data:0x10eac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_96"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_97!.data:0x10eb4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_97"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_103!.data:0x10ec0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_103"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_104!.data:0x10ee0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_104"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_105!.data:0x10f00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_105"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_61!.data:0x10fac",
+      "format": "asset:NJS_POINT3:49",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_61"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_24!.data:0x111f8",
+      "format": "asset:Uint32:49",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_24"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_24!.data:0x112bc",
+      "format": "asset:NJS_TEX:84",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_24"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_98!.data:0x1144c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_98"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_99!.data:0x1149c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_99"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_100!.data:0x114a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_100"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_101!.data:0x114ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_101"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_102!.data:0x114b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_102"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_103!.data:0x114bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_103"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_106!.data:0x114e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_106"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_107!.data:0x11540",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_107"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_108!.data:0x115a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_108"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_109!.data:0x115e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_109"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_110!.data:0x11620",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_110"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_111!.data:0x11660",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_111"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_62!.data:0x1175c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_62"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_25!.data:0x117bc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_25"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_25!.data:0x117dc",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_25"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_104!.data:0x1184c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_104"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_105!.data:0x1189c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_105"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_112!.data:0x118c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_112"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_113!.data:0x11900",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_113"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_63!.data:0x1199c",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_63"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_26!.data:0x11bdc",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_26"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_26!.data:0x11c9c",
+      "format": "asset:NJS_TEX:82",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_26"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_106!.data:0x11e24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_106"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_107!.data:0x11e74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_107"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_108!.data:0x11e7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_108"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_109!.data:0x11e84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_109"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_110!.data:0x11e8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_110"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_111!.data:0x11e94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_111"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_114!.data:0x11ea0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_114"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_115!.data:0x11ee0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_115"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_116!.data:0x11f20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_116"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_117!.data:0x11f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_117"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_118!.data:0x11fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_118"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_119!.data:0x12000",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_119"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_64!.data:0x1211c",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_64"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_27!.data:0x124e8",
+      "format": "asset:Uint32:81",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_27"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_27!.data:0x1262c",
+      "format": "asset:NJS_TEX:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_27"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_112!.data:0x1286c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_112"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_113!.data:0x128bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_113"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_114!.data:0x128c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_114"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_115!.data:0x128cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_115"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_116!.data:0x128d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_116"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_120!.data:0x128e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_120"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_121!.data:0x12980",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_121"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_122!.data:0x129e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_122"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_123!.data:0x12a40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_123"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_124!.data:0x12ac0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_124"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_65!.data:0x12bec",
+      "format": "asset:NJS_POINT3:105",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_65"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_28!.data:0x130d8",
+      "format": "asset:Uint32:105",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_28"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_28!.data:0x1327c",
+      "format": "asset:NJS_TEX:144",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_28"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_117!.data:0x134fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_117"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_118!.data:0x1354c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_118"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_119!.data:0x13554",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_119"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_120!.data:0x1355c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_120"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_121!.data:0x13564",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_121"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_122!.data:0x1356c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_122"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_125!.data:0x13580",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_125"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_126!.data:0x13660",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_126"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_127!.data:0x136a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_127"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_128!.data:0x136e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_128"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_129!.data:0x13740",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_129"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_130!.data:0x13780",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_130"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_66!.data:0x138dc",
+      "format": "asset:NJS_POINT3:107",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_66"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_29!.data:0x13de0",
+      "format": "asset:Uint32:107",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_29"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_29!.data:0x13f8c",
+      "format": "asset:NJS_TEX:144",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_29"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_123!.data:0x1420c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_123"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_124!.data:0x1425c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_124"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_125!.data:0x14264",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_125"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_126!.data:0x1426c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_126"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_127!.data:0x14274",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_127"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_128!.data:0x1427c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_128"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_129!.data:0x14284",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_129"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_131!.data:0x142a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_131"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_132!.data:0x14340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_132"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_133!.data:0x143a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_133"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_134!.data:0x143e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_134"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_135!.data:0x14420",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_135"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_136!.data:0x14480",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_136"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_137!.data:0x14520",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_137"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_67!.data:0x1464c",
+      "format": "asset:NJS_POINT3:104",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_67"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_30!.data:0x14b2c",
+      "format": "asset:Uint32:104",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_30"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_30!.data:0x14ccc",
+      "format": "asset:NJS_TEX:144",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_30"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_130!.data:0x14f4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_130"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_131!.data:0x14f9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_131"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_132!.data:0x14fa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_132"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_133!.data:0x14fac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_133"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_134!.data:0x14fb4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_134"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_135!.data:0x14fbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_135"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_136!.data:0x14fc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_136"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_138!.data:0x14fe0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_138"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_139!.data:0x15080",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_139"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_140!.data:0x150e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_140"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_141!.data:0x15120",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_141"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_142!.data:0x15160",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_142"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_143!.data:0x151c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_143"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_144!.data:0x15260",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_144"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_68!.data:0x1538c",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_68"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_31!.data:0x15440",
+      "format": "asset:Uint32:15",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_31"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_31!.data:0x1547c",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_31"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_137!.data:0x15504",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_137"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_138!.data:0x15554",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_138"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_139!.data:0x1555c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_139"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_145!.data:0x15580",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_145"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_146!.data:0x155a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_146"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_147!.data:0x155c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_147"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_69!.data:0x1566c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_69"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_32!.data:0x156e4",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_32"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_32!.data:0x1570c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_32"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_140!.data:0x1577c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_140"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_141!.data:0x157cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_141"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_142!.data:0x157d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_142"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_148!.data:0x157e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_148"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_149!.data:0x15800",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_149"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_150!.data:0x15820",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_150"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_70!.data:0x158cc",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_70"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_33!.data:0x159d4",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_33"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_33!.data:0x15a2c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_33"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_143!.data:0x15ac4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_143"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_151!.data:0x15b20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_151"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_71!.data:0x15bec",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_71"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_34!.data:0x15d3c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_34"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_34!.data:0x15dac",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_34"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_144!.data:0x15e5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_144"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_152!.data:0x15ec0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_152"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_72!.data:0x15f8c",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_72"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_35!.data:0x1619c",
+      "format": "asset:Uint32:44",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_35"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_35!.data:0x1624c",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_35"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_145!.data:0x1633c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_145"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_153!.data:0x163a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_153"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_73!.data:0x164ac",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_73"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_36!.data:0x166a4",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_36"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_36!.data:0x1674c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_36"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_146!.data:0x16834",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_146"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_154!.data:0x168a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_154"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_74!.data:0x169ac",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_74"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_37!.data:0x16b44",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_37"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_37!.data:0x16bcc",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_37"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_147!.data:0x16c94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_147"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_155!.data:0x16d00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_155"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_75!.data:0x16dec",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_75"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_38!.data:0x16e7c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_38"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_148!.data:0x16edc",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_148"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_156!.data:0x16f20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_156"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_76!.data:0x16fcc",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_76"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_39!.data:0x1714c",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_39"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_38!.data:0x171cc",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_38"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_149!.data:0x17294",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_149"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_157!.data:0x17300",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_157"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_77!.data:0x173ec",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_77"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_40!.data:0x17464",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_40"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_39!.data:0x1748c",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_39"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_150!.data:0x174f4",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_150"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_151!.data:0x1752c",
+      "format": "asset:GJS_MATERIAL:6",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_151"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_152!.data:0x1755c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_152"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_158!.data:0x17580",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_158"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_159!.data:0x175a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_159"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_160!.data:0x175c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_160"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_78!.data:0x1766c",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_78"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_41!.data:0x17750",
+      "format": "asset:Uint32:19",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_41"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_40!.data:0x1779c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_40"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_153!.data:0x17834",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_153"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_154!.data:0x17884",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_154"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_155!.data:0x1788c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_155"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_161!.data:0x178a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_161"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_162!.data:0x178c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_162"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_163!.data:0x178e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_163"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_79!.data:0x179ac",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_79"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_42!.data:0x17cac",
+      "format": "asset:Uint32:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_42"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_41!.data:0x17dac",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_41"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_156!.data:0x17f6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_156"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_157!.data:0x17fbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_157"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_158!.data:0x17fc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_158"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_164!.data:0x17fe0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_164"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_165!.data:0x18080",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_165"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_166!.data:0x18120",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_166"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_80!.data:0x1824c",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_80"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_43!.data:0x1854c",
+      "format": "asset:Uint32:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_43"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_42!.data:0x1864c",
+      "format": "asset:NJS_TEX:88",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_42"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_159!.data:0x187ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_159"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_160!.data:0x1883c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_160"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_161!.data:0x18844",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_161"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_167!.data:0x18860",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_167"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_168!.data:0x18900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_168"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_169!.data:0x18960",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_169"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_81!.data:0x18a8c",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_81"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_44!.data:0x18d8c",
+      "format": "asset:Uint32:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_44"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_43!.data:0x18e8c",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_43"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_162!.data:0x1904c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_162"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_163!.data:0x1909c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_163"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_164!.data:0x190a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_164"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_170!.data:0x190c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_170"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_171!.data:0x19160",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_171"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_172!.data:0x19200",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_172"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_82!.data:0x1932c",
+      "format": "asset:NJS_POINT3:79",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_82"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_45!.data:0x196e0",
+      "format": "asset:Uint32:79",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_45"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_44!.data:0x1981c",
+      "format": "asset:NJS_TEX:122",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_44"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_165!.data:0x19a44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_165"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_166!.data:0x19a94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_166"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_167!.data:0x19a9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_167"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_168!.data:0x19aa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_168"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_169!.data:0x19aac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_169"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_170!.data:0x19ab4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_170"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_173!.data:0x19ac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_173"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_174!.data:0x19b00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_174"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_175!.data:0x19b40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_175"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_176!.data:0x19ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_176"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_177!.data:0x19be0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_177"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_178!.data:0x19ce0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_178"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_points_83!.data:0x19dbc",
+      "format": "asset:NJS_POINT3:78",
+      "name": "ASSET_cosmic_wall_land_scene_models_points_83"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_unsigned_words_46!.data:0x1a164",
+      "format": "asset:Uint32:78",
+      "name": "ASSET_cosmic_wall_land_scene_models_unsigned_words_46"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_texcoords_45!.data:0x1a29c",
+      "format": "asset:NJS_TEX:108",
+      "name": "ASSET_cosmic_wall_land_scene_models_texcoords_45"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_171!.data:0x1a48c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_171"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_172!.data:0x1a4dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_172"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_173!.data:0x1a4e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_173"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_174!.data:0x1a4ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_174"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_175!.data:0x1a4f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_175"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_ginja_materials_176!.data:0x1a4fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_land_scene_models_ginja_materials_176"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_179!.data:0x1a520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_179"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_180!.data:0x1a560",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_180"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_181!.data:0x1a5e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_181"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_182!.data:0x1a600",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_182"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_183!.data:0x1a680",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_183"
+    },
+    {
+      "symbol": "cosmic_wall_land_scene_models_byte_stream_184!.data:0x1a700",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_land_scene_models_byte_stream_184"
+    }
+  ]
+}

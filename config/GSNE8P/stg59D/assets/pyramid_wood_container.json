@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_scene_sound_entry_se_tbl_values!.rodata:0x440",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:11",
+      "name": "ASSET_death_chamber_2p_scene_sound_entry_se_tbl_values"
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "members": [
+    {
+      "symbol": "GoalRingRoundModel_polygon_commands!.data:0x2d110",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_GoalRingRoundModel_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goal_ring_emblem_model_a_polygon_stream!.data:0x2e100",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_lbl_53_data_2E100"
+    },
+    {
+      "symbol": "cosmic_wall_2p_goal_ring_emblem_model_b_polygon_stream!.data:0x2e248",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_lbl_53_data_2E248"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_02!.data:0x2e6d8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_04!.data:0x2ec3c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_06!.data:0x2f144",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_07!.data:0x2f234",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_11!.data:0x305d8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_11"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_13!.data:0x30b3c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_13"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_15!.data:0x31044",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_15"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_16!.data:0x31134",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_16"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_01!.data:0x2e3f4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_03!.data:0x2e984",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_05!.data:0x2ee60",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_08!.data:0x2f324",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_09!.data:0x2f9d8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_09"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_10!.data:0x302f4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_10"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_12!.data:0x30884",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_12"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_14!.data:0x30d60",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_14"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_17!.data:0x31224",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_17"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_polygons_18!.data:0x318d8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_polygons_18"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_02_01!.data:0x2e150",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_02_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_03_01!.data:0x2e298",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_03_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_06!.data:0x2f178",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_07!.data:0x2f268",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_15!.data:0x31078",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_15"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_16!.data:0x31168",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_16"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_01!.data:0x2fdf0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_02!.data:0x2fe10",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_03!.data:0x2feb0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_04!.data:0x2ff50",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_05!.data:0x2fff0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_06!.data:0x30090",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_07!.data:0x30130",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_08!.data:0x30150",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_09!.data:0x30170",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_09"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_10!.data:0x31e10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_10"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_11!.data:0x31e30",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_11"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_12!.data:0x31f70",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_12"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_13!.data:0x320b0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_13"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_14!.data:0x321f0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_14"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_15!.data:0x32330",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_15"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_16!.data:0x32470",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_16"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_17!.data:0x325b0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_17"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_angle_keys_18!.data:0x326f0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_angle_keys_18"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vector_keys_01!.data:0x2fdd0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vector_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vector_keys_02!.data:0x31cd0",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vector_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_01_01!.data:0x2d3e0",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_01_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_01_02!.data:0x2e4fc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_01_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_02_02!.data:0x2e7d8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_02_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_03_02!.data:0x2ea90",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_03_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_04!.data:0x2ecfc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_05!.data:0x2ef68",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_08!.data:0x2f5d4",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_09!.data:0x2fb4c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_09"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_10!.data:0x303fc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_10"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_11!.data:0x306d8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_11"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_12!.data:0x30990",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_12"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_13!.data:0x30bfc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_13"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_14!.data:0x30e68",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_14"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_17!.data:0x314d4",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_17"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_scene_models_vertices_18!.data:0x31a4c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cosmic_wall_2p_sikake_scene_models_vertices_18"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_object_meshes_chunk_object_model_polygon_list!.data:0x25f6c",
+      "format": "asset:Sint16:520",
+      "name": "ASSET_sonic_shadow_object_meshes_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "sonic_shadow_ring_and_object_models_vertex_list!.data:0x2637c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_sonic_shadow_ring_and_object_models_vertex_list"
+    }
+  ]
+}

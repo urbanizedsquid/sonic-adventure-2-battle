@@ -1,0 +1,214 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_1_model_polygons!.data:0x115f40",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_1_model_vertices!.data:0x115fa4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_2_model_polygons!.data:0x116120",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_2_model_vertices!.data:0x116184",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_3_model_polygons!.data:0x116300",
+      "format": "asset:Sint16:502",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_3_model_vertices!.data:0x1166ec",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_4_model_polygons!.data:0x116ca4",
+      "format": "asset:Sint16:1176",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_4_model_vertices!.data:0x1175d4",
+      "format": "asset:CnkNormalStream140",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_5_model_polygons!.data:0x1183ec",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_5_model_vertices!.data:0x118480",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_6_model_polygons!.data:0x118644",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_6_model_vertices!.data:0x1186d8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_7_model_polygons!.data:0x11889c",
+      "format": "asset:Sint16:904",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_7_model_vertices!.data:0x118fac",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_8_model_polygons!.data:0x119950",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_8_model_vertices!.data:0x1199f0",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_9_model_polygons!.data:0x119bb4",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_9_model_vertices!.data:0x119c54",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_10_model_polygons!.data:0x119e18",
+      "format": "asset:Sint16:874",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_10_model_vertices!.data:0x11a4ec",
+      "format": "asset:CnkNormalStream101",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_11_model_polygons!.data:0x11aec0",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_11_model_vertices!.data:0x11af58",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_12_model_polygons!.data:0x11b11c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_12_model_vertices!.data:0x11b1b4",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_model_13_polygons!.data:0x11b378",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_model_13_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_model_13_vertices!.data:0x11ba68",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_model_13_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_13_model_polygons!.data:0x11c40c",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_13_model_vertices!.data:0x11c4a0",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_14_model_polygons!.data:0x11c664",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_14_model_vertices!.data:0x11c6f8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_model_16_polygons!.data:0x11c8bc",
+      "format": "asset:Sint16:882",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_model_16_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_model_16_vertices!.data:0x11cfa0",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_model_16_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_15_model_polygons!.data:0x11d944",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_15_model_vertices!.data:0x11d9d8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_16_model_polygons!.data:0x11db9c",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_object_16_model_vertices!.data:0x11dc30",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_model_19_polygons!.data:0x11ddf4",
+      "format": "asset:Sint16:896",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_model_19_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_chunk_model_19_vertices!.data:0x11e4f4",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_pyramid_cave_ghost_models_chunk_model_19_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_angle_keys_1!.data:0x11ee98",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_ghost_models_angle_keys_1"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_angle_keys_2!.data:0x11eeb8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_ghost_models_angle_keys_2"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_angle_keys_3!.data:0x11ef14",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_ghost_models_angle_keys_3"
+    },
+    {
+      "symbol": "pyramid_cave_ghost_models_angle_keys_4!.data:0x11ef34",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_ghost_models_angle_keys_4"
+    }
+  ]
+}

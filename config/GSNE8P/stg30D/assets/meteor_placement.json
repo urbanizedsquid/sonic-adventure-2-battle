@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "FinalRushSphereRadius35CollisionCollisionShapes!.data:0x8ff98",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_FinalRushSphereRadius35CollisionCollisionShapes"
+    },
+    {
+      "symbol": "FinalRushSphereRadius35CollisionFloatValue_01!.data:0x8ffc8",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushSphereRadius35CollisionFloatValue_01"
+    },
+    {
+      "symbol": "FinalRushSphereRadius35CollisionFloatValue_02!.data:0x8ffcc",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushSphereRadius35CollisionFloatValue_02"
+    },
+    {
+      "symbol": "FinalRushSphereRadius35CollisionFloatValue_03!.data:0x8ffd0",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushSphereRadius35CollisionFloatValue_03"
+    },
+    {
+      "symbol": "FinalRushSphereRadius35CollisionFloatValue_04!.data:0x8ffd4",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushSphereRadius35CollisionFloatValue_04"
+    },
+    {
+      "symbol": "FinalRushSphereRadius35CollisionUnsignedWord_01!.data:0x8ffd8",
+      "format": "asset:u32",
+      "name": "ASSET_FinalRushSphereRadius35CollisionUnsignedWord_01"
+    },
+    {
+      "symbol": "FinalRushSphereRadius35CollisionUnsignedWord_02!.data:0x8ffdc",
+      "format": "asset:u32",
+      "name": "ASSET_FinalRushSphereRadius35CollisionUnsignedWord_02"
+    }
+  ]
+}

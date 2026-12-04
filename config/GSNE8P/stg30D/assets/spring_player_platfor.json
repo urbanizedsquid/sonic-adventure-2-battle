@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_0!.data:0x1067c8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_0"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_1!.data:0x1067cc",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_1"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_4!.data:0x1067d0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_4"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_5!.data:0x1067d4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_5"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_7!.data:0x1067d8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_7"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_6!.data:0x1067dc",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_6"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_8!.data:0x1067e0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_8"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_12!.data:0x1067e4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_12"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_15!.data:0x1067e8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_15"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_16!.data:0x1067ec",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_16"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_14!.data:0x1067f0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_14"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_13!.data:0x1067f4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_13"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_materials_01!.data:0x1060ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_spring_player_platform_models_materials_01"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_materials_02!.data:0x10613c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_spring_player_platform_models_materials_02"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_materials_03!.data:0x106144",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_spring_player_platform_models_materials_03"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_materials_04!.data:0x10614c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_spring_player_platform_models_materials_04"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_positions!.data:0x1054ac",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_final_rush_spring_player_platform_models_positions"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_uvs!.data:0x105cbc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_final_rush_spring_player_platform_models_uvs"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_vectors!.data:0x1058b4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_final_rush_spring_player_platform_models_vectors"
+    }
+  ]
+}

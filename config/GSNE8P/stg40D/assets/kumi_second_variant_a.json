@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_kumi_second_variant_angle_keys!.data:0xfb244",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_final_chase_kumi_second_variant_angle_keys"
+    },
+    {
+      "symbol": "final_chase_kumi_second_variant_vector_keys!.data:0xfb274",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_final_chase_kumi_second_variant_vector_keys"
+    },
+    {
+      "symbol": "final_chase_kumi_second_variant_polygons_02!.data:0xfa7c4",
+      "format": "asset:Sint16:598",
+      "name": "ASSET_final_chase_kumi_second_variant_polygons_02"
+    },
+    {
+      "symbol": "final_chase_kumi_second_variant_vertices_01!.data:0xfa528",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_final_chase_kumi_second_variant_vertices_01"
+    },
+    {
+      "symbol": "final_chase_kumi_second_variant_vertices_02!.data:0xfac70",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_final_chase_kumi_second_variant_vertices_02"
+    }
+  ]
+}

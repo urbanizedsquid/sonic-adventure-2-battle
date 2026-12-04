@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_15_model_polygons!.data:0x92930",
+      "format": "asset:Sint16:502",
+      "name": "ASSET_boss_last1_scene_15_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_scene_16_vertices!.data:0x92d1c",
+      "format": "asset:CnkDiffuseStream87",
+      "name": "ASSET_boss_last1_scene_16_vertices"
+    }
+  ]
+}

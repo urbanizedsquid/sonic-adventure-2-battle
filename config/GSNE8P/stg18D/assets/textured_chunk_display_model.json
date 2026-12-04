@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_textured_chunk_display_model_chunk_model_vertex_list!.data:0x11a84c",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_dry_lagoon_textured_chunk_display_model_chunk_model_vertex_list"
+    },
+    {
+      "symbol": "dry_lagoon_textured_chunk_display_model_chunk_model_polygon_list!.data:0x11a78c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_dry_lagoon_textured_chunk_display_model_chunk_model_polygon_list"
+    }
+  ]
+}

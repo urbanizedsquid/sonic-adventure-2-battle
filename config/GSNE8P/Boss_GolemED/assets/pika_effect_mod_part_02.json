@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_pika_effect_model_vertex_commands!.data:0x115a20",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_egg_golem_eggman_pika_effect_model_vertex_commands"
+    },
+    {
+      "symbol": "egg_golem_eggman_pika_effect_model_signed_halfwords_2!.data:0x1160ac",
+      "format": "asset:Sint16:342",
+      "name": "ASSET_egg_golem_eggman_pika_effect_model_signed_halfwords_2"
+    }
+  ]
+}

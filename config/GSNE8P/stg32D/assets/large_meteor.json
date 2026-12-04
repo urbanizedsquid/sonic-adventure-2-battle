@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdLargeMeteorCollisionShapes!.data:0x43830",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_MeteorHerdLargeMeteorCollisionShapes"
+    },
+    {
+      "symbol": "MeteorHerdLargeMeteorUnsignedWord_01!.data:0x43860",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdLargeMeteorUnsignedWord_01"
+    },
+    {
+      "symbol": "MeteorHerdLargeMeteorUnsignedWord_02!.data:0x43864",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdLargeMeteorUnsignedWord_02"
+    },
+    {
+      "symbol": "MeteorHerdLargeMeteorFloatValues!.data:0x43868",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdLargeMeteorFloatValues"
+    }
+  ]
+}

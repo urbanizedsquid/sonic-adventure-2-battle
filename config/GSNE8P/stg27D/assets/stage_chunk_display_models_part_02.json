@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_stage_chunk_display_models_signed_halfwords!.data:0xaee10",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_shared_stage_chunk_display_models_signed_halfwords"
+    },
+    {
+      "symbol": "shared_stage_chunk_display_models_vertex_commands!.data:0xaeeb8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_shared_stage_chunk_display_models_vertex_commands"
+    }
+  ]
+}

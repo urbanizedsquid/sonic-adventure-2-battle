@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_collision_shape_collision_shapes!.data:0x63bc0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_white_jungle_collision_shape_collision_shapes"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_object_1_model_vertex_arrays_1_components!.data:0x63c60",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_white_jungle_collision_shape_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_object_1_model_vertex_arrays_2_components!.data:0x63d14",
+      "format": "asset:Uint32:15",
+      "name": "ASSET_white_jungle_collision_shape_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_object_1_model_vertex_arrays_3_components!.data:0x63d50",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_white_jungle_collision_shape_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_meshes_1_1_materials!.data:0x63df8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_collision_shape_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_meshes_1_1_display_list!.data:0x63e60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_collision_shape_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_object_2_model_vertex_arrays_1_components!.data:0x63f2c",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_white_jungle_collision_shape_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_object_2_model_vertex_arrays_2_components!.data:0x6413c",
+      "format": "asset:Uint32:44",
+      "name": "ASSET_white_jungle_collision_shape_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_object_2_model_vertex_arrays_3_components!.data:0x641ec",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_white_jungle_collision_shape_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_meshes_2_1_materials!.data:0x64334",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_collision_shape_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "white_jungle_collision_shape_geometry_meshes_2_1_display_list!.data:0x643a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_white_jungle_collision_shape_geometry_meshes_2_1_display_list"
+    }
+  ]
+}

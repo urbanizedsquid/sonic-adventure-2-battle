@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_ring_seed_color_pointer!.data:0x9b300",
+      "format": "asset:u32:2",
+      "name": "ASSET_egg_quarters_ring_seed_color_pointer"
+    }
+  ]
+}

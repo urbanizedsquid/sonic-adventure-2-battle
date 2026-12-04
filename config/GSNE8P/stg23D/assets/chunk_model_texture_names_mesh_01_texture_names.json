@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_chunk_model_chunk_model_vertex_list!.data:0x1603d4",
+      "format": "asset:Fields_R_u32_u16_u16_A46_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_chunk_model_texture_names_mesh_01_chunk_model_vertex_list"
+    },
+    {
+      "symbol": "hidden_base_chunk_model_chunk_model_polygon_list!.data:0x1601dc",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_chunk_model_texture_names_mesh_01_chunk_model_polygon_list"
+    }
+  ]
+}

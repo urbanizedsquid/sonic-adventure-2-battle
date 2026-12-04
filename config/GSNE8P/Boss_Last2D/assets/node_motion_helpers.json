@@ -1,0 +1,264 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2NodeEffectsCollisionShapes!.rodata:0x2a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_BossLast2NodeEffectsCollisionShapes"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsDoubleConstant!.rodata:0x380",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_BossLast2NodeEffectsDoubleConstant"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_01!.rodata:0x30c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_01"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_02!.rodata:0x310",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_02"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_03!.rodata:0x314",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_03"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_04!.rodata:0x318",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_04"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_05!.rodata:0x31c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_05"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_06!.rodata:0x320",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_06"
+    },
+    {
+      "symbol": "finalhazardWeakPointControlAngleBase!.rodata:0x324",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointControlAngleBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointPulseAmplitudeBase!.rodata:0x328",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointPulseAmplitudeBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointPulseAmplitudeVariation!.rodata:0x32c",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointPulseAmplitudeVariation"
+    },
+    {
+      "symbol": "finalhazardWeakPointYawStepBase!.rodata:0x330",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointYawStepBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointYawStepRandomRange!.rodata:0x334",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointYawStepRandomRange"
+    },
+    {
+      "symbol": "finalhazardWeakPointPitchStepBase!.rodata:0x338",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointPitchStepBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointPitchStepRandomRange!.rodata:0x33c",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointPitchStepRandomRange"
+    },
+    {
+      "symbol": "finalhazardWeakPointRollStepBase!.rodata:0x340",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointRollStepBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointRollStepRandomRange!.rodata:0x344",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointRollStepRandomRange"
+    },
+    {
+      "symbol": "finalhazardWeakPointHorizontalScaleAmplitude!.rodata:0x348",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointHorizontalScaleAmplitude"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_17!.rodata:0x34c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_17"
+    },
+    {
+      "symbol": "finalhazardWeakPointRetractedLevel!.rodata:0x350",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointRetractedLevel"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamageLevelAmplitude!.rodata:0x354",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamageLevelAmplitude"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamageYawStepBase!.rodata:0x358",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamageYawStepBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamageYawStepRange!.rodata:0x35c",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamageYawStepRange"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamagePitchStepBase!.rodata:0x360",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamagePitchStepBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamagePitchStepRange!.rodata:0x364",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamagePitchStepRange"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamageRollStepBase!.rodata:0x368",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamageRollStepBase"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamageRollStepRange!.rodata:0x36c",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamageRollStepRange"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamageShrinkStepY!.rodata:0x370",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamageShrinkStepY"
+    },
+    {
+      "symbol": "finalhazardWeakPointDamageExitLevel!.rodata:0x374",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointDamageExitLevel"
+    },
+    {
+      "symbol": "finalhazardWeakPointCollisionRange!.rodata:0x378",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardWeakPointCollisionRange"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_29!.rodata:0x388",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_29"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_30!.rodata:0x38c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_30"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_31!.rodata:0x3a8",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_31"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatConstant_32!.rodata:0x3c4",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeEffectsFloatConstant_32"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsTextureAnimation!.data:0x36d78",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_BossLast2NodeEffectsTextureAnimation"
+    },
+    {
+      "symbol": "boss_last2_bl2_weak_ptcl_exec_name!.data:0x36dac",
+      "format": "asset:u8:16",
+      "name": "ASSET_boss_last2_bl2_weak_ptcl_exec_name"
+    },
+    {
+      "symbol": "BossLast2NodeMotionHelpersDoubleConstant!.rodata:0x290",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_BossLast2NodeMotionHelpersDoubleConstant"
+    },
+    {
+      "symbol": "BossLast2NodeMotionHelpersFloatConstant_01!.rodata:0x288",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeMotionHelpersFloatConstant_01"
+    },
+    {
+      "symbol": "BossLast2NodeMotionHelpersFloatConstant_02!.rodata:0x298",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeMotionHelpersFloatConstant_02"
+    },
+    {
+      "symbol": "BossLast2NodeMotionHelpersFloatConstant_03!.rodata:0x29c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2NodeMotionHelpersFloatConstant_03"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsByteValues!.data:0x36d2c",
+      "format": "asset:u8:16",
+      "name": "ASSET_BossLast2NodeEffectsByteValues"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatValues_01!.data:0x36d3c",
+      "format": "asset:f32:3",
+      "name": "ASSET_BossLast2NodeEffectsFloatValues_01"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsFloatValues_02!.data:0x36d48",
+      "format": "asset:f32:12",
+      "name": "ASSET_BossLast2NodeEffectsFloatValues_02"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsPositions_01!.rodata:0x2f0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_BossLast2NodeEffectsPositions_01"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsPositions_02!.rodata:0x390",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_BossLast2NodeEffectsPositions_02"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsPositions_03!.rodata:0x3ac",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_BossLast2NodeEffectsPositions_03"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsVectors_01!.rodata:0x2fc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2NodeEffectsVectors_01"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsVectors_02!.rodata:0x39c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2NodeEffectsVectors_02"
+    },
+    {
+      "symbol": "BossLast2NodeEffectsVectors_03!.rodata:0x3b8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2NodeEffectsVectors_03"
+    },
+    {
+      "symbol": "BossLast2NodeMotionHelpersFloatValues!.rodata:0x2a0",
+      "format": "asset:f32:2",
+      "name": "ASSET_BossLast2NodeMotionHelpersFloatValues"
+    },
+    {
+      "symbol": "boss_last2_node_effects_polygons!.data:0x35f70",
+      "format": "asset:Sint16:515",
+      "name": "ASSET_boss_last2_node_effects_polygons"
+    },
+    {
+      "symbol": "boss_last2_node_effects_vertices!.data:0x36378",
+      "format": "asset:CnkNormalStream81",
+      "name": "ASSET_boss_last2_node_effects_vertices"
+    }
+  ]
+}

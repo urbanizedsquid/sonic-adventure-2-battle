@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_weighted_chunk_root_chunk_object!.data:0xc3e78",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_green_forest_weighted_chunk_root_chunk_object"
+    },
+    {
+      "symbol": "green_forest_weighted_chunk_root_vertex_list!.data:0xc3eb4",
+      "format": "asset:Fields_R_u32_u16_u16_A1_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u16_u16_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_green_forest_weighted_chunk_root_vertex_list"
+    },
+    {
+      "symbol": "green_forest_weighted_chunk_hierarchy_chunk_object_1_model_polygon_list!.data:0xc3eb0",
+      "format": "asset:s16:2",
+      "name": "ASSET_green_forest_weighted_chunk_hierarchy_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

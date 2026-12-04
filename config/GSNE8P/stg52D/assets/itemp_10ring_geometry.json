@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "downtown_race_proximity_reward_model_polygons!.data:0x18dcd0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_52_data_18DCD0"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_vertex_commands!.data:0x18dd48",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_vertex_commands"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_points_01!.data:0x18dfd8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_points_01"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_vectors_01!.data:0x18e080",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_vectors_01"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_texcoords_01!.data:0x18e128",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_texcoords_01"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_ginja_materials_01!.data:0x18e230",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_ginja_materials_01"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_ginja_materials_02!.data:0x18e280",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_ginja_materials_02"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_byte_stream_01!.data:0x18e2a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_byte_stream_01"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_byte_stream_02!.data:0x18e340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_byte_stream_02"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_points_02!.data:0x18e3c4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_points_02"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_vectors_02!.data:0x18e580",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_vectors_02"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_texcoords_02!.data:0x18e73c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_texcoords_02"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_ginja_materials_03!.data:0x18e8e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_ginja_materials_03"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_ginja_materials_04!.data:0x18e934",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_ginja_materials_04"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_byte_stream_03!.data:0x18e940",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_byte_stream_03"
+    },
+    {
+      "symbol": "short_city_2p_itemp_10ring_geometry_byte_stream_04!.data:0x18ea80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_itemp_10ring_geometry_byte_stream_04"
+    }
+  ]
+}

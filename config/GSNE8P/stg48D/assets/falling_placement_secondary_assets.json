@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "FallingPlacementSecondaryCollision!.data:0x240c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_FallingPlacementSecondaryCollision"
+    },
+    {
+      "symbol": "hidden_base_2p_falling_placement_secondary_opaque_display_list!.data:0x2340",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_hidden_base_2p_falling_placement_secondary_opaque_display_list"
+    },
+    {
+      "symbol": "hidden_base_2p_falling_placement_secondary_opaque_display_list_01!.data:0x2360",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_hidden_base_2p_falling_placement_secondary_opaque_display_list_01"
+    },
+    {
+      "symbol": "hidden_base_2p_falling_placement_secondary_opaque_materials!.data:0x22d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hidden_base_2p_falling_placement_secondary_opaque_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_falling_placement_secondary_opaque_materials_01!.data:0x2320",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_falling_placement_secondary_opaque_materials_01"
+    },
+    {
+      "symbol": "hidden_base_2p_falling_placement_secondary_vertex_normals!.data:0x21e0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_hidden_base_2p_falling_placement_secondary_vertex_normals"
+    },
+    {
+      "symbol": "hidden_base_2p_falling_placement_secondary_vertex_positions!.data:0x2180",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_hidden_base_2p_falling_placement_secondary_vertex_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_falling_placement_secondary_vertex_uvs!.data:0x2240",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_hidden_base_2p_falling_placement_secondary_vertex_uvs"
+    }
+  ]
+}

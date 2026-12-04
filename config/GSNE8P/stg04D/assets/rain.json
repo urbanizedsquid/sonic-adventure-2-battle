@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "RainFallStep!.data:0x74798",
+      "format": "asset:f32",
+      "name": "ASSET_RainFallStep"
+    },
+    {
+      "symbol": "RainLayerFallStep!.data:0x7479c",
+      "format": "asset:f32",
+      "name": "ASSET_RainLayerFallStep"
+    },
+    {
+      "symbol": "RainLineColor!.data:0x747a0",
+      "format": "asset:u32",
+      "name": "ASSET_RainLineColor"
+    }
+  ]
+}

@@ -1,0 +1,161 @@
+#include "assets/stg17D/miu_city_ginja_models.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njtexture.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+extern char mission_street_miu256_ce001_label_1[13];
+extern char mission_street_miu32_ce003_label_1[12];
+extern char mission_street_miu64_ms009_label_1[12];
+extern NJS_TEXNAME mission_street_miu_city_ginja_models_texture_list_names[3];
+extern NJS_TEXLIST mission_street_miu_city_ginja_models_texture_list;
+extern NJS_POINT3 mission_street_miu_city_ginja_models_points_1[41];
+extern Uint32 mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays_2_components[41];
+extern NJS_TEX mission_street_miu_city_ginja_models_textures_1[56];
+extern GJS_ARRAY mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL mission_street_miu_city_ginja_models_geometry_materials_1[10];
+extern Uint8 mission_street_miu_city_ginja_models_geometry_meshes_1_1_display_list[96];
+extern GJS_MESHSET mission_street_miu_city_ginja_models_geometry_meshes_1[1];
+extern GJS_MATERIAL mission_street_miu_city_ginja_models_geometry_materials_2[10];
+extern Uint8 mission_street_miu_city_ginja_models_geometry_meshes_2_1_display_list[96];
+extern Uint8 mission_street_miu_city_ginja_models_geometry_meshes_2_2_display_list[64];
+extern GJS_MESHSET mission_street_miu_city_ginja_models_geometry_meshes_2[2];
+extern GJS_MODEL mission_street_miu_city_ginja_models_geometry_object_1_model;
+extern GJS_OBJECT mission_street_miu_city_ginja_models_geometry_object_1;
+extern NJS_POINT3 mission_street_miu_city_ginja_models_points_2[8];
+extern Uint32 mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays_2_components[8];
+extern NJS_TEX mission_street_miu_city_ginja_models_textures_2[8];
+extern GJS_ARRAY mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL mission_street_miu_city_ginja_models_geometry_materials_3[10];
+extern Uint8 mission_street_miu_city_ginja_models_geometry_meshes_3_1_display_list[64];
+extern GJS_MESHSET mission_street_miu_city_ginja_models_geometry_meshes_3[1];
+extern GJS_MODEL mission_street_miu_city_ginja_models_geometry_object_2_model;
+extern GJS_OBJECT mission_street_miu_city_ginja_models_geometry_object_2;
+
+char mission_street_miu256_ce001_label_1[13] __attribute__((aligned(4))) = "miu256_ce001";
+
+char mission_street_miu32_ce003_label_1[12] __attribute__((aligned(4))) = "miu32_ce003";
+
+char mission_street_miu64_ms009_label_1[12] __attribute__((aligned(4))) = "miu64_ms009";
+
+NJS_TEXNAME mission_street_miu_city_ginja_models_texture_list_names[3] = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_texture_list_names.inc"
+    { mission_street_miu_city_ginja_models_texture_list_names_fields_0(mission_street_miu256_ce001_label_1) },
+    { mission_street_miu_city_ginja_models_texture_list_names_fields_1(mission_street_miu32_ce003_label_1) },
+    { mission_street_miu_city_ginja_models_texture_list_names_fields_2(mission_street_miu64_ms009_label_1) },
+};
+
+NJS_TEXLIST mission_street_miu_city_ginja_models_texture_list = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_texture_list.inc"
+    mission_street_miu_city_ginja_models_texture_list_fields_0(mission_street_miu_city_ginja_models_texture_list_names)
+};
+
+NJS_POINT3 mission_street_miu_city_ginja_models_points_1[41] = {
+ASSET_mission_street_miu_city_ginja_models_points_1
+};
+
+Uint32 mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays_2_components[41] = {
+ASSET_mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_miu_city_ginja_models_textures_1[56] = {
+ASSET_mission_street_miu_city_ginja_models_textures_1
+};
+
+GJS_ARRAY mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street/miu_city_ginja_models_geometry_object_1_model_vertex_arrays.inc"
+    miu_city_ginja_models_geometry_object_1_model_vertex_arrays_fields_0(mission_street_miu_city_ginja_models_points_1, mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays_2_components, mission_street_miu_city_ginja_models_textures_1),
+};
+
+GJS_MATERIAL mission_street_miu_city_ginja_models_geometry_materials_1[10] = {
+ASSET_mission_street_miu_city_ginja_models_geometry_materials_1
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 mission_street_miu_city_ginja_models_geometry_meshes_1_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_miu_city_ginja_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET mission_street_miu_city_ginja_models_geometry_meshes_1[1] = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_geometry_meshes_1.inc"
+    { mission_street_miu_city_ginja_models_geometry_meshes_1_fields_0(mission_street_miu_city_ginja_models_geometry_materials_1, mission_street_miu_city_ginja_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MATERIAL mission_street_miu_city_ginja_models_geometry_materials_2[10] = {
+ASSET_mission_street_miu_city_ginja_models_geometry_materials_2
+};
+
+Uint8 mission_street_miu_city_ginja_models_geometry_meshes_2_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_miu_city_ginja_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 mission_street_miu_city_ginja_models_geometry_meshes_2_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_miu_city_ginja_models_geometry_meshes_2_2_display_list
+};
+
+GJS_MESHSET mission_street_miu_city_ginja_models_geometry_meshes_2[2] = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_geometry_meshes_2.inc"
+    { mission_street_miu_city_ginja_models_geometry_meshes_2_fields_0(mission_street_miu_city_ginja_models_geometry_materials_2, mission_street_miu_city_ginja_models_geometry_meshes_2_1_display_list) },
+    { mission_street_miu_city_ginja_models_geometry_meshes_2_fields_1(NULL, mission_street_miu_city_ginja_models_geometry_meshes_2_2_display_list) },
+};
+
+GJS_MODEL mission_street_miu_city_ginja_models_geometry_object_1_model = {
+#include "assets/stg17D/mission/street_miu_city_ginja_models_geometry_object_1_model.inc"
+    street_miu_city_ginja_models_geometry_object_1_model_fields_0(mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays, mission_street_miu_city_ginja_models_geometry_meshes_1, mission_street_miu_city_ginja_models_geometry_meshes_2)
+};
+
+GJS_OBJECT mission_street_miu_city_ginja_models_geometry_object_1 = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_geometry_object_1.inc"
+    mission_street_miu_city_ginja_models_geometry_object_1_fields_0(&mission_street_miu_city_ginja_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_miu_city_ginja_models_points_2[8] = {
+ASSET_mission_street_miu_city_ginja_models_points_2
+};
+
+Uint32 mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays_2_components[8] = {
+ASSET_mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_miu_city_ginja_models_textures_2[8] = {
+ASSET_mission_street_miu_city_ginja_models_textures_2
+};
+
+GJS_ARRAY mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street/miu_city_ginja_models_geometry_object_2_model_vertex_arrays.inc"
+    miu_city_ginja_models_geometry_object_2_model_vertex_arrays_fields_0(mission_street_miu_city_ginja_models_points_2, mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays_2_components, mission_street_miu_city_ginja_models_textures_2),
+};
+
+GJS_MATERIAL mission_street_miu_city_ginja_models_geometry_materials_3[10] = {
+ASSET_mission_street_miu_city_ginja_models_geometry_materials_3
+};
+
+Uint8 mission_street_miu_city_ginja_models_geometry_meshes_3_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_miu_city_ginja_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET mission_street_miu_city_ginja_models_geometry_meshes_3[1] = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_geometry_meshes_3.inc"
+    { mission_street_miu_city_ginja_models_geometry_meshes_3_fields_0(mission_street_miu_city_ginja_models_geometry_materials_3, mission_street_miu_city_ginja_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL mission_street_miu_city_ginja_models_geometry_object_2_model = {
+#include "assets/stg17D/mission/street_miu_city_ginja_models_geometry_object_2_model.inc"
+    street_miu_city_ginja_models_geometry_object_2_model_fields_0(mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays, mission_street_miu_city_ginja_models_geometry_meshes_3)
+};
+
+GJS_OBJECT mission_street_miu_city_ginja_models_geometry_object_2 = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_geometry_object_2.inc"
+    mission_street_miu_city_ginja_models_geometry_object_2_fields_0(&mission_street_miu_city_ginja_models_geometry_object_2_model, &mission_street_miu_city_ginja_models_geometry_object_1, NULL)
+};
+
+NJS_TEXLIST *mission_street_miu_city_ginja_models_texture_lists[2] = {
+#include "assets/stg17D/mission_street_miu_city_ginja_models_texture_lists.inc"
+    mission_street_miu_city_ginja_models_texture_lists_fields_0(&mission_street_miu_city_ginja_models_texture_list),
+};
+
+CCL_INFO mission_street_miu_city_ginja_models_collision_shapes = {
+ASSET_mission_street_miu_city_ginja_models_collision_shapes
+};

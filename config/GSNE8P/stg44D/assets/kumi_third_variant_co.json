@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_kumi_third_variant_controls_model_polygons!.data:0xe15f0",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_mad_space_kumi_third_variant_controls_model_polygons"
+    },
+    {
+      "symbol": "mad_space_kumi_third_variant_controls_vertices!.data:0xe1740",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_mad_space_kumi_third_variant_controls_vertices"
+    },
+    {
+      "symbol": "mad_space_kumi_third_variant_model_polygons!.data:0xe1934",
+      "format": "asset:Sint16:649",
+      "name": "ASSET_mad_space_kumi_third_variant_model_polygons"
+    }
+  ]
+}

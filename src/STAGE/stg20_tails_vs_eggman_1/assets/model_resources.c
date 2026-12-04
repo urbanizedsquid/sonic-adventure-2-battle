@@ -1,0 +1,2111 @@
+#include "assets/stg20D/model_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char eggman_tails_enemy2_label_2[7];
+extern char eggman_tails_enemy_01_label_2[9];
+extern char eggman_tails_gun01_label_2[6];
+extern char eggman_tails_gun_logo001_label_2[12];
+extern char eggman_tails_gun_num02_label_2[10];
+extern NJS_TEXNAME eggman_tails_model_resources_texture_list_1_names[5];
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_1;
+extern NJS_POINT3 eggman_tails_model_resources_points_1[30];
+extern Uint32 eggman_tails_model_resources_geometry_object_1_model_vertex_arrays_2_components[30];
+extern NJS_TEX eggman_tails_model_resources_textures_1[62];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_1[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_1_1_display_list[256];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_1[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_1_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_1;
+extern NJS_POINT3 eggman_tails_model_resources_points_2[58];
+extern Uint32 eggman_tails_model_resources_geometry_object_2_model_vertex_arrays_2_components[58];
+extern NJS_TEX eggman_tails_model_resources_textures_2[89];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_2[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_3[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_4[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_5[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_2_1_display_list[96];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_2_2_display_list[32];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_2_3_display_list[64];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_2_4_display_list[256];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_2[4];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_2_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_2;
+extern NJS_POINT3 eggman_tails_model_resources_points_3[55];
+extern Uint32 eggman_tails_model_resources_geometry_object_3_model_vertex_arrays_2_components[55];
+extern NJS_TEX eggman_tails_model_resources_textures_3[75];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_3_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_6[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_7[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_8[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_3_1_display_list[96];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_3_2_display_list[128];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_3_3_display_list[128];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_3[3];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_3_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_3;
+extern NJS_POINT3 eggman_tails_model_resources_points_4[89];
+extern Uint32 eggman_tails_model_resources_geometry_object_4_model_vertex_arrays_2_components[89];
+extern NJS_TEX eggman_tails_model_resources_textures_4[156];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_4_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_9[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_10[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_11[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_4_1_display_list[224];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_4_2_display_list[320];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_4_3_display_list[96];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_4[3];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_12[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_13[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_5_1_display_list[32];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_5_2_display_list[32];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_5[2];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_4_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_4;
+extern NJS_POINT3 eggman_tails_model_resources_points_5[38];
+extern Uint32 eggman_tails_model_resources_geometry_object_5_model_vertex_arrays_2_components[38];
+extern NJS_TEX eggman_tails_model_resources_textures_5[62];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_14[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_6_1_display_list[256];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_6[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_5_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_5;
+extern NJS_POINT3 eggman_tails_model_resources_points_6[40];
+extern Uint32 eggman_tails_model_resources_geometry_object_6_model_vertex_arrays_2_components[40];
+extern NJS_TEX eggman_tails_model_resources_textures_6[80];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_6_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_15[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_16[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_7_1_display_list[288];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_7_2_display_list[64];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_7[2];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_6_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_6;
+extern NJS_TEXNAME eggman_tails_model_resources_texture_list_2_names[5];
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_2;
+extern NJS_POINT3 eggman_tails_model_resources_points_7[35];
+extern Uint32 eggman_tails_model_resources_geometry_object_7_model_vertex_arrays_2_components[35];
+extern NJS_TEX eggman_tails_model_resources_textures_7[62];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_7_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_17[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_8_1_display_list[256];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_8[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_7_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_7;
+extern NJS_POINT3 eggman_tails_model_resources_points_8[11];
+extern Uint32 eggman_tails_model_resources_geometry_object_8_model_vertex_arrays_2_components[11];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_8_model_vertex_arrays[3];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_18[7];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_9_1_display_list[64];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_9[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_8_model;
+#include <STAGE/stg20_tails_vs_eggman_1/objects_assets.h>
+extern NJS_POINT3 eggman_tails_model_resources_points_9[74];
+extern Uint32 eggman_tails_model_resources_geometry_object_9_model_vertex_arrays_2_components[74];
+extern NJS_TEX eggman_tails_model_resources_textures_8[93];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_9_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_19[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_20[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_21[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_22[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_10_1_display_list[96];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_10_2_display_list[64];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_10_3_display_list[64];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_10_4_display_list[256];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_10[4];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_9_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_9;
+extern NJS_POINT3 eggman_tails_model_resources_points_10[71];
+extern Uint32 eggman_tails_model_resources_geometry_object_10_model_vertex_arrays_2_components[71];
+extern NJS_TEX eggman_tails_model_resources_textures_9[75];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_10_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_23[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_24[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_25[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_11_1_display_list[96];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_11_2_display_list[128];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_11_3_display_list[160];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_11[3];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_10_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_10;
+extern NJS_POINT3 eggman_tails_model_resources_points_11[108];
+extern Uint32 eggman_tails_model_resources_geometry_object_11_model_vertex_arrays_2_components[108];
+extern NJS_TEX eggman_tails_model_resources_textures_10[158];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_11_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_26[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_27[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_28[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_12_1_display_list[224];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_12_2_display_list[320];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_12_3_display_list[96];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_12[3];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_29[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_30[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_13_1_display_list[32];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_13_2_display_list[32];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_13[2];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_11_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_11;
+extern NJS_POINT3 eggman_tails_model_resources_points_12[35];
+extern Uint32 eggman_tails_model_resources_geometry_object_12_model_vertex_arrays_2_components[35];
+extern NJS_TEX eggman_tails_model_resources_textures_11[62];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_12_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_31[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_14_1_display_list[256];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_14[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_12_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_12;
+extern NJS_POINT3 eggman_tails_model_resources_points_13[52];
+extern Uint32 eggman_tails_model_resources_geometry_object_13_model_vertex_arrays_2_components[52];
+extern NJS_TEX eggman_tails_model_resources_textures_12[82];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_13_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_32[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_33[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_15_1_display_list[288];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_15_2_display_list[64];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_15[2];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_13_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_13;
+extern char eggman_tails_airforce_text_2[9];
+extern char eggman_tails_logo_text_2[5];
+extern char eggman_tails_pr_2kage32_label_3[11];
+extern char eggman_tails_pr_3kage32_label_3[11];
+extern char eggman_tails_pr_kage32_label_6[10];
+extern NJS_TEXNAME eggman_tails_model_resources_texture_list_3_names[8];
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_3;
+extern NJS_POINT3 eggman_tails_model_resources_points_14[6];
+extern Uint32 eggman_tails_model_resources_geometry_object_14_model_vertex_arrays_2_components[6];
+extern NJS_TEX eggman_tails_model_resources_textures_13[6];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_14_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_34[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_16_1_display_list[32];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_16[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_14_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_14;
+extern NJS_POINT3 eggman_tails_model_resources_points_15[16];
+extern Uint32 eggman_tails_model_resources_geometry_object_15_model_vertex_arrays_2_components[16];
+extern NJS_TEX eggman_tails_model_resources_textures_14[16];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_15_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_35[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_17_1_display_list[96];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_17[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_15_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_15;
+extern NJS_POINT3 eggman_tails_model_resources_points_16[44];
+extern Uint32 eggman_tails_model_resources_geometry_object_16_model_vertex_arrays_2_components[44];
+extern NJS_TEX eggman_tails_model_resources_textures_15[55];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_16_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_36[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_37[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_18_1_display_list[32];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_18_2_display_list[224];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_18[2];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_16_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_16;
+extern NJS_POINT3 eggman_tails_model_resources_points_17[30];
+extern Uint32 eggman_tails_model_resources_geometry_object_17_model_vertex_arrays_2_components[30];
+extern NJS_TEX eggman_tails_model_resources_textures_16[46];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_17_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_38[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_39[2];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_40[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_41[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_19_1_display_list[64];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_19_2_display_list[32];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_19_3_display_list[96];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_19_4_display_list[32];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_19[4];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_17_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_17;
+extern NJS_POINT3 eggman_tails_model_resources_points_18[206];
+extern Uint32 eggman_tails_model_resources_geometry_object_18_model_vertex_arrays_2_components[206];
+extern NJS_TEX eggman_tails_model_resources_textures_17[316];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_18_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_42[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_20_1_display_list[1504];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_20_2_display_list[192];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_20[2];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_18_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_18;
+extern NJS_TEXNAME eggman_tails_model_resources_texture_list_4_names[9];
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_4;
+extern NJS_POINT3 eggman_tails_model_resources_points_19[43];
+extern Uint32 eggman_tails_model_resources_geometry_object_19_model_vertex_arrays_2_components[43];
+extern NJS_TEX eggman_tails_model_resources_textures_18[81];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_19_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_43[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_21_1_display_list[320];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_21[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_19_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_19;
+extern NJS_POINT3 eggman_tails_model_resources_points_20[17];
+extern Uint32 eggman_tails_model_resources_geometry_object_20_model_vertex_arrays_2_components[17];
+extern NJS_TEX eggman_tails_model_resources_textures_19[22];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_20_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_44[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_22_1_display_list[96];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_22[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_20_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_20;
+extern NJS_POINT3 eggman_tails_model_resources_points_21[32];
+extern Uint32 eggman_tails_model_resources_geometry_object_21_model_vertex_arrays_2_components[32];
+extern NJS_TEX eggman_tails_model_resources_textures_20[48];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_21_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_45[10];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_46[2];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_47[1];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_48[1];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_23_1_display_list[64];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_23_2_display_list[32];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_23_3_display_list[96];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_23_4_display_list[32];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_23[4];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_21_model;
+
+extern NJS_POINT3 eggman_tails_model_resources_points_22[8];
+extern Uint32 eggman_tails_model_resources_geometry_object_22_model_vertex_arrays_2_components[8];
+extern NJS_TEX eggman_tails_model_resources_textures_21[8];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_22_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_49[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_24_1_display_list[64];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_24[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_22_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_22;
+extern NJS_POINT3 eggman_tails_model_resources_points_23[121];
+extern Uint32 eggman_tails_model_resources_geometry_object_23_model_vertex_arrays_2_components[121];
+extern NJS_TEX eggman_tails_model_resources_textures_22[151];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_23_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_50[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_25_1_display_list[608];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_25[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_23_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_23;
+extern NJS_POINT3 eggman_tails_model_resources_points_24[43];
+extern Uint32 eggman_tails_model_resources_geometry_object_24_model_vertex_arrays_2_components[43];
+extern NJS_TEX eggman_tails_model_resources_textures_23[81];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_24_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_51[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_26_1_display_list[320];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_26[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_24_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_24;
+extern NJS_POINT3 eggman_tails_model_resources_points_25[6];
+extern Uint32 eggman_tails_model_resources_geometry_object_25_model_vertex_arrays_2_components[6];
+extern NJS_TEX eggman_tails_model_resources_textures_24[6];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_25_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_52[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_27_1_display_list[32];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_27[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_25_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_25;
+extern NJS_POINT3 eggman_tails_model_resources_points_26[16];
+extern Uint32 eggman_tails_model_resources_geometry_object_26_model_vertex_arrays_2_components[16];
+extern NJS_TEX eggman_tails_model_resources_textures_25[16];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_26_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_53[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_28_1_display_list[96];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_28[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_26_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_26;
+extern NJS_POINT3 eggman_tails_model_resources_points_27[8];
+extern Uint32 eggman_tails_model_resources_geometry_object_27_model_vertex_arrays_2_components[8];
+extern NJS_TEX eggman_tails_model_resources_textures_26[8];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_27_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_54[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_29_1_display_list[64];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_29[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_27_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_27;
+extern NJS_POINT3 eggman_tails_model_resources_points_28[20];
+extern Uint32 eggman_tails_model_resources_geometry_object_28_model_vertex_arrays_2_components[20];
+extern NJS_TEX eggman_tails_model_resources_textures_27[28];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_28_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_55[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_30_1_display_list[128];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_30[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_28_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_28;
+extern NJS_POINT3 eggman_tails_model_resources_points_29[92];
+extern Uint32 eggman_tails_model_resources_geometry_object_29_model_vertex_arrays_2_components[92];
+extern NJS_TEX eggman_tails_model_resources_textures_28[131];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_29_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_56[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_31_1_display_list[512];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_31[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_29_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_29;
+extern NJS_POINT3 eggman_tails_model_resources_points_30[17];
+extern Uint32 eggman_tails_model_resources_geometry_object_30_model_vertex_arrays_2_components[17];
+extern NJS_TEX eggman_tails_model_resources_textures_29[22];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_30_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_57[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_32_1_display_list[96];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_32[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_30_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_30;
+extern NJS_POINT3 eggman_tails_model_resources_points_31[140];
+extern Uint32 eggman_tails_model_resources_geometry_object_31_model_vertex_arrays_2_components[140];
+extern NJS_TEX eggman_tails_model_resources_textures_30[240];
+extern GJS_ARRAY eggman_tails_model_resources_geometry_object_31_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_model_resources_geometry_materials_58[10];
+extern Uint8 eggman_tails_model_resources_geometry_meshes_33_1_display_list[896];
+extern GJS_MESHSET eggman_tails_model_resources_geometry_meshes_33[1];
+extern GJS_MODEL eggman_tails_model_resources_geometry_object_31_model;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_31;
+extern NJS_MATERIAL eggman_tails_model_resources_materials[4];
+extern Sint16 eggman_tails_model_resources_object_model_meshes_1_indices[52];
+extern Sint16 eggman_tails_model_resources_object_model_meshes_2_indices[18];
+extern Sint16 eggman_tails_model_resources_object_model_meshes_3_indices[68];
+extern Sint16 eggman_tails_model_resources_object_model_meshes_4_indices[18];
+extern NJS_TEX eggman_tails_model_resources_textures_31[42];
+extern NJS_TEX eggman_tails_model_resources_textures_32[14];
+extern NJS_TEX eggman_tails_model_resources_textures_33[53];
+extern NJS_TEX eggman_tails_model_resources_textures_34[14];
+extern NJS_MESHSET_GC24 eggman_tails_model_resources_object_model_meshes[4];
+extern NJS_POINT3 eggman_tails_model_resources_points_32[75];
+extern NJS_VECTOR eggman_tails_model_resources_vectors[75];
+extern NJS_MODEL eggman_tails_model_resources_object_model;
+extern NJS_OBJECT eggman_tails_model_resources_object;
+
+char eggman_tails_enemy2_label_2[7] __attribute__((aligned(4))) = "enemy2";
+
+char eggman_tails_enemy_01_label_2[9] __attribute__((aligned(4))) = "enemy_01";
+
+char eggman_tails_gun01_label_2[6] __attribute__((aligned(4))) = "gun01";
+
+char eggman_tails_gun_logo001_label_2[12] __attribute__((aligned(4))) = "gun_logo001";
+
+char eggman_tails_gun_num02_label_2[10] __attribute__((aligned(4))) = "gun_num02";
+
+NJS_TEXNAME eggman_tails_model_resources_texture_list_1_names[5] = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_1_names.inc"
+    { eggman_tails_model_resources_texture_list_1_names_fields_0(eggman_tails_enemy2_label_2) },
+    { eggman_tails_model_resources_texture_list_1_names_fields_1(eggman_tails_enemy_01_label_2) },
+    { eggman_tails_model_resources_texture_list_1_names_fields_2(eggman_tails_gun01_label_2) },
+    { eggman_tails_model_resources_texture_list_1_names_fields_3(eggman_tails_gun_logo001_label_2) },
+    { eggman_tails_model_resources_texture_list_1_names_fields_4(eggman_tails_gun_num02_label_2) },
+};
+
+NJS_TEXLIST eggman_tails_model_resources_texture_list_1 = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_1.inc"
+    eggman_tails_model_resources_texture_list_1_fields_0(eggman_tails_model_resources_texture_list_1_names)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_1[30] = {
+ASSET_eggman_tails_model_resources_points_1
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_1_model_vertex_arrays_2_components[30] = {
+ASSET_eggman_tails_model_resources_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_1[62] = {
+ASSET_eggman_tails_model_resources_textures_1
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_1_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_1_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_1, eggman_tails_model_resources_geometry_object_1_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_1),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_1[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_1
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_1_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_1[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_1.inc"
+    { eggman_tails_model_resources_geometry_meshes_1_fields_0(eggman_tails_model_resources_geometry_materials_1, eggman_tails_model_resources_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_1_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_1_model.inc"
+    eggman_tails_model_resources_geometry_object_1_model_fields_0(eggman_tails_model_resources_geometry_object_1_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_1 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_1.inc"
+    eggman_tails_model_resources_geometry_object_1_fields_0(&eggman_tails_model_resources_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_2[58] = {
+ASSET_eggman_tails_model_resources_points_2
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_2_model_vertex_arrays_2_components[58] = {
+ASSET_eggman_tails_model_resources_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_2[89] = {
+ASSET_eggman_tails_model_resources_textures_2
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_2_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_2_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_2, eggman_tails_model_resources_geometry_object_2_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_2),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_2[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_2
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_3[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_3
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_4[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_4
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_5[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_5
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_2_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_2_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_2_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_2_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_2_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_2_3_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_2_4_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_2_4_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_2[4] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_2.inc"
+    { eggman_tails_model_resources_geometry_meshes_2_fields_0(eggman_tails_model_resources_geometry_materials_2, eggman_tails_model_resources_geometry_meshes_2_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_2_fields_1(eggman_tails_model_resources_geometry_materials_3, eggman_tails_model_resources_geometry_meshes_2_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_2_fields_2(eggman_tails_model_resources_geometry_materials_4, eggman_tails_model_resources_geometry_meshes_2_3_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_2_fields_3(eggman_tails_model_resources_geometry_materials_5, eggman_tails_model_resources_geometry_meshes_2_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_2_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_2_model.inc"
+    eggman_tails_model_resources_geometry_object_2_model_fields_0(eggman_tails_model_resources_geometry_object_2_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_2 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_2.inc"
+    eggman_tails_model_resources_geometry_object_2_fields_0(&eggman_tails_model_resources_geometry_object_2_model, NULL, &eggman_tails_model_resources_geometry_object_1)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_3[55] = {
+ASSET_eggman_tails_model_resources_points_3
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_3_model_vertex_arrays_2_components[55] = {
+ASSET_eggman_tails_model_resources_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_3[75] = {
+ASSET_eggman_tails_model_resources_textures_3
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_3_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_3_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_3, eggman_tails_model_resources_geometry_object_3_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_3),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_6[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_6
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_7[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_7
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_8[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_8
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_3_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_3_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_3_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_3_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_3_3_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_3[3] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_3.inc"
+    { eggman_tails_model_resources_geometry_meshes_3_fields_0(eggman_tails_model_resources_geometry_materials_6, eggman_tails_model_resources_geometry_meshes_3_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_3_fields_1(eggman_tails_model_resources_geometry_materials_7, eggman_tails_model_resources_geometry_meshes_3_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_3_fields_2(eggman_tails_model_resources_geometry_materials_8, eggman_tails_model_resources_geometry_meshes_3_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_3_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_3_model.inc"
+    eggman_tails_model_resources_geometry_object_3_model_fields_0(eggman_tails_model_resources_geometry_object_3_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_3 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_3.inc"
+    eggman_tails_model_resources_geometry_object_3_fields_0(&eggman_tails_model_resources_geometry_object_3_model, NULL, &eggman_tails_model_resources_geometry_object_2)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_4[89] = {
+ASSET_eggman_tails_model_resources_points_4
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_4_model_vertex_arrays_2_components[89] = {
+ASSET_eggman_tails_model_resources_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_4[156] = {
+ASSET_eggman_tails_model_resources_textures_4
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_4_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_4_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_4, eggman_tails_model_resources_geometry_object_4_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_4),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_9[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_9
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_10[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_10
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_11[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_11
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_4_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_4_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_4_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_4_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_4_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_4_3_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_4[3] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_4.inc"
+    { eggman_tails_model_resources_geometry_meshes_4_fields_0(eggman_tails_model_resources_geometry_materials_9, eggman_tails_model_resources_geometry_meshes_4_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_4_fields_1(eggman_tails_model_resources_geometry_materials_10, eggman_tails_model_resources_geometry_meshes_4_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_4_fields_2(eggman_tails_model_resources_geometry_materials_11, eggman_tails_model_resources_geometry_meshes_4_3_display_list) },
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_12[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_12
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_13[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_13
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_5_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_5_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_5_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_5_2_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_5[2] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_5.inc"
+    { eggman_tails_model_resources_geometry_meshes_5_fields_0(eggman_tails_model_resources_geometry_materials_12, eggman_tails_model_resources_geometry_meshes_5_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_5_fields_1(eggman_tails_model_resources_geometry_materials_13, eggman_tails_model_resources_geometry_meshes_5_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_4_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_4_model.inc"
+    eggman_tails_model_resources_geometry_object_4_model_fields_0(eggman_tails_model_resources_geometry_object_4_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_4, eggman_tails_model_resources_geometry_meshes_5)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_4 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_4.inc"
+    eggman_tails_model_resources_geometry_object_4_fields_0(&eggman_tails_model_resources_geometry_object_4_model, NULL, &eggman_tails_model_resources_geometry_object_3)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_5[38] = {
+ASSET_eggman_tails_model_resources_points_5
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_5_model_vertex_arrays_2_components[38] = {
+ASSET_eggman_tails_model_resources_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_5[62] = {
+ASSET_eggman_tails_model_resources_textures_5
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_5_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_5_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_5, eggman_tails_model_resources_geometry_object_5_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_5),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_14[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_14
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_6_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_6_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_6[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_6.inc"
+    { eggman_tails_model_resources_geometry_meshes_6_fields_0(eggman_tails_model_resources_geometry_materials_14, eggman_tails_model_resources_geometry_meshes_6_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_5_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_5_model.inc"
+    eggman_tails_model_resources_geometry_object_5_model_fields_0(eggman_tails_model_resources_geometry_object_5_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_6, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_5 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_5.inc"
+    eggman_tails_model_resources_geometry_object_5_fields_0(&eggman_tails_model_resources_geometry_object_5_model, NULL, &eggman_tails_model_resources_geometry_object_4)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_6[40] = {
+ASSET_eggman_tails_model_resources_points_6
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_6_model_vertex_arrays_2_components[40] = {
+ASSET_eggman_tails_model_resources_geometry_object_6_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_6[80] = {
+ASSET_eggman_tails_model_resources_textures_6
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_6_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_6_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_6_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_6, eggman_tails_model_resources_geometry_object_6_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_6),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_15[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_15
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_16[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_16
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_7_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_7_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_7_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_7_2_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_7[2] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_7.inc"
+    { eggman_tails_model_resources_geometry_meshes_7_fields_0(eggman_tails_model_resources_geometry_materials_15, eggman_tails_model_resources_geometry_meshes_7_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_7_fields_1(eggman_tails_model_resources_geometry_materials_16, eggman_tails_model_resources_geometry_meshes_7_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_6_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_6_model.inc"
+    eggman_tails_model_resources_geometry_object_6_model_fields_0(eggman_tails_model_resources_geometry_object_6_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_7, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_6 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_6.inc"
+    eggman_tails_model_resources_geometry_object_6_fields_0(&eggman_tails_model_resources_geometry_object_6_model, &eggman_tails_model_resources_geometry_object_5, NULL)
+};
+
+NJS_TEXNAME eggman_tails_model_resources_texture_list_2_names[5] = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_2_names.inc"
+    { eggman_tails_model_resources_texture_list_2_names_fields_0(eggman_tails_enemy2_label_2) },
+    { eggman_tails_model_resources_texture_list_2_names_fields_1(eggman_tails_enemy_01_label_2) },
+    { eggman_tails_model_resources_texture_list_2_names_fields_2(eggman_tails_gun01_label_2) },
+    { eggman_tails_model_resources_texture_list_2_names_fields_3(eggman_tails_gun_logo001_label_2) },
+    { eggman_tails_model_resources_texture_list_2_names_fields_4(eggman_tails_gun_num02_label_2) },
+};
+
+NJS_TEXLIST eggman_tails_model_resources_texture_list_2 = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_2.inc"
+    eggman_tails_model_resources_texture_list_2_fields_0(eggman_tails_model_resources_texture_list_2_names)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_7[35] = {
+ASSET_eggman_tails_model_resources_points_7
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_7_model_vertex_arrays_2_components[35] = {
+ASSET_eggman_tails_model_resources_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_7[62] = {
+ASSET_eggman_tails_model_resources_textures_7
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_7_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_7_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_7, eggman_tails_model_resources_geometry_object_7_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_7),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_17[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_17
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_8_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_8_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_8[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_8.inc"
+    { eggman_tails_model_resources_geometry_meshes_8_fields_0(eggman_tails_model_resources_geometry_materials_17, eggman_tails_model_resources_geometry_meshes_8_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_7_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_7_model.inc"
+    eggman_tails_model_resources_geometry_object_7_model_fields_0(eggman_tails_model_resources_geometry_object_7_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_8, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_7 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_7.inc"
+    eggman_tails_model_resources_geometry_object_7_fields_0(&eggman_tails_model_resources_geometry_object_7_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_8[11] = {
+ASSET_eggman_tails_model_resources_points_8
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_8_model_vertex_arrays_2_components[11] = {
+ASSET_eggman_tails_model_resources_geometry_object_8_model_vertex_arrays_2_components
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_8_model_vertex_arrays[3] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_8_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_8_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_8, eggman_tails_model_resources_geometry_object_8_model_vertex_arrays_2_components),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_18[7] = {
+ASSET_eggman_tails_model_resources_geometry_materials_18
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_9_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_9_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_9[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_9.inc"
+    { eggman_tails_model_resources_geometry_meshes_9_fields_0(eggman_tails_model_resources_geometry_materials_18, eggman_tails_model_resources_geometry_meshes_9_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_8_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_8_model.inc"
+    eggman_tails_model_resources_geometry_object_8_model_fields_0(eggman_tails_model_resources_geometry_object_8_model_vertex_arrays, NULL, NULL, eggman_tails_model_resources_geometry_meshes_9)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_8 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_8.inc"
+    eggman_tails_model_resources_geometry_object_8_fields_0(&eggman_tails_model_resources_geometry_object_8_model, NULL, &eggman_tails_model_resources_geometry_object_7)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_9[74] = {
+ASSET_eggman_tails_model_resources_points_9
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_9_model_vertex_arrays_2_components[74] = {
+ASSET_eggman_tails_model_resources_geometry_object_9_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_8[93] = {
+ASSET_eggman_tails_model_resources_textures_8
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_9_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_model_resources_geometry_object_9_model_vertex_arrays.inc"
+    tails_model_resources_geometry_object_9_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_9, eggman_tails_model_resources_geometry_object_9_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_8),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_19[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_19
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_20[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_20
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_21[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_21
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_22[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_22
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_10_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_10_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_10_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_10_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_10_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_10_3_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_10_4_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_10_4_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_10[4] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_10.inc"
+    { eggman_tails_model_resources_geometry_meshes_10_fields_0(eggman_tails_model_resources_geometry_materials_19, eggman_tails_model_resources_geometry_meshes_10_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_10_fields_1(eggman_tails_model_resources_geometry_materials_20, eggman_tails_model_resources_geometry_meshes_10_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_10_fields_2(eggman_tails_model_resources_geometry_materials_21, eggman_tails_model_resources_geometry_meshes_10_3_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_10_fields_3(eggman_tails_model_resources_geometry_materials_22, eggman_tails_model_resources_geometry_meshes_10_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_9_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_9_model.inc"
+    eggman_tails_model_resources_geometry_object_9_model_fields_0(eggman_tails_model_resources_geometry_object_9_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_10, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_9 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_9.inc"
+    eggman_tails_model_resources_geometry_object_9_fields_0(&eggman_tails_model_resources_geometry_object_9_model, NULL, &eggman_tails_model_resources_geometry_object_8)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_10[71] = {
+ASSET_eggman_tails_model_resources_points_10
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_10_model_vertex_arrays_2_components[71] = {
+ASSET_eggman_tails_model_resources_geometry_object_10_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_9[75] = {
+ASSET_eggman_tails_model_resources_textures_9
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_10_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_10_model_vertex_arrays.inc"
+    model_resources_geometry_object_10_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_10, eggman_tails_model_resources_geometry_object_10_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_9),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_23[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_23
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_24[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_24
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_25[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_25
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_11_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_11_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_11_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_11_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_11_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_11_3_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_11[3] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_11.inc"
+    { eggman_tails_model_resources_geometry_meshes_11_fields_0(eggman_tails_model_resources_geometry_materials_23, eggman_tails_model_resources_geometry_meshes_11_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_11_fields_1(eggman_tails_model_resources_geometry_materials_24, eggman_tails_model_resources_geometry_meshes_11_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_11_fields_2(eggman_tails_model_resources_geometry_materials_25, eggman_tails_model_resources_geometry_meshes_11_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_10_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_10_model.inc"
+    eggman_tails_model_resources_geometry_object_10_model_fields_0(eggman_tails_model_resources_geometry_object_10_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_11, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_10 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_10.inc"
+    eggman_tails_model_resources_geometry_object_10_fields_0(&eggman_tails_model_resources_geometry_object_10_model, NULL, &eggman_tails_model_resources_geometry_object_9)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_11[108] = {
+ASSET_eggman_tails_model_resources_points_11
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_11_model_vertex_arrays_2_components[108] = {
+ASSET_eggman_tails_model_resources_geometry_object_11_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_10[158] = {
+ASSET_eggman_tails_model_resources_textures_10
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_11_model_vertex_arrays.inc"
+    model_resources_geometry_object_11_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_11, eggman_tails_model_resources_geometry_object_11_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_10),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_26[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_26
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_27[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_27
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_28[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_28
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_12_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_12_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_12_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_12_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_12_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_12_3_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_12[3] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_12.inc"
+    { eggman_tails_model_resources_geometry_meshes_12_fields_0(eggman_tails_model_resources_geometry_materials_26, eggman_tails_model_resources_geometry_meshes_12_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_12_fields_1(eggman_tails_model_resources_geometry_materials_27, eggman_tails_model_resources_geometry_meshes_12_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_12_fields_2(eggman_tails_model_resources_geometry_materials_28, eggman_tails_model_resources_geometry_meshes_12_3_display_list) },
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_29[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_29
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_30[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_30
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_13_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_13_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_13_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_13_2_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_13[2] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_13.inc"
+    { eggman_tails_model_resources_geometry_meshes_13_fields_0(eggman_tails_model_resources_geometry_materials_29, eggman_tails_model_resources_geometry_meshes_13_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_13_fields_1(eggman_tails_model_resources_geometry_materials_30, eggman_tails_model_resources_geometry_meshes_13_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_11_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_11_model.inc"
+    eggman_tails_model_resources_geometry_object_11_model_fields_0(eggman_tails_model_resources_geometry_object_11_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_12, eggman_tails_model_resources_geometry_meshes_13)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_11 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_11.inc"
+    eggman_tails_model_resources_geometry_object_11_fields_0(&eggman_tails_model_resources_geometry_object_11_model, NULL, &eggman_tails_model_resources_geometry_object_10)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_12[35] = {
+ASSET_eggman_tails_model_resources_points_12
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_12_model_vertex_arrays_2_components[35] = {
+ASSET_eggman_tails_model_resources_geometry_object_12_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_11[62] = {
+ASSET_eggman_tails_model_resources_textures_11
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_12_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_12_model_vertex_arrays.inc"
+    model_resources_geometry_object_12_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_12, eggman_tails_model_resources_geometry_object_12_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_11),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_31[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_31
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_14_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_14_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_14[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_14.inc"
+    { eggman_tails_model_resources_geometry_meshes_14_fields_0(eggman_tails_model_resources_geometry_materials_31, eggman_tails_model_resources_geometry_meshes_14_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_12_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_12_model.inc"
+    eggman_tails_model_resources_geometry_object_12_model_fields_0(eggman_tails_model_resources_geometry_object_12_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_12 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_12.inc"
+    eggman_tails_model_resources_geometry_object_12_fields_0(&eggman_tails_model_resources_geometry_object_12_model, NULL, &eggman_tails_model_resources_geometry_object_11)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_13[52] = {
+ASSET_eggman_tails_model_resources_points_13
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_13_model_vertex_arrays_2_components[52] = {
+ASSET_eggman_tails_model_resources_geometry_object_13_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_12[82] = {
+ASSET_eggman_tails_model_resources_textures_12
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_13_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_13_model_vertex_arrays.inc"
+    model_resources_geometry_object_13_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_13, eggman_tails_model_resources_geometry_object_13_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_12),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_32[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_32
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_33[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_33
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_15_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_15_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_15_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_15_2_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_15[2] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_15.inc"
+    { eggman_tails_model_resources_geometry_meshes_15_fields_0(eggman_tails_model_resources_geometry_materials_32, eggman_tails_model_resources_geometry_meshes_15_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_15_fields_1(eggman_tails_model_resources_geometry_materials_33, eggman_tails_model_resources_geometry_meshes_15_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_13_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_13_model.inc"
+    eggman_tails_model_resources_geometry_object_13_model_fields_0(eggman_tails_model_resources_geometry_object_13_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_15, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_13 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_13.inc"
+    eggman_tails_model_resources_geometry_object_13_fields_0(&eggman_tails_model_resources_geometry_object_13_model, &eggman_tails_model_resources_geometry_object_12, NULL)
+};
+
+char eggman_tails_airforce_text_2[9] __attribute__((aligned(4))) = "airforce";
+
+char eggman_tails_logo_text_2[5] __attribute__((aligned(4))) = "logo";
+
+char eggman_tails_pr_2kage32_label_3[11] __attribute__((aligned(4))) = "pr_2kage32";
+
+char eggman_tails_pr_3kage32_label_3[11] __attribute__((aligned(4))) = "pr_3kage32";
+
+char eggman_tails_pr_kage32_label_6[10] __attribute__((aligned(4))) = "pr_kage32";
+
+NJS_TEXNAME eggman_tails_model_resources_texture_list_3_names[8] = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_3_names.inc"
+    { eggman_tails_model_resources_texture_list_3_names_fields_0(eggman_tails_airforce_text_2) },
+    { eggman_tails_model_resources_texture_list_3_names_fields_1(eggman_tails_enemy2_label_2) },
+    { eggman_tails_model_resources_texture_list_3_names_fields_2(eggman_tails_enemy_01_label_2) },
+    { eggman_tails_model_resources_texture_list_3_names_fields_3(eggman_tails_gun_logo001_label_2) },
+    { eggman_tails_model_resources_texture_list_3_names_fields_4(eggman_tails_logo_text_2) },
+    { eggman_tails_model_resources_texture_list_3_names_fields_5(eggman_tails_pr_2kage32_label_3) },
+    { eggman_tails_model_resources_texture_list_3_names_fields_6(eggman_tails_pr_3kage32_label_3) },
+    { eggman_tails_model_resources_texture_list_3_names_fields_7(eggman_tails_pr_kage32_label_6) },
+};
+
+NJS_TEXLIST eggman_tails_model_resources_texture_list_3 = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_3.inc"
+    eggman_tails_model_resources_texture_list_3_fields_0(eggman_tails_model_resources_texture_list_3_names)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_14[6] = {
+ASSET_eggman_tails_model_resources_points_14
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_14_model_vertex_arrays_2_components[6] = {
+ASSET_eggman_tails_model_resources_geometry_object_14_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_13[6] = {
+ASSET_eggman_tails_model_resources_textures_13
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_14_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_14_model_vertex_arrays.inc"
+    model_resources_geometry_object_14_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_14, eggman_tails_model_resources_geometry_object_14_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_13),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_34[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_34
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_16_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_16_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_16[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_16.inc"
+    { eggman_tails_model_resources_geometry_meshes_16_fields_0(eggman_tails_model_resources_geometry_materials_34, eggman_tails_model_resources_geometry_meshes_16_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_14_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_14_model.inc"
+    eggman_tails_model_resources_geometry_object_14_model_fields_0(eggman_tails_model_resources_geometry_object_14_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_16, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_14 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_14.inc"
+    eggman_tails_model_resources_geometry_object_14_fields_0(&eggman_tails_model_resources_geometry_object_14_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_15[16] = {
+ASSET_eggman_tails_model_resources_points_15
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_15_model_vertex_arrays_2_components[16] = {
+ASSET_eggman_tails_model_resources_geometry_object_15_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_14[16] = {
+ASSET_eggman_tails_model_resources_textures_14
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_15_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_15_model_vertex_arrays.inc"
+    model_resources_geometry_object_15_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_15, eggman_tails_model_resources_geometry_object_15_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_14),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_35[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_35
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_17_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_17_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_17[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_17.inc"
+    { eggman_tails_model_resources_geometry_meshes_17_fields_0(eggman_tails_model_resources_geometry_materials_35, eggman_tails_model_resources_geometry_meshes_17_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_15_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_15_model.inc"
+    eggman_tails_model_resources_geometry_object_15_model_fields_0(eggman_tails_model_resources_geometry_object_15_model_vertex_arrays, NULL, NULL, eggman_tails_model_resources_geometry_meshes_17)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_15 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_15.inc"
+    eggman_tails_model_resources_geometry_object_15_fields_0(&eggman_tails_model_resources_geometry_object_15_model, NULL, &eggman_tails_model_resources_geometry_object_14)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_16[44] = {
+ASSET_eggman_tails_model_resources_points_16
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_16_model_vertex_arrays_2_components[44] = {
+ASSET_eggman_tails_model_resources_geometry_object_16_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_15[55] = {
+ASSET_eggman_tails_model_resources_textures_15
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_16_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_16_model_vertex_arrays.inc"
+    model_resources_geometry_object_16_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_16, eggman_tails_model_resources_geometry_object_16_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_15),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_36[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_36
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_37[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_37
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_18_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_18_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_18_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_18_2_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_18[2] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_18.inc"
+    { eggman_tails_model_resources_geometry_meshes_18_fields_0(eggman_tails_model_resources_geometry_materials_36, eggman_tails_model_resources_geometry_meshes_18_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_18_fields_1(eggman_tails_model_resources_geometry_materials_37, eggman_tails_model_resources_geometry_meshes_18_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_16_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_16_model.inc"
+    eggman_tails_model_resources_geometry_object_16_model_fields_0(eggman_tails_model_resources_geometry_object_16_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_18, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_16 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_16.inc"
+    eggman_tails_model_resources_geometry_object_16_fields_0(&eggman_tails_model_resources_geometry_object_16_model, NULL, &eggman_tails_model_resources_geometry_object_15)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_17[30] = {
+ASSET_eggman_tails_model_resources_points_17
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_17_model_vertex_arrays_2_components[30] = {
+ASSET_eggman_tails_model_resources_geometry_object_17_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_16[46] = {
+ASSET_eggman_tails_model_resources_textures_16
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_17_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_17_model_vertex_arrays.inc"
+    model_resources_geometry_object_17_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_17, eggman_tails_model_resources_geometry_object_17_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_16),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_38[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_38
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_39[2] = {
+ASSET_eggman_tails_model_resources_geometry_materials_39
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_40[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_40
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_41[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_41
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_19_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_19_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_19_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_19_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_19_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_19_3_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_19_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_19_4_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_19[4] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_19.inc"
+    { eggman_tails_model_resources_geometry_meshes_19_fields_0(eggman_tails_model_resources_geometry_materials_38, eggman_tails_model_resources_geometry_meshes_19_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_19_fields_1(eggman_tails_model_resources_geometry_materials_39, eggman_tails_model_resources_geometry_meshes_19_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_19_fields_2(eggman_tails_model_resources_geometry_materials_40, eggman_tails_model_resources_geometry_meshes_19_3_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_19_fields_3(eggman_tails_model_resources_geometry_materials_41, eggman_tails_model_resources_geometry_meshes_19_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_17_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_17_model.inc"
+    eggman_tails_model_resources_geometry_object_17_model_fields_0(eggman_tails_model_resources_geometry_object_17_model_vertex_arrays, NULL, NULL, eggman_tails_model_resources_geometry_meshes_19)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_17 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_17.inc"
+    eggman_tails_model_resources_geometry_object_17_fields_0(&eggman_tails_model_resources_geometry_object_17_model, NULL, &eggman_tails_model_resources_geometry_object_16)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_18[206] = {
+ASSET_eggman_tails_model_resources_points_18
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_18_model_vertex_arrays_2_components[206] = {
+ASSET_eggman_tails_model_resources_geometry_object_18_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_17[316] = {
+ASSET_eggman_tails_model_resources_textures_17
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_18_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_18_model_vertex_arrays.inc"
+    model_resources_geometry_object_18_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_18, eggman_tails_model_resources_geometry_object_18_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_17),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_42[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_42
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_20_1_display_list[1504] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_20_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_20_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_20_2_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_20[2] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_20.inc"
+    { eggman_tails_model_resources_geometry_meshes_20_fields_0(eggman_tails_model_resources_geometry_materials_42, eggman_tails_model_resources_geometry_meshes_20_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_20_fields_1(NULL, eggman_tails_model_resources_geometry_meshes_20_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_18_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_18_model.inc"
+    eggman_tails_model_resources_geometry_object_18_model_fields_0(eggman_tails_model_resources_geometry_object_18_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_20, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_18 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_18.inc"
+    eggman_tails_model_resources_geometry_object_18_fields_0(&eggman_tails_model_resources_geometry_object_18_model, &eggman_tails_model_resources_geometry_object_17, NULL)
+};
+
+NJS_TEXNAME eggman_tails_model_resources_texture_list_4_names[9] = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_4_names.inc"
+    { eggman_tails_model_resources_texture_list_4_names_fields_0(eggman_tails_airforce_text_2) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_1(eggman_tails_enemy2_label_2) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_2(eggman_tails_enemy_01_label_2) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_3(eggman_tails_gun01_label_2) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_4(eggman_tails_gun_logo001_label_2) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_5(eggman_tails_logo_text_2) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_6(eggman_tails_pr_2kage32_label_3) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_7(eggman_tails_pr_3kage32_label_3) },
+    { eggman_tails_model_resources_texture_list_4_names_fields_8(eggman_tails_pr_kage32_label_6) },
+};
+
+NJS_TEXLIST eggman_tails_model_resources_texture_list_4 = {
+#include "assets/stg20D/eggman_tails_model_resources_texture_list_4.inc"
+    eggman_tails_model_resources_texture_list_4_fields_0(eggman_tails_model_resources_texture_list_4_names)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_19[43] = {
+ASSET_eggman_tails_model_resources_points_19
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_19_model_vertex_arrays_2_components[43] = {
+ASSET_eggman_tails_model_resources_geometry_object_19_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_18[81] = {
+ASSET_eggman_tails_model_resources_textures_18
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_19_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_19_model_vertex_arrays.inc"
+    model_resources_geometry_object_19_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_19, eggman_tails_model_resources_geometry_object_19_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_18),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_43[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_43
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_21_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_21_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_21[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_21.inc"
+    { eggman_tails_model_resources_geometry_meshes_21_fields_0(eggman_tails_model_resources_geometry_materials_43, eggman_tails_model_resources_geometry_meshes_21_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_19_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_19_model.inc"
+    eggman_tails_model_resources_geometry_object_19_model_fields_0(eggman_tails_model_resources_geometry_object_19_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_21, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_19 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_19.inc"
+    eggman_tails_model_resources_geometry_object_19_fields_0(&eggman_tails_model_resources_geometry_object_19_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_20[17] = {
+ASSET_eggman_tails_model_resources_points_20
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_20_model_vertex_arrays_2_components[17] = {
+ASSET_eggman_tails_model_resources_geometry_object_20_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_19[22] = {
+ASSET_eggman_tails_model_resources_textures_19
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_20_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_20_model_vertex_arrays.inc"
+    model_resources_geometry_object_20_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_20, eggman_tails_model_resources_geometry_object_20_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_19),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_44[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_44
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_22_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_22_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_22[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_22.inc"
+    { eggman_tails_model_resources_geometry_meshes_22_fields_0(eggman_tails_model_resources_geometry_materials_44, eggman_tails_model_resources_geometry_meshes_22_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_20_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_20_model.inc"
+    eggman_tails_model_resources_geometry_object_20_model_fields_0(eggman_tails_model_resources_geometry_object_20_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_22, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_20 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_20.inc"
+    eggman_tails_model_resources_geometry_object_20_fields_0(&eggman_tails_model_resources_geometry_object_20_model, NULL, &eggman_tails_model_resources_geometry_object_19)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_21[32] = {
+ASSET_eggman_tails_model_resources_points_21
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_21_model_vertex_arrays_2_components[32] = {
+ASSET_eggman_tails_model_resources_geometry_object_21_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_20[48] = {
+ASSET_eggman_tails_model_resources_textures_20
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_21_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_21_model_vertex_arrays.inc"
+    model_resources_geometry_object_21_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_21, eggman_tails_model_resources_geometry_object_21_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_20),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_45[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_45
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_46[2] = {
+ASSET_eggman_tails_model_resources_geometry_materials_46
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_47[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_47
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_48[1] = {
+ASSET_eggman_tails_model_resources_geometry_materials_48
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_23_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_23_1_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_23_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_23_2_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_23_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_23_3_display_list
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_23_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_23_4_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_23[4] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_23.inc"
+    { eggman_tails_model_resources_geometry_meshes_23_fields_0(eggman_tails_model_resources_geometry_materials_45, eggman_tails_model_resources_geometry_meshes_23_1_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_23_fields_1(eggman_tails_model_resources_geometry_materials_46, eggman_tails_model_resources_geometry_meshes_23_2_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_23_fields_2(eggman_tails_model_resources_geometry_materials_47, eggman_tails_model_resources_geometry_meshes_23_3_display_list) },
+    { eggman_tails_model_resources_geometry_meshes_23_fields_3(eggman_tails_model_resources_geometry_materials_48, eggman_tails_model_resources_geometry_meshes_23_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_21_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_21_model.inc"
+    eggman_tails_model_resources_geometry_object_21_model_fields_0(eggman_tails_model_resources_geometry_object_21_model_vertex_arrays, NULL, NULL, eggman_tails_model_resources_geometry_meshes_23)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_21 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_21.inc"
+    eggman_tails_model_resources_geometry_object_21_fields_0(&eggman_tails_model_resources_geometry_object_21_model, NULL, &eggman_tails_model_resources_geometry_object_20)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_22[8] = {
+ASSET_eggman_tails_model_resources_points_22
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_22_model_vertex_arrays_2_components[8] = {
+ASSET_eggman_tails_model_resources_geometry_object_22_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_21[8] = {
+ASSET_eggman_tails_model_resources_textures_21
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_22_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_22_model_vertex_arrays.inc"
+    model_resources_geometry_object_22_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_22, eggman_tails_model_resources_geometry_object_22_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_21),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_49[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_49
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_24_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_24_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_24[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_24.inc"
+    { eggman_tails_model_resources_geometry_meshes_24_fields_0(eggman_tails_model_resources_geometry_materials_49, eggman_tails_model_resources_geometry_meshes_24_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_22_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_22_model.inc"
+    eggman_tails_model_resources_geometry_object_22_model_fields_0(eggman_tails_model_resources_geometry_object_22_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_24, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_22 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_22.inc"
+    eggman_tails_model_resources_geometry_object_22_fields_0(&eggman_tails_model_resources_geometry_object_22_model, NULL, &eggman_tails_model_resources_geometry_object_21)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_23[121] = {
+ASSET_eggman_tails_model_resources_points_23
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_23_model_vertex_arrays_2_components[121] = {
+ASSET_eggman_tails_model_resources_geometry_object_23_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_22[151] = {
+ASSET_eggman_tails_model_resources_textures_22
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_23_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_23_model_vertex_arrays.inc"
+    model_resources_geometry_object_23_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_23, eggman_tails_model_resources_geometry_object_23_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_22),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_50[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_50
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_25_1_display_list[608] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_25_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_25[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_25.inc"
+    { eggman_tails_model_resources_geometry_meshes_25_fields_0(eggman_tails_model_resources_geometry_materials_50, eggman_tails_model_resources_geometry_meshes_25_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_23_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_23_model.inc"
+    eggman_tails_model_resources_geometry_object_23_model_fields_0(eggman_tails_model_resources_geometry_object_23_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_25, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_23 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_23.inc"
+    eggman_tails_model_resources_geometry_object_23_fields_0(&eggman_tails_model_resources_geometry_object_23_model, NULL, &eggman_tails_model_resources_geometry_object_22)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_24[43] = {
+ASSET_eggman_tails_model_resources_points_24
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_24_model_vertex_arrays_2_components[43] = {
+ASSET_eggman_tails_model_resources_geometry_object_24_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_23[81] = {
+ASSET_eggman_tails_model_resources_textures_23
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_24_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_24_model_vertex_arrays.inc"
+    model_resources_geometry_object_24_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_24, eggman_tails_model_resources_geometry_object_24_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_23),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_51[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_51
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_26_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_26_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_26[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_26.inc"
+    { eggman_tails_model_resources_geometry_meshes_26_fields_0(eggman_tails_model_resources_geometry_materials_51, eggman_tails_model_resources_geometry_meshes_26_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_24_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_24_model.inc"
+    eggman_tails_model_resources_geometry_object_24_model_fields_0(eggman_tails_model_resources_geometry_object_24_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_26, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_24 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_24.inc"
+    eggman_tails_model_resources_geometry_object_24_fields_0(&eggman_tails_model_resources_geometry_object_24_model, NULL, &eggman_tails_model_resources_geometry_object_23)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_25[6] = {
+ASSET_eggman_tails_model_resources_points_25
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_25_model_vertex_arrays_2_components[6] = {
+ASSET_eggman_tails_model_resources_geometry_object_25_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_24[6] = {
+ASSET_eggman_tails_model_resources_textures_24
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_25_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_25_model_vertex_arrays.inc"
+    model_resources_geometry_object_25_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_25, eggman_tails_model_resources_geometry_object_25_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_24),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_52[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_52
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_27_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_27_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_27[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_27.inc"
+    { eggman_tails_model_resources_geometry_meshes_27_fields_0(eggman_tails_model_resources_geometry_materials_52, eggman_tails_model_resources_geometry_meshes_27_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_25_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_25_model.inc"
+    eggman_tails_model_resources_geometry_object_25_model_fields_0(eggman_tails_model_resources_geometry_object_25_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_27, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_25 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_25.inc"
+    eggman_tails_model_resources_geometry_object_25_fields_0(&eggman_tails_model_resources_geometry_object_25_model, NULL, &eggman_tails_model_resources_geometry_object_24)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_26[16] = {
+ASSET_eggman_tails_model_resources_points_26
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_26_model_vertex_arrays_2_components[16] = {
+ASSET_eggman_tails_model_resources_geometry_object_26_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_25[16] = {
+ASSET_eggman_tails_model_resources_textures_25
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_26_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_26_model_vertex_arrays.inc"
+    model_resources_geometry_object_26_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_26, eggman_tails_model_resources_geometry_object_26_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_25),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_53[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_53
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_28_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_28_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_28[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_28.inc"
+    { eggman_tails_model_resources_geometry_meshes_28_fields_0(eggman_tails_model_resources_geometry_materials_53, eggman_tails_model_resources_geometry_meshes_28_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_26_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_26_model.inc"
+    eggman_tails_model_resources_geometry_object_26_model_fields_0(eggman_tails_model_resources_geometry_object_26_model_vertex_arrays, NULL, NULL, eggman_tails_model_resources_geometry_meshes_28)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_26 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_26.inc"
+    eggman_tails_model_resources_geometry_object_26_fields_0(&eggman_tails_model_resources_geometry_object_26_model, NULL, &eggman_tails_model_resources_geometry_object_25)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_27[8] = {
+ASSET_eggman_tails_model_resources_points_27
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_27_model_vertex_arrays_2_components[8] = {
+ASSET_eggman_tails_model_resources_geometry_object_27_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_26[8] = {
+ASSET_eggman_tails_model_resources_textures_26
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_27_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_27_model_vertex_arrays.inc"
+    model_resources_geometry_object_27_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_27, eggman_tails_model_resources_geometry_object_27_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_26),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_54[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_54
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_29_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_29_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_29[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_29.inc"
+    { eggman_tails_model_resources_geometry_meshes_29_fields_0(eggman_tails_model_resources_geometry_materials_54, eggman_tails_model_resources_geometry_meshes_29_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_27_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_27_model.inc"
+    eggman_tails_model_resources_geometry_object_27_model_fields_0(eggman_tails_model_resources_geometry_object_27_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_29, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_27 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_27.inc"
+    eggman_tails_model_resources_geometry_object_27_fields_0(&eggman_tails_model_resources_geometry_object_27_model, NULL, &eggman_tails_model_resources_geometry_object_26)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_28[20] = {
+ASSET_eggman_tails_model_resources_points_28
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_28_model_vertex_arrays_2_components[20] = {
+ASSET_eggman_tails_model_resources_geometry_object_28_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_27[28] = {
+ASSET_eggman_tails_model_resources_textures_27
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_28_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_28_model_vertex_arrays.inc"
+    model_resources_geometry_object_28_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_28, eggman_tails_model_resources_geometry_object_28_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_27),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_55[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_55
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_30_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_30_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_30[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_30.inc"
+    { eggman_tails_model_resources_geometry_meshes_30_fields_0(eggman_tails_model_resources_geometry_materials_55, eggman_tails_model_resources_geometry_meshes_30_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_28_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_28_model.inc"
+    eggman_tails_model_resources_geometry_object_28_model_fields_0(eggman_tails_model_resources_geometry_object_28_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_30, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_28 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_28.inc"
+    eggman_tails_model_resources_geometry_object_28_fields_0(&eggman_tails_model_resources_geometry_object_28_model, NULL, &eggman_tails_model_resources_geometry_object_27)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_29[92] = {
+ASSET_eggman_tails_model_resources_points_29
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_29_model_vertex_arrays_2_components[92] = {
+ASSET_eggman_tails_model_resources_geometry_object_29_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_28[131] = {
+ASSET_eggman_tails_model_resources_textures_28
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_29_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_29_model_vertex_arrays.inc"
+    model_resources_geometry_object_29_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_29, eggman_tails_model_resources_geometry_object_29_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_28),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_56[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_56
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_31_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_31_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_31[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_31.inc"
+    { eggman_tails_model_resources_geometry_meshes_31_fields_0(eggman_tails_model_resources_geometry_materials_56, eggman_tails_model_resources_geometry_meshes_31_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_29_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_29_model.inc"
+    eggman_tails_model_resources_geometry_object_29_model_fields_0(eggman_tails_model_resources_geometry_object_29_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_31, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_29 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_29.inc"
+    eggman_tails_model_resources_geometry_object_29_fields_0(&eggman_tails_model_resources_geometry_object_29_model, NULL, &eggman_tails_model_resources_geometry_object_28)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_30[17] = {
+ASSET_eggman_tails_model_resources_points_30
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_30_model_vertex_arrays_2_components[17] = {
+ASSET_eggman_tails_model_resources_geometry_object_30_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_29[22] = {
+ASSET_eggman_tails_model_resources_textures_29
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_30_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_30_model_vertex_arrays.inc"
+    model_resources_geometry_object_30_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_30, eggman_tails_model_resources_geometry_object_30_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_29),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_57[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_57
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_32_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_32_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_32[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_32.inc"
+    { eggman_tails_model_resources_geometry_meshes_32_fields_0(eggman_tails_model_resources_geometry_materials_57, eggman_tails_model_resources_geometry_meshes_32_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_30_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_30_model.inc"
+    eggman_tails_model_resources_geometry_object_30_model_fields_0(eggman_tails_model_resources_geometry_object_30_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_32, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_30 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_30.inc"
+    eggman_tails_model_resources_geometry_object_30_fields_0(&eggman_tails_model_resources_geometry_object_30_model, NULL, &eggman_tails_model_resources_geometry_object_29)
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_31[140] = {
+ASSET_eggman_tails_model_resources_points_31
+};
+
+Uint32 eggman_tails_model_resources_geometry_object_31_model_vertex_arrays_2_components[140] = {
+ASSET_eggman_tails_model_resources_geometry_object_31_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_model_resources_textures_30[240] = {
+ASSET_eggman_tails_model_resources_textures_30
+};
+
+GJS_ARRAY eggman_tails_model_resources_geometry_object_31_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails/model_resources_geometry_object_31_model_vertex_arrays.inc"
+    model_resources_geometry_object_31_model_vertex_arrays_fields_0(eggman_tails_model_resources_points_31, eggman_tails_model_resources_geometry_object_31_model_vertex_arrays_2_components, eggman_tails_model_resources_textures_30),
+};
+
+GJS_MATERIAL eggman_tails_model_resources_geometry_materials_58[10] = {
+ASSET_eggman_tails_model_resources_geometry_materials_58
+};
+
+Uint8 eggman_tails_model_resources_geometry_meshes_33_1_display_list[896] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_model_resources_geometry_meshes_33_1_display_list
+};
+
+GJS_MESHSET eggman_tails_model_resources_geometry_meshes_33[1] = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_meshes_33.inc"
+    { eggman_tails_model_resources_geometry_meshes_33_fields_0(eggman_tails_model_resources_geometry_materials_58, eggman_tails_model_resources_geometry_meshes_33_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_model_resources_geometry_object_31_model = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_31_model.inc"
+    eggman_tails_model_resources_geometry_object_31_model_fields_0(eggman_tails_model_resources_geometry_object_31_model_vertex_arrays, NULL, eggman_tails_model_resources_geometry_meshes_33, NULL)
+};
+
+GJS_OBJECT eggman_tails_model_resources_geometry_object_31 = {
+#include "assets/stg20D/eggman_tails_model_resources_geometry_object_31.inc"
+    eggman_tails_model_resources_geometry_object_31_fields_0(&eggman_tails_model_resources_geometry_object_31_model, &eggman_tails_model_resources_geometry_object_30, NULL)
+};
+
+NJS_MATERIAL eggman_tails_model_resources_materials[4] = {
+ASSET_eggman_tails_model_resources_materials
+};
+
+Sint16 eggman_tails_model_resources_object_model_meshes_1_indices[52] = {
+ASSET_eggman_tails_model_resources_object_model_meshes_1_indices
+};
+
+Sint16 eggman_tails_model_resources_object_model_meshes_2_indices[18] = {
+ASSET_eggman_tails_model_resources_object_model_meshes_2_indices
+};
+
+Sint16 eggman_tails_model_resources_object_model_meshes_3_indices[68] = {
+ASSET_eggman_tails_model_resources_object_model_meshes_3_indices
+};
+
+Sint16 eggman_tails_model_resources_object_model_meshes_4_indices[18] = {
+ASSET_eggman_tails_model_resources_object_model_meshes_4_indices
+};
+
+NJS_TEX eggman_tails_model_resources_textures_31[42] = {
+ASSET_eggman_tails_model_resources_textures_31
+};
+
+NJS_TEX eggman_tails_model_resources_textures_32[14] = {
+ASSET_eggman_tails_model_resources_textures_32
+};
+
+NJS_TEX eggman_tails_model_resources_textures_33[53] = {
+ASSET_eggman_tails_model_resources_textures_33
+};
+
+NJS_TEX eggman_tails_model_resources_textures_34[14] = {
+ASSET_eggman_tails_model_resources_textures_34
+};
+
+NJS_MESHSET_GC24 eggman_tails_model_resources_object_model_meshes[4] = {
+#include "assets/stg20D/eggman_tails_model_resources_object_model_meshes.inc"
+    { eggman_tails_model_resources_object_model_meshes_fields_0(eggman_tails_model_resources_object_model_meshes_1_indices, NULL, NULL, NULL, eggman_tails_model_resources_textures_31) },
+    { eggman_tails_model_resources_object_model_meshes_fields_1(eggman_tails_model_resources_object_model_meshes_2_indices, NULL, NULL, NULL, eggman_tails_model_resources_textures_32) },
+    { eggman_tails_model_resources_object_model_meshes_fields_2(eggman_tails_model_resources_object_model_meshes_3_indices, NULL, NULL, NULL, eggman_tails_model_resources_textures_33) },
+    { eggman_tails_model_resources_object_model_meshes_fields_3(eggman_tails_model_resources_object_model_meshes_4_indices, NULL, NULL, NULL, eggman_tails_model_resources_textures_34) },
+};
+
+NJS_POINT3 eggman_tails_model_resources_points_32[75] = {
+ASSET_eggman_tails_model_resources_points_32
+};
+
+NJS_VECTOR eggman_tails_model_resources_vectors[75] = {
+ASSET_eggman_tails_model_resources_vectors
+};
+
+NJS_MODEL eggman_tails_model_resources_object_model = {
+#include "assets/stg20D/eggman_tails_model_resources_object_model.inc"
+    eggman_tails_model_resources_object_model_fields_0(eggman_tails_model_resources_points_32, eggman_tails_model_resources_vectors, (NJS_MESHSET*)&eggman_tails_model_resources_object_model_meshes, eggman_tails_model_resources_materials)
+};
+
+NJS_OBJECT eggman_tails_model_resources_object = {
+#include "assets/stg20D/eggman_tails_model_resources_object.inc"
+    eggman_tails_model_resources_object_fields_0(&eggman_tails_model_resources_object_model, NULL, NULL)
+};
+
+#include "assets/stg20D/model_resources_collision.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+#include "samt/core.h"
+#include "samt/ninja/njtexture.h"
+#define CONTACT_DEBRIS_TEXTURE void
+#include "common/stage_contact_object.h"
+#undef CONTACT_DEBRIS_TEXTURE
+
+
+
+
+
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_1;
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_2;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_6;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_13;
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_3;
+extern NJS_TEXLIST eggman_tails_model_resources_texture_list_4;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_18;
+extern GJS_OBJECT eggman_tails_model_resources_geometry_object_31;
+extern NJS_OBJECT eggman_tails_model_resources_object;
+
+NJS_TEXLIST *eggman_tails_stage_prop_texture_and_shapes_texture_lists[5] = {
+#include "assets/stg20D/eggman_tails_stage_prop_texture_and_shapes_texture_lists.inc"
+    eggman_tails_stage_prop_texture_and_shapes_texture_lists_fields_0(&eggman_tails_model_resources_texture_list_1, &eggman_tails_model_resources_texture_list_2, &eggman_tails_model_resources_texture_list_3, &eggman_tails_model_resources_texture_list_4),
+};
+
+CCL_INFO eggman_tails_stage_prop_texture_and_shapes_collision_shapes_1 = {
+ASSET_eggman_tails_stage_prop_texture_and_shapes_collision_shapes_1
+};
+
+CCL_INFO eggman_tails_stage_prop_texture_and_shapes_collision_shapes_2 = {
+ASSET_eggman_tails_stage_prop_texture_and_shapes_collision_shapes_2
+};
+
+StageContactDescriptor tails_vs_eggman_breakable_fixture_styles[3] = {
+    { 0, 0.0f, &eggman_tails_model_resources_texture_list_1, &eggman_tails_model_resources_geometry_object_6, &eggman_tails_model_resources_texture_list_1,
+      &eggman_tails_model_resources_geometry_object_6, &eggman_tails_stage_prop_texture_and_shapes_collision_shapes_1, 1, NULL, NULL, NULL },
+    { 1, 300.0f, &eggman_tails_model_resources_texture_list_4, &eggman_tails_model_resources_geometry_object_31, &eggman_tails_model_resources_texture_list_3,
+      &eggman_tails_model_resources_geometry_object_18, &eggman_tails_stage_prop_texture_and_shapes_collision_shapes_2, 1, &eggman_tails_model_resources_object, NULL, NULL },
+    { 0, 0.0f, &eggman_tails_model_resources_texture_list_2, &eggman_tails_model_resources_geometry_object_13, &eggman_tails_model_resources_texture_list_2,
+      &eggman_tails_model_resources_geometry_object_13, &eggman_tails_stage_prop_texture_and_shapes_collision_shapes_1, 1, NULL, NULL, NULL },
+};
+
+char eggman_tails_miu64_ig018_label_2[12] __attribute__((aligned(4))) = "miu64_ig018";
+
+char eggman_tails_pr64_19_label_3[8] __attribute__((aligned(4))) = "pr64_19";
+
+NJS_TEXNAME eggman_tails_stage_prop_texture_and_shapes_texture_list_names[2] = {
+    { eggman_tails_miu64_ig018_label_2, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_pr64_19_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+};
+
+NJS_TEXLIST eggman_tails_stage_prop_texture_and_shapes_texture_list = {
+#include "assets/stg20D/eggman_tails_stage_prop_texture_and_shapes_texture_list.inc"
+    eggman_tails_stage_prop_texture_and_shapes_texture_list_fields_0(eggman_tails_stage_prop_texture_and_shapes_texture_list_names)
+};
+
+NJS_POINT3 eggman_tails_stage_prop_texture_and_shapes_points[4] = {
+ASSET_eggman_tails_stage_prop_texture_and_shapes_points
+};
+
+Uint32 eggman_tails_arena_breakable_geometry_object_1_model_vertex_arrays_2_components[4] = {
+ASSET_eggman_tails_arena_breakable_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_stage_prop_texture_and_shapes_textures[4] = {
+ASSET_eggman_tails_stage_prop_texture_and_shapes_textures
+};
+
+GJS_ARRAY eggman_tails_arena_breakable_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman/tails_arena_breakable_geometry_object_1_model_vertex_arrays.inc"
+    tails_arena_breakable_geometry_object_1_model_vertex_arrays_fields_0(eggman_tails_stage_prop_texture_and_shapes_points, eggman_tails_arena_breakable_geometry_object_1_model_vertex_arrays_2_components, eggman_tails_stage_prop_texture_and_shapes_textures),
+};
+
+GJS_MATERIAL eggman_tails_stage_prop_texture_and_shapes_geometry_materials[10] = {
+ASSET_eggman_tails_stage_prop_texture_and_shapes_geometry_materials
+};

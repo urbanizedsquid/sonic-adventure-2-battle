@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_gora_model_links_chunk_models_polygon_commands!.data:0x11e0f0",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_golem_scene_models_signed_halfwords"
+    }
+  ]
+}

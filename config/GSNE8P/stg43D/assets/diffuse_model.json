@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_diffuse_model_model_animation_uv_program!.data:0x53ca0",
+      "format": "asset:Fields_R_s16_s16_A3_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_cosmic_wall_diffuse_model_model_animation_uv_program"
+    },
+    {
+      "symbol": "cosmic_wall_mobile_land_animated_chunk_model_polygons!.data:0x53b94",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_43_data_53B94"
+    },
+    {
+      "symbol": "cosmic_wall_diffuse_model_vertex_commands!.data:0x53bfc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cosmic_wall_diffuse_model_vertex_commands"
+    }
+  ]
+}

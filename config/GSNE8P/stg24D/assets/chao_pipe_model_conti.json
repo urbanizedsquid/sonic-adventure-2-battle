@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chao_pipe_model_continuation_signed_halfwords!.data:0x80668",
+      "format": "asset:Sint16:554",
+      "name": "ASSET_eternal_engine_chao_pipe_model_continuation_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_chao_pipe_model_continuation_vertex_list!.data:0x80abc",
+      "format": "asset:CnkNormalStream64",
+      "name": "ASSET_eternal_engine_chao_pipe_model_continuation_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x33b38",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "lost_colony_2p_item_monitor_model2_polygons!.data:0x331ac",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_55_data_331AC"
+    },
+    {
+      "symbol": "lost_colony_2p_item_monitor_models_vertex_commands_01!.data:0x33244",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_lost_colony_2p_item_monitor_models_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_item_monitor_model1_polygons!.data:0x33538",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_55_data_33538"
+    },
+    {
+      "symbol": "lost_colony_2p_item_monitor_models_vertex_commands_02!.data:0x3369c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_2p_item_monitor_models_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_item_monitor_model0_polygons!.data:0x33810",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_55_data_33810"
+    },
+    {
+      "symbol": "lost_colony_2p_item_monitor_models_vertex_commands_03!.data:0x339c4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_2p_item_monitor_models_vertex_commands_03"
+    }
+  ]
+}

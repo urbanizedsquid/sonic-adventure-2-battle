@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "FootstepContactDotThreshold!.data:0x159c84",
+      "format": "asset:f32",
+      "name": "ASSET_FootstepContactDotThreshold"
+    },
+    {
+      "symbol": "metal_harbor_contact_collision_and_display_collision_shapes_1!.data:0x159b7c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_metal_harbor_contact_collision_and_display_collision_shapes_1"
+    },
+    {
+      "symbol": "metal_harbor_contact_collision_and_display_collision_shapes_2!.data:0x159bdc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_metal_harbor_contact_collision_and_display_collision_shapes_2"
+    },
+    {
+      "symbol": "metal_harbor_contact_collision_and_display_collision_shapes_3!.data:0x159c3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_metal_harbor_contact_collision_and_display_collision_shapes_3"
+    },
+    {
+      "symbol": "metal_harbor_contact_collision_and_display_vectors!.data:0x159b30",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_metal_harbor_contact_collision_and_display_vectors"
+    }
+  ]
+}

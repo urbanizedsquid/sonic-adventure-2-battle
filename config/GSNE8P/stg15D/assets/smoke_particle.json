@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "SmokeCircleBasePosition!.rodata:0x664",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_SmokeCircleBasePosition"
+    },
+    {
+      "symbol": "SmokeCircleBaseVelocity!.rodata:0x658",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_SmokeCircleBaseVelocity"
+    }
+  ]
+}

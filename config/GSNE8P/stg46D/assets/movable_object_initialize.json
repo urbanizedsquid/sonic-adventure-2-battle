@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "DryLagoon2pMovableObjectBounce!.rodata:0x11a4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DryLagoon2pMovableObjectBounce"
+    },
+    {
+      "symbol": "DryLagoon2pMovableObjectDrag!.rodata:0x11a0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DryLagoon2pMovableObjectDrag"
+    },
+    {
+      "symbol": "DryLagoon2pMovableObjectFadeRadius!.rodata:0x11b0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DryLagoon2pMovableObjectFadeRadius"
+    },
+    {
+      "symbol": "DryLagoon2pMovableObjectFadeThreshold!.rodata:0x11b4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DryLagoon2pMovableObjectFadeThreshold"
+    },
+    {
+      "symbol": "DryLagoon2pMovableObjectRandomScale!.rodata:0x1190",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DryLagoon2pMovableObjectRandomScale"
+    },
+    {
+      "symbol": "DryLagoon2pMovableObjectRewardChance!.rodata:0x11a8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DryLagoon2pMovableObjectRewardChance"
+    },
+    {
+      "symbol": "DryLagoon2pMovableObjectRewardHeight!.rodata:0x11ac",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DryLagoon2pMovableObjectRewardHeight"
+    },
+    {
+      "symbol": "DryLagoon2pSceneAlignedScalar_02!.rodata:0x11b8",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_DryLagoon2pSceneAlignedScalar_02"
+    }
+  ]
+}

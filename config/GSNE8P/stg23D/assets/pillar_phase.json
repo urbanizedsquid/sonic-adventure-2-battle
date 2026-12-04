@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stg23_d_13_float_one!.rodata:0x220",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_stg23_d_13_float_one"
+    },
+    {
+      "symbol": "hidden_base_pillar_phase_scale_constants!.rodata:0x218",
+      "format": "asset:float:2",
+      "name": "ASSET_hidden_base_pillar_phase_scale_constants"
+    },
+    {
+      "symbol": "TiltMinimumDifference!.rodata:0x230",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_lbl_23_rodata_230"
+    },
+    {
+      "symbol": "hidden_base_hidden_base2p_tilt_minimum_motion!.rodata:0x238",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_rodata_238"
+    },
+    {
+      "symbol": "hidden_base_hidden_base2p_tilt_centering_step!.rodata:0x22c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_rodata_22C"
+    },
+    {
+      "symbol": "hidden_base_hidden_base2p_tilt_level_angle_limit!.rodata:0x224",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_rodata_224"
+    },
+    {
+      "symbol": "hidden_base_hidden_base2p_tilt_level_angle_dead_zone!.rodata:0x228",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_rodata_228"
+    },
+    {
+      "symbol": "hidden_base_hidden_base2p_tilt_activation_radius!.rodata:0x240",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_rodata_240"
+    },
+    {
+      "symbol": "hidden_base_tilt_platform_update_float_zero!.rodata:0x23c",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_tilt_platform_update_float_zero"
+    }
+  ]
+}

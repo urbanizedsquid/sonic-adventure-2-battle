@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "FinalChaseUpgradeItemAndTriggerCollisionShapes!.data:0xa6e98",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_FinalChaseUpgradeItemAndTriggerCollisionShapes"
+    },
+    {
+      "symbol": "upgrade_item_display_vertical_pulse_scale!.data:0xa6e8c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_display_vertical_pulse_scale"
+    },
+    {
+      "symbol": "upgrade_item_pickup_sound_volume_offset!.data:0xa6e78",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_pickup_sound_volume_offset"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_start_color!.data:0xa6e90",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_start_color"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_end_color!.data:0xa6e94",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_end_color"
+    }
+  ]
+}

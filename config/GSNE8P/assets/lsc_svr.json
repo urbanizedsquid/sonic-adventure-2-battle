@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lsc_svr_e0004_can_not_open_format!.rodata:0x801772dc",
+      "format": "asset:u8:25",
+      "name": "ASSET_lsc_svr_e0004_can_not_open_format"
+    },
+    {
+      "symbol": "lsc_svr_e0006_illigal_member_nstm_fp_h_format!.rodata:0x801772f8",
+      "format": "asset:u8:43",
+      "name": "ASSET_lsc_svr_e0006_illigal_member_nstm_fp_h_format"
+    }
+  ]
+}

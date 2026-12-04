@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_model_6_polygons!.data:0x9a750",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_model_6_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_follower_models_and_motions_chunk_model_6_vertices!.data:0x9a784",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_hot_shot_grobo_follower_models_and_motions_chunk_model_6_vertices"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_model_set_signed_halfwords_4!.data:0x104bc0",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_shared_sikake_model_set_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_sikake_model_set_cnk_normal_stream76_records!.data:0x1051b0",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_shared_sikake_model_set_cnk_normal_stream76_records"
+    },
+    {
+      "symbol": "shared_sikake_model_set_signed_halfwords_6!.data:0x105d04",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_shared_sikake_model_set_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_sikake_model_set_cnk_normal_stream17_records!.data:0x105e58",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_sikake_model_set_cnk_normal_stream17_records"
+    },
+    {
+      "symbol": "shared_sikake_model_set_ginja_materials_1_group_2!.data:0x1061e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_model_set_ginja_materials_1_group_2"
+    },
+    {
+      "symbol": "shared_sikake_model_set_ginja_materials_2_group_2!.data:0x1063dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_model_set_ginja_materials_2_group_2"
+    },
+    {
+      "symbol": "shared_sikake_model_set_points_3_storage!.data:0x1064ec",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_shared_sikake_model_set_points_3_storage"
+    },
+    {
+      "symbol": "shared_sikake_model_set_vectors_3_storage!.data:0x1067bc",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_shared_sikake_model_set_vectors_3_storage"
+    },
+    {
+      "symbol": "shared_sikake_model_set_texture_coords_3!.data:0x106a8c",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_shared_sikake_model_set_texture_coords_3"
+    },
+    {
+      "symbol": "shared_sikake_model_set_ginja_materials_3_group_2!.data:0x106db0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_model_set_ginja_materials_3_group_2"
+    },
+    {
+      "symbol": "shared_sikake_model_set_bytes_4!.data:0x106e20",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_sikake_model_set_bytes_4"
+    },
+    {
+      "symbol": "shared_sikake_model_set_bytes_5!.data:0x106f20",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_shared_sikake_model_set_bytes_5"
+    }
+  ]
+}

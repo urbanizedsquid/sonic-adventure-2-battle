@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cart_cart_data_name!.data:0x3da4",
+      "format": "asset:u8:9",
+      "name": "ASSET_cart_cart_data_name"
+    },
+    {
+      "symbol": "cart_kart_ex_model_name!.data:0x3db0",
+      "format": "asset:u8:12",
+      "name": "ASSET_cart_kart_ex_model_name"
+    },
+    {
+      "symbol": "cart_rouge_big_name!.data:0x3d98",
+      "format": "asset:u8:9",
+      "name": "ASSET_cart_rouge_big_name"
+    },
+    {
+      "symbol": "cart_tails_big_name!.data:0x3d8c",
+      "format": "asset:u8:9",
+      "name": "ASSET_cart_tails_big_name"
+    }
+  ]
+}

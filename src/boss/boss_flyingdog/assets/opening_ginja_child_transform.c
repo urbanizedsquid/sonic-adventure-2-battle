@@ -1,0 +1,396 @@
+#include "assets/boss_fdogD/opening_ginja_child_transform.inc"
+
+#include <samt/core.h>
+#include <samt/ninja/gjmodel.h>
+
+size_assert(GJS_OBJECT, 0x38);
+
+GJS_OBJECT flying_dog_opening_ginja_models_geometry_object_1_child __attribute__((aligned(16))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_object_1_child
+};
+
+#include "assets/boss_fdogD/opening_ginja_ver.inc"
+
+#include <samt/core.h>
+#include <samt/ninja/gjmodel.h>
+
+NJS_POINT3 flying_dog_opening_ginja_vertices_and_materials_points[63] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_points
+};
+
+NJS_VECTOR flying_dog_opening_ginja_vertices_and_materials_vectors[63] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_vectors
+};
+
+NJS_TEX flying_dog_opening_ginja_vertices_and_materials_textures[176] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_textures
+};
+
+GJS_ARRAY flying_dog_opening_ginja_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/boss_fdogD/flying_dog/opening_ginja_models_geometry_object_1_model_vertex_arrays.inc"
+    opening_ginja_models_geometry_object_1_model_vertex_arrays_fields_0(flying_dog_opening_ginja_vertices_and_materials_points, flying_dog_opening_ginja_vertices_and_materials_vectors, flying_dog_opening_ginja_vertices_and_materials_textures),
+};
+
+GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_1[10] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_1
+};
+
+GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_2[1] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_2
+};
+GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_3[1] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_3
+};
+GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_4[1] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_4
+};
+GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_5[1] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_5
+};
+GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_6[2] = {
+ASSET_flying_dog_opening_ginja_vertices_and_materials_geometry_materials_6
+};
+
+#include "src/boss/boss_flyingdog/assets/opening_ginja_draw_lists.inc"
+
+#include <samt/core.h>
+#include <samt/ninja/gjmodel.h>
+
+size_assert(GJS_MESHSET, 16);
+
+extern GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_1[];
+extern GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_2[];
+extern GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_3[];
+extern GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_4[];
+extern GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_5[];
+extern GJS_MATERIAL flying_dog_opening_ginja_vertices_and_materials_geometry_materials_6[];
+extern u8 flying_dog_scene_model_mesh_bindings_geometry_meshes_1_display_list[];
+extern u8 flying_dog_scene_model_mesh_bindings_geometry_meshes_2_display_list[];
+extern u8 flying_dog_scene_model_mesh_bindings_geometry_meshes_3_display_list[];
+extern u8 flying_dog_scene_model_mesh_bindings_geometry_meshes_4_display_list[];
+extern u8 flying_dog_scene_model_mesh_bindings_geometry_meshes_5_display_list[];
+extern u8 flying_dog_scene_model_mesh_bindings_geometry_meshes_6_display_list[];
+
+GJS_MESHSET flying_dog_scene_model_mesh_bindings_geometry_meshes[6] = {
+#include "assets/boss_fdogD/flying_dog_scene_model_mesh_bindings_geometry_meshes.inc"
+    { flying_dog_scene_model_mesh_bindings_geometry_meshes_fields_0(flying_dog_opening_ginja_vertices_and_materials_geometry_materials_1, flying_dog_scene_model_mesh_bindings_geometry_meshes_1_display_list) },
+    { flying_dog_scene_model_mesh_bindings_geometry_meshes_fields_1(flying_dog_opening_ginja_vertices_and_materials_geometry_materials_2, flying_dog_scene_model_mesh_bindings_geometry_meshes_2_display_list) },
+    { flying_dog_scene_model_mesh_bindings_geometry_meshes_fields_2(flying_dog_opening_ginja_vertices_and_materials_geometry_materials_3, flying_dog_scene_model_mesh_bindings_geometry_meshes_3_display_list) },
+    { flying_dog_scene_model_mesh_bindings_geometry_meshes_fields_3(flying_dog_opening_ginja_vertices_and_materials_geometry_materials_4, flying_dog_scene_model_mesh_bindings_geometry_meshes_4_display_list) },
+    { flying_dog_scene_model_mesh_bindings_geometry_meshes_fields_4(flying_dog_opening_ginja_vertices_and_materials_geometry_materials_5, flying_dog_scene_model_mesh_bindings_geometry_meshes_5_display_list) },
+    { flying_dog_scene_model_mesh_bindings_geometry_meshes_fields_5(flying_dog_opening_ginja_vertices_and_materials_geometry_materials_6, flying_dog_scene_model_mesh_bindings_geometry_meshes_6_display_list) },
+};
+
+#include "assets/boss_fdogD/opening_ginja_child_transform_materials.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+
+size_assert(GJS_ARRAY, 16);
+size_assert(GJS_MATERIAL, 8);
+size_assert(GJS_MESHSET, 16);
+size_assert(GJS_MODEL, 36);
+size_assert(GJS_OBJECT, 56);
+
+#define GX_PRIMITIVE(command, count) (command), ((count) >> 8) & 255, (count) & 255
+#define GX_INDEX111(position, normal, uv) (position), (normal), (uv)
+
+extern GJS_OBJECT flying_dog_opening_ginja_models_geometry_object_1_child;
+extern GJS_ARRAY flying_dog_opening_ginja_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MESHSET flying_dog_scene_model_mesh_bindings_geometry_meshes[6];
+
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_1[10] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_1
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_1_1_display_list
+};
+GJS_MESHSET flying_dog_opening_ginja_models_geometry_meshes_1[1] = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_meshes_1.inc"
+    { flying_dog_opening_ginja_models_geometry_meshes_1_fields_0(flying_dog_opening_ginja_models_geometry_materials_1, flying_dog_opening_ginja_models_geometry_meshes_1_1_display_list) },
+};
+GJS_MODEL flying_dog_opening_ginja_models_geometry_object_1_model = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_1_model.inc"
+    flying_dog_opening_ginja_models_geometry_object_1_model_fields_0(flying_dog_opening_ginja_models_geometry_object_1_model_vertex_arrays, NULL, flying_dog_scene_model_mesh_bindings_geometry_meshes, flying_dog_opening_ginja_models_geometry_meshes_1)
+};
+GJS_OBJECT flying_dog_opening_ginja_models_geometry_object_1 = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_1.inc"
+    flying_dog_opening_ginja_models_geometry_object_1_fields_0(&flying_dog_opening_ginja_models_geometry_object_1_model, &flying_dog_opening_ginja_models_geometry_object_1_child)
+};
+
+NJS_POINT3 flying_dog_opening_ginja_models_points_1[24] = {
+ASSET_flying_dog_opening_ginja_models_points_1
+};
+NJS_VECTOR flying_dog_opening_ginja_models_vectors_1[24] = {
+ASSET_flying_dog_opening_ginja_models_vectors_1
+};
+NJS_TEX flying_dog_opening_ginja_models_textures_1[76] = {
+ASSET_flying_dog_opening_ginja_models_textures_1
+};
+GJS_ARRAY flying_dog_opening_ginja_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/boss_fdogD/flying_dog/opening_ginja_models_geometry_object_2_model_vertex_arrays.inc"
+    opening_ginja_models_geometry_object_2_model_vertex_arrays_fields_0(flying_dog_opening_ginja_models_points_1, flying_dog_opening_ginja_models_vectors_1, flying_dog_opening_ginja_models_textures_1),
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_2[10] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_2
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_3[1] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_3
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_4[1] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_4
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_2_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_2_1_display_list
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_2_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_2_2_display_list
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_2_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_2_3_display_list
+};
+GJS_MESHSET flying_dog_opening_ginja_models_geometry_meshes_2[3] = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_meshes_2.inc"
+    { flying_dog_opening_ginja_models_geometry_meshes_2_fields_0(flying_dog_opening_ginja_models_geometry_materials_2, flying_dog_opening_ginja_models_geometry_meshes_2_1_display_list) },
+    { flying_dog_opening_ginja_models_geometry_meshes_2_fields_1(flying_dog_opening_ginja_models_geometry_materials_3, flying_dog_opening_ginja_models_geometry_meshes_2_2_display_list) },
+    { flying_dog_opening_ginja_models_geometry_meshes_2_fields_2(flying_dog_opening_ginja_models_geometry_materials_4, flying_dog_opening_ginja_models_geometry_meshes_2_3_display_list) },
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_5[10] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_5
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_3_1_display_list
+};
+GJS_MESHSET flying_dog_opening_ginja_models_geometry_meshes_3[1] = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_meshes_3.inc"
+    { flying_dog_opening_ginja_models_geometry_meshes_3_fields_0(flying_dog_opening_ginja_models_geometry_materials_5, flying_dog_opening_ginja_models_geometry_meshes_3_1_display_list) },
+};
+GJS_MODEL flying_dog_opening_ginja_models_geometry_object_2_model = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_2_model.inc"
+    flying_dog_opening_ginja_models_geometry_object_2_model_fields_0(flying_dog_opening_ginja_models_geometry_object_2_model_vertex_arrays, NULL, flying_dog_opening_ginja_models_geometry_meshes_2, flying_dog_opening_ginja_models_geometry_meshes_3)
+};
+GJS_OBJECT flying_dog_opening_ginja_models_geometry_object_2 = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_2.inc"
+    flying_dog_opening_ginja_models_geometry_object_2_fields_0(&flying_dog_opening_ginja_models_geometry_object_2_model, &flying_dog_opening_ginja_models_geometry_object_1)
+};
+
+NJS_POINT3 flying_dog_opening_ginja_models_points_2[24] = {
+ASSET_flying_dog_opening_ginja_models_points_2
+};
+NJS_VECTOR flying_dog_opening_ginja_models_vectors_2[24] = {
+ASSET_flying_dog_opening_ginja_models_vectors_2
+};
+NJS_TEX flying_dog_opening_ginja_models_textures_2[76] = {
+ASSET_flying_dog_opening_ginja_models_textures_2
+};
+GJS_ARRAY flying_dog_opening_ginja_models_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/boss_fdogD/flying_dog/opening_ginja_models_geometry_object_3_model_vertex_arrays.inc"
+    opening_ginja_models_geometry_object_3_model_vertex_arrays_fields_0(flying_dog_opening_ginja_models_points_2, flying_dog_opening_ginja_models_vectors_2, flying_dog_opening_ginja_models_textures_2),
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_6[10] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_6
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_7[1] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_7
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_8[1] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_8
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_4_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_4_1_display_list
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_4_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_4_2_display_list
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_4_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_4_3_display_list
+};
+GJS_MESHSET flying_dog_opening_ginja_models_geometry_meshes_4[3] = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_meshes_4.inc"
+    { flying_dog_opening_ginja_models_geometry_meshes_4_fields_0(flying_dog_opening_ginja_models_geometry_materials_6, flying_dog_opening_ginja_models_geometry_meshes_4_1_display_list) },
+    { flying_dog_opening_ginja_models_geometry_meshes_4_fields_1(flying_dog_opening_ginja_models_geometry_materials_7, flying_dog_opening_ginja_models_geometry_meshes_4_2_display_list) },
+    { flying_dog_opening_ginja_models_geometry_meshes_4_fields_2(flying_dog_opening_ginja_models_geometry_materials_8, flying_dog_opening_ginja_models_geometry_meshes_4_3_display_list) },
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_9[10] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_9
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_5_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_5_1_display_list
+};
+GJS_MESHSET flying_dog_opening_ginja_models_geometry_meshes_5[1] = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_meshes_5.inc"
+    { flying_dog_opening_ginja_models_geometry_meshes_5_fields_0(flying_dog_opening_ginja_models_geometry_materials_9, flying_dog_opening_ginja_models_geometry_meshes_5_1_display_list) },
+};
+GJS_MODEL flying_dog_opening_ginja_models_geometry_object_3_model = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_3_model.inc"
+    flying_dog_opening_ginja_models_geometry_object_3_model_fields_0(flying_dog_opening_ginja_models_geometry_object_3_model_vertex_arrays, NULL, flying_dog_opening_ginja_models_geometry_meshes_4, flying_dog_opening_ginja_models_geometry_meshes_5)
+};
+GJS_OBJECT flying_dog_opening_ginja_models_geometry_object_3 = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_3.inc"
+    flying_dog_opening_ginja_models_geometry_object_3_fields_0(&flying_dog_opening_ginja_models_geometry_object_3_model, &flying_dog_opening_ginja_models_geometry_object_2)
+};
+GJS_OBJECT flying_dog_opening_ginja_models_geometry_object_4 = {
+ASSET_flying_dog_opening_ginja_models_geometry_object_4
+};
+
+NJS_POINT3 flying_dog_opening_ginja_models_points_3[24] = {
+ASSET_flying_dog_opening_ginja_models_points_3
+};
+NJS_VECTOR flying_dog_opening_ginja_models_vectors_3[24] = {
+ASSET_flying_dog_opening_ginja_models_vectors_3
+};
+NJS_TEX flying_dog_opening_ginja_models_textures_3[56] = {
+ASSET_flying_dog_opening_ginja_models_textures_3
+};
+GJS_ARRAY flying_dog_opening_ginja_models_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/boss_fdogD/flying_dog/opening_ginja_models_geometry_object_5_model_vertex_arrays.inc"
+    opening_ginja_models_geometry_object_5_model_vertex_arrays_fields_0(flying_dog_opening_ginja_models_points_3, flying_dog_opening_ginja_models_vectors_3, flying_dog_opening_ginja_models_textures_3),
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_10[10] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_10
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_11[1] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_11
+};
+GJS_MATERIAL flying_dog_opening_ginja_models_geometry_materials_12[2] = {
+ASSET_flying_dog_opening_ginja_models_geometry_materials_12
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_6_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_6_1_display_list
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_6_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_6_2_display_list
+};
+Uint8 flying_dog_opening_ginja_models_geometry_meshes_6_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_flying_dog_opening_ginja_models_geometry_meshes_6_3_display_list
+};
+GJS_MESHSET flying_dog_opening_ginja_models_geometry_meshes_6[3] = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_meshes_6.inc"
+    { flying_dog_opening_ginja_models_geometry_meshes_6_fields_0(flying_dog_opening_ginja_models_geometry_materials_10, flying_dog_opening_ginja_models_geometry_meshes_6_1_display_list) },
+    { flying_dog_opening_ginja_models_geometry_meshes_6_fields_1(flying_dog_opening_ginja_models_geometry_materials_11, flying_dog_opening_ginja_models_geometry_meshes_6_2_display_list) },
+    { flying_dog_opening_ginja_models_geometry_meshes_6_fields_2(flying_dog_opening_ginja_models_geometry_materials_12, flying_dog_opening_ginja_models_geometry_meshes_6_3_display_list) },
+};
+GJS_MODEL flying_dog_opening_ginja_models_geometry_object_5_model = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_5_model.inc"
+    flying_dog_opening_ginja_models_geometry_object_5_model_fields_0(flying_dog_opening_ginja_models_geometry_object_5_model_vertex_arrays, NULL, flying_dog_opening_ginja_models_geometry_meshes_6, NULL)
+};
+GJS_OBJECT flying_dog_opening_ginja_models_geometry_object_5 = {
+#include "assets/boss_fdogD/flying_dog_opening_ginja_models_geometry_object_5.inc"
+    flying_dog_opening_ginja_models_geometry_object_5_fields_0(&flying_dog_opening_ginja_models_geometry_object_5_model, &flying_dog_opening_ginja_models_geometry_object_4, &flying_dog_opening_ginja_models_geometry_object_3)
+};
+
+NJS_VECTOR flying_dog_opening_ginja_models_vectors_4[689] = {
+ASSET_flying_dog_opening_ginja_models_vectors_4
+};
+
+#include "assets/boss_fdogD/arena_vertex_and.inc"
+
+#include "assets/boss_fdogD/vertex_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+extern NJS_VECTOR flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_2_components[689];
+extern NJS_TEX flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_3_components[1691];
+
+NJS_VECTOR flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_2_components[689] = {
+ASSET_flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_3_components[1691] = {
+ASSET_flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_3_components
+};
+
+
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+
+size_assert(GJS_ARRAY, 16);
+size_assert(GJS_MATERIAL, 8);
+
+extern NJS_VECTOR flying_dog_opening_ginja_models_vectors_4[689];
+extern NJS_VECTOR flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_2_components[689];
+extern NJS_TEX flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_3_components[1691];
+
+GJS_ARRAY flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/boss_fdogD/flying_dog_arena_mesh_and_child_bindings_geometry_ob_arrays.inc"
+    { flying_dog_arena_mesh_and_child_bindings_geometry_ob_arrays_fields_0(flying_dog_opening_ginja_models_vectors_4) },
+    { flying_dog_arena_mesh_and_child_bindings_geometry_ob_arrays_fields_1(flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_2_components) },
+    { flying_dog_arena_mesh_and_child_bindings_geometry_ob_arrays_fields_2(flying_dog_arena_mesh_and_child_bindings_geometry_object_1_model_vertex_arrays_3_components) },
+    { flying_dog_arena_mesh_and_child_bindings_geometry_ob_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_1[10] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_1
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_2[2] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_2
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_3[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_3
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_4[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_4
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_5[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_5
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_6[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_6
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_7[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_7
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_8[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_8
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_9[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_9
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_10[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_10
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_11[2] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_11
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_12[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_12
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_13[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_13
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_14[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_14
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_15[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_15
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_16[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_16
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_17[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_17
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_18[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_18
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_19[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_19
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_20[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_20
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_21[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_21
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_22[1] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_22
+};
+GJS_MATERIAL flying_dog_arena_vertex_and_materials_geometry_materials_23[2] = {
+ASSET_flying_dog_arena_vertex_and_materials_geometry_materials_23
+};

@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_outside_camera_radius!.data:0x8d13c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D13C"
+    },
+    {
+      "symbol": "wild_canyon_outside_camera_height_limit!.data:0x8d138",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D138"
+    },
+    {
+      "symbol": "wild_canyon_layer_transition_lower_y!.data:0x8d134",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D134"
+    },
+    {
+      "symbol": "wild_canyon_layer_transition_upper_y!.data:0x8d130",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D130"
+    },
+    {
+      "symbol": "wild_canyon_player_light_near_ambient!.data:0x8d14c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D14C"
+    },
+    {
+      "symbol": "wild_canyon_player_light_far_ambient!.data:0x8d160",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D160"
+    },
+    {
+      "symbol": "wild_canyon_player_light_far_red!.data:0x8d154",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D154"
+    },
+    {
+      "symbol": "wild_canyon_player_light_far_green!.data:0x8d158",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D158"
+    },
+    {
+      "symbol": "wild_canyon_player_light_near_red!.data:0x8d140",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D140"
+    },
+    {
+      "symbol": "wild_canyon_player_light_near_green!.data:0x8d144",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D144"
+    },
+    {
+      "symbol": "wild_canyon_player_light_blend_radius!.data:0x8d168",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D168"
+    },
+    {
+      "symbol": "wild_canyon_calc_light_for_player_float_half!.data:0x8d15c",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_calc_light_for_player_float_half"
+    },
+    {
+      "symbol": "wild_canyon_calc_light_for_player_float_one_1!.data:0x8d148",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_calc_light_for_player_float_one_1"
+    },
+    {
+      "symbol": "wild_canyon_calc_light_for_player_float_one_2!.data:0x8d150",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_calc_light_for_player_float_one_2"
+    },
+    {
+      "symbol": "wild_canyon_calc_light_for_player_float_one_3!.data:0x8d164",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_calc_light_for_player_float_one_3"
+    },
+    {
+      "symbol": "wild_canyon_region_lighting_settings_lights!.data:0x8d16c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_wild_canyon_region_lighting_settings_lights"
+    },
+    {
+      "symbol": "captureContactDirection!.data:0x8d1a8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_captureContactDirection"
+    }
+  ]
+}

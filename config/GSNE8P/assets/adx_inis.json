@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "adxtInstallVsyncServer!.sdata:0x803ad730",
+      "format": "asset:s32",
+      "name": "ASSET_adxtInstallVsyncServer"
+    }
+  ]
+}

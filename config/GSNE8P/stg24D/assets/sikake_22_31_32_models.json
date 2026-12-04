@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_vertex_arrays_1_components!.data:0x8fb10",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_vertex_arrays_2_components!.data:0x8fbd0",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_vertex_arrays_3_components!.data:0x8fc90",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_geometry_meshes_1_materials!.data:0x8fd70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_geometry_meshes_2_materials!.data:0x8fdc0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_geometry_meshes_3_materials!.data:0x8fdc8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_geometry_meshes_1_display_list!.data:0x8fde0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_geometry_meshes_2_display_list!.data:0x8fe20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_geometry_meshes_3_display_list!.data:0x8fe60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_signed_halfwords!.data:0x8ff40",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_vertex_commands!.data:0x90074",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_vertex_commands"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_ninja_materials!.data:0x90218",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_ninja_materials"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_model_meshes_1_indices!.data:0x9022c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_model_points!.data:0x902a8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_model_points"
+    },
+    {
+      "symbol": "eternal_engine_sikake_22_31_32_models_model_normals!.data:0x90368",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eternal_engine_sikake_22_31_32_models_model_normals"
+    }
+  ]
+}

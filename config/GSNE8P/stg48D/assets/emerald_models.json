@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_path_count!.data:0x109f8c",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_path_count"
+    }
+  ]
+}

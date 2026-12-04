@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_meteor_bullet_smoke_base_radius!.data:0x3376c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_3376C"
+    },
+    {
+      "symbol": "cosmic_wall_meteor_bullet_smoke_radius_range!.data:0x33770",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_33770"
+    },
+    {
+      "symbol": "cosmic_wall_meteor_bullet_rotation_x!.data:0x33774",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_33774"
+    },
+    {
+      "symbol": "cosmic_wall_meteor_bullet_rotation_y!.data:0x33778",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_33778"
+    },
+    {
+      "symbol": "cosmic_wall_meteor_bullet_settings_unsigned_word!.data:0x33768",
+      "format": "asset:u32",
+      "name": "ASSET_cosmic_wall_meteor_bullet_settings_unsigned_word"
+    }
+  ]
+}

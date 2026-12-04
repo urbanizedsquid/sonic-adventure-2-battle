@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_scene_materials!.data:0x36178",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_short_city_2p_scene_materials"
+    },
+    {
+      "symbol": "short_city_2p_scene_vertex_arrays_colors_01!.data:0x360f0",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_short_city_2p_scene_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_city_2p_scene_vertex_arrays_positions!.data:0x35fe8",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_short_city_2p_scene_vertex_arrays_positions"
+    }
+  ]
+}

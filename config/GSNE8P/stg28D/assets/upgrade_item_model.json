@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_upgrade_item_model_signed_halfwords_1!.data:0xe2ecc",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_pyramid_cave_upgrade_item_model_signed_halfwords_1"
+    },
+    {
+      "symbol": "pyramid_cave_upgrade_item_model_vertex_commands!.data:0xe33fc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_pyramid_cave_upgrade_item_model_vertex_commands"
+    },
+    {
+      "symbol": "pyramid_cave_upgrade_item_model_signed_halfwords_2!.data:0xe3bc4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_upgrade_item_model_signed_halfwords_2"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_23_24_models_vertex_commands_1!.data:0xe3bf8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pyramid_cave_sikake_23_24_models_vertex_commands_1"
+    },
+    {
+      "symbol": "pyramid_cave_upgrade_item_model_signed_halfwords_3!.data:0xe3ca0",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_pyramid_cave_upgrade_item_model_signed_halfwords_3"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_23_24_models_vertex_commands_2!.data:0xe3d7c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_pyramid_cave_sikake_23_24_models_vertex_commands_2"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "shared_model_resources_components_2!.data:0x1c5bc",
+      "format": "asset:Uint32:148",
+      "name": "ASSET_shared_model_resources_components_2"
+    },
+    {
+      "symbol": "shared_model_resources_components_6!.data:0x1ddb0",
+      "format": "asset:Uint32:154",
+      "name": "ASSET_shared_model_resources_components_6"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet16Entry0DisplayList!.data:0x1cbe0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_shared_model_resources_display_list_copy_21"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet16Entry2DisplayList!.data:0x1cd40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_model_resources_display_list_copy_23"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet21Entry0DisplayList!.data:0x1e3e0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_shared_model_resources_display_list_copy_31"
+    },
+    {
+      "symbol": "shared_model_resources_points_15!.data:0x1becc",
+      "format": "asset:NJS_POINT3:148",
+      "name": "ASSET_shared_model_resources_points_15"
+    },
+    {
+      "symbol": "shared_model_resources_points_19!.data:0x1d678",
+      "format": "asset:NJS_POINT3:154",
+      "name": "ASSET_shared_model_resources_points_19"
+    },
+    {
+      "symbol": "shared_model_resources_polygon_list_14!.data:0x1eac0",
+      "format": "asset:Sint16:148",
+      "name": "ASSET_shared_model_resources_polygon_list_14"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_15!.data:0x1c80c",
+      "format": "asset:NJS_TEX:196",
+      "name": "ASSET_shared_model_resources_texcoords_15"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_19!.data:0x1e018",
+      "format": "asset:NJS_TEX:192",
+      "name": "ASSET_shared_model_resources_texcoords_19"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_14!.data:0x1ebe8",
+      "format": "asset:CnkDiffuseStream22",
+      "name": "ASSET_shared_model_resources_vertex_commands_14"
+    }
+  ]
+}

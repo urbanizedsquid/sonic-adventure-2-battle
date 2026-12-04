@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_carryable_reward_prop_aligned_scalar_records!.rodata:0x1370",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_green_forest_carryable_reward_prop_aligned_scalar_records"
+    },
+    {
+      "symbol": "green_forest_carryable_reward_prop_minimum_opacity!.rodata:0x136c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_3_rodata_136C"
+    },
+    {
+      "symbol": "green_forest_minimal_drop_base_chance!.rodata:0x1360",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_3_rodata_1360"
+    },
+    {
+      "symbol": "green_forest_carryable_reward_prop_velocity_damping!.rodata:0x1358",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_3_rodata_1358"
+    },
+    {
+      "symbol": "green_forest_minimal_drop_random_unit!.rodata:0x1348",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_3_rodata_1348"
+    },
+    {
+      "symbol": "green_forest_carryable_prop_fade_player_radius!.rodata:0x1368",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_3_rodata_1368"
+    },
+    {
+      "symbol": "green_forest_movable_object_update_float_three!.rodata:0x1364",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_green_forest_movable_object_update_float_three"
+    },
+    {
+      "symbol": "green_forest_movable_object_update_float_two!.rodata:0x135c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_green_forest_movable_object_update_float_two"
+    }
+  ]
+}

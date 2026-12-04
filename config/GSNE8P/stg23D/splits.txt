@@ -1,0 +1,1187 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg23_hiddenbase/assets/crash_fragment_flame_textures.c:
+	.data       start:0x000F37E0 end:0x000F38C0
+
+STAGE/stg23_hiddenbase/assets/explosion_textures.c:
+	.data       start:0x000F38F8 end:0x000F39A0 align:8
+
+STAGE/stg23_hiddenbase/assets/rocket_thrust_texture_names.c:
+	.data       start:0x000F42D0 end:0x000F43B8
+
+STAGE/stg23_hiddenbase/assets/splash_textures.c:
+	.data       start:0x000F4610 end:0x000F46D8 align:8
+
+STAGE/stg23_hiddenbase/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x000F48C0 end:0x000F61C0 align:32
+
+
+STAGE/stg23_hiddenbase/assets/solid_motion_model.c:
+	.data       start:0x001089C0 end:0x001090C8 align:8
+
+STAGE/stg23_hiddenbase/assets/dust_textures.c:
+	.data       start:0x00138BF8 end:0x00138CA0
+
+STAGE/stg23_hiddenbase/assets/gora_scene_geometry.c:
+	.data       start:0x0015E0A0 end:0x0015EA08
+
+STAGE/stg23_hiddenbase/assets/sikake_46_47_models.c:
+	.data       start:0x00002140 end:0x00002440 align:32
+
+STAGE/stg23_hiddenbase/assets/koteidai_models_and_textures.c:
+	.data       start:0x000CF4C0 end:0x000D10E4 align:32
+
+
+
+
+
+
+
+STAGE/stg23_hiddenbase/stage_render_resources.c:
+	.text       start:0x0001EEB0 end:0x0001F8B4
+	.rodata     start:0x00000B50 end:0x00000B70
+	.bss start:0x000006A8 end:0x000006AC align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg23_hidden_base/enemy_shouko.c:
+	.text        start:0x00050060 end:0x0005270C
+	.rodata      start:0x00001978 end:0x00001A08
+	.data        start:0x00154F68 end:0x00158ADC align:8
+	.bss         start:0x00002DE0 end:0x00002DE4 align:8
+
+
+STAGE/stg23_hidden_base/animated_enemy.c:
+	.text       start:0x0004CCFC end:0x0004DB18
+	.rodata     start:0x00001890 end:0x000018D8
+	.data       start:0x0014AC50 end:0x0014CB54 align:8
+	.bss        start:0x00002DC0 end:0x00002DC4 align:8
+
+
+
+
+
+STAGE/stg23_hiddenbase/pillar_phase.c:
+	.text       start:0x000065D8 end:0x0000688C
+	.rodata     start:0x00000208 end:0x00000244
+
+STAGE/stg23_hiddenbase/layered_pillar_phase.c:
+	.text        start:0x000062BC end:0x000065D8
+	.rodata      start:0x000001F0 end:0x00000208
+
+
+
+
+
+
+STAGE/stg23_hiddenbase/iron_container_direct.c:
+	.text       start:0x000004AC end:0x00000EBC
+	.rodata     start:0x00000008 end:0x00000050
+	.data start:0x00000660 end:0x00001308 align:32
+
+STAGE/stg23_hidden_base/fabsf.c:
+	.text       start:0x00000EBC end:0x00001A28
+	.rodata     start:0x00000050 end:0x000000A8
+
+STAGE/stg23_hiddenbase/falling_placement.c:
+	.text       start:0x00001A28 end:0x00001D60
+	.text       start:0x00001D60 end:0x00001DCC
+	.rodata     start:0x000000A8 end:0x000000D0
+
+
+common/collision_mode_callbacks.c:
+	.text       start:0x00001DCC end:0x00002584
+	.rodata     start:0x000000D0 end:0x000000E4
+
+STAGE/stg23_hiddenbase/breakable_wall.c:
+	.text       start:0x00002584 end:0x00003060
+	.text        start:0x00003060 end:0x00003064
+	.rodata     start:0x000000E8 end:0x000000F8
+
+
+STAGE/stg23_hiddenbase/stacked_layer_root.c:
+	.text       start:0x00003064 end:0x00004718
+	.rodata     start:0x000000F8 end:0x00000160
+	.data start:0x00081A68 end:0x00084020 align:8
+
+
+
+
+
+
+STAGE/stg23_hiddenbase/fence.c:
+	.text       start:0x00004D60 end:0x00005160
+	.rodata     start:0x00000180 end:0x000001A0
+
+STAGE/stg23_hidden_base/o_hashira.c:
+	.text       start:0x000052A8 end:0x000062BC
+	.rodata     start:0x000001A0 end:0x000001F0
+
+
+
+
+
+
+
+stg23D/koteidai.c:
+	.text       start:0x000071B8 end:0x0000758C
+	.rodata     start:0x00000258 end:0x00000260
+
+
+STAGE/stg23_hidden_base/draw_stretched_stage_panel.c:
+	.text       start:0x0000758C end:0x00007714
+	.rodata     start:0x00000260 end:0x00000270
+
+STAGE/stg23_hiddenbase/planar_offset.c:
+	.text       start:0x00007714 end:0x00007780
+
+STAGE/stg23_hiddenbase/scaled_model_draw.c:
+	.text       start:0x00007780 end:0x00007B44
+
+STAGE/stg23_hiddenbase/tint_vertices.c:
+	.text       start:0x00007B44 end:0x00007BD0
+
+stg23D/oil.c:
+	.text       start:0x00007BD0 end:0x00007F34
+	.rodata     start:0x00000270 end:0x0000028C
+
+stg23D/pillar.c:
+	.text       start:0x00007F34 end:0x00008148
+	.rodata     start:0x00000290 end:0x00000294
+
+
+STAGE/stg23_hiddenbase/o_staff.c:
+	.text       start:0x000089A4 end:0x00009100
+	.rodata     start:0x000002F0 end:0x00000334
+	.data       start:0x000E0250 end:0x000E29A4 align:8
+
+STAGE/stg23_hiddenbase/breakable_prop.c:
+	.text       start:0x00009100 end:0x000091FC
+	.text       start:0x000091FC end:0x00009514
+	.rodata     start:0x00000338 end:0x00000348
+
+
+STAGE/stg23_hiddenbase/ugokidai.c:
+	.text       start:0x00009514 end:0x00009AE8
+	.rodata     start:0x00000348 end:0x00000358
+
+
+STAGE/stg23_hiddenbase/o_weed.c:
+	.text        start:0x00009AE8 end:0x00009C70
+	.rodata      start:0x00000358 end:0x00000360
+
+STAGE/stg23_hiddenbase/player_motion_shutdown.c:
+	.text       start:0x00009C70 end:0x00009E48
+	.data       start:0x000EA590 end:0x000EED00 align:8
+
+common/stage_entry.c:
+	.text       start:0x00009E48 end:0x00009E74
+
+STAGE/stg23_hiddenbase/stage_setup.c:
+	.text       start:0x00009E74 end:0x0000A880
+	.rodata     start:0x00000360 end:0x00000438
+	.data       start:0x000F0AC8 end:0x000F32D0 align:8
+	.bss start:0x00000010 end:0x00000224 align:8
+
+STAGE/stg23_hiddenbase/opaque_explosion.c:
+	.text       start:0x0000A880 end:0x0000AE10
+	.rodata     start:0x00000438 end:0x00000458
+	.data start:0x000F32D0 end:0x000F3308 align:8
+
+STAGE/stg23_hiddenbase/contact_capture_trail.c:
+	.text       start:0x0000B190 end:0x0000F2CC
+	.text       start:0x0000F2CC end:0x0000F358
+	.rodata     start:0x00000458 end:0x0000055C
+
+stg23D/assets/capture_registry_storage.c:
+	.bss start:0x00000228 end:0x00000630 align:8
+
+
+
+STAGE/stg23_hiddenbase/region_query.c:
+	.text       start:0x0000F358 end:0x0000F484
+	.rodata     start:0x00000560 end:0x0000056C
+	.bss start:0x00000630 end:0x00000634 align:8
+
+STAGE/stg23_hiddenbase/scaled_effect_model.c:
+	.text       start:0x0000F484 end:0x0000F54C
+	.rodata     start:0x00000570 end:0x00000578
+
+common/crash_debris_with_task_state/ef_crash3d.c:
+	.text       start:0x0000F54C end:0x00011488
+	.rodata     start:0x00000578 end:0x000005DC
+	.bss start:0x00000640 end:0x00000648 align:8
+
+STAGE/stg23_hiddenbase/falling_particle.c:
+	.text       start:0x00011488 end:0x000116E4
+	.rodata     start:0x000005E0 end:0x00000608
+	.data start:0x000F38C0 end:0x000F38F8 align:8
+
+STAGE/stg23_hiddenbase/flash_effect.c:
+	.text       start:0x000116E4 end:0x00011D40
+	.rodata     start:0x00000608 end:0x00000640
+	.data start:0x000F39A0 end:0x000F3A00 align:8
+
+common/item_icons.c:
+	.text       start:0x00011D40 end:0x000127B4
+	.rodata     start:0x00000640 end:0x00000688
+
+STAGE/stg23_hiddenbase/spark_particle.c:
+	.text       start:0x000127B4 end:0x00012AC0
+	.rodata     start:0x00000688 end:0x000006B0
+	.data       start:0x000F3C40 end:0x000F3CD0 align:8
+
+STAGE/stg23_hiddenbase/stage_fog.c:
+	.text       start:0x00012AC0 end:0x000131E8
+	.rodata     start:0x000006B0 end:0x000006D8
+	.data start:0x000F3CD0 end:0x000F3D08 align:8
+	.bss start:0x00000648 end:0x00000660 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x000131E8 end:0x00013A78
+	.rodata     start:0x000006D8 end:0x0000071C
+
+common/ring_seed_effect.c:
+	.text       start:0x00013A78 end:0x00013D8C
+	.rodata     start:0x00000720 end:0x00000738
+
+STAGE/stg23_hidden_base/ring_seed_spark.c:
+	.text       start:0x00013D8C end:0x00014014
+	.text       start:0x00014014 end:0x00014120
+	.rodata     start:0x00000738 end:0x00000740
+
+
+STAGE/stg23_hiddenbase/smoke_particle.c:
+	.text       start:0x00014120 end:0x00015044
+	.rodata     start:0x00000740 end:0x000007A8
+	.data       start:0x000F3FB8 end:0x000F40C8
+
+STAGE/stg23_hiddenbase/collision_volume.c:
+	.text       start:0x00015044 end:0x000153E8
+	.rodata     start:0x000007A8 end:0x000007B0
+	.data start:0x000F40C8 end:0x000F41B8 align:8
+
+STAGE/stg23_hiddenbase/sine_particle.c:
+	.text       start:0x000153E8 end:0x00015A50
+	.rodata     start:0x000007B0 end:0x000007E4
+	.data       start:0x000F4260 end:0x000F42D0
+
+STAGE/stg23_hidden_base/drift_particle.c:
+	.text       start:0x00015A50 end:0x00016220
+	.rodata     start:0x000007E8 end:0x00000824
+	.data       start:0x000F43B8 end:0x000F4428 align:8
+
+
+STAGE/stg23_hiddenbase/randomized_particle.c:
+	.text       start:0x00016EB8 end:0x000172DC
+	.rodata     start:0x00000868 end:0x00000894
+	.data start:0x000F46D8 end:0x000F4748 align:8
+
+STAGE/stg23_hiddenbase/six_point_particle.c:
+	.text       start:0x000172DC end:0x00017AE4
+	.rodata     start:0x00000898 end:0x000008BC
+	.data       start:0x000F4748 end:0x000F4780 align:8
+	.bss start:0x00000668 end:0x00000674 align:8
+
+STAGE/stg23_hiddenbase/ef_tsuchi.c:
+	.text       start:0x00017AE4 end:0x00017CA0
+	.rodata     start:0x000008C0 end:0x000008E8
+	.data       start:0x000F4780 end:0x000F4814 align:8
+
+STAGE/stg23_hiddenbase/wphole.c:
+	.text       start:0x00017CA0 end:0x00018CE0
+	.rodata     start:0x000008E8 end:0x00000938
+	.data start:0x000F4818 end:0x000F4867 align:8
+
+
+
+STAGE/stg23_hiddenbase/launch_platform.c:
+	.text       start:0x00018E84 end:0x00019844
+	.text       start:0x00019844 end:0x00019CC8
+	.rodata     start:0x00000938 end:0x00000994
+	.bss        start:0x00000678 end:0x0000067C align:8
+	.text       start:0x00019CC8 end:0x00019EC4
+
+STAGE/stg23_hidden_base/bunchin_physics.c:
+	.text       start:0x00019EC4 end:0x0001B320
+	.rodata     start:0x00000998 end:0x000009DC
+	.data start:0x000F6F40 end:0x000F82D4 align:32
+	.bss start:0x00000680 end:0x00000684 align:8
+
+STAGE/stg23_hiddenbase/chao_key.c:
+	.text       start:0x0001B320 end:0x0001BDE0
+	.rodata     start:0x000009E0 end:0x00000A2C
+	.data       start:0x000F82D8 end:0x000F8B28 align:8
+	.bss start:0x00000688 end:0x0000068C align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001BDE0 end:0x0001C194
+	.rodata     start:0x00000A30 end:0x00000A50
+
+
+STAGE/stg23_hidden_base/iron_container.c:
+	.text       start:0x0001CB04 end:0x0001D71C
+	.rodata     start:0x00000A98 end:0x00000AE0
+	.bss        start:0x00000698 end:0x0000069C align:8
+	.data start:0x000F9E00 end:0x000FAAE8 align:32
+
+STAGE/stg23_hidden_base/wood_container.c:
+	.text       start:0x0001D71C end:0x0001E560
+	.rodata     start:0x00000AE0 end:0x00000B34
+	.bss        start:0x000006A0 end:0x000006A4 align:8
+	.data start:0x000FAB00 end:0x000FBAD8 align:32
+
+STAGE/stg23_hiddenbase/ring_placement.c:
+	.text       start:0x0001E560 end:0x0001EEB0
+	.rodata     start:0x00000B38 end:0x00000B4C
+	.data start:0x000FBAD8 end:0x000FBADD align:8
+
+
+STAGE/stg23_hiddenbase/placement_target.c:
+	.text       start:0x0001F8B4 end:0x000202D8
+	.rodata     start:0x00000B70 end:0x00000B90
+	.bss start:0x000006B0 end:0x00000CF8 align:8
+
+
+
+STAGE/stg23_hiddenbase/particle_emitter.c:
+	.text       start:0x000202D8 end:0x00020CAC
+	.rodata     start:0x00000B90 end:0x00000BC0
+	.data       start:0x000FCB88 end:0x000FCC04
+
+STAGE/stg23_hidden_base/emerald.c:
+	.text       start:0x00020CAC end:0x00023ABC
+	.rodata     start:0x00000BC0 end:0x00000C18
+	.bss start:0x00000CF8 end:0x00000CFC align:8
+	.data       start:0x000FCC08 end:0x000FD9F0 align:8
+
+
+STAGE/stg23_hiddenbase/goal_ring.c:
+	.text       start:0x00023ABC end:0x00024DD8
+	.rodata     start:0x00000C18 end:0x00000C70
+	.data       start:0x000FD9F0 end:0x001032E8 align:8
+	.bss        start:0x00000D00 end:0x00000D04
+
+
+STAGE/stg23_hiddenbase/hint_box.c:
+	.text       start:0x00024DD8 end:0x000257F8
+	.rodata     start:0x00000C70 end:0x00000C9C
+	.bss start:0x00000D08 end:0x00000D0C align:8
+
+STAGE/stg23_hiddenbase/rotating_platform.c:
+	.text       start:0x000257F8 end:0x00026364
+	.rodata     start:0x00000CA0 end:0x00000CC8
+	.data       start:0x001041C8 end:0x00105C14 align:8
+	.bss start:0x00000D10 end:0x00000D14 align:8
+
+STAGE/stg23_hiddenbase/ground_item_controller.c:
+	.text       start:0x00026364 end:0x0002750C
+	.rodata     start:0x00000CC8 end:0x00000D00
+	.bss start:0x00000D18 end:0x00000D1C align:8
+	.data start:0x00105C20 end:0x00106BF0 align:32
+
+
+
+
+STAGE/stg23_hidden_base/item_monitor.c:
+	.text       start:0x0002750C end:0x00028088
+	.text       start:0x00028088 end:0x000281B4
+	.data       start:0x00106BF0 end:0x00107698 align:8
+	.rodata     start:0x00000D00 end:0x00000D3C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x000281B4 end:0x00028E84
+	.data       start:0x00107698 end:0x00107FF0
+	.rodata     start:0x00000D40 end:0x00000D84
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x00028E84 end:0x00029838
+	.rodata     start:0x00000D88 end:0x00000DD4
+
+STAGE/stg23_hiddenbase/kd_door.c:
+	.text       start:0x00029838 end:0x0002A254
+	.rodata     start:0x00000DD8 end:0x00000E10
+
+stg23D/conditional_item.c:
+	.text       start:0x0002A254 end:0x0002A46C
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002A46C end:0x0002B3E0
+	.rodata     start:0x00000E10 end:0x00000E40
+
+common/conditional_spring.c:
+	.text       start:0x0002B3E0 end:0x0002B714
+
+common/activation_field.c:
+	.text       start:0x0002B714 end:0x0002C930
+	.rodata     start:0x00000E40 end:0x00000E68
+
+common/stage_interaction.c:
+	.text       start:0x0002C930 end:0x0002D394
+	.rodata     start:0x00000E68 end:0x00000E98
+
+STAGE/stg23_hiddenbase/upgrade_item.c:
+	.text       start:0x0002D394 end:0x0002F4E4
+	.rodata     start:0x00000E98 end:0x00000F08
+	.data start:0x001201F8 end:0x00120AF8 align:8
+	.bss start:0x00000D20 end:0x00000D28 align:8
+
+STAGE/stg23_hiddenbase/fragment_collapse.c:
+	.text       start:0x00034008 end:0x00034AD4
+	.rodata     start:0x00000FF0 end:0x00001038
+	.data start:0x001259A0 end:0x00127E40 align:32
+	.bss start:0x00000D38 end:0x00000D40 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00034B30 end:0x00036DEC
+	.rodata     start:0x00001038 end:0x000010D0
+	.data       start:0x00127E40 end:0x001296C0
+	.bss        start:0x00000D40 end:0x00000D50
+
+STAGE/stg23_hidden_base/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00036DEC end:0x00038A50
+	.rodata     start:0x000010D0 end:0x00001168
+	.data       start:0x001296C0 end:0x0012D38C align:32
+
+STAGE/stg23_hidden_base/switch_movable.c:
+	.text       start:0x00038A50 end:0x0003A700
+	.rodata     start:0x00001168 end:0x000011F8
+	.data start:0x0012D3A0 end:0x00130320 align:32
+
+STAGE/stg23_hidden_base/savepoint.c:
+	.text       start:0x0003A700 end:0x0003B790
+	.rodata     start:0x000011F8 end:0x0000122C
+	.data       start:0x00130320 end:0x0013267C
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0003BDF4 end:0x0003D2A0
+	.rodata     start:0x00001230 end:0x00001280
+
+STAGE/stg23_hiddenbase/o_skull.c:
+	.text       start:0x0003D2C0 end:0x0003DAF8
+	.rodata     start:0x00001280 end:0x000012B8
+
+stg23D/soap_switch.c:
+	.text       start:0x0003DAF8 end:0x0003DCE4
+
+STAGE/stg23_hiddenbase/o_solidbox.c:
+	.text       start:0x0003DCE4 end:0x0003E088
+	.rodata     start:0x000012B8 end:0x000012E0
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x0003E088 end:0x0003F1AC
+	.rodata     start:0x000012E0 end:0x0000133C align:8
+	.bss        start:0x00000D68 end:0x00000D6C align:8
+
+STAGE/stg23/player_dust.c:
+	.text       start:0x0003F1AC end:0x000412AC
+	.rodata     start:0x00001340 end:0x000013D4
+
+
+
+
+STAGE/stg23_hiddenbase/bouncing_switch.c:
+	.text       start:0x000412AC end:0x00041340
+	.text       start:0x00041340 end:0x000413B8
+	.text       start:0x000413B8 end:0x00042AF0
+	.rodata     start:0x000013D8 end:0x00001460
+
+
+
+STAGE/stg23_hiddenbase/streak.c:
+	.text       start:0x000442F0 end:0x000448A4
+	.rodata     start:0x000014C8 end:0x000014F0
+	.data       start:0x0013BB50 end:0x0013BB60 align:8
+
+
+STAGE/stg23_hiddenbase/enemy_bomb.c:
+	.text       start:0x000448A4 end:0x00046320
+	.rodata     start:0x000014F0 end:0x00001584
+	.data       start:0x0013BB60 end:0x0013CA2D align:8
+	.bss        start:0x00000D78 end:0x00000D7C align:8
+
+STAGE/stg23_hiddenbase/attachment_projectile.c:
+	.text       start:0x00046320 end:0x000472C0
+	.rodata     start:0x00001588 end:0x000015E0
+	.data       start:0x0013CA30 end:0x0013D7E0 align:8
+	.bss        start:0x00000D80 end:0x00000D84 align:8
+
+
+
+STAGE/stg23_hiddenbase/shrinking_sprite_with_texture_task.c:
+	.text       start:0x000472C0 end:0x00047830
+	.rodata     start:0x000015E0 end:0x00001620
+	.bss        start:0x00000D88 end:0x00000D8C align:8
+
+STAGE/stg23/enemy_bullet_with_cache.c:
+	.text       start:0x00047830 end:0x00048598
+	.rodata     start:0x00001620 end:0x00001668
+	.bss        start:0x00000D90 end:0x00000D94 align:8
+
+STAGE/stg23_hidden_base/enemy_laser.c:
+	.text       start:0x00048598 end:0x00049108
+	.rodata     start:0x00001668 end:0x000016A0
+	.bss        start:0x00000D98 end:0x00000D9C align:8
+	.data start:0x0013DBE0 end:0x0013DE48 align:8
+
+
+STAGE/stg23_hidden_base/enemy_light_sprite_queue.c:
+	.text       start:0x00049108 end:0x00049874
+	.rodata     start:0x000016A0 end:0x00001734
+	.bss start:0x00000DA0 end:0x00002DAC align:8
+
+
+STAGE/shared/timed_burst_with_texture_state/timed_burst_texture_state.c:
+	.text       start:0x00049874 end:0x0004ADE4
+	.rodata     start:0x00001738 end:0x000017F4
+	.data       start:0x001400D8 end:0x00140118
+	.bss start:0x00002DB0 end:0x00002DB4 align:8
+
+
+
+STAGE/stg23_hiddenbase/path_enemy_control.c:
+	.text       start:0x0004ADE4 end:0x0004CCFC
+	.rodata     start:0x000017F8 end:0x00001890
+	.data       start:0x00140118 end:0x0014AC50 align:8
+	.bss start:0x00002DB8 end:0x00002DC0 align:8
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x0004DB18 end:0x00050060
+	.rodata     start:0x000018D8 end:0x00001974
+	.data       start:0x00154F18 end:0x00154F64 align:8
+	.bss start:0x00002DC8 end:0x00002DDC align:8
+
+
+
+STAGE/hidden_base/e1000_enemy.c:
+	.text       start:0x0005270C end:0x000540A4
+	.rodata     start:0x00001A08 end:0x00001A78
+	.data       start:0x00158AE0 end:0x0015E0A0 align:8
+
+
+STAGE/stg23_hiddenbase/ground_enemy_variant.c:
+	.text       start:0x000540A4 end:0x00055C54
+	.rodata     start:0x00001A78 end:0x00001B20
+
+STAGE/stg23_hiddenbase/e_saru.c:
+	.text       start:0x00055C54 end:0x000571C8
+	.rodata     start:0x00001B20 end:0x00001BB0
+	.data       start:0x00160D48 end:0x00166FBD
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_00000000_text.c; complete allocated sections retained.
+STAGE/stg23_hiddenbase/chunk_prop.c:
+	.text        start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+	.data       start:0x00000000 end:0x00000558 align:8
+
+
+
+
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_00004D38_text.c; complete allocated sections retained.
+STAGE/stg23_hiddenbase/placement_target_actor.c:
+	.text       start:0x00004718 end:0x00004D60
+	.rodata     start:0x00000160 end:0x00000180
+	.bss        start:0x00000008 end:0x0000000C align:8
+	.data start:0x00084020 end:0x00084048 align:8
+
+STAGE/stg23_hiddenbase/corner_initializer.c:
+	.text       start:0x00005160 end:0x000052A8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_00005218_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_00016220_text.c; complete allocated sections retained.
+STAGE/stg23_hiddenbase/stage_collision_volumes.c:
+	.text       start:0x00016220 end:0x00016EB8
+	.data       start:0x000F4428 end:0x000F460C align:8
+	.rodata     start:0x00000828 end:0x00000868
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_00018CE0_text.c; complete allocated sections retained.
+STAGE/stg23_hiddenbase/stage_message_files.c:
+	.text        start:0x00018CE0 end:0x00018E84
+	.data start:0x000F48A0 end:0x000F48AD align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_000197A8_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_0003D2A0_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x0003D2A0 end:0x0003D2C0
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_000412AC_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_00044038_text.c; complete allocated sections retained.
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text        start:0x00044038 end:0x000442F0
+	.rodata     start:0x000014C0 end:0x000014C8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg23D/auto_00_000571C8_text.c; complete allocated sections retained.
+STAGE/stg23_hiddenbase/kyoko_enemy.c:
+	.text        start:0x000571C8 end:0x00059628
+	.data       start:0x00166FC0 end:0x0016AA2C align:8
+	.rodata     start:0x00001BB0 end:0x00001C70
+	.bss start:0x00002E60 end:0x00002E64 align:8
+
+
+
+
+
+
+
+
+
+stg23D/assets/sikake_18_19_models.c:
+	.data       start:0x00001320 end:0x00002138 align:32
+
+stg23D/assets/hasira_mixed_models.c:
+	.data start:0x000E7E20 end:0x000E9D7C align:32
+
+stg23D/assets/attachment_bullet_assets.c:
+	.data start:0x0013D7E0 end:0x0013DBE0 align:8
+
+
+
+stg23D/assets/ginja_scene_assets.c:
+	.data start:0x001364E0 end:0x00138BF4 align:32
+
+stg23D/assets/hidden_base_chunk_polygon.c:
+	.data       start:0x00079C58 end:0x00081A68 align:8
+
+
+
+
+
+stg23D/assets/hasira_scenery_materials.c:
+	.data start:0x000CEEE0 end:0x000CF23C align:32
+
+
+
+
+
+stg23D/assets/barrier_texture_tables.c:
+	.data       start:0x000F0090 end:0x000F0AC5 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg23D/assets/rotating_pickup_task_names.c:
+	.data start:0x00135828 end:0x00135848 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg23_hiddenbase/area_scenery.c:
+	.data       start:0x000D9048 end:0x000E024C align:8
+	.text       start:0x00008148 end:0x000089A4
+	.rodata     start:0x00000298 end:0x000002F0
+
+
+stg23D/assets/scene_geometry.c:
+	.data start:0x00002440 end:0x00079C54 align:32
+
+
+
+# Original unit src/OBJECT/stg23D/assets/data100_84FB0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_D7B60.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_DC5F8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_EA590.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_13CA60.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_D4560.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg23D/assets/hidden_base_stage_chunk.c:
+	.data       start:0x000D4560 end:0x000D9045 align:8
+
+# Original unit src/OBJECT/stg23D/assets/data100_8A1A0.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg23D/assets/hidden_base_stage_texture.c:
+	.data start:0x0008A1A0 end:0x0008A494 align:8
+
+# Original unit src/OBJECT/stg23D/assets/data100_D99E8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_D5768.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_F6200.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg23D/assets/animation_animated_textures.c:
+	.data start:0x000F6200 end:0x000F6320 align:8
+
+# Original unit src/OBJECT/stg23D/assets/data100_F44C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_83F00.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_83FC0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_1302C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_F3C40.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_E2968.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_F4488.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_13D7B0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_F4780.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_84048.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_F3308.c; typed stock Raw and final PLF exports exact.
+STAGE/stg23_hiddenbase/assets/stage_light_file_suffix.c:
+	.data start:0x000F3308 end:0x000F334C align:8
+
+# Original unit src/OBJECT/stg23D/assets/data100_F44B8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggm0046.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_DD508.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0143.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0138.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0192.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0188.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0123.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0039.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0041.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_13C7D0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0043.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0044.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/numeric/rodata_130.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg23D/assets/data100_DD980.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_E0580.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_DA420.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_84060.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg23D/assets/saku_chunk_pair_pointer.c:
+	.data       start:0x00084048 end:0x00087C4C align:8
+
+# Original unit src/OBJECT/stg23D/assets/data100_F2C60.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_0.c; typed stock Raw and final PLF exports exact.
+STAGE/stg23_hiddenbase/global_light_volume.c:
+	.data       start:0x00000558 end:0x00000641 align:8
+	.text       start:0x00000160 end:0x000004AC
+	.bss start:0x00000000 end:0x00000004 align:8
+
+# Original unit src/OBJECT/stg23D/assets/data100_D9320.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_D9C20.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_DA1D8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_D8B80.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0146.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0147.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_D4D40.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0136.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0187.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0203.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0186.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0122.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg23D/assets/data100_D5920.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0045.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0046.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/verified/partial_scalars_gc/stg23D_220.c; typed stock Raw and final PLF exports exact.
+
+STAGE/stg23/lighting.c:
+	.text       start:0x0000AE10 end:0x0000B190
+
+STAGE/stg23_hiddenbase/stage_services.c:
+	.text       start:0x0002F4E4 end:0x00034008
+	.data       start:0x00120B00 end:0x00125984 align:32
+	.rodata     start:0x00000F08 end:0x00000FEC
+
+common/message_cycle.c:
+	.text       start:0x0003B790 end:0x0003BDF4
+
+
+
+
+
+
+stg23D/assets/chunk_models.c:
+	.data       start:0x000D11B8 end:0x000D4560 align:8
+
+
+
+
+
+
+
+
+stg23D/assets/pyramid_race_render_objects.c:
+	.data start:0x00087C60 end:0x0008A19C align:32
+
+stg23D/assets/normal_chunk_bank.c:
+	.data start:0x0008A498 end:0x000CEEC8 align:8
+
+
+
+# Ninja model, motion, and resource definitions.
+stg23D/assets/rotating_and_tilting_platform_models.c:
+	.data start:0x000CF240 end:0x000CF4A4 align:32
+
+stg23D/assets/mobile_land_models.c:
+	.data start:0x000F65A0 end:0x000F6F28 align:8
+
+
+stg23D/assets/hint_box_overlay_assets.c:
+	.data start:0x00104020 end:0x001041C8 align:8
+
+
+
+
+
+stg23D/assets/sikake_47_model.c:
+	.data start:0x001362E0 end:0x001364D4 align:8
+
+
+
+stg23D/assets/mobile_land_model.c:
+	.data start:0x000F6320 end:0x000F65A0 align:8
+
+
+
+
+
+
+
+
+stg23D/assets/hint_box_collision.c:
+	.data start:0x001357F8 end:0x00135828 align:8
+
+
+
+stg23D/assets/crash_fragment_axis_map.c:
+	.data start:0x000F3798 end:0x000F37E0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg23D/assets/debris_piece_tables.c:
+	.data start:0x000E7C70 end:0x000E7E0C align:8
+
+
+
+
+
+
+stg23D/assets/activation_drifting_style.c:
+	.data start:0x000F4868 end:0x000F48A0 align:8
+
+
+
+
+
+
+
+
+
+
+stg23D/assets/chao_pipe_controls.c:
+	.data start:0x000F9600 end:0x000F9644 align:8
+
+
+
+stg23D/assets/hint_message_task_name.c:
+	.data start:0x00135848 end:0x0013585F align:8
+
+stg23D/assets/sikake_25_collision_and_textures.c:
+	.data start:0x001361A8 end:0x001362E0 align:8
+
+stg23D/assets/dust_particle_settings.c:
+	.data start:0x00138CA0 end:0x00138E16 align:8
+
+
+
+
+
+
+
+stg23D/assets/interaction_gc_object.c:
+	.data start:0x0010AE38 end:0x0010AE70 align:8
+
+
+
+
+
+stg23D/assets/backdrop_texture_list.c:
+	.data start:0x0014E6E8 end:0x0014E720 align:8
+
+
+
+
+
+stg23D/assets/model_uv_polygon_stream.c:
+	.data       start:0x0010C0D0 end:0x001201F7 align:8
+
+stg23D/assets/pressure_switch_texture_model.c:
+	.data       start:0x00138E18 end:0x00139E5C align:8
+
+stg23D/assets/expanding_projectile_resources.c:
+	.data start:0x0013DE48 end:0x0013E1B0 align:8
+
+stg23D/assets/kumi_model_variants.c:
+	.data       start:0x0014E720 end:0x00154F16 align:8
+
+
+
+
+
+
+STAGE/stg23_hiddenbase/falling_reward_box.c:
+	.data       start:0x000F9660 end:0x000F9DF0 align:32
+	.text       start:0x0001C194 end:0x0001CB04
+	.rodata     start:0x00000A50 end:0x00000A98
+	.bss        start:0x00000690 end:0x00000694 align:8
+
+stg23D/assets/sikake_31_32_models.c:
+	.data start:0x00108000 end:0x00108460 align:32
+
+stg23D/assets/kd_platform_render_controls.c:
+	.data start:0x001089A8 end:0x001089BC align:8
+
+STAGE/stg23_hiddenbase/spring_player_platform.c:
+	.data       start:0x00139E60 end:0x0013BB4C align:32
+	.text       start:0x00042AF0 end:0x00044038
+	.rodata     start:0x00001460 end:0x000014C0
+	.bss        start:0x00000D70 end:0x00000D74 align:8
+
+stg23D/assets/tubo_texture_and_chunk_models.c:
+	.data       start:0x000E29A8 end:0x000E7C6C align:8
+
+
+
+
+stg23D/assets/interaction_model_meshes.c:
+	.data start:0x0010A240 end:0x0010AE38 align:32
+
+
+
+stg23D/assets/uv_pad_collision.c:
+	.data start:0x000F61C0 end:0x000F61FD align:8
+
+
+stg23D/assets/golem_scene_chunk_models.c:
+	.data       start:0x0015EA08 end:0x00160D48 align:8
+
+
+
+
+
+
+
+
+stg23D/assets/interaction_messages.c:
+	.data start:0x0010AE70 end:0x0010AF08 align:8
+
+
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00034AD4 end:0x00034B30
+
+STAGE/stg23_hiddenbase/tilting_platform.c:
+	.text       start:0x0000688C end:0x000070F4
+	.rodata start:0x00000248 end:0x00000258 align:8
+	.text       start:0x000070F4 end:0x000071B8
+
+STAGE/stg23_hiddenbase/assets/barrier_textures.c:
+	.data       start:0x000EED00 end:0x000F0090
+
+STAGE/stg23_hiddenbase/assets/bombfire_model.c:
+	.data       start:0x000F3350 end:0x000F3798 align:8
+
+STAGE/stg23_hiddenbase/assets/item_icon_textures.c:
+	.data       start:0x000F3A00 end:0x000F3C3B align:8
+
+STAGE/stg23_hiddenbase/assets/lens_flare_textures.c:
+	.data       start:0x000F3D08 end:0x000F3FB8 align:8
+	.bss start:0x00000660 end:0x00000668 align:8
+
+
+STAGE/stg23_hiddenbase/assets/chao_pipe_model.c:
+	.data       start:0x000F8B28 end:0x000F9600
+
+
+STAGE/stg23_hiddenbase/assets/placement_target_models.c:
+	.data       start:0x000FBAE0 end:0x000FCB84 align:8
+
+
+STAGE/stg23_hiddenbase/assets/hint_box_textures.c:
+	.data       start:0x001032E8 end:0x00104020 align:8
+
+
+STAGE/stg23_hiddenbase/assets/vertex_models.c:
+	.data       start:0x001090E0 end:0x0010A240 align:32
+
+STAGE/stg23_hiddenbase/assets/upgrade_item_model.c:
+	.data       start:0x0010AF08 end:0x0010C0D0 align:8
+
+
+STAGE/stg23_hiddenbase/assets/sikake_12_13_16_models.c:
+	.data       start:0x00132680 end:0x001357F8 align:32
+
+STAGE/stg23_hiddenbase/assets/sikake_25_chunk_geometry.c:
+	.data       start:0x00135860 end:0x001361A8 align:8
+
+
+STAGE/stg23_hiddenbase/assets/timed_burst_models.c:
+	.data       start:0x0013E1B0 end:0x001400D8 align:8
+
+
+stg23D/assets/sarumat_diffuse_model.c:
+	.data       start:0x000D10E8 end:0x000D11B4 align:8
+
+stg23D/assets/plant_alpha_models.c:
+	.data       start:0x000E9D80 end:0x000EA590 align:8
+
+stg23D/assets/ring_group_textures.c:
+	.data       start:0x000F41B8 end:0x000F4260
+
+
+stg23D/assets/kdasiba_models.c:
+	.data       start:0x00108460 end:0x001089A8 align:8
+
+
+
+
+
+
+stg23D/assets/radical_highway_kumi_models.c:
+	.data       start:0x0014CB58 end:0x0014E6E6 align:8
+
+
+
+
+
+
+
+
+
+
+stg23D/assets/enemy_joint_state.c:
+	.bss        start:0x00002DE8 end:0x00002E5C align:8
+
+
+
+
+
+stg23D/assets/object_fog_state.c:
+	.bss start:0x00000638 end:0x0000063C align:8
+
+
+
+
+
+
+
+
+
+
+
+stg23D/assets/savepoint_with_aligned_hint_state.c:
+	.bss        start:0x00000D50 end:0x00000D68 align:8
+
+
+
+
+
+stg23D/assets/stage_dialogue_state.c:
+	.bss start:0x00000D28 end:0x00000D38 align:8

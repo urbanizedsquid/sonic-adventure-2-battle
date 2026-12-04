@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_trigger_active!.data:0x23b6ce",
+      "format": "asset:s8",
+      "name": "ASSET_city_escape_trigger_active"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_and_score_trigger_data_collision_shapes!.data:0x23b658",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_city_escape_upgrade_effect_and_score_trigger_data_collision_shapes"
+    },
+    {
+      "symbol": "upgrade_item_display_vertical_pulse_scale!.data:0x23b64c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_display_vertical_pulse_scale"
+    },
+    {
+      "symbol": "upgrade_item_pickup_sound_volume_offset!.data:0x23b638",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_pickup_sound_volume_offset"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_start_color!.data:0x23b650",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_start_color"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_end_color!.data:0x23b654",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_end_color"
+    },
+    {
+      "symbol": "city_escape_trigger_actions!.data:0x23b6b8",
+      "format": "asset:s16:11",
+      "name": "ASSET_city_escape_trigger_actions"
+    }
+  ]
+}

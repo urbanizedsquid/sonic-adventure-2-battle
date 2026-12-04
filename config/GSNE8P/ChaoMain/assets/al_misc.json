@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoDegreesToAngleUnits!.rodata:0x5f34",
+      "format": "asset:f32",
+      "name": "ASSET_ChaoDegreesToAngleUnits"
+    },
+    {
+      "symbol": "ChaoNegativeHalfTurnDegrees!.rodata:0x5f30",
+      "format": "asset:f32",
+      "name": "ASSET_ChaoNegativeHalfTurnDegrees"
+    },
+    {
+      "symbol": "chaoMissingTaskDistance!.rodata:0x5f00",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMissingTaskDistance"
+    },
+    {
+      "symbol": "chaoAimRadiansToAngleScale!.rodata:0x5f08",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_lbl_60_rodata_5F08"
+    },
+    {
+      "symbol": "chaoGroundStopSpeedThreshold!.rodata:0x5f1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5F1C"
+    },
+    {
+      "symbol": "chaoOnScreenBottomBoundary!.rodata:0x5f18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5F18"
+    },
+    {
+      "symbol": "chaoOnScreenRightBoundary!.rodata:0x5f14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5F14"
+    },
+    {
+      "symbol": "al_misc_float_zero!.rodata:0x5f10",
+      "format": "asset:f32",
+      "name": "ASSET_al_misc_float_zero"
+    }
+  ]
+}

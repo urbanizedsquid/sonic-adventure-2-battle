@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "WaterLayerSpacing!.rodata:0xbc",
+      "format": "asset:f32",
+      "name": "ASSET_WaterLayerSpacing"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceCarriedModelId!.data:0x277c4",
+      "format": "asset:u32",
+      "name": "ASSET_MadSpaceCarriedModelId"
+    },
+    {
+      "symbol": "mad_space_scene_collision_shapes_01!.data:0x277c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_mad_space_scene_collision_shapes_01"
+    },
+    {
+      "symbol": "mad_space_scene_collision_shapes_02!.data:0x27828",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_mad_space_scene_collision_shapes_02"
+    },
+    {
+      "symbol": "mad_space_scene_01_opaque_mesh_sets_display_list!.data:0x27720",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_scene_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_scene_materials_01!.data:0x276bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_scene_materials_01"
+    },
+    {
+      "symbol": "mad_space_scene_01_vertex_arrays_colors_01!.data:0x275f4",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_mad_space_scene_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_scene_01_vertex_arrays_positions!.data:0x2754c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_mad_space_scene_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_scene_uvs_01!.data:0x2762c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mad_space_scene_uvs_01"
+    }
+  ]
+}

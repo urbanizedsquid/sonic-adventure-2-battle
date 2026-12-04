@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_cnk_vertex_normal20_01!.data:0xc2b74",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_chase_cnk_vertex_normal20_01"
+    },
+    {
+      "symbol": "final_chase_cnk_vertex_normal20_02!.data:0xc2ec4",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_chase_cnk_vertex_normal20_02"
+    },
+    {
+      "symbol": "final_chase_cnk_vertex_normal34!.data:0xc26d4",
+      "format": "asset:Fields_R_u32_u32_A34_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_chase_cnk_vertex_normal34"
+    },
+    {
+      "symbol": "final_chase_enemy_bomb_chunk_model_01_polygon_commands!.data:0xc24a0",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_40_data_C24A0"
+    },
+    {
+      "symbol": "final_chase_enemy_bomb_chunk_model_02_polygon_commands!.data:0xc2a28",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_40_data_C2A28"
+    },
+    {
+      "symbol": "final_chase_enemy_bomb_chunk_model_03_polygon_commands!.data:0xc2d78",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_40_data_C2D78"
+    }
+  ]
+}

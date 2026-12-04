@@ -1,0 +1,812 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+stg55D/assets/object_fog_state.c:
+	.bss        start:0x000004B0 end:0x000004B4 align:8
+
+
+
+
+
+stg55D/assets/hint_box_message_state.c:
+	.bss        start:0x00000B70 end:0x00000B74 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg55D/assets/pressure_switch_models.c:
+	.data       start:0x00065540 end:0x000663B4 align:8
+
+stg55D/assets/sikake_25_chunk_model.c:
+	.data       start:0x00061E40 end:0x00062AB4 align:8
+
+
+stg55D/assets/sikake_31_32_models.c:
+	.data       start:0x00034560 end:0x000349C0 align:32
+
+
+
+
+
+stg55D/assets/sikake_38_39_models.c:
+	.data       start:0x00025B60 end:0x00027048 align:32
+
+
+
+
+
+stg55D/assets/expanding_projectile_models_and_textures.c:
+	.data       start:0x000698B8 end:0x00069E83 align:8
+
+
+stg55D/assets/ground_enemy_mode_1_assets.c:
+	.data       start:0x000862A0 end:0x00087C37 align:8
+
+
+stg55D/assets/ground_enemy_variant_models.c:
+	.data       start:0x000858A0 end:0x000862A0 align:8
+
+
+
+stg55D/assets/spring_sikake_models.c:
+	.data       start:0x00020E20 end:0x00023488 align:32
+
+
+stg55D/assets/ground_monitor_reward_models.c:
+	.data       start:0x00032180 end:0x00033BD0 align:32
+
+
+
+stg55D/assets/miu_cg009_stage_models.c:
+	.data       start:0x0000D0C0 end:0x0000F0F8 align:32
+
+
+
+
+
+
+stg55D/assets/spark_texture_names.c:
+	.data       start:0x00000000 end:0x00000128 align:8
+
+stg55D/assets/stage_effect_resources.c:
+	.data       start:0x00000140 end:0x00003BCC align:32
+
+
+
+
+stg55D/assets/sikake_12_13_16_models.c:
+	.data       start:0x0005EC60 end:0x00061E3F align:32
+
+
+stg55D/assets/vertex_models.c:
+	.data       start:0x00018D80 end:0x0001B0D4 align:8
+
+
+
+
+stg55D/assets/model_resources.c:
+	.data       start:0x0000A6A0 end:0x0000D0A8 align:32
+
+
+stg55D/assets/ginja_scene_assets.c:
+	.data start:0x00010BA0 end:0x00018CEC align:32
+
+
+stg55D/assets/sdk_scene_assets.c:
+	.data       start:0x0006BDF0 end:0x000766C0 align:8
+
+
+STAGE/stg55/animated_sprite.c:
+	.text       start:0x00000000 end:0x000001D4
+	.rodata     start:0x00000000 end:0x0000000C
+
+STAGE/stg55/mobile_platform.c:
+	.text       start:0x000001D4 end:0x000015E8
+	.text       start:0x000015E8 end:0x000016B4
+	.rodata     start:0x00000010 end:0x00000078 align:8
+
+
+
+STAGE/stg55_lost_colony_2p/lost_colony_fog_draw.c:
+	.text       start:0x000016B4 end:0x000024E0
+	.rodata     start:0x00000078 end:0x000000B8
+
+STAGE/stg55_lostcolony_2p/breakable_beacon.c:
+	.text       start:0x000024E0 end:0x000030CC
+	.rodata     start:0x000000B8 end:0x000000DC
+	.data       start:0x00003BE0 end:0x00005D10 align:32
+
+STAGE/stg55_lost_colony_2p/dmg_col_exec.c:
+	.text       start:0x000030CC end:0x00003E64
+	.rodata     start:0x000000E0 end:0x00000140 align:8
+	.data       start:0x00005D20 end:0x00009867 align:32
+
+STAGE/stg55_lostcolony_2p/rotating_collision_task.c:
+	.text       start:0x00003E64 end:0x00003F54
+	.text       start:0x00003F54 end:0x0000400C
+	.rodata     start:0x00000140 end:0x00000148
+	.data       start:0x00009880 end:0x0000A684 align:32
+
+STAGE/stg55_lost_colony_2p/stage_model_table_initialize.c:
+	.text       start:0x0000400C end:0x0000418C
+	.text       start:0x0000418C end:0x000043B4
+	.rodata     start:0x00000148 end:0x00000158
+
+STAGE/stg55_lost_colony_2p/o_fogcol.c:
+	.text       start:0x000043B4 end:0x000045A8
+	.rodata     start:0x00000158 end:0x00000168
+
+stg55D/retracting_platform.c:
+	.text       start:0x000045A8 end:0x00005C78
+	.text       start:0x00005C78 end:0x00005D60
+	.rodata     start:0x00000168 end:0x000001C8
+	.data       start:0x0000F0F8 end:0x0000F130 align:8
+
+
+STAGE/stg55_lost_colony_2p/player_light_region_destroy.c:
+	.text       start:0x00005D60 end:0x00005E00
+
+STAGE/stg55_lost_colony_2p/player_light_region_execute.c:
+	.text       start:0x00005E00 end:0x00005ED8
+	.rodata     start:0x000001C8 end:0x000001D0
+
+STAGE/stg55_lostcolony_2p/fogged_beacon.c:
+	.text       start:0x00005ED8 end:0x00006154
+	.rodata     start:0x000001D0 end:0x000001D4
+	.data       start:0x0000F140 end:0x00010038 align:32
+
+STAGE/stg55_lost_colony_2p/o_lazer.c:
+	.text       start:0x00006154 end:0x00006174
+	.text       start:0x00006174 end:0x00006E0C
+	.rodata     start:0x000001D8 end:0x000002EC align:8
+	.data       start:0x00010040 end:0x00010B94 align:32
+
+
+STAGE/stg55_lostcolony_2p/stage.c:
+	.text       start:0x00006E0C end:0x00007E28
+	.rodata     start:0x000002F0 end:0x00000360 align:8
+	.bss        start:0x00000000 end:0x0000009C
+	.data       start:0x00018CF0 end:0x00018D7E align:8
+
+
+STAGE/stg55_lostcolony_2p/sliding_panel.c:
+	.text       start:0x00007E28 end:0x00008DB0
+	.rodata     start:0x00000360 end:0x000003B0
+	.data       start:0x0001B6A0 end:0x0001F854 align:32
+
+STAGE/stg55_lostcolony_2p/com_obj_dmy_se.c:
+	.text       start:0x00009130 end:0x0000DF50
+	.rodata     start:0x000003B0 end:0x000004C4
+	.data       start:0x0001F858 end:0x0001FDB6 align:8
+	.bss        start:0x000000A0 end:0x000004A8 align:8
+
+STAGE/stg55_lostcolony_2p/region_query.c:
+	.text       start:0x0000DF50 end:0x0000E07C
+	.rodata     start:0x000004C8 end:0x000004D4
+	.bss        start:0x000004A8 end:0x000004AC align:8
+
+STAGE/stg55_lost_colony_2p/stage_scene_hooks.c:
+	.text       start:0x0000E07C end:0x0000E084
+
+STAGE/stg55_lost_colony_2p/blended_radius_chunk_draw.c:
+	.text       start:0x0000E084 end:0x0000E14C
+	.rodata     start:0x000004D8 end:0x000004E0
+
+STAGE/stg55_lost_colony_2p/ef_crash3d_extended.c:
+	.text       start:0x0000E14C end:0x000105D0
+	.rodata     start:0x000004E0 end:0x00000544
+	.bss        start:0x000004B8 end:0x000004C0 align:8
+
+STAGE/stg55/earth_shake.c:
+	.text       start:0x000105D0 end:0x00010B98
+	.rodata     start:0x00000548 end:0x00000570
+	.bss        start:0x000004C0 end:0x000004C4 align:8
+	.data       start:0x0001FDB8 end:0x0001FDEF align:8
+
+common/falling_particle.c:
+	.text       start:0x00010B98 end:0x00010DF4
+	.rodata     start:0x00000570 end:0x00000598
+
+common/flash_effect.c:
+	.text       start:0x00010DF4 end:0x00011450
+	.rodata     start:0x00000598 end:0x000005D0
+
+common/item_icons.c:
+	.text       start:0x00011450 end:0x00011EC4
+	.rodata     start:0x000005D0 end:0x00000618
+
+STAGE/stg55_lost_colony_2p/spark_particle.c:
+	.text       start:0x00011EC4 end:0x000121D0
+	.rodata     start:0x00000618 end:0x00000640
+	.data       start:0x00020240 end:0x000202D0 align:8
+
+common/lens_flare.c:
+	.text       start:0x000121D0 end:0x00012A60
+	.rodata     start:0x00000640 end:0x00000684
+
+STAGE/stg55_lostcolony_2p/ring_seed_effect.c:
+	.text       start:0x00012A60 end:0x00013108
+	.rodata     start:0x00000688 end:0x000006A4
+	.bss        start:0x000004C8 end:0x000004D0 align:8
+
+STAGE/stg55_lost_colony_2p/flutter_particle.c:
+	.text       start:0x00013108 end:0x000139C0
+	.rodata     start:0x000006A8 end:0x000006F0 align:8
+
+
+STAGE/stg55_lostcolony_2p/collision_volume.c:
+	.text       start:0x000139C0 end:0x00013D64
+	.rodata     start:0x000006F0 end:0x000006F8
+	.data       start:0x00020630 end:0x00020720 align:8
+
+common/sine_particle.c:
+	.text       start:0x00013D64 end:0x000143CC
+	.rodata     start:0x000006F8 end:0x0000072C
+
+STAGE/stg55_lost_colony_2p/drift_particle.c:
+	.text       start:0x000143CC end:0x00014E1C
+	.rodata     start:0x00000730 end:0x0000076C
+	.data       start:0x000207C8 end:0x00020A20 align:8
+
+
+common/snow_particle.c:
+	.text       start:0x00014E1C end:0x00015834
+	.rodata     start:0x00000770 end:0x000007B0
+
+common/randomized_particle.c:
+	.text       start:0x00015834 end:0x00015C58
+	.rodata     start:0x000007B0 end:0x000007DC
+
+STAGE/stg55_lostcolony_2p/six_point_particle.c:
+	.text       start:0x00015C58 end:0x00016460
+	.rodata     start:0x000007E0 end:0x00000804
+	.data       start:0x00020CB0 end:0x00020CE8 align:8
+	.bss        start:0x000004D0 end:0x000004DC align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00016460 end:0x0001661C
+	.rodata     start:0x00000808 end:0x00000830 align:8
+
+STAGE/stg55_lost_colony_2p/wphole.c:
+	.text       start:0x0001661C end:0x0001765C
+	.rodata     start:0x00000830 end:0x00000880
+	.data       start:0x00020CE8 end:0x00020E08 align:8
+
+STAGE/stg55_lost_colony_2p/stage_message_files_with_dense_tables.c:
+	.text       start:0x0001765C end:0x0001799C
+	.data       start:0x00020E08 end:0x00020E15 align:8
+
+stg55D/triple_spring.c:
+	.text       start:0x0001799C end:0x00017E38
+	.rodata     start:0x00000880 end:0x0000089C
+
+STAGE/stg55_lost_colony_2p/dash_pad_draw_chunk.c:
+	.text       start:0x00017E38 end:0x0001835C
+	.rodata     start:0x000008A0 end:0x000008C0 align:8
+	.bss        start:0x000004E0 end:0x000004E4 align:8
+
+common/mobile_land_repeat.c:
+	.text       start:0x0001835C end:0x000187E0
+	.rodata     start:0x000008C0 end:0x000008DC
+
+common/model_box_helpers.c:
+	.text       start:0x000187E0 end:0x000189DC
+
+STAGE/stg55_lostcolony_2p/bunchin.c:
+	.text       start:0x000189DC end:0x00019E38
+	.rodata     start:0x000008E0 end:0x00000924 align:8
+	.bss        start:0x000004E8 end:0x000004EC align:8
+	.data       start:0x000234A0 end:0x00024834 align:32
+
+STAGE/stg55_lostcolony_2p/chao_key.c:
+	.text       start:0x00019E38 end:0x0001A8F8
+	.rodata     start:0x00000928 end:0x00000974 align:8
+	.bss        start:0x000004F0 end:0x000004F4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001A8F8 end:0x0001ACAC
+	.rodata     start:0x00000978 end:0x00000998 align:8
+
+STAGE/stg55_lost_colony_2p/o_chao_container.c:
+	.text       start:0x0001ACAC end:0x0001B530
+	.text       start:0x0001B530 end:0x0001B61C
+	.rodata     start:0x00000998 end:0x000009E0
+	.bss        start:0x000004F8 end:0x000004FC align:8
+
+STAGE/shared/containers/iron_container_with_cache_state.c:
+	.text       start:0x0001B61C end:0x0001C234
+	.rodata     start:0x000009E0 end:0x00000A28
+	.bss        start:0x00000500 end:0x00000504 align:8
+
+STAGE/shared/containers/wood_container_with_state.c:
+	.text       start:0x0001C234 end:0x0001D078
+	.rodata     start:0x00000A28 end:0x00000A7C
+	.bss        start:0x00000508 end:0x0000050C align:8
+
+common/ring_placement.c:
+	.text       start:0x0001D078 end:0x0001D9C8
+	.rodata     start:0x00000A80 end:0x00000A94
+
+common/placement_target_registry.c:
+	.text       start:0x0001E3CC end:0x0001EFA8
+	.rodata     start:0x00000AB8 end:0x00000AD8
+
+STAGE/stg55_lostcolony_2p/particle_emitter.c:
+	.text       start:0x0001EFA8 end:0x0001F97C
+	.rodata     start:0x00000AD8 end:0x00000B08
+	.data       start:0x000290E8 end:0x00029164 align:8
+
+
+
+STAGE/stg55_lostcolony_2p/emerald.c:
+	.text       start:0x0001F97C end:0x0002252C
+	.rodata     start:0x00000B08 end:0x00000B58
+	.bss        start:0x00000B60 end:0x00000B64 align:8
+	.data       start:0x00029168 end:0x00029F5D align:8
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x0002252C end:0x0002278C
+	.rodata     start:0x00000B58 end:0x00000B60
+
+STAGE/stg55_lostcolony_2p/goal_ring.c:
+	.text       start:0x0002278C end:0x00023AA8
+	.rodata     start:0x00000B60 end:0x00000BB8
+	.bss        start:0x00000B68 end:0x00000B6C align:8
+	.data       start:0x00029F60 end:0x0002F848 align:8
+
+
+common/hint_box.c:
+	.text       start:0x00023B70 end:0x00024590
+	.rodata     start:0x00000BB8 end:0x00000BE4
+
+
+STAGE/shared/item_growth/ground_item_controller.c:
+	.text       start:0x000250FC end:0x000262A4
+	.rodata     start:0x00000C10 end:0x00000C48
+	.bss        start:0x00000B80 end:0x00000B84 align:8
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x000262A4 end:0x00026E20
+	.text       start:0x00026E20 end:0x00026F4C
+	.data       start:0x00033BD0 end:0x00033BF8
+	.rodata     start:0x00000C48 end:0x00000C84
+
+
+common/floating_reward_dispatch.c:
+	.text       start:0x00026F4C end:0x00027090
+	.data       start:0x00033BF8 end:0x00034550
+
+
+STAGE/stg55_lost_colony_2p/floating_reward.c:
+	.text       start:0x00027090 end:0x00027AF0
+	.text       start:0x00027AF0 end:0x00027D4C
+	.rodata     start:0x00000C88 end:0x00000CD8 align:8
+	.data       start:0x00034550 end:0x0003455C align:8
+
+
+STAGE/stg55_lostcolony_2p/stage_task_display.c:
+	.text       start:0x00027D4C end:0x00027D50
+
+STAGE/stg55_lostcolony_2p/stage_volume_setup.c:
+	.text       start:0x00027D50 end:0x00027D80
+
+STAGE/stg55_lost_colony_2p/o_kdasiba.c:
+	.text       start:0x00027D80 end:0x00028734
+	.rodata     start:0x00000CD8 end:0x00000D24
+	.data       start:0x000349C0 end:0x00034F08 align:8
+
+common/triggered_solid_motion.c:
+	.text       start:0x00028734 end:0x00029150
+	.rodata     start:0x00000D28 end:0x00000D5C
+
+stg55D/conditional_item.c:
+	.text       start:0x00029150 end:0x00029368
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00029368 end:0x0002A2DC
+	.rodata     start:0x00000D60 end:0x00000D90
+
+common/conditional_spring.c:
+	.text       start:0x0002A2DC end:0x0002A610
+
+STAGE/stg55_lost_colony_2p/kd_warp_hole.c:
+	.text       start:0x0002A610 end:0x0002B82C
+	.rodata     start:0x00000D90 end:0x00000DB8
+
+STAGE/stg55_lost_colony_2p/stage_interaction.c:
+	.text       start:0x0002B82C end:0x0002C290
+	.rodata     start:0x00000DB8 end:0x00000DE8
+	.data       start:0x00035640 end:0x00037468 align:32
+
+STAGE/stg55_lostcolony_2p/upgrade_item.c:
+	.text       start:0x0002C290 end:0x0002E3E0
+	.rodata     start:0x00000DE8 end:0x00000E58
+	.bss        start:0x00000B88 end:0x00000B90 align:8
+	.data       start:0x00038630 end:0x0004CA56 align:8
+
+stg55D/assets/omochao_models.c:
+	.data       start:0x0004D0E0 end:0x00051C47 align:32
+
+STAGE/stg55_lost_colony_2p/omochao_fallback_dialogue.c:
+	.text       start:0x0002EDF8 end:0x00033204
+	.rodata     start:0x00000E58 end:0x00000F3C
+	.data       start:0x00051C48 end:0x00051F64 align:8
+
+STAGE/stg55_lostcolony_2p/fragment_collapse.c:
+	.text       start:0x00033204 end:0x00033CD0
+	.rodata     start:0x00000F40 end:0x00000F88
+	.bss        start:0x00000BA0 end:0x00000BA8 align:8
+	.data       start:0x00051F80 end:0x00054420 align:32
+
+
+OBJECT/o_ring.c:
+	.text       start:0x00033D2C end:0x00035FE8
+	.rodata     start:0x00000F88 end:0x00001020
+	.data       start:0x00054420 end:0x00055CA0
+	.bss        start:0x00000BA8 end:0x00000BB8
+
+STAGE/stg55_lost_colony_2p/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00036010 end:0x00037C74
+	.rodata     start:0x00001020 end:0x000010B8
+	.data       start:0x00055CA0 end:0x0005996C align:32
+
+OBJECT/shared/switch_movable/switch_movable.c:
+	.text       start:0x00037C74 end:0x00039924
+	.rodata     start:0x000010B8 end:0x00001148
+
+stg55D/assets/sikake_model_set.c:
+	.data       start:0x00059980 end:0x0005C900 align:32
+
+STAGE/stg55_lost_colony_2p/savepoint.c:
+	.text       start:0x00039924 end:0x0003A9B4
+	.rodata     start:0x00001148 end:0x0000117C
+	.data       start:0x0005C900 end:0x0005EC5C align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0003B018 end:0x0003C4C4
+	.rodata     start:0x00001180 end:0x000011D0
+
+common/qfabsf.c:
+	.text       start:0x0003C4C4 end:0x0003C4E4
+
+STAGE/stg55_lostcolony_2p/o_skull.c:
+	.text       start:0x0003C4E4 end:0x0003CD1C
+	.rodata     start:0x000011D0 end:0x00001208
+
+stg55D/soap_switch.c:
+	.text       start:0x0003CD1C end:0x0003CF08
+
+STAGE/stg55_lost_colony_2p/o_solid_box.c:
+	.text       start:0x0003CF08 end:0x0003D240
+	.rodata     start:0x00001208 end:0x00001230
+
+STAGE/stg55_lost_colony_2p/o_spring.c:
+	.text       start:0x0003D2AC end:0x0003E3D0
+	.rodata     start:0x00001230 end:0x0000128C
+	.bss        start:0x00000BD0 end:0x00000BD4
+	.data       start:0x00062AC0 end:0x00065540 align:32
+
+common/phase_particle_core.c:
+	.text       start:0x0003E3D0 end:0x0003F580
+	.rodata     start:0x00001290 end:0x000012D0 align:8
+
+common/pressure_point_registry.c:
+	.text       start:0x0003F580 end:0x0003F614
+
+STAGE/stg55_lostcolony_2p/bouncing_switch_dispatch.c:
+	.text       start:0x0003F614 end:0x0003F68C
+
+
+STAGE/stg55_lostcolony_2p/bouncing_switch.c:
+	.text       start:0x0003F68C end:0x00040DC4
+	.rodata     start:0x000012D0 end:0x00001358
+
+common/spring_player_platform.c:
+	.text       start:0x00040DC4 end:0x0004230C
+	.rodata     start:0x00001358 end:0x000013B8
+	.data       start:0x00068068 end:0x000680AC
+
+STAGE/stg55_lost_colony_2p/o_wsmmls.c:
+	.text       start:0x0004230C end:0x00042394
+
+common/player_reward_trigger.c:
+	.text       start:0x00042394 end:0x000425C0
+	.rodata     start:0x000013B8 end:0x000013C0
+
+common/streak.c:
+	.text       start:0x00042724 end:0x00042CD8
+	.rodata     start:0x000013C8 end:0x000013F0
+
+common/enemy_bomb.c:
+	.text       start:0x00042CD8 end:0x00044754
+	.rodata     start:0x000013F0 end:0x00001484
+
+
+
+common/shrinking_sprite.c:
+	.text       start:0x00044754 end:0x00044CC4
+	.rodata     start:0x00001488 end:0x000014C8
+
+STAGE/stg55_lost_colony_2p/enemy_bullet.c:
+	.text       start:0x00044CC4 end:0x00045A2C
+	.rodata     start:0x000014C8 end:0x0000150C
+	.data       start:0x00069288 end:0x000698B4 align:8
+
+STAGE/stg55_lostcolony_2p/expanding_projectile.c:
+	.text       start:0x00045A2C end:0x000462A0
+	.text       start:0x000462A0 end:0x00046424
+	.rodata     start:0x00001510 end:0x00001548
+
+
+STAGE/stg55_lostcolony_2p/fade_sprite.c:
+	.text       start:0x00046424 end:0x00046A34
+	.rodata     start:0x00001548 end:0x000015DC
+	.bss        start:0x00000C00 end:0x00002C08 align:8
+
+common/enemy_light.c:
+	.text       start:0x00046A34 end:0x00046B90
+
+STAGE/stg55_lost_colony_2p/timed_burst_with_spawn.c:
+	.text       start:0x00046B90 end:0x00047FD4
+	.rodata     start:0x000015E0 end:0x0000169C
+	.data       start:0x00069E88 end:0x0006BDEB align:8
+	.text       start:0x00047FD4 end:0x00048100
+
+
+
+STAGE/stg55_lostcolony_2p/path_enemy.c:
+	.text       start:0x00048100 end:0x00049B90
+	.rodata     start:0x000016A0 end:0x00001738
+	.data       start:0x000766C0 end:0x000767E0 align:8
+
+common/path_enemy_control.c:
+	.text       start:0x00049B90 end:0x0004A018
+	.data       start:0x000767E0 end:0x00076928 align:8
+
+common/animated_enemy.c:
+	.text       start:0x0004A018 end:0x0004A054
+	.text       start:0x0004A054 end:0x0004AE34
+	.rodata     start:0x00001738 end:0x00001780
+	.data       start:0x00078810 end:0x0007882C align:8
+
+
+STAGE/stg04_fogjungle/kumi_enemy.c:
+	.text       start:0x0004AE34 end:0x0004D37C
+	.rodata     start:0x00001780 end:0x0000181C
+	.data       start:0x00080BF0 end:0x00080C3C
+
+
+common/textured_ground_enemy.c:
+	.text       start:0x0004D37C end:0x0004F458
+	.rodata     start:0x00001820 end:0x000018F0 align:8
+	.data       start:0x00087C38 end:0x00087C74
+
+
+
+common/golem_child_texture_tasks.c:
+	.text       start:0x0004F458 end:0x0004F494
+
+STAGE/stg55_lost_colony_2p/golem_child.c:
+	.text       start:0x0004F494 end:0x00052008
+	.text       start:0x00052008 end:0x0005211C
+	.rodata     start:0x000018F0 end:0x000019A0
+	.data       start:0x00087F78 end:0x0008E250 align:8
+
+
+STAGE/stg55/lighting.c:
+	.text       start:0x00008DB0 end:0x00009130
+
+STAGE/stg55_lostcolony_2p/stage_services.c:
+	.text       start:0x0002E3E0 end:0x0002EDF8
+
+common/message_cycle.c:
+	.text       start:0x0003A9B4 end:0x0003B018
+
+# Shared stage resource lifecycle and command processing.
+OBJECT/shared/stage_render_resources_with_state/stage_render_resources.c:
+	.text       start:0x0001D9C8 end:0x0001E3CC
+	.rodata     start:0x00000A98 end:0x00000AB8
+	.bss        start:0x00000510 end:0x00000514 align:8
+
+# Parent-owned collision lifecycle.
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00033CD0 end:0x00033D2C
+
+common/chunk_model_display.c:
+	.text       start:0x0003D240 end:0x0003D2AC
+
+
+common/message_file_cache.c:
+	.text       start:0x00023AA8 end:0x00023B70
+
+common/range_task_idle.c:
+	.text       start:0x00035FE8 end:0x00036010
+
+STAGE/stg55_lostcolony_2p/reward_trigger_display_hook.c:
+	.text       start:0x000425C0 end:0x000425C4
+
+STAGE/stg55_lost_colony_2p/chunk_prop.c:
+	.text       start:0x000425C4 end:0x00042724
+	.rodata     start:0x000013C0 end:0x000013C4
+	.data       start:0x000680B0 end:0x00068608
+
+
+
+stg55D/assets/huditem_icon_task.c:
+	.data       start:0x00020000 end:0x0002023B
+
+stg55D/assets/lens_flare_textures.c:
+	.data       start:0x000202D0 end:0x0002062C align:8
+
+
+stg55D/assets/ring_group_textures.c:
+	.data       start:0x00020720 end:0x000207C8
+
+
+
+stg55D/assets/eternal_engine_chao_key_models.c:
+	.data       start:0x00024838 end:0x00025038 align:8
+
+stg55D/assets/chao_pipe_model.c:
+	.data       start:0x00025088 end:0x00025B60
+
+stg55D/assets/wood_container_texture_list.c:
+	.data       start:0x00027060 end:0x00027F90 align:32
+
+
+
+stg55D/assets/eternal_engine_hint_box_textures.c:
+	.data       start:0x0002F848 end:0x00030580 align:8
+
+STAGE/stg55_lost_colony_2p/rotating_platform.c:
+	.data       start:0x00030728 end:0x00032174 align:8
+	.text       start:0x00024590 end:0x000250FC
+	.rodata     start:0x00000BE8 end:0x00000C10
+	.bss        start:0x00000B78 end:0x00000B7C align:8
+
+
+
+stg55D/assets/solid_motion_model.c:
+	.data       start:0x00034F20 end:0x00035628 align:8
+
+
+stg55D/assets/upgrade_item_model.c:
+	.data       start:0x00037468 end:0x00038630 align:8
+
+
+
+
+
+stg55D/assets/ginja_stage_models.c:
+	.data       start:0x000663C0 end:0x00068068 align:32
+
+
+stg55D/assets/enemy_bomb_models.c:
+	.data       start:0x00068608 end:0x00069288 align:8
+
+
+
+
+stg55D/assets/phasing_enemy_models.c:
+	.data       start:0x00076928 end:0x0007880F align:8
+
+stg55D/assets/radical_highway_kumi_models.c:
+	.data       start:0x00078830 end:0x0007A3B8 align:8
+
+stg55D/assets/textured_ground_enemy_models_and_motion.c:
+	.data       start:0x00080C40 end:0x000858A0 align:8
+
+
+
+stg55D/assets/golem_child_texture_list.c:
+	.data       start:0x00087C78 end:0x00087F78
+
+
+stg55D/assets/effect_chunk_geometry.c:
+	.data       start:0x0001B0D8 end:0x0001B684 align:8
+
+
+
+
+stg55D/assets/stage_particle_controls.c:
+	.data       start:0x0001FDF0 end:0x00020000 align:8
+
+
+
+stg55D/assets/snow_and_splash_particles.c:
+	.data       start:0x00020A20 end:0x00020CB0 align:8
+
+
+stg55D/assets/chao_key_runtime_controls.c:
+	.data       start:0x00025038 end:0x00025088 align:8
+
+
+
+stg55D/assets/hint_box_models.c:
+	.data       start:0x00030580 end:0x00030722 align:8
+
+stg55D/assets/upgrade_item_registry.c:
+	.data       start:0x0004CA58 end:0x0004D0CF align:8
+
+
+
+
+
+
+
+
+
+
+
+stg55D/assets/ring_target_models.c:
+	.data       start:0x00027F90 end:0x000290E4 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg55_lostcolony_2p/stage_dialogue_state.c:
+	.bss        start:0x00000B90 end:0x00000BA0 align:8
+
+STAGE/stg55_lostcolony_2p/savepoint_and_hint_state.c:
+	.bss        start:0x00000BB8 end:0x00000BD0 align:8
+
+STAGE/stg55_lostcolony_2p/projectile_texture_tasks.c:
+	.bss        start:0x00000BD8 end:0x00000BFC align:8
+
+STAGE/stg55_lostcolony_2p/enemy_and_path_runtime_state.c:
+	.bss        start:0x00002C08 end:0x00002C50 align:8
+
+
+
+
+stg55D/assets/kumi_texture_names.c:
+	.data       start:0x0007A3B8 end:0x0007A3F8 align:8
+
+stg55D/assets/kumi_enemy_variant_models_motions_and_textures.c:
+	.data       start:0x0007A3F8 end:0x00080BEE align:8
+
+
+
+
+
+
+stg55D/assets/kdasiba_bob_settings.c:
+	.data       start:0x00034F08 end:0x00034F1C align:8
+
+
+stg55D/assets/placement_registry_with_trigger_state.c:
+	.bss        start:0x00000518 end:0x00000B60 align:8

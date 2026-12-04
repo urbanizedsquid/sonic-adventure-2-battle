@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "EventEventSelectEventCaption!.rodata:0xd8",
+      "format": "asset:Fields_R_A3_u32_E",
+      "name": "ASSET_EventEventSelectEventCaption"
+    },
+    {
+      "symbol": "EventEventSelectSeTblValues!.rodata:0xe4",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:1",
+      "name": "ASSET_EventEventSelectSeTblValues"
+    },
+    {
+      "symbol": "EventEventSelectSignedWordValues!.data:0x1028",
+      "format": "asset:s32:31",
+      "name": "ASSET_EventEventSelectSignedWordValues"
+    },
+    {
+      "symbol": "EventEventSelectSignedByteValues!.data:0x10a8",
+      "format": "asset:s8:800",
+      "name": "ASSET_EventEventSelectSignedByteValues"
+    }
+  ]
+}

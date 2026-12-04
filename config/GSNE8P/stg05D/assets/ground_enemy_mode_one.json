@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_ground_enemy_mode_1_uvprogram_records!.data:0xa7a34",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_A2_s16_E_R_s16_s16_A7_A2_s16_E_R_s16_s16_A7_A2_s16_E_E",
+      "name": "ASSET_lbl_5_data_A7A34"
+    },
+    {
+      "symbol": "pumpkin_textured_ground_enemy_variant_data!.data:0xa659c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_lbl_5_data_A659C"
+    },
+    {
+      "symbol": "pumpkin_textured_ground_enemy_variant_data_2!.data:0xa6b64",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_lbl_5_data_A6B64"
+    },
+    {
+      "symbol": "pumpkin_textured_ground_enemy_variant_data_3!.data:0xa6e44",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_lbl_5_data_A6E44"
+    },
+    {
+      "symbol": "pumpkin_hill_textured_ground_enemy_chunk_model_04_polygon_list!.data:0xa751c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_5_data_A751C"
+    },
+    {
+      "symbol": "wild_canyon_2p_ground_enemy_mode_1_normal_vertices_14!.data:0xa63f0",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_lbl_5_data_A63F0"
+    },
+    {
+      "symbol": "wild_canyon_2p_ground_enemy_mode_1_normal_vertices_16!.data:0xa6c68",
+      "format": "asset:Fields_R_u32_u16_u16_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_lbl_5_data_A6C68"
+    },
+    {
+      "symbol": "pumpkin_hill_textured_ground_enemy_chunk_model_04_vertex_list!.data:0xa768c",
+      "format": "asset:Fields_R_u32_u16_u16_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_lbl_5_data_A768C"
+    },
+    {
+      "symbol": "wild_canyon_2p_ground_enemy_mode_1_normal_vertices_30!.data:0xa6838",
+      "format": "asset:Fields_R_u32_u16_u16_A30_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_lbl_5_data_A6838"
+    },
+    {
+      "symbol": "wild_canyon_2p_ground_enemy_mode_1_normal_vertices_44!.data:0xa70a0",
+      "format": "asset:Fields_R_u32_u16_u16_A44_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_lbl_5_data_A70A0"
+    },
+    {
+      "symbol": "pumpkin_textured_ground_enemy_variant_data_4!.data:0xa7988",
+      "format": "asset:Fields_R_u32_A3_f32_E:2",
+      "name": "ASSET_lbl_5_data_A7988"
+    },
+    {
+      "symbol": "pumpkin_textured_ground_enemy_variant_data_5!.data:0xa79a8",
+      "format": "asset:Fields_R_u32_A3_f32_E:2",
+      "name": "ASSET_lbl_5_data_A79A8"
+    },
+    {
+      "symbol": "textured_ground_enemy_collision_shapes!.data:0xa7ad0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_textured_ground_enemy_collision_shapes"
+    },
+    {
+      "symbol": "dry_lagoon_ground_enemy_mode_1_assets_chunk_models_1_polygon_list!.data:0xa6310",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_lbl_18_data_1313F0"
+    }
+  ]
+}

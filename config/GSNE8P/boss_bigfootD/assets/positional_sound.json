@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_pitch_update_float_16384!.rodata:0x530",
+      "format": "asset:f32",
+      "name": "ASSET_big_foot_pitch_update_float_16384"
+    }
+  ]
+}

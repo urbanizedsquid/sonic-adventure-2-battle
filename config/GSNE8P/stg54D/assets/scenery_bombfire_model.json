@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_flame02_name!.data:0x135160",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame02_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame03_name!.data:0x135168",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame03_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame04_name!.data:0x135170",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame04_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame05_name!.data:0x135178",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame05_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame06_name!.data:0x135180",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame06_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame07_name!.data:0x135188",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame07_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame08_name!.data:0x135190",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame08_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame09_name!.data:0x135198",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame09_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_flame10_name!.data:0x1351a0",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_flame10_name"
+    }
+  ]
+}

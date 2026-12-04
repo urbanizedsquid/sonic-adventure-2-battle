@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cart_rocket_thrust_model_polygon_commands!.data:0x2ee9c4",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_cart_rocket_thrust_model_polygon_commands"
+    },
+    {
+      "symbol": "cart_rocket_thrust_vertex_commands!.data:0x2eed98",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_cart_rocket_thrust_vertex_commands"
+    }
+  ]
+}

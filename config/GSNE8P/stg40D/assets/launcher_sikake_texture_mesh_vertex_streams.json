@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_object_meshes_object_05!.data:0xb1238",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_final_chase_object_meshes_object_05"
+    },
+    {
+      "symbol": "final_chase_object_meshes_polygons_06!.data:0xb16ec",
+      "format": "asset:Sint16:79",
+      "name": "ASSET_final_chase_object_meshes_polygons_06"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_06!.data:0xb178c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_final_chase_object_meshes_vertices_06"
+    },
+    {
+      "symbol": "final_chase_object_meshes_polygons_02!.data:0xb010c",
+      "format": "asset:Sint16:317",
+      "name": "ASSET_final_chase_object_meshes_polygons_02"
+    },
+    {
+      "symbol": "final_chase_object_meshes_polygons_03!.data:0xb06cc",
+      "format": "asset:Sint16:311",
+      "name": "ASSET_final_chase_object_meshes_polygons_03"
+    },
+    {
+      "symbol": "final_chase_object_meshes_polygons_04!.data:0xb0c80",
+      "format": "asset:Sint16:313",
+      "name": "ASSET_final_chase_object_meshes_polygons_04"
+    },
+    {
+      "symbol": "final_chase_object_meshes_polygons_05!.data:0xb1270",
+      "format": "asset:Sint16:215",
+      "name": "ASSET_final_chase_object_meshes_polygons_05"
+    },
+    {
+      "symbol": "final_chase_object_meshes_polygons_07!.data:0xb18a8",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_final_chase_object_meshes_polygons_07"
+    },
+    {
+      "symbol": "final_chase_object_meshes_polygons_08!.data:0xb1c34",
+      "format": "asset:Sint16:363",
+      "name": "ASSET_final_chase_object_meshes_polygons_08"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_01!.data:0xafdc8",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_final_chase_object_meshes_vertices_01"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_02!.data:0xb0388",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_final_chase_object_meshes_vertices_02"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_03!.data:0xb093c",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_final_chase_object_meshes_vertices_03"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_04!.data:0xb0ef4",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_final_chase_object_meshes_vertices_04"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_05!.data:0xb1420",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_final_chase_object_meshes_vertices_05"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_07!.data:0xb1a40",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_final_chase_object_meshes_vertices_07"
+    },
+    {
+      "symbol": "final_chase_object_meshes_vertices_08!.data:0xb1f0c",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_final_chase_object_meshes_vertices_08"
+    }
+  ]
+}

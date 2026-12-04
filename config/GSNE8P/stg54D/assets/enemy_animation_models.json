@@ -1,0 +1,929 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_01_model_polygon_commands!.data:0x17e280",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_01!.data:0x17e5c8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_02_model_polygon_commands!.data:0x17e9cc",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_02!.data:0x17eb0c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_03_model_polygon_commands!.data:0x17ecb8",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_03!.data:0x17ed30",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_04_model_polygon_commands!.data:0x17ee1c",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_04!.data:0x17ee88",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_05_model_polygon_commands!.data:0x17ef74",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_05!.data:0x17f0b4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_06_model_polygon_commands!.data:0x17f260",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_06!.data:0x17f2d8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_06"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_07_model_polygon_commands!.data:0x17f3c4",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_07_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_07!.data:0x17f430",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_07"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_08_model_polygon_commands!.data:0x17f51c",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_08_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_08!.data:0x17f640",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_08"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_09_model_polygon_commands!.data:0x17f7a4",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_09_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_09!.data:0x17f824",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_09"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_10_model_polygon_commands!.data:0x17f910",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_10_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_10!.data:0x17f960",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_10"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_11_model_polygon_commands!.data:0x17fa4c",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_11_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_11!.data:0x17fb70",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_11"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_12_model_polygon_commands!.data:0x17fcd4",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_12_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_12!.data:0x17fd54",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_12"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_13_model_polygon_commands!.data:0x17fe40",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_13_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_13!.data:0x17fe90",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_13"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_14_model_polygon_commands!.data:0x17ff7c",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_14_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_14!.data:0x1800d0",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_14"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_model_polygon_commands!.data:0x18033c",
+      "format": "asset:Sint16:126",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_vertex_commands_15!.data:0x180438",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_vertex_commands_15"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_01!.data:0x1805b4",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_01!.data:0x1805e4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_02!.data:0x180614",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_02!.data:0x180644",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_03!.data:0x180674",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_03!.data:0x1806a4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_04!.data:0x1806d4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_05!.data:0x180704",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_04!.data:0x180734",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_06!.data:0x180764",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_06"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_07!.data:0x180794",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_07"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_08!.data:0x1807c4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_08"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_05!.data:0x1807f4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_09!.data:0x180814",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_09"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_10!.data:0x180844",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_10"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_11!.data:0x180874",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_11"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_06!.data:0x1808a4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_06"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_12!.data:0x1808c4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_12"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_13!.data:0x1808f4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_13"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_14!.data:0x180924",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_14"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_15!.data:0x180954",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_15"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_07!.data:0x180a80",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_07"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_16!.data:0x180ab0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_16"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_08!.data:0x180ae0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_08"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_17!.data:0x180b10",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_17"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_09!.data:0x180b40",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_09"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_18!.data:0x180b70",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_18"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_19!.data:0x180ba0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_19"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_20!.data:0x180bd0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_20"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_10!.data:0x180c00",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_10"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_21!.data:0x180c30",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_21"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_22!.data:0x180c60",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_22"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_23!.data:0x180c90",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_23"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_11!.data:0x180cc0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_11"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_24!.data:0x180ce0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_24"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_25!.data:0x180d10",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_25"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_26!.data:0x180d40",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_26"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_12!.data:0x180d70",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_12"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_27!.data:0x180d90",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_27"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_28!.data:0x180dc0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_28"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_29!.data:0x180df0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_29"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_30!.data:0x180e20",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_30"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_13!.data:0x180f4c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_13"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_31!.data:0x180f9c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_31"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_14!.data:0x180fec",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_14"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_32!.data:0x18103c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_32"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_15!.data:0x18108c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_15"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_33!.data:0x1810dc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_33"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_34!.data:0x18112c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_34"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_35!.data:0x18117c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_35"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_16!.data:0x1811cc",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_16"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_36!.data:0x18121c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_36"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_37!.data:0x18126c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_37"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_38!.data:0x1812bc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_38"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_17!.data:0x18130c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_17"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_39!.data:0x18132c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_39"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_40!.data:0x18137c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_40"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_41!.data:0x1813cc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_41"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_18!.data:0x18141c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_18"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_42!.data:0x18143c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_42"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_43!.data:0x18148c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_43"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_44!.data:0x1814dc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_44"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_45!.data:0x18152c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_45"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_19!.data:0x181678",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_19"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_46!.data:0x1816b8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_46"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_20!.data:0x181714",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_20"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_47!.data:0x181754",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_47"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_21!.data:0x181794",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_21"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_48!.data:0x1817d4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_48"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_22!.data:0x181814",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_22"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_49!.data:0x181854",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_49"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_50!.data:0x181894",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_50"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_51!.data:0x1818d4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_51"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_23!.data:0x181914",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_23"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_52!.data:0x181954",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_52"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_53!.data:0x181994",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_53"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_54!.data:0x1819d4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_54"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_24!.data:0x181a14",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_24"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_55!.data:0x181a34",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_55"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_56!.data:0x181a74",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_56"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_57!.data:0x181ab4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_57"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_25!.data:0x181af4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_25"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_58!.data:0x181b14",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_58"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_59!.data:0x181b54",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_59"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_60!.data:0x181b94",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_60"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_61!.data:0x181bd4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_61"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_26!.data:0x181d10",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_26"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_62!.data:0x181d90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_62"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_27!.data:0x181e2c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_27"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_63!.data:0x181eac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_63"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_28!.data:0x181f2c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_28"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_64!.data:0x181fac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_64"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_29!.data:0x18202c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_29"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_65!.data:0x1820ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_65"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_66!.data:0x18212c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_66"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_67!.data:0x1821ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_67"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_30!.data:0x18222c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_30"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_68!.data:0x1822ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_68"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_69!.data:0x18232c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_69"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_70!.data:0x1823ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_70"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_31!.data:0x18242c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_31"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_71!.data:0x18244c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_71"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_72!.data:0x1824cc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_72"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_73!.data:0x18254c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_73"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_32!.data:0x1825cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_32"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_74!.data:0x1825ec",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_74"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_75!.data:0x18266c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_75"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_76!.data:0x1826ec",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_76"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_77!.data:0x18276c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_77"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_33!.data:0x1828e8",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_33"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_78!.data:0x182948",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_78"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_34!.data:0x1829c4",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_34"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_79!.data:0x182a64",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_79"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_35!.data:0x182b04",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_35"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_80!.data:0x182ba4",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_80"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_36!.data:0x182c44",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_36"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_81!.data:0x182ce4",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_81"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_82!.data:0x182d84",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_82"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_83!.data:0x182e24",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_83"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_37!.data:0x182ec4",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_37"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_84!.data:0x182f64",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_84"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_85!.data:0x183004",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_85"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_86!.data:0x1830a4",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_86"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_38!.data:0x183144",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_38"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_87!.data:0x183164",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_87"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_88!.data:0x183204",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_88"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_89!.data:0x1832a4",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_89"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_39!.data:0x183344",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_39"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_90!.data:0x183364",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_90"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_91!.data:0x183404",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_91"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_92!.data:0x1834a4",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_92"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_93!.data:0x183544",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_93"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_40!.data:0x1836e0",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_40"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_94!.data:0x183740",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_94"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_41!.data:0x1837bc",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_41"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_95!.data:0x18384c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_95"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_42!.data:0x1838dc",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_42"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_96!.data:0x18396c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_96"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_43!.data:0x1839fc",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_43"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_97!.data:0x183a8c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_97"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_98!.data:0x183b1c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_98"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_99!.data:0x183bac",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_99"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_44!.data:0x183c3c",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_44"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_100!.data:0x183ccc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_100"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_101!.data:0x183d5c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_101"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_102!.data:0x183dec",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_102"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_45!.data:0x183e7c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_45"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_103!.data:0x183e9c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_103"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_104!.data:0x183f2c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_104"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_105!.data:0x183fbc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_105"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_float_keys_46!.data:0x18404c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_float_keys_46"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_106!.data:0x18406c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_106"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_107!.data:0x1840fc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_107"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_108!.data:0x18418c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_108"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_animation_models_angle_keys_109!.data:0x18421c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_pyramid_cave_2p_enemy_animation_models_angle_keys_109"
+    }
+  ]
+}

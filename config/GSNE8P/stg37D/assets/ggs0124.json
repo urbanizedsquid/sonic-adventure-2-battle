@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_ggs0124_model_vertices!.data:0xed93c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A55_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_rouge_ggs0124_model_vertices"
+    },
+    {
+      "symbol": "chain_enemy_ggs0124_model_polygon_list!.data:0xed560",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_shared_chain_enemy_polygon_list_copy_2"
+    }
+  ]
+}

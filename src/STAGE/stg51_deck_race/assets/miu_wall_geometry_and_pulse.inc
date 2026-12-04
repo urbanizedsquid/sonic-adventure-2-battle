@@ -1,0 +1,137 @@
+#include "assets/stg51D/miu_wall_geometry_and_pulse.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+
+#define GX_PRIMITIVE(command, count) command, ((count) >> 8) & 255, (count) & 255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+
+
+extern NJS_TEXLIST short_deck_2p_stage_wall_model_variants_texture_list;
+extern GJS_ARRAY short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays[4];
+extern GJS_MATERIAL short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_mesh_materials[10];
+
+Uint8 short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p/miu_wall_geometry_and_pulse_01_transparent_mesh_sets.inc"
+    { miu_wall_geometry_and_pulse_01_transparent_mesh_sets_fields_0(short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_mesh_materials, short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_miu_wall_geometry_and_pulse_01_model = {
+#include "assets/stg51D/short_deck_2p_miu_wall_geometry_and_pulse_01_model.inc"
+    short_deck_2p_miu_wall_geometry_and_pulse_01_model_fields_0(short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays, NULL, NULL, short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_miu_wall_geometry_and_pulse_object_01 = {
+#include "assets/stg51D/short_deck_2p_miu_wall_geometry_and_pulse_object_01.inc"
+    short_deck_2p_miu_wall_geometry_and_pulse_object_01_fields_0(&short_deck_2p_miu_wall_geometry_and_pulse_01_model, NULL, NULL)
+};
+
+NJS_POINT3 short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_positions[86] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_colors_01[86] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_uvs_02[90] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays[4] = {
+#include "assets/stg51D/short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays.inc"
+    { short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_fields_0(short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_positions) },
+    { short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_fields_1(short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_colors_01) },
+    { short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_fields_2(short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_uvs_02) },
+    { short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_03
+};
+
+Uint8 short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_01[224] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_02
+};
+
+Uint8 short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_03[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets[4] = {
+#include "assets/stg51D/short/deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets.inc"
+    { deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_fields_0(short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials, short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list) },
+    { deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_fields_1(short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_01, short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_01) },
+    { deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_fields_2(short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_02, short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_02) },
+    { deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_fields_3(short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_03, short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MATERIAL short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p/miu_wall_geometry_and_pulse_02_transparent_mesh_sets.inc"
+    { miu_wall_geometry_and_pulse_02_transparent_mesh_sets_fields_0(short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_mesh_materials, short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_miu_wall_geometry_and_pulse_02_model = {
+#include "assets/stg51D/short_deck_2p_miu_wall_geometry_and_pulse_02_model.inc"
+    short_deck_2p_miu_wall_geometry_and_pulse_02_model_fields_0(short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays, NULL, short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets, short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_deck_2p_miu_wall_geometry_and_pulse_object_02 = {
+#include "assets/stg51D/short_deck_2p_miu_wall_geometry_and_pulse_object_02.inc"
+    short_deck_2p_miu_wall_geometry_and_pulse_object_02_fields_0(&short_deck_2p_miu_wall_geometry_and_pulse_02_model, &short_deck_2p_miu_wall_geometry_and_pulse_object_01, NULL)
+};
+
+NJS_TEXLIST *short_deck_2p_miu_wall_geometry_and_pulse_texture_list_table[2] = { &short_deck_2p_stage_wall_model_variants_texture_list, NULL };
+
+CCL_INFO short_deck_2p_miu_wall_geometry_and_pulse_collision_shapes[1] = {
+ASSET_short_deck_2p_miu_wall_geometry_and_pulse_collision_shapes
+};
+
+f32 shortdeck_2p_o_signal_float_value =
+ASSET_lbl_51_data_19F24
+;
+
+f32 deck_race_signal_tilt_scale =
+ASSET_lbl_51_data_19F28
+;

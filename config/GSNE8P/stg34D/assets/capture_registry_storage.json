@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_lighting_values!.data:0x157284",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_cannons_core_sonic_basic_surface_model_pair_lighting_values"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_exec_voice_volume!.data:0x15730c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_34_data_15730C"
+    },
+    {
+      "symbol": "cannonscoresonic_capture_registry_word_values!.data:0x157310",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_34_data_157310"
+    },
+    {
+      "symbol": "cannonscoresonic_capture_registry_word_values_2!.data:0x157314",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_34_data_157314"
+    },
+    {
+      "symbol": "cannonscoresonic_capture_registry_word_values_3!.data:0x157318",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_34_data_157318"
+    },
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_01_model_face_indices!.data:0x157080",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_34_data_157080"
+    },
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_points_01!.data:0x1570a4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_sonic_basic_surface_model_pair_points_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_vectors_01!.data:0x1570d4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_sonic_basic_surface_model_pair_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_ninja_materials!.data:0x157164",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_basic_surface_model_pair_ninja_materials"
+    },
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_02_model_face_indices!.data:0x157178",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_34_data_157178"
+    },
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_points_02!.data:0x15719c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_sonic_basic_surface_model_pair_points_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_basic_surface_model_pair_vectors_02!.data:0x1571cc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_sonic_basic_surface_model_pair_vectors_02"
+    }
+  ]
+}

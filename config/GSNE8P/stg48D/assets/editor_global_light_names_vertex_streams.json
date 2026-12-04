@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_assets_680_01_opaque_mesh_sets_display_list!.data:0x860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_hidden_base_2p_assets_680_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_01_opaque_mesh_sets_display_list_01!.data:0x880",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_hidden_base_2p_assets_680_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_01_opaque_mesh_sets_mesh_materials!.data:0x7f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hidden_base_2p_assets_680_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_01_opaque_mesh_sets_mesh_materials_01!.data:0x840",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_assets_680_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_01_vertex_arrays_normals_01!.data:0x700",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_hidden_base_2p_assets_680_01_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_01_vertex_arrays_positions!.data:0x6a0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_hidden_base_2p_assets_680_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_01_vertex_arrays_uvs_02!.data:0x760",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_hidden_base_2p_assets_680_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_02_vertices!.data:0xa64",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_hidden_base_2p_assets_680_02_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_03_vertices!.data:0xd94",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_hidden_base_2p_assets_680_03_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_04_vertices!.data:0x10cc",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_hidden_base_2p_assets_680_04_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_polygons_01!.data:0x938",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_hidden_base_2p_assets_680_polygons_01"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_polygons_02!.data:0xc28",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_hidden_base_2p_assets_680_polygons_02"
+    },
+    {
+      "symbol": "hidden_base_2p_assets_680_polygons_03!.data:0xf94",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_hidden_base_2p_assets_680_polygons_03"
+    }
+  ]
+}

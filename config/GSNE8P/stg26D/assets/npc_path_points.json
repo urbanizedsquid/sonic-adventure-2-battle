@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_patrol_robot_route_speed!.data:0x6639c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_6639C"
+    },
+    {
+      "symbol": "egg_quarters_npc_path_points!.data:0x65570",
+      "format": "asset:NJS_POINT3:301",
+      "name": "ASSET_egg_quarters_npc_path_points"
+    }
+  ]
+}

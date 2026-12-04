@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FootstepContactDotThreshold!.data:0x99a94",
+      "format": "asset:f32",
+      "name": "ASSET_FootstepContactDotThreshold"
+    },
+    {
+      "symbol": "captureContactDirection!.data:0x99a70",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_captureContactDirection"
+    }
+  ]
+}

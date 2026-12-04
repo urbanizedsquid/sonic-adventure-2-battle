@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_basic_surface_model_land_palette_row_records!.data:0x73f7c",
+      "format": "asset:Fields_R_u32_u32_E:14",
+      "name": "ASSET_white_jungle_basic_surface_model_land_palette_row_records"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_lights!.data:0x73f1c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_white_jungle_basic_surface_model_lights"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_signed_words_1!.data:0x73f74",
+      "format": "asset:s32",
+      "name": "ASSET_white_jungle_basic_surface_model_signed_words_1"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_signed_words_2!.data:0x73f78",
+      "format": "asset:s32",
+      "name": "ASSET_white_jungle_basic_surface_model_signed_words_2"
+    },
+    {
+      "symbol": "white_jungle_bg_exec_text!.data:0x74040",
+      "format": "asset:u8:7",
+      "name": "ASSET_white_jungle_bg_exec_text"
+    },
+    {
+      "symbol": "white_jungle_bgm_start_text!.data:0x74004",
+      "format": "asset:u8:9",
+      "name": "ASSET_white_jungle_bgm_start_text"
+    },
+    {
+      "symbol": "white_jungle_w_jungl_adx_filename!.data:0x74034",
+      "format": "asset:u8:12",
+      "name": "ASSET_white_jungle_w_jungl_adx_filename"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_points_1!.data:0x73fec",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_white_jungle_basic_surface_model_points_1"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_points_2!.data:0x73ff8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_white_jungle_basic_surface_model_points_2"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_object_model_meshes_1_indices!.data:0x73e20",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_white_jungle_basic_surface_model_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_object_model_points!.data:0x73e44",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_white_jungle_basic_surface_model_object_model_points"
+    },
+    {
+      "symbol": "white_jungle_basic_surface_model_object_model_normals!.data:0x73e74",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_white_jungle_basic_surface_model_object_model_normals"
+    }
+  ]
+}

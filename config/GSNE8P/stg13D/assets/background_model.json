@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_background_model_geometry_object_model_vertex_arrays_1_components!.data:0x200e78",
+      "format": "asset:NJS_POINT3:114",
+      "name": "ASSET_city_escape_background_model_geometry_object_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_object_model_vertex_arrays_2_components!.data:0x2013d0",
+      "format": "asset:Uint32:114",
+      "name": "ASSET_city_escape_background_model_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_object_model_vertex_arrays_3_components!.data:0x201598",
+      "format": "asset:NJS_TEX:260",
+      "name": "ASSET_city_escape_background_model_geometry_object_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_meshes_1_materials!.data:0x2019e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_background_model_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_meshes_2_materials!.data:0x201a38",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_background_model_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_meshes_3_materials!.data:0x201a40",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_city_escape_background_model_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_meshes_1_display_list!.data:0x201a60",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_city_escape_background_model_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_meshes_2_display_list!.data:0x201b40",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_city_escape_background_model_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "city_escape_background_model_geometry_meshes_3_display_list!.data:0x201d00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_city_escape_background_model_geometry_meshes_3_display_list"
+    }
+  ]
+}

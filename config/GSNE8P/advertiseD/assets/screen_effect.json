@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseScreenEffectScreenEffectPositionValues!.data:0x96da8",
+      "format": "asset:Fields_R_s16_s16_E:8",
+      "name": "ASSET_AdvertiseScreenEffectScreenEffectPositionValues"
+    },
+    {
+      "symbol": "AdvertiseScreenEffectScreenEffectState_02!.data:0x96bd8",
+      "format": "asset:Fields_R_f32_s32_E",
+      "name": "ASSET_AdvertiseScreenEffectScreenEffectState_02"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_drr_projectile_scale_decay!.data:0x67f0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_67F0C"
+    },
+    {
+      "symbol": "eternal_engine_drr_projectile_homing_strength!.data:0x67f08",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_67F08"
+    }
+  ]
+}

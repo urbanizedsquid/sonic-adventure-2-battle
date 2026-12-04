@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_angle_motion_and_model_model_vertices!.data:0xe5edc",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_angle_motion_and_model_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_angle_motion_and_model_angle_keys_01!.data:0xe5a00",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_angle_motion_and_model_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_angle_motion_and_model_angle_keys_02!.data:0xe5a60",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_angle_motion_and_model_angle_keys_02"
+    },
+    {
+      "symbol": "core_eggman_chain_enemy_angle_motion_and_model_model_polygon_commands!.data:0xe5b6c",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_core_eggman_chain_enemy_angle_motion_and_model_model_polygon_commands"
+    }
+  ]
+}

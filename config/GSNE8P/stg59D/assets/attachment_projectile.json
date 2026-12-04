@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_scene_vertices_04!.data:0xf8cc4",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A42_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_death_chamber_2p_scene_vertices_04"
+    },
+    {
+      "symbol": "death_chamber_2p_attachment_gc_attached_model_polygons!.data:0xf89f8",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_59_data_F89F8"
+    }
+  ]
+}

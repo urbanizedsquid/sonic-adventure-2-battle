@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_carryable_fading_prop_aligned_scalar_records!.rodata:0xaa8",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_sonic_shadow_carryable_fading_prop_aligned_scalar_records"
+    },
+    {
+      "symbol": "sonic_shadow_carryable_prop_minimum_opacity!.rodata:0xaa4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_19_rodata_AA4"
+    },
+    {
+      "symbol": "sonicvsshadow_carryable_fading_prop_float_value_2!.rodata:0xa98",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_19_rodata_A98"
+    },
+    {
+      "symbol": "sonic_shadow_carryable_prop_motion_damping!.rodata:0xa90",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_19_rodata_A90"
+    },
+    {
+      "symbol": "sonicvsshadow_carryable_fading_prop_float_value!.rodata:0xa80",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_19_rodata_A80"
+    },
+    {
+      "symbol": "sonic_shadow_carryable_prop_fade_keepalive_radius!.rodata:0xaa0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_19_rodata_AA0"
+    },
+    {
+      "symbol": "sonic_shadow_movable_object_update_float_three!.rodata:0xa9c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_sonic_shadow_movable_object_update_float_three"
+    },
+    {
+      "symbol": "sonic_shadow_movable_object_update_float_two!.rodata:0xa94",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_sonic_shadow_movable_object_update_float_two"
+    }
+  ]
+}

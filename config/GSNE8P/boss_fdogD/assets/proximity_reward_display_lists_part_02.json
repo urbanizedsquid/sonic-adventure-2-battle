@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_proximity_reward_base_model_bindings_geometry_meshes_1_display_list!.data:0x255e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_flying_dog_proximity_reward_base_model_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_base_model_bindings_geometry_meshes_2_display_list!.data:0x25680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_flying_dog_proximity_reward_base_model_bindings_geometry_meshes_2_display_list"
+    }
+  ]
+}

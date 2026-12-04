@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_city_surface_geometry_nocontask_name!.data:0x3a9c8",
+      "format": "asset:u8:10",
+      "name": "ASSET_short_city_2p_city_surface_geometry_nocontask_name"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_points!.data:0x39f94",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_short_city_2p_city_surface_geometry_points"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_unsigned_words!.data:0x3a360",
+      "format": "asset:Uint32:81",
+      "name": "ASSET_short_city_2p_city_surface_geometry_unsigned_words"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_texcoords!.data:0x3a4a4",
+      "format": "asset:NJS_TEX:117",
+      "name": "ASSET_short_city_2p_city_surface_geometry_texcoords"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_ginja_materials_01!.data:0x3a6b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_city_surface_geometry_ginja_materials_01"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_ginja_materials_02!.data:0x3a708",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_city_surface_geometry_ginja_materials_02"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_ginja_materials_03!.data:0x3a710",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_city_surface_geometry_ginja_materials_03"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_ginja_materials_04!.data:0x3a718",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_city_surface_geometry_ginja_materials_04"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_byte_stream_01!.data:0x3a720",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_city_surface_geometry_byte_stream_01"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_byte_stream_02!.data:0x3a780",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_city_surface_geometry_byte_stream_02"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_byte_stream_03!.data:0x3a7e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_city_surface_geometry_byte_stream_03"
+    },
+    {
+      "symbol": "short_city_2p_city_surface_geometry_byte_stream_04!.data:0x3a860",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_city_surface_geometry_byte_stream_04"
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_collision_shapes!.data:0xbafb0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_spring_player_platform_collision_shapes"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_0!.data:0xbaf48",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_0"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_1!.data:0xbaf4c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_1"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_4!.data:0xbaf50",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_4"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_5!.data:0xbaf54",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_5"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_7!.data:0xbaf58",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_7"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_6!.data:0xbaf5c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_6"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_8!.data:0xbaf60",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_8"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_12!.data:0xbaf64",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_12"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_15!.data:0xbaf68",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_15"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_16!.data:0xbaf6c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_16"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_14!.data:0xbaf70",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_14"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_13!.data:0xbaf74",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_13"
+    },
+    {
+      "symbol": "spring_player_platform_max_vertical_speed!.data:0xbafe0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_max_vertical_speed"
+    },
+    {
+      "symbol": "spring_player_platform_vertical_acceleration_scale!.data:0xbafe4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_vertical_acceleration_scale"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components!.data:0xb93f0",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components!.data:0xb9528",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components!.data:0xb9660",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_1_1_materials!.data:0xb97d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_1_2_materials!.data:0xb9820",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_1_1_display_list!.data:0xb9840",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_1_2_display_list!.data:0xb9940",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components!.data:0xb9a1c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components!.data:0xb9a64",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components!.data:0xb9aac",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_2_1_materials!.data:0xb9b1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_2_1_display_list!.data:0xb9b80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_model_3_vertex_arrays_1_components!.data:0xb9c2c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_model_3_vertex_arrays_2_components!.data:0xba034",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_model_3_vertex_arrays_3_components!.data:0xba43c",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_1_materials!.data:0xba86c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_2_materials!.data:0xba8bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_3_materials!.data:0xba8c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_4_materials!.data:0xba8cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_4_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_5_materials!.data:0xba8d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_5_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_1_display_list!.data:0xba8e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_2_display_list!.data:0xbaa20",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_3_display_list!.data:0xbab80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_4_display_list!.data:0xbaba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_geometry_meshes_3_5_display_list!.data:0xbabe0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_white_jungle_spring_platform_models_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_ninja_materials!.data:0xbadcc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_spring_platform_models_ninja_materials"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_model_meshes_1_indices!.data:0xbade0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_white_jungle_spring_platform_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_model_points!.data:0xbae28",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_white_jungle_spring_platform_models_model_points"
+    },
+    {
+      "symbol": "white_jungle_spring_platform_models_model_normals!.data:0xbae88",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_white_jungle_spring_platform_models_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,4675 @@
+#include "assets/stg47D/hb_scene_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+extern char TextureNameKdHb2gc01[12];
+extern char TextureNameKdHb2gc02[12];
+extern char TextureNameKdHb2gc05[12];
+extern char TextureNameKdHb2gc06[12];
+extern char TextureNameKdHb2gc07[12];
+extern char TextureNameKdHb2gc08[12];
+extern char TextureNameKdHb2gc09[12];
+extern char TextureNameKdHb2gc10[12];
+extern char TextureNameKdHb2gc11[12];
+extern char TextureNameKdHb2gc13[12];
+extern char TextureNameKdHb2gc14[12];
+extern char TextureNameKdHb2gc15[12];
+extern char TextureNameKdHb2gc16[12];
+extern char TextureNameKdHb2gc17[12];
+extern char TextureNameKdHb2gc18[12];
+extern char TextureNameKdHb2gc19[12];
+extern char TextureNameKdHb2gc21[12];
+extern char TextureNameKdHb2gc22[12];
+extern char TextureNameKdHb2gc23[12];
+extern char TextureNameKdHb2gc24[12];
+extern char TextureNameKdHb2gc25[12];
+extern char TextureNameKdHb2gc26[12];
+extern char TextureNameKdHb2gc12[12];
+extern NJS_TEXNAME short_pyramid_2p_hb_scene_models_texture_names[23];
+extern NJS_TEXLIST short_pyramid_2p_hb_scene_models_texture_list;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_01[34];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_01[34];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_01[80];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_01_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_01[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_02[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_03[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_04[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_05[2];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_06[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_01[160];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_02[96];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_03[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_04[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_05[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_06[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets[6];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_01_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_01;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_02[72];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_02[72];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_02[152];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_02_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_07[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_08[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_09[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_10[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_07[160];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_08[192];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_09[224];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_10[160];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets[4];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_02_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_02;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_03[9];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_03[9];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_03[12];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_03_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_11[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_11[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_03_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_03_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_03;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_04[36];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_04[36];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_04[84];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_04_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_12[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_13[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_14[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_15[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_12[128];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_13[96];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_14[96];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_15[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets[4];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_04_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_04;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_05[88];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_05[88];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_05[184];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_05_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_16[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_17[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_18[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_19[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_20[2];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_16[160];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_17[224];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_18[160];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_19[160];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_20[160];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets[5];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_05_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_05;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_06[34];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_06[34];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_06[76];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_06_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_21[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_22[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_23[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_24[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_25[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_26[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_21[128];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_22[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_23[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_24[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_25[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_26[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets[6];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_06_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_06;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_07[4];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_07[4];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_07[4];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_07_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_27[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_27[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_07_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_07_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_07;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_08[10];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_08[10];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_08[10];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_08_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_28[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_28[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_08_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_08_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_08;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_09[20];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_09[20];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_09[24];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_09_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_29[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_29[128];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_09_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_09_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_09;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_10[21];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_10[21];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_10[24];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_10_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_30[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_30[128];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_10_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_10_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_10;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_11[19];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_11[19];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_11[26];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_11_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_31[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_32[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_33[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_31[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_32[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_33[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_11_opaque_mesh_sets[3];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_11_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_11;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_12[19];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_12[19];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_12[28];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_12_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_34[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_35[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_36[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_37[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_34[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_35[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_36[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_37[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets[4];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_12_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_12;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_13[12];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_13[12];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_13[25];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_13_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_38[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_39[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_40[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_41[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_38[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_39[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_40[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_41[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets[4];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_13_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_13;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_14[12];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_14[12];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_14[16];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_14_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_42[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_43[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_42[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_43[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_14_opaque_mesh_sets[2];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_01;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_14;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_15[10];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_15[10];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_15[16];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_15_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_44[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_45[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_44[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_45[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_15_opaque_mesh_sets[2];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_02;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_15;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_16[15];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_16[15];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_16[26];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_16_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_46[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_47[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_48[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_46[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_47[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_48[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_16_opaque_mesh_sets[3];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_16_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_16;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_17[28];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_17[28];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_17[45];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_17_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_49[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_50[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_51[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_52[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_49[96];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_50[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_51[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_52[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets[4];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_03;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_17;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_18[22];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_18[22];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_18[42];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_18_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_53[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_54[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_55[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_56[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_53[96];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_54[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_55[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_56[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets[4];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_04;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_18;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_19[10];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_19[10];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_19[12];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_19_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_57[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_58[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_57[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_58[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_19_opaque_mesh_sets[2];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_19_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_19;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_20[8];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_20[8];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_20[12];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_20_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_59[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_60[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_59[64];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_60[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_20_opaque_mesh_sets[2];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_20_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_20;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_21[122];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_21[122];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_21[136];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_21_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_61[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_61[608];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_21_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_05;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_21;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_22[122];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_22[122];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_22[136];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_22_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_62[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_62[608];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_22_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_06;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_22;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_23[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_23[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_23[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_23_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_63[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_63[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_23_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_23_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_23;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_24[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_24[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_24[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_24_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_64[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_64[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_24_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_24_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_24;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_25[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_25[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_25[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_25_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_65[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_65[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_25_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_25_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_25;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_26[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_26[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_26[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_26_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_66[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_66[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_26_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_07;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_26;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_27[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_27[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_27[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_27_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_67[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_67[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_27_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_08;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_27;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_28[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_28[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_28[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_28_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_68[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_68[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_28_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_28_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_28;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_29[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_29[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_29[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_29_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_69[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_69[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_29_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_09;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_29;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_30[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_30[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_30[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_30_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_70[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_70[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_30_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_10;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_30;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_31[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_31[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_31[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_31_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_71[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_71[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_31_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_11;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_31;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_32[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_32[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_32[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_32_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_72[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_72[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_32_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_12;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_32;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_33[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_33[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_33[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_33_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_73[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_73[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_33_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_13;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_33;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_34[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_34[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_34[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_34_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_74[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_74[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_34_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_14;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_34;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_35[77];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_35[77];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_35[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_35_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_75[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_75[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_35_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_35_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_35;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_36[77];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_36[77];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_36[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_36_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_76[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_76[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_36_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_36_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_36;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_37[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_37[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_37[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_37_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_77[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_77[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_37_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_37_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_37;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_38[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_38[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_38[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_38_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_78[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_78[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_38_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_38_model;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_38;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_39[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_39[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_39[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_39_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_79[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_79[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_39_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_15;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_39;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_40[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_40[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_40[6];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_40_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_80[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_80[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_40_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_16;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_40;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_41[79];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_41[79];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_41[88];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_41_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_81[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_81[384];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_41_opaque_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_17;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_41;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_42[401];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_42[401];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_42[452];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_42_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_82[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_83[2];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_84[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_85[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_86[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_82[1088];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_83[768];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_84[160];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_85[768];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_86[160];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets[5];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_18;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_42;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_43[9];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_43[9];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_43[16];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_43_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_87[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_88[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_87[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_88[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_43_opaque_mesh_sets[2];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_19;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_43;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_44[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_44[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_44[8];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_44_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_89[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_89[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_44_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_20;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_44;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_45[496];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_45[496];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_45[702];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_45_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_90[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_91[2];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_92[1];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_93[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_90[1088];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_91[768];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_92[608];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_93[1920];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets[4];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_21;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_45;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_46[6];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_46[6];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_46[8];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_46_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_94[10];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_94[32];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_46_transparent_mesh_sets[1];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_22;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_46;
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_47[9];
+extern Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_47[9];
+extern NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_47[16];
+extern GJS_ARRAY short_pyramid_2p_hb_scene_models_47_vertex_arrays[4];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_95[10];
+extern GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_96[1];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_95[32];
+extern Uint8 short_pyramid_2p_hb_scene_models_byte_stream_96[64];
+extern GJS_MESHSET short_pyramid_2p_hb_scene_models_47_opaque_mesh_sets[2];
+extern GJS_MODEL short_pyramid_2p_hb_scene_models_model_23;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_47;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_01[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_48_model_mesh_sets_polygon_indices[58];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_48_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_48[46];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_48_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_48;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_02[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_49_model_mesh_sets_polygon_indices[46];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_49_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_49[32];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_49_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_49;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_03[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_50_model_mesh_sets_polygon_indices[116];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_50_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_50[76];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_50_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_50;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_04[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_51_model_mesh_sets_polygon_indices[76];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_51_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_51[48];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_51_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_51;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_05[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_52_model_mesh_sets_polygon_indices[66];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_52_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_52[44];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_52_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_52;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_06[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_53_model_mesh_sets_polygon_indices[34];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_53_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_53[30];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_53_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_53;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_07[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_54_model_mesh_sets_polygon_indices[38];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_54_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_54[32];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_54_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_54;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_08[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_55_model_mesh_sets_polygon_indices[14];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_55_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_55[12];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_55_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_55;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_09[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_56_model_mesh_sets_polygon_indices[20];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_56_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_56[16];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_56_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_56;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_10[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_model_24_mesh_sets_polygon_indices[16];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_model_24_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_57[12];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_model_24;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_57;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_11[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_model_25_mesh_sets_polygon_indices[20];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_model_25_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_58[16];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_model_25;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_58;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_12[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_model_26_mesh_sets_polygon_indices[10];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_model_26_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_59[8];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_model_26;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_59;
+extern NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_13[1];
+extern Sint16 short_pyramid_2p_hb_scene_models_60_model_mesh_sets_polygon_indices[28];
+extern NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_60_model_mesh_sets[1];
+extern NJS_POINT3 short_pyramid_2p_hb_scene_models_points_60[24];
+extern NJS_MODEL short_pyramid_2p_hb_scene_models_60_model;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_60;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_61;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_62;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_63;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_64;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_65;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_66;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_67;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_68;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_69;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_70;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_71;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_72;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_73;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_74;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_75;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_76;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_77;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_78;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_79;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_80;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_81;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_82;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_83;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_84;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_85;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_86;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_87;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_88;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_89;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_90;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_91;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_92;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_93;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_94;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_95;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_96;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_97;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_98;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_99;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_100;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_101;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_102;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_103;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_104;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_105;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_106;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_107;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_108;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_109;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_110;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_111;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_112;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_113;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_114;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_115;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_116;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_117;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_118;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_119;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_120;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_121;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_122;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_123;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_124;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_125;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_126;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_127;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_128;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_129;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_130;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_131;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_132;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_133;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_134;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_135;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_136;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_137;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_138;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_139;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_140;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_141;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_142;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_143;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_144;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_145;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_146;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_147;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_148;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_149;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_150;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_151;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_152;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_153;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_154;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_155;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_156;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_157;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_158;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_159;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_160;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_161;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_162;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_163;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_164;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_165;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_166;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_167;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_168;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_169;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_170;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_171;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_172;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_173;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_174;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_175;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_176;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_177;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_178;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_179;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_180;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_181;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_182;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_183;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_184;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_185;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_186;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_187;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_188;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_189;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_190;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_191;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_192;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_193;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_194;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_195;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_196;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_197;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_198;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_199;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_200;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_201;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_202;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_203;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_204;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_205;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_206;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_207;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_208;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_209;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_210;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_211;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_212;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_213;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_214;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_215;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_216;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_217;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_218;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_219;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_220;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_221;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_222;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_223;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_224;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_225;
+extern GJS_OBJECT short_pyramid_2p_hb_scene_models_object_226;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_227;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_228;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_229;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_230;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_231;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_232;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_233;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_234;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_235;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_236;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_237;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_238;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_239;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_240;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_241;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_242;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_243;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_244;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_245;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_246;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_247;
+extern NJS_OBJECT short_pyramid_2p_hb_scene_models_object_248;
+
+char TextureNameKdHb2gc01[12] __attribute__((aligned(4))) = "kd_hb_2gc01";
+
+char TextureNameKdHb2gc02[12] __attribute__((aligned(4))) = "kd_hb_2gc02";
+
+char TextureNameKdHb2gc05[12] __attribute__((aligned(4))) = "kd_hb_2gc05";
+
+char TextureNameKdHb2gc06[12] __attribute__((aligned(4))) = "kd_hb_2gc06";
+
+char TextureNameKdHb2gc07[12] __attribute__((aligned(4))) = "kd_hb_2gc07";
+
+char TextureNameKdHb2gc08[12] __attribute__((aligned(4))) = "kd_hb_2gc08";
+
+char TextureNameKdHb2gc09[12] __attribute__((aligned(4))) = "kd_hb_2gc09";
+
+char TextureNameKdHb2gc10[12] __attribute__((aligned(4))) = "kd_hb_2gc10";
+
+char TextureNameKdHb2gc11[12] __attribute__((aligned(4))) = "kd_hb_2gc11";
+
+char TextureNameKdHb2gc13[12] __attribute__((aligned(4))) = "kd_hb_2gc13";
+
+char TextureNameKdHb2gc14[12] __attribute__((aligned(4))) = "kd_hb_2gc14";
+
+char TextureNameKdHb2gc15[12] __attribute__((aligned(4))) = "kd_hb_2gc15";
+
+char TextureNameKdHb2gc16[12] __attribute__((aligned(4))) = "kd_hb_2gc16";
+
+char TextureNameKdHb2gc17[12] __attribute__((aligned(4))) = "kd_hb_2gc17";
+
+char TextureNameKdHb2gc18[12] __attribute__((aligned(4))) = "kd_hb_2gc18";
+
+char TextureNameKdHb2gc19[12] __attribute__((aligned(4))) = "kd_hb_2gc19";
+
+char TextureNameKdHb2gc21[12] __attribute__((aligned(4))) = "kd_hb_2gc21";
+
+char TextureNameKdHb2gc22[12] __attribute__((aligned(4))) = "kd_hb_2gc22";
+
+char TextureNameKdHb2gc23[12] __attribute__((aligned(4))) = "kd_hb_2gc23";
+
+char TextureNameKdHb2gc24[12] __attribute__((aligned(4))) = "kd_hb_2gc24";
+
+char TextureNameKdHb2gc25[12] __attribute__((aligned(4))) = "kd_hb_2gc25";
+
+char TextureNameKdHb2gc26[12] __attribute__((aligned(4))) = "kd_hb_2gc26";
+
+char TextureNameKdHb2gc12[12] __attribute__((aligned(4))) = "kd_hb_2gc12";
+
+NJS_TEXNAME short_pyramid_2p_hb_scene_models_texture_names[23] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_texture_names.inc"
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_0(TextureNameKdHb2gc01) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_1(TextureNameKdHb2gc02) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_2(TextureNameKdHb2gc05) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_3(TextureNameKdHb2gc06) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_4(TextureNameKdHb2gc07) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_5(TextureNameKdHb2gc08) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_6(TextureNameKdHb2gc09) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_7(TextureNameKdHb2gc10) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_8(TextureNameKdHb2gc11) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_9(TextureNameKdHb2gc13) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_10(TextureNameKdHb2gc14) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_11(TextureNameKdHb2gc15) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_12(TextureNameKdHb2gc16) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_13(TextureNameKdHb2gc17) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_14(TextureNameKdHb2gc18) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_15(TextureNameKdHb2gc19) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_16(TextureNameKdHb2gc21) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_17(TextureNameKdHb2gc22) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_18(TextureNameKdHb2gc23) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_19(TextureNameKdHb2gc24) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_20(TextureNameKdHb2gc25) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_21(TextureNameKdHb2gc26) },
+    { short_pyramid_2p_hb_scene_models_texture_names_fields_22(TextureNameKdHb2gc12) },
+};
+
+NJS_TEXLIST short_pyramid_2p_hb_scene_models_texture_list = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_texture_list.inc"
+    short_pyramid_2p_hb_scene_models_texture_list_fields_0(short_pyramid_2p_hb_scene_models_texture_names)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_01[34] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_01
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_01[34] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_01
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_01[80] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_01
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_01_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_01_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_01_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_01) },
+    { short_pyramid_2p_hb_scene_models_01_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_01) },
+    { short_pyramid_2p_hb_scene_models_01_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_01) },
+    { short_pyramid_2p_hb_scene_models_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_01[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_01
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_02[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_02
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_03[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_03
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_04[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_04
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_05[2] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_05
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_06[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_06
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_01[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_01
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_02[96] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_02
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_03[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_03
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_04[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_04
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_05[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_05
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_06[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_06
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets[6] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_01, short_pyramid_2p_hb_scene_models_byte_stream_01) },
+    { short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_02, short_pyramid_2p_hb_scene_models_byte_stream_02) },
+    { short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_03, short_pyramid_2p_hb_scene_models_byte_stream_03) },
+    { short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_04, short_pyramid_2p_hb_scene_models_byte_stream_04) },
+    { short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets_fields_4(short_pyramid_2p_hb_scene_models_ginja_materials_05, short_pyramid_2p_hb_scene_models_byte_stream_05) },
+    { short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets_fields_5(short_pyramid_2p_hb_scene_models_ginja_materials_06, short_pyramid_2p_hb_scene_models_byte_stream_06) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_01_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_01_model.inc"
+    short_pyramid_2p_hb_scene_models_01_model_fields_0(short_pyramid_2p_hb_scene_models_01_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_01_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_01 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_01.inc"
+    short_pyramid_2p_hb_scene_models_object_01_fields_0(&short_pyramid_2p_hb_scene_models_01_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_02[72] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_02
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_02[72] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_02
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_02[152] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_02
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_02_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_02_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_02_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_02) },
+    { short_pyramid_2p_hb_scene_models_02_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_02) },
+    { short_pyramid_2p_hb_scene_models_02_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_02) },
+    { short_pyramid_2p_hb_scene_models_02_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_07[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_07
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_08[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_08
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_09[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_09
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_10[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_10
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_07[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_07
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_08[192] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_08
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_09[224] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_09
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_10[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_10
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_07, short_pyramid_2p_hb_scene_models_byte_stream_07) },
+    { short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_08, short_pyramid_2p_hb_scene_models_byte_stream_08) },
+    { short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_09, short_pyramid_2p_hb_scene_models_byte_stream_09) },
+    { short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_10, short_pyramid_2p_hb_scene_models_byte_stream_10) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_02_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_02_model.inc"
+    short_pyramid_2p_hb_scene_models_02_model_fields_0(short_pyramid_2p_hb_scene_models_02_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_02 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_02.inc"
+    short_pyramid_2p_hb_scene_models_object_02_fields_0(&short_pyramid_2p_hb_scene_models_02_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_03[9] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_03
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_03[9] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_03
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_03[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_03
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_03_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_03_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_03_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_03) },
+    { short_pyramid_2p_hb_scene_models_03_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_03) },
+    { short_pyramid_2p_hb_scene_models_03_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_03) },
+    { short_pyramid_2p_hb_scene_models_03_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_11[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_11
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_11[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_11
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_03_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_03_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_03_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_11, short_pyramid_2p_hb_scene_models_byte_stream_11) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_03_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_03_model.inc"
+    short_pyramid_2p_hb_scene_models_03_model_fields_0(short_pyramid_2p_hb_scene_models_03_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_03_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_03 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_03.inc"
+    short_pyramid_2p_hb_scene_models_object_03_fields_0(&short_pyramid_2p_hb_scene_models_03_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_04[36] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_04
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_04[36] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_04
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_04[84] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_04
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_04_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_04_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_04_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_04) },
+    { short_pyramid_2p_hb_scene_models_04_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_04) },
+    { short_pyramid_2p_hb_scene_models_04_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_04) },
+    { short_pyramid_2p_hb_scene_models_04_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_12[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_12
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_13[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_13
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_14[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_14
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_15[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_15
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_12[128] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_12
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_13[96] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_13
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_14[96] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_14
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_15[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_15
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_12, short_pyramid_2p_hb_scene_models_byte_stream_12) },
+    { short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_13, short_pyramid_2p_hb_scene_models_byte_stream_13) },
+    { short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_14, short_pyramid_2p_hb_scene_models_byte_stream_14) },
+    { short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_15, short_pyramid_2p_hb_scene_models_byte_stream_15) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_04_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_04_model.inc"
+    short_pyramid_2p_hb_scene_models_04_model_fields_0(short_pyramid_2p_hb_scene_models_04_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_04_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_04 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_04.inc"
+    short_pyramid_2p_hb_scene_models_object_04_fields_0(&short_pyramid_2p_hb_scene_models_04_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_05[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_05
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_05[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_05
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_05[184] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_05
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_05_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_05_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_05_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_05) },
+    { short_pyramid_2p_hb_scene_models_05_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_05) },
+    { short_pyramid_2p_hb_scene_models_05_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_05) },
+    { short_pyramid_2p_hb_scene_models_05_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_16[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_16
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_17[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_17
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_18[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_18
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_19[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_19
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_20[2] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_20
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_16[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_16
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_17[224] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_17
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_18[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_18
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_19[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_19
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_20[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_20
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets[5] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_16, short_pyramid_2p_hb_scene_models_byte_stream_16) },
+    { short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_17, short_pyramid_2p_hb_scene_models_byte_stream_17) },
+    { short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_18, short_pyramid_2p_hb_scene_models_byte_stream_18) },
+    { short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_19, short_pyramid_2p_hb_scene_models_byte_stream_19) },
+    { short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets_fields_4(short_pyramid_2p_hb_scene_models_ginja_materials_20, short_pyramid_2p_hb_scene_models_byte_stream_20) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_05_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_05_model.inc"
+    short_pyramid_2p_hb_scene_models_05_model_fields_0(short_pyramid_2p_hb_scene_models_05_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_05_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_05 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_05.inc"
+    short_pyramid_2p_hb_scene_models_object_05_fields_0(&short_pyramid_2p_hb_scene_models_05_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_06[34] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_06
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_06[34] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_06
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_06[76] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_06
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_06_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_06_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_06_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_06) },
+    { short_pyramid_2p_hb_scene_models_06_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_06) },
+    { short_pyramid_2p_hb_scene_models_06_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_06) },
+    { short_pyramid_2p_hb_scene_models_06_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_21[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_21
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_22[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_22
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_23[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_23
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_24[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_24
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_25[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_25
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_26[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_26
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_21[128] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_21
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_22[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_22
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_23[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_23
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_24[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_24
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_25[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_25
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_26[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_26
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets[6] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_21, short_pyramid_2p_hb_scene_models_byte_stream_21) },
+    { short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_22, short_pyramid_2p_hb_scene_models_byte_stream_22) },
+    { short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_23, short_pyramid_2p_hb_scene_models_byte_stream_23) },
+    { short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_24, short_pyramid_2p_hb_scene_models_byte_stream_24) },
+    { short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets_fields_4(short_pyramid_2p_hb_scene_models_ginja_materials_25, short_pyramid_2p_hb_scene_models_byte_stream_25) },
+    { short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets_fields_5(short_pyramid_2p_hb_scene_models_ginja_materials_26, short_pyramid_2p_hb_scene_models_byte_stream_26) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_06_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_06_model.inc"
+    short_pyramid_2p_hb_scene_models_06_model_fields_0(short_pyramid_2p_hb_scene_models_06_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_06_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_06 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_06.inc"
+    short_pyramid_2p_hb_scene_models_object_06_fields_0(&short_pyramid_2p_hb_scene_models_06_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_07[4] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_07
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_07[4] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_07
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_07[4] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_07
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_07_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_07_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_07_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_07) },
+    { short_pyramid_2p_hb_scene_models_07_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_07) },
+    { short_pyramid_2p_hb_scene_models_07_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_07) },
+    { short_pyramid_2p_hb_scene_models_07_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_27[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_27
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_27[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_27
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_07_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_07_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_07_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_27, short_pyramid_2p_hb_scene_models_byte_stream_27) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_07_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_07_model.inc"
+    short_pyramid_2p_hb_scene_models_07_model_fields_0(short_pyramid_2p_hb_scene_models_07_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_07_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_07 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_07.inc"
+    short_pyramid_2p_hb_scene_models_object_07_fields_0(&short_pyramid_2p_hb_scene_models_07_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_08[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_08
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_08[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_08
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_08[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_08
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_08_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_08_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_08_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_08) },
+    { short_pyramid_2p_hb_scene_models_08_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_08) },
+    { short_pyramid_2p_hb_scene_models_08_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_08) },
+    { short_pyramid_2p_hb_scene_models_08_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_28[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_28
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_28[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_28
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_08_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_08_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_08_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_28, short_pyramid_2p_hb_scene_models_byte_stream_28) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_08_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_08_model.inc"
+    short_pyramid_2p_hb_scene_models_08_model_fields_0(short_pyramid_2p_hb_scene_models_08_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_08_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_08 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_08.inc"
+    short_pyramid_2p_hb_scene_models_object_08_fields_0(&short_pyramid_2p_hb_scene_models_08_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_09[20] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_09
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_09[20] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_09
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_09[24] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_09
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_09_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_09_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_09_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_09) },
+    { short_pyramid_2p_hb_scene_models_09_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_09) },
+    { short_pyramid_2p_hb_scene_models_09_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_09) },
+    { short_pyramid_2p_hb_scene_models_09_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_29[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_29
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_29[128] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_29
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_09_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_09_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_09_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_29, short_pyramid_2p_hb_scene_models_byte_stream_29) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_09_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_09_model.inc"
+    short_pyramid_2p_hb_scene_models_09_model_fields_0(short_pyramid_2p_hb_scene_models_09_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_09_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_09 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_09.inc"
+    short_pyramid_2p_hb_scene_models_object_09_fields_0(&short_pyramid_2p_hb_scene_models_09_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_10[21] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_10
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_10[21] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_10
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_10[24] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_10
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_10_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_10_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_10_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_10) },
+    { short_pyramid_2p_hb_scene_models_10_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_10) },
+    { short_pyramid_2p_hb_scene_models_10_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_10) },
+    { short_pyramid_2p_hb_scene_models_10_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_30[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_30
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_30[128] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_30
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_10_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_10_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_10_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_30, short_pyramid_2p_hb_scene_models_byte_stream_30) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_10_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_10_model.inc"
+    short_pyramid_2p_hb_scene_models_10_model_fields_0(short_pyramid_2p_hb_scene_models_10_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_10_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_10 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_10.inc"
+    short_pyramid_2p_hb_scene_models_object_10_fields_0(&short_pyramid_2p_hb_scene_models_10_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_11[19] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_11
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_11[19] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_11
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_11[26] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_11
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_11_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_11_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_11_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_11) },
+    { short_pyramid_2p_hb_scene_models_11_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_11) },
+    { short_pyramid_2p_hb_scene_models_11_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_11) },
+    { short_pyramid_2p_hb_scene_models_11_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_31[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_31
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_32[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_32
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_33[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_33
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_31[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_31
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_32[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_32
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_33[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_33
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_11_opaque_mesh_sets[3] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_11_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_11_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_31, short_pyramid_2p_hb_scene_models_byte_stream_31) },
+    { short_pyramid_2p_hb_scene_models_11_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_32, short_pyramid_2p_hb_scene_models_byte_stream_32) },
+    { short_pyramid_2p_hb_scene_models_11_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_33, short_pyramid_2p_hb_scene_models_byte_stream_33) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_11_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_11_model.inc"
+    short_pyramid_2p_hb_scene_models_11_model_fields_0(short_pyramid_2p_hb_scene_models_11_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_11_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_11 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_11.inc"
+    short_pyramid_2p_hb_scene_models_object_11_fields_0(&short_pyramid_2p_hb_scene_models_11_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_12[19] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_12
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_12[19] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_12
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_12[28] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_12
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_12_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_12_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_12_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_12) },
+    { short_pyramid_2p_hb_scene_models_12_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_12) },
+    { short_pyramid_2p_hb_scene_models_12_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_12) },
+    { short_pyramid_2p_hb_scene_models_12_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_34[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_34
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_35[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_35
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_36[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_36
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_37[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_37
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_34[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_34
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_35[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_35
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_36[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_36
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_37[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_37
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_34, short_pyramid_2p_hb_scene_models_byte_stream_34) },
+    { short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_35, short_pyramid_2p_hb_scene_models_byte_stream_35) },
+    { short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_36, short_pyramid_2p_hb_scene_models_byte_stream_36) },
+    { short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_37, short_pyramid_2p_hb_scene_models_byte_stream_37) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_12_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_12_model.inc"
+    short_pyramid_2p_hb_scene_models_12_model_fields_0(short_pyramid_2p_hb_scene_models_12_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_12_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_12 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_12.inc"
+    short_pyramid_2p_hb_scene_models_object_12_fields_0(&short_pyramid_2p_hb_scene_models_12_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_13[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_13
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_13[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_13
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_13[25] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_13
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_13_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_13_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_13_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_13) },
+    { short_pyramid_2p_hb_scene_models_13_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_13) },
+    { short_pyramid_2p_hb_scene_models_13_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_13) },
+    { short_pyramid_2p_hb_scene_models_13_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_38[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_38
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_39[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_39
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_40[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_40
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_41[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_41
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_38[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_38
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_39[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_39
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_40[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_40
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_41[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_41
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_38, short_pyramid_2p_hb_scene_models_byte_stream_38) },
+    { short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_39, short_pyramid_2p_hb_scene_models_byte_stream_39) },
+    { short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_40, short_pyramid_2p_hb_scene_models_byte_stream_40) },
+    { short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_41, short_pyramid_2p_hb_scene_models_byte_stream_41) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_13_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_13_model.inc"
+    short_pyramid_2p_hb_scene_models_13_model_fields_0(short_pyramid_2p_hb_scene_models_13_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_13_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_13 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_13.inc"
+    short_pyramid_2p_hb_scene_models_object_13_fields_0(&short_pyramid_2p_hb_scene_models_13_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_14[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_14
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_14[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_14
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_14[16] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_14
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_14_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_14_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_14_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_14) },
+    { short_pyramid_2p_hb_scene_models_14_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_14) },
+    { short_pyramid_2p_hb_scene_models_14_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_14) },
+    { short_pyramid_2p_hb_scene_models_14_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_42[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_42
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_43[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_43
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_42[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_42
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_43[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_43
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_14_opaque_mesh_sets[2] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_14_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_14_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_42, short_pyramid_2p_hb_scene_models_byte_stream_42) },
+    { short_pyramid_2p_hb_scene_models_14_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_43, short_pyramid_2p_hb_scene_models_byte_stream_43) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_01 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_01.inc"
+    short_pyramid_2p_hb_scene_models_model_01_fields_0(short_pyramid_2p_hb_scene_models_14_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_14_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_14 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_14.inc"
+    short_pyramid_2p_hb_scene_models_object_14_fields_0(&short_pyramid_2p_hb_scene_models_model_01, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_15[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_15
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_15[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_15
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_15[16] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_15
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_15_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_15_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_15_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_15) },
+    { short_pyramid_2p_hb_scene_models_15_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_15) },
+    { short_pyramid_2p_hb_scene_models_15_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_15) },
+    { short_pyramid_2p_hb_scene_models_15_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_44[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_44
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_45[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_45
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_44[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_44
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_45[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_45
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_15_opaque_mesh_sets[2] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_15_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_15_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_44, short_pyramid_2p_hb_scene_models_byte_stream_44) },
+    { short_pyramid_2p_hb_scene_models_15_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_45, short_pyramid_2p_hb_scene_models_byte_stream_45) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_02 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_02.inc"
+    short_pyramid_2p_hb_scene_models_model_02_fields_0(short_pyramid_2p_hb_scene_models_15_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_15_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_15 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_15.inc"
+    short_pyramid_2p_hb_scene_models_object_15_fields_0(&short_pyramid_2p_hb_scene_models_model_02, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_16[15] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_16
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_16[15] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_16
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_16[26] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_16
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_16_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_16_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_16_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_16) },
+    { short_pyramid_2p_hb_scene_models_16_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_16) },
+    { short_pyramid_2p_hb_scene_models_16_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_16) },
+    { short_pyramid_2p_hb_scene_models_16_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_46[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_46
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_47[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_47
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_48[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_48
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_46[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_46
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_47[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_47
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_48[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_48
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_16_opaque_mesh_sets[3] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_16_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_16_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_46, short_pyramid_2p_hb_scene_models_byte_stream_46) },
+    { short_pyramid_2p_hb_scene_models_16_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_47, short_pyramid_2p_hb_scene_models_byte_stream_47) },
+    { short_pyramid_2p_hb_scene_models_16_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_48, short_pyramid_2p_hb_scene_models_byte_stream_48) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_16_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_16_model.inc"
+    short_pyramid_2p_hb_scene_models_16_model_fields_0(short_pyramid_2p_hb_scene_models_16_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_16_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_16 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_16.inc"
+    short_pyramid_2p_hb_scene_models_object_16_fields_0(&short_pyramid_2p_hb_scene_models_16_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_17[28] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_17
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_17[28] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_17
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_17[45] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_17
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_17_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_17_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_17_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_17) },
+    { short_pyramid_2p_hb_scene_models_17_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_17) },
+    { short_pyramid_2p_hb_scene_models_17_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_17) },
+    { short_pyramid_2p_hb_scene_models_17_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_49[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_49
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_50[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_50
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_51[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_51
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_52[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_52
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_49[96] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_49
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_50[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_50
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_51[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_51
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_52[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_52
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_49, short_pyramid_2p_hb_scene_models_byte_stream_49) },
+    { short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_50, short_pyramid_2p_hb_scene_models_byte_stream_50) },
+    { short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_51, short_pyramid_2p_hb_scene_models_byte_stream_51) },
+    { short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_52, short_pyramid_2p_hb_scene_models_byte_stream_52) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_03 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_03.inc"
+    short_pyramid_2p_hb_scene_models_model_03_fields_0(short_pyramid_2p_hb_scene_models_17_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_17_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_17 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_17.inc"
+    short_pyramid_2p_hb_scene_models_object_17_fields_0(&short_pyramid_2p_hb_scene_models_model_03, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_18[22] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_18
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_18[22] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_18
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_18[42] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_18
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_18_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_18_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_18_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_18) },
+    { short_pyramid_2p_hb_scene_models_18_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_18) },
+    { short_pyramid_2p_hb_scene_models_18_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_18) },
+    { short_pyramid_2p_hb_scene_models_18_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_53[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_53
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_54[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_54
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_55[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_55
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_56[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_56
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_53[96] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_53
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_54[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_54
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_55[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_55
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_56[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_56
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_53, short_pyramid_2p_hb_scene_models_byte_stream_53) },
+    { short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_54, short_pyramid_2p_hb_scene_models_byte_stream_54) },
+    { short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_55, short_pyramid_2p_hb_scene_models_byte_stream_55) },
+    { short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_56, short_pyramid_2p_hb_scene_models_byte_stream_56) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_04 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_04.inc"
+    short_pyramid_2p_hb_scene_models_model_04_fields_0(short_pyramid_2p_hb_scene_models_18_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_18_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_18 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_18.inc"
+    short_pyramid_2p_hb_scene_models_object_18_fields_0(&short_pyramid_2p_hb_scene_models_model_04, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_19[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_19
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_19[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_19
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_19[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_19
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_19_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_19_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_19_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_19) },
+    { short_pyramid_2p_hb_scene_models_19_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_19) },
+    { short_pyramid_2p_hb_scene_models_19_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_19) },
+    { short_pyramid_2p_hb_scene_models_19_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_57[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_57
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_58[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_58
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_57[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_57
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_58[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_58
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_19_opaque_mesh_sets[2] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_19_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_19_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_57, short_pyramid_2p_hb_scene_models_byte_stream_57) },
+    { short_pyramid_2p_hb_scene_models_19_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_58, short_pyramid_2p_hb_scene_models_byte_stream_58) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_19_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_19_model.inc"
+    short_pyramid_2p_hb_scene_models_19_model_fields_0(short_pyramid_2p_hb_scene_models_19_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_19_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_19 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_19.inc"
+    short_pyramid_2p_hb_scene_models_object_19_fields_0(&short_pyramid_2p_hb_scene_models_19_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_20[8] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_20
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_20[8] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_20
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_20[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_20
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_20_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_20_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_20_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_20) },
+    { short_pyramid_2p_hb_scene_models_20_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_20) },
+    { short_pyramid_2p_hb_scene_models_20_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_20) },
+    { short_pyramid_2p_hb_scene_models_20_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_59[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_59
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_60[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_60
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_59[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_59
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_60[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_60
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_20_opaque_mesh_sets[2] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_20_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_20_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_59, short_pyramid_2p_hb_scene_models_byte_stream_59) },
+    { short_pyramid_2p_hb_scene_models_20_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_60, short_pyramid_2p_hb_scene_models_byte_stream_60) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_20_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_20_model.inc"
+    short_pyramid_2p_hb_scene_models_20_model_fields_0(short_pyramid_2p_hb_scene_models_20_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_20_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_20 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_20.inc"
+    short_pyramid_2p_hb_scene_models_object_20_fields_0(&short_pyramid_2p_hb_scene_models_20_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_21[122] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_21
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_21[122] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_21
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_21[136] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_21
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_21_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_21_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_21_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_21) },
+    { short_pyramid_2p_hb_scene_models_21_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_21) },
+    { short_pyramid_2p_hb_scene_models_21_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_21) },
+    { short_pyramid_2p_hb_scene_models_21_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_61[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_61
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_61[608] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_61
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_21_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_21_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_21_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_61, short_pyramid_2p_hb_scene_models_byte_stream_61) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_05 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_05.inc"
+    short_pyramid_2p_hb_scene_models_model_05_fields_0(short_pyramid_2p_hb_scene_models_21_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_21_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_21 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_21.inc"
+    short_pyramid_2p_hb_scene_models_object_21_fields_0(&short_pyramid_2p_hb_scene_models_model_05, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_22[122] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_22
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_22[122] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_22
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_22[136] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_22
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_22_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_22_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_22_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_22) },
+    { short_pyramid_2p_hb_scene_models_22_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_22) },
+    { short_pyramid_2p_hb_scene_models_22_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_22) },
+    { short_pyramid_2p_hb_scene_models_22_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_62[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_62
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_62[608] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_62
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_22_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_22_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_22_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_62, short_pyramid_2p_hb_scene_models_byte_stream_62) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_06 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_06.inc"
+    short_pyramid_2p_hb_scene_models_model_06_fields_0(short_pyramid_2p_hb_scene_models_22_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_22_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_22 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_22.inc"
+    short_pyramid_2p_hb_scene_models_object_22_fields_0(&short_pyramid_2p_hb_scene_models_model_06, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_23[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_23
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_23[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_23
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_23[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_23
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_23_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_23_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_23_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_23) },
+    { short_pyramid_2p_hb_scene_models_23_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_23) },
+    { short_pyramid_2p_hb_scene_models_23_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_23) },
+    { short_pyramid_2p_hb_scene_models_23_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_63[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_63
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_63[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_63
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_23_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_23_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_23_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_63, short_pyramid_2p_hb_scene_models_byte_stream_63) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_23_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_23_model.inc"
+    short_pyramid_2p_hb_scene_models_23_model_fields_0(short_pyramid_2p_hb_scene_models_23_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_23_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_23 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_23.inc"
+    short_pyramid_2p_hb_scene_models_object_23_fields_0(&short_pyramid_2p_hb_scene_models_23_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_24[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_24
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_24[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_24
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_24[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_24
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_24_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_24_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_24_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_24) },
+    { short_pyramid_2p_hb_scene_models_24_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_24) },
+    { short_pyramid_2p_hb_scene_models_24_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_24) },
+    { short_pyramid_2p_hb_scene_models_24_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_64[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_64
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_64[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_64
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_24_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_24_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_24_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_64, short_pyramid_2p_hb_scene_models_byte_stream_64) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_24_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_24_model.inc"
+    short_pyramid_2p_hb_scene_models_24_model_fields_0(short_pyramid_2p_hb_scene_models_24_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_24_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_24 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_24.inc"
+    short_pyramid_2p_hb_scene_models_object_24_fields_0(&short_pyramid_2p_hb_scene_models_24_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_25[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_25
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_25[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_25
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_25[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_25
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_25_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_25_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_25_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_25) },
+    { short_pyramid_2p_hb_scene_models_25_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_25) },
+    { short_pyramid_2p_hb_scene_models_25_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_25) },
+    { short_pyramid_2p_hb_scene_models_25_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_65[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_65
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_65[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_65
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_25_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_25_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_25_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_65, short_pyramid_2p_hb_scene_models_byte_stream_65) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_25_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_25_model.inc"
+    short_pyramid_2p_hb_scene_models_25_model_fields_0(short_pyramid_2p_hb_scene_models_25_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_25_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_25 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_25.inc"
+    short_pyramid_2p_hb_scene_models_object_25_fields_0(&short_pyramid_2p_hb_scene_models_25_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_26[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_26
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_26[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_26
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_26[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_26
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_26_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_26_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_26_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_26) },
+    { short_pyramid_2p_hb_scene_models_26_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_26) },
+    { short_pyramid_2p_hb_scene_models_26_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_26) },
+    { short_pyramid_2p_hb_scene_models_26_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_66[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_66
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_66[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_66
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_26_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_26_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_26_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_66, short_pyramid_2p_hb_scene_models_byte_stream_66) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_07 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_07.inc"
+    short_pyramid_2p_hb_scene_models_model_07_fields_0(short_pyramid_2p_hb_scene_models_26_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_26_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_26 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_26.inc"
+    short_pyramid_2p_hb_scene_models_object_26_fields_0(&short_pyramid_2p_hb_scene_models_model_07, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_27[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_27
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_27[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_27
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_27[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_27
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_27_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_27_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_27_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_27) },
+    { short_pyramid_2p_hb_scene_models_27_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_27) },
+    { short_pyramid_2p_hb_scene_models_27_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_27) },
+    { short_pyramid_2p_hb_scene_models_27_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_67[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_67
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_67[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_67
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_27_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_27_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_27_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_67, short_pyramid_2p_hb_scene_models_byte_stream_67) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_08 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_08.inc"
+    short_pyramid_2p_hb_scene_models_model_08_fields_0(short_pyramid_2p_hb_scene_models_27_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_27_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_27 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_27.inc"
+    short_pyramid_2p_hb_scene_models_object_27_fields_0(&short_pyramid_2p_hb_scene_models_model_08, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_28[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_28
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_28[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_28
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_28[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_28
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_28_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_28_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_28_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_28) },
+    { short_pyramid_2p_hb_scene_models_28_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_28) },
+    { short_pyramid_2p_hb_scene_models_28_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_28) },
+    { short_pyramid_2p_hb_scene_models_28_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_68[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_68
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_68[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_68
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_28_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_28_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_28_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_68, short_pyramid_2p_hb_scene_models_byte_stream_68) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_28_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_28_model.inc"
+    short_pyramid_2p_hb_scene_models_28_model_fields_0(short_pyramid_2p_hb_scene_models_28_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_28_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_28 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_28.inc"
+    short_pyramid_2p_hb_scene_models_object_28_fields_0(&short_pyramid_2p_hb_scene_models_28_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_29[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_29
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_29[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_29
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_29[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_29
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_29_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_29_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_29_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_29) },
+    { short_pyramid_2p_hb_scene_models_29_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_29) },
+    { short_pyramid_2p_hb_scene_models_29_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_29) },
+    { short_pyramid_2p_hb_scene_models_29_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_69[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_69
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_69[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_69
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_29_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_29_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_29_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_69, short_pyramid_2p_hb_scene_models_byte_stream_69) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_09 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_09.inc"
+    short_pyramid_2p_hb_scene_models_model_09_fields_0(short_pyramid_2p_hb_scene_models_29_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_29_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_29 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_29.inc"
+    short_pyramid_2p_hb_scene_models_object_29_fields_0(&short_pyramid_2p_hb_scene_models_model_09, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_30[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_30
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_30[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_30
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_30[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_30
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_30_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_30_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_30_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_30) },
+    { short_pyramid_2p_hb_scene_models_30_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_30) },
+    { short_pyramid_2p_hb_scene_models_30_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_30) },
+    { short_pyramid_2p_hb_scene_models_30_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_70[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_70
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_70[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_70
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_30_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_30_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_30_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_70, short_pyramid_2p_hb_scene_models_byte_stream_70) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_10 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_10.inc"
+    short_pyramid_2p_hb_scene_models_model_10_fields_0(short_pyramid_2p_hb_scene_models_30_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_30_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_30 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_30.inc"
+    short_pyramid_2p_hb_scene_models_object_30_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_31[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_31
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_31[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_31
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_31[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_31
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_31_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_31_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_31_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_31) },
+    { short_pyramid_2p_hb_scene_models_31_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_31) },
+    { short_pyramid_2p_hb_scene_models_31_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_31) },
+    { short_pyramid_2p_hb_scene_models_31_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_71[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_71
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_71[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_71
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_31_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_31_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_31_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_71, short_pyramid_2p_hb_scene_models_byte_stream_71) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_11 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_11.inc"
+    short_pyramid_2p_hb_scene_models_model_11_fields_0(short_pyramid_2p_hb_scene_models_31_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_31_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_31 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_31.inc"
+    short_pyramid_2p_hb_scene_models_object_31_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_32[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_32
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_32[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_32
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_32[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_32
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_32_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_32_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_32_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_32) },
+    { short_pyramid_2p_hb_scene_models_32_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_32) },
+    { short_pyramid_2p_hb_scene_models_32_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_32) },
+    { short_pyramid_2p_hb_scene_models_32_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_72[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_72
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_72[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_72
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_32_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_32_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_32_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_72, short_pyramid_2p_hb_scene_models_byte_stream_72) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_12 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_12.inc"
+    short_pyramid_2p_hb_scene_models_model_12_fields_0(short_pyramid_2p_hb_scene_models_32_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_32_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_32 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_32.inc"
+    short_pyramid_2p_hb_scene_models_object_32_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_33[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_33
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_33[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_33
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_33[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_33
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_33_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_33_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_33_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_33) },
+    { short_pyramid_2p_hb_scene_models_33_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_33) },
+    { short_pyramid_2p_hb_scene_models_33_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_33) },
+    { short_pyramid_2p_hb_scene_models_33_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_73[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_73
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_73[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_73
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_33_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_33_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_33_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_73, short_pyramid_2p_hb_scene_models_byte_stream_73) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_13 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_13.inc"
+    short_pyramid_2p_hb_scene_models_model_13_fields_0(short_pyramid_2p_hb_scene_models_33_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_33_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_33 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_33.inc"
+    short_pyramid_2p_hb_scene_models_object_33_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_34[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_34
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_34[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_34
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_34[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_34
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_34_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_34_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_34_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_34) },
+    { short_pyramid_2p_hb_scene_models_34_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_34) },
+    { short_pyramid_2p_hb_scene_models_34_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_34) },
+    { short_pyramid_2p_hb_scene_models_34_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_74[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_74
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_74[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_74
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_34_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_34_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_34_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_74, short_pyramid_2p_hb_scene_models_byte_stream_74) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_14 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_14.inc"
+    short_pyramid_2p_hb_scene_models_model_14_fields_0(short_pyramid_2p_hb_scene_models_34_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_34_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_34 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_34.inc"
+    short_pyramid_2p_hb_scene_models_object_34_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_35[77] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_35
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_35[77] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_35
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_35[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_35
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_35_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_35_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_35_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_35) },
+    { short_pyramid_2p_hb_scene_models_35_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_35) },
+    { short_pyramid_2p_hb_scene_models_35_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_35) },
+    { short_pyramid_2p_hb_scene_models_35_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_75[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_75
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_75[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_75
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_35_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_35_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_35_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_75, short_pyramid_2p_hb_scene_models_byte_stream_75) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_35_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_35_model.inc"
+    short_pyramid_2p_hb_scene_models_35_model_fields_0(short_pyramid_2p_hb_scene_models_35_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_35_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_35 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_35.inc"
+    short_pyramid_2p_hb_scene_models_object_35_fields_0(&short_pyramid_2p_hb_scene_models_35_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_36[77] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_36
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_36[77] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_36
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_36[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_36
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_36_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_36_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_36_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_36) },
+    { short_pyramid_2p_hb_scene_models_36_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_36) },
+    { short_pyramid_2p_hb_scene_models_36_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_36) },
+    { short_pyramid_2p_hb_scene_models_36_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_76[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_76
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_76[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_76
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_36_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_36_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_36_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_76, short_pyramid_2p_hb_scene_models_byte_stream_76) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_36_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_36_model.inc"
+    short_pyramid_2p_hb_scene_models_36_model_fields_0(short_pyramid_2p_hb_scene_models_36_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_36_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_36 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_36.inc"
+    short_pyramid_2p_hb_scene_models_object_36_fields_0(&short_pyramid_2p_hb_scene_models_36_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_37[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_37
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_37[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_37
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_37[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_37
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_37_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_37_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_37_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_37) },
+    { short_pyramid_2p_hb_scene_models_37_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_37) },
+    { short_pyramid_2p_hb_scene_models_37_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_37) },
+    { short_pyramid_2p_hb_scene_models_37_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_77[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_77
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_77[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_77
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_37_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_37_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_37_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_77, short_pyramid_2p_hb_scene_models_byte_stream_77) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_37_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_37_model.inc"
+    short_pyramid_2p_hb_scene_models_37_model_fields_0(short_pyramid_2p_hb_scene_models_37_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_37_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_37 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_37.inc"
+    short_pyramid_2p_hb_scene_models_object_37_fields_0(&short_pyramid_2p_hb_scene_models_37_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_38[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_38
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_38[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_38
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_38[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_38
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_38_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_38_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_38_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_38) },
+    { short_pyramid_2p_hb_scene_models_38_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_38) },
+    { short_pyramid_2p_hb_scene_models_38_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_38) },
+    { short_pyramid_2p_hb_scene_models_38_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_78[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_78
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_78[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_78
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_38_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_38_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_38_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_78, short_pyramid_2p_hb_scene_models_byte_stream_78) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_38_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_38_model.inc"
+    short_pyramid_2p_hb_scene_models_38_model_fields_0(short_pyramid_2p_hb_scene_models_38_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_38_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_38 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_38.inc"
+    short_pyramid_2p_hb_scene_models_object_38_fields_0(&short_pyramid_2p_hb_scene_models_38_model, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_39[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_39
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_39[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_39
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_39[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_39
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_39_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_39_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_39_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_39) },
+    { short_pyramid_2p_hb_scene_models_39_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_39) },
+    { short_pyramid_2p_hb_scene_models_39_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_39) },
+    { short_pyramid_2p_hb_scene_models_39_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_79[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_79
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_79[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_79
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_39_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_39_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_39_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_79, short_pyramid_2p_hb_scene_models_byte_stream_79) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_15 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_15.inc"
+    short_pyramid_2p_hb_scene_models_model_15_fields_0(short_pyramid_2p_hb_scene_models_39_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_39_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_39 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_39.inc"
+    short_pyramid_2p_hb_scene_models_object_39_fields_0(&short_pyramid_2p_hb_scene_models_model_15, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_40[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_40
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_40[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_40
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_40[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_40
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_40_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_40_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_40_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_40) },
+    { short_pyramid_2p_hb_scene_models_40_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_40) },
+    { short_pyramid_2p_hb_scene_models_40_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_40) },
+    { short_pyramid_2p_hb_scene_models_40_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_80[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_80
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_80[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_80
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_40_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_40_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_40_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_80, short_pyramid_2p_hb_scene_models_byte_stream_80) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_16 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_16.inc"
+    short_pyramid_2p_hb_scene_models_model_16_fields_0(short_pyramid_2p_hb_scene_models_40_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_40_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_40 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_40.inc"
+    short_pyramid_2p_hb_scene_models_object_40_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_41[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_41
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_41[79] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_41
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_41[88] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_41
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_41_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_41_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_41_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_41) },
+    { short_pyramid_2p_hb_scene_models_41_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_41) },
+    { short_pyramid_2p_hb_scene_models_41_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_41) },
+    { short_pyramid_2p_hb_scene_models_41_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_81[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_81
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_81[384] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_81
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_41_opaque_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_41_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_41_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_81, short_pyramid_2p_hb_scene_models_byte_stream_81) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_17 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_17.inc"
+    short_pyramid_2p_hb_scene_models_model_17_fields_0(short_pyramid_2p_hb_scene_models_41_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_41_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_41 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_41.inc"
+    short_pyramid_2p_hb_scene_models_object_41_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_42[401] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_42
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_42[401] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_42
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_42[452] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_42
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_42_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_42_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_42_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_42) },
+    { short_pyramid_2p_hb_scene_models_42_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_42) },
+    { short_pyramid_2p_hb_scene_models_42_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_42) },
+    { short_pyramid_2p_hb_scene_models_42_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_82[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_82
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_83[2] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_83
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_84[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_84
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_85[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_85
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_86[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_86
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_82[1088] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_82
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_83[768] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_83
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_84[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_84
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_85[768] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_85
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_86[160] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_86
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets[5] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_82, short_pyramid_2p_hb_scene_models_byte_stream_82) },
+    { short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_83, short_pyramid_2p_hb_scene_models_byte_stream_83) },
+    { short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_84, short_pyramid_2p_hb_scene_models_byte_stream_84) },
+    { short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_85, short_pyramid_2p_hb_scene_models_byte_stream_85) },
+    { short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets_fields_4(short_pyramid_2p_hb_scene_models_ginja_materials_86, short_pyramid_2p_hb_scene_models_byte_stream_86) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_18 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_18.inc"
+    short_pyramid_2p_hb_scene_models_model_18_fields_0(short_pyramid_2p_hb_scene_models_42_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_42_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_42 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_42.inc"
+    short_pyramid_2p_hb_scene_models_object_42_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_43[9] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_43
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_43[9] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_43
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_43[16] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_43
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_43_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_43_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_43_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_43) },
+    { short_pyramid_2p_hb_scene_models_43_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_43) },
+    { short_pyramid_2p_hb_scene_models_43_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_43) },
+    { short_pyramid_2p_hb_scene_models_43_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_87[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_87
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_88[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_88
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_87[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_87
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_88[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_88
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_43_opaque_mesh_sets[2] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_43_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_43_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_87, short_pyramid_2p_hb_scene_models_byte_stream_87) },
+    { short_pyramid_2p_hb_scene_models_43_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_88, short_pyramid_2p_hb_scene_models_byte_stream_88) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_19 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_19.inc"
+    short_pyramid_2p_hb_scene_models_model_19_fields_0(short_pyramid_2p_hb_scene_models_43_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_43_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_43 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_43.inc"
+    short_pyramid_2p_hb_scene_models_object_43_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_44[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_44
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_44[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_44
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_44[8] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_44
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_44_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_44_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_44_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_44) },
+    { short_pyramid_2p_hb_scene_models_44_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_44) },
+    { short_pyramid_2p_hb_scene_models_44_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_44) },
+    { short_pyramid_2p_hb_scene_models_44_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_89[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_89
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_89[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_89
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_44_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_44_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_44_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_89, short_pyramid_2p_hb_scene_models_byte_stream_89) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_20 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_20.inc"
+    short_pyramid_2p_hb_scene_models_model_20_fields_0(short_pyramid_2p_hb_scene_models_44_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_44_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_44 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_44.inc"
+    short_pyramid_2p_hb_scene_models_object_44_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_45[496] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_45
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_45[496] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_45
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_45[702] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_45
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_45_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_45_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_45_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_45) },
+    { short_pyramid_2p_hb_scene_models_45_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_45) },
+    { short_pyramid_2p_hb_scene_models_45_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_45) },
+    { short_pyramid_2p_hb_scene_models_45_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_90[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_90
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_91[2] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_91
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_92[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_92
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_93[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_93
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_90[1088] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_90
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_91[768] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_91
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_92[608] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_92
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_93[1920] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_93
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_90, short_pyramid_2p_hb_scene_models_byte_stream_90) },
+    { short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_91, short_pyramid_2p_hb_scene_models_byte_stream_91) },
+    { short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets_fields_2(short_pyramid_2p_hb_scene_models_ginja_materials_92, short_pyramid_2p_hb_scene_models_byte_stream_92) },
+    { short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets_fields_3(short_pyramid_2p_hb_scene_models_ginja_materials_93, short_pyramid_2p_hb_scene_models_byte_stream_93) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_21 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_21.inc"
+    short_pyramid_2p_hb_scene_models_model_21_fields_0(short_pyramid_2p_hb_scene_models_45_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_45_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_45 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_45.inc"
+    short_pyramid_2p_hb_scene_models_object_45_fields_0(&short_pyramid_2p_hb_scene_models_model_21, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_46[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_46
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_46[6] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_46
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_46[8] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_46
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_46_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_46_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_46_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_46) },
+    { short_pyramid_2p_hb_scene_models_46_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_46) },
+    { short_pyramid_2p_hb_scene_models_46_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_46) },
+    { short_pyramid_2p_hb_scene_models_46_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_94[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_94
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_94[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_94
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_46_transparent_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_46_transparent_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_46_transparent_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_94, short_pyramid_2p_hb_scene_models_byte_stream_94) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_22 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_22.inc"
+    short_pyramid_2p_hb_scene_models_model_22_fields_0(short_pyramid_2p_hb_scene_models_46_vertex_arrays, NULL, NULL, short_pyramid_2p_hb_scene_models_46_transparent_mesh_sets)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_46 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_46.inc"
+    short_pyramid_2p_hb_scene_models_object_46_fields_0(&short_pyramid_2p_hb_scene_models_model_22, NULL, NULL)
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_47[9] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_47
+};
+
+Uint32 short_pyramid_2p_hb_scene_models_unsigned_words_47[9] = {
+ASSET_short_pyramid_2p_hb_scene_models_unsigned_words_47
+};
+
+NJS_TEX short_pyramid_2p_hb_scene_models_texcoords_47[16] = {
+ASSET_short_pyramid_2p_hb_scene_models_texcoords_47
+};
+
+GJS_ARRAY short_pyramid_2p_hb_scene_models_47_vertex_arrays[4] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_47_vertex_arrays.inc"
+    { short_pyramid_2p_hb_scene_models_47_vertex_arrays_fields_0(short_pyramid_2p_hb_scene_models_points_47) },
+    { short_pyramid_2p_hb_scene_models_47_vertex_arrays_fields_1(short_pyramid_2p_hb_scene_models_unsigned_words_47) },
+    { short_pyramid_2p_hb_scene_models_47_vertex_arrays_fields_2(short_pyramid_2p_hb_scene_models_texcoords_47) },
+    { short_pyramid_2p_hb_scene_models_47_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_95[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_95
+};
+
+GJS_MATERIAL short_pyramid_2p_hb_scene_models_ginja_materials_96[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ginja_materials_96
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_95[32] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_95
+};
+
+Uint8 short_pyramid_2p_hb_scene_models_byte_stream_96[64] __attribute__((aligned(32))) = {
+ASSET_short_pyramid_2p_hb_scene_models_byte_stream_96
+};
+
+GJS_MESHSET short_pyramid_2p_hb_scene_models_47_opaque_mesh_sets[2] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_47_opaque_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_47_opaque_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_ginja_materials_95, short_pyramid_2p_hb_scene_models_byte_stream_95) },
+    { short_pyramid_2p_hb_scene_models_47_opaque_mesh_sets_fields_1(short_pyramid_2p_hb_scene_models_ginja_materials_96, short_pyramid_2p_hb_scene_models_byte_stream_96) },
+};
+
+GJS_MODEL short_pyramid_2p_hb_scene_models_model_23 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_23.inc"
+    short_pyramid_2p_hb_scene_models_model_23_fields_0(short_pyramid_2p_hb_scene_models_47_vertex_arrays, NULL, short_pyramid_2p_hb_scene_models_47_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_47 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_47.inc"
+    short_pyramid_2p_hb_scene_models_object_47_fields_0(&short_pyramid_2p_hb_scene_models_model_23, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_01[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_01
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_48_model_mesh_sets_polygon_indices[58] = {
+ASSET_short_pyramid_2p_hb_scene_models_48_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_48_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_48_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_48_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_48_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_48[46] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_48
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_48_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_48_model.inc"
+    short_pyramid_2p_hb_scene_models_48_model_fields_0(short_pyramid_2p_hb_scene_models_points_48, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_48_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_01)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_48 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_48.inc"
+    short_pyramid_2p_hb_scene_models_object_48_fields_0(&short_pyramid_2p_hb_scene_models_48_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_02[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_02
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_49_model_mesh_sets_polygon_indices[46] = {
+ASSET_short_pyramid_2p_hb_scene_models_49_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_49_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_49_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_49_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_49_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_49[32] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_49
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_49_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_49_model.inc"
+    short_pyramid_2p_hb_scene_models_49_model_fields_0(short_pyramid_2p_hb_scene_models_points_49, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_49_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_02)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_49 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_49.inc"
+    short_pyramid_2p_hb_scene_models_object_49_fields_0(&short_pyramid_2p_hb_scene_models_49_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_03[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_03
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_50_model_mesh_sets_polygon_indices[116] = {
+ASSET_short_pyramid_2p_hb_scene_models_50_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_50_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_50_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_50_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_50_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_50[76] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_50
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_50_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_50_model.inc"
+    short_pyramid_2p_hb_scene_models_50_model_fields_0(short_pyramid_2p_hb_scene_models_points_50, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_50_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_03)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_50 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_50.inc"
+    short_pyramid_2p_hb_scene_models_object_50_fields_0(&short_pyramid_2p_hb_scene_models_50_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_04[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_04
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_51_model_mesh_sets_polygon_indices[76] = {
+ASSET_short_pyramid_2p_hb_scene_models_51_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_51_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_51_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_51_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_51_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_51[48] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_51
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_51_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_51_model.inc"
+    short_pyramid_2p_hb_scene_models_51_model_fields_0(short_pyramid_2p_hb_scene_models_points_51, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_51_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_04)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_51 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_51.inc"
+    short_pyramid_2p_hb_scene_models_object_51_fields_0(&short_pyramid_2p_hb_scene_models_51_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_05[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_05
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_52_model_mesh_sets_polygon_indices[66] = {
+ASSET_short_pyramid_2p_hb_scene_models_52_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_52_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_52_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_52_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_52_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_52[44] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_52
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_52_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_52_model.inc"
+    short_pyramid_2p_hb_scene_models_52_model_fields_0(short_pyramid_2p_hb_scene_models_points_52, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_52_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_05)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_52 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_52.inc"
+    short_pyramid_2p_hb_scene_models_object_52_fields_0(&short_pyramid_2p_hb_scene_models_52_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_06[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_06
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_53_model_mesh_sets_polygon_indices[34] = {
+ASSET_short_pyramid_2p_hb_scene_models_53_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_53_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_53_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_53_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_53_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_53[30] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_53
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_53_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_53_model.inc"
+    short_pyramid_2p_hb_scene_models_53_model_fields_0(short_pyramid_2p_hb_scene_models_points_53, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_53_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_06)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_53 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_53.inc"
+    short_pyramid_2p_hb_scene_models_object_53_fields_0(&short_pyramid_2p_hb_scene_models_53_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_07[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_07
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_54_model_mesh_sets_polygon_indices[38] = {
+ASSET_short_pyramid_2p_hb_scene_models_54_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_54_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_54_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_54_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_54_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_54[32] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_54
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_54_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_54_model.inc"
+    short_pyramid_2p_hb_scene_models_54_model_fields_0(short_pyramid_2p_hb_scene_models_points_54, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_54_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_07)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_54 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_54.inc"
+    short_pyramid_2p_hb_scene_models_object_54_fields_0(&short_pyramid_2p_hb_scene_models_54_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_08[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_08
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_55_model_mesh_sets_polygon_indices[14] = {
+ASSET_short_pyramid_2p_hb_scene_models_55_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_55_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_55_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_55_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_55_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_55[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_55
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_55_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_55_model.inc"
+    short_pyramid_2p_hb_scene_models_55_model_fields_0(short_pyramid_2p_hb_scene_models_points_55, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_55_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_08)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_55 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_55.inc"
+    short_pyramid_2p_hb_scene_models_object_55_fields_0(&short_pyramid_2p_hb_scene_models_55_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_09[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_09
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_56_model_mesh_sets_polygon_indices[20] = {
+ASSET_short_pyramid_2p_hb_scene_models_56_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_56_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_56_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_56_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_56_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_56[16] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_56
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_56_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_56_model.inc"
+    short_pyramid_2p_hb_scene_models_56_model_fields_0(short_pyramid_2p_hb_scene_models_points_56, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_56_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_09)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_56 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_56.inc"
+    short_pyramid_2p_hb_scene_models_object_56_fields_0(&short_pyramid_2p_hb_scene_models_56_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_10[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_10
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_model_24_mesh_sets_polygon_indices[16] = {
+ASSET_short_pyramid_2p_hb_scene_models_model_24_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_model_24_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_24_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_model_24_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_model_24_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_57[12] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_57
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_model_24 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_24.inc"
+    short_pyramid_2p_hb_scene_models_model_24_fields_0(short_pyramid_2p_hb_scene_models_points_57, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_model_24_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_10)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_57 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_57.inc"
+    short_pyramid_2p_hb_scene_models_object_57_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_11[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_11
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_model_25_mesh_sets_polygon_indices[20] = {
+ASSET_short_pyramid_2p_hb_scene_models_model_25_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_model_25_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_25_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_model_25_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_model_25_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_58[16] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_58
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_model_25 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_25.inc"
+    short_pyramid_2p_hb_scene_models_model_25_fields_0(short_pyramid_2p_hb_scene_models_points_58, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_model_25_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_11)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_58 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_58.inc"
+    short_pyramid_2p_hb_scene_models_object_58_fields_0(&short_pyramid_2p_hb_scene_models_model_25, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_12[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_12
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_model_26_mesh_sets_polygon_indices[10] = {
+ASSET_short_pyramid_2p_hb_scene_models_model_26_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_model_26_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_26_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_model_26_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_model_26_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_59[8] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_59
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_model_26 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_model_26.inc"
+    short_pyramid_2p_hb_scene_models_model_26_fields_0(short_pyramid_2p_hb_scene_models_points_59, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_model_26_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_12)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_59 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_59.inc"
+    short_pyramid_2p_hb_scene_models_object_59_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};
+
+NJS_MATERIAL short_pyramid_2p_hb_scene_models_ninja_materials_13[1] = {
+ASSET_short_pyramid_2p_hb_scene_models_ninja_materials_13
+};
+
+Sint16 short_pyramid_2p_hb_scene_models_60_model_mesh_sets_polygon_indices[28] = {
+ASSET_short_pyramid_2p_hb_scene_models_60_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 short_pyramid_2p_hb_scene_models_60_model_mesh_sets[1] = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_60_model_mesh_sets.inc"
+    { short_pyramid_2p_hb_scene_models_60_model_mesh_sets_fields_0(short_pyramid_2p_hb_scene_models_60_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 short_pyramid_2p_hb_scene_models_points_60[24] = {
+ASSET_short_pyramid_2p_hb_scene_models_points_60
+};
+
+NJS_MODEL short_pyramid_2p_hb_scene_models_60_model = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_60_model.inc"
+    short_pyramid_2p_hb_scene_models_60_model_fields_0(short_pyramid_2p_hb_scene_models_points_60, NULL, (NJS_MESHSET*)&short_pyramid_2p_hb_scene_models_60_model_mesh_sets, short_pyramid_2p_hb_scene_models_ninja_materials_13)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_60 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_60.inc"
+    short_pyramid_2p_hb_scene_models_object_60_fields_0(&short_pyramid_2p_hb_scene_models_60_model, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_61 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_61.inc"
+    short_pyramid_2p_hb_scene_models_object_61_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_62 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_62.inc"
+    short_pyramid_2p_hb_scene_models_object_62_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_63 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_63.inc"
+    short_pyramid_2p_hb_scene_models_object_63_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_64 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_64.inc"
+    short_pyramid_2p_hb_scene_models_object_64_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_65 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_65.inc"
+    short_pyramid_2p_hb_scene_models_object_65_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_66 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_66.inc"
+    short_pyramid_2p_hb_scene_models_object_66_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_67 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_67.inc"
+    short_pyramid_2p_hb_scene_models_object_67_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_68 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_68.inc"
+    short_pyramid_2p_hb_scene_models_object_68_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_69 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_69.inc"
+    short_pyramid_2p_hb_scene_models_object_69_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_70 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_70.inc"
+    short_pyramid_2p_hb_scene_models_object_70_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_71 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_71.inc"
+    short_pyramid_2p_hb_scene_models_object_71_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_72 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_72.inc"
+    short_pyramid_2p_hb_scene_models_object_72_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_73 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_73.inc"
+    short_pyramid_2p_hb_scene_models_object_73_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_74 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_74.inc"
+    short_pyramid_2p_hb_scene_models_object_74_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_75 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_75.inc"
+    short_pyramid_2p_hb_scene_models_object_75_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_76 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_76.inc"
+    short_pyramid_2p_hb_scene_models_object_76_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_77 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_77.inc"
+    short_pyramid_2p_hb_scene_models_object_77_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_78 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_78.inc"
+    short_pyramid_2p_hb_scene_models_object_78_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_79 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_79.inc"
+    short_pyramid_2p_hb_scene_models_object_79_fields_0(&short_pyramid_2p_hb_scene_models_model_01, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_80 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_80.inc"
+    short_pyramid_2p_hb_scene_models_object_80_fields_0(&short_pyramid_2p_hb_scene_models_model_02, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_81 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_81.inc"
+    short_pyramid_2p_hb_scene_models_object_81_fields_0(&short_pyramid_2p_hb_scene_models_model_03, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_82 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_82.inc"
+    short_pyramid_2p_hb_scene_models_object_82_fields_0(&short_pyramid_2p_hb_scene_models_model_04, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_83 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_83.inc"
+    short_pyramid_2p_hb_scene_models_object_83_fields_0(&short_pyramid_2p_hb_scene_models_model_05, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_84 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_84.inc"
+    short_pyramid_2p_hb_scene_models_object_84_fields_0(&short_pyramid_2p_hb_scene_models_model_06, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_85 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_85.inc"
+    short_pyramid_2p_hb_scene_models_object_85_fields_0(&short_pyramid_2p_hb_scene_models_model_07, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_86 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_86.inc"
+    short_pyramid_2p_hb_scene_models_object_86_fields_0(&short_pyramid_2p_hb_scene_models_model_08, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_87 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_87.inc"
+    short_pyramid_2p_hb_scene_models_object_87_fields_0(&short_pyramid_2p_hb_scene_models_model_09, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_88 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_88.inc"
+    short_pyramid_2p_hb_scene_models_object_88_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_89 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_89.inc"
+    short_pyramid_2p_hb_scene_models_object_89_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_90 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_90.inc"
+    short_pyramid_2p_hb_scene_models_object_90_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_91 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_91.inc"
+    short_pyramid_2p_hb_scene_models_object_91_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_92 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_92.inc"
+    short_pyramid_2p_hb_scene_models_object_92_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_93 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_93.inc"
+    short_pyramid_2p_hb_scene_models_object_93_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_94 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_94.inc"
+    short_pyramid_2p_hb_scene_models_object_94_fields_0(&short_pyramid_2p_hb_scene_models_model_10, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_95 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_95.inc"
+    short_pyramid_2p_hb_scene_models_object_95_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_96 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_96.inc"
+    short_pyramid_2p_hb_scene_models_object_96_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_97 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_97.inc"
+    short_pyramid_2p_hb_scene_models_object_97_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_98 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_98.inc"
+    short_pyramid_2p_hb_scene_models_object_98_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_99 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_99.inc"
+    short_pyramid_2p_hb_scene_models_object_99_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_100 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_100.inc"
+    short_pyramid_2p_hb_scene_models_object_100_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_101 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_101.inc"
+    short_pyramid_2p_hb_scene_models_object_101_fields_0(&short_pyramid_2p_hb_scene_models_model_11, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_102 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_102.inc"
+    short_pyramid_2p_hb_scene_models_object_102_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_103 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_103.inc"
+    short_pyramid_2p_hb_scene_models_object_103_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_104 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_104.inc"
+    short_pyramid_2p_hb_scene_models_object_104_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_105 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_105.inc"
+    short_pyramid_2p_hb_scene_models_object_105_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_106 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_106.inc"
+    short_pyramid_2p_hb_scene_models_object_106_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_107 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_107.inc"
+    short_pyramid_2p_hb_scene_models_object_107_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_108 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_108.inc"
+    short_pyramid_2p_hb_scene_models_object_108_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_109 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_109.inc"
+    short_pyramid_2p_hb_scene_models_object_109_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_110 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_110.inc"
+    short_pyramid_2p_hb_scene_models_object_110_fields_0(&short_pyramid_2p_hb_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_111 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_111.inc"
+    short_pyramid_2p_hb_scene_models_object_111_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_112 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_112.inc"
+    short_pyramid_2p_hb_scene_models_object_112_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_113 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_113.inc"
+    short_pyramid_2p_hb_scene_models_object_113_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_114 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_114.inc"
+    short_pyramid_2p_hb_scene_models_object_114_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_115 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_115.inc"
+    short_pyramid_2p_hb_scene_models_object_115_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_116 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_116.inc"
+    short_pyramid_2p_hb_scene_models_object_116_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_117 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_117.inc"
+    short_pyramid_2p_hb_scene_models_object_117_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_118 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_118.inc"
+    short_pyramid_2p_hb_scene_models_object_118_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_119 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_119.inc"
+    short_pyramid_2p_hb_scene_models_object_119_fields_0(&short_pyramid_2p_hb_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_120 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_120.inc"
+    short_pyramid_2p_hb_scene_models_object_120_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_121 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_121.inc"
+    short_pyramid_2p_hb_scene_models_object_121_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_122 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_122.inc"
+    short_pyramid_2p_hb_scene_models_object_122_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_123 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_123.inc"
+    short_pyramid_2p_hb_scene_models_object_123_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_124 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_124.inc"
+    short_pyramid_2p_hb_scene_models_object_124_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_125 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_125.inc"
+    short_pyramid_2p_hb_scene_models_object_125_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_126 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_126.inc"
+    short_pyramid_2p_hb_scene_models_object_126_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_127 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_127.inc"
+    short_pyramid_2p_hb_scene_models_object_127_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_128 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_128.inc"
+    short_pyramid_2p_hb_scene_models_object_128_fields_0(&short_pyramid_2p_hb_scene_models_model_14, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_129 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_129.inc"
+    short_pyramid_2p_hb_scene_models_object_129_fields_0(&short_pyramid_2p_hb_scene_models_model_15, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_130 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_130.inc"
+    short_pyramid_2p_hb_scene_models_object_130_fields_0(&short_pyramid_2p_hb_scene_models_model_15, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_131 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_131.inc"
+    short_pyramid_2p_hb_scene_models_object_131_fields_0(&short_pyramid_2p_hb_scene_models_model_15, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_132 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_132.inc"
+    short_pyramid_2p_hb_scene_models_object_132_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_133 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_133.inc"
+    short_pyramid_2p_hb_scene_models_object_133_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_134 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_134.inc"
+    short_pyramid_2p_hb_scene_models_object_134_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_135 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_135.inc"
+    short_pyramid_2p_hb_scene_models_object_135_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_136 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_136.inc"
+    short_pyramid_2p_hb_scene_models_object_136_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_137 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_137.inc"
+    short_pyramid_2p_hb_scene_models_object_137_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_138 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_138.inc"
+    short_pyramid_2p_hb_scene_models_object_138_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_139 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_139.inc"
+    short_pyramid_2p_hb_scene_models_object_139_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_140 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_140.inc"
+    short_pyramid_2p_hb_scene_models_object_140_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_141 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_141.inc"
+    short_pyramid_2p_hb_scene_models_object_141_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_142 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_142.inc"
+    short_pyramid_2p_hb_scene_models_object_142_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_143 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_143.inc"
+    short_pyramid_2p_hb_scene_models_object_143_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_144 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_144.inc"
+    short_pyramid_2p_hb_scene_models_object_144_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_145 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_145.inc"
+    short_pyramid_2p_hb_scene_models_object_145_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_146 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_146.inc"
+    short_pyramid_2p_hb_scene_models_object_146_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_147 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_147.inc"
+    short_pyramid_2p_hb_scene_models_object_147_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_148 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_148.inc"
+    short_pyramid_2p_hb_scene_models_object_148_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_149 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_149.inc"
+    short_pyramid_2p_hb_scene_models_object_149_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_150 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_150.inc"
+    short_pyramid_2p_hb_scene_models_object_150_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_151 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_151.inc"
+    short_pyramid_2p_hb_scene_models_object_151_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_152 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_152.inc"
+    short_pyramid_2p_hb_scene_models_object_152_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_153 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_153.inc"
+    short_pyramid_2p_hb_scene_models_object_153_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_154 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_154.inc"
+    short_pyramid_2p_hb_scene_models_object_154_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_155 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_155.inc"
+    short_pyramid_2p_hb_scene_models_object_155_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_156 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_156.inc"
+    short_pyramid_2p_hb_scene_models_object_156_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_157 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_157.inc"
+    short_pyramid_2p_hb_scene_models_object_157_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_158 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_158.inc"
+    short_pyramid_2p_hb_scene_models_object_158_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_159 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_159.inc"
+    short_pyramid_2p_hb_scene_models_object_159_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_160 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_160.inc"
+    short_pyramid_2p_hb_scene_models_object_160_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_161 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_161.inc"
+    short_pyramid_2p_hb_scene_models_object_161_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_162 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_162.inc"
+    short_pyramid_2p_hb_scene_models_object_162_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_163 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_163.inc"
+    short_pyramid_2p_hb_scene_models_object_163_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_164 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_164.inc"
+    short_pyramid_2p_hb_scene_models_object_164_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_165 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_165.inc"
+    short_pyramid_2p_hb_scene_models_object_165_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_166 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_166.inc"
+    short_pyramid_2p_hb_scene_models_object_166_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_167 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_167.inc"
+    short_pyramid_2p_hb_scene_models_object_167_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_168 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_168.inc"
+    short_pyramid_2p_hb_scene_models_object_168_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_169 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_169.inc"
+    short_pyramid_2p_hb_scene_models_object_169_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_170 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_170.inc"
+    short_pyramid_2p_hb_scene_models_object_170_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_171 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_171.inc"
+    short_pyramid_2p_hb_scene_models_object_171_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_172 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_172.inc"
+    short_pyramid_2p_hb_scene_models_object_172_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_173 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_173.inc"
+    short_pyramid_2p_hb_scene_models_object_173_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_174 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_174.inc"
+    short_pyramid_2p_hb_scene_models_object_174_fields_0(&short_pyramid_2p_hb_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_175 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_175.inc"
+    short_pyramid_2p_hb_scene_models_object_175_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_176 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_176.inc"
+    short_pyramid_2p_hb_scene_models_object_176_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_177 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_177.inc"
+    short_pyramid_2p_hb_scene_models_object_177_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_178 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_178.inc"
+    short_pyramid_2p_hb_scene_models_object_178_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_179 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_179.inc"
+    short_pyramid_2p_hb_scene_models_object_179_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_180 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_180.inc"
+    short_pyramid_2p_hb_scene_models_object_180_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_181 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_181.inc"
+    short_pyramid_2p_hb_scene_models_object_181_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_182 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_182.inc"
+    short_pyramid_2p_hb_scene_models_object_182_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_183 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_183.inc"
+    short_pyramid_2p_hb_scene_models_object_183_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_184 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_184.inc"
+    short_pyramid_2p_hb_scene_models_object_184_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_185 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_185.inc"
+    short_pyramid_2p_hb_scene_models_object_185_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_186 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_186.inc"
+    short_pyramid_2p_hb_scene_models_object_186_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_187 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_187.inc"
+    short_pyramid_2p_hb_scene_models_object_187_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_188 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_188.inc"
+    short_pyramid_2p_hb_scene_models_object_188_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_189 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_189.inc"
+    short_pyramid_2p_hb_scene_models_object_189_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_190 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_190.inc"
+    short_pyramid_2p_hb_scene_models_object_190_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_191 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_191.inc"
+    short_pyramid_2p_hb_scene_models_object_191_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_192 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_192.inc"
+    short_pyramid_2p_hb_scene_models_object_192_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_193 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_193.inc"
+    short_pyramid_2p_hb_scene_models_object_193_fields_0(&short_pyramid_2p_hb_scene_models_model_19, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_194 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_194.inc"
+    short_pyramid_2p_hb_scene_models_object_194_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_195 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_195.inc"
+    short_pyramid_2p_hb_scene_models_object_195_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_196 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_196.inc"
+    short_pyramid_2p_hb_scene_models_object_196_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_197 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_197.inc"
+    short_pyramid_2p_hb_scene_models_object_197_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_198 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_198.inc"
+    short_pyramid_2p_hb_scene_models_object_198_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_199 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_199.inc"
+    short_pyramid_2p_hb_scene_models_object_199_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_200 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_200.inc"
+    short_pyramid_2p_hb_scene_models_object_200_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_201 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_201.inc"
+    short_pyramid_2p_hb_scene_models_object_201_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_202 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_202.inc"
+    short_pyramid_2p_hb_scene_models_object_202_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_203 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_203.inc"
+    short_pyramid_2p_hb_scene_models_object_203_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_204 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_204.inc"
+    short_pyramid_2p_hb_scene_models_object_204_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_205 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_205.inc"
+    short_pyramid_2p_hb_scene_models_object_205_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_206 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_206.inc"
+    short_pyramid_2p_hb_scene_models_object_206_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_207 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_207.inc"
+    short_pyramid_2p_hb_scene_models_object_207_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_208 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_208.inc"
+    short_pyramid_2p_hb_scene_models_object_208_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_209 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_209.inc"
+    short_pyramid_2p_hb_scene_models_object_209_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_210 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_210.inc"
+    short_pyramid_2p_hb_scene_models_object_210_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_211 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_211.inc"
+    short_pyramid_2p_hb_scene_models_object_211_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_212 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_212.inc"
+    short_pyramid_2p_hb_scene_models_object_212_fields_0(&short_pyramid_2p_hb_scene_models_model_20, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_213 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_213.inc"
+    short_pyramid_2p_hb_scene_models_object_213_fields_0(&short_pyramid_2p_hb_scene_models_model_21, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_214 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_214.inc"
+    short_pyramid_2p_hb_scene_models_object_214_fields_0(&short_pyramid_2p_hb_scene_models_model_16, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_215 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_215.inc"
+    short_pyramid_2p_hb_scene_models_object_215_fields_0(&short_pyramid_2p_hb_scene_models_model_17, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_216 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_216.inc"
+    short_pyramid_2p_hb_scene_models_object_216_fields_0(&short_pyramid_2p_hb_scene_models_model_21, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_217 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_217.inc"
+    short_pyramid_2p_hb_scene_models_object_217_fields_0(&short_pyramid_2p_hb_scene_models_model_21, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_218 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_218.inc"
+    short_pyramid_2p_hb_scene_models_object_218_fields_0(&short_pyramid_2p_hb_scene_models_model_21, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_219 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_219.inc"
+    short_pyramid_2p_hb_scene_models_object_219_fields_0(&short_pyramid_2p_hb_scene_models_model_22, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_220 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_220.inc"
+    short_pyramid_2p_hb_scene_models_object_220_fields_0(&short_pyramid_2p_hb_scene_models_model_22, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_221 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_221.inc"
+    short_pyramid_2p_hb_scene_models_object_221_fields_0(&short_pyramid_2p_hb_scene_models_model_22, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_222 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_222.inc"
+    short_pyramid_2p_hb_scene_models_object_222_fields_0(&short_pyramid_2p_hb_scene_models_model_22, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_223 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_223.inc"
+    short_pyramid_2p_hb_scene_models_object_223_fields_0(&short_pyramid_2p_hb_scene_models_model_23, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_224 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_224.inc"
+    short_pyramid_2p_hb_scene_models_object_224_fields_0(&short_pyramid_2p_hb_scene_models_model_23, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_225 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_225.inc"
+    short_pyramid_2p_hb_scene_models_object_225_fields_0(&short_pyramid_2p_hb_scene_models_model_23, NULL, NULL)
+};
+
+GJS_OBJECT short_pyramid_2p_hb_scene_models_object_226 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_226.inc"
+    short_pyramid_2p_hb_scene_models_object_226_fields_0(&short_pyramid_2p_hb_scene_models_model_23, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_227 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_227.inc"
+    short_pyramid_2p_hb_scene_models_object_227_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_228 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_228.inc"
+    short_pyramid_2p_hb_scene_models_object_228_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_229 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_229.inc"
+    short_pyramid_2p_hb_scene_models_object_229_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_230 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_230.inc"
+    short_pyramid_2p_hb_scene_models_object_230_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_231 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_231.inc"
+    short_pyramid_2p_hb_scene_models_object_231_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_232 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_232.inc"
+    short_pyramid_2p_hb_scene_models_object_232_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_233 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_233.inc"
+    short_pyramid_2p_hb_scene_models_object_233_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_234 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_234.inc"
+    short_pyramid_2p_hb_scene_models_object_234_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_235 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_235.inc"
+    short_pyramid_2p_hb_scene_models_object_235_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_236 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_236.inc"
+    short_pyramid_2p_hb_scene_models_object_236_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_237 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_237.inc"
+    short_pyramid_2p_hb_scene_models_object_237_fields_0(&short_pyramid_2p_hb_scene_models_model_24, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_238 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_238.inc"
+    short_pyramid_2p_hb_scene_models_object_238_fields_0(&short_pyramid_2p_hb_scene_models_model_25, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_239 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_239.inc"
+    short_pyramid_2p_hb_scene_models_object_239_fields_0(&short_pyramid_2p_hb_scene_models_model_25, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_240 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_240.inc"
+    short_pyramid_2p_hb_scene_models_object_240_fields_0(&short_pyramid_2p_hb_scene_models_model_25, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_241 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_241.inc"
+    short_pyramid_2p_hb_scene_models_object_241_fields_0(&short_pyramid_2p_hb_scene_models_model_25, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_242 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_242.inc"
+    short_pyramid_2p_hb_scene_models_object_242_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_243 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_243.inc"
+    short_pyramid_2p_hb_scene_models_object_243_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_244 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_244.inc"
+    short_pyramid_2p_hb_scene_models_object_244_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_245 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_245.inc"
+    short_pyramid_2p_hb_scene_models_object_245_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_246 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_246.inc"
+    short_pyramid_2p_hb_scene_models_object_246_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_247 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_247.inc"
+    short_pyramid_2p_hb_scene_models_object_247_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};
+
+NJS_OBJECT short_pyramid_2p_hb_scene_models_object_248 = {
+#include "assets/stg47D/short_pyramid_2p_hb_scene_models_object_248.inc"
+    short_pyramid_2p_hb_scene_models_object_248_fields_0(&short_pyramid_2p_hb_scene_models_model_26, NULL, NULL)
+};

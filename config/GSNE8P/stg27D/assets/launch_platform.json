@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_dash_pad_default_speed!.rodata:0x8ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_27_rodata_8EC"
+    },
+    {
+      "symbol": "lost_colony_dash_pad_update_float_zero!.rodata:0x8e8",
+      "format": "asset:f32",
+      "name": "ASSET_lost_colony_dash_pad_update_float_zero"
+    },
+    {
+      "symbol": "lost_colony_dash_pad_depth_limit!.rodata:0x8d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_27_rodata_8D8"
+    },
+    {
+      "symbol": "lost_colony_launch_platform_vec3_records!.rodata:0x8dc",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_lost_colony_launch_platform_vec3_records"
+    },
+    {
+      "symbol": "lost_colony_launch_platform_float_values_1!.rodata:0x8d0",
+      "format": "asset:float:2",
+      "name": "ASSET_lost_colony_launch_platform_float_values_1"
+    },
+    {
+      "symbol": "lost_colony_launch_platform_float_values_2!.rodata:0x8f0",
+      "format": "asset:float:2",
+      "name": "ASSET_lost_colony_launch_platform_float_values_2"
+    }
+  ]
+}

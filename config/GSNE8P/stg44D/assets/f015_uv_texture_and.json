@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_sibling_2_child_model_polygons!.data:0xe37b8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_44_data_E37B8"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_sibling_2_model_polygons!.data:0xe3ba0",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_lbl_44_data_E3BA0"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_sibling_model_polygons!.data:0xe3f68",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_lbl_44_data_E3F68"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_2_model_polygons!.data:0xe43c4",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_lbl_44_data_E43C4"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_model_polygons!.data:0xe47c8",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lbl_44_data_E47C8"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_sibling_2_child_model_vertices!.data:0xe3904",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_44_data_E3904"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_sibling_2_model_vertices!.data:0xe3cfc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_lbl_44_data_E3CFC"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_sibling_model_vertices!.data:0xe4128",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_44_data_E4128"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_2_model_vertices!.data:0xe455c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_lbl_44_data_E455C"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_01_child_model_vertices!.data:0xe48d0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_44_data_E48D0"
+    },
+    {
+      "symbol": "textured_ground_enemy_chunk_model_01_vertices!.data:0xe4c1c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_lbl_44_data_E4C1C"
+    },
+    {
+      "symbol": "shared_stage_resource_signed_halfwords_bank_10!.data:0xe4aac",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_shared_stage_resource_signed_halfwords_bank_10"
+    }
+  ]
+}

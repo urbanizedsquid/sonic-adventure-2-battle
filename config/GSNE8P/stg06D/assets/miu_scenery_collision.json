@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_materials_7!.data:0x4ec4c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_materials_7"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_materials_1!.data:0x4ebd4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_materials_1"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_materials_2!.data:0x4ec24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_materials_2"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_materials_3!.data:0x4ec2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_materials_3"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_materials_4!.data:0x4ec34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_materials_4"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_materials_5!.data:0x4ec3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_materials_5"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_materials_6!.data:0x4ec44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_materials_6"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_materials!.data:0x4ef84",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_collision_materials"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_object_model_meshes_1_indices!.data:0x4ef98",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_sky_rail_miu_scenery_collision_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_1_display_list!.data:0x4ec60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_2_display_list!.data:0x4ecc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_3_display_list!.data:0x4ed60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_4_display_list!.data:0x4eda0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_5_display_list!.data:0x4ede0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_6_display_list!.data:0x4ee40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_6_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_7_display_list!.data:0x4ee60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_7_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_meshes_8_display_list!.data:0x4eea0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_meshes_8_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_geometry_model_vertex_arrays_2_components!.data:0x4e870",
+      "format": "asset:Uint32:89",
+      "name": "ASSET_sky_rail_miu_scenery_collision_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_points_1!.data:0x4e444",
+      "format": "asset:NJS_POINT3:89",
+      "name": "ASSET_sky_rail_miu_scenery_collision_points_1"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_points_2!.data:0x4f044",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_sky_rail_miu_scenery_collision_points_2"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_textures!.data:0x4e9d4",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_sky_rail_miu_scenery_collision_textures"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_collision_vectors!.data:0x4f1ac",
+      "format": "asset:NJS_VECTOR:30",
+      "name": "ASSET_sky_rail_miu_scenery_collision_vectors"
+    }
+  ]
+}

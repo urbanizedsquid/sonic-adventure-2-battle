@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "BreakSound!.data:0x7d120",
+      "format": "asset:s32",
+      "name": "ASSET_BreakSound"
+    },
+    {
+      "symbol": "CollisionInfo!.data:0x7d0ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_CollisionInfo"
+    },
+    {
+      "symbol": "DebrisDispersion!.data:0x7d138",
+      "format": "asset:f32",
+      "name": "ASSET_DebrisDispersion"
+    },
+    {
+      "symbol": "DebrisRise!.data:0x7d13c",
+      "format": "asset:f32",
+      "name": "ASSET_DebrisRise"
+    },
+    {
+      "symbol": "DebrisSpeed!.data:0x7d134",
+      "format": "asset:f32",
+      "name": "ASSET_DebrisSpeed"
+    },
+    {
+      "symbol": "HitSound!.data:0x7d11c",
+      "format": "asset:s32",
+      "name": "ASSET_HitSound"
+    }
+  ]
+}

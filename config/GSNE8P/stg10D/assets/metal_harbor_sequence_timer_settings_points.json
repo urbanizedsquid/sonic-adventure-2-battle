@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_sequence_timer_settings_points!.data:0x9c948",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_metal_harbor_sequence_timer_settings_points"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_rotating_pickup_models_vertex_commands_1!.data:0xab65c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_lost_colony_rotating_pickup_models_vertex_commands_1"
+    },
+    {
+      "symbol": "lost_colony_rotating_pickup_models_vertex_commands_2!.data:0xac0a8",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_lost_colony_rotating_pickup_models_vertex_commands_2"
+    }
+  ]
+}

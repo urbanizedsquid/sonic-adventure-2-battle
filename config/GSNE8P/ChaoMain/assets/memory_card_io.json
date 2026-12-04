@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "memory_card_io_cardopen_s_broken_format!.rodata:0x5bf8",
+      "format": "asset:u8:20",
+      "name": "ASSET_memory_card_io_cardopen_s_broken_format"
+    },
+    {
+      "symbol": "memory_card_io_cardopen_s_error_format!.rodata:0x5c0c",
+      "format": "asset:u8:19",
+      "name": "ASSET_memory_card_io_cardopen_s_error_format"
+    },
+    {
+      "symbol": "memory_card_io_cardopen_s_success_format!.rodata:0x5be0",
+      "format": "asset:u8:21",
+      "name": "ASSET_memory_card_io_cardopen_s_success_format"
+    },
+    {
+      "symbol": "memory_card_io_read_error_text!.rodata:0x5c5c",
+      "format": "asset:u8:12",
+      "name": "ASSET_memory_card_io_read_error_text"
+    },
+    {
+      "symbol": "memory_card_io_read_s_error_at_calloc_format!.rodata:0x5c20",
+      "format": "asset:u8:25",
+      "name": "ASSET_memory_card_io_read_s_error_at_calloc_format"
+    },
+    {
+      "symbol": "memory_card_io_read_s_error_format!.rodata:0x5c4c",
+      "format": "asset:u8:15",
+      "name": "ASSET_memory_card_io_read_s_error_format"
+    },
+    {
+      "symbol": "memory_card_io_read_s_start_format!.rodata:0x5c3c",
+      "format": "asset:u8:15",
+      "name": "ASSET_memory_card_io_read_s_start_format"
+    },
+    {
+      "symbol": "memory_card_io_read_success_text!.rodata:0x5c68",
+      "format": "asset:u8:14",
+      "name": "ASSET_memory_card_io_read_success_text"
+    },
+    {
+      "symbol": "memory_card_io_sonic2b_alf_text!.data:0x6ec0",
+      "format": "asset:u8:13",
+      "name": "ASSET_memory_card_io_sonic2b_alf_text"
+    },
+    {
+      "symbol": "memory_card_io_write_s_error_format!.rodata:0x5c88",
+      "format": "asset:u8:16",
+      "name": "ASSET_memory_card_io_write_s_error_format"
+    },
+    {
+      "symbol": "memory_card_io_write_s_start_format!.rodata:0x5c78",
+      "format": "asset:u8:16",
+      "name": "ASSET_memory_card_io_write_s_start_format"
+    }
+  ]
+}

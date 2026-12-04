@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "TrailRenderZero!.rodata:0x4a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_81_rodata_4A0"
+    },
+    {
+      "symbol": "TrailRenderOne!.rodata:0x4a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_81_rodata_4A4"
+    },
+    {
+      "symbol": "TrailRenderHalf!.rodata:0x4a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_81_rodata_4A8"
+    },
+    {
+      "symbol": "TrailAngleUnitsPerDegree!.rodata:0x4ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_81_rodata_4AC"
+    }
+  ]
+}

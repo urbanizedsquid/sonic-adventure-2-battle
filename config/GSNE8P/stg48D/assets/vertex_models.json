@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_mesh_materials!.data:0x133524",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_mesh_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_mesh_materials_01!.data:0x133574",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_mesh_materials_01"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_models_normals_01!.data:0x132984",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_hidden_base_2p_vertex_models_normals_01"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_models_positions!.data:0x132264",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_hidden_base_2p_vertex_models_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_models_uvs_02!.data:0x1330a4",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_hidden_base_2p_vertex_models_uvs_02"
+    }
+  ]
+}

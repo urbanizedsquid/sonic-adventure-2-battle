@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_RakugakiExecutorTaskName!.rodata:0x8b74",
+      "format": "asset:u8:21",
+      "name": "ASSET_ALO_RakugakiExecutorTaskName"
+    },
+    {
+      "symbol": "al_art_colors!.rodata:0x8b38",
+      "format": "asset:Fields_R_A4_u32_E",
+      "name": "ASSET_al_art_colors"
+    },
+    {
+      "symbol": "alo_rakugaki_create_collision_shapes!.rodata:0x8b08",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_alo_rakugaki_create_collision_shapes"
+    }
+  ]
+}

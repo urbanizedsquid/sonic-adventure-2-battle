@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last2_timed_effect_and_pursuit_models_model_01_polygon_commands!.data:0x347b0",
+      "format": "asset:Sint16:544",
+      "name": "ASSET_boss_last2_timed_effect_and_pursuit_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "boss_last2_pursuit_model_vertex_commands_04!.data:0x34bf0",
+      "format": "asset:CnkDiffuseStream81",
+      "name": "ASSET_boss_last2_pursuit_model_vertex_commands_04"
+    },
+    {
+      "symbol": "boss_last2_timed_effect_and_pursuit_models_model_polygon_commands!.data:0x35124",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_boss_last2_timed_effect_and_pursuit_models_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last2_pursuit_model_vertex_commands_05!.data:0x35264",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_boss_last2_pursuit_model_vertex_commands_05"
+    }
+  ]
+}

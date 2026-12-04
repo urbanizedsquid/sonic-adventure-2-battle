@@ -1,0 +1,486 @@
+#include "assets/stg20D/arena_scenery_geometry_and_models.inc"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/ninja/njdraw.h"
+#include "samt/sonic/set.h"
+#include "samt/sonic/file_ctl.h"
+
+#define GX_PRIMITIVE(command, count) command, ((count) >> 8) & 255, (count) & 255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+
+
+#include <STAGE/stg20_tails_vs_eggman_1/objects.h>
+extern GJS_ARRAY eggman_tails_arena_scenery_geometry_and_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_rolling_fixture_geometry_materials[10];
+extern NJS_TEXLIST eggman_tails_spring_texture_resources_texture_list;
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_1[1] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_1.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_1_fields_0(eggman_tails_rolling_fixture_geometry_materials, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_arena_scenery_geometry_and_models_geometry_object_1_model = {
+#include "assets/stg20D/eggman_tails/arena_scenery_geometry_and_models_geometry_object_1_model.inc"
+    arena_scenery_geometry_and_models_geometry_object_1_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_object_1_model_vertex_arrays, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_1)
+};
+
+GJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_geometry_object_1 = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_object_1.inc"
+    tails_arena_scenery_geometry_and_models_geometry_object_1_fields_0(&eggman_tails_arena_scenery_geometry_and_models_geometry_object_1_model)
+};
+
+NJS_POINT3 eggman_tails_arena_scenery_geometry_and_models_points_1[86] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_points_1
+};
+
+Uint32 eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model_vertex_arrays_2_components[86] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_arena_scenery_geometry_and_models_textures_1[90] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_1
+};
+
+GJS_ARRAY eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_arena_scenery/geometry_and_models_geometry_object_2_model_vertex_arrays.inc"
+    geometry_and_models_geometry_object_2_model_vertex_arrays_fields_0(eggman_tails_arena_scenery_geometry_and_models_points_1, eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model_vertex_arrays_2_components, eggman_tails_arena_scenery_geometry_and_models_textures_1),
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_1[10] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_1
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_2[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_2
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_3[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_3
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_4[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_4
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_2_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_3_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_4_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2[4] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_2.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_2_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_1, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_1_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_2_fields_1(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_2, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_2_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_2_fields_2(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_3, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_3_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_2_fields_3(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_4, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_4_display_list) },
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_5[10] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_5
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_3[1] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_3.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_3_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_5, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model = {
+#include "assets/stg20D/eggman_tails/arena_scenery_geometry_and_models_geometry_object_2_model.inc"
+    arena_scenery_geometry_and_models_geometry_object_2_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model_vertex_arrays, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_3)
+};
+
+GJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_geometry_object_2 = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_object_2.inc"
+    tails_arena_scenery_geometry_and_models_geometry_object_2_fields_0(&eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model, &eggman_tails_arena_scenery_geometry_and_models_geometry_object_1)
+};
+
+NJS_TEXLIST *eggman_tails_arena_scenery_geometry_and_models_texture_lists_1[2] = { &eggman_tails_rolling_fixture_texture_list, NULL };
+
+CCL_INFO eggman_tails_arena_scenery_geometry_and_models_collision_shapes_1[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_1
+};
+
+f32 tails_vs_eggman_1_rolling_fixture_acceleration =
+ASSET_lbl_20_data_2FB04
+;
+
+Float tails_vs_eggman_1_rolling_fixture_tilt_scale =
+ASSET_lbl_20_data_2FB08
+;
+
+char eggman_tails_miu128_wb006_label_2[13] __attribute__((aligned(32))) = "miu128_wb006";
+
+char eggman_tails_miu64_ig017_label_2[12] __attribute__((aligned(4))) = "miu64_ig017";
+
+char eggman_tails_miu64_mh001_label_3[12] __attribute__((aligned(4))) = "miu64_mh001";
+
+char eggman_tails_miu64_mh005_label_6[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char eggman_tails_miu64_wb003_label_2[12] __attribute__((aligned(4))) = "miu64_wb003";
+
+char eggman_tails_pr64_12_label_3[8] __attribute__((aligned(4))) = "pr64_12";
+
+char eggman_tails_pr64_20_label_5[8] __attribute__((aligned(4))) = "pr64_20";
+
+NJS_TEXNAME eggman_tails_arena_scenery_geometry_and_models_texture_list_1_names[7] = {
+    { eggman_tails_miu128_wb006_label_2, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_miu64_ig017_label_2, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_miu64_mh001_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_miu64_mh005_label_6, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_miu64_wb003_label_2, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_pr64_12_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_pr64_20_label_5, NJD_TEXATTR_TYPE_FILE, 0 },
+};
+
+NJS_TEXLIST eggman_tails_arena_scenery_geometry_and_models_texture_list_1 = { eggman_tails_arena_scenery_geometry_and_models_texture_list_1_names, 7 };
+
+NJS_POINT3 eggman_tails_arena_scenery_geometry_and_models_points_2[87] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_points_2
+};
+
+Uint32 eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model_vertex_arrays_2_components[87] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_arena_scenery_geometry_and_models_textures_2[94] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_2
+};
+
+GJS_ARRAY eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_arena_scenery/geometry_and_models_geometry_object_3_model_vertex_arrays.inc"
+    geometry_and_models_geometry_object_3_model_vertex_arrays_fields_0(eggman_tails_arena_scenery_geometry_and_models_points_2, eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model_vertex_arrays_2_components, eggman_tails_arena_scenery_geometry_and_models_textures_2),
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_6[10] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_6
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_7[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_7
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_1_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_2_display_list[416] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_2_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4[2] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_4.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_4_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_6, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_1_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_4_fields_1(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_7, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model = {
+#include "assets/stg20D/eggman_tails/arena_scenery_geometry_and_models_geometry_object_3_model.inc"
+    arena_scenery_geometry_and_models_geometry_object_3_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model_vertex_arrays, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4)
+};
+
+GJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_geometry_object_3 = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_object_3.inc"
+    tails_arena_scenery_geometry_and_models_geometry_object_3_fields_0(&eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model)
+};
+
+NJS_POINT3 eggman_tails_arena_scenery_geometry_and_models_points_3[8] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_points_3
+};
+
+Uint32 eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model_vertex_arrays_2_components[8] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_arena_scenery_geometry_and_models_textures_3[8] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_3
+};
+
+GJS_ARRAY eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_arena_scenery/geometry_and_models_geometry_object_4_model_vertex_arrays.inc"
+    geometry_and_models_geometry_object_4_model_vertex_arrays_fields_0(eggman_tails_arena_scenery_geometry_and_models_points_3, eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model_vertex_arrays_2_components, eggman_tails_arena_scenery_geometry_and_models_textures_3),
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_8[10] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_8
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_9[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_9
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_1_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_2_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5[2] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_5.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_5_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_8, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_1_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_5_fields_1(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_9, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model = {
+#include "assets/stg20D/eggman_tails/arena_scenery_geometry_and_models_geometry_object_4_model.inc"
+    arena_scenery_geometry_and_models_geometry_object_4_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model_vertex_arrays, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5)
+};
+
+GJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_geometry_object_4 = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_object_4.inc"
+    tails_arena_scenery_geometry_and_models_geometry_object_4_fields_0(&eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model, &eggman_tails_arena_scenery_geometry_and_models_geometry_object_3)
+};
+
+NJS_POINT3 eggman_tails_arena_scenery_geometry_and_models_points_4[55] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_points_4
+};
+
+Uint32 eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model_vertex_arrays_2_components[55] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_arena_scenery_geometry_and_models_textures_4[65] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_4
+};
+
+GJS_ARRAY eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_arena_scenery/geometry_and_models_geometry_object_5_model_vertex_arrays.inc"
+    geometry_and_models_geometry_object_5_model_vertex_arrays_fields_0(eggman_tails_arena_scenery_geometry_and_models_points_4, eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model_vertex_arrays_2_components, eggman_tails_arena_scenery_geometry_and_models_textures_4),
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_10[10] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_10
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_11[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_11
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_12[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_12
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_1_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_2_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_3_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6[3] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_6.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_6_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_10, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_1_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_6_fields_1(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_11, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_2_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_6_fields_2(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_12, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model = {
+#include "assets/stg20D/eggman_tails/arena_scenery_geometry_and_models_geometry_object_5_model.inc"
+    arena_scenery_geometry_and_models_geometry_object_5_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model_vertex_arrays, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6)
+};
+
+GJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_geometry_object_5 = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_object_5.inc"
+    tails_arena_scenery_geometry_and_models_geometry_object_5_fields_0(&eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model, &eggman_tails_arena_scenery_geometry_and_models_geometry_object_4)
+};
+
+NJS_TEXLIST *eggman_tails_arena_scenery_geometry_and_models_texture_lists_2[] = { &eggman_tails_arena_scenery_geometry_and_models_texture_list_1, &eggman_tails_spring_texture_resources_texture_list, NULL };
+
+CCL_INFO eggman_tails_arena_scenery_geometry_and_models_collision_shapes_2[2] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_2
+};
+
+CCL_INFO eggman_tails_arena_scenery_geometry_and_models_collision_shapes_3[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_3
+};
+
+CCL_INFO eggman_tails_arena_scenery_geometry_and_models_collision_shapes_4[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_4
+};
+
+f32 ewvstw_arena_scenery_and_models_float_value =
+ASSET_lbl_20_data_30F58
+;
+
+f32 tails_vs_eggman_1_breakaway_floor_tilt_scale =
+ASSET_lbl_20_data_30F5C
+;
+
+char eggman_tails_miu64_wb003_label_3[12] __attribute__((aligned(4))) = "miu64_wb003";
+
+char eggman_tails_pr128_20_label_3[9] __attribute__((aligned(4))) = "pr128_20";
+
+char eggman_tails_pr64_18_label_3[8] __attribute__((aligned(4))) = "pr64_18";
+
+NJS_TEXNAME eggman_tails_arena_scenery_geometry_and_models_texture_list_2_names[3] = {
+    { eggman_tails_miu64_wb003_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_pr128_20_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+    { eggman_tails_pr64_18_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+};
+
+NJS_TEXLIST eggman_tails_arena_scenery_geometry_and_models_texture_list_2 = { eggman_tails_arena_scenery_geometry_and_models_texture_list_2_names, 3 };
+
+NJS_POINT3 eggman_tails_arena_scenery_geometry_and_models_points_5[9] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_points_5
+};
+
+Uint32 eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model_vertex_arrays_2_components[9] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_arena_scenery_geometry_and_models_textures_5[9] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_5
+};
+
+GJS_ARRAY eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_arena_scenery/geometry_and_models_geometry_object_6_model_vertex_arrays.inc"
+    geometry_and_models_geometry_object_6_model_vertex_arrays_fields_0(eggman_tails_arena_scenery_geometry_and_models_points_5, eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model_vertex_arrays_2_components, eggman_tails_arena_scenery_geometry_and_models_textures_5),
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_13[10] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_13
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_7_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_7_1_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_7[1] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_7.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_7_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_13, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_7_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model = {
+#include "assets/stg20D/eggman_tails/arena_scenery_geometry_and_models_geometry_object_6_model.inc"
+    arena_scenery_geometry_and_models_geometry_object_6_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model_vertex_arrays, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_7)
+};
+
+GJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_geometry_object_6 = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_object_6.inc"
+    tails_arena_scenery_geometry_and_models_geometry_object_6_fields_0(&eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model)
+};
+
+NJS_POINT3 eggman_tails_arena_scenery_geometry_and_models_points_6[28] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_points_6
+};
+
+Uint32 eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model_vertex_arrays_2_components[28] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX eggman_tails_arena_scenery_geometry_and_models_textures_6[28] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_6
+};
+
+GJS_ARRAY eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_arena_scenery/geometry_and_models_geometry_object_7_model_vertex_arrays.inc"
+    geometry_and_models_geometry_object_7_model_vertex_arrays_fields_0(eggman_tails_arena_scenery_geometry_and_models_points_6, eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model_vertex_arrays_2_components, eggman_tails_arena_scenery_geometry_and_models_textures_6),
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_14[10] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_14
+};
+
+GJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_geometry_materials_15[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_15
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_1_display_list
+};
+
+Uint8 eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_2_display_list
+};
+
+GJS_MESHSET eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8[2] = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_meshes_8.inc"
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_8_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_14, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_1_display_list) },
+    { tails_arena_scenery_geometry_and_models_geometry_meshes_8_fields_1(eggman_tails_arena_scenery_geometry_and_models_geometry_materials_15, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model = {
+#include "assets/stg20D/eggman_tails/arena_scenery_geometry_and_models_geometry_object_7_model.inc"
+    arena_scenery_geometry_and_models_geometry_object_7_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model_vertex_arrays, eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8)
+};
+
+GJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_geometry_object_7 = {
+#include "assets/stg20D/eggman/tails_arena_scenery_geometry_and_models_geometry_object_7.inc"
+    tails_arena_scenery_geometry_and_models_geometry_object_7_fields_0(&eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model, &eggman_tails_arena_scenery_geometry_and_models_geometry_object_6)
+};
+
+NJS_MATERIAL eggman_tails_arena_scenery_geometry_and_models_materials[1] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_materials
+};
+
+Sint16 eggman_tails_arena_scenery_geometry_and_models_object_model_meshes_1_indices[26] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_arena_scenery_geometry_and_models_object_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_arena_scenery_geometry_and_mode_t_model_meshes.inc"
+eggman_tails_arena_scenery_geometry_and_mode_t_model_meshes_fields_0(eggman_tails_arena_scenery_geometry_and_models_object_model_meshes_1_indices)
+};
+
+NJS_POINT3 eggman_tails_arena_scenery_geometry_and_models_points_7[8] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_points_7
+};
+
+NJS_VECTOR eggman_tails_arena_scenery_geometry_and_models_vectors[8] = {
+ASSET_eggman_tails_arena_scenery_geometry_and_models_vectors
+};
+
+NJS_MODEL eggman_tails_arena_scenery_geometry_and_models_object_model = {
+#include "assets/stg20D/eggman_tails_arena_scenery_geometry_and_models_object_model.inc"
+    eggman_tails_arena_scenery_geometry_and_models_object_model_fields_0(eggman_tails_arena_scenery_geometry_and_models_points_7, eggman_tails_arena_scenery_geometry_and_models_vectors, (NJS_MESHSET *)&eggman_tails_arena_scenery_geometry_and_models_object_model_meshes, eggman_tails_arena_scenery_geometry_and_models_materials)
+};
+
+NJS_OBJECT eggman_tails_arena_scenery_geometry_and_models_object = {
+#include "assets/stg20D/eggman_tails_arena_scenery_geometry_and_models_object.inc"
+    eggman_tails_arena_scenery_geometry_and_models_object_fields_0(&eggman_tails_arena_scenery_geometry_and_models_object_model, NULL, NULL)
+};
+
+NJS_TEXLIST* eggman_tails_arena_scenery_geometry_and_models_texture_lists[2] = { &eggman_tails_arena_scenery_geometry_and_models_texture_list_2, NULL };

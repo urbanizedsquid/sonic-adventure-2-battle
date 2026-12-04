@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_01_polygon_commands!.data:0xbbbc",
+      "format": "asset:Sint16:126",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_01!.data:0xbcb8",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_02_polygon_commands!.data:0xbe6c",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_02!.data:0xbff0",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_03_polygon_commands!.data:0xc240",
+      "format": "asset:Sint16:126",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_03!.data:0xc33c",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_03"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_04_polygon_commands!.data:0xc4f0",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_04!.data:0xc674",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_04"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_05_polygon_commands!.data:0xc8c4",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_05_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_05!.data:0xca48",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_05"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_06_polygon_commands!.data:0xcc6c",
+      "format": "asset:Sint16:126",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_06_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_06!.data:0xcd68",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_06"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_07_polygon_commands!.data:0xcf48",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_07_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_07!.data:0xd098",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_07"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_08_polygon_commands!.data:0xd2bc",
+      "format": "asset:Sint16:266",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_08_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_08!.data:0xd4d0",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_08"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_09_polygon_commands!.data:0xd7a0",
+      "format": "asset:Sint16:266",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_09_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_09!.data:0xd9b4",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_09"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_10_polygon_commands!.data:0xdc58",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_10_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_10!.data:0xdda8",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_10"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_11_polygon_commands!.data:0xdff8",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_11_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_11!.data:0xe148",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_11"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_model_12_polygon_commands!.data:0xe36c",
+      "format": "asset:Sint16:266",
+      "name": "ASSET_death_chamber_2p_door_side_models_model_12_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_door_side_models_vertex_commands_12!.data:0xe580",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_death_chamber_2p_door_side_models_vertex_commands_12"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsSignedShortValues!.data:0x35c8",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsSignedShortValues"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_materials!.data:0x35b4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_materials"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_01!.data:0x3d0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_01"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_02!.data:0x4a0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_02"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_03!.data:0x570",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_03"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_04!.data:0x640",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_04"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_05!.data:0x710",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_05"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_06!.data:0x7e0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_06"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_07!.data:0x8b0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_07"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_08!.data:0x980",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_08"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_12!.data:0x2654",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_12"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_13!.data:0x2728",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_13"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_01!.data:0x404",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_01"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_02!.data:0x4d4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_02"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_03!.data:0x5a4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_03"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_04!.data:0x674",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_04"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_05!.data:0x744",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_05"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_06!.data:0x814",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_06"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_07!.data:0x8e4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_07"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_08!.data:0x9b4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_08"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_12!.data:0x26a4",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_12"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_13!.data:0x2778",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_13"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_01!.data:0x1210",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_01"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_02!.data:0x1290",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_02"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_03!.data:0x1310",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_03"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_04!.data:0x1390",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_04"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_05!.data:0x1410",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_05"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_06!.data:0x1490",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_06"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_07!.data:0x1510",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_07"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceTransferWidgetsVectorKeys_08!.data:0x1590",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_ChaostgentranceAlEntranceTransferWidgetsVectorKeys_08"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_normals!.data:0x36f4",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_normals"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_09!.data:0xa50",
+      "format": "asset:Sint16:370",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_09"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_10!.data:0x16ac",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_10"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_11!.data:0x18b8",
+      "format": "asset:Sint16:608",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_11"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_14!.data:0x27fc",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_14"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_polygons_15!.data:0x2e3c",
+      "format": "asset:Sint16:338",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_polygons_15"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_positions!.data:0x3628",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_positions"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_09!.data:0xd34",
+      "format": "asset:CnkDiffuseStream72",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_09"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_10!.data:0x175c",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_10"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_11!.data:0x1d78",
+      "format": "asset:CnkDiffuseStream136",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_11"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_14!.data:0x2a28",
+      "format": "asset:CnkDiffuseStream63",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_14"
+    },
+    {
+      "symbol": "chaostgentrance_al_entrance_transfer_widgets_vertices_15!.data:0x30e0",
+      "format": "asset:CnkDiffuseStream75",
+      "name": "ASSET_chaostgentrance_al_entrance_transfer_widgets_vertices_15"
+    }
+  ]
+}

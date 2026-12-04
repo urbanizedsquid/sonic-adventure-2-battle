@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_model_resources_chunk_object_1_model_polygons!.data:0xafc9c",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_basic_test_model_resources_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "basic_test_model_resources_chunk_object_1_model_vertices!.data:0xb0094",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_basic_test_model_resources_chunk_object_1_model_vertices"
+    }
+  ]
+}

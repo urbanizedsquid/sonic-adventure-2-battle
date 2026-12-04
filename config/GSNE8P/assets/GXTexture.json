@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "GX2HWFiltConv!.sdata:0x803ad690",
+      "format": "asset:u8:6",
+      "name": "ASSET_GX2HWFiltConv"
+    },
+    {
+      "symbol": "GXTexImage0Ids!.sdata:0x803ad668",
+      "format": "asset:u8:8",
+      "name": "ASSET_GXTexImage0Ids"
+    },
+    {
+      "symbol": "GXTexImage1Ids!.sdata:0x803ad670",
+      "format": "asset:u8:8",
+      "name": "ASSET_GXTexImage1Ids"
+    },
+    {
+      "symbol": "GXTexImage2Ids!.sdata:0x803ad678",
+      "format": "asset:u8:8",
+      "name": "ASSET_GXTexImage2Ids"
+    },
+    {
+      "symbol": "GXTexImage3Ids!.sdata:0x803ad680",
+      "format": "asset:u8:8",
+      "name": "ASSET_GXTexImage3Ids"
+    },
+    {
+      "symbol": "GXTexMode0Ids!.sdata:0x803ad658",
+      "format": "asset:u8:8",
+      "name": "ASSET_GXTexMode0Ids"
+    },
+    {
+      "symbol": "GXTexMode1Ids!.sdata:0x803ad660",
+      "format": "asset:u8:8",
+      "name": "ASSET_GXTexMode1Ids"
+    },
+    {
+      "symbol": "GXTexTlutIds!.sdata:0x803ad688",
+      "format": "asset:u8:8",
+      "name": "ASSET_GXTexTlutIds"
+    }
+  ]
+}

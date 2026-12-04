@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "DeathChamber2pSceneVectors_01!.rodata:0x9b8",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_DeathChamber2pSceneVectors_01"
+    },
+    {
+      "symbol": "DeathChamber2pSceneVectors_02!.rodata:0x9c4",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_DeathChamber2pSceneVectors_02"
+    }
+  ]
+}

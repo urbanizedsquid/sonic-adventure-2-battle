@@ -1,0 +1,364 @@
+#include "assets/stg13D/sikake_12_13_16_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "common/model_render_info.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include <OBJECT/chunk_geometry.h>
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[52];
+    Uint32 end;
+} CnkNormalStream52;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[71];
+    Uint32 end;
+} CnkNormalStream71;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex)==16)?1:-1];
+typedef char CheckSize_CnkNormalStream52[(sizeof(CnkNormalStream52)==1260)?1:-1];
+typedef char CheckSize_CnkNormalStream71[(sizeof(CnkNormalStream71)==1716)?1:-1];
+typedef char CheckSize_CnkDiffuseStream4[(sizeof(CnkDiffuseStream4)==76)?1:-1];
+extern char city_escape_sikake_01_128_label_10[14];
+extern char city_escape_sikake_02_128_label_8[14];
+extern char city_escape_sikake_03_64_label_5[13];
+extern char city_escape_sikake_04_64_label_8[13];
+extern char city_escape_sikake_12_64_label_3[13];
+extern char city_escape_sikake_13_64_label_2[13];
+extern char city_escape_sikake_16_64_label_2[13];
+extern NJS_TEXNAME city_escape_sikake_12_13_16_models_texture_list_1_names[7];
+extern NJS_TEXLIST city_escape_sikake_12_13_16_models_texture_list_1;
+extern Sint16 city_escape_sikake_12_13_16_models_chunk_object_1_model_polygons[520];
+extern CnkNormalStream52 city_escape_sikake_12_13_16_models_chunk_object_1_model_vertices;
+extern NJS_CNK_MODEL city_escape_sikake_12_13_16_models_chunk_object_1_model;
+extern NJS_CNK_OBJECT city_escape_sikake_12_13_16_models_chunk_object_1;
+extern Sint16 city_escape_sikake_12_13_16_models_chunk_object_2_model_polygons[648];
+extern CnkNormalStream71 city_escape_sikake_12_13_16_models_chunk_object_2_model_vertices;
+extern NJS_CNK_MODEL city_escape_sikake_12_13_16_models_chunk_object_2_model;
+extern NJS_CNK_OBJECT city_escape_sikake_12_13_16_models_chunk_object_2;
+extern NJS_TEXNAME city_escape_sikake_12_13_16_models_texture_list_2_names[1];
+extern NJS_TEXLIST city_escape_sikake_12_13_16_models_texture_list_2;
+extern Sint16 city_escape_sikake_12_13_16_models_chunk_object_3_model_polygons[26];
+extern CnkDiffuseStream4 city_escape_sikake_12_13_16_models_chunk_object_3_model_vertices;
+extern NJS_CNK_MODEL city_escape_sikake_12_13_16_models_chunk_object_3_model;
+extern NJS_CNK_OBJECT city_escape_sikake_12_13_16_models_chunk_object_3;
+extern NJS_POINT3 city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_1_components[52];
+extern NJS_VECTOR city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_2_components[52];
+extern NJS_TEX city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_3_components[153];
+extern GJS_ARRAY city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_1_2_materials[1];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_1_1_display_list[64];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_1_2_display_list[608];
+extern GJS_MESHSET city_escape_sikake_12_13_16_models_geometry_meshes_1[2];
+extern GJS_MODEL city_escape_sikake_12_13_16_models_geometry_object_1_model;
+extern GJS_OBJECT city_escape_sikake_12_13_16_models_geometry_object_1;
+extern NJS_POINT3 city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_1_components[71];
+extern NJS_VECTOR city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_2_components[71];
+extern NJS_TEX city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_3_components[181];
+extern GJS_ARRAY city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_1_materials[10];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_2_materials[1];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_3_materials[1];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_4_materials[1];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_5_materials[1];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_6_materials[1];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_1_display_list[160];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_2_display_list[192];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_3_display_list[256];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_4_display_list[64];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_5_display_list[160];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_6_display_list[32];
+extern GJS_MESHSET city_escape_sikake_12_13_16_models_geometry_meshes_2[6];
+extern GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_3_1_materials[9];
+extern Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_3_1_display_list[32];
+extern GJS_MESHSET city_escape_sikake_12_13_16_models_geometry_meshes_3[1];
+extern GJS_MODEL city_escape_sikake_12_13_16_models_geometry_object_2_model;
+extern GJS_OBJECT city_escape_sikake_12_13_16_models_geometry_object_2;
+
+char city_escape_sikake_01_128_label_10[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+char city_escape_sikake_02_128_label_8[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char city_escape_sikake_03_64_label_5[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+char city_escape_sikake_04_64_label_8[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+char city_escape_sikake_12_64_label_3[13] __attribute__((aligned(4))) = "sikake_12_64";
+
+char city_escape_sikake_13_64_label_2[13] __attribute__((aligned(4))) = "sikake_13_64";
+
+char city_escape_sikake_16_64_label_2[13] __attribute__((aligned(4))) = "sikake_16_64";
+
+NJS_TEXNAME city_escape_sikake_12_13_16_models_texture_list_1_names[7] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_texture_list_1_names.inc"
+    { city_escape_sikake_12_13_16_models_texture_list_1_names_fields_0(city_escape_sikake_01_128_label_10) },
+    { city_escape_sikake_12_13_16_models_texture_list_1_names_fields_1(city_escape_sikake_02_128_label_8) },
+    { city_escape_sikake_12_13_16_models_texture_list_1_names_fields_2(city_escape_sikake_03_64_label_5) },
+    { city_escape_sikake_12_13_16_models_texture_list_1_names_fields_3(city_escape_sikake_04_64_label_8) },
+    { city_escape_sikake_12_13_16_models_texture_list_1_names_fields_4(city_escape_sikake_12_64_label_3) },
+    { city_escape_sikake_12_13_16_models_texture_list_1_names_fields_5(city_escape_sikake_13_64_label_2) },
+    { city_escape_sikake_12_13_16_models_texture_list_1_names_fields_6(city_escape_sikake_16_64_label_2) },
+};
+
+NJS_TEXLIST city_escape_sikake_12_13_16_models_texture_list_1 = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_texture_list_1.inc"
+    city_escape_sikake_12_13_16_models_texture_list_1_fields_0(city_escape_sikake_12_13_16_models_texture_list_1_names)
+};
+
+Sint16 city_escape_sikake_12_13_16_models_chunk_object_1_model_polygons[520] = {
+ASSET_city_escape_sikake_12_13_16_models_chunk_object_1_model_polygons
+};
+
+CnkNormalStream52 city_escape_sikake_12_13_16_models_chunk_object_1_model_vertices = {
+ASSET_city_escape_sikake_12_13_16_models_chunk_object_1_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_sikake_12_13_16_models_chunk_object_1_model = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_chunk_object_1_model.inc"
+    city_escape_sikake_12_13_16_models_chunk_object_1_model_fields_0((Sint32*)&city_escape_sikake_12_13_16_models_chunk_object_1_model_vertices, city_escape_sikake_12_13_16_models_chunk_object_1_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_sikake_12_13_16_models_chunk_object_1 = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_chunk_object_1.inc"
+    city_escape_sikake_12_13_16_models_chunk_object_1_fields_0(&city_escape_sikake_12_13_16_models_chunk_object_1_model, NULL, NULL)
+};
+
+Sint16 city_escape_sikake_12_13_16_models_chunk_object_2_model_polygons[648] = {
+ASSET_city_escape_sikake_12_13_16_models_chunk_object_2_model_polygons
+};
+
+CnkNormalStream71 city_escape_sikake_12_13_16_models_chunk_object_2_model_vertices = {
+ASSET_city_escape_sikake_12_13_16_models_chunk_object_2_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_sikake_12_13_16_models_chunk_object_2_model = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_chunk_object_2_model.inc"
+    city_escape_sikake_12_13_16_models_chunk_object_2_model_fields_0((Sint32*)&city_escape_sikake_12_13_16_models_chunk_object_2_model_vertices, city_escape_sikake_12_13_16_models_chunk_object_2_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_sikake_12_13_16_models_chunk_object_2 = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_chunk_object_2.inc"
+    city_escape_sikake_12_13_16_models_chunk_object_2_fields_0(&city_escape_sikake_12_13_16_models_chunk_object_2_model, &city_escape_sikake_12_13_16_models_chunk_object_1, NULL)
+};
+
+NJS_TEXNAME city_escape_sikake_12_13_16_models_texture_list_2_names[1] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_texture_list_2_names.inc"
+    { city_escape_sikake_12_13_16_models_texture_list_2_names_fields_0(city_escape_sikake_13_64_label_2) },
+};
+
+NJS_TEXLIST city_escape_sikake_12_13_16_models_texture_list_2 = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_texture_list_2.inc"
+    city_escape_sikake_12_13_16_models_texture_list_2_fields_0(city_escape_sikake_12_13_16_models_texture_list_2_names)
+};
+
+Sint16 city_escape_sikake_12_13_16_models_chunk_object_3_model_polygons[26] = {
+ASSET_city_escape_sikake_12_13_16_models_chunk_object_3_model_polygons
+};
+
+CnkDiffuseStream4 city_escape_sikake_12_13_16_models_chunk_object_3_model_vertices = {
+ASSET_city_escape_sikake_12_13_16_models_chunk_object_3_model_vertices
+};
+
+NJS_CNK_MODEL city_escape_sikake_12_13_16_models_chunk_object_3_model = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_chunk_object_3_model.inc"
+    city_escape_sikake_12_13_16_models_chunk_object_3_model_fields_0((Sint32*)&city_escape_sikake_12_13_16_models_chunk_object_3_model_vertices, city_escape_sikake_12_13_16_models_chunk_object_3_model_polygons)
+};
+
+NJS_CNK_OBJECT city_escape_sikake_12_13_16_models_chunk_object_3 = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_chunk_object_3.inc"
+    city_escape_sikake_12_13_16_models_chunk_object_3_fields_0(&city_escape_sikake_12_13_16_models_chunk_object_3_model, NULL, NULL)
+};
+
+NJS_POINT3 city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_1_components[52] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_2_components[52] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_3_components[153] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape_s/ikake_12_13_16_models_geometry_object_1_model_vertex_arrays.inc"
+    ikake_12_13_16_models_geometry_object_1_model_vertex_arrays_fields_0(city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_1_components, city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_2_components, city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_1_1_materials[10] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_1_2_materials[1] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_1_2_materials
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_1_2_display_list[608] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET city_escape_sikake_12_13_16_models_geometry_meshes_1[2] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_geometry_meshes_1.inc"
+    { city_escape_sikake_12_13_16_models_geometry_meshes_1_fields_0(city_escape_sikake_12_13_16_models_geometry_meshes_1_1_materials, city_escape_sikake_12_13_16_models_geometry_meshes_1_1_display_list) },
+    { city_escape_sikake_12_13_16_models_geometry_meshes_1_fields_1(city_escape_sikake_12_13_16_models_geometry_meshes_1_2_materials, city_escape_sikake_12_13_16_models_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MODEL city_escape_sikake_12_13_16_models_geometry_object_1_model = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_geometry_object_1_model.inc"
+    city_escape_sikake_12_13_16_models_geometry_object_1_model_fields_0(city_escape_sikake_12_13_16_models_geometry_object_1_model_vertex_arrays, NULL, city_escape_sikake_12_13_16_models_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT city_escape_sikake_12_13_16_models_geometry_object_1 = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_geometry_object_1.inc"
+    city_escape_sikake_12_13_16_models_geometry_object_1_fields_0(&city_escape_sikake_12_13_16_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_1_components[71] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_2_components[71] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_3_components[181] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape_s/ikake_12_13_16_models_geometry_object_2_model_vertex_arrays.inc"
+    ikake_12_13_16_models_geometry_object_2_model_vertex_arrays_fields_0(city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_1_components, city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_2_components, city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_1_materials[10] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_1_materials
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_2_materials[1] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_2_materials
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_3_materials[1] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_3_materials
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_4_materials[1] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_4_materials
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_5_materials[1] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_5_materials
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_2_6_materials[1] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_6_materials
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_2_display_list
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_3_display_list[256] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_3_display_list
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_4_display_list
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_5_display_list[160] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_5_display_list
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_2_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_2_6_display_list
+};
+
+GJS_MESHSET city_escape_sikake_12_13_16_models_geometry_meshes_2[6] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_geometry_meshes_2.inc"
+    { city_escape_sikake_12_13_16_models_geometry_meshes_2_fields_0(city_escape_sikake_12_13_16_models_geometry_meshes_2_1_materials, city_escape_sikake_12_13_16_models_geometry_meshes_2_1_display_list) },
+    { city_escape_sikake_12_13_16_models_geometry_meshes_2_fields_1(city_escape_sikake_12_13_16_models_geometry_meshes_2_2_materials, city_escape_sikake_12_13_16_models_geometry_meshes_2_2_display_list) },
+    { city_escape_sikake_12_13_16_models_geometry_meshes_2_fields_2(city_escape_sikake_12_13_16_models_geometry_meshes_2_3_materials, city_escape_sikake_12_13_16_models_geometry_meshes_2_3_display_list) },
+    { city_escape_sikake_12_13_16_models_geometry_meshes_2_fields_3(city_escape_sikake_12_13_16_models_geometry_meshes_2_4_materials, city_escape_sikake_12_13_16_models_geometry_meshes_2_4_display_list) },
+    { city_escape_sikake_12_13_16_models_geometry_meshes_2_fields_4(city_escape_sikake_12_13_16_models_geometry_meshes_2_5_materials, city_escape_sikake_12_13_16_models_geometry_meshes_2_5_display_list) },
+    { city_escape_sikake_12_13_16_models_geometry_meshes_2_fields_5(city_escape_sikake_12_13_16_models_geometry_meshes_2_6_materials, city_escape_sikake_12_13_16_models_geometry_meshes_2_6_display_list) },
+};
+
+GJS_MATERIAL city_escape_sikake_12_13_16_models_geometry_meshes_3_1_materials[9] = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_3_1_materials
+};
+
+Uint8 city_escape_sikake_12_13_16_models_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_sikake_12_13_16_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET city_escape_sikake_12_13_16_models_geometry_meshes_3[1] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_geometry_meshes_3.inc"
+    { city_escape_sikake_12_13_16_models_geometry_meshes_3_fields_0(city_escape_sikake_12_13_16_models_geometry_meshes_3_1_materials, city_escape_sikake_12_13_16_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL city_escape_sikake_12_13_16_models_geometry_object_2_model = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_geometry_object_2_model.inc"
+    city_escape_sikake_12_13_16_models_geometry_object_2_model_fields_0(city_escape_sikake_12_13_16_models_geometry_object_2_model_vertex_arrays, NULL, city_escape_sikake_12_13_16_models_geometry_meshes_2, city_escape_sikake_12_13_16_models_geometry_meshes_3)
+};
+
+GJS_OBJECT city_escape_sikake_12_13_16_models_geometry_object_2 = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_geometry_object_2.inc"
+    city_escape_sikake_12_13_16_models_geometry_object_2_fields_0(&city_escape_sikake_12_13_16_models_geometry_object_2_model, &city_escape_sikake_12_13_16_models_geometry_object_1, NULL)
+};
+
+NJS_TEXLIST *city_escape_sikake_12_13_16_models_texture_lists[3] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_texture_lists.inc"
+    city_escape_sikake_12_13_16_models_texture_lists_fields_0(&city_escape_sikake_12_13_16_models_texture_list_1, &city_escape_sikake_12_13_16_models_texture_list_2),
+};
+
+ModelRenderInfo city_escape_sikake_12_13_16_models_model_render_info_1[3] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_model_render_info_1.inc"
+    { city_escape_sikake_12_13_16_models_model_render_info_1_fields_0(&city_escape_sikake_12_13_16_models_texture_list_1, NULL) },
+    { city_escape_sikake_12_13_16_models_model_render_info_1_fields_1(&city_escape_sikake_12_13_16_models_texture_list_1, NULL) },
+    { city_escape_sikake_12_13_16_models_model_render_info_1_fields_2(&city_escape_sikake_12_13_16_models_texture_list_2, NULL) },
+};
+
+ModelRenderInfo city_escape_sikake_12_13_16_models_model_render_info_2[3] = {
+#include "assets/stg13D/city_escape_sikake_12_13_16_models_model_render_info_2.inc"
+    { city_escape_sikake_12_13_16_models_model_render_info_2_fields_0(&city_escape_sikake_12_13_16_models_texture_list_1, NULL) },
+    { city_escape_sikake_12_13_16_models_model_render_info_2_fields_1(&city_escape_sikake_12_13_16_models_texture_list_1, NULL) },
+    { city_escape_sikake_12_13_16_models_model_render_info_2_fields_2(&city_escape_sikake_12_13_16_models_texture_list_2, NULL) },
+};

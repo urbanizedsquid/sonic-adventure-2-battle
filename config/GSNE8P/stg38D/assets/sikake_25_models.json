@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_movable_skull_models_chunk_models_copy_polygon_commands!.data:0xd5844",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_lbl_38_data_D5844"
+    },
+    {
+      "symbol": "cannons_core_knuckles_sikake_25_models_vertices!.data:0xd5c7c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_cannons_core_knuckles_sikake_25_models_vertices"
+    }
+  ]
+}

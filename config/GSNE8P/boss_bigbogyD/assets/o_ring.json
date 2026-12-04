@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sScaleX!.data:0x72e14",
+      "format": "asset:f32",
+      "name": "ASSET_sScaleX"
+    },
+    {
+      "symbol": "sScaleZ!.data:0x72e18",
+      "format": "asset:f32",
+      "name": "ASSET_sScaleZ"
+    }
+  ]
+}

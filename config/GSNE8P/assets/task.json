@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "draw_task_frame_pass_float_minus_one!.sdata2:0x803af524",
+      "format": "asset:f32",
+      "name": "ASSET_draw_task_frame_pass_float_minus_one"
+    },
+    {
+      "symbol": "taskShadowPassAmbientIntensity!.sdata2:0x803af528",
+      "format": "asset:f32",
+      "name": "ASSET_draw_task_shadow_pass_float_one"
+    },
+    {
+      "symbol": "taskPassBlackAlpha!.sdata2:0x803af52c",
+      "format": "asset:f32",
+      "name": "ASSET_taskPassBlackAlpha"
+    },
+    {
+      "symbol": "taskPassMaterialColor!.sdata2:0x803af520",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_taskPassMaterialColor"
+    },
+    {
+      "symbol": "taskPassZeroColorChannel!.sdata2:0x803af530",
+      "format": "asset:f32",
+      "name": "ASSET_taskPassZeroColorChannel"
+    }
+  ]
+}

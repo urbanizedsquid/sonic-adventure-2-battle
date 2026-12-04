@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "shared_scenery_ginja_and_collision_models_signed_words!.data:0x362ac",
+      "format": "asset:s32",
+      "name": "ASSET_shared_scenery_ginja_and_collision_models_signed_words"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_materials!.data:0x3602c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x35280",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_1_materials!.data:0x353c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_2_materials!.data:0x35410",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_3_materials!.data:0x35420",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_1_display_list!.data:0x35440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_2_display_list!.data:0x35480",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_3_display_list!.data:0x35520",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x3560c",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x35978",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x35a9c",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_1_materials!.data:0x35ca4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_2_materials!.data:0x35cf4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_3_materials!.data:0x35cfc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_3_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_1_display_list!.data:0x35d20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_2_display_list!.data:0x35da0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_3_display_list!.data:0x35e80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_3_1_materials!.data:0x35f50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_3_1_display_list!.data:0x35fa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_model_meshes_1_indices!.data:0x36040",
+      "format": "asset:Sint16:29",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_model_points!.data:0x36094",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_model_points"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_model_normals!.data:0x3616c",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_model_normals"
+    }
+  ]
+}

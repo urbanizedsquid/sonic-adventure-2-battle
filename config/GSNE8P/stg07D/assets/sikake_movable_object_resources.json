@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "MovableObjectCollisions!.data:0x8ad9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_MovableObjectCollisions"
+    },
+    {
+      "symbol": "MovableObjectStaticCollision!.data:0x8ae2c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_MovableObjectStaticCollision"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_movable_object_resources_signed_halfwords!.data:0x899e4",
+      "format": "asset:Sint16:539",
+      "name": "ASSET_aquatic_mine_sikake_movable_object_resources_signed_halfwords"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_movable_object_resources_vertex_commands!.data:0x89e1c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_aquatic_mine_sikake_movable_object_resources_vertex_commands"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_movable_object_resources_geometry_model_vertex_arrays_1_components!.data:0x8a308",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_aquatic_mine_sikake_movable_object_resources_geometry_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_movable_object_resources_geometry_model_vertex_arrays_2_components!.data:0x8a56c",
+      "format": "asset:NJS_VECTOR:51",
+      "name": "ASSET_aquatic_mine_sikake_movable_object_resources_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_movable_object_resources_geometry_model_vertex_arrays_3_components!.data:0x8a7d0",
+      "format": "asset:NJS_TEX:161",
+      "name": "ASSET_aquatic_mine_sikake_movable_object_resources_geometry_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_movable_object_resources_geometry_meshes_1_materials!.data:0x8aa94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_sikake_movable_object_resources_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_movable_object_resources_geometry_meshes_1_display_list!.data:0x8ab00",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_aquatic_mine_sikake_movable_object_resources_geometry_meshes_1_display_list"
+    }
+  ]
+}

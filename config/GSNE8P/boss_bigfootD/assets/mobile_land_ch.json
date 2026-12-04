@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_mobile_land_child_models_materials_2!.data:0x4904c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_big_foot_mobile_land_child_models_materials_2"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_model_2_meshes_1_indices!.data:0x49060",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_big_foot_mobile_land_child_models_model_2_meshes_1_indices"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_points_2!.data:0x490c8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_big_foot_mobile_land_child_models_points_2"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_textures_5!.data:0x49080",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_big_foot_mobile_land_child_models_textures_5"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_vectors_2!.data:0x49128",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_big_foot_mobile_land_child_models_vectors_2"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_materials_1!.data:0x48b24",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_big_foot_mobile_land_child_models_materials_1"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_model_1_meshes_1_indices!.data:0x48b74",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_big_foot_mobile_land_child_models_model_1_meshes_1_indices"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_model_1_meshes_2_indices!.data:0x48be8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_big_foot_mobile_land_child_models_model_1_meshes_2_indices"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_model_1_meshes_3_indices!.data:0x48bf4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_big_foot_mobile_land_child_models_model_1_meshes_3_indices"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_model_1_meshes_4_indices!.data:0x48c10",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_big_foot_mobile_land_child_models_model_1_meshes_4_indices"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_points_1!.data:0x48d7c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_big_foot_mobile_land_child_models_points_1"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_textures_1!.data:0x48c1c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_big_foot_mobile_land_child_models_textures_1"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_textures_2!.data:0x48cd4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_big_foot_mobile_land_child_models_textures_2"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_textures_3!.data:0x48ce4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_big_foot_mobile_land_child_models_textures_3"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_textures_4!.data:0x48d0c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_big_foot_mobile_land_child_models_textures_4"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_vectors_1!.data:0x48eb4",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_big_foot_mobile_land_child_models_vectors_1"
+    },
+    {
+      "symbol": "big_foot_mobile_land_child_models_vertex_list!.data:0x48860",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_big_foot_mobile_land_child_models_vertex_list"
+    }
+  ]
+}

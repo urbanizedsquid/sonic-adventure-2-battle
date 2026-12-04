@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_paired_angle_motion_vectors_01!.data:0xc30fc",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_paired_angle_motion_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_paired_angle_motion_vectors_02!.data:0xc342c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_paired_angle_motion_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_paired_angle_motion_vectors_03!.data:0xc375c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_paired_angle_motion_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_paired_angle_motion_angle_keys_01!.data:0xc3040",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cosmic_wall_paired_angle_motion_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_paired_angle_motion_angle_keys_02!.data:0xc3070",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cosmic_wall_paired_angle_motion_angle_keys_02"
+    }
+  ]
+}

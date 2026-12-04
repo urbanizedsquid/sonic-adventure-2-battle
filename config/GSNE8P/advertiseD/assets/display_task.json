@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseModuleCharacters_02!.data:0x584",
+      "format": "asset:u8:12",
+      "name": "ASSET_AdvertiseModuleCharacters_02"
+    },
+    {
+      "symbol": "advertise_menu_mlt_name!.data:0x578",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_menu_mlt_name"
+    }
+  ]
+}

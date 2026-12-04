@@ -1,0 +1,811 @@
+#include "assets/stg59D/takarabako_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[10];
+    Uint32 end;
+} CnkDiffuseStream10;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[14];
+    Uint32 end;
+} CnkDiffuseStream14;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[20];
+    Uint32 end;
+} CnkDiffuseStream20;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[34];
+    Uint32 end;
+} CnkDiffuseStream34;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[32];
+    Uint32 end;
+} CnkDiffuseStream32;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[17];
+    Uint32 end;
+} CnkDiffuseStream17;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[12];
+    Uint32 end;
+} CnkDiffuseStream12;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[18];
+    Uint32 end;
+} CnkDiffuseStream18;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[9];
+    Uint32 end;
+} CnkDiffuseStream9;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream10[(sizeof(CnkDiffuseStream10) == 172) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream14[(sizeof(CnkDiffuseStream14) == 236) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream20[(sizeof(CnkDiffuseStream20) == 332) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream34[(sizeof(CnkDiffuseStream34) == 556) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream32[(sizeof(CnkDiffuseStream32) == 524) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream17[(sizeof(CnkDiffuseStream17) == 284) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream12[(sizeof(CnkDiffuseStream12) == 204) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream18[(sizeof(CnkDiffuseStream18) == 300) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream9[(sizeof(CnkDiffuseStream9) == 156) ? 1 : -1];
+extern char death_chamber_2p_takarabako_models_dz_dc_takarabako128_name[20];
+extern NJS_TEXNAME death_chamber_2p_takarabako_models_01_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_01;
+extern NJS_POINT3 death_chamber_2p_takarabako_models_points_01[48];
+extern Uint32 death_chamber_2p_takarabako_models_unsigned_words_01[48];
+extern NJS_TEX death_chamber_2p_takarabako_models_texcoords_01[76];
+extern GJS_ARRAY death_chamber_2p_takarabako_models_01_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_2p_takarabako_models_ginja_materials_01[10];
+extern Uint8 death_chamber_2p_takarabako_models_byte_stream_01[288];
+extern GJS_MESHSET death_chamber_2p_takarabako_models_01_opaque_mesh_sets[1];
+extern GJS_MODEL death_chamber_2p_takarabako_models_model_01;
+extern NJS_TEXNAME death_chamber_2p_takarabako_models_02_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_02;
+extern NJS_POINT3 death_chamber_2p_takarabako_models_points_02[48];
+extern Uint32 death_chamber_2p_takarabako_models_unsigned_words_02[48];
+extern NJS_TEX death_chamber_2p_takarabako_models_texcoords_02[76];
+extern GJS_ARRAY death_chamber_2p_takarabako_models_02_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_2p_takarabako_models_ginja_materials_02[10];
+extern Uint8 death_chamber_2p_takarabako_models_byte_stream_02[288];
+extern GJS_MESHSET death_chamber_2p_takarabako_models_02_opaque_mesh_sets[1];
+extern GJS_MODEL death_chamber_2p_takarabako_models_model_02;
+extern NJS_TEXNAME death_chamber_2p_takarabako_models_03_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_03;
+extern NJS_POINT3 death_chamber_2p_takarabako_models_points_03[48];
+extern Uint32 death_chamber_2p_takarabako_models_unsigned_words_03[48];
+extern NJS_TEX death_chamber_2p_takarabako_models_texcoords_03[76];
+extern GJS_ARRAY death_chamber_2p_takarabako_models_03_vertex_arrays[4];
+extern GJS_MATERIAL death_chamber_2p_takarabako_models_ginja_materials_03[10];
+extern Uint8 death_chamber_2p_takarabako_models_byte_stream_03[288];
+extern GJS_MESHSET death_chamber_2p_takarabako_models_03_opaque_mesh_sets[1];
+extern GJS_MODEL death_chamber_2p_takarabako_models_model_03;
+extern NJS_TEXNAME death_chamber_2p_takarabako_models_04_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_04;
+extern Sint16 death_chamber_2p_takarabako_models_model_04_polygon_commands[46];
+extern CnkDiffuseStream10 death_chamber_2p_takarabako_models_vertex_commands_01;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_04;
+extern Sint16 death_chamber_2p_takarabako_models_model_05_polygon_commands[58];
+extern CnkDiffuseStream14 death_chamber_2p_takarabako_models_vertex_commands_02;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_05;
+extern Sint16 death_chamber_2p_takarabako_models_model_06_polygon_commands[78];
+extern CnkDiffuseStream20 death_chamber_2p_takarabako_models_vertex_commands_03;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_06;
+extern Sint16 death_chamber_2p_takarabako_models_model_07_polygon_commands[222];
+extern CnkDiffuseStream34 death_chamber_2p_takarabako_models_vertex_commands_04;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_07;
+extern Sint16 death_chamber_2p_takarabako_models_model_08_polygon_commands[116];
+extern CnkDiffuseStream32 death_chamber_2p_takarabako_models_vertex_commands_05;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_08;
+extern Sint16 death_chamber_2p_takarabako_models_model_09_polygon_commands[78];
+extern CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_06;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_09;
+extern Sint16 death_chamber_2p_takarabako_models_model_10_polygon_commands[70];
+extern CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_07;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_10;
+extern Sint16 death_chamber_2p_takarabako_models_model_11_polygon_commands[66];
+extern CnkDiffuseStream12 death_chamber_2p_takarabako_models_vertex_commands_08;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_11;
+extern NJS_TEXNAME death_chamber_2p_takarabako_models_05_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_05;
+extern Sint16 death_chamber_2p_takarabako_models_model_12_polygon_commands[46];
+extern CnkDiffuseStream10 death_chamber_2p_takarabako_models_vertex_commands_09;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_12;
+extern Sint16 death_chamber_2p_takarabako_models_model_13_polygon_commands[58];
+extern CnkDiffuseStream14 death_chamber_2p_takarabako_models_vertex_commands_10;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_13;
+extern Sint16 death_chamber_2p_takarabako_models_model_14_polygon_commands[222];
+extern CnkDiffuseStream34 death_chamber_2p_takarabako_models_vertex_commands_11;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_14;
+extern Sint16 death_chamber_2p_takarabako_models_model_15_polygon_commands[78];
+extern CnkDiffuseStream20 death_chamber_2p_takarabako_models_vertex_commands_12;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_15;
+extern Sint16 death_chamber_2p_takarabako_models_model_16_polygon_commands[116];
+extern CnkDiffuseStream32 death_chamber_2p_takarabako_models_vertex_commands_13;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_16;
+extern Sint16 death_chamber_2p_takarabako_models_model_17_polygon_commands[78];
+extern CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_14;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_17;
+extern Sint16 death_chamber_2p_takarabako_models_model_18_polygon_commands[70];
+extern CnkDiffuseStream18 death_chamber_2p_takarabako_models_vertex_commands_15;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_18;
+extern Sint16 death_chamber_2p_takarabako_models_model_19_polygon_commands[66];
+extern CnkDiffuseStream12 death_chamber_2p_takarabako_models_vertex_commands_16;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_19;
+extern NJS_TEXNAME death_chamber_2p_takarabako_models_06_texture_names[1];
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_06;
+extern Sint16 death_chamber_2p_takarabako_models_model_20_polygon_commands[46];
+extern CnkDiffuseStream9 death_chamber_2p_takarabako_models_vertex_commands_17;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_20;
+extern Sint16 death_chamber_2p_takarabako_models_model_21_polygon_commands[222];
+extern CnkDiffuseStream34 death_chamber_2p_takarabako_models_vertex_commands_18;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_21;
+extern Sint16 death_chamber_2p_takarabako_models_model_22_polygon_commands[58];
+extern CnkDiffuseStream14 death_chamber_2p_takarabako_models_vertex_commands_19;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_22;
+extern Sint16 death_chamber_2p_takarabako_models_model_23_polygon_commands[78];
+extern CnkDiffuseStream20 death_chamber_2p_takarabako_models_vertex_commands_20;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_23;
+extern Sint16 death_chamber_2p_takarabako_models_model_24_polygon_commands[116];
+extern CnkDiffuseStream32 death_chamber_2p_takarabako_models_vertex_commands_21;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_24;
+extern Sint16 death_chamber_2p_takarabako_models_model_25_polygon_commands[78];
+extern CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_22;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_25;
+extern Sint16 death_chamber_2p_takarabako_models_model_26_polygon_commands[70];
+extern CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_23;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_26;
+extern Sint16 death_chamber_2p_takarabako_models_model_27_polygon_commands[66];
+extern CnkDiffuseStream12 death_chamber_2p_takarabako_models_vertex_commands_24;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_27;
+extern NJS_MATERIAL death_chamber_2p_takarabako_models_ninja_materials[1];
+extern Sint16 death_chamber_2p_takarabako_models_model_mesh_sets_polygon_indices[32];
+extern NJS_MESHSET_GC24 death_chamber_2p_takarabako_models_model_mesh_sets[1];
+extern NJS_POINT3 death_chamber_2p_takarabako_models_points_04[14];
+extern NJS_VECTOR death_chamber_2p_takarabako_models_vectors[14];
+extern NJS_MODEL death_chamber_2p_takarabako_models_model;
+extern NJS_OBJECT death_chamber_2p_takarabako_models_object;
+
+char death_chamber_2p_takarabako_models_dz_dc_takarabako128_name[20] __attribute__((aligned(4))) = "dz_dc_takarabako128";
+
+NJS_TEXNAME death_chamber_2p_takarabako_models_01_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_01_texture_names.inc"
+    { death_chamber_2p_takarabako_models_01_texture_names_fields_0(death_chamber_2p_takarabako_models_dz_dc_takarabako128_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_01 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_texture_list_01.inc"
+    death_chamber_2p_takarabako_models_texture_list_01_fields_0(death_chamber_2p_takarabako_models_01_texture_names)
+};
+
+NJS_POINT3 death_chamber_2p_takarabako_models_points_01[48] = {
+ASSET_death_chamber_2p_takarabako_models_points_01
+};
+
+Uint32 death_chamber_2p_takarabako_models_unsigned_words_01[48] = {
+ASSET_death_chamber_2p_takarabako_models_unsigned_words_01
+};
+
+NJS_TEX death_chamber_2p_takarabako_models_texcoords_01[76] = {
+ASSET_death_chamber_2p_takarabako_models_texcoords_01
+};
+
+GJS_ARRAY death_chamber_2p_takarabako_models_01_vertex_arrays[4] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_01_vertex_arrays.inc"
+    { death_chamber_2p_takarabako_models_01_vertex_arrays_fields_0(death_chamber_2p_takarabako_models_points_01) },
+    { death_chamber_2p_takarabako_models_01_vertex_arrays_fields_1(death_chamber_2p_takarabako_models_unsigned_words_01) },
+    { death_chamber_2p_takarabako_models_01_vertex_arrays_fields_2(death_chamber_2p_takarabako_models_texcoords_01) },
+    { death_chamber_2p_takarabako_models_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL death_chamber_2p_takarabako_models_ginja_materials_01[10] = {
+ASSET_death_chamber_2p_takarabako_models_ginja_materials_01
+};
+
+Uint8 death_chamber_2p_takarabako_models_byte_stream_01[288] __attribute__((aligned(32))) = {
+ASSET_death_chamber_2p_takarabako_models_byte_stream_01
+};
+
+GJS_MESHSET death_chamber_2p_takarabako_models_01_opaque_mesh_sets[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_01_opaque_mesh_sets.inc"
+    { death_chamber_2p_takarabako_models_01_opaque_mesh_sets_fields_0(death_chamber_2p_takarabako_models_ginja_materials_01, death_chamber_2p_takarabako_models_byte_stream_01) },
+};
+
+GJS_MODEL death_chamber_2p_takarabako_models_model_01 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_01.inc"
+    death_chamber_2p_takarabako_models_model_01_fields_0(death_chamber_2p_takarabako_models_01_vertex_arrays, NULL, death_chamber_2p_takarabako_models_01_opaque_mesh_sets, NULL)
+};
+
+NJS_TEXNAME death_chamber_2p_takarabako_models_02_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_02_texture_names.inc"
+    { death_chamber_2p_takarabako_models_02_texture_names_fields_0(death_chamber_2p_takarabako_models_dz_dc_takarabako128_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_02 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_texture_list_02.inc"
+    death_chamber_2p_takarabako_models_texture_list_02_fields_0(death_chamber_2p_takarabako_models_02_texture_names)
+};
+
+NJS_POINT3 death_chamber_2p_takarabako_models_points_02[48] = {
+ASSET_death_chamber_2p_takarabako_models_points_02
+};
+
+Uint32 death_chamber_2p_takarabako_models_unsigned_words_02[48] = {
+ASSET_death_chamber_2p_takarabako_models_unsigned_words_02
+};
+
+NJS_TEX death_chamber_2p_takarabako_models_texcoords_02[76] = {
+ASSET_death_chamber_2p_takarabako_models_texcoords_02
+};
+
+GJS_ARRAY death_chamber_2p_takarabako_models_02_vertex_arrays[4] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_02_vertex_arrays.inc"
+    { death_chamber_2p_takarabako_models_02_vertex_arrays_fields_0(death_chamber_2p_takarabako_models_points_02) },
+    { death_chamber_2p_takarabako_models_02_vertex_arrays_fields_1(death_chamber_2p_takarabako_models_unsigned_words_02) },
+    { death_chamber_2p_takarabako_models_02_vertex_arrays_fields_2(death_chamber_2p_takarabako_models_texcoords_02) },
+    { death_chamber_2p_takarabako_models_02_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL death_chamber_2p_takarabako_models_ginja_materials_02[10] = {
+ASSET_death_chamber_2p_takarabako_models_ginja_materials_02
+};
+
+Uint8 death_chamber_2p_takarabako_models_byte_stream_02[288] __attribute__((aligned(32))) = {
+ASSET_death_chamber_2p_takarabako_models_byte_stream_02
+};
+
+GJS_MESHSET death_chamber_2p_takarabako_models_02_opaque_mesh_sets[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_02_opaque_mesh_sets.inc"
+    { death_chamber_2p_takarabako_models_02_opaque_mesh_sets_fields_0(death_chamber_2p_takarabako_models_ginja_materials_02, death_chamber_2p_takarabako_models_byte_stream_02) },
+};
+
+GJS_MODEL death_chamber_2p_takarabako_models_model_02 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_02.inc"
+    death_chamber_2p_takarabako_models_model_02_fields_0(death_chamber_2p_takarabako_models_02_vertex_arrays, NULL, death_chamber_2p_takarabako_models_02_opaque_mesh_sets, NULL)
+};
+
+NJS_TEXNAME death_chamber_2p_takarabako_models_03_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_03_texture_names.inc"
+    { death_chamber_2p_takarabako_models_03_texture_names_fields_0(death_chamber_2p_takarabako_models_dz_dc_takarabako128_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_03 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_texture_list_03.inc"
+    death_chamber_2p_takarabako_models_texture_list_03_fields_0(death_chamber_2p_takarabako_models_03_texture_names)
+};
+
+NJS_POINT3 death_chamber_2p_takarabako_models_points_03[48] = {
+ASSET_death_chamber_2p_takarabako_models_points_03
+};
+
+Uint32 death_chamber_2p_takarabako_models_unsigned_words_03[48] = {
+ASSET_death_chamber_2p_takarabako_models_unsigned_words_03
+};
+
+NJS_TEX death_chamber_2p_takarabako_models_texcoords_03[76] = {
+ASSET_death_chamber_2p_takarabako_models_texcoords_03
+};
+
+GJS_ARRAY death_chamber_2p_takarabako_models_03_vertex_arrays[4] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_03_vertex_arrays.inc"
+    { death_chamber_2p_takarabako_models_03_vertex_arrays_fields_0(death_chamber_2p_takarabako_models_points_03) },
+    { death_chamber_2p_takarabako_models_03_vertex_arrays_fields_1(death_chamber_2p_takarabako_models_unsigned_words_03) },
+    { death_chamber_2p_takarabako_models_03_vertex_arrays_fields_2(death_chamber_2p_takarabako_models_texcoords_03) },
+    { death_chamber_2p_takarabako_models_03_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL death_chamber_2p_takarabako_models_ginja_materials_03[10] = {
+ASSET_death_chamber_2p_takarabako_models_ginja_materials_03
+};
+
+Uint8 death_chamber_2p_takarabako_models_byte_stream_03[288] __attribute__((aligned(32))) = {
+ASSET_death_chamber_2p_takarabako_models_byte_stream_03
+};
+
+GJS_MESHSET death_chamber_2p_takarabako_models_03_opaque_mesh_sets[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_03_opaque_mesh_sets.inc"
+    { death_chamber_2p_takarabako_models_03_opaque_mesh_sets_fields_0(death_chamber_2p_takarabako_models_ginja_materials_03, death_chamber_2p_takarabako_models_byte_stream_03) },
+};
+
+GJS_MODEL death_chamber_2p_takarabako_models_model_03 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_03.inc"
+    death_chamber_2p_takarabako_models_model_03_fields_0(death_chamber_2p_takarabako_models_03_vertex_arrays, NULL, death_chamber_2p_takarabako_models_03_opaque_mesh_sets, NULL)
+};
+
+NJS_TEXNAME death_chamber_2p_takarabako_models_04_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_04_texture_names.inc"
+    { death_chamber_2p_takarabako_models_04_texture_names_fields_0(death_chamber_2p_takarabako_models_dz_dc_takarabako128_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_04 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_texture_list_04.inc"
+    death_chamber_2p_takarabako_models_texture_list_04_fields_0(death_chamber_2p_takarabako_models_04_texture_names)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_04_polygon_commands[46] = {
+ASSET_death_chamber_2p_takarabako_models_model_04_polygon_commands
+};
+
+CnkDiffuseStream10 death_chamber_2p_takarabako_models_vertex_commands_01 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_04 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_04.inc"
+    death_chamber_2p_takarabako_models_model_04_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_01, death_chamber_2p_takarabako_models_model_04_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_05_polygon_commands[58] = {
+ASSET_death_chamber_2p_takarabako_models_model_05_polygon_commands
+};
+
+CnkDiffuseStream14 death_chamber_2p_takarabako_models_vertex_commands_02 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_05 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_05.inc"
+    death_chamber_2p_takarabako_models_model_05_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_02, death_chamber_2p_takarabako_models_model_05_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_06_polygon_commands[78] = {
+ASSET_death_chamber_2p_takarabako_models_model_06_polygon_commands
+};
+
+CnkDiffuseStream20 death_chamber_2p_takarabako_models_vertex_commands_03 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_06 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_06.inc"
+    death_chamber_2p_takarabako_models_model_06_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_03, death_chamber_2p_takarabako_models_model_06_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_07_polygon_commands[222] = {
+ASSET_death_chamber_2p_takarabako_models_model_07_polygon_commands
+};
+
+CnkDiffuseStream34 death_chamber_2p_takarabako_models_vertex_commands_04 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_07 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_07.inc"
+    death_chamber_2p_takarabako_models_model_07_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_04, death_chamber_2p_takarabako_models_model_07_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_08_polygon_commands[116] = {
+ASSET_death_chamber_2p_takarabako_models_model_08_polygon_commands
+};
+
+CnkDiffuseStream32 death_chamber_2p_takarabako_models_vertex_commands_05 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_08 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_08.inc"
+    death_chamber_2p_takarabako_models_model_08_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_05, death_chamber_2p_takarabako_models_model_08_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_09_polygon_commands[78] = {
+ASSET_death_chamber_2p_takarabako_models_model_09_polygon_commands
+};
+
+CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_06 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_06
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_09 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_09.inc"
+    death_chamber_2p_takarabako_models_model_09_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_06, death_chamber_2p_takarabako_models_model_09_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_10_polygon_commands[70] = {
+ASSET_death_chamber_2p_takarabako_models_model_10_polygon_commands
+};
+
+CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_07 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_07
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_10 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_10.inc"
+    death_chamber_2p_takarabako_models_model_10_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_07, death_chamber_2p_takarabako_models_model_10_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_11_polygon_commands[66] = {
+ASSET_death_chamber_2p_takarabako_models_model_11_polygon_commands
+};
+
+CnkDiffuseStream12 death_chamber_2p_takarabako_models_vertex_commands_08 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_08
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_11 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_11.inc"
+    death_chamber_2p_takarabako_models_model_11_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_08, death_chamber_2p_takarabako_models_model_11_polygon_commands)
+};
+
+NJS_TEXNAME death_chamber_2p_takarabako_models_05_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_05_texture_names.inc"
+    { death_chamber_2p_takarabako_models_05_texture_names_fields_0(death_chamber_2p_takarabako_models_dz_dc_takarabako128_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_05 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_texture_list_05.inc"
+    death_chamber_2p_takarabako_models_texture_list_05_fields_0(death_chamber_2p_takarabako_models_05_texture_names)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_12_polygon_commands[46] = {
+ASSET_death_chamber_2p_takarabako_models_model_12_polygon_commands
+};
+
+CnkDiffuseStream10 death_chamber_2p_takarabako_models_vertex_commands_09 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_09
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_12 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_12.inc"
+    death_chamber_2p_takarabako_models_model_12_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_09, death_chamber_2p_takarabako_models_model_12_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_13_polygon_commands[58] = {
+ASSET_death_chamber_2p_takarabako_models_model_13_polygon_commands
+};
+
+CnkDiffuseStream14 death_chamber_2p_takarabako_models_vertex_commands_10 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_10
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_13 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_13.inc"
+    death_chamber_2p_takarabako_models_model_13_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_10, death_chamber_2p_takarabako_models_model_13_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_14_polygon_commands[222] = {
+ASSET_death_chamber_2p_takarabako_models_model_14_polygon_commands
+};
+
+CnkDiffuseStream34 death_chamber_2p_takarabako_models_vertex_commands_11 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_11
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_14 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_14.inc"
+    death_chamber_2p_takarabako_models_model_14_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_11, death_chamber_2p_takarabako_models_model_14_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_15_polygon_commands[78] = {
+ASSET_death_chamber_2p_takarabako_models_model_15_polygon_commands
+};
+
+CnkDiffuseStream20 death_chamber_2p_takarabako_models_vertex_commands_12 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_12
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_15 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_15.inc"
+    death_chamber_2p_takarabako_models_model_15_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_12, death_chamber_2p_takarabako_models_model_15_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_16_polygon_commands[116] = {
+ASSET_death_chamber_2p_takarabako_models_model_16_polygon_commands
+};
+
+CnkDiffuseStream32 death_chamber_2p_takarabako_models_vertex_commands_13 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_13
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_16 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_16.inc"
+    death_chamber_2p_takarabako_models_model_16_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_13, death_chamber_2p_takarabako_models_model_16_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_17_polygon_commands[78] = {
+ASSET_death_chamber_2p_takarabako_models_model_17_polygon_commands
+};
+
+CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_14 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_14
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_17 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_17.inc"
+    death_chamber_2p_takarabako_models_model_17_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_14, death_chamber_2p_takarabako_models_model_17_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_18_polygon_commands[70] = {
+ASSET_death_chamber_2p_takarabako_models_model_18_polygon_commands
+};
+
+CnkDiffuseStream18 death_chamber_2p_takarabako_models_vertex_commands_15 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_15
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_18 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_18.inc"
+    death_chamber_2p_takarabako_models_model_18_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_15, death_chamber_2p_takarabako_models_model_18_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_19_polygon_commands[66] = {
+ASSET_death_chamber_2p_takarabako_models_model_19_polygon_commands
+};
+
+CnkDiffuseStream12 death_chamber_2p_takarabako_models_vertex_commands_16 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_16
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_19 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_19.inc"
+    death_chamber_2p_takarabako_models_model_19_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_16, death_chamber_2p_takarabako_models_model_19_polygon_commands)
+};
+
+NJS_TEXNAME death_chamber_2p_takarabako_models_06_texture_names[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_06_texture_names.inc"
+    { death_chamber_2p_takarabako_models_06_texture_names_fields_0(death_chamber_2p_takarabako_models_dz_dc_takarabako128_name) },
+};
+
+NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_06 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_texture_list_06.inc"
+    death_chamber_2p_takarabako_models_texture_list_06_fields_0(death_chamber_2p_takarabako_models_06_texture_names)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_20_polygon_commands[46] = {
+ASSET_death_chamber_2p_takarabako_models_model_20_polygon_commands
+};
+
+CnkDiffuseStream9 death_chamber_2p_takarabako_models_vertex_commands_17 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_17
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_20 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_20.inc"
+    death_chamber_2p_takarabako_models_model_20_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_17, death_chamber_2p_takarabako_models_model_20_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_21_polygon_commands[222] = {
+ASSET_death_chamber_2p_takarabako_models_model_21_polygon_commands
+};
+
+CnkDiffuseStream34 death_chamber_2p_takarabako_models_vertex_commands_18 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_18
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_21 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_21.inc"
+    death_chamber_2p_takarabako_models_model_21_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_18, death_chamber_2p_takarabako_models_model_21_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_22_polygon_commands[58] = {
+ASSET_death_chamber_2p_takarabako_models_model_22_polygon_commands
+};
+
+CnkDiffuseStream14 death_chamber_2p_takarabako_models_vertex_commands_19 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_19
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_22 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_22.inc"
+    death_chamber_2p_takarabako_models_model_22_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_19, death_chamber_2p_takarabako_models_model_22_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_23_polygon_commands[78] = {
+ASSET_death_chamber_2p_takarabako_models_model_23_polygon_commands
+};
+
+CnkDiffuseStream20 death_chamber_2p_takarabako_models_vertex_commands_20 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_20
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_23 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_23.inc"
+    death_chamber_2p_takarabako_models_model_23_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_20, death_chamber_2p_takarabako_models_model_23_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_24_polygon_commands[116] = {
+ASSET_death_chamber_2p_takarabako_models_model_24_polygon_commands
+};
+
+CnkDiffuseStream32 death_chamber_2p_takarabako_models_vertex_commands_21 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_21
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_24 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_24.inc"
+    death_chamber_2p_takarabako_models_model_24_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_21, death_chamber_2p_takarabako_models_model_24_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_25_polygon_commands[78] = {
+ASSET_death_chamber_2p_takarabako_models_model_25_polygon_commands
+};
+
+CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_22 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_22
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_25 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_25.inc"
+    death_chamber_2p_takarabako_models_model_25_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_22, death_chamber_2p_takarabako_models_model_25_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_26_polygon_commands[70] = {
+ASSET_death_chamber_2p_takarabako_models_model_26_polygon_commands
+};
+
+CnkDiffuseStream17 death_chamber_2p_takarabako_models_vertex_commands_23 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_23
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_26 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_26.inc"
+    death_chamber_2p_takarabako_models_model_26_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_23, death_chamber_2p_takarabako_models_model_26_polygon_commands)
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_27_polygon_commands[66] = {
+ASSET_death_chamber_2p_takarabako_models_model_27_polygon_commands
+};
+
+CnkDiffuseStream12 death_chamber_2p_takarabako_models_vertex_commands_24 = {
+ASSET_death_chamber_2p_takarabako_models_vertex_commands_24
+};
+
+NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_27 = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_27.inc"
+    death_chamber_2p_takarabako_models_model_27_fields_0((Sint32*)&death_chamber_2p_takarabako_models_vertex_commands_24, death_chamber_2p_takarabako_models_model_27_polygon_commands)
+};
+
+NJS_MATERIAL death_chamber_2p_takarabako_models_ninja_materials[1] = {
+ASSET_death_chamber_2p_takarabako_models_ninja_materials
+};
+
+Sint16 death_chamber_2p_takarabako_models_model_mesh_sets_polygon_indices[32] = {
+ASSET_death_chamber_2p_takarabako_models_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 death_chamber_2p_takarabako_models_model_mesh_sets[1] = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model_mesh_sets.inc"
+    { death_chamber_2p_takarabako_models_model_mesh_sets_fields_0(death_chamber_2p_takarabako_models_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 death_chamber_2p_takarabako_models_points_04[14] = {
+ASSET_death_chamber_2p_takarabako_models_points_04
+};
+
+NJS_VECTOR death_chamber_2p_takarabako_models_vectors[14] = {
+ASSET_death_chamber_2p_takarabako_models_vectors
+};
+
+NJS_MODEL death_chamber_2p_takarabako_models_model = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_model.inc"
+    death_chamber_2p_takarabako_models_model_fields_0(death_chamber_2p_takarabako_models_points_04, death_chamber_2p_takarabako_models_vectors, (NJS_MESHSET*)&death_chamber_2p_takarabako_models_model_mesh_sets, death_chamber_2p_takarabako_models_ninja_materials)
+};
+
+NJS_OBJECT death_chamber_2p_takarabako_models_object = {
+#include "assets/stg59D/death_chamber_2p_takarabako_models_object.inc"
+    death_chamber_2p_takarabako_models_object_fields_0(&death_chamber_2p_takarabako_models_model, NULL, NULL)
+};
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include <OBJECT/ef_crash3D.h>
+
+extern GJS_MODEL *death_chamber_2p_debris_piece_catalog_model_table[3];
+extern NJS_TEXLIST *death_chamber_2p_debris_piece_catalog_texture_list_table_01[4];
+extern NJS_TEXLIST *death_chamber_2p_debris_piece_catalog_texture_list_table_02[4];
+extern ExplosionPiece_t death_chamber_2p_debris_piece_catalog_debris_piece_values_01[8];
+extern ExplosionPiece_t death_chamber_2p_debris_piece_catalog_debris_piece_values_02[8];
+extern ExplosionPiece_t death_chamber_2p_debris_piece_catalog_debris_piece_values_03[8];
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_01;
+extern GJS_MODEL death_chamber_2p_takarabako_models_model_01;
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_02;
+extern GJS_MODEL death_chamber_2p_takarabako_models_model_02;
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_03;
+extern GJS_MODEL death_chamber_2p_takarabako_models_model_03;
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_04;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_04;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_05;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_06;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_07;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_08;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_09;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_10;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_11;
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_05;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_12;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_13;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_14;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_15;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_16;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_17;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_18;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_19;
+extern NJS_TEXLIST death_chamber_2p_takarabako_models_texture_list_06;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_20;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_21;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_22;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_23;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_24;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_25;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_26;
+extern NJS_CNK_MODEL death_chamber_2p_takarabako_models_model_27;
+
+GJS_MODEL *death_chamber_2p_debris_piece_catalog_model_table[3] = { &death_chamber_2p_takarabako_models_model_01, &death_chamber_2p_takarabako_models_model_02, &death_chamber_2p_takarabako_models_model_03 };
+
+NJS_TEXLIST *death_chamber_2p_debris_piece_catalog_texture_list_table_01[4] = {
+#include "assets/stg59D/death_chamber_2p_debris_piece_catalog_texture_list_table_01.inc"
+    death_chamber_2p_debris_piece_catalog_texture_list_table_01_fields_0(&death_chamber_2p_takarabako_models_texture_list_01, &death_chamber_2p_takarabako_models_texture_list_02, &death_chamber_2p_takarabako_models_texture_list_03),
+};
+
+NJS_TEXLIST *death_chamber_2p_debris_piece_catalog_texture_list_table_02[4] = {
+#include "assets/stg59D/death_chamber_2p_debris_piece_catalog_texture_list_table_02.inc"
+    death_chamber_2p_debris_piece_catalog_texture_list_table_02_fields_0(&death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_texture_list_06),
+};
+
+ExplosionPiece_t death_chamber_2p_debris_piece_catalog_debris_piece_values_01[8] = {
+#include "assets/stg59D/death_chamber_2p_debris_piece_catalog_debris_iece_values_01.inc"
+death_chamber_2p_debris_piece_catalog_debris_iece_values_01_fields_0(&death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_11, &death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_10, &death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_09, &death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_08, &death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_07, &death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_06, &death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_05, &death_chamber_2p_takarabako_models_texture_list_04, &death_chamber_2p_takarabako_models_model_04)
+};
+
+ExplosionPiece_t death_chamber_2p_debris_piece_catalog_debris_piece_values_02[8] = {
+#include "assets/stg59D/death_chamber_2p_debris_piece_catalog_debris_iece_values_02.inc"
+death_chamber_2p_debris_piece_catalog_debris_iece_values_02_fields_0(&death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_19, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_18, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_17, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_16, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_14, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_15, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_13, &death_chamber_2p_takarabako_models_texture_list_05, &death_chamber_2p_takarabako_models_model_12)
+};
+
+ExplosionPiece_t death_chamber_2p_debris_piece_catalog_debris_piece_values_03[8] = {
+#include "assets/stg59D/death_chamber_2p_debris_piece_catalog_debris_iece_values_03.inc"
+death_chamber_2p_debris_piece_catalog_debris_iece_values_03_fields_0(&death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_27, &death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_26, &death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_25, &death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_24, &death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_21, &death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_23, &death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_22, &death_chamber_2p_takarabako_models_texture_list_06, &death_chamber_2p_takarabako_models_model_20)
+};
+
+ExplosionPiece_t *stg59_break_treasure_pointer_table[3] = { death_chamber_2p_debris_piece_catalog_debris_piece_values_01, death_chamber_2p_debris_piece_catalog_debris_piece_values_02, death_chamber_2p_debris_piece_catalog_debris_piece_values_03 };
+
+#include "assets/stg59D/death_chamber_2p_takarabako_collision_collision_shapes.inc"
+
+
+
+/* Original CCL_Init consumers supply these exact table pointers/counts.
+ * The original callee allocates and copies count*48 bytes. Every descriptor
+ * member is preserved through the SDK CCL_INFO declaration. */
+#include "sa2b_types.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include <stddef.h>
+
+CCL_INFO death_chamber_2p_takarabako_collision_collision_shapes[1] = {
+ASSET_death_chamber_2p_takarabako_collision_collision_shapes
+};

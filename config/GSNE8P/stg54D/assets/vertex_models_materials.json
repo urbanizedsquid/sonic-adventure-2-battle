@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_02_01!.data:0x15d084",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_02_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_02_02!.data:0x15e704",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_02_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_03!.data:0x15d4b4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_04!.data:0x15d924",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_05!.data:0x15dc44",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_06!.data:0x15defc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_06"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_08!.data:0x15ec80",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_08"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vertex_models_mesh_materials_09!.data:0x15f120",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_pyramid_cave_2p_vertex_models_mesh_materials_09"
+    }
+  ]
+}

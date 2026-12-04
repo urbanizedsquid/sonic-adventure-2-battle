@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_f013_enemy_runtime_resources_motion_node_0_position_keys!.data:0xc1490",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_f013_enemy_runtime_resources_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_enemy_runtime_resources_motion_node_1_rotation_keys!.data:0xc14b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_f013_enemy_runtime_resources_motion_node_1_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_enemy_runtime_resources_motion_node_3_position_keys!.data:0xc14d0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_f013_enemy_runtime_resources_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_enemy_runtime_resources_motion_node_4_rotation_keys!.data:0xc14f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_f013_enemy_runtime_resources_motion_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_enemy_runtime_resources_motion_node_5_rotation_keys!.data:0xc1510",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_f013_enemy_runtime_resources_motion_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_enemy_runtime_resources_motion_node_6_rotation_keys!.data:0xc1530",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_f013_enemy_runtime_resources_motion_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_enemy_runtime_resources_motion_node_7_rotation_keys!.data:0xc1550",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_f013_enemy_runtime_resources_motion_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_1_node_0_position_keys!.data:0xc0f4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_1_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_1_node_3_position_keys!.data:0xc0f6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_1_node_3_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_2_node_0_position_keys!.data:0xc1058",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_2_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_2_node_3_position_keys!.data:0xc1098",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_2_node_3_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_2_node_4_rotation_keys!.data:0xc10d8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_2_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_2_node_5_rotation_keys!.data:0xc1118",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_2_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_2_node_6_rotation_keys!.data:0xc1158",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_2_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_2_node_7_rotation_keys!.data:0xc1198",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_2_node_7_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_3_node_0_position_keys!.data:0xc12a4",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_3_node_0_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_3_node_3_position_keys!.data:0xc12d4",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_3_node_3_position_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_3_node_4_rotation_keys!.data:0xc1304",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_3_node_4_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_3_node_5_rotation_keys!.data:0xc1334",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_3_node_5_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_3_node_6_rotation_keys!.data:0xc1364",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_3_node_6_rotation_keys"
+    },
+    {
+      "symbol": "big_foot_f013_texture_bindings_motion_3_node_7_rotation_keys!.data:0xc1394",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_f013_texture_bindings_motion_3_node_7_rotation_keys"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_scene_background_textures!.data:0x79d90",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eternal_engine_scene_background_textures"
+    },
+    {
+      "symbol": "eternal_engine_scene_background_textures_points!.data:0x79cd0",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eternal_engine_scene_background_textures_points"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_object_model_vertex_arrays_2_components!.data:0x79d60",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_object_model_vertex_arrays_2_components"
+    }
+  ]
+}

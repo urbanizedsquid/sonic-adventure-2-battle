@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_scene_model_polygon_stream!.data:0x127320",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_shouko_weapon_vertices_signed_halfwords"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_collision_shapes!.data:0x99614",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_security_hall_launcher_attachment_geometry_collision_shapes"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_1!.data:0x99608",
+      "format": "asset:u32",
+      "name": "ASSET_security_hall_launcher_attachment_geometry_unsigned_words_1"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_2!.data:0x9960c",
+      "format": "asset:u32",
+      "name": "ASSET_security_hall_launcher_attachment_geometry_unsigned_words_2"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_3!.data:0x99610",
+      "format": "asset:u32",
+      "name": "ASSET_security_hall_launcher_attachment_geometry_unsigned_words_3"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_chunk_model_2_polygon_list!.data:0x991a4",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_security_hall_launcher_attachment_geometry_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_vertex_list_1!.data:0x98cd0",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_security_hall_launcher_attachment_geometry_vertex_list_1"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_vertex_list_2!.data:0x99364",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_security_hall_launcher_attachment_geometry_vertex_list_2"
+    },
+    {
+      "symbol": "metal_harbor_pressure_switch_models_chunk_model_1_polygon_list!.data:0x98800",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_launcher_attachment_g_polygon_stream"
+    }
+  ]
+}

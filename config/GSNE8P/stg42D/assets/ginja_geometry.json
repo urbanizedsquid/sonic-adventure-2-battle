@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_02_materials!.data:0x10bc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_02_materials"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_01!.data:0xc4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_02!.data:0xc9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_03!.data:0xca4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_03"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_04!.data:0xcac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_04"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_05!.data:0xcb4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_05"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_06!.data:0xcbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_06"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_07!.data:0xcc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_07"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_materials_08!.data:0xccc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_materials_08"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_02_model_mesh_sets_polygon_indices!.data:0x10d0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_02_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list!.data:0xce0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_01!.data:0xd20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_02!.data:0xd60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_03!.data:0xdc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_04!.data:0xe00",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_05!.data:0xee0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_06!.data:0xf20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_07!.data:0xf80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_01_vertex_arrays_colors_01!.data:0x800",
+      "format": "asset:Uint32:103",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_02_normals!.data:0x1280",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_02_normals"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_02_positions!.data:0x1160",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_02_positions"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_positions!.data:0x32c",
+      "format": "asset:NJS_POINT3:103",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_positions"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_geometry_uvs!.data:0x99c",
+      "format": "asset:NJS_TEX:156",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_geometry_uvs"
+    }
+  ]
+}

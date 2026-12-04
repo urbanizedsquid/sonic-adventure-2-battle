@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_transform_motion_vectors_01!.data:0xfac64",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_eggman_transform_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_vectors_02!.data:0xfaf94",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_eggman_transform_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_vectors_03!.data:0xfb2c4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_eggman_transform_motion_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_vectors_04!.data:0xfb5f4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_eggman_transform_motion_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_float_keys!.data:0xfaae8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_transform_motion_float_keys"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_angle_keys_01!.data:0xfab08",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_eggman_transform_motion_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_angle_keys_02!.data:0xfab28",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_eggman_transform_motion_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_angle_keys_03!.data:0xfab78",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_eggman_transform_motion_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_transform_motion_angle_keys_04!.data:0xfabb8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_eggman_transform_motion_angle_keys_04"
+    }
+  ]
+}

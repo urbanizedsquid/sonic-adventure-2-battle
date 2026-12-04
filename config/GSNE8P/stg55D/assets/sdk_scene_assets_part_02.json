@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_01!.data:0x75288",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_01"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_02!.data:0x7539c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_02"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_03!.data:0x755c8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_03"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_04!.data:0x75718",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_04"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_05!.data:0x75c64",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_05"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_06!.data:0x75ef4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_06"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_07!.data:0x75f54",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_07"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_08!.data:0x76040",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_08"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_09!.data:0x76244",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_09"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_10!.data:0x763a8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_10"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_routes_path_table_11!.data:0x76494",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_lost_colony_2p_path_enemy_routes_path_table_11"
+    }
+  ]
+}

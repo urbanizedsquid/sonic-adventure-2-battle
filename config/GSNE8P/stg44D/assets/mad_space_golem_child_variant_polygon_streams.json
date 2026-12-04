@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_golem_child_chunk_object_01_child_model_polygons!.data:0xfb510",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_mad_space_golem_child_variant_polygon_streams"
+    },
+    {
+      "symbol": "mad_space_golem_child_chunk_object_01_child_model_vertices!.data:0xfb5f4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_mad_space_golem_child_variant_polygon_streams_vertex"
+    }
+  ]
+}

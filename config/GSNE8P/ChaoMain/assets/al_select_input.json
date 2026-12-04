@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "al_select_input_fexec_text!.rodata:0x9b68",
+      "format": "asset:u8:6",
+      "name": "ASSET_al_select_input_fexec_text"
+    }
+  ]
+}

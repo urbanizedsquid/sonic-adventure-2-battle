@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "SikakeModelSetGinjaMeshSet3Entry0DisplayList!.data:0x4c060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_sikake_model_set_display_list_copy_3"
+    },
+    {
+      "symbol": "shared_sikake_model_set_float_keys_1!.data:0x4abcc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_sikake_model_set_float_keys_1"
+    },
+    {
+      "symbol": "shared_sikake_model_set_float_keys_2!.data:0x4ac4c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_sikake_model_set_float_keys_2"
+    },
+    {
+      "symbol": "shared_sikake_model_set_float_keys_3!.data:0x4accc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_sikake_model_set_float_keys_3"
+    },
+    {
+      "symbol": "shared_sikake_model_set_points_4!.data:0x4c498",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_shared_sikake_model_set_points_4"
+    },
+    {
+      "symbol": "shared_sikake_model_set_polygon_list_1!.data:0x4989c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_sikake_model_set_polygon_list_1"
+    },
+    {
+      "symbol": "shared_sikake_model_set_polygon_list_2!.data:0x49a88",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_sikake_model_set_polygon_list_2"
+    },
+    {
+      "symbol": "shared_sikake_model_set_polygon_list_3!.data:0x49c74",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_sikake_model_set_polygon_list_3"
+    },
+    {
+      "symbol": "shared_sikake_model_set_signed_halfwords_8!.data:0x4adac",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_shared_sikake_model_set_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_sikake_model_set_vectors_4!.data:0x4c570",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_shared_sikake_model_set_vectors_4"
+    },
+    {
+      "symbol": "shared_sikake_model_set_vertex_commands_1!.data:0x49954",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_sikake_model_set_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_sikake_model_set_vertex_commands_2!.data:0x49b40",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_sikake_model_set_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_sikake_model_set_vertex_commands_3!.data:0x49d2c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_sikake_model_set_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_sikake_model_set_vertex_commands_5!.data:0x4ae68",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_sikake_model_set_vertex_commands_5"
+    }
+  ]
+}

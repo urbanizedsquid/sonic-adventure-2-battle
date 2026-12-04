@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "ghost_enemy_e_ghostex2_name!.data:0xae4f4",
+      "format": "asset:u8:11",
+      "name": "ASSET_ghost_enemy_e_ghostex2_name"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex3_name!.data:0xae500",
+      "format": "asset:u8:11",
+      "name": "ASSET_ghost_enemy_e_ghostex3_name"
+    },
+    {
+      "symbol": "ghost_enemy_e_ghostex_name!.data:0xae4e8",
+      "format": "asset:u8:10",
+      "name": "ASSET_ghost_enemy_e_ghostex_name"
+    },
+    {
+      "symbol": "ghost_enemy_man_tex_name!.data:0xae50c",
+      "format": "asset:u8:7",
+      "name": "ASSET_ghost_enemy_man_tex_name"
+    }
+  ]
+}

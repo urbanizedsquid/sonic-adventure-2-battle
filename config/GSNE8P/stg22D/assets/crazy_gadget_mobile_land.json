@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_stage_resource_signed_halfwords_bank_66!.data:0xc6f54",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_crazy_gadget_stage_resource_signed_halfwords_bank_66"
+    },
+    {
+      "symbol": "crazy_gadget_stage_vertex_commands_20!.data:0xc6fbc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_crazy_gadget_stage_vertex_commands_20"
+    }
+  ]
+}

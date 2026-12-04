@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_kyoko_models_uv_program!.data:0xb5134",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_E",
+      "name": "ASSET_pumpkin_hill_kyoko_models_uv_program"
+    },
+    {
+      "symbol": "pumpkin_hill_kyoko_models_signed_halfwords!.data:0xb4abc",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_pumpkin_hill_kyoko_models_signed_halfwords"
+    },
+    {
+      "symbol": "pumpkin_hill_kyoko_models_vertex_list!.data:0xb4ce8",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_pumpkin_hill_kyoko_models_vertex_list"
+    }
+  ]
+}

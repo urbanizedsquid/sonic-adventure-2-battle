@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_01",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_01"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_02",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_02"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_03",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_03"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_04",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_04"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_05",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_05"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_06",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_06"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_07",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_07"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_shape_keys_shape_08",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_shape_keys_shape_08"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_model_polygons",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_shape_model_model_vertices",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_cannons_core_tails_background_wave_shape_model_model_vertices"
+    }
+  ]
+}

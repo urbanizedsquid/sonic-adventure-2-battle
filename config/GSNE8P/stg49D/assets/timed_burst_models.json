@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_timed_burst_models_timed_burst_uv_program!.data:0x87dcc",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_aquatic_mine_2p_timed_burst_models_timed_burst_uv_program"
+    },
+    {
+      "symbol": "aquatic_mine_2p_timed_burst_models_01_vertices!.data:0x865ac",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_aquatic_mine_2p_timed_burst_models_01_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_timed_burst_models_02_vertices!.data:0x87aa8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_aquatic_mine_2p_timed_burst_models_02_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_timed_burst_models_polygons_01!.data:0x86380",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_aquatic_mine_2p_timed_burst_models_polygons_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_timed_burst_models_polygons_02!.data:0x879c0",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_aquatic_mine_2p_timed_burst_models_polygons_02"
+    },
+    {
+      "symbol": "pool_quest_timed_burst_model_polygon_commands!.data:0x868d0",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_lbl_49_data_868D0"
+    },
+    {
+      "symbol": "aquatic_mine_2p_timed_burst_models_vertices!.data:0x86f4c",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_aquatic_mine_2p_timed_burst_models_vertices"
+    }
+  ]
+}

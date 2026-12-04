@@ -1,0 +1,419 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_1!.data:0xc892c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_1"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_10!.data:0xc9a4c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_10"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_11!.data:0xc9bb0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_11"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_12!.data:0xc9c9c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_12"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_2!.data:0xc8a90",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_2"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_3!.data:0xc8ba4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_3"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_4!.data:0xc8dd0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_4"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_5!.data:0xc8f20",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_5"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_6!.data:0xc946c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_6"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_7!.data:0xc96fc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_7"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_8!.data:0xc975c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_8"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_route_points_9!.data:0xc9848",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_white_jungle_sdk_scene_assets_route_points_9"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_list!.data:0xc82fc",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_list"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_1!.data:0xbf6b4",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_1!.data:0xbf980",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_1"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_2!.data:0xbfd24",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_2!.data:0xc0214",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_2"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_3!.data:0xc0780",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_3!.data:0xc0a50",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_3"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_4!.data:0xc0ed4",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_4"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_4!.data:0xc13d8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_4"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_5!.data:0xc195c",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_5"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_5!.data:0xc1b10",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_5"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_6!.data:0xc1dc4",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_6"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_6!.data:0xc2168",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_6"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_7!.data:0xc268c",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_7"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_7!.data:0xc295c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_7"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_8!.data:0xc2de0",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_8"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_8!.data:0xc2eac",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_8"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_9!.data:0xc3028",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_9"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_9!.data:0xc3164",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_9"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_10!.data:0xc3388",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_10"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_10!.data:0xc34d0",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_10"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_11!.data:0xc36f4",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_11"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_11!.data:0xc37c0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_11"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_12!.data:0xc393c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_12"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_12!.data:0xc3c00",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_12"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_13!.data:0xc407c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_13"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_13!.data:0xc40f0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_13"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_14!.data:0xc41dc",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_14"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_14!.data:0xc4250",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_14"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_15!.data:0xc433c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_15"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_15!.data:0xc4600",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_15"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_16!.data:0xc4a7c",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_16"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_16!.data:0xc4b00",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_16"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_17!.data:0xc4c7c",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_17"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_17!.data:0xc4e1c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_17"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_18!.data:0xc5058",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_18"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_18!.data:0xc53d4",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_18"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_19!.data:0xc5838",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_19"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_19!.data:0xc5904",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_19"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_20!.data:0xc5a80",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_20"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_20!.data:0xc5bbc",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_20"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_21!.data:0xc5de0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_21"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_21!.data:0xc5f28",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_21"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_22!.data:0xc614c",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_22"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_22!.data:0xc6218",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_22"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_23!.data:0xc6394",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_23"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_23!.data:0xc6658",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_23"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_24!.data:0xc6ad4",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_24"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_24!.data:0xc6d98",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_24"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_25!.data:0xc7214",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_25"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_25!.data:0xc7288",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_25"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_26!.data:0xc7374",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_26"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_26!.data:0xc73e8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_26"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_27!.data:0xc74d4",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_27"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_27!.data:0xc7558",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_27"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_28!.data:0xc76d4",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_28"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_28!.data:0xc7874",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_28"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_signed_halfwords_29!.data:0xc7ab0",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_white_jungle_sdk_scene_assets_signed_halfwords_29"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_vertex_commands_29!.data:0xc7e2c",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_white_jungle_sdk_scene_assets_vertex_commands_29"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_chunk_model_polygons!.data:0xc8290",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_white_jungle_sdk_scene_assets_chunk_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_1!.data:0xc83d0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_1"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_2!.data:0xc844c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_2"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_3!.data:0xc849c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_3"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_4!.data:0xc84ec",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_4"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_5!.data:0xc8598",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_5"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_6!.data:0xc8634",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_6"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_7!.data:0xc8674",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_7"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_8!.data:0xc86b4",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_8"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_9!.data:0xc87b0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_9"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_10!.data:0xc87f0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_10"
+    },
+    {
+      "symbol": "white_jungle_sdk_scene_assets_float_keys_11!.data:0xc8830",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_white_jungle_sdk_scene_assets_float_keys_11"
+    }
+  ]
+}

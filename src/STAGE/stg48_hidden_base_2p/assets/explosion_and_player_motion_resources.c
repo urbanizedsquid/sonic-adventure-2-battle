@@ -1,0 +1,415 @@
+#include "assets/stg48D/explosion_and_player_motion_resources.inc"
+
+#include <samt/core.h>
+#include <sa2b_types.h>
+#include <samt/ninja/njdraw.h>
+#include <samt/ninja/njchunk.h>
+#include <samt/ninja/njmotion.h>
+#include <samt/ninja/gjmodel.h>
+#include <samt/ninja/njbasic.h>
+#include <samt/sonic/task.h>
+#include <samt/sonic/c_colli/ccl_info.h>
+#include <samt/sonic/uvcng.h>
+#include <samt/sonic/land.h>
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include <samt/sonic/set.h>
+#include <samt/sonic/texture.h>
+#include <samt/sonic/light.h>
+#include <samt/sonic/path.h>
+#include <OBJECT/debris_piece_canonical_types.h>
+#include <OBJECT/particle_gc_phase_local.h>
+#include <stddef.h>
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+typedef struct {
+    NJS_POINT3 position;
+    Uint32 diffuse;
+} CnkDiffuseVertex;
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[36];
+    Uint32 end;
+} CnkDiffuseStream36;
+typedef char CheckSize_CnkDiffuseStream36[(sizeof(CnkDiffuseStream36) == 588) ? 1 : -1];
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[42];
+    Uint32 end;
+} CnkDiffuseStream42;
+typedef char CheckSize_CnkDiffuseStream42[(sizeof(CnkDiffuseStream42) == 684) ? 1 : -1];
+
+extern char hidden_base_2p_dz_hb_plant_alpha128_texture_name[21];
+extern NJS_TEXNAME hidden_base_2p_runtime_semantic_final_66860_67070_01_texture_names[1];
+extern NJS_TEXLIST hidden_base_2p_runtime_semantic_final_66860_67070_texture_list_01;
+extern Sint16 hidden_base_2p_runtime_semantic_final_66860_67070_01_model_polygons[128];
+extern CnkDiffuseStream36 hidden_base_2p_runtime_semantic_final_66860_67070_01_vertices;
+extern NJS_CNK_MODEL hidden_base_2p_runtime_semantic_final_66860_67070_01_model;
+extern NJS_CNK_OBJECT hidden_base_2p_runtime_semantic_final_66860_67070_object_01;
+extern NJS_TEXNAME hidden_base_2p_runtime_semantic_final_66860_67070_02_texture_names[1];
+extern NJS_TEXLIST hidden_base_2p_runtime_semantic_final_66860_67070_texture_list_02;
+extern Sint16 hidden_base_2p_runtime_semantic_final_66860_67070_02_model_polygons[146];
+extern CnkDiffuseStream42 hidden_base_2p_runtime_semantic_final_66860_67070_02_vertices;
+extern NJS_CNK_MODEL hidden_base_2p_runtime_semantic_final_66860_67070_02_model;
+extern NJS_CNK_OBJECT hidden_base_2p_runtime_semantic_final_66860_67070_object_02;
+extern NJS_CNK_OBJECT* ScaledVariantChunkObjects[2];
+extern NJS_TEXLIST* ScaledVariantChunkTextures[3];
+
+char hidden_base_2p_dz_hb_plant_alpha128_texture_name[21] __attribute__((aligned(4))) = "dz_hb_plant_alpha128";
+
+NJS_TEXNAME hidden_base_2p_runtime_semantic_final_66860_67070_01_texture_names[1] = { { hidden_base_2p_dz_hb_plant_alpha128_texture_name, 0x0u, 0x0u } };
+
+NJS_TEXLIST hidden_base_2p_runtime_semantic_final_66860_67070_texture_list_01 = { hidden_base_2p_runtime_semantic_final_66860_67070_01_texture_names, 1 };
+
+Sint16 hidden_base_2p_runtime_semantic_final_66860_67070_01_model_polygons[128] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_01_model_polygons
+};
+
+CnkDiffuseStream36 hidden_base_2p_runtime_semantic_final_66860_67070_01_vertices = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_01_vertices
+};
+
+NJS_CNK_MODEL hidden_base_2p_runtime_semantic_final_66860_67070_01_model = {
+#include "assets/stg48D/hidden_base_2p_runtime_semantic_final_66860_67070_01_model.inc"
+    hidden_base_2p_runtime_semantic_final_66860_67070_01_model_fields_0((Sint32*)&hidden_base_2p_runtime_semantic_final_66860_67070_01_vertices, hidden_base_2p_runtime_semantic_final_66860_67070_01_model_polygons)
+};
+
+NJS_CNK_OBJECT hidden_base_2p_runtime_semantic_final_66860_67070_object_01 = {
+#include "assets/stg48D/hidden_base_2p_runtime_semantic_final_66860_67070_object_01.inc"
+    hidden_base_2p_runtime_semantic_final_66860_67070_object_01_fields_0(&hidden_base_2p_runtime_semantic_final_66860_67070_01_model, NULL, NULL)
+};
+
+NJS_TEXNAME hidden_base_2p_runtime_semantic_final_66860_67070_02_texture_names[1] = { { hidden_base_2p_dz_hb_plant_alpha128_texture_name, 0x0u, 0x0u } };
+
+NJS_TEXLIST hidden_base_2p_runtime_semantic_final_66860_67070_texture_list_02 = { hidden_base_2p_runtime_semantic_final_66860_67070_02_texture_names, 1 };
+
+Sint16 hidden_base_2p_runtime_semantic_final_66860_67070_02_model_polygons[146] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_02_model_polygons
+};
+
+CnkDiffuseStream42 hidden_base_2p_runtime_semantic_final_66860_67070_02_vertices = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_02_vertices
+};
+
+NJS_CNK_MODEL hidden_base_2p_runtime_semantic_final_66860_67070_02_model = {
+#include "assets/stg48D/hidden_base_2p_runtime_semantic_final_66860_67070_02_model.inc"
+    hidden_base_2p_runtime_semantic_final_66860_67070_02_model_fields_0((Sint32*)&hidden_base_2p_runtime_semantic_final_66860_67070_02_vertices, hidden_base_2p_runtime_semantic_final_66860_67070_02_model_polygons)
+};
+
+NJS_CNK_OBJECT hidden_base_2p_runtime_semantic_final_66860_67070_object_02 = {
+#include "assets/stg48D/hidden_base_2p_runtime_semantic_final_66860_67070_object_02.inc"
+    hidden_base_2p_runtime_semantic_final_66860_67070_object_02_fields_0(&hidden_base_2p_runtime_semantic_final_66860_67070_02_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT* ScaledVariantChunkObjects[2] = { &hidden_base_2p_runtime_semantic_final_66860_67070_object_01, &hidden_base_2p_runtime_semantic_final_66860_67070_object_02 };
+
+NJS_TEXLIST* ScaledVariantChunkTextures[3] = { &hidden_base_2p_runtime_semantic_final_66860_67070_texture_list_01, &hidden_base_2p_runtime_semantic_final_66860_67070_texture_list_02, NULL };
+
+#undef GX_PRIMITIVE
+#undef GX_INDEX3
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njdraw.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_motion_01_node_1_position_keys[16];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_01[2];
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_02[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_02[2];
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_03[2];
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_04[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_03[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_04[16];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_05[16];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_06[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_07[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_08[12];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_09[16];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_10[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_11[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_12[16];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_13[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_14[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_15[16];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_16[16];
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_05[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_17[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_18[16];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_19[16];
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_06[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_20[2];
+extern NJS_MDATA2 hidden_base_2p_runtime_semantic_final_66860_67070_01_motion_tracks[33];
+extern NJS_MOTION hidden_base_2p_runtime_semantic_final_66860_67070_motion_01;
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_07[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_21[63];
+extern NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_08[2];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_22[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_23[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_24[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_25[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_26[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_27[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_28[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_29[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_30[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_31[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_32[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_33[63];
+extern NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_34[63];
+extern NJS_MDATA2 hidden_base_2p_runtime_semantic_final_66860_67070_02_motion_tracks[33];
+extern NJS_MOTION hidden_base_2p_runtime_semantic_final_66860_67070_motion_02;
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_motion_01_node_1_position_keys[16] = {
+ASSET_lbl_48_data_67070
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_01[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_01
+};
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_02[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_02
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_02[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_02
+};
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_03[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_03
+};
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_04[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_04
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_03[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_03
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_04[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_04
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_05[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_05
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_06[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_06
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_07[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_07
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_08[12] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_08
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_09[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_09
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_10[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_10
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_11[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_11
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_12[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_12
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_13[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_13
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_14[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_14
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_15[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_15
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_16[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_16
+};
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_05[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_05
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_17[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_17
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_18[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_18
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_19[16] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_19
+};
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_06[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_06
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_20[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_20
+};
+
+NJS_MDATA2 hidden_base_2p_runtime_semantic_final_66860_67070_01_motion_tracks[33] = {
+#include "assets/stg48D/hidden/base_2p_runtime_semantic_final_66860_67070_01_motion_tracks.inc"
+    base_2p_runtime_semantic_final_66860_67070_01_motion_tracks_fields_0(hidden_base_2p_runtime_semantic_final_66860_67070_motion_01_node_1_position_keys, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_01, hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_02, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_02, hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_03, hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_04, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_03, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_04, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_05, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_06, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_07, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_08, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_09, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_10, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_11, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_12, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_13, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_14, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_15, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_16, hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_05, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_17, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_18, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_19, hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_06, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_20),
+};
+
+NJS_MOTION hidden_base_2p_runtime_semantic_final_66860_67070_motion_01 = {
+#include "assets/stg48D/hidden_base_2p_runtime_semantic_final_66860_67070_motion_01.inc"
+    hidden_base_2p_runtime_semantic_final_66860_67070_motion_01_fields_0(hidden_base_2p_runtime_semantic_final_66860_67070_01_motion_tracks)
+};
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_07[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_07
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_21[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_21
+};
+
+NJS_MKEY_F hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_08[2] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_08
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_22[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_22
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_23[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_23
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_24[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_24
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_25[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_25
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_26[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_26
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_27[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_27
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_28[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_28
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_29[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_29
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_30[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_30
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_31[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_31
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_32[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_32
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_33[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_33
+};
+
+NJS_MKEY_A hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_34[63] = {
+ASSET_hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_34
+};
+
+NJS_MDATA2 hidden_base_2p_runtime_semantic_final_66860_67070_02_motion_tracks[33] = {
+#include "assets/stg48D/hidden/base_2p_runtime_semantic_final_66860_67070_02_motion_tracks.inc"
+    base_2p_runtime_semantic_final_66860_67070_02_motion_tracks_fields_0(hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_07, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_21, hidden_base_2p_runtime_semantic_final_66860_67070_vector_keys_08, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_22, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_23, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_24, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_25, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_26, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_27, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_28, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_29, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_30, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_31, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_32, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_33, hidden_base_2p_runtime_semantic_final_66860_67070_angle_keys_34),
+};
+
+NJS_MOTION hidden_base_2p_runtime_semantic_final_66860_67070_motion_02 = {
+#include "assets/stg48D/hidden_base_2p_runtime_semantic_final_66860_67070_motion_02.inc"
+    hidden_base_2p_runtime_semantic_final_66860_67070_motion_02_fields_0(hidden_base_2p_runtime_semantic_final_66860_67070_02_motion_tracks)
+};
+
+typedef char NJS_MOTIONSize[(sizeof(NJS_MOTION) == 12) ? 1 : -1];
+
+typedef char NJS_MDATA2Size[(sizeof(NJS_MDATA2) == 16) ? 1 : -1];
+
+#include <samt/sonic/player_resource_records.h>
+
+size_assert(playermot, 8);
+
+extern playermot HiddenBase2pPlayerMotionShutdownTable[3];
+
+playermot HiddenBase2pPlayerMotionShutdownTable[3] = {
+#include "assets/stg48D/HiddenBase2pPlayerMotionShutdownTable.inc"
+    { HiddenBase2pPlayerMotionShutdownTable_fields_0(&hidden_base_2p_runtime_semantic_final_66860_67070_motion_01) },
+    { HiddenBase2pPlayerMotionShutdownTable_fields_1(&hidden_base_2p_runtime_semantic_final_66860_67070_motion_02) },
+    { HiddenBase2pPlayerMotionShutdownTable_fields_2(NULL) },
+};
+
+/* Existing domain type from independent_upgrade_helpers_gc_local.h; no unrelated player declarations are needed by this DATA-only provider. */
+
+extern Float OuterRatio;
+extern char ExplosionName[26];
+extern Float FirstBurstTime;
+extern Float SecondBurstTime;
+extern Float BurstRise;
+extern Float SpeedFactor;
+extern Float BurstSize;
+extern Sint32 BurstCount;
+
+Float OuterRatio =
+ASSET_OuterRatio
+;
+
+char ExplosionName[26] ATTRIBUTE_ALIGN(4) = "EffectOpaqueExplosionExec";
+
+Float FirstBurstTime =
+ASSET_FirstBurstTime
+;
+
+Float SecondBurstTime =
+ASSET_SecondBurstTime
+;
+
+Float BurstRise =
+ASSET_BurstRise
+;
+
+Float SpeedFactor =
+ASSET_SpeedFactor
+;
+
+Float BurstSize =
+ASSET_BurstSize
+;
+
+Sint32 BurstCount =
+ASSET_BurstCount
+;

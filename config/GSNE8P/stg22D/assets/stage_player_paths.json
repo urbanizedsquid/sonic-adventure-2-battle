@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_stage_player_paths_route_points_1!.data:0xb98d8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_crazy_gadget_stage_player_paths_route_points_1"
+    },
+    {
+      "symbol": "crazy_gadget_stage_player_paths_route_points_2!.data:0xb99ec",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_crazy_gadget_stage_player_paths_route_points_2"
+    },
+    {
+      "symbol": "crazy_gadget_stage_player_paths_route_points_3!.data:0xb9b00",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_crazy_gadget_stage_player_paths_route_points_3"
+    },
+    {
+      "symbol": "crazy_gadget_stage_player_paths_route_points_4!.data:0xb9c14",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_crazy_gadget_stage_player_paths_route_points_4"
+    },
+    {
+      "symbol": "crazy_gadget_stage_player_paths_route_points_5!.data:0xb9d28",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_crazy_gadget_stage_player_paths_route_points_5"
+    },
+    {
+      "symbol": "crazy_gadget_stage_player_paths_route_points_6!.data:0xb9e3c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:21",
+      "name": "ASSET_crazy_gadget_stage_player_paths_route_points_6"
+    },
+    {
+      "symbol": "crazy_gadget_stage_player_paths_route_points_7!.data:0xb9ff0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:12",
+      "name": "ASSET_crazy_gadget_stage_player_paths_route_points_7"
+    }
+  ]
+}

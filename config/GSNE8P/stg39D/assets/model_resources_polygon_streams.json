@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "PumpkinHillModelBankMeshSet10Entry0DisplayList!.data:0x613e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_model_resources_display_list_copy_14"
+    },
+    {
+      "symbol": "shared_model_resources_polygon_list_10!.data:0x5fba4",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_shared_model_resources_polygon_list_10"
+    },
+    {
+      "symbol": "shared_model_resources_polygon_list_12!.data:0x601b8",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_shared_model_resources_polygon_list_12"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_10!.data:0x611fc",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_shared_model_resources_texcoords_10"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_10!.data:0x5fcf8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_model_resources_vertex_commands_10"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_11!.data:0x5ffdc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_model_resources_vertex_commands_11"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_12!.data:0x60364",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_shared_model_resources_vertex_commands_12"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_13!.data:0x60660",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_model_resources_vertex_commands_13"
+    }
+  ]
+}

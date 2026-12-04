@@ -1,0 +1,364 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_01!.data:0xb3240",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_01"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_01_polygon_indices!.data:0xb3254",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_01_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_01!.data:0xb3278",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_01"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_01!.data:0xb32a8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_01"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_02!.data:0xb3338",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_02"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_02_polygon_indices!.data:0xb334c",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_02!.data:0xb3374",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_final_rush_basic_model_bank_points_02"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_02!.data:0xb33bc",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_02"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_03!.data:0xb3464",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_03"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_03_polygon_indices!.data:0xb3478",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_03_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_03!.data:0xb34a4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_basic_model_bank_points_03"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_03!.data:0xb3504",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_03"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_04!.data:0xb35c4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_04"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_04_polygon_indices!.data:0xb35d8",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_04_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_04!.data:0xb3614",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_final_rush_basic_model_bank_points_04"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_04!.data:0xb36bc",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_04"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_05!.data:0xb37c4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_05"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_05_polygon_indices!.data:0xb37d8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_05_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_05!.data:0xb37fc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_05"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_05!.data:0xb382c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_05"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_06!.data:0xb38bc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_06"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_06_polygon_indices!.data:0xb38d0",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_06_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_06!.data:0xb3900",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_basic_model_bank_points_06"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_06!.data:0xb3960",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_06"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_07!.data:0xb3a20",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_07"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_07_polygon_indices!.data:0xb3a34",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_07_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_07!.data:0xb3a5c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_final_rush_basic_model_bank_points_07"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_07!.data:0xb3aa4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_07"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_08!.data:0xb3b4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_08"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_08_polygon_indices!.data:0xb3b60",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_08_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_08!.data:0xb3b84",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_08"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_08!.data:0xb3bb4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_08"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_09!.data:0xb3c44",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_09"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_09_polygon_indices!.data:0xb3c58",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_09_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_09!.data:0xb3c88",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_basic_model_bank_points_09"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_09!.data:0xb3ce8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_09"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_10!.data:0xb3da8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_10"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_10_polygon_indices!.data:0xb3dbc",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_10_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_10!.data:0xb3de0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_10"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_10!.data:0xb3e10",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_10"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_11!.data:0xb3ea0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_11"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_11_polygon_indices!.data:0xb3eb4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_11_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_11!.data:0xb3ed8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_11"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_11!.data:0xb3f08",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_11"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_12!.data:0xb3f98",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_12"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_12_polygon_indices!.data:0xb3fac",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_12_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_12!.data:0xb3fd0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_12"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_12!.data:0xb4000",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_12"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_13!.data:0xb4090",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_13"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_13_polygon_indices!.data:0xb40a4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_13_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_13!.data:0xb40c8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_13"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_13!.data:0xb40f8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_13"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_14!.data:0xb4188",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_14"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_14_polygon_indices!.data:0xb419c",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_14_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_14!.data:0xb41cc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_basic_model_bank_points_14"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_14!.data:0xb422c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_14"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_15!.data:0xb42ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_15"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_15_polygon_indices!.data:0xb4300",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_15_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_15!.data:0xb433c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_final_rush_basic_model_bank_points_15"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_15!.data:0xb43e4",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_15"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_16!.data:0xb44ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_16"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_16_polygon_indices!.data:0xb4500",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_16_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_16!.data:0xb4528",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_final_rush_basic_model_bank_points_16"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_16!.data:0xb4570",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_16"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_17!.data:0xb4618",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_17"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_17_polygon_indices!.data:0xb462c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_17_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_17!.data:0xb4650",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_17"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_17!.data:0xb4680",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_17"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_ninja_materials_18!.data:0xb4710",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_basic_model_bank_ninja_materials_18"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_mesh_sets_18_polygon_indices!.data:0xb4724",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_final_rush_basic_model_bank_mesh_sets_18_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_points_18!.data:0xb4748",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_final_rush_basic_model_bank_points_18"
+    },
+    {
+      "symbol": "final_rush_basic_model_bank_vectors_18!.data:0xb4778",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_final_rush_basic_model_bank_vectors_18"
+    }
+  ]
+}

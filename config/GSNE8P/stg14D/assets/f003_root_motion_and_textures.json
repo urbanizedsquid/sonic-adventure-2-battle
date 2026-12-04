@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_f003_root_motion_and_textures_motion_1_node_1_rotation_keys!.data:0x114e38",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_f003_root_motion_and_textures_motion_1_node_1_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_f003_root_motion_and_textures_motion_1_node_6_position_keys!.data:0x114e68",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_radical_highway_f003_root_motion_and_textures_motion_1_node_6_position_keys"
+    },
+    {
+      "symbol": "radical_highway_f003_root_motion_and_textures_motion_2_node_4_position_keys!.data:0x114f14",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_radical_highway_f003_root_motion_and_textures_motion_2_node_4_position_keys"
+    },
+    {
+      "symbol": "radical_highway_f003_root_motion_and_textures_motion_2_node_5_position_keys!.data:0x114f64",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_radical_highway_f003_root_motion_and_textures_motion_2_node_5_position_keys"
+    }
+  ]
+}

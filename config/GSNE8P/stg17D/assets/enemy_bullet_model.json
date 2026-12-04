@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_enemy_bullet_model_chunk_model_polygon_list!.data:0xce5f8",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_mission_street_enemy_bullet_model_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "mission_street_enemy_bullet_model_vertex_list!.data:0xce74c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_mission_street_enemy_bullet_model_vertex_list"
+    }
+  ]
+}

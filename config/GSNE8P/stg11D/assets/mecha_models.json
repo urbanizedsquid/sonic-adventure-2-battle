@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "shared_mecha_models_components!.data:0x5103c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_mecha_models_components"
+    },
+    {
+      "symbol": "shared_mecha_models_mesh_sets_2_mesh_entry_00_display_list!.data:0x51100",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_mecha_models_display_list_copy_6"
+    },
+    {
+      "symbol": "shared_mecha_models_ginja_materials_1!.data:0x50d84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_mecha_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_mecha_models_ginja_materials_2!.data:0x50dd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_mecha_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_mecha_models_ginja_materials_3!.data:0x50ddc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_mecha_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_mecha_models_ginja_materials_4!.data:0x50de4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_mecha_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_mecha_models_points_2!.data:0x5100c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_mecha_models_points_2"
+    },
+    {
+      "symbol": "shared_mecha_models_texcoords_2!.data:0x5104c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_mecha_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_mecha_models_mesh_sets_1_mesh_entry_00_display_list!.data:0x50e00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_mecha_models_display_list_copy_1"
+    },
+    {
+      "symbol": "shared_mecha_models_mesh_sets_1_mesh_entry_01_display_list!.data:0x50e40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_mecha_models_display_list_copy_2"
+    },
+    {
+      "symbol": "shared_mecha_models_mesh_sets_1_mesh_entry_02_display_list!.data:0x50e60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_mecha_models_display_list_copy_3"
+    },
+    {
+      "symbol": "shared_mecha_models_mesh_sets_1_mesh_entry_03_display_list!.data:0x50ea0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_mecha_models_display_list_copy_4"
+    },
+    {
+      "symbol": "shared_mecha_models_mesh_sets_1_mesh_entry_04_display_list!.data:0x50ee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_mecha_models_display_list_copy_5"
+    },
+    {
+      "symbol": "shared_mecha_models_texcoords_1!.data:0x50c64",
+      "format": "asset:NJS_TEX:56",
+      "name": "ASSET_shared_mecha_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_mecha_models_points_1!.data:0x508a4",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_shared_mecha_models_points_1"
+    },
+    {
+      "symbol": "shared_mecha_models_vectors!.data:0x50a84",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_shared_mecha_models_vectors"
+    }
+  ]
+}

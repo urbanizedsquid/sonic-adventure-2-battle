@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_clockwise_motions!.data:0x648",
+      "format": "asset:s32:20",
+      "name": "ASSET_egg_golem_clockwise_motions"
+    },
+    {
+      "symbol": "egg_golem_counterclockwise_motions!.data:0x698",
+      "format": "asset:s32:20",
+      "name": "ASSET_egg_golem_counterclockwise_motions"
+    },
+    {
+      "symbol": "egg_golem_hero_paired_attack_settings_signed_words_1!.data:0x6e8",
+      "format": "asset:s32:12",
+      "name": "ASSET_egg_golem_hero_paired_attack_settings_signed_words_1"
+    },
+    {
+      "symbol": "egg_golem_hero_paired_attack_settings_signed_words_2!.data:0x718",
+      "format": "asset:s32:12",
+      "name": "ASSET_egg_golem_hero_paired_attack_settings_signed_words_2"
+    },
+    {
+      "symbol": "egg_golem_special_motions!.data:0x748",
+      "format": "asset:s32:16",
+      "name": "ASSET_egg_golem_special_motions"
+    }
+  ]
+}

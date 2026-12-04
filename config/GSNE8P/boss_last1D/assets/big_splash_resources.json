@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "BigSplashFadeMultiplier!.data:0xacad8",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFadeMultiplier"
+    },
+    {
+      "symbol": "BigSplashFirstFrameOpacity!.data:0xacae0",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFirstFrameOpacity"
+    },
+    {
+      "symbol": "BigSplashFrameStep!.data:0xacad0",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFrameStep"
+    },
+    {
+      "symbol": "BigSplashHeightScale!.data:0xacacc",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashHeightScale"
+    },
+    {
+      "symbol": "BigSplashInitialOpacity!.data:0xacad4",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashInitialOpacity"
+    },
+    {
+      "symbol": "BigSplashOpacityStep!.data:0xacadc",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashOpacityStep"
+    },
+    {
+      "symbol": "BigSplashPolygonMaterial!.data:0xabda8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_BigSplashPolygonMaterial"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_01!.data:0xac0fc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_01"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_02!.data:0xac21c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_02"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_03!.data:0xac33c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_03"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_04!.data:0xac45c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_04"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_05!.data:0xac57c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_05"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_06!.data:0xac69c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_06"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_07!.data:0xac7bc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_07"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vectors_08!.data:0xac8dc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_boss_last1_big_splash_vectors_08"
+    },
+    {
+      "symbol": "boss_last1_big_splash_vertices!.data:0xabe60",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_boss_last1_big_splash_vertices"
+    }
+  ]
+}

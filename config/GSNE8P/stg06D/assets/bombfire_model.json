@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bombfire_model_signed_halfwords_2!.data:0x67db8",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_shared_bombfire_model_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_bombfire_model_chunk_models_vertices!.data:0x67ea0",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_lbl_2_data_13E18"
+    }
+  ]
+}

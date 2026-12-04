@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_2p_rotating_platform_chunk_model_01_polygon_commands!.data:0x515b0",
+      "format": "asset:Sint16:897",
+      "name": "ASSET_lbl_39_data_515B0"
+    },
+    {
+      "symbol": "mission_2p_vertex_models_vertices!.data:0x51cb4",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_mission_2p_vertex_models_vertices"
+    }
+  ]
+}

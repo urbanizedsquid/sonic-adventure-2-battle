@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_sandglass_player_sensor_exec_spd_y!.rodata:0x40c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_rodata_40C"
+    },
+    {
+      "symbol": "pyramid_cave_sandglass_interval_to_countdown_scale!.rodata:0x440",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_rodata_440"
+    }
+  ]
+}

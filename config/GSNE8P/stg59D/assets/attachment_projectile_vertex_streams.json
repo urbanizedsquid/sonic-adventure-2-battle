@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_enemy_bullet_core_chunk_model_polygon_commands!.data:0xf9064",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_59_data_F9064"
+    },
+    {
+      "symbol": "death_chamber_2p_enemy_texture_and_chunk_models_vertices!.data:0xf910c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_death_chamber_2p_enemy_texture_and_chunk_models_vertices"
+    }
+  ]
+}

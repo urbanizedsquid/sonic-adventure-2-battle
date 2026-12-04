@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_path_bomber_motion_vector_keys_01!.data:0xdd944",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_meteor_herd_path_bomber_motion_vector_keys_01"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_motion_vector_keys_02!.data:0xdd994",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_meteor_herd_path_bomber_motion_vector_keys_02"
+    }
+  ]
+}

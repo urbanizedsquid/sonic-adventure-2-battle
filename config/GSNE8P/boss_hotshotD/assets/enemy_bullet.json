@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "BulletGCCollision!.data:0x6045c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_BulletGCCollision"
+    },
+    {
+      "symbol": "hot_shot_enemy_bullet_signed_halfwords!.data:0x60338",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_hot_shot_enemy_bullet_signed_halfwords"
+    },
+    {
+      "symbol": "hot_shot_enemy_bullet_vertex_list!.data:0x60388",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_hot_shot_enemy_bullet_vertex_list"
+    }
+  ]
+}

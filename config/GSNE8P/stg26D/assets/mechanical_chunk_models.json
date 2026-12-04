@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_mechanical_chunk_models_chunk_model_1_polygons!.data:0x5a800",
+      "format": "asset:Sint16:662",
+      "name": "ASSET_egg_quarters_mechanical_chunk_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_chunk_models_chunk_model_1_vertices!.data:0x5ad2c",
+      "format": "asset:CnkDiffuseStream140",
+      "name": "ASSET_egg_quarters_mechanical_chunk_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_chunk_models_chunk_model_2_polygons!.data:0x5b63c",
+      "format": "asset:Sint16:478",
+      "name": "ASSET_egg_quarters_mechanical_chunk_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "egg_quarters_mechanical_chunk_models_chunk_model_2_vertices!.data:0x5b9f8",
+      "format": "asset:CnkDiffuseStream104",
+      "name": "ASSET_egg_quarters_mechanical_chunk_models_chunk_model_2_vertices"
+    }
+  ]
+}

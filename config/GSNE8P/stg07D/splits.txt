@@ -1,0 +1,808 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000F48 end:0x00000F58 align:8
+
+
+
+STAGE/stg07_coalmine/spring_player_platform.c:
+	.text       start:0x00044D50 end:0x00046298
+	.rodata     start:0x00001468 end:0x000014C8
+	.data       start:0x0008EF00 end:0x00090BEC align:32
+	.bss        start:0x00000F90 end:0x00000F94 align:8
+
+
+
+
+
+
+stg07D/assets/stage_entry_state.c:
+	.bss        start:0x00000008 end:0x00000434 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg07D/assets/movable_switch_models.c:
+	.data       start:0x000814A0 end:0x00084420 align:32
+
+stg07D/assets/sikake_12_13_16_models.c:
+	.data start:0x00086780 end:0x000899B8 align:32
+
+
+stg07D/assets/path_enemy_textures_and_polygons.c:
+	.data       start:0x000943D0 end:0x0009D080 align:8
+
+
+
+STAGE/stg07_aquatic_mine/kumi_enemy.c:
+	.data       start:0x000A0E28 end:0x000A9234 align:8
+	.text       start:0x0004E3C8 end:0x00050910
+	.rodata     start:0x00001858 end:0x000018F4
+	.bss        start:0x00002FD8 end:0x00002FEC align:8
+
+
+
+
+
+stg07D/assets/miu_loco005_models.c:
+	.data       start:0x00027080 end:0x00029108 align:32
+
+stg07D/assets/rotating_fixture_assets.c:
+	.data       start:0x0002A2A0 end:0x00034E70 align:32
+
+
+
+stg07D/assets/sikake_texture_mesh.c:
+	.data       start:0x0007D7C0 end:0x00081448 align:32
+
+stg07D/assets/spring_collision_and_models.c:
+	.data start:0x0008AE60 end:0x0008DEA8 align:32
+
+stg07D/assets/ginja_geometry.c:
+	.data       start:0x0001C8E0 end:0x00022128 align:32
+
+stg07D/assets/scenery_textures_and_vertex_attributes.c:
+	.data start:0x00000060 end:0x00000398 align:32
+
+STAGE/stg07_coalmine/models/main_land_archive.c:
+	.data       start:0x000003A0 end:0x0001BFE4 align:32
+
+
+
+stg07D/assets/omochao_models.c:
+	.data start:0x00074C00 end:0x00079890 align:32
+
+stg07D/assets/chao_key_models.c:
+	.data start:0x0004C338 end:0x0004CB38 align:8
+
+stg07D/assets/chao_key_runtime_controls.c:
+	.data       start:0x0004CB38 end:0x0004CB88 align:8
+
+stg07D/assets/chao_pipe_models.c:
+	.data start:0x0004CB88 end:0x0004D660 align:8
+
+stg07D/assets/sikake_38_39_models.c:
+	.data       start:0x0004D6C0 end:0x0004DE50 align:32
+
+stg07D/assets/sikake_20_21_models.c:
+	.data start:0x0004DE60 end:0x0004EAA0 align:32
+
+stg07D/assets/iron_container_runtime_resources.c:
+	.data start:0x0004EAA0 end:0x0004EB48 align:8
+
+stg07D/assets/placement_target_models.c:
+	.data       start:0x0004FB38 end:0x00050BE8 align:8
+
+STAGE/stg07_coalmine/timed_score_trigger.c:
+	.data       start:0x0005EF88 end:0x00074BEF align:8
+	.text       start:0x0002E17C end:0x000305CC
+	.rodata     start:0x00000E48 end:0x00000EB8
+	.bss        start:0x00000F40 end:0x00000F48 align:8
+
+
+
+
+STAGE/stg07_aquatic_mine/mizugomi.c:
+	.text       start:0x00000000 end:0x00000884
+	.rodata     start:0x00000000 end:0x00000028
+	.data start:0x00000000 end:0x00000058 align:8
+
+stg07D/assets/ninja_texture_models.c:
+	.data start:0x00036300 end:0x00038D2C align:8
+
+
+
+STAGE/stg07_coalmine/reward_object.c:
+	.text       start:0x0000088C end:0x00000B94
+	.rodata     start:0x00000028 end:0x00000048
+	.data start:0x0001C000 end:0x0001C8E0 align:32
+
+
+STAGE/stg07_coalmine/nocolskull.c:
+	.text       start:0x0000106C end:0x000010C8
+
+STAGE/stg07_coalmine/cmdoor.c:
+	.text       start:0x000010C8 end:0x000011E8
+
+
+
+STAGE/stg07_coalmine/sign.c:
+	.text       start:0x000011E8 end:0x00001638
+	.rodata     start:0x00000050 end:0x00000088
+	.data       start:0x00022140 end:0x00022F18 align:32
+
+
+
+common/stage_particle_emitter.c:
+	.text       start:0x00001638 end:0x0000222C
+	.rodata     start:0x00000088 end:0x000000C0
+
+STAGE/stg07_aquatic_mine/miinfo.c:
+	.text       start:0x0000222C end:0x00002570
+	.text       start:0x00002570 end:0x00002680
+	.rodata     start:0x000000C0 end:0x000000D0
+
+
+STAGE/stg07_coalmine/rotating_prop.c:
+	.text       start:0x00002680 end:0x00002AF4
+	.rodata     start:0x000000D0 end:0x000000E0
+	.data       start:0x00026128 end:0x000261BC align:8
+
+STAGE/stg07_aquatic_mine/milump.c:
+	.text       start:0x00002AF4 end:0x00002DE0
+	.rodata     start:0x000000E0 end:0x000000F0
+	.data start:0x000261C0 end:0x00027064 align:32
+
+STAGE/stg07/mitruck.c:
+	.text       start:0x00002DE0 end:0x0000344C
+	.rodata     start:0x000000F0 end:0x00000130
+
+STAGE/stg07_aquatic_mine/o_mizukusa.c:
+	.text       start:0x0000344C end:0x000036BC
+	.rodata     start:0x00000130 end:0x00000150
+	.data       start:0x00029108 end:0x0002A294 align:8
+
+
+common/rotating_fixture.c:
+	.text       start:0x00003DF0 end:0x00004958
+	.rodata     start:0x00000160 end:0x0000018C
+
+STAGE/stg07_coalmine/mimocl.c:
+	.text       start:0x00004958 end:0x00004D8C
+	.rodata     start:0x00000190 end:0x000001B8
+	.data       start:0x00034E80 end:0x000362FF align:32
+
+
+
+
+STAGE/stg07_coalmine/mobile_land_surface.c:
+	.text       start:0x00004D8C end:0x00005100
+	.rodata     start:0x000001B8 end:0x000001C8
+
+STAGE/stg07/surface.c:
+	.text       start:0x00005100 end:0x0000522C
+	.text       start:0x0000522C end:0x000052A0
+	.text       start:0x000052A0 end:0x00006784
+	.bss        start:0x00000000 end:0x00000008 align:8
+	.rodata     start:0x000001C8 end:0x000001F8
+
+
+
+
+STAGE/stg07_aquatic_mine/elastic_platform/elastic_platform.c:
+	.text       start:0x00006784 end:0x0000742C
+	.rodata     start:0x000001F8 end:0x00000230
+
+
+
+STAGE/stg07_coalmine/bg_ambient_sound.c:
+	.text       start:0x00007C68 end:0x00007E6C
+	.rodata     start:0x00000290 end:0x00000298 align:8
+
+common/stage_fog_selector.c:
+	.text       start:0x00007E6C end:0x00007FA8
+	.rodata     start:0x00000298 end:0x000002A0
+
+STAGE/stg07_coalmine/task_light.c:
+	.text       start:0x00007FA8 end:0x000091C8
+	.rodata     start:0x000002A0 end:0x000002C8
+	.bss        start:0x00000438 end:0x0000043C align:8
+
+
+
+STAGE/stg07_coalmine/contact_capture_trail.c:
+	.text       start:0x00009548 end:0x0000D9FC
+	.rodata     start:0x000002C8 end:0x000003CC
+	.data       start:0x00046038 end:0x00046090
+
+stg07D/assets/wood_container_registry.c:
+	.bss        start:0x00000440 end:0x00000848 align:8
+
+STAGE/stg07_coalmine/region_query.c:
+	.text       start:0x0000D9FC end:0x0000DB28
+	.rodata     start:0x000003D0 end:0x000003DC
+	.bss        start:0x00000848 end:0x0000084C align:8
+
+common/stage_particle_advance.c:
+	.text       start:0x0000DB28 end:0x0000DBF8
+
+STAGE/stg07_aquatic_mine/big_splash.c:
+	.text       start:0x0000DBF8 end:0x0000E658
+	.rodata     start:0x000003E0 end:0x00000468
+	.bss        start:0x00000858 end:0x0000085C align:8
+	.data       start:0x00046090 end:0x00046EA9 align:8
+
+common/blended_radius_chunk.c:
+	.text       start:0x0000E658 end:0x0000E720
+	.rodata     start:0x00000468 end:0x0000046C
+
+STAGE/stg07_coalmine/ef_crash3d.c:
+	.text       start:0x0000E720 end:0x0001065C
+	.rodata     start:0x00000470 end:0x000004D4
+	.bss        start:0x00000860 end:0x00000868 align:8
+
+common/falling_particle.c:
+	.text       start:0x0001065C end:0x000108B8
+	.rodata     start:0x000004D8 end:0x00000500
+
+STAGE/stg07_coalmine/flash_effect.c:
+	.text       start:0x000108B8 end:0x00010E2C
+	.rodata     start:0x00000500 end:0x00000538
+	.data       start:0x00047548 end:0x00047554 align:8
+
+STAGE/stg07_aquatic_mine/item_icons.c:
+	.text       start:0x00010E2C end:0x000118A0
+	.rodata     start:0x00000538 end:0x00000580
+	.data start:0x00047558 end:0x00047798 align:8
+
+STAGE/stg07_coalmine/spark_particle.c:
+	.text       start:0x000118A0 end:0x00011BAC
+	.rodata     start:0x00000580 end:0x000005A8
+	.data       start:0x000477F0 end:0x00047868 align:8
+
+STAGE/stg07_coalmine/stage_fog.c:
+	.text       start:0x00011BAC end:0x000122FC
+	.rodata     start:0x000005A8 end:0x000005D0
+	.bss        start:0x00000868 end:0x00000880 align:8
+
+
+STAGE/stg07_coalmine/ring_seed_effect.c:
+	.text       start:0x000122FC end:0x000129A4
+	.rodata     start:0x000005D0 end:0x000005EC
+	.data start:0x00047868 end:0x00047880 align:8
+	.bss        start:0x00000880 end:0x00000888 align:8
+
+
+
+STAGE/stg07_coalmine/dust_particles.c:
+	.text       start:0x000129A4 end:0x00013474
+	.text       start:0x00013474 end:0x000138DC
+	.rodata     start:0x000005F0 end:0x00000668
+	.data       start:0x00047880 end:0x00047940 align:8
+
+
+STAGE/stg07_coalmine/collision_volume.c:
+	.text       start:0x000138DC end:0x00013C80
+	.rodata     start:0x00000668 end:0x00000670
+	.data       start:0x00047940 end:0x00047A30
+
+common/sine_particle.c:
+	.text       start:0x00013C80 end:0x000142E8
+	.rodata     start:0x00000670 end:0x000006A4
+
+common/drift_particle.c:
+	.text       start:0x000142E8 end:0x00014AB8
+	.rodata     start:0x000006A8 end:0x000006E4
+
+STAGE/stg07_coalmine/snow_particle.c:
+	.text       start:0x00014AB8 end:0x000154D0
+	.rodata     start:0x000006E8 end:0x00000728
+	.data       start:0x00047A30 end:0x00047DF8 align:8
+
+STAGE/stg07/splash_effect.c:
+	.text       start:0x000154D0 end:0x00016310
+	.rodata     start:0x00000728 end:0x00000788
+	.data       start:0x00047DF8 end:0x00047F94 align:8
+
+
+STAGE/stg07_coalmine/six_point_particle.c:
+	.text       start:0x00016310 end:0x00016B18
+	.rodata     start:0x00000788 end:0x000007AC
+	.data       start:0x00047F98 end:0x00047FD0 align:8
+	.bss        start:0x00000888 end:0x00000894 align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00016B18 end:0x00016CD4
+	.rodata     start:0x000007B0 end:0x000007D8
+
+common/expanding_effect.c:
+	.text       start:0x00016CD4 end:0x00016FD0
+	.rodata     start:0x000007D8 end:0x000007F8
+
+STAGE/stg07_aquatic_mine/wphole.c:
+	.text       start:0x00016FD0 end:0x00018010
+	.text       start:0x00018010 end:0x00018350
+	.rodata     start:0x000007F8 end:0x00000848
+	.data       start:0x00048068 end:0x000487C5 align:8
+
+
+
+stg07D/triple_spring.c:
+	.text       start:0x00018350 end:0x000187EC
+	.rodata     start:0x00000848 end:0x00000864
+
+STAGE/stg07_aquatic_mine/dash_pad.c:
+	.text       start:0x000187EC end:0x00018C74
+	.rodata     start:0x00000868 end:0x00000884
+	.bss        start:0x00000898 end:0x0000089C align:8
+
+STAGE/stg07_coalmine/mobile_land_repeat.c:
+	.text       start:0x00018C74 end:0x00019294
+	.rodata     start:0x00000888 end:0x000008A4
+	.data start:0x0004A110 end:0x0004AE48 align:8
+
+
+
+STAGE/stg07_aquatic_mine/bubble_effects.c:
+	.text       start:0x00019294 end:0x0001AF28
+	.rodata     start:0x000008A8 end:0x00000958
+	.data start:0x0004AE48 end:0x0004AF84 align:8
+
+
+STAGE/stg07_aquatic_mine/bunchin/bunchin.c:
+	.text       start:0x0001AF28 end:0x0001B024
+	.text       start:0x0001B024 end:0x0001C480
+	.rodata     start:0x00000958 end:0x0000099C
+	.bss        start:0x000008A8 end:0x000008AC align:8
+	.data start:0x0004AFA0 end:0x0004C338 align:32
+
+STAGE/stg07_coalmine/chao_key.c:
+	.text       start:0x0001C480 end:0x0001CF40
+	.rodata     start:0x000009A0 end:0x000009EC
+	.bss        start:0x000008B0 end:0x000008B4 align:8
+
+STAGE/stg07_aquatic_mine/o_chaopipe.c:
+	.text       start:0x0001CF40 end:0x0001D2F4
+	.rodata     start:0x000009F0 end:0x00000A10
+	.data start:0x0004D660 end:0x0004D6A4 align:8
+
+STAGE/stg07_coalmine/chao_key_box.c:
+	.text       start:0x0001D2F4 end:0x0001DC64
+	.rodata     start:0x00000A10 end:0x00000A58
+	.bss        start:0x000008B8 end:0x000008BC align:8
+
+STAGE/stg07_coalmine/iron_container.c:
+	.text       start:0x0001DC64 end:0x0001E87C
+	.rodata     start:0x00000A58 end:0x00000AA0
+	.bss        start:0x000008C0 end:0x000008C4 align:8
+
+STAGE/stg07_coalmine/wood_container.c:
+	.text       start:0x0001E87C end:0x0001F6C0
+	.rodata     start:0x00000AA0 end:0x00000AF4
+	.bss        start:0x000008C8 end:0x000008CC align:8
+	.data start:0x0004EB60 end:0x0004FB38 align:32
+
+common/ring_placement.c:
+	.text       start:0x0001F6C0 end:0x00020010
+	.rodata     start:0x00000AF8 end:0x00000B0C
+
+STAGE/stg07_aquatic_mine/placement_target.c:
+	.text       start:0x00020010 end:0x00020A34
+	.rodata     start:0x00000B10 end:0x00000B30
+	.bss        start:0x000008D0 end:0x00000F18 align:8
+
+
+
+
+STAGE/stg07_coalmine/particle_emitter.c:
+	.text       start:0x00020A34 end:0x00021408
+	.rodata     start:0x00000B30 end:0x00000B60
+	.data       start:0x00050BE8 end:0x00050C64
+
+STAGE/stg07_aquatic_mine/emerald_paths.c:
+	.text       start:0x00021408 end:0x0002457C
+	.rodata     start:0x00000B60 end:0x00000BC0
+	.bss        start:0x00000F18 end:0x00000F1C align:8
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x0002457C end:0x000247DC
+	.rodata     start:0x00000BC0 end:0x00000BC8
+
+
+STAGE/stg07_coalmine/goal_ring.c:
+	.text       start:0x000247DC end:0x00025AF8
+	.rodata     start:0x00000BC8 end:0x00000C20
+	.bss        start:0x00000F20 end:0x00000F24 align:8
+
+
+OBJECT/hint_box_with_message_cache_and_state/hint_box.c:
+	.text       start:0x00025AF8 end:0x00025BC0
+	.text       start:0x00025BC0 end:0x000265E0
+	.rodata     start:0x00000C20 end:0x00000C4C
+	.bss        start:0x00000F28 end:0x00000F2C align:8
+
+
+STAGE/stg07_coalmine/rotating_platform.c:
+	.text       start:0x000265E0 end:0x0002714C
+	.rodata     start:0x00000C50 end:0x00000C78
+	.data       start:0x00058250 end:0x00059C9C align:8
+	.bss        start:0x00000F30 end:0x00000F34 align:8
+
+STAGE/stg07_aquatic_mine/ground_item_controller.c:
+	.text       start:0x0002714C end:0x000282F4
+	.rodata     start:0x00000C78 end:0x00000CB0
+	.bss        start:0x00000F38 end:0x00000F3C align:8
+	.data start:0x0005AB30 end:0x0005AC60 align:8
+
+
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x000282F4 end:0x00028E70
+	.text       start:0x00028E70 end:0x00028F9C
+	.data       start:0x0005B6F0 end:0x0005B718
+	.rodata     start:0x00000CB0 end:0x00000CEC
+
+
+STAGE/stg07_coalmine/floating_reward_with_grants.c:
+	.text       start:0x00028F9C end:0x00029C6C
+	.data       start:0x0005B718 end:0x0005C070
+	.rodata     start:0x00000CF0 end:0x00000D34
+
+
+
+
+STAGE/stg07_aquatic_mine/o_kdasiba.c:
+	.text       start:0x00029C6C end:0x0002A620
+	.rodata     start:0x00000D38 end:0x00000D84
+	.data start:0x0005C080 end:0x0005CA3C align:32
+
+common/triggered_solid_motion.c:
+	.text       start:0x0002A620 end:0x0002B03C
+	.rodata     start:0x00000D88 end:0x00000DBC
+
+STAGE/stg07_coalmine/conditional_item.c:
+	.text       start:0x0002B03C end:0x0002B254
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002B254 end:0x0002C1C8
+	.rodata     start:0x00000DC0 end:0x00000DF0
+
+common/conditional_spring.c:
+	.text       start:0x0002C1C8 end:0x0002C4FC
+
+common/activation_field.c:
+	.text       start:0x0002C4FC end:0x0002D718
+	.rodata     start:0x00000DF0 end:0x00000E18
+
+STAGE/stg07_aquatic_mine/stage_interaction.c:
+	.text       start:0x0002D718 end:0x0002E17C
+	.rodata     start:0x00000E18 end:0x00000E48
+	.data       start:0x0005D160 end:0x0005EF88 align:32
+
+
+
+STAGE/stg07_coalmine/stage_dialog_bank.c:
+	.text       start:0x000305CC end:0x0003062C
+	.text       start:0x0003062C end:0x000307A4
+
+STAGE/stg07_coalmine/omochao_fallback_dialogue.c:
+	.text       start:0x000307A4 end:0x00034BB0
+	.rodata     start:0x00000EB8 end:0x00000F9C
+	.data       start:0x00079890 end:0x00079A84 align:8
+
+STAGE/stg07_coalmine/fragment_collapse.c:
+	.text       start:0x00034BB0 end:0x0003567C
+	.rodata     start:0x00000FA0 end:0x00000FE8
+	.bss        start:0x00000F58 end:0x00000F60 align:8
+	.data       start:0x00079AA0 end:0x0007BF40 align:32
+
+
+
+
+
+
+
+
+OBJECT/o_ring.c:
+	.text       start:0x000356D8 end:0x000380A4
+	.rodata     start:0x00000FE8 end:0x00001088
+	.data       start:0x0007BF40 end:0x0007D7C0
+	.bss        start:0x00000F60 end:0x00000F70
+
+
+common/range_task_idle.c:
+	.text       start:0x000380A4 end:0x000380CC
+
+common/launcher_presets/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x000380CC end:0x00039D30
+	.rodata     start:0x00001088 end:0x00001120
+	.data       start:0x00081448 end:0x0008148C
+
+common/switch_movable.c:
+	.text       start:0x00039D30 end:0x0003B7D4
+	.rodata     start:0x00001120 end:0x000011B0
+
+STAGE/stg07_coalmine/savepoint.c:
+	.text       start:0x0003B9E0 end:0x0003CA70
+	.rodata     start:0x000011B0 end:0x000011E4
+	.data       start:0x00084420 end:0x0008677C align:8
+	.bss        start:0x00000F70 end:0x00000F74 align:8
+
+STAGE/stg07_coalmine/proximity_reward.c:
+	.text       start:0x0003E704 end:0x0003F014
+	.rodata     start:0x00001238 end:0x00001264
+
+
+STAGE/stg07_coalmine/proximity_reward_grants/proximity_reward.c:
+	.text       start:0x0003F014 end:0x0003F100
+
+common/oscillating_spring.c:
+	.text       start:0x0003F100 end:0x0003FF30
+	.rodata     start:0x00001268 end:0x000012C4
+
+common/qfabsf.c:
+	.text       start:0x0003FF30 end:0x0003FF50
+
+common/movable_object_active/movable_object.c:
+	.text       start:0x0003FF50 end:0x00040730
+	.rodata     start:0x000012C8 end:0x000012FC
+
+OBJECT/o_spring.c:
+	.text       start:0x00040730 end:0x00041854
+	.rodata     start:0x00001300 end:0x0000135C
+	.bss        start:0x00000F88 end:0x00000F8C
+
+STAGE/stg07/smoke_effect.c:
+	.text       start:0x00041854 end:0x000434FC
+	.rodata     start:0x00001360 end:0x000013DC
+
+
+
+
+STAGE/stg07_coalmine/bouncing_switch.c:
+	.text       start:0x000434FC end:0x00043574
+	.text       start:0x00043574 end:0x00044D50
+	.rodata     start:0x000013E0 end:0x00001464
+
+
+
+STAGE/stg07_coalmine/player_reward_trigger.c:
+	.text       start:0x00046298 end:0x0004654C
+	.text       start:0x0004654C end:0x00046550
+	.rodata     start:0x000014C8 end:0x000014D0
+
+
+
+common/streak.c:
+	.text       start:0x000466B0 end:0x00046C64
+	.rodata     start:0x000014D8 end:0x00001500
+
+
+STAGE/coal_mine/enemy_bomb/enemy_bomb.c:
+	.text       start:0x00046C64 end:0x000486E0
+	.rodata     start:0x00001500 end:0x00001594
+	.bss        start:0x00000F98 end:0x00000F9C align:8
+	.data       start:0x00091158 end:0x00092480 align:8
+
+
+
+
+STAGE/stg07_coalmine/shrinking_sprite_with_texture_task.c:
+	.text       start:0x000486E0 end:0x00048C50
+	.rodata     start:0x00001598 end:0x000015D8
+	.bss        start:0x00000FA0 end:0x00000FA4 align:8
+
+STAGE/shared/enemy_bullet_cache/enemy_bullet_with_cache.c:
+	.text       start:0x00048C50 end:0x000499B8
+	.rodata     start:0x000015D8 end:0x00001620
+	.bss        start:0x00000FA8 end:0x00000FAC align:8
+
+
+STAGE/coal_mine/enemy_light.c:
+	.text       start:0x000499B8 end:0x00049FC8
+	.rodata     start:0x00001620 end:0x000016B4
+	.bss        start:0x00000FB0 end:0x00002FBC align:8
+	.text       start:0x00049FC8 end:0x0004A124
+
+STAGE/stg07_aquatic_mine/timed_burst.c:
+	.text       start:0x0004A124 end:0x0004B568
+	.rodata     start:0x000016B8 end:0x00001774
+	.data       start:0x00092480 end:0x000943D0 align:8
+	.text       start:0x0004B568 end:0x0004B694
+	.bss        start:0x00002FC0 end:0x00002FC4 align:8
+
+
+stg07D/assets/pressure_switch_and_collision.c:
+	.data start:0x0008EE50 end:0x0008EF00 align:8
+
+
+STAGE/coal_mine/path_enemy/path_enemy.c:
+	.text       start:0x0004B694 end:0x0004D5AC
+	.rodata     start:0x00001778 end:0x0000180C
+	.data       start:0x0009D080 end:0x0009EF20 align:32
+	.bss        start:0x00002FC8 end:0x00002FD0 align:8
+
+
+
+
+
+STAGE/stg07_aquatic_mine/animated_enemy.c:
+	.text       start:0x0004D5AC end:0x0004D5E8
+	.text       start:0x0004D5E8 end:0x0004E3C8
+	.rodata     start:0x00001810 end:0x00001858
+	.data       start:0x0009EF20 end:0x000A0E24 align:8
+	.bss        start:0x00002FD0 end:0x00002FD4 align:8
+
+
+
+
+STAGE/stg07_aquatic_mine/textured_ground_enemy_local_state.c:
+	.text       start:0x00050910 end:0x000529EC
+	.rodata     start:0x000018F8 end:0x000019C8
+	.data       start:0x000A9238 end:0x000B026C align:8
+	.bss        start:0x00002FF0 end:0x00002FF8 align:8
+
+STAGE/stg07_coalmine/ghost_enemy.c:
+	.text       start:0x000529EC end:0x0005569C
+	.rodata     start:0x000019C8 end:0x00001A7C
+	.data       start:0x000B0270 end:0x000BA6B8 align:8
+	.bss        start:0x00002FF8 end:0x00002FFC align:8
+
+
+
+STAGE/stg07/lighting.c:
+	.text       start:0x000091C8 end:0x00009548
+
+STAGE/stg07_aquatic_mine/hint_monitor.c:
+	.text       start:0x0003CA70 end:0x0003D0D4
+	.text       start:0x0003D0D4 end:0x0003E704
+	.rodata     start:0x000011E8 end:0x00001238
+	.bss        start:0x00000F78 end:0x00000F88 align:8
+
+# Parent-owned collision lifecycle.
+STAGE/stg07/switch_movable.c:
+	.text        start:0x0003B7D4 end:0x0003B9E0
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x0003567C end:0x000356D8
+
+
+common/chunk_prop.c:
+	.text       start:0x00046550 end:0x000466B0
+	.rodata     start:0x000014D0 end:0x000014D4
+
+
+
+
+STAGE/stg07_coalmine/moving_model_initializers.c:
+	.text       start:0x000036BC end:0x00003824
+	.text       start:0x00003824 end:0x00003DF0
+	.rodata     start:0x00000150 end:0x00000160
+
+
+stg07D/assets/particle_emitter_models.c:
+	.data start:0x00022F20 end:0x00024200 align:32
+
+stg07D/assets/miu_loco002_models.c:
+	.data       start:0x00024200 end:0x00026128 align:32
+
+
+STAGE/stg07_coalmine/player_motion_shutdown.c:
+	.text       start:0x0000742C end:0x00007604
+	.data       start:0x000393E8 end:0x000413FC align:8
+
+
+
+stg11D/assets/bubble_gc_height_state.c:
+	.bss        start:0x000008A0 end:0x000008A4 align:8
+
+
+
+
+
+STAGE/stg07_coalmine/mission_scenery.c:
+	.text       start:0x00000B94 end:0x00000EC0
+	.text       start:0x00000EC0 end:0x0000106C
+	.rodata     start:0x00000048 end:0x00000050
+
+STAGE/stg07_coalmine/module.c:
+	.text       start:0x00007604 end:0x00007C68
+	.rodata     start:0x00000230 end:0x00000290 align:8
+	.data       start:0x00041400 end:0x00046038 align:8
+
+stg07D/fabsf.c:
+	.text       start:0x00000884 end:0x0000088C
+
+
+stg07D/assets/hint_box_models.c:
+	.data start:0x00057370 end:0x00058250 align:8
+
+
+stg07D/assets/ground_monitor_reward_models.c:
+	.data start:0x00059CA0 end:0x0005AB30 align:32
+
+
+
+stg07D/assets/sikake_01_models.c:
+	.data start:0x0008DEA8 end:0x0008EE50 align:8
+
+
+
+stg07D/assets/particle_prop_texture_and_model.c:
+	.data       start:0x00046EB0 end:0x00047545 align:8
+
+
+
+
+
+stg07D/assets/dash_pad_scene_resources.c:
+	.data       start:0x000487E0 end:0x0004A110 align:32
+
+stg07D/assets/sikake_collision_and_effects.c:
+	.data start:0x0005CA40 end:0x0005D148 align:8
+
+stg07D/assets/sikake_movable_object_resources.c:
+	.data start:0x000899C0 end:0x0008AE5C align:32
+
+
+stg07D/assets/suimen_scene_geometry.c:
+	.data start:0x00038D40 end:0x000393E8 align:32
+
+
+stg07D/assets/spinning_particle_resources.c:
+	.data start:0x00047FD0 end:0x00048068 align:8
+
+
+stg07D/assets/sikake_09_chunk_models.c:
+	.data       start:0x00050C68 end:0x00057370 align:8
+
+
+stg07D/assets/chunk_prop_resources.c:
+	.data start:0x00090BF0 end:0x00091158 align:8
+
+
+
+
+
+stg07D/assets/kiran_textures.c:
+	.data start:0x00047798 end:0x000477F0 align:8
+
+
+
+
+
+
+
+
+stg07D/assets/item_growth_texture_name.c:
+	.data       start:0x0005AC60 end:0x0005B6F0 align:16
+
+
+
+
+stg17D/assets/object_fog_state.c:
+	.bss        start:0x00000850 end:0x00000854 align:8

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_signed_halfword_04!.data:0xd252c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_animated_enemy_signed_halfword_04"
+    },
+    {
+      "symbol": "final_chase_goldk_damage_models_vertices_01!.data:0xd2290",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_final_chase_goldk_damage_models_vertices_01"
+    },
+    {
+      "symbol": "final_chase_goldk_damage_models_vertices_02!.data:0xd295c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_final_chase_goldk_damage_models_vertices_02"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_chain_enemy_chunk_object_22_model_vertex_stream!.data:0xb036c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A55_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_texture_and_model_vertex_streams_02"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_chunk_object_22_model_polygons!.data:0xaff90",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_chain_enemy_texture_and_model_vertex_streams_polygon_02"
+    }
+  ]
+}

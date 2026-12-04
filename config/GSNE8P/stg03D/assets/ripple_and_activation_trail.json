@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_bubble_gc_ripple_object_model_polygons!.data:0xdac14",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_ripple_and_activation_trail_polygon_list_copy"
+    },
+    {
+      "symbol": "white_jungle_bubble_gc_ripple_object_model_vertices!.data:0xdadc8",
+      "format": "asset:CnkNormalStream48",
+      "name": "ASSET_ripple_and_activation_trail_vertex_commands_copy"
+    }
+  ]
+}

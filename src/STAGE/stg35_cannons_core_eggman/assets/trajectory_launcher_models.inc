@@ -1,0 +1,56 @@
+#include "assets/stg35D/f004_models.inc"
+
+#include "src/OBJECT/shared/assets/platform/launchers/trajectory_launcher_models.inc"
+#include "samt/ninja/njbasic.h"
+
+extern char cannons_core_eggman_sikake_02_128_texture_name[14];
+extern char cannons_core_eggman_sikake_03_64_texture_name[13];
+
+GJS_OBJECT family_object_01 = {
+#include "assets/stg35D/famil/y_object_01.inc"
+    y_object_01_fields_0(&dry_lagoon_family_object_01_model, &dry_lagoon_family_object_01_child)
+};
+
+NJS_TEXNAME cannons_core_eggman_texture_names[2] = {
+#include "assets/stg35D/cannons_core_eggman_family_f004_models_texture_names.inc"
+    { cannons_core_eggman_family_f004_models_texture_names_fields_0(cannons_core_eggman_sikake_02_128_texture_name) },
+    { cannons_core_eggman_family_f004_models_texture_names_fields_1(cannons_core_eggman_sikake_03_64_texture_name) },
+};
+
+NJS_TEXLIST family_texture_list_02 = {
+#include "assets/stg35D/family_texture_list_02.inc"
+    family_texture_list_02_fields_0(cannons_core_eggman_texture_names)
+};
+
+NJS_MATERIAL cannons_core_eggman_ginja_scene_model_bank_materials[1] = {
+ASSET_lbl_35_data_B78CC
+};
+
+/* Bind the shared definitions to the native Stage35 symbols. */
+
+#define sandocean_trajectory_launcher_with_collision_presets_data cannonscoreeggman_trajectory_launcher_models_data
+#define sandocean_trajectory_launcher_with_collision_presets_points cannonscoreeggman_trajectory_launcher_models_data_2
+#define shared_launcher_mesh_and_motions_vectors cannons_core_eggman_launcher_mesh_and_motions_vectors
+#define sandocean_trajectory_launcher_with_collision_presets_data_2 cannonscoreeggman_trajectory_launcher_models_data_3
+
+#define shared_launcher_mesh_and_motions_angle_keys_1 cannons_core_eggman_launcher_mesh_and_motions_angle_keys_1
+
+#define shared_launcher_mesh_and_motions_angle_keys_2 cannons_core_eggman_launcher_mesh_and_motions_angle_keys_2
+
+#define shared_launcher_mesh_and_motions_angle_keys_3 cannons_core_eggman_launcher_mesh_and_motions_angle_keys_3
+
+#define shared_launcher_mesh_and_motions_angle_keys_4 cannons_core_eggman_launcher_mesh_and_motions_angle_keys_4
+
+#define shared_launcher_mesh_and_motions_angle_keys_5 cannons_core_eggman_launcher_mesh_and_motions_angle_keys_5
+#define shared_launcher_mesh_and_motions_motion_tracks_1 cannons_core_eggman_launcher_mesh_and_motions_motion_tracks_1
+
+
+#define shared_launcher_mesh_and_motions_motion_tracks_2 cannons_core_eggman_launcher_mesh_and_motions_motion_tracks_2
+#define shared_barrier_textures_texture_lists cannons_core_eggman_stage_texture_and_set_catalog_texture_list_values_pointer_04
+#define green_forest_ginja_scene_model_bank_materials cannons_core_eggman_ginja_scene_model_bank_materials
+#define green_forest_rocket_thrust_textures_texture_list cannons_core_eggman_sine_and_drift_particles_texture_list
+
+/* Keep the Stage03 bindings for the shared provider. */
+#define sand_ocean_rocket_thrust_textures_texture_list green_forest_rocket_thrust_textures_texture_list
+#define sand_ocean_ginja_scene_assets_materials green_forest_ginja_scene_model_bank_materials
+#include "src/OBJECT/shared/assets/sand_ocean/motion/sand_ocean_launcher_mesh_and_motions.inc"

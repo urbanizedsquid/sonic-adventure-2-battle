@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_controller_rumble_full_strength_distance!.rodata:0x194",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_rodata_194"
+    },
+    {
+      "symbol": "sand_ocean_rumble_players_near_point_distance_threshold!.rodata:0x190",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_rumble_players_near_point_distance_threshold"
+    }
+  ]
+}

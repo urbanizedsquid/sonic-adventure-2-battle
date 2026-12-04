@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "PlacementTargetCollision!.data:0x184bc0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_PlacementTargetCollision"
+    },
+    {
+      "symbol": "PlacementTargetFlareOffset!.data:0x184c00",
+      "format": "asset:f32",
+      "name": "ASSET_PlacementTargetFlareOffset"
+    },
+    {
+      "symbol": "PlacementTargetFlareSize!.data:0x184bfc",
+      "format": "asset:f32",
+      "name": "ASSET_PlacementTargetFlareSize"
+    },
+    {
+      "symbol": "PlacementTargetFlarePoint!.data:0x184bf0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_PlacementTargetFlarePoint"
+    },
+    {
+      "symbol": "short_city_2p_placement_target_models_model_polygon_commands!.data:0x183ba0",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_short_city_2p_placement_target_models_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_placement_target_models_vertex_commands_01!.data:0x183e40",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_short_city_2p_placement_target_models_vertex_commands_01"
+    },
+    {
+      "symbol": "downtown_race_placement_target_accent_model_polygons!.data:0x184594",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_lbl_52_data_184594"
+    },
+    {
+      "symbol": "short_city_2p_placement_target_models_vertex_commands_02!.data:0x1847a4",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_short_city_2p_placement_target_models_vertex_commands_02"
+    }
+  ]
+}

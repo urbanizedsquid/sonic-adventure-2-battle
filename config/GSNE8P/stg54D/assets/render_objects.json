@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "SpringCollision!.data:0x136cdc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SpringCollision"
+    },
+    {
+      "symbol": "SpringDamping!.data:0x136d14",
+      "format": "asset:f32",
+      "name": "ASSET_SpringDamping"
+    },
+    {
+      "symbol": "SpringImpulse!.data:0x136d10",
+      "format": "asset:f32",
+      "name": "ASSET_SpringImpulse"
+    },
+    {
+      "symbol": "SpringStiffness!.data:0x136d0c",
+      "format": "asset:f32",
+      "name": "ASSET_SpringStiffness"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_mesh_materials!.data:0x136a74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_2p_render_objects_mesh_materials"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_mesh_materials_01!.data:0x1362a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_2p_render_objects_mesh_materials_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_mesh_materials_01_01!.data:0x1362f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_render_objects_mesh_materials_01_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_mesh_materials_01_02!.data:0x136ac4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_render_objects_mesh_materials_01_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_mesh_materials_02!.data:0x136acc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_render_objects_mesh_materials_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_mesh_materials_03!.data:0x136300",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_render_objects_mesh_materials_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_display_list_01!.data:0x136320",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pyramid_cave_2p_render_objects_display_list_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_display_list_01_01!.data:0x1363e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_2p_render_objects_display_list_01_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_display_list_01_02!.data:0x136c00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_2p_render_objects_display_list_01_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_display_list_02!.data:0x136ae0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_pyramid_cave_2p_render_objects_display_list_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_display_list_02_01!.data:0x136440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_2p_render_objects_display_list_02_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_display_list_02_02!.data:0x136c60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pyramid_cave_2p_render_objects_display_list_02_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_display_list_03!.data:0x136480",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pyramid_cave_2p_render_objects_display_list_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_normals_01_01!.data:0x135e9c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_pyramid_cave_2p_render_objects_normals_01_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_normals_01_02!.data:0x13672c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_pyramid_cave_2p_render_objects_normals_01_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_positions_01!.data:0x135c98",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_pyramid_cave_2p_render_objects_positions_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_positions_02!.data:0x136564",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_pyramid_cave_2p_render_objects_positions_02"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x1360a0",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_pyramid_cave_2p_render_objects_uvs_02_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_render_objects_uvs_02_02!.data:0x1368f4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_pyramid_cave_2p_render_objects_uvs_02_02"
+    }
+  ]
+}

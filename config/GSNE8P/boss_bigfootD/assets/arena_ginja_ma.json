@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_arena_ginja_materials_and_display_lists_geometry_materials_1!.data:0xd2c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_big_foot_arena_ginja_materials_and_display_lists_geometry_materials_1"
+    },
+    {
+      "symbol": "big_foot_arena_ginja_materials_and_display_lists_geometry_materials_2!.data:0xd310",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_big_foot_arena_ginja_materials_and_display_lists_geometry_materials_2"
+    },
+    {
+      "symbol": "big_foot_arena_ginja_materials_and_display_lists_geometry_materials_3!.data:0xd318",
+      "format": "asset:GJS_MATERIAL:5",
+      "name": "ASSET_big_foot_arena_ginja_materials_and_display_lists_geometry_materials_3"
+    },
+    {
+      "symbol": "big_foot_ninja_resources_geometry_meshes_1_display_list!.data:0xd340",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_big_foot_ninja_resources_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "big_foot_ninja_resources_geometry_meshes_2_display_list!.data:0xd400",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_big_foot_ninja_resources_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "big_foot_ninja_resources_geometry_meshes_3_display_list!.data:0xd600",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_big_foot_ninja_resources_geometry_meshes_3_display_list"
+    }
+  ]
+}

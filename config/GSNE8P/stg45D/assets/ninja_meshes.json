@@ -1,0 +1,214 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_01_vertices!.data:0x21a44",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_01_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_02_vertices!.data:0x21b54",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_02_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_03_vertices!.data:0x21c64",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_03_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_04_vertices!.data:0x21d74",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_04_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_05_vertices!.data:0x21e84",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_05_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_06_vertices!.data:0x21f94",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_06_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_07_vertices!.data:0x220a4",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_07_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_08_vertices!.data:0x221b4",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_08_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_09_vertices!.data:0x222c4",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_09_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_10_vertices!.data:0x223d4",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_10_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_11_vertices!.data:0x224e4",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_11_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_12_vertices!.data:0x225e0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_12_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_13_vertices!.data:0x2268c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_13_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_14_vertices!.data:0x22738",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_14_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_15_vertices!.data:0x227e4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_15_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_16_vertices!.data:0x22890",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_16_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_17_vertices!.data:0x2293c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_17_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_18_vertices!.data:0x229e8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_18_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_19_vertices!.data:0x22a94",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_19_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_20_vertices!.data:0x22b40",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_20_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_21_vertices!.data:0x22bec",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_21_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_01_polygons!.data:0x219ec",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_01_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_02_polygons!.data:0x21afc",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_02_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_03_polygons!.data:0x21c0c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_03_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_04_polygons!.data:0x21d1c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_04_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_05_polygons!.data:0x21e2c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_05_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_06_polygons!.data:0x21f3c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_06_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_07_polygons!.data:0x2204c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_07_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_08_polygons!.data:0x2215c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_08_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_09_polygons!.data:0x2226c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_09_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_10_polygons!.data:0x2237c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_10_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_11_polygons!.data:0x2248c",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_11_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_12_polygons!.data:0x225ac",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_12_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_13_polygons!.data:0x22658",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_13_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_14_polygons!.data:0x22704",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_14_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_15_polygons!.data:0x227b0",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_15_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_16_polygons!.data:0x2285c",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_16_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_17_polygons!.data:0x22908",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_17_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_18_polygons!.data:0x229b4",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_18_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_19_polygons!.data:0x22a60",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_19_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_20_polygons!.data:0x22b0c",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_20_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ninja_meshes_model_21_polygons!.data:0x22bb8",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_sand_ocean_2p_ninja_meshes_model_21_polygons"
+    }
+  ]
+}

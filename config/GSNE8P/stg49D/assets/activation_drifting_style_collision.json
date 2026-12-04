@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "AquaticMine2pSpringDamping!.data:0x3d7b4",
+      "format": "asset:f32",
+      "name": "ASSET_AquaticMine2pSpringDamping"
+    },
+    {
+      "symbol": "AquaticMine2pSpringImpulse!.data:0x3d7b0",
+      "format": "asset:f32",
+      "name": "ASSET_AquaticMine2pSpringImpulse"
+    },
+    {
+      "symbol": "AquaticMine2pSpringStiffness!.data:0x3d7ac",
+      "format": "asset:f32",
+      "name": "ASSET_AquaticMine2pSpringStiffness"
+    },
+    {
+      "symbol": "aquatic_mine_2p_triple_spring_models_collision_shapes!.data:0x3d77c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_aquatic_mine_2p_triple_spring_models_collision_shapes"
+    }
+  ]
+}

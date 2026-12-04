@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_warp_collision_sound_max_distance!.data:0xb4544",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_B4544"
+    },
+    {
+      "symbol": "pyramid_cave_plant_render_and_sound_data_signed_words!.data:0xb4540",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_plant_render_and_sound_data_signed_words"
+    }
+  ]
+}

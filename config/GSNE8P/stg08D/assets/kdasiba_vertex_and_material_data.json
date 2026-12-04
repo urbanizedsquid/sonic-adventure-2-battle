@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_kdasiba_vertex_and_material_data_geometry_materials_1!.data:0x67330",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_kdasiba_vertex_and_material_data_geometry_materials_1"
+    },
+    {
+      "symbol": "security_hall_kdasiba_vertex_and_material_data_geometry_materials_2!.data:0x67380",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_kdasiba_vertex_and_material_data_geometry_materials_2"
+    },
+    {
+      "symbol": "security_hall_kdasiba_vertex_and_material_data_geometry_materials_3!.data:0x67388",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_kdasiba_vertex_and_material_data_geometry_materials_3"
+    },
+    {
+      "symbol": "security_hall_kdasiba_vertex_and_material_data_points!.data:0x670d0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_security_hall_kdasiba_vertex_and_material_data_points"
+    },
+    {
+      "symbol": "security_hall_kdasiba_vertex_and_material_data_textures!.data:0x67250",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_security_hall_kdasiba_vertex_and_material_data_textures"
+    },
+    {
+      "symbol": "security_hall_kdasiba_vertex_and_material_data_vectors!.data:0x67190",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_security_hall_kdasiba_vertex_and_material_data_vectors"
+    }
+  ]
+}

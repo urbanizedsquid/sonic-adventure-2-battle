@@ -1,0 +1,214 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_object_dmark_disp_blend_start_color!.data:0x3db9c",
+      "format": "asset:u32:1",
+      "name": "ASSET_lbl_32_data_3DB9C"
+    },
+    {
+      "symbol": "meteor_herd_object_dmark_disp_blend_end_color!.data:0x3dba0",
+      "format": "asset:u32:1",
+      "name": "ASSET_lbl_32_data_3DBA0"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_points_01!.data:0x3c050",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_points_01"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_unsigned_words_01!.data:0x3c0e0",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_unsigned_words_01"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_texcoords_01!.data:0x3c110",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_texcoords_01"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_01!.data:0x3c198",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_01"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_01!.data:0x3c200",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_01"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_points_02!.data:0x3c2cc",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_points_02"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_unsigned_words_02!.data:0x3c5fc",
+      "format": "asset:Uint32:68",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_unsigned_words_02"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_texcoords_02!.data:0x3c70c",
+      "format": "asset:NJS_TEX:98",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_texcoords_02"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_02!.data:0x3c8d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_02"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_03!.data:0x3c924",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_03"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_04!.data:0x3c92c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_04"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_05!.data:0x3c934",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_05"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_02!.data:0x3c940",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_02"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_03!.data:0x3c9e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_03"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_04!.data:0x3ca20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_04"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_05!.data:0x3ca60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_05"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_06!.data:0x3cb60",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_06"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_06!.data:0x3cbc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_06"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_points_03!.data:0x3ccac",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_points_03"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_unsigned_words_03!.data:0x3cd3c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_unsigned_words_03"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_texcoords_03!.data:0x3cd6c",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_texcoords_03"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_07!.data:0x3cdf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_07"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_07!.data:0x3ce60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_07"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_points_04!.data:0x3cf2c",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_points_04"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_unsigned_words_04!.data:0x3d25c",
+      "format": "asset:Uint32:68",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_unsigned_words_04"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_texcoords_04!.data:0x3d36c",
+      "format": "asset:NJS_TEX:98",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_texcoords_04"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_08!.data:0x3d534",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_08"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_09!.data:0x3d584",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_09"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_10!.data:0x3d58c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_10"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_11!.data:0x3d594",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_11"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_08!.data:0x3d5a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_08"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_09!.data:0x3d640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_09"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_10!.data:0x3d680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_10"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_11!.data:0x3d6c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_11"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ginja_materials_12!.data:0x3d7c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ginja_materials_12"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_byte_stream_12!.data:0x3d820",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_byte_stream_12"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_ninja_materials!.data:0x3d8ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_ninja_materials"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_05_model_mesh_sets_polygon_indices!.data:0x3d8c0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_05_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_points_05!.data:0x3d920",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_points_05"
+    },
+    {
+      "symbol": "meteor_herd_miu_gjs_basic_models_vectors!.data:0x3da28",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_meteor_herd_miu_gjs_basic_models_vectors"
+    }
+  ]
+}

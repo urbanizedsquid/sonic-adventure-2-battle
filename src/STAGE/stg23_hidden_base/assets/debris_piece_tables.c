@@ -1,0 +1,70 @@
+#include "assets/stg23D/debris_piece_tables.inc"
+
+/* Keep the Stage23 bindings for the shared provider. */
+
+
+
+#include <OBJECT/debris_piece_gc.h>
+#include <samt/ninja/njtexture.h>
+#include <samt/ninja/njchunk.h>
+
+extern NJS_TEXLIST hidden_base_tubo_texture_and_chunk_models_texture_list_2;
+extern NJS_TEXLIST hidden_base_tubo_chunk_models_texture_list_2;
+extern NJS_CNK_MODEL hidden_base_tubo_texture_and_chunk_models_chunk_model_2;
+extern NJS_CNK_MODEL hidden_base_tubo_texture_and_chunk_models_chunk_model_3;
+extern NJS_CNK_MODEL hidden_base_ggc0186_chunk_model;
+extern NJS_CNK_MODEL hidden_base_ggs0136_chunk_model;
+extern NJS_CNK_MODEL hidden_base_tubo_chunk_models_chunk_models_1;
+extern NJS_CNK_MODEL hidden_base_tubo_chunk_models_chunk_model_3;
+extern NJS_CNK_MODEL hidden_base_tubo_chunk_models_chunk_models_3;
+extern NJS_CNK_MODEL hidden_base_tubo_chunk_models_chunk_models_4;
+extern NJS_CNK_MODEL hidden_base_tubo_chunk_models_chunk_models_5;
+extern NJS_CNK_MODEL hidden_base_tubo_chunk_models_chunk_models_6;
+
+DebrisPiece hidden_base_debris_piece_tables_debris_pieces_1[5] = {
+#include "assets/stg47D/short_pyramid_2p_debris_piece_tables_debris_piece_values_01.inc"
+short_pyramid_2p_debris_piece_tables_debris_piece_values_01_fields_0(&hidden_base_tubo_texture_and_chunk_models_texture_list_2, &hidden_base_tubo_texture_and_chunk_models_chunk_model_2, &hidden_base_tubo_texture_and_chunk_models_texture_list_2, &hidden_base_tubo_chunk_models_chunk_models_1, &hidden_base_tubo_texture_and_chunk_models_texture_list_2, &hidden_base_ggs0136_chunk_model, &hidden_base_tubo_texture_and_chunk_models_texture_list_2, &hidden_base_ggc0186_chunk_model, &hidden_base_tubo_texture_and_chunk_models_texture_list_2, &hidden_base_tubo_texture_and_chunk_models_chunk_model_3)
+};
+
+DebrisPiece short_pyramid_2p_debris_piece_tables_debris_piece_values_02[5] = {
+#include "assets/stg47D/short_pyramid_2p_debris_piece_tables_debris_piece_values_02.inc"
+short_pyramid_2p_debris_piece_tables_debris_piece_values_02_fields_0(&hidden_base_tubo_chunk_models_texture_list_2, &hidden_base_tubo_chunk_models_chunk_model_3, &hidden_base_tubo_chunk_models_texture_list_2, &hidden_base_tubo_chunk_models_chunk_models_6, &hidden_base_tubo_chunk_models_texture_list_2, &hidden_base_tubo_chunk_models_chunk_models_5, &hidden_base_tubo_chunk_models_texture_list_2, &hidden_base_tubo_chunk_models_chunk_models_4, &hidden_base_tubo_chunk_models_texture_list_2, &hidden_base_tubo_chunk_models_chunk_models_3)
+};
+
+
+#include "samt/sonic/task.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+size_assert(CCL_INFO, 48);
+
+extern NJS_TEXLIST hidden_base_tubo_texture_and_chunk_models_texture_list_1;
+extern NJS_TEXLIST hidden_base_tubo_chunk_models_texture_list_1;
+extern NJS_TEXLIST hidden_base_tubo_texture_and_chunk_models_texture_list_2;
+extern NJS_TEXLIST hidden_base_tubo_chunk_models_texture_list_2;
+
+NJS_TEXLIST *hidden_base_debris_piece_tables_texture_lists[5] = {
+#include "assets/stg23D/hidden_base_debris_piece_tables_texture_lists.inc"
+    hidden_base_debris_piece_tables_texture_lists_fields_0(&hidden_base_tubo_texture_and_chunk_models_texture_list_1, &hidden_base_tubo_chunk_models_texture_list_1, &hidden_base_tubo_texture_and_chunk_models_texture_list_2, &hidden_base_tubo_chunk_models_texture_list_2),
+};
+
+CCL_INFO hidden_base_debris_piece_tables_collision_shapes[1] = {
+ASSET_hidden_base_debris_piece_tables_collision_shapes
+};
+
+s32 hidden_base_debris_piece_tables_signed_words =
+ASSET_hidden_base_debris_piece_tables_signed_words
+;
+
+void BreakablePropWaitForHit(task *);
+void BreakablePropBrokenIdle(task *);
+task_exec hidden_base_breakable_prop_modes[2] = { BreakablePropWaitForHit, BreakablePropBrokenIdle };
+
+f32 hiddenbase_debris_piece_tables_float_value =
+ASSET_lbl_23_data_E7E00
+;
+f32 hiddenbase_debris_piece_tables_float_value_2 =
+ASSET_lbl_23_data_E7E04
+;
+f32 hidden_base_breakable_prop_shatter_float_quarter =
+ASSET_hidden_base_breakable_prop_shatter_float_quarter
+;

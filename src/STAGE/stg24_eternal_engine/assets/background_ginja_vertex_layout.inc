@@ -1,0 +1,16 @@
+#include "assets/stg24D/eternal_engine_scene_effect_state.inc"
+
+
+
+extern NJS_POINT3 eternal_engine_scene_background_textures_points[12];
+extern Uint32 eternal_engine_scene_planar_geometry_object_model_vertex_arrays_2_components[12];
+extern NJS_TEX eternal_engine_scene_background_textures[12];
+
+GJS_ARRAY eternal_engine_scene_planar_geometry_object_model_vertex_arrays[4] = {
+#include "assets/stg24D/eternal/engine_scene_planar_geometry_object_model_vertex_arrays.inc"
+    engine_scene_planar_geometry_object_model_vertex_arrays_fields_0(eternal_engine_scene_background_textures_points, eternal_engine_scene_planar_geometry_object_model_vertex_arrays_2_components, eternal_engine_scene_background_textures),
+};
+
+GJS_MATERIAL eternal_engine_scene_ginja_vertex_settings_geometry_materials[10] = {
+ASSET_eternal_engine_scene_ginja_vertex_settings_geometry_materials
+};

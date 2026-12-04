@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_ginja_sikake_01_15_models_collision_shapes!.data:0x7235c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sand_ocean_ginja_sikake_01_15_models_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_spring_damping!.data:0x72394",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_72394"
+    },
+    {
+      "symbol": "sand_ocean_update_triple_spring_float_one!.data:0x72390",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "sand_ocean_update_triple_spring_float_quarter!.data:0x7238c",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_update_triple_spring_float_quarter"
+    }
+  ]
+}

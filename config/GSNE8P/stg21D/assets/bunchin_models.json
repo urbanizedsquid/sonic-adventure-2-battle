@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "BunchinBounceDamping!.data:0x74c04",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0x74c0c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0x74c9c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0x74ca4",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0x74ca0",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0x74c00",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0x74bfc",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0x74cac",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinPulseStep!.data:0x74cb0",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinPulseStep"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0x74bf8",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0x74c08",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0x74ca8",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_signed_halfwords_1!.data:0x73960",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_sand_ocean_bunchin_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_vertex_commands_1!.data:0x73af4",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_sand_ocean_bunchin_models_vertex_commands_1"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_signed_halfwords_2!.data:0x73e5c",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_sand_ocean_bunchin_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_vertex_commands_2!.data:0x73f0c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_sand_ocean_bunchin_models_vertex_commands_2"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_vertex_arrays_1_components!.data:0x74170",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sand_ocean_bunchin_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_vertex_arrays_2_components!.data:0x74290",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_sand_ocean_bunchin_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_geometry_meshes_1_materials!.data:0x743e0",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_sand_ocean_bunchin_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_geometry_meshes_1_display_list!.data:0x74420",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sand_ocean_bunchin_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_ninja_materials!.data:0x744f4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_bunchin_models_ninja_materials"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_model_meshes_1_indices!.data:0x74508",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_sand_ocean_bunchin_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_model_points!.data:0x7454c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_sand_ocean_bunchin_models_model_points"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_model_normals!.data:0x745ac",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_sand_ocean_bunchin_models_model_normals"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_signed_halfwords_3!.data:0x74690",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_sand_ocean_bunchin_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_vertex_commands_3!.data:0x748ec",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_sand_ocean_bunchin_models_vertex_commands_3"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_signed_halfwords_4!.data:0x74b50",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_sand_ocean_bunchin_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "sand_ocean_bunchin_models_vertex_commands_4!.data:0x74b70",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_bunchin_models_vertex_commands_4"
+    }
+  ]
+}

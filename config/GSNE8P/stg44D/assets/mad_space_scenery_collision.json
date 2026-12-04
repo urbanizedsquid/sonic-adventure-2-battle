@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_mad_space_scenery_collision_materials!.data:0x29f4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_mad_space_scenery_collision_materials"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_collision_normals!.data:0x2a004",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mad_space_mad_space_scenery_collision_normals"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_collision_positions!.data:0x29fa4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_mad_space_scenery_collision_positions"
+    },
+    {
+      "symbol": "mad_space_scenery_collision_model_mesh_sets_polygon_indices!.data:0x29f60",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_mad_space_scenery_collision_model_mesh_sets_polygon_indices"
+    }
+  ]
+}

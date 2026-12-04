@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_kumi_variant_texture_models_angle_keys!.data:0x7c850",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_lost_colony_2p_kumi_variant_texture_models_angle_keys"
+    },
+    {
+      "symbol": "lost_colony_2p_kumi_variant_texture_models_float_keys_01!.data:0x7c880",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_lost_colony_2p_kumi_variant_texture_models_float_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_kumi_variant_texture_models_float_keys_02!.data:0x7c92c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_2p_kumi_variant_texture_models_float_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_kumi_variant_texture_models_float_keys_03!.data:0x7c97c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_2p_kumi_variant_texture_models_float_keys_03"
+    }
+  ]
+}

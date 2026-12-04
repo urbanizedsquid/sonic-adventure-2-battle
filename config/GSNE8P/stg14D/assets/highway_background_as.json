@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_highway_background_assets_chunk_object_model_polygon_list!.data:0xbf938",
+      "format": "asset:Sint16:908",
+      "name": "ASSET_radical_highway_highway_background_assets_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_highway_background_assets_vertex_list!.data:0xc0050",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_radical_highway_highway_background_assets_vertex_list"
+    }
+  ]
+}

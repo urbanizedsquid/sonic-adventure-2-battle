@@ -1,0 +1,391 @@
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#define metal_harbor_sikake_18_128_label_2 white_jungle_sikake_18_128_label_2
+#define metal_harbor_sikake_19_128_label_2 white_jungle_sikake_19_128_label_2
+#define metal_harbor_breakable_container_models_texture_names_1 white_jungle_breakable_container_models_texture_names_1
+#define metal_harbor_breakable_container_models_signed_halfwords white_jungle_breakable_container_models_signed_halfwords
+#define metal_harbor_breakable_container_models_vertex_commands white_jungle_breakable_container_models_vertex_commands
+#define metal_harbor_breakable_container_models_vertex_arrays_1_components white_jungle_breakable_container_models_vertex_arrays_1_components
+#define metal_harbor_breakable_container_models_vertex_arrays_2_components white_jungle_breakable_container_models_vertex_arrays_2_components
+#define metal_harbor_breakable_container_models_vertex_arrays_3_components white_jungle_breakable_container_models_vertex_arrays_3_components
+#define metal_harbor_breakable_container_models_vertex_arrays white_jungle_breakable_container_models_vertex_arrays
+#define metal_harbor_breakable_container_models_geometry_meshes_1_materials white_jungle_breakable_container_models_geometry_meshes_1_materials
+#define metal_harbor_breakable_container_models_geometry_meshes_2_materials white_jungle_breakable_container_models_geometry_meshes_2_materials
+#define metal_harbor_breakable_container_models_geometry_meshes_1_display_list white_jungle_breakable_container_models_geometry_meshes_1_display_list
+#define metal_harbor_breakable_container_models_geometry_meshes_2_display_list white_jungle_breakable_container_models_geometry_meshes_2_display_list
+#define metal_harbor_breakable_container_models_geometry_meshes white_jungle_breakable_container_models_geometry_meshes
+#define metal_harbor_breakable_container_models_texture_list_1_names white_jungle_breakable_container_models_texture_list_1_names
+#define metal_harbor_breakable_container_models_texture_list_1 white_jungle_breakable_container_models_texture_list_1
+#define metal_harbor_breakable_container_models_chunk_model_1_polygons white_jungle_breakable_container_models_chunk_model_1_polygons
+#define metal_harbor_breakable_container_models_chunk_model_1_vertices white_jungle_breakable_container_models_chunk_model_1_vertices
+#define metal_harbor_breakable_container_models_chunk_model_1 white_jungle_breakable_container_models_chunk_model_1
+#define metal_harbor_breakable_container_models_texture_list_2_names white_jungle_breakable_container_models_texture_list_2_names
+#define metal_harbor_breakable_container_models_texture_list_2 white_jungle_breakable_container_models_texture_list_2
+#define metal_harbor_breakable_container_models_chunk_model_2_polygons white_jungle_breakable_container_models_chunk_model_2_polygons
+#define metal_harbor_breakable_container_models_chunk_model_2_vertices white_jungle_breakable_container_models_chunk_model_2_vertices
+#define metal_harbor_breakable_container_models_chunk_model_2 white_jungle_breakable_container_models_chunk_model_2
+#define metal_harbor_breakable_container_models_texture_list_3_names white_jungle_breakable_container_models_texture_list_3_names
+#define metal_harbor_breakable_container_models_texture_list_3 white_jungle_breakable_container_models_texture_list_3
+#define metal_harbor_breakable_container_models_chunk_model_3_polygons white_jungle_breakable_container_models_chunk_model_3_polygons
+#define metal_harbor_breakable_container_models_chunk_model_3_vertices white_jungle_breakable_container_models_chunk_model_3_vertices
+#define metal_harbor_breakable_container_models_chunk_model_3 white_jungle_breakable_container_models_chunk_model_3
+#define metal_harbor_breakable_container_models_texture_names_1_fields_0 white_jungle_breakable_container_models_texture_names_1_fields_0
+#define metal_harbor_breakable_container_models_texture_names_1_fields_1 white_jungle_breakable_container_models_texture_names_1_fields_1
+#define ASSET_metal_harbor_breakable_container_models_signed_halfwords ASSET_white_jungle_breakable_container_models_signed_halfwords
+#define ASSET_metal_harbor_breakable_container_models_vertex_commands ASSET_white_jungle_breakable_container_models_vertex_commands
+#define ASSET_metal_harbor_breakable_container_models_vertex_arrays_1_components ASSET_white_jungle_breakable_container_models_vertex_arrays_1_components
+#define ASSET_metal_harbor_breakable_container_models_vertex_arrays_2_components ASSET_white_jungle_breakable_container_models_vertex_arrays_2_components
+#define ASSET_metal_harbor_breakable_container_models_vertex_arrays_3_components ASSET_white_jungle_breakable_container_models_vertex_arrays_3_components
+#define metal_harbor_breakable_container_models_vertex_arrays_fields_0 white_jungle_breakable_container_models_vertex_arrays_fields_0
+#define metal_harbor_breakable_container_models_vertex_arrays_fields_1 white_jungle_breakable_container_models_vertex_arrays_fields_1
+#define metal_harbor_breakable_container_models_vertex_arrays_fields_2 white_jungle_breakable_container_models_vertex_arrays_fields_2
+#define metal_harbor_breakable_container_models_vertex_arrays_fields_3 white_jungle_breakable_container_models_vertex_arrays_fields_3
+#define ASSET_metal_harbor_breakable_container_models_geometry_meshes_1_materials ASSET_white_jungle_breakable_container_models_geometry_meshes_1_materials
+#define ASSET_metal_harbor_breakable_container_models_geometry_meshes_2_materials ASSET_white_jungle_breakable_container_models_geometry_meshes_2_materials
+#define ASSET_metal_harbor_breakable_container_models_geometry_meshes_1_display_list ASSET_white_jungle_breakable_container_models_geometry_meshes_1_display_list
+#define ASSET_metal_harbor_breakable_container_models_geometry_meshes_2_display_list ASSET_white_jungle_breakable_container_models_geometry_meshes_2_display_list
+#define metal_harbor_breakable_container_models_geometry_meshes_fields_0 white_jungle_breakable_container_models_geometry_meshes_fields_0
+#define metal_harbor_breakable_container_models_geometry_meshes_fields_1 white_jungle_breakable_container_models_geometry_meshes_fields_1
+#define metal_harbor_breakable_container_models_texture_list_1_fields_0 white_jungle_breakable_container_models_texture_list_1_fields_0
+#define ASSET_metal_harbor_breakable_container_models_chunk_model_1_polygons ASSET_white_jungle_breakable_container_models_chunk_model_1_polygons
+#define ASSET_metal_harbor_breakable_container_models_chunk_model_1_vertices ASSET_white_jungle_breakable_container_models_chunk_model_1_vertices
+#define metal_harbor_breakable_container_models_chunk_model_1_fields_0 white_jungle_breakable_container_models_chunk_model_1_fields_0
+#define metal_harbor_breakable_container_models_texture_list_2_fields_0 white_jungle_breakable_container_models_texture_list_2_fields_0
+#define ASSET_metal_harbor_breakable_container_models_chunk_model_2_polygons ASSET_white_jungle_breakable_container_models_chunk_model_2_polygons
+#define ASSET_metal_harbor_breakable_container_models_chunk_model_2_vertices ASSET_white_jungle_breakable_container_models_chunk_model_2_vertices
+#define metal_harbor_breakable_container_models_chunk_model_2_fields_0 white_jungle_breakable_container_models_chunk_model_2_fields_0
+#define metal_harbor_breakable_container_models_texture_list_3_fields_0 white_jungle_breakable_container_models_texture_list_3_fields_0
+#define ASSET_metal_harbor_breakable_container_models_chunk_model_3_polygons ASSET_white_jungle_breakable_container_models_chunk_model_3_polygons
+#define ASSET_metal_harbor_breakable_container_models_chunk_model_3_vertices ASSET_white_jungle_breakable_container_models_chunk_model_3_vertices
+#define metal_harbor_breakable_container_models_chunk_model_3_fields_0 white_jungle_breakable_container_models_chunk_model_3_fields_0
+#define metal_harbor_wood_container_runtime_texture_lists_fields_0 white_jungle_breakable_container_models_texture_lists_fields_0
+#endif
+
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/breakable_container_models.inc"
+#else
+#include "assets/stg10D/breakable_container_models.inc"
+#endif
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include <OBJECT/chunk_geometry.h>
+#else
+#include "OBJECT/chunk_geometry.h"
+#endif
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[26];
+    Uint32 end;
+} CnkNormalStream26;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[16];
+    Uint32 end;
+} CnkNormalStream16;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[22];
+    Uint32 end;
+} CnkNormalStream22;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkNormalStream8[(sizeof(CnkNormalStream8)==204)?1:-1];
+typedef char CheckSize_CnkNormalStream26[(sizeof(CnkNormalStream26)==636)?1:-1];
+typedef char CheckSize_CnkNormalStream16[(sizeof(CnkNormalStream16)==396)?1:-1];
+typedef char CheckSize_CnkNormalStream22[(sizeof(CnkNormalStream22)==540)?1:-1];
+extern char metal_harbor_sikake_18_128_label_2[14];
+extern char metal_harbor_sikake_19_128_label_2[14];
+extern NJS_TEXNAME metal_harbor_breakable_container_models_texture_names_1[2];
+extern NJS_TEXLIST wood_container_texture_list;
+extern Sint16 metal_harbor_breakable_container_models_signed_halfwords[86];
+extern CnkNormalStream8 metal_harbor_breakable_container_models_vertex_commands;
+extern NJS_CNK_MODEL wood_container_chunk_model;
+extern NJS_POINT3 metal_harbor_breakable_container_models_vertex_arrays_1_components[8];
+extern NJS_VECTOR metal_harbor_breakable_container_models_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_breakable_container_models_vertex_arrays_3_components[20];
+extern GJS_ARRAY metal_harbor_breakable_container_models_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_breakable_container_models_geometry_meshes_1_materials[10];
+extern GJS_MATERIAL metal_harbor_breakable_container_models_geometry_meshes_2_materials[1];
+extern Uint8 metal_harbor_breakable_container_models_geometry_meshes_1_display_list[32];
+extern Uint8 metal_harbor_breakable_container_models_geometry_meshes_2_display_list[96];
+extern GJS_MESHSET metal_harbor_breakable_container_models_geometry_meshes[2];
+extern GJS_MODEL wood_container_model;
+extern NJS_TEXNAME metal_harbor_breakable_container_models_texture_list_1_names[1];
+extern NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_1;
+extern Sint16 metal_harbor_breakable_container_models_chunk_model_1_polygons[216];
+extern CnkNormalStream26 metal_harbor_breakable_container_models_chunk_model_1_vertices;
+extern NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_1;
+extern NJS_TEXNAME metal_harbor_breakable_container_models_texture_list_2_names[1];
+extern NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_2;
+extern Sint16 metal_harbor_breakable_container_models_chunk_model_2_polygons[132];
+extern CnkNormalStream16 metal_harbor_breakable_container_models_chunk_model_2_vertices;
+extern NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_2;
+extern NJS_TEXNAME metal_harbor_breakable_container_models_texture_list_3_names[1];
+extern NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_3;
+extern Sint16 metal_harbor_breakable_container_models_chunk_model_3_polygons[198];
+extern CnkNormalStream22 metal_harbor_breakable_container_models_chunk_model_3_vertices;
+extern NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_3;
+
+char metal_harbor_sikake_18_128_label_2[14] __attribute__((aligned(4))) = "sikake_18_128";
+
+char metal_harbor_sikake_19_128_label_2[14] __attribute__((aligned(4))) = "sikake_19_128";
+
+NJS_TEXNAME metal_harbor_breakable_container_models_texture_names_1[2] = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_texture_names_1.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_texture_names_1.inc"
+#endif
+    { metal_harbor_breakable_container_models_texture_names_1_fields_0(metal_harbor_sikake_18_128_label_2) },
+    { metal_harbor_breakable_container_models_texture_names_1_fields_1(metal_harbor_sikake_19_128_label_2) },
+};
+
+NJS_TEXLIST wood_container_texture_list = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/wood_container_texture_list.inc"
+#else
+#include "assets/stg10D/wood_container_texture_list.inc"
+#endif
+    wood_container_texture_list_fields_0(metal_harbor_breakable_container_models_texture_names_1)
+};
+
+Sint16 metal_harbor_breakable_container_models_signed_halfwords[86] = {
+ASSET_metal_harbor_breakable_container_models_signed_halfwords
+};
+
+CnkNormalStream8 metal_harbor_breakable_container_models_vertex_commands = {
+ASSET_metal_harbor_breakable_container_models_vertex_commands
+};
+
+NJS_CNK_MODEL wood_container_chunk_model = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/wood_container_chunk_model.inc"
+#else
+#include "assets/stg10D/wood_container_chunk_model.inc"
+#endif
+    wood_container_chunk_model_fields_0((Sint32*)&metal_harbor_breakable_container_models_vertex_commands, metal_harbor_breakable_container_models_signed_halfwords)
+};
+
+NJS_POINT3 metal_harbor_breakable_container_models_vertex_arrays_1_components[8] = {
+ASSET_metal_harbor_breakable_container_models_vertex_arrays_1_components
+};
+
+NJS_VECTOR metal_harbor_breakable_container_models_vertex_arrays_2_components[8] = {
+ASSET_metal_harbor_breakable_container_models_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_breakable_container_models_vertex_arrays_3_components[20] = {
+ASSET_metal_harbor_breakable_container_models_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_breakable_container_models_vertex_arrays[4] = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_vertex_arrays.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_vertex_arrays.inc"
+#endif
+    { metal_harbor_breakable_container_models_vertex_arrays_fields_0(metal_harbor_breakable_container_models_vertex_arrays_1_components) },
+    { metal_harbor_breakable_container_models_vertex_arrays_fields_1(metal_harbor_breakable_container_models_vertex_arrays_2_components) },
+    { metal_harbor_breakable_container_models_vertex_arrays_fields_2(metal_harbor_breakable_container_models_vertex_arrays_3_components) },
+    { metal_harbor_breakable_container_models_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_breakable_container_models_geometry_meshes_1_materials[10] = {
+ASSET_metal_harbor_breakable_container_models_geometry_meshes_1_materials
+};
+
+GJS_MATERIAL metal_harbor_breakable_container_models_geometry_meshes_2_materials[1] = {
+ASSET_metal_harbor_breakable_container_models_geometry_meshes_2_materials
+};
+
+Uint8 metal_harbor_breakable_container_models_geometry_meshes_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_breakable_container_models_geometry_meshes_1_display_list
+};
+
+Uint8 metal_harbor_breakable_container_models_geometry_meshes_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_breakable_container_models_geometry_meshes_2_display_list
+};
+
+GJS_MESHSET metal_harbor_breakable_container_models_geometry_meshes[2] = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_geometry_meshes.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_geometry_meshes.inc"
+#endif
+    { metal_harbor_breakable_container_models_geometry_meshes_fields_0(metal_harbor_breakable_container_models_geometry_meshes_1_materials, metal_harbor_breakable_container_models_geometry_meshes_1_display_list) },
+    { metal_harbor_breakable_container_models_geometry_meshes_fields_1(metal_harbor_breakable_container_models_geometry_meshes_2_materials, metal_harbor_breakable_container_models_geometry_meshes_2_display_list) },
+};
+
+GJS_MODEL wood_container_model = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/wood_container_model.inc"
+#else
+#include "assets/stg10D/wood_container_model.inc"
+#endif
+    wood_container_model_fields_0(metal_harbor_breakable_container_models_vertex_arrays, NULL, metal_harbor_breakable_container_models_geometry_meshes, NULL)
+};
+
+NJS_TEXNAME metal_harbor_breakable_container_models_texture_list_1_names[1] = { { metal_harbor_sikake_18_128_label_2, 0x0u, 0x0u } };
+
+NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_1 = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_texture_list_1.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_texture_list_1.inc"
+#endif
+    metal_harbor_breakable_container_models_texture_list_1_fields_0(metal_harbor_breakable_container_models_texture_list_1_names)
+};
+
+Sint16 metal_harbor_breakable_container_models_chunk_model_1_polygons[216] = {
+ASSET_metal_harbor_breakable_container_models_chunk_model_1_polygons
+};
+
+CnkNormalStream26 metal_harbor_breakable_container_models_chunk_model_1_vertices = {
+ASSET_metal_harbor_breakable_container_models_chunk_model_1_vertices
+};
+
+NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_1 = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_chunk_model_1.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_chunk_model_1.inc"
+#endif
+    metal_harbor_breakable_container_models_chunk_model_1_fields_0((Sint32*)&metal_harbor_breakable_container_models_chunk_model_1_vertices, metal_harbor_breakable_container_models_chunk_model_1_polygons)
+};
+
+NJS_TEXNAME metal_harbor_breakable_container_models_texture_list_2_names[1] = { { metal_harbor_sikake_18_128_label_2, 0x0u, 0x0u } };
+
+NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_2 = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_texture_list_2.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_texture_list_2.inc"
+#endif
+    metal_harbor_breakable_container_models_texture_list_2_fields_0(metal_harbor_breakable_container_models_texture_list_2_names)
+};
+
+Sint16 metal_harbor_breakable_container_models_chunk_model_2_polygons[132] = {
+ASSET_metal_harbor_breakable_container_models_chunk_model_2_polygons
+};
+
+CnkNormalStream16 metal_harbor_breakable_container_models_chunk_model_2_vertices = {
+ASSET_metal_harbor_breakable_container_models_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_2 = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_chunk_model_2.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_chunk_model_2.inc"
+#endif
+    metal_harbor_breakable_container_models_chunk_model_2_fields_0((Sint32*)&metal_harbor_breakable_container_models_chunk_model_2_vertices, metal_harbor_breakable_container_models_chunk_model_2_polygons)
+};
+
+NJS_TEXNAME metal_harbor_breakable_container_models_texture_list_3_names[1] = { { metal_harbor_sikake_18_128_label_2, 0x0u, 0x0u } };
+
+NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_3 = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_texture_list_3.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_texture_list_3.inc"
+#endif
+    metal_harbor_breakable_container_models_texture_list_3_fields_0(metal_harbor_breakable_container_models_texture_list_3_names)
+};
+
+Sint16 metal_harbor_breakable_container_models_chunk_model_3_polygons[198] = {
+ASSET_metal_harbor_breakable_container_models_chunk_model_3_polygons
+};
+
+CnkNormalStream22 metal_harbor_breakable_container_models_chunk_model_3_vertices = {
+ASSET_metal_harbor_breakable_container_models_chunk_model_3_vertices
+};
+
+NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_3 = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_chunk_model_3.inc"
+#else
+#include "assets/stg10D/metal_harbor_breakable_container_models_chunk_model_3.inc"
+#endif
+    metal_harbor_breakable_container_models_chunk_model_3_fields_0((Sint32*)&metal_harbor_breakable_container_models_chunk_model_3_vertices, metal_harbor_breakable_container_models_chunk_model_3_polygons)
+};
+
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include <common/wood_container.h>
+
+NJS_TEXLIST *white_jungle_breakable_container_models_texture_lists[] = {
+#else
+#include "assets/stg10D/wood_container_runtim.inc"
+
+#include "common/wood_container.h"
+
+extern NJS_TEXLIST wood_container_texture_list;
+extern NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_1;
+extern NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_1;
+extern NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_2;
+extern NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_2;
+extern NJS_TEXLIST metal_harbor_breakable_container_models_texture_list_3;
+extern NJS_CNK_MODEL metal_harbor_breakable_container_models_chunk_model_3;
+
+NJS_TEXLIST *metal_harbor_wood_container_runtime_texture_lists[5] = {
+#endif
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/white_jungle_breakable_container_models_texture_lists.inc"
+#else
+#include "assets/stg10D/metal_harbor_wood_container_runtime_texture_lists.inc"
+#endif
+    metal_harbor_wood_container_runtime_texture_lists_fields_0(&wood_container_texture_list, &metal_harbor_breakable_container_models_texture_list_1, &metal_harbor_breakable_container_models_texture_list_2, &metal_harbor_breakable_container_models_texture_list_3),
+};
+
+WoodFragmentSpec wood_container_resource_descriptor[3] = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/wood_container_resource_descriptor.inc"
+#else
+#include "assets/stg10D/wood_container_resource_descriptor.inc"
+#endif
+    { wood_container_resource_descriptor_fields_0(&metal_harbor_breakable_container_models_texture_list_1, &metal_harbor_breakable_container_models_chunk_model_1) },
+    { wood_container_resource_descriptor_fields_1(&metal_harbor_breakable_container_models_texture_list_2, &metal_harbor_breakable_container_models_chunk_model_2) },
+    { wood_container_resource_descriptor_fields_2(&metal_harbor_breakable_container_models_texture_list_3, &metal_harbor_breakable_container_models_chunk_model_3) },
+};
+
+ModelRenderInfo wood_container_render_bindings[4] = {
+#if defined(BREAKABLE_CONTAINER_MODELS_SHARED_WOOD)
+#include "assets/stg04D/wood_container_word_values.inc"
+#else
+#include "assets/stg10D/wood_container_word_values.inc"
+#endif
+    { wood_container_word_values_fields_0(&wood_container_texture_list, NULL) },
+    { wood_container_word_values_fields_1(&metal_harbor_breakable_container_models_texture_list_1, NULL) },
+    { wood_container_word_values_fields_2(&metal_harbor_breakable_container_models_texture_list_2, NULL) },
+    { wood_container_word_values_fields_3(&metal_harbor_breakable_container_models_texture_list_3, NULL) },
+};
+
+CCL_INFO wood_container_collision_shapes[1] = {
+ASSET_wood_container_collision_shapes
+};

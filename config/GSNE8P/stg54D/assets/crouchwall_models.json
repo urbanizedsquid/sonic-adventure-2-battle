@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_model_01_polygon_commands!.data:0x7b70",
+      "format": "asset:Sint16:1682",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_vertex_commands_01!.data:0x8894",
+      "format": "asset:CnkDiffuseStream451",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_vertex_commands_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_model_02_polygon_commands!.data:0xa4e8",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_vertex_commands_02!.data:0xa56c",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_vertex_commands_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_model_03_polygon_commands!.data:0xa6ec",
+      "format": "asset:Sint16:1682",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_vertex_commands_03!.data:0xb410",
+      "format": "asset:CnkDiffuseStream438",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_vertex_commands_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_model_04_polygon_commands!.data:0xcf94",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_vertex_commands_04!.data:0xd018",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_vertex_commands_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_crouchwall_models_ninja_materials!.data:0xd13c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_crouchwall_models_ninja_materials"
+    },
+    {
+      "symbol": "grind_race_crouchwall_models_indices!.data:0xd150",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_lbl_54_data_D150"
+    }
+  ]
+}

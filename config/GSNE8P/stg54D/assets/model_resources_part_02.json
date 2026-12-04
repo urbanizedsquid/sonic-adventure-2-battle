@@ -1,0 +1,324 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_model_3spring_name!.data:0x1086bc",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_3spring_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_bunchin_name!.data:0x1087f0",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_bunchin_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_ccircle_name!.data:0x1087e8",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_ccircle_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_ccube_name!.data:0x1087d8",
+      "format": "asset:u8:6",
+      "name": "ASSET_pyramid_cave_2p_model_ccube_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_ccyl_name!.data:0x1087d0",
+      "format": "asset:u8:5",
+      "name": "ASSET_pyramid_cave_2p_model_ccyl_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_chaopipe_name!.data:0x108788",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_chaopipe_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_chimney_name!.data:0x108850",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_chimney_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_contchao_name!.data:0x108794",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_contchao_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_contiron_name!.data:0x108748",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_contiron_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_contwood_name!.data:0x10873c",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_contwood_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_cwall_name!.data:0x1087e0",
+      "format": "asset:u8:6",
+      "name": "ASSET_pyramid_cave_2p_model_cwall_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_dmyobj_name!.data:0x108768",
+      "format": "asset:u8:7",
+      "name": "ASSET_pyramid_cave_2p_model_dmyobj_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_efftex_common_name!.data:0x1085f0",
+      "format": "asset:u8:14",
+      "name": "ASSET_pyramid_cave_2p_model_efftex_common_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_eggconttex_name!.data:0x108640",
+      "format": "asset:u8:11",
+      "name": "ASSET_pyramid_cave_2p_model_eggconttex_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_firepot_name!.data:0x108860",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_firepot_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_goalring_name!.data:0x108728",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_goalring_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_ironball2_name!.data:0x1087f8",
+      "format": "asset:u8:10",
+      "name": "ASSET_pyramid_cave_2p_model_ironball2_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_itemboxballoon_name!.data:0x10870c",
+      "format": "asset:u8:15",
+      "name": "ASSET_pyramid_cave_2p_model_itemboxballoon_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_kddrngc_name!.data:0x1087a8",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_kddrngc_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_kddrngl_name!.data:0x1087a0",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_kddrngl_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_kdspring_name!.data:0x1087b0",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_kdspring_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_kdspringb_name!.data:0x1087bc",
+      "format": "asset:u8:10",
+      "name": "ASSET_pyramid_cave_2p_model_kdspringb_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_levupdai_name!.data:0x10871c",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_levupdai_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_linklink_name!.data:0x108884",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_linklink_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_msger_name!.data:0x108754",
+      "format": "asset:u8:6",
+      "name": "ASSET_pyramid_cave_2p_model_msger_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_neon_name!.data:0x108858",
+      "format": "asset:u8:5",
+      "name": "ASSET_pyramid_cave_2p_model_neon_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_objtex_common_name!.data:0x108600",
+      "format": "asset:u8:14",
+      "name": "ASSET_pyramid_cave_2p_model_objtex_common_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_objtex_stg28_name!.data:0x108610",
+      "format": "asset:u8:13",
+      "name": "ASSET_pyramid_cave_2p_model_objtex_stg28_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_objtex_stg54_name!.data:0x108620",
+      "format": "asset:u8:13",
+      "name": "ASSET_pyramid_cave_2p_model_objtex_stg54_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_path_table_03!.data:0x112dc0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:646",
+      "name": "ASSET_pyramid_cave_2p_model_path_table_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_path_table_04!.data:0x116048",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:646",
+      "name": "ASSET_pyramid_cave_2p_model_path_table_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_path_table_05!.data:0x1192d0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:329",
+      "name": "ASSET_pyramid_cave_2p_model_path_table_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_pskull_name!.data:0x108780",
+      "format": "asset:u8:7",
+      "name": "ASSET_pyramid_cave_2p_model_pskull_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_ring_circle_name!.data:0x1086a0",
+      "format": "asset:u8:12",
+      "name": "ASSET_pyramid_cave_2p_model_ring_circle_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_ring_linear_name!.data:0x108694",
+      "format": "asset:u8:12",
+      "name": "ASSET_pyramid_cave_2p_model_ring_linear_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_savepoint_name!.data:0x1086d8",
+      "format": "asset:u8:10",
+      "name": "ASSET_pyramid_cave_2p_model_savepoint_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_ship_name!.data:0x108870",
+      "format": "asset:u8:5",
+      "name": "ASSET_pyramid_cave_2p_model_ship_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_skull_name!.data:0x108778",
+      "format": "asset:u8:6",
+      "name": "ASSET_pyramid_cave_2p_model_skull_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_solidbox_name!.data:0x10875c",
+      "format": "asset:u8:9",
+      "name": "ASSET_pyramid_cave_2p_model_solidbox_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_sphere_name!.data:0x1087c8",
+      "format": "asset:u8:7",
+      "name": "ASSET_pyramid_cave_2p_model_sphere_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_stg28_fire_red_name!.data:0x108630",
+      "format": "asset:u8:15",
+      "name": "ASSET_pyramid_cave_2p_model_stg28_fire_red_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_swdrngc_name!.data:0x108840",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_swdrngc_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_swdrngl_name!.data:0x108838",
+      "format": "asset:u8:8",
+      "name": "ASSET_pyramid_cave_2p_model_swdrngl_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_udreel_name!.data:0x108734",
+      "format": "asset:u8:7",
+      "name": "ASSET_pyramid_cave_2p_model_udreel_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_vertices!.data:0x11aea8",
+      "format": "asset:Fields_R_u32_u32_A4_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_pyramid_cave_2p_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_wall_name!.data:0x108848",
+      "format": "asset:u8:5",
+      "name": "ASSET_pyramid_cave_2p_model_wall_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_warp_name!.data:0x108868",
+      "format": "asset:u8:5",
+      "name": "ASSET_pyramid_cave_2p_model_warp_name"
+    },
+    {
+      "symbol": "stg54_bigjump_name!.data:0x1086c4",
+      "format": "asset:u8:11",
+      "name": "ASSET_stg54_bigjump_name"
+    },
+    {
+      "symbol": "stg54_e_1000_name!.data:0x108814",
+      "format": "asset:u8:7",
+      "name": "ASSET_stg54_e_1000_name"
+    },
+    {
+      "symbol": "stg54_e_ghost_name!.data:0x108804",
+      "format": "asset:u8:8",
+      "name": "ASSET_stg54_e_ghost_name"
+    },
+    {
+      "symbol": "stg54_e_gold_name!.data:0x108824",
+      "format": "asset:u8:7",
+      "name": "ASSET_stg54_e_gold_name"
+    },
+    {
+      "symbol": "stg54_e_path_name!.data:0x10881c",
+      "format": "asset:u8:7",
+      "name": "ASSET_stg54_e_path_name"
+    },
+    {
+      "symbol": "stg54_e_saru_name!.data:0x10880c",
+      "format": "asset:u8:7",
+      "name": "ASSET_stg54_e_saru_name"
+    },
+    {
+      "symbol": "stg54_g_light_sw_name!.data:0x108878",
+      "format": "asset:u8:11",
+      "name": "ASSET_stg54_g_light_sw_name"
+    },
+    {
+      "symbol": "stg54_itembox_name!.data:0x1086f0",
+      "format": "asset:u8:11",
+      "name": "ASSET_stg54_itembox_name"
+    },
+    {
+      "symbol": "stg54_itemboxair_name!.data:0x1086fc",
+      "format": "asset:u8:14",
+      "name": "ASSET_stg54_itemboxair_name"
+    },
+    {
+      "symbol": "stg54_kasoku_name!.data:0x1086d0",
+      "format": "asset:u8:8",
+      "name": "ASSET_stg54_kasoku_name"
+    },
+    {
+      "symbol": "stg54_light_sw_name!.data:0x10882c",
+      "format": "asset:u8:9",
+      "name": "ASSET_stg54_light_sw_name"
+    },
+    {
+      "symbol": "stg54_ring_name!.data:0x10868c",
+      "format": "asset:u8:8",
+      "name": "ASSET_stg54_ring_name"
+    },
+    {
+      "symbol": "stg54_soap_sw_name!.data:0x108770",
+      "format": "asset:u8:8",
+      "name": "ASSET_stg54_soap_sw_name"
+    },
+    {
+      "symbol": "stg54_spra_name!.data:0x1086ac",
+      "format": "asset:u8:8",
+      "name": "ASSET_stg54_spra_name"
+    },
+    {
+      "symbol": "stg54_sprb_name!.data:0x1086b4",
+      "format": "asset:u8:8",
+      "name": "ASSET_stg54_sprb_name"
+    },
+    {
+      "symbol": "stg54_switch_name!.data:0x1086e4",
+      "format": "asset:u8:10",
+      "name": "ASSET_stg54_switch_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_model_polygons!.data:0x11ae74",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_model_polygons"
+    }
+  ]
+}

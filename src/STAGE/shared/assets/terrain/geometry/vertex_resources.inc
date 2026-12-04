@@ -1,0 +1,380 @@
+#include "assets/stg25D/vertex_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#ifndef STG25_GHOST_VARIANTS_ONLY
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+typedef struct CnkNormalStream101 {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[101];
+    Uint32 end;
+} CnkNormalStream101;
+size_assert(CnkNormalStream101, 2436);
+
+typedef struct CnkNormalStream15 {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[15];
+    Uint32 end;
+} CnkNormalStream15;
+size_assert(CnkNormalStream15, 372);
+
+typedef struct CnkNormalStream99 {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[99];
+    Uint32 end;
+} CnkNormalStream99;
+size_assert(CnkNormalStream99, 2388);
+#endif
+
+extern CnkNormalStream15 death_chamber_vertex_resources_chunk_object_1_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_1_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_1;
+extern Sint16 death_chamber_vertex_resources_chunk_object_2_model_polygons[74];
+extern CnkNormalStream15 death_chamber_vertex_resources_chunk_object_2_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_2_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_2;
+extern Sint16 death_chamber_vertex_resources_chunk_object_3_model_polygons[904];
+extern CnkNormalStream99 death_chamber_vertex_resources_chunk_object_3_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_3_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_3;
+extern Sint16 death_chamber_vertex_resources_chunk_object_4_model_polygons[80];
+extern CnkNormalStream15 death_chamber_vertex_resources_chunk_object_4_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_4_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_4;
+extern Sint16 death_chamber_vertex_resources_chunk_object_5_model_polygons[80];
+extern CnkNormalStream15 death_chamber_vertex_resources_chunk_object_5_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_5_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_5;
+extern Sint16 death_chamber_vertex_resources_chunk_object_6_model_polygons[874];
+extern CnkNormalStream101 death_chamber_vertex_resources_chunk_object_6_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_6_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_6;
+extern Sint16 death_chamber_vertex_resources_chunk_object_7_model_polygons[76];
+extern CnkNormalStream15 death_chamber_vertex_resources_chunk_object_7_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_7_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_7;
+extern Sint16 death_chamber_vertex_resources_chunk_object_8_model_polygons[76];
+extern CnkNormalStream15 death_chamber_vertex_resources_chunk_object_8_model_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_8_model;
+extern NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_8;
+extern Sint16 death_chamber_vertex_resources_polygons[888];
+extern CnkNormalStream99 death_chamber_vertex_resources_vertices;
+extern NJS_CNK_MODEL death_chamber_vertex_resources_chunk_model_9;
+extern Sint16 death_chamber_vertex_resources_chunk_object_1_model_polygon_list[74];
+
+#ifndef STG25_GHOST_VARIANTS_ONLY
+CnkNormalStream15 death_chamber_vertex_resources_chunk_object_1_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_1_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_1_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_1_model.inc"
+    death_chamber_vertex_resources_chunk_object_1_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_1_model_vertices, death_chamber_vertex_resources_chunk_object_1_model_polygon_list)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_1 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_1.inc"
+    death_chamber_vertex_resources_chunk_object_1_fields_0(&death_chamber_vertex_resources_chunk_object_1_model, NULL, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_2_model_polygons[74] = {
+ASSET_death_chamber_vertex_resources_chunk_object_2_model_polygons
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_chunk_object_2_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_2_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_2_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_2_model.inc"
+    death_chamber_vertex_resources_chunk_object_2_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_2_model_vertices, death_chamber_vertex_resources_chunk_object_2_model_polygons)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_2 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_2.inc"
+    death_chamber_vertex_resources_chunk_object_2_fields_0(&death_chamber_vertex_resources_chunk_object_2_model, NULL, &death_chamber_vertex_resources_chunk_object_1)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_3_model_polygons[904] = {
+ASSET_death_chamber_vertex_resources_chunk_object_3_model_polygons
+};
+
+CnkNormalStream99 death_chamber_vertex_resources_chunk_object_3_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_3_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_3_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_3_model.inc"
+    death_chamber_vertex_resources_chunk_object_3_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_3_model_vertices, death_chamber_vertex_resources_chunk_object_3_model_polygons)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_3 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_3.inc"
+    death_chamber_vertex_resources_chunk_object_3_fields_0(&death_chamber_vertex_resources_chunk_object_3_model, &death_chamber_vertex_resources_chunk_object_2, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_4_model_polygons[80] = {
+ASSET_death_chamber_vertex_resources_chunk_object_4_model_polygons
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_chunk_object_4_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_4_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_4_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_4_model.inc"
+    death_chamber_vertex_resources_chunk_object_4_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_4_model_vertices, death_chamber_vertex_resources_chunk_object_4_model_polygons)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_4 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_4.inc"
+    death_chamber_vertex_resources_chunk_object_4_fields_0(&death_chamber_vertex_resources_chunk_object_4_model, NULL, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_5_model_polygons[80] = {
+ASSET_death_chamber_vertex_resources_chunk_object_5_model_polygons
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_chunk_object_5_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_5_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_5_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_5_model.inc"
+    death_chamber_vertex_resources_chunk_object_5_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_5_model_vertices, death_chamber_vertex_resources_chunk_object_5_model_polygons)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_5 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_5.inc"
+    death_chamber_vertex_resources_chunk_object_5_fields_0(&death_chamber_vertex_resources_chunk_object_5_model, NULL, &death_chamber_vertex_resources_chunk_object_4)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_6_model_polygons[874] = {
+ASSET_death_chamber_vertex_resources_chunk_object_6_model_polygons
+};
+
+CnkNormalStream101 death_chamber_vertex_resources_chunk_object_6_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_6_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_6_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_6_model.inc"
+    death_chamber_vertex_resources_chunk_object_6_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_6_model_vertices, death_chamber_vertex_resources_chunk_object_6_model_polygons)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_6 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_6.inc"
+    death_chamber_vertex_resources_chunk_object_6_fields_0(&death_chamber_vertex_resources_chunk_object_6_model, &death_chamber_vertex_resources_chunk_object_5, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_7_model_polygons[76] = {
+ASSET_death_chamber_vertex_resources_chunk_object_7_model_polygons
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_chunk_object_7_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_7_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_7_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_7_model.inc"
+    death_chamber_vertex_resources_chunk_object_7_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_7_model_vertices, death_chamber_vertex_resources_chunk_object_7_model_polygons)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_7 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_7.inc"
+    death_chamber_vertex_resources_chunk_object_7_fields_0(&death_chamber_vertex_resources_chunk_object_7_model, NULL, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_8_model_polygons[76] = {
+ASSET_death_chamber_vertex_resources_chunk_object_8_model_polygons
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_chunk_object_8_model_vertices = {
+ASSET_death_chamber_vertex_resources_chunk_object_8_model_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_8_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_8_model.inc"
+    death_chamber_vertex_resources_chunk_object_8_model_fields_0((Sint32*)&death_chamber_vertex_resources_chunk_object_8_model_vertices, death_chamber_vertex_resources_chunk_object_8_model_polygons)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_8 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_8.inc"
+    death_chamber_vertex_resources_chunk_object_8_fields_0(&death_chamber_vertex_resources_chunk_object_8_model, NULL, &death_chamber_vertex_resources_chunk_object_7)
+};
+
+Sint16 death_chamber_vertex_resources_polygons[888] = {
+ASSET_death_chamber_vertex_resources_polygons
+};
+
+CnkNormalStream99 death_chamber_vertex_resources_vertices = {
+ASSET_death_chamber_vertex_resources_vertices
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_model_9 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_model_9.inc"
+    death_chamber_vertex_resources_chunk_model_9_fields_0((Sint32*)&death_chamber_vertex_resources_vertices, death_chamber_vertex_resources_polygons)
+};
+
+#endif
+
+NJS_CNK_OBJECT ghost_enemy_chunk_object_01 = {
+#include "assets/stg25D/ghost_enemy_chunk_object_01.inc"
+    ghost_enemy_chunk_object_01_fields_0(&death_chamber_vertex_resources_chunk_model_9, &death_chamber_vertex_resources_chunk_object_8, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_9_model_polygon_list[74] = {
+ASSET_death_chamber_vertex_resources_chunk_object_9_model_polygon_list
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_vertex_list_1 = {
+ASSET_death_chamber_vertex_resources_vertex_list_1
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_9_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_9_model.inc"
+    death_chamber_vertex_resources_chunk_object_9_model_fields_0((Sint32*)&death_chamber_vertex_resources_vertex_list_1, death_chamber_vertex_resources_chunk_object_9_model_polygon_list)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_9 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_9.inc"
+    death_chamber_vertex_resources_chunk_object_9_fields_0(&death_chamber_vertex_resources_chunk_object_9_model, NULL, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_10_model_polygon_list[74] = {
+ASSET_death_chamber_vertex_resources_chunk_object_10_model_polygon_list
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_vertex_list_2 = {
+ASSET_death_chamber_vertex_resources_vertex_list_2
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_10_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_10_model.inc"
+    death_chamber_vertex_resources_chunk_object_10_model_fields_0((Sint32*)&death_chamber_vertex_resources_vertex_list_2, death_chamber_vertex_resources_chunk_object_10_model_polygon_list)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_10 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_10.inc"
+    death_chamber_vertex_resources_chunk_object_10_fields_0(&death_chamber_vertex_resources_chunk_object_10_model, NULL, &death_chamber_vertex_resources_chunk_object_9)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_model_12_polygon_list[882] = {
+ASSET_death_chamber_vertex_resources_chunk_model_12_polygon_list
+};
+
+CnkNormalStream99 death_chamber_vertex_resources_vertex_list_3 = {
+ASSET_death_chamber_vertex_resources_vertex_list_3
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_model_12 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_model_12.inc"
+    death_chamber_vertex_resources_chunk_model_12_fields_0((Sint32*)&death_chamber_vertex_resources_vertex_list_3, death_chamber_vertex_resources_chunk_model_12_polygon_list)
+};
+
+NJS_CNK_OBJECT ghost_enemy_chunk_object_02 = {
+#include "assets/stg25D/ghost_enemy_chunk_object_02.inc"
+    ghost_enemy_chunk_object_02_fields_0(&death_chamber_vertex_resources_chunk_model_12, &death_chamber_vertex_resources_chunk_object_10, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_11_model_polygon_list[74] = {
+ASSET_death_chamber_vertex_resources_chunk_object_11_model_polygon_list
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_vertex_list_4 = {
+ASSET_death_chamber_vertex_resources_vertex_list_4
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_11_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_11_model.inc"
+    death_chamber_vertex_resources_chunk_object_11_model_fields_0((Sint32*)&death_chamber_vertex_resources_vertex_list_4, death_chamber_vertex_resources_chunk_object_11_model_polygon_list)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_11 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_11.inc"
+    death_chamber_vertex_resources_chunk_object_11_fields_0(&death_chamber_vertex_resources_chunk_object_11_model, NULL, NULL)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_object_12_model_polygon_list[74] = {
+ASSET_death_chamber_vertex_resources_chunk_object_12_model_polygon_list
+};
+
+CnkNormalStream15 death_chamber_vertex_resources_vertex_list_5 = {
+ASSET_death_chamber_vertex_resources_vertex_list_5
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_object_12_model = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_12_model.inc"
+    death_chamber_vertex_resources_chunk_object_12_model_fields_0((Sint32*)&death_chamber_vertex_resources_vertex_list_5, death_chamber_vertex_resources_chunk_object_12_model_polygon_list)
+};
+
+NJS_CNK_OBJECT death_chamber_vertex_resources_chunk_object_12 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_object_12.inc"
+    death_chamber_vertex_resources_chunk_object_12_fields_0(&death_chamber_vertex_resources_chunk_object_12_model, NULL, &death_chamber_vertex_resources_chunk_object_11)
+};
+
+Sint16 death_chamber_vertex_resources_chunk_model_15_polygon_list[896] = {
+ASSET_death_chamber_vertex_resources_chunk_model_15_polygon_list
+};
+
+CnkNormalStream99 death_chamber_vertex_resources_vertex_list_6 = {
+ASSET_death_chamber_vertex_resources_vertex_list_6
+};
+
+NJS_CNK_MODEL death_chamber_vertex_resources_chunk_model_15 = {
+#include "assets/stg25D/death_chamber_vertex_resources_chunk_model_15.inc"
+    death_chamber_vertex_resources_chunk_model_15_fields_0((Sint32*)&death_chamber_vertex_resources_vertex_list_6, death_chamber_vertex_resources_chunk_model_15_polygon_list)
+};
+
+NJS_CNK_OBJECT ghost_enemy_chunk_object_03 = {
+#include "assets/stg25D/ghost_enemy_chunk_object_03.inc"
+    ghost_enemy_chunk_object_03_fields_0(&death_chamber_vertex_resources_chunk_model_15, &death_chamber_vertex_resources_chunk_object_12, NULL)
+};
+
+NJS_MKEY_A death_chamber_vertex_resources_angle_keys_1[2] = {
+ASSET_death_chamber_vertex_resources_angle_keys_1
+};
+
+NJS_MKEY_A death_chamber_vertex_resources_angle_keys_2[2] = {
+ASSET_death_chamber_vertex_resources_angle_keys_2
+};
+
+#ifndef STG25_GHOST_VARIANTS_ONLY
+NJS_MDATA2 death_chamber_vertex_resources_motion_tracks_1[3] = {
+#include "assets/stg25D/death_chamber_vertex_resources_motion_tracks_1.inc"
+    { death_chamber_vertex_resources_motion_tracks_1_fields_0(NULL, NULL) },
+    { death_chamber_vertex_resources_motion_tracks_1_fields_1(NULL, death_chamber_vertex_resources_angle_keys_1) },
+    { death_chamber_vertex_resources_motion_tracks_1_fields_2(NULL, death_chamber_vertex_resources_angle_keys_2) },
+};
+
+NJS_MOTION ghost_enemy_motion_01 = {
+#include "assets/stg25D/ghost_enemy_motion_01.inc"
+    ghost_enemy_motion_01_fields_0(death_chamber_vertex_resources_motion_tracks_1)
+};
+
+NJS_MKEY_A death_chamber_vertex_resources_angle_keys_3[2] = {
+ASSET_death_chamber_vertex_resources_angle_keys_3
+};
+
+NJS_MKEY_A death_chamber_vertex_resources_angle_keys_4[2] = {
+ASSET_death_chamber_vertex_resources_angle_keys_4
+};
+
+NJS_MDATA2 death_chamber_vertex_resources_motion_tracks_2[3] = {
+#include "assets/stg25D/death_chamber_vertex_resources_motion_tracks_2.inc"
+    { death_chamber_vertex_resources_motion_tracks_2_fields_0(NULL, NULL) },
+    { death_chamber_vertex_resources_motion_tracks_2_fields_1(NULL, death_chamber_vertex_resources_angle_keys_3) },
+    { death_chamber_vertex_resources_motion_tracks_2_fields_2(NULL, death_chamber_vertex_resources_angle_keys_4) },
+};
+
+NJS_MOTION ghost_enemy_motion_02 = {
+#include "assets/stg25D/ghost_enemy_motion_02.inc"
+    ghost_enemy_motion_02_fields_0(death_chamber_vertex_resources_motion_tracks_2)
+};
+#endif

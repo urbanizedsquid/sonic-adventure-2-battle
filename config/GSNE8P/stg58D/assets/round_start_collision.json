@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_01_materials!.data:0x21fb8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_01_materials"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_01_normals!.data:0x22020",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_01_normals"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_01_positions!.data:0x21ff0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_01_positions"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_02_materials!.data:0x220b0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_02_materials"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_02_normals!.data:0x22118",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_02_normals"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_02_positions!.data:0x220e8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_02_positions"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_03_materials!.data:0x221a8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_03_materials"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_03_normals!.data:0x22210",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_03_normals"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_03_positions!.data:0x221e0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_iron_gate_2p_round_start_collision_and_lights_03_positions"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_01_model_face_indices!.data:0x21fcc",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_58_data_21FCC"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_02_model_face_indices!.data:0x220c4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_58_data_220C4"
+    },
+    {
+      "symbol": "iron_gate_2p_round_start_collision_and_lights_03_model_face_indices!.data:0x221bc",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_58_data_221BC"
+    }
+  ]
+}

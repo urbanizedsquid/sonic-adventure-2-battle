@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_jungle_surface_texture_group_vertex_list!.data:0xe30",
+      "format": "asset:Fields_R_u32_u16_u16_A26_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_green_forest_jungle_surface_texture_group_vertex_list"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_texture_group_chunk_model_polygon_list!.data:0xc48",
+      "format": "asset:Sint16:244",
+      "name": "ASSET_green_forest_jungle_surface_texture_group_chunk_model_polygon_list"
+    }
+  ]
+}

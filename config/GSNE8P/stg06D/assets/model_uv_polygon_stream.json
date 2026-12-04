@@ -1,0 +1,239 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_24_model_polygons!.data:0x925a0",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_24_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_24_model_vertices!.data:0x93210",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_24_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_1_model_vertices!.data:0x80e00",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_2_model_polygons!.data:0x8127c",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_2_model_vertices!.data:0x82210",
+      "format": "asset:CnkNormalStream232",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_3_model_polygons!.data:0x8382c",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_3_model_vertices!.data:0x83888",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_4_model_polygons!.data:0x8398c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_4_model_vertices!.data:0x83afc",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_5_model_polygons!.data:0x83d20",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_5_model_vertices!.data:0x84074",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_6_model_polygons!.data:0x84478",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_6_model_vertices!.data:0x844d4",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_7_model_polygons!.data:0x845d8",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_7_model_vertices!.data:0x84748",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_8_model_polygons!.data:0x8496c",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_8_model_vertices!.data:0x85660",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_9_model_polygons!.data:0x8688c",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_9_model_vertices!.data:0x86e84",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_10_model_polygons!.data:0x878a0",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_10_model_vertices!.data:0x87f78",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_11_model_polygons!.data:0x88a3c",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_11_model_vertices!.data:0x88b3c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_12_model_polygons!.data:0x88dd8",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_12_model_vertices!.data:0x893d0",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_13_model_polygons!.data:0x89d5c",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_13_model_vertices!.data:0x8a44c",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_14_model_polygons!.data:0x8ae68",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_14_model_vertices!.data:0x8b280",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_15_model_polygons!.data:0x8ba14",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_15_model_vertices!.data:0x8bee8",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_16_model_polygons!.data:0x8c6ac",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_16_model_vertices!.data:0x8c800",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_17_model_polygons!.data:0x8ca9c",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_17_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_17_model_vertices!.data:0x8d2c8",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_17_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_18_model_polygons!.data:0x8df54",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_18_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_18_model_vertices!.data:0x8e710",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_18_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_19_model_polygons!.data:0x8ef4c",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_19_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_19_model_vertices!.data:0x8f150",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_19_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_20_model_polygons!.data:0x8f71c",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_20_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_20_model_vertices!.data:0x8f8cc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_20_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_21_model_polygons!.data:0x8faa8",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_21_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_21_model_vertices!.data:0x8fc20",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_21_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_22_model_polygons!.data:0x9003c",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_22_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_22_model_vertices!.data:0x90248",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_22_model_vertices"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_23_model_polygons!.data:0x90514",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_23_model_polygons"
+    },
+    {
+      "symbol": "sky_rail_normal_chunk_bank_chunk_object_23_model_vertices!.data:0x91044",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_sky_rail_normal_chunk_bank_chunk_object_23_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_staff_rotation_base_gain!.rodata:0x2b8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_hidden_base_2p_staff_effect_double_constant_01"
+    },
+    {
+      "symbol": "hidden_base_2p_staff_rotation_cosine_amplitude!.rodata:0x2c0",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_hidden_base_2p_staff_effect_double_constant_02"
+    },
+    {
+      "symbol": "hiddenbase_2p_o_staff_float_value!.rodata:0x2c8",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_staff_effect_float_constant_01"
+    },
+    {
+      "symbol": "hidden_base_2p_stage_constants_2b8_2dc_velocity_y!.rodata:0x2cc",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_staff_effect_float_constant_02"
+    },
+    {
+      "symbol": "hidden_base_2p_staff_ground_probe_height_offset!.rodata:0x2d0",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_staff_effect_float_constant_03"
+    },
+    {
+      "symbol": "hidden_base_2p_staff_spawn_break_effects_debris_speed!.rodata:0x2d4",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_staff_effect_float_constant_04"
+    },
+    {
+      "symbol": "hidden_base_2p_staff_spawn_break_effects_debris_dispersion!.rodata:0x2d8",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_staff_effect_float_constant_05"
+    }
+  ]
+}

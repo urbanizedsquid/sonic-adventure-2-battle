@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "alMemoryCardRetainedSentinel!.data:0x6ed0",
+      "format": "asset:s32",
+      "name": "ASSET_alMemoryCardRetainedSentinel"
+    },
+    {
+      "symbol": "memory_card_card_bloken_text!.rodata:0x5d08",
+      "format": "asset:u8:16",
+      "name": "ASSET_memory_card_card_bloken_text"
+    },
+    {
+      "symbol": "memory_card_card_mount_text!.rodata:0x5ce8",
+      "format": "asset:u8:13",
+      "name": "ASSET_memory_card_card_mount_text"
+    },
+    {
+      "symbol": "memory_card_mount_error_text!.rodata:0x5cf8",
+      "format": "asset:u8:16",
+      "name": "ASSET_memory_card_mount_error_text"
+    },
+    {
+      "symbol": "memory_card_mount_success_text!.rodata:0x5d24",
+      "format": "asset:u8:18",
+      "name": "ASSET_memory_card_mount_success_text"
+    },
+    {
+      "symbol": "memory_card_no_card_in_slot_1d_format!.rodata:0x5cbc",
+      "format": "asset:u8:21",
+      "name": "ASSET_memory_card_no_card_in_slot_1d_format"
+    },
+    {
+      "symbol": "memory_card_unmount_slot_1d_format!.rodata:0x5cd4",
+      "format": "asset:u8:18",
+      "name": "ASSET_memory_card_unmount_slot_1d_format"
+    },
+    {
+      "symbol": "memory_card_unmount_text!.rodata:0x5d18",
+      "format": "asset:u8:12",
+      "name": "ASSET_memory_card_unmount_text"
+    },
+    {
+      "symbol": "memory_card_write_error_text!.rodata:0x5c98",
+      "format": "asset:u8:15",
+      "name": "ASSET_memory_card_write_error_text"
+    },
+    {
+      "symbol": "memory_card_write_success_text!.rodata:0x5ca8",
+      "format": "asset:u8:17",
+      "name": "ASSET_memory_card_write_success_text"
+    }
+  ]
+}

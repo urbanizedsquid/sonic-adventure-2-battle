@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_collision_shapes!.data:0x7d4b4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kumi_enemy_collision_shapes"
+    },
+    {
+      "symbol": "cosmic_wall_2p_kumi_enemy_chunk_model_polygon_commands!.data:0x7c774",
+      "format": "asset:Sint16:498",
+      "name": "ASSET_lbl_53_data_7C774"
+    },
+    {
+      "symbol": "cosmic_wall_2p_enemy_scene_vertex_commands!.data:0x7cb58",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_cosmic_wall_2p_enemy_scene_vertex_commands"
+    },
+    {
+      "symbol": "cosmicwall_2p_enemy_scene_halfwords!.data:0x7d1e4",
+      "format": "asset:Sint16:342",
+      "name": "ASSET_lbl_53_data_7D1E4"
+    }
+  ]
+}

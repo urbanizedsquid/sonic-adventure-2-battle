@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_path_bomber_body_model_polygons!.data:0xdfe74",
+      "format": "asset:Sint16:650",
+      "name": "ASSET_meteor_herd_path_bomber_body_model_polygons"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_models_dfc80_model_vertex_commands!.data:0xdfc80",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_meteor_herd_path_bomber_models_vertices_03"
+    }
+  ]
+}

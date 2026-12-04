@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_fire_pot_base_scale!.rodata:0x1d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_rodata_1D8"
+    },
+    {
+      "symbol": "death_chamber_2p_fire_pot_initial_flame_texture_phase_range!.rodata:0x1dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_rodata_1DC"
+    }
+  ]
+}

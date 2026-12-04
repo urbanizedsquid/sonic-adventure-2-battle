@@ -1,0 +1,174 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_movable_switch_models_03_opaque_mesh_sets_display_list!.data:0x68820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_movable_switch_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_03_opaque_mesh_sets_mesh_materials!.data:0x687c8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_movable_switch_models_03_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_03_vertex_arrays_normals_01!.data:0x68720",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_mad_space_2p_movable_switch_models_03_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_03_vertex_arrays_positions!.data:0x686d8",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_mad_space_2p_movable_switch_models_03_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_03_vertex_arrays_uvs_02!.data:0x68768",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mad_space_2p_movable_switch_models_03_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_04_opaque_mesh_sets_display_list!.data:0x68a20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_movable_switch_models_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_04_opaque_mesh_sets_mesh_materials!.data:0x689bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_movable_switch_models_04_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_04_vertex_arrays_normals_01!.data:0x68914",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_mad_space_2p_movable_switch_models_04_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_04_vertex_arrays_positions!.data:0x688cc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_mad_space_2p_movable_switch_models_04_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_04_vertex_arrays_uvs_02!.data:0x6895c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mad_space_2p_movable_switch_models_04_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_opaque_mesh_sets_mesh_materials!.data:0x69338",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_opaque_mesh_sets_mesh_materials_01!.data:0x69388",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_opaque_mesh_sets_mesh_materials_02!.data:0x69390",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_06_materials!.data:0x6972c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_movable_switch_models_06_materials"
+    },
+    {
+      "symbol": "mad_space_2p_switch_movable_chunk_model_polygon_commands!.data:0x680ec",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_lbl_50_data_680EC"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_mesh_sets_polygon_indices!.data:0x69740",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_mad_space_2p_movable_switch_models_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_vector_keys_04!.data:0x6862c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_movable_switch_models_vector_keys_04"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_vector_keys_05!.data:0x6864c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_movable_switch_models_vector_keys_05"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_vertices!.data:0x681a8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_mad_space_2p_movable_switch_models_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_01_vertices!.data:0x67790",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_mad_space_2p_movable_switch_models_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_02_vertices!.data:0x68438",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_mad_space_2p_movable_switch_models_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_opaque_mesh_sets_display_list!.data:0x693a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_opaque_mesh_sets_display_list_01!.data:0x69400",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_opaque_mesh_sets_display_list_02!.data:0x69500",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_vertex_arrays_normals_01!.data:0x68d9c",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_vertex_arrays_positions!.data:0x68acc",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_05_vertex_arrays_uvs_02!.data:0x6906c",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_mad_space_2p_movable_switch_models_05_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_06_normals!.data:0x698b0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_mad_space_2p_movable_switch_models_06_normals"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_06_positions!.data:0x697d8",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_mad_space_2p_movable_switch_models_06_positions"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_polygons_01!.data:0x671a0",
+      "format": "asset:Sint16:759",
+      "name": "ASSET_mad_space_2p_movable_switch_models_polygons_01"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_polygons_02!.data:0x682e4",
+      "format": "asset:Sint16:169",
+      "name": "ASSET_mad_space_2p_movable_switch_models_polygons_02"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_vector_keys_01!.data:0x67f0c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_mad_space_2p_movable_switch_models_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_vector_keys_02!.data:0x67f8c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_mad_space_2p_movable_switch_models_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_2p_movable_switch_models_vector_keys_03!.data:0x6800c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_mad_space_2p_movable_switch_models_vector_keys_03"
+    }
+  ]
+}

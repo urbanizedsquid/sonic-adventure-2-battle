@@ -1,0 +1,9 @@
+#if defined(COMPOSITE_ENEMY_TEXTURE_NAME_ROUGE)
+#define COMPOSITE_ENEMY_TEXTURE_NAME cannons_core_rouge_enemy_texture_name_enemy6_name
+#define COMPOSITE_ENEMY_TEXTURE_ALIGNMENT __attribute__((aligned(4)))
+#else
+#define COMPOSITE_ENEMY_TEXTURE_NAME meteor_herd_composite_enemy_texture_model_enemy6_texture_name
+#define COMPOSITE_ENEMY_TEXTURE_ALIGNMENT
+#endif
+
+char COMPOSITE_ENEMY_TEXTURE_NAME[7] COMPOSITE_ENEMY_TEXTURE_ALIGNMENT = "enemy6";

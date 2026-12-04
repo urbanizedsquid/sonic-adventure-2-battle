@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "rotatingPlatformCenterShadowScale!.data:0x65690",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformCenterShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformEndShadowScale!.data:0x65694",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformEndShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformParticleScalar!.data:0x65698",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformParticleScalar"
+    }
+  ]
+}

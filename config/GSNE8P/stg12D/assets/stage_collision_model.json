@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "StageModelLargeRadius!.rodata:0x1cc",
+      "format": "asset:f32:1",
+      "name": "ASSET_StageModelLargeRadius"
+    },
+    {
+      "symbol": "StageModelMediumRadius!.rodata:0x1d0",
+      "format": "asset:f32:1",
+      "name": "ASSET_StageModelMediumRadius"
+    },
+    {
+      "symbol": "StageModelRadiusMargin!.rodata:0x1c8",
+      "format": "asset:f32:1",
+      "name": "ASSET_StageModelRadiusMargin"
+    },
+    {
+      "symbol": "StageModelSmallRadius!.rodata:0x1d4",
+      "format": "asset:f32:1",
+      "name": "ASSET_StageModelSmallRadius"
+    }
+  ]
+}

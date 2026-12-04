@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_dgg0110_model_polygon_list!.data:0x123d50",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_shared_chain_enemy_polygon_list_copy_1"
+    }
+  ]
+}

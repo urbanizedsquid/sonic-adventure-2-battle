@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_shelf_float_value!.rodata:0x31c",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_18_rodata_31C"
+    },
+    {
+      "symbol": "dry_lagoon_shelf_float_one!.rodata:0x318",
+      "format": "asset:float:1",
+      "name": "ASSET_dry_lagoon_shelf_float_one"
+    },
+    {
+      "symbol": "dry_lagoon_shelf_parameters!.rodata:0x320",
+      "format": "asset:float:2",
+      "name": "ASSET_dry_lagoon_shelf_parameters"
+    }
+  ]
+}

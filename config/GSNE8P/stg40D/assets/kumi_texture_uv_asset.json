@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_kumi_texture_uv_kumi_uv_program!.data:0xfcf54",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A17_R_s16_s16_E_E_R_s16_s16_A30_R_s16_s16_E_E_R_s16_s16_A10_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A17_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A11_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A11_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_E",
+      "name": "ASSET_final_chase_kumi_texture_uv_kumi_uv_program"
+    },
+    {
+      "symbol": "kumi_enemy_collision_shapes!.data:0xfd224",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kumi_enemy_collision_shapes"
+    },
+    {
+      "symbol": "final_chase_kumi_enemy_chunk_model_polygon_commands!.data:0xfc4e4",
+      "format": "asset:Sint16:498",
+      "name": "ASSET_lbl_40_data_FC4E4"
+    },
+    {
+      "symbol": "final_chase_kumi_texture_uv_vertices!.data:0xfc8c8",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_final_chase_kumi_texture_uv_vertices"
+    }
+  ]
+}

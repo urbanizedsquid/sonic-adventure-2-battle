@@ -1,0 +1,1873 @@
+; AX audio task, GameCube SDK subtype 4e8a8b21.
+; AXOut.c supplies the two task vectors. AXCL.c supplies the PPC command stream.
+; The Dolphin AX HLE describes the mailbox protocol, command IDs and arguments.
+; DSP memory uses word addresses. Main-memory DMA addresses and lengths use bytes.
+    incdir "src/Dolphin/ax/dsp"
+
+COMMAND_BUFFER:     equ 0x0c00
+HRTF_CURSOR:        equ 0x0e1b
+STATE_E31:          equ 0x0e31
+HRTF_HISTORY:       equ 0x0e80
+DSP_MAIL_PREFIX:    equ 0xdcd1
+COMMAND_MAIL:       equ 0xbabe
+MAIL_FULL:          equ 0x8000
+DMA_BUSY:           equ 4
+LAST_COMMAND:       equ 0x12
+MAIN_L:             equ 0
+MAIN_R:             equ 0x140
+MAIN_S:             equ 0x280
+AUX_A:              equ 0x400
+AUX_B:              equ 0x7c0
+DMA_BUFFER:         equ 0xe44
+FRAME_SAMPLES:      equ 160
+MIX_SOURCE_HI:      equ 0xe17
+MIX_SOURCE_LO:      equ 0xe18
+
+; Vectors 1-7; the DSP scheduler starts this task at initialize or resume.
+    nop
+    nop
+    jmp stack_exception
+    jmp reserved_two
+    jmp accelerator_read_overflow
+    jmp accelerator_write_overflow
+    jmp sample_end
+    jmp reserved_six
+    jmp external_interrupt
+
+initialize:
+    sbset #2
+    sbset #3
+    sbclr #4
+    sbset #5
+    sbset #6
+    set16
+    clr15
+    m0
+    lri $cr, #0xff
+    clr $acc0
+    clr $acc1
+    lri $ac0.m, #HRTF_HISTORY
+    sr @HRTF_CURSOR, $ac0.m
+    clr $acc0
+    sr @STATE_E31, $ac0.m
+    si @DMBH, #DSP_MAIL_PREFIX
+    si @DMBL, #0
+    si @DIRQ, #1
+wait_for_init_ack:
+    lrs $ac0.m, @DMBH
+    andf $ac0.m, #MAIL_FULL
+    jlnz wait_for_init_ack
+    jmp command_mailbox
+
+; Resume keeps the state saved by the scheduler and sends DSP_RESUME.
+resume:
+    sbset #2
+    sbset #3
+    sbclr #4
+    sbset #5
+    sbset #6
+    set16
+    clr15
+    m0
+    lri $cr, #0xff
+    si @DMBH, #DSP_MAIL_PREFIX
+    si @DMBL, #1
+    si @DIRQ, #1
+wait_for_resume_ack:
+    lrs $ac0.m, @DMBH
+    andf $ac0.m, #MAIL_FULL
+    jlnz wait_for_resume_ack
+
+; First mail contains BABE in the high half and the command DMA length in the
+; low half. The second mail supplies the main-memory command-list address.
+command_mailbox:
+    set16
+    clr $acc0
+    clr $acc1
+    lri $ac1.m, #COMMAND_MAIL
+wait_for_size:
+    lrs $ac0.m, @CMBH
+    andcf $ac0.m, #MAIL_FULL
+    jlnz wait_for_size
+    cmp
+    jnz wait_for_size
+    lrs $ax1.h, @CMBL
+    clr $acc0
+wait_for_address:
+    lrs $ac0.m, @CMBH
+    andcf $ac0.m, #MAIL_FULL
+    jlnz wait_for_address
+    lrs $ac1.m, @CMBL
+    andi $ac0.m, #0x7fff
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac1.m
+    si @DSPA, #COMMAND_BUFFER
+    clr $acc0
+    srs @DSCR, $ac0.m
+    mrr $ac1.m, $ax1.h
+    srs @DSBL, $ac1.m
+    call wait_for_dma
+    lri $ar0, #COMMAND_BUFFER
+
+; AR0 stays at the next argument word as each command takes control. The
+; dispatch table lives in instruction RAM, so its entries use ILRR.
+dispatch:
+    set16
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    tst $acc0
+    jl invalid_command
+    lris $ax0.h, #LAST_COMMAND
+    cmpaxh $acc0, $ax0.h
+    jg invalid_command
+    lri $ac1.m, #command_table
+    add $acc0, $acc1
+    mrr $ar3, $ac0.m
+    ilrr $ac0.m, @$ar3
+    mrr $ar3, $ac0.m
+    jmpr $ar3
+dispatch_fault:
+    si @DMBH, #0xfbad
+    si @DMBL, #0x8080
+    halt
+invalid_command:
+    si @DMBH, #0xbaad
+    srs @DMBL, $ac0.m
+    halt
+
+; Command 0. The studio sends nine {signed 32-bit start, signed 16-bit delta}
+; descriptors. Each channel receives 160 32-bit samples (five milliseconds).
+; Zero starts use the fast word-clear path. For nonzero starts the first
+; sample is stored directly, followed by 159 successive additions.
+setup:
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    set16'l : $ac1.m, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac1.m
+    lri $ac0.m, #DMA_BUFFER
+    srs @DSPA, $ac0.m
+    lris $ac0.m, #0
+    srs @DSCR, $ac0.m
+    lri $ac0.m, #64
+    srs @DSBL, $ac0.m
+    lri $ar1, #DMA_BUFFER
+    lri $ar2, #MAIN_L
+    lri $ax1.h, #FRAME_SAMPLES-1
+    lri $ax0.h, #FRAME_SAMPLES*2
+    clr $acc0
+    clr $acc1
+    set40
+    call wait_for_dma
+
+init_main_left:
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst $acc0
+    lrri $ac1.m, @$ar1
+    jnz ramp_main_left
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_main_right
+ramp_main_left:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, main_left_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+main_left_low:
+    srri @$ar2, $ac0.l
+init_main_right:
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst $acc0
+    lrri $ac1.m, @$ar1
+    jnz ramp_main_right
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_main_surround
+ramp_main_right:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, main_right_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+main_right_low:
+    srri @$ar2, $ac0.l
+init_main_surround:
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst $acc0
+    lrri $ac1.m, @$ar1
+    jnz ramp_main_surround
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_aux_a
+ramp_main_surround:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, main_surround_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+main_surround_low:
+    srri @$ar2, $ac0.l
+
+; The AUX banks use a parallel test/load to fetch the next descriptor delta.
+init_aux_a:
+    lri $ar2, #AUX_A
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst'l $acc0 : $ac1.m, @$ar1
+    jnz ramp_a_left
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_a_right
+ramp_a_left:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, a_left_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+a_left_low:
+    srri @$ar2, $ac0.l
+init_a_right:
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst'l $acc0 : $ac1.m, @$ar1
+    jnz ramp_a_right
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_a_surround
+ramp_a_right:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, a_right_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+a_right_low:
+    srri @$ar2, $ac0.l
+init_a_surround:
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst'l $acc0 : $ac1.m, @$ar1
+    jnz ramp_a_surround
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_aux_b
+ramp_a_surround:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, a_surround_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+a_surround_low:
+    srri @$ar2, $ac0.l
+init_aux_b:
+    lri $ar2, #AUX_B
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst'l $acc0 : $ac1.m, @$ar1
+    jnz ramp_b_left
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_b_right
+ramp_b_left:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, b_left_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+b_left_low:
+    srri @$ar2, $ac0.l
+init_b_right:
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst'l $acc0 : $ac1.m, @$ar1
+    jnz ramp_b_right
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp init_b_surround
+ramp_b_right:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, b_right_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+b_right_low:
+    srri @$ar2, $ac0.l
+init_b_surround:
+    lrri $ac0.m, @$ar1
+    lrri $ac0.l, @$ar1
+    tst'l $acc0 : $ac1.m, @$ar1
+    jnz ramp_b_surround
+    loop $ax0.h
+    srri @$ar2, $ac0.m
+    jmp studio_ready
+ramp_b_surround:
+    asr16 $acc1
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    bloop $ax1.h, b_surround_low
+    add $acc0, $acc1
+    srri @$ar2, $ac0.m
+b_surround_low:
+    srri @$ar2, $ac0.l
+studio_ready:
+    jmp dispatch
+
+; Command 1. The same input is mixed at three independent volumes. Save the
+; source address once because the inner DMA/mixer advances AX0 in place.
+download_volume_mix:
+    lri $ix1, #0xffff
+    clr'l $acc0 : $ax0.h, @$ar0
+    clr'l $acc1 : $ax0.l, @$ar0
+    set16'l : $ax1.l, @$ar0
+    sr @MIX_SOURCE_HI, $ax0.h
+    sr @MIX_SOURCE_LO, $ax0.l
+    lri $ar1, #MAIN_L
+    call mix_at_volume
+    lr $ax0.h, @MIX_SOURCE_HI
+    lr $ax0.l, @MIX_SOURCE_LO
+    clr'l $acc1 : $ax1.l, @$ar0
+    lri $ar1, #AUX_A
+    call mix_at_volume
+    lr $ax0.h, @MIX_SOURCE_HI
+    lr $ax0.l, @MIX_SOURCE_LO
+    clr'l $acc1 : $ax1.l, @$ar0
+    lri $ar1, #AUX_B
+    call mix_at_volume
+    jmp dispatch
+
+; Command 9 has a download address but no AUX-B writeback address.
+mix_aux_b_read:
+    lri $ix2, #AUX_B
+    call read_and_mix
+    jmp dispatch
+
+; Command 6. L, R and S are adjacent in DRAM. One outgoing DMA serves all
+; three 160-sample channels, with four main-memory bytes per mix sample.
+upload_lrs:
+    clr $acc0
+    set16
+    lrri $ac0.m, @$ar0
+    lrri $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #MAIN_L
+    si @DSCR, #1
+    si @DSBL, #0x780
+    call wait_for_dma
+    jmp dispatch
+
+; Command 17. Download mono samples, clear surround, put the input in the
+; right channel and its negative in the left. Split the DMA at the first cache
+; line so the sample loop can run while the rest of the input arrives.
+set_opposite_lr:
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    set16'l : $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #DMA_BUFFER
+    si @DSCR, #0
+    clr $acc1
+    lris $ac1.l, #32
+    srs @DSBL, $ac1.l
+    add $acc0, $acc1
+    mrr $ix0, $ar0
+    lri $ar0, #MAIN_S
+    lri $ar1, #MAIN_L
+    lri $ar2, #MAIN_R
+    lri $ar3, #DMA_BUFFER
+    lris $ax0.h, #0
+wait_for_opposite_lr:
+    lrs $ac1.m, @DSCR
+    andf $ac1.m, #DMA_BUSY
+    jlnz wait_for_opposite_lr
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #DMA_BUFFER+16
+    si @DSCR, #0
+    si @DSBL, #0x260
+    lri $ac1.m, #FRAME_SAMPLES
+    set40
+    bloop $ac1.m, opposite_lr_last
+    lrri $ac0.m, @$ar3
+    srri @$ar0, $ax0.h
+    lrri $ac0.l, @$ar3
+    srri @$ar0, $ax0.h
+    srri @$ar2, $ac0.m
+    neg's $acc0 : @$ar2, $ac0.l
+    srri @$ar1, $ac0.m
+opposite_lr_last:
+    srri @$ar1, $ac0.l
+    mrr $ar0, $ix0
+    jmp dispatch
+
+; Command 13 replaces the remainder of the command stream with a new DMA.
+more_commands:
+    set16'l : $ac0.m, @$ar0
+    clr'l $acc1 : $ac0.l, @$ar0
+    lrri $ac1.m, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #COMMAND_BUFFER
+    si @DSCR, #0
+    addis $ac1.m, #3
+    andi $ac1.m, #0xfff0
+    srs @DSBL, $ac1.m
+    call wait_for_dma
+    lri $ar0, #COMMAND_BUFFER
+    jmp dispatch
+
+VOICE_PB:          equ 0xb80
+PB_THIS_HI:        equ 0xb82
+PB_THIS_LO:        equ 0xb83
+PB_SRC_TYPE:       equ 0xb84
+PB_COEF_SELECT:    equ 0xb85
+PB_MIX_CONTROL:    equ 0xb86
+ITD_ENABLED:       equ 0xb9b
+ITD_ADDR_HI:       equ 0xb9c
+ITD_ADDR_LO:       equ 0xb9d
+ITD_L:             equ 0xb9e
+ITD_R:             equ 0xb9f
+ITD_TARGET_L:      equ 0xba0
+ITD_TARGET_R:      equ 0xba1
+PB_UPDATE_COUNTS:  equ 0xba2
+PB_UPDATES_HI:     equ 0xba7
+PB_UPDATES_LO:     equ 0xba8
+ENVELOPE_VOLUME:   equ 0xbb2
+ENVELOPE_DELTA:    equ 0xbb3
+VOICE_UPDATES:     equ 0x3c0
+ITD_HISTORY:       equ 0xcc0
+VOICE_SAMPLES:     equ 0xce0
+MS_REMAINING:      equ 0xe04
+UPDATES_CURSOR:    equ 0xe05
+SAVED_COMMAND_PTR: equ 0xe07
+CURRENT_MIXER:     equ 0xe14
+CURRENT_RESAMPLER: equ 0xe15
+LAST_SAMPLES:      equ 0xe1c
+
+; Command 2 starts the asynchronous voice PB fetch. Command 3 then walks
+; the PB list and advances each playing voice in five 32-sample steps.
+set_parameter_blocks:
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    set16'l : $ac1.m, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac1.m
+    include "prepare_voice.inc"
+    jz first_voice_no_delay
+    include "load_voice_delay.inc"
+    jmp dispatch
+first_voice_no_delay:
+    include "voice_without_delay.inc"
+    jmp dispatch
+
+process_parameter_blocks:
+    set16
+    sr @SAVED_COMMAND_PTR, $ar0
+    lri $ar0, #PB_UPDATE_COUNTS
+    lri $ar1, #VOICE_UPDATES
+    lris $ac0.m, #5
+    sr @MS_REMAINING, $ac0.m
+    clr $acc1
+process_millisecond:
+    clr'l $acc0 : $ax0.h, @$ar0
+    lri $ac1.m, #VOICE_PB
+    bloop $ax0.h, apply_update
+    lrri $ac0.m, @$ar1
+    add'l $acc0, $acc1 : $ax1.l, @$ar1
+    mrr $ar2, $ac0.m
+apply_update:
+    srr @$ar2, $ax1.l
+    lri $ar3, #UPDATES_CURSOR
+    srri @$ar3, $ar1
+    srri @$ar3, $ar0
+    lr $ac0.m, @VOICE_RUNNING
+    cmpis $ac0.m, #1
+    jz render_voice
+    jmp advance_millisecond
+
+render_voice:
+    lr $ac0.m, @VOICE_OUTPUT
+    sr @LAST_SAMPLES, $ac0.m
+    lr $ar3, @CURRENT_RESAMPLER
+    callr $ar3
+
+; Construct all 32 envelope values. Alternate accumulator lanes so each
+; parallel store writes the preceding value while the next two are formed.
+    set16
+    m2
+    clr $acc0
+    clr $acc1
+    lr $ac0.m, @ENVELOPE_DELTA
+    lr $ac1.m, @ENVELOPE_VOLUME
+    mrr $ax0.l, $ac1.m
+    add $acc1, $acc0
+    asl $acc0, #1
+    set15'mv : $ax1.h, $ac0.m
+    mrr $ac0.m, $ax0.l
+    lri $ax0.l, #0x8000
+    lri $ar0, #DMA_BUFFER
+    mulx's $ax0.l, $ax1.h : @$ar0, $ac0.m
+    include "ramp_eight_samples.inc"
+    include "ramp_eight_samples.inc"
+    include "ramp_eight_samples.inc"
+    include "ramp_two_samples.inc"
+    include "ramp_two_samples.inc"
+    include "ramp_two_samples.inc"
+    mulxac's $ax0.l, $ax1.h, $acc0 : @$ar0, $ac1.m
+    sr @ENVELOPE_VOLUME, $ac0.m
+
+; Scale the voice samples in place by that envelope, then call the selected
+; bus mixer. The first multiply primes the pipeline and the last is drained.
+    set40
+    lri $ar0, #DMA_BUFFER
+    lr $ar1, @INPUT_S
+    mrr $ar3, $ar1
+    lrri $ax0.h, @$ar1
+    lrri $ax0.l, @$ar0
+    mul'l $ax0.l, $ax0.h : $ax1.h, @$ar1
+    lrri $ax1.l, @$ar0
+    include "scale_eight_samples.inc"
+    include "scale_eight_samples.inc"
+    include "scale_eight_samples.inc"
+    include "scale_two_samples.inc"
+    include "scale_two_samples.inc"
+    include "scale_two_samples.inc"
+    mulmv $ax1.l, $ax1.h, $acc0
+    movp's $acc1 : @$ar3, $ac0.m
+    srri @$ar3, $ac1.m
+    lr $ar3, @CURRENT_MIXER
+    set40
+    set15
+    m2
+    callr $ar3
+    clr $acc0
+    lr $ac0.m, @ITD_ENABLED
+    tst $acc0
+    jz no_voice_delay
+
+; Move each ear's delay by at most one sample per millisecond. Its input
+; begins at the saved 32-sample block plus the updated channel shift.
+    lr $ac0.m, @VOICE_OUTPUT
+    sr @INPUT_S, $ac0.m
+    clr $acc0
+    clr $acc1
+    lr $ac0.m, @ITD_L
+    lr $ac1.m, @ITD_TARGET_L
+    cmp
+    jle maybe_increase_left
+    decm $ac0.m
+    jmp set_left_delay
+maybe_increase_left:
+    jz set_left_delay
+    incm $ac0.m
+set_left_delay:
+    sr @ITD_L, $ac0.m
+    lr $ac1.m, @INPUT_S
+    addis $ac1.m, #0xe0
+    add $acc0, $acc1
+    sr @INPUT_L, $ac0.m
+    clr $acc0
+    clr $acc1
+    lr $ac0.m, @ITD_R
+    lr $ac1.m, @ITD_TARGET_R
+    cmp
+    jle maybe_increase_right
+    decm $ac0.m
+    jmp set_right_delay
+maybe_increase_right:
+    jz set_right_delay
+    incm $ac0.m
+set_right_delay:
+    sr @ITD_R, $ac0.m
+    lr $ac1.m, @INPUT_S
+    addis $ac1.m, #0xe0
+    add $acc0, $acc1
+    sr @INPUT_R, $ac0.m
+    jmp advance_millisecond
+no_voice_delay:
+    lr $ac0.m, @VOICE_OUTPUT
+    sr @INPUT_L, $ac0.m
+    sr @INPUT_R, $ac0.m
+    sr @INPUT_S, $ac0.m
+
+; Advance all nine mix destination pointers by 64 words, the size of one
+; millisecond of 32-bit samples. Restore the next per-ms update cursors.
+advance_millisecond:
+    clr $acc0
+    set16
+    clrp
+    clr $acc1
+    mrr $prod.m2, $ac0.m
+    lris $ac0.m, #64
+    mrr $prod.m1, $ac0.m
+    lri $ar3, #OUTPUT_MAIN_L
+    mrr $ar0, $ar3
+    mrr $ac1.m, $prod.m1
+    lrri $ax0.h, @$ar0
+    addpaxz'l $acc0, $ax0 : $ax1.h, @$ar0
+    addpaxz'ls $acc1, $ax1 : $ax0.h, $ac0.m
+    addpaxz'ls $acc0, $ax0 : $ax1.h, $ac1.m
+    addpaxz'ls $acc1, $ax1 : $ax0.h, $ac0.m
+    addpaxz'ls $acc0, $ax0 : $ax1.h, $ac1.m
+    addpaxz'ls $acc1, $ax1 : $ax0.h, $ac0.m
+    addpaxz'ls $acc0, $ax0 : $ax1.h, $ac1.m
+    addpaxz'ls $acc1, $ax1 : $ax0.h, $ac0.m
+    addpaxz's $acc0, $ax0 : @$ar3, $ac1.m
+    srri @$ar3, $ac0.m
+    lri $ar3, #MS_REMAINING
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar3
+    lrri $ar1, @$ar3
+    lrri $ar0, @$ar3
+    decm $ac0.m
+    sr @MS_REMAINING, $ac0.m
+    jnz process_millisecond
+    set16
+    clr $acc0
+    lr $ac0.m, @ITD_ENABLED
+    tst $acc0
+    jz save_voice
+    lr $ac0.m, @ITD_ADDR_HI
+    lr $ac0.l, @ITD_ADDR_LO
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    clr $acc0
+    lr $ac0.m, @LAST_SAMPLES
+    srs @DSPA, $ac0.m
+    si @DSCR, #1
+    si @DSBL, #64
+    call wait_for_dma
+
+; Write the completed PB back to its own address before following next_pb.
+; The last PB restores the command pointer and returns to the dispatcher.
+save_voice:
+    clr $acc0
+    clr $acc1
+    lr $ac0.m, @PB_THIS_HI
+    lr $ac1.m, @PB_THIS_LO
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac1.m
+    si @DSPA, #VOICE_PB
+    si @DSCR, #1
+    si @DSBL, #192
+    call wait_for_dma
+    clr $acc0
+    lr $ac0.m, @VOICE_PB
+    lr $ac0.l, @VOICE_PB+1
+    tst $acc0
+    jnz fetch_next_voice
+    lr $ar0, @SAVED_COMMAND_PTR
+    jmp dispatch
+fetch_next_voice:
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    include "prepare_voice.inc"
+    jz next_voice_no_delay
+    include "load_voice_delay.inc"
+    lr $ar0, @SAVED_COMMAND_PTR
+    jmp process_parameter_blocks
+next_voice_no_delay:
+    include "voice_without_delay.inc"
+    lr $ar0, @SAVED_COMMAND_PTR
+    jmp process_parameter_blocks
+
+; Commands 4 and 5 round-trip the complete AUX bus through main memory for
+; the CPU's effect callback. IX2 selects its L/R/S bank for the return mix.
+mix_aux_a:
+    set16
+    lri $ix2, #AUX_A
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    lrri $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    mrr $ac0.m, $ix2
+    srs @DSPA, $ac0.m
+    si @DSCR, #1
+    si @DSBL, #0x780
+    call wait_for_dma
+    call read_and_mix
+    jmp dispatch
+mix_aux_b:
+    set16
+    lri $ix2, #AUX_B
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    lrri $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    mrr $ac0.m, $ix2
+    srs @DSPA, $ac0.m
+    si @DSCR, #1
+    si @DSBL, #0x780
+    call wait_for_dma
+    call read_and_mix
+    jmp dispatch
+
+; Command 14. Upload the surround channel at full precision. For each 1 ms
+; block, saturate L/R to signed 16-bit with the 40-bit accumulators and write
+; interleaved right/left PCM to the second address supplied by the CPU.
+output_samples:
+    clr15
+    m2
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    lrri $ac1.m, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac1.m
+    si @DSPA, #MAIN_S
+    si @DSCR, #1
+    si @DSBL, #0x280
+    set40'l : $ax0.h, @$ar0
+    clr'l $acc0 : $ax0.l, @$ar0
+    lri $ar1, #AUX_A
+    lri $ar3, #MAIN_L
+    lri $ar2, #MAIN_R
+    lri $ax1.l, #128
+    call wait_for_dma
+    bloopi #5, output_block_last
+    mrr $ax1.h, $ar1
+    bloopi #32, output_sample_last
+    clr'l $acc1 : $ac0.m, @$ar2
+    lrri $ac0.l, @$ar2
+    lsl16'l $acc0 : $ac1.m, @$ar3
+    lrri $ac1.l, @$ar3
+    lsl16's $acc1 : @$ar1, $ac0.m
+output_sample_last:
+    clr's $acc0 : @$ar1, $ac1.m
+    clr $acc1
+    movax $acc0, $ax0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    mrr $ac1.m, $ax1.h
+    srs @DSPA, $ac1.m
+    lris $ac1.m, #1
+    srs @DSCR, $ac1.m
+    mrr $ac1.m, $ax1.l
+    srs @DSBL, $ac1.m
+    addaxl $acc0, $ax1.l
+    mrr $ax0.h, $ac0.m
+    mrr $ax0.l, $ac0.l
+output_block_last:
+    clr $acc0
+wait_for_output:
+    lrs $ac0.m, @DSCR
+    andf $ac0.m, #DMA_BUSY
+    jlnz wait_for_output
+    jmp dispatch
+
+command_0b:
+    jmp dispatch
+command_0c:
+    jmp dispatch
+command_0a:
+    jmp dispatch
+end_commands:
+    si @DMBH, #DSP_MAIL_PREFIX
+    si @DMBL, #2
+    si @DIRQ, #1
+    jmp yield_to_cpu
+    jmp command_mailbox
+
+; Download and add 480 32-bit effects samples to the main buses. Each DMA
+; covers 48 samples. The incoming and outgoing word pairs use the DSP's
+; parallel load/store lanes so the next DMA overlaps the current mix.
+read_and_mix:
+    set16
+    lrri $ac1.m, @$ar0
+    lrri $ac1.l, @$ar0
+    mrr $ax0.h, $ac1.m
+    mrr $ax0.l, $ac1.l
+    srs @DSMAH, $ac1.m
+    srs @DSMAL, $ac1.l
+    clr $acc1
+    mrr $ac1.l, $ix2
+    srs @DSPA, $ac1.l
+    lris $ac0.m, #0
+    srs @DSCR, $ac0.m
+    clr $acc0
+    lri $ac0.l, #192
+    srs @DSBL, $ac0.l
+    mrr $ix1, $ar0
+    lri $ar1, #DMA_BUFFER
+    addax $acc0, $ax0
+    srri @$ar1, $ac0.m
+    srri @$ar1, $ac0.l
+    lris $ax1.h, #0
+    lri $ax1.l, #96
+    addax $acc1, $ax1
+    srri @$ar1, $ac1.l
+    lri $ar1, #DMA_BUFFER
+    mrr $ar0, $ix2
+    lri $ar3, #MAIN_L
+    mrr $ar2, $ar3
+wait_for_aux_input:
+    lrs $ac1.m, @DSCR
+    andf $ac1.m, #DMA_BUSY
+    jlnz wait_for_aux_input
+    bloopi #9, mix_chunk_end
+    set16
+    lrri $ax0.h, @$ar1
+    lrri $ax0.l, @$ar1
+    movax $acc1, $ax0
+    srs @DSMAH, $ac1.m
+    srs @DSMAL, $ac1.l
+    clr $acc1
+    lrri $ac1.l, @$ar1
+    srs @DSPA, $ac1.l
+    si @DSCR, #0
+    clr $acc0
+    lri $ac0.l, #192
+    srs @DSBL, $ac0.l
+    lri $ar1, #DMA_BUFFER
+    addax $acc0, $ax0
+    srri @$ar1, $ac0.m
+    srri @$ar1, $ac0.l
+    lris $ax1.h, #0
+    lris $ax1.l, #96
+    addax $acc1, $ax1
+    srri @$ar1, $ac1.l
+    lri $ar1, #DMA_BUFFER
+    set40
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax $acc0, $ax1
+    addax $acc0, $ax0
+    bloopi #23, mix_pair_end
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax1 : @$ar2, $ac0.m
+    addax's $acc1, $ax0 : @$ar2, $ac0.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc0, $ax1 : @$ar2, $ac1.m
+mix_pair_end:
+    addax's $acc0, $ax0 : @$ar2, $ac1.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax1 : @$ar2, $ac0.m
+    addax's $acc1, $ax0 : @$ar2, $ac0.l
+    srri @$ar2, $ac1.m
+mix_chunk_end:
+    srri @$ar2, $ac1.l
+
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax $acc0, $ax1
+    addax $acc0, $ax0
+    bloopi #23, final_mix_pair
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax1 : @$ar2, $ac0.m
+    addax's $acc1, $ax0 : @$ar2, $ac0.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc0, $ax1 : @$ar2, $ac1.m
+final_mix_pair:
+    addax's $acc0, $ax0 : @$ar2, $ac1.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax1 : @$ar2, $ac0.m
+    addax's $acc1, $ax0 : @$ar2, $ac0.l
+    srri @$ar2, $ac1.m
+    srri @$ar2, $ac1.l
+    mrr $ar0, $ix1
+    ret
+
+; Command 1's volume mixer alternates two 192-byte input buffers. AX0 is
+; the source address, AX1.L the volume, and AR1 advances along the mix bus.
+MIX_NEXT_HI: equ 0xe1d
+MIX_NEXT_LO: equ 0xe1e
+mix_at_volume:
+    set16
+    lri $ax1.h, #DMA_BUFFER
+    lri $ac1.l, #192
+    call start_mix_dma
+    addax $acc1, $ax0
+    sr @MIX_NEXT_HI, $ac1.m
+    sr @MIX_NEXT_LO, $ac1.l
+    clr $acc1
+    call wait_for_dma
+    bloopi #4, volume_pair_end
+    lr $ax0.h, @MIX_NEXT_HI
+    lr $ax0.l, @MIX_NEXT_LO
+    lri $ax1.h, #DMA_BUFFER+96
+    lri $ac1.l, #192
+    call start_mix_dma
+    addax $acc1, $ax0
+    sr @MIX_NEXT_HI, $ac1.m
+    sr @MIX_NEXT_LO, $ac1.l
+    lri $ar3, #DMA_BUFFER
+    call scale_and_accumulate
+    clr $acc1
+    lr $ax0.h, @MIX_NEXT_HI
+    lr $ax0.l, @MIX_NEXT_LO
+    lri $ax1.h, #DMA_BUFFER
+    lri $ac1.l, #192
+    call start_mix_dma
+    addax $acc1, $ax0
+    sr @MIX_NEXT_HI, $ac1.m
+    sr @MIX_NEXT_LO, $ac1.l
+    lri $ar3, #DMA_BUFFER+96
+    call scale_and_accumulate
+    nop
+    nop
+    set16
+volume_pair_end:
+    clr $acc1
+    lr $ax0.h, @MIX_NEXT_HI
+    lr $ax0.l, @MIX_NEXT_LO
+    lri $ax1.h, #DMA_BUFFER+96
+    lri $ac1.l, #192
+    call start_mix_dma
+    addax $acc1, $ax0
+    lri $ar3, #DMA_BUFFER
+    call scale_and_accumulate
+    lri $ar3, #DMA_BUFFER+96
+    call scale_and_accumulate
+    ret
+start_mix_dma:
+    set16
+    sr @DSMAH, $ax0.h
+    sr @DSMAL, $ax0.l
+    sr @DSPA, $ax1.h
+    si @DSCR, #0
+    srs @DSBL, $ac1.l
+    ret
+scale_and_accumulate:
+    set40
+    set15
+    m2
+    lrri $ax0.h, @$ar3
+    lrri $ax0.l, @$ar3
+    mulx $ax0.l, $ax1.l
+    mulxmv $ax0.h, $ax1.l, $acc0
+    bloopi #48, scale_last
+    asr16'l $acc0 : $ac1.m, @$ar1
+    addp'ln $acc0 : $ac1.l, @$ar1
+    lrri $ax0.h, @$ar3
+    add'l $acc1, $acc0 : $ax0.l, @$ar3
+    mulx's $ax0.l, $ax1.l : @$ar1, $ac1.m
+scale_last:
+    mulxmv's $ax0.h, $ax1.l, $acc0 : @$ar1, $ac1.l
+    ret
+
+; Hardware wait routines use AC0.M as scratch and return when the operation
+; finishes. The mailbox send and task-mail paths have separate entry points.
+wait_for_dma:
+    lrs $ac0.m, @DSCR
+    andf $ac0.m, #DMA_BUSY
+    jlnz wait_for_dma
+    ret
+wait_for_cpu_mail:
+    lrs $ac0.m, @CMBH
+    andcf $ac0.m, #MAIL_FULL
+    jlnz wait_for_cpu_mail
+    ret
+wait_for_dsp_mail:
+    lrs $ac0.m, @DMBH
+    andf $ac0.m, #MAIL_FULL
+    jlnz wait_for_dsp_mail
+    ret
+wait_for_task_mail:
+    lrs $ac0.m, @DMBH
+    andf $ac0.m, #MAIL_FULL
+    jlnz wait_for_task_mail
+    ret
+
+; Command 7 duplicates each mono sample into L/R and clears the two-word
+; surround sample. Unlike command 17 the left sample retains its input sign.
+set_lr:
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    set16'l : $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #DMA_BUFFER
+    si @DSCR, #0
+    clr $acc1
+    lris $ac1.l, #32
+    srs @DSBL, $ac1.l
+    add $acc0, $acc1
+    mrr $ix0, $ar0
+    lri $ar0, #MAIN_S
+    lri $ar1, #MAIN_L
+    lri $ar2, #MAIN_R
+    lri $ar3, #DMA_BUFFER
+    lris $ax0.h, #0
+wait_for_lr:
+    lrs $ac1.m, @DSCR
+    andf $ac1.m, #DMA_BUSY
+    jlnz wait_for_lr
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #DMA_BUFFER+16
+    si @DSCR, #0
+    si @DSBL, #0x260
+    lri $ac1.m, #FRAME_SAMPLES
+    set40
+    bloop $ac1.m, same_lr_last
+    lrri $ac0.m, @$ar3
+    srri @$ar0, $ax0.h
+    lrri $ac0.l, @$ar3
+    srri @$ar0, $ax0.h
+    srri @$ar2, $ac0.m
+    srri @$ar2, $ac0.l
+    srri @$ar1, $ac0.m
+same_lr_last:
+    srri @$ar1, $ac0.l
+    mrr $ar0, $ix0
+    jmp dispatch
+
+PB_SAMPLE_FORMAT:     equ 0xbb8
+PB_CURRENT_ADDR_HI:   equ 0xbbd
+PB_CURRENT_ADDR_LO:   equ 0xbbe
+PB_PRED_SCALE:        equ 0xbd0
+PB_YN1:               equ 0xbd1
+PB_YN2:               equ 0xbd2
+PB_HISTORY_LAST:      equ 0xbd9
+COEFFICIENT_BANK:     equ 0xe16
+VOICE_OUTPUT:         equ 0xe42
+PHASE_TABLE:          equ 0xd80
+ACCEL_SAMPLE:         equ 0xffdd
+
+; Polyphase conversion. Four previous input samples carry over from the
+; preceding block. Each output uses four taps selected from a ROM bank by
+; the fractional position. AR2 walks the source-rate parameters in the PB.
+resample_polyphase:
+    include "accelerator_setup.inc"
+    clr15
+    m2
+    set16
+    lr $ax0.l, @COEFFICIENT_BANK
+    lrri $ax1.h, @$ar2
+    lrri $ax1.l, @$ar2
+    clr $acc0
+    lrri $ac0.l, @$ar2
+    lri $ar0, #DMA_BUFFER
+    lrri $ac1.m, @$ar2
+    srri @$ar0, $ac1.m
+    lrri $ac1.m, @$ar2
+    srri @$ar0, $ac1.m
+    lrri $ac1.m, @$ar2
+    srri @$ar0, $ac1.m
+    lrr $ac1.m, @$ar2
+    srri @$ar0, $ac1.m
+    include "resample_counts.inc"
+    lri $ac0.m, #DMA_BUFFER
+    lri $ar1, #ACCEL_SAMPLE
+    lri $ar3, #PHASE_TABLE
+
+; Fetch four samples at the accelerator's read cadence while constructing
+; a pair of pointers to the source window and the selected coefficients.
+    bloop $ix0, poly_fetch_four_end
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    addax $acc0, $ax1
+    mrr $ac1.m, $ac0.l
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    lsr $acc1, #-7
+    andr $ac1.m, $ax0.h
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    addr $acc1, $ax0.l
+    srri @$ar3, $ac0.m
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    srri @$ar3, $ac1.m
+poly_fetch_four_end:
+    nop
+    bloop $ix1, poly_fetch_tail
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    nop
+poly_fetch_tail:
+    nop
+    dar $ar3
+    lrr $ac1.m, @$ar3
+    bloop $ix2, poly_phase_tail
+    addax's $acc0, $ax1 : @$ar3, $ac1.m
+    mrr $ac1.m, $ac0.l
+    lsr $acc1, #-7
+    andr's $ac1.m, $ax0.h : @$ar3, $ac0.m
+poly_phase_tail:
+    addr $acc1, $ax0.l
+    srri @$ar3, $ac1.m
+    include "save_resample_state.inc"
+
+; Pipeline successive four-tap dot products. The extended loads fetch
+; sample/coefficient pairs while the preceding products accumulate.
+    set40
+    lr $ar1, @VOICE_OUTPUT
+    lri $ar2, #PHASE_TABLE
+    lrri $ar0, @$ar2
+    lrri $ar3, @$ar2
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    mulx'ld $ax0.h, $ax1.h : $ax0.l, $ax1.l, @$ar0
+    bloopi #31, poly_output_last
+    mulxmv'ld $ax0.l, $ax1.l, $acc0 : $ax0.h, $ax1.h, @$ar0
+    mulxac'ld $ax0.h, $ax1.h, $acc0 : $ax0.h, $ax1.h, @$ar0
+    lrri $ar0, @$ar2
+    lrri $ar3, @$ar2
+    mulxac'ld $ax0.h, $ax1.h, $acc0 : $ax0.h, $ax1.h, @$ar0
+    addp'ld $acc0 : $ax0.l, $ax1.l, @$ar0
+poly_output_last:
+    mulx's $ax0.h, $ax1.h : @$ar1, $ac0.m
+    mulxmv'ld $ax0.l, $ax1.l, $acc0 : $ax0.h, $ax1.h, @$ar0
+    mulxac'ld $ax0.h, $ax1.h, $acc0 : $ax0.h, $ax1.h, @$ar0
+    mulxac $ax0.h, $ax1.h, $acc0
+    addp $acc0
+    srri @$ar1, $ac0.m
+    sr @VOICE_OUTPUT, $ar1
+    ret
+
+; Linear conversion consumes the same PB format. Only the two tail samples
+; of the history are needed to interpolate each fractional position.
+resample_linear:
+    include "accelerator_setup.inc"
+    clr15
+    m2
+    set16
+    lrri $ax1.h, @$ar2
+    lrri $ax1.l, @$ar2
+    clr $acc0
+    lrri $ac0.l, @$ar2
+    lri $ar0, #DMA_BUFFER
+    lrri $ac1.m, @$ar2
+    lrri $ac1.m, @$ar2
+    lrri $ac1.m, @$ar2
+    srri @$ar0, $ac1.m
+    lrr $ac1.m, @$ar2
+    srri @$ar0, $ac1.m
+    include "resample_counts.inc"
+    lri $ac0.m, #DMA_BUFFER+1
+    lri $ar1, #ACCEL_SAMPLE
+    lri $ar3, #PHASE_TABLE
+    bloop $ix0, linear_fetch_four_end
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    addax $acc0, $ax1
+    srri @$ar3, $ac0.m
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    srri @$ar3, $ac0.l
+    nop
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    nop
+    nop
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    nop
+linear_fetch_four_end:
+    nop
+    bloop $ix1, linear_fetch_tail
+    lrr $ix3, @$ar1
+    srri @$ar0, $ix3
+    nop
+linear_fetch_tail:
+    nop
+    bloop $ix2, linear_phase_tail
+    addax $acc0, $ax1
+    srri @$ar3, $ac0.m
+linear_phase_tail:
+    srri @$ar3, $ac0.l
+    include "save_resample_state.inc"
+    set15
+    m0
+    set40
+    lr $ar1, @VOICE_OUTPUT
+    lri $ar2, #PHASE_TABLE
+    clr $acc0
+    bloopi #32, linear_output_last
+    clr $acc1
+    lrri $ar0, @$ar2
+    lrrd $ac0.m, @$ar0
+    lrr $ax1.h, @$ar0
+    lrrn $ax0.h, @$ar0
+    subr $acc0, $ax0.h
+    mrr $ax0.h, $ac0.m
+    lrri $ax1.l, @$ar2
+    mulx $ax0.h, $ax1.l
+    addpaxz $acc1, $ax1
+linear_output_last:
+    clr's $acc0 : @$ar1, $ac1.m
+    sr @VOICE_OUTPUT, $ar1
+    ret
+
+; Bypass conversion: fetch exactly 32 accelerator samples with the required
+; idle cycles. Keep the most recent four samples for a later mode change.
+resample_bypass:
+    include "accelerator_setup.inc"
+    lr $ar0, @VOICE_OUTPUT
+    lri $ar1, #ACCEL_SAMPLE
+    bloopi #32, direct_sample_last
+    lrr $ix0, @$ar1
+    srri @$ar0, $ix0
+    nop
+direct_sample_last:
+    nop
+    sr @VOICE_OUTPUT, $ar0
+    lri $ar2, #PB_HISTORY_LAST
+    dar $ar0
+    lrrd $ac1.m, @$ar0
+    srrd @$ar2, $ac1.m
+    lrrd $ac1.m, @$ar0
+    srrd @$ar2, $ac1.m
+    lrrd $ac1.m, @$ar0
+    srrd @$ar2, $ac1.m
+    lrrd $ac1.m, @$ar0
+    srrd @$ar2, $ac1.m
+    clr $acc1
+    srrd @$ar2, $ac0.l
+    lrs $ac1.m, @YN2
+    sr @PB_YN2, $ac1.m
+    lrs $ac1.m, @YN1
+    sr @PB_YN1, $ac1.m
+    lrs $ac1.m, @PRED_SCALE
+    sr @PB_PRED_SCALE, $ac1.m
+    lrs $ac1.m, @ACCAL
+    sr @PB_CURRENT_ADDR_LO, $ac1.m
+    lrs $ac1.m, @ACCAH
+    sr @PB_CURRENT_ADDR_HI, $ac1.m
+    ret
+
+
+; The task delegates its 32-sample fixed-volume and ramped mixers to the DSP
+; instruction ROM. The independent free_dsp_rom source documents the ABI:
+; AR0 and IX0 are inputs, AR1 points at per-voice volume/delta pairs, AR2 and
+; IX1 select the destination buses, and AX0.L/AX1.H return the last sample
+; for the de-pop filters. Ramps also use AR3 as a scratch buffer.
+MIX_TWO_ADD:       equ 0x80e7
+MIX_ADD:           equ 0x81f9
+MIX_TWO_ADD_RAMP:  equ 0x8282
+MIX_ADD_RAMP:      equ 0x845d
+INPUT_L:           equ 0xe40
+INPUT_R:           equ 0xe41
+INPUT_S:           equ 0xe43
+OUTPUT_MAIN_L:     equ 0xe08
+OUTPUT_MAIN_R:     equ 0xe09
+OUTPUT_MAIN_S:     equ 0xe0a
+OUTPUT_AUX_A_L:    equ 0xe0b
+OUTPUT_AUX_A_R:    equ 0xe0c
+OUTPUT_AUX_A_S:    equ 0xe0d
+OUTPUT_AUX_B_L:    equ 0xe0e
+OUTPUT_AUX_B_R:    equ 0xe0f
+OUTPUT_AUX_B_S:    equ 0xe10
+VOLUME_MAIN_L:     equ 0xb89
+VOLUME_AUX_A_L:    equ 0xb8d
+VOLUME_AUX_B_L:    equ 0xb91
+VOLUME_AUX_B_S:    equ 0xb95
+VOLUME_MAIN_S:     equ 0xb97
+VOLUME_AUX_A_S:    equ 0xb99
+DPOP_MAIN_L:       equ 0xba9
+DPOP_AUX_A_L:      equ 0xbaa
+DPOP_AUX_B_L:      equ 0xbab
+DPOP_MAIN_R:       equ 0xbac
+DPOP_AUX_A_R:      equ 0xbad
+DPOP_AUX_B_R:      equ 0xbae
+DPOP_MAIN_S:       equ 0xbaf
+DPOP_AUX_A_S:      equ 0xbb0
+DPOP_AUX_B_S:      equ 0xbb1
+
+; These are distinct code entry points in IRAM. The low two control bits
+; enable AUX A/B. Bit 2 enables surround, bit 3 applies volume ramps, and
+; bit 4 selects Dolby Pro Logic II. Shared bus sequences are direct native
+; DSP assembler includes so that each route shows its channels explicitly.
+mix_lr:
+    include "mixer/main_lr.inc"
+    ret
+mix_lr_a:
+    include "mixer/main_lr.inc"
+    include "mixer/aux_a_lr.inc"
+    ret
+mix_lr_b:
+    include "mixer/main_lr.inc"
+    include "mixer/aux_b_lr.inc"
+    ret
+mix_lr_ab:
+    include "mixer/main_lr.inc"
+    include "mixer/aux_a_lr.inc"
+    include "mixer/aux_b_lr.inc"
+    ret
+mix_lrs:
+    include "mixer/main_lr.inc"
+    include "mixer/main_s.inc"
+    ret
+mix_lrs_a:
+    include "mixer/main_lr.inc"
+    include "mixer/aux_a_lr.inc"
+    include "mixer/main_aux_a_s.inc"
+    ret
+mix_lrs_b:
+    include "mixer/main_lr.inc"
+    include "mixer/aux_b_lr.inc"
+    include "mixer/aux_b_main_s.inc"
+    ret
+mix_lrs_ab:
+    include "mixer/main_lr.inc"
+    include "mixer/aux_a_lr.inc"
+    include "mixer/aux_b_lr.inc"
+    include "mixer/main_aux_a_s.inc"
+    include "mixer/aux_b_s.inc"
+    ret
+ramp_lr:
+    include "mixer/ramp_main_lr.inc"
+    ret
+ramp_lr_a:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_aux_a_lr.inc"
+    ret
+ramp_lr_b:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_aux_b_lr.inc"
+    ret
+ramp_lr_ab:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_aux_a_lr.inc"
+    include "mixer/ramp_aux_b_lr.inc"
+    ret
+ramp_lrs:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_main_s.inc"
+    ret
+ramp_lrs_a:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_aux_a_lr.inc"
+    include "mixer/ramp_main_aux_a_s.inc"
+    ret
+ramp_lrs_b:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_aux_b_lr.inc"
+    include "mixer/ramp_aux_b_main_s.inc"
+    ret
+ramp_lrs_ab:
+    include "mixer/ramp_main_lr.inc"
+    ; In this route only, both input pointers are loaded into AR0. The
+    ; preceding stereo call determines the IX0 seen by the AUX-A mixer.
+    lr $ar0, @INPUT_L
+    lri $ar1, #VOLUME_AUX_A_L
+    lr $ar2, @OUTPUT_AUX_A_L
+    lri $ar3, #DMA_BUFFER
+    lr $ar0, @INPUT_R
+    lr $ix1, @OUTPUT_AUX_A_R
+    call MIX_TWO_ADD_RAMP
+    sr @DPOP_AUX_A_L, $ax0.l
+    sr @DPOP_AUX_A_R, $ax1.h
+    include "mixer/ramp_aux_b_lr.inc"
+    include "mixer/ramp_main_aux_a_s.inc"
+    include "mixer/ramp_aux_b_s.inc"
+    ret
+mix_dpl2:
+    include "mixer/main_lr.inc"
+    include "mixer/dpl2_aux_b.inc"
+    ret
+mix_dpl2_a:
+    include "mixer/main_lr.inc"
+    include "mixer/dpl2_aux_b.inc"
+    include "mixer/aux_a_lr.inc"
+    include "mixer/aux_a_s.inc"
+    ret
+ramp_dpl2:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_dpl2_aux_b.inc"
+    ret
+ramp_dpl2_a:
+    include "mixer/ramp_main_lr.inc"
+    include "mixer/ramp_dpl2_aux_b.inc"
+    include "mixer/ramp_aux_a_lr.inc"
+    include "mixer/ramp_aux_a_s.inc"
+    ret
+
+command_table:
+    cw setup
+    cw download_volume_mix
+    cw set_parameter_blocks
+    cw process_parameter_blocks
+    cw mix_aux_a
+    cw mix_aux_b
+    cw upload_lrs
+    cw set_lr
+    cw filter_headphones
+    cw mix_aux_b_read
+    cw command_0a
+    cw command_0b
+    cw command_0c
+    cw more_commands
+    cw output_samples
+    cw end_commands
+    cw mix_aux_b_lr
+    cw set_opposite_lr
+; ID 18 passes the dispatch range check on this SDK revision. Its lookup
+; reaches the adjacent voice-mixer table. There is no compressor command.
+voice_mixer_table:
+    cw mix_lr
+    cw mix_lr_a
+    cw mix_lr_b
+    cw mix_lr_ab
+    cw mix_lrs
+    cw mix_lrs_a
+    cw mix_lrs_b
+    cw mix_lrs_ab
+    cw ramp_lr
+    cw ramp_lr_a
+    cw ramp_lr_b
+    cw ramp_lr_ab
+    cw ramp_lrs
+    cw ramp_lrs_a
+    cw ramp_lrs_b
+    cw ramp_lrs_ab
+    cw mix_dpl2
+    cw mix_dpl2_a
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+    cw ramp_dpl2
+    cw ramp_dpl2_a
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+    cw mix_lr
+
+; Samplerate converter and polyphase coefficient-bank selections in the PB.
+resampler_table:
+    cw resample_polyphase
+    cw resample_linear
+    cw resample_bypass
+coefficient_table:
+    cw 0x1000
+    cw 0x1200
+    cw 0x1400
+
+; The SDK's AXCL.c sends the 128-word HRTF history address and the surround
+; input buffer for command 8. Convolve the samples with 128 coefficients from
+; DSP ROM, then split the filtered sound into the L/R buses with opposite
+; polarity. Keep the history and circular cursor for the next frame.
+HRTF_FILTERED:     equ 0xf00
+HRTF_COEFFICIENTS: equ 0x16b4
+filter_headphones:
+    set16
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    lrri $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #HRTF_HISTORY
+    si @DSCR, #0
+    si @DSBL, #256
+    mrr $ax1.h, $ac0.m
+    mrr $ax1.l, $ac0.l
+    clr $acc0
+wait_hrtf_history:
+    lrs $ac0.m, @DSCR
+    andf $ac0.m, #DMA_BUSY
+    jlnz wait_hrtf_history
+    lrri $ac0.m, @$ar0
+    lrri $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #MAIN_S
+    si @DSCR, #0
+    si @DSBL, #640
+    mrr $ix0, $ar0
+    lri $ar0, #MAIN_S
+    lr $ar1, @HRTF_CURSOR
+    lri $ix1, #0
+    lri $wr1, #127
+    lri $ar2, #HRTF_FILTERED
+    lri $ar3, #HRTF_COEFFICIENTS
+    mrr $ix3, $ar3
+    clr $acc0
+wait_hrtf_input:
+    lrs $ac0.m, @DSCR
+    andf $ac0.m, #DMA_BUSY
+    jlnz wait_hrtf_input
+    set40
+    m2'l : $ac1.m, @$ar0
+    clr15'l : $ac1.l, @$ar0
+    lsl16 $acc1
+    srr @$ar1, $ac1.m
+    clrp'ldax : $ax0, @$ar1
+    loopi #126
+    madd'ldax $ax0.l, $ax0.h : $ax0, @$ar1
+    madd'ldaxn $ax0.l, $ax0.h : $ax0, @$ar1
+    madd'l $ax0.l, $ax0.h : $ac1.m, @$ar0
+    movp'l $acc0 : $ac1.l, @$ar0
+    lsl16's $acc1 : @$ar2, $ac0.m
+    srr @$ar1, $ac1.m
+    bloopi #158, hrtf_frame_last
+    mrr $ar3, $ix3
+    clrp'ldax : $ax0, @$ar1
+    loopi #126
+    madd'ldax $ax0.l, $ax0.h : $ax0, @$ar1
+    madd'ldaxn $ax0.l, $ax0.h : $ax0, @$ar1
+    madd'l $ax0.l, $ax0.h : $ac1.m, @$ar0
+    movp'l $acc0 : $ac1.l, @$ar0
+    lsl16's $acc1 : @$ar2, $ac0.m
+hrtf_frame_last:
+    srr @$ar1, $ac1.m
+    mrr $ar3, $ix3
+    clrp'ldax : $ax0, @$ar1
+    loopi #126
+    madd'ldax $ax0.l, $ax0.h : $ax0, @$ar1
+    madd'ldaxn $ax0.l, $ax0.h : $ax0, @$ar1
+    madd $ax0.l, $ax0.h
+    movp $acc0
+    srri @$ar2, $ac0.m
+    sr @HRTF_CURSOR, $ar1
+    lri $ar0, #MAIN_S
+    lri $ar3, #HRTF_FILTERED
+    lri $ar1, #MAIN_L
+    lri $ar2, #MAIN_R
+    lri $wr1, #0xffff
+    clr $acc1
+    clr $acc0
+    set40
+    bloopi #160, hrtf_stereo_last
+    lrri $ac1.m, @$ar3
+    asr16's $acc1 : @$ar0, $ac0.m
+    srri @$ar0, $ac0.m
+    srri @$ar1, $ac1.m
+    neg's $acc1 : @$ar1, $ac1.l
+    srri @$ar2, $ac1.m
+hrtf_stereo_last:
+    srri @$ar2, $ac1.l
+    set16
+    mrr $ac0.m, $ax1.h
+    mrr $ac0.l, $ax1.l
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #HRTF_HISTORY
+    si @DSCR, #1
+    si @DSBL, #256
+    call wait_for_dma
+    mrr $ar0, $ix0
+    jmp dispatch
+
+; Command 16. Send AUX-B L/R for CPU effects and download the processed
+; stereo input. Add the first 160 samples to main L and subtract the next
+; 160 from main R (the Pro Logic II return uses opposite polarity).
+mix_aux_b_lr:
+    set16
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    lrri $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #AUX_B
+    si @DSCR, #1
+    si @DSBL, #1280
+    call wait_for_dma
+    clr $acc0
+    clr'l $acc1 : $ac0.m, @$ar0
+    lrri $ac0.l, @$ar0
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #AUX_B
+    si @DSCR, #0
+    clr $acc1
+    lris $ac1.l, #32
+    srs @DSBL, $ac1.l
+    add $acc0, $acc1
+    mrr $ix0, $ar0
+    lri $ar0, #AUX_B
+    lri $ar3, #MAIN_L
+    mrr $ar2, $ar3
+    lris $ax0.h, #0
+wait_aux_b_lr:
+    lrs $ac1.m, @DSCR
+    andf $ac1.m, #DMA_BUSY
+    jlnz wait_aux_b_lr
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSPA, #AUX_B+16
+    si @DSCR, #0
+    si @DSBL, #1248
+    set40
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax $acc0, $ax1
+    addax $acc0, $ax0
+    bloopi #79, add_left_pair
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax1 : @$ar2, $ac0.m
+    addax's $acc1, $ax0 : @$ar2, $ac0.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc0, $ax1 : @$ar2, $ac1.m
+add_left_pair:
+    addax's $acc0, $ax0 : @$ar2, $ac1.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax1 : @$ar2, $ac0.m
+    addax's $acc1, $ax0 : @$ar2, $ac0.l
+    srri @$ar2, $ac1.m
+    srri @$ar2, $ac1.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax $acc0, $ax0
+    neg $acc0
+    addax $acc0, $ax1
+    bloopi #79, subtract_right_pair
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax0 : @$ar2, $ac0.m
+    neg $acc1
+    addax's $acc1, $ax1 : @$ar2, $ac0.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc0, $ax0 : @$ar2, $ac1.m
+    neg $acc0
+subtract_right_pair:
+    addax's $acc0, $ax1 : @$ar2, $ac1.l
+    nx'ld : $ax0.h, $ax1.h, @$ar0
+    nx'ld : $ax0.l, $ax1.l, @$ar0
+    movax's $acc1, $ax0 : @$ar2, $ac0.m
+    neg $acc1
+    addax's $acc1, $ax1 : @$ar2, $ac0.l
+    srri @$ar2, $ac1.m
+    srri @$ar2, $ac1.l
+    mrr $ar0, $ix0
+    jmp dispatch
+
+; AXPB offsets in the current voice staging area, in DSP words.
+VOICE_RUNNING:         equ 0xb87
+VOICE_STREAMING:       equ 0xb88
+VOICE_LOOPING:         equ 0xbb7
+LOOP_PRED_SCALE:       equ 0xbda
+LOOP_YN1:              equ 0xbdb
+LOOP_YN2:              equ 0xbdc
+LOOP_COUNTER:          equ 0xbdd
+
+; The two diagnostic exceptions expose the interrupted PC through the
+; output mailbox. Stack tops are destructive reads, hence the matching push.
+stack_exception:
+    set16
+    si @DMBH, #0xecc0
+    mrr $ac0.m, $st0
+    mrr $st0, $ac0.m
+    srs @DMBL, $ac0.m
+wait_stack_report:
+    lrs $ac0.m, @DMBH
+    andf $ac0.m, #MAIL_FULL
+    jlnz wait_stack_report
+    nop
+    nop
+    nop
+    rti
+reserved_two:
+    set16
+    sr @MIX_SOURCE_HI, $ac0.h
+    sr @MIX_SOURCE_LO, $ac0.m
+    sr @MIX_SOURCE_LO+1, $ac0.l
+    mrr $ac0.m, $st0
+    mrr $st0, $ac0.m
+    si @DMBH, #0xfeed
+    srs @DMBL, $ac0.m
+wait_reserved_report:
+    lrs $ac0.m, @DMBH
+    andf $ac0.m, #MAIL_FULL
+    jlnz wait_reserved_report
+    lr $ac0.h, @MIX_SOURCE_HI
+    lr $ac0.m, @MIX_SOURCE_LO
+    lr $ac0.l, @MIX_SOURCE_LO+1
+    nop
+    nop
+    nop
+    nop
+    rti
+accelerator_read_overflow:
+    set16
+    mrr $st1, $ac0.l
+    mrr $st1, $ac0.m
+    clr $acc0
+    lr $ac0.m, @VOICE_LOOPING
+    cmpis $ac0.m, #1
+    jz return_read_overflow
+    lris $ac0.m, #0
+    sr @VOICE_RUNNING, $ac0.m
+return_read_overflow:
+    mrr $ac0.m, $st1
+    mrr $ac0.l, $st1
+    rti
+accelerator_write_overflow:
+    nop
+    nop
+    nop
+    nop
+    nop
+    rti
+; Accelerator sample-end exception, level 5. Completing a one-shot voice
+; clears its running flag. A looping sample must reseed the decoder before
+; the accelerator can resume. A stream keeps its current ADPCM history.
+sample_end:
+    set16
+    mrr $st1, $ac0.l
+    mrr $st1, $ac0.m
+    clr $acc0
+    lr $ac0.m, @VOICE_LOOPING
+    cmpis $ac0.m, #1
+    jz loop_sample
+    lris $ac0.m, #0
+    sr @VOICE_RUNNING, $ac0.m
+    mrr $ac0.m, $st1
+    mrr $ac0.l, $st1
+    rti
+
+loop_sample:
+    clr $acc0
+    lr $ac0.m, @VOICE_STREAMING
+    cmpis $ac0.m, #1
+    jz loop_stream
+    lr $ac0.m, @LOOP_PRED_SCALE
+    srs @PRED_SCALE, $ac0.m
+    lr $ac0.m, @LOOP_YN1
+    srs @YN1, $ac0.m
+    lr $ac0.m, @LOOP_YN2
+    srs @YN2, $ac0.m
+    mrr $ac0.m, $st1
+    mrr $ac0.l, $st1
+    rti
+loop_stream:
+    lr $ac0.m, @LOOP_PRED_SCALE
+    srs @PRED_SCALE, $ac0.m
+    lrs $ac0.m, @YN1
+    srs @YN1, $ac0.m
+    lrs $ac0.m, @YN2
+    srs @YN2, $ac0.m
+    clr $acc0
+    lr $ac0.l, @LOOP_COUNTER
+    inc $acc0
+    sr @LOOP_COUNTER, $ac0.l
+    clr $acc0
+    mrr $ac0.m, $st1
+    mrr $ac0.l, $st1
+    rti
+
+; The remaining exception vectors return directly to the interrupted task.
+reserved_six:
+    nop
+    nop
+    nop
+    nop
+    nop
+    rti
+external_interrupt:
+    nop
+    nop
+    nop
+    nop
+    rti
+
+; Scheduler response after DSP_YIELD. Four actions match the scheduler mail
+; values issued in Dolphin/dsp/dsp_task.c.
+task_actions:
+    cw resume_current_task
+    cw switch_task
+    cw return_to_rom
+    cw continue_commands
+yield_to_cpu:
+    set16
+    clr $acc0
+    clr $acc1
+    call read_task_mail0
+    lrs $ac1.m, @CMBL
+    lri $ac0.m, #task_actions
+    add $acc0, $acc1
+    mrr $ar3, $ac0.m
+    ilrr $ac1.m, @$ar3
+    mrr $ar3, $ac1.m
+    jmpr $ar3
+    halt
+resume_current_task:
+    jmp resume
+    halt
+
+; __DSP_exec_task sends the old DRAM image destination, length and local
+; address, followed by the new IRAM image, entry point and DRAM image.
+; ROM loader 0x80b5 consumes the register arguments prepared here.
+switch_task:
+    clr $acc0
+    clr $acc1
+    call read_task_mail0
+    lrs $ac0.l, @CMBL
+    call read_task_mail1
+    lrs $ac1.l, @CMBL
+    call read_task_mail1
+    lrs $ac1.m, @CMBL
+    srs @DSMAH, $ac0.m
+    srs @DSMAL, $ac0.l
+    si @DSCR, #1
+    srs @DSPA, $ac1.m
+    srs @DSBL, $ac1.l
+    clr $acc0
+    clr $acc1
+    call read_task_mail0
+    lrs $ac0.l, @CMBL
+    mrr $ix0, $ac0.m
+    mrr $ix1, $ac0.l
+    call read_task_mail1
+    lrs $ac1.l, @CMBL
+    call read_task_mail1
+    lrs $ac1.m, @CMBL
+    mrr $ix2, $ac1.m
+    mrr $ix3, $ac1.l
+    clr $acc0
+    call read_task_mail0
+    lrs $ac0.m, @CMBL
+    mrr $ar0, $ac0.m
+    clr $acc1
+    call read_task_mail1
+    lrs $ax0.l, @CMBL
+    mrr $ax0.h, $ac1.m
+    call read_task_mail0
+    lrs $ax1.l, @CMBL
+    call read_task_mail0
+    lrs $ax1.h, @CMBL
+wait_task_save:
+    lrs $ac0.m, @DSCR
+    andf $ac0.m, #DMA_BUSY
+    jlnz wait_task_save
+    jmp 0x80b5
+    halt
+return_to_rom:
+    jmp 0x8000
+    halt
+continue_commands:
+    jmp command_mailbox
+    halt
+read_task_mail0:
+    lrs $ac0.m, @CMBH
+    andcf $ac0.m, #MAIL_FULL
+    jlnz read_task_mail0
+    ret
+read_task_mail1:
+    lrs $ac1.m, @CMBH
+    andcf $ac1.m, #MAIL_FULL
+    jlnz read_task_mail1
+    ret
+
+; The CPU DMA image ends on a 32-byte boundary.
+    nop
+    nop
+    nop
+    nop

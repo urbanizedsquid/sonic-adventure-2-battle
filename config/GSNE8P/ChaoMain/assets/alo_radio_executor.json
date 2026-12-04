@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "al_radio_cassette_root_polygons!.data:0x3891e8",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_al_radio_cassette_root_polygons"
+    },
+    {
+      "symbol": "al_radio_cassette_root_vertices!.data:0x389610",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_al_radio_cassette_root_vertices"
+    }
+  ]
+}

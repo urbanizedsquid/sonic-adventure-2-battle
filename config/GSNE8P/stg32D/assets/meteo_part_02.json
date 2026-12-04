@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_miu_chunk_models_01_model_polygon_commands!.data:0x41dc0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_meteor_herd_miu_chunk_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_vertex_commands_01!.data:0x41e10",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_meteor_herd_miu_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_02_model_polygon_commands!.data:0x41eec",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_meteor_herd_miu_chunk_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_vertex_commands_02!.data:0x41f5c",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_meteor_herd_miu_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_03_model_polygon_commands!.data:0x42078",
+      "format": "asset:Sint16:854",
+      "name": "ASSET_meteor_herd_miu_chunk_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_vertex_commands_03!.data:0x42724",
+      "format": "asset:CnkDiffuseStream154",
+      "name": "ASSET_meteor_herd_miu_chunk_models_vertex_commands_03"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_04_model_polygon_commands!.data:0x43140",
+      "format": "asset:Sint16:180",
+      "name": "ASSET_meteor_herd_miu_chunk_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_vertex_commands_04!.data:0x432a8",
+      "format": "asset:CnkDiffuseStream22",
+      "name": "ASSET_meteor_herd_miu_chunk_models_vertex_commands_04"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_05_model_polygon_commands!.data:0x43488",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_meteor_herd_miu_chunk_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_miu_chunk_models_vertex_commands_05!.data:0x435d4",
+      "format": "asset:CnkDiffuseStream31",
+      "name": "ASSET_meteor_herd_miu_chunk_models_vertex_commands_05"
+    }
+  ]
+}

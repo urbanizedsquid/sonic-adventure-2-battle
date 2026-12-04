@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_upgrade_item_model_signed_halfwords_1!.data:0x225a8c",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_city_escape_upgrade_item_model_signed_halfwords_1"
+    },
+    {
+      "symbol": "city_escape_upgrade_item_model_vertex_commands!.data:0x225fbc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_city_escape_upgrade_item_model_vertex_commands"
+    },
+    {
+      "symbol": "city_escape_upgrade_item_model_signed_halfwords_2!.data:0x226784",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_city_escape_upgrade_item_model_signed_halfwords_2"
+    },
+    {
+      "symbol": "city_escape_upgrade_secondary_models_vertex_commands_1!.data:0x2267b8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_city_escape_upgrade_secondary_models_vertex_commands_1"
+    },
+    {
+      "symbol": "city_escape_upgrade_item_model_signed_halfwords_3!.data:0x226860",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_city_escape_upgrade_item_model_signed_halfwords_3"
+    },
+    {
+      "symbol": "city_escape_upgrade_secondary_models_vertex_commands_2!.data:0x22693c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_city_escape_upgrade_secondary_models_vertex_commands_2"
+    }
+  ]
+}

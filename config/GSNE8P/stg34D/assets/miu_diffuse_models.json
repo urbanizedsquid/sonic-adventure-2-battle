@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "BarrierChildCollision!.data:0x146ef0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_BarrierChildCollision"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_diffuse_models_model_01_polygon_commands!.data:0x14670c",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_sonic_miu_diffuse_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_diffuse_models_vertex_commands_01!.data:0x146868",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_sonic_miu_diffuse_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_diffuse_models_model_02_polygon_commands!.data:0x146a64",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_sonic_miu_diffuse_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_diffuse_models_vertex_commands_02!.data:0x146bc0",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_sonic_miu_diffuse_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_diffuse_models_model_03_polygon_commands!.data:0x146dbc",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_cannons_core_sonic_miu_diffuse_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_miu_diffuse_models_vertex_commands_03!.data:0x146dec",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_cannons_core_sonic_miu_diffuse_models_vertex_commands_03"
+    }
+  ]
+}

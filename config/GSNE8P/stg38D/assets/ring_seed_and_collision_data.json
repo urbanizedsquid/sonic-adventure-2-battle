@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "RingSeedBounce!.data:0x944ec",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x944e8",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x944f0",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "collisionCylinderInfo!.data:0x945e0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionCylinderInfo"
+    },
+    {
+      "symbol": "collisionRectangleInfo!.data:0x94610",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionRectangleInfo"
+    },
+    {
+      "symbol": "collisionSphereInfo!.data:0x945b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionSphereInfo"
+    },
+    {
+      "symbol": "collisionWallCircleInfo!.data:0x94670",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallCircleInfo"
+    },
+    {
+      "symbol": "collisionWallInfo!.data:0x94640",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallInfo"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesRingSeedAndCollisionUnsignedWordValues!.data:0x944e0",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_CannonsCoreKnucklesRingSeedAndCollisionUnsignedWordValues"
+    }
+  ]
+}

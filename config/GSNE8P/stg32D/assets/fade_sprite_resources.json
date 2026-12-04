@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdFadeSpriteTextureAnimation!.data:0xa9234",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_MeteorHerdFadeSpriteTextureAnimation"
+    }
+  ]
+}

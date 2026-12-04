@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_display_list!.data:0x4a4e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_display_list_01!.data:0x4a5c0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_display_list_02!.data:0x4a780",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_display_list_02"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_display_list_03!.data:0x4a820",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_display_list_03"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_display_list_04!.data:0x4a960",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_display_list_04"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_materials!.data:0x4aa34",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_materials"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_normals!.data:0x4ae10",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_normals"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_positions!.data:0x4ab70",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_positions"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_mesh_sets_polygon_indices!.data:0x4aa48",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_mesh_sets_polygon_indices"
+    }
+  ]
+}

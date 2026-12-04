@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_time_switch_motion_byte!.data:0x8a790",
+      "format": "asset:u8",
+      "name": "ASSET_cannons_core_knuckles_time_switch_motion_byte"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_motion_collision_shapes_01!.data:0x8a7ac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_knuckles_time_switch_motion_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_motion_collision_shapes_02!.data:0x8a7f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_knuckles_time_switch_motion_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_minimum_local_height!.data:0x8a78c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_38_data_8A78C"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_collision_radius_squared!.data:0x8a798",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_38_data_8A798"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_player_contact_y_offset!.data:0x8a7e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_38_data_8A7E0"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_trigger_displacement_ratio!.data:0x8a7e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_38_data_8A7E4"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_countdown_enabled!.data:0x8a794",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_38_data_8A794"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_warning_volume!.data:0x8a7dc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_38_data_8A7DC"
+    },
+    {
+      "symbol": "cannons_core_knuckles_object_cc_switch_disp_blend_end_color!.data:0x8a7e8",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_38_data_8A7E8"
+    },
+    {
+      "symbol": "cannons_core_knuckles_object_cc_switch_disp_blend_start_color!.data:0x8a7ec",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_38_data_8A7EC"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_motion_angle_keys_01!.data:0x88938",
+      "format": "asset:NJS_MKEY_A:240",
+      "name": "ASSET_cannons_core_knuckles_time_switch_motion_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_time_switch_motion_angle_keys_02!.data:0x89838",
+      "format": "asset:NJS_MKEY_A:240",
+      "name": "ASSET_cannons_core_knuckles_time_switch_motion_angle_keys_02"
+    }
+  ]
+}

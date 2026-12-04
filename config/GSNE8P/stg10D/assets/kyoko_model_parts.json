@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "kyokoRootPolygonCommands!.data:0x1c0df8",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_lbl_18_data_1429B0"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_object_1_model_vertices!.data:0x1c1058",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_model_2_polygons!.data:0x1c1474",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_model_2_vertices!.data:0x1c1598",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_model_3_polygons!.data:0x1c172c",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_model_3_vertices!.data:0x1c1868",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_model_4_polygons!.data:0x1c1a8c",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_model_4_vertices!.data:0x1c1bd4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_object_2_model_polygons!.data:0x1c1df8",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_object_2_model_vertices!.data:0x1c1e6c",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_object_3_model_polygons!.data:0x1c1f58",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_kyoko_model_parts_chunk_object_3_model_vertices!.data:0x1c1fcc",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_metal_harbor_kyoko_model_parts_chunk_object_3_model_vertices"
+    }
+  ]
+}

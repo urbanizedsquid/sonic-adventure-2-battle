@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_shape_geometry_model_vertices!.data:0xf31b8",
+      "format": "asset:Fields_R_u32_u16_u16_A68_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_shape_geometry_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_01!.data:0xf3874",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_02!.data:0xf3ba4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_03!.data:0xf3ed4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_04!.data:0xf4204",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_05!.data:0xf4534",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_05"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_06!.data:0xf4864",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_shape_geometry_vectors_06"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_12!.data:0xf2d90",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_chain_enemy_signed_halfword_12"
+    }
+  ]
+}

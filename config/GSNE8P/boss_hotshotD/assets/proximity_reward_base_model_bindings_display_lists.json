@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_proximity_reward_base_display_lists_vertex_arrays_2_components!.data:0x2eb20",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_hot_shot_proximity_reward_base_display_lists_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_base_display_lists_vertex_arrays_3_components!.data:0x2ecdc",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_hot_shot_proximity_reward_base_display_lists_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_1_materials!.data:0x2ee84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_2_materials!.data:0x2eed4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_1_display_list!.data:0x2eee0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_2_display_list!.data:0x2f020",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_hot_shot_proximity_reward_cover_model_bindings_geometry_meshes_2_display_list"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_model_01_polygon_commands!.data:0x80464",
+      "format": "asset:Sint16:994",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_vertex_commands_01!.data:0x80c28",
+      "format": "asset:CnkDiffuseStream227",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_ninja_materials_01!.data:0x81a7c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_ninja_materials_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_mesh_sets_01_polygon_indices!.data:0x81a90",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_mesh_sets_01_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_points_01!.data:0x81b70",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_points_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_vectors_01!.data:0x81d50",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_model_03_polygon_commands!.data:0x82020",
+      "format": "asset:Sint16:1048",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_vertex_commands_02!.data:0x82850",
+      "format": "asset:CnkDiffuseStream241",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_ninja_materials_02!.data:0x83784",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_ninja_materials_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_mesh_sets_02_polygon_indices!.data:0x83798",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_points_02!.data:0x83878",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_points_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_basic_chunk_models_vectors_02!.data:0x83a58",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_cannons_core_knuckles_scene_basic_chunk_models_vectors_02"
+    }
+  ]
+}

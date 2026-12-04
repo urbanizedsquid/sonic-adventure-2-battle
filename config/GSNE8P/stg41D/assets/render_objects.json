@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_render_objects_materials!.data:0x7c9f4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_render_objects_materials"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_materials_01!.data:0x7c428",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_render_objects_materials_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_materials_02!.data:0x7c478",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_render_objects_materials_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_materials_03!.data:0x7c480",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_render_objects_materials_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_materials_04!.data:0x7c488",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_wild_canyon_2p_render_objects_materials_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_materials_05!.data:0x7c498",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_render_objects_materials_05"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_mesh_sets_display_list!.data:0x7c4a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_wild_canyon_2p_render_objects_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_mesh_sets_display_list_01!.data:0x7c580",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_wild_canyon_2p_render_objects_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_mesh_sets_display_list_02!.data:0x7c740",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_wild_canyon_2p_render_objects_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_mesh_sets_display_list_03!.data:0x7c7e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_wild_canyon_2p_render_objects_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_mesh_sets_display_list_04!.data:0x7c920",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_wild_canyon_2p_render_objects_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_normals!.data:0x7cdd0",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_wild_canyon_2p_render_objects_normals"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_positions!.data:0x7cb30",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_wild_canyon_2p_render_objects_positions"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_model_mesh_sets_polygon_indices!.data:0x7ca08",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_wild_canyon_2p_render_objects_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_uvs!.data:0x7bfb8",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_wild_canyon_2p_render_objects_uvs"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_vectors!.data:0x7b9b8",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_wild_canyon_2p_render_objects_vectors"
+    },
+    {
+      "symbol": "wild_canyon_2p_render_objects_vertex_arrays_positions!.data:0x7b3b8",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_wild_canyon_2p_render_objects_vertex_arrays_positions"
+    }
+  ]
+}

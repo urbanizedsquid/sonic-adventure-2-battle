@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_sikake_prop_models_short_values_03!.data:0xbeaa0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_eggman_sikake_prop_models_short_values_03"
+    },
+    {
+      "symbol": "rotating_pickup_unsigned_word!.data:0xbead4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_rotating_pickup_unsigned_word"
+    },
+    {
+      "symbol": "cannons_core_eggman_sikake_prop_models_positions!.data:0xbeb70",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_cannons_core_eggman_sikake_prop_models_positions"
+    },
+    {
+      "symbol": "cannons_core_eggman_sikake_prop_models_short_values_01!.data:0xbd52c",
+      "format": "asset:Sint16:520",
+      "name": "ASSET_cannons_core_eggman_sikake_prop_models_short_values_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_sikake_prop_models_short_values_02!.data:0xbde78",
+      "format": "asset:Sint16:648",
+      "name": "ASSET_cannons_core_eggman_sikake_prop_models_short_values_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_sikake_prop_models_vertices_01!.data:0xbd93c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_cannons_core_eggman_sikake_prop_models_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_sikake_prop_models_vertices_02!.data:0xbe388",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_cannons_core_eggman_sikake_prop_models_vertices_02"
+    }
+  ]
+}

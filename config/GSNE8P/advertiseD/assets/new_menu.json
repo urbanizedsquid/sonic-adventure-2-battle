@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "newMenuItemBackdropDepthOffset!.rodata:0x248",
+      "format": "asset:f32",
+      "name": "ASSET_newMenuItemBackdropDepthOffset"
+    },
+    {
+      "symbol": "AdvertiseNewMenuFloatConstant_04!.rodata:0x254",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseNewMenuFloatConstant_04"
+    },
+    {
+      "symbol": "newMenuPathProjectionRadius!.rodata:0x25c",
+      "format": "asset:f32",
+      "name": "ASSET_newMenuPathProjectionRadius"
+    },
+    {
+      "symbol": "newMenuDimmedItemColorScale!.rodata:0x264",
+      "format": "asset:f32",
+      "name": "ASSET_newMenuDimmedItemColorScale"
+    }
+  ]
+}

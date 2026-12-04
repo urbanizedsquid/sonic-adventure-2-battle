@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_mesh_group_14_display_list_00!.data:0x1cb60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_27"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_19!.data:0x1cb04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_19"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_23!.data:0x1e3d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_23"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_24!.data:0x1e424",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_24"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_25!.data:0x1ed7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_25"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_26!.data:0x1edcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_26"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_27!.data:0x1edd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_27"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_28!.data:0x1f6b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_28"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_29!.data:0x20210",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_29"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_30!.data:0x20260",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_30"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_31!.data:0x20268",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_31"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_1!.data:0x1c9e8",
+      "format": "asset:Uint32:19",
+      "name": "ASSET_shared_ginja_geometry_components_1"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_15_display_list_01!.data:0x1d9a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_29"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_17_display_list_00!.data:0x1ede0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_33"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_17_display_list_01!.data:0x1ee60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_34"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_17_display_list_02!.data:0x1eee0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_35"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_19_display_list_00!.data:0x20280",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_37"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_19_display_list_01!.data:0x202a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_38"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_20!.data:0x1d800",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_20"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_21!.data:0x1d850",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_21"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_22!.data:0x1d858",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_22"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_14!.data:0x1c904",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_shared_ginja_geometry_points_14"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_14!.data:0x1ca34",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_ginja_geometry_texcoords_14"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_2!.data:0x1d2f8",
+      "format": "asset:Uint32:136",
+      "name": "ASSET_shared_ginja_geometry_components_2"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_3!.data:0x1e034",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_shared_ginja_geometry_components_3"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_4!.data:0x1eac0",
+      "format": "asset:Uint32:79",
+      "name": "ASSET_shared_ginja_geometry_components_4"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_5!.data:0x1f370",
+      "format": "asset:Uint32:77",
+      "name": "ASSET_shared_ginja_geometry_components_5"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_6!.data:0x1fe50",
+      "format": "asset:Uint32:106",
+      "name": "ASSET_shared_ginja_geometry_components_6"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_15_display_list_00!.data:0x1d860",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_28"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_15_display_list_02!.data:0x1da20",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_30"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_16_display_list_00!.data:0x1e440",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_31"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_16_display_list_01!.data:0x1e580",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_32"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_18_display_list_00!.data:0x1f720",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_36"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_19_display_list_02!.data:0x20360",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_39"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_15!.data:0x1cc98",
+      "format": "asset:NJS_POINT3:136",
+      "name": "ASSET_shared_ginja_geometry_points_15"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_16!.data:0x1db9c",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_shared_ginja_geometry_points_16"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_17!.data:0x1e70c",
+      "format": "asset:NJS_POINT3:79",
+      "name": "ASSET_shared_ginja_geometry_points_17"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_18!.data:0x1efd4",
+      "format": "asset:NJS_POINT3:77",
+      "name": "ASSET_shared_ginja_geometry_points_18"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_19!.data:0x1f958",
+      "format": "asset:NJS_POINT3:106",
+      "name": "ASSET_shared_ginja_geometry_points_19"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_15!.data:0x1d518",
+      "format": "asset:NJS_TEX:170",
+      "name": "ASSET_shared_ginja_geometry_texcoords_15"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_16!.data:0x1e1bc",
+      "format": "asset:NJS_TEX:118",
+      "name": "ASSET_shared_ginja_geometry_texcoords_16"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_17!.data:0x1ebfc",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_shared_ginja_geometry_texcoords_17"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_18!.data:0x1f4a4",
+      "format": "asset:NJS_TEX:116",
+      "name": "ASSET_shared_ginja_geometry_texcoords_18"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_19!.data:0x1fff8",
+      "format": "asset:NJS_TEX:118",
+      "name": "ASSET_shared_ginja_geometry_texcoords_19"
+    }
+  ]
+}

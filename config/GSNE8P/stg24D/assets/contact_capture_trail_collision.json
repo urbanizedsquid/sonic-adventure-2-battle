@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_round_start_task_records_collision_shapes_1!.data:0x7ad4c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eternal_engine_round_start_task_records_collision_shapes_1"
+    },
+    {
+      "symbol": "eternal_engine_round_start_task_records_collision_shapes_2!.data:0x7ad7c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eternal_engine_round_start_task_records_collision_shapes_2"
+    },
+    {
+      "symbol": "eternal_engine_round_start_task_records_signed_words!.data:0x7adac",
+      "format": "asset:Sint32:5",
+      "name": "ASSET_eternal_engine_round_start_task_records_signed_words"
+    },
+    {
+      "symbol": "eternal_engine_round_start_task_records_vectors!.data:0x7ad40",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_eternal_engine_round_start_task_records_vectors"
+    }
+  ]
+}

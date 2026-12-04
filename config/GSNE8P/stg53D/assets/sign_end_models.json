@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_materials_01!.data:0xbf68",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_materials_01"
+    },
+    {
+      "symbol": "SignEndBobAmplitude!.data:0xcbac",
+      "format": "asset:f32",
+      "name": "ASSET_SignEndBobAmplitude"
+    },
+    {
+      "symbol": "SignEndBobSpeed!.data:0xcbb0",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndBobSpeed"
+    },
+    {
+      "symbol": "SignEndCollision!.data:0xcb74",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SignEndCollision"
+    },
+    {
+      "symbol": "SignEndColorA!.data:0xcba4",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndColorA"
+    },
+    {
+      "symbol": "SignEndColorB!.data:0xcba8",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndColorB"
+    },
+    {
+      "symbol": "SignEndPulseSpeed!.data:0xcbb4",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndPulseSpeed"
+    }
+  ]
+}

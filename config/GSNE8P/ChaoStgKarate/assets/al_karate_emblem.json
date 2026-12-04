@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "karateScoreOriginY!.rodata:0x620",
+      "format": "asset:f32",
+      "name": "ASSET_karateScoreOriginY"
+    },
+    {
+      "symbol": "karateScoreOriginZ!.rodata:0x624",
+      "format": "asset:f32",
+      "name": "ASSET_karateScoreOriginZ"
+    },
+    {
+      "symbol": "karateScoreHundredsStartX!.rodata:0x628",
+      "format": "asset:f32",
+      "name": "ASSET_karateScoreHundredsStartX"
+    },
+    {
+      "symbol": "karateScoreHundredsAdvanceX!.rodata:0x62c",
+      "format": "asset:f32",
+      "name": "ASSET_karateScoreHundredsAdvanceX"
+    },
+    {
+      "symbol": "karateScoreTensStartX!.rodata:0x630",
+      "format": "asset:f32",
+      "name": "ASSET_karateScoreTensStartX"
+    },
+    {
+      "symbol": "karateScoreTensAdvanceX!.rodata:0x634",
+      "format": "asset:f32",
+      "name": "ASSET_karateScoreTensAdvanceX"
+    },
+    {
+      "symbol": "karateScoreOnesStartX!.rodata:0x638",
+      "format": "asset:f32",
+      "name": "ASSET_karateScoreOnesStartX"
+    },
+    {
+      "symbol": "karateResultEmblemModelPositionZ!.data:0x67fe0",
+      "format": "asset:f32",
+      "name": "ASSET_karateResultEmblemModelPositionZ"
+    },
+    {
+      "symbol": "karateResultEmblemSparkScale!.data:0x67fe4",
+      "format": "asset:f32",
+      "name": "ASSET_karateResultEmblemSparkScale"
+    },
+    {
+      "symbol": "karateResultEmblemSparkOriginX!.data:0x67fe8",
+      "format": "asset:f32",
+      "name": "ASSET_karateResultEmblemSparkOriginX"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateEmblemLighting!.data:0x67ff8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_ChaostgkarateAlKarateEmblemLighting"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateEmblemTextureAnimationValues!.data:0x6bc80",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:13",
+      "name": "ASSET_ChaostgkarateAlKarateEmblemTextureAnimationValues"
+    },
+    {
+      "symbol": "KarateEmblemTaskName!.data:0x67fd0",
+      "format": "asset:u8:14",
+      "name": "ASSET_KarateEmblemTaskName"
+    },
+    {
+      "symbol": "KarateScoreDigitScale!.data:0x6801c",
+      "format": "asset:f32",
+      "name": "ASSET_KarateScoreDigitScale"
+    },
+    {
+      "symbol": "KarateScorePositionX!.data:0x68018",
+      "format": "asset:f32",
+      "name": "ASSET_KarateScorePositionX"
+    },
+    {
+      "symbol": "chao_stg_karate_e_get_name!.data:0x67fc8",
+      "format": "asset:u8:5",
+      "name": "ASSET_chao_stg_karate_e_get_name"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateEmblemPositions!.data:0x67fec",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_ChaostgkarateAlKarateEmblemPositions"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateEmblemModel_polygon_commands!.data:0x68130",
+      "format": "asset:Sint16:3604",
+      "name": "ASSET_ChaostgkarateAlKarateEmblemModel_polygon_commands"
+    },
+    {
+      "symbol": "chaostgkarate_emblem_vertex_commands!.data:0x69d58",
+      "format": "asset:CnkNormalStream248",
+      "name": "ASSET_chaostgkarate_emblem_vertex_commands"
+    },
+    {
+      "symbol": "chaostgkarate_emblem_angle_keys!.data:0x6b4f4",
+      "format": "asset:NJS_MKEY_A:119",
+      "name": "ASSET_chaostgkarate_emblem_angle_keys"
+    }
+  ]
+}

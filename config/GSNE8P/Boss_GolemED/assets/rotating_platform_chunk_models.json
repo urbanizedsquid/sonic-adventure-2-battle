@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_rotating_platform_chunk_models_signed_halfwords_1!.data:0xd9c68",
+      "format": "asset:Sint16:898",
+      "name": "ASSET_egg_golem_eggman_rotating_platform_chunk_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_rotating_platform_chunk_models_vertex_commands_1!.data:0xda36c",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_egg_golem_eggman_rotating_platform_chunk_models_vertex_commands_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_rotating_platform_chunk_models_signed_halfwords_2!.data:0xdaef8",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_egg_golem_eggman_rotating_platform_chunk_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_rotating_platform_chunk_models_vertex_commands_2!.data:0xdaf30",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_egg_golem_eggman_rotating_platform_chunk_models_vertex_commands_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_rotating_platform_chunk_models_signed_halfwords_3!.data:0xdafe4",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_egg_golem_eggman_rotating_platform_chunk_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "egg_golem_eggman_rotating_platform_chunk_models_vertex_commands_3!.data:0xdb2a4",
+      "format": "asset:CnkNormalStream27",
+      "name": "ASSET_egg_golem_eggman_rotating_platform_chunk_models_vertex_commands_3"
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "members": [
+    {
+      "symbol": "shared_scorpio_surface_models_points_1!.data:0x259e4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_scorpio_surface_models_points_1"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_unsigned_words_1!.data:0x25aa4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_scorpio_surface_models_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_texture_coords_1!.data:0x25ae4",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_scorpio_surface_models_texture_coords_1"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_1!.data:0x25b94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_2!.data:0x25be4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_1!.data:0x25c00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_1"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_2!.data:0x25c60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_2"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_points_2!.data:0x25ce4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_scorpio_surface_models_points_2"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_unsigned_words_2!.data:0x25da4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_scorpio_surface_models_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_texture_coords_2!.data:0x25de4",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_scorpio_surface_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_3!.data:0x25e94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_4!.data:0x25ee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_3!.data:0x25f00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_3"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_4!.data:0x25f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_4"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_points_3!.data:0x25fe4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_scorpio_surface_models_points_3"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_unsigned_words_3!.data:0x260a4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_scorpio_surface_models_unsigned_words_3"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_texture_coords_3!.data:0x260e4",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_scorpio_surface_models_texture_coords_3"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_5!.data:0x26194",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_6!.data:0x261e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_5!.data:0x26200",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_5"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_6!.data:0x26260",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_6"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_points_4!.data:0x262e4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_scorpio_surface_models_points_4"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_unsigned_words_4!.data:0x263a4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_scorpio_surface_models_unsigned_words_4"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_texture_coords_4!.data:0x263e4",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_scorpio_surface_models_texture_coords_4"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_7!.data:0x26494",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_8!.data:0x264e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_8"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_7!.data:0x26500",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_7"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_8!.data:0x26560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_8"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_points_5!.data:0x265e4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_scorpio_surface_models_points_5"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_unsigned_words_5!.data:0x266a4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_scorpio_surface_models_unsigned_words_5"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_texture_coords_5!.data:0x266e4",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_scorpio_surface_models_texture_coords_5"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_9!.data:0x26794",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_10!.data:0x267e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_10"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_9!.data:0x26800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_9"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_10!.data:0x26860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_10"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_points_6!.data:0x268e4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_scorpio_surface_models_points_6"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_unsigned_words_6!.data:0x269a4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_scorpio_surface_models_unsigned_words_6"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_texture_coords_6!.data:0x269e4",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_scorpio_surface_models_texture_coords_6"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_11!.data:0x26a94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_11"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_ginja_materials_12!.data:0x26ae4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_scorpio_surface_models_ginja_materials_12"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_11!.data:0x26b00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_11"
+    },
+    {
+      "symbol": "shared_scorpio_surface_models_bytes_12!.data:0x26b60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_scorpio_surface_models_bytes_12"
+    }
+  ]
+}

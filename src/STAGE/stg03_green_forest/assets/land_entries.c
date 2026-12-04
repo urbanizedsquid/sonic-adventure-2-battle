@@ -1,0 +1,1054 @@
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/sonic/land.h"
+
+size_assert(OBJ_LANDENTRY, 32);
+extern NJS_OBJECT green_forest_scene_geometry_objects_1;
+extern NJS_OBJECT green_forest_scene_geometry_objects_2;
+extern NJS_OBJECT green_forest_scene_geometry_objects_3;
+extern NJS_OBJECT green_forest_scene_geometry_objects_4;
+extern NJS_OBJECT green_forest_scene_geometry_objects_5;
+extern NJS_OBJECT green_forest_scene_geometry_objects_6;
+extern NJS_OBJECT green_forest_scene_geometry_objects_7;
+extern NJS_OBJECT green_forest_scene_geometry_objects_8;
+extern NJS_OBJECT green_forest_scene_geometry_objects_9;
+extern NJS_OBJECT green_forest_scene_geometry_objects_10;
+extern NJS_OBJECT green_forest_scene_geometry_objects_11;
+extern NJS_OBJECT green_forest_scene_geometry_objects_12;
+extern NJS_OBJECT green_forest_scene_geometry_objects_13;
+extern NJS_OBJECT green_forest_scene_geometry_objects_14;
+extern NJS_OBJECT green_forest_scene_geometry_objects_15;
+extern NJS_OBJECT green_forest_scene_geometry_objects_16;
+extern NJS_OBJECT green_forest_scene_geometry_objects_17;
+extern NJS_OBJECT green_forest_scene_geometry_objects_18;
+extern NJS_OBJECT green_forest_scene_geometry_objects_19;
+extern NJS_OBJECT green_forest_scene_geometry_objects_20;
+extern NJS_OBJECT green_forest_scene_geometry_objects_21;
+extern NJS_OBJECT green_forest_scene_geometry_objects_22;
+extern NJS_OBJECT green_forest_scene_geometry_objects_23;
+extern NJS_OBJECT green_forest_scene_geometry_objects_24;
+extern NJS_OBJECT green_forest_scene_geometry_objects_25;
+extern NJS_OBJECT green_forest_scene_geometry_objects_26;
+extern NJS_OBJECT green_forest_scene_geometry_objects_27;
+extern NJS_OBJECT green_forest_scene_geometry_objects_28;
+extern NJS_OBJECT green_forest_scene_geometry_objects_29;
+extern NJS_OBJECT green_forest_scene_geometry_objects_30;
+extern NJS_OBJECT green_forest_scene_geometry_objects_31;
+extern NJS_OBJECT green_forest_scene_geometry_objects_32;
+extern NJS_OBJECT green_forest_scene_geometry_objects_33;
+extern NJS_OBJECT green_forest_scene_geometry_objects_34;
+extern NJS_OBJECT green_forest_scene_geometry_objects_35;
+extern NJS_OBJECT green_forest_scene_geometry_objects_36;
+extern NJS_OBJECT green_forest_scene_geometry_objects_37;
+extern NJS_OBJECT green_forest_scene_geometry_objects_38;
+extern NJS_OBJECT green_forest_scene_geometry_objects_39;
+extern NJS_OBJECT green_forest_scene_geometry_objects_40;
+extern NJS_OBJECT green_forest_scene_geometry_objects_41;
+extern NJS_OBJECT green_forest_scene_geometry_objects_42;
+extern NJS_OBJECT green_forest_scene_geometry_objects_43;
+extern NJS_OBJECT green_forest_scene_geometry_objects_44;
+extern NJS_OBJECT green_forest_scene_geometry_objects_45;
+extern NJS_OBJECT green_forest_scene_geometry_objects_46;
+extern NJS_OBJECT green_forest_scene_geometry_objects_47;
+extern NJS_OBJECT green_forest_scene_geometry_objects_48;
+extern NJS_OBJECT green_forest_scene_geometry_objects_49;
+extern NJS_OBJECT green_forest_scene_geometry_objects_50;
+extern NJS_OBJECT green_forest_scene_geometry_objects_51;
+extern NJS_OBJECT green_forest_scene_geometry_objects_52;
+extern NJS_OBJECT green_forest_scene_geometry_objects_53;
+extern NJS_OBJECT green_forest_scene_geometry_objects_54;
+extern NJS_OBJECT green_forest_scene_geometry_objects_55;
+extern NJS_OBJECT green_forest_scene_geometry_objects_56;
+extern NJS_OBJECT green_forest_scene_geometry_objects_57;
+extern NJS_OBJECT green_forest_scene_geometry_objects_58;
+extern NJS_OBJECT green_forest_scene_geometry_objects_59;
+extern NJS_OBJECT green_forest_scene_geometry_objects_60;
+extern NJS_OBJECT green_forest_scene_geometry_objects_61;
+extern NJS_OBJECT green_forest_scene_geometry_objects_62;
+extern NJS_OBJECT green_forest_scene_geometry_objects_63;
+extern NJS_OBJECT green_forest_scene_geometry_objects_64;
+extern NJS_OBJECT green_forest_scene_geometry_objects_65;
+extern NJS_OBJECT green_forest_scene_geometry_objects_66;
+extern NJS_OBJECT green_forest_scene_geometry_objects_67;
+extern NJS_OBJECT green_forest_scene_geometry_objects_68;
+extern NJS_OBJECT green_forest_scene_geometry_objects_69;
+extern NJS_OBJECT green_forest_scene_geometry_objects_70;
+extern NJS_OBJECT green_forest_scene_geometry_objects_71;
+extern NJS_OBJECT green_forest_scene_geometry_objects_72;
+extern NJS_OBJECT green_forest_scene_geometry_objects_73;
+extern NJS_OBJECT green_forest_scene_geometry_objects_74;
+extern NJS_OBJECT green_forest_scene_geometry_objects_75;
+extern NJS_OBJECT green_forest_scene_geometry_objects_76;
+extern NJS_OBJECT green_forest_scene_geometry_objects_77;
+extern NJS_OBJECT green_forest_scene_geometry_objects_78;
+extern NJS_OBJECT green_forest_scene_geometry_objects_79;
+extern NJS_OBJECT green_forest_scene_geometry_objects_80;
+extern NJS_OBJECT green_forest_scene_geometry_objects_81;
+extern NJS_OBJECT green_forest_scene_geometry_objects_82;
+extern NJS_OBJECT green_forest_scene_geometry_objects_83;
+extern NJS_OBJECT green_forest_scene_geometry_objects_84;
+extern NJS_OBJECT green_forest_scene_geometry_objects_85;
+extern NJS_OBJECT green_forest_scene_geometry_objects_86;
+extern NJS_OBJECT green_forest_scene_geometry_objects_87;
+extern NJS_OBJECT green_forest_scene_geometry_objects_88;
+extern NJS_OBJECT green_forest_scene_geometry_objects_89;
+extern NJS_OBJECT green_forest_scene_geometry_objects_90;
+extern NJS_OBJECT green_forest_scene_geometry_objects_91;
+extern NJS_OBJECT green_forest_scene_geometry_objects_92;
+extern NJS_OBJECT green_forest_scene_geometry_objects_93;
+extern NJS_OBJECT green_forest_scene_geometry_objects_94;
+extern NJS_OBJECT green_forest_scene_geometry_objects_95;
+extern NJS_OBJECT green_forest_scene_geometry_objects_96;
+extern NJS_OBJECT green_forest_scene_geometry_objects_97;
+extern NJS_OBJECT green_forest_scene_geometry_objects_98;
+extern NJS_OBJECT green_forest_scene_geometry_objects_99;
+extern NJS_OBJECT green_forest_scene_geometry_objects_100;
+extern NJS_OBJECT green_forest_scene_geometry_objects_101;
+extern NJS_OBJECT green_forest_scene_geometry_objects_102;
+extern NJS_OBJECT green_forest_scene_geometry_objects_103;
+extern NJS_OBJECT green_forest_scene_geometry_objects_104;
+extern NJS_OBJECT green_forest_scene_geometry_objects_105;
+extern NJS_OBJECT green_forest_scene_geometry_objects_106;
+extern NJS_OBJECT green_forest_scene_geometry_objects_107;
+extern NJS_OBJECT green_forest_scene_geometry_objects_108;
+extern NJS_OBJECT green_forest_scene_geometry_objects_109;
+extern NJS_OBJECT green_forest_scene_geometry_objects_110;
+extern NJS_OBJECT green_forest_scene_geometry_objects_111;
+extern NJS_OBJECT green_forest_scene_geometry_objects_112;
+extern NJS_OBJECT green_forest_scene_geometry_objects_113;
+extern NJS_OBJECT green_forest_scene_geometry_objects_114;
+extern NJS_OBJECT green_forest_scene_geometry_objects_115;
+extern NJS_OBJECT green_forest_scene_geometry_objects_116;
+extern NJS_OBJECT green_forest_scene_geometry_objects_117;
+extern NJS_OBJECT green_forest_scene_geometry_objects_118;
+extern NJS_OBJECT green_forest_scene_geometry_objects_119;
+extern NJS_OBJECT green_forest_scene_geometry_objects_120;
+extern NJS_OBJECT green_forest_scene_geometry_objects_121;
+extern NJS_OBJECT green_forest_scene_geometry_objects_122;
+extern NJS_OBJECT green_forest_scene_geometry_objects_123;
+extern NJS_OBJECT green_forest_scene_geometry_objects_124;
+extern NJS_OBJECT green_forest_scene_geometry_objects_125;
+extern NJS_OBJECT green_forest_scene_geometry_objects_126;
+extern NJS_OBJECT green_forest_scene_geometry_objects_127;
+extern NJS_OBJECT green_forest_scene_geometry_objects_128;
+extern NJS_OBJECT green_forest_scene_geometry_objects_129;
+extern NJS_OBJECT green_forest_scene_geometry_objects_130;
+extern NJS_OBJECT green_forest_scene_geometry_objects_131;
+extern NJS_OBJECT green_forest_scene_geometry_objects_132;
+extern NJS_OBJECT green_forest_scene_geometry_objects_133;
+extern NJS_OBJECT green_forest_scene_geometry_objects_134;
+extern NJS_OBJECT green_forest_scene_geometry_objects_135;
+extern NJS_OBJECT green_forest_scene_geometry_objects_136;
+extern NJS_OBJECT green_forest_scene_geometry_objects_137;
+extern NJS_OBJECT green_forest_scene_geometry_objects_138;
+extern NJS_OBJECT green_forest_scene_geometry_objects_139;
+extern NJS_OBJECT green_forest_scene_geometry_objects_140;
+extern NJS_OBJECT green_forest_scene_geometry_objects_141;
+extern NJS_OBJECT green_forest_scene_geometry_objects_142;
+extern NJS_OBJECT green_forest_scene_geometry_objects_143;
+extern NJS_OBJECT green_forest_scene_geometry_objects_144;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_1;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_2;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_3;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_4;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_5;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_6;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_7;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_8;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_9;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_10;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_11;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_12;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_13;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_14;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_15;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_16;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_17;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_18;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_19;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_20;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_21;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_22;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_23;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_24;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_25;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_26;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_27;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_28;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_29;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_30;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_31;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_32;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_33;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_34;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_35;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_36;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_37;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_38;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_39;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_40;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_41;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_42;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_43;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_44;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_45;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_46;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_47;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_48;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_49;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_50;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_51;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_52;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_53;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_54;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_55;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_56;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_57;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_58;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_59;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_60;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_61;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_62;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_63;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_64;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_65;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_66;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_67;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_68;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_69;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_70;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_71;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_72;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_73;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_74;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_75;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_76;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_77;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_78;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_79;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_80;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_81;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_82;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_83;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_84;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_85;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_86;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_87;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_88;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_89;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_90;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_91;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_92;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_93;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_94;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_95;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_96;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_97;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_98;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_99;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_100;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_101;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_102;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_103;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_104;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_105;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_106;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_107;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_108;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_109;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_110;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_111;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_112;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_113;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_114;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_115;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_116;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_117;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_118;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_119;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_120;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_121;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_122;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_123;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_124;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_125;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_126;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_127;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_128;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_129;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_130;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_131;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_132;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_133;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_134;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_135;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_136;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_137;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_138;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_139;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_140;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_141;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_142;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_143;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_144;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_145;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_146;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_147;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_148;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_149;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_150;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_151;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_152;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_153;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_154;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_155;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_156;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_157;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_158;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_159;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_160;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_161;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_162;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_163;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_164;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_165;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_166;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_167;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_168;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_169;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_170;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_171;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_172;
+extern NJS_OBJECT green_forest_scene_geometry_objects_145;
+extern NJS_OBJECT green_forest_scene_geometry_objects_146;
+extern NJS_OBJECT green_forest_scene_geometry_objects_147;
+extern NJS_OBJECT green_forest_scene_geometry_objects_148;
+extern NJS_OBJECT green_forest_scene_geometry_objects_149;
+extern NJS_OBJECT green_forest_scene_geometry_objects_150;
+extern NJS_OBJECT green_forest_scene_geometry_objects_151;
+extern NJS_OBJECT green_forest_scene_geometry_objects_152;
+extern NJS_OBJECT green_forest_scene_geometry_objects_153;
+extern NJS_OBJECT green_forest_scene_geometry_objects_154;
+extern NJS_OBJECT green_forest_scene_geometry_objects_155;
+extern NJS_OBJECT green_forest_scene_geometry_objects_156;
+extern NJS_OBJECT green_forest_scene_geometry_objects_157;
+extern NJS_OBJECT green_forest_scene_geometry_objects_158;
+extern NJS_OBJECT green_forest_scene_geometry_objects_159;
+extern NJS_OBJECT green_forest_scene_geometry_objects_160;
+extern NJS_OBJECT green_forest_scene_geometry_objects_161;
+extern NJS_OBJECT green_forest_scene_geometry_objects_162;
+extern NJS_OBJECT green_forest_scene_geometry_objects_163;
+extern NJS_OBJECT green_forest_scene_geometry_objects_164;
+extern NJS_OBJECT green_forest_scene_geometry_objects_165;
+extern NJS_OBJECT green_forest_scene_geometry_objects_166;
+extern NJS_OBJECT green_forest_scene_geometry_objects_167;
+extern NJS_OBJECT green_forest_scene_geometry_objects_168;
+extern NJS_OBJECT green_forest_scene_geometry_objects_169;
+extern NJS_OBJECT green_forest_scene_geometry_objects_170;
+extern NJS_OBJECT green_forest_scene_geometry_objects_171;
+extern NJS_OBJECT green_forest_scene_geometry_objects_172;
+extern NJS_OBJECT green_forest_scene_geometry_objects_173;
+extern NJS_OBJECT green_forest_scene_geometry_objects_174;
+extern NJS_OBJECT green_forest_scene_geometry_objects_175;
+extern NJS_OBJECT green_forest_scene_geometry_objects_176;
+extern NJS_OBJECT green_forest_scene_geometry_objects_177;
+extern NJS_OBJECT green_forest_scene_geometry_objects_178;
+extern NJS_OBJECT green_forest_scene_geometry_objects_179;
+extern NJS_OBJECT green_forest_scene_geometry_objects_180;
+extern NJS_OBJECT green_forest_scene_geometry_objects_181;
+extern NJS_OBJECT green_forest_scene_geometry_objects_182;
+extern NJS_OBJECT green_forest_scene_geometry_objects_183;
+extern NJS_OBJECT green_forest_scene_geometry_objects_184;
+extern NJS_OBJECT green_forest_scene_geometry_objects_185;
+extern NJS_OBJECT green_forest_scene_geometry_objects_186;
+extern NJS_OBJECT green_forest_scene_geometry_objects_187;
+extern NJS_OBJECT green_forest_scene_geometry_objects_188;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_173;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_174;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_175;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_176;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_177;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_178;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_179;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_180;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_181;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_182;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_183;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_184;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_185;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_186;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_187;
+extern GJS_OBJECT green_forest_scene_geometry_ginja_objects_188;
+extern GJS_OBJECT green_forest_scene_geometry_object_189;
+extern GJS_OBJECT green_forest_scene_geometry_object_190;
+extern GJS_OBJECT green_forest_scene_geometry_object_191;
+extern GJS_OBJECT green_forest_scene_geometry_object_192;
+extern GJS_OBJECT green_forest_scene_geometry_object_193;
+extern GJS_OBJECT green_forest_scene_geometry_object_194;
+extern GJS_OBJECT green_forest_scene_geometry_object_195;
+extern GJS_OBJECT green_forest_scene_geometry_object_196;
+extern GJS_OBJECT green_forest_scene_geometry_object_197;
+extern GJS_OBJECT green_forest_scene_geometry_object_198;
+extern GJS_OBJECT green_forest_scene_geometry_object_199;
+extern GJS_OBJECT green_forest_scene_geometry_object_200;
+extern GJS_OBJECT green_forest_scene_geometry_object_201;
+extern GJS_OBJECT green_forest_scene_geometry_object_202;
+extern GJS_OBJECT green_forest_scene_geometry_object_203;
+extern GJS_OBJECT green_forest_scene_geometry_object_204;
+extern GJS_OBJECT green_forest_scene_geometry_object_205;
+extern GJS_OBJECT green_forest_scene_geometry_object_206;
+extern GJS_OBJECT green_forest_scene_geometry_object_207;
+extern GJS_OBJECT green_forest_scene_geometry_object_208;
+extern GJS_OBJECT green_forest_scene_geometry_object_209;
+extern GJS_OBJECT green_forest_scene_geometry_object_210;
+extern GJS_OBJECT green_forest_scene_geometry_object_211;
+extern GJS_OBJECT green_forest_scene_geometry_object_212;
+extern GJS_OBJECT green_forest_scene_geometry_object_213;
+extern GJS_OBJECT green_forest_scene_geometry_object_214;
+extern GJS_OBJECT green_forest_scene_geometry_object_215;
+extern GJS_OBJECT green_forest_scene_geometry_object_216;
+extern GJS_OBJECT green_forest_scene_geometry_object_217;
+extern GJS_OBJECT green_forest_scene_geometry_object_218;
+extern GJS_OBJECT green_forest_scene_geometry_object_219;
+extern GJS_OBJECT green_forest_scene_geometry_object_220;
+extern GJS_OBJECT green_forest_scene_geometry_object_221;
+extern GJS_OBJECT green_forest_scene_geometry_object_222;
+extern GJS_OBJECT green_forest_scene_geometry_object_223;
+extern GJS_OBJECT green_forest_scene_geometry_object_224;
+extern GJS_OBJECT green_forest_scene_geometry_object_225;
+extern GJS_OBJECT green_forest_scene_geometry_object_226;
+extern GJS_OBJECT green_forest_scene_geometry_object_227;
+extern GJS_OBJECT green_forest_scene_geometry_object_228;
+extern GJS_OBJECT green_forest_scene_geometry_object_229;
+extern GJS_OBJECT green_forest_scene_geometry_object_230;
+extern GJS_OBJECT green_forest_scene_geometry_object_231;
+extern GJS_OBJECT green_forest_scene_geometry_object_232;
+extern GJS_OBJECT green_forest_scene_geometry_object_233;
+extern GJS_OBJECT green_forest_scene_geometry_object_234;
+extern GJS_OBJECT green_forest_scene_geometry_object_235;
+extern GJS_OBJECT green_forest_scene_geometry_object_236;
+extern GJS_OBJECT green_forest_scene_geometry_object_237;
+extern GJS_OBJECT green_forest_scene_geometry_object_238;
+extern GJS_OBJECT green_forest_scene_geometry_object_239;
+extern GJS_OBJECT green_forest_scene_geometry_object_240;
+extern GJS_OBJECT green_forest_scene_geometry_object_241;
+extern GJS_OBJECT green_forest_scene_geometry_object_242;
+extern GJS_OBJECT green_forest_scene_geometry_object_243;
+extern GJS_OBJECT green_forest_scene_geometry_object_244;
+extern GJS_OBJECT green_forest_scene_geometry_object_245;
+extern GJS_OBJECT green_forest_scene_geometry_object_246;
+extern GJS_OBJECT green_forest_scene_geometry_object_247;
+extern GJS_OBJECT green_forest_scene_geometry_object_248;
+extern GJS_OBJECT green_forest_scene_geometry_object_249;
+extern GJS_OBJECT green_forest_scene_geometry_object_250;
+extern GJS_OBJECT green_forest_scene_geometry_object_251;
+extern GJS_OBJECT green_forest_scene_geometry_object_252;
+extern GJS_OBJECT green_forest_scene_geometry_object_253;
+extern GJS_OBJECT green_forest_scene_geometry_object_254;
+extern GJS_OBJECT green_forest_scene_geometry_object_255;
+extern GJS_OBJECT green_forest_scene_geometry_object_256;
+extern GJS_OBJECT green_forest_scene_geometry_object_257;
+extern GJS_OBJECT green_forest_scene_geometry_object_258;
+extern GJS_OBJECT green_forest_scene_geometry_object_259;
+extern GJS_OBJECT green_forest_scene_geometry_object_260;
+extern GJS_OBJECT green_forest_scene_geometry_object_261;
+extern GJS_OBJECT green_forest_scene_geometry_object_262;
+extern GJS_OBJECT green_forest_scene_geometry_object_263;
+extern GJS_OBJECT green_forest_scene_geometry_object_264;
+extern GJS_OBJECT green_forest_scene_geometry_object_265;
+extern GJS_OBJECT green_forest_scene_geometry_object_266;
+extern GJS_OBJECT green_forest_scene_geometry_object_267;
+extern GJS_OBJECT green_forest_scene_geometry_object_268;
+extern GJS_OBJECT green_forest_scene_geometry_object_269;
+extern GJS_OBJECT green_forest_scene_geometry_object_270;
+extern GJS_OBJECT green_forest_scene_geometry_object_271;
+extern GJS_OBJECT green_forest_scene_geometry_object_272;
+extern GJS_OBJECT green_forest_scene_geometry_object_273;
+extern GJS_OBJECT green_forest_scene_geometry_object_274;
+extern GJS_OBJECT green_forest_scene_geometry_object_275;
+extern GJS_OBJECT green_forest_scene_geometry_object_276;
+extern GJS_OBJECT green_forest_scene_geometry_object_277;
+extern GJS_OBJECT green_forest_scene_geometry_object_278;
+extern GJS_OBJECT green_forest_scene_geometry_object_279;
+extern GJS_OBJECT green_forest_scene_geometry_object_280;
+extern GJS_OBJECT green_forest_scene_geometry_object_281;
+extern GJS_OBJECT green_forest_scene_geometry_object_282;
+extern GJS_OBJECT green_forest_scene_geometry_object_283;
+extern GJS_OBJECT green_forest_scene_geometry_object_284;
+extern GJS_OBJECT green_forest_scene_geometry_object_285;
+extern GJS_OBJECT green_forest_scene_geometry_object_286;
+extern GJS_OBJECT green_forest_scene_geometry_object_287;
+extern GJS_OBJECT green_forest_scene_geometry_object_288;
+extern GJS_OBJECT green_forest_scene_geometry_object_289;
+extern GJS_OBJECT green_forest_scene_geometry_object_290;
+extern GJS_OBJECT green_forest_scene_geometry_object_291;
+extern GJS_OBJECT green_forest_scene_geometry_object_292;
+extern GJS_OBJECT green_forest_scene_geometry_object_293;
+extern GJS_OBJECT green_forest_scene_geometry_object_294;
+extern GJS_OBJECT green_forest_scene_geometry_object_295;
+extern GJS_OBJECT green_forest_scene_geometry_object_296;
+extern GJS_OBJECT green_forest_scene_geometry_object_297;
+extern GJS_OBJECT green_forest_scene_geometry_object_298;
+extern GJS_OBJECT green_forest_scene_geometry_object_299;
+extern GJS_OBJECT green_forest_scene_geometry_object_300;
+extern GJS_OBJECT green_forest_scene_geometry_object_301;
+extern GJS_OBJECT green_forest_scene_geometry_object_302;
+extern GJS_OBJECT green_forest_scene_geometry_object_303;
+extern GJS_OBJECT green_forest_scene_geometry_object_304;
+extern GJS_OBJECT green_forest_scene_geometry_object_305;
+extern GJS_OBJECT green_forest_scene_geometry_object_306;
+extern GJS_OBJECT green_forest_scene_geometry_object_307;
+extern GJS_OBJECT green_forest_scene_geometry_object_308;
+extern GJS_OBJECT green_forest_scene_geometry_object_309;
+extern GJS_OBJECT green_forest_scene_geometry_object_310;
+extern GJS_OBJECT green_forest_scene_geometry_object_311;
+extern GJS_OBJECT green_forest_scene_geometry_object_312;
+extern GJS_OBJECT green_forest_scene_geometry_object_313;
+extern GJS_OBJECT green_forest_scene_geometry_object_314;
+extern GJS_OBJECT green_forest_scene_geometry_object_315;
+extern GJS_OBJECT green_forest_scene_geometry_object_316;
+extern GJS_OBJECT green_forest_scene_geometry_object_317;
+extern GJS_OBJECT green_forest_scene_geometry_object_318;
+extern GJS_OBJECT green_forest_scene_geometry_object_319;
+extern GJS_OBJECT green_forest_scene_geometry_object_320;
+extern GJS_OBJECT green_forest_scene_geometry_object_321;
+extern GJS_OBJECT green_forest_scene_geometry_object_322;
+extern GJS_OBJECT green_forest_scene_geometry_object_323;
+extern GJS_OBJECT green_forest_scene_geometry_object_324;
+extern GJS_OBJECT green_forest_scene_geometry_object_325;
+extern GJS_OBJECT green_forest_scene_geometry_object_326;
+extern GJS_OBJECT green_forest_scene_geometry_object_327;
+extern GJS_OBJECT green_forest_scene_geometry_object_328;
+extern GJS_OBJECT green_forest_scene_geometry_object_329;
+
+OBJ_LANDENTRY green_forest_land_entries[517] = {
+#include "assets/stg03D/green_forest_land_entries.inc"
+    /* Ginja display entries. */
+    { green_forest_land_entries_fields_0(&green_forest_scene_geometry_ginja_objects_172, NULL) },
+    { green_forest_land_entries_fields_1(&green_forest_scene_geometry_object_329, NULL) },
+    { green_forest_land_entries_fields_2(&green_forest_scene_geometry_object_328, NULL) },
+    { green_forest_land_entries_fields_3(&green_forest_scene_geometry_object_327, NULL) },
+    { green_forest_land_entries_fields_4(&green_forest_scene_geometry_object_326, NULL) },
+    { green_forest_land_entries_fields_5(&green_forest_scene_geometry_ginja_objects_171, NULL) },
+    { green_forest_land_entries_fields_6(&green_forest_scene_geometry_object_325, NULL) },
+    { green_forest_land_entries_fields_7(&green_forest_scene_geometry_object_324, NULL) },
+    { green_forest_land_entries_fields_8(&green_forest_scene_geometry_ginja_objects_170, NULL) },
+    { green_forest_land_entries_fields_9(&green_forest_scene_geometry_ginja_objects_169, NULL) },
+    { green_forest_land_entries_fields_10(&green_forest_scene_geometry_ginja_objects_168, NULL) },
+    { green_forest_land_entries_fields_11(&green_forest_scene_geometry_ginja_objects_167, NULL) },
+    { green_forest_land_entries_fields_12(&green_forest_scene_geometry_object_323, NULL) },
+    { green_forest_land_entries_fields_13(&green_forest_scene_geometry_object_322, NULL) },
+    { green_forest_land_entries_fields_14(&green_forest_scene_geometry_object_321, NULL) },
+    { green_forest_land_entries_fields_15(&green_forest_scene_geometry_object_320, NULL) },
+    { green_forest_land_entries_fields_16(&green_forest_scene_geometry_ginja_objects_166, NULL) },
+    { green_forest_land_entries_fields_17(&green_forest_scene_geometry_object_319, NULL) },
+    { green_forest_land_entries_fields_18(&green_forest_scene_geometry_object_318, NULL) },
+    { green_forest_land_entries_fields_19(&green_forest_scene_geometry_object_317, NULL) },
+    { green_forest_land_entries_fields_20(&green_forest_scene_geometry_object_316, NULL) },
+    { green_forest_land_entries_fields_21(&green_forest_scene_geometry_object_315, NULL) },
+    { green_forest_land_entries_fields_22(&green_forest_scene_geometry_object_314, NULL) },
+    { green_forest_land_entries_fields_23(&green_forest_scene_geometry_object_313, NULL) },
+    { green_forest_land_entries_fields_24(&green_forest_scene_geometry_object_312, NULL) },
+    { green_forest_land_entries_fields_25(&green_forest_scene_geometry_object_311, NULL) },
+    { green_forest_land_entries_fields_26(&green_forest_scene_geometry_object_310, NULL) },
+    { green_forest_land_entries_fields_27(&green_forest_scene_geometry_ginja_objects_165, NULL) },
+    { green_forest_land_entries_fields_28(&green_forest_scene_geometry_object_309, NULL) },
+    { green_forest_land_entries_fields_29(&green_forest_scene_geometry_object_308, NULL) },
+    { green_forest_land_entries_fields_30(&green_forest_scene_geometry_object_307, NULL) },
+    { green_forest_land_entries_fields_31(&green_forest_scene_geometry_object_306, NULL) },
+    { green_forest_land_entries_fields_32(&green_forest_scene_geometry_ginja_objects_164, NULL) },
+    { green_forest_land_entries_fields_33(&green_forest_scene_geometry_ginja_objects_163, NULL) },
+    { green_forest_land_entries_fields_34(&green_forest_scene_geometry_object_305, NULL) },
+    { green_forest_land_entries_fields_35(&green_forest_scene_geometry_object_304, NULL) },
+    { green_forest_land_entries_fields_36(&green_forest_scene_geometry_object_303, NULL) },
+    { green_forest_land_entries_fields_37(&green_forest_scene_geometry_object_302, NULL) },
+    { green_forest_land_entries_fields_38(&green_forest_scene_geometry_ginja_objects_162, NULL) },
+    { green_forest_land_entries_fields_39(&green_forest_scene_geometry_object_301, NULL) },
+    { green_forest_land_entries_fields_40(&green_forest_scene_geometry_object_300, NULL) },
+    { green_forest_land_entries_fields_41(&green_forest_scene_geometry_ginja_objects_161, NULL) },
+    { green_forest_land_entries_fields_42(&green_forest_scene_geometry_object_299, NULL) },
+    { green_forest_land_entries_fields_43(&green_forest_scene_geometry_object_298, NULL) },
+    { green_forest_land_entries_fields_44(&green_forest_scene_geometry_object_297, NULL) },
+    { green_forest_land_entries_fields_45(&green_forest_scene_geometry_object_296, NULL) },
+    { green_forest_land_entries_fields_46(&green_forest_scene_geometry_object_295, NULL) },
+    { green_forest_land_entries_fields_47(&green_forest_scene_geometry_object_294, NULL) },
+    { green_forest_land_entries_fields_48(&green_forest_scene_geometry_object_293, NULL) },
+    { green_forest_land_entries_fields_49(&green_forest_scene_geometry_object_292, NULL) },
+    { green_forest_land_entries_fields_50(&green_forest_scene_geometry_object_291, NULL) },
+    { green_forest_land_entries_fields_51(&green_forest_scene_geometry_object_290, NULL) },
+    { green_forest_land_entries_fields_52(&green_forest_scene_geometry_object_289, NULL) },
+    { green_forest_land_entries_fields_53(&green_forest_scene_geometry_object_288, NULL) },
+    { green_forest_land_entries_fields_54(&green_forest_scene_geometry_object_287, NULL) },
+    { green_forest_land_entries_fields_55(&green_forest_scene_geometry_object_286, NULL) },
+    { green_forest_land_entries_fields_56(&green_forest_scene_geometry_object_285, NULL) },
+    { green_forest_land_entries_fields_57(&green_forest_scene_geometry_object_284, NULL) },
+    { green_forest_land_entries_fields_58(&green_forest_scene_geometry_ginja_objects_160, NULL) },
+    { green_forest_land_entries_fields_59(&green_forest_scene_geometry_ginja_objects_159, NULL) },
+    { green_forest_land_entries_fields_60(&green_forest_scene_geometry_ginja_objects_158, NULL) },
+    { green_forest_land_entries_fields_61(&green_forest_scene_geometry_ginja_objects_157, NULL) },
+    { green_forest_land_entries_fields_62(&green_forest_scene_geometry_ginja_objects_156, NULL) },
+    { green_forest_land_entries_fields_63(&green_forest_scene_geometry_ginja_objects_155, NULL) },
+    { green_forest_land_entries_fields_64(&green_forest_scene_geometry_ginja_objects_154, NULL) },
+    { green_forest_land_entries_fields_65(&green_forest_scene_geometry_ginja_objects_153, NULL) },
+    { green_forest_land_entries_fields_66(&green_forest_scene_geometry_ginja_objects_152, NULL) },
+    { green_forest_land_entries_fields_67(&green_forest_scene_geometry_object_283, NULL) },
+    { green_forest_land_entries_fields_68(&green_forest_scene_geometry_object_282, NULL) },
+    { green_forest_land_entries_fields_69(&green_forest_scene_geometry_object_281, NULL) },
+    { green_forest_land_entries_fields_70(&green_forest_scene_geometry_object_280, NULL) },
+    { green_forest_land_entries_fields_71(&green_forest_scene_geometry_object_279, NULL) },
+    { green_forest_land_entries_fields_72(&green_forest_scene_geometry_object_278, NULL) },
+    { green_forest_land_entries_fields_73(&green_forest_scene_geometry_ginja_objects_151, NULL) },
+    { green_forest_land_entries_fields_74(&green_forest_scene_geometry_ginja_objects_150, NULL) },
+    { green_forest_land_entries_fields_75(&green_forest_scene_geometry_object_277, NULL) },
+    { green_forest_land_entries_fields_76(&green_forest_scene_geometry_ginja_objects_149, NULL) },
+    { green_forest_land_entries_fields_77(&green_forest_scene_geometry_ginja_objects_148, NULL) },
+    { green_forest_land_entries_fields_78(&green_forest_scene_geometry_ginja_objects_147, NULL) },
+    { green_forest_land_entries_fields_79(&green_forest_scene_geometry_ginja_objects_146, NULL) },
+    { green_forest_land_entries_fields_80(&green_forest_scene_geometry_ginja_objects_145, NULL) },
+    { green_forest_land_entries_fields_81(&green_forest_scene_geometry_ginja_objects_144, NULL) },
+    { green_forest_land_entries_fields_82(&green_forest_scene_geometry_ginja_objects_143, NULL) },
+    { green_forest_land_entries_fields_83(&green_forest_scene_geometry_object_276, NULL) },
+    { green_forest_land_entries_fields_84(&green_forest_scene_geometry_ginja_objects_142, NULL) },
+    { green_forest_land_entries_fields_85(&green_forest_scene_geometry_object_275, NULL) },
+    { green_forest_land_entries_fields_86(&green_forest_scene_geometry_object_274, NULL) },
+    { green_forest_land_entries_fields_87(&green_forest_scene_geometry_ginja_objects_141, NULL) },
+    { green_forest_land_entries_fields_88(&green_forest_scene_geometry_ginja_objects_140, NULL) },
+    { green_forest_land_entries_fields_89(&green_forest_scene_geometry_object_273, NULL) },
+    { green_forest_land_entries_fields_90(&green_forest_scene_geometry_ginja_objects_139, NULL) },
+    { green_forest_land_entries_fields_91(&green_forest_scene_geometry_object_272, NULL) },
+    { green_forest_land_entries_fields_92(&green_forest_scene_geometry_object_271, NULL) },
+    { green_forest_land_entries_fields_93(&green_forest_scene_geometry_object_270, NULL) },
+    { green_forest_land_entries_fields_94(&green_forest_scene_geometry_ginja_objects_138, NULL) },
+    { green_forest_land_entries_fields_95(&green_forest_scene_geometry_ginja_objects_137, NULL) },
+    { green_forest_land_entries_fields_96(&green_forest_scene_geometry_object_269, NULL) },
+    { green_forest_land_entries_fields_97(&green_forest_scene_geometry_object_268, NULL) },
+    { green_forest_land_entries_fields_98(&green_forest_scene_geometry_ginja_objects_136, NULL) },
+    { green_forest_land_entries_fields_99(&green_forest_scene_geometry_object_267, NULL) },
+    { green_forest_land_entries_fields_100(&green_forest_scene_geometry_object_266, NULL) },
+    { green_forest_land_entries_fields_101(&green_forest_scene_geometry_object_265, NULL) },
+    { green_forest_land_entries_fields_102(&green_forest_scene_geometry_object_264, NULL) },
+    { green_forest_land_entries_fields_103(&green_forest_scene_geometry_ginja_objects_135, NULL) },
+    { green_forest_land_entries_fields_104(&green_forest_scene_geometry_object_263, NULL) },
+    { green_forest_land_entries_fields_105(&green_forest_scene_geometry_object_262, NULL) },
+    { green_forest_land_entries_fields_106(&green_forest_scene_geometry_object_261, NULL) },
+    { green_forest_land_entries_fields_107(&green_forest_scene_geometry_ginja_objects_134, NULL) },
+    { green_forest_land_entries_fields_108(&green_forest_scene_geometry_object_260, NULL) },
+    { green_forest_land_entries_fields_109(&green_forest_scene_geometry_ginja_objects_133, NULL) },
+    { green_forest_land_entries_fields_110(&green_forest_scene_geometry_object_259, NULL) },
+    { green_forest_land_entries_fields_111(&green_forest_scene_geometry_ginja_objects_132, NULL) },
+    { green_forest_land_entries_fields_112(&green_forest_scene_geometry_object_258, NULL) },
+    { green_forest_land_entries_fields_113(&green_forest_scene_geometry_ginja_objects_131, NULL) },
+    { green_forest_land_entries_fields_114(&green_forest_scene_geometry_ginja_objects_130, NULL) },
+    { green_forest_land_entries_fields_115(&green_forest_scene_geometry_ginja_objects_129, NULL) },
+    { green_forest_land_entries_fields_116(&green_forest_scene_geometry_ginja_objects_128, NULL) },
+    { green_forest_land_entries_fields_117(&green_forest_scene_geometry_ginja_objects_127, NULL) },
+    { green_forest_land_entries_fields_118(&green_forest_scene_geometry_ginja_objects_126, NULL) },
+    { green_forest_land_entries_fields_119(&green_forest_scene_geometry_ginja_objects_125, NULL) },
+    { green_forest_land_entries_fields_120(&green_forest_scene_geometry_object_257, NULL) },
+    { green_forest_land_entries_fields_121(&green_forest_scene_geometry_object_256, NULL) },
+    { green_forest_land_entries_fields_122(&green_forest_scene_geometry_object_255, NULL) },
+    { green_forest_land_entries_fields_123(&green_forest_scene_geometry_ginja_objects_124, NULL) },
+    { green_forest_land_entries_fields_124(&green_forest_scene_geometry_ginja_objects_123, NULL) },
+    { green_forest_land_entries_fields_125(&green_forest_scene_geometry_ginja_objects_122, NULL) },
+    { green_forest_land_entries_fields_126(&green_forest_scene_geometry_ginja_objects_121, NULL) },
+    { green_forest_land_entries_fields_127(&green_forest_scene_geometry_object_254, NULL) },
+    { green_forest_land_entries_fields_128(&green_forest_scene_geometry_ginja_objects_120, NULL) },
+    { green_forest_land_entries_fields_129(&green_forest_scene_geometry_ginja_objects_119, NULL) },
+    { green_forest_land_entries_fields_130(&green_forest_scene_geometry_ginja_objects_118, NULL) },
+    { green_forest_land_entries_fields_131(&green_forest_scene_geometry_ginja_objects_117, NULL) },
+    { green_forest_land_entries_fields_132(&green_forest_scene_geometry_ginja_objects_116, NULL) },
+    { green_forest_land_entries_fields_133(&green_forest_scene_geometry_object_253, NULL) },
+    { green_forest_land_entries_fields_134(&green_forest_scene_geometry_object_252, NULL) },
+    { green_forest_land_entries_fields_135(&green_forest_scene_geometry_object_251, NULL) },
+    { green_forest_land_entries_fields_136(&green_forest_scene_geometry_object_250, NULL) },
+    { green_forest_land_entries_fields_137(&green_forest_scene_geometry_object_249, NULL) },
+    { green_forest_land_entries_fields_138(&green_forest_scene_geometry_object_248, NULL) },
+    { green_forest_land_entries_fields_139(&green_forest_scene_geometry_ginja_objects_115, NULL) },
+    { green_forest_land_entries_fields_140(&green_forest_scene_geometry_ginja_objects_114, NULL) },
+    { green_forest_land_entries_fields_141(&green_forest_scene_geometry_object_247, NULL) },
+    { green_forest_land_entries_fields_142(&green_forest_scene_geometry_object_246, NULL) },
+    { green_forest_land_entries_fields_143(&green_forest_scene_geometry_object_245, NULL) },
+    { green_forest_land_entries_fields_144(&green_forest_scene_geometry_object_244, NULL) },
+    { green_forest_land_entries_fields_145(&green_forest_scene_geometry_object_243, NULL) },
+    { green_forest_land_entries_fields_146(&green_forest_scene_geometry_object_242, NULL) },
+    { green_forest_land_entries_fields_147(&green_forest_scene_geometry_ginja_objects_113, NULL) },
+    { green_forest_land_entries_fields_148(&green_forest_scene_geometry_ginja_objects_112, NULL) },
+    { green_forest_land_entries_fields_149(&green_forest_scene_geometry_object_241, NULL) },
+    { green_forest_land_entries_fields_150(&green_forest_scene_geometry_ginja_objects_111, NULL) },
+    { green_forest_land_entries_fields_151(&green_forest_scene_geometry_ginja_objects_110, NULL) },
+    { green_forest_land_entries_fields_152(&green_forest_scene_geometry_object_240, NULL) },
+    { green_forest_land_entries_fields_153(&green_forest_scene_geometry_object_239, NULL) },
+    { green_forest_land_entries_fields_154(&green_forest_scene_geometry_object_238, NULL) },
+    { green_forest_land_entries_fields_155(&green_forest_scene_geometry_ginja_objects_109, NULL) },
+    { green_forest_land_entries_fields_156(&green_forest_scene_geometry_ginja_objects_108, NULL) },
+    { green_forest_land_entries_fields_157(&green_forest_scene_geometry_object_237, NULL) },
+    { green_forest_land_entries_fields_158(&green_forest_scene_geometry_object_236, NULL) },
+    { green_forest_land_entries_fields_159(&green_forest_scene_geometry_object_235, NULL) },
+    { green_forest_land_entries_fields_160(&green_forest_scene_geometry_ginja_objects_107, NULL) },
+    { green_forest_land_entries_fields_161(&green_forest_scene_geometry_ginja_objects_106, NULL) },
+    { green_forest_land_entries_fields_162(&green_forest_scene_geometry_ginja_objects_105, NULL) },
+    { green_forest_land_entries_fields_163(&green_forest_scene_geometry_ginja_objects_104, NULL) },
+    { green_forest_land_entries_fields_164(&green_forest_scene_geometry_ginja_objects_103, NULL) },
+    { green_forest_land_entries_fields_165(&green_forest_scene_geometry_ginja_objects_102, NULL) },
+    { green_forest_land_entries_fields_166(&green_forest_scene_geometry_ginja_objects_101, NULL) },
+    { green_forest_land_entries_fields_167(&green_forest_scene_geometry_ginja_objects_100, NULL) },
+    { green_forest_land_entries_fields_168(&green_forest_scene_geometry_ginja_objects_99, NULL) },
+    { green_forest_land_entries_fields_169(&green_forest_scene_geometry_ginja_objects_98, NULL) },
+    { green_forest_land_entries_fields_170(&green_forest_scene_geometry_ginja_objects_97, NULL) },
+    { green_forest_land_entries_fields_171(&green_forest_scene_geometry_ginja_objects_96, NULL) },
+    { green_forest_land_entries_fields_172(&green_forest_scene_geometry_ginja_objects_95, NULL) },
+    { green_forest_land_entries_fields_173(&green_forest_scene_geometry_ginja_objects_94, NULL) },
+    { green_forest_land_entries_fields_174(&green_forest_scene_geometry_ginja_objects_93, NULL) },
+    { green_forest_land_entries_fields_175(&green_forest_scene_geometry_ginja_objects_92, NULL) },
+    { green_forest_land_entries_fields_176(&green_forest_scene_geometry_object_234, NULL) },
+    { green_forest_land_entries_fields_177(&green_forest_scene_geometry_object_233, NULL) },
+    { green_forest_land_entries_fields_178(&green_forest_scene_geometry_object_232, NULL) },
+    { green_forest_land_entries_fields_179(&green_forest_scene_geometry_object_231, NULL) },
+    { green_forest_land_entries_fields_180(&green_forest_scene_geometry_object_230, NULL) },
+    { green_forest_land_entries_fields_181(&green_forest_scene_geometry_object_229, NULL) },
+    { green_forest_land_entries_fields_182(&green_forest_scene_geometry_object_228, NULL) },
+    { green_forest_land_entries_fields_183(&green_forest_scene_geometry_object_227, NULL) },
+    { green_forest_land_entries_fields_184(&green_forest_scene_geometry_object_226, NULL) },
+    { green_forest_land_entries_fields_185(&green_forest_scene_geometry_object_225, NULL) },
+    { green_forest_land_entries_fields_186(&green_forest_scene_geometry_object_224, NULL) },
+    { green_forest_land_entries_fields_187(&green_forest_scene_geometry_object_223, NULL) },
+    { green_forest_land_entries_fields_188(&green_forest_scene_geometry_ginja_objects_91, NULL) },
+    { green_forest_land_entries_fields_189(&green_forest_scene_geometry_ginja_objects_90, NULL) },
+    { green_forest_land_entries_fields_190(&green_forest_scene_geometry_object_222, NULL) },
+    { green_forest_land_entries_fields_191(&green_forest_scene_geometry_object_221, NULL) },
+    { green_forest_land_entries_fields_192(&green_forest_scene_geometry_object_220, NULL) },
+    { green_forest_land_entries_fields_193(&green_forest_scene_geometry_object_219, NULL) },
+    { green_forest_land_entries_fields_194(&green_forest_scene_geometry_object_218, NULL) },
+    { green_forest_land_entries_fields_195(&green_forest_scene_geometry_object_217, NULL) },
+    { green_forest_land_entries_fields_196(&green_forest_scene_geometry_object_216, NULL) },
+    { green_forest_land_entries_fields_197(&green_forest_scene_geometry_ginja_objects_89, NULL) },
+    { green_forest_land_entries_fields_198(&green_forest_scene_geometry_ginja_objects_88, NULL) },
+    { green_forest_land_entries_fields_199(&green_forest_scene_geometry_ginja_objects_87, NULL) },
+    { green_forest_land_entries_fields_200(&green_forest_scene_geometry_object_215, NULL) },
+    { green_forest_land_entries_fields_201(&green_forest_scene_geometry_object_214, NULL) },
+    { green_forest_land_entries_fields_202(&green_forest_scene_geometry_object_213, NULL) },
+    { green_forest_land_entries_fields_203(&green_forest_scene_geometry_object_212, NULL) },
+    { green_forest_land_entries_fields_204(&green_forest_scene_geometry_object_211, NULL) },
+    { green_forest_land_entries_fields_205(&green_forest_scene_geometry_object_210, NULL) },
+    { green_forest_land_entries_fields_206(&green_forest_scene_geometry_object_209, NULL) },
+    { green_forest_land_entries_fields_207(&green_forest_scene_geometry_object_208, NULL) },
+    { green_forest_land_entries_fields_208(&green_forest_scene_geometry_object_207, NULL) },
+    { green_forest_land_entries_fields_209(&green_forest_scene_geometry_ginja_objects_86, NULL) },
+    { green_forest_land_entries_fields_210(&green_forest_scene_geometry_ginja_objects_85, NULL) },
+    { green_forest_land_entries_fields_211(&green_forest_scene_geometry_object_206, NULL) },
+    { green_forest_land_entries_fields_212(&green_forest_scene_geometry_ginja_objects_84, NULL) },
+    { green_forest_land_entries_fields_213(&green_forest_scene_geometry_object_205, NULL) },
+    { green_forest_land_entries_fields_214(&green_forest_scene_geometry_object_204, NULL) },
+    { green_forest_land_entries_fields_215(&green_forest_scene_geometry_ginja_objects_83, NULL) },
+    { green_forest_land_entries_fields_216(&green_forest_scene_geometry_object_203, NULL) },
+    { green_forest_land_entries_fields_217(&green_forest_scene_geometry_ginja_objects_82, NULL) },
+    { green_forest_land_entries_fields_218(&green_forest_scene_geometry_ginja_objects_81, NULL) },
+    { green_forest_land_entries_fields_219(&green_forest_scene_geometry_ginja_objects_80, NULL) },
+    { green_forest_land_entries_fields_220(&green_forest_scene_geometry_object_202, NULL) },
+    { green_forest_land_entries_fields_221(&green_forest_scene_geometry_object_201, NULL) },
+    { green_forest_land_entries_fields_222(&green_forest_scene_geometry_ginja_objects_79, NULL) },
+    { green_forest_land_entries_fields_223(&green_forest_scene_geometry_ginja_objects_78, NULL) },
+    { green_forest_land_entries_fields_224(&green_forest_scene_geometry_ginja_objects_77, NULL) },
+    { green_forest_land_entries_fields_225(&green_forest_scene_geometry_ginja_objects_76, NULL) },
+    { green_forest_land_entries_fields_226(&green_forest_scene_geometry_ginja_objects_75, NULL) },
+    { green_forest_land_entries_fields_227(&green_forest_scene_geometry_ginja_objects_74, NULL) },
+    { green_forest_land_entries_fields_228(&green_forest_scene_geometry_ginja_objects_73, NULL) },
+    { green_forest_land_entries_fields_229(&green_forest_scene_geometry_object_200, NULL) },
+    { green_forest_land_entries_fields_230(&green_forest_scene_geometry_object_199, NULL) },
+    { green_forest_land_entries_fields_231(&green_forest_scene_geometry_ginja_objects_72, NULL) },
+    { green_forest_land_entries_fields_232(&green_forest_scene_geometry_object_198, NULL) },
+    { green_forest_land_entries_fields_233(&green_forest_scene_geometry_ginja_objects_71, NULL) },
+    { green_forest_land_entries_fields_234(&green_forest_scene_geometry_object_197, NULL) },
+    { green_forest_land_entries_fields_235(&green_forest_scene_geometry_object_196, NULL) },
+    { green_forest_land_entries_fields_236(&green_forest_scene_geometry_object_195, NULL) },
+    { green_forest_land_entries_fields_237(&green_forest_scene_geometry_object_194, NULL) },
+    { green_forest_land_entries_fields_238(&green_forest_scene_geometry_ginja_objects_70, NULL) },
+    { green_forest_land_entries_fields_239(&green_forest_scene_geometry_ginja_objects_69, NULL) },
+    { green_forest_land_entries_fields_240(&green_forest_scene_geometry_ginja_objects_68, NULL) },
+    { green_forest_land_entries_fields_241(&green_forest_scene_geometry_ginja_objects_67, NULL) },
+    { green_forest_land_entries_fields_242(&green_forest_scene_geometry_ginja_objects_66, NULL) },
+    { green_forest_land_entries_fields_243(&green_forest_scene_geometry_ginja_objects_65, NULL) },
+    { green_forest_land_entries_fields_244(&green_forest_scene_geometry_ginja_objects_64, NULL) },
+    { green_forest_land_entries_fields_245(&green_forest_scene_geometry_ginja_objects_63, NULL) },
+    { green_forest_land_entries_fields_246(&green_forest_scene_geometry_ginja_objects_62, NULL) },
+    { green_forest_land_entries_fields_247(&green_forest_scene_geometry_ginja_objects_61, NULL) },
+    { green_forest_land_entries_fields_248(&green_forest_scene_geometry_ginja_objects_60, NULL) },
+    { green_forest_land_entries_fields_249(&green_forest_scene_geometry_ginja_objects_59, NULL) },
+    { green_forest_land_entries_fields_250(&green_forest_scene_geometry_ginja_objects_58, NULL) },
+    { green_forest_land_entries_fields_251(&green_forest_scene_geometry_ginja_objects_57, NULL) },
+    { green_forest_land_entries_fields_252(&green_forest_scene_geometry_object_193, NULL) },
+    { green_forest_land_entries_fields_253(&green_forest_scene_geometry_object_192, NULL) },
+    { green_forest_land_entries_fields_254(&green_forest_scene_geometry_ginja_objects_56, NULL) },
+    { green_forest_land_entries_fields_255(&green_forest_scene_geometry_ginja_objects_55, NULL) },
+    { green_forest_land_entries_fields_256(&green_forest_scene_geometry_ginja_objects_54, NULL) },
+    { green_forest_land_entries_fields_257(&green_forest_scene_geometry_object_191, NULL) },
+    { green_forest_land_entries_fields_258(&green_forest_scene_geometry_ginja_objects_53, NULL) },
+    { green_forest_land_entries_fields_259(&green_forest_scene_geometry_ginja_objects_52, NULL) },
+    { green_forest_land_entries_fields_260(&green_forest_scene_geometry_ginja_objects_51, NULL) },
+    { green_forest_land_entries_fields_261(&green_forest_scene_geometry_object_190, NULL) },
+    { green_forest_land_entries_fields_262(&green_forest_scene_geometry_ginja_objects_50, NULL) },
+    { green_forest_land_entries_fields_263(&green_forest_scene_geometry_ginja_objects_49, NULL) },
+    { green_forest_land_entries_fields_264(&green_forest_scene_geometry_ginja_objects_48, NULL) },
+    { green_forest_land_entries_fields_265(&green_forest_scene_geometry_object_189, NULL) },
+    { green_forest_land_entries_fields_266(&green_forest_scene_geometry_ginja_objects_47, NULL) },
+    { green_forest_land_entries_fields_267(&green_forest_scene_geometry_ginja_objects_188, NULL) },
+    { green_forest_land_entries_fields_268(&green_forest_scene_geometry_ginja_objects_46, NULL) },
+    { green_forest_land_entries_fields_269(&green_forest_scene_geometry_ginja_objects_45, NULL) },
+    { green_forest_land_entries_fields_270(&green_forest_scene_geometry_ginja_objects_44, NULL) },
+    { green_forest_land_entries_fields_271(&green_forest_scene_geometry_ginja_objects_43, NULL) },
+    { green_forest_land_entries_fields_272(&green_forest_scene_geometry_ginja_objects_42, NULL) },
+    { green_forest_land_entries_fields_273(&green_forest_scene_geometry_ginja_objects_41, NULL) },
+    { green_forest_land_entries_fields_274(&green_forest_scene_geometry_ginja_objects_187, NULL) },
+    { green_forest_land_entries_fields_275(&green_forest_scene_geometry_ginja_objects_40, NULL) },
+    { green_forest_land_entries_fields_276(&green_forest_scene_geometry_ginja_objects_39, NULL) },
+    { green_forest_land_entries_fields_277(&green_forest_scene_geometry_ginja_objects_38, NULL) },
+    { green_forest_land_entries_fields_278(&green_forest_scene_geometry_ginja_objects_37, NULL) },
+    { green_forest_land_entries_fields_279(&green_forest_scene_geometry_ginja_objects_36, NULL) },
+    { green_forest_land_entries_fields_280(&green_forest_scene_geometry_ginja_objects_35, NULL) },
+    { green_forest_land_entries_fields_281(&green_forest_scene_geometry_ginja_objects_34, NULL) },
+    { green_forest_land_entries_fields_282(&green_forest_scene_geometry_ginja_objects_33, NULL) },
+    { green_forest_land_entries_fields_283(&green_forest_scene_geometry_ginja_objects_186, NULL) },
+    { green_forest_land_entries_fields_284(&green_forest_scene_geometry_ginja_objects_185, NULL) },
+    { green_forest_land_entries_fields_285(&green_forest_scene_geometry_ginja_objects_32, NULL) },
+    { green_forest_land_entries_fields_286(&green_forest_scene_geometry_ginja_objects_31, NULL) },
+    { green_forest_land_entries_fields_287(&green_forest_scene_geometry_ginja_objects_30, NULL) },
+    { green_forest_land_entries_fields_288(&green_forest_scene_geometry_ginja_objects_29, NULL) },
+    { green_forest_land_entries_fields_289(&green_forest_scene_geometry_ginja_objects_28, NULL) },
+    { green_forest_land_entries_fields_290(&green_forest_scene_geometry_ginja_objects_27, NULL) },
+    { green_forest_land_entries_fields_291(&green_forest_scene_geometry_ginja_objects_26, NULL) },
+    { green_forest_land_entries_fields_292(&green_forest_scene_geometry_ginja_objects_25, NULL) },
+    { green_forest_land_entries_fields_293(&green_forest_scene_geometry_ginja_objects_24, NULL) },
+    { green_forest_land_entries_fields_294(&green_forest_scene_geometry_ginja_objects_23, NULL) },
+    { green_forest_land_entries_fields_295(&green_forest_scene_geometry_ginja_objects_22, NULL) },
+    { green_forest_land_entries_fields_296(&green_forest_scene_geometry_ginja_objects_21, NULL) },
+    { green_forest_land_entries_fields_297(&green_forest_scene_geometry_ginja_objects_184, NULL) },
+    { green_forest_land_entries_fields_298(&green_forest_scene_geometry_ginja_objects_183, NULL) },
+    { green_forest_land_entries_fields_299(&green_forest_scene_geometry_ginja_objects_182, NULL) },
+    { green_forest_land_entries_fields_300(&green_forest_scene_geometry_ginja_objects_181, NULL) },
+    { green_forest_land_entries_fields_301(&green_forest_scene_geometry_ginja_objects_180, NULL) },
+    { green_forest_land_entries_fields_302(&green_forest_scene_geometry_ginja_objects_179, NULL) },
+    { green_forest_land_entries_fields_303(&green_forest_scene_geometry_ginja_objects_20, NULL) },
+    { green_forest_land_entries_fields_304(&green_forest_scene_geometry_ginja_objects_19, NULL) },
+    { green_forest_land_entries_fields_305(&green_forest_scene_geometry_ginja_objects_18, NULL) },
+    { green_forest_land_entries_fields_306(&green_forest_scene_geometry_ginja_objects_17, NULL) },
+    { green_forest_land_entries_fields_307(&green_forest_scene_geometry_ginja_objects_16, NULL) },
+    { green_forest_land_entries_fields_308(&green_forest_scene_geometry_ginja_objects_178, NULL) },
+    { green_forest_land_entries_fields_309(&green_forest_scene_geometry_ginja_objects_177, NULL) },
+    { green_forest_land_entries_fields_310(&green_forest_scene_geometry_ginja_objects_15, NULL) },
+    { green_forest_land_entries_fields_311(&green_forest_scene_geometry_ginja_objects_176, NULL) },
+    { green_forest_land_entries_fields_312(&green_forest_scene_geometry_ginja_objects_175, NULL) },
+    { green_forest_land_entries_fields_313(&green_forest_scene_geometry_ginja_objects_14, NULL) },
+    { green_forest_land_entries_fields_314(&green_forest_scene_geometry_ginja_objects_13, NULL) },
+    { green_forest_land_entries_fields_315(&green_forest_scene_geometry_ginja_objects_12, NULL) },
+    { green_forest_land_entries_fields_316(&green_forest_scene_geometry_ginja_objects_174, NULL) },
+    { green_forest_land_entries_fields_317(&green_forest_scene_geometry_ginja_objects_11, NULL) },
+    { green_forest_land_entries_fields_318(&green_forest_scene_geometry_ginja_objects_10, NULL) },
+    { green_forest_land_entries_fields_319(&green_forest_scene_geometry_ginja_objects_9, NULL) },
+    { green_forest_land_entries_fields_320(&green_forest_scene_geometry_ginja_objects_8, NULL) },
+    { green_forest_land_entries_fields_321(&green_forest_scene_geometry_ginja_objects_7, NULL) },
+    { green_forest_land_entries_fields_322(&green_forest_scene_geometry_ginja_objects_6, NULL) },
+    { green_forest_land_entries_fields_323(&green_forest_scene_geometry_ginja_objects_5, NULL) },
+    { green_forest_land_entries_fields_324(&green_forest_scene_geometry_ginja_objects_4, NULL) },
+    { green_forest_land_entries_fields_325(&green_forest_scene_geometry_ginja_objects_3, NULL) },
+    { green_forest_land_entries_fields_326(&green_forest_scene_geometry_ginja_objects_173, NULL) },
+    { green_forest_land_entries_fields_327(&green_forest_scene_geometry_ginja_objects_2, NULL) },
+    { green_forest_land_entries_fields_328(&green_forest_scene_geometry_ginja_objects_1, NULL) },
+    /* Basic-model collision entries. */
+    { green_forest_land_entries_fields_329(&green_forest_scene_geometry_objects_1, NULL) },
+    { green_forest_land_entries_fields_330(&green_forest_scene_geometry_objects_2, NULL) },
+    { green_forest_land_entries_fields_331(&green_forest_scene_geometry_objects_3, NULL) },
+    { green_forest_land_entries_fields_332(&green_forest_scene_geometry_objects_145, NULL) },
+    { green_forest_land_entries_fields_333(&green_forest_scene_geometry_objects_4, NULL) },
+    { green_forest_land_entries_fields_334(&green_forest_scene_geometry_objects_5, NULL) },
+    { green_forest_land_entries_fields_335(&green_forest_scene_geometry_objects_6, NULL) },
+    { green_forest_land_entries_fields_336(&green_forest_scene_geometry_objects_7, NULL) },
+    { green_forest_land_entries_fields_337(&green_forest_scene_geometry_objects_8, NULL) },
+    { green_forest_land_entries_fields_338(&green_forest_scene_geometry_objects_9, NULL) },
+    { green_forest_land_entries_fields_339(&green_forest_scene_geometry_objects_10, NULL) },
+    { green_forest_land_entries_fields_340(&green_forest_scene_geometry_objects_11, NULL) },
+    { green_forest_land_entries_fields_341(&green_forest_scene_geometry_objects_12, NULL) },
+    { green_forest_land_entries_fields_342(&green_forest_scene_geometry_objects_13, NULL) },
+    { green_forest_land_entries_fields_343(&green_forest_scene_geometry_objects_14, NULL) },
+    { green_forest_land_entries_fields_344(&green_forest_scene_geometry_objects_15, NULL) },
+    { green_forest_land_entries_fields_345(&green_forest_scene_geometry_objects_16, NULL) },
+    { green_forest_land_entries_fields_346(&green_forest_scene_geometry_objects_17, NULL) },
+    { green_forest_land_entries_fields_347(&green_forest_scene_geometry_objects_18, NULL) },
+    { green_forest_land_entries_fields_348(&green_forest_scene_geometry_objects_19, NULL) },
+    { green_forest_land_entries_fields_349(&green_forest_scene_geometry_objects_20, NULL) },
+    { green_forest_land_entries_fields_350(&green_forest_scene_geometry_objects_21, NULL) },
+    { green_forest_land_entries_fields_351(&green_forest_scene_geometry_objects_22, NULL) },
+    { green_forest_land_entries_fields_352(&green_forest_scene_geometry_objects_146, NULL) },
+    { green_forest_land_entries_fields_353(&green_forest_scene_geometry_objects_23, NULL) },
+    { green_forest_land_entries_fields_354(&green_forest_scene_geometry_objects_147, NULL) },
+    { green_forest_land_entries_fields_355(&green_forest_scene_geometry_objects_24, NULL) },
+    { green_forest_land_entries_fields_356(&green_forest_scene_geometry_objects_148, NULL) },
+    { green_forest_land_entries_fields_357(&green_forest_scene_geometry_objects_25, NULL) },
+    { green_forest_land_entries_fields_358(&green_forest_scene_geometry_objects_26, NULL) },
+    { green_forest_land_entries_fields_359(&green_forest_scene_geometry_objects_27, NULL) },
+    { green_forest_land_entries_fields_360(&green_forest_scene_geometry_objects_28, NULL) },
+    { green_forest_land_entries_fields_361(&green_forest_scene_geometry_objects_29, NULL) },
+    { green_forest_land_entries_fields_362(&green_forest_scene_geometry_objects_30, NULL) },
+    { green_forest_land_entries_fields_363(&green_forest_scene_geometry_objects_31, NULL) },
+    { green_forest_land_entries_fields_364(&green_forest_scene_geometry_objects_32, NULL) },
+    { green_forest_land_entries_fields_365(&green_forest_scene_geometry_objects_33, NULL) },
+    { green_forest_land_entries_fields_366(&green_forest_scene_geometry_objects_34, NULL) },
+    { green_forest_land_entries_fields_367(&green_forest_scene_geometry_objects_35, NULL) },
+    { green_forest_land_entries_fields_368(&green_forest_scene_geometry_objects_36, NULL) },
+    { green_forest_land_entries_fields_369(&green_forest_scene_geometry_objects_37, NULL) },
+    { green_forest_land_entries_fields_370(&green_forest_scene_geometry_objects_38, NULL) },
+    { green_forest_land_entries_fields_371(&green_forest_scene_geometry_objects_39, NULL) },
+    { green_forest_land_entries_fields_372(&green_forest_scene_geometry_objects_149, NULL) },
+    { green_forest_land_entries_fields_373(&green_forest_scene_geometry_objects_150, NULL) },
+    { green_forest_land_entries_fields_374(&green_forest_scene_geometry_objects_151, NULL) },
+    { green_forest_land_entries_fields_375(&green_forest_scene_geometry_objects_152, NULL) },
+    { green_forest_land_entries_fields_376(&green_forest_scene_geometry_objects_40, NULL) },
+    { green_forest_land_entries_fields_377(&green_forest_scene_geometry_objects_41, NULL) },
+    { green_forest_land_entries_fields_378(&green_forest_scene_geometry_objects_42, NULL) },
+    { green_forest_land_entries_fields_379(&green_forest_scene_geometry_objects_43, NULL) },
+    { green_forest_land_entries_fields_380(&green_forest_scene_geometry_objects_44, NULL) },
+    { green_forest_land_entries_fields_381(&green_forest_scene_geometry_objects_45, NULL) },
+    { green_forest_land_entries_fields_382(&green_forest_scene_geometry_objects_153, NULL) },
+    { green_forest_land_entries_fields_383(&green_forest_scene_geometry_objects_46, NULL) },
+    { green_forest_land_entries_fields_384(&green_forest_scene_geometry_objects_47, NULL) },
+    { green_forest_land_entries_fields_385(&green_forest_scene_geometry_objects_48, NULL) },
+    { green_forest_land_entries_fields_386(&green_forest_scene_geometry_objects_49, NULL) },
+    { green_forest_land_entries_fields_387(&green_forest_scene_geometry_objects_50, NULL) },
+    { green_forest_land_entries_fields_388(&green_forest_scene_geometry_objects_51, NULL) },
+    { green_forest_land_entries_fields_389(&green_forest_scene_geometry_objects_52, NULL) },
+    { green_forest_land_entries_fields_390(&green_forest_scene_geometry_objects_53, NULL) },
+    { green_forest_land_entries_fields_391(&green_forest_scene_geometry_objects_54, NULL) },
+    { green_forest_land_entries_fields_392(&green_forest_scene_geometry_objects_55, NULL) },
+    { green_forest_land_entries_fields_393(&green_forest_scene_geometry_objects_56, NULL) },
+    { green_forest_land_entries_fields_394(&green_forest_scene_geometry_objects_57, NULL) },
+    { green_forest_land_entries_fields_395(&green_forest_scene_geometry_objects_58, NULL) },
+    { green_forest_land_entries_fields_396(&green_forest_scene_geometry_objects_59, NULL) },
+    { green_forest_land_entries_fields_397(&green_forest_scene_geometry_objects_60, NULL) },
+    { green_forest_land_entries_fields_398(&green_forest_scene_geometry_objects_61, NULL) },
+    { green_forest_land_entries_fields_399(&green_forest_scene_geometry_objects_62, NULL) },
+    { green_forest_land_entries_fields_400(&green_forest_scene_geometry_objects_63, NULL) },
+    { green_forest_land_entries_fields_401(&green_forest_scene_geometry_objects_64, NULL) },
+    { green_forest_land_entries_fields_402(&green_forest_scene_geometry_objects_65, NULL) },
+    { green_forest_land_entries_fields_403(&green_forest_scene_geometry_objects_66, NULL) },
+    { green_forest_land_entries_fields_404(&green_forest_scene_geometry_objects_67, NULL) },
+    { green_forest_land_entries_fields_405(&green_forest_scene_geometry_objects_68, NULL) },
+    { green_forest_land_entries_fields_406(&green_forest_scene_geometry_objects_69, NULL) },
+    { green_forest_land_entries_fields_407(&green_forest_scene_geometry_objects_70, NULL) },
+    { green_forest_land_entries_fields_408(&green_forest_scene_geometry_objects_71, NULL) },
+    { green_forest_land_entries_fields_409(&green_forest_scene_geometry_objects_72, NULL) },
+    { green_forest_land_entries_fields_410(&green_forest_scene_geometry_objects_73, NULL) },
+    { green_forest_land_entries_fields_411(&green_forest_scene_geometry_objects_74, NULL) },
+    { green_forest_land_entries_fields_412(&green_forest_scene_geometry_objects_75, NULL) },
+    { green_forest_land_entries_fields_413(&green_forest_scene_geometry_objects_154, NULL) },
+    { green_forest_land_entries_fields_414(&green_forest_scene_geometry_objects_76, NULL) },
+    { green_forest_land_entries_fields_415(&green_forest_scene_geometry_objects_77, NULL) },
+    { green_forest_land_entries_fields_416(&green_forest_scene_geometry_objects_78, NULL) },
+    { green_forest_land_entries_fields_417(&green_forest_scene_geometry_objects_79, NULL) },
+    { green_forest_land_entries_fields_418(&green_forest_scene_geometry_objects_155, NULL) },
+    { green_forest_land_entries_fields_419(&green_forest_scene_geometry_objects_80, NULL) },
+    { green_forest_land_entries_fields_420(&green_forest_scene_geometry_objects_156, NULL) },
+    { green_forest_land_entries_fields_421(&green_forest_scene_geometry_objects_81, NULL) },
+    { green_forest_land_entries_fields_422(&green_forest_scene_geometry_objects_157, NULL) },
+    { green_forest_land_entries_fields_423(&green_forest_scene_geometry_objects_82, NULL) },
+    { green_forest_land_entries_fields_424(&green_forest_scene_geometry_objects_83, NULL) },
+    { green_forest_land_entries_fields_425(&green_forest_scene_geometry_objects_84, NULL) },
+    { green_forest_land_entries_fields_426(&green_forest_scene_geometry_objects_85, NULL) },
+    { green_forest_land_entries_fields_427(&green_forest_scene_geometry_objects_86, NULL) },
+    { green_forest_land_entries_fields_428(&green_forest_scene_geometry_objects_87, NULL) },
+    { green_forest_land_entries_fields_429(&green_forest_scene_geometry_objects_158, NULL) },
+    { green_forest_land_entries_fields_430(&green_forest_scene_geometry_objects_88, NULL) },
+    { green_forest_land_entries_fields_431(&green_forest_scene_geometry_objects_159, NULL) },
+    { green_forest_land_entries_fields_432(&green_forest_scene_geometry_objects_89, NULL) },
+    { green_forest_land_entries_fields_433(&green_forest_scene_geometry_objects_90, NULL) },
+    { green_forest_land_entries_fields_434(&green_forest_scene_geometry_objects_91, NULL) },
+    { green_forest_land_entries_fields_435(&green_forest_scene_geometry_objects_92, NULL) },
+    { green_forest_land_entries_fields_436(&green_forest_scene_geometry_objects_93, NULL) },
+    { green_forest_land_entries_fields_437(&green_forest_scene_geometry_objects_94, NULL) },
+    { green_forest_land_entries_fields_438(&green_forest_scene_geometry_objects_95, NULL) },
+    { green_forest_land_entries_fields_439(&green_forest_scene_geometry_objects_96, NULL) },
+    { green_forest_land_entries_fields_440(&green_forest_scene_geometry_objects_97, NULL) },
+    { green_forest_land_entries_fields_441(&green_forest_scene_geometry_objects_98, NULL) },
+    { green_forest_land_entries_fields_442(&green_forest_scene_geometry_objects_99, NULL) },
+    { green_forest_land_entries_fields_443(&green_forest_scene_geometry_objects_100, NULL) },
+    { green_forest_land_entries_fields_444(&green_forest_scene_geometry_objects_101, NULL) },
+    { green_forest_land_entries_fields_445(&green_forest_scene_geometry_objects_102, NULL) },
+    { green_forest_land_entries_fields_446(&green_forest_scene_geometry_objects_160, NULL) },
+    { green_forest_land_entries_fields_447(&green_forest_scene_geometry_objects_161, NULL) },
+    { green_forest_land_entries_fields_448(&green_forest_scene_geometry_objects_162, NULL) },
+    { green_forest_land_entries_fields_449(&green_forest_scene_geometry_objects_103, NULL) },
+    { green_forest_land_entries_fields_450(&green_forest_scene_geometry_objects_104, NULL) },
+    { green_forest_land_entries_fields_451(&green_forest_scene_geometry_objects_105, NULL) },
+    { green_forest_land_entries_fields_452(&green_forest_scene_geometry_objects_106, NULL) },
+    { green_forest_land_entries_fields_453(&green_forest_scene_geometry_objects_107, NULL) },
+    { green_forest_land_entries_fields_454(&green_forest_scene_geometry_objects_108, NULL) },
+    { green_forest_land_entries_fields_455(&green_forest_scene_geometry_objects_109, NULL) },
+    { green_forest_land_entries_fields_456(&green_forest_scene_geometry_objects_110, NULL) },
+    { green_forest_land_entries_fields_457(&green_forest_scene_geometry_objects_111, NULL) },
+    { green_forest_land_entries_fields_458(&green_forest_scene_geometry_objects_112, NULL) },
+    { green_forest_land_entries_fields_459(&green_forest_scene_geometry_objects_113, NULL) },
+    { green_forest_land_entries_fields_460(&green_forest_scene_geometry_objects_114, NULL) },
+    { green_forest_land_entries_fields_461(&green_forest_scene_geometry_objects_163, NULL) },
+    { green_forest_land_entries_fields_462(&green_forest_scene_geometry_objects_115, NULL) },
+    { green_forest_land_entries_fields_463(&green_forest_scene_geometry_objects_116, NULL) },
+    { green_forest_land_entries_fields_464(&green_forest_scene_geometry_objects_117, NULL) },
+    { green_forest_land_entries_fields_465(&green_forest_scene_geometry_objects_118, NULL) },
+    { green_forest_land_entries_fields_466(&green_forest_scene_geometry_objects_119, NULL) },
+    { green_forest_land_entries_fields_467(&green_forest_scene_geometry_objects_120, NULL) },
+    { green_forest_land_entries_fields_468(&green_forest_scene_geometry_objects_121, NULL) },
+    { green_forest_land_entries_fields_469(&green_forest_scene_geometry_objects_122, NULL) },
+    { green_forest_land_entries_fields_470(&green_forest_scene_geometry_objects_123, NULL) },
+    { green_forest_land_entries_fields_471(&green_forest_scene_geometry_objects_164, NULL) },
+    { green_forest_land_entries_fields_472(&green_forest_scene_geometry_objects_165, NULL) },
+    { green_forest_land_entries_fields_473(&green_forest_scene_geometry_objects_166, NULL) },
+    { green_forest_land_entries_fields_474(&green_forest_scene_geometry_objects_167, NULL) },
+    { green_forest_land_entries_fields_475(&green_forest_scene_geometry_objects_168, NULL) },
+    { green_forest_land_entries_fields_476(&green_forest_scene_geometry_objects_169, NULL) },
+    { green_forest_land_entries_fields_477(&green_forest_scene_geometry_objects_170, NULL) },
+    { green_forest_land_entries_fields_478(&green_forest_scene_geometry_objects_171, NULL) },
+    { green_forest_land_entries_fields_479(&green_forest_scene_geometry_objects_172, NULL) },
+    { green_forest_land_entries_fields_480(&green_forest_scene_geometry_objects_124, NULL) },
+    { green_forest_land_entries_fields_481(&green_forest_scene_geometry_objects_125, NULL) },
+    { green_forest_land_entries_fields_482(&green_forest_scene_geometry_objects_126, NULL) },
+    { green_forest_land_entries_fields_483(&green_forest_scene_geometry_objects_127, NULL) },
+    { green_forest_land_entries_fields_484(&green_forest_scene_geometry_objects_128, NULL) },
+    { green_forest_land_entries_fields_485(&green_forest_scene_geometry_objects_173, NULL) },
+    { green_forest_land_entries_fields_486(&green_forest_scene_geometry_objects_129, NULL) },
+    { green_forest_land_entries_fields_487(&green_forest_scene_geometry_objects_174, NULL) },
+    { green_forest_land_entries_fields_488(&green_forest_scene_geometry_objects_175, NULL) },
+    { green_forest_land_entries_fields_489(&green_forest_scene_geometry_objects_176, NULL) },
+    { green_forest_land_entries_fields_490(&green_forest_scene_geometry_objects_177, NULL) },
+    { green_forest_land_entries_fields_491(&green_forest_scene_geometry_objects_178, NULL) },
+    { green_forest_land_entries_fields_492(&green_forest_scene_geometry_objects_130, NULL) },
+    { green_forest_land_entries_fields_493(&green_forest_scene_geometry_objects_131, NULL) },
+    { green_forest_land_entries_fields_494(&green_forest_scene_geometry_objects_179, NULL) },
+    { green_forest_land_entries_fields_495(&green_forest_scene_geometry_objects_180, NULL) },
+    { green_forest_land_entries_fields_496(&green_forest_scene_geometry_objects_181, NULL) },
+    { green_forest_land_entries_fields_497(&green_forest_scene_geometry_objects_182, NULL) },
+    { green_forest_land_entries_fields_498(&green_forest_scene_geometry_objects_183, NULL) },
+    { green_forest_land_entries_fields_499(&green_forest_scene_geometry_objects_132, NULL) },
+    { green_forest_land_entries_fields_500(&green_forest_scene_geometry_objects_133, NULL) },
+    { green_forest_land_entries_fields_501(&green_forest_scene_geometry_objects_134, NULL) },
+    { green_forest_land_entries_fields_502(&green_forest_scene_geometry_objects_135, NULL) },
+    { green_forest_land_entries_fields_503(&green_forest_scene_geometry_objects_136, NULL) },
+    { green_forest_land_entries_fields_504(&green_forest_scene_geometry_objects_137, NULL) },
+    { green_forest_land_entries_fields_505(&green_forest_scene_geometry_objects_138, NULL) },
+    { green_forest_land_entries_fields_506(&green_forest_scene_geometry_objects_139, NULL) },
+    { green_forest_land_entries_fields_507(&green_forest_scene_geometry_objects_140, NULL) },
+    { green_forest_land_entries_fields_508(&green_forest_scene_geometry_objects_184, NULL) },
+    { green_forest_land_entries_fields_509(&green_forest_scene_geometry_objects_185, NULL) },
+    { green_forest_land_entries_fields_510(&green_forest_scene_geometry_objects_186, NULL) },
+    { green_forest_land_entries_fields_511(&green_forest_scene_geometry_objects_187, NULL) },
+    { green_forest_land_entries_fields_512(&green_forest_scene_geometry_objects_188, NULL) },
+    { green_forest_land_entries_fields_513(&green_forest_scene_geometry_objects_141, NULL) },
+    { green_forest_land_entries_fields_514(&green_forest_scene_geometry_objects_142, NULL) },
+    { green_forest_land_entries_fields_515(&green_forest_scene_geometry_objects_143, NULL) },
+    { green_forest_land_entries_fields_516(&green_forest_scene_geometry_objects_144, NULL) },
+};
+
+
+extern NJS_TEXLIST green_forest_stage_texture_list;
+
+size_assert(OBJ_LANDTABLE, 32);
+OBJ_LANDTABLE green_forest_land_entries_land_table = {
+#include "assets/stg03D/green_forest_land_entries_land_table.inc"
+    green_forest_land_entries_land_table_fields_0(green_forest_land_entries, NULL, NULL, &green_forest_stage_texture_list)
+};

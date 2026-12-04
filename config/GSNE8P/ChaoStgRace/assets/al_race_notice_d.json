@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "chaoRaceMapWorldToScreenScale!.data:0x11710",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceMapWorldToScreenScale"
+    },
+    {
+      "symbol": "chaoRaceMapWorldOriginX!.data:0x11714",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceMapWorldOriginX"
+    },
+    {
+      "symbol": "chaoRaceMapWorldOriginZ!.data:0x11718",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceMapWorldOriginZ"
+    },
+    {
+      "symbol": "chaoRaceMapScreenOriginX!.data:0x1171c",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceMapScreenOriginX"
+    },
+    {
+      "symbol": "chaoRaceMapScreenOriginY!.data:0x11720",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceMapScreenOriginY"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceNoticeFloatValue_06!.data:0x11860",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgraceAlRaceNoticeFloatValue_06"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceNoticePoints_01!.data:0x117e0",
+      "format": "asset:Fields_R_f32_f32_E:8",
+      "name": "ASSET_ChaostgraceAlRaceNoticePoints_01"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceNoticePoints_02!.data:0x11888",
+      "format": "asset:Fields_R_f32_f32_E:6",
+      "name": "ASSET_ChaostgraceAlRaceNoticePoints_02"
+    },
+    {
+      "symbol": "ChaostgraceAlRaceNoticeTextureAnimationValues!.data:0x116e8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:2",
+      "name": "ASSET_ChaostgraceAlRaceNoticeTextureAnimationValues"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_mechanical_object_models_01_model_polygon_commands!.data:0x282b8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_2p_mechanical_object_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_object_models_vertex_commands_01!.data:0x282ec",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_2p_mechanical_object_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_object_models_02_model_polygon_commands!.data:0x28388",
+      "format": "asset:Sint16:430",
+      "name": "ASSET_death_chamber_2p_mechanical_object_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_object_models_vertex_commands_02!.data:0x286e4",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_death_chamber_2p_mechanical_object_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_transform_motion_three_nodes_angle_keys!.data:0x28f78",
+      "format": "asset:NJS_MKEY_A:100",
+      "name": "ASSET_death_chamber_2p_transform_motion_three_nodes_angle_keys"
+    }
+  ]
+}

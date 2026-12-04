@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_basic_models_ginja_materials_1!.data:0x12fb4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_shared_ginja_basic_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ginja_basic_models_ginja_materials_2!.data:0x1326c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_shared_ginja_basic_models_ginja_materials_2"
+    }
+  ]
+}

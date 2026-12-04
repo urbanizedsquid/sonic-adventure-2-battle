@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_2_node_1_position_keys!.data:0xac94c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_2_node_1_position_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_2_node_3_position_keys!.data:0xac96c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_2_node_3_position_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_2_node_4_position_keys!.data:0xac98c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_2_node_4_position_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_chunk_object_1_model_polygon_list!.data:0xaaba0",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_chunk_object_2_model_polygon_list!.data:0xab040",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_chunk_object_3_model_polygon_list!.data:0xab428",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_chunk_object_4_model_polygon_list!.data:0xab7d8",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_chunk_object_5_model_polygon_list!.data:0xabc34",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_chunk_object_6_model_polygon_list!.data:0xac038",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_1_node_1_position_keys!.data:0xac740",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_1_node_1_position_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_1_node_3_position_keys!.data:0xac790",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_1_node_3_position_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_1_node_4_position_keys!.data:0xac7e0",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_1_node_4_position_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_1_node_6_position_keys!.data:0xac830",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_1_node_6_position_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_motion_1_node_6_rotation_keys!.data:0xac880",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_motion_1_node_6_rotation_keys"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_signed_halfwords!.data:0xac2d4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_signed_halfwords"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_vertex_list_1!.data:0xaad8c",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_vertex_list_1"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_vertex_list_2!.data:0xab18c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_vertex_list_2"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_vertex_list_3!.data:0xab56c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_vertex_list_3"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_vertex_list_4!.data:0xab998",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_vertex_list_4"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_vertex_list_5!.data:0xabdcc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_vertex_list_5"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_vertex_list_6!.data:0xac128",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_vertex_list_6"
+    },
+    {
+      "symbol": "aquatic_mine_ground_enemy_variant_two_vertex_list_7!.data:0xac444",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_aquatic_mine_ground_enemy_variant_two_vertex_list_7"
+    }
+  ]
+}

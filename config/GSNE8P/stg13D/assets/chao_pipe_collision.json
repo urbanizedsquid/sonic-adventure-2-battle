@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pipe_colli_info!.data:0x214174",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pipe_colli_info"
+    },
+    {
+      "symbol": "pipe_src_point!.data:0x214160",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_pipe_src_point"
+    }
+  ]
+}

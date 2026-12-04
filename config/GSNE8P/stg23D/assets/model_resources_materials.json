@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_stage_prop_models_ginja_materials_1!.data:0x12c13c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_stage_prop_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_stage_prop_models_ginja_materials_2!.data:0x12c804",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_stage_prop_models_ginja_materials_2"
+    }
+  ]
+}

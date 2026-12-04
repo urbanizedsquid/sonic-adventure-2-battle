@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x16000",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_flying_dog_spring_head_array_bindings_textures"
+    }
+  ]
+}

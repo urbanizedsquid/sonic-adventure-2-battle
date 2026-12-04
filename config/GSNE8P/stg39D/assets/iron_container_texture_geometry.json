@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_iron_container_texture_geometry_materials_01!.data:0x4e8f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_iron_container_texture_geometry_materials_01"
+    },
+    {
+      "symbol": "mission_2p_iron_container_texture_geometry_materials_02!.data:0x4e940",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_iron_container_texture_geometry_materials_02"
+    },
+    {
+      "symbol": "mission_2p_iron_container_texture_geometry_positions!.data:0x4e7a0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mission_2p_iron_container_texture_geometry_positions"
+    },
+    {
+      "symbol": "mission_2p_iron_container_texture_geometry_uvs!.data:0x4e860",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mission_2p_iron_container_texture_geometry_uvs"
+    },
+    {
+      "symbol": "mission_2p_iron_container_texture_geometry_vectors!.data:0x4e800",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mission_2p_iron_container_texture_geometry_vectors"
+    }
+  ]
+}

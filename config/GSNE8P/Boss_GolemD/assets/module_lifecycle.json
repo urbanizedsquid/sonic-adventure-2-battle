@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_arena_control_angles_1!.data:0xcf9e8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_arena_control_angles_1"
+    },
+    {
+      "symbol": "egg_golem_arena_control_angles_2!.data:0xcf9ec",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_arena_control_angles_2"
+    },
+    {
+      "symbol": "egg_golem_arena_control_sound_table!.rodata:0xb28",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:16",
+      "name": "ASSET_egg_golem_arena_control_sound_table"
+    },
+    {
+      "symbol": "egg_golem_create_golem_udreels_float_one_2!.data:0xcf9f0",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_create_golem_udreels_float_one_2"
+    },
+    {
+      "symbol": "egg_golem_object_golem_udreel_text!.data:0xcf9f4",
+      "format": "asset:u8:18",
+      "name": "ASSET_egg_golem_object_golem_udreel_text"
+    }
+  ]
+}

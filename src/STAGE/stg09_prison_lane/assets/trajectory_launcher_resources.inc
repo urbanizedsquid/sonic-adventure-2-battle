@@ -1,0 +1,365 @@
+/** Prison Lane placements that launch the player along the shared trajectory. */
+#include "assets/stg09D/f004_texture_names.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njtexture.h"
+
+char prison_lane_sikake_01_128_label_6[14] __attribute__((aligned(32))) = "sikake_01_128";
+char prison_lane_sikake_02_128_label_3[14] __attribute__((aligned(4))) = "sikake_02_128";
+char prison_lane_sikake_03_64_label_2[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+NJS_TEXNAME prison_lane_family_01_texture_names[3] = {
+#include "assets/stg09D/prison_lane_f004_texture_names.inc"
+    { prison_lane_f004_texture_names_fields_0(prison_lane_sikake_01_128_label_6) },
+    { prison_lane_f004_texture_names_fields_1(prison_lane_sikake_02_128_label_3) },
+    { prison_lane_f004_texture_names_fields_2(prison_lane_sikake_03_64_label_2) },
+};
+
+NJS_TEXLIST family_texture_list_01 = {
+#include "assets/stg09D/family_texture_list_01.inc"
+    family_texture_list_01_fields_0(prison_lane_family_01_texture_names)
+};
+
+/* F004 runtime model records and settings. */
+
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern Sint16 prison_lane_object_meshes_chunk_object_1_model_polygon_list[326];
+
+Sint16 prison_lane_object_meshes_chunk_object_1_model_polygon_list[326] = {
+ASSET_prison_lane_object_meshes_chunk_object_1_model_polygon_list
+};
+
+#include "assets/stg09D/object_meshes.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ninja chunk models, object hierarchies, polygon commands, and vertex streams. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[17];
+    Uint32 end;
+} CnkNormalStream17;
+size_assert(CnkNormalStream17,420);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[26];
+    Uint32 end;
+} CnkNormalStream26;
+size_assert(CnkNormalStream26,636);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[31];
+    Uint32 end;
+} CnkNormalStream31;
+size_assert(CnkNormalStream31,756);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[33];
+    Uint32 end;
+} CnkNormalStream33;
+size_assert(CnkNormalStream33,804);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+size_assert(CnkNormalStream8,204);
+extern CnkNormalStream31 prison_lane_object_meshes_vertex_list_1;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_1_model;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_1;
+extern Sint16 prison_lane_object_meshes_chunk_object_2_model_polygon_list[317];
+extern CnkNormalStream31 prison_lane_object_meshes_vertex_list_2;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_2_model;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_2;
+extern Sint16 prison_lane_object_meshes_chunk_object_3_model_polygon_list[311];
+extern CnkNormalStream31 prison_lane_object_meshes_vertex_list_3;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_3_model;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_3;
+extern Sint16 prison_lane_object_meshes_chunk_object_4_model_polygon_list[313];
+extern CnkNormalStream31 prison_lane_object_meshes_vertex_list_4;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_4_model;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_4;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_5;
+extern Sint16 prison_lane_object_meshes_chunk_object_6_model_polygon_list[215];
+extern CnkNormalStream26 prison_lane_object_meshes_vertex_list_5;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_6_model;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_6;
+extern Sint16 prison_lane_object_meshes_chunk_object_7_model_polygon_list[79];
+extern CnkNormalStream8 prison_lane_object_meshes_vertex_list_6;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_7_model;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_7;
+extern Sint16 prison_lane_object_meshes_chunk_object_8_model_polygon_list[203];
+extern CnkNormalStream17 prison_lane_object_meshes_vertex_list_7;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_8_model;
+extern NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_8;
+extern Sint16 prison_lane_object_meshes_chunk_model_8_polygon_list[363];
+extern CnkNormalStream33 prison_lane_object_meshes_vertex_list_8;
+extern NJS_CNK_MODEL prison_lane_object_meshes_chunk_model_8;
+extern Sint16 prison_lane_object_meshes_chunk_object_1_model_polygon_list[326];
+
+CnkNormalStream31 prison_lane_object_meshes_vertex_list_1 = {
+ASSET_prison_lane_object_meshes_vertex_list_1
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_1_model = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_1_model.inc"
+    prison_lane_object_meshes_chunk_object_1_model_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_1, prison_lane_object_meshes_chunk_object_1_model_polygon_list)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_1 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_1.inc"
+    prison_lane_object_meshes_chunk_object_1_fields_0(&prison_lane_object_meshes_chunk_object_1_model, NULL, NULL)
+};
+
+Sint16 prison_lane_object_meshes_chunk_object_2_model_polygon_list[317] = {
+ASSET_prison_lane_object_meshes_chunk_object_2_model_polygon_list
+};
+
+CnkNormalStream31 prison_lane_object_meshes_vertex_list_2 = {
+ASSET_prison_lane_object_meshes_vertex_list_2
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_2_model = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_2_model.inc"
+    prison_lane_object_meshes_chunk_object_2_model_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_2, prison_lane_object_meshes_chunk_object_2_model_polygon_list)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_2 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_2.inc"
+    prison_lane_object_meshes_chunk_object_2_fields_0(&prison_lane_object_meshes_chunk_object_2_model, NULL, &prison_lane_object_meshes_chunk_object_1)
+};
+
+Sint16 prison_lane_object_meshes_chunk_object_3_model_polygon_list[311] = {
+ASSET_prison_lane_object_meshes_chunk_object_3_model_polygon_list
+};
+
+CnkNormalStream31 prison_lane_object_meshes_vertex_list_3 = {
+ASSET_prison_lane_object_meshes_vertex_list_3
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_3_model = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_3_model.inc"
+    prison_lane_object_meshes_chunk_object_3_model_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_3, prison_lane_object_meshes_chunk_object_3_model_polygon_list)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_3 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_3.inc"
+    prison_lane_object_meshes_chunk_object_3_fields_0(&prison_lane_object_meshes_chunk_object_3_model, NULL, &prison_lane_object_meshes_chunk_object_2)
+};
+
+Sint16 prison_lane_object_meshes_chunk_object_4_model_polygon_list[313] = {
+ASSET_prison_lane_object_meshes_chunk_object_4_model_polygon_list
+};
+
+CnkNormalStream31 prison_lane_object_meshes_vertex_list_4 = {
+ASSET_prison_lane_object_meshes_vertex_list_4
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_4_model = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_4_model.inc"
+    prison_lane_object_meshes_chunk_object_4_model_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_4, prison_lane_object_meshes_chunk_object_4_model_polygon_list)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_4 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_4.inc"
+    prison_lane_object_meshes_chunk_object_4_fields_0(&prison_lane_object_meshes_chunk_object_4_model, NULL, &prison_lane_object_meshes_chunk_object_3)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_5 = {
+ASSET_prison_lane_object_meshes_chunk_object_5
+};
+
+Sint16 prison_lane_object_meshes_chunk_object_6_model_polygon_list[215] = {
+ASSET_prison_lane_object_meshes_chunk_object_6_model_polygon_list
+};
+
+CnkNormalStream26 prison_lane_object_meshes_vertex_list_5 = {
+ASSET_prison_lane_object_meshes_vertex_list_5
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_6_model = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_6_model.inc"
+    prison_lane_object_meshes_chunk_object_6_model_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_5, prison_lane_object_meshes_chunk_object_6_model_polygon_list)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_6 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_6.inc"
+    prison_lane_object_meshes_chunk_object_6_fields_0(&prison_lane_object_meshes_chunk_object_6_model, &prison_lane_object_meshes_chunk_object_5, NULL)
+};
+
+Sint16 prison_lane_object_meshes_chunk_object_7_model_polygon_list[79] = {
+ASSET_prison_lane_object_meshes_chunk_object_7_model_polygon_list
+};
+
+CnkNormalStream8 prison_lane_object_meshes_vertex_list_6 = {
+ASSET_prison_lane_object_meshes_vertex_list_6
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_7_model = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_7_model.inc"
+    prison_lane_object_meshes_chunk_object_7_model_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_6, prison_lane_object_meshes_chunk_object_7_model_polygon_list)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_7 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_7.inc"
+    prison_lane_object_meshes_chunk_object_7_fields_0(&prison_lane_object_meshes_chunk_object_7_model, &prison_lane_object_meshes_chunk_object_6, &prison_lane_object_meshes_chunk_object_4)
+};
+
+Sint16 prison_lane_object_meshes_chunk_object_8_model_polygon_list[203] = {
+ASSET_prison_lane_object_meshes_chunk_object_8_model_polygon_list
+};
+
+CnkNormalStream17 prison_lane_object_meshes_vertex_list_7 = {
+ASSET_prison_lane_object_meshes_vertex_list_7
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_object_8_model = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_8_model.inc"
+    prison_lane_object_meshes_chunk_object_8_model_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_7, prison_lane_object_meshes_chunk_object_8_model_polygon_list)
+};
+
+NJS_CNK_OBJECT prison_lane_object_meshes_chunk_object_8 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_object_8.inc"
+    prison_lane_object_meshes_chunk_object_8_fields_0(&prison_lane_object_meshes_chunk_object_8_model, NULL, &prison_lane_object_meshes_chunk_object_7)
+};
+
+Sint16 prison_lane_object_meshes_chunk_model_8_polygon_list[363] = {
+ASSET_prison_lane_object_meshes_chunk_model_8_polygon_list
+};
+
+CnkNormalStream33 prison_lane_object_meshes_vertex_list_8 = {
+ASSET_prison_lane_object_meshes_vertex_list_8
+};
+
+NJS_CNK_MODEL prison_lane_object_meshes_chunk_model_8 = {
+#include "assets/stg09D/prison_lane_object_meshes_chunk_model_8.inc"
+    prison_lane_object_meshes_chunk_model_8_fields_0((Sint32*)&prison_lane_object_meshes_vertex_list_8, prison_lane_object_meshes_chunk_model_8_polygon_list)
+};
+
+NJS_CNK_OBJECT family_chunk_object = {
+#include "assets/stg09D/fam/ily_chunk_object.inc"
+    ily_chunk_object_fields_0(&prison_lane_object_meshes_chunk_model_8, &prison_lane_object_meshes_chunk_object_8)
+};
+
+#include "assets/stg09D/trajectory_launcher_m.inc"
+
+/* Stage09 bindings for the shared trajectory launcher models. */
+#define basic_test_ginja_prop_models_components_1 prison_lane_ginja_prop_models_components_1
+#define basic_test_ginja_prop_models_components_2 prison_lane_ginja_prop_models_components_2
+#define basic_test_ginja_prop_models_components_3 prison_lane_ginja_prop_models_components_3
+#define basic_test_ginja_prop_models_vertex_arrays_1 prison_lane_ginja_prop_models_vertex_arrays_1
+#define basic_test_ginja_prop_models_materials_1 prison_lane_ginja_prop_models_materials_1
+#define basic_test_ginja_prop_models_display_list_1 prison_lane_ginja_prop_models_display_list_1
+#define basic_test_ginja_prop_models_geometry_meshes_1 prison_lane_ginja_prop_models_geometry_meshes_1
+#define basic_test_ginja_prop_models_geometry_object_1_model prison_lane_ginja_prop_models_geometry_object_1_model
+#define basic_test_ginja_prop_models_geometry_object_1 prison_lane_ginja_prop_models_geometry_object_1
+#define basic_test_ginja_prop_models_components_4 prison_lane_ginja_prop_models_components_4
+#define basic_test_ginja_prop_models_components_5 prison_lane_ginja_prop_models_components_5
+#define basic_test_ginja_prop_models_components_6 prison_lane_ginja_prop_models_components_6
+#define basic_test_ginja_prop_models_vertex_arrays_2 prison_lane_ginja_prop_models_vertex_arrays_2
+#define basic_test_ginja_prop_models_geometry_materials_1 prison_lane_ginja_prop_models_geometry_materials_1
+#define basic_test_ginja_prop_models_display_list_2 prison_lane_ginja_prop_models_display_list_2
+#define basic_test_ginja_prop_models_geometry_meshes_2 prison_lane_ginja_prop_models_geometry_meshes_2
+#define basic_test_ginja_prop_models_geometry_object_2_model prison_lane_ginja_prop_models_geometry_object_2_model
+#define basic_test_ginja_prop_models_geometry_object_2 prison_lane_ginja_prop_models_geometry_object_2
+#define basic_test_ginja_prop_models_components_7 prison_lane_ginja_prop_models_components_7
+#define basic_test_ginja_prop_models_components_8 prison_lane_ginja_prop_models_components_8
+#define basic_test_ginja_prop_models_components_9 prison_lane_ginja_prop_models_components_9
+#define basic_test_ginja_prop_models_vertex_arrays_3 prison_lane_ginja_prop_models_vertex_arrays_3
+#define basic_test_ginja_prop_models_materials_2 prison_lane_ginja_prop_models_materials_2
+#define basic_test_ginja_prop_models_materials_3 prison_lane_ginja_prop_models_materials_3
+#define basic_test_ginja_prop_models_geometry_materials_2 prison_lane_ginja_prop_models_geometry_materials_2
+#define basic_test_ginja_prop_models_display_list_3 prison_lane_ginja_prop_models_display_list_3
+#define basic_test_ginja_prop_models_display_list_4 prison_lane_ginja_prop_models_display_list_4
+#define basic_test_ginja_prop_models_display_list_5 prison_lane_ginja_prop_models_display_list_5
+#define basic_test_ginja_prop_models_geometry_meshes_3 prison_lane_ginja_prop_models_geometry_meshes_3
+#define basic_test_ginja_prop_models_geometry_model_3 prison_lane_ginja_prop_models_geometry_model_3
+#define basic_test_ginja_prop_models_texture_names prison_lane_ginja_prop_models_texture_names
+#define basic_test_ginja_prop_models_ninja_materials prison_lane_ginja_prop_models_ninja_materials
+#define basic_test_ginja_prop_models_indices prison_lane_ginja_prop_models_indices
+#define basic_test_ginja_prop_models_model_meshes prison_lane_ginja_prop_models_model_meshes
+#define basic_test_ginja_prop_models_points prison_lane_ginja_prop_models_points
+#define basic_test_ginja_prop_models_normals prison_lane_ginja_prop_models_normals
+#define basic_test_ginja_prop_models_model prison_lane_ginja_prop_models_model
+#define basic_test_ginja_prop_models_float_keys_1 prison_lane_ginja_prop_models_float_keys_1
+#define basic_test_ginja_prop_models_angle_keys_1 prison_lane_ginja_prop_models_angle_keys_1
+#define basic_test_ginja_prop_models_float_keys_2 prison_lane_ginja_prop_models_float_keys_2
+#define basic_test_ginja_prop_models_angle_keys_2 prison_lane_ginja_prop_models_angle_keys_2
+#define basic_test_ginja_prop_models_float_keys_3 prison_lane_ginja_prop_models_float_keys_3
+#define basic_test_ginja_prop_models_angle_keys_3 prison_lane_ginja_prop_models_angle_keys_3
+#define basic_test_ginja_prop_models_float_keys_4 prison_lane_ginja_prop_models_float_keys_4
+#define basic_test_ginja_prop_models_angle_keys_4 prison_lane_ginja_prop_models_angle_keys_4
+#define basic_test_ginja_prop_models_float_keys_5 prison_lane_ginja_prop_models_float_keys_5
+#define basic_test_ginja_prop_models_angle_keys_5 prison_lane_ginja_prop_models_angle_keys_5
+#define basic_test_ginja_prop_models_motion_tracks_1 prison_lane_ginja_prop_models_motion_tracks_1
+#define basic_test_ginja_prop_models_float_keys_6 prison_lane_ginja_prop_models_float_keys_6
+#define basic_test_ginja_prop_models_float_keys_7 prison_lane_ginja_prop_models_float_keys_7
+#define basic_test_ginja_prop_models_motion_tracks_2 prison_lane_ginja_prop_models_motion_tracks_2
+#define basic_test_sikake_02_128_label_3 prison_lane_sikake_02_128_label_3
+#define basic_test_sikake_03_64_label prison_lane_sikake_03_64_label_2
+
+#include "src/STAGE/shared/assets/scene/models/ginja/ginja_prop_models.inc"
+
+f32 trajectory_launcher_child_travel_limit_y =
+ASSET_trajectory_launcher_child_travel_limit_y
+;
+
+#undef CNK_COLOR32
+
+#include "assets/stg09D/trajectory_launcher_settings.inc"
+
+#include "common/trajectory_launcher_types.h"
+
+extern NJS_TEXLIST prison_lane_rocket_thrust_textures_texture_lists;
+#include <MAIN/particle_textures_api.h>
+
+NJS_POINT3 family_points_01 = {
+ASSET_family_points_01
+};
+NJS_POINT3 family_points_02 = {
+ASSET_family_points_02
+};
+NJS_VECTOR family_vectors = {
+ASSET_family_vectors
+};
+
+f32 trajectory_launcher_drift_particle_velocity_jitter =
+ASSET_trajectory_launcher_drift_particle_velocity_jitter
+;
+f32 trajectory_launcher_drift_particle_floor_y_offset =
+ASSET_trajectory_launcher_drift_particle_floor_y_offset
+;
+f32 trajectory_launcher_drift_particle_base_size =
+ASSET_trajectory_launcher_drift_particle_base_size
+;
+f32 trajectory_launcher_drift_particle_size_variation =
+ASSET_trajectory_launcher_drift_particle_size_variation
+;
+
+NJS_TEXLIST *prison_lane_trajectory_launcher_settings_texture_lists[] = {
+#include "assets/stg09D/prison_lane_trajectory_launcher_settings_texture_lists.inc"
+    prison_lane_trajectory_launcher_settings_texture_lists_fields_0(&family_texture_list_01, &family_texture_list_02, &prison_lane_rocket_thrust_textures_texture_lists, &al_fast_animated_particle_textures),
+};

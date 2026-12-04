@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "shared_vertex_models_signed_halfwords_1!.data:0xa5078",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_shared_vertex_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_vertex_models_signed_halfwords_2!.data:0xa57a0",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_shared_vertex_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_vertex_models_signed_halfwords_4!.data:0xa60c0",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_shared_vertex_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_vertex_models_signed_halfwords_5!.data:0xa6584",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_shared_vertex_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_vertex_models_vertex_commands_1!.data:0xa5354",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_vertex_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_vertex_models_vertex_commands_2!.data:0xa5ac4",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_vertex_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_vertex_models_vertex_commands_4!.data:0xa62e8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_vertex_models_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_vertex_models_vertex_commands_5!.data:0xa6a30",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_shared_vertex_models_vertex_commands_5"
+    }
+  ]
+}

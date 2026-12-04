@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0xc487c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0xc490c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0xc499c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    },
+    {
+      "symbol": "eternal_engine_attachment_flight_and_uv_assets_uv_program!.data:0xc4808",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A18_R_s16_s16_E_E_E",
+      "name": "ASSET_eternal_engine_attachment_flight_and_uv_assets_uv_program"
+    },
+    {
+      "symbol": "eternal_engine_attachment_flight_and_uv_assets_signed_halfwords!.data:0xc4ae4",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_eternal_engine_attachment_flight_and_uv_assets_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_attachment_flight_and_uv_assets_vertex_list!.data:0xc4b8c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_eternal_engine_attachment_flight_and_uv_assets_vertex_list"
+    }
+  ]
+}

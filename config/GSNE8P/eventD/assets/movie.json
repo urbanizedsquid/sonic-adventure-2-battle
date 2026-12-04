@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "EventMovieFloatValues_01!.rodata:0x70",
+      "format": "asset:f32:2",
+      "name": "ASSET_EventMovieFloatValues_01"
+    },
+    {
+      "symbol": "EventMovieFloatValues_02!.rodata:0x78",
+      "format": "asset:f32:2",
+      "name": "ASSET_EventMovieFloatValues_02"
+    }
+  ]
+}

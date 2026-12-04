@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "storyCharacterPanelColumnViewports!.data:0x49b4",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:3",
+      "name": "ASSET_stage_signed_words"
+    },
+    {
+      "symbol": "storyCharacterPanelTextureArchive!.data:0x4a3c",
+      "format": "asset:u8:10",
+      "name": "ASSET_stage_signed_words_02"
+    },
+    {
+      "symbol": "storyCharacterPanelTaskName!.data:0x4a2c",
+      "format": "asset:u8:14",
+      "name": "ASSET_stage_signed_words_03"
+    },
+    {
+      "symbol": "storyCharacterPanelBannerPosition!.data:0x4a20",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_stage_signed_words_positions"
+    },
+    {
+      "symbol": "storyCharacterPanelFirstColumnCaptions!.data:0x4920",
+      "format": "asset:int:15",
+      "name": "ASSET_stage_signed_words_04"
+    },
+    {
+      "symbol": "storyCharacterPanelSecondColumnCaptions!.data:0x495c",
+      "format": "asset:int:15",
+      "name": "ASSET_stage_signed_words_05"
+    },
+    {
+      "symbol": "storyCharacterPanelThirdColumnCaptions!.data:0x4998",
+      "format": "asset:int:4",
+      "name": "ASSET_stage_signed_words_06"
+    },
+    {
+      "symbol": "storyCharacterPanelColumnFirstSprite!.data:0x4a14",
+      "format": "asset:int:3",
+      "name": "ASSET_stage_signed_words_07"
+    }
+  ]
+}

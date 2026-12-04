@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ggc0192_signed_halfwords!.data:0x15ea58",
+      "format": "asset:Sint16:232",
+      "name": "ASSET_shared_ggc0192_signed_halfwords"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xd9898",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_models_d9898_model_vertex_commands!.data:0xd9b74",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lbl_32_data_D9B74"
+    }
+  ]
+}

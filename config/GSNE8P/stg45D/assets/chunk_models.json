@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_chunk_models_materials!.data:0x450c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_2p_chunk_models_materials"
+    },
+    {
+      "symbol": "sand_ocean_2p_chunk_models_positions!.data:0x2e4c",
+      "format": "asset:NJS_POINT3:270",
+      "name": "ASSET_sand_ocean_2p_chunk_models_positions"
+    },
+    {
+      "symbol": "sand_ocean_2p_chunk_models_uvs!.data:0x3f2c",
+      "format": "asset:NJS_TEX:360",
+      "name": "ASSET_sand_ocean_2p_chunk_models_uvs"
+    },
+    {
+      "symbol": "sand_ocean_2p_render_objects_01_vertex_arrays_colors_01!.data:0x3af4",
+      "format": "asset:Uint32:270",
+      "name": "ASSET_sand_ocean_2p_render_objects_01_vertex_arrays_colors_01"
+    }
+  ]
+}

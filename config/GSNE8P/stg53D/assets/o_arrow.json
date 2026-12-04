@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_arrow_display_work_scl_x_threshold!.rodata:0x8",
+      "format": "asset:float:2",
+      "name": "ASSET_lbl_53_rodata_8"
+    }
+  ]
+}

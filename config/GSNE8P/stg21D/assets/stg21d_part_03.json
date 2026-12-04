@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_stg21_d_d47_d8_chunk_object_model_vertex_list!.data:0xd47d8",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_sand_ocean_stg21_d_d47_d8_chunk_object_model_vertex_list"
+    },
+    {
+      "symbol": "sand_ocean_stg21_d_d47_d8_cnk_normal_vertex_list28_records!.data:0xd4af4",
+      "format": "asset:Fields_R_u32_u16_u16_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_sand_ocean_stg21_d_d47_d8_cnk_normal_vertex_list28_records"
+    },
+    {
+      "symbol": "sand_ocean_stg21_d_d47_d8_chunk_object_model_polygon_list!.data:0xd46e8",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_stg21d_part_03_signed_halfwords"
+    },
+    {
+      "symbol": "sand_ocean_stg21_d_d47_d8_signed_halfwords!.data:0xd4984",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_sand_ocean_stg21_d_d47_d8_signed_halfwords"
+    }
+  ]
+}

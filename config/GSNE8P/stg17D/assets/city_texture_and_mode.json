@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_chunk_object_2!.data:0x79bf8",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_chunk_object_2"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_chunk_object_1_model_vertex_list!.data:0x78e70",
+      "format": "asset:Fields_R_u32_u16_u16_A63_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_chunk_object_1_model_vertex_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_meshes_1_display_list!.data:0x798c0",
+      "format": "asset:Fields_R_u8_u8_u8_A48_R_u8_u8_u8_E_A13_u8_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_meshes_2_display_list!.data:0x79960",
+      "format": "asset:Fields_R_u8_u8_u8_A12_R_u8_u8_u8_E_A25_u8_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_meshes_3_display_list!.data:0x799a0",
+      "format": "asset:Fields_R_u8_u8_u8_A10_R_u8_u8_u8_E_A31_u8_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_meshes_4_display_list!.data:0x799e0",
+      "format": "asset:Fields_R_u8_u8_u8_A12_R_u8_u8_u8_E_A25_u8_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_meshes_5_display_list!.data:0x79a20",
+      "format": "asset:Fields_R_u8_u8_u8_A12_R_u8_u8_u8_E_A25_u8_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_meshes_6_display_list!.data:0x79a60",
+      "format": "asset:Fields_R_u8_u8_u8_A12_R_u8_u8_u8_E_A25_u8_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_meshes_6_display_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_meshes_7_display_list!.data:0x79aa0",
+      "format": "asset:Fields_R_u8_u8_u8_A6_R_u8_u8_u8_E_A11_u8_E",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_meshes_7_display_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_object_model_vertex_arrays_2_components!.data:0x795b0",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E:63",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_materials_1!.data:0x79824",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_materials_1"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_materials_2!.data:0x79874",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_materials_2"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_materials_3!.data:0x7987c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_materials_3"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_materials_4!.data:0x79884",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_materials_4"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_materials_5!.data:0x7988c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_materials_5"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_materials_6!.data:0x79894",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_materials_6"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_geometry_materials_7!.data:0x7989c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_geometry_materials_7"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_chunk_object_1_model_polygon_list!.data:0x78c18",
+      "format": "asset:Sint16:300",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_points!.data:0x792bc",
+      "format": "asset:NJS_POINT3:63",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_points"
+    },
+    {
+      "symbol": "mission_street_city_texture_and_model_bank_textures!.data:0x796ac",
+      "format": "asset:NJS_TEX:78",
+      "name": "ASSET_mission_street_city_texture_and_model_bank_textures"
+    }
+  ]
+}

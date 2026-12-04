@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_render_objects_01_model_polygons!.data:0xffc80",
+      "format": "asset:Sint16:111",
+      "name": "ASSET_boss_last1_render_objects_01_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_render_objects_01_vertices!.data:0xffd60",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_boss_last1_render_objects_01_vertices"
+    },
+    {
+      "symbol": "boss_last1_render_objects_02_model_polygons!.data:0xfff0c",
+      "format": "asset:Sint16:333",
+      "name": "ASSET_boss_last1_render_objects_02_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_render_objects_02_vertices!.data:0x1001a8",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_boss_last1_render_objects_02_vertices"
+    },
+    {
+      "symbol": "boss_last1_render_objects_03_model_polygons!.data:0x1004d4",
+      "format": "asset:Sint16:129",
+      "name": "ASSET_boss_last1_render_objects_03_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_render_objects_03_vertices!.data:0x1005d8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_render_objects_03_vertices"
+    },
+    {
+      "symbol": "boss_last1_render_objects_04_model_polygons!.data:0x1007b4",
+      "format": "asset:Sint16:301",
+      "name": "ASSET_boss_last1_render_objects_04_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_render_objects_04_vertices!.data:0x100a10",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_boss_last1_render_objects_04_vertices"
+    },
+    {
+      "symbol": "biolizardGroundEnemyDetailPolygons!.data:0x100e8c",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_lbl_86_data_100E8C"
+    },
+    {
+      "symbol": "boss_last1_render_objects_vertices!.data:0x100ffc",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_boss_last1_render_objects_vertices"
+    }
+  ]
+}

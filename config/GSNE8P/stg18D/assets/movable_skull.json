@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "shared_movable_skull_aligned_scalar_records!.rodata:0x1428",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_shared_movable_skull_aligned_scalar_records"
+    },
+    {
+      "symbol": "shared_movable_skull_scalar_records_1!.rodata:0x1400",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_skull_scalar_records_1"
+    },
+    {
+      "symbol": "shared_movable_skull_scalar_records_2!.rodata:0x1410",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_skull_scalar_records_2"
+    },
+    {
+      "symbol": "shared_movable_skull_scalar_records_3!.rodata:0x1414",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_skull_scalar_records_3"
+    },
+    {
+      "symbol": "shared_movable_skull_scalar_records_4!.rodata:0x1418",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_skull_scalar_records_4"
+    },
+    {
+      "symbol": "shared_movable_skull_scalar_records_5!.rodata:0x141c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_skull_scalar_records_5"
+    },
+    {
+      "symbol": "shared_movable_skull_scalar_records_6!.rodata:0x1420",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_skull_scalar_records_6"
+    },
+    {
+      "symbol": "shared_movable_skull_scalar_records_7!.rodata:0x1424",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_skull_scalar_records_7"
+    }
+  ]
+}

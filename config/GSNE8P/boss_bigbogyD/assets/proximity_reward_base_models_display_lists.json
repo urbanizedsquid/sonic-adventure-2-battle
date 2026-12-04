@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_model_bindings_geometry_meshes_1_display_list!.data:0x52ce0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_model_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_model_bindings_geometry_meshes_2_display_list!.data:0x52d80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_model_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_models_geometry_materials_1!.data:0x52c70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_models_geometry_materials_1"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_models_geometry_materials_2!.data:0x52cc0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_models_geometry_materials_2"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_models_points!.data:0x52a18",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_models_points"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_models_signed_halfwords!.data:0x52710",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_models_signed_halfwords"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_models_textures!.data:0x52b68",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_models_textures"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_models_vectors!.data:0x52ac0",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_models_vectors"
+    },
+    {
+      "symbol": "king_boom_boo_proximity_reward_base_models_vertex_list!.data:0x52788",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_king_boom_boo_proximity_reward_base_models_vertex_list"
+    }
+  ]
+}

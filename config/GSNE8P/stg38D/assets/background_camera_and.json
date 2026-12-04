@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_background_camera_and_models_positions_01!.data:0x3ca48",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_cannons_core_knuckles_background_camera_and_models_positions_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_background_camera_and_models_positions_02!.data:0x3ca60",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_cannons_core_knuckles_background_camera_and_models_positions_02"
+    }
+  ]
+}

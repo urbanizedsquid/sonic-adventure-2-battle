@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alGardenItemSpawnPositions!.data:0x818",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_E:3",
+      "name": "ASSET_alGardenItemSpawnPositions"
+    }
+  ]
+}

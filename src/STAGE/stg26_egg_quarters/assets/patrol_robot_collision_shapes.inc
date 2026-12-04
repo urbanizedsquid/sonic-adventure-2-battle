@@ -1,0 +1,7 @@
+CCL_INFO egg_quarters_npc_runtime_resources_collision_shapes_1[2] = {
+ASSET_egg_quarters_npc_runtime_resources_collision_shapes_1
+};
+CCL_INFO egg_quarters_npc_runtime_resources_collision_shapes_2 = {
+ASSET_egg_quarters_npc_runtime_resources_collision_shapes_2
+};
+

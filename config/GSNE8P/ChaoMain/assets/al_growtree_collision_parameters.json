@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_GrowTreeExecutorTaskName!.rodata:0x863c",
+      "format": "asset:u8:21",
+      "name": "ASSET_ALO_GrowTreeExecutorTaskName"
+    },
+    {
+      "symbol": "chao_growtree_growth_step_and_restore_scale!.rodata:0x8654",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8654"
+    },
+    {
+      "symbol": "chao_growtree_fruit_swing_counter_random_range!.rodata:0x865c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_865C"
+    },
+    {
+      "symbol": "al_growtree_collision_parameters_float_one!.rodata:0x8658",
+      "format": "asset:f32",
+      "name": "ASSET_al_growtree_collision_parameters_float_one"
+    },
+    {
+      "symbol": "chaoGardenTreeRandUnitScale!.rodata:0x8660",
+      "format": "asset:f32",
+      "name": "ASSET_chaoGardenTreeRandUnitScale"
+    },
+    {
+      "symbol": "alo_create_grow_tree_collision_shapes!.rodata:0x8478",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:9",
+      "name": "ASSET_alo_create_grow_tree_collision_shapes"
+    },
+    {
+      "symbol": "chao_growtree_restore_fruit_growth_scale!.rodata:0x8664",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8664"
+    },
+    {
+      "symbol": "chao_growtree_spawn_ground_y_offset!.rodata:0x8668",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8668"
+    },
+    {
+      "symbol": "chao_growtree_save_growth_scale!.rodata:0x8634",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8634"
+    },
+    {
+      "symbol": "chao_growtree_save_fruit_growth_scale!.rodata:0x8638",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8638"
+    },
+    {
+      "symbol": "alGrowTreeFruitOffset!.rodata:0x8628",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_alGrowTreeFruitOffset"
+    }
+  ]
+}

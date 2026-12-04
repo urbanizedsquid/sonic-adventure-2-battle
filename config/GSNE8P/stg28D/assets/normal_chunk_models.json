@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_normal_chunk_models_signed_halfwords_1!.data:0x10db74",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_pyramid_cave_normal_chunk_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_models_vertex_commands_1!.data:0x10dc34",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_pyramid_cave_normal_chunk_models_vertex_commands_1"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_models_signed_halfwords_2!.data:0x10dd30",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_pyramid_cave_normal_chunk_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_models_vertex_commands_2!.data:0x10e200",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_pyramid_cave_normal_chunk_models_vertex_commands_2"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_models_signed_halfwords_3!.data:0x10e6d4",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_pyramid_cave_normal_chunk_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "pyramid_cave_normal_chunk_models_vertex_commands_3!.data:0x10e894",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pyramid_cave_normal_chunk_models_vertex_commands_3"
+    }
+  ]
+}

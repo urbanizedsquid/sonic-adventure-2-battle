@@ -1,0 +1,4444 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_1!.data:0xc9ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_10!.data:0xda54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_10"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_100!.data:0x175ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_100"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_101!.data:0x1763c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_101"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_102!.data:0x17644",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_102"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_103!.data:0x17654",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_103"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_104!.data:0x1765c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_104"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_105!.data:0x17664",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_105"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_106!.data:0x1852c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_106"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_107!.data:0x1857c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_107"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_108!.data:0x1858c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_108"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_109!.data:0x1859c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_109"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_11!.data:0xda5c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_11"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_110!.data:0x185a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_110"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_111!.data:0x185ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_111"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_112!.data:0x191e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_112"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_113!.data:0x19234",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_113"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_114!.data:0x1923c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_114"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_115!.data:0x19244",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_115"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_116!.data:0x1924c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_116"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_117!.data:0x19254",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_117"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_118!.data:0x1925c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_118"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_119!.data:0x19264",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_119"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_12!.data:0xda6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_12"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_120!.data:0x19b9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_120"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_121!.data:0x19bec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_121"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_122!.data:0x19bf4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_122"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_123!.data:0x19bfc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_123"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_124!.data:0x19c04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_124"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_125!.data:0x19c0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_125"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_126!.data:0x19c14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_126"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_127!.data:0x1a8ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_127"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_128!.data:0x1a93c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_128"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_129!.data:0x1b8d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_129"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_13!.data:0xda74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_13"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_130!.data:0x1b924",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_130"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_131!.data:0x1b92c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_131"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_132!.data:0x1b934",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_132"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_133!.data:0x1b93c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_133"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_134!.data:0x1b944",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_134"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_135!.data:0x1bf1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_135"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_136!.data:0x1cc34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_136"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_137!.data:0x1cc84",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_137"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_138!.data:0x1cc94",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_138"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_139!.data:0x1cca4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_139"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_14!.data:0xda7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_14"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_140!.data:0x1ccac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_140"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_141!.data:0x1e0fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_141"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_142!.data:0x1e14c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_142"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_143!.data:0x1e15c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_143"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_144!.data:0x1e164",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_144"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_145!.data:0x1e16c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_145"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_146!.data:0x1e174",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_146"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_147!.data:0x1e17c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_147"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_148!.data:0x1e184",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_148"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_149!.data:0x1e18c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_149"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_15!.data:0xeaa0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_15"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_150!.data:0x1e194",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_150"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_151!.data:0x1e19c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_151"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_152!.data:0x1e1a4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_152"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_153!.data:0x1e1b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_153"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_154!.data:0x1e1bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_154"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_155!.data:0x1e1c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_155"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_156!.data:0x1e1cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_156"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_157!.data:0x1ed30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_157"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_158!.data:0x1ed80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_158"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_159!.data:0x1ed88",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_159"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_16!.data:0xeaf0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_16"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_160!.data:0x1f14c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_160"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_161!.data:0x1f19c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_161"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_162!.data:0x1f1a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_162"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_163!.data:0x1f5b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_163"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_164!.data:0x1f604",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_164"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_165!.data:0x1f98c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_165"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_166!.data:0x1ff80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_166"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_167!.data:0x1ffd0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_167"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_168!.data:0x1ffe0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_168"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_169!.data:0x1ffe8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_169"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_17!.data:0xeaf8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_17"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_170!.data:0x1fff0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_170"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_171!.data:0x20714",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_171"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_172!.data:0x20764",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_172"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_173!.data:0x2076c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_173"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_174!.data:0x20774",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_174"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_175!.data:0x2077c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_175"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_176!.data:0x20784",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_176"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_177!.data:0x2078c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_177"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_178!.data:0x20f5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_178"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_179!.data:0x20fac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_179"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_18!.data:0xeb00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_18"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_180!.data:0x20fb4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_180"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_181!.data:0x20fbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_181"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_182!.data:0x20fc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_182"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_183!.data:0x20fcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_183"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_184!.data:0x20fd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_184"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_185!.data:0x20fdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_185"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_186!.data:0x21624",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_186"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_187!.data:0x21674",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_187"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_188!.data:0x2167c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_188"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_189!.data:0x21af4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_189"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_19!.data:0xeb08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_19"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_190!.data:0x22140",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_190"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_191!.data:0x22190",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_191"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_192!.data:0x221a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_192"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_193!.data:0x221a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_193"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_194!.data:0x221b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_194"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_195!.data:0x2279c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_195"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_196!.data:0x227ec",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_196"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_197!.data:0x22c1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_197"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_198!.data:0x23574",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_198"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_199!.data:0x235c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_199"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_2!.data:0xd9cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_20!.data:0xeb10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_20"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_200!.data:0x235cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_200"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_201!.data:0x24a24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_201"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_202!.data:0x24a74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_202"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_203!.data:0x2527c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_203"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_204!.data:0x26c2c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_204"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_205!.data:0x26c7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_205"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_206!.data:0x27834",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_206"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_207!.data:0x27884",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_207"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_208!.data:0x2788c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_208"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_209!.data:0x27894",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_209"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_21!.data:0xeb18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_21"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_210!.data:0x2789c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_210"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_211!.data:0x278a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_211"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_212!.data:0x28434",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_212"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_213!.data:0x28484",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_213"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_214!.data:0x28a24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_214"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_215!.data:0x28a74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_215"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_216!.data:0x28a7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_216"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_217!.data:0x28a84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_217"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_218!.data:0x28a8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_218"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_219!.data:0x28a94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_219"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_22!.data:0xeb20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_22"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_220!.data:0x29054",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_220"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_221!.data:0x290a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_221"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_222!.data:0x2a390",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_222"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_223!.data:0x2a3e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_223"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_224!.data:0x2a3e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_224"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_225!.data:0x2a3f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_225"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_226!.data:0x2a3f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_226"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_227!.data:0x2a400",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_227"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_228!.data:0x2a408",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_228"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_229!.data:0x2a418",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_229"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_23!.data:0xeb28",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_23"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_230!.data:0x2a420",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_230"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_231!.data:0x2a428",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_231"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_232!.data:0x2ae94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_232"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_233!.data:0x2b504",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_233"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_234!.data:0x2b554",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_234"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_235!.data:0x2b55c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_235"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_236!.data:0x2b564",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_236"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_237!.data:0x2b56c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_237"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_238!.data:0x2b574",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_238"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_239!.data:0x2b57c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_239"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_24!.data:0xeb30",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_24"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_240!.data:0x2bc7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_240"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_241!.data:0x2bccc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_241"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_242!.data:0x2bcd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_242"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_243!.data:0x2bcdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_243"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_244!.data:0x2bce4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_244"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_245!.data:0x2bcec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_245"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_246!.data:0x2bcf4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_246"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_247!.data:0x2c2f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_247"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_248!.data:0x2c344",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_248"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_249!.data:0x2c34c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_249"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_25!.data:0xf3d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_25"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_250!.data:0x2c354",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_250"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_251!.data:0x2c35c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_251"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_252!.data:0x2c364",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_252"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_259!.data:0x2ccac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_259"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_26!.data:0xf7fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_26"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_260!.data:0x2ccfc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_260"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_261!.data:0x2cd04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_261"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_262!.data:0x2d1ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_262"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_263!.data:0x2d23c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_263"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_264!.data:0x2d244",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_264"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_265!.data:0x2d74c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_265"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_266!.data:0x2d79c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_266"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_267!.data:0x2d7ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_267"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_268!.data:0x2dbbc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_268"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_269!.data:0x2dc0c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_269"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_27!.data:0xfcd4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_27"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_270!.data:0x2dc1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_270"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_271!.data:0x2dc24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_271"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_28!.data:0x1043c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_28"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_29!.data:0x1048c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_29"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_3!.data:0xda1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_3"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_30!.data:0x10494",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_30"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_31!.data:0x1049c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_31"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_32!.data:0x104a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_32"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_33!.data:0x104ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_33"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_34!.data:0x104b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_34"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_35!.data:0x10d5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_35"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_36!.data:0x10dac",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_36"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_37!.data:0x10dbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_37"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_38!.data:0x10dc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_38"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_39!.data:0x10dcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_39"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_4!.data:0xda24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_4"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_40!.data:0x10dd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_40"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_41!.data:0x11550",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_41"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_42!.data:0x115a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_42"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_43!.data:0x115a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_43"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_44!.data:0x115b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_44"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_45!.data:0x115b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_45"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_46!.data:0x115c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_46"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_47!.data:0x115c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_47"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_48!.data:0x115d0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_48"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_49!.data:0x115d8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_49"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_5!.data:0xda2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_5"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_50!.data:0x115e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_50"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_51!.data:0x11a7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_51"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_52!.data:0x128c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_52"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_53!.data:0x12910",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_53"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_54!.data:0x12918",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_54"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_55!.data:0x12920",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_55"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_56!.data:0x12928",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_56"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_57!.data:0x12930",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_57"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_58!.data:0x12938",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_58"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_59!.data:0x12940",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_59"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_6!.data:0xda34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_6"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_60!.data:0x12948",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_60"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_61!.data:0x12950",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_61"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_62!.data:0x12958",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_62"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_63!.data:0x12960",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_63"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_64!.data:0x12970",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_64"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_65!.data:0x14094",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_65"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_66!.data:0x140e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_66"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_67!.data:0x140ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_67"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_68!.data:0x140f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_68"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_69!.data:0x140fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_69"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_7!.data:0xda3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_7"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_70!.data:0x14104",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_70"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_71!.data:0x1410c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_71"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_72!.data:0x14114",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_72"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_73!.data:0x150e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_73"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_74!.data:0x15130",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_74"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_75!.data:0x15138",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_75"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_76!.data:0x15140",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_76"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_77!.data:0x15148",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_77"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_78!.data:0x15150",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_78"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_79!.data:0x15158",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_79"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_8!.data:0xda44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_8"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_80!.data:0x15160",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_80"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_81!.data:0x15168",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_81"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_82!.data:0x15170",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_82"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_83!.data:0x15178",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_83"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_84!.data:0x15180",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_84"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_85!.data:0x15188",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_85"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_86!.data:0x15190",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_86"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_87!.data:0x157dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_87"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_88!.data:0x15dec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_88"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_89!.data:0x15e3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_89"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_9!.data:0xda4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_9"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_90!.data:0x15e44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_90"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_91!.data:0x15e4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_91"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_92!.data:0x15e54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_92"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_93!.data:0x16764",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_93"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_94!.data:0x167b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_94"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_95!.data:0x167bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_95"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_96!.data:0x167c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_96"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_97!.data:0x167cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_97"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_98!.data:0x167d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_98"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_99!.data:0x167dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_99"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_10_1_display_list!.data:0x11ae0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_14_1_display_list!.data:0x15840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_23_1_display_list!.data:0x1bf80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_23_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_27_1_display_list!.data:0x1f1c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_27_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_27_2_display_list!.data:0x1f220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_27_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_27_3_display_list!.data:0x1f260",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_27_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_28_1_display_list!.data:0x1f620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_28_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_28_2_display_list!.data:0x1f680",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_28_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_29_1_display_list!.data:0x1f9e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_29_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_34_1_display_list!.data:0x21b60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_34_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_37_1_display_list!.data:0x22c80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_37_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_40_1_display_list!.data:0x252e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_40_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_47_1_display_list!.data:0x2af00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_47_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_52_1_display_list!.data:0x2cd20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_52_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_52_2_display_list!.data:0x2cd60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_52_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_52_3_display_list!.data:0x2cdc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_52_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_5_1_display_list!.data:0xf860",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_1!.data:0x27c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_10!.data:0x1e30",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_10"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_13!.data:0x2dd4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_13"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_14!.data:0x3178",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_14"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_15!.data:0x34e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_15"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_16!.data:0x3688",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_16"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_20!.data:0x492c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_20"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_21!.data:0x4bb0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_21"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_22!.data:0x4d28",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_22"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_23!.data:0x4e68",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_23"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_24!.data:0x4f78",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_24"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_25!.data:0x5214",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_25"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_27!.data:0x5cd4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_27"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_28!.data:0x5f58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_28"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_29!.data:0x6230",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_29"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_31!.data:0x68e8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_31"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_32!.data:0x6b2c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_32"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_34!.data:0x7418",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_34"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_35!.data:0x75b0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_35"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_36!.data:0x78e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_36"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_37!.data:0x7aec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_37"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_39!.data:0x8380",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_39"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_4!.data:0x1184",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_4"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_40!.data:0x8518",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_40"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_41!.data:0x869c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_41"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_43!.data:0x9430",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_43"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_47!.data:0xaee4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_47"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_48!.data:0xb15c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_48"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_49!.data:0xb2a4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_49"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_5!.data:0x1348",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_5"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_50!.data:0xb43c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_50"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_51!.data:0xb5a8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_51"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_52!.data:0xb6e8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_52"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_6!.data:0x1558",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_6"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_7!.data:0x188c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_7"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_8!.data:0x198c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_8"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_9!.data:0x1c08",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_9"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_10_meshes_1_indices!.data:0x1e44",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_pumpkin_hill_scenery_model_10_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_20_meshes_1_indices!.data:0x4940",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_pumpkin_hill_scenery_model_20_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_21_meshes_1_indices!.data:0x4bc4",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_pumpkin_hill_scenery_model_21_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_22_meshes_1_indices!.data:0x4d3c",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_pumpkin_hill_scenery_model_22_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_23_meshes_1_indices!.data:0x4e7c",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_pumpkin_hill_scenery_model_23_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_27_meshes_1_indices!.data:0x5ce8",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_pumpkin_hill_scenery_model_27_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_29_meshes_1_indices!.data:0x6244",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_pumpkin_hill_scenery_model_29_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_48_meshes_1_indices!.data:0xb170",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_pumpkin_hill_scenery_model_48_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_49_meshes_1_indices!.data:0xb2b8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pumpkin_hill_scenery_model_49_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_50_meshes_1_indices!.data:0xb450",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_pumpkin_hill_scenery_model_50_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_51_meshes_1_indices!.data:0xb5bc",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_pumpkin_hill_scenery_model_51_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_5_meshes_1_indices!.data:0x135c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_pumpkin_hill_scenery_model_5_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_9_meshes_1_indices!.data:0x1c1c",
+      "format": "asset:Sint16:62",
+      "name": "ASSET_pumpkin_hill_scenery_model_9_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_13_model_meshes_1_indices!.data:0x2de8",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_pumpkin_hill_scenery_object_13_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_14_model_meshes_1_indices!.data:0x318c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_pumpkin_hill_scenery_object_14_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_15_model_meshes_1_indices!.data:0x34f4",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pumpkin_hill_scenery_object_15_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_16_model_meshes_1_indices!.data:0x369c",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pumpkin_hill_scenery_object_16_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_1_model_meshes_1_indices!.data:0x290",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_pumpkin_hill_scenery_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_24_model_meshes_1_indices!.data:0x4f8c",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_pumpkin_hill_scenery_object_24_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_25_model_meshes_1_indices!.data:0x5228",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_pumpkin_hill_scenery_object_25_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_28_model_meshes_1_indices!.data:0x5f6c",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_pumpkin_hill_scenery_object_28_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_31_model_meshes_1_indices!.data:0x68fc",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_pumpkin_hill_scenery_object_31_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_32_model_meshes_1_indices!.data:0x6b40",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_pumpkin_hill_scenery_object_32_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_34_model_meshes_1_indices!.data:0x742c",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_pumpkin_hill_scenery_object_34_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_35_model_meshes_1_indices!.data:0x75c4",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_pumpkin_hill_scenery_object_35_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_36_model_meshes_1_indices!.data:0x78f4",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_pumpkin_hill_scenery_object_36_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_37_model_meshes_1_indices!.data:0x7b00",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_pumpkin_hill_scenery_object_37_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_39_model_meshes_1_indices!.data:0x8394",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_pumpkin_hill_scenery_object_39_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_40_model_meshes_1_indices!.data:0x852c",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_pumpkin_hill_scenery_object_40_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_41_model_meshes_1_indices!.data:0x86b0",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_pumpkin_hill_scenery_object_41_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_43_model_meshes_1_indices!.data:0x9444",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_pumpkin_hill_scenery_object_43_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_47_model_meshes_1_indices!.data:0xaef8",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_pumpkin_hill_scenery_object_47_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_4_model_meshes_1_indices!.data:0x1198",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_pumpkin_hill_scenery_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_52_model_meshes_1_indices!.data:0xb6fc",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_pumpkin_hill_scenery_object_52_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_6_model_meshes_1_indices!.data:0x156c",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_pumpkin_hill_scenery_object_6_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_7_model_meshes_1_indices!.data:0x18a0",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_pumpkin_hill_scenery_object_7_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_8_model_meshes_1_indices!.data:0x19a0",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_pumpkin_hill_scenery_object_8_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_15!.data:0x355c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_pumpkin_hill_scenery_points_15"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_16!.data:0x3704",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_pumpkin_hill_scenery_points_16"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_21!.data:0x4c08",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pumpkin_hill_scenery_points_21"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_22!.data:0x4d78",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_pumpkin_hill_scenery_points_22"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_23!.data:0x4eac",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_pumpkin_hill_scenery_points_23"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_34!.data:0x7490",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pumpkin_hill_scenery_points_34"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_37!.data:0x7b3c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pumpkin_hill_scenery_points_37"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_39!.data:0x83f8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pumpkin_hill_scenery_points_39"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_4!.data:0x1204",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_pumpkin_hill_scenery_points_4"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_40!.data:0x857c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pumpkin_hill_scenery_points_40"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_48!.data:0xb1b4",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_pumpkin_hill_scenery_points_48"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_49!.data:0xb304",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_pumpkin_hill_scenery_points_49"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_50!.data:0xb494",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_pumpkin_hill_scenery_points_50"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_51!.data:0xb5f8",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_pumpkin_hill_scenery_points_51"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_7!.data:0x18cc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pumpkin_hill_scenery_points_7"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_253!.data:0x2c808",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_253"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_254!.data:0x2c858",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_254"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_255!.data:0x2c860",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_255"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_256!.data:0x2c868",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_256"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_257!.data:0x2c870",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_257"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_materials_258!.data:0x2c878",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_materials_258"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_10_display_list!.data:0x12c60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_11_display_list!.data:0x12ca0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_11_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_12_display_list!.data:0x12d00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_12_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_13_display_list!.data:0x12d40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_13_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_14_display_list!.data:0x12d80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_14_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_15_display_list!.data:0x12e00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_15_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_1_display_list!.data:0x12980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_2_display_list!.data:0x129c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_3_display_list!.data:0x12a40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_4_display_list!.data:0x12aa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_5_display_list!.data:0x12ae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_6_display_list!.data:0x12b00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_7_display_list!.data:0x12b80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_8_display_list!.data:0x12bc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_11_9_display_list!.data:0x12c20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_11_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_10_display_list!.data:0x145c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_1_display_list!.data:0x14120",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_2_display_list!.data:0x14160",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_3_display_list!.data:0x14180",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_4_display_list!.data:0x141e0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_5_display_list!.data:0x14400",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_6_display_list!.data:0x144e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_7_display_list!.data:0x14520",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_8_display_list!.data:0x14540",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_12_9_display_list!.data:0x14580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_12_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_10_display_list!.data:0x15460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_11_display_list!.data:0x154a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_11_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_12_display_list!.data:0x154e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_12_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_13_display_list!.data:0x15500",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_13_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_14_display_list!.data:0x15540",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_14_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_1_display_list!.data:0x151a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_2_display_list!.data:0x151c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_3_display_list!.data:0x15200",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_4_display_list!.data:0x152a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_5_display_list!.data:0x15320",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_6_display_list!.data:0x15360",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_7_display_list!.data:0x153c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_8_display_list!.data:0x15400",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_13_9_display_list!.data:0x15420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_13_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_15_1_display_list!.data:0x15e60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_15_2_display_list!.data:0x15ee0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_15_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_15_3_display_list!.data:0x15f20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_15_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_15_4_display_list!.data:0x15f60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_15_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_15_5_display_list!.data:0x15fa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_15_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_15_6_display_list!.data:0x15fe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_15_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_15_7_display_list!.data:0x16020",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_15_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_16_1_display_list!.data:0x16800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_16_2_display_list!.data:0x16860",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_16_3_display_list!.data:0x16900",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_16_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_16_4_display_list!.data:0x16980",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_16_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_16_5_display_list!.data:0x169e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_16_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_16_6_display_list!.data:0x16a20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_16_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_16_7_display_list!.data:0x16a40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_16_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_17_1_display_list!.data:0x17680",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_17_2_display_list!.data:0x17880",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_17_3_display_list!.data:0x178a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_17_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_17_4_display_list!.data:0x17900",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_17_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_17_5_display_list!.data:0x17920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_17_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_17_6_display_list!.data:0x17940",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_17_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_18_1_display_list!.data:0x185c0",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_18_2_display_list!.data:0x187c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_18_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_18_3_display_list!.data:0x187e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_18_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_18_4_display_list!.data:0x18840",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_18_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_18_5_display_list!.data:0x188a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_18_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_18_6_display_list!.data:0x188e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_18_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_10_display_list!.data:0x19580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_11_display_list!.data:0x195c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_11_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_1_display_list!.data:0x19280",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_2_display_list!.data:0x192e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_3_display_list!.data:0x19360",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_4_display_list!.data:0x193c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_5_display_list!.data:0x19400",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_6_display_list!.data:0x19480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_7_display_list!.data:0x194c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_8_display_list!.data:0x19520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_19_9_display_list!.data:0x19560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_19_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_1_1_display_list!.data:0xca40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_20_1_display_list!.data:0x19c20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_20_2_display_list!.data:0x19c60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_20_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_20_3_display_list!.data:0x19ce0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_20_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_20_4_display_list!.data:0x19d40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_20_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_20_5_display_list!.data:0x19d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_20_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_20_6_display_list!.data:0x19da0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_20_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_20_7_display_list!.data:0x19dc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_20_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_21_1_display_list!.data:0x1a960",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_21_2_display_list!.data:0x1ab00",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_21_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_10_display_list!.data:0x1bc60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_1_display_list!.data:0x1b960",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_2_display_list!.data:0x1b9c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_3_display_list!.data:0x1ba20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_4_display_list!.data:0x1ba40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_5_display_list!.data:0x1ba80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_6_display_list!.data:0x1bac0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_7_display_list!.data:0x1bb80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_8_display_list!.data:0x1bbe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_22_9_display_list!.data:0x1bc20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_22_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_24_1_display_list!.data:0x1ccc0",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_24_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_24_2_display_list!.data:0x1cec0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_24_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_24_3_display_list!.data:0x1cee0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_24_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_24_4_display_list!.data:0x1cf60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_24_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_24_5_display_list!.data:0x1cfc0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_24_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_10_display_list!.data:0x1e4c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_11_display_list!.data:0x1e540",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_11_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_12_display_list!.data:0x1e580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_12_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_13_display_list!.data:0x1e5c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_13_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_14_display_list!.data:0x1e5e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_14_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_15_display_list!.data:0x1e660",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_15_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_16_display_list!.data:0x1e700",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_16_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_17_display_list!.data:0x1e760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_17_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_18_display_list!.data:0x1e7c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_18_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_1_display_list!.data:0x1e1e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_2_display_list!.data:0x1e220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_3_display_list!.data:0x1e260",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_4_display_list!.data:0x1e2c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_5_display_list!.data:0x1e300",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_6_display_list!.data:0x1e360",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_7_display_list!.data:0x1e3a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_8_display_list!.data:0x1e400",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_25_9_display_list!.data:0x1e480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_25_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_26_1_display_list!.data:0x1eda0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_26_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_26_2_display_list!.data:0x1ee20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_26_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_26_3_display_list!.data:0x1ee60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_26_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_10_display_list!.data:0xde00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_11_display_list!.data:0xde60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_11_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_12_display_list!.data:0xdee0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_12_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_13_display_list!.data:0xdf60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_13_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_14_display_list!.data:0xdfc0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_14_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_1_display_list!.data:0xdaa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_2_display_list!.data:0xdae0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_3_display_list!.data:0xdb40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_4_display_list!.data:0xdba0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_5_display_list!.data:0xdc20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_6_display_list!.data:0xdc80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_7_display_list!.data:0xdd00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_8_display_list!.data:0xdd40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_2_9_display_list!.data:0xdda0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_2_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_30_1_display_list!.data:0x20000",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_30_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_30_2_display_list!.data:0x20020",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_30_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_30_3_display_list!.data:0x200c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_30_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_30_4_display_list!.data:0x20100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_30_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_30_5_display_list!.data:0x20140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_30_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_31_1_display_list!.data:0x207a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_31_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_31_2_display_list!.data:0x207c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_31_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_31_3_display_list!.data:0x20800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_31_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_31_4_display_list!.data:0x20840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_31_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_31_5_display_list!.data:0x20880",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_31_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_31_6_display_list!.data:0x208c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_31_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_31_7_display_list!.data:0x20940",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_31_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_1_display_list!.data:0x21000",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_2_display_list!.data:0x21020",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_3_display_list!.data:0x21060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_4_display_list!.data:0x210a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_5_display_list!.data:0x21120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_6_display_list!.data:0x21140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_7_display_list!.data:0x21180",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_32_8_display_list!.data:0x211c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_32_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_33_1_display_list!.data:0x216a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_33_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_33_2_display_list!.data:0x21700",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_33_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_33_3_display_list!.data:0x21760",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_33_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_35_1_display_list!.data:0x221c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_35_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_35_2_display_list!.data:0x221e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_35_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_35_3_display_list!.data:0x22280",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_35_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_35_4_display_list!.data:0x222c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_35_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_35_5_display_list!.data:0x22300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_35_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_36_1_display_list!.data:0x22800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_36_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_36_2_display_list!.data:0x22840",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_36_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_38_1_display_list!.data:0x235e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_38_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_38_2_display_list!.data:0x236a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_38_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_38_3_display_list!.data:0x236e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_38_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_38_4_display_list!.data:0x23720",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_38_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_39_1_display_list!.data:0x24a80",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_39_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_39_2_display_list!.data:0x24c80",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_39_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_10_display_list!.data:0xeec0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_11_display_list!.data:0xef00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_11_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_1_display_list!.data:0xeb40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_2_display_list!.data:0xeb80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_3_display_list!.data:0xec00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_4_display_list!.data:0xec40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_5_display_list!.data:0xeca0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_6_display_list!.data:0xed20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_7_display_list!.data:0xed60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_8_display_list!.data:0xee00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_3_9_display_list!.data:0xee40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_3_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_41_1_display_list!.data:0x26ca0",
+      "format": "asset:Uint8:928",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_41_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_41_2_display_list!.data:0x27040",
+      "format": "asset:Uint8:1152",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_41_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_42_1_display_list!.data:0x278c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_42_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_42_2_display_list!.data:0x27900",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_42_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_42_3_display_list!.data:0x27940",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_42_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_42_4_display_list!.data:0x27960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_42_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_42_5_display_list!.data:0x279a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_42_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_42_6_display_list!.data:0x279c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_42_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_43_1_display_list!.data:0x284a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_43_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_43_2_display_list!.data:0x28500",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_43_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_44_1_display_list!.data:0x28aa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_44_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_44_2_display_list!.data:0x28ac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_44_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_44_3_display_list!.data:0x28b00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_44_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_44_4_display_list!.data:0x28b40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_44_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_44_5_display_list!.data:0x28b80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_44_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_44_6_display_list!.data:0x28ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_44_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_45_1_display_list!.data:0x290c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_45_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_45_2_display_list!.data:0x29140",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_45_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_10_display_list!.data:0x2aaa0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_1_display_list!.data:0x2a440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_2_display_list!.data:0x2a480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_3_display_list!.data:0x2a4c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_4_display_list!.data:0x2a5c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_5_display_list!.data:0x2a640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_6_display_list!.data:0x2a680",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_7_display_list!.data:0x2a800",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_8_display_list!.data:0x2aa60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_46_9_display_list!.data:0x2aa80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_46_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_48_1_display_list!.data:0x2b5a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_48_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_48_2_display_list!.data:0x2b5c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_48_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_48_3_display_list!.data:0x2b600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_48_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_48_4_display_list!.data:0x2b640",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_48_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_48_5_display_list!.data:0x2b6c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_48_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_48_6_display_list!.data:0x2b740",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_48_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_48_7_display_list!.data:0x2b780",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_48_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_49_1_display_list!.data:0x2bd00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_49_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_49_2_display_list!.data:0x2bd40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_49_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_49_3_display_list!.data:0x2bd80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_49_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_49_4_display_list!.data:0x2bdc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_49_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_49_5_display_list!.data:0x2bde0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_49_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_49_6_display_list!.data:0x2be20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_49_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_49_7_display_list!.data:0x2be60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_49_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_4_1_display_list!.data:0xf440",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_50_1_display_list!.data:0x2c380",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_50_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_50_2_display_list!.data:0x2c3a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_50_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_50_3_display_list!.data:0x2c3e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_50_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_50_4_display_list!.data:0x2c420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_50_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_50_5_display_list!.data:0x2c460",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_50_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_50_6_display_list!.data:0x2c480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_50_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_51_1_display_list!.data:0x2c880",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_51_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_51_2_display_list!.data:0x2c8a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_51_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_51_3_display_list!.data:0x2c8c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_51_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_51_4_display_list!.data:0x2c8e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_51_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_51_5_display_list!.data:0x2c920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_51_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_51_6_display_list!.data:0x2c960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_51_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_53_1_display_list!.data:0x2d260",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_53_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_53_2_display_list!.data:0x2d300",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_53_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_53_3_display_list!.data:0x2d360",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_53_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_54_1_display_list!.data:0x2d7c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_54_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_54_2_display_list!.data:0x2d800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_54_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_54_3_display_list!.data:0x2d840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_54_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_54_4_display_list!.data:0x2d880",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_54_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_55_1_display_list!.data:0x2dc40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_55_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_55_2_display_list!.data:0x2dc80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_55_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_55_3_display_list!.data:0x2dce0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_55_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_55_4_display_list!.data:0x2dd00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_55_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_6_1_display_list!.data:0xfd40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_7_1_display_list!.data:0x104c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_7_2_display_list!.data:0x104e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_7_3_display_list!.data:0x10520",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_7_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_7_4_display_list!.data:0x105a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_7_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_7_5_display_list!.data:0x105e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_7_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_7_6_display_list!.data:0x10660",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_7_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_7_7_display_list!.data:0x106e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_7_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_8_1_display_list!.data:0x10de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_8_2_display_list!.data:0x10e20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_8_3_display_list!.data:0x10e60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_8_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_8_4_display_list!.data:0x10ec0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_8_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_8_5_display_list!.data:0x10f20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_8_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_8_6_display_list!.data:0x10f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_8_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_10_display_list!.data:0x117e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_10_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_1_display_list!.data:0x11600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_2_display_list!.data:0x11640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_3_display_list!.data:0x11680",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_3_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_4_display_list!.data:0x116a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_4_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_5_display_list!.data:0x116e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_5_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_6_display_list!.data:0x11720",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_6_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_7_display_list!.data:0x11780",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_7_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_8_display_list!.data:0x117a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_8_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_meshes_9_9_display_list!.data:0x117c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_meshes_9_9_display_list"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_10_vertex_arrays_2_components!.data:0x119cc",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_10_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_18_vertex_arrays_2_components!.data:0x17f94",
+      "format": "asset:Uint32:106",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_18_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_1_vertex_arrays_2_components!.data:0xc7ec",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_23_vertex_arrays_2_components!.data:0x1be6c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_23_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_24_vertex_arrays_2_components!.data:0x1c5f0",
+      "format": "asset:Uint32:123",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_24_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_26_vertex_arrays_2_components!.data:0x1eb40",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_26_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_32_vertex_arrays_2_components!.data:0x20cf0",
+      "format": "asset:Uint32:51",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_32_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_48_vertex_arrays_2_components!.data:0x2b25c",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_48_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_49_vertex_arrays_2_components!.data:0x2ba68",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_49_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_50_vertex_arrays_2_components!.data:0x2c110",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_50_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_51_vertex_arrays_2_components!.data:0x2c69c",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_51_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_model_6_vertex_arrays_2_components!.data:0xfadc",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_model_6_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_2_components!.data:0x12204",
+      "format": "asset:Uint32:138",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_2_components!.data:0x1393c",
+      "format": "asset:Uint32:204",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_2_components!.data:0x14bc4",
+      "format": "asset:Uint32:102",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_2_components!.data:0x1572c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_2_components!.data:0x15b50",
+      "format": "asset:Uint32:51",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_2_components!.data:0x16408",
+      "format": "asset:Uint32:61",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_2_components!.data:0x17054",
+      "format": "asset:Uint32:110",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_2_components!.data:0x18dac",
+      "format": "asset:Uint32:76",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_2_components!.data:0x19940",
+      "format": "asset:Uint32:47",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_2_components!.data:0x1a3b0",
+      "format": "asset:Uint32:107",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_2_components!.data:0x1b3b0",
+      "format": "asset:Uint32:143",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_2_components!.data:0x1d900",
+      "format": "asset:Uint32:159",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_2_components!.data:0x1f030",
+      "format": "asset:Uint32:19",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_2_components!.data:0x1f468",
+      "format": "asset:Uint32:29",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_2_components!.data:0x1f87c",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_2_components!.data:0xd230",
+      "format": "asset:Uint32:139",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_2_components!.data:0x1fd2c",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_2_components!.data:0x20448",
+      "format": "asset:Uint32:45",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_2_components!.data:0x21480",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_2_components!.data:0x219ac",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_2_components!.data:0x21ed0",
+      "format": "asset:Uint32:51",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_2_components!.data:0x225c0",
+      "format": "asset:Uint32:39",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_2_components!.data:0x22af4",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_2_components!.data:0x23194",
+      "format": "asset:Uint32:86",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_2_components!.data:0x24270",
+      "format": "asset:Uint32:207",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_2_components!.data:0xe5d8",
+      "format": "asset:Uint32:85",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_2_components!.data:0x25128",
+      "format": "asset:Uint32:33",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_2_components!.data:0x261f8",
+      "format": "asset:Uint32:297",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_2_components!.data:0x276a4",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_2_components!.data:0x28020",
+      "format": "asset:Uint32:115",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_2_components!.data:0x28898",
+      "format": "asset:Uint32:29",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_2_components!.data:0x28ea0",
+      "format": "asset:Uint32:43",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_2_components!.data:0x29a58",
+      "format": "asset:Uint32:173",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_2_components!.data:0x2ad94",
+      "format": "asset:Uint32:18",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_2_components!.data:0xf1dc",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_2_components!.data:0x2cb4c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_2_components!.data:0x2d000",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_2_components!.data:0x2d5b8",
+      "format": "asset:Uint32:33",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_2_components!.data:0x2da64",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_2_components!.data:0xf6e4",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_2_components!.data:0x10104",
+      "format": "asset:Uint32:50",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_2_components!.data:0x10a9c",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_2_components!.data:0x112bc",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_11!.data:0x2108",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_11"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_12!.data:0x2818",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_12"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_17!.data:0x3830",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_17"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_18!.data:0x3c28",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_18"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_19!.data:0x458c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_19"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_2!.data:0x550",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_26!.data:0x5480",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_26"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_3!.data:0xc54",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_3"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_30!.data:0x6504",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_30"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_33!.data:0x6d24",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_33"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_38!.data:0x7c5c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_38"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_42!.data:0x8a98",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_42"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_44!.data:0x9674",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_44"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_45!.data:0x9d24",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_45"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_46!.data:0xaa04",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_46"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_53!.data:0xb904",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_53"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_materials_54!.data:0xbe00",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_scenery_materials_54"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_19_meshes_1_indices!.data:0x45a0",
+      "format": "asset:Sint16:118",
+      "name": "ASSET_pumpkin_hill_scenery_model_19_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_model_30_meshes_1_indices!.data:0x6518",
+      "format": "asset:Sint16:122",
+      "name": "ASSET_pumpkin_hill_scenery_model_30_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_11_model_meshes_1_indices!.data:0x211c",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_pumpkin_hill_scenery_object_11_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_12_model_meshes_1_indices!.data:0x282c",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_pumpkin_hill_scenery_object_12_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_17_model_meshes_1_indices!.data:0x3844",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_pumpkin_hill_scenery_object_17_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_18_model_meshes_1_indices!.data:0x3c3c",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_pumpkin_hill_scenery_object_18_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_26_model_meshes_1_indices!.data:0x5494",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_pumpkin_hill_scenery_object_26_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_2_model_meshes_1_indices!.data:0x564",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_pumpkin_hill_scenery_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_33_model_meshes_1_indices!.data:0x6d38",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_pumpkin_hill_scenery_object_33_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_38_model_meshes_1_indices!.data:0x7c70",
+      "format": "asset:Sint16:148",
+      "name": "ASSET_pumpkin_hill_scenery_object_38_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_3_model_meshes_1_indices!.data:0xc68",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_pumpkin_hill_scenery_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_42_model_meshes_1_indices!.data:0x8aac",
+      "format": "asset:Sint16:228",
+      "name": "ASSET_pumpkin_hill_scenery_object_42_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_44_model_meshes_1_indices!.data:0x9688",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_pumpkin_hill_scenery_object_44_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_45_model_meshes_1_indices!.data:0x9d38",
+      "format": "asset:Sint16:330",
+      "name": "ASSET_pumpkin_hill_scenery_object_45_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_46_model_meshes_1_indices!.data:0xaa18",
+      "format": "asset:Sint16:122",
+      "name": "ASSET_pumpkin_hill_scenery_object_46_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_53_model_meshes_1_indices!.data:0xb918",
+      "format": "asset:Sint16:148",
+      "name": "ASSET_pumpkin_hill_scenery_object_53_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_object_54_model_meshes_1_indices!.data:0xbe14",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_pumpkin_hill_scenery_object_54_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_1!.data:0x340",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pumpkin_hill_scenery_points_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_10!.data:0x1ef8",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pumpkin_hill_scenery_points_10"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_100!.data:0x2923c",
+      "format": "asset:NJS_POINT3:173",
+      "name": "ASSET_pumpkin_hill_scenery_points_100"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_101!.data:0x2acbc",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_pumpkin_hill_scenery_points_101"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_102!.data:0x2afec",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_pumpkin_hill_scenery_points_102"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_103!.data:0x2b8ac",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_pumpkin_hill_scenery_points_103"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_104!.data:0x2bf6c",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_pumpkin_hill_scenery_points_104"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_105!.data:0x2c57c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_pumpkin_hill_scenery_points_105"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_106!.data:0x2ca5c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_pumpkin_hill_scenery_points_106"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_107!.data:0x2ce8c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_pumpkin_hill_scenery_points_107"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_108!.data:0x2d42c",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_pumpkin_hill_scenery_points_108"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_109!.data:0x2d95c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_pumpkin_hill_scenery_points_109"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_11!.data:0x226c",
+      "format": "asset:NJS_POINT3:113",
+      "name": "ASSET_pumpkin_hill_scenery_points_11"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_12!.data:0x2960",
+      "format": "asset:NJS_POINT3:87",
+      "name": "ASSET_pumpkin_hill_scenery_points_12"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_13!.data:0x2ec0",
+      "format": "asset:NJS_POINT3:50",
+      "name": "ASSET_pumpkin_hill_scenery_points_13"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_14!.data:0x3264",
+      "format": "asset:NJS_POINT3:45",
+      "name": "ASSET_pumpkin_hill_scenery_points_14"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_17!.data:0x3970",
+      "format": "asset:NJS_POINT3:50",
+      "name": "ASSET_pumpkin_hill_scenery_points_17"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_18!.data:0x3ed8",
+      "format": "asset:NJS_POINT3:135",
+      "name": "ASSET_pumpkin_hill_scenery_points_18"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_19!.data:0x46a4",
+      "format": "asset:NJS_POINT3:46",
+      "name": "ASSET_pumpkin_hill_scenery_points_19"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_2!.data:0x774",
+      "format": "asset:NJS_POINT3:96",
+      "name": "ASSET_pumpkin_hill_scenery_points_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_20!.data:0x49e8",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_pumpkin_hill_scenery_points_20"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_24!.data:0x5028",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_pumpkin_hill_scenery_points_24"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_25!.data:0x52b8",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_pumpkin_hill_scenery_points_25"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_26!.data:0x5698",
+      "format": "asset:NJS_POINT3:125",
+      "name": "ASSET_pumpkin_hill_scenery_points_26"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_27!.data:0x5d90",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_pumpkin_hill_scenery_points_27"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_28!.data:0x6020",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pumpkin_hill_scenery_points_28"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_29!.data:0x62f4",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pumpkin_hill_scenery_points_29"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_3!.data:0xddc",
+      "format": "asset:NJS_POINT3:70",
+      "name": "ASSET_pumpkin_hill_scenery_points_3"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_30!.data:0x6624",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_pumpkin_hill_scenery_points_30"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_31!.data:0x6988",
+      "format": "asset:NJS_POINT3:27",
+      "name": "ASSET_pumpkin_hill_scenery_points_31"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_32!.data:0x6bbc",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_pumpkin_hill_scenery_points_32"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_33!.data:0x6e60",
+      "format": "asset:NJS_POINT3:114",
+      "name": "ASSET_pumpkin_hill_scenery_points_33"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_35!.data:0x7640",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_pumpkin_hill_scenery_points_35"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_36!.data:0x796c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_pumpkin_hill_scenery_points_36"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_38!.data:0x7db0",
+      "format": "asset:NJS_POINT3:116",
+      "name": "ASSET_pumpkin_hill_scenery_points_38"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_41!.data:0x8768",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_pumpkin_hill_scenery_points_41"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_42!.data:0x8c8c",
+      "format": "asset:NJS_POINT3:155",
+      "name": "ASSET_pumpkin_hill_scenery_points_42"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_43!.data:0x94c4",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_pumpkin_hill_scenery_points_43"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_44!.data:0x97e4",
+      "format": "asset:NJS_POINT3:104",
+      "name": "ASSET_pumpkin_hill_scenery_points_44"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_45!.data:0x9fe4",
+      "format": "asset:NJS_POINT3:208",
+      "name": "ASSET_pumpkin_hill_scenery_points_45"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_46!.data:0xab24",
+      "format": "asset:NJS_POINT3:72",
+      "name": "ASSET_pumpkin_hill_scenery_points_46"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_47!.data:0xaf7c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_pumpkin_hill_scenery_points_47"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_5!.data:0x13d8",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_pumpkin_hill_scenery_points_5"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_52!.data:0xb760",
+      "format": "asset:NJS_POINT3:27",
+      "name": "ASSET_pumpkin_hill_scenery_points_52"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_53!.data:0xba58",
+      "format": "asset:NJS_POINT3:70",
+      "name": "ASSET_pumpkin_hill_scenery_points_53"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_54!.data:0xbfa0",
+      "format": "asset:NJS_POINT3:133",
+      "name": "ASSET_pumpkin_hill_scenery_points_54"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_55!.data:0xc63c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pumpkin_hill_scenery_points_55"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_56!.data:0xcbac",
+      "format": "asset:NJS_POINT3:139",
+      "name": "ASSET_pumpkin_hill_scenery_points_56"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_57!.data:0xe1dc",
+      "format": "asset:NJS_POINT3:85",
+      "name": "ASSET_pumpkin_hill_scenery_points_57"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_58!.data:0xf02c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pumpkin_hill_scenery_points_58"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_59!.data:0xf5ac",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_pumpkin_hill_scenery_points_59"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_6!.data:0x15ec",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_pumpkin_hill_scenery_points_6"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_60!.data:0xf92c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_pumpkin_hill_scenery_points_60"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_61!.data:0xfeac",
+      "format": "asset:NJS_POINT3:50",
+      "name": "ASSET_pumpkin_hill_scenery_points_61"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_62!.data:0x1082c",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_pumpkin_hill_scenery_points_62"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_63!.data:0x1107c",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_pumpkin_hill_scenery_points_63"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_64!.data:0x1193c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_pumpkin_hill_scenery_points_64"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_65!.data:0x11b8c",
+      "format": "asset:NJS_POINT3:138",
+      "name": "ASSET_pumpkin_hill_scenery_points_65"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_66!.data:0x12fac",
+      "format": "asset:NJS_POINT3:204",
+      "name": "ASSET_pumpkin_hill_scenery_points_66"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_67!.data:0x146fc",
+      "format": "asset:NJS_POINT3:102",
+      "name": "ASSET_pumpkin_hill_scenery_points_67"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_68!.data:0x1569c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_pumpkin_hill_scenery_points_68"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_69!.data:0x158ec",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_pumpkin_hill_scenery_points_69"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_70!.data:0x1612c",
+      "format": "asset:NJS_POINT3:61",
+      "name": "ASSET_pumpkin_hill_scenery_points_70"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_71!.data:0x16b2c",
+      "format": "asset:NJS_POINT3:110",
+      "name": "ASSET_pumpkin_hill_scenery_points_71"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_72!.data:0x17a9c",
+      "format": "asset:NJS_POINT3:106",
+      "name": "ASSET_pumpkin_hill_scenery_points_72"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_73!.data:0x18a1c",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_pumpkin_hill_scenery_points_73"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_74!.data:0x1970c",
+      "format": "asset:NJS_POINT3:47",
+      "name": "ASSET_pumpkin_hill_scenery_points_74"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_75!.data:0x19eac",
+      "format": "asset:NJS_POINT3:107",
+      "name": "ASSET_pumpkin_hill_scenery_points_75"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_76!.data:0x1acfc",
+      "format": "asset:NJS_POINT3:143",
+      "name": "ASSET_pumpkin_hill_scenery_points_76"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_77!.data:0x1bddc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_pumpkin_hill_scenery_points_77"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_78!.data:0x1c02c",
+      "format": "asset:NJS_POINT3:123",
+      "name": "ASSET_pumpkin_hill_scenery_points_78"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_79!.data:0x1d18c",
+      "format": "asset:NJS_POINT3:159",
+      "name": "ASSET_pumpkin_hill_scenery_points_79"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_8!.data:0x1a40",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_pumpkin_hill_scenery_points_8"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_80!.data:0x1e99c",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_pumpkin_hill_scenery_points_80"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_81!.data:0x1ef4c",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_pumpkin_hill_scenery_points_81"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_82!.data:0x1f30c",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_pumpkin_hill_scenery_points_82"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_83!.data:0x1f75c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_pumpkin_hill_scenery_points_83"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_84!.data:0x1faec",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_pumpkin_hill_scenery_points_84"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_85!.data:0x2022c",
+      "format": "asset:NJS_POINT3:45",
+      "name": "ASSET_pumpkin_hill_scenery_points_85"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_86!.data:0x20a8c",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_pumpkin_hill_scenery_points_86"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_87!.data:0x212dc",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_pumpkin_hill_scenery_points_87"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_88!.data:0x2182c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_pumpkin_hill_scenery_points_88"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_89!.data:0x21c6c",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_pumpkin_hill_scenery_points_89"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_9!.data:0x1cb0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_pumpkin_hill_scenery_points_9"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_90!.data:0x223ec",
+      "format": "asset:NJS_POINT3:39",
+      "name": "ASSET_pumpkin_hill_scenery_points_90"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_91!.data:0x229bc",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_pumpkin_hill_scenery_points_91"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_92!.data:0x22d8c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_pumpkin_hill_scenery_points_92"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_93!.data:0x238bc",
+      "format": "asset:NJS_POINT3:207",
+      "name": "ASSET_pumpkin_hill_scenery_points_93"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_94!.data:0x24f9c",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_pumpkin_hill_scenery_points_94"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_95!.data:0x2540c",
+      "format": "asset:NJS_POINT3:297",
+      "name": "ASSET_pumpkin_hill_scenery_points_95"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_96!.data:0x2753c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_pumpkin_hill_scenery_points_96"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_97!.data:0x27abc",
+      "format": "asset:NJS_POINT3:115",
+      "name": "ASSET_pumpkin_hill_scenery_points_97"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_98!.data:0x2873c",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_pumpkin_hill_scenery_points_98"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_points_99!.data:0x28c9c",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_pumpkin_hill_scenery_points_99"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_1!.data:0xc87c",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_pumpkin_hill_scenery_textures_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_10!.data:0x119fc",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_pumpkin_hill_scenery_textures_10"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_11!.data:0x1242c",
+      "format": "asset:NJS_TEX:277",
+      "name": "ASSET_pumpkin_hill_scenery_textures_11"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_12!.data:0x13c6c",
+      "format": "asset:NJS_TEX:250",
+      "name": "ASSET_pumpkin_hill_scenery_textures_12"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_13!.data:0x14d5c",
+      "format": "asset:NJS_TEX:209",
+      "name": "ASSET_pumpkin_hill_scenery_textures_13"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_14!.data:0x1575c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_pumpkin_hill_scenery_textures_14"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_15!.data:0x15c1c",
+      "format": "asset:NJS_TEX:100",
+      "name": "ASSET_pumpkin_hill_scenery_textures_15"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_16!.data:0x164fc",
+      "format": "asset:NJS_TEX:138",
+      "name": "ASSET_pumpkin_hill_scenery_textures_16"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_17!.data:0x1720c",
+      "format": "asset:NJS_TEX:232",
+      "name": "ASSET_pumpkin_hill_scenery_textures_17"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_18!.data:0x1813c",
+      "format": "asset:NJS_TEX:236",
+      "name": "ASSET_pumpkin_hill_scenery_textures_18"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_19!.data:0x18edc",
+      "format": "asset:NJS_TEX:178",
+      "name": "ASSET_pumpkin_hill_scenery_textures_19"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_2!.data:0xd45c",
+      "format": "asset:NJS_TEX:332",
+      "name": "ASSET_pumpkin_hill_scenery_textures_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_20!.data:0x199fc",
+      "format": "asset:NJS_TEX:88",
+      "name": "ASSET_pumpkin_hill_scenery_textures_20"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_21!.data:0x1a55c",
+      "format": "asset:NJS_TEX:212",
+      "name": "ASSET_pumpkin_hill_scenery_textures_21"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_22!.data:0x1b5ec",
+      "format": "asset:NJS_TEX:170",
+      "name": "ASSET_pumpkin_hill_scenery_textures_22"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_23!.data:0x1be9c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_pumpkin_hill_scenery_textures_23"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_24!.data:0x1c7dc",
+      "format": "asset:NJS_TEX:262",
+      "name": "ASSET_pumpkin_hill_scenery_textures_24"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_25!.data:0x1db7c",
+      "format": "asset:NJS_TEX:336",
+      "name": "ASSET_pumpkin_hill_scenery_textures_25"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_26!.data:0x1ebcc",
+      "format": "asset:NJS_TEX:73",
+      "name": "ASSET_pumpkin_hill_scenery_textures_26"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_27!.data:0x1f07c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_pumpkin_hill_scenery_textures_27"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_28!.data:0x1f4dc",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_pumpkin_hill_scenery_textures_28"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_29!.data:0x1f8dc",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_pumpkin_hill_scenery_textures_29"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_3!.data:0xe72c",
+      "format": "asset:NJS_TEX:205",
+      "name": "ASSET_pumpkin_hill_scenery_textures_3"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_30!.data:0x1fdec",
+      "format": "asset:NJS_TEX:85",
+      "name": "ASSET_pumpkin_hill_scenery_textures_30"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_31!.data:0x204fc",
+      "format": "asset:NJS_TEX:118",
+      "name": "ASSET_pumpkin_hill_scenery_textures_31"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_32!.data:0x20dbc",
+      "format": "asset:NJS_TEX:88",
+      "name": "ASSET_pumpkin_hill_scenery_textures_32"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_33!.data:0x2150c",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_pumpkin_hill_scenery_textures_33"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_34!.data:0x21a2c",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_pumpkin_hill_scenery_textures_34"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_35!.data:0x21f9c",
+      "format": "asset:NJS_TEX:89",
+      "name": "ASSET_pumpkin_hill_scenery_textures_35"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_36!.data:0x2265c",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_pumpkin_hill_scenery_textures_36"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_37!.data:0x22b5c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_pumpkin_hill_scenery_textures_37"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_38!.data:0x232ec",
+      "format": "asset:NJS_TEX:146",
+      "name": "ASSET_pumpkin_hill_scenery_textures_38"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_39!.data:0x245ac",
+      "format": "asset:NJS_TEX:270",
+      "name": "ASSET_pumpkin_hill_scenery_textures_39"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_4!.data:0xf26c",
+      "format": "asset:NJS_TEX:74",
+      "name": "ASSET_pumpkin_hill_scenery_textures_4"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_40!.data:0x251ac",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_pumpkin_hill_scenery_textures_40"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_41!.data:0x2669c",
+      "format": "asset:NJS_TEX:340",
+      "name": "ASSET_pumpkin_hill_scenery_textures_41"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_42!.data:0x2771c",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_pumpkin_hill_scenery_textures_42"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_43!.data:0x281ec",
+      "format": "asset:NJS_TEX:130",
+      "name": "ASSET_pumpkin_hill_scenery_textures_43"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_44!.data:0x2890c",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_pumpkin_hill_scenery_textures_44"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_45!.data:0x28f4c",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_pumpkin_hill_scenery_textures_45"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_46!.data:0x29d0c",
+      "format": "asset:NJS_TEX:401",
+      "name": "ASSET_pumpkin_hill_scenery_textures_46"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_47!.data:0x2addc",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_pumpkin_hill_scenery_textures_47"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_48!.data:0x2b32c",
+      "format": "asset:NJS_TEX:102",
+      "name": "ASSET_pumpkin_hill_scenery_textures_48"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_49!.data:0x2bafc",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_pumpkin_hill_scenery_textures_49"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_5!.data:0xf74c",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_pumpkin_hill_scenery_textures_5"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_50!.data:0x2c19c",
+      "format": "asset:NJS_TEX:70",
+      "name": "ASSET_pumpkin_hill_scenery_textures_50"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_51!.data:0x2c6fc",
+      "format": "asset:NJS_TEX:51",
+      "name": "ASSET_pumpkin_hill_scenery_textures_51"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_52!.data:0x2cb9c",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_pumpkin_hill_scenery_textures_52"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_53!.data:0x2d07c",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_pumpkin_hill_scenery_textures_53"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_54!.data:0x2d63c",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_pumpkin_hill_scenery_textures_54"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_55!.data:0x2dabc",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_pumpkin_hill_scenery_textures_55"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_6!.data:0xfb6c",
+      "format": "asset:NJS_TEX:74",
+      "name": "ASSET_pumpkin_hill_scenery_textures_6"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_7!.data:0x101cc",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_pumpkin_hill_scenery_textures_7"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_8!.data:0x10b6c",
+      "format": "asset:NJS_TEX:108",
+      "name": "ASSET_pumpkin_hill_scenery_textures_8"
+    },
+    {
+      "symbol": "pumpkin_hill_scenery_textures_9!.data:0x1137c",
+      "format": "asset:NJS_TEX:101",
+      "name": "ASSET_pumpkin_hill_scenery_textures_9"
+    }
+  ]
+}

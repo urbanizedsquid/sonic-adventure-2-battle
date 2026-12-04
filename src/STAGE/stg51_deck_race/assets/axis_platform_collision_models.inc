@@ -1,0 +1,164 @@
+#include "assets/stg51D/axis_platform_collision_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+
+#define GX_PRIMITIVE(command, count) command, ((count) >> 8) & 255, (count) & 255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+
+
+
+
+char short_deck_2p_axis_platform_collision_models_miu128_mh001_name[13] __attribute__((aligned(4))) = "miu128_mh001";
+
+char short_deck_2p_axis_platform_collision_models_miu64_mh005_name[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char short_deck_2p_axis_platform_collision_models_miu64_wb004_name[12] __attribute__((aligned(4))) = "miu64_wb004";
+
+char short_deck_2p_axis_platform_collision_models_pr64_15_name[8] __attribute__((aligned(4))) = "pr64_15";
+
+char short_deck_2p_axis_platform_collision_models_pr64_3_name[7] __attribute__((aligned(4))) = "pr64_3";
+
+char short_deck_2p_axis_platform_collision_models_pr_kage32_name[10] __attribute__((aligned(4))) = "pr_kage32";
+
+NJS_TEXNAME short_deck_2p_axis_platform_collision_models_texture_names[6] = {
+#include "assets/stg51D/short_deck_2p_axis_platform_collision_models_texture_names.inc"
+    { short_deck_2p_axis_platform_collision_models_texture_names_fields_0(short_deck_2p_axis_platform_collision_models_miu128_mh001_name) },
+    { short_deck_2p_axis_platform_collision_models_texture_names_fields_1(short_deck_2p_axis_platform_collision_models_miu64_mh005_name) },
+    { short_deck_2p_axis_platform_collision_models_texture_names_fields_2(short_deck_2p_axis_platform_collision_models_miu64_wb004_name) },
+    { short_deck_2p_axis_platform_collision_models_texture_names_fields_3(short_deck_2p_axis_platform_collision_models_pr64_15_name) },
+    { short_deck_2p_axis_platform_collision_models_texture_names_fields_4(short_deck_2p_axis_platform_collision_models_pr64_3_name) },
+    { short_deck_2p_axis_platform_collision_models_texture_names_fields_5(short_deck_2p_axis_platform_collision_models_pr_kage32_name) },
+};
+
+NJS_TEXLIST short_deck_2p_axis_platform_collision_models_texture_list = {
+#include "assets/stg51D/short_deck_2p_axis_platform_collision_models_texture_list.inc"
+    short_deck_2p_axis_platform_collision_models_texture_list_fields_0(short_deck_2p_axis_platform_collision_models_texture_names)
+};
+
+NJS_POINT3 short_deck_2p_axis_platform_collision_models_01_vertex_arrays_positions[88] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_axis_platform_collision_models_01_vertex_arrays_colors_01[88] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_axis_platform_collision_models_01_vertex_arrays_uvs_02[108] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_axis_platform_collision_models_01_vertex_arrays[4] = {
+#include "assets/stg51D/short/deck_2p_axis_platform_collision_models_01_vertex_arrays.inc"
+    deck_2p_axis_platform_collision_models_01_vertex_arrays_fields_0(short_deck_2p_axis_platform_collision_models_01_vertex_arrays_positions, short_deck_2p_axis_platform_collision_models_01_vertex_arrays_colors_01, short_deck_2p_axis_platform_collision_models_01_vertex_arrays_uvs_02),
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_03
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_04[1] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_04
+};
+
+Uint8 short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_02
+};
+
+Uint8 short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_03[256] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_03
+};
+
+Uint8 short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_04[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_04
+};
+
+GJS_MESHSET short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets[5] = {
+#include "assets/stg51D/short/deck_2p_axis_platform_collision_models_01_opaque_mesh_sets.inc"
+    { deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_fields_0(short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials, short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list) },
+    { deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_fields_1(short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_01, short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_01) },
+    { deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_fields_2(short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_02, short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_02) },
+    { deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_fields_3(short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_03, short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_03) },
+    { deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_fields_4(short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_mesh_materials_04, short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets_display_list_04) },
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p/axis_platform_collision_models_01_transparent_mesh_sets.inc"
+    { axis_platform_collision_models_01_transparent_mesh_sets_fields_0(short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets_mesh_materials, short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL short_deck_2p_axis_platform_collision_models_model_01 = {
+#include "assets/stg51D/short_deck_2p_axis_platform_collision_models_model_01.inc"
+    short_deck_2p_axis_platform_collision_models_model_01_fields_0(short_deck_2p_axis_platform_collision_models_01_vertex_arrays, NULL, short_deck_2p_axis_platform_collision_models_01_opaque_mesh_sets, short_deck_2p_axis_platform_collision_models_01_transparent_mesh_sets)
+};
+
+NJS_MATERIAL short_deck_2p_axis_platform_collision_models_02_materials[1] = {
+ASSET_short_deck_2p_axis_platform_collision_models_02_materials
+};
+
+Sint16 short_deck_2p_axis_platform_collision_models_model_face_indices[20] = {
+ASSET_lbl_51_data_3488
+};
+
+NJS_MESHSET_GC24 short_deck_2p_axis_platform_collision_models_model_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_axis_platform_collision_models_odel_mesh_sets.inc"
+short_deck_2p_axis_platform_collision_models_odel_mesh_sets_fields_0(short_deck_2p_axis_platform_collision_models_model_face_indices)
+};
+
+NJS_POINT3 short_deck_2p_axis_platform_collision_models_02_positions[8] = {
+ASSET_short_deck_2p_axis_platform_collision_models_02_positions
+};
+
+NJS_VECTOR short_deck_2p_axis_platform_collision_models_02_normals[8] = {
+ASSET_short_deck_2p_axis_platform_collision_models_02_normals
+};
+
+NJS_MODEL short_deck_2p_axis_platform_collision_models_model = {
+#include "assets/stg51D/short_deck_2p_axis_platform_collision_models_model.inc"
+    short_deck_2p_axis_platform_collision_models_model_fields_0(short_deck_2p_axis_platform_collision_models_02_positions, short_deck_2p_axis_platform_collision_models_02_normals, (NJS_MESHSET *)&short_deck_2p_axis_platform_collision_models_model_mesh_sets, short_deck_2p_axis_platform_collision_models_02_materials)
+};
+
+NJS_OBJECT short_deck_2p_axis_platform_collision_models_object = {
+#include "assets/stg51D/short_deck_2p_axis_platform_collision_models_object.inc"
+    short_deck_2p_axis_platform_collision_models_object_fields_0(&short_deck_2p_axis_platform_collision_models_model, NULL, NULL)
+};
+
+NJS_TEXLIST *short_deck_2p_axis_platform_collision_models_texture_list_table[2] = { &short_deck_2p_axis_platform_collision_models_texture_list, NULL };

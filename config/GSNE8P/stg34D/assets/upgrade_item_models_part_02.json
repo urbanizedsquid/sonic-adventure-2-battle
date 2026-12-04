@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_upgrade_item_models_uvprogram_one_strip32!.data:0x170050",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_cannons_core_sonic_upgrade_item_models_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "cannons_core_sonic_upgrade_item_chunk_model_01_polygons!.data:0x16eeac",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_lbl_34_data_16EEAC"
+    },
+    {
+      "symbol": "cannons_core_sonic_upgrade_item_models_vertex_commands_01!.data:0x16f3dc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_cannons_core_sonic_upgrade_item_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_upgrade_item_chunk_model_02_polygons!.data:0x16fba4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_34_data_16FBA4"
+    },
+    {
+      "symbol": "cannons_core_sonic_upgrade_item_models_vertex_commands_02!.data:0x16fbd8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cannons_core_sonic_upgrade_item_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_upgrade_item_chunk_model_03_polygons!.data:0x16fc80",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_lbl_34_data_16FC80"
+    },
+    {
+      "symbol": "cannons_core_sonic_upgrade_item_models_vertex_commands_03!.data:0x16fd5c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_cannons_core_sonic_upgrade_item_models_vertex_commands_03"
+    }
+  ]
+}

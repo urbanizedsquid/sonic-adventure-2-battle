@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_spring_head_mesh_bindings_geometry_meshes_1_display_list!.data:0x16280",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_flying_dog_spring_head_mesh_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_spring_head_mesh_bindings_geometry_meshes_2_display_list!.data:0x16340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_flying_dog_spring_head_mesh_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "flying_dog_spring_head_mesh_bindings_geometry_meshes_3_display_list!.data:0x163a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_flying_dog_spring_head_mesh_bindings_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "flying_dog_spring_head_mesh_bindings_geometry_meshes_4_display_list!.data:0x163e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_flying_dog_spring_head_mesh_bindings_geometry_meshes_4_display_list"
+    }
+  ]
+}

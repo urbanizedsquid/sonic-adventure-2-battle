@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_arena_scene_models_chunk_model_1_vertices!.data:0xca5c0",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_egg_golem_eggman_arena_scene_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_arena_scene_models_signed_halfwords!.data:0xca864",
+      "format": "asset:Sint16:106",
+      "name": "ASSET_egg_golem_eggman_arena_scene_models_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_arena_scene_models_chunk_object_model_polygons!.data:0xca984",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_egg_golem_eggman_arena_scene_models_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_arena_scene_models_chunk_object_model_vertices!.data:0xcaab8",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_egg_golem_eggman_arena_scene_models_chunk_object_model_vertices"
+    }
+  ]
+}

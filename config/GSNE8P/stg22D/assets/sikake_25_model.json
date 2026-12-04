@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_sikake_25_model_signed_halfwords!.data:0x102a64",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_crazy_gadget_sikake_25_model_signed_halfwords"
+    },
+    {
+      "symbol": "crazy_gadget_sikake_25_model_vertex_list!.data:0x102e9c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_crazy_gadget_sikake_25_model_vertex_list"
+    }
+  ]
+}

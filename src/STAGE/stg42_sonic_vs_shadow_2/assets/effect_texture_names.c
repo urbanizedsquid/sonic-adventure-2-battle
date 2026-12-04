@@ -1,0 +1,11 @@
+char sonic_vs_shadow_final_effect_texture_names_bombfire_name[] __attribute__((aligned(4))) = "bombfire";
+char sonic_vs_shadow_final_effect_texture_names_itemp_10ring_name[] __attribute__((aligned(4))) = "itemp_10ring";
+char sonic_vs_shadow_final_effect_texture_names_itemp_1up_name[] __attribute__((aligned(4))) = "itemp_1up";
+char sonic_vs_shadow_final_effect_texture_names_itemp_1up2_name[] __attribute__((aligned(4))) = "itemp_1up2";
+char sonic_vs_shadow_final_effect_texture_names_itemp_1up3_name[] __attribute__((aligned(4))) = "itemp_1up3";
+char sonic_vs_shadow_final_effect_texture_names_itemp_1up4_name[] __attribute__((aligned(4))) = "itemp_1up4";
+char sonic_vs_shadow_final_effect_texture_names_itemp_1up5_name[] __attribute__((aligned(4))) = "itemp_1up5";
+char sonic_vs_shadow_final_effect_texture_names_itemp_1up6_name[] __attribute__((aligned(4))) = "itemp_1up6";
+char sonic_vs_shadow_final_effect_texture_names_itemp_20ring_name[] __attribute__((aligned(4))) = "itemp_20ring";
+char sonic_vs_shadow_final_effect_texture_names_itemp_5ring_name[] __attribute__((aligned(4))) = "itemp_5ring";
+char sonic_vs_shadow_final_effect_texture_names_itemp_barrier_name[] __attribute__((aligned(4))) = "itemp_barrier";

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stg47_d_f4_a00_cnk_normal_vertex_list42_records!.data:0x15e60c",
+      "format": "asset:Fields_R_u32_u16_u16_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_hidden_base_stg47_d_f4_a00_cnk_normal_vertex_list42_records"
+    },
+    {
+      "symbol": "hidden_base_gora_model_link_polygon_commands!.data:0x15e3c4",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_23_data_15E3C4"
+    }
+  ]
+}

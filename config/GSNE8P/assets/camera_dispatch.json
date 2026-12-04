@@ -1,0 +1,134 @@
+{
+  "members": [
+    {
+      "symbol": "cameraModeNameSS!.sdata2:0x803b01a4",
+      "format": "asset:Sint8:3",
+      "name": "ASSET_cameraModeNameSS"
+    },
+    {
+      "symbol": "camera_dispatch_ashland_text!.sdata2:0x803b0150",
+      "format": "asset:Sint8:8",
+      "name": "ASSET_camera_dispatch_ashland_text"
+    },
+    {
+      "symbol": "camera_dispatch_carmel_text!.sdata2:0x803b016c",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_carmel_text"
+    },
+    {
+      "symbol": "camera_dispatch_easyset_text!.sdata2:0x803b018c",
+      "format": "asset:Sint8:8",
+      "name": "ASSET_camera_dispatch_easyset_text"
+    },
+    {
+      "symbol": "camera_dispatch_editor2_text!.sdata2:0x803b0138",
+      "format": "asset:Sint8:8",
+      "name": "ASSET_camera_dispatch_editor2_text"
+    },
+    {
+      "symbol": "camera_dispatch_editor_text!.sdata2:0x803b0130",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_editor_text"
+    },
+    {
+      "symbol": "camera_dispatch_fix2_text!.sdata2:0x803b0194",
+      "format": "asset:Sint8:5",
+      "name": "ASSET_camera_dispatch_fix2_text"
+    },
+    {
+      "symbol": "camera_dispatch_fix_text!.sdata2:0x803b0158",
+      "format": "asset:Sint8:4",
+      "name": "ASSET_camera_dispatch_fix_text"
+    },
+    {
+      "symbol": "camera_dispatch_follow_text!.sdata2:0x803b0120",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_follow_text"
+    },
+    {
+      "symbol": "camera_dispatch_half_text!.sdata2:0x803b01a8",
+      "format": "asset:Sint8:5",
+      "name": "ASSET_camera_dispatch_half_text"
+    },
+    {
+      "symbol": "camera_dispatch_init_text!.sdata2:0x803b0184",
+      "format": "asset:Sint8:5",
+      "name": "ASSET_camera_dispatch_init_text"
+    },
+    {
+      "symbol": "camera_dispatch_klamath_text!.sdata2:0x803b0140",
+      "format": "asset:Sint8:8",
+      "name": "ASSET_camera_dispatch_klamath_text"
+    },
+    {
+      "symbol": "camera_dispatch_knukles_text!.sdata2:0x803b0128",
+      "format": "asset:Sint8:8",
+      "name": "ASSET_camera_dispatch_knukles_text"
+    },
+    {
+      "symbol": "camera_dispatch_leave_text!.sdata2:0x803b015c",
+      "format": "asset:Sint8:6",
+      "name": "ASSET_camera_dispatch_leave_text"
+    },
+    {
+      "symbol": "camera_dispatch_motion_text!.sdata2:0x803b0174",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_motion_text"
+    },
+    {
+      "symbol": "camera_dispatch_none_text!.sdata2:0x803b0110",
+      "format": "asset:Sint8:5",
+      "name": "ASSET_camera_dispatch_none_text"
+    },
+    {
+      "symbol": "camera_dispatch_point_text!.sdata2:0x803b0148",
+      "format": "asset:Sint8:6",
+      "name": "ASSET_camera_dispatch_point_text"
+    },
+    {
+      "symbol": "camera_dispatch_pstone2_text!.sdata2:0x803b019c",
+      "format": "asset:Sint8:8",
+      "name": "ASSET_camera_dispatch_pstone2_text"
+    },
+    {
+      "symbol": "camera_dispatch_pstone_text!.sdata2:0x803b017c",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_pstone_text"
+    },
+    {
+      "symbol": "camera_dispatch_space_text!.sdata2:0x803b0164",
+      "format": "asset:Sint8:6",
+      "name": "ASSET_camera_dispatch_space_text"
+    },
+    {
+      "symbol": "camera_dispatch_three1_text!.sdata2:0x803b01b0",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_three1_text"
+    },
+    {
+      "symbol": "camera_dispatch_three2_text!.sdata2:0x803b01b8",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_three2_text"
+    },
+    {
+      "symbol": "camera_dispatch_three3_text!.sdata2:0x803b01c0",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_three3_text"
+    },
+    {
+      "symbol": "camera_dispatch_three4_text!.sdata2:0x803b01c8",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_three4_text"
+    },
+    {
+      "symbol": "camera_dispatch_three5_text!.sdata2:0x803b01d0",
+      "format": "asset:Sint8:7",
+      "name": "ASSET_camera_dispatch_three5_text"
+    },
+    {
+      "symbol": "camera_dispatch_user_text!.sdata2:0x803b0118",
+      "format": "asset:Sint8:5",
+      "name": "ASSET_camera_dispatch_user_text"
+    }
+  ]
+}

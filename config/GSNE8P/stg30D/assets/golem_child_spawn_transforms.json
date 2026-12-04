@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "FinalRushGolemChildAngles!.data:0x157f9c",
+      "format": "asset:Angle:9",
+      "name": "ASSET_FinalRushGolemChildAngles"
+    },
+    {
+      "symbol": "FinalRushGolemChildVectors!.data:0x157f30",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_FinalRushGolemChildVectors"
+    },
+    {
+      "symbol": "golem_child_points!.data:0x157fd4",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_golem_child_points"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWallVulcanFloatValues_01!.rodata:0x1f0",
+      "format": "asset:float:1",
+      "name": "ASSET_CosmicWallVulcanFloatValues_01"
+    },
+    {
+      "symbol": "CosmicWallVulcanFloatValues_02!.rodata:0x1f4",
+      "format": "asset:float:1",
+      "name": "ASSET_CosmicWallVulcanFloatValues_02"
+    },
+    {
+      "symbol": "CosmicWallVulcanFloatValues_03!.rodata:0x1f8",
+      "format": "asset:float:1",
+      "name": "ASSET_CosmicWallVulcanFloatValues_03"
+    },
+    {
+      "symbol": "CosmicWallVulcanFloatValues_04!.rodata:0x1fc",
+      "format": "asset:float:1",
+      "name": "ASSET_CosmicWallVulcanFloatValues_04"
+    }
+  ]
+}

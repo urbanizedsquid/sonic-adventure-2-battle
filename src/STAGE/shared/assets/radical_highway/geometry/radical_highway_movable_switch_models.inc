@@ -1,0 +1,908 @@
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#define shared_movable_switch_models_sikake_01_128_text_2 lost_colony_sikake_01_128_label_8
+#define shared_movable_switch_models_sikake_02_128_text_2 lost_colony_sikake_02_128_label_5
+#define shared_movable_switch_models_sikake_03_64_text_2 lost_colony_sikake_03_64_label_3
+#define shared_movable_switch_models_texture_names_5 lost_colony_movable_switch_models_texture_names_1
+#define shared_movable_switch_models_signed_halfwords_8 lost_colony_movable_switch_models_chunk_object_1_model_polygon_list
+#define shared_movable_switch_models_vertex_commands_1 lost_colony_movable_switch_models_vertex_list_1
+#define shared_movable_switch_models_chunk_model_6 lost_colony_movable_switch_models_chunk_object_1_model
+#define shared_movable_switch_models_chunk_object_4 lost_colony_movable_switch_models_chunk_object_1
+#define shared_movable_switch_models_signed_halfwords_9 lost_colony_movable_switch_models_chunk_object_2_model_polygon_list
+#define shared_movable_switch_models_vertex_commands_2 lost_colony_movable_switch_models_vertex_list_2
+#define shared_movable_switch_models_chunk_model_7 lost_colony_movable_switch_models_chunk_object_2_model
+#define shared_movable_switch_models_chunk_object_5 lost_colony_movable_switch_models_chunk_object_2
+#define shared_movable_switch_models_signed_halfwords_10 lost_colony_movable_switch_models_chunk_object_3_model_polygon_list
+#define shared_movable_switch_models_vertex_commands_3 lost_colony_movable_switch_models_vertex_list_3
+#define shared_movable_switch_models_chunk_model_8 lost_colony_movable_switch_models_chunk_object_3_model
+#define shared_movable_switch_models_chunk_object_6 lost_colony_movable_switch_models_chunk_object_3
+#define shared_movable_switch_models_signed_halfwords_11 lost_colony_movable_switch_models_chunk_model_4_polygon_list
+#define shared_movable_switch_models_vertex_commands_4 lost_colony_movable_switch_models_vertex_list_4
+#define shared_movable_switch_models_chunk_model_9 lost_colony_movable_switch_models_chunk_model_4
+#define shared_movable_switch_models_float_keys_1 lost_colony_movable_switch_models_float_keys_1
+#define shared_movable_switch_models_float_keys_2 lost_colony_movable_switch_models_float_keys_2
+#define shared_movable_switch_models_float_keys_3 lost_colony_movable_switch_models_float_keys_3
+#define shared_movable_switch_models_motion_tracks_3 lost_colony_movable_switch_models_motion_tracks_1
+#define shared_movable_switch_models_texture_names_6 lost_colony_movable_switch_models_texture_names_2
+#define shared_movable_switch_models_signed_halfwords_12 lost_colony_movable_switch_models_signed_halfwords
+#define shared_movable_switch_models_vertex_commands_5 lost_colony_movable_switch_models_vertex_list_5
+#define shared_movable_switch_models_sikake_04_64_text_2 lost_colony_sikake_04_64_label_6
+#define shared_movable_switch_models_sikake_15_64_text_2 lost_colony_sikake_15_64_label_3
+#define shared_movable_switch_models_texture_names_7 lost_colony_movable_switch_models_texture_names_3
+#define shared_movable_switch_models_signed_halfwords_13 lost_colony_movable_switch_models_chunk_model_5_polygon_list
+#define shared_movable_switch_models_vertex_commands_6 lost_colony_movable_switch_models_vertex_list_6
+#define shared_movable_switch_models_chunk_model_10 lost_colony_movable_switch_models_chunk_model_5
+#define shared_movable_switch_models_float_keys_4 lost_colony_movable_switch_models_float_keys_4
+#define shared_movable_switch_models_float_keys_5 lost_colony_movable_switch_models_float_keys_5
+#define shared_movable_switch_models_motion_tracks_4 lost_colony_movable_switch_models_motion_tracks_2
+#define shared_movable_switch_models_texture_names_8 lost_colony_movable_switch_models_texture_names_4
+#define shared_movable_switch_models_points_1 lost_colony_movable_switch_models_points_1
+#define shared_movable_switch_models_vectors_1 lost_colony_movable_switch_models_vectors_1
+#define shared_movable_switch_models_texcoords_1 lost_colony_movable_switch_models_textures_1
+#define shared_movable_switch_models_vertex_arrays_4 lost_colony_movable_switch_models_geometry_object_1_model_vertex_arrays
+#define shared_movable_switch_models_ginja_materials_1 lost_colony_movable_switch_models_geometry_materials_1
+#define shared_movable_switch_models_bytes_6 lost_colony_movable_switch_models_geometry_meshes_1_1_display_list
+#define shared_movable_switch_models_mesh_sets_5 lost_colony_movable_switch_models_geometry_meshes_1
+#define shared_movable_switch_models_ginja_model_4 lost_colony_movable_switch_models_geometry_object_1_model
+#define shared_movable_switch_models_ginja_object_3 lost_colony_movable_switch_models_geometry_object_1
+#define shared_movable_switch_models_points_2 lost_colony_movable_switch_models_points_2
+#define shared_movable_switch_models_vectors_2 lost_colony_movable_switch_models_vectors_2
+#define shared_movable_switch_models_texcoords_2 lost_colony_movable_switch_models_textures_2
+#define shared_movable_switch_models_vertex_arrays_5 lost_colony_movable_switch_models_geometry_object_2_model_vertex_arrays
+#define shared_movable_switch_models_ginja_materials_2 lost_colony_movable_switch_models_geometry_materials_2
+#define shared_movable_switch_models_bytes_7 lost_colony_movable_switch_models_geometry_meshes_2_1_display_list
+#define shared_movable_switch_models_mesh_sets_6 lost_colony_movable_switch_models_geometry_meshes_2
+#define shared_movable_switch_models_ginja_model_5 lost_colony_movable_switch_models_geometry_object_2_model
+#define shared_movable_switch_models_ginja_object_4 lost_colony_movable_switch_models_geometry_object_2
+#define shared_movable_switch_models_points_3 lost_colony_movable_switch_models_points_3
+#define shared_movable_switch_models_vectors_3 lost_colony_movable_switch_models_vectors_3
+#define shared_movable_switch_models_texcoords_3 lost_colony_movable_switch_models_textures_3
+#define shared_movable_switch_models_vertex_arrays_6 lost_colony_movable_switch_models_geometry_model_3_vertex_arrays
+#define shared_movable_switch_models_ginja_materials_3 lost_colony_movable_switch_models_geometry_materials_3
+#define shared_movable_switch_models_ginja_materials_4 lost_colony_movable_switch_models_geometry_materials_4
+#define shared_movable_switch_models_ginja_materials_5 lost_colony_movable_switch_models_geometry_materials_5
+#define shared_movable_switch_models_bytes_8 lost_colony_movable_switch_models_geometry_meshes_3_1_display_list
+#define shared_movable_switch_models_bytes_9 lost_colony_movable_switch_models_geometry_meshes_3_2_display_list
+#define shared_movable_switch_models_bytes_10 lost_colony_movable_switch_models_geometry_meshes_3_3_display_list
+#define shared_movable_switch_models_mesh_sets_7 lost_colony_movable_switch_models_geometry_meshes_3
+#define shared_movable_switch_models_ginja_model_6 lost_colony_movable_switch_models_geometry_model_3
+#define shared_movable_switch_models_ninja_materials lost_colony_movable_switch_models_materials
+#define shared_movable_switch_models_signed_halfwords_14 lost_colony_movable_switch_models_model_meshes_1_indices
+#define shared_movable_switch_models_mesh_sets_8 lost_colony_movable_switch_models_model_meshes
+#define shared_movable_switch_models_points_4 lost_colony_movable_switch_models_points_4
+#define shared_movable_switch_models_vectors_4 lost_colony_movable_switch_models_vectors_4
+#define shared_movable_switch_models_model_2 lost_colony_movable_switch_models_model
+#define shared_movable_switch_models_texture_names_5_fields_0 lost_colony_movable_switch_models_texture_names_1_fields_0
+#define shared_movable_switch_models_texture_names_5_fields_1 lost_colony_movable_switch_models_texture_names_1_fields_1
+#define shared_movable_switch_models_texture_names_5_fields_2 lost_colony_movable_switch_models_texture_names_1_fields_2
+#define ASSET_shared_movable_switch_models_signed_halfwords_8 ASSET_lost_colony_movable_switch_models_chunk_object_1_model_polygon_list
+#define ASSET_shared_movable_switch_models_vertex_commands_1 ASSET_lost_colony_movable_switch_models_vertex_list_1
+#define shared_movable_switch_models_chunk_model_6_fields_0 lost_colony_movable_switch_models_chunk_object_1_model_fields_0
+#define shared_movable_switch_models_chunk_object_4_fields_0 lost_colony_movable_switch_models_chunk_object_1_fields_0
+#define ASSET_shared_movable_switch_models_signed_halfwords_9 ASSET_lost_colony_movable_switch_models_chunk_object_2_model_polygon_list
+#define ASSET_shared_movable_switch_models_vertex_commands_2 ASSET_lost_colony_movable_switch_models_vertex_list_2
+#define shared_movable_switch_models_chunk_model_7_fields_0 lost_colony_movable_switch_models_chunk_object_2_model_fields_0
+#define shared_movable_switch_models_chunk_object_5_fields_0 lost_colony_movable_switch_models_chunk_object_2_fields_0
+#define ASSET_shared_movable_switch_models_signed_halfwords_10 ASSET_lost_colony_movable_switch_models_chunk_object_3_model_polygon_list
+#define ASSET_shared_movable_switch_models_vertex_commands_3 ASSET_lost_colony_movable_switch_models_vertex_list_3
+#define shared_movable_switch_models_chunk_model_8_fields_0 lost_colony_movable_switch_models_chunk_object_3_model_fields_0
+#define shared_movable_switch_models_chunk_object_6_fields_0 lost_colony_movable_switch_models_chunk_object_3_fields_0
+#define ASSET_shared_movable_switch_models_signed_halfwords_11 ASSET_lost_colony_movable_switch_models_chunk_model_4_polygon_list
+#define ASSET_shared_movable_switch_models_vertex_commands_4 ASSET_lost_colony_movable_switch_models_vertex_list_4
+#define shared_movable_switch_models_chunk_model_9_fields_0 lost_colony_movable_switch_models_chunk_model_4_fields_0
+#define ASSET_shared_movable_switch_models_float_keys_1 ASSET_lost_colony_movable_switch_models_float_keys_1
+#define ASSET_shared_movable_switch_models_float_keys_2 ASSET_lost_colony_movable_switch_models_float_keys_2
+#define ASSET_shared_movable_switch_models_float_keys_3 ASSET_lost_colony_movable_switch_models_float_keys_3
+#define shared_movable_switch_models_motion_tracks_3_fields_0 lost_colony_movable_switch_models_motion_tracks_1_fields_0
+#define shared_movable_switch_models_motion_tracks_3_fields_1 lost_colony_movable_switch_models_motion_tracks_1_fields_1
+#define shared_movable_switch_models_motion_tracks_3_fields_2 lost_colony_movable_switch_models_motion_tracks_1_fields_2
+#define shared_movable_switch_models_motion_tracks_3_fields_3 lost_colony_movable_switch_models_motion_tracks_1_fields_3
+#define shared_movable_switch_models_texture_names_6_fields_0 lost_colony_movable_switch_models_texture_names_2_fields_0
+#define ASSET_shared_movable_switch_models_signed_halfwords_12 ASSET_lost_colony_movable_switch_models_signed_halfwords
+#define ASSET_shared_movable_switch_models_vertex_commands_5 ASSET_lost_colony_movable_switch_models_vertex_list_5
+#define shared_movable_switch_models_texture_names_7_fields_0 lost_colony_movable_switch_models_texture_names_3_fields_0
+#define shared_movable_switch_models_texture_names_7_fields_1 lost_colony_movable_switch_models_texture_names_3_fields_1
+#define ASSET_shared_movable_switch_models_signed_halfwords_13 ASSET_lost_colony_movable_switch_models_chunk_model_5_polygon_list
+#define ASSET_shared_movable_switch_models_vertex_commands_6 ASSET_lost_colony_movable_switch_models_vertex_list_6
+#define shared_movable_switch_models_chunk_model_10_fields_0 lost_colony_movable_switch_models_chunk_model_5_fields_0
+#define ASSET_shared_movable_switch_models_float_keys_4 ASSET_lost_colony_movable_switch_models_float_keys_4
+#define ASSET_shared_movable_switch_models_float_keys_5 ASSET_lost_colony_movable_switch_models_float_keys_5
+#define shared_movable_switch_models_motion_tracks_4_fields_0 lost_colony_movable_switch_models_motion_tracks_2_fields_0
+#define shared_movable_switch_models_motion_tracks_4_fields_1 lost_colony_movable_switch_models_motion_tracks_2_fields_1
+#define shared_movable_switch_models_motion_tracks_4_fields_2 lost_colony_movable_switch_models_motion_tracks_2_fields_2
+#define shared_movable_switch_models_motion_tracks_4_fields_3 lost_colony_movable_switch_models_motion_tracks_2_fields_3
+#define shared_movable_switch_models_texture_names_8_fields_0 lost_colony_movable_switch_models_texture_names_4_fields_0
+#define shared_movable_switch_models_texture_names_8_fields_1 lost_colony_movable_switch_models_texture_names_4_fields_1
+#define ASSET_shared_movable_switch_models_points_1 ASSET_lost_colony_movable_switch_models_points_1
+#define ASSET_shared_movable_switch_models_vectors_1 ASSET_lost_colony_movable_switch_models_vectors_1
+#define ASSET_shared_movable_switch_models_texcoords_1 ASSET_lost_colony_movable_switch_models_textures_1
+#define ASSET_shared_movable_switch_models_ginja_materials_1 ASSET_lost_colony_movable_switch_models_geometry_materials_1
+#define ASSET_shared_movable_switch_models_bytes_6 ASSET_lost_colony_movable_switch_models_geometry_meshes_1_1_display_list
+#define shared_movable_switch_models_mesh_sets_5_fields_0 lost_colony_movable_switch_models_geometry_meshes_1_fields_0
+#define shared_movable_switch_models_ginja_model_4_fields_0 lost_colony_movable_switch_models_geometry_object_1_model_fields_0
+#define shared_movable_switch_models_ginja_object_3_fields_0 lost_colony_movable_switch_models_geometry_object_1_fields_0
+#define ASSET_shared_movable_switch_models_points_2 ASSET_lost_colony_movable_switch_models_points_2
+#define ASSET_shared_movable_switch_models_vectors_2 ASSET_lost_colony_movable_switch_models_vectors_2
+#define ASSET_shared_movable_switch_models_texcoords_2 ASSET_lost_colony_movable_switch_models_textures_2
+#define ASSET_shared_movable_switch_models_ginja_materials_2 ASSET_lost_colony_movable_switch_models_geometry_materials_2
+#define ASSET_shared_movable_switch_models_bytes_7 ASSET_lost_colony_movable_switch_models_geometry_meshes_2_1_display_list
+#define shared_movable_switch_models_mesh_sets_6_fields_0 lost_colony_movable_switch_models_geometry_meshes_2_fields_0
+#define shared_movable_switch_models_ginja_model_5_fields_0 lost_colony_movable_switch_models_geometry_object_2_model_fields_0
+#define shared_movable_switch_models_ginja_object_4_fields_0 lost_colony_movable_switch_models_geometry_object_2_fields_0
+#define ASSET_shared_movable_switch_models_points_3 ASSET_lost_colony_movable_switch_models_points_3
+#define ASSET_shared_movable_switch_models_vectors_3 ASSET_lost_colony_movable_switch_models_vectors_3
+#define ASSET_shared_movable_switch_models_texcoords_3 ASSET_lost_colony_movable_switch_models_textures_3
+#define ASSET_shared_movable_switch_models_ginja_materials_3 ASSET_lost_colony_movable_switch_models_geometry_materials_3
+#define ASSET_shared_movable_switch_models_ginja_materials_4 ASSET_lost_colony_movable_switch_models_geometry_materials_4
+#define ASSET_shared_movable_switch_models_ginja_materials_5 ASSET_lost_colony_movable_switch_models_geometry_materials_5
+#define ASSET_shared_movable_switch_models_bytes_8 ASSET_lost_colony_movable_switch_models_geometry_meshes_3_1_display_list
+#define ASSET_shared_movable_switch_models_bytes_9 ASSET_lost_colony_movable_switch_models_geometry_meshes_3_2_display_list
+#define ASSET_shared_movable_switch_models_bytes_10 ASSET_lost_colony_movable_switch_models_geometry_meshes_3_3_display_list
+#define shared_movable_switch_models_mesh_sets_7_fields_0 lost_colony_movable_switch_models_geometry_meshes_3_fields_0
+#define shared_movable_switch_models_mesh_sets_7_fields_1 lost_colony_movable_switch_models_geometry_meshes_3_fields_1
+#define shared_movable_switch_models_mesh_sets_7_fields_2 lost_colony_movable_switch_models_geometry_meshes_3_fields_2
+#define shared_movable_switch_models_ginja_model_6_fields_0 lost_colony_movable_switch_models_geometry_model_3_fields_0
+#define ASSET_shared_movable_switch_models_ninja_materials ASSET_lost_colony_movable_switch_models_materials
+#define ASSET_shared_movable_switch_models_signed_halfwords_14 ASSET_lost_colony_movable_switch_models_model_meshes_1_indices
+#define shared_movable_switch_models_mesh_sets_8_fields_0 lost_colony_movable_switch_models_model_meshes_fields_0
+#define ASSET_shared_movable_switch_models_points_4 ASSET_lost_colony_movable_switch_models_points_4
+#define ASSET_shared_movable_switch_models_vectors_4 ASSET_lost_colony_movable_switch_models_vectors_4
+#define shared_movable_switch_models_model_2_fields_0 lost_colony_movable_switch_models_model_fields_0
+#endif
+
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/movable_switch_models.inc"
+#else
+#include "assets/stg14D/movable_switch_models.inc"
+#endif
+
+#include "OBJECT/chunk_geometry.h"
+#include "sa2b_types.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+#define CNK_COLOR_WORDS(a, r, g, b) (((a) << 8) | (r)), (((g) << 8) | (b))
+#define CNK_VERTEX_UV(index, u, v) (index), (u), (v)
+#define GX_PRIMITIVE(command, count) (command), ((count) >> 8) & 255, (count) & 255
+#define GX_INDEX3(position, normal, uv) (position), (normal), (uv)
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[9];
+    Uint32 end;
+} CnkNormalStream9;
+size_assert(CnkNormalStream9, 0xE4);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[76];
+    Uint32 end;
+} CnkNormalStream76;
+size_assert(CnkNormalStream76, 0x72C);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[17];
+    Uint32 end;
+} CnkNormalStream17;
+size_assert(CnkNormalStream17, 0x1A4);
+
+extern char shared_movable_switch_models_sikake_01_128_text_2[14];
+extern char shared_movable_switch_models_sikake_02_128_text_2[14];
+extern char shared_movable_switch_models_sikake_03_64_text_2[13];
+extern NJS_TEXNAME shared_movable_switch_models_texture_names_5[3];
+extern NJS_TEXLIST switch_movable_texture_list_01;
+extern Sint16 shared_movable_switch_models_signed_halfwords_8[92];
+extern CnkNormalStream9 shared_movable_switch_models_vertex_commands_1;
+extern NJS_CNK_MODEL shared_movable_switch_models_chunk_model_6;
+extern NJS_CNK_OBJECT shared_movable_switch_models_chunk_object_4;
+extern Sint16 shared_movable_switch_models_signed_halfwords_9[92];
+extern CnkNormalStream9 shared_movable_switch_models_vertex_commands_2;
+extern NJS_CNK_MODEL shared_movable_switch_models_chunk_model_7;
+extern NJS_CNK_OBJECT shared_movable_switch_models_chunk_object_5;
+extern Sint16 shared_movable_switch_models_signed_halfwords_10[92];
+extern CnkNormalStream9 shared_movable_switch_models_vertex_commands_3;
+extern NJS_CNK_MODEL shared_movable_switch_models_chunk_model_8;
+extern NJS_CNK_OBJECT shared_movable_switch_models_chunk_object_6;
+extern Sint16 shared_movable_switch_models_signed_halfwords_11[760];
+extern CnkNormalStream76 shared_movable_switch_models_vertex_commands_4;
+extern NJS_CNK_MODEL shared_movable_switch_models_chunk_model_9;
+extern NJS_CNK_OBJECT switch_movable_chunk_object_01;
+extern NJS_MKEY_F shared_movable_switch_models_float_keys_1[8];
+extern NJS_MKEY_F shared_movable_switch_models_float_keys_2[8];
+extern NJS_MKEY_F shared_movable_switch_models_float_keys_3[8];
+extern NJS_MDATA2 shared_movable_switch_models_motion_tracks_3[4];
+extern NJS_MOTION switch_movable_motion_01;
+extern NJS_TEXNAME shared_movable_switch_models_texture_names_6[1];
+extern NJS_TEXLIST switch_movable_texture_list_02;
+extern Sint16 shared_movable_switch_models_signed_halfwords_12[94];
+extern CnkNormalStream9 shared_movable_switch_models_vertex_commands_5;
+extern NJS_CNK_MODEL switch_movable_chunk_model;
+extern char shared_movable_switch_models_sikake_04_64_text_2[13];
+extern char shared_movable_switch_models_sikake_15_64_text_2[13];
+extern NJS_TEXNAME shared_movable_switch_models_texture_names_7[2];
+extern NJS_TEXLIST switch_movable_texture_list_03;
+extern Sint16 shared_movable_switch_models_signed_halfwords_13[170];
+extern CnkNormalStream17 shared_movable_switch_models_vertex_commands_6;
+extern NJS_CNK_MODEL shared_movable_switch_models_chunk_model_10;
+extern NJS_CNK_OBJECT switch_movable_chunk_object_02;
+extern NJS_MKEY_F shared_movable_switch_models_float_keys_4[2];
+extern NJS_MKEY_F shared_movable_switch_models_float_keys_5[2];
+extern NJS_MDATA2 shared_movable_switch_models_motion_tracks_4[4];
+extern NJS_MOTION switch_movable_motion_02;
+extern NJS_TEXNAME shared_movable_switch_models_texture_names_8[2];
+extern NJS_TEXLIST switch_movable_texture_list_04;
+extern NJS_POINT3 shared_movable_switch_models_points_1[6];
+extern NJS_VECTOR shared_movable_switch_models_vectors_1[6];
+extern NJS_TEX shared_movable_switch_models_texcoords_1[8];
+extern GJS_ARRAY shared_movable_switch_models_vertex_arrays_4[4];
+extern GJS_MATERIAL shared_movable_switch_models_ginja_materials_1[10];
+extern Uint8 shared_movable_switch_models_bytes_6[64];
+extern GJS_MESHSET shared_movable_switch_models_mesh_sets_5[1];
+extern GJS_MODEL shared_movable_switch_models_ginja_model_4;
+extern GJS_OBJECT shared_movable_switch_models_ginja_object_3;
+extern NJS_POINT3 shared_movable_switch_models_points_2[6];
+extern NJS_VECTOR shared_movable_switch_models_vectors_2[6];
+extern NJS_TEX shared_movable_switch_models_texcoords_2[8];
+extern GJS_ARRAY shared_movable_switch_models_vertex_arrays_5[4];
+extern GJS_MATERIAL shared_movable_switch_models_ginja_materials_2[10];
+extern Uint8 shared_movable_switch_models_bytes_7[64];
+extern GJS_MESHSET shared_movable_switch_models_mesh_sets_6[1];
+extern GJS_MODEL shared_movable_switch_models_ginja_model_5;
+extern GJS_OBJECT shared_movable_switch_models_ginja_object_4;
+extern NJS_POINT3 shared_movable_switch_models_points_3[60];
+extern NJS_VECTOR shared_movable_switch_models_vectors_3[60];
+extern NJS_TEX shared_movable_switch_models_texcoords_3[163];
+extern GJS_ARRAY shared_movable_switch_models_vertex_arrays_6[4];
+extern GJS_MATERIAL shared_movable_switch_models_ginja_materials_3[10];
+extern GJS_MATERIAL shared_movable_switch_models_ginja_materials_4[1];
+extern GJS_MATERIAL shared_movable_switch_models_ginja_materials_5[1];
+extern Uint8 shared_movable_switch_models_bytes_8[96];
+extern Uint8 shared_movable_switch_models_bytes_9[256];
+extern Uint8 shared_movable_switch_models_bytes_10[416];
+extern GJS_MESHSET shared_movable_switch_models_mesh_sets_7[3];
+extern GJS_MODEL shared_movable_switch_models_ginja_model_6;
+extern GJS_OBJECT switch_movable_object_01;
+extern NJS_MATERIAL shared_movable_switch_models_ninja_materials[1];
+extern Sint16 shared_movable_switch_models_signed_halfwords_14[64];
+extern NJS_MESHSET_GC24 shared_movable_switch_models_mesh_sets_8[1];
+extern NJS_POINT3 shared_movable_switch_models_points_4[18];
+extern NJS_VECTOR shared_movable_switch_models_vectors_4[18];
+extern NJS_MODEL shared_movable_switch_models_model_2;
+extern NJS_OBJECT switch_movable_object_02;
+
+/* string. */
+char shared_movable_switch_models_sikake_01_128_text_2[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+/* string. */
+char shared_movable_switch_models_sikake_02_128_text_2[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+/* string. */
+char shared_movable_switch_models_sikake_03_64_text_2[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+/* texture_names. */
+NJS_TEXNAME shared_movable_switch_models_texture_names_5[3] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_texture_names_1.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_texture_names_5.inc"
+#endif
+    { shared_movable_switch_models_texture_names_5_fields_0(shared_movable_switch_models_sikake_01_128_text_2) },
+    { shared_movable_switch_models_texture_names_5_fields_1(shared_movable_switch_models_sikake_02_128_text_2) },
+    { shared_movable_switch_models_texture_names_5_fields_2(shared_movable_switch_models_sikake_03_64_text_2) },
+};
+
+/* texture_list. */
+NJS_TEXLIST switch_movable_texture_list_01 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_texture_list_01.inc"
+#else
+#include "assets/stg14D/switch_movable_texture_list_01.inc"
+#endif
+    switch_movable_texture_list_01_fields_0(shared_movable_switch_models_texture_names_5)
+};
+
+/* chunk_polygons. */
+Sint16 shared_movable_switch_models_signed_halfwords_8[92] = {
+ASSET_shared_movable_switch_models_signed_halfwords_8
+};
+
+/* chunk_vertices. */
+CnkNormalStream9 shared_movable_switch_models_vertex_commands_1 = {
+ASSET_shared_movable_switch_models_vertex_commands_1
+};
+
+/* model. */
+NJS_CNK_MODEL shared_movable_switch_models_chunk_model_6 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_object_1_model.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_model_6.inc"
+#endif
+    shared_movable_switch_models_chunk_model_6_fields_0((Sint32*)&shared_movable_switch_models_vertex_commands_1, shared_movable_switch_models_signed_halfwords_8)
+};
+
+/* object. */
+NJS_CNK_OBJECT shared_movable_switch_models_chunk_object_4 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_object_1.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_object_4.inc"
+#endif
+    shared_movable_switch_models_chunk_object_4_fields_0(&shared_movable_switch_models_chunk_model_6, NULL, NULL)
+};
+
+/* chunk_polygons. */
+Sint16 shared_movable_switch_models_signed_halfwords_9[92] = {
+ASSET_shared_movable_switch_models_signed_halfwords_9
+};
+
+/* chunk_vertices. */
+CnkNormalStream9 shared_movable_switch_models_vertex_commands_2 = {
+ASSET_shared_movable_switch_models_vertex_commands_2
+};
+
+/* model. */
+NJS_CNK_MODEL shared_movable_switch_models_chunk_model_7 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_object_2_model.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_model_7.inc"
+#endif
+    shared_movable_switch_models_chunk_model_7_fields_0((Sint32*)&shared_movable_switch_models_vertex_commands_2, shared_movable_switch_models_signed_halfwords_9)
+};
+
+/* object. */
+NJS_CNK_OBJECT shared_movable_switch_models_chunk_object_5 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_object_2.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_object_5.inc"
+#endif
+    shared_movable_switch_models_chunk_object_5_fields_0(&shared_movable_switch_models_chunk_model_7, NULL, &shared_movable_switch_models_chunk_object_4)
+};
+
+/* chunk_polygons. */
+Sint16 shared_movable_switch_models_signed_halfwords_10[92] = {
+ASSET_shared_movable_switch_models_signed_halfwords_10
+};
+
+/* chunk_vertices. */
+CnkNormalStream9 shared_movable_switch_models_vertex_commands_3 = {
+ASSET_shared_movable_switch_models_vertex_commands_3
+};
+
+/* model. */
+NJS_CNK_MODEL shared_movable_switch_models_chunk_model_8 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_object_3_model.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_model_8.inc"
+#endif
+    shared_movable_switch_models_chunk_model_8_fields_0((Sint32*)&shared_movable_switch_models_vertex_commands_3, shared_movable_switch_models_signed_halfwords_10)
+};
+
+/* object. */
+NJS_CNK_OBJECT shared_movable_switch_models_chunk_object_6 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_object_3.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_object_6.inc"
+#endif
+    shared_movable_switch_models_chunk_object_6_fields_0(&shared_movable_switch_models_chunk_model_8, NULL, &shared_movable_switch_models_chunk_object_5)
+};
+
+/* chunk_polygons. */
+Sint16 shared_movable_switch_models_signed_halfwords_11[760] = {
+ASSET_shared_movable_switch_models_signed_halfwords_11
+};
+
+/* chunk_vertices. */
+CnkNormalStream76 shared_movable_switch_models_vertex_commands_4 = {
+ASSET_shared_movable_switch_models_vertex_commands_4
+};
+
+/* model. */
+NJS_CNK_MODEL shared_movable_switch_models_chunk_model_9 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_model_4.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_model_9.inc"
+#endif
+    shared_movable_switch_models_chunk_model_9_fields_0((Sint32*)&shared_movable_switch_models_vertex_commands_4, shared_movable_switch_models_signed_halfwords_11)
+};
+
+/* object. */
+NJS_CNK_OBJECT switch_movable_chunk_object_01 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_chunk_object_01.inc"
+#else
+#include "assets/stg14D/switch_movable_chunk_object_01.inc"
+#endif
+    switch_movable_chunk_object_01_fields_0(&shared_movable_switch_models_chunk_model_9, &shared_movable_switch_models_chunk_object_6, NULL)
+};
+
+/* mkey_f. */
+NJS_MKEY_F shared_movable_switch_models_float_keys_1[8] = {
+ASSET_shared_movable_switch_models_float_keys_1
+};
+
+/* mkey_f. */
+NJS_MKEY_F shared_movable_switch_models_float_keys_2[8] = {
+ASSET_shared_movable_switch_models_float_keys_2
+};
+
+/* mkey_f. */
+NJS_MKEY_F shared_movable_switch_models_float_keys_3[8] = {
+ASSET_shared_movable_switch_models_float_keys_3
+};
+
+/* mdata2. */
+NJS_MDATA2 shared_movable_switch_models_motion_tracks_3[4] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_motion_tracks_1.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_motion_tracks_3.inc"
+#endif
+    { shared_movable_switch_models_motion_tracks_3_fields_0(NULL, NULL) },
+    { shared_movable_switch_models_motion_tracks_3_fields_1(shared_movable_switch_models_float_keys_1, NULL) },
+    { shared_movable_switch_models_motion_tracks_3_fields_2(shared_movable_switch_models_float_keys_2, NULL) },
+    { shared_movable_switch_models_motion_tracks_3_fields_3(shared_movable_switch_models_float_keys_3, NULL) },
+};
+
+/* motion. */
+NJS_MOTION switch_movable_motion_01 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_motion_01.inc"
+#else
+#include "assets/stg14D/switch_movable_motion_01.inc"
+#endif
+    switch_movable_motion_01_fields_0(shared_movable_switch_models_motion_tracks_3)
+};
+
+/* texture_names. */
+NJS_TEXNAME shared_movable_switch_models_texture_names_6[1] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_texture_names_2.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_texture_names_6.inc"
+#endif
+    { shared_movable_switch_models_texture_names_6_fields_0(shared_movable_switch_models_sikake_01_128_text_2) },
+};
+
+/* texture_list. */
+NJS_TEXLIST switch_movable_texture_list_02 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_texture_list_02.inc"
+#else
+#include "assets/stg14D/switch_movable_texture_list_02.inc"
+#endif
+    switch_movable_texture_list_02_fields_0(shared_movable_switch_models_texture_names_6)
+};
+
+/* chunk_polygons. */
+Sint16 shared_movable_switch_models_signed_halfwords_12[94] = {
+ASSET_shared_movable_switch_models_signed_halfwords_12
+};
+
+/* chunk_vertices. */
+CnkNormalStream9 shared_movable_switch_models_vertex_commands_5 = {
+ASSET_shared_movable_switch_models_vertex_commands_5
+};
+
+/* model. */
+NJS_CNK_MODEL switch_movable_chunk_model = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_chunk_model.inc"
+#else
+#include "assets/stg14D/switch_movable_chunk_model.inc"
+#endif
+    switch_movable_chunk_model_fields_0((Sint32*)&shared_movable_switch_models_vertex_commands_5, shared_movable_switch_models_signed_halfwords_12)
+};
+
+/* string. */
+char shared_movable_switch_models_sikake_04_64_text_2[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+/* string. */
+char shared_movable_switch_models_sikake_15_64_text_2[13] __attribute__((aligned(4))) = "sikake_15_64";
+
+/* texture_names. */
+NJS_TEXNAME shared_movable_switch_models_texture_names_7[2] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_texture_names_3.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_texture_names_7.inc"
+#endif
+    { shared_movable_switch_models_texture_names_7_fields_0(shared_movable_switch_models_sikake_04_64_text_2) },
+    { shared_movable_switch_models_texture_names_7_fields_1(shared_movable_switch_models_sikake_15_64_text_2) },
+};
+
+/* texture_list. */
+NJS_TEXLIST switch_movable_texture_list_03 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_texture_list_03.inc"
+#else
+#include "assets/stg14D/switch_movable_texture_list_03.inc"
+#endif
+    switch_movable_texture_list_03_fields_0(shared_movable_switch_models_texture_names_7)
+};
+
+/* chunk_polygons. */
+Sint16 shared_movable_switch_models_signed_halfwords_13[170] = {
+ASSET_shared_movable_switch_models_signed_halfwords_13
+};
+
+/* chunk_vertices. */
+CnkNormalStream17 shared_movable_switch_models_vertex_commands_6 = {
+ASSET_shared_movable_switch_models_vertex_commands_6
+};
+
+/* model. */
+NJS_CNK_MODEL shared_movable_switch_models_chunk_model_10 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_chunk_model_5.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_chunk_model_10.inc"
+#endif
+    shared_movable_switch_models_chunk_model_10_fields_0((Sint32*)&shared_movable_switch_models_vertex_commands_6, shared_movable_switch_models_signed_halfwords_13)
+};
+
+/* object. */
+NJS_CNK_OBJECT switch_movable_chunk_object_02 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_chunk_object_02.inc"
+#else
+#include "assets/stg14D/switch_movable_chunk_object_02.inc"
+#endif
+    switch_movable_chunk_object_02_fields_0(&shared_movable_switch_models_chunk_model_10, NULL, NULL)
+};
+
+/* mkey_f. */
+NJS_MKEY_F shared_movable_switch_models_float_keys_4[2] = {
+ASSET_shared_movable_switch_models_float_keys_4
+};
+
+/* mkey_f. */
+NJS_MKEY_F shared_movable_switch_models_float_keys_5[2] = {
+ASSET_shared_movable_switch_models_float_keys_5
+};
+
+/* mdata2. */
+NJS_MDATA2 shared_movable_switch_models_motion_tracks_4[4] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_motion_tracks_2.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_motion_tracks_4.inc"
+#endif
+    { shared_movable_switch_models_motion_tracks_4_fields_0(NULL, NULL) },
+    { shared_movable_switch_models_motion_tracks_4_fields_1(shared_movable_switch_models_float_keys_4, NULL) },
+    { shared_movable_switch_models_motion_tracks_4_fields_2(shared_movable_switch_models_float_keys_5, NULL) },
+    { shared_movable_switch_models_motion_tracks_4_fields_3(NULL, NULL) },
+};
+
+/* motion. */
+NJS_MOTION switch_movable_motion_02 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_motion_02.inc"
+#else
+#include "assets/stg14D/switch_movable_motion_02.inc"
+#endif
+    switch_movable_motion_02_fields_0(shared_movable_switch_models_motion_tracks_4)
+};
+
+/* texture_names. */
+NJS_TEXNAME shared_movable_switch_models_texture_names_8[2] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_texture_names_4.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_texture_names_8.inc"
+#endif
+    { shared_movable_switch_models_texture_names_8_fields_0(shared_movable_switch_models_sikake_02_128_text_2) },
+    { shared_movable_switch_models_texture_names_8_fields_1(shared_movable_switch_models_sikake_03_64_text_2) },
+};
+
+/* texture_list. */
+NJS_TEXLIST switch_movable_texture_list_04 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_texture_list_04.inc"
+#else
+#include "assets/stg14D/switch_movable_texture_list_04.inc"
+#endif
+    switch_movable_texture_list_04_fields_0(shared_movable_switch_models_texture_names_8)
+};
+
+/* positions. */
+NJS_POINT3 shared_movable_switch_models_points_1[6] = {
+ASSET_shared_movable_switch_models_points_1
+};
+
+/* normals. */
+NJS_VECTOR shared_movable_switch_models_vectors_1[6] = {
+ASSET_shared_movable_switch_models_vectors_1
+};
+
+/* uv. */
+NJS_TEX shared_movable_switch_models_texcoords_1[8] = {
+ASSET_shared_movable_switch_models_texcoords_1
+};
+
+/* attribute_array. */
+GJS_ARRAY shared_movable_switch_models_vertex_arrays_4[4] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable/switch_models_geometry_object_1_model_vertex_arrays.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_vertex_arrays_4.inc"
+#endif
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+    switch_models_geometry_object_1_model_vertex_arrays_fields_0(lost_colony_movable_switch_models_points_1, lost_colony_movable_switch_models_vectors_1, lost_colony_movable_switch_models_textures_1),
+#else
+    { shared_movable_switch_models_vertex_arrays_4_fields_0(shared_movable_switch_models_points_1) },
+    { shared_movable_switch_models_vertex_arrays_4_fields_1(shared_movable_switch_models_vectors_1) },
+    { shared_movable_switch_models_vertex_arrays_4_fields_2(shared_movable_switch_models_texcoords_1) },
+    { shared_movable_switch_models_vertex_arrays_4_fields_3(NULL) },
+#endif
+};
+
+/* materials. */
+GJS_MATERIAL shared_movable_switch_models_ginja_materials_1[10] = {
+ASSET_shared_movable_switch_models_ginja_materials_1
+};
+
+/* gx_displaylist. */
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 shared_movable_switch_models_bytes_6[64] __attribute__((aligned(32))) = {
+ASSET_shared_movable_switch_models_bytes_6
+};
+
+/* meshsets. */
+GJS_MESHSET shared_movable_switch_models_mesh_sets_5[1] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_meshes_1.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_mesh_sets_5.inc"
+#endif
+    { shared_movable_switch_models_mesh_sets_5_fields_0(shared_movable_switch_models_ginja_materials_1, shared_movable_switch_models_bytes_6) },
+};
+
+/* model. */
+GJS_MODEL shared_movable_switch_models_ginja_model_4 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_object_1_model.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_ginja_model_4.inc"
+#endif
+    shared_movable_switch_models_ginja_model_4_fields_0(shared_movable_switch_models_vertex_arrays_4, NULL, shared_movable_switch_models_mesh_sets_5, NULL)
+};
+
+/* object. */
+GJS_OBJECT shared_movable_switch_models_ginja_object_3 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_object_1.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_ginja_object_3.inc"
+#endif
+    shared_movable_switch_models_ginja_object_3_fields_0(&shared_movable_switch_models_ginja_model_4, NULL, NULL)
+};
+
+/* positions. */
+NJS_POINT3 shared_movable_switch_models_points_2[6] = {
+ASSET_shared_movable_switch_models_points_2
+};
+
+/* normals. */
+NJS_VECTOR shared_movable_switch_models_vectors_2[6] = {
+ASSET_shared_movable_switch_models_vectors_2
+};
+
+/* uv. */
+NJS_TEX shared_movable_switch_models_texcoords_2[8] = {
+ASSET_shared_movable_switch_models_texcoords_2
+};
+
+/* attribute_array. */
+GJS_ARRAY shared_movable_switch_models_vertex_arrays_5[4] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable/switch_models_geometry_object_2_model_vertex_arrays.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_vertex_arrays_5.inc"
+#endif
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+    switch_models_geometry_object_2_model_vertex_arrays_fields_0(lost_colony_movable_switch_models_points_2, lost_colony_movable_switch_models_vectors_2, lost_colony_movable_switch_models_textures_2),
+#else
+    { shared_movable_switch_models_vertex_arrays_5_fields_0(shared_movable_switch_models_points_2) },
+    { shared_movable_switch_models_vertex_arrays_5_fields_1(shared_movable_switch_models_vectors_2) },
+    { shared_movable_switch_models_vertex_arrays_5_fields_2(shared_movable_switch_models_texcoords_2) },
+    { shared_movable_switch_models_vertex_arrays_5_fields_3(NULL) },
+#endif
+};
+
+/* materials. */
+GJS_MATERIAL shared_movable_switch_models_ginja_materials_2[10] = {
+ASSET_shared_movable_switch_models_ginja_materials_2
+};
+
+/* gx_displaylist. */
+Uint8 shared_movable_switch_models_bytes_7[64] __attribute__((aligned(32))) = {
+ASSET_shared_movable_switch_models_bytes_7
+};
+
+/* meshsets. */
+GJS_MESHSET shared_movable_switch_models_mesh_sets_6[1] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_meshes_2.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_mesh_sets_6.inc"
+#endif
+    { shared_movable_switch_models_mesh_sets_6_fields_0(shared_movable_switch_models_ginja_materials_2, shared_movable_switch_models_bytes_7) },
+};
+
+/* model. */
+GJS_MODEL shared_movable_switch_models_ginja_model_5 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_object_2_model.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_ginja_model_5.inc"
+#endif
+    shared_movable_switch_models_ginja_model_5_fields_0(shared_movable_switch_models_vertex_arrays_5, NULL, shared_movable_switch_models_mesh_sets_6, NULL)
+};
+
+/* object. */
+GJS_OBJECT shared_movable_switch_models_ginja_object_4 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_object_2.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_ginja_object_4.inc"
+#endif
+    shared_movable_switch_models_ginja_object_4_fields_0(&shared_movable_switch_models_ginja_model_5, NULL, &shared_movable_switch_models_ginja_object_3)
+};
+
+/* positions. */
+NJS_POINT3 shared_movable_switch_models_points_3[60] = {
+ASSET_shared_movable_switch_models_points_3
+};
+
+/* normals. */
+NJS_VECTOR shared_movable_switch_models_vectors_3[60] = {
+ASSET_shared_movable_switch_models_vectors_3
+};
+
+/* uv. */
+NJS_TEX shared_movable_switch_models_texcoords_3[163] = {
+ASSET_shared_movable_switch_models_texcoords_3
+};
+
+/* attribute_array. */
+GJS_ARRAY shared_movable_switch_models_vertex_arrays_6[4] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost/colony_movable_switch_models_geometry_model_3_vertex_arrays.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_vertex_arrays_6.inc"
+#endif
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+    colony_movable_switch_models_geometry_model_3_vertex_arrays_fields_0(lost_colony_movable_switch_models_points_3, lost_colony_movable_switch_models_vectors_3, lost_colony_movable_switch_models_textures_3),
+#else
+    { shared_movable_switch_models_vertex_arrays_6_fields_0(shared_movable_switch_models_points_3) },
+    { shared_movable_switch_models_vertex_arrays_6_fields_1(shared_movable_switch_models_vectors_3) },
+    { shared_movable_switch_models_vertex_arrays_6_fields_2(shared_movable_switch_models_texcoords_3) },
+    { shared_movable_switch_models_vertex_arrays_6_fields_3(NULL) },
+#endif
+};
+
+/* materials. */
+GJS_MATERIAL shared_movable_switch_models_ginja_materials_3[10] = {
+ASSET_shared_movable_switch_models_ginja_materials_3
+};
+
+/* materials. */
+GJS_MATERIAL shared_movable_switch_models_ginja_materials_4[1] = {
+ASSET_shared_movable_switch_models_ginja_materials_4
+};
+
+/* materials. */
+GJS_MATERIAL shared_movable_switch_models_ginja_materials_5[1] = {
+ASSET_shared_movable_switch_models_ginja_materials_5
+};
+
+/* gx_displaylist. */
+Uint8 shared_movable_switch_models_bytes_8[96] __attribute__((aligned(32))) = {
+ASSET_shared_movable_switch_models_bytes_8
+};
+
+/* gx_displaylist. */
+Uint8 shared_movable_switch_models_bytes_9[256] __attribute__((aligned(32))) = {
+ASSET_shared_movable_switch_models_bytes_9
+};
+
+/* gx_displaylist. */
+Uint8 shared_movable_switch_models_bytes_10[416] __attribute__((aligned(32))) = {
+ASSET_shared_movable_switch_models_bytes_10
+};
+
+/* meshsets. */
+GJS_MESHSET shared_movable_switch_models_mesh_sets_7[3] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_meshes_3.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_mesh_sets_7.inc"
+#endif
+    { shared_movable_switch_models_mesh_sets_7_fields_0(shared_movable_switch_models_ginja_materials_3, shared_movable_switch_models_bytes_8) },
+    { shared_movable_switch_models_mesh_sets_7_fields_1(shared_movable_switch_models_ginja_materials_4, shared_movable_switch_models_bytes_9) },
+    { shared_movable_switch_models_mesh_sets_7_fields_2(shared_movable_switch_models_ginja_materials_5, shared_movable_switch_models_bytes_10) },
+};
+
+/* model. */
+GJS_MODEL shared_movable_switch_models_ginja_model_6 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_geometry_model_3.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_ginja_model_6.inc"
+#endif
+    shared_movable_switch_models_ginja_model_6_fields_0(shared_movable_switch_models_vertex_arrays_6, NULL, shared_movable_switch_models_mesh_sets_7, NULL)
+};
+
+/* object. */
+GJS_OBJECT switch_movable_object_01 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_object_01.inc"
+#else
+#include "assets/stg14D/switch_movable_object_01.inc"
+#endif
+    switch_movable_object_01_fields_0(&shared_movable_switch_models_ginja_model_6, &shared_movable_switch_models_ginja_object_4, NULL)
+};
+
+/* basic_material. */
+NJS_MATERIAL shared_movable_switch_models_ninja_materials[1] = {
+ASSET_shared_movable_switch_models_ninja_materials
+};
+
+/* basic_indices. */
+Sint16 shared_movable_switch_models_signed_halfwords_14[64] = {
+ASSET_shared_movable_switch_models_signed_halfwords_14
+};
+
+/* basic_meshset. */
+NJS_MESHSET_GC24 shared_movable_switch_models_mesh_sets_8[1] = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_model_meshes.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_mesh_sets_8.inc"
+#endif
+    { shared_movable_switch_models_mesh_sets_8_fields_0(shared_movable_switch_models_signed_halfwords_14, NULL, NULL, NULL, NULL) },
+};
+
+/* positions. */
+NJS_POINT3 shared_movable_switch_models_points_4[18] = {
+ASSET_shared_movable_switch_models_points_4
+};
+
+/* normals. */
+NJS_VECTOR shared_movable_switch_models_vectors_4[18] = {
+ASSET_shared_movable_switch_models_vectors_4
+};
+
+/* model. */
+NJS_MODEL shared_movable_switch_models_model_2 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/lost_colony_movable_switch_models_model.inc"
+#else
+#include "assets/stg14D/shared_movable_switch_models_model_2.inc"
+#endif
+    shared_movable_switch_models_model_2_fields_0(shared_movable_switch_models_points_4, shared_movable_switch_models_vectors_4, (NJS_MESHSET*)&shared_movable_switch_models_mesh_sets_8, shared_movable_switch_models_ninja_materials)
+};
+
+/* object. */
+NJS_OBJECT switch_movable_object_02 = {
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "assets/stg27D/switch_movable_object_02.inc"
+#else
+#include "assets/stg14D/switch_movable_object_02.inc"
+#endif
+    switch_movable_object_02_fields_0(&shared_movable_switch_models_model_2, NULL, NULL)
+};
+#if defined(STAGE_STG27_LOST_COLONY_MOVABLE_SWITCH_MODELS_VARIANT)
+#include "src/OBJECT/shared/assets/gate/switches/switch_launcher_runtime_records.inc"
+#else
+
+#endif

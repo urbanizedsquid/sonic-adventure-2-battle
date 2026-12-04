@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_float_keys!.data:0x4c068",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_float_keys"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_01!.data:0x4c088",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_01"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_02!.data:0x4c198",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_02"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_03!.data:0x4c2a8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_03"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_04!.data:0x4c2d8",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_04"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_05!.data:0x4c398",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_05"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_06!.data:0x4c4a8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_06"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_07!.data:0x4c5b8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_07"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_08!.data:0x4c5d8",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_08"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_09!.data:0x4c688",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_09"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_10!.data:0x4c798",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_10"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_11!.data:0x4c888",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_11"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_12!.data:0x4c998",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_12"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_13!.data:0x4caa8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_13"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_14!.data:0x4cbb8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_14"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_15!.data:0x4cbd8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_15"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_16!.data:0x4ccd8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_16"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_17!.data:0x4cde8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_17"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_18!.data:0x4cef8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_18"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_19!.data:0x4d008",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_19"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_20!.data:0x4d118",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_20"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_21!.data:0x4d228",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_21"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_22!.data:0x4d338",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_22"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_23!.data:0x4d438",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_23"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_24!.data:0x4d4c8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_24"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_25!.data:0x4d5d8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_25"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_26!.data:0x4d6e8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_26"
+    },
+    {
+      "symbol": "meteor_herd_skeletal_rotation_motion_angle_keys_27!.data:0x4d7f8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_meteor_herd_skeletal_rotation_motion_angle_keys_27"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_scenery_model_texture_bank_stage06_background_uvkeys_records_1!.data:0x67394",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A4_A2_s16_E",
+      "name": "ASSET_sky_rail_scenery_model_texture_bank_stage06_background_uvkeys_records_1"
+    },
+    {
+      "symbol": "sky_rail_scenery_model_texture_bank_stage06_background_uvkeys_records_2!.data:0x673d0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A4_A2_s16_E",
+      "name": "ASSET_sky_rail_scenery_model_texture_bank_stage06_background_uvkeys_records_2"
+    },
+    {
+      "symbol": "sky_rail_scenery_model_texture_bank_chunk_model_1_polygon_list!.data:0x67250",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sky_rail_scenery_model_texture_bank_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "sky_rail_scenery_model_texture_bank_chunk_model_2_polygon_list!.data:0x672fc",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sky_rail_scenery_model_texture_bank_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "sky_rail_scenery_model_texture_bank_vertex_list_1!.data:0x67284",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sky_rail_scenery_model_texture_bank_vertex_list_1"
+    },
+    {
+      "symbol": "sky_rail_scenery_model_texture_bank_vertex_list_2!.data:0x67330",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sky_rail_scenery_model_texture_bank_vertex_list_2"
+    }
+  ]
+}

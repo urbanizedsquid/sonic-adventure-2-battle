@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_01_model_polygon_commands!.data:0xc2418",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_vertex_commands_01!.data:0xc2788",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_02_model_polygon_commands!.data:0xc2bec",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_vertex_commands_02!.data:0xc2fc8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_03_model_polygon_commands!.data:0xc354c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_vertex_commands_03!.data:0xc37b4",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_vertex_commands_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_04_model_polygon_commands!.data:0xc3b70",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_vertex_commands_04!.data:0xc3c54",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_vertex_commands_04"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_03!.data:0xc3db8",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_chain_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_models_vertex_commands_05!.data:0xc41e0",
+      "format": "asset:CnkNormalStream68",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_models_vertex_commands_05"
+    }
+  ]
+}

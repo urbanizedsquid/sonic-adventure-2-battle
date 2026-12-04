@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_platform_material_animation_platform_uv_program!.data:0xb0060",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_boss_last1_platform_material_animation_platform_uv_program"
+    },
+    {
+      "symbol": "biolizardMobileLandChildPolygons!.data:0xb0104",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_lbl_86_data_B0104"
+    }
+  ]
+}

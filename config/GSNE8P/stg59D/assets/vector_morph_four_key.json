@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_vector_morph_four_keys_vectors_01!.data:0x254b0",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_2p_vector_morph_four_keys_vectors_01"
+    },
+    {
+      "symbol": "death_chamber_2p_vector_morph_four_keys_vectors_02!.data:0x25534",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_2p_vector_morph_four_keys_vectors_02"
+    },
+    {
+      "symbol": "death_chamber_2p_vector_morph_four_keys_vectors_03!.data:0x255b8",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_2p_vector_morph_four_keys_vectors_03"
+    },
+    {
+      "symbol": "death_chamber_2p_vector_morph_four_keys_vectors_04!.data:0x2563c",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_2p_vector_morph_four_keys_vectors_04"
+    }
+  ]
+}

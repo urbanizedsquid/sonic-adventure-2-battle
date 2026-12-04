@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_ninja_meshes_signed_halfwords!.data:0x63ca8",
+      "format": "asset:Sint16:897",
+      "name": "ASSET_weapons_bed_ninja_meshes_signed_halfwords"
+    },
+    {
+      "symbol": "weapons_bed_ninja_meshes_vertex_list!.data:0x643ac",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_weapons_bed_ninja_meshes_vertex_list"
+    }
+  ]
+}

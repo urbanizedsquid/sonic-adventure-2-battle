@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoFontFogColor!.rodata:0x6128",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_ChaoFontFogColor"
+    },
+    {
+      "symbol": "ChaoFontAsciiEWidths!.rodata:0x5fa0",
+      "format": "asset:s8:96",
+      "name": "ASSET_ChaoFontAsciiEWidths"
+    },
+    {
+      "symbol": "ChaoFontAsciiSWidths!.rodata:0x6000",
+      "format": "asset:s8:224",
+      "name": "ASSET_ChaoFontAsciiSWidths"
+    }
+  ]
+}

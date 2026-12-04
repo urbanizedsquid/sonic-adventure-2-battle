@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "shared_model_resources_ginja_materials_1_group_2!.data:0xc53b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_1_group_2"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_2_group_2!.data:0xc68a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_2_group_2"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_10!.data:0xc6060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_10"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_11!.data:0xc60c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_model_resources_bytes_11"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_12!.data:0xc60e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_12"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_13!.data:0xc6480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_13"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_14!.data:0xc64e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_model_resources_bytes_14"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_15!.data:0xc6500",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_15"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_4!.data:0xc5800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_4"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_5!.data:0xc5860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_model_resources_bytes_5"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_6!.data:0xc5880",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_6"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_7!.data:0xc5c40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_7"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_8!.data:0xc5ca0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_model_resources_bytes_8"
+    },
+    {
+      "symbol": "shared_model_resources_bytes_9!.data:0xc5cc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_bytes_9"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_10!.data:0xc6050",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_10"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_11!.data:0xc6058",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_11"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_12!.data:0xc6420",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_12"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_13!.data:0xc6470",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_13"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_14!.data:0xc6478",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_14"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_3!.data:0xc57a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_4!.data:0xc57f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_5!.data:0xc57f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_6!.data:0xc5be0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_7!.data:0xc5c30",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_8!.data:0xc5c38",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_8"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_9!.data:0xc6000",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_model_resources_signed_halfwords_1!.data:0xc6a14",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_shared_model_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_1!.data:0xc528c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_model_resources_texcoords_1"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_2!.data:0xc56d0",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_model_resources_texcoords_2"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_3!.data:0xc5b10",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_model_resources_texcoords_3"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_4!.data:0xc5f30",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_model_resources_texcoords_4"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_5!.data:0xc6350",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_model_resources_texcoords_5"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_6!.data:0xc6780",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_model_resources_texcoords_6"
+    },
+    {
+      "symbol": "shared_model_resources_unsigned_words_1!.data:0xc5220",
+      "format": "asset:Uint32:27",
+      "name": "ASSET_shared_model_resources_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_model_resources_unsigned_words_2!.data:0xc5664",
+      "format": "asset:Uint32:27",
+      "name": "ASSET_shared_model_resources_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_model_resources_unsigned_words_3!.data:0xc5aa4",
+      "format": "asset:Uint32:27",
+      "name": "ASSET_shared_model_resources_unsigned_words_3"
+    },
+    {
+      "symbol": "shared_model_resources_unsigned_words_4!.data:0xc5ecc",
+      "format": "asset:Uint32:25",
+      "name": "ASSET_shared_model_resources_unsigned_words_4"
+    },
+    {
+      "symbol": "shared_model_resources_unsigned_words_5!.data:0xc62ec",
+      "format": "asset:Uint32:25",
+      "name": "ASSET_shared_model_resources_unsigned_words_5"
+    },
+    {
+      "symbol": "shared_model_resources_unsigned_words_6!.data:0xc6718",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_shared_model_resources_unsigned_words_6"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands!.data:0xc6a7c",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_shared_model_resources_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+extern NJS_TEXLIST ModelDisplayTextures;
+extern NJS_TEXLIST chaoKeyTextures;
+
+NJS_TEXLIST *dry_lagoon_sikake_38_39_models_texture_lists[6] = {
+#include "assets/stg18D/dry_lagoon_sikake_38_39_models_texture_lists.inc"
+    dry_lagoon_sikake_38_39_models_texture_lists_fields_0(&ModelDisplayTextures, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_texture_lists_6, &chaoKeyTextures),
+};
+
+#include "assets/stg18D/sikake_38_39_models.inc"
+
+#include "OBJECT/debris_piece_gc.h"
+#include "common/model_render_info.h"
+#include "samt/ninja/njchunk.h"
+
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_4;
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_4;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_5;
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_5;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_6;
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_6;
+extern NJS_TEXLIST ModelDisplayTextures;
+
+DebrisPiece dry_lagoon_breakable_debris_and_model_cache_debris_pieces[9] = {
+#include "assets/stg18D/dry_lagoon_breakable_debris_and_model_cache_debris_pieces.inc"
+dry_lagoon_breakable_debris_and_model_cache_debris_pieces_fields_0(&shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_chunk_models_5, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_chunk_models_5, &shared_sikake_38_39_models_texture_lists_5, &shared_sikake_38_39_models_chunk_models_5, &shared_sikake_38_39_models_texture_lists_4, &shared_sikake_38_39_models_chunk_models_4, &shared_sikake_38_39_models_texture_lists_6, &shared_sikake_38_39_models_chunk_models_6)
+};
+

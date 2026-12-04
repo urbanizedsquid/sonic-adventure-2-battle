@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_collision_shapes!.data:0xf6d50",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_spring_player_platform_collision_shapes"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_0!.data:0xf6ce8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_0"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_1!.data:0xf6cec",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_1"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_4!.data:0xf6cf0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_4"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_5!.data:0xf6cf4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_5"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_7!.data:0xf6cf8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_7"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_6!.data:0xf6cfc",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_6"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_8!.data:0xf6d00",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_8"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_12!.data:0xf6d04",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_12"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_15!.data:0xf6d08",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_15"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_16!.data:0xf6d0c",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_16"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_14!.data:0xf6d10",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_14"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_13!.data:0xf6d14",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_13"
+    },
+    {
+      "symbol": "spring_player_platform_max_vertical_speed!.data:0xf6d80",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_max_vertical_speed"
+    },
+    {
+      "symbol": "spring_player_platform_vertical_acceleration_scale!.data:0xf6d84",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_vertical_acceleration_scale"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_points_01!.data:0xf5190",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_points_01"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_vectors_01!.data:0xf52c8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_vectors_01"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_texcoords_01!.data:0xf5400",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_texcoords_01"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_01!.data:0xf5570",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_01"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_02!.data:0xf55c0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_02"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_01!.data:0xf55e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_01"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_02!.data:0xf56e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_02"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_points_02!.data:0xf57bc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_points_02"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_vectors_02!.data:0xf5804",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_vectors_02"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_texcoords_02!.data:0xf584c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_texcoords_02"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_03!.data:0xf58bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_03"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_03!.data:0xf5920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_03"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_points_03!.data:0xf59cc",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_points_03"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_vectors_03!.data:0xf5dd4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_vectors_03"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_texcoords_03!.data:0xf61dc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_texcoords_03"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_04!.data:0xf660c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_04"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_05!.data:0xf665c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_05"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_06!.data:0xf6664",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_06"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_07!.data:0xf666c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_07"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ginja_materials_08!.data:0xf6674",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ginja_materials_08"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_04!.data:0xf6680",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_04"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_05!.data:0xf67c0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_05"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_06!.data:0xf6920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_06"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_07!.data:0xf6940",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_07"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_byte_stream_08!.data:0xf6980",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_byte_stream_08"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_ninja_materials!.data:0xf6b6c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_ninja_materials"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_model_04_mesh_sets_polygon_indices!.data:0xf6b80",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_model_04_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_points_04!.data:0xf6bc8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_points_04"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_platform_models_vectors_04!.data:0xf6c28",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_death_chamber_2p_spring_platform_models_vectors_04"
+    }
+  ]
+}

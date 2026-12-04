@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_collision_shapes!.data:0x118fd4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kumi_enemy_collision_shapes"
+    },
+    {
+      "symbol": "radical_highway_f003_effect_assets_vertex_list!.data:0x118678",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_radical_highway_f003_effect_assets_vertex_list"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_19!.data:0x118d04",
+      "format": "asset:s16:342",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_19"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "RailEnemyBaseSpeed!.rodata:0x1590",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyBaseSpeed"
+    },
+    {
+      "symbol": "RailEnemyNegativeShotOffsetZ!.rodata:0x15a4",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyNegativeShotOffsetZ"
+    },
+    {
+      "symbol": "RailEnemyPathBobHeight!.rodata:0x1580",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyPathBobHeight"
+    },
+    {
+      "symbol": "RailEnemyPathBrakingDistance!.rodata:0x1594",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyPathBrakingDistance"
+    },
+    {
+      "symbol": "RailEnemyPlayerRecoilX!.rodata:0x158c",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyPlayerRecoilX"
+    },
+    {
+      "symbol": "RailEnemyPositiveShotOffsetZ!.rodata:0x15a0",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyPositiveShotOffsetZ"
+    },
+    {
+      "symbol": "RailEnemyRecoveryModelOffsetY!.rodata:0x1584",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyRecoveryModelOffsetY"
+    },
+    {
+      "symbol": "RailEnemyRecoveryModelScale!.rodata:0x1588",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyRecoveryModelScale"
+    },
+    {
+      "symbol": "RailEnemyShotOffsetX!.rodata:0x1598",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyShotOffsetX"
+    },
+    {
+      "symbol": "RailEnemyShotOffsetY!.rodata:0x159c",
+      "format": "asset:f32",
+      "name": "ASSET_RailEnemyShotOffsetY"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_model_and_texture_data_collision_shapes!.data:0xaef74",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_chunk_model_and_texture_data_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_uvp0044_signed_halfwords!.data:0xaece8",
+      "format": "asset:s16:308",
+      "name": "ASSET_sand_ocean_uvp0044_signed_halfwords"
+    }
+  ]
+}

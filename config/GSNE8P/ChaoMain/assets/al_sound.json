@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "AL_PlayerControlManagerTaskName!.rodata:0x7f28",
+      "format": "asset:u8:24",
+      "name": "ASSET_AL_PlayerControlManagerTaskName"
+    },
+    {
+      "symbol": "chaoGardenPlayerMaximumHeight!.rodata:0x7fac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7FAC"
+    },
+    {
+      "symbol": "chaoGardenPlayerLowHeightResetY!.rodata:0x7fb4",
+      "format": "asset:f32",
+      "name": "ASSET_chaoGardenPlayerLowHeightResetY"
+    },
+    {
+      "symbol": "chaoGardenPlayerLowHeightResetThreshold!.rodata:0x7fb0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7FB0"
+    },
+    {
+      "symbol": "chaoHeroGardenDefaultSpawnZ!.rodata:0x7f88",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F88"
+    },
+    {
+      "symbol": "chaoLobbyFromDarkSpawnZ!.rodata:0x7f5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F5C"
+    },
+    {
+      "symbol": "chaoNeutralGardenFromOdekakeSpawnY!.rodata:0x7f7c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F7C"
+    },
+    {
+      "symbol": "chaoHeroGardenFromOdekakeSpawnZ!.rodata:0x7f94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F94"
+    },
+    {
+      "symbol": "chaoHeroGardenFromOdekakeSpawnX!.rodata:0x7f8c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F8C"
+    },
+    {
+      "symbol": "chaoHeroGardenFromOdekakeSpawnY!.rodata:0x7f90",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F90"
+    },
+    {
+      "symbol": "chaoLobbyFromHeroSpawnX!.rodata:0x7f48",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F48"
+    },
+    {
+      "symbol": "chaoNeutralGardenFromOdekakeSpawnZ!.rodata:0x7f80",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F80"
+    },
+    {
+      "symbol": "chaoNeutralGardenStadiumEntranceSpawnY!.rodata:0x7f70",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F70"
+    },
+    {
+      "symbol": "chaoDarkGardenFromOdekakeSpawnY!.rodata:0x7fa4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7FA4"
+    },
+    {
+      "symbol": "chaoLobbyFromHeroSpawnY!.rodata:0x7f4c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F4C"
+    },
+    {
+      "symbol": "chaoNeutralGardenDefaultSpawnX!.rodata:0x7f64",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F64"
+    },
+    {
+      "symbol": "chaoDarkGardenDefaultSpawnZ!.rodata:0x7f9c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F9C"
+    },
+    {
+      "symbol": "chaoNeutralGardenFromOdekakeSpawnX!.rodata:0x7f78",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F78"
+    },
+    {
+      "symbol": "chaoLobbyFromNeutralSpawnXZ!.rodata:0x7f44",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F44"
+    },
+    {
+      "symbol": "chaoHeroGardenDefaultSpawnX!.rodata:0x7f84",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F84"
+    },
+    {
+      "symbol": "chaoDarkGardenDefaultSpawnX!.rodata:0x7f98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F98"
+    },
+    {
+      "symbol": "chaoDarkGardenFromOdekakeSpawnZ!.rodata:0x7fa8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7FA8"
+    },
+    {
+      "symbol": "chaoDarkGardenFromOdekakeSpawnX!.rodata:0x7fa0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7FA0"
+    },
+    {
+      "symbol": "chaoLobbyFromHeroSpawnZ!.rodata:0x7f50",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F50"
+    },
+    {
+      "symbol": "chaoNeutralGardenStadiumEntranceSpawnX!.rodata:0x7f6c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F6C"
+    },
+    {
+      "symbol": "chaoNeutralGardenDefaultSpawnZ!.rodata:0x7f68",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F68"
+    },
+    {
+      "symbol": "chaoLobbyFromDarkSpawnX!.rodata:0x7f54",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F54"
+    },
+    {
+      "symbol": "chaoLobbyFromDarkSpawnY!.rodata:0x7f58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F58"
+    },
+    {
+      "symbol": "chaoLobbyFromKindergartenSpawnXZ!.rodata:0x7f60",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F60"
+    },
+    {
+      "symbol": "chaoNeutralGardenStadiumEntranceSpawnZ!.rodata:0x7f74",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7F74"
+    },
+    {
+      "symbol": "al_player_control_manager_float_zero!.rodata:0x7f40",
+      "format": "asset:f32",
+      "name": "ASSET_al_player_control_manager_float_zero"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_iron_container_materials_geometry_materials_1!.data:0x1a230",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_iron_container_materials_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_iron_container_materials_geometry_materials_2!.data:0x1a280",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_iron_container_materials_geometry_materials_2"
+    }
+  ]
+}

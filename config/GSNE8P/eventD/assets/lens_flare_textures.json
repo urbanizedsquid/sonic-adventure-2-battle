@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "EventGLensFlareDefinitions!.data:0x1f54",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_EventGLensFlareDefinitions"
+    },
+    {
+      "symbol": "event_lens_flare_textures_texture_animation_values!.data:0x1e94",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_event_lens_flare_textures_texture_animation_values"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_angle_keys_1!.data:0xbc9e4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_angle_keys_1"
+    },
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_angle_keys_2!.data:0xbca04",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_angle_keys_2"
+    },
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_angle_keys_3!.data:0xbca60",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_angle_keys_3"
+    },
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_angle_keys_4!.data:0xbcac0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_angle_keys_4"
+    },
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_angle_keys_5!.data:0xbcb20",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_angle_keys_5"
+    },
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_float_keys_1!.data:0xbca90",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_float_keys_1"
+    },
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_float_keys_2!.data:0xbcaf0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_float_keys_2"
+    },
+    {
+      "symbol": "big_foot_ghost_motion_angle_bindings_float_keys_3!.data:0xbcb50",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_big_foot_ghost_motion_angle_bindings_float_keys_3"
+    }
+  ]
+}

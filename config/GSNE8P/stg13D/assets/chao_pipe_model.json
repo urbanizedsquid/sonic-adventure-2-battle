@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chao_pipe_model_signed_halfwords!.data:0x2136e8",
+      "format": "asset:Sint16:554",
+      "name": "ASSET_shared_chao_pipe_model_signed_halfwords"
+    },
+    {
+      "symbol": "shared_chao_pipe_model_cnk_normal_stream64_records!.data:0x213b3c",
+      "format": "asset:CnkNormalStream64",
+      "name": "ASSET_shared_chao_pipe_model_cnk_normal_stream64_records"
+    }
+  ]
+}

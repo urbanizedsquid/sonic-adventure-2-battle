@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_g_l_gjs_model_points!.data:0x38d98",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_meteor_herd_g_l_gjs_model_points"
+    },
+    {
+      "symbol": "meteor_herd_g_l_gjs_model_unsigned_words!.data:0x38de0",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_meteor_herd_g_l_gjs_model_unsigned_words"
+    },
+    {
+      "symbol": "meteor_herd_g_l_gjs_model_texcoords!.data:0x38df8",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_meteor_herd_g_l_gjs_model_texcoords"
+    },
+    {
+      "symbol": "meteor_herd_g_l_gjs_model_ginja_materials!.data:0x38e50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_g_l_gjs_model_ginja_materials"
+    },
+    {
+      "symbol": "meteor_herd_g_l_gjs_model_byte_stream!.data:0x38ea0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_meteor_herd_g_l_gjs_model_byte_stream"
+    }
+  ]
+}

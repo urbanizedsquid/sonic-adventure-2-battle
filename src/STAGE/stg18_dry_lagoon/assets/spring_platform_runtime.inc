@@ -1,0 +1,60 @@
+#include "assets/stg18D/spring_platform_clips_and_collision.inc"
+
+#include "common/spring_player_platform.h"
+
+f32 spring_player_platform_rider_y_offset_character_0 =
+ASSET_spring_player_platform_rider_y_offset_character_0
+;
+f32 spring_player_platform_rider_y_offset_character_1 =
+ASSET_spring_player_platform_rider_y_offset_character_1
+;
+f32 spring_player_platform_rider_y_offset_character_4 =
+ASSET_spring_player_platform_rider_y_offset_character_4
+;
+f32 spring_player_platform_rider_y_offset_character_5 =
+ASSET_spring_player_platform_rider_y_offset_character_5
+;
+f32 spring_player_platform_rider_y_offset_character_7 =
+ASSET_spring_player_platform_rider_y_offset_character_7
+;
+f32 spring_player_platform_rider_y_offset_character_6 =
+ASSET_spring_player_platform_rider_y_offset_character_6
+;
+f32 spring_player_platform_rider_y_offset_character_8 =
+ASSET_spring_player_platform_rider_y_offset_character_8
+;
+f32 spring_player_platform_rider_y_offset_character_12 =
+ASSET_spring_player_platform_rider_y_offset_character_12
+;
+f32 spring_player_platform_rider_y_offset_character_15 =
+ASSET_spring_player_platform_rider_y_offset_character_15
+;
+f32 spring_player_platform_rider_y_offset_character_16 =
+ASSET_spring_player_platform_rider_y_offset_character_16
+;
+f32 spring_player_platform_rider_y_offset_character_14 =
+ASSET_spring_player_platform_rider_y_offset_character_14
+;
+f32 spring_player_platform_rider_y_offset_character_13 =
+ASSET_spring_player_platform_rider_y_offset_character_13
+;
+
+NJS_TEXLIST *dry_lagoon_spring_platform_clips_and_collision_texture_lists[2] = { &spring_player_platform_texture_list, NULL };
+
+SPRING_PLATFORM_MODEL spring_player_platform_render_bindings[3] = {
+#include "assets/stg18D/spring_player_platform_word_values.inc"
+    { spring_player_platform_word_values_fields_0(&spring_player_platform_texture_list, NULL) },
+    { spring_player_platform_word_values_fields_1(&spring_player_platform_texture_list, NULL) },
+    { spring_player_platform_word_values_fields_2(&spring_player_platform_texture_list, NULL) },
+};
+
+CCL_INFO spring_player_platform_collision_shapes = {
+ASSET_spring_player_platform_collision_shapes
+};
+
+f32 spring_player_platform_max_vertical_speed =
+ASSET_spring_player_platform_max_vertical_speed
+;
+f32 spring_player_platform_vertical_acceleration_scale =
+ASSET_spring_player_platform_vertical_acceleration_scale
+;

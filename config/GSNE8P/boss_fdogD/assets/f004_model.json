@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_2_node_01_vector_keys!.data:0x496e0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_84_data_496E0"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_2_node_02_vector_keys!.data:0x49700",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_84_data_49700"
+    },
+    {
+      "symbol": "flying_dog_model_materials!.data:0x48fac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lbl_84_data_48FAC"
+    },
+    {
+      "symbol": "flyingDogLauncherMeshIndices!.data:0x48fc0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_lbl_84_data_48FC0"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_03_angle_keys!.data:0x49284",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_lbl_84_data_49284"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_05_angle_keys!.data:0x49334",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_84_data_49334"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_06_angle_keys!.data:0x49414",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_84_data_49414"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_07_angle_keys!.data:0x494f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_84_data_494F4"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_08_angle_keys!.data:0x495d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_84_data_495D4"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_01_vector_keys!.data:0x49224",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_lbl_84_data_49224"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_05_vector_keys!.data:0x492c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_84_data_492C4"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_06_vector_keys!.data:0x493a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_84_data_493A4"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_07_vector_keys!.data:0x49484",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_84_data_49484"
+    },
+    {
+      "symbol": "flying_dog_trajectory_launcher_motion_1_node_08_vector_keys!.data:0x49564",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_84_data_49564"
+    },
+    {
+      "symbol": "flying_dog_points!.data:0x4902c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_flying_dog_points"
+    },
+    {
+      "symbol": "flying_dog_vectors!.data:0x490f8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_flying_dog_vectors"
+    }
+  ]
+}

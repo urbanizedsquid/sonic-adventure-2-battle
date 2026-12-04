@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_collision_shapes_06!.data:0xca5f4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_chain_enemy_collision_shapes_06"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_07!.data:0xca654",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_07"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_08!.data:0xca9b4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_08"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_09!.data:0xcad14",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_09"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_01!.data:0xc9918",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_02!.data:0xc9c30",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_03!.data:0xc9f48",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_04!.data:0xca260",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cosmic_wall_chain_enemy_vector_motion_four_arrays_vectors_04"
+    }
+  ]
+}

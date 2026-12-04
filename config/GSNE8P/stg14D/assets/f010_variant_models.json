@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_variant_models_chunk_model_2_polygon_list!.data:0x11c604",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_radical_highway_variant_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_variant_models_chunk_object_model_vertices!.data:0x11c158",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_lbl_14_data_11C158"
+    },
+    {
+      "symbol": "radical_highway_variant_models_chunk_model_2_vertices!.data:0x11c74c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_lbl_14_data_11C74C"
+    }
+  ]
+}

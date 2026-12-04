@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "chao_race_opponent_hand_item_scale_step!.rodata:0x7e3c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7E3C"
+    },
+    {
+      "symbol": "al_shape_copy_float_one!.rodata:0x7e40",
+      "format": "asset:f32",
+      "name": "ASSET_al_shape_copy_float_one"
+    },
+    {
+      "symbol": "al_shape_copy_float_zero!.rodata:0x7e38",
+      "format": "asset:f32",
+      "name": "ASSET_al_shape_copy_float_zero"
+    },
+    {
+      "symbol": "chao_race_opponent_friction_response_gain!.rodata:0x7e4c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7E4C"
+    },
+    {
+      "symbol": "chao_race_opponent_max_friction!.rodata:0x7e48",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_7E48"
+    },
+    {
+      "symbol": "chaoRaceOpponentSpringMultiplier!.rodata:0x7e44",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceOpponentSpringMultiplier"
+    }
+  ]
+}

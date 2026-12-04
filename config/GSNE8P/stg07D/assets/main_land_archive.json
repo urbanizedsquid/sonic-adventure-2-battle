@@ -1,0 +1,3819 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_1!.data:0x4bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_10!.data:0x1354",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_10"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_100!.data:0x91d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_100"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_101!.data:0x9974",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_101"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_102!.data:0x99c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_102"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_103!.data:0x99cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_103"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_104!.data:0x9e7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_104"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_105!.data:0x9ecc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_105"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_106!.data:0x9ed4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_106"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_107!.data:0x9edc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_107"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_108!.data:0x9ee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_108"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_109!.data:0xa824",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_109"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_11!.data:0x1608",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_11"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_110!.data:0xa874",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_110"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_111!.data:0xa87c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_111"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_112!.data:0xa884",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_112"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_113!.data:0xa88c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_113"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_114!.data:0xa894",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_114"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_115!.data:0xa89c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_115"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_116!.data:0xa8a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_116"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_117!.data:0xa8ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_117"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_118!.data:0xa8b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_118"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_119!.data:0xa8bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_119"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_12!.data:0x17dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_12"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_120!.data:0xa8c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_120"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_121!.data:0xa8cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_121"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_122!.data:0xa8d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_122"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_123!.data:0xaffc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_123"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_124!.data:0xb04c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_124"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_125!.data:0xb57c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_125"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_126!.data:0xb5cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_126"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_127!.data:0xb5d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_127"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_128!.data:0xb5dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_128"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_129!.data:0xb5e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_129"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_13!.data:0x1bf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_13"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_130!.data:0xb5ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_130"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_131!.data:0xb5f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_131"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_132!.data:0xb5fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_132"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_133!.data:0xba9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_133"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_134!.data:0xbe74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_134"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_135!.data:0xbec4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_135"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_136!.data:0xbecc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_136"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_137!.data:0xc18c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_137"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_138!.data:0xc7c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_138"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_139!.data:0xc814",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_139"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_14!.data:0x1c44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_14"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_140!.data:0xc81c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_140"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_141!.data:0xd344",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_141"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_142!.data:0xd394",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_142"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_143!.data:0xd39c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_143"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_144!.data:0xd3a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_144"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_145!.data:0xd3ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_145"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_146!.data:0xd3b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_146"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_147!.data:0xe36c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_147"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_148!.data:0xe3bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_148"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_149!.data:0xe3c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_149"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_15!.data:0x1c4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_15"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_150!.data:0xe3cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_150"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_151!.data:0xe3d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_151"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_152!.data:0xe3dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_152"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_153!.data:0xe3e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_153"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_154!.data:0xe3ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_154"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_155!.data:0xf2cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_155"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_156!.data:0xf31c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_156"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_157!.data:0xf324",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_157"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_158!.data:0xf32c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_158"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_159!.data:0xf334",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_159"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_16!.data:0x1c54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_16"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_160!.data:0xf33c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_160"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_161!.data:0xf344",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_161"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_162!.data:0xf34c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_162"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_163!.data:0xf354",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_163"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_164!.data:0xfb7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_164"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_165!.data:0xfbcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_165"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_166!.data:0xfbd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_166"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_167!.data:0xfecc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_167"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_168!.data:0x1016c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_168"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_169!.data:0x10874",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_169"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_17!.data:0x1f14",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_17"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_170!.data:0x108c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_170"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_171!.data:0x108cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_171"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_172!.data:0x10e04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_172"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_173!.data:0x10e54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_173"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_174!.data:0x10e5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_174"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_175!.data:0x10e64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_175"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_176!.data:0x10e6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_176"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_177!.data:0x1125c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_177"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_178!.data:0x112ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_178"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_179!.data:0x112b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_179"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_18!.data:0x20bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_18"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_180!.data:0x1196c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_180"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_181!.data:0x119bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_181"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_182!.data:0x11e7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_182"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_183!.data:0x11ecc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_183"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_184!.data:0x11ed4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_184"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_185!.data:0x11edc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_185"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_186!.data:0x12310",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_186"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_187!.data:0x12360",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_187"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_188!.data:0x12368",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_188"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_189!.data:0x12370",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_189"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_19!.data:0x2514",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_19"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_190!.data:0x1277c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_190"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_191!.data:0x127cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_191"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_192!.data:0x12a7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_192"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_193!.data:0x12efc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_193"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_194!.data:0x12f4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_194"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_195!.data:0x12f54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_195"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_196!.data:0x12f5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_196"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_197!.data:0x12f64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_197"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_198!.data:0x1343c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_198"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_199!.data:0x1348c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_199"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_2!.data:0x66c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_20!.data:0x2564",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_20"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_200!.data:0x13494",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_200"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_201!.data:0x1349c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_201"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_21!.data:0x278c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_21"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_22!.data:0x28fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_22"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_23!.data:0x2be4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_23"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_24!.data:0x2c34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_24"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_25!.data:0x2c3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_25"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_26!.data:0x3274",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_26"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_27!.data:0x32c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_27"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_28!.data:0x32cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_28"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_29!.data:0x32d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_29"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_3!.data:0x974",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_3"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_30!.data:0x376c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_30"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_31!.data:0x37bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_31"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_32!.data:0x37c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_32"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_33!.data:0x37cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_33"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_34!.data:0x3d0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_34"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_35!.data:0x3d5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_35"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_36!.data:0x3d64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_36"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_37!.data:0x3d6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_37"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_38!.data:0x40fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_38"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_39!.data:0x456c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_39"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_4!.data:0x9c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_4"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_40!.data:0x45bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_40"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_41!.data:0x49e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_41"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_42!.data:0x4a34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_42"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_43!.data:0x4a3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_43"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_44!.data:0x4a44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_44"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_45!.data:0x4e94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_45"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_46!.data:0x4ee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_46"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_47!.data:0x4eec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_47"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_48!.data:0x4ef4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_48"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_49!.data:0x4efc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_49"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_5!.data:0x9cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_5"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_50!.data:0x4f04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_50"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_51!.data:0x556c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_51"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_52!.data:0x55bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_52"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_53!.data:0x55c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_53"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_54!.data:0x55cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_54"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_55!.data:0x55d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_55"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_56!.data:0x55dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_56"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_57!.data:0x55e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_57"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_58!.data:0x55ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_58"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_59!.data:0x55f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_59"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_6!.data:0x9d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_6"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_60!.data:0x5d3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_60"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_61!.data:0x5d8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_61"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_62!.data:0x5d94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_62"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_63!.data:0x5d9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_63"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_64!.data:0x5da4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_64"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_65!.data:0x683c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_65"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_66!.data:0x688c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_66"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_67!.data:0x6894",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_67"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_68!.data:0x689c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_68"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_69!.data:0x68a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_69"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_7!.data:0x9dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_7"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_70!.data:0x6f0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_70"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_71!.data:0x6f5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_71"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_72!.data:0x6f64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_72"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_73!.data:0x6f6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_73"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_74!.data:0x6f74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_74"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_75!.data:0x7354",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_75"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_76!.data:0x73a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_76"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_77!.data:0x73ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_77"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_78!.data:0x770c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_78"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_79!.data:0x7a4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_79"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_8!.data:0xce4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_8"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_80!.data:0x7a9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_80"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_81!.data:0x7aa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_81"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_82!.data:0x7d54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_82"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_83!.data:0x7da4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_83"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_84!.data:0x7dac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_84"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_85!.data:0x834c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_85"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_86!.data:0x839c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_86"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_87!.data:0x83a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_87"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_88!.data:0x83ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_88"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_89!.data:0x83b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_89"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_9!.data:0x10b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_9"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_90!.data:0x83bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_90"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_91!.data:0x83c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_91"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_92!.data:0x83cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_92"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_93!.data:0x83d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_93"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_94!.data:0x8cb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_94"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_95!.data:0x8d00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_95"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_96!.data:0x8d08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_96"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_97!.data:0x8d10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_97"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_98!.data:0x917c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_98"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_materials_99!.data:0x91cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_materials_99"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_11_1_display_list!.data:0x1f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_12_1_display_list!.data:0x2120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_14_1_display_list!.data:0x27e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_15_1_display_list!.data:0x2960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_16_1_display_list!.data:0x2c60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_16_2_display_list!.data:0x2c80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_16_3_display_list!.data:0x2cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_16_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_18_1_display_list!.data:0x37e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_18_2_display_list!.data:0x3820",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_18_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_18_3_display_list!.data:0x3840",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_18_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_18_4_display_list!.data:0x3860",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_18_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_1_1_display_list!.data:0x3a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_20_1_display_list!.data:0x4160",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_28_1_display_list!.data:0x73c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_28_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_28_2_display_list!.data:0x7420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_28_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_28_3_display_list!.data:0x7460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_28_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_29_1_display_list!.data:0x7760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_29_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_2_1_display_list!.data:0x520",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_30_1_display_list!.data:0x7ac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_30_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_30_2_display_list!.data:0x7ae0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_30_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_30_3_display_list!.data:0x7b20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_30_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_31_1_display_list!.data:0x7dc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_31_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_31_2_display_list!.data:0x7de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_31_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_31_3_display_list!.data:0x7e20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_31_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_34_1_display_list!.data:0x91e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_34_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_34_2_display_list!.data:0x9220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_34_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_34_3_display_list!.data:0x9260",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_34_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_38_1_display_list!.data:0xb060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_38_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_38_2_display_list!.data:0xb0a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_38_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_38_3_display_list!.data:0xb0e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_38_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_3_1_display_list!.data:0x6c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_3_2_display_list!.data:0x6e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_40_1_display_list!.data:0xbb00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_40_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_42_1_display_list!.data:0xc1e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_42_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_48_1_display_list!.data:0xff20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_48_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_49_1_display_list!.data:0x101c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_49_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_4_1_display_list!.data:0xa00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_4_2_display_list!.data:0xa20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_4_3_display_list!.data:0xa60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_4_4_display_list!.data:0xa80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_4_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_4_5_display_list!.data:0xaa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_4_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_52_1_display_list!.data:0x112c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_52_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_52_2_display_list!.data:0x11300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_52_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_52_3_display_list!.data:0x11340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_52_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_56_1_display_list!.data:0x127e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_56_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_56_2_display_list!.data:0x12820",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_56_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_57_1_display_list!.data:0x12ae0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_57_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_5_1_display_list!.data:0xd40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_6_1_display_list!.data:0x1120",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_7_1_display_list!.data:0x13c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_8_1_display_list!.data:0x1660",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_9_1_display_list!.data:0x1840",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_11_model_vertex_arrays_2_components!.data:0x1e84",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_11_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_12_model_vertex_arrays_2_components!.data:0x205c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_12_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_14_model_vertex_arrays_2_components!.data:0x272c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_14_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_15_model_vertex_arrays_2_components!.data:0x289c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_15_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_2_model_vertex_arrays_2_components!.data:0x45c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_3_model_vertex_arrays_2_components!.data:0x5f4",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_42_model_vertex_arrays_2_components!.data:0xc0f0",
+      "format": "asset:Uint32:11",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_42_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_7_model_vertex_arrays_2_components!.data:0x12c4",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_9_model_vertex_arrays_2_components!.data:0x177c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_1!.data:0x1369c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_10!.data:0x14a2c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_10"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_11!.data:0x14c24",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_11"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_12!.data:0x14e50",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_12"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_13!.data:0x15088",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_13"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_15!.data:0x158a4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_15"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_16!.data:0x15aac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_16"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_17!.data:0x15cf4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_17"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_18!.data:0x15f68",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_18"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_19!.data:0x162d8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_19"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_2!.data:0x138d8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_20!.data:0x16528",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_20"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_21!.data:0x16820",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_21"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_22!.data:0x16a20",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_22"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_23!.data:0x16b24",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_23"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_24!.data:0x16cbc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_24"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_25!.data:0x16fa0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_25"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_26!.data:0x17140",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_26"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_27!.data:0x173e4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_27"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_28!.data:0x17728",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_28"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_29!.data:0x178dc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_29"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_3!.data:0x13bf4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_3"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_30!.data:0x17ad4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_30"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_31!.data:0x17db0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_31"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_32!.data:0x17fc8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_32"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_33!.data:0x18144",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_33"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_34!.data:0x1829c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_34"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_35!.data:0x183c4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_35"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_36!.data:0x18548",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_36"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_37!.data:0x186a4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_37"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_38!.data:0x18980",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_38"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_39!.data:0x18b14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_39"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_4!.data:0x13e5c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_4"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_40!.data:0x18c20",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_40"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_41!.data:0x18ec0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_41"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_42!.data:0x19114",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_42"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_43!.data:0x194d0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_43"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_44!.data:0x19660",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_44"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_45!.data:0x19774",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_45"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_46!.data:0x198f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_46"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_47!.data:0x19b08",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_47"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_48!.data:0x19c0c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_48"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_49!.data:0x19d80",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_49"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_5!.data:0x140a4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_5"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_50!.data:0x19ef4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_50"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_51!.data:0x1a0fc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_51"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_52!.data:0x1a28c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_52"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_53!.data:0x1a3d4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_53"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_54!.data:0x1a564",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_54"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_55!.data:0x1a648",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_55"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_56!.data:0x1a748",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_56"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_57!.data:0x1a848",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_57"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_6!.data:0x1428c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_6"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_7!.data:0x1443c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_7"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_8!.data:0x14614",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_8"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_9!.data:0x147cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_9"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_model_46_meshes_1_indices!.data:0x1990c",
+      "format": "asset:Sint16:49",
+      "name": "ASSET_aquatic_mine_main_land_archive_model_46_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_model_50_meshes_1_indices!.data:0x19f08",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_aquatic_mine_main_land_archive_model_50_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_model_52_meshes_1_indices!.data:0x1a2a0",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_aquatic_mine_main_land_archive_model_52_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_10_model_meshes_1_indices!.data:0x14a40",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_10_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_11_model_meshes_1_indices!.data:0x14c38",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_11_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_12_model_meshes_1_indices!.data:0x14e64",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_12_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_13_model_meshes_1_indices!.data:0x1509c",
+      "format": "asset:Sint16:87",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_13_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_15_model_meshes_1_indices!.data:0x158b8",
+      "format": "asset:Sint16:45",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_15_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_16_model_meshes_1_indices!.data:0x15ac0",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_16_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_17_model_meshes_1_indices!.data:0x15d08",
+      "format": "asset:Sint16:75",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_17_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_18_model_meshes_1_indices!.data:0x15f7c",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_18_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_19_model_meshes_1_indices!.data:0x162ec",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_19_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_1_model_meshes_1_indices!.data:0x136b0",
+      "format": "asset:Sint16:47",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_20_model_meshes_1_indices!.data:0x1653c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_20_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_21_model_meshes_1_indices!.data:0x16834",
+      "format": "asset:Sint16:53",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_21_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_22_model_meshes_1_indices!.data:0x16a34",
+      "format": "asset:Sint16:11",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_22_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_23_model_meshes_1_indices!.data:0x16b38",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_23_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_24_model_meshes_1_indices!.data:0x16cd0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_24_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_25_model_meshes_1_indices!.data:0x16fb4",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_25_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_26_model_meshes_1_indices!.data:0x17154",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_26_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_27_model_meshes_1_indices!.data:0x173f8",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_27_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_28_model_meshes_1_indices!.data:0x1773c",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_28_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_29_model_meshes_1_indices!.data:0x178f0",
+      "format": "asset:Sint16:37",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_29_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_2_model_meshes_1_indices!.data:0x138ec",
+      "format": "asset:Sint16:81",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_30_model_meshes_1_indices!.data:0x17ae8",
+      "format": "asset:Sint16:55",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_30_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_31_model_meshes_1_indices!.data:0x17dc4",
+      "format": "asset:Sint16:53",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_31_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_32_model_meshes_1_indices!.data:0x17fdc",
+      "format": "asset:Sint16:29",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_32_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_33_model_meshes_1_indices!.data:0x18158",
+      "format": "asset:Sint16:29",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_33_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_34_model_meshes_1_indices!.data:0x182b0",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_34_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_35_model_meshes_1_indices!.data:0x183d8",
+      "format": "asset:Sint16:27",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_35_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_36_model_meshes_1_indices!.data:0x1855c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_36_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_37_model_meshes_1_indices!.data:0x186b8",
+      "format": "asset:Sint16:55",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_37_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_38_model_meshes_1_indices!.data:0x18994",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_38_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_39_model_meshes_1_indices!.data:0x18b28",
+      "format": "asset:Sint16:15",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_39_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_3_model_meshes_1_indices!.data:0x13c08",
+      "format": "asset:Sint16:63",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_40_model_meshes_1_indices!.data:0x18c34",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_40_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_41_model_meshes_1_indices!.data:0x18ed4",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_41_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_42_model_meshes_1_indices!.data:0x19128",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_42_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_43_model_meshes_1_indices!.data:0x194e4",
+      "format": "asset:Sint16:33",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_43_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_44_model_meshes_1_indices!.data:0x19674",
+      "format": "asset:Sint16:19",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_44_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_45_model_meshes_1_indices!.data:0x19788",
+      "format": "asset:Sint16:27",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_45_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_47_model_meshes_1_indices!.data:0x19b1c",
+      "format": "asset:Sint16:11",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_47_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_48_model_meshes_1_indices!.data:0x19c20",
+      "format": "asset:Sint16:19",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_48_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_49_model_meshes_1_indices!.data:0x19d94",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_49_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_4_model_meshes_1_indices!.data:0x13e70",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_51_model_meshes_1_indices!.data:0x1a110",
+      "format": "asset:Sint16:33",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_51_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_53_model_meshes_1_indices!.data:0x1a3e8",
+      "format": "asset:Sint16:33",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_53_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_54_model_meshes_1_indices!.data:0x1a578",
+      "format": "asset:Sint16:7",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_54_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_55_model_meshes_1_indices!.data:0x1a65c",
+      "format": "asset:Sint16:9",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_55_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_56_model_meshes_1_indices!.data:0x1a75c",
+      "format": "asset:Sint16:9",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_56_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_57_model_meshes_1_indices!.data:0x1a85c",
+      "format": "asset:Sint16:11",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_57_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_5_model_meshes_1_indices!.data:0x140b8",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_5_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_6_model_meshes_1_indices!.data:0x142a0",
+      "format": "asset:Sint16:37",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_6_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_7_model_meshes_1_indices!.data:0x14450",
+      "format": "asset:Sint16:45",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_7_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_8_model_meshes_1_indices!.data:0x14628",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_8_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_9_model_meshes_1_indices!.data:0x147e0",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_9_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_1!.data:0x42c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_1"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_10!.data:0x1e0c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_10"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_101!.data:0x19540",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_101"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_102!.data:0x196b4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_102"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_103!.data:0x197d8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_103"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_105!.data:0x19b4c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_105"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_106!.data:0x19c60",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_106"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_107!.data:0x19de0",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_107"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_109!.data:0x1a16c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_109"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_11!.data:0x202c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_11"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_110!.data:0x1a2e4",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_110"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_111!.data:0x1a444",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_111"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_112!.data:0x1a5a0",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_112"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_113!.data:0x1a688",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_113"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_114!.data:0x1a788",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_114"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_115!.data:0x1a88c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_115"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_13!.data:0x26fc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_13"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_14!.data:0x286c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_14"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_2!.data:0x5ac",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_2"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_41!.data:0xc06c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_41"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_6!.data:0x124c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_6"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_64!.data:0x14304",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_64"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_65!.data:0x144c4",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_65"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_66!.data:0x14694",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_66"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_8!.data:0x174c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_8"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_80!.data:0x16a64",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_80"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_81!.data:0x16b9c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_81"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_83!.data:0x17008",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_83"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_86!.data:0x177a4",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_86"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_90!.data:0x18030",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_90"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_91!.data:0x181ac",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_91"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_92!.data:0x182ec",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_92"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_93!.data:0x18428",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_93"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_94!.data:0x185a8",
+      "format": "asset:NJS_POINT3:13",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_94"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_96!.data:0x189f4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_96"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_97!.data:0x18b60",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_97"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_1!.data:0x46c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_1"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_10!.data:0x1eac",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_10"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_11!.data:0x206c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_11"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_13!.data:0x273c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_13"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_14!.data:0x28ac",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_14"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_2!.data:0x60c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_2"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_41!.data:0xc11c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_41"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_6!.data:0x12ec",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_6"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_8!.data:0x178c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_8"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_10_1_display_list!.data:0x1c60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_10_2_display_list!.data:0x1ca0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_10_3_display_list!.data:0x1ce0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_10_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_10_4_display_list!.data:0x1d00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_10_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_10_5_display_list!.data:0x1d20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_10_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_13_1_display_list!.data:0x2580",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_13_2_display_list!.data:0x25a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_13_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_17_1_display_list!.data:0x32e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_17_2_display_list!.data:0x3300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_17_3_display_list!.data:0x3340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_17_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_17_4_display_list!.data:0x3380",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_17_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_17_5_display_list!.data:0x33c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_17_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_17_6_display_list!.data:0x3480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_17_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_19_1_display_list!.data:0x3d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_19_2_display_list!.data:0x3da0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_19_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_19_3_display_list!.data:0x3de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_19_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_19_4_display_list!.data:0x3e20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_19_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_19_5_display_list!.data:0x3e60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_19_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_19_6_display_list!.data:0x3ea0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_19_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_21_1_display_list!.data:0x45e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_21_2_display_list!.data:0x4660",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_21_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_21_3_display_list!.data:0x46e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_21_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_22_1_display_list!.data:0x4a60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_22_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_22_2_display_list!.data:0x4aa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_22_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_22_3_display_list!.data:0x4ae0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_22_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_22_4_display_list!.data:0x4b20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_22_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_23_1_display_list!.data:0x4f20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_23_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_23_2_display_list!.data:0x4f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_23_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_23_3_display_list!.data:0x4f80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_23_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_23_4_display_list!.data:0x4fa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_23_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_23_5_display_list!.data:0x4fc0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_23_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_23_6_display_list!.data:0x5040",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_23_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_10_display_list!.data:0x5820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_10_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_1_display_list!.data:0x5600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_2_display_list!.data:0x5640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_3_display_list!.data:0x5680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_4_display_list!.data:0x56c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_5_display_list!.data:0x5700",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_6_display_list!.data:0x5740",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_7_display_list!.data:0x5780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_7_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_8_display_list!.data:0x57c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_8_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_24_9_display_list!.data:0x57e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_24_9_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_25_1_display_list!.data:0x5dc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_25_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_25_2_display_list!.data:0x5e00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_25_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_25_3_display_list!.data:0x5e40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_25_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_25_4_display_list!.data:0x5e80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_25_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_25_5_display_list!.data:0x5ec0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_25_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_25_6_display_list!.data:0x5f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_25_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_26_1_display_list!.data:0x68c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_26_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_26_2_display_list!.data:0x6960",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_26_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_26_3_display_list!.data:0x6a00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_26_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_26_4_display_list!.data:0x6a80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_26_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_26_5_display_list!.data:0x6ae0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_26_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_27_1_display_list!.data:0x6f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_27_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_27_2_display_list!.data:0x6fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_27_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_27_3_display_list!.data:0x7000",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_27_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_27_4_display_list!.data:0x7060",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_27_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_27_5_display_list!.data:0x7080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_27_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_1_display_list!.data:0x83e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_2_display_list!.data:0x8420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_3_display_list!.data:0x8460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_4_display_list!.data:0x84a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_5_display_list!.data:0x84c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_6_display_list!.data:0x84e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_7_display_list!.data:0x8520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_7_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_8_display_list!.data:0x8560",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_8_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_32_9_display_list!.data:0x85c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_32_9_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_33_1_display_list!.data:0x8d20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_33_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_33_2_display_list!.data:0x8da0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_33_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_33_3_display_list!.data:0x8e00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_33_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_33_4_display_list!.data:0x8e60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_33_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_35_1_display_list!.data:0x99e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_35_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_35_2_display_list!.data:0x9a20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_35_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_35_3_display_list!.data:0x9a80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_35_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_36_1_display_list!.data:0x9f00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_36_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_36_2_display_list!.data:0x9f20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_36_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_36_3_display_list!.data:0x9fa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_36_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_36_4_display_list!.data:0x9fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_36_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_36_5_display_list!.data:0xa000",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_36_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_10_display_list!.data:0xab60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_10_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_11_display_list!.data:0xaba0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_11_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_12_display_list!.data:0xabc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_12_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_13_display_list!.data:0xac00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_13_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_14_display_list!.data:0xac20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_14_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_1_display_list!.data:0xa8e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_2_display_list!.data:0xa940",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_3_display_list!.data:0xa980",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_4_display_list!.data:0xa9e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_5_display_list!.data:0xaa40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_6_display_list!.data:0xaa80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_7_display_list!.data:0xaae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_7_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_8_display_list!.data:0xab00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_8_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_37_9_display_list!.data:0xab40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_37_9_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_1_display_list!.data:0xb620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_2_display_list!.data:0xb680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_3_display_list!.data:0xb6c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_4_display_list!.data:0xb6e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_5_display_list!.data:0xb700",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_6_display_list!.data:0xb740",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_7_display_list!.data:0xb780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_7_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_39_8_display_list!.data:0xb7c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_39_8_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_41_1_display_list!.data:0xbee0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_41_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_41_2_display_list!.data:0xbf20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_41_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_41_3_display_list!.data:0xbf80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_41_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_43_1_display_list!.data:0xc840",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_43_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_43_2_display_list!.data:0xc8c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_43_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_43_3_display_list!.data:0xc940",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_43_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_44_1_display_list!.data:0xd3c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_44_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_44_2_display_list!.data:0xd480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_44_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_44_3_display_list!.data:0xd4e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_44_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_44_4_display_list!.data:0xd560",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_44_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_44_5_display_list!.data:0xd5e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_44_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_44_6_display_list!.data:0xd680",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_44_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_1_display_list!.data:0xe400",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_2_display_list!.data:0xe440",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_3_display_list!.data:0xe560",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_4_display_list!.data:0xe620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_5_display_list!.data:0xe680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_6_display_list!.data:0xe6c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_7_display_list!.data:0xe6e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_7_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_45_8_display_list!.data:0xe7a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_45_8_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_10_display_list!.data:0xf6a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_10_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_1_display_list!.data:0xf360",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_2_display_list!.data:0xf3e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_3_display_list!.data:0xf440",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_4_display_list!.data:0xf500",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_5_display_list!.data:0xf560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_6_display_list!.data:0xf5a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_7_display_list!.data:0xf5e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_7_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_8_display_list!.data:0xf620",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_8_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_46_9_display_list!.data:0xf660",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_46_9_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_47_1_display_list!.data:0xfbe0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_47_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_47_2_display_list!.data:0xfca0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_47_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_47_3_display_list!.data:0xfce0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_47_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_50_1_display_list!.data:0x108e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_50_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_50_2_display_list!.data:0x10960",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_50_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_50_3_display_list!.data:0x109c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_50_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_50_4_display_list!.data:0x10a60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_50_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_51_1_display_list!.data:0x10e80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_51_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_51_2_display_list!.data:0x10ea0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_51_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_51_3_display_list!.data:0x10ee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_51_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_51_4_display_list!.data:0x10f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_51_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_51_5_display_list!.data:0x10f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_51_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_53_1_display_list!.data:0x119e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_53_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_53_2_display_list!.data:0x11a80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_53_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_54_1_display_list!.data:0x11f00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_54_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_54_2_display_list!.data:0x11f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_54_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_54_3_display_list!.data:0x11f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_54_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_54_4_display_list!.data:0x11fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_54_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_55_1_display_list!.data:0x12380",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_55_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_55_2_display_list!.data:0x123c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_55_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_55_3_display_list!.data:0x123e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_55_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_55_4_display_list!.data:0x12400",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_55_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_55_5_display_list!.data:0x12440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_55_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_55_6_display_list!.data:0x12480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_55_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_58_1_display_list!.data:0x12f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_58_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_58_2_display_list!.data:0x12fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_58_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_58_3_display_list!.data:0x13000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_58_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_58_4_display_list!.data:0x13040",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_58_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_58_5_display_list!.data:0x13080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_58_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_58_6_display_list!.data:0x130c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_58_6_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_59_1_display_list!.data:0x134c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_59_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_59_2_display_list!.data:0x13520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_59_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_59_3_display_list!.data:0x13560",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_59_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_meshes_59_4_display_list!.data:0x135c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_meshes_59_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_model_20_vertex_arrays_2_components!.data:0x4044",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_model_20_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_model_27_vertex_arrays_2_components!.data:0x6d6c",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_model_27_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_model_29_vertex_arrays_2_components!.data:0x761c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_model_29_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_model_30_vertex_arrays_2_components!.data:0x794c",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_model_30_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_model_35_vertex_arrays_2_components!.data:0x96a4",
+      "format": "asset:Uint32:74",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_model_35_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_model_38_vertex_arrays_2_components!.data:0xaedc",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_model_38_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_model_47_vertex_arrays_2_components!.data:0xf9c0",
+      "format": "asset:Uint32:43",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_model_47_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_10_model_vertex_arrays_2_components!.data:0x1a64",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_10_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_13_model_vertex_arrays_2_components!.data:0x2350",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_13_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_16_model_vertex_arrays_2_components!.data:0x2ac4",
+      "format": "asset:Uint32:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_16_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_17_model_vertex_arrays_2_components!.data:0x2fcc",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_17_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_18_model_vertex_arrays_2_components!.data:0x3654",
+      "format": "asset:Uint32:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_18_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_19_model_vertex_arrays_2_components!.data:0x3aec",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_19_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_21_model_vertex_arrays_2_components!.data:0x4394",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_21_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_22_model_vertex_arrays_2_components!.data:0x489c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_22_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_23_model_vertex_arrays_2_components!.data:0x4d10",
+      "format": "asset:Uint32:23",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_23_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_24_model_vertex_arrays_2_components!.data:0x5308",
+      "format": "asset:Uint32:41",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_24_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_25_model_vertex_arrays_2_components!.data:0x5b30",
+      "format": "asset:Uint32:39",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_25_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_26_model_vertex_arrays_2_components!.data:0x642c",
+      "format": "asset:Uint32:84",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_26_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_28_model_vertex_arrays_2_components!.data:0x7238",
+      "format": "asset:Uint32:17",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_28_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_31_model_vertex_arrays_2_components!.data:0x7c80",
+      "format": "asset:Uint32:15",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_31_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_32_model_vertex_arrays_2_components!.data:0x80e4",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_32_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_33_model_vertex_arrays_2_components!.data:0x89dc",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_33_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_34_model_vertex_arrays_2_components!.data:0x907c",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_34_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_36_model_vertex_arrays_2_components!.data:0x9d0c",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_36_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_37_model_vertex_arrays_2_components!.data:0xa408",
+      "format": "asset:Uint32:69",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_37_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_39_model_vertex_arrays_2_components!.data:0xb388",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_39_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_40_model_vertex_arrays_2_components!.data:0xb9ac",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_40_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_41_model_vertex_arrays_2_components!.data:0xbd1c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_41_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_43_model_vertex_arrays_2_components!.data:0xc508",
+      "format": "asset:Uint32:53",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_43_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_44_model_vertex_arrays_2_components!.data:0xceb4",
+      "format": "asset:Uint32:94",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_44_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_45_model_vertex_arrays_2_components!.data:0xddb0",
+      "format": "asset:Uint32:127",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_45_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_46_model_vertex_arrays_2_components!.data:0xedd8",
+      "format": "asset:Uint32:109",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_46_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_48_model_vertex_arrays_2_components!.data:0xfe1c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_48_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_49_model_vertex_arrays_2_components!.data:0x100ac",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_49_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_4_model_vertex_arrays_2_components!.data:0x86c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_50_model_vertex_arrays_2_components!.data:0x105bc",
+      "format": "asset:Uint32:68",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_50_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_51_model_vertex_arrays_2_components!.data:0x10c8c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_51_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_52_model_vertex_arrays_2_components!.data:0x1115c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_52_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_53_model_vertex_arrays_2_components!.data:0x116f4",
+      "format": "asset:Uint32:62",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_53_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_54_model_vertex_arrays_2_components!.data:0x11d20",
+      "format": "asset:Uint32:27",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_54_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_55_model_vertex_arrays_2_components!.data:0x121bc",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_55_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_56_model_vertex_arrays_2_components!.data:0x1266c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_56_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_57_model_vertex_arrays_2_components!.data:0x129bc",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_57_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_58_model_vertex_arrays_2_components!.data:0x12d44",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_58_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_59_model_vertex_arrays_2_components!.data:0x132dc",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_59_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_5_model_vertex_arrays_2_components!.data:0xc14",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_6_model_vertex_arrays_2_components!.data:0xf50",
+      "format": "asset:Uint32:27",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_geometry_object_8_model_vertex_arrays_2_components!.data:0x152c",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_materials_14!.data:0x1538c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_main_land_archive_materials_14"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_object_14_model_meshes_1_indices!.data:0x153a0",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_aquatic_mine_main_land_archive_object_14_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_100!.data:0x191e8",
+      "format": "asset:NJS_POINT3:54",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_100"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_104!.data:0x19988",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_104"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_108!.data:0x19f94",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_108"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_12!.data:0x21ac",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_12"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_15!.data:0x29ec",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_15"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_16!.data:0x2d8c",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_16"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_17!.data:0x357c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_17"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_18!.data:0x393c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_18"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_19!.data:0x3f9c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_19"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_20!.data:0x422c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_20"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_21!.data:0x47ac",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_21"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_22!.data:0x4bfc",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_22"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_23!.data:0x511c",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_23"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_24!.data:0x595c",
+      "format": "asset:NJS_POINT3:39",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_24"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_25!.data:0x603c",
+      "format": "asset:NJS_POINT3:84",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_25"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_26!.data:0x6bec",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_26"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_27!.data:0x716c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_27"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_28!.data:0x752c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_28"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_29!.data:0x782c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_29"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_3!.data:0x77c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_3"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_30!.data:0x7bcc",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_30"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_31!.data:0x7eec",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_31"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_32!.data:0x870c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_32"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_33!.data:0x8f5c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_33"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_34!.data:0x932c",
+      "format": "asset:NJS_POINT3:74",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_34"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_35!.data:0x9bec",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_35"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_36!.data:0xa0cc",
+      "format": "asset:NJS_POINT3:69",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_36"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_37!.data:0xadbc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_37"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_38!.data:0xb1cc",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_38"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_39!.data:0xb8bc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_39"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_4!.data:0xb6c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_4"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_40!.data:0xbbcc",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_40"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_42!.data:0xc28c",
+      "format": "asset:NJS_POINT3:53",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_42"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_43!.data:0xca4c",
+      "format": "asset:NJS_POINT3:94",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_43"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_44!.data:0xd7bc",
+      "format": "asset:NJS_POINT3:127",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_44"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_45!.data:0xe8bc",
+      "format": "asset:NJS_POINT3:109",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_45"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_46!.data:0xf7bc",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_46"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_47!.data:0xfd8c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_47"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_48!.data:0xffec",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_48"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_49!.data:0x1028c",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_49"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_5!.data:0xe0c",
+      "format": "asset:NJS_POINT3:27",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_5"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_50!.data:0x10b3c",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_50"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_51!.data:0x1106c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_51"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_52!.data:0x1140c",
+      "format": "asset:NJS_POINT3:62",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_52"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_53!.data:0x11bdc",
+      "format": "asset:NJS_POINT3:27",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_53"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_54!.data:0x1209c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_54"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_55!.data:0x1257c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_55"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_56!.data:0x128fc",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_56"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_57!.data:0x12bac",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_57"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_58!.data:0x131bc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_58"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_59!.data:0x13728",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_59"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_60!.data:0x139a8",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_60"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_61!.data:0x13ca0",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_61"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_62!.data:0x13ef4",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_62"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_63!.data:0x1410c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_63"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_67!.data:0x14864",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_67"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_68!.data:0x14ab0",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_68"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_69!.data:0x14cc4",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_69"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_7!.data:0x146c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_7"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_70!.data:0x14f08",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_70"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_71!.data:0x15164",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_71"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_72!.data:0x15514",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_72"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_73!.data:0x1592c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_73"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_74!.data:0x15b68",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_74"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_75!.data:0x15db8",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_75"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_76!.data:0x1605c",
+      "format": "asset:NJS_POINT3:45",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_76"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_77!.data:0x16378",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_77"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_78!.data:0x16610",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_78"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_79!.data:0x168b8",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_79"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_82!.data:0x16d90",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_82"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_84!.data:0x17204",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_84"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_85!.data:0x174d0",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_85"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_87!.data:0x17954",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_87"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_88!.data:0x17b70",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_88"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_89!.data:0x17e48",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_89"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_9!.data:0x18cc",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_9"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_95!.data:0x18740",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_95"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_98!.data:0x18cb0",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_98"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_points_99!.data:0x18f4c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_aquatic_mine_main_land_archive_points_99"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_12!.data:0x23dc",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_12"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_15!.data:0x2b0c",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_15"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_16!.data:0x308c",
+      "format": "asset:NJS_TEX:106",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_16"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_17!.data:0x369c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_17"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_18!.data:0x3b7c",
+      "format": "asset:NJS_TEX:84",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_18"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_19!.data:0x407c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_19"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_20!.data:0x440c",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_20"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_21!.data:0x48ec",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_21"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_22!.data:0x4d6c",
+      "format": "asset:NJS_TEX:58",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_22"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_23!.data:0x53ac",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_23"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_24!.data:0x5bcc",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_24"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_25!.data:0x657c",
+      "format": "asset:NJS_TEX:160",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_25"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_26!.data:0x6dec",
+      "format": "asset:NJS_TEX:56",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_26"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_27!.data:0x727c",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_27"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_28!.data:0x766c",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_28"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_29!.data:0x79ac",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_29"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_3!.data:0x8bc",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_3"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_30!.data:0x7cbc",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_30"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_31!.data:0x818c",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_31"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_32!.data:0x8acc",
+      "format": "asset:NJS_TEX:105",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_32"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_33!.data:0x90dc",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_33"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_34!.data:0x97cc",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_34"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_35!.data:0x9d6c",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_35"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_36!.data:0xa51c",
+      "format": "asset:NJS_TEX:178",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_36"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_37!.data:0xaf3c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_37"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_38!.data:0xb41c",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_38"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_39!.data:0xb9fc",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_39"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_4!.data:0xc4c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_4"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_40!.data:0xbd8c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_40"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_42!.data:0xc5dc",
+      "format": "asset:NJS_TEX:106",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_42"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_43!.data:0xd02c",
+      "format": "asset:NJS_TEX:182",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_43"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_44!.data:0xdfac",
+      "format": "asset:NJS_TEX:224",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_44"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_45!.data:0xef8c",
+      "format": "asset:NJS_TEX:192",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_45"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_46!.data:0xfa6c",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_46"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_47!.data:0xfe4c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_47"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_48!.data:0x100ec",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_48"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_49!.data:0x106cc",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_49"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_5!.data:0xfbc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_5"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_50!.data:0x10cfc",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_50"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_51!.data:0x111ac",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_51"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_52!.data:0x117ec",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_52"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_53!.data:0x11d8c",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_53"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_54!.data:0x1221c",
+      "format": "asset:NJS_TEX:45",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_54"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_55!.data:0x126bc",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_55"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_56!.data:0x129fc",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_56"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_57!.data:0x12dcc",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_57"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_58!.data:0x1333c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_58"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_7!.data:0x156c",
+      "format": "asset:NJS_TEX:23",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_7"
+    },
+    {
+      "symbol": "aquatic_mine_main_land_archive_textures_9!.data:0x1aec",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_aquatic_mine_main_land_archive_textures_9"
+    }
+  ]
+}

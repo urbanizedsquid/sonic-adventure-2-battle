@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0xa8ff4",
+      "format": "asset:u32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0xa8ff8",
+      "format": "asset:u32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0xa8ffc",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesActivationGCRadiusBase"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0xa9000",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesActivationGCRadiusFactor"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0xa9004",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesActivationGCWidth"
+    }
+  ]
+}

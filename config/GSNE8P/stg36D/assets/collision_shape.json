@@ -1,0 +1,229 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_goal_door_velocity_y_step!.data:0x62d4c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62D4C"
+    },
+    {
+      "symbol": "cannons_core_tails_goal_door_debris_velocity_damping!.data:0x62d50",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62D50"
+    },
+    {
+      "symbol": "cannons_core_tails_goal_door_debris_spin_retention!.data:0x62d54",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62D54"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_float_value!.data:0x62d88",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62D88"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_float_value_2!.data:0x62d8c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62D8C"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_float_value_3!.data:0x62d90",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62D90"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_float_value_4!.data:0x62d98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62D98"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_float_value_5!.data:0x62da0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62DA0"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_float_value_6!.data:0x62dfc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_62DFC"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_10!.data:0x62e00",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_10"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_11!.data:0x62e04",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_11"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_12!.data:0x62e08",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_12"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_13!.data:0x62e10",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_13"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_14!.data:0x62e14",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_14"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_15!.data:0x62e18",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_15"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_16!.data:0x62e20",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_16"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_17!.data:0x62e24",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_17"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_18!.data:0x62e30",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_18"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_19!.data:0x62e34",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_19"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_20!.data:0x62e38",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_20"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_21!.data:0x62e3c",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_21"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_22!.data:0x62e40",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_22"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_23!.data:0x62e4c",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_23"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_float_value_24!.data:0x62e50",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_collision_shape_float_value_24"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_integer_value!.data:0x62d48",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D48"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_integer_value_2!.data:0x62d58",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D58"
+    },
+    {
+      "symbol": "cannons_core_tails_play_goal_door_impact_voice_volume!.data:0x62d5c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D5C"
+    },
+    {
+      "symbol": "cannons_core_tails_goal_door_finish_voice_volume!.data:0x62d60",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D60"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_13!.data:0x62d78",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D78"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_14!.data:0x62d7c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D7C"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_16!.data:0x62d84",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D84"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_integer_value_3!.data:0x62d94",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62D94"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_integer_value_4!.data:0x62e0c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62E0C"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_integer_value_5!.data:0x62e1c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62E1C"
+    },
+    {
+      "symbol": "cannons_core_tails_goal_door_debris_spin_scale!.data:0x62e28",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62E28"
+    },
+    {
+      "symbol": "cannons_core_tails_goal_door_debris_lifetime!.data:0x62e2c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62E2C"
+    },
+    {
+      "symbol": "cannons_core_tails_goal_door_debris_launch_yaw_scale!.data:0x62e44",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62E44"
+    },
+    {
+      "symbol": "cannons_core_tails_goal_door_debris_launch_pitch_scale!.data:0x62e48",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_62E48"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_12!.data:0x62d74",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_36_data_62D74"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_15!.data:0x62d80",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_36_data_62D80"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_17!.data:0x62d9c",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_36_data_62D9C"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_18!.data:0x62dd4",
+      "format": "asset:u32:4",
+      "name": "ASSET_lbl_36_data_62DD4"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_vectors_01!.data:0x62da4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_collision_shape_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_vectors_02!.data:0x62de4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cannons_core_tails_collision_shape_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_tails_collision_shape_vectors_03!.data:0x62df0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cannons_core_tails_collision_shape_vectors_03"
+    }
+  ]
+}

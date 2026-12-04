@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "sofdecDefaultServiceOptions!.rodata:0x8017a670",
+      "format": "asset:int:101",
+      "name": "ASSET_sofdecDefaultServiceOptions"
+    }
+  ]
+}

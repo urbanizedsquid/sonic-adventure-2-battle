@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "DeathChamber2pSpringMotionFloatConstant!.rodata:0x2d0",
+      "format": "asset:f32",
+      "name": "ASSET_DeathChamber2pSpringMotionFloatConstant"
+    },
+    {
+      "symbol": "DeathChamber2pSpringMotionSpringMotionConstant_01!.rodata:0x2c0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DeathChamber2pSpringMotionSpringMotionConstant_01"
+    },
+    {
+      "symbol": "DeathChamber2pSpringMotionSpringMotionConstant_02!.rodata:0x2c4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DeathChamber2pSpringMotionSpringMotionConstant_02"
+    },
+    {
+      "symbol": "DeathChamber2pSpringMotionSpringMotionConstant_03!.rodata:0x2d4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_DeathChamber2pSpringMotionSpringMotionConstant_03"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "rotating_platform_collision_shapes!.data:0x105b30",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_rotating_platform_collision_shapes"
+    },
+    {
+      "symbol": "rotating_platform_vectors_01!.data:0x105bfc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_01"
+    },
+    {
+      "symbol": "rotating_platform_vectors_02!.data:0x105c08",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_02"
+    }
+  ]
+}

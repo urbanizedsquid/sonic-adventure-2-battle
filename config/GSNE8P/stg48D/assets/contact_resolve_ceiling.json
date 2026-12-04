@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "HiddenBase2pSceneFloatConstant_05!.rodata:0x4ac",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pSceneFloatConstant_05"
+    },
+    {
+      "symbol": "HiddenBase2pSceneFloatConstant_06!.rodata:0x4b0",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pSceneFloatConstant_06"
+    }
+  ]
+}

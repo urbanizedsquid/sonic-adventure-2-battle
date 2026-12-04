@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_gate_color_a!.data:0xe6b0",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_53_data_E6B0"
+    },
+    {
+      "symbol": "cosmic_wall_2p_gate_color_b!.data:0xe6b4",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_53_data_E6B4"
+    }
+  ]
+}

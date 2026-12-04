@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_opening_shadow_models_01_vertices!.data:0x12a50",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_hidden_base_2p_opening_shadow_models_01_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_opening_shadow_models_02_vertices!.data:0x12bbc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_hidden_base_2p_opening_shadow_models_02_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_opening_shadow_models_polygons_01!.data:0x129b8",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_hidden_base_2p_opening_shadow_models_polygons_01"
+    },
+    {
+      "symbol": "hidden_base_2p_opening_shadow_models_polygons_02!.data:0x12b48",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_hidden_base_2p_opening_shadow_models_polygons_02"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_bytes_1!.data:0x51f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_bytes_1"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_bytes_2!.data:0x51f80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_bytes_2"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_ginja_materials_1!.data:0x51ef0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_ginja_materials_2!.data:0x51f40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_points!.data:0x51da0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_points"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_signed_halfwords_1!.data:0x52038",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_signed_halfwords_2!.data:0x52328",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_signed_halfwords_3!.data:0x52694",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_texcoords!.data:0x51e60",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_texcoords"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_vectors!.data:0x51e00",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_vectors"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_vertex_commands_1!.data:0x52164",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_vertex_commands_2!.data:0x52494",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_ginja_sikake_20_21_models_vertex_commands_3!.data:0x527cc",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_shared_ginja_sikake_20_21_models_vertex_commands_3"
+    }
+  ]
+}

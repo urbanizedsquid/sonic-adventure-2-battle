@@ -1,0 +1,835 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+
+stg15D/assets/sikake_12_13_16_models.c:
+	.data start:0x00075240 end:0x00078358 align:32
+
+stg15D/assets/crash_effect_parameters.c:
+	.data       start:0x00035CB0 end:0x00035DE8 align:8
+
+
+
+STAGE/stg15_weaponsbed_2p/assets/phase_particle_resources.c:
+	.data start:0x0007B7B8 end:0x0007B940 align:8
+
+STAGE/stg15_weaponsbed_2p/assets/sikake_pressure_switch_models.c:
+	.data start:0x0007B940 end:0x0007C994 align:8
+
+
+
+stg15D/assets/render_objects.c:
+	.data start:0x00068560 end:0x0006A958 align:32
+
+STAGE/stg15_weapons_bed_2p/enemy_shouko.c:
+	.text        start:0x0004EF24 end:0x000515D0
+	.rodata      start:0x00001920 end:0x000019B0
+	.data        start:0x000A21E0 end:0x000A5D58 align:8
+	.bss         start:0x00002E88 end:0x00002E8C align:8
+
+
+
+
+
+
+stg15D/assets/stage_lighting_archive_names.c:
+	.data start:0x00013AF8 end:0x00013B1D align:8
+
+
+
+
+
+
+
+
+stg15D/assets/savepoint_and_hint_tasks.c:
+	.bss        start:0x00000DC8 end:0x00000DE0 align:8
+
+stg15D/assets/projectile_and_attachment_state.c:
+	.bss        start:0x00000DE8 end:0x00000E14 align:8
+
+stg15D/assets/ground_enemy_animation_archive.c:
+	.data       start:0x000925F8 end:0x000925FF align:8
+
+stg15D/assets/wave_displacement_and_duration.c:
+	.rodata     start:0x00000008 end:0x00000010 align:8
+
+
+stg15D/assets/stage_meshes_and_subprogram.c:
+	.data       start:0x00013B20 end:0x00015B90 align:8
+
+
+
+STAGE/stg15_weaponsbed_2p/assets/ground_enemy_models.c:
+	.data start:0x00089478 end:0x0008A570 align:8
+
+STAGE/stg15_weaponsbed_2p/assets/kumi_effect_and_variants.c:
+	.data start:0x0008A570 end:0x0008B56E align:8
+
+stg15D/assets/chunk_models.c:
+	.data start:0x00084D78 end:0x00087198 align:8
+
+stg15D/assets/model_resources.c:
+	.data start:0x000790A0 end:0x0007B7B4 align:32
+
+
+stg15D/assets/enemy_num01_texture_names.c:
+	.data       start:0x000831B0 end:0x00084D78 align:8
+
+
+
+stg15D/assets/ginja_geometry.c:
+	.data start:0x0002C4C0 end:0x0002F7EC align:32
+
+stg15D/assets/miu_prop_model_assets.c:
+	.data start:0x0002F800 end:0x000349E0 align:32
+
+
+
+
+
+stg15D/assets/bombfire_model.c:
+	.data start:0x00035878 end:0x00035CAC align:8
+
+
+stg15D/assets/explosion_textures.c:
+	.data start:0x00035E20 end:0x00035EC8 align:8
+
+stg15D/assets/world_item_icon_vertices.c:
+	.data start:0x00035F28 end:0x0003622B align:8
+
+stg15D/assets/lens_flare_textures.c:
+	.data start:0x00036230 end:0x000364C8 align:8
+
+
+
+stg15D/assets/scenery_and_breakable_column_models.c:
+	.data       start:0x00015BA0 end:0x000242A4 align:32
+
+
+
+
+stg15D/assets/weapons_bed_rotating_prop_assets.c:
+	.data start:0x00024F60 end:0x000256E4 align:32
+
+stg15D/assets/weapons_bed_scenery_assets.c:
+	.data start:0x00025700 end:0x00026DB4 align:32
+
+stg15D/assets/weapons_bed_breakable_pillar_assets.c:
+	.data start:0x00026DC0 end:0x00027374 align:32
+
+stg15D/assets/weapons_bed_axis_platform_assets.c:
+	.data start:0x00027380 end:0x00028C1C align:32
+
+
+
+
+stg15D/assets/scenery.c:
+	.data       start:0x00000000 end:0x00010D64 align:32
+
+STAGE/stg15_weapons_bed_2p/prolog.c:
+	.text       start:0x00000000 end:0x0000080C
+	.bss start:0x00000000 end:0x00000214 align:8
+	.rodata     start:0x00000000 end:0x00000008
+	.data       start:0x00010D68 end:0x00013AF4 align:8
+
+
+
+
+stg15D/assets/boss_grid_wave_state.c:
+	.bss start:0x00000218 end:0x00000294 align:8
+
+
+
+
+
+STAGE/stg15_weaponsbed_2p/wave_mesh.c:
+	.text       start:0x0000080C end:0x00000CA8
+	.rodata     start:0x00000010 end:0x00000020
+
+STAGE/stg15_weaponsbed_2p/sqrtf.c:
+	.text       start:0x00000CA8 end:0x00000D34
+	.rodata     start:0x00000020 end:0x00000030
+
+STAGE/stg15_weaponsbed_2p/breakable_variants.c:
+	.text       start:0x00000D34 end:0x000016A8
+	.rodata     start:0x00000030 end:0x00000064
+
+STAGE/stg15_weaponsbed_2p/breakable_gate_left.c:
+	.text       start:0x000016A8 end:0x000019D4
+	.rodata     start:0x00000068 end:0x00000080
+
+STAGE/stg15_weapons_bed_2p/signal_condition.c:
+	.text       start:0x000019D4 end:0x00001EE4
+	.rodata     start:0x00000080 end:0x000000B8
+	.data start:0x000242C0 end:0x00024F4C align:32
+
+
+
+
+common/stage_collision_model.c:
+	.text start:0x00001EE4 end:0x00002288
+	.rodata start:0x000000B8 end:0x000000C8
+
+common/rotating_stage_prop.c:
+	.text       start:0x00002288 end:0x000023DC
+
+STAGE/stg15_weaponsbed_2p/breakable_gate_right.c:
+	.text       start:0x000023DC end:0x00002708
+	.rodata     start:0x000000C8 end:0x000000E0
+
+STAGE/stg15_weaponsbed_2p/axis_platform_z.c:
+	.text       start:0x00002708 end:0x00003144
+	.rodata     start:0x000000E0 end:0x00000114
+
+STAGE/stg15_weaponsbed_2p/o_contb.c:
+	.text       start:0x00003144 end:0x000037FC
+	.rodata     start:0x00000118 end:0x00000130
+	.data       start:0x00028C20 end:0x00029920 align:32
+
+
+
+STAGE/stg15/axis_platform_x.c:
+	.text       start:0x000037FC end:0x00004254
+	.rodata     start:0x00000130 end:0x00000164
+	.data       start:0x00029920 end:0x0002B448 align:32
+
+
+STAGE/stg15_weaponsbed_2p/moving_breakable_platform.c:
+	.text       start:0x00004254 end:0x0000545C
+	.rodata     start:0x00000168 end:0x000001F8
+
+
+common/radius_culled_child_model.c:
+	.text       start:0x000056EC end:0x00005848
+	.rodata     start:0x000001F8 end:0x000001FC
+
+STAGE/stg15_weaponsbed_2p/breakable_placement.c:
+	.text       start:0x00005848 end:0x00005C14
+	.rodata     start:0x00000200 end:0x00000218
+
+
+STAGE/stg15_weapons_bed_2p/animated_fixture.c:
+	.text       start:0x00005C14 end:0x00006464
+	.rodata     start:0x00000218 end:0x0000026C
+
+
+STAGE/stg15_weapons_bed_2p/contact_resolve_ceiling.c:
+	.text       start:0x000067E4 end:0x0000B050
+	.rodata     start:0x00000270 end:0x000003B4 align:8
+	.data start:0x000349E8 end:0x00034A54 align:8
+
+STAGE/stg15_weaponsbed_2p/region_query.c:
+	.text       start:0x0000B050 end:0x0000B17C
+	.rodata     start:0x000003B8 end:0x000003C4
+	.bss start:0x000006A0 end:0x000006A4 align:8
+
+STAGE/stg15_weaponsbed_2p/big_splash.c:
+	.rodata      start:0x000003C8 end:0x00000450
+	.data        start:0x00034A58 end:0x00035871 align:8
+	.bss         start:0x000006B0 end:0x000006B4 align:8
+	.text        start:0x0000B17C end:0x0000B24C
+	.text        start:0x0000B24C end:0x0000BCAC
+
+STAGE/stg15_weaponsbed_2p/blended_radius_chunk_draw.c:
+	.text       start:0x0000BCAC end:0x0000BD9C
+	.rodata     start:0x00000450 end:0x00000458
+
+
+STAGE/stg15_weaponsbed_2p/ef_crash3d.c:
+	.text       start:0x0000BD9C end:0x0000E9B0
+	.rodata     start:0x00000458 end:0x000004C4
+
+STAGE/stg15_weaponsbed_2p/falling_particle.c:
+	.text       start:0x0000E9B0 end:0x0000EC0C
+	.rodata     start:0x000004C8 end:0x000004F0
+	.data       start:0x00035DE8 end:0x00035E20
+
+STAGE/stg15_weaponsbed_2p/flash_effect.c:
+	.text       start:0x0000EC0C end:0x0000F268
+	.rodata     start:0x000004F0 end:0x00000528
+	.data start:0x00035EC8 end:0x00035F28 align:8
+
+common/item_icons.c:
+	.text       start:0x0000F268 end:0x0000FCDC
+	.rodata     start:0x00000528 end:0x00000570
+
+common/spark_particle.c:
+	.text       start:0x0000FCDC end:0x0000FFE8
+	.rodata     start:0x00000570 end:0x00000598
+
+STAGE/stg15_weaponsbed_2p/stage_fog.c:
+	.text       start:0x0000FFE8 end:0x00010710
+	.rodata     start:0x00000598 end:0x000005C0
+	.bss start:0x000006C0 end:0x000006D8 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x00010710 end:0x00010FA0
+	.rodata     start:0x000005C0 end:0x00000604
+
+STAGE/stg15_weaponsbed_2p/ring_seed_effect.c:
+	.text       start:0x00010FA0 end:0x00011648
+	.rodata     start:0x00000608 end:0x00000624
+	.data       start:0x000364C8 end:0x000364E0
+	.bss        start:0x000006D8 end:0x000006E0
+
+STAGE/stg15_weaponsbed_2p/smoke_particle.c:
+	.text       start:0x00011648 end:0x0001256C
+	.rodata     start:0x00000628 end:0x00000690
+	.data       start:0x000364E0 end:0x000365F0
+
+STAGE/stg15_weaponsbed_2p/collision_volume.c:
+	.text       start:0x0001256C end:0x00012910
+	.rodata     start:0x00000690 end:0x00000698
+	.data start:0x000365F0 end:0x000366E0 align:8
+
+common/sine_particle.c:
+	.text       start:0x00012910 end:0x00012F78
+	.rodata     start:0x00000698 end:0x000006CC
+
+common/drift_particle.c:
+	.text       start:0x00012F78 end:0x00013748
+	.rodata     start:0x000006D0 end:0x0000070C
+
+STAGE/stg15/collision_marker.c:
+	.text       start:0x00013748 end:0x000138B8
+	.data       start:0x00036950 end:0x000369B0
+
+common/snow_particle.c:
+	.text       start:0x000138B8 end:0x000142D0
+	.rodata     start:0x00000710 end:0x00000750
+
+common/randomized_particle.c:
+	.text       start:0x000142D0 end:0x000146F4
+	.rodata     start:0x00000750 end:0x0000077C
+
+STAGE/stg15_weaponsbed_2p/six_point_particle.c:
+	.text       start:0x000146F4 end:0x00014EFC
+	.rodata     start:0x00000780 end:0x000007A4
+	.data       start:0x00036C40 end:0x00036C78 align:8
+	.bss start:0x000006E0 end:0x000006EC align:8
+
+STAGE/stg15_weaponsbed_2p/ef_tsuchi.c:
+	.text       start:0x00014EFC end:0x000150B8
+	.rodata     start:0x000007A8 end:0x000007D0
+	.data start:0x00036C78 end:0x00036D0C align:8
+
+common/expanding_effect.c:
+	.text       start:0x000150B8 end:0x000153B4
+	.rodata     start:0x000007D0 end:0x000007F0
+
+OBJECT/wphole.c:
+	.text       start:0x000153B4 end:0x000163F4
+	.rodata     start:0x000007F0 end:0x00000840
+
+common/stage_message_files_with_dense_tables.c:
+	.text       start:0x000163F4 end:0x00016734
+
+
+
+
+stg15D/assets/debris_task_state.c:
+	.bss start:0x000006B8 end:0x000006C0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+stg15D/assets/hint_box_message_state.c:
+	.bss start:0x00000D80 end:0x00000D84 align:8
+
+
+
+
+
+stg15D/triple_spring.c:
+	.text       start:0x00016734 end:0x00016BD0
+	.rodata     start:0x00000840 end:0x0000085C
+
+STAGE/stg15_weapons_bed_2p/dash_pad.c:
+	.text       start:0x00016BD0 end:0x000170F4
+	.rodata     start:0x00000860 end:0x00000880
+	.bss start:0x000006F0 end:0x000006F4 align:8
+
+
+common/mobile_land_repeat.c:
+	.text       start:0x000170F4 end:0x00017578
+	.rodata     start:0x00000880 end:0x0000089C
+
+STAGE/stg15_weaponsbed_2p/model_animation.c:
+	.text       start:0x00017578 end:0x00017774
+
+
+stg15D/assets/chao_key_runtime_controls.c:
+	.data start:0x0003B698 end:0x0003B6E8 align:8
+
+stg15D/assets/chao_pipe_collision.c:
+	.data start:0x0003C1C0 end:0x0003C204 align:8
+
+STAGE/stg15_weapons_bed_2p/bunchin_physics.c:
+	.text       start:0x00017774 end:0x00018BD0
+	.rodata     start:0x000008A0 end:0x000008E4
+	.data start:0x00039B00 end:0x0003AE94 align:32
+	.bss start:0x000006F8 end:0x000006FC align:8
+
+STAGE/stg15_weaponsbed_2p/chao_key.c:
+	.text       start:0x00018BD0 end:0x00019690
+	.rodata     start:0x000008E8 end:0x00000934
+	.bss        start:0x00000700 end:0x00000704
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00019690 end:0x00019A44
+	.rodata     start:0x00000938 end:0x00000958
+
+STAGE/stg15_weaponsbed_2p/o_container_chao.c:
+	.text       start:0x00019A44 end:0x0001A3B4
+	.rodata     start:0x00000958 end:0x000009A0
+	.bss start:0x00000708 end:0x0000070C align:8
+	.data       start:0x0003C980 end:0x0003C9B0 align:8
+
+STAGE/stg15_weapons_bed_2p/iron_container.c:
+	.text       start:0x0001A3B4 end:0x0001AFCC
+	.rodata     start:0x000009A0 end:0x000009E8
+	.data       start:0x0003C9C0 end:0x0003D6A8 align:32
+	.bss start:0x00000710 end:0x00000714 align:8
+
+stg15D/assets/capture_registry_storage.c:
+	.bss start:0x00000298 end:0x000006A0 align:8
+
+OBJECT/shared/wood_container/wood_container.c:
+	.text       start:0x0001AFCC end:0x0001BE10
+	.rodata     start:0x000009E8 end:0x00000A3C
+	.bss start:0x00000718 end:0x0000071C align:8
+
+stg15D/assets/stage_dialogue_state.c:
+	.bss start:0x00000DA0 end:0x00000DB0 align:8
+
+common/ring_placement.c:
+	.text       start:0x0001BE10 end:0x0001C760
+	.rodata     start:0x00000A40 end:0x00000A54
+
+
+stg15D/assets/object_fog_state.c:
+	.bss start:0x000006A8 end:0x000006AC align:8
+
+
+STAGE/stg15_weaponsbed_2p/placement_target_registry.c:
+	.text       start:0x0001D164 end:0x0001DD40
+	.rodata     start:0x00000A78 end:0x00000A98
+	.bss start:0x00000728 end:0x00000D70 align:8
+
+stg15D/assets/expanding_models.c:
+	.data start:0x00036D10 end:0x0003746D align:8
+
+stg15D/assets/triple_spring_models.c:
+	.data       start:0x00037480 end:0x00038DB0 align:32
+
+
+stg15D/assets/sikake_07_model.c:
+	.data start:0x00038DB0 end:0x00038EE0 align:8
+
+
+stg15D/assets/chao_key_models.c:
+	.data start:0x0003AE98 end:0x0003B698 align:8
+
+stg15D/assets/chao_pipe_model.c:
+	.data start:0x0003B6E8 end:0x0003C1C0 align:8
+
+stg15D/assets/sikake_38_39_models.c:
+	.data start:0x0003C220 end:0x0003C818 align:32
+
+
+stg15D/assets/wood_container_models.c:
+	.data start:0x0003D6C0 end:0x0003E698 align:32
+
+stg15D/assets/ring_target_models.c:
+	.data start:0x0003E698 end:0x0003F744 align:8
+
+STAGE/stg15_weaponsbed_2p/particle_emitter.c:
+	.text       start:0x0001DD40 end:0x0001E714
+	.rodata     start:0x00000A98 end:0x00000AC8
+	.data       start:0x0003F748 end:0x0003F7C4
+
+stg15D/assets/interaction_models.c:
+	.data start:0x0004BCA0 end:0x0004DA30 align:32
+
+STAGE/stg15_weaponsbed_2p/assets/interaction_messages.c:
+	.data start:0x0004DA30 end:0x0004DAC8 align:8
+
+STAGE/stg15_weaponsbed_2p/assets/upgrade_item_models.c:
+	.data       start:0x0004DAC8 end:0x000630B6 align:8
+
+
+STAGE/shared/emerald_with_pickup/emerald.c:
+	.text       start:0x0001E714 end:0x00021524
+	.rodata     start:0x00000AC8 end:0x00000B20
+	.bss start:0x00000D70 end:0x00000D74 align:8
+
+
+STAGE/stg15_weaponsbed_2p/goal_ring.c:
+	.text       start:0x00021524 end:0x00022840
+	.rodata     start:0x00000B20 end:0x00000B78
+	.bss        start:0x00000D78 end:0x00000D7C
+	.data       start:0x000405C0 end:0x00045EA8 align:8
+
+
+STAGE/stg15_weapons_bed_2p/hint_box.c:
+	.text       start:0x00022908 end:0x00023328
+	.rodata     start:0x00000B78 end:0x00000BA4
+	.data       start:0x00045EA8 end:0x00046D88 align:8
+
+STAGE/stg15_weaponsbed_2p/rotating_platform.c:
+	.text       start:0x00023328 end:0x00023E94
+	.rodata     start:0x00000BA8 end:0x00000BD0
+	.data       start:0x00046D88 end:0x000487D4 align:8
+	.bss        start:0x00000D88 end:0x00000D8C
+
+STAGE/stg15_weaponsbed_2p/ground_item_controller.c:
+	.text       start:0x00023E94 end:0x0002503C
+	.rodata     start:0x00000BD0 end:0x00000C08
+	.data       start:0x000487E0 end:0x000497AB align:32
+	.bss start:0x00000D90 end:0x00000D94 align:8
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg15_weapons_bed_2p/item_monitor.c:
+	.text       start:0x0002503C end:0x00025BB8
+	.text       start:0x00025BB8 end:0x00025CE4
+	.rodata     start:0x00000C08 end:0x00000C44
+	.data       start:0x000497B0 end:0x0004A258 align:8
+
+STAGE/stg15_weaponsbed_2p/floating_reward.c:
+	.text       start:0x00025CE4 end:0x00026AE4
+	.text       start:0x00026AE4 end:0x00026AE8
+	.text       start:0x00026AE8 end:0x00026B18
+	.data       start:0x0004A258 end:0x0004ABBC
+	.rodata     start:0x00000C48 end:0x00000C98
+
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x00026B18 end:0x000274CC
+	.rodata     start:0x00000C98 end:0x00000CE4
+
+STAGE/stg15_weaponsbed_2p/kd_door.c:
+	.text       start:0x000274CC end:0x00027EE8
+	.rodata     start:0x00000CE8 end:0x00000D20
+
+STAGE/stg15_weaponsbed_2p/conditional_item.c:
+	.text       start:0x00027EE8 end:0x00028100
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00028100 end:0x00029074
+	.rodata     start:0x00000D20 end:0x00000D50
+
+common/conditional_spring.c:
+	.text       start:0x00029074 end:0x000293A8
+
+STAGE/stg15_weaponsbed_2p/kd_warp_hole.c:
+	.text       start:0x000293A8 end:0x0002A5C4
+	.rodata     start:0x00000D50 end:0x00000D78
+
+common/stage_interaction.c:
+	.text       start:0x0002A5C4 end:0x0002B028
+	.rodata     start:0x00000D78 end:0x00000DA8
+
+STAGE/stg15_weaponsbed_2p/upgrade_item.c:
+	.text       start:0x0002B028 end:0x0002D178
+	.rodata     start:0x00000DA8 end:0x00000E18
+	.data start:0x000630B8 end:0x000636B8 align:8
+	.bss start:0x00000D98 end:0x00000DA0 align:8
+
+STAGE/stg15_weapons_bed_2p/omochao_fallback_dialogue.c:
+	.text       start:0x0002D178 end:0x0002D890
+	.text       start:0x0002D890 end:0x00031C9C
+	.rodata     start:0x00000E18 end:0x00000EFC
+	.data       start:0x000636C0 end:0x00068544 align:32
+
+STAGE/stg15_weaponsbed_2p/fragment_collapse.c:
+	.text       start:0x00031C9C end:0x00032768
+	.rodata     start:0x00000F00 end:0x00000F48
+	.bss        start:0x00000DB0 end:0x00000DB8
+
+OBJECT/o_ring.c:
+	.text       start:0x000327C4 end:0x00034A80
+	.rodata     start:0x00000F48 end:0x00000FE0
+	.data       start:0x0006AA00 end:0x0006C280
+	.bss        start:0x00000DB8 end:0x00000DC8
+
+
+STAGE/stg15_weapons_bed_2p/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00034AA8 end:0x0003670C
+	.rodata     start:0x00000FE0 end:0x00001078
+	.data       start:0x0006C280 end:0x0006FF4C align:32
+
+STAGE/stg15_weapons_bed_2p/switch_movable.c:
+	.text       start:0x0003670C end:0x000383BC
+	.rodata     start:0x00001078 end:0x00001108
+	.data       start:0x0006FF60 end:0x00072EE0 align:32
+
+STAGE/stg15_weapons_bed_2p/savepoint.c:
+	.text       start:0x000383BC end:0x0003944C
+	.rodata     start:0x00001108 end:0x0000113C
+	.data       start:0x00072EE0 end:0x0007523C align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x00039AB0 end:0x0003AF5C
+	.rodata     start:0x00001140 end:0x00001190
+
+common/qfabsf.c:
+	.text       start:0x0003AF5C end:0x0003AF7C
+
+STAGE/stg15_weaponsbed_2p/o_skull.c:
+	.text       start:0x0003AF7C end:0x0003B7B4
+	.rodata     start:0x00001190 end:0x000011C8
+
+STAGE/stg15_weaponsbed_2p/soap_switch.c:
+	.text       start:0x0003B7B4 end:0x0003B9A0
+
+STAGE/stg15_weaponsbed_2p/falling_placement.c:
+	.text       start:0x0003B9A0 end:0x0003BD44
+	.rodata     start:0x000011C8 end:0x000011F0
+
+OBJECT/o_spring.c:
+	.text       start:0x0003BD44 end:0x0003CE68
+	.rodata     start:0x000011F0 end:0x0000124C
+	.bss        start:0x00000DE0 end:0x00000DE4
+
+common/phase_particle.c:
+	.text       start:0x0003CE68 end:0x0003E1BC
+	.rodata     start:0x00001250 end:0x000012AC
+
+
+
+STAGE/stg15_weaponsbed_2p/bouncing_switch.c:
+	.text       start:0x0003E1BC end:0x0003E250
+	.text       start:0x0003E250 end:0x0003E2C8
+	.text       start:0x0003E2C8 end:0x0003FA00
+	.rodata     start:0x000012B0 end:0x00001338
+
+
+STAGE/stg15_weapons_bed_2p/spring_player_platform.c:
+	.text       start:0x0003FA00 end:0x00040F48
+	.rodata     start:0x00001338 end:0x00001398
+	.data       start:0x0007C9A0 end:0x0007E68C align:32
+
+stg15D/assets/chunk_prop_resources.c:
+	.data start:0x0007E690 end:0x0007EBF8 align:8
+
+
+stg15D/assets/bomb_attachment_assets.c:
+	.data start:0x0007FAD0 end:0x00080878 align:8
+
+stg15D/assets/attachment_bullet_assets.c:
+	.data start:0x00080878 end:0x00080C78 align:8
+
+stg15D/assets/expanding_projectile_resources.c:
+	.data start:0x00080C78 end:0x00081248 align:8
+
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text       start:0x00040F48 end:0x00041200
+	.rodata     start:0x00001398 end:0x000013A0
+
+
+
+common/streak.c:
+	.text       start:0x00041360 end:0x00041914
+	.rodata     start:0x000013A8 end:0x000013D0
+
+
+STAGE/stg15_weaponsbed_2p/enemy_bomb.c:
+	.text       start:0x00041914 end:0x00043390
+	.rodata     start:0x000013D0 end:0x00001464
+	.data start:0x0007EBF8 end:0x0007FAD0 align:8
+
+common/attachment_projectile.c:
+	.text       start:0x00043390 end:0x00044330
+	.rodata     start:0x00001468 end:0x000014C0
+
+
+
+
+common/shrinking_sprite.c:
+	.text       start:0x00044330 end:0x000448A0
+	.rodata     start:0x000014C0 end:0x00001500
+
+common/enemy_bullet.c:
+	.text       start:0x000448A0 end:0x00045608
+	.rodata     start:0x00001500 end:0x00001544
+
+STAGE/stg15/enemy_laser.c:
+	.text       start:0x00045608 end:0x00046178
+	.rodata     start:0x00001548 end:0x00001580
+
+STAGE/stg15_weaponsbed_2p/enemy_light_particle_queue.c:
+	.text       start:0x00046178 end:0x00046494
+	.rodata     start:0x00001580 end:0x000015F0
+	.bss        start:0x00000E18 end:0x00002E20 align:8
+
+
+OBJECT/shared/enemy_light/billboard/enemy_light_billboard.c:
+	.text       start:0x00046494 end:0x000468E4
+	.rodata     start:0x000015F0 end:0x00001614
+	.bss        start:0x00002E20 end:0x00002E24
+
+
+STAGE/stg15_weapons_bed_2p/timed_burst_texture_state.c:
+	.text       start:0x000468E4 end:0x00047E54
+	.rodata     start:0x00001618 end:0x000016D4
+	.data       start:0x00081248 end:0x000831AB
+	.bss start:0x00002E28 end:0x00002E2C align:8
+
+
+
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x00047E54 end:0x0004A39C
+	.rodata     start:0x000016D8 end:0x00001774
+	.data       start:0x0008B570 end:0x0008B5BC
+	.bss start:0x00002E30 end:0x00002E44 align:8
+
+
+
+
+
+
+
+STAGE/stg15_weapons_bed_2p/kyoko_enemy.c:
+	.text        start:0x000515D0 end:0x00053A30
+	.rodata      start:0x000019B0 end:0x00001A70
+	.data        start:0x000A5D58 end:0x000A97C4 align:8
+	.bss         start:0x00002E90 end:0x00002E94 align:8
+
+
+STAGE/stg15_weaponsbed_2p/stage_light_file_loader.c:
+	.text       start:0x00006464 end:0x000067E4
+	.data       start:0x000349E0 end:0x000349E8
+
+
+common/message_cycle.c:
+	.text       start:0x0003944C end:0x00039AB0
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg15_weaponsbed_2p/stage_render_resources.c:
+	.text       start:0x0001C760 end:0x0001D164
+	.rodata     start:0x00000A58 end:0x00000A78
+	.bss        start:0x00000720 end:0x00000724
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00032768 end:0x000327C4
+
+
+STAGE/stg15_weapons_bed_2p/ai_enemy.c:
+	.text       start:0x0004C478 end:0x0004EF24
+	.rodata     start:0x00001848 end:0x00001920
+	.data       start:0x00092600 end:0x000A21E0
+	.bss start:0x00002E50 end:0x00002E88 align:8
+
+STAGE/stg15_weapons_bed_2p/textured_ground_enemy_local_state.c:
+	.text       start:0x0004A39C end:0x0004C478
+	.rodata     start:0x00001778 end:0x00001848
+	.data       start:0x0008B5C0 end:0x000925F4 align:8
+	.bss start:0x00002E48 end:0x00002E50 align:8
+
+
+common/message_file_cache.c:
+	.text       start:0x00022840 end:0x00022908
+
+common/range_task_idle.c:
+	.text       start:0x00034A80 end:0x00034AA8
+
+
+common/chunk_prop.c:
+	.text       start:0x00041200 end:0x00041360
+	.rodata     start:0x000013A0 end:0x000013A4
+
+STAGE/stg15_weaponsbed_2p/pulsing_prop.c:
+	.text       start:0x0000545C end:0x000056EC
+
+STAGE/stg15_weaponsbed_2p/assets/axis_scene_model.c:
+	.data       start:0x0002B460 end:0x0002C4A4 align:32
+
+STAGE/stg15_weaponsbed_2p/assets/mobile_land_models.c:
+	.data       start:0x00038EE0 end:0x00039AE8 align:8
+
+STAGE/stg15_weaponsbed_2p/assets/collectible_models.c:
+	.data       start:0x0003F7C8 end:0x000405BD align:8
+
+
+STAGE/stg15_weaponsbed_2p/assets/sikake_solid_and_effect_settings.c:
+	.data       start:0x0004ABC0 end:0x0004BC88 align:32
+
+
+# Weapons Bed 2P catalogue, collision, and actor resources.
+
+
+
+
+STAGE/stg15_weaponsbed_2p/assets/hint_box_render_settings.c:
+	.data start:0x00078358 end:0x00078420 align:8
+
+STAGE/stg15_weaponsbed_2p/assets/sikake_25_geometry.c:
+	.data       start:0x00078420 end:0x00079094 align:8
+
+
+STAGE/stg15_weaponsbed_2p/assets/kumi_root_models_and_motions.c:
+	.data       start:0x00087198 end:0x00089476 align:8
+
+
+
+
+
+STAGE/stg15_weaponsbed_2p/assets/ring_and_thrust_particles.c:
+	.data start:0x000366E0 end:0x00036950 align:8
+
+STAGE/stg15_weaponsbed_2p/assets/snow_and_splash_particles.c:
+	.data start:0x000369B0 end:0x00036C40 align:8
+
+
+
+STAGE/stg15_weaponsbed_2p/assets/chao_key_box_display_resources.c:
+	.data start:0x0003C818 end:0x0003C980 align:8
+
+
+
+STAGE/stg15_weaponsbed_2p/assets/fragment_collapse_resources.c:
+	.data start:0x0006A958 end:0x0006AA00 align:8

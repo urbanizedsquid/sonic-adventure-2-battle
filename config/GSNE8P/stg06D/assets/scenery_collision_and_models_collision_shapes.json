@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_materials_1!.data:0x677e8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_materials_1"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_materials_2!.data:0x679b0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_materials_2"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_materials_3!.data:0x67aa8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_materials_3"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_object_1_model_points!.data:0x67698",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_object_1_model_points"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_points_3!.data:0x679e8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_points_3"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_points_4!.data:0x67ae4",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_points_4"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_vectors_1!.data:0x67710",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_vectors_1"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_vectors_3!.data:0x67a18",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_vectors_3"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_vectors_4!.data:0x67b2c",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_vectors_4"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_object_2_model_points!.data:0x67830",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_object_2_model_points"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_vectors_2!.data:0x678c0",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_vectors_2"
+    }
+  ]
+}

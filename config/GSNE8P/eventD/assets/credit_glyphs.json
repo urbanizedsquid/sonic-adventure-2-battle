@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "EventCreditGlyphsFloatConstant_01!.rodata:0x420",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditGlyphsFloatConstant_01"
+    },
+    {
+      "symbol": "EventCreditGlyphsFloatConstant_02!.rodata:0x424",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditGlyphsFloatConstant_02"
+    },
+    {
+      "symbol": "EventCreditGlyphsFloatConstant_03!.rodata:0x428",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditGlyphsFloatConstant_03"
+    },
+    {
+      "symbol": "EventCreditGlyphsFloatConstant_04!.rodata:0x42c",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditGlyphsFloatConstant_04"
+    },
+    {
+      "symbol": "EventCreditLineFloatConstant_01!.rodata:0x430",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditLineFloatConstant_01"
+    },
+    {
+      "symbol": "EventCreditLineFloatConstant_02!.rodata:0x434",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditLineFloatConstant_02"
+    },
+    {
+      "symbol": "EventCreditLineFloatConstant_03!.rodata:0x438",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditLineFloatConstant_03"
+    },
+    {
+      "symbol": "EventCreditLineFloatConstant_04!.rodata:0x43c",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditLineFloatConstant_04"
+    },
+    {
+      "symbol": "EventCreditLineFloatConstant_05!.rodata:0x440",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditLineFloatConstant_05"
+    },
+    {
+      "symbol": "EventCreditLineFloatConstant_06!.rodata:0x444",
+      "format": "asset:f32",
+      "name": "ASSET_EventCreditLineFloatConstant_06"
+    }
+  ]
+}

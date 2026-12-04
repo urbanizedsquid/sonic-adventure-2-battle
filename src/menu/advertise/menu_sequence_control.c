@@ -1,0 +1,9 @@
+#include <include/menu/advertise/menu_states_private.h>
+
+MenuControl advertise_menu_sequence_control_menu_control;
+int advertiseModeMenuExitRequested;
+int versusMenuTransitionCountdown;
+int versusMenuDisconnectHandled;
+int tutorialStopSpeechBeforeAdvance;
+int tutorialPromptIdleFrames;
+ChoiceState advertise_menu_sequence_control_choice_state;

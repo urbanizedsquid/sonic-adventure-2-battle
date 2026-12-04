@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_firemouth_models_collision_shapes!.data:0x8f530",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_death_chamber_firemouth_models_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_firemouth_models_signed_words!.data:0x8f560",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_firemouth_models_signed_words"
+    },
+    {
+      "symbol": "death_chamber_object_mouth_float_100!.data:0x8f564",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_object_mouth_float_100"
+    },
+    {
+      "symbol": "death_chamber_object_mouth_float_20!.data:0x8f568",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_object_mouth_float_20"
+    }
+  ]
+}

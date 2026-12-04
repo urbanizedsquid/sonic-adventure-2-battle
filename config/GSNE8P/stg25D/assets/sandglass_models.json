@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_sandglass_models_chunk_model_polygon_list!.data:0xa0350",
+      "format": "asset:Sint16:918",
+      "name": "ASSET_death_chamber_sandglass_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_sandglass_models_vertex_list!.data:0xa0a7c",
+      "format": "asset:CnkNormalStream176",
+      "name": "ASSET_death_chamber_sandglass_models_vertex_list"
+    }
+  ]
+}

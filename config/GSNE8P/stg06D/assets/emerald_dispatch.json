@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "EmeraldPickupCollision!.data:0x722ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_EmeraldPickupCollision"
+    },
+    {
+      "symbol": "sky_rail_emerald_get_spark_size!.data:0x722e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_722E8"
+    },
+    {
+      "symbol": "sky_rail_emerald_get_spark_velocity_spread!.data:0x722e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_722E4"
+    },
+    {
+      "symbol": "sky_rail_emerald_dispatch_points!.data:0x7231c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_sky_rail_emerald_dispatch_points"
+    }
+  ]
+}

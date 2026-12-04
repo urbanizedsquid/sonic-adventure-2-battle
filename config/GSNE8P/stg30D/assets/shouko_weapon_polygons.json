@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FinalRushDataSemanticRemaining0015a7380015a7d8SignedShortValues!.data:0x15a738",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_FinalRushDataSemanticRemaining0015a7380015a7d8SignedShortValues"
+    }
+  ]
+}

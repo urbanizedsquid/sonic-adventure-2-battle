@@ -1,0 +1,24 @@
+#include "assets/boss_hotshotD/endpoint_beam_sprite_settings.inc"
+
+#include "assets/boss_hotshotD/grobo_beam_pol.inc"
+
+#include <sa2b_types.h>
+
+Sint16 hot_shot_grobo_beam_polygon_stream_signed_halfwords[56] = {
+ASSET_hot_shot_grobo_beam_polygon_stream_signed_halfwords
+};
+
+#define big_foot_grobo_beam_polygon_stream_polygons hot_shot_grobo_beam_polygon_stream_signed_halfwords
+#define big_foot_grobo_effect_model_chunk_object_model_vertex_list hot_shot_grobo_effect_model_chunk_object_model_vertex_list
+#define big_foot_grobo_effect_model_chunk_object_model hot_shot_grobo_effect_model_chunk_object_model
+#define big_foot_grobo_effect_model_chunk_object BeamModel
+#define big_foot_beam_settings BeamSettings
+#define big_foot_beam_rotation BeamRotation
+#define big_foot_grobo_effect_model_texture_animation hot_shot_grobo_effect_model_texture_animation
+#define big_foot_grobo_effect_model_sprite BeamSprite
+#define big_foot_grobo_missile_models_texture_list_2 BeamTextures
+#include "src/OBJECT/shared/assets/enemy/robots/grobo_effect_model.inc"
+
+char hot_shot_grobo_gun_fire_execute_text[] = {
+ASSET_hot_shot_grobo_gun_fire_execute_text
+};

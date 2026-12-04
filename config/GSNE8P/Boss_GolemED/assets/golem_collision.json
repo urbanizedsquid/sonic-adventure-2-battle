@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_boss_golem_exec_text!.data:0x3c9c",
+      "format": "asset:u8:14",
+      "name": "ASSET_egg_golem_eggman_boss_golem_exec_text"
+    },
+    {
+      "symbol": "eggmanGolemBodyFlashGreen!.data:0x3cb0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3CB0"
+    },
+    {
+      "symbol": "eggmanGolemBodyFlashBlue!.data:0x3cb4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3CB4"
+    },
+    {
+      "symbol": "eggmanGolemBodyFlashRed!.data:0x3cac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3CAC"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_collision_settings_signed_words!.data:0x3c98",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_golem_collision_settings_signed_words"
+    }
+  ]
+}

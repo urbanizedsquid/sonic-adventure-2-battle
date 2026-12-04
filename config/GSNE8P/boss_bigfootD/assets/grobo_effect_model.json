@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_beam_rotation!.data:0xc2674",
+      "format": "asset:Fields_R_s32_s32_s32_f32_E",
+      "name": "ASSET_big_foot_beam_rotation"
+    },
+    {
+      "symbol": "big_foot_beam_settings!.data:0xc2664",
+      "format": "asset:Fields_R_s8_u8_Z2_f32_f32_f32_E",
+      "name": "ASSET_big_foot_beam_settings"
+    },
+    {
+      "symbol": "big_foot_grobo_effect_model_texture_animation!.data:0xc2684",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_big_foot_grobo_effect_model_texture_animation"
+    },
+    {
+      "symbol": "big_foot_grobo_effect_model_chunk_object_model_vertex_list!.data:0xc2468",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_big_foot_grobo_effect_model_chunk_object_model_vertex_list"
+    }
+  ]
+}

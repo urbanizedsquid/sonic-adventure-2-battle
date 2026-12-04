@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "bigFootBoxGravityMagnitude!.data:0x3ece0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ECE0"
+    },
+    {
+      "symbol": "bigFootBoxAngularSpeedSpreadY!.data:0x3ec98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3EC98"
+    },
+    {
+      "symbol": "bigFootBoxGroundedSpinDamping!.data:0x3ed1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ED1C"
+    },
+    {
+      "symbol": "bigFootBoxInvertedSpinDamping!.data:0x3ed18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ED18"
+    },
+    {
+      "symbol": "bigFootBoxContactSpinDamping!.data:0x3ed14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ED14"
+    },
+    {
+      "symbol": "bigFootBoxAngularSpeedSpreadX!.data:0x3ec94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3EC94"
+    },
+    {
+      "symbol": "bigFootBoxAngularSpeedSpreadZ!.data:0x3ec9c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3EC9C"
+    },
+    {
+      "symbol": "bigFootBoxGroundedSpinSteeringDivisor!.data:0x3ed10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ED10"
+    },
+    {
+      "symbol": "bigFootBoxInvertedAngleSteeringDivisor!.data:0x3ed04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ED04"
+    },
+    {
+      "symbol": "bigFootBoxInvertedSpinSteeringDivisor!.data:0x3ed08",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ED08"
+    },
+    {
+      "symbol": "bigFootBoxGroundedAngleSteeringDivisor!.data:0x3ed0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ED0C"
+    },
+    {
+      "symbol": "big_foot_object_car_crash_exec_text!.data:0x3ecf0",
+      "format": "asset:u8:19",
+      "name": "ASSET_big_foot_object_car_crash_exec_text"
+    },
+    {
+      "symbol": "bigFootBoxReflectionBillboardSize!.data:0x3eca0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3ECA0"
+    },
+    {
+      "symbol": "big_foot_box_runtime_data_points_1!.data:0x3ecb0",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_big_foot_box_runtime_data_points_1"
+    },
+    {
+      "symbol": "big_foot_box_runtime_data_points_2!.data:0x3ecc8",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_big_foot_box_runtime_data_points_2"
+    },
+    {
+      "symbol": "big_foot_box_runtime_data_vectors_1!.data:0x3ec88",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_box_runtime_data_vectors_1"
+    },
+    {
+      "symbol": "big_foot_box_runtime_data_vectors_2!.data:0x3eca4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_box_runtime_data_vectors_2"
+    },
+    {
+      "symbol": "big_foot_box_runtime_data_vectors_3!.data:0x3ece4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_big_foot_box_runtime_data_vectors_3"
+    }
+  ]
+}

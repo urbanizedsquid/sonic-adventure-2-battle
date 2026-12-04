@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_collision_shapes_01!.data:0xd8f40",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:8",
+      "name": "ASSET_golem_child_collision_shapes_01"
+    },
+    {
+      "symbol": "golem_child_collision_shapes_02!.data:0xd9114",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_golem_child_collision_shapes_02"
+    },
+    {
+      "symbol": "golem_child_unsigned_word!.data:0xd9174",
+      "format": "asset:u32",
+      "name": "ASSET_golem_child_unsigned_word"
+    }
+  ]
+}

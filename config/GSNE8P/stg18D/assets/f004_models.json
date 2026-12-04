@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_5!.data:0x10db60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_10"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_4!.data:0x10db00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_9"
+    }
+  ]
+}

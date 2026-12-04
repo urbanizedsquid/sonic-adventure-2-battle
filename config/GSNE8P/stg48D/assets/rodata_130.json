@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_stacked_layer_fall_acceleration!.rodata:0x130",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_130"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_fall_velocity_multiplier!.rodata:0x134",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_134"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_fall_dust_horizontal_extent!.rodata:0x138",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_138"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_fall_dust_size!.rodata:0x13c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_13C"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_fall_dust_density!.rodata:0x140",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_140"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_collision_child_update_mwp_spd_y_increment!.rodata:0x144",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_144"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_impact_shake_distance_scale!.rodata:0x148",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_148"
+    },
+    {
+      "symbol": "hiddenbase_2p_stacked_layer_init_child_float_value!.rodata:0x14c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_14C"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_collision_child_update_flash_size!.rodata:0x150",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_150"
+    },
+    {
+      "symbol": "hiddenbase_2p_stacked_layer_init_child_float_value_2!.rodata:0x154",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_154"
+    },
+    {
+      "symbol": "hiddenbase_2p_stacked_layer_init_child_float_value_3!.rodata:0x158",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_158"
+    },
+    {
+      "symbol": "hiddenbase_2p_stacked_layer_init_child_float_value_4!.rodata:0x15c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_48_rodata_15C"
+    }
+  ]
+}

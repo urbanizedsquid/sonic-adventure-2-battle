@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_points_01!.data:0xd2450",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_points_01"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_vectors_01!.data:0xd2510",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_vectors_01"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_texcoords!.data:0xd25d0",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_texcoords"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_ginja_materials_01!.data:0xd26b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_ginja_materials_01"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_ginja_materials_02!.data:0xd2700",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_ginja_materials_02"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_ginja_materials_03!.data:0xd2708",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_ginja_materials_03"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_byte_stream_01!.data:0xd2720",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_byte_stream_01"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_byte_stream_02!.data:0xd2760",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_byte_stream_02"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_byte_stream_03!.data:0xd27a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_byte_stream_03"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_signed_halfwords!.data:0xd2880",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_lbl_30_data_D2880"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_vertex_commands!.data:0xd29b4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_vertex_commands"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_ninja_materials!.data:0xd2b58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_ninja_materials"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_mesh_sets_02_polygon_indices!.data:0xd2b6c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_points_02!.data:0xd2be8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_points_02"
+    },
+    {
+      "symbol": "final_rush_sikake_22_31_32_models_vectors_02!.data:0xd2ca8",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_final_rush_sikake_22_31_32_models_vectors_02"
+    }
+  ]
+}

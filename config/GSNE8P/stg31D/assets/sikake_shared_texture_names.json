@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "GreenHillSikakeSharedTextureNamesPositions!.data:0x84c18",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_GreenHillSikakeSharedTextureNamesPositions"
+    },
+    {
+      "symbol": "GreenHillSikakeSharedTextureNamesVectors!.data:0x84e1c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_GreenHillSikakeSharedTextureNamesVectors"
+    }
+  ]
+}

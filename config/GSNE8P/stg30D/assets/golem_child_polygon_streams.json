@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_golem_child_linked_models_polygons_01!.data:0x1547c8",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_final_rush_golem_child_linked_models_polygons_01"
+    },
+    {
+      "symbol": "final_rush_golem_child_model_catalog_01_model_polygons!.data:0x157228",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_final_rush_golem_child_model_catalog_01_model_polygons"
+    },
+    {
+      "symbol": "final_rush_golem_child_models_aaafc_polygons_01!.data:0x155850",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_final_rush_golem_child_models_aaafc_polygons_01"
+    }
+  ]
+}

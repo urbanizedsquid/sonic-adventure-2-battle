@@ -1,0 +1,22 @@
+#include "assets/stg59D/pyramid_wood_container.inc"
+
+#include <sa2b_types.h>
+#include <samt/sonic/sound.h>
+
+const SE_TBL death_chamber_2p_scene_sound_entry_se_tbl_values[11] __attribute__((aligned(8))) = {
+ASSET_death_chamber_2p_scene_sound_entry_se_tbl_values
+};
+
+const SE_ENTRY death_chamber_2p_scene_sound_entry_se_entry = {
+#include "assets/stg59D/death_chamber_2p_scene_sound_entry_se_entry.inc"
+    death_chamber_2p_scene_sound_entry_se_entry_fields_0((SE_TBL *)death_chamber_2p_scene_sound_entry_se_tbl_values)
+};
+
+#define ObjectContwood ObjectWoodContainer
+#define ObjectWoodContainerDest PyramidWoodContainerDest
+#define ObjectWoodContainerExec ObjectContwoodUpdate
+#define ObjectWoodContainerDisp PyramidWoodContainerDisp
+#define death_chamber_stage_texture_lists_20 short_pyramid_2p_motion_bank_texture_list
+#define death_chamber_stage_ginja_models_1 short_pyramid_2p_sikake_18_19_models_model
+#define death_chamber_stg59_d_30_wood_fragment_spec_records death_chamber_2p_sikake_18_19_models_iron_fragment_spec_values
+#define death_chamber_stage_collision_shapes_4 death_chamber_2p_sikake_18_19_models_collision_shapes

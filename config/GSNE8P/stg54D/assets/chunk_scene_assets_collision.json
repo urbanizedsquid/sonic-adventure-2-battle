@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_collision_shapes!.data:0x68e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_float_value!.data:0x694c",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_float_value"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_signed_word!.data:0x6948",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_signed_word"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_model_01_polygon_commands!.data:0x4d18",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_model_01_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_vertex_commands_01!.data:0x4d4c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_vertex_commands_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_model_02_polygon_commands!.data:0x4e28",
+      "format": "asset:Sint16:938",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_model_02_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_vertex_commands_02!.data:0x557c",
+      "format": "asset:CnkDiffuseStream202",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_vertex_commands_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_ninja_materials!.data:0x6240",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_model_mesh_sets_polygon_indices!.data:0x6254",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_points!.data:0x63f0",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_points"
+    },
+    {
+      "symbol": "pyramid_cave_2p_pot_wall_geometry_vectors!.data:0x6630",
+      "format": "asset:NJS_VECTOR:48",
+      "name": "ASSET_pyramid_cave_2p_pot_wall_geometry_vectors"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+#include "assets/boss_bigbogyD/golem_child_nine_vertices.inc"
+
+
+ASSET_shared_golem_child_models_vertices_copy_3

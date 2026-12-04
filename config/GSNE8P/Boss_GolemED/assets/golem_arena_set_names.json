@@ -1,0 +1,229 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_3_spring_label!.data:0xca048",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_3_spring_label"
+    },
+    {
+      "symbol": "egg_golem_eggman_balloon_text!.data:0xca080",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_balloon_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_bigjump_text!.data:0xca094",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_bigjump_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_bunchin_text!.data:0xca0b0",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_bunchin_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_chaopipe_text!.data:0xca0b8",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_chaopipe_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_contiron_text!.data:0xca0d4",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_contiron_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_contwood_text!.data:0xca0c8",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_contwood_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_dmyobj_text!.data:0xca17c",
+      "format": "asset:u8:7",
+      "name": "ASSET_egg_golem_eggman_dmyobj_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_dynamite_text!.data:0xca104",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_dynamite_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_ai_text!.data:0xca12c",
+      "format": "asset:u8:5",
+      "name": "ASSET_egg_golem_eggman_e_ai_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_emi_text!.data:0xca124",
+      "format": "asset:u8:6",
+      "name": "ASSET_egg_golem_eggman_e_emi_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_ghost_text!.data:0xca15c",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_e_ghost_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_kumi_text!.data:0xca11c",
+      "format": "asset:u8:7",
+      "name": "ASSET_egg_golem_eggman_e_kumi_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_kyoko_text!.data:0xca134",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_e_kyoko_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_namie_text!.data:0xca13c",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_e_namie_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_shouko_text!.data:0xca144",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_e_shouko_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_e_sw_shouko_text!.data:0xca150",
+      "format": "asset:u8:12",
+      "name": "ASSET_egg_golem_eggman_e_sw_shouko_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_effobj0_label!.data:0xca174",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_effobj0_label"
+    },
+    {
+      "symbol": "egg_golem_eggman_emerald_text!.data:0xca0fc",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_emerald_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_goalring_text!.data:0xca0f0",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_goalring_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_ironball2_label!.data:0xca088",
+      "format": "asset:u8:10",
+      "name": "ASSET_egg_golem_eggman_ironball2_label"
+    },
+    {
+      "symbol": "egg_golem_eggman_itembox_text!.data:0xca06c",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_itembox_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_itemboxair_text!.data:0xca074",
+      "format": "asset:u8:11",
+      "name": "ASSET_egg_golem_eggman_itemboxair_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_kasoku_text!.data:0xca050",
+      "format": "asset:u8:7",
+      "name": "ASSET_egg_golem_eggman_kasoku_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_levupdai_text!.data:0xca110",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_levupdai_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_light_sw_text!.data:0xca004",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_light_sw_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_misssile_text!.data:0xca0a4",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_misssile_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_modmod_text!.data:0xca010",
+      "format": "asset:u8:7",
+      "name": "ASSET_egg_golem_eggman_modmod_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_ori_text!.data:0xca0c4",
+      "format": "asset:u8:4",
+      "name": "ASSET_egg_golem_eggman_ori_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_ring_text!.data:0xca018",
+      "format": "asset:u8:5",
+      "name": "ASSET_egg_golem_eggman_ring_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_ringcirc_text!.data:0xca02c",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_ringcirc_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_ringline_text!.data:0xca020",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_ringline_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_rocketk_text!.data:0xca09c",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_rocketk_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_sample_l_text!.data:0xc9fec",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_sample_l_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_sample_m_text!.data:0xc9fe0",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_sample_m_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_samplesw_text!.data:0xc9ff8",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_samplesw_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_savepoint_text!.data:0xca058",
+      "format": "asset:u8:10",
+      "name": "ASSET_egg_golem_eggman_savepoint_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_skull_text!.data:0xca0e0",
+      "format": "asset:u8:6",
+      "name": "ASSET_egg_golem_eggman_skull_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_soap_sw_text!.data:0xca164",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_soap_sw_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_springa_text!.data:0xca038",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_springa_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_springb_text!.data:0xca040",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_springb_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_stoplsd_text!.data:0xca16c",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_stoplsd_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_switch_text!.data:0xca064",
+      "format": "asset:u8:7",
+      "name": "ASSET_egg_golem_eggman_switch_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_udreel_text!.data:0xca0e8",
+      "format": "asset:u8:7",
+      "name": "ASSET_egg_golem_eggman_udreel_text"
+    },
+    {
+      "symbol": "egg_golem_eggman_ugokidai_text!.data:0xca184",
+      "format": "asset:u8:9",
+      "name": "ASSET_egg_golem_eggman_ugokidai_text"
+    }
+  ]
+}

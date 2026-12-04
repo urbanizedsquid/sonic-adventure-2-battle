@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_2p_textured_ground_enemy_data_4!.data:0x10c98c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_A2_s16_E_R_s16_s16_A1_A7_A2_s16_E_R_s16_s16_A1_A7_A2_s16_E_E",
+      "name": "ASSET_lbl_59_data_10C98C"
+    },
+    {
+      "symbol": "textured_ground_enemy_collision_shapes!.data:0x10ca28",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_textured_ground_enemy_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_resource_dispatch_vector_keys_01!.data:0x10c8e0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_2p_ground_enemy_resource_dispatch_vector_keys_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_resource_dispatch_vector_keys_02!.data:0x10c900",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_2p_ground_enemy_resource_dispatch_vector_keys_02"
+    }
+  ]
+}

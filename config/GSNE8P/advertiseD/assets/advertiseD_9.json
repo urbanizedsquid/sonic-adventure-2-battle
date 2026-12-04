@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "alphaTitleParticleSpawnXBias!.rodata:0x290",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleParticleSpawnXBias"
+    },
+    {
+      "symbol": "alphaTitleParticleSpawnY!.rodata:0x294",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleParticleSpawnY"
+    },
+    {
+      "symbol": "alphaTitleParticleRejectedSpeedY!.rodata:0x298",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleParticleRejectedSpeedY"
+    },
+    {
+      "symbol": "alphaTitleParticleMinCoordinate!.rodata:0x29c",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleParticleMinCoordinate"
+    },
+    {
+      "symbol": "alphaTitleParticleMaxX!.rodata:0x2a0",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleParticleMaxX"
+    },
+    {
+      "symbol": "alphaTitleLabelWrapY!.rodata:0x2a4",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleLabelWrapY"
+    },
+    {
+      "symbol": "alphaTitleLabelWrapDistance!.rodata:0x2a8",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleLabelWrapDistance"
+    },
+    {
+      "symbol": "alphaTitleParticleBrightness!.rodata:0x2ac",
+      "format": "asset:f32",
+      "name": "ASSET_alphaTitleParticleBrightness"
+    }
+  ]
+}

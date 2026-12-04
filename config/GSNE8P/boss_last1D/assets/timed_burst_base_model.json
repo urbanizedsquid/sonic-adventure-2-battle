@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_timed_burst_base_model_model_polygons!.data:0xf02c8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_boss_last1_timed_burst_base_model_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_timed_burst_base_model_vertices!.data:0xf04f4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_boss_last1_timed_burst_base_model_vertices"
+    }
+  ]
+}

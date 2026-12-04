@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "FlashManagerDefaultGround!.rodata:0x684",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerDefaultGround"
+    },
+    {
+      "symbol": "FlashManagerHorizontalCenter!.rodata:0x67c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerHorizontalCenter"
+    },
+    {
+      "symbol": "FlashManagerPhaseLimit!.rodata:0x670",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerPhaseLimit"
+    },
+    {
+      "symbol": "FlashManagerPhaseStep!.rodata:0x66c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerPhaseStep"
+    },
+    {
+      "symbol": "FlashManagerVelocityRange!.rodata:0x678",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerVelocityRange"
+    },
+    {
+      "symbol": "FlashManagerVelocityScale!.rodata:0x674",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerVelocityScale"
+    },
+    {
+      "symbol": "FlashManagerVerticalCenter!.rodata:0x680",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerVerticalCenter"
+    },
+    {
+      "symbol": "FlashParticleAngleScale!.rodata:0x650",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashParticleAngleScale"
+    },
+    {
+      "symbol": "FlashParticleRandomScale!.rodata:0x658",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashParticleRandomScale"
+    },
+    {
+      "symbol": "FlashParticleTurnDegrees!.rodata:0x654",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashParticleTurnDegrees"
+    }
+  ]
+}

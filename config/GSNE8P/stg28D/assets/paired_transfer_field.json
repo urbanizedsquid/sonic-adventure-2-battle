@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_transfer_trail_full_size!.data:0xe1064",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_E1064"
+    },
+    {
+      "symbol": "pyramid_cave_activation_gcexecutor_float_four!.data:0xe1060",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_activation_gcexecutor_float_four"
+    }
+  ]
+}

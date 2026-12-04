@@ -1,0 +1,18 @@
+#include "assets/stg31D/container_debris_and_collision.inc"
+
+/* Bind the shared debris settings to the existing Eternal Engine resources. */
+#define FinalRushContainerDebrisAndCollisionTextureListPointers stg31_object_texture_groups_pointer_table_01
+#define FinalRushContainerDebrisAndCollisionDebrisPieceValues GreenHillFallingRewardBoxCharacters
+#define final_rush_sikake_38_39_models_texture_list_01 shared_sikake_38_39_models_texture_lists_4
+#define final_rush_sikake_38_39_models_texture_list_02 shared_sikake_38_39_models_texture_lists_5
+#define final_rush_sikake_38_39_models_texture_list_03 shared_sikake_38_39_models_texture_lists_6
+#define final_rush_sikake_38_39_models_model_01 shared_sikake_38_39_models_chunk_models_4
+#define final_rush_sikake_38_39_models_model_02 shared_sikake_38_39_models_chunk_models_5
+#define final_rush_sikake_38_39_models_model_03 shared_sikake_38_39_models_chunk_models_6
+#include "src/STAGE/shared/assets/mechanisms/props/container_debris_and_collision.inc"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+CCL_INFO GreenHillContainerDebrisAndCollisionCollisionShapes[1] = {
+ASSET_GreenHillContainerDebrisAndCollisionCollisionShapes
+};

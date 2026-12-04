@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_vertices!.data:0xb27e4",
+      "format": "asset:Fields_R_u32_u32_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_polygon_list!.data:0xb2684",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_prison_lane_ground_enemy_mode_1_models_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

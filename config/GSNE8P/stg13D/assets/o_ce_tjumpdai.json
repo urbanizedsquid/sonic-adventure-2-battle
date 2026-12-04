@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_materials!.data:0x1412a0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_materials"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_points_1!.data:0x1412f4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_points_1"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_vectors!.data:0x141354",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_vectors"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_materials_1!.data:0x141af8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_materials_1"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_materials_2!.data:0x141b48",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_materials_2"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_materials_3!.data:0x141b50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_materials_3"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_materials_4!.data:0x141b58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_materials_4"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_meshes_1_display_list!.data:0x141b60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_meshes_2_display_list!.data:0x141ba0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_meshes_3_display_list!.data:0x141c00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_geometry_meshes_4_display_list!.data:0x141c20",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_points_2!.data:0x141480",
+      "format": "asset:NJS_POINT3:77",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_points_2"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_textures!.data:0x141950",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_textures"
+    },
+    {
+      "symbol": "city_escape_scenery_object_and_collision_models_vertex_arrays_2_components!.data:0x14181c",
+      "format": "asset:Uint32:77",
+      "name": "ASSET_city_escape_scenery_object_and_collision_models_vertex_arrays_2_components"
+    }
+  ]
+}

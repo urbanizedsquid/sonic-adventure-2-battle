@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ahxGroupedSamples3!.data:0x801d9790",
+      "format": "asset:u8:96",
+      "name": "ASSET_ahxGroupedSamples3"
+    },
+    {
+      "symbol": "ahxGroupedSamples5!.data:0x801d97f0",
+      "format": "asset:u8:384",
+      "name": "ASSET_ahxGroupedSamples5"
+    },
+    {
+      "symbol": "ahxGroupedSamples9!.data:0x801d9970",
+      "format": "asset:u8:3072",
+      "name": "ASSET_ahxGroupedSamples9"
+    },
+    {
+      "symbol": "ahxJointStereoBounds!.data:0x801d96f8",
+      "format": "asset:s32:12",
+      "name": "ASSET_ahxJointStereoBounds"
+    },
+    {
+      "symbol": "ahxPackedSampleMasks!.data:0x801d9728",
+      "format": "asset:s32:10",
+      "name": "ASSET_ahxPackedSampleMasks"
+    },
+    {
+      "symbol": "ahxSampleRates!.data:0x801d96d8",
+      "format": "asset:s32:8",
+      "name": "ASSET_ahxSampleRates"
+    },
+    {
+      "symbol": "ahxScaleFactors!.data:0x801d95d8",
+      "format": "asset:f32:64",
+      "name": "ASSET_ahxScaleFactors"
+    }
+  ]
+}

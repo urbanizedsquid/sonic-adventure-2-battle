@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_render_objects_chunk_object_2_model_polygon_list!.data:0x11bc30",
+      "format": "asset:Sint16:111",
+      "name": "ASSET_egg_golem_eggman_render_objects_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_chunk_object_3_model_polygon_list!.data:0x11bebc",
+      "format": "asset:Sint16:333",
+      "name": "ASSET_egg_golem_eggman_render_objects_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_chunk_object_4_model_polygon_list!.data:0x11c484",
+      "format": "asset:Sint16:129",
+      "name": "ASSET_egg_golem_eggman_render_objects_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_chunk_object_5_model_polygon_list!.data:0x11c764",
+      "format": "asset:Sint16:301",
+      "name": "ASSET_egg_golem_eggman_render_objects_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_signed_halfwords!.data:0x11ce3c",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_egg_golem_eggman_render_objects_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_vertex_list_1!.data:0x11bd10",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_egg_golem_eggman_render_objects_vertex_list_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_vertex_list_2!.data:0x11c158",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_egg_golem_eggman_render_objects_vertex_list_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_vertex_list_3!.data:0x11c588",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_egg_golem_eggman_render_objects_vertex_list_3"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_vertex_list_4!.data:0x11c9c0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_egg_golem_eggman_render_objects_vertex_list_4"
+    },
+    {
+      "symbol": "egg_golem_eggman_render_objects_vertex_list_5!.data:0x11cfac",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_egg_golem_eggman_render_objects_vertex_list_5"
+    }
+  ]
+}

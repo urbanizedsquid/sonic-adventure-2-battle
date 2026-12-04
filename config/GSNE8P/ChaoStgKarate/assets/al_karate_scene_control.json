@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkarateAlKarateSceneControlCharacters_01!.data:0xb38",
+      "format": "asset:u8:24",
+      "name": "ASSET_ChaostgkarateAlKarateSceneControlCharacters_01"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateSceneControlCharacters_02!.data:0xb50",
+      "format": "asset:u8:18",
+      "name": "ASSET_ChaostgkarateAlKarateSceneControlCharacters_02"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateSceneControlCharacters_03!.data:0xb64",
+      "format": "asset:u8:24",
+      "name": "ASSET_ChaostgkarateAlKarateSceneControlCharacters_03"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateSceneControlCharacters_04!.data:0xb7c",
+      "format": "asset:u8:40",
+      "name": "ASSET_ChaostgkarateAlKarateSceneControlCharacters_04"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateSceneControlCharacters_05!.data:0xba4",
+      "format": "asset:u8:18",
+      "name": "ASSET_ChaostgkarateAlKarateSceneControlCharacters_05"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateSceneControlCharacters_06!.data:0xbb8",
+      "format": "asset:u8:26",
+      "name": "ASSET_ChaostgkarateAlKarateSceneControlCharacters_06"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateSceneControlCharacters_10!.data:0xc14",
+      "format": "asset:u8:2",
+      "name": "ASSET_ChaostgkarateAlKarateSceneControlCharacters_10"
+    },
+    {
+      "symbol": "chao_stg_karate_al_karate_adv_tex_e_name!.data:0xc18",
+      "format": "asset:u8:20",
+      "name": "ASSET_chao_stg_karate_al_karate_adv_tex_e_name"
+    },
+    {
+      "symbol": "chao_stg_karate_al_karate_adv_tex_j_name!.data:0xbe8",
+      "format": "asset:u8:20",
+      "name": "ASSET_chao_stg_karate_al_karate_adv_tex_j_name"
+    },
+    {
+      "symbol": "chao_stg_karate_al_karate_obj_tex_name!.data:0xbd4",
+      "format": "asset:u8:18",
+      "name": "ASSET_chao_stg_karate_al_karate_obj_tex_name"
+    },
+    {
+      "symbol": "chao_stg_karate_msg_chao_karate_name!.data:0xc44",
+      "format": "asset:u8:14",
+      "name": "ASSET_chao_stg_karate_msg_chao_karate_name"
+    },
+    {
+      "symbol": "chao_stg_karate_msg_chao_karate_name_e_bin_name!.data:0xc2c",
+      "format": "asset:u8:24",
+      "name": "ASSET_chao_stg_karate_msg_chao_karate_name_e_bin_name"
+    },
+    {
+      "symbol": "chao_stg_karate_msg_chao_karate_name_j_bin_name!.data:0xbfc",
+      "format": "asset:u8:24",
+      "name": "ASSET_chao_stg_karate_msg_chao_karate_name_j_bin_name"
+    }
+  ]
+}

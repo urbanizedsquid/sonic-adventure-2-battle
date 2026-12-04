@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_scene_chunk_hierarchy_signed_halfwords!.data:0x15fb48",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_shared_scene_chunk_hierarchy_signed_halfwords"
+    }
+  ]
+}

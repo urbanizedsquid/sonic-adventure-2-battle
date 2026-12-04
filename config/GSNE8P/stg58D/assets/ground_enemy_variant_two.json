@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_f015_uvprogram!.data:0x80acc",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_f015_uvprogram"
+    },
+    {
+      "symbol": "textured_ground_enemy_collision_shapes!.data:0x80b68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_textured_ground_enemy_collision_shapes"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_vector_keys_01!.data:0x80a20",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_vector_keys_01"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_vector_keys_02!.data:0x80a40",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_vector_keys_02"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_02_model_polygons!.data:0x7f3a8",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_02_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_02_vertices!.data:0x7f488",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_02_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_03_model_polygons!.data:0x7f634",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_03_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_03_vertices!.data:0x7f8d0",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_03_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_04_model_polygons!.data:0x7fbfc",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_04_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_04_vertices!.data:0x7fd00",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_04_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_05_model_polygons!.data:0x7fedc",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_05_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_05_vertices!.data:0x80138",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_05_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_textured_ground_enemy_chunk_model_04_polygon_commands!.data:0x805b4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_58_data_805B4"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_four_vertices_05!.data:0x80724",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_four_vertices_05"
+    }
+  ]
+}

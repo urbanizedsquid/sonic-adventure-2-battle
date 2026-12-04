@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_omochao_scale_shrink_step!.data:0x24010c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_24010C"
+    },
+    {
+      "symbol": "city_escape_omochao_scale_growth_step!.data:0x240108",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_240108"
+    },
+    {
+      "symbol": "city_escape_omochao_animation_speed_damping!.data:0x240114",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_240114"
+    },
+    {
+      "symbol": "city_escape_omochao_animation_speed_increment!.data:0x240110",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_240110"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_signed_words_1!.data:0x2400f8",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_signed_words_1"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_signed_words_2!.data:0x2400fc",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_signed_words_2"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_signed_words_3!.data:0x240100",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_signed_words_3"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_signed_words_4!.data:0x240104",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_signed_words_4"
+    },
+    {
+      "symbol": "city_escape_omochao_follow_acceleration_step!.data:0x2400ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_2400EC"
+    },
+    {
+      "symbol": "city_escape_omochao_follow_progress_threshold!.data:0x2400f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_2400F0"
+    },
+    {
+      "symbol": "city_escape_omochao_follow_acceleration_damping!.data:0x2400f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_2400F4"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_multi_child_collision_data_collision_shapes_1!.data:0x96eb8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_multi_child_collision_data_collision_shapes_1"
+    },
+    {
+      "symbol": "pyramid_cave_multi_child_collision_data_collision_shapes_2!.data:0x96f18",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_pyramid_cave_multi_child_collision_data_collision_shapes_2"
+    },
+    {
+      "symbol": "pyramid_cave_swing_launcher_vertical_radius!.data:0x96fdc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_96FDC"
+    },
+    {
+      "symbol": "pyramid_cave_swing_launcher_maximum_offset!.data:0x96fd8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_96FD8"
+    }
+  ]
+}

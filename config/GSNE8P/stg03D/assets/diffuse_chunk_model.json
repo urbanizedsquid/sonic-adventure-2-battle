@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_diffuse_chunk_model_polygons!.data:0xdccb4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_green_forest_diffuse_chunk_model_polygons"
+    },
+    {
+      "symbol": "green_forest_diffuse_chunk_model_vertices!.data:0xdcd1c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_green_forest_diffuse_chunk_model_vertices"
+    }
+  ]
+}

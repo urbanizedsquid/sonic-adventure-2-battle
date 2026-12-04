@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_attachment_laser_resources_signed_halfwords!.data:0x10b934",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_egg_golem_eggman_attachment_laser_resources_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_attachment_laser_resources_vertex_commands!.data:0x10b9dc",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_egg_golem_eggman_attachment_laser_resources_vertex_commands"
+    }
+  ]
+}

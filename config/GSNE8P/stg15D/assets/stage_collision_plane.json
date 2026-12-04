@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_stage_collision_plane_materials!.data:0x159e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_stage_collision_plane_materials"
+    },
+    {
+      "symbol": "weapons_bed_2p_stage_collision_plane_object_model_meshes_1_indices!.data:0x159f4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_weapons_bed_2p_stage_collision_plane_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "weapons_bed_2p_stage_collision_plane_points!.data:0x15a18",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_weapons_bed_2p_stage_collision_plane_points"
+    },
+    {
+      "symbol": "weapons_bed_2p_stage_collision_plane_vectors!.data:0x15a48",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_weapons_bed_2p_stage_collision_plane_vectors"
+    }
+  ]
+}

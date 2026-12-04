@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_pr_kage32_models_collision_shapes!.data:0x90a4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_ginja_pr_kage32_models_collision_shapes"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_1!.data:0x9094",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_1"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_2!.data:0x9098",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_2"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_3!.data:0x909c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_3"
+    },
+    {
+      "symbol": "shared_ginja_pr_kage32_models_float_values_4!.data:0x90a0",
+      "format": "asset:f32",
+      "name": "ASSET_shared_ginja_pr_kage32_models_float_values_4"
+    }
+  ]
+}

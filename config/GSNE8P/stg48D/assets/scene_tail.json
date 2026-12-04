@@ -1,0 +1,129 @@
+{
+  "members": [
+    {
+      "symbol": "GroundMonitorActiveCollision!.data:0x113370",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorActiveCollision"
+    },
+    {
+      "symbol": "GroundMonitorBrokenCollision!.data:0x1133d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorBrokenCollision"
+    },
+    {
+      "symbol": "ItemMonitorCollision!.data:0x113e98",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "proximity_reward_base_model_opaque_meshes_0_display_list!.data:0x112ae0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_scene_tail_display_lists"
+    },
+    {
+      "symbol": "proximity_reward_base_model_opaque_meshes_1_display_list!.data:0x112b80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_scene_tail_display_lists_02"
+    },
+    {
+      "symbol": "proximity_reward_base_model_opaque_meshes_0_materials!.data:0x112a70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_scene_tail_materials"
+    },
+    {
+      "symbol": "proximity_reward_base_model_opaque_meshes_1_materials!.data:0x112ac0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_scene_tail_materials_02"
+    },
+    {
+      "symbol": "proximity_reward_cover_model_opaque_meshes_1_materials!.data:0x113174",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_scene_tail_materials_03"
+    },
+    {
+      "symbol": "proximity_reward_cover_model_opaque_meshes_0_materials!.data:0x113124",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_scene_tail_materials_04"
+    },
+    {
+      "symbol": "proximity_reward_cover_model_opaque_meshes_1_display_list!.data:0x1132c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_scene_tail_display_lists_03"
+    },
+    {
+      "symbol": "proximity_reward_cover_model_opaque_meshes_0_display_list!.data:0x113180",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_scene_tail_display_lists_04"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_arrays_01_attribute_1_vectors!.data:0x1128c0",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_scene_tail_normal_stream"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_arrays_02_attribute_1_vectors!.data:0x112dc0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_scene_tail_normal_stream_02"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_arrays_01_attribute_0_points!.data:0x112818",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_scene_tail_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_arrays_02_attribute_0_points!.data:0x112c04",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_scene_tail_positions_02"
+    },
+    {
+      "symbol": "hidden_base_2p_proximity_reward_model_polygons!.data:0x112510",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_scene_tail_signed_halfwords"
+    },
+    {
+      "symbol": "hidden_base_2p_item_monitor_model2_polygons!.data:0x11350c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_scene_tail_signed_halfwords_02"
+    },
+    {
+      "symbol": "hidden_base_2p_item_monitor_model1_polygons!.data:0x113898",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_scene_tail_signed_halfwords_03"
+    },
+    {
+      "symbol": "hidden_base_2p_item_monitor_model0_polygons!.data:0x113b70",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_scene_tail_signed_halfwords_04"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_arrays_01_attribute_2_texcoords!.data:0x112968",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_scene_tail_texture_coordinates"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_arrays_02_attribute_2_texcoords!.data:0x112f7c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_scene_tail_texture_coordinates_02"
+    },
+    {
+      "symbol": "hidden_base_2p_vertices_01!.data:0x112588",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_scene_tail_vertex_stream"
+    },
+    {
+      "symbol": "hidden_base_2p_vertices_02!.data:0x1135a4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_scene_tail_vertex_stream_02"
+    },
+    {
+      "symbol": "hidden_base_2p_vertices_03!.data:0x1139fc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_scene_tail_vertex_stream_03"
+    },
+    {
+      "symbol": "hidden_base_2p_vertices_04!.data:0x113d24",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_scene_tail_vertex_stream_04"
+    }
+  ]
+}

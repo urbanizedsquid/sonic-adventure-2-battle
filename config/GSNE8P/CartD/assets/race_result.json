@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CartRaceResultKartHudPositionValues!.data:0x2edea8",
+      "format": "asset:Fields_R_s32_s32_s32_E:29",
+      "name": "ASSET_CartRaceResultKartHudPositionValues"
+    },
+    {
+      "symbol": "cart_layout_exec_name!.data:0x2ede9c",
+      "format": "asset:u8:11",
+      "name": "ASSET_cart_layout_exec_name"
+    },
+    {
+      "symbol": "cart_race_result_texture_name!.data:0x2ee004",
+      "format": "asset:u8:29",
+      "name": "ASSET_cart_race_result_texture_name"
+    }
+  ]
+}

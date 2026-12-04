@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x5aa18",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "pumpkin_hill_item_monitor_models_signed_halfwords_1!.data:0x5a08c",
+      "format": "asset:Sint16:75",
+      "name": "ASSET_pumpkin_hill_item_monitor_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "pumpkin_hill_item_monitor_models_signed_halfwords_2!.data:0x5a418",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_pumpkin_hill_item_monitor_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "pumpkin_hill_item_monitor_models_signed_halfwords_3!.data:0x5a6f0",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_pumpkin_hill_item_monitor_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "pumpkin_hill_item_monitor_models_vertex_list_1!.data:0x5a124",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_pumpkin_hill_item_monitor_models_vertex_list_1"
+    },
+    {
+      "symbol": "pumpkin_hill_item_monitor_models_vertex_list_2!.data:0x5a57c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pumpkin_hill_item_monitor_models_vertex_list_2"
+    },
+    {
+      "symbol": "pumpkin_hill_item_monitor_models_vertex_list_3!.data:0x5a8a4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pumpkin_hill_item_monitor_models_vertex_list_3"
+    }
+  ]
+}

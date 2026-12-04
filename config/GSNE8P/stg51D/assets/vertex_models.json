@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_mesh_materials!.data:0x4a468",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_mesh_materials_01!.data:0x4a4b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_mesh_materials_02!.data:0x4a4c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_mesh_materials_02"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_mesh_materials_03!.data:0x4a4c8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_mesh_materials_03"
+    },
+    {
+      "symbol": "short_deck_2p_interaction_geometry_and_messages_mesh_materials_04!.data:0x4a4d8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_interaction_geometry_and_messages_mesh_materials_04"
+    },
+    {
+      "symbol": "short_deck_2p_vertex_models_positions!.data:0x493f8",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_short_deck_2p_vertex_models_positions"
+    },
+    {
+      "symbol": "short_deck_2p_vertex_models_uvs!.data:0x49ff8",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_short_deck_2p_vertex_models_uvs"
+    },
+    {
+      "symbol": "short_deck_2p_vertex_models_vectors!.data:0x499f8",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_short_deck_2p_vertex_models_vectors"
+    }
+  ]
+}

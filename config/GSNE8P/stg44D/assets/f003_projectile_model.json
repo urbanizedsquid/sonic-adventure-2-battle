@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xdba80",
+      "format": "asset:Sint16:171",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    }
+  ]
+}

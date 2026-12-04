@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_chunk_model_pair_1_sibling_model_vertices!.data:0x12e0c4",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_chunk_polygons_db98_signed_vertex_stream"
+    },
+    {
+      "symbol": "shared_chunk_polygons_13_db98_signed_halfwords!.data:0x12df80",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_shared_ground_enemy_variant_secondary_mesh_signed_halfwords"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alExtendedFontCodeMap!.rodata:0x61e0",
+      "format": "asset:u16:16",
+      "name": "ASSET_alExtendedFontCodeMap"
+    }
+  ]
+}

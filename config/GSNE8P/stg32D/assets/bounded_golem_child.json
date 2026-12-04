@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_bounded_golem_child_polygons_02!.data:0xe91cc",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_meteor_herd_bounded_golem_child_polygons_02"
+    },
+    {
+      "symbol": "meteor_herd_bounded_golem_child_vertices_02!.data:0xe92ac",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_meteor_herd_bounded_golem_child_vertices_02"
+    },
+    {
+      "symbol": "MeteorHerdBoundedGolemChildStage32UvProgram!.data:0xe8548",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A14_R_s16_s16_E_E_E",
+      "name": "ASSET_MeteorHerdBoundedGolemChildStage32UvProgram"
+    },
+    {
+      "symbol": "bounded_golem_child_collision_shapes_01!.data:0xeaf68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:8",
+      "name": "ASSET_bounded_golem_child_collision_shapes_01"
+    },
+    {
+      "symbol": "bounded_golem_child_collision_shapes_02!.data:0xeb110",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_bounded_golem_child_collision_shapes_02"
+    },
+    {
+      "symbol": "meteor_herd_bounded_golem_child_vertices_01!.data:0xe8b28",
+      "format": "asset:Fields_R_u32_u16_u16_A67_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_bounded_golem_child_vertices_01"
+    },
+    {
+      "symbol": "meteor_herd_bounded_golem_child_polygons_01!.data:0xe85ac",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_meteor_herd_bounded_golem_child_polygons_01"
+    },
+    {
+      "symbol": "MeteorHerdBoundedGolemChildModel_03_polygon_list!.data:0xe9410",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_lbl_32_data_E9410"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_bank_vertex_commands_01!.data:0xe94f4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_meteor_herd_chunk_model_bank_vertex_commands_01"
+    },
+    {
+      "symbol": "MeteorHerdBoundedGolemChildModel_04_polygon_list!.data:0xe9628",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_lbl_32_data_E9628"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_bank_vertex_commands_02!.data:0xe9854",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_meteor_herd_chunk_model_bank_vertex_commands_02"
+    },
+    {
+      "symbol": "MeteorHerdBoundedGolemChildModel_05_polygon_list!.data:0xe9c58",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_lbl_32_data_E9C58"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_bank_vertex_commands_03!.data:0xe9d38",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_meteor_herd_chunk_model_bank_vertex_commands_03"
+    },
+    {
+      "symbol": "MeteorHerdBoundedGolemChildModel_06_polygon_list!.data:0xe9e9c",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_lbl_32_data_E9E9C"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_bank_vertex_commands_04!.data:0xe9f80",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_meteor_herd_chunk_model_bank_vertex_commands_04"
+    },
+    {
+      "symbol": "MeteorHerdBoundedGolemChildModel_07_polygon_list!.data:0xea0b4",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_lbl_32_data_EA0B4"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_bank_vertex_commands_05!.data:0xea3fc",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_meteor_herd_chunk_model_bank_vertex_commands_05"
+    },
+    {
+      "symbol": "MeteorHerdBoundedGolemChildModel_08_polygon_list!.data:0xea938",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_lbl_32_data_EA938"
+    },
+    {
+      "symbol": "meteor_herd_chunk_model_bank_vertex_commands_06!.data:0xeab64",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_meteor_herd_chunk_model_bank_vertex_commands_06"
+    }
+  ]
+}

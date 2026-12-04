@@ -1,0 +1,334 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_1!.data:0xb74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_1"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_10!.data:0x2f8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_10"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_11!.data:0x35d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_11"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_12!.data:0x3a74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_12"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_13!.data:0x3ac4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_13"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_14!.data:0x3e84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_14"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_15!.data:0x3ed4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_15"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_2!.data:0xf3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_2"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_3!.data:0x12ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_3"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_4!.data:0x133c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_4"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_5!.data:0x16bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_5"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_6!.data:0x170c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_6"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_7!.data:0x1cd4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_7"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_8!.data:0x23d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_8"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_materials_9!.data:0x29ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_gpu_geometry_materials_9"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_10_1_display_list!.data:0x3ae0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_10_2_display_list!.data:0x3b60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_11_1_display_list!.data:0x3f00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_11_2_display_list!.data:0x3f60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_11_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_2_1_display_list!.data:0xfa0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_3_1_display_list!.data:0x1360",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_3_2_display_list!.data:0x13c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_4_1_display_list!.data:0x1720",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_4_2_display_list!.data:0x1780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_4_3_display_list!.data:0x17c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_object_model_meshes_1_indices!.data:0x5a0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_sonic_shadow_gpu_geometry_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_1!.data:0x600",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_1"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_1_1_display_list!.data:0xbe0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_5_1_display_list!.data:0x1d40",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_6_1_display_list!.data:0x2440",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_7_1_display_list!.data:0x2a40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_8_1_display_list!.data:0x2fe0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_meshes_9_1_display_list!.data:0x3640",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_sonic_shadow_gpu_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_model_10_vertex_arrays_2_components!.data:0x391c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_sonic_shadow_gpu_geometry_model_10_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_model_11_vertex_arrays_2_components!.data:0x3d50",
+      "format": "asset:Uint32:23",
+      "name": "ASSET_sonic_shadow_gpu_geometry_model_11_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_model_6_vertex_arrays_2_components!.data:0x217c",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_sonic_shadow_gpu_geometry_model_6_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_model_7_vertex_arrays_2_components!.data:0x2824",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_sonic_shadow_gpu_geometry_model_7_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_model_8_vertex_arrays_2_components!.data:0x2db0",
+      "format": "asset:Uint32:43",
+      "name": "ASSET_sonic_shadow_gpu_geometry_model_8_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_object_1_model_vertex_arrays_2_components!.data:0x948",
+      "format": "asset:Uint32:45",
+      "name": "ASSET_sonic_shadow_gpu_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_object_2_model_vertex_arrays_2_components!.data:0xe60",
+      "format": "asset:Uint32:15",
+      "name": "ASSET_sonic_shadow_gpu_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_object_3_model_vertex_arrays_2_components!.data:0x11c4",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_sonic_shadow_gpu_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_object_4_model_vertex_arrays_2_components!.data:0x15a4",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_sonic_shadow_gpu_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_object_5_model_vertex_arrays_2_components!.data:0x1aa8",
+      "format": "asset:Uint32:45",
+      "name": "ASSET_sonic_shadow_gpu_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_object_9_model_vertex_arrays_2_components!.data:0x33a4",
+      "format": "asset:Uint32:50",
+      "name": "ASSET_sonic_shadow_gpu_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_10!.data:0x314c",
+      "format": "asset:NJS_POINT3:50",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_10"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_11!.data:0x37cc",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_11"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_12!.data:0x3c3c",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_12"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_2!.data:0x72c",
+      "format": "asset:NJS_POINT3:45",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_2"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_3!.data:0xdac",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_3"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_4!.data:0x108c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_4"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_5!.data:0x149c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_5"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_6!.data:0x188c",
+      "format": "asset:NJS_POINT3:45",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_6"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_7!.data:0x1f0c",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_7"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_8!.data:0x262c",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_8"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_points_9!.data:0x2bac",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_sonic_shadow_gpu_geometry_points_9"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_1!.data:0x9fc",
+      "format": "asset:NJS_TEX:78",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_1"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_10!.data:0x398c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_10"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_11!.data:0x3dac",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_11"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_2!.data:0xe9c",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_2"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_3!.data:0x122c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_3"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_4!.data:0x15fc",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_4"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_5!.data:0x1b5c",
+      "format": "asset:NJS_TEX:78",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_5"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_6!.data:0x224c",
+      "format": "asset:NJS_TEX:82",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_6"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_7!.data:0x28cc",
+      "format": "asset:NJS_TEX:56",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_7"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_8!.data:0x2e5c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_8"
+    },
+    {
+      "symbol": "sonic_shadow_gpu_geometry_textures_9!.data:0x346c",
+      "format": "asset:NJS_TEX:74",
+      "name": "ASSET_sonic_shadow_gpu_geometry_textures_9"
+    }
+  ]
+}

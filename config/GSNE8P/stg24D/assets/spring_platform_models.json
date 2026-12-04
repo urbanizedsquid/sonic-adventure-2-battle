@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components!.data:0xc19f0",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components!.data:0xc1b28",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components!.data:0xc1c60",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_1_1_materials!.data:0xc1dd0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_1_2_materials!.data:0xc1e20",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_1_1_display_list!.data:0xc1e40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_1_2_display_list!.data:0xc1f40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components!.data:0xc201c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components!.data:0xc2064",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components!.data:0xc20ac",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_2_1_materials!.data:0xc211c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_2_1_display_list!.data:0xc2180",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_1_components!.data:0xc222c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_2_components!.data:0xc2634",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_3_components!.data:0xc2a3c",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_1_materials!.data:0xc2e6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_2_materials!.data:0xc2ebc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_3_materials!.data:0xc2ec4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_4_materials!.data:0xc2ecc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_5_materials!.data:0xc2ed4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_1_display_list!.data:0xc2ee0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_2_display_list!.data:0xc3020",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_3_display_list!.data:0xc3180",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_4_display_list!.data:0xc31a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_geometry_meshes_3_5_display_list!.data:0xc31e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_ninja_materials!.data:0xc33cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_spring_platform_models_ninja_materials"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_model_meshes_1_indices!.data:0xc33e0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_eternal_engine_spring_platform_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_model_points!.data:0xc3428",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_spring_platform_models_model_points"
+    },
+    {
+      "symbol": "eternal_engine_spring_platform_models_model_normals!.data:0xc3488",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eternal_engine_spring_platform_models_model_normals"
+    }
+  ]
+}

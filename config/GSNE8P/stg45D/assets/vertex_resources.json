@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_vertex_01_model_polygon_commands!.data:0x1c318",
+      "format": "asset:Sint16:534",
+      "name": "ASSET_sand_ocean_2p_vertex_01_model_polygon_commands"
+    },
+    {
+      "symbol": "sand_ocean_2p_vertex_vertex_commands_01!.data:0x1c744",
+      "format": "asset:CnkDiffuseStream73",
+      "name": "ASSET_sand_ocean_2p_vertex_vertex_commands_01"
+    },
+    {
+      "symbol": "sand_ocean_2p_vertex_02_model_polygon_commands!.data:0x1cc74",
+      "format": "asset:Sint16:754",
+      "name": "ASSET_sand_ocean_2p_vertex_02_model_polygon_commands"
+    },
+    {
+      "symbol": "sand_ocean_2p_vertex_vertex_commands_02!.data:0x1d258",
+      "format": "asset:CnkDiffuseStream137",
+      "name": "ASSET_sand_ocean_2p_vertex_vertex_commands_02"
+    },
+    {
+      "symbol": "sand_ocean_2p_vertex_03_model_polygon_commands!.data:0x1db58",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sand_ocean_2p_vertex_03_model_polygon_commands"
+    },
+    {
+      "symbol": "sand_ocean_2p_vertex_vertex_commands_03!.data:0x1db8c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_vertex_vertex_commands_03"
+    }
+  ]
+}

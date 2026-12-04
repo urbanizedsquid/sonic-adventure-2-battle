@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_golem_child_spawn_transforms_angles!.data:0xac43c",
+      "format": "asset:Angle:9",
+      "name": "ASSET_king_boom_boo_golem_child_spawn_transforms_angles"
+    },
+    {
+      "symbol": "king_boom_boo_golem_child_spawn_transforms_vectors!.data:0xac3d0",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_king_boom_boo_golem_child_spawn_transforms_vectors"
+    }
+  ]
+}

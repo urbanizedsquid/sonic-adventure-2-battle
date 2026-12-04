@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_9_model_polygon_list!.data:0x9b680",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_9_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_1!.data:0x9a600",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_1"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_9!.data:0x9b6d8",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_9"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_10_model_polygon_list!.data:0x9b7b4",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_10_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_2_model_polygon_list!.data:0x9a6cc",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_3_model_polygon_list!.data:0x9aa24",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_4_model_polygon_list!.data:0x9ad48",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_5_model_polygon_list!.data:0x9af60",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_6_model_polygon_list!.data:0x9b0ec",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_7_model_polygon_list!.data:0x9b2fc",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_7_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_8_model_polygon_list!.data:0x9b4e4",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_8_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_10!.data:0x9b89c",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_10"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_2!.data:0x9a838",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_2"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_3!.data:0x9ab6c",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_3"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_4!.data:0x9ae04",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_4"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_5!.data:0x9afd0",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_5"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_6!.data:0x9b1a0",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_6"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_7!.data:0x9b388",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_7"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_vertex_list_8!.data:0x9b564",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_vertex_list_8"
+    }
+  ]
+}

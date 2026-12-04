@@ -1,0 +1,145 @@
+#include "assets/stg46D/pool_quest_palmetto_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+/* Pool Quest palmetto textures and the Ginja and Ninja model definitions. */
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+
+extern char dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmetto128_name[18];
+extern char dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmetto_leaf128_name[23];
+extern char dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmettotree128_name[22];
+extern NJS_TEXNAME dry_lagoon_2p_pool_quest_palmetto_models_texture_names[3];
+extern NJS_TEXLIST dry_lagoon_2p_pool_quest_palmetto_models_texture_list;
+extern NJS_POINT3 dry_lagoon_2p_pool_quest_palmetto_models_positions[214];
+extern Uint32 dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_colors_01[214];
+extern NJS_TEX dry_lagoon_2p_pool_quest_palmetto_models_uvs[308];
+extern GJS_ARRAY dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_materials_01[10];
+extern GJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_materials_02[1];
+extern GJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_materials_03[2];
+extern Uint8 dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list[192];
+extern Uint8 dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_01[224];
+extern Uint8 dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_02[1216];
+extern GJS_MESHSET dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_pool_quest_palmetto_models_model_01;
+extern NJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_02_materials[1];
+extern Sint16 dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets_polygon_indices[70];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_pool_quest_palmetto_models_02_positions[30];
+extern NJS_VECTOR dry_lagoon_2p_pool_quest_palmetto_models_02_normals[30];
+extern NJS_MODEL dry_lagoon_2p_pool_quest_palmetto_models_model;
+extern NJS_OBJECT dry_lagoon_2p_pool_quest_palmetto_models_object;
+
+char dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmetto128_name[18] __attribute__((aligned(4))) = "dz_dl_palmetto128";
+
+char dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmetto_leaf128_name[23] __attribute__((aligned(4))) = "dz_dl_palmetto_leaf128";
+
+char dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmettotree128_name[22] __attribute__((aligned(4))) = "dz_dl_palmettotree128";
+
+NJS_TEXNAME dry_lagoon_2p_pool_quest_palmetto_models_texture_names[3] = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_texture_names.inc"
+    { dry_lagoon_2p_pool_quest_palmetto_models_texture_names_fields_0(dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmetto128_name) },
+    { dry_lagoon_2p_pool_quest_palmetto_models_texture_names_fields_1(dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmetto_leaf128_name) },
+    { dry_lagoon_2p_pool_quest_palmetto_models_texture_names_fields_2(dry_lagoon_2p_pool_quest_palmetto_models_dz_dl_palmettotree128_name) },
+};
+
+NJS_TEXLIST dry_lagoon_2p_pool_quest_palmetto_models_texture_list = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_texture_list.inc"
+    dry_lagoon_2p_pool_quest_palmetto_models_texture_list_fields_0(dry_lagoon_2p_pool_quest_palmetto_models_texture_names)
+};
+
+NJS_POINT3 dry_lagoon_2p_pool_quest_palmetto_models_positions[214] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_positions
+};
+
+Uint32 dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_colors_01[214] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_pool_quest_palmetto_models_uvs[308] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_uvs
+};
+
+GJS_ARRAY dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays.inc"
+    { dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_fields_0(dry_lagoon_2p_pool_quest_palmetto_models_positions) },
+    { dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_fields_1(dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_fields_2(dry_lagoon_2p_pool_quest_palmetto_models_uvs) },
+    { dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_materials_01[10] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_materials_01
+};
+
+GJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_materials_02[1] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_materials_02
+};
+
+GJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_materials_03[2] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_materials_03
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_01[224] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_01
+};
+
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+Uint8 dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_02[1216] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry/lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets.inc"
+    { lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_fields_0(dry_lagoon_2p_pool_quest_palmetto_models_materials_01, dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list) },
+    { lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_fields_1(dry_lagoon_2p_pool_quest_palmetto_models_materials_02, dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_01) },
+    { lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_fields_2(dry_lagoon_2p_pool_quest_palmetto_models_materials_03, dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_pool_quest_palmetto_models_model_01 = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_model_01.inc"
+    dry_lagoon_2p_pool_quest_palmetto_models_model_01_fields_0(dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays, NULL, dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_pool_quest_palmetto_models_02_materials[1] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_02_materials
+};
+
+Sint16 dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets_polygon_indices[70] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets.inc"
+    { dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets_fields_0(dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_pool_quest_palmetto_models_02_positions[30] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_02_positions
+};
+
+NJS_VECTOR dry_lagoon_2p_pool_quest_palmetto_models_02_normals[30] = {
+ASSET_dry_lagoon_2p_pool_quest_palmetto_models_02_normals
+};
+
+NJS_MODEL dry_lagoon_2p_pool_quest_palmetto_models_model = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_model.inc"
+    dry_lagoon_2p_pool_quest_palmetto_models_model_fields_0(dry_lagoon_2p_pool_quest_palmetto_models_02_positions, dry_lagoon_2p_pool_quest_palmetto_models_02_normals, (NJS_MESHSET*)&dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets, dry_lagoon_2p_pool_quest_palmetto_models_02_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_pool_quest_palmetto_models_object = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_object.inc"
+    dry_lagoon_2p_pool_quest_palmetto_models_object_fields_0(&dry_lagoon_2p_pool_quest_palmetto_models_model, NULL, NULL)
+};
+
+NJS_TEXLIST *dry_lagoon_2p_pool_quest_palmetto_models_texture_list_table[2] = {
+#include "assets/stg46D/dry_lagoon_2p_pool_quest_palmetto_models_texture_list_table.inc"
+    dry_lagoon_2p_pool_quest_palmetto_models_texture_list_table_fields_0(&dry_lagoon_2p_pool_quest_palmetto_models_texture_list),
+};

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "madspace_textured_ground_motion_keys!.data:0x633a0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_44_data_E4F18"
+    },
+    {
+      "symbol": "madspace_textured_ground_motion_keys_2!.data:0x633c0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_44_data_E4F38"
+    },
+    {
+      "symbol": "madspace_textured_ground_motion_keys_3!.data:0x633e0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_44_data_E4F58"
+    }
+  ]
+}

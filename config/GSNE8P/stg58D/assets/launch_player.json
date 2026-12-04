@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "IronGate2pDashPadDepthLimit!.rodata:0x9b8",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pDashPadDepthLimit"
+    },
+    {
+      "symbol": "IronGate2pSceneFloatConstant_01!.rodata:0x9c8",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pSceneFloatConstant_01"
+    },
+    {
+      "symbol": "IronGate2pSceneFloatConstant_02!.rodata:0x9cc",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pSceneFloatConstant_02"
+    },
+    {
+      "symbol": "IronGate2pSceneVectors!.rodata:0x9bc",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_IronGate2pSceneVectors"
+    },
+    {
+      "symbol": "IronGate2pSceneFloatValues_04!.rodata:0x9b0",
+      "format": "asset:float:2",
+      "name": "ASSET_IronGate2pSceneFloatValues_04"
+    },
+    {
+      "symbol": "IronGate2pSceneFloatValues_05!.rodata:0x9d0",
+      "format": "asset:float:2",
+      "name": "ASSET_IronGate2pSceneFloatValues_05"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "HiddenBaseConsumerGinjaMeshSet1Entry0DisplayList!.data:0x57a20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_rotating_and_tilting_platform_geometry_display_list_copy_1"
+    },
+    {
+      "symbol": "HiddenBaseConsumerGinjaMeshSet1Entry1DisplayList!.data:0x57a80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_rotating_and_tilting_platform_geometry_display_list_copy_2"
+    },
+    {
+      "symbol": "shared_tilting_platform_indices!.data:0x57b18",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_shared_rotating_and_tilting_platform_geometry_indices"
+    },
+    {
+      "symbol": "shared_tilting_platform_ninja_materials!.data:0x57b04",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_rotating_and_tilting_platform_geometry_ninja_materials"
+    },
+    {
+      "symbol": "shared_tilting_platform_points!.data:0x57b5c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_rotating_and_tilting_platform_geometry_points"
+    },
+    {
+      "symbol": "shared_tilting_platform_vectors!.data:0x57bbc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_rotating_and_tilting_platform_geometry_vectors"
+    }
+  ]
+}

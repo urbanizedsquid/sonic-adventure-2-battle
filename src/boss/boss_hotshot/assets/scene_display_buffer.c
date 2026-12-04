@@ -1,0 +1,1491 @@
+#include "assets/boss_hotshotD/scene_display_buffer.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+GJS_OBJECT hot_shot_scene_display_buffer_geometry_object = {
+ASSET_hot_shot_scene_display_buffer_geometry_object
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_1_components[63] = {
+ASSET_hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_2_components[63] = {
+ASSET_hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_3_components[176] = {
+ASSET_hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_1_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_1_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_1_components, hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_2_components, hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_1_materials[10] = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_1_materials
+};
+
+GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_2_materials[1] = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_2_materials
+};
+
+GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_3_materials[1] = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_3_materials
+};
+
+GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_4_materials[1] = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_4_materials
+};
+
+GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_5_materials[1] = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_5_materials
+};
+
+GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_6_materials[1] = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_6_materials
+};
+
+Uint8 hot_shot_scene_model_mesh_bindings_geometry_meshes_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_1_display_list
+};
+
+Uint8 hot_shot_scene_model_mesh_bindings_geometry_meshes_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_2_display_list
+};
+
+Uint8 hot_shot_scene_model_mesh_bindings_geometry_meshes_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_3_display_list
+};
+
+Uint8 hot_shot_scene_model_mesh_bindings_geometry_meshes_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_4_display_list
+};
+
+Uint8 hot_shot_scene_model_mesh_bindings_geometry_meshes_5_display_list[288] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_5_display_list
+};
+
+Uint8 hot_shot_scene_model_mesh_bindings_geometry_meshes_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_model_mesh_bindings_geometry_meshes_6_display_list
+};
+
+#include <samt/core.h>
+#include <samt/ninja/gjmodel.h>
+
+size_assert(GJS_MESHSET, 16);
+
+extern GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_1_materials[];
+extern GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_2_materials[];
+extern GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_3_materials[];
+extern GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_4_materials[];
+extern GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_5_materials[];
+extern GJS_MATERIAL hot_shot_scene_model_mesh_bindings_geometry_meshes_6_materials[];
+extern u8 hot_shot_scene_model_mesh_bindings_geometry_meshes_1_display_list[];
+extern u8 hot_shot_scene_model_mesh_bindings_geometry_meshes_2_display_list[];
+extern u8 hot_shot_scene_model_mesh_bindings_geometry_meshes_3_display_list[];
+extern u8 hot_shot_scene_model_mesh_bindings_geometry_meshes_4_display_list[];
+extern u8 hot_shot_scene_model_mesh_bindings_geometry_meshes_5_display_list[];
+extern u8 hot_shot_scene_model_mesh_bindings_geometry_meshes_6_display_list[];
+
+GJS_MESHSET hot_shot_scene_model_mesh_bindings_geometry_meshes[6] = {
+#include "assets/boss_hotshotD/hot_shot_scene_model_mesh_bindings_geometry_meshes.inc"
+    { hot_shot_scene_model_mesh_bindings_geometry_meshes_fields_0(hot_shot_scene_model_mesh_bindings_geometry_meshes_1_materials, hot_shot_scene_model_mesh_bindings_geometry_meshes_1_display_list) },
+    { hot_shot_scene_model_mesh_bindings_geometry_meshes_fields_1(hot_shot_scene_model_mesh_bindings_geometry_meshes_2_materials, hot_shot_scene_model_mesh_bindings_geometry_meshes_2_display_list) },
+    { hot_shot_scene_model_mesh_bindings_geometry_meshes_fields_2(hot_shot_scene_model_mesh_bindings_geometry_meshes_3_materials, hot_shot_scene_model_mesh_bindings_geometry_meshes_3_display_list) },
+    { hot_shot_scene_model_mesh_bindings_geometry_meshes_fields_3(hot_shot_scene_model_mesh_bindings_geometry_meshes_4_materials, hot_shot_scene_model_mesh_bindings_geometry_meshes_4_display_list) },
+    { hot_shot_scene_model_mesh_bindings_geometry_meshes_fields_4(hot_shot_scene_model_mesh_bindings_geometry_meshes_5_materials, hot_shot_scene_model_mesh_bindings_geometry_meshes_5_display_list) },
+    { hot_shot_scene_model_mesh_bindings_geometry_meshes_fields_5(hot_shot_scene_model_mesh_bindings_geometry_meshes_6_materials, hot_shot_scene_model_mesh_bindings_geometry_meshes_6_display_list) },
+};
+
+#include "assets/boss_hotshotD/ginja_scene_mo.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+
+size_assert(GJS_ARRAY, 16);
+size_assert(GJS_MATERIAL, 8);
+size_assert(GJS_MESHSET, 16);
+size_assert(GJS_MODEL, 36);
+size_assert(GJS_OBJECT, 56);
+
+#define GX_BE16(value) (((value) >> 8) & 255), ((value) & 255)
+#define GX_DRAW_TRIANGLES(count) 0x90, GX_BE16(count)
+#define GX_DRAW_TRIANGLESTRIP(count) 0x98, GX_BE16(count)
+#define GX_NOP 0
+#define GX_VERTEX_P8_N8_T8(position, normal, uv) (position), (normal), (uv)
+
+extern GJS_OBJECT hot_shot_scene_display_buffer_geometry_object;
+extern GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MESHSET hot_shot_scene_model_mesh_bindings_geometry_meshes[6];
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_1[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_1
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_1[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_1.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_1_fields_0(hot_shot_ginja_scene_models_geometry_materials_1, hot_shot_ginja_scene_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_1_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_1_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_1_model_fields_0(hot_shot_ginja_scene_models_geometry_object_1_model_vertex_arrays, NULL, hot_shot_scene_model_mesh_bindings_geometry_meshes, hot_shot_ginja_scene_models_geometry_meshes_1)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_1 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_1.inc"
+    hot_shot_ginja_scene_models_geometry_object_1_fields_0(&hot_shot_ginja_scene_models_geometry_object_1_model, &hot_shot_scene_display_buffer_geometry_object)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_1[12] = {
+ASSET_hot_shot_ginja_scene_models_points_1
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_1[12] = {
+ASSET_hot_shot_ginja_scene_models_vectors_1
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_1[38] = {
+ASSET_hot_shot_ginja_scene_models_textures_1
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_2_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_2_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_1, hot_shot_ginja_scene_models_vectors_1, hot_shot_ginja_scene_models_textures_1),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_2[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_2
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_2_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_2[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_2.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_2_fields_0(hot_shot_ginja_scene_models_geometry_materials_2, hot_shot_ginja_scene_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_2_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_2_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_2_model_fields_0(hot_shot_ginja_scene_models_geometry_object_2_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_2 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_2.inc"
+    hot_shot_ginja_scene_models_geometry_object_2_fields_0(&hot_shot_ginja_scene_models_geometry_object_2_model)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_2[12] = {
+ASSET_hot_shot_ginja_scene_models_points_2
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_2[12] = {
+ASSET_hot_shot_ginja_scene_models_vectors_2
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_2[38] = {
+ASSET_hot_shot_ginja_scene_models_textures_2
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_3_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_3_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_2, hot_shot_ginja_scene_models_vectors_2, hot_shot_ginja_scene_models_textures_2),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_3[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_3
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_3_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_3[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_3.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_3_fields_0(hot_shot_ginja_scene_models_geometry_materials_3, hot_shot_ginja_scene_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_3_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_3_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_3_model_fields_0(hot_shot_ginja_scene_models_geometry_object_3_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_3 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_3.inc"
+    hot_shot_ginja_scene_models_geometry_object_3_fields_0(&hot_shot_ginja_scene_models_geometry_object_3_model, &hot_shot_ginja_scene_models_geometry_object_2)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_3[12] = {
+ASSET_hot_shot_ginja_scene_models_points_3
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_3[12] = {
+ASSET_hot_shot_ginja_scene_models_vectors_3
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_3[38] = {
+ASSET_hot_shot_ginja_scene_models_textures_3
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_4_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_4_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_3, hot_shot_ginja_scene_models_vectors_3, hot_shot_ginja_scene_models_textures_3),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_4[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_4
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_4_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_4[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_4.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_4_fields_0(hot_shot_ginja_scene_models_geometry_materials_4, hot_shot_ginja_scene_models_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_4_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_4_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_4_model_fields_0(hot_shot_ginja_scene_models_geometry_object_4_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_4 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_4.inc"
+    hot_shot_ginja_scene_models_geometry_object_4_fields_0(&hot_shot_ginja_scene_models_geometry_object_4_model, &hot_shot_ginja_scene_models_geometry_object_3)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_4[32] = {
+ASSET_hot_shot_ginja_scene_models_points_4
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_4[32] = {
+ASSET_hot_shot_ginja_scene_models_vectors_4
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_4[78] = {
+ASSET_hot_shot_ginja_scene_models_textures_4
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_5_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_5_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_4, hot_shot_ginja_scene_models_vectors_4, hot_shot_ginja_scene_models_textures_4),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_5[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_5
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_6[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_6
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_7[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_7
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_8[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_8
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_5_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_5_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_5_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_5_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_5_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_5_3_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_5_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_5_4_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_5[4] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_5.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_5_fields_0(hot_shot_ginja_scene_models_geometry_materials_5, hot_shot_ginja_scene_models_geometry_meshes_5_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_5_fields_1(hot_shot_ginja_scene_models_geometry_materials_6, hot_shot_ginja_scene_models_geometry_meshes_5_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_5_fields_2(hot_shot_ginja_scene_models_geometry_materials_7, hot_shot_ginja_scene_models_geometry_meshes_5_3_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_5_fields_3(hot_shot_ginja_scene_models_geometry_materials_8, hot_shot_ginja_scene_models_geometry_meshes_5_4_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_9[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_9
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_6_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_6_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_6[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_6.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_6_fields_0(hot_shot_ginja_scene_models_geometry_materials_9, hot_shot_ginja_scene_models_geometry_meshes_6_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_5_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_5_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_5_model_fields_0(hot_shot_ginja_scene_models_geometry_object_5_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_5, hot_shot_ginja_scene_models_geometry_meshes_6)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_5 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_5.inc"
+    hot_shot_ginja_scene_models_geometry_object_5_fields_0(&hot_shot_ginja_scene_models_geometry_object_5_model, &hot_shot_ginja_scene_models_geometry_object_4)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_5[42] = {
+ASSET_hot_shot_ginja_scene_models_points_5
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_5[42] = {
+ASSET_hot_shot_ginja_scene_models_vectors_5
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_5[108] = {
+ASSET_hot_shot_ginja_scene_models_textures_5
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_6_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_6_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_6_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_5, hot_shot_ginja_scene_models_vectors_5, hot_shot_ginja_scene_models_textures_5),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_10[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_10
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_11[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_11
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_12[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_12
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_13[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_13
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_7_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_7_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_7_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_7_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_7_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_7_3_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_7_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_7_4_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_7[4] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_7.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_7_fields_0(hot_shot_ginja_scene_models_geometry_materials_10, hot_shot_ginja_scene_models_geometry_meshes_7_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_7_fields_1(hot_shot_ginja_scene_models_geometry_materials_11, hot_shot_ginja_scene_models_geometry_meshes_7_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_7_fields_2(hot_shot_ginja_scene_models_geometry_materials_12, hot_shot_ginja_scene_models_geometry_meshes_7_3_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_7_fields_3(hot_shot_ginja_scene_models_geometry_materials_13, hot_shot_ginja_scene_models_geometry_meshes_7_4_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_14[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_14
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_15[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_15
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_8_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_8_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_8_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_8_2_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_8[2] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_8.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_8_fields_0(hot_shot_ginja_scene_models_geometry_materials_14, hot_shot_ginja_scene_models_geometry_meshes_8_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_8_fields_1(hot_shot_ginja_scene_models_geometry_materials_15, hot_shot_ginja_scene_models_geometry_meshes_8_2_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_6_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_6_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_6_model_fields_0(hot_shot_ginja_scene_models_geometry_object_6_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_7, hot_shot_ginja_scene_models_geometry_meshes_8)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_6 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_6.inc"
+    hot_shot_ginja_scene_models_geometry_object_6_fields_0(&hot_shot_ginja_scene_models_geometry_object_6_model, &hot_shot_ginja_scene_models_geometry_object_5)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_6[16] = {
+ASSET_hot_shot_ginja_scene_models_points_6
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_6[16] = {
+ASSET_hot_shot_ginja_scene_models_vectors_6
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_6[52] = {
+ASSET_hot_shot_ginja_scene_models_textures_6
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_7_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_7_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_6, hot_shot_ginja_scene_models_vectors_6, hot_shot_ginja_scene_models_textures_6),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_16[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_16
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_9_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_9_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_9[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_9.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_9_fields_0(hot_shot_ginja_scene_models_geometry_materials_16, hot_shot_ginja_scene_models_geometry_meshes_9_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_7_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_7_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_7_model_fields_0(hot_shot_ginja_scene_models_geometry_object_7_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_9, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_7 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_7.inc"
+    hot_shot_ginja_scene_models_geometry_object_7_fields_0(&hot_shot_ginja_scene_models_geometry_object_7_model, &hot_shot_ginja_scene_models_geometry_object_6)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_7[36] = {
+ASSET_hot_shot_ginja_scene_models_points_7
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_7[36] = {
+ASSET_hot_shot_ginja_scene_models_vectors_7
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_7[84] = {
+ASSET_hot_shot_ginja_scene_models_textures_7
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_8_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_8_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_8_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_7, hot_shot_ginja_scene_models_vectors_7, hot_shot_ginja_scene_models_textures_7),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_17[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_17
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_18[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_18
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_19[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_19
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_20[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_20
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_10_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_10_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_10_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_10_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_10_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_10_3_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_10_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_10_4_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_10[4] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_10.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_10_fields_0(hot_shot_ginja_scene_models_geometry_materials_17, hot_shot_ginja_scene_models_geometry_meshes_10_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_10_fields_1(hot_shot_ginja_scene_models_geometry_materials_18, hot_shot_ginja_scene_models_geometry_meshes_10_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_10_fields_2(hot_shot_ginja_scene_models_geometry_materials_19, hot_shot_ginja_scene_models_geometry_meshes_10_3_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_10_fields_3(hot_shot_ginja_scene_models_geometry_materials_20, hot_shot_ginja_scene_models_geometry_meshes_10_4_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_21[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_21
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_11_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_11_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_11[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_11.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_11_fields_0(hot_shot_ginja_scene_models_geometry_materials_21, hot_shot_ginja_scene_models_geometry_meshes_11_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_8_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_8_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_8_model_fields_0(hot_shot_ginja_scene_models_geometry_object_8_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_10, hot_shot_ginja_scene_models_geometry_meshes_11)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_8 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_8.inc"
+    hot_shot_ginja_scene_models_geometry_object_8_fields_0(&hot_shot_ginja_scene_models_geometry_object_8_model, &hot_shot_ginja_scene_models_geometry_object_7, &hot_shot_ginja_scene_models_geometry_object_1)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_8[12] = {
+ASSET_hot_shot_ginja_scene_models_points_8
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_8[12] = {
+ASSET_hot_shot_ginja_scene_models_vectors_8
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_8[38] = {
+ASSET_hot_shot_ginja_scene_models_textures_8
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_9_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_9_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_9_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_8, hot_shot_ginja_scene_models_vectors_8, hot_shot_ginja_scene_models_textures_8),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_22[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_22
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_12_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_12_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_12[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_12.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_12_fields_0(hot_shot_ginja_scene_models_geometry_materials_22, hot_shot_ginja_scene_models_geometry_meshes_12_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_9_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_9_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_9_model_fields_0(hot_shot_ginja_scene_models_geometry_object_9_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_12, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_9 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_9.inc"
+    hot_shot_ginja_scene_models_geometry_object_9_fields_0(&hot_shot_ginja_scene_models_geometry_object_9_model)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_9[12] = {
+ASSET_hot_shot_ginja_scene_models_points_9
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_9[12] = {
+ASSET_hot_shot_ginja_scene_models_vectors_9
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_9[38] = {
+ASSET_hot_shot_ginja_scene_models_textures_9
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_10_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_10_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_10_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_9, hot_shot_ginja_scene_models_vectors_9, hot_shot_ginja_scene_models_textures_9),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_23[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_23
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_13_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_13_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_13[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_13.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_13_fields_0(hot_shot_ginja_scene_models_geometry_materials_23, hot_shot_ginja_scene_models_geometry_meshes_13_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_10_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_10_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_10_model_fields_0(hot_shot_ginja_scene_models_geometry_object_10_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_13, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_10 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_10.inc"
+    hot_shot_ginja_scene_models_geometry_object_10_fields_0(&hot_shot_ginja_scene_models_geometry_object_10_model, &hot_shot_ginja_scene_models_geometry_object_9)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_10[12] = {
+ASSET_hot_shot_ginja_scene_models_points_10
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_10[12] = {
+ASSET_hot_shot_ginja_scene_models_vectors_10
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_10[38] = {
+ASSET_hot_shot_ginja_scene_models_textures_10
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_11_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_11_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_10, hot_shot_ginja_scene_models_vectors_10, hot_shot_ginja_scene_models_textures_10),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_24[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_24
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_14_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_14_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_14[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_14.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_14_fields_0(hot_shot_ginja_scene_models_geometry_materials_24, hot_shot_ginja_scene_models_geometry_meshes_14_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_11_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_11_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_11_model_fields_0(hot_shot_ginja_scene_models_geometry_object_11_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_11 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_11.inc"
+    hot_shot_ginja_scene_models_geometry_object_11_fields_0(&hot_shot_ginja_scene_models_geometry_object_11_model, &hot_shot_ginja_scene_models_geometry_object_10)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_11[32] = {
+ASSET_hot_shot_ginja_scene_models_points_11
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_11[32] = {
+ASSET_hot_shot_ginja_scene_models_vectors_11
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_11[78] = {
+ASSET_hot_shot_ginja_scene_models_textures_11
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_12_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_12_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_12_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_11, hot_shot_ginja_scene_models_vectors_11, hot_shot_ginja_scene_models_textures_11),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_25[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_25
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_26[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_26
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_27[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_27
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_28[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_28
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_15_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_15_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_15_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_15_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_15_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_15_3_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_15_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_15_4_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_15[4] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_15.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_15_fields_0(hot_shot_ginja_scene_models_geometry_materials_25, hot_shot_ginja_scene_models_geometry_meshes_15_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_15_fields_1(hot_shot_ginja_scene_models_geometry_materials_26, hot_shot_ginja_scene_models_geometry_meshes_15_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_15_fields_2(hot_shot_ginja_scene_models_geometry_materials_27, hot_shot_ginja_scene_models_geometry_meshes_15_3_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_15_fields_3(hot_shot_ginja_scene_models_geometry_materials_28, hot_shot_ginja_scene_models_geometry_meshes_15_4_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_29[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_29
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_16_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_16_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_16[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_16.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_16_fields_0(hot_shot_ginja_scene_models_geometry_materials_29, hot_shot_ginja_scene_models_geometry_meshes_16_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_12_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_12_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_12_model_fields_0(hot_shot_ginja_scene_models_geometry_object_12_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_15, hot_shot_ginja_scene_models_geometry_meshes_16)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_12 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_12.inc"
+    hot_shot_ginja_scene_models_geometry_object_12_fields_0(&hot_shot_ginja_scene_models_geometry_object_12_model, &hot_shot_ginja_scene_models_geometry_object_11)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_12[42] = {
+ASSET_hot_shot_ginja_scene_models_points_12
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_12[42] = {
+ASSET_hot_shot_ginja_scene_models_vectors_12
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_12[108] = {
+ASSET_hot_shot_ginja_scene_models_textures_12
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_13_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_13_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_13_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_12, hot_shot_ginja_scene_models_vectors_12, hot_shot_ginja_scene_models_textures_12),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_30[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_30
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_31[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_31
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_32[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_32
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_33[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_33
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_17_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_17_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_17_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_17_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_17_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_17_3_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_17_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_17_4_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_17[4] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_17.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_17_fields_0(hot_shot_ginja_scene_models_geometry_materials_30, hot_shot_ginja_scene_models_geometry_meshes_17_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_17_fields_1(hot_shot_ginja_scene_models_geometry_materials_31, hot_shot_ginja_scene_models_geometry_meshes_17_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_17_fields_2(hot_shot_ginja_scene_models_geometry_materials_32, hot_shot_ginja_scene_models_geometry_meshes_17_3_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_17_fields_3(hot_shot_ginja_scene_models_geometry_materials_33, hot_shot_ginja_scene_models_geometry_meshes_17_4_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_34[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_34
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_35[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_35
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_18_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_18_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_18_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_18_2_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_18[2] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_18.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_18_fields_0(hot_shot_ginja_scene_models_geometry_materials_34, hot_shot_ginja_scene_models_geometry_meshes_18_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_18_fields_1(hot_shot_ginja_scene_models_geometry_materials_35, hot_shot_ginja_scene_models_geometry_meshes_18_2_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_13_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_13_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_13_model_fields_0(hot_shot_ginja_scene_models_geometry_object_13_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_17, hot_shot_ginja_scene_models_geometry_meshes_18)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_13 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_13.inc"
+    hot_shot_ginja_scene_models_geometry_object_13_fields_0(&hot_shot_ginja_scene_models_geometry_object_13_model, &hot_shot_ginja_scene_models_geometry_object_12)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_13[16] = {
+ASSET_hot_shot_ginja_scene_models_points_13
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_13[16] = {
+ASSET_hot_shot_ginja_scene_models_vectors_13
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_13[52] = {
+ASSET_hot_shot_ginja_scene_models_textures_13
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_14_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_14_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_14_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_13, hot_shot_ginja_scene_models_vectors_13, hot_shot_ginja_scene_models_textures_13),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_36[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_36
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_19_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_19_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_19[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_19.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_19_fields_0(hot_shot_ginja_scene_models_geometry_materials_36, hot_shot_ginja_scene_models_geometry_meshes_19_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_14_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_14_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_14_model_fields_0(hot_shot_ginja_scene_models_geometry_object_14_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_19, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_14 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_14.inc"
+    hot_shot_ginja_scene_models_geometry_object_14_fields_0(&hot_shot_ginja_scene_models_geometry_object_14_model, &hot_shot_ginja_scene_models_geometry_object_13)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_14[36] = {
+ASSET_hot_shot_ginja_scene_models_points_14
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_14[36] = {
+ASSET_hot_shot_ginja_scene_models_vectors_14
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_14[84] = {
+ASSET_hot_shot_ginja_scene_models_textures_14
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_15_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_15_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_15_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_14, hot_shot_ginja_scene_models_vectors_14, hot_shot_ginja_scene_models_textures_14),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_37[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_37
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_38[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_38
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_39[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_39
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_40[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_40
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_20_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_20_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_20_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_20_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_20_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_20_3_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_20_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_20_4_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_20[4] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_20.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_20_fields_0(hot_shot_ginja_scene_models_geometry_materials_37, hot_shot_ginja_scene_models_geometry_meshes_20_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_20_fields_1(hot_shot_ginja_scene_models_geometry_materials_38, hot_shot_ginja_scene_models_geometry_meshes_20_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_20_fields_2(hot_shot_ginja_scene_models_geometry_materials_39, hot_shot_ginja_scene_models_geometry_meshes_20_3_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_20_fields_3(hot_shot_ginja_scene_models_geometry_materials_40, hot_shot_ginja_scene_models_geometry_meshes_20_4_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_41[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_41
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_21_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_21_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_21[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_21.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_21_fields_0(hot_shot_ginja_scene_models_geometry_materials_41, hot_shot_ginja_scene_models_geometry_meshes_21_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_15_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_15_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_15_model_fields_0(hot_shot_ginja_scene_models_geometry_object_15_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_20, hot_shot_ginja_scene_models_geometry_meshes_21)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_15 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_15.inc"
+    hot_shot_ginja_scene_models_geometry_object_15_fields_0(&hot_shot_ginja_scene_models_geometry_object_15_model, &hot_shot_ginja_scene_models_geometry_object_14, &hot_shot_ginja_scene_models_geometry_object_8)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_15[24] = {
+ASSET_hot_shot_ginja_scene_models_points_15
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_15[24] = {
+ASSET_hot_shot_ginja_scene_models_vectors_15
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_15[76] = {
+ASSET_hot_shot_ginja_scene_models_textures_15
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_16_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_16_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_16_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_15, hot_shot_ginja_scene_models_vectors_15, hot_shot_ginja_scene_models_textures_15),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_42[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_42
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_43[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_43
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_44[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_44
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_22_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_22_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_22_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_22_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_22_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_22_3_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_22[3] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_22.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_22_fields_0(hot_shot_ginja_scene_models_geometry_materials_42, hot_shot_ginja_scene_models_geometry_meshes_22_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_22_fields_1(hot_shot_ginja_scene_models_geometry_materials_43, hot_shot_ginja_scene_models_geometry_meshes_22_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_22_fields_2(hot_shot_ginja_scene_models_geometry_materials_44, hot_shot_ginja_scene_models_geometry_meshes_22_3_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_45[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_45
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_23_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_23_1_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_23[1] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_23.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_23_fields_0(hot_shot_ginja_scene_models_geometry_materials_45, hot_shot_ginja_scene_models_geometry_meshes_23_1_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_16_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_16_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_16_model_fields_0(hot_shot_ginja_scene_models_geometry_object_16_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_22, hot_shot_ginja_scene_models_geometry_meshes_23)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_16 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_16.inc"
+    hot_shot_ginja_scene_models_geometry_object_16_fields_0(&hot_shot_ginja_scene_models_geometry_object_16_model, &hot_shot_ginja_scene_models_geometry_object_15)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_17 = {
+ASSET_hot_shot_ginja_scene_models_geometry_object_17
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_16[24] = {
+ASSET_hot_shot_ginja_scene_models_points_16
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_16[24] = {
+ASSET_hot_shot_ginja_scene_models_vectors_16
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_16[56] = {
+ASSET_hot_shot_ginja_scene_models_textures_16
+};
+
+GJS_ARRAY hot_shot_ginja_scene_models_geometry_object_18_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot_shot/ginja_scene_models_geometry_object_18_model_vertex_arrays.inc"
+    ginja_scene_models_geometry_object_18_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_16, hot_shot_ginja_scene_models_vectors_16, hot_shot_ginja_scene_models_textures_16),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_46[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_46
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_47[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_47
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_48[2] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_48
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_24_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_24_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_24_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_24_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_24_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_24_3_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_24[3] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_24.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_24_fields_0(hot_shot_ginja_scene_models_geometry_materials_46, hot_shot_ginja_scene_models_geometry_meshes_24_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_24_fields_1(hot_shot_ginja_scene_models_geometry_materials_47, hot_shot_ginja_scene_models_geometry_meshes_24_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_24_fields_2(hot_shot_ginja_scene_models_geometry_materials_48, hot_shot_ginja_scene_models_geometry_meshes_24_3_display_list) },
+};
+
+GJS_MODEL hot_shot_ginja_scene_models_geometry_object_18_model = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_18_model.inc"
+    hot_shot_ginja_scene_models_geometry_object_18_model_fields_0(hot_shot_ginja_scene_models_geometry_object_18_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_24, NULL)
+};
+
+GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_18 = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_object_18.inc"
+    hot_shot_ginja_scene_models_geometry_object_18_fields_0(&hot_shot_ginja_scene_models_geometry_object_18_model, &hot_shot_ginja_scene_models_geometry_object_17, &hot_shot_ginja_scene_models_geometry_object_16)
+};
+
+NJS_POINT3 hot_shot_ginja_scene_models_points_17[24] = {
+ASSET_hot_shot_ginja_scene_models_points_17
+};
+
+NJS_VECTOR hot_shot_ginja_scene_models_vectors_17[24] = {
+ASSET_hot_shot_ginja_scene_models_vectors_17
+};
+
+NJS_TEX hot_shot_ginja_scene_models_textures_17[76] = {
+ASSET_hot_shot_ginja_scene_models_textures_17
+};
+
+GJS_ARRAY hot_shot_chunk_scene_assets_geometry_object_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot/shot_chunk_scene_assets_geometry_object_model_vertex_arrays.inc"
+    shot_chunk_scene_assets_geometry_object_model_vertex_arrays_fields_0(hot_shot_ginja_scene_models_points_17, hot_shot_ginja_scene_models_vectors_17, hot_shot_ginja_scene_models_textures_17),
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_49[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_49
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_50[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_50
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_51[1] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_51
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_25_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_25_1_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_25_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_25_2_display_list
+};
+
+Uint8 hot_shot_ginja_scene_models_geometry_meshes_25_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_ginja_scene_models_geometry_meshes_25_3_display_list
+};
+
+GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_25[3] = {
+#include "assets/boss_hotshotD/hot_shot_ginja_scene_models_geometry_meshes_25.inc"
+    { hot_shot_ginja_scene_models_geometry_meshes_25_fields_0(hot_shot_ginja_scene_models_geometry_materials_49, hot_shot_ginja_scene_models_geometry_meshes_25_1_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_25_fields_1(hot_shot_ginja_scene_models_geometry_materials_50, hot_shot_ginja_scene_models_geometry_meshes_25_2_display_list) },
+    { hot_shot_ginja_scene_models_geometry_meshes_25_fields_2(hot_shot_ginja_scene_models_geometry_materials_51, hot_shot_ginja_scene_models_geometry_meshes_25_3_display_list) },
+};
+
+GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_52[10] = {
+ASSET_hot_shot_ginja_scene_models_geometry_materials_52
+};
+
+Uint8 hot_shot_chunk_scene_assets_geometry_meshes_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hot_shot_chunk_scene_assets_geometry_meshes_1_display_list
+};
+
+#include "assets/boss_hotshotD/chunk_scene_as.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* Ninja scene models, vertex commands, and their typed resources. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+extern GJS_MESHSET hot_shot_chunk_scene_assets_geometry_meshes[1];
+extern GJS_MODEL hot_shot_chunk_scene_assets_geometry_object_model;
+extern GJS_OBJECT hot_shot_chunk_scene_assets_geometry_object;
+extern NJS_POINT3 hot_shot_chunk_scene_assets_points[523];
+extern NJS_VECTOR hot_shot_chunk_scene_assets_vectors[523];
+extern NJS_TEX hot_shot_chunk_scene_assets_textures[1259];
+extern GJS_ARRAY hot_shot_ninja_resources_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_1[10];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_2[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_3[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_4[2];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_5[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_6[2];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_7[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_8[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_9[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_10[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_11[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_12[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_13[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_14[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_15[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_16[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_17[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_18[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_19[1];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_20[2];
+extern GJS_OBJECT hot_shot_ginja_scene_models_geometry_object_18;
+extern GJS_ARRAY hot_shot_chunk_scene_assets_geometry_object_model_vertex_arrays[4];
+extern GJS_MESHSET hot_shot_ginja_scene_models_geometry_meshes_25[3];
+extern GJS_MATERIAL hot_shot_ginja_scene_models_geometry_materials_52[10];
+extern Uint8 hot_shot_chunk_scene_assets_geometry_meshes_1_display_list[32];
+
+GJS_MESHSET hot_shot_chunk_scene_assets_geometry_meshes[1] = {
+#include "assets/boss_hotshotD/hot_shot_chunk_scene_assets_geometry_meshes.inc"
+    { hot_shot_chunk_scene_assets_geometry_meshes_fields_0(hot_shot_ginja_scene_models_geometry_materials_52, hot_shot_chunk_scene_assets_geometry_meshes_1_display_list) },
+};
+
+GJS_MODEL hot_shot_chunk_scene_assets_geometry_object_model = {
+#include "assets/boss_hotshotD/hot_shot_chunk_scene_assets_geometry_object_model.inc"
+    hot_shot_chunk_scene_assets_geometry_object_model_fields_0(hot_shot_chunk_scene_assets_geometry_object_model_vertex_arrays, NULL, hot_shot_ginja_scene_models_geometry_meshes_25, hot_shot_chunk_scene_assets_geometry_meshes)
+};
+
+GJS_OBJECT hot_shot_chunk_scene_assets_geometry_object = {
+#include "assets/boss_hotshotD/hot_shot_chunk_scene_assets_geometry_object.inc"
+    hot_shot_chunk_scene_assets_geometry_object_fields_0(&hot_shot_chunk_scene_assets_geometry_object_model, &hot_shot_ginja_scene_models_geometry_object_18)
+};
+
+NJS_POINT3 hot_shot_chunk_scene_assets_points[523] = {
+ASSET_hot_shot_chunk_scene_assets_points
+};
+
+NJS_VECTOR hot_shot_chunk_scene_assets_vectors[523] = {
+ASSET_hot_shot_chunk_scene_assets_vectors
+};
+
+NJS_TEX hot_shot_chunk_scene_assets_textures[1259] = {
+ASSET_hot_shot_chunk_scene_assets_textures
+};
+
+GJS_ARRAY hot_shot_ninja_resources_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/boss_hotshotD/hot/shot_ninja_resources_geometry_object_1_model_vertex_arrays.inc"
+    shot_ninja_resources_geometry_object_1_model_vertex_arrays_fields_0(hot_shot_chunk_scene_assets_points, hot_shot_chunk_scene_assets_vectors, hot_shot_chunk_scene_assets_textures),
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_1[10] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_1
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_2[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_2
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_3[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_3
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_4[2] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_4
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_5[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_5
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_6[2] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_6
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_7[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_7
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_8[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_8
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_9[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_9
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_10[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_10
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_11[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_11
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_12[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_12
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_13[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_13
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_14[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_14
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_15[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_15
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_16[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_16
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_17[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_17
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_18[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_18
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_19[1] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_19
+};
+
+GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_20[2] = {
+ASSET_hot_shot_chunk_scene_assets_geometry_materials_20
+};
+
+#include "assets/boss_hotshotD/scene_display_buffer_display_lists.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+
+size_assert(GJS_MATERIAL, 8);
+
+GJS_MATERIAL hot_shot_scene_display_lists_geometry_materials[2] = {
+ASSET_hot_shot_scene_display_lists_geometry_materials
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_1_display_list[0x140] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_1_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_2_display_list[0x3C0] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_2_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_3_display_list[0xA0] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_3_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_4_display_list[0x440] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_4_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_5_display_list[0x80] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_5_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_6_display_list[0x180] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_6_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_7_display_list[0x400] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_7_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_8_display_list[0x360] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_8_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_9_display_list[0x400] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_9_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_10_display_list[0x100] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_10_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_11_display_list[0x80] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_11_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_12_display_list[0x380] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_12_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_13_display_list[0xC0] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_13_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_14_display_list[0x100] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_14_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_15_display_list[0x40] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_15_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_16_display_list[0x60] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_16_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_17_display_list[0x60] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_17_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_18_display_list[0xA0] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_18_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_19_display_list[0xE0] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_19_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_20_display_list[0xE0] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_20_display_list
+};
+
+u8 hot_shot_scene_mesh_bindings_geometry_meshes_21_display_list[0x320] __attribute__((aligned(32))) = {
+ASSET_hot_shot_scene_mesh_bindings_geometry_meshes_21_display_list
+};
+
+#include <samt/core.h>
+#include <samt/ninja/gjmodel.h>
+
+size_assert(GJS_MESHSET, 16);
+
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_1[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_2[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_3[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_4[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_5[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_6[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_7[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_8[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_9[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_10[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_11[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_12[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_13[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_14[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_15[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_16[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_17[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_18[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_19[];
+extern GJS_MATERIAL hot_shot_chunk_scene_assets_geometry_materials_20[];
+extern GJS_MATERIAL hot_shot_scene_display_lists_geometry_materials[];
+
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_1_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_2_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_3_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_4_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_5_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_6_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_7_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_8_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_9_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_10_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_11_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_12_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_13_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_14_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_15_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_16_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_17_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_18_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_19_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_20_display_list[];
+extern u8 hot_shot_scene_mesh_bindings_geometry_meshes_21_display_list[];
+
+GJS_MESHSET hot_shot_scene_mesh_bindings_geometry_meshes[21] = {
+#include "assets/boss_hotshotD/hot_shot_scene_mesh_bindings_geometry_meshes.inc"
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_0(hot_shot_chunk_scene_assets_geometry_materials_1, hot_shot_scene_mesh_bindings_geometry_meshes_1_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_1(hot_shot_chunk_scene_assets_geometry_materials_2, hot_shot_scene_mesh_bindings_geometry_meshes_2_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_2(hot_shot_chunk_scene_assets_geometry_materials_3, hot_shot_scene_mesh_bindings_geometry_meshes_3_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_3(hot_shot_chunk_scene_assets_geometry_materials_4, hot_shot_scene_mesh_bindings_geometry_meshes_4_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_4(hot_shot_chunk_scene_assets_geometry_materials_5, hot_shot_scene_mesh_bindings_geometry_meshes_5_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_5(hot_shot_chunk_scene_assets_geometry_materials_6, hot_shot_scene_mesh_bindings_geometry_meshes_6_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_6(hot_shot_chunk_scene_assets_geometry_materials_7, hot_shot_scene_mesh_bindings_geometry_meshes_7_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_7(hot_shot_chunk_scene_assets_geometry_materials_8, hot_shot_scene_mesh_bindings_geometry_meshes_8_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_8(hot_shot_chunk_scene_assets_geometry_materials_9, hot_shot_scene_mesh_bindings_geometry_meshes_9_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_9(hot_shot_chunk_scene_assets_geometry_materials_10, hot_shot_scene_mesh_bindings_geometry_meshes_10_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_10(hot_shot_chunk_scene_assets_geometry_materials_11, hot_shot_scene_mesh_bindings_geometry_meshes_11_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_11(hot_shot_chunk_scene_assets_geometry_materials_12, hot_shot_scene_mesh_bindings_geometry_meshes_12_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_12(hot_shot_chunk_scene_assets_geometry_materials_13, hot_shot_scene_mesh_bindings_geometry_meshes_13_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_13(hot_shot_chunk_scene_assets_geometry_materials_14, hot_shot_scene_mesh_bindings_geometry_meshes_14_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_14(hot_shot_chunk_scene_assets_geometry_materials_15, hot_shot_scene_mesh_bindings_geometry_meshes_15_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_15(hot_shot_chunk_scene_assets_geometry_materials_16, hot_shot_scene_mesh_bindings_geometry_meshes_16_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_16(hot_shot_chunk_scene_assets_geometry_materials_17, hot_shot_scene_mesh_bindings_geometry_meshes_17_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_17(hot_shot_chunk_scene_assets_geometry_materials_18, hot_shot_scene_mesh_bindings_geometry_meshes_18_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_18(hot_shot_chunk_scene_assets_geometry_materials_19, hot_shot_scene_mesh_bindings_geometry_meshes_19_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_19(hot_shot_chunk_scene_assets_geometry_materials_20, hot_shot_scene_mesh_bindings_geometry_meshes_20_display_list) },
+    { hot_shot_scene_mesh_bindings_geometry_meshes_fields_20(hot_shot_scene_display_lists_geometry_materials, hot_shot_scene_mesh_bindings_geometry_meshes_21_display_list) },
+};
+
+#include "assets/boss_hotshotD/scene_detail_m.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+
+GJS_MATERIAL hot_shot_ninja_resources_geometry_meshes_1_materials[10] = {
+ASSET_hot_shot_ninja_resources_geometry_meshes_1_materials
+};
+
+GJS_MATERIAL hot_shot_ninja_resources_geometry_meshes_2_materials[1] = {
+ASSET_hot_shot_ninja_resources_geometry_meshes_2_materials
+};
+
+GJS_MATERIAL hot_shot_ninja_resources_geometry_meshes_3_materials[5] = {
+ASSET_hot_shot_ninja_resources_geometry_meshes_3_materials
+};

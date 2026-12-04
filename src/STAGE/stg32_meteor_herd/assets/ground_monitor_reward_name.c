@@ -1,0 +1,5 @@
+#define GROUND_MONITOR_REWARD_NAME_ALIGNMENT
+#include "assets/stg32D/ring_item_texture_name.inc"
+#define GROUND_MONITOR_REWARD_NAME_VALUE { ASSET_meteor_herd_ring_item_texture_name_itemp_10ring_name }
+
+char meteor_herd_ring_item_texture_name_itemp_10ring_name[13] GROUND_MONITOR_REWARD_NAME_ALIGNMENT = GROUND_MONITOR_REWARD_NAME_VALUE;

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "ninjaCameraDefaultUp!.rodata:0x80177030",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_ninjaCameraDefaultUp"
+    },
+    {
+      "symbol": "ninja_camera_float_zero!.sdata2:0x803b0d98",
+      "format": "asset:f32",
+      "name": "ASSET_ninja_camera_float_zero"
+    },
+    {
+      "symbol": "ninjaDefaultCameraFarClip!.sdata2:0x803b0da0",
+      "format": "asset:f32",
+      "name": "ASSET_ninjaDefaultCameraFarClip"
+    },
+    {
+      "symbol": "nj_init_camera_float_minus_one!.sdata2:0x803b0d9c",
+      "format": "asset:f32",
+      "name": "ASSET_nj_init_camera_float_minus_one"
+    },
+    {
+      "symbol": "ninjaVerticalLookUpEpsilon!.sdata2:0x803b0da4",
+      "format": "asset:f32",
+      "name": "ASSET_ninjaVerticalLookUpEpsilon"
+    }
+  ]
+}

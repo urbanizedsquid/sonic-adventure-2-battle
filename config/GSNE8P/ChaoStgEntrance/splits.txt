@@ -1,0 +1,101 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+chao/entrance/al_entrance_landtable.c:
+	.data       start:0x000335C8 end:0x00033F7C align:8
+
+
+chao/entrance/al_entrance_menu.c:
+	.text       start:0x00000000 end:0x00002A18
+	.rodata     start:0x00000000 end:0x00000050 align:8
+	.data       start:0x00000000 end:0x000000F8 align:8
+	.bss        start:0x00000000 end:0x00000034 align:8
+
+chao/entrance/al_entrance_menu_fade.c:
+	.text       start:0x00002A18 end:0x00002DDC
+	.rodata     start:0x00000050 end:0x00000058
+	.data       start:0x000000F8 end:0x00000108
+
+chao/entrance/al_entrance_menu_bank.c:
+	.data       start:0x00000108 end:0x0000030C align:8
+
+chao/entrance/al_entrance_menu_widgets.c:
+	.text       start:0x00002DDC end:0x00003CC0
+	.rodata     start:0x00000058 end:0x000000AC align:8
+
+chao/entrance/al_entrance_category_grid.c:
+	.text       start:0x00003CC0 end:0x000047BC
+	.rodata     start:0x000000B0 end:0x00000100 align:8
+
+chao/entrance/al_entrance_opponent_grid.c:
+	.text       start:0x000047BC end:0x00005A18
+	.rodata     start:0x00000100 end:0x0000015C align:8
+
+chao/entrance/al_entrance_race_selection.c:
+	.text       start:0x00005A18 end:0x00007B7C
+	.rodata     start:0x00000160 end:0x00000204 align:8
+
+
+chao/entrance/al_entrance_widget_render.c:
+	.text       start:0x00007B7C end:0x0000ACAC
+	.rodata     start:0x00000208 end:0x00001970 align:8
+	.bss        start:0x00000038 end:0x00000838 align:8
+
+chao/entrance/al_entrance_messages.c:
+	.text       start:0x0000ACAC end:0x0000B588
+	.rodata     start:0x00001970 end:0x000019A4
+	.data       start:0x00000310 end:0x00000330
+	.bss        start:0x00000838 end:0x00000848
+
+chao/entrance/al_entrance_menu_rows.c:
+	.text       start:0x0000B588 end:0x0000C64C
+	.rodata     start:0x000019A8 end:0x00001A50
+	.data       start:0x00000330 end:0x00000374
+
+chao/entrance/al_entrance_transfer_widgets.c:
+	.text       start:0x0000C64C end:0x0000DF20
+	.rodata     start:0x00001A50 end:0x00001B4C align:8
+	.data       start:0x00000378 end:0x00003BFC align:8
+	.bss        start:0x00000848 end:0x00000ECC align:8
+
+chao/entrance/al_entrance_transfer.c:
+	.text       start:0x0000DF20 end:0x0000E788
+	.rodata     start:0x00001B50 end:0x00001B90 align:8
+	.bss        start:0x00000ED0 end:0x00000ED4 align:8
+	.data       start:0x00003C00 end:0x00003DF4 align:8
+
+
+
+chao/entrance/al_entrance_camera.c:
+	.text       start:0x0000E788 end:0x0000EE40
+	.rodata     start:0x00001B90 end:0x00001BD4
+	.data       start:0x00003DF8 end:0x00003E04
+	.bss        start:0x00000ED8 end:0x00000EF0
+
+chao/entrance/al_entrance_elevator.c:
+	.text       start:0x0000EE40 end:0x0000F4CC
+	.rodata     start:0x00001BD8 end:0x00001C1C
+	.data       start:0x00003E08 end:0x00003E28
+	.bss        start:0x00000EF0 end:0x00000EF4
+
+chao/entrance/al_entrance_gate.c:
+	.text       start:0x0000F4CC end:0x0000F94C
+	.rodata     start:0x00001C20 end:0x00001C30 align:8
+	.data       start:0x00003E28 end:0x00003E94 align:8
+	.bss        start:0x00000EF8 end:0x00000F04 align:8
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgEntrance/auto_00_00000394_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgEntrance/auto_00_0000F7D0_text.c; complete allocated sections retained.
+
+chao/entrance/al_entrance_land.c:
+	.data       start:0x00003EA0 end:0x000335C4 align:32

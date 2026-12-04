@@ -1,0 +1,434 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+
+stg33D/assets/sikake_uv_and_collision_models.c:
+	.data       start:0x00018480 end:0x00019088 align:8
+
+STAGE/stg33_knucklesvsrouge/assets/bunchin_models.c:
+	.data       start:0x000190A0 end:0x0001A434 align:32
+
+STAGE/stg33_knucklesvsrouge/assets/sikake_20_21_models.c:
+	.data       start:0x0001A440 end:0x0001B128 align:32
+
+
+
+
+
+
+
+stg33D/assets/sikake_texture_and_scene_resources.c:
+	.data       start:0x00035800 end:0x000374A8 align:32
+
+
+
+stg33D/assets/gpu_geometry.c:
+	.data       start:0x00026E20 end:0x000292C0 align:32
+
+stg33D/assets/arena_basic_models.c:
+	.data       start:0x00003C80 end:0x00008AD4 align:32
+
+
+stg33D/assets/ginja_scene_assets.c:
+	.data start:0x00031F60 end:0x00034674 align:32
+
+stg33D/assets/ninja_vertex_assets.c:
+	.data start:0x00008AD8 end:0x0000A624 align:8
+
+
+
+
+STAGE/stg33_knucklesvsrouge/rival_stage_controller.c:
+	.data       start:0x00000000 end:0x00003C7C align:32
+	.text       start:0x00000000 end:0x0000390C
+	.rodata     start:0x00000000 end:0x000000C8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+STAGE/stg33/stage_setup.c:
+	.text       start:0x0000390C end:0x0000421C
+	.rodata     start:0x000000C8 end:0x000000D8
+	.bss        start:0x00000008 end:0x00000224 align:8
+
+STAGE/stg33_knucklesvsrouge/rival_effect_sprite.c:
+	.text       start:0x00004340 end:0x000043B4
+	.text       start:0x000043B4 end:0x00004718
+	.rodata     start:0x000000D8 end:0x000000F8
+
+
+
+STAGE/stg33/contact_shadow_query.c:
+	.text       start:0x00004718 end:0x00004838
+
+STAGE/stg33_knucklesvsrouge/contact_capture_trail.c:
+	.text       start:0x00004838 end:0x00008730
+	.rodata     start:0x000000F8 end:0x000001F4
+
+common/region_query_omochao/region_query.c:
+	.text       start:0x00008730 end:0x0000885C
+	.rodata     start:0x000001F8 end:0x00000204
+
+STAGE/stg33_knucklesvsrouge/scaled_effect_model.c:
+	.text       start:0x0000885C end:0x00008924
+	.rodata     start:0x00000208 end:0x00000210
+
+common/ef_crash3d_core.c:
+	.text       start:0x00008924 end:0x0000A0F8
+	.rodata     start:0x00000210 end:0x00000274
+
+common/falling_particle.c:
+	.text       start:0x0000A0F8 end:0x0000A354
+	.rodata     start:0x00000278 end:0x000002A0
+
+common/flash_effect.c:
+	.text       start:0x0000A354 end:0x0000A9B0
+	.rodata     start:0x000002A0 end:0x000002D8
+
+common/item_icons.c:
+	.text       start:0x0000A9B0 end:0x0000B424
+	.rodata     start:0x000002D8 end:0x00000320
+
+common/spark_particle.c:
+	.text       start:0x0000B424 end:0x0000B730
+	.rodata     start:0x00000320 end:0x00000348
+
+STAGE/stg03_jungle/stage_fog.c:
+	.text       start:0x0000B730 end:0x0000BE58
+	.rodata     start:0x00000348 end:0x00000370
+
+
+common/lens_flare.c:
+	.text       start:0x0000BE58 end:0x0000C6E8
+	.rodata     start:0x00000370 end:0x000003B4
+
+STAGE/stg33_knucklesvsrouge/ring_seed_effect.c:
+	.text       start:0x0000C6E8 end:0x0000CD90
+	.rodata     start:0x000003B8 end:0x000003D4
+
+STAGE/stg33_knucklesvsrouge/flutter_particle.c:
+	.text       start:0x0000CD90 end:0x0000D648
+	.rodata     start:0x000003D8 end:0x00000420
+
+
+STAGE/stg33_knucklesvsrouge/collision_volume.c:
+	.text       start:0x0000D648 end:0x0000D9EC
+	.rodata     start:0x00000420 end:0x00000428
+	.data       start:0x00016318 end:0x00016408 align:8
+
+common/sine_particle.c:
+	.text       start:0x0000D9EC end:0x0000E054
+	.rodata     start:0x00000428 end:0x0000045C
+
+common/drift_particle.c:
+	.text       start:0x0000E054 end:0x0000E824
+	.rodata     start:0x00000460 end:0x0000049C
+
+common/snow_particle.c:
+	.text       start:0x0000E824 end:0x0000F23C
+	.rodata     start:0x000004A0 end:0x000004E0
+
+STAGE/stg33/randomized_particle.c:
+	.text       start:0x0000F23C end:0x0000F498
+	.rodata     start:0x000004E0 end:0x00000508
+
+common/six_point_particle.c:
+	.text       start:0x0000F498 end:0x0000FCA0
+	.rodata     start:0x00000508 end:0x0000052C
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0000FCA0 end:0x0000FE5C
+	.rodata     start:0x00000530 end:0x00000558
+
+common/drifting_particle.c:
+	.text       start:0x0000FE5C end:0x0001020C
+	.rodata     start:0x00000558 end:0x00000588
+
+common/stage_message_files.c:
+	.text       start:0x0001020C end:0x000103B0
+
+
+
+STAGE/stg33_knucklesvsrouge/launch_platform.c:
+	.text       start:0x000103B0 end:0x00010D70
+	.rodata     start:0x00000588 end:0x000005C8
+	.data       start:0x00016A20 end:0x00018350 align:32
+
+common/mobile_land_repeat.c:
+	.text       start:0x00010D70 end:0x000111F4
+	.rodata     start:0x000005C8 end:0x000005E4
+
+common/bunchin/bunchin_platform.c:
+	.text       start:0x000113F0 end:0x0001284C
+	.rodata     start:0x000005E8 end:0x0000062C
+
+STAGE/shared/iron_container_with_cache/iron_container.c:
+	.text       start:0x0001284C end:0x00013464
+	.rodata     start:0x00000630 end:0x00000678
+	.bss        start:0x00000688 end:0x0000068C align:8
+
+STAGE/shared/wood_container_with_cache/wood_container.c:
+	.text       start:0x00013464 end:0x000142A8
+	.rodata     start:0x00000678 end:0x000006CC
+	.bss        start:0x00000690 end:0x00000694 align:8
+
+stg33D/ring_placement.c:
+	.text       start:0x000142A8 end:0x00014BF8
+	.rodata     start:0x000006D0 end:0x000006E4
+	.data       start:0x0001C070 end:0x0001C11D align:8
+
+
+STAGE/stg33_knucklesvsrouge/placement_target.c:
+	.text       start:0x000155FC end:0x00016020
+	.rodata     start:0x00000708 end:0x00000728
+	.bss        start:0x000006A0 end:0x00000CE8 align:8
+
+
+
+stg33D/object_runtime_state.c:
+	.bss        start:0x00000CE8 end:0x00000D18 align:8
+
+
+
+
+
+
+common/hint_box.c:
+	.text       start:0x000169F4 end:0x00017414
+	.rodata     start:0x00000758 end:0x00000784
+
+common/rotating_platform.c:
+	.text       start:0x00017414 end:0x00017F80
+	.rodata     start:0x00000788 end:0x000007B0
+
+STAGE/stg33/ground_item_controller.c:
+	.text       start:0x00017F80 end:0x00018DE0
+	.rodata     start:0x000007B0 end:0x000007E0
+
+common/item_growth_task/ground_item_controller.c:
+	.text       start:0x00018DE0 end:0x00019060
+	.rodata     start:0x000007E0 end:0x000007E8
+
+
+
+stg33D/assets/rotating_ginja_models.c:
+	.data       start:0x0001FB80 end:0x000215D0 align:32
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x00019060 end:0x00019BDC
+	.text       start:0x00019BDC end:0x00019D08
+	.data       start:0x000215D0 end:0x000215F8 align:8
+	.rodata     start:0x000007E8 end:0x00000824
+
+
+
+
+STAGE/stg33_knuckles_vs_rouge/floating_reward.c:
+	.text       start:0x00019D08 end:0x00019E4C
+	.text       start:0x00019E4C end:0x0001A8AC
+	.text       start:0x0001A8AC end:0x0001AB08
+	.data       start:0x000215F8 end:0x00021F5C align:8
+	.rodata     start:0x00000828 end:0x00000878
+
+
+STAGE/stg33_knucklesvsrouge/omochao.c:
+	.data       start:0x00021F60 end:0x00026E08 align:32
+	.text       start:0x0001B230 end:0x0001F970
+	.rodata     start:0x00000878 end:0x0000095C
+
+
+common/fragment_collapse.c:
+	.text       start:0x0001F970 end:0x0002043C
+	.rodata     start:0x00000960 end:0x000009A8
+
+OBJECT/o_ring.c:
+	.text       start:0x00020498 end:0x000226E8
+	.rodata     start:0x000009A8 end:0x00000A40
+	.data       start:0x000292C0 end:0x0002A760
+	.bss        start:0x00000D18 end:0x00000D28
+
+STAGE/stg33_knucklesvsrouge/launcher_with_collision_presets.c:
+	.text       start:0x00022710 end:0x00024374
+	.rodata     start:0x00000A40 end:0x00000AD8 align:8
+	.data       start:0x0002A760 end:0x0002E42C align:32
+
+common/switch_movable.c:
+	.text       start:0x00024374 end:0x00025E18
+	.rodata     start:0x00000AD8 end:0x00000B68
+
+common/opacity_chunk_with_cleanup/opacity_chunk.c:
+	.text       start:0x00026044 end:0x00026254
+	.rodata     start:0x00000B68 end:0x00000B6C
+
+STAGE/stg33_knucklesvsrouge/falling_placement.c:
+	.text       start:0x00026254 end:0x000265F8
+	.rodata     start:0x00000B70 end:0x00000B98
+
+OBJECT/o_spring.c:
+	.text       start:0x000265F8 end:0x0002771C
+	.rodata     start:0x00000B98 end:0x00000BF4
+	.bss        start:0x00000D28 end:0x00000D2C
+
+common/phase_particle_core.c:
+	.text       start:0x0002771C end:0x000288CC
+	.rodata     start:0x00000BF8 end:0x00000C38
+
+STAGE/knuckles_vs_rouge/bouncing_switch_task.c:
+	.text       start:0x000288CC end:0x00028944
+	.text       start:0x00028944 end:0x00029C88
+	.rodata     start:0x00000C38 end:0x00000CB8
+
+
+
+
+common/switch_state_utilities.c:
+	.text       start:0x00029C88 end:0x00029EF0
+
+common/spring_player_platform.c:
+	.text       start:0x00029EF0 end:0x0002B438
+	.rodata     start:0x00000CB8 end:0x00000D18
+	.data       start:0x000374A8 end:0x000374EC
+
+
+
+
+common/boss_gauge.c:
+	.text       start:0x0002CB08 end:0x0002D46C
+	.rodata     start:0x00000DE0 end:0x00000E48
+
+STAGE/stg33/boss_title.c:
+	.bss        start:0x00000D30 end:0x00000D48 align:8
+	.text       start:0x0002D46C end:0x0002EB20
+	.rodata     start:0x00000E48 end:0x00000F34
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg33D/auto_00_000038E0_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg33D/auto_00_00010CD4_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg33D/auto_00_00026024_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg33D/auto_00_0002B438_text.c; complete allocated sections retained.
+STAGE/stg33_knucklesvsrouge/modmod.c:
+	.text       start:0x0002B438 end:0x0002B598
+	.rodata     start:0x00000D18 end:0x00000D1C
+	.data       start:0x000374F0 end:0x00037A48
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg33D/auto_00_0002B598_text.c; complete allocated sections retained.
+STAGE/stg33_knucklesvsrouge/timed_burst.c:
+	.text       start:0x0002B598 end:0x0002CB08
+	.rodata     start:0x00000D20 end:0x00000DDC
+	.data       start:0x00037A48 end:0x000399AB align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg33D/auto_00_0002D46C_text.c; complete allocated sections retained.
+
+STAGE/stg33_knucklesvsrouge/model_animation.c:
+	.text       start:0x000111F4 end:0x000113F0
+
+STAGE/stg33_knucklesvsrouge/stage_services.c:
+	.text       start:0x0001AB08 end:0x0001B230
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg33_knucklesvsrouge/stage_render_resources.c:
+	.text       start:0x00014BF8 end:0x000155FC
+	.rodata     start:0x000006E8 end:0x00000708
+	.bss        start:0x00000698 end:0x0000069C align:8
+
+# Parent-owned collision lifecycle.
+STAGE/stg33/parent_collision.c:
+	.text       start:0x00025E18 end:0x00026044
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x0002043C end:0x00020498
+
+STAGE/stg33_knucklesvsrouge/particle_emitter.c:
+	.text       start:0x00016020 end:0x000169F4
+	.rodata     start:0x00000728 end:0x00000758
+	.data       start:0x0001D1C8 end:0x0001D244
+
+common/range_task_idle.c:
+	.text       start:0x000226E8 end:0x00022710
+
+
+
+STAGE/stg33_knucklesvsrouge/assets/arena_chunk_models.c:
+	.data       start:0x0000A628 end:0x00015600 align:8
+
+STAGE/stg33_knucklesvsrouge/assets/bombfire_model.c:
+	.data       start:0x00015600 end:0x00015FB3 align:8
+
+
+STAGE/stg33_knucklesvsrouge/assets/lens_flare_textures.c:
+	.data       start:0x00015FB8 end:0x00016314 align:8
+
+STAGE/stg33_knucklesvsrouge/assets/sikake_07_model.c:
+	.data       start:0x00018350 end:0x00018480 align:8
+
+STAGE/stg33_knucklesvsrouge/assets/wood_container_texture_list.c:
+	.data       start:0x0001B140 end:0x0001C070 align:32
+
+STAGE/stg33_knucklesvsrouge/assets/placement_target_models.c:
+	.data       start:0x0001C120 end:0x0001D1C4 align:8
+
+STAGE/stg33_knucklesvsrouge/assets/hint_box_textures.c:
+	.data       start:0x0001D248 end:0x0001E128 align:8
+
+STAGE/stg33_knucklesvsrouge/assets/sikake_01_geometry.c:
+	.data       start:0x0001E128 end:0x0001FB74 align:8
+
+stg33D/assets/scene_geometry_and_materials.c:
+	.data       start:0x000300E0 end:0x000313C0 align:32
+
+STAGE/stg33_knucklesvsrouge/assets/sikake_25_geometry.c:
+	.data       start:0x000313C0 end:0x00031D08 align:8
+
+
+
+STAGE/stg33_knucklesvsrouge/assets/boss_gauge_textures.c:
+	.data       start:0x000399B0 end:0x00039B56 align:8
+
+
+
+STAGE/stg33_knucklesvsrouge/chunk_land_draw.c:
+	.text       start:0x0000421C end:0x00004340
+
+
+stg33D/assets/scenery_animations.c:
+	.data       start:0x00031D08 end:0x00031F44 align:8
+
+stg33D/assets/movable_switch_textures_models_and_motions.c:
+	.data       start:0x0002E440 end:0x000300D8 align:32
+
+
+
+
+
+stg33D/assets/scenery_particle_settings.c:
+	.data       start:0x000167D0 end:0x00016A0D align:8
+
+
+
+stg33D/assets/scenery_collision_records.c:
+	.data       start:0x00016408 end:0x000167CC align:8
+
+
+stg33D/assets/ginja_model_and_particle_settings.c:
+	.data       start:0x00034678 end:0x000357F4 align:8
+
+stg33D/assets/capture_registry_storage.c:
+	.bss        start:0x00000228 end:0x00000684 align:8

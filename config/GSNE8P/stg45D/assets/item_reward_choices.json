@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardActionChoices!.data:0x30b10",
+      "format": "asset:s8:12",
+      "name": "ASSET_sand_ocean_2p_item_reward_choices_signed_byte_values"
+    }
+  ]
+}

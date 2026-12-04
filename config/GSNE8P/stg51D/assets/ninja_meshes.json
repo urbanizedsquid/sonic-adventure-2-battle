@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "deck_race_rotating_platform_chunk_model_01_polygon_commands!.data:0x444a8",
+      "format": "asset:Sint16:897",
+      "name": "ASSET_lbl_51_data_444A8"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_meshes_vertices!.data:0x44bac",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_short_deck_2p_ninja_meshes_vertices"
+    }
+  ]
+}

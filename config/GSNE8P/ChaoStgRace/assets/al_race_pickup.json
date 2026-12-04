@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_RaceKarimonoAnswerPanelExecutorTaskName!.data:0xe070",
+      "format": "asset:u8:36",
+      "name": "ASSET_ALO_RaceKarimonoAnswerPanelExecutorTaskName"
+    },
+    {
+      "symbol": "ALO_RaceKarimonoQuestionPanelExecutorTaskName!.data:0xe048",
+      "format": "asset:u8:38",
+      "name": "ASSET_ALO_RaceKarimonoQuestionPanelExecutorTaskName"
+    },
+    {
+      "symbol": "ChaostgraceAlRacePickupCollisionShapes_01!.rodata:0x2c0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ChaostgraceAlRacePickupCollisionShapes_01"
+    },
+    {
+      "symbol": "ChaostgraceAlRacePickupCollisionShapes_02!.rodata:0x31c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ChaostgraceAlRacePickupCollisionShapes_02"
+    },
+    {
+      "symbol": "FallObjectTaskName!.data:0xdfcc",
+      "format": "asset:u8:19",
+      "name": "ASSET_FallObjectTaskName"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_polygons_01!.data:0xdaa0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_polygons_01"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_polygons_02!.data:0xdb70",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_polygons_02"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_polygons_03!.data:0xdc40",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_polygons_03"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_polygons_04!.data:0xdd10",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_polygons_04"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_polygons_05!.data:0xdde0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_polygons_05"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_polygons_06!.data:0xdeb0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_polygons_06"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_vertices_01!.data:0xdad4",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_vertices_01"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_vertices_02!.data:0xdba4",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_vertices_02"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_vertices_03!.data:0xdc74",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_vertices_03"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_vertices_04!.data:0xdd44",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_vertices_04"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_vertices_05!.data:0xde14",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_vertices_05"
+    },
+    {
+      "symbol": "chaostgrace_al_race_pickup_vertices_06!.data:0xdee4",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_pickup_vertices_06"
+    },
+    {
+      "symbol": "ChaostgraceAlRacePickupPositions_01!.data:0xdf90",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_ChaostgraceAlRacePickupPositions_01"
+    },
+    {
+      "symbol": "ChaostgraceAlRacePickupPositions_02!.data:0xdfe8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_ChaostgraceAlRacePickupPositions_02"
+    },
+    {
+      "symbol": "ChaostgraceAlRacePickupPositions_03!.rodata:0x350",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_ChaostgraceAlRacePickupPositions_03"
+    },
+    {
+      "symbol": "ChaostgraceAlRacePickupUnsignedShortValues_01!.data:0xdfc0",
+      "format": "asset:u16:5",
+      "name": "ASSET_ChaostgraceAlRacePickupUnsignedShortValues_01"
+    },
+    {
+      "symbol": "ChaostgraceAlRacePickupUnsignedShortValues_02!.data:0xdfe0",
+      "format": "asset:u16:3",
+      "name": "ASSET_ChaostgraceAlRacePickupUnsignedShortValues_02"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "al_message_motion_exec_float_0_05!.rodata:0x62fc",
+      "format": "asset:f32",
+      "name": "ASSET_al_message_motion_exec_float_0_05"
+    },
+    {
+      "symbol": "chaoMessageMotionDismissWidthStep!.rodata:0x62f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62F4"
+    },
+    {
+      "symbol": "chaoMessageMotionScaleVelocityLimit!.rodata:0x62dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62DC"
+    },
+    {
+      "symbol": "al_message_motion_exec_float_0_15!.rodata:0x6300",
+      "format": "asset:f32",
+      "name": "ASSET_al_message_motion_exec_float_0_15"
+    },
+    {
+      "symbol": "chaoMessageMotionVerticalScaleSpring!.rodata:0x62d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62D4"
+    },
+    {
+      "symbol": "chaoMessageMotionFastFallWidthThreshold!.rodata:0x62f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62F8"
+    },
+    {
+      "symbol": "chaoMessageMotionVerticalScaleDamping!.rodata:0x62d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62D8"
+    },
+    {
+      "symbol": "chaoMessageMotionSettledScaleMinimum!.rodata:0x62e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62E4"
+    },
+    {
+      "symbol": "chaoMessageMotionSettledScaleMaximum!.rodata:0x62e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62E8"
+    },
+    {
+      "symbol": "chaoMessageMotionWidthFromVerticalScale!.rodata:0x62ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62EC"
+    },
+    {
+      "symbol": "chaoMessageMotionSettledVelocitySquaredLimit!.rodata:0x62e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62E0"
+    },
+    {
+      "symbol": "chaoMessageMotionRiseFromVerticalScale!.rodata:0x62f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62F0"
+    },
+    {
+      "symbol": "chaoMessageMotionInitialY!.rodata:0x62cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_62CC"
+    },
+    {
+      "symbol": "al_message_motion_exec_float_one!.rodata:0x62c8",
+      "format": "asset:f32",
+      "name": "ASSET_al_message_motion_exec_float_one"
+    },
+    {
+      "symbol": "al_message_motion_exec_float_zero!.rodata:0x62d0",
+      "format": "asset:f32",
+      "name": "ASSET_al_message_motion_exec_float_zero"
+    }
+  ]
+}

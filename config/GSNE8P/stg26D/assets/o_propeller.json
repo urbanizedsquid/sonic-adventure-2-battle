@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_o_propeller_collision_shapes!.data:0x5f764",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_quarters_o_propeller_collision_shapes"
+    },
+    {
+      "symbol": "egg_quarters_o_propeller_chunk_model_1_polygons!.data:0x5d830",
+      "format": "asset:Sint16:474",
+      "name": "ASSET_egg_quarters_o_propeller_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_propeller_chunk_model_1_vertices!.data:0x5dbe4",
+      "format": "asset:CnkDiffuseStream103",
+      "name": "ASSET_egg_quarters_o_propeller_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_propeller_chunk_model_2_polygons!.data:0x5e298",
+      "format": "asset:Sint16:474",
+      "name": "ASSET_egg_quarters_o_propeller_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_propeller_chunk_model_2_vertices!.data:0x5e64c",
+      "format": "asset:CnkDiffuseStream103",
+      "name": "ASSET_egg_quarters_o_propeller_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_propeller_chunk_model_3_polygons!.data:0x5ed00",
+      "format": "asset:Sint16:474",
+      "name": "ASSET_egg_quarters_o_propeller_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_propeller_chunk_model_3_vertices!.data:0x5f0b4",
+      "format": "asset:CnkDiffuseStream103",
+      "name": "ASSET_egg_quarters_o_propeller_chunk_model_3_vertices"
+    }
+  ]
+}

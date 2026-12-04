@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_scene_signed_word_values!.data:0x553a0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_553A0"
+    },
+    {
+      "symbol": "mission_2p_scene_signed_word_values_2!.data:0x553a4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_553A4"
+    },
+    {
+      "symbol": "mission_street_2p_item_reward_choices!.data:0x55390",
+      "format": "asset:s8:16",
+      "name": "ASSET_lbl_39_data_55390"
+    },
+    {
+      "symbol": "mission_2p_scene_signed_integer_value!.data:0x553a8",
+      "format": "asset:int:6",
+      "name": "ASSET_lbl_39_data_553A8"
+    }
+  ]
+}

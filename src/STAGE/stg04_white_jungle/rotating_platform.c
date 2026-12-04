@@ -1,0 +1,1307 @@
+/** White Jungle's rotating platforms with shared mobile-land movement and collision. */
+#include "assets/stg04D/rotating_platform.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[137];
+    Uint32 end;
+} CnkNormalStream137;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[16];
+    Uint32 end;
+} CnkNormalStream16;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[14];
+    Uint32 end;
+} CnkNormalStream14;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[11];
+    Uint32 end;
+} CnkNormalStream11;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[4];
+    Uint32 end;
+} CnkNormalStream4;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[39];
+    Uint32 end;
+} CnkNormalStream39;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[23];
+    Uint32 end;
+} CnkNormalStream23;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex) == 24) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream137[(sizeof(CnkNormalStream137) == 3300) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream8[(sizeof(CnkNormalStream8) == 204) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream16[(sizeof(CnkNormalStream16) == 396) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream14[(sizeof(CnkNormalStream14) == 348) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream11[(sizeof(CnkNormalStream11) == 276) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream4[(sizeof(CnkNormalStream4) == 108) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream39[(sizeof(CnkNormalStream39) == 948) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream23[(sizeof(CnkNormalStream23) == 564) ? 1 : -1];
+extern char cosmic_wall_collectible_collision_sikake_14_32_name[13];
+extern char white_jungle_sikake_05_64_label_2[13];
+extern NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_1[2];
+extern NJS_TEXLIST GoalRingGCBaseTextureList;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_signed_halfwords_1[360];
+extern CnkNormalStream137 white_jungle_sikake_05_10_43_44_models_vertex_commands_1;
+extern NJS_CNK_MODEL GoalRingGCBaseModel;
+extern char white_jungle_sikake_10_128_label_2[14];
+extern NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_2[1];
+extern NJS_TEXLIST GoalRingGCStandardMissionIndicatorTextureList;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_signed_halfwords_2[40];
+extern CnkNormalStream8 white_jungle_sikake_05_10_43_44_models_vertex_commands_2;
+extern NJS_CNK_MODEL GoalRingGCStandardMissionIndicatorModel;
+extern NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_3[1];
+extern NJS_TEXLIST GoalRingGCAlternateMissionIndicatorTextureList;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_signed_halfwords_3[40];
+extern CnkNormalStream8 white_jungle_sikake_05_10_43_44_models_vertex_commands_3;
+extern NJS_CNK_MODEL GoalRingGCAlternateMissionIndicatorModel;
+extern char white_jungle_sikake_43_32_label_2[13];
+extern char white_jungle_sikake_44_32_label_2[13];
+extern char white_jungle_sikake_45_64_label_2[13];
+extern char white_jungle_sikake_49_64_label_2[13];
+extern NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_4[4];
+extern NJS_TEXLIST GoalRingGCIdleAnimatedTextureList;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_polygons[132];
+extern CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_1_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_1;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_polygons[128];
+extern CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_2_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_2;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_polygons[134];
+extern CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_3_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_3;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_polygons[96];
+extern CnkNormalStream11 white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_4_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_4;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_polygons[132];
+extern CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_5_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_5;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_polygons[26];
+extern CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_6_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_6;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_polygons[26];
+extern CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_7_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_7;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_8_polygons[344];
+extern CnkNormalStream39 white_jungle_sikake_05_10_43_44_models_chunk_model_8_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_8;
+extern NJS_CNK_OBJECT GoalRingGCIdleBillboardNode;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_9_polygons[186];
+extern CnkNormalStream23 white_jungle_sikake_05_10_43_44_models_chunk_model_9_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_9;
+extern NJS_CNK_OBJECT GoalRingGCIdleAnimatedObject;
+extern NJS_MKEY_F white_jungle_sikake_05_10_43_44_models_float_keys_1[2];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_1[2];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_2[10];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_3[10];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_4[10];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_5[10];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_6[10];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_7[2];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_8[2];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_9[10];
+extern NJS_MDATA2 white_jungle_sikake_05_10_43_44_models_motion_tracks_1[9];
+extern NJS_MOTION GoalRingGCIdleMotion;
+extern char white_jungle_sikake_48_64_label_2[13];
+extern NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_5[4];
+extern NJS_TEXLIST GoalRingGCActiveAnimatedTextureList;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_polygons[132];
+extern CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_8_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_8;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_polygons[128];
+extern CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_9_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_9;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_polygons[134];
+extern CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_10_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_10;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_polygons[96];
+extern CnkNormalStream11 white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_11_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_11;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_polygons[132];
+extern CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_12_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_12;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_polygons[26];
+extern CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_13_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_13;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_polygons[26];
+extern CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_14_model;
+extern NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_14;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_17_polygons[344];
+extern CnkNormalStream39 white_jungle_sikake_05_10_43_44_models_chunk_model_17_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_17;
+extern NJS_CNK_OBJECT GoalRingGCActiveBillboardNode;
+extern Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_18_polygons[186];
+extern CnkNormalStream23 white_jungle_sikake_05_10_43_44_models_chunk_model_18_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_18;
+extern NJS_CNK_OBJECT GoalRingGCActiveAnimatedObject;
+extern NJS_MKEY_F white_jungle_sikake_05_10_43_44_models_float_keys_2[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_10[2];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_11[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_12[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_13[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_14[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_15[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_16[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_17[20];
+extern NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_18[20];
+extern NJS_MDATA2 white_jungle_sikake_05_10_43_44_models_motion_tracks_2[9];
+extern NJS_MOTION GoalRingGCActiveMotion;
+
+char white_jungle_sikake_05_64_label_2[13] __attribute__((aligned(4))) = "sikake_05_64";
+
+NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_1[2] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_texture_names_1.inc"
+    { white_jungle_sikake_05_10_43_44_models_texture_names_1_fields_0(cosmic_wall_collectible_collision_sikake_14_32_name) },
+    { white_jungle_sikake_05_10_43_44_models_texture_names_1_fields_1(white_jungle_sikake_05_64_label_2) },
+};
+
+NJS_TEXLIST GoalRingGCBaseTextureList = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_1_fields_0(white_jungle_sikake_05_10_43_44_models_texture_names_1)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_signed_halfwords_1[360] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_signed_halfwords_1
+};
+
+CnkNormalStream137 white_jungle_sikake_05_10_43_44_models_vertex_commands_1 = {
+ASSET_white_jungle_sikake_05_10_43_44_models_vertex_commands_1
+};
+
+NJS_CNK_MODEL GoalRingGCBaseModel = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_chunk_models_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_models_copy_1_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_vertex_commands_1, white_jungle_sikake_05_10_43_44_models_signed_halfwords_1)
+};
+
+char white_jungle_sikake_10_128_label_2[14] __attribute__((aligned(4))) = "sikake_10_128";
+
+NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_2[1] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_texture_names_2.inc"
+    { white_jungle_sikake_05_10_43_44_models_texture_names_2_fields_0(white_jungle_sikake_10_128_label_2) },
+};
+
+NJS_TEXLIST GoalRingGCStandardMissionIndicatorTextureList = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_2_fields_0(white_jungle_sikake_05_10_43_44_models_texture_names_2)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_signed_halfwords_2[40] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_signed_halfwords_2
+};
+
+CnkNormalStream8 white_jungle_sikake_05_10_43_44_models_vertex_commands_2 = {
+ASSET_white_jungle_sikake_05_10_43_44_models_vertex_commands_2
+};
+
+NJS_CNK_MODEL GoalRingGCStandardMissionIndicatorModel = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_chunk_models_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_models_copy_2_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_vertex_commands_2, white_jungle_sikake_05_10_43_44_models_signed_halfwords_2)
+};
+
+NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_3[1] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_texture_names_3.inc"
+    { white_jungle_sikake_05_10_43_44_models_texture_names_3_fields_0(white_jungle_sikake_10_128_label_2) },
+};
+
+NJS_TEXLIST GoalRingGCAlternateMissionIndicatorTextureList = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_3.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_3_fields_0(white_jungle_sikake_05_10_43_44_models_texture_names_3)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_signed_halfwords_3[40] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_signed_halfwords_3
+};
+
+CnkNormalStream8 white_jungle_sikake_05_10_43_44_models_vertex_commands_3 = {
+ASSET_white_jungle_sikake_05_10_43_44_models_vertex_commands_3
+};
+
+NJS_CNK_MODEL GoalRingGCAlternateMissionIndicatorModel = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_chunk_models_copy_3.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_models_copy_3_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_vertex_commands_3, white_jungle_sikake_05_10_43_44_models_signed_halfwords_3)
+};
+
+char white_jungle_sikake_43_32_label_2[13] __attribute__((aligned(4))) = "sikake_43_32";
+
+char white_jungle_sikake_44_32_label_2[13] __attribute__((aligned(4))) = "sikake_44_32";
+
+char white_jungle_sikake_45_64_label_2[13] __attribute__((aligned(4))) = "sikake_45_64";
+
+char white_jungle_sikake_49_64_label_2[13] __attribute__((aligned(4))) = "sikake_49_64";
+
+NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_4[4] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_texture_names_4.inc"
+    { white_jungle_sikake_05_10_43_44_models_texture_names_4_fields_0(white_jungle_sikake_43_32_label_2) },
+    { white_jungle_sikake_05_10_43_44_models_texture_names_4_fields_1(white_jungle_sikake_44_32_label_2) },
+    { white_jungle_sikake_05_10_43_44_models_texture_names_4_fields_2(white_jungle_sikake_45_64_label_2) },
+    { white_jungle_sikake_05_10_43_44_models_texture_names_4_fields_3(white_jungle_sikake_49_64_label_2) },
+};
+
+NJS_TEXLIST GoalRingGCIdleAnimatedTextureList = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_4.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_4_fields_0(white_jungle_sikake_05_10_43_44_models_texture_names_4)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_polygons[132] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_polygons
+};
+
+CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_1_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_1_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_1_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_1 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_1.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_1_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_1_model, NULL, NULL)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_polygons[128] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_polygons
+};
+
+CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_2_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_2_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_2_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_2 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_2.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_2_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_2_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_1)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_polygons[134] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_polygons
+};
+
+CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_3_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_3_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_3_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_3 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_3.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_3_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_3_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_2)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_polygons[96] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_polygons
+};
+
+CnkNormalStream11 white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_4_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_4_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_4_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_4 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_4.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_4_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_4_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_3)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_polygons[132] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_polygons
+};
+
+CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_5_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_5_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_5_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_5 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_5.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_5_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_5_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_4)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_polygons[26] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_polygons
+};
+
+CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_6_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_6_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_6_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_6 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_6.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_6_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_6_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_5)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_polygons[26] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_polygons
+};
+
+CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_7_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_7_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_7_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_7 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_7.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_7_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_7_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_6)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_8_polygons[344] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_8_polygons
+};
+
+CnkNormalStream39 white_jungle_sikake_05_10_43_44_models_chunk_model_8_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_8_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_8 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_model_8.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_model_8_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_model_8_vertices, white_jungle_sikake_05_10_43_44_models_chunk_model_8_polygons)
+};
+
+NJS_CNK_OBJECT GoalRingGCIdleBillboardNode = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_1_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_model_8, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_7)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_9_polygons[186] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_9_polygons
+};
+
+CnkNormalStream23 white_jungle_sikake_05_10_43_44_models_chunk_model_9_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_9_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_9 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_model_9.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_model_9_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_model_9_vertices, white_jungle_sikake_05_10_43_44_models_chunk_model_9_polygons)
+};
+
+NJS_CNK_OBJECT GoalRingGCIdleAnimatedObject = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_2_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_model_9, &GoalRingGCIdleBillboardNode, NULL)
+};
+
+NJS_MKEY_F white_jungle_sikake_05_10_43_44_models_float_keys_1[2] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_float_keys_1
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_1[2] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_1
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_2[10] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_2
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_3[10] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_3
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_4[10] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_4
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_5[10] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_5
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_6[10] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_6
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_7[2] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_7
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_8[2] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_8
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_9[10] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_9
+};
+
+NJS_MDATA2 white_jungle_sikake_05_10_43_44_models_motion_tracks_1[9] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_motion_tracks_1.inc"
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_0(white_jungle_sikake_05_10_43_44_models_float_keys_1, white_jungle_sikake_05_10_43_44_models_angle_keys_1) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_1(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_2) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_2(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_3) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_3(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_4) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_4(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_5) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_5(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_6) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_6(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_7) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_7(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_8) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_1_fields_8(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_9) },
+};
+
+NJS_MOTION GoalRingGCIdleMotion = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_motions_copy_1.inc"
+    shared_sikake_05_10_14_43_44_models_motions_copy_1_fields_0(white_jungle_sikake_05_10_43_44_models_motion_tracks_1)
+};
+
+char white_jungle_sikake_48_64_label_2[13] __attribute__((aligned(4))) = "sikake_48_64";
+
+NJS_TEXNAME white_jungle_sikake_05_10_43_44_models_texture_names_5[4] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_texture_names_5.inc"
+    { white_jungle_sikake_05_10_43_44_models_texture_names_5_fields_0(white_jungle_sikake_43_32_label_2) },
+    { white_jungle_sikake_05_10_43_44_models_texture_names_5_fields_1(white_jungle_sikake_44_32_label_2) },
+    { white_jungle_sikake_05_10_43_44_models_texture_names_5_fields_2(white_jungle_sikake_45_64_label_2) },
+    { white_jungle_sikake_05_10_43_44_models_texture_names_5_fields_3(white_jungle_sikake_48_64_label_2) },
+};
+
+NJS_TEXLIST GoalRingGCActiveAnimatedTextureList = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_texture_lists_copy_5.inc"
+    shared_sikake_05_10_14_43_44_models_texture_lists_copy_5_fields_0(white_jungle_sikake_05_10_43_44_models_texture_names_5)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_polygons[132] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_polygons
+};
+
+CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_8_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_8_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_8_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_8 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_8.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_8_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_8_model, NULL, NULL)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_polygons[128] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_polygons
+};
+
+CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_9_model = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_9_model.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_9_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_9 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_9.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_9_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_9_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_8)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_polygons[134] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_polygons
+};
+
+CnkNormalStream14 white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_10_model = {
+#include "assets/stg04D/white/jungle_sikake_05_10_43_44_models_chunk_object_10_model.inc"
+    jungle_sikake_05_10_43_44_models_chunk_object_10_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_10_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_10 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_10.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_10_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_10_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_9)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_polygons[96] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_polygons
+};
+
+CnkNormalStream11 white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_11_model = {
+#include "assets/stg04D/white/jungle_sikake_05_10_43_44_models_chunk_object_11_model.inc"
+    jungle_sikake_05_10_43_44_models_chunk_object_11_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_11_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_11 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_11.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_11_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_11_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_10)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_polygons[132] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_polygons
+};
+
+CnkNormalStream16 white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_12_model = {
+#include "assets/stg04D/white/jungle_sikake_05_10_43_44_models_chunk_object_12_model.inc"
+    jungle_sikake_05_10_43_44_models_chunk_object_12_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_12_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_12 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_12.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_12_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_12_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_11)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_polygons[26] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_polygons
+};
+
+CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_13_model = {
+#include "assets/stg04D/white/jungle_sikake_05_10_43_44_models_chunk_object_13_model.inc"
+    jungle_sikake_05_10_43_44_models_chunk_object_13_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_13_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_13 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_13.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_13_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_13_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_12)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_polygons[26] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_polygons
+};
+
+CnkNormalStream4 white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_object_14_model = {
+#include "assets/stg04D/white/jungle_sikake_05_10_43_44_models_chunk_object_14_model.inc"
+    jungle_sikake_05_10_43_44_models_chunk_object_14_model_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_vertices, white_jungle_sikake_05_10_43_44_models_chunk_object_14_model_polygons)
+};
+
+NJS_CNK_OBJECT white_jungle_sikake_05_10_43_44_models_chunk_object_14 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_object_14.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_object_14_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_object_14_model, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_13)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_17_polygons[344] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_17_polygons
+};
+
+CnkNormalStream39 white_jungle_sikake_05_10_43_44_models_chunk_model_17_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_17_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_17 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_model_17.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_model_17_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_model_17_vertices, white_jungle_sikake_05_10_43_44_models_chunk_model_17_polygons)
+};
+
+NJS_CNK_OBJECT GoalRingGCActiveBillboardNode = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_3.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_3_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_model_17, NULL, &white_jungle_sikake_05_10_43_44_models_chunk_object_14)
+};
+
+Sint16 white_jungle_sikake_05_10_43_44_models_chunk_model_18_polygons[186] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_18_polygons
+};
+
+CnkNormalStream23 white_jungle_sikake_05_10_43_44_models_chunk_model_18_vertices = {
+ASSET_white_jungle_sikake_05_10_43_44_models_chunk_model_18_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_05_10_43_44_models_chunk_model_18 = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_chunk_model_18.inc"
+    white_jungle_sikake_05_10_43_44_models_chunk_model_18_fields_0((Sint32*)&white_jungle_sikake_05_10_43_44_models_chunk_model_18_vertices, white_jungle_sikake_05_10_43_44_models_chunk_model_18_polygons)
+};
+
+NJS_CNK_OBJECT GoalRingGCActiveAnimatedObject = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_chunk_objects_copy_4.inc"
+    shared_sikake_05_10_14_43_44_models_chunk_objects_copy_4_fields_0(&white_jungle_sikake_05_10_43_44_models_chunk_model_18, &GoalRingGCActiveBillboardNode, NULL)
+};
+
+NJS_MKEY_F white_jungle_sikake_05_10_43_44_models_float_keys_2[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_float_keys_2
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_10[2] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_10
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_11[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_11
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_12[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_12
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_13[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_13
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_14[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_14
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_15[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_15
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_16[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_16
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_17[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_17
+};
+
+NJS_MKEY_A white_jungle_sikake_05_10_43_44_models_angle_keys_18[20] = {
+ASSET_white_jungle_sikake_05_10_43_44_models_angle_keys_18
+};
+
+NJS_MDATA2 white_jungle_sikake_05_10_43_44_models_motion_tracks_2[9] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_motion_tracks_2.inc"
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_0(white_jungle_sikake_05_10_43_44_models_float_keys_2, white_jungle_sikake_05_10_43_44_models_angle_keys_10) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_1(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_11) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_2(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_12) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_3(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_13) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_4(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_14) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_5(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_15) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_6(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_16) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_7(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_17) },
+    { white_jungle_sikake_05_10_43_44_models_motion_tracks_2_fields_8(NULL, white_jungle_sikake_05_10_43_44_models_angle_keys_18) },
+};
+
+NJS_MOTION GoalRingGCActiveMotion = {
+#include "assets/stg04D/shared_sikake_05_10_14_43_44_models_motions_copy_2.inc"
+    shared_sikake_05_10_14_43_44_models_motions_copy_2_fields_0(white_jungle_sikake_05_10_43_44_models_motion_tracks_2)
+};
+
+extern NJS_TEXLIST GoalRingGCBaseTextureList;
+extern NJS_TEXLIST GoalRingGCStandardMissionIndicatorTextureList;
+extern NJS_TEXLIST GoalRingGCAlternateMissionIndicatorTextureList;
+extern NJS_TEXLIST GoalRingGCIdleAnimatedTextureList;
+extern NJS_TEXLIST GoalRingGCActiveAnimatedTextureList;
+extern NJS_TEXLIST RingGroupTextures;
+
+NJS_TEXLIST *white_jungle_sikake_05_10_43_44_models_texture_lists[] = {
+#include "assets/stg04D/white_jungle_sikake_05_10_43_44_models_texture_lists.inc"
+    white_jungle_sikake_05_10_43_44_models_texture_lists_fields_0(&GoalRingGCBaseTextureList, &GoalRingGCStandardMissionIndicatorTextureList, &GoalRingGCAlternateMissionIndicatorTextureList, &GoalRingGCIdleAnimatedTextureList, &GoalRingGCActiveAnimatedTextureList, &RingGroupTextures),
+};
+
+#include "assets/stg04D/rotating_platform_collision.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#define CNK_COLOR_WORDS(a, r, g, b) (((a) << 8) | (r)), (((g) << 8) | (b))
+#define CNK_VERTEX_UV(index, u, v) (index), (u), (v)
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[77];
+    Uint32 end;
+} CnkNormalStream77;
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+
+extern NJS_CNK_OBJECT hintBoxBaseObject;
+extern NJS_TEXLIST hintBoxBaseTextures;
+extern NJS_CNK_OBJECT hintBoxOverlayObject;
+extern NJS_TEXLIST hintBoxOverlayTextures;
+extern CnkDiffuseStream4 hintBoxModelVertices;
+extern char white_jungle_sikake_02_128_label_4[14];
+extern char white_jungle_sikake_03_64_label_2[13];
+extern char white_jungle_sikake_04_64_label_2[13];
+extern char white_jungle_sikake_11_64_label_2[13];
+extern char white_jungle_sikake_12_64_label_2[13];
+extern NJS_TEXNAME white_jungle_goal_ring_and_hint_box_texture_names_1[5];
+extern Sint16 white_jungle_goal_ring_and_hint_box_signed_halfwords[688];
+extern CnkNormalStream77 white_jungle_goal_ring_and_hint_box_cnk_normal_stream77_records;
+extern NJS_CNK_MODEL white_jungle_goal_ring_and_hint_box_chunk_model_1;
+extern NJS_TEXNAME white_jungle_goal_ring_and_hint_box_texture_names_2[1];
+extern Sint16 white_jungle_goal_ring_and_hint_box_chunk_model_2_polygon_list[25];
+extern NJS_CNK_MODEL white_jungle_goal_ring_and_hint_box_chunk_model_2;
+
+CCL_INFO shared_goal_ring_collision_shapes_copy[2] = {
+ASSET_shared_goal_ring_collision_shapes_copy
+};
+
+Uint32 GoalRingIdleRotationStep =
+ASSET_shared_goal_ring_unsigned_words_1
+;
+
+Uint32 GoalRingActiveRotationStep =
+ASSET_shared_goal_ring_unsigned_words_2
+;
+
+Float GoalRingTrailScale =
+ASSET_shared_goal_ring_float_values_1
+;
+
+Float GoalRingParticleSpeed =
+ASSET_shared_goal_ring_float_values_2
+;
+
+Float GoalRingParticleRise =
+ASSET_shared_goal_ring_float_values_3
+;
+
+Uint32 GoalRingPulseOnFrames =
+ASSET_shared_goal_ring_unsigned_words_3
+;
+
+Uint32 GoalRingPulsePeriod =
+ASSET_shared_goal_ring_unsigned_words_4
+;
+
+Float GoalRingRiseStep =
+ASSET_shared_goal_ring_float_values_4
+;
+
+Float GoalRingIdleAnimationStep =
+ASSET_shared_goal_ring_float_values_5
+;
+
+Float GoalRingActiveAnimationStep =
+ASSET_shared_goal_ring_float_values_6
+;
+
+NJS_VECTOR GoalRingTrailPointA = {
+ASSET_shared_goal_ring_vectors_1
+};
+
+NJS_VECTOR GoalRingTrailPointB = {
+ASSET_shared_goal_ring_vectors_2
+};
+
+NJS_VECTOR GoalRingTrailDirectionA = {
+ASSET_shared_goal_ring_vectors_3
+};
+
+NJS_VECTOR GoalRingTrailDirectionB = {
+ASSET_shared_goal_ring_vectors_4
+};
+
+NJS_VECTOR GoalRingCallbackPoint = {
+ASSET_shared_goal_ring_vectors_5
+};
+
+Uint32 GoalRingCallbackAngle =
+ASSET_shared_goal_ring_unsigned_words_5
+;
+
+NJS_VECTOR GoalRingRoundShadowScale = {
+ASSET_shared_goal_ring_vectors_6
+};
+
+NJS_VECTOR GoalRingAnimatedShadowScale = {
+ASSET_shared_goal_ring_vectors_7
+};
+
+char white_jungle_sikake_02_128_label_4[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char white_jungle_sikake_03_64_label_2[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+char white_jungle_sikake_04_64_label_2[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+char white_jungle_sikake_11_64_label_2[13] __attribute__((aligned(4))) = "sikake_11_64";
+
+char white_jungle_sikake_12_64_label_2[13] __attribute__((aligned(4))) = "sikake_12_64";
+
+NJS_TEXNAME white_jungle_goal_ring_and_hint_box_texture_names_1[5] = {
+#include "assets/stg04D/white_jungle_goal_ring_and_hint_box_texture_names_1.inc"
+    { white_jungle_goal_ring_and_hint_box_texture_names_1_fields_0(white_jungle_sikake_02_128_label_4) },
+    { white_jungle_goal_ring_and_hint_box_texture_names_1_fields_1(white_jungle_sikake_03_64_label_2) },
+    { white_jungle_goal_ring_and_hint_box_texture_names_1_fields_2(white_jungle_sikake_04_64_label_2) },
+    { white_jungle_goal_ring_and_hint_box_texture_names_1_fields_3(white_jungle_sikake_11_64_label_2) },
+    { white_jungle_goal_ring_and_hint_box_texture_names_1_fields_4(white_jungle_sikake_12_64_label_2) },
+};
+
+NJS_TEXLIST hintBoxBaseTextures = {
+#include "assets/stg04D/F033_base_textures.inc"
+    F033_base_textures_fields_0(white_jungle_goal_ring_and_hint_box_texture_names_1)
+};
+
+Sint16 white_jungle_goal_ring_and_hint_box_signed_halfwords[688] = {
+ASSET_white_jungle_goal_ring_and_hint_box_signed_halfwords
+};
+
+CnkNormalStream77 white_jungle_goal_ring_and_hint_box_cnk_normal_stream77_records = {
+ASSET_white_jungle_goal_ring_and_hint_box_cnk_normal_stream77_records
+};
+
+NJS_CNK_MODEL white_jungle_goal_ring_and_hint_box_chunk_model_1 = {
+#include "assets/stg04D/white_jungle_goal_ring_and_hint_box_chunk_model_1.inc"
+    white_jungle_goal_ring_and_hint_box_chunk_model_1_fields_0((Sint32*)&white_jungle_goal_ring_and_hint_box_cnk_normal_stream77_records, white_jungle_goal_ring_and_hint_box_signed_halfwords)
+};
+
+NJS_CNK_OBJECT hintBoxBaseObject = {
+#include "assets/stg04D/F033_base_object.inc"
+    F033_base_object_fields_0(&white_jungle_goal_ring_and_hint_box_chunk_model_1, NULL, NULL)
+};
+
+NJS_TEXNAME white_jungle_goal_ring_and_hint_box_texture_names_2[1] = {
+#include "assets/stg04D/white_jungle_goal_ring_and_hint_box_texture_names_2.inc"
+    { white_jungle_goal_ring_and_hint_box_texture_names_2_fields_0(white_jungle_sikake_12_64_label_2) },
+};
+
+NJS_TEXLIST hintBoxOverlayTextures = {
+#include "assets/stg04D/F033_overlay_textures.inc"
+    F033_overlay_textures_fields_0(white_jungle_goal_ring_and_hint_box_texture_names_2)
+};
+
+Sint16 white_jungle_goal_ring_and_hint_box_chunk_model_2_polygon_list[25] = {
+ASSET_white_jungle_goal_ring_and_hint_box_chunk_model_2_polygon_list
+};
+
+CnkDiffuseStream4 hintBoxModelVertices = {
+ASSET_hintBoxModelVertices
+};
+
+NJS_CNK_MODEL white_jungle_goal_ring_and_hint_box_chunk_model_2 = {
+#include "assets/stg04D/white_jungle_goal_ring_and_hint_box_chunk_model_2.inc"
+    white_jungle_goal_ring_and_hint_box_chunk_model_2_fields_0((Sint32*)&hintBoxModelVertices, white_jungle_goal_ring_and_hint_box_chunk_model_2_polygon_list)
+};
+
+NJS_CNK_OBJECT hintBoxOverlayObject = {
+#include "assets/stg04D/F033_overlay_object.inc"
+    F033_overlay_object_fields_0(&white_jungle_goal_ring_and_hint_box_chunk_model_2, NULL, NULL)
+};
+
+NJS_TEXLIST *white_jungle_goal_ring_and_hint_box_texture_lists[3] = {
+#include "assets/stg04D/white_jungle_goal_ring_and_hint_box_texture_lists.inc"
+    white_jungle_goal_ring_and_hint_box_texture_lists_fields_0(&hintBoxBaseTextures, &hintBoxOverlayTextures),
+};
+
+CCL_INFO hintBoxCollisionShapes[1] = {
+ASSET_hintBoxCollisionShapes
+};
+
+Sint32 hintBoxMessageCount =
+ASSET_hintBoxMessageCount
+;
+
+char hintBoxFallbackMessage[52] =
+    "\x82\xde\x82\xd3\x82\xd3\x82\xa3\x81\x69\x89\xf0"
+    "\x90\xe0\x81\x46\x08\x38\x30\x66\x66\x66\x66\x83"
+    "\x65\x83\x4c\x83\x58\x83\x67\x08\x72\x82\xaa\x82"
+    "\xc8\x82\xa2\x82\xb6\x82\xa5\x81\x6a";
+
+
+
+
+
+
+
+
+
+
+
+
+/* Rotating-platform models, texture bindings and collision shapes. */
+#include <common/rotating_platform.h>
+
+extern s32 rotatingPlatformUseClippedModels;
+extern CCL_INFO rotatingPlatformCollisionInfo[4];
+extern NJS_TEXLIST rotatingPlatformFrameTextures;
+extern NJS_TEXLIST rotatingPlatformEndTextures;
+extern NJS_CNK_MODEL rotatingPlatformCenterModel;
+extern NJS_CNK_MODEL rotatingPlatformArmModel;
+extern NJS_CNK_MODEL rotatingPlatformEndModel;
+extern RotatingPlatformModelEntry rotatingPlatformRenderInfos[3];
+extern NJS_VECTOR rotatingPlatformGroundShadowOffset;
+extern NJS_VECTOR rotatingPlatformModelShadowOffset;
+
+char white_jungle_sikake_01_128_label_3[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+char white_jungle_sikake_04_64_label_3[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+NJS_TEXNAME white_jungle_rotating_platform_texture_names_1[2] = { { white_jungle_sikake_01_128_label_3, 0x0u, 0x0u }, { white_jungle_sikake_04_64_label_3, 0x0u, 0x0u } };
+
+NJS_TEXLIST rotatingPlatformEndTextures = { white_jungle_rotating_platform_texture_names_1, 2 };
+
+Sint16 white_jungle_rotating_platform_signed_halfwords_1[898] = {
+#include "assets/stg04D/rotating_platform/model_0_strips.inc"
+};
+
+Sint32 white_jungle_rotating_platform_signed_words_1[717] = {
+#include "assets/stg04D/rotating_platform/model_0_vertices.inc"
+};
+
+NJS_CNK_MODEL rotatingPlatformEndModel = {
+#include "assets/stg04D/rotating_platform_chunk_model_01.inc"
+    rotating_platform_chunk_model_01_fields_0(white_jungle_rotating_platform_signed_words_1, white_jungle_rotating_platform_signed_halfwords_1)
+};
+
+char white_jungle_sikake_01_128_label_4[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+char white_jungle_sikake_04_64_label_4[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+NJS_TEXNAME white_jungle_rotating_platform_texture_names_2[2] = { { white_jungle_sikake_01_128_label_4, 0x0u, 0x0u }, { white_jungle_sikake_04_64_label_4, 0x0u, 0x0u } };
+
+NJS_TEXLIST rotatingPlatformFrameTextures = { white_jungle_rotating_platform_texture_names_2, 2 };
+
+Sint16 white_jungle_rotating_platform_signed_halfwords_2[28] = {
+#include "assets/stg04D/rotating_platform/model_1_strips.inc"
+};
+
+Sint32 white_jungle_rotating_platform_signed_words_2[39] = {
+#include "assets/stg04D/rotating_platform/model_1_vertices.inc"
+};
+
+NJS_CNK_MODEL rotatingPlatformArmModel = {
+#include "assets/stg04D/rotating_platform_chunk_model_02.inc"
+    rotating_platform_chunk_model_02_fields_0(white_jungle_rotating_platform_signed_words_2, white_jungle_rotating_platform_signed_halfwords_2)
+};
+
+Sint16 white_jungle_rotating_platform_signed_halfwords_3[352] = {
+#include "assets/stg04D/rotating_platform/model_2_strips.inc"
+};
+
+Sint32 white_jungle_rotating_platform_signed_words_3[165] = {
+#include "assets/stg04D/rotating_platform/model_2_vertices.inc"
+};
+
+NJS_CNK_MODEL rotatingPlatformCenterModel = {
+#include "assets/stg04D/rotating_platform_chunk_model_03.inc"
+    rotating_platform_chunk_model_03_fields_0(white_jungle_rotating_platform_signed_words_3, white_jungle_rotating_platform_signed_halfwords_3)
+};
+
+/* The stage texture-group loader walks this NUL-terminated list. */
+extern NJS_TEXLIST DustTextureList;
+NJS_TEXLIST *white_jungle_rotating_platform_texture_lists[] = {
+    &rotatingPlatformEndTextures, &rotatingPlatformFrameTextures, &DustTextureList, NULL
+};
+
+/* Canonical runtime render records, populated by the compiled-model backend. */
+RotatingPlatformModelEntry rotatingPlatformRenderInfos[3] = {
+    { 1, &rotatingPlatformEndTextures, 0, NULL },
+    { 0, &rotatingPlatformFrameTextures, 0, NULL },
+    { 0, &rotatingPlatformFrameTextures, 0, NULL }
+};
+
+CCL_INFO rotatingPlatformCollisionInfo[4] = {
+    { 0, 0, 119, -30, 0x00000400u, { 0.0f, 10.0f, 0.0f }, 4.0f, 0.0f, 0.0f, 0.0f, 0, 0, 0 },
+    { 0, 0, 119, -30, 0x00000400u, { 0.0f, 10.0f, 0.0f }, 10.0f, 0.0f, 0.0f, 0.0f, 0, 0, 0 },
+    { 0, 0, 119, -30, 0x00000400u, { 0.0f, 10.0f, 0.0f }, 10.0f, 0.0f, 0.0f, 0.0f, 0, 0, 0 },
+    { 0, 2, 119, 0, 0x00000000u, { 0.0f, 10.0f, 0.0f }, 1.0f, 5.0f, 0.0f, 0.0f, 0, 0, 16384 },
+};
+
+
+
+
+
+
+
+
+
+
+
+
+/* Rotating-platform runtime controls and callbacks. */
+#include <common/rotating_platform.h>
+f32 rotatingPlatformCenterShadowScale = 5.0f;
+f32 rotatingPlatformEndShadowScale = 10.0f;
+f32 rotatingPlatformParticleScalar = 3.0f;
+NJS_VECTOR rotatingPlatformGroundShadowOffset = {0.0f, 0.0f, 0.0f};
+NJS_VECTOR rotatingPlatformModelShadowOffset = {0.0f, -10.0f, 0.0f};
+/* The observed mode word remains in its whole Native BSS keeper. */
+
+
+
+#include "common/rotating_platform.h"
+// Draw a ring shadow just above the supplied position.
+void RotatingPlatformDrawShadow(task *unused, NJS_VECTOR *position, float scale)
+{
+    njPushMatrixEx();
+    njTranslate(0, position->x, 0.1f + position->y, position->z);
+    njScale(0, scale, 1.0f, scale);
+    DrawRingShadow();
+    njPopMatrix(1);
+}
+// Register the platform's collision shapes and initialise its height and rotation.
+void RotatingPlatformInitialize(task *task) {
+    taskwk *work = task->twp;
+    if (CheckRangeOut(task)) return;
+    task->mwp = syCalloc(1, sizeof(RotatingPlatformMotion));
+    if (task->mwp) {
+        if (rotatingPlatformUseClippedModels) task->disp = RotatingPlatformDisplayClipped;
+        else {
+            task->disp = RotatingPlatformDisplayChunk;
+            if (!(work->ang.z & 1)) task->disp_sort = RotatingPlatformDisplayShadows;
+        }
+        task->exec = RotatingPlatformExecute;
+        task->dest = RotatingPlatformDestroy;
+        work->mode = 0;
+        work->ang.x = 0;
+        work->ang.z &= 3;
+        CCL_Init(task, rotatingPlatformCollisionInfo, 4, 4);
+        work->cwp->info[1].center.x = 20.0f * (1.0f + work->scl.x);
+        work->cwp->info[2].center.x = -(20.0f * (1.0f + work->scl.x));
+        work->cwp->info[3].b = 20.0f * (1.0f + work->scl.x);
+        CCL_CalcRangeFromWork(work->cwp);
+        ((RotatingPlatformMotion *)task->mwp)->baseHeight = work->pos.y;
+        work->wtimer = 1;
+        work->ang.y = 0;
+        ((RotatingPlatformMotion *)task->mwp)->endSpinAngle = 0;
+        work->btimer = 0;
+        task->work.f = -1000000.0f;
+    }
+}
+// Free the platform's motion work and clear its pointer.
+void RotatingPlatformDestroy(task *task)
+{
+    syFree( task -> mwp );
+     task -> mwp  =  0 ;
+}
+/** Spins the platform, moves its collision and emits effects at its ends. The placement can enable vertical travel that reverses at the set limits. */
+void RotatingPlatformExecute(task *task)
+{
+    taskwk *work = task->twp;
+    float circumference;
+    float rate;
+    float spinCircumference;
+    float spinRate;
+    Angle3 shadow;
+    NJS_VECTOR velocity;
+    NJS_VECTOR worldVelocity;
+    NJS_VECTOR position;
+    NJS_VECTOR worldPosition;
+    if (CheckRangeOut(task)) return;
+    CCL_Entry(task);
+    if (work->wtimer) {
+        if (work->wtimer == 1) {
+            float height = GetShadowPos(work->pos.x, 10.0f + work->pos.y, work->pos.z, &shadow);
+            task->work.f = height;
+            if (-1000000.0f != height) {
+                if (!(work->ang.z & 2)) work->pos.y = height;
+                work->wtimer = 0;
+            }
+            else work->wtimer = 40;
+        }
+        else work->wtimer--;
+    }
+    else if (!sa2GameState.timeStopMask && !(work->ang.z & 1) && work->btimer++ > 6) {
+        float travel;
+        work->btimer = 0;
+        velocity.x = 0.0f;
+        velocity.y = 0.0f;
+        circumference = 6.28f * (20.0f * (1.0f + work->scl.x));
+        rate = (1.0f + work->scl.y) / 360.0f;
+        travel = circumference * rate;
+        velocity.z = -travel;
+        position.x = 20.0f * (1.0f + work->scl.x);
+        position.y = 0.0f;
+        position.z = 0.0f;
+        njPushMatrixEx();
+        njUnitMatrix(0);
+        njTranslateV(0, &work->pos);
+        njRotateY(0, work->ang.y);
+        njCalcPoint(0, &position, &worldPosition);
+        njCalcVector(0, &velocity, &worldVelocity);
+        SpawnRandomPhaseParticle(&worldPosition, &worldVelocity, rotatingPlatformParticleScalar);
+        njRotateY(0, 0x8000);
+        njCalcPoint(0, &position, &worldPosition);
+        njCalcVector(0, &velocity, &worldVelocity);
+        SpawnFadingPhaseParticle(&worldPosition, &worldVelocity, rotatingPlatformParticleScalar);
+        njPopMatrix(1);
+    }
+    if (work->ang.z & 2) {
+        switch (work->mode) { // Reverse at the upper and lower travel limits.
+        default:
+            work->pos.y += 0.1f;
+            if (work->pos.y > work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight) {
+                work->pos.y = work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight;
+                work->mode = 2;
+            }
+            break;
+        case 2:
+            work->pos.y -= 0.1f;
+            if (work->pos.y < -work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight) {
+                work->pos.y = -work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight;
+                work->mode = 1;
+            }
+            break;
+        }
+    }
+    if (!sa2GameState.timeStopMask) {
+        float travel;
+        work->ang.y += (s32)(182.044449f * (1.0f + work->scl.y));
+        spinCircumference = 6.28f * (20.0f * (1.0f + work->scl.x));
+        spinRate = (1.0f + work->scl.y) / 360.0f;
+        travel = spinCircumference * spinRate;
+        /* Hardware angles wrap modulo 2^32. */ ((RotatingPlatformMotion *)task->mwp)->endSpinAngle -= (s32)(182.044449f * (360.0f * (travel / 69.08f)));
+        SE_CallV2_Timer(0x1019, work, 1, 0, 30, &work->pos);
+    }
+}
+// Draw the hub, mirrored arms and counter-rotating ends.
+void RotatingPlatformDisplayChunk(task *task)
+{
+    taskwk *work = task->twp;
+    njPushMatrix(0);
+    njTranslate(0, work->pos.x, 10.0f + work->pos.y, work->pos.z);
+    njRotateY(0, work->ang.y);
+    njSetTexture(&rotatingPlatformFrameTextures);
+    njCnkCacheDrawModel(&rotatingPlatformCenterModel);
+    njPushMatrix(0);
+    njScale(0, 1.0f + work->scl.x, 1.0f, 1.0f);
+    njCnkCacheDrawModel(&rotatingPlatformArmModel);
+    njPopMatrix(1);
+    njPushMatrix(0);
+    njTranslate(0, 20.0f * (1.0f + work->scl.x), 0.0f, 0.0f);
+    njRotateX(0, ((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njSetTexture(&rotatingPlatformEndTextures);
+    njCnkCacheDrawModel(&rotatingPlatformEndModel);
+    njPopMatrix(1);
+    njPushMatrix(0);
+    njScale(0, -(1.0f + work->scl.x), 1.0f, 1.0f);
+    njCnkCacheDrawModel(&rotatingPlatformArmModel);
+    njPopMatrix(1);
+    njTranslate(0, -(20.0f * (1.0f + work->scl.x)), 0.0f, 0.0f);
+    njRotateX(0, -((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njRotateY(0, 0x8000);
+    njSetTexture(&rotatingPlatformEndTextures);
+    njCnkCacheDrawModel(&rotatingPlatformEndModel);
+    njPopMatrix(1);
+}
+// Draw shadows under the hub and both ends at the stored ground height.
+void RotatingPlatformDisplayShadows(task *task)
+{
+    taskwk *work = task->twp;
+    if (!(work->ang.z & 1)) {
+        njPushMatrix(0);
+        njTranslate(0, work->pos.x, 0.1f + task->work.f, work->pos.z);
+        njRotateY(0, work->ang.y);
+        RotatingPlatformDrawShadow(task, &rotatingPlatformGroundShadowOffset, rotatingPlatformCenterShadowScale);
+        njPushMatrix(0);
+        njTranslate(0, 20.0f * (1.0f + work->scl.x), 0.0f, 0.0f);
+        RotatingPlatformDrawShadow(task, &rotatingPlatformGroundShadowOffset, rotatingPlatformEndShadowScale);
+        njPopMatrix(1);
+        njTranslate(0, -(20.0f * (1.0f + work->scl.x)), 0.0f, 0.0f);
+        RotatingPlatformDrawShadow(task, &rotatingPlatformGroundShadowOffset, rotatingPlatformEndShadowScale);
+        njPopMatrix(1);
+    }
+}
+// Draw the cached platform models with shadows under the hub and both ends.
+void RotatingPlatformDisplayClipped(task *task)
+{
+    taskwk *work = task->twp;
+    GJS_MODEL **barModel;
+    GJS_MODEL **endModel;
+    njPushMatrixEx();
+    njTranslate(0, work->pos.x, 10.0f + work->pos.y, work->pos.z);
+    njRotateY(0, work->ang.y);
+    njPushMatrixEx();
+    njSetTexture(&rotatingPlatformFrameTextures);
+    ds_DrawModelClip(rotatingPlatformRenderInfos[1].cachedModel);
+    RotatingPlatformDrawShadow(task, &rotatingPlatformModelShadowOffset, rotatingPlatformCenterShadowScale);
+    njScale(0, 1.0f + work->scl.x, 1.0f, 1.0f);
+    barModel = &rotatingPlatformRenderInfos[2].cachedModel;
+    ds_DrawModelClip(*barModel);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, 20.0f * (1.0f + work->scl.x), 0.0f, 0.0f);
+    RotatingPlatformDrawShadow(task, &rotatingPlatformModelShadowOffset, rotatingPlatformEndShadowScale);
+    njRotateX(0, ((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njSetTexture(&rotatingPlatformEndTextures);
+    endModel = &rotatingPlatformRenderInfos[0].cachedModel;
+    ds_DrawModelClip(*endModel);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njScale(0, -(1.0f + work->scl.x), 1.0f, 1.0f);
+    ds_DrawModelClip(*barModel);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, -(20.0f * (1.0f + work->scl.x)), 0.0f, 0.0f);
+    RotatingPlatformDrawShadow(task, &rotatingPlatformModelShadowOffset, rotatingPlatformEndShadowScale);
+    njRotateX(0, -((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njRotateY(0, 0x8000);
+    njSetTexture(&rotatingPlatformEndTextures);
+    ds_DrawModelClip(*endModel);
+    njPopMatrix(2);
+}

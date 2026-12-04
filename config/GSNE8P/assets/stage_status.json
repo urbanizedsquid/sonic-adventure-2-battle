@@ -1,0 +1,299 @@
+{
+  "members": [
+    {
+      "symbol": "bossTimeFirstRecordY!.sdata:0x803ad454",
+      "format": "asset:f32",
+      "name": "ASSET_bossTimeFirstRecordY"
+    },
+    {
+      "symbol": "bossTimeSecondRecordY!.sdata:0x803ad458",
+      "format": "asset:f32",
+      "name": "ASSET_bossTimeSecondRecordY"
+    },
+    {
+      "symbol": "stageResultsTimeWindowTopY!.sdata2:0x803af2bc",
+      "format": "asset:f32",
+      "name": "ASSET_stageResultsTimeWindowTopY"
+    },
+    {
+      "symbol": "totalScoreRingsWindowBottomY!.sdata2:0x803af2c8",
+      "format": "asset:f32",
+      "name": "ASSET_totalScoreRingsWindowBottomY"
+    },
+    {
+      "symbol": "totalScoreRingsWindowTopY!.sdata2:0x803af2c4",
+      "format": "asset:f32",
+      "name": "ASSET_totalScoreRingsWindowTopY"
+    },
+    {
+      "symbol": "timeRankRingsWindowBottomY!.sdata2:0x803af2b8",
+      "format": "asset:f32",
+      "name": "ASSET_timeRankRingsWindowBottomY"
+    },
+    {
+      "symbol": "timeRankRingsWindowTopY!.sdata2:0x803af2b4",
+      "format": "asset:f32",
+      "name": "ASSET_timeRankRingsWindowTopY"
+    },
+    {
+      "symbol": "speedRaceGoalDistanceTieMargin!.sdata2:0x803af294",
+      "format": "asset:f32",
+      "name": "ASSET_speedRaceGoalDistanceTieMargin"
+    },
+    {
+      "symbol": "resultSlideRingsRectangleFirstY!.sdata2:0x803af24c",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideRingsRectangleFirstY"
+    },
+    {
+      "symbol": "resultSlideNumberY!.sdata2:0x803af248",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideNumberY"
+    },
+    {
+      "symbol": "resultSlideRingsSecondY!.sdata2:0x803af244",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideRingsSecondY"
+    },
+    {
+      "symbol": "stageHudImageQuadDepth!.sdata2:0x803af33c",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudImageQuadDepth"
+    },
+    {
+      "symbol": "techniqueScorePopupOriginY!.sdata2:0x803af338",
+      "format": "asset:f32",
+      "name": "ASSET_techniqueScorePopupOriginY"
+    },
+    {
+      "symbol": "techniqueScoreValueOriginY!.sdata2:0x803af344",
+      "format": "asset:f32",
+      "name": "ASSET_techniqueScoreValueOriginY"
+    },
+    {
+      "symbol": "stageHudTextureCoordinateDivisor!.sdata2:0x803af340",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudTextureCoordinateDivisor"
+    },
+    {
+      "symbol": "resultSlideBackdropRightX!.sdata2:0x803af278",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideBackdropRightX"
+    },
+    {
+      "symbol": "resultSlideNumberScale!.sdata2:0x803af268",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideNumberScale"
+    },
+    {
+      "symbol": "resultSlidePanelRightX!.sdata2:0x803af254",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlidePanelRightX"
+    },
+    {
+      "symbol": "resultSlideValuePanelLeftX!.sdata2:0x803af258",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideValuePanelLeftX"
+    },
+    {
+      "symbol": "resultSlideNonpositivePanelRightX!.sdata2:0x803af25c",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideNonpositivePanelRightX"
+    },
+    {
+      "symbol": "resultSlidePositivePanelRightX!.sdata2:0x803af260",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlidePositivePanelRightX"
+    },
+    {
+      "symbol": "resultSlideNumberX!.sdata2:0x803af264",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideNumberX"
+    },
+    {
+      "symbol": "stageHudClockSpecialY!.sdata2:0x803af334",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudClockSpecialY"
+    },
+    {
+      "symbol": "stageHudClockDefaultY!.sdata2:0x803af330",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudClockDefaultY"
+    },
+    {
+      "symbol": "stageNumberBaseDepth!.sdata2:0x803af2e0",
+      "format": "asset:f32",
+      "name": "ASSET_stageNumberBaseDepth"
+    },
+    {
+      "symbol": "stageNumberLayerDepthStep!.sdata2:0x803af2e4",
+      "format": "asset:f32",
+      "name": "ASSET_stageNumberLayerDepthStep"
+    },
+    {
+      "symbol": "stageNumberTallFormatOffsetY!.sdata2:0x803af2e8",
+      "format": "asset:f32",
+      "name": "ASSET_stageNumberTallFormatOffsetY"
+    },
+    {
+      "symbol": "recordedTimeNumberScale!.sdata:0x803ad438",
+      "format": "asset:f32",
+      "name": "ASSET_recordedTimeNumberScale"
+    },
+    {
+      "symbol": "stageHudTimeColonOffsetX!.sdata2:0x803af32c",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudTimeColonOffsetX"
+    },
+    {
+      "symbol": "stageHudSecondPlayerRingQuadLeftX!.sdata2:0x803af324",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudSecondPlayerRingQuadLeftX"
+    },
+    {
+      "symbol": "stageHudSecondPlayerRingQuadRightX!.sdata2:0x803af328",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudSecondPlayerRingQuadRightX"
+    },
+    {
+      "symbol": "stageHudSecondPlayerRingCountX!.sdata2:0x803af320",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudSecondPlayerRingCountX"
+    },
+    {
+      "symbol": "draw_stage_ring_count_position_y!.sdata2:0x803af31c",
+      "format": "asset:f32",
+      "name": "ASSET_draw_stage_ring_count_position_y"
+    },
+    {
+      "symbol": "mechLevelOneHealthDeficit!.sdata2:0x803af35c",
+      "format": "asset:f32",
+      "name": "ASSET_mechLevelOneHealthDeficit"
+    },
+    {
+      "symbol": "mechLevelTwoHealthDeficit!.sdata2:0x803af358",
+      "format": "asset:f32",
+      "name": "ASSET_mechLevelTwoHealthDeficit"
+    },
+    {
+      "symbol": "mechLevelThreeHealthDeficit!.sdata2:0x803af354",
+      "format": "asset:f32",
+      "name": "ASSET_mechLevelThreeHealthDeficit"
+    },
+    {
+      "symbol": "speedRaceLevelOneDeficitRatio!.sdata2:0x803af350",
+      "format": "asset:f32",
+      "name": "ASSET_speedRaceLevelOneDeficitRatio"
+    },
+    {
+      "symbol": "speedRaceLevelTwoDeficitRatio!.sdata2:0x803af34c",
+      "format": "asset:f32",
+      "name": "ASSET_speedRaceLevelTwoDeficitRatio"
+    },
+    {
+      "symbol": "speedRaceLevelThreeDeficitRatio!.sdata2:0x803af348",
+      "format": "asset:f32",
+      "name": "ASSET_speedRaceLevelThreeDeficitRatio"
+    },
+    {
+      "symbol": "scoreWindowFlaggedDepth!.sdata2:0x803af2d4",
+      "format": "asset:f32",
+      "name": "ASSET_scoreWindowFlaggedDepth"
+    },
+    {
+      "symbol": "scoreWindowDefaultDepth!.sdata2:0x803af2d8",
+      "format": "asset:f32",
+      "name": "ASSET_scoreWindowDefaultDepth"
+    },
+    {
+      "symbol": "scoreWindowHorizontalSlideStep!.sdata2:0x803af2dc",
+      "format": "asset:f32",
+      "name": "ASSET_scoreWindowHorizontalSlideStep"
+    },
+    {
+      "symbol": "stageClockSecondsPerFrame!.sdata2:0x803af27c",
+      "format": "asset:f32",
+      "name": "ASSET_stageClockSecondsPerFrame"
+    },
+    {
+      "symbol": "stageResultIdleNumberScale!.sdata2:0x803af2ac",
+      "format": "asset:f32",
+      "name": "ASSET_stageResultIdleNumberScale"
+    },
+    {
+      "symbol": "stageClockCentisecondsPerSecond!.sdata2:0x803af280",
+      "format": "asset:f32",
+      "name": "ASSET_stageClockCentisecondsPerSecond"
+    },
+    {
+      "symbol": "stageHudRingQuadLeftX!.sdata2:0x803af314",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudRingQuadLeftX"
+    },
+    {
+      "symbol": "resultSlideBackdropLeftX!.sdata2:0x803af240",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlideBackdropLeftX"
+    },
+    {
+      "symbol": "resultSlidePanelLeftX!.sdata2:0x803af250",
+      "format": "asset:f32",
+      "name": "ASSET_resultSlidePanelLeftX"
+    },
+    {
+      "symbol": "stageHudRingQuadRightX!.sdata2:0x803af318",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudRingQuadRightX"
+    },
+    {
+      "symbol": "stageHudCompactRingQuadTopY!.sdata2:0x803af310",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudCompactRingQuadTopY"
+    },
+    {
+      "symbol": "stageResultsWindowLeftX!.sdata2:0x803af2b0",
+      "format": "asset:f32",
+      "name": "ASSET_stageResultsWindowLeftX"
+    },
+    {
+      "symbol": "scoreWindowCornerExtent!.sdata2:0x803af2d0",
+      "format": "asset:f32",
+      "name": "ASSET_scoreWindowCornerExtent"
+    },
+    {
+      "symbol": "stageHudDefaultRingCountY!.sdata2:0x803af30c",
+      "format": "asset:f32",
+      "name": "ASSET_stageHudDefaultRingCountY"
+    },
+    {
+      "symbol": "stage_status_result_text!.sdata2:0x803af28c",
+      "format": "asset:u8:7",
+      "name": "ASSET_stage_status_result_text"
+    },
+    {
+      "symbol": "total_boss_score_disp_position_x!.sdata:0x803ad450",
+      "format": "asset:f32",
+      "name": "ASSET_total_boss_score_disp_position_x"
+    },
+    {
+      "symbol": "total_boss_score_disp_position_y!.sdata:0x803ad45c",
+      "format": "asset:f32",
+      "name": "ASSET_total_boss_score_disp_position_y"
+    },
+    {
+      "symbol": "bossResultTimeRowSpacing!.sdata:0x803ad444",
+      "format": "asset:f32",
+      "name": "ASSET_bossResultTimeRowSpacing"
+    },
+    {
+      "symbol": "bossResultSelectionFinalOffsetY!.sdata:0x803ad44c",
+      "format": "asset:f32",
+      "name": "ASSET_bossResultSelectionFinalOffsetY"
+    },
+    {
+      "symbol": "bossResultSelectionStandardOffsetY!.sdata:0x803ad448",
+      "format": "asset:f32",
+      "name": "ASSET_bossResultSelectionStandardOffsetY"
+    }
+  ]
+}

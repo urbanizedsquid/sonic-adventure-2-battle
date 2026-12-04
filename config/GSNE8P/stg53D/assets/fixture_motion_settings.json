@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_debris_fragment_drag!.data:0x22ed0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_22ED0"
+    },
+    {
+      "symbol": "cosmic_wall_2p_debris_fragment_gravity!.data:0x22ed4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_22ED4"
+    },
+    {
+      "symbol": "cosmicwall_2p_ef_crash3d_float_value!.data:0x22edc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_22EDC"
+    },
+    {
+      "symbol": "cosmic_wall_2p_fixture_motion_settings_signed_word!.data:0x22ed8",
+      "format": "asset:s32",
+      "name": "ASSET_cosmic_wall_2p_fixture_motion_settings_signed_word"
+    },
+    {
+      "symbol": "cosmicwall_2p_ef_crash3d_word_values!.data:0x22ee0",
+      "format": "asset:s32:18",
+      "name": "ASSET_lbl_53_data_22EE0"
+    }
+  ]
+}

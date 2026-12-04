@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdBombfireMotionSettingsFloatValue_01!.data:0x5e2b0",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdBombfireMotionSettingsFloatValue_01"
+    },
+    {
+      "symbol": "MeteorHerdBombfireMotionSettingsFloatValue_02!.data:0x5e2b4",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdBombfireMotionSettingsFloatValue_02"
+    },
+    {
+      "symbol": "MeteorHerdBombfireMotionSettingsFloatValue_03!.data:0x5e2bc",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdBombfireMotionSettingsFloatValue_03"
+    },
+    {
+      "symbol": "MeteorHerdBombfireMotionSettingsSignedWord!.data:0x5e2b8",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdBombfireMotionSettingsSignedWord"
+    },
+    {
+      "symbol": "MeteorHerdBombfireMotionSettingsStage32AxisMapValues!.data:0x5e2c0",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_MeteorHerdBombfireMotionSettingsStage32AxisMapValues"
+    }
+  ]
+}

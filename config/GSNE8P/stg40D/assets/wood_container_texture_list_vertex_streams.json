@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_scene_display_list_01_02!.data:0x81240",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_chase_scene_display_list_01_02"
+    },
+    {
+      "symbol": "final_chase_scene_display_list_02!.data:0x81220",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_final_chase_scene_display_list_02"
+    },
+    {
+      "symbol": "final_chase_scene_mesh_materials_01_02!.data:0x81210",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_chase_scene_mesh_materials_01_02"
+    },
+    {
+      "symbol": "final_chase_scene_mesh_materials_02!.data:0x811c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_chase_scene_mesh_materials_02"
+    },
+    {
+      "symbol": "final_chase_scene_normals_01_02!.data:0x810d0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_chase_scene_normals_01_02"
+    },
+    {
+      "symbol": "final_chase_scene_polygons_04!.data:0x812f8",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_final_chase_scene_polygons_04"
+    },
+    {
+      "symbol": "final_chase_scene_polygons_05!.data:0x81750",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_final_chase_scene_polygons_05"
+    },
+    {
+      "symbol": "final_chase_scene_polygons_06!.data:0x81a10",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_final_chase_scene_polygons_06"
+    },
+    {
+      "symbol": "final_chase_scene_positions_02!.data:0x81070",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_chase_scene_positions_02"
+    },
+    {
+      "symbol": "final_chase_wood_container_chunk_model_polygon_commands!.data:0x80ee0",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_lbl_40_data_80EE0"
+    },
+    {
+      "symbol": "final_chase_scene_uvs_02_02!.data:0x81130",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_final_chase_scene_uvs_02_02"
+    },
+    {
+      "symbol": "final_chase_scene_vertices_04!.data:0x814a8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_final_chase_scene_vertices_04"
+    },
+    {
+      "symbol": "final_chase_scene_vertices_05_01!.data:0x80f8c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_final_chase_scene_vertices_05_01"
+    },
+    {
+      "symbol": "final_chase_scene_vertices_05_02!.data:0x81858",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_final_chase_scene_vertices_05_02"
+    },
+    {
+      "symbol": "final_chase_scene_vertices_06!.data:0x81b9c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_final_chase_scene_vertices_06"
+    }
+  ]
+}

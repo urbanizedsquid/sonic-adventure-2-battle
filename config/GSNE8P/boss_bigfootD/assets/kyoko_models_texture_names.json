@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_kyoko_models_uv_program!.data:0xc0e5c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_E",
+      "name": "ASSET_big_foot_kyoko_models_uv_program"
+    },
+    {
+      "symbol": "big_foot_kyoko_models_signed_halfwords!.data:0xc07e4",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_big_foot_kyoko_models_signed_halfwords"
+    },
+    {
+      "symbol": "big_foot_kyoko_models_vertex_list!.data:0xc0a10",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_big_foot_kyoko_models_vertex_list"
+    }
+  ]
+}

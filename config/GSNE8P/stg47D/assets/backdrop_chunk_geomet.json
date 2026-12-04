@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_backdrop_chunk_geometry_kd_hb_2gc28_name!.data:0x858c4",
+      "format": "asset:u8:12",
+      "name": "ASSET_short_pyramid_2p_backdrop_chunk_geometry_kd_hb_2gc28_name"
+    },
+    {
+      "symbol": "pyramid_race_barrier_textures_halfwords!.data:0x85744",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_lbl_47_data_85744"
+    },
+    {
+      "symbol": "short_pyramid_2p_backdrop_chunk_model_model_polygons!.data:0x858e4",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_short_pyramid_2p_backdrop_chunk_model_model_polygons"
+    },
+    {
+      "symbol": "short_pyramid_2p_backdrop_chunk_model_vertices!.data:0x85994",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_short_pyramid_2p_backdrop_chunk_model_vertices"
+    },
+    {
+      "symbol": "short_pyramid_2p_backdrop_chunk_geometry_model_01_polygon_commands!.data:0x84b88",
+      "format": "asset:Sint16:422",
+      "name": "ASSET_short_pyramid_2p_backdrop_chunk_geometry_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_backdrop_chunk_geometry_vertex_commands_01!.data:0x84ed4",
+      "format": "asset:CnkDiffuseStream59",
+      "name": "ASSET_short_pyramid_2p_backdrop_chunk_geometry_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_backdrop_chunk_geometry_model_02_polygon_commands!.data:0x852a8",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_short_pyramid_2p_backdrop_chunk_geometry_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_backdrop_chunk_geometry_vertex_commands_02!.data:0x854a0",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_short_pyramid_2p_backdrop_chunk_geometry_vertex_commands_02"
+    }
+  ]
+}

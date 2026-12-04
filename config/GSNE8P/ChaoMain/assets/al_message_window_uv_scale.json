@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chaoMessageWindowFrameMiddleVEnd!.rodata:0x6270",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6270"
+    },
+    {
+      "symbol": "chaoMessageWindowChoiceInset!.rodata:0x6274",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6274"
+    }
+  ]
+}

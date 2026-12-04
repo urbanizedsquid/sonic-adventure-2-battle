@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_model_31_polygons_02!.data:0x14ae6c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_final_rush_model_31_polygons_02"
+    },
+    {
+      "symbol": "final_rush_model_31_polygons_03!.data:0x14b3a8",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_final_rush_model_31_polygons_03"
+    },
+    {
+      "symbol": "final_rush_model_31_vertices_01!.data:0x14acf0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_final_rush_model_31_vertices_01"
+    },
+    {
+      "symbol": "final_rush_model_31_vertices_02!.data:0x14b064",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_final_rush_model_31_vertices_02"
+    },
+    {
+      "symbol": "final_rush_model_31_vertices_03!.data:0x14b71c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_final_rush_model_31_vertices_03"
+    }
+  ]
+}

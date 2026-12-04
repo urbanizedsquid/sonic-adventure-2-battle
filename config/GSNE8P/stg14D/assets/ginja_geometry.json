@@ -1,0 +1,249 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_ginja_geometry_collision_shapes_1!.data:0xa1244",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_radical_highway_ginja_geometry_collision_shapes_1"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_collision_shapes_2!.data:0xa1364",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_radical_highway_ginja_geometry_collision_shapes_2"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_1!.data:0x9e614",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_1"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_10!.data:0x9e6ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_10"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_11!.data:0x9f2a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_11"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_12!.data:0xa0aac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_12"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_13!.data:0xa0afc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_13"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_14!.data:0xa0b04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_14"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_15!.data:0xa0b0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_15"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_16!.data:0xa0b14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_16"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_17!.data:0xa1148",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_17"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_2!.data:0x9e664",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_2"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_3!.data:0x9e66c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_3"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_4!.data:0x9e674",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_4"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_5!.data:0x9e67c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_5"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_6!.data:0x9e684",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_6"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_7!.data:0x9e694",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_7"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_8!.data:0x9e69c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_8"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials_9!.data:0x9e6a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials_9"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_4_1_display_list!.data:0xa11a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_materials!.data:0x9f434",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_ginja_geometry_materials"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_10_display_list!.data:0x9f180",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_10_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_1_display_list!.data:0x9e6c0",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_2_display_list!.data:0x9e8a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_3_display_list!.data:0x9e9c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_4_display_list!.data:0x9eae0",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_5_display_list!.data:0x9ecc0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_5_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_6_display_list!.data:0x9ed80",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_6_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_7_display_list!.data:0x9efa0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_7_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_8_display_list!.data:0x9f020",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_8_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_1_9_display_list!.data:0x9f100",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_1_9_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_2_1_display_list!.data:0x9f300",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_3_1_display_list!.data:0xa0b20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_3_2_display_list!.data:0xa0b40",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_3_3_display_list!.data:0xa0ce0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_3_4_display_list!.data:0xa0ea0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_meshes_3_5_display_list!.data:0xa0ec0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_ginja_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_model_1_vertex_arrays_2_components!.data:0x9da7c",
+      "format": "asset:Uint32:336",
+      "name": "ASSET_radical_highway_ginja_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_model_2_vertex_arrays_2_components!.data:0xa0460",
+      "format": "asset:Uint32:139",
+      "name": "ASSET_radical_highway_ginja_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_model_3_vertex_arrays_2_components!.data:0xa1068",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_radical_highway_ginja_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_object_model_meshes_1_indices!.data:0x9f448",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_radical_highway_ginja_geometry_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_points_1!.data:0x9cabc",
+      "format": "asset:NJS_POINT3:336",
+      "name": "ASSET_radical_highway_ginja_geometry_points_1"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_points_2!.data:0x9f594",
+      "format": "asset:NJS_POINT3:80",
+      "name": "ASSET_radical_highway_ginja_geometry_points_2"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_points_3!.data:0x9fddc",
+      "format": "asset:NJS_POINT3:139",
+      "name": "ASSET_radical_highway_ginja_geometry_points_3"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_points_4!.data:0xa0f78",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_radical_highway_ginja_geometry_points_4"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_textures_1!.data:0x9dfbc",
+      "format": "asset:NJS_TEX:390",
+      "name": "ASSET_radical_highway_ginja_geometry_textures_1"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_textures_2!.data:0xa068c",
+      "format": "asset:NJS_TEX:248",
+      "name": "ASSET_radical_highway_ginja_geometry_textures_2"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_textures_3!.data:0xa10b8",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_radical_highway_ginja_geometry_textures_3"
+    },
+    {
+      "symbol": "radical_highway_ginja_geometry_vectors!.data:0x9f954",
+      "format": "asset:NJS_VECTOR:80",
+      "name": "ASSET_radical_highway_ginja_geometry_vectors"
+    }
+  ]
+}

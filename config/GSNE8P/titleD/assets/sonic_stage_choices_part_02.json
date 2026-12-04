@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "title_bio_lizard_name!.data:0xb74",
+      "format": "asset:u8:11",
+      "name": "ASSET_title_bio_lizard_name"
+    },
+    {
+      "symbol": "title_final_chase_name!.data:0xb68",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_final_chase_name"
+    },
+    {
+      "symbol": "title_hot_shot_name!.data:0xb30",
+      "format": "asset:u8:9",
+      "name": "ASSET_title_hot_shot_name"
+    },
+    {
+      "symbol": "title_radical_highway_name!.data:0xb3c",
+      "format": "asset:u8:16",
+      "name": "ASSET_title_radical_highway_name"
+    },
+    {
+      "symbol": "title_sky_rail_name!.data:0xb5c",
+      "format": "asset:u8:9",
+      "name": "ASSET_title_sky_rail_name"
+    },
+    {
+      "symbol": "title_white_jungle_name!.data:0xb4c",
+      "format": "asset:u8:13",
+      "name": "ASSET_title_white_jungle_name"
+    },
+    {
+      "symbol": "title_sonic_choices_integer_value_2!.data:0xb00",
+      "format": "asset:int:12",
+      "name": "ASSET_lbl_1_data_B00"
+    }
+  ]
+}

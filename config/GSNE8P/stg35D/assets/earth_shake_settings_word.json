@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_earth_shake_settings_float_values_1!.data:0x7ec88",
+      "format": "asset:f32",
+      "name": "ASSET_shared_earth_shake_settings_float_values_1"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_2!.data:0x7ec8c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_earth_shake_settings_float_values_2"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_3!.data:0x7ec90",
+      "format": "asset:f32",
+      "name": "ASSET_shared_earth_shake_settings_float_values_3"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_word_data!.data:0x7ec68",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_earth_shake_settings_word_data"
+    }
+  ]
+}

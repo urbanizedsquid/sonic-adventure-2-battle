@@ -1,0 +1,1264 @@
+{
+  "members": [
+    {
+      "symbol": "ai_enemy_collision_shapes!.data:0xa6428",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_ai_enemy_collision_shapes"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_1!.data:0xa0c7c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_1"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_10!.data:0xa14bc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_10"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_100!.data:0xa4928",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_100"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_101!.data:0xa4968",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_101"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_102!.data:0xa49a8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_102"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_103!.data:0xa49e8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_103"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_104!.data:0xa4a28",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_104"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_105!.data:0xa4c24",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_105"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_106!.data:0xa4dc4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_106"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_107!.data:0xa4e94",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_107"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_108!.data:0xa4f64",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_108"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_109!.data:0xa5034",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_109"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_11!.data:0xa158c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_11"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_110!.data:0xa5104",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_110"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_111!.data:0xa51d4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_111"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_112!.data:0xa52a4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_112"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_113!.data:0xa53a4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_113"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_114!.data:0xa5474",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_114"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_115!.data:0xa5544",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_115"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_116!.data:0xa5790",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_116"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_117!.data:0xa58b0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_117"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_118!.data:0xa5940",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_118"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_119!.data:0xa59d0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_119"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_12!.data:0xa17d8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_12"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_120!.data:0xa5a60",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_120"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_121!.data:0xa5af0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_121"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_122!.data:0xa5b80",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_122"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_123!.data:0xa5c10",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_123"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_124!.data:0xa5d30",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_124"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_125!.data:0xa5dc0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_125"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_126!.data:0xa5e50",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_126"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_127!.data:0xa601c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_127"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_128!.data:0xa60bc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_128"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_129!.data:0xa610c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_129"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_13!.data:0xa1858",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_13"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_130!.data:0xa615c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_130"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_131!.data:0xa61ac",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_131"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_132!.data:0xa61fc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_132"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_133!.data:0xa624c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_133"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_134!.data:0xa629c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_134"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_135!.data:0xa62ec",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_135"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_14!.data:0xa18d8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_14"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_15!.data:0xa1958",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_15"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_16!.data:0xa19d8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_16"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_17!.data:0xa1a58",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_17"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_18!.data:0xa1ad8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_18"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_19!.data:0xa1b58",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_19"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_2!.data:0xa0dcc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_2"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_20!.data:0xa1c58",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_20"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_21!.data:0xa1cd8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_21"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_22!.data:0xa1d58",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_22"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_23!.data:0xa1ec4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_23"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_24!.data:0xa1fe4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_24"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_25!.data:0xa2074",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_25"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_26!.data:0xa2104",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_26"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_27!.data:0xa2194",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_27"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_28!.data:0xa2224",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_28"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_29!.data:0xa22b4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_29"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_3!.data:0xa0eac",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_3"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_30!.data:0xa2344",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_30"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_31!.data:0xa2464",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_31"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_32!.data:0xa24f4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_32"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_33!.data:0xa2584",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_golem_angle_keys_33"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_34!.data:0xa2700",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_golem_angle_keys_34"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_35!.data:0xa2760",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_golem_angle_keys_35"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_36!.data:0xa2790",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_golem_angle_keys_36"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_37!.data:0xa27c0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_golem_angle_keys_37"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_38!.data:0xa27f0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_golem_angle_keys_38"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_39!.data:0xa2820",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_golem_angle_keys_39"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_4!.data:0xa0f8c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_4"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_40!.data:0xa2850",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_golem_angle_keys_40"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_41!.data:0xa2a1c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_41"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_42!.data:0xa2b8c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_42"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_43!.data:0xa2c3c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_43"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_44!.data:0xa2cec",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_44"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_45!.data:0xa2d9c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_45"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_46!.data:0xa2e4c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_46"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_47!.data:0xa2efc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_47"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_48!.data:0xa2fac",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_48"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_49!.data:0xa31ac",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_49"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_5!.data:0xa106c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_golem_angle_keys_5"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_50!.data:0xa325c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_50"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_51!.data:0xa330c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_golem_angle_keys_51"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_52!.data:0xa34c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_52"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_53!.data:0xa3508",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_53"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_54!.data:0xa3528",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_54"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_55!.data:0xa3548",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_55"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_56!.data:0xa3568",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_56"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_57!.data:0xa3588",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_57"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_58!.data:0xa35a8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_58"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_59!.data:0xa35c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_59"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_6!.data:0xa113c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_6"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_60!.data:0xa3608",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_60"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_61!.data:0xa3628",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_61"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_62!.data:0xa3648",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_golem_angle_keys_62"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_63!.data:0xa37a4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_63"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_64!.data:0xa3864",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_64"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_65!.data:0xa38b4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_65"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_66!.data:0xa3904",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_66"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_67!.data:0xa3954",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_67"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_68!.data:0xa39a4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_68"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_69!.data:0xa39f4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_69"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_7!.data:0xa121c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_7"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_70!.data:0xa3a44",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_70"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_71!.data:0xa3a94",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_71"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_72!.data:0xa3ae4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_72"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_73!.data:0xa3b34",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_golem_angle_keys_73"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_74!.data:0xa3cb0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_74"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_75!.data:0xa3d30",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_75"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_76!.data:0xa3d70",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_76"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_77!.data:0xa3db0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_77"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_78!.data:0xa3df0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_78"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_79!.data:0xa3e30",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_79"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_8!.data:0xa12fc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_8"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_80!.data:0xa3e70",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_80"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_81!.data:0xa3eb0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_81"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_82!.data:0xa3ef0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_82"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_83!.data:0xa3f30",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_83"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_84!.data:0xa3f70",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_84"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_85!.data:0xa411c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_85"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_86!.data:0xa41bc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_86"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_87!.data:0xa423c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_87"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_88!.data:0xa42bc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_88"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_89!.data:0xa433c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_89"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_9!.data:0xa13dc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_shared_golem_angle_keys_9"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_90!.data:0xa43bc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_90"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_91!.data:0xa443c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_91"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_92!.data:0xa44bc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_92"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_93!.data:0xa453c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_93"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_94!.data:0xa45bc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_94"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_95!.data:0xa463c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_golem_angle_keys_95"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_96!.data:0xa47e8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_96"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_97!.data:0xa4868",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_97"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_98!.data:0xa48a8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_98"
+    },
+    {
+      "symbol": "shared_golem_angle_keys_99!.data:0xa48e8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_golem_angle_keys_99"
+    },
+    {
+      "symbol": "shared_golem_float_keys_1!.data:0xa0b9c",
+      "format": "asset:NJS_MKEY_F:14",
+      "name": "ASSET_shared_golem_float_keys_1"
+    },
+    {
+      "symbol": "shared_golem_float_keys_10!.data:0xa2b6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_golem_float_keys_10"
+    },
+    {
+      "symbol": "shared_golem_float_keys_11!.data:0xa305c",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_shared_golem_float_keys_11"
+    },
+    {
+      "symbol": "shared_golem_float_keys_12!.data:0xa30fc",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_shared_golem_float_keys_12"
+    },
+    {
+      "symbol": "shared_golem_float_keys_13!.data:0xa34a8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_golem_float_keys_13"
+    },
+    {
+      "symbol": "shared_golem_float_keys_14!.data:0xa34e8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_golem_float_keys_14"
+    },
+    {
+      "symbol": "shared_golem_float_keys_15!.data:0xa35e8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_golem_float_keys_15"
+    },
+    {
+      "symbol": "shared_golem_float_keys_16!.data:0xa3754",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_golem_float_keys_16"
+    },
+    {
+      "symbol": "shared_golem_float_keys_17!.data:0xa37f4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_golem_float_keys_17"
+    },
+    {
+      "symbol": "shared_golem_float_keys_18!.data:0xa3844",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_golem_float_keys_18"
+    },
+    {
+      "symbol": "shared_golem_float_keys_19!.data:0xa3c70",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_golem_float_keys_19"
+    },
+    {
+      "symbol": "shared_golem_float_keys_2!.data:0xa0d5c",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_shared_golem_float_keys_2"
+    },
+    {
+      "symbol": "shared_golem_float_keys_20!.data:0xa3cf0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_golem_float_keys_20"
+    },
+    {
+      "symbol": "shared_golem_float_keys_21!.data:0xa409c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_golem_float_keys_21"
+    },
+    {
+      "symbol": "shared_golem_float_keys_22!.data:0xa419c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_golem_float_keys_22"
+    },
+    {
+      "symbol": "shared_golem_float_keys_23!.data:0xa47a8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_golem_float_keys_23"
+    },
+    {
+      "symbol": "shared_golem_float_keys_24!.data:0xa4828",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_golem_float_keys_24"
+    },
+    {
+      "symbol": "shared_golem_float_keys_25!.data:0xa4b54",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_shared_golem_float_keys_25"
+    },
+    {
+      "symbol": "shared_golem_float_keys_26!.data:0xa4cf4",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_shared_golem_float_keys_26"
+    },
+    {
+      "symbol": "shared_golem_float_keys_27!.data:0xa5374",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_golem_float_keys_27"
+    },
+    {
+      "symbol": "shared_golem_float_keys_28!.data:0xa5700",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_golem_float_keys_28"
+    },
+    {
+      "symbol": "shared_golem_float_keys_29!.data:0xa5820",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_golem_float_keys_29"
+    },
+    {
+      "symbol": "shared_golem_float_keys_3!.data:0xa1758",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_golem_float_keys_3"
+    },
+    {
+      "symbol": "shared_golem_float_keys_30!.data:0xa5ca0",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_golem_float_keys_30"
+    },
+    {
+      "symbol": "shared_golem_float_keys_31!.data:0xa5fcc",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_golem_float_keys_31"
+    },
+    {
+      "symbol": "shared_golem_float_keys_32!.data:0xa606c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_golem_float_keys_32"
+    },
+    {
+      "symbol": "shared_golem_float_keys_4!.data:0xa1bd8",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_golem_float_keys_4"
+    },
+    {
+      "symbol": "shared_golem_float_keys_5!.data:0xa1f54",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_golem_float_keys_5"
+    },
+    {
+      "symbol": "shared_golem_float_keys_6!.data:0xa23d4",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_golem_float_keys_6"
+    },
+    {
+      "symbol": "shared_golem_float_keys_7!.data:0xa2730",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_golem_float_keys_7"
+    },
+    {
+      "symbol": "shared_golem_float_keys_8!.data:0xa296c",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_shared_golem_float_keys_8"
+    },
+    {
+      "symbol": "shared_golem_float_keys_9!.data:0xa2acc",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_shared_golem_float_keys_9"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_1!.data:0x96b30",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_golem_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_10!.data:0x988bc",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_shared_golem_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_11!.data:0x98eac",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_shared_golem_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_12!.data:0x99138",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_shared_golem_signed_halfwords_12"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_13!.data:0x99674",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_shared_golem_signed_halfwords_13"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_14!.data:0x99e94",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_14"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_15!.data:0x9a1e8",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_golem_signed_halfwords_15"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_16!.data:0x9a444",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_golem_signed_halfwords_16"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_17!.data:0x9a890",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_17"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_18!.data:0x9ab54",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_shared_golem_signed_halfwords_18"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_19!.data:0x9aee0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_19"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_2!.data:0x96d8c",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_golem_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_20!.data:0x9b2ac",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_shared_golem_signed_halfwords_20"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_21!.data:0x9b544",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_golem_signed_halfwords_21"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_22!.data:0x9b7a0",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_golem_signed_halfwords_22"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_23!.data:0x9bbec",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_23"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_24!.data:0x9beb0",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_shared_golem_signed_halfwords_24"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_25!.data:0x9c4a0",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_shared_golem_signed_halfwords_25"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_26!.data:0x9c72c",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_shared_golem_signed_halfwords_26"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_27!.data:0x9cc68",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_shared_golem_signed_halfwords_27"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_28!.data:0x9d488",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_28"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_29!.data:0x9d7dc",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_golem_signed_halfwords_29"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_3!.data:0x971d8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_30!.data:0x9da38",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_golem_signed_halfwords_30"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_31!.data:0x9de84",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_31"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_32!.data:0x9e148",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_shared_golem_signed_halfwords_32"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_33!.data:0x9e4d4",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_33"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_34!.data:0x9e8a0",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_shared_golem_signed_halfwords_34"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_35!.data:0x9eb38",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_golem_signed_halfwords_35"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_36!.data:0x9ed94",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_golem_signed_halfwords_36"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_37!.data:0x9f1e0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_37"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_38!.data:0x9f4a4",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_shared_golem_signed_halfwords_38"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_39!.data:0x9f860",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_shared_golem_signed_halfwords_39"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_4!.data:0x9749c",
+      "format": "asset:Sint16:288",
+      "name": "ASSET_shared_golem_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_40!.data:0x9faec",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_shared_golem_signed_halfwords_40"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_41!.data:0xa0028",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_shared_golem_signed_halfwords_41"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_42!.data:0xa0848",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_42"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_5!.data:0x97a50",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_shared_golem_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_6!.data:0x97cb8",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_shared_golem_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_7!.data:0x97f50",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_golem_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_8!.data:0x981ac",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_golem_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_golem_signed_halfwords_9!.data:0x985f8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_golem_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_1!.data:0x96c28",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_golem_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_10!.data:0x98aa8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_shared_golem_vertex_commands_10"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_11!.data:0x98fbc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_11"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_12!.data:0x99330",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_golem_vertex_commands_12"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_13!.data:0x999e8",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_shared_golem_vertex_commands_13"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_14!.data:0x99fdc",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_shared_golem_vertex_commands_14"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_15!.data:0x9a2e0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_golem_vertex_commands_15"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_16!.data:0x9a624",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_golem_vertex_commands_16"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_17!.data:0x9a9d8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_17"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_18!.data:0x9ac8c",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_shared_golem_vertex_commands_18"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_19!.data:0x9b028",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_shared_golem_vertex_commands_19"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_2!.data:0x96f6c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_golem_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_20!.data:0x9b3c8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_20"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_21!.data:0x9b63c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_golem_vertex_commands_21"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_22!.data:0x9b980",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_golem_vertex_commands_22"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_23!.data:0x9bd34",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_23"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_24!.data:0x9c09c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_shared_golem_vertex_commands_24"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_25!.data:0x9c5b0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_25"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_26!.data:0x9c924",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_golem_vertex_commands_26"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_27!.data:0x9cfdc",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_shared_golem_vertex_commands_27"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_28!.data:0x9d5d0",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_shared_golem_vertex_commands_28"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_29!.data:0x9d8d4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_golem_vertex_commands_29"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_3!.data:0x97320",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_30!.data:0x9dc18",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_golem_vertex_commands_30"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_31!.data:0x9dfcc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_31"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_32!.data:0x9e280",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_shared_golem_vertex_commands_32"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_33!.data:0x9e61c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_shared_golem_vertex_commands_33"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_34!.data:0x9e9bc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_34"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_35!.data:0x9ec30",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_golem_vertex_commands_35"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_36!.data:0x9ef74",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_golem_vertex_commands_36"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_37!.data:0x9f328",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_37"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_38!.data:0x9f5dc",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_shared_golem_vertex_commands_38"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_39!.data:0x9f970",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_39"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_4!.data:0x976dc",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_shared_golem_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_40!.data:0x9fce4",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_golem_vertex_commands_40"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_41!.data:0xa039c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_shared_golem_vertex_commands_41"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_42!.data:0xa0990",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_shared_golem_vertex_commands_42"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_5!.data:0x97b0c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_golem_vertex_commands_5"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_6!.data:0x97dd4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_6"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_7!.data:0x98048",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_golem_vertex_commands_7"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_8!.data:0x9838c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_golem_vertex_commands_8"
+    },
+    {
+      "symbol": "shared_golem_vertex_commands_9!.data:0x98740",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_golem_vertex_commands_9"
+    }
+  ]
+}

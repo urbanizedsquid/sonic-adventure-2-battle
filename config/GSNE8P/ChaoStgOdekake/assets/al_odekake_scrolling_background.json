@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "OdekakeBackgroundTaskName!.data:0x90",
+      "format": "asset:u8:11",
+      "name": "ASSET_OdekakeBackgroundTaskName"
+    }
+  ]
+}

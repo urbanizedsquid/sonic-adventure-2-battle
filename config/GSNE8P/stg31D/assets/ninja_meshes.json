@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_ninja_meshes_polygons_03!.data:0xd8470",
+      "format": "asset:Sint16:119",
+      "name": "ASSET_green_hill_ninja_meshes_polygons_03"
+    },
+    {
+      "symbol": "green_hill_ninja_meshes_polygons_04!.data:0xd86c4",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_green_hill_ninja_meshes_polygons_04"
+    },
+    {
+      "symbol": "green_hill_ninja_meshes_vertices_04!.data:0xd87a8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_green_hill_ninja_meshes_vertices_04"
+    },
+    {
+      "symbol": "green_hill_ninja_meshes_polygons_02!.data:0xd7850",
+      "format": "asset:Sint16:701",
+      "name": "ASSET_green_hill_ninja_meshes_polygons_02"
+    },
+    {
+      "symbol": "green_hill_ninja_meshes_polygons_05!.data:0xd88dc",
+      "format": "asset:Sint16:303",
+      "name": "ASSET_green_hill_ninja_meshes_polygons_05"
+    },
+    {
+      "symbol": "green_hill_ninja_meshes_vertices_02!.data:0xd7dcc",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_green_hill_ninja_meshes_vertices_02"
+    },
+    {
+      "symbol": "green_hill_ninja_meshes_vertices_03!.data:0xd8560",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_green_hill_ninja_meshes_vertices_03"
+    },
+    {
+      "symbol": "green_hill_ninja_meshes_vertices_05!.data:0xd8b3c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_green_hill_ninja_meshes_vertices_05"
+    }
+  ]
+}

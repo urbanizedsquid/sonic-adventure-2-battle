@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_ninja_resources_geometry_meshes_1_display_list!.data:0xe0c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_hot_shot_ninja_resources_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "hot_shot_ninja_resources_geometry_meshes_2_display_list!.data:0xe180",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_hot_shot_ninja_resources_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "hot_shot_ninja_resources_geometry_meshes_3_display_list!.data:0xe380",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_hot_shot_ninja_resources_geometry_meshes_3_display_list"
+    }
+  ]
+}

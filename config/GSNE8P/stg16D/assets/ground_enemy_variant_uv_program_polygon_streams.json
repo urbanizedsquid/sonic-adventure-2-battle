@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_ground_enemy_variant_texture_state_chunk_object_model_polygon_list!.data:0xeaf8c",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_wild_canyon_ground_enemy_variant_texture_state_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_ground_enemy_variant_texture_state_vertex_list!.data:0xeb0ec",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_wild_canyon_ground_enemy_variant_texture_state_vertex_list"
+    }
+  ]
+}

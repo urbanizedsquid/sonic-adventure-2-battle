@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_background_chunk_model_36_background_uv_program!.data:0x49e4c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A10_R_s16_s16_E_E_E",
+      "name": "ASSET_cannons_core_eggman_background_chunk_model_36_background_uv_program"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_chunk_model_36_model_polygon_commands!.data:0x49c70",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_cannons_core_eggman_background_chunk_model_36_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_chunk_model_36_vertex_commands!.data:0x49cf0",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_cannons_core_eggman_background_chunk_model_36_vertex_commands"
+    }
+  ]
+}

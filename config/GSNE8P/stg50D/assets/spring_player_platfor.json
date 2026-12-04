@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials!.data:0x7520c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_01!.data:0x7525c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_02!.data:0x75264",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_03!.data:0x7526c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_04!.data:0x75274",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_04"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_normals_01!.data:0x749d4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_positions!.data:0x745cc",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_uvs_02!.data:0x74ddc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_uvs_02"
+    }
+  ]
+}

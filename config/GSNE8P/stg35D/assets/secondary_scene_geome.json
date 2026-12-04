@@ -1,0 +1,174 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_01_model_polygon_commands!.data:0x49ea0",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_01!.data:0x49ef8",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_02_model_polygon_commands!.data:0x4a040",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_02!.data:0x4a590",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_03_model_polygon_commands!.data:0x4ad6c",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_03!.data:0x4b2bc",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_04_model_polygon_commands!.data:0x4ba98",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_04!.data:0x4bfe8",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_05_model_polygon_commands!.data:0x4c7c4",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_05!.data:0x4cd14",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_06_model_polygon_commands!.data:0x4d4f0",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_06!.data:0x4da40",
+      "format": "asset:CnkDiffuseStream119",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_07_model_polygon_commands!.data:0x4e20c",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_07!.data:0x4e75c",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_08_model_polygon_commands!.data:0x4ef38",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_08_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_08!.data:0x4f488",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_08"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_09_model_polygon_commands!.data:0x4fc64",
+      "format": "asset:Sint16:742",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_09_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_09!.data:0x50230",
+      "format": "asset:CnkDiffuseStream129",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_10_model_polygon_commands!.data:0x50a9c",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_10_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_10!.data:0x50fec",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_10"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_11_model_polygon_commands!.data:0x517c8",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_11_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_11!.data:0x51d18",
+      "format": "asset:CnkDiffuseStream120",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_11"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_12_model_polygon_commands!.data:0x524f4",
+      "format": "asset:Sint16:680",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_12_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_12!.data:0x52a44",
+      "format": "asset:CnkDiffuseStream100",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_12"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_14_model_polygon_commands!.data:0x53118",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_14_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_13!.data:0x5314c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_13"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_15_model_polygon_commands!.data:0x531e8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_15_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_14!.data:0x5321c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_14"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_16_model_polygon_commands!.data:0x532b8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_16_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_15!.data:0x532ec",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_15"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_17_model_polygon_commands!.data:0x53388",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_17_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_16!.data:0x533bc",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_16"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_18_model_polygon_commands!.data:0x53480",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_18_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_geometry_vertex_commands_17!.data:0x534b4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_geometry_vertex_commands_17"
+    }
+  ]
+}

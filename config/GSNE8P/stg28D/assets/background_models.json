@@ -1,0 +1,164 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_1!.data:0xcf210",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_1"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_1_model_meshes_1_indices!.data:0xcf224",
+      "format": "asset:Sint16:4",
+      "name": "ASSET_pyramid_cave_background_models_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_1_model_points!.data:0xcf244",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_1_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_1_model_normals!.data:0xcf274",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_1_model_normals"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_2!.data:0xcf304",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_2"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_2_model_meshes_1_indices!.data:0xcf318",
+      "format": "asset:Sint16:4",
+      "name": "ASSET_pyramid_cave_background_models_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_2_model_points!.data:0xcf338",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_2_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_2_model_normals!.data:0xcf368",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_2_model_normals"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_3!.data:0xcf3f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_3"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_3_model_meshes_1_indices!.data:0xcf40c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_pyramid_cave_background_models_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_3_model_points!.data:0xcf430",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_3_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_3_model_normals!.data:0xcf460",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_3_model_normals"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_4!.data:0xcf4f0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_4"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_4_model_meshes_1_indices!.data:0xcf504",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_pyramid_cave_background_models_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_4_model_points!.data:0xcf528",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_4_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_4_model_normals!.data:0xcf558",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_4_model_normals"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_5!.data:0xcf5e8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_5"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_5_model_meshes_1_indices!.data:0xcf5fc",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_pyramid_cave_background_models_object_5_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_5_model_points!.data:0xcf620",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_5_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_5_model_normals!.data:0xcf650",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_5_model_normals"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_6!.data:0xcf6e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_6"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_6_model_meshes_1_indices!.data:0xcf6f4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_pyramid_cave_background_models_object_6_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_6_model_points!.data:0xcf718",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_6_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_6_model_normals!.data:0xcf748",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_6_model_normals"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_7!.data:0xcf7d8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_7"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_7_model_meshes_1_indices!.data:0xcf7ec",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_pyramid_cave_background_models_object_7_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_7_model_points!.data:0xcf810",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_7_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_7_model_normals!.data:0xcf840",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_7_model_normals"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_ninja_materials_8!.data:0xcf8d0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_background_models_ninja_materials_8"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_8_model_meshes_1_indices!.data:0xcf8e4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_pyramid_cave_background_models_object_8_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_8_model_points!.data:0xcf908",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pyramid_cave_background_models_object_8_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_background_models_object_8_model_normals!.data:0xcf938",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pyramid_cave_background_models_object_8_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_emerald_dispatch_data_points!.data:0xa3668",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_egg_quarters_emerald_dispatch_data_points"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_ground_enemy_emitter_models_uv_keyframes!.data:0xf5848",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_egg_quarters_ground_enemy_emitter_models_uv_keyframes"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_four_chunk_object_1_model_polygons!.data:0xf5934",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_four_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_four_chunk_object_1_model_vertices!.data:0xf5a94",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_four_chunk_object_1_model_vertices"
+    }
+  ]
+}

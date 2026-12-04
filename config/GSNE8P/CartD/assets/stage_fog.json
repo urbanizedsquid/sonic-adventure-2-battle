@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FogGCDensityModes!.data:0x2ee570",
+      "format": "asset:u32:6",
+      "name": "ASSET_FogGCDensityModes"
+    }
+  ]
+}

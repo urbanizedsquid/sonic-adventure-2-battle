@@ -1,0 +1,6 @@
+const f32 CannonsCoreKnucklesBlockFloatConstant_01 =
+ASSET_CannonsCoreKnucklesBlockFloatConstant_01
+;
+const f32 CannonsCoreKnucklesBlockFloatConstant_02 =
+ASSET_CannonsCoreKnucklesBlockFloatConstant_02
+;

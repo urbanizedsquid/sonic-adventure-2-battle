@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "SpringPlatformStageGinjaMeshSet2Entry0DisplayList!.data:0x184f60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_stage_models_display_list_copy_3"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_1!.data:0x184bb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_4!.data:0x185c4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_5!.data:0x185c9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_6!.data:0x185ca4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ginja_materials_7!.data:0x185cac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_stage_models_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_indices!.data:0x1861c0",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_shared_ginja_stage_models_indices"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_ninja_materials!.data:0x1861ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_stage_models_ninja_materials"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_points_2!.data:0x184dfc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_ginja_stage_models_points_2"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_points_4!.data:0x186208",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ginja_stage_models_points_4"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_texcoords_2!.data:0x184e8c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_ginja_stage_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_vectors_2!.data:0x184e44",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_ginja_stage_models_vectors_2"
+    },
+    {
+      "symbol": "shared_ginja_stage_models_vectors_4!.data:0x186268",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_ginja_stage_models_vectors_4"
+    }
+  ]
+}

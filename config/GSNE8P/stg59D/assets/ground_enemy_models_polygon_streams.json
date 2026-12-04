@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_textured_ground_enemy_chunk_object_02_child_object_model_polygon_stream!.data:0x108a08",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_ground_enemy_models_mesh_02_model_polygons"
+    }
+  ]
+}

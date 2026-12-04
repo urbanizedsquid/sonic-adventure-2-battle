@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "shared_falling_particle_float_values_1!.rodata:0xb58",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_falling_particle_float_values_1"
+    },
+    {
+      "symbol": "shared_falling_particle_float_values_2!.rodata:0xb5c",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_falling_particle_float_values_2"
+    },
+    {
+      "symbol": "shared_falling_particle_float_values_3!.rodata:0xb60",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_falling_particle_float_values_3"
+    },
+    {
+      "symbol": "shared_falling_particle_float_values_4!.rodata:0xb64",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_falling_particle_float_values_4"
+    },
+    {
+      "symbol": "shared_falling_particle_float_values_5!.rodata:0xb68",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_falling_particle_float_values_5"
+    },
+    {
+      "symbol": "shared_falling_particle_float_values_6!.rodata:0xb6c",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_falling_particle_float_values_6"
+    },
+    {
+      "symbol": "shared_falling_particle_float_values_7!.rodata:0xb70",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_falling_particle_float_values_7"
+    }
+  ]
+}

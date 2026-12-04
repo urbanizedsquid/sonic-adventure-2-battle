@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_expanding_projectile_polygons!.data:0xcd638",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_green_hill_expanding_projectile_polygons"
+    },
+    {
+      "symbol": "green_hill_expanding_projectile_vertices!.data:0xcd78c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_green_hill_expanding_projectile_vertices"
+    }
+  ]
+}

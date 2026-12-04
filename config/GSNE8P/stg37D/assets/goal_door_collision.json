@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_collision_shapes_01!.data:0x986a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_collision_shapes_02!.data:0x986d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_signed_word!.data:0x98700",
+      "format": "asset:s32",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_signed_word"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_01_model_polygon_commands!.data:0x97ebc",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_vertex_commands_01!.data:0x98018",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_02_model_polygon_commands!.data:0x98214",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_vertex_commands_02!.data:0x98370",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_03_model_polygon_commands!.data:0x9856c",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_miu_switch_models_vertex_commands_03!.data:0x9859c",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_cannons_core_rouge_miu_switch_models_vertex_commands_03"
+    }
+  ]
+}

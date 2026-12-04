@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_menu_setting_and_texanim_arasujiexec_name!.data:0x149c",
+      "format": "asset:u8:12",
+      "name": "ASSET_advertise_menu_setting_and_texanim_arasujiexec_name"
+    },
+    {
+      "symbol": "advertise_menu_setting_and_texanim_menu_setting!.data:0x1490",
+      "format": "asset:Fields_R_s32_s32_s32_E",
+      "name": "ASSET_advertise_menu_setting_and_texanim_menu_setting"
+    },
+    {
+      "symbol": "advertise_menu_setting_and_texanim_texture_animation_values!.data:0xea0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:76",
+      "name": "ASSET_advertise_menu_setting_and_texanim_texture_animation_values"
+    }
+  ]
+}

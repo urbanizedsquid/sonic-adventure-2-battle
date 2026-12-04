@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_ginja_geometry_signed_words_1!.data:0x20510",
+      "format": "asset:s32",
+      "name": "ASSET_aquatic_mine_ginja_geometry_signed_words_1"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_geometry_signed_words_2!.data:0x2051c",
+      "format": "asset:s32",
+      "name": "ASSET_aquatic_mine_ginja_geometry_signed_words_2"
+    },
+    {
+      "symbol": "aquatic_mine_lattice_collision!.data:0x2058c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_aquatic_mine_lattice_collision"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_mode_one_vertical_wave_amplitude!.data:0x20514",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_20514"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_mode_two_vertical_wave_amplitude!.data:0x20520",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_20520"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_mode_one_horizontal_wave_amplitude!.data:0x20518",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_20518"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_mode_two_x_wave_amplitude!.data:0x20524",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_20524"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_display_float_minus_zero!.data:0x20528",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_scenery_display_float_minus_zero"
+    },
+    {
+      "symbol": "aquatic_mine_truck_collision!.data:0x2052c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_aquatic_mine_truck_collision"
+    }
+  ]
+}

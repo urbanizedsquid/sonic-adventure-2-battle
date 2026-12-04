@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_e_saru_cnk_normal_stream39_records!.data:0x1074a8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_shared_e_saru_cnk_normal_stream39_records"
+    },
+    {
+      "symbol": "shared_e_saru_signed_halfwords_1!.data:0x1078ac",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_shared_e_saru_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_e_saru_cnk_normal_stream14_records_1!.data:0x1079ec",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_e_saru_cnk_normal_stream14_records_1"
+    }
+  ]
+}

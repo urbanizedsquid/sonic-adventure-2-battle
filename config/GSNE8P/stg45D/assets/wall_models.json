@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_wall_models_collision_shapes!.data:0x24448",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_sand_ocean_2p_wall_models_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_2p_wall_models_model_polygons!.data:0x23e34",
+      "format": "asset:Sint16:244",
+      "name": "ASSET_sand_ocean_2p_wall_models_model_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_wall_models_vertices!.data:0x2401c",
+      "format": "asset:CnkDiffuseStream64",
+      "name": "ASSET_sand_ocean_2p_wall_models_vertices"
+    }
+  ]
+}

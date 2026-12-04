@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_uv_animated_model_chunk_model_polygons!.data:0x210d74",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_city_escape_uv_animated_model_chunk_model_polygons"
+    },
+    {
+      "symbol": "city_escape_uv_animated_model_chunk_model_vertices!.data:0x210ddc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_city_escape_uv_animated_model_chunk_model_vertices"
+    },
+    {
+      "symbol": "city_escape_uv_animated_model_uvprogram_three_strips_records!.data:0x210e80",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_city_escape_uv_animated_model_uvprogram_three_strips_records"
+    }
+  ]
+}

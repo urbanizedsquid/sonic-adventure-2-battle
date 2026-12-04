@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_stage_collision_shapes_2!.data:0x96884",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_death_chamber_stage_collision_shapes_2"
+    },
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_1!.data:0x96874",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_two_layer_stage_renderer_signed_words_1"
+    },
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_2!.data:0x96878",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_two_layer_stage_renderer_signed_words_2"
+    },
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_3!.data:0x9687c",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_two_layer_stage_renderer_signed_words_3"
+    },
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_4!.data:0x96880",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_two_layer_stage_renderer_signed_words_4"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_21!.data:0x967a8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_21"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_21!.data:0x967dc",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_stage_vertex_commands_21"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "gcaxRampEndTime!.sdata2:0x803b12b8",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxRampEndTime"
+    },
+    {
+      "symbol": "gcaxRampFullProgress!.sdata2:0x803b12c0",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxRampFullProgress"
+    },
+    {
+      "symbol": "gcaxDefaultChannelGain!.sdata2:0x803b12c8",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxDefaultChannelGain"
+    },
+    {
+      "symbol": "gcaxRampUpdateInterval!.sdata2:0x803b12c4",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxRampUpdateInterval"
+    },
+    {
+      "symbol": "gcaxRampInactiveTime!.sdata2:0x803b12bc",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxRampInactiveTime"
+    },
+    {
+      "symbol": "gcaxMasterVolumeMinDb!.sdata2:0x803b12d4",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxMasterVolumeMinDb"
+    }
+  ]
+}

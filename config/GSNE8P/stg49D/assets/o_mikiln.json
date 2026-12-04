@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "AquaticMine2pSceneCollisionShapes_04!.data:0xa18c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_AquaticMine2pSceneCollisionShapes_04"
+    },
+    {
+      "symbol": "AquaticMine2pSceneSignedWordValue_03!.data:0xa188",
+      "format": "asset:s32",
+      "name": "ASSET_AquaticMine2pSceneSignedWordValue_03"
+    }
+  ]
+}

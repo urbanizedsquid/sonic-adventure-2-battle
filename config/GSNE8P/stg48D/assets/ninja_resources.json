@@ -1,0 +1,634 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_ninja_model_01_polygon_commands!.data:0x7e790",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_hidden_base_2p_ninja_model_01_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_01!.data:0x7e91c",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_01"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_02_polygon_commands!.data:0x7ec14",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_hidden_base_2p_ninja_model_02_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_02!.data:0x7ed6c",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_02"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_03_polygon_commands!.data:0x7f0b0",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_hidden_base_2p_ninja_model_03_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_03!.data:0x7f108",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_03"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_04_polygon_commands!.data:0x7f1c0",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_04_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_04!.data:0x7f920",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_04"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_05_polygon_commands!.data:0x80504",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_05_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_05!.data:0x80c64",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_05"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_06_polygon_commands!.data:0x81848",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_06_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_06!.data:0x81fa8",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_06"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_07_polygon_commands!.data:0x82b8c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_07_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_07!.data:0x832ec",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_07"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_08_polygon_commands!.data:0x83ed0",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_08_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_08!.data:0x84630",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_08"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_09_polygon_commands!.data:0x85214",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_09_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_09!.data:0x85974",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_09"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_10_polygon_commands!.data:0x86558",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_10_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_10!.data:0x86cb8",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_10"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_11_polygon_commands!.data:0x8789c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_11_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_11!.data:0x87ffc",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_11"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_12_polygon_commands!.data:0x88be0",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_12_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_12!.data:0x89340",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_12"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_13_polygon_commands!.data:0x89f24",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_13_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_13!.data:0x8a684",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_13"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_14_polygon_commands!.data:0x8b268",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_14_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_14!.data:0x8b9c8",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_14"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_15_polygon_commands!.data:0x8c5ac",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_15_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_15!.data:0x8cd0c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_15"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_16_polygon_commands!.data:0x8d8f0",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_16_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_16!.data:0x8e050",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_16"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_17_polygon_commands!.data:0x8ec34",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_17_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_17!.data:0x8f394",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_17"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_18_polygon_commands!.data:0x8ff78",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_18_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_18!.data:0x906d8",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_18"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_19_polygon_commands!.data:0x912bc",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_19_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_19!.data:0x91a1c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_19"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_20_polygon_commands!.data:0x92600",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_20_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_20!.data:0x92d60",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_20"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_21_polygon_commands!.data:0x93944",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_21_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_21!.data:0x940a4",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_21"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_22_polygon_commands!.data:0x94c88",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_22_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_22!.data:0x953e8",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_22"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_23_polygon_commands!.data:0x95fcc",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_23_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_23!.data:0x9672c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_23"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_24_polygon_commands!.data:0x97310",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_24_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_24!.data:0x97a70",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_24"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_25_polygon_commands!.data:0x98654",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_25_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_25!.data:0x98db4",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_25"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_26_polygon_commands!.data:0x99998",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_26_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_26!.data:0x9a0f8",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_26"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_27_polygon_commands!.data:0x9acdc",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_27_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_27!.data:0x9b43c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_27"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_28_polygon_commands!.data:0x9c020",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_28_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_28!.data:0x9c780",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_28"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_29_polygon_commands!.data:0x9d364",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_29_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_29!.data:0x9dac4",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_29"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_30_polygon_commands!.data:0x9e6a8",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_30_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_30!.data:0x9ee08",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_30"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_31_polygon_commands!.data:0x9f9ec",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_31_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_31!.data:0xa014c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_31"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_32_polygon_commands!.data:0xa0d30",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_32_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_32!.data:0xa1490",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_32"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_33_polygon_commands!.data:0xa2074",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_33_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_33!.data:0xa27d4",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_33"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_34_polygon_commands!.data:0xa33b8",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_34_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_34!.data:0xa3b18",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_34"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_35_polygon_commands!.data:0xa46fc",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_35_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_35!.data:0xa4e5c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_35"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_36_polygon_commands!.data:0xa5a40",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_36_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_36!.data:0xa61a0",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_36"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_37_polygon_commands!.data:0xa6d84",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_37_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_37!.data:0xa74e4",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_37"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_38_polygon_commands!.data:0xa80c8",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_38_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_38!.data:0xa8828",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_38"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_39_polygon_commands!.data:0xa940c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_39_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_39!.data:0xa9b6c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_39"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_40_polygon_commands!.data:0xaa750",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_40_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_40!.data:0xaaeb0",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_40"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_41_polygon_commands!.data:0xaba94",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_41_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_41!.data:0xac1f4",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_41"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_42_polygon_commands!.data:0xacdd8",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_42_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_42!.data:0xad538",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_42"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_43_polygon_commands!.data:0xae11c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_43_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_43!.data:0xae87c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_43"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_44_polygon_commands!.data:0xaf460",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_44_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_44!.data:0xafbc0",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_44"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_45_polygon_commands!.data:0xb07a4",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_45_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_45!.data:0xb0f04",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_45"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_46_polygon_commands!.data:0xb1ae8",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_46_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_46!.data:0xb2248",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_46"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_47_polygon_commands!.data:0xb2e2c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_47_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_47!.data:0xb358c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_47"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_48_polygon_commands!.data:0xb4170",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_48_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_48!.data:0xb48d0",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_48"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_49_polygon_commands!.data:0xb54b4",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_49_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_49!.data:0xb5c14",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_49"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_50_polygon_commands!.data:0xb67f8",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_50_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_50!.data:0xb6f58",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_50"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_51_polygon_commands!.data:0xb7b3c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_51_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_51!.data:0xb829c",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_51"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_52_polygon_commands!.data:0xb8e80",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_52_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_52!.data:0xb95e0",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_52"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_53_polygon_commands!.data:0xba1c4",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_53_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_53!.data:0xba924",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_53"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_54_polygon_commands!.data:0xbb508",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_54_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_54!.data:0xbbc68",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_54"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_55_polygon_commands!.data:0xbc84c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_55_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_55!.data:0xbcfac",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_55"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_56_polygon_commands!.data:0xbdb90",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_56_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_56!.data:0xbe2f0",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_56"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_57_polygon_commands!.data:0xbeed4",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_57_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_57!.data:0xbf634",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_57"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_58_polygon_commands!.data:0xc0218",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_58_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_58!.data:0xc0978",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_58"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_59_polygon_commands!.data:0xc155c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_59_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_59!.data:0xc1cbc",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_59"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_60_polygon_commands!.data:0xc28a0",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_60_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_60!.data:0xc3000",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_60"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_61_polygon_commands!.data:0xc3be4",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_61_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_61!.data:0xc4344",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_61"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_62_polygon_commands!.data:0xc4f28",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_62_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_62!.data:0xc5688",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_62"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_model_63_polygon_commands!.data:0xc626c",
+      "format": "asset:Sint16:944",
+      "name": "ASSET_hidden_base_2p_ninja_model_63_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_ninja_vertex_commands_63!.data:0xc69cc",
+      "format": "asset:CnkDiffuseStream188",
+      "name": "ASSET_hidden_base_2p_ninja_vertex_commands_63"
+    }
+  ]
+}

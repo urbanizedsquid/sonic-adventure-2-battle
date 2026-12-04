@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_unsigned_word!.data:0x49750",
+      "format": "asset:u32",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_unsigned_word"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_01_opaque_mesh_sets_display_list!.data:0x47480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_04_transparent_mesh_sets_display_list!.data:0x48b40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_04_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_06_materials!.data:0x49554",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_06_materials"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_01!.data:0x4859c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_02!.data:0x485ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_02"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_03!.data:0x485f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_03"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_04!.data:0x485fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_04"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_05!.data:0x48604",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_05"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_06!.data:0x4860c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_06"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_07!.data:0x48aec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_07"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_08!.data:0x49284",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_08"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_09!.data:0x492d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_09"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_materials_10!.data:0x492dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_materials_10"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_model_mesh_sets_polygon_indices!.data:0x49568",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_02_vertices!.data:0x47810",
+      "format": "asset:CnkDiffuseStream65",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_02_vertices"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list!.data:0x48620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_01!.data:0x48680",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_02!.data:0x486a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_03!.data:0x486c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_04!.data:0x48760",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_05!.data:0x48840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_03_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_03_vertex_arrays_colors_01!.data:0x481d4",
+      "format": "asset:Uint32:108",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_04_vertex_arrays_colors_01!.data:0x48a1c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_04_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_05_opaque_mesh_sets_display_list!.data:0x49300",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_05_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_05_opaque_mesh_sets_display_list_01!.data:0x49440",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_05_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_05_opaque_mesh_sets_display_list_02!.data:0x494c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_05_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_05_vertex_arrays_colors_01!.data:0x48f60",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_05_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_06_normals!.data:0x49658",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_06_normals"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_06_positions!.data:0x495c8",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_06_positions"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_model_02_polygons!.data:0x475f0",
+      "format": "asset:Sint16:272",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_model_02_polygons"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_positions_01!.data:0x47cc4",
+      "format": "asset:NJS_POINT3:108",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_positions_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_positions_02!.data:0x4898c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_positions_02"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_positions_03!.data:0x48bf4",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_positions_03"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_uvs_01!.data:0x48384",
+      "format": "asset:NJS_TEX:118",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_uvs_01"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_uvs_02!.data:0x48a4c",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_uvs_02"
+    },
+    {
+      "symbol": "mission_2p_miu_chunk_and_route_models_uvs_03!.data:0x49084",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_mission_2p_miu_chunk_and_route_models_uvs_03"
+    }
+  ]
+}

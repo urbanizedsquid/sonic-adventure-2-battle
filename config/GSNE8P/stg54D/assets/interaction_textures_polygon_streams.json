@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_upgrade_chunk_continuation_01_model_vertices!.data:0x146178",
+      "format": "asset:Fields_R_u32_u16_u16_A44_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_pyramid_cave_2p_upgrade_chunk_continuation_01_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_upgrade_chunk_continuation_02_model_vertices!.data:0x147588",
+      "format": "asset:Fields_R_u32_u16_u16_A232_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_pyramid_cave_2p_upgrade_chunk_continuation_02_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_normal_chunk_bank_01_model_polygons!.data:0x148ba4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_pyramid_cave_2p_normal_chunk_bank_01_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_upgrade_chunk_continuation_01_model_polygons!.data:0x145eb4",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_pyramid_cave_2p_upgrade_chunk_continuation_01_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_upgrade_chunk_continuation_02_model_polygons!.data:0x1465f4",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_pyramid_cave_2p_upgrade_chunk_continuation_02_model_polygons"
+    }
+  ]
+}

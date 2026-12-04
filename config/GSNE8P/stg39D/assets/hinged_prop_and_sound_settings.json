@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_hinged_prop_and_sound_settings_collision_shapes_01!.data:0x49760",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_2p_hinged_prop_and_sound_settings_collision_shapes_01"
+    },
+    {
+      "symbol": "mission_2p_hinged_prop_and_sound_settings_collision_shapes_02!.data:0x49790",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_2p_hinged_prop_and_sound_settings_collision_shapes_02"
+    },
+    {
+      "symbol": "mission_2p_hinged_prop_float_value!.data:0x49758",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_49758"
+    },
+    {
+      "symbol": "mission_2p_hinged_prop_float_value_2!.data:0x4975c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_4975C"
+    },
+    {
+      "symbol": "mission_street_2p_shake_camera_at_hammer_amplitude!.data:0x497e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_497E0"
+    },
+    {
+      "symbol": "mission_street_2p_pitch_distance_limit!.data:0x497e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_497E8"
+    },
+    {
+      "symbol": "mission_2p_hinged_prop_word_values!.data:0x497c0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_497C0"
+    },
+    {
+      "symbol": "mission_street_2p_shake_camera_at_hammer_rumble_frequency!.data:0x497c4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_497C4"
+    },
+    {
+      "symbol": "mission_street_2p_shake_camera_at_hammer_rumble_duration!.data:0x497c8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_497C8"
+    },
+    {
+      "symbol": "mission_street_2p_hammer_swing_sound_volume!.data:0x497cc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_497CC"
+    },
+    {
+      "symbol": "mission_street_2p_shake_camera_at_hammer_camera_shake_duration!.data:0x497e4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_497E4"
+    }
+  ]
+}

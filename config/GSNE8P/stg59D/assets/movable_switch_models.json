@@ -1,0 +1,229 @@
+{
+  "members": [
+    {
+      "symbol": "switch_movable_aim_particle_velocity_jitter!.data:0xeafb0",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_velocity_jitter"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_floor_y_offset!.data:0xeafb4",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_floor_y_offset"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_base_size!.data:0xeafb8",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_base_size"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_size_variation!.data:0xeafbc",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_size_variation"
+    },
+    {
+      "symbol": "switch_movable_vectors!.data:0xeafa4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_switch_movable_vectors"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_01_model_polygon_commands!.data:0xe80fc",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vertex_commands_01!.data:0xe81b4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_02_model_polygon_commands!.data:0xe82e8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vertex_commands_02!.data:0xe83a0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_03_model_polygon_commands!.data:0xe84d4",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vertex_commands_03!.data:0xe858c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vertex_commands_03"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_model_04_polygon_commands!.data:0xe86c0",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vertex_commands_04!.data:0xe8cb0",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vertex_commands_04"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_float_keys_01!.data:0xe942c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_float_keys_01"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_float_keys_02!.data:0xe94ac",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_float_keys_02"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_float_keys_03!.data:0xe952c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_float_keys_03"
+    },
+    {
+      "symbol": "death_chamber_2p_switch_movable_chunk_model_polygon_commands!.data:0xe960c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_lbl_59_data_E960C"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vertex_commands_05!.data:0xe96c8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vertex_commands_05"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_model_05_polygon_commands!.data:0xe9804",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_model_05_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vertex_commands_06!.data:0xe9958",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vertex_commands_06"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_float_keys_04!.data:0xe9b4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_float_keys_04"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_float_keys_05!.data:0xe9b6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_float_keys_05"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_points_01!.data:0xe9bf8",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_points_01"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vectors_01!.data:0xe9c40",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vectors_01"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_texcoords_01!.data:0xe9c88",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_texcoords_01"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_ginja_materials_01!.data:0xe9ce8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_ginja_materials_01"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_byte_stream_01!.data:0xe9d40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_byte_stream_01"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_points_02!.data:0xe9dec",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_points_02"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vectors_02!.data:0xe9e34",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vectors_02"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_texcoords_02!.data:0xe9e7c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_texcoords_02"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_ginja_materials_02!.data:0xe9edc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_ginja_materials_02"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_byte_stream_02!.data:0xe9f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_byte_stream_02"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_points_03!.data:0xe9fec",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_points_03"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vectors_03!.data:0xea2bc",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vectors_03"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_texcoords_03!.data:0xea58c",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_texcoords_03"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_ginja_materials_03!.data:0xea858",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_ginja_materials_03"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_ginja_materials_04!.data:0xea8a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_ginja_materials_04"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_ginja_materials_05!.data:0xea8b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_ginja_materials_05"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_byte_stream_03!.data:0xea8c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_byte_stream_03"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_byte_stream_04!.data:0xea920",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_byte_stream_04"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_byte_stream_05!.data:0xeaa20",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_byte_stream_05"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_ninja_materials!.data:0xeac4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_ninja_materials"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_model_09_mesh_sets_polygon_indices!.data:0xeac60",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_model_09_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_points_04!.data:0xeacf8",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_points_04"
+    },
+    {
+      "symbol": "death_chamber_2p_movable_switch_models_vectors_04!.data:0xeadd0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_death_chamber_2p_movable_switch_models_vectors_04"
+    }
+  ]
+}

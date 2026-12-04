@@ -1,0 +1,784 @@
+{
+  "members": [
+    {
+      "symbol": "bgmFileAMine!.rodata:0x80173588",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileAMine"
+    },
+    {
+      "symbol": "bgmFileAdvsng1!.rodata:0x80173538",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileAdvsng1"
+    },
+    {
+      "symbol": "bgmFileAdvsng2!.rodata:0x80173548",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileAdvsng2"
+    },
+    {
+      "symbol": "bgmFileAdvsng3!.rodata:0x80173558",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileAdvsng3"
+    },
+    {
+      "symbol": "bgmFileAdvsng4!.rodata:0x80173568",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileAdvsng4"
+    },
+    {
+      "symbol": "bgmFileAdvsng5!.rodata:0x80173578",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileAdvsng5"
+    },
+    {
+      "symbol": "bgmFileBoss01!.rodata:0x80173594",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileBoss01"
+    },
+    {
+      "symbol": "bgmFileBoss02a!.rodata:0x801735a0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileBoss02a"
+    },
+    {
+      "symbol": "bgmFileBoss02b!.rodata:0x801735b0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileBoss02b"
+    },
+    {
+      "symbol": "bgmFileBoss03!.rodata:0x801735c0",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileBoss03"
+    },
+    {
+      "symbol": "bgmFileBoss04!.rodata:0x801735cc",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileBoss04"
+    },
+    {
+      "symbol": "bgmFileBoss05!.rodata:0x801735d8",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileBoss05"
+    },
+    {
+      "symbol": "bgmFileBoss06!.rodata:0x801735e4",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileBoss06"
+    },
+    {
+      "symbol": "bgmFileBoss07!.rodata:0x801735f0",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileBoss07"
+    },
+    {
+      "symbol": "bgmFileBtlCe!.rodata:0x801735fc",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlCe"
+    },
+    {
+      "symbol": "bgmFileBtlHb!.rodata:0x80173608",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlHb"
+    },
+    {
+      "symbol": "bgmFileBtlIg!.rodata:0x80173614",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlIg"
+    },
+    {
+      "symbol": "bgmFileBtlMh!.rodata:0x80173620",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlMh"
+    },
+    {
+      "symbol": "bgmFileBtlOpng!.rodata:0x8017362c",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileBtlOpng"
+    },
+    {
+      "symbol": "bgmFileBtlPc!.rodata:0x8017363c",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlPc"
+    },
+    {
+      "symbol": "bgmFileBtlRh!.rodata:0x80173648",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlRh"
+    },
+    {
+      "symbol": "bgmFileBtlSel!.rodata:0x80173654",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileBtlSel"
+    },
+    {
+      "symbol": "bgmFileBtlSo!.rodata:0x80173660",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlSo"
+    },
+    {
+      "symbol": "bgmFileBtlWb!.rodata:0x8017366c",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlWb"
+    },
+    {
+      "symbol": "bgmFileBtlWj!.rodata:0x80173678",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileBtlWj"
+    },
+    {
+      "symbol": "bgmFileCBtlCh!.rodata:0x80173a04",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCBtlCh"
+    },
+    {
+      "symbol": "bgmFileCBtlCv!.rodata:0x80173a14",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCBtlCv"
+    },
+    {
+      "symbol": "bgmFileCBtlDr!.rodata:0x80173a24",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCBtlDr"
+    },
+    {
+      "symbol": "bgmFileCBtlGm!.rodata:0x80173a34",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCBtlGm"
+    },
+    {
+      "symbol": "bgmFileCBtlLs!.rodata:0x80173a44",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCBtlLs"
+    },
+    {
+      "symbol": "bgmFileCBtlSl!.rodata:0x80173a54",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCBtlSl"
+    },
+    {
+      "symbol": "bgmFileCBtlWn!.rodata:0x80173a64",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCBtlWn"
+    },
+    {
+      "symbol": "bgmFileCCore1!.rodata:0x80173a74",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCCore1"
+    },
+    {
+      "symbol": "bgmFileCCore2!.rodata:0x80173a84",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCCore2"
+    },
+    {
+      "symbol": "bgmFileCCore5!.rodata:0x80173a94",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCCore5"
+    },
+    {
+      "symbol": "bgmFileCCore6!.rodata:0x80173aa4",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCCore6"
+    },
+    {
+      "symbol": "bgmFileCEscap1!.rodata:0x80173ab4",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCEscap1"
+    },
+    {
+      "symbol": "bgmFileCEscap2!.rodata:0x80173ac4",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCEscap2"
+    },
+    {
+      "symbol": "bgmFileCEscap3!.rodata:0x80173ad4",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCEscap3"
+    },
+    {
+      "symbol": "bgmFileCGadget!.rodata:0x80173ae4",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileCGadget"
+    },
+    {
+      "symbol": "bgmFileCWall!.rodata:0x80173af4",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileCWall"
+    },
+    {
+      "symbol": "bgmFileChaoGBgmD!.rodata:0x80173684",
+      "format": "asset:u8:17",
+      "name": "ASSET_bgmFileChaoGBgmD"
+    },
+    {
+      "symbol": "bgmFileChaoGBgmH!.rodata:0x80173698",
+      "format": "asset:u8:17",
+      "name": "ASSET_bgmFileChaoGBgmH"
+    },
+    {
+      "symbol": "bgmFileChaoGBgmN!.rodata:0x801736ac",
+      "format": "asset:u8:17",
+      "name": "ASSET_bgmFileChaoGBgmN"
+    },
+    {
+      "symbol": "bgmFileChaoGBornC!.rodata:0x801736c0",
+      "format": "asset:u8:18",
+      "name": "ASSET_bgmFileChaoGBornC"
+    },
+    {
+      "symbol": "bgmFileChaoGBornD!.rodata:0x801736d4",
+      "format": "asset:u8:18",
+      "name": "ASSET_bgmFileChaoGBornD"
+    },
+    {
+      "symbol": "bgmFileChaoGBornD2!.rodata:0x801736e8",
+      "format": "asset:u8:19",
+      "name": "ASSET_bgmFileChaoGBornD2"
+    },
+    {
+      "symbol": "bgmFileChaoGBornH!.rodata:0x801736fc",
+      "format": "asset:u8:18",
+      "name": "ASSET_bgmFileChaoGBornH"
+    },
+    {
+      "symbol": "bgmFileChaoGBornH2!.rodata:0x80173710",
+      "format": "asset:u8:19",
+      "name": "ASSET_bgmFileChaoGBornH2"
+    },
+    {
+      "symbol": "bgmFileChaoGBornHc!.rodata:0x80173724",
+      "format": "asset:u8:19",
+      "name": "ASSET_bgmFileChaoGBornHc"
+    },
+    {
+      "symbol": "bgmFileChaoGDance!.rodata:0x80173738",
+      "format": "asset:u8:17",
+      "name": "ASSET_bgmFileChaoGDance"
+    },
+    {
+      "symbol": "bgmFileChaoGDead!.rodata:0x8017374c",
+      "format": "asset:u8:16",
+      "name": "ASSET_bgmFileChaoGDead"
+    },
+    {
+      "symbol": "bgmFileChaoGGateOpen!.rodata:0x8017375c",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoGGateOpen"
+    },
+    {
+      "symbol": "bgmFileChaoGNewGarden!.rodata:0x80173774",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoGNewGarden"
+    },
+    {
+      "symbol": "bgmFileChaoGRadicase1!.rodata:0x8017378c",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoGRadicase1"
+    },
+    {
+      "symbol": "bgmFileChaoGRadicase2!.rodata:0x801737a4",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoGRadicase2"
+    },
+    {
+      "symbol": "bgmFileChaoGRadicase3!.rodata:0x801737bc",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoGRadicase3"
+    },
+    {
+      "symbol": "bgmFileChaoGRadicase4!.rodata:0x801737d4",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoGRadicase4"
+    },
+    {
+      "symbol": "bgmFileChaoGTvCartoon!.rodata:0x801737ec",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoGTvCartoon"
+    },
+    {
+      "symbol": "bgmFileChaoGTvDrama!.rodata:0x80173804",
+      "format": "asset:u8:20",
+      "name": "ASSET_bgmFileChaoGTvDrama"
+    },
+    {
+      "symbol": "bgmFileChaoGTvSports!.rodata:0x80173818",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoGTvSports"
+    },
+    {
+      "symbol": "bgmFileChaoHall!.rodata:0x80173830",
+      "format": "asset:u8:14",
+      "name": "ASSET_bgmFileChaoHall"
+    },
+    {
+      "symbol": "bgmFileChaoKM!.rodata:0x80173840",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoKM"
+    },
+    {
+      "symbol": "bgmFileChaoKM2!.rodata:0x80173850",
+      "format": "asset:u8:14",
+      "name": "ASSET_bgmFileChaoKM2"
+    },
+    {
+      "symbol": "bgmFileChaoKNetConnect!.rodata:0x80173860",
+      "format": "asset:u8:23",
+      "name": "ASSET_bgmFileChaoKNetConnect"
+    },
+    {
+      "symbol": "bgmFileChaoKNetFault!.rodata:0x80173878",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoKNetFault"
+    },
+    {
+      "symbol": "bgmFileChaoKNetFine!.rodata:0x80173890",
+      "format": "asset:u8:20",
+      "name": "ASSET_bgmFileChaoKNetFine"
+    },
+    {
+      "symbol": "bgmFileChaoKSingDark1!.rodata:0x801738a4",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoKSingDark1"
+    },
+    {
+      "symbol": "bgmFileChaoKSingDark2!.rodata:0x801738bc",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoKSingDark2"
+    },
+    {
+      "symbol": "bgmFileChaoKSingDark3!.rodata:0x801738d4",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoKSingDark3"
+    },
+    {
+      "symbol": "bgmFileChaoKSingHero1!.rodata:0x801738ec",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoKSingHero1"
+    },
+    {
+      "symbol": "bgmFileChaoKSingHero2!.rodata:0x80173904",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoKSingHero2"
+    },
+    {
+      "symbol": "bgmFileChaoKSingHero3!.rodata:0x8017391c",
+      "format": "asset:u8:22",
+      "name": "ASSET_bgmFileChaoKSingHero3"
+    },
+    {
+      "symbol": "bgmFileChaoLM!.rodata:0x80173934",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoLM"
+    },
+    {
+      "symbol": "bgmFileChaoNewGarden!.rodata:0x80173944",
+      "format": "asset:u8:20",
+      "name": "ASSET_bgmFileChaoNewGarden"
+    },
+    {
+      "symbol": "bgmFileChaoRA!.rodata:0x80173958",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoRA"
+    },
+    {
+      "symbol": "bgmFileChaoRB!.rodata:0x80173968",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoRB"
+    },
+    {
+      "symbol": "bgmFileChaoRC!.rodata:0x80173978",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoRC"
+    },
+    {
+      "symbol": "bgmFileChaoRD!.rodata:0x80173988",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoRD"
+    },
+    {
+      "symbol": "bgmFileChaoRE!.rodata:0x80173998",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoRE"
+    },
+    {
+      "symbol": "bgmFileChaoRGateOpen!.rodata:0x801739a8",
+      "format": "asset:u8:21",
+      "name": "ASSET_bgmFileChaoRGateOpen"
+    },
+    {
+      "symbol": "bgmFileChaoRH!.rodata:0x801739c0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoRH"
+    },
+    {
+      "symbol": "bgmFileChaoRItemGet!.rodata:0x801739d0",
+      "format": "asset:u8:20",
+      "name": "ASSET_bgmFileChaoRItemGet"
+    },
+    {
+      "symbol": "bgmFileChaoRJ!.rodata:0x801739e4",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileChaoRJ"
+    },
+    {
+      "symbol": "bgmFileContinue!.rodata:0x801739f4",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileContinue"
+    },
+    {
+      "symbol": "bgmFileDChambr!.rodata:0x80173b00",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileDChambr"
+    },
+    {
+      "symbol": "bgmFileDLagoon!.rodata:0x80173b10",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileDLagoon"
+    },
+    {
+      "symbol": "bgmFileE000Sng!.rodata:0x80173b20",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE000Sng"
+    },
+    {
+      "symbol": "bgmFileE006Sng!.rodata:0x80173b30",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE006Sng"
+    },
+    {
+      "symbol": "bgmFileE019Sng!.rodata:0x80173b40",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE019Sng"
+    },
+    {
+      "symbol": "bgmFileE021Sng!.rodata:0x80173b50",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE021Sng"
+    },
+    {
+      "symbol": "bgmFileE027Sng!.rodata:0x80173b60",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE027Sng"
+    },
+    {
+      "symbol": "bgmFileE028Sng!.rodata:0x80173b70",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE028Sng"
+    },
+    {
+      "symbol": "bgmFileE101Sng!.rodata:0x80173b80",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE101Sng"
+    },
+    {
+      "symbol": "bgmFileE106Sng!.rodata:0x80173b90",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE106Sng"
+    },
+    {
+      "symbol": "bgmFileE111Sng!.rodata:0x80173ba0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE111Sng"
+    },
+    {
+      "symbol": "bgmFileE112Sng!.rodata:0x80173bb0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE112Sng"
+    },
+    {
+      "symbol": "bgmFileE119Sng!.rodata:0x80173bc0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE119Sng"
+    },
+    {
+      "symbol": "bgmFileE127Sng!.rodata:0x80173bd0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE127Sng"
+    },
+    {
+      "symbol": "bgmFileE130Sng!.rodata:0x80173be0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE130Sng"
+    },
+    {
+      "symbol": "bgmFileE205Sng!.rodata:0x80173bf0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE205Sng"
+    },
+    {
+      "symbol": "bgmFileE207Sng!.rodata:0x80173c00",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE207Sng"
+    },
+    {
+      "symbol": "bgmFileE208Sng!.rodata:0x80173c10",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE208Sng"
+    },
+    {
+      "symbol": "bgmFileE210Sn1!.rodata:0x80173c20",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE210Sn1"
+    },
+    {
+      "symbol": "bgmFileE210Sn2!.rodata:0x80173c30",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE210Sn2"
+    },
+    {
+      "symbol": "bgmFileE350Sng!.rodata:0x80173c40",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileE350Sng"
+    },
+    {
+      "symbol": "bgmFileEEngine!.rodata:0x80173c50",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileEEngine"
+    },
+    {
+      "symbol": "bgmFileEQuart!.rodata:0x80173c60",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileEQuart"
+    },
+    {
+      "symbol": "bgmFileFChase!.rodata:0x80173c6c",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileFChase"
+    },
+    {
+      "symbol": "bgmFileFRush!.rodata:0x80173c78",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileFRush"
+    },
+    {
+      "symbol": "bgmFileGFores!.rodata:0x80173c84",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileGFores"
+    },
+    {
+      "symbol": "bgmFileGHill!.rodata:0x80173c90",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileGHill"
+    },
+    {
+      "symbol": "bgmFileHBase!.rodata:0x80173c9c",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileHBase"
+    },
+    {
+      "symbol": "bgmFileIGate!.rodata:0x80173cc8",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileIGate"
+    },
+    {
+      "symbol": "bgmFileInvncibl!.rodata:0x80173ca8",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileInvncibl"
+    },
+    {
+      "symbol": "bgmFileItemGet!.rodata:0x80173cb8",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileItemGet"
+    },
+    {
+      "symbol": "bgmFileKart!.rodata:0x80173cd4",
+      "format": "asset:u8:9",
+      "name": "ASSET_bgmFileKart"
+    },
+    {
+      "symbol": "bgmFileLColony!.rodata:0x80173ce0",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileLColony"
+    },
+    {
+      "symbol": "bgmFileMHarb1!.rodata:0x80173cf0",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileMHarb1"
+    },
+    {
+      "symbol": "bgmFileMHarb2!.rodata:0x80173cfc",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileMHarb2"
+    },
+    {
+      "symbol": "bgmFileMHerd!.rodata:0x80173d08",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileMHerd"
+    },
+    {
+      "symbol": "bgmFileMSpace!.rodata:0x80173d14",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileMSpace"
+    },
+    {
+      "symbol": "bgmFileMStreet!.rodata:0x80173d20",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileMStreet"
+    },
+    {
+      "symbol": "bgmFileOneUp!.rodata:0x80173d30",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileOneUp"
+    },
+    {
+      "symbol": "bgmFilePCave!.rodata:0x80173d3c",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFilePCave"
+    },
+    {
+      "symbol": "bgmFilePHill!.rodata:0x80173d48",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFilePHill"
+    },
+    {
+      "symbol": "bgmFilePLane!.rodata:0x80173d54",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFilePLane"
+    },
+    {
+      "symbol": "bgmFileRHwy!.rodata:0x80173d70",
+      "format": "asset:u8:10",
+      "name": "ASSET_bgmFileRHwy"
+    },
+    {
+      "symbol": "bgmFileRndclear!.rodata:0x80173d60",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileRndclear"
+    },
+    {
+      "symbol": "bgmFileSHall!.rodata:0x80173d88",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileSHall"
+    },
+    {
+      "symbol": "bgmFileSOcean!.rodata:0x80173d94",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileSOcean"
+    },
+    {
+      "symbol": "bgmFileSRail!.rodata:0x80173da0",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileSRail"
+    },
+    {
+      "symbol": "bgmFileSpeedup!.rodata:0x80173d7c",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileSpeedup"
+    },
+    {
+      "symbol": "bgmFileT1Shado!.rodata:0x80173dac",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT1Shado"
+    },
+    {
+      "symbol": "bgmFileT1Sonic!.rodata:0x80173dbc",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT1Sonic"
+    },
+    {
+      "symbol": "bgmFileT2Miles!.rodata:0x80173dcc",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT2Miles"
+    },
+    {
+      "symbol": "bgmFileT2Rouge!.rodata:0x80173ddc",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT2Rouge"
+    },
+    {
+      "symbol": "bgmFileT3Eggma!.rodata:0x80173dec",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT3Eggma"
+    },
+    {
+      "symbol": "bgmFileT3Knuck!.rodata:0x80173dfc",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT3Knuck"
+    },
+    {
+      "symbol": "bgmFileT3Miles!.rodata:0x80173e0c",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT3Miles"
+    },
+    {
+      "symbol": "bgmFileT3Shado!.rodata:0x80173e1c",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT3Shado"
+    },
+    {
+      "symbol": "bgmFileT4Knuck!.rodata:0x80173e2c",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT4Knuck"
+    },
+    {
+      "symbol": "bgmFileT4Rouge!.rodata:0x80173e3c",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT4Rouge"
+    },
+    {
+      "symbol": "bgmFileT4Sonic!.rodata:0x80173e4c",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT4Sonic"
+    },
+    {
+      "symbol": "bgmFileT9Amy!.rodata:0x80173e5c",
+      "format": "asset:u8:11",
+      "name": "ASSET_bgmFileT9Amy"
+    },
+    {
+      "symbol": "bgmFileT9Eggma!.rodata:0x80173e68",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT9Eggma"
+    },
+    {
+      "symbol": "bgmFileT9Knuck!.rodata:0x80173e78",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT9Knuck"
+    },
+    {
+      "symbol": "bgmFileT9Miles!.rodata:0x80173e88",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT9Miles"
+    },
+    {
+      "symbol": "bgmFileT9Rouge!.rodata:0x80173e98",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT9Rouge"
+    },
+    {
+      "symbol": "bgmFileT9Shado!.rodata:0x80173ea8",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT9Shado"
+    },
+    {
+      "symbol": "bgmFileT9Sonic!.rodata:0x80173eb8",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileT9Sonic"
+    },
+    {
+      "symbol": "bgmFileTimer!.rodata:0x80173ec8",
+      "format": "asset:u8:10",
+      "name": "ASSET_bgmFileTimer"
+    },
+    {
+      "symbol": "bgmFileTitle!.rodata:0x80173ed4",
+      "format": "asset:u8:10",
+      "name": "ASSET_bgmFileTitle"
+    },
+    {
+      "symbol": "bgmFileWBed!.rodata:0x80173ee0",
+      "format": "asset:u8:10",
+      "name": "ASSET_bgmFileWBed"
+    },
+    {
+      "symbol": "bgmFileWCanyon!.rodata:0x80173eec",
+      "format": "asset:u8:13",
+      "name": "ASSET_bgmFileWCanyon"
+    },
+    {
+      "symbol": "bgmFileWJungl!.rodata:0x80173efc",
+      "format": "asset:u8:12",
+      "name": "ASSET_bgmFileWJungl"
+    }
+  ]
+}

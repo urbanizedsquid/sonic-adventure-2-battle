@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "shared_wall_paint_models_points_1!.data:0x31dac",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_shared_wall_paint_models_points_1"
+    },
+    {
+      "symbol": "shared_wall_paint_models_unsigned_words_1!.data:0x31efc",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_shared_wall_paint_models_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_wall_paint_models_texture_coords_1!.data:0x31f6c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_shared_wall_paint_models_texture_coords_1"
+    },
+    {
+      "symbol": "shared_wall_paint_models_ginja_materials_1!.data:0x32024",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_wall_paint_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_wall_paint_models_bytes_1!.data:0x32080",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_wall_paint_models_bytes_1"
+    },
+    {
+      "symbol": "shared_wall_paint_models_ginja_materials_2!.data:0x320f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_wall_paint_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_wall_paint_models_bytes_2!.data:0x32140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_wall_paint_models_bytes_2"
+    },
+    {
+      "symbol": "shared_wall_paint_models_points_2!.data:0x321ec",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_shared_wall_paint_models_points_2"
+    },
+    {
+      "symbol": "shared_wall_paint_models_unsigned_words_2!.data:0x3233c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_shared_wall_paint_models_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_wall_paint_models_texture_coords_2!.data:0x323ac",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_shared_wall_paint_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_wall_paint_models_ginja_materials_3!.data:0x32464",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_wall_paint_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_wall_paint_models_bytes_3!.data:0x324c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_wall_paint_models_bytes_3"
+    },
+    {
+      "symbol": "shared_wall_paint_models_ginja_materials_4!.data:0x32530",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_wall_paint_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_wall_paint_models_bytes_4!.data:0x32580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_wall_paint_models_bytes_4"
+    },
+    {
+      "symbol": "shared_wall_paint_models_points_3!.data:0x3262c",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_shared_wall_paint_models_points_3"
+    },
+    {
+      "symbol": "shared_wall_paint_models_unsigned_words_3!.data:0x3277c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_shared_wall_paint_models_unsigned_words_3"
+    },
+    {
+      "symbol": "shared_wall_paint_models_texture_coords_3!.data:0x327ec",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_shared_wall_paint_models_texture_coords_3"
+    },
+    {
+      "symbol": "shared_wall_paint_models_ginja_materials_5!.data:0x328a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_wall_paint_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_wall_paint_models_bytes_5!.data:0x32900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_wall_paint_models_bytes_5"
+    },
+    {
+      "symbol": "shared_wall_paint_models_ginja_materials_6!.data:0x32970",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_wall_paint_models_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_wall_paint_models_bytes_6!.data:0x329c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_wall_paint_models_bytes_6"
+    }
+  ]
+}

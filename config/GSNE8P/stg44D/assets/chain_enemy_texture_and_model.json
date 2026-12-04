@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_chain_enemy_texture_and_model_vertices!.data:0xb9b4c",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_mad_space_chain_enemy_texture_and_model_vertices"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_texture_and_model_polygons!.data:0xb97dc",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_mad_space_chain_enemy_texture_and_model_polygons"
+    }
+  ]
+}

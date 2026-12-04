@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_scene_04_model_polygons!.data:0x79e1c",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_cannons_core_eggman_scene_04_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_eggman_scene_15_vertices!.data:0x79e4c",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_cannons_core_eggman_scene_15_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_scene_02_model_polygons!.data:0x7976c",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_eggman_scene_02_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_eggman_scene_03_model_polygons!.data:0x79ac4",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_cannons_core_eggman_scene_03_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_eggman_scene_13_vertices!.data:0x798c8",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_eggman_scene_13_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_scene_14_vertices!.data:0x79c20",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_cannons_core_eggman_scene_14_vertices"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_snow_particle_color!.data:0x535f8",
+      "format": "asset:u32",
+      "name": "ASSET_security_hall_snow_particle_color"
+    },
+    {
+      "symbol": "security_hall_player_snow_velocity_scale!.data:0x53650",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_53650"
+    },
+    {
+      "symbol": "security_hall_player_snow_spawn_distance!.data:0x5364c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_5364C"
+    },
+    {
+      "symbol": "security_hall_player_snow_particle_size!.data:0x53654",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_53654"
+    }
+  ]
+}

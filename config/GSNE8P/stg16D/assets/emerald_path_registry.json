@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_emerald_path_registry_lights!.data:0x8d02c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_wild_canyon_emerald_path_registry_lights"
+    },
+    {
+      "symbol": "wild_canyon_emerald_path_registry_materials!.data:0x8cf24",
+      "format": "asset:NJS_MATERIAL",
+      "name": "ASSET_wild_canyon_emerald_path_registry_materials"
+    },
+    {
+      "symbol": "wild_canyon_emerald_path_registry_object_model_meshes_indices!.data:0x8cf38",
+      "format": "asset:Sint16:5",
+      "name": "ASSET_wild_canyon_emerald_path_registry_object_model_meshes_indices"
+    },
+    {
+      "symbol": "wild_canyon_emerald_path_registry_points!.data:0x8cf5c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_emerald_path_registry_points"
+    },
+    {
+      "symbol": "wild_canyon_emerald_path_registry_vectors!.data:0x8cf8c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_wild_canyon_emerald_path_registry_vectors"
+    }
+  ]
+}

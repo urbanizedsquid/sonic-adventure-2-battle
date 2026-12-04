@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_ring_seed_gravity!.data:0xd3d58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_D3D58"
+    },
+    {
+      "symbol": "dry_lagoon_ring_seed_bounce!.data:0xd3d54",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_D3D54"
+    },
+    {
+      "symbol": "dry_lagoon_ring_seed_drag!.data:0xd3d50",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_D3D50"
+    },
+    {
+      "symbol": "dry_lagoon_ring_seed_color!.data:0xd3d48",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_dry_lagoon_ring_seed_color"
+    }
+  ]
+}

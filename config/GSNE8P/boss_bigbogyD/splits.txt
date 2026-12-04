@@ -1,0 +1,839 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+boss_bigbogyD/assets/shouko_textures_and_chunk_models.c:
+	.data start:0x000AC498 end:0x000AF738 align:8
+
+
+
+
+
+
+
+
+
+boss_bigbogyD/assets/movable_switch_models.c:
+	.data start:0x00076F40 end:0x00079DA8 align:32
+
+
+boss_bigbogyD/assets/omochao_models.c:
+	.data start:0x0006A6A0 end:0x0006F330 align:32
+
+boss_bigbogyD/assets/ginja_geometry.c:
+	.data start:0x0006F560 end:0x00071958 align:32
+
+boss_bigbogyD/assets/ginja_scene_assets.c:
+	.data start:0x0007CDE0 end:0x0007F4F4 align:32
+
+
+boss_bigbogyD/assets/chunk_scene_assets.c:
+	.data       start:0x000256C0 end:0x00029900 align:8
+
+# Ninja model, motion, and resource definitions.
+
+
+
+boss_bigbogyD/assets/sdk_scene_assets.c:
+	.data start:0x0004B390 end:0x00050BA8 align:8
+
+boss_bigbogyD/assets/scenery.c:
+	.data       start:0x00029BE0 end:0x0003BDBC align:32
+
+
+
+
+
+boss/bigbogy/set_object_catalog.c:
+	.data       start:0x0003DD78 end:0x0003E094 align:8
+
+boss/bigbogy/particle_texture_list.c:
+	.data       start:0x000422E0 end:0x000424D8 align:8
+
+
+boss/bigbogy/phase_particle_settings.c:
+	.data       start:0x0007F4F8 end:0x0007F680 align:8
+
+STAGE/boss_bigbogy/ghost_enemy.c:
+	.data       start:0x000B2420 end:0x000BA458 align:8
+	.text       start:0x000510CC end:0x00053D7C
+	.rodata     start:0x00001EF8 end:0x00001FAC
+	.bss start:0x00002C50 end:0x00002C54 align:8
+
+boss/bigbogy/tsuchi_yama_texture.c:
+	.data       start:0x00043170 end:0x00043208 align:8
+
+boss/bigbogy/activation_trail_texture.c:
+	.data       start:0x00043208 end:0x00043268 align:8
+
+boss/bigbogy/crash_effect_settings.c:
+	.data       start:0x00042278 end:0x000422E0 align:8
+
+
+
+boss/bigbogy/gauge_texture_list.c:
+	.data       start:0x00029900 end:0x00029A88 align:8
+
+
+boss/bigbogy/snow_particle_settings.c:
+	.data       start:0x00042EA8 end:0x00043000 align:8
+
+
+boss/bigbogy/randomized_splash_particles.c:
+	.data       start:0x00043000 end:0x00043138 align:8
+
+
+
+
+boss/bigbogy/arena_texture_registries.c:
+	.data       start:0x0003C658 end:0x0003DD75
+
+boss/bigbogy/ring_particle_texture_bindings.c:
+	.data       start:0x00042BD8 end:0x00042E48 align:8
+
+
+boss/bigbogy/laser_and_light_settings.c:
+	.data       start:0x00084E48 end:0x00084F28 align:8
+
+boss/bigbogy/fragment_collapse_resources.c:
+	.data       start:0x00071958 end:0x00071A00 align:8
+
+
+
+
+boss/bigbogy/spark_particle_settings.c:
+	.data       start:0x00042728 end:0x00042A68 align:8
+
+
+
+STAGE/boss_bigbogy/kyoko_enemy.c:
+	.data start:0x000BA458 end:0x000BDEC4 align:8
+	.text       start:0x00053D7C end:0x000561DC
+	.rodata     start:0x00001FB0 end:0x00002070
+	.bss start:0x00002C58 end:0x00002C5C align:8
+
+boss/bigbogy/chao_pipe_settings.c:
+	.data       start:0x00047750 end:0x00047794 align:8
+
+
+
+boss_bigbogyD/object_messenger_resources.c:
+	.data       start:0x0006F508 end:0x0006F548 align:8
+
+STAGE/boss_bigbogy/launcher_with_collision_presets.c:
+	.text       start:0x00033CCC end:0x00035930
+	.rodata     start:0x00001510 end:0x000015A8
+	.data       start:0x00076E50 end:0x00076F38 align:8
+
+
+boss_bigbogyD/assets/mobile_land_strip_model.c:
+	.data       start:0x00044BB0 end:0x000458E8 align:8
+
+
+
+
+
+
+
+STAGE/boss_bigbogy/kumi_enemy.c:
+	.data start:0x00086E90 end:0x0008F29C align:8
+	.text       start:0x00044C8C end:0x000471D4
+	.rodata     start:0x00001B70 end:0x00001C0C
+	.bss start:0x00002BE8 end:0x00002BFC align:8
+
+STAGE/boss_bigbogy/ai_enemy.c:
+	.data       start:0x000962D8 end:0x000A5EC0 align:8
+	.text       start:0x000492B0 end:0x0004BD5C
+	.rodata     start:0x00001CE0 end:0x00001DB8
+	.bss start:0x00002C08 end:0x00002C40 align:8
+
+
+STAGE/boss_bigbogy/spring_player_platform.c:
+	.text       start:0x0003CAF0 end:0x0003E038
+	.rodata     start:0x000017D8 end:0x00001838
+	.data       start:0x000822C0 end:0x0008236C align:8
+	.bss start:0x00000BA0 end:0x00000BA4 align:8
+
+
+
+
+
+
+
+boss/bigbogy/boss_controller.c:
+	.text       start:0x00000000 end:0x00008154
+	.rodata     start:0x00000000 end:0x00000684
+	.data       start:0x00000000 end:0x000256C0 align:8
+	.bss start:0x00000000 end:0x0000007C align:8
+
+boss/bigbogy/shadow_followup.c:
+	.text       start:0x00008154 end:0x0000970C
+	.rodata     start:0x00000688 end:0x000006B0
+	.data start:0x00029A88 end:0x00029B10 align:8
+
+boss/bigbogy/arena_projectile.c:
+	.text       start:0x0000970C end:0x0000B628
+	.rodata     start:0x000006B0 end:0x000007F8
+
+boss/bigbogy/arena_geometry.c:
+	.text       start:0x0000B628 end:0x0000BEA4
+	.rodata     start:0x000007F8 end:0x0000087C
+	.data       start:0x00029B10 end:0x00029BA0 align:8
+
+boss/bigbogy/target_effects.c:
+	.text       start:0x0000BEA4 end:0x0000C37C
+	.rodata     start:0x00000880 end:0x000008B4
+
+boss/bigbogy/arena_wave.c:
+	.text       start:0x0000C37C end:0x0000CEBC
+	.rodata     start:0x000008B8 end:0x000008E8
+	.data       start:0x00029BA0 end:0x00029BAC align:8
+	.bss start:0x00000080 end:0x00000084 align:8
+
+
+boss/bigbogy/pursuit.c:
+	.text       start:0x0000CEBC end:0x0000DBF0
+	.rodata     start:0x000008E8 end:0x00000948
+	.data start:0x00029BB0 end:0x00029BE0 align:8
+	.bss        start:0x00000088 end:0x00000090 align:8
+
+boss/bigbogy/moving_object.c:
+	.text       start:0x0000DBF0 end:0x0000EBF0
+	.rodata     start:0x00000948 end:0x000009A8
+	.data       start:0x0003BDC0 end:0x0003C654 align:8
+
+boss/bigbogy/stage_entry.c:
+	.text       start:0x0000EBF0 end:0x0000EC1C
+	.data start:0x0003E118 end:0x0003E130 align:8
+
+boss/bigbogy/stage_main.c:
+	.text       start:0x0000EC1C end:0x0000F144
+	.rodata     start:0x000009A8 end:0x00000A80
+	.bss start:0x00000090 end:0x00000094 align:8
+	.data start:0x0003E130 end:0x0003E19D align:8
+
+
+
+
+
+
+boss/bigbogy/o_sandglass.c:
+	.text       start:0x0000F144 end:0x00010F74
+	.rodata     start:0x00000A80 end:0x00000AF8
+	.bss        start:0x00000098 end:0x000000A0 align:8
+	.data       start:0x0003E1A0 end:0x00041940 align:8
+
+boss/bigbogy/boss_progress.c:
+	.text       start:0x00010F74 end:0x000110EC
+	.rodata     start:0x00000AF8 end:0x00000B08
+	.data       start:0x00041940 end:0x00041E3C align:8
+
+
+
+STAGE/boss_bigbogy/contact_shadow_query.c:
+	.text       start:0x000110EC end:0x000112C4
+	.text       start:0x000112C4 end:0x00015090
+	.rodata     start:0x00000B08 end:0x00000BFC
+
+
+
+STAGE/boss_bigbogy/region_query_with_registry.c:
+	.text       start:0x00015090 end:0x000151BC
+	.rodata     start:0x00000C00 end:0x00000C0C
+	.bss start:0x000004A8 end:0x000004AC align:8
+
+boss/bigbogy/blended_radius_draw.c:
+	.text       start:0x000151BC end:0x00015284
+	.rodata     start:0x00000C10 end:0x00000C18
+
+common/ef_crash3d_core.c:
+	.text       start:0x00015284 end:0x00016A58
+	.rodata     start:0x00000C18 end:0x00000C7C
+
+common/falling_particle.c:
+	.text       start:0x00016A58 end:0x00016CB4
+	.rodata     start:0x00000C80 end:0x00000CA8
+
+STAGE/boss_bigbogy/flash_effect_with_burst_hook.c:
+	.text       start:0x00016CB4 end:0x00017228
+	.rodata     start:0x00000CA8 end:0x00000CE0
+	.data start:0x000424D8 end:0x000424E4 align:8
+
+common/item_icons.c:
+	.text       start:0x00017228 end:0x00017C9C
+	.rodata     start:0x00000CE0 end:0x00000D28
+
+common/spark_particle.c:
+	.text       start:0x00017C9C end:0x00017FA8
+	.rodata     start:0x00000D28 end:0x00000D50
+
+common/lens_flare.c:
+	.text       start:0x00017FA8 end:0x00018838
+	.rodata     start:0x00000D50 end:0x00000D94
+
+STAGE/boss_bigbogy/ring_seed_effect.c:
+	.text       start:0x00018838 end:0x00018EE0
+	.rodata     start:0x00000D98 end:0x00000DB4
+	.bss start:0x000004C0 end:0x000004C8 align:8
+
+
+
+STAGE/boss_bigbogy/flutter_particle.c:
+	.text       start:0x00018EE0 end:0x00019798
+	.rodata     start:0x00000DB8 end:0x00000E00
+	.data       start:0x00042A68 end:0x00042B18 align:8
+
+
+
+
+STAGE/boss_bigbogy/static_collision_tasks.c:
+	.text       start:0x00019798 end:0x00019A8C
+	.rodata     start:0x00000E00 end:0x00000E08
+	.data       start:0x00042B18 end:0x00042BD8
+
+common/sine_particle.c:
+	.text       start:0x00019A8C end:0x0001A0F4
+	.rodata     start:0x00000E08 end:0x00000E3C
+
+common/drift_particle.c:
+	.text       start:0x0001A0F4 end:0x0001A8C4
+	.rodata     start:0x00000E40 end:0x00000E7C
+
+STAGE/boss_bigbogy/collision_marker.c:
+	.text       start:0x0001A8C4 end:0x0001AA34
+	.data       start:0x00042E48 end:0x00042EA8
+
+common/snow_particle.c:
+	.text       start:0x0001AA34 end:0x0001B44C
+	.rodata     start:0x00000E80 end:0x00000EC0
+
+common/randomized_particle.c:
+	.text       start:0x0001B44C end:0x0001B870
+	.rodata     start:0x00000EC0 end:0x00000EEC
+
+# request83: four-callback lifecycle plus exact typed texture/runtime globals.
+# The 28-byte descriptor prefix and following floats share one data contribution.
+# RO/BSS tail alignment is implicit; no padding objects. W5 golem-trio evidence.
+boss_bigbogyD/assets/object_fog_state.c:
+	.bss start:0x000004B0 end:0x000004B4 align:8
+
+boss_bigbogyD/six_point_particle.c:
+	.text       start:0x0001B870 end:0x0001C078
+	.rodata     start:0x00000EF0 end:0x00000F14 align:8
+	.data       start:0x00043138 end:0x00043170
+	.bss        start:0x000004C8 end:0x000004D4 align:8
+
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001C078 end:0x0001C234
+	.rodata     start:0x00000F18 end:0x00000F40
+
+common/drifting_particle.c:
+	.text       start:0x0001C234 end:0x0001C5E4
+	.rodata     start:0x00000F40 end:0x00000F70
+
+STAGE/boss_bigbogy/stage_message_files.c:
+	.text       start:0x0001C5E4 end:0x0001C788
+	.data start:0x00043268 end:0x00043275 align:8
+
+
+
+boss_bigbogyD/assets/fragment_task_state.c:
+	.bss start:0x000004B8 end:0x000004C0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+boss_bigbogyD/triple_spring.c:
+	.text       start:0x0001C788 end:0x0001CC24
+	.rodata     start:0x00000F70 end:0x00000F8C
+
+STAGE/boss_bigbogy/dash_pad_cached_model.c:
+	.text       start:0x0001CC24 end:0x0001D0AC
+	.rodata     start:0x00000F90 end:0x00000FAC
+	.data       start:0x00044B70 end:0x00044BB0 align:8
+	.bss start:0x000004D8 end:0x000004DC align:8
+
+boss/common/mobile_land_repeat.c:
+	.text       start:0x0001D0AC end:0x0001D148
+	.text       start:0x0001D148 end:0x0001D5CC
+	.rodata     start:0x00000FB0 end:0x00000FCC
+
+
+
+STAGE/boss_bigbogy/bunchin.c:
+	.text       start:0x0001D5CC end:0x0001D7C8
+	.text       start:0x0001D7C8 end:0x0001EC24
+	.rodata     start:0x00000FD0 end:0x00001014
+	.data       start:0x00046BD8 end:0x00046C98 align:8
+	.bss start:0x000004E0 end:0x000004E4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001EC24 end:0x0001EFD8
+	.rodata     start:0x00001018 end:0x00001038
+
+boss/bigbogy/iron_container.c:
+	.text       start:0x0001EFD8 end:0x0001FBF0
+	.rodata     start:0x00001038 end:0x00001080
+	.bss start:0x000004E8 end:0x000004EC align:8
+
+common/capture_registry_storage.c:
+	.bss start:0x000000A0 end:0x000004A8 align:8
+
+STAGE/boss_bigbogy/wood_container.c:
+	.text       start:0x0001FBF0 end:0x00020A34
+	.rodata     start:0x00001080 end:0x000010D4
+	.bss start:0x000004F0 end:0x000004F4 align:8
+
+boss_bigbogyD/assets/omochao_actor_state.c:
+	.bss start:0x00000B68 end:0x00000B78 align:8
+
+
+common/ring_placement.c:
+	.text       start:0x00020A34 end:0x00021384
+	.rodata     start:0x000010D8 end:0x000010EC
+
+
+STAGE/boss_bigbogy/placement_target_collision_queue.c:
+	.text       start:0x00021384 end:0x00021DA8
+	.rodata     start:0x000010F0 end:0x00001110
+	.data       start:0x0004A4E0 end:0x0004A528 align:8
+	.bss start:0x000004F8 end:0x00000B40 align:8
+
+
+
+boss/bigbogy/particle_texture_registry.c:
+	.text       start:0x00021DA8 end:0x0002277C
+	.rodata     start:0x00001110 end:0x00001140
+	.data       start:0x0004A528 end:0x0004A5A4
+
+
+STAGE/boss_bigbogy/emerald.c:
+	.text       start:0x0002277C end:0x0002558C
+	.rodata     start:0x00001140 end:0x00001198
+	.bss start:0x00000B40 end:0x00000B44 align:8
+	.data       start:0x0004B070 end:0x0004B390 align:8
+
+
+
+STAGE/boss_bigbogy/goal_ring_sorted_display.c:
+	.text       start:0x0002558C end:0x000268A8
+	.rodata     start:0x00001198 end:0x000011F0
+	.bss start:0x00000B48 end:0x00000B4C align:8
+	.data       start:0x00050BA8 end:0x00050C88 align:8
+
+STAGE/boss_bigbogy/rotating_platform.c:
+	.text       start:0x000268A8 end:0x00027414
+	.rodata     start:0x000011F0 end:0x00001218
+	.data       start:0x000525F0 end:0x000526D4 align:8
+	.bss start:0x00000B50 end:0x00000B54 align:8
+
+STAGE/boss_bigbogy/ground_item_controller.c:
+	.text       start:0x00027414 end:0x000285BC
+	.rodata     start:0x00001218 end:0x00001250
+	.bss start:0x00000B58 end:0x00000B5C align:8
+
+
+
+
+boss/bigbogy/item_monitor_dispatch.c:
+	.text       start:0x000285BC end:0x00029138
+	.data       start:0x000536C0 end:0x00054158 align:8
+	.rodata     start:0x00001250 end:0x00001288
+
+
+STAGE/boss_bigbogy/floating_reward_with_grants.c:
+	.text       start:0x00029264 end:0x00029F34
+	.data       start:0x00054158 end:0x00054AB0
+	.rodata     start:0x00001290 end:0x000012D4
+
+common/floating_reward.c:
+	.text       start:0x00029138 end:0x00029264
+	.rodata     start:0x00001288 end:0x0000128C
+
+
+
+STAGE/boss_bigbogy/upgrade_item.c:
+	.data       start:0x0006A0A0 end:0x0006A6A0
+	.text       start:0x00029F34 end:0x0002C084
+	.rodata     start:0x000012D8 end:0x00001348
+	.bss start:0x00000B60 end:0x00000B68 align:8
+
+STAGE/stg38_cannonscoreknuckles/omochao.c:
+	.text       start:0x0002C7A8 end:0x00030EE8
+	.rodata     start:0x00001348 end:0x0000142C
+	.data       start:0x0006F330 end:0x0006F508
+
+STAGE/boss_bigbogy/fragment_collapse.c:
+	.text       start:0x00030EE8 end:0x000319B4
+	.rodata     start:0x00001430 end:0x00001478
+	.bss start:0x00000B78 end:0x00000B80 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00031A10 end:0x00033CCC
+	.rodata     start:0x00001478 end:0x00001510
+	.data       start:0x00071A00 end:0x00073280
+	.bss        start:0x00000B80 end:0x00000B90
+
+
+common/switch_movable.c:
+	.text       start:0x00035930 end:0x000373D4
+	.rodata     start:0x000015A8 end:0x00001638
+
+common/object_kind_shadow.c:
+	.text       start:0x000375E0 end:0x0003785C
+	.rodata     start:0x00001638 end:0x00001654
+
+boss/common/movable_task_lifecycle.c:
+	.text       start:0x0003785C end:0x00037BA8
+	.data       start:0x00079EC0 end:0x0007A0A0 align:8
+
+
+
+
+
+
+
+STAGE/boss_bigbogy/savepoint.c:
+	.text       start:0x00037BA8 end:0x00038C38
+	.rodata     start:0x00001658 end:0x0000168C
+	.data start:0x0007C0E8 end:0x0007C3FC align:8
+	.bss        start:0x00000B90 end:0x00000B94 align:8
+
+common/opacity_chunk_task/opacity_chunk.c:
+	.text       start:0x00038C38 end:0x00038E68
+	.rodata     start:0x00001690 end:0x00001694
+
+
+boss_bigbogyD/soap_switch.c:
+	.text       start:0x00038E68 end:0x00039054
+
+OBJECT/o_spring.c:
+	.text       start:0x00039054 end:0x0003A178
+	.rodata     start:0x00001698 end:0x000016F4 align:8
+	.bss        start:0x00000B98 end:0x00000B9C align:8
+
+common/phase_particle.c:
+	.text       start:0x0003A178 end:0x0003B4CC
+	.rodata     start:0x000016F8 end:0x00001754
+
+boss/bigbogy/bouncing_switch_dispatch.c:
+	.text       start:0x0003B4CC end:0x0003B544
+	.text       start:0x0003B544 end:0x0003C888
+	.text       start:0x0003C888 end:0x0003CAF0
+	.rodata     start:0x00001758 end:0x000017D8
+	.data start:0x00080628 end:0x00080674 align:8
+
+
+
+
+
+
+
+common/chunk_prop.c:
+	.text       start:0x0003E038 end:0x0003E198
+	.rodata     start:0x00001838 end:0x0000183C
+
+common/streak.c:
+	.text       start:0x0003E198 end:0x0003E74C
+	.rodata     start:0x00001840 end:0x00001868
+
+
+STAGE/boss_bigbogy/enemy_bomb.c:
+	.text       start:0x0003E74C end:0x000401C8
+	.rodata     start:0x00001868 end:0x000018FC
+	.data       start:0x000828D8 end:0x000837B0 align:8
+	.bss start:0x00000BA8 end:0x00000BAC align:8
+
+STAGE/boss_bigbogy/attachment_projectile.c:
+	.text       start:0x000401C8 end:0x00041168
+	.rodata     start:0x00001900 end:0x00001958
+	.bss start:0x00000BB0 end:0x00000BB4 align:8
+
+
+
+
+STAGE/boss_bigbogy/shrinking_sprite_with_texture_task.c:
+	.text       start:0x00041168 end:0x000416D8
+	.rodata     start:0x00001958 end:0x00001998
+	.bss start:0x00000BB8 end:0x00000BBC align:8
+
+
+
+
+
+
+
+STAGE/boss_bigbogy/enemy_laser.c:
+	.text       start:0x00042440 end:0x00042FB0
+	.rodata     start:0x000019E0 end:0x00001A18
+	.bss        start:0x00000BC8 end:0x00000BCC align:8
+
+
+
+STAGE/boss_bigbogy/fade_sprite.c:
+	.bss start:0x00000BD0 end:0x00002BDC align:8
+	.text       start:0x00042FB0 end:0x0004371C
+	.rodata     start:0x00001A18 end:0x00001AAC
+
+STAGE/boss_bigbogy/timed_burst_texture_state.c:
+	.text       start:0x0004371C end:0x00044C8C
+	.rodata     start:0x00001AB0 end:0x00001B6C
+	.data       start:0x00086E50 end:0x00086E8B
+	.bss start:0x00002BE0 end:0x00002BE4 align:8
+
+
+
+
+
+
+
+boss_bigbogyD/assets/shouko_texture_state.c:
+	.bss start:0x00002C48 end:0x00002C4C align:8
+
+
+
+
+
+
+
+
+
+boss/bigbogy/textured_ground_enemy.c:
+	.data start:0x000949E0 end:0x000962D4 align:8
+	.text       start:0x000471D4 end:0x000492B0
+	.rodata     start:0x00001C10 end:0x00001CE0
+	.bss start:0x00002C00 end:0x00002C08 align:8
+
+
+
+
+
+
+STAGE/boss_bigbogy/golem_child.c:
+	.data start:0x000A5EC0 end:0x000AC498 align:8
+	.bss start:0x00002C40 end:0x00002C48 align:8
+	.text       start:0x0004BD5C end:0x0004EA5C
+	.rodata     start:0x00001DB8 end:0x00001E68
+
+
+
+
+
+
+
+
+
+boss/bigbogy/task_work.c:
+	.text       start:0x000561DC end:0x00056378
+
+STAGE/boss_bigbogy/boss_gauge_config.c:
+	.text       start:0x00056378 end:0x00056CDC
+	.rodata     start:0x00002070 end:0x000020D8
+	.data       start:0x000BE030 end:0x000BE060 align:8
+
+boss/bigbogy/camera_position.c:
+	.text       start:0x00056CDC end:0x00056DCC
+	.rodata     start:0x000020D8 end:0x000020E0
+
+
+
+STAGE/boss_bigbogy/boss_title.c:
+	.text       start:0x00056DCC end:0x00058480
+	.rodata     start:0x000020E0 end:0x000021CC
+	.data start:0x000BE060 end:0x000BE06E align:8
+	.bss start:0x00002C60 end:0x00002C68 align:8
+
+boss_bigbogyD/stage_services.c:
+	.text       start:0x0002C084 end:0x0002C7A8
+
+# Parent-owned collision lifecycle.
+STAGE/boss_bigbogy/switch_movable.c:
+	.text        start:0x000373D4 end:0x000375E0
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x000319B4 end:0x00031A10
+
+
+boss_bigbogyD/assets/huditem_icon_task.c:
+	.data       start:0x000424E8 end:0x00042723 align:8
+
+
+
+boss_bigbogyD/assets/sikake_01_02_models.c:
+	.data       start:0x00043280 end:0x00044B70 align:32
+
+boss_bigbogyD/assets/bunchin_models.c:
+	.data       start:0x00045900 end:0x00046BD8 align:32
+
+boss_bigbogyD/assets/sikake_01_15_models.c:
+	.data       start:0x00046C98 end:0x00047750 align:8
+
+boss_bigbogyD/assets/wood_container_texture_list.c:
+	.data       start:0x000484A0 end:0x000493D0 align:32
+
+
+boss_bigbogyD/assets/collectible_models.c:
+	.data       start:0x0004A5A8 end:0x0004B070 align:8
+
+boss_bigbogyD/assets/sikake_01_geometry.c:
+	.data       start:0x00050C88 end:0x000525B0 align:8
+
+
+boss_bigbogyD/assets/upgrade_item_model.c:
+	.data       start:0x00054AB0 end:0x00055D00 align:8
+
+
+boss_bigbogyD/assets/scene_chunk_models.c:
+	.data       start:0x00073280 end:0x00076E50 align:32
+
+boss_bigbogyD/assets/savepoint_models.c:
+	.data       start:0x0007A0A0 end:0x0007C0E8 align:8
+
+boss_bigbogyD/assets/sikake_25_geometry.c:
+	.data       start:0x0007C400 end:0x0007CD48 align:8
+
+boss_bigbogyD/assets/sikake_01_models.c:
+	.data       start:0x0007F680 end:0x00080628 align:8
+
+boss_bigbogyD/assets/ginja_platform_meshes.c:
+	.data       start:0x00080680 end:0x000822C0 align:32
+
+boss_bigbogyD/assets/streak_gctask_name.c:
+	.data       start:0x00082370 end:0x000828D5 align:8
+
+
+boss_bigbogyD/assets/enemy_bomb_enemy_bomb.c:
+	.data       start:0x000837B0 end:0x00084528
+
+
+boss_bigbogyD/assets/bullet_chunk_model.c:
+	.data       start:0x00084958 end:0x00084E48 align:8
+
+
+boss_bigbogyD/assets/timed_burst_models.c:
+	.data       start:0x00084F28 end:0x00086E50 align:8
+
+boss_bigbogyD/assets/king_boom_boo_stage_uv.c:
+	.data       start:0x0008F2A0 end:0x00090C08 align:8
+
+boss_bigbogyD/assets/stage_signed_halfwords_bank.c:
+	.data       start:0x00090C08 end:0x00092A90
+
+
+boss_bigbogyD/assets/dgg0095.c:
+	.data       start:0x00094900 end:0x000949E0 align:8
+
+
+
+
+STAGE/boss_bigbogy/enemy_shouko.c:
+	.data       start:0x000AF738 end:0x000B0010 align:8
+	.text       start:0x0004EA5C end:0x000510CC
+	.rodata     start:0x00001E68 end:0x00001EF8
+
+boss_bigbogyD/assets/chunk_model_pair.c:
+	.data       start:0x000B0010 end:0x000B0D08 align:8
+
+
+
+boss_bigbogyD/assets/boss_gauge_textures.c:
+	.data       start:0x000BDEC8 end:0x000BE030 align:8
+
+boss_bigbogyD/assets/bombfire_model.c:
+	.data start:0x00041E40 end:0x00042274 align:8
+
+
+
+boss_bigbogyD/assets/ground_enemy_uv_models.c:
+	.data       start:0x00092A90 end:0x00094900 align:8
+
+boss_bigbogyD/assets/ghost_child_models.c:
+	.data start:0x000B0D08 end:0x000B2420 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+boss_bigbogyD/assets/proximity_reward_base_models.c:
+	.data       start:0x000526E0 end:0x000536BD align:32
+
+
+
+boss_bigbogyD/assets/shockwave_material_and_polygon_commands.c:
+	.data       start:0x00055D00 end:0x0006A0A0 align:8
+
+
+
+
+
+
+
+
+
+STAGE/boss_bigbogy/enemy_bullet.c:
+	.data       start:0x00084528 end:0x00084954 align:8
+	.bss start:0x00000BC0 end:0x00000BC4 align:8
+	.text       start:0x000416D8 end:0x00042440
+	.rodata     start:0x00001998 end:0x000019DC
+
+
+boss_bigbogyD/assets/movable_switch_settings_and_collision.c:
+	.data start:0x00079DA8 end:0x00079EC0 align:8
+
+boss_bigbogyD/assets/arena_light_settings.c:
+	.data start:0x0003E098 end:0x0003E118 align:8
+
+
+
+
+
+
+boss_bigbogyD/assets/wood_container_fragment_and_render_data.c:
+	.data       start:0x000493D0 end:0x0004A4E0 align:8
+
+boss_bigbogyD/assets/opacity_texture_and_collision_settings.c:
+	.data start:0x0007CD48 end:0x0007CDE0 align:8
+
+
+boss_bigbogyD/assets/sikake_texture_and_render_settings.c:
+	.data start:0x000525B0 end:0x000525F0 align:8
+
+
+boss_bigbogyD/assets/iron_container_models.c:
+	.data start:0x000477A0 end:0x000483E0 align:32
+
+boss_bigbogyD/assets/iron_container_collision_shapes.c:
+	.data start:0x000483E0 end:0x00048488 align:8

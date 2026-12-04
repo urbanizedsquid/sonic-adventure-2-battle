@@ -1,0 +1,2788 @@
+#include "assets/stg47D/textured_chunk_models_vertex_streams.inc"
+
+#include "OBJECT/chunk_geometry.h"
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[13];
+    Uint32 end;
+} CnkDiffuseStream13;
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[94];
+    Uint32 end;
+} CnkNormalStream94;
+
+size_assert(CnkDiffuseStream13, 220);
+size_assert(CnkNormalStream94, 2268);
+size_assert(NJS_TEXNAME, 12);
+size_assert(NJS_TEXLIST, 8);
+
+char short_pyramid_2p_textured_chunk_models_dz_hb_ahata128_name[15] __attribute__((aligned(4))) = "dz_hb_ahata128";
+
+NJS_TEXNAME short_pyramid_2p_textured_chunk_models_texture_names[1] = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_texture_names.inc"
+    { short_pyramid_2p_textured_chunk_models_texture_names_fields_0(short_pyramid_2p_textured_chunk_models_dz_hb_ahata128_name) },
+};
+
+NJS_TEXLIST short_pyramid_2p_textured_chunk_models_texture_list = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_texture_list.inc"
+    short_pyramid_2p_textured_chunk_models_texture_list_fields_0(short_pyramid_2p_textured_chunk_models_texture_names)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_01_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_01_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_01_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_01_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_01 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_01.inc"
+    short_pyramid_2p_textured_chunk_models_model_01_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_01_vertices, short_pyramid_2p_textured_chunk_models_model_01_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_02_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_02_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_02_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_02_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_02 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_02.inc"
+    short_pyramid_2p_textured_chunk_models_model_02_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_02_vertices, short_pyramid_2p_textured_chunk_models_model_02_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_03_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_03_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_03_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_03_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_03 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_03.inc"
+    short_pyramid_2p_textured_chunk_models_model_03_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_03_vertices, short_pyramid_2p_textured_chunk_models_model_03_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_04_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_04_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_04_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_04_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_04 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_04.inc"
+    short_pyramid_2p_textured_chunk_models_model_04_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_04_vertices, short_pyramid_2p_textured_chunk_models_model_04_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_05_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_05_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_05_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_05_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_05 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_05.inc"
+    short_pyramid_2p_textured_chunk_models_model_05_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_05_vertices, short_pyramid_2p_textured_chunk_models_model_05_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_06_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_06_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_06_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_06_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_06 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_06.inc"
+    short_pyramid_2p_textured_chunk_models_model_06_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_06_vertices, short_pyramid_2p_textured_chunk_models_model_06_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_07_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_07_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_07_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_07_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_07 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_07.inc"
+    short_pyramid_2p_textured_chunk_models_model_07_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_07_vertices, short_pyramid_2p_textured_chunk_models_model_07_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_08_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_08_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_08_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_08_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_08 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_08.inc"
+    short_pyramid_2p_textured_chunk_models_model_08_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_08_vertices, short_pyramid_2p_textured_chunk_models_model_08_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_09_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_09_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_09_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_09_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_09 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_09.inc"
+    short_pyramid_2p_textured_chunk_models_model_09_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_09_vertices, short_pyramid_2p_textured_chunk_models_model_09_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_10_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_10_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_10_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_10_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_10 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_10.inc"
+    short_pyramid_2p_textured_chunk_models_model_10_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_10_vertices, short_pyramid_2p_textured_chunk_models_model_10_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_11_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_11_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_11_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_11_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_11 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_11.inc"
+    short_pyramid_2p_textured_chunk_models_model_11_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_11_vertices, short_pyramid_2p_textured_chunk_models_model_11_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_12_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_12_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_12_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_12_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_12 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_12.inc"
+    short_pyramid_2p_textured_chunk_models_model_12_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_12_vertices, short_pyramid_2p_textured_chunk_models_model_12_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_13_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_13_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_13_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_13_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_13 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_13.inc"
+    short_pyramid_2p_textured_chunk_models_model_13_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_13_vertices, short_pyramid_2p_textured_chunk_models_model_13_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_14_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_14_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_14_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_14_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_14 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_14.inc"
+    short_pyramid_2p_textured_chunk_models_model_14_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_14_vertices, short_pyramid_2p_textured_chunk_models_model_14_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_15_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_15_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_15_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_15_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_15 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_15.inc"
+    short_pyramid_2p_textured_chunk_models_model_15_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_15_vertices, short_pyramid_2p_textured_chunk_models_model_15_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_16_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_16_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_16_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_16_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_16 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_16.inc"
+    short_pyramid_2p_textured_chunk_models_model_16_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_16_vertices, short_pyramid_2p_textured_chunk_models_model_16_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_17_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_17_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_17_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_17_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_17 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_17.inc"
+    short_pyramid_2p_textured_chunk_models_model_17_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_17_vertices, short_pyramid_2p_textured_chunk_models_model_17_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_18_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_18_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_18_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_18_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_18 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_18.inc"
+    short_pyramid_2p_textured_chunk_models_model_18_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_18_vertices, short_pyramid_2p_textured_chunk_models_model_18_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_19_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_19_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_19_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_19_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_19 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_19.inc"
+    short_pyramid_2p_textured_chunk_models_model_19_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_19_vertices, short_pyramid_2p_textured_chunk_models_model_19_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_20_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_20_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_20_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_20_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_20 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_20.inc"
+    short_pyramid_2p_textured_chunk_models_model_20_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_20_vertices, short_pyramid_2p_textured_chunk_models_model_20_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_21_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_21_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_21_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_21_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_21 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_21.inc"
+    short_pyramid_2p_textured_chunk_models_model_21_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_21_vertices, short_pyramid_2p_textured_chunk_models_model_21_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_22_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_22_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_22_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_22_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_22 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_22.inc"
+    short_pyramid_2p_textured_chunk_models_model_22_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_22_vertices, short_pyramid_2p_textured_chunk_models_model_22_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_23_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_23_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_23_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_23_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_23 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_23.inc"
+    short_pyramid_2p_textured_chunk_models_model_23_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_23_vertices, short_pyramid_2p_textured_chunk_models_model_23_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_24_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_24_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_24_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_24_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_24 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_24.inc"
+    short_pyramid_2p_textured_chunk_models_model_24_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_24_vertices, short_pyramid_2p_textured_chunk_models_model_24_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_25_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_25_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_25_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_25_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_25 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_25.inc"
+    short_pyramid_2p_textured_chunk_models_model_25_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_25_vertices, short_pyramid_2p_textured_chunk_models_model_25_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_26_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_26_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_26_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_26_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_26 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_26.inc"
+    short_pyramid_2p_textured_chunk_models_model_26_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_26_vertices, short_pyramid_2p_textured_chunk_models_model_26_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_27_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_27_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_27_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_27_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_27 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_27.inc"
+    short_pyramid_2p_textured_chunk_models_model_27_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_27_vertices, short_pyramid_2p_textured_chunk_models_model_27_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_28_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_28_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_28_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_28_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_28 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_28.inc"
+    short_pyramid_2p_textured_chunk_models_model_28_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_28_vertices, short_pyramid_2p_textured_chunk_models_model_28_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_29_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_29_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_29_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_29_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_29 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_29.inc"
+    short_pyramid_2p_textured_chunk_models_model_29_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_29_vertices, short_pyramid_2p_textured_chunk_models_model_29_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_30_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_30_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_30_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_30_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_30 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_30.inc"
+    short_pyramid_2p_textured_chunk_models_model_30_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_30_vertices, short_pyramid_2p_textured_chunk_models_model_30_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_31_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_31_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_31_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_31_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_31 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_31.inc"
+    short_pyramid_2p_textured_chunk_models_model_31_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_31_vertices, short_pyramid_2p_textured_chunk_models_model_31_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_32_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_32_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_32_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_32_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_32 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_32.inc"
+    short_pyramid_2p_textured_chunk_models_model_32_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_32_vertices, short_pyramid_2p_textured_chunk_models_model_32_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_33_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_33_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_33_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_33_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_33 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_33.inc"
+    short_pyramid_2p_textured_chunk_models_model_33_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_33_vertices, short_pyramid_2p_textured_chunk_models_model_33_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_34_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_34_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_34_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_34_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_34 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_34.inc"
+    short_pyramid_2p_textured_chunk_models_model_34_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_34_vertices, short_pyramid_2p_textured_chunk_models_model_34_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_35_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_35_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_35_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_35_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_35 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_35.inc"
+    short_pyramid_2p_textured_chunk_models_model_35_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_35_vertices, short_pyramid_2p_textured_chunk_models_model_35_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_36_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_36_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_36_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_36_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_36 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_36.inc"
+    short_pyramid_2p_textured_chunk_models_model_36_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_36_vertices, short_pyramid_2p_textured_chunk_models_model_36_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_37_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_37_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_37_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_37_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_37 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_37.inc"
+    short_pyramid_2p_textured_chunk_models_model_37_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_37_vertices, short_pyramid_2p_textured_chunk_models_model_37_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_38_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_38_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_38_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_38_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_38 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_38.inc"
+    short_pyramid_2p_textured_chunk_models_model_38_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_38_vertices, short_pyramid_2p_textured_chunk_models_model_38_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_39_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_39_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_39_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_39_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_39 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_39.inc"
+    short_pyramid_2p_textured_chunk_models_model_39_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_39_vertices, short_pyramid_2p_textured_chunk_models_model_39_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_40_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_40_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_40_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_40_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_40 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_40.inc"
+    short_pyramid_2p_textured_chunk_models_model_40_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_40_vertices, short_pyramid_2p_textured_chunk_models_model_40_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_41_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_41_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_41_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_41_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_41 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_41.inc"
+    short_pyramid_2p_textured_chunk_models_model_41_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_41_vertices, short_pyramid_2p_textured_chunk_models_model_41_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_42_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_42_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_42_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_42_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_42 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_42.inc"
+    short_pyramid_2p_textured_chunk_models_model_42_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_42_vertices, short_pyramid_2p_textured_chunk_models_model_42_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_43_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_43_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_43_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_43_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_43 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_43.inc"
+    short_pyramid_2p_textured_chunk_models_model_43_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_43_vertices, short_pyramid_2p_textured_chunk_models_model_43_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_44_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_44_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_44_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_44_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_44 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_44.inc"
+    short_pyramid_2p_textured_chunk_models_model_44_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_44_vertices, short_pyramid_2p_textured_chunk_models_model_44_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_45_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_45_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_45_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_45_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_45 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_45.inc"
+    short_pyramid_2p_textured_chunk_models_model_45_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_45_vertices, short_pyramid_2p_textured_chunk_models_model_45_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_46_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_46_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_46_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_46_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_46 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_46.inc"
+    short_pyramid_2p_textured_chunk_models_model_46_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_46_vertices, short_pyramid_2p_textured_chunk_models_model_46_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_47_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_47_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_47_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_47_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_47 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_47.inc"
+    short_pyramid_2p_textured_chunk_models_model_47_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_47_vertices, short_pyramid_2p_textured_chunk_models_model_47_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_48_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_48_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_48_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_48_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_48 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_48.inc"
+    short_pyramid_2p_textured_chunk_models_model_48_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_48_vertices, short_pyramid_2p_textured_chunk_models_model_48_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_49_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_49_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_49_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_49_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_49 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_49.inc"
+    short_pyramid_2p_textured_chunk_models_model_49_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_49_vertices, short_pyramid_2p_textured_chunk_models_model_49_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_50_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_50_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_50_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_50_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_50 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_50.inc"
+    short_pyramid_2p_textured_chunk_models_model_50_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_50_vertices, short_pyramid_2p_textured_chunk_models_model_50_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_51_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_51_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_51_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_51_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_51 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_51.inc"
+    short_pyramid_2p_textured_chunk_models_model_51_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_51_vertices, short_pyramid_2p_textured_chunk_models_model_51_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_52_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_52_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_52_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_52_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_52 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_52.inc"
+    short_pyramid_2p_textured_chunk_models_model_52_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_52_vertices, short_pyramid_2p_textured_chunk_models_model_52_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_53_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_53_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_53_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_53_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_53 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_53.inc"
+    short_pyramid_2p_textured_chunk_models_model_53_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_53_vertices, short_pyramid_2p_textured_chunk_models_model_53_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_54_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_54_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_54_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_54_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_54 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_54.inc"
+    short_pyramid_2p_textured_chunk_models_model_54_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_54_vertices, short_pyramid_2p_textured_chunk_models_model_54_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_55_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_55_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_55_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_55_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_55 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_55.inc"
+    short_pyramid_2p_textured_chunk_models_model_55_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_55_vertices, short_pyramid_2p_textured_chunk_models_model_55_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_56_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_56_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_56_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_56_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_56 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_56.inc"
+    short_pyramid_2p_textured_chunk_models_model_56_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_56_vertices, short_pyramid_2p_textured_chunk_models_model_56_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_57_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_57_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_57_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_57_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_57 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_57.inc"
+    short_pyramid_2p_textured_chunk_models_model_57_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_57_vertices, short_pyramid_2p_textured_chunk_models_model_57_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_58_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_58_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_58_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_58_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_58 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_58.inc"
+    short_pyramid_2p_textured_chunk_models_model_58_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_58_vertices, short_pyramid_2p_textured_chunk_models_model_58_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_59_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_59_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_59_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_59_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_59 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_59.inc"
+    short_pyramid_2p_textured_chunk_models_model_59_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_59_vertices, short_pyramid_2p_textured_chunk_models_model_59_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_60_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_60_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_60_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_60_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_60 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_60.inc"
+    short_pyramid_2p_textured_chunk_models_model_60_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_60_vertices, short_pyramid_2p_textured_chunk_models_model_60_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_61_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_61_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_61_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_61_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_61 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_61.inc"
+    short_pyramid_2p_textured_chunk_models_model_61_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_61_vertices, short_pyramid_2p_textured_chunk_models_model_61_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_62_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_62_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_62_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_62_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_62 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_62.inc"
+    short_pyramid_2p_textured_chunk_models_model_62_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_62_vertices, short_pyramid_2p_textured_chunk_models_model_62_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_63_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_63_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_63_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_63_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_63 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_63.inc"
+    short_pyramid_2p_textured_chunk_models_model_63_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_63_vertices, short_pyramid_2p_textured_chunk_models_model_63_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_64_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_64_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_64_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_64_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_64 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_64.inc"
+    short_pyramid_2p_textured_chunk_models_model_64_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_64_vertices, short_pyramid_2p_textured_chunk_models_model_64_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_65_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_65_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_65_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_65_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_65 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_65.inc"
+    short_pyramid_2p_textured_chunk_models_model_65_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_65_vertices, short_pyramid_2p_textured_chunk_models_model_65_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_66_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_66_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_66_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_66_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_66 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_66.inc"
+    short_pyramid_2p_textured_chunk_models_model_66_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_66_vertices, short_pyramid_2p_textured_chunk_models_model_66_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_67_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_67_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_67_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_67_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_67 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_67.inc"
+    short_pyramid_2p_textured_chunk_models_model_67_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_67_vertices, short_pyramid_2p_textured_chunk_models_model_67_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_68_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_68_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_68_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_68_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_68 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_68.inc"
+    short_pyramid_2p_textured_chunk_models_model_68_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_68_vertices, short_pyramid_2p_textured_chunk_models_model_68_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_69_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_69_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_69_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_69_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_69 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_69.inc"
+    short_pyramid_2p_textured_chunk_models_model_69_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_69_vertices, short_pyramid_2p_textured_chunk_models_model_69_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_70_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_70_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_70_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_70_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_70 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_70.inc"
+    short_pyramid_2p_textured_chunk_models_model_70_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_70_vertices, short_pyramid_2p_textured_chunk_models_model_70_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_71_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_71_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_71_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_71_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_71 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_71.inc"
+    short_pyramid_2p_textured_chunk_models_model_71_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_71_vertices, short_pyramid_2p_textured_chunk_models_model_71_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_72_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_72_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_72_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_72_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_72 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_72.inc"
+    short_pyramid_2p_textured_chunk_models_model_72_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_72_vertices, short_pyramid_2p_textured_chunk_models_model_72_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_73_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_73_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_73_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_73_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_73 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_73.inc"
+    short_pyramid_2p_textured_chunk_models_model_73_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_73_vertices, short_pyramid_2p_textured_chunk_models_model_73_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_74_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_74_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_74_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_74_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_74 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_74.inc"
+    short_pyramid_2p_textured_chunk_models_model_74_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_74_vertices, short_pyramid_2p_textured_chunk_models_model_74_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_75_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_75_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_75_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_75_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_75 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_75.inc"
+    short_pyramid_2p_textured_chunk_models_model_75_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_75_vertices, short_pyramid_2p_textured_chunk_models_model_75_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_76_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_76_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_76_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_76_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_76 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_76.inc"
+    short_pyramid_2p_textured_chunk_models_model_76_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_76_vertices, short_pyramid_2p_textured_chunk_models_model_76_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_77_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_77_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_77_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_77_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_77 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_77.inc"
+    short_pyramid_2p_textured_chunk_models_model_77_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_77_vertices, short_pyramid_2p_textured_chunk_models_model_77_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_78_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_78_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_78_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_78_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_78 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_78.inc"
+    short_pyramid_2p_textured_chunk_models_model_78_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_78_vertices, short_pyramid_2p_textured_chunk_models_model_78_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_79_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_79_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_79_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_79_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_79 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_79.inc"
+    short_pyramid_2p_textured_chunk_models_model_79_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_79_vertices, short_pyramid_2p_textured_chunk_models_model_79_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_80_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_80_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_80_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_80_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_80 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_80.inc"
+    short_pyramid_2p_textured_chunk_models_model_80_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_80_vertices, short_pyramid_2p_textured_chunk_models_model_80_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_81_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_81_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_81_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_81_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_81 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_81.inc"
+    short_pyramid_2p_textured_chunk_models_model_81_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_81_vertices, short_pyramid_2p_textured_chunk_models_model_81_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_82_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_82_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_82_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_82_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_82 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_82.inc"
+    short_pyramid_2p_textured_chunk_models_model_82_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_82_vertices, short_pyramid_2p_textured_chunk_models_model_82_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_83_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_83_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_83_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_83_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_83 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_83.inc"
+    short_pyramid_2p_textured_chunk_models_model_83_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_83_vertices, short_pyramid_2p_textured_chunk_models_model_83_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_84_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_84_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_84_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_84_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_84 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_84.inc"
+    short_pyramid_2p_textured_chunk_models_model_84_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_84_vertices, short_pyramid_2p_textured_chunk_models_model_84_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_85_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_85_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_85_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_85_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_85 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_85.inc"
+    short_pyramid_2p_textured_chunk_models_model_85_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_85_vertices, short_pyramid_2p_textured_chunk_models_model_85_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_86_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_86_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_86_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_86_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_86 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_86.inc"
+    short_pyramid_2p_textured_chunk_models_model_86_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_86_vertices, short_pyramid_2p_textured_chunk_models_model_86_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_87_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_87_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_87_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_87_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_87 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_87.inc"
+    short_pyramid_2p_textured_chunk_models_model_87_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_87_vertices, short_pyramid_2p_textured_chunk_models_model_87_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_88_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_88_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_88_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_88_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_88 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_88.inc"
+    short_pyramid_2p_textured_chunk_models_model_88_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_88_vertices, short_pyramid_2p_textured_chunk_models_model_88_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_89_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_89_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_89_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_89_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_89 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_89.inc"
+    short_pyramid_2p_textured_chunk_models_model_89_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_89_vertices, short_pyramid_2p_textured_chunk_models_model_89_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_90_polygons[54] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_90_polygons
+};
+
+CnkDiffuseStream13 short_pyramid_2p_textured_chunk_models_90_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_90_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_90 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_90.inc"
+    short_pyramid_2p_textured_chunk_models_model_90_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_90_vertices, short_pyramid_2p_textured_chunk_models_model_90_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_91_polygons[544] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_91_polygons
+};
+
+CnkNormalStream94 short_pyramid_2p_textured_chunk_models_91_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_91_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_91 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_91.inc"
+    short_pyramid_2p_textured_chunk_models_model_91_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_91_vertices, short_pyramid_2p_textured_chunk_models_model_91_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_92_polygons[530] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_92_polygons
+};
+
+CnkNormalStream94 short_pyramid_2p_textured_chunk_models_92_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_92_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_92 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_92.inc"
+    short_pyramid_2p_textured_chunk_models_model_92_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_92_vertices, short_pyramid_2p_textured_chunk_models_model_92_polygons)
+};
+
+Sint16 short_pyramid_2p_textured_chunk_models_model_93_polygons[544] = {
+ASSET_short_pyramid_2p_textured_chunk_models_model_93_polygons
+};
+
+CnkNormalStream94 short_pyramid_2p_textured_chunk_models_93_vertices = {
+ASSET_short_pyramid_2p_textured_chunk_models_93_vertices
+};
+
+NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_93 = {
+#include "assets/stg47D/short_pyramid_2p_textured_chunk_models_model_93.inc"
+    short_pyramid_2p_textured_chunk_models_model_93_fields_0((Sint32*)&short_pyramid_2p_textured_chunk_models_93_vertices, short_pyramid_2p_textured_chunk_models_model_93_polygons)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_01_polygons[516] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_01_polygons
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_01_vertices = {
+ASSET_short_pyramid_2p_saku_chunk_models_01_vertices
+};
+
+#include "assets/stg47D/textured_chunk_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[8];
+    Uint32 end;
+} CnkDiffuseStream8;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex) == 24) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream94[(sizeof(CnkNormalStream94) == 2268) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream8[(sizeof(CnkDiffuseStream8) == 140) ? 1 : -1];
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_01_polygons[516];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_01_vertices;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_01;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_02_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_01;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_02;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_03_polygon_commands[558];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_02;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_03;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_04_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_03;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_04;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_05_polygon_commands[522];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_04;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_05;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_06_polygon_commands[522];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_05;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_06;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_07_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_06;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_07;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_08_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_07;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_08;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_09_polygon_commands[494];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_08;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_09;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_10_polygon_commands[558];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_09;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_10;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_11_polygon_commands[558];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_10;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_11;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_12_polygon_commands[522];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_11;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_12;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_13_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_12;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_13;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_14_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_13;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_14;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_15_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_14;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_15;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_16_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_15;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_16;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_17_polygon_commands[558];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_16;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_17;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_18_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_17;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_18;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_19_polygon_commands[544];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_18;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_19;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_20_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_19;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_20;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_21_polygon_commands[522];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_20;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_21;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_22_polygon_commands[544];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_21;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_22;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_23_polygon_commands[550];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_22;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_23;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_24_polygon_commands[586];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_23;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_24;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_25_polygon_commands[592];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_24;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_25;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_26_polygon_commands[578];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_25;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_26;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_27_polygon_commands[544];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_26;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_27;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_28_polygon_commands[516];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_27;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_28;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_29_polygon_commands[572];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_28;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_29;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_30_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_29;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_30;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_31_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_30;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_31;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_32_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_31;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_32;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_33_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_32;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_33;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_34_polygon_commands[508];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_33;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_34;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_35_polygon_commands[544];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_34;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_35;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_36_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_35;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_36;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_37_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_36;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_37;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_38_polygon_commands[516];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_37;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_38;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_39_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_38;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_39;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_40_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_39;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_40;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_41_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_40;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_41;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_42_polygon_commands[508];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_41;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_42;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_43_polygon_commands[620];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_42;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_43;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_44_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_43;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_44;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_45_polygon_commands[544];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_44;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_45;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_46_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_45;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_46;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_47_polygon_commands[516];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_46;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_47;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_48_polygon_commands[516];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_47;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_48;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_49_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_48;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_49;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_50_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_49;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_50;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_51_polygon_commands[572];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_50;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_51;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_52_polygon_commands[494];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_51;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_52;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_53_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_52;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_53;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_54_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_53;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_54;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_55_polygon_commands[522];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_54;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_55;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_56_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_55;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_56;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_57_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_56;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_57;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_58_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_57;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_58;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_59_polygon_commands[572];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_58;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_59;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_60_polygon_commands[564];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_59;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_60;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_61_polygon_commands[550];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_60;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_61;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_62_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_61;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_62;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_63_polygon_commands[502];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_62;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_63;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_64_polygon_commands[494];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_63;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_64;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_65_polygon_commands[572];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_64;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_65;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_66_polygon_commands[536];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_65;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_66;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_67_polygon_commands[544];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_66;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_67;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_68_polygon_commands[522];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_67;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_68;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_69_polygon_commands[522];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_68;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_69;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_70_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_69;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_70;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_71_polygon_commands[530];
+extern CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_70;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_71;
+extern char short_pyramid_2p_saku_chunk_models_kd_hb_saku1_name[12];
+extern NJS_TEXNAME short_pyramid_2p_saku_chunk_models_texture_names[1];
+extern NJS_TEXLIST short_pyramid_2p_saku_chunk_models_texture_list;
+extern Sint16 short_pyramid_2p_saku_chunk_models_model_72_polygon_commands[64];
+extern CnkDiffuseStream8 short_pyramid_2p_saku_chunk_models_vertex_commands_71;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_72;
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_01 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_01.inc"
+    short_pyramid_2p_saku_chunk_models_model_01_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_01_vertices, short_pyramid_2p_saku_chunk_models_model_01_polygons)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_02_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_02_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_01 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_02 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_02.inc"
+    short_pyramid_2p_saku_chunk_models_model_02_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_01, short_pyramid_2p_saku_chunk_models_model_02_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_03_polygon_commands[558] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_03_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_02 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_03 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_03.inc"
+    short_pyramid_2p_saku_chunk_models_model_03_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_02, short_pyramid_2p_saku_chunk_models_model_03_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_04_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_04_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_03 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_04 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_04.inc"
+    short_pyramid_2p_saku_chunk_models_model_04_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_03, short_pyramid_2p_saku_chunk_models_model_04_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_05_polygon_commands[522] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_05_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_04 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_05 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_05.inc"
+    short_pyramid_2p_saku_chunk_models_model_05_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_04, short_pyramid_2p_saku_chunk_models_model_05_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_06_polygon_commands[522] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_06_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_05 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_06 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_06.inc"
+    short_pyramid_2p_saku_chunk_models_model_06_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_05, short_pyramid_2p_saku_chunk_models_model_06_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_07_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_07_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_06 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_06
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_07 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_07.inc"
+    short_pyramid_2p_saku_chunk_models_model_07_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_06, short_pyramid_2p_saku_chunk_models_model_07_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_08_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_08_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_07 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_07
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_08 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_08.inc"
+    short_pyramid_2p_saku_chunk_models_model_08_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_07, short_pyramid_2p_saku_chunk_models_model_08_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_09_polygon_commands[494] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_09_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_08 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_08
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_09 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_09.inc"
+    short_pyramid_2p_saku_chunk_models_model_09_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_08, short_pyramid_2p_saku_chunk_models_model_09_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_10_polygon_commands[558] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_10_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_09 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_09
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_10 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_10.inc"
+    short_pyramid_2p_saku_chunk_models_model_10_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_09, short_pyramid_2p_saku_chunk_models_model_10_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_11_polygon_commands[558] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_11_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_10 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_10
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_11 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_11.inc"
+    short_pyramid_2p_saku_chunk_models_model_11_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_10, short_pyramid_2p_saku_chunk_models_model_11_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_12_polygon_commands[522] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_12_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_11 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_11
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_12 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_12.inc"
+    short_pyramid_2p_saku_chunk_models_model_12_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_11, short_pyramid_2p_saku_chunk_models_model_12_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_13_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_13_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_12 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_12
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_13 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_13.inc"
+    short_pyramid_2p_saku_chunk_models_model_13_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_12, short_pyramid_2p_saku_chunk_models_model_13_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_14_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_14_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_13 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_13
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_14 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_14.inc"
+    short_pyramid_2p_saku_chunk_models_model_14_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_13, short_pyramid_2p_saku_chunk_models_model_14_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_15_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_15_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_14 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_14
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_15 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_15.inc"
+    short_pyramid_2p_saku_chunk_models_model_15_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_14, short_pyramid_2p_saku_chunk_models_model_15_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_16_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_16_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_15 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_15
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_16 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_16.inc"
+    short_pyramid_2p_saku_chunk_models_model_16_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_15, short_pyramid_2p_saku_chunk_models_model_16_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_17_polygon_commands[558] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_17_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_16 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_16
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_17 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_17.inc"
+    short_pyramid_2p_saku_chunk_models_model_17_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_16, short_pyramid_2p_saku_chunk_models_model_17_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_18_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_18_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_17 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_17
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_18 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_18.inc"
+    short_pyramid_2p_saku_chunk_models_model_18_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_17, short_pyramid_2p_saku_chunk_models_model_18_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_19_polygon_commands[544] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_19_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_18 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_18
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_19 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_19.inc"
+    short_pyramid_2p_saku_chunk_models_model_19_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_18, short_pyramid_2p_saku_chunk_models_model_19_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_20_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_20_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_19 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_19
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_20 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_20.inc"
+    short_pyramid_2p_saku_chunk_models_model_20_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_19, short_pyramid_2p_saku_chunk_models_model_20_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_21_polygon_commands[522] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_21_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_20 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_20
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_21 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_21.inc"
+    short_pyramid_2p_saku_chunk_models_model_21_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_20, short_pyramid_2p_saku_chunk_models_model_21_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_22_polygon_commands[544] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_22_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_21 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_21
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_22 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_22.inc"
+    short_pyramid_2p_saku_chunk_models_model_22_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_21, short_pyramid_2p_saku_chunk_models_model_22_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_23_polygon_commands[550] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_23_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_22 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_22
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_23 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_23.inc"
+    short_pyramid_2p_saku_chunk_models_model_23_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_22, short_pyramid_2p_saku_chunk_models_model_23_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_24_polygon_commands[586] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_24_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_23 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_23
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_24 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_24.inc"
+    short_pyramid_2p_saku_chunk_models_model_24_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_23, short_pyramid_2p_saku_chunk_models_model_24_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_25_polygon_commands[592] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_25_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_24 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_24
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_25 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_25.inc"
+    short_pyramid_2p_saku_chunk_models_model_25_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_24, short_pyramid_2p_saku_chunk_models_model_25_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_26_polygon_commands[578] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_26_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_25 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_25
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_26 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_26.inc"
+    short_pyramid_2p_saku_chunk_models_model_26_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_25, short_pyramid_2p_saku_chunk_models_model_26_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_27_polygon_commands[544] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_27_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_26 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_26
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_27 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_27.inc"
+    short_pyramid_2p_saku_chunk_models_model_27_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_26, short_pyramid_2p_saku_chunk_models_model_27_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_28_polygon_commands[516] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_28_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_27 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_27
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_28 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_28.inc"
+    short_pyramid_2p_saku_chunk_models_model_28_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_27, short_pyramid_2p_saku_chunk_models_model_28_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_29_polygon_commands[572] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_29_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_28 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_28
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_29 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_29.inc"
+    short_pyramid_2p_saku_chunk_models_model_29_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_28, short_pyramid_2p_saku_chunk_models_model_29_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_30_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_30_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_29 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_29
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_30 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_30.inc"
+    short_pyramid_2p_saku_chunk_models_model_30_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_29, short_pyramid_2p_saku_chunk_models_model_30_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_31_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_31_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_30 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_30
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_31 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_31.inc"
+    short_pyramid_2p_saku_chunk_models_model_31_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_30, short_pyramid_2p_saku_chunk_models_model_31_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_32_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_32_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_31 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_31
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_32 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_32.inc"
+    short_pyramid_2p_saku_chunk_models_model_32_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_31, short_pyramid_2p_saku_chunk_models_model_32_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_33_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_33_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_32 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_32
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_33 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_33.inc"
+    short_pyramid_2p_saku_chunk_models_model_33_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_32, short_pyramid_2p_saku_chunk_models_model_33_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_34_polygon_commands[508] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_34_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_33 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_33
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_34 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_34.inc"
+    short_pyramid_2p_saku_chunk_models_model_34_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_33, short_pyramid_2p_saku_chunk_models_model_34_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_35_polygon_commands[544] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_35_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_34 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_34
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_35 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_35.inc"
+    short_pyramid_2p_saku_chunk_models_model_35_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_34, short_pyramid_2p_saku_chunk_models_model_35_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_36_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_36_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_35 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_35
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_36 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_36.inc"
+    short_pyramid_2p_saku_chunk_models_model_36_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_35, short_pyramid_2p_saku_chunk_models_model_36_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_37_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_37_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_36 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_36
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_37 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_37.inc"
+    short_pyramid_2p_saku_chunk_models_model_37_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_36, short_pyramid_2p_saku_chunk_models_model_37_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_38_polygon_commands[516] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_38_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_37 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_37
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_38 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_38.inc"
+    short_pyramid_2p_saku_chunk_models_model_38_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_37, short_pyramid_2p_saku_chunk_models_model_38_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_39_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_39_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_38 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_38
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_39 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_39.inc"
+    short_pyramid_2p_saku_chunk_models_model_39_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_38, short_pyramid_2p_saku_chunk_models_model_39_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_40_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_40_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_39 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_39
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_40 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_40.inc"
+    short_pyramid_2p_saku_chunk_models_model_40_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_39, short_pyramid_2p_saku_chunk_models_model_40_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_41_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_41_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_40 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_40
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_41 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_41.inc"
+    short_pyramid_2p_saku_chunk_models_model_41_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_40, short_pyramid_2p_saku_chunk_models_model_41_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_42_polygon_commands[508] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_42_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_41 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_41
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_42 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_42.inc"
+    short_pyramid_2p_saku_chunk_models_model_42_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_41, short_pyramid_2p_saku_chunk_models_model_42_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_43_polygon_commands[620] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_43_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_42 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_42
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_43 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_43.inc"
+    short_pyramid_2p_saku_chunk_models_model_43_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_42, short_pyramid_2p_saku_chunk_models_model_43_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_44_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_44_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_43 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_43
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_44 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_44.inc"
+    short_pyramid_2p_saku_chunk_models_model_44_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_43, short_pyramid_2p_saku_chunk_models_model_44_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_45_polygon_commands[544] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_45_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_44 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_44
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_45 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_45.inc"
+    short_pyramid_2p_saku_chunk_models_model_45_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_44, short_pyramid_2p_saku_chunk_models_model_45_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_46_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_46_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_45 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_45
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_46 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_46.inc"
+    short_pyramid_2p_saku_chunk_models_model_46_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_45, short_pyramid_2p_saku_chunk_models_model_46_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_47_polygon_commands[516] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_47_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_46 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_46
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_47 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_47.inc"
+    short_pyramid_2p_saku_chunk_models_model_47_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_46, short_pyramid_2p_saku_chunk_models_model_47_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_48_polygon_commands[516] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_48_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_47 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_47
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_48 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_48.inc"
+    short_pyramid_2p_saku_chunk_models_model_48_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_47, short_pyramid_2p_saku_chunk_models_model_48_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_49_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_49_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_48 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_48
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_49 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_49.inc"
+    short_pyramid_2p_saku_chunk_models_model_49_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_48, short_pyramid_2p_saku_chunk_models_model_49_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_50_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_50_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_49 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_49
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_50 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_50.inc"
+    short_pyramid_2p_saku_chunk_models_model_50_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_49, short_pyramid_2p_saku_chunk_models_model_50_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_51_polygon_commands[572] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_51_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_50 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_50
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_51 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_51.inc"
+    short_pyramid_2p_saku_chunk_models_model_51_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_50, short_pyramid_2p_saku_chunk_models_model_51_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_52_polygon_commands[494] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_52_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_51 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_51
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_52 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_52.inc"
+    short_pyramid_2p_saku_chunk_models_model_52_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_51, short_pyramid_2p_saku_chunk_models_model_52_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_53_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_53_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_52 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_52
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_53 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_53.inc"
+    short_pyramid_2p_saku_chunk_models_model_53_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_52, short_pyramid_2p_saku_chunk_models_model_53_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_54_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_54_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_53 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_53
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_54 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_54.inc"
+    short_pyramid_2p_saku_chunk_models_model_54_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_53, short_pyramid_2p_saku_chunk_models_model_54_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_55_polygon_commands[522] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_55_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_54 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_54
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_55 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_55.inc"
+    short_pyramid_2p_saku_chunk_models_model_55_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_54, short_pyramid_2p_saku_chunk_models_model_55_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_56_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_56_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_55 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_55
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_56 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_56.inc"
+    short_pyramid_2p_saku_chunk_models_model_56_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_55, short_pyramid_2p_saku_chunk_models_model_56_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_57_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_57_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_56 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_56
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_57 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_57.inc"
+    short_pyramid_2p_saku_chunk_models_model_57_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_56, short_pyramid_2p_saku_chunk_models_model_57_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_58_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_58_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_57 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_57
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_58 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_58.inc"
+    short_pyramid_2p_saku_chunk_models_model_58_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_57, short_pyramid_2p_saku_chunk_models_model_58_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_59_polygon_commands[572] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_59_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_58 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_58
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_59 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_59.inc"
+    short_pyramid_2p_saku_chunk_models_model_59_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_58, short_pyramid_2p_saku_chunk_models_model_59_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_60_polygon_commands[564] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_60_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_59 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_59
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_60 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_60.inc"
+    short_pyramid_2p_saku_chunk_models_model_60_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_59, short_pyramid_2p_saku_chunk_models_model_60_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_61_polygon_commands[550] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_61_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_60 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_60
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_61 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_61.inc"
+    short_pyramid_2p_saku_chunk_models_model_61_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_60, short_pyramid_2p_saku_chunk_models_model_61_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_62_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_62_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_61 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_61
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_62 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_62.inc"
+    short_pyramid_2p_saku_chunk_models_model_62_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_61, short_pyramid_2p_saku_chunk_models_model_62_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_63_polygon_commands[502] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_63_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_62 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_62
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_63 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_63.inc"
+    short_pyramid_2p_saku_chunk_models_model_63_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_62, short_pyramid_2p_saku_chunk_models_model_63_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_64_polygon_commands[494] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_64_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_63 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_63
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_64 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_64.inc"
+    short_pyramid_2p_saku_chunk_models_model_64_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_63, short_pyramid_2p_saku_chunk_models_model_64_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_65_polygon_commands[572] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_65_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_64 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_64
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_65 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_65.inc"
+    short_pyramid_2p_saku_chunk_models_model_65_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_64, short_pyramid_2p_saku_chunk_models_model_65_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_66_polygon_commands[536] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_66_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_65 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_65
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_66 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_66.inc"
+    short_pyramid_2p_saku_chunk_models_model_66_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_65, short_pyramid_2p_saku_chunk_models_model_66_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_67_polygon_commands[544] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_67_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_66 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_66
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_67 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_67.inc"
+    short_pyramid_2p_saku_chunk_models_model_67_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_66, short_pyramid_2p_saku_chunk_models_model_67_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_68_polygon_commands[522] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_68_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_67 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_67
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_68 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_68.inc"
+    short_pyramid_2p_saku_chunk_models_model_68_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_67, short_pyramid_2p_saku_chunk_models_model_68_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_69_polygon_commands[522] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_69_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_68 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_68
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_69 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_69.inc"
+    short_pyramid_2p_saku_chunk_models_model_69_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_68, short_pyramid_2p_saku_chunk_models_model_69_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_70_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_70_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_69 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_69
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_70 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_70.inc"
+    short_pyramid_2p_saku_chunk_models_model_70_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_69, short_pyramid_2p_saku_chunk_models_model_70_polygon_commands)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_71_polygon_commands[530] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_71_polygon_commands
+};
+
+CnkNormalStream94 short_pyramid_2p_saku_chunk_models_vertex_commands_70 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_70
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_71 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_71.inc"
+    short_pyramid_2p_saku_chunk_models_model_71_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_70, short_pyramid_2p_saku_chunk_models_model_71_polygon_commands)
+};
+
+char short_pyramid_2p_saku_chunk_models_kd_hb_saku1_name[12] __attribute__((aligned(4))) = "kd_hb_saku1";
+
+NJS_TEXNAME short_pyramid_2p_saku_chunk_models_texture_names[1] = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_texture_names.inc"
+    { short_pyramid_2p_saku_chunk_models_texture_names_fields_0(short_pyramid_2p_saku_chunk_models_kd_hb_saku1_name) },
+};
+
+NJS_TEXLIST short_pyramid_2p_saku_chunk_models_texture_list = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_texture_list.inc"
+    short_pyramid_2p_saku_chunk_models_texture_list_fields_0(short_pyramid_2p_saku_chunk_models_texture_names)
+};
+
+Sint16 short_pyramid_2p_saku_chunk_models_model_72_polygon_commands[64] = {
+ASSET_short_pyramid_2p_saku_chunk_models_model_72_polygon_commands
+};
+
+CnkDiffuseStream8 short_pyramid_2p_saku_chunk_models_vertex_commands_71 = {
+ASSET_short_pyramid_2p_saku_chunk_models_vertex_commands_71
+};
+
+NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_72 = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_model_72.inc"
+    short_pyramid_2p_saku_chunk_models_model_72_fields_0((Sint32*)&short_pyramid_2p_saku_chunk_models_vertex_commands_71, short_pyramid_2p_saku_chunk_models_model_72_polygon_commands)
+};
+
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_46;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_89;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_88;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_87;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_86;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_85;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_83;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_84;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_81;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_80;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_79;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_78;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_77;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_76;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_75;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_74;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_73;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_72;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_71;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_70;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_69;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_68;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_67;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_66;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_65;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_64;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_63;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_62;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_61;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_60;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_59;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_58;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_57;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_56;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_55;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_54;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_53;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_82;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_52;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_50;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_51;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_49;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_48;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_47;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_45;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_90;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_43;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_44;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_41;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_40;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_39;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_38;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_37;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_36;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_35;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_34;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_33;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_32;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_31;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_30;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_29;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_28;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_27;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_26;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_25;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_24;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_23;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_22;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_21;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_20;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_19;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_18;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_17;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_16;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_15;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_14;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_13;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_12;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_11;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_10;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_09;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_08;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_07;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_06;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_05;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_04;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_03;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_02;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_42;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_01;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_71;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_70;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_69;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_68;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_67;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_66;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_65;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_64;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_63;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_62;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_61;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_60;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_59;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_58;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_57;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_56;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_55;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_54;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_53;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_52;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_51;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_50;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_49;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_48;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_47;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_46;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_45;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_44;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_43;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_42;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_41;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_40;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_39;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_38;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_37;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_36;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_35;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_34;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_33;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_32;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_31;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_30;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_29;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_28;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_27;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_26;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_25;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_24;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_23;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_22;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_21;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_20;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_19;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_18;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_17;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_16;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_15;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_14;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_13;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_12;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_11;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_10;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_09;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_08;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_07;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_06;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_05;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_04;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_03;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_02;
+extern NJS_CNK_MODEL short_pyramid_2p_saku_chunk_models_model_01;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_93;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_92;
+extern NJS_CNK_MODEL short_pyramid_2p_textured_chunk_models_model_91;
+
+/* Actual frame-indexed mutable model pointers; no spare capacity. */
+NJS_CNK_MODEL *short_pyramid_2p_saku_chunk_models_model_table_01[90] = {
+    &short_pyramid_2p_textured_chunk_models_model_46,
+    &short_pyramid_2p_textured_chunk_models_model_89,
+    &short_pyramid_2p_textured_chunk_models_model_88,
+    &short_pyramid_2p_textured_chunk_models_model_87,
+    &short_pyramid_2p_textured_chunk_models_model_86,
+    &short_pyramid_2p_textured_chunk_models_model_85,
+    &short_pyramid_2p_textured_chunk_models_model_83,
+    &short_pyramid_2p_textured_chunk_models_model_84,
+    &short_pyramid_2p_textured_chunk_models_model_81,
+    &short_pyramid_2p_textured_chunk_models_model_80,
+    &short_pyramid_2p_textured_chunk_models_model_79,
+    &short_pyramid_2p_textured_chunk_models_model_78,
+    &short_pyramid_2p_textured_chunk_models_model_77,
+    &short_pyramid_2p_textured_chunk_models_model_76,
+    &short_pyramid_2p_textured_chunk_models_model_75,
+    &short_pyramid_2p_textured_chunk_models_model_74,
+    &short_pyramid_2p_textured_chunk_models_model_73,
+    &short_pyramid_2p_textured_chunk_models_model_72,
+    &short_pyramid_2p_textured_chunk_models_model_71,
+    &short_pyramid_2p_textured_chunk_models_model_70,
+    &short_pyramid_2p_textured_chunk_models_model_69,
+    &short_pyramid_2p_textured_chunk_models_model_68,
+    &short_pyramid_2p_textured_chunk_models_model_67,
+    &short_pyramid_2p_textured_chunk_models_model_66,
+    &short_pyramid_2p_textured_chunk_models_model_65,
+    &short_pyramid_2p_textured_chunk_models_model_64,
+    &short_pyramid_2p_textured_chunk_models_model_63,
+    &short_pyramid_2p_textured_chunk_models_model_62,
+    &short_pyramid_2p_textured_chunk_models_model_61,
+    &short_pyramid_2p_textured_chunk_models_model_60,
+    &short_pyramid_2p_textured_chunk_models_model_59,
+    &short_pyramid_2p_textured_chunk_models_model_58,
+    &short_pyramid_2p_textured_chunk_models_model_57,
+    &short_pyramid_2p_textured_chunk_models_model_56,
+    &short_pyramid_2p_textured_chunk_models_model_55,
+    &short_pyramid_2p_textured_chunk_models_model_54,
+    &short_pyramid_2p_textured_chunk_models_model_53,
+    &short_pyramid_2p_textured_chunk_models_model_82,
+    &short_pyramid_2p_textured_chunk_models_model_52,
+    &short_pyramid_2p_textured_chunk_models_model_50,
+    &short_pyramid_2p_textured_chunk_models_model_51,
+    &short_pyramid_2p_textured_chunk_models_model_49,
+    &short_pyramid_2p_textured_chunk_models_model_48,
+    &short_pyramid_2p_textured_chunk_models_model_47,
+    &short_pyramid_2p_textured_chunk_models_model_45,
+    &short_pyramid_2p_textured_chunk_models_model_90,
+    &short_pyramid_2p_textured_chunk_models_model_43,
+    &short_pyramid_2p_textured_chunk_models_model_44,
+    &short_pyramid_2p_textured_chunk_models_model_41,
+    &short_pyramid_2p_textured_chunk_models_model_40,
+    &short_pyramid_2p_textured_chunk_models_model_39,
+    &short_pyramid_2p_textured_chunk_models_model_38,
+    &short_pyramid_2p_textured_chunk_models_model_37,
+    &short_pyramid_2p_textured_chunk_models_model_36,
+    &short_pyramid_2p_textured_chunk_models_model_35,
+    &short_pyramid_2p_textured_chunk_models_model_34,
+    &short_pyramid_2p_textured_chunk_models_model_33,
+    &short_pyramid_2p_textured_chunk_models_model_32,
+    &short_pyramid_2p_textured_chunk_models_model_31,
+    &short_pyramid_2p_textured_chunk_models_model_30,
+    &short_pyramid_2p_textured_chunk_models_model_29,
+    &short_pyramid_2p_textured_chunk_models_model_28,
+    &short_pyramid_2p_textured_chunk_models_model_27,
+    &short_pyramid_2p_textured_chunk_models_model_26,
+    &short_pyramid_2p_textured_chunk_models_model_25,
+    &short_pyramid_2p_textured_chunk_models_model_24,
+    &short_pyramid_2p_textured_chunk_models_model_23,
+    &short_pyramid_2p_textured_chunk_models_model_22,
+    &short_pyramid_2p_textured_chunk_models_model_21,
+    &short_pyramid_2p_textured_chunk_models_model_20,
+    &short_pyramid_2p_textured_chunk_models_model_19,
+    &short_pyramid_2p_textured_chunk_models_model_18,
+    &short_pyramid_2p_textured_chunk_models_model_17,
+    &short_pyramid_2p_textured_chunk_models_model_16,
+    &short_pyramid_2p_textured_chunk_models_model_15,
+    &short_pyramid_2p_textured_chunk_models_model_14,
+    &short_pyramid_2p_textured_chunk_models_model_13,
+    &short_pyramid_2p_textured_chunk_models_model_12,
+    &short_pyramid_2p_textured_chunk_models_model_11,
+    &short_pyramid_2p_textured_chunk_models_model_10,
+    &short_pyramid_2p_textured_chunk_models_model_09,
+    &short_pyramid_2p_textured_chunk_models_model_08,
+    &short_pyramid_2p_textured_chunk_models_model_07,
+    &short_pyramid_2p_textured_chunk_models_model_06,
+    &short_pyramid_2p_textured_chunk_models_model_05,
+    &short_pyramid_2p_textured_chunk_models_model_04,
+    &short_pyramid_2p_textured_chunk_models_model_03,
+    &short_pyramid_2p_textured_chunk_models_model_02,
+    &short_pyramid_2p_textured_chunk_models_model_42,
+    &short_pyramid_2p_textured_chunk_models_model_01,
+};
+
+/* Actual frame-indexed mutable model pointers; no spare capacity. */
+NJS_CNK_MODEL *short_pyramid_2p_saku_chunk_models_model_table_02[74] = {
+    &short_pyramid_2p_saku_chunk_models_model_71,
+    &short_pyramid_2p_saku_chunk_models_model_70,
+    &short_pyramid_2p_saku_chunk_models_model_69,
+    &short_pyramid_2p_saku_chunk_models_model_68,
+    &short_pyramid_2p_saku_chunk_models_model_67,
+    &short_pyramid_2p_saku_chunk_models_model_66,
+    &short_pyramid_2p_saku_chunk_models_model_65,
+    &short_pyramid_2p_saku_chunk_models_model_64,
+    &short_pyramid_2p_saku_chunk_models_model_63,
+    &short_pyramid_2p_saku_chunk_models_model_62,
+    &short_pyramid_2p_saku_chunk_models_model_61,
+    &short_pyramid_2p_saku_chunk_models_model_60,
+    &short_pyramid_2p_saku_chunk_models_model_59,
+    &short_pyramid_2p_saku_chunk_models_model_58,
+    &short_pyramid_2p_saku_chunk_models_model_57,
+    &short_pyramid_2p_saku_chunk_models_model_56,
+    &short_pyramid_2p_saku_chunk_models_model_55,
+    &short_pyramid_2p_saku_chunk_models_model_54,
+    &short_pyramid_2p_saku_chunk_models_model_53,
+    &short_pyramid_2p_saku_chunk_models_model_52,
+    &short_pyramid_2p_saku_chunk_models_model_51,
+    &short_pyramid_2p_saku_chunk_models_model_50,
+    &short_pyramid_2p_saku_chunk_models_model_49,
+    &short_pyramid_2p_saku_chunk_models_model_48,
+    &short_pyramid_2p_saku_chunk_models_model_47,
+    &short_pyramid_2p_saku_chunk_models_model_46,
+    &short_pyramid_2p_saku_chunk_models_model_45,
+    &short_pyramid_2p_saku_chunk_models_model_44,
+    &short_pyramid_2p_saku_chunk_models_model_43,
+    &short_pyramid_2p_saku_chunk_models_model_42,
+    &short_pyramid_2p_saku_chunk_models_model_41,
+    &short_pyramid_2p_saku_chunk_models_model_40,
+    &short_pyramid_2p_saku_chunk_models_model_39,
+    &short_pyramid_2p_saku_chunk_models_model_38,
+    &short_pyramid_2p_saku_chunk_models_model_37,
+    &short_pyramid_2p_saku_chunk_models_model_36,
+    &short_pyramid_2p_saku_chunk_models_model_35,
+    &short_pyramid_2p_saku_chunk_models_model_34,
+    &short_pyramid_2p_saku_chunk_models_model_33,
+    &short_pyramid_2p_saku_chunk_models_model_32,
+    &short_pyramid_2p_saku_chunk_models_model_31,
+    &short_pyramid_2p_saku_chunk_models_model_30,
+    &short_pyramid_2p_saku_chunk_models_model_29,
+    &short_pyramid_2p_saku_chunk_models_model_28,
+    &short_pyramid_2p_saku_chunk_models_model_27,
+    &short_pyramid_2p_saku_chunk_models_model_26,
+    &short_pyramid_2p_saku_chunk_models_model_25,
+    &short_pyramid_2p_saku_chunk_models_model_24,
+    &short_pyramid_2p_saku_chunk_models_model_23,
+    &short_pyramid_2p_saku_chunk_models_model_22,
+    &short_pyramid_2p_saku_chunk_models_model_21,
+    &short_pyramid_2p_saku_chunk_models_model_20,
+    &short_pyramid_2p_saku_chunk_models_model_19,
+    &short_pyramid_2p_saku_chunk_models_model_18,
+    &short_pyramid_2p_saku_chunk_models_model_17,
+    &short_pyramid_2p_saku_chunk_models_model_16,
+    &short_pyramid_2p_saku_chunk_models_model_15,
+    &short_pyramid_2p_saku_chunk_models_model_14,
+    &short_pyramid_2p_saku_chunk_models_model_13,
+    &short_pyramid_2p_saku_chunk_models_model_12,
+    &short_pyramid_2p_saku_chunk_models_model_11,
+    &short_pyramid_2p_saku_chunk_models_model_10,
+    &short_pyramid_2p_saku_chunk_models_model_09,
+    &short_pyramid_2p_saku_chunk_models_model_08,
+    &short_pyramid_2p_saku_chunk_models_model_07,
+    &short_pyramid_2p_saku_chunk_models_model_06,
+    &short_pyramid_2p_saku_chunk_models_model_05,
+    &short_pyramid_2p_saku_chunk_models_model_04,
+    &short_pyramid_2p_saku_chunk_models_model_03,
+    &short_pyramid_2p_saku_chunk_models_model_02,
+    &short_pyramid_2p_saku_chunk_models_model_01,
+    &short_pyramid_2p_textured_chunk_models_model_93,
+    &short_pyramid_2p_textured_chunk_models_model_92,
+    &short_pyramid_2p_textured_chunk_models_model_91,
+};
+
+extern NJS_TEXLIST short_pyramid_2p_textured_chunk_models_texture_list;
+
+NJS_TEXLIST *short_pyramid_2p_saku_chunk_models_texture_list_table[9] = {
+#include "assets/stg47D/short_pyramid_2p_saku_chunk_models_texture_list_table.inc"
+    short_pyramid_2p_saku_chunk_models_texture_list_table_fields_0(&short_pyramid_2p_textured_chunk_models_texture_list, &short_pyramid_2p_saku_chunk_models_texture_list),
+};

@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xd2fbc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xd2fe4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xd2fe8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xd2fec",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xd2ff0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_ninja_materials!.data:0xd280c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_ninja_materials"
+    },
+    {
+      "symbol": "egg_quarters_ginja_scene_assets_model_meshes_1_indices!.data:0xd2820",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_egg_quarters_ginja_scene_assets_model_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_quarters_ginja_scene_assets_model_points!.data:0xd288c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_egg_quarters_ginja_scene_assets_model_points"
+    },
+    {
+      "symbol": "egg_quarters_ginja_scene_assets_model_normals!.data:0xd2958",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_egg_quarters_ginja_scene_assets_model_normals"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_float_keys_1!.data:0xd2a84",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_float_keys_1"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_angle_keys_1!.data:0xd2ae4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_angle_keys_1"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_float_keys_2!.data:0xd2b24",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_float_keys_2"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_angle_keys_2!.data:0xd2b94",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_angle_keys_2"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_float_keys_3!.data:0xd2c04",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_float_keys_3"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_angle_keys_3!.data:0xd2c74",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_angle_keys_3"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_float_keys_4!.data:0xd2ce4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_float_keys_4"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_angle_keys_4!.data:0xd2d54",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_angle_keys_4"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_float_keys_5!.data:0xd2dc4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_float_keys_5"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_angle_keys_5!.data:0xd2e34",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_angle_keys_5"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_float_keys_6!.data:0xd2f40",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_float_keys_6"
+    },
+    {
+      "symbol": "egg_quarters_launcher_model_continuation_float_keys_7!.data:0xd2f60",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_quarters_launcher_model_continuation_float_keys_7"
+    },
+    {
+      "symbol": "family_points_01!.data:0xd2fc0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xd2fcc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xd2fd8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    }
+  ]
+}

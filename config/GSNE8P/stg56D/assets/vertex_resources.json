@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_vertex_01_model_polygon_commands!.data:0x276ec",
+      "format": "asset:Sint16:834",
+      "name": "ASSET_eternal_engine_2p_vertex_01_model_polygon_commands"
+    },
+    {
+      "symbol": "eternal_engine_2p_vertex_vertex_commands_01!.data:0x27d70",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_eternal_engine_2p_vertex_vertex_commands_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_vertex_02_model_polygon_commands!.data:0x2850c",
+      "format": "asset:Sint16:836",
+      "name": "ASSET_eternal_engine_2p_vertex_02_model_polygon_commands"
+    },
+    {
+      "symbol": "eternal_engine_2p_vertex_vertex_commands_02!.data:0x28b94",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_eternal_engine_2p_vertex_vertex_commands_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_vertex_03_model_polygon_commands!.data:0x29330",
+      "format": "asset:Sint16:1286",
+      "name": "ASSET_eternal_engine_2p_vertex_03_model_polygon_commands"
+    },
+    {
+      "symbol": "eternal_engine_2p_vertex_vertex_commands_03!.data:0x29d3c",
+      "format": "asset:CnkDiffuseStream215",
+      "name": "ASSET_eternal_engine_2p_vertex_vertex_commands_03"
+    }
+  ]
+}

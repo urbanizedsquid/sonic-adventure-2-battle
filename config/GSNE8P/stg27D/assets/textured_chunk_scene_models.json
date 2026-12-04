@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_textured_chunk_scene_models_signed_halfwords!.data:0x65f4c",
+      "format": "asset:Sint16:922",
+      "name": "ASSET_lost_colony_textured_chunk_scene_models_signed_halfwords"
+    },
+    {
+      "symbol": "lost_colony_textured_chunk_scene_models_vertex_commands!.data:0x66680",
+      "format": "asset:CnkDiffuseStream115",
+      "name": "ASSET_lost_colony_textured_chunk_scene_models_vertex_commands"
+    }
+  ]
+}

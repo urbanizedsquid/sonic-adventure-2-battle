@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_spawn_canyon_particle_fragment_float_four!.data:0x73e70",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_spawn_canyon_particle_fragment_float_four"
+    },
+    {
+      "symbol": "wildcanyon_scene_float_value!.data:0x73e6c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_73E6C"
+    },
+    {
+      "symbol": "wild_canyon_particle_split_parameters_float_values_1!.data:0x73e3c",
+      "format": "asset:f32:6",
+      "name": "ASSET_wild_canyon_particle_split_parameters_float_values_1"
+    },
+    {
+      "symbol": "wild_canyon_particle_split_parameters_float_values_2!.data:0x73e54",
+      "format": "asset:f32:6",
+      "name": "ASSET_wild_canyon_particle_split_parameters_float_values_2"
+    },
+    {
+      "symbol": "wild_canyon_particle_split_parameters_points!.data:0x73e30",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_wild_canyon_particle_split_parameters_points"
+    }
+  ]
+}

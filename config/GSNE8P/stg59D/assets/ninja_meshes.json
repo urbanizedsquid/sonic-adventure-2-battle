@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_ninja_meshes_01_vertices!.data:0x10bbc0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_death_chamber_2p_ninja_meshes_01_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_ninja_meshes_02_model_polygons!.data:0x10bd9c",
+      "format": "asset:Sint16:301",
+      "name": "ASSET_death_chamber_2p_ninja_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_ninja_meshes_02_vertices!.data:0x10bff8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_death_chamber_2p_ninja_meshes_02_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_textured_ground_enemy_chunk_model_04_polygon_commands!.data:0x10c474",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_lbl_59_data_10C474"
+    },
+    {
+      "symbol": "death_chamber_2p_ninja_meshes_vertices_03!.data:0x10c5e4",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_death_chamber_2p_ninja_meshes_vertices_03"
+    }
+  ]
+}

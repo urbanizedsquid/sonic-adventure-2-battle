@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_models_chunk_models_7_polygon_commands!.data:0xeb7cc",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_shared_chunk_models_chunk_models_7_polygon_commands"
+    },
+    {
+      "symbol": "mission_street_chunk_models_chunk_models_7_vertex_list!.data:0xebbc4",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_lbl_17_data_F3B8C"
+    }
+  ]
+}

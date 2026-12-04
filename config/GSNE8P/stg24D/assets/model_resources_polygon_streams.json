@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_model_resources_chunk_object_1_model_polygon_list!.data:0x77200",
+      "format": "asset:Sint16:926",
+      "name": "ASSET_eternal_engine_model_resources_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_chunk_object_2_model_polygon_list!.data:0x780e8",
+      "format": "asset:Sint16:926",
+      "name": "ASSET_eternal_engine_model_resources_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_vertex_list_1!.data:0x7793c",
+      "format": "asset:CnkDiffuseStream115",
+      "name": "ASSET_eternal_engine_model_resources_vertex_list_1"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_vertex_list_2!.data:0x78824",
+      "format": "asset:CnkDiffuseStream115",
+      "name": "ASSET_eternal_engine_model_resources_vertex_list_2"
+    }
+  ]
+}

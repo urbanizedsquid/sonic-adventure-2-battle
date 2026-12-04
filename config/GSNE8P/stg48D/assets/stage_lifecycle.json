@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "HiddenBase2pStageLifecycleFloatConstant_01!.rodata:0x378",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pStageLifecycleFloatConstant_01"
+    },
+    {
+      "symbol": "HiddenBase2pStageLifecycleFloatConstant_02!.rodata:0x37c",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pStageLifecycleFloatConstant_02"
+    },
+    {
+      "symbol": "HiddenBase2pStageLifecycleFloatConstant_03!.rodata:0x380",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pStageLifecycleFloatConstant_03"
+    },
+    {
+      "symbol": "HiddenBase2pStageLifecycleFloatConstant_04!.rodata:0x384",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pStageLifecycleFloatConstant_04"
+    },
+    {
+      "symbol": "HiddenBase2pStageLifecycleFloatConstant_05!.rodata:0x388",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pStageLifecycleFloatConstant_05"
+    },
+    {
+      "symbol": "HiddenBase2pStageLifecycleFloatConstant_06!.rodata:0x38c",
+      "format": "asset:f32",
+      "name": "ASSET_HiddenBase2pStageLifecycleFloatConstant_06"
+    }
+  ]
+}

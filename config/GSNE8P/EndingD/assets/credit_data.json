@@ -1,0 +1,1849 @@
+{
+  "members": [
+    {
+      "symbol": "CreditAlternateRollLineCount!.data:0x9818",
+      "format": "asset:s32",
+      "name": "ASSET_CreditAlternateRollLineCount"
+    },
+    {
+      "symbol": "CreditDarkPicture01Name!.data:0x85c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture01Name"
+    },
+    {
+      "symbol": "CreditDarkPicture02Name!.data:0x87c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture02Name"
+    },
+    {
+      "symbol": "CreditDarkPicture03Name!.data:0x89c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture03Name"
+    },
+    {
+      "symbol": "CreditDarkPicture04Name!.data:0x8bc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture04Name"
+    },
+    {
+      "symbol": "CreditDarkPicture05Name!.data:0x8dc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture05Name"
+    },
+    {
+      "symbol": "CreditDarkPicture06Name!.data:0x8fc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture06Name"
+    },
+    {
+      "symbol": "CreditDarkPicture07Name!.data:0x91c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture07Name"
+    },
+    {
+      "symbol": "CreditDarkPicture08Name!.data:0x93c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture08Name"
+    },
+    {
+      "symbol": "CreditDarkPicture09Name!.data:0x95c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture09Name"
+    },
+    {
+      "symbol": "CreditDarkPicture10Name!.data:0x97c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture10Name"
+    },
+    {
+      "symbol": "CreditDarkPicture11Name!.data:0x99c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture11Name"
+    },
+    {
+      "symbol": "CreditDarkPicture12Name!.data:0x9bc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture12Name"
+    },
+    {
+      "symbol": "CreditDarkPicture13Name!.data:0x9dc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture13Name"
+    },
+    {
+      "symbol": "CreditDarkPicture14Name!.data:0x9fc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture14Name"
+    },
+    {
+      "symbol": "CreditDarkPicture15Name!.data:0xa1c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture15Name"
+    },
+    {
+      "symbol": "CreditDarkPicture16Name!.data:0xa3c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture16Name"
+    },
+    {
+      "symbol": "CreditDarkPicture17Name!.data:0xa5c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture17Name"
+    },
+    {
+      "symbol": "CreditDarkPicture18Name!.data:0xa7c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture18Name"
+    },
+    {
+      "symbol": "CreditDarkPicture19Name!.data:0xa9c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture19Name"
+    },
+    {
+      "symbol": "CreditDarkPicture20Name!.data:0xabc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture20Name"
+    },
+    {
+      "symbol": "CreditDarkPicture21Name!.data:0xadc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture21Name"
+    },
+    {
+      "symbol": "CreditDarkPicture22Name!.data:0xafc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture22Name"
+    },
+    {
+      "symbol": "CreditDarkPicture23Name!.data:0xb1c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture23Name"
+    },
+    {
+      "symbol": "CreditDarkPicture24Name!.data:0xb3c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture24Name"
+    },
+    {
+      "symbol": "CreditDarkPicture25Name!.data:0xb5c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture25Name"
+    },
+    {
+      "symbol": "CreditDarkPicture26Name!.data:0xb7c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture26Name"
+    },
+    {
+      "symbol": "CreditDarkPicture27Name!.data:0xb9c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture27Name"
+    },
+    {
+      "symbol": "CreditDarkPicture28Name!.data:0xbbc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture28Name"
+    },
+    {
+      "symbol": "CreditDarkPicture29Name!.data:0xbdc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture29Name"
+    },
+    {
+      "symbol": "CreditDarkPicture30Name!.data:0xbfc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture30Name"
+    },
+    {
+      "symbol": "CreditDarkPicture31Name!.data:0xc1c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture31Name"
+    },
+    {
+      "symbol": "CreditDarkPicture32Name!.data:0xc3c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture32Name"
+    },
+    {
+      "symbol": "CreditDarkPicture33Name!.data:0xc5c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture33Name"
+    },
+    {
+      "symbol": "CreditDarkPicture34Name!.data:0xc7c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture34Name"
+    },
+    {
+      "symbol": "CreditDarkPicture35Name!.data:0xc9c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture35Name"
+    },
+    {
+      "symbol": "CreditDarkPicture36Name!.data:0xcbc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture36Name"
+    },
+    {
+      "symbol": "CreditDarkPicture37Name!.data:0xcdc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture37Name"
+    },
+    {
+      "symbol": "CreditDarkPicture38Name!.data:0xcfc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture38Name"
+    },
+    {
+      "symbol": "CreditDarkPicture39Name!.data:0xd1c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture39Name"
+    },
+    {
+      "symbol": "CreditDarkPicture40Name!.data:0xd3c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture40Name"
+    },
+    {
+      "symbol": "CreditDarkPicture41Name!.data:0xd5c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture41Name"
+    },
+    {
+      "symbol": "CreditDarkPicture42Name!.data:0xd7c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture42Name"
+    },
+    {
+      "symbol": "CreditDarkPicture43Name!.data:0xd9c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture43Name"
+    },
+    {
+      "symbol": "CreditDarkPicture44Name!.data:0xdbc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture44Name"
+    },
+    {
+      "symbol": "CreditDarkPicture45Name!.data:0xddc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture45Name"
+    },
+    {
+      "symbol": "CreditDarkPicture46Name!.data:0xdfc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture46Name"
+    },
+    {
+      "symbol": "CreditDarkPicture47Name!.data:0xe1c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditDarkPicture47Name"
+    },
+    {
+      "symbol": "CreditDarkPictureArchive!.data:0x1cc4",
+      "format": "asset:u8:9",
+      "name": "ASSET_CreditDarkPictureArchive"
+    },
+    {
+      "symbol": "CreditHeroPicture01Name!.data:0x1cc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture01Name"
+    },
+    {
+      "symbol": "CreditHeroPicture02Name!.data:0x1ec",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture02Name"
+    },
+    {
+      "symbol": "CreditHeroPicture03Name!.data:0x20c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture03Name"
+    },
+    {
+      "symbol": "CreditHeroPicture04Name!.data:0x22c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture04Name"
+    },
+    {
+      "symbol": "CreditHeroPicture05Name!.data:0x24c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture05Name"
+    },
+    {
+      "symbol": "CreditHeroPicture06Name!.data:0x26c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture06Name"
+    },
+    {
+      "symbol": "CreditHeroPicture07Name!.data:0x28c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture07Name"
+    },
+    {
+      "symbol": "CreditHeroPicture08Name!.data:0x2ac",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture08Name"
+    },
+    {
+      "symbol": "CreditHeroPicture09Name!.data:0x2cc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture09Name"
+    },
+    {
+      "symbol": "CreditHeroPicture10Name!.data:0x2ec",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture10Name"
+    },
+    {
+      "symbol": "CreditHeroPicture11Name!.data:0x30c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture11Name"
+    },
+    {
+      "symbol": "CreditHeroPicture12Name!.data:0x32c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture12Name"
+    },
+    {
+      "symbol": "CreditHeroPicture13Name!.data:0x34c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture13Name"
+    },
+    {
+      "symbol": "CreditHeroPicture14Name!.data:0x36c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture14Name"
+    },
+    {
+      "symbol": "CreditHeroPicture15Name!.data:0x38c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture15Name"
+    },
+    {
+      "symbol": "CreditHeroPicture16Name!.data:0x3ac",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture16Name"
+    },
+    {
+      "symbol": "CreditHeroPicture17Name!.data:0x3cc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture17Name"
+    },
+    {
+      "symbol": "CreditHeroPicture18Name!.data:0x3ec",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture18Name"
+    },
+    {
+      "symbol": "CreditHeroPicture19Name!.data:0x40c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture19Name"
+    },
+    {
+      "symbol": "CreditHeroPicture20Name!.data:0x42c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture20Name"
+    },
+    {
+      "symbol": "CreditHeroPicture21Name!.data:0x44c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture21Name"
+    },
+    {
+      "symbol": "CreditHeroPicture22Name!.data:0x46c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture22Name"
+    },
+    {
+      "symbol": "CreditHeroPicture23Name!.data:0x48c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture23Name"
+    },
+    {
+      "symbol": "CreditHeroPicture24Name!.data:0x4ac",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture24Name"
+    },
+    {
+      "symbol": "CreditHeroPicture25Name!.data:0x4cc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture25Name"
+    },
+    {
+      "symbol": "CreditHeroPicture26Name!.data:0x4ec",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture26Name"
+    },
+    {
+      "symbol": "CreditHeroPicture27Name!.data:0x50c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture27Name"
+    },
+    {
+      "symbol": "CreditHeroPicture28Name!.data:0x52c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture28Name"
+    },
+    {
+      "symbol": "CreditHeroPicture29Name!.data:0x54c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture29Name"
+    },
+    {
+      "symbol": "CreditHeroPicture30Name!.data:0x56c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture30Name"
+    },
+    {
+      "symbol": "CreditHeroPicture31Name!.data:0x58c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture31Name"
+    },
+    {
+      "symbol": "CreditHeroPicture32Name!.data:0x5ac",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture32Name"
+    },
+    {
+      "symbol": "CreditHeroPicture33Name!.data:0x5cc",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture33Name"
+    },
+    {
+      "symbol": "CreditHeroPicture34Name!.data:0x5ec",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture34Name"
+    },
+    {
+      "symbol": "CreditHeroPicture35Name!.data:0x60c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture35Name"
+    },
+    {
+      "symbol": "CreditHeroPicture36Name!.data:0x62c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture36Name"
+    },
+    {
+      "symbol": "CreditHeroPicture37Name!.data:0x64c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture37Name"
+    },
+    {
+      "symbol": "CreditHeroPicture38Name!.data:0x66c",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditHeroPicture38Name"
+    },
+    {
+      "symbol": "CreditHeroPictureArchive!.data:0x1cb8",
+      "format": "asset:u8:9",
+      "name": "ASSET_CreditHeroPictureArchive"
+    },
+    {
+      "symbol": "CreditRollLineCount!.data:0x9814",
+      "format": "asset:s32",
+      "name": "ASSET_CreditRollLineCount"
+    },
+    {
+      "symbol": "CreditRollTaskName!.data:0x1c9c",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditRollTaskName"
+    },
+    {
+      "symbol": "CreditStaffRollArchive!.data:0x1cac",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditStaffRollArchive"
+    },
+    {
+      "symbol": "CreditStaffTextureCopylightName!.data:0x38",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureCopylightName"
+    },
+    {
+      "symbol": "CreditStaffTextureLogo10thName!.data:0x58",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureLogo10thName"
+    },
+    {
+      "symbol": "CreditStaffTextureLogoAdxName!.data:0x78",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureLogoAdxName"
+    },
+    {
+      "symbol": "CreditStaffTextureLogoS78Name!.data:0x98",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureLogoS78Name"
+    },
+    {
+      "symbol": "CreditStaffTextureLogoSoapName!.data:0xb8",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureLogoSoapName"
+    },
+    {
+      "symbol": "CreditStaffTextureLogoSofdecName!.data:0xd8",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureLogoSofdecName"
+    },
+    {
+      "symbol": "CreditStaffTextureMojiAllName!.data:0xf8",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureMojiAllName"
+    },
+    {
+      "symbol": "CreditStaffTextureSegalogoName!.data:0x118",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureSegalogoName"
+    },
+    {
+      "symbol": "CreditStaffTextureTeamlogoName!.data:0x138",
+      "format": "asset:u8:29",
+      "name": "ASSET_CreditStaffTextureTeamlogoName"
+    },
+    {
+      "symbol": "CreditText100p!.data:0x2618",
+      "format": "asset:u8:5",
+      "name": "ASSET_CreditText100p"
+    },
+    {
+      "symbol": "CreditTextAkinoriNishiyama!.data:0x20e0",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextAkinoriNishiyama"
+    },
+    {
+      "symbol": "CreditTextArtDirector!.data:0x1d04",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextArtDirector"
+    },
+    {
+      "symbol": "CreditTextArtists!.data:0x204c",
+      "format": "asset:u8:8",
+      "name": "ASSET_CreditTextArtists"
+    },
+    {
+      "symbol": "CreditTextAssistantProductManager!.data:0x2d1c",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextAssistantProductManager"
+    },
+    {
+      "symbol": "CreditTextAtsukiMurata!.data:0x2714",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextAtsukiMurata"
+    },
+    {
+      "symbol": "CreditTextAtsushiKosugiBeatOnBeat!.data:0x2314",
+      "format": "asset:u8:30",
+      "name": "ASSET_CreditTextAtsushiKosugiBeatOnBeat"
+    },
+    {
+      "symbol": "CreditTextAtsushiSaito!.data:0x1f94",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextAtsushiSaito"
+    },
+    {
+      "symbol": "CreditTextAtsushiSakurai!.data:0x2a5c",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextAtsushiSakurai"
+    },
+    {
+      "symbol": "CreditTextAudeDonnan!.data:0x2da4",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextAudeDonnan"
+    },
+    {
+      "symbol": "CreditTextAvatarStudioNyUsa!.data:0x2398",
+      "format": "asset:u8:25",
+      "name": "ASSET_CreditTextAvatarStudioNyUsa"
+    },
+    {
+      "symbol": "CreditTextBobbyWhite!.data:0x218c",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextBobbyWhite"
+    },
+    {
+      "symbol": "CreditTextCameraSystemProgrammer!.data:0x1e0c",
+      "format": "asset:u8:25",
+      "name": "ASSET_CreditTextCameraSystemProgrammer"
+    },
+    {
+      "symbol": "CreditTextCanAmRecordersCaUsa!.data:0x237c",
+      "format": "asset:u8:28",
+      "name": "ASSET_CreditTextCanAmRecordersCaUsa"
+    },
+    {
+      "symbol": "CreditTextCgMovieCoordinator!.data:0x2174",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextCgMovieCoordinator"
+    },
+    {
+      "symbol": "CreditTextCgMovieDirector!.data:0x2160",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextCgMovieDirector"
+    },
+    {
+      "symbol": "CreditTextCgMovieProducer!.data:0x213c",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextCgMovieProducer"
+    },
+    {
+      "symbol": "CreditTextCgMovieProduction!.data:0x2198",
+      "format": "asset:u8:20",
+      "name": "ASSET_CreditTextCgMovieProduction"
+    },
+    {
+      "symbol": "CreditTextChaoDirector!.data:0x1d68",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextChaoDirector"
+    },
+    {
+      "symbol": "CreditTextChaoMain!.data:0x1fdc",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextChaoMain"
+    },
+    {
+      "symbol": "CreditTextChaoProgrammers!.data:0x2014",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextChaoProgrammers"
+    },
+    {
+      "symbol": "CreditTextChieMaekawa!.data:0x2e38",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextChieMaekawa"
+    },
+    {
+      "symbol": "CreditTextChifumiKarasawaMitStudio!.data:0x24a4",
+      "format": "asset:u8:30",
+      "name": "ASSET_CreditTextChifumiKarasawaMitStudio"
+    },
+    {
+      "symbol": "CreditTextChikaoOtsuka!.data:0x27c8",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextChikaoOtsuka"
+    },
+    {
+      "symbol": "CreditTextConnerBringas!.data:0x28c0",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextConnerBringas"
+    },
+    {
+      "symbol": "CreditTextCooperationWith!.data:0x2f84",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextCooperationWith"
+    },
+    {
+      "symbol": "CreditTextCordSmith!.data:0x2d38",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextCordSmith"
+    },
+    {
+      "symbol": "CreditTextCriMiddlewareCoLtd!.data:0x2a04",
+      "format": "asset:u8:27",
+      "name": "ASSET_CreditTextCriMiddlewareCoLtd"
+    },
+    {
+      "symbol": "CreditTextDaizoKinoshita!.data:0x1ed4",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextDaizoKinoshita"
+    },
+    {
+      "symbol": "CreditTextDavidHumphry!.data:0x28b0",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextDavidHumphry"
+    },
+    {
+      "symbol": "CreditTextDeemBristow!.data:0x28e0",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextDeemBristow"
+    },
+    {
+      "symbol": "CreditTextDevelopedBy!.data:0x2f98",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextDevelopedBy"
+    },
+    {
+      "symbol": "CreditTextDirector!.data:0x1ce8",
+      "format": "asset:u8:9",
+      "name": "ASSET_CreditTextDirector"
+    },
+    {
+      "symbol": "CreditTextDirectorOfPd!.data:0x2d74",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextDirectorOfPd"
+    },
+    {
+      "symbol": "CreditTextDreamcastInc!.data:0x2c3c",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextDreamcastInc"
+    },
+    {
+      "symbol": "CreditTextEitaroToyoda!.data:0x1dfc",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextEitaroToyoda"
+    },
+    {
+      "symbol": "CreditTextElaraDistler!.data:0x293c",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextElaraDistler"
+    },
+    {
+      "symbol": "CreditTextEnemyCharacterDesigners!.data:0x1f24",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextEnemyCharacterDesigners"
+    },
+    {
+      "symbol": "CreditTextEnemyGameDesigners!.data:0x1ee4",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextEnemyGameDesigners"
+    },
+    {
+      "symbol": "CreditTextEnemyProgrammers!.data:0x1efc",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextEnemyProgrammers"
+    },
+    {
+      "symbol": "CreditTextEnglishCharacterVoices!.data:0x2874",
+      "format": "asset:u8:25",
+      "name": "ASSET_CreditTextEnglishCharacterVoices"
+    },
+    {
+      "symbol": "CreditTextEntertainmentInc!.data:0x2698",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextEntertainmentInc"
+    },
+    {
+      "symbol": "CreditTextErikoKimura!.data:0x2830",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextErikoKimura"
+    },
+    {
+      "symbol": "CreditTextEtsukoKozakura!.data:0x2750",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextEtsukoKozakura"
+    },
+    {
+      "symbol": "CreditTextEventSceneArtists!.data:0x1f80",
+      "format": "asset:u8:20",
+      "name": "ASSET_CreditTextEventSceneArtists"
+    },
+    {
+      "symbol": "CreditTextEverettBradley!.data:0x262c",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextEverettBradley"
+    },
+    {
+      "symbol": "CreditTextExecutiveCoordinator!.data:0x2c58",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextExecutiveCoordinator"
+    },
+    {
+      "symbol": "CreditTextExecutiveManagement!.data:0x2ab8",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextExecutiveManagement"
+    },
+    {
+      "symbol": "CreditTextExecutiveProducer!.data:0x2f64",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextExecutiveProducer"
+    },
+    {
+      "symbol": "CreditTextExecutiveSoundCoordinator!.data:0x21e4",
+      "format": "asset:u8:28",
+      "name": "ASSET_CreditTextExecutiveSoundCoordinator"
+    },
+    {
+      "symbol": "CreditTextFieldArtDirector!.data:0x1e6c",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextFieldArtDirector"
+    },
+    {
+      "symbol": "CreditTextFieldArtists!.data:0x1e94",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextFieldArtists"
+    },
+    {
+      "symbol": "CreditTextFieldDesigners!.data:0x1dec",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextFieldDesigners"
+    },
+    {
+      "symbol": "CreditTextFieldProgrammers!.data:0x1e3c",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextFieldProgrammers"
+    },
+    {
+      "symbol": "CreditTextFlavaEntertainment!.data:0x2350",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextFlavaEntertainment"
+    },
+    {
+      "symbol": "CreditTextFumieKumatani!.data:0x2224",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextFumieKumatani"
+    },
+    {
+      "symbol": "CreditTextGameDesigners!.data:0x20f4",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextGameDesigners"
+    },
+    {
+      "symbol": "CreditTextGregDrumheller!.data:0x2e78",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextGregDrumheller"
+    },
+    {
+      "symbol": "CreditTextGregThomas!.data:0x2e58",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextGregThomas"
+    },
+    {
+      "symbol": "CreditTextGwenMarker!.data:0x2d44",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextGwenMarker"
+    },
+    {
+      "symbol": "CreditTextHeigoTani!.data:0x2334",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextHeigoTani"
+    },
+    {
+      "symbol": "CreditTextHidekiSato!.data:0x2ad0",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextHidekiSato"
+    },
+    {
+      "symbol": "CreditTextHidekiYohkaichiya!.data:0x2b38",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextHidekiYohkaichiya"
+    },
+    {
+      "symbol": "CreditTextHirokazuAkashi!.data:0x2460",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextHirokazuAkashi"
+    },
+    {
+      "symbol": "CreditTextHirokiOsawa!.data:0x2c1c",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextHirokiOsawa"
+    },
+    {
+      "symbol": "CreditTextHiroshiNishiyama!.data:0x1e80",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextHiroshiNishiyama"
+    },
+    {
+      "symbol": "CreditTextHiroyukiInage!.data:0x27f4",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextHiroyukiInage"
+    },
+    {
+      "symbol": "CreditTextHiroyukiMiyazaki!.data:0x2b14",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextHiroyukiMiyazaki"
+    },
+    {
+      "symbol": "CreditTextHiroyukiWatanabe!.data:0x2f0c",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextHiroyukiWatanabe"
+    },
+    {
+      "symbol": "CreditTextIsaoKikuchiWmjStudio!.data:0x25c8",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextIsaoKikuchiWmjStudio"
+    },
+    {
+      "symbol": "CreditTextIsaoOkawa!.data:0x2f78",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextIsaoOkawa"
+    },
+    {
+      "symbol": "CreditTextJaneThompson!.data:0x2e88",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextJaneThompson"
+    },
+    {
+      "symbol": "CreditTextJapaneseCharacterVoices!.data:0x26d8",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextJapaneseCharacterVoices"
+    },
+    {
+      "symbol": "CreditTextJennyDouillard!.data:0x28d0",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextJennyDouillard"
+    },
+    {
+      "symbol": "CreditTextJimPride!.data:0x2df8",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextJimPride"
+    },
+    {
+      "symbol": "CreditTextJinShimazaki!.data:0x2c80",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextJinShimazaki"
+    },
+    {
+      "symbol": "CreditTextJohnnyGioeli!.data:0x225c",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextJohnnyGioeli"
+    },
+    {
+      "symbol": "CreditTextJunIchiKanemaru!.data:0x26f4",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextJunIchiKanemaru"
+    },
+    {
+      "symbol": "CreditTextJunSenoue!.data:0x1d9c",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextJunSenoue"
+    },
+    {
+      "symbol": "CreditTextKaoriAso!.data:0x27ac",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextKaoriAso"
+    },
+    {
+      "symbol": "CreditTextKatsSato!.data:0x2d84",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextKatsSato"
+    },
+    {
+      "symbol": "CreditTextKatsumiYabuno!.data:0x2a30",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextKatsumiYabuno"
+    },
+    {
+      "symbol": "CreditTextKazSilver!.data:0x25fc",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextKazSilver"
+    },
+    {
+      "symbol": "CreditTextKazukoIto!.data:0x2054",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextKazukoIto"
+    },
+    {
+      "symbol": "CreditTextKazuyukiHoshino!.data:0x1d14",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextKazuyukiHoshino"
+    },
+    {
+      "symbol": "CreditTextKeikoLull!.data:0x2ea8",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextKeikoLull"
+    },
+    {
+      "symbol": "CreditTextKeithPalmer!.data:0x2150",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextKeithPalmer"
+    },
+    {
+      "symbol": "CreditTextKengoMikoshiba!.data:0x2a40",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextKengoMikoshiba"
+    },
+    {
+      "symbol": "CreditTextKenichiFujiwara!.data:0x2ef8",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextKenichiFujiwara"
+    },
+    {
+      "symbol": "CreditTextKenichiTokoi!.data:0x2234",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextKenichiTokoi"
+    },
+    {
+      "symbol": "CreditTextKenjiMiyamotoAtticArcade!.data:0x24e0",
+      "format": "asset:u8:30",
+      "name": "ASSET_CreditTextKenjiMiyamotoAtticArcade"
+    },
+    {
+      "symbol": "CreditTextKinryuArimoto!.data:0x2770",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextKinryuArimoto"
+    },
+    {
+      "symbol": "CreditTextKirkYano!.data:0x2454",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextKirkYano"
+    },
+    {
+      "symbol": "CreditTextKiyoshiYoshidaMitGathering!.data:0x2564",
+      "format": "asset:u8:32",
+      "name": "ASSET_CreditTextKiyoshiYoshidaMitGathering"
+    },
+    {
+      "symbol": "CreditTextKlaytonVorlick!.data:0x2cd8",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextKlaytonVorlick"
+    },
+    {
+      "symbol": "CreditTextKojiOgino!.data:0x1e50",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextKojiOgino"
+    },
+    {
+      "symbol": "CreditTextKoujiOchiai!.data:0x279c",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextKoujiOchiai"
+    },
+    {
+      "symbol": "CreditTextKoujiYusa!.data:0x2708",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextKoujiYusa"
+    },
+    {
+      "symbol": "CreditTextKuniyoMatsumoto!.data:0x2db0",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextKuniyoMatsumoto"
+    },
+    {
+      "symbol": "CreditTextKyokoDrumheller!.data:0x2cc4",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextKyokoDrumheller"
+    },
+    {
+      "symbol": "CreditTextLaniMinella!.data:0x28f0",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextLaniMinella"
+    },
+    {
+      "symbol": "CreditTextLeadChaoArtist!.data:0x2038",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextLeadChaoArtist"
+    },
+    {
+      "symbol": "CreditTextLeadChaoProgrammer!.data:0x1fe8",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextLeadChaoProgrammer"
+    },
+    {
+      "symbol": "CreditTextLeadEventArtist!.data:0x1f58",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextLeadEventArtist"
+    },
+    {
+      "symbol": "CreditTextLeadProgrammer!.data:0x2104",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextLeadProgrammer"
+    },
+    {
+      "symbol": "CreditTextLeadTesterMattBrooks!.data:0x2dc4",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextLeadTesterMattBrooks"
+    },
+    {
+      "symbol": "CreditTextLeadTesterStevePeck!.data:0x2ce8",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextLeadTesterStevePeck"
+    },
+    {
+      "symbol": "CreditTextLethalSounds!.data:0x297c",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextLethalSounds"
+    },
+    {
+      "symbol": "CreditTextLibrarySupport!.data:0x29d0",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextLibrarySupport"
+    },
+    {
+      "symbol": "CreditTextLocalizationProducer!.data:0x2c90",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextLocalizationProducer"
+    },
+    {
+      "symbol": "CreditTextLyrics!.data:0x2254",
+      "format": "asset:u8:7",
+      "name": "ASSET_CreditTextLyrics"
+    },
+    {
+      "symbol": "CreditTextLyricsTranslation!.data:0x264c",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextLyricsTranslation"
+    },
+    {
+      "symbol": "CreditTextMainProgrammer!.data:0x1d28",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextMainProgrammer"
+    },
+    {
+      "symbol": "CreditTextMakikoNishimura!.data:0x1f10",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextMakikoNishimura"
+    },
+    {
+      "symbol": "CreditTextMakotoSuzukiCompozila!.data:0x2548",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextMakotoSuzukiCompozila"
+    },
+    {
+      "symbol": "CreditTextMakotoYonezu!.data:0x1fb4",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextMakotoYonezu"
+    },
+    {
+      "symbol": "CreditTextMamiHorikoshi!.data:0x2780",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextMamiHorikoshi"
+    },
+    {
+      "symbol": "CreditTextManabuFukuda!.data:0x2a6c",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextManabuFukuda"
+    },
+    {
+      "symbol": "CreditTextManualProduction!.data:0x2be0",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextManualProduction"
+    },
+    {
+      "symbol": "CreditTextMarcBiagi!.data:0x2910",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextMarcBiagi"
+    },
+    {
+      "symbol": "CreditTextMarikoTakeda!.data:0x2bd0",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextMarikoTakeda"
+    },
+    {
+      "symbol": "CreditTextMarketing!.data:0x2b60",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextMarketing"
+    },
+    {
+      "symbol": "CreditTextMarlonSaunders!.data:0x2608",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextMarlonSaunders"
+    },
+    {
+      "symbol": "CreditTextMasaeHirosawa!.data:0x2f54",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextMasaeHirosawa"
+    },
+    {
+      "symbol": "CreditTextMasahiroFukuharaMitStudio!.data:0x2484",
+      "format": "asset:u8:31",
+      "name": "ASSET_CreditTextMasahiroFukuharaMitStudio"
+    },
+    {
+      "symbol": "CreditTextMasakazuHiroishi!.data:0x2534",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextMasakazuHiroishi"
+    },
+    {
+      "symbol": "CreditTextMasakazuMiura!.data:0x2098",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextMasakazuMiura"
+    },
+    {
+      "symbol": "CreditTextMasanaoMaeda!.data:0x2b04",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextMasanaoMaeda"
+    },
+    {
+      "symbol": "CreditTextMasanobuYamamoto!.data:0x2070",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextMasanobuYamamoto"
+    },
+    {
+      "symbol": "CreditTextMasaoOshimi!.data:0x2a20",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextMasaoOshimi"
+    },
+    {
+      "symbol": "CreditTextMasaruSetsumaru!.data:0x22a8",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextMasaruSetsumaru"
+    },
+    {
+      "symbol": "CreditTextMasteringEngineer!.data:0x25b4",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextMasteringEngineer"
+    },
+    {
+      "symbol": "CreditTextMasteringStudio!.data:0x2584",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextMasteringStudio"
+    },
+    {
+      "symbol": "CreditTextMathewQuaeck!.data:0x2e04",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextMathewQuaeck"
+    },
+    {
+      "symbol": "CreditTextMattBrooks!.data:0x2dd0",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextMattBrooks"
+    },
+    {
+      "symbol": "CreditTextMattKarnes!.data:0x26cc",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextMattKarnes"
+    },
+    {
+      "symbol": "CreditTextMediaCommunicationTeam!.data:0x2bb4",
+      "format": "asset:u8:25",
+      "name": "ASSET_CreditTextMediaCommunicationTeam"
+    },
+    {
+      "symbol": "CreditTextMichikazuTamamura!.data:0x1f6c",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextMichikazuTamamura"
+    },
+    {
+      "symbol": "CreditTextMiddlewareSupport!.data:0x29f0",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextMiddlewareSupport"
+    },
+    {
+      "symbol": "CreditTextMiniGameProgrammer!.data:0x2124",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextMiniGameProgrammer"
+    },
+    {
+      "symbol": "CreditTextMitStudioTokyoJapan!.data:0x23ec",
+      "format": "asset:u8:27",
+      "name": "ASSET_CreditTextMitStudioTokyoJapan"
+    },
+    {
+      "symbol": "CreditTextMitsuruTakahashi!.data:0x2b6c",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextMitsuruTakahashi"
+    },
+    {
+      "symbol": "CreditTextMoetNishioBeatOnBeat!.data:0x2518",
+      "format": "asset:u8:27",
+      "name": "ASSET_CreditTextMoetNishioBeatOnBeat"
+    },
+    {
+      "symbol": "CreditTextMoriahAngeline!.data:0x2900",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextMoriahAngeline"
+    },
+    {
+      "symbol": "CreditTextMotionCaptureStudio!.data:0x2670",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextMotionCaptureStudio"
+    },
+    {
+      "symbol": "CreditTextMotionCaptureSupervisor!.data:0x26b0",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextMotionCaptureSupervisor"
+    },
+    {
+      "symbol": "CreditTextMusicAndLyrics!.data:0x2210",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextMusicAndLyrics"
+    },
+    {
+      "symbol": "CreditTextMusicProducedBy!.data:0x2300",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextMusicProducedBy"
+    },
+    {
+      "symbol": "CreditTextNanakoYarimizu!.data:0x1fa4",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextNanakoYarimizu"
+    },
+    {
+      "symbol": "CreditTextNaokoOoka!.data:0x2b94",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextNaokoOoka"
+    },
+    {
+      "symbol": "CreditTextNobuhikoHonda!.data:0x1ea4",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextNobuhikoHonda"
+    },
+    {
+      "symbol": "CreditTextNobutoshiKanna!.data:0x2724",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextNobutoshiKanna"
+    },
+    {
+      "symbol": "CreditTextNozomiYamauchi!.data:0x2f20",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextNozomiYamauchi"
+    },
+    {
+      "symbol": "CreditTextOmnibusJapan!.data:0x284c",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextOmnibusJapan"
+    },
+    {
+      "symbol": "CreditTextOriginalGameSega!.data:0x2fb8",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextOriginalGameSega"
+    },
+    {
+      "symbol": "CreditTextOsamuSato!.data:0x2a7c",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextOsamuSato"
+    },
+    {
+      "symbol": "CreditTextOsamuShibamiya!.data:0x2ca8",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextOsamuShibamiya"
+    },
+    {
+      "symbol": "CreditTextPaulShortino!.data:0x2278",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextPaulShortino"
+    },
+    {
+      "symbol": "CreditTextPeterMoore!.data:0x2c4c",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextPeterMoore"
+    },
+    {
+      "symbol": "CreditTextPlanetToPlanetNyUsa!.data:0x23b4",
+      "format": "asset:u8:28",
+      "name": "ASSET_CreditTextPlanetToPlanetNyUsa"
+    },
+    {
+      "symbol": "CreditTextPlayerCharacterDesigners!.data:0x1da8",
+      "format": "asset:u8:27",
+      "name": "ASSET_CreditTextPlayerCharacterDesigners"
+    },
+    {
+      "symbol": "CreditTextPlayerCharacterProgrammer!.data:0x1dd0",
+      "format": "asset:u8:28",
+      "name": "ASSET_CreditTextPlayerCharacterProgrammer"
+    },
+    {
+      "symbol": "CreditTextPostrecordingEditors!.data:0x2958",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextPostrecordingEditors"
+    },
+    {
+      "symbol": "CreditTextPresentedBy!.data:0x2fa8",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextPresentedBy"
+    },
+    {
+      "symbol": "CreditTextProducer!.data:0x1cd0",
+      "format": "asset:u8:9",
+      "name": "ASSET_CreditTextProducer"
+    },
+    {
+      "symbol": "CreditTextProducersManager!.data:0x2d90",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextProducersManager"
+    },
+    {
+      "symbol": "CreditTextProductCoordinator!.data:0x20cc",
+      "format": "asset:u8:20",
+      "name": "ASSET_CreditTextProductCoordinator"
+    },
+    {
+      "symbol": "CreditTextProductManager!.data:0x2d00",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextProductManager"
+    },
+    {
+      "symbol": "CreditTextProductMarketingManager!.data:0x2ddc",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextProductMarketingManager"
+    },
+    {
+      "symbol": "CreditTextProductSupport!.data:0x29c0",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextProductSupport"
+    },
+    {
+      "symbol": "CreditTextProgramSupport!.data:0x2060",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextProgramSupport"
+    },
+    {
+      "symbol": "CreditTextPromotionManagement!.data:0x2aec",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextPromotionManagement"
+    },
+    {
+      "symbol": "CreditTextPublicRelations!.data:0x2ba0",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextPublicRelations"
+    },
+    {
+      "symbol": "CreditTextRecording!.data:0x2840",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextRecording"
+    },
+    {
+      "symbol": "CreditTextRecordingCoordination!.data:0x2500",
+      "format": "asset:u8:23",
+      "name": "ASSET_CreditTextRecordingCoordination"
+    },
+    {
+      "symbol": "CreditTextRecordingCoordinator!.data:0x285c",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextRecordingCoordinator"
+    },
+    {
+      "symbol": "CreditTextRecordingEngineers!.data:0x2424",
+      "format": "asset:u8:20",
+      "name": "ASSET_CreditTextRecordingEngineers"
+    },
+    {
+      "symbol": "CreditTextRecordingStudios!.data:0x2368",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextRecordingStudios"
+    },
+    {
+      "symbol": "CreditTextRickBowman!.data:0x2970",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextRickBowman"
+    },
+    {
+      "symbol": "CreditTextRobAlvarez!.data:0x2d10",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextRobAlvarez"
+    },
+    {
+      "symbol": "CreditTextRoyHendrickson!.data:0x2444",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextRoyHendrickson"
+    },
+    {
+      "symbol": "CreditTextRumiOchiai!.data:0x2744",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextRumiOchiai"
+    },
+    {
+      "symbol": "CreditTextRyanDrummond!.data:0x2890",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextRyanDrummond"
+    },
+    {
+      "symbol": "CreditTextRyoGoubara!.data:0x2a50",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextRyoGoubara"
+    },
+    {
+      "symbol": "CreditTextSachikoKawamura!.data:0x1d78",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextSachikoKawamura"
+    },
+    {
+      "symbol": "CreditTextSandyCastagnola!.data:0x2e64",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextSandyCastagnola"
+    },
+    {
+      "symbol": "CreditTextSatoruIzakiMitStudio!.data:0x24c4",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextSatoruIzakiMitStudio"
+    },
+    {
+      "symbol": "CreditTextSatoshiOkano!.data:0x2ec4",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextSatoshiOkano"
+    },
+    {
+      "symbol": "CreditTextSawakoSogabe!.data:0x2e48",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextSawakoSogabe"
+    },
+    {
+      "symbol": "CreditTextScenarioWriter!.data:0x1d48",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextScenarioWriter"
+    },
+    {
+      "symbol": "CreditTextScottDreier!.data:0x28a0",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextScottDreier"
+    },
+    {
+      "symbol": "CreditTextSegaCorporation!.data:0x2aa4",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextSegaCorporation"
+    },
+    {
+      "symbol": "CreditTextSegaEuropeLtd!.data:0x2d50",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextSegaEuropeLtd"
+    },
+    {
+      "symbol": "CreditTextSegaNinjaTeam!.data:0x29e0",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextSegaNinjaTeam"
+    },
+    {
+      "symbol": "CreditTextSegaOfAmerica!.data:0x2c2c",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextSegaOfAmerica"
+    },
+    {
+      "symbol": "CreditTextSeijiroSannabe!.data:0x2b28",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextSeijiroSannabe"
+    },
+    {
+      "symbol": "CreditTextShellyFox!.data:0x294c",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextShellyFox"
+    },
+    {
+      "symbol": "CreditTextShigeharuIsoda!.data:0x22d4",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextShigeharuIsoda"
+    },
+    {
+      "symbol": "CreditTextShinobuShindo!.data:0x2660",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextShinobuShindo"
+    },
+    {
+      "symbol": "CreditTextShinobuToyoda!.data:0x2c70",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextShinobuToyoda"
+    },
+    {
+      "symbol": "CreditTextShinyaMatsunami!.data:0x2e24",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextShinyaMatsunami"
+    },
+    {
+      "symbol": "CreditTextShiroMaekawa!.data:0x1d58",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextShiroMaekawa"
+    },
+    {
+      "symbol": "CreditTextShunHosaka!.data:0x2a98",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextShunHosaka"
+    },
+    {
+      "symbol": "CreditTextShunNakamura!.data:0x2ee8",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextShunNakamura"
+    },
+    {
+      "symbol": "CreditTextSingers!.data:0x25e4",
+      "format": "asset:u8:8",
+      "name": "ASSET_CreditTextSingers"
+    },
+    {
+      "symbol": "CreditTextSonicteamSega2001!.data:0x2fd0",
+      "format": "asset:u8:27",
+      "name": "ASSET_CreditTextSonicteamSega2001"
+    },
+    {
+      "symbol": "CreditTextSoundDesignedBy!.data:0x21c0",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextSoundDesignedBy"
+    },
+    {
+      "symbol": "CreditTextSoundDirector!.data:0x1d8c",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextSoundDirector"
+    },
+    {
+      "symbol": "CreditTextSoundEffects!.data:0x2288",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextSoundEffects"
+    },
+    {
+      "symbol": "CreditTextSoundEffectsProgrammer!.data:0x22e4",
+      "format": "asset:u8:25",
+      "name": "ASSET_CreditTextSoundEffectsProgrammer"
+    },
+    {
+      "symbol": "CreditTextSoundTechnicalSupport!.data:0x22bc",
+      "format": "asset:u8:24",
+      "name": "ASSET_CreditTextSoundTechnicalSupport"
+    },
+    {
+      "symbol": "CreditTextSpecialThanks!.data:0x2e14",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextSpecialThanks"
+    },
+    {
+      "symbol": "CreditTextSteveBrodie!.data:0x291c",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextSteveBrodie"
+    },
+    {
+      "symbol": "CreditTextStevePeck!.data:0x2cf4",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextStevePeck"
+    },
+    {
+      "symbol": "CreditTextStoryEventDesigner!.data:0x1f40",
+      "format": "asset:u8:21",
+      "name": "ASSET_CreditTextStoryEventDesigner"
+    },
+    {
+      "symbol": "CreditTextStoryEventProgrammer!.data:0x1fc4",
+      "format": "asset:u8:23",
+      "name": "ASSET_CreditTextStoryEventProgrammer"
+    },
+    {
+      "symbol": "CreditTextSueWakefield!.data:0x292c",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextSueWakefield"
+    },
+    {
+      "symbol": "CreditTextSuper78CaUsa!.data:0x21ac",
+      "format": "asset:u8:20",
+      "name": "ASSET_CreditTextSuper78CaUsa"
+    },
+    {
+      "symbol": "CreditTextTabithaFair!.data:0x263c",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextTabithaFair"
+    },
+    {
+      "symbol": "CreditTextTaekoKawata!.data:0x2734",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextTaekoKawata"
+    },
+    {
+      "symbol": "CreditTextTakaakiSaito!.data:0x2028",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextTakaakiSaito"
+    },
+    {
+      "symbol": "CreditTextTakahiroHamano!.data:0x2114",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextTakahiroHamano"
+    },
+    {
+      "symbol": "CreditTextTakahiroKudo!.data:0x1ec4",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextTakahiroKudo"
+    },
+    {
+      "symbol": "CreditTextTakashiEndoh!.data:0x2298",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextTakashiEndoh"
+    },
+    {
+      "symbol": "CreditTextTakashiIizuka!.data:0x1cf4",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextTakashiIizuka"
+    },
+    {
+      "symbol": "CreditTextTakashiNishimura!.data:0x2c08",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextTakashiNishimura"
+    },
+    {
+      "symbol": "CreditTextTakashiNozawa!.data:0x2a88",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextTakashiNozawa"
+    },
+    {
+      "symbol": "CreditTextTakayoshiUmeno!.data:0x2340",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextTakayoshiUmeno"
+    },
+    {
+      "symbol": "CreditTextTakeshiSakakibara!.data:0x1e28",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextTakeshiSakakibara"
+    },
+    {
+      "symbol": "CreditTextTargetLaboratoryInc!.data:0x29a4",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextTargetLaboratoryInc"
+    },
+    {
+      "symbol": "CreditTextTedPoley!.data:0x226c",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextTedPoley"
+    },
+    {
+      "symbol": "CreditTextTetsuKatano!.data:0x1d38",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextTetsuKatano"
+    },
+    {
+      "symbol": "CreditTextTetsuKayama!.data:0x2adc",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextTetsuKayama"
+    },
+    {
+      "symbol": "CreditTextTheOwlSNestCaUsa!.data:0x23d0",
+      "format": "asset:u8:26",
+      "name": "ASSET_CreditTextTheOwlSNestCaUsa"
+    },
+    {
+      "symbol": "CreditTextTheRiddle!.data:0x2438",
+      "format": "asset:u8:11",
+      "name": "ASSET_CreditTextTheRiddle"
+    },
+    {
+      "symbol": "CreditTextTinyChaoGarden!.data:0x20b8",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextTinyChaoGarden"
+    },
+    {
+      "symbol": "CreditTextToddCooper!.data:0x2620",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextToddCooper"
+    },
+    {
+      "symbol": "CreditTextTohokushinsha!.data:0x2804",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextTohokushinsha"
+    },
+    {
+      "symbol": "CreditTextTohruOkawa!.data:0x2790",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextTohruOkawa"
+    },
+    {
+      "symbol": "CreditTextTomokoSasaki!.data:0x27b8",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextTomokoSasaki"
+    },
+    {
+      "symbol": "CreditTextTomoyaOhtani!.data:0x2244",
+      "format": "asset:u8:14",
+      "name": "ASSET_CreditTextTomoyaOhtani"
+    },
+    {
+      "symbol": "CreditTextTomoyukiHayashi!.data:0x2f30",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextTomoyukiHayashi"
+    },
+    {
+      "symbol": "CreditTextTomoyukiNaito!.data:0x1e5c",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextTomoyukiNaito"
+    },
+    {
+      "symbol": "CreditTextTonyHarnell!.data:0x25ec",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextTonyHarnell"
+    },
+    {
+      "symbol": "CreditTextTranslators!.data:0x2cb8",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextTranslators"
+    },
+    {
+      "symbol": "CreditTextVisualConcepts!.data:0x2688",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextVisualConcepts"
+    },
+    {
+      "symbol": "CreditTextVoiceFilesOperation!.data:0x298c",
+      "format": "asset:u8:22",
+      "name": "ASSET_CreditTextVoiceFilesOperation"
+    },
+    {
+      "symbol": "CreditTextVoiceRecordingDirector!.data:0x2814",
+      "format": "asset:u8:25",
+      "name": "ASSET_CreditTextVoiceRecordingDirector"
+    },
+    {
+      "symbol": "CreditTextVoiceRecordingProducer!.data:0x27d8",
+      "format": "asset:u8:25",
+      "name": "ASSET_CreditTextVoiceRecordingProducer"
+    },
+    {
+      "symbol": "CreditTextWavemasterInc!.data:0x21d4",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextWavemasterInc"
+    },
+    {
+      "symbol": "CreditTextWavemasterStudioJapan!.data:0x2408",
+      "format": "asset:u8:27",
+      "name": "ASSET_CreditTextWavemasterStudioJapan"
+    },
+    {
+      "symbol": "CreditTextWmjStudioTokyoJapan!.data:0x2598",
+      "format": "asset:u8:27",
+      "name": "ASSET_CreditTextWmjStudioTokyoJapan"
+    },
+    {
+      "symbol": "CreditTextYasukoMaruyama!.data:0x2f44",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextYasukoMaruyama"
+    },
+    {
+      "symbol": "CreditTextYasunobuMasahiro!.data:0x2b80",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextYasunobuMasahiro"
+    },
+    {
+      "symbol": "CreditTextYasushiYamashita!.data:0x2b4c",
+      "format": "asset:u8:18",
+      "name": "ASSET_CreditTextYasushiYamashita"
+    },
+    {
+      "symbol": "CreditTextYojiroOgawa!.data:0x2eb4",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextYojiroOgawa"
+    },
+    {
+      "symbol": "CreditTextYoshihiroSakuta!.data:0x2bf4",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextYoshihiroSakuta"
+    },
+    {
+      "symbol": "CreditTextYoshihisaHashimoto!.data:0x2000",
+      "format": "asset:u8:20",
+      "name": "ASSET_CreditTextYoshihisaHashimoto"
+    },
+    {
+      "symbol": "CreditTextYoshinariAmaike!.data:0x2ed4",
+      "format": "asset:u8:17",
+      "name": "ASSET_CreditTextYoshinariAmaike"
+    },
+    {
+      "symbol": "CreditTextYoshioSakai!.data:0x2d64",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextYoshioSakai"
+    },
+    {
+      "symbol": "CreditTextYoshitadaMiya!.data:0x2474",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextYoshitadaMiya"
+    },
+    {
+      "symbol": "CreditTextYoshitakaKawabata!.data:0x2084",
+      "format": "asset:u8:19",
+      "name": "ASSET_CreditTextYoshitakaKawabata"
+    },
+    {
+      "symbol": "CreditTextYoshitakaMiura!.data:0x1eb4",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextYoshitakaMiura"
+    },
+    {
+      "symbol": "CreditTextYujiNaka!.data:0x1cdc",
+      "format": "asset:u8:10",
+      "name": "ASSET_CreditTextYujiNaka"
+    },
+    {
+      "symbol": "CreditTextYujiUekawa!.data:0x1dc4",
+      "format": "asset:u8:12",
+      "name": "ASSET_CreditTextYujiUekawa"
+    },
+    {
+      "symbol": "CreditTextYukifumiMakino!.data:0x2200",
+      "format": "asset:u8:16",
+      "name": "ASSET_CreditTextYukifumiMakino"
+    },
+    {
+      "symbol": "CreditTextYukioAoyama!.data:0x2e98",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextYukioAoyama"
+    },
+    {
+      "symbol": "CreditTextYuriShiratori!.data:0x2760",
+      "format": "asset:u8:15",
+      "name": "ASSET_CreditTextYuriShiratori"
+    },
+    {
+      "symbol": "CreditTextYusukeHasuo!.data:0x20a8",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditTextYusukeHasuo"
+    }
+  ]
+}

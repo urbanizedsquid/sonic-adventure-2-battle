@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_1!.data:0x1566f0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:50",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_1"
+    },
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_2!.data:0x156ae8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:50",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_2"
+    },
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_3!.data:0x156ee0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:50",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_3"
+    },
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_4!.data:0x1572d8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:20",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_4"
+    },
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_5!.data:0x157478",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_5"
+    },
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_6!.data:0x1575c8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_6"
+    },
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_7!.data:0x157718",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_7"
+    },
+    {
+      "symbol": "metal_harbor_stage_paths_and_sea_texture_keys_route_points_8!.data:0x157868",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_stage_paths_and_sea_texture_keys_route_points_8"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_sikake_47_model_collision_shapes!.data:0xccca4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_pyramid_2p_sikake_47_model_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_race_chunk_display_model_polygons!.data:0xccb10",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_47_data_CCB10"
+    },
+    {
+      "symbol": "short_pyramid_2p_sikake_47_model_vertex_commands!.data:0xccbb8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_short_pyramid_2p_sikake_47_model_vertex_commands"
+    }
+  ]
+}

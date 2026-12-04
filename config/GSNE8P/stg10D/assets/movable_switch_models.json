@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_object_1_model_polygons!.data:0x19523c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_object_1_model_vertices!.data:0x1952f4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_object_2_model_polygons!.data:0x195428",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_object_2_model_vertices!.data:0x1954e0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_object_3_model_polygons!.data:0x195614",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_object_3_model_vertices!.data:0x1956cc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_model_4_polygons!.data:0x195800",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_model_4_vertices!.data:0x195df0",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_float_keys_1!.data:0x19656c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_movable_switch_models_float_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_float_keys_2!.data:0x1965ec",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_movable_switch_models_float_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_float_keys_3!.data:0x19666c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_metal_harbor_movable_switch_models_float_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_signed_halfwords!.data:0x19674c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_metal_harbor_movable_switch_models_signed_halfwords"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_vertex_commands!.data:0x196808",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_metal_harbor_movable_switch_models_vertex_commands"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_model_5_polygons!.data:0x196944",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_chunk_model_5_vertices!.data:0x196a98",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_metal_harbor_movable_switch_models_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_float_keys_4!.data:0x196c8c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_movable_switch_models_float_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_float_keys_5!.data:0x196cac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_movable_switch_models_float_keys_5"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x196d38",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x196d80",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x196dc8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_1_1_materials!.data:0x196e28",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_1_1_display_list!.data:0x196e80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x196f2c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x196f74",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x196fbc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_2_1_materials!.data:0x19701c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_2_1_display_list!.data:0x197080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_model_3_vertex_arrays_1_components!.data:0x19712c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_model_3_vertex_arrays_2_components!.data:0x1973fc",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_model_3_vertex_arrays_3_components!.data:0x1976cc",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_3_1_materials!.data:0x197998",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_3_2_materials!.data:0x1979e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_3_3_materials!.data:0x1979f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_3_1_display_list!.data:0x197a00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_3_2_display_list!.data:0x197a60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_geometry_meshes_3_3_display_list!.data:0x197b60",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_metal_harbor_movable_switch_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_ninja_materials!.data:0x197d8c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_movable_switch_models_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_model_meshes_1_indices!.data:0x197da0",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_metal_harbor_movable_switch_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_model_points!.data:0x197e38",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_metal_harbor_movable_switch_models_model_points"
+    },
+    {
+      "symbol": "metal_harbor_movable_switch_models_model_normals!.data:0x197f10",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_metal_harbor_movable_switch_models_model_normals"
+    }
+  ]
+}

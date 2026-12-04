@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_four_key_vector_motion_vectors_01!.data:0xd7f10",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_meteor_herd_four_key_vector_motion_vectors_01"
+    },
+    {
+      "symbol": "meteor_herd_four_key_vector_motion_vectors_02!.data:0xd8228",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_meteor_herd_four_key_vector_motion_vectors_02"
+    },
+    {
+      "symbol": "meteor_herd_four_key_vector_motion_vectors_03!.data:0xd8540",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_meteor_herd_four_key_vector_motion_vectors_03"
+    },
+    {
+      "symbol": "meteor_herd_four_key_vector_motion_vectors_04!.data:0xd8858",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_meteor_herd_four_key_vector_motion_vectors_04"
+    }
+  ]
+}

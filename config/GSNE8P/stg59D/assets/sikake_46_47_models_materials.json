@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_46_47_models_points!.data:0x43ce0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_sikake_46_47_models_points"
+    },
+    {
+      "symbol": "shared_sikake_46_47_models_vectors!.data:0x43d40",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_sikake_46_47_models_vectors"
+    },
+    {
+      "symbol": "shared_sikake_46_47_models_texture_coords!.data:0x43da0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_sikake_46_47_models_texture_coords"
+    },
+    {
+      "symbol": "shared_sikake_46_47_models_ginja_materials_1!.data:0x43e30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_46_47_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_sikake_46_47_models_ginja_materials_2!.data:0x43e80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_46_47_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_sikake_46_47_models_bytes_1!.data:0x43ea0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_sikake_46_47_models_bytes_1"
+    },
+    {
+      "symbol": "shared_sikake_46_47_models_bytes_2!.data:0x43ec0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_sikake_46_47_models_bytes_2"
+    }
+  ]
+}

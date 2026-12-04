@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "optionsFeedbackMessageOrigin!.data:0x9c750",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_advertise_options_input_vectors"
+    }
+  ]
+}

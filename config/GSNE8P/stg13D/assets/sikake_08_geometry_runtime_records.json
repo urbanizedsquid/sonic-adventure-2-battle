@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_06_models_chunk_animation_keys_records!.data:0x210cbc",
+      "format": "asset:Fields_R_s16_s16_A22_s16_E",
+      "name": "ASSET_city_escape_sikake_06_models_chunk_animation_keys_records"
+    },
+    {
+      "symbol": "city_escape_sikake_06_models_collision_shapes!.data:0x210d20",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_city_escape_sikake_06_models_collision_shapes"
+    }
+  ]
+}

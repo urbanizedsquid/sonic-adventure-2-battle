@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "SnowParticleColor!.data:0x13e808",
+      "format": "asset:u32",
+      "name": "ASSET_SnowParticleColor"
+    },
+    {
+      "symbol": "six_point_bounce!.data:0x13e968",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_bounce"
+    },
+    {
+      "symbol": "six_point_drag!.data:0x13e964",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_drag"
+    },
+    {
+      "symbol": "six_point_gravity!.data:0x13e96c",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_gravity"
+    },
+    {
+      "symbol": "six_point_size!.data:0x13e970",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_size"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x54978",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "mission_street_2p_item_monitor_model2_polygons!.data:0x53fec",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_39_data_53FEC"
+    },
+    {
+      "symbol": "mission_street_2p_item_monitor_model1_polygons!.data:0x54378",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_39_data_54378"
+    },
+    {
+      "symbol": "mission_street_2p_item_monitor_model0_polygons!.data:0x54650",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_39_data_54650"
+    },
+    {
+      "symbol": "mission_2p_item_monitor_models_and_collision_vertices_01!.data:0x54084",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_mission_2p_item_monitor_models_and_collision_vertices_01"
+    },
+    {
+      "symbol": "mission_2p_item_monitor_models_and_collision_vertices_02!.data:0x544dc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_mission_2p_item_monitor_models_and_collision_vertices_02"
+    },
+    {
+      "symbol": "mission_2p_item_monitor_models_and_collision_vertices_03!.data:0x54804",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_mission_2p_item_monitor_models_and_collision_vertices_03"
+    }
+  ]
+}

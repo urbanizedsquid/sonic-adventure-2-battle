@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "shared_mobile_land_resources_uvattribute_program_102_be0_records!.data:0x365c0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_shared_mobile_land_resources_uvattribute_program_records"
+    },
+    {
+      "symbol": "sikake_mobile_land_mesh_sets_2_polygon_indices!.data:0x37040",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_shared_sikake_mobile_land_models_indices_5"
+    },
+    {
+      "symbol": "mobile_land_child_model_materials!.data:0x3702c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_mobile_land_models_ninja_materials_2"
+    },
+    {
+      "symbol": "mobile_land_template_model_points!.data:0x36d5c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_sikake_mobile_land_models_points_1"
+    },
+    {
+      "symbol": "mobile_land_child_model_points!.data:0x370a8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_sikake_mobile_land_models_points_2"
+    },
+    {
+      "symbol": "hidden_base_2p_mobile_land_animated_chunk_model_polygons!.data:0x364b4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_shared_sikake_mobile_land_models_polygon_list_1"
+    },
+    {
+      "symbol": "hidden_base_2p_mobile_land_static_chunk_model_polygons!.data:0x36664",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_shared_sikake_mobile_land_models_polygon_list_2"
+    },
+    {
+      "symbol": "coalmine_mobile_land_repeat_texture_coordinates_5!.data:0x37060",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_sikake_mobile_land_models_texcoords_5"
+    },
+    {
+      "symbol": "mobile_land_template_model_normals!.data:0x36e94",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_shared_sikake_mobile_land_models_vectors_1"
+    },
+    {
+      "symbol": "mobile_land_child_model_normals!.data:0x37108",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_sikake_mobile_land_models_vectors_2"
+    },
+    {
+      "symbol": "mobile_land_animated_chunk_model_vertices!.data:0x3651c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_shared_sikake_mobile_land_models_vertex_commands_1"
+    },
+    {
+      "symbol": "mobile_land_static_chunk_model_vertices!.data:0x36840",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_sikake_mobile_land_models_vertex_commands_2"
+    }
+  ]
+}

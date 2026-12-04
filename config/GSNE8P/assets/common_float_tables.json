@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "__ln_F!.rodata:0x80176998",
+      "format": "asset:float:129",
+      "name": "ASSET___ln_F"
+    },
+    {
+      "symbol": "__one_over_F!.rodata:0x80176b9c",
+      "format": "asset:float:129",
+      "name": "ASSET___one_over_F"
+    },
+    {
+      "symbol": "__sincos_on_quadrant!.rodata:0x80176da0",
+      "format": "asset:f32:8",
+      "name": "ASSET___sincos_on_quadrant"
+    },
+    {
+      "symbol": "__sincos_poly!.rodata:0x80176dc0",
+      "format": "asset:f32:10",
+      "name": "ASSET___sincos_poly"
+    }
+  ]
+}

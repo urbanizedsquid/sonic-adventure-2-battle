@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cart_actor_float_value_4!.data:0x3c04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_81_data_3C04"
+    },
+    {
+      "symbol": "cart_actor_float_value_5!.data:0x3c74",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_81_data_3C74"
+    },
+    {
+      "symbol": "cart_cart_motion_sprite_invncibl_adx_name!.data:0x3c64",
+      "format": "asset:u8:13",
+      "name": "ASSET_cart_cart_motion_sprite_invncibl_adx_name"
+    },
+    {
+      "symbol": "cart_cart_motion_sprite_texture_animation!.data:0x3c50",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_cart_cart_motion_sprite_texture_animation"
+    },
+    {
+      "symbol": "cart_actor_word_values!.data:0x3be4",
+      "format": "asset:s32:5",
+      "name": "ASSET_lbl_81_data_3BE4"
+    }
+  ]
+}

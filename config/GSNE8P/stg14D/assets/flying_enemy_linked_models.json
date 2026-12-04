@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_flying_enemy_linked_models_signed_halfwords!.data:0x122798",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_radical_highway_flying_enemy_linked_models_signed_halfwords"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_linked_models_vertex_commands!.data:0x122b0c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_radical_highway_flying_enemy_linked_models_vertex_commands"
+    }
+  ]
+}

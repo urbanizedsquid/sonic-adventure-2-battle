@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FogGCExecutorName!.data:0x706c8",
+      "format": "asset:u8:12",
+      "name": "ASSET_FogGCExecutorName"
+    },
+    {
+      "symbol": "FogManagerTaskName!.data:0x706d4",
+      "format": "asset:u8:15",
+      "name": "ASSET_FogManagerTaskName"
+    }
+  ]
+}

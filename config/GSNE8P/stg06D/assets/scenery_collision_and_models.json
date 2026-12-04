@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_land_palette_row_records!.data:0x67c54",
+      "format": "asset:Fields_R_u32_u32_E:9",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_land_palette_row_records"
+    },
+    {
+      "symbol": "sky_rail_backdrop_reference_player_height!.data:0x67d14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_67D14"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_float_one!.data:0x67d18",
+      "format": "asset:f32",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_float_one"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_lights!.data:0x67bfc",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_lights"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_signed_words_1!.data:0x67d1c",
+      "format": "asset:s32",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_signed_words_1"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_signed_words_2!.data:0x67d20",
+      "format": "asset:s32",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_signed_words_2"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_points_1!.data:0x67c9c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_points_1"
+    },
+    {
+      "symbol": "sky_rail_scenery_collision_and_models_points_2!.data:0x67ca8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_sky_rail_scenery_collision_and_models_points_2"
+    }
+  ]
+}

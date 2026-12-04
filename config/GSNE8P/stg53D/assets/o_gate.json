@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWall2pSceneFloatValues_05!.rodata:0x38",
+      "format": "asset:float:1",
+      "name": "ASSET_CosmicWall2pSceneFloatValues_05"
+    },
+    {
+      "symbol": "CosmicWall2pSceneFloatValues_06!.rodata:0x3c",
+      "format": "asset:float:1",
+      "name": "ASSET_CosmicWall2pSceneFloatValues_06"
+    }
+  ]
+}

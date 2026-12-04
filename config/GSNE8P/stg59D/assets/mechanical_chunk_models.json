@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_mechanical_chunk_models_model_01_polygon_commands!.data:0x18360",
+      "format": "asset:Sint16:662",
+      "name": "ASSET_death_chamber_2p_mechanical_chunk_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_chunk_models_vertex_commands_01!.data:0x1888c",
+      "format": "asset:CnkDiffuseStream140",
+      "name": "ASSET_death_chamber_2p_mechanical_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_chunk_models_model_02_polygon_commands!.data:0x1919c",
+      "format": "asset:Sint16:878",
+      "name": "ASSET_death_chamber_2p_mechanical_chunk_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_chunk_models_vertex_commands_02!.data:0x19878",
+      "format": "asset:CnkDiffuseStream200",
+      "name": "ASSET_death_chamber_2p_mechanical_chunk_models_vertex_commands_02"
+    }
+  ]
+}

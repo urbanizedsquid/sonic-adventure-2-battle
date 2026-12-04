@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cart_course_positions_collision_shapes!.data:0x1ffb98",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cart_course_positions_collision_shapes"
+    },
+    {
+      "symbol": "cart_course_positions_word_values!.data:0x1ffb78",
+      "format": "asset:Sint32:8",
+      "name": "ASSET_lbl_81_data_1FFB78"
+    }
+  ]
+}

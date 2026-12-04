@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_sikake_01_texture_names_chunk_model_polygon_list!.data:0xd41c4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_wild_canyon_sikake_01_texture_names_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_sikake_01_texture_names_vertex_list!.data:0xd4284",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_wild_canyon_sikake_01_texture_names_vertex_list"
+    }
+  ]
+}

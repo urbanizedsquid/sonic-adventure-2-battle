@@ -1,0 +1,1404 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_jungle_prop_geometry_cliff_profile_records_1!.data:0xc3cbc",
+      "format": "asset:Fields_R_f32_f32_f32_s32_E:6",
+      "name": "ASSET_green_forest_jungle_prop_geometry_cliff_profile_records_1"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_cliff_profile_records_2!.data:0xc3d1c",
+      "format": "asset:Fields_R_f32_f32_f32_s32_E:6",
+      "name": "ASSET_green_forest_jungle_prop_geometry_cliff_profile_records_2"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_cliff_profile_records_3!.data:0xc3d7c",
+      "format": "asset:Fields_R_f32_f32_f32_s32_E:6",
+      "name": "ASSET_green_forest_jungle_prop_geometry_cliff_profile_records_3"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_signed_words!.data:0xc3e28",
+      "format": "asset:s32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_signed_words"
+    },
+    {
+      "symbol": "green_forest_roltuta_update_float_one!.data:0xc3e50",
+      "format": "asset:f32",
+      "name": "ASSET_green_forest_roltuta_update_float_one"
+    },
+    {
+      "symbol": "green_forest_roltuta_update_float_three!.data:0xc3e4c",
+      "format": "asset:f32",
+      "name": "ASSET_green_forest_roltuta_update_float_three"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vectors_1!.data:0xc3e2c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vectors_1"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vectors_2!.data:0xc3e38",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vectors_2"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_ninja_materials_1!.data:0xb1780",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_ninja_materials_1"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_1_model_meshes_1_indices!.data:0xb1794",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_points_1!.data:0xb183c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_green_forest_jungle_prop_geometry_points_1"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_normals_1!.data:0xb19b0",
+      "format": "asset:NJS_VECTOR:31",
+      "name": "ASSET_green_forest_jungle_prop_geometry_normals_1"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_ninja_materials_2!.data:0xb1b84",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_ninja_materials_2"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_2_model_meshes_1_indices!.data:0xb1b98",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_points_2!.data:0xb1c1c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_green_forest_jungle_prop_geometry_points_2"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_normals_2!.data:0xb1d3c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_green_forest_jungle_prop_geometry_normals_2"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_ninja_materials_3!.data:0xb1ebc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_ninja_materials_3"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_3_model_meshes_1_indices!.data:0xb1ed0",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_points_3!.data:0xb1f44",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_green_forest_jungle_prop_geometry_points_3"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_normals_3!.data:0xb2058",
+      "format": "asset:NJS_VECTOR:23",
+      "name": "ASSET_green_forest_jungle_prop_geometry_normals_3"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_ninja_materials_4!.data:0xb21cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_ninja_materials_4"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_4_model_meshes_1_indices!.data:0xb21e0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_points_4!.data:0xb224c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_green_forest_jungle_prop_geometry_points_4"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_normals_4!.data:0xb2324",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_green_forest_jungle_prop_geometry_normals_4"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_ninja_materials_5!.data:0xb245c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_ninja_materials_5"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_5_model_meshes_1_indices!.data:0xb2470",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_5_model_meshes_1_indices"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_points_5!.data:0xb250c",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_green_forest_jungle_prop_geometry_points_5"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_normals_5!.data:0xb2668",
+      "format": "asset:NJS_VECTOR:29",
+      "name": "ASSET_green_forest_jungle_prop_geometry_normals_5"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_ninja_materials_6!.data:0xb2824",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_ninja_materials_6"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_6_model_meshes_1_indices!.data:0xb2838",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_6_model_meshes_1_indices"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_points_6!.data:0xb2908",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_green_forest_jungle_prop_geometry_points_6"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_normals_6!.data:0xb2aa0",
+      "format": "asset:NJS_VECTOR:34",
+      "name": "ASSET_green_forest_jungle_prop_geometry_normals_6"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_1_1_components!.data:0xb2db0",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_1_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_1_2_components!.data:0xb3140",
+      "format": "asset:Uint32:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_1_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_1_3_components!.data:0xb3270",
+      "format": "asset:NJS_TEX:92",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_1_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_1_1_materials!.data:0xb3420",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_1_1_display_list!.data:0xb3480",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_2_1_components!.data:0xb364c",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_2_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_2_2_components!.data:0xb39b8",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_2_3_components!.data:0xb3adc",
+      "format": "asset:NJS_TEX:125",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_2_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_2_1_materials!.data:0xb3d10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_2_1_display_list!.data:0xb3d60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_3_1_materials!.data:0xb3e70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_3_2_materials!.data:0xb3ec0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_3_1_display_list!.data:0xb3ee0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_3_2_display_list!.data:0xb3fa0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_3_1_components!.data:0xb409c",
+      "format": "asset:NJS_POINT3:95",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_3_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_3_2_components!.data:0xb4510",
+      "format": "asset:Uint32:95",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_3_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_3_3_components!.data:0xb468c",
+      "format": "asset:NJS_TEX:138",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_3_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_4_1_materials!.data:0xb48f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_4_2_materials!.data:0xb4944",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_4_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_4_1_display_list!.data:0xb4960",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_4_2_display_list!.data:0xb4a00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_5_1_materials!.data:0xb4a60",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_5_2_materials!.data:0xb4ab0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_5_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_5_1_display_list!.data:0xb4ac0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_5_2_display_list!.data:0xb4be0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_4_1_components!.data:0xb4c9c",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_4_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_4_2_components!.data:0xb5134",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_4_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_4_3_components!.data:0xb52bc",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_4_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_6_1_materials!.data:0xb54f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_6_1_display_list!.data:0xb5560",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_7_1_materials!.data:0xb55d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_7_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_7_1_display_list!.data:0xb5620",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_5_1_components!.data:0xb580c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_5_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_5_2_components!.data:0xb5974",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_5_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_5_3_components!.data:0xb59ec",
+      "format": "asset:NJS_TEX:65",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_5_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_1_materials!.data:0xb5b30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_2_materials!.data:0xb5b80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_3_materials!.data:0xb5b88",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_4_materials!.data:0xb5b90",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_4_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_1_display_list!.data:0xb5ba0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_2_display_list!.data:0xb5bc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_3_display_list!.data:0xb5c00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_8_4_display_list!.data:0xb5c40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_8_4_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_6_1_components!.data:0xb5e44",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_6_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_6_2_components!.data:0xb615c",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_6_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_vertex_arrays_6_3_components!.data:0xb6264",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_green_forest_jungle_prop_geometry_vertex_arrays_6_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_9_1_materials!.data:0xb641c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_9_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_9_1_display_list!.data:0xb6480",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_7_model_vertex_arrays_1_components!.data:0xb664c",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_7_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_7_model_vertex_arrays_2_components!.data:0xb69b8",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_7_model_vertex_arrays_3_components!.data:0xb6adc",
+      "format": "asset:NJS_TEX:125",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_7_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_10_1_materials!.data:0xb6d10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_10_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_10_1_display_list!.data:0xb6d60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_11_1_materials!.data:0xb6e70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_11_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_11_2_materials!.data:0xb6ec0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_11_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_11_1_display_list!.data:0xb6ee0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_11_2_display_list!.data:0xb6fa0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_11_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_8_model_vertex_arrays_1_components!.data:0xb709c",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_8_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_8_model_vertex_arrays_2_components!.data:0xb7408",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_8_model_vertex_arrays_3_components!.data:0xb752c",
+      "format": "asset:NJS_TEX:125",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_8_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_12_1_materials!.data:0xb7760",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_12_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_12_1_display_list!.data:0xb77c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_13_1_materials!.data:0xb78d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_13_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_13_2_materials!.data:0xb7920",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_13_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_13_1_display_list!.data:0xb7940",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_13_2_display_list!.data:0xb7a00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_13_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_9_model_vertex_arrays_1_components!.data:0xb7afc",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_9_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_9_model_vertex_arrays_2_components!.data:0xb7e8c",
+      "format": "asset:Uint32:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_9_model_vertex_arrays_3_components!.data:0xb7fbc",
+      "format": "asset:NJS_TEX:92",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_9_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_14_1_materials!.data:0xb816c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_14_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_14_1_display_list!.data:0xb81c0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_10_model_vertex_arrays_1_components!.data:0xb838c",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_10_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_10_model_vertex_arrays_2_components!.data:0xb859c",
+      "format": "asset:Uint32:44",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_10_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_10_model_vertex_arrays_3_components!.data:0xb864c",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_10_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_15_1_materials!.data:0xb8794",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_15_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_15_2_materials!.data:0xb87e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_15_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_15_3_materials!.data:0xb87ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_15_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_15_1_display_list!.data:0xb8800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_15_2_display_list!.data:0xb8860",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_15_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_15_3_display_list!.data:0xb88c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_15_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_16_1_materials!.data:0xb8930",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_16_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_16_1_display_list!.data:0xb8980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_11_model_vertex_arrays_1_components!.data:0xb8a2c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_11_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_11_model_vertex_arrays_2_components!.data:0xb8bac",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_11_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_11_model_vertex_arrays_3_components!.data:0xb8c2c",
+      "format": "asset:NJS_TEX:61",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_11_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_1_materials!.data:0xb8d60",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_2_materials!.data:0xb8db0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_3_materials!.data:0xb8db8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_4_materials!.data:0xb8dc0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_4_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_1_display_list!.data:0xb8de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_2_display_list!.data:0xb8e20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_3_display_list!.data:0xb8e40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_4_display_list!.data:0xb8ec0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_4_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_17_5_display_list!.data:0xb8ee0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_17_5_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_12_model_vertex_arrays_1_components!.data:0xb9060",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_12_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_12_model_vertex_arrays_2_components!.data:0xb9378",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_12_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_12_model_vertex_arrays_3_components!.data:0xb9480",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_12_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_18_1_materials!.data:0xb9638",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_18_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_18_1_display_list!.data:0xb96a0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_13_model_vertex_arrays_1_components!.data:0xb986c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_13_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_13_model_vertex_arrays_2_components!.data:0xb9b3c",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_13_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_13_model_vertex_arrays_3_components!.data:0xb9c2c",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_13_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_19_1_materials!.data:0xb9d9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_19_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_19_2_materials!.data:0xb9dec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_19_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_19_1_display_list!.data:0xb9e00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_19_2_display_list!.data:0xb9e40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_19_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_14_model_vertex_arrays_1_components!.data:0xb9f9c",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_14_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_14_model_vertex_arrays_2_components!.data:0xba1ac",
+      "format": "asset:Uint32:44",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_14_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_14_model_vertex_arrays_3_components!.data:0xba25c",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_14_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_20_1_materials!.data:0xba3a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_20_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_20_2_materials!.data:0xba3f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_20_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_20_3_materials!.data:0xba3fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_20_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_20_1_display_list!.data:0xba420",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_20_2_display_list!.data:0xba480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_20_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_20_3_display_list!.data:0xba4e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_20_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_21_1_materials!.data:0xba550",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_21_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_21_1_display_list!.data:0xba5a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_15_model_vertex_arrays_1_components!.data:0xba64c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_15_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_15_model_vertex_arrays_2_components!.data:0xba7b4",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_15_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_15_model_vertex_arrays_3_components!.data:0xba82c",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_15_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_1_materials!.data:0xba93c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_2_materials!.data:0xba98c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_3_materials!.data:0xba994",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_4_materials!.data:0xba99c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_4_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_1_display_list!.data:0xba9c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_2_display_list!.data:0xbaa00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_3_display_list!.data:0xbaa20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_22_4_display_list!.data:0xbaa80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_22_4_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_16_model_vertex_arrays_1_components!.data:0xbabd0",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_16_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_16_model_vertex_arrays_2_components!.data:0xbaf3c",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_16_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_16_model_vertex_arrays_3_components!.data:0xbb060",
+      "format": "asset:NJS_TEX:125",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_16_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_23_1_materials!.data:0xbb294",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_23_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_23_1_display_list!.data:0xbb300",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_23_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_24_1_materials!.data:0xbb410",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_24_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_24_2_materials!.data:0xbb460",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_24_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_24_1_display_list!.data:0xbb480",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_24_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_24_2_display_list!.data:0xbb540",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_24_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_17_model_vertex_arrays_1_components!.data:0xbb63c",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_17_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_17_model_vertex_arrays_2_components!.data:0xbb9cc",
+      "format": "asset:Uint32:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_17_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_17_model_vertex_arrays_3_components!.data:0xbbafc",
+      "format": "asset:NJS_TEX:92",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_17_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_25_1_materials!.data:0xbbcac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_25_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_25_1_display_list!.data:0xbbd00",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_25_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_18_model_vertex_arrays_1_components!.data:0xbbecc",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_18_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_18_model_vertex_arrays_2_components!.data:0xbc1e4",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_18_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_18_model_vertex_arrays_3_components!.data:0xbc2ec",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_18_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_26_1_materials!.data:0xbc4a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_26_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_26_1_display_list!.data:0xbc500",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_26_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_19_model_vertex_arrays_1_components!.data:0xbc6cc",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_19_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_19_model_vertex_arrays_2_components!.data:0xbcb64",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_19_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_19_model_vertex_arrays_3_components!.data:0xbccec",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_19_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_27_1_materials!.data:0xbcf24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_27_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_27_1_display_list!.data:0xbcf80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_27_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_28_1_materials!.data:0xbcff0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_28_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_28_1_display_list!.data:0xbd040",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_28_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_20_model_vertex_arrays_1_components!.data:0xbd22c",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_20_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_20_model_vertex_arrays_2_components!.data:0xbd3b8",
+      "format": "asset:Uint32:33",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_20_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_20_model_vertex_arrays_3_components!.data:0xbd43c",
+      "format": "asset:NJS_TEX:61",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_20_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_1_materials!.data:0xbd570",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_2_materials!.data:0xbd5c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_3_materials!.data:0xbd5c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_4_materials!.data:0xbd5d0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_4_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_1_display_list!.data:0xbd5e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_2_display_list!.data:0xbd620",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_3_display_list!.data:0xbd660",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_4_display_list!.data:0xbd6e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_4_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_29_5_display_list!.data:0xbd700",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_29_5_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_21_model_vertex_arrays_1_components!.data:0xbd878",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_21_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_21_model_vertex_arrays_2_components!.data:0xbdd10",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_21_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_21_model_vertex_arrays_3_components!.data:0xbde98",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_21_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_30_1_materials!.data:0xbe0d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_30_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_30_1_display_list!.data:0xbe120",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_30_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_31_1_materials!.data:0xbe190",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_31_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_31_1_display_list!.data:0xbe1e0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_31_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_22_model_vertex_arrays_1_components!.data:0xbe3cc",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_22_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_22_model_vertex_arrays_2_components!.data:0xbe738",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_22_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_22_model_vertex_arrays_3_components!.data:0xbe85c",
+      "format": "asset:NJS_TEX:125",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_22_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_32_1_materials!.data:0xbea90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_32_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_32_1_display_list!.data:0xbeae0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_32_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_33_1_materials!.data:0xbebf0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_33_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_33_2_materials!.data:0xbec40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_33_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_33_1_display_list!.data:0xbec60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_33_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_33_2_display_list!.data:0xbed20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_33_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_23_model_vertex_arrays_1_components!.data:0xbee1c",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_23_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_23_model_vertex_arrays_2_components!.data:0xbf134",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_23_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_23_model_vertex_arrays_3_components!.data:0xbf23c",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_23_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_34_1_materials!.data:0xbf3f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_34_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_34_1_display_list!.data:0xbf460",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_34_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_24_model_vertex_arrays_1_components!.data:0xbf62c",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_24_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_24_model_vertex_arrays_2_components!.data:0xbfac4",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_24_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_24_model_vertex_arrays_3_components!.data:0xbfc4c",
+      "format": "asset:NJS_TEX:144",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_24_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_35_1_materials!.data:0xbfecc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_35_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_35_2_materials!.data:0xbff1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_35_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_35_1_display_list!.data:0xbff40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_35_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_35_2_display_list!.data:0xbffe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_35_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_36_1_materials!.data:0xc0040",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_36_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_36_2_materials!.data:0xc0090",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_36_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_36_1_display_list!.data:0xc00a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_36_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_36_2_display_list!.data:0xc01c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_36_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_25_model_vertex_arrays_1_components!.data:0xc027c",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_25_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_25_model_vertex_arrays_2_components!.data:0xc0480",
+      "format": "asset:Uint32:43",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_25_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_25_model_vertex_arrays_3_components!.data:0xc052c",
+      "format": "asset:NJS_TEX:78",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_25_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_1_materials!.data:0xc06a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_2_materials!.data:0xc06f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_3_materials!.data:0xc06fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_4_materials!.data:0xc0704",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_4_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_1_display_list!.data:0xc0720",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_2_display_list!.data:0xc0760",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_3_display_list!.data:0xc07a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_37_4_display_list!.data:0xc0840",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_37_4_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_26_model_vertex_arrays_1_components!.data:0xc09b0",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_26_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_26_model_vertex_arrays_2_components!.data:0xc0d40",
+      "format": "asset:Uint32:76",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_26_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_26_model_vertex_arrays_3_components!.data:0xc0e70",
+      "format": "asset:NJS_TEX:92",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_26_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_38_1_materials!.data:0xc1020",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_38_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_38_1_display_list!.data:0xc1080",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_38_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_27_model_vertex_arrays_1_components!.data:0xc124c",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_27_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_27_model_vertex_arrays_2_components!.data:0xc1564",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_27_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_27_model_vertex_arrays_3_components!.data:0xc166c",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_27_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_39_1_materials!.data:0xc1824",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_39_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_39_1_display_list!.data:0xc1880",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_39_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_28_model_vertex_arrays_1_components!.data:0xc1a4c",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_28_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_28_model_vertex_arrays_2_components!.data:0xc1db8",
+      "format": "asset:Uint32:73",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_28_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_28_model_vertex_arrays_3_components!.data:0xc1edc",
+      "format": "asset:NJS_TEX:125",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_28_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_40_1_materials!.data:0xc2110",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_40_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_40_1_display_list!.data:0xc2160",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_40_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_41_1_materials!.data:0xc2270",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_41_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_41_2_materials!.data:0xc22c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_41_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_41_1_display_list!.data:0xc22e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_41_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_41_2_display_list!.data:0xc23a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_41_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_29_model_vertex_arrays_1_components!.data:0xc249c",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_29_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_29_model_vertex_arrays_2_components!.data:0xc2934",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_29_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_29_model_vertex_arrays_3_components!.data:0xc2abc",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_29_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_42_1_materials!.data:0xc2cf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_42_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_42_1_display_list!.data:0xc2d60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_42_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_43_1_materials!.data:0xc2dd0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_43_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_43_1_display_list!.data:0xc2e20",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_43_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_30_model_vertex_arrays_1_components!.data:0xc300c",
+      "format": "asset:NJS_POINT3:92",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_30_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_30_model_vertex_arrays_2_components!.data:0xc345c",
+      "format": "asset:Uint32:92",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_30_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_object_30_model_vertex_arrays_3_components!.data:0xc35cc",
+      "format": "asset:NJS_TEX:177",
+      "name": "ASSET_green_forest_jungle_prop_geometry_object_30_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_1_materials!.data:0xc38d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_1_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_2_materials!.data:0xc3920",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_2_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_3_materials!.data:0xc3928",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_3_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_6_materials!.data:0xc3930",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_6_materials"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_1_display_list!.data:0xc3940",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_1_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_2_display_list!.data:0xc39a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_2_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_3_display_list!.data:0xc3a40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_3_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_4_display_list!.data:0xc3a60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_4_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_5_display_list!.data:0xc3ae0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_5_display_list"
+    },
+    {
+      "symbol": "green_forest_jungle_prop_geometry_meshes_44_6_display_list!.data:0xc3b20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_green_forest_jungle_prop_geometry_meshes_44_6_display_list"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "madspace_signed_halfwords_motion_keys_6!.data:0xe6e2c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_stage_signed_halfwords_bank_float_keys_5"
+    },
+    {
+      "symbol": "madspace_signed_halfwords_motion_keys_7!.data:0xe6e4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_stage_signed_halfwords_bank_float_keys_6"
+    },
+    {
+      "symbol": "madspace_signed_halfwords_motion_keys_8!.data:0xe6e6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_stage_signed_halfwords_bank_float_keys_7"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_3_model_polygons!.data:0xe5080",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_stage_signed_halfwords_bank_polygon_list_1"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_2_child_model_polygons!.data:0xe5520",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_stage_signed_halfwords_bank_polygon_list_2"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_2_model_polygons!.data:0xe5908",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_stage_signed_halfwords_bank_polygon_list_3"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_model_polygons!.data:0xe5cb8",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_stage_signed_halfwords_bank_polygon_list_4"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_2_model_polygons!.data:0xe6114",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_stage_signed_halfwords_bank_polygon_list_5"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_3_model_vertices!.data:0xe526c",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_stage_signed_halfwords_bank_vertex_commands_1"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_2_child_model_vertices!.data:0xe566c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_stage_signed_halfwords_bank_vertex_commands_2"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_2_model_vertices!.data:0xe5a4c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_stage_signed_halfwords_bank_vertex_commands_3"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_sibling_model_vertices!.data:0xe5e78",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_stage_signed_halfwords_bank_vertex_commands_4"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_2_model_vertices!.data:0xe62ac",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_stage_signed_halfwords_bank_vertex_commands_5"
+    },
+    {
+      "symbol": "boss_bigbogy_textured_ground_enemy_chunk_object_02_child_model_vertices!.data:0xe6608",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_stage_signed_halfwords_bank_vertex_commands_6"
+    },
+    {
+      "symbol": "textured_ground_enemy_chunk_model_02_vertices!.data:0xe6924",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_stage_signed_halfwords_bank_vertex_commands_7"
+    },
+    {
+      "symbol": "shared_stage_resource_signed_halfwords_bank_11!.data:0xe67b4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_shared_stage_resource_signed_halfwords_bank_11"
+    }
+  ]
+}

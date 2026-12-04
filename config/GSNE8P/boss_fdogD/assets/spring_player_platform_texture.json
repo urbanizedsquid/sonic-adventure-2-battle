@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "SharedPlatformGinjaMeshSet1Entry1DisplayList!.data:0x53580",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_2"
+    },
+    {
+      "symbol": "SharedPlatformGinjaMeshSet3Entry2DisplayList!.data:0x547c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_6"
+    },
+    {
+      "symbol": "SharedPlatformGinjaMeshSet3Entry3DisplayList!.data:0x547e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_7"
+    }
+  ]
+}

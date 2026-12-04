@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_scene_vector_motion_vectors_01!.data:0x4b968",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_scene_vector_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_vector_motion_vectors_02!.data:0x4b9c8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_scene_vector_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_vector_motion_vectors_03!.data:0x4ba28",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_scene_vector_motion_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_vector_motion_vectors_04!.data:0x4ba88",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_scene_vector_motion_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_vector_motion_vectors_05!.data:0x4bae8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_scene_vector_motion_vectors_05"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_vector_motion_vectors_06!.data:0x4bb48",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_scene_vector_motion_vectors_06"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_vector_motion_vectors_07!.data:0x4bba8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_scene_vector_motion_vectors_07"
+    }
+  ]
+}

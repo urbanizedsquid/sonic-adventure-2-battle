@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame01_name!.data:0xd5a0",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame01_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame02_name!.data:0xd5a8",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame02_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame03_name!.data:0xd5b0",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame03_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame04_name!.data:0xd5b8",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame04_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame05_name!.data:0xd5c0",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame05_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame06_name!.data:0xd5c8",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame06_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame07_name!.data:0xd5d0",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame07_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame08_name!.data:0xd5d8",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame08_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame09_name!.data:0xd5e0",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame09_name"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_particle_descriptors_flame10_name!.data:0xd5e8",
+      "format": "asset:u8:8",
+      "name": "ASSET_sonic_vs_shadow_final_particle_descriptors_flame10_name"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0xd798",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    }
+  ]
+}

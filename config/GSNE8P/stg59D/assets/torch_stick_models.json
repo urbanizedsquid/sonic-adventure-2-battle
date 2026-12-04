@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "shared_torch_stick_models_points_1!.data:0x2bf6c",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_shared_torch_stick_models_points_1"
+    },
+    {
+      "symbol": "shared_torch_stick_models_unsigned_words_1!.data:0x2c128",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_shared_torch_stick_models_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_torch_stick_models_texture_coords_1!.data:0x2c1bc",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_shared_torch_stick_models_texture_coords_1"
+    },
+    {
+      "symbol": "shared_torch_stick_models_ginja_materials_1!.data:0x2c32c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_torch_stick_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_torch_stick_models_bytes_1!.data:0x2c380",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_torch_stick_models_bytes_1"
+    },
+    {
+      "symbol": "shared_torch_stick_models_points_2!.data:0x2c508",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_torch_stick_models_points_2"
+    },
+    {
+      "symbol": "shared_torch_stick_models_unsigned_words_2!.data:0x2c6b8",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_shared_torch_stick_models_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_torch_stick_models_texture_coords_2!.data:0x2c748",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_shared_torch_stick_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_torch_stick_models_ginja_materials_2!.data:0x2c8b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_torch_stick_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_torch_stick_models_bytes_2!.data:0x2c920",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_torch_stick_models_bytes_2"
+    },
+    {
+      "symbol": "shared_torch_stick_models_points_3!.data:0x2caa8",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_shared_torch_stick_models_points_3"
+    },
+    {
+      "symbol": "shared_torch_stick_models_unsigned_words_3!.data:0x2cc64",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_shared_torch_stick_models_unsigned_words_3"
+    },
+    {
+      "symbol": "shared_torch_stick_models_texture_coords_3!.data:0x2ccf8",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_shared_torch_stick_models_texture_coords_3"
+    },
+    {
+      "symbol": "shared_torch_stick_models_ginja_materials_3!.data:0x2ce68",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_torch_stick_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_torch_stick_models_bytes_3!.data:0x2cec0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_torch_stick_models_bytes_3"
+    },
+    {
+      "symbol": "shared_torch_stick_models_signed_halfwords_1!.data:0x2d034",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_shared_torch_stick_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_torch_stick_models_cnk_diffuse_stream4_records_1!.data:0x2d068",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_shared_torch_stick_models_cnk_diffuse_stream4_records_1"
+    },
+    {
+      "symbol": "shared_torch_stick_models_signed_halfwords_2!.data:0x2d0cc",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_shared_torch_stick_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_torch_stick_models_cnk_diffuse_stream4_records_2!.data:0x2d100",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_shared_torch_stick_models_cnk_diffuse_stream4_records_2"
+    },
+    {
+      "symbol": "shared_torch_stick_models_signed_halfwords_3!.data:0x2d164",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_shared_torch_stick_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_torch_stick_models_cnk_diffuse_stream4_records_3!.data:0x2d198",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_shared_torch_stick_models_cnk_diffuse_stream4_records_3"
+    }
+  ]
+}

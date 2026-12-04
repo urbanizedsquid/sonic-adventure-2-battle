@@ -1,0 +1,9 @@
+/build/
+/orig/
+/tools/bin/
+/build.ninja
+/.ninja_*
+/objdiff.json
+/compile_commands.json
+/__pycache__/
+*.pyc

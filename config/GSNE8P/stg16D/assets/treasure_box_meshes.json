@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_breakable_sound_volume!.data:0x7886c",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_breakable_sound_volume"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_collision_shapes!.data:0x7883c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_collision_shapes"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_materials!.data:0x77650",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_materials"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_object_model_meshes_1_indices!.data:0x77664",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_chunk_model_2_polygon_list!.data:0x77044",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_chunk_model_3_polygon_list!.data:0x77880",
+      "format": "asset:Sint16:222",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_chunk_model_4_polygon_list!.data:0x77c94",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_chunk_model_5_polygon_list!.data:0x78010",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_chunk_model_6_polygon_list!.data:0x78358",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_chunk_model_7_polygon_list!.data:0x785c8",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_chunk_model_7_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_points!.data:0x776bc",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_points"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vectors!.data:0x77764",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vectors"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vertex_list_1!.data:0x76cc0",
+      "format": "asset:CnkDiffuseStream52",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vertex_list_2!.data:0x7728c",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vertex_list_3!.data:0x77a3c",
+      "format": "asset:CnkDiffuseStream34",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vertex_list_4!.data:0x77d98",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vertex_list_5!.data:0x78120",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vertex_list_5"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vertex_list_6!.data:0x78410",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vertex_list_6"
+    },
+    {
+      "symbol": "wild_canyon_treasure_box_meshes_vertex_list_7!.data:0x78658",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_wild_canyon_treasure_box_meshes_vertex_list_7"
+    }
+  ]
+}

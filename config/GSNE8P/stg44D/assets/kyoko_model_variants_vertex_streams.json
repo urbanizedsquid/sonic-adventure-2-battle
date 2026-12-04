@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "madspace_kyoko_model_variants_data!.data:0x104944",
+      "format": "asset:Fields_R_u32_u16_u16_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_kyoko_model_variants_vertex_streams"
+    },
+    {
+      "symbol": "madspace_kyoko_model_variants_halfwords!.data:0x1048d0",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_kyoko_model_variants_vertex_streams_polygon_stream"
+    }
+  ]
+}

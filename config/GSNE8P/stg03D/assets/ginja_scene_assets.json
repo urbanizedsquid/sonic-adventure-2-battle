@@ -1,0 +1,669 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_13_1_display_list!.data:0x68a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_15_1_display_list!.data:0x6be0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_16_1_display_list!.data:0x7480",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_16_2_display_list!.data:0x7520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_18_1_display_list!.data:0x82c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_18_2_display_list!.data:0x8340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_1_1_display_list!.data:0x22c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_1_2_display_list!.data:0x2340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_20_1_display_list!.data:0x8ea0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_24_1_display_list!.data:0xa7a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_24_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_26_1_display_list!.data:0xb0e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_26_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_2_1_display_list!.data:0x2400",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_3_1_display_list!.data:0x2c60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_7_1_display_list!.data:0x47c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_9_1_display_list!.data:0x4ce0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_9_2_display_list!.data:0x4d20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_10_1_display_list!.data:0x5340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_10_2_display_list!.data:0x5380",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_11_1_display_list!.data:0x5a60",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_12_1_display_list!.data:0x6160",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_14_1_display_list!.data:0x6960",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_14_2_display_list!.data:0x69c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_17_1_display_list!.data:0x75e0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_17_2_display_list!.data:0x7700",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_19_1_display_list!.data:0x8400",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_19_2_display_list!.data:0x8520",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_21_1_display_list!.data:0x8fe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_21_2_display_list!.data:0x9020",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_22_1_display_list!.data:0x9cc0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_22_2_display_list!.data:0x9d40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_22_3_display_list!.data:0x9dc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_3_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_23_1_display_list!.data:0x9ea0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_23_2_display_list!.data:0x9f20",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_25_1_display_list!.data:0xa860",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_25_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_27_1_display_list!.data:0xb1c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_27_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_28_1_display_list!.data:0xc5e0",
+      "format": "asset:Uint8:1632",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_28_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_4_1_display_list!.data:0x2d20",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_5_1_display_list!.data:0x34c0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_6_1_display_list!.data:0x3f60",
+      "format": "asset:Uint8:576",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_8_1_display_list!.data:0x48a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_8_2_display_list!.data:0x4960",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components!.data:0x1c9c",
+      "format": "asset:NJS_POINT3:67",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components!.data:0x1fc0",
+      "format": "asset:Uint32:67",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components!.data:0x20cc",
+      "format": "asset:NJS_TEX:86",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_1_1_materials!.data:0x2264",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_1_2_materials!.data:0x22b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_2_1_materials!.data:0x23a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components!.data:0x2514",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components!.data:0x28e0",
+      "format": "asset:Uint32:81",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components!.data:0x2a24",
+      "format": "asset:NJS_TEX:104",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_3_1_materials!.data:0x2c04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_4_1_materials!.data:0x2cd0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components!.data:0x2ed8",
+      "format": "asset:NJS_POINT3:63",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components!.data:0x31cc",
+      "format": "asset:Uint32:63",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components!.data:0x32c8",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_5_1_materials!.data:0x3470",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components!.data:0x3668",
+      "format": "asset:NJS_POINT3:95",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components!.data:0x3adc",
+      "format": "asset:Uint32:95",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components!.data:0x3c58",
+      "format": "asset:NJS_TEX:154",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_4_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_6_1_materials!.data:0x3f00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_1_components!.data:0x4214",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_2_components!.data:0x44b4",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_3_components!.data:0x4594",
+      "format": "asset:NJS_TEX:97",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_5_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_7_1_materials!.data:0x4758",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_7_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_8_1_materials!.data:0x4830",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_8_2_materials!.data:0x4880",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_8_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_1_components!.data:0x4a34",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_2_components!.data:0x4b6c",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_3_components!.data:0x4bd4",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_6_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_9_1_materials!.data:0x4c7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_9_2_materials!.data:0x4ccc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_9_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_1_components!.data:0x4db4",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_2_components!.data:0x5084",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_3_components!.data:0x5174",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_7_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_10_1_materials!.data:0x52e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_10_2_materials!.data:0x5334",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_10_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_1_components!.data:0x54d4",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_2_components!.data:0x57a4",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_3_components!.data:0x5894",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_8_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_11_1_materials!.data:0x59f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_11_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_1_components!.data:0x5bd8",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_2_components!.data:0x5e78",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_3_components!.data:0x5f58",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_9_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_12_1_materials!.data:0x6110",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_12_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_1_components!.data:0x6340",
+      "format": "asset:NJS_POINT3:57",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_2_components!.data:0x65ec",
+      "format": "asset:Uint32:57",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_3_components!.data:0x66d0",
+      "format": "asset:NJS_TEX:78",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_10_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_13_1_materials!.data:0x6848",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_13_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_14_1_materials!.data:0x68f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_14_2_materials!.data:0x6940",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_14_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_1_components!.data:0x6ad8",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_2_components!.data:0x6b20",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_3_components!.data:0x6b38",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_11_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_15_1_materials!.data:0x6b90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_15_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_1_components!.data:0x6c8c",
+      "format": "asset:NJS_POINT3:85",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_2_components!.data:0x7088",
+      "format": "asset:Uint32:85",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_3_components!.data:0x71dc",
+      "format": "asset:NJS_TEX:129",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_12_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_16_1_materials!.data:0x7420",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_16_2_materials!.data:0x7470",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_16_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_17_1_materials!.data:0x7580",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_17_2_materials!.data:0x75d0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_17_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_1_components!.data:0x77a8",
+      "format": "asset:NJS_POINT3:124",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_2_components!.data:0x7d78",
+      "format": "asset:Uint32:124",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_3_components!.data:0x7f68",
+      "format": "asset:NJS_TEX:173",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_13_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_18_1_materials!.data:0x825c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_18_2_materials!.data:0x82ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_18_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_19_1_materials!.data:0x83a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_19_2_materials!.data:0x83f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_19_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_1_components!.data:0x8690",
+      "format": "asset:NJS_POINT3:89",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_2_components!.data:0x8abc",
+      "format": "asset:Uint32:89",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_3_components!.data:0x8c20",
+      "format": "asset:NJS_TEX:123",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_14_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_20_1_materials!.data:0x8e4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_20_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_21_1_materials!.data:0x8f70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_21_2_materials!.data:0x8fc0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_21_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_22_1_materials!.data:0x9c60",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_22_2_materials!.data:0x9cb0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_22_3_materials!.data:0x9cb8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_22_3_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_23_1_materials!.data:0x9e30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_23_2_materials!.data:0x9e80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_23_2_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_1_components!.data:0xa0c4",
+      "format": "asset:NJS_POINT3:74",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_2_components!.data:0xa43c",
+      "format": "asset:Uint32:74",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_3_components!.data:0xa564",
+      "format": "asset:NJS_TEX:103",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_16_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_24_1_materials!.data:0xa740",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_24_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_25_1_materials!.data:0xa810",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_25_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_1_components!.data:0xa9d4",
+      "format": "asset:NJS_POINT3:78",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_2_components!.data:0xad7c",
+      "format": "asset:Uint32:78",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_3_components!.data:0xaeb4",
+      "format": "asset:NJS_TEX:101",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_17_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_26_1_materials!.data:0xb088",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_26_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_27_1_materials!.data:0xb170",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_27_1_materials"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_1_components!.data:0xb314",
+      "format": "asset:NJS_POINT3:198",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_2_components!.data:0xbc5c",
+      "format": "asset:Uint32:198",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_3_components!.data:0xbf74",
+      "format": "asset:NJS_TEX:372",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_18_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_meshes_28_1_materials!.data:0xc584",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_meshes_28_1_materials"
+    }
+  ]
+}

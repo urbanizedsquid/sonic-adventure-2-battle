@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_01!.rodata:0xf8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_02!.rodata:0x108",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_03!.rodata:0x118",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_03"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_04!.rodata:0x128",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_04"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_05!.rodata:0x138",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_05"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_06!.rodata:0x148",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_06"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_07!.rodata:0x158",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_07"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_08!.rodata:0x168",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_08"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_09!.rodata:0x178",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_09"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_10!.rodata:0x188",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_10"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_11!.rodata:0x198",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_11"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_12!.rodata:0x1a8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:2",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_12"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_13!.rodata:0x1c8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_13"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_14!.rodata:0x1d8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_14"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_15!.rodata:0x1e8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_15"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_16!.rodata:0x1f8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_16"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_17!.rodata:0x208",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_17"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_18!.rodata:0x218",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_18"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_19!.rodata:0x228",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_19"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_20!.rodata:0x238",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_20"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_21!.rodata:0x248",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_21"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_22!.rodata:0x258",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_22"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_23!.rodata:0x268",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_23"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderTitleMenuRectangleValues_24!.rodata:0x278",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:2",
+      "name": "ASSET_ChaostgkinderAlgKinderTitleMenuRectangleValues_24"
+    },
+    {
+      "symbol": "KinderMenuTitleBackground!.rodata:0xb8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_KinderMenuTitleBackground"
+    },
+    {
+      "symbol": "KinderMenuTitleIcon!.rodata:0xe8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_KinderMenuTitleIcon"
+    },
+    {
+      "symbol": "texarchive_al_stg_kinder_ad_tex!.rodata:0xa0",
+      "format": "asset:u8:21",
+      "name": "ASSET_texarchive_al_stg_kinder_ad_tex"
+    }
+  ]
+}

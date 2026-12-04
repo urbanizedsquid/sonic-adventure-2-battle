@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_mesh_materials_01_01!.data:0x5e748",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_mesh_materials_01_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_mesh_materials_02_01!.data:0x5e93c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_mesh_materials_02_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_mesh_materials_02_02!.data:0x5f310",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_mesh_materials_02_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_display_list_01_01!.data:0x5e7a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_display_list_01_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_display_list_02_01!.data:0x5e9a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_display_list_02_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_materials!.data:0x5f6ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_mesh_materials_01_02!.data:0x5f308",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_mesh_materials_01_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_mesh_materials_03!.data:0x5f2b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_mesh_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_normals_01_01!.data:0x5e6a0",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_normals_01_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_normals_01_02!.data:0x5e894",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_normals_01_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_positions_01!.data:0x5e658",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_positions_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_positions_02!.data:0x5e84c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_positions_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_mesh_sets_polygon_indices!.data:0x5f6c0",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_uvs_02_01!.data:0x5e6e8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_uvs_02_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_uvs_02_02!.data:0x5e8dc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_uvs_02_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vector_keys_04!.data:0x5e5ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vector_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vector_keys_05!.data:0x5e5cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vector_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_display_list_01_02!.data:0x5f380",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_display_list_01_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_display_list_02_02!.data:0x5f480",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_display_list_02_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_display_list_03!.data:0x5f320",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_display_list_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_normals!.data:0x5f830",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_normals"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_normals_01_03!.data:0x5ed1c",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_normals_01_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_polygons_01!.data:0x5cb5c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_polygons_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_polygons_02!.data:0x5cd48",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_polygons_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_polygons_03!.data:0x5cf34",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_polygons_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_polygons_04!.data:0x5d120",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_polygons_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_polygons_05!.data:0x5e264",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_polygons_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_positions_03!.data:0x5ea4c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_positions_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_positions_04!.data:0x5f758",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_positions_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_switch_movable_chunk_model_polygon_commands!.data:0x5e06c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_lbl_53_data_5E06C"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_uvs_02_03!.data:0x5efec",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_uvs_02_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vector_keys_01!.data:0x5de8c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vector_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vector_keys_02!.data:0x5df0c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vector_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vector_keys_03!.data:0x5df8c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vector_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vertices_01!.data:0x5cc14",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vertices_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vertices_02!.data:0x5ce00",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vertices_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vertices_03!.data:0x5cfec",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vertices_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vertices_04!.data:0x5d710",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vertices_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vertices_05_01!.data:0x5e128",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vertices_05_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_model_set_vertices_05_02!.data:0x5e3b8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_cosmic_wall_2p_sikake_model_set_vertices_05_02"
+    }
+  ]
+}

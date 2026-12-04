@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "PlacementTargetFlareOffset!.data:0xe3620",
+      "format": "asset:f32",
+      "name": "ASSET_PlacementTargetFlareOffset"
+    },
+    {
+      "symbol": "PlacementTargetFlareSize!.data:0xe361c",
+      "format": "asset:f32",
+      "name": "ASSET_PlacementTargetFlareSize"
+    },
+    {
+      "symbol": "PlacementTargetFlarePoint!.data:0xe3610",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_PlacementTargetFlarePoint"
+    }
+  ]
+}

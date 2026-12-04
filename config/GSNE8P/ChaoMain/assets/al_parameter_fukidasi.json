@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ParamFukidasiNameColor!.rodata:0x65f8",
+      "format": "asset:Fields_R_u32_E",
+      "name": "ASSET_ParamFukidasiNameColor"
+    },
+    {
+      "symbol": "al_parameter_fukidasi_chao_k_net_fine_adx_text!.rodata:0x669c",
+      "format": "asset:u8:20",
+      "name": "ASSET_al_parameter_fukidasi_chao_k_net_fine_adx_text"
+    }
+  ]
+}

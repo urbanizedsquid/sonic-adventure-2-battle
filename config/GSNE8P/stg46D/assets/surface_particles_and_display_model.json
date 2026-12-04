@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_surface_particles_and_display_model_model_polygons!.data:0x9e78c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_dry_lagoon_2p_surface_particles_and_display_model_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_surface_particles_and_display_model_vertices!.data:0x9e84c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_dry_lagoon_2p_surface_particles_and_display_model_vertices"
+    }
+  ]
+}

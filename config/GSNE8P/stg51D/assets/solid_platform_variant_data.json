@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_materials_03!.data:0x48588",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_materials_03"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_materials_01!.data:0x48530",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_materials_02!.data:0x48580",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_materials_02"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_mesh_sets_display_list!.data:0x485a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_mesh_sets_display_list_01!.data:0x485e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_mesh_sets_display_list_02!.data:0x48620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_positions!.data:0x482d0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_positions"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_uvs!.data:0x48450",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_uvs"
+    },
+    {
+      "symbol": "short_deck_2p_solid_platform_variant_vectors!.data:0x48390",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_short_deck_2p_solid_platform_variant_vectors"
+    }
+  ]
+}

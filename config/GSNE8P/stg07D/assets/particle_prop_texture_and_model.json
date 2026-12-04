@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "BlendedRadiusChunkFirstColor!.data:0x472dc",
+      "format": "asset:u32",
+      "name": "ASSET_BlendedRadiusChunkFirstColor"
+    },
+    {
+      "symbol": "BlendedRadiusChunkSecondColor!.data:0x472e0",
+      "format": "asset:u32",
+      "name": "ASSET_BlendedRadiusChunkSecondColor"
+    },
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0x472f8",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x472f0",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x472ec",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x472f4",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "aquatic_mine_particle_prop_texture_and_model_signed_halfwords!.data:0x46ed0",
+      "format": "asset:Sint16:115",
+      "name": "ASSET_aquatic_mine_particle_prop_texture_and_model_signed_halfwords"
+    },
+    {
+      "symbol": "aquatic_mine_particle_prop_texture_and_model_vertex_commands!.data:0x46fb8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_aquatic_mine_particle_prop_texture_and_model_vertex_commands"
+    }
+  ]
+}

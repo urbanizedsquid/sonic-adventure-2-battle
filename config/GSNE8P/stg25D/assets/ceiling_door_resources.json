@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_ceiling_door_resources_collision_shapes_1!.data:0x8a09c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_death_chamber_ceiling_door_resources_collision_shapes_1"
+    },
+    {
+      "symbol": "death_chamber_ceiling_door_resources_collision_shapes_2!.data:0x8a0cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_death_chamber_ceiling_door_resources_collision_shapes_2"
+    },
+    {
+      "symbol": "deathchamber_ceiling_door_float_value!.data:0x8a100",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_8A100"
+    },
+    {
+      "symbol": "death_chamber_ceiling_door_resources_signed_words_1!.data:0x8a098",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_ceiling_door_resources_signed_words_1"
+    },
+    {
+      "symbol": "death_chamber_ceiling_door_resources_signed_words_2!.data:0x8a0fc",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_ceiling_door_resources_signed_words_2"
+    },
+    {
+      "symbol": "death_chamber_ceiling_door_resources_signed_words_3!.data:0x8a104",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_ceiling_door_resources_signed_words_3"
+    },
+    {
+      "symbol": "death_chamber_sliding_panel_shake_base_intensity!.data:0x8a094",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_8A094"
+    }
+  ]
+}

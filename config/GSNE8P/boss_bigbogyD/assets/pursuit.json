@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_pursuit_angles!.data:0x29bb0",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_pursuit_angles"
+    },
+    {
+      "symbol": "king_boom_boo_pursuit_bytes!.data:0x29bb4",
+      "format": "asset:u8",
+      "name": "ASSET_king_boom_boo_pursuit_bytes"
+    },
+    {
+      "symbol": "king_boom_boo_pursuit_signed_words!.data:0x29bb8",
+      "format": "asset:s32:10",
+      "name": "ASSET_king_boom_boo_pursuit_signed_words"
+    }
+  ]
+}

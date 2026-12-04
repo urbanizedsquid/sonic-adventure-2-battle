@@ -1,0 +1,359 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_sdk_scene_path_table!.data:0x75124",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_lost_colony_2p_sdk_scene_path_table"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertices!.data:0x74af4",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertices"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model4_polygon_commands!.data:0x6beac",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_55_data_6BEAC"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_01!.data:0x6c178",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model5_polygon_commands!.data:0x6c51c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lbl_55_data_6C51C"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_02!.data:0x6ca0c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model6_polygon_commands!.data:0x6cf78",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_55_data_6CF78"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_03!.data:0x6d248",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_03"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model0_polygon_commands!.data:0x6d6cc",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_lbl_55_data_6D6CC"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_04!.data:0x6dbd0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_04"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model1_polygon_commands!.data:0x6e154",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_55_data_6E154"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_05!.data:0x6e308",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_05"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model2_polygon_commands!.data:0x6e5bc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_lbl_55_data_6E5BC"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_06!.data:0x6e960",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_06"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model3_polygon_commands!.data:0x6ee84",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_55_data_6EE84"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_07!.data:0x6f154",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_07"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model7_polygon_commands!.data:0x6f5d8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_55_data_6F5D8"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_08!.data:0x6f6a4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_08"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model8_polygon_commands!.data:0x6f820",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_55_data_6F820"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_09!.data:0x6f95c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_09"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model9_polygon_commands!.data:0x6fb80",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_55_data_6FB80"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_10!.data:0x6fcc8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_10"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model10_polygon_commands!.data:0x6feec",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_55_data_6FEEC"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_11!.data:0x6ffb8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_11"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model11_polygon_commands!.data:0x70134",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_55_data_70134"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_12!.data:0x703f8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_12"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model12_polygon_commands!.data:0x70874",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_55_data_70874"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_13!.data:0x708e8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_13"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model13_polygon_commands!.data:0x709d4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_55_data_709D4"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_14!.data:0x70a48",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_14"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model14_polygon_commands!.data:0x70b34",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_55_data_70B34"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_15!.data:0x70df8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_15"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model15_polygon_commands!.data:0x71274",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_55_data_71274"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_16!.data:0x712f8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_16"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model16_polygon_commands!.data:0x71474",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_55_data_71474"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_17!.data:0x71614",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_17"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model17_polygon_commands!.data:0x71850",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_55_data_71850"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_18!.data:0x71bcc",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_18"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model18_polygon_commands!.data:0x72030",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_55_data_72030"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_19!.data:0x720fc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_19"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model19_polygon_commands!.data:0x72278",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_55_data_72278"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_20!.data:0x723b4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_20"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model20_polygon_commands!.data:0x725d8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_55_data_725D8"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_21!.data:0x72720",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_21"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model21_polygon_commands!.data:0x72944",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lbl_55_data_72944"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_22!.data:0x72a10",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_22"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model22_polygon_commands!.data:0x72b8c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_55_data_72B8C"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_23!.data:0x72e50",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_23"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model23_polygon_commands!.data:0x732cc",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lbl_55_data_732CC"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_24!.data:0x73590",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_24"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model24_polygon_commands!.data:0x73a0c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_55_data_73A0C"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_25!.data:0x73a80",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_25"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model25_polygon_commands!.data:0x73b6c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_55_data_73B6C"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_26!.data:0x73be0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_26"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model26_polygon_commands!.data:0x73ccc",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lbl_55_data_73CCC"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_27!.data:0x73d50",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_27"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model27_polygon_commands!.data:0x73ecc",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lbl_55_data_73ECC"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_28!.data:0x7406c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_28"
+    },
+    {
+      "symbol": "lost_colony_2p_path_enemy_damage_model28_polygon_commands!.data:0x742a8",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lbl_55_data_742A8"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_vertex_commands_29!.data:0x74624",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_lost_colony_2p_sdk_scene_vertex_commands_29"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_01!.data:0x74bc8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_02!.data:0x74c44",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_03!.data:0x74c94",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_03"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_04!.data:0x74ce4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_04"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_05!.data:0x74d90",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_05"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_06!.data:0x74e2c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_06"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_07!.data:0x74e6c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_07"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_08!.data:0x74eac",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_08"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_09!.data:0x74fa8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_09"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_10!.data:0x74fe8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_10"
+    },
+    {
+      "symbol": "lost_colony_2p_sdk_scene_float_keys_11!.data:0x75028",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_2p_sdk_scene_float_keys_11"
+    }
+  ]
+}

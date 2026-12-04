@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_unsigned_word!.data:0xa8120",
+      "format": "asset:u32",
+      "name": "ASSET_omochao_fallback_dialogue_unsigned_word"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_vectors_01!.data:0xa8108",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_fallback_dialogue_vectors_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_vectors_02!.data:0xa8114",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_fallback_dialogue_vectors_02"
+    }
+  ]
+}

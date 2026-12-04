@@ -1,0 +1,3023 @@
+#include "assets/stg06D/sdk_scene_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* SDK scene geometry and resource records, in original order. */
+extern char sky_rail_miu64_loco005_label[14];
+extern char sky_rail_p_kage32_label[9];
+extern char sky_rail_pum128_1_label_1[9];
+extern char sky_rail_pum128_11_label[10];
+extern char sky_rail_pum128_12_label[10];
+extern char sky_rail_pum128_13_label_1[10];
+extern char sky_rail_pum128_14_label[10];
+extern char sky_rail_pum128_2_label[9];
+extern char sky_rail_pum128_3_label[9];
+extern char sky_rail_pum128_4_label[9];
+extern char sky_rail_pum128_5_label[9];
+extern char sky_rail_pum128_6_label[9];
+extern char sky_rail_pum128_7_label[9];
+extern char sky_rail_pum128_8_label[9];
+extern char sky_rail_pum128_9_label[9];
+extern char sky_rail_pum256_1_label[9];
+extern char sky_rail_pum256_2_label[9];
+extern char sky_rail_pum256_3_label[9];
+extern char sky_rail_pum256_4_label[9];
+extern char sky_rail_pum32_1_label_1[8];
+extern char sky_rail_pum64_1_label[8];
+extern char sky_rail_pum64_2_label[8];
+extern char sky_rail_pum64_4_label_1[8];
+extern char sky_rail_pum64_6_label[8];
+extern char sky_rail_pum64_8_label[8];
+extern char sky_rail_pum128_10_label[10];
+extern NJS_TEXNAME sky_rail_sdk_scene_assets_texture_list_names[26];
+extern NJS_TEXLIST sky_rail_sdk_scene_assets_texture_list;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_1[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_1_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_1_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_1_points[24];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_1;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_1;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_2[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_2_model_meshes_1_indices[252];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_2_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_2_model_points[96];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_2_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_2;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_3[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_3_model_meshes_1_indices[174];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_3_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_3_model_points[70];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_3_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_3;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_4[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_4_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_4_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_4_model_points[19];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_4_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_4;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_5[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_5_model_meshes_1_indices[156];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_5_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_5_model_points[75];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_5_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_5;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_6[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_6_model_meshes_1_indices[76];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_6_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_6_model_points[36];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_6_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_6;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_7[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_7_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_7_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_7_model_points[8];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_7_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_7;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_8[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_8_model_meshes_1_indices[238];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_8_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_8_model_points[97];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_8_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_8;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_9[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_9_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_9_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_9_model_points[12];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_9_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_9;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_10[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_10_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_10_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_10_points[24];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_10;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_10;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_11[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_11_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_11_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_11_model_points[20];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_11_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_11;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_12[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_12_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_12_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_12_model_points[12];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_12_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_12;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_13[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_13_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_13_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_13_model_points[30];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_13_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_13;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_14[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_14_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_14_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_14_model_points[27];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_14_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_14;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_15[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_15_model_meshes_1_indices[146];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_15_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_15_model_points[61];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_15_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_15;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_16[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_16_meshes_1_indices[78];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_16_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_16_points[36];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_16;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_16;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_17[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_17_model_meshes_1_indices[90];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_17_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_17_model_points[36];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_17_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_17;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_18[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_18_meshes_1_indices[76];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_18_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_18_points[32];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_18;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_18;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_19[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_19_meshes_1_indices[120];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_19_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_19_points[48];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_19;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_19;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_20[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_20_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_20_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_20_model_points[17];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_20_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_20;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_21[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_21_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_21_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_21_model_points[17];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_21_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_21;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_22[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_22_model_meshes_1_indices[158];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_22_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_22_model_points[74];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_22_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_22;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_23[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_23_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_23_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_23_model_points[17];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_23_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_23;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_24[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_24_model_meshes_1_indices[144];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_24_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_24_model_points[56];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_24_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_24;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_25[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_25_meshes_1_indices[126];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_25_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_25_points[50];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_25;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_25;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_26[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_26_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_26_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_26_model_points[8];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_26_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_26;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_27[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_27_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_27_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_27_model_points[8];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_27_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_27;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_28[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_28_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_28_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_28_model_points[8];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_28_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_28;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_29[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_29_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_29_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_29_model_points[8];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_29_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_29;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_30[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_30_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_30_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_30_model_points[8];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_30_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_30;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_31[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_31_meshes_1_indices[128];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_31_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_31_points[50];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_31;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_31;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_32[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_32_model_meshes_1_indices[118];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_32_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_32_model_points[56];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_32_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_32;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_33[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_33_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_33_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_33_points[16];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_33;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_33;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_34[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_34_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_34_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_34_points[12];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_34;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_34;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_35[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_35_meshes_1_indices[12];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_35_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_35_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_35;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_35;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_36[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_36_model_meshes_1_indices[66];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_36_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_36_model_points[33];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_36_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_36;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_37[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_37_model_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_37_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_37_model_points[30];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_37_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_37;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_38[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_38_meshes_1_indices[72];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_38_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_38_points[30];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_38;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_38;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_39[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_39_model_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_39_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_39_model_points[18];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_39_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_39;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_40[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_40_meshes_1_indices[78];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_40_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_40_points[36];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_40;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_40;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_41[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_41_meshes_1_indices[76];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_41_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_41_points[36];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_41;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_41;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_42[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_42_meshes_1_indices[122];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_42_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_42_points[51];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_42;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_42;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_43[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_43_model_meshes_1_indices[194];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_43_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_43_model_points[81];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_43_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_43;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_44[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_44_model_meshes_1_indices[174];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_44_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_44_model_points[85];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_44_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_44;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_45[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_45_model_meshes_1_indices[256];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_45_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_45_model_points[115];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_45_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_45;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_46[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_46_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_46_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_46_model_points[40];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_46_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_46;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_47[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_47_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_47_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_47_model_points[40];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_47_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_47;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_48[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_48_model_meshes_1_indices[246];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_48_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_48_model_points[125];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_48_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_48;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_49[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_49_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_49_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_49_model_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_49_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_49;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_50[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_50_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_50_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_50_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_50;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_50;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_51[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_51_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_51_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_51_model_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_51_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_51;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_52[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_52_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_52_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_52_model_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_52_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_52;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_53[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_53_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_53_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_53_model_points[11];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_53_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_53;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_54[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_54_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_54_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_54_model_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_54_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_54;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_55[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_55_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_55_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_55_model_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_55_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_55;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_56[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_56_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_56_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_56_model_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_56_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_56;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_57[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_57_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_57_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_57_points[6];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_57;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_57;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_58[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_58_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_58_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_58_model_points[9];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_58_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_58;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_59[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_59_model_meshes_1_indices[64];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_59_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_59_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_59_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_59;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_60[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_60_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_60_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_60_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_60_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_60;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_61[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_61_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_61_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_61_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_61_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_61;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_62[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_62_model_meshes_1_indices[70];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_62_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_62_model_points[29];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_62_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_62;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_63[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_63_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_63_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_63_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_63_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_63;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_64[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_64_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_64_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_64_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_64_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_64;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_65[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_65_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_65_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_65_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_65_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_65;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_66[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_66_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_66_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_66_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_66_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_66;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_67[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_67_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_67_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_67_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_67;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_67;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_68[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_68_model_meshes_1_indices[74];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_68_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_68_model_points[32];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_68_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_68;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_69[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_69_model_meshes_1_indices[74];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_69_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_69_model_points[32];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_69_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_69;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_70[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_70_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_70_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_70_model_points[6];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_70_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_70;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_71[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_71_model_meshes_1_indices[74];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_71_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_71_model_points[32];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_71_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_71;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_72[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_72_model_meshes_1_indices[64];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_72_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_72_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_72_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_72;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_73[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_73_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_73_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_73_model_points[6];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_73_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_73;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_74[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_74_model_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_74_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_74_model_points[6];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_74_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_74;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_75[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_75_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_75_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_75_model_points[24];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_75_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_75;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_76[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_76_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_76_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_76_model_points[28];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_76_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_76;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_77[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_77_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_77_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_77_model_points[16];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_77_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_77;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_78[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_78_model_meshes_1_indices[174];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_78_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_78_model_points[66];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_78_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_78;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_79[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_79_model_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_79_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_79_model_points[26];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_79_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_79;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_80[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_80_model_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_80_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_80_model_points[26];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_80_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_80;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_81[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_81_model_meshes_1_indices[122];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_81_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_81_model_points[72];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_81_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_81;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_82[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_82_model_meshes_1_indices[62];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_82_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_82_model_points[42];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_82_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_82;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_83[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_83_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_83_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_83_points[18];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_83;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_83;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_84[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_84_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_84_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_84_points[15];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_84;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_84;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_85[1];
+extern Sint16 sky_rail_sdk_scene_assets_model_85_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_85_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_model_85_points[12];
+extern NJS_MODEL sky_rail_sdk_scene_assets_model_85;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_85;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_86[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_86_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_86_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_86_model_points[27];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_86_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_86;
+extern NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_87[1];
+extern Sint16 sky_rail_sdk_scene_assets_object_87_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_87_model_meshes[1];
+extern NJS_POINT3 sky_rail_sdk_scene_assets_object_87_model_points[6];
+extern NJS_MODEL sky_rail_sdk_scene_assets_object_87_model;
+extern NJS_OBJECT sky_rail_sdk_scene_assets_object_87;
+extern NJS_POINT3 sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components[60];
+extern Uint32 sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components[60];
+extern NJS_TEX sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components[76];
+extern GJS_ARRAY sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays[4];
+
+char sky_rail_miu64_loco005_label[14] __attribute__((aligned(4))) = "miu64_loco005";
+
+char sky_rail_p_kage32_label[9] __attribute__((aligned(4))) = "p_kage32";
+
+char sky_rail_pum128_1_label_1[9] __attribute__((aligned(4))) = "pum128_1";
+
+char sky_rail_pum128_11_label[10] __attribute__((aligned(4))) = "pum128_11";
+
+char sky_rail_pum128_12_label[10] __attribute__((aligned(4))) = "pum128_12";
+
+char sky_rail_pum128_13_label_1[10] __attribute__((aligned(4))) = "pum128_13";
+
+char sky_rail_pum128_14_label[10] __attribute__((aligned(4))) = "pum128_14";
+
+char sky_rail_pum128_2_label[9] __attribute__((aligned(4))) = "pum128_2";
+
+char sky_rail_pum128_3_label[9] __attribute__((aligned(4))) = "pum128_3";
+
+char sky_rail_pum128_4_label[9] __attribute__((aligned(4))) = "pum128_4";
+
+char sky_rail_pum128_5_label[9] __attribute__((aligned(4))) = "pum128_5";
+
+char sky_rail_pum128_6_label[9] __attribute__((aligned(4))) = "pum128_6";
+
+char sky_rail_pum128_7_label[9] __attribute__((aligned(4))) = "pum128_7";
+
+char sky_rail_pum128_8_label[9] __attribute__((aligned(4))) = "pum128_8";
+
+char sky_rail_pum128_9_label[9] __attribute__((aligned(4))) = "pum128_9";
+
+char sky_rail_pum256_1_label[9] __attribute__((aligned(4))) = "pum256_1";
+
+char sky_rail_pum256_2_label[9] __attribute__((aligned(4))) = "pum256_2";
+
+char sky_rail_pum256_3_label[9] __attribute__((aligned(4))) = "pum256_3";
+
+char sky_rail_pum256_4_label[9] __attribute__((aligned(4))) = "pum256_4";
+
+char sky_rail_pum32_1_label_1[8] __attribute__((aligned(4))) = "pum32_1";
+
+char sky_rail_pum64_1_label[8] __attribute__((aligned(4))) = "pum64_1";
+
+char sky_rail_pum64_2_label[8] __attribute__((aligned(4))) = "pum64_2";
+
+char sky_rail_pum64_4_label_1[8] __attribute__((aligned(4))) = "pum64_4";
+
+char sky_rail_pum64_6_label[8] __attribute__((aligned(4))) = "pum64_6";
+
+char sky_rail_pum64_8_label[8] __attribute__((aligned(4))) = "pum64_8";
+
+char sky_rail_pum128_10_label[10] __attribute__((aligned(4))) = "pum128_10";
+
+NJS_TEXNAME sky_rail_sdk_scene_assets_texture_list_names[26] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_texture_list_names.inc"
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_0(sky_rail_miu64_loco005_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_1(sky_rail_p_kage32_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_2(sky_rail_pum128_1_label_1) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_3(sky_rail_pum128_11_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_4(sky_rail_pum128_12_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_5(sky_rail_pum128_13_label_1) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_6(sky_rail_pum128_14_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_7(sky_rail_pum128_2_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_8(sky_rail_pum128_3_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_9(sky_rail_pum128_4_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_10(sky_rail_pum128_5_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_11(sky_rail_pum128_6_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_12(sky_rail_pum128_7_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_13(sky_rail_pum128_8_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_14(sky_rail_pum128_9_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_15(sky_rail_pum256_1_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_16(sky_rail_pum256_2_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_17(sky_rail_pum256_3_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_18(sky_rail_pum256_4_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_19(sky_rail_pum32_1_label_1) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_20(sky_rail_pum64_1_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_21(sky_rail_pum64_2_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_22(sky_rail_pum64_4_label_1) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_23(sky_rail_pum64_6_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_24(sky_rail_pum64_8_label) },
+    { sky_rail_sdk_scene_assets_texture_list_names_fields_25(sky_rail_pum128_10_label) },
+};
+
+NJS_TEXLIST sky_rail_sdk_scene_assets_texture_list = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_texture_list.inc"
+    sky_rail_sdk_scene_assets_texture_list_fields_0(sky_rail_sdk_scene_assets_texture_list_names)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_1[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_1
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_1_meshes_1_indices[50] = {
+ASSET_sky_rail_sdk_scene_assets_model_1_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_1_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_1_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_1_meshes_fields_0(sky_rail_sdk_scene_assets_model_1_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_1_points[24] = {
+ASSET_sky_rail_sdk_scene_assets_model_1_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_1 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_1.inc"
+    sky_rail_sdk_scene_assets_model_1_fields_0(sky_rail_sdk_scene_assets_model_1_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_1_meshes, sky_rail_sdk_scene_assets_ninja_materials_1)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_1 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_1.inc"
+    sky_rail_sdk_scene_assets_object_1_fields_0(&sky_rail_sdk_scene_assets_model_1, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_2[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_2
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_2_model_meshes_1_indices[252] = {
+ASSET_sky_rail_sdk_scene_assets_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_2_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_2_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_2_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_2_model_points[96] = {
+ASSET_sky_rail_sdk_scene_assets_object_2_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_2_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_2_model.inc"
+    sky_rail_sdk_scene_assets_object_2_model_fields_0(sky_rail_sdk_scene_assets_object_2_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_2_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_2)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_2 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_2.inc"
+    sky_rail_sdk_scene_assets_object_2_fields_0(&sky_rail_sdk_scene_assets_object_2_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_3[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_3
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_3_model_meshes_1_indices[174] = {
+ASSET_sky_rail_sdk_scene_assets_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_3_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_3_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_3_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_3_model_points[70] = {
+ASSET_sky_rail_sdk_scene_assets_object_3_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_3_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_3_model.inc"
+    sky_rail_sdk_scene_assets_object_3_model_fields_0(sky_rail_sdk_scene_assets_object_3_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_3_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_3)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_3 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_3.inc"
+    sky_rail_sdk_scene_assets_object_3_fields_0(&sky_rail_sdk_scene_assets_object_3_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_4[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_4
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_4_model_meshes_1_indices[42] = {
+ASSET_sky_rail_sdk_scene_assets_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_4_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_4_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_4_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_4_model_points[19] = {
+ASSET_sky_rail_sdk_scene_assets_object_4_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_4_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_4_model.inc"
+    sky_rail_sdk_scene_assets_object_4_model_fields_0(sky_rail_sdk_scene_assets_object_4_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_4_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_4)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_4 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_4.inc"
+    sky_rail_sdk_scene_assets_object_4_fields_0(&sky_rail_sdk_scene_assets_object_4_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_5[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_5
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_5_model_meshes_1_indices[156] = {
+ASSET_sky_rail_sdk_scene_assets_object_5_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_5_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_5_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_5_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_5_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_5_model_points[75] = {
+ASSET_sky_rail_sdk_scene_assets_object_5_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_5_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_5_model.inc"
+    sky_rail_sdk_scene_assets_object_5_model_fields_0(sky_rail_sdk_scene_assets_object_5_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_5_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_5)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_5 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_5.inc"
+    sky_rail_sdk_scene_assets_object_5_fields_0(&sky_rail_sdk_scene_assets_object_5_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_6[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_6
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_6_model_meshes_1_indices[76] = {
+ASSET_sky_rail_sdk_scene_assets_object_6_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_6_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_6_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_6_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_6_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_6_model_points[36] = {
+ASSET_sky_rail_sdk_scene_assets_object_6_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_6_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_6_model.inc"
+    sky_rail_sdk_scene_assets_object_6_model_fields_0(sky_rail_sdk_scene_assets_object_6_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_6_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_6)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_6 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_6.inc"
+    sky_rail_sdk_scene_assets_object_6_fields_0(&sky_rail_sdk_scene_assets_object_6_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_7[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_7
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_7_model_meshes_1_indices[10] = {
+ASSET_sky_rail_sdk_scene_assets_object_7_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_7_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_7_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_7_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_7_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_7_model_points[8] = {
+ASSET_sky_rail_sdk_scene_assets_object_7_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_7_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_7_model.inc"
+    sky_rail_sdk_scene_assets_object_7_model_fields_0(sky_rail_sdk_scene_assets_object_7_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_7_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_7)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_7 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_7.inc"
+    sky_rail_sdk_scene_assets_object_7_fields_0(&sky_rail_sdk_scene_assets_object_7_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_8[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_8
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_8_model_meshes_1_indices[238] = {
+ASSET_sky_rail_sdk_scene_assets_object_8_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_8_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_8_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_8_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_8_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_8_model_points[97] = {
+ASSET_sky_rail_sdk_scene_assets_object_8_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_8_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_8_model.inc"
+    sky_rail_sdk_scene_assets_object_8_model_fields_0(sky_rail_sdk_scene_assets_object_8_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_8_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_8)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_8 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_8.inc"
+    sky_rail_sdk_scene_assets_object_8_fields_0(&sky_rail_sdk_scene_assets_object_8_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_9[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_9
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_9_model_meshes_1_indices[22] = {
+ASSET_sky_rail_sdk_scene_assets_object_9_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_9_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_9_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_9_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_9_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_9_model_points[12] = {
+ASSET_sky_rail_sdk_scene_assets_object_9_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_9_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_9_model.inc"
+    sky_rail_sdk_scene_assets_object_9_model_fields_0(sky_rail_sdk_scene_assets_object_9_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_9_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_9)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_9 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_9.inc"
+    sky_rail_sdk_scene_assets_object_9_fields_0(&sky_rail_sdk_scene_assets_object_9_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_10[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_10
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_10_meshes_1_indices[48] = {
+ASSET_sky_rail_sdk_scene_assets_model_10_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_10_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_10_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_10_meshes_fields_0(sky_rail_sdk_scene_assets_model_10_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_10_points[24] = {
+ASSET_sky_rail_sdk_scene_assets_model_10_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_10 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_10.inc"
+    sky_rail_sdk_scene_assets_model_10_fields_0(sky_rail_sdk_scene_assets_model_10_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_10_meshes, sky_rail_sdk_scene_assets_ninja_materials_10)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_10 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_10.inc"
+    sky_rail_sdk_scene_assets_object_10_fields_0(&sky_rail_sdk_scene_assets_model_10, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_11[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_11
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_11_model_meshes_1_indices[38] = {
+ASSET_sky_rail_sdk_scene_assets_object_11_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_11_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_11_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_11_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_11_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_11_model_points[20] = {
+ASSET_sky_rail_sdk_scene_assets_object_11_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_11_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_11_model.inc"
+    sky_rail_sdk_scene_assets_object_11_model_fields_0(sky_rail_sdk_scene_assets_object_11_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_11_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_11)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_11 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_11.inc"
+    sky_rail_sdk_scene_assets_object_11_fields_0(&sky_rail_sdk_scene_assets_object_11_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_12[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_12
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_12_model_meshes_1_indices[20] = {
+ASSET_sky_rail_sdk_scene_assets_object_12_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_12_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_12_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_12_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_12_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_12_model_points[12] = {
+ASSET_sky_rail_sdk_scene_assets_object_12_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_12_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_12_model.inc"
+    sky_rail_sdk_scene_assets_object_12_model_fields_0(sky_rail_sdk_scene_assets_object_12_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_12_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_12)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_12 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_12.inc"
+    sky_rail_sdk_scene_assets_object_12_fields_0(&sky_rail_sdk_scene_assets_object_12_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_13[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_13
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_13_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_13_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_13_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_13_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_13_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_13_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_13_model_points[30] = {
+ASSET_sky_rail_sdk_scene_assets_object_13_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_13_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_13_model.inc"
+    sky_rail_sdk_scene_assets_object_13_model_fields_0(sky_rail_sdk_scene_assets_object_13_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_13_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_13)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_13 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_13.inc"
+    sky_rail_sdk_scene_assets_object_13_fields_0(&sky_rail_sdk_scene_assets_object_13_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_14[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_14
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_14_model_meshes_1_indices[58] = {
+ASSET_sky_rail_sdk_scene_assets_object_14_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_14_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_14_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_14_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_14_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_14_model_points[27] = {
+ASSET_sky_rail_sdk_scene_assets_object_14_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_14_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_14_model.inc"
+    sky_rail_sdk_scene_assets_object_14_model_fields_0(sky_rail_sdk_scene_assets_object_14_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_14_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_14)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_14 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_14.inc"
+    sky_rail_sdk_scene_assets_object_14_fields_0(&sky_rail_sdk_scene_assets_object_14_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_15[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_15
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_15_model_meshes_1_indices[146] = {
+ASSET_sky_rail_sdk_scene_assets_object_15_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_15_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_15_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_15_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_15_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_15_model_points[61] = {
+ASSET_sky_rail_sdk_scene_assets_object_15_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_15_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_15_model.inc"
+    sky_rail_sdk_scene_assets_object_15_model_fields_0(sky_rail_sdk_scene_assets_object_15_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_15_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_15)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_15 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_15.inc"
+    sky_rail_sdk_scene_assets_object_15_fields_0(&sky_rail_sdk_scene_assets_object_15_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_16[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_16
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_16_meshes_1_indices[78] = {
+ASSET_sky_rail_sdk_scene_assets_model_16_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_16_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_16_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_16_meshes_fields_0(sky_rail_sdk_scene_assets_model_16_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_16_points[36] = {
+ASSET_sky_rail_sdk_scene_assets_model_16_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_16 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_16.inc"
+    sky_rail_sdk_scene_assets_model_16_fields_0(sky_rail_sdk_scene_assets_model_16_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_16_meshes, sky_rail_sdk_scene_assets_ninja_materials_16)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_16 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_16.inc"
+    sky_rail_sdk_scene_assets_object_16_fields_0(&sky_rail_sdk_scene_assets_model_16, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_17[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_17
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_17_model_meshes_1_indices[90] = {
+ASSET_sky_rail_sdk_scene_assets_object_17_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_17_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_17_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_17_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_17_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_17_model_points[36] = {
+ASSET_sky_rail_sdk_scene_assets_object_17_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_17_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_17_model.inc"
+    sky_rail_sdk_scene_assets_object_17_model_fields_0(sky_rail_sdk_scene_assets_object_17_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_17_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_17)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_17 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_17.inc"
+    sky_rail_sdk_scene_assets_object_17_fields_0(&sky_rail_sdk_scene_assets_object_17_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_18[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_18
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_18_meshes_1_indices[76] = {
+ASSET_sky_rail_sdk_scene_assets_model_18_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_18_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_18_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_18_meshes_fields_0(sky_rail_sdk_scene_assets_model_18_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_18_points[32] = {
+ASSET_sky_rail_sdk_scene_assets_model_18_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_18 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_18.inc"
+    sky_rail_sdk_scene_assets_model_18_fields_0(sky_rail_sdk_scene_assets_model_18_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_18_meshes, sky_rail_sdk_scene_assets_ninja_materials_18)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_18 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_18.inc"
+    sky_rail_sdk_scene_assets_object_18_fields_0(&sky_rail_sdk_scene_assets_model_18, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_19[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_19
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_19_meshes_1_indices[120] = {
+ASSET_sky_rail_sdk_scene_assets_model_19_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_19_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_19_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_19_meshes_fields_0(sky_rail_sdk_scene_assets_model_19_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_19_points[48] = {
+ASSET_sky_rail_sdk_scene_assets_model_19_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_19 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_19.inc"
+    sky_rail_sdk_scene_assets_model_19_fields_0(sky_rail_sdk_scene_assets_model_19_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_19_meshes, sky_rail_sdk_scene_assets_ninja_materials_19)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_19 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_19.inc"
+    sky_rail_sdk_scene_assets_object_19_fields_0(&sky_rail_sdk_scene_assets_model_19, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_20[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_20
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_20_model_meshes_1_indices[36] = {
+ASSET_sky_rail_sdk_scene_assets_object_20_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_20_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_20_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_20_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_20_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_20_model_points[17] = {
+ASSET_sky_rail_sdk_scene_assets_object_20_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_20_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_20_model.inc"
+    sky_rail_sdk_scene_assets_object_20_model_fields_0(sky_rail_sdk_scene_assets_object_20_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_20_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_20)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_20 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_20.inc"
+    sky_rail_sdk_scene_assets_object_20_fields_0(&sky_rail_sdk_scene_assets_object_20_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_21[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_21
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_21_model_meshes_1_indices[40] = {
+ASSET_sky_rail_sdk_scene_assets_object_21_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_21_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_21_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_21_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_21_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_21_model_points[17] = {
+ASSET_sky_rail_sdk_scene_assets_object_21_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_21_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_21_model.inc"
+    sky_rail_sdk_scene_assets_object_21_model_fields_0(sky_rail_sdk_scene_assets_object_21_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_21_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_21)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_21 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_21.inc"
+    sky_rail_sdk_scene_assets_object_21_fields_0(&sky_rail_sdk_scene_assets_object_21_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_22[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_22
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_22_model_meshes_1_indices[158] = {
+ASSET_sky_rail_sdk_scene_assets_object_22_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_22_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_22_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_22_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_22_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_22_model_points[74] = {
+ASSET_sky_rail_sdk_scene_assets_object_22_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_22_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_22_model.inc"
+    sky_rail_sdk_scene_assets_object_22_model_fields_0(sky_rail_sdk_scene_assets_object_22_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_22_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_22)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_22 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_22.inc"
+    sky_rail_sdk_scene_assets_object_22_fields_0(&sky_rail_sdk_scene_assets_object_22_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_23[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_23
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_23_model_meshes_1_indices[40] = {
+ASSET_sky_rail_sdk_scene_assets_object_23_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_23_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_23_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_23_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_23_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_23_model_points[17] = {
+ASSET_sky_rail_sdk_scene_assets_object_23_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_23_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_23_model.inc"
+    sky_rail_sdk_scene_assets_object_23_model_fields_0(sky_rail_sdk_scene_assets_object_23_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_23_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_23)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_23 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_23.inc"
+    sky_rail_sdk_scene_assets_object_23_fields_0(&sky_rail_sdk_scene_assets_object_23_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_24[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_24
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_24_model_meshes_1_indices[144] = {
+ASSET_sky_rail_sdk_scene_assets_object_24_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_24_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_24_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_24_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_24_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_24_model_points[56] = {
+ASSET_sky_rail_sdk_scene_assets_object_24_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_24_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_24_model.inc"
+    sky_rail_sdk_scene_assets_object_24_model_fields_0(sky_rail_sdk_scene_assets_object_24_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_24_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_24)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_24 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_24.inc"
+    sky_rail_sdk_scene_assets_object_24_fields_0(&sky_rail_sdk_scene_assets_object_24_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_25[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_25
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_25_meshes_1_indices[126] = {
+ASSET_sky_rail_sdk_scene_assets_model_25_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_25_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_25_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_25_meshes_fields_0(sky_rail_sdk_scene_assets_model_25_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_25_points[50] = {
+ASSET_sky_rail_sdk_scene_assets_model_25_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_25 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_25.inc"
+    sky_rail_sdk_scene_assets_model_25_fields_0(sky_rail_sdk_scene_assets_model_25_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_25_meshes, sky_rail_sdk_scene_assets_ninja_materials_25)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_25 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_25.inc"
+    sky_rail_sdk_scene_assets_object_25_fields_0(&sky_rail_sdk_scene_assets_model_25, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_26[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_26
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_26_model_meshes_1_indices[16] = {
+ASSET_sky_rail_sdk_scene_assets_object_26_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_26_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_26_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_26_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_26_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_26_model_points[8] = {
+ASSET_sky_rail_sdk_scene_assets_object_26_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_26_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_26_model.inc"
+    sky_rail_sdk_scene_assets_object_26_model_fields_0(sky_rail_sdk_scene_assets_object_26_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_26_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_26)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_26 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_26.inc"
+    sky_rail_sdk_scene_assets_object_26_fields_0(&sky_rail_sdk_scene_assets_object_26_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_27[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_27
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_27_model_meshes_1_indices[16] = {
+ASSET_sky_rail_sdk_scene_assets_object_27_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_27_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_27_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_27_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_27_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_27_model_points[8] = {
+ASSET_sky_rail_sdk_scene_assets_object_27_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_27_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_27_model.inc"
+    sky_rail_sdk_scene_assets_object_27_model_fields_0(sky_rail_sdk_scene_assets_object_27_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_27_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_27)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_27 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_27.inc"
+    sky_rail_sdk_scene_assets_object_27_fields_0(&sky_rail_sdk_scene_assets_object_27_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_28[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_28
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_28_model_meshes_1_indices[20] = {
+ASSET_sky_rail_sdk_scene_assets_object_28_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_28_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_28_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_28_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_28_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_28_model_points[8] = {
+ASSET_sky_rail_sdk_scene_assets_object_28_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_28_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_28_model.inc"
+    sky_rail_sdk_scene_assets_object_28_model_fields_0(sky_rail_sdk_scene_assets_object_28_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_28_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_28)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_28 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_28.inc"
+    sky_rail_sdk_scene_assets_object_28_fields_0(&sky_rail_sdk_scene_assets_object_28_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_29[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_29
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_29_model_meshes_1_indices[16] = {
+ASSET_sky_rail_sdk_scene_assets_object_29_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_29_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_29_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_29_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_29_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_29_model_points[8] = {
+ASSET_sky_rail_sdk_scene_assets_object_29_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_29_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_29_model.inc"
+    sky_rail_sdk_scene_assets_object_29_model_fields_0(sky_rail_sdk_scene_assets_object_29_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_29_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_29)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_29 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_29.inc"
+    sky_rail_sdk_scene_assets_object_29_fields_0(&sky_rail_sdk_scene_assets_object_29_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_30[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_30
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_30_model_meshes_1_indices[20] = {
+ASSET_sky_rail_sdk_scene_assets_object_30_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_30_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_30_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_30_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_30_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_30_model_points[8] = {
+ASSET_sky_rail_sdk_scene_assets_object_30_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_30_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_30_model.inc"
+    sky_rail_sdk_scene_assets_object_30_model_fields_0(sky_rail_sdk_scene_assets_object_30_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_30_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_30)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_30 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_30.inc"
+    sky_rail_sdk_scene_assets_object_30_fields_0(&sky_rail_sdk_scene_assets_object_30_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_31[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_31
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_31_meshes_1_indices[128] = {
+ASSET_sky_rail_sdk_scene_assets_model_31_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_31_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_31_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_31_meshes_fields_0(sky_rail_sdk_scene_assets_model_31_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_31_points[50] = {
+ASSET_sky_rail_sdk_scene_assets_model_31_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_31 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_31.inc"
+    sky_rail_sdk_scene_assets_model_31_fields_0(sky_rail_sdk_scene_assets_model_31_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_31_meshes, sky_rail_sdk_scene_assets_ninja_materials_31)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_31 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_31.inc"
+    sky_rail_sdk_scene_assets_object_31_fields_0(&sky_rail_sdk_scene_assets_model_31, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_32[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_32
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_32_model_meshes_1_indices[118] = {
+ASSET_sky_rail_sdk_scene_assets_object_32_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_32_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_32_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_32_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_32_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_32_model_points[56] = {
+ASSET_sky_rail_sdk_scene_assets_object_32_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_32_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_32_model.inc"
+    sky_rail_sdk_scene_assets_object_32_model_fields_0(sky_rail_sdk_scene_assets_object_32_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_32_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_32)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_32 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_32.inc"
+    sky_rail_sdk_scene_assets_object_32_fields_0(&sky_rail_sdk_scene_assets_object_32_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_33[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_33
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_33_meshes_1_indices[22] = {
+ASSET_sky_rail_sdk_scene_assets_model_33_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_33_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_33_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_33_meshes_fields_0(sky_rail_sdk_scene_assets_model_33_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_33_points[16] = {
+ASSET_sky_rail_sdk_scene_assets_model_33_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_33 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_33.inc"
+    sky_rail_sdk_scene_assets_model_33_fields_0(sky_rail_sdk_scene_assets_model_33_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_33_meshes, sky_rail_sdk_scene_assets_ninja_materials_33)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_33 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_33.inc"
+    sky_rail_sdk_scene_assets_object_33_fields_0(&sky_rail_sdk_scene_assets_model_33, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_34[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_34
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_34_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_model_34_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_34_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_34_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_34_meshes_fields_0(sky_rail_sdk_scene_assets_model_34_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_34_points[12] = {
+ASSET_sky_rail_sdk_scene_assets_model_34_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_34 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_34.inc"
+    sky_rail_sdk_scene_assets_model_34_fields_0(sky_rail_sdk_scene_assets_model_34_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_34_meshes, sky_rail_sdk_scene_assets_ninja_materials_34)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_34 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_34.inc"
+    sky_rail_sdk_scene_assets_object_34_fields_0(&sky_rail_sdk_scene_assets_model_34, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_35[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_35
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_35_meshes_1_indices[12] = {
+ASSET_sky_rail_sdk_scene_assets_model_35_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_35_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_35_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_35_meshes_fields_0(sky_rail_sdk_scene_assets_model_35_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_35_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_model_35_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_35 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_35.inc"
+    sky_rail_sdk_scene_assets_model_35_fields_0(sky_rail_sdk_scene_assets_model_35_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_35_meshes, sky_rail_sdk_scene_assets_ninja_materials_35)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_35 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_35.inc"
+    sky_rail_sdk_scene_assets_object_35_fields_0(&sky_rail_sdk_scene_assets_model_35, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_36[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_36
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_36_model_meshes_1_indices[66] = {
+ASSET_sky_rail_sdk_scene_assets_object_36_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_36_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_36_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_36_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_36_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_36_model_points[33] = {
+ASSET_sky_rail_sdk_scene_assets_object_36_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_36_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_36_model.inc"
+    sky_rail_sdk_scene_assets_object_36_model_fields_0(sky_rail_sdk_scene_assets_object_36_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_36_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_36)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_36 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_36.inc"
+    sky_rail_sdk_scene_assets_object_36_fields_0(&sky_rail_sdk_scene_assets_object_36_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_37[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_37
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_37_model_meshes_1_indices[60] = {
+ASSET_sky_rail_sdk_scene_assets_object_37_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_37_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_37_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_37_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_37_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_37_model_points[30] = {
+ASSET_sky_rail_sdk_scene_assets_object_37_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_37_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_37_model.inc"
+    sky_rail_sdk_scene_assets_object_37_model_fields_0(sky_rail_sdk_scene_assets_object_37_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_37_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_37)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_37 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_37.inc"
+    sky_rail_sdk_scene_assets_object_37_fields_0(&sky_rail_sdk_scene_assets_object_37_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_38[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_38
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_38_meshes_1_indices[72] = {
+ASSET_sky_rail_sdk_scene_assets_model_38_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_38_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_38_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_38_meshes_fields_0(sky_rail_sdk_scene_assets_model_38_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_38_points[30] = {
+ASSET_sky_rail_sdk_scene_assets_model_38_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_38 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_38.inc"
+    sky_rail_sdk_scene_assets_model_38_fields_0(sky_rail_sdk_scene_assets_model_38_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_38_meshes, sky_rail_sdk_scene_assets_ninja_materials_38)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_38 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_38.inc"
+    sky_rail_sdk_scene_assets_object_38_fields_0(&sky_rail_sdk_scene_assets_model_38, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_39[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_39
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_39_model_meshes_1_indices[30] = {
+ASSET_sky_rail_sdk_scene_assets_object_39_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_39_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_39_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_39_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_39_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_39_model_points[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_39_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_39_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_39_model.inc"
+    sky_rail_sdk_scene_assets_object_39_model_fields_0(sky_rail_sdk_scene_assets_object_39_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_39_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_39)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_39 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_39.inc"
+    sky_rail_sdk_scene_assets_object_39_fields_0(&sky_rail_sdk_scene_assets_object_39_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_40[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_40
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_40_meshes_1_indices[78] = {
+ASSET_sky_rail_sdk_scene_assets_model_40_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_40_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_40_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_40_meshes_fields_0(sky_rail_sdk_scene_assets_model_40_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_40_points[36] = {
+ASSET_sky_rail_sdk_scene_assets_model_40_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_40 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_40.inc"
+    sky_rail_sdk_scene_assets_model_40_fields_0(sky_rail_sdk_scene_assets_model_40_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_40_meshes, sky_rail_sdk_scene_assets_ninja_materials_40)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_40 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_40.inc"
+    sky_rail_sdk_scene_assets_object_40_fields_0(&sky_rail_sdk_scene_assets_model_40, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_41[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_41
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_41_meshes_1_indices[76] = {
+ASSET_sky_rail_sdk_scene_assets_model_41_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_41_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_41_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_41_meshes_fields_0(sky_rail_sdk_scene_assets_model_41_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_41_points[36] = {
+ASSET_sky_rail_sdk_scene_assets_model_41_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_41 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_41.inc"
+    sky_rail_sdk_scene_assets_model_41_fields_0(sky_rail_sdk_scene_assets_model_41_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_41_meshes, sky_rail_sdk_scene_assets_ninja_materials_41)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_41 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_41.inc"
+    sky_rail_sdk_scene_assets_object_41_fields_0(&sky_rail_sdk_scene_assets_model_41, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_42[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_42
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_42_meshes_1_indices[122] = {
+ASSET_sky_rail_sdk_scene_assets_model_42_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_42_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_42_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_42_meshes_fields_0(sky_rail_sdk_scene_assets_model_42_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_42_points[51] = {
+ASSET_sky_rail_sdk_scene_assets_model_42_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_42 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_42.inc"
+    sky_rail_sdk_scene_assets_model_42_fields_0(sky_rail_sdk_scene_assets_model_42_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_42_meshes, sky_rail_sdk_scene_assets_ninja_materials_42)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_42 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_42.inc"
+    sky_rail_sdk_scene_assets_object_42_fields_0(&sky_rail_sdk_scene_assets_model_42, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_43[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_43
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_43_model_meshes_1_indices[194] = {
+ASSET_sky_rail_sdk_scene_assets_object_43_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_43_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_43_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_43_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_43_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_43_model_points[81] = {
+ASSET_sky_rail_sdk_scene_assets_object_43_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_43_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_43_model.inc"
+    sky_rail_sdk_scene_assets_object_43_model_fields_0(sky_rail_sdk_scene_assets_object_43_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_43_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_43)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_43 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_43.inc"
+    sky_rail_sdk_scene_assets_object_43_fields_0(&sky_rail_sdk_scene_assets_object_43_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_44[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_44
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_44_model_meshes_1_indices[174] = {
+ASSET_sky_rail_sdk_scene_assets_object_44_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_44_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_44_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_44_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_44_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_44_model_points[85] = {
+ASSET_sky_rail_sdk_scene_assets_object_44_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_44_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_44_model.inc"
+    sky_rail_sdk_scene_assets_object_44_model_fields_0(sky_rail_sdk_scene_assets_object_44_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_44_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_44)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_44 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_44.inc"
+    sky_rail_sdk_scene_assets_object_44_fields_0(&sky_rail_sdk_scene_assets_object_44_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_45[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_45
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_45_model_meshes_1_indices[256] = {
+ASSET_sky_rail_sdk_scene_assets_object_45_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_45_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_45_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_45_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_45_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_45_model_points[115] = {
+ASSET_sky_rail_sdk_scene_assets_object_45_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_45_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_45_model.inc"
+    sky_rail_sdk_scene_assets_object_45_model_fields_0(sky_rail_sdk_scene_assets_object_45_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_45_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_45)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_45 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_45.inc"
+    sky_rail_sdk_scene_assets_object_45_fields_0(&sky_rail_sdk_scene_assets_object_45_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_46[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_46
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_46_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_46_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_46_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_46_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_46_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_46_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_46_model_points[40] = {
+ASSET_sky_rail_sdk_scene_assets_object_46_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_46_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_46_model.inc"
+    sky_rail_sdk_scene_assets_object_46_model_fields_0(sky_rail_sdk_scene_assets_object_46_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_46_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_46)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_46 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_46.inc"
+    sky_rail_sdk_scene_assets_object_46_fields_0(&sky_rail_sdk_scene_assets_object_46_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_47[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_47
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_47_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_47_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_47_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_47_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_47_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_47_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_47_model_points[40] = {
+ASSET_sky_rail_sdk_scene_assets_object_47_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_47_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_47_model.inc"
+    sky_rail_sdk_scene_assets_object_47_model_fields_0(sky_rail_sdk_scene_assets_object_47_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_47_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_47)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_47 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_47.inc"
+    sky_rail_sdk_scene_assets_object_47_fields_0(&sky_rail_sdk_scene_assets_object_47_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_48[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_48
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_48_model_meshes_1_indices[246] = {
+ASSET_sky_rail_sdk_scene_assets_object_48_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_48_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_48_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_48_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_48_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_48_model_points[125] = {
+ASSET_sky_rail_sdk_scene_assets_object_48_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_48_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_48_model.inc"
+    sky_rail_sdk_scene_assets_object_48_model_fields_0(sky_rail_sdk_scene_assets_object_48_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_48_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_48)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_48 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_48.inc"
+    sky_rail_sdk_scene_assets_object_48_fields_0(&sky_rail_sdk_scene_assets_object_48_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_49[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_49
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_49_model_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_49_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_49_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_49_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_49_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_49_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_49_model_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_object_49_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_49_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_49_model.inc"
+    sky_rail_sdk_scene_assets_object_49_model_fields_0(sky_rail_sdk_scene_assets_object_49_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_49_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_49)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_49 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_49.inc"
+    sky_rail_sdk_scene_assets_object_49_fields_0(&sky_rail_sdk_scene_assets_object_49_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_50[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_50
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_50_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_model_50_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_50_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_50_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_50_meshes_fields_0(sky_rail_sdk_scene_assets_model_50_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_50_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_model_50_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_50 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_50.inc"
+    sky_rail_sdk_scene_assets_model_50_fields_0(sky_rail_sdk_scene_assets_model_50_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_50_meshes, sky_rail_sdk_scene_assets_ninja_materials_50)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_50 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_50.inc"
+    sky_rail_sdk_scene_assets_object_50_fields_0(&sky_rail_sdk_scene_assets_model_50, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_51[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_51
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_51_model_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_51_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_51_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_51_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_51_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_51_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_51_model_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_object_51_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_51_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_51_model.inc"
+    sky_rail_sdk_scene_assets_object_51_model_fields_0(sky_rail_sdk_scene_assets_object_51_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_51_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_51)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_51 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_51.inc"
+    sky_rail_sdk_scene_assets_object_51_fields_0(&sky_rail_sdk_scene_assets_object_51_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_52[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_52
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_52_model_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_52_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_52_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_52_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_52_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_52_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_52_model_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_object_52_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_52_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_52_model.inc"
+    sky_rail_sdk_scene_assets_object_52_model_fields_0(sky_rail_sdk_scene_assets_object_52_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_52_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_52)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_52 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_52.inc"
+    sky_rail_sdk_scene_assets_object_52_fields_0(&sky_rail_sdk_scene_assets_object_52_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_53[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_53
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_53_model_meshes_1_indices[20] = {
+ASSET_sky_rail_sdk_scene_assets_object_53_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_53_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_53_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_53_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_53_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_53_model_points[11] = {
+ASSET_sky_rail_sdk_scene_assets_object_53_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_53_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_53_model.inc"
+    sky_rail_sdk_scene_assets_object_53_model_fields_0(sky_rail_sdk_scene_assets_object_53_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_53_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_53)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_53 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_53.inc"
+    sky_rail_sdk_scene_assets_object_53_fields_0(&sky_rail_sdk_scene_assets_object_53_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_54[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_54
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_54_model_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_54_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_54_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_54_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_54_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_54_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_54_model_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_object_54_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_54_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_54_model.inc"
+    sky_rail_sdk_scene_assets_object_54_model_fields_0(sky_rail_sdk_scene_assets_object_54_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_54_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_54)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_54 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_54.inc"
+    sky_rail_sdk_scene_assets_object_54_fields_0(&sky_rail_sdk_scene_assets_object_54_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_55[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_55
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_55_model_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_55_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_55_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_55_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_55_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_55_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_55_model_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_object_55_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_55_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_55_model.inc"
+    sky_rail_sdk_scene_assets_object_55_model_fields_0(sky_rail_sdk_scene_assets_object_55_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_55_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_55)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_55 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_55.inc"
+    sky_rail_sdk_scene_assets_object_55_fields_0(&sky_rail_sdk_scene_assets_object_55_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_56[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_56
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_56_model_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_56_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_56_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_56_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_56_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_56_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_56_model_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_object_56_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_56_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_56_model.inc"
+    sky_rail_sdk_scene_assets_object_56_model_fields_0(sky_rail_sdk_scene_assets_object_56_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_56_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_56)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_56 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_56.inc"
+    sky_rail_sdk_scene_assets_object_56_fields_0(&sky_rail_sdk_scene_assets_object_56_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_57[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_57
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_57_meshes_1_indices[10] = {
+ASSET_sky_rail_sdk_scene_assets_model_57_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_57_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_57_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_57_meshes_fields_0(sky_rail_sdk_scene_assets_model_57_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_57_points[6] = {
+ASSET_sky_rail_sdk_scene_assets_model_57_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_57 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_57.inc"
+    sky_rail_sdk_scene_assets_model_57_fields_0(sky_rail_sdk_scene_assets_model_57_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_57_meshes, sky_rail_sdk_scene_assets_ninja_materials_57)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_57 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_57.inc"
+    sky_rail_sdk_scene_assets_object_57_fields_0(&sky_rail_sdk_scene_assets_model_57, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_58[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_58
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_58_model_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_object_58_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_58_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_58_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_58_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_58_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_58_model_points[9] = {
+ASSET_sky_rail_sdk_scene_assets_object_58_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_58_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_58_model.inc"
+    sky_rail_sdk_scene_assets_object_58_model_fields_0(sky_rail_sdk_scene_assets_object_58_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_58_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_58)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_58 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_58.inc"
+    sky_rail_sdk_scene_assets_object_58_fields_0(&sky_rail_sdk_scene_assets_object_58_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_59[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_59
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_59_model_meshes_1_indices[64] = {
+ASSET_sky_rail_sdk_scene_assets_object_59_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_59_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_59_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_59_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_59_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_59_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_59_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_59_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_59_model.inc"
+    sky_rail_sdk_scene_assets_object_59_model_fields_0(sky_rail_sdk_scene_assets_object_59_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_59_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_59)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_59 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_59.inc"
+    sky_rail_sdk_scene_assets_object_59_fields_0(&sky_rail_sdk_scene_assets_object_59_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_60[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_60
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_60_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_60_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_60_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_60_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_60_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_60_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_60_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_60_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_60_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_60_model.inc"
+    sky_rail_sdk_scene_assets_object_60_model_fields_0(sky_rail_sdk_scene_assets_object_60_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_60_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_60)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_60 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_60.inc"
+    sky_rail_sdk_scene_assets_object_60_fields_0(&sky_rail_sdk_scene_assets_object_60_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_61[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_61
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_61_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_61_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_61_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_61_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_61_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_61_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_61_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_61_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_61_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_61_model.inc"
+    sky_rail_sdk_scene_assets_object_61_model_fields_0(sky_rail_sdk_scene_assets_object_61_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_61_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_61)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_61 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_61.inc"
+    sky_rail_sdk_scene_assets_object_61_fields_0(&sky_rail_sdk_scene_assets_object_61_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_62[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_62
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_62_model_meshes_1_indices[70] = {
+ASSET_sky_rail_sdk_scene_assets_object_62_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_62_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_62_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_62_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_62_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_62_model_points[29] = {
+ASSET_sky_rail_sdk_scene_assets_object_62_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_62_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_62_model.inc"
+    sky_rail_sdk_scene_assets_object_62_model_fields_0(sky_rail_sdk_scene_assets_object_62_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_62_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_62)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_62 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_62.inc"
+    sky_rail_sdk_scene_assets_object_62_fields_0(&sky_rail_sdk_scene_assets_object_62_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_63[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_63
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_63_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_63_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_63_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_63_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_63_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_63_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_63_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_63_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_63_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_63_model.inc"
+    sky_rail_sdk_scene_assets_object_63_model_fields_0(sky_rail_sdk_scene_assets_object_63_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_63_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_63)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_63 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_63.inc"
+    sky_rail_sdk_scene_assets_object_63_fields_0(&sky_rail_sdk_scene_assets_object_63_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_64[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_64
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_64_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_64_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_64_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_64_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_64_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_64_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_64_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_64_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_64_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_64_model.inc"
+    sky_rail_sdk_scene_assets_object_64_model_fields_0(sky_rail_sdk_scene_assets_object_64_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_64_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_64)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_64 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_64.inc"
+    sky_rail_sdk_scene_assets_object_64_fields_0(&sky_rail_sdk_scene_assets_object_64_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_65[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_65
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_65_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_65_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_65_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_65_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_65_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_65_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_65_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_65_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_65_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_65_model.inc"
+    sky_rail_sdk_scene_assets_object_65_model_fields_0(sky_rail_sdk_scene_assets_object_65_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_65_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_65)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_65 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_65.inc"
+    sky_rail_sdk_scene_assets_object_65_fields_0(&sky_rail_sdk_scene_assets_object_65_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_66[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_66
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_66_model_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_object_66_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_66_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_66_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_66_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_66_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_66_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_66_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_66_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_66_model.inc"
+    sky_rail_sdk_scene_assets_object_66_model_fields_0(sky_rail_sdk_scene_assets_object_66_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_66_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_66)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_66 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_66.inc"
+    sky_rail_sdk_scene_assets_object_66_fields_0(&sky_rail_sdk_scene_assets_object_66_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_67[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_67
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_67_meshes_1_indices[68] = {
+ASSET_sky_rail_sdk_scene_assets_model_67_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_67_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_67_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_67_meshes_fields_0(sky_rail_sdk_scene_assets_model_67_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_67_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_model_67_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_67 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_67.inc"
+    sky_rail_sdk_scene_assets_model_67_fields_0(sky_rail_sdk_scene_assets_model_67_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_67_meshes, sky_rail_sdk_scene_assets_ninja_materials_67)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_67 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_67.inc"
+    sky_rail_sdk_scene_assets_object_67_fields_0(&sky_rail_sdk_scene_assets_model_67, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_68[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_68
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_68_model_meshes_1_indices[74] = {
+ASSET_sky_rail_sdk_scene_assets_object_68_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_68_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_68_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_68_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_68_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_68_model_points[32] = {
+ASSET_sky_rail_sdk_scene_assets_object_68_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_68_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_68_model.inc"
+    sky_rail_sdk_scene_assets_object_68_model_fields_0(sky_rail_sdk_scene_assets_object_68_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_68_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_68)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_68 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_68.inc"
+    sky_rail_sdk_scene_assets_object_68_fields_0(&sky_rail_sdk_scene_assets_object_68_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_69[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_69
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_69_model_meshes_1_indices[74] = {
+ASSET_sky_rail_sdk_scene_assets_object_69_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_69_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_69_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_69_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_69_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_69_model_points[32] = {
+ASSET_sky_rail_sdk_scene_assets_object_69_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_69_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_69_model.inc"
+    sky_rail_sdk_scene_assets_object_69_model_fields_0(sky_rail_sdk_scene_assets_object_69_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_69_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_69)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_69 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_69.inc"
+    sky_rail_sdk_scene_assets_object_69_fields_0(&sky_rail_sdk_scene_assets_object_69_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_70[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_70
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_70_model_meshes_1_indices[10] = {
+ASSET_sky_rail_sdk_scene_assets_object_70_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_70_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_70_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_70_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_70_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_70_model_points[6] = {
+ASSET_sky_rail_sdk_scene_assets_object_70_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_70_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_70_model.inc"
+    sky_rail_sdk_scene_assets_object_70_model_fields_0(sky_rail_sdk_scene_assets_object_70_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_70_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_70)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_70 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_70.inc"
+    sky_rail_sdk_scene_assets_object_70_fields_0(&sky_rail_sdk_scene_assets_object_70_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_71[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_71
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_71_model_meshes_1_indices[74] = {
+ASSET_sky_rail_sdk_scene_assets_object_71_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_71_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_71_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_71_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_71_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_71_model_points[32] = {
+ASSET_sky_rail_sdk_scene_assets_object_71_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_71_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_71_model.inc"
+    sky_rail_sdk_scene_assets_object_71_model_fields_0(sky_rail_sdk_scene_assets_object_71_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_71_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_71)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_71 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_71.inc"
+    sky_rail_sdk_scene_assets_object_71_fields_0(&sky_rail_sdk_scene_assets_object_71_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_72[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_72
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_72_model_meshes_1_indices[64] = {
+ASSET_sky_rail_sdk_scene_assets_object_72_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_72_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_72_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_72_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_72_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_72_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_72_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_72_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_72_model.inc"
+    sky_rail_sdk_scene_assets_object_72_model_fields_0(sky_rail_sdk_scene_assets_object_72_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_72_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_72)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_72 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_72.inc"
+    sky_rail_sdk_scene_assets_object_72_fields_0(&sky_rail_sdk_scene_assets_object_72_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_73[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_73
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_73_model_meshes_1_indices[10] = {
+ASSET_sky_rail_sdk_scene_assets_object_73_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_73_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_73_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_73_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_73_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_73_model_points[6] = {
+ASSET_sky_rail_sdk_scene_assets_object_73_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_73_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_73_model.inc"
+    sky_rail_sdk_scene_assets_object_73_model_fields_0(sky_rail_sdk_scene_assets_object_73_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_73_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_73)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_73 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_73.inc"
+    sky_rail_sdk_scene_assets_object_73_fields_0(&sky_rail_sdk_scene_assets_object_73_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_74[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_74
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_74_model_meshes_1_indices[8] = {
+ASSET_sky_rail_sdk_scene_assets_object_74_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_74_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_74_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_74_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_74_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_74_model_points[6] = {
+ASSET_sky_rail_sdk_scene_assets_object_74_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_74_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_74_model.inc"
+    sky_rail_sdk_scene_assets_object_74_model_fields_0(sky_rail_sdk_scene_assets_object_74_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_74_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_74)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_74 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_74.inc"
+    sky_rail_sdk_scene_assets_object_74_fields_0(&sky_rail_sdk_scene_assets_object_74_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_75[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_75
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_75_model_meshes_1_indices[48] = {
+ASSET_sky_rail_sdk_scene_assets_object_75_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_75_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_75_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_75_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_75_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_75_model_points[24] = {
+ASSET_sky_rail_sdk_scene_assets_object_75_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_75_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_75_model.inc"
+    sky_rail_sdk_scene_assets_object_75_model_fields_0(sky_rail_sdk_scene_assets_object_75_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_75_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_75)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_75 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_75.inc"
+    sky_rail_sdk_scene_assets_object_75_fields_0(&sky_rail_sdk_scene_assets_object_75_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_76[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_76
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_76_model_meshes_1_indices[34] = {
+ASSET_sky_rail_sdk_scene_assets_object_76_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_76_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_76_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_76_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_76_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_76_model_points[28] = {
+ASSET_sky_rail_sdk_scene_assets_object_76_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_76_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_76_model.inc"
+    sky_rail_sdk_scene_assets_object_76_model_fields_0(sky_rail_sdk_scene_assets_object_76_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_76_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_76)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_76 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_76.inc"
+    sky_rail_sdk_scene_assets_object_76_fields_0(&sky_rail_sdk_scene_assets_object_76_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_77[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_77
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_77_model_meshes_1_indices[38] = {
+ASSET_sky_rail_sdk_scene_assets_object_77_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_77_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_77_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_77_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_77_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_77_model_points[16] = {
+ASSET_sky_rail_sdk_scene_assets_object_77_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_77_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_77_model.inc"
+    sky_rail_sdk_scene_assets_object_77_model_fields_0(sky_rail_sdk_scene_assets_object_77_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_77_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_77)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_77 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_77.inc"
+    sky_rail_sdk_scene_assets_object_77_fields_0(&sky_rail_sdk_scene_assets_object_77_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_78[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_78
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_78_model_meshes_1_indices[174] = {
+ASSET_sky_rail_sdk_scene_assets_object_78_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_78_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_78_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_78_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_78_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_78_model_points[66] = {
+ASSET_sky_rail_sdk_scene_assets_object_78_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_78_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_78_model.inc"
+    sky_rail_sdk_scene_assets_object_78_model_fields_0(sky_rail_sdk_scene_assets_object_78_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_78_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_78)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_78 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_78.inc"
+    sky_rail_sdk_scene_assets_object_78_fields_0(&sky_rail_sdk_scene_assets_object_78_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_79[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_79
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_79_model_meshes_1_indices[56] = {
+ASSET_sky_rail_sdk_scene_assets_object_79_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_79_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_79_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_79_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_79_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_79_model_points[26] = {
+ASSET_sky_rail_sdk_scene_assets_object_79_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_79_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_79_model.inc"
+    sky_rail_sdk_scene_assets_object_79_model_fields_0(sky_rail_sdk_scene_assets_object_79_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_79_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_79)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_79 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_79.inc"
+    sky_rail_sdk_scene_assets_object_79_fields_0(&sky_rail_sdk_scene_assets_object_79_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_80[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_80
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_80_model_meshes_1_indices[56] = {
+ASSET_sky_rail_sdk_scene_assets_object_80_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_80_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_80_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_80_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_80_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_80_model_points[26] = {
+ASSET_sky_rail_sdk_scene_assets_object_80_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_80_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_80_model.inc"
+    sky_rail_sdk_scene_assets_object_80_model_fields_0(sky_rail_sdk_scene_assets_object_80_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_80_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_80)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_80 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_80.inc"
+    sky_rail_sdk_scene_assets_object_80_fields_0(&sky_rail_sdk_scene_assets_object_80_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_81[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_81
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_81_model_meshes_1_indices[122] = {
+ASSET_sky_rail_sdk_scene_assets_object_81_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_81_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_81_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_81_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_81_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_81_model_points[72] = {
+ASSET_sky_rail_sdk_scene_assets_object_81_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_81_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_81_model.inc"
+    sky_rail_sdk_scene_assets_object_81_model_fields_0(sky_rail_sdk_scene_assets_object_81_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_81_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_81)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_81 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_81.inc"
+    sky_rail_sdk_scene_assets_object_81_fields_0(&sky_rail_sdk_scene_assets_object_81_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_82[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_82
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_82_model_meshes_1_indices[62] = {
+ASSET_sky_rail_sdk_scene_assets_object_82_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_82_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_82_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_82_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_82_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_82_model_points[42] = {
+ASSET_sky_rail_sdk_scene_assets_object_82_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_82_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_82_model.inc"
+    sky_rail_sdk_scene_assets_object_82_model_fields_0(sky_rail_sdk_scene_assets_object_82_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_82_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_82)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_82 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_82.inc"
+    sky_rail_sdk_scene_assets_object_82_fields_0(&sky_rail_sdk_scene_assets_object_82_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_83[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_83
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_83_meshes_1_indices[26] = {
+ASSET_sky_rail_sdk_scene_assets_model_83_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_83_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_83_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_83_meshes_fields_0(sky_rail_sdk_scene_assets_model_83_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_83_points[18] = {
+ASSET_sky_rail_sdk_scene_assets_model_83_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_83 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_83.inc"
+    sky_rail_sdk_scene_assets_model_83_fields_0(sky_rail_sdk_scene_assets_model_83_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_83_meshes, sky_rail_sdk_scene_assets_ninja_materials_83)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_83 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_83.inc"
+    sky_rail_sdk_scene_assets_object_83_fields_0(&sky_rail_sdk_scene_assets_model_83, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_84[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_84
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_84_meshes_1_indices[22] = {
+ASSET_sky_rail_sdk_scene_assets_model_84_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_84_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_84_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_84_meshes_fields_0(sky_rail_sdk_scene_assets_model_84_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_84_points[15] = {
+ASSET_sky_rail_sdk_scene_assets_model_84_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_84 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_84.inc"
+    sky_rail_sdk_scene_assets_model_84_fields_0(sky_rail_sdk_scene_assets_model_84_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_84_meshes, sky_rail_sdk_scene_assets_ninja_materials_84)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_84 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_84.inc"
+    sky_rail_sdk_scene_assets_object_84_fields_0(&sky_rail_sdk_scene_assets_model_84, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_85[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_85
+};
+
+Sint16 sky_rail_sdk_scene_assets_model_85_meshes_1_indices[18] = {
+ASSET_sky_rail_sdk_scene_assets_model_85_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_model_85_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_85_meshes.inc"
+    { sky_rail_sdk_scene_assets_model_85_meshes_fields_0(sky_rail_sdk_scene_assets_model_85_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_model_85_points[12] = {
+ASSET_sky_rail_sdk_scene_assets_model_85_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_model_85 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_model_85.inc"
+    sky_rail_sdk_scene_assets_model_85_fields_0(sky_rail_sdk_scene_assets_model_85_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_model_85_meshes, sky_rail_sdk_scene_assets_ninja_materials_85)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_85 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_85.inc"
+    sky_rail_sdk_scene_assets_object_85_fields_0(&sky_rail_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_86[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_86
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_86_model_meshes_1_indices[38] = {
+ASSET_sky_rail_sdk_scene_assets_object_86_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_86_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_86_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_86_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_86_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_86_model_points[27] = {
+ASSET_sky_rail_sdk_scene_assets_object_86_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_86_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_86_model.inc"
+    sky_rail_sdk_scene_assets_object_86_model_fields_0(sky_rail_sdk_scene_assets_object_86_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_86_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_86)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_86 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_86.inc"
+    sky_rail_sdk_scene_assets_object_86_fields_0(&sky_rail_sdk_scene_assets_object_86_model, NULL, NULL)
+};
+
+NJS_MATERIAL sky_rail_sdk_scene_assets_ninja_materials_87[1] = {
+ASSET_sky_rail_sdk_scene_assets_ninja_materials_87
+};
+
+Sint16 sky_rail_sdk_scene_assets_object_87_model_meshes_1_indices[10] = {
+ASSET_sky_rail_sdk_scene_assets_object_87_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sky_rail_sdk_scene_assets_object_87_model_meshes[1] = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_87_model_meshes.inc"
+    { sky_rail_sdk_scene_assets_object_87_model_meshes_fields_0(sky_rail_sdk_scene_assets_object_87_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sky_rail_sdk_scene_assets_object_87_model_points[6] = {
+ASSET_sky_rail_sdk_scene_assets_object_87_model_points
+};
+
+NJS_MODEL sky_rail_sdk_scene_assets_object_87_model = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_87_model.inc"
+    sky_rail_sdk_scene_assets_object_87_model_fields_0(sky_rail_sdk_scene_assets_object_87_model_points, NULL, (NJS_MESHSET*)&sky_rail_sdk_scene_assets_object_87_model_meshes, sky_rail_sdk_scene_assets_ninja_materials_87)
+};
+
+NJS_OBJECT sky_rail_sdk_scene_assets_object_87 = {
+#include "assets/stg06D/sky_rail_sdk_scene_assets_object_87.inc"
+    sky_rail_sdk_scene_assets_object_87_fields_0(&sky_rail_sdk_scene_assets_object_87_model, NULL, NULL)
+};
+
+NJS_POINT3 sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components[60] = {
+ASSET_sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components
+};
+
+Uint32 sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components[60] = {
+ASSET_sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components[76] = {
+ASSET_sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components
+};
+
+GJS_ARRAY sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg06D/sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays.inc"
+    { sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_fields_0(sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_1_components) },
+    { sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_fields_1(sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_2_components) },
+    { sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_fields_2(sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_3_components) },
+    { sky_rail_ginja_scene_assets_geometry_model_1_vertex_arrays_fields_3(NULL) },
+};
+
+size_assert(GJS_MATERIAL, 8);
+
+GJS_MATERIAL sky_rail_sdk_scene_assets_geometry_materials[10] = {
+ASSET_sky_rail_sdk_scene_assets_geometry_materials
+};

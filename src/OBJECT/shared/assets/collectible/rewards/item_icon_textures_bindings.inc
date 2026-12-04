@@ -1,0 +1,29 @@
+#include "assets/stg07D/item_icon_textures.inc"
+
+#define hud_item_icon_archive_name_itemp_10ring aquatic_mine_itemp_10ring_label_2
+#define hud_item_icon_archive_name_itemp_20ring aquatic_mine_itemp_20ring_label_2
+#define hud_item_icon_archive_name_itemp_5ring aquatic_mine_itemp_5ring_label_2
+#define hud_item_icon_archive_name_itemp_barrier aquatic_mine_itemp_barrier_text_2
+#define hud_item_icon_archive_name_itemp_bomb aquatic_mine_itemp_bomb_text_2
+#define hud_item_icon_archive_name_itemp_life aquatic_mine_itemp_life_text_2
+#define hud_item_icon_archive_name_itemp_magnet aquatic_mine_itemp_magnet_text_2
+#define hud_item_icon_archive_name_itemp_randomring aquatic_mine_itemp_randomring_text_2
+#define hud_item_icon_archive_name_itemp_speed aquatic_mine_itemp_speed_text_2
+#define hud_item_icon_archive_name_itemp_super aquatic_mine_itemp_super_text_2
+#define hud_item_icon_archive_name_itemp_1up aquatic_mine_itemp_1up_label_2
+#define hud_item_icon_archive_name_itemp_1up4 aquatic_mine_itemp_1up4_label_2
+#define hud_item_icon_archive_name_itemp_1up3 aquatic_mine_itemp_1up3_label_2
+#define hud_item_icon_archive_name_itemp_1up6 aquatic_mine_itemp_1up6_label_2
+#define hud_item_icon_archive_name_itemp_1up2 aquatic_mine_itemp_1up2_label_2
+#define hud_item_icon_archive_name_itemp_1up5 aquatic_mine_itemp_1up5_label_2
+#define hud_item_icon_texture_name_table HUDItemIconTextures_texture_names
+#include "src/OBJECT/shared/assets/collectible/rewards/item_icon_textures.inc"
+
+#include "samt/ninja/njdraw.h"
+#include "samt/sonic/task.h"
+
+NJS_TEXTURE_VTX WorldItemIconVertices[4] = {
+ASSET_WorldItemIconVertices
+};
+task *HUDItemIconTasks[2] = { NULL, NULL };
+char HUDItemIconTaskName[15] __attribute__((aligned(4))) = "itemBoxManager";

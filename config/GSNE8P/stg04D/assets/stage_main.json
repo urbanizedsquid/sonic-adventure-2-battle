@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_stage_main_gxcolor_records!.rodata:0x244",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_white_jungle_stage_main_gxcolor_records"
+    },
+    {
+      "symbol": "white_jungle_stage_main_sound_table!.rodata:0x200",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:6",
+      "name": "ASSET_white_jungle_stage_main_sound_table"
+    }
+  ]
+}

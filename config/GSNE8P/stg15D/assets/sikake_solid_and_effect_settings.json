@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_sikake_solid_and_effect_settings_chunk_model_polygon_list!.data:0x4b5c0",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_weapons_bed_2p_sikake_solid_and_effect_settings_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_solid_and_effect_settings_vertex_list!.data:0x4b780",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_weapons_bed_2p_sikake_solid_and_effect_settings_vertex_list"
+    }
+  ]
+}

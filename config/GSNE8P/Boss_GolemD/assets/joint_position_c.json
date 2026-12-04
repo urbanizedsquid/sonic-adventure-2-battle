@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "golemSpringLandingPlatformRadius!.rodata:0x84c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_rodata_84C"
+    },
+    {
+      "symbol": "golemMobileJointCullingRadiusMargin!.rodata:0x848",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_rodata_848"
+    }
+  ]
+}

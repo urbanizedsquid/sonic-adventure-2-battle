@@ -1,0 +1,157 @@
+#include "assets/stg12D/weapons_bed_platform_collision_assets.inc"
+#include "assets/stg15D/weapons_bed_platform_collision_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+size_assert(GJS_ARRAY, 16);
+size_assert(GJS_MESHSET, 16);
+size_assert(GJS_MODEL, 36);
+size_assert(GJS_OBJECT, 56);
+size_assert(NJS_OBJECT, 56);
+size_assert(NJS_TEXNAME, 12);
+size_assert(NJS_TEXLIST, 8);
+
+#define GX_PRIMITIVE(command, count) command, ((count) >> 8) & 255, (count) & 255
+#define GX_INDEX3(position, normal, uv) position, normal, uv
+
+char weapons_bed_2p_miu128_mh001_label_4[13] __attribute__((aligned(4))) = "miu128_mh001";
+
+char weapons_bed_2p_miu64_mh005_label_4[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char weapons_bed_2p_miu64_wb004_label_3[12] __attribute__((aligned(4))) = "miu64_wb004";
+
+char weapons_bed_2p_pr64_15_label_3[8] __attribute__((aligned(4))) = "pr64_15";
+
+char weapons_bed_2p_pr64_3_label_4[7] __attribute__((aligned(4))) = "pr64_3";
+
+char weapons_bed_2p_pr_kage32_label_5[10] __attribute__((aligned(4))) = "pr_kage32";
+
+NJS_TEXNAME weapons_bed_2p_weapons_bed_platform_collision_assets_texture_list_names[6] = {
+    { weapons_bed_2p_miu128_mh001_label_4, NJD_TEXATTR_TYPE_FILE, 0 },
+    { weapons_bed_2p_miu64_mh005_label_4, NJD_TEXATTR_TYPE_FILE, 0 },
+    { weapons_bed_2p_miu64_wb004_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+    { weapons_bed_2p_pr64_15_label_3, NJD_TEXATTR_TYPE_FILE, 0 },
+    { weapons_bed_2p_pr64_3_label_4, NJD_TEXATTR_TYPE_FILE, 0 },
+    { weapons_bed_2p_pr_kage32_label_5, NJD_TEXATTR_TYPE_FILE, 0 },
+};
+
+NJS_TEXLIST weapons_bed_2p_weapons_bed_platform_collision_assets_texture_list = { weapons_bed_2p_weapons_bed_platform_collision_assets_texture_list_names, 6 };
+
+NJS_POINT3 weapons_bed_2p_weapons_bed_platform_collision_assets_points_1[88] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_points_1
+};
+
+Uint32 weapons_bed_2p_weapons_bed_platform_collision_assets_vertex_arrays_2_components[88] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_vertex_arrays_2_components
+};
+
+NJS_TEX weapons_bed_2p_weapons_bed_platform_collision_assets_textures[108] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_textures
+};
+
+GJS_ARRAY weapons_bed_2p_weapons_bed_platform_collision_assets_vertex_arrays[4] = {
+#include "assets/stg15D/weapons/bed_2p_weapons_bed_platform_collision_assets_vertex_arrays.inc"
+    bed_2p_weapons_bed_platform_collision_assets_vertex_arrays_fields_0(weapons_bed_2p_weapons_bed_platform_collision_assets_points_1, weapons_bed_2p_weapons_bed_platform_collision_assets_vertex_arrays_2_components, weapons_bed_2p_weapons_bed_platform_collision_assets_textures),
+};
+
+GJS_MATERIAL weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_1[10] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_1
+};
+
+GJS_MATERIAL weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_2[1] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_2
+};
+
+GJS_MATERIAL weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_3[1] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_3
+};
+
+GJS_MATERIAL weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_4[1] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_4
+};
+
+GJS_MATERIAL weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_5[1] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_5
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_1_display_list
+};
+
+Uint8 weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_2_display_list
+};
+
+Uint8 weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_3_display_list
+};
+
+Uint8 weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_4_display_list[256] __attribute__((aligned(32))) = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_4_display_list
+};
+
+Uint8 weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_5_display_list
+};
+
+GJS_MESHSET weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1[5] = {
+#include "assets/stg15D/weapons_bed_2p/weapons_bed_platform_collision_assets_geometry_meshes_1.inc"
+    { weapons_bed_platform_collision_assets_geometry_meshes_1_fields_0(weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_1, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_1_display_list) },
+    { weapons_bed_platform_collision_assets_geometry_meshes_1_fields_1(weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_2, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_2_display_list) },
+    { weapons_bed_platform_collision_assets_geometry_meshes_1_fields_2(weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_3, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_3_display_list) },
+    { weapons_bed_platform_collision_assets_geometry_meshes_1_fields_3(weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_4, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_4_display_list) },
+    { weapons_bed_platform_collision_assets_geometry_meshes_1_fields_4(weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_5, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1_5_display_list) },
+};
+
+GJS_MATERIAL weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_6[10] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_6
+};
+
+Uint8 weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_2[1] = {
+#include "assets/stg15D/weapons_bed_2p/weapons_bed_platform_collision_assets_geometry_meshes_2.inc"
+    { weapons_bed_platform_collision_assets_geometry_meshes_2_fields_0(weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_materials_6, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_model = {
+#include "assets/stg15D/weapons/bed_2p_weapons_bed_platform_collision_assets_geometry_model.inc"
+    bed_2p_weapons_bed_platform_collision_assets_geometry_model_fields_0(weapons_bed_2p_weapons_bed_platform_collision_assets_vertex_arrays, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_1, weapons_bed_2p_weapons_bed_platform_collision_assets_geometry_meshes_2)
+};
+
+NJS_MATERIAL weapons_bed_2p_weapons_bed_platform_collision_assets_materials[1] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_materials
+};
+
+Sint16 weapons_bed_2p_weapons_bed_platform_collision_assets_object_model_meshes_1_indices[20] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 weapons_bed_2p_weapons_bed_platform_collision_assets_object_model_meshes[1] = {
+#include "assets/stg15D/weapons_bed_2p_weapons_bed_platform_collisio_t_model_meshes.inc"
+weapons_bed_2p_weapons_bed_platform_collisio_t_model_meshes_fields_0(weapons_bed_2p_weapons_bed_platform_collision_assets_object_model_meshes_1_indices)
+};
+
+NJS_POINT3 weapons_bed_2p_weapons_bed_platform_collision_assets_points_2[8] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_points_2
+};
+
+NJS_VECTOR weapons_bed_2p_weapons_bed_platform_collision_assets_vectors[8] = {
+ASSET_weapons_bed_2p_weapons_bed_platform_collision_assets_vectors
+};
+
+NJS_MODEL weapons_bed_2p_weapons_bed_platform_collision_assets_object_model = {
+#include "assets/stg15D/weapons/bed_2p_weapons_bed_platform_collision_assets_object_model.inc"
+    bed_2p_weapons_bed_platform_collision_assets_object_model_fields_0(weapons_bed_2p_weapons_bed_platform_collision_assets_points_2, weapons_bed_2p_weapons_bed_platform_collision_assets_vectors, (NJS_MESHSET *)&weapons_bed_2p_weapons_bed_platform_collision_assets_object_model_meshes, weapons_bed_2p_weapons_bed_platform_collision_assets_materials)
+};
+
+NJS_OBJECT weapons_bed_2p_weapons_bed_platform_collision_assets_object = {
+#include "assets/stg15D/weapons_bed_2p_weapons_bed_platform_collision_assets_object.inc"
+    weapons_bed_2p_weapons_bed_platform_collision_assets_object_fields_0(&weapons_bed_2p_weapons_bed_platform_collision_assets_object_model, NULL, NULL)
+};
+
+NJS_TEXLIST *weapons_bed_2p_weapons_bed_platform_collision_assets_texture_lists[2] = { &weapons_bed_2p_weapons_bed_platform_collision_assets_texture_list, NULL };

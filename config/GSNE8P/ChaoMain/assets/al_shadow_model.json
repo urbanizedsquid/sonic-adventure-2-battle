@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "alShadowModelDisplayList!.data:0x3900e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_alShadowModelDisplayList"
+    },
+    {
+      "symbol": "alShadowModelNormals!.data:0x390010",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_alShadowModelNormals"
+    },
+    {
+      "symbol": "alShadowModelPositions!.data:0x38ffe0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_alShadowModelPositions"
+    },
+    {
+      "symbol": "alShadowModelTexCoords!.data:0x390040",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_alShadowModelTexCoords"
+    },
+    {
+      "symbol": "gjs_material_table!.data:0x390090",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_gjs_material_table"
+    }
+  ]
+}

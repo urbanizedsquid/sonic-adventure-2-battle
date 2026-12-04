@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "bigFootBoxContactFlashScale!.data:0x3e594",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_3E594"
+    },
+    {
+      "symbol": "big_foot_ginja_scene_assets_signed_words_1!.data:0x3e598",
+      "format": "asset:s32",
+      "name": "ASSET_big_foot_ginja_scene_assets_signed_words_1"
+    },
+    {
+      "symbol": "big_foot_ginja_scene_assets_signed_words_2!.data:0x3e59c",
+      "format": "asset:s32",
+      "name": "ASSET_big_foot_ginja_scene_assets_signed_words_2"
+    }
+  ]
+}

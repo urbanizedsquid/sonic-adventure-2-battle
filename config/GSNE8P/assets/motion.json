@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "motion_float_one!.sdata2:0x803aeddc",
+      "format": "asset:f32",
+      "name": "ASSET_motion_float_one"
+    }
+  ]
+}

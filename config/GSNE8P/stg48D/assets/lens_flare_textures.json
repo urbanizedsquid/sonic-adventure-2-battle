@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x100744",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "hidden_base_2p_lens_flare_textures_texture_animation_values!.data:0x100684",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_hidden_base_2p_lens_flare_textures_texture_animation_values"
+    },
+    {
+      "symbol": "hidden_base_2p_ring_seed_color!.data:0x100868",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_lbl_48_data_100868"
+    }
+  ]
+}

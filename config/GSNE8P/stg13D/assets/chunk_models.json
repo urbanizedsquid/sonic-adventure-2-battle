@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_models_polygon_list_6!.data:0x26ba28",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_shared_chunk_models_polygon_list_6"
+    },
+    {
+      "symbol": "shared_chunk_models_vertex_commands_6!.data:0x26bae4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_chunk_models_vertex_commands_6"
+    },
+    {
+      "symbol": "shared_chunk_models_polygon_list_1!.data:0x2697f8",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_shared_chunk_models_polygon_list_1"
+    },
+    {
+      "symbol": "shared_chunk_models_polygon_list_2!.data:0x269f20",
+      "format": "asset:Sint16:457",
+      "name": "ASSET_shared_chunk_models_polygon_list_2"
+    },
+    {
+      "symbol": "shared_chunk_models_polygon_list_3!.data:0x26a7d8",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_shared_chunk_models_polygon_list_3"
+    },
+    {
+      "symbol": "shared_chunk_models_polygon_list_4!.data:0x26ac40",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_shared_chunk_models_polygon_list_4"
+    },
+    {
+      "symbol": "shared_chunk_models_polygon_list_5!.data:0x26b104",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_shared_chunk_models_polygon_list_5"
+    },
+    {
+      "symbol": "shared_chunk_models_vertex_commands_1!.data:0x269ad4",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_chunk_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_chunk_models_vertex_commands_2!.data:0x26a2b4",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_shared_chunk_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_chunk_models_vertex_commands_3!.data:0x26a98c",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_shared_chunk_models_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_chunk_models_vertex_commands_4!.data:0x26ae68",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_chunk_models_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_chunk_models_vertex_commands_5!.data:0x26b534",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_shared_chunk_models_vertex_commands_5"
+    }
+  ]
+}

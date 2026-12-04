@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_arena_collision_and_lighting_lights!.data:0xcae00",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_egg_golem_eggman_arena_collision_and_lighting_lights"
+    },
+    {
+      "symbol": "egg_golem_eggman_arena_collision_and_lighting_vectors!.data:0xcae40",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_egg_golem_eggman_arena_collision_and_lighting_vectors"
+    }
+  ]
+}

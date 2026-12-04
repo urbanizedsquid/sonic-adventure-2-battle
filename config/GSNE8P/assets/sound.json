@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "eventBankPrefix!.sdata2:0x803af418",
+      "format": "asset:u8:2",
+      "name": "ASSET_eventBankPrefix"
+    },
+    {
+      "symbol": "testBankFilename!.rodata:0x801746b4",
+      "format": "asset:u8:11",
+      "name": "ASSET_testBankFilename"
+    },
+    {
+      "symbol": "ringSoundPanValues!.sdata:0x803ad480",
+      "format": "asset:u8:8",
+      "name": "ASSET_ringSoundPanValues"
+    },
+    {
+      "symbol": "soundAramBlockLengths!.sdata:0x803ad478",
+      "format": "asset:u32:2",
+      "name": "ASSET_soundAramBlockLengths"
+    },
+    {
+      "symbol": "soundUp!.rodata:0x801746a8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_soundUp"
+    }
+  ]
+}

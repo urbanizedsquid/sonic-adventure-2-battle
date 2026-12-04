@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_scene_path_points_path_table_01!.data:0x107898",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:60",
+      "name": "ASSET_cannons_core_tails_scene_path_points_path_table_01"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_path_points_path_table_02!.data:0x107d58",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_cannons_core_tails_scene_path_points_path_table_02"
+    }
+  ]
+}

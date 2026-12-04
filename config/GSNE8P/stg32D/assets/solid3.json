@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdSolid3FloatValues_01!.rodata:0x110",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdSolid3FloatValues_01"
+    },
+    {
+      "symbol": "MeteorHerdSolid3FloatValues_02!.rodata:0x114",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdSolid3FloatValues_02"
+    },
+    {
+      "symbol": "MeteorHerdSolid3FloatValues_03!.rodata:0x118",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdSolid3FloatValues_03"
+    },
+    {
+      "symbol": "MeteorHerdSolid3FloatValues_04!.rodata:0x11c",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdSolid3FloatValues_04"
+    }
+  ]
+}

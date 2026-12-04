@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreRougeBlockFloatConstant_01!.rodata:0x190",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreRougeBlockFloatConstant_01"
+    },
+    {
+      "symbol": "CannonsCoreRougeBlockFloatConstant_02!.rodata:0x194",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreRougeBlockFloatConstant_02"
+    },
+    {
+      "symbol": "CannonsCoreRougeBlockFloatConstant_03!.rodata:0x198",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreRougeBlockFloatConstant_03"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_create_randomized_particle_float_two!.rodata:0x2f8",
+      "format": "asset:f32",
+      "name": "ASSET_basic_test_create_randomized_particle_float_two"
+    }
+  ]
+}

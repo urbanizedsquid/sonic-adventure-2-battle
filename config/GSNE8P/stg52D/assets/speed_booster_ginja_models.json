@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "downtown_race_mobile_land_animated_chunk_model_polygons!.data:0x17e294",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_52_data_17E294"
+    },
+    {
+      "symbol": "short_city_2p_uv_animated_model_vertex_commands!.data:0x17e2fc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_short_city_2p_uv_animated_model_vertex_commands"
+    },
+    {
+      "symbol": "shortcity_2p_speed_booster_ginja_models_data!.data:0x17e3a0",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_lbl_52_data_17E3A0"
+    }
+  ]
+}

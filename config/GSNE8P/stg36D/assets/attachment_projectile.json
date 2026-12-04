@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0xbd690",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "cannons_core_tails_attachment_gc_flight_model_polygons!.data:0xbc954",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_36_data_BC954"
+    },
+    {
+      "symbol": "cannons_core_tails_chunk_model_set_vertex_commands_01!.data:0xbca80",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_cannons_core_tails_chunk_model_set_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_tails_attachment_gc_collapse_model_polygons!.data:0xbcb94",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_36_data_BCB94"
+    },
+    {
+      "symbol": "cannons_core_tails_chunk_model_set_vertex_commands_02!.data:0xbcddc",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_tails_chunk_model_set_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_tails_attachment_gc_attached_model_polygons!.data:0xbd100",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_36_data_BD100"
+    },
+    {
+      "symbol": "cannons_core_tails_chunk_model_set_vertex_commands_03!.data:0xbd3cc",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_cannons_core_tails_chunk_model_set_vertex_commands_03"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "gcaxOctaveFrequencyRatio!.sdata:0x803ad768",
+      "format": "asset:s32",
+      "name": "ASSET_gcaxOctaveFrequencyRatio"
+    },
+    {
+      "symbol": "gcaxRateRounding!.sdata2:0x803b1258",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxRateRounding"
+    },
+    {
+      "symbol": "gcaxSampleRate!.sdata2:0x803b125c",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxSampleRate"
+    },
+    {
+      "symbol": "gcax_tables!.data:0x801dd1b8",
+      "format": "asset:Fields_R_A256_u8_A32_u8_A128_u8_A64_u8_A32_f32_A64_f32_A64_f32_E",
+      "name": "ASSET_gcax_tables"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_stage_resource_ground_enemy_uvprogram_records_bank!.data:0x12d65c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_dry_lagoon_stage_resource_ground_enemy_uvprogram_records_bank"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternalengine_et64_mixed_models_float_value!.data:0x4f9e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_4F9E0"
+    },
+    {
+      "symbol": "eternal_engine_bridge_debris_spin_range_degrees!.data:0x4f9e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_4F9E4"
+    },
+    {
+      "symbol": "eternal_engine_object_bridge_dyna_exec_float_two!.data:0x4f9e8",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_object_bridge_dyna_exec_float_two"
+    },
+    {
+      "symbol": "eternal_engine_bridge_runtime_data_vectors!.data:0x4f9ec",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_eternal_engine_bridge_runtime_data_vectors"
+    }
+  ]
+}

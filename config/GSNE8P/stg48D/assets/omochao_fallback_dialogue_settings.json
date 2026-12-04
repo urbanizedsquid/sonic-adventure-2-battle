@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_position_y_offset!.data:0x131ef4",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_position_y_offset"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_09!.data:0x131ef0",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_09"
+    }
+  ]
+}

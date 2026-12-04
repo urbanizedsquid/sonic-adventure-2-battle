@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_hint_box_models_signed_halfwords_1!.data:0x3cae4",
+      "format": "asset:Sint16:687",
+      "name": "ASSET_shared_hint_box_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_hint_box_models_signed_halfwords_2!.data:0x3d7ec",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_shared_hint_box_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "hintBoxModelVertices!.data:0x3d820",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hintBoxModelVertices"
+    }
+  ]
+}

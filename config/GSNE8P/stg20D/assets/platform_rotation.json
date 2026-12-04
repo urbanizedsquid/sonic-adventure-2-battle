@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_platform_rotation_geometry_materials_1!.data:0x18d04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_platform_rotation_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_platform_rotation_geometry_materials_2!.data:0x18d54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_platform_rotation_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_platform_rotation_geometry_materials_3!.data:0x18d5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_platform_rotation_geometry_materials_3"
+    },
+    {
+      "symbol": "eggman_tails_platform_rotation_geometry_materials_4!.data:0x18d64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_platform_rotation_geometry_materials_4"
+    },
+    {
+      "symbol": "eggman_tails_platform_rotation_geometry_materials_5!.data:0x18d6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_platform_rotation_geometry_materials_5"
+    },
+    {
+      "symbol": "eggman_tails_axis_platform_and_scenery_geometry_model_1_vertex_arrays_2_components!.data:0x189b4",
+      "format": "asset:Uint32:88",
+      "name": "ASSET_eggman_tails_axis_platform_and_scenery_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_platform_rotation_points!.data:0x18594",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_eggman_tails_platform_rotation_points"
+    },
+    {
+      "symbol": "eggman_tails_platform_rotation_textures!.data:0x18b14",
+      "format": "asset:NJS_TEX:108",
+      "name": "ASSET_eggman_tails_platform_rotation_textures"
+    }
+  ]
+}

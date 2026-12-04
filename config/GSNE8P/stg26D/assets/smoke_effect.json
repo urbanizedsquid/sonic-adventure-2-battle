@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "PlayerDustTaskName!.data:0xdf09c",
+      "format": "asset:u8:10",
+      "name": "ASSET_PlayerDustTaskName"
+    }
+  ]
+}

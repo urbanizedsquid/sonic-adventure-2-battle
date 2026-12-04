@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseBossAttackMenuBossAttackDraw!.data:0x903cc",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AdvertiseBossAttackMenuBossAttackDraw"
+    },
+    {
+      "symbol": "bossAttackMenuTaskName!.data:0x9040c",
+      "format": "asset:u8:15",
+      "name": "ASSET_advertise_boss_attack_menu_bossattackexec_name"
+    },
+    {
+      "symbol": "bossAttackMenuListX!.data:0x903d0",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_01"
+    },
+    {
+      "symbol": "bossAttackMenuListY!.data:0x903d4",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_02"
+    },
+    {
+      "symbol": "bossAttackMenuListRowStep!.data:0x903d8",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_03"
+    },
+    {
+      "symbol": "bossAttackMenuRecordTimeX!.data:0x903dc",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_04"
+    },
+    {
+      "symbol": "bossAttackMenuRecordTimeY!.data:0x903e0",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_05"
+    },
+    {
+      "symbol": "bossAttackMenuRecordTimeRowStep!.data:0x903e4",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_06"
+    },
+    {
+      "symbol": "bossAttackMenuRecordDigitScale!.data:0x903e8",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_07"
+    },
+    {
+      "symbol": "bossAttackMenuClearBadgeX!.data:0x903ec",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_08"
+    },
+    {
+      "symbol": "bossAttackMenuClearBadgeY!.data:0x903f0",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_boss_attack_menu_float_value_09"
+    },
+    {
+      "symbol": "bossAttackMenuFramePairs!.data:0x903f4",
+      "format": "asset:Fields_R_s32_s32_E:3",
+      "name": "ASSET_advertise_boss_attack_menu_signed_word_values"
+    },
+    {
+      "symbol": "AdvertiseBossAttackMenuPositions!.data:0x903c0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_AdvertiseBossAttackMenuPositions"
+    }
+  ]
+}

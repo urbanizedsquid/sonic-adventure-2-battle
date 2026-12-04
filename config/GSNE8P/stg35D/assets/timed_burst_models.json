@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_timed_burst_model_polygon_commands!.data:0xc9500",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_lbl_35_data_C9500"
+    },
+    {
+      "symbol": "cannons_core_eggman_timed_burst_models_vertex_commands_01!.data:0xc9b7c",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_cannons_core_eggman_timed_burst_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_timed_burst_models_model_02_polygon_commands!.data:0xca5f0",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_cannons_core_eggman_timed_burst_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_timed_burst_models_vertex_commands_02!.data:0xca6d8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_eggman_timed_burst_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_timed_burst_models_model_01_polygon_commands!.data:0xc8fb0",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_cannons_core_eggman_timed_burst_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_timed_burst_model_single_vertex_commands!.data:0xc91dc",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_eggman_timed_burst_model_single_vertex_commands"
+    }
+  ]
+}

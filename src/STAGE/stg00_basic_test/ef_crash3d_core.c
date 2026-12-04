@@ -1,0 +1,445 @@
+/** Breakage effects that turn destroyed scenery and enemies into moving model fragments. */
+
+
+#include <common/ef_crash3d.h>
+#include <common/omochao_region.h>
+
+
+
+// Retail returns the incoming r3 if no gravity component crosses a threshold.
+s32 GetCrashDebrisGravityAxis(void)
+{
+    int axis;
+    // Retail returns the incoming r3 if no gravity component crosses a threshold.
+    if (activeLandGravityVector.x > 0.9f) axis = 1;
+    if (activeLandGravityVector.x < -0.9f) axis = 0;
+    if (activeLandGravityVector.y > 0.9f) axis = 3;
+    if (activeLandGravityVector.y < -0.9f) axis = 2;
+    if (activeLandGravityVector.z > 0.9f) axis = 5;
+    if (activeLandGravityVector.z < -0.9f) axis = 4;
+    return axis;
+}
+
+void DebrisCreateChunkFragment(NJS_POINT3 *origin, s32 distribution, NJS_VECTOR *extent, Angle yaw, f32 speed, f32 floorHeight, NJS_CNK_MODEL *model, NJS_TEXLIST *textures)
+{
+    DebrisCreateChunkFragmentDefaultFlags( origin ,  distribution ,  extent , yaw, speed,  floorHeight , model, 0,  textures );
+}
+
+
+void DebrisCreateChunkFragmentDefaultFlags(NJS_POINT3 *origin, s32 distribution, NJS_VECTOR *extent, Angle yaw, f32 speed, f32 floorHeight, NJS_CNK_MODEL *model, NJS_CNK_MODEL *convertedModel, NJS_TEXLIST *textures)
+{
+    DebrisCreateChunkFragmentWithFlags(origin, distribution, extent, yaw, speed, floorHeight, model, convertedModel, textures, 0);
+}
+
+
+void DebrisCreateChunkFragmentWithFlags(NJS_POINT3 *origin, s32 distribution, NJS_VECTOR *extent, Angle yaw, f32 speed, f32 floorHeight, void *model, void *convertedModel, NJS_TEXLIST *textures, u32 flags)
+{
+    NJS_POINT3 delta;
+    task *effectTask;
+    s32 isGinja;
+    DebrisFragmentWork *fragment;
+    f32 velocityScale;
+    f32 signedFloorHeight;
+    s32 axis;
+    s32 spinX;
+    s32 spinY;
+    s32 spinZ;
+
+    signedFloorHeight = floorHeight;
+    if ((task *) debrisFragmentEffectTask == NULL) {
+        effectTask = CreateElementalTask(2U, 3, EfCrash3DExec, debrisFragmentEffectTaskName);
+        if (effectTask != NULL) {
+            effectTask->disp = EfCrash3DExec_Display;
+            effectTask->dest = EfCrash3DExec_Destroy;
+            debrisFragmentEffectTask = effectTask;
+        }
+    }
+    if ((task *) debrisFragmentEffectTask != NULL) {
+        fragment = syCalloc(1U, sizeof(*fragment));
+        if (fragment != NULL) {
+            flags &= 0xFFFFFFF8U;
+            if ((s32) (flags & 0x4000) != 0) {
+                axis = GetCrashDebrisGravityAxis();
+                flags |= axis;
+                switch (axis) {
+                case 1: case 3: case 5:
+                    signedFloorHeight = -signedFloorHeight;
+                    break;
+                }
+            }
+            if ((s8) (u8) sa2GameState.timeStopMask != 0) {
+                flags |= 0x80000000;
+            }
+            fragment->flags = flags;
+            fragment->lifetime = (s32) ((u32) debrisFragmentBaseLifetime + (u32) (s32) (debrisFragmentLifetimeVariation * (0.000030517578125f * (f32) rand())));
+            fragment->opacity = 1.0f;
+            if ((s32) (flags & 0x80) != 0) {
+                spinX = 0;
+            } else {
+                spinX = (s32) (182.04445f * (0.1f * ((0.000030517578125f * (f32) rand()) - 0.5f)));
+            }
+            fragment->angularVelocity.x = (f32) spinX;
+            if ((s32) (flags & 0x100) != 0) {
+                spinY = 0;
+            } else {
+                spinY = (s32) (182.04445f * (0.06f * ((0.000030517578125f * (f32) rand()) - 0.5f)));
+            }
+            fragment->angularVelocity.y = (f32) spinY;
+            if ((s32) (flags & 0x200) != 0) {
+                spinZ = 0;
+            } else {
+                spinZ = (s32) (182.04445f * (0.05f * ((0.000030517578125f * (f32) rand()) - 0.5f)));
+            }
+            fragment->angularVelocity.z = (f32) spinZ;
+            isGinja = flags & 0x8000;
+            if (isGinja != 0) {
+                fragment->ginja = model;
+            } else {
+                fragment->chunk = model;
+            }
+            fragment->textures = textures;
+            fragment->floorHeight = signedFloorHeight;
+            switch (distribution) {
+            case 1:
+                fragment->angle.x = (s32) (182.04445f * (90.0f * (f32) (s32) (36.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f)))));
+                fragment->angle.y = (s32) ((u32) yaw + (u32) (s32) (182.04445f * (90.0f * (f32) (s32) (36.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f))))));
+                fragment->angle.z = 0;
+                delta.x = 0.0f;
+                delta.y = 1.0f;
+                delta.z = 0.0f;
+                njPushMatrix(NULL);
+                njUnitMatrix(NULL);
+                if ((s32) (flags & 0x1000) == 0) {
+                    njTranslateV(NULL, origin);
+                    njRotateY(NULL, yaw);
+                }
+                njScale(NULL, extent->x, extent->y, extent->z);
+                njRotateY(NULL, (s32) ((u32) (s32) (182.04445f * (30.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f)))) + (u32) ((s32) ((u32) (s32) (180.0f * ((0.000030517578125f * (f32) rand()) - 0.5f)) << 14))));
+                njRotateX(NULL, (s32) ((u32) (s32) (182.04445f * (30.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f)))) + (u32) ((s32) ((u32) (s32) (180.0f * ((0.000030517578125f * (f32) rand()) - 0.5f)) << 14))));
+                njTranslateV(NULL, &delta);
+                if (isGinja != 0) {
+                    njCalcPoint(NULL, &fragment->ginja->center, &fragment->position.v);
+                } else {
+                    njCalcPoint(NULL, &fragment->chunk->center, &fragment->position.v);
+                }
+                njPopMatrix(1);
+                break;
+            default:
+            case 2:
+                fragment->angle.x = (s32) (182.04445f * (360.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f))));
+                fragment->angle.y = (s32) (182.04445f * (360.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f))));
+                fragment->angle.z = 0;
+                delta.x = 0.0f;
+                delta.y = 1.0f;
+                delta.z = 0.0f;
+                njPushMatrix(NULL);
+                njUnitMatrix(NULL);
+                if ((s32) (flags & 0x1000) == 0) {
+                    njTranslateV(NULL, origin);
+                    njRotateY(NULL, yaw);
+                }
+                njScale(NULL, extent->x, extent->y, extent->z);
+                njRotateY(NULL, (s32) (182.04445f * (360.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f)))));
+                njRotateX(NULL, (s32) (182.04445f * (360.0f * (2.0f * ((0.000030517578125f * (f32) rand()) - 0.5f)))));
+                njTranslateV(NULL, &delta);
+                if (isGinja != 0) {
+                    njCalcPoint(NULL, &fragment->ginja->center, &fragment->position.v);
+                } else {
+                    njCalcPoint(NULL, &fragment->chunk->center, &fragment->position.v);
+                }
+                njPopMatrix(1);
+                break;
+            }
+            delta.x = fragment->position.v.x - origin->x;
+            delta.y = fragment->position.v.y - origin->y;
+            delta.z = fragment->position.v.z - origin->z;
+            velocityScale = speed / njScalor(&delta);
+            delta.x *= velocityScale;
+            delta.y *= velocityScale;
+            delta.z *= velocityScale;
+            fragment->velocity.v = delta;
+            fragment->next = (DebrisFragmentWork *) debrisFragmentList;
+            debrisFragmentList = (DebrisFragmentWork *) fragment;
+        }
+    }
+}
+
+
+// Empty the fragment list and clear the effect task pointer if it still refers to this task.
+void EfCrash3DExec_Destroy(task *tp)
+{
+    DebrisFragmentWork *fragments;
+
+    if (tp == (task *)debrisFragmentEffectTask) {
+        debrisFragmentEffectTask = NULL;
+    }
+    while ((fragments = debrisFragmentList) != NULL) {
+        debrisFragmentList = fragments->next;
+        syFree(fragments);
+    }
+}
+
+
+void EfCrash3DExec(task *effectTask)
+{
+    DebrisFragmentWork *fragment, *previous, *next;
+    OMOCHAO_REGION contact;
+    NJS_POINT3 zero;
+    NJS_POINT3 trail;
+    s32 ax;
+    s32 ay;
+    s32 az;
+    s32 flags;
+    u32 count;
+    s32 running;
+    s32 mapped;
+    f32 *components;
+    f32 x;
+    f32 y;
+    f32 z;
+    f32 vx;
+    f32 vy;
+    f32 vz;
+    f32 newX;
+    f32 newZ;
+    f32 newVx;
+    f32 newVy;
+    f32 newVz;
+    f32 opacity;
+    f32 radius;
+    f32 emissionScale;
+
+    running = !sa2GameState.timeStopMask;
+    fragment = debrisFragmentList;
+    previous = NULL;
+    count = 0;
+    while (fragment != NULL) {
+        ++count;
+        flags = fragment->flags;
+        if ((flags & (s32)0x80000000U) || running) {
+            if (running) {
+                flags &= 0x7FFFFFFFU;
+                fragment->flags = flags;
+            }
+            mapped = flags & 0x4000;
+            if (mapped) {
+                s32 *axis = debrisFragmentAxisMap[flags & 7];
+                ax = *axis++;
+                ay = *axis++;
+                az = *axis;
+                components = fragment->position.component;
+                x = ax >= 0 ? components[ax] : -components[-ax];
+                y = ay >= 0 ? components[ay] : -components[-ay];
+                z = az >= 0 ? components[az] : -components[-az];
+                components = fragment->velocity.component;
+                vx = ax >= 0 ? components[ax] : -components[-ax];
+                vy = ay >= 0 ? components[ay] : -components[-ay];
+                vz = az >= 0 ? components[az] : -components[-az];
+            } else {
+                components = fragment->position.component;
+                x = *components++;
+                y = *components++;
+                z = *components;
+                components = fragment->velocity.component;
+                vx = *components++;
+                vy = *components++;
+                vz = *components;
+                if (flags & 0x20000) {
+                    QueryOmochaoRegion(&fragment->position.v, &contact);
+                    if ((s32)contact.flags & 2) {
+                        vx += 0.2f * (contact.target.x - vx);
+                        vy += 0.2f * (contact.target.y - vy);
+                        vz += 0.2f * (contact.target.z - vz);
+                    }
+                }
+            }
+            newX = x + vx;
+            y = y + vy;
+            newZ = z + vz;
+            /* Actual GT|EQ test: unordered follows the airborne path. */
+            if (fragment->floorHeight >= y) {
+                newVx = vx * debrisFragmentDrag;
+                newVz = vz * debrisFragmentDrag;
+                if (flags & 0x40800) {
+                    newVy = vy * debrisFragmentDrag;
+                } else {
+                    y = fragment->floorHeight;
+                    if (fabsf(vy) < (5.0f * debrisFragmentGravity)) {
+                        newVy = 0.0f;
+                        newVx *= 0.6f;
+                        newVz *= 0.6f;
+                        fragment->angularVelocity.x = 0.0f;
+                        fragment->angularVelocity.y = 0.0f;
+                        fragment->angularVelocity.z = 0.0f;
+                        opacity = fragment->opacity;
+                        if (opacity < 0.05f) fragment->opacity = 0.0f;
+                        else fragment->opacity = opacity - 0.05f;
+                    } else {
+                        newVy = vy;
+                        newVy *= -0.6f;
+                        fragment->angularVelocity.x *= 0.6f;
+                        fragment->angularVelocity.y *= 0.6f;
+                        fragment->angularVelocity.z *= 0.6f;
+                    }
+                }
+                if (flags & 0x20) {
+                    zero.x = 0.0f;
+                    zero.y = 0.0f;
+                    zero.z = 0.0f;
+                    fragment->flags &= ~0x20U;
+                    if (fragment->flags & 0x8000) {
+                        emissionScale = fragment->flags & 0x400 ? 0.9f : 0.3f;
+                        radius = fragment->ginja->r;
+                        AL_CreateSlowAnimatedParticle(&fragment->position.v, &zero, radius * emissionScale, 1.0f + radius);
+                    } else {
+                        emissionScale = fragment->flags & 0x400 ? 0.9f : 0.3f;
+                        radius = fragment->chunk->r;
+                        AL_CreateSlowAnimatedParticle(&fragment->position.v, &zero, radius * emissionScale, 1.0f + radius);
+                    }
+                }
+                if (flags & 0x40) fragment->opacity = 0.0f;
+            } else {
+                if (flags & 0x10) {
+                    if ((0.000030517578125f * (f32)rand()) < 0.1f) {
+                        trail.x = 0.7f * fragment->velocity.v.x;
+                        trail.y = 0.7f * fragment->velocity.v.y;
+                        trail.z = 0.7f * fragment->velocity.v.z;
+                        if (flags & 0x8000) {
+                            if (mapped) {
+                                emissionScale = fragment->flags & 0x400 ? 0.9f : 0.3f;
+                                radius = fragment->ginja->r;
+                                ParticleGCPhaseForcePhaseSpawn(&fragment->position.v, &trail, radius * emissionScale, 1.0f + radius);
+                            } else {
+                                emissionScale = fragment->flags & 0x400 ? 0.9f : 0.3f;
+                                radius = fragment->ginja->r;
+                                CreateVerticalGravitySmokeParticle(&fragment->position.v, &trail, radius * emissionScale, 1.0f + radius);
+                            }
+                        } else if (mapped) {
+                            emissionScale = fragment->flags & 0x400 ? 0.9f : 0.3f;
+                            radius = fragment->chunk->r;
+                            ParticleGCPhaseForcePhaseSpawn(&fragment->position.v, &trail, radius * emissionScale, 1.0f + radius);
+                        } else {
+                            emissionScale = fragment->flags & 0x400 ? 0.9f : 0.3f;
+                            radius = fragment->chunk->r;
+                            CreateVerticalGravitySmokeParticle(&fragment->position.v, &trail, radius * emissionScale, 1.0f + radius);
+                        }
+                    }
+                }
+                newVx = vx * debrisFragmentDrag;
+                if (flags & 0x40000) newVy = vy * debrisFragmentDrag;
+                else newVy = (vy * debrisFragmentDrag) - debrisFragmentGravity;
+                newVz = vz * debrisFragmentDrag;
+            }
+            if (mapped) {
+                components = fragment->position.component;
+                if (ax >= 0) components[ax] = newX; else components[-ax] = -newX;
+                if (ay >= 0) components[ay] = y; else components[-ay] = -y;
+                if (az >= 0) components[az] = newZ; else components[-az] = -newZ;
+                components = fragment->velocity.component;
+                if (ax >= 0) components[ax] = newVx; else components[-ax] = -newVx;
+                if (ay >= 0) components[ay] = newVy; else components[-ay] = -newVy;
+                if (az >= 0) components[az] = newVz; else components[-az] = -newVz;
+            } else {
+                components = fragment->position.component;
+                *components++ = newX;
+                *components++ = y;
+                *components = newZ;
+                components = fragment->velocity.component;
+                *components++ = newVx;
+                *components++ = newVy;
+                *components = newVz;
+            }
+            /* PPC angle/lifetime arithmetic wraps at32 bits. */
+            fragment->angle.x = (s32)((u32)fragment->angle.x + (u32)(s32)(182.04445f * fragment->angularVelocity.x));
+            fragment->angle.y = (s32)((u32)fragment->angle.y + (u32)(s32)(182.04445f * fragment->angularVelocity.y));
+            fragment->angle.z = (s32)((u32)fragment->angle.z + (u32)(s32)(182.04445f * fragment->angularVelocity.z));
+            fragment->angularVelocity.x *= debrisFragmentDrag;
+            fragment->angularVelocity.y *= debrisFragmentDrag;
+            fragment->angularVelocity.z *= debrisFragmentDrag;
+            fragment->lifetime = (s32)((u32)fragment->lifetime - 1U);
+        }
+        opacity = fragment->opacity;
+        if (opacity <= 0.0f) {
+            next = fragment->next;
+            if (previous != NULL) previous->next = next; else debrisFragmentList = next;
+            syFree(fragment);
+            fragment = next;
+        } else {
+            if (fragment->lifetime < 10) {
+                if (opacity < 0.1f) fragment->opacity = 0.0f; else fragment->opacity = opacity - 0.1f;
+            }
+            previous = fragment;
+            fragment = fragment->next;
+        }
+    }
+    effectTask->twp->wtimer = (u16)count;
+    if (debrisFragmentList == NULL) DestroyTask(effectTask);
+}
+// Draw each debris model with its own transform, texture and opacity.
+void EfCrash3DExec_Display(task *effectTask)
+{
+    DebrisFragmentWork *fragment;
+    GJS_MODEL *gx;
+    NJS_CNK_MODEL *chunk;
+    f32 opacity;
+    s32 flags;
+    u32 color;
+    s32 alpha;
+    fragment = debrisFragmentList;
+    njPushMatrixEx();
+    while (fragment != NULL) {
+        njSetTexture(fragment->textures);
+        if ((s32)fragment->flags & 0x4000) njTranslateV(NULL, &fragment->position.v);
+        else njTranslateV(NULL, &fragment->position.v);
+        njRotateEx(&fragment->angle, 0);
+        if (fragment->opacity < 1.0f) {
+            SaveControl3D();
+            SaveConstantAttr();
+            OffControl3D(0x220);
+            OnControl3D(0x810);
+            gjSetRenderControlMask(0xFF, 0xA00);
+            constant_material_set(fragment->opacity, 1.0f, 1.0f, 1.0f);
+        }
+        if ((s32)fragment->flags & 0x8000) {
+            gx = fragment->ginja;
+            njTranslate(NULL, -gx->center.x, -gx->center.y, -gx->center.z);
+        } else {
+            chunk = fragment->chunk;
+            njTranslate(NULL, -chunk->center.x, -chunk->center.y, -chunk->center.z);
+        }
+        if ((s32)fragment->flags & 0x80000) ApplyIndexedLight(3);
+        flags = fragment->flags;
+        if ((flags & 0x2000) && (opacity = fragment->opacity, opacity < 1.0f)) {
+            alpha = (s32)(255.0f * opacity);
+            if (alpha > 255) alpha = 255;
+            if (alpha < 0) alpha = 0;
+            color = ((u32)alpha << 24) + 0xFFFFFFU;
+            if (flags & 0x8000) DrawGinjaModelWithVertexColor(fragment->ginja, color);
+            else DrawChunkModelColorMultiply(fragment->chunk, color);
+        } else {
+            if (flags & 0x8000) gjDrawModel(fragment->ginja);
+            else if (flags & 0x10000) njCnkCacheDrawModel(fragment->chunk);
+            else njCnkDrawDirectModel(fragment->chunk);
+            __njColorBlendingMode(0, 8);
+            __njColorBlendingMode(1, 6);
+        }
+        if ((s32)fragment->flags & 0x80000) ApplyIndexedLight(defaultObjectLightIndex);
+        if (fragment->opacity < 1.0f) {
+            constant_material_set(0.0f, 0.0f, 0.0f, 0.0f);
+            LoadConstantAttr();
+            LoadControl3D();
+        }
+        njPopMatrixEx();
+        njPushMatrixEx();
+        fragment = fragment->next;
+    }
+    njPopMatrixEx();
+}
+
+
+
+#include <common/debris_fragment.h>
+#include <samt/sonic/task.h>
+
+DebrisFragmentWork *debrisFragmentList;
+task *debrisFragmentEffectTask;

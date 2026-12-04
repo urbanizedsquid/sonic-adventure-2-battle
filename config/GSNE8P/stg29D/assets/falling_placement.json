@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FallingPlacementDustSpeed!.rodata:0xbe8",
+      "format": "asset:f32",
+      "name": "ASSET_FallingPlacementDustSpeed"
+    }
+  ]
+}

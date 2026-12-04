@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_gc501_model_and_collision_collision_shapes!.data:0x14e604",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cannons_core_sonic_gc501_model_and_collision_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_sonic_gc501_model_and_collision_model_polygons!.data:0x14d830",
+      "format": "asset:Sint16:936",
+      "name": "ASSET_cannons_core_sonic_gc501_model_and_collision_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_gc501_model_and_collision_vertices!.data:0x14df80",
+      "format": "asset:CnkDiffuseStream102",
+      "name": "ASSET_cannons_core_sonic_gc501_model_and_collision_vertices"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreEggmanDebrisAndPropObjectsCollisionShapes!.data:0x6d7b8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_CannonsCoreEggmanDebrisAndPropObjectsCollisionShapes"
+    },
+    {
+      "symbol": "CannonsCoreEggmanDebrisAndPropObjectsFloatValue_01!.data:0x6d7ec",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreEggmanDebrisAndPropObjectsFloatValue_01"
+    },
+    {
+      "symbol": "CannonsCoreEggmanDebrisAndPropObjectsFloatValue_02!.data:0x6d7f0",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreEggmanDebrisAndPropObjectsFloatValue_02"
+    },
+    {
+      "symbol": "CannonsCoreEggmanDebrisAndPropObjectsFloatValue_03!.data:0x6d7f4",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreEggmanDebrisAndPropObjectsFloatValue_03"
+    },
+    {
+      "symbol": "CannonsCoreEggmanDebrisAndPropObjectsSignedWord_01!.data:0x6d7e8",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreEggmanDebrisAndPropObjectsSignedWord_01"
+    },
+    {
+      "symbol": "CannonsCoreEggmanDebrisAndPropObjectsSignedWord_02!.data:0x6d7f8",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreEggmanDebrisAndPropObjectsSignedWord_02"
+    },
+    {
+      "symbol": "CannonsCoreEggmanDebrisAndPropObjectsSignedWord_03!.data:0x6d7fc",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreEggmanDebrisAndPropObjectsSignedWord_03"
+    }
+  ]
+}

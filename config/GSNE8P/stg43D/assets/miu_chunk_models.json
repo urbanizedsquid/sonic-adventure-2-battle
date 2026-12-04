@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_01_model_polygon_commands!.data:0x31b34",
+      "format": "asset:Sint16:320",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_01!.data:0x31db4",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_02_model_polygon_commands!.data:0x320a0",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_02!.data:0x32188",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_03_model_polygon_commands!.data:0x322f4",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_03!.data:0x323ac",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_04_model_polygon_commands!.data:0x324d8",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_04!.data:0x32798",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_05_model_polygon_commands!.data:0x32b14",
+      "format": "asset:Sint16:250",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_05!.data:0x32d08",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_06_model_polygon_commands!.data:0x32f94",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_06!.data:0x330a0",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_07_model_polygon_commands!.data:0x33248",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_07!.data:0x332fc",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_07"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_08_model_polygon_commands!.data:0x33468",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_08_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_miu_chunk_models_vertex_commands_08!.data:0x33568",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cosmic_wall_miu_chunk_models_vertex_commands_08"
+    }
+  ]
+}

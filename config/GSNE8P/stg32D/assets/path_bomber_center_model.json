@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_path_bomber_center_model_cnk_normal_vertex_list66!.data:0xe10a8",
+      "format": "asset:Fields_R_u32_u16_u16_A66_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_path_bomber_center_model_cnk_normal_vertex_list66"
+    },
+    {
+      "symbol": "meteorherd_path_bomber_textures_and_polygon_halfwords!.data:0xe1734",
+      "format": "asset:s16:342",
+      "name": "ASSET_lbl_32_data_E1734"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_savepoint_models_signed_halfwords!.data:0x9cd7c",
+      "format": "asset:s16:308",
+      "name": "ASSET_iron_gate_savepoint_models_signed_halfwords"
+    }
+  ]
+}

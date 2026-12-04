@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_bullet_gc_model_polygons!.data:0xa8964",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_32_data_A8964"
+    },
+    {
+      "symbol": "meteor_herd_attachment_flight_and_uv_vertices!.data:0xa8a0c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_meteor_herd_attachment_flight_and_uv_vertices"
+    }
+  ]
+}

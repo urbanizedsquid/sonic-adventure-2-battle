@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_triple_spring_mesh_01_material_03!.data:0x483c0",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_shared_ginja_sikake_01_15_models_ginja_materials_copy_3"
+    },
+    {
+      "symbol": "pumpkin_hill_triple_spring_mesh_02_material_02!.data:0x48b8c",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_shared_ginja_sikake_01_15_models_ginja_materials_copy_6"
+    }
+  ]
+}

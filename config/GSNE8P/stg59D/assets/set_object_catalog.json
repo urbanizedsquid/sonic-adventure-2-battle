@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_chamber_animation_audio_range!.data:0xae9f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_AE9F4"
+    },
+    {
+      "symbol": "death_chamber_2p_chamber_animation_rumble_range!.data:0xaea00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_AEA00"
+    },
+    {
+      "symbol": "death_chamber_2p_height_zone_ambience_vertical_range!.data:0xaea0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_AEA0C"
+    },
+    {
+      "symbol": "death_chamber_2p_chamber_animation_cue_volume!.data:0xae9f0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_AE9F0"
+    },
+    {
+      "symbol": "death_chamber_2p_chamber_animation_rumble_intensity!.data:0xae9f8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_AE9F8"
+    },
+    {
+      "symbol": "death_chamber_2p_chamber_animation_rumble_frequency!.data:0xae9fc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_AE9FC"
+    },
+    {
+      "symbol": "death_chamber_2p_height_zone_ambience_bottom_volume!.data:0xaea04",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_AEA04"
+    },
+    {
+      "symbol": "death_chamber_2p_height_zone_ambience_top_volume!.data:0xaea08",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_AEA08"
+    }
+  ]
+}

@@ -1,0 +1,950 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg22_crazygadget/stage_render_resources.c:
+	.text       start:0x00021AE0 end:0x000224E4
+	.rodata     start:0x00000BF0 end:0x00000C10
+	.bss        start:0x000006A8 end:0x000006AC align:8
+
+
+
+
+
+STAGE/stg22_crazygadget/stage_scene_hooks.c:
+	.text        start:0x00013CD4 end:0x00013CDC
+
+
+common/scrolling_stage_prop.c:
+	.text       start:0x00000000 end:0x0000011C
+
+STAGE/stg22/paired_rising_prop.c:
+	.text       start:0x0000011C end:0x00000344
+	.rodata     start:0x00000000 end:0x00000018
+
+STAGE/stg22_crazygadget/cgiron.c:
+	.text       start:0x00000344 end:0x000015CC
+	.rodata     start:0x00000018 end:0x00000078
+
+STAGE/stg22_crazygadget/cgwood.c:
+	.text       start:0x000015CC end:0x0000283C
+	.rodata     start:0x00000078 end:0x000000D8
+
+STAGE/stg22_crazygadget/ditch.c:
+	.text       start:0x0000283C end:0x00002C28
+	.rodata     start:0x000000D8 end:0x00000110
+
+STAGE/stg22_crazygadget/catalog_model_access.c:
+	.text       start:0x00002C28 end:0x0000347C
+	.rodata     start:0x00000110 end:0x00000138
+
+
+
+
+
+
+STAGE/stg22_crazy_gadget/gravity_switch.c:
+	.text       start:0x0000347C end:0x00004230
+	.rodata     start:0x00000138 end:0x000001A0
+
+
+
+STAGE/stg22_crazy_gadget/o_lazer.c:
+	.text       start:0x00004230 end:0x00004CE4
+	.rodata     start:0x000001A0 end:0x000001E0
+
+STAGE/stg22_crazygadget/o_light_a.c:
+	.text       start:0x00004CE4 end:0x00004F14
+	.rodata     start:0x000001E0 end:0x000001F4
+
+
+STAGE/stg22_crazygadget/animated_light_prop.c:
+	.data       start:0x000A0260 end:0x000A1C9C align:32
+	.text       start:0x00004F14 end:0x000052C4
+	.rodata     start:0x000001F8 end:0x00000218
+
+STAGE/stg22_crazygadget/o_mecha.c:
+	.text       start:0x000052C4 end:0x00005818
+	.rodata     start:0x00000218 end:0x00000240
+	.data       start:0x000A1CA0 end:0x000A4F38 align:32
+
+
+STAGE/stg22_crazygadget/o_ori.c:
+	.bss        start:0x00000000 end:0x00000004
+	.text       start:0x00005818 end:0x000062A0
+	.rodata     start:0x00000240 end:0x00000288
+	.data       start:0x000A4F38 end:0x000A4FE0 align:8
+
+STAGE/stg22_crazygadget/pic_setup.c:
+	.text       start:0x000062A0 end:0x000062E0
+	.data       start:0x000A4FE0 end:0x000A541D align:32
+
+STAGE/stg22_crazygadget/poison_lifecycle.c:
+	.text       start:0x000062E0 end:0x00006970
+	.rodata     start:0x00000288 end:0x000002C8
+	.data       start:0x000A5420 end:0x000A6740 align:8
+
+
+
+
+STAGE/stg22_crazygadget/sliding_panel.c:
+	.data       start:0x000A6740 end:0x000AA934 align:32
+	.text       start:0x00006970 end:0x00007C48
+	.rodata     start:0x000002C8 end:0x00000310
+
+STAGE/stg22_crazygadget/sgolid.c:
+	.text       start:0x00007C48 end:0x00008A88
+	.rodata     start:0x00000310 end:0x0000035C
+	.data       start:0x000AA940 end:0x000AAC8C align:32
+
+STAGE/stg22_crazy_gadget/get_route_segment_direction.c:
+	.text       start:0x00008A88 end:0x0000B2DC
+	.text       start:0x0000B2DC end:0x0000B4B4
+	.bss        start:0x00000008 end:0x0000000C
+	.rodata     start:0x00000360 end:0x00000408
+	.data       start:0x000B0C88 end:0x000B79EC align:8
+
+
+common/stage_entry.c:
+	.text       start:0x0000B4B4 end:0x0000B4E0
+
+
+STAGE/stg22_crazy_gadget/is_point_in_clip_region.c:
+	.text       start:0x0000DF5C end:0x0000E064
+	.rodata     start:0x00000590 end:0x000005A8
+
+STAGE/stg22_crazygadget/o_eecont.c:
+	.text       start:0x0000E064 end:0x0000E4AC
+	.rodata     start:0x000005A8 end:0x000005C0
+
+STAGE/stg22_crazygadget/task_light_lifecycle.c:
+	.text       start:0x0000E4AC end:0x0000F6DC
+	.bss        start:0x00000230 end:0x00000234 align:8
+	.rodata      start:0x000005C0 end:0x000005C8
+
+STAGE/stg22_crazygadget/capture_ribbon.c:
+	.text       start:0x0000F6DC end:0x00013BA8
+	.rodata     start:0x000005C8 end:0x000006BC
+	.data       start:0x000C4020 end:0x000C411C align:8
+	.bss        start:0x00000238 end:0x0000063C align:8
+
+
+STAGE/stg22_crazygadget/region_query.c:
+	.text       start:0x00013BA8 end:0x00013CD4
+	.rodata     start:0x000006C0 end:0x000006CC
+	.bss        start:0x00000640 end:0x00000644 align:8
+
+
+
+common/falling_particle.c:
+	.text       start:0x000161DC end:0x00016438
+	.rodata     start:0x00000740 end:0x00000768
+
+common/flash_effect_core/flash_effect.c:
+	.text       start:0x00016438 end:0x000169AC
+	.rodata     start:0x00000768 end:0x000007A0
+
+common/item_icons.c:
+	.text       start:0x000169AC end:0x00017420
+	.rodata     start:0x000007A0 end:0x000007E8
+
+common/spark_particle.c:
+	.text       start:0x00017420 end:0x0001772C
+	.rodata     start:0x000007E8 end:0x00000810
+
+STAGE/shared/fog_manager/stage_fog.c:
+	.text       start:0x0001772C end:0x00017E54
+	.rodata     start:0x00000810 end:0x00000838
+	.bss        start:0x00000658 end:0x00000670 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x00017E54 end:0x000186E4
+	.rodata     start:0x00000838 end:0x0000087C
+
+STAGE/stg22_crazygadget/ring_seed_effect.c:
+	.text       start:0x000186E4 end:0x00018D8C
+	.rodata     start:0x00000880 end:0x0000089C
+	.bss        start:0x00000670 end:0x00000678 align:8
+
+
+
+common/flutter_particle_emission.c:
+	.text       start:0x00018D8C end:0x00019644
+	.rodata     start:0x000008A0 end:0x000008E8
+
+
+
+STAGE/stg22_crazygadget/collision_volume.c:
+	.text       start:0x00019644 end:0x000199E8
+	.rodata     start:0x000008E8 end:0x000008F0
+	.data        start:0x000C4E30 end:0x000C4F20 align:8
+
+common/sine_particle.c:
+	.text       start:0x000199E8 end:0x0001A050
+	.rodata     start:0x000008F0 end:0x00000924
+
+common/drift_particle.c:
+	.text       start:0x0001A050 end:0x0001A820
+	.rodata     start:0x00000928 end:0x00000964
+
+STAGE/stg22/collision_marker.c:
+	.text       start:0x0001A820 end:0x0001A990
+	.data       start:0x000C5190 end:0x000C51F0
+
+common/snow_particle.c:
+	.text       start:0x0001A990 end:0x0001B3A8
+	.rodata     start:0x00000968 end:0x000009A8
+
+common/randomized_particle.c:
+	.text       start:0x0001B3A8 end:0x0001B7CC
+	.rodata     start:0x000009A8 end:0x000009D4
+
+STAGE/stg22_crazygadget/six_point_particle.c:
+	.text       start:0x0001B7CC end:0x0001BFD4
+	.rodata     start:0x000009D8 end:0x000009FC
+	.data       start:0x000C5480 end:0x000C54B8 align:8
+	.bss        start:0x00000678 end:0x00000684 align:8
+
+STAGE/stg22_crazygadget/ef_tsuchi.c:
+	.text       start:0x0001BFD4 end:0x0001C190
+	.rodata     start:0x00000A00 end:0x00000A28
+	.data       start:0x000C54B8 end:0x000C554C align:8
+
+OBJECT/wphole.c:
+	.text       start:0x0001C190 end:0x0001D1D0
+	.rodata     start:0x00000A28 end:0x00000A78
+
+
+
+STAGE/stg22_crazygadget/launch_platform.c:
+	.bss        start:0x00000688 end:0x0000068C
+	.text       start:0x0001D510 end:0x0001DED0
+	.text       start:0x0001DED0 end:0x0001E354
+	.rodata     start:0x00000A78 end:0x00000AD4
+	.text       start:0x0001E354 end:0x0001E550
+
+STAGE/shared/bunchin.c:
+	.text       start:0x0001E550 end:0x0001F9AC
+	.rodata     start:0x00000AD8 end:0x00000B1C
+	.bss        start:0x00000690 end:0x00000694 align:8
+
+STAGE/stg22_crazygadget/chao_key.c:
+	.text       start:0x0001F9AC end:0x0002046C
+	.rodata     start:0x00000B20 end:0x00000B6C
+	.bss        start:0x00000698 end:0x0000069C align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0002046C end:0x00020820
+	.rodata     start:0x00000B70 end:0x00000B90
+
+STAGE/stg22_crazy_gadget/o_container_chao.c:
+	.bss        start:0x000006A0 end:0x000006A4
+	.text       start:0x00020820 end:0x00021190
+	.rodata     start:0x00000B90 end:0x00000BD8
+
+common/ring_placement.c:
+	.text       start:0x00021190 end:0x00021AE0
+	.rodata     start:0x00000BD8 end:0x00000BEC
+
+
+STAGE/stg22_crazygadget/placement_target_registry.c:
+	.text       start:0x000224E4 end:0x000230C0
+	.rodata     start:0x00000C10 end:0x00000C30
+	.bss        start:0x000006B0 end:0x00000CF8 align:8
+
+
+
+STAGE/stg22_crazygadget/particle_emitter.c:
+	.text       start:0x000230C0 end:0x00023A94
+	.rodata     start:0x00000C30 end:0x00000C60
+	.data       start:0x000CD110 end:0x000CD18C
+
+stg22D/assets/emerald_models_and_collision.c:
+	.data       start:0x000CD190 end:0x000CDF78 align:8
+
+STAGE/shared/emerald_with_pickup/emerald.c:
+	.text       start:0x00023A94 end:0x000268A4
+	.rodata     start:0x00000C60 end:0x00000CB8
+	.bss        start:0x00000CF8 end:0x00000CFC align:8
+
+
+STAGE/stg22_crazygadget/goal_ring.c:
+	.text       start:0x000268A4 end:0x00027BC0
+	.rodata     start:0x00000CB8 end:0x00000D10
+	.data       start:0x000CDF78 end:0x000D3870 align:8
+	.bss        start:0x00000D00 end:0x00000D04
+
+
+
+common/message_file_cache.c:
+	.text       start:0x00027BC0 end:0x00027C88
+
+STAGE/stg22_crazygadget/hint_box.c:
+	.text       start:0x00027C88 end:0x000286A8
+	.rodata     start:0x00000D10 end:0x00000D3C
+	.data       start:0x000D3870 end:0x000D4718 align:8
+
+STAGE/stg22_crazygadget/rotating_platform.c:
+	.text       start:0x000286A8 end:0x00029214
+	.rodata     start:0x00000D40 end:0x00000D68
+	.data       start:0x000D4750 end:0x000D619C align:8
+	.bss        start:0x00000D10 end:0x00000D14 align:8
+
+STAGE/stg22_crazygadget/ground_item_controller.c:
+	.text       start:0x00029214 end:0x0002A3BC
+	.rodata     start:0x00000D68 end:0x00000DA0
+	.data start:0x000D61A0 end:0x000D716B align:32
+	.bss        start:0x00000D18 end:0x00000D1C align:8
+
+
+
+
+STAGE/stg22_crazy_gadget/item_monitor.c:
+	.text       start:0x0002A3BC end:0x0002AF38
+	.text       start:0x0002AF38 end:0x0002B064
+	.data       start:0x000D7180 end:0x000D7C18 align:8
+	.rodata     start:0x00000DA0 end:0x00000DDC
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x0002B064 end:0x0002BD34
+	.data       start:0x000D7C18 end:0x000D8570
+	.rodata     start:0x00000DE0 end:0x00000E24
+
+stg22D/assets/interaction_models.c:
+	.data start:0x000D9660 end:0x000DB3F0 align:32
+
+STAGE/stg22_crazygadget/assets/interaction_messages.c:
+	.data       start:0x000DB3F0 end:0x000DC650 align:8
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x0002BD34 end:0x0002C6E8
+	.rodata     start:0x00000E28 end:0x00000E74
+
+STAGE/stg22_crazygadget/kd_door.c:
+	.text       start:0x0002C6E8 end:0x0002D104
+	.rodata     start:0x00000E78 end:0x00000EB0
+
+stg22D/conditional_item.c:
+	.text       start:0x0002D104 end:0x0002D31C
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002D31C end:0x0002E290
+	.rodata     start:0x00000EB0 end:0x00000EE0
+
+common/conditional_spring.c:
+	.text       start:0x0002E290 end:0x0002E5C4
+
+STAGE/stg22_crazygadget/kd_warp_hole.c:
+	.text       start:0x0002E5C4 end:0x0002F7E0
+	.rodata     start:0x00000EE0 end:0x00000F08
+
+common/stage_interaction.c:
+	.text       start:0x0002F7E0 end:0x00030244
+	.rodata     start:0x00000F08 end:0x00000F38
+
+STAGE/stg22_crazygadget/upgrade_item.c:
+	.text       start:0x00030244 end:0x00032394
+	.rodata     start:0x00000F38 end:0x00000FA8
+	.data       start:0x000F0A78 end:0x000F1078 align:8
+	.bss        start:0x00000D20 end:0x00000D28 align:8
+
+STAGE/stg22_crazy_gadget/omochao_fallback_dialogue.c:
+	.text       start:0x00032DAC end:0x000371B8
+	.rodata     start:0x00000FA8 end:0x0000108C
+	.data       start:0x000F1100 end:0x000F5F84 align:32
+
+common/ring_group_binding.c:
+	.text        start:0x000371B8 end:0x00037214
+
+
+
+
+
+
+OBJECT/o_ring.c:
+	.text       start:0x00037214 end:0x000394D0
+	.rodata     start:0x00001090 end:0x00001128
+	.data       start:0x000F8100 end:0x000F9980 align:32
+	.bss        start:0x00000D38 end:0x00000D48
+
+
+common/range_task_idle.c:
+	.text       start:0x000394D0 end:0x000394F8
+
+STAGE/stg22_crazy_gadget/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x000394F8 end:0x0003B15C
+	.rodata     start:0x00001128 end:0x000011C0
+	.data       start:0x000F9980 end:0x000FD64C align:32
+
+STAGE/stg22_crazy_gadget/switch_movable.c:
+	.text       start:0x0003B15C end:0x0003CE0C
+	.rodata     start:0x000011C0 end:0x00001250
+	.data start:0x000FD660 end:0x001005E0 align:32
+
+STAGE/stg22_crazy_gadget/savepoint.c:
+	.text       start:0x0003CE0C end:0x0003DE9C
+	.rodata     start:0x00001250 end:0x00001284
+	.data       start:0x001005E0 end:0x0010293C
+	.bss        start:0x00000D48 end:0x00000D4C align:8
+
+STAGE/stg22_crazygadget/o_skull.c:
+	.text       start:0x0003DEBC end:0x0003E6F4
+	.rodata     start:0x00001288 end:0x000012C0
+
+stg22D/soap_switch.c:
+	.text       start:0x0003E6F4 end:0x0003E8E0
+
+OBJECT/o_spring.c:
+	.text       start:0x0003E8E0 end:0x0003FA04
+	.rodata     start:0x000012C0 end:0x0000131C
+	.bss        start:0x00000D50 end:0x00000D54
+
+common/phase_particle.c:
+	.text       start:0x0003FA04 end:0x00040D58
+	.rodata     start:0x00001320 end:0x0000137C
+
+
+
+STAGE/stg22_crazygadget/bouncing_switch_dispatch.c:
+	.rodata      start:0x000013B0 end:0x00001430
+	.data        start:0x00106DA8 end:0x00106DAC align:8
+	.text       start:0x00041CB0 end:0x00041D44
+	.text        start:0x00041D44 end:0x00041DBC
+	.text        start:0x00041DBC end:0x00043100
+
+
+
+common/switch_state_utilities.c:
+	.text       start:0x00043100 end:0x00043368
+
+STAGE/stg22_crazygadget/spring_player_platform.c:
+	.text       start:0x00043368 end:0x000448B0
+	.rodata     start:0x00001430 end:0x00001490
+	.data       start:0x00106DC0 end:0x00108AAC align:32
+	.bss        start:0x00000D58 end:0x00000D5C align:8
+
+
+
+STAGE/stg22_crazygadget/streak.c:
+	.text       start:0x00044CC8 end:0x0004527C
+	.rodata     start:0x000014A0 end:0x000014C8
+	.data       start:0x00109008 end:0x00109018 align:8
+
+
+STAGE/stg22_crazygadget/enemy_bomb.c:
+	.text       start:0x0004527C end:0x00046CF8
+	.rodata     start:0x000014C8 end:0x0000155C
+	.data       start:0x00109018 end:0x00109F0E align:8
+	.bss        start:0x00000D60 end:0x00000D64 align:8
+
+STAGE/stg22_crazygadget/attachment_projectile.c:
+	.text       start:0x00046CF8 end:0x00047C98
+	.rodata     start:0x00001560 end:0x000015B8
+	.data start:0x00109F10 end:0x0010AC98 align:8
+	.bss        start:0x00000D68 end:0x00000D6C align:8
+
+STAGE/stg22_crazygadget/shrinking_sprite.c:
+	.text       start:0x00047C98 end:0x00048208
+	.rodata     start:0x000015B8 end:0x000015F8
+	.bss        start:0x00000D70 end:0x00000D74 align:8
+
+
+
+STAGE/stg22/enemy_bullet_with_cache.c:
+	.text       start:0x00048208 end:0x00048F70
+	.rodata     start:0x000015F8 end:0x00001640
+	.bss        start:0x00000D78 end:0x00000D7C align:8
+
+STAGE/stg22/enemy_laser_charged_with_texture.c:
+	.text       start:0x00048F70 end:0x00049A68
+	.rodata     start:0x00001640 end:0x00001678
+	.bss        start:0x00000D80 end:0x00000D84 align:8
+
+STAGE/stg22_crazygadget/enemy_light_particle_queue.c:
+	.bss        start:0x00000D88 end:0x00002D90
+	.text       start:0x00049A68 end:0x00049D84
+	.rodata     start:0x00001678 end:0x000016E8
+
+OBJECT/shared/enemy_light/billboard/enemy_light_billboard.c:
+	.text       start:0x00049D84 end:0x0004A1D4
+	.rodata     start:0x000016E8 end:0x0000170C
+	.bss        start:0x00002D90 end:0x00002D94 align:8
+
+
+STAGE/shared/timed_burst_with_dry_lagoon_models/timed_burst_texture_state.c:
+	.text       start:0x0004A1D4 end:0x0004B744
+	.rodata     start:0x00001710 end:0x000017CC
+	.data       start:0x0010B668 end:0x0010D5CB
+	.bss        start:0x00002D98 end:0x00002D9C align:8
+
+
+
+STAGE/stg22_crazygadget/path_enemy_control.c:
+	.text       start:0x0004B744 end:0x0004D65C
+	.rodata     start:0x000017D0 end:0x00001868
+	.data       start:0x0010D5D0 end:0x00118108 align:8
+	.bss        start:0x00002DA0 end:0x00002DA8 align:8
+
+
+stg22D/assets/phasing_enemy_models.c:
+	.data start:0x00118108 end:0x00119FEF align:8
+
+OBJECT/shared/animated_enemy/with_texture_state/animated_enemy.c:
+	.text       start:0x0004D65C end:0x0004E478
+	.rodata     start:0x00001868 end:0x000018B0
+	.data       start:0x00119FF0 end:0x0011A00C
+	.bss        start:0x00002DA8 end:0x00002DAC align:8
+
+
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x00053D44 end:0x0005628C
+	.rodata     start:0x00001978 end:0x00001A14
+	.data       start:0x00143FE8 end:0x00144034 align:8
+	.bss        start:0x00002E18 end:0x00002E2C align:8
+
+
+
+STAGE/shared/ai_enemy.c:
+	.text       start:0x0005628C end:0x00058D38
+	.rodata     start:0x00001A18 end:0x00001AF0
+	.data       start:0x00153BC8 end:0x00153C20
+	.bss        start:0x00002E30 end:0x00002E68 align:8
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg22D/auto_00_0001D1D0_text.c; complete allocated sections retained.
+common/stage_message_files_with_dense_tables.c:
+	.text        start:0x0001D1D0 end:0x0001D510
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg22D/auto_00_0001DE34_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg22D/auto_00_0003DE9C_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x0003DE9C end:0x0003DEBC
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg22D/auto_00_000448B0_text.c; complete allocated sections retained.
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text        start:0x000448B0 end:0x00044B68
+	.rodata     start:0x00001490 end:0x00001498
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg22D/auto_00_00049C64_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg22D/auto_00_0004E478_text.c; complete allocated sections retained.
+STAGE/stg22_crazygadget/chain_enemy.c:
+	.text        start:0x0004E478 end:0x00053D44
+	.data        start:0x0011A010 end:0x0013BC24 align:8
+	.rodata      start:0x000018B0 end:0x00001974
+	.bss         start:0x00002DB0 end:0x00002E18 align:8
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_830C0.c; typed stock Raw and final PLF exports exact.
+stg22D/assets/ginja_scene_assets.c:
+	.data       start:0x00000000 end:0x0007C01C align:32
+
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_7C020.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/crazy_gadget_stage_chunk.c:
+	.data start:0x0007C020 end:0x0007FC34 align:8
+
+# Original unit src/OBJECT/stg22D/assets/data100_B4080.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_B0C88.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_BEE20.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/crazy_gadget_stage_ninja.c:
+	.data       start:0x000BEE20 end:0x000C1F10 align:8
+
+# Original unit src/OBJECT/stg22D/assets/data100_98400.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/crazy_gadget_stage_land.c:
+	.data start:0x00098400 end:0x00099C2C align:8
+
+# Original unit src/OBJECT/stg22D/assets/data100_1247F8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_1344D8.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_128028.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_138A58.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_BE4C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_13A2F0.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_10A6C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_108AB0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_B09C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_C6F40.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/crazy_gadget_mobile_land.c:
+	.data       start:0x000C6F40 end:0x000C7C68 align:8
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_A0120.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/crazy_gadget_stage_texture.c:
+	.data       start:0x000A0058 end:0x000A0250 align:8
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_C45C0.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/falling_particle_assets.c:
+	.data       start:0x000C45C0 end:0x000C47C4 align:8
+
+# Original unit src/OBJECT/stg22D/assets/data100_A0058.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_133A18.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_C5200.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/snow_particle_assets.c:
+	.data       start:0x000C51F0 end:0x000C5344 align:8
+
+# Original unit src/OBJECT/stg22D/assets/data100_AA870.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_100580.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_C4A20.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg22D/assets/spark_and_fog_assets.c:
+	.data       start:0x000C4A08 end:0x000C4ACB align:8
+
+# Original unit src/OBJECT/stg22D/assets/data100_A4FB0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_10AC68.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_C4A08.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_10B080.c; typed stock Raw and final PLF exports exact.
+stg22D/assets/enemy_bullet_task_name.c:
+	.data start:0x0010B080 end:0x0010B094 align:8
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_C51F0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_BEE10.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_C45B0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg22D/assets/data100_D7160.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/verified/particle_queue8192/stg22D_queue8192.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggm0038.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_C18C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggm0041.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/bulk_geometry/ggs0124.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0129.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0131.c; typed stock Raw and final PLF exports exact.
+
+
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0108.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0111.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/bulk_geometry/ggs0130.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0132.c; typed stock Raw and final PLF exports exact.
+
+
+stg22D/assets/kumi_third_variant_assets.c:
+	.data start:0x00141F10 end:0x00142FE8 align:8
+
+stg22D/assets/kumi_texture_uv_assets.c:
+	.data start:0x00142FE8 end:0x00143FE6 align:8
+
+# Original unit src/OBJECT/bulk_geometry/ggc0184.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0110.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0114.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg22D/assets/data100_C1838.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0038.c; typed stock Raw and final PLF exports exact.
+
+
+STAGE/stg22_crazygadget/stage_services.c:
+	.text       start:0x00032394 end:0x00032DAC
+	.data       start:0x000F1078 end:0x000F10EF align:8
+
+
+stg22D/assets/ginja_geometry.c:
+	.data       start:0x000AACA0 end:0x000B0C84 align:32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg22D/assets/ground_monitor_reward_name.c:
+	.data       start:0x000D7170 end:0x000D717D align:8
+
+
+
+
+
+
+
+
+
+
+
+stg22D/assets/enemy_animation_archive.c:
+	.data       start:0x00144038 end:0x0014403F align:8
+
+
+
+stg22D/assets/ninja_vertex_assets.c:
+	.data       start:0x0007FC38 end:0x0008E00C align:8
+
+STAGE/stg22_crazy_gadget/stage_lifecycle.c:
+	.data       start:0x000B98D8 end:0x000BEE1E align:8
+	.text       start:0x0000B4E0 end:0x0000DF5C
+	.rodata     start:0x00000408 end:0x00000590
+	.bss        start:0x00000010 end:0x0000022C align:8
+
+# Ninja model, motion, and resource definitions.
+
+
+
+stg22D/assets/land_overlay_loader_data.c:
+	.data       start:0x00099C30 end:0x0009A4FC align:8
+
+stg22D/assets/scrolling_prop_texture_names.c:
+	.data       start:0x0009A500 end:0x0009C428 align:32
+
+stg22D/assets/miu_ginja_models.c:
+	.data start:0x000C1F20 end:0x000C4008 align:32
+
+stg22D/assets/eternal_engine_item_icon_textures.c:
+	.data start:0x000C47C8 end:0x000C4A03 align:8
+
+stg22D/assets/lens_flare_data.c:
+	.data start:0x000C4AD0 end:0x000C4E2C align:8
+
+stg22D/assets/ginja_sikake_01_15_models.c:
+	.data start:0x000C5600 end:0x000C66F8 align:32
+
+stg22D/assets/bunchin_models.c:
+	.data start:0x000C7C80 end:0x000C9014 align:32
+
+stg22D/assets/chao_key_models.c:
+	.data       start:0x000C9018 end:0x000CA384 align:8
+
+
+stg22D/assets/placement_target_models.c:
+	.data start:0x000CC068 end:0x000CD10C align:8
+
+
+
+stg22D/assets/ginja_sikake_22_32_models.c:
+	.data       start:0x000D8580 end:0x000D8F3C align:32
+
+
+
+
+
+
+
+stg22D/assets/kumi_and_path_bomber_models.c:
+	.data       start:0x0013BC28 end:0x00141F10 align:8
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+STAGE/stg22_crazygadget/chunk_prop.c:
+	.text       start:0x00044B68 end:0x00044CC8
+	.rodata     start:0x00001498 end:0x0000149C
+	.data       start:0x00108AB0 end:0x00109008 align:8
+
+STAGE/stg22_crazygadget/assets/crazy_gadget_land.c:
+	.data       start:0x0008E010 end:0x000983FC align:8
+
+STAGE/stg22_crazygadget/assets/sikake_17_models.c:
+	.data       start:0x000F5FA0 end:0x000F80F0 align:32
+
+
+
+STAGE/stg22_crazygadget/assets/sikake_18_19_models.c:
+	.data       start:0x000CB520 end:0x000CC065 align:32
+
+
+STAGE/stg22_crazygadget/assets/sikake_20_21_models.c:
+	.data       start:0x000CAB40 end:0x000CB510 align:32
+
+STAGE/stg22_crazygadget/assets/sikake_25_model_and_scene_collision.c:
+	.data       start:0x00102A40 end:0x001034F8 align:32
+
+stg22D/assets/spring_models.c:
+	.data start:0x00103500 end:0x00105C14 align:32
+
+STAGE/stg22_crazygadget/assets/sikake_02_06_models.c:
+	.data       start:0x000C66F8 end:0x000C6F3D align:8
+
+
+STAGE/stg22_crazygadget/assets/miu_cg004_cg007_model.c:
+	.data       start:0x0009C440 end:0x0009CC14 align:32
+
+STAGE/stg22_crazygadget/assets/miu_prop_assets.c:
+	.data       start:0x0009CC20 end:0x000A0054 align:32
+
+STAGE/stg22_crazygadget/debris.c:
+	.data       start:0x000C4120 end:0x000C45BE align:8
+	.bss        start:0x00000650 end:0x00000658
+	.text       start:0x00013CDC end:0x000161DC
+	.rodata     start:0x000006D0 end:0x0000073C
+
+
+common/ring_group.c:
+	.text       start:0x00040D58 end:0x00041CB0
+	.rodata     start:0x00001380 end:0x000013AC
+
+
+
+
+STAGE/stg22_crazygadget/assets/ring_textures.c:
+	.data       start:0x000C4F20 end:0x000C5190 align:8
+
+
+STAGE/stg22_crazygadget/assets/splash_textures.c:
+	.data       start:0x000C5348 end:0x000C5480 align:8
+
+
+
+STAGE/stg22_crazygadget/assets/solid_motion_model.c:
+	.data       start:0x000D8F40 end:0x000D9648 align:8
+
+
+STAGE/stg22_crazygadget/assets/mechanical_object_textures.c:
+	.data       start:0x00102940 end:0x00102A2C align:8
+
+STAGE/stg22_crazygadget/assets/dust_and_ring_gate_textures.c:
+	.data       start:0x00105C18 end:0x00106DA8 align:8
+
+
+
+
+STAGE/stg22_crazygadget/assets/attachment_bullet_assets.c:
+	.data       start:0x0010AC98 end:0x0010B07F align:8
+
+STAGE/stg22_crazygadget/assets/expanding_projectile_resources.c:
+	.data       start:0x0010B098 end:0x0010B668 align:8
+
+
+
+
+
+
+
+STAGE/stg22_crazygadget/assets/stage_object_names.c:
+	.data       start:0x000B79F0 end:0x000B98D4 align:8
+
+STAGE/stg22_crazygadget/assets/model_display_and_chunk_surfaces.c:
+	.data       start:0x000CA3A0 end:0x000CAB30 align:32
+
+
+
+
+
+
+STAGE/stg22_crazygadget/assets/upgrade_item_uv_animation_and_models.c:
+	.data       start:0x000DC650 end:0x000F0777 align:8
+
+STAGE/stg22_crazygadget/assets/upgrade_item_pickup_effect_assets.c:
+	.data       start:0x000F0778 end:0x000F0A76 align:8
+
+
+
+
+
+
+
+
+
+
+STAGE/stg22_crazygadget/assets/patrol_shooter_models_and_motions.c:
+	.data       start:0x00144040 end:0x001539A8 align:8
+
+STAGE/stg22_crazygadget/assets/patrol_shooter_collision_shapes.c:
+	.data       start:0x001539A8 end:0x00153A68 align:8
+
+STAGE/stg22_crazygadget/assets/patrol_shooter_model_and_motion_tables.c:
+	.data       start:0x00153A68 end:0x00153BC7 align:8
+
+
+STAGE/stg22_crazygadget/assets/activation_trail_settings.c:
+	.data       start:0x000C5550 end:0x000C55E5 align:8
+
+stg22D/assets/task_light_file_strings.c:
+	.data       start:0x000C4008 end:0x000C4020 align:8
+
+
+
+stg22D/assets/hint_box_fallback_message.c:
+	.data       start:0x000D4718 end:0x000D4750 align:8
+
+
+
+
+
+stg17D/assets/object_fog_state.c:
+	.bss        start:0x00000648 end:0x0000064C align:8
+
+
+
+
+
+
+
+stg17D/assets/hint_box_message_state.c:
+	.bss        start:0x00000D08 end:0x00000D0C align:8
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000D28 end:0x00000D38 align:8

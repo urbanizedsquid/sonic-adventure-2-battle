@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_collectible_texture_model_signed_halfwords!.data:0x164a14",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_metal_harbor_collectible_texture_model_signed_halfwords"
+    },
+    {
+      "symbol": "metal_harbor_collectible_texture_model_vertex_commands!.data:0x164b64",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_metal_harbor_collectible_texture_model_vertex_commands"
+    }
+  ]
+}

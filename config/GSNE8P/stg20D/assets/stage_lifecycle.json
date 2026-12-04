@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "tails_vs_eggman_1_grid_wave_distance_attenuation!.data:0x15bec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_15BEC"
+    },
+    {
+      "symbol": "tails_vs_eggman_1_wave_travel_time_scale!.data:0x15be8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_15BE8"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_lights!.data:0x15b24",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_lights"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_signed_words!.data:0x15bf0",
+      "format": "asset:s32",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_signed_words"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_geometry_materials_1!.data:0x1678c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_geometry_materials_2!.data:0x167dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_geometry_materials_3!.data:0x167e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_geometry_materials_3"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_geometry_materials_4!.data:0x167ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_geometry_materials_4"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_geometry_materials_5!.data:0x167f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_geometry_materials_5"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_materials!.data:0x15a1c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_materials"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_object_model_meshes_indices!.data:0x15a30",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_object_model_meshes_indices"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_points_1!.data:0x15a54",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_points_1"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_points_2!.data:0x15bf4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_points_2"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_vectors!.data:0x15a84",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_vectors"
+    },
+    {
+      "symbol": "eggman_tails_platform_collision_mesh_geometry_object_model_vertex_arrays_2_components!.data:0x162d8",
+      "format": "asset:Uint32:133",
+      "name": "ASSET_eggman_tails_platform_collision_mesh_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_points_3!.data:0x15c9c",
+      "format": "asset:NJS_POINT3:133",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_points_3"
+    },
+    {
+      "symbol": "eggman_tails_stage_startup_and_scene_bindings_textures!.data:0x164ec",
+      "format": "asset:NJS_TEX:152",
+      "name": "ASSET_eggman_tails_stage_startup_and_scene_bindings_textures"
+    }
+  ]
+}

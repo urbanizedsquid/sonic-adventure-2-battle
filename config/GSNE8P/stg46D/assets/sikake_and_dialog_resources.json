@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_2p_sikake_and_dialog_word_values!.data:0x8ab54",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_8AB54"
+    },
+    {
+      "symbol": "drylagoon_2p_sikake_and_dialog_word_values_2!.data:0x8ab58",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_8AB58"
+    },
+    {
+      "symbol": "drylagoon_2p_sikake_and_dialog_word_values_3!.data:0x8ab64",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_46_data_8AB64"
+    }
+  ]
+}

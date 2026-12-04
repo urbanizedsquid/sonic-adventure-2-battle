@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_bs0_ml1_label!.data:0x3ed0",
+      "format": "asset:u8:8",
+      "name": "ASSET_egg_golem_eggman_bs0_ml1_label"
+    },
+    {
+      "symbol": "egg_golem_eggman_ef_beam00_label!.data:0x3ed8",
+      "format": "asset:u8:10",
+      "name": "ASSET_egg_golem_eggman_ef_beam00_label"
+    },
+    {
+      "symbol": "egg_golem_eggman_ef_beam10_label!.data:0x3ee4",
+      "format": "asset:u8:10",
+      "name": "ASSET_egg_golem_eggman_ef_beam10_label"
+    },
+    {
+      "symbol": "egg_golem_eggman_ef_gl_lockon_text!.data:0x3ef0",
+      "format": "asset:u8:13",
+      "name": "ASSET_egg_golem_eggman_ef_gl_lockon_text"
+    }
+  ]
+}

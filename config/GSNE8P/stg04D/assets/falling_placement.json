@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_falling_placement_aligned_scalar_records!.rodata:0x1120",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_white_jungle_falling_placement_aligned_scalar_records"
+    },
+    {
+      "symbol": "white_jungle_falling_placement_collision_shapes!.data:0xb5a64",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_white_jungle_falling_placement_collision_shapes"
+    },
+    {
+      "symbol": "white_jungle_falling_placement_signed_halfwords!.data:0xb58d0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_white_jungle_falling_placement_signed_halfwords"
+    },
+    {
+      "symbol": "white_jungle_sikake_47_model_vertex_commands!.data:0xb5978",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_white_jungle_sikake_47_model_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_kd_lk_chunk_object_set_polygons!.data:0x37fa4",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_cannons_core_knuckles_kd_lk_chunk_object_set_polygons"
+    },
+    {
+      "symbol": "cannons_core_knuckles_kd_lk_chunk_object_set_vertices!.data:0x381b4",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_cannons_core_knuckles_kd_lk_chunk_object_set_vertices"
+    }
+  ]
+}

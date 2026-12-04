@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "rotatingPlatformCenterShadowScale!.data:0x35210",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformCenterShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformEndShadowScale!.data:0x35214",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformEndShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformParticleScalar!.data:0x35218",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformParticleScalar"
+    },
+    {
+      "symbol": "rotating_platform_vectors_01!.data:0x3521c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_01"
+    },
+    {
+      "symbol": "rotating_platform_vectors_02!.data:0x35228",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_02"
+    }
+  ]
+}

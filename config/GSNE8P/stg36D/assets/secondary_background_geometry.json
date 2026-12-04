@@ -1,0 +1,579 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_basic_surface_model_materials!.data:0x4e5ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_tails_basic_surface_model_materials"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_53_materials!.data:0x4e3bc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_53_materials"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_53_normals!.data:0x4e424",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_53_normals"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_53_positions!.data:0x4e3f4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_53_positions"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_54_materials!.data:0x4e4b4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_54_materials"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_54_normals!.data:0x4e51c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_54_normals"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_54_positions!.data:0x4e4ec",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_54_positions"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_50_model_face_indices!.data:0x4e3d0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_36_data_4E3D0"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_51_model_face_indices!.data:0x4e4c8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_36_data_4E4C8"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_model_01_polygon_commands!.data:0x4bc80",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_01!.data:0x4bd34",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_model_02_polygon_commands!.data:0x4befc",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_02!.data:0x4bf64",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_model_03_polygon_commands!.data:0x4c06c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_03!.data:0x4c0a0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_01_model_polygon_commands!.data:0x4c104",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_04!.data:0x4c124",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_02_model_polygon_commands!.data:0x4c1b0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_05!.data:0x4c1d0",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_03_model_polygon_commands!.data:0x4c25c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_06!.data:0x4c27c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_04_model_polygon_commands!.data:0x4c308",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_07!.data:0x4c328",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_05_model_polygon_commands!.data:0x4c3b4",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_08!.data:0x4c3d4",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_08"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_06_model_polygon_commands!.data:0x4c460",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_09!.data:0x4c480",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_07_model_polygon_commands!.data:0x4c50c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_10!.data:0x4c52c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_10"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_08_model_polygon_commands!.data:0x4c5b8",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_08_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_11!.data:0x4c5d8",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_11"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_09_model_polygon_commands!.data:0x4c664",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_09_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_12!.data:0x4c684",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_12"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_10_model_polygon_commands!.data:0x4c710",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_10_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_13!.data:0x4c730",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_13"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_11_model_polygon_commands!.data:0x4c7bc",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_11_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_14!.data:0x4c7dc",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_14"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_12_model_polygon_commands!.data:0x4c868",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_12_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_15!.data:0x4c888",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_15"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_13_model_polygon_commands!.data:0x4c914",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_13_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_16!.data:0x4c934",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_16"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_14_model_polygon_commands!.data:0x4c9c0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_14_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_17!.data:0x4c9e0",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_17"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_15_model_polygon_commands!.data:0x4ca6c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_15_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_18!.data:0x4ca8c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_18"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_16_model_polygon_commands!.data:0x4cb18",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_16_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_19!.data:0x4cb38",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_19"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_17_model_polygon_commands!.data:0x4cbc4",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_17_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_20!.data:0x4cbe4",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_20"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_18_model_polygon_commands!.data:0x4cc70",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_18_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_21!.data:0x4cc90",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_21"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_19_model_polygon_commands!.data:0x4cd1c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_19_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_22!.data:0x4cd3c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_22"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_20_model_polygon_commands!.data:0x4cdc8",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_20_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_23!.data:0x4cde8",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_23"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_21_model_polygon_commands!.data:0x4ce74",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_21_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_24!.data:0x4ce94",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_24"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_22_model_polygon_commands!.data:0x4cf20",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_22_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_25!.data:0x4cf40",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_25"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_23_model_polygon_commands!.data:0x4cfcc",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_23_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_26!.data:0x4cfec",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_26"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_24_model_polygon_commands!.data:0x4d078",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_24_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_27!.data:0x4d098",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_27"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_25_model_polygon_commands!.data:0x4d138",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_25_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_28!.data:0x4d158",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_28"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_26_model_polygon_commands!.data:0x4d1e4",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_26_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_29!.data:0x4d204",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_29"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_27_model_polygon_commands!.data:0x4d290",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_27_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_30!.data:0x4d2b0",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_30"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_28_model_polygon_commands!.data:0x4d33c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_28_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_31!.data:0x4d35c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_31"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_29_model_polygon_commands!.data:0x4d3e8",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_29_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_32!.data:0x4d408",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_32"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_30_model_polygon_commands!.data:0x4d494",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_30_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_33!.data:0x4d4b4",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_33"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_31_model_polygon_commands!.data:0x4d540",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_31_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_34!.data:0x4d560",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_34"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_32_model_polygon_commands!.data:0x4d5ec",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_32_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_35!.data:0x4d60c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_35"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_33_model_polygon_commands!.data:0x4d698",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_33_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_36!.data:0x4d6b8",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_36"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_34_model_polygon_commands!.data:0x4d744",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_34_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_37!.data:0x4d764",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_37"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_35_model_polygon_commands!.data:0x4d7f0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_35_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_38!.data:0x4d810",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_38"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_36_model_polygon_commands!.data:0x4d89c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_36_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_39!.data:0x4d8bc",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_39"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_37_model_polygon_commands!.data:0x4d948",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_37_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_40!.data:0x4d968",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_40"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_38_model_polygon_commands!.data:0x4d9f4",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_38_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_41!.data:0x4da14",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_41"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_39_model_polygon_commands!.data:0x4daa0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_39_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_42!.data:0x4dac0",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_42"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_40_model_polygon_commands!.data:0x4db4c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_40_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_43!.data:0x4db6c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_43"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_41_model_polygon_commands!.data:0x4dbf8",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_41_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_44!.data:0x4dc18",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_44"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_42_model_polygon_commands!.data:0x4dca4",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_42_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_45!.data:0x4dcc4",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_45"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_43_model_polygon_commands!.data:0x4dd50",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_43_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_46!.data:0x4dd70",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_46"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_44_model_polygon_commands!.data:0x4ddfc",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_44_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_47!.data:0x4de1c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_47"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_45_model_polygon_commands!.data:0x4dea8",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_45_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_48!.data:0x4dec8",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_48"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_46_model_polygon_commands!.data:0x4df54",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_46_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_49!.data:0x4df74",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_49"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_47_model_polygon_commands!.data:0x4e000",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_47_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_50!.data:0x4e020",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_50"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_48_model_polygon_commands!.data:0x4e0ac",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_48_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vertex_commands_51!.data:0x4e0cc",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vertex_commands_51"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_ninja_materials!.data:0x4e1b4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_ninja_materials"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_49_model_face_indices!.data:0x4e1c8",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_36_data_4E1C8"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_points!.data:0x4e1fc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_points"
+    },
+    {
+      "symbol": "cannons_core_tails_secondary_scene_geometry_vectors!.data:0x4e28c",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_cannons_core_tails_secondary_scene_geometry_vectors"
+    }
+  ]
+}

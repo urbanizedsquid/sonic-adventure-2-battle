@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_vertices!.data:0xc2cc0",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_vertices"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_01!.data:0xc2e6c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_01"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_02!.data:0xc2eac",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_02"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_03!.data:0xc2eec",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_03"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_04!.data:0xc3128",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_04"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_05!.data:0xc3168",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_05"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_06!.data:0xc33b4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_06"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_07!.data:0xc3464",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_07"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_angle_motion_angle_keys_08!.data:0xc3514",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_mad_space_chain_enemy_angle_motion_angle_keys_08"
+    }
+  ]
+}

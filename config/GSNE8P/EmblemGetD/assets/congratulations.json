@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "bossTimeAttackUnlockMessages!.data:0x149c",
+      "format": "asset:int:1",
+      "name": "ASSET_bossTimeAttackUnlockMessages"
+    },
+    {
+      "symbol": "darkStoryClearMessages!.data:0x1494",
+      "format": "asset:int:2",
+      "name": "ASSET_darkStoryClearMessages"
+    },
+    {
+      "symbol": "eggmanCostumeUnlockMessages!.data:0x14e0",
+      "format": "asset:int:2",
+      "name": "ASSET_eggmanCostumeUnlockMessages"
+    },
+    {
+      "symbol": "eggmanKartUnlockMessages!.data:0x14b8",
+      "format": "asset:int:1",
+      "name": "ASSET_eggmanKartUnlockMessages"
+    },
+    {
+      "symbol": "greenHillUnlockMessages!.data:0x14f0",
+      "format": "asset:int:1",
+      "name": "ASSET_greenHillUnlockMessages"
+    },
+    {
+      "symbol": "heroStoryClearMessages!.data:0x148c",
+      "format": "asset:int:2",
+      "name": "ASSET_heroStoryClearMessages"
+    },
+    {
+      "symbol": "kartRacingUnlockMessages!.data:0x14a0",
+      "format": "asset:int:1",
+      "name": "ASSET_kartRacingUnlockMessages"
+    },
+    {
+      "symbol": "kartVersusUnlockMessages!.data:0x14a4",
+      "format": "asset:int:1",
+      "name": "ASSET_kartVersusUnlockMessages"
+    },
+    {
+      "symbol": "knucklesCostumeUnlockMessages!.data:0x14d0",
+      "format": "asset:int:2",
+      "name": "ASSET_knucklesCostumeUnlockMessages"
+    },
+    {
+      "symbol": "knucklesKartUnlockMessages!.data:0x14b0",
+      "format": "asset:int:1",
+      "name": "ASSET_knucklesKartUnlockMessages"
+    },
+    {
+      "symbol": "levelFourBattleUnlockMessages!.data:0x14f4",
+      "format": "asset:int:1",
+      "name": "ASSET_levelFourBattleUnlockMessages"
+    },
+    {
+      "symbol": "rougeCostumeUnlockMessages!.data:0x14e8",
+      "format": "asset:int:2",
+      "name": "ASSET_rougeCostumeUnlockMessages"
+    },
+    {
+      "symbol": "rougeKartUnlockMessages!.data:0x14bc",
+      "format": "asset:int:1",
+      "name": "ASSET_rougeKartUnlockMessages"
+    },
+    {
+      "symbol": "shadowCostumeUnlockMessages!.data:0x14d8",
+      "format": "asset:int:2",
+      "name": "ASSET_shadowCostumeUnlockMessages"
+    },
+    {
+      "symbol": "shadowKartUnlockMessages!.data:0x14b4",
+      "format": "asset:int:1",
+      "name": "ASSET_shadowKartUnlockMessages"
+    },
+    {
+      "symbol": "sonicCostumeUnlockMessages!.data:0x14c0",
+      "format": "asset:int:2",
+      "name": "ASSET_sonicCostumeUnlockMessages"
+    },
+    {
+      "symbol": "sonicKartUnlockMessages!.data:0x14a8",
+      "format": "asset:int:1",
+      "name": "ASSET_sonicKartUnlockMessages"
+    },
+    {
+      "symbol": "tailsCostumeUnlockMessages!.data:0x14c8",
+      "format": "asset:int:2",
+      "name": "ASSET_tailsCostumeUnlockMessages"
+    },
+    {
+      "symbol": "tailsKartUnlockMessages!.data:0x14ac",
+      "format": "asset:int:1",
+      "name": "ASSET_tailsKartUnlockMessages"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_motions_motion_2_node_22_rotation_keys!.data:0xe8664",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_motions_motion_2_node_22_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_motions_motion_2_node_23_rotation_keys!.data:0xe86d4",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_motions_motion_2_node_23_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_motions_motion_2_node_24_rotation_keys!.data:0xe8734",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_motions_motion_2_node_24_rotation_keys"
+    }
+  ]
+}

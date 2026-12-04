@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdMaterialUvProgramCollisionShapes!.data:0x5dde8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_MeteorHerdMaterialUvProgramCollisionShapes"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramFloatValue_01!.data:0x5dd88",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramFloatValue_01"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramFloatValue_02!.data:0x5dd8c",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramFloatValue_02"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramFloatValue_03!.data:0x5dd90",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramFloatValue_03"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramFloatValue_04!.data:0x5dd94",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramFloatValue_04"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramFloatValue_05!.data:0x5dd98",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramFloatValue_05"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedWord_01!.data:0x5dd6c",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedWord_01"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedWord_02!.data:0x5dd70",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedWord_02"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedWord_03!.data:0x5dd74",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedWord_03"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedWord_04!.data:0x5dd78",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedWord_04"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedWord_05!.data:0x5dd7c",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedWord_05"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedWord_06!.data:0x5dd80",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedWord_06"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedWord_07!.data:0x5dd84",
+      "format": "asset:s32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedWord_07"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramUnsignedWord_01!.data:0x5dd64",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramUnsignedWord_01"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramUnsignedWord_02!.data:0x5dd68",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramUnsignedWord_02"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramUnsignedWord_03!.data:0x5dde4",
+      "format": "asset:u32",
+      "name": "ASSET_MeteorHerdMaterialUvProgramUnsignedWord_03"
+    },
+    {
+      "symbol": "MeteorHerdMaterialUvProgramSignedShortValues!.data:0x5dc10",
+      "format": "asset:s16:102",
+      "name": "ASSET_MeteorHerdMaterialUvProgramSignedShortValues"
+    }
+  ]
+}

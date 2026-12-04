@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_weighted_mesh_polygons_02!.data:0xb8ecc",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_meteor_herd_chain_enemy_weighted_mesh_polygons_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_weighted_mesh_polygons_03!.data:0xb9530",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_meteor_herd_chain_enemy_weighted_mesh_polygons_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_weighted_mesh_vertices_02!.data:0xb9134",
+      "format": "asset:Fields_R_R_u32_u16_u16_A36_R_A3_f32_A3_f32_E_E_R_u32_u16_u16_A2_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_chain_enemy_weighted_mesh_vertices_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_weighted_mesh_vertices_03!.data:0xb9614",
+      "format": "asset:Fields_R_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_E_R_u32_u16_u16_A6_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_chain_enemy_weighted_mesh_vertices_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_weighted_mesh_vertices_01!.data:0xb88d0",
+      "format": "asset:Fields_R_u32_u16_u16_A55_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u16_u16_A4_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_meteor_herd_chain_enemy_weighted_mesh_vertices_01"
+    }
+  ]
+}

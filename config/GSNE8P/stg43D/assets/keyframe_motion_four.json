@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_vectors_01!.data:0xcc964",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_vectors_02!.data:0xccc94",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_vectors_03!.data:0xccfc4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_vectors_04!.data:0xcd2f4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_vectors_04"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_float_keys!.data:0xcc7e8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_float_keys"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_01!.data:0xcc808",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_02!.data:0xcc828",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_03!.data:0xcc878",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_04!.data:0xcc8b8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cosmic_wall_keyframe_motion_four_angle_arrays_angle_keys_04"
+    }
+  ]
+}

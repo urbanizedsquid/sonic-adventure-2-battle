@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_jo_render_flags!.data:0xfad8",
+      "format": "asset:s32:3",
+      "name": "ASSET_green_forest_jo_render_flags"
+    }
+  ]
+}

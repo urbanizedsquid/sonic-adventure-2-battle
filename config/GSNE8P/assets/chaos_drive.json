@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "chaos_drive_chaosdrive_text!.rodata:0x80173f5c",
+      "format": "asset:u8:11",
+      "name": "ASSET_chaos_drive_chaosdrive_text"
+    },
+    {
+      "symbol": "chaos_drive_collision_shapes!.rodata:0x80173f2c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_chaos_drive_collision_shapes"
+    },
+    {
+      "symbol": "chaosDriveSpriteAcosScale!.sdata2:0x803ae748",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_chaosDriveSpriteAcosScale"
+    },
+    {
+      "symbol": "chaosDriveShadowScaleY!.sdata2:0x803ae738",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveShadowScaleY"
+    },
+    {
+      "symbol": "chaosDrivePurpleTintRed!.sdata2:0x803ae744",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDrivePurpleTintRed"
+    },
+    {
+      "symbol": "chaosDriveModelScale!.sdata2:0x803ae730",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveModelScale"
+    },
+    {
+      "symbol": "chaosDriveShadowScaleX!.sdata2:0x803ae734",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveShadowScaleX"
+    },
+    {
+      "symbol": "chaosDriveShadowScaleZ!.sdata2:0x803ae73c",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveShadowScaleZ"
+    },
+    {
+      "symbol": "chaosDriveNearViewDepth!.sdata2:0x803ae750",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveNearViewDepth"
+    },
+    {
+      "symbol": "chaosDriveShrinkStep!.sdata2:0x803ae758",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveShrinkStep"
+    },
+    {
+      "symbol": "chaosDriveMechHealthRecovery!.sdata2:0x803ae754",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveMechHealthRecovery"
+    },
+    {
+      "symbol": "chaosDriveTintOff!.sdata2:0x803ae740",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveTintOff"
+    },
+    {
+      "symbol": "chaosDriveInitialDisplayScale!.sdata2:0x803ae72c",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveInitialDisplayScale"
+    },
+    {
+      "symbol": "chaosDriveGroundProbeOffset!.sdata2:0x803ae728",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveGroundProbeOffset"
+    },
+    {
+      "symbol": "chaos_drive_sikake_24_64_text!.rodata:0x80173f08",
+      "format": "asset:u8:13",
+      "name": "ASSET_chaos_drive_sikake_24_64_text"
+    },
+    {
+      "symbol": "chaosDriveLandSearchRadius!.sdata2:0x803ae760",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveLandSearchRadius"
+    },
+    {
+      "symbol": "chaosDriveGroundHeightFallback!.sdata2:0x803ae75c",
+      "format": "asset:f32",
+      "name": "ASSET_chaosDriveGroundHeightFallback"
+    }
+  ]
+}

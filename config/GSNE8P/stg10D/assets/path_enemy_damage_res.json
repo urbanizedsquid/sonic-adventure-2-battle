@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_path_enemy_damage_resources_signed_halfwords_1!.data:0x1a84ec",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_metal_harbor_path_enemy_damage_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_resources_vertex_commands_1!.data:0x1a87b8",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_metal_harbor_path_enemy_damage_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_resources_signed_halfwords_2!.data:0x1a8b5c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_metal_harbor_path_enemy_damage_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_damage_resources_vertex_commands_2!.data:0x1a904c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_metal_harbor_path_enemy_damage_resources_vertex_commands_2"
+    }
+  ]
+}

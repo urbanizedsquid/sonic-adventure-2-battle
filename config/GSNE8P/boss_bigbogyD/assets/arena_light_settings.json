@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_arena_light_settings_lights!.data:0x3e098",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:4",
+      "name": "ASSET_king_boom_boo_arena_light_settings_lights"
+    }
+  ]
+}

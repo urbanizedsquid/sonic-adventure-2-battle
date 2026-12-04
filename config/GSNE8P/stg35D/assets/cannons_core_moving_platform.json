@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_opening_object_sound_cues_se_tbl_values!.rodata:0x440",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:24",
+      "name": "ASSET_cannons_core_eggman_opening_object_sound_cues_se_tbl_values"
+    }
+  ]
+}

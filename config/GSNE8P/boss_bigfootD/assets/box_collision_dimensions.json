@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_box_collision_dimensions_float_two!.rodata:0x53c",
+      "format": "asset:f32",
+      "name": "ASSET_big_foot_box_collision_dimensions_float_two"
+    },
+    {
+      "symbol": "bigFootBoxModifierRadiusMargin!.rodata:0x538",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_538"
+    }
+  ]
+}

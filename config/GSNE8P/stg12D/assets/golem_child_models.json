@@ -1,0 +1,234 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_golem_child_data_8!.data:0xadd28",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_ADD28"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_10!.data:0xadf40",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_R_u32_E_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_ADF40"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_12!.data:0xae5a4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_AE5A4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_14!.data:0xae7f8",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_AE7F8"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_16!.data:0xaea10",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_AEA10"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_18!.data:0xaf294",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_R_u32_E_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_AF294"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_20!.data:0xaf8f8",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_AF8F8"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_22!.data:0xafb4c",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_AFB4C"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_24!.data:0xb00fc",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_B00FC"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_26!.data:0xb0980",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_R_u32_E_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_B0980"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_28!.data:0xb0fe4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_B0FE4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_30!.data:0xb1738",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_B1738"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_32!.data:0xb2358",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_B2358"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_34!.data:0xb25ac",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_B25AC"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_36!.data:0xb27c4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_R_u32_E_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_B27C4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data!.data:0xacbdc",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A14_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_ACBDC"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_4!.data:0xaceb4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_ACEB4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_6!.data:0xadad4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_12_data_ADAD4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_7!.data:0xadbc4",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_ADBC4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_9!.data:0xade0c",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_ADE0C"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_11!.data:0xae1a0",
+      "format": "asset:Fields_R_u32_u16_u16_A39_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AE1A0"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_13!.data:0xae694",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AE694"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_15!.data:0xae8dc",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AE8DC"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_17!.data:0xaed58",
+      "format": "asset:Fields_R_u32_u16_u16_A52_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AED58"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_19!.data:0xaf4f4",
+      "format": "asset:Fields_R_u32_u16_u16_A39_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AF4F4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_21!.data:0xaf9e8",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AF9E8"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_23!.data:0xafda0",
+      "format": "asset:Fields_R_u32_u16_u16_A32_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AFDA0"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_25!.data:0xb0444",
+      "format": "asset:Fields_R_u32_u16_u16_A52_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_B0444"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_27!.data:0xb0be0",
+      "format": "asset:Fields_R_u32_u16_u16_A39_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_B0BE0"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_29!.data:0xb12ec",
+      "format": "asset:Fields_R_u32_u16_u16_A42_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_B12EC"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_31!.data:0xb1cb4",
+      "format": "asset:Fields_R_u32_u16_u16_A67_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_B1CB4"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_33!.data:0xb2448",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_B2448"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_35!.data:0xb2690",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_B2690"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_37!.data:0xb2a24",
+      "format": "asset:Fields_R_u32_u16_u16_A39_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_B2A24"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_2!.data:0xaccdc",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_ACCDC"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_3!.data:0xace50",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A14_A2_s16_E",
+      "name": "ASSET_lbl_12_data_ACE50"
+    },
+    {
+      "symbol": "weapons_bed_golem_child_data_5!.data:0xad430",
+      "format": "asset:Fields_R_u32_u16_u16_A67_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_12_data_AD430"
+    },
+    {
+      "symbol": "golem_child_collision_shapes_01!.data:0xb2e28",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:8",
+      "name": "ASSET_golem_child_collision_shapes_01"
+    },
+    {
+      "symbol": "golem_child_collision_shapes_02!.data:0xb2ffc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_golem_child_collision_shapes_02"
+    },
+    {
+      "symbol": "golem_child_unsigned_word!.data:0xb305c",
+      "format": "asset:u32",
+      "name": "ASSET_golem_child_unsigned_word"
+    },
+    {
+      "symbol": "shared_golem_child_models_enemy2_label!.data:0xacb60",
+      "format": "asset:u8:7",
+      "name": "ASSET_shared_golem_child_models_enemy2_label"
+    },
+    {
+      "symbol": "shared_golem_child_models_enemy6_label!.data:0xacb50",
+      "format": "asset:u8:7",
+      "name": "ASSET_shared_golem_child_models_enemy6_label"
+    },
+    {
+      "symbol": "shared_golem_child_models_enemy7_label!.data:0xacb58",
+      "format": "asset:u8:7",
+      "name": "ASSET_shared_golem_child_models_enemy7_label"
+    },
+    {
+      "symbol": "shared_golem_child_models_enemy_01_label!.data:0xacb68",
+      "format": "asset:u8:9",
+      "name": "ASSET_shared_golem_child_models_enemy_01_label"
+    },
+    {
+      "symbol": "shared_golem_child_models_gun_logo001_label!.data:0xacb74",
+      "format": "asset:u8:12",
+      "name": "ASSET_shared_golem_child_models_gun_logo001_label"
+    },
+    {
+      "symbol": "shared_golem_child_models_gun_num05_label!.data:0xacb80",
+      "format": "asset:u8:10",
+      "name": "ASSET_shared_golem_child_models_gun_num05_label"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "shared_miu_scenery_assets_ginja_materials_1!.data:0xa64",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_miu_scenery_assets_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_ginja_materials_2!.data:0xd70",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_shared_miu_scenery_assets_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_points!.data:0x94",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_shared_miu_scenery_assets_points"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_vectors!.data:0x400",
+      "format": "asset:NJS_VECTOR:73",
+      "name": "ASSET_shared_miu_scenery_assets_vectors"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_texture_coords!.data:0x76c",
+      "format": "asset:NJS_TEX:150",
+      "name": "ASSET_shared_miu_scenery_assets_texture_coords"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_ginja_materials_1_storage!.data:0xa04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_miu_scenery_assets_ginja_materials_1_storage"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_ginja_materials_2_storage!.data:0xa54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_miu_scenery_assets_ginja_materials_2_storage"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_ginja_materials_3!.data:0xa5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_miu_scenery_assets_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_bytes_1!.data:0xa80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_miu_scenery_assets_bytes_1"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_bytes_2!.data:0xae0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_miu_scenery_assets_bytes_2"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_bytes_3!.data:0xb80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_miu_scenery_assets_bytes_3"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_bytes_4!.data:0xc60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_miu_scenery_assets_bytes_4"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_ginja_materials_4!.data:0xd20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_miu_scenery_assets_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_bytes_5!.data:0xd80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_miu_scenery_assets_bytes_5"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_bytes_6!.data:0xda0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_miu_scenery_assets_bytes_6"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_signed_halfwords_1!.data:0xe5c",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_shared_miu_scenery_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_cnk_diffuse_stream50_records!.data:0xfd8",
+      "format": "asset:CnkDiffuseStream50",
+      "name": "ASSET_shared_miu_scenery_assets_cnk_diffuse_stream50_records"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_signed_halfwords_2!.data:0x133c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_shared_miu_scenery_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_cnk_diffuse_stream13_records!.data:0x13fc",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_shared_miu_scenery_assets_cnk_diffuse_stream13_records"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_signed_halfwords_3!.data:0x1504",
+      "format": "asset:Sint16:118",
+      "name": "ASSET_shared_miu_scenery_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_miu_scenery_assets_cnk_diffuse_stream18_records!.data:0x15f0",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_shared_miu_scenery_assets_cnk_diffuse_stream18_records"
+    }
+  ]
+}

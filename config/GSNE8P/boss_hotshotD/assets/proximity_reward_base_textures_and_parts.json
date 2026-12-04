@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_proximity_reward_materials_geometry_materials_1!.data:0x2e7d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hot_shot_proximity_reward_materials_geometry_materials_1"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_materials_geometry_materials_2!.data:0x2e820",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_proximity_reward_materials_geometry_materials_2"
+    }
+  ]
+}

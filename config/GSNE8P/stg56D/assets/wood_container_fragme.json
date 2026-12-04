@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_wood_container_fragment_settings_collision_shapes!.data:0x317a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eternal_engine_2p_wood_container_fragment_settings_collision_shapes"
+    },
+    {
+      "symbol": "eternal_engine_2p_wood_container_fragment_settings_01_vertices!.data:0x30e08",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_eternal_engine_2p_wood_container_fragment_settings_01_vertices"
+    },
+    {
+      "symbol": "eternal_engine_2p_wood_container_fragment_settings_02_vertices!.data:0x311b8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_eternal_engine_2p_wood_container_fragment_settings_02_vertices"
+    },
+    {
+      "symbol": "eternal_engine_2p_wood_container_fragment_settings_03_vertices!.data:0x314fc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_eternal_engine_2p_wood_container_fragment_settings_03_vertices"
+    },
+    {
+      "symbol": "eternal_engine_2p_wood_container_fragment_settings_model_01_polygons!.data:0x30c58",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_eternal_engine_2p_wood_container_fragment_settings_model_01_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_wood_container_fragment_settings_model_02_polygons!.data:0x310b0",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_eternal_engine_2p_wood_container_fragment_settings_model_02_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_wood_container_fragment_settings_model_03_polygons!.data:0x31370",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_eternal_engine_2p_wood_container_fragment_settings_model_03_polygons"
+    }
+  ]
+}

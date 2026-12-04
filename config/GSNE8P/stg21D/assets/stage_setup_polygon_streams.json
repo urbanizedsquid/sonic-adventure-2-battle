@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "TextureNameKdSoGc01!.data:0x6ec08",
+      "format": "asset:u8:11",
+      "name": "ASSET_TextureNameKdSoGc01"
+    },
+    {
+      "symbol": "TextureNameKdSoGc02!.data:0x6ec14",
+      "format": "asset:u8:11",
+      "name": "ASSET_TextureNameKdSoGc02"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_pyramid1_label_2!.data:0x6ea4c",
+      "format": "asset:u8:15",
+      "name": "ASSET_sand_ocean_kd_so_pyramid1_label_2"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_pyramid2_label_2!.data:0x6eb08",
+      "format": "asset:u8:15",
+      "name": "ASSET_sand_ocean_kd_so_pyramid2_label_2"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_materials!.data:0x6f58c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_vertex_list_1!.data:0x6eaa4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_vertex_list_1"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_vertex_list_2!.data:0x6eb74",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_vertex_list_2"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_chunk_model_1_polygons!.data:0x6ea70",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_chunk_model_2_polygons!.data:0x6eb2c",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_chunk_model_3_polygons!.data:0x6ec58",
+      "format": "asset:Sint16:458",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_chunk_model_3_vertices!.data:0x6efec",
+      "format": "asset:CnkDiffuseStream65",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_chunk_model_4_polygons!.data:0x6f440",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_hosi_models_chunk_model_4_vertices!.data:0x6f474",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_kd_so_hosi_models_chunk_model_4_vertices"
+    }
+  ]
+}

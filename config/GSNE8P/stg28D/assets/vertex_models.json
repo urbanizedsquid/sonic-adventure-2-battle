@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_vertex_models_chunk_model_3_polygon_list!.data:0x96db0",
+      "format": "asset:Sint16:41",
+      "name": "ASSET_pyramid_cave_vertex_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_models_vertex_list_3!.data:0x96e04",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_pyramid_cave_vertex_models_vertex_list_3"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_models_chunk_model_1_polygon_list!.data:0x95784",
+      "format": "asset:Sint16:1065",
+      "name": "ASSET_pyramid_cave_vertex_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_models_chunk_model_2_polygon_list!.data:0x9688c",
+      "format": "asset:Sint16:319",
+      "name": "ASSET_pyramid_cave_vertex_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_models_vertex_list_1!.data:0x95fd8",
+      "format": "asset:CnkDiffuseStream134",
+      "name": "ASSET_pyramid_cave_vertex_models_vertex_list_1"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_models_vertex_list_2!.data:0x96b0c",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_pyramid_cave_vertex_models_vertex_list_2"
+    }
+  ]
+}

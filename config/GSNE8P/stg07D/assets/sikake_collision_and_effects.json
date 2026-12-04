@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x5d13c",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCRadiusBase"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x5d140",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCRadiusFactor"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x5d144",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCWidth"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x5d134",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x5d138",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "F066FragmentBaseScale!.data:0x5d0dc",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentBaseScale"
+    },
+    {
+      "symbol": "F066FragmentRandomScale!.data:0x5d0e0",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentRandomScale"
+    },
+    {
+      "symbol": "F066FragmentSpeed!.data:0x5d0e4",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentSpeed"
+    },
+    {
+      "symbol": "F066HorizontalCollision!.data:0x5cfec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_F066HorizontalCollision"
+    },
+    {
+      "symbol": "F066ShakeFirst!.data:0x5ceb4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeFirst"
+    },
+    {
+      "symbol": "F066ShakeSecond!.data:0x5cecc",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeSecond"
+    },
+    {
+      "symbol": "F066ShakeZ!.data:0x5cee4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeZ"
+    },
+    {
+      "symbol": "F066VerticalCollision!.data:0x5cefc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_F066VerticalCollision"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_collision_and_effects_signed_halfwords!.data:0x5ca80",
+      "format": "asset:Sint16:223",
+      "name": "ASSET_aquatic_mine_sikake_collision_and_effects_signed_halfwords"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_collision_and_effects_vertex_commands!.data:0x5cc40",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_sikake_collision_and_effects_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_1_model_polygons!.data:0xf2038",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_1_model_vertices!.data:0xf2224",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_2_model_polygons!.data:0xf24d8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_2_model_vertices!.data:0xf2624",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_3_model_polygons!.data:0xf28c0",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_3_model_vertices!.data:0xf2a04",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_4_model_polygons!.data:0xf2c70",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_4_model_vertices!.data:0xf2e30",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_5_model_polygons!.data:0xf30cc",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_5_model_vertices!.data:0xf3264",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_6_model_polygons!.data:0xf34d0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_chunk_object_6_model_vertices!.data:0xf35c0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_signed_halfwords!.data:0xf376c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_signed_halfwords"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_vertex_commands!.data:0xf38dc",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_vertex_commands"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_float_keys_1!.data:0xf3bd8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_float_keys_1"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_float_keys_2!.data:0xf3c28",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_float_keys_2"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_float_keys_3!.data:0xf3c78",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_float_keys_3"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_float_keys_4!.data:0xf3cc8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_float_keys_4"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_angle_keys!.data:0xf3d18",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_angle_keys"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_float_keys_5!.data:0xf3de4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_float_keys_5"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_float_keys_6!.data:0xf3e04",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_float_keys_6"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_two_float_keys_7!.data:0xf3e24",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_two_float_keys_7"
+    }
+  ]
+}

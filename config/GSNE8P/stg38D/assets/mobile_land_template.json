@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_scene_materials_02!.data:0x9790c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_knuckles_scene_materials_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_normals_02!.data:0x979e8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_knuckles_scene_normals_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_positions_02!.data:0x97988",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cannons_core_knuckles_scene_positions_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_mesh_sets_02_polygon_indices!.data:0x97920",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_knuckles_scene_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_uvs_05!.data:0x97940",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_cannons_core_knuckles_scene_uvs_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_materials_01!.data:0x973e4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_cannons_core_knuckles_scene_materials_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_normals_01!.data:0x97774",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_cannons_core_knuckles_scene_normals_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_positions_01!.data:0x9763c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_cannons_core_knuckles_scene_positions_01"
+    },
+    {
+      "symbol": "cannonscoreknuckles_mobile_land_model_halfwords!.data:0x97434",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_38_data_97434"
+    },
+    {
+      "symbol": "cannonscoreknuckles_mobile_land_model_halfwords_2!.data:0x974a8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_38_data_974A8"
+    },
+    {
+      "symbol": "cannonscoreknuckles_mobile_land_model_halfwords_3!.data:0x974b4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_38_data_974B4"
+    },
+    {
+      "symbol": "cannonscoreknuckles_mobile_land_model_halfwords_4!.data:0x974d0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_38_data_974D0"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_uvs_01!.data:0x974dc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_cannons_core_knuckles_scene_uvs_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_uvs_02!.data:0x97594",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_cannons_core_knuckles_scene_uvs_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_uvs_03!.data:0x975a4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_cannons_core_knuckles_scene_uvs_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_uvs_04!.data:0x975cc",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_cannons_core_knuckles_scene_uvs_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_scene_vertices!.data:0x97120",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_cannons_core_knuckles_scene_vertices"
+    }
+  ]
+}

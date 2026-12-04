@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_2!.data:0xd6780",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_2"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_4!.data:0xd6e34",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_4"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_1!.data:0xd6730",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_1"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_3!.data:0xd6de4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_materials_3"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_1_1_display_list!.data:0xd67a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_1_2_display_list!.data:0xd6840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_2_1_display_list!.data:0xd6e40",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_2_2_display_list!.data:0xd6f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_points_1!.data:0xd64d8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_points_1"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_points_2!.data:0xd68c4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_points_2"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_signed_halfwords!.data:0xd61d0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_signed_halfwords"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_textures_1!.data:0xd6628",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_textures_1"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_textures_2!.data:0xd6c3c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_textures_2"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_vectors_1!.data:0xd6580",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_vectors_1"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_vectors_2!.data:0xd6a80",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_vectors_2"
+    },
+    {
+      "symbol": "crazy_gadget_ginja_ring_and_sikake_models_vertex_list!.data:0xd6248",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_crazy_gadget_ginja_ring_and_sikake_models_vertex_list"
+    }
+  ]
+}

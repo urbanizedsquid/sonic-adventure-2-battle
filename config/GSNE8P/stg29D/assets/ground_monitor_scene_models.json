@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_2_ground_monitor_scene_models_signed_halfwords_1!.data:0x34df8",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_eggman_tails_2_ground_monitor_scene_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_scene_models_vertex_list_1!.data:0x34e30",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_eggman_tails_2_ground_monitor_scene_models_vertex_list_1"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_scene_models_signed_halfwords_2!.data:0x34ee4",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_eggman_tails_2_ground_monitor_scene_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_scene_models_vertex_list_2!.data:0x351a4",
+      "format": "asset:CnkNormalStream27",
+      "name": "ASSET_eggman_tails_2_ground_monitor_scene_models_vertex_list_2"
+    }
+  ]
+}

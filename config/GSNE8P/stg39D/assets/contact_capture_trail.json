@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_stage_sound_bank_se_tbl_values!.rodata:0x3c0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:17",
+      "name": "ASSET_mission_2p_stage_sound_bank_se_tbl_values"
+    }
+  ]
+}

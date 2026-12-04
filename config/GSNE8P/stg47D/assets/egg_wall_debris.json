@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_egg_wall_debris_collision_shapes!.data:0x89ae4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_short_pyramid_2p_egg_wall_debris_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_race_wall_debris_speed!.data:0x89b2c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_89B2C"
+    },
+    {
+      "symbol": "pyramid_race_wall_debris_spread!.data:0x89b30",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_89B30"
+    },
+    {
+      "symbol": "pyramid_race_wall_debris_rise!.data:0x89b34",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_89B34"
+    },
+    {
+      "symbol": "pyramid_race_wall_hit_sound!.data:0x89b14",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_47_data_89B14"
+    },
+    {
+      "symbol": "pyramid_race_wall_break_sound!.data:0x89b18",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_47_data_89B18"
+    }
+  ]
+}

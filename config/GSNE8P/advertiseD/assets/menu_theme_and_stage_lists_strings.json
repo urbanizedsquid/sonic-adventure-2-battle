@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "emblemResultLabelDefaults!.data:0x97da4",
+      "format": "asset:Fields_R_A8_f32_s32_s32_A2_A8_A32_A2_s32_E",
+      "name": "ASSET_emblemResultLabelDefaults"
+    }
+  ]
+}

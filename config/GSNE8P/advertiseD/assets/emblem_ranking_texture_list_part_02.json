@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "DialupIcon0TextureName!.data:0x99918",
+      "format": "asset:u8:29",
+      "name": "ASSET_DialupIcon0TextureName"
+    },
+    {
+      "symbol": "DlEventBatuTextureName!.data:0x99938",
+      "format": "asset:u8:29",
+      "name": "ASSET_DlEventBatuTextureName"
+    },
+    {
+      "symbol": "EmbCharawindowAllTextureName!.data:0x999f8",
+      "format": "asset:u8:29",
+      "name": "ASSET_EmbCharawindowAllTextureName"
+    },
+    {
+      "symbol": "Emblem256TextureName!.data:0x99958",
+      "format": "asset:u8:29",
+      "name": "ASSET_Emblem256TextureName"
+    },
+    {
+      "symbol": "EmblemMoji0TextureName!.data:0x99978",
+      "format": "asset:u8:29",
+      "name": "ASSET_EmblemMoji0TextureName"
+    },
+    {
+      "symbol": "EmblemSheetTextureName!.data:0x99998",
+      "format": "asset:u8:29",
+      "name": "ASSET_EmblemSheetTextureName"
+    },
+    {
+      "symbol": "EmblemStagenameAddTextureName!.data:0x999b8",
+      "format": "asset:u8:29",
+      "name": "ASSET_EmblemStagenameAddTextureName"
+    },
+    {
+      "symbol": "EmblemTitleTextureName!.data:0x999d8",
+      "format": "asset:u8:29",
+      "name": "ASSET_EmblemTitleTextureName"
+    },
+    {
+      "symbol": "WRankingBg0TextureName!.data:0x99c18",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg0TextureName"
+    },
+    {
+      "symbol": "WRankingBg1TextureName!.data:0x99c38",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg1TextureName"
+    },
+    {
+      "symbol": "WRankingBg2TextureName!.data:0x99c58",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg2TextureName"
+    },
+    {
+      "symbol": "WRankingBg3TextureName!.data:0x99c78",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg3TextureName"
+    },
+    {
+      "symbol": "WRankingBg4TextureName!.data:0x99c98",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg4TextureName"
+    },
+    {
+      "symbol": "WRankingBg5TextureName!.data:0x99cb8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg5TextureName"
+    },
+    {
+      "symbol": "WRankingBg6TextureName!.data:0x99cd8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg6TextureName"
+    },
+    {
+      "symbol": "WRankingBg7TextureName!.data:0x99cf8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WRankingBg7TextureName"
+    },
+    {
+      "symbol": "WrFlagTextureName!.data:0x99a98",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrFlagTextureName"
+    },
+    {
+      "symbol": "WrMoji0TextureName!.data:0x99ab8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrMoji0TextureName"
+    },
+    {
+      "symbol": "WrRankbtnAddTextureName!.data:0x99ad8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankbtnAddTextureName"
+    },
+    {
+      "symbol": "WrRankbtnETextureName!.data:0x99af8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankbtnETextureName"
+    },
+    {
+      "symbol": "WrRankbtnJTextureName!.data:0x99b18",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankbtnJTextureName"
+    },
+    {
+      "symbol": "WrRankmodeE2TextureName!.data:0x99b58",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankmodeE2TextureName"
+    },
+    {
+      "symbol": "WrRankmodeETextureName!.data:0x99b38",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankmodeETextureName"
+    },
+    {
+      "symbol": "WrRankmodeJ2TextureName!.data:0x99b98",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankmodeJ2TextureName"
+    },
+    {
+      "symbol": "WrRankmodeJTextureName!.data:0x99b78",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankmodeJTextureName"
+    },
+    {
+      "symbol": "WrRankplateBig512TextureName!.data:0x99bb8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrRankplateBig512TextureName"
+    },
+    {
+      "symbol": "WrSuuji0TextureName!.data:0x99bd8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrSuuji0TextureName"
+    },
+    {
+      "symbol": "WrWindowsTextureName!.data:0x99bf8",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrWindowsTextureName"
+    },
+    {
+      "symbol": "WrankJyuniWindowTextureName!.data:0x99a38",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrankJyuniWindowTextureName"
+    },
+    {
+      "symbol": "WrankPenmaruTextureName!.data:0x99a58",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrankPenmaruTextureName"
+    },
+    {
+      "symbol": "WrankTitleTextureName!.data:0x99a78",
+      "format": "asset:u8:29",
+      "name": "ASSET_WrankTitleTextureName"
+    }
+  ]
+}

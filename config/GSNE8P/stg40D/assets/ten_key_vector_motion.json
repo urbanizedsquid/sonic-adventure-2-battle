@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_chunk_model_motion_model_polygons!.data:0xdd8ac",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_final_chase_chunk_model_motion_model_polygons"
+    },
+    {
+      "symbol": "final_chase_chunk_model_motion_vertices!.data:0xdd914",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_final_chase_chunk_model_motion_vertices"
+    }
+  ]
+}

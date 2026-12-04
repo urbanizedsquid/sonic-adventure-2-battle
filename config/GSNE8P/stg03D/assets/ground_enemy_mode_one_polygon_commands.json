@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_ground_enemy_mode_1_assets_chunk_models_1_polygon_list!.data:0x141008",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_ground_enemy_mode_one_polygon_commands_signed_halfwords"
+    }
+  ]
+}

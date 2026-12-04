@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0x9f548",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x9f4fc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x9f524",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x9f528",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x9f52c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x9f530",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0x9f500",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x9f50c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x9f518",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets_display_list!.data:0x9e200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets_display_list!.data:0x9e400",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_04_materials!.data:0x9ed4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_04_materials"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_model_02_face_indices!.data:0x9ed60",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_lbl_41_data_9ED60"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_vector_keys_06!.data:0x9f480",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_06"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_vector_keys_07!.data:0x9f4a0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_07"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list!.data:0x9ea80",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_01!.data:0x9eb80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_02!.data:0x9ebe0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_04_normals!.data:0x9ee98",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_04_normals"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_04_positions!.data:0x9edcc",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_04_positions"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_angle_keys_01!.data:0x9f024",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_angle_keys_02!.data:0x9f0d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_angle_keys_03!.data:0x9f1b4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_angle_keys_04!.data:0x9f294",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_angle_keys_05!.data:0x9f374",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_angle_keys_05"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_vector_keys_01!.data:0x9efc4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_vector_keys_02!.data:0x9f064",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_vector_keys_03!.data:0x9f144",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_vector_keys_04!.data:0x9f224",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_launcher_geometry_and_motions_vector_keys_05!.data:0x9f304",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_wild_canyon_2p_launcher_geometry_and_motions_vector_keys_05"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_chain_enemy_linked_model_model_polygons!.data:0xded6c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_final_chase_chain_enemy_linked_model_model_polygons"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_linked_model_vertices!.data:0xdefd4",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_final_chase_chain_enemy_linked_model_vertices"
+    },
+    {
+      "symbol": "final_chase_scene_07_model_polygons!.data:0xddc38",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_final_chase_scene_07_model_polygons"
+    },
+    {
+      "symbol": "final_chase_scene_07_vertices!.data:0xddfa8",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_final_chase_scene_07_vertices"
+    },
+    {
+      "symbol": "final_chase_scene_08_model_polygons!.data:0xde40c",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_final_chase_scene_08_model_polygons"
+    },
+    {
+      "symbol": "final_chase_scene_08_vertices!.data:0xde7e8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_final_chase_scene_08_vertices"
+    }
+  ]
+}

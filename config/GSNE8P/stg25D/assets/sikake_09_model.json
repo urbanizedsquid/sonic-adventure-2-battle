@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_sikake_09_model_chunk_model_polygon_list!.data:0xda16c",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_sikake_09_model_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_sikake_09_model_vertex_list!.data:0xda2bc",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_death_chamber_sikake_09_model_vertex_list"
+    }
+  ]
+}

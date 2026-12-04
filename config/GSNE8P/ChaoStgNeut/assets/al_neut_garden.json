@@ -1,0 +1,1579 @@
+{
+  "members": [
+    {
+      "symbol": "AL_NeutGardenMasterTaskName!.data:0x54",
+      "format": "asset:u8:20",
+      "name": "ASSET_AL_NeutGardenMasterTaskName"
+    },
+    {
+      "symbol": "ChaoStgNeutEpilogMessage!.data:0x68",
+      "format": "asset:u8:20",
+      "name": "ASSET_ChaoStgNeutEpilogMessage"
+    },
+    {
+      "symbol": "ChaoStgNeutPrologMessage!.data:0x40",
+      "format": "asset:u8:20",
+      "name": "ASSET_ChaoStgNeutPrologMessage"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenCharacters_01!.data:0x11c",
+      "format": "asset:u8:25",
+      "name": "ASSET_ChaostgneutAlNeutGardenCharacters_01"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenCharacters_05!.data:0x180",
+      "format": "asset:u8:24",
+      "name": "ASSET_ChaostgneutAlNeutGardenCharacters_05"
+    },
+    {
+      "symbol": "al_neut_garden_resource_data!.data:0x0",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_al_neut_garden_resource_data"
+    },
+    {
+      "symbol": "chao_stg_neut_chao_g_bgm_n_adx_name!.data:0x16c",
+      "format": "asset:u8:17",
+      "name": "ASSET_chao_stg_neut_chao_g_bgm_n_adx_name"
+    },
+    {
+      "symbol": "chao_stg_neut_set_chao_neut_bin_name!.data:0x138",
+      "format": "asset:u8:18",
+      "name": "ASSET_chao_stg_neut_set_chao_neut_bin_name"
+    },
+    {
+      "symbol": "chao_stg_neut_stg13_light_bin_name!.data:0x15c",
+      "format": "asset:u8:16",
+      "name": "ASSET_chao_stg_neut_stg13_light_bin_name"
+    },
+    {
+      "symbol": "texarchive_al_neut_obj_tex!.data:0x14c",
+      "format": "asset:u8:16",
+      "name": "ASSET_texarchive_al_neut_obj_tex"
+    },
+    {
+      "symbol": "texname_al_neut_gneut00!.data:0x1900",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut00"
+    },
+    {
+      "symbol": "texname_al_neut_gneut01!.data:0x1908",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut01"
+    },
+    {
+      "symbol": "texname_al_neut_gneut03!.data:0x1910",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut03"
+    },
+    {
+      "symbol": "texname_al_neut_gneut04!.data:0x1918",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut04"
+    },
+    {
+      "symbol": "texname_al_neut_gneut05!.data:0x1920",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut05"
+    },
+    {
+      "symbol": "texname_al_neut_gneut06!.data:0x1928",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut06"
+    },
+    {
+      "symbol": "texname_al_neut_gneut07!.data:0x1968",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut07"
+    },
+    {
+      "symbol": "texname_al_neut_gneut08!.data:0x1930",
+      "format": "asset:u8:8",
+      "name": "ASSET_texname_al_neut_gneut08"
+    },
+    {
+      "symbol": "texname_al_neut_gneut_sky00!.data:0x1938",
+      "format": "asset:u8:12",
+      "name": "ASSET_texname_al_neut_gneut_sky00"
+    },
+    {
+      "symbol": "texname_al_neut_gneut_sky01!.data:0x1944",
+      "format": "asset:u8:12",
+      "name": "ASSET_texname_al_neut_gneut_sky01"
+    },
+    {
+      "symbol": "texname_al_neut_water_a00!.data:0x1950",
+      "format": "asset:u8:10",
+      "name": "ASSET_texname_al_neut_water_a00"
+    },
+    {
+      "symbol": "texname_al_neut_water_b00!.data:0x195c",
+      "format": "asset:u8:10",
+      "name": "ASSET_texname_al_neut_water_b00"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_01!.data:0x1a1c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_01"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_02!.data:0x1b4c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_02"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_03!.data:0x1d28",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_03"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_05!.data:0x2804",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_05"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_08!.data:0x34c0",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_08"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_09!.data:0x3670",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_09"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_10!.data:0x3aa0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_10"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_11!.data:0x3c54",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_11"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_12!.data:0x3d70",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_12"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_14!.data:0xeca0",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_14"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_15!.data:0xedd4",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_15"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_023!.data:0x53f8",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_colors0_al_garden_neut_land_023"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_025!.data:0x1a08",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_025"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_026!.data:0x1b38",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_026"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_027!.data:0x1d14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_027"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_029!.data:0x27f0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_029"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_032!.data:0x34ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_032"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_033!.data:0x365c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_033"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_034!.data:0x3a8c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_034"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_035!.data:0x3c40",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_035"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_036!.data:0x3d5c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_036"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_038!.data:0xec8c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_038"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_039!.data:0xedc0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_039"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_000_mesh0!.data:0xeb60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_000_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_000_mesh1!.data:0xeb80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_000_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_000_mesh2!.data:0xeba0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_000_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_001_mesh0!.data:0xe7a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_001_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_001_mesh1!.data:0xe7e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_001_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_001_mesh2!.data:0xe820",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_001_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_003_mesh0!.data:0xdb80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_003_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_003_mesh1!.data:0xdbc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_003_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_006_mesh0!.data:0xc3a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_006_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_006_mesh1!.data:0xc3e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_006_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_006_mesh2!.data:0xc420",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_006_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_006_mesh3!.data:0xc440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_006_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_009_mesh0!.data:0xaae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_009_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_009_mesh1!.data:0xab00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_009_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_009_mesh2!.data:0xab20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_009_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_011_mesh0!.data:0xa1e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_011_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_015_mesh0!.data:0x8620",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_015_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_015_mesh1!.data:0x86c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_015_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_020_mesh0!.data:0x5f40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_020_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_020_mesh1!.data:0x5fa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_020_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_021_mesh0!.data:0x5be0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_021_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_021_mesh1!.data:0x5c20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_021_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_022_mesh0!.data:0x5860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_022_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_022_mesh1!.data:0x5880",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_022_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_023_mesh0!.data:0x5500",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_023_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_023_mesh1!.data:0x5520",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_023_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_000_mesh0!.data:0xeaec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_000_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_000_mesh1!.data:0xeb3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_000_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_001_mesh0!.data:0xe73c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_001_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_001_mesh1!.data:0xe78c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_001_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_002_mesh0!.data:0xe1a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_002_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_002_mesh2!.data:0xe1f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_002_mesh2"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_002_mesh3!.data:0xe1fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_002_mesh3"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_002_mesh4!.data:0xe204",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_002_mesh4"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_003_mesh0!.data:0xdb24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_003_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_005_mesh0!.data:0xcbfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_005_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_005_mesh1!.data:0xcc4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_005_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_005_mesh3!.data:0xcc54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_005_mesh3"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_005_mesh4!.data:0xcc5c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_005_mesh4"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_006_mesh0!.data:0xc32c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_006_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_006_mesh1!.data:0xc37c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_006_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_006_mesh2!.data:0xc384",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_006_mesh2"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_009_mesh0!.data:0xaa5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_009_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_009_mesh1!.data:0xaaac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_009_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_010_mesh0!.data:0xa674",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_010_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_012_mesh0!.data:0x9b00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_012_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_012_mesh1!.data:0x9b50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_012_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_012_mesh2!.data:0x9b58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_012_mesh2"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_012_mesh3!.data:0x9b60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_012_mesh3"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_013_mesh0!.data:0x90a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_013_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_013_mesh1!.data:0x90f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_013_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_014_mesh0!.data:0x8acc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_014_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_014_mesh1!.data:0x8b1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_014_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_015_mesh0!.data:0x85c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_015_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_016_mesh0!.data:0x7e94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_016_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_016_mesh1!.data:0x7ee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_016_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_016_mesh2!.data:0x7eec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_016_mesh2"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_016_mesh3!.data:0x7ef4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_016_mesh3"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_016_mesh4!.data:0x7efc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_016_mesh4"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_017_mesh0!.data:0x72d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_017_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_017_mesh1!.data:0x7324",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_017_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_017_mesh3!.data:0x732c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_017_mesh3"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_017_mesh4!.data:0x7334",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_017_mesh4"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_017_mesh5!.data:0x733c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_017_mesh5"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_020_mesh0!.data:0x5ec8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_020_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_021_mesh0!.data:0x5b64",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_021_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_022_mesh0!.data:0x57f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_022_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_023_mesh0!.data:0x548c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_023_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_024_mesh0!.data:0x4e7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_024_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_024_mesh1!.data:0x4ecc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_024_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_024_mesh2!.data:0x4edc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_024_mesh2"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_024_mesh4!.data:0x4ee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_024_mesh4"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_024_mesh5!.data:0x4eec",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_024_mesh5"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_024_mesh6!.data:0x4efc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_024_mesh6"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_023!.data:0x538c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_positions_al_garden_neut_land_023"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_019_mesh0!.data:0x63a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_019_mesh0"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_019_mesh1!.data:0x63e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_019_mesh1"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_019_mesh2!.data:0x6420",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_019_mesh2"
+    },
+    {
+      "symbol": "transparent_materials_al_garden_neut_land_018_mesh0!.data:0x6a00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_transparent_materials_al_garden_neut_land_018_mesh0"
+    },
+    {
+      "symbol": "transparent_materials_al_garden_neut_land_018_mesh2!.data:0x6a50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_transparent_materials_al_garden_neut_land_018_mesh2"
+    },
+    {
+      "symbol": "transparent_materials_al_garden_neut_land_019_mesh0!.data:0x6324",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_transparent_materials_al_garden_neut_land_019_mesh0"
+    },
+    {
+      "symbol": "transparent_materials_al_garden_neut_land_019_mesh1!.data:0x6374",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_transparent_materials_al_garden_neut_land_019_mesh1"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_023!.data:0x541c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_uv0_al_garden_neut_land_023"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_025!.data:0x1a54",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_vertices_al_garden_neut_land_025"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_027!.data:0x1d68",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_vertices_al_garden_neut_land_027"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_032!.data:0x3518",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_vertices_al_garden_neut_land_032"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_034!.data:0x3b08",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_vertices_al_garden_neut_land_034"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_035!.data:0x3c90",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_vertices_al_garden_neut_land_035"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_036!.data:0x3db0",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_vertices_al_garden_neut_land_036"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_038!.data:0xecdc",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_vertices_al_garden_neut_land_038"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_04!.data:0x1e6c",
+      "format": "asset:Sint16:348",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_04"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_06!.data:0x29d4",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_06"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_07!.data:0x2f00",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_07"
+    },
+    {
+      "symbol": "ChaostgneutAlNeutGardenSignedShortValues_13!.data:0x3e9c",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_ChaostgneutAlNeutGardenSignedShortValues_13"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_polygons_01!.data:0x198",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_chaostgneut_al_neut_garden_polygons_01"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_polygons_02!.data:0x4a4",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_chaostgneut_al_neut_garden_polygons_02"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_polygons_03!.data:0xa48",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_chaostgneut_al_neut_garden_polygons_03"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_polygons_04!.data:0xf30",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_chaostgneut_al_neut_garden_polygons_04"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_polygons_05!.data:0x1418",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_chaostgneut_al_neut_garden_polygons_05"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_vertices_01!.data:0x2b8",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_chaostgneut_al_neut_garden_vertices_01"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_vertices_02!.data:0x6ec",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_chaostgneut_al_neut_garden_vertices_02"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_vertices_03!.data:0xc74",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_chaostgneut_al_neut_garden_vertices_03"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_vertices_04!.data:0x115c",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_chaostgneut_al_neut_garden_vertices_04"
+    },
+    {
+      "symbol": "chaostgneut_al_neut_garden_vertices_05!.data:0x1644",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_chaostgneut_al_neut_garden_vertices_05"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_000!.data:0xe9e4",
+      "format": "asset:Uint32:18",
+      "name": "ASSET_colors0_al_garden_neut_land_000"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_001!.data:0xe5dc",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_colors0_al_garden_neut_land_001"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_002!.data:0xdef4",
+      "format": "asset:Uint32:50",
+      "name": "ASSET_colors0_al_garden_neut_land_002"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_003!.data:0xd9d8",
+      "format": "asset:Uint32:33",
+      "name": "ASSET_colors0_al_garden_neut_land_003"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_004!.data:0xd2ac",
+      "format": "asset:Uint32:68",
+      "name": "ASSET_colors0_al_garden_neut_land_004"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_005!.data:0xc894",
+      "format": "asset:Uint32:74",
+      "name": "ASSET_colors0_al_garden_neut_land_005"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_006!.data:0xc198",
+      "format": "asset:Uint32:33",
+      "name": "ASSET_colors0_al_garden_neut_land_006"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_007!.data:0xb64c",
+      "format": "asset:Uint32:96",
+      "name": "ASSET_colors0_al_garden_neut_land_007"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_008!.data:0xadd4",
+      "format": "asset:Uint32:38",
+      "name": "ASSET_colors0_al_garden_neut_land_008"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_009!.data:0xa954",
+      "format": "asset:Uint32:18",
+      "name": "ASSET_colors0_al_garden_neut_land_009"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_010!.data:0xa4a4",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_colors0_al_garden_neut_land_010"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_011!.data:0xa010",
+      "format": "asset:Uint32:27",
+      "name": "ASSET_colors0_al_garden_neut_land_011"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_012!.data:0x96c8",
+      "format": "asset:Uint32:85",
+      "name": "ASSET_colors0_al_garden_neut_land_012"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_013!.data:0x8ec4",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_colors0_al_garden_neut_land_013"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_014!.data:0x8914",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_colors0_al_garden_neut_land_014"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_015!.data:0x8450",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_colors0_al_garden_neut_land_015"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_016!.data:0x7a44",
+      "format": "asset:Uint32:82",
+      "name": "ASSET_colors0_al_garden_neut_land_016"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_017!.data:0x6f94",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_colors0_al_garden_neut_land_017"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_018!.data:0x6794",
+      "format": "asset:Uint32:54",
+      "name": "ASSET_colors0_al_garden_neut_land_018"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_019!.data:0x61b8",
+      "format": "asset:Uint32:29",
+      "name": "ASSET_colors0_al_garden_neut_land_019"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_020!.data:0x5dcc",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_colors0_al_garden_neut_land_020"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_021!.data:0x5a64",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_colors0_al_garden_neut_land_021"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_022!.data:0x56dc",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_colors0_al_garden_neut_land_022"
+    },
+    {
+      "symbol": "colors0_al_garden_neut_land_024!.data:0x49b8",
+      "format": "asset:Uint32:96",
+      "name": "ASSET_colors0_al_garden_neut_land_024"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_028!.data:0x1e58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_028"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_030!.data:0x29c0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_030"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_031!.data:0x2eec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_031"
+    },
+    {
+      "symbol": "materials_al_garden_neut_land_037!.data:0x3e88",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_materials_al_garden_neut_land_037"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_002_mesh0!.data:0xe220",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_002_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_002_mesh1!.data:0xe2a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_002_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_002_mesh2!.data:0xe2c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_002_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_002_mesh3!.data:0xe300",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_002_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_002_mesh4!.data:0xe360",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_002_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_002_mesh5!.data:0xe3e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_002_mesh5"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_004_mesh0!.data:0xd5e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_004_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_004_mesh1!.data:0xd600",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_004_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_004_mesh2!.data:0xd660",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_004_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_004_mesh3!.data:0xd680",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_004_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_004_mesh4!.data:0xd6e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_004_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_004_mesh5!.data:0xd720",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_004_mesh5"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_004_mesh6!.data:0xd740",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_004_mesh6"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_005_mesh0!.data:0xcc80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_005_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_005_mesh1!.data:0xccc0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_005_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_005_mesh2!.data:0xce00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_005_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_005_mesh3!.data:0xce40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_005_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_005_mesh4!.data:0xce80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_005_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_005_mesh5!.data:0xcea0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_005_mesh5"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh0!.data:0xbba0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh1!.data:0xbc20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh2!.data:0xbc60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh3!.data:0xbd60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh4!.data:0xbdc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh5!.data:0xbde0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh5"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh6!.data:0xbe40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh6"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh7!.data:0xbe80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh7"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_007_mesh8!.data:0xbec0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_007_mesh8"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_010_mesh0!.data:0xa6e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_010_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_010_mesh1!.data:0xa7a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_010_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_012_mesh0!.data:0x9b80",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_012_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_012_mesh1!.data:0x9d20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_012_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_012_mesh2!.data:0x9d40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_012_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_012_mesh3!.data:0x9da0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_012_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_012_mesh4!.data:0x9de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_012_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_013_mesh0!.data:0x9120",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_013_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_013_mesh1!.data:0x91a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_013_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_013_mesh2!.data:0x9200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_013_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_014_mesh0!.data:0x8b40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_014_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_014_mesh1!.data:0x8ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_014_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_014_mesh2!.data:0x8be0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_014_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_016_mesh0!.data:0x7f20",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_016_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_016_mesh1!.data:0x8100",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_016_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_016_mesh2!.data:0x8160",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_016_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_016_mesh3!.data:0x8180",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_016_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_016_mesh4!.data:0x81e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_016_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_016_mesh5!.data:0x8200",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_016_mesh5"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_017_mesh0!.data:0x7360",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_017_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_017_mesh1!.data:0x73c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_017_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_017_mesh2!.data:0x7440",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_017_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_017_mesh3!.data:0x7460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_017_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_017_mesh4!.data:0x74a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_017_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_017_mesh5!.data:0x7500",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_017_mesh5"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_017_mesh6!.data:0x7580",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_017_mesh6"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh0!.data:0x4f20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh0"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh1!.data:0x4fa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh1"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh2!.data:0x4fe0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh2"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh3!.data:0x50e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh3"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh4!.data:0x5140",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh4"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh5!.data:0x5160",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh5"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh6!.data:0x51c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh6"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh7!.data:0x5200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh7"
+    },
+    {
+      "symbol": "opaque_display_list_al_garden_neut_land_024_mesh8!.data:0x5240",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_opaque_display_list_al_garden_neut_land_024_mesh8"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_004_mesh0!.data:0xd550",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_004_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_004_mesh1!.data:0xd5a0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_004_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_004_mesh2!.data:0xd5b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_004_mesh2"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_004_mesh3!.data:0xd5b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_004_mesh3"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_004_mesh4!.data:0xd5c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_004_mesh4"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_004_mesh5!.data:0xd5c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_004_mesh5"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_004_mesh6!.data:0xd5d0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_004_mesh6"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_007_mesh0!.data:0xbb10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_007_mesh0"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_007_mesh1!.data:0xbb60",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_007_mesh1"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_007_mesh2!.data:0xbb70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_007_mesh2"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_007_mesh4!.data:0xbb78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_007_mesh4"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_007_mesh5!.data:0xbb80",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_007_mesh5"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_007_mesh6!.data:0xbb90",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_007_mesh6"
+    },
+    {
+      "symbol": "opaque_materials_al_garden_neut_land_007_mesh8!.data:0xbb98",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_opaque_materials_al_garden_neut_land_007_mesh8"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_000!.data:0xe90c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_positions_al_garden_neut_land_000"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_001!.data:0xe4bc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_positions_al_garden_neut_land_001"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_002!.data:0xdc9c",
+      "format": "asset:NJS_POINT3:50",
+      "name": "ASSET_positions_al_garden_neut_land_002"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_003!.data:0xd84c",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_positions_al_garden_neut_land_003"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_004!.data:0xcf7c",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_positions_al_garden_neut_land_004"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_005!.data:0xc51c",
+      "format": "asset:NJS_POINT3:74",
+      "name": "ASSET_positions_al_garden_neut_land_005"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_006!.data:0xc00c",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_positions_al_garden_neut_land_006"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_007!.data:0xb1cc",
+      "format": "asset:NJS_POINT3:96",
+      "name": "ASSET_positions_al_garden_neut_land_007"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_008!.data:0xac0c",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_positions_al_garden_neut_land_008"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_009!.data:0xa87c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_positions_al_garden_neut_land_009"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_010!.data:0xa30c",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_positions_al_garden_neut_land_010"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_011!.data:0x9ecc",
+      "format": "asset:NJS_POINT3:27",
+      "name": "ASSET_positions_al_garden_neut_land_011"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_012!.data:0x92cc",
+      "format": "asset:NJS_POINT3:85",
+      "name": "ASSET_positions_al_garden_neut_land_012"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_013!.data:0x8ccc",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_positions_al_garden_neut_land_013"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_014!.data:0x877c",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_positions_al_garden_neut_land_014"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_015!.data:0x82dc",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_positions_al_garden_neut_land_015"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_016!.data:0x766c",
+      "format": "asset:NJS_POINT3:82",
+      "name": "ASSET_positions_al_garden_neut_land_016"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_017!.data:0x6c7c",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_positions_al_garden_neut_land_017"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_018!.data:0x650c",
+      "format": "asset:NJS_POINT3:54",
+      "name": "ASSET_positions_al_garden_neut_land_018"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_019!.data:0x605c",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_positions_al_garden_neut_land_019"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_020!.data:0x5cdc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_positions_al_garden_neut_land_020"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_021!.data:0x595c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_positions_al_garden_neut_land_021"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_022!.data:0x55bc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_positions_al_garden_neut_land_022"
+    },
+    {
+      "symbol": "positions_al_garden_neut_land_024!.data:0x4538",
+      "format": "asset:NJS_POINT3:96",
+      "name": "ASSET_positions_al_garden_neut_land_024"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_008_mesh0!.data:0xb040",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_008_mesh0"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_018_mesh0!.data:0x6a80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_018_mesh0"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_018_mesh1!.data:0x6aa0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_018_mesh1"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_018_mesh2!.data:0x6b00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_018_mesh2"
+    },
+    {
+      "symbol": "transparent_display_list_al_garden_neut_land_018_mesh3!.data:0x6b40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_transparent_display_list_al_garden_neut_land_018_mesh3"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_000!.data:0xea2c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_uv0_al_garden_neut_land_000"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_001!.data:0xe63c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_uv0_al_garden_neut_land_001"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_002!.data:0xdfbc",
+      "format": "asset:NJS_TEX:106",
+      "name": "ASSET_uv0_al_garden_neut_land_002"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_003!.data:0xda5c",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_uv0_al_garden_neut_land_003"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_004!.data:0xd3bc",
+      "format": "asset:NJS_TEX:85",
+      "name": "ASSET_uv0_al_garden_neut_land_004"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_005!.data:0xc9bc",
+      "format": "asset:NJS_TEX:128",
+      "name": "ASSET_uv0_al_garden_neut_land_005"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_006!.data:0xc21c",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_uv0_al_garden_neut_land_006"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_007!.data:0xb7cc",
+      "format": "asset:NJS_TEX:193",
+      "name": "ASSET_uv0_al_garden_neut_land_007"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_008!.data:0xae6c",
+      "format": "asset:NJS_TEX:75",
+      "name": "ASSET_uv0_al_garden_neut_land_008"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_009!.data:0xa99c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_uv0_al_garden_neut_land_009"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_010!.data:0xa52c",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_uv0_al_garden_neut_land_010"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_011!.data:0xa07c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_uv0_al_garden_neut_land_011"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_012!.data:0x981c",
+      "format": "asset:NJS_TEX:169",
+      "name": "ASSET_uv0_al_garden_neut_land_012"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_013!.data:0x8f6c",
+      "format": "asset:NJS_TEX:63",
+      "name": "ASSET_uv0_al_garden_neut_land_013"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_014!.data:0x899c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_uv0_al_garden_neut_land_014"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_015!.data:0x84cc",
+      "format": "asset:NJS_TEX:45",
+      "name": "ASSET_uv0_al_garden_neut_land_015"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_016!.data:0x7b8c",
+      "format": "asset:NJS_TEX:178",
+      "name": "ASSET_uv0_al_garden_neut_land_016"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_017!.data:0x709c",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_uv0_al_garden_neut_land_017"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_018!.data:0x686c",
+      "format": "asset:NJS_TEX:85",
+      "name": "ASSET_uv0_al_garden_neut_land_018"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_019!.data:0x622c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_uv0_al_garden_neut_land_019"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_020!.data:0x5e1c",
+      "format": "asset:NJS_TEX:27",
+      "name": "ASSET_uv0_al_garden_neut_land_020"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_021!.data:0x5abc",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_uv0_al_garden_neut_land_021"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_022!.data:0x573c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_uv0_al_garden_neut_land_022"
+    },
+    {
+      "symbol": "uv0_al_garden_neut_land_024!.data:0x4b38",
+      "format": "asset:NJS_TEX:193",
+      "name": "ASSET_uv0_al_garden_neut_land_024"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_026!.data:0x1ba0",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_vertices_al_garden_neut_land_026"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_028!.data:0x213c",
+      "format": "asset:NJS_POINT3:135",
+      "name": "ASSET_vertices_al_garden_neut_land_028"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_029!.data:0x2858",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_vertices_al_garden_neut_land_029"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_030!.data:0x2af0",
+      "format": "asset:NJS_POINT3:77",
+      "name": "ASSET_vertices_al_garden_neut_land_030"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_031!.data:0x302c",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_vertices_al_garden_neut_land_031"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_033!.data:0x3768",
+      "format": "asset:NJS_POINT3:59",
+      "name": "ASSET_vertices_al_garden_neut_land_033"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_037!.data:0x4010",
+      "format": "asset:NJS_POINT3:102",
+      "name": "ASSET_vertices_al_garden_neut_land_037"
+    },
+    {
+      "symbol": "vertices_al_garden_neut_land_039!.data:0xee88",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_vertices_al_garden_neut_land_039"
+    }
+  ]
+}

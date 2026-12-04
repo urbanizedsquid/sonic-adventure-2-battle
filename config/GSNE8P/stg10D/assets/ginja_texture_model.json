@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_ginja_texture_model_unsigned_words!.data:0xa499c",
+      "format": "asset:u32",
+      "name": "ASSET_metal_harbor_ginja_texture_model_unsigned_words"
+    },
+    {
+      "symbol": "metal_harbor_ginja_texture_model_geometry_materials_1!.data:0xa4784",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_ginja_texture_model_geometry_materials_1"
+    },
+    {
+      "symbol": "metal_harbor_ginja_texture_model_geometry_materials_2!.data:0xa48f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_ginja_texture_model_geometry_materials_2"
+    },
+    {
+      "symbol": "metal_harbor_ginja_texture_model_geometry_meshes_2_1_display_list!.data:0xa4940",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_ginja_texture_model_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_ginja_texture_model_geometry_meshes_1_1_display_list!.data:0xa47e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_metal_harbor_ginja_texture_model_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_ginja_texture_model_geometry_model_vertex_arrays_2_components!.data:0xa45d0",
+      "format": "asset:Uint32:29",
+      "name": "ASSET_metal_harbor_ginja_texture_model_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_ginja_texture_model_points!.data:0xa4474",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_metal_harbor_ginja_texture_model_points"
+    },
+    {
+      "symbol": "metal_harbor_ginja_texture_model_textures!.data:0xa4644",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_metal_harbor_ginja_texture_model_textures"
+    }
+  ]
+}

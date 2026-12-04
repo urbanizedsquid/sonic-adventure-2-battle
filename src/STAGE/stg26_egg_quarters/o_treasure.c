@@ -1,0 +1,998 @@
+#include "assets/stg26D/treasure_container_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/sonic/texture.h"
+#include "samt/ninja/njbasic.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[10];
+    Uint32 end;
+} CnkDiffuseStream10;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[14];
+    Uint32 end;
+} CnkDiffuseStream14;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[34];
+    Uint32 end;
+} CnkDiffuseStream34;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[20];
+    Uint32 end;
+} CnkDiffuseStream20;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[32];
+    Uint32 end;
+} CnkDiffuseStream32;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[17];
+    Uint32 end;
+} CnkDiffuseStream17;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[12];
+    Uint32 end;
+} CnkDiffuseStream12;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[18];
+    Uint32 end;
+} CnkDiffuseStream18;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[9];
+    Uint32 end;
+} CnkDiffuseStream9;
+
+extern char egg_quarters_dz_eq_takarabako128_label_1[20];
+extern NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_1_names[1];
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_1;
+extern NJS_POINT3 egg_quarters_treasure_container_models_points_1[48];
+extern Uint32 egg_quarters_treasure_container_models_geometry_model_1_vertex_arrays_2_components[48];
+extern NJS_TEX egg_quarters_treasure_container_models_textures_1[76];
+extern GJS_ARRAY egg_quarters_treasure_container_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_treasure_container_models_geometry_materials_1[10];
+extern Uint8 egg_quarters_treasure_container_models_geometry_meshes_1_1_display_list[288];
+extern GJS_MESHSET egg_quarters_treasure_container_models_geometry_meshes_1[1];
+extern GJS_MODEL egg_quarters_treasure_container_models_geometry_model_1;
+extern NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_2_names[1];
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_2;
+extern NJS_POINT3 egg_quarters_treasure_container_models_points_2[48];
+extern Uint32 egg_quarters_treasure_container_models_geometry_model_2_vertex_arrays_2_components[48];
+extern NJS_TEX egg_quarters_treasure_container_models_textures_2[76];
+extern GJS_ARRAY egg_quarters_treasure_container_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_treasure_container_models_geometry_materials_2[10];
+extern Uint8 egg_quarters_treasure_container_models_geometry_meshes_2_1_display_list[288];
+extern GJS_MESHSET egg_quarters_treasure_container_models_geometry_meshes_2[1];
+extern GJS_MODEL egg_quarters_treasure_container_models_geometry_model_2;
+extern NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_3_names[1];
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_3;
+extern NJS_POINT3 egg_quarters_treasure_container_models_points_3[48];
+extern Uint32 egg_quarters_treasure_container_models_geometry_model_3_vertex_arrays_2_components[48];
+extern NJS_TEX egg_quarters_treasure_container_models_textures_3[76];
+extern GJS_ARRAY egg_quarters_treasure_container_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_treasure_container_models_geometry_materials_3[10];
+extern Uint8 egg_quarters_treasure_container_models_geometry_meshes_3_1_display_list[288];
+extern GJS_MESHSET egg_quarters_treasure_container_models_geometry_meshes_3[1];
+extern GJS_MODEL egg_quarters_treasure_container_models_geometry_model_3;
+extern NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_4_names[1];
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_4;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_1_polygon_list[46];
+extern CnkDiffuseStream10 egg_quarters_treasure_container_models_vertex_list_1;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_1;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_2_polygon_list[58];
+extern CnkDiffuseStream14 egg_quarters_treasure_container_models_vertex_list_2;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_2;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_3_polygon_list[222];
+extern CnkDiffuseStream34 egg_quarters_treasure_container_models_vertex_list_3;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_3;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_4_polygon_list[78];
+extern CnkDiffuseStream20 egg_quarters_treasure_container_models_vertex_list_4;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_4;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_5_polygon_list[116];
+extern CnkDiffuseStream32 egg_quarters_treasure_container_models_vertex_list_5;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_5;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_6_polygon_list[78];
+extern CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_6;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_6;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_7_polygon_list[70];
+extern CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_7;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_7;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_8_polygon_list[66];
+extern CnkDiffuseStream12 egg_quarters_treasure_container_models_vertex_list_8;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_8;
+extern NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_5_names[1];
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_5;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_9_polygon_list[46];
+extern CnkDiffuseStream10 egg_quarters_treasure_container_models_vertex_list_9;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_9;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_10_polygon_list[222];
+extern CnkDiffuseStream34 egg_quarters_treasure_container_models_vertex_list_10;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_10;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_11_polygon_list[58];
+extern CnkDiffuseStream14 egg_quarters_treasure_container_models_vertex_list_11;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_11;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_12_polygon_list[78];
+extern CnkDiffuseStream20 egg_quarters_treasure_container_models_vertex_list_12;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_12;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_13_polygon_list[116];
+extern CnkDiffuseStream32 egg_quarters_treasure_container_models_vertex_list_13;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_13;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_14_polygon_list[78];
+extern CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_14;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_14;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_15_polygon_list[70];
+extern CnkDiffuseStream18 egg_quarters_treasure_container_models_vertex_list_15;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_15;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_16_polygon_list[66];
+extern CnkDiffuseStream12 egg_quarters_treasure_container_models_vertex_list_16;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_16;
+extern NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_6_names[1];
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_6;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_17_polygon_list[222];
+extern CnkDiffuseStream34 egg_quarters_treasure_container_models_vertex_list_17;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_17;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_18_polygon_list[46];
+extern CnkDiffuseStream9 egg_quarters_treasure_container_models_vertex_list_18;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_18;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_19_polygon_list[58];
+extern CnkDiffuseStream14 egg_quarters_treasure_container_models_vertex_list_19;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_19;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_20_polygon_list[78];
+extern CnkDiffuseStream20 egg_quarters_treasure_container_models_vertex_list_20;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_20;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_21_polygon_list[116];
+extern CnkDiffuseStream32 egg_quarters_treasure_container_models_vertex_list_21;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_21;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_22_polygon_list[78];
+extern CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_22;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_22;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_23_polygon_list[70];
+extern CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_23;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_23;
+extern Sint16 egg_quarters_treasure_container_models_chunk_model_24_polygon_list[66];
+extern CnkDiffuseStream12 egg_quarters_treasure_container_models_vertex_list_24;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_24;
+extern NJS_MATERIAL egg_quarters_treasure_container_models_materials[1];
+extern Sint16 egg_quarters_treasure_container_models_object_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 egg_quarters_treasure_container_models_object_model_meshes[1];
+extern NJS_POINT3 egg_quarters_treasure_container_models_points_4[14];
+extern NJS_VECTOR egg_quarters_treasure_container_models_vectors[14];
+extern NJS_MODEL egg_quarters_treasure_container_models_object_model;
+extern NJS_OBJECT egg_quarters_treasure_container_models_object;
+
+char egg_quarters_dz_eq_takarabako128_label_1[20] __attribute__((aligned(4))) = "dz_eq_takarabako128";
+
+NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_1_names[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_1_names.inc"
+    { egg_quarters_treasure_container_models_texture_list_1_names_fields_0(egg_quarters_dz_eq_takarabako128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_1 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_1.inc"
+    egg_quarters_treasure_container_models_texture_list_1_fields_0(egg_quarters_treasure_container_models_texture_list_1_names)
+};
+
+NJS_POINT3 egg_quarters_treasure_container_models_points_1[48] = {
+ASSET_egg_quarters_treasure_container_models_points_1
+};
+
+Uint32 egg_quarters_treasure_container_models_geometry_model_1_vertex_arrays_2_components[48] = {
+ASSET_egg_quarters_treasure_container_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_treasure_container_models_textures_1[76] = {
+ASSET_egg_quarters_treasure_container_models_textures_1
+};
+
+GJS_ARRAY egg_quarters_treasure_container_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg26D/egg_quarters/treasure_container_models_geometry_model_1_vertex_arrays.inc"
+    treasure_container_models_geometry_model_1_vertex_arrays_fields_0(egg_quarters_treasure_container_models_points_1, egg_quarters_treasure_container_models_geometry_model_1_vertex_arrays_2_components, egg_quarters_treasure_container_models_textures_1),
+};
+
+GJS_MATERIAL egg_quarters_treasure_container_models_geometry_materials_1[10] = {
+ASSET_egg_quarters_treasure_container_models_geometry_materials_1
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 egg_quarters_treasure_container_models_geometry_meshes_1_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_treasure_container_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET egg_quarters_treasure_container_models_geometry_meshes_1[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_geometry_meshes_1.inc"
+    { egg_quarters_treasure_container_models_geometry_meshes_1_fields_0(egg_quarters_treasure_container_models_geometry_materials_1, egg_quarters_treasure_container_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_treasure_container_models_geometry_model_1 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_geometry_model_1.inc"
+    egg_quarters_treasure_container_models_geometry_model_1_fields_0(egg_quarters_treasure_container_models_geometry_model_1_vertex_arrays, NULL, egg_quarters_treasure_container_models_geometry_meshes_1, NULL)
+};
+
+NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_2_names[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_2_names.inc"
+    { egg_quarters_treasure_container_models_texture_list_2_names_fields_0(egg_quarters_dz_eq_takarabako128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_2 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_2.inc"
+    egg_quarters_treasure_container_models_texture_list_2_fields_0(egg_quarters_treasure_container_models_texture_list_2_names)
+};
+
+NJS_POINT3 egg_quarters_treasure_container_models_points_2[48] = {
+ASSET_egg_quarters_treasure_container_models_points_2
+};
+
+Uint32 egg_quarters_treasure_container_models_geometry_model_2_vertex_arrays_2_components[48] = {
+ASSET_egg_quarters_treasure_container_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_treasure_container_models_textures_2[76] = {
+ASSET_egg_quarters_treasure_container_models_textures_2
+};
+
+GJS_ARRAY egg_quarters_treasure_container_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg26D/egg_quarters/treasure_container_models_geometry_model_2_vertex_arrays.inc"
+    treasure_container_models_geometry_model_2_vertex_arrays_fields_0(egg_quarters_treasure_container_models_points_2, egg_quarters_treasure_container_models_geometry_model_2_vertex_arrays_2_components, egg_quarters_treasure_container_models_textures_2),
+};
+
+GJS_MATERIAL egg_quarters_treasure_container_models_geometry_materials_2[10] = {
+ASSET_egg_quarters_treasure_container_models_geometry_materials_2
+};
+
+Uint8 egg_quarters_treasure_container_models_geometry_meshes_2_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_treasure_container_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET egg_quarters_treasure_container_models_geometry_meshes_2[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_geometry_meshes_2.inc"
+    { egg_quarters_treasure_container_models_geometry_meshes_2_fields_0(egg_quarters_treasure_container_models_geometry_materials_2, egg_quarters_treasure_container_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_treasure_container_models_geometry_model_2 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_geometry_model_2.inc"
+    egg_quarters_treasure_container_models_geometry_model_2_fields_0(egg_quarters_treasure_container_models_geometry_model_2_vertex_arrays, NULL, egg_quarters_treasure_container_models_geometry_meshes_2, NULL)
+};
+
+NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_3_names[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_3_names.inc"
+    { egg_quarters_treasure_container_models_texture_list_3_names_fields_0(egg_quarters_dz_eq_takarabako128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_3 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_3.inc"
+    egg_quarters_treasure_container_models_texture_list_3_fields_0(egg_quarters_treasure_container_models_texture_list_3_names)
+};
+
+NJS_POINT3 egg_quarters_treasure_container_models_points_3[48] = {
+ASSET_egg_quarters_treasure_container_models_points_3
+};
+
+Uint32 egg_quarters_treasure_container_models_geometry_model_3_vertex_arrays_2_components[48] = {
+ASSET_egg_quarters_treasure_container_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_treasure_container_models_textures_3[76] = {
+ASSET_egg_quarters_treasure_container_models_textures_3
+};
+
+GJS_ARRAY egg_quarters_treasure_container_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg26D/egg_quarters/treasure_container_models_geometry_model_3_vertex_arrays.inc"
+    treasure_container_models_geometry_model_3_vertex_arrays_fields_0(egg_quarters_treasure_container_models_points_3, egg_quarters_treasure_container_models_geometry_model_3_vertex_arrays_2_components, egg_quarters_treasure_container_models_textures_3),
+};
+
+GJS_MATERIAL egg_quarters_treasure_container_models_geometry_materials_3[10] = {
+ASSET_egg_quarters_treasure_container_models_geometry_materials_3
+};
+
+Uint8 egg_quarters_treasure_container_models_geometry_meshes_3_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_treasure_container_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET egg_quarters_treasure_container_models_geometry_meshes_3[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_geometry_meshes_3.inc"
+    { egg_quarters_treasure_container_models_geometry_meshes_3_fields_0(egg_quarters_treasure_container_models_geometry_materials_3, egg_quarters_treasure_container_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_treasure_container_models_geometry_model_3 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_geometry_model_3.inc"
+    egg_quarters_treasure_container_models_geometry_model_3_fields_0(egg_quarters_treasure_container_models_geometry_model_3_vertex_arrays, NULL, egg_quarters_treasure_container_models_geometry_meshes_3, NULL)
+};
+
+NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_4_names[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_4_names.inc"
+    { egg_quarters_treasure_container_models_texture_list_4_names_fields_0(egg_quarters_dz_eq_takarabako128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_4 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_4.inc"
+    egg_quarters_treasure_container_models_texture_list_4_fields_0(egg_quarters_treasure_container_models_texture_list_4_names)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_1_polygon_list[46] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_1_polygon_list
+};
+
+CnkDiffuseStream10 egg_quarters_treasure_container_models_vertex_list_1 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_1
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_1 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_1.inc"
+    egg_quarters_treasure_container_models_chunk_model_1_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_1, egg_quarters_treasure_container_models_chunk_model_1_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_2_polygon_list[58] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_2_polygon_list
+};
+
+CnkDiffuseStream14 egg_quarters_treasure_container_models_vertex_list_2 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_2
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_2 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_2.inc"
+    egg_quarters_treasure_container_models_chunk_model_2_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_2, egg_quarters_treasure_container_models_chunk_model_2_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_3_polygon_list[222] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_3_polygon_list
+};
+
+CnkDiffuseStream34 egg_quarters_treasure_container_models_vertex_list_3 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_3
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_3 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_3.inc"
+    egg_quarters_treasure_container_models_chunk_model_3_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_3, egg_quarters_treasure_container_models_chunk_model_3_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_4_polygon_list[78] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_4_polygon_list
+};
+
+CnkDiffuseStream20 egg_quarters_treasure_container_models_vertex_list_4 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_4
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_4 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_4.inc"
+    egg_quarters_treasure_container_models_chunk_model_4_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_4, egg_quarters_treasure_container_models_chunk_model_4_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_5_polygon_list[116] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_5_polygon_list
+};
+
+CnkDiffuseStream32 egg_quarters_treasure_container_models_vertex_list_5 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_5
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_5 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_5.inc"
+    egg_quarters_treasure_container_models_chunk_model_5_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_5, egg_quarters_treasure_container_models_chunk_model_5_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_6_polygon_list[78] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_6_polygon_list
+};
+
+CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_6 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_6
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_6 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_6.inc"
+    egg_quarters_treasure_container_models_chunk_model_6_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_6, egg_quarters_treasure_container_models_chunk_model_6_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_7_polygon_list[70] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_7_polygon_list
+};
+
+CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_7 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_7
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_7 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_7.inc"
+    egg_quarters_treasure_container_models_chunk_model_7_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_7, egg_quarters_treasure_container_models_chunk_model_7_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_8_polygon_list[66] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_8_polygon_list
+};
+
+CnkDiffuseStream12 egg_quarters_treasure_container_models_vertex_list_8 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_8
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_8 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_8.inc"
+    egg_quarters_treasure_container_models_chunk_model_8_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_8, egg_quarters_treasure_container_models_chunk_model_8_polygon_list)
+};
+
+NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_5_names[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_5_names.inc"
+    { egg_quarters_treasure_container_models_texture_list_5_names_fields_0(egg_quarters_dz_eq_takarabako128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_5 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_5.inc"
+    egg_quarters_treasure_container_models_texture_list_5_fields_0(egg_quarters_treasure_container_models_texture_list_5_names)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_9_polygon_list[46] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_9_polygon_list
+};
+
+CnkDiffuseStream10 egg_quarters_treasure_container_models_vertex_list_9 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_9
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_9 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_9.inc"
+    egg_quarters_treasure_container_models_chunk_model_9_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_9, egg_quarters_treasure_container_models_chunk_model_9_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_10_polygon_list[222] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_10_polygon_list
+};
+
+CnkDiffuseStream34 egg_quarters_treasure_container_models_vertex_list_10 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_10
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_10 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_10.inc"
+    egg_quarters_treasure_container_models_chunk_model_10_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_10, egg_quarters_treasure_container_models_chunk_model_10_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_11_polygon_list[58] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_11_polygon_list
+};
+
+CnkDiffuseStream14 egg_quarters_treasure_container_models_vertex_list_11 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_11
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_11 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_11.inc"
+    egg_quarters_treasure_container_models_chunk_model_11_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_11, egg_quarters_treasure_container_models_chunk_model_11_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_12_polygon_list[78] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_12_polygon_list
+};
+
+CnkDiffuseStream20 egg_quarters_treasure_container_models_vertex_list_12 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_12
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_12 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_12.inc"
+    egg_quarters_treasure_container_models_chunk_model_12_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_12, egg_quarters_treasure_container_models_chunk_model_12_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_13_polygon_list[116] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_13_polygon_list
+};
+
+CnkDiffuseStream32 egg_quarters_treasure_container_models_vertex_list_13 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_13
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_13 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_13.inc"
+    egg_quarters_treasure_container_models_chunk_model_13_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_13, egg_quarters_treasure_container_models_chunk_model_13_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_14_polygon_list[78] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_14_polygon_list
+};
+
+CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_14 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_14
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_14 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_14.inc"
+    egg_quarters_treasure_container_models_chunk_model_14_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_14, egg_quarters_treasure_container_models_chunk_model_14_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_15_polygon_list[70] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_15_polygon_list
+};
+
+CnkDiffuseStream18 egg_quarters_treasure_container_models_vertex_list_15 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_15
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_15 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_15.inc"
+    egg_quarters_treasure_container_models_chunk_model_15_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_15, egg_quarters_treasure_container_models_chunk_model_15_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_16_polygon_list[66] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_16_polygon_list
+};
+
+CnkDiffuseStream12 egg_quarters_treasure_container_models_vertex_list_16 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_16
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_16 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_16.inc"
+    egg_quarters_treasure_container_models_chunk_model_16_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_16, egg_quarters_treasure_container_models_chunk_model_16_polygon_list)
+};
+
+NJS_TEXNAME egg_quarters_treasure_container_models_texture_list_6_names[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_6_names.inc"
+    { egg_quarters_treasure_container_models_texture_list_6_names_fields_0(egg_quarters_dz_eq_takarabako128_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_6 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_texture_list_6.inc"
+    egg_quarters_treasure_container_models_texture_list_6_fields_0(egg_quarters_treasure_container_models_texture_list_6_names)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_17_polygon_list[222] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_17_polygon_list
+};
+
+CnkDiffuseStream34 egg_quarters_treasure_container_models_vertex_list_17 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_17
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_17 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_17.inc"
+    egg_quarters_treasure_container_models_chunk_model_17_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_17, egg_quarters_treasure_container_models_chunk_model_17_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_18_polygon_list[46] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_18_polygon_list
+};
+
+CnkDiffuseStream9 egg_quarters_treasure_container_models_vertex_list_18 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_18
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_18 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_18.inc"
+    egg_quarters_treasure_container_models_chunk_model_18_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_18, egg_quarters_treasure_container_models_chunk_model_18_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_19_polygon_list[58] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_19_polygon_list
+};
+
+CnkDiffuseStream14 egg_quarters_treasure_container_models_vertex_list_19 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_19
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_19 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_19.inc"
+    egg_quarters_treasure_container_models_chunk_model_19_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_19, egg_quarters_treasure_container_models_chunk_model_19_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_20_polygon_list[78] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_20_polygon_list
+};
+
+CnkDiffuseStream20 egg_quarters_treasure_container_models_vertex_list_20 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_20
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_20 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_20.inc"
+    egg_quarters_treasure_container_models_chunk_model_20_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_20, egg_quarters_treasure_container_models_chunk_model_20_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_21_polygon_list[116] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_21_polygon_list
+};
+
+CnkDiffuseStream32 egg_quarters_treasure_container_models_vertex_list_21 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_21
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_21 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_21.inc"
+    egg_quarters_treasure_container_models_chunk_model_21_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_21, egg_quarters_treasure_container_models_chunk_model_21_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_22_polygon_list[78] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_22_polygon_list
+};
+
+CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_22 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_22
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_22 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_22.inc"
+    egg_quarters_treasure_container_models_chunk_model_22_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_22, egg_quarters_treasure_container_models_chunk_model_22_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_23_polygon_list[70] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_23_polygon_list
+};
+
+CnkDiffuseStream17 egg_quarters_treasure_container_models_vertex_list_23 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_23
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_23 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_23.inc"
+    egg_quarters_treasure_container_models_chunk_model_23_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_23, egg_quarters_treasure_container_models_chunk_model_23_polygon_list)
+};
+
+Sint16 egg_quarters_treasure_container_models_chunk_model_24_polygon_list[66] = {
+ASSET_egg_quarters_treasure_container_models_chunk_model_24_polygon_list
+};
+
+CnkDiffuseStream12 egg_quarters_treasure_container_models_vertex_list_24 = {
+ASSET_egg_quarters_treasure_container_models_vertex_list_24
+};
+
+NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_24 = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_chunk_model_24.inc"
+    egg_quarters_treasure_container_models_chunk_model_24_fields_0((Sint32*)&egg_quarters_treasure_container_models_vertex_list_24, egg_quarters_treasure_container_models_chunk_model_24_polygon_list)
+};
+
+NJS_MATERIAL egg_quarters_treasure_container_models_materials[1] = {
+ASSET_egg_quarters_treasure_container_models_materials
+};
+
+Sint16 egg_quarters_treasure_container_models_object_model_meshes_1_indices[32] = {
+ASSET_egg_quarters_treasure_container_models_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 egg_quarters_treasure_container_models_object_model_meshes[1] = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_object_model_meshes.inc"
+    { egg_quarters_treasure_container_models_object_model_meshes_fields_0(egg_quarters_treasure_container_models_object_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 egg_quarters_treasure_container_models_points_4[14] = {
+ASSET_egg_quarters_treasure_container_models_points_4
+};
+
+NJS_VECTOR egg_quarters_treasure_container_models_vectors[14] = {
+ASSET_egg_quarters_treasure_container_models_vectors
+};
+
+NJS_MODEL egg_quarters_treasure_container_models_object_model = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_object_model.inc"
+    egg_quarters_treasure_container_models_object_model_fields_0(egg_quarters_treasure_container_models_points_4, egg_quarters_treasure_container_models_vectors, (NJS_MESHSET*)&egg_quarters_treasure_container_models_object_model_meshes, egg_quarters_treasure_container_models_materials)
+};
+
+NJS_OBJECT egg_quarters_treasure_container_models_object = {
+#include "assets/stg26D/egg_quarters_treasure_container_models_object.inc"
+    egg_quarters_treasure_container_models_object_fields_0(&egg_quarters_treasure_container_models_object_model, NULL, NULL)
+};
+
+#include "assets/stg26D/egg_quarters_treasure_chest_runtime_data_collision_shapes.inc"
+
+/* Treasure chest debris models and texture bindings. */
+#include "samt/core.h"
+
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+#include "OBJECT/debris_piece_canonical_types.h"
+
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_1;
+extern GJS_MODEL egg_quarters_treasure_container_models_geometry_model_1;
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_2;
+extern GJS_MODEL egg_quarters_treasure_container_models_geometry_model_2;
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_3;
+extern GJS_MODEL egg_quarters_treasure_container_models_geometry_model_3;
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_4;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_1;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_2;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_3;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_4;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_5;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_6;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_7;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_8;
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_5;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_9;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_10;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_11;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_12;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_13;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_14;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_15;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_16;
+extern NJS_TEXLIST egg_quarters_treasure_container_models_texture_list_6;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_17;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_18;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_19;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_20;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_21;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_22;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_23;
+extern NJS_CNK_MODEL egg_quarters_treasure_container_models_chunk_model_24;
+
+extern GJS_MODEL *egg_quarters_treasure_chest_runtime_data_ginja_model_table[3];
+extern NJS_TEXLIST *egg_quarters_treasure_chest_runtime_data_texture_lists_1[4];
+extern NJS_TEXLIST *egg_quarters_treasure_chest_runtime_data_texture_lists_2[4];
+extern DebrisPiece egg_quarters_treasure_chest_runtime_data_debris_pieces_1[8];
+extern DebrisPiece egg_quarters_treasure_chest_runtime_data_debris_pieces_2[8];
+extern DebrisPiece egg_quarters_treasure_chest_runtime_data_debris_pieces_3[8];
+
+GJS_MODEL *egg_quarters_treasure_chest_runtime_data_ginja_model_table[3] = { &egg_quarters_treasure_container_models_geometry_model_1, &egg_quarters_treasure_container_models_geometry_model_2, &egg_quarters_treasure_container_models_geometry_model_3 };
+
+NJS_TEXLIST *egg_quarters_treasure_chest_runtime_data_texture_lists_1[4] = {
+#include "assets/stg26D/egg_quarters_treasure_chest_runtime_data_texture_lists_1.inc"
+    egg_quarters_treasure_chest_runtime_data_texture_lists_1_fields_0(&egg_quarters_treasure_container_models_texture_list_1, &egg_quarters_treasure_container_models_texture_list_2, &egg_quarters_treasure_container_models_texture_list_3),
+};
+
+NJS_TEXLIST *egg_quarters_treasure_chest_runtime_data_texture_lists_2[4] = {
+#include "assets/stg26D/egg_quarters_treasure_chest_runtime_data_texture_lists_2.inc"
+    egg_quarters_treasure_chest_runtime_data_texture_lists_2_fields_0(&egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_texture_list_6),
+};
+
+DebrisPiece egg_quarters_treasure_chest_runtime_data_debris_pieces_1[8] = {
+#include "assets/stg26D/egg_quarters_treasure_chest_runtime_data_debris_pieces_1.inc"
+egg_quarters_treasure_chest_runtime_data_debris_pieces_1_fields_0(&egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_8, &egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_7, &egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_6, &egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_5, &egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_3, &egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_4, &egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_2, &egg_quarters_treasure_container_models_texture_list_4, &egg_quarters_treasure_container_models_chunk_model_1)
+};
+
+DebrisPiece egg_quarters_treasure_chest_runtime_data_debris_pieces_2[8] = {
+#include "assets/stg26D/egg_quarters_treasure_chest_runtime_data_debris_pieces_2.inc"
+egg_quarters_treasure_chest_runtime_data_debris_pieces_2_fields_0(&egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_16, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_15, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_14, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_13, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_10, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_12, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_11, &egg_quarters_treasure_container_models_texture_list_5, &egg_quarters_treasure_container_models_chunk_model_9)
+};
+
+DebrisPiece egg_quarters_treasure_chest_runtime_data_debris_pieces_3[8] = {
+#include "assets/stg26D/egg_quarters_treasure_chest_runtime_data_debris_pieces_3.inc"
+egg_quarters_treasure_chest_runtime_data_debris_pieces_3_fields_0(&egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_24, &egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_23, &egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_22, &egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_21, &egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_17, &egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_20, &egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_19, &egg_quarters_treasure_container_models_texture_list_6, &egg_quarters_treasure_container_models_chunk_model_18)
+};
+
+DebrisPiece *egg_quarters_treasure_chest_runtime_data_pointer_table[3] = { egg_quarters_treasure_chest_runtime_data_debris_pieces_1, egg_quarters_treasure_chest_runtime_data_debris_pieces_2, egg_quarters_treasure_chest_runtime_data_debris_pieces_3 };
+
+#include "samt/ninja/njdraw.h"
+#include <stddef.h>
+/* Original CCL_Init consumers supply these exact table pointers/counts.
+ * The original callee allocates and copies count*48 bytes. Every descriptor
+ * member is preserved through the SDK CCL_INFO declaration. */
+
+CCL_INFO egg_quarters_treasure_chest_runtime_data_collision_shapes[1] = {
+ASSET_egg_quarters_treasure_chest_runtime_data_collision_shapes
+};
+
+#include <samt/ninja/njmatrix.h>
+#include <samt/ninja/njtexture.h>
+/** Egg Quarters treasure chest props and their breakable variants. */
+
+typedef NJS_VECTOR Vec;
+typedef NJS_OBJECT Object;
+typedef struct {
+    char p[4];
+    unsigned short flags;
+} Collision;
+typedef struct {
+    signed char mode;
+    char p[3];
+    short flags;
+    char q[2];
+    int angle[3];
+    Vec pos;
+    Vec scale;
+    Collision *ccl;
+} Work;
+typedef struct Task {
+    char p[16];
+    void (*exec)(struct Task *), (*disp)(struct Task *), (*dest)(struct Task *);
+    char q[24];
+    Work *work;
+    char r[8];
+    void *object;
+    char s[8];
+    int next;
+} Task;
+extern Object egg_quarters_treasure_container_models_object;
+extern CCL_INFO egg_quarters_treasure_chest_runtime_data_collision_shapes[1];
+extern NJS_TEXLIST *egg_quarters_treasure_chest_runtime_data_texture_lists_1[4];
+extern GJS_MODEL *egg_quarters_treasure_chest_runtime_data_ginja_model_table[3];
+extern DebrisPiece *egg_quarters_treasure_chest_runtime_data_pointer_table[3];
+extern void (*egg_quarters_treasure_chest_mode_callbacks_task_callbacks[])(Task *);
+
+extern int EitherPlayerWithinSphere(Vec *, float);
+extern int CheckHunterAttackMode(Task *);
+extern signed char GetSetObjectUserFlag(Task *);
+extern void *LandAllocMobileObject(void);
+extern Task *CCL_IsHitPlayer(Task *);
+extern void LandAddMobileEntry(int, Task *, Object *);
+extern void CCL_Init(Task *, void *, int, int);
+extern void LandRemoveMobileEntry(Task *, Object *);
+extern void LandFreeMobileObject(Object *);
+extern void CCL_Entry(Task *);
+
+
+
+
+
+
+extern void SetConditionFlag(Task *, int);
+extern void SE_CallV2_Timer(int, Work *, int, short, int, Vec *);
+
+extern float GetShadowPos(float, float, float, Vec *);
+extern float fabsf(float);
+extern void DebrisCreateFragmentGroup(Vec *, int, void *, int, float, float, float, Vec *, int);
+void ObjectTreasureDestroy(Task *);
+void ObjectTreasureUpdate(Task *);
+void ObjectTreasureDisplay(Task *);
+void TreasureApplyQueuedMode(Task *);
+void TreasureQueueMode(Task *, int);
+void BreakTreasure(Task *);
+void ObjectTreasure(Task *t)
+{ /* Original40-byte frame has eight unreferenced automatic bytes. */
+    int original_unused[2];
+    Object *object;
+    Work *w = t->work;
+    if (!CheckRangeOut((task *)t)) {
+        t->disp = ObjectTreasureDisplay;
+        t->exec = ObjectTreasureUpdate;
+        t->dest = ObjectTreasureDestroy;
+        if (GetSetObjectUserFlag(t)) {
+            t->object = 0;
+            t->work->mode = 1;
+        } else {
+            object = LandAllocMobileObject();
+            t->object = object;
+            *object = egg_quarters_treasure_container_models_object;
+            object->evalflags &= ~3;
+            object->scl[0] = object->scl[1] = object->scl[2] = 1.0f;
+            object->ang.x = 0;
+            object->ang.y = w->angle[1];
+            object->ang.z = 0;
+            object->pos.x = w->pos.x;
+            object->pos.y = w->pos.y;
+            object->pos.z = w->pos.z;
+            LandAddMobileEntry(0x40000001, t, object);
+            CCL_Init(t, egg_quarters_treasure_chest_runtime_data_collision_shapes, 1, 4);
+            t->work->mode = 0;
+        }
+        t->next = -1;
+    }
+}
+
+void ObjectTreasureDestroy(Task *t)
+{
+    if ( t -> object ) {
+        LandRemoveMobileEntry( t ,  t -> object );
+        LandFreeMobileObject( t -> object );
+    }
+     t -> object  = 0;
+}
+
+
+void ObjectTreasureUpdate(Task *t)
+{
+    if (!CheckRangeOut((task *)t)) {
+        TreasureApplyQueuedMode(t);
+        egg_quarters_treasure_chest_mode_callbacks_task_callbacks[t->work->mode](t);
+    }
+}
+
+void ObjectTreasureDisplay(Task *t)
+{
+    Work *w = t->work;
+    njPushMatrixEx();
+    njTranslateEx(&w->pos);
+    njRotateY(0, w->angle[1]);
+    switch (t->work->mode) {
+    default:
+        break;
+    case 0:
+        njSetTexture(
+            egg_quarters_treasure_chest_runtime_data_texture_lists_1[(int)fabsf(t->work->scale.z) %
+                                                                     3]);
+        gjDrawModel(egg_quarters_treasure_chest_runtime_data_ginja_model_table
+                        [(int)fabsf(t->work->scale.z) % 3]);
+        break;
+    }
+    njPopMatrixEx();
+}
+
+void TreasureApplyQueuedMode(Task *t)
+{
+    if (t->next != -1) {
+        t->work->mode = (signed char)t->next;
+        t->next = -1;
+    }
+}
+
+void TreasureQueueMode(Task *t, int mode)
+{
+     t -> next  = mode;
+}
+
+
+/** Waits for a hunter's attack before breaking the chest into its placed fragment style. */
+void TreasureWaitForHit(Task *t)
+{
+    Work *w = t->work;
+    Task *hit;
+    if ((int)(w->ccl->flags & 1)) {
+        hit = CCL_IsHitPlayer(t);
+        if (hit && CheckHunterAttackMode(hit)) {
+            BreakTreasure(t);
+            TreasureQueueMode(t, 1);
+            return;
+        }
+    }
+    if (EitherPlayerWithinSphere(&((Object *)t->object)->pos, 36.0f))
+        w->flags |= 0x100;
+    else
+        w->flags &= ~0x100;
+    CCL_Entry(t);
+}
+
+void BreakTreasure(Task *t)
+{
+    Work *w = t->work;
+    Vec pos = w->pos;
+    Vec normal;
+    Vec velocity;
+    float ground;
+    velocity.x = 0.0f;
+    velocity.y = 0.7f;
+    velocity.z = 0.0f;
+    ground = GetShadowPos(pos.x, 1.0f + pos.y, pos.z, &normal);
+    DebrisCreateFragmentGroup(
+        &pos, w->angle[1],
+        egg_quarters_treasure_chest_runtime_data_pointer_table[(int)fabsf(t->work->scale.z) % 3], 8,
+        0.8f, 0.4f, ground, &velocity, 80);
+    SetConditionFlag(t, 1);
+    SE_CallV2_Timer(0x1011, w, 1, 127, 80, &w->pos);
+    DeadOut((task *)t);
+}
+
+void BreakablePropBrokenIdle(Task *task);
+
+void (*egg_quarters_treasure_chest_mode_callbacks_task_callbacks[6])(Task *) = {
+    TreasureWaitForHit, BreakablePropBrokenIdle, NULL, NULL, NULL, NULL,
+};
+
+void BreakablePropBrokenIdle(Task *tp)
+{
+}

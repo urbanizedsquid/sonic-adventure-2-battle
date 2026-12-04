@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_materials!.data:0x530f4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_materials"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_byte_stream_01!.data:0x53100",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_byte_stream_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_byte_stream_02!.data:0x53160",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_byte_stream_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_ninja_materials!.data:0x531e4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_ninja_materials"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_model_mesh_sets_polygon_indices!.data:0x531f8",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_points_02!.data:0x5323c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_points_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_vectors_02!.data:0x5329c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_vectors_02"
+    }
+  ]
+}

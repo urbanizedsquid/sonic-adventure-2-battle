@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "chaoKeyChildPolygonCommands!.data:0x7e6d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_chaoKeyChildPolygonCommands"
+    },
+    {
+      "symbol": "chaoKeyChildVertexCommands!.data:0x7e708",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_shared_data100_7_e678_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "chaoKeyModelVertexCommands!.data:0x7e93c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_shared_data100_7_e678_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "chaoKeyRootPolygonCommands!.data:0x7e7c4",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_chaoKeyRootPolygonCommands"
+    }
+  ]
+}

@@ -1,0 +1,9914 @@
+#include "assets/stg32D/scene_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+extern Uint8 meteor_herd_scene_models_byte_stream_02[64];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_50[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_126[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_127[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_138[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_139[160];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_50[2];
+extern GJS_MODEL meteor_herd_scene_models_50_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_50;
+extern NJS_POINT3 meteor_herd_scene_models_points_51[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_03[96];
+extern Uint32 meteor_herd_scene_models_unsigned_words_51[32];
+extern NJS_TEX meteor_herd_scene_models_texcoords_51[58];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_51[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_128[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_129[2];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_130[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_140[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_141[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_142[160];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_51[3];
+extern GJS_MODEL meteor_herd_scene_models_51_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_51;
+extern NJS_POINT3 meteor_herd_scene_models_points_52[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_52[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_52[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_52[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_131[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_143[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_144[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_52[2];
+extern GJS_MODEL meteor_herd_scene_models_52_model;
+extern Uint8 meteor_herd_scene_models_byte_stream_04[32];
+extern GJS_OBJECT meteor_herd_scene_models_object_52;
+extern NJS_POINT3 meteor_herd_scene_models_points_53[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_53[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_53[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_53[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_132[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_133[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_145[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_05[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_146[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_53[2];
+extern GJS_MODEL meteor_herd_scene_models_53_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_53;
+extern NJS_POINT3 meteor_herd_scene_models_points_54[10];
+extern Uint32 meteor_herd_scene_models_unsigned_words_54[10];
+extern NJS_TEX meteor_herd_scene_models_texcoords_54[10];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_54[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_134[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_135[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_147[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_148[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_54[2];
+extern GJS_MODEL meteor_herd_scene_models_54_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_54;
+extern NJS_POINT3 meteor_herd_scene_models_points_55[48];
+extern Uint8 meteor_herd_scene_models_byte_stream_06[32];
+extern Uint32 meteor_herd_scene_models_unsigned_words_55[48];
+extern NJS_TEX meteor_herd_scene_models_texcoords_55[52];
+extern Uint8 meteor_herd_scene_models_byte_stream_07[64];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_55[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_136[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_149[192];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_55[1];
+extern GJS_MODEL meteor_herd_scene_models_55_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_55;
+extern NJS_POINT3 meteor_herd_scene_models_points_56[38];
+extern Uint8 meteor_herd_scene_models_byte_stream_08[32];
+extern Uint32 meteor_herd_scene_models_unsigned_words_56[38];
+extern NJS_TEX meteor_herd_scene_models_texcoords_56[82];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_02[7];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_56[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_137[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_138[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_139[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_140[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_141[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_150[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_151[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_152[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_153[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_154[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_56[5];
+extern GJS_MODEL meteor_herd_scene_models_56_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_56;
+extern NJS_POINT3 meteor_herd_scene_models_points_57[8];
+extern Uint32 meteor_herd_scene_models_unsigned_words_57[8];
+extern NJS_TEX meteor_herd_scene_models_texcoords_57[8];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_57[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_142[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_143[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_155[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_156[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_57[2];
+extern GJS_MODEL meteor_herd_scene_models_57_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_57;
+extern NJS_POINT3 meteor_herd_scene_models_points_58[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_58[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_58[16];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_58[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_144[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_145[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_157[32];
+extern GJS_MODEL meteor_herd_scene_models_model_02;
+extern Uint8 meteor_herd_scene_models_byte_stream_158[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_58[2];
+extern GJS_MODEL meteor_herd_scene_models_58_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_58;
+extern NJS_POINT3 meteor_herd_scene_models_points_59[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_59[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_59[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_59[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_146[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_147[1];
+extern GJS_OBJECT meteor_herd_scene_models_object_02;
+extern Uint8 meteor_herd_scene_models_byte_stream_159[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_160[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_59[2];
+extern GJS_MODEL meteor_herd_scene_models_59_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_59;
+extern NJS_POINT3 meteor_herd_scene_models_points_60[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_60[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_60[16];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_60[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_148[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_149[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_161[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_162[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_60[2];
+extern GJS_MODEL meteor_herd_scene_models_60_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_60;
+extern NJS_POINT3 meteor_herd_scene_models_points_61[29];
+extern NJS_POINT3 meteor_herd_scene_models_points_03[54];
+extern Uint32 meteor_herd_scene_models_unsigned_words_61[29];
+extern NJS_TEX meteor_herd_scene_models_texcoords_61[62];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_61[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_150[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_151[2];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_152[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_153[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_154[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_163[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_164[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_165[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_166[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_167[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_61[5];
+extern GJS_MODEL meteor_herd_scene_models_61_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_61;
+extern NJS_POINT3 meteor_herd_scene_models_points_62[170];
+extern Uint32 meteor_herd_scene_models_unsigned_words_62[170];
+extern NJS_TEX meteor_herd_scene_models_texcoords_62[220];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_62[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_155[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_156[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_157[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_158[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_168[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_169[416];
+extern Uint8 meteor_herd_scene_models_byte_stream_170[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_171[192];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_62[4];
+extern GJS_MODEL meteor_herd_scene_models_62_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_62;
+extern NJS_POINT3 meteor_herd_scene_models_points_63[287];
+extern Uint32 meteor_herd_scene_models_unsigned_words_63[287];
+extern Uint32 meteor_herd_scene_models_unsigned_words_03[54];
+extern NJS_TEX meteor_herd_scene_models_texcoords_63[376];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_63[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_159[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_160[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_161[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_162[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_163[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_164[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_165[2];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_166[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_167[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_168[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_172[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_173[256];
+extern Uint8 meteor_herd_scene_models_byte_stream_174[768];
+extern Uint8 meteor_herd_scene_models_byte_stream_175[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_176[256];
+extern NJS_TEX meteor_herd_scene_models_texcoords_03[62];
+extern Uint8 meteor_herd_scene_models_byte_stream_177[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_178[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_179[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_180[320];
+extern Uint8 meteor_herd_scene_models_byte_stream_181[160];
+extern Uint8 meteor_herd_scene_models_byte_stream_182[160];
+extern Uint8 meteor_herd_scene_models_byte_stream_183[448];
+extern Uint8 meteor_herd_scene_models_byte_stream_184[160];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_63[13];
+extern GJS_MODEL meteor_herd_scene_models_model_63;
+extern GJS_OBJECT meteor_herd_scene_models_object_63;
+extern NJS_POINT3 meteor_herd_scene_models_points_64[27];
+extern Uint32 meteor_herd_scene_models_unsigned_words_64[27];
+extern NJS_TEX meteor_herd_scene_models_texcoords_64[29];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_64[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_169[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_170[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_171[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_185[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_186[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_187[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_64[3];
+extern GJS_MODEL meteor_herd_scene_models_model_64;
+extern GJS_OBJECT meteor_herd_scene_models_object_64;
+extern NJS_POINT3 meteor_herd_scene_models_points_65[39];
+extern Uint32 meteor_herd_scene_models_unsigned_words_65[39];
+extern NJS_TEX meteor_herd_scene_models_texcoords_65[41];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_65[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_172[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_173[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_174[1];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_03[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_175[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_176[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_188[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_189[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_190[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_191[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_192[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_65[5];
+extern GJS_MODEL meteor_herd_scene_models_model_65;
+extern GJS_OBJECT meteor_herd_scene_models_object_65;
+extern NJS_POINT3 meteor_herd_scene_models_points_66[68];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_08[10];
+extern Uint32 meteor_herd_scene_models_unsigned_words_66[68];
+extern NJS_TEX meteor_herd_scene_models_texcoords_66[128];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_66[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_177[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_178[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_179[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_180[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_181[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_193[160];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_09[2];
+extern Uint8 meteor_herd_scene_models_byte_stream_194[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_195[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_196[64];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_10[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_197[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_198[160];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_66[6];
+extern GJS_MODEL meteor_herd_scene_models_model_66;
+extern GJS_OBJECT meteor_herd_scene_models_object_66;
+extern Uint8 meteor_herd_scene_models_byte_stream_09[32];
+extern NJS_POINT3 meteor_herd_scene_models_points_67[18];
+extern Uint32 meteor_herd_scene_models_unsigned_words_67[18];
+extern NJS_TEX meteor_herd_scene_models_texcoords_67[18];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_67[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_182[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_10[64];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_183[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_199[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_200[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_67[2];
+extern GJS_MODEL meteor_herd_scene_models_model_67;
+extern GJS_OBJECT meteor_herd_scene_models_object_67;
+extern NJS_POINT3 meteor_herd_scene_models_points_68[21];
+extern Uint32 meteor_herd_scene_models_unsigned_words_68[21];
+extern NJS_TEX meteor_herd_scene_models_texcoords_68[36];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_68[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_184[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_185[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_186[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_201[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_202[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_203[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_11[160];
+extern Uint8 meteor_herd_scene_models_byte_stream_204[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_205[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_68[5];
+extern GJS_MODEL meteor_herd_scene_models_model_68;
+extern GJS_OBJECT meteor_herd_scene_models_object_68;
+extern NJS_POINT3 meteor_herd_scene_models_points_69[6];
+extern Uint32 meteor_herd_scene_models_unsigned_words_69[6];
+extern NJS_TEX meteor_herd_scene_models_texcoords_69[6];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_69[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_187[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_206[32];
+extern GJS_MESHSET meteor_herd_scene_models_transparent_mesh_sets_01[1];
+extern GJS_MODEL meteor_herd_scene_models_model_69;
+extern GJS_OBJECT meteor_herd_scene_models_object_69;
+extern NJS_POINT3 meteor_herd_scene_models_points_70[6];
+extern Uint32 meteor_herd_scene_models_unsigned_words_70[6];
+extern NJS_TEX meteor_herd_scene_models_texcoords_70[6];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_70[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_188[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_207[32];
+extern GJS_MESHSET meteor_herd_scene_models_transparent_mesh_sets_02[1];
+extern GJS_MODEL meteor_herd_scene_models_model_70;
+extern GJS_OBJECT meteor_herd_scene_models_object_70;
+extern NJS_POINT3 meteor_herd_scene_models_points_71[16];
+extern Uint32 meteor_herd_scene_models_unsigned_words_71[16];
+extern NJS_TEX meteor_herd_scene_models_texcoords_71[32];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_71[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_189[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_190[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_208[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_209[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_69[2];
+extern GJS_MODEL meteor_herd_scene_models_71_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_71;
+extern NJS_POINT3 meteor_herd_scene_models_points_72[16];
+extern Uint32 meteor_herd_scene_models_unsigned_words_72[16];
+extern NJS_TEX meteor_herd_scene_models_texcoords_72[32];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_72[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_191[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_192[1];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_03[3];
+extern Uint8 meteor_herd_scene_models_byte_stream_210[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_211[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_70[2];
+extern GJS_MODEL meteor_herd_scene_models_model_72;
+extern GJS_OBJECT meteor_herd_scene_models_object_72;
+extern NJS_POINT3 meteor_herd_scene_models_points_73[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_73[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_73[20];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_73[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_193[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_194[1];
+extern GJS_MODEL meteor_herd_scene_models_model_03;
+extern Uint8 meteor_herd_scene_models_byte_stream_212[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_213[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_214[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_71[3];
+extern GJS_MODEL meteor_herd_scene_models_73_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_73;
+extern NJS_POINT3 meteor_herd_scene_models_points_74[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_74[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_74[20];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_74[4];
+extern GJS_OBJECT meteor_herd_scene_models_object_03;
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_195[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_196[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_215[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_216[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_217[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_72[3];
+extern GJS_MODEL meteor_herd_scene_models_74_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_74;
+extern NJS_POINT3 meteor_herd_scene_models_points_75[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_75[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_75[20];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_75[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_197[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_198[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_04[12];
+extern Uint8 meteor_herd_scene_models_byte_stream_218[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_219[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_220[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_73[3];
+extern GJS_MODEL meteor_herd_scene_models_model_75;
+extern GJS_OBJECT meteor_herd_scene_models_object_75;
+extern NJS_POINT3 meteor_herd_scene_models_points_76[24];
+extern Uint32 meteor_herd_scene_models_unsigned_words_76[24];
+extern NJS_TEX meteor_herd_scene_models_texcoords_76[24];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_76[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_199[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_200[2];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_201[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_221[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_222[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_223[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_74[3];
+extern GJS_MODEL meteor_herd_scene_models_model_76;
+extern GJS_OBJECT meteor_herd_scene_models_object_76;
+extern NJS_POINT3 meteor_herd_scene_models_points_77[10];
+extern Uint32 meteor_herd_scene_models_unsigned_words_77[10];
+extern NJS_TEX meteor_herd_scene_models_texcoords_77[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_77[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_202[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_203[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_224[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_225[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_75[2];
+extern GJS_MODEL meteor_herd_scene_models_model_77;
+extern GJS_OBJECT meteor_herd_scene_models_object_77;
+extern NJS_POINT3 meteor_herd_scene_models_points_78[68];
+extern Uint32 meteor_herd_scene_models_unsigned_words_04[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_78[68];
+extern NJS_TEX meteor_herd_scene_models_texcoords_78[90];
+extern NJS_TEX meteor_herd_scene_models_texcoords_04[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_78[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_204[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_205[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_206[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_207[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_208[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_226[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_227[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_228[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_229[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_230[64];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_04[4];
+extern Uint8 meteor_herd_scene_models_byte_stream_231[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_76[6];
+extern GJS_MODEL meteor_herd_scene_models_78_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_78;
+extern NJS_POINT3 meteor_herd_scene_models_points_79[40];
+extern Uint32 meteor_herd_scene_models_unsigned_words_79[40];
+extern NJS_TEX meteor_herd_scene_models_texcoords_79[44];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_11[10];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_79[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_209[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_210[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_211[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_212[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_213[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_232[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_233[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_234[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_235[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_236[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_77[5];
+extern GJS_MODEL meteor_herd_scene_models_model_79;
+extern GJS_OBJECT meteor_herd_scene_models_object_79;
+extern NJS_POINT3 meteor_herd_scene_models_points_80[8];
+extern Uint32 meteor_herd_scene_models_unsigned_words_80[8];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_80[3];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_214[7];
+extern Uint8 meteor_herd_scene_models_byte_stream_237[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_78[1];
+extern GJS_MODEL meteor_herd_scene_models_80_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_80;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_01[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_01_polygon_indices[198];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_12[1];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_01[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_81[86];
+extern Uint8 meteor_herd_scene_models_byte_stream_12[64];
+extern NJS_MODEL meteor_herd_scene_models_81_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_81;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_02[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_13[32];
+extern Sint16 meteor_herd_scene_models_mesh_sets_02_polygon_indices[64];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_02[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_82[33];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_04[2];
+extern NJS_MODEL meteor_herd_scene_models_82_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_82;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_03[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_03_polygon_indices[50];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_03[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_83[24];
+extern GJS_MODEL meteor_herd_scene_models_model_04;
+extern NJS_MODEL meteor_herd_scene_models_83_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_83;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_04[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_04_polygon_indices[172];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_04[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_84[78];
+extern GJS_OBJECT meteor_herd_scene_models_object_04;
+extern NJS_POINT3 meteor_herd_scene_models_points_05[18];
+extern NJS_MODEL meteor_herd_scene_models_84_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_84;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_05[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_05_polygon_indices[80];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_05[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_85[38];
+extern NJS_MODEL meteor_herd_scene_models_85_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_85;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_06[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_06_polygon_indices[170];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_06[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_86[77];
+extern NJS_MODEL meteor_herd_scene_models_86_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_86;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_07[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_07_polygon_indices[28];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_07[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_87[16];
+extern NJS_MODEL meteor_herd_scene_models_model_87;
+extern NJS_OBJECT meteor_herd_scene_models_object_87;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_08[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_08_polygon_indices[166];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_08[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_88[75];
+extern Uint32 meteor_herd_scene_models_unsigned_words_05[18];
+extern NJS_MODEL meteor_herd_scene_models_88_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_88;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_09[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_09_polygon_indices[20];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_09[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_89[16];
+extern NJS_MODEL meteor_herd_scene_models_model_89;
+extern NJS_OBJECT meteor_herd_scene_models_object_89;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_10[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_10_polygon_indices[104];
+extern NJS_TEX meteor_herd_scene_models_texcoords_05[18];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_10[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_90[42];
+extern NJS_MODEL meteor_herd_scene_models_model_90;
+extern NJS_OBJECT meteor_herd_scene_models_object_90;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_11[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_11_polygon_indices[40];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_11[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_91[18];
+extern NJS_MODEL meteor_herd_scene_models_model_91;
+extern NJS_OBJECT meteor_herd_scene_models_object_91;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_12[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_12_polygon_indices[20];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_12[1];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_05[4];
+extern NJS_POINT3 meteor_herd_scene_models_points_92[11];
+extern NJS_MODEL meteor_herd_scene_models_92_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_92;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_13[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_13_polygon_indices[252];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_13[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_93[108];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_13[10];
+extern NJS_MODEL meteor_herd_scene_models_93_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_93;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_14[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_14_polygon_indices[8];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_14[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_94[6];
+extern NJS_MODEL meteor_herd_scene_models_model_94;
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_14[1];
+extern NJS_OBJECT meteor_herd_scene_models_object_94;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_15[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_15_polygon_indices[60];
+extern Uint8 meteor_herd_scene_models_byte_stream_14[64];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_15[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_95[36];
+extern NJS_MODEL meteor_herd_scene_models_95_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_95;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_16[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_16_polygon_indices[42];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_16[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_96[16];
+extern NJS_MODEL meteor_herd_scene_models_model_96;
+extern NJS_OBJECT meteor_herd_scene_models_object_96;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_17[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_15[32];
+extern Sint16 meteor_herd_scene_models_mesh_sets_17_polygon_indices[60];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_17[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_97[36];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_05[2];
+extern NJS_MODEL meteor_herd_scene_models_97_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_97;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_18[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_18_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_18[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_98[10];
+extern NJS_MODEL meteor_herd_scene_models_model_98;
+extern NJS_OBJECT meteor_herd_scene_models_object_98;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_19[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_19_polygon_indices[24];
+extern GJS_MODEL meteor_herd_scene_models_05_model;
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_19[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_99[20];
+extern NJS_MODEL meteor_herd_scene_models_model_99;
+extern NJS_OBJECT meteor_herd_scene_models_object_99;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_20[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_20_polygon_indices[26];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_20[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_100[24];
+extern GJS_OBJECT meteor_herd_scene_models_object_05;
+extern NJS_MODEL meteor_herd_scene_models_100_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_100;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_21[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_21_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_21[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_101[12];
+extern NJS_MODEL meteor_herd_scene_models_101_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_101;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_22[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_22_polygon_indices[50];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_22[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_102[24];
+extern NJS_POINT3 meteor_herd_scene_models_points_06[48];
+extern NJS_MODEL meteor_herd_scene_models_102_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_102;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_23[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_23_polygon_indices[78];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_23[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_103[40];
+extern NJS_MODEL meteor_herd_scene_models_model_103;
+extern NJS_OBJECT meteor_herd_scene_models_object_103;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_24[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_24_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_24[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_104[8];
+extern NJS_MODEL meteor_herd_scene_models_104_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_104;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_25[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_25_polygon_indices[16];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_25[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_105[14];
+extern NJS_MODEL meteor_herd_scene_models_model_105;
+extern NJS_OBJECT meteor_herd_scene_models_object_105;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_26[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_26_polygon_indices[40];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_26[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_106[27];
+extern NJS_MODEL meteor_herd_scene_models_106_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_106;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_27[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_27_polygon_indices[140];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_27[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_107[88];
+extern NJS_MODEL meteor_herd_scene_models_107_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_107;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_28[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_28_polygon_indices[8];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_28[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_108[6];
+extern NJS_MODEL meteor_herd_scene_models_108_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_108;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_29[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_29_polygon_indices[22];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_29[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_109[12];
+extern NJS_MODEL meteor_herd_scene_models_109_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_109;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_30[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_30_polygon_indices[52];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_30[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_110[21];
+extern NJS_MODEL meteor_herd_scene_models_model_110;
+extern NJS_OBJECT meteor_herd_scene_models_object_110;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_31[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_31_polygon_indices[38];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_31[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_111[24];
+extern NJS_MODEL meteor_herd_scene_models_111_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_111;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_32[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_32_polygon_indices[44];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_32[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_112[32];
+extern NJS_MODEL meteor_herd_scene_models_112_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_112;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_33[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_33_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_33[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_113[12];
+extern NJS_MODEL meteor_herd_scene_models_113_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_113;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_34[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_34_polygon_indices[58];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_34[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_114[26];
+extern NJS_MODEL meteor_herd_scene_models_114_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_114;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_35[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_35_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_35[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_115[8];
+extern NJS_MODEL meteor_herd_scene_models_115_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_115;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_36[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_36_polygon_indices[24];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_36[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_116[22];
+extern NJS_MODEL meteor_herd_scene_models_116_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_116;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_37[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_37_polygon_indices[26];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_37[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_117[20];
+extern NJS_MODEL meteor_herd_scene_models_117_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_117;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_38[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_38_polygon_indices[140];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_38[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_118[88];
+extern NJS_MODEL meteor_herd_scene_models_118_model;
+extern Uint32 meteor_herd_scene_models_unsigned_words_06[48];
+extern NJS_OBJECT meteor_herd_scene_models_object_118;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_39[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_39_polygon_indices[8];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_39[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_119[6];
+extern NJS_MODEL meteor_herd_scene_models_119_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_119;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_40[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_40_polygon_indices[22];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_40[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_120[12];
+extern NJS_MODEL meteor_herd_scene_models_120_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_120;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_41[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_41_polygon_indices[42];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_41[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_121[24];
+extern NJS_MODEL meteor_herd_scene_models_model_121;
+extern NJS_OBJECT meteor_herd_scene_models_object_121;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_42[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_42_polygon_indices[48];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_42[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_122[34];
+extern NJS_MODEL meteor_herd_scene_models_122_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_122;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_43[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_43_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_43[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_123[12];
+extern NJS_MODEL meteor_herd_scene_models_123_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_123;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_44[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_44_polygon_indices[34];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_44[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_124[20];
+extern NJS_MODEL meteor_herd_scene_models_model_124;
+extern NJS_OBJECT meteor_herd_scene_models_object_124;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_45[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_45_polygon_indices[8];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_45[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_125[6];
+extern NJS_MODEL meteor_herd_scene_models_125_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_125;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_46[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_46_polygon_indices[18];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_46[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_126[12];
+extern NJS_MODEL meteor_herd_scene_models_126_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_126;
+extern NJS_TEX meteor_herd_scene_models_texcoords_06[96];
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_47[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_47_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_47[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_127[12];
+extern NJS_MODEL meteor_herd_scene_models_127_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_127;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_48[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_48_polygon_indices[8];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_48[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_128[6];
+extern NJS_MODEL meteor_herd_scene_models_128_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_128;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_49[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_49_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_49[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_129[9];
+extern NJS_MODEL meteor_herd_scene_models_129_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_129;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_50[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_50_polygon_indices[18];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_50[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_130[12];
+extern NJS_MODEL meteor_herd_scene_models_130_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_130;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_51[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_51_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_51[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_131[8];
+extern NJS_MODEL meteor_herd_scene_models_131_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_131;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_52[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_52_polygon_indices[144];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_52[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_132[72];
+extern NJS_MODEL meteor_herd_scene_models_132_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_132;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_53[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_53_polygon_indices[168];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_53[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_133[64];
+extern char meteor_herd_scene_models_et64_3_texture_name[7];
+extern NJS_MODEL meteor_herd_scene_models_model_133;
+extern NJS_OBJECT meteor_herd_scene_models_object_133;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_54[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_54_polygon_indices[90];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_54[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_134[40];
+extern NJS_MODEL meteor_herd_scene_models_model_134;
+extern NJS_OBJECT meteor_herd_scene_models_object_134;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_55[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_55_polygon_indices[22];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_55[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_135[11];
+extern NJS_MODEL meteor_herd_scene_models_model_135;
+extern NJS_OBJECT meteor_herd_scene_models_object_135;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_56[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_56_polygon_indices[60];
+extern char meteor_herd_scene_models_meteo128_10_texture_name[12];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_56[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_136[36];
+extern NJS_MODEL meteor_herd_scene_models_model_136;
+extern NJS_OBJECT meteor_herd_scene_models_object_136;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_57[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_57_polygon_indices[134];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_57[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_137[49];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_06[4];
+extern NJS_MODEL meteor_herd_scene_models_137_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_137;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_58[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_58_polygon_indices[8];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_58[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_138[6];
+extern NJS_MODEL meteor_herd_scene_models_model_138;
+extern NJS_OBJECT meteor_herd_scene_models_object_138;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_59[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_59_polygon_indices[30];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_59[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_139[21];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_15[10];
+extern NJS_MODEL meteor_herd_scene_models_model_139;
+extern NJS_OBJECT meteor_herd_scene_models_object_139;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_60[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_60_polygon_indices[36];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_60[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_140[34];
+extern NJS_MODEL meteor_herd_scene_models_140_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_140;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_61[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_61_polygon_indices[70];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_61[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_141[51];
+extern char meteor_herd_scene_models_meteo128_11_texture_name[12];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_16[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_17[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_16[96];
+extern NJS_MODEL meteor_herd_scene_models_model_141;
+extern NJS_OBJECT meteor_herd_scene_models_object_141;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_62[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_62_polygon_indices[36];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_62[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_142[34];
+extern NJS_MODEL meteor_herd_scene_models_142_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_142;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_63[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_63_polygon_indices[36];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_63[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_143[34];
+extern NJS_MODEL meteor_herd_scene_models_143_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_143;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_64[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_64_polygon_indices[36];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_64[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_17[96];
+extern NJS_POINT3 meteor_herd_scene_models_points_144[34];
+extern NJS_MODEL meteor_herd_scene_models_144_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_144;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_65[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_65_polygon_indices[14];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_65[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_145[9];
+extern NJS_MODEL meteor_herd_scene_models_model_145;
+extern NJS_OBJECT meteor_herd_scene_models_object_145;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_66[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_66_polygon_indices[60];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_66[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_146[36];
+extern char meteor_herd_scene_models_meteo128_12_texture_name[12];
+extern NJS_MODEL meteor_herd_scene_models_146_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_146;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_67[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_67_polygon_indices[18];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_67[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_18[96];
+extern NJS_POINT3 meteor_herd_scene_models_points_147[15];
+extern NJS_MODEL meteor_herd_scene_models_147_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_147;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_68[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_68_polygon_indices[12];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_68[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_148[8];
+extern NJS_MODEL meteor_herd_scene_models_148_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_148;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_69[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_69_polygon_indices[40];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_69[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_149[28];
+extern NJS_MODEL meteor_herd_scene_models_149_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_149;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_70[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_70_polygon_indices[60];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_70[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_150[33];
+extern Uint8 meteor_herd_scene_models_byte_stream_19[96];
+extern NJS_MODEL meteor_herd_scene_models_150_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_150;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_71[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_71_polygon_indices[12];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_71[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_151[10];
+extern NJS_MODEL meteor_herd_scene_models_151_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_151;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_72[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_72_polygon_indices[52];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_72[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_152[31];
+extern char meteor_herd_scene_models_meteo128_2_texture_name[11];
+extern NJS_MODEL meteor_herd_scene_models_152_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_152;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_73[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_73_polygon_indices[12];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_73[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_153[8];
+extern NJS_MODEL meteor_herd_scene_models_153_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_153;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_74[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_74_polygon_indices[18];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_74[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_154[16];
+extern Uint8 meteor_herd_scene_models_byte_stream_20[96];
+extern NJS_MODEL meteor_herd_scene_models_154_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_154;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_75[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_75_polygon_indices[12];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_75[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_155[10];
+extern NJS_MODEL meteor_herd_scene_models_155_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_155;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_76[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_76_polygon_indices[24];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_76[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_156[15];
+extern NJS_MODEL meteor_herd_scene_models_156_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_156;
+extern NJS_MATERIAL meteor_herd_scene_models_ninja_materials_77[1];
+extern Sint16 meteor_herd_scene_models_mesh_sets_77_polygon_indices[142];
+extern NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_77[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_157[70];
+extern Uint8 meteor_herd_scene_models_byte_stream_21[96];
+extern NJS_MODEL meteor_herd_scene_models_model_157;
+extern NJS_OBJECT meteor_herd_scene_models_object_157;
+extern NJS_POINT3 meteor_herd_scene_models_points_158[414];
+extern char meteor_herd_scene_models_meteo128_3_texture_name[11];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_06[6];
+extern GJS_MODEL meteor_herd_scene_models_06_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_06;
+extern char meteor_herd_scene_models_meteo128_4_texture_name[11];
+extern NJS_POINT3 meteor_herd_scene_models_points_07[36];
+extern Uint32 meteor_herd_scene_models_unsigned_words_81[414];
+extern char meteor_herd_scene_models_meteo128_5_texture_name[11];
+extern NJS_TEX meteor_herd_scene_models_texcoords_80[526];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_81[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_215[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_216[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_217[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_218[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_219[2];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_220[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_221[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_222[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_223[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_224[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_225[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_226[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_238[512];
+extern Uint8 meteor_herd_scene_models_byte_stream_239[736];
+extern char meteor_herd_scene_models_meteo128_6_texture_name[11];
+extern Uint8 meteor_herd_scene_models_byte_stream_240[160];
+extern Uint8 meteor_herd_scene_models_byte_stream_241[288];
+extern Uint8 meteor_herd_scene_models_byte_stream_242[256];
+extern Uint32 meteor_herd_scene_models_unsigned_words_07[36];
+extern Uint8 meteor_herd_scene_models_byte_stream_243[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_244[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_245[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_246[640];
+extern Uint8 meteor_herd_scene_models_byte_stream_247[736];
+extern Uint8 meteor_herd_scene_models_byte_stream_248[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_249[224];
+extern char meteor_herd_scene_models_meteo128_7_texture_name[11];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_79[12];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_227[10];
+extern NJS_TEX meteor_herd_scene_models_texcoords_07[56];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_228[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_250[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_251[224];
+extern GJS_MESHSET meteor_herd_scene_models_transparent_mesh_sets_03[2];
+extern GJS_MODEL meteor_herd_scene_models_model_158;
+extern GJS_OBJECT meteor_herd_scene_models_object_158;
+extern GJS_OBJECT meteor_herd_scene_models_object_159;
+extern GJS_OBJECT meteor_herd_scene_models_object_160;
+extern GJS_OBJECT meteor_herd_scene_models_object_161;
+extern GJS_OBJECT meteor_herd_scene_models_object_162;
+extern GJS_OBJECT meteor_herd_scene_models_object_163;
+extern GJS_OBJECT meteor_herd_scene_models_object_164;
+extern GJS_OBJECT meteor_herd_scene_models_object_165;
+extern GJS_OBJECT meteor_herd_scene_models_object_166;
+extern GJS_OBJECT meteor_herd_scene_models_object_167;
+extern GJS_OBJECT meteor_herd_scene_models_object_168;
+extern GJS_OBJECT meteor_herd_scene_models_object_169;
+extern GJS_OBJECT meteor_herd_scene_models_object_170;
+extern GJS_OBJECT meteor_herd_scene_models_object_171;
+extern GJS_OBJECT meteor_herd_scene_models_object_172;
+extern GJS_OBJECT meteor_herd_scene_models_object_173;
+extern GJS_OBJECT meteor_herd_scene_models_object_174;
+extern GJS_OBJECT meteor_herd_scene_models_object_175;
+extern GJS_OBJECT meteor_herd_scene_models_object_176;
+extern GJS_OBJECT meteor_herd_scene_models_object_177;
+extern GJS_OBJECT meteor_herd_scene_models_object_178;
+extern GJS_OBJECT meteor_herd_scene_models_object_179;
+extern GJS_OBJECT meteor_herd_scene_models_object_180;
+extern GJS_OBJECT meteor_herd_scene_models_object_181;
+extern GJS_OBJECT meteor_herd_scene_models_object_182;
+extern GJS_OBJECT meteor_herd_scene_models_object_183;
+extern GJS_OBJECT meteor_herd_scene_models_object_184;
+extern GJS_OBJECT meteor_herd_scene_models_object_185;
+extern GJS_OBJECT meteor_herd_scene_models_object_186;
+extern GJS_OBJECT meteor_herd_scene_models_object_187;
+extern GJS_OBJECT meteor_herd_scene_models_object_188;
+extern GJS_OBJECT meteor_herd_scene_models_object_189;
+extern GJS_OBJECT meteor_herd_scene_models_object_190;
+extern GJS_OBJECT meteor_herd_scene_models_object_191;
+extern GJS_OBJECT meteor_herd_scene_models_object_192;
+extern GJS_OBJECT meteor_herd_scene_models_object_193;
+extern GJS_OBJECT meteor_herd_scene_models_object_194;
+extern GJS_OBJECT meteor_herd_scene_models_object_195;
+extern GJS_OBJECT meteor_herd_scene_models_object_196;
+extern GJS_OBJECT meteor_herd_scene_models_object_197;
+extern char meteor_herd_scene_models_meteo128_8_texture_name[11];
+extern GJS_OBJECT meteor_herd_scene_models_object_198;
+extern GJS_OBJECT meteor_herd_scene_models_object_199;
+extern GJS_OBJECT meteor_herd_scene_models_object_200;
+extern GJS_OBJECT meteor_herd_scene_models_object_201;
+extern GJS_OBJECT meteor_herd_scene_models_object_202;
+extern GJS_OBJECT meteor_herd_scene_models_object_203;
+extern GJS_OBJECT meteor_herd_scene_models_object_204;
+extern GJS_OBJECT meteor_herd_scene_models_object_205;
+extern GJS_OBJECT meteor_herd_scene_models_object_206;
+extern GJS_OBJECT meteor_herd_scene_models_object_207;
+extern GJS_OBJECT meteor_herd_scene_models_object_208;
+extern GJS_OBJECT meteor_herd_scene_models_object_209;
+extern GJS_OBJECT meteor_herd_scene_models_object_210;
+extern GJS_OBJECT meteor_herd_scene_models_object_211;
+extern GJS_OBJECT meteor_herd_scene_models_object_212;
+extern GJS_OBJECT meteor_herd_scene_models_object_213;
+extern GJS_OBJECT meteor_herd_scene_models_object_214;
+extern GJS_OBJECT meteor_herd_scene_models_object_215;
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_07[4];
+extern GJS_OBJECT meteor_herd_scene_models_object_216;
+extern GJS_OBJECT meteor_herd_scene_models_object_217;
+extern GJS_OBJECT meteor_herd_scene_models_object_218;
+extern GJS_OBJECT meteor_herd_scene_models_object_219;
+extern GJS_OBJECT meteor_herd_scene_models_object_220;
+extern GJS_OBJECT meteor_herd_scene_models_object_221;
+extern GJS_OBJECT meteor_herd_scene_models_object_222;
+extern GJS_OBJECT meteor_herd_scene_models_object_223;
+extern GJS_OBJECT meteor_herd_scene_models_object_224;
+extern GJS_OBJECT meteor_herd_scene_models_object_225;
+extern GJS_OBJECT meteor_herd_scene_models_object_226;
+extern GJS_OBJECT meteor_herd_scene_models_object_227;
+extern GJS_OBJECT meteor_herd_scene_models_object_228;
+extern GJS_OBJECT meteor_herd_scene_models_object_229;
+extern GJS_OBJECT meteor_herd_scene_models_object_230;
+extern GJS_OBJECT meteor_herd_scene_models_object_231;
+extern GJS_OBJECT meteor_herd_scene_models_object_232;
+extern GJS_OBJECT meteor_herd_scene_models_object_233;
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_18[10];
+extern GJS_OBJECT meteor_herd_scene_models_object_234;
+extern GJS_OBJECT meteor_herd_scene_models_object_235;
+extern GJS_OBJECT meteor_herd_scene_models_object_236;
+extern GJS_OBJECT meteor_herd_scene_models_object_237;
+extern GJS_OBJECT meteor_herd_scene_models_object_238;
+extern GJS_OBJECT meteor_herd_scene_models_object_239;
+extern GJS_OBJECT meteor_herd_scene_models_object_240;
+extern GJS_OBJECT meteor_herd_scene_models_object_241;
+extern GJS_OBJECT meteor_herd_scene_models_object_242;
+extern GJS_OBJECT meteor_herd_scene_models_object_243;
+extern GJS_OBJECT meteor_herd_scene_models_object_244;
+extern GJS_OBJECT meteor_herd_scene_models_object_245;
+extern GJS_OBJECT meteor_herd_scene_models_object_246;
+extern GJS_OBJECT meteor_herd_scene_models_object_247;
+extern GJS_OBJECT meteor_herd_scene_models_object_248;
+extern GJS_OBJECT meteor_herd_scene_models_object_249;
+extern GJS_OBJECT meteor_herd_scene_models_object_250;
+extern GJS_OBJECT meteor_herd_scene_models_object_251;
+extern GJS_OBJECT meteor_herd_scene_models_object_252;
+extern char meteor_herd_scene_models_meteo128_9_texture_name[11];
+extern GJS_OBJECT meteor_herd_scene_models_object_253;
+extern GJS_OBJECT meteor_herd_scene_models_object_254;
+extern GJS_OBJECT meteor_herd_scene_models_object_255;
+extern GJS_OBJECT meteor_herd_scene_models_object_256;
+extern GJS_OBJECT meteor_herd_scene_models_object_257;
+extern GJS_OBJECT meteor_herd_scene_models_object_258;
+extern GJS_OBJECT meteor_herd_scene_models_object_259;
+extern GJS_OBJECT meteor_herd_scene_models_object_260;
+extern GJS_OBJECT meteor_herd_scene_models_object_261;
+extern Uint8 meteor_herd_scene_models_byte_stream_22[192];
+extern GJS_OBJECT meteor_herd_scene_models_object_262;
+extern GJS_OBJECT meteor_herd_scene_models_object_263;
+extern GJS_OBJECT meteor_herd_scene_models_object_264;
+extern GJS_OBJECT meteor_herd_scene_models_object_265;
+extern GJS_OBJECT meteor_herd_scene_models_object_266;
+extern GJS_OBJECT meteor_herd_scene_models_object_267;
+extern GJS_OBJECT meteor_herd_scene_models_object_268;
+extern GJS_OBJECT meteor_herd_scene_models_object_269;
+extern GJS_OBJECT meteor_herd_scene_models_object_270;
+extern GJS_OBJECT meteor_herd_scene_models_object_271;
+extern GJS_OBJECT meteor_herd_scene_models_object_272;
+extern NJS_OBJECT meteor_herd_scene_models_object_273;
+extern NJS_OBJECT meteor_herd_scene_models_object_274;
+extern NJS_OBJECT meteor_herd_scene_models_object_275;
+extern NJS_OBJECT meteor_herd_scene_models_object_276;
+extern NJS_OBJECT meteor_herd_scene_models_object_277;
+extern NJS_OBJECT meteor_herd_scene_models_object_278;
+extern NJS_OBJECT meteor_herd_scene_models_object_279;
+extern NJS_OBJECT meteor_herd_scene_models_object_280;
+extern NJS_OBJECT meteor_herd_scene_models_object_281;
+extern NJS_OBJECT meteor_herd_scene_models_object_282;
+extern NJS_OBJECT meteor_herd_scene_models_object_283;
+extern NJS_OBJECT meteor_herd_scene_models_object_284;
+extern NJS_OBJECT meteor_herd_scene_models_object_285;
+extern NJS_OBJECT meteor_herd_scene_models_object_286;
+extern NJS_OBJECT meteor_herd_scene_models_object_287;
+extern NJS_OBJECT meteor_herd_scene_models_object_288;
+extern NJS_OBJECT meteor_herd_scene_models_object_289;
+extern NJS_OBJECT meteor_herd_scene_models_object_290;
+extern NJS_OBJECT meteor_herd_scene_models_object_291;
+extern NJS_OBJECT meteor_herd_scene_models_object_292;
+extern NJS_OBJECT meteor_herd_scene_models_object_293;
+extern NJS_OBJECT meteor_herd_scene_models_object_294;
+extern NJS_OBJECT meteor_herd_scene_models_object_295;
+extern NJS_OBJECT meteor_herd_scene_models_object_296;
+extern NJS_OBJECT meteor_herd_scene_models_object_297;
+extern NJS_OBJECT meteor_herd_scene_models_object_298;
+extern NJS_OBJECT meteor_herd_scene_models_object_299;
+extern NJS_OBJECT meteor_herd_scene_models_object_300;
+extern NJS_OBJECT meteor_herd_scene_models_object_301;
+extern NJS_OBJECT meteor_herd_scene_models_object_302;
+extern NJS_OBJECT meteor_herd_scene_models_object_303;
+extern NJS_OBJECT meteor_herd_scene_models_object_304;
+extern NJS_OBJECT meteor_herd_scene_models_object_305;
+extern NJS_OBJECT meteor_herd_scene_models_object_306;
+extern NJS_OBJECT meteor_herd_scene_models_object_307;
+extern char meteor_herd_scene_models_meteo256_1_texture_name[11];
+extern NJS_OBJECT meteor_herd_scene_models_object_308;
+extern NJS_OBJECT meteor_herd_scene_models_object_309;
+extern NJS_OBJECT meteor_herd_scene_models_object_310;
+extern NJS_OBJECT meteor_herd_scene_models_object_311;
+extern NJS_OBJECT meteor_herd_scene_models_object_312;
+extern NJS_OBJECT meteor_herd_scene_models_object_313;
+extern NJS_OBJECT meteor_herd_scene_models_object_314;
+extern NJS_OBJECT meteor_herd_scene_models_object_315;
+extern NJS_OBJECT meteor_herd_scene_models_object_316;
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_07[1];
+extern NJS_OBJECT meteor_herd_scene_models_object_317;
+extern NJS_OBJECT meteor_herd_scene_models_object_318;
+extern NJS_OBJECT meteor_herd_scene_models_object_319;
+extern NJS_OBJECT meteor_herd_scene_models_object_320;
+extern NJS_OBJECT meteor_herd_scene_models_object_321;
+extern GJS_MODEL meteor_herd_scene_models_07_model;
+extern NJS_OBJECT meteor_herd_scene_models_object_322;
+extern NJS_OBJECT meteor_herd_scene_models_object_323;
+extern NJS_OBJECT meteor_herd_scene_models_object_324;
+extern NJS_OBJECT meteor_herd_scene_models_object_325;
+extern NJS_OBJECT meteor_herd_scene_models_object_326;
+extern NJS_OBJECT meteor_herd_scene_models_object_327;
+extern NJS_OBJECT meteor_herd_scene_models_object_328;
+extern NJS_OBJECT meteor_herd_scene_models_object_329;
+extern NJS_OBJECT meteor_herd_scene_models_object_330;
+extern NJS_OBJECT meteor_herd_scene_models_object_331;
+extern GJS_OBJECT meteor_herd_scene_models_object_07;
+extern NJS_OBJECT meteor_herd_scene_models_object_332;
+extern NJS_OBJECT meteor_herd_scene_models_object_333;
+extern NJS_OBJECT meteor_herd_scene_models_object_334;
+extern NJS_OBJECT meteor_herd_scene_models_object_335;
+extern NJS_OBJECT meteor_herd_scene_models_object_336;
+extern NJS_OBJECT meteor_herd_scene_models_object_337;
+extern NJS_OBJECT meteor_herd_scene_models_object_338;
+extern NJS_OBJECT meteor_herd_scene_models_object_339;
+extern NJS_OBJECT meteor_herd_scene_models_object_340;
+extern NJS_OBJECT meteor_herd_scene_models_object_341;
+extern NJS_OBJECT meteor_herd_scene_models_object_342;
+extern NJS_OBJECT meteor_herd_scene_models_object_343;
+extern NJS_OBJECT meteor_herd_scene_models_object_344;
+extern NJS_OBJECT meteor_herd_scene_models_object_345;
+extern GJS_OBJECT meteor_herd_scene_models_object_346;
+extern GJS_OBJECT meteor_herd_scene_models_object_347;
+extern NJS_POINT3 meteor_herd_scene_models_points_08[44];
+extern GJS_OBJECT meteor_herd_scene_models_object_348;
+extern char meteor_herd_scene_models_meteo256_2_texture_name[11];
+extern char meteor_herd_scene_models_meteo256_3_texture_name[11];
+extern char meteor_herd_scene_models_meteo256_6_texture_name[11];
+extern Uint32 meteor_herd_scene_models_unsigned_words_08[44];
+extern char meteor_herd_scene_models_meteo256_8_texture_name[11];
+extern NJS_TEX meteor_herd_scene_models_texcoords_08[81];
+extern char meteor_herd_scene_models_meteo32_1_texture_name[10];
+extern char meteor_herd_scene_models_meteo32_2_texture_name[10];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_08[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_19[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_23[288];
+extern char meteor_herd_scene_models_meteo512_1_texture_name[11];
+extern char meteor_herd_scene_models_meteo512_2_texture_name[11];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_08[1];
+extern GJS_MODEL meteor_herd_scene_models_08_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_08;
+extern NJS_POINT3 meteor_herd_scene_models_points_09[40];
+extern char meteor_herd_scene_models_meteo64_1_texture_name[10];
+extern char meteor_herd_scene_models_meteo64_2_texture_name[10];
+extern char meteor_herd_scene_models_meteo64_3_texture_name[10];
+extern Uint32 meteor_herd_scene_models_unsigned_words_09[40];
+extern char meteor_herd_scene_models_meteo64_4_texture_name[10];
+extern NJS_TEX meteor_herd_scene_models_texcoords_09[58];
+extern char meteor_herd_scene_models_meteo64_5_texture_name[10];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_09[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_20[10];
+extern char meteor_herd_scene_models_meteo64_6_texture_name[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_21[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_22[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_23[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_24[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_25[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_24[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_25[64];
+extern char meteor_herd_scene_models_meteo64_7_texture_name[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_26[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_27[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_28[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_29[96];
+extern char meteor_herd_scene_models_meteo64_8_texture_name[10];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_09[6];
+extern GJS_MODEL meteor_herd_scene_models_model_09;
+extern char meteor_herd_scene_models_miu128_cg011_texture_name[13];
+extern GJS_OBJECT meteor_herd_scene_models_object_09;
+extern NJS_POINT3 meteor_herd_scene_models_points_10[72];
+extern char meteor_herd_scene_models_miu128_meh002_texture_name[14];
+extern char meteor_herd_scene_models_miu128_meh004_texture_name[14];
+extern char meteor_herd_scene_models_miu128_meh010_texture_name[14];
+extern Uint32 meteor_herd_scene_models_unsigned_words_10[72];
+extern char meteor_herd_scene_models_miu128_meh012_texture_name[14];
+extern NJS_TEX meteor_herd_scene_models_texcoords_10[100];
+extern char meteor_herd_scene_models_miu128_meh013_texture_name[14];
+extern char meteor_herd_scene_models_miu256_meh002_texture_name[14];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_10[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_26[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_27[1];
+extern char meteor_herd_scene_models_miu64_meh005_texture_name[13];
+extern Uint8 meteor_herd_scene_models_byte_stream_30[224];
+extern Uint8 meteor_herd_scene_models_byte_stream_31[160];
+extern char meteor_herd_scene_models_miu64_meh007_texture_name[13];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_10[2];
+extern GJS_MODEL meteor_herd_scene_models_10_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_10;
+extern NJS_POINT3 meteor_herd_scene_models_points_11[34];
+extern char meteor_herd_scene_models_space128_12_texture_name[12];
+extern char meteor_herd_scene_models_space128_13_texture_name[12];
+extern char meteor_herd_scene_models_space128_17_texture_name[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_11[34];
+extern NJS_TEX meteor_herd_scene_models_texcoords_11[38];
+extern char meteor_herd_scene_models_space128_2_texture_name[11];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_11[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_28[10];
+extern char meteor_herd_scene_models_space128_4_texture_name[11];
+extern Uint8 meteor_herd_scene_models_byte_stream_32[160];
+extern char meteor_herd_scene_models_space128_5_texture_name[11];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_11[1];
+extern GJS_MODEL meteor_herd_scene_models_11_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_11;
+extern NJS_POINT3 meteor_herd_scene_models_points_12[80];
+extern char meteor_herd_scene_models_space128_6_texture_name[11];
+extern char meteor_herd_scene_models_space128_7_texture_name[11];
+extern char meteor_herd_scene_models_space128_8_texture_name[11];
+extern char meteor_herd_scene_models_space256_2_texture_name[11];
+extern char meteor_herd_scene_models_space256_5_texture_name[11];
+extern Uint32 meteor_herd_scene_models_unsigned_words_12[80];
+extern char meteor_herd_scene_models_space256_7_texture_name[11];
+extern char meteor_herd_scene_models_space512_2_texture_name[11];
+extern NJS_TEX meteor_herd_scene_models_texcoords_12[130];
+extern char meteor_herd_scene_models_space64_10_texture_name[11];
+extern char meteor_herd_scene_models_space64_16_texture_name[11];
+extern char meteor_herd_scene_models_space64_7_texture_name[10];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_12[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_29[10];
+extern char meteor_herd_scene_models_space64_9_texture_name[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_30[2];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_31[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_32[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_33[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_34[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_35[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_33[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_34[64];
+extern char meteor_herd_scene_models_miu128_meh011_texture_name[14];
+extern Uint8 meteor_herd_scene_models_byte_stream_35[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_36[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_37[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_38[64];
+extern NJS_TEXNAME meteor_herd_scene_models_texture_descriptors[56];
+extern Uint8 meteor_herd_scene_models_byte_stream_39[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_40[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_41[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_12[9];
+extern GJS_MODEL meteor_herd_scene_models_model_12;
+extern GJS_OBJECT meteor_herd_scene_models_object_12;
+extern NJS_POINT3 meteor_herd_scene_models_points_13[51];
+extern Uint32 meteor_herd_scene_models_unsigned_words_13[51];
+extern NJS_TEX meteor_herd_scene_models_texcoords_13[68];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_13[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_36[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_42[224];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_13[1];
+extern GJS_MODEL meteor_herd_scene_models_model_13;
+extern GJS_OBJECT meteor_herd_scene_models_object_13;
+extern NJS_POINT3 meteor_herd_scene_models_points_14[25];
+extern Uint32 meteor_herd_scene_models_unsigned_words_14[25];
+extern NJS_TEX meteor_herd_scene_models_texcoords_14[26];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_14[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_37[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_43[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_14[1];
+extern GJS_MODEL meteor_herd_scene_models_14_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_14;
+extern NJS_POINT3 meteor_herd_scene_models_points_15[82];
+extern Uint32 meteor_herd_scene_models_unsigned_words_15[82];
+extern NJS_TEX meteor_herd_scene_models_texcoords_15[125];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_15[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_38[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_39[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_40[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_41[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_44[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_45[192];
+extern Uint8 meteor_herd_scene_models_byte_stream_46[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_47[224];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_15[4];
+extern GJS_MODEL meteor_herd_scene_models_15_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_15;
+extern NJS_POINT3 meteor_herd_scene_models_points_16[42];
+extern Uint32 meteor_herd_scene_models_unsigned_words_16[42];
+extern NJS_TEX meteor_herd_scene_models_texcoords_16[76];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_16[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_42[7];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_43[7];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_44[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_48[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_49[160];
+extern Uint8 meteor_herd_scene_models_byte_stream_50[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_51[128];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_16[4];
+extern GJS_MODEL meteor_herd_scene_models_16_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_16;
+extern NJS_POINT3 meteor_herd_scene_models_points_17[8];
+extern Uint32 meteor_herd_scene_models_unsigned_words_17[8];
+extern NJS_TEX meteor_herd_scene_models_texcoords_17[8];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_17[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_45[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_52[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_17[1];
+extern GJS_MODEL meteor_herd_scene_models_17_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_17;
+extern NJS_POINT3 meteor_herd_scene_models_points_18[34];
+extern Uint32 meteor_herd_scene_models_unsigned_words_18[34];
+extern NJS_TEX meteor_herd_scene_models_texcoords_18[42];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_18[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_46[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_47[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_48[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_53[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_54[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_55[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_18[3];
+extern GJS_MODEL meteor_herd_scene_models_model_18;
+extern GJS_OBJECT meteor_herd_scene_models_object_18;
+extern NJS_POINT3 meteor_herd_scene_models_points_19[15];
+extern Uint32 meteor_herd_scene_models_unsigned_words_19[15];
+extern NJS_TEX meteor_herd_scene_models_texcoords_19[16];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_19[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_49[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_50[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_56[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_57[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_19[2];
+extern GJS_MODEL meteor_herd_scene_models_19_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_19;
+extern NJS_POINT3 meteor_herd_scene_models_points_20[21];
+extern Uint32 meteor_herd_scene_models_unsigned_words_20[21];
+extern NJS_TEX meteor_herd_scene_models_texcoords_20[32];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_20[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_51[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_58[128];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_20[1];
+extern GJS_MODEL meteor_herd_scene_models_20_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_20;
+extern NJS_POINT3 meteor_herd_scene_models_points_21[43];
+extern NJS_TEXLIST meteor_herd_scene_models_texture_list;
+extern NJS_POINT3 meteor_herd_scene_models_points_01[24];
+extern Uint32 meteor_herd_scene_models_unsigned_words_21[43];
+extern NJS_TEX meteor_herd_scene_models_texcoords_21[62];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_21[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_52[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_53[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_54[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_59[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_60[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_61[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_62[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_21[4];
+extern GJS_MODEL meteor_herd_scene_models_model_21;
+extern GJS_OBJECT meteor_herd_scene_models_object_21;
+extern NJS_POINT3 meteor_herd_scene_models_points_22[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_22[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_22[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_22[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_55[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_56[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_63[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_64[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_22[2];
+extern GJS_MODEL meteor_herd_scene_models_22_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_22;
+extern NJS_POINT3 meteor_herd_scene_models_points_23[18];
+extern Uint32 meteor_herd_scene_models_unsigned_words_23[18];
+extern NJS_TEX meteor_herd_scene_models_texcoords_23[18];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_23[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_57[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_58[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_65[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_66[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_23[2];
+extern GJS_MODEL meteor_herd_scene_models_23_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_23;
+extern NJS_POINT3 meteor_herd_scene_models_points_24[26];
+extern Uint32 meteor_herd_scene_models_unsigned_words_24[26];
+extern NJS_TEX meteor_herd_scene_models_texcoords_24[37];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_24[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_59[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_67[160];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_24[1];
+extern GJS_MODEL meteor_herd_scene_models_24_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_24;
+extern NJS_POINT3 meteor_herd_scene_models_points_25[25];
+extern Uint32 meteor_herd_scene_models_unsigned_words_25[25];
+extern NJS_TEX meteor_herd_scene_models_texcoords_25[29];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_25[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_60[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_61[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_62[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_68[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_69[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_70[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_25[3];
+extern GJS_MODEL meteor_herd_scene_models_model_25;
+extern GJS_OBJECT meteor_herd_scene_models_object_25;
+extern Uint32 meteor_herd_scene_models_unsigned_words_01[24];
+extern NJS_POINT3 meteor_herd_scene_models_points_26[20];
+extern Uint32 meteor_herd_scene_models_unsigned_words_26[20];
+extern NJS_TEX meteor_herd_scene_models_texcoords_26[26];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_26[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_63[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_64[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_65[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_66[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_71[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_72[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_73[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_74[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_26[4];
+extern GJS_MODEL meteor_herd_scene_models_model_26;
+extern GJS_OBJECT meteor_herd_scene_models_object_26;
+extern NJS_POINT3 meteor_herd_scene_models_points_27[61];
+extern NJS_TEX meteor_herd_scene_models_texcoords_01[41];
+extern Uint32 meteor_herd_scene_models_unsigned_words_27[61];
+extern NJS_TEX meteor_herd_scene_models_texcoords_27[96];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_27[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_67[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_68[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_69[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_70[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_71[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_72[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_73[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_74[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_75[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_76[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_77[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_78[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_79[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_80[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_81[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_82[96];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_27[8];
+extern GJS_MODEL meteor_herd_scene_models_model_27;
+extern GJS_OBJECT meteor_herd_scene_models_object_27;
+extern NJS_POINT3 meteor_herd_scene_models_points_28[48];
+extern Uint32 meteor_herd_scene_models_unsigned_words_28[48];
+extern NJS_TEX meteor_herd_scene_models_texcoords_28[50];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_01[4];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_28[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_75[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_83[192];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_28[1];
+extern GJS_MODEL meteor_herd_scene_models_28_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_28;
+extern NJS_POINT3 meteor_herd_scene_models_points_29[140];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_01[10];
+extern Uint32 meteor_herd_scene_models_unsigned_words_29[140];
+extern Uint8 meteor_herd_scene_models_byte_stream_01[160];
+extern NJS_TEX meteor_herd_scene_models_texcoords_29[204];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_29[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_76[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_77[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_78[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_79[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_80[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_81[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_82[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_84[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_85[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_86[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_87[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_88[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_89[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_90[160];
+extern Uint8 meteor_herd_scene_models_byte_stream_91[128];
+extern Uint8 meteor_herd_scene_models_byte_stream_92[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_29[9];
+extern GJS_MODEL meteor_herd_scene_models_29_model;
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_01[1];
+extern GJS_OBJECT meteor_herd_scene_models_object_29;
+extern NJS_POINT3 meteor_herd_scene_models_points_30[20];
+extern GJS_MODEL meteor_herd_scene_models_01_model;
+extern Uint32 meteor_herd_scene_models_unsigned_words_30[20];
+extern NJS_TEX meteor_herd_scene_models_texcoords_30[30];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_30[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_83[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_93[128];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_30[1];
+extern GJS_MODEL meteor_herd_scene_models_model_30;
+extern GJS_OBJECT meteor_herd_scene_models_object_01;
+extern GJS_OBJECT meteor_herd_scene_models_object_30;
+extern NJS_POINT3 meteor_herd_scene_models_points_31[26];
+extern Uint32 meteor_herd_scene_models_unsigned_words_31[26];
+extern NJS_TEX meteor_herd_scene_models_texcoords_31[34];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_31[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_84[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_85[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_86[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_87[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_94[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_95[64];
+extern NJS_POINT3 meteor_herd_scene_models_points_02[46];
+extern Uint8 meteor_herd_scene_models_byte_stream_96[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_97[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_31[4];
+extern GJS_MODEL meteor_herd_scene_models_31_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_31;
+extern NJS_POINT3 meteor_herd_scene_models_points_32[63];
+extern Uint32 meteor_herd_scene_models_unsigned_words_32[63];
+extern NJS_TEX meteor_herd_scene_models_texcoords_32[108];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_32[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_88[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_89[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_90[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_91[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_92[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_98[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_99[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_100[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_101[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_102[160];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_32[5];
+extern GJS_MODEL meteor_herd_scene_models_32_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_32;
+extern NJS_POINT3 meteor_herd_scene_models_points_33[24];
+extern Uint32 meteor_herd_scene_models_unsigned_words_33[24];
+extern NJS_TEX meteor_herd_scene_models_texcoords_33[32];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_33[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_93[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_103[160];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_33[1];
+extern GJS_MODEL meteor_herd_scene_models_33_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_33;
+extern NJS_POINT3 meteor_herd_scene_models_points_34[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_34[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_34[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_34[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_94[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_104[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_34[1];
+extern GJS_MODEL meteor_herd_scene_models_34_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_34;
+extern NJS_POINT3 meteor_herd_scene_models_points_35[23];
+extern Uint32 meteor_herd_scene_models_unsigned_words_35[23];
+extern NJS_TEX meteor_herd_scene_models_texcoords_35[26];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_35[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_95[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_96[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_105[96];
+extern Uint8 meteor_herd_scene_models_byte_stream_106[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_35[2];
+extern GJS_MODEL meteor_herd_scene_models_model_35;
+extern GJS_OBJECT meteor_herd_scene_models_object_35;
+extern NJS_POINT3 meteor_herd_scene_models_points_36[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_36[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_36[16];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_36[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_97[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_98[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_107[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_108[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_36[2];
+extern GJS_MODEL meteor_herd_scene_models_36_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_36;
+extern NJS_POINT3 meteor_herd_scene_models_points_37[34];
+extern Uint32 meteor_herd_scene_models_unsigned_words_37[34];
+extern NJS_TEX meteor_herd_scene_models_texcoords_37[34];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_37[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_99[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_109[128];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_37[1];
+extern GJS_MODEL meteor_herd_scene_models_37_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_37;
+extern NJS_POINT3 meteor_herd_scene_models_points_38[12];
+extern Uint32 meteor_herd_scene_models_unsigned_words_38[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_38[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_38[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_100[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_101[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_110[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_111[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_38[2];
+extern GJS_MODEL meteor_herd_scene_models_38_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_38;
+extern NJS_POINT3 meteor_herd_scene_models_points_39[18];
+extern Uint32 meteor_herd_scene_models_unsigned_words_39[18];
+extern NJS_TEX meteor_herd_scene_models_texcoords_39[18];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_39[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_102[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_103[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_112[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_113[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_39[2];
+extern GJS_MODEL meteor_herd_scene_models_39_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_39;
+extern NJS_POINT3 meteor_herd_scene_models_points_40[32];
+extern Uint32 meteor_herd_scene_models_unsigned_words_40[32];
+extern NJS_TEX meteor_herd_scene_models_texcoords_40[51];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_40[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_104[10];
+extern Uint32 meteor_herd_scene_models_unsigned_words_02[46];
+extern Uint8 meteor_herd_scene_models_byte_stream_114[192];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_40[1];
+extern GJS_MODEL meteor_herd_scene_models_40_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_40;
+extern NJS_POINT3 meteor_herd_scene_models_points_41[39];
+extern Uint32 meteor_herd_scene_models_unsigned_words_41[39];
+extern NJS_TEX meteor_herd_scene_models_texcoords_41[41];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_41[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_105[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_106[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_107[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_108[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_109[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_115[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_116[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_117[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_118[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_119[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_41[5];
+extern GJS_MODEL meteor_herd_scene_models_model_41;
+extern GJS_OBJECT meteor_herd_scene_models_object_41;
+extern NJS_POINT3 meteor_herd_scene_models_points_42[48];
+extern Uint32 meteor_herd_scene_models_unsigned_words_42[48];
+extern NJS_TEX meteor_herd_scene_models_texcoords_42[68];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_42[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_110[10];
+extern NJS_TEX meteor_herd_scene_models_texcoords_02[68];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_111[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_112[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_113[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_114[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_120[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_121[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_122[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_123[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_124[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_125[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_42[6];
+extern GJS_MODEL meteor_herd_scene_models_model_42;
+extern GJS_OBJECT meteor_herd_scene_models_object_42;
+extern NJS_POINT3 meteor_herd_scene_models_points_43[48];
+extern Uint32 meteor_herd_scene_models_unsigned_words_43[48];
+extern NJS_TEX meteor_herd_scene_models_texcoords_43[56];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_43[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_115[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_126[192];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_43[1];
+extern GJS_MODEL meteor_herd_scene_models_43_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_43;
+extern NJS_POINT3 meteor_herd_scene_models_points_44[26];
+extern Uint32 meteor_herd_scene_models_unsigned_words_44[26];
+extern NJS_TEX meteor_herd_scene_models_texcoords_44[34];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_44[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_116[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_117[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_118[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_127[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_128[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_129[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_130[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_44[4];
+extern GJS_MODEL meteor_herd_scene_models_44_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_44;
+extern NJS_POINT3 meteor_herd_scene_models_points_45[16];
+extern Uint32 meteor_herd_scene_models_unsigned_words_45[16];
+extern NJS_TEX meteor_herd_scene_models_texcoords_45[16];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_45[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_119[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_131[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_45[1];
+extern GJS_MODEL meteor_herd_scene_models_45_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_45;
+extern NJS_POINT3 meteor_herd_scene_models_points_46[8];
+extern Uint32 meteor_herd_scene_models_unsigned_words_46[8];
+extern NJS_TEX meteor_herd_scene_models_texcoords_46[8];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_46[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_120[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_132[64];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_46[1];
+extern GJS_MODEL meteor_herd_scene_models_46_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_46;
+extern NJS_POINT3 meteor_herd_scene_models_points_47[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_02[4];
+extern Uint32 meteor_herd_scene_models_unsigned_words_47[12];
+extern NJS_TEX meteor_herd_scene_models_texcoords_47[12];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_47[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_121[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_122[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_133[64];
+extern Uint8 meteor_herd_scene_models_byte_stream_134[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_47[2];
+extern GJS_MODEL meteor_herd_scene_models_47_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_47;
+extern NJS_POINT3 meteor_herd_scene_models_points_48[8];
+extern Uint32 meteor_herd_scene_models_unsigned_words_48[8];
+extern NJS_TEX meteor_herd_scene_models_texcoords_48[8];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_48[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_123[10];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_124[1];
+extern Uint8 meteor_herd_scene_models_byte_stream_135[32];
+extern Uint8 meteor_herd_scene_models_byte_stream_136[32];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_48[2];
+extern GJS_MODEL meteor_herd_scene_models_48_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_48;
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_02[10];
+extern NJS_POINT3 meteor_herd_scene_models_points_49[33];
+extern Uint32 meteor_herd_scene_models_unsigned_words_49[33];
+extern NJS_TEX meteor_herd_scene_models_texcoords_49[60];
+extern GJS_ARRAY meteor_herd_scene_models_vertex_components_49[4];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_125[10];
+extern Uint8 meteor_herd_scene_models_byte_stream_137[224];
+extern GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_49[1];
+extern GJS_MODEL meteor_herd_scene_models_49_model;
+extern GJS_OBJECT meteor_herd_scene_models_object_49;
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_03[1];
+extern NJS_POINT3 meteor_herd_scene_models_points_50[50];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_04[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_05[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_06[1];
+extern GJS_MATERIAL meteor_herd_scene_models_ginja_materials_07[1];
+extern Uint32 meteor_herd_scene_models_unsigned_words_50[50];
+extern NJS_TEX meteor_herd_scene_models_texcoords_50[56];
+
+char meteor_herd_scene_models_et64_3_texture_name[7] __attribute__((aligned(4))) = "et64_3";
+
+char meteor_herd_scene_models_meteo128_10_texture_name[12] __attribute__((aligned(4))) = "meteo128_10";
+
+char meteor_herd_scene_models_meteo128_11_texture_name[12] __attribute__((aligned(4))) = "meteo128_11";
+
+char meteor_herd_scene_models_meteo128_12_texture_name[12] __attribute__((aligned(4))) = "meteo128_12";
+
+char meteor_herd_scene_models_meteo128_2_texture_name[11] __attribute__((aligned(4))) = "meteo128_2";
+
+char meteor_herd_scene_models_meteo128_3_texture_name[11] __attribute__((aligned(4))) = "meteo128_3";
+
+char meteor_herd_scene_models_meteo128_4_texture_name[11] __attribute__((aligned(4))) = "meteo128_4";
+
+char meteor_herd_scene_models_meteo128_5_texture_name[11] __attribute__((aligned(4))) = "meteo128_5";
+
+char meteor_herd_scene_models_meteo128_6_texture_name[11] __attribute__((aligned(4))) = "meteo128_6";
+
+char meteor_herd_scene_models_meteo128_7_texture_name[11] __attribute__((aligned(4))) = "meteo128_7";
+
+char meteor_herd_scene_models_meteo128_8_texture_name[11] __attribute__((aligned(4))) = "meteo128_8";
+
+char meteor_herd_scene_models_meteo128_9_texture_name[11] __attribute__((aligned(4))) = "meteo128_9";
+
+char meteor_herd_scene_models_meteo256_1_texture_name[11] __attribute__((aligned(4))) = "meteo256_1";
+
+char meteor_herd_scene_models_meteo256_2_texture_name[11] __attribute__((aligned(4))) = "meteo256_2";
+
+char meteor_herd_scene_models_meteo256_3_texture_name[11] __attribute__((aligned(4))) = "meteo256_3";
+
+char meteor_herd_scene_models_meteo256_6_texture_name[11] __attribute__((aligned(4))) = "meteo256_6";
+
+char meteor_herd_scene_models_meteo256_8_texture_name[11] __attribute__((aligned(4))) = "meteo256_8";
+
+char meteor_herd_scene_models_meteo32_1_texture_name[10] __attribute__((aligned(4))) = "meteo32_1";
+
+char meteor_herd_scene_models_meteo32_2_texture_name[10] __attribute__((aligned(4))) = "meteo32_2";
+
+char meteor_herd_scene_models_meteo512_1_texture_name[11] __attribute__((aligned(4))) = "meteo512_1";
+
+char meteor_herd_scene_models_meteo512_2_texture_name[11] __attribute__((aligned(4))) = "meteo512_2";
+
+char meteor_herd_scene_models_meteo64_1_texture_name[10] __attribute__((aligned(4))) = "meteo64_1";
+
+char meteor_herd_scene_models_meteo64_2_texture_name[10] __attribute__((aligned(4))) = "meteo64_2";
+
+char meteor_herd_scene_models_meteo64_3_texture_name[10] __attribute__((aligned(4))) = "meteo64_3";
+
+char meteor_herd_scene_models_meteo64_4_texture_name[10] __attribute__((aligned(4))) = "meteo64_4";
+
+char meteor_herd_scene_models_meteo64_5_texture_name[10] __attribute__((aligned(4))) = "meteo64_5";
+
+char meteor_herd_scene_models_meteo64_6_texture_name[10] __attribute__((aligned(4))) = "meteo64_6";
+
+char meteor_herd_scene_models_meteo64_7_texture_name[10] __attribute__((aligned(4))) = "meteo64_7";
+
+char meteor_herd_scene_models_meteo64_8_texture_name[10] __attribute__((aligned(4))) = "meteo64_8";
+
+char meteor_herd_scene_models_miu128_cg011_texture_name[13] __attribute__((aligned(4))) = "miu128_cg011";
+
+char meteor_herd_scene_models_miu128_meh002_texture_name[14] __attribute__((aligned(4))) = "miu128_meh002";
+
+char meteor_herd_scene_models_miu128_meh004_texture_name[14] __attribute__((aligned(4))) = "miu128_meh004";
+
+char meteor_herd_scene_models_miu128_meh010_texture_name[14] __attribute__((aligned(4))) = "miu128_meh010";
+
+char meteor_herd_scene_models_miu128_meh012_texture_name[14] __attribute__((aligned(4))) = "miu128_meh012";
+
+char meteor_herd_scene_models_miu128_meh013_texture_name[14] __attribute__((aligned(4))) = "miu128_meh013";
+
+char meteor_herd_scene_models_miu256_meh002_texture_name[14] __attribute__((aligned(4))) = "miu256_meh002";
+
+char meteor_herd_scene_models_miu64_meh005_texture_name[13] __attribute__((aligned(4))) = "miu64_meh005";
+
+char meteor_herd_scene_models_miu64_meh007_texture_name[13] __attribute__((aligned(4))) = "miu64_meh007";
+
+char meteor_herd_scene_models_space128_12_texture_name[12] __attribute__((aligned(4))) = "space128_12";
+
+char meteor_herd_scene_models_space128_13_texture_name[12] __attribute__((aligned(4))) = "space128_13";
+
+char meteor_herd_scene_models_space128_17_texture_name[12] __attribute__((aligned(4))) = "space128_17";
+
+char meteor_herd_scene_models_space128_2_texture_name[11] __attribute__((aligned(4))) = "space128_2";
+
+char meteor_herd_scene_models_space128_4_texture_name[11] __attribute__((aligned(4))) = "space128_4";
+
+char meteor_herd_scene_models_space128_5_texture_name[11] __attribute__((aligned(4))) = "space128_5";
+
+char meteor_herd_scene_models_space128_6_texture_name[11] __attribute__((aligned(4))) = "space128_6";
+
+char meteor_herd_scene_models_space128_7_texture_name[11] __attribute__((aligned(4))) = "space128_7";
+
+char meteor_herd_scene_models_space128_8_texture_name[11] __attribute__((aligned(4))) = "space128_8";
+
+char meteor_herd_scene_models_space256_2_texture_name[11] __attribute__((aligned(4))) = "space256_2";
+
+char meteor_herd_scene_models_space256_5_texture_name[11] __attribute__((aligned(4))) = "space256_5";
+
+char meteor_herd_scene_models_space256_7_texture_name[11] __attribute__((aligned(4))) = "space256_7";
+
+char meteor_herd_scene_models_space512_2_texture_name[11] __attribute__((aligned(4))) = "space512_2";
+
+char meteor_herd_scene_models_space64_10_texture_name[11] __attribute__((aligned(4))) = "space64_10";
+
+char meteor_herd_scene_models_space64_16_texture_name[11] __attribute__((aligned(4))) = "space64_16";
+
+char meteor_herd_scene_models_space64_7_texture_name[10] __attribute__((aligned(4))) = "space64_7";
+
+char meteor_herd_scene_models_space64_9_texture_name[10] __attribute__((aligned(4))) = "space64_9";
+
+char meteor_herd_scene_models_miu128_meh011_texture_name[14] __attribute__((aligned(4))) = "miu128_meh011";
+
+NJS_TEXNAME meteor_herd_scene_models_texture_descriptors[56] = {
+#include "assets/stg32D/meteor_herd_scene_models_texture_descriptors.inc"
+    { meteor_herd_scene_models_texture_descriptors_fields_0(meteor_herd_scene_models_et64_3_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_1(meteor_herd_scene_models_meteo128_10_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_2(meteor_herd_scene_models_meteo128_11_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_3(meteor_herd_scene_models_meteo128_12_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_4(meteor_herd_scene_models_meteo128_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_5(meteor_herd_scene_models_meteo128_3_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_6(meteor_herd_scene_models_meteo128_4_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_7(meteor_herd_scene_models_meteo128_5_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_8(meteor_herd_scene_models_meteo128_6_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_9(meteor_herd_scene_models_meteo128_7_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_10(meteor_herd_scene_models_meteo128_8_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_11(meteor_herd_scene_models_meteo128_9_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_12(meteor_herd_scene_models_meteo256_1_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_13(meteor_herd_scene_models_meteo256_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_14(meteor_herd_scene_models_meteo256_3_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_15(meteor_herd_scene_models_meteo256_6_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_16(meteor_herd_scene_models_meteo256_8_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_17(meteor_herd_scene_models_meteo32_1_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_18(meteor_herd_scene_models_meteo32_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_19(meteor_herd_scene_models_meteo512_1_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_20(meteor_herd_scene_models_meteo512_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_21(meteor_herd_scene_models_meteo64_1_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_22(meteor_herd_scene_models_meteo64_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_23(meteor_herd_scene_models_meteo64_3_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_24(meteor_herd_scene_models_meteo64_4_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_25(meteor_herd_scene_models_meteo64_5_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_26(meteor_herd_scene_models_meteo64_6_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_27(meteor_herd_scene_models_meteo64_7_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_28(meteor_herd_scene_models_meteo64_8_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_29(meteor_herd_scene_models_miu128_cg011_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_30(meteor_herd_scene_models_miu128_meh002_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_31(meteor_herd_scene_models_miu128_meh004_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_32(meteor_herd_scene_models_miu128_meh010_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_33(meteor_herd_scene_models_miu128_meh012_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_34(meteor_herd_scene_models_miu128_meh013_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_35(meteor_herd_scene_models_miu256_meh002_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_36(meteor_herd_scene_models_miu64_meh005_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_37(meteor_herd_scene_models_miu64_meh007_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_38(meteor_herd_scene_models_space128_12_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_39(meteor_herd_scene_models_space128_13_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_40(meteor_herd_scene_models_space128_17_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_41(meteor_herd_scene_models_space128_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_42(meteor_herd_scene_models_space128_4_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_43(meteor_herd_scene_models_space128_5_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_44(meteor_herd_scene_models_space128_6_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_45(meteor_herd_scene_models_space128_7_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_46(meteor_herd_scene_models_space128_8_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_47(meteor_herd_scene_models_space256_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_48(meteor_herd_scene_models_space256_5_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_49(meteor_herd_scene_models_space256_7_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_50(meteor_herd_scene_models_space512_2_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_51(meteor_herd_scene_models_space64_10_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_52(meteor_herd_scene_models_space64_16_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_53(meteor_herd_scene_models_space64_7_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_54(meteor_herd_scene_models_space64_9_texture_name) },
+    { meteor_herd_scene_models_texture_descriptors_fields_55(meteor_herd_scene_models_miu128_meh011_texture_name) },
+};
+
+NJS_TEXLIST meteor_herd_scene_models_texture_list = {
+#include "assets/stg32D/meteor_herd_scene_models_texture_list.inc"
+    meteor_herd_scene_models_texture_list_fields_0(meteor_herd_scene_models_texture_descriptors)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_01[24] = {
+ASSET_meteor_herd_scene_models_points_01
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_01[24] = {
+ASSET_meteor_herd_scene_models_unsigned_words_01
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_01[41] = {
+ASSET_meteor_herd_scene_models_texcoords_01
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_01[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_01.inc"
+    { meteor_herd_scene_models_vertex_components_01_fields_0(meteor_herd_scene_models_points_01) },
+    { meteor_herd_scene_models_vertex_components_01_fields_1(meteor_herd_scene_models_unsigned_words_01) },
+    { meteor_herd_scene_models_vertex_components_01_fields_2(meteor_herd_scene_models_texcoords_01) },
+    { meteor_herd_scene_models_vertex_components_01_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_01[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_01
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_01[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_01
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_01[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_01.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_01_fields_0(meteor_herd_scene_models_ginja_materials_01, meteor_herd_scene_models_byte_stream_01) },
+};
+
+GJS_MODEL meteor_herd_scene_models_01_model = {
+#include "assets/stg32D/meteor_herd_scene_models_01_model.inc"
+    meteor_herd_scene_models_01_model_fields_0(meteor_herd_scene_models_vertex_components_01, NULL, meteor_herd_scene_models_opaque_mesh_sets_01, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_01 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_01.inc"
+    meteor_herd_scene_models_object_01_fields_0(&meteor_herd_scene_models_01_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_02[46] = {
+ASSET_meteor_herd_scene_models_points_02
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_02[46] = {
+ASSET_meteor_herd_scene_models_unsigned_words_02
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_02[68] = {
+ASSET_meteor_herd_scene_models_texcoords_02
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_02[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_02.inc"
+    { meteor_herd_scene_models_vertex_components_02_fields_0(meteor_herd_scene_models_points_02) },
+    { meteor_herd_scene_models_vertex_components_02_fields_1(meteor_herd_scene_models_unsigned_words_02) },
+    { meteor_herd_scene_models_vertex_components_02_fields_2(meteor_herd_scene_models_texcoords_02) },
+    { meteor_herd_scene_models_vertex_components_02_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_02[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_02
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_03[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_03
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_04[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_04
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_05[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_05
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_06[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_06
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_07[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_07
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_02[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_02
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_03[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_03
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_04[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_04
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_05[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_05
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_06[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_06
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_07[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_07
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_08[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_08
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_02[7] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_02.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_02_fields_0(meteor_herd_scene_models_ginja_materials_02, meteor_herd_scene_models_byte_stream_02) },
+    { meteor_herd_scene_models_opaque_mesh_sets_02_fields_1(meteor_herd_scene_models_ginja_materials_03, meteor_herd_scene_models_byte_stream_03) },
+    { meteor_herd_scene_models_opaque_mesh_sets_02_fields_2(meteor_herd_scene_models_ginja_materials_04, meteor_herd_scene_models_byte_stream_04) },
+    { meteor_herd_scene_models_opaque_mesh_sets_02_fields_3(meteor_herd_scene_models_ginja_materials_05, meteor_herd_scene_models_byte_stream_05) },
+    { meteor_herd_scene_models_opaque_mesh_sets_02_fields_4(meteor_herd_scene_models_ginja_materials_06, meteor_herd_scene_models_byte_stream_06) },
+    { meteor_herd_scene_models_opaque_mesh_sets_02_fields_5(meteor_herd_scene_models_ginja_materials_07, meteor_herd_scene_models_byte_stream_07) },
+    { meteor_herd_scene_models_opaque_mesh_sets_02_fields_6(NULL, meteor_herd_scene_models_byte_stream_08) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_02 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_02.inc"
+    meteor_herd_scene_models_model_02_fields_0(meteor_herd_scene_models_vertex_components_02, NULL, meteor_herd_scene_models_opaque_mesh_sets_02, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_02 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_02.inc"
+    meteor_herd_scene_models_object_02_fields_0(&meteor_herd_scene_models_model_02, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_03[54] = {
+ASSET_meteor_herd_scene_models_points_03
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_03[54] = {
+ASSET_meteor_herd_scene_models_unsigned_words_03
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_03[62] = {
+ASSET_meteor_herd_scene_models_texcoords_03
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_03[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_03.inc"
+    { meteor_herd_scene_models_vertex_components_03_fields_0(meteor_herd_scene_models_points_03) },
+    { meteor_herd_scene_models_vertex_components_03_fields_1(meteor_herd_scene_models_unsigned_words_03) },
+    { meteor_herd_scene_models_vertex_components_03_fields_2(meteor_herd_scene_models_texcoords_03) },
+    { meteor_herd_scene_models_vertex_components_03_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_08[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_08
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_09[2] = {
+ASSET_meteor_herd_scene_models_ginja_materials_09
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_10[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_10
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_09[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_09
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_10[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_10
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_11[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_11
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_03[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_03.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_03_fields_0(meteor_herd_scene_models_ginja_materials_08, meteor_herd_scene_models_byte_stream_09) },
+    { meteor_herd_scene_models_opaque_mesh_sets_03_fields_1(meteor_herd_scene_models_ginja_materials_09, meteor_herd_scene_models_byte_stream_10) },
+    { meteor_herd_scene_models_opaque_mesh_sets_03_fields_2(meteor_herd_scene_models_ginja_materials_10, meteor_herd_scene_models_byte_stream_11) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_03 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_03.inc"
+    meteor_herd_scene_models_model_03_fields_0(meteor_herd_scene_models_vertex_components_03, NULL, meteor_herd_scene_models_opaque_mesh_sets_03, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_03 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_03.inc"
+    meteor_herd_scene_models_object_03_fields_0(&meteor_herd_scene_models_model_03, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_04[12] = {
+ASSET_meteor_herd_scene_models_points_04
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_04[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_04
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_04[12] = {
+ASSET_meteor_herd_scene_models_texcoords_04
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_04[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_04.inc"
+    { meteor_herd_scene_models_vertex_components_04_fields_0(meteor_herd_scene_models_points_04) },
+    { meteor_herd_scene_models_vertex_components_04_fields_1(meteor_herd_scene_models_unsigned_words_04) },
+    { meteor_herd_scene_models_vertex_components_04_fields_2(meteor_herd_scene_models_texcoords_04) },
+    { meteor_herd_scene_models_vertex_components_04_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_11[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_11
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_12[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_12
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_12[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_12
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_13[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_13
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_04[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_04.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_04_fields_0(meteor_herd_scene_models_ginja_materials_11, meteor_herd_scene_models_byte_stream_12) },
+    { meteor_herd_scene_models_opaque_mesh_sets_04_fields_1(meteor_herd_scene_models_ginja_materials_12, meteor_herd_scene_models_byte_stream_13) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_04 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_04.inc"
+    meteor_herd_scene_models_model_04_fields_0(meteor_herd_scene_models_vertex_components_04, NULL, meteor_herd_scene_models_opaque_mesh_sets_04, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_04 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_04.inc"
+    meteor_herd_scene_models_object_04_fields_0(&meteor_herd_scene_models_model_04, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_05[18] = {
+ASSET_meteor_herd_scene_models_points_05
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_05[18] = {
+ASSET_meteor_herd_scene_models_unsigned_words_05
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_05[18] = {
+ASSET_meteor_herd_scene_models_texcoords_05
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_05[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_05.inc"
+    { meteor_herd_scene_models_vertex_components_05_fields_0(meteor_herd_scene_models_points_05) },
+    { meteor_herd_scene_models_vertex_components_05_fields_1(meteor_herd_scene_models_unsigned_words_05) },
+    { meteor_herd_scene_models_vertex_components_05_fields_2(meteor_herd_scene_models_texcoords_05) },
+    { meteor_herd_scene_models_vertex_components_05_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_13[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_13
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_14[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_14
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_14[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_14
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_15[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_15
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_05[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_05.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_05_fields_0(meteor_herd_scene_models_ginja_materials_13, meteor_herd_scene_models_byte_stream_14) },
+    { meteor_herd_scene_models_opaque_mesh_sets_05_fields_1(meteor_herd_scene_models_ginja_materials_14, meteor_herd_scene_models_byte_stream_15) },
+};
+
+GJS_MODEL meteor_herd_scene_models_05_model = {
+#include "assets/stg32D/meteor_herd_scene_models_05_model.inc"
+    meteor_herd_scene_models_05_model_fields_0(meteor_herd_scene_models_vertex_components_05, NULL, meteor_herd_scene_models_opaque_mesh_sets_05, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_05 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_05.inc"
+    meteor_herd_scene_models_object_05_fields_0(&meteor_herd_scene_models_05_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_06[48] = {
+ASSET_meteor_herd_scene_models_points_06
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_06[48] = {
+ASSET_meteor_herd_scene_models_unsigned_words_06
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_06[96] = {
+ASSET_meteor_herd_scene_models_texcoords_06
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_06[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_06.inc"
+    { meteor_herd_scene_models_vertex_components_06_fields_0(meteor_herd_scene_models_points_06) },
+    { meteor_herd_scene_models_vertex_components_06_fields_1(meteor_herd_scene_models_unsigned_words_06) },
+    { meteor_herd_scene_models_vertex_components_06_fields_2(meteor_herd_scene_models_texcoords_06) },
+    { meteor_herd_scene_models_vertex_components_06_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_15[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_15
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_16[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_16
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_17[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_17
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_16[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_16
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_17[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_17
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_18[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_18
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_19[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_19
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_20[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_20
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_21[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_21
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_06[6] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_06.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_06_fields_0(meteor_herd_scene_models_ginja_materials_15, meteor_herd_scene_models_byte_stream_16) },
+    { meteor_herd_scene_models_opaque_mesh_sets_06_fields_1(NULL, meteor_herd_scene_models_byte_stream_17) },
+    { meteor_herd_scene_models_opaque_mesh_sets_06_fields_2(meteor_herd_scene_models_ginja_materials_16, meteor_herd_scene_models_byte_stream_18) },
+    { meteor_herd_scene_models_opaque_mesh_sets_06_fields_3(NULL, meteor_herd_scene_models_byte_stream_19) },
+    { meteor_herd_scene_models_opaque_mesh_sets_06_fields_4(meteor_herd_scene_models_ginja_materials_17, meteor_herd_scene_models_byte_stream_20) },
+    { meteor_herd_scene_models_opaque_mesh_sets_06_fields_5(NULL, meteor_herd_scene_models_byte_stream_21) },
+};
+
+GJS_MODEL meteor_herd_scene_models_06_model = {
+#include "assets/stg32D/meteor_herd_scene_models_06_model.inc"
+    meteor_herd_scene_models_06_model_fields_0(meteor_herd_scene_models_vertex_components_06, NULL, meteor_herd_scene_models_opaque_mesh_sets_06, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_06 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_06.inc"
+    meteor_herd_scene_models_object_06_fields_0(&meteor_herd_scene_models_06_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_07[36] = {
+ASSET_meteor_herd_scene_models_points_07
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_07[36] = {
+ASSET_meteor_herd_scene_models_unsigned_words_07
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_07[56] = {
+ASSET_meteor_herd_scene_models_texcoords_07
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_07[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_07.inc"
+    { meteor_herd_scene_models_vertex_components_07_fields_0(meteor_herd_scene_models_points_07) },
+    { meteor_herd_scene_models_vertex_components_07_fields_1(meteor_herd_scene_models_unsigned_words_07) },
+    { meteor_herd_scene_models_vertex_components_07_fields_2(meteor_herd_scene_models_texcoords_07) },
+    { meteor_herd_scene_models_vertex_components_07_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_18[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_18
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_22[192] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_22
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_07[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_07.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_07_fields_0(meteor_herd_scene_models_ginja_materials_18, meteor_herd_scene_models_byte_stream_22) },
+};
+
+GJS_MODEL meteor_herd_scene_models_07_model = {
+#include "assets/stg32D/meteor_herd_scene_models_07_model.inc"
+    meteor_herd_scene_models_07_model_fields_0(meteor_herd_scene_models_vertex_components_07, NULL, meteor_herd_scene_models_opaque_mesh_sets_07, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_07 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_07.inc"
+    meteor_herd_scene_models_object_07_fields_0(&meteor_herd_scene_models_07_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_08[44] = {
+ASSET_meteor_herd_scene_models_points_08
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_08[44] = {
+ASSET_meteor_herd_scene_models_unsigned_words_08
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_08[81] = {
+ASSET_meteor_herd_scene_models_texcoords_08
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_08[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_08.inc"
+    { meteor_herd_scene_models_vertex_components_08_fields_0(meteor_herd_scene_models_points_08) },
+    { meteor_herd_scene_models_vertex_components_08_fields_1(meteor_herd_scene_models_unsigned_words_08) },
+    { meteor_herd_scene_models_vertex_components_08_fields_2(meteor_herd_scene_models_texcoords_08) },
+    { meteor_herd_scene_models_vertex_components_08_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_19[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_19
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_23[288] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_23
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_08[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_08.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_08_fields_0(meteor_herd_scene_models_ginja_materials_19, meteor_herd_scene_models_byte_stream_23) },
+};
+
+GJS_MODEL meteor_herd_scene_models_08_model = {
+#include "assets/stg32D/meteor_herd_scene_models_08_model.inc"
+    meteor_herd_scene_models_08_model_fields_0(meteor_herd_scene_models_vertex_components_08, NULL, meteor_herd_scene_models_opaque_mesh_sets_08, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_08 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_08.inc"
+    meteor_herd_scene_models_object_08_fields_0(&meteor_herd_scene_models_08_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_09[40] = {
+ASSET_meteor_herd_scene_models_points_09
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_09[40] = {
+ASSET_meteor_herd_scene_models_unsigned_words_09
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_09[58] = {
+ASSET_meteor_herd_scene_models_texcoords_09
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_09[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_09.inc"
+    { meteor_herd_scene_models_vertex_components_09_fields_0(meteor_herd_scene_models_points_09) },
+    { meteor_herd_scene_models_vertex_components_09_fields_1(meteor_herd_scene_models_unsigned_words_09) },
+    { meteor_herd_scene_models_vertex_components_09_fields_2(meteor_herd_scene_models_texcoords_09) },
+    { meteor_herd_scene_models_vertex_components_09_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_20[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_20
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_21[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_21
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_22[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_22
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_23[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_23
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_24[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_24
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_25[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_25
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_24[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_24
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_25[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_25
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_26[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_26
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_27[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_27
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_28[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_28
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_29[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_29
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_09[6] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_09.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_09_fields_0(meteor_herd_scene_models_ginja_materials_20, meteor_herd_scene_models_byte_stream_24) },
+    { meteor_herd_scene_models_opaque_mesh_sets_09_fields_1(meteor_herd_scene_models_ginja_materials_21, meteor_herd_scene_models_byte_stream_25) },
+    { meteor_herd_scene_models_opaque_mesh_sets_09_fields_2(meteor_herd_scene_models_ginja_materials_22, meteor_herd_scene_models_byte_stream_26) },
+    { meteor_herd_scene_models_opaque_mesh_sets_09_fields_3(meteor_herd_scene_models_ginja_materials_23, meteor_herd_scene_models_byte_stream_27) },
+    { meteor_herd_scene_models_opaque_mesh_sets_09_fields_4(meteor_herd_scene_models_ginja_materials_24, meteor_herd_scene_models_byte_stream_28) },
+    { meteor_herd_scene_models_opaque_mesh_sets_09_fields_5(meteor_herd_scene_models_ginja_materials_25, meteor_herd_scene_models_byte_stream_29) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_09 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_09.inc"
+    meteor_herd_scene_models_model_09_fields_0(meteor_herd_scene_models_vertex_components_09, NULL, meteor_herd_scene_models_opaque_mesh_sets_09, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_09 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_09.inc"
+    meteor_herd_scene_models_object_09_fields_0(&meteor_herd_scene_models_model_09, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_10[72] = {
+ASSET_meteor_herd_scene_models_points_10
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_10[72] = {
+ASSET_meteor_herd_scene_models_unsigned_words_10
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_10[100] = {
+ASSET_meteor_herd_scene_models_texcoords_10
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_10[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_10.inc"
+    { meteor_herd_scene_models_vertex_components_10_fields_0(meteor_herd_scene_models_points_10) },
+    { meteor_herd_scene_models_vertex_components_10_fields_1(meteor_herd_scene_models_unsigned_words_10) },
+    { meteor_herd_scene_models_vertex_components_10_fields_2(meteor_herd_scene_models_texcoords_10) },
+    { meteor_herd_scene_models_vertex_components_10_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_26[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_26
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_27[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_27
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_30[224] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_30
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_31[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_31
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_10[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_10.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_10_fields_0(meteor_herd_scene_models_ginja_materials_26, meteor_herd_scene_models_byte_stream_30) },
+    { meteor_herd_scene_models_opaque_mesh_sets_10_fields_1(meteor_herd_scene_models_ginja_materials_27, meteor_herd_scene_models_byte_stream_31) },
+};
+
+GJS_MODEL meteor_herd_scene_models_10_model = {
+#include "assets/stg32D/meteor_herd_scene_models_10_model.inc"
+    meteor_herd_scene_models_10_model_fields_0(meteor_herd_scene_models_vertex_components_10, NULL, meteor_herd_scene_models_opaque_mesh_sets_10, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_10 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_10.inc"
+    meteor_herd_scene_models_object_10_fields_0(&meteor_herd_scene_models_10_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_11[34] = {
+ASSET_meteor_herd_scene_models_points_11
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_11[34] = {
+ASSET_meteor_herd_scene_models_unsigned_words_11
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_11[38] = {
+ASSET_meteor_herd_scene_models_texcoords_11
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_11[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_11.inc"
+    { meteor_herd_scene_models_vertex_components_11_fields_0(meteor_herd_scene_models_points_11) },
+    { meteor_herd_scene_models_vertex_components_11_fields_1(meteor_herd_scene_models_unsigned_words_11) },
+    { meteor_herd_scene_models_vertex_components_11_fields_2(meteor_herd_scene_models_texcoords_11) },
+    { meteor_herd_scene_models_vertex_components_11_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_28[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_28
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_32[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_32
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_11[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_11.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_11_fields_0(meteor_herd_scene_models_ginja_materials_28, meteor_herd_scene_models_byte_stream_32) },
+};
+
+GJS_MODEL meteor_herd_scene_models_11_model = {
+#include "assets/stg32D/meteor_herd_scene_models_11_model.inc"
+    meteor_herd_scene_models_11_model_fields_0(meteor_herd_scene_models_vertex_components_11, NULL, meteor_herd_scene_models_opaque_mesh_sets_11, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_11 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_11.inc"
+    meteor_herd_scene_models_object_11_fields_0(&meteor_herd_scene_models_11_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_12[80] = {
+ASSET_meteor_herd_scene_models_points_12
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_12[80] = {
+ASSET_meteor_herd_scene_models_unsigned_words_12
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_12[130] = {
+ASSET_meteor_herd_scene_models_texcoords_12
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_12[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_12.inc"
+    { meteor_herd_scene_models_vertex_components_12_fields_0(meteor_herd_scene_models_points_12) },
+    { meteor_herd_scene_models_vertex_components_12_fields_1(meteor_herd_scene_models_unsigned_words_12) },
+    { meteor_herd_scene_models_vertex_components_12_fields_2(meteor_herd_scene_models_texcoords_12) },
+    { meteor_herd_scene_models_vertex_components_12_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_29[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_29
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_30[2] = {
+ASSET_meteor_herd_scene_models_ginja_materials_30
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_31[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_31
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_32[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_32
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_33[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_33
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_34[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_34
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_35[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_35
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_33[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_33
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_34[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_34
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_35[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_35
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_36[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_36
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_37[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_37
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_38[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_38
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_39[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_39
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_40[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_40
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_41[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_41
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_12[9] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_12.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_0(meteor_herd_scene_models_ginja_materials_29, meteor_herd_scene_models_byte_stream_33) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_1(meteor_herd_scene_models_ginja_materials_30, meteor_herd_scene_models_byte_stream_34) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_2(NULL, meteor_herd_scene_models_byte_stream_35) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_3(meteor_herd_scene_models_ginja_materials_31, meteor_herd_scene_models_byte_stream_36) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_4(meteor_herd_scene_models_ginja_materials_32, meteor_herd_scene_models_byte_stream_37) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_5(NULL, meteor_herd_scene_models_byte_stream_38) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_6(meteor_herd_scene_models_ginja_materials_33, meteor_herd_scene_models_byte_stream_39) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_7(meteor_herd_scene_models_ginja_materials_34, meteor_herd_scene_models_byte_stream_40) },
+    { meteor_herd_scene_models_opaque_mesh_sets_12_fields_8(meteor_herd_scene_models_ginja_materials_35, meteor_herd_scene_models_byte_stream_41) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_12 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_12.inc"
+    meteor_herd_scene_models_model_12_fields_0(meteor_herd_scene_models_vertex_components_12, NULL, meteor_herd_scene_models_opaque_mesh_sets_12, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_12 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_12.inc"
+    meteor_herd_scene_models_object_12_fields_0(&meteor_herd_scene_models_model_12, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_13[51] = {
+ASSET_meteor_herd_scene_models_points_13
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_13[51] = {
+ASSET_meteor_herd_scene_models_unsigned_words_13
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_13[68] = {
+ASSET_meteor_herd_scene_models_texcoords_13
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_13[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_13.inc"
+    { meteor_herd_scene_models_vertex_components_13_fields_0(meteor_herd_scene_models_points_13) },
+    { meteor_herd_scene_models_vertex_components_13_fields_1(meteor_herd_scene_models_unsigned_words_13) },
+    { meteor_herd_scene_models_vertex_components_13_fields_2(meteor_herd_scene_models_texcoords_13) },
+    { meteor_herd_scene_models_vertex_components_13_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_36[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_36
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_42[224] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_42
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_13[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_13.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_13_fields_0(meteor_herd_scene_models_ginja_materials_36, meteor_herd_scene_models_byte_stream_42) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_13 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_13.inc"
+    meteor_herd_scene_models_model_13_fields_0(meteor_herd_scene_models_vertex_components_13, NULL, meteor_herd_scene_models_opaque_mesh_sets_13, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_13 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_13.inc"
+    meteor_herd_scene_models_object_13_fields_0(&meteor_herd_scene_models_model_13, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_14[25] = {
+ASSET_meteor_herd_scene_models_points_14
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_14[25] = {
+ASSET_meteor_herd_scene_models_unsigned_words_14
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_14[26] = {
+ASSET_meteor_herd_scene_models_texcoords_14
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_14[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_14.inc"
+    { meteor_herd_scene_models_vertex_components_14_fields_0(meteor_herd_scene_models_points_14) },
+    { meteor_herd_scene_models_vertex_components_14_fields_1(meteor_herd_scene_models_unsigned_words_14) },
+    { meteor_herd_scene_models_vertex_components_14_fields_2(meteor_herd_scene_models_texcoords_14) },
+    { meteor_herd_scene_models_vertex_components_14_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_37[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_37
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_43[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_43
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_14[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_14.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_14_fields_0(meteor_herd_scene_models_ginja_materials_37, meteor_herd_scene_models_byte_stream_43) },
+};
+
+GJS_MODEL meteor_herd_scene_models_14_model = {
+#include "assets/stg32D/meteor_herd_scene_models_14_model.inc"
+    meteor_herd_scene_models_14_model_fields_0(meteor_herd_scene_models_vertex_components_14, NULL, meteor_herd_scene_models_opaque_mesh_sets_14, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_14 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_14.inc"
+    meteor_herd_scene_models_object_14_fields_0(&meteor_herd_scene_models_14_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_15[82] = {
+ASSET_meteor_herd_scene_models_points_15
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_15[82] = {
+ASSET_meteor_herd_scene_models_unsigned_words_15
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_15[125] = {
+ASSET_meteor_herd_scene_models_texcoords_15
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_15[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_15.inc"
+    { meteor_herd_scene_models_vertex_components_15_fields_0(meteor_herd_scene_models_points_15) },
+    { meteor_herd_scene_models_vertex_components_15_fields_1(meteor_herd_scene_models_unsigned_words_15) },
+    { meteor_herd_scene_models_vertex_components_15_fields_2(meteor_herd_scene_models_texcoords_15) },
+    { meteor_herd_scene_models_vertex_components_15_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_38[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_38
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_39[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_39
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_40[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_40
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_41[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_41
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_44[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_44
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_45[192] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_45
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_46[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_46
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_47[224] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_47
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_15[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_15.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_15_fields_0(meteor_herd_scene_models_ginja_materials_38, meteor_herd_scene_models_byte_stream_44) },
+    { meteor_herd_scene_models_opaque_mesh_sets_15_fields_1(meteor_herd_scene_models_ginja_materials_39, meteor_herd_scene_models_byte_stream_45) },
+    { meteor_herd_scene_models_opaque_mesh_sets_15_fields_2(meteor_herd_scene_models_ginja_materials_40, meteor_herd_scene_models_byte_stream_46) },
+    { meteor_herd_scene_models_opaque_mesh_sets_15_fields_3(meteor_herd_scene_models_ginja_materials_41, meteor_herd_scene_models_byte_stream_47) },
+};
+
+GJS_MODEL meteor_herd_scene_models_15_model = {
+#include "assets/stg32D/meteor_herd_scene_models_15_model.inc"
+    meteor_herd_scene_models_15_model_fields_0(meteor_herd_scene_models_vertex_components_15, NULL, meteor_herd_scene_models_opaque_mesh_sets_15, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_15 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_15.inc"
+    meteor_herd_scene_models_object_15_fields_0(&meteor_herd_scene_models_15_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_16[42] = {
+ASSET_meteor_herd_scene_models_points_16
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_16[42] = {
+ASSET_meteor_herd_scene_models_unsigned_words_16
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_16[76] = {
+ASSET_meteor_herd_scene_models_texcoords_16
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_16[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_16.inc"
+    { meteor_herd_scene_models_vertex_components_16_fields_0(meteor_herd_scene_models_points_16) },
+    { meteor_herd_scene_models_vertex_components_16_fields_1(meteor_herd_scene_models_unsigned_words_16) },
+    { meteor_herd_scene_models_vertex_components_16_fields_2(meteor_herd_scene_models_texcoords_16) },
+    { meteor_herd_scene_models_vertex_components_16_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_42[7] = {
+ASSET_meteor_herd_scene_models_ginja_materials_42
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_43[7] = {
+ASSET_meteor_herd_scene_models_ginja_materials_43
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_44[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_44
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_48[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_48
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_49[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_49
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_50[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_50
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_51[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_51
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_16[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_16.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_16_fields_0(meteor_herd_scene_models_ginja_materials_42, meteor_herd_scene_models_byte_stream_48) },
+    { meteor_herd_scene_models_opaque_mesh_sets_16_fields_1(meteor_herd_scene_models_ginja_materials_43, meteor_herd_scene_models_byte_stream_49) },
+    { meteor_herd_scene_models_opaque_mesh_sets_16_fields_2(meteor_herd_scene_models_ginja_materials_44, meteor_herd_scene_models_byte_stream_50) },
+    { meteor_herd_scene_models_opaque_mesh_sets_16_fields_3(NULL, meteor_herd_scene_models_byte_stream_51) },
+};
+
+GJS_MODEL meteor_herd_scene_models_16_model = {
+#include "assets/stg32D/meteor_herd_scene_models_16_model.inc"
+    meteor_herd_scene_models_16_model_fields_0(meteor_herd_scene_models_vertex_components_16, NULL, meteor_herd_scene_models_opaque_mesh_sets_16, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_16 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_16.inc"
+    meteor_herd_scene_models_object_16_fields_0(&meteor_herd_scene_models_16_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_17[8] = {
+ASSET_meteor_herd_scene_models_points_17
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_17[8] = {
+ASSET_meteor_herd_scene_models_unsigned_words_17
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_17[8] = {
+ASSET_meteor_herd_scene_models_texcoords_17
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_17[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_17.inc"
+    { meteor_herd_scene_models_vertex_components_17_fields_0(meteor_herd_scene_models_points_17) },
+    { meteor_herd_scene_models_vertex_components_17_fields_1(meteor_herd_scene_models_unsigned_words_17) },
+    { meteor_herd_scene_models_vertex_components_17_fields_2(meteor_herd_scene_models_texcoords_17) },
+    { meteor_herd_scene_models_vertex_components_17_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_45[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_45
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_52[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_52
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_17[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_17.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_17_fields_0(meteor_herd_scene_models_ginja_materials_45, meteor_herd_scene_models_byte_stream_52) },
+};
+
+GJS_MODEL meteor_herd_scene_models_17_model = {
+#include "assets/stg32D/meteor_herd_scene_models_17_model.inc"
+    meteor_herd_scene_models_17_model_fields_0(meteor_herd_scene_models_vertex_components_17, NULL, meteor_herd_scene_models_opaque_mesh_sets_17, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_17 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_17.inc"
+    meteor_herd_scene_models_object_17_fields_0(&meteor_herd_scene_models_17_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_18[34] = {
+ASSET_meteor_herd_scene_models_points_18
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_18[34] = {
+ASSET_meteor_herd_scene_models_unsigned_words_18
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_18[42] = {
+ASSET_meteor_herd_scene_models_texcoords_18
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_18[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_18.inc"
+    { meteor_herd_scene_models_vertex_components_18_fields_0(meteor_herd_scene_models_points_18) },
+    { meteor_herd_scene_models_vertex_components_18_fields_1(meteor_herd_scene_models_unsigned_words_18) },
+    { meteor_herd_scene_models_vertex_components_18_fields_2(meteor_herd_scene_models_texcoords_18) },
+    { meteor_herd_scene_models_vertex_components_18_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_46[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_46
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_47[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_47
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_48[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_48
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_53[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_53
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_54[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_54
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_55[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_55
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_18[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_18.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_18_fields_0(meteor_herd_scene_models_ginja_materials_46, meteor_herd_scene_models_byte_stream_53) },
+    { meteor_herd_scene_models_opaque_mesh_sets_18_fields_1(meteor_herd_scene_models_ginja_materials_47, meteor_herd_scene_models_byte_stream_54) },
+    { meteor_herd_scene_models_opaque_mesh_sets_18_fields_2(meteor_herd_scene_models_ginja_materials_48, meteor_herd_scene_models_byte_stream_55) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_18 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_18.inc"
+    meteor_herd_scene_models_model_18_fields_0(meteor_herd_scene_models_vertex_components_18, NULL, meteor_herd_scene_models_opaque_mesh_sets_18, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_18 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_18.inc"
+    meteor_herd_scene_models_object_18_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_19[15] = {
+ASSET_meteor_herd_scene_models_points_19
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_19[15] = {
+ASSET_meteor_herd_scene_models_unsigned_words_19
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_19[16] = {
+ASSET_meteor_herd_scene_models_texcoords_19
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_19[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_19.inc"
+    { meteor_herd_scene_models_vertex_components_19_fields_0(meteor_herd_scene_models_points_19) },
+    { meteor_herd_scene_models_vertex_components_19_fields_1(meteor_herd_scene_models_unsigned_words_19) },
+    { meteor_herd_scene_models_vertex_components_19_fields_2(meteor_herd_scene_models_texcoords_19) },
+    { meteor_herd_scene_models_vertex_components_19_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_49[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_49
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_50[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_50
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_56[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_56
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_57[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_57
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_19[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_19.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_19_fields_0(meteor_herd_scene_models_ginja_materials_49, meteor_herd_scene_models_byte_stream_56) },
+    { meteor_herd_scene_models_opaque_mesh_sets_19_fields_1(meteor_herd_scene_models_ginja_materials_50, meteor_herd_scene_models_byte_stream_57) },
+};
+
+GJS_MODEL meteor_herd_scene_models_19_model = {
+#include "assets/stg32D/meteor_herd_scene_models_19_model.inc"
+    meteor_herd_scene_models_19_model_fields_0(meteor_herd_scene_models_vertex_components_19, NULL, meteor_herd_scene_models_opaque_mesh_sets_19, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_19 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_19.inc"
+    meteor_herd_scene_models_object_19_fields_0(&meteor_herd_scene_models_19_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_20[21] = {
+ASSET_meteor_herd_scene_models_points_20
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_20[21] = {
+ASSET_meteor_herd_scene_models_unsigned_words_20
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_20[32] = {
+ASSET_meteor_herd_scene_models_texcoords_20
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_20[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_20.inc"
+    { meteor_herd_scene_models_vertex_components_20_fields_0(meteor_herd_scene_models_points_20) },
+    { meteor_herd_scene_models_vertex_components_20_fields_1(meteor_herd_scene_models_unsigned_words_20) },
+    { meteor_herd_scene_models_vertex_components_20_fields_2(meteor_herd_scene_models_texcoords_20) },
+    { meteor_herd_scene_models_vertex_components_20_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_51[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_51
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_58[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_58
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_20[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_20.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_20_fields_0(meteor_herd_scene_models_ginja_materials_51, meteor_herd_scene_models_byte_stream_58) },
+};
+
+GJS_MODEL meteor_herd_scene_models_20_model = {
+#include "assets/stg32D/meteor_herd_scene_models_20_model.inc"
+    meteor_herd_scene_models_20_model_fields_0(meteor_herd_scene_models_vertex_components_20, NULL, meteor_herd_scene_models_opaque_mesh_sets_20, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_20 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_20.inc"
+    meteor_herd_scene_models_object_20_fields_0(&meteor_herd_scene_models_20_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_21[43] = {
+ASSET_meteor_herd_scene_models_points_21
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_21[43] = {
+ASSET_meteor_herd_scene_models_unsigned_words_21
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_21[62] = {
+ASSET_meteor_herd_scene_models_texcoords_21
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_21[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_21.inc"
+    { meteor_herd_scene_models_vertex_components_21_fields_0(meteor_herd_scene_models_points_21) },
+    { meteor_herd_scene_models_vertex_components_21_fields_1(meteor_herd_scene_models_unsigned_words_21) },
+    { meteor_herd_scene_models_vertex_components_21_fields_2(meteor_herd_scene_models_texcoords_21) },
+    { meteor_herd_scene_models_vertex_components_21_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_52[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_52
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_53[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_53
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_54[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_54
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_59[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_59
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_60[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_60
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_61[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_61
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_62[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_62
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_21[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_21.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_21_fields_0(meteor_herd_scene_models_ginja_materials_52, meteor_herd_scene_models_byte_stream_59) },
+    { meteor_herd_scene_models_opaque_mesh_sets_21_fields_1(meteor_herd_scene_models_ginja_materials_53, meteor_herd_scene_models_byte_stream_60) },
+    { meteor_herd_scene_models_opaque_mesh_sets_21_fields_2(NULL, meteor_herd_scene_models_byte_stream_61) },
+    { meteor_herd_scene_models_opaque_mesh_sets_21_fields_3(meteor_herd_scene_models_ginja_materials_54, meteor_herd_scene_models_byte_stream_62) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_21 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_21.inc"
+    meteor_herd_scene_models_model_21_fields_0(meteor_herd_scene_models_vertex_components_21, NULL, meteor_herd_scene_models_opaque_mesh_sets_21, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_21 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_21.inc"
+    meteor_herd_scene_models_object_21_fields_0(&meteor_herd_scene_models_model_21, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_22[12] = {
+ASSET_meteor_herd_scene_models_points_22
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_22[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_22
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_22[12] = {
+ASSET_meteor_herd_scene_models_texcoords_22
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_22[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_22.inc"
+    { meteor_herd_scene_models_vertex_components_22_fields_0(meteor_herd_scene_models_points_22) },
+    { meteor_herd_scene_models_vertex_components_22_fields_1(meteor_herd_scene_models_unsigned_words_22) },
+    { meteor_herd_scene_models_vertex_components_22_fields_2(meteor_herd_scene_models_texcoords_22) },
+    { meteor_herd_scene_models_vertex_components_22_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_55[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_55
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_56[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_56
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_63[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_63
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_64[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_64
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_22[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_22.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_22_fields_0(meteor_herd_scene_models_ginja_materials_55, meteor_herd_scene_models_byte_stream_63) },
+    { meteor_herd_scene_models_opaque_mesh_sets_22_fields_1(meteor_herd_scene_models_ginja_materials_56, meteor_herd_scene_models_byte_stream_64) },
+};
+
+GJS_MODEL meteor_herd_scene_models_22_model = {
+#include "assets/stg32D/meteor_herd_scene_models_22_model.inc"
+    meteor_herd_scene_models_22_model_fields_0(meteor_herd_scene_models_vertex_components_22, NULL, meteor_herd_scene_models_opaque_mesh_sets_22, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_22 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_22.inc"
+    meteor_herd_scene_models_object_22_fields_0(&meteor_herd_scene_models_22_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_23[18] = {
+ASSET_meteor_herd_scene_models_points_23
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_23[18] = {
+ASSET_meteor_herd_scene_models_unsigned_words_23
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_23[18] = {
+ASSET_meteor_herd_scene_models_texcoords_23
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_23[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_23.inc"
+    { meteor_herd_scene_models_vertex_components_23_fields_0(meteor_herd_scene_models_points_23) },
+    { meteor_herd_scene_models_vertex_components_23_fields_1(meteor_herd_scene_models_unsigned_words_23) },
+    { meteor_herd_scene_models_vertex_components_23_fields_2(meteor_herd_scene_models_texcoords_23) },
+    { meteor_herd_scene_models_vertex_components_23_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_57[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_57
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_58[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_58
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_65[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_65
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_66[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_66
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_23[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_23.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_23_fields_0(meteor_herd_scene_models_ginja_materials_57, meteor_herd_scene_models_byte_stream_65) },
+    { meteor_herd_scene_models_opaque_mesh_sets_23_fields_1(meteor_herd_scene_models_ginja_materials_58, meteor_herd_scene_models_byte_stream_66) },
+};
+
+GJS_MODEL meteor_herd_scene_models_23_model = {
+#include "assets/stg32D/meteor_herd_scene_models_23_model.inc"
+    meteor_herd_scene_models_23_model_fields_0(meteor_herd_scene_models_vertex_components_23, NULL, meteor_herd_scene_models_opaque_mesh_sets_23, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_23 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_23.inc"
+    meteor_herd_scene_models_object_23_fields_0(&meteor_herd_scene_models_23_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_24[26] = {
+ASSET_meteor_herd_scene_models_points_24
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_24[26] = {
+ASSET_meteor_herd_scene_models_unsigned_words_24
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_24[37] = {
+ASSET_meteor_herd_scene_models_texcoords_24
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_24[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_24.inc"
+    { meteor_herd_scene_models_vertex_components_24_fields_0(meteor_herd_scene_models_points_24) },
+    { meteor_herd_scene_models_vertex_components_24_fields_1(meteor_herd_scene_models_unsigned_words_24) },
+    { meteor_herd_scene_models_vertex_components_24_fields_2(meteor_herd_scene_models_texcoords_24) },
+    { meteor_herd_scene_models_vertex_components_24_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_59[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_59
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_67[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_67
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_24[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_24.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_24_fields_0(meteor_herd_scene_models_ginja_materials_59, meteor_herd_scene_models_byte_stream_67) },
+};
+
+GJS_MODEL meteor_herd_scene_models_24_model = {
+#include "assets/stg32D/meteor_herd_scene_models_24_model.inc"
+    meteor_herd_scene_models_24_model_fields_0(meteor_herd_scene_models_vertex_components_24, NULL, meteor_herd_scene_models_opaque_mesh_sets_24, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_24 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_24.inc"
+    meteor_herd_scene_models_object_24_fields_0(&meteor_herd_scene_models_24_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_25[25] = {
+ASSET_meteor_herd_scene_models_points_25
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_25[25] = {
+ASSET_meteor_herd_scene_models_unsigned_words_25
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_25[29] = {
+ASSET_meteor_herd_scene_models_texcoords_25
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_25[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_25.inc"
+    { meteor_herd_scene_models_vertex_components_25_fields_0(meteor_herd_scene_models_points_25) },
+    { meteor_herd_scene_models_vertex_components_25_fields_1(meteor_herd_scene_models_unsigned_words_25) },
+    { meteor_herd_scene_models_vertex_components_25_fields_2(meteor_herd_scene_models_texcoords_25) },
+    { meteor_herd_scene_models_vertex_components_25_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_60[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_60
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_61[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_61
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_62[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_62
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_68[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_68
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_69[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_69
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_70[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_70
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_25[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_25.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_25_fields_0(meteor_herd_scene_models_ginja_materials_60, meteor_herd_scene_models_byte_stream_68) },
+    { meteor_herd_scene_models_opaque_mesh_sets_25_fields_1(meteor_herd_scene_models_ginja_materials_61, meteor_herd_scene_models_byte_stream_69) },
+    { meteor_herd_scene_models_opaque_mesh_sets_25_fields_2(meteor_herd_scene_models_ginja_materials_62, meteor_herd_scene_models_byte_stream_70) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_25 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_25.inc"
+    meteor_herd_scene_models_model_25_fields_0(meteor_herd_scene_models_vertex_components_25, NULL, meteor_herd_scene_models_opaque_mesh_sets_25, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_25 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_25.inc"
+    meteor_herd_scene_models_object_25_fields_0(&meteor_herd_scene_models_model_25, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_26[20] = {
+ASSET_meteor_herd_scene_models_points_26
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_26[20] = {
+ASSET_meteor_herd_scene_models_unsigned_words_26
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_26[26] = {
+ASSET_meteor_herd_scene_models_texcoords_26
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_26[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_26.inc"
+    { meteor_herd_scene_models_vertex_components_26_fields_0(meteor_herd_scene_models_points_26) },
+    { meteor_herd_scene_models_vertex_components_26_fields_1(meteor_herd_scene_models_unsigned_words_26) },
+    { meteor_herd_scene_models_vertex_components_26_fields_2(meteor_herd_scene_models_texcoords_26) },
+    { meteor_herd_scene_models_vertex_components_26_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_63[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_63
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_64[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_64
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_65[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_65
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_66[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_66
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_71[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_71
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_72[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_72
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_73[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_73
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_74[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_74
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_26[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_26.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_26_fields_0(meteor_herd_scene_models_ginja_materials_63, meteor_herd_scene_models_byte_stream_71) },
+    { meteor_herd_scene_models_opaque_mesh_sets_26_fields_1(meteor_herd_scene_models_ginja_materials_64, meteor_herd_scene_models_byte_stream_72) },
+    { meteor_herd_scene_models_opaque_mesh_sets_26_fields_2(meteor_herd_scene_models_ginja_materials_65, meteor_herd_scene_models_byte_stream_73) },
+    { meteor_herd_scene_models_opaque_mesh_sets_26_fields_3(meteor_herd_scene_models_ginja_materials_66, meteor_herd_scene_models_byte_stream_74) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_26 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_26.inc"
+    meteor_herd_scene_models_model_26_fields_0(meteor_herd_scene_models_vertex_components_26, NULL, meteor_herd_scene_models_opaque_mesh_sets_26, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_26 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_26.inc"
+    meteor_herd_scene_models_object_26_fields_0(&meteor_herd_scene_models_model_26, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_27[61] = {
+ASSET_meteor_herd_scene_models_points_27
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_27[61] = {
+ASSET_meteor_herd_scene_models_unsigned_words_27
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_27[96] = {
+ASSET_meteor_herd_scene_models_texcoords_27
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_27[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_27.inc"
+    { meteor_herd_scene_models_vertex_components_27_fields_0(meteor_herd_scene_models_points_27) },
+    { meteor_herd_scene_models_vertex_components_27_fields_1(meteor_herd_scene_models_unsigned_words_27) },
+    { meteor_herd_scene_models_vertex_components_27_fields_2(meteor_herd_scene_models_texcoords_27) },
+    { meteor_herd_scene_models_vertex_components_27_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_67[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_67
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_68[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_68
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_69[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_69
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_70[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_70
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_71[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_71
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_72[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_72
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_73[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_73
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_74[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_74
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_75[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_75
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_76[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_76
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_77[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_77
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_78[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_78
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_79[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_79
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_80[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_80
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_81[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_81
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_82[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_82
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_27[8] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_27.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_0(meteor_herd_scene_models_ginja_materials_67, meteor_herd_scene_models_byte_stream_75) },
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_1(meteor_herd_scene_models_ginja_materials_68, meteor_herd_scene_models_byte_stream_76) },
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_2(meteor_herd_scene_models_ginja_materials_69, meteor_herd_scene_models_byte_stream_77) },
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_3(meteor_herd_scene_models_ginja_materials_70, meteor_herd_scene_models_byte_stream_78) },
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_4(meteor_herd_scene_models_ginja_materials_71, meteor_herd_scene_models_byte_stream_79) },
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_5(meteor_herd_scene_models_ginja_materials_72, meteor_herd_scene_models_byte_stream_80) },
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_6(meteor_herd_scene_models_ginja_materials_73, meteor_herd_scene_models_byte_stream_81) },
+    { meteor_herd_scene_models_opaque_mesh_sets_27_fields_7(meteor_herd_scene_models_ginja_materials_74, meteor_herd_scene_models_byte_stream_82) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_27 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_27.inc"
+    meteor_herd_scene_models_model_27_fields_0(meteor_herd_scene_models_vertex_components_27, NULL, meteor_herd_scene_models_opaque_mesh_sets_27, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_27 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_27.inc"
+    meteor_herd_scene_models_object_27_fields_0(&meteor_herd_scene_models_model_27, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_28[48] = {
+ASSET_meteor_herd_scene_models_points_28
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_28[48] = {
+ASSET_meteor_herd_scene_models_unsigned_words_28
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_28[50] = {
+ASSET_meteor_herd_scene_models_texcoords_28
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_28[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_28.inc"
+    { meteor_herd_scene_models_vertex_components_28_fields_0(meteor_herd_scene_models_points_28) },
+    { meteor_herd_scene_models_vertex_components_28_fields_1(meteor_herd_scene_models_unsigned_words_28) },
+    { meteor_herd_scene_models_vertex_components_28_fields_2(meteor_herd_scene_models_texcoords_28) },
+    { meteor_herd_scene_models_vertex_components_28_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_75[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_75
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_83[192] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_83
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_28[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_28.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_28_fields_0(meteor_herd_scene_models_ginja_materials_75, meteor_herd_scene_models_byte_stream_83) },
+};
+
+GJS_MODEL meteor_herd_scene_models_28_model = {
+#include "assets/stg32D/meteor_herd_scene_models_28_model.inc"
+    meteor_herd_scene_models_28_model_fields_0(meteor_herd_scene_models_vertex_components_28, NULL, meteor_herd_scene_models_opaque_mesh_sets_28, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_28 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_28.inc"
+    meteor_herd_scene_models_object_28_fields_0(&meteor_herd_scene_models_28_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_29[140] = {
+ASSET_meteor_herd_scene_models_points_29
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_29[140] = {
+ASSET_meteor_herd_scene_models_unsigned_words_29
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_29[204] = {
+ASSET_meteor_herd_scene_models_texcoords_29
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_29[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_29.inc"
+    { meteor_herd_scene_models_vertex_components_29_fields_0(meteor_herd_scene_models_points_29) },
+    { meteor_herd_scene_models_vertex_components_29_fields_1(meteor_herd_scene_models_unsigned_words_29) },
+    { meteor_herd_scene_models_vertex_components_29_fields_2(meteor_herd_scene_models_texcoords_29) },
+    { meteor_herd_scene_models_vertex_components_29_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_76[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_76
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_77[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_77
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_78[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_78
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_79[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_79
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_80[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_80
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_81[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_81
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_82[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_82
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_84[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_84
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_85[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_85
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_86[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_86
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_87[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_87
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_88[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_88
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_89[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_89
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_90[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_90
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_91[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_91
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_92[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_92
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_29[9] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_29.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_0(meteor_herd_scene_models_ginja_materials_76, meteor_herd_scene_models_byte_stream_84) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_1(NULL, meteor_herd_scene_models_byte_stream_85) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_2(meteor_herd_scene_models_ginja_materials_77, meteor_herd_scene_models_byte_stream_86) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_3(meteor_herd_scene_models_ginja_materials_78, meteor_herd_scene_models_byte_stream_87) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_4(NULL, meteor_herd_scene_models_byte_stream_88) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_5(meteor_herd_scene_models_ginja_materials_79, meteor_herd_scene_models_byte_stream_89) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_6(meteor_herd_scene_models_ginja_materials_80, meteor_herd_scene_models_byte_stream_90) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_7(meteor_herd_scene_models_ginja_materials_81, meteor_herd_scene_models_byte_stream_91) },
+    { meteor_herd_scene_models_opaque_mesh_sets_29_fields_8(meteor_herd_scene_models_ginja_materials_82, meteor_herd_scene_models_byte_stream_92) },
+};
+
+GJS_MODEL meteor_herd_scene_models_29_model = {
+#include "assets/stg32D/meteor_herd_scene_models_29_model.inc"
+    meteor_herd_scene_models_29_model_fields_0(meteor_herd_scene_models_vertex_components_29, NULL, meteor_herd_scene_models_opaque_mesh_sets_29, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_29 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_29.inc"
+    meteor_herd_scene_models_object_29_fields_0(&meteor_herd_scene_models_29_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_30[20] = {
+ASSET_meteor_herd_scene_models_points_30
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_30[20] = {
+ASSET_meteor_herd_scene_models_unsigned_words_30
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_30[30] = {
+ASSET_meteor_herd_scene_models_texcoords_30
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_30[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_30.inc"
+    { meteor_herd_scene_models_vertex_components_30_fields_0(meteor_herd_scene_models_points_30) },
+    { meteor_herd_scene_models_vertex_components_30_fields_1(meteor_herd_scene_models_unsigned_words_30) },
+    { meteor_herd_scene_models_vertex_components_30_fields_2(meteor_herd_scene_models_texcoords_30) },
+    { meteor_herd_scene_models_vertex_components_30_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_83[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_83
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_93[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_93
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_30[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_30.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_30_fields_0(meteor_herd_scene_models_ginja_materials_83, meteor_herd_scene_models_byte_stream_93) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_30 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_30.inc"
+    meteor_herd_scene_models_model_30_fields_0(meteor_herd_scene_models_vertex_components_30, NULL, meteor_herd_scene_models_opaque_mesh_sets_30, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_30 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_30.inc"
+    meteor_herd_scene_models_object_30_fields_0(&meteor_herd_scene_models_model_30, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_31[26] = {
+ASSET_meteor_herd_scene_models_points_31
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_31[26] = {
+ASSET_meteor_herd_scene_models_unsigned_words_31
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_31[34] = {
+ASSET_meteor_herd_scene_models_texcoords_31
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_31[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_31.inc"
+    { meteor_herd_scene_models_vertex_components_31_fields_0(meteor_herd_scene_models_points_31) },
+    { meteor_herd_scene_models_vertex_components_31_fields_1(meteor_herd_scene_models_unsigned_words_31) },
+    { meteor_herd_scene_models_vertex_components_31_fields_2(meteor_herd_scene_models_texcoords_31) },
+    { meteor_herd_scene_models_vertex_components_31_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_84[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_84
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_85[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_85
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_86[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_86
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_87[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_87
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_94[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_94
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_95[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_95
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_96[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_96
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_97[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_97
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_31[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_31.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_31_fields_0(meteor_herd_scene_models_ginja_materials_84, meteor_herd_scene_models_byte_stream_94) },
+    { meteor_herd_scene_models_opaque_mesh_sets_31_fields_1(meteor_herd_scene_models_ginja_materials_85, meteor_herd_scene_models_byte_stream_95) },
+    { meteor_herd_scene_models_opaque_mesh_sets_31_fields_2(meteor_herd_scene_models_ginja_materials_86, meteor_herd_scene_models_byte_stream_96) },
+    { meteor_herd_scene_models_opaque_mesh_sets_31_fields_3(meteor_herd_scene_models_ginja_materials_87, meteor_herd_scene_models_byte_stream_97) },
+};
+
+GJS_MODEL meteor_herd_scene_models_31_model = {
+#include "assets/stg32D/meteor_herd_scene_models_31_model.inc"
+    meteor_herd_scene_models_31_model_fields_0(meteor_herd_scene_models_vertex_components_31, NULL, meteor_herd_scene_models_opaque_mesh_sets_31, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_31 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_31.inc"
+    meteor_herd_scene_models_object_31_fields_0(&meteor_herd_scene_models_31_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_32[63] = {
+ASSET_meteor_herd_scene_models_points_32
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_32[63] = {
+ASSET_meteor_herd_scene_models_unsigned_words_32
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_32[108] = {
+ASSET_meteor_herd_scene_models_texcoords_32
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_32[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_32.inc"
+    { meteor_herd_scene_models_vertex_components_32_fields_0(meteor_herd_scene_models_points_32) },
+    { meteor_herd_scene_models_vertex_components_32_fields_1(meteor_herd_scene_models_unsigned_words_32) },
+    { meteor_herd_scene_models_vertex_components_32_fields_2(meteor_herd_scene_models_texcoords_32) },
+    { meteor_herd_scene_models_vertex_components_32_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_88[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_88
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_89[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_89
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_90[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_90
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_91[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_91
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_92[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_92
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_98[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_98
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_99[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_99
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_100[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_100
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_101[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_101
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_102[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_102
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_32[5] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_32.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_32_fields_0(meteor_herd_scene_models_ginja_materials_88, meteor_herd_scene_models_byte_stream_98) },
+    { meteor_herd_scene_models_opaque_mesh_sets_32_fields_1(meteor_herd_scene_models_ginja_materials_89, meteor_herd_scene_models_byte_stream_99) },
+    { meteor_herd_scene_models_opaque_mesh_sets_32_fields_2(meteor_herd_scene_models_ginja_materials_90, meteor_herd_scene_models_byte_stream_100) },
+    { meteor_herd_scene_models_opaque_mesh_sets_32_fields_3(meteor_herd_scene_models_ginja_materials_91, meteor_herd_scene_models_byte_stream_101) },
+    { meteor_herd_scene_models_opaque_mesh_sets_32_fields_4(meteor_herd_scene_models_ginja_materials_92, meteor_herd_scene_models_byte_stream_102) },
+};
+
+GJS_MODEL meteor_herd_scene_models_32_model = {
+#include "assets/stg32D/meteor_herd_scene_models_32_model.inc"
+    meteor_herd_scene_models_32_model_fields_0(meteor_herd_scene_models_vertex_components_32, NULL, meteor_herd_scene_models_opaque_mesh_sets_32, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_32 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_32.inc"
+    meteor_herd_scene_models_object_32_fields_0(&meteor_herd_scene_models_32_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_33[24] = {
+ASSET_meteor_herd_scene_models_points_33
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_33[24] = {
+ASSET_meteor_herd_scene_models_unsigned_words_33
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_33[32] = {
+ASSET_meteor_herd_scene_models_texcoords_33
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_33[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_33.inc"
+    { meteor_herd_scene_models_vertex_components_33_fields_0(meteor_herd_scene_models_points_33) },
+    { meteor_herd_scene_models_vertex_components_33_fields_1(meteor_herd_scene_models_unsigned_words_33) },
+    { meteor_herd_scene_models_vertex_components_33_fields_2(meteor_herd_scene_models_texcoords_33) },
+    { meteor_herd_scene_models_vertex_components_33_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_93[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_93
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_103[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_103
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_33[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_33.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_33_fields_0(meteor_herd_scene_models_ginja_materials_93, meteor_herd_scene_models_byte_stream_103) },
+};
+
+GJS_MODEL meteor_herd_scene_models_33_model = {
+#include "assets/stg32D/meteor_herd_scene_models_33_model.inc"
+    meteor_herd_scene_models_33_model_fields_0(meteor_herd_scene_models_vertex_components_33, NULL, meteor_herd_scene_models_opaque_mesh_sets_33, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_33 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_33.inc"
+    meteor_herd_scene_models_object_33_fields_0(&meteor_herd_scene_models_33_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_34[12] = {
+ASSET_meteor_herd_scene_models_points_34
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_34[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_34
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_34[12] = {
+ASSET_meteor_herd_scene_models_texcoords_34
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_34[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_34.inc"
+    { meteor_herd_scene_models_vertex_components_34_fields_0(meteor_herd_scene_models_points_34) },
+    { meteor_herd_scene_models_vertex_components_34_fields_1(meteor_herd_scene_models_unsigned_words_34) },
+    { meteor_herd_scene_models_vertex_components_34_fields_2(meteor_herd_scene_models_texcoords_34) },
+    { meteor_herd_scene_models_vertex_components_34_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_94[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_94
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_104[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_104
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_34[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_34.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_34_fields_0(meteor_herd_scene_models_ginja_materials_94, meteor_herd_scene_models_byte_stream_104) },
+};
+
+GJS_MODEL meteor_herd_scene_models_34_model = {
+#include "assets/stg32D/meteor_herd_scene_models_34_model.inc"
+    meteor_herd_scene_models_34_model_fields_0(meteor_herd_scene_models_vertex_components_34, NULL, meteor_herd_scene_models_opaque_mesh_sets_34, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_34 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_34.inc"
+    meteor_herd_scene_models_object_34_fields_0(&meteor_herd_scene_models_34_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_35[23] = {
+ASSET_meteor_herd_scene_models_points_35
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_35[23] = {
+ASSET_meteor_herd_scene_models_unsigned_words_35
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_35[26] = {
+ASSET_meteor_herd_scene_models_texcoords_35
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_35[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_35.inc"
+    { meteor_herd_scene_models_vertex_components_35_fields_0(meteor_herd_scene_models_points_35) },
+    { meteor_herd_scene_models_vertex_components_35_fields_1(meteor_herd_scene_models_unsigned_words_35) },
+    { meteor_herd_scene_models_vertex_components_35_fields_2(meteor_herd_scene_models_texcoords_35) },
+    { meteor_herd_scene_models_vertex_components_35_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_95[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_95
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_96[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_96
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_105[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_105
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_106[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_106
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_35[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_35.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_35_fields_0(meteor_herd_scene_models_ginja_materials_95, meteor_herd_scene_models_byte_stream_105) },
+    { meteor_herd_scene_models_opaque_mesh_sets_35_fields_1(meteor_herd_scene_models_ginja_materials_96, meteor_herd_scene_models_byte_stream_106) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_35 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_35.inc"
+    meteor_herd_scene_models_model_35_fields_0(meteor_herd_scene_models_vertex_components_35, NULL, meteor_herd_scene_models_opaque_mesh_sets_35, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_35 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_35.inc"
+    meteor_herd_scene_models_object_35_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_36[12] = {
+ASSET_meteor_herd_scene_models_points_36
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_36[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_36
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_36[16] = {
+ASSET_meteor_herd_scene_models_texcoords_36
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_36[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_36.inc"
+    { meteor_herd_scene_models_vertex_components_36_fields_0(meteor_herd_scene_models_points_36) },
+    { meteor_herd_scene_models_vertex_components_36_fields_1(meteor_herd_scene_models_unsigned_words_36) },
+    { meteor_herd_scene_models_vertex_components_36_fields_2(meteor_herd_scene_models_texcoords_36) },
+    { meteor_herd_scene_models_vertex_components_36_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_97[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_97
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_98[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_98
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_107[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_107
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_108[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_108
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_36[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_36.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_36_fields_0(meteor_herd_scene_models_ginja_materials_97, meteor_herd_scene_models_byte_stream_107) },
+    { meteor_herd_scene_models_opaque_mesh_sets_36_fields_1(meteor_herd_scene_models_ginja_materials_98, meteor_herd_scene_models_byte_stream_108) },
+};
+
+GJS_MODEL meteor_herd_scene_models_36_model = {
+#include "assets/stg32D/meteor_herd_scene_models_36_model.inc"
+    meteor_herd_scene_models_36_model_fields_0(meteor_herd_scene_models_vertex_components_36, NULL, meteor_herd_scene_models_opaque_mesh_sets_36, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_36 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_36.inc"
+    meteor_herd_scene_models_object_36_fields_0(&meteor_herd_scene_models_36_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_37[34] = {
+ASSET_meteor_herd_scene_models_points_37
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_37[34] = {
+ASSET_meteor_herd_scene_models_unsigned_words_37
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_37[34] = {
+ASSET_meteor_herd_scene_models_texcoords_37
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_37[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_37.inc"
+    { meteor_herd_scene_models_vertex_components_37_fields_0(meteor_herd_scene_models_points_37) },
+    { meteor_herd_scene_models_vertex_components_37_fields_1(meteor_herd_scene_models_unsigned_words_37) },
+    { meteor_herd_scene_models_vertex_components_37_fields_2(meteor_herd_scene_models_texcoords_37) },
+    { meteor_herd_scene_models_vertex_components_37_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_99[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_99
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_109[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_109
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_37[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_37.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_37_fields_0(meteor_herd_scene_models_ginja_materials_99, meteor_herd_scene_models_byte_stream_109) },
+};
+
+GJS_MODEL meteor_herd_scene_models_37_model = {
+#include "assets/stg32D/meteor_herd_scene_models_37_model.inc"
+    meteor_herd_scene_models_37_model_fields_0(meteor_herd_scene_models_vertex_components_37, NULL, meteor_herd_scene_models_opaque_mesh_sets_37, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_37 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_37.inc"
+    meteor_herd_scene_models_object_37_fields_0(&meteor_herd_scene_models_37_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_38[12] = {
+ASSET_meteor_herd_scene_models_points_38
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_38[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_38
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_38[12] = {
+ASSET_meteor_herd_scene_models_texcoords_38
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_38[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_38.inc"
+    { meteor_herd_scene_models_vertex_components_38_fields_0(meteor_herd_scene_models_points_38) },
+    { meteor_herd_scene_models_vertex_components_38_fields_1(meteor_herd_scene_models_unsigned_words_38) },
+    { meteor_herd_scene_models_vertex_components_38_fields_2(meteor_herd_scene_models_texcoords_38) },
+    { meteor_herd_scene_models_vertex_components_38_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_100[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_100
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_101[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_101
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_110[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_110
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_111[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_111
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_38[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_38.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_38_fields_0(meteor_herd_scene_models_ginja_materials_100, meteor_herd_scene_models_byte_stream_110) },
+    { meteor_herd_scene_models_opaque_mesh_sets_38_fields_1(meteor_herd_scene_models_ginja_materials_101, meteor_herd_scene_models_byte_stream_111) },
+};
+
+GJS_MODEL meteor_herd_scene_models_38_model = {
+#include "assets/stg32D/meteor_herd_scene_models_38_model.inc"
+    meteor_herd_scene_models_38_model_fields_0(meteor_herd_scene_models_vertex_components_38, NULL, meteor_herd_scene_models_opaque_mesh_sets_38, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_38 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_38.inc"
+    meteor_herd_scene_models_object_38_fields_0(&meteor_herd_scene_models_38_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_39[18] = {
+ASSET_meteor_herd_scene_models_points_39
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_39[18] = {
+ASSET_meteor_herd_scene_models_unsigned_words_39
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_39[18] = {
+ASSET_meteor_herd_scene_models_texcoords_39
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_39[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_39.inc"
+    { meteor_herd_scene_models_vertex_components_39_fields_0(meteor_herd_scene_models_points_39) },
+    { meteor_herd_scene_models_vertex_components_39_fields_1(meteor_herd_scene_models_unsigned_words_39) },
+    { meteor_herd_scene_models_vertex_components_39_fields_2(meteor_herd_scene_models_texcoords_39) },
+    { meteor_herd_scene_models_vertex_components_39_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_102[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_102
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_103[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_103
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_112[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_112
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_113[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_113
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_39[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_39.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_39_fields_0(meteor_herd_scene_models_ginja_materials_102, meteor_herd_scene_models_byte_stream_112) },
+    { meteor_herd_scene_models_opaque_mesh_sets_39_fields_1(meteor_herd_scene_models_ginja_materials_103, meteor_herd_scene_models_byte_stream_113) },
+};
+
+GJS_MODEL meteor_herd_scene_models_39_model = {
+#include "assets/stg32D/meteor_herd_scene_models_39_model.inc"
+    meteor_herd_scene_models_39_model_fields_0(meteor_herd_scene_models_vertex_components_39, NULL, meteor_herd_scene_models_opaque_mesh_sets_39, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_39 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_39.inc"
+    meteor_herd_scene_models_object_39_fields_0(&meteor_herd_scene_models_39_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_40[32] = {
+ASSET_meteor_herd_scene_models_points_40
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_40[32] = {
+ASSET_meteor_herd_scene_models_unsigned_words_40
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_40[51] = {
+ASSET_meteor_herd_scene_models_texcoords_40
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_40[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_40.inc"
+    { meteor_herd_scene_models_vertex_components_40_fields_0(meteor_herd_scene_models_points_40) },
+    { meteor_herd_scene_models_vertex_components_40_fields_1(meteor_herd_scene_models_unsigned_words_40) },
+    { meteor_herd_scene_models_vertex_components_40_fields_2(meteor_herd_scene_models_texcoords_40) },
+    { meteor_herd_scene_models_vertex_components_40_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_104[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_104
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_114[192] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_114
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_40[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_40.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_40_fields_0(meteor_herd_scene_models_ginja_materials_104, meteor_herd_scene_models_byte_stream_114) },
+};
+
+GJS_MODEL meteor_herd_scene_models_40_model = {
+#include "assets/stg32D/meteor_herd_scene_models_40_model.inc"
+    meteor_herd_scene_models_40_model_fields_0(meteor_herd_scene_models_vertex_components_40, NULL, meteor_herd_scene_models_opaque_mesh_sets_40, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_40 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_40.inc"
+    meteor_herd_scene_models_object_40_fields_0(&meteor_herd_scene_models_40_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_41[39] = {
+ASSET_meteor_herd_scene_models_points_41
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_41[39] = {
+ASSET_meteor_herd_scene_models_unsigned_words_41
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_41[41] = {
+ASSET_meteor_herd_scene_models_texcoords_41
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_41[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_41.inc"
+    { meteor_herd_scene_models_vertex_components_41_fields_0(meteor_herd_scene_models_points_41) },
+    { meteor_herd_scene_models_vertex_components_41_fields_1(meteor_herd_scene_models_unsigned_words_41) },
+    { meteor_herd_scene_models_vertex_components_41_fields_2(meteor_herd_scene_models_texcoords_41) },
+    { meteor_herd_scene_models_vertex_components_41_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_105[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_105
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_106[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_106
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_107[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_107
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_108[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_108
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_109[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_109
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_115[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_115
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_116[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_116
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_117[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_117
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_118[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_118
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_119[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_119
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_41[5] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_41.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_41_fields_0(meteor_herd_scene_models_ginja_materials_105, meteor_herd_scene_models_byte_stream_115) },
+    { meteor_herd_scene_models_opaque_mesh_sets_41_fields_1(meteor_herd_scene_models_ginja_materials_106, meteor_herd_scene_models_byte_stream_116) },
+    { meteor_herd_scene_models_opaque_mesh_sets_41_fields_2(meteor_herd_scene_models_ginja_materials_107, meteor_herd_scene_models_byte_stream_117) },
+    { meteor_herd_scene_models_opaque_mesh_sets_41_fields_3(meteor_herd_scene_models_ginja_materials_108, meteor_herd_scene_models_byte_stream_118) },
+    { meteor_herd_scene_models_opaque_mesh_sets_41_fields_4(meteor_herd_scene_models_ginja_materials_109, meteor_herd_scene_models_byte_stream_119) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_41 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_41.inc"
+    meteor_herd_scene_models_model_41_fields_0(meteor_herd_scene_models_vertex_components_41, NULL, meteor_herd_scene_models_opaque_mesh_sets_41, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_41 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_41.inc"
+    meteor_herd_scene_models_object_41_fields_0(&meteor_herd_scene_models_model_41, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_42[48] = {
+ASSET_meteor_herd_scene_models_points_42
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_42[48] = {
+ASSET_meteor_herd_scene_models_unsigned_words_42
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_42[68] = {
+ASSET_meteor_herd_scene_models_texcoords_42
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_42[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_42.inc"
+    { meteor_herd_scene_models_vertex_components_42_fields_0(meteor_herd_scene_models_points_42) },
+    { meteor_herd_scene_models_vertex_components_42_fields_1(meteor_herd_scene_models_unsigned_words_42) },
+    { meteor_herd_scene_models_vertex_components_42_fields_2(meteor_herd_scene_models_texcoords_42) },
+    { meteor_herd_scene_models_vertex_components_42_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_110[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_110
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_111[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_111
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_112[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_112
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_113[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_113
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_114[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_114
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_120[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_120
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_121[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_121
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_122[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_122
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_123[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_123
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_124[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_124
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_125[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_125
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_42[6] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_42.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_42_fields_0(meteor_herd_scene_models_ginja_materials_110, meteor_herd_scene_models_byte_stream_120) },
+    { meteor_herd_scene_models_opaque_mesh_sets_42_fields_1(meteor_herd_scene_models_ginja_materials_111, meteor_herd_scene_models_byte_stream_121) },
+    { meteor_herd_scene_models_opaque_mesh_sets_42_fields_2(meteor_herd_scene_models_ginja_materials_112, meteor_herd_scene_models_byte_stream_122) },
+    { meteor_herd_scene_models_opaque_mesh_sets_42_fields_3(meteor_herd_scene_models_ginja_materials_113, meteor_herd_scene_models_byte_stream_123) },
+    { meteor_herd_scene_models_opaque_mesh_sets_42_fields_4(meteor_herd_scene_models_ginja_materials_114, meteor_herd_scene_models_byte_stream_124) },
+    { meteor_herd_scene_models_opaque_mesh_sets_42_fields_5(NULL, meteor_herd_scene_models_byte_stream_125) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_42 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_42.inc"
+    meteor_herd_scene_models_model_42_fields_0(meteor_herd_scene_models_vertex_components_42, NULL, meteor_herd_scene_models_opaque_mesh_sets_42, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_42 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_42.inc"
+    meteor_herd_scene_models_object_42_fields_0(&meteor_herd_scene_models_model_42, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_43[48] = {
+ASSET_meteor_herd_scene_models_points_43
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_43[48] = {
+ASSET_meteor_herd_scene_models_unsigned_words_43
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_43[56] = {
+ASSET_meteor_herd_scene_models_texcoords_43
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_43[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_43.inc"
+    { meteor_herd_scene_models_vertex_components_43_fields_0(meteor_herd_scene_models_points_43) },
+    { meteor_herd_scene_models_vertex_components_43_fields_1(meteor_herd_scene_models_unsigned_words_43) },
+    { meteor_herd_scene_models_vertex_components_43_fields_2(meteor_herd_scene_models_texcoords_43) },
+    { meteor_herd_scene_models_vertex_components_43_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_115[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_115
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_126[192] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_126
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_43[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_43.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_43_fields_0(meteor_herd_scene_models_ginja_materials_115, meteor_herd_scene_models_byte_stream_126) },
+};
+
+GJS_MODEL meteor_herd_scene_models_43_model = {
+#include "assets/stg32D/meteor_herd_scene_models_43_model.inc"
+    meteor_herd_scene_models_43_model_fields_0(meteor_herd_scene_models_vertex_components_43, NULL, meteor_herd_scene_models_opaque_mesh_sets_43, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_43 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_43.inc"
+    meteor_herd_scene_models_object_43_fields_0(&meteor_herd_scene_models_43_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_44[26] = {
+ASSET_meteor_herd_scene_models_points_44
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_44[26] = {
+ASSET_meteor_herd_scene_models_unsigned_words_44
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_44[34] = {
+ASSET_meteor_herd_scene_models_texcoords_44
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_44[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_44.inc"
+    { meteor_herd_scene_models_vertex_components_44_fields_0(meteor_herd_scene_models_points_44) },
+    { meteor_herd_scene_models_vertex_components_44_fields_1(meteor_herd_scene_models_unsigned_words_44) },
+    { meteor_herd_scene_models_vertex_components_44_fields_2(meteor_herd_scene_models_texcoords_44) },
+    { meteor_herd_scene_models_vertex_components_44_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_116[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_116
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_117[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_117
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_118[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_118
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_127[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_127
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_128[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_128
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_129[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_129
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_130[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_130
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_44[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_44.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_44_fields_0(meteor_herd_scene_models_ginja_materials_116, meteor_herd_scene_models_byte_stream_127) },
+    { meteor_herd_scene_models_opaque_mesh_sets_44_fields_1(NULL, meteor_herd_scene_models_byte_stream_128) },
+    { meteor_herd_scene_models_opaque_mesh_sets_44_fields_2(meteor_herd_scene_models_ginja_materials_117, meteor_herd_scene_models_byte_stream_129) },
+    { meteor_herd_scene_models_opaque_mesh_sets_44_fields_3(meteor_herd_scene_models_ginja_materials_118, meteor_herd_scene_models_byte_stream_130) },
+};
+
+GJS_MODEL meteor_herd_scene_models_44_model = {
+#include "assets/stg32D/meteor_herd_scene_models_44_model.inc"
+    meteor_herd_scene_models_44_model_fields_0(meteor_herd_scene_models_vertex_components_44, NULL, meteor_herd_scene_models_opaque_mesh_sets_44, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_44 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_44.inc"
+    meteor_herd_scene_models_object_44_fields_0(&meteor_herd_scene_models_44_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_45[16] = {
+ASSET_meteor_herd_scene_models_points_45
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_45[16] = {
+ASSET_meteor_herd_scene_models_unsigned_words_45
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_45[16] = {
+ASSET_meteor_herd_scene_models_texcoords_45
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_45[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_45.inc"
+    { meteor_herd_scene_models_vertex_components_45_fields_0(meteor_herd_scene_models_points_45) },
+    { meteor_herd_scene_models_vertex_components_45_fields_1(meteor_herd_scene_models_unsigned_words_45) },
+    { meteor_herd_scene_models_vertex_components_45_fields_2(meteor_herd_scene_models_texcoords_45) },
+    { meteor_herd_scene_models_vertex_components_45_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_119[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_119
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_131[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_131
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_45[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_45.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_45_fields_0(meteor_herd_scene_models_ginja_materials_119, meteor_herd_scene_models_byte_stream_131) },
+};
+
+GJS_MODEL meteor_herd_scene_models_45_model = {
+#include "assets/stg32D/meteor_herd_scene_models_45_model.inc"
+    meteor_herd_scene_models_45_model_fields_0(meteor_herd_scene_models_vertex_components_45, NULL, meteor_herd_scene_models_opaque_mesh_sets_45, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_45 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_45.inc"
+    meteor_herd_scene_models_object_45_fields_0(&meteor_herd_scene_models_45_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_46[8] = {
+ASSET_meteor_herd_scene_models_points_46
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_46[8] = {
+ASSET_meteor_herd_scene_models_unsigned_words_46
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_46[8] = {
+ASSET_meteor_herd_scene_models_texcoords_46
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_46[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_46.inc"
+    { meteor_herd_scene_models_vertex_components_46_fields_0(meteor_herd_scene_models_points_46) },
+    { meteor_herd_scene_models_vertex_components_46_fields_1(meteor_herd_scene_models_unsigned_words_46) },
+    { meteor_herd_scene_models_vertex_components_46_fields_2(meteor_herd_scene_models_texcoords_46) },
+    { meteor_herd_scene_models_vertex_components_46_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_120[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_120
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_132[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_132
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_46[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_46.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_46_fields_0(meteor_herd_scene_models_ginja_materials_120, meteor_herd_scene_models_byte_stream_132) },
+};
+
+GJS_MODEL meteor_herd_scene_models_46_model = {
+#include "assets/stg32D/meteor_herd_scene_models_46_model.inc"
+    meteor_herd_scene_models_46_model_fields_0(meteor_herd_scene_models_vertex_components_46, NULL, meteor_herd_scene_models_opaque_mesh_sets_46, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_46 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_46.inc"
+    meteor_herd_scene_models_object_46_fields_0(&meteor_herd_scene_models_46_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_47[12] = {
+ASSET_meteor_herd_scene_models_points_47
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_47[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_47
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_47[12] = {
+ASSET_meteor_herd_scene_models_texcoords_47
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_47[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_47.inc"
+    { meteor_herd_scene_models_vertex_components_47_fields_0(meteor_herd_scene_models_points_47) },
+    { meteor_herd_scene_models_vertex_components_47_fields_1(meteor_herd_scene_models_unsigned_words_47) },
+    { meteor_herd_scene_models_vertex_components_47_fields_2(meteor_herd_scene_models_texcoords_47) },
+    { meteor_herd_scene_models_vertex_components_47_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_121[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_121
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_122[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_122
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_133[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_133
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_134[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_134
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_47[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_47.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_47_fields_0(meteor_herd_scene_models_ginja_materials_121, meteor_herd_scene_models_byte_stream_133) },
+    { meteor_herd_scene_models_opaque_mesh_sets_47_fields_1(meteor_herd_scene_models_ginja_materials_122, meteor_herd_scene_models_byte_stream_134) },
+};
+
+GJS_MODEL meteor_herd_scene_models_47_model = {
+#include "assets/stg32D/meteor_herd_scene_models_47_model.inc"
+    meteor_herd_scene_models_47_model_fields_0(meteor_herd_scene_models_vertex_components_47, NULL, meteor_herd_scene_models_opaque_mesh_sets_47, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_47 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_47.inc"
+    meteor_herd_scene_models_object_47_fields_0(&meteor_herd_scene_models_47_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_48[8] = {
+ASSET_meteor_herd_scene_models_points_48
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_48[8] = {
+ASSET_meteor_herd_scene_models_unsigned_words_48
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_48[8] = {
+ASSET_meteor_herd_scene_models_texcoords_48
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_48[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_48.inc"
+    { meteor_herd_scene_models_vertex_components_48_fields_0(meteor_herd_scene_models_points_48) },
+    { meteor_herd_scene_models_vertex_components_48_fields_1(meteor_herd_scene_models_unsigned_words_48) },
+    { meteor_herd_scene_models_vertex_components_48_fields_2(meteor_herd_scene_models_texcoords_48) },
+    { meteor_herd_scene_models_vertex_components_48_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_123[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_123
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_124[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_124
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_135[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_135
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_136[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_136
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_48[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_48.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_48_fields_0(meteor_herd_scene_models_ginja_materials_123, meteor_herd_scene_models_byte_stream_135) },
+    { meteor_herd_scene_models_opaque_mesh_sets_48_fields_1(meteor_herd_scene_models_ginja_materials_124, meteor_herd_scene_models_byte_stream_136) },
+};
+
+GJS_MODEL meteor_herd_scene_models_48_model = {
+#include "assets/stg32D/meteor_herd_scene_models_48_model.inc"
+    meteor_herd_scene_models_48_model_fields_0(meteor_herd_scene_models_vertex_components_48, NULL, meteor_herd_scene_models_opaque_mesh_sets_48, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_48 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_48.inc"
+    meteor_herd_scene_models_object_48_fields_0(&meteor_herd_scene_models_48_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_49[33] = {
+ASSET_meteor_herd_scene_models_points_49
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_49[33] = {
+ASSET_meteor_herd_scene_models_unsigned_words_49
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_49[60] = {
+ASSET_meteor_herd_scene_models_texcoords_49
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_49[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_49.inc"
+    { meteor_herd_scene_models_vertex_components_49_fields_0(meteor_herd_scene_models_points_49) },
+    { meteor_herd_scene_models_vertex_components_49_fields_1(meteor_herd_scene_models_unsigned_words_49) },
+    { meteor_herd_scene_models_vertex_components_49_fields_2(meteor_herd_scene_models_texcoords_49) },
+    { meteor_herd_scene_models_vertex_components_49_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_125[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_125
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_137[224] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_137
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_49[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_49.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_49_fields_0(meteor_herd_scene_models_ginja_materials_125, meteor_herd_scene_models_byte_stream_137) },
+};
+
+GJS_MODEL meteor_herd_scene_models_49_model = {
+#include "assets/stg32D/meteor_herd_scene_models_49_model.inc"
+    meteor_herd_scene_models_49_model_fields_0(meteor_herd_scene_models_vertex_components_49, NULL, meteor_herd_scene_models_opaque_mesh_sets_49, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_49 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_49.inc"
+    meteor_herd_scene_models_object_49_fields_0(&meteor_herd_scene_models_49_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_50[50] = {
+ASSET_meteor_herd_scene_models_points_50
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_50[50] = {
+ASSET_meteor_herd_scene_models_unsigned_words_50
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_50[56] = {
+ASSET_meteor_herd_scene_models_texcoords_50
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_50[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_50.inc"
+    { meteor_herd_scene_models_vertex_components_50_fields_0(meteor_herd_scene_models_points_50) },
+    { meteor_herd_scene_models_vertex_components_50_fields_1(meteor_herd_scene_models_unsigned_words_50) },
+    { meteor_herd_scene_models_vertex_components_50_fields_2(meteor_herd_scene_models_texcoords_50) },
+    { meteor_herd_scene_models_vertex_components_50_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_126[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_126
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_127[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_127
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_138[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_138
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_139[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_139
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_50[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_50.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_50_fields_0(meteor_herd_scene_models_ginja_materials_126, meteor_herd_scene_models_byte_stream_138) },
+    { meteor_herd_scene_models_opaque_mesh_sets_50_fields_1(meteor_herd_scene_models_ginja_materials_127, meteor_herd_scene_models_byte_stream_139) },
+};
+
+GJS_MODEL meteor_herd_scene_models_50_model = {
+#include "assets/stg32D/meteor_herd_scene_models_50_model.inc"
+    meteor_herd_scene_models_50_model_fields_0(meteor_herd_scene_models_vertex_components_50, NULL, meteor_herd_scene_models_opaque_mesh_sets_50, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_50 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_50.inc"
+    meteor_herd_scene_models_object_50_fields_0(&meteor_herd_scene_models_50_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_51[32] = {
+ASSET_meteor_herd_scene_models_points_51
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_51[32] = {
+ASSET_meteor_herd_scene_models_unsigned_words_51
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_51[58] = {
+ASSET_meteor_herd_scene_models_texcoords_51
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_51[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_51.inc"
+    { meteor_herd_scene_models_vertex_components_51_fields_0(meteor_herd_scene_models_points_51) },
+    { meteor_herd_scene_models_vertex_components_51_fields_1(meteor_herd_scene_models_unsigned_words_51) },
+    { meteor_herd_scene_models_vertex_components_51_fields_2(meteor_herd_scene_models_texcoords_51) },
+    { meteor_herd_scene_models_vertex_components_51_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_128[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_128
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_129[2] = {
+ASSET_meteor_herd_scene_models_ginja_materials_129
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_130[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_130
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_140[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_140
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_141[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_141
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_142[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_142
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_51[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_51.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_51_fields_0(meteor_herd_scene_models_ginja_materials_128, meteor_herd_scene_models_byte_stream_140) },
+    { meteor_herd_scene_models_opaque_mesh_sets_51_fields_1(meteor_herd_scene_models_ginja_materials_129, meteor_herd_scene_models_byte_stream_141) },
+    { meteor_herd_scene_models_opaque_mesh_sets_51_fields_2(meteor_herd_scene_models_ginja_materials_130, meteor_herd_scene_models_byte_stream_142) },
+};
+
+GJS_MODEL meteor_herd_scene_models_51_model = {
+#include "assets/stg32D/meteor_herd_scene_models_51_model.inc"
+    meteor_herd_scene_models_51_model_fields_0(meteor_herd_scene_models_vertex_components_51, NULL, meteor_herd_scene_models_opaque_mesh_sets_51, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_51 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_51.inc"
+    meteor_herd_scene_models_object_51_fields_0(&meteor_herd_scene_models_51_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_52[12] = {
+ASSET_meteor_herd_scene_models_points_52
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_52[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_52
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_52[12] = {
+ASSET_meteor_herd_scene_models_texcoords_52
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_52[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_52.inc"
+    { meteor_herd_scene_models_vertex_components_52_fields_0(meteor_herd_scene_models_points_52) },
+    { meteor_herd_scene_models_vertex_components_52_fields_1(meteor_herd_scene_models_unsigned_words_52) },
+    { meteor_herd_scene_models_vertex_components_52_fields_2(meteor_herd_scene_models_texcoords_52) },
+    { meteor_herd_scene_models_vertex_components_52_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_131[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_131
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_143[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_143
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_144[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_144
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_52[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_52.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_52_fields_0(meteor_herd_scene_models_ginja_materials_131, meteor_herd_scene_models_byte_stream_143) },
+    { meteor_herd_scene_models_opaque_mesh_sets_52_fields_1(NULL, meteor_herd_scene_models_byte_stream_144) },
+};
+
+GJS_MODEL meteor_herd_scene_models_52_model = {
+#include "assets/stg32D/meteor_herd_scene_models_52_model.inc"
+    meteor_herd_scene_models_52_model_fields_0(meteor_herd_scene_models_vertex_components_52, NULL, meteor_herd_scene_models_opaque_mesh_sets_52, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_52 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_52.inc"
+    meteor_herd_scene_models_object_52_fields_0(&meteor_herd_scene_models_52_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_53[12] = {
+ASSET_meteor_herd_scene_models_points_53
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_53[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_53
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_53[12] = {
+ASSET_meteor_herd_scene_models_texcoords_53
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_53[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_53.inc"
+    { meteor_herd_scene_models_vertex_components_53_fields_0(meteor_herd_scene_models_points_53) },
+    { meteor_herd_scene_models_vertex_components_53_fields_1(meteor_herd_scene_models_unsigned_words_53) },
+    { meteor_herd_scene_models_vertex_components_53_fields_2(meteor_herd_scene_models_texcoords_53) },
+    { meteor_herd_scene_models_vertex_components_53_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_132[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_132
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_133[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_133
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_145[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_145
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_146[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_146
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_53[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_53.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_53_fields_0(meteor_herd_scene_models_ginja_materials_132, meteor_herd_scene_models_byte_stream_145) },
+    { meteor_herd_scene_models_opaque_mesh_sets_53_fields_1(meteor_herd_scene_models_ginja_materials_133, meteor_herd_scene_models_byte_stream_146) },
+};
+
+GJS_MODEL meteor_herd_scene_models_53_model = {
+#include "assets/stg32D/meteor_herd_scene_models_53_model.inc"
+    meteor_herd_scene_models_53_model_fields_0(meteor_herd_scene_models_vertex_components_53, NULL, meteor_herd_scene_models_opaque_mesh_sets_53, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_53 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_53.inc"
+    meteor_herd_scene_models_object_53_fields_0(&meteor_herd_scene_models_53_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_54[10] = {
+ASSET_meteor_herd_scene_models_points_54
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_54[10] = {
+ASSET_meteor_herd_scene_models_unsigned_words_54
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_54[10] = {
+ASSET_meteor_herd_scene_models_texcoords_54
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_54[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_54.inc"
+    { meteor_herd_scene_models_vertex_components_54_fields_0(meteor_herd_scene_models_points_54) },
+    { meteor_herd_scene_models_vertex_components_54_fields_1(meteor_herd_scene_models_unsigned_words_54) },
+    { meteor_herd_scene_models_vertex_components_54_fields_2(meteor_herd_scene_models_texcoords_54) },
+    { meteor_herd_scene_models_vertex_components_54_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_134[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_134
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_135[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_135
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_147[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_147
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_148[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_148
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_54[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_54.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_54_fields_0(meteor_herd_scene_models_ginja_materials_134, meteor_herd_scene_models_byte_stream_147) },
+    { meteor_herd_scene_models_opaque_mesh_sets_54_fields_1(meteor_herd_scene_models_ginja_materials_135, meteor_herd_scene_models_byte_stream_148) },
+};
+
+GJS_MODEL meteor_herd_scene_models_54_model = {
+#include "assets/stg32D/meteor_herd_scene_models_54_model.inc"
+    meteor_herd_scene_models_54_model_fields_0(meteor_herd_scene_models_vertex_components_54, NULL, meteor_herd_scene_models_opaque_mesh_sets_54, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_54 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_54.inc"
+    meteor_herd_scene_models_object_54_fields_0(&meteor_herd_scene_models_54_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_55[48] = {
+ASSET_meteor_herd_scene_models_points_55
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_55[48] = {
+ASSET_meteor_herd_scene_models_unsigned_words_55
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_55[52] = {
+ASSET_meteor_herd_scene_models_texcoords_55
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_55[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_55.inc"
+    { meteor_herd_scene_models_vertex_components_55_fields_0(meteor_herd_scene_models_points_55) },
+    { meteor_herd_scene_models_vertex_components_55_fields_1(meteor_herd_scene_models_unsigned_words_55) },
+    { meteor_herd_scene_models_vertex_components_55_fields_2(meteor_herd_scene_models_texcoords_55) },
+    { meteor_herd_scene_models_vertex_components_55_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_136[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_136
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_149[192] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_149
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_55[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_55.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_55_fields_0(meteor_herd_scene_models_ginja_materials_136, meteor_herd_scene_models_byte_stream_149) },
+};
+
+GJS_MODEL meteor_herd_scene_models_55_model = {
+#include "assets/stg32D/meteor_herd_scene_models_55_model.inc"
+    meteor_herd_scene_models_55_model_fields_0(meteor_herd_scene_models_vertex_components_55, NULL, meteor_herd_scene_models_opaque_mesh_sets_55, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_55 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_55.inc"
+    meteor_herd_scene_models_object_55_fields_0(&meteor_herd_scene_models_55_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_56[38] = {
+ASSET_meteor_herd_scene_models_points_56
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_56[38] = {
+ASSET_meteor_herd_scene_models_unsigned_words_56
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_56[82] = {
+ASSET_meteor_herd_scene_models_texcoords_56
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_56[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_56.inc"
+    { meteor_herd_scene_models_vertex_components_56_fields_0(meteor_herd_scene_models_points_56) },
+    { meteor_herd_scene_models_vertex_components_56_fields_1(meteor_herd_scene_models_unsigned_words_56) },
+    { meteor_herd_scene_models_vertex_components_56_fields_2(meteor_herd_scene_models_texcoords_56) },
+    { meteor_herd_scene_models_vertex_components_56_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_137[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_137
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_138[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_138
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_139[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_139
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_140[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_140
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_141[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_141
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_150[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_150
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_151[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_151
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_152[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_152
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_153[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_153
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_154[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_154
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_56[5] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_56.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_56_fields_0(meteor_herd_scene_models_ginja_materials_137, meteor_herd_scene_models_byte_stream_150) },
+    { meteor_herd_scene_models_opaque_mesh_sets_56_fields_1(meteor_herd_scene_models_ginja_materials_138, meteor_herd_scene_models_byte_stream_151) },
+    { meteor_herd_scene_models_opaque_mesh_sets_56_fields_2(meteor_herd_scene_models_ginja_materials_139, meteor_herd_scene_models_byte_stream_152) },
+    { meteor_herd_scene_models_opaque_mesh_sets_56_fields_3(meteor_herd_scene_models_ginja_materials_140, meteor_herd_scene_models_byte_stream_153) },
+    { meteor_herd_scene_models_opaque_mesh_sets_56_fields_4(meteor_herd_scene_models_ginja_materials_141, meteor_herd_scene_models_byte_stream_154) },
+};
+
+GJS_MODEL meteor_herd_scene_models_56_model = {
+#include "assets/stg32D/meteor_herd_scene_models_56_model.inc"
+    meteor_herd_scene_models_56_model_fields_0(meteor_herd_scene_models_vertex_components_56, NULL, meteor_herd_scene_models_opaque_mesh_sets_56, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_56 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_56.inc"
+    meteor_herd_scene_models_object_56_fields_0(&meteor_herd_scene_models_56_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_57[8] = {
+ASSET_meteor_herd_scene_models_points_57
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_57[8] = {
+ASSET_meteor_herd_scene_models_unsigned_words_57
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_57[8] = {
+ASSET_meteor_herd_scene_models_texcoords_57
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_57[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_57.inc"
+    { meteor_herd_scene_models_vertex_components_57_fields_0(meteor_herd_scene_models_points_57) },
+    { meteor_herd_scene_models_vertex_components_57_fields_1(meteor_herd_scene_models_unsigned_words_57) },
+    { meteor_herd_scene_models_vertex_components_57_fields_2(meteor_herd_scene_models_texcoords_57) },
+    { meteor_herd_scene_models_vertex_components_57_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_142[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_142
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_143[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_143
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_155[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_155
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_156[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_156
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_57[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_57.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_57_fields_0(meteor_herd_scene_models_ginja_materials_142, meteor_herd_scene_models_byte_stream_155) },
+    { meteor_herd_scene_models_opaque_mesh_sets_57_fields_1(meteor_herd_scene_models_ginja_materials_143, meteor_herd_scene_models_byte_stream_156) },
+};
+
+GJS_MODEL meteor_herd_scene_models_57_model = {
+#include "assets/stg32D/meteor_herd_scene_models_57_model.inc"
+    meteor_herd_scene_models_57_model_fields_0(meteor_herd_scene_models_vertex_components_57, NULL, meteor_herd_scene_models_opaque_mesh_sets_57, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_57 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_57.inc"
+    meteor_herd_scene_models_object_57_fields_0(&meteor_herd_scene_models_57_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_58[12] = {
+ASSET_meteor_herd_scene_models_points_58
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_58[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_58
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_58[16] = {
+ASSET_meteor_herd_scene_models_texcoords_58
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_58[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_58.inc"
+    { meteor_herd_scene_models_vertex_components_58_fields_0(meteor_herd_scene_models_points_58) },
+    { meteor_herd_scene_models_vertex_components_58_fields_1(meteor_herd_scene_models_unsigned_words_58) },
+    { meteor_herd_scene_models_vertex_components_58_fields_2(meteor_herd_scene_models_texcoords_58) },
+    { meteor_herd_scene_models_vertex_components_58_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_144[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_144
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_145[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_145
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_157[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_157
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_158[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_158
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_58[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_58.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_58_fields_0(meteor_herd_scene_models_ginja_materials_144, meteor_herd_scene_models_byte_stream_157) },
+    { meteor_herd_scene_models_opaque_mesh_sets_58_fields_1(meteor_herd_scene_models_ginja_materials_145, meteor_herd_scene_models_byte_stream_158) },
+};
+
+GJS_MODEL meteor_herd_scene_models_58_model = {
+#include "assets/stg32D/meteor_herd_scene_models_58_model.inc"
+    meteor_herd_scene_models_58_model_fields_0(meteor_herd_scene_models_vertex_components_58, NULL, meteor_herd_scene_models_opaque_mesh_sets_58, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_58 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_58.inc"
+    meteor_herd_scene_models_object_58_fields_0(&meteor_herd_scene_models_58_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_59[12] = {
+ASSET_meteor_herd_scene_models_points_59
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_59[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_59
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_59[12] = {
+ASSET_meteor_herd_scene_models_texcoords_59
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_59[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_59.inc"
+    { meteor_herd_scene_models_vertex_components_59_fields_0(meteor_herd_scene_models_points_59) },
+    { meteor_herd_scene_models_vertex_components_59_fields_1(meteor_herd_scene_models_unsigned_words_59) },
+    { meteor_herd_scene_models_vertex_components_59_fields_2(meteor_herd_scene_models_texcoords_59) },
+    { meteor_herd_scene_models_vertex_components_59_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_146[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_146
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_147[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_147
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_159[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_159
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_160[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_160
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_59[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_59.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_59_fields_0(meteor_herd_scene_models_ginja_materials_146, meteor_herd_scene_models_byte_stream_159) },
+    { meteor_herd_scene_models_opaque_mesh_sets_59_fields_1(meteor_herd_scene_models_ginja_materials_147, meteor_herd_scene_models_byte_stream_160) },
+};
+
+GJS_MODEL meteor_herd_scene_models_59_model = {
+#include "assets/stg32D/meteor_herd_scene_models_59_model.inc"
+    meteor_herd_scene_models_59_model_fields_0(meteor_herd_scene_models_vertex_components_59, NULL, meteor_herd_scene_models_opaque_mesh_sets_59, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_59 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_59.inc"
+    meteor_herd_scene_models_object_59_fields_0(&meteor_herd_scene_models_59_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_60[12] = {
+ASSET_meteor_herd_scene_models_points_60
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_60[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_60
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_60[16] = {
+ASSET_meteor_herd_scene_models_texcoords_60
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_60[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_60.inc"
+    { meteor_herd_scene_models_vertex_components_60_fields_0(meteor_herd_scene_models_points_60) },
+    { meteor_herd_scene_models_vertex_components_60_fields_1(meteor_herd_scene_models_unsigned_words_60) },
+    { meteor_herd_scene_models_vertex_components_60_fields_2(meteor_herd_scene_models_texcoords_60) },
+    { meteor_herd_scene_models_vertex_components_60_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_148[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_148
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_149[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_149
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_161[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_161
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_162[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_162
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_60[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_60.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_60_fields_0(meteor_herd_scene_models_ginja_materials_148, meteor_herd_scene_models_byte_stream_161) },
+    { meteor_herd_scene_models_opaque_mesh_sets_60_fields_1(meteor_herd_scene_models_ginja_materials_149, meteor_herd_scene_models_byte_stream_162) },
+};
+
+GJS_MODEL meteor_herd_scene_models_60_model = {
+#include "assets/stg32D/meteor_herd_scene_models_60_model.inc"
+    meteor_herd_scene_models_60_model_fields_0(meteor_herd_scene_models_vertex_components_60, NULL, meteor_herd_scene_models_opaque_mesh_sets_60, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_60 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_60.inc"
+    meteor_herd_scene_models_object_60_fields_0(&meteor_herd_scene_models_60_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_61[29] = {
+ASSET_meteor_herd_scene_models_points_61
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_61[29] = {
+ASSET_meteor_herd_scene_models_unsigned_words_61
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_61[62] = {
+ASSET_meteor_herd_scene_models_texcoords_61
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_61[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_61.inc"
+    { meteor_herd_scene_models_vertex_components_61_fields_0(meteor_herd_scene_models_points_61) },
+    { meteor_herd_scene_models_vertex_components_61_fields_1(meteor_herd_scene_models_unsigned_words_61) },
+    { meteor_herd_scene_models_vertex_components_61_fields_2(meteor_herd_scene_models_texcoords_61) },
+    { meteor_herd_scene_models_vertex_components_61_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_150[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_150
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_151[2] = {
+ASSET_meteor_herd_scene_models_ginja_materials_151
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_152[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_152
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_153[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_153
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_154[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_154
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_163[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_163
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_164[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_164
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_165[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_165
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_166[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_166
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_167[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_167
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_61[5] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_61.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_61_fields_0(meteor_herd_scene_models_ginja_materials_150, meteor_herd_scene_models_byte_stream_163) },
+    { meteor_herd_scene_models_opaque_mesh_sets_61_fields_1(meteor_herd_scene_models_ginja_materials_151, meteor_herd_scene_models_byte_stream_164) },
+    { meteor_herd_scene_models_opaque_mesh_sets_61_fields_2(meteor_herd_scene_models_ginja_materials_152, meteor_herd_scene_models_byte_stream_165) },
+    { meteor_herd_scene_models_opaque_mesh_sets_61_fields_3(meteor_herd_scene_models_ginja_materials_153, meteor_herd_scene_models_byte_stream_166) },
+    { meteor_herd_scene_models_opaque_mesh_sets_61_fields_4(meteor_herd_scene_models_ginja_materials_154, meteor_herd_scene_models_byte_stream_167) },
+};
+
+GJS_MODEL meteor_herd_scene_models_61_model = {
+#include "assets/stg32D/meteor_herd_scene_models_61_model.inc"
+    meteor_herd_scene_models_61_model_fields_0(meteor_herd_scene_models_vertex_components_61, NULL, meteor_herd_scene_models_opaque_mesh_sets_61, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_61 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_61.inc"
+    meteor_herd_scene_models_object_61_fields_0(&meteor_herd_scene_models_61_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_62[170] = {
+ASSET_meteor_herd_scene_models_points_62
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_62[170] = {
+ASSET_meteor_herd_scene_models_unsigned_words_62
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_62[220] = {
+ASSET_meteor_herd_scene_models_texcoords_62
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_62[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_62.inc"
+    { meteor_herd_scene_models_vertex_components_62_fields_0(meteor_herd_scene_models_points_62) },
+    { meteor_herd_scene_models_vertex_components_62_fields_1(meteor_herd_scene_models_unsigned_words_62) },
+    { meteor_herd_scene_models_vertex_components_62_fields_2(meteor_herd_scene_models_texcoords_62) },
+    { meteor_herd_scene_models_vertex_components_62_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_155[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_155
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_156[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_156
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_157[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_157
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_158[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_158
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_168[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_168
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_169[416] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_169
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_170[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_170
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_171[192] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_171
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_62[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_62.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_62_fields_0(meteor_herd_scene_models_ginja_materials_155, meteor_herd_scene_models_byte_stream_168) },
+    { meteor_herd_scene_models_opaque_mesh_sets_62_fields_1(meteor_herd_scene_models_ginja_materials_156, meteor_herd_scene_models_byte_stream_169) },
+    { meteor_herd_scene_models_opaque_mesh_sets_62_fields_2(meteor_herd_scene_models_ginja_materials_157, meteor_herd_scene_models_byte_stream_170) },
+    { meteor_herd_scene_models_opaque_mesh_sets_62_fields_3(meteor_herd_scene_models_ginja_materials_158, meteor_herd_scene_models_byte_stream_171) },
+};
+
+GJS_MODEL meteor_herd_scene_models_62_model = {
+#include "assets/stg32D/meteor_herd_scene_models_62_model.inc"
+    meteor_herd_scene_models_62_model_fields_0(meteor_herd_scene_models_vertex_components_62, NULL, meteor_herd_scene_models_opaque_mesh_sets_62, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_62 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_62.inc"
+    meteor_herd_scene_models_object_62_fields_0(&meteor_herd_scene_models_62_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_63[287] = {
+ASSET_meteor_herd_scene_models_points_63
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_63[287] = {
+ASSET_meteor_herd_scene_models_unsigned_words_63
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_63[376] = {
+ASSET_meteor_herd_scene_models_texcoords_63
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_63[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_63.inc"
+    { meteor_herd_scene_models_vertex_components_63_fields_0(meteor_herd_scene_models_points_63) },
+    { meteor_herd_scene_models_vertex_components_63_fields_1(meteor_herd_scene_models_unsigned_words_63) },
+    { meteor_herd_scene_models_vertex_components_63_fields_2(meteor_herd_scene_models_texcoords_63) },
+    { meteor_herd_scene_models_vertex_components_63_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_159[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_159
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_160[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_160
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_161[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_161
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_162[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_162
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_163[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_163
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_164[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_164
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_165[2] = {
+ASSET_meteor_herd_scene_models_ginja_materials_165
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_166[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_166
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_167[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_167
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_168[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_168
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_172[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_172
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_173[256] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_173
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_174[768] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_174
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_175[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_175
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_176[256] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_176
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_177[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_177
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_178[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_178
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_179[128] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_179
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_180[320] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_180
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_181[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_181
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_182[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_182
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_183[448] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_183
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_184[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_184
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_63[13] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_63.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_0(meteor_herd_scene_models_ginja_materials_159, meteor_herd_scene_models_byte_stream_172) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_1(meteor_herd_scene_models_ginja_materials_160, meteor_herd_scene_models_byte_stream_173) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_2(meteor_herd_scene_models_ginja_materials_161, meteor_herd_scene_models_byte_stream_174) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_3(meteor_herd_scene_models_ginja_materials_162, meteor_herd_scene_models_byte_stream_175) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_4(meteor_herd_scene_models_ginja_materials_163, meteor_herd_scene_models_byte_stream_176) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_5(NULL, meteor_herd_scene_models_byte_stream_177) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_6(meteor_herd_scene_models_ginja_materials_164, meteor_herd_scene_models_byte_stream_178) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_7(NULL, meteor_herd_scene_models_byte_stream_179) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_8(meteor_herd_scene_models_ginja_materials_165, meteor_herd_scene_models_byte_stream_180) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_9(meteor_herd_scene_models_ginja_materials_166, meteor_herd_scene_models_byte_stream_181) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_10(meteor_herd_scene_models_ginja_materials_167, meteor_herd_scene_models_byte_stream_182) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_11(meteor_herd_scene_models_ginja_materials_168, meteor_herd_scene_models_byte_stream_183) },
+    { meteor_herd_scene_models_opaque_mesh_sets_63_fields_12(NULL, meteor_herd_scene_models_byte_stream_184) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_63 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_63.inc"
+    meteor_herd_scene_models_model_63_fields_0(meteor_herd_scene_models_vertex_components_63, NULL, meteor_herd_scene_models_opaque_mesh_sets_63, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_63 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_63.inc"
+    meteor_herd_scene_models_object_63_fields_0(&meteor_herd_scene_models_model_63, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_64[27] = {
+ASSET_meteor_herd_scene_models_points_64
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_64[27] = {
+ASSET_meteor_herd_scene_models_unsigned_words_64
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_64[29] = {
+ASSET_meteor_herd_scene_models_texcoords_64
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_64[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_64.inc"
+    { meteor_herd_scene_models_vertex_components_64_fields_0(meteor_herd_scene_models_points_64) },
+    { meteor_herd_scene_models_vertex_components_64_fields_1(meteor_herd_scene_models_unsigned_words_64) },
+    { meteor_herd_scene_models_vertex_components_64_fields_2(meteor_herd_scene_models_texcoords_64) },
+    { meteor_herd_scene_models_vertex_components_64_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_169[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_169
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_170[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_170
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_171[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_171
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_185[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_185
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_186[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_186
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_187[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_187
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_64[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_64.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_64_fields_0(meteor_herd_scene_models_ginja_materials_169, meteor_herd_scene_models_byte_stream_185) },
+    { meteor_herd_scene_models_opaque_mesh_sets_64_fields_1(meteor_herd_scene_models_ginja_materials_170, meteor_herd_scene_models_byte_stream_186) },
+    { meteor_herd_scene_models_opaque_mesh_sets_64_fields_2(meteor_herd_scene_models_ginja_materials_171, meteor_herd_scene_models_byte_stream_187) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_64 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_64.inc"
+    meteor_herd_scene_models_model_64_fields_0(meteor_herd_scene_models_vertex_components_64, NULL, meteor_herd_scene_models_opaque_mesh_sets_64, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_64 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_64.inc"
+    meteor_herd_scene_models_object_64_fields_0(&meteor_herd_scene_models_model_64, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_65[39] = {
+ASSET_meteor_herd_scene_models_points_65
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_65[39] = {
+ASSET_meteor_herd_scene_models_unsigned_words_65
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_65[41] = {
+ASSET_meteor_herd_scene_models_texcoords_65
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_65[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_65.inc"
+    { meteor_herd_scene_models_vertex_components_65_fields_0(meteor_herd_scene_models_points_65) },
+    { meteor_herd_scene_models_vertex_components_65_fields_1(meteor_herd_scene_models_unsigned_words_65) },
+    { meteor_herd_scene_models_vertex_components_65_fields_2(meteor_herd_scene_models_texcoords_65) },
+    { meteor_herd_scene_models_vertex_components_65_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_172[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_172
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_173[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_173
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_174[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_174
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_175[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_175
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_176[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_176
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_188[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_188
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_189[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_189
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_190[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_190
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_191[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_191
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_192[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_192
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_65[5] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_65.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_65_fields_0(meteor_herd_scene_models_ginja_materials_172, meteor_herd_scene_models_byte_stream_188) },
+    { meteor_herd_scene_models_opaque_mesh_sets_65_fields_1(meteor_herd_scene_models_ginja_materials_173, meteor_herd_scene_models_byte_stream_189) },
+    { meteor_herd_scene_models_opaque_mesh_sets_65_fields_2(meteor_herd_scene_models_ginja_materials_174, meteor_herd_scene_models_byte_stream_190) },
+    { meteor_herd_scene_models_opaque_mesh_sets_65_fields_3(meteor_herd_scene_models_ginja_materials_175, meteor_herd_scene_models_byte_stream_191) },
+    { meteor_herd_scene_models_opaque_mesh_sets_65_fields_4(meteor_herd_scene_models_ginja_materials_176, meteor_herd_scene_models_byte_stream_192) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_65 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_65.inc"
+    meteor_herd_scene_models_model_65_fields_0(meteor_herd_scene_models_vertex_components_65, NULL, meteor_herd_scene_models_opaque_mesh_sets_65, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_65 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_65.inc"
+    meteor_herd_scene_models_object_65_fields_0(&meteor_herd_scene_models_model_65, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_66[68] = {
+ASSET_meteor_herd_scene_models_points_66
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_66[68] = {
+ASSET_meteor_herd_scene_models_unsigned_words_66
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_66[128] = {
+ASSET_meteor_herd_scene_models_texcoords_66
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_66[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_66.inc"
+    { meteor_herd_scene_models_vertex_components_66_fields_0(meteor_herd_scene_models_points_66) },
+    { meteor_herd_scene_models_vertex_components_66_fields_1(meteor_herd_scene_models_unsigned_words_66) },
+    { meteor_herd_scene_models_vertex_components_66_fields_2(meteor_herd_scene_models_texcoords_66) },
+    { meteor_herd_scene_models_vertex_components_66_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_177[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_177
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_178[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_178
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_179[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_179
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_180[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_180
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_181[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_181
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_193[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_193
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_194[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_194
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_195[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_195
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_196[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_196
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_197[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_197
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_198[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_198
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_66[6] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_66.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_66_fields_0(meteor_herd_scene_models_ginja_materials_177, meteor_herd_scene_models_byte_stream_193) },
+    { meteor_herd_scene_models_opaque_mesh_sets_66_fields_1(meteor_herd_scene_models_ginja_materials_178, meteor_herd_scene_models_byte_stream_194) },
+    { meteor_herd_scene_models_opaque_mesh_sets_66_fields_2(NULL, meteor_herd_scene_models_byte_stream_195) },
+    { meteor_herd_scene_models_opaque_mesh_sets_66_fields_3(meteor_herd_scene_models_ginja_materials_179, meteor_herd_scene_models_byte_stream_196) },
+    { meteor_herd_scene_models_opaque_mesh_sets_66_fields_4(meteor_herd_scene_models_ginja_materials_180, meteor_herd_scene_models_byte_stream_197) },
+    { meteor_herd_scene_models_opaque_mesh_sets_66_fields_5(meteor_herd_scene_models_ginja_materials_181, meteor_herd_scene_models_byte_stream_198) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_66 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_66.inc"
+    meteor_herd_scene_models_model_66_fields_0(meteor_herd_scene_models_vertex_components_66, NULL, meteor_herd_scene_models_opaque_mesh_sets_66, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_66 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_66.inc"
+    meteor_herd_scene_models_object_66_fields_0(&meteor_herd_scene_models_model_66, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_67[18] = {
+ASSET_meteor_herd_scene_models_points_67
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_67[18] = {
+ASSET_meteor_herd_scene_models_unsigned_words_67
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_67[18] = {
+ASSET_meteor_herd_scene_models_texcoords_67
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_67[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_67.inc"
+    { meteor_herd_scene_models_vertex_components_67_fields_0(meteor_herd_scene_models_points_67) },
+    { meteor_herd_scene_models_vertex_components_67_fields_1(meteor_herd_scene_models_unsigned_words_67) },
+    { meteor_herd_scene_models_vertex_components_67_fields_2(meteor_herd_scene_models_texcoords_67) },
+    { meteor_herd_scene_models_vertex_components_67_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_182[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_182
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_183[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_183
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_199[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_199
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_200[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_200
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_67[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_67.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_67_fields_0(meteor_herd_scene_models_ginja_materials_182, meteor_herd_scene_models_byte_stream_199) },
+    { meteor_herd_scene_models_opaque_mesh_sets_67_fields_1(meteor_herd_scene_models_ginja_materials_183, meteor_herd_scene_models_byte_stream_200) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_67 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_67.inc"
+    meteor_herd_scene_models_model_67_fields_0(meteor_herd_scene_models_vertex_components_67, NULL, meteor_herd_scene_models_opaque_mesh_sets_67, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_67 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_67.inc"
+    meteor_herd_scene_models_object_67_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_68[21] = {
+ASSET_meteor_herd_scene_models_points_68
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_68[21] = {
+ASSET_meteor_herd_scene_models_unsigned_words_68
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_68[36] = {
+ASSET_meteor_herd_scene_models_texcoords_68
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_68[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_68.inc"
+    { meteor_herd_scene_models_vertex_components_68_fields_0(meteor_herd_scene_models_points_68) },
+    { meteor_herd_scene_models_vertex_components_68_fields_1(meteor_herd_scene_models_unsigned_words_68) },
+    { meteor_herd_scene_models_vertex_components_68_fields_2(meteor_herd_scene_models_texcoords_68) },
+    { meteor_herd_scene_models_vertex_components_68_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_184[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_184
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_185[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_185
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_186[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_186
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_201[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_201
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_202[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_202
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_203[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_203
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_204[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_204
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_205[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_205
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_68[5] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_68.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_68_fields_0(meteor_herd_scene_models_ginja_materials_184, meteor_herd_scene_models_byte_stream_201) },
+    { meteor_herd_scene_models_opaque_mesh_sets_68_fields_1(meteor_herd_scene_models_ginja_materials_185, meteor_herd_scene_models_byte_stream_202) },
+    { meteor_herd_scene_models_opaque_mesh_sets_68_fields_2(NULL, meteor_herd_scene_models_byte_stream_203) },
+    { meteor_herd_scene_models_opaque_mesh_sets_68_fields_3(meteor_herd_scene_models_ginja_materials_186, meteor_herd_scene_models_byte_stream_204) },
+    { meteor_herd_scene_models_opaque_mesh_sets_68_fields_4(NULL, meteor_herd_scene_models_byte_stream_205) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_68 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_68.inc"
+    meteor_herd_scene_models_model_68_fields_0(meteor_herd_scene_models_vertex_components_68, NULL, meteor_herd_scene_models_opaque_mesh_sets_68, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_68 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_68.inc"
+    meteor_herd_scene_models_object_68_fields_0(&meteor_herd_scene_models_model_68, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_69[6] = {
+ASSET_meteor_herd_scene_models_points_69
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_69[6] = {
+ASSET_meteor_herd_scene_models_unsigned_words_69
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_69[6] = {
+ASSET_meteor_herd_scene_models_texcoords_69
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_69[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_69.inc"
+    { meteor_herd_scene_models_vertex_components_69_fields_0(meteor_herd_scene_models_points_69) },
+    { meteor_herd_scene_models_vertex_components_69_fields_1(meteor_herd_scene_models_unsigned_words_69) },
+    { meteor_herd_scene_models_vertex_components_69_fields_2(meteor_herd_scene_models_texcoords_69) },
+    { meteor_herd_scene_models_vertex_components_69_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_187[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_187
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_206[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_206
+};
+
+GJS_MESHSET meteor_herd_scene_models_transparent_mesh_sets_01[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_transparent_mesh_sets_01.inc"
+    { meteor_herd_scene_models_transparent_mesh_sets_01_fields_0(meteor_herd_scene_models_ginja_materials_187, meteor_herd_scene_models_byte_stream_206) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_69 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_69.inc"
+    meteor_herd_scene_models_model_69_fields_0(meteor_herd_scene_models_vertex_components_69, NULL, NULL, meteor_herd_scene_models_transparent_mesh_sets_01)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_69 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_69.inc"
+    meteor_herd_scene_models_object_69_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_70[6] = {
+ASSET_meteor_herd_scene_models_points_70
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_70[6] = {
+ASSET_meteor_herd_scene_models_unsigned_words_70
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_70[6] = {
+ASSET_meteor_herd_scene_models_texcoords_70
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_70[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_70.inc"
+    { meteor_herd_scene_models_vertex_components_70_fields_0(meteor_herd_scene_models_points_70) },
+    { meteor_herd_scene_models_vertex_components_70_fields_1(meteor_herd_scene_models_unsigned_words_70) },
+    { meteor_herd_scene_models_vertex_components_70_fields_2(meteor_herd_scene_models_texcoords_70) },
+    { meteor_herd_scene_models_vertex_components_70_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_188[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_188
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_207[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_207
+};
+
+GJS_MESHSET meteor_herd_scene_models_transparent_mesh_sets_02[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_transparent_mesh_sets_02.inc"
+    { meteor_herd_scene_models_transparent_mesh_sets_02_fields_0(meteor_herd_scene_models_ginja_materials_188, meteor_herd_scene_models_byte_stream_207) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_70 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_70.inc"
+    meteor_herd_scene_models_model_70_fields_0(meteor_herd_scene_models_vertex_components_70, NULL, NULL, meteor_herd_scene_models_transparent_mesh_sets_02)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_70 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_70.inc"
+    meteor_herd_scene_models_object_70_fields_0(&meteor_herd_scene_models_model_70, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_71[16] = {
+ASSET_meteor_herd_scene_models_points_71
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_71[16] = {
+ASSET_meteor_herd_scene_models_unsigned_words_71
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_71[32] = {
+ASSET_meteor_herd_scene_models_texcoords_71
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_71[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_71.inc"
+    { meteor_herd_scene_models_vertex_components_71_fields_0(meteor_herd_scene_models_points_71) },
+    { meteor_herd_scene_models_vertex_components_71_fields_1(meteor_herd_scene_models_unsigned_words_71) },
+    { meteor_herd_scene_models_vertex_components_71_fields_2(meteor_herd_scene_models_texcoords_71) },
+    { meteor_herd_scene_models_vertex_components_71_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_189[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_189
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_190[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_190
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_208[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_208
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_209[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_209
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_69[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_69.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_69_fields_0(meteor_herd_scene_models_ginja_materials_189, meteor_herd_scene_models_byte_stream_208) },
+    { meteor_herd_scene_models_opaque_mesh_sets_69_fields_1(meteor_herd_scene_models_ginja_materials_190, meteor_herd_scene_models_byte_stream_209) },
+};
+
+GJS_MODEL meteor_herd_scene_models_71_model = {
+#include "assets/stg32D/meteor_herd_scene_models_71_model.inc"
+    meteor_herd_scene_models_71_model_fields_0(meteor_herd_scene_models_vertex_components_71, NULL, meteor_herd_scene_models_opaque_mesh_sets_69, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_71 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_71.inc"
+    meteor_herd_scene_models_object_71_fields_0(&meteor_herd_scene_models_71_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_72[16] = {
+ASSET_meteor_herd_scene_models_points_72
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_72[16] = {
+ASSET_meteor_herd_scene_models_unsigned_words_72
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_72[32] = {
+ASSET_meteor_herd_scene_models_texcoords_72
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_72[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_72.inc"
+    { meteor_herd_scene_models_vertex_components_72_fields_0(meteor_herd_scene_models_points_72) },
+    { meteor_herd_scene_models_vertex_components_72_fields_1(meteor_herd_scene_models_unsigned_words_72) },
+    { meteor_herd_scene_models_vertex_components_72_fields_2(meteor_herd_scene_models_texcoords_72) },
+    { meteor_herd_scene_models_vertex_components_72_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_191[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_191
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_192[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_192
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_210[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_210
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_211[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_211
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_70[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_70.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_70_fields_0(meteor_herd_scene_models_ginja_materials_191, meteor_herd_scene_models_byte_stream_210) },
+    { meteor_herd_scene_models_opaque_mesh_sets_70_fields_1(meteor_herd_scene_models_ginja_materials_192, meteor_herd_scene_models_byte_stream_211) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_72 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_72.inc"
+    meteor_herd_scene_models_model_72_fields_0(meteor_herd_scene_models_vertex_components_72, NULL, meteor_herd_scene_models_opaque_mesh_sets_70, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_72 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_72.inc"
+    meteor_herd_scene_models_object_72_fields_0(&meteor_herd_scene_models_model_72, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_73[12] = {
+ASSET_meteor_herd_scene_models_points_73
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_73[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_73
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_73[20] = {
+ASSET_meteor_herd_scene_models_texcoords_73
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_73[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_73.inc"
+    { meteor_herd_scene_models_vertex_components_73_fields_0(meteor_herd_scene_models_points_73) },
+    { meteor_herd_scene_models_vertex_components_73_fields_1(meteor_herd_scene_models_unsigned_words_73) },
+    { meteor_herd_scene_models_vertex_components_73_fields_2(meteor_herd_scene_models_texcoords_73) },
+    { meteor_herd_scene_models_vertex_components_73_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_193[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_193
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_194[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_194
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_212[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_212
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_213[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_213
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_214[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_214
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_71[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_71.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_71_fields_0(meteor_herd_scene_models_ginja_materials_193, meteor_herd_scene_models_byte_stream_212) },
+    { meteor_herd_scene_models_opaque_mesh_sets_71_fields_1(meteor_herd_scene_models_ginja_materials_194, meteor_herd_scene_models_byte_stream_213) },
+    { meteor_herd_scene_models_opaque_mesh_sets_71_fields_2(NULL, meteor_herd_scene_models_byte_stream_214) },
+};
+
+GJS_MODEL meteor_herd_scene_models_73_model = {
+#include "assets/stg32D/meteor_herd_scene_models_73_model.inc"
+    meteor_herd_scene_models_73_model_fields_0(meteor_herd_scene_models_vertex_components_73, NULL, meteor_herd_scene_models_opaque_mesh_sets_71, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_73 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_73.inc"
+    meteor_herd_scene_models_object_73_fields_0(&meteor_herd_scene_models_73_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_74[12] = {
+ASSET_meteor_herd_scene_models_points_74
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_74[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_74
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_74[20] = {
+ASSET_meteor_herd_scene_models_texcoords_74
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_74[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_74.inc"
+    { meteor_herd_scene_models_vertex_components_74_fields_0(meteor_herd_scene_models_points_74) },
+    { meteor_herd_scene_models_vertex_components_74_fields_1(meteor_herd_scene_models_unsigned_words_74) },
+    { meteor_herd_scene_models_vertex_components_74_fields_2(meteor_herd_scene_models_texcoords_74) },
+    { meteor_herd_scene_models_vertex_components_74_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_195[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_195
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_196[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_196
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_215[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_215
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_216[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_216
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_217[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_217
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_72[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_72.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_72_fields_0(meteor_herd_scene_models_ginja_materials_195, meteor_herd_scene_models_byte_stream_215) },
+    { meteor_herd_scene_models_opaque_mesh_sets_72_fields_1(meteor_herd_scene_models_ginja_materials_196, meteor_herd_scene_models_byte_stream_216) },
+    { meteor_herd_scene_models_opaque_mesh_sets_72_fields_2(NULL, meteor_herd_scene_models_byte_stream_217) },
+};
+
+GJS_MODEL meteor_herd_scene_models_74_model = {
+#include "assets/stg32D/meteor_herd_scene_models_74_model.inc"
+    meteor_herd_scene_models_74_model_fields_0(meteor_herd_scene_models_vertex_components_74, NULL, meteor_herd_scene_models_opaque_mesh_sets_72, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_74 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_74.inc"
+    meteor_herd_scene_models_object_74_fields_0(&meteor_herd_scene_models_74_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_75[12] = {
+ASSET_meteor_herd_scene_models_points_75
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_75[12] = {
+ASSET_meteor_herd_scene_models_unsigned_words_75
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_75[20] = {
+ASSET_meteor_herd_scene_models_texcoords_75
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_75[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_75.inc"
+    { meteor_herd_scene_models_vertex_components_75_fields_0(meteor_herd_scene_models_points_75) },
+    { meteor_herd_scene_models_vertex_components_75_fields_1(meteor_herd_scene_models_unsigned_words_75) },
+    { meteor_herd_scene_models_vertex_components_75_fields_2(meteor_herd_scene_models_texcoords_75) },
+    { meteor_herd_scene_models_vertex_components_75_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_197[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_197
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_198[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_198
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_218[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_218
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_219[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_219
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_220[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_220
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_73[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_73.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_73_fields_0(meteor_herd_scene_models_ginja_materials_197, meteor_herd_scene_models_byte_stream_218) },
+    { meteor_herd_scene_models_opaque_mesh_sets_73_fields_1(meteor_herd_scene_models_ginja_materials_198, meteor_herd_scene_models_byte_stream_219) },
+    { meteor_herd_scene_models_opaque_mesh_sets_73_fields_2(NULL, meteor_herd_scene_models_byte_stream_220) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_75 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_75.inc"
+    meteor_herd_scene_models_model_75_fields_0(meteor_herd_scene_models_vertex_components_75, NULL, meteor_herd_scene_models_opaque_mesh_sets_73, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_75 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_75.inc"
+    meteor_herd_scene_models_object_75_fields_0(&meteor_herd_scene_models_model_75, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_76[24] = {
+ASSET_meteor_herd_scene_models_points_76
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_76[24] = {
+ASSET_meteor_herd_scene_models_unsigned_words_76
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_76[24] = {
+ASSET_meteor_herd_scene_models_texcoords_76
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_76[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_76.inc"
+    { meteor_herd_scene_models_vertex_components_76_fields_0(meteor_herd_scene_models_points_76) },
+    { meteor_herd_scene_models_vertex_components_76_fields_1(meteor_herd_scene_models_unsigned_words_76) },
+    { meteor_herd_scene_models_vertex_components_76_fields_2(meteor_herd_scene_models_texcoords_76) },
+    { meteor_herd_scene_models_vertex_components_76_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_199[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_199
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_200[2] = {
+ASSET_meteor_herd_scene_models_ginja_materials_200
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_201[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_201
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_221[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_221
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_222[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_222
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_223[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_223
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_74[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_74.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_74_fields_0(meteor_herd_scene_models_ginja_materials_199, meteor_herd_scene_models_byte_stream_221) },
+    { meteor_herd_scene_models_opaque_mesh_sets_74_fields_1(meteor_herd_scene_models_ginja_materials_200, meteor_herd_scene_models_byte_stream_222) },
+    { meteor_herd_scene_models_opaque_mesh_sets_74_fields_2(meteor_herd_scene_models_ginja_materials_201, meteor_herd_scene_models_byte_stream_223) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_76 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_76.inc"
+    meteor_herd_scene_models_model_76_fields_0(meteor_herd_scene_models_vertex_components_76, NULL, meteor_herd_scene_models_opaque_mesh_sets_74, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_76 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_76.inc"
+    meteor_herd_scene_models_object_76_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_77[10] = {
+ASSET_meteor_herd_scene_models_points_77
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_77[10] = {
+ASSET_meteor_herd_scene_models_unsigned_words_77
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_77[12] = {
+ASSET_meteor_herd_scene_models_texcoords_77
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_77[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_77.inc"
+    { meteor_herd_scene_models_vertex_components_77_fields_0(meteor_herd_scene_models_points_77) },
+    { meteor_herd_scene_models_vertex_components_77_fields_1(meteor_herd_scene_models_unsigned_words_77) },
+    { meteor_herd_scene_models_vertex_components_77_fields_2(meteor_herd_scene_models_texcoords_77) },
+    { meteor_herd_scene_models_vertex_components_77_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_202[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_202
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_203[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_203
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_224[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_224
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_225[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_225
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_75[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_75.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_75_fields_0(meteor_herd_scene_models_ginja_materials_202, meteor_herd_scene_models_byte_stream_224) },
+    { meteor_herd_scene_models_opaque_mesh_sets_75_fields_1(meteor_herd_scene_models_ginja_materials_203, meteor_herd_scene_models_byte_stream_225) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_77 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_77.inc"
+    meteor_herd_scene_models_model_77_fields_0(meteor_herd_scene_models_vertex_components_77, NULL, meteor_herd_scene_models_opaque_mesh_sets_75, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_77 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_77.inc"
+    meteor_herd_scene_models_object_77_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_78[68] = {
+ASSET_meteor_herd_scene_models_points_78
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_78[68] = {
+ASSET_meteor_herd_scene_models_unsigned_words_78
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_78[90] = {
+ASSET_meteor_herd_scene_models_texcoords_78
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_78[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_78.inc"
+    { meteor_herd_scene_models_vertex_components_78_fields_0(meteor_herd_scene_models_points_78) },
+    { meteor_herd_scene_models_vertex_components_78_fields_1(meteor_herd_scene_models_unsigned_words_78) },
+    { meteor_herd_scene_models_vertex_components_78_fields_2(meteor_herd_scene_models_texcoords_78) },
+    { meteor_herd_scene_models_vertex_components_78_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_204[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_204
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_205[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_205
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_206[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_206
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_207[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_207
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_208[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_208
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_226[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_226
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_227[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_227
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_228[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_228
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_229[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_229
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_230[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_230
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_231[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_231
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_76[6] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_76.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_76_fields_0(meteor_herd_scene_models_ginja_materials_204, meteor_herd_scene_models_byte_stream_226) },
+    { meteor_herd_scene_models_opaque_mesh_sets_76_fields_1(meteor_herd_scene_models_ginja_materials_205, meteor_herd_scene_models_byte_stream_227) },
+    { meteor_herd_scene_models_opaque_mesh_sets_76_fields_2(meteor_herd_scene_models_ginja_materials_206, meteor_herd_scene_models_byte_stream_228) },
+    { meteor_herd_scene_models_opaque_mesh_sets_76_fields_3(meteor_herd_scene_models_ginja_materials_207, meteor_herd_scene_models_byte_stream_229) },
+    { meteor_herd_scene_models_opaque_mesh_sets_76_fields_4(NULL, meteor_herd_scene_models_byte_stream_230) },
+    { meteor_herd_scene_models_opaque_mesh_sets_76_fields_5(meteor_herd_scene_models_ginja_materials_208, meteor_herd_scene_models_byte_stream_231) },
+};
+
+GJS_MODEL meteor_herd_scene_models_78_model = {
+#include "assets/stg32D/meteor_herd_scene_models_78_model.inc"
+    meteor_herd_scene_models_78_model_fields_0(meteor_herd_scene_models_vertex_components_78, NULL, meteor_herd_scene_models_opaque_mesh_sets_76, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_78 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_78.inc"
+    meteor_herd_scene_models_object_78_fields_0(&meteor_herd_scene_models_78_model, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_79[40] = {
+ASSET_meteor_herd_scene_models_points_79
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_79[40] = {
+ASSET_meteor_herd_scene_models_unsigned_words_79
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_79[44] = {
+ASSET_meteor_herd_scene_models_texcoords_79
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_79[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_79.inc"
+    { meteor_herd_scene_models_vertex_components_79_fields_0(meteor_herd_scene_models_points_79) },
+    { meteor_herd_scene_models_vertex_components_79_fields_1(meteor_herd_scene_models_unsigned_words_79) },
+    { meteor_herd_scene_models_vertex_components_79_fields_2(meteor_herd_scene_models_texcoords_79) },
+    { meteor_herd_scene_models_vertex_components_79_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_209[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_209
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_210[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_210
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_211[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_211
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_212[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_212
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_213[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_213
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_232[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_232
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_233[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_233
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_234[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_234
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_235[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_235
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_236[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_236
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_77[5] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_77.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_77_fields_0(meteor_herd_scene_models_ginja_materials_209, meteor_herd_scene_models_byte_stream_232) },
+    { meteor_herd_scene_models_opaque_mesh_sets_77_fields_1(meteor_herd_scene_models_ginja_materials_210, meteor_herd_scene_models_byte_stream_233) },
+    { meteor_herd_scene_models_opaque_mesh_sets_77_fields_2(meteor_herd_scene_models_ginja_materials_211, meteor_herd_scene_models_byte_stream_234) },
+    { meteor_herd_scene_models_opaque_mesh_sets_77_fields_3(meteor_herd_scene_models_ginja_materials_212, meteor_herd_scene_models_byte_stream_235) },
+    { meteor_herd_scene_models_opaque_mesh_sets_77_fields_4(meteor_herd_scene_models_ginja_materials_213, meteor_herd_scene_models_byte_stream_236) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_79 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_79.inc"
+    meteor_herd_scene_models_model_79_fields_0(meteor_herd_scene_models_vertex_components_79, NULL, meteor_herd_scene_models_opaque_mesh_sets_77, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_79 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_79.inc"
+    meteor_herd_scene_models_object_79_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_80[8] = {
+ASSET_meteor_herd_scene_models_points_80
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_80[8] = {
+ASSET_meteor_herd_scene_models_unsigned_words_80
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_80[3] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_80.inc"
+    { meteor_herd_scene_models_vertex_components_80_fields_0(meteor_herd_scene_models_points_80) },
+    { meteor_herd_scene_models_vertex_components_80_fields_1(meteor_herd_scene_models_unsigned_words_80) },
+    { meteor_herd_scene_models_vertex_components_80_fields_2(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_214[7] = {
+ASSET_meteor_herd_scene_models_ginja_materials_214
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_237[32] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_237
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_78[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_78.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_78_fields_0(meteor_herd_scene_models_ginja_materials_214, meteor_herd_scene_models_byte_stream_237) },
+};
+
+GJS_MODEL meteor_herd_scene_models_80_model = {
+#include "assets/stg32D/meteor_herd_scene_models_80_model.inc"
+    meteor_herd_scene_models_80_model_fields_0(meteor_herd_scene_models_vertex_components_80, NULL, meteor_herd_scene_models_opaque_mesh_sets_78, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_80 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_80.inc"
+    meteor_herd_scene_models_object_80_fields_0(&meteor_herd_scene_models_80_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_01[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_01
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_01_polygon_indices[198] = {
+ASSET_meteor_herd_scene_models_mesh_sets_01_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_01[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_01.inc"
+    { meteor_herd_scene_models_mesh_sets_01_fields_0(meteor_herd_scene_models_mesh_sets_01_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_81[86] = {
+ASSET_meteor_herd_scene_models_points_81
+};
+
+NJS_MODEL meteor_herd_scene_models_81_model = {
+#include "assets/stg32D/meteor_herd_scene_models_81_model.inc"
+    meteor_herd_scene_models_81_model_fields_0(meteor_herd_scene_models_points_81, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_01, meteor_herd_scene_models_ninja_materials_01)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_81 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_81.inc"
+    meteor_herd_scene_models_object_81_fields_0(&meteor_herd_scene_models_81_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_02[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_02
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_02_polygon_indices[64] = {
+ASSET_meteor_herd_scene_models_mesh_sets_02_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_02[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_02.inc"
+    { meteor_herd_scene_models_mesh_sets_02_fields_0(meteor_herd_scene_models_mesh_sets_02_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_82[33] = {
+ASSET_meteor_herd_scene_models_points_82
+};
+
+NJS_MODEL meteor_herd_scene_models_82_model = {
+#include "assets/stg32D/meteor_herd_scene_models_82_model.inc"
+    meteor_herd_scene_models_82_model_fields_0(meteor_herd_scene_models_points_82, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_02, meteor_herd_scene_models_ninja_materials_02)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_82 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_82.inc"
+    meteor_herd_scene_models_object_82_fields_0(&meteor_herd_scene_models_82_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_03[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_03
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_03_polygon_indices[50] = {
+ASSET_meteor_herd_scene_models_mesh_sets_03_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_03[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_03.inc"
+    { meteor_herd_scene_models_mesh_sets_03_fields_0(meteor_herd_scene_models_mesh_sets_03_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_83[24] = {
+ASSET_meteor_herd_scene_models_points_83
+};
+
+NJS_MODEL meteor_herd_scene_models_83_model = {
+#include "assets/stg32D/meteor_herd_scene_models_83_model.inc"
+    meteor_herd_scene_models_83_model_fields_0(meteor_herd_scene_models_points_83, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_03, meteor_herd_scene_models_ninja_materials_03)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_83 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_83.inc"
+    meteor_herd_scene_models_object_83_fields_0(&meteor_herd_scene_models_83_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_04[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_04
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_04_polygon_indices[172] = {
+ASSET_meteor_herd_scene_models_mesh_sets_04_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_04[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_04.inc"
+    { meteor_herd_scene_models_mesh_sets_04_fields_0(meteor_herd_scene_models_mesh_sets_04_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_84[78] = {
+ASSET_meteor_herd_scene_models_points_84
+};
+
+NJS_MODEL meteor_herd_scene_models_84_model = {
+#include "assets/stg32D/meteor_herd_scene_models_84_model.inc"
+    meteor_herd_scene_models_84_model_fields_0(meteor_herd_scene_models_points_84, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_04, meteor_herd_scene_models_ninja_materials_04)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_84 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_84.inc"
+    meteor_herd_scene_models_object_84_fields_0(&meteor_herd_scene_models_84_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_05[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_05
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_05_polygon_indices[80] = {
+ASSET_meteor_herd_scene_models_mesh_sets_05_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_05[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_05.inc"
+    { meteor_herd_scene_models_mesh_sets_05_fields_0(meteor_herd_scene_models_mesh_sets_05_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_85[38] = {
+ASSET_meteor_herd_scene_models_points_85
+};
+
+NJS_MODEL meteor_herd_scene_models_85_model = {
+#include "assets/stg32D/meteor_herd_scene_models_85_model.inc"
+    meteor_herd_scene_models_85_model_fields_0(meteor_herd_scene_models_points_85, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_05, meteor_herd_scene_models_ninja_materials_05)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_85 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_85.inc"
+    meteor_herd_scene_models_object_85_fields_0(&meteor_herd_scene_models_85_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_06[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_06
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_06_polygon_indices[170] = {
+ASSET_meteor_herd_scene_models_mesh_sets_06_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_06[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_06.inc"
+    { meteor_herd_scene_models_mesh_sets_06_fields_0(meteor_herd_scene_models_mesh_sets_06_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_86[77] = {
+ASSET_meteor_herd_scene_models_points_86
+};
+
+NJS_MODEL meteor_herd_scene_models_86_model = {
+#include "assets/stg32D/meteor_herd_scene_models_86_model.inc"
+    meteor_herd_scene_models_86_model_fields_0(meteor_herd_scene_models_points_86, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_06, meteor_herd_scene_models_ninja_materials_06)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_86 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_86.inc"
+    meteor_herd_scene_models_object_86_fields_0(&meteor_herd_scene_models_86_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_07[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_07
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_07_polygon_indices[28] = {
+ASSET_meteor_herd_scene_models_mesh_sets_07_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_07[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_07.inc"
+    { meteor_herd_scene_models_mesh_sets_07_fields_0(meteor_herd_scene_models_mesh_sets_07_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_87[16] = {
+ASSET_meteor_herd_scene_models_points_87
+};
+
+NJS_MODEL meteor_herd_scene_models_model_87 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_87.inc"
+    meteor_herd_scene_models_model_87_fields_0(meteor_herd_scene_models_points_87, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_07, meteor_herd_scene_models_ninja_materials_07)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_87 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_87.inc"
+    meteor_herd_scene_models_object_87_fields_0(&meteor_herd_scene_models_model_87, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_08[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_08
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_08_polygon_indices[166] = {
+ASSET_meteor_herd_scene_models_mesh_sets_08_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_08[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_08.inc"
+    { meteor_herd_scene_models_mesh_sets_08_fields_0(meteor_herd_scene_models_mesh_sets_08_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_88[75] = {
+ASSET_meteor_herd_scene_models_points_88
+};
+
+NJS_MODEL meteor_herd_scene_models_88_model = {
+#include "assets/stg32D/meteor_herd_scene_models_88_model.inc"
+    meteor_herd_scene_models_88_model_fields_0(meteor_herd_scene_models_points_88, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_08, meteor_herd_scene_models_ninja_materials_08)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_88 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_88.inc"
+    meteor_herd_scene_models_object_88_fields_0(&meteor_herd_scene_models_88_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_09[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_09
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_09_polygon_indices[20] = {
+ASSET_meteor_herd_scene_models_mesh_sets_09_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_09[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_09.inc"
+    { meteor_herd_scene_models_mesh_sets_09_fields_0(meteor_herd_scene_models_mesh_sets_09_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_89[16] = {
+ASSET_meteor_herd_scene_models_points_89
+};
+
+NJS_MODEL meteor_herd_scene_models_model_89 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_89.inc"
+    meteor_herd_scene_models_model_89_fields_0(meteor_herd_scene_models_points_89, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_09, meteor_herd_scene_models_ninja_materials_09)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_89 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_89.inc"
+    meteor_herd_scene_models_object_89_fields_0(&meteor_herd_scene_models_model_89, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_10[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_10
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_10_polygon_indices[104] = {
+ASSET_meteor_herd_scene_models_mesh_sets_10_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_10[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_10.inc"
+    { meteor_herd_scene_models_mesh_sets_10_fields_0(meteor_herd_scene_models_mesh_sets_10_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_90[42] = {
+ASSET_meteor_herd_scene_models_points_90
+};
+
+NJS_MODEL meteor_herd_scene_models_model_90 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_90.inc"
+    meteor_herd_scene_models_model_90_fields_0(meteor_herd_scene_models_points_90, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_10, meteor_herd_scene_models_ninja_materials_10)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_90 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_90.inc"
+    meteor_herd_scene_models_object_90_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_11[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_11
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_11_polygon_indices[40] = {
+ASSET_meteor_herd_scene_models_mesh_sets_11_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_11[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_11.inc"
+    { meteor_herd_scene_models_mesh_sets_11_fields_0(meteor_herd_scene_models_mesh_sets_11_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_91[18] = {
+ASSET_meteor_herd_scene_models_points_91
+};
+
+NJS_MODEL meteor_herd_scene_models_model_91 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_91.inc"
+    meteor_herd_scene_models_model_91_fields_0(meteor_herd_scene_models_points_91, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_11, meteor_herd_scene_models_ninja_materials_11)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_91 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_91.inc"
+    meteor_herd_scene_models_object_91_fields_0(&meteor_herd_scene_models_model_91, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_12[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_12
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_12_polygon_indices[20] = {
+ASSET_meteor_herd_scene_models_mesh_sets_12_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_12[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_12.inc"
+    { meteor_herd_scene_models_mesh_sets_12_fields_0(meteor_herd_scene_models_mesh_sets_12_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_92[11] = {
+ASSET_meteor_herd_scene_models_points_92
+};
+
+NJS_MODEL meteor_herd_scene_models_92_model = {
+#include "assets/stg32D/meteor_herd_scene_models_92_model.inc"
+    meteor_herd_scene_models_92_model_fields_0(meteor_herd_scene_models_points_92, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_12, meteor_herd_scene_models_ninja_materials_12)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_92 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_92.inc"
+    meteor_herd_scene_models_object_92_fields_0(&meteor_herd_scene_models_92_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_13[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_13
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_13_polygon_indices[252] = {
+ASSET_meteor_herd_scene_models_mesh_sets_13_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_13[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_13.inc"
+    { meteor_herd_scene_models_mesh_sets_13_fields_0(meteor_herd_scene_models_mesh_sets_13_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_93[108] = {
+ASSET_meteor_herd_scene_models_points_93
+};
+
+NJS_MODEL meteor_herd_scene_models_93_model = {
+#include "assets/stg32D/meteor_herd_scene_models_93_model.inc"
+    meteor_herd_scene_models_93_model_fields_0(meteor_herd_scene_models_points_93, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_13, meteor_herd_scene_models_ninja_materials_13)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_93 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_93.inc"
+    meteor_herd_scene_models_object_93_fields_0(&meteor_herd_scene_models_93_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_14[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_14
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_14_polygon_indices[8] = {
+ASSET_meteor_herd_scene_models_mesh_sets_14_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_14[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_14.inc"
+    { meteor_herd_scene_models_mesh_sets_14_fields_0(meteor_herd_scene_models_mesh_sets_14_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_94[6] = {
+ASSET_meteor_herd_scene_models_points_94
+};
+
+NJS_MODEL meteor_herd_scene_models_model_94 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_94.inc"
+    meteor_herd_scene_models_model_94_fields_0(meteor_herd_scene_models_points_94, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_14, meteor_herd_scene_models_ninja_materials_14)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_94 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_94.inc"
+    meteor_herd_scene_models_object_94_fields_0(&meteor_herd_scene_models_model_94, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_15[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_15
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_15_polygon_indices[60] = {
+ASSET_meteor_herd_scene_models_mesh_sets_15_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_15[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_15.inc"
+    { meteor_herd_scene_models_mesh_sets_15_fields_0(meteor_herd_scene_models_mesh_sets_15_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_95[36] = {
+ASSET_meteor_herd_scene_models_points_95
+};
+
+NJS_MODEL meteor_herd_scene_models_95_model = {
+#include "assets/stg32D/meteor_herd_scene_models_95_model.inc"
+    meteor_herd_scene_models_95_model_fields_0(meteor_herd_scene_models_points_95, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_15, meteor_herd_scene_models_ninja_materials_15)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_95 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_95.inc"
+    meteor_herd_scene_models_object_95_fields_0(&meteor_herd_scene_models_95_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_16[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_16
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_16_polygon_indices[42] = {
+ASSET_meteor_herd_scene_models_mesh_sets_16_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_16[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_16.inc"
+    { meteor_herd_scene_models_mesh_sets_16_fields_0(meteor_herd_scene_models_mesh_sets_16_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_96[16] = {
+ASSET_meteor_herd_scene_models_points_96
+};
+
+NJS_MODEL meteor_herd_scene_models_model_96 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_96.inc"
+    meteor_herd_scene_models_model_96_fields_0(meteor_herd_scene_models_points_96, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_16, meteor_herd_scene_models_ninja_materials_16)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_96 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_96.inc"
+    meteor_herd_scene_models_object_96_fields_0(&meteor_herd_scene_models_model_96, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_17[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_17
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_17_polygon_indices[60] = {
+ASSET_meteor_herd_scene_models_mesh_sets_17_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_17[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_17.inc"
+    { meteor_herd_scene_models_mesh_sets_17_fields_0(meteor_herd_scene_models_mesh_sets_17_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_97[36] = {
+ASSET_meteor_herd_scene_models_points_97
+};
+
+NJS_MODEL meteor_herd_scene_models_97_model = {
+#include "assets/stg32D/meteor_herd_scene_models_97_model.inc"
+    meteor_herd_scene_models_97_model_fields_0(meteor_herd_scene_models_points_97, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_17, meteor_herd_scene_models_ninja_materials_17)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_97 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_97.inc"
+    meteor_herd_scene_models_object_97_fields_0(&meteor_herd_scene_models_97_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_18[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_18
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_18_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_18_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_18[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_18.inc"
+    { meteor_herd_scene_models_mesh_sets_18_fields_0(meteor_herd_scene_models_mesh_sets_18_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_98[10] = {
+ASSET_meteor_herd_scene_models_points_98
+};
+
+NJS_MODEL meteor_herd_scene_models_model_98 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_98.inc"
+    meteor_herd_scene_models_model_98_fields_0(meteor_herd_scene_models_points_98, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_18, meteor_herd_scene_models_ninja_materials_18)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_98 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_98.inc"
+    meteor_herd_scene_models_object_98_fields_0(&meteor_herd_scene_models_model_98, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_19[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_19
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_19_polygon_indices[24] = {
+ASSET_meteor_herd_scene_models_mesh_sets_19_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_19[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_19.inc"
+    { meteor_herd_scene_models_mesh_sets_19_fields_0(meteor_herd_scene_models_mesh_sets_19_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_99[20] = {
+ASSET_meteor_herd_scene_models_points_99
+};
+
+NJS_MODEL meteor_herd_scene_models_model_99 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_99.inc"
+    meteor_herd_scene_models_model_99_fields_0(meteor_herd_scene_models_points_99, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_19, meteor_herd_scene_models_ninja_materials_19)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_99 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_99.inc"
+    meteor_herd_scene_models_object_99_fields_0(&meteor_herd_scene_models_model_99, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_20[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_20
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_20_polygon_indices[26] = {
+ASSET_meteor_herd_scene_models_mesh_sets_20_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_20[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_20.inc"
+    { meteor_herd_scene_models_mesh_sets_20_fields_0(meteor_herd_scene_models_mesh_sets_20_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_100[24] = {
+ASSET_meteor_herd_scene_models_points_100
+};
+
+NJS_MODEL meteor_herd_scene_models_100_model = {
+#include "assets/stg32D/meteor_herd_scene_models_100_model.inc"
+    meteor_herd_scene_models_100_model_fields_0(meteor_herd_scene_models_points_100, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_20, meteor_herd_scene_models_ninja_materials_20)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_100 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_100.inc"
+    meteor_herd_scene_models_object_100_fields_0(&meteor_herd_scene_models_100_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_21[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_21
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_21_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_21_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_21[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_21.inc"
+    { meteor_herd_scene_models_mesh_sets_21_fields_0(meteor_herd_scene_models_mesh_sets_21_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_101[12] = {
+ASSET_meteor_herd_scene_models_points_101
+};
+
+NJS_MODEL meteor_herd_scene_models_101_model = {
+#include "assets/stg32D/meteor_herd_scene_models_101_model.inc"
+    meteor_herd_scene_models_101_model_fields_0(meteor_herd_scene_models_points_101, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_21, meteor_herd_scene_models_ninja_materials_21)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_101 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_101.inc"
+    meteor_herd_scene_models_object_101_fields_0(&meteor_herd_scene_models_101_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_22[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_22
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_22_polygon_indices[50] = {
+ASSET_meteor_herd_scene_models_mesh_sets_22_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_22[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_22.inc"
+    { meteor_herd_scene_models_mesh_sets_22_fields_0(meteor_herd_scene_models_mesh_sets_22_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_102[24] = {
+ASSET_meteor_herd_scene_models_points_102
+};
+
+NJS_MODEL meteor_herd_scene_models_102_model = {
+#include "assets/stg32D/meteor_herd_scene_models_102_model.inc"
+    meteor_herd_scene_models_102_model_fields_0(meteor_herd_scene_models_points_102, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_22, meteor_herd_scene_models_ninja_materials_22)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_102 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_102.inc"
+    meteor_herd_scene_models_object_102_fields_0(&meteor_herd_scene_models_102_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_23[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_23
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_23_polygon_indices[78] = {
+ASSET_meteor_herd_scene_models_mesh_sets_23_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_23[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_23.inc"
+    { meteor_herd_scene_models_mesh_sets_23_fields_0(meteor_herd_scene_models_mesh_sets_23_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_103[40] = {
+ASSET_meteor_herd_scene_models_points_103
+};
+
+NJS_MODEL meteor_herd_scene_models_model_103 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_103.inc"
+    meteor_herd_scene_models_model_103_fields_0(meteor_herd_scene_models_points_103, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_23, meteor_herd_scene_models_ninja_materials_23)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_103 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_103.inc"
+    meteor_herd_scene_models_object_103_fields_0(&meteor_herd_scene_models_model_103, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_24[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_24
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_24_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_24_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_24[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_24.inc"
+    { meteor_herd_scene_models_mesh_sets_24_fields_0(meteor_herd_scene_models_mesh_sets_24_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_104[8] = {
+ASSET_meteor_herd_scene_models_points_104
+};
+
+NJS_MODEL meteor_herd_scene_models_104_model = {
+#include "assets/stg32D/meteor_herd_scene_models_104_model.inc"
+    meteor_herd_scene_models_104_model_fields_0(meteor_herd_scene_models_points_104, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_24, meteor_herd_scene_models_ninja_materials_24)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_104 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_104.inc"
+    meteor_herd_scene_models_object_104_fields_0(&meteor_herd_scene_models_104_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_25[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_25
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_25_polygon_indices[16] = {
+ASSET_meteor_herd_scene_models_mesh_sets_25_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_25[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_25.inc"
+    { meteor_herd_scene_models_mesh_sets_25_fields_0(meteor_herd_scene_models_mesh_sets_25_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_105[14] = {
+ASSET_meteor_herd_scene_models_points_105
+};
+
+NJS_MODEL meteor_herd_scene_models_model_105 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_105.inc"
+    meteor_herd_scene_models_model_105_fields_0(meteor_herd_scene_models_points_105, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_25, meteor_herd_scene_models_ninja_materials_25)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_105 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_105.inc"
+    meteor_herd_scene_models_object_105_fields_0(&meteor_herd_scene_models_model_105, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_26[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_26
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_26_polygon_indices[40] = {
+ASSET_meteor_herd_scene_models_mesh_sets_26_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_26[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_26.inc"
+    { meteor_herd_scene_models_mesh_sets_26_fields_0(meteor_herd_scene_models_mesh_sets_26_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_106[27] = {
+ASSET_meteor_herd_scene_models_points_106
+};
+
+NJS_MODEL meteor_herd_scene_models_106_model = {
+#include "assets/stg32D/meteor_herd_scene_models_106_model.inc"
+    meteor_herd_scene_models_106_model_fields_0(meteor_herd_scene_models_points_106, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_26, meteor_herd_scene_models_ninja_materials_26)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_106 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_106.inc"
+    meteor_herd_scene_models_object_106_fields_0(&meteor_herd_scene_models_106_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_27[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_27
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_27_polygon_indices[140] = {
+ASSET_meteor_herd_scene_models_mesh_sets_27_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_27[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_27.inc"
+    { meteor_herd_scene_models_mesh_sets_27_fields_0(meteor_herd_scene_models_mesh_sets_27_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_107[88] = {
+ASSET_meteor_herd_scene_models_points_107
+};
+
+NJS_MODEL meteor_herd_scene_models_107_model = {
+#include "assets/stg32D/meteor_herd_scene_models_107_model.inc"
+    meteor_herd_scene_models_107_model_fields_0(meteor_herd_scene_models_points_107, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_27, meteor_herd_scene_models_ninja_materials_27)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_107 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_107.inc"
+    meteor_herd_scene_models_object_107_fields_0(&meteor_herd_scene_models_107_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_28[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_28
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_28_polygon_indices[8] = {
+ASSET_meteor_herd_scene_models_mesh_sets_28_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_28[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_28.inc"
+    { meteor_herd_scene_models_mesh_sets_28_fields_0(meteor_herd_scene_models_mesh_sets_28_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_108[6] = {
+ASSET_meteor_herd_scene_models_points_108
+};
+
+NJS_MODEL meteor_herd_scene_models_108_model = {
+#include "assets/stg32D/meteor_herd_scene_models_108_model.inc"
+    meteor_herd_scene_models_108_model_fields_0(meteor_herd_scene_models_points_108, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_28, meteor_herd_scene_models_ninja_materials_28)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_108 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_108.inc"
+    meteor_herd_scene_models_object_108_fields_0(&meteor_herd_scene_models_108_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_29[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_29
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_29_polygon_indices[22] = {
+ASSET_meteor_herd_scene_models_mesh_sets_29_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_29[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_29.inc"
+    { meteor_herd_scene_models_mesh_sets_29_fields_0(meteor_herd_scene_models_mesh_sets_29_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_109[12] = {
+ASSET_meteor_herd_scene_models_points_109
+};
+
+NJS_MODEL meteor_herd_scene_models_109_model = {
+#include "assets/stg32D/meteor_herd_scene_models_109_model.inc"
+    meteor_herd_scene_models_109_model_fields_0(meteor_herd_scene_models_points_109, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_29, meteor_herd_scene_models_ninja_materials_29)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_109 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_109.inc"
+    meteor_herd_scene_models_object_109_fields_0(&meteor_herd_scene_models_109_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_30[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_30
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_30_polygon_indices[52] = {
+ASSET_meteor_herd_scene_models_mesh_sets_30_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_30[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_30.inc"
+    { meteor_herd_scene_models_mesh_sets_30_fields_0(meteor_herd_scene_models_mesh_sets_30_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_110[21] = {
+ASSET_meteor_herd_scene_models_points_110
+};
+
+NJS_MODEL meteor_herd_scene_models_model_110 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_110.inc"
+    meteor_herd_scene_models_model_110_fields_0(meteor_herd_scene_models_points_110, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_30, meteor_herd_scene_models_ninja_materials_30)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_110 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_110.inc"
+    meteor_herd_scene_models_object_110_fields_0(&meteor_herd_scene_models_model_110, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_31[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_31
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_31_polygon_indices[38] = {
+ASSET_meteor_herd_scene_models_mesh_sets_31_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_31[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_31.inc"
+    { meteor_herd_scene_models_mesh_sets_31_fields_0(meteor_herd_scene_models_mesh_sets_31_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_111[24] = {
+ASSET_meteor_herd_scene_models_points_111
+};
+
+NJS_MODEL meteor_herd_scene_models_111_model = {
+#include "assets/stg32D/meteor_herd_scene_models_111_model.inc"
+    meteor_herd_scene_models_111_model_fields_0(meteor_herd_scene_models_points_111, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_31, meteor_herd_scene_models_ninja_materials_31)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_111 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_111.inc"
+    meteor_herd_scene_models_object_111_fields_0(&meteor_herd_scene_models_111_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_32[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_32
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_32_polygon_indices[44] = {
+ASSET_meteor_herd_scene_models_mesh_sets_32_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_32[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_32.inc"
+    { meteor_herd_scene_models_mesh_sets_32_fields_0(meteor_herd_scene_models_mesh_sets_32_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_112[32] = {
+ASSET_meteor_herd_scene_models_points_112
+};
+
+NJS_MODEL meteor_herd_scene_models_112_model = {
+#include "assets/stg32D/meteor_herd_scene_models_112_model.inc"
+    meteor_herd_scene_models_112_model_fields_0(meteor_herd_scene_models_points_112, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_32, meteor_herd_scene_models_ninja_materials_32)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_112 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_112.inc"
+    meteor_herd_scene_models_object_112_fields_0(&meteor_herd_scene_models_112_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_33[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_33
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_33_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_33_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_33[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_33.inc"
+    { meteor_herd_scene_models_mesh_sets_33_fields_0(meteor_herd_scene_models_mesh_sets_33_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_113[12] = {
+ASSET_meteor_herd_scene_models_points_113
+};
+
+NJS_MODEL meteor_herd_scene_models_113_model = {
+#include "assets/stg32D/meteor_herd_scene_models_113_model.inc"
+    meteor_herd_scene_models_113_model_fields_0(meteor_herd_scene_models_points_113, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_33, meteor_herd_scene_models_ninja_materials_33)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_113 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_113.inc"
+    meteor_herd_scene_models_object_113_fields_0(&meteor_herd_scene_models_113_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_34[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_34
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_34_polygon_indices[58] = {
+ASSET_meteor_herd_scene_models_mesh_sets_34_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_34[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_34.inc"
+    { meteor_herd_scene_models_mesh_sets_34_fields_0(meteor_herd_scene_models_mesh_sets_34_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_114[26] = {
+ASSET_meteor_herd_scene_models_points_114
+};
+
+NJS_MODEL meteor_herd_scene_models_114_model = {
+#include "assets/stg32D/meteor_herd_scene_models_114_model.inc"
+    meteor_herd_scene_models_114_model_fields_0(meteor_herd_scene_models_points_114, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_34, meteor_herd_scene_models_ninja_materials_34)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_114 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_114.inc"
+    meteor_herd_scene_models_object_114_fields_0(&meteor_herd_scene_models_114_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_35[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_35
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_35_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_35_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_35[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_35.inc"
+    { meteor_herd_scene_models_mesh_sets_35_fields_0(meteor_herd_scene_models_mesh_sets_35_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_115[8] = {
+ASSET_meteor_herd_scene_models_points_115
+};
+
+NJS_MODEL meteor_herd_scene_models_115_model = {
+#include "assets/stg32D/meteor_herd_scene_models_115_model.inc"
+    meteor_herd_scene_models_115_model_fields_0(meteor_herd_scene_models_points_115, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_35, meteor_herd_scene_models_ninja_materials_35)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_115 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_115.inc"
+    meteor_herd_scene_models_object_115_fields_0(&meteor_herd_scene_models_115_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_36[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_36
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_36_polygon_indices[24] = {
+ASSET_meteor_herd_scene_models_mesh_sets_36_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_36[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_36.inc"
+    { meteor_herd_scene_models_mesh_sets_36_fields_0(meteor_herd_scene_models_mesh_sets_36_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_116[22] = {
+ASSET_meteor_herd_scene_models_points_116
+};
+
+NJS_MODEL meteor_herd_scene_models_116_model = {
+#include "assets/stg32D/meteor_herd_scene_models_116_model.inc"
+    meteor_herd_scene_models_116_model_fields_0(meteor_herd_scene_models_points_116, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_36, meteor_herd_scene_models_ninja_materials_36)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_116 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_116.inc"
+    meteor_herd_scene_models_object_116_fields_0(&meteor_herd_scene_models_116_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_37[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_37
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_37_polygon_indices[26] = {
+ASSET_meteor_herd_scene_models_mesh_sets_37_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_37[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_37.inc"
+    { meteor_herd_scene_models_mesh_sets_37_fields_0(meteor_herd_scene_models_mesh_sets_37_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_117[20] = {
+ASSET_meteor_herd_scene_models_points_117
+};
+
+NJS_MODEL meteor_herd_scene_models_117_model = {
+#include "assets/stg32D/meteor_herd_scene_models_117_model.inc"
+    meteor_herd_scene_models_117_model_fields_0(meteor_herd_scene_models_points_117, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_37, meteor_herd_scene_models_ninja_materials_37)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_117 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_117.inc"
+    meteor_herd_scene_models_object_117_fields_0(&meteor_herd_scene_models_117_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_38[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_38
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_38_polygon_indices[140] = {
+ASSET_meteor_herd_scene_models_mesh_sets_38_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_38[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_38.inc"
+    { meteor_herd_scene_models_mesh_sets_38_fields_0(meteor_herd_scene_models_mesh_sets_38_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_118[88] = {
+ASSET_meteor_herd_scene_models_points_118
+};
+
+NJS_MODEL meteor_herd_scene_models_118_model = {
+#include "assets/stg32D/meteor_herd_scene_models_118_model.inc"
+    meteor_herd_scene_models_118_model_fields_0(meteor_herd_scene_models_points_118, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_38, meteor_herd_scene_models_ninja_materials_38)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_118 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_118.inc"
+    meteor_herd_scene_models_object_118_fields_0(&meteor_herd_scene_models_118_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_39[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_39
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_39_polygon_indices[8] = {
+ASSET_meteor_herd_scene_models_mesh_sets_39_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_39[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_39.inc"
+    { meteor_herd_scene_models_mesh_sets_39_fields_0(meteor_herd_scene_models_mesh_sets_39_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_119[6] = {
+ASSET_meteor_herd_scene_models_points_119
+};
+
+NJS_MODEL meteor_herd_scene_models_119_model = {
+#include "assets/stg32D/meteor_herd_scene_models_119_model.inc"
+    meteor_herd_scene_models_119_model_fields_0(meteor_herd_scene_models_points_119, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_39, meteor_herd_scene_models_ninja_materials_39)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_119 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_119.inc"
+    meteor_herd_scene_models_object_119_fields_0(&meteor_herd_scene_models_119_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_40[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_40
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_40_polygon_indices[22] = {
+ASSET_meteor_herd_scene_models_mesh_sets_40_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_40[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_40.inc"
+    { meteor_herd_scene_models_mesh_sets_40_fields_0(meteor_herd_scene_models_mesh_sets_40_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_120[12] = {
+ASSET_meteor_herd_scene_models_points_120
+};
+
+NJS_MODEL meteor_herd_scene_models_120_model = {
+#include "assets/stg32D/meteor_herd_scene_models_120_model.inc"
+    meteor_herd_scene_models_120_model_fields_0(meteor_herd_scene_models_points_120, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_40, meteor_herd_scene_models_ninja_materials_40)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_120 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_120.inc"
+    meteor_herd_scene_models_object_120_fields_0(&meteor_herd_scene_models_120_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_41[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_41
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_41_polygon_indices[42] = {
+ASSET_meteor_herd_scene_models_mesh_sets_41_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_41[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_41.inc"
+    { meteor_herd_scene_models_mesh_sets_41_fields_0(meteor_herd_scene_models_mesh_sets_41_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_121[24] = {
+ASSET_meteor_herd_scene_models_points_121
+};
+
+NJS_MODEL meteor_herd_scene_models_model_121 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_121.inc"
+    meteor_herd_scene_models_model_121_fields_0(meteor_herd_scene_models_points_121, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_41, meteor_herd_scene_models_ninja_materials_41)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_121 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_121.inc"
+    meteor_herd_scene_models_object_121_fields_0(&meteor_herd_scene_models_model_121, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_42[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_42
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_42_polygon_indices[48] = {
+ASSET_meteor_herd_scene_models_mesh_sets_42_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_42[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_42.inc"
+    { meteor_herd_scene_models_mesh_sets_42_fields_0(meteor_herd_scene_models_mesh_sets_42_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_122[34] = {
+ASSET_meteor_herd_scene_models_points_122
+};
+
+NJS_MODEL meteor_herd_scene_models_122_model = {
+#include "assets/stg32D/meteor_herd_scene_models_122_model.inc"
+    meteor_herd_scene_models_122_model_fields_0(meteor_herd_scene_models_points_122, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_42, meteor_herd_scene_models_ninja_materials_42)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_122 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_122.inc"
+    meteor_herd_scene_models_object_122_fields_0(&meteor_herd_scene_models_122_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_43[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_43
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_43_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_43_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_43[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_43.inc"
+    { meteor_herd_scene_models_mesh_sets_43_fields_0(meteor_herd_scene_models_mesh_sets_43_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_123[12] = {
+ASSET_meteor_herd_scene_models_points_123
+};
+
+NJS_MODEL meteor_herd_scene_models_123_model = {
+#include "assets/stg32D/meteor_herd_scene_models_123_model.inc"
+    meteor_herd_scene_models_123_model_fields_0(meteor_herd_scene_models_points_123, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_43, meteor_herd_scene_models_ninja_materials_43)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_123 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_123.inc"
+    meteor_herd_scene_models_object_123_fields_0(&meteor_herd_scene_models_123_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_44[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_44
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_44_polygon_indices[34] = {
+ASSET_meteor_herd_scene_models_mesh_sets_44_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_44[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_44.inc"
+    { meteor_herd_scene_models_mesh_sets_44_fields_0(meteor_herd_scene_models_mesh_sets_44_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_124[20] = {
+ASSET_meteor_herd_scene_models_points_124
+};
+
+NJS_MODEL meteor_herd_scene_models_model_124 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_124.inc"
+    meteor_herd_scene_models_model_124_fields_0(meteor_herd_scene_models_points_124, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_44, meteor_herd_scene_models_ninja_materials_44)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_124 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_124.inc"
+    meteor_herd_scene_models_object_124_fields_0(&meteor_herd_scene_models_model_124, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_45[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_45
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_45_polygon_indices[8] = {
+ASSET_meteor_herd_scene_models_mesh_sets_45_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_45[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_45.inc"
+    { meteor_herd_scene_models_mesh_sets_45_fields_0(meteor_herd_scene_models_mesh_sets_45_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_125[6] = {
+ASSET_meteor_herd_scene_models_points_125
+};
+
+NJS_MODEL meteor_herd_scene_models_125_model = {
+#include "assets/stg32D/meteor_herd_scene_models_125_model.inc"
+    meteor_herd_scene_models_125_model_fields_0(meteor_herd_scene_models_points_125, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_45, meteor_herd_scene_models_ninja_materials_45)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_125 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_125.inc"
+    meteor_herd_scene_models_object_125_fields_0(&meteor_herd_scene_models_125_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_46[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_46
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_46_polygon_indices[18] = {
+ASSET_meteor_herd_scene_models_mesh_sets_46_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_46[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_46.inc"
+    { meteor_herd_scene_models_mesh_sets_46_fields_0(meteor_herd_scene_models_mesh_sets_46_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_126[12] = {
+ASSET_meteor_herd_scene_models_points_126
+};
+
+NJS_MODEL meteor_herd_scene_models_126_model = {
+#include "assets/stg32D/meteor_herd_scene_models_126_model.inc"
+    meteor_herd_scene_models_126_model_fields_0(meteor_herd_scene_models_points_126, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_46, meteor_herd_scene_models_ninja_materials_46)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_126 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_126.inc"
+    meteor_herd_scene_models_object_126_fields_0(&meteor_herd_scene_models_126_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_47[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_47
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_47_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_47_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_47[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_47.inc"
+    { meteor_herd_scene_models_mesh_sets_47_fields_0(meteor_herd_scene_models_mesh_sets_47_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_127[12] = {
+ASSET_meteor_herd_scene_models_points_127
+};
+
+NJS_MODEL meteor_herd_scene_models_127_model = {
+#include "assets/stg32D/meteor_herd_scene_models_127_model.inc"
+    meteor_herd_scene_models_127_model_fields_0(meteor_herd_scene_models_points_127, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_47, meteor_herd_scene_models_ninja_materials_47)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_127 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_127.inc"
+    meteor_herd_scene_models_object_127_fields_0(&meteor_herd_scene_models_127_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_48[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_48
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_48_polygon_indices[8] = {
+ASSET_meteor_herd_scene_models_mesh_sets_48_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_48[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_48.inc"
+    { meteor_herd_scene_models_mesh_sets_48_fields_0(meteor_herd_scene_models_mesh_sets_48_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_128[6] = {
+ASSET_meteor_herd_scene_models_points_128
+};
+
+NJS_MODEL meteor_herd_scene_models_128_model = {
+#include "assets/stg32D/meteor_herd_scene_models_128_model.inc"
+    meteor_herd_scene_models_128_model_fields_0(meteor_herd_scene_models_points_128, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_48, meteor_herd_scene_models_ninja_materials_48)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_128 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_128.inc"
+    meteor_herd_scene_models_object_128_fields_0(&meteor_herd_scene_models_128_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_49[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_49
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_49_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_49_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_49[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_49.inc"
+    { meteor_herd_scene_models_mesh_sets_49_fields_0(meteor_herd_scene_models_mesh_sets_49_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_129[9] = {
+ASSET_meteor_herd_scene_models_points_129
+};
+
+NJS_MODEL meteor_herd_scene_models_129_model = {
+#include "assets/stg32D/meteor_herd_scene_models_129_model.inc"
+    meteor_herd_scene_models_129_model_fields_0(meteor_herd_scene_models_points_129, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_49, meteor_herd_scene_models_ninja_materials_49)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_129 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_129.inc"
+    meteor_herd_scene_models_object_129_fields_0(&meteor_herd_scene_models_129_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_50[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_50
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_50_polygon_indices[18] = {
+ASSET_meteor_herd_scene_models_mesh_sets_50_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_50[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_50.inc"
+    { meteor_herd_scene_models_mesh_sets_50_fields_0(meteor_herd_scene_models_mesh_sets_50_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_130[12] = {
+ASSET_meteor_herd_scene_models_points_130
+};
+
+NJS_MODEL meteor_herd_scene_models_130_model = {
+#include "assets/stg32D/meteor_herd_scene_models_130_model.inc"
+    meteor_herd_scene_models_130_model_fields_0(meteor_herd_scene_models_points_130, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_50, meteor_herd_scene_models_ninja_materials_50)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_130 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_130.inc"
+    meteor_herd_scene_models_object_130_fields_0(&meteor_herd_scene_models_130_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_51[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_51
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_51_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_51_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_51[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_51.inc"
+    { meteor_herd_scene_models_mesh_sets_51_fields_0(meteor_herd_scene_models_mesh_sets_51_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_131[8] = {
+ASSET_meteor_herd_scene_models_points_131
+};
+
+NJS_MODEL meteor_herd_scene_models_131_model = {
+#include "assets/stg32D/meteor_herd_scene_models_131_model.inc"
+    meteor_herd_scene_models_131_model_fields_0(meteor_herd_scene_models_points_131, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_51, meteor_herd_scene_models_ninja_materials_51)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_131 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_131.inc"
+    meteor_herd_scene_models_object_131_fields_0(&meteor_herd_scene_models_131_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_52[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_52
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_52_polygon_indices[144] = {
+ASSET_meteor_herd_scene_models_mesh_sets_52_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_52[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_52.inc"
+    { meteor_herd_scene_models_mesh_sets_52_fields_0(meteor_herd_scene_models_mesh_sets_52_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_132[72] = {
+ASSET_meteor_herd_scene_models_points_132
+};
+
+NJS_MODEL meteor_herd_scene_models_132_model = {
+#include "assets/stg32D/meteor_herd_scene_models_132_model.inc"
+    meteor_herd_scene_models_132_model_fields_0(meteor_herd_scene_models_points_132, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_52, meteor_herd_scene_models_ninja_materials_52)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_132 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_132.inc"
+    meteor_herd_scene_models_object_132_fields_0(&meteor_herd_scene_models_132_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_53[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_53
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_53_polygon_indices[168] = {
+ASSET_meteor_herd_scene_models_mesh_sets_53_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_53[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_53.inc"
+    { meteor_herd_scene_models_mesh_sets_53_fields_0(meteor_herd_scene_models_mesh_sets_53_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_133[64] = {
+ASSET_meteor_herd_scene_models_points_133
+};
+
+NJS_MODEL meteor_herd_scene_models_model_133 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_133.inc"
+    meteor_herd_scene_models_model_133_fields_0(meteor_herd_scene_models_points_133, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_53, meteor_herd_scene_models_ninja_materials_53)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_133 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_133.inc"
+    meteor_herd_scene_models_object_133_fields_0(&meteor_herd_scene_models_model_133, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_54[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_54
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_54_polygon_indices[90] = {
+ASSET_meteor_herd_scene_models_mesh_sets_54_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_54[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_54.inc"
+    { meteor_herd_scene_models_mesh_sets_54_fields_0(meteor_herd_scene_models_mesh_sets_54_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_134[40] = {
+ASSET_meteor_herd_scene_models_points_134
+};
+
+NJS_MODEL meteor_herd_scene_models_model_134 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_134.inc"
+    meteor_herd_scene_models_model_134_fields_0(meteor_herd_scene_models_points_134, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_54, meteor_herd_scene_models_ninja_materials_54)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_134 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_134.inc"
+    meteor_herd_scene_models_object_134_fields_0(&meteor_herd_scene_models_model_134, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_55[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_55
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_55_polygon_indices[22] = {
+ASSET_meteor_herd_scene_models_mesh_sets_55_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_55[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_55.inc"
+    { meteor_herd_scene_models_mesh_sets_55_fields_0(meteor_herd_scene_models_mesh_sets_55_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_135[11] = {
+ASSET_meteor_herd_scene_models_points_135
+};
+
+NJS_MODEL meteor_herd_scene_models_model_135 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_135.inc"
+    meteor_herd_scene_models_model_135_fields_0(meteor_herd_scene_models_points_135, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_55, meteor_herd_scene_models_ninja_materials_55)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_135 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_135.inc"
+    meteor_herd_scene_models_object_135_fields_0(&meteor_herd_scene_models_model_135, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_56[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_56
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_56_polygon_indices[60] = {
+ASSET_meteor_herd_scene_models_mesh_sets_56_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_56[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_56.inc"
+    { meteor_herd_scene_models_mesh_sets_56_fields_0(meteor_herd_scene_models_mesh_sets_56_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_136[36] = {
+ASSET_meteor_herd_scene_models_points_136
+};
+
+NJS_MODEL meteor_herd_scene_models_model_136 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_136.inc"
+    meteor_herd_scene_models_model_136_fields_0(meteor_herd_scene_models_points_136, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_56, meteor_herd_scene_models_ninja_materials_56)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_136 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_136.inc"
+    meteor_herd_scene_models_object_136_fields_0(&meteor_herd_scene_models_model_136, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_57[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_57
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_57_polygon_indices[134] = {
+ASSET_meteor_herd_scene_models_mesh_sets_57_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_57[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_57.inc"
+    { meteor_herd_scene_models_mesh_sets_57_fields_0(meteor_herd_scene_models_mesh_sets_57_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_137[49] = {
+ASSET_meteor_herd_scene_models_points_137
+};
+
+NJS_MODEL meteor_herd_scene_models_137_model = {
+#include "assets/stg32D/meteor_herd_scene_models_137_model.inc"
+    meteor_herd_scene_models_137_model_fields_0(meteor_herd_scene_models_points_137, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_57, meteor_herd_scene_models_ninja_materials_57)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_137 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_137.inc"
+    meteor_herd_scene_models_object_137_fields_0(&meteor_herd_scene_models_137_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_58[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_58
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_58_polygon_indices[8] = {
+ASSET_meteor_herd_scene_models_mesh_sets_58_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_58[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_58.inc"
+    { meteor_herd_scene_models_mesh_sets_58_fields_0(meteor_herd_scene_models_mesh_sets_58_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_138[6] = {
+ASSET_meteor_herd_scene_models_points_138
+};
+
+NJS_MODEL meteor_herd_scene_models_model_138 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_138.inc"
+    meteor_herd_scene_models_model_138_fields_0(meteor_herd_scene_models_points_138, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_58, meteor_herd_scene_models_ninja_materials_58)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_138 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_138.inc"
+    meteor_herd_scene_models_object_138_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_59[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_59
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_59_polygon_indices[30] = {
+ASSET_meteor_herd_scene_models_mesh_sets_59_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_59[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_59.inc"
+    { meteor_herd_scene_models_mesh_sets_59_fields_0(meteor_herd_scene_models_mesh_sets_59_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_139[21] = {
+ASSET_meteor_herd_scene_models_points_139
+};
+
+NJS_MODEL meteor_herd_scene_models_model_139 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_139.inc"
+    meteor_herd_scene_models_model_139_fields_0(meteor_herd_scene_models_points_139, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_59, meteor_herd_scene_models_ninja_materials_59)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_139 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_139.inc"
+    meteor_herd_scene_models_object_139_fields_0(&meteor_herd_scene_models_model_139, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_60[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_60
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_60_polygon_indices[36] = {
+ASSET_meteor_herd_scene_models_mesh_sets_60_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_60[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_60.inc"
+    { meteor_herd_scene_models_mesh_sets_60_fields_0(meteor_herd_scene_models_mesh_sets_60_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_140[34] = {
+ASSET_meteor_herd_scene_models_points_140
+};
+
+NJS_MODEL meteor_herd_scene_models_140_model = {
+#include "assets/stg32D/meteor_herd_scene_models_140_model.inc"
+    meteor_herd_scene_models_140_model_fields_0(meteor_herd_scene_models_points_140, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_60, meteor_herd_scene_models_ninja_materials_60)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_140 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_140.inc"
+    meteor_herd_scene_models_object_140_fields_0(&meteor_herd_scene_models_140_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_61[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_61
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_61_polygon_indices[70] = {
+ASSET_meteor_herd_scene_models_mesh_sets_61_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_61[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_61.inc"
+    { meteor_herd_scene_models_mesh_sets_61_fields_0(meteor_herd_scene_models_mesh_sets_61_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_141[51] = {
+ASSET_meteor_herd_scene_models_points_141
+};
+
+NJS_MODEL meteor_herd_scene_models_model_141 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_141.inc"
+    meteor_herd_scene_models_model_141_fields_0(meteor_herd_scene_models_points_141, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_61, meteor_herd_scene_models_ninja_materials_61)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_141 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_141.inc"
+    meteor_herd_scene_models_object_141_fields_0(&meteor_herd_scene_models_model_141, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_62[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_62
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_62_polygon_indices[36] = {
+ASSET_meteor_herd_scene_models_mesh_sets_62_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_62[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_62.inc"
+    { meteor_herd_scene_models_mesh_sets_62_fields_0(meteor_herd_scene_models_mesh_sets_62_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_142[34] = {
+ASSET_meteor_herd_scene_models_points_142
+};
+
+NJS_MODEL meteor_herd_scene_models_142_model = {
+#include "assets/stg32D/meteor_herd_scene_models_142_model.inc"
+    meteor_herd_scene_models_142_model_fields_0(meteor_herd_scene_models_points_142, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_62, meteor_herd_scene_models_ninja_materials_62)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_142 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_142.inc"
+    meteor_herd_scene_models_object_142_fields_0(&meteor_herd_scene_models_142_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_63[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_63
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_63_polygon_indices[36] = {
+ASSET_meteor_herd_scene_models_mesh_sets_63_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_63[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_63.inc"
+    { meteor_herd_scene_models_mesh_sets_63_fields_0(meteor_herd_scene_models_mesh_sets_63_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_143[34] = {
+ASSET_meteor_herd_scene_models_points_143
+};
+
+NJS_MODEL meteor_herd_scene_models_143_model = {
+#include "assets/stg32D/meteor_herd_scene_models_143_model.inc"
+    meteor_herd_scene_models_143_model_fields_0(meteor_herd_scene_models_points_143, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_63, meteor_herd_scene_models_ninja_materials_63)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_143 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_143.inc"
+    meteor_herd_scene_models_object_143_fields_0(&meteor_herd_scene_models_143_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_64[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_64
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_64_polygon_indices[36] = {
+ASSET_meteor_herd_scene_models_mesh_sets_64_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_64[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_64.inc"
+    { meteor_herd_scene_models_mesh_sets_64_fields_0(meteor_herd_scene_models_mesh_sets_64_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_144[34] = {
+ASSET_meteor_herd_scene_models_points_144
+};
+
+NJS_MODEL meteor_herd_scene_models_144_model = {
+#include "assets/stg32D/meteor_herd_scene_models_144_model.inc"
+    meteor_herd_scene_models_144_model_fields_0(meteor_herd_scene_models_points_144, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_64, meteor_herd_scene_models_ninja_materials_64)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_144 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_144.inc"
+    meteor_herd_scene_models_object_144_fields_0(&meteor_herd_scene_models_144_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_65[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_65
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_65_polygon_indices[14] = {
+ASSET_meteor_herd_scene_models_mesh_sets_65_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_65[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_65.inc"
+    { meteor_herd_scene_models_mesh_sets_65_fields_0(meteor_herd_scene_models_mesh_sets_65_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_145[9] = {
+ASSET_meteor_herd_scene_models_points_145
+};
+
+NJS_MODEL meteor_herd_scene_models_model_145 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_145.inc"
+    meteor_herd_scene_models_model_145_fields_0(meteor_herd_scene_models_points_145, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_65, meteor_herd_scene_models_ninja_materials_65)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_145 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_145.inc"
+    meteor_herd_scene_models_object_145_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_66[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_66
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_66_polygon_indices[60] = {
+ASSET_meteor_herd_scene_models_mesh_sets_66_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_66[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_66.inc"
+    { meteor_herd_scene_models_mesh_sets_66_fields_0(meteor_herd_scene_models_mesh_sets_66_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_146[36] = {
+ASSET_meteor_herd_scene_models_points_146
+};
+
+NJS_MODEL meteor_herd_scene_models_146_model = {
+#include "assets/stg32D/meteor_herd_scene_models_146_model.inc"
+    meteor_herd_scene_models_146_model_fields_0(meteor_herd_scene_models_points_146, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_66, meteor_herd_scene_models_ninja_materials_66)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_146 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_146.inc"
+    meteor_herd_scene_models_object_146_fields_0(&meteor_herd_scene_models_146_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_67[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_67
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_67_polygon_indices[18] = {
+ASSET_meteor_herd_scene_models_mesh_sets_67_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_67[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_67.inc"
+    { meteor_herd_scene_models_mesh_sets_67_fields_0(meteor_herd_scene_models_mesh_sets_67_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_147[15] = {
+ASSET_meteor_herd_scene_models_points_147
+};
+
+NJS_MODEL meteor_herd_scene_models_147_model = {
+#include "assets/stg32D/meteor_herd_scene_models_147_model.inc"
+    meteor_herd_scene_models_147_model_fields_0(meteor_herd_scene_models_points_147, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_67, meteor_herd_scene_models_ninja_materials_67)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_147 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_147.inc"
+    meteor_herd_scene_models_object_147_fields_0(&meteor_herd_scene_models_147_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_68[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_68
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_68_polygon_indices[12] = {
+ASSET_meteor_herd_scene_models_mesh_sets_68_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_68[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_68.inc"
+    { meteor_herd_scene_models_mesh_sets_68_fields_0(meteor_herd_scene_models_mesh_sets_68_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_148[8] = {
+ASSET_meteor_herd_scene_models_points_148
+};
+
+NJS_MODEL meteor_herd_scene_models_148_model = {
+#include "assets/stg32D/meteor_herd_scene_models_148_model.inc"
+    meteor_herd_scene_models_148_model_fields_0(meteor_herd_scene_models_points_148, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_68, meteor_herd_scene_models_ninja_materials_68)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_148 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_148.inc"
+    meteor_herd_scene_models_object_148_fields_0(&meteor_herd_scene_models_148_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_69[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_69
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_69_polygon_indices[40] = {
+ASSET_meteor_herd_scene_models_mesh_sets_69_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_69[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_69.inc"
+    { meteor_herd_scene_models_mesh_sets_69_fields_0(meteor_herd_scene_models_mesh_sets_69_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_149[28] = {
+ASSET_meteor_herd_scene_models_points_149
+};
+
+NJS_MODEL meteor_herd_scene_models_149_model = {
+#include "assets/stg32D/meteor_herd_scene_models_149_model.inc"
+    meteor_herd_scene_models_149_model_fields_0(meteor_herd_scene_models_points_149, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_69, meteor_herd_scene_models_ninja_materials_69)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_149 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_149.inc"
+    meteor_herd_scene_models_object_149_fields_0(&meteor_herd_scene_models_149_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_70[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_70
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_70_polygon_indices[60] = {
+ASSET_meteor_herd_scene_models_mesh_sets_70_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_70[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_70.inc"
+    { meteor_herd_scene_models_mesh_sets_70_fields_0(meteor_herd_scene_models_mesh_sets_70_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_150[33] = {
+ASSET_meteor_herd_scene_models_points_150
+};
+
+NJS_MODEL meteor_herd_scene_models_150_model = {
+#include "assets/stg32D/meteor_herd_scene_models_150_model.inc"
+    meteor_herd_scene_models_150_model_fields_0(meteor_herd_scene_models_points_150, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_70, meteor_herd_scene_models_ninja_materials_70)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_150 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_150.inc"
+    meteor_herd_scene_models_object_150_fields_0(&meteor_herd_scene_models_150_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_71[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_71
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_71_polygon_indices[12] = {
+ASSET_meteor_herd_scene_models_mesh_sets_71_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_71[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_71.inc"
+    { meteor_herd_scene_models_mesh_sets_71_fields_0(meteor_herd_scene_models_mesh_sets_71_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_151[10] = {
+ASSET_meteor_herd_scene_models_points_151
+};
+
+NJS_MODEL meteor_herd_scene_models_151_model = {
+#include "assets/stg32D/meteor_herd_scene_models_151_model.inc"
+    meteor_herd_scene_models_151_model_fields_0(meteor_herd_scene_models_points_151, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_71, meteor_herd_scene_models_ninja_materials_71)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_151 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_151.inc"
+    meteor_herd_scene_models_object_151_fields_0(&meteor_herd_scene_models_151_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_72[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_72
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_72_polygon_indices[52] = {
+ASSET_meteor_herd_scene_models_mesh_sets_72_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_72[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_72.inc"
+    { meteor_herd_scene_models_mesh_sets_72_fields_0(meteor_herd_scene_models_mesh_sets_72_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_152[31] = {
+ASSET_meteor_herd_scene_models_points_152
+};
+
+NJS_MODEL meteor_herd_scene_models_152_model = {
+#include "assets/stg32D/meteor_herd_scene_models_152_model.inc"
+    meteor_herd_scene_models_152_model_fields_0(meteor_herd_scene_models_points_152, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_72, meteor_herd_scene_models_ninja_materials_72)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_152 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_152.inc"
+    meteor_herd_scene_models_object_152_fields_0(&meteor_herd_scene_models_152_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_73[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_73
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_73_polygon_indices[12] = {
+ASSET_meteor_herd_scene_models_mesh_sets_73_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_73[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_73.inc"
+    { meteor_herd_scene_models_mesh_sets_73_fields_0(meteor_herd_scene_models_mesh_sets_73_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_153[8] = {
+ASSET_meteor_herd_scene_models_points_153
+};
+
+NJS_MODEL meteor_herd_scene_models_153_model = {
+#include "assets/stg32D/meteor_herd_scene_models_153_model.inc"
+    meteor_herd_scene_models_153_model_fields_0(meteor_herd_scene_models_points_153, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_73, meteor_herd_scene_models_ninja_materials_73)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_153 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_153.inc"
+    meteor_herd_scene_models_object_153_fields_0(&meteor_herd_scene_models_153_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_74[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_74
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_74_polygon_indices[18] = {
+ASSET_meteor_herd_scene_models_mesh_sets_74_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_74[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_74.inc"
+    { meteor_herd_scene_models_mesh_sets_74_fields_0(meteor_herd_scene_models_mesh_sets_74_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_154[16] = {
+ASSET_meteor_herd_scene_models_points_154
+};
+
+NJS_MODEL meteor_herd_scene_models_154_model = {
+#include "assets/stg32D/meteor_herd_scene_models_154_model.inc"
+    meteor_herd_scene_models_154_model_fields_0(meteor_herd_scene_models_points_154, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_74, meteor_herd_scene_models_ninja_materials_74)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_154 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_154.inc"
+    meteor_herd_scene_models_object_154_fields_0(&meteor_herd_scene_models_154_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_75[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_75
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_75_polygon_indices[12] = {
+ASSET_meteor_herd_scene_models_mesh_sets_75_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_75[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_75.inc"
+    { meteor_herd_scene_models_mesh_sets_75_fields_0(meteor_herd_scene_models_mesh_sets_75_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_155[10] = {
+ASSET_meteor_herd_scene_models_points_155
+};
+
+NJS_MODEL meteor_herd_scene_models_155_model = {
+#include "assets/stg32D/meteor_herd_scene_models_155_model.inc"
+    meteor_herd_scene_models_155_model_fields_0(meteor_herd_scene_models_points_155, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_75, meteor_herd_scene_models_ninja_materials_75)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_155 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_155.inc"
+    meteor_herd_scene_models_object_155_fields_0(&meteor_herd_scene_models_155_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_76[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_76
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_76_polygon_indices[24] = {
+ASSET_meteor_herd_scene_models_mesh_sets_76_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_76[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_76.inc"
+    { meteor_herd_scene_models_mesh_sets_76_fields_0(meteor_herd_scene_models_mesh_sets_76_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_156[15] = {
+ASSET_meteor_herd_scene_models_points_156
+};
+
+NJS_MODEL meteor_herd_scene_models_156_model = {
+#include "assets/stg32D/meteor_herd_scene_models_156_model.inc"
+    meteor_herd_scene_models_156_model_fields_0(meteor_herd_scene_models_points_156, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_76, meteor_herd_scene_models_ninja_materials_76)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_156 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_156.inc"
+    meteor_herd_scene_models_object_156_fields_0(&meteor_herd_scene_models_156_model, NULL, NULL)
+};
+
+NJS_MATERIAL meteor_herd_scene_models_ninja_materials_77[1] = {
+ASSET_meteor_herd_scene_models_ninja_materials_77
+};
+
+Sint16 meteor_herd_scene_models_mesh_sets_77_polygon_indices[142] = {
+ASSET_meteor_herd_scene_models_mesh_sets_77_polygon_indices
+};
+
+NJS_MESHSET_GC24 meteor_herd_scene_models_mesh_sets_77[1] = {
+#include "assets/stg32D/meteor_herd_scene_models_mesh_sets_77.inc"
+    { meteor_herd_scene_models_mesh_sets_77_fields_0(meteor_herd_scene_models_mesh_sets_77_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_157[70] = {
+ASSET_meteor_herd_scene_models_points_157
+};
+
+NJS_MODEL meteor_herd_scene_models_model_157 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_157.inc"
+    meteor_herd_scene_models_model_157_fields_0(meteor_herd_scene_models_points_157, NULL, (NJS_MESHSET*)&meteor_herd_scene_models_mesh_sets_77, meteor_herd_scene_models_ninja_materials_77)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_157 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_157.inc"
+    meteor_herd_scene_models_object_157_fields_0(&meteor_herd_scene_models_model_157, NULL, NULL)
+};
+
+NJS_POINT3 meteor_herd_scene_models_points_158[414] = {
+ASSET_meteor_herd_scene_models_points_158
+};
+
+Uint32 meteor_herd_scene_models_unsigned_words_81[414] = {
+ASSET_meteor_herd_scene_models_unsigned_words_81
+};
+
+NJS_TEX meteor_herd_scene_models_texcoords_80[526] = {
+ASSET_meteor_herd_scene_models_texcoords_80
+};
+
+GJS_ARRAY meteor_herd_scene_models_vertex_components_81[4] = {
+#include "assets/stg32D/meteor_herd_scene_models_vertex_components_81.inc"
+    { meteor_herd_scene_models_vertex_components_81_fields_0(meteor_herd_scene_models_points_158) },
+    { meteor_herd_scene_models_vertex_components_81_fields_1(meteor_herd_scene_models_unsigned_words_81) },
+    { meteor_herd_scene_models_vertex_components_81_fields_2(meteor_herd_scene_models_texcoords_80) },
+    { meteor_herd_scene_models_vertex_components_81_fields_3(NULL) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_215[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_215
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_216[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_216
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_217[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_217
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_218[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_218
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_219[2] = {
+ASSET_meteor_herd_scene_models_ginja_materials_219
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_220[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_220
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_221[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_221
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_222[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_222
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_223[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_223
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_224[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_224
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_225[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_225
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_226[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_226
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_238[512] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_238
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_239[736] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_239
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_240[160] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_240
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_241[288] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_241
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_242[256] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_242
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_243[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_243
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_244[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_244
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_245[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_245
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_246[640] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_246
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_247[736] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_247
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_248[96] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_248
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_249[224] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_249
+};
+
+GJS_MESHSET meteor_herd_scene_models_opaque_mesh_sets_79[12] = {
+#include "assets/stg32D/meteor_herd_scene_models_opaque_mesh_sets_79.inc"
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_0(meteor_herd_scene_models_ginja_materials_215, meteor_herd_scene_models_byte_stream_238) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_1(meteor_herd_scene_models_ginja_materials_216, meteor_herd_scene_models_byte_stream_239) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_2(meteor_herd_scene_models_ginja_materials_217, meteor_herd_scene_models_byte_stream_240) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_3(meteor_herd_scene_models_ginja_materials_218, meteor_herd_scene_models_byte_stream_241) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_4(meteor_herd_scene_models_ginja_materials_219, meteor_herd_scene_models_byte_stream_242) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_5(meteor_herd_scene_models_ginja_materials_220, meteor_herd_scene_models_byte_stream_243) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_6(meteor_herd_scene_models_ginja_materials_221, meteor_herd_scene_models_byte_stream_244) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_7(meteor_herd_scene_models_ginja_materials_222, meteor_herd_scene_models_byte_stream_245) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_8(meteor_herd_scene_models_ginja_materials_223, meteor_herd_scene_models_byte_stream_246) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_9(meteor_herd_scene_models_ginja_materials_224, meteor_herd_scene_models_byte_stream_247) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_10(meteor_herd_scene_models_ginja_materials_225, meteor_herd_scene_models_byte_stream_248) },
+    { meteor_herd_scene_models_opaque_mesh_sets_79_fields_11(meteor_herd_scene_models_ginja_materials_226, meteor_herd_scene_models_byte_stream_249) },
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_227[10] = {
+ASSET_meteor_herd_scene_models_ginja_materials_227
+};
+
+GJS_MATERIAL meteor_herd_scene_models_ginja_materials_228[1] = {
+ASSET_meteor_herd_scene_models_ginja_materials_228
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_250[64] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_250
+};
+
+Uint8 meteor_herd_scene_models_byte_stream_251[224] __attribute__((aligned(32))) = {
+ASSET_meteor_herd_scene_models_byte_stream_251
+};
+
+GJS_MESHSET meteor_herd_scene_models_transparent_mesh_sets_03[2] = {
+#include "assets/stg32D/meteor_herd_scene_models_transparent_mesh_sets_03.inc"
+    { meteor_herd_scene_models_transparent_mesh_sets_03_fields_0(meteor_herd_scene_models_ginja_materials_227, meteor_herd_scene_models_byte_stream_250) },
+    { meteor_herd_scene_models_transparent_mesh_sets_03_fields_1(meteor_herd_scene_models_ginja_materials_228, meteor_herd_scene_models_byte_stream_251) },
+};
+
+GJS_MODEL meteor_herd_scene_models_model_158 = {
+#include "assets/stg32D/meteor_herd_scene_models_model_158.inc"
+    meteor_herd_scene_models_model_158_fields_0(meteor_herd_scene_models_vertex_components_81, NULL, meteor_herd_scene_models_opaque_mesh_sets_79, meteor_herd_scene_models_transparent_mesh_sets_03)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_158 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_158.inc"
+    meteor_herd_scene_models_object_158_fields_0(&meteor_herd_scene_models_model_158, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_159 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_159.inc"
+    meteor_herd_scene_models_object_159_fields_0(&meteor_herd_scene_models_model_02, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_160 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_160.inc"
+    meteor_herd_scene_models_object_160_fields_0(&meteor_herd_scene_models_model_03, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_161 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_161.inc"
+    meteor_herd_scene_models_object_161_fields_0(&meteor_herd_scene_models_model_04, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_162 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_162.inc"
+    meteor_herd_scene_models_object_162_fields_0(&meteor_herd_scene_models_model_04, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_163 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_163.inc"
+    meteor_herd_scene_models_object_163_fields_0(&meteor_herd_scene_models_model_04, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_164 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_164.inc"
+    meteor_herd_scene_models_object_164_fields_0(&meteor_herd_scene_models_model_09, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_165 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_165.inc"
+    meteor_herd_scene_models_object_165_fields_0(&meteor_herd_scene_models_model_09, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_166 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_166.inc"
+    meteor_herd_scene_models_object_166_fields_0(&meteor_herd_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_167 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_167.inc"
+    meteor_herd_scene_models_object_167_fields_0(&meteor_herd_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_168 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_168.inc"
+    meteor_herd_scene_models_object_168_fields_0(&meteor_herd_scene_models_model_12, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_169 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_169.inc"
+    meteor_herd_scene_models_object_169_fields_0(&meteor_herd_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_170 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_170.inc"
+    meteor_herd_scene_models_object_170_fields_0(&meteor_herd_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_171 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_171.inc"
+    meteor_herd_scene_models_object_171_fields_0(&meteor_herd_scene_models_model_13, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_172 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_172.inc"
+    meteor_herd_scene_models_object_172_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_173 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_173.inc"
+    meteor_herd_scene_models_object_173_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_174 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_174.inc"
+    meteor_herd_scene_models_object_174_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_175 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_175.inc"
+    meteor_herd_scene_models_object_175_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_176 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_176.inc"
+    meteor_herd_scene_models_object_176_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_177 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_177.inc"
+    meteor_herd_scene_models_object_177_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_178 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_178.inc"
+    meteor_herd_scene_models_object_178_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_179 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_179.inc"
+    meteor_herd_scene_models_object_179_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_180 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_180.inc"
+    meteor_herd_scene_models_object_180_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_181 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_181.inc"
+    meteor_herd_scene_models_object_181_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_182 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_182.inc"
+    meteor_herd_scene_models_object_182_fields_0(&meteor_herd_scene_models_model_18, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_183 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_183.inc"
+    meteor_herd_scene_models_object_183_fields_0(&meteor_herd_scene_models_model_21, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_184 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_184.inc"
+    meteor_herd_scene_models_object_184_fields_0(&meteor_herd_scene_models_model_25, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_185 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_185.inc"
+    meteor_herd_scene_models_object_185_fields_0(&meteor_herd_scene_models_model_26, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_186 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_186.inc"
+    meteor_herd_scene_models_object_186_fields_0(&meteor_herd_scene_models_model_26, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_187 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_187.inc"
+    meteor_herd_scene_models_object_187_fields_0(&meteor_herd_scene_models_model_27, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_188 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_188.inc"
+    meteor_herd_scene_models_object_188_fields_0(&meteor_herd_scene_models_model_30, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_189 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_189.inc"
+    meteor_herd_scene_models_object_189_fields_0(&meteor_herd_scene_models_model_30, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_190 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_190.inc"
+    meteor_herd_scene_models_object_190_fields_0(&meteor_herd_scene_models_model_30, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_191 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_191.inc"
+    meteor_herd_scene_models_object_191_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_192 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_192.inc"
+    meteor_herd_scene_models_object_192_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_193 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_193.inc"
+    meteor_herd_scene_models_object_193_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_194 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_194.inc"
+    meteor_herd_scene_models_object_194_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_195 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_195.inc"
+    meteor_herd_scene_models_object_195_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_196 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_196.inc"
+    meteor_herd_scene_models_object_196_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_197 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_197.inc"
+    meteor_herd_scene_models_object_197_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_198 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_198.inc"
+    meteor_herd_scene_models_object_198_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_199 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_199.inc"
+    meteor_herd_scene_models_object_199_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_200 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_200.inc"
+    meteor_herd_scene_models_object_200_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_201 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_201.inc"
+    meteor_herd_scene_models_object_201_fields_0(&meteor_herd_scene_models_model_35, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_202 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_202.inc"
+    meteor_herd_scene_models_object_202_fields_0(&meteor_herd_scene_models_model_41, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_203 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_203.inc"
+    meteor_herd_scene_models_object_203_fields_0(&meteor_herd_scene_models_model_42, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_204 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_204.inc"
+    meteor_herd_scene_models_object_204_fields_0(&meteor_herd_scene_models_model_42, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_205 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_205.inc"
+    meteor_herd_scene_models_object_205_fields_0(&meteor_herd_scene_models_model_42, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_206 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_206.inc"
+    meteor_herd_scene_models_object_206_fields_0(&meteor_herd_scene_models_model_63, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_207 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_207.inc"
+    meteor_herd_scene_models_object_207_fields_0(&meteor_herd_scene_models_model_63, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_208 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_208.inc"
+    meteor_herd_scene_models_object_208_fields_0(&meteor_herd_scene_models_model_64, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_209 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_209.inc"
+    meteor_herd_scene_models_object_209_fields_0(&meteor_herd_scene_models_model_65, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_210 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_210.inc"
+    meteor_herd_scene_models_object_210_fields_0(&meteor_herd_scene_models_model_66, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_211 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_211.inc"
+    meteor_herd_scene_models_object_211_fields_0(&meteor_herd_scene_models_model_66, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_212 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_212.inc"
+    meteor_herd_scene_models_object_212_fields_0(&meteor_herd_scene_models_model_66, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_213 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_213.inc"
+    meteor_herd_scene_models_object_213_fields_0(&meteor_herd_scene_models_model_66, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_214 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_214.inc"
+    meteor_herd_scene_models_object_214_fields_0(&meteor_herd_scene_models_model_66, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_215 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_215.inc"
+    meteor_herd_scene_models_object_215_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_216 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_216.inc"
+    meteor_herd_scene_models_object_216_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_217 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_217.inc"
+    meteor_herd_scene_models_object_217_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_218 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_218.inc"
+    meteor_herd_scene_models_object_218_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_219 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_219.inc"
+    meteor_herd_scene_models_object_219_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_220 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_220.inc"
+    meteor_herd_scene_models_object_220_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_221 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_221.inc"
+    meteor_herd_scene_models_object_221_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_222 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_222.inc"
+    meteor_herd_scene_models_object_222_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_223 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_223.inc"
+    meteor_herd_scene_models_object_223_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_224 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_224.inc"
+    meteor_herd_scene_models_object_224_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_225 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_225.inc"
+    meteor_herd_scene_models_object_225_fields_0(&meteor_herd_scene_models_model_67, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_226 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_226.inc"
+    meteor_herd_scene_models_object_226_fields_0(&meteor_herd_scene_models_model_68, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_227 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_227.inc"
+    meteor_herd_scene_models_object_227_fields_0(&meteor_herd_scene_models_model_68, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_228 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_228.inc"
+    meteor_herd_scene_models_object_228_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_229 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_229.inc"
+    meteor_herd_scene_models_object_229_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_230 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_230.inc"
+    meteor_herd_scene_models_object_230_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_231 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_231.inc"
+    meteor_herd_scene_models_object_231_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_232 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_232.inc"
+    meteor_herd_scene_models_object_232_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_233 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_233.inc"
+    meteor_herd_scene_models_object_233_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_234 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_234.inc"
+    meteor_herd_scene_models_object_234_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_235 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_235.inc"
+    meteor_herd_scene_models_object_235_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_236 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_236.inc"
+    meteor_herd_scene_models_object_236_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_237 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_237.inc"
+    meteor_herd_scene_models_object_237_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_238 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_238.inc"
+    meteor_herd_scene_models_object_238_fields_0(&meteor_herd_scene_models_model_69, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_239 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_239.inc"
+    meteor_herd_scene_models_object_239_fields_0(&meteor_herd_scene_models_model_70, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_240 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_240.inc"
+    meteor_herd_scene_models_object_240_fields_0(&meteor_herd_scene_models_model_70, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_241 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_241.inc"
+    meteor_herd_scene_models_object_241_fields_0(&meteor_herd_scene_models_model_72, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_242 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_242.inc"
+    meteor_herd_scene_models_object_242_fields_0(&meteor_herd_scene_models_model_75, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_243 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_243.inc"
+    meteor_herd_scene_models_object_243_fields_0(&meteor_herd_scene_models_model_75, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_244 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_244.inc"
+    meteor_herd_scene_models_object_244_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_245 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_245.inc"
+    meteor_herd_scene_models_object_245_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_246 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_246.inc"
+    meteor_herd_scene_models_object_246_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_247 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_247.inc"
+    meteor_herd_scene_models_object_247_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_248 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_248.inc"
+    meteor_herd_scene_models_object_248_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_249 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_249.inc"
+    meteor_herd_scene_models_object_249_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_250 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_250.inc"
+    meteor_herd_scene_models_object_250_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_251 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_251.inc"
+    meteor_herd_scene_models_object_251_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_252 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_252.inc"
+    meteor_herd_scene_models_object_252_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_253 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_253.inc"
+    meteor_herd_scene_models_object_253_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_254 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_254.inc"
+    meteor_herd_scene_models_object_254_fields_0(&meteor_herd_scene_models_model_76, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_255 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_255.inc"
+    meteor_herd_scene_models_object_255_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_256 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_256.inc"
+    meteor_herd_scene_models_object_256_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_257 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_257.inc"
+    meteor_herd_scene_models_object_257_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_258 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_258.inc"
+    meteor_herd_scene_models_object_258_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_259 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_259.inc"
+    meteor_herd_scene_models_object_259_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_260 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_260.inc"
+    meteor_herd_scene_models_object_260_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_261 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_261.inc"
+    meteor_herd_scene_models_object_261_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_262 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_262.inc"
+    meteor_herd_scene_models_object_262_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_263 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_263.inc"
+    meteor_herd_scene_models_object_263_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_264 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_264.inc"
+    meteor_herd_scene_models_object_264_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_265 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_265.inc"
+    meteor_herd_scene_models_object_265_fields_0(&meteor_herd_scene_models_model_77, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_266 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_266.inc"
+    meteor_herd_scene_models_object_266_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_267 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_267.inc"
+    meteor_herd_scene_models_object_267_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_268 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_268.inc"
+    meteor_herd_scene_models_object_268_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_269 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_269.inc"
+    meteor_herd_scene_models_object_269_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_270 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_270.inc"
+    meteor_herd_scene_models_object_270_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_271 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_271.inc"
+    meteor_herd_scene_models_object_271_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_272 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_272.inc"
+    meteor_herd_scene_models_object_272_fields_0(&meteor_herd_scene_models_model_79, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_273 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_273.inc"
+    meteor_herd_scene_models_object_273_fields_0(&meteor_herd_scene_models_model_87, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_274 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_274.inc"
+    meteor_herd_scene_models_object_274_fields_0(&meteor_herd_scene_models_model_87, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_275 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_275.inc"
+    meteor_herd_scene_models_object_275_fields_0(&meteor_herd_scene_models_model_87, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_276 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_276.inc"
+    meteor_herd_scene_models_object_276_fields_0(&meteor_herd_scene_models_model_89, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_277 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_277.inc"
+    meteor_herd_scene_models_object_277_fields_0(&meteor_herd_scene_models_model_89, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_278 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_278.inc"
+    meteor_herd_scene_models_object_278_fields_0(&meteor_herd_scene_models_model_89, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_279 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_279.inc"
+    meteor_herd_scene_models_object_279_fields_0(&meteor_herd_scene_models_model_89, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_280 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_280.inc"
+    meteor_herd_scene_models_object_280_fields_0(&meteor_herd_scene_models_model_89, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_281 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_281.inc"
+    meteor_herd_scene_models_object_281_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_282 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_282.inc"
+    meteor_herd_scene_models_object_282_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_283 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_283.inc"
+    meteor_herd_scene_models_object_283_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_284 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_284.inc"
+    meteor_herd_scene_models_object_284_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_285 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_285.inc"
+    meteor_herd_scene_models_object_285_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_286 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_286.inc"
+    meteor_herd_scene_models_object_286_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_287 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_287.inc"
+    meteor_herd_scene_models_object_287_fields_0(&meteor_herd_scene_models_model_90, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_288 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_288.inc"
+    meteor_herd_scene_models_object_288_fields_0(&meteor_herd_scene_models_model_91, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_289 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_289.inc"
+    meteor_herd_scene_models_object_289_fields_0(&meteor_herd_scene_models_model_94, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_290 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_290.inc"
+    meteor_herd_scene_models_object_290_fields_0(&meteor_herd_scene_models_model_94, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_291 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_291.inc"
+    meteor_herd_scene_models_object_291_fields_0(&meteor_herd_scene_models_model_94, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_292 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_292.inc"
+    meteor_herd_scene_models_object_292_fields_0(&meteor_herd_scene_models_model_96, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_293 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_293.inc"
+    meteor_herd_scene_models_object_293_fields_0(&meteor_herd_scene_models_model_96, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_294 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_294.inc"
+    meteor_herd_scene_models_object_294_fields_0(&meteor_herd_scene_models_model_98, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_295 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_295.inc"
+    meteor_herd_scene_models_object_295_fields_0(&meteor_herd_scene_models_model_98, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_296 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_296.inc"
+    meteor_herd_scene_models_object_296_fields_0(&meteor_herd_scene_models_model_98, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_297 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_297.inc"
+    meteor_herd_scene_models_object_297_fields_0(&meteor_herd_scene_models_model_99, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_298 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_298.inc"
+    meteor_herd_scene_models_object_298_fields_0(&meteor_herd_scene_models_model_99, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_299 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_299.inc"
+    meteor_herd_scene_models_object_299_fields_0(&meteor_herd_scene_models_model_99, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_300 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_300.inc"
+    meteor_herd_scene_models_object_300_fields_0(&meteor_herd_scene_models_model_103, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_301 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_301.inc"
+    meteor_herd_scene_models_object_301_fields_0(&meteor_herd_scene_models_model_103, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_302 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_302.inc"
+    meteor_herd_scene_models_object_302_fields_0(&meteor_herd_scene_models_model_103, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_303 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_303.inc"
+    meteor_herd_scene_models_object_303_fields_0(&meteor_herd_scene_models_model_105, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_304 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_304.inc"
+    meteor_herd_scene_models_object_304_fields_0(&meteor_herd_scene_models_model_105, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_305 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_305.inc"
+    meteor_herd_scene_models_object_305_fields_0(&meteor_herd_scene_models_model_105, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_306 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_306.inc"
+    meteor_herd_scene_models_object_306_fields_0(&meteor_herd_scene_models_model_110, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_307 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_307.inc"
+    meteor_herd_scene_models_object_307_fields_0(&meteor_herd_scene_models_model_121, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_308 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_308.inc"
+    meteor_herd_scene_models_object_308_fields_0(&meteor_herd_scene_models_model_121, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_309 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_309.inc"
+    meteor_herd_scene_models_object_309_fields_0(&meteor_herd_scene_models_model_121, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_310 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_310.inc"
+    meteor_herd_scene_models_object_310_fields_0(&meteor_herd_scene_models_model_124, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_311 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_311.inc"
+    meteor_herd_scene_models_object_311_fields_0(&meteor_herd_scene_models_model_124, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_312 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_312.inc"
+    meteor_herd_scene_models_object_312_fields_0(&meteor_herd_scene_models_model_124, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_313 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_313.inc"
+    meteor_herd_scene_models_object_313_fields_0(&meteor_herd_scene_models_model_133, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_314 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_314.inc"
+    meteor_herd_scene_models_object_314_fields_0(&meteor_herd_scene_models_model_133, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_315 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_315.inc"
+    meteor_herd_scene_models_object_315_fields_0(&meteor_herd_scene_models_model_134, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_316 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_316.inc"
+    meteor_herd_scene_models_object_316_fields_0(&meteor_herd_scene_models_model_134, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_317 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_317.inc"
+    meteor_herd_scene_models_object_317_fields_0(&meteor_herd_scene_models_model_134, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_318 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_318.inc"
+    meteor_herd_scene_models_object_318_fields_0(&meteor_herd_scene_models_model_134, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_319 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_319.inc"
+    meteor_herd_scene_models_object_319_fields_0(&meteor_herd_scene_models_model_134, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_320 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_320.inc"
+    meteor_herd_scene_models_object_320_fields_0(&meteor_herd_scene_models_model_135, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_321 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_321.inc"
+    meteor_herd_scene_models_object_321_fields_0(&meteor_herd_scene_models_model_135, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_322 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_322.inc"
+    meteor_herd_scene_models_object_322_fields_0(&meteor_herd_scene_models_model_136, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_323 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_323.inc"
+    meteor_herd_scene_models_object_323_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_324 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_324.inc"
+    meteor_herd_scene_models_object_324_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_325 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_325.inc"
+    meteor_herd_scene_models_object_325_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_326 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_326.inc"
+    meteor_herd_scene_models_object_326_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_327 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_327.inc"
+    meteor_herd_scene_models_object_327_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_328 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_328.inc"
+    meteor_herd_scene_models_object_328_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_329 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_329.inc"
+    meteor_herd_scene_models_object_329_fields_0(&meteor_herd_scene_models_model_138, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_330 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_330.inc"
+    meteor_herd_scene_models_object_330_fields_0(&meteor_herd_scene_models_model_139, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_331 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_331.inc"
+    meteor_herd_scene_models_object_331_fields_0(&meteor_herd_scene_models_model_139, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_332 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_332.inc"
+    meteor_herd_scene_models_object_332_fields_0(&meteor_herd_scene_models_model_139, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_333 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_333.inc"
+    meteor_herd_scene_models_object_333_fields_0(&meteor_herd_scene_models_model_141, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_334 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_334.inc"
+    meteor_herd_scene_models_object_334_fields_0(&meteor_herd_scene_models_model_141, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_335 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_335.inc"
+    meteor_herd_scene_models_object_335_fields_0(&meteor_herd_scene_models_model_141, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_336 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_336.inc"
+    meteor_herd_scene_models_object_336_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_337 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_337.inc"
+    meteor_herd_scene_models_object_337_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_338 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_338.inc"
+    meteor_herd_scene_models_object_338_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_339 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_339.inc"
+    meteor_herd_scene_models_object_339_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_340 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_340.inc"
+    meteor_herd_scene_models_object_340_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_341 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_341.inc"
+    meteor_herd_scene_models_object_341_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_342 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_342.inc"
+    meteor_herd_scene_models_object_342_fields_0(&meteor_herd_scene_models_model_145, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_343 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_343.inc"
+    meteor_herd_scene_models_object_343_fields_0(&meteor_herd_scene_models_model_157, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_344 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_344.inc"
+    meteor_herd_scene_models_object_344_fields_0(&meteor_herd_scene_models_model_157, NULL, NULL)
+};
+
+NJS_OBJECT meteor_herd_scene_models_object_345 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_345.inc"
+    meteor_herd_scene_models_object_345_fields_0(&meteor_herd_scene_models_model_157, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_346 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_346.inc"
+    meteor_herd_scene_models_object_346_fields_0(&meteor_herd_scene_models_model_158, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_347 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_347.inc"
+    meteor_herd_scene_models_object_347_fields_0(&meteor_herd_scene_models_model_158, NULL, NULL)
+};
+
+GJS_OBJECT meteor_herd_scene_models_object_348 = {
+#include "assets/stg32D/meteor_herd_scene_models_object_348.inc"
+    meteor_herd_scene_models_object_348_fields_0(&meteor_herd_scene_models_model_158, NULL, NULL)
+};

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_ginja_surface_models_sikake_03_64_texture_name!.data:0xa64b0",
+      "format": "asset:u8:13",
+      "name": "ASSET_mad_space_ginja_surface_models_sikake_03_64_texture_name"
+    },
+    {
+      "symbol": "mad_space_ginja_surface_models_sikake_06_64_texture_name!.data:0xa64c0",
+      "format": "asset:u8:13",
+      "name": "ASSET_mad_space_ginja_surface_models_sikake_06_64_texture_name"
+    },
+    {
+      "symbol": "mad_space_ginja_surface_models_sikake_11_64_texture_name!.data:0xa64d0",
+      "format": "asset:u8:13",
+      "name": "ASSET_mad_space_ginja_surface_models_sikake_11_64_texture_name"
+    },
+    {
+      "symbol": "mad_space_ginja_surface_models_sikake_17_64_texture_name!.data:0xa64e0",
+      "format": "asset:u8:13",
+      "name": "ASSET_mad_space_ginja_surface_models_sikake_17_64_texture_name"
+    },
+    {
+      "symbol": "mad_space_ginja_surface_models_sikake_21_128_texture_name!.data:0xa64f0",
+      "format": "asset:u8:14",
+      "name": "ASSET_mad_space_ginja_surface_models_sikake_21_128_texture_name"
+    }
+  ]
+}

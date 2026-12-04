@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cameraMenuLabelX!.data:0x907e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_907E8"
+    },
+    {
+      "symbol": "cameraMenuLabelY!.data:0x907ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_907EC"
+    },
+    {
+      "symbol": "cameraMenuLabelRowSpacing!.data:0x907f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_907F0"
+    },
+    {
+      "symbol": "advertise_menu_camera_and_lighting_lighting_values!.data:0x907a8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_advertise_menu_camera_and_lighting_lighting_values"
+    },
+    {
+      "symbol": "advertise_menu_camera_and_lighting_menu_camera_state56!.data:0x90770",
+      "format": "asset:Fields_R_A4_s32_R_f32_f32_f32_E_s32_s32_s32_R_f32_f32_f32_E_s32_E",
+      "name": "ASSET_advertise_menu_camera_and_lighting_menu_camera_state56"
+    },
+    {
+      "symbol": "advertise_menu_camera_and_lighting_menu_textures!.data:0x907f4",
+      "format": "asset:Fields_R_s32_s32_E:5",
+      "name": "ASSET_advertise_menu_camera_and_lighting_menu_textures"
+    },
+    {
+      "symbol": "advertise_menu_camera_and_lighting_tutorial_name!.data:0x908d4",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_menu_camera_and_lighting_tutorial_name"
+    },
+    {
+      "symbol": "advertise_menu_camera_and_lighting_tutorialexec_name!.data:0x908c4",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_menu_camera_and_lighting_tutorialexec_name"
+    },
+    {
+      "symbol": "advertise_menu_camera_and_lighting_positions_01!.data:0x9081c",
+      "format": "asset:NJS_POINT3:13",
+      "name": "ASSET_advertise_menu_camera_and_lighting_positions_01"
+    },
+    {
+      "symbol": "advertise_menu_camera_and_lighting_positions_02!.data:0x908b8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_advertise_menu_camera_and_lighting_positions_02"
+    }
+  ]
+}

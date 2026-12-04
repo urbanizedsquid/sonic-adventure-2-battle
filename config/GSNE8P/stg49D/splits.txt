@@ -1,0 +1,802 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg49D/assets/object_fog_state.c:
+	.bss        start:0x00000640 end:0x00000644 align:8
+
+
+
+
+
+
+stg49D/assets/hint_box_message_state.c:
+	.bss        start:0x00000D18 end:0x00000D1C align:8
+
+
+
+stg49D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000D38 end:0x00000D48 align:8
+
+
+
+STAGE/stg49_aquaticmine_2p/no_collision_skull.c:
+	.text       start:0x0000106C end:0x000010C8
+
+STAGE/stg49/cmdoor.c:
+	.text       start:0x000010C8 end:0x000011E8
+
+STAGE/stg49_aquaticmine_2p/sign.c:
+	.text       start:0x000011E8 end:0x00001228
+
+
+common/task_light_lifecycle_with_release/task_light_lifecycle.c:
+	.text       start:0x00008070 end:0x000081E4
+
+
+
+common/mizugomi.c:
+	.text       start:0x00000000 end:0x00000884
+	.rodata     start:0x00000000 end:0x00000028
+
+STAGE/stg49_aquaticmine_2p/fabsf.c:
+	.text       start:0x00000884 end:0x0000088C
+
+STAGE/stg49_pool_quest/o_pic.c:
+	.text       start:0x0000088C end:0x00000B94
+	.rodata     start:0x00000028 end:0x00000048
+
+
+stg49D/assets/mine_scenery_models.c:
+	.data start:0x00004680 end:0x00006188 align:32
+
+
+stg49D/assets/particle_emitter_models.c:
+	.data start:0x00006F80 end:0x0000825A align:32
+
+
+
+STAGE/stg49_pool_quest/o_drmcn.c:
+	.text       start:0x00001228 end:0x00001638
+	.rodata     start:0x00000050 end:0x00000088
+	.data start:0x000061A0 end:0x00006F78 align:32
+
+
+STAGE/stg49_aquaticmine_2p/stage_particle_emitter.c:
+	.text       start:0x00001638 end:0x0000222C
+	.rodata     start:0x00000088 end:0x000000C0
+
+STAGE/stg49_aquaticmine_2p/miinfo.c:
+	.text       start:0x0000222C end:0x00002570
+	.text       start:0x00002570 end:0x00002680
+	.rodata     start:0x000000C0 end:0x000000D0
+	.data       start:0x00008260 end:0x0000A188 align:32
+
+STAGE/stg49_pool_quest/o_mikiln.c:
+	.text       start:0x00002680 end:0x00002AF4
+	.rodata     start:0x000000D0 end:0x000000E0
+	.data       start:0x0000A188 end:0x0000A21C align:8
+
+stg49D/assets/rotating_fixture_assets.c:
+	.data       start:0x0000A220 end:0x00018ED0 align:32
+
+
+STAGE/stg49_pool_quest/o_milump.c:
+	.text       start:0x00002AF4 end:0x00002DE0
+	.rodata     start:0x000000E0 end:0x000000F0
+
+STAGE/stg49_aquaticmine_2p/mitruck.c:
+	.text       start:0x00002DE0 end:0x0000344C
+	.rodata     start:0x000000F0 end:0x00000130
+
+STAGE/stg49_pool_quest/o_mizukusa.c:
+	.text       start:0x0000344C end:0x000036BC
+	.rodata     start:0x00000130 end:0x00000150
+
+
+common/rotating_fixture.c:
+	.text       start:0x00003DF0 end:0x00004958
+	.rodata     start:0x00000160 end:0x0000018C
+
+STAGE/stg49_aquaticmine_2p/mimocl.c:
+	.text       start:0x00004958 end:0x00004CDC
+	.text       start:0x00004CDC end:0x00004D8C
+	.rodata     start:0x00000190 end:0x000001B8
+	.data start:0x00018EE0 end:0x0001A314 align:32
+
+
+STAGE/stg49_aquaticmine_2p/mobile_land_surface.c:
+	.text       start:0x00004D8C end:0x00004E7C
+	.text       start:0x00004E7C end:0x000051B4
+	.rodata     start:0x000001B8 end:0x000001C8
+
+
+
+STAGE/stg49_aquaticmine_2p/surface_controller_wait.c:
+	.text       start:0x000051B4 end:0x0000522C
+	.text       start:0x0000522C end:0x000052A0
+	.text       start:0x000052A0 end:0x00006784
+	.rodata     start:0x000001C8 end:0x000001F8
+
+
+
+
+STAGE/stg49_aquaticmine_2p/ukiasiba_display.c:
+	.text       start:0x00007380 end:0x0000742C
+	.text       start:0x0000742C end:0x00007604
+	.data       start:0x00027B40 end:0x00035278 align:8
+
+
+common/stage_entry.c:
+	.text       start:0x00007604 end:0x00007630
+
+stg49D/assets/stage_sound_effect_bank.c:
+	.rodata     start:0x00000230 end:0x00000268 align:8
+	.bss        start:0x00000000 end:0x00000008 align:8
+
+STAGE/stg49_pool_quest/aquatic_mine2_p_init.c:
+	.text       start:0x00007630 end:0x00007ED4
+	.text       start:0x00007ED4 end:0x00008070
+	.rodata     start:0x00000268 end:0x000002A0
+	.bss        start:0x00000008 end:0x00000224
+
+
+
+
+STAGE/aquatic_mine_2p/local_light_controller.c:
+	.text       start:0x000081E4 end:0x00009290
+	.rodata     start:0x000002A0 end:0x000002C8
+
+
+stg49D/assets/stage_texture_lists.c:
+	.data       start:0x00035278 end:0x00036CDE align:8
+
+stg49D/assets/stage_catalog_and_paths.c:
+	.data       start:0x00036CE0 end:0x00039F28 align:8
+
+STAGE/stg49_aquaticmine_2p/contact_capture_trail.c:
+	.text       start:0x00009610 end:0x0000DAC4
+	.rodata     start:0x000002C8 end:0x000003CC
+	.data       start:0x00039F28 end:0x00039F80
+	.bss        start:0x00000230 end:0x00000638
+
+STAGE/stg49_aquaticmine_2p/region_query.c:
+	.text       start:0x0000DAC4 end:0x0000DBF0
+	.rodata     start:0x000003D0 end:0x000003DC
+	.bss        start:0x00000638 end:0x0000063C align:8
+
+common/stage_particle_advance.c:
+	.text       start:0x0000DBF0 end:0x0000DCC0
+
+STAGE/stg49_pool_quest/big_splash.c:
+	.text       start:0x0000DCC0 end:0x0000E720
+	.rodata     start:0x000003E0 end:0x00000468
+	.bss        start:0x00000648 end:0x0000064C align:8
+	.data       start:0x00039F80 end:0x0003AD99 align:8
+
+STAGE/stg49_aquaticmine_2p/scaled_effect_model.c:
+	.text       start:0x0000E720 end:0x0000E7E8
+	.rodata     start:0x00000468 end:0x00000470
+
+STAGE/stg49_pool_quest/ef_crash3d.c:
+	.text       start:0x0000E7E8 end:0x00010724
+	.rodata     start:0x00000470 end:0x000004D4
+	.bss        start:0x00000650 end:0x00000658 align:8
+
+common/falling_particle.c:
+	.text       start:0x00010724 end:0x00010980
+	.rodata     start:0x000004D8 end:0x00000500
+
+common/flash_effect.c:
+	.text       start:0x00010980 end:0x00010FDC
+	.rodata     start:0x00000500 end:0x00000538
+
+common/item_icons.c:
+	.text       start:0x00010FDC end:0x00011A50
+	.rodata     start:0x00000538 end:0x00000580
+
+common/spark_particle.c:
+	.text       start:0x00011A50 end:0x00011D5C
+	.rodata     start:0x00000580 end:0x000005A8
+
+STAGE/stg49_aquaticmine_2p/stage_fog.c:
+	.text       start:0x00011D5C end:0x00012480
+	.rodata     start:0x000005A8 end:0x000005D0
+	.bss        start:0x00000658 end:0x00000670
+
+STAGE/stg49_aquaticmine_2p/ring_seed_effect.c:
+	.text       start:0x00012480 end:0x00012B28
+	.rodata     start:0x000005D0 end:0x000005EC
+	.bss        start:0x00000670 end:0x00000678 align:8
+
+STAGE/stg49_aquaticmine_2p/dust_particles.c:
+	.text       start:0x00012B28 end:0x000135F8
+	.text       start:0x000135F8 end:0x00013A60
+	.rodata     start:0x000005F0 end:0x00000668
+
+
+common/collision_volume.c:
+	.text       start:0x00013A60 end:0x00013E04
+	.rodata     start:0x00000668 end:0x00000670
+
+common/sine_particle.c:
+	.text       start:0x00013E04 end:0x0001446C
+	.rodata     start:0x00000670 end:0x000006A4
+
+common/drift_particle.c:
+	.text       start:0x0001446C end:0x00014C3C
+	.rodata     start:0x000006A8 end:0x000006E4
+
+common/snow_particle.c:
+	.text       start:0x00014C3C end:0x00015654
+	.rodata     start:0x000006E8 end:0x00000728
+
+STAGE/stg49/splash_effect.c:
+	.text       start:0x00015654 end:0x00016494
+	.rodata     start:0x00000728 end:0x00000788
+
+
+stg49D/assets/stage_particle_and_hud_data.c:
+	.data       start:0x0003ADA0 end:0x0003BCEC align:8
+
+stg49D/assets/water_splash_resources.c:
+	.data       start:0x0003BCF0 end:0x0003BE8C align:8
+
+STAGE/stg49_aquaticmine_2p/six_point_particle.c:
+	.text       start:0x00016494 end:0x00016C9C
+	.rodata     start:0x00000788 end:0x000007AC
+	.data       start:0x0003BE90 end:0x0003BEC8 align:8
+	.bss        start:0x00000678 end:0x00000684 align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00016C9C end:0x00016E58
+	.rodata     start:0x000007B0 end:0x000007D8
+
+common/expanding_effect.c:
+	.text       start:0x00016E58 end:0x00017154
+	.rodata     start:0x000007D8 end:0x000007F8
+
+OBJECT/wphole.c:
+	.text       start:0x00017154 end:0x00018194
+	.rodata     start:0x000007F8 end:0x00000848
+
+
+
+STAGE/stg49_pool_quest/launch_player.c:
+	.text       start:0x000184D4 end:0x00018E94
+	.rodata     start:0x00000848 end:0x00000888
+	.bss        start:0x00000688 end:0x0000068C align:8
+
+stg49D/mobile_land_repeat.c:
+	.text       start:0x00018E94 end:0x00019318
+	.rodata     start:0x00000888 end:0x000008A4
+
+STAGE/stg49_aquaticmine_2p/model_animation.c:
+	.text       start:0x00019318 end:0x00019418
+
+common/bubble_effects.c:
+	.text       start:0x00019418 end:0x0001B0AC
+	.rodata     start:0x000008A8 end:0x00000958
+	.data       start:0x0003ED28 end:0x0003EE64 align:8
+
+
+STAGE/stg49_aquaticmine_2p/bunchin.c:
+	.text       start:0x0001B1A8 end:0x0001C604
+	.rodata     start:0x00000958 end:0x0000099C
+	.bss        start:0x00000698 end:0x0000069C align:8
+	.data       start:0x0003EE80 end:0x00040218 align:32
+
+STAGE/stg49_aquaticmine_2p/chao_key.c:
+	.text       start:0x0001C604 end:0x0001D0C4
+	.rodata     start:0x000009A0 end:0x000009EC
+	.bss        start:0x000006A0 end:0x000006A4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001D0C4 end:0x0001D478
+	.rodata     start:0x000009F0 end:0x00000A10
+
+STAGE/stg49_pool_quest/o_chao_container.c:
+	.text       start:0x0001D478 end:0x0001DCFC
+	.text       start:0x0001DCFC end:0x0001DDE8
+	.rodata     start:0x00000A10 end:0x00000A58
+	.bss        start:0x000006A8 end:0x000006AC align:8
+
+STAGE/shared/containers/iron_container_with_cache_state.c:
+	.text       start:0x0001DDE8 end:0x0001EA00
+	.rodata     start:0x00000A58 end:0x00000AA0
+	.bss        start:0x000006B0 end:0x000006B4 align:8
+
+STAGE/shared/containers/wood_container_with_state.c:
+	.text       start:0x0001EA00 end:0x0001F844
+	.rodata     start:0x00000AA0 end:0x00000AF4
+	.bss        start:0x000006B8 end:0x000006BC align:8
+
+common/ring_placement.c:
+	.text       start:0x0001F844 end:0x00020194
+	.rodata     start:0x00000AF8 end:0x00000B0C
+
+STAGE/stg49_aquaticmine_2p/placement_target.c:
+	.text       start:0x00020194 end:0x00020BB8
+	.rodata     start:0x00000B10 end:0x00000B30
+	.bss        start:0x000006C0 end:0x00000D08 align:8
+
+
+
+stg49D/assets/tsuchi_yama_texture.c:
+	.data start:0x0003BEC8 end:0x0003BF5C align:8
+
+STAGE/stg49_pool_quest/assets/activation_drifting_style.c:
+	.data       start:0x0003BF60 end:0x0003DFF0 align:32
+
+
+
+stg49D/assets/mobile_land_geometry_and_materials.c:
+	.data start:0x0003DFF0 end:0x0003ED28 align:8
+
+
+
+
+stg49D/assets/eternal_engine_chao_key_models.c:
+	.data start:0x00040218 end:0x00040A18 align:8
+
+stg49D/assets/chao_key_runtime_controls.c:
+	.data       start:0x00040A18 end:0x00040A68 align:8
+
+stg49D/assets/chao_pipe_model.c:
+	.data start:0x00040A68 end:0x00041540 align:8
+
+stg49D/assets/chao_pipe_collision.c:
+	.data       start:0x00041540 end:0x00041584 align:8
+
+stg49D/assets/sikake_38_39_models.c:
+	.data start:0x000415A0 end:0x00041D30 align:32
+
+stg49D/assets/sikake_20_21_models.c:
+	.data start:0x00041D40 end:0x00042980 align:32
+
+stg49D/assets/iron_container_runtime_resources.c:
+	.data       start:0x00042980 end:0x00042A28 align:8
+
+stg49D/assets/wood_container_models.c:
+	.data start:0x00042A40 end:0x00043A18 align:32
+
+stg49D/assets/ring_target_models.c:
+	.data       start:0x00043A18 end:0x00044AC8 align:8
+
+
+STAGE/stg49_aquaticmine_2p/particle_emitter.c:
+	.text       start:0x00020BB8 end:0x0002158C
+	.rodata     start:0x00000B30 end:0x00000B60
+	.data       start:0x00044AC8 end:0x00044B44
+
+STAGE/stg49_pool_quest/emerald_paths.c:
+	.text       start:0x0002158C end:0x00024700
+	.rodata     start:0x00000B60 end:0x00000BC0
+	.bss        start:0x00000D08 end:0x00000D0C align:8
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x00024700 end:0x00024960
+	.rodata     start:0x00000BC0 end:0x00000BC8
+
+STAGE/stg49_pool_quest/goal_ring.c:
+	.text       start:0x00024960 end:0x00025C7C
+	.rodata     start:0x00000BC8 end:0x00000C20
+	.bss        start:0x00000D10 end:0x00000D14 align:8
+
+
+
+common/message_file_cache.c:
+	.text       start:0x00025C7C end:0x00025D44
+
+common/hint_box.c:
+	.text       start:0x00025D44 end:0x00026764
+	.rodata     start:0x00000C20 end:0x00000C4C
+
+STAGE/stg49_pool_quest/rotating_platform.c:
+	.text       start:0x00026764 end:0x000272D0
+	.rodata     start:0x00000C50 end:0x00000C78
+	.bss        start:0x00000D20 end:0x00000D24 align:8
+
+STAGE/shared/item_growth/ground_item_controller.c:
+	.text       start:0x000272D0 end:0x00028478
+	.rodata     start:0x00000C78 end:0x00000CB0
+	.bss        start:0x00000D28 end:0x00000D2C align:8
+
+
+
+
+
+
+
+stg49D/assets/ground_monitor_reward_models.c:
+	.data       start:0x0004DB80 end:0x0004F5D0 align:32
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x00028478 end:0x00028FF4
+	.text       start:0x00028FF4 end:0x00029120
+	.data       start:0x0004F5D0 end:0x0004F5F8
+	.rodata     start:0x00000CB0 end:0x00000CEC
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x00029120 end:0x00029DF0
+	.data       start:0x0004F5F8 end:0x0004FF50
+	.rodata     start:0x00000CF0 end:0x00000D34
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x00029DF0 end:0x0002A7A4
+	.rodata     start:0x00000D38 end:0x00000D84
+
+STAGE/stg49_pool_quest/kd_door_sum_shake_harmonics.c:
+	.text       start:0x0002A7A4 end:0x0002B1C0
+	.rodata     start:0x00000D88 end:0x00000DC0
+
+stg49D/conditional_item.c:
+	.text       start:0x0002B1C0 end:0x0002B3D8
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002B3D8 end:0x0002C34C
+	.rodata     start:0x00000DC0 end:0x00000DF0
+
+common/conditional_spring.c:
+	.text       start:0x0002C34C end:0x0002C680
+
+STAGE/stg49_pool_quest/kd_warp_hole.c:
+	.text       start:0x0002C680 end:0x0002D89C
+	.rodata     start:0x00000DF0 end:0x00000E18
+
+common/stage_interaction.c:
+	.text       start:0x0002D89C end:0x0002E300
+	.rodata     start:0x00000E18 end:0x00000E48
+
+STAGE/stg49_aquaticmine_2p/upgrade_item.c:
+	.text       start:0x0002E300 end:0x00030450
+	.rodata     start:0x00000E48 end:0x00000EB8
+	.bss        start:0x00000D30 end:0x00000D38 align:8
+
+STAGE/stg49_aquaticmine_2p/timed_score_trigger.c:
+	.text       start:0x00030450 end:0x00030750
+	.data       start:0x000543A0 end:0x00068ACF align:8
+
+STAGE/stg49_aquaticmine_2p/stage_dialog_bank.c:
+	.text       start:0x000307B0 end:0x00030928
+
+STAGE/stg49_pool_quest/omochao_fallback_dialogue.c:
+	.text       start:0x00030928 end:0x00034D34
+	.rodata     start:0x00000EB8 end:0x00000F9C
+	.data       start:0x00068AE0 end:0x0006D964 align:32
+
+STAGE/stg49_aquaticmine_2p/fragment_collapse.c:
+	.text       start:0x00034D34 end:0x00035800
+	.rodata     start:0x00000FA0 end:0x00000FE8
+	.bss        start:0x00000D48 end:0x00000D50 align:8
+	.data       start:0x0006D980 end:0x0006FE20 align:32
+
+
+OBJECT/o_ring.c:
+	.text       start:0x0003585C end:0x00038228
+	.rodata     start:0x00000FE8 end:0x00001088
+	.data       start:0x0006FE20 end:0x000716A0
+	.bss        start:0x00000D50 end:0x00000D60
+
+
+common/range_task_idle.c:
+	.text       start:0x00038228 end:0x00038250
+
+
+
+STAGE/stg49_pool_quest/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00038250 end:0x00039EB4
+	.rodata     start:0x00001088 end:0x00001120
+	.data       start:0x000716A0 end:0x0007536C align:32
+
+OBJECT/shared/switch_movable/switch_movable.c:
+	.text       start:0x00039EB4 end:0x0003BB64
+	.rodata     start:0x00001120 end:0x000011B0
+
+stg49D/assets/sikake_model_set.c:
+	.data       start:0x00075380 end:0x000781E8 align:32
+
+stg49D/assets/switch_launcher_runtime_records.c:
+	.data       start:0x000781E8 end:0x00078300 align:8
+
+
+STAGE/stg49_pool_quest/savepoint.c:
+	.text       start:0x0003BB64 end:0x0003CBF4
+	.rodata     start:0x000011B0 end:0x000011E4
+	.data       start:0x00078300 end:0x0007A65C align:8
+
+
+STAGE/stg49_aquaticmine_2p/proximity_reward_dispatch.c:
+	.text       start:0x0003E888 end:0x0003E9B4
+
+common/proximity_reward.c:
+	.text       start:0x0003E9B4 end:0x0003F198
+	.rodata     start:0x00001238 end:0x00001264
+
+STAGE/stg49_aquaticmine_2p/proximity_reward_grants.c:
+	.text       start:0x0003F198 end:0x0003F284
+
+STAGE/stg49_pool_quest/oscillating_spring_update.c:
+	.text       start:0x0003F284 end:0x000400D4
+	.rodata     start:0x00001268 end:0x000012C8
+
+STAGE/stg49_pool_quest/movable_object_initialize.c:
+	.text       start:0x000400D4 end:0x000408B4
+	.rodata     start:0x000012C8 end:0x00001300
+
+OBJECT/o_spring.c:
+	.text       start:0x000408B4 end:0x000419D8
+	.rodata     start:0x00001300 end:0x0000135C align:8
+	.bss        start:0x00000D78 end:0x00000D7C align:8
+
+STAGE/stg49_aquaticmine_2p/smoke_effect.c:
+	.text       start:0x000419D8 end:0x000436F8
+	.rodata     start:0x00001360 end:0x000013DC
+
+STAGE/stg49_aquaticmine_2p/pressure_switch.c:
+	.text       start:0x000436F8 end:0x00043744
+	.text       start:0x00043744 end:0x00044ED4
+	.rodata     start:0x000013E0 end:0x00001464
+	.data       start:0x00081D88 end:0x00082DDC align:8
+
+
+
+
+
+STAGE/stg49_pool_quest/spring_player_platform.c:
+	.text       start:0x00044ED4 end:0x0004641C
+	.rodata     start:0x00001468 end:0x000014C8
+	.data       start:0x00082DE0 end:0x00084ACC align:32
+
+common/player_reward_trigger.c:
+	.text       start:0x000464A4 end:0x000466D0
+	.rodata     start:0x000014C8 end:0x000014D0
+
+
+common/streak.c:
+	.text       start:0x00046834 end:0x00046DE8
+	.rodata     start:0x000014D8 end:0x00001500
+
+
+common/enemy_bomb.c:
+	.text       start:0x00046DE8 end:0x00048864
+	.rodata     start:0x00001500 end:0x00001594
+
+
+
+common/shrinking_sprite.c:
+	.text       start:0x00048864 end:0x00048DD4
+	.rodata     start:0x00001598 end:0x000015D8
+
+STAGE/stg49/enemy_bullet.c:
+	.text       start:0x00048DD4 end:0x00049B3C
+	.rodata     start:0x000015D8 end:0x00001620
+
+
+STAGE/stg49_aquaticmine_2p/fade_sprite.c:
+	.text       start:0x00049B3C end:0x0004A14C
+	.rodata     start:0x00001620 end:0x000016B4
+	.bss        start:0x00000D80 end:0x00002DA8 align:8
+
+common/enemy_light.c:
+	.text       start:0x0004A14C end:0x0004A2A8
+
+STAGE/stg49_pool_quest/timed_burst_with_spawn.c:
+	.text       start:0x0004A2A8 end:0x0004B6EC
+	.rodata     start:0x000016B8 end:0x00001774
+	.data       start:0x00086360 end:0x000882B0 align:8
+	.text       start:0x0004B6EC end:0x0004B818
+
+stg49D/assets/enemy_projectile_and_light_models.c:
+	.data       start:0x00084AD0 end:0x0008635B align:8
+
+
+
+
+STAGE/stg49_aquaticmine_2p/path_enemy.c:
+	.text       start:0x0004B818 end:0x0004D2A8
+	.rodata     start:0x00001778 end:0x00001810
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_00018194_text.c; complete allocated sections retained.
+common/stage_message_files_with_dense_tables.c:
+	.text        start:0x00018194 end:0x000184D4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_00018DF8_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_0001B0A8_text.c; complete allocated sections retained.
+STAGE/shared/point_in_oriented_box.c:
+	.text       start:0x0001B0AC end:0x0001B1A8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_000400B4_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_000435EC_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_0004641C_text.c; complete allocated sections retained.
+STAGE/stg49_pool_quest/o_wsmmls.c:
+	.text        start:0x0004641C end:0x000464A4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_0004D730_text.c; complete allocated sections retained.
+common/path_enemy_control.c:
+	.text       start:0x0004D2A8 end:0x0004D730
+	.data       start:0x00092CB8 end:0x00092E00 align:8
+
+STAGE/stg49_pool_quest/animated_enemy.c:
+	.text       start:0x0004D730 end:0x0004D76C
+	.text       start:0x0004D76C end:0x0004E54C
+	.rodata     start:0x00001810 end:0x00001858
+	.data       start:0x00092E00 end:0x00094D04 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_0004E54C_text.c; complete allocated sections retained.
+STAGE/stg04_fogjungle/kumi_enemy.c:
+	.text       start:0x0004E54C end:0x00050A94
+	.rodata     start:0x00001858 end:0x000018F4
+	.data       start:0x0009D0C8 end:0x0009D114 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_00050A94_text.c; complete allocated sections retained.
+STAGE/stg49_pool_quest/textured_ground_enemy.c:
+	.text       start:0x00050A94 end:0x00052B70
+	.rodata     start:0x000018F8 end:0x000019C8
+	.data       start:0x0009D118 end:0x000A414C align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg49D/auto_00_00052B70_text.c; complete allocated sections retained.
+common/ghost_enemy_with_pool_quest_models/ghost_enemy.c:
+	.text       start:0x00052B70 end:0x00055820
+	.rodata     start:0x000019C8 end:0x00001A7C
+	.data       start:0x000A4150 end:0x000AE598 align:8
+
+STAGE/stg49/lighting.c:
+	.text       start:0x00009290 end:0x00009610
+
+STAGE/shared/hint_monitor.c:
+	.text       start:0x0003CBF4 end:0x0003D258
+	.text       start:0x0003D258 end:0x0003E888
+	.rodata     start:0x000011E8 end:0x00001238
+
+stg49D/assets/suimen_scene_geometry.c:
+	.data       start:0x0001CDA0 end:0x0001D448 align:32
+
+stg49D/assets/ginja_scene_assets.c:
+	.data start:0x0001D460 end:0x00027B3C align:32
+
+
+
+stg49D/assets/mizugomi_and_mine_assets.c:
+	.data       start:0x00000000 end:0x0000093C align:32
+
+
+stg49D/assets/sikake_12_13_16_models.c:
+	.data       start:0x0007A660 end:0x0007ED3C align:32
+
+stg49D/assets/model_resources.c:
+	.data start:0x0007ED40 end:0x00081D86 align:32
+
+
+
+
+
+
+
+stg49D/assets/kumi_enemy_guard_model_motion_and_textures.c:
+	.data       start:0x00094D08 end:0x000968D0 align:8
+
+
+
+
+stg49D/assets/kumi_model_and_texture_controls.c:
+	.data       start:0x000968D0 end:0x0009D0C6 align:8
+
+
+
+
+
+
+
+
+stg49D/assets/sikake_fixture_and_solid_models.c:
+	.data       start:0x0004FF60 end:0x00051028 align:32
+
+stg49D/assets/stage_interaction_models.c:
+	.data       start:0x00051040 end:0x000543A0 align:32
+
+
+
+stg49D/assets/ninja_vertex_assets.c:
+	.data start:0x0001A318 end:0x0001CD8C align:8
+
+
+# Ninja model, motion, and resource definitions.
+stg49D/assets/path_enemy_texture_names_and_lists.c:
+	.data       start:0x000882B0 end:0x00092CB8 align:8
+
+
+stg49D/assets/sikake_pickup_models_and_textures.c:
+	.data       start:0x00044B48 end:0x0004DB7C align:8
+
+
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00035800 end:0x0003585C
+
+STAGE/stg49_aquaticmine_2p/reward_trigger_display_hook.c:
+	.text       start:0x000466D0 end:0x000466D4
+
+common/chunk_prop.c:
+	.text       start:0x000466D4 end:0x00046834
+	.rodata     start:0x000014D0 end:0x000014D4
+
+common/stage_message_table_bindings.c:
+	.text       start:0x00030750 end:0x000307B0
+
+
+STAGE/stg49/moving_model_initializers.c:
+	.text       start:0x000036BC end:0x00003824
+	.text       start:0x00003824 end:0x00003DF0
+	.rodata     start:0x00000150 end:0x00000160
+
+
+STAGE/stg49_aquaticmine_2p/mission_scenery.c:
+	.text       start:0x00000B94 end:0x00000EC0
+	.text       start:0x00000EC0 end:0x0000106C
+	.rodata     start:0x00000048 end:0x00000050
+	.data       start:0x00000940 end:0x0000467C align:32
+
+STAGE/stg49_aquaticmine_2p/elastic_platform.c:
+	.text       start:0x00006784 end:0x00006870
+	.text       start:0x00006870 end:0x00007380
+	.rodata     start:0x000001F8 end:0x00000230
+
+
+
+stg49D/assets/task_light_state.c:
+	.bss        start:0x00000228 end:0x0000022C align:8
+
+stg49D/assets/bubble_gc_height_state.c:
+	.bss        start:0x00000690 end:0x00000694 align:8
+
+
+
+stg49D/assets/savepoint_and_hint_state.c:
+	.bss        start:0x00000D60 end:0x00000D78 align:8
+
+stg49D/assets/enemy_and_path_runtime_state.c:
+	.bss        start:0x00002DA8 end:0x00002DEC align:8

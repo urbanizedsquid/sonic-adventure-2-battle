@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "gTRKExceptionStatus!.data:0x801d2cc4",
+      "format": "asset:Fields_R_R_u32_u32_u16_Z2_E_u8_u8_Z2_E",
+      "name": "ASSET_gTRKExceptionStatus"
+    },
+    {
+      "symbol": "gTRKStepStatus!.data:0x801d2cd4",
+      "format": "asset:Fields_R_s32_u8_Z3_u32_u32_u32_E",
+      "name": "ASSET_gTRKStepStatus"
+    }
+  ]
+}

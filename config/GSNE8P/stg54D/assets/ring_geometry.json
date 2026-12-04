@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "grind_race_phase_particle_halfwords!.data:0x1669bc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_lbl_54_data_1669BC"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ring_geometry_vertex_commands!.data:0x166a7c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_pyramid_cave_2p_ring_geometry_vertex_commands"
+    }
+  ]
+}

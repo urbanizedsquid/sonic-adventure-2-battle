@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_pressure_switch_model_collision_shapes!.data:0x691b4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_iron_gate_2p_pressure_switch_model_collision_shapes"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_1_14!.data:0x691a8",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_58_data_691A8"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_2_14!.data:0x691ac",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_58_data_691AC"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_3_14!.data:0x691b0",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_58_data_691B0"
+    },
+    {
+      "symbol": "iron_gate_2p_pressure_switch_model_model_01_polygon_commands!.data:0x681e4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_iron_gate_2p_pressure_switch_model_model_01_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_pressure_switch_model_vertex_commands_01!.data:0x682a4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_iron_gate_2p_pressure_switch_model_vertex_commands_01"
+    },
+    {
+      "symbol": "iron_gate_2p_pressure_switch_model_model_02_polygon_commands!.data:0x683a0",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_iron_gate_2p_pressure_switch_model_model_02_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_pressure_switch_model_vertex_commands_02!.data:0x68870",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_iron_gate_2p_pressure_switch_model_vertex_commands_02"
+    },
+    {
+      "symbol": "iron_gate_2p_pressure_switch_model_model_03_polygon_commands!.data:0x68d44",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_iron_gate_2p_pressure_switch_model_model_03_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_pressure_switch_model_vertex_commands_03!.data:0x68f04",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_iron_gate_2p_pressure_switch_model_vertex_commands_03"
+    }
+  ]
+}

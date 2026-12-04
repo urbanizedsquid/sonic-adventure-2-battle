@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cart_cart_character_settings_positions!.data:0x3b5c",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_cart_cart_character_settings_positions"
+    },
+    {
+      "symbol": "cart_player_race_places!.data:0x3b74",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_81_data_3B74"
+    },
+    {
+      "symbol": "cart_cart_character_settings_vectors_01!.data:0x3b7c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cart_cart_character_settings_vectors_01"
+    },
+    {
+      "symbol": "cart_cart_character_settings_vectors_02!.data:0x3b88",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cart_cart_character_settings_vectors_02"
+    }
+  ]
+}

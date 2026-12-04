@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "rumble_vibtask_text!.sdata2:0x803aee80",
+      "format": "asset:u8:8",
+      "name": "ASSET_rumble_vibtask_text"
+    },
+    {
+      "symbol": "rumbleMotorPorts!.rodata:0x80174340",
+      "format": "asset:s32:4",
+      "name": "ASSET_rumbleMotorPorts"
+    }
+  ]
+}

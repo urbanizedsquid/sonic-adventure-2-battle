@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_1!.data:0x10a1c8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_1"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_2!.data:0x10a218",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_2"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_3!.data:0x10a220",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_3"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_4!.data:0x10a228",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_4"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_5!.data:0x10a238",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_5"
+    }
+  ]
+}

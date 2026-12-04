@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_collision_shapes!.data:0x194ff4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kumi_enemy_collision_shapes"
+    },
+    {
+      "symbol": "metal_harbor_2p_f003_effect_vertex_commands!.data:0x194698",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_metal_harbor_2p_f003_effect_vertex_commands"
+    },
+    {
+      "symbol": "metalharbor_2p_kumi_enemy_variant_models_motions_and_textur_halfwords!.data:0x194d24",
+      "format": "asset:s16:342",
+      "name": "ASSET_lbl_57_data_194D24"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "al_race_al_race_texture_lists_01_model_polygons!.data:0x27208",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A631_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_01_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_01_model_vertices!.data:0x27710",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A100_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_01_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_02_model_polygons!.data:0x27dac",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A823_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_02_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_02_model_vertices!.data:0x28434",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A193_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_02_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_03_model_polygons!.data:0x290a0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A601_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_03_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_03_model_vertices!.data:0x2956c",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A126_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_03_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_04_model_polygons!.data:0x29da8",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A519_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_04_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_04_model_vertices!.data:0x2a1d0",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A114_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_04_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_05_model_polygons!.data:0x2a94c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A645_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_05_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_05_model_vertices!.data:0x2ae70",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A141_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_05_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_06_model_polygons!.data:0x2b79c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A277_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_06_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_06_model_vertices!.data:0x2b9e0",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A50_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_06_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_07_model_polygons!.data:0x2bd5c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A161_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_07_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_07_model_vertices!.data:0x2beb8",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A32_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_07_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_08_model_polygons!.data:0x2c114",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A37_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_08_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_08_model_vertices!.data:0x2c178",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A12_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_08_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_09_model_polygons!.data:0x2c294",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A227_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_09_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_09_model_vertices!.data:0x2c474",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A39_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_09_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_10_model_polygons!.data:0x2c740",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A219_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_10_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_10_model_vertices!.data:0x2c910",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A35_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_10_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_11_model_polygons!.data:0x2cb9c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A177_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_11_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_11_model_vertices!.data:0x2cd18",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A34_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_11_model_vertices"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_12_model_polygons!.data:0x2cf94",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A93_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_texture_lists_12_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_texture_lists_12_model_vertices!.data:0x2d068",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A19_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_texture_lists_12_model_vertices"
+    }
+  ]
+}

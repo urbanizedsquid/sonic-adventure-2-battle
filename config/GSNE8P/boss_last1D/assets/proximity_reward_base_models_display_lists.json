@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_proximity_reward_base_model_bindings_mesh_sets_display_list!.data:0xbe060",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_boss_last1_proximity_reward_base_model_bindings_mesh_sets_display_list"
+    },
+    {
+      "symbol": "boss_last1_proximity_reward_base_model_bindings_mesh_sets_display_list_01!.data:0xbe100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_boss_last1_proximity_reward_base_model_bindings_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "boss_last1_proximity_reward_base_models_materials_01!.data:0xbdff0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_boss_last1_proximity_reward_base_models_materials_01"
+    },
+    {
+      "symbol": "boss_last1_proximity_reward_base_models_materials_02!.data:0xbe040",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_boss_last1_proximity_reward_base_models_materials_02"
+    },
+    {
+      "symbol": "boss_last1_proximity_reward_base_models_positions!.data:0xbdd98",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_boss_last1_proximity_reward_base_models_positions"
+    },
+    {
+      "symbol": "biolizardProximityRewardPolygons!.data:0xbda90",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_86_data_BDA90"
+    },
+    {
+      "symbol": "boss_last1_proximity_reward_base_models_uvs!.data:0xbdee8",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_boss_last1_proximity_reward_base_models_uvs"
+    },
+    {
+      "symbol": "boss_last1_proximity_reward_base_models_vectors!.data:0xbde40",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_boss_last1_proximity_reward_base_models_vectors"
+    },
+    {
+      "symbol": "boss_last1_proximity_reward_base_models_vertices!.data:0xbdb08",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_boss_last1_proximity_reward_base_models_vertices"
+    }
+  ]
+}

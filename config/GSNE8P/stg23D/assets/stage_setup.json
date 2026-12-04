@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stage_setup_signed_words!.data:0xf32c8",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_stage_setup_signed_words"
+    },
+    {
+      "symbol": "hidden_base_stage_ninja_materials_1!.data:0xf2d44",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_stage_ninja_materials_1"
+    },
+    {
+      "symbol": "hidden_base_stage_ninja_materials_2!.data:0xf2e3c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_stage_ninja_materials_2"
+    },
+    {
+      "symbol": "hidden_base_stage_ninja_materials_3!.data:0xf2f34",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_stage_ninja_materials_3"
+    },
+    {
+      "symbol": "hidden_base_stage_ninja_materials_4!.data:0xf302c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_stage_ninja_materials_4"
+    },
+    {
+      "symbol": "hidden_base_stage_ninja_materials_5!.data:0xf3124",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_stage_ninja_materials_5"
+    },
+    {
+      "symbol": "hidden_base_stage_points_1!.data:0xf2c84",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_hidden_base_stage_points_1"
+    },
+    {
+      "symbol": "hidden_base_stage_points_2!.data:0xf2d7c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_hidden_base_stage_points_2"
+    },
+    {
+      "symbol": "hidden_base_stage_points_3!.data:0xf2e74",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_hidden_base_stage_points_3"
+    },
+    {
+      "symbol": "hidden_base_stage_points_4!.data:0xf2f6c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_hidden_base_stage_points_4"
+    },
+    {
+      "symbol": "hidden_base_stage_points_5!.data:0xf3064",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_hidden_base_stage_points_5"
+    },
+    {
+      "symbol": "hidden_base_stage_points_6!.data:0xf315c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_hidden_base_stage_points_6"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_29!.data:0xf2c60",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_29"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_30!.data:0xf2d58",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_30"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_31!.data:0xf2e50",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_31"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_32!.data:0xf2f48",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_32"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_33!.data:0xf3040",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_33"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_34!.data:0xf3138",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_34"
+    },
+    {
+      "symbol": "hidden_base_stage_vectors_1!.data:0xf2cb4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_hidden_base_stage_vectors_1"
+    },
+    {
+      "symbol": "hidden_base_stage_vectors_2!.data:0xf2dac",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_hidden_base_stage_vectors_2"
+    },
+    {
+      "symbol": "hidden_base_stage_vectors_3!.data:0xf2ea4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_hidden_base_stage_vectors_3"
+    },
+    {
+      "symbol": "hidden_base_stage_vectors_4!.data:0xf2f9c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_hidden_base_stage_vectors_4"
+    },
+    {
+      "symbol": "hidden_base_stage_vectors_5!.data:0xf3094",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_hidden_base_stage_vectors_5"
+    },
+    {
+      "symbol": "hidden_base_stage_vectors_6!.data:0xf318c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_hidden_base_stage_vectors_6"
+    }
+  ]
+}

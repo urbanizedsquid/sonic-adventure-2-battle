@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_chunk_model_and_motions_motion_node_1_position_keys!.data:0x130e5c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_chunk_model_and_motions_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_chunk_model_and_motions_motion_node_3_position_keys!.data:0x130e7c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_chunk_model_and_motions_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_chunk_model_and_motions_vertex_list!.data:0x130b60",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_dry_lagoon_chunk_model_and_motions_vertex_list"
+    }
+  ]
+}

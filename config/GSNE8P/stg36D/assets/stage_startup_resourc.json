@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_surface_projection_probe_radius!.data:0x4e830",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E830"
+    },
+    {
+      "symbol": "cannons_core_tails_surface_projection_opacity_falloff_scale!.data:0x4e834",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E834"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_forward_red_scale!.data:0x4e92c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E92C"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_forward_green_scale!.data:0x4e930",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E930"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_forward_blue_scale!.data:0x4e934",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E934"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_reverse_red_scale!.data:0x4e938",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E938"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_reverse_green_scale!.data:0x4e93c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E93C"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_reverse_blue_scale!.data:0x4e940",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E940"
+    },
+    {
+      "symbol": "cannons_core_tails_surface_projection_uv_coordinate_scale!.data:0x4e94c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_36_data_4E94C"
+    },
+    {
+      "symbol": "cannons_core_tails_stage_startup_float_value_10!.data:0x4e958",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_stage_startup_float_value_10"
+    },
+    {
+      "symbol": "cannons_core_tails_stage_startup_float_value_11!.data:0x4e960",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_stage_startup_float_value_11"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values!.data:0x4e818",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E818"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_2!.data:0x4e81c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E81C"
+    },
+    {
+      "symbol": "cannons_core_tails_update_stage_ambient_sound_base_pitch!.data:0x4e820",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E820"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_3!.data:0x4e824",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E824"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_4!.data:0x4e828",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E828"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_5!.data:0x4e82c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E82C"
+    },
+    {
+      "symbol": "cannons_core_tails_bg_exec_display_texture_index!.data:0x4e838",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E838"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_fade_in_frames!.data:0x4e920",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E920"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_fade_out_frames!.data:0x4e924",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E924"
+    },
+    {
+      "symbol": "cannons_core_tails_light_sweep_column_delay_frames!.data:0x4e928",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E928"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_7!.data:0x4e944",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E944"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_9!.data:0x4e950",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E950"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_10!.data:0x4e954",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E954"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_11!.data:0x4e95c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_4E95C"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_6!.data:0x4e83c",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_36_data_4E83C"
+    },
+    {
+      "symbol": "cannonscoretails_background_uv_program_word_values_8!.data:0x4e948",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_36_data_4E948"
+    }
+  ]
+}

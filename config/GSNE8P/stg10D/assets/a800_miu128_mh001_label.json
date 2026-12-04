@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_attachment_object_model_vertices!.data:0x8aea0",
+      "format": "asset:Fields_R_u32_u32_A11_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_lbl_10_data_8AEA0"
+    },
+    {
+      "symbol": "metal_harbor_attachment_object_model_polygons!.data:0x8ae28",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_10_data_8AE28"
+    }
+  ]
+}

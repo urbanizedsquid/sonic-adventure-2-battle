@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_mobile_land_models_signed_halfwords_1!.data:0x16594",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_basic_test_mobile_land_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_texcoords_1!.data:0x16cdc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_basic_test_mobile_land_models_texcoords_1"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_texcoords_2!.data:0x16d94",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_basic_test_mobile_land_models_texcoords_2"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_texcoords_3!.data:0x16da4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_basic_test_mobile_land_models_texcoords_3"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_texcoords_4!.data:0x16dcc",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_basic_test_mobile_land_models_texcoords_4"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_points_1!.data:0x16e3c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_basic_test_mobile_land_models_points_1"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_normals_1!.data:0x16f74",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_basic_test_mobile_land_models_normals_1"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_ninja_materials_2!.data:0x1710c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_basic_test_mobile_land_models_ninja_materials_2"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_indices_5!.data:0x17120",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_basic_test_mobile_land_models_indices_5"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_texcoords_5!.data:0x17140",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_basic_test_mobile_land_models_texcoords_5"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_points_2!.data:0x17188",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_basic_test_mobile_land_models_points_2"
+    },
+    {
+      "symbol": "basic_test_mobile_land_models_normals_2!.data:0x171e8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_basic_test_mobile_land_models_normals_2"
+    }
+  ]
+}

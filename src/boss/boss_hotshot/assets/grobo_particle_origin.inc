@@ -1,0 +1,3 @@
+const NJS_POINT3 hot_shot_grobo_particle_placement_points = {
+ASSET_hot_shot_grobo_particle_placement_points
+};

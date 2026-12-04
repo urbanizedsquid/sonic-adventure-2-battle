@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0xe1054",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0xe1058",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0xe0954",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0xe0958",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "pyramid_cave_kd_door_fragment_velocity!.data:0xe1004",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_E1004"
+    },
+    {
+      "symbol": "pyramid_cave_emit_solid_motion_fragments_float_one_1!.data:0xe0ffc",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "pyramid_cave_emit_solid_motion_fragments_float_one_2!.data:0xe1000",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "pyramid_cave_paired_transfer_field_data_collision_shapes_1!.data:0xe0e1c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_pyramid_cave_paired_transfer_field_data_collision_shapes_1"
+    },
+    {
+      "symbol": "pyramid_cave_paired_transfer_field_data_collision_shapes_2!.data:0xe0f0c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_pyramid_cave_paired_transfer_field_data_collision_shapes_2"
+    },
+    {
+      "symbol": "pyramid_cave_transfer_field_full_radius!.data:0xe105c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_E105C"
+    },
+    {
+      "symbol": "pyramid_cave_paired_transfer_field_data_harmonics_1!.data:0xe0dd4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_pyramid_cave_paired_transfer_field_data_harmonics_1"
+    },
+    {
+      "symbol": "pyramid_cave_paired_transfer_field_data_harmonics_2!.data:0xe0dec",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_pyramid_cave_paired_transfer_field_data_harmonics_2"
+    },
+    {
+      "symbol": "pyramid_cave_paired_transfer_field_data_harmonics_3!.data:0xe0e04",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_pyramid_cave_paired_transfer_field_data_harmonics_3"
+    },
+    {
+      "symbol": "pyramid_cave_paired_transfer_field_data_chunk_model_polygon_list!.data:0xe09a0",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_pyramid_cave_paired_transfer_field_data_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_paired_transfer_field_data_vertex_list!.data:0xe0b60",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pyramid_cave_paired_transfer_field_data_vertex_list"
+    }
+  ]
+}

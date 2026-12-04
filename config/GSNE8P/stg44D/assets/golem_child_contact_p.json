@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "bounded_golem_child_unsigned_word!.data:0x103850",
+      "format": "asset:u32",
+      "name": "ASSET_bounded_golem_child_unsigned_word"
+    },
+    {
+      "symbol": "AkahigeChildSpawnAngles!.data:0x10389c",
+      "format": "asset:Angle:6",
+      "name": "ASSET_MadSpaceGolemChildContactPositionsAngles"
+    },
+    {
+      "symbol": "AkahigeChildSpawnPositions!.data:0x103854",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_MadSpaceGolemChildContactPositionsVectors"
+    }
+  ]
+}

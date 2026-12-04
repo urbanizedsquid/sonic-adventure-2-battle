@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_display_list_01_38!.data:0x65780",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_scene_display_list_01_38"
+    },
+    {
+      "symbol": "mad_space_scene_display_list_50!.data:0x65760",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_scene_display_list_50"
+    },
+    {
+      "symbol": "mad_space_scene_mesh_materials_01_38!.data:0x65740",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_scene_mesh_materials_01_38"
+    },
+    {
+      "symbol": "mad_space_scene_mesh_materials_50!.data:0x656f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_scene_mesh_materials_50"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_26!.data:0x659d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_mad_space_scene_polygons_26"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_27!.data:0x65aa0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_mad_space_scene_polygons_27"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_26!.data:0x65a08",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_mad_space_scene_vertices_26"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_27!.data:0x65ad4",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_mad_space_scene_vertices_27"
+    },
+    {
+      "symbol": "mad_space_scene_normals_01_01!.data:0x65600",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mad_space_scene_normals_01_01"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_25!.data:0x65844",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_mad_space_scene_polygons_25"
+    },
+    {
+      "symbol": "mad_space_scene_positions_73!.data:0x655a0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_scene_positions_73"
+    },
+    {
+      "symbol": "mad_space_scene_uvs_02_45!.data:0x65660",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mad_space_scene_uvs_02_45"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_25!.data:0x658dc",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_mad_space_scene_vertices_25"
+    }
+  ]
+}

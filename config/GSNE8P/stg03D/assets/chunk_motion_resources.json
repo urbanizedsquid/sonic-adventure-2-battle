@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_vine_swing_length_speed_scale!.data:0xc7554",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C7554"
+    },
+    {
+      "symbol": "green_forest_vine_sway_restoring_scale!.data:0xc753c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C753C"
+    },
+    {
+      "symbol": "green_forest_vine_sway_damping_radius_squared!.data:0xc7544",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C7544"
+    },
+    {
+      "symbol": "green_forest_vine_sway_velocity_limit!.data:0xc754c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C754C"
+    },
+    {
+      "symbol": "green_forest_vine_large_sway_damping_scale!.data:0xc7540",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C7540"
+    },
+    {
+      "symbol": "green_forest_vine_sway_limit!.data:0xc7548",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C7548"
+    },
+    {
+      "symbol": "green_forest_bangie_tuta_update_swing_float_two!.data:0xc7550",
+      "format": "asset:f32",
+      "name": "ASSET_green_forest_bangie_tuta_update_swing_float_two"
+    },
+    {
+      "symbol": "green_forest_chunk_motion_resources_signed_words!.data:0xc7558",
+      "format": "asset:s32",
+      "name": "ASSET_green_forest_chunk_motion_resources_signed_words"
+    },
+    {
+      "symbol": "green_forest_karami_capture_speed_scale!.data:0xc75a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C75A0"
+    },
+    {
+      "symbol": "green_forest_karami_maximum_capture_speed!.data:0xc7598",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C7598"
+    },
+    {
+      "symbol": "green_forest_karami_update_swing_float_four!.data:0xc759c",
+      "format": "asset:f32",
+      "name": "ASSET_green_forest_karami_update_swing_float_four"
+    },
+    {
+      "symbol": "green_forest_chunk_motion_resources_points_1!.data:0xc755c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_green_forest_chunk_motion_resources_points_1"
+    },
+    {
+      "symbol": "green_forest_chunk_motion_resources_points_2!.data:0xc7574",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_green_forest_chunk_motion_resources_points_2"
+    },
+    {
+      "symbol": "green_forest_chunk_motion_resources_points_3!.data:0xc7580",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_green_forest_chunk_motion_resources_points_3"
+    }
+  ]
+}

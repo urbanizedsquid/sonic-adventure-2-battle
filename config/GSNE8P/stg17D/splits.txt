@@ -1,0 +1,842 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+
+
+STAGE/stg17_mission/assets/mission_street_2p_render_objects.c:
+	.data       start:0x00046A20 end:0x000489D7 align:32
+
+stg17D/assets/spinning_particle_and_activation_trail.c:
+	.data       start:0x00084C48 end:0x00084D75 align:8
+
+STAGE/stg17_mission/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x00084D80 end:0x000866B0 align:32
+
+
+stg17D/assets/chao_pipe_runtime_data.c:
+	.data       start:0x00089AC0 end:0x00089B04 align:8
+
+STAGE/stg17_mission/assets/sikake_38_39_models.c:
+	.data       start:0x00089B20 end:0x0008A2B0 align:32
+
+STAGE/stg17_mission/assets/iron_container_collision_shapes.c:
+	.data       start:0x0008A2C0 end:0x0008AFA8 align:32
+
+
+
+
+STAGE/stg17_mission/stage_render_resources.c:
+	.text       start:0x000252C0 end:0x00025CC4
+	.rodata     start:0x00000B80 end:0x00000BA0
+	.bss        start:0x000006E0 end:0x000006E4 align:8
+
+stg17D/assets/ginja_scene_assets.c:
+	.data start:0x000489E0 end:0x0005F0E7 align:32
+
+
+
+
+
+STAGE/stg17_mission/assets/rh011_model.c:
+	.data       start:0x00060F80 end:0x0006127C align:32
+
+STAGE/stg17_mission/assets/rh007_model.c:
+	.data       start:0x00061300 end:0x00061608 align:32
+
+
+
+
+stg17D/assets/city_scenery.c:
+	.data       start:0x00000040 end:0x00046A1C align:32
+
+STAGE/stg17_mission_street/legacy_debris.c:
+	.text       start:0x00000000 end:0x00000CA4
+	.rodata     start:0x00000000 end:0x00000044
+	.data       start:0x00000000 end:0x0000002C align:8
+	.bss        start:0x00000000 end:0x00000008 align:8
+
+common/object_sand.c:
+	.text       start:0x00000CA4 end:0x000014B4
+	.rodata     start:0x00000048 end:0x000000A8
+
+STAGE/stg17_mission/o_carkaz.c:
+	.text       start:0x000014B4 end:0x00005F08
+	.rodata     start:0x000000A8 end:0x00000194
+	.bss        start:0x00000008 end:0x00000010 align:8
+	.data       start:0x0005F0E8 end:0x0005F680 align:8
+
+STAGE/stg17_mission/o_hammer.c:
+	.text       start:0x00006088 end:0x00006B00
+	.rodata     start:0x00000198 end:0x000001E8
+	.data       start:0x000600A0 end:0x00060ED4 align:32
+	.bss        start:0x00000010 end:0x00000014 align:8
+
+
+
+
+STAGE/stg17_mission/o_hammer3.c:
+	.text       start:0x00006B00 end:0x00008BEC
+	.rodata     start:0x000001E8 end:0x00000298
+	.data       start:0x00060ED8 end:0x00060F68 align:8
+	.bss        start:0x00000018 end:0x0000001C align:8
+
+
+STAGE/stg17_mission/camera_flare_trail.c:
+	.text       start:0x00008BEC end:0x0000934C
+	.rodata     start:0x00000298 end:0x000002B8
+	.data       start:0x00061280 end:0x000612EC align:8
+
+STAGE/stg17_mission/rlight_lifecycle.c:
+	.text       start:0x0000934C end:0x00009478
+	.text       start:0x00009478 end:0x000095EC
+	.rodata     start:0x000002B8 end:0x000002D8
+	.text       start:0x000095EC end:0x00009638
+
+
+
+STAGE/stg17_mission_street/scenery_catalog.c:
+	.text       start:0x00009638 end:0x00009704
+	.text       start:0x00009704 end:0x0000B970
+	.text       start:0x0000B970 end:0x0000BAA4
+	.rodata     start:0x000002D8 end:0x00000330
+
+
+STAGE/stg17_mission/ambient_placement_sound.c:
+	.text       start:0x0000BAA4 end:0x0000C008
+	.rodata     start:0x00000330 end:0x00000348
+	.bss        start:0x00000020 end:0x0000002C
+
+STAGE/stg17_mission_street/platform_registry.c:
+	.text       start:0x0000C008 end:0x0000F2A8
+	.rodata     start:0x00000348 end:0x000003C8
+	.data       start:0x00078B60 end:0x0007CAF4 align:32
+	.bss        start:0x00000030 end:0x00000038 align:8
+
+STAGE/stg17_mission/player_motion_shutdown.c:
+	.text       start:0x0000F5A4 end:0x0000F77C
+	.data       start:0x0007E768 end:0x0007F554 align:8
+
+common/stage_entry.c:
+	.text       start:0x0000F77C end:0x0000F7A8
+
+STAGE/stg17_mission/stage_lifecycle.c:
+	.text       start:0x0000F7A8 end:0x0000FDD0
+	.rodata     start:0x000003C8 end:0x00000468
+	.bss        start:0x00000038 end:0x00000254 align:8
+	.data       start:0x0007F558 end:0x00081BFC align:8
+
+
+STAGE/stg17/stage_light_file_default_suffix.c:
+	.text       start:0x0000FDD0 end:0x00010030
+	.data       start:0x00083788 end:0x00083790
+
+STAGE/stg17_mission/contact_capture_trail.c:
+	.text        start:0x00010030 end:0x0001455C
+	.rodata      start:0x00000468 end:0x0000055C
+
+
+stg17D/assets/object_fog_state.c:
+	.bss        start:0x00000668 end:0x0000066C align:8
+
+
+
+
+stg17D/assets/wood_container_registry.c:
+	.bss        start:0x00000258 end:0x00000660 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg17D/assets/hint_box_message_state.c:
+	.bss        start:0x00000D40 end:0x00000D44 align:8
+
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000D60 end:0x00000D70 align:8
+
+
+
+
+
+
+
+stg17D/assets/savepoint_hint_and_pickup_state.c:
+	.bss        start:0x00000D88 end:0x00000DA0 align:8
+
+
+
+
+
+
+
+STAGE/stg17_mission/region_query.c:
+	.text       start:0x0001455C end:0x00014688
+	.rodata     start:0x00000560 end:0x0000056C
+	.bss        start:0x00000660 end:0x00000664 align:8
+
+STAGE/stg17_mission_street/mission_street_init_draw_hooks.c:
+	.text       start:0x00014688 end:0x00014690
+
+STAGE/stg17_mission/scaled_effect_model.c:
+	.text       start:0x00014690 end:0x00014758
+	.rodata     start:0x00000570 end:0x00000578
+
+STAGE/stg17_mission/ef_crash3d.c:
+	.text       start:0x00014758 end:0x0001705C
+	.rodata     start:0x00000578 end:0x000005E4
+	.bss        start:0x00000670 end:0x00000678 align:8
+
+STAGE/stg17_mission/earth_shake.c:
+	.text       start:0x0001705C end:0x00017624
+	.rodata     start:0x000005E8 end:0x00000610
+	.data       start:0x00083C70 end:0x00083CA7 align:8
+	.bss        start:0x00000678 end:0x0000067C align:8
+
+STAGE/stg17_mission/falling_particle.c:
+	.text       start:0x00017624 end:0x00017880
+	.rodata     start:0x00000610 end:0x00000638
+	.data       start:0x00083CA8 end:0x00083DB0 align:8
+
+STAGE/stg17_mission_street/flash_manager.c:
+	.text       start:0x00017880 end:0x00017FB4
+	.rodata     start:0x00000638 end:0x00000670
+	.data       start:0x00083DB0 end:0x00083EC4 align:8
+
+common/item_icons.c:
+	.text       start:0x00017FB4 end:0x00018A28
+	.rodata     start:0x00000670 end:0x000006B8
+
+common/spark_particle.c:
+	.text       start:0x00018A28 end:0x00018D34
+	.rodata     start:0x000006B8 end:0x000006E0
+
+STAGE/shared/fog_manager/stage_fog.c:
+	.text       start:0x00018D34 end:0x0001945C
+	.rodata     start:0x000006E0 end:0x00000708
+	.bss        start:0x00000680 end:0x00000698 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x0001945C end:0x00019CEC
+	.rodata     start:0x00000708 end:0x0000074C
+
+STAGE/stg17_mission/ring_seed_effect.c:
+	.text       start:0x00019CEC end:0x0001A394
+	.rodata     start:0x00000750 end:0x0000076C
+	.data       start:0x00084460 end:0x00084480
+	.bss        start:0x00000698 end:0x000006A0
+
+
+
+STAGE/stg17_mission/smoke_particle.c:
+	.text       start:0x0001A394 end:0x0001B2B8
+	.rodata     start:0x00000770 end:0x000007D8
+	.data       start:0x00084480 end:0x00084590
+
+STAGE/stg17_mission/collision_volume.c:
+	.text       start:0x0001B2B8 end:0x0001B65C
+	.rodata     start:0x000007D8 end:0x000007E0
+	.data       start:0x00084590 end:0x00084680 align:8
+
+common/sine_particle.c:
+	.text       start:0x0001B65C end:0x0001BCC4
+	.rodata     start:0x000007E0 end:0x00000814
+
+common/drift_particle.c:
+	.text       start:0x0001BCC4 end:0x0001C494
+	.rodata     start:0x00000818 end:0x00000854
+
+STAGE/stg17_mission/stop_lsd_and_lockon.c:
+	.text       start:0x0001C494 end:0x0001C714
+
+STAGE/stg17_mission/snow_particle.c:
+	.text       start:0x0001C714 end:0x0001D12C
+	.rodata     start:0x00000858 end:0x00000898
+	.data       start:0x00084980 end:0x00084AD4 align:8
+
+STAGE/stg17_mission/randomized_particle.c:
+	.text       start:0x0001D12C end:0x0001D550
+	.rodata     start:0x00000898 end:0x000008C4
+	.data       start:0x00084AD8 end:0x00084C10 align:8
+
+STAGE/stg17_mission/six_point_particle.c:
+	.text       start:0x0001D550 end:0x0001DD58
+	.rodata     start:0x000008C8 end:0x000008EC
+	.data       start:0x00084C10 end:0x00084C48 align:8
+	.bss        start:0x000006A0 end:0x000006AC align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001DD58 end:0x0001DF14
+	.rodata     start:0x000008F0 end:0x00000918
+
+OBJECT/wphole.c:
+	.text       start:0x0001DF14 end:0x0001EF54
+	.rodata     start:0x00000918 end:0x00000968
+
+common/stage_message_files_with_dense_tables.c:
+	.text       start:0x0001EF54 end:0x0001F294
+
+
+
+STAGE/stg17_mission/launch_platform.c:
+	.text       start:0x0001F294 end:0x0001FC54
+	.text       start:0x0001FC54 end:0x000200D8
+	.rodata     start:0x00000968 end:0x000009C4
+	.bss        start:0x000006B0 end:0x000006B4 align:8
+	.text       start:0x000200D8 end:0x000202D4
+
+
+
+STAGE/shared/bunchin.c:
+	.text       start:0x000202D4 end:0x00021730
+	.rodata     start:0x000009C8 end:0x00000A0C
+	.bss        start:0x000006B8 end:0x000006BC align:8
+
+STAGE/stg17_mission/chao_key.c:
+	.text       start:0x00021730 end:0x000221F0
+	.rodata     start:0x00000A10 end:0x00000A5C
+	.bss        start:0x000006C0 end:0x000006C4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x000221F0 end:0x000225A4
+	.rodata     start:0x00000A60 end:0x00000A80
+
+STAGE/stg17_mission/o_container_chao.c:
+	.text       start:0x000225A4 end:0x00022F14
+	.rodata     start:0x00000A80 end:0x00000AC8
+	.bss        start:0x000006C8 end:0x000006CC align:8
+
+STAGE/shared/iron_container.c:
+	.text       start:0x00022F14 end:0x00023B2C
+	.rodata     start:0x00000AC8 end:0x00000B10
+	.bss        start:0x000006D0 end:0x000006D4 align:8
+
+OBJECT/shared/wood_container/wood_container.c:
+	.text       start:0x00023B2C end:0x00024970
+	.rodata     start:0x00000B10 end:0x00000B64
+	.bss        start:0x000006D8 end:0x000006DC align:8
+
+common/ring_placement.c:
+	.text       start:0x00024970 end:0x000252C0
+	.rodata     start:0x00000B68 end:0x00000B7C
+
+
+STAGE/stg17_mission/placement_target_registry.c:
+	.text       start:0x00025CC4 end:0x000268A0
+	.rodata     start:0x00000BA0 end:0x00000BC0
+	.bss        start:0x000006E8 end:0x00000D30 align:8
+
+
+
+STAGE/stg17_mission/particle_emitter.c:
+	.text       start:0x000268A0 end:0x00027274
+	.rodata     start:0x00000BC0 end:0x00000BF0
+	.data       start:0x0008D048 end:0x0008D0C4
+
+STAGE/shared/emerald_with_pickup/emerald.c:
+	.text       start:0x00027274 end:0x0002A084
+	.rodata     start:0x00000BF0 end:0x00000C48
+	.bss        start:0x00000D30 end:0x00000D34 align:8
+
+
+STAGE/stg17_mission/goal_ring.c:
+	.text       start:0x0002A084 end:0x0002B3A0
+	.rodata     start:0x00000C48 end:0x00000CA0
+	.bss        start:0x00000D38 end:0x00000D3C
+	.data       start:0x000936C8 end:0x000937A8
+
+
+
+common/message_file_cache.c:
+	.text       start:0x0002B3A0 end:0x0002B468
+
+common/hint_box.c:
+	.text       start:0x0002B468 end:0x0002BE88
+	.rodata     start:0x00000CA0 end:0x00000CCC
+
+STAGE/stg17_mission/rotating_platform.c:
+	.text        start:0x0002BE88 end:0x0002C9F4
+	.rodata      start:0x00000CD0 end:0x00000CF8
+	.data        start:0x00094688 end:0x000960D4 align:8
+	.bss         start:0x00000D48 end:0x00000D4C align:8
+
+STAGE/stg17_mission/ground_item_controller.c:
+	.text       start:0x0002C9F4 end:0x0002DB9C
+	.rodata     start:0x00000CF8 end:0x00000D30
+	.data       start:0x000960E0 end:0x000970AB align:32
+	.bss        start:0x00000D50 end:0x00000D54 align:8
+
+
+
+
+STAGE/stg17_mission_street/item_monitor.c:
+	.text       start:0x0002DB9C end:0x0002E718
+	.text       start:0x0002E718 end:0x0002E844
+	.data       start:0x000970B0 end:0x00097B58 align:8
+	.rodata     start:0x00000D30 end:0x00000D6C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x0002E844 end:0x0002F514
+	.data       start:0x00097B58 end:0x000984B0
+	.rodata     start:0x00000D70 end:0x00000DB4
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x0002F514 end:0x0002FEC8
+	.rodata     start:0x00000DB8 end:0x00000E04
+
+common/triggered_solid_motion.c:
+	.text       start:0x0002FEC8 end:0x000308E4
+	.rodata     start:0x00000E08 end:0x00000E3C
+
+STAGE/stg17_mission/conditional_item.c:
+	.text       start:0x000308E4 end:0x00030AFC
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00030AFC end:0x00031A70
+	.rodata     start:0x00000E40 end:0x00000E70
+
+common/conditional_spring.c:
+	.text       start:0x00031A70 end:0x00031DA4
+
+common/activation_field.c:
+	.text       start:0x00031DA4 end:0x00032FC0
+	.rodata     start:0x00000E70 end:0x00000E98
+
+STAGE/stg17_mission/stage_interaction.c:
+	.text       start:0x00032FC0 end:0x00033A24
+	.rodata     start:0x00000E98 end:0x00000EC8
+	.data       start:0x000995A0 end:0x0009B330 align:32
+
+STAGE/stg17_mission/upgrade_item.c:
+	.text       start:0x00033A24 end:0x00035B74
+	.rodata     start:0x00000EC8 end:0x00000F38
+	.bss        start:0x00000D58 end:0x00000D60 align:8
+	.data       start:0x0009B330 end:0x000B09B6 align:8
+
+STAGE/stg17_mission_street/omochao_fallback_dialogue.c:
+	.text       start:0x0003658C end:0x0003A998
+	.rodata     start:0x00000F38 end:0x0000101C
+	.data       start:0x000B1040 end:0x000B5EA8 align:32
+
+STAGE/stg17_mission/fragment_collapse.c:
+	.data       start:0x000B7220 end:0x000B8380 align:32
+	.text       start:0x0003A998 end:0x0003B464
+	.rodata     start:0x00001020 end:0x00001068
+	.bss        start:0x00000D70 end:0x00000D78 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x0003B4C0 end:0x0003D77C
+	.rodata     start:0x00001068 end:0x00001100
+	.data       start:0x000B8380 end:0x000B9C00
+	.bss        start:0x00000D78 end:0x00000D88
+
+
+common/range_task_idle.c:
+	.text       start:0x0003D77C end:0x0003D7A4
+
+STAGE/stg17_mission_street/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0003D7A4 end:0x0003F408
+	.rodata     start:0x00001100 end:0x00001198
+	.data       start:0x000B9C00 end:0x000BD8CC align:32
+
+STAGE/stg17_mission_street/switch_movable.c:
+	.text       start:0x0003F408 end:0x000410B8
+	.rodata     start:0x00001198 end:0x00001228
+	.data       start:0x000BD8E0 end:0x000C0860 align:32
+
+STAGE/stg17_mission/savepoint.c:
+	.text       start:0x000410B8 end:0x00042148
+	.rodata     start:0x00001228 end:0x0000125C
+	.data       start:0x000C0860 end:0x000C2BBC align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x000427AC end:0x00043C58
+	.rodata     start:0x00001260 end:0x000012B0
+
+common/qfabsf.c:
+	.text       start:0x00043C58 end:0x00043C78
+
+STAGE/stg17_mission/o_skull.c:
+	.text       start:0x00043C78 end:0x000444B0
+	.rodata     start:0x000012B0 end:0x000012E8
+
+STAGE/stg17_mission/soap_switch.c:
+	.text       start:0x000444B0 end:0x0004469C
+
+STAGE/stg17_mission/falling_placement.c:
+	.text       start:0x0004469C end:0x00044A40
+	.rodata     start:0x000012E8 end:0x00001310
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x00044A40 end:0x00045B64
+	.rodata     start:0x00001310 end:0x0000136C
+	.bss        start:0x00000DA0 end:0x00000DA4
+
+common/phase_dust/phase_particle.c:
+	.text       start:0x00045B64 end:0x00047200
+	.rodata     start:0x00001370 end:0x000013CC
+
+
+
+
+STAGE/stg17_mission/bouncing_switch.c:
+	.text       start:0x00047200 end:0x00047294
+	.text       start:0x00047294 end:0x0004730C
+	.text       start:0x0004730C end:0x00048A44
+	.rodata     start:0x000013D0 end:0x00001458
+
+STAGE/stg17_mission/spring_player_platform.c:
+	.text       start:0x00048A44 end:0x00049F8C
+	.rodata     start:0x00001458 end:0x000014B8
+	.data       start:0x000CA320 end:0x000CC00C align:32
+	.bss        start:0x00000DA8 end:0x00000DAC align:8
+
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text       start:0x00049F8C end:0x0004A244
+	.rodata     start:0x000014B8 end:0x000014C0
+
+
+
+common/streak.c:
+	.text       start:0x0004A3A4 end:0x0004A958
+	.rodata     start:0x000014C8 end:0x000014F0
+
+
+STAGE/stg17_mission/enemy_bomb.c:
+	.text       start:0x0004A958 end:0x0004C3D4
+	.rodata     start:0x000014F0 end:0x00001584
+	.data       start:0x000CC568 end:0x000CD44F align:8
+	.bss        start:0x00000DB0 end:0x00000DB4 align:8
+
+STAGE/stg17_mission/attachment_projectile.c:
+	.text       start:0x0004C3D4 end:0x0004D374
+	.rodata     start:0x00001588 end:0x000015E0
+	.data       start:0x000CD450 end:0x000CE250 align:8
+	.bss        start:0x00000DB8 end:0x00000DBC
+
+
+
+
+STAGE/stg17_mission/shrinking_sprite_with_texture_task.c:
+	.text       start:0x0004D374 end:0x0004D8E4
+	.rodata     start:0x000015E0 end:0x00001620
+	.data       start:0x000CE250 end:0x000CE288 align:8
+	.bss        start:0x00000DC0 end:0x00000DC4 align:8
+
+STAGE/stg17_mission/enemy_bullet.c:
+	.text       start:0x0004D8E4 end:0x0004E64C
+	.rodata     start:0x00001620 end:0x00001664
+	.data       start:0x000CE288 end:0x000CE5F4 align:8
+	.bss        start:0x00000DC8 end:0x00000DCC align:8
+
+STAGE/stg17_mission/expanding_projectile.c:
+	.text       start:0x0004E64C end:0x0004F044
+	.rodata     start:0x00001668 end:0x000016A0
+	.bss        start:0x00000DD0 end:0x00000DD4
+	.data       start:0x000CE5F8 end:0x000CEB3F align:8
+
+
+
+STAGE/stg17_mission_street/enemy_light.c:
+	.text       start:0x0004F044 end:0x0004F7B0
+	.rodata     start:0x000016A0 end:0x00001734
+	.bss        start:0x00000DD8 end:0x00002DE4 align:8
+	.data       start:0x000CEB40 end:0x000CEBC3 align:8
+
+
+STAGE/stg17_mission/timed_burst.c:
+	.data       start:0x000CEBC8 end:0x000D0B2B align:8
+	.text       start:0x0004F7B0 end:0x00050D20
+	.rodata     start:0x00001738 end:0x000017F4
+	.bss        start:0x00002DE8 end:0x00002DEC align:8
+
+
+
+OBJECT/shared/path_enemy_with_mission_scene/path_enemy_control.c:
+	.text       start:0x00050D20 end:0x00052C38
+	.rodata     start:0x000017F8 end:0x00001890
+	.data       start:0x000D0B30 end:0x000DB668 align:8
+	.bss        start:0x00002DF0 end:0x00002DF8 align:8
+
+
+OBJECT/shared/animated_enemy/with_texture_state/animated_enemy.c:
+	.text       start:0x00052C38 end:0x00053A54
+	.rodata     start:0x00001890 end:0x000018D8
+	.data       start:0x000DD550 end:0x000DD56C
+	.bss        start:0x00002DF8 end:0x00002DFC align:8
+
+
+stg17D/assets/goldk_runtime_records.c:
+	.data       start:0x000DD4D8 end:0x000DD54F align:8
+
+
+
+
+STAGE/stg17_mission/ai_enemy.c:
+	.text       start:0x00053A54 end:0x00056500
+	.rodata     start:0x000018D8 end:0x000019B0
+	.data       start:0x000DD570 end:0x000ED158
+	.bss        start:0x00002E00 end:0x00002E38 align:8
+
+
+
+
+
+
+
+STAGE/stg17_mission_street/enemy_shouko.c:
+	.text       start:0x00059200 end:0x0005B870
+	.rodata     start:0x00001A60 end:0x00001AF0
+	.data       start:0x000F4240 end:0x000F72A4 align:8
+
+
+
+STAGE/stg17_mission/stage_services.c:
+	.text       start:0x00035B74 end:0x0003658C
+	.data       start:0x000B1018 end:0x000B102F align:8
+
+common/message_cycle.c:
+	.text       start:0x00042148 end:0x000427AC
+
+
+
+STAGE/stg17_mission/assets/background_texture_and_chunk_models.c:
+	.data       start:0x00081C00 end:0x00083788 align:8
+
+
+
+
+STAGE/stg17_mission/assets/composite_chunk_models.c:
+	.data       start:0x000C94A0 end:0x000CA314 align:8
+
+STAGE/stg17_mission/assets/scenery_texture_and_chunk_models.c:
+	.data       start:0x0008D0C8 end:0x000936C8 align:8
+
+
+stg17D/assets/ginja_geometry.c:
+	.data       start:0x00061620 end:0x00078B60 align:32
+
+
+
+
+
+
+
+STAGE/stg17_mission/golem_child.c:
+	.data       start:0x000ED158 end:0x000F4240 align:8
+	.text        start:0x00056500 end:0x00059200
+	.rodata      start:0x000019B0 end:0x00001A60
+	.bss         start:0x00002E38 end:0x00002E44 align:8
+
+stg17D/assets/item_box_registry.c:
+	.data       start:0x000B09B8 end:0x000B1018
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x0003B464 end:0x0003B4C0
+
+
+STAGE/stg17_mission/chunk_prop.c:
+	.text       start:0x0004A244 end:0x0004A3A4
+	.rodata     start:0x000014C0 end:0x000014C4
+	.data       start:0x000CC010 end:0x000CC568 align:8
+
+
+STAGE/stg17_mission/camera_facing_child.c:
+	.text       start:0x0000F420 end:0x0000F5A4
+
+STAGE/stg17_mission/rotating_sound_prop.c:
+	.text       start:0x00005F08 end:0x00006088
+
+STAGE/stg17_mission/indexed_sign.c:
+	.text       start:0x0000F2A8 end:0x0000F3E4
+	.text       start:0x0000F3E4 end:0x0000F420
+
+STAGE/stg17_mission/assets/bombfire_model.c:
+	.data       start:0x00083790 end:0x00083C6E align:8
+
+
+
+STAGE/stg17_mission/assets/item_icon_textures.c:
+	.data       start:0x00083EC8 end:0x000841CB align:8
+
+STAGE/stg17_mission/assets/lens_flare_textures.c:
+	.data       start:0x000841D0 end:0x00084460 align:8
+
+STAGE/stg17_mission/assets/sikake_07_model.c:
+	.data       start:0x000866B0 end:0x000867E0 align:8
+
+STAGE/stg17_mission/assets/chao_key_models.c:
+	.data       start:0x00088798 end:0x00088F98 align:8
+
+stg17D/assets/chao_key_runtime_controls.c:
+	.data       start:0x00088F98 end:0x00088FE8 align:8
+
+STAGE/stg17_mission/assets/chao_pipe_model.c:
+	.data       start:0x00088FE8 end:0x00089AC0
+
+STAGE/stg17_mission/assets/wood_container_texture_list.c:
+	.data       start:0x0008AFC0 end:0x0008BEF0 align:32
+
+STAGE/stg17_mission/assets/placement_target_models.c:
+	.data       start:0x0008BFA0 end:0x0008D044 align:8
+
+
+
+STAGE/stg17_mission/assets/hint_box_textures.c:
+	.data       start:0x000937A8 end:0x000944E0 align:8
+
+stg17D/assets/hint_box_runtime_resources.c:
+	.data       start:0x000944E0 end:0x00094688 align:8
+
+
+
+
+stg17D/assets/omochao_dialogue_controls.c:
+	.data       start:0x000B5EA8 end:0x000B5EC4 align:8
+	.data       start:0x000B5EC4 end:0x000B5EE0 align:1 skip
+
+STAGE/stg17_mission/assets/object_meshes.c:
+	.data       start:0x000B5EE0 end:0x000B721C align:32
+
+
+
+
+STAGE/stg17_mission/assets/sikake_25_chunk_geometry.c:
+	.data       start:0x000C5DA0 end:0x000C66E8 align:8
+
+
+
+
+
+STAGE/stg17_mission/assets/phasing_enemy_models.c:
+	.data       start:0x000DB668 end:0x000DD4D8 align:8
+
+
+STAGE/stg17_mission/assets/miu_chunk_and_ginja_models.c:
+	.data       start:0x0007CB00 end:0x0007DEF0 align:32
+
+STAGE/stg17_mission/assets/miu_city_ginja_models.c:
+	.data       start:0x0007DF00 end:0x0007E764 align:32
+
+STAGE/stg17_mission/assets/miu_route_ginja_models.c:
+	.data       start:0x0005F680 end:0x00060098 align:32
+
+
+
+
+stg17D/assets/mobile_land_model.c:
+	.data       start:0x000867E0 end:0x00086A60 align:8
+
+STAGE/stg17_mission/assets/basic_and_chunk_models.c:
+	.data       start:0x00086A60 end:0x000873E8 align:8
+
+
+
+
+
+
+stg17D/assets/ring_group_textures_and_sine_particle_styles.c:
+	.data       start:0x00084680 end:0x00084980 align:8
+
+
+
+
+stg17D/assets/bunchin_models.c:
+	.data       start:0x00087400 end:0x00088794 align:32
+
+stg17D/assets/kdasiba_model_and_textures.c:
+	.data       start:0x000984C0 end:0x00098920 align:32
+
+stg17D/assets/kdasiba_models.c:
+	.data       start:0x00098920 end:0x00098E7C align:8
+
+stg17D/assets/solid_motion_model.c:
+	.data       start:0x00098E80 end:0x00099588 align:8
+# Linker alignment before the Mission Street vertex bank and scenery meshes.
+	.data       start:0x00099588 end:0x000995A0 align:1 skip
+
+
+
+
+
+
+stg17D/assets/rotating_pickup_models.c:
+	.data       start:0x000C2BC0 end:0x000C5D9F align:32
+
+stg17D/assets/chunk_display_models.c:
+	.data       start:0x000C66E8 end:0x000C6A14 align:8
+
+stg17D/assets/spring_models.c:
+	.data       start:0x000C6A20 end:0x000C9134 align:32
+
+stg17D/assets/phase_particle_settings.c:
+	.data       start:0x000C9138 end:0x000C92C0 align:8
+
+stg17D/assets/bouncing_switch_models.c:
+	.data       start:0x000C92C0 end:0x000C94A0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg17D/assets/wood_fragment_and_ring_bindings.c:
+	.data       start:0x0008BEF0 end:0x0008BF9D align:8

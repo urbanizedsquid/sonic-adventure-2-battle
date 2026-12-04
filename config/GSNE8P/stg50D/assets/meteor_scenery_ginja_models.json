@@ -1,0 +1,129 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_collision_shapes!.data:0xdf3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_collision_shapes"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_01_transparent_mesh_sets_display_list!.data:0xd2e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_01_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_01_transparent_mesh_sets_mesh_materials!.data:0xd29c",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_01_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_01_vertex_arrays_colors_01!.data:0xd25c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_01_vertex_arrays_positions!.data:0xd22c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_02_opaque_mesh_sets_display_list!.data:0xd6c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_02_opaque_mesh_sets_mesh_materials!.data:0xd66c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_02_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials!.data:0xdbfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials_01!.data:0xdc4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials_02!.data:0xdc54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials_03!.data:0xdc5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_04_materials!.data:0xde3c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_04_materials"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_04_normals!.data:0xdea4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_04_normals"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_04_positions!.data:0xde74",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_04_positions"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_04_model_mesh_sets_polygon_indices!.data:0xde50",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_04_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_02_vertex_arrays_colors_01!.data:0xd4ec",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_02_vertex_arrays_positions!.data:0xd36c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_02_vertex_arrays_uvs_02!.data:0xd56c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_02_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list!.data:0xdc80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list_01!.data:0xdca0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list_02!.data:0xdcc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list_03!.data:0xdd00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_vertex_arrays_colors_01!.data:0xda34",
+      "format": "asset:Uint32:46",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_vertex_arrays_positions!.data:0xd80c",
+      "format": "asset:NJS_POINT3:46",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_meteor_scenery_ginja_models_03_vertex_arrays_uvs_02!.data:0xdaec",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_mad_space_2p_meteor_scenery_ginja_models_03_vertex_arrays_uvs_02"
+    }
+  ]
+}

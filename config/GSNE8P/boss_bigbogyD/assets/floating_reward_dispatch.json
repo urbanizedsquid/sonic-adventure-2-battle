@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardCollision!.data:0x54a0c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_FloatingRewardCollision"
+    },
+    {
+      "symbol": "FloatingRewardVertices!.data:0x54550",
+      "format": "asset:Fields_R_u32_u16_u16_A49_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_FloatingRewardVertices"
+    }
+  ]
+}

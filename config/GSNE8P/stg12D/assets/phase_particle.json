@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_composite_chunk_models_signed_halfwords!.data:0x99424",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_lbl_12_data_99424"
+    },
+    {
+      "symbol": "weapons_bed_composite_chunk_models_vertex_commands_1!.data:0x98f50",
+      "format": "asset:Fields_R_u32_u32_A50_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_weapons_bed_composite_chunk_models_vertex_commands_1"
+    },
+    {
+      "symbol": "weapons_bed_composite_chunk_models_vertex_commands_2!.data:0x995e4",
+      "format": "asset:Fields_R_u32_u32_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_weapons_bed_composite_chunk_models_vertex_commands_2"
+    },
+    {
+      "symbol": "metal_harbor_pressure_switch_models_chunk_model_1_polygon_list!.data:0x98a80",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_phase_particle_polygon_stream"
+    }
+  ]
+}

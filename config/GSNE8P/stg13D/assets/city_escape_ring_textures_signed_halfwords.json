@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_ring_textures_signed_halfwords!.data:0x25399c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_city_escape_ring_textures_signed_halfwords"
+    }
+  ]
+}

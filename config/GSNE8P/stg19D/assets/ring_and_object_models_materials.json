@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "rotating_pickup_unsigned_word!.data:0x27514",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_rotating_pickup_unsigned_word"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_chunk_model_3_polygon_list!.data:0x274e0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sonic_shadow_object_meshes_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_geometry_materials_1!.data:0x27d34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_object_meshes_geometry_materials_1"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_geometry_materials_2!.data:0x27d84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_object_meshes_geometry_materials_2"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_points!.data:0x275b0",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_sonic_shadow_object_meshes_points"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_signed_halfwords_2!.data:0x268b8",
+      "format": "asset:Sint16:647",
+      "name": "ASSET_sonic_shadow_object_meshes_signed_halfwords_2"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_textures!.data:0x27a90",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_sonic_shadow_object_meshes_textures"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_vectors!.data:0x27820",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_sonic_shadow_object_meshes_vectors"
+    },
+    {
+      "symbol": "sonic_shadow_object_meshes_vertex_list!.data:0x26dc8",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_sonic_shadow_object_meshes_vertex_list"
+    }
+  ]
+}

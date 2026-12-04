@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "kyoko_enemy_e_kyokotex_name!.data:0x1285c0",
+      "format": "asset:u8:11",
+      "name": "ASSET_kyoko_enemy_e_kyokotex_name"
+    },
+    {
+      "symbol": "kyoko_enemy_man_tex_name!.data:0x1285cc",
+      "format": "asset:u8:7",
+      "name": "ASSET_kyoko_enemy_man_tex_name"
+    }
+  ]
+}

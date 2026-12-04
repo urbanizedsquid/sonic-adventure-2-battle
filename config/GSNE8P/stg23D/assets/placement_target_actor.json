@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ChildFlareSize!.data:0x8403c",
+      "format": "asset:f32",
+      "name": "ASSET_ChildFlareSize"
+    },
+    {
+      "symbol": "ChildFlareLimit!.data:0x84040",
+      "format": "asset:f32:2",
+      "name": "ASSET_ChildFlareLimit"
+    },
+    {
+      "symbol": "ChildFlarePoint!.data:0x84030",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_ChildFlarePoint"
+    }
+  ]
+}

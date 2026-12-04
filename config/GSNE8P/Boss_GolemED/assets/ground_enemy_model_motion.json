@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_uv_program!.data:0x11b748",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_uv_program"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_1_model_vertices!.data:0x119fc0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_2_model_polygons!.data:0x11a25c",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_2_model_vertices!.data:0x11a390",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_3_model_polygons!.data:0x11a62c",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_3_model_vertices!.data:0x11a8a0",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_4_model_polygons!.data:0x11ac5c",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_4_model_vertices!.data:0x11ad70",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_5_model_polygons!.data:0x11af4c",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_chunk_object_5_model_vertices!.data:0x11b054",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_signed_halfwords!.data:0x11b230",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_vertex_commands!.data:0x11b3a0",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_vertex_commands"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_float_keys_1!.data:0x11b69c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_float_keys_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_model_motion_float_keys_2!.data:0x11b6bc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_model_motion_float_keys_2"
+    }
+  ]
+}

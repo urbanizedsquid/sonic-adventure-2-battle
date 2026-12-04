@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0x2cf70",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x2cf68",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x2cf64",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x2cf6c",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "mad_space_2p_stage_scene_blend_first_color!.data:0x2cf54",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_50_data_2CF54"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_vertex_model_polygons!.data:0x2cb48",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_mad_space_2p_chunk_vertex_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_vertex_model_vertices!.data:0x2cc30",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_mad_space_2p_chunk_vertex_model_vertices"
+    }
+  ]
+}

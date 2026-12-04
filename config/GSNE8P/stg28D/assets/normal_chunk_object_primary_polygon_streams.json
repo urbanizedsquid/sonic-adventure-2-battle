@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_animated_model_sound_full_volume_distance!.data:0xa7a58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_A7A58"
+    },
+    {
+      "symbol": "pyramid_cave_animated_model_sound_max_distance!.data:0xa7a5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_A7A5C"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_signed_words_1!.data:0xa7a50",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_vertex_resources_signed_words_1"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_signed_words_2!.data:0xa7a54",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_vertex_resources_signed_words_2"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_chunk_object_1_model_polygons!.data:0xa2518",
+      "format": "asset:Sint16:1642",
+      "name": "ASSET_pyramid_cave_vertex_resources_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_chunk_object_1_model_vertices!.data:0xa31ec",
+      "format": "asset:CnkDiffuseStream255",
+      "name": "ASSET_pyramid_cave_vertex_resources_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_angle_keys_1!.data:0xa4238",
+      "format": "asset:NJS_MKEY_A:186",
+      "name": "ASSET_pyramid_cave_vertex_resources_angle_keys_1"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_chunk_object_2_model_polygons!.data:0xa4e98",
+      "format": "asset:Sint16:1906",
+      "name": "ASSET_pyramid_cave_vertex_resources_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_chunk_object_2_model_vertices!.data:0xa5d7c",
+      "format": "asset:CnkDiffuseStream266",
+      "name": "ASSET_pyramid_cave_vertex_resources_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_vertex_resources_angle_keys_2!.data:0xa6e78",
+      "format": "asset:NJS_MKEY_A:186",
+      "name": "ASSET_pyramid_cave_vertex_resources_angle_keys_2"
+    }
+  ]
+}

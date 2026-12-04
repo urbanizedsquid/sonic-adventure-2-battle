@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_chunk_scene_01_model_polygons!.data:0xa65fc",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_aquatic_mine_2p_chunk_scene_01_model_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_01_model_polygons!.data:0xa4150",
+      "format": "asset:Sint16:49",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_01_model_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_02_model_polygons!.data:0xa4330",
+      "format": "asset:Sint16:49",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_01_vertices!.data:0xa41b4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_01_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_02_vertices!.data:0xa4394",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_02_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_03_model_polygons!.data:0xa4510",
+      "format": "asset:Sint16:501",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_03_model_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_03_vertices!.data:0xa48fc",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_03_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_04_model_polygons!.data:0xa4eb4",
+      "format": "asset:Sint16:1175",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_04_model_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_2p_object_meshes_04_vertices!.data:0xa57e4",
+      "format": "asset:CnkNormalStream140",
+      "name": "ASSET_aquatic_mine_2p_object_meshes_04_vertices"
+    }
+  ]
+}

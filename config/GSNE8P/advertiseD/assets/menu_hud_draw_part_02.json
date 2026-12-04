@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseMenuHudDrawFloatConstant_01!.rodata:0x730",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseMenuHudDrawFloatConstant_01"
+    },
+    {
+      "symbol": "cardMenuTrailAlphaStep!.rodata:0x734",
+      "format": "asset:f32",
+      "name": "ASSET_cardMenuTrailAlphaStep"
+    },
+    {
+      "symbol": "memoryCardMarkerXOffset!.data:0x733a8",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_menu_hud_draw_float_value_01"
+    },
+    {
+      "symbol": "memoryCardMarkerRowStep!.data:0x733ac",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_menu_hud_draw_float_value_02"
+    },
+    {
+      "symbol": "memoryCardMarkerScaleX!.data:0x733b0",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_menu_hud_draw_float_value_03"
+    },
+    {
+      "symbol": "memoryCardMarkerScaleY!.data:0x733b4",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_menu_hud_draw_float_value_04"
+    },
+    {
+      "symbol": "memoryCardStageIconXOffset!.data:0x733b8",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_menu_hud_draw_float_value_05"
+    },
+    {
+      "symbol": "memoryCardChoiceBorderXShift!.data:0x733bc",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_menu_hud_draw_float_value_06"
+    },
+    {
+      "symbol": "advertise_file_select_e_name!.data:0x733d0",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_file_select_e_name"
+    },
+    {
+      "symbol": "advertise_file_select_exec_name!.data:0x733c0",
+      "format": "asset:u8:15",
+      "name": "ASSET_advertise_file_select_exec_name"
+    },
+    {
+      "symbol": "advertise_file_select_name!.data:0x733e0",
+      "format": "asset:u8:11",
+      "name": "ASSET_advertise_file_select_name"
+    }
+  ]
+}

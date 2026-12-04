@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_basic_chunk_model_pair_model_01_polygon_commands!.data:0x3562c",
+      "format": "asset:Sint16:430",
+      "name": "ASSET_short_city_2p_basic_chunk_model_pair_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_basic_chunk_model_pair_vertex_commands!.data:0x35988",
+      "format": "asset:CnkDiffuseStream67",
+      "name": "ASSET_short_city_2p_basic_chunk_model_pair_vertex_commands"
+    },
+    {
+      "symbol": "short_city_2p_basic_chunk_model_pair_ninja_materials!.data:0x35ddc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_basic_chunk_model_pair_ninja_materials"
+    },
+    {
+      "symbol": "short_city_2p_basic_chunk_model_pair_model_mesh_sets_polygon_indices!.data:0x35df0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_short_city_2p_basic_chunk_model_pair_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "short_city_2p_basic_chunk_model_pair_points!.data:0x35e50",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_short_city_2p_basic_chunk_model_pair_points"
+    },
+    {
+      "symbol": "short_city_2p_basic_chunk_model_pair_vectors!.data:0x35ee0",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_short_city_2p_basic_chunk_model_pair_vectors"
+    }
+  ]
+}

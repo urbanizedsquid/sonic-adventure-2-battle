@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_miu64_cg001_label_2!.data:0x9a500",
+      "format": "asset:u8:12",
+      "name": "ASSET_crazy_gadget_miu64_cg001_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_miu64_cg006_label_2!.data:0x9a50c",
+      "format": "asset:u8:12",
+      "name": "ASSET_crazy_gadget_miu64_cg006_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_miu64_cg009_label_2!.data:0x9a518",
+      "format": "asset:u8:12",
+      "name": "ASSET_crazy_gadget_miu64_cg009_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_miu64_cg012_label_2!.data:0x9a524",
+      "format": "asset:u8:12",
+      "name": "ASSET_crazy_gadget_miu64_cg012_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_miu64_cg019_label_1!.data:0x9a530",
+      "format": "asset:u8:12",
+      "name": "ASSET_crazy_gadget_miu64_cg019_label_1"
+    }
+  ]
+}

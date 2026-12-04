@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_01_vertices!.data:0x84b24",
+      "format": "asset:Fields_R_u32_u32_A8_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_01_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_02_vertices!.data:0x84c44",
+      "format": "asset:Fields_R_u32_u32_A14_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_02_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_texture_animation!.data:0x8630c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_texture_animation"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0x85d1c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0x85dac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0x85e3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_polygons_01!.data:0x84ad0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_polygons_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_polygons_02!.data:0x84ba8",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_polygons_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_uvprogram_strips18!.data:0x85ca8",
+      "format": "asset:UVProgramStrips18",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_uvprogram_strips18"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_03_vertices!.data:0x84d54",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_03_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_04_vertices!.data:0x84ea0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_04_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_polygons_03!.data:0x84d10",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_polygons_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_polygons_04!.data:0x84e38",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_polygons_04"
+    },
+    {
+      "symbol": "pool_quest_enemy_bomb_chunk_model_01_polygon_commands!.data:0x85080",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_49_data_85080"
+    },
+    {
+      "symbol": "pool_quest_enemy_bomb_chunk_model_02_polygon_commands!.data:0x85608",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_49_data_85608"
+    },
+    {
+      "symbol": "pool_quest_enemy_bomb_chunk_model_03_polygon_commands!.data:0x85958",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_49_data_85958"
+    },
+    {
+      "symbol": "pool_quest_enemy_bullet_core_chunk_model_polygon_commands!.data:0x85f84",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_49_data_85F84"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_vertices_01!.data:0x852b4",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_vertices_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_vertices_02!.data:0x85754",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_vertices_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_vertices_03!.data:0x85aa4",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_vertices_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_enemy_projectile_and_light_models_vertices_04!.data:0x8602c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_aquatic_mine_2p_enemy_projectile_and_light_models_vertices_04"
+    }
+  ]
+}

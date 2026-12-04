@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_path_bomber_models_gun01_texture_name!.data:0xdb3d0",
+      "format": "asset:u8:6",
+      "name": "ASSET_meteor_herd_path_bomber_models_gun01_texture_name"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_models_angle_keys!.data:0xdb304",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_meteor_herd_path_bomber_models_angle_keys"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_models_vector_keys!.data:0xdb334",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_meteor_herd_path_bomber_models_vector_keys"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xda7b8",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xdb0dc",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_models_vertices_01!.data:0xdabe8",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_meteor_herd_path_bomber_models_vertices_01"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_models_vertices_02!.data:0xdb198",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_meteor_herd_path_bomber_models_da7b8_vertices_02"
+    }
+  ]
+}

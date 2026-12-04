@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_rotating_pickup_models_signed_halfwords_1!.data:0x9226c",
+      "format": "asset:Sint16:519",
+      "name": "ASSET_lost_colony_rotating_pickup_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_rotating_pickup_models_signed_halfwords_2!.data:0x92bb8",
+      "format": "asset:Sint16:647",
+      "name": "ASSET_lost_colony_rotating_pickup_models_signed_halfwords_2"
+    }
+  ]
+}

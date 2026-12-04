@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_shadow_and_wall_texture_resources_materials!.data:0x7414c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_shadow_and_wall_texture_resources_materials"
+    },
+    {
+      "symbol": "wild_canyon_shadow_and_wall_texture_resources_signed_halfwords!.data:0x73ef0",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_wild_canyon_shadow_and_wall_texture_resources_signed_halfwords"
+    },
+    {
+      "symbol": "wild_canyon_shadow_and_wall_texture_resources_vertex_list!.data:0x73ff8",
+      "format": "asset:CnkDiffuseStream19",
+      "name": "ASSET_wild_canyon_shadow_and_wall_texture_resources_vertex_list"
+    }
+  ]
+}

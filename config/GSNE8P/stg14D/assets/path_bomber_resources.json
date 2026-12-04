@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_path_bomber_resources_route_points_1!.data:0x12c0b0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:60",
+      "name": "ASSET_radical_highway_path_bomber_resources_route_points_1"
+    },
+    {
+      "symbol": "radical_highway_path_bomber_resources_route_points_2!.data:0x12c570",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_radical_highway_path_bomber_resources_route_points_2"
+    },
+    {
+      "symbol": "radical_highway_path_bomber_resources_vertex_list!.data:0x12bf28",
+      "format": "asset:Fields_R_u32_u32_A25_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_radical_highway_path_bomber_resources_vertex_list"
+    },
+    {
+      "symbol": "radical_highway_path_bomber_resources_chunk_model_2_polygon_list!.data:0x12be08",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_radical_highway_path_bomber_resources_chunk_model_2_polygon_list"
+    }
+  ]
+}

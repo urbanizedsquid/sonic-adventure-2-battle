@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "EntranceMenuFadeBottomDepth!.data:0x100",
+      "format": "asset:f32",
+      "name": "ASSET_EntranceMenuFadeBottomDepth"
+    },
+    {
+      "symbol": "EntranceMenuFadeBottomY!.data:0xfc",
+      "format": "asset:f32",
+      "name": "ASSET_EntranceMenuFadeBottomY"
+    },
+    {
+      "symbol": "EntranceMenuFadeMiddleY!.data:0xf8",
+      "format": "asset:f32",
+      "name": "ASSET_EntranceMenuFadeMiddleY"
+    },
+    {
+      "symbol": "EntranceMenuFadeTopDepth!.data:0x104",
+      "format": "asset:f32",
+      "name": "ASSET_EntranceMenuFadeTopDepth"
+    }
+  ]
+}

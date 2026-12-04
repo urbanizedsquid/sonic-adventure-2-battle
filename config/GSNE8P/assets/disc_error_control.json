@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "discDummyFilename!.rodata:0x80176298",
+      "format": "asset:u8:10",
+      "name": "ASSET_discDummyFilename"
+    }
+  ]
+}

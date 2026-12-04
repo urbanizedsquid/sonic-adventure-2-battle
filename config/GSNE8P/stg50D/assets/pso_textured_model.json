@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_pso_textured_model_collision_shapes_01!.data:0x2268",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_mad_space_2p_pso_textured_model_collision_shapes_01"
+    },
+    {
+      "symbol": "mad_space_2p_pso_textured_model_collision_shapes_02!.data:0x22c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_mad_space_2p_pso_textured_model_collision_shapes_02"
+    },
+    {
+      "symbol": "mad_space_2p_pso_textured_model_unsigned_word!.data:0x2264",
+      "format": "asset:u32",
+      "name": "ASSET_mad_space_2p_pso_textured_model_unsigned_word"
+    },
+    {
+      "symbol": "mad_space_2p_early_scenery_panel_models_01_opaque_mesh_sets_mesh_materials!.data:0x2550",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_early_scenery_panel_models_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_pso_textured_model_opaque_mesh_sets_display_list!.data:0x21c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_pso_textured_model_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_pso_textured_model_opaque_mesh_sets_mesh_materials!.data:0x215c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_pso_textured_model_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_early_scenery_panel_models_01_vertex_arrays_colors_01!.data:0x2480",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_mad_space_2p_early_scenery_panel_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_early_scenery_panel_models_01_vertex_arrays_positions!.data:0x23f0",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_mad_space_2p_early_scenery_panel_models_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_early_scenery_panel_models_01_vertex_arrays_uvs_02!.data:0x24b0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_mad_space_2p_early_scenery_panel_models_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_pso_textured_model_vertex_arrays_colors_01!.data:0x2094",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_mad_space_2p_pso_textured_model_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_pso_textured_model_vertex_arrays_positions!.data:0x1fec",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_mad_space_2p_pso_textured_model_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_pso_textured_model_vertex_arrays_uvs_02!.data:0x20cc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mad_space_2p_pso_textured_model_vertex_arrays_uvs_02"
+    }
+  ]
+}

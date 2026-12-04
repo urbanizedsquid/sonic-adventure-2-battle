@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardActionChoices!.data:0x34550",
+      "format": "asset:s8:12",
+      "name": "ASSET_lost_colony_2p_reward_spawn_choices_signed_byte_values"
+    }
+  ]
+}

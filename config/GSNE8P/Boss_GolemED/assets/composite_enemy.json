@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_1_polygons!.data:0x12e5e0",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_1_vertices!.data:0x12e840",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_1_model_polygons!.data:0x12ec44",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_1_model_vertices!.data:0x12ed34",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_2_model_polygons!.data:0x12ee98",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_2_model_vertices!.data:0x12ef7c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_3_model_polygons!.data:0x12f0b0",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_3_model_vertices!.data:0x12f3f8",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_5_polygons!.data:0x12f934",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_5_vertices!.data:0x12fb94",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_4_model_polygons!.data:0x12ff98",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_4_model_vertices!.data:0x130088",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_5_model_polygons!.data:0x1301ec",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_5_model_vertices!.data:0x130440",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_6_model_polygons!.data:0x13079c",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_6_model_vertices!.data:0x130ae4",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_9_polygons!.data:0x131020",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_9_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_9_vertices!.data:0x131280",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_9_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_7_model_polygons!.data:0x131684",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_7_model_vertices!.data:0x13198c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_8_model_polygons!.data:0x131dd8",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_8_model_vertices!.data:0x132354",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_9_model_polygons!.data:0x1329f8",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_9_model_vertices!.data:0x132ae8",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_10_model_polygons!.data:0x132c4c",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_object_10_model_vertices!.data:0x132d30",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_14_polygons!.data:0x132e64",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_14_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_composite_enemy_models_chunk_model_14_vertices!.data:0x1330c4",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_egg_golem_eggman_composite_enemy_models_chunk_model_14_vertices"
+    }
+  ]
+}

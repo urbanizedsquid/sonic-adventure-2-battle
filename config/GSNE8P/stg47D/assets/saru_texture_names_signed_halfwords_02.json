@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "saru_chunk_model_table_slot_09_polygons!.data:0xf8bd8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_saru_texture_names_signed_halfwords_03"
+    }
+  ]
+}

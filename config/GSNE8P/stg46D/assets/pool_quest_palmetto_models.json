@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_materials_03!.data:0x1aff8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_materials_03"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_02_materials!.data:0x1b6d4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_02_materials"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_materials_01!.data:0x1afa0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_materials_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_materials_02!.data:0x1aff0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_materials_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets_polygon_indices!.data:0x1b6e8",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list!.data:0x1b020",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_01!.data:0x1b0e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_02!.data:0x1b1c0",
+      "format": "asset:Uint8:1216",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_colors_01!.data:0x1a738",
+      "format": "asset:Uint32:214",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_02_normals!.data:0x1b8f4",
+      "format": "asset:NJS_VECTOR:30",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_02_normals"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_02_positions!.data:0x1b78c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_02_positions"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_positions!.data:0x19d30",
+      "format": "asset:NJS_POINT3:214",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_positions"
+    },
+    {
+      "symbol": "dry_lagoon_2p_pool_quest_palmetto_models_uvs!.data:0x1aa90",
+      "format": "asset:NJS_TEX:308",
+      "name": "ASSET_dry_lagoon_2p_pool_quest_palmetto_models_uvs"
+    }
+  ]
+}

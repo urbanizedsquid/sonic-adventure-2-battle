@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "Mission2pBlendedRadiusChunkFirstColor!.data:0x49c84",
+      "format": "asset:u32",
+      "name": "ASSET_Mission2pBlendedRadiusChunkFirstColor"
+    },
+    {
+      "symbol": "mission_2p_scene_collision_shapes_01!.data:0x49828",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_mission_2p_scene_collision_shapes_01"
+    },
+    {
+      "symbol": "mission_street_2p_debris_fragment_axis_map!.data:0x49ca0",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_lbl_39_data_49CA0"
+    },
+    {
+      "symbol": "mission_street_2p_debris_fragment_gravity!.data:0x49c94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_49C94"
+    },
+    {
+      "symbol": "mission_street_2p_debris_fragment_lifetime_variation!.data:0x49c9c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_49C9C"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_1_2!.data:0x49d18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_49D18"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_2_2!.data:0x49d1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_49D1C"
+    },
+    {
+      "symbol": "shared_earth_shake_settings_float_values_3!.data:0x49d20",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_49D20"
+    },
+    {
+      "symbol": "mission_street_2p_debris_fragment_base_lifetime!.data:0x49c98",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_39_data_49C98"
+    },
+    {
+      "symbol": "mission_2p_scene_vectors!.data:0x49cf8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_mission_2p_scene_vectors"
+    },
+    {
+      "symbol": "mission_2p_scene_01_vertices!.data:0x49960",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_mission_2p_scene_01_vertices"
+    },
+    {
+      "symbol": "mission_2p_scene_model_01_polygons!.data:0x49878",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_mission_2p_scene_model_01_polygons"
+    }
+  ]
+}

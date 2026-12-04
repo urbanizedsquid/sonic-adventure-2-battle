@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_uv_program3x4!.data:0x18480",
+      "format": "asset:Fields_R_s16_s16_A3_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_uv_program3x4"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_01_materials!.data:0x189c4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_01_materials"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_02_materials!.data:0x18eec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_02_materials"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_02_normals!.data:0x18fc8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_02_normals"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_02_positions!.data:0x18f68",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_02_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_mo_l_01_mesh_sets_polygon_indices!.data:0x18a14",
+      "format": "asset:Sint16:57",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_mo_l_01_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_mo_l_02_mesh_sets_polygon_indices!.data:0x18f00",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_mo_l_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_05!.data:0x18f20",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_05"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_01_normals!.data:0x18d54",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_01_normals"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_01_positions!.data:0x18c1c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_01_positions"
+    },
+    {
+      "symbol": "ModelAnimationStaticModel_polygon_commands!.data:0x18524",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_ModelAnimationStaticModel_polygon_commands"
+    },
+    {
+      "symbol": "knucklesvsrouge_sikake_uv_and_collision_models_halfwords!.data:0x18a88",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_33_data_18A88"
+    },
+    {
+      "symbol": "knucklesvsrouge_sikake_uv_and_collision_models_halfwords_2!.data:0x18a94",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_33_data_18A94"
+    },
+    {
+      "symbol": "knucklesvsrouge_sikake_uv_and_collision_models_halfwords_3!.data:0x18ab0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_33_data_18AB0"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_01!.data:0x18abc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_02!.data:0x18b74",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_03!.data:0x18b84",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_04!.data:0x18bac",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_uvs_04"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_uv_and_collision_models_vertices!.data:0x18700",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_knuckles_vs_rouge_sikake_uv_and_collision_models_vertices"
+    }
+  ]
+}

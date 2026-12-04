@@ -1,0 +1,134 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_points_01!.data:0x1b3f4",
+      "format": "asset:NJS_POINT3:132",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_points_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_unsigned_words_01!.data:0x1ba24",
+      "format": "asset:Uint32:132",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_unsigned_words_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_texcoords_01!.data:0x1bc34",
+      "format": "asset:NJS_TEX:167",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_texcoords_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_01!.data:0x1bf10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_02!.data:0x1bf60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_03!.data:0x1bf68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_04!.data:0x1bf70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_05!.data:0x1bf78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_06!.data:0x1bf80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_06"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_07!.data:0x1bf88",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_07"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_01!.data:0x1bfa0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_02!.data:0x1c040",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_03!.data:0x1c0a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_04!.data:0x1c140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_05!.data:0x1c1a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_06!.data:0x1c240",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_06"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_07!.data:0x1c2a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_07"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_points_02!.data:0x1c38c",
+      "format": "asset:NJS_POINT3:45",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_points_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_unsigned_words_02!.data:0x1c5a8",
+      "format": "asset:Uint32:45",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_unsigned_words_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_texcoords_02!.data:0x1c65c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_texcoords_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_08!.data:0x1c78c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_08"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_09!.data:0x1c7dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_09"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_ginja_materials_10!.data:0x1c7e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_ginja_materials_10"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_08!.data:0x1c800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_08"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_09!.data:0x1c860",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_09"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_model_assembly_byte_stream_10!.data:0x1c8e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_basic_model_assembly_byte_stream_10"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+/* Keep the Stage03 bindings for the shared provider. */
+#define dash_pad_base_texture_list green_forest_dash_pad_base_texture
+#define dash_pad_base_chunk_model green_forest_dash_pad_base_model
+#define dash_pad_animated_texture_list green_forest_dash_pad_animated_texture
+#define dash_pad_animated_chunk_model green_forest_dash_pad_animated_model
+#include "src/STAGE/shared/assets/prison_lane/geometry/prison_lane_sikake_02_06_models.inc"

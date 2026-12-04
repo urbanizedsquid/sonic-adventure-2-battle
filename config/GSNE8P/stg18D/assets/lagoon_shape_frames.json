@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_lagoon_shape_frames_vectors_1!.data:0x678b0",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_lagoon_shape_frames_vectors_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_shape_frames_vectors_2!.data:0x680b4",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_lagoon_shape_frames_vectors_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_shape_frames_vectors_3!.data:0x688b8",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_lagoon_shape_frames_vectors_3"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_shape_frames_vectors_4!.data:0x690bc",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_lagoon_shape_frames_vectors_4"
+    }
+  ]
+}

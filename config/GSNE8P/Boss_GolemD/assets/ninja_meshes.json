@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_ninja_meshes_uv_program!.data:0x1adc",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_E",
+      "name": "ASSET_egg_golem_ninja_meshes_uv_program"
+    },
+    {
+      "symbol": "egg_golem_ninja_meshes_chunk_object_1_model_polygon_list!.data:0xd94",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_egg_golem_ninja_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_ninja_meshes_chunk_object_2_model_polygon_list!.data:0x15d4",
+      "format": "asset:Sint16:213",
+      "name": "ASSET_egg_golem_ninja_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_ninja_meshes_vertex_list_1!.data:0x10cc",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_egg_golem_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "egg_golem_ninja_meshes_vertex_list_2!.data:0x1780",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_egg_golem_ninja_meshes_vertex_list_2"
+    }
+  ]
+}

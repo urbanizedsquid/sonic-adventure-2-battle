@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "defaultMessageFontIndex!.sdata:0x803ad590",
+      "format": "asset:s32",
+      "name": "ASSET_defaultMessageFontIndex"
+    },
+    {
+      "symbol": "messageAscii24EFontFilename!.rodata:0x80176260",
+      "format": "asset:u8:23",
+      "name": "ASSET_messageAscii24EFontFilename"
+    },
+    {
+      "symbol": "messageAscii24SFontFilename!.rodata:0x80176248",
+      "format": "asset:u8:23",
+      "name": "ASSET_messageAscii24SFontFilename"
+    },
+    {
+      "symbol": "messageKanji24FontFilename!.rodata:0x80176230",
+      "format": "asset:u8:22",
+      "name": "ASSET_messageKanji24FontFilename"
+    },
+    {
+      "symbol": "messageWindowDefaultColor!.sdata:0x803ad594",
+      "format": "asset:u32",
+      "name": "ASSET_messageWindowDefaultColor"
+    },
+    {
+      "symbol": "message_widgets_background_color!.sdata:0x803ad598",
+      "format": "asset:u32",
+      "name": "ASSET_message_widgets_background_color"
+    },
+    {
+      "symbol": "message_widgets_efmsgwnd0exec_text!.rodata:0x80176284",
+      "format": "asset:u8:14",
+      "name": "ASSET_message_widgets_efmsgwnd0exec_text"
+    },
+    {
+      "symbol": "message_widgets_ftsdmtexec_text!.rodata:0x80176278",
+      "format": "asset:u8:11",
+      "name": "ASSET_message_widgets_ftsdmtexec_text"
+    },
+    {
+      "symbol": "message_widgets_shadow_color!.sdata:0x803ad59c",
+      "format": "asset:u32",
+      "name": "ASSET_message_widgets_shadow_color"
+    },
+    {
+      "symbol": "messageTextPalette!.data:0x801cd988",
+      "format": "asset:u16:16",
+      "name": "ASSET_messageTextPalette"
+    },
+    {
+      "symbol": "messageFont224GlyphMetrics!.rodata:0x80176150",
+      "format": "asset:s8:224",
+      "name": "ASSET_messageFont224GlyphMetrics"
+    },
+    {
+      "symbol": "messageFont96GlyphMetrics!.rodata:0x801760f0",
+      "format": "asset:s8:96",
+      "name": "ASSET_messageFont96GlyphMetrics"
+    }
+  ]
+}

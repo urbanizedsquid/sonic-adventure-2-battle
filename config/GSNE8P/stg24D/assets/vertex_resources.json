@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_object_1_model_polygons!.data:0x41174",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_object_1_model_vertices!.data:0x4119c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_2_polygons!.data:0x412b8",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_2_vertices!.data:0x41338",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_3_polygons!.data:0x41414",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_3_vertices!.data:0x414ac",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_4_polygons!.data:0x415c8",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_4_vertices!.data:0x41604",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_5_polygons!.data:0x416c0",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_5_vertices!.data:0x41740",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_6_polygons!.data:0x4181c",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_6_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_6_vertices!.data:0x41884",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_6_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_7_polygons!.data:0x41930",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_7_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_7_vertices!.data:0x41994",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_7_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_8_polygons!.data:0x41a70",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_8_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_8_vertices!.data:0x41af8",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_8_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_9_polygons!.data:0x41c14",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_9_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_9_vertices!.data:0x41c50",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_9_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_10_polygons!.data:0x41d0c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_10_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_model_10_vertices!.data:0x41d48",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_model_10_vertices"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_object_11_model_polygons!.data:0x41e04",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_vertex_resources_chunk_object_11_model_vertices!.data:0x41f90",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_eternal_engine_vertex_resources_chunk_object_11_model_vertices"
+    }
+  ]
+}

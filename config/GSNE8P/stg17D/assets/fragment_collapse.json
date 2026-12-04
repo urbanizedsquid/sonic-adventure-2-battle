@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "fragmentCollapseCollisionShapes!.data:0xb8350",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_fragmentCollapseCollisionShapes"
+    },
+    {
+      "symbol": "mission_street_fragment_collapse_bytes_1!.data:0xb7220",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_mission_street_fragment_collapse_bytes_1"
+    },
+    {
+      "symbol": "mission_street_fragment_collapse_bytes_2!.data:0xb74c0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_mission_street_fragment_collapse_bytes_2"
+    },
+    {
+      "symbol": "mission_street_fragment_collapse_signed_halfwords_1!.data:0xb7738",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_mission_street_fragment_collapse_signed_halfwords_1"
+    },
+    {
+      "symbol": "mission_street_fragment_collapse_signed_halfwords_2!.data:0xb79b8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_mission_street_fragment_collapse_signed_halfwords_2"
+    },
+    {
+      "symbol": "mission_street_fragment_collapse_vertex_commands_1!.data:0xb7818",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_mission_street_fragment_collapse_vertex_commands_1"
+    },
+    {
+      "symbol": "mission_street_fragment_collapse_vertex_commands_2!.data:0xb7ad8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_mission_street_fragment_collapse_vertex_commands_2"
+    }
+  ]
+}

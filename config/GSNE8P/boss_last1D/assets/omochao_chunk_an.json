@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_materials!.data:0xd7d7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_materials"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_01_vertices!.data:0xd5bf8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_01_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_02_vertices!.data:0xd5f54",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_02_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_03_vertices!.data:0xd62ac",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_03_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_04_vertices!.data:0xd6608",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_04_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_05_vertices!.data:0xd6840",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_05_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_06_vertices!.data:0xd6a54",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_06_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_07_vertices!.data:0xd7000",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_07_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_08_vertices!.data:0xd7530",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_08_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_09_vertices!.data:0xd78a8",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_09_vertices"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_02_polygons!.data:0xd5da4",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_02_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_03_polygons!.data:0xd6130",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_03_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_04_polygons!.data:0xd6458",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_04_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_05_polygons!.data:0xd67e4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_05_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_06_polygons!.data:0xd698c",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_06_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_07_polygons!.data:0xd6bb8",
+      "format": "asset:Sint16:548",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_07_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_08_polygons!.data:0xd741c",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_08_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_model_09_polygons!.data:0xd7724",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_model_09_polygons"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_positions!.data:0xd7b14",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_positions"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_uvs!.data:0xd7c64",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_uvs"
+    },
+    {
+      "symbol": "boss_last1_omochao_chunk_and_vertex_models_vectors!.data:0xd7bbc",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_boss_last1_omochao_chunk_and_vertex_models_vectors"
+    }
+  ]
+}

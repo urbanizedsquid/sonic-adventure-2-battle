@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_1!.data:0x0",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_1"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_2!.data:0x4",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_2"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_3!.data:0x8",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_3"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_4!.data:0x14",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_4"
+    },
+    {
+      "symbol": "shared_legacy_debris_and_light_suffix_float_values_5!.data:0x18",
+      "format": "asset:f32",
+      "name": "ASSET_shared_legacy_debris_and_light_suffix_float_values_5"
+    }
+  ]
+}

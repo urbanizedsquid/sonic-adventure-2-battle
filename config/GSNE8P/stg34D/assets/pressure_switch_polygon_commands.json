@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_pressure_switch_models_chunk_model_1_polygon_list!.data:0x19cf18",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_pressure_switch_polygon_commands_polygon_stream"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x2ef3c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_rolling_fixture_geometry_materials!.data:0x2ef9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_rolling_fixture_geometry_materials"
+    },
+    {
+      "symbol": "eggman_tails_rolling_fixture_points!.data:0x2ef0c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eggman_tails_rolling_fixture_points"
+    },
+    {
+      "symbol": "eggman_tails_rolling_fixture_textures!.data:0x2ef4c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_eggman_tails_rolling_fixture_textures"
+    }
+  ]
+}

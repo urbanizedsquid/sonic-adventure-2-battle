@@ -1,0 +1,164 @@
+#ifndef RAIL_ENEMY_DISPLAY_BOUND_RUNTIME
+#include "assets/stg53D/path_enemy_routes.inc"
+
+#include "samt/core.h"
+#include "samt/sonic/path.h"
+
+size_assert(PATH_TABLE, 20);
+
+#include <src/OBJECT/shared/assets/enemy/path/path_enemy_first_route.inc>
+
+#define cannons_core_sonic_transform_motion_path_01 CosmicWall2pRailEnemyDispatchPathTag_01
+#define cannons_core_sonic_transform_motion_path_table_01 cosmic_wall_2p_transform_motion_path_table_01
+#define cannons_core_sonic_transform_motion_path_02 CosmicWall2pRailEnemyDispatchPathTag_02
+#define cannons_core_sonic_transform_motion_path_table_02 cosmic_wall_2p_transform_motion_path_table_02
+#define cannons_core_sonic_transform_motion_path_03 CosmicWall2pRailEnemyDispatchPathTag_03
+#define cannons_core_sonic_transform_motion_path_table_03 cosmic_wall_2p_transform_motion_path_table_03
+#define cannons_core_sonic_transform_motion_path_04 CosmicWall2pRailEnemyDispatchPathTag_04
+#define cannons_core_sonic_transform_motion_path_table_04 cosmic_wall_2p_transform_motion_path_table_04
+#define cannons_core_sonic_transform_motion_path_05 CosmicWall2pRailEnemyDispatchPathTag_05
+#define cannons_core_sonic_transform_motion_path_table_05 cosmic_wall_2p_transform_motion_path_table_05
+#define cannons_core_sonic_transform_motion_path_06 CosmicWall2pRailEnemyDispatchPathTag_06
+#define cannons_core_sonic_transform_motion_path_table_06 cosmic_wall_2p_transform_motion_path_table_06
+#define cannons_core_sonic_transform_motion_path_07 CosmicWall2pRailEnemyDispatchPathTag_07
+#define cannons_core_sonic_transform_motion_path_table_07 cosmic_wall_2p_transform_motion_path_table_07
+#define cannons_core_sonic_transform_motion_path_08 CosmicWall2pRailEnemyDispatchPathTag_08
+#define cannons_core_sonic_transform_motion_path_table_08 cosmic_wall_2p_transform_motion_path_table_08
+#define cannons_core_sonic_transform_motion_path_09 CosmicWall2pRailEnemyDispatchPathTag_09
+#define cannons_core_sonic_transform_motion_path_table_09 cosmic_wall_2p_transform_motion_path_table_09
+#define cannons_core_sonic_transform_motion_path_10 CosmicWall2pRailEnemyDispatchPathTag_10
+#define cannons_core_sonic_transform_motion_path_table_10 cosmic_wall_2p_transform_motion_path_table_10
+#define cannons_core_sonic_transform_motion_path_11 CosmicWall2pRailEnemyDispatchPathTag_11
+#define cannons_core_sonic_transform_motion_path_table_11 cosmic_wall_2p_transform_motion_path_table_11
+#define cannons_core_sonic_transform_motion_path_12 CosmicWall2pRailEnemyDispatchPathTag_12
+#define CannonsCoreSonicChainEnemyPathTable cosmic_wall_2p_path_enemy_first_route_path_table
+#include "src/OBJECT/shared/assets/enemy/path/path_enemy_alt_routes.inc"
+
+#include "samt/ninja/njmotion.h"
+
+NJS_MKEY_F cosmic_wall_2p_path_enemy_routes_vector_keys[2] = {
+ASSET_cosmic_wall_2p_path_enemy_routes_vector_keys
+};
+
+NJS_MKEY_A cosmic_wall_2p_path_enemy_routes_angle_keys_01[2] = {
+ASSET_cosmic_wall_2p_path_enemy_routes_angle_keys_01
+};
+
+NJS_MKEY_A cosmic_wall_2p_path_enemy_routes_angle_keys_02[5] = {
+ASSET_cosmic_wall_2p_path_enemy_routes_angle_keys_02
+};
+
+NJS_MKEY_A cosmic_wall_2p_path_enemy_routes_angle_keys_03[4] = {
+ASSET_cosmic_wall_2p_path_enemy_routes_angle_keys_03
+};
+
+NJS_MKEY_A cosmic_wall_2p_path_enemy_routes_angle_keys_04[5] = {
+ASSET_cosmic_wall_2p_path_enemy_routes_angle_keys_04
+};
+
+NJS_MDATA2 cosmic_wall_2p_path_enemy_routes_motion_tracks[5] = {
+#include "assets/stg53D/cosmic_wall_2p_path_enemy_routes_motion_tracks.inc"
+    { cosmic_wall_2p_path_enemy_routes_motion_tracks_fields_0(cosmic_wall_2p_path_enemy_routes_vector_keys, NULL) },
+    { cosmic_wall_2p_path_enemy_routes_motion_tracks_fields_1(NULL, cosmic_wall_2p_path_enemy_routes_angle_keys_01) },
+    { cosmic_wall_2p_path_enemy_routes_motion_tracks_fields_2(NULL, cosmic_wall_2p_path_enemy_routes_angle_keys_02) },
+    { cosmic_wall_2p_path_enemy_routes_motion_tracks_fields_3(NULL, cosmic_wall_2p_path_enemy_routes_angle_keys_03) },
+    { cosmic_wall_2p_path_enemy_routes_motion_tracks_fields_4(NULL, cosmic_wall_2p_path_enemy_routes_angle_keys_04) },
+};
+
+NJS_MOTION cosmic_wall_2p_path_enemy_routes_motion = {
+#include "assets/stg53D/cosmic_wall_2p_path_enemy_routes_motion.inc"
+    cosmic_wall_2p_path_enemy_routes_motion_fields_0(cosmic_wall_2p_path_enemy_routes_motion_tracks)
+};
+
+#include "assets/stg53D/path_enemy_routes_part_02.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+NJS_VECTOR cosmic_wall_2p_scene_motion_keys_vectors_01[68] = {
+ASSET_cosmic_wall_2p_scene_motion_keys_vectors_01
+};
+
+NJS_VECTOR cosmic_wall_2p_scene_motion_keys_vectors_02[68] = {
+ASSET_cosmic_wall_2p_scene_motion_keys_vectors_02
+};
+
+NJS_VECTOR cosmic_wall_2p_scene_motion_keys_vectors_03[68] = {
+ASSET_cosmic_wall_2p_scene_motion_keys_vectors_03
+};
+
+NJS_VECTOR cosmic_wall_2p_scene_motion_keys_vectors_04[68] = {
+ASSET_cosmic_wall_2p_scene_motion_keys_vectors_04
+};
+
+NJS_MKEY_P cosmic_wall_2p_scene_motion_keys_shape_keys[4] = {
+#include "assets/stg53D/cosmic_wall_2p_scene_motion_keys_shape_keys.inc"
+    { cosmic_wall_2p_scene_motion_keys_shape_keys_fields_0(cosmic_wall_2p_scene_motion_keys_vectors_01) },
+    { cosmic_wall_2p_scene_motion_keys_shape_keys_fields_1(cosmic_wall_2p_scene_motion_keys_vectors_02) },
+    { cosmic_wall_2p_scene_motion_keys_shape_keys_fields_2(cosmic_wall_2p_scene_motion_keys_vectors_03) },
+    { cosmic_wall_2p_scene_motion_keys_shape_keys_fields_3(cosmic_wall_2p_scene_motion_keys_vectors_04) },
+};
+
+NJS_MDATA2 cosmic_wall_2p_scene_motion_keys_motion_tracks[5] = {
+#include "assets/stg53D/cosmic_wall_2p_scene_motion_keys_motion_tracks.inc"
+    { cosmic_wall_2p_scene_motion_keys_motion_tracks_fields_0(cosmic_wall_2p_scene_motion_keys_shape_keys, NULL) },
+    { cosmic_wall_2p_scene_motion_keys_motion_tracks_fields_1(NULL, NULL) },
+    { cosmic_wall_2p_scene_motion_keys_motion_tracks_fields_2(NULL, NULL) },
+    { cosmic_wall_2p_scene_motion_keys_motion_tracks_fields_3(NULL, NULL) },
+    { cosmic_wall_2p_scene_motion_keys_motion_tracks_fields_4(NULL, NULL) },
+};
+
+#include "assets/stg53D/rail_enemy_display.inc"
+
+#define RailEnemyPolygonCommands cosmic_wall_2p_chunk_scene_polygons_05
+#define RailEnemyTextures cosmic_wall_2p_chunk_scene_texture_list
+#define RailEnemyModel cosmic_wall_2p_chunk_scene_object_05
+#define RailEnemyMotion cosmic_wall_2p_path_enemy_routes_motion
+#define RailEnemyShape CosmicWall2pRailEnemyDispatchMotion
+#else
+#define RailEnemyExecute EnemyPathChaos
+
+
+#define RailEnemyEnterDeadOutMode RailEnemySetDeadMode
+#define PathChainEnemyDeadOut RailEnemyDeadOut
+
+#include <common/chain_enemy_work.h>
+#include <samt/sonic/c_colli.h>
+#include <samt/sonic/player.h>
+
+extern NJS_MDATA2 cosmic_wall_2p_scene_motion_keys_motion_tracks[5];
+extern NJS_MOTION cosmic_wall_2p_path_enemy_routes_motion;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_01;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_02;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_03;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_04;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_05;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_06;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_07;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_08;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_09;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_10;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_11;
+extern PATH_TAG CosmicWall2pRailEnemyDispatchPathTag_12;
+
+NJS_MOTION CosmicWall2pRailEnemyDispatchMotion = {
+#include "assets/stg53D/CosmicWall2pRailEnemyDispatchMotion.inc"
+    CosmicWall2pRailEnemyDispatchMotion_fields_0(cosmic_wall_2p_scene_motion_keys_motion_tracks)
+};
+
+CCL_INFO CosmicWall2pRailEnemyDispatchCollisionShapes[2] = {
+ASSET_CosmicWall2pRailEnemyDispatchCollisionShapes
+};
+
+PATH_TAG *CosmicWall2pRailEnemyDispatchPathPointers[12] = {
+    &CosmicWall2pRailEnemyDispatchPathTag_01, &CosmicWall2pRailEnemyDispatchPathTag_02, &CosmicWall2pRailEnemyDispatchPathTag_03, &CosmicWall2pRailEnemyDispatchPathTag_04,
+    &CosmicWall2pRailEnemyDispatchPathTag_05, &CosmicWall2pRailEnemyDispatchPathTag_06, &CosmicWall2pRailEnemyDispatchPathTag_07, &CosmicWall2pRailEnemyDispatchPathTag_08,
+    &CosmicWall2pRailEnemyDispatchPathTag_09, &CosmicWall2pRailEnemyDispatchPathTag_10, &CosmicWall2pRailEnemyDispatchPathTag_11, &CosmicWall2pRailEnemyDispatchPathTag_12,
+};
+
+EnemyMotionEntry CosmicWall2pRailEnemyDispatchEnemyMotionEntryValues[1] = {
+#include "assets/stg53D/CosmicWall2pRailEnemyDispatchEnemyMotionEntryValues.inc"
+    { CosmicWall2pRailEnemyDispatchEnemyMotionEntryValues_fields_0(&cosmic_wall_2p_path_enemy_routes_motion) },
+};
+
+#endif

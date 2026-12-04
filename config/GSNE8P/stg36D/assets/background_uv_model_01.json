@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_background_uv_model_01_background_uvkeys!.data:0x41818",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A6_R_s16_s16_E_E",
+      "name": "ASSET_cannons_core_tails_background_uv_model_01_background_uvkeys"
+    },
+    {
+      "symbol": "cannons_core_tails_background_uv_model_01_vertices!.data:0x4189c",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_tails_background_uv_model_01_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_background_object_01_model_polygon_commands!.data:0x4185c",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_cannons_core_tails_background_object_01_model_polygon_commands"
+    }
+  ]
+}

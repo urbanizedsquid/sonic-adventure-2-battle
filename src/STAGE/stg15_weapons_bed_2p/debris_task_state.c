@@ -1,0 +1,4 @@
+#include <STAGE/stg15_weapons_bed_2p_debris_private.h>
+
+Stage15Debris *weapons_bed_2p_debris_task_state_word_state;
+task *weapons_bed_2p_debris_task_state_task;

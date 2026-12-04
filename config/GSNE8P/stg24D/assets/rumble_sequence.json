@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_rumble_sequence_runtime_data_signed_words!.data:0x74124",
+      "format": "asset:s32",
+      "name": "ASSET_eternal_engine_rumble_sequence_runtime_data_signed_words"
+    }
+  ]
+}

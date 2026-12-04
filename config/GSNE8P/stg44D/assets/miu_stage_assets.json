@@ -1,0 +1,384 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_01!.data:0x2a2d8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_03!.data:0x2ad00",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_03_01!.data:0x2aaa4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_03_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_03_02!.data:0x2b78c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_03_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_03_03!.data:0x2c3fc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_03_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_03_04!.data:0x2d03c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_03_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_04!.data:0x2af94",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_06!.data:0x2ba00",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_06"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_07!.data:0x2bc84",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_07"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_09!.data:0x2c640",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_09"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_10!.data:0x2c8c4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_10"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_12!.data:0x2d280",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_12"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_01!.data:0x2a340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_miu_stage_display_list_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_03!.data:0x2ad60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_stage_display_list_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_04!.data:0x2b000",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_miu_stage_display_list_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_06!.data:0x2ba60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_stage_display_list_06"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_07!.data:0x2bce0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_miu_stage_display_list_07"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_09!.data:0x2c6a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_stage_display_list_09"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_10!.data:0x2c920",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_miu_stage_display_list_10"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_12!.data:0x2d2e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_stage_display_list_12"
+    },
+    {
+      "symbol": "mad_space_miu_stage_materials!.data:0x2d36c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_materials"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_01_01!.data:0x2aa94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_01_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_01_02!.data:0x2b77c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_01_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_01_03!.data:0x2c3ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_01_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_01_04!.data:0x2d02c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_01_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_02!.data:0x2aa44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_02_01!.data:0x2aa9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_02_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_02_02!.data:0x2b784",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_02_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_02_03!.data:0x2c3f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_02_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_02_04!.data:0x2d034",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_02_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_05!.data:0x2b72c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_05"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_08!.data:0x2c39c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_08"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_materials_11!.data:0x2cfdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_miu_stage_mesh_materials_11"
+    },
+    {
+      "symbol": "mad_space_miu_stage_mesh_sets_polygon_indices!.data:0x2d380",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_mad_space_miu_stage_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_01!.data:0x2a220",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_mad_space_miu_stage_colors_01_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_02!.data:0x2a748",
+      "format": "asset:Uint32:69",
+      "name": "ASSET_mad_space_miu_stage_colors_01_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_03!.data:0x2aedc",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_mad_space_miu_stage_colors_01_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_04!.data:0x2b420",
+      "format": "asset:Uint32:71",
+      "name": "ASSET_mad_space_miu_stage_colors_01_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_05!.data:0x2bbcc",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_mad_space_miu_stage_colors_01_05"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_06!.data:0x2c0c4",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_mad_space_miu_stage_colors_01_06"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_07!.data:0x2c80c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_mad_space_miu_stage_colors_01_07"
+    },
+    {
+      "symbol": "mad_space_miu_stage_colors_01_08!.data:0x2cd04",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_mad_space_miu_stage_colors_01_08"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_01_01!.data:0x2ab60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_miu_stage_display_list_01_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_01_02!.data:0x2b840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_miu_stage_display_list_01_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_01_03!.data:0x2c4c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_miu_stage_display_list_01_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_01_04!.data:0x2d100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_miu_stage_display_list_01_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_02!.data:0x2aac0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_miu_stage_display_list_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_02_01!.data:0x2aba0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_stage_display_list_02_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_02_02!.data:0x2b880",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_miu_stage_display_list_02_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_02_03!.data:0x2c500",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_stage_display_list_02_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_02_04!.data:0x2d140",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_stage_display_list_02_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_03_01!.data:0x2abc0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_mad_space_miu_stage_display_list_03_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_03_02!.data:0x2b8c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_mad_space_miu_stage_display_list_03_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_03_03!.data:0x2c520",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_miu_stage_display_list_03_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_03_04!.data:0x2d160",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_miu_stage_display_list_03_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_05!.data:0x2b7a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_miu_stage_display_list_05"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_08!.data:0x2c420",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_miu_stage_display_list_08"
+    },
+    {
+      "symbol": "mad_space_miu_stage_display_list_11!.data:0x2d060",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_miu_stage_display_list_11"
+    },
+    {
+      "symbol": "mad_space_miu_stage_normals!.data:0x2d4e8",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_mad_space_miu_stage_normals"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_01!.data:0x2a190",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_mad_space_miu_stage_positions_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_02!.data:0x2a40c",
+      "format": "asset:NJS_POINT3:69",
+      "name": "ASSET_mad_space_miu_stage_positions_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_03!.data:0x2ae4c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_mad_space_miu_stage_positions_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_04!.data:0x2b0cc",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_mad_space_miu_stage_positions_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_05!.data:0x2bb3c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_mad_space_miu_stage_positions_05"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_06!.data:0x2bdac",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_mad_space_miu_stage_positions_06"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_07!.data:0x2c77c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_mad_space_miu_stage_positions_07"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_08!.data:0x2c9ec",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_mad_space_miu_stage_positions_08"
+    },
+    {
+      "symbol": "mad_space_miu_stage_positions_09!.data:0x2d3e0",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_mad_space_miu_stage_positions_09"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_01!.data:0x2a250",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_01"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_02!.data:0x2a85c",
+      "format": "asset:NJS_TEX:106",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_02"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_03!.data:0x2af0c",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_03"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_04!.data:0x2b53c",
+      "format": "asset:NJS_TEX:108",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_04"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_05!.data:0x2bbfc",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_05"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_06!.data:0x2c1cc",
+      "format": "asset:NJS_TEX:100",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_06"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_07!.data:0x2c83c",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_07"
+    },
+    {
+      "symbol": "mad_space_miu_stage_uvs_02_08!.data:0x2ce0c",
+      "format": "asset:NJS_TEX:100",
+      "name": "ASSET_mad_space_miu_stage_uvs_02_08"
+    }
+  ]
+}

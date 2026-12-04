@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_omochao_hint_parameters!.rodata:0x1c68",
+      "format": "asset:float:2",
+      "name": "ASSET_big_foot_omochao_hint_parameters"
+    }
+  ]
+}

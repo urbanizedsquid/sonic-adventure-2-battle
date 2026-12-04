@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "throwable_object_initial_collision_shapes!.data:0xb2b30",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_shared_savepoint_and_spring_model_data_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "opacity_chunk_small_scale_collision_shape!.data:0xb2bc0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_savepoint_and_spring_model_data_collision_shapes_copy_2"
+    }
+  ]
+}

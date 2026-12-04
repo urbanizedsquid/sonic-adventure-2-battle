@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "mini_event_voice_key_table!.data:0x80185b20",
+      "format": "asset:Fields_R_s32_s32_E:721",
+      "name": "ASSET_mini_event_voice_key_table"
+    }
+  ]
+}

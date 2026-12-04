@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "__CARDVendorID!.sdata:0x803ad788",
+      "format": "asset:u16",
+      "name": "ASSET___CARDVendorID"
+    }
+  ]
+}

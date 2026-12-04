@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "EventEditorDisplayViewsDoubleConstant_02!.rodata:0x40",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_EventEditorDisplayViewsDoubleConstant_02"
+    },
+    {
+      "symbol": "EventEditorDisplayViewsDoubleConstant_03!.rodata:0x48",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_EventEditorDisplayViewsDoubleConstant_03"
+    },
+    {
+      "symbol": "EventEditorDisplayViewsFloatConstant_01!.rodata:0x20",
+      "format": "asset:f32",
+      "name": "ASSET_EventEditorDisplayViewsFloatConstant_01"
+    },
+    {
+      "symbol": "EventEditorDisplayViewsFloatConstant_02!.rodata:0x24",
+      "format": "asset:f32",
+      "name": "ASSET_EventEditorDisplayViewsFloatConstant_02"
+    },
+    {
+      "symbol": "EventEditorDisplayViewsFloatConstant_03!.rodata:0x28",
+      "format": "asset:f32",
+      "name": "ASSET_EventEditorDisplayViewsFloatConstant_03"
+    },
+    {
+      "symbol": "EventEditorDisplayViewsFloatConstant_04!.rodata:0x2c",
+      "format": "asset:f32",
+      "name": "ASSET_EventEditorDisplayViewsFloatConstant_04"
+    },
+    {
+      "symbol": "EventEditorDisplayViewsFloatConstant_05!.rodata:0x38",
+      "format": "asset:f32",
+      "name": "ASSET_EventEditorDisplayViewsFloatConstant_05"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+#include <samt/core.h>
+#include <samt/sonic/player.h>
+#include <samt/ninja/njchunk.h>
+#include <samt/ninja/njmatrix.h>
+#include <samt/ninja/njtexture.h>
+void OnControl3D(u32);
+void OffControl3D(u32);
+void SaveControl3D(void);
+void SaveConstantAttr(void);
+void LoadConstantAttr(void);
+void LoadControl3D(void);
+void gjSetRenderControlMask(u32,u32);
+s32 njCnkDrawDirectModel(NJS_CNK_MODEL *);
+extern NJS_TEXLIST dry_lagoon_lagoon_water_texture_models_texture_list;
+extern NJS_CNK_OBJECT dry_lagoon_lagoon_water_texture_models_chunk_object_1;
+extern NJS_CNK_OBJECT dry_lagoon_lagoon_water_texture_models_chunk_object_2;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_1;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_2;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_3;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_4;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_5;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_6;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_7;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_8;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_9;
+extern NJS_CNK_OBJECT dry_lagoon_stage_status_texture_draw_chunk_object_10;

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "gbaJoyBootHandshakeParameters!.data:0x801de048",
+      "format": "asset:u8:45",
+      "name": "ASSET_gbaJoyBootHandshakeParameters"
+    }
+  ]
+}

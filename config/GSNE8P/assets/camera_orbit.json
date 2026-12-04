@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "klamathCameraHeightOffsetFactor!.sdata2:0x803b0208",
+      "format": "asset:f32",
+      "name": "ASSET_klamathCameraHeightOffsetFactor"
+    },
+    {
+      "symbol": "camera_mode_bossklamath_float_one!.sdata2:0x803b0204",
+      "format": "asset:f32",
+      "name": "ASSET_camera_mode_bossklamath_float_one"
+    },
+    {
+      "symbol": "camera_mode_bossklamath_float_zero!.sdata2:0x803b0200",
+      "format": "asset:f32",
+      "name": "ASSET_camera_mode_bossklamath_float_zero"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_timed_burst_models_model_polygon_commands!.data:0xde190",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_cannons_core_knuckles_timed_burst_models_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_timed_burst_models_vertex_commands!.data:0xde3bc",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_knuckles_timed_burst_models_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,239 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_1_model_vertices!.data:0x226fa0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_2_model_polygons!.data:0x22741c",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_2_model_vertices!.data:0x2283b0",
+      "format": "asset:CnkNormalStream232",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_3_model_polygons!.data:0x2299cc",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_3_model_vertices!.data:0x229a28",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_4_model_polygons!.data:0x229b2c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_4_model_vertices!.data:0x229c9c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_5_model_polygons!.data:0x229ec0",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_5_model_vertices!.data:0x22a214",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_6_model_polygons!.data:0x22a618",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_6_model_vertices!.data:0x22a674",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_7_model_polygons!.data:0x22a778",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_7_model_vertices!.data:0x22a8e8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_8_model_polygons!.data:0x22ab0c",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_8_model_vertices!.data:0x22b800",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_9_model_polygons!.data:0x22ca2c",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_9_model_vertices!.data:0x22d024",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_10_model_polygons!.data:0x22da40",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_10_model_vertices!.data:0x22e118",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_11_model_polygons!.data:0x22ebdc",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_11_model_vertices!.data:0x22ecdc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_12_model_polygons!.data:0x22ef78",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_12_model_vertices!.data:0x22f570",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_13_model_polygons!.data:0x22fefc",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_13_model_vertices!.data:0x2305ec",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_14_model_polygons!.data:0x231008",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_14_model_vertices!.data:0x231420",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_15_model_polygons!.data:0x231bb4",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_15_model_vertices!.data:0x232088",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_16_model_polygons!.data:0x23284c",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_16_model_vertices!.data:0x2329a0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_17_model_polygons!.data:0x232c3c",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_17_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_17_model_vertices!.data:0x233468",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_17_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_18_model_polygons!.data:0x2340f4",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_18_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_18_model_vertices!.data:0x2348b0",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_18_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_19_model_polygons!.data:0x2350ec",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_19_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_19_model_vertices!.data:0x2352f0",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_19_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_20_model_polygons!.data:0x2358bc",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_20_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_20_model_vertices!.data:0x235a6c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_20_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_21_model_polygons!.data:0x235c48",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_21_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_21_model_vertices!.data:0x235dc0",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_21_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_22_model_polygons!.data:0x2361dc",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_22_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_22_model_vertices!.data:0x2363e8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_22_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_23_model_polygons!.data:0x2366b4",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_23_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_23_model_vertices!.data:0x2371e4",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_23_model_vertices"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_24_model_polygons!.data:0x238740",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_24_model_polygons"
+    },
+    {
+      "symbol": "city_escape_upgrade_effect_geometry_chunk_object_24_model_vertices!.data:0x2393b0",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_city_escape_upgrade_effect_geometry_chunk_object_24_model_vertices"
+    }
+  ]
+}

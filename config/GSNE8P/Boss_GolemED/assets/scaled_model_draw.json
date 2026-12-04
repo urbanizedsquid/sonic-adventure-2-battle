@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_golem_rumble_duration!.data:0x168",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_golem_rumble_duration"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_rumble_frequency!.data:0x164",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_golem_rumble_frequency"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_rumble_intensity!.data:0x160",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_golem_rumble_intensity"
+    },
+    {
+      "symbol": "eggmanGolemSmokeYawRange!.rodata:0xc8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_rodata_C8"
+    },
+    {
+      "symbol": "eggmanGolemSmokeDegreeToAngle!.rodata:0xc4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_rodata_C4"
+    },
+    {
+      "symbol": "eggmanGolemSmokePitchRange!.rodata:0xd0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_rodata_D0"
+    },
+    {
+      "symbol": "egg_golem_eggman_scaled_model_draw_float_zero!.rodata:0xc0",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_eggman_scaled_model_draw_float_zero"
+    }
+  ]
+}

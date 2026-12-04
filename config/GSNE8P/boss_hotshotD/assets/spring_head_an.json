@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_vertex_arrays_1_components!.data:0x1f724",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_vertex_arrays_2_components!.data:0x1f8ec",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_vertex_arrays_3_components!.data:0x1fab4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_ginja_materials_1!.data:0x1fc34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_ginja_materials_1"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_ginja_materials_2!.data:0x1fc84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_ginja_materials_2"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_ginja_materials_3!.data:0x1fc8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_ginja_materials_3"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_bytes_1!.data:0x1fca0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_bytes_1"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_bytes_2!.data:0x1fdc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_bytes_2"
+    },
+    {
+      "symbol": "hot_shot_spring_head_and_support_models_bytes_3!.data:0x1fe20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_hot_shot_spring_head_and_support_models_bytes_3"
+    }
+  ]
+}

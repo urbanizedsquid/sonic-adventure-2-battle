@@ -1,0 +1,21 @@
+#if defined(SIKAKE_01_TEXTURE_MESH_COSMIC_WALL_2P)
+#include "src/STAGE/stg53_cosmic_wall_2p/assets/sikake_01_texture_mesh_stage_resources.inc"
+#endif
+
+#if defined(STG00_BASIC_TEST_SIKAKE_01_TEXTURE_MESH_SCOPED_BINDINGS)
+#define shared_sikake_01_texture_mesh_sikake_01_128_text basic_test_sikake_01_128_label_3
+#define green_forest_sikake_02_128_texture_name basic_test_sikake_02_128_label_3
+#define green_forest_sikake_03_64_texture_name basic_test_sikake_03_64_label
+#define shared_sikake_01_texture_mesh_texture_names basic_test_shared_sikake_01_texture_mesh_texture_names
+#define shared_chunk_scene_assets_chunk_models_1_polygon_commands shared_sikake_01_texture_mesh_signed_halfwords
+#endif
+
+/* Keep the Stage03 bindings for the shared provider. */
+#define shared_sikake_01_texture_mesh_signed_halfwords shared_chunk_scene_assets_chunk_models_1_polygon_commands
+#include "src/STAGE/shared/assets/scene/texture_banks/sikake_01_texture_mesh.inc"
+
+#if defined(SIKAKE_01_TEXTURE_MESH_COSMIC_WALL_2P)
+#define SIKAKE_01_TEXTURE_MESH_BOUND_RUNTIME
+#include "src/STAGE/stg53_cosmic_wall_2p/assets/sikake_01_texture_mesh_stage_resources.inc"
+#undef SIKAKE_01_TEXTURE_MESH_BOUND_RUNTIME
+#endif

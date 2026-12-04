@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pEnemyBulletDoubleConstant!.rodata:0xd78",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_PyramidCave2pEnemyBulletDoubleConstant"
+    },
+    {
+      "symbol": "PyramidCave2pEnemyBulletFloatConstant_01!.rodata:0xd70",
+      "format": "asset:f32",
+      "name": "ASSET_PyramidCave2pEnemyBulletFloatConstant_01"
+    },
+    {
+      "symbol": "PyramidCave2pEnemyBulletFloatConstant_02!.rodata:0xd80",
+      "format": "asset:f32",
+      "name": "ASSET_PyramidCave2pEnemyBulletFloatConstant_02"
+    },
+    {
+      "symbol": "PyramidCave2pEnemyBulletFloatConstant_03!.rodata:0xd84",
+      "format": "asset:f32",
+      "name": "ASSET_PyramidCave2pEnemyBulletFloatConstant_03"
+    },
+    {
+      "symbol": "PyramidCave2pEnemyBulletFloatValues!.rodata:0xd88",
+      "format": "asset:float:2",
+      "name": "ASSET_PyramidCave2pEnemyBulletFloatValues"
+    }
+  ]
+}

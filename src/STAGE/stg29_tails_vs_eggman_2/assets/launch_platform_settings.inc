@@ -1,0 +1,49 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "assets/stg29D/launch_platform.inc"
+#define LAUNCH_PLATFORM_SPRING_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_CACHE_TYPE s32
+#define SpringZero eggman_tails_2_launch_platform_float_values_1
+#define SpringCollision eggman_tails_2_launch_platform_collision_shapes_1
+#define SpringTextures eggman_tails_2_launch_platform_texture_list_1
+#define SpringBase eggman_tails_2_launch_platform_geometry_model_2
+#define SpringHead eggman_tails_2_launch_platform_geometry_model_1
+#define SpringImpulse eggman_tails_2_update_triple_spring_float_one
+#define SpringDamping tails_vs_eggman_2_spring_damping
+#define SpringStiffness eggman_tails_2_update_triple_spring_float_quarter
+#define DashPadPassesDepth CapturePointPassesDepth
+#define DashPadAnimatedModel eggman_tails_2_launch_platform_chunk_model_2
+#define DashPadMaterialAnimation eggman_tails_2_launch_platform_chunk_material_animation
+#define DashPadAnimatedTexture eggman_tails_2_launch_platform_texture_list_3
+#define DashPadBaseTexture eggman_tails_2_launch_platform_texture_list_2
+#define DashPadBaseModel eggman_tails_2_launch_platform_chunk_model_1
+#define DashPadCachedModel eggman_tails_2_launch_platform_pad_render_records
+#define DashPadCollision eggman_tails_2_launch_platform_collision_shapes_2
+#define DashPadUseCachedModel eggman_tails_2_launch_platform_signed_words
+#define DashPadDepthLimit tails_vs_eggman_2_dash_pad_depth_limit
+#define DashPadZeroVelocity eggman_tails_2_launch_platform_vec3_records
+#define DashPadZero eggman_tails_2_dash_pad_update_float_zero
+#define DashPadDefaultSpeed tails_vs_eggman_2_dash_pad_default_speed
+#define DashPadDefaultCooldown eggman_tails_2_launch_platform_float_values_2
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float eggman_tails_2_launch_platform_float_values_1[2] = {
+ASSET_eggman_tails_2_launch_platform_float_values_1
+};
+#else
+const float tails_vs_eggman_2_dash_pad_depth_limit =
+ASSET_lbl_29_rodata_600
+;
+const Vec3 eggman_tails_2_launch_platform_vec3_records = {
+ASSET_eggman_tails_2_launch_platform_vec3_records
+};
+const float eggman_tails_2_dash_pad_update_float_zero =
+ASSET_eggman_tails_2_dash_pad_update_float_zero
+;
+const float tails_vs_eggman_2_dash_pad_default_speed =
+ASSET_lbl_29_rodata_614
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float eggman_tails_2_launch_platform_float_values_2[2] = {
+ASSET_eggman_tails_2_launch_platform_float_values_2
+};
+#endif

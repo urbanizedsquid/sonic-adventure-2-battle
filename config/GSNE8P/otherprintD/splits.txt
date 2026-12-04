@@ -1,0 +1,32 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+otherprint/tiled_sprite.c:
+	.text       start:0x00000248 end:0x00000414
+	.rodata     start:0x00000000 end:0x00000010
+	.data       start:0x00000018 end:0x00000038 align:8
+
+
+otherprint/sega_logo.c:
+	.text       start:0x00000414 end:0x00000D2C
+	.rodata     start:0x00000010 end:0x00000020
+	.data       start:0x00000038 end:0x000003CC
+
+otherprint/tento_ending.c:
+	.text       start:0x00000D2C end:0x00000F38
+	.rodata     start:0x00000020 end:0x00000030
+	.data       start:0x000003D0 end:0x00000554
+
+otherprint/module_control.c:
+	.text       start:0x00000000 end:0x00000248 align:4
+	.data       start:0x00000000 end:0x00000018 align:8
+	.bss        start:0x00000000 end:0x00000018 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/otherprintD/auto_00_000001B0_text.c; complete allocated sections retained.
+otherprint/staff_roll_resources.c:
+	.data       start:0x00000558 end:0x00001010

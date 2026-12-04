@@ -1,0 +1,214 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_01_02!.data:0xd7d24",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_01_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_02_02!.data:0xd7d44",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_02_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_03_02!.data:0xd7dd4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_03_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_04_02!.data:0xd7e44",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_04_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vector_keys_01!.data:0xd7cb4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vector_keys_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vector_keys_02!.data:0xd7db4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vector_keys_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_01_model_polygon_commands!.data:0xd20f8",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_01_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_01!.data:0xd2468",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_02_model_polygon_commands!.data:0xd28cc",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_02_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_02!.data:0xd2ca8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_03_model_polygon_commands!.data:0xd322c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_03_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_03!.data:0xd3494",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_model_04_polygon_commands!.data:0xd3850",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_model_04_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_04!.data:0xd3934",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_04"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_01_01!.data:0xd3a98",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_01_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_02_01!.data:0xd3ae8",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_02_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_03_01!.data:0xd3b58",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_03_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_04_01!.data:0xd3bf4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_04_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_05!.data:0xd3c34",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_05"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_06!.data:0xd3c74",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_06"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_07!.data:0xd3cb4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_07"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_08!.data:0xd3cf4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_08"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_09!.data:0xd3d34",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_09"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_04_model_polygon_commands!.data:0xd3e30",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_04_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_05!.data:0xd41a0",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_05"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_05_model_polygon_commands!.data:0xd4604",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_05_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_06!.data:0xd49e0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_06"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_06_model_polygon_commands!.data:0xd4f64",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_06_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_07!.data:0xd51cc",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_07"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_07_model_polygon_commands!.data:0xd5588",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_07_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_08!.data:0xd566c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_08"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_09!.data:0xd57d0",
+      "format": "asset:Sint16:424",
+      "name": "ASSET_chain_enemy_signed_halfword_09"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_vertex_commands_09!.data:0xd5b20",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_vertex_commands_09"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_float_keys_01!.data:0xd61ac",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_float_keys_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_10!.data:0xd626c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_10"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_11!.data:0xd632c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_11"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_float_keys_02!.data:0xd63ec",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_float_keys_02"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_12!.data:0xd64ac",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_12"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_models_and_motions_angle_keys_13!.data:0xd656c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_meteor_herd_chain_enemy_models_and_motions_angle_keys_13"
+    },
+    {
+      "symbol": "meteor_herd_seven_key_vector_motion_vectors_01!.data:0xd6678",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_meteor_herd_seven_key_vector_motion_vectors_01"
+    },
+    {
+      "symbol": "meteor_herd_seven_key_vector_motion_vectors_02!.data:0xd6990",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_meteor_herd_seven_key_vector_motion_vectors_02"
+    },
+    {
+      "symbol": "meteor_herd_seven_key_vector_motion_vectors_03!.data:0xd6ca8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_meteor_herd_seven_key_vector_motion_vectors_03"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_float_01!.data:0x20b04c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_01"
+    }
+  ]
+}

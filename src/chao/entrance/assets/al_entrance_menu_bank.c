@@ -1,0 +1,34 @@
+#include "assets/ChaoStgEntrance/al_entrance_menu_bank.inc"
+
+#include <chao/entrance_ui_private.h>
+
+size_assert(EntranceAtlasFrames, 0x64);
+
+s32 ChaostgentranceAlEntranceMenuBankSignedWordValues_01[12] = {
+ASSET_ChaostgentranceAlEntranceMenuBankSignedWordValues_01
+};
+s32 ChaostgentranceAlEntranceMenuBankSignedWordValues_02[4] = {
+ASSET_ChaostgentranceAlEntranceMenuBankSignedWordValues_02
+};
+s32 ChaostgentranceAlEntranceMenuBankSignedWordValues_03[4] = {
+ASSET_ChaostgentranceAlEntranceMenuBankSignedWordValues_03
+};
+EntranceAtlasFrames ChaostgentranceAlEntranceMenuBankEntranceAtlasFrames[2] = {
+ASSET_ChaostgentranceAlEntranceMenuBankEntranceAtlasFrames
+};
+
+f32 ChaostgentranceAlEntranceMenuBankFloatValue_01 =
+ASSET_ChaostgentranceAlEntranceMenuBankFloatValue_01
+;
+f32 ChaostgentranceAlEntranceMenuBankFloatValue_02 =
+ASSET_ChaostgentranceAlEntranceMenuBankFloatValue_02
+;
+AL_PARAMETER_COLOR ChaostgentranceAlEntranceMenuBankAlParameterColor_01 = {
+ASSET_ChaostgentranceAlEntranceMenuBankAlParameterColor_01
+};
+AL_PARAMETER_COLOR ChaostgentranceAlEntranceMenuBankAlParameterColor_02 = {
+ASSET_ChaostgentranceAlEntranceMenuBankAlParameterColor_02
+};
+NJS_TEXANIM ChaostgentranceAlEntranceMenuBankTextureAnimationValues[11] = {
+ASSET_ChaostgentranceAlEntranceMenuBankTextureAnimationValues
+};

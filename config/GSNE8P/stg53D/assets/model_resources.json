@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "cosmicwall_2p_model_float_value!.data:0x21d10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_21D10"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_float_value_2!.data:0x21d14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_21D14"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_float_value_3!.data:0x21d28",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_21D28"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_float_value_4!.data:0x21d2c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_21D2C"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_float_value_5!.data:0x21d30",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_21D30"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_wall2_p_background_display_scale_xyz!.data:0x21d34",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_53_data_21D34"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_lighting_values!.data:0x21c60",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_cosmic_wall_2p_model_lighting_values"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_integer_value!.data:0x21d18",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_53_data_21D18"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_integer_value_2!.data:0x21d1c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_53_data_21D1C"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_integer_value_3!.data:0x21d20",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_53_data_21D20"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_integer_value_4!.data:0x21d24",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_53_data_21D24"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_02_materials!.data:0x21b58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_model_02_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_02_normals!.data:0x21bc0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_2p_model_02_normals"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_02_positions!.data:0x21b90",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_2p_model_02_positions"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list!.data:0x1ee60",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_01!.data:0x1ef80",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_02!.data:0x1f080",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_03!.data:0x1f160",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_04!.data:0x1f340",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_05!.data:0x1f4a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_06!.data:0x1f5a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_07!.data:0x1f620",
+      "format": "asset:Uint8:992",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_08!.data:0x1fa00",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_09!.data:0x1fca0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_09"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_10!.data:0x1fe60",
+      "format": "asset:Uint8:768",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_10"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_11!.data:0x20160",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_11"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_12!.data:0x20380",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_12"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_13!.data:0x20460",
+      "format": "asset:Uint8:896",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_13"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_14!.data:0x207e0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_14"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_15!.data:0x209a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_15"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_16!.data:0x20ac0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_16"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_17!.data:0x20c20",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_17"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_18!.data:0x20d80",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_18"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_19!.data:0x20f40",
+      "format": "asset:Uint8:1216",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_19"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_20!.data:0x21400",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_20"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_21!.data:0x214a0",
+      "format": "asset:Uint8:832",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_21"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_22!.data:0x217e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_22"
+    },
+    {
+      "symbol": "cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_23!.data:0x218c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_2p_model_01_opaque_mesh_sets_display_list_23"
+    }
+  ]
+}

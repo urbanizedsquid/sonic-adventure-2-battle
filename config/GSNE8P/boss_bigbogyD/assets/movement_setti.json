@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_movement_settings_bytes!.data:0x200",
+      "format": "asset:u8",
+      "name": "ASSET_king_boom_boo_movement_settings_bytes"
+    },
+    {
+      "symbol": "king_boom_boo_movement_settings_parameters!.data:0x234",
+      "format": "asset:f32:45",
+      "name": "ASSET_king_boom_boo_movement_settings_parameters"
+    }
+  ]
+}

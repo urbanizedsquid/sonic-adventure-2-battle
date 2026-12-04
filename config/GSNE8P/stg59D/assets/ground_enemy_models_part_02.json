@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_01_model_polygon_commands!.data:0x105ca8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_vertex_commands_01!.data:0x105df4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_02_model_polygon_commands!.data:0x106090",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_vertex_commands_02!.data:0x1061ec",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_03_model_polygon_commands!.data:0x106458",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_vertex_commands_03!.data:0x106618",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_vertex_commands_03"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_04_model_polygon_commands!.data:0x1068b4",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_vertex_commands_04!.data:0x106a4c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_vertex_commands_04"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_05_model_polygon_commands!.data:0x106cb8",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_vertex_commands_05!.data:0x106dc0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_vertex_commands_05"
+    },
+    {
+      "symbol": "death_chamber_2p_textured_ground_enemy_chunk_model_01_polygon_commands!.data:0x106f9c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_59_data_106F9C"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_vertex_commands_06!.data:0x10710c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_vertex_commands_06"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_float_keys_01!.data:0x107408",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_float_keys_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_float_keys_02!.data:0x107428",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_float_keys_02"
+    },
+    {
+      "symbol": "death_chamber_2p_ground_enemy_models_float_keys_03!.data:0x107448",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_2p_ground_enemy_models_float_keys_03"
+    }
+  ]
+}

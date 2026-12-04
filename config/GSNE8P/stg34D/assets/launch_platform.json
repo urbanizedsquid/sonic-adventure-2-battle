@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreSonicDashPadDepthLimit!.rodata:0x8a0",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicDashPadDepthLimit"
+    },
+    {
+      "symbol": "CannonsCoreSonicLaunchPlatformFloatConstant_01!.rodata:0x8b0",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicLaunchPlatformFloatConstant_01"
+    },
+    {
+      "symbol": "CannonsCoreSonicLaunchPlatformFloatConstant_02!.rodata:0x8b4",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicLaunchPlatformFloatConstant_02"
+    },
+    {
+      "symbol": "CannonsCoreSonicLaunchPlatformVectors!.rodata:0x8a4",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_CannonsCoreSonicLaunchPlatformVectors"
+    },
+    {
+      "symbol": "CannonsCoreSonicLaunchPlatformFloatValues_01!.rodata:0x898",
+      "format": "asset:float:2",
+      "name": "ASSET_CannonsCoreSonicLaunchPlatformFloatValues_01"
+    },
+    {
+      "symbol": "CannonsCoreSonicLaunchPlatformFloatValues_02!.rodata:0x8b8",
+      "format": "asset:float:2",
+      "name": "ASSET_CannonsCoreSonicLaunchPlatformFloatValues_02"
+    }
+  ]
+}

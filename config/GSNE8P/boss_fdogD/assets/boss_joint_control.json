@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "JointAngleUnitsPerRadian!.rodata:0x1ad8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_JointAngleUnitsPerRadian"
+    }
+  ]
+}

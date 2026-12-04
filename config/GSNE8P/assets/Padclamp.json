@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ClampRegion!.sdata:0x803ad5f8",
+      "format": "asset:Fields_R_u8_u8_s8_s8_s8_s8_s8_s8_E",
+      "name": "ASSET_ClampRegion"
+    }
+  ]
+}

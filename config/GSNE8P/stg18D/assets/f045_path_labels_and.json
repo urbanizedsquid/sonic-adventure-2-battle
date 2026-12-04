@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_paths_cen_5_3f_5_3f_5_3f_name!.data:0xddde0",
+      "format": "asset:u8:24",
+      "name": "ASSET_emerald_paths_cen_5_3f_5_3f_5_3f_name"
+    },
+    {
+      "symbol": "emerald_paths_characters_01!.data:0xddd68",
+      "format": "asset:u8:11",
+      "name": "ASSET_emerald_paths_characters_01"
+    },
+    {
+      "symbol": "emerald_paths_characters_02!.data:0xddd74",
+      "format": "asset:u8:11",
+      "name": "ASSET_emerald_paths_characters_02"
+    },
+    {
+      "symbol": "emerald_paths_characters_03!.data:0xddd80",
+      "format": "asset:u8:8",
+      "name": "ASSET_emerald_paths_characters_03"
+    },
+    {
+      "symbol": "emerald_paths_characters_04!.data:0xddd88",
+      "format": "asset:u8:8",
+      "name": "ASSET_emerald_paths_characters_04"
+    },
+    {
+      "symbol": "emerald_paths_characters_05!.data:0xdddc0",
+      "format": "asset:u8:15",
+      "name": "ASSET_emerald_paths_characters_05"
+    },
+    {
+      "symbol": "emerald_paths_characters_06!.data:0xdddd0",
+      "format": "asset:u8:16",
+      "name": "ASSET_emerald_paths_characters_06"
+    },
+    {
+      "symbol": "emerald_paths_collision_shapes!.data:0xddd90",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_emerald_paths_collision_shapes"
+    }
+  ]
+}

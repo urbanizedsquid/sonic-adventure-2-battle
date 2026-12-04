@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_chunk_model_polygons!.data:0xc3bfc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_spring_effect_chunk_geometry_mesh_01_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_eggman_chunk_model_vertices!.data:0xc3cbc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_spring_effect_chunk_geometry_mesh_01_vertices"
+    }
+  ]
+}

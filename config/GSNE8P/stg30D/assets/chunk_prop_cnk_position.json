@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_prop_cnk_position_stream14_records_bank!.data:0x106a24",
+      "format": "asset:Fields_R_u32_u32_A14_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_shared_chunk_prop_cnk_position_stream14_records_bank"
+    },
+    {
+      "symbol": "shared_chunk_prop_cnk_position_stream8_records_bank!.data:0x106904",
+      "format": "asset:Fields_R_u32_u32_A8_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_shared_chunk_prop_cnk_position_stream8_records_bank"
+    },
+    {
+      "symbol": "shared_chunk_prop_signed_halfwords_bank_1!.data:0x1068b0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_shared_chunk_prop_signed_halfwords_bank_1"
+    },
+    {
+      "symbol": "shared_chunk_prop_signed_halfwords_bank_2!.data:0x106988",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_shared_chunk_prop_signed_halfwords_bank_2"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_lagoon_water_texture_models_chunk_object_1_model_polygon_list!.data:0x9a3ac",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_dry_lagoon_lagoon_water_texture_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_water_texture_models_chunk_object_2_model_polygon_list!.data:0x9a4d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_dry_lagoon_lagoon_water_texture_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_water_texture_models_vertex_list_1!.data:0x9a408",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_dry_lagoon_lagoon_water_texture_models_vertex_list_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_water_texture_models_vertex_list_2!.data:0x9a508",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_dry_lagoon_lagoon_water_texture_models_vertex_list_2"
+    },
+    {
+      "symbol": "dry_lagoon_stage_status_texture_draw_chunk_object_1_model_polygon_list!.data:0x9a5a4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_dry_lagoon_stage_status_texture_draw_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

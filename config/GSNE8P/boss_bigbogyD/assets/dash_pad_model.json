@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_dash_pad_models_and_animation_uv_program!.data:0x44b1c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A10_R_s16_s16_E_E_E",
+      "name": "ASSET_king_boom_boo_dash_pad_models_and_animation_uv_program"
+    },
+    {
+      "symbol": "king_boom_boo_dash_pad_models_and_animation_signed_halfwords_1!.data:0x4439c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_king_boom_boo_dash_pad_models_and_animation_signed_halfwords_1"
+    },
+    {
+      "symbol": "king_boom_boo_dash_pad_models_and_animation_signed_halfwords_2!.data:0x449b0",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_king_boom_boo_dash_pad_models_and_animation_signed_halfwords_2"
+    },
+    {
+      "symbol": "king_boom_boo_dash_pad_models_and_animation_vertex_list_1!.data:0x44638",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_king_boom_boo_dash_pad_models_and_animation_vertex_list_1"
+    },
+    {
+      "symbol": "king_boom_boo_dash_pad_models_and_animation_vertex_list_2!.data:0x44a08",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_king_boom_boo_dash_pad_models_and_animation_vertex_list_2"
+    }
+  ]
+}

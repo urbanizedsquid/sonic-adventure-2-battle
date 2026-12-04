@@ -1,0 +1,288 @@
+#ifndef SIKAKE_TEXTURE_MESH_BOUND_RUNTIME
+/* Preserve the Stage58 labels for the shared Sikake texture and polygon bank. */
+#define metal_harbor_2p_sikake_texture_mesh_sikake_01_128_name stg58_sikake_01_128_name_03
+#define metal_harbor_2p_sikake_texture_mesh_sikake_02_128_name stg58_sikake_02_128_name_03
+#define metal_harbor_2p_sikake_texture_mesh_sikake_03_64_name stg58_sikake_03_64_name
+#define metal_harbor_2p_sikake_texture_mesh_texture_names stg58_sikake_texture_mesh_pointer_table
+#define shared_sikake_01_texture_mesh_signed_halfwords iron_gate_2p_object_meshes_01_model_polygons
+#else
+#include "assets/stg58D/sikake_texture_mesh.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ninja chunk models, object hierarchies, polygon commands, and vertex streams. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[17];
+    Uint32 end;
+} CnkNormalStream17;
+size_assert(CnkNormalStream17,420);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[26];
+    Uint32 end;
+} CnkNormalStream26;
+size_assert(CnkNormalStream26,636);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[31];
+    Uint32 end;
+} CnkNormalStream31;
+size_assert(CnkNormalStream31,756);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[33];
+    Uint32 end;
+} CnkNormalStream33;
+size_assert(CnkNormalStream33,804);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+size_assert(CnkNormalStream8,204);
+extern CnkNormalStream31 iron_gate_2p_object_meshes_01_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_01_model;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_01;
+extern Sint16 iron_gate_2p_object_meshes_02_model_polygons[317];
+extern CnkNormalStream31 iron_gate_2p_object_meshes_02_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_02_model;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_02;
+extern Sint16 iron_gate_2p_object_meshes_03_model_polygons[311];
+extern CnkNormalStream31 iron_gate_2p_object_meshes_03_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_03_model;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_03;
+extern Sint16 iron_gate_2p_object_meshes_04_model_polygons[313];
+extern CnkNormalStream31 iron_gate_2p_object_meshes_04_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_04_model;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_04;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_05;
+extern Sint16 iron_gate_2p_object_meshes_06_model_polygons[215];
+extern CnkNormalStream26 iron_gate_2p_object_meshes_05_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_06_model;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_06;
+extern Sint16 iron_gate_2p_object_meshes_07_model_polygons[79];
+extern CnkNormalStream8 iron_gate_2p_object_meshes_06_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_07_model;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_07;
+extern Sint16 iron_gate_2p_object_meshes_08_model_polygons[203];
+extern CnkNormalStream17 iron_gate_2p_object_meshes_07_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_08_model;
+extern NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_08;
+extern Sint16 iron_gate_2p_object_meshes_model_08_polygons[363];
+extern CnkNormalStream33 iron_gate_2p_object_meshes_08_vertices;
+extern NJS_CNK_MODEL iron_gate_2p_object_meshes_model_08;
+extern Sint16 iron_gate_2p_object_meshes_01_model_polygons[326];
+
+CnkNormalStream31 iron_gate_2p_object_meshes_01_vertices = {
+ASSET_iron_gate_2p_object_meshes_01_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_01_model = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_01_model.inc"
+    iron_gate_2p_object_meshes_01_model_fields_0((Sint32*)&iron_gate_2p_object_meshes_01_vertices, iron_gate_2p_object_meshes_01_model_polygons)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_01 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_object_01.inc"
+    iron_gate_2p_object_meshes_object_01_fields_0(&iron_gate_2p_object_meshes_01_model, NULL, NULL)
+};
+
+Sint16 iron_gate_2p_object_meshes_02_model_polygons[317] = {
+ASSET_iron_gate_2p_object_meshes_02_model_polygons
+};
+
+CnkNormalStream31 iron_gate_2p_object_meshes_02_vertices = {
+ASSET_iron_gate_2p_object_meshes_02_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_02_model = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_02_model.inc"
+    iron_gate_2p_object_meshes_02_model_fields_0((Sint32*)&iron_gate_2p_object_meshes_02_vertices, iron_gate_2p_object_meshes_02_model_polygons)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_02 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_object_02.inc"
+    iron_gate_2p_object_meshes_object_02_fields_0(&iron_gate_2p_object_meshes_02_model, NULL, &iron_gate_2p_object_meshes_object_01)
+};
+
+Sint16 iron_gate_2p_object_meshes_03_model_polygons[311] = {
+ASSET_iron_gate_2p_object_meshes_03_model_polygons
+};
+
+CnkNormalStream31 iron_gate_2p_object_meshes_03_vertices = {
+ASSET_iron_gate_2p_object_meshes_03_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_03_model = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_03_model.inc"
+    iron_gate_2p_object_meshes_03_model_fields_0((Sint32*)&iron_gate_2p_object_meshes_03_vertices, iron_gate_2p_object_meshes_03_model_polygons)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_03 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_object_03.inc"
+    iron_gate_2p_object_meshes_object_03_fields_0(&iron_gate_2p_object_meshes_03_model, NULL, &iron_gate_2p_object_meshes_object_02)
+};
+
+Sint16 iron_gate_2p_object_meshes_04_model_polygons[313] = {
+ASSET_iron_gate_2p_object_meshes_04_model_polygons
+};
+
+CnkNormalStream31 iron_gate_2p_object_meshes_04_vertices = {
+ASSET_iron_gate_2p_object_meshes_04_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_04_model = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_04_model.inc"
+    iron_gate_2p_object_meshes_04_model_fields_0((Sint32*)&iron_gate_2p_object_meshes_04_vertices, iron_gate_2p_object_meshes_04_model_polygons)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_04 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_object_04.inc"
+    iron_gate_2p_object_meshes_object_04_fields_0(&iron_gate_2p_object_meshes_04_model, NULL, &iron_gate_2p_object_meshes_object_03)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_05 = {
+ASSET_iron_gate_2p_object_meshes_object_05
+};
+
+Sint16 iron_gate_2p_object_meshes_06_model_polygons[215] = {
+ASSET_iron_gate_2p_object_meshes_06_model_polygons
+};
+
+CnkNormalStream26 iron_gate_2p_object_meshes_05_vertices = {
+ASSET_iron_gate_2p_object_meshes_05_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_06_model = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_06_model.inc"
+    iron_gate_2p_object_meshes_06_model_fields_0((Sint32*)&iron_gate_2p_object_meshes_05_vertices, iron_gate_2p_object_meshes_06_model_polygons)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_06 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_object_06.inc"
+    iron_gate_2p_object_meshes_object_06_fields_0(&iron_gate_2p_object_meshes_06_model, &iron_gate_2p_object_meshes_object_05, NULL)
+};
+
+Sint16 iron_gate_2p_object_meshes_07_model_polygons[79] = {
+ASSET_iron_gate_2p_object_meshes_07_model_polygons
+};
+
+CnkNormalStream8 iron_gate_2p_object_meshes_06_vertices = {
+ASSET_iron_gate_2p_object_meshes_06_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_07_model = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_07_model.inc"
+    iron_gate_2p_object_meshes_07_model_fields_0((Sint32*)&iron_gate_2p_object_meshes_06_vertices, iron_gate_2p_object_meshes_07_model_polygons)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_07 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_object_07.inc"
+    iron_gate_2p_object_meshes_object_07_fields_0(&iron_gate_2p_object_meshes_07_model, &iron_gate_2p_object_meshes_object_06, &iron_gate_2p_object_meshes_object_04)
+};
+
+Sint16 iron_gate_2p_object_meshes_08_model_polygons[203] = {
+ASSET_iron_gate_2p_object_meshes_08_model_polygons
+};
+
+CnkNormalStream17 iron_gate_2p_object_meshes_07_vertices = {
+ASSET_iron_gate_2p_object_meshes_07_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_08_model = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_08_model.inc"
+    iron_gate_2p_object_meshes_08_model_fields_0((Sint32*)&iron_gate_2p_object_meshes_07_vertices, iron_gate_2p_object_meshes_08_model_polygons)
+};
+
+NJS_CNK_OBJECT iron_gate_2p_object_meshes_object_08 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_object_08.inc"
+    iron_gate_2p_object_meshes_object_08_fields_0(&iron_gate_2p_object_meshes_08_model, NULL, &iron_gate_2p_object_meshes_object_07)
+};
+
+Sint16 iron_gate_2p_object_meshes_model_08_polygons[363] = {
+ASSET_iron_gate_2p_object_meshes_model_08_polygons
+};
+
+CnkNormalStream33 iron_gate_2p_object_meshes_08_vertices = {
+ASSET_iron_gate_2p_object_meshes_08_vertices
+};
+
+NJS_CNK_MODEL iron_gate_2p_object_meshes_model_08 = {
+#include "assets/stg58D/iron_gate_2p_object_meshes_model_08.inc"
+    iron_gate_2p_object_meshes_model_08_fields_0((Sint32*)&iron_gate_2p_object_meshes_08_vertices, iron_gate_2p_object_meshes_model_08_polygons)
+};
+
+NJS_CNK_OBJECT family_chunk_object = {
+#include "assets/stg58D/family_chunk_object.inc"
+    family_chunk_object_fields_0(&iron_gate_2p_object_meshes_model_08, &iron_gate_2p_object_meshes_object_08)
+#undef family_chunk_object_fields_0
+};
+
+/* Bind the shared resource definitions to the Stage58 symbols. */
+#define weapons_bed_2p_ginja_scene_model_bank_points_1 iron_gate_2p_ginja_scene_model_bank_points_1
+#define weapons_bed_2p_launcher_ginja_model_01_normals irongate_2p_sikake_texture_data
+#define weapons_bed_2p_launcher_ginja_model_01_texcoords irongate_2p_sikake_texture_data_2
+#define weapons_bed_2p_launcher_ginja_model_01_vertex_arrays iron_gate_2p_launcher_ginja_model_01_vertex_arrays
+#define weapons_bed_2p_ginja_scene_model_bank_ginja_materials_1 iron_gate_2p_ginja_scene_model_bank_ginja_materials_1
+#define weapons_bed_2p_launcher_mesh_group_01_display_list_00 iron_gate_2p_launcher_mesh_group_01_display_list_00
+#define weapons_bed_2p_launcher_ginja_model_01_mesh_sets iron_gate_2p_launcher_ginja_model_01_mesh_sets
+#define weapons_bed_2p_launcher_ginja_model_01 iron_gate_2p_launcher_ginja_model_01
+#define weapons_bed_2p_launcher_second_ginja_object_sibling iron_gate_2p_launcher_second_ginja_object_sibling
+#define weapons_bed_2p_ginja_scene_model_bank_points_2 iron_gate_2p_ginja_scene_model_bank_points_2
+#define weapons_bed_2p_launcher_ginja_model_02_normals irongate_2p_sikake_texture_data_3
+#define weapons_bed_2p_launcher_ginja_model_02_texcoords irongate_2p_sikake_texture_data_4
+#define weapons_bed_2p_launcher_ginja_model_02_vertex_arrays iron_gate_2p_launcher_ginja_model_02_vertex_arrays
+#define shared_ginja_scene_model_bank_ginja_materials_1_group_2 irongate_2p_sikake_texture_data_5
+#define weapons_bed_2p_launcher_mesh_group_02_display_list_00 iron_gate_2p_launcher_mesh_group_02_display_list_00
+#define weapons_bed_2p_launcher_ginja_model_02_mesh_sets iron_gate_2p_launcher_ginja_model_02_mesh_sets
+#define weapons_bed_2p_launcher_ginja_model_02 iron_gate_2p_launcher_ginja_model_02
+
+#define weapons_bed_2p_ginja_scene_model_bank_points_3 iron_gate_2p_ginja_scene_model_bank_points_3
+#define weapons_bed_2p_launcher_ginja_model_03_normals irongate_2p_sikake_texture_data_6
+#define weapons_bed_2p_launcher_ginja_model_03_texcoords irongate_2p_sikake_texture_data_7
+#define weapons_bed_2p_launcher_ginja_model_03_vertex_arrays iron_gate_2p_launcher_ginja_model_03_vertex_arrays
+#define weapons_bed_2p_ginja_scene_model_bank_ginja_materials_2 iron_gate_2p_ginja_scene_model_bank_ginja_materials_2
+#define weapons_bed_2p_ginja_scene_model_bank_ginja_materials_3 iron_gate_2p_ginja_scene_model_bank_ginja_materials_3
+#define shared_ginja_scene_model_bank_ginja_materials_2_group_2 irongate_2p_sikake_texture_data_8
+#define weapons_bed_2p_launcher_mesh_group_03_display_list_00 iron_gate_2p_launcher_mesh_group_03_display_list_00
+#define weapons_bed_2p_launcher_mesh_group_03_display_list_01 iron_gate_2p_launcher_mesh_group_03_display_list_01
+#define weapons_bed_2p_launcher_mesh_group_03_display_list_02 iron_gate_2p_launcher_mesh_group_03_display_list_02
+#define weapons_bed_2p_launcher_ginja_model_03_mesh_sets iron_gate_2p_launcher_ginja_model_03_mesh_sets
+#define weapons_bed_2p_family_object_01_ginja_model iron_gate_2p_family_object_01_ginja_model
+#define weapons_bed_2p_launcher_geometry_and_motions_texture_names iron_gate_2p_launcher_geometry_and_motions_texture_names
+#define weapons_bed_2p_launcher_geometry_and_motions_model_materials iron_gate_2p_launcher_geometry_and_motions_model_materials
+#define weapons_bed_2p_launcher_geometry_and_motions_model_meshes_1_indices iron_gate_2p_launcher_geometry_and_motions_model_meshes_1_indices
+#define weapons_bed_2p_launcher_geometry_and_motions_model_meshes iron_gate_2p_launcher_geometry_and_motions_model_meshes
+#define weapons_bed_2p_launcher_geometry_and_motions_model_points iron_gate_2p_launcher_geometry_and_motions_model_points
+#define weapons_bed_2p_launcher_geometry_and_motions_vectors iron_gate_2p_launcher_geometry_and_motions_vectors
+#define weapons_bed_2p_launcher_geometry_and_motions_model iron_gate_2p_launcher_geometry_and_motions_model
+
+#define weapons_bed_2p_launcher_geometry_and_motions_angle_keys_1 iron_gate_2p_launcher_geometry_and_motions_angle_keys_1
+
+#define weapons_bed_2p_launcher_geometry_and_motions_angle_keys_2 iron_gate_2p_launcher_geometry_and_motions_angle_keys_2
+
+#define weapons_bed_2p_launcher_geometry_and_motions_angle_keys_3 iron_gate_2p_launcher_geometry_and_motions_angle_keys_3
+
+#define weapons_bed_2p_launcher_geometry_and_motions_angle_keys_4 iron_gate_2p_launcher_geometry_and_motions_angle_keys_4
+
+#define weapons_bed_2p_launcher_geometry_and_motions_angle_keys_5 iron_gate_2p_launcher_geometry_and_motions_angle_keys_5
+#define weapons_bed_2p_launcher_geometry_and_motions_motion_tracks_1 iron_gate_2p_launcher_geometry_and_motions_motion_tracks_1
+
+
+#define weapons_bed_2p_launcher_geometry_and_motions_motion_tracks_2 iron_gate_2p_launcher_geometry_and_motions_motion_tracks_2
+
+#define green_forest_sikake_02_128_texture_name stg58_sikake_02_128_name_03
+#define green_forest_sikake_03_64_texture_name stg58_sikake_03_64_name
+#define weapons_bed_2p_ring_and_thrust_particles_texture_lists iron_gate_2p_ginja_object_models_texture_list
+#include "src/STAGE/shared/assets/platform/launchers/trajectory_launcher_geometry_and_motions.inc"
+#endif

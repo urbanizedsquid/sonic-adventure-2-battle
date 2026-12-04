@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_10!.data:0x8a800",
+      "format": "asset:Sint16:126",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_10"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_11!.data:0x8aab0",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_11"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_12!.data:0x8ae84",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_12"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_13!.data:0x8b22c",
+      "format": "asset:Sint16:126",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_13"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_14!.data:0x8b508",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_14"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_15!.data:0x8b87c",
+      "format": "asset:Sint16:266",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_15"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_16!.data:0x8bd60",
+      "format": "asset:Sint16:266",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_16"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_17!.data:0x8c218",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_17"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_18!.data:0x8c5b8",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_18"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_19!.data:0x8c92c",
+      "format": "asset:Sint16:266",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_19"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_10!.data:0x8a8fc",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_death_chamber_stage_vertex_commands_10"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_11!.data:0x8ac34",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_stage_vertex_commands_11"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_12!.data:0x8b008",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_stage_vertex_commands_12"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_13!.data:0x8b328",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_death_chamber_stage_vertex_commands_13"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_14!.data:0x8b658",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_stage_vertex_commands_14"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_15!.data:0x8ba90",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_death_chamber_stage_vertex_commands_15"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_16!.data:0x8bf74",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_death_chamber_stage_vertex_commands_16"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_17!.data:0x8c368",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_stage_vertex_commands_17"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_18!.data:0x8c708",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_stage_vertex_commands_18"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_19!.data:0x8cb40",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_death_chamber_stage_vertex_commands_19"
+    }
+  ]
+}

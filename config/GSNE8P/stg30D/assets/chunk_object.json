@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_chunk_object_cnk_vertex_normal25!.data:0x10d8e8",
+      "format": "asset:Fields_R_u32_u32_A25_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_rush_chunk_object_cnk_vertex_normal25"
+    },
+    {
+      "symbol": "final_rush_chunk_object_cnk_vertex_normal42_01!.data:0x10c828",
+      "format": "asset:Fields_R_u32_u32_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_rush_chunk_object_cnk_vertex_normal42_01"
+    },
+    {
+      "symbol": "final_rush_chunk_object_cnk_vertex_normal42_02!.data:0x10e734",
+      "format": "asset:Fields_R_u32_u32_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_rush_chunk_object_cnk_vertex_normal42_02"
+    },
+    {
+      "symbol": "final_rush_chunk_object_cnk_vertex_normal51!.data:0x10df40",
+      "format": "asset:Fields_R_u32_u32_A51_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_rush_chunk_object_cnk_vertex_normal51"
+    },
+    {
+      "symbol": "final_rush_chunk_object_cnk_vertex_normal55!.data:0x10d1b0",
+      "format": "asset:Fields_R_u32_u32_A55_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_rush_chunk_object_cnk_vertex_normal55"
+    },
+    {
+      "symbol": "final_rush_path_enemy_damage_model6_polygon_commands!.data:0x10c558",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_30_data_10C558"
+    },
+    {
+      "symbol": "final_rush_path_enemy_damage_model0_polygon_commands!.data:0x10ccac",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_lbl_30_data_10CCAC"
+    },
+    {
+      "symbol": "final_rush_path_enemy_damage_model1_polygon_commands!.data:0x10d734",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_30_data_10D734"
+    },
+    {
+      "symbol": "final_rush_path_enemy_damage_model2_polygon_commands!.data:0x10db9c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_lbl_30_data_10DB9C"
+    },
+    {
+      "symbol": "final_rush_path_enemy_damage_model3_polygon_commands!.data:0x10e464",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_30_data_10E464"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_ginja_scene_01_opaque_mesh_sets_mesh_materials!.data:0xe20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_ginja_scene_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_01_opaque_mesh_sets_mesh_materials_01!.data:0xe70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_ginja_scene_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_01_vertex_arrays_colors_01!.data:0xb70",
+      "format": "asset:Uint32:74",
+      "name": "ASSET_short_city_2p_ginja_scene_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_01_vertex_arrays_positions!.data:0x7f8",
+      "format": "asset:NJS_POINT3:74",
+      "name": "ASSET_short_city_2p_ginja_scene_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_01_vertex_arrays_uvs_02!.data:0xc98",
+      "format": "asset:NJS_TEX:82",
+      "name": "ASSET_short_city_2p_ginja_scene_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "short_city_2p_vertex_models_01_model_polygons!.data:0x90",
+      "format": "asset:Sint16:281",
+      "name": "ASSET_short_city_2p_vertex_models_01_model_polygons"
+    },
+    {
+      "symbol": "short_city_2p_vertex_models_vertices!.data:0x2c4",
+      "format": "asset:CnkDiffuseStream74",
+      "name": "ASSET_short_city_2p_vertex_models_vertices"
+    }
+  ]
+}

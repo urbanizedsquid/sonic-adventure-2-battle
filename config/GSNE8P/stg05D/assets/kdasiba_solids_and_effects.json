@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x5c4f4",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x5c4f8",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0x5bdf4",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0x5bdf8",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "pumpkin_kdasiba_solids_and_effects_float_value!.data:0x5c4a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_5_data_5C4A4"
+    },
+    {
+      "symbol": "pumpkin_hill_emit_solid_motion_fragments_float_one_1!.data:0x5c49c",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "pumpkin_hill_emit_solid_motion_fragments_float_one_2!.data:0x5c4a0",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "pumpkin_hill_kdasiba_solids_and_effects_collision_shapes_1!.data:0x5c2bc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_collision_shapes_1"
+    },
+    {
+      "symbol": "pumpkin_hill_kdasiba_solids_and_effects_collision_shapes_2!.data:0x5c3ac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_collision_shapes_2"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x5c4fc",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_float_values_bank_1"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x5c500",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_float_values_bank_2"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x5c504",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_float_values_bank_3"
+    },
+    {
+      "symbol": "pumpkin_hill_kdasiba_solids_and_effects_harmonics_1!.data:0x5c274",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_harmonics_1"
+    },
+    {
+      "symbol": "pumpkin_hill_kdasiba_solids_and_effects_harmonics_2!.data:0x5c28c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_harmonics_2"
+    },
+    {
+      "symbol": "pumpkin_hill_kdasiba_solids_and_effects_harmonics_3!.data:0x5c2a4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_harmonics_3"
+    },
+    {
+      "symbol": "pumpkin_hill_kdasiba_solids_and_effects_chunk_model_polygon_list!.data:0x5be40",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "pumpkin_hill_kdasiba_solids_and_effects_vertex_list!.data:0x5c000",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pumpkin_hill_kdasiba_solids_and_effects_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "heart_wind_effects_effectkissheartexecutor_text!.rodata:0x801752f0",
+      "format": "asset:u8:24",
+      "name": "ASSET_heart_wind_effects_effectkissheartexecutor_text"
+    },
+    {
+      "symbol": "heart_wind_effects_effectstormingheartexecutor_text!.rodata:0x80175330",
+      "format": "asset:u8:28",
+      "name": "ASSET_heart_wind_effects_effectstormingheartexecutor_text"
+    },
+    {
+      "symbol": "heart_wind_effects_effectwindcutterexecutor_text!.rodata:0x8017534c",
+      "format": "asset:u8:25",
+      "name": "ASSET_heart_wind_effects_effectwindcutterexecutor_text"
+    }
+  ]
+}

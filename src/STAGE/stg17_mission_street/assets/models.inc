@@ -1,0 +1,8186 @@
+GJS_MODEL mission_street_city_scenery_geometry_model_71 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_71.inc"
+    mission_street_city_scenery_geometry_model_71_fields_0(mission_street_city_scenery_geometry_model_71_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_71, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_71 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_71.inc"
+    mission_street_city_scenery_geometry_object_71_fields_0(&mission_street_city_scenery_geometry_model_71, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_72[86] = {
+ASSET_mission_street_city_scenery_points_72
+};
+
+Uint32 mission_street_city_scenery_geometry_model_72_vertex_arrays_2_components[86] = {
+ASSET_mission_street_city_scenery_geometry_model_72_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_72[94] = {
+ASSET_mission_street_city_scenery_textures_72
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_72_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_72_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_72_vertex_arrays_fields_0(mission_street_city_scenery_points_72) },
+    { mission_street_city_scenery_geometry_model_72_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_72_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_72_vertex_arrays_fields_2(mission_street_city_scenery_textures_72) },
+    { mission_street_city_scenery_geometry_model_72_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_328[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_328
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_329[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_329
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_330[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_330
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_331[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_331
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_332[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_332
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_72_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_72_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_72_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_72_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_72_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_72_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_72_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_72_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_72_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_72_5_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_72[5] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_72.inc"
+    { mission_street_city_scenery_geometry_meshes_72_fields_0(mission_street_city_scenery_geometry_materials_328, mission_street_city_scenery_geometry_meshes_72_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_72_fields_1(mission_street_city_scenery_geometry_materials_329, mission_street_city_scenery_geometry_meshes_72_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_72_fields_2(mission_street_city_scenery_geometry_materials_330, mission_street_city_scenery_geometry_meshes_72_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_72_fields_3(mission_street_city_scenery_geometry_materials_331, mission_street_city_scenery_geometry_meshes_72_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_72_fields_4(mission_street_city_scenery_geometry_materials_332, mission_street_city_scenery_geometry_meshes_72_5_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_72 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_72.inc"
+    mission_street_city_scenery_geometry_model_72_fields_0(mission_street_city_scenery_geometry_model_72_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_72, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_72 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_72.inc"
+    mission_street_city_scenery_geometry_object_72_fields_0(&mission_street_city_scenery_geometry_model_72, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_73[146] = {
+ASSET_mission_street_city_scenery_points_73
+};
+
+Uint32 mission_street_city_scenery_geometry_model_73_vertex_arrays_2_components[146] = {
+ASSET_mission_street_city_scenery_geometry_model_73_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_73[242] = {
+ASSET_mission_street_city_scenery_textures_73
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_73_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_73_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_73_vertex_arrays_fields_0(mission_street_city_scenery_points_73) },
+    { mission_street_city_scenery_geometry_model_73_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_73_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_73_vertex_arrays_fields_2(mission_street_city_scenery_textures_73) },
+    { mission_street_city_scenery_geometry_model_73_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_333[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_333
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_334[2] = {
+ASSET_mission_street_city_scenery_geometry_materials_334
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_335[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_335
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_336[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_336
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_337[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_337
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_338[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_338
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_339[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_339
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_340[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_340
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_3_display_list[320] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_5_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_6_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_7_display_list[192] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_7_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_8_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_9_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_9_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_73_10_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_73_10_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_73[10] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_73.inc"
+    { mission_street_city_scenery_geometry_meshes_73_fields_0(mission_street_city_scenery_geometry_materials_333, mission_street_city_scenery_geometry_meshes_73_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_1(mission_street_city_scenery_geometry_materials_334, mission_street_city_scenery_geometry_meshes_73_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_2(mission_street_city_scenery_geometry_materials_335, mission_street_city_scenery_geometry_meshes_73_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_3(mission_street_city_scenery_geometry_materials_336, mission_street_city_scenery_geometry_meshes_73_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_4(mission_street_city_scenery_geometry_materials_337, mission_street_city_scenery_geometry_meshes_73_5_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_5(mission_street_city_scenery_geometry_materials_338, mission_street_city_scenery_geometry_meshes_73_6_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_6(mission_street_city_scenery_geometry_materials_339, mission_street_city_scenery_geometry_meshes_73_7_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_7(mission_street_city_scenery_geometry_materials_340, mission_street_city_scenery_geometry_meshes_73_8_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_8(NULL, mission_street_city_scenery_geometry_meshes_73_9_display_list) },
+    { mission_street_city_scenery_geometry_meshes_73_fields_9(NULL, mission_street_city_scenery_geometry_meshes_73_10_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_73 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_73.inc"
+    mission_street_city_scenery_geometry_model_73_fields_0(mission_street_city_scenery_geometry_model_73_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_73, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_73 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_73.inc"
+    mission_street_city_scenery_geometry_object_73_fields_0(&mission_street_city_scenery_geometry_model_73, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_74[12] = {
+ASSET_mission_street_city_scenery_points_74
+};
+
+Uint32 mission_street_city_scenery_geometry_model_74_vertex_arrays_2_components[12] = {
+ASSET_mission_street_city_scenery_geometry_model_74_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_74[12] = {
+ASSET_mission_street_city_scenery_textures_74
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_74_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_74_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_74_vertex_arrays_fields_0(mission_street_city_scenery_points_74) },
+    { mission_street_city_scenery_geometry_model_74_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_74_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_74_vertex_arrays_fields_2(mission_street_city_scenery_textures_74) },
+    { mission_street_city_scenery_geometry_model_74_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_341[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_341
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_342[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_342
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_74_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_74_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_74_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_74_2_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_74[2] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_74.inc"
+    { mission_street_city_scenery_geometry_meshes_74_fields_0(mission_street_city_scenery_geometry_materials_341, mission_street_city_scenery_geometry_meshes_74_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_74_fields_1(mission_street_city_scenery_geometry_materials_342, mission_street_city_scenery_geometry_meshes_74_2_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_74 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_74.inc"
+    mission_street_city_scenery_geometry_model_74_fields_0(mission_street_city_scenery_geometry_model_74_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_74, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_74 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_74.inc"
+    mission_street_city_scenery_geometry_object_74_fields_0(&mission_street_city_scenery_geometry_model_74, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_75[10] = {
+ASSET_mission_street_city_scenery_points_75
+};
+
+Uint32 mission_street_city_scenery_geometry_model_75_vertex_arrays_2_components[10] = {
+ASSET_mission_street_city_scenery_geometry_model_75_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_75[14] = {
+ASSET_mission_street_city_scenery_textures_75
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_75_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_75_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_75_vertex_arrays_fields_0(mission_street_city_scenery_points_75) },
+    { mission_street_city_scenery_geometry_model_75_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_75_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_75_vertex_arrays_fields_2(mission_street_city_scenery_textures_75) },
+    { mission_street_city_scenery_geometry_model_75_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_343[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_343
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_344[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_344
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_75_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_75_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_75_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_75_2_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_75[2] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_75.inc"
+    { mission_street_city_scenery_geometry_meshes_75_fields_0(mission_street_city_scenery_geometry_materials_343, mission_street_city_scenery_geometry_meshes_75_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_75_fields_1(mission_street_city_scenery_geometry_materials_344, mission_street_city_scenery_geometry_meshes_75_2_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_75 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_75.inc"
+    mission_street_city_scenery_geometry_model_75_fields_0(mission_street_city_scenery_geometry_model_75_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_75, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_75 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_75.inc"
+    mission_street_city_scenery_geometry_object_75_fields_0(&mission_street_city_scenery_geometry_model_75, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_76[138] = {
+ASSET_mission_street_city_scenery_points_76
+};
+
+Uint32 mission_street_city_scenery_geometry_object_76_model_vertex_arrays_2_components[138] = {
+ASSET_mission_street_city_scenery_geometry_object_76_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_76[190] = {
+ASSET_mission_street_city_scenery_textures_76
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_76_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_76_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_76_model_vertex_arrays_fields_0(mission_street_city_scenery_points_76, mission_street_city_scenery_geometry_object_76_model_vertex_arrays_2_components, mission_street_city_scenery_textures_76),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_345[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_345
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_346[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_346
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_347[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_347
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_348[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_348
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_349[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_349
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_350[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_350
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_351[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_351
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_352[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_352
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_4_display_list[320] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_5_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_6_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_7_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_7_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_76_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_76_8_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_76[8] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_76.inc"
+    { mission_street_city_scenery_geometry_meshes_76_fields_0(mission_street_city_scenery_geometry_materials_345, mission_street_city_scenery_geometry_meshes_76_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_76_fields_1(mission_street_city_scenery_geometry_materials_346, mission_street_city_scenery_geometry_meshes_76_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_76_fields_2(mission_street_city_scenery_geometry_materials_347, mission_street_city_scenery_geometry_meshes_76_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_76_fields_3(mission_street_city_scenery_geometry_materials_348, mission_street_city_scenery_geometry_meshes_76_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_76_fields_4(mission_street_city_scenery_geometry_materials_349, mission_street_city_scenery_geometry_meshes_76_5_display_list) },
+    { mission_street_city_scenery_geometry_meshes_76_fields_5(mission_street_city_scenery_geometry_materials_350, mission_street_city_scenery_geometry_meshes_76_6_display_list) },
+    { mission_street_city_scenery_geometry_meshes_76_fields_6(mission_street_city_scenery_geometry_materials_351, mission_street_city_scenery_geometry_meshes_76_7_display_list) },
+    { mission_street_city_scenery_geometry_meshes_76_fields_7(mission_street_city_scenery_geometry_materials_352, mission_street_city_scenery_geometry_meshes_76_8_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_76_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_76_model.inc"
+    mission_street_city_scenery_geometry_object_76_model_fields_0(mission_street_city_scenery_geometry_object_76_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_76, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_76 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_76.inc"
+    mission_street_city_scenery_geometry_object_76_fields_0(&mission_street_city_scenery_geometry_object_76_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_77[50] = {
+ASSET_mission_street_city_scenery_points_77
+};
+
+Uint32 mission_street_city_scenery_geometry_object_77_model_vertex_arrays_2_components[50] = {
+ASSET_mission_street_city_scenery_geometry_object_77_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_77[70] = {
+ASSET_mission_street_city_scenery_textures_77
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_77_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_77_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_77_model_vertex_arrays_fields_0(mission_street_city_scenery_points_77, mission_street_city_scenery_geometry_object_77_model_vertex_arrays_2_components, mission_street_city_scenery_textures_77),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_353[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_353
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_354[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_354
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_355[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_355
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_356[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_356
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_357[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_357
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_358[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_358
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_359[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_359
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_5_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_6_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_7_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_77_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_77_8_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_77[8] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_77.inc"
+    { mission_street_city_scenery_geometry_meshes_77_fields_0(mission_street_city_scenery_geometry_materials_353, mission_street_city_scenery_geometry_meshes_77_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_77_fields_1(mission_street_city_scenery_geometry_materials_354, mission_street_city_scenery_geometry_meshes_77_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_77_fields_2(mission_street_city_scenery_geometry_materials_355, mission_street_city_scenery_geometry_meshes_77_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_77_fields_3(mission_street_city_scenery_geometry_materials_356, mission_street_city_scenery_geometry_meshes_77_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_77_fields_4(mission_street_city_scenery_geometry_materials_357, mission_street_city_scenery_geometry_meshes_77_5_display_list) },
+    { mission_street_city_scenery_geometry_meshes_77_fields_5(NULL, mission_street_city_scenery_geometry_meshes_77_6_display_list) },
+    { mission_street_city_scenery_geometry_meshes_77_fields_6(mission_street_city_scenery_geometry_materials_358, mission_street_city_scenery_geometry_meshes_77_7_display_list) },
+    { mission_street_city_scenery_geometry_meshes_77_fields_7(mission_street_city_scenery_geometry_materials_359, mission_street_city_scenery_geometry_meshes_77_8_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_77_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_77_model.inc"
+    mission_street_city_scenery_geometry_object_77_model_fields_0(mission_street_city_scenery_geometry_object_77_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_77, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_77 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_77.inc"
+    mission_street_city_scenery_geometry_object_77_fields_0(&mission_street_city_scenery_geometry_object_77_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_78[39] = {
+ASSET_mission_street_city_scenery_points_78
+};
+
+Uint32 mission_street_city_scenery_geometry_object_78_model_vertex_arrays_2_components[39] = {
+ASSET_mission_street_city_scenery_geometry_object_78_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_78[66] = {
+ASSET_mission_street_city_scenery_textures_78
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_78_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_78_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_78_model_vertex_arrays_fields_0(mission_street_city_scenery_points_78, mission_street_city_scenery_geometry_object_78_model_vertex_arrays_2_components, mission_street_city_scenery_textures_78),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_360[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_360
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_361[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_361
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_362[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_362
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_363[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_363
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_364[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_364
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_365[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_365
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_78_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_78_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_78_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_78_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_78_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_78_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_78_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_78_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_78_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_78_5_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_78_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_78_6_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_78[6] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_78.inc"
+    { mission_street_city_scenery_geometry_meshes_78_fields_0(mission_street_city_scenery_geometry_materials_360, mission_street_city_scenery_geometry_meshes_78_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_78_fields_1(mission_street_city_scenery_geometry_materials_361, mission_street_city_scenery_geometry_meshes_78_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_78_fields_2(mission_street_city_scenery_geometry_materials_362, mission_street_city_scenery_geometry_meshes_78_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_78_fields_3(mission_street_city_scenery_geometry_materials_363, mission_street_city_scenery_geometry_meshes_78_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_78_fields_4(mission_street_city_scenery_geometry_materials_364, mission_street_city_scenery_geometry_meshes_78_5_display_list) },
+    { mission_street_city_scenery_geometry_meshes_78_fields_5(mission_street_city_scenery_geometry_materials_365, mission_street_city_scenery_geometry_meshes_78_6_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_78_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_78_model.inc"
+    mission_street_city_scenery_geometry_object_78_model_fields_0(mission_street_city_scenery_geometry_object_78_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_78, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_78 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_78.inc"
+    mission_street_city_scenery_geometry_object_78_fields_0(&mission_street_city_scenery_geometry_object_78_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_79[22] = {
+ASSET_mission_street_city_scenery_points_79
+};
+
+Uint32 mission_street_city_scenery_geometry_model_79_vertex_arrays_2_components[22] = {
+ASSET_mission_street_city_scenery_geometry_model_79_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_79[30] = {
+ASSET_mission_street_city_scenery_textures_79
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_79_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_79_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_79_vertex_arrays_fields_0(mission_street_city_scenery_points_79) },
+    { mission_street_city_scenery_geometry_model_79_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_79_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_79_vertex_arrays_fields_2(mission_street_city_scenery_textures_79) },
+    { mission_street_city_scenery_geometry_model_79_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_366[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_366
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_367[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_367
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_368[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_368
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_369[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_369
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_79_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_79_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_79_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_79_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_79_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_79_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_79_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_79_4_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_79[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_79.inc"
+    { mission_street_city_scenery_geometry_meshes_79_fields_0(mission_street_city_scenery_geometry_materials_366, mission_street_city_scenery_geometry_meshes_79_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_79_fields_1(mission_street_city_scenery_geometry_materials_367, mission_street_city_scenery_geometry_meshes_79_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_79_fields_2(mission_street_city_scenery_geometry_materials_368, mission_street_city_scenery_geometry_meshes_79_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_79_fields_3(mission_street_city_scenery_geometry_materials_369, mission_street_city_scenery_geometry_meshes_79_4_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_79 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_79.inc"
+    mission_street_city_scenery_geometry_model_79_fields_0(mission_street_city_scenery_geometry_model_79_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_79, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_79 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_79.inc"
+    mission_street_city_scenery_geometry_object_79_fields_0(&mission_street_city_scenery_geometry_model_79, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_80[18] = {
+ASSET_mission_street_city_scenery_points_80
+};
+
+Uint32 mission_street_city_scenery_geometry_object_80_model_vertex_arrays_2_components[18] = {
+ASSET_mission_street_city_scenery_geometry_object_80_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_80[30] = {
+ASSET_mission_street_city_scenery_textures_80
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_80_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_80_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_80_model_vertex_arrays_fields_0(mission_street_city_scenery_points_80, mission_street_city_scenery_geometry_object_80_model_vertex_arrays_2_components, mission_street_city_scenery_textures_80),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_370[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_370
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_371[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_371
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_372[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_372
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_373[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_373
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_80_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_80_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_80_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_80_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_80_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_80_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_80_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_80_4_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_80[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_80.inc"
+    { mission_street_city_scenery_geometry_meshes_80_fields_0(mission_street_city_scenery_geometry_materials_370, mission_street_city_scenery_geometry_meshes_80_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_80_fields_1(mission_street_city_scenery_geometry_materials_371, mission_street_city_scenery_geometry_meshes_80_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_80_fields_2(mission_street_city_scenery_geometry_materials_372, mission_street_city_scenery_geometry_meshes_80_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_80_fields_3(mission_street_city_scenery_geometry_materials_373, mission_street_city_scenery_geometry_meshes_80_4_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_80_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_80_model.inc"
+    mission_street_city_scenery_geometry_object_80_model_fields_0(mission_street_city_scenery_geometry_object_80_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_80, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_80 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_80.inc"
+    mission_street_city_scenery_geometry_object_80_fields_0(&mission_street_city_scenery_geometry_object_80_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_81[16] = {
+ASSET_mission_street_city_scenery_points_81
+};
+
+Uint32 mission_street_city_scenery_geometry_model_81_vertex_arrays_2_components[16] = {
+ASSET_mission_street_city_scenery_geometry_model_81_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_81[20] = {
+ASSET_mission_street_city_scenery_textures_81
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_81_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_81_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_81_vertex_arrays_fields_0(mission_street_city_scenery_points_81) },
+    { mission_street_city_scenery_geometry_model_81_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_81_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_81_vertex_arrays_fields_2(mission_street_city_scenery_textures_81) },
+    { mission_street_city_scenery_geometry_model_81_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_374[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_374
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_375[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_375
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_376[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_376
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_81_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_81_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_81_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_81_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_81_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_81_3_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_81[3] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_81.inc"
+    { mission_street_city_scenery_geometry_meshes_81_fields_0(mission_street_city_scenery_geometry_materials_374, mission_street_city_scenery_geometry_meshes_81_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_81_fields_1(mission_street_city_scenery_geometry_materials_375, mission_street_city_scenery_geometry_meshes_81_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_81_fields_2(mission_street_city_scenery_geometry_materials_376, mission_street_city_scenery_geometry_meshes_81_3_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_81 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_81.inc"
+    mission_street_city_scenery_geometry_model_81_fields_0(mission_street_city_scenery_geometry_model_81_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_81, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_81 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_81.inc"
+    mission_street_city_scenery_geometry_object_81_fields_0(&mission_street_city_scenery_geometry_model_81, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_82[87] = {
+ASSET_mission_street_city_scenery_points_82
+};
+
+Uint32 mission_street_city_scenery_geometry_model_82_vertex_arrays_2_components[87] = {
+ASSET_mission_street_city_scenery_geometry_model_82_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_82[124] = {
+ASSET_mission_street_city_scenery_textures_82
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_82_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_82_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_82_vertex_arrays_fields_0(mission_street_city_scenery_points_82) },
+    { mission_street_city_scenery_geometry_model_82_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_82_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_82_vertex_arrays_fields_2(mission_street_city_scenery_textures_82) },
+    { mission_street_city_scenery_geometry_model_82_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_377[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_377
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_378[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_378
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_379[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_379
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_380[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_380
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_381[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_381
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_382[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_382
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_383[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_383
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_384[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_384
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_5_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_6_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_7_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_8_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_82_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_82_9_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_82[9] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_82.inc"
+    { mission_street_city_scenery_geometry_meshes_82_fields_0(mission_street_city_scenery_geometry_materials_377, mission_street_city_scenery_geometry_meshes_82_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_1(mission_street_city_scenery_geometry_materials_378, mission_street_city_scenery_geometry_meshes_82_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_2(NULL, mission_street_city_scenery_geometry_meshes_82_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_3(mission_street_city_scenery_geometry_materials_379, mission_street_city_scenery_geometry_meshes_82_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_4(mission_street_city_scenery_geometry_materials_380, mission_street_city_scenery_geometry_meshes_82_5_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_5(mission_street_city_scenery_geometry_materials_381, mission_street_city_scenery_geometry_meshes_82_6_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_6(mission_street_city_scenery_geometry_materials_382, mission_street_city_scenery_geometry_meshes_82_7_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_7(mission_street_city_scenery_geometry_materials_383, mission_street_city_scenery_geometry_meshes_82_8_display_list) },
+    { mission_street_city_scenery_geometry_meshes_82_fields_8(mission_street_city_scenery_geometry_materials_384, mission_street_city_scenery_geometry_meshes_82_9_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_82 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_82.inc"
+    mission_street_city_scenery_geometry_model_82_fields_0(mission_street_city_scenery_geometry_model_82_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_82, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_82 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_82.inc"
+    mission_street_city_scenery_geometry_object_82_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_83[81] = {
+ASSET_mission_street_city_scenery_points_83
+};
+
+Uint32 mission_street_city_scenery_geometry_object_83_model_vertex_arrays_2_components[81] = {
+ASSET_mission_street_city_scenery_geometry_object_83_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_83[148] = {
+ASSET_mission_street_city_scenery_textures_83
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_83_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_83_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_83_model_vertex_arrays_fields_0(mission_street_city_scenery_points_83, mission_street_city_scenery_geometry_object_83_model_vertex_arrays_2_components, mission_street_city_scenery_textures_83),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_385[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_385
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_386[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_386
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_387[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_387
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_388[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_388
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_389[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_389
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_390[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_390
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_391[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_391
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_5_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_6_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_7_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_83_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_83_8_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_83[8] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_83.inc"
+    { mission_street_city_scenery_geometry_meshes_83_fields_0(mission_street_city_scenery_geometry_materials_385, mission_street_city_scenery_geometry_meshes_83_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_83_fields_1(mission_street_city_scenery_geometry_materials_386, mission_street_city_scenery_geometry_meshes_83_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_83_fields_2(mission_street_city_scenery_geometry_materials_387, mission_street_city_scenery_geometry_meshes_83_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_83_fields_3(mission_street_city_scenery_geometry_materials_388, mission_street_city_scenery_geometry_meshes_83_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_83_fields_4(mission_street_city_scenery_geometry_materials_389, mission_street_city_scenery_geometry_meshes_83_5_display_list) },
+    { mission_street_city_scenery_geometry_meshes_83_fields_5(mission_street_city_scenery_geometry_materials_390, mission_street_city_scenery_geometry_meshes_83_6_display_list) },
+    { mission_street_city_scenery_geometry_meshes_83_fields_6(mission_street_city_scenery_geometry_materials_391, mission_street_city_scenery_geometry_meshes_83_7_display_list) },
+    { mission_street_city_scenery_geometry_meshes_83_fields_7(NULL, mission_street_city_scenery_geometry_meshes_83_8_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_83_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_83_model.inc"
+    mission_street_city_scenery_geometry_object_83_model_fields_0(mission_street_city_scenery_geometry_object_83_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_83, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_83 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_83.inc"
+    mission_street_city_scenery_geometry_object_83_fields_0(&mission_street_city_scenery_geometry_object_83_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_84[16] = {
+ASSET_mission_street_city_scenery_points_84
+};
+
+Uint32 mission_street_city_scenery_geometry_model_84_vertex_arrays_2_components[16] = {
+ASSET_mission_street_city_scenery_geometry_model_84_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_84[24] = {
+ASSET_mission_street_city_scenery_textures_84
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_84_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_84_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_84_vertex_arrays_fields_0(mission_street_city_scenery_points_84) },
+    { mission_street_city_scenery_geometry_model_84_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_84_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_84_vertex_arrays_fields_2(mission_street_city_scenery_textures_84) },
+    { mission_street_city_scenery_geometry_model_84_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_392[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_392
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_393[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_393
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_84_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_84_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_84_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_84_2_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_84[2] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_84.inc"
+    { mission_street_city_scenery_geometry_meshes_84_fields_0(mission_street_city_scenery_geometry_materials_392, mission_street_city_scenery_geometry_meshes_84_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_84_fields_1(mission_street_city_scenery_geometry_materials_393, mission_street_city_scenery_geometry_meshes_84_2_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_84 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_84.inc"
+    mission_street_city_scenery_geometry_model_84_fields_0(mission_street_city_scenery_geometry_model_84_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_84, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_84 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_84.inc"
+    mission_street_city_scenery_geometry_object_84_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_85[87] = {
+ASSET_mission_street_city_scenery_points_85
+};
+
+Uint32 mission_street_city_scenery_geometry_model_85_vertex_arrays_2_components[87] = {
+ASSET_mission_street_city_scenery_geometry_model_85_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_85[152] = {
+ASSET_mission_street_city_scenery_textures_85
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_model_85_vertex_arrays[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_85_vertex_arrays.inc"
+    { mission_street_city_scenery_geometry_model_85_vertex_arrays_fields_0(mission_street_city_scenery_points_85) },
+    { mission_street_city_scenery_geometry_model_85_vertex_arrays_fields_1(mission_street_city_scenery_geometry_model_85_vertex_arrays_2_components) },
+    { mission_street_city_scenery_geometry_model_85_vertex_arrays_fields_2(mission_street_city_scenery_textures_85) },
+    { mission_street_city_scenery_geometry_model_85_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_394[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_394
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_395[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_395
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_396[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_396
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_397[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_397
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_398[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_398
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_399[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_399
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_85_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_85_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_85_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_85_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_85_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_85_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_85_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_85_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_85_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_85_5_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_85_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_85_6_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_85[6] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_85.inc"
+    { mission_street_city_scenery_geometry_meshes_85_fields_0(mission_street_city_scenery_geometry_materials_394, mission_street_city_scenery_geometry_meshes_85_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_85_fields_1(mission_street_city_scenery_geometry_materials_395, mission_street_city_scenery_geometry_meshes_85_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_85_fields_2(mission_street_city_scenery_geometry_materials_396, mission_street_city_scenery_geometry_meshes_85_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_85_fields_3(mission_street_city_scenery_geometry_materials_397, mission_street_city_scenery_geometry_meshes_85_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_85_fields_4(mission_street_city_scenery_geometry_materials_398, mission_street_city_scenery_geometry_meshes_85_5_display_list) },
+    { mission_street_city_scenery_geometry_meshes_85_fields_5(mission_street_city_scenery_geometry_materials_399, mission_street_city_scenery_geometry_meshes_85_6_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_model_85 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_model_85.inc"
+    mission_street_city_scenery_geometry_model_85_fields_0(mission_street_city_scenery_geometry_model_85_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_85, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_85 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_85.inc"
+    mission_street_city_scenery_geometry_object_85_fields_0(&mission_street_city_scenery_geometry_model_85, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_86[4] = {
+ASSET_mission_street_city_scenery_points_86
+};
+
+Uint32 mission_street_city_scenery_geometry_object_86_model_vertex_arrays_2_components[4] = {
+ASSET_mission_street_city_scenery_geometry_object_86_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_86[4] = {
+ASSET_mission_street_city_scenery_textures_86
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_86_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_86_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_86_model_vertex_arrays_fields_0(mission_street_city_scenery_points_86, mission_street_city_scenery_geometry_object_86_model_vertex_arrays_2_components, mission_street_city_scenery_textures_86),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_400[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_400
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_86_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_86_1_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_86[1] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_86.inc"
+    { mission_street_city_scenery_geometry_meshes_86_fields_0(mission_street_city_scenery_geometry_materials_400, mission_street_city_scenery_geometry_meshes_86_1_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_86_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_86_model.inc"
+    mission_street_city_scenery_geometry_object_86_model_fields_0(mission_street_city_scenery_geometry_object_86_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_86, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_86 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_86.inc"
+    mission_street_city_scenery_geometry_object_86_fields_0(&mission_street_city_scenery_geometry_object_86_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_87[37] = {
+ASSET_mission_street_city_scenery_points_87
+};
+
+Uint32 mission_street_city_scenery_geometry_object_87_model_vertex_arrays_2_components[37] = {
+ASSET_mission_street_city_scenery_geometry_object_87_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_87[66] = {
+ASSET_mission_street_city_scenery_textures_87
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_87_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_87_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_87_model_vertex_arrays_fields_0(mission_street_city_scenery_points_87, mission_street_city_scenery_geometry_object_87_model_vertex_arrays_2_components, mission_street_city_scenery_textures_87),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_401[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_401
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_87_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_87_1_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_87[1] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_87.inc"
+    { mission_street_city_scenery_geometry_meshes_87_fields_0(mission_street_city_scenery_geometry_materials_401, mission_street_city_scenery_geometry_meshes_87_1_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_87_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_87_model.inc"
+    mission_street_city_scenery_geometry_object_87_model_fields_0(mission_street_city_scenery_geometry_object_87_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_87, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_87 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_87.inc"
+    mission_street_city_scenery_geometry_object_87_fields_0(&mission_street_city_scenery_geometry_object_87_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_88[64] = {
+ASSET_mission_street_city_scenery_points_88
+};
+
+Uint32 mission_street_city_scenery_geometry_object_88_model_vertex_arrays_2_components[64] = {
+ASSET_mission_street_city_scenery_geometry_object_88_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_88[122] = {
+ASSET_mission_street_city_scenery_textures_88
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_88_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_88_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_88_model_vertex_arrays_fields_0(mission_street_city_scenery_points_88, mission_street_city_scenery_geometry_object_88_model_vertex_arrays_2_components, mission_street_city_scenery_textures_88),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_402[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_402
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_403[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_403
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_404[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_404
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_405[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_405
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_88_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_88_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_88_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_88_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_88_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_88_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_88_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_88_4_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_88[4] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_88.inc"
+    { mission_street_city_scenery_geometry_meshes_88_fields_0(mission_street_city_scenery_geometry_materials_402, mission_street_city_scenery_geometry_meshes_88_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_88_fields_1(mission_street_city_scenery_geometry_materials_403, mission_street_city_scenery_geometry_meshes_88_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_88_fields_2(mission_street_city_scenery_geometry_materials_404, mission_street_city_scenery_geometry_meshes_88_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_88_fields_3(mission_street_city_scenery_geometry_materials_405, mission_street_city_scenery_geometry_meshes_88_4_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_88_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_88_model.inc"
+    mission_street_city_scenery_geometry_object_88_model_fields_0(mission_street_city_scenery_geometry_object_88_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_88, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_88 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_88.inc"
+    mission_street_city_scenery_geometry_object_88_fields_0(&mission_street_city_scenery_geometry_object_88_model, NULL, NULL)
+};
+
+NJS_POINT3 mission_street_city_scenery_points_89[63] = {
+ASSET_mission_street_city_scenery_points_89
+};
+
+Uint32 mission_street_city_scenery_geometry_object_89_model_vertex_arrays_2_components[63] = {
+ASSET_mission_street_city_scenery_geometry_object_89_model_vertex_arrays_2_components
+};
+
+NJS_TEX mission_street_city_scenery_textures_89[90] = {
+ASSET_mission_street_city_scenery_textures_89
+};
+
+GJS_ARRAY mission_street_city_scenery_geometry_object_89_model_vertex_arrays[4] = {
+#include "assets/stg17D/mission/street_city_scenery_geometry_object_89_model_vertex_arrays.inc"
+    street_city_scenery_geometry_object_89_model_vertex_arrays_fields_0(mission_street_city_scenery_points_89, mission_street_city_scenery_geometry_object_89_model_vertex_arrays_2_components, mission_street_city_scenery_textures_89),
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_406[10] = {
+ASSET_mission_street_city_scenery_geometry_materials_406
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_407[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_407
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_408[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_408
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_409[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_409
+};
+
+GJS_MATERIAL mission_street_city_scenery_geometry_materials_410[1] = {
+ASSET_mission_street_city_scenery_geometry_materials_410
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_89_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_89_1_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_89_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_89_2_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_89_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_89_3_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_89_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_89_4_display_list
+};
+
+Uint8 mission_street_city_scenery_geometry_meshes_89_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mission_street_city_scenery_geometry_meshes_89_5_display_list
+};
+
+GJS_MESHSET mission_street_city_scenery_geometry_meshes_89[5] = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_meshes_89.inc"
+    { mission_street_city_scenery_geometry_meshes_89_fields_0(mission_street_city_scenery_geometry_materials_406, mission_street_city_scenery_geometry_meshes_89_1_display_list) },
+    { mission_street_city_scenery_geometry_meshes_89_fields_1(mission_street_city_scenery_geometry_materials_407, mission_street_city_scenery_geometry_meshes_89_2_display_list) },
+    { mission_street_city_scenery_geometry_meshes_89_fields_2(mission_street_city_scenery_geometry_materials_408, mission_street_city_scenery_geometry_meshes_89_3_display_list) },
+    { mission_street_city_scenery_geometry_meshes_89_fields_3(mission_street_city_scenery_geometry_materials_409, mission_street_city_scenery_geometry_meshes_89_4_display_list) },
+    { mission_street_city_scenery_geometry_meshes_89_fields_4(mission_street_city_scenery_geometry_materials_410, mission_street_city_scenery_geometry_meshes_89_5_display_list) },
+};
+
+GJS_MODEL mission_street_city_scenery_geometry_object_89_model = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_89_model.inc"
+    mission_street_city_scenery_geometry_object_89_model_fields_0(mission_street_city_scenery_geometry_object_89_model_vertex_arrays, NULL, mission_street_city_scenery_geometry_meshes_89, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_89 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_89.inc"
+    mission_street_city_scenery_geometry_object_89_fields_0(&mission_street_city_scenery_geometry_object_89_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_1[1] = {
+ASSET_mission_street_city_scenery_materials_1
+};
+
+Sint16 mission_street_city_scenery_object_1_model_meshes_1_indices[94] = {
+ASSET_mission_street_city_scenery_object_1_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_1_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_1_model_meshes.inc"
+    { mission_street_city_scenery_object_1_model_meshes_fields_0(mission_street_city_scenery_object_1_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_90[49] = {
+ASSET_mission_street_city_scenery_points_90
+};
+
+NJS_MODEL mission_street_city_scenery_object_1_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_1_model.inc"
+    mission_street_city_scenery_object_1_model_fields_0(mission_street_city_scenery_points_90, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_1_model_meshes, mission_street_city_scenery_materials_1)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_1 = {
+#include "assets/stg17D/mission_street_city_scenery_object_1.inc"
+    mission_street_city_scenery_object_1_fields_0(&mission_street_city_scenery_object_1_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_2[1] = {
+ASSET_mission_street_city_scenery_materials_2
+};
+
+Sint16 mission_street_city_scenery_model_2_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_model_2_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_2_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_2_meshes.inc"
+    { mission_street_city_scenery_model_2_meshes_fields_0(mission_street_city_scenery_model_2_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_91[8] = {
+ASSET_mission_street_city_scenery_points_91
+};
+
+NJS_MODEL mission_street_city_scenery_model_2 = {
+#include "assets/stg17D/mission_street_city_scenery_model_2.inc"
+    mission_street_city_scenery_model_2_fields_0(mission_street_city_scenery_points_91, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_2_meshes, mission_street_city_scenery_materials_2)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_2 = {
+#include "assets/stg17D/mission_street_city_scenery_object_2.inc"
+    mission_street_city_scenery_object_2_fields_0(&mission_street_city_scenery_model_2, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_3[1] = {
+ASSET_mission_street_city_scenery_materials_3
+};
+
+Sint16 mission_street_city_scenery_model_3_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_model_3_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_3_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_3_meshes.inc"
+    { mission_street_city_scenery_model_3_meshes_fields_0(mission_street_city_scenery_model_3_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_92[8] = {
+ASSET_mission_street_city_scenery_points_92
+};
+
+NJS_MODEL mission_street_city_scenery_model_3 = {
+#include "assets/stg17D/mission_street_city_scenery_model_3.inc"
+    mission_street_city_scenery_model_3_fields_0(mission_street_city_scenery_points_92, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_3_meshes, mission_street_city_scenery_materials_3)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_3 = {
+#include "assets/stg17D/mission_street_city_scenery_object_3.inc"
+    mission_street_city_scenery_object_3_fields_0(&mission_street_city_scenery_model_3, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_4[1] = {
+ASSET_mission_street_city_scenery_materials_4
+};
+
+Sint16 mission_street_city_scenery_object_4_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_4_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_4_model_meshes.inc"
+    { mission_street_city_scenery_object_4_model_meshes_fields_0(mission_street_city_scenery_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_93[8] = {
+ASSET_mission_street_city_scenery_points_93
+};
+
+NJS_MODEL mission_street_city_scenery_object_4_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_4_model.inc"
+    mission_street_city_scenery_object_4_model_fields_0(mission_street_city_scenery_points_93, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_4_model_meshes, mission_street_city_scenery_materials_4)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_4 = {
+#include "assets/stg17D/mission_street_city_scenery_object_4.inc"
+    mission_street_city_scenery_object_4_fields_0(&mission_street_city_scenery_object_4_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_5[1] = {
+ASSET_mission_street_city_scenery_materials_5
+};
+
+Sint16 mission_street_city_scenery_object_5_model_meshes_1_indices[100] = {
+ASSET_mission_street_city_scenery_object_5_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_5_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_5_model_meshes.inc"
+    { mission_street_city_scenery_object_5_model_meshes_fields_0(mission_street_city_scenery_object_5_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_94[53] = {
+ASSET_mission_street_city_scenery_points_94
+};
+
+NJS_MODEL mission_street_city_scenery_object_5_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_5_model.inc"
+    mission_street_city_scenery_object_5_model_fields_0(mission_street_city_scenery_points_94, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_5_model_meshes, mission_street_city_scenery_materials_5)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_5 = {
+#include "assets/stg17D/mission_street_city_scenery_object_5.inc"
+    mission_street_city_scenery_object_5_fields_0(&mission_street_city_scenery_object_5_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_6[1] = {
+ASSET_mission_street_city_scenery_materials_6
+};
+
+Sint16 mission_street_city_scenery_model_6_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_model_6_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_6_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_6_meshes.inc"
+    { mission_street_city_scenery_model_6_meshes_fields_0(mission_street_city_scenery_model_6_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_95[26] = {
+ASSET_mission_street_city_scenery_points_95
+};
+
+NJS_MODEL mission_street_city_scenery_model_6 = {
+#include "assets/stg17D/mission_street_city_scenery_model_6.inc"
+    mission_street_city_scenery_model_6_fields_0(mission_street_city_scenery_points_95, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_6_meshes, mission_street_city_scenery_materials_6)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_6 = {
+#include "assets/stg17D/mission_street_city_scenery_object_6.inc"
+    mission_street_city_scenery_object_6_fields_0(&mission_street_city_scenery_model_6, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_7[1] = {
+ASSET_mission_street_city_scenery_materials_7
+};
+
+Sint16 mission_street_city_scenery_object_7_model_meshes_1_indices[132] = {
+ASSET_mission_street_city_scenery_object_7_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_7_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_7_model_meshes.inc"
+    { mission_street_city_scenery_object_7_model_meshes_fields_0(mission_street_city_scenery_object_7_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_96[78] = {
+ASSET_mission_street_city_scenery_points_96
+};
+
+NJS_MODEL mission_street_city_scenery_object_7_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_7_model.inc"
+    mission_street_city_scenery_object_7_model_fields_0(mission_street_city_scenery_points_96, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_7_model_meshes, mission_street_city_scenery_materials_7)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_7 = {
+#include "assets/stg17D/mission_street_city_scenery_object_7.inc"
+    mission_street_city_scenery_object_7_fields_0(&mission_street_city_scenery_object_7_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_8[1] = {
+ASSET_mission_street_city_scenery_materials_8
+};
+
+Sint16 mission_street_city_scenery_object_8_model_meshes_1_indices[20] = {
+ASSET_mission_street_city_scenery_object_8_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_8_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_8_model_meshes.inc"
+    { mission_street_city_scenery_object_8_model_meshes_fields_0(mission_street_city_scenery_object_8_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_97[14] = {
+ASSET_mission_street_city_scenery_points_97
+};
+
+NJS_MODEL mission_street_city_scenery_object_8_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_8_model.inc"
+    mission_street_city_scenery_object_8_model_fields_0(mission_street_city_scenery_points_97, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_8_model_meshes, mission_street_city_scenery_materials_8)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_8 = {
+#include "assets/stg17D/mission_street_city_scenery_object_8.inc"
+    mission_street_city_scenery_object_8_fields_0(&mission_street_city_scenery_object_8_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_9[1] = {
+ASSET_mission_street_city_scenery_materials_9
+};
+
+Sint16 mission_street_city_scenery_model_9_meshes_1_indices[38] = {
+ASSET_mission_street_city_scenery_model_9_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_9_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_9_meshes.inc"
+    { mission_street_city_scenery_model_9_meshes_fields_0(mission_street_city_scenery_model_9_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_98[23] = {
+ASSET_mission_street_city_scenery_points_98
+};
+
+NJS_MODEL mission_street_city_scenery_model_9 = {
+#include "assets/stg17D/mission_street_city_scenery_model_9.inc"
+    mission_street_city_scenery_model_9_fields_0(mission_street_city_scenery_points_98, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_9_meshes, mission_street_city_scenery_materials_9)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_9 = {
+#include "assets/stg17D/mission_street_city_scenery_object_9.inc"
+    mission_street_city_scenery_object_9_fields_0(&mission_street_city_scenery_model_9, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_10[1] = {
+ASSET_mission_street_city_scenery_materials_10
+};
+
+Sint16 mission_street_city_scenery_object_10_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_10_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_10_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_10_model_meshes.inc"
+    { mission_street_city_scenery_object_10_model_meshes_fields_0(mission_street_city_scenery_object_10_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_99[8] = {
+ASSET_mission_street_city_scenery_points_99
+};
+
+NJS_MODEL mission_street_city_scenery_object_10_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_10_model.inc"
+    mission_street_city_scenery_object_10_model_fields_0(mission_street_city_scenery_points_99, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_10_model_meshes, mission_street_city_scenery_materials_10)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_10 = {
+#include "assets/stg17D/mission_street_city_scenery_object_10.inc"
+    mission_street_city_scenery_object_10_fields_0(&mission_street_city_scenery_object_10_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_11[1] = {
+ASSET_mission_street_city_scenery_materials_11
+};
+
+Sint16 mission_street_city_scenery_object_11_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_11_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_11_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_11_model_meshes.inc"
+    { mission_street_city_scenery_object_11_model_meshes_fields_0(mission_street_city_scenery_object_11_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_100[8] = {
+ASSET_mission_street_city_scenery_points_100
+};
+
+NJS_MODEL mission_street_city_scenery_object_11_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_11_model.inc"
+    mission_street_city_scenery_object_11_model_fields_0(mission_street_city_scenery_points_100, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_11_model_meshes, mission_street_city_scenery_materials_11)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_11 = {
+#include "assets/stg17D/mission_street_city_scenery_object_11.inc"
+    mission_street_city_scenery_object_11_fields_0(&mission_street_city_scenery_object_11_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_12[1] = {
+ASSET_mission_street_city_scenery_materials_12
+};
+
+Sint16 mission_street_city_scenery_object_12_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_12_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_12_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_12_model_meshes.inc"
+    { mission_street_city_scenery_object_12_model_meshes_fields_0(mission_street_city_scenery_object_12_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_101[8] = {
+ASSET_mission_street_city_scenery_points_101
+};
+
+NJS_MODEL mission_street_city_scenery_object_12_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_12_model.inc"
+    mission_street_city_scenery_object_12_model_fields_0(mission_street_city_scenery_points_101, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_12_model_meshes, mission_street_city_scenery_materials_12)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_12 = {
+#include "assets/stg17D/mission_street_city_scenery_object_12.inc"
+    mission_street_city_scenery_object_12_fields_0(&mission_street_city_scenery_object_12_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_13[1] = {
+ASSET_mission_street_city_scenery_materials_13
+};
+
+Sint16 mission_street_city_scenery_object_13_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_13_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_13_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_13_model_meshes.inc"
+    { mission_street_city_scenery_object_13_model_meshes_fields_0(mission_street_city_scenery_object_13_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_102[8] = {
+ASSET_mission_street_city_scenery_points_102
+};
+
+NJS_MODEL mission_street_city_scenery_object_13_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_13_model.inc"
+    mission_street_city_scenery_object_13_model_fields_0(mission_street_city_scenery_points_102, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_13_model_meshes, mission_street_city_scenery_materials_13)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_13 = {
+#include "assets/stg17D/mission_street_city_scenery_object_13.inc"
+    mission_street_city_scenery_object_13_fields_0(&mission_street_city_scenery_object_13_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_14[1] = {
+ASSET_mission_street_city_scenery_materials_14
+};
+
+Sint16 mission_street_city_scenery_object_14_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_14_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_14_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_14_model_meshes.inc"
+    { mission_street_city_scenery_object_14_model_meshes_fields_0(mission_street_city_scenery_object_14_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_103[8] = {
+ASSET_mission_street_city_scenery_points_103
+};
+
+NJS_MODEL mission_street_city_scenery_object_14_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_14_model.inc"
+    mission_street_city_scenery_object_14_model_fields_0(mission_street_city_scenery_points_103, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_14_model_meshes, mission_street_city_scenery_materials_14)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_14 = {
+#include "assets/stg17D/mission_street_city_scenery_object_14.inc"
+    mission_street_city_scenery_object_14_fields_0(&mission_street_city_scenery_object_14_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_15[1] = {
+ASSET_mission_street_city_scenery_materials_15
+};
+
+Sint16 mission_street_city_scenery_object_15_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_15_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_15_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_15_model_meshes.inc"
+    { mission_street_city_scenery_object_15_model_meshes_fields_0(mission_street_city_scenery_object_15_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_104[8] = {
+ASSET_mission_street_city_scenery_points_104
+};
+
+NJS_MODEL mission_street_city_scenery_object_15_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_15_model.inc"
+    mission_street_city_scenery_object_15_model_fields_0(mission_street_city_scenery_points_104, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_15_model_meshes, mission_street_city_scenery_materials_15)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_15 = {
+#include "assets/stg17D/mission_street_city_scenery_object_15.inc"
+    mission_street_city_scenery_object_15_fields_0(&mission_street_city_scenery_object_15_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_16[1] = {
+ASSET_mission_street_city_scenery_materials_16
+};
+
+Sint16 mission_street_city_scenery_object_16_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_16_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_16_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_16_model_meshes.inc"
+    { mission_street_city_scenery_object_16_model_meshes_fields_0(mission_street_city_scenery_object_16_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_105[8] = {
+ASSET_mission_street_city_scenery_points_105
+};
+
+NJS_MODEL mission_street_city_scenery_object_16_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_16_model.inc"
+    mission_street_city_scenery_object_16_model_fields_0(mission_street_city_scenery_points_105, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_16_model_meshes, mission_street_city_scenery_materials_16)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_16 = {
+#include "assets/stg17D/mission_street_city_scenery_object_16.inc"
+    mission_street_city_scenery_object_16_fields_0(&mission_street_city_scenery_object_16_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_17[1] = {
+ASSET_mission_street_city_scenery_materials_17
+};
+
+Sint16 mission_street_city_scenery_object_17_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_17_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_17_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_17_model_meshes.inc"
+    { mission_street_city_scenery_object_17_model_meshes_fields_0(mission_street_city_scenery_object_17_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_106[8] = {
+ASSET_mission_street_city_scenery_points_106
+};
+
+NJS_MODEL mission_street_city_scenery_object_17_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_17_model.inc"
+    mission_street_city_scenery_object_17_model_fields_0(mission_street_city_scenery_points_106, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_17_model_meshes, mission_street_city_scenery_materials_17)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_17 = {
+#include "assets/stg17D/mission_street_city_scenery_object_17.inc"
+    mission_street_city_scenery_object_17_fields_0(&mission_street_city_scenery_object_17_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_18[1] = {
+ASSET_mission_street_city_scenery_materials_18
+};
+
+Sint16 mission_street_city_scenery_object_18_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_18_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_18_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_18_model_meshes.inc"
+    { mission_street_city_scenery_object_18_model_meshes_fields_0(mission_street_city_scenery_object_18_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_107[8] = {
+ASSET_mission_street_city_scenery_points_107
+};
+
+NJS_MODEL mission_street_city_scenery_object_18_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_18_model.inc"
+    mission_street_city_scenery_object_18_model_fields_0(mission_street_city_scenery_points_107, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_18_model_meshes, mission_street_city_scenery_materials_18)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_18 = {
+#include "assets/stg17D/mission_street_city_scenery_object_18.inc"
+    mission_street_city_scenery_object_18_fields_0(&mission_street_city_scenery_object_18_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_19[1] = {
+ASSET_mission_street_city_scenery_materials_19
+};
+
+Sint16 mission_street_city_scenery_object_19_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_19_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_19_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_19_model_meshes.inc"
+    { mission_street_city_scenery_object_19_model_meshes_fields_0(mission_street_city_scenery_object_19_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_108[8] = {
+ASSET_mission_street_city_scenery_points_108
+};
+
+NJS_MODEL mission_street_city_scenery_object_19_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_19_model.inc"
+    mission_street_city_scenery_object_19_model_fields_0(mission_street_city_scenery_points_108, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_19_model_meshes, mission_street_city_scenery_materials_19)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_19 = {
+#include "assets/stg17D/mission_street_city_scenery_object_19.inc"
+    mission_street_city_scenery_object_19_fields_0(&mission_street_city_scenery_object_19_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_20[1] = {
+ASSET_mission_street_city_scenery_materials_20
+};
+
+Sint16 mission_street_city_scenery_object_20_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_20_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_20_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_20_model_meshes.inc"
+    { mission_street_city_scenery_object_20_model_meshes_fields_0(mission_street_city_scenery_object_20_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_109[8] = {
+ASSET_mission_street_city_scenery_points_109
+};
+
+NJS_MODEL mission_street_city_scenery_object_20_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_20_model.inc"
+    mission_street_city_scenery_object_20_model_fields_0(mission_street_city_scenery_points_109, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_20_model_meshes, mission_street_city_scenery_materials_20)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_20 = {
+#include "assets/stg17D/mission_street_city_scenery_object_20.inc"
+    mission_street_city_scenery_object_20_fields_0(&mission_street_city_scenery_object_20_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_21[1] = {
+ASSET_mission_street_city_scenery_materials_21
+};
+
+Sint16 mission_street_city_scenery_model_21_meshes_1_indices[38] = {
+ASSET_mission_street_city_scenery_model_21_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_21_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_21_meshes.inc"
+    { mission_street_city_scenery_model_21_meshes_fields_0(mission_street_city_scenery_model_21_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_110[36] = {
+ASSET_mission_street_city_scenery_points_110
+};
+
+NJS_MODEL mission_street_city_scenery_model_21 = {
+#include "assets/stg17D/mission_street_city_scenery_model_21.inc"
+    mission_street_city_scenery_model_21_fields_0(mission_street_city_scenery_points_110, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_21_meshes, mission_street_city_scenery_materials_21)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_21 = {
+#include "assets/stg17D/mission_street_city_scenery_object_21.inc"
+    mission_street_city_scenery_object_21_fields_0(&mission_street_city_scenery_model_21, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_22[1] = {
+ASSET_mission_street_city_scenery_materials_22
+};
+
+Sint16 mission_street_city_scenery_model_22_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_model_22_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_22_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_22_meshes.inc"
+    { mission_street_city_scenery_model_22_meshes_fields_0(mission_street_city_scenery_model_22_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_111[12] = {
+ASSET_mission_street_city_scenery_points_111
+};
+
+NJS_MODEL mission_street_city_scenery_model_22 = {
+#include "assets/stg17D/mission_street_city_scenery_model_22.inc"
+    mission_street_city_scenery_model_22_fields_0(mission_street_city_scenery_points_111, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_22_meshes, mission_street_city_scenery_materials_22)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_22 = {
+#include "assets/stg17D/mission_street_city_scenery_object_22.inc"
+    mission_street_city_scenery_object_22_fields_0(&mission_street_city_scenery_model_22, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_23[1] = {
+ASSET_mission_street_city_scenery_materials_23
+};
+
+Sint16 mission_street_city_scenery_object_23_model_meshes_1_indices[20] = {
+ASSET_mission_street_city_scenery_object_23_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_23_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_23_model_meshes.inc"
+    { mission_street_city_scenery_object_23_model_meshes_fields_0(mission_street_city_scenery_object_23_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_112[12] = {
+ASSET_mission_street_city_scenery_points_112
+};
+
+NJS_MODEL mission_street_city_scenery_object_23_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_23_model.inc"
+    mission_street_city_scenery_object_23_model_fields_0(mission_street_city_scenery_points_112, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_23_model_meshes, mission_street_city_scenery_materials_23)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_23 = {
+#include "assets/stg17D/mission_street_city_scenery_object_23.inc"
+    mission_street_city_scenery_object_23_fields_0(&mission_street_city_scenery_object_23_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_24[1] = {
+ASSET_mission_street_city_scenery_materials_24
+};
+
+Sint16 mission_street_city_scenery_object_24_model_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_object_24_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_24_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_24_model_meshes.inc"
+    { mission_street_city_scenery_object_24_model_meshes_fields_0(mission_street_city_scenery_object_24_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_113[9] = {
+ASSET_mission_street_city_scenery_points_113
+};
+
+NJS_MODEL mission_street_city_scenery_object_24_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_24_model.inc"
+    mission_street_city_scenery_object_24_model_fields_0(mission_street_city_scenery_points_113, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_24_model_meshes, mission_street_city_scenery_materials_24)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_24 = {
+#include "assets/stg17D/mission_street_city_scenery_object_24.inc"
+    mission_street_city_scenery_object_24_fields_0(&mission_street_city_scenery_object_24_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_25[1] = {
+ASSET_mission_street_city_scenery_materials_25
+};
+
+Sint16 mission_street_city_scenery_object_25_model_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_object_25_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_25_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_25_model_meshes.inc"
+    { mission_street_city_scenery_object_25_model_meshes_fields_0(mission_street_city_scenery_object_25_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_114[12] = {
+ASSET_mission_street_city_scenery_points_114
+};
+
+NJS_MODEL mission_street_city_scenery_object_25_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_25_model.inc"
+    mission_street_city_scenery_object_25_model_fields_0(mission_street_city_scenery_points_114, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_25_model_meshes, mission_street_city_scenery_materials_25)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_25 = {
+#include "assets/stg17D/mission_street_city_scenery_object_25.inc"
+    mission_street_city_scenery_object_25_fields_0(&mission_street_city_scenery_object_25_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_26[1] = {
+ASSET_mission_street_city_scenery_materials_26
+};
+
+Sint16 mission_street_city_scenery_object_26_model_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_object_26_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_26_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_26_model_meshes.inc"
+    { mission_street_city_scenery_object_26_model_meshes_fields_0(mission_street_city_scenery_object_26_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_115[12] = {
+ASSET_mission_street_city_scenery_points_115
+};
+
+NJS_MODEL mission_street_city_scenery_object_26_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_26_model.inc"
+    mission_street_city_scenery_object_26_model_fields_0(mission_street_city_scenery_points_115, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_26_model_meshes, mission_street_city_scenery_materials_26)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_26 = {
+#include "assets/stg17D/mission_street_city_scenery_object_26.inc"
+    mission_street_city_scenery_object_26_fields_0(&mission_street_city_scenery_object_26_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_27[1] = {
+ASSET_mission_street_city_scenery_materials_27
+};
+
+Sint16 mission_street_city_scenery_object_27_model_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_object_27_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_27_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_27_model_meshes.inc"
+    { mission_street_city_scenery_object_27_model_meshes_fields_0(mission_street_city_scenery_object_27_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_116[12] = {
+ASSET_mission_street_city_scenery_points_116
+};
+
+NJS_MODEL mission_street_city_scenery_object_27_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_27_model.inc"
+    mission_street_city_scenery_object_27_model_fields_0(mission_street_city_scenery_points_116, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_27_model_meshes, mission_street_city_scenery_materials_27)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_27 = {
+#include "assets/stg17D/mission_street_city_scenery_object_27.inc"
+    mission_street_city_scenery_object_27_fields_0(&mission_street_city_scenery_object_27_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_28[1] = {
+ASSET_mission_street_city_scenery_materials_28
+};
+
+Sint16 mission_street_city_scenery_object_28_model_meshes_1_indices[18] = {
+ASSET_mission_street_city_scenery_object_28_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_28_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_28_model_meshes.inc"
+    { mission_street_city_scenery_object_28_model_meshes_fields_0(mission_street_city_scenery_object_28_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_117[16] = {
+ASSET_mission_street_city_scenery_points_117
+};
+
+NJS_MODEL mission_street_city_scenery_object_28_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_28_model.inc"
+    mission_street_city_scenery_object_28_model_fields_0(mission_street_city_scenery_points_117, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_28_model_meshes, mission_street_city_scenery_materials_28)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_28 = {
+#include "assets/stg17D/mission_street_city_scenery_object_28.inc"
+    mission_street_city_scenery_object_28_fields_0(&mission_street_city_scenery_object_28_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_29[1] = {
+ASSET_mission_street_city_scenery_materials_29
+};
+
+Sint16 mission_street_city_scenery_object_29_model_meshes_1_indices[18] = {
+ASSET_mission_street_city_scenery_object_29_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_29_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_29_model_meshes.inc"
+    { mission_street_city_scenery_object_29_model_meshes_fields_0(mission_street_city_scenery_object_29_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_118[16] = {
+ASSET_mission_street_city_scenery_points_118
+};
+
+NJS_MODEL mission_street_city_scenery_object_29_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_29_model.inc"
+    mission_street_city_scenery_object_29_model_fields_0(mission_street_city_scenery_points_118, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_29_model_meshes, mission_street_city_scenery_materials_29)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_29 = {
+#include "assets/stg17D/mission_street_city_scenery_object_29.inc"
+    mission_street_city_scenery_object_29_fields_0(&mission_street_city_scenery_object_29_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_30[1] = {
+ASSET_mission_street_city_scenery_materials_30
+};
+
+Sint16 mission_street_city_scenery_model_30_meshes_1_indices[38] = {
+ASSET_mission_street_city_scenery_model_30_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_30_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_30_meshes.inc"
+    { mission_street_city_scenery_model_30_meshes_fields_0(mission_street_city_scenery_model_30_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_119[36] = {
+ASSET_mission_street_city_scenery_points_119
+};
+
+NJS_MODEL mission_street_city_scenery_model_30 = {
+#include "assets/stg17D/mission_street_city_scenery_model_30.inc"
+    mission_street_city_scenery_model_30_fields_0(mission_street_city_scenery_points_119, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_30_meshes, mission_street_city_scenery_materials_30)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_30 = {
+#include "assets/stg17D/mission_street_city_scenery_object_30.inc"
+    mission_street_city_scenery_object_30_fields_0(&mission_street_city_scenery_model_30, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_31[1] = {
+ASSET_mission_street_city_scenery_materials_31
+};
+
+Sint16 mission_street_city_scenery_object_31_model_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_object_31_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_31_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_31_model_meshes.inc"
+    { mission_street_city_scenery_object_31_model_meshes_fields_0(mission_street_city_scenery_object_31_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_120[12] = {
+ASSET_mission_street_city_scenery_points_120
+};
+
+NJS_MODEL mission_street_city_scenery_object_31_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_31_model.inc"
+    mission_street_city_scenery_object_31_model_fields_0(mission_street_city_scenery_points_120, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_31_model_meshes, mission_street_city_scenery_materials_31)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_31 = {
+#include "assets/stg17D/mission_street_city_scenery_object_31.inc"
+    mission_street_city_scenery_object_31_fields_0(&mission_street_city_scenery_object_31_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_32[1] = {
+ASSET_mission_street_city_scenery_materials_32
+};
+
+Sint16 mission_street_city_scenery_object_32_model_meshes_1_indices[132] = {
+ASSET_mission_street_city_scenery_object_32_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_32_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_32_model_meshes.inc"
+    { mission_street_city_scenery_object_32_model_meshes_fields_0(mission_street_city_scenery_object_32_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_121[78] = {
+ASSET_mission_street_city_scenery_points_121
+};
+
+NJS_MODEL mission_street_city_scenery_object_32_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_32_model.inc"
+    mission_street_city_scenery_object_32_model_fields_0(mission_street_city_scenery_points_121, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_32_model_meshes, mission_street_city_scenery_materials_32)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_32 = {
+#include "assets/stg17D/mission_street_city_scenery_object_32.inc"
+    mission_street_city_scenery_object_32_fields_0(&mission_street_city_scenery_object_32_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_33[1] = {
+ASSET_mission_street_city_scenery_materials_33
+};
+
+Sint16 mission_street_city_scenery_model_33_meshes_1_indices[18] = {
+ASSET_mission_street_city_scenery_model_33_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_33_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_33_meshes.inc"
+    { mission_street_city_scenery_model_33_meshes_fields_0(mission_street_city_scenery_model_33_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_122[12] = {
+ASSET_mission_street_city_scenery_points_122
+};
+
+NJS_MODEL mission_street_city_scenery_model_33 = {
+#include "assets/stg17D/mission_street_city_scenery_model_33.inc"
+    mission_street_city_scenery_model_33_fields_0(mission_street_city_scenery_points_122, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_33_meshes, mission_street_city_scenery_materials_33)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_33 = {
+#include "assets/stg17D/mission_street_city_scenery_object_33.inc"
+    mission_street_city_scenery_object_33_fields_0(&mission_street_city_scenery_model_33, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_34[1] = {
+ASSET_mission_street_city_scenery_materials_34
+};
+
+Sint16 mission_street_city_scenery_model_34_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_model_34_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_34_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_34_meshes.inc"
+    { mission_street_city_scenery_model_34_meshes_fields_0(mission_street_city_scenery_model_34_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_123[8] = {
+ASSET_mission_street_city_scenery_points_123
+};
+
+NJS_MODEL mission_street_city_scenery_model_34 = {
+#include "assets/stg17D/mission_street_city_scenery_model_34.inc"
+    mission_street_city_scenery_model_34_fields_0(mission_street_city_scenery_points_123, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_34_meshes, mission_street_city_scenery_materials_34)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_34 = {
+#include "assets/stg17D/mission_street_city_scenery_object_34.inc"
+    mission_street_city_scenery_object_34_fields_0(&mission_street_city_scenery_model_34, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_35[1] = {
+ASSET_mission_street_city_scenery_materials_35
+};
+
+Sint16 mission_street_city_scenery_model_35_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_model_35_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_35_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_35_meshes.inc"
+    { mission_street_city_scenery_model_35_meshes_fields_0(mission_street_city_scenery_model_35_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_124[8] = {
+ASSET_mission_street_city_scenery_points_124
+};
+
+NJS_MODEL mission_street_city_scenery_model_35 = {
+#include "assets/stg17D/mission_street_city_scenery_model_35.inc"
+    mission_street_city_scenery_model_35_fields_0(mission_street_city_scenery_points_124, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_35_meshes, mission_street_city_scenery_materials_35)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_35 = {
+#include "assets/stg17D/mission_street_city_scenery_object_35.inc"
+    mission_street_city_scenery_object_35_fields_0(&mission_street_city_scenery_model_35, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_36[1] = {
+ASSET_mission_street_city_scenery_materials_36
+};
+
+Sint16 mission_street_city_scenery_model_36_meshes_1_indices[80] = {
+ASSET_mission_street_city_scenery_model_36_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_36_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_36_meshes.inc"
+    { mission_street_city_scenery_model_36_meshes_fields_0(mission_street_city_scenery_model_36_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_125[54] = {
+ASSET_mission_street_city_scenery_points_125
+};
+
+NJS_MODEL mission_street_city_scenery_model_36 = {
+#include "assets/stg17D/mission_street_city_scenery_model_36.inc"
+    mission_street_city_scenery_model_36_fields_0(mission_street_city_scenery_points_125, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_36_meshes, mission_street_city_scenery_materials_36)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_36 = {
+#include "assets/stg17D/mission_street_city_scenery_object_36.inc"
+    mission_street_city_scenery_object_36_fields_0(&mission_street_city_scenery_model_36, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_37[1] = {
+ASSET_mission_street_city_scenery_materials_37
+};
+
+Sint16 mission_street_city_scenery_model_37_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_model_37_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_37_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_37_meshes.inc"
+    { mission_street_city_scenery_model_37_meshes_fields_0(mission_street_city_scenery_model_37_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_126[20] = {
+ASSET_mission_street_city_scenery_points_126
+};
+
+NJS_MODEL mission_street_city_scenery_model_37 = {
+#include "assets/stg17D/mission_street_city_scenery_model_37.inc"
+    mission_street_city_scenery_model_37_fields_0(mission_street_city_scenery_points_126, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_37_meshes, mission_street_city_scenery_materials_37)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_37 = {
+#include "assets/stg17D/mission_street_city_scenery_object_37.inc"
+    mission_street_city_scenery_object_37_fields_0(&mission_street_city_scenery_model_37, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_38[1] = {
+ASSET_mission_street_city_scenery_materials_38
+};
+
+Sint16 mission_street_city_scenery_object_38_model_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_object_38_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_38_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_38_model_meshes.inc"
+    { mission_street_city_scenery_object_38_model_meshes_fields_0(mission_street_city_scenery_object_38_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_127[12] = {
+ASSET_mission_street_city_scenery_points_127
+};
+
+NJS_MODEL mission_street_city_scenery_object_38_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_38_model.inc"
+    mission_street_city_scenery_object_38_model_fields_0(mission_street_city_scenery_points_127, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_38_model_meshes, mission_street_city_scenery_materials_38)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_38 = {
+#include "assets/stg17D/mission_street_city_scenery_object_38.inc"
+    mission_street_city_scenery_object_38_fields_0(&mission_street_city_scenery_object_38_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_39[1] = {
+ASSET_mission_street_city_scenery_materials_39
+};
+
+Sint16 mission_street_city_scenery_object_39_model_meshes_1_indices[18] = {
+ASSET_mission_street_city_scenery_object_39_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_39_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_39_model_meshes.inc"
+    { mission_street_city_scenery_object_39_model_meshes_fields_0(mission_street_city_scenery_object_39_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_128[8] = {
+ASSET_mission_street_city_scenery_points_128
+};
+
+NJS_MODEL mission_street_city_scenery_object_39_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_39_model.inc"
+    mission_street_city_scenery_object_39_model_fields_0(mission_street_city_scenery_points_128, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_39_model_meshes, mission_street_city_scenery_materials_39)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_39 = {
+#include "assets/stg17D/mission_street_city_scenery_object_39.inc"
+    mission_street_city_scenery_object_39_fields_0(&mission_street_city_scenery_object_39_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_40[1] = {
+ASSET_mission_street_city_scenery_materials_40
+};
+
+Sint16 mission_street_city_scenery_object_40_model_meshes_1_indices[30] = {
+ASSET_mission_street_city_scenery_object_40_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_40_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_40_model_meshes.inc"
+    { mission_street_city_scenery_object_40_model_meshes_fields_0(mission_street_city_scenery_object_40_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_129[16] = {
+ASSET_mission_street_city_scenery_points_129
+};
+
+NJS_MODEL mission_street_city_scenery_object_40_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_40_model.inc"
+    mission_street_city_scenery_object_40_model_fields_0(mission_street_city_scenery_points_129, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_40_model_meshes, mission_street_city_scenery_materials_40)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_40 = {
+#include "assets/stg17D/mission_street_city_scenery_object_40.inc"
+    mission_street_city_scenery_object_40_fields_0(&mission_street_city_scenery_object_40_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_41[1] = {
+ASSET_mission_street_city_scenery_materials_41
+};
+
+Sint16 mission_street_city_scenery_object_41_model_meshes_1_indices[30] = {
+ASSET_mission_street_city_scenery_object_41_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_41_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_41_model_meshes.inc"
+    { mission_street_city_scenery_object_41_model_meshes_fields_0(mission_street_city_scenery_object_41_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_130[16] = {
+ASSET_mission_street_city_scenery_points_130
+};
+
+NJS_MODEL mission_street_city_scenery_object_41_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_41_model.inc"
+    mission_street_city_scenery_object_41_model_fields_0(mission_street_city_scenery_points_130, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_41_model_meshes, mission_street_city_scenery_materials_41)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_41 = {
+#include "assets/stg17D/mission_street_city_scenery_object_41.inc"
+    mission_street_city_scenery_object_41_fields_0(&mission_street_city_scenery_object_41_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_42[1] = {
+ASSET_mission_street_city_scenery_materials_42
+};
+
+Sint16 mission_street_city_scenery_object_42_model_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_object_42_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_42_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_42_model_meshes.inc"
+    { mission_street_city_scenery_object_42_model_meshes_fields_0(mission_street_city_scenery_object_42_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_131[16] = {
+ASSET_mission_street_city_scenery_points_131
+};
+
+NJS_MODEL mission_street_city_scenery_object_42_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_42_model.inc"
+    mission_street_city_scenery_object_42_model_fields_0(mission_street_city_scenery_points_131, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_42_model_meshes, mission_street_city_scenery_materials_42)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_42 = {
+#include "assets/stg17D/mission_street_city_scenery_object_42.inc"
+    mission_street_city_scenery_object_42_fields_0(&mission_street_city_scenery_object_42_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_43[1] = {
+ASSET_mission_street_city_scenery_materials_43
+};
+
+Sint16 mission_street_city_scenery_object_43_model_meshes_1_indices[6] = {
+ASSET_mission_street_city_scenery_object_43_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_43_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_43_model_meshes.inc"
+    { mission_street_city_scenery_object_43_model_meshes_fields_0(mission_street_city_scenery_object_43_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_132[4] = {
+ASSET_mission_street_city_scenery_points_132
+};
+
+NJS_MODEL mission_street_city_scenery_object_43_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_43_model.inc"
+    mission_street_city_scenery_object_43_model_fields_0(mission_street_city_scenery_points_132, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_43_model_meshes, mission_street_city_scenery_materials_43)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_43 = {
+#include "assets/stg17D/mission_street_city_scenery_object_43.inc"
+    mission_street_city_scenery_object_43_fields_0(&mission_street_city_scenery_object_43_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_44[1] = {
+ASSET_mission_street_city_scenery_materials_44
+};
+
+Sint16 mission_street_city_scenery_model_44_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_model_44_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_44_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_44_meshes.inc"
+    { mission_street_city_scenery_model_44_meshes_fields_0(mission_street_city_scenery_model_44_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_133[8] = {
+ASSET_mission_street_city_scenery_points_133
+};
+
+NJS_MODEL mission_street_city_scenery_model_44 = {
+#include "assets/stg17D/mission_street_city_scenery_model_44.inc"
+    mission_street_city_scenery_model_44_fields_0(mission_street_city_scenery_points_133, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_44_meshes, mission_street_city_scenery_materials_44)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_44 = {
+#include "assets/stg17D/mission_street_city_scenery_object_44.inc"
+    mission_street_city_scenery_object_44_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_45[1] = {
+ASSET_mission_street_city_scenery_materials_45
+};
+
+Sint16 mission_street_city_scenery_object_45_model_meshes_1_indices[20] = {
+ASSET_mission_street_city_scenery_object_45_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_45_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_45_model_meshes.inc"
+    { mission_street_city_scenery_object_45_model_meshes_fields_0(mission_street_city_scenery_object_45_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_134[16] = {
+ASSET_mission_street_city_scenery_points_134
+};
+
+NJS_MODEL mission_street_city_scenery_object_45_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_45_model.inc"
+    mission_street_city_scenery_object_45_model_fields_0(mission_street_city_scenery_points_134, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_45_model_meshes, mission_street_city_scenery_materials_45)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_45 = {
+#include "assets/stg17D/mission_street_city_scenery_object_45.inc"
+    mission_street_city_scenery_object_45_fields_0(&mission_street_city_scenery_object_45_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_46[1] = {
+ASSET_mission_street_city_scenery_materials_46
+};
+
+Sint16 mission_street_city_scenery_model_46_meshes_1_indices[16] = {
+ASSET_mission_street_city_scenery_model_46_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_46_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_46_meshes.inc"
+    { mission_street_city_scenery_model_46_meshes_fields_0(mission_street_city_scenery_model_46_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_135[12] = {
+ASSET_mission_street_city_scenery_points_135
+};
+
+NJS_MODEL mission_street_city_scenery_model_46 = {
+#include "assets/stg17D/mission_street_city_scenery_model_46.inc"
+    mission_street_city_scenery_model_46_fields_0(mission_street_city_scenery_points_135, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_46_meshes, mission_street_city_scenery_materials_46)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_46 = {
+#include "assets/stg17D/mission_street_city_scenery_object_46.inc"
+    mission_street_city_scenery_object_46_fields_0(&mission_street_city_scenery_model_46, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_47[1] = {
+ASSET_mission_street_city_scenery_materials_47
+};
+
+Sint16 mission_street_city_scenery_object_47_model_meshes_1_indices[20] = {
+ASSET_mission_street_city_scenery_object_47_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_47_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_47_model_meshes.inc"
+    { mission_street_city_scenery_object_47_model_meshes_fields_0(mission_street_city_scenery_object_47_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_136[8] = {
+ASSET_mission_street_city_scenery_points_136
+};
+
+NJS_MODEL mission_street_city_scenery_object_47_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_47_model.inc"
+    mission_street_city_scenery_object_47_model_fields_0(mission_street_city_scenery_points_136, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_47_model_meshes, mission_street_city_scenery_materials_47)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_47 = {
+#include "assets/stg17D/mission_street_city_scenery_object_47.inc"
+    mission_street_city_scenery_object_47_fields_0(&mission_street_city_scenery_object_47_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_48[1] = {
+ASSET_mission_street_city_scenery_materials_48
+};
+
+Sint16 mission_street_city_scenery_model_48_meshes_1_indices[74] = {
+ASSET_mission_street_city_scenery_model_48_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_48_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_48_meshes.inc"
+    { mission_street_city_scenery_model_48_meshes_fields_0(mission_street_city_scenery_model_48_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_137[44] = {
+ASSET_mission_street_city_scenery_points_137
+};
+
+NJS_MODEL mission_street_city_scenery_model_48 = {
+#include "assets/stg17D/mission_street_city_scenery_model_48.inc"
+    mission_street_city_scenery_model_48_fields_0(mission_street_city_scenery_points_137, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_48_meshes, mission_street_city_scenery_materials_48)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_48 = {
+#include "assets/stg17D/mission_street_city_scenery_object_48.inc"
+    mission_street_city_scenery_object_48_fields_0(&mission_street_city_scenery_model_48, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_49[1] = {
+ASSET_mission_street_city_scenery_materials_49
+};
+
+Sint16 mission_street_city_scenery_object_49_model_meshes_1_indices[26] = {
+ASSET_mission_street_city_scenery_object_49_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_49_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_49_model_meshes.inc"
+    { mission_street_city_scenery_object_49_model_meshes_fields_0(mission_street_city_scenery_object_49_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_138[18] = {
+ASSET_mission_street_city_scenery_points_138
+};
+
+NJS_MODEL mission_street_city_scenery_object_49_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_49_model.inc"
+    mission_street_city_scenery_object_49_model_fields_0(mission_street_city_scenery_points_138, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_49_model_meshes, mission_street_city_scenery_materials_49)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_49 = {
+#include "assets/stg17D/mission_street_city_scenery_object_49.inc"
+    mission_street_city_scenery_object_49_fields_0(&mission_street_city_scenery_object_49_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_50[1] = {
+ASSET_mission_street_city_scenery_materials_50
+};
+
+Sint16 mission_street_city_scenery_object_50_model_meshes_1_indices[26] = {
+ASSET_mission_street_city_scenery_object_50_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_50_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_50_model_meshes.inc"
+    { mission_street_city_scenery_object_50_model_meshes_fields_0(mission_street_city_scenery_object_50_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_139[18] = {
+ASSET_mission_street_city_scenery_points_139
+};
+
+NJS_MODEL mission_street_city_scenery_object_50_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_50_model.inc"
+    mission_street_city_scenery_object_50_model_fields_0(mission_street_city_scenery_points_139, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_50_model_meshes, mission_street_city_scenery_materials_50)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_50 = {
+#include "assets/stg17D/mission_street_city_scenery_object_50.inc"
+    mission_street_city_scenery_object_50_fields_0(&mission_street_city_scenery_object_50_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_51[1] = {
+ASSET_mission_street_city_scenery_materials_51
+};
+
+Sint16 mission_street_city_scenery_object_51_model_meshes_1_indices[26] = {
+ASSET_mission_street_city_scenery_object_51_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_51_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_51_model_meshes.inc"
+    { mission_street_city_scenery_object_51_model_meshes_fields_0(mission_street_city_scenery_object_51_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_140[18] = {
+ASSET_mission_street_city_scenery_points_140
+};
+
+NJS_MODEL mission_street_city_scenery_object_51_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_51_model.inc"
+    mission_street_city_scenery_object_51_model_fields_0(mission_street_city_scenery_points_140, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_51_model_meshes, mission_street_city_scenery_materials_51)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_51 = {
+#include "assets/stg17D/mission_street_city_scenery_object_51.inc"
+    mission_street_city_scenery_object_51_fields_0(&mission_street_city_scenery_object_51_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_52[1] = {
+ASSET_mission_street_city_scenery_materials_52
+};
+
+Sint16 mission_street_city_scenery_object_52_model_meshes_1_indices[26] = {
+ASSET_mission_street_city_scenery_object_52_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_52_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_52_model_meshes.inc"
+    { mission_street_city_scenery_object_52_model_meshes_fields_0(mission_street_city_scenery_object_52_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_141[18] = {
+ASSET_mission_street_city_scenery_points_141
+};
+
+NJS_MODEL mission_street_city_scenery_object_52_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_52_model.inc"
+    mission_street_city_scenery_object_52_model_fields_0(mission_street_city_scenery_points_141, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_52_model_meshes, mission_street_city_scenery_materials_52)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_52 = {
+#include "assets/stg17D/mission_street_city_scenery_object_52.inc"
+    mission_street_city_scenery_object_52_fields_0(&mission_street_city_scenery_object_52_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_53[1] = {
+ASSET_mission_street_city_scenery_materials_53
+};
+
+Sint16 mission_street_city_scenery_object_53_model_meshes_1_indices[26] = {
+ASSET_mission_street_city_scenery_object_53_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_53_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_53_model_meshes.inc"
+    { mission_street_city_scenery_object_53_model_meshes_fields_0(mission_street_city_scenery_object_53_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_142[18] = {
+ASSET_mission_street_city_scenery_points_142
+};
+
+NJS_MODEL mission_street_city_scenery_object_53_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_53_model.inc"
+    mission_street_city_scenery_object_53_model_fields_0(mission_street_city_scenery_points_142, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_53_model_meshes, mission_street_city_scenery_materials_53)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_53 = {
+#include "assets/stg17D/mission_street_city_scenery_object_53.inc"
+    mission_street_city_scenery_object_53_fields_0(&mission_street_city_scenery_object_53_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_54[1] = {
+ASSET_mission_street_city_scenery_materials_54
+};
+
+Sint16 mission_street_city_scenery_object_54_model_meshes_1_indices[26] = {
+ASSET_mission_street_city_scenery_object_54_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_54_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_54_model_meshes.inc"
+    { mission_street_city_scenery_object_54_model_meshes_fields_0(mission_street_city_scenery_object_54_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_143[18] = {
+ASSET_mission_street_city_scenery_points_143
+};
+
+NJS_MODEL mission_street_city_scenery_object_54_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_54_model.inc"
+    mission_street_city_scenery_object_54_model_fields_0(mission_street_city_scenery_points_143, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_54_model_meshes, mission_street_city_scenery_materials_54)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_54 = {
+#include "assets/stg17D/mission_street_city_scenery_object_54.inc"
+    mission_street_city_scenery_object_54_fields_0(&mission_street_city_scenery_object_54_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_55[1] = {
+ASSET_mission_street_city_scenery_materials_55
+};
+
+Sint16 mission_street_city_scenery_object_55_model_meshes_1_indices[34] = {
+ASSET_mission_street_city_scenery_object_55_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_55_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_55_model_meshes.inc"
+    { mission_street_city_scenery_object_55_model_meshes_fields_0(mission_street_city_scenery_object_55_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_144[26] = {
+ASSET_mission_street_city_scenery_points_144
+};
+
+NJS_MODEL mission_street_city_scenery_object_55_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_55_model.inc"
+    mission_street_city_scenery_object_55_model_fields_0(mission_street_city_scenery_points_144, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_55_model_meshes, mission_street_city_scenery_materials_55)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_55 = {
+#include "assets/stg17D/mission_street_city_scenery_object_55.inc"
+    mission_street_city_scenery_object_55_fields_0(&mission_street_city_scenery_object_55_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_56[1] = {
+ASSET_mission_street_city_scenery_materials_56
+};
+
+Sint16 mission_street_city_scenery_object_56_model_meshes_1_indices[32] = {
+ASSET_mission_street_city_scenery_object_56_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_56_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_56_model_meshes.inc"
+    { mission_street_city_scenery_object_56_model_meshes_fields_0(mission_street_city_scenery_object_56_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_145[16] = {
+ASSET_mission_street_city_scenery_points_145
+};
+
+NJS_MODEL mission_street_city_scenery_object_56_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_56_model.inc"
+    mission_street_city_scenery_object_56_model_fields_0(mission_street_city_scenery_points_145, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_56_model_meshes, mission_street_city_scenery_materials_56)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_56 = {
+#include "assets/stg17D/mission_street_city_scenery_object_56.inc"
+    mission_street_city_scenery_object_56_fields_0(&mission_street_city_scenery_object_56_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_57[1] = {
+ASSET_mission_street_city_scenery_materials_57
+};
+
+Sint16 mission_street_city_scenery_object_57_model_meshes_1_indices[32] = {
+ASSET_mission_street_city_scenery_object_57_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_57_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_57_model_meshes.inc"
+    { mission_street_city_scenery_object_57_model_meshes_fields_0(mission_street_city_scenery_object_57_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_146[16] = {
+ASSET_mission_street_city_scenery_points_146
+};
+
+NJS_MODEL mission_street_city_scenery_object_57_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_57_model.inc"
+    mission_street_city_scenery_object_57_model_fields_0(mission_street_city_scenery_points_146, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_57_model_meshes, mission_street_city_scenery_materials_57)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_57 = {
+#include "assets/stg17D/mission_street_city_scenery_object_57.inc"
+    mission_street_city_scenery_object_57_fields_0(&mission_street_city_scenery_object_57_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_58[1] = {
+ASSET_mission_street_city_scenery_materials_58
+};
+
+Sint16 mission_street_city_scenery_object_58_model_meshes_1_indices[32] = {
+ASSET_mission_street_city_scenery_object_58_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_58_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_58_model_meshes.inc"
+    { mission_street_city_scenery_object_58_model_meshes_fields_0(mission_street_city_scenery_object_58_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_147[16] = {
+ASSET_mission_street_city_scenery_points_147
+};
+
+NJS_MODEL mission_street_city_scenery_object_58_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_58_model.inc"
+    mission_street_city_scenery_object_58_model_fields_0(mission_street_city_scenery_points_147, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_58_model_meshes, mission_street_city_scenery_materials_58)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_58 = {
+#include "assets/stg17D/mission_street_city_scenery_object_58.inc"
+    mission_street_city_scenery_object_58_fields_0(&mission_street_city_scenery_object_58_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_59[1] = {
+ASSET_mission_street_city_scenery_materials_59
+};
+
+Sint16 mission_street_city_scenery_object_59_model_meshes_1_indices[32] = {
+ASSET_mission_street_city_scenery_object_59_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_59_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_59_model_meshes.inc"
+    { mission_street_city_scenery_object_59_model_meshes_fields_0(mission_street_city_scenery_object_59_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_148[16] = {
+ASSET_mission_street_city_scenery_points_148
+};
+
+NJS_MODEL mission_street_city_scenery_object_59_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_59_model.inc"
+    mission_street_city_scenery_object_59_model_fields_0(mission_street_city_scenery_points_148, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_59_model_meshes, mission_street_city_scenery_materials_59)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_59 = {
+#include "assets/stg17D/mission_street_city_scenery_object_59.inc"
+    mission_street_city_scenery_object_59_fields_0(&mission_street_city_scenery_object_59_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_60[1] = {
+ASSET_mission_street_city_scenery_materials_60
+};
+
+Sint16 mission_street_city_scenery_object_60_model_meshes_1_indices[32] = {
+ASSET_mission_street_city_scenery_object_60_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_60_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_60_model_meshes.inc"
+    { mission_street_city_scenery_object_60_model_meshes_fields_0(mission_street_city_scenery_object_60_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_149[16] = {
+ASSET_mission_street_city_scenery_points_149
+};
+
+NJS_MODEL mission_street_city_scenery_object_60_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_60_model.inc"
+    mission_street_city_scenery_object_60_model_fields_0(mission_street_city_scenery_points_149, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_60_model_meshes, mission_street_city_scenery_materials_60)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_60 = {
+#include "assets/stg17D/mission_street_city_scenery_object_60.inc"
+    mission_street_city_scenery_object_60_fields_0(&mission_street_city_scenery_object_60_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_61[1] = {
+ASSET_mission_street_city_scenery_materials_61
+};
+
+Sint16 mission_street_city_scenery_object_61_model_meshes_1_indices[32] = {
+ASSET_mission_street_city_scenery_object_61_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_61_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_61_model_meshes.inc"
+    { mission_street_city_scenery_object_61_model_meshes_fields_0(mission_street_city_scenery_object_61_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_150[16] = {
+ASSET_mission_street_city_scenery_points_150
+};
+
+NJS_MODEL mission_street_city_scenery_object_61_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_61_model.inc"
+    mission_street_city_scenery_object_61_model_fields_0(mission_street_city_scenery_points_150, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_61_model_meshes, mission_street_city_scenery_materials_61)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_61 = {
+#include "assets/stg17D/mission_street_city_scenery_object_61.inc"
+    mission_street_city_scenery_object_61_fields_0(&mission_street_city_scenery_object_61_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_62[1] = {
+ASSET_mission_street_city_scenery_materials_62
+};
+
+Sint16 mission_street_city_scenery_model_62_meshes_1_indices[8] = {
+ASSET_mission_street_city_scenery_model_62_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_62_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_62_meshes.inc"
+    { mission_street_city_scenery_model_62_meshes_fields_0(mission_street_city_scenery_model_62_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_151[6] = {
+ASSET_mission_street_city_scenery_points_151
+};
+
+NJS_MODEL mission_street_city_scenery_model_62 = {
+#include "assets/stg17D/mission_street_city_scenery_model_62.inc"
+    mission_street_city_scenery_model_62_fields_0(mission_street_city_scenery_points_151, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_62_meshes, mission_street_city_scenery_materials_62)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_62 = {
+#include "assets/stg17D/mission_street_city_scenery_object_62.inc"
+    mission_street_city_scenery_object_62_fields_0(&mission_street_city_scenery_model_62, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_63[1] = {
+ASSET_mission_street_city_scenery_materials_63
+};
+
+Sint16 mission_street_city_scenery_model_63_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_model_63_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_63_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_63_meshes.inc"
+    { mission_street_city_scenery_model_63_meshes_fields_0(mission_street_city_scenery_model_63_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_152[16] = {
+ASSET_mission_street_city_scenery_points_152
+};
+
+NJS_MODEL mission_street_city_scenery_model_63 = {
+#include "assets/stg17D/mission_street_city_scenery_model_63.inc"
+    mission_street_city_scenery_model_63_fields_0(mission_street_city_scenery_points_152, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_63_meshes, mission_street_city_scenery_materials_63)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_63 = {
+#include "assets/stg17D/mission_street_city_scenery_object_63.inc"
+    mission_street_city_scenery_object_63_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_64[1] = {
+ASSET_mission_street_city_scenery_materials_64
+};
+
+Sint16 mission_street_city_scenery_model_64_meshes_1_indices[56] = {
+ASSET_mission_street_city_scenery_model_64_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_64_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_64_meshes.inc"
+    { mission_street_city_scenery_model_64_meshes_fields_0(mission_street_city_scenery_model_64_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_153[25] = {
+ASSET_mission_street_city_scenery_points_153
+};
+
+NJS_MODEL mission_street_city_scenery_model_64 = {
+#include "assets/stg17D/mission_street_city_scenery_model_64.inc"
+    mission_street_city_scenery_model_64_fields_0(mission_street_city_scenery_points_153, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_64_meshes, mission_street_city_scenery_materials_64)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_64 = {
+#include "assets/stg17D/mission_street_city_scenery_object_64.inc"
+    mission_street_city_scenery_object_64_fields_0(&mission_street_city_scenery_model_64, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_65[1] = {
+ASSET_mission_street_city_scenery_materials_65
+};
+
+Sint16 mission_street_city_scenery_object_65_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_65_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_65_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_65_model_meshes.inc"
+    { mission_street_city_scenery_object_65_model_meshes_fields_0(mission_street_city_scenery_object_65_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_154[12] = {
+ASSET_mission_street_city_scenery_points_154
+};
+
+NJS_MODEL mission_street_city_scenery_object_65_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_65_model.inc"
+    mission_street_city_scenery_object_65_model_fields_0(mission_street_city_scenery_points_154, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_65_model_meshes, mission_street_city_scenery_materials_65)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_65 = {
+#include "assets/stg17D/mission_street_city_scenery_object_65.inc"
+    mission_street_city_scenery_object_65_fields_0(&mission_street_city_scenery_object_65_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_66[1] = {
+ASSET_mission_street_city_scenery_materials_66
+};
+
+Sint16 mission_street_city_scenery_object_66_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_66_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_66_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_66_model_meshes.inc"
+    { mission_street_city_scenery_object_66_model_meshes_fields_0(mission_street_city_scenery_object_66_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_155[12] = {
+ASSET_mission_street_city_scenery_points_155
+};
+
+NJS_MODEL mission_street_city_scenery_object_66_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_66_model.inc"
+    mission_street_city_scenery_object_66_model_fields_0(mission_street_city_scenery_points_155, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_66_model_meshes, mission_street_city_scenery_materials_66)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_66 = {
+#include "assets/stg17D/mission_street_city_scenery_object_66.inc"
+    mission_street_city_scenery_object_66_fields_0(&mission_street_city_scenery_object_66_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_67[1] = {
+ASSET_mission_street_city_scenery_materials_67
+};
+
+Sint16 mission_street_city_scenery_object_67_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_67_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_67_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_67_model_meshes.inc"
+    { mission_street_city_scenery_object_67_model_meshes_fields_0(mission_street_city_scenery_object_67_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_156[12] = {
+ASSET_mission_street_city_scenery_points_156
+};
+
+NJS_MODEL mission_street_city_scenery_object_67_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_67_model.inc"
+    mission_street_city_scenery_object_67_model_fields_0(mission_street_city_scenery_points_156, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_67_model_meshes, mission_street_city_scenery_materials_67)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_67 = {
+#include "assets/stg17D/mission_street_city_scenery_object_67.inc"
+    mission_street_city_scenery_object_67_fields_0(&mission_street_city_scenery_object_67_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_68[1] = {
+ASSET_mission_street_city_scenery_materials_68
+};
+
+Sint16 mission_street_city_scenery_object_68_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_68_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_68_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_68_model_meshes.inc"
+    { mission_street_city_scenery_object_68_model_meshes_fields_0(mission_street_city_scenery_object_68_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_157[12] = {
+ASSET_mission_street_city_scenery_points_157
+};
+
+NJS_MODEL mission_street_city_scenery_object_68_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_68_model.inc"
+    mission_street_city_scenery_object_68_model_fields_0(mission_street_city_scenery_points_157, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_68_model_meshes, mission_street_city_scenery_materials_68)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_68 = {
+#include "assets/stg17D/mission_street_city_scenery_object_68.inc"
+    mission_street_city_scenery_object_68_fields_0(&mission_street_city_scenery_object_68_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_69[1] = {
+ASSET_mission_street_city_scenery_materials_69
+};
+
+Sint16 mission_street_city_scenery_object_69_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_69_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_69_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_69_model_meshes.inc"
+    { mission_street_city_scenery_object_69_model_meshes_fields_0(mission_street_city_scenery_object_69_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_158[12] = {
+ASSET_mission_street_city_scenery_points_158
+};
+
+NJS_MODEL mission_street_city_scenery_object_69_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_69_model.inc"
+    mission_street_city_scenery_object_69_model_fields_0(mission_street_city_scenery_points_158, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_69_model_meshes, mission_street_city_scenery_materials_69)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_69 = {
+#include "assets/stg17D/mission_street_city_scenery_object_69.inc"
+    mission_street_city_scenery_object_69_fields_0(&mission_street_city_scenery_object_69_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_70[1] = {
+ASSET_mission_street_city_scenery_materials_70
+};
+
+Sint16 mission_street_city_scenery_object_70_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_70_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_70_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_70_model_meshes.inc"
+    { mission_street_city_scenery_object_70_model_meshes_fields_0(mission_street_city_scenery_object_70_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_159[12] = {
+ASSET_mission_street_city_scenery_points_159
+};
+
+NJS_MODEL mission_street_city_scenery_object_70_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_70_model.inc"
+    mission_street_city_scenery_object_70_model_fields_0(mission_street_city_scenery_points_159, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_70_model_meshes, mission_street_city_scenery_materials_70)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_70 = {
+#include "assets/stg17D/mission_street_city_scenery_object_70.inc"
+    mission_street_city_scenery_object_70_fields_0(&mission_street_city_scenery_object_70_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_71[1] = {
+ASSET_mission_street_city_scenery_materials_71
+};
+
+Sint16 mission_street_city_scenery_object_71_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_71_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_71_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_71_model_meshes.inc"
+    { mission_street_city_scenery_object_71_model_meshes_fields_0(mission_street_city_scenery_object_71_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_160[12] = {
+ASSET_mission_street_city_scenery_points_160
+};
+
+NJS_MODEL mission_street_city_scenery_object_71_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_71_model.inc"
+    mission_street_city_scenery_object_71_model_fields_0(mission_street_city_scenery_points_160, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_71_model_meshes, mission_street_city_scenery_materials_71)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_71 = {
+#include "assets/stg17D/mission_street_city_scenery_object_71.inc"
+    mission_street_city_scenery_object_71_fields_0(&mission_street_city_scenery_object_71_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_72[1] = {
+ASSET_mission_street_city_scenery_materials_72
+};
+
+Sint16 mission_street_city_scenery_object_72_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_72_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_72_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_72_model_meshes.inc"
+    { mission_street_city_scenery_object_72_model_meshes_fields_0(mission_street_city_scenery_object_72_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_161[12] = {
+ASSET_mission_street_city_scenery_points_161
+};
+
+NJS_MODEL mission_street_city_scenery_object_72_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_72_model.inc"
+    mission_street_city_scenery_object_72_model_fields_0(mission_street_city_scenery_points_161, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_72_model_meshes, mission_street_city_scenery_materials_72)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_72 = {
+#include "assets/stg17D/mission_street_city_scenery_object_72.inc"
+    mission_street_city_scenery_object_72_fields_0(&mission_street_city_scenery_object_72_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_73[1] = {
+ASSET_mission_street_city_scenery_materials_73
+};
+
+Sint16 mission_street_city_scenery_object_73_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_73_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_73_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_73_model_meshes.inc"
+    { mission_street_city_scenery_object_73_model_meshes_fields_0(mission_street_city_scenery_object_73_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_162[12] = {
+ASSET_mission_street_city_scenery_points_162
+};
+
+NJS_MODEL mission_street_city_scenery_object_73_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_73_model.inc"
+    mission_street_city_scenery_object_73_model_fields_0(mission_street_city_scenery_points_162, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_73_model_meshes, mission_street_city_scenery_materials_73)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_73 = {
+#include "assets/stg17D/mission_street_city_scenery_object_73.inc"
+    mission_street_city_scenery_object_73_fields_0(&mission_street_city_scenery_object_73_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_74[1] = {
+ASSET_mission_street_city_scenery_materials_74
+};
+
+Sint16 mission_street_city_scenery_model_74_meshes_1_indices[58] = {
+ASSET_mission_street_city_scenery_model_74_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_74_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_74_meshes.inc"
+    { mission_street_city_scenery_model_74_meshes_fields_0(mission_street_city_scenery_model_74_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_163[54] = {
+ASSET_mission_street_city_scenery_points_163
+};
+
+NJS_MODEL mission_street_city_scenery_model_74 = {
+#include "assets/stg17D/mission_street_city_scenery_model_74.inc"
+    mission_street_city_scenery_model_74_fields_0(mission_street_city_scenery_points_163, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_74_meshes, mission_street_city_scenery_materials_74)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_74 = {
+#include "assets/stg17D/mission_street_city_scenery_object_74.inc"
+    mission_street_city_scenery_object_74_fields_0(&mission_street_city_scenery_model_74, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_75[1] = {
+ASSET_mission_street_city_scenery_materials_75
+};
+
+Sint16 mission_street_city_scenery_model_75_meshes_1_indices[36] = {
+ASSET_mission_street_city_scenery_model_75_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_75_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_75_meshes.inc"
+    { mission_street_city_scenery_model_75_meshes_fields_0(mission_street_city_scenery_model_75_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_164[24] = {
+ASSET_mission_street_city_scenery_points_164
+};
+
+NJS_MODEL mission_street_city_scenery_model_75 = {
+#include "assets/stg17D/mission_street_city_scenery_model_75.inc"
+    mission_street_city_scenery_model_75_fields_0(mission_street_city_scenery_points_164, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_75_meshes, mission_street_city_scenery_materials_75)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_75 = {
+#include "assets/stg17D/mission_street_city_scenery_object_75.inc"
+    mission_street_city_scenery_object_75_fields_0(&mission_street_city_scenery_model_75, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_76[1] = {
+ASSET_mission_street_city_scenery_materials_76
+};
+
+Sint16 mission_street_city_scenery_model_76_meshes_1_indices[136] = {
+ASSET_mission_street_city_scenery_model_76_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_76_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_76_meshes.inc"
+    { mission_street_city_scenery_model_76_meshes_fields_0(mission_street_city_scenery_model_76_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_165[60] = {
+ASSET_mission_street_city_scenery_points_165
+};
+
+NJS_MODEL mission_street_city_scenery_model_76 = {
+#include "assets/stg17D/mission_street_city_scenery_model_76.inc"
+    mission_street_city_scenery_model_76_fields_0(mission_street_city_scenery_points_165, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_76_meshes, mission_street_city_scenery_materials_76)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_76 = {
+#include "assets/stg17D/mission_street_city_scenery_object_76.inc"
+    mission_street_city_scenery_object_76_fields_0(&mission_street_city_scenery_model_76, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_77[1] = {
+ASSET_mission_street_city_scenery_materials_77
+};
+
+Sint16 mission_street_city_scenery_object_77_model_meshes_1_indices[34] = {
+ASSET_mission_street_city_scenery_object_77_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_77_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_77_model_meshes.inc"
+    { mission_street_city_scenery_object_77_model_meshes_fields_0(mission_street_city_scenery_object_77_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_166[26] = {
+ASSET_mission_street_city_scenery_points_166
+};
+
+NJS_MODEL mission_street_city_scenery_object_77_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_77_model.inc"
+    mission_street_city_scenery_object_77_model_fields_0(mission_street_city_scenery_points_166, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_77_model_meshes, mission_street_city_scenery_materials_77)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_77 = {
+#include "assets/stg17D/mission_street_city_scenery_object_77.inc"
+    mission_street_city_scenery_object_77_fields_0(&mission_street_city_scenery_object_77_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_78[1] = {
+ASSET_mission_street_city_scenery_materials_78
+};
+
+Sint16 mission_street_city_scenery_object_78_model_meshes_1_indices[36] = {
+ASSET_mission_street_city_scenery_object_78_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_78_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_78_model_meshes.inc"
+    { mission_street_city_scenery_object_78_model_meshes_fields_0(mission_street_city_scenery_object_78_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_167[19] = {
+ASSET_mission_street_city_scenery_points_167
+};
+
+NJS_MODEL mission_street_city_scenery_object_78_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_78_model.inc"
+    mission_street_city_scenery_object_78_model_fields_0(mission_street_city_scenery_points_167, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_78_model_meshes, mission_street_city_scenery_materials_78)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_78 = {
+#include "assets/stg17D/mission_street_city_scenery_object_78.inc"
+    mission_street_city_scenery_object_78_fields_0(&mission_street_city_scenery_object_78_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_79[1] = {
+ASSET_mission_street_city_scenery_materials_79
+};
+
+Sint16 mission_street_city_scenery_object_79_model_meshes_1_indices[36] = {
+ASSET_mission_street_city_scenery_object_79_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_79_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_79_model_meshes.inc"
+    { mission_street_city_scenery_object_79_model_meshes_fields_0(mission_street_city_scenery_object_79_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_168[19] = {
+ASSET_mission_street_city_scenery_points_168
+};
+
+NJS_MODEL mission_street_city_scenery_object_79_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_79_model.inc"
+    mission_street_city_scenery_object_79_model_fields_0(mission_street_city_scenery_points_168, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_79_model_meshes, mission_street_city_scenery_materials_79)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_79 = {
+#include "assets/stg17D/mission_street_city_scenery_object_79.inc"
+    mission_street_city_scenery_object_79_fields_0(&mission_street_city_scenery_object_79_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_80[1] = {
+ASSET_mission_street_city_scenery_materials_80
+};
+
+Sint16 mission_street_city_scenery_object_80_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_80_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_80_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_80_model_meshes.inc"
+    { mission_street_city_scenery_object_80_model_meshes_fields_0(mission_street_city_scenery_object_80_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_169[6] = {
+ASSET_mission_street_city_scenery_points_169
+};
+
+NJS_MODEL mission_street_city_scenery_object_80_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_80_model.inc"
+    mission_street_city_scenery_object_80_model_fields_0(mission_street_city_scenery_points_169, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_80_model_meshes, mission_street_city_scenery_materials_80)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_80 = {
+#include "assets/stg17D/mission_street_city_scenery_object_80.inc"
+    mission_street_city_scenery_object_80_fields_0(&mission_street_city_scenery_object_80_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_81[1] = {
+ASSET_mission_street_city_scenery_materials_81
+};
+
+Sint16 mission_street_city_scenery_object_81_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_81_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_81_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_81_model_meshes.inc"
+    { mission_street_city_scenery_object_81_model_meshes_fields_0(mission_street_city_scenery_object_81_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_170[12] = {
+ASSET_mission_street_city_scenery_points_170
+};
+
+NJS_MODEL mission_street_city_scenery_object_81_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_81_model.inc"
+    mission_street_city_scenery_object_81_model_fields_0(mission_street_city_scenery_points_170, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_81_model_meshes, mission_street_city_scenery_materials_81)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_81 = {
+#include "assets/stg17D/mission_street_city_scenery_object_81.inc"
+    mission_street_city_scenery_object_81_fields_0(&mission_street_city_scenery_object_81_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_82[1] = {
+ASSET_mission_street_city_scenery_materials_82
+};
+
+Sint16 mission_street_city_scenery_object_82_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_82_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_82_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_82_model_meshes.inc"
+    { mission_street_city_scenery_object_82_model_meshes_fields_0(mission_street_city_scenery_object_82_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_171[18] = {
+ASSET_mission_street_city_scenery_points_171
+};
+
+NJS_MODEL mission_street_city_scenery_object_82_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_82_model.inc"
+    mission_street_city_scenery_object_82_model_fields_0(mission_street_city_scenery_points_171, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_82_model_meshes, mission_street_city_scenery_materials_82)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_82 = {
+#include "assets/stg17D/mission_street_city_scenery_object_82.inc"
+    mission_street_city_scenery_object_82_fields_0(&mission_street_city_scenery_object_82_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_83[1] = {
+ASSET_mission_street_city_scenery_materials_83
+};
+
+Sint16 mission_street_city_scenery_object_83_model_meshes_1_indices[36] = {
+ASSET_mission_street_city_scenery_object_83_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_83_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_83_model_meshes.inc"
+    { mission_street_city_scenery_object_83_model_meshes_fields_0(mission_street_city_scenery_object_83_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_172[24] = {
+ASSET_mission_street_city_scenery_points_172
+};
+
+NJS_MODEL mission_street_city_scenery_object_83_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_83_model.inc"
+    mission_street_city_scenery_object_83_model_fields_0(mission_street_city_scenery_points_172, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_83_model_meshes, mission_street_city_scenery_materials_83)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_83 = {
+#include "assets/stg17D/mission_street_city_scenery_object_83.inc"
+    mission_street_city_scenery_object_83_fields_0(&mission_street_city_scenery_object_83_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_84[1] = {
+ASSET_mission_street_city_scenery_materials_84
+};
+
+Sint16 mission_street_city_scenery_object_84_model_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_object_84_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_84_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_84_model_meshes.inc"
+    { mission_street_city_scenery_object_84_model_meshes_fields_0(mission_street_city_scenery_object_84_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_173[21] = {
+ASSET_mission_street_city_scenery_points_173
+};
+
+NJS_MODEL mission_street_city_scenery_object_84_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_84_model.inc"
+    mission_street_city_scenery_object_84_model_fields_0(mission_street_city_scenery_points_173, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_84_model_meshes, mission_street_city_scenery_materials_84)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_84 = {
+#include "assets/stg17D/mission_street_city_scenery_object_84.inc"
+    mission_street_city_scenery_object_84_fields_0(&mission_street_city_scenery_object_84_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_85[1] = {
+ASSET_mission_street_city_scenery_materials_85
+};
+
+Sint16 mission_street_city_scenery_object_85_model_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_object_85_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_85_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_85_model_meshes.inc"
+    { mission_street_city_scenery_object_85_model_meshes_fields_0(mission_street_city_scenery_object_85_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_174[21] = {
+ASSET_mission_street_city_scenery_points_174
+};
+
+NJS_MODEL mission_street_city_scenery_object_85_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_85_model.inc"
+    mission_street_city_scenery_object_85_model_fields_0(mission_street_city_scenery_points_174, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_85_model_meshes, mission_street_city_scenery_materials_85)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_85 = {
+#include "assets/stg17D/mission_street_city_scenery_object_85.inc"
+    mission_street_city_scenery_object_85_fields_0(&mission_street_city_scenery_object_85_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_86[1] = {
+ASSET_mission_street_city_scenery_materials_86
+};
+
+Sint16 mission_street_city_scenery_object_86_model_meshes_1_indices[34] = {
+ASSET_mission_street_city_scenery_object_86_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_86_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_86_model_meshes.inc"
+    { mission_street_city_scenery_object_86_model_meshes_fields_0(mission_street_city_scenery_object_86_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_175[26] = {
+ASSET_mission_street_city_scenery_points_175
+};
+
+NJS_MODEL mission_street_city_scenery_object_86_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_86_model.inc"
+    mission_street_city_scenery_object_86_model_fields_0(mission_street_city_scenery_points_175, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_86_model_meshes, mission_street_city_scenery_materials_86)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_86 = {
+#include "assets/stg17D/mission_street_city_scenery_object_86.inc"
+    mission_street_city_scenery_object_86_fields_0(&mission_street_city_scenery_object_86_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_87[1] = {
+ASSET_mission_street_city_scenery_materials_87
+};
+
+Sint16 mission_street_city_scenery_object_87_model_meshes_1_indices[26] = {
+ASSET_mission_street_city_scenery_object_87_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_87_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_87_model_meshes.inc"
+    { mission_street_city_scenery_object_87_model_meshes_fields_0(mission_street_city_scenery_object_87_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_176[15] = {
+ASSET_mission_street_city_scenery_points_176
+};
+
+NJS_MODEL mission_street_city_scenery_object_87_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_87_model.inc"
+    mission_street_city_scenery_object_87_model_fields_0(mission_street_city_scenery_points_176, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_87_model_meshes, mission_street_city_scenery_materials_87)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_87 = {
+#include "assets/stg17D/mission_street_city_scenery_object_87.inc"
+    mission_street_city_scenery_object_87_fields_0(&mission_street_city_scenery_object_87_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_88[1] = {
+ASSET_mission_street_city_scenery_materials_88
+};
+
+Sint16 mission_street_city_scenery_object_88_model_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_object_88_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_88_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_88_model_meshes.inc"
+    { mission_street_city_scenery_object_88_model_meshes_fields_0(mission_street_city_scenery_object_88_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_177[24] = {
+ASSET_mission_street_city_scenery_points_177
+};
+
+NJS_MODEL mission_street_city_scenery_object_88_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_88_model.inc"
+    mission_street_city_scenery_object_88_model_fields_0(mission_street_city_scenery_points_177, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_88_model_meshes, mission_street_city_scenery_materials_88)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_88 = {
+#include "assets/stg17D/mission_street_city_scenery_object_88.inc"
+    mission_street_city_scenery_object_88_fields_0(&mission_street_city_scenery_object_88_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_89[1] = {
+ASSET_mission_street_city_scenery_materials_89
+};
+
+Sint16 mission_street_city_scenery_object_89_model_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_object_89_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_89_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_89_model_meshes.inc"
+    { mission_street_city_scenery_object_89_model_meshes_fields_0(mission_street_city_scenery_object_89_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_178[24] = {
+ASSET_mission_street_city_scenery_points_178
+};
+
+NJS_MODEL mission_street_city_scenery_object_89_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_89_model.inc"
+    mission_street_city_scenery_object_89_model_fields_0(mission_street_city_scenery_points_178, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_89_model_meshes, mission_street_city_scenery_materials_89)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_89 = {
+#include "assets/stg17D/mission_street_city_scenery_object_89.inc"
+    mission_street_city_scenery_object_89_fields_0(&mission_street_city_scenery_object_89_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_90[1] = {
+ASSET_mission_street_city_scenery_materials_90
+};
+
+Sint16 mission_street_city_scenery_object_90_model_meshes_1_indices[12] = {
+ASSET_mission_street_city_scenery_object_90_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_90_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_90_model_meshes.inc"
+    { mission_street_city_scenery_object_90_model_meshes_fields_0(mission_street_city_scenery_object_90_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_179[8] = {
+ASSET_mission_street_city_scenery_points_179
+};
+
+NJS_MODEL mission_street_city_scenery_object_90_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_90_model.inc"
+    mission_street_city_scenery_object_90_model_fields_0(mission_street_city_scenery_points_179, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_90_model_meshes, mission_street_city_scenery_materials_90)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_90 = {
+#include "assets/stg17D/mission_street_city_scenery_object_90.inc"
+    mission_street_city_scenery_object_90_fields_0(&mission_street_city_scenery_object_90_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_91[1] = {
+ASSET_mission_street_city_scenery_materials_91
+};
+
+Sint16 mission_street_city_scenery_object_91_model_meshes_1_indices[14] = {
+ASSET_mission_street_city_scenery_object_91_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_91_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_91_model_meshes.inc"
+    { mission_street_city_scenery_object_91_model_meshes_fields_0(mission_street_city_scenery_object_91_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_180[9] = {
+ASSET_mission_street_city_scenery_points_180
+};
+
+NJS_MODEL mission_street_city_scenery_object_91_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_91_model.inc"
+    mission_street_city_scenery_object_91_model_fields_0(mission_street_city_scenery_points_180, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_91_model_meshes, mission_street_city_scenery_materials_91)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_91 = {
+#include "assets/stg17D/mission_street_city_scenery_object_91.inc"
+    mission_street_city_scenery_object_91_fields_0(&mission_street_city_scenery_object_91_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_92[1] = {
+ASSET_mission_street_city_scenery_materials_92
+};
+
+Sint16 mission_street_city_scenery_object_92_model_meshes_1_indices[6] = {
+ASSET_mission_street_city_scenery_object_92_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_92_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_92_model_meshes.inc"
+    { mission_street_city_scenery_object_92_model_meshes_fields_0(mission_street_city_scenery_object_92_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_181[4] = {
+ASSET_mission_street_city_scenery_points_181
+};
+
+NJS_MODEL mission_street_city_scenery_object_92_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_92_model.inc"
+    mission_street_city_scenery_object_92_model_fields_0(mission_street_city_scenery_points_181, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_92_model_meshes, mission_street_city_scenery_materials_92)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_92 = {
+#include "assets/stg17D/mission_street_city_scenery_object_92.inc"
+    mission_street_city_scenery_object_92_fields_0(&mission_street_city_scenery_object_92_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_93[1] = {
+ASSET_mission_street_city_scenery_materials_93
+};
+
+Sint16 mission_street_city_scenery_object_93_model_meshes_1_indices[34] = {
+ASSET_mission_street_city_scenery_object_93_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_93_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_93_model_meshes.inc"
+    { mission_street_city_scenery_object_93_model_meshes_fields_0(mission_street_city_scenery_object_93_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_182[16] = {
+ASSET_mission_street_city_scenery_points_182
+};
+
+NJS_MODEL mission_street_city_scenery_object_93_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_93_model.inc"
+    mission_street_city_scenery_object_93_model_fields_0(mission_street_city_scenery_points_182, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_93_model_meshes, mission_street_city_scenery_materials_93)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_93 = {
+#include "assets/stg17D/mission_street_city_scenery_object_93.inc"
+    mission_street_city_scenery_object_93_fields_0(&mission_street_city_scenery_object_93_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_94[1] = {
+ASSET_mission_street_city_scenery_materials_94
+};
+
+Sint16 mission_street_city_scenery_model_94_meshes_1_indices[58] = {
+ASSET_mission_street_city_scenery_model_94_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_94_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_94_meshes.inc"
+    { mission_street_city_scenery_model_94_meshes_fields_0(mission_street_city_scenery_model_94_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_183[54] = {
+ASSET_mission_street_city_scenery_points_183
+};
+
+NJS_MODEL mission_street_city_scenery_model_94 = {
+#include "assets/stg17D/mission_street_city_scenery_model_94.inc"
+    mission_street_city_scenery_model_94_fields_0(mission_street_city_scenery_points_183, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_94_meshes, mission_street_city_scenery_materials_94)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_94 = {
+#include "assets/stg17D/mission_street_city_scenery_object_94.inc"
+    mission_street_city_scenery_object_94_fields_0(&mission_street_city_scenery_model_94, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_95[1] = {
+ASSET_mission_street_city_scenery_materials_95
+};
+
+Sint16 mission_street_city_scenery_object_95_model_meshes_1_indices[16] = {
+ASSET_mission_street_city_scenery_object_95_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_95_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_95_model_meshes.inc"
+    { mission_street_city_scenery_object_95_model_meshes_fields_0(mission_street_city_scenery_object_95_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_184[8] = {
+ASSET_mission_street_city_scenery_points_184
+};
+
+NJS_MODEL mission_street_city_scenery_object_95_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_95_model.inc"
+    mission_street_city_scenery_object_95_model_fields_0(mission_street_city_scenery_points_184, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_95_model_meshes, mission_street_city_scenery_materials_95)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_95 = {
+#include "assets/stg17D/mission_street_city_scenery_object_95.inc"
+    mission_street_city_scenery_object_95_fields_0(&mission_street_city_scenery_object_95_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_96[1] = {
+ASSET_mission_street_city_scenery_materials_96
+};
+
+Sint16 mission_street_city_scenery_model_96_meshes_1_indices[20] = {
+ASSET_mission_street_city_scenery_model_96_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_96_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_96_meshes.inc"
+    { mission_street_city_scenery_model_96_meshes_fields_0(mission_street_city_scenery_model_96_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_185[8] = {
+ASSET_mission_street_city_scenery_points_185
+};
+
+NJS_MODEL mission_street_city_scenery_model_96 = {
+#include "assets/stg17D/mission_street_city_scenery_model_96.inc"
+    mission_street_city_scenery_model_96_fields_0(mission_street_city_scenery_points_185, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_96_meshes, mission_street_city_scenery_materials_96)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_96 = {
+#include "assets/stg17D/mission_street_city_scenery_object_96.inc"
+    mission_street_city_scenery_object_96_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_97[1] = {
+ASSET_mission_street_city_scenery_materials_97
+};
+
+Sint16 mission_street_city_scenery_object_97_model_meshes_1_indices[34] = {
+ASSET_mission_street_city_scenery_object_97_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_97_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_97_model_meshes.inc"
+    { mission_street_city_scenery_object_97_model_meshes_fields_0(mission_street_city_scenery_object_97_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_186[26] = {
+ASSET_mission_street_city_scenery_points_186
+};
+
+NJS_MODEL mission_street_city_scenery_object_97_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_97_model.inc"
+    mission_street_city_scenery_object_97_model_fields_0(mission_street_city_scenery_points_186, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_97_model_meshes, mission_street_city_scenery_materials_97)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_97 = {
+#include "assets/stg17D/mission_street_city_scenery_object_97.inc"
+    mission_street_city_scenery_object_97_fields_0(&mission_street_city_scenery_object_97_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_98[1] = {
+ASSET_mission_street_city_scenery_materials_98
+};
+
+Sint16 mission_street_city_scenery_model_98_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_model_98_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_98_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_98_meshes.inc"
+    { mission_street_city_scenery_model_98_meshes_fields_0(mission_street_city_scenery_model_98_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_187[21] = {
+ASSET_mission_street_city_scenery_points_187
+};
+
+NJS_MODEL mission_street_city_scenery_model_98 = {
+#include "assets/stg17D/mission_street_city_scenery_model_98.inc"
+    mission_street_city_scenery_model_98_fields_0(mission_street_city_scenery_points_187, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_98_meshes, mission_street_city_scenery_materials_98)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_98 = {
+#include "assets/stg17D/mission_street_city_scenery_object_98.inc"
+    mission_street_city_scenery_object_98_fields_0(&mission_street_city_scenery_model_98, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_99[1] = {
+ASSET_mission_street_city_scenery_materials_99
+};
+
+Sint16 mission_street_city_scenery_model_99_meshes_1_indices[16] = {
+ASSET_mission_street_city_scenery_model_99_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_99_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_99_meshes.inc"
+    { mission_street_city_scenery_model_99_meshes_fields_0(mission_street_city_scenery_model_99_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_188[12] = {
+ASSET_mission_street_city_scenery_points_188
+};
+
+NJS_MODEL mission_street_city_scenery_model_99 = {
+#include "assets/stg17D/mission_street_city_scenery_model_99.inc"
+    mission_street_city_scenery_model_99_fields_0(mission_street_city_scenery_points_188, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_99_meshes, mission_street_city_scenery_materials_99)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_99 = {
+#include "assets/stg17D/mission_street_city_scenery_object_99.inc"
+    mission_street_city_scenery_object_99_fields_0(&mission_street_city_scenery_model_99, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_100[1] = {
+ASSET_mission_street_city_scenery_materials_100
+};
+
+Sint16 mission_street_city_scenery_model_100_meshes_1_indices[16] = {
+ASSET_mission_street_city_scenery_model_100_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_100_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_100_meshes.inc"
+    { mission_street_city_scenery_model_100_meshes_fields_0(mission_street_city_scenery_model_100_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_189[12] = {
+ASSET_mission_street_city_scenery_points_189
+};
+
+NJS_MODEL mission_street_city_scenery_model_100 = {
+#include "assets/stg17D/mission_street_city_scenery_model_100.inc"
+    mission_street_city_scenery_model_100_fields_0(mission_street_city_scenery_points_189, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_100_meshes, mission_street_city_scenery_materials_100)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_100 = {
+#include "assets/stg17D/mission_street_city_scenery_object_100.inc"
+    mission_street_city_scenery_object_100_fields_0(&mission_street_city_scenery_model_100, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_101[1] = {
+ASSET_mission_street_city_scenery_materials_101
+};
+
+Sint16 mission_street_city_scenery_object_101_model_meshes_1_indices[58] = {
+ASSET_mission_street_city_scenery_object_101_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_101_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_101_model_meshes.inc"
+    { mission_street_city_scenery_object_101_model_meshes_fields_0(mission_street_city_scenery_object_101_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_190[24] = {
+ASSET_mission_street_city_scenery_points_190
+};
+
+NJS_MODEL mission_street_city_scenery_object_101_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_101_model.inc"
+    mission_street_city_scenery_object_101_model_fields_0(mission_street_city_scenery_points_190, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_101_model_meshes, mission_street_city_scenery_materials_101)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_101 = {
+#include "assets/stg17D/mission_street_city_scenery_object_101.inc"
+    mission_street_city_scenery_object_101_fields_0(&mission_street_city_scenery_object_101_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_102[1] = {
+ASSET_mission_street_city_scenery_materials_102
+};
+
+Sint16 mission_street_city_scenery_object_102_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_102_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_102_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_102_model_meshes.inc"
+    { mission_street_city_scenery_object_102_model_meshes_fields_0(mission_street_city_scenery_object_102_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_191[8] = {
+ASSET_mission_street_city_scenery_points_191
+};
+
+NJS_MODEL mission_street_city_scenery_object_102_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_102_model.inc"
+    mission_street_city_scenery_object_102_model_fields_0(mission_street_city_scenery_points_191, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_102_model_meshes, mission_street_city_scenery_materials_102)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_102 = {
+#include "assets/stg17D/mission_street_city_scenery_object_102.inc"
+    mission_street_city_scenery_object_102_fields_0(&mission_street_city_scenery_object_102_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_103[1] = {
+ASSET_mission_street_city_scenery_materials_103
+};
+
+Sint16 mission_street_city_scenery_object_103_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_103_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_103_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_103_model_meshes.inc"
+    { mission_street_city_scenery_object_103_model_meshes_fields_0(mission_street_city_scenery_object_103_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_192[8] = {
+ASSET_mission_street_city_scenery_points_192
+};
+
+NJS_MODEL mission_street_city_scenery_object_103_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_103_model.inc"
+    mission_street_city_scenery_object_103_model_fields_0(mission_street_city_scenery_points_192, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_103_model_meshes, mission_street_city_scenery_materials_103)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_103 = {
+#include "assets/stg17D/mission_street_city_scenery_object_103.inc"
+    mission_street_city_scenery_object_103_fields_0(&mission_street_city_scenery_object_103_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_104[1] = {
+ASSET_mission_street_city_scenery_materials_104
+};
+
+Sint16 mission_street_city_scenery_object_104_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_104_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_104_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_104_model_meshes.inc"
+    { mission_street_city_scenery_object_104_model_meshes_fields_0(mission_street_city_scenery_object_104_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_193[8] = {
+ASSET_mission_street_city_scenery_points_193
+};
+
+NJS_MODEL mission_street_city_scenery_object_104_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_104_model.inc"
+    mission_street_city_scenery_object_104_model_fields_0(mission_street_city_scenery_points_193, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_104_model_meshes, mission_street_city_scenery_materials_104)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_104 = {
+#include "assets/stg17D/mission_street_city_scenery_object_104.inc"
+    mission_street_city_scenery_object_104_fields_0(&mission_street_city_scenery_object_104_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_105[1] = {
+ASSET_mission_street_city_scenery_materials_105
+};
+
+Sint16 mission_street_city_scenery_object_105_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_105_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_105_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_105_model_meshes.inc"
+    { mission_street_city_scenery_object_105_model_meshes_fields_0(mission_street_city_scenery_object_105_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_194[8] = {
+ASSET_mission_street_city_scenery_points_194
+};
+
+NJS_MODEL mission_street_city_scenery_object_105_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_105_model.inc"
+    mission_street_city_scenery_object_105_model_fields_0(mission_street_city_scenery_points_194, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_105_model_meshes, mission_street_city_scenery_materials_105)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_105 = {
+#include "assets/stg17D/mission_street_city_scenery_object_105.inc"
+    mission_street_city_scenery_object_105_fields_0(&mission_street_city_scenery_object_105_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_106[1] = {
+ASSET_mission_street_city_scenery_materials_106
+};
+
+Sint16 mission_street_city_scenery_object_106_model_meshes_1_indices[10] = {
+ASSET_mission_street_city_scenery_object_106_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_106_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_106_model_meshes.inc"
+    { mission_street_city_scenery_object_106_model_meshes_fields_0(mission_street_city_scenery_object_106_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_195[8] = {
+ASSET_mission_street_city_scenery_points_195
+};
+
+NJS_MODEL mission_street_city_scenery_object_106_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_106_model.inc"
+    mission_street_city_scenery_object_106_model_fields_0(mission_street_city_scenery_points_195, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_106_model_meshes, mission_street_city_scenery_materials_106)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_106 = {
+#include "assets/stg17D/mission_street_city_scenery_object_106.inc"
+    mission_street_city_scenery_object_106_fields_0(&mission_street_city_scenery_object_106_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_107[1] = {
+ASSET_mission_street_city_scenery_materials_107
+};
+
+Sint16 mission_street_city_scenery_model_107_meshes_1_indices[62] = {
+ASSET_mission_street_city_scenery_model_107_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_107_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_107_meshes.inc"
+    { mission_street_city_scenery_model_107_meshes_fields_0(mission_street_city_scenery_model_107_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_196[30] = {
+ASSET_mission_street_city_scenery_points_196
+};
+
+NJS_MODEL mission_street_city_scenery_model_107 = {
+#include "assets/stg17D/mission_street_city_scenery_model_107.inc"
+    mission_street_city_scenery_model_107_fields_0(mission_street_city_scenery_points_196, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_107_meshes, mission_street_city_scenery_materials_107)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_107 = {
+#include "assets/stg17D/mission_street_city_scenery_object_107.inc"
+    mission_street_city_scenery_object_107_fields_0(&mission_street_city_scenery_model_107, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_108[1] = {
+ASSET_mission_street_city_scenery_materials_108
+};
+
+Sint16 mission_street_city_scenery_model_108_meshes_1_indices[52] = {
+ASSET_mission_street_city_scenery_model_108_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_108_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_108_meshes.inc"
+    { mission_street_city_scenery_model_108_meshes_fields_0(mission_street_city_scenery_model_108_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_197[30] = {
+ASSET_mission_street_city_scenery_points_197
+};
+
+NJS_MODEL mission_street_city_scenery_model_108 = {
+#include "assets/stg17D/mission_street_city_scenery_model_108.inc"
+    mission_street_city_scenery_model_108_fields_0(mission_street_city_scenery_points_197, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_108_meshes, mission_street_city_scenery_materials_108)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_108 = {
+#include "assets/stg17D/mission_street_city_scenery_object_108.inc"
+    mission_street_city_scenery_object_108_fields_0(&mission_street_city_scenery_model_108, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_109[1] = {
+ASSET_mission_street_city_scenery_materials_109
+};
+
+Sint16 mission_street_city_scenery_object_109_model_meshes_1_indices[50] = {
+ASSET_mission_street_city_scenery_object_109_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_109_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_109_model_meshes.inc"
+    { mission_street_city_scenery_object_109_model_meshes_fields_0(mission_street_city_scenery_object_109_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_198[24] = {
+ASSET_mission_street_city_scenery_points_198
+};
+
+NJS_MODEL mission_street_city_scenery_object_109_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_109_model.inc"
+    mission_street_city_scenery_object_109_model_fields_0(mission_street_city_scenery_points_198, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_109_model_meshes, mission_street_city_scenery_materials_109)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_109 = {
+#include "assets/stg17D/mission_street_city_scenery_object_109.inc"
+    mission_street_city_scenery_object_109_fields_0(&mission_street_city_scenery_object_109_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_110[1] = {
+ASSET_mission_street_city_scenery_materials_110
+};
+
+Sint16 mission_street_city_scenery_model_110_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_model_110_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_model_110_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_model_110_meshes.inc"
+    { mission_street_city_scenery_model_110_meshes_fields_0(mission_street_city_scenery_model_110_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_199[20] = {
+ASSET_mission_street_city_scenery_points_199
+};
+
+NJS_MODEL mission_street_city_scenery_model_110 = {
+#include "assets/stg17D/mission_street_city_scenery_model_110.inc"
+    mission_street_city_scenery_model_110_fields_0(mission_street_city_scenery_points_199, NULL, (NJS_MESHSET*)&mission_street_city_scenery_model_110_meshes, mission_street_city_scenery_materials_110)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_110 = {
+#include "assets/stg17D/mission_street_city_scenery_object_110.inc"
+    mission_street_city_scenery_object_110_fields_0(&mission_street_city_scenery_model_110, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_111[1] = {
+ASSET_mission_street_city_scenery_materials_111
+};
+
+Sint16 mission_street_city_scenery_object_111_model_meshes_1_indices[28] = {
+ASSET_mission_street_city_scenery_object_111_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_111_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_111_model_meshes.inc"
+    { mission_street_city_scenery_object_111_model_meshes_fields_0(mission_street_city_scenery_object_111_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_200[15] = {
+ASSET_mission_street_city_scenery_points_200
+};
+
+NJS_MODEL mission_street_city_scenery_object_111_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_111_model.inc"
+    mission_street_city_scenery_object_111_model_fields_0(mission_street_city_scenery_points_200, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_111_model_meshes, mission_street_city_scenery_materials_111)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_111 = {
+#include "assets/stg17D/mission_street_city_scenery_object_111.inc"
+    mission_street_city_scenery_object_111_fields_0(&mission_street_city_scenery_object_111_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_112[1] = {
+ASSET_mission_street_city_scenery_materials_112
+};
+
+Sint16 mission_street_city_scenery_object_112_model_meshes_1_indices[22] = {
+ASSET_mission_street_city_scenery_object_112_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_112_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_112_model_meshes.inc"
+    { mission_street_city_scenery_object_112_model_meshes_fields_0(mission_street_city_scenery_object_112_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_201[12] = {
+ASSET_mission_street_city_scenery_points_201
+};
+
+NJS_MODEL mission_street_city_scenery_object_112_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_112_model.inc"
+    mission_street_city_scenery_object_112_model_fields_0(mission_street_city_scenery_points_201, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_112_model_meshes, mission_street_city_scenery_materials_112)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_112 = {
+#include "assets/stg17D/mission_street_city_scenery_object_112.inc"
+    mission_street_city_scenery_object_112_fields_0(&mission_street_city_scenery_object_112_model, NULL, NULL)
+};
+
+NJS_MATERIAL mission_street_city_scenery_materials_113[1] = {
+ASSET_mission_street_city_scenery_materials_113
+};
+
+Sint16 mission_street_city_scenery_object_113_model_meshes_1_indices[52] = {
+ASSET_mission_street_city_scenery_object_113_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 mission_street_city_scenery_object_113_model_meshes[1] = {
+#include "assets/stg17D/mission_street_city_scenery_object_113_model_meshes.inc"
+    { mission_street_city_scenery_object_113_model_meshes_fields_0(mission_street_city_scenery_object_113_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 mission_street_city_scenery_points_202[24] = {
+ASSET_mission_street_city_scenery_points_202
+};
+
+NJS_MODEL mission_street_city_scenery_object_113_model = {
+#include "assets/stg17D/mission_street_city_scenery_object_113_model.inc"
+    mission_street_city_scenery_object_113_model_fields_0(mission_street_city_scenery_points_202, NULL, (NJS_MESHSET*)&mission_street_city_scenery_object_113_model_meshes, mission_street_city_scenery_materials_113)
+};
+
+NJS_OBJECT mission_street_city_scenery_object_113 = {
+#include "assets/stg17D/mission_street_city_scenery_object_113.inc"
+    mission_street_city_scenery_object_113_fields_0(&mission_street_city_scenery_object_113_model, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_90 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_90.inc"
+    mission_street_city_scenery_geometry_object_90_fields_0(&mission_street_city_scenery_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_91 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_91.inc"
+    mission_street_city_scenery_geometry_object_91_fields_0(&mission_street_city_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_92 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_92.inc"
+    mission_street_city_scenery_geometry_object_92_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_93 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_93.inc"
+    mission_street_city_scenery_geometry_object_93_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_94 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_94.inc"
+    mission_street_city_scenery_geometry_object_94_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_95 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_95.inc"
+    mission_street_city_scenery_geometry_object_95_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_96 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_96.inc"
+    mission_street_city_scenery_geometry_object_96_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_97 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_97.inc"
+    mission_street_city_scenery_geometry_object_97_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_98 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_98.inc"
+    mission_street_city_scenery_geometry_object_98_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_99 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_99.inc"
+    mission_street_city_scenery_geometry_object_99_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_100 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_100.inc"
+    mission_street_city_scenery_geometry_object_100_fields_0(&mission_street_city_scenery_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_101 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_101.inc"
+    mission_street_city_scenery_geometry_object_101_fields_0(&mission_street_city_scenery_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_102 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_102.inc"
+    mission_street_city_scenery_geometry_object_102_fields_0(&mission_street_city_scenery_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_103 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_103.inc"
+    mission_street_city_scenery_geometry_object_103_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_104 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_104.inc"
+    mission_street_city_scenery_geometry_object_104_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_105 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_105.inc"
+    mission_street_city_scenery_geometry_object_105_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_106 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_106.inc"
+    mission_street_city_scenery_geometry_object_106_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_107 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_107.inc"
+    mission_street_city_scenery_geometry_object_107_fields_0(&mission_street_city_scenery_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_108 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_108.inc"
+    mission_street_city_scenery_geometry_object_108_fields_0(&mission_street_city_scenery_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_109 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_109.inc"
+    mission_street_city_scenery_geometry_object_109_fields_0(&mission_street_city_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_110 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_110.inc"
+    mission_street_city_scenery_geometry_object_110_fields_0(&mission_street_city_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_111 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_111.inc"
+    mission_street_city_scenery_geometry_object_111_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_112 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_112.inc"
+    mission_street_city_scenery_geometry_object_112_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_113 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_113.inc"
+    mission_street_city_scenery_geometry_object_113_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_114 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_114.inc"
+    mission_street_city_scenery_geometry_object_114_fields_0(&mission_street_city_scenery_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_115 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_115.inc"
+    mission_street_city_scenery_geometry_object_115_fields_0(&mission_street_city_scenery_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_116 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_116.inc"
+    mission_street_city_scenery_geometry_object_116_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_117 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_117.inc"
+    mission_street_city_scenery_geometry_object_117_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_118 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_118.inc"
+    mission_street_city_scenery_geometry_object_118_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_119 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_119.inc"
+    mission_street_city_scenery_geometry_object_119_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_120 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_120.inc"
+    mission_street_city_scenery_geometry_object_120_fields_0(&mission_street_city_scenery_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_121 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_121.inc"
+    mission_street_city_scenery_geometry_object_121_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_122 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_122.inc"
+    mission_street_city_scenery_geometry_object_122_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_123 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_123.inc"
+    mission_street_city_scenery_geometry_object_123_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_124 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_124.inc"
+    mission_street_city_scenery_geometry_object_124_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_125 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_125.inc"
+    mission_street_city_scenery_geometry_object_125_fields_0(&mission_street_city_scenery_geometry_model_5, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_126 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_126.inc"
+    mission_street_city_scenery_geometry_object_126_fields_0(&mission_street_city_scenery_geometry_model_5, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_127 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_127.inc"
+    mission_street_city_scenery_geometry_object_127_fields_0(&mission_street_city_scenery_geometry_model_19, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_128 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_128.inc"
+    mission_street_city_scenery_geometry_object_128_fields_0(&mission_street_city_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_129 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_129.inc"
+    mission_street_city_scenery_geometry_object_129_fields_0(&mission_street_city_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_130 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_130.inc"
+    mission_street_city_scenery_geometry_object_130_fields_0(&mission_street_city_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_131 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_131.inc"
+    mission_street_city_scenery_geometry_object_131_fields_0(&mission_street_city_scenery_geometry_model_23, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_132 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_132.inc"
+    mission_street_city_scenery_geometry_object_132_fields_0(&mission_street_city_scenery_geometry_model_28, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_133 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_133.inc"
+    mission_street_city_scenery_geometry_object_133_fields_0(&mission_street_city_scenery_geometry_model_28, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_134 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_134.inc"
+    mission_street_city_scenery_geometry_object_134_fields_0(&mission_street_city_scenery_geometry_model_28, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_135 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_135.inc"
+    mission_street_city_scenery_geometry_object_135_fields_0(&mission_street_city_scenery_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_136 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_136.inc"
+    mission_street_city_scenery_geometry_object_136_fields_0(&mission_street_city_scenery_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_137 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_137.inc"
+    mission_street_city_scenery_geometry_object_137_fields_0(&mission_street_city_scenery_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_138 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_138.inc"
+    mission_street_city_scenery_geometry_object_138_fields_0(&mission_street_city_scenery_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_139 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_139.inc"
+    mission_street_city_scenery_geometry_object_139_fields_0(&mission_street_city_scenery_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_140 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_140.inc"
+    mission_street_city_scenery_geometry_object_140_fields_0(&mission_street_city_scenery_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_141 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_141.inc"
+    mission_street_city_scenery_geometry_object_141_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_142 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_142.inc"
+    mission_street_city_scenery_geometry_object_142_fields_0(&mission_street_city_scenery_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_143 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_143.inc"
+    mission_street_city_scenery_geometry_object_143_fields_0(&mission_street_city_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_144 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_144.inc"
+    mission_street_city_scenery_geometry_object_144_fields_0(&mission_street_city_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_145 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_145.inc"
+    mission_street_city_scenery_geometry_object_145_fields_0(&mission_street_city_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_146 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_146.inc"
+    mission_street_city_scenery_geometry_object_146_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_147 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_147.inc"
+    mission_street_city_scenery_geometry_object_147_fields_0(&mission_street_city_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_148 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_148.inc"
+    mission_street_city_scenery_geometry_object_148_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_149 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_149.inc"
+    mission_street_city_scenery_geometry_object_149_fields_0(&mission_street_city_scenery_geometry_model_22, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_150 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_150.inc"
+    mission_street_city_scenery_geometry_object_150_fields_0(&mission_street_city_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_151 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_151.inc"
+    mission_street_city_scenery_geometry_object_151_fields_0(&mission_street_city_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_152 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_152.inc"
+    mission_street_city_scenery_geometry_object_152_fields_0(&mission_street_city_scenery_geometry_model_23, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_153 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_153.inc"
+    mission_street_city_scenery_geometry_object_153_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_154 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_154.inc"
+    mission_street_city_scenery_geometry_object_154_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_155 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_155.inc"
+    mission_street_city_scenery_geometry_object_155_fields_0(&mission_street_city_scenery_geometry_model_38, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_156 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_156.inc"
+    mission_street_city_scenery_geometry_object_156_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_157 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_157.inc"
+    mission_street_city_scenery_geometry_object_157_fields_0(&mission_street_city_scenery_geometry_model_32, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_158 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_158.inc"
+    mission_street_city_scenery_geometry_object_158_fields_0(&mission_street_city_scenery_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_159 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_159.inc"
+    mission_street_city_scenery_geometry_object_159_fields_0(&mission_street_city_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_160 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_160.inc"
+    mission_street_city_scenery_geometry_object_160_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_161 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_161.inc"
+    mission_street_city_scenery_geometry_object_161_fields_0(&mission_street_city_scenery_geometry_model_81, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_162 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_162.inc"
+    mission_street_city_scenery_geometry_object_162_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_163 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_163.inc"
+    mission_street_city_scenery_geometry_object_163_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_164 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_164.inc"
+    mission_street_city_scenery_geometry_object_164_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_165 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_165.inc"
+    mission_street_city_scenery_geometry_object_165_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_166 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_166.inc"
+    mission_street_city_scenery_geometry_object_166_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_167 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_167.inc"
+    mission_street_city_scenery_geometry_object_167_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_168 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_168.inc"
+    mission_street_city_scenery_geometry_object_168_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_169 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_169.inc"
+    mission_street_city_scenery_geometry_object_169_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_170 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_170.inc"
+    mission_street_city_scenery_geometry_object_170_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_171 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_171.inc"
+    mission_street_city_scenery_geometry_object_171_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_172 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_172.inc"
+    mission_street_city_scenery_geometry_object_172_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_173 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_173.inc"
+    mission_street_city_scenery_geometry_object_173_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_174 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_174.inc"
+    mission_street_city_scenery_geometry_object_174_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_175 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_175.inc"
+    mission_street_city_scenery_geometry_object_175_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_176 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_176.inc"
+    mission_street_city_scenery_geometry_object_176_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_177 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_177.inc"
+    mission_street_city_scenery_geometry_object_177_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_178 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_178.inc"
+    mission_street_city_scenery_geometry_object_178_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_179 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_179.inc"
+    mission_street_city_scenery_geometry_object_179_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_180 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_180.inc"
+    mission_street_city_scenery_geometry_object_180_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_181 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_181.inc"
+    mission_street_city_scenery_geometry_object_181_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_182 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_182.inc"
+    mission_street_city_scenery_geometry_object_182_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_183 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_183.inc"
+    mission_street_city_scenery_geometry_object_183_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_184 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_184.inc"
+    mission_street_city_scenery_geometry_object_184_fields_0(&mission_street_city_scenery_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_185 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_185.inc"
+    mission_street_city_scenery_geometry_object_185_fields_0(&mission_street_city_scenery_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_186 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_186.inc"
+    mission_street_city_scenery_geometry_object_186_fields_0(&mission_street_city_scenery_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_187 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_187.inc"
+    mission_street_city_scenery_geometry_object_187_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_188 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_188.inc"
+    mission_street_city_scenery_geometry_object_188_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_189 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_189.inc"
+    mission_street_city_scenery_geometry_object_189_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_190 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_190.inc"
+    mission_street_city_scenery_geometry_object_190_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_191 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_191.inc"
+    mission_street_city_scenery_geometry_object_191_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_192 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_192.inc"
+    mission_street_city_scenery_geometry_object_192_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_193 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_193.inc"
+    mission_street_city_scenery_geometry_object_193_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_194 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_194.inc"
+    mission_street_city_scenery_geometry_object_194_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_195 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_195.inc"
+    mission_street_city_scenery_geometry_object_195_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_196 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_196.inc"
+    mission_street_city_scenery_geometry_object_196_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_197 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_197.inc"
+    mission_street_city_scenery_geometry_object_197_fields_0(&mission_street_city_scenery_geometry_model_42, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_198 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_198.inc"
+    mission_street_city_scenery_geometry_object_198_fields_0(&mission_street_city_scenery_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_199 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_199.inc"
+    mission_street_city_scenery_geometry_object_199_fields_0(&mission_street_city_scenery_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_200 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_200.inc"
+    mission_street_city_scenery_geometry_object_200_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_201 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_201.inc"
+    mission_street_city_scenery_geometry_object_201_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_202 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_202.inc"
+    mission_street_city_scenery_geometry_object_202_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_203 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_203.inc"
+    mission_street_city_scenery_geometry_object_203_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_204 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_204.inc"
+    mission_street_city_scenery_geometry_object_204_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_205 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_205.inc"
+    mission_street_city_scenery_geometry_object_205_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_206 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_206.inc"
+    mission_street_city_scenery_geometry_object_206_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_207 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_207.inc"
+    mission_street_city_scenery_geometry_object_207_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_208 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_208.inc"
+    mission_street_city_scenery_geometry_object_208_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_209 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_209.inc"
+    mission_street_city_scenery_geometry_object_209_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_210 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_210.inc"
+    mission_street_city_scenery_geometry_object_210_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_211 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_211.inc"
+    mission_street_city_scenery_geometry_object_211_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_212 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_212.inc"
+    mission_street_city_scenery_geometry_object_212_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_213 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_213.inc"
+    mission_street_city_scenery_geometry_object_213_fields_0(&mission_street_city_scenery_geometry_model_45, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_214 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_214.inc"
+    mission_street_city_scenery_geometry_object_214_fields_0(&mission_street_city_scenery_geometry_model_46, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_215 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_215.inc"
+    mission_street_city_scenery_geometry_object_215_fields_0(&mission_street_city_scenery_geometry_model_47, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_216 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_216.inc"
+    mission_street_city_scenery_geometry_object_216_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_217 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_217.inc"
+    mission_street_city_scenery_geometry_object_217_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_218 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_218.inc"
+    mission_street_city_scenery_geometry_object_218_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_219 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_219.inc"
+    mission_street_city_scenery_geometry_object_219_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_220 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_220.inc"
+    mission_street_city_scenery_geometry_object_220_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_221 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_221.inc"
+    mission_street_city_scenery_geometry_object_221_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_222 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_222.inc"
+    mission_street_city_scenery_geometry_object_222_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_223 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_223.inc"
+    mission_street_city_scenery_geometry_object_223_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_224 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_224.inc"
+    mission_street_city_scenery_geometry_object_224_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_225 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_225.inc"
+    mission_street_city_scenery_geometry_object_225_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_226 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_226.inc"
+    mission_street_city_scenery_geometry_object_226_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_227 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_227.inc"
+    mission_street_city_scenery_geometry_object_227_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_228 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_228.inc"
+    mission_street_city_scenery_geometry_object_228_fields_0(&mission_street_city_scenery_geometry_model_79, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_229 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_229.inc"
+    mission_street_city_scenery_geometry_object_229_fields_0(&mission_street_city_scenery_geometry_model_79, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_230 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_230.inc"
+    mission_street_city_scenery_geometry_object_230_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_231 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_231.inc"
+    mission_street_city_scenery_geometry_object_231_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_232 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_232.inc"
+    mission_street_city_scenery_geometry_object_232_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_233 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_233.inc"
+    mission_street_city_scenery_geometry_object_233_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_234 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_234.inc"
+    mission_street_city_scenery_geometry_object_234_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_235 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_235.inc"
+    mission_street_city_scenery_geometry_object_235_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_236 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_236.inc"
+    mission_street_city_scenery_geometry_object_236_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_237 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_237.inc"
+    mission_street_city_scenery_geometry_object_237_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_238 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_238.inc"
+    mission_street_city_scenery_geometry_object_238_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_239 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_239.inc"
+    mission_street_city_scenery_geometry_object_239_fields_0(&mission_street_city_scenery_geometry_model_73, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_240 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_240.inc"
+    mission_street_city_scenery_geometry_object_240_fields_0(&mission_street_city_scenery_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_241 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_241.inc"
+    mission_street_city_scenery_geometry_object_241_fields_0(&mission_street_city_scenery_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_242 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_242.inc"
+    mission_street_city_scenery_geometry_object_242_fields_0(&mission_street_city_scenery_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_243 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_243.inc"
+    mission_street_city_scenery_geometry_object_243_fields_0(&mission_street_city_scenery_geometry_model_81, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_244 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_244.inc"
+    mission_street_city_scenery_geometry_object_244_fields_0(&mission_street_city_scenery_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_245 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_245.inc"
+    mission_street_city_scenery_geometry_object_245_fields_0(&mission_street_city_scenery_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_246 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_246.inc"
+    mission_street_city_scenery_geometry_object_246_fields_0(&mission_street_city_scenery_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_247 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_247.inc"
+    mission_street_city_scenery_geometry_object_247_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_248 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_248.inc"
+    mission_street_city_scenery_geometry_object_248_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_249 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_249.inc"
+    mission_street_city_scenery_geometry_object_249_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_250 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_250.inc"
+    mission_street_city_scenery_geometry_object_250_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_251 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_251.inc"
+    mission_street_city_scenery_geometry_object_251_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_252 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_252.inc"
+    mission_street_city_scenery_geometry_object_252_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_253 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_253.inc"
+    mission_street_city_scenery_geometry_object_253_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_254 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_254.inc"
+    mission_street_city_scenery_geometry_object_254_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_255 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_255.inc"
+    mission_street_city_scenery_geometry_object_255_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_256 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_256.inc"
+    mission_street_city_scenery_geometry_object_256_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_257 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_257.inc"
+    mission_street_city_scenery_geometry_object_257_fields_0(&mission_street_city_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_258 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_258.inc"
+    mission_street_city_scenery_geometry_object_258_fields_0(&mission_street_city_scenery_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_259 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_259.inc"
+    mission_street_city_scenery_geometry_object_259_fields_0(&mission_street_city_scenery_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_260 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_260.inc"
+    mission_street_city_scenery_geometry_object_260_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_261 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_261.inc"
+    mission_street_city_scenery_geometry_object_261_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_262 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_262.inc"
+    mission_street_city_scenery_geometry_object_262_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_263 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_263.inc"
+    mission_street_city_scenery_geometry_object_263_fields_0(&mission_street_city_scenery_geometry_model_62, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_264 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_264.inc"
+    mission_street_city_scenery_geometry_object_264_fields_0(&mission_street_city_scenery_geometry_model_62, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_265 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_265.inc"
+    mission_street_city_scenery_geometry_object_265_fields_0(&mission_street_city_scenery_geometry_model_65, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_266 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_266.inc"
+    mission_street_city_scenery_geometry_object_266_fields_0(&mission_street_city_scenery_geometry_model_65, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_267 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_267.inc"
+    mission_street_city_scenery_geometry_object_267_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_268 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_268.inc"
+    mission_street_city_scenery_geometry_object_268_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_269 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_269.inc"
+    mission_street_city_scenery_geometry_object_269_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_270 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_270.inc"
+    mission_street_city_scenery_geometry_object_270_fields_0(&mission_street_city_scenery_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_271 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_271.inc"
+    mission_street_city_scenery_geometry_object_271_fields_0(&mission_street_city_scenery_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_272 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_272.inc"
+    mission_street_city_scenery_geometry_object_272_fields_0(&mission_street_city_scenery_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_273 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_273.inc"
+    mission_street_city_scenery_geometry_object_273_fields_0(&mission_street_city_scenery_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_274 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_274.inc"
+    mission_street_city_scenery_geometry_object_274_fields_0(&mission_street_city_scenery_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_275 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_275.inc"
+    mission_street_city_scenery_geometry_object_275_fields_0(&mission_street_city_scenery_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_276 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_276.inc"
+    mission_street_city_scenery_geometry_object_276_fields_0(&mission_street_city_scenery_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_277 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_277.inc"
+    mission_street_city_scenery_geometry_object_277_fields_0(&mission_street_city_scenery_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_278 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_278.inc"
+    mission_street_city_scenery_geometry_object_278_fields_0(&mission_street_city_scenery_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_279 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_279.inc"
+    mission_street_city_scenery_geometry_object_279_fields_0(&mission_street_city_scenery_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_280 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_280.inc"
+    mission_street_city_scenery_geometry_object_280_fields_0(&mission_street_city_scenery_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_281 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_281.inc"
+    mission_street_city_scenery_geometry_object_281_fields_0(&mission_street_city_scenery_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_282 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_282.inc"
+    mission_street_city_scenery_geometry_object_282_fields_0(&mission_street_city_scenery_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_283 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_283.inc"
+    mission_street_city_scenery_geometry_object_283_fields_0(&mission_street_city_scenery_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_284 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_284.inc"
+    mission_street_city_scenery_geometry_object_284_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_285 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_285.inc"
+    mission_street_city_scenery_geometry_object_285_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_286 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_286.inc"
+    mission_street_city_scenery_geometry_object_286_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_287 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_287.inc"
+    mission_street_city_scenery_geometry_object_287_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_288 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_288.inc"
+    mission_street_city_scenery_geometry_object_288_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_289 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_289.inc"
+    mission_street_city_scenery_geometry_object_289_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_290 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_290.inc"
+    mission_street_city_scenery_geometry_object_290_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_291 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_291.inc"
+    mission_street_city_scenery_geometry_object_291_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_292 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_292.inc"
+    mission_street_city_scenery_geometry_object_292_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_293 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_293.inc"
+    mission_street_city_scenery_geometry_object_293_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_294 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_294.inc"
+    mission_street_city_scenery_geometry_object_294_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_295 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_295.inc"
+    mission_street_city_scenery_geometry_object_295_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_296 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_296.inc"
+    mission_street_city_scenery_geometry_object_296_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_297 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_297.inc"
+    mission_street_city_scenery_geometry_object_297_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_298 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_298.inc"
+    mission_street_city_scenery_geometry_object_298_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_299 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_299.inc"
+    mission_street_city_scenery_geometry_object_299_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_300 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_300.inc"
+    mission_street_city_scenery_geometry_object_300_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_301 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_301.inc"
+    mission_street_city_scenery_geometry_object_301_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_302 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_302.inc"
+    mission_street_city_scenery_geometry_object_302_fields_0(&mission_street_city_scenery_geometry_model_74, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_303 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_303.inc"
+    mission_street_city_scenery_geometry_object_303_fields_0(&mission_street_city_scenery_geometry_model_74, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_304 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_304.inc"
+    mission_street_city_scenery_geometry_object_304_fields_0(&mission_street_city_scenery_geometry_model_75, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_305 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_305.inc"
+    mission_street_city_scenery_geometry_object_305_fields_0(&mission_street_city_scenery_geometry_model_75, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_306 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_306.inc"
+    mission_street_city_scenery_geometry_object_306_fields_0(&mission_street_city_scenery_geometry_model_75, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_307 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_307.inc"
+    mission_street_city_scenery_geometry_object_307_fields_0(&mission_street_city_scenery_geometry_model_75, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_308 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_308.inc"
+    mission_street_city_scenery_geometry_object_308_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_309 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_309.inc"
+    mission_street_city_scenery_geometry_object_309_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_310 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_310.inc"
+    mission_street_city_scenery_geometry_object_310_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_311 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_311.inc"
+    mission_street_city_scenery_geometry_object_311_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_312 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_312.inc"
+    mission_street_city_scenery_geometry_object_312_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_313 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_313.inc"
+    mission_street_city_scenery_geometry_object_313_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_314 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_314.inc"
+    mission_street_city_scenery_geometry_object_314_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_315 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_315.inc"
+    mission_street_city_scenery_geometry_object_315_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_316 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_316.inc"
+    mission_street_city_scenery_geometry_object_316_fields_0(&mission_street_city_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_317 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_317.inc"
+    mission_street_city_scenery_geometry_object_317_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_318 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_318.inc"
+    mission_street_city_scenery_geometry_object_318_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_319 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_319.inc"
+    mission_street_city_scenery_geometry_object_319_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_320 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_320.inc"
+    mission_street_city_scenery_geometry_object_320_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_321 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_321.inc"
+    mission_street_city_scenery_geometry_object_321_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_322 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_322.inc"
+    mission_street_city_scenery_geometry_object_322_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_323 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_323.inc"
+    mission_street_city_scenery_geometry_object_323_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_324 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_324.inc"
+    mission_street_city_scenery_geometry_object_324_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_325 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_325.inc"
+    mission_street_city_scenery_geometry_object_325_fields_0(&mission_street_city_scenery_geometry_model_66, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_326 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_326.inc"
+    mission_street_city_scenery_geometry_object_326_fields_0(&mission_street_city_scenery_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_327 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_327.inc"
+    mission_street_city_scenery_geometry_object_327_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_328 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_328.inc"
+    mission_street_city_scenery_geometry_object_328_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_329 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_329.inc"
+    mission_street_city_scenery_geometry_object_329_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_330 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_330.inc"
+    mission_street_city_scenery_geometry_object_330_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_331 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_331.inc"
+    mission_street_city_scenery_geometry_object_331_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_332 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_332.inc"
+    mission_street_city_scenery_geometry_object_332_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_333 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_333.inc"
+    mission_street_city_scenery_geometry_object_333_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_334 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_334.inc"
+    mission_street_city_scenery_geometry_object_334_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_335 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_335.inc"
+    mission_street_city_scenery_geometry_object_335_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_336 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_336.inc"
+    mission_street_city_scenery_geometry_object_336_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_337 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_337.inc"
+    mission_street_city_scenery_geometry_object_337_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_338 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_338.inc"
+    mission_street_city_scenery_geometry_object_338_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_339 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_339.inc"
+    mission_street_city_scenery_geometry_object_339_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_340 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_340.inc"
+    mission_street_city_scenery_geometry_object_340_fields_0(&mission_street_city_scenery_geometry_model_85, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_341 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_341.inc"
+    mission_street_city_scenery_geometry_object_341_fields_0(&mission_street_city_scenery_geometry_model_85, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_342 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_342.inc"
+    mission_street_city_scenery_geometry_object_342_fields_0(&mission_street_city_scenery_geometry_model_85, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_343 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_343.inc"
+    mission_street_city_scenery_geometry_object_343_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_344 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_344.inc"
+    mission_street_city_scenery_geometry_object_344_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_345 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_345.inc"
+    mission_street_city_scenery_geometry_object_345_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_346 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_346.inc"
+    mission_street_city_scenery_geometry_object_346_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_347 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_347.inc"
+    mission_street_city_scenery_geometry_object_347_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_348 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_348.inc"
+    mission_street_city_scenery_geometry_object_348_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_349 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_349.inc"
+    mission_street_city_scenery_geometry_object_349_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_350 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_350.inc"
+    mission_street_city_scenery_geometry_object_350_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_351 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_351.inc"
+    mission_street_city_scenery_geometry_object_351_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_352 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_352.inc"
+    mission_street_city_scenery_geometry_object_352_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_353 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_353.inc"
+    mission_street_city_scenery_geometry_object_353_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_354 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_354.inc"
+    mission_street_city_scenery_geometry_object_354_fields_0(&mission_street_city_scenery_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_355 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_355.inc"
+    mission_street_city_scenery_geometry_object_355_fields_0(&mission_street_city_scenery_geometry_model_81, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_356 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_356.inc"
+    mission_street_city_scenery_geometry_object_356_fields_0(&mission_street_city_scenery_geometry_model_81, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_357 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_357.inc"
+    mission_street_city_scenery_geometry_object_357_fields_0(&mission_street_city_scenery_geometry_model_81, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_358 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_358.inc"
+    mission_street_city_scenery_geometry_object_358_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_359 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_359.inc"
+    mission_street_city_scenery_geometry_object_359_fields_0(&mission_street_city_scenery_geometry_model_40, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_360 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_360.inc"
+    mission_street_city_scenery_geometry_object_360_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_361 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_361.inc"
+    mission_street_city_scenery_geometry_object_361_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_362 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_362.inc"
+    mission_street_city_scenery_geometry_object_362_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_363 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_363.inc"
+    mission_street_city_scenery_geometry_object_363_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_364 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_364.inc"
+    mission_street_city_scenery_geometry_object_364_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_365 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_365.inc"
+    mission_street_city_scenery_geometry_object_365_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_366 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_366.inc"
+    mission_street_city_scenery_geometry_object_366_fields_0(&mission_street_city_scenery_geometry_model_38, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_367 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_367.inc"
+    mission_street_city_scenery_geometry_object_367_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_368 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_368.inc"
+    mission_street_city_scenery_geometry_object_368_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_369 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_369.inc"
+    mission_street_city_scenery_geometry_object_369_fields_0(&mission_street_city_scenery_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_370 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_370.inc"
+    mission_street_city_scenery_geometry_object_370_fields_0(&mission_street_city_scenery_geometry_model_41, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_371 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_371.inc"
+    mission_street_city_scenery_geometry_object_371_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_372 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_372.inc"
+    mission_street_city_scenery_geometry_object_372_fields_0(&mission_street_city_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_373 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_373.inc"
+    mission_street_city_scenery_geometry_object_373_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_374 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_374.inc"
+    mission_street_city_scenery_geometry_object_374_fields_0(&mission_street_city_scenery_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_375 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_375.inc"
+    mission_street_city_scenery_geometry_object_375_fields_0(&mission_street_city_scenery_geometry_model_32, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_376 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_376.inc"
+    mission_street_city_scenery_geometry_object_376_fields_0(&mission_street_city_scenery_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_377 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_377.inc"
+    mission_street_city_scenery_geometry_object_377_fields_0(&mission_street_city_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_378 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_378.inc"
+    mission_street_city_scenery_geometry_object_378_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_379 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_379.inc"
+    mission_street_city_scenery_geometry_object_379_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_380 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_380.inc"
+    mission_street_city_scenery_geometry_object_380_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_381 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_381.inc"
+    mission_street_city_scenery_geometry_object_381_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_382 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_382.inc"
+    mission_street_city_scenery_geometry_object_382_fields_0(&mission_street_city_scenery_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_383 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_383.inc"
+    mission_street_city_scenery_geometry_object_383_fields_0(&mission_street_city_scenery_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_384 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_384.inc"
+    mission_street_city_scenery_geometry_object_384_fields_0(&mission_street_city_scenery_geometry_model_32, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_385 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_385.inc"
+    mission_street_city_scenery_geometry_object_385_fields_0(&mission_street_city_scenery_geometry_model_82, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_386 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_386.inc"
+    mission_street_city_scenery_geometry_object_386_fields_0(&mission_street_city_scenery_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_387 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_387.inc"
+    mission_street_city_scenery_geometry_object_387_fields_0(&mission_street_city_scenery_geometry_model_38, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_388 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_388.inc"
+    mission_street_city_scenery_geometry_object_388_fields_0(&mission_street_city_scenery_geometry_model_31, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_389 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_389.inc"
+    mission_street_city_scenery_geometry_object_389_fields_0(&mission_street_city_scenery_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_390 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_390.inc"
+    mission_street_city_scenery_geometry_object_390_fields_0(&mission_street_city_scenery_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_391 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_391.inc"
+    mission_street_city_scenery_geometry_object_391_fields_0(&mission_street_city_scenery_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_392 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_392.inc"
+    mission_street_city_scenery_geometry_object_392_fields_0(&mission_street_city_scenery_geometry_model_30, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_393 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_393.inc"
+    mission_street_city_scenery_geometry_object_393_fields_0(&mission_street_city_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_394 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_394.inc"
+    mission_street_city_scenery_geometry_object_394_fields_0(&mission_street_city_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_395 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_395.inc"
+    mission_street_city_scenery_geometry_object_395_fields_0(&mission_street_city_scenery_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_396 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_396.inc"
+    mission_street_city_scenery_geometry_object_396_fields_0(&mission_street_city_scenery_geometry_model_37, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_397 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_397.inc"
+    mission_street_city_scenery_geometry_object_397_fields_0(&mission_street_city_scenery_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_398 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_398.inc"
+    mission_street_city_scenery_geometry_object_398_fields_0(&mission_street_city_scenery_geometry_model_29, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_399 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_399.inc"
+    mission_street_city_scenery_geometry_object_399_fields_0(&mission_street_city_scenery_geometry_model_5, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_400 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_400.inc"
+    mission_street_city_scenery_geometry_object_400_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_401 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_401.inc"
+    mission_street_city_scenery_geometry_object_401_fields_0(&mission_street_city_scenery_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_402 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_402.inc"
+    mission_street_city_scenery_geometry_object_402_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_403 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_403.inc"
+    mission_street_city_scenery_geometry_object_403_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_404 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_404.inc"
+    mission_street_city_scenery_geometry_object_404_fields_0(&mission_street_city_scenery_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_405 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_405.inc"
+    mission_street_city_scenery_geometry_object_405_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_406 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_406.inc"
+    mission_street_city_scenery_geometry_object_406_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_407 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_407.inc"
+    mission_street_city_scenery_geometry_object_407_fields_0(&mission_street_city_scenery_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_408 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_408.inc"
+    mission_street_city_scenery_geometry_object_408_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_409 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_409.inc"
+    mission_street_city_scenery_geometry_object_409_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_410 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_410.inc"
+    mission_street_city_scenery_geometry_object_410_fields_0(&mission_street_city_scenery_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_411 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_411.inc"
+    mission_street_city_scenery_geometry_object_411_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_412 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_412.inc"
+    mission_street_city_scenery_geometry_object_412_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_413 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_413.inc"
+    mission_street_city_scenery_geometry_object_413_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_414 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_414.inc"
+    mission_street_city_scenery_geometry_object_414_fields_0(&mission_street_city_scenery_geometry_model_28, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_415 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_415.inc"
+    mission_street_city_scenery_geometry_object_415_fields_0(&mission_street_city_scenery_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_416 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_416.inc"
+    mission_street_city_scenery_geometry_object_416_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_417 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_417.inc"
+    mission_street_city_scenery_geometry_object_417_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_418 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_418.inc"
+    mission_street_city_scenery_geometry_object_418_fields_0(&mission_street_city_scenery_geometry_model_22, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_419 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_419.inc"
+    mission_street_city_scenery_geometry_object_419_fields_0(&mission_street_city_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_420 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_420.inc"
+    mission_street_city_scenery_geometry_object_420_fields_0(&mission_street_city_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_421 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_421.inc"
+    mission_street_city_scenery_geometry_object_421_fields_0(&mission_street_city_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_422 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_422.inc"
+    mission_street_city_scenery_geometry_object_422_fields_0(&mission_street_city_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_423 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_423.inc"
+    mission_street_city_scenery_geometry_object_423_fields_0(&mission_street_city_scenery_geometry_model_23, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_424 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_424.inc"
+    mission_street_city_scenery_geometry_object_424_fields_0(&mission_street_city_scenery_geometry_model_28, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_425 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_425.inc"
+    mission_street_city_scenery_geometry_object_425_fields_0(&mission_street_city_scenery_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_426 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_426.inc"
+    mission_street_city_scenery_geometry_object_426_fields_0(&mission_street_city_scenery_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_427 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_427.inc"
+    mission_street_city_scenery_geometry_object_427_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_428 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_428.inc"
+    mission_street_city_scenery_geometry_object_428_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_429 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_429.inc"
+    mission_street_city_scenery_geometry_object_429_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_430 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_430.inc"
+    mission_street_city_scenery_geometry_object_430_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_431 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_431.inc"
+    mission_street_city_scenery_geometry_object_431_fields_0(&mission_street_city_scenery_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_432 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_432.inc"
+    mission_street_city_scenery_geometry_object_432_fields_0(&mission_street_city_scenery_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_433 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_433.inc"
+    mission_street_city_scenery_geometry_object_433_fields_0(&mission_street_city_scenery_geometry_model_22, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_434 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_434.inc"
+    mission_street_city_scenery_geometry_object_434_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_435 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_435.inc"
+    mission_street_city_scenery_geometry_object_435_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_436 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_436.inc"
+    mission_street_city_scenery_geometry_object_436_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_437 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_437.inc"
+    mission_street_city_scenery_geometry_object_437_fields_0(&mission_street_city_scenery_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_438 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_438.inc"
+    mission_street_city_scenery_geometry_object_438_fields_0(&mission_street_city_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_439 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_439.inc"
+    mission_street_city_scenery_geometry_object_439_fields_0(&mission_street_city_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_440 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_440.inc"
+    mission_street_city_scenery_geometry_object_440_fields_0(&mission_street_city_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_441 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_441.inc"
+    mission_street_city_scenery_geometry_object_441_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_442 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_442.inc"
+    mission_street_city_scenery_geometry_object_442_fields_0(&mission_street_city_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_443 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_443.inc"
+    mission_street_city_scenery_geometry_object_443_fields_0(&mission_street_city_scenery_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_444 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_444.inc"
+    mission_street_city_scenery_geometry_object_444_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_445 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_445.inc"
+    mission_street_city_scenery_geometry_object_445_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_446 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_446.inc"
+    mission_street_city_scenery_geometry_object_446_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_447 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_447.inc"
+    mission_street_city_scenery_geometry_object_447_fields_0(&mission_street_city_scenery_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_448 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_448.inc"
+    mission_street_city_scenery_geometry_object_448_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_449 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_449.inc"
+    mission_street_city_scenery_geometry_object_449_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_450 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_450.inc"
+    mission_street_city_scenery_geometry_object_450_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_451 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_451.inc"
+    mission_street_city_scenery_geometry_object_451_fields_0(&mission_street_city_scenery_geometry_model_5, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_452 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_452.inc"
+    mission_street_city_scenery_geometry_object_452_fields_0(&mission_street_city_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_453 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_453.inc"
+    mission_street_city_scenery_geometry_object_453_fields_0(&mission_street_city_scenery_geometry_model_23, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_454 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_454.inc"
+    mission_street_city_scenery_geometry_object_454_fields_0(&mission_street_city_scenery_geometry_model_28, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_455 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_455.inc"
+    mission_street_city_scenery_geometry_object_455_fields_0(&mission_street_city_scenery_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_456 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_456.inc"
+    mission_street_city_scenery_geometry_object_456_fields_0(&mission_street_city_scenery_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_457 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_457.inc"
+    mission_street_city_scenery_geometry_object_457_fields_0(&mission_street_city_scenery_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_458 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_458.inc"
+    mission_street_city_scenery_geometry_object_458_fields_0(&mission_street_city_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_459 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_459.inc"
+    mission_street_city_scenery_geometry_object_459_fields_0(&mission_street_city_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_460 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_460.inc"
+    mission_street_city_scenery_geometry_object_460_fields_0(&mission_street_city_scenery_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_461 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_461.inc"
+    mission_street_city_scenery_geometry_object_461_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_scenery_geometry_object_462 = {
+#include "assets/stg17D/mission_street_city_scenery_geometry_object_462.inc"
+    mission_street_city_scenery_geometry_object_462_fields_0(&mission_street_city_scenery_geometry_model_12, NULL, NULL)
+};
+
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/land.h"
+
+size_assert(OBJ_LANDENTRY, 32);
+size_assert(OBJ_LANDTABLE, 32);
+
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_34;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_35;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_36;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_37;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_38;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_39;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_40;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_41;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_42;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_43;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_44;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_1;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_1;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_45;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_46;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_47;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_48;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_49;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_50;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_51;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_52;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_53;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_54;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_55;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_56;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_2;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_57;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_2;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_58;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_59;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_60;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_61;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_3;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_3;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_62;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_63;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_64;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_65;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_66;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_67;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_68;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_69;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_4;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_4;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_70;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_71;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_72;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_73;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_74;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_75;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_5;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_5;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_76;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_77;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_78;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_79;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_80;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_81;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_82;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_83;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_84;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_85;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_86;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_87;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_88;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_89;
+extern NJS_OBJECT mission_street_city_scenery_object_1;
+extern NJS_MODEL mission_street_city_scenery_model_2;
+extern NJS_OBJECT mission_street_city_scenery_object_2;
+extern NJS_MODEL mission_street_city_scenery_model_3;
+extern NJS_OBJECT mission_street_city_scenery_object_3;
+extern NJS_OBJECT mission_street_city_scenery_object_4;
+extern NJS_OBJECT mission_street_city_scenery_object_5;
+extern NJS_MODEL mission_street_city_scenery_model_6;
+extern NJS_OBJECT mission_street_city_scenery_object_6;
+extern NJS_OBJECT mission_street_city_scenery_object_7;
+extern NJS_OBJECT mission_street_city_scenery_object_8;
+extern NJS_MODEL mission_street_city_scenery_model_9;
+extern NJS_OBJECT mission_street_city_scenery_object_9;
+extern NJS_OBJECT mission_street_city_scenery_object_10;
+extern NJS_OBJECT mission_street_city_scenery_object_11;
+extern NJS_OBJECT mission_street_city_scenery_object_12;
+extern NJS_OBJECT mission_street_city_scenery_object_13;
+extern NJS_OBJECT mission_street_city_scenery_object_14;
+extern NJS_OBJECT mission_street_city_scenery_object_15;
+extern NJS_OBJECT mission_street_city_scenery_object_16;
+extern NJS_OBJECT mission_street_city_scenery_object_17;
+extern NJS_OBJECT mission_street_city_scenery_object_18;
+extern NJS_OBJECT mission_street_city_scenery_object_19;
+extern NJS_OBJECT mission_street_city_scenery_object_20;
+extern NJS_MODEL mission_street_city_scenery_model_21;
+extern NJS_OBJECT mission_street_city_scenery_object_21;
+extern NJS_MODEL mission_street_city_scenery_model_22;
+extern NJS_OBJECT mission_street_city_scenery_object_22;
+extern NJS_OBJECT mission_street_city_scenery_object_23;
+extern NJS_OBJECT mission_street_city_scenery_object_24;
+extern NJS_OBJECT mission_street_city_scenery_object_25;
+extern NJS_OBJECT mission_street_city_scenery_object_26;
+extern NJS_OBJECT mission_street_city_scenery_object_27;
+extern NJS_OBJECT mission_street_city_scenery_object_28;
+extern NJS_OBJECT mission_street_city_scenery_object_29;
+extern NJS_MODEL mission_street_city_scenery_model_30;
+extern NJS_OBJECT mission_street_city_scenery_object_30;
+extern NJS_OBJECT mission_street_city_scenery_object_31;
+extern NJS_OBJECT mission_street_city_scenery_object_32;
+extern NJS_MODEL mission_street_city_scenery_model_33;
+extern NJS_OBJECT mission_street_city_scenery_object_33;
+extern NJS_MODEL mission_street_city_scenery_model_34;
+extern NJS_OBJECT mission_street_city_scenery_object_34;
+extern NJS_MODEL mission_street_city_scenery_model_35;
+extern NJS_OBJECT mission_street_city_scenery_object_35;
+extern NJS_MODEL mission_street_city_scenery_model_36;
+extern NJS_OBJECT mission_street_city_scenery_object_36;
+extern NJS_MODEL mission_street_city_scenery_model_37;
+extern NJS_OBJECT mission_street_city_scenery_object_37;
+extern NJS_OBJECT mission_street_city_scenery_object_38;
+extern NJS_OBJECT mission_street_city_scenery_object_39;
+extern NJS_OBJECT mission_street_city_scenery_object_40;
+extern NJS_OBJECT mission_street_city_scenery_object_41;
+extern NJS_OBJECT mission_street_city_scenery_object_42;
+extern NJS_OBJECT mission_street_city_scenery_object_43;
+extern NJS_MODEL mission_street_city_scenery_model_44;
+extern NJS_OBJECT mission_street_city_scenery_object_44;
+extern NJS_OBJECT mission_street_city_scenery_object_45;
+extern NJS_MODEL mission_street_city_scenery_model_46;
+extern NJS_OBJECT mission_street_city_scenery_object_46;
+extern NJS_OBJECT mission_street_city_scenery_object_47;
+extern NJS_MODEL mission_street_city_scenery_model_48;
+extern NJS_OBJECT mission_street_city_scenery_object_48;
+extern NJS_OBJECT mission_street_city_scenery_object_49;
+extern NJS_OBJECT mission_street_city_scenery_object_50;
+extern NJS_OBJECT mission_street_city_scenery_object_51;
+extern NJS_OBJECT mission_street_city_scenery_object_52;
+extern NJS_OBJECT mission_street_city_scenery_object_53;
+extern NJS_OBJECT mission_street_city_scenery_object_54;
+extern NJS_OBJECT mission_street_city_scenery_object_55;
+extern NJS_OBJECT mission_street_city_scenery_object_56;
+extern NJS_OBJECT mission_street_city_scenery_object_57;
+extern NJS_OBJECT mission_street_city_scenery_object_58;
+extern NJS_OBJECT mission_street_city_scenery_object_59;
+extern NJS_OBJECT mission_street_city_scenery_object_60;
+extern NJS_OBJECT mission_street_city_scenery_object_61;
+extern NJS_MODEL mission_street_city_scenery_model_62;
+extern NJS_OBJECT mission_street_city_scenery_object_62;
+extern NJS_MODEL mission_street_city_scenery_model_63;
+extern NJS_OBJECT mission_street_city_scenery_object_63;
+extern NJS_MODEL mission_street_city_scenery_model_64;
+extern NJS_OBJECT mission_street_city_scenery_object_64;
+extern NJS_OBJECT mission_street_city_scenery_object_65;
+extern NJS_OBJECT mission_street_city_scenery_object_66;
+extern NJS_OBJECT mission_street_city_scenery_object_67;
+extern NJS_OBJECT mission_street_city_scenery_object_68;
+extern NJS_OBJECT mission_street_city_scenery_object_69;
+extern NJS_OBJECT mission_street_city_scenery_object_70;
+extern NJS_OBJECT mission_street_city_scenery_object_71;
+extern NJS_OBJECT mission_street_city_scenery_object_72;
+extern NJS_OBJECT mission_street_city_scenery_object_73;
+extern NJS_MODEL mission_street_city_scenery_model_74;
+extern NJS_OBJECT mission_street_city_scenery_object_74;
+extern NJS_MODEL mission_street_city_scenery_model_75;
+extern NJS_OBJECT mission_street_city_scenery_object_75;
+extern NJS_MODEL mission_street_city_scenery_model_76;
+extern NJS_OBJECT mission_street_city_scenery_object_76;
+extern NJS_OBJECT mission_street_city_scenery_object_77;
+extern NJS_OBJECT mission_street_city_scenery_object_78;
+extern NJS_OBJECT mission_street_city_scenery_object_79;
+extern NJS_OBJECT mission_street_city_scenery_object_80;
+extern NJS_OBJECT mission_street_city_scenery_object_81;
+extern NJS_OBJECT mission_street_city_scenery_object_82;
+extern NJS_OBJECT mission_street_city_scenery_object_83;
+extern NJS_OBJECT mission_street_city_scenery_object_84;
+extern NJS_OBJECT mission_street_city_scenery_object_85;
+extern NJS_OBJECT mission_street_city_scenery_object_86;
+extern NJS_OBJECT mission_street_city_scenery_object_87;
+extern NJS_OBJECT mission_street_city_scenery_object_88;
+extern NJS_OBJECT mission_street_city_scenery_object_89;
+extern NJS_OBJECT mission_street_city_scenery_object_90;
+extern NJS_OBJECT mission_street_city_scenery_object_91;
+extern NJS_OBJECT mission_street_city_scenery_object_92;
+extern NJS_OBJECT mission_street_city_scenery_object_93;
+extern NJS_MODEL mission_street_city_scenery_model_94;
+extern NJS_OBJECT mission_street_city_scenery_object_94;
+extern NJS_OBJECT mission_street_city_scenery_object_95;
+extern NJS_MODEL mission_street_city_scenery_model_96;
+extern NJS_OBJECT mission_street_city_scenery_object_96;
+extern NJS_OBJECT mission_street_city_scenery_object_97;
+extern NJS_MODEL mission_street_city_scenery_model_98;
+extern NJS_OBJECT mission_street_city_scenery_object_98;
+extern NJS_MODEL mission_street_city_scenery_model_99;
+extern NJS_OBJECT mission_street_city_scenery_object_99;
+extern NJS_MODEL mission_street_city_scenery_model_100;
+extern NJS_OBJECT mission_street_city_scenery_object_100;
+extern NJS_OBJECT mission_street_city_scenery_object_101;
+extern NJS_OBJECT mission_street_city_scenery_object_102;
+extern NJS_OBJECT mission_street_city_scenery_object_103;
+extern NJS_OBJECT mission_street_city_scenery_object_104;
+extern NJS_OBJECT mission_street_city_scenery_object_105;
+extern NJS_OBJECT mission_street_city_scenery_object_106;
+extern NJS_MODEL mission_street_city_scenery_model_107;
+extern NJS_OBJECT mission_street_city_scenery_object_107;
+extern NJS_MODEL mission_street_city_scenery_model_108;
+extern NJS_OBJECT mission_street_city_scenery_object_108;
+extern NJS_OBJECT mission_street_city_scenery_object_109;
+extern NJS_MODEL mission_street_city_scenery_model_110;
+extern NJS_OBJECT mission_street_city_scenery_object_110;
+extern NJS_OBJECT mission_street_city_scenery_object_111;
+extern NJS_OBJECT mission_street_city_scenery_object_112;
+extern NJS_OBJECT mission_street_city_scenery_object_113;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_90;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_91;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_92;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_93;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_94;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_95;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_96;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_97;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_98;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_99;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_100;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_101;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_102;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_103;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_104;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_105;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_106;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_107;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_108;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_109;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_110;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_111;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_112;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_113;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_114;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_115;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_116;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_117;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_118;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_119;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_120;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_121;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_122;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_123;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_124;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_125;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_126;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_127;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_128;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_129;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_130;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_131;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_132;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_133;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_134;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_135;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_136;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_137;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_138;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_139;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_140;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_141;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_142;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_143;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_144;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_145;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_146;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_147;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_148;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_149;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_150;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_151;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_152;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_153;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_154;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_155;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_156;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_157;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_158;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_159;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_160;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_161;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_162;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_163;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_164;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_165;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_166;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_167;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_168;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_169;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_170;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_171;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_172;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_173;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_174;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_175;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_176;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_177;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_178;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_179;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_180;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_181;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_182;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_183;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_184;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_185;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_186;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_187;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_188;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_189;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_190;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_191;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_192;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_193;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_194;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_195;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_196;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_197;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_198;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_199;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_200;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_201;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_202;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_203;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_204;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_205;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_206;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_207;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_208;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_209;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_210;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_211;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_212;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_213;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_214;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_215;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_216;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_217;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_218;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_219;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_220;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_221;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_222;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_223;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_224;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_225;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_226;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_227;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_228;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_229;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_230;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_231;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_232;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_233;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_234;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_235;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_236;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_237;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_238;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_239;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_240;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_241;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_242;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_243;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_244;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_245;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_246;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_247;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_248;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_249;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_250;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_251;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_252;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_253;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_254;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_255;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_256;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_257;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_258;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_259;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_260;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_261;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_262;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_263;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_264;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_265;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_266;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_267;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_268;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_269;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_270;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_271;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_272;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_273;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_274;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_275;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_276;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_277;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_278;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_279;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_280;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_281;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_282;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_283;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_284;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_285;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_286;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_287;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_288;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_289;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_290;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_291;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_292;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_293;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_294;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_295;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_296;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_297;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_298;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_299;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_300;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_301;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_302;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_303;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_304;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_305;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_306;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_307;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_308;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_309;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_310;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_311;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_312;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_313;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_314;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_315;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_316;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_317;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_318;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_319;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_320;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_321;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_322;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_323;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_324;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_325;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_326;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_327;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_328;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_329;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_330;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_331;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_332;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_333;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_334;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_335;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_336;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_337;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_338;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_339;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_340;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_341;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_342;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_343;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_344;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_345;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_346;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_347;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_348;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_349;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_350;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_351;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_352;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_353;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_354;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_355;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_356;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_357;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_358;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_359;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_360;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_361;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_362;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_363;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_364;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_365;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_366;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_367;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_368;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_369;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_370;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_371;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_372;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_373;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_374;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_375;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_376;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_377;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_378;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_379;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_380;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_381;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_382;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_383;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_384;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_385;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_386;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_387;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_388;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_389;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_390;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_391;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_392;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_393;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_394;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_395;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_396;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_397;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_398;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_399;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_400;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_401;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_402;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_403;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_404;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_405;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_406;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_407;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_408;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_409;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_410;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_411;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_412;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_413;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_414;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_415;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_416;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_417;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_418;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_419;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_420;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_421;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_422;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_423;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_424;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_425;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_426;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_427;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_428;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_429;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_430;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_431;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_432;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_433;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_434;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_435;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_436;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_437;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_438;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_439;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_440;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_441;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_442;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_443;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_444;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_445;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_446;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_447;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_448;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_449;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_450;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_451;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_452;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_453;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_454;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_455;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_456;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_457;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_458;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_459;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_460;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_461;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_462;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_1;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_2;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_3;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_4;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_5;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_6;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_7;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_8;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_9;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_10;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_11;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_12;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_13;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_14;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_15;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_16;
+extern GJS_OBJECT mission_street_city_land_table_geometry_object_17;
+extern NJS_OBJECT mission_street_city_land_table_object_1;
+extern NJS_OBJECT mission_street_city_land_table_object_2;
+extern NJS_OBJECT mission_street_city_land_table_object_3;
+extern NJS_OBJECT mission_street_city_land_table_object_4;
+extern NJS_OBJECT mission_street_city_land_table_object_5;
+extern NJS_OBJECT mission_street_city_land_table_object_6;
+extern NJS_OBJECT mission_street_city_land_table_object_7;
+extern NJS_OBJECT mission_street_city_land_table_object_8;
+extern NJS_OBJECT mission_street_city_land_table_object_9;
+extern NJS_OBJECT mission_street_city_land_table_object_10;
+extern NJS_OBJECT mission_street_city_land_table_object_11;
+extern NJS_OBJECT mission_street_city_land_table_object_12;
+extern NJS_OBJECT mission_street_city_land_table_object_13;
+extern NJS_OBJECT mission_street_city_land_table_object_14;
+extern NJS_OBJECT mission_street_city_land_table_object_15;
+extern NJS_OBJECT mission_street_city_land_table_object_16;
+extern NJS_OBJECT mission_street_city_land_table_object_17;
+extern NJS_OBJECT mission_street_city_land_table_object_18;
+extern NJS_OBJECT mission_street_city_land_table_object_19;
+extern NJS_OBJECT mission_street_city_land_table_object_20;
+extern NJS_OBJECT mission_street_city_land_table_object_21;
+extern NJS_OBJECT mission_street_city_land_table_object_22;
+extern NJS_OBJECT mission_street_city_land_table_object_23;
+extern NJS_OBJECT mission_street_city_land_table_object_24;
+extern NJS_OBJECT mission_street_city_land_table_object_25;
+extern NJS_OBJECT mission_street_city_land_table_object_26;
+extern NJS_OBJECT mission_street_city_land_table_object_27;
+extern NJS_OBJECT mission_street_city_land_table_object_28;
+extern NJS_OBJECT mission_street_city_land_table_object_29;
+extern NJS_OBJECT mission_street_city_land_table_object_30;
+extern NJS_OBJECT mission_street_city_land_table_object_31;
+extern NJS_OBJECT mission_street_city_land_table_object_32;
+extern NJS_OBJECT mission_street_city_land_table_object_33;
+extern NJS_OBJECT mission_street_city_land_table_object_34;
+extern NJS_OBJECT mission_street_city_land_table_object_35;
+extern NJS_OBJECT mission_street_city_land_table_object_36;
+extern NJS_OBJECT mission_street_city_land_table_object_37;
+extern NJS_OBJECT mission_street_city_land_table_object_38;
+extern NJS_OBJECT mission_street_city_land_table_object_39;
+extern NJS_OBJECT mission_street_city_land_table_object_40;
+extern NJS_OBJECT mission_street_city_land_table_object_41;
+extern NJS_OBJECT mission_street_city_land_table_object_42;
+extern NJS_OBJECT mission_street_city_land_table_object_43;
+extern NJS_OBJECT mission_street_city_land_table_object_44;
+extern NJS_OBJECT mission_street_city_land_table_object_45;
+extern NJS_OBJECT mission_street_city_land_table_object_46;
+extern NJS_OBJECT mission_street_city_land_table_object_47;
+extern NJS_OBJECT mission_street_city_land_table_object_48;
+extern NJS_OBJECT mission_street_city_land_table_object_49;
+extern NJS_OBJECT mission_street_city_land_table_object_50;
+extern NJS_OBJECT mission_street_city_land_table_object_51;
+extern NJS_OBJECT mission_street_city_land_table_object_52;
+extern NJS_OBJECT mission_street_city_land_table_object_53;
+extern NJS_OBJECT mission_street_city_land_table_object_54;
+extern NJS_OBJECT mission_street_city_land_table_object_55;
+extern NJS_OBJECT mission_street_city_land_table_object_56;
+extern NJS_OBJECT mission_street_city_land_table_object_57;
+extern NJS_OBJECT mission_street_city_land_table_object_58;
+extern NJS_OBJECT mission_street_city_land_table_object_59;
+extern NJS_OBJECT mission_street_city_land_table_object_60;
+extern NJS_OBJECT mission_street_city_land_table_object_61;
+extern NJS_OBJECT mission_street_city_land_table_object_62;
+extern NJS_OBJECT mission_street_city_land_table_object_63;
+extern NJS_OBJECT mission_street_city_land_table_object_64;
+extern NJS_OBJECT mission_street_city_land_table_object_65;
+extern NJS_OBJECT mission_street_city_land_table_object_66;
+extern NJS_OBJECT mission_street_city_land_table_object_67;
+extern NJS_OBJECT mission_street_city_land_table_object_68;
+extern NJS_OBJECT mission_street_city_land_table_object_69;
+extern NJS_OBJECT mission_street_city_land_table_object_70;
+extern NJS_OBJECT mission_street_city_land_table_object_71;
+extern NJS_OBJECT mission_street_city_land_table_object_72;
+extern NJS_OBJECT mission_street_city_land_table_object_73;
+extern NJS_OBJECT mission_street_city_land_table_object_74;
+extern NJS_OBJECT mission_street_city_land_table_object_75;
+extern NJS_OBJECT mission_street_city_land_table_object_76;
+extern NJS_OBJECT mission_street_city_land_table_object_77;
+extern NJS_OBJECT mission_street_city_land_table_object_78;
+extern NJS_OBJECT mission_street_city_land_table_object_79;
+extern NJS_OBJECT mission_street_city_land_table_object_80;
+extern NJS_OBJECT mission_street_city_land_table_object_81;
+extern OBJ_LANDENTRY mission_street_city_land_table_land_entries[673];
+extern char mission_street_landtx17_label[9];
+extern OBJ_LANDTABLE mission_street_city_land_table;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_6;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_6;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_7;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_7;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_8;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_8;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_9;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_10;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_11;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_12;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_13;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_13;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_14;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_15;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_16;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_17;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_17;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_18;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_19;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_19;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_20;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_20;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_21;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_22;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_23;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_24;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_24;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_25;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_25;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_26;
+extern NJS_TEXLIST mission_street_city_scenery_texture_list;
+extern GJS_MODEL mission_street_city_scenery_geometry_model_27;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_27;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_28;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_29;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_30;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_31;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_32;
+extern GJS_OBJECT mission_street_city_scenery_geometry_object_33;
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_1 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_1.inc"
+    mission_street_city_land_table_geometry_object_1_fields_0(&mission_street_city_scenery_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_2 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_2.inc"
+    mission_street_city_land_table_geometry_object_2_fields_0(&mission_street_city_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_3 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_3.inc"
+    mission_street_city_land_table_geometry_object_3_fields_0(&mission_street_city_scenery_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_4 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_4.inc"
+    mission_street_city_land_table_geometry_object_4_fields_0(&mission_street_city_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_5 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_5.inc"
+    mission_street_city_land_table_geometry_object_5_fields_0(&mission_street_city_scenery_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_6 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_6.inc"
+    mission_street_city_land_table_geometry_object_6_fields_0(&mission_street_city_scenery_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_7 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_7.inc"
+    mission_street_city_land_table_geometry_object_7_fields_0(&mission_street_city_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_8 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_8.inc"
+    mission_street_city_land_table_geometry_object_8_fields_0(&mission_street_city_scenery_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_9 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_9.inc"
+    mission_street_city_land_table_geometry_object_9_fields_0(&mission_street_city_scenery_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_10 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_10.inc"
+    mission_street_city_land_table_geometry_object_10_fields_0(&mission_street_city_scenery_geometry_model_5, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_11 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_11.inc"
+    mission_street_city_land_table_geometry_object_11_fields_0(&mission_street_city_scenery_geometry_model_19, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_12 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_12.inc"
+    mission_street_city_land_table_geometry_object_12_fields_0(&mission_street_city_scenery_geometry_model_19, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_13 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_13.inc"
+    mission_street_city_land_table_geometry_object_13_fields_0(&mission_street_city_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_14 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_14.inc"
+    mission_street_city_land_table_geometry_object_14_fields_0(&mission_street_city_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_15 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_15.inc"
+    mission_street_city_land_table_geometry_object_15_fields_0(&mission_street_city_scenery_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_16 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_16.inc"
+    mission_street_city_land_table_geometry_object_16_fields_0(&mission_street_city_scenery_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT mission_street_city_land_table_geometry_object_17 = {
+#include "assets/stg17D/mission_street_city_land_table_geometry_object_17.inc"
+    mission_street_city_land_table_geometry_object_17_fields_0(&mission_street_city_scenery_geometry_model_8, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_1 = {
+#include "assets/stg17D/mission_street_city_land_table_object_1.inc"
+    mission_street_city_land_table_object_1_fields_0(&mission_street_city_scenery_model_2, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_2 = {
+#include "assets/stg17D/mission_street_city_land_table_object_2.inc"
+    mission_street_city_land_table_object_2_fields_0(&mission_street_city_scenery_model_2, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_3 = {
+#include "assets/stg17D/mission_street_city_land_table_object_3.inc"
+    mission_street_city_land_table_object_3_fields_0(&mission_street_city_scenery_model_3, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_4 = {
+#include "assets/stg17D/mission_street_city_land_table_object_4.inc"
+    mission_street_city_land_table_object_4_fields_0(&mission_street_city_scenery_model_3, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_5 = {
+#include "assets/stg17D/mission_street_city_land_table_object_5.inc"
+    mission_street_city_land_table_object_5_fields_0(&mission_street_city_scenery_model_3, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_6 = {
+#include "assets/stg17D/mission_street_city_land_table_object_6.inc"
+    mission_street_city_land_table_object_6_fields_0(&mission_street_city_scenery_model_3, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_7 = {
+#include "assets/stg17D/mission_street_city_land_table_object_7.inc"
+    mission_street_city_land_table_object_7_fields_0(&mission_street_city_scenery_model_6, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_8 = {
+#include "assets/stg17D/mission_street_city_land_table_object_8.inc"
+    mission_street_city_land_table_object_8_fields_0(&mission_street_city_scenery_model_6, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_9 = {
+#include "assets/stg17D/mission_street_city_land_table_object_9.inc"
+    mission_street_city_land_table_object_9_fields_0(&mission_street_city_scenery_model_6, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_10 = {
+#include "assets/stg17D/mission_street_city_land_table_object_10.inc"
+    mission_street_city_land_table_object_10_fields_0(&mission_street_city_scenery_model_9, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_11 = {
+#include "assets/stg17D/mission_street_city_land_table_object_11.inc"
+    mission_street_city_land_table_object_11_fields_0(&mission_street_city_scenery_model_21, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_12 = {
+#include "assets/stg17D/mission_street_city_land_table_object_12.inc"
+    mission_street_city_land_table_object_12_fields_0(&mission_street_city_scenery_model_22, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_13 = {
+#include "assets/stg17D/mission_street_city_land_table_object_13.inc"
+    mission_street_city_land_table_object_13_fields_0(&mission_street_city_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_14 = {
+#include "assets/stg17D/mission_street_city_land_table_object_14.inc"
+    mission_street_city_land_table_object_14_fields_0(&mission_street_city_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_15 = {
+#include "assets/stg17D/mission_street_city_land_table_object_15.inc"
+    mission_street_city_land_table_object_15_fields_0(&mission_street_city_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_16 = {
+#include "assets/stg17D/mission_street_city_land_table_object_16.inc"
+    mission_street_city_land_table_object_16_fields_0(&mission_street_city_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_17 = {
+#include "assets/stg17D/mission_street_city_land_table_object_17.inc"
+    mission_street_city_land_table_object_17_fields_0(&mission_street_city_scenery_model_33, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_18 = {
+#include "assets/stg17D/mission_street_city_land_table_object_18.inc"
+    mission_street_city_land_table_object_18_fields_0(&mission_street_city_scenery_model_34, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_19 = {
+#include "assets/stg17D/mission_street_city_land_table_object_19.inc"
+    mission_street_city_land_table_object_19_fields_0(&mission_street_city_scenery_model_35, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_20 = {
+#include "assets/stg17D/mission_street_city_land_table_object_20.inc"
+    mission_street_city_land_table_object_20_fields_0(&mission_street_city_scenery_model_36, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_21 = {
+#include "assets/stg17D/mission_street_city_land_table_object_21.inc"
+    mission_street_city_land_table_object_21_fields_0(&mission_street_city_scenery_model_37, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_22 = {
+#include "assets/stg17D/mission_street_city_land_table_object_22.inc"
+    mission_street_city_land_table_object_22_fields_0(&mission_street_city_scenery_model_37, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_23 = {
+#include "assets/stg17D/mission_street_city_land_table_object_23.inc"
+    mission_street_city_land_table_object_23_fields_0(&mission_street_city_scenery_model_37, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_24 = {
+#include "assets/stg17D/mission_street_city_land_table_object_24.inc"
+    mission_street_city_land_table_object_24_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_25 = {
+#include "assets/stg17D/mission_street_city_land_table_object_25.inc"
+    mission_street_city_land_table_object_25_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_26 = {
+#include "assets/stg17D/mission_street_city_land_table_object_26.inc"
+    mission_street_city_land_table_object_26_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_27 = {
+#include "assets/stg17D/mission_street_city_land_table_object_27.inc"
+    mission_street_city_land_table_object_27_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_28 = {
+#include "assets/stg17D/mission_street_city_land_table_object_28.inc"
+    mission_street_city_land_table_object_28_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_29 = {
+#include "assets/stg17D/mission_street_city_land_table_object_29.inc"
+    mission_street_city_land_table_object_29_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_30 = {
+#include "assets/stg17D/mission_street_city_land_table_object_30.inc"
+    mission_street_city_land_table_object_30_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_31 = {
+#include "assets/stg17D/mission_street_city_land_table_object_31.inc"
+    mission_street_city_land_table_object_31_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_32 = {
+#include "assets/stg17D/mission_street_city_land_table_object_32.inc"
+    mission_street_city_land_table_object_32_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_33 = {
+#include "assets/stg17D/mission_street_city_land_table_object_33.inc"
+    mission_street_city_land_table_object_33_fields_0(&mission_street_city_scenery_model_44, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_34 = {
+#include "assets/stg17D/mission_street_city_land_table_object_34.inc"
+    mission_street_city_land_table_object_34_fields_0(&mission_street_city_scenery_model_46, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_35 = {
+#include "assets/stg17D/mission_street_city_land_table_object_35.inc"
+    mission_street_city_land_table_object_35_fields_0(&mission_street_city_scenery_model_46, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_36 = {
+#include "assets/stg17D/mission_street_city_land_table_object_36.inc"
+    mission_street_city_land_table_object_36_fields_0(&mission_street_city_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_37 = {
+#include "assets/stg17D/mission_street_city_land_table_object_37.inc"
+    mission_street_city_land_table_object_37_fields_0(&mission_street_city_scenery_model_62, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_38 = {
+#include "assets/stg17D/mission_street_city_land_table_object_38.inc"
+    mission_street_city_land_table_object_38_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_39 = {
+#include "assets/stg17D/mission_street_city_land_table_object_39.inc"
+    mission_street_city_land_table_object_39_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_40 = {
+#include "assets/stg17D/mission_street_city_land_table_object_40.inc"
+    mission_street_city_land_table_object_40_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_41 = {
+#include "assets/stg17D/mission_street_city_land_table_object_41.inc"
+    mission_street_city_land_table_object_41_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_42 = {
+#include "assets/stg17D/mission_street_city_land_table_object_42.inc"
+    mission_street_city_land_table_object_42_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_43 = {
+#include "assets/stg17D/mission_street_city_land_table_object_43.inc"
+    mission_street_city_land_table_object_43_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_44 = {
+#include "assets/stg17D/mission_street_city_land_table_object_44.inc"
+    mission_street_city_land_table_object_44_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_45 = {
+#include "assets/stg17D/mission_street_city_land_table_object_45.inc"
+    mission_street_city_land_table_object_45_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_46 = {
+#include "assets/stg17D/mission_street_city_land_table_object_46.inc"
+    mission_street_city_land_table_object_46_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_47 = {
+#include "assets/stg17D/mission_street_city_land_table_object_47.inc"
+    mission_street_city_land_table_object_47_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_48 = {
+#include "assets/stg17D/mission_street_city_land_table_object_48.inc"
+    mission_street_city_land_table_object_48_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_49 = {
+#include "assets/stg17D/mission_street_city_land_table_object_49.inc"
+    mission_street_city_land_table_object_49_fields_0(&mission_street_city_scenery_model_63, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_50 = {
+#include "assets/stg17D/mission_street_city_land_table_object_50.inc"
+    mission_street_city_land_table_object_50_fields_0(&mission_street_city_scenery_model_64, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_51 = {
+#include "assets/stg17D/mission_street_city_land_table_object_51.inc"
+    mission_street_city_land_table_object_51_fields_0(&mission_street_city_scenery_model_64, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_52 = {
+#include "assets/stg17D/mission_street_city_land_table_object_52.inc"
+    mission_street_city_land_table_object_52_fields_0(&mission_street_city_scenery_model_64, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_53 = {
+#include "assets/stg17D/mission_street_city_land_table_object_53.inc"
+    mission_street_city_land_table_object_53_fields_0(&mission_street_city_scenery_model_74, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_54 = {
+#include "assets/stg17D/mission_street_city_land_table_object_54.inc"
+    mission_street_city_land_table_object_54_fields_0(&mission_street_city_scenery_model_75, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_55 = {
+#include "assets/stg17D/mission_street_city_land_table_object_55.inc"
+    mission_street_city_land_table_object_55_fields_0(&mission_street_city_scenery_model_76, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_56 = {
+#include "assets/stg17D/mission_street_city_land_table_object_56.inc"
+    mission_street_city_land_table_object_56_fields_0(&mission_street_city_scenery_model_94, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_57 = {
+#include "assets/stg17D/mission_street_city_land_table_object_57.inc"
+    mission_street_city_land_table_object_57_fields_0(&mission_street_city_scenery_model_94, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_58 = {
+#include "assets/stg17D/mission_street_city_land_table_object_58.inc"
+    mission_street_city_land_table_object_58_fields_0(&mission_street_city_scenery_model_94, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_59 = {
+#include "assets/stg17D/mission_street_city_land_table_object_59.inc"
+    mission_street_city_land_table_object_59_fields_0(&mission_street_city_scenery_model_94, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_60 = {
+#include "assets/stg17D/mission_street_city_land_table_object_60.inc"
+    mission_street_city_land_table_object_60_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_61 = {
+#include "assets/stg17D/mission_street_city_land_table_object_61.inc"
+    mission_street_city_land_table_object_61_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_62 = {
+#include "assets/stg17D/mission_street_city_land_table_object_62.inc"
+    mission_street_city_land_table_object_62_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_63 = {
+#include "assets/stg17D/mission_street_city_land_table_object_63.inc"
+    mission_street_city_land_table_object_63_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_64 = {
+#include "assets/stg17D/mission_street_city_land_table_object_64.inc"
+    mission_street_city_land_table_object_64_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_65 = {
+#include "assets/stg17D/mission_street_city_land_table_object_65.inc"
+    mission_street_city_land_table_object_65_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_66 = {
+#include "assets/stg17D/mission_street_city_land_table_object_66.inc"
+    mission_street_city_land_table_object_66_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_67 = {
+#include "assets/stg17D/mission_street_city_land_table_object_67.inc"
+    mission_street_city_land_table_object_67_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_68 = {
+#include "assets/stg17D/mission_street_city_land_table_object_68.inc"
+    mission_street_city_land_table_object_68_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_69 = {
+#include "assets/stg17D/mission_street_city_land_table_object_69.inc"
+    mission_street_city_land_table_object_69_fields_0(&mission_street_city_scenery_model_96, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_70 = {
+#include "assets/stg17D/mission_street_city_land_table_object_70.inc"
+    mission_street_city_land_table_object_70_fields_0(&mission_street_city_scenery_model_98, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_71 = {
+#include "assets/stg17D/mission_street_city_land_table_object_71.inc"
+    mission_street_city_land_table_object_71_fields_0(&mission_street_city_scenery_model_99, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_72 = {
+#include "assets/stg17D/mission_street_city_land_table_object_72.inc"
+    mission_street_city_land_table_object_72_fields_0(&mission_street_city_scenery_model_100, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_73 = {
+#include "assets/stg17D/mission_street_city_land_table_object_73.inc"
+    mission_street_city_land_table_object_73_fields_0(&mission_street_city_scenery_model_107, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_74 = {
+#include "assets/stg17D/mission_street_city_land_table_object_74.inc"
+    mission_street_city_land_table_object_74_fields_0(&mission_street_city_scenery_model_108, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_75 = {
+#include "assets/stg17D/mission_street_city_land_table_object_75.inc"
+    mission_street_city_land_table_object_75_fields_0(&mission_street_city_scenery_model_108, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_76 = {
+#include "assets/stg17D/mission_street_city_land_table_object_76.inc"
+    mission_street_city_land_table_object_76_fields_0(&mission_street_city_scenery_model_108, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_77 = {
+#include "assets/stg17D/mission_street_city_land_table_object_77.inc"
+    mission_street_city_land_table_object_77_fields_0(&mission_street_city_scenery_model_110, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_78 = {
+#include "assets/stg17D/mission_street_city_land_table_object_78.inc"
+    mission_street_city_land_table_object_78_fields_0(&mission_street_city_scenery_model_110, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_79 = {
+#include "assets/stg17D/mission_street_city_land_table_object_79.inc"
+    mission_street_city_land_table_object_79_fields_0(&mission_street_city_scenery_model_110, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_80 = {
+#include "assets/stg17D/mission_street_city_land_table_object_80.inc"
+    mission_street_city_land_table_object_80_fields_0(&mission_street_city_scenery_model_110, NULL, NULL)
+};
+
+NJS_OBJECT mission_street_city_land_table_object_81 = {
+#include "assets/stg17D/mission_street_city_land_table_object_81.inc"
+    mission_street_city_land_table_object_81_fields_0(&mission_street_city_scenery_model_110, NULL, NULL)
+};
+
+OBJ_LANDENTRY mission_street_city_land_table_land_entries[673] __attribute__((aligned(8))) = {
+#include "assets/stg17D/mission_street_city_land_table_land_entries.inc"
+    { mission_street_city_land_table_land_entries_fields_0((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_17, NULL) },
+    { mission_street_city_land_table_land_entries_fields_1((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_16, NULL) },
+    { mission_street_city_land_table_land_entries_fields_2((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_15, NULL) },
+    { mission_street_city_land_table_land_entries_fields_3((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_14, NULL) },
+    { mission_street_city_land_table_land_entries_fields_4((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_13, NULL) },
+    { mission_street_city_land_table_land_entries_fields_5((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_12, NULL) },
+    { mission_street_city_land_table_land_entries_fields_6((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_11, NULL) },
+    { mission_street_city_land_table_land_entries_fields_7((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_10, NULL) },
+    { mission_street_city_land_table_land_entries_fields_8((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_9, NULL) },
+    { mission_street_city_land_table_land_entries_fields_9((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_8, NULL) },
+    { mission_street_city_land_table_land_entries_fields_10((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_7, NULL) },
+    { mission_street_city_land_table_land_entries_fields_11((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_6, NULL) },
+    { mission_street_city_land_table_land_entries_fields_12((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_5, NULL) },
+    { mission_street_city_land_table_land_entries_fields_13((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_4, NULL) },
+    { mission_street_city_land_table_land_entries_fields_14((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_3, NULL) },
+    { mission_street_city_land_table_land_entries_fields_15((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_2, NULL) },
+    { mission_street_city_land_table_land_entries_fields_16((ANY_OBJECT*)&mission_street_city_land_table_geometry_object_1, NULL) },
+    { mission_street_city_land_table_land_entries_fields_17((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_462, NULL) },
+    { mission_street_city_land_table_land_entries_fields_18((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_461, NULL) },
+    { mission_street_city_land_table_land_entries_fields_19((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_460, NULL) },
+    { mission_street_city_land_table_land_entries_fields_20((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_459, NULL) },
+    { mission_street_city_land_table_land_entries_fields_21((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_458, NULL) },
+    { mission_street_city_land_table_land_entries_fields_22((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_457, NULL) },
+    { mission_street_city_land_table_land_entries_fields_23((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_456, NULL) },
+    { mission_street_city_land_table_land_entries_fields_24((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_455, NULL) },
+    { mission_street_city_land_table_land_entries_fields_25((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_454, NULL) },
+    { mission_street_city_land_table_land_entries_fields_26((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_453, NULL) },
+    { mission_street_city_land_table_land_entries_fields_27((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_452, NULL) },
+    { mission_street_city_land_table_land_entries_fields_28((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_451, NULL) },
+    { mission_street_city_land_table_land_entries_fields_29((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_450, NULL) },
+    { mission_street_city_land_table_land_entries_fields_30((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_449, NULL) },
+    { mission_street_city_land_table_land_entries_fields_31((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_448, NULL) },
+    { mission_street_city_land_table_land_entries_fields_32((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_447, NULL) },
+    { mission_street_city_land_table_land_entries_fields_33((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_446, NULL) },
+    { mission_street_city_land_table_land_entries_fields_34((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_445, NULL) },
+    { mission_street_city_land_table_land_entries_fields_35((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_444, NULL) },
+    { mission_street_city_land_table_land_entries_fields_36((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_443, NULL) },
+    { mission_street_city_land_table_land_entries_fields_37((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_442, NULL) },
+    { mission_street_city_land_table_land_entries_fields_38((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_441, NULL) },
+    { mission_street_city_land_table_land_entries_fields_39((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_440, NULL) },
+    { mission_street_city_land_table_land_entries_fields_40((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_439, NULL) },
+    { mission_street_city_land_table_land_entries_fields_41((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_438, NULL) },
+    { mission_street_city_land_table_land_entries_fields_42((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_437, NULL) },
+    { mission_street_city_land_table_land_entries_fields_43((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_436, NULL) },
+    { mission_street_city_land_table_land_entries_fields_44((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_435, NULL) },
+    { mission_street_city_land_table_land_entries_fields_45((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_434, NULL) },
+    { mission_street_city_land_table_land_entries_fields_46((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_433, NULL) },
+    { mission_street_city_land_table_land_entries_fields_47((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_432, NULL) },
+    { mission_street_city_land_table_land_entries_fields_48((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_431, NULL) },
+    { mission_street_city_land_table_land_entries_fields_49((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_430, NULL) },
+    { mission_street_city_land_table_land_entries_fields_50((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_429, NULL) },
+    { mission_street_city_land_table_land_entries_fields_51((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_428, NULL) },
+    { mission_street_city_land_table_land_entries_fields_52((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_427, NULL) },
+    { mission_street_city_land_table_land_entries_fields_53((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_426, NULL) },
+    { mission_street_city_land_table_land_entries_fields_54((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_425, NULL) },
+    { mission_street_city_land_table_land_entries_fields_55((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_424, NULL) },
+    { mission_street_city_land_table_land_entries_fields_56((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_423, NULL) },
+    { mission_street_city_land_table_land_entries_fields_57((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_422, NULL) },
+    { mission_street_city_land_table_land_entries_fields_58((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_421, NULL) },
+    { mission_street_city_land_table_land_entries_fields_59((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_420, NULL) },
+    { mission_street_city_land_table_land_entries_fields_60((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_419, NULL) },
+    { mission_street_city_land_table_land_entries_fields_61((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_418, NULL) },
+    { mission_street_city_land_table_land_entries_fields_62((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_417, NULL) },
+    { mission_street_city_land_table_land_entries_fields_63((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_416, NULL) },
+    { mission_street_city_land_table_land_entries_fields_64((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_415, NULL) },
+    { mission_street_city_land_table_land_entries_fields_65((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_414, NULL) },
+    { mission_street_city_land_table_land_entries_fields_66((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_413, NULL) },
+    { mission_street_city_land_table_land_entries_fields_67((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_412, NULL) },
+    { mission_street_city_land_table_land_entries_fields_68((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_411, NULL) },
+    { mission_street_city_land_table_land_entries_fields_69((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_410, NULL) },
+    { mission_street_city_land_table_land_entries_fields_70((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_409, NULL) },
+    { mission_street_city_land_table_land_entries_fields_71((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_408, NULL) },
+    { mission_street_city_land_table_land_entries_fields_72((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_407, NULL) },
+    { mission_street_city_land_table_land_entries_fields_73((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_406, NULL) },
+    { mission_street_city_land_table_land_entries_fields_74((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_405, NULL) },
+    { mission_street_city_land_table_land_entries_fields_75((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_404, NULL) },
+    { mission_street_city_land_table_land_entries_fields_76((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_403, NULL) },
+    { mission_street_city_land_table_land_entries_fields_77((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_402, NULL) },
+    { mission_street_city_land_table_land_entries_fields_78((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_401, NULL) },
+    { mission_street_city_land_table_land_entries_fields_79((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_400, NULL) },
+    { mission_street_city_land_table_land_entries_fields_80((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_399, NULL) },
+    { mission_street_city_land_table_land_entries_fields_81((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_398, NULL) },
+    { mission_street_city_land_table_land_entries_fields_82((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_397, NULL) },
+    { mission_street_city_land_table_land_entries_fields_83((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_396, NULL) },
+    { mission_street_city_land_table_land_entries_fields_84((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_395, NULL) },
+    { mission_street_city_land_table_land_entries_fields_85((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_394, NULL) },
+    { mission_street_city_land_table_land_entries_fields_86((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_393, NULL) },
+    { mission_street_city_land_table_land_entries_fields_87((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_392, NULL) },
+    { mission_street_city_land_table_land_entries_fields_88((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_391, NULL) },
+    { mission_street_city_land_table_land_entries_fields_89((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_390, NULL) },
+    { mission_street_city_land_table_land_entries_fields_90((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_89, NULL) },
+    { mission_street_city_land_table_land_entries_fields_91((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_88, NULL) },
+    { mission_street_city_land_table_land_entries_fields_92((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_87, NULL) },
+    { mission_street_city_land_table_land_entries_fields_93((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_389, NULL) },
+    { mission_street_city_land_table_land_entries_fields_94((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_388, NULL) },
+    { mission_street_city_land_table_land_entries_fields_95((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_387, NULL) },
+    { mission_street_city_land_table_land_entries_fields_96((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_86, NULL) },
+    { mission_street_city_land_table_land_entries_fields_97((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_386, NULL) },
+    { mission_street_city_land_table_land_entries_fields_98((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_385, NULL) },
+    { mission_street_city_land_table_land_entries_fields_99((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_384, NULL) },
+    { mission_street_city_land_table_land_entries_fields_100((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_383, NULL) },
+    { mission_street_city_land_table_land_entries_fields_101((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_382, NULL) },
+    { mission_street_city_land_table_land_entries_fields_102((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_381, NULL) },
+    { mission_street_city_land_table_land_entries_fields_103((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_380, NULL) },
+    { mission_street_city_land_table_land_entries_fields_104((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_379, NULL) },
+    { mission_street_city_land_table_land_entries_fields_105((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_378, NULL) },
+    { mission_street_city_land_table_land_entries_fields_106((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_377, NULL) },
+    { mission_street_city_land_table_land_entries_fields_107((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_376, NULL) },
+    { mission_street_city_land_table_land_entries_fields_108((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_375, NULL) },
+    { mission_street_city_land_table_land_entries_fields_109((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_374, NULL) },
+    { mission_street_city_land_table_land_entries_fields_110((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_373, NULL) },
+    { mission_street_city_land_table_land_entries_fields_111((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_372, NULL) },
+    { mission_street_city_land_table_land_entries_fields_112((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_371, NULL) },
+    { mission_street_city_land_table_land_entries_fields_113((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_85, NULL) },
+    { mission_street_city_land_table_land_entries_fields_114((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_370, NULL) },
+    { mission_street_city_land_table_land_entries_fields_115((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_369, NULL) },
+    { mission_street_city_land_table_land_entries_fields_116((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_368, NULL) },
+    { mission_street_city_land_table_land_entries_fields_117((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_367, NULL) },
+    { mission_street_city_land_table_land_entries_fields_118((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_366, NULL) },
+    { mission_street_city_land_table_land_entries_fields_119((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_365, NULL) },
+    { mission_street_city_land_table_land_entries_fields_120((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_364, NULL) },
+    { mission_street_city_land_table_land_entries_fields_121((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_363, NULL) },
+    { mission_street_city_land_table_land_entries_fields_122((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_84, NULL) },
+    { mission_street_city_land_table_land_entries_fields_123((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_83, NULL) },
+    { mission_street_city_land_table_land_entries_fields_124((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_362, NULL) },
+    { mission_street_city_land_table_land_entries_fields_125((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_361, NULL) },
+    { mission_street_city_land_table_land_entries_fields_126((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_360, NULL) },
+    { mission_street_city_land_table_land_entries_fields_127((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_82, NULL) },
+    { mission_street_city_land_table_land_entries_fields_128((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_359, NULL) },
+    { mission_street_city_land_table_land_entries_fields_129((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_358, NULL) },
+    { mission_street_city_land_table_land_entries_fields_130((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_357, NULL) },
+    { mission_street_city_land_table_land_entries_fields_131((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_356, NULL) },
+    { mission_street_city_land_table_land_entries_fields_132((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_355, NULL) },
+    { mission_street_city_land_table_land_entries_fields_133((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_81, NULL) },
+    { mission_street_city_land_table_land_entries_fields_134((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_354, NULL) },
+    { mission_street_city_land_table_land_entries_fields_135((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_80, NULL) },
+    { mission_street_city_land_table_land_entries_fields_136((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_353, NULL) },
+    { mission_street_city_land_table_land_entries_fields_137((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_352, NULL) },
+    { mission_street_city_land_table_land_entries_fields_138((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_351, NULL) },
+    { mission_street_city_land_table_land_entries_fields_139((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_350, NULL) },
+    { mission_street_city_land_table_land_entries_fields_140((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_79, NULL) },
+    { mission_street_city_land_table_land_entries_fields_141((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_349, NULL) },
+    { mission_street_city_land_table_land_entries_fields_142((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_348, NULL) },
+    { mission_street_city_land_table_land_entries_fields_143((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_347, NULL) },
+    { mission_street_city_land_table_land_entries_fields_144((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_346, NULL) },
+    { mission_street_city_land_table_land_entries_fields_145((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_78, NULL) },
+    { mission_street_city_land_table_land_entries_fields_146((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_345, NULL) },
+    { mission_street_city_land_table_land_entries_fields_147((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_344, NULL) },
+    { mission_street_city_land_table_land_entries_fields_148((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_343, NULL) },
+    { mission_street_city_land_table_land_entries_fields_149((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_342, NULL) },
+    { mission_street_city_land_table_land_entries_fields_150((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_341, NULL) },
+    { mission_street_city_land_table_land_entries_fields_151((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_340, NULL) },
+    { mission_street_city_land_table_land_entries_fields_152((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_77, NULL) },
+    { mission_street_city_land_table_land_entries_fields_153((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_339, NULL) },
+    { mission_street_city_land_table_land_entries_fields_154((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_338, NULL) },
+    { mission_street_city_land_table_land_entries_fields_155((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_337, NULL) },
+    { mission_street_city_land_table_land_entries_fields_156((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_336, NULL) },
+    { mission_street_city_land_table_land_entries_fields_157((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_335, NULL) },
+    { mission_street_city_land_table_land_entries_fields_158((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_334, NULL) },
+    { mission_street_city_land_table_land_entries_fields_159((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_333, NULL) },
+    { mission_street_city_land_table_land_entries_fields_160((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_332, NULL) },
+    { mission_street_city_land_table_land_entries_fields_161((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_331, NULL) },
+    { mission_street_city_land_table_land_entries_fields_162((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_330, NULL) },
+    { mission_street_city_land_table_land_entries_fields_163((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_329, NULL) },
+    { mission_street_city_land_table_land_entries_fields_164((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_328, NULL) },
+    { mission_street_city_land_table_land_entries_fields_165((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_327, NULL) },
+    { mission_street_city_land_table_land_entries_fields_166((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_326, NULL) },
+    { mission_street_city_land_table_land_entries_fields_167((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_325, NULL) },
+    { mission_street_city_land_table_land_entries_fields_168((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_324, NULL) },
+    { mission_street_city_land_table_land_entries_fields_169((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_323, NULL) },
+    { mission_street_city_land_table_land_entries_fields_170((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_322, NULL) },
+    { mission_street_city_land_table_land_entries_fields_171((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_321, NULL) },
+    { mission_street_city_land_table_land_entries_fields_172((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_320, NULL) },
+    { mission_street_city_land_table_land_entries_fields_173((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_319, NULL) },
+    { mission_street_city_land_table_land_entries_fields_174((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_318, NULL) },
+    { mission_street_city_land_table_land_entries_fields_175((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_317, NULL) },
+    { mission_street_city_land_table_land_entries_fields_176((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_316, NULL) },
+    { mission_street_city_land_table_land_entries_fields_177((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_315, NULL) },
+    { mission_street_city_land_table_land_entries_fields_178((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_314, NULL) },
+    { mission_street_city_land_table_land_entries_fields_179((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_313, NULL) },
+    { mission_street_city_land_table_land_entries_fields_180((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_312, NULL) },
+    { mission_street_city_land_table_land_entries_fields_181((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_311, NULL) },
+    { mission_street_city_land_table_land_entries_fields_182((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_310, NULL) },
+    { mission_street_city_land_table_land_entries_fields_183((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_309, NULL) },
+    { mission_street_city_land_table_land_entries_fields_184((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_308, NULL) },
+    { mission_street_city_land_table_land_entries_fields_185((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_76, NULL) },
+    { mission_street_city_land_table_land_entries_fields_186((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_307, NULL) },
+    { mission_street_city_land_table_land_entries_fields_187((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_306, NULL) },
+    { mission_street_city_land_table_land_entries_fields_188((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_305, NULL) },
+    { mission_street_city_land_table_land_entries_fields_189((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_304, NULL) },
+    { mission_street_city_land_table_land_entries_fields_190((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_75, NULL) },
+    { mission_street_city_land_table_land_entries_fields_191((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_303, NULL) },
+    { mission_street_city_land_table_land_entries_fields_192((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_302, NULL) },
+    { mission_street_city_land_table_land_entries_fields_193((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_74, NULL) },
+    { mission_street_city_land_table_land_entries_fields_194((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_73, NULL) },
+    { mission_street_city_land_table_land_entries_fields_195((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_301, NULL) },
+    { mission_street_city_land_table_land_entries_fields_196((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_300, NULL) },
+    { mission_street_city_land_table_land_entries_fields_197((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_299, NULL) },
+    { mission_street_city_land_table_land_entries_fields_198((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_298, NULL) },
+    { mission_street_city_land_table_land_entries_fields_199((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_297, NULL) },
+    { mission_street_city_land_table_land_entries_fields_200((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_296, NULL) },
+    { mission_street_city_land_table_land_entries_fields_201((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_295, NULL) },
+    { mission_street_city_land_table_land_entries_fields_202((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_294, NULL) },
+    { mission_street_city_land_table_land_entries_fields_203((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_293, NULL) },
+    { mission_street_city_land_table_land_entries_fields_204((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_292, NULL) },
+    { mission_street_city_land_table_land_entries_fields_205((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_291, NULL) },
+    { mission_street_city_land_table_land_entries_fields_206((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_290, NULL) },
+    { mission_street_city_land_table_land_entries_fields_207((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_289, NULL) },
+    { mission_street_city_land_table_land_entries_fields_208((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_288, NULL) },
+    { mission_street_city_land_table_land_entries_fields_209((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_287, NULL) },
+    { mission_street_city_land_table_land_entries_fields_210((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_286, NULL) },
+    { mission_street_city_land_table_land_entries_fields_211((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_285, NULL) },
+    { mission_street_city_land_table_land_entries_fields_212((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_284, NULL) },
+    { mission_street_city_land_table_land_entries_fields_213((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_283, NULL) },
+    { mission_street_city_land_table_land_entries_fields_214((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_282, NULL) },
+    { mission_street_city_land_table_land_entries_fields_215((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_281, NULL) },
+    { mission_street_city_land_table_land_entries_fields_216((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_280, NULL) },
+    { mission_street_city_land_table_land_entries_fields_217((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_279, NULL) },
+    { mission_street_city_land_table_land_entries_fields_218((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_72, NULL) },
+    { mission_street_city_land_table_land_entries_fields_219((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_278, NULL) },
+    { mission_street_city_land_table_land_entries_fields_220((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_277, NULL) },
+    { mission_street_city_land_table_land_entries_fields_221((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_276, NULL) },
+    { mission_street_city_land_table_land_entries_fields_222((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_71, NULL) },
+    { mission_street_city_land_table_land_entries_fields_223((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_275, NULL) },
+    { mission_street_city_land_table_land_entries_fields_224((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_274, NULL) },
+    { mission_street_city_land_table_land_entries_fields_225((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_273, NULL) },
+    { mission_street_city_land_table_land_entries_fields_226((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_70, NULL) },
+    { mission_street_city_land_table_land_entries_fields_227((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_272, NULL) },
+    { mission_street_city_land_table_land_entries_fields_228((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_69, NULL) },
+    { mission_street_city_land_table_land_entries_fields_229((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_68, NULL) },
+    { mission_street_city_land_table_land_entries_fields_230((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_271, NULL) },
+    { mission_street_city_land_table_land_entries_fields_231((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_270, NULL) },
+    { mission_street_city_land_table_land_entries_fields_232((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_67, NULL) },
+    { mission_street_city_land_table_land_entries_fields_233((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_269, NULL) },
+    { mission_street_city_land_table_land_entries_fields_234((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_268, NULL) },
+    { mission_street_city_land_table_land_entries_fields_235((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_267, NULL) },
+    { mission_street_city_land_table_land_entries_fields_236((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_66, NULL) },
+    { mission_street_city_land_table_land_entries_fields_237((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_266, NULL) },
+    { mission_street_city_land_table_land_entries_fields_238((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_265, NULL) },
+    { mission_street_city_land_table_land_entries_fields_239((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_65, NULL) },
+    { mission_street_city_land_table_land_entries_fields_240((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_64, NULL) },
+    { mission_street_city_land_table_land_entries_fields_241((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_63, NULL) },
+    { mission_street_city_land_table_land_entries_fields_242((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_264, NULL) },
+    { mission_street_city_land_table_land_entries_fields_243((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_263, NULL) },
+    { mission_street_city_land_table_land_entries_fields_244((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_62, NULL) },
+    { mission_street_city_land_table_land_entries_fields_245((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_262, NULL) },
+    { mission_street_city_land_table_land_entries_fields_246((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_261, NULL) },
+    { mission_street_city_land_table_land_entries_fields_247((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_260, NULL) },
+    { mission_street_city_land_table_land_entries_fields_248((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_61, NULL) },
+    { mission_street_city_land_table_land_entries_fields_249((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_259, NULL) },
+    { mission_street_city_land_table_land_entries_fields_250((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_258, NULL) },
+    { mission_street_city_land_table_land_entries_fields_251((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_60, NULL) },
+    { mission_street_city_land_table_land_entries_fields_252((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_257, NULL) },
+    { mission_street_city_land_table_land_entries_fields_253((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_256, NULL) },
+    { mission_street_city_land_table_land_entries_fields_254((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_255, NULL) },
+    { mission_street_city_land_table_land_entries_fields_255((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_254, NULL) },
+    { mission_street_city_land_table_land_entries_fields_256((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_253, NULL) },
+    { mission_street_city_land_table_land_entries_fields_257((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_252, NULL) },
+    { mission_street_city_land_table_land_entries_fields_258((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_251, NULL) },
+    { mission_street_city_land_table_land_entries_fields_259((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_250, NULL) },
+    { mission_street_city_land_table_land_entries_fields_260((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_249, NULL) },
+    { mission_street_city_land_table_land_entries_fields_261((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_248, NULL) },
+    { mission_street_city_land_table_land_entries_fields_262((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_247, NULL) },
+    { mission_street_city_land_table_land_entries_fields_263((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_59, NULL) },
+    { mission_street_city_land_table_land_entries_fields_264((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_246, NULL) },
+    { mission_street_city_land_table_land_entries_fields_265((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_58, NULL) },
+    { mission_street_city_land_table_land_entries_fields_266((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_245, NULL) },
+    { mission_street_city_land_table_land_entries_fields_267((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_244, NULL) },
+    { mission_street_city_land_table_land_entries_fields_268((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_243, NULL) },
+    { mission_street_city_land_table_land_entries_fields_269((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_242, NULL) },
+    { mission_street_city_land_table_land_entries_fields_270((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_241, NULL) },
+    { mission_street_city_land_table_land_entries_fields_271((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_240, NULL) },
+    { mission_street_city_land_table_land_entries_fields_272((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_57, NULL) },
+    { mission_street_city_land_table_land_entries_fields_273((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_56, NULL) },
+    { mission_street_city_land_table_land_entries_fields_274((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_55, NULL) },
+    { mission_street_city_land_table_land_entries_fields_275((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_239, NULL) },
+    { mission_street_city_land_table_land_entries_fields_276((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_238, NULL) },
+    { mission_street_city_land_table_land_entries_fields_277((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_237, NULL) },
+    { mission_street_city_land_table_land_entries_fields_278((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_236, NULL) },
+    { mission_street_city_land_table_land_entries_fields_279((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_235, NULL) },
+    { mission_street_city_land_table_land_entries_fields_280((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_234, NULL) },
+    { mission_street_city_land_table_land_entries_fields_281((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_233, NULL) },
+    { mission_street_city_land_table_land_entries_fields_282((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_232, NULL) },
+    { mission_street_city_land_table_land_entries_fields_283((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_231, NULL) },
+    { mission_street_city_land_table_land_entries_fields_284((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_230, NULL) },
+    { mission_street_city_land_table_land_entries_fields_285((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_54, NULL) },
+    { mission_street_city_land_table_land_entries_fields_286((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_53, NULL) },
+    { mission_street_city_land_table_land_entries_fields_287((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_229, NULL) },
+    { mission_street_city_land_table_land_entries_fields_288((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_228, NULL) },
+    { mission_street_city_land_table_land_entries_fields_289((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_227, NULL) },
+    { mission_street_city_land_table_land_entries_fields_290((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_226, NULL) },
+    { mission_street_city_land_table_land_entries_fields_291((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_225, NULL) },
+    { mission_street_city_land_table_land_entries_fields_292((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_224, NULL) },
+    { mission_street_city_land_table_land_entries_fields_293((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_52, NULL) },
+    { mission_street_city_land_table_land_entries_fields_294((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_51, NULL) },
+    { mission_street_city_land_table_land_entries_fields_295((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_223, NULL) },
+    { mission_street_city_land_table_land_entries_fields_296((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_222, NULL) },
+    { mission_street_city_land_table_land_entries_fields_297((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_221, NULL) },
+    { mission_street_city_land_table_land_entries_fields_298((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_220, NULL) },
+    { mission_street_city_land_table_land_entries_fields_299((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_219, NULL) },
+    { mission_street_city_land_table_land_entries_fields_300((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_218, NULL) },
+    { mission_street_city_land_table_land_entries_fields_301((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_217, NULL) },
+    { mission_street_city_land_table_land_entries_fields_302((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_216, NULL) },
+    { mission_street_city_land_table_land_entries_fields_303((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_50, NULL) },
+    { mission_street_city_land_table_land_entries_fields_304((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_49, NULL) },
+    { mission_street_city_land_table_land_entries_fields_305((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_48, NULL) },
+    { mission_street_city_land_table_land_entries_fields_306((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_215, NULL) },
+    { mission_street_city_land_table_land_entries_fields_307((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_47, NULL) },
+    { mission_street_city_land_table_land_entries_fields_308((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_214, NULL) },
+    { mission_street_city_land_table_land_entries_fields_309((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_46, NULL) },
+    { mission_street_city_land_table_land_entries_fields_310((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_213, NULL) },
+    { mission_street_city_land_table_land_entries_fields_311((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_45, NULL) },
+    { mission_street_city_land_table_land_entries_fields_312((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_44, NULL) },
+    { mission_street_city_land_table_land_entries_fields_313((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_212, NULL) },
+    { mission_street_city_land_table_land_entries_fields_314((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_211, NULL) },
+    { mission_street_city_land_table_land_entries_fields_315((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_210, NULL) },
+    { mission_street_city_land_table_land_entries_fields_316((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_209, NULL) },
+    { mission_street_city_land_table_land_entries_fields_317((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_208, NULL) },
+    { mission_street_city_land_table_land_entries_fields_318((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_207, NULL) },
+    { mission_street_city_land_table_land_entries_fields_319((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_206, NULL) },
+    { mission_street_city_land_table_land_entries_fields_320((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_205, NULL) },
+    { mission_street_city_land_table_land_entries_fields_321((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_204, NULL) },
+    { mission_street_city_land_table_land_entries_fields_322((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_203, NULL) },
+    { mission_street_city_land_table_land_entries_fields_323((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_202, NULL) },
+    { mission_street_city_land_table_land_entries_fields_324((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_201, NULL) },
+    { mission_street_city_land_table_land_entries_fields_325((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_200, NULL) },
+    { mission_street_city_land_table_land_entries_fields_326((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_43, NULL) },
+    { mission_street_city_land_table_land_entries_fields_327((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_199, NULL) },
+    { mission_street_city_land_table_land_entries_fields_328((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_198, NULL) },
+    { mission_street_city_land_table_land_entries_fields_329((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_197, NULL) },
+    { mission_street_city_land_table_land_entries_fields_330((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_42, NULL) },
+    { mission_street_city_land_table_land_entries_fields_331((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_196, NULL) },
+    { mission_street_city_land_table_land_entries_fields_332((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_195, NULL) },
+    { mission_street_city_land_table_land_entries_fields_333((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_194, NULL) },
+    { mission_street_city_land_table_land_entries_fields_334((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_193, NULL) },
+    { mission_street_city_land_table_land_entries_fields_335((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_192, NULL) },
+    { mission_street_city_land_table_land_entries_fields_336((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_191, NULL) },
+    { mission_street_city_land_table_land_entries_fields_337((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_190, NULL) },
+    { mission_street_city_land_table_land_entries_fields_338((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_189, NULL) },
+    { mission_street_city_land_table_land_entries_fields_339((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_188, NULL) },
+    { mission_street_city_land_table_land_entries_fields_340((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_187, NULL) },
+    { mission_street_city_land_table_land_entries_fields_341((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_186, NULL) },
+    { mission_street_city_land_table_land_entries_fields_342((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_185, NULL) },
+    { mission_street_city_land_table_land_entries_fields_343((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_184, NULL) },
+    { mission_street_city_land_table_land_entries_fields_344((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_183, NULL) },
+    { mission_street_city_land_table_land_entries_fields_345((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_182, NULL) },
+    { mission_street_city_land_table_land_entries_fields_346((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_181, NULL) },
+    { mission_street_city_land_table_land_entries_fields_347((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_180, NULL) },
+    { mission_street_city_land_table_land_entries_fields_348((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_179, NULL) },
+    { mission_street_city_land_table_land_entries_fields_349((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_178, NULL) },
+    { mission_street_city_land_table_land_entries_fields_350((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_177, NULL) },
+    { mission_street_city_land_table_land_entries_fields_351((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_176, NULL) },
+    { mission_street_city_land_table_land_entries_fields_352((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_175, NULL) },
+    { mission_street_city_land_table_land_entries_fields_353((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_174, NULL) },
+    { mission_street_city_land_table_land_entries_fields_354((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_173, NULL) },
+    { mission_street_city_land_table_land_entries_fields_355((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_172, NULL) },
+    { mission_street_city_land_table_land_entries_fields_356((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_171, NULL) },
+    { mission_street_city_land_table_land_entries_fields_357((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_170, NULL) },
+    { mission_street_city_land_table_land_entries_fields_358((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_169, NULL) },
+    { mission_street_city_land_table_land_entries_fields_359((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_168, NULL) },
+    { mission_street_city_land_table_land_entries_fields_360((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_167, NULL) },
+    { mission_street_city_land_table_land_entries_fields_361((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_166, NULL) },
+    { mission_street_city_land_table_land_entries_fields_362((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_165, NULL) },
+    { mission_street_city_land_table_land_entries_fields_363((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_164, NULL) },
+    { mission_street_city_land_table_land_entries_fields_364((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_163, NULL) },
+    { mission_street_city_land_table_land_entries_fields_365((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_162, NULL) },
+    { mission_street_city_land_table_land_entries_fields_366((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_161, NULL) },
+    { mission_street_city_land_table_land_entries_fields_367((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_160, NULL) },
+    { mission_street_city_land_table_land_entries_fields_368((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_159, NULL) },
+    { mission_street_city_land_table_land_entries_fields_369((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_158, NULL) },
+    { mission_street_city_land_table_land_entries_fields_370((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_157, NULL) },
+    { mission_street_city_land_table_land_entries_fields_371((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_41, NULL) },
+    { mission_street_city_land_table_land_entries_fields_372((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_156, NULL) },
+    { mission_street_city_land_table_land_entries_fields_373((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_155, NULL) },
+    { mission_street_city_land_table_land_entries_fields_374((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_154, NULL) },
+    { mission_street_city_land_table_land_entries_fields_375((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_153, NULL) },
+    { mission_street_city_land_table_land_entries_fields_376((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_40, NULL) },
+    { mission_street_city_land_table_land_entries_fields_377((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_39, NULL) },
+    { mission_street_city_land_table_land_entries_fields_378((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_38, NULL) },
+    { mission_street_city_land_table_land_entries_fields_379((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_37, NULL) },
+    { mission_street_city_land_table_land_entries_fields_380((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_36, NULL) },
+    { mission_street_city_land_table_land_entries_fields_381((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_35, NULL) },
+    { mission_street_city_land_table_land_entries_fields_382((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_34, NULL) },
+    { mission_street_city_land_table_land_entries_fields_383((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_33, NULL) },
+    { mission_street_city_land_table_land_entries_fields_384((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_32, NULL) },
+    { mission_street_city_land_table_land_entries_fields_385((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_31, NULL) },
+    { mission_street_city_land_table_land_entries_fields_386((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_152, NULL) },
+    { mission_street_city_land_table_land_entries_fields_387((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_151, NULL) },
+    { mission_street_city_land_table_land_entries_fields_388((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_150, NULL) },
+    { mission_street_city_land_table_land_entries_fields_389((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_149, NULL) },
+    { mission_street_city_land_table_land_entries_fields_390((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_30, NULL) },
+    { mission_street_city_land_table_land_entries_fields_391((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_29, NULL) },
+    { mission_street_city_land_table_land_entries_fields_392((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_148, NULL) },
+    { mission_street_city_land_table_land_entries_fields_393((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_147, NULL) },
+    { mission_street_city_land_table_land_entries_fields_394((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_146, NULL) },
+    { mission_street_city_land_table_land_entries_fields_395((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_28, NULL) },
+    { mission_street_city_land_table_land_entries_fields_396((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_27, NULL) },
+    { mission_street_city_land_table_land_entries_fields_397((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_26, NULL) },
+    { mission_street_city_land_table_land_entries_fields_398((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_25, NULL) },
+    { mission_street_city_land_table_land_entries_fields_399((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_24, NULL) },
+    { mission_street_city_land_table_land_entries_fields_400((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_23, NULL) },
+    { mission_street_city_land_table_land_entries_fields_401((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_145, NULL) },
+    { mission_street_city_land_table_land_entries_fields_402((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_144, NULL) },
+    { mission_street_city_land_table_land_entries_fields_403((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_143, NULL) },
+    { mission_street_city_land_table_land_entries_fields_404((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_22, NULL) },
+    { mission_street_city_land_table_land_entries_fields_405((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_142, NULL) },
+    { mission_street_city_land_table_land_entries_fields_406((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_141, NULL) },
+    { mission_street_city_land_table_land_entries_fields_407((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_21, NULL) },
+    { mission_street_city_land_table_land_entries_fields_408((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_140, NULL) },
+    { mission_street_city_land_table_land_entries_fields_409((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_139, NULL) },
+    { mission_street_city_land_table_land_entries_fields_410((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_138, NULL) },
+    { mission_street_city_land_table_land_entries_fields_411((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_137, NULL) },
+    { mission_street_city_land_table_land_entries_fields_412((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_136, NULL) },
+    { mission_street_city_land_table_land_entries_fields_413((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_135, NULL) },
+    { mission_street_city_land_table_land_entries_fields_414((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_20, NULL) },
+    { mission_street_city_land_table_land_entries_fields_415((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_134, NULL) },
+    { mission_street_city_land_table_land_entries_fields_416((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_133, NULL) },
+    { mission_street_city_land_table_land_entries_fields_417((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_132, NULL) },
+    { mission_street_city_land_table_land_entries_fields_418((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_131, NULL) },
+    { mission_street_city_land_table_land_entries_fields_419((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_130, NULL) },
+    { mission_street_city_land_table_land_entries_fields_420((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_129, NULL) },
+    { mission_street_city_land_table_land_entries_fields_421((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_128, NULL) },
+    { mission_street_city_land_table_land_entries_fields_422((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_127, NULL) },
+    { mission_street_city_land_table_land_entries_fields_423((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_19, NULL) },
+    { mission_street_city_land_table_land_entries_fields_424((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_18, NULL) },
+    { mission_street_city_land_table_land_entries_fields_425((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_126, NULL) },
+    { mission_street_city_land_table_land_entries_fields_426((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_125, NULL) },
+    { mission_street_city_land_table_land_entries_fields_427((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_124, NULL) },
+    { mission_street_city_land_table_land_entries_fields_428((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_123, NULL) },
+    { mission_street_city_land_table_land_entries_fields_429((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_122, NULL) },
+    { mission_street_city_land_table_land_entries_fields_430((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_121, NULL) },
+    { mission_street_city_land_table_land_entries_fields_431((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_17, NULL) },
+    { mission_street_city_land_table_land_entries_fields_432((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_120, NULL) },
+    { mission_street_city_land_table_land_entries_fields_433((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_119, NULL) },
+    { mission_street_city_land_table_land_entries_fields_434((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_118, NULL) },
+    { mission_street_city_land_table_land_entries_fields_435((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_117, NULL) },
+    { mission_street_city_land_table_land_entries_fields_436((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_116, NULL) },
+    { mission_street_city_land_table_land_entries_fields_437((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_115, NULL) },
+    { mission_street_city_land_table_land_entries_fields_438((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_114, NULL) },
+    { mission_street_city_land_table_land_entries_fields_439((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_113, NULL) },
+    { mission_street_city_land_table_land_entries_fields_440((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_112, NULL) },
+    { mission_street_city_land_table_land_entries_fields_441((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_111, NULL) },
+    { mission_street_city_land_table_land_entries_fields_442((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_110, NULL) },
+    { mission_street_city_land_table_land_entries_fields_443((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_16, NULL) },
+    { mission_street_city_land_table_land_entries_fields_444((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_109, NULL) },
+    { mission_street_city_land_table_land_entries_fields_445((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_15, NULL) },
+    { mission_street_city_land_table_land_entries_fields_446((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_14, NULL) },
+    { mission_street_city_land_table_land_entries_fields_447((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_13, NULL) },
+    { mission_street_city_land_table_land_entries_fields_448((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_108, NULL) },
+    { mission_street_city_land_table_land_entries_fields_449((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_107, NULL) },
+    { mission_street_city_land_table_land_entries_fields_450((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_106, NULL) },
+    { mission_street_city_land_table_land_entries_fields_451((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_105, NULL) },
+    { mission_street_city_land_table_land_entries_fields_452((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_104, NULL) },
+    { mission_street_city_land_table_land_entries_fields_453((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_103, NULL) },
+    { mission_street_city_land_table_land_entries_fields_454((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_102, NULL) },
+    { mission_street_city_land_table_land_entries_fields_455((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_101, NULL) },
+    { mission_street_city_land_table_land_entries_fields_456((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_100, NULL) },
+    { mission_street_city_land_table_land_entries_fields_457((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_99, NULL) },
+    { mission_street_city_land_table_land_entries_fields_458((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_98, NULL) },
+    { mission_street_city_land_table_land_entries_fields_459((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_97, NULL) },
+    { mission_street_city_land_table_land_entries_fields_460((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_96, NULL) },
+    { mission_street_city_land_table_land_entries_fields_461((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_95, NULL) },
+    { mission_street_city_land_table_land_entries_fields_462((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_12, NULL) },
+    { mission_street_city_land_table_land_entries_fields_463((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_11, NULL) },
+    { mission_street_city_land_table_land_entries_fields_464((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_10, NULL) },
+    { mission_street_city_land_table_land_entries_fields_465((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_9, NULL) },
+    { mission_street_city_land_table_land_entries_fields_466((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_94, NULL) },
+    { mission_street_city_land_table_land_entries_fields_467((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_93, NULL) },
+    { mission_street_city_land_table_land_entries_fields_468((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_92, NULL) },
+    { mission_street_city_land_table_land_entries_fields_469((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_91, NULL) },
+    { mission_street_city_land_table_land_entries_fields_470((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_90, NULL) },
+    { mission_street_city_land_table_land_entries_fields_471((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_8, NULL) },
+    { mission_street_city_land_table_land_entries_fields_472((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_7, NULL) },
+    { mission_street_city_land_table_land_entries_fields_473((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_6, NULL) },
+    { mission_street_city_land_table_land_entries_fields_474((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_5, NULL) },
+    { mission_street_city_land_table_land_entries_fields_475((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_4, NULL) },
+    { mission_street_city_land_table_land_entries_fields_476((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_3, NULL) },
+    { mission_street_city_land_table_land_entries_fields_477((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_2, NULL) },
+    { mission_street_city_land_table_land_entries_fields_478((ANY_OBJECT*)&mission_street_city_scenery_geometry_object_1, NULL) },
+    { mission_street_city_land_table_land_entries_fields_479((ANY_OBJECT*)&mission_street_city_scenery_object_1, NULL) },
+    { mission_street_city_land_table_land_entries_fields_480((ANY_OBJECT*)&mission_street_city_scenery_object_2, NULL) },
+    { mission_street_city_land_table_land_entries_fields_481((ANY_OBJECT*)&mission_street_city_land_table_object_1, NULL) },
+    { mission_street_city_land_table_land_entries_fields_482((ANY_OBJECT*)&mission_street_city_land_table_object_2, NULL) },
+    { mission_street_city_land_table_land_entries_fields_483((ANY_OBJECT*)&mission_street_city_scenery_object_3, NULL) },
+    { mission_street_city_land_table_land_entries_fields_484((ANY_OBJECT*)&mission_street_city_land_table_object_3, NULL) },
+    { mission_street_city_land_table_land_entries_fields_485((ANY_OBJECT*)&mission_street_city_land_table_object_4, NULL) },
+    { mission_street_city_land_table_land_entries_fields_486((ANY_OBJECT*)&mission_street_city_land_table_object_5, NULL) },
+    { mission_street_city_land_table_land_entries_fields_487((ANY_OBJECT*)&mission_street_city_land_table_object_6, NULL) },
+    { mission_street_city_land_table_land_entries_fields_488((ANY_OBJECT*)&mission_street_city_scenery_object_4, NULL) },
+    { mission_street_city_land_table_land_entries_fields_489((ANY_OBJECT*)&mission_street_city_scenery_object_5, NULL) },
+    { mission_street_city_land_table_land_entries_fields_490((ANY_OBJECT*)&mission_street_city_scenery_object_6, NULL) },
+    { mission_street_city_land_table_land_entries_fields_491((ANY_OBJECT*)&mission_street_city_land_table_object_7, NULL) },
+    { mission_street_city_land_table_land_entries_fields_492((ANY_OBJECT*)&mission_street_city_land_table_object_8, NULL) },
+    { mission_street_city_land_table_land_entries_fields_493((ANY_OBJECT*)&mission_street_city_land_table_object_9, NULL) },
+    { mission_street_city_land_table_land_entries_fields_494((ANY_OBJECT*)&mission_street_city_scenery_object_7, NULL) },
+    { mission_street_city_land_table_land_entries_fields_495((ANY_OBJECT*)&mission_street_city_scenery_object_8, NULL) },
+    { mission_street_city_land_table_land_entries_fields_496((ANY_OBJECT*)&mission_street_city_scenery_object_9, NULL) },
+    { mission_street_city_land_table_land_entries_fields_497((ANY_OBJECT*)&mission_street_city_land_table_object_10, NULL) },
+    { mission_street_city_land_table_land_entries_fields_498((ANY_OBJECT*)&mission_street_city_scenery_object_10, NULL) },
+    { mission_street_city_land_table_land_entries_fields_499((ANY_OBJECT*)&mission_street_city_scenery_object_11, NULL) },
+    { mission_street_city_land_table_land_entries_fields_500((ANY_OBJECT*)&mission_street_city_scenery_object_12, NULL) },
+    { mission_street_city_land_table_land_entries_fields_501((ANY_OBJECT*)&mission_street_city_scenery_object_13, NULL) },
+    { mission_street_city_land_table_land_entries_fields_502((ANY_OBJECT*)&mission_street_city_scenery_object_14, NULL) },
+    { mission_street_city_land_table_land_entries_fields_503((ANY_OBJECT*)&mission_street_city_scenery_object_15, NULL) },
+    { mission_street_city_land_table_land_entries_fields_504((ANY_OBJECT*)&mission_street_city_scenery_object_16, NULL) },
+    { mission_street_city_land_table_land_entries_fields_505((ANY_OBJECT*)&mission_street_city_scenery_object_17, NULL) },
+    { mission_street_city_land_table_land_entries_fields_506((ANY_OBJECT*)&mission_street_city_scenery_object_18, NULL) },
+    { mission_street_city_land_table_land_entries_fields_507((ANY_OBJECT*)&mission_street_city_scenery_object_19, NULL) },
+    { mission_street_city_land_table_land_entries_fields_508((ANY_OBJECT*)&mission_street_city_scenery_object_20, NULL) },
+    { mission_street_city_land_table_land_entries_fields_509((ANY_OBJECT*)&mission_street_city_scenery_object_21, NULL) },
+    { mission_street_city_land_table_land_entries_fields_510((ANY_OBJECT*)&mission_street_city_land_table_object_11, NULL) },
+    { mission_street_city_land_table_land_entries_fields_511((ANY_OBJECT*)&mission_street_city_scenery_object_22, NULL) },
+    { mission_street_city_land_table_land_entries_fields_512((ANY_OBJECT*)&mission_street_city_land_table_object_12, NULL) },
+    { mission_street_city_land_table_land_entries_fields_513((ANY_OBJECT*)&mission_street_city_scenery_object_23, NULL) },
+    { mission_street_city_land_table_land_entries_fields_514((ANY_OBJECT*)&mission_street_city_scenery_object_24, NULL) },
+    { mission_street_city_land_table_land_entries_fields_515((ANY_OBJECT*)&mission_street_city_scenery_object_25, NULL) },
+    { mission_street_city_land_table_land_entries_fields_516((ANY_OBJECT*)&mission_street_city_scenery_object_26, NULL) },
+    { mission_street_city_land_table_land_entries_fields_517((ANY_OBJECT*)&mission_street_city_scenery_object_27, NULL) },
+    { mission_street_city_land_table_land_entries_fields_518((ANY_OBJECT*)&mission_street_city_scenery_object_28, NULL) },
+    { mission_street_city_land_table_land_entries_fields_519((ANY_OBJECT*)&mission_street_city_scenery_object_29, NULL) },
+    { mission_street_city_land_table_land_entries_fields_520((ANY_OBJECT*)&mission_street_city_scenery_object_30, NULL) },
+    { mission_street_city_land_table_land_entries_fields_521((ANY_OBJECT*)&mission_street_city_land_table_object_13, NULL) },
+    { mission_street_city_land_table_land_entries_fields_522((ANY_OBJECT*)&mission_street_city_land_table_object_14, NULL) },
+    { mission_street_city_land_table_land_entries_fields_523((ANY_OBJECT*)&mission_street_city_land_table_object_15, NULL) },
+    { mission_street_city_land_table_land_entries_fields_524((ANY_OBJECT*)&mission_street_city_land_table_object_16, NULL) },
+    { mission_street_city_land_table_land_entries_fields_525((ANY_OBJECT*)&mission_street_city_scenery_object_31, NULL) },
+    { mission_street_city_land_table_land_entries_fields_526((ANY_OBJECT*)&mission_street_city_scenery_object_32, NULL) },
+    { mission_street_city_land_table_land_entries_fields_527((ANY_OBJECT*)&mission_street_city_scenery_object_33, NULL) },
+    { mission_street_city_land_table_land_entries_fields_528((ANY_OBJECT*)&mission_street_city_land_table_object_17, NULL) },
+    { mission_street_city_land_table_land_entries_fields_529((ANY_OBJECT*)&mission_street_city_scenery_object_34, NULL) },
+    { mission_street_city_land_table_land_entries_fields_530((ANY_OBJECT*)&mission_street_city_land_table_object_18, NULL) },
+    { mission_street_city_land_table_land_entries_fields_531((ANY_OBJECT*)&mission_street_city_scenery_object_35, NULL) },
+    { mission_street_city_land_table_land_entries_fields_532((ANY_OBJECT*)&mission_street_city_land_table_object_19, NULL) },
+    { mission_street_city_land_table_land_entries_fields_533((ANY_OBJECT*)&mission_street_city_scenery_object_36, NULL) },
+    { mission_street_city_land_table_land_entries_fields_534((ANY_OBJECT*)&mission_street_city_land_table_object_20, NULL) },
+    { mission_street_city_land_table_land_entries_fields_535((ANY_OBJECT*)&mission_street_city_scenery_object_37, NULL) },
+    { mission_street_city_land_table_land_entries_fields_536((ANY_OBJECT*)&mission_street_city_land_table_object_21, NULL) },
+    { mission_street_city_land_table_land_entries_fields_537((ANY_OBJECT*)&mission_street_city_land_table_object_22, NULL) },
+    { mission_street_city_land_table_land_entries_fields_538((ANY_OBJECT*)&mission_street_city_land_table_object_23, NULL) },
+    { mission_street_city_land_table_land_entries_fields_539((ANY_OBJECT*)&mission_street_city_scenery_object_38, NULL) },
+    { mission_street_city_land_table_land_entries_fields_540((ANY_OBJECT*)&mission_street_city_scenery_object_39, NULL) },
+    { mission_street_city_land_table_land_entries_fields_541((ANY_OBJECT*)&mission_street_city_scenery_object_40, NULL) },
+    { mission_street_city_land_table_land_entries_fields_542((ANY_OBJECT*)&mission_street_city_scenery_object_41, NULL) },
+    { mission_street_city_land_table_land_entries_fields_543((ANY_OBJECT*)&mission_street_city_scenery_object_42, NULL) },
+    { mission_street_city_land_table_land_entries_fields_544((ANY_OBJECT*)&mission_street_city_scenery_object_43, NULL) },
+    { mission_street_city_land_table_land_entries_fields_545((ANY_OBJECT*)&mission_street_city_scenery_object_44, NULL) },
+    { mission_street_city_land_table_land_entries_fields_546((ANY_OBJECT*)&mission_street_city_land_table_object_24, NULL) },
+    { mission_street_city_land_table_land_entries_fields_547((ANY_OBJECT*)&mission_street_city_land_table_object_25, NULL) },
+    { mission_street_city_land_table_land_entries_fields_548((ANY_OBJECT*)&mission_street_city_land_table_object_26, NULL) },
+    { mission_street_city_land_table_land_entries_fields_549((ANY_OBJECT*)&mission_street_city_land_table_object_27, NULL) },
+    { mission_street_city_land_table_land_entries_fields_550((ANY_OBJECT*)&mission_street_city_land_table_object_28, NULL) },
+    { mission_street_city_land_table_land_entries_fields_551((ANY_OBJECT*)&mission_street_city_land_table_object_29, NULL) },
+    { mission_street_city_land_table_land_entries_fields_552((ANY_OBJECT*)&mission_street_city_land_table_object_30, NULL) },
+    { mission_street_city_land_table_land_entries_fields_553((ANY_OBJECT*)&mission_street_city_land_table_object_31, NULL) },
+    { mission_street_city_land_table_land_entries_fields_554((ANY_OBJECT*)&mission_street_city_land_table_object_32, NULL) },
+    { mission_street_city_land_table_land_entries_fields_555((ANY_OBJECT*)&mission_street_city_land_table_object_33, NULL) },
+    { mission_street_city_land_table_land_entries_fields_556((ANY_OBJECT*)&mission_street_city_scenery_object_45, NULL) },
+    { mission_street_city_land_table_land_entries_fields_557((ANY_OBJECT*)&mission_street_city_scenery_object_46, NULL) },
+    { mission_street_city_land_table_land_entries_fields_558((ANY_OBJECT*)&mission_street_city_land_table_object_34, NULL) },
+    { mission_street_city_land_table_land_entries_fields_559((ANY_OBJECT*)&mission_street_city_land_table_object_35, NULL) },
+    { mission_street_city_land_table_land_entries_fields_560((ANY_OBJECT*)&mission_street_city_scenery_object_47, NULL) },
+    { mission_street_city_land_table_land_entries_fields_561((ANY_OBJECT*)&mission_street_city_scenery_object_48, NULL) },
+    { mission_street_city_land_table_land_entries_fields_562((ANY_OBJECT*)&mission_street_city_land_table_object_36, NULL) },
+    { mission_street_city_land_table_land_entries_fields_563((ANY_OBJECT*)&mission_street_city_scenery_object_49, NULL) },
+    { mission_street_city_land_table_land_entries_fields_564((ANY_OBJECT*)&mission_street_city_scenery_object_50, NULL) },
+    { mission_street_city_land_table_land_entries_fields_565((ANY_OBJECT*)&mission_street_city_scenery_object_51, NULL) },
+    { mission_street_city_land_table_land_entries_fields_566((ANY_OBJECT*)&mission_street_city_scenery_object_52, NULL) },
+    { mission_street_city_land_table_land_entries_fields_567((ANY_OBJECT*)&mission_street_city_scenery_object_53, NULL) },
+    { mission_street_city_land_table_land_entries_fields_568((ANY_OBJECT*)&mission_street_city_scenery_object_54, NULL) },
+    { mission_street_city_land_table_land_entries_fields_569((ANY_OBJECT*)&mission_street_city_scenery_object_55, NULL) },
+    { mission_street_city_land_table_land_entries_fields_570((ANY_OBJECT*)&mission_street_city_scenery_object_56, NULL) },
+    { mission_street_city_land_table_land_entries_fields_571((ANY_OBJECT*)&mission_street_city_scenery_object_57, NULL) },
+    { mission_street_city_land_table_land_entries_fields_572((ANY_OBJECT*)&mission_street_city_scenery_object_58, NULL) },
+    { mission_street_city_land_table_land_entries_fields_573((ANY_OBJECT*)&mission_street_city_scenery_object_59, NULL) },
+    { mission_street_city_land_table_land_entries_fields_574((ANY_OBJECT*)&mission_street_city_scenery_object_60, NULL) },
+    { mission_street_city_land_table_land_entries_fields_575((ANY_OBJECT*)&mission_street_city_scenery_object_61, NULL) },
+    { mission_street_city_land_table_land_entries_fields_576((ANY_OBJECT*)&mission_street_city_scenery_object_62, NULL) },
+    { mission_street_city_land_table_land_entries_fields_577((ANY_OBJECT*)&mission_street_city_land_table_object_37, NULL) },
+    { mission_street_city_land_table_land_entries_fields_578((ANY_OBJECT*)&mission_street_city_scenery_object_63, NULL) },
+    { mission_street_city_land_table_land_entries_fields_579((ANY_OBJECT*)&mission_street_city_land_table_object_38, NULL) },
+    { mission_street_city_land_table_land_entries_fields_580((ANY_OBJECT*)&mission_street_city_land_table_object_39, NULL) },
+    { mission_street_city_land_table_land_entries_fields_581((ANY_OBJECT*)&mission_street_city_land_table_object_40, NULL) },
+    { mission_street_city_land_table_land_entries_fields_582((ANY_OBJECT*)&mission_street_city_land_table_object_41, NULL) },
+    { mission_street_city_land_table_land_entries_fields_583((ANY_OBJECT*)&mission_street_city_land_table_object_42, NULL) },
+    { mission_street_city_land_table_land_entries_fields_584((ANY_OBJECT*)&mission_street_city_land_table_object_43, NULL) },
+    { mission_street_city_land_table_land_entries_fields_585((ANY_OBJECT*)&mission_street_city_land_table_object_44, NULL) },
+    { mission_street_city_land_table_land_entries_fields_586((ANY_OBJECT*)&mission_street_city_land_table_object_45, NULL) },
+    { mission_street_city_land_table_land_entries_fields_587((ANY_OBJECT*)&mission_street_city_land_table_object_46, NULL) },
+    { mission_street_city_land_table_land_entries_fields_588((ANY_OBJECT*)&mission_street_city_land_table_object_47, NULL) },
+    { mission_street_city_land_table_land_entries_fields_589((ANY_OBJECT*)&mission_street_city_land_table_object_48, NULL) },
+    { mission_street_city_land_table_land_entries_fields_590((ANY_OBJECT*)&mission_street_city_land_table_object_49, NULL) },
+    { mission_street_city_land_table_land_entries_fields_591((ANY_OBJECT*)&mission_street_city_scenery_object_64, NULL) },
+    { mission_street_city_land_table_land_entries_fields_592((ANY_OBJECT*)&mission_street_city_land_table_object_50, NULL) },
+    { mission_street_city_land_table_land_entries_fields_593((ANY_OBJECT*)&mission_street_city_land_table_object_51, NULL) },
+    { mission_street_city_land_table_land_entries_fields_594((ANY_OBJECT*)&mission_street_city_land_table_object_52, NULL) },
+    { mission_street_city_land_table_land_entries_fields_595((ANY_OBJECT*)&mission_street_city_scenery_object_65, NULL) },
+    { mission_street_city_land_table_land_entries_fields_596((ANY_OBJECT*)&mission_street_city_scenery_object_66, NULL) },
+    { mission_street_city_land_table_land_entries_fields_597((ANY_OBJECT*)&mission_street_city_scenery_object_67, NULL) },
+    { mission_street_city_land_table_land_entries_fields_598((ANY_OBJECT*)&mission_street_city_scenery_object_68, NULL) },
+    { mission_street_city_land_table_land_entries_fields_599((ANY_OBJECT*)&mission_street_city_scenery_object_69, NULL) },
+    { mission_street_city_land_table_land_entries_fields_600((ANY_OBJECT*)&mission_street_city_scenery_object_70, NULL) },
+    { mission_street_city_land_table_land_entries_fields_601((ANY_OBJECT*)&mission_street_city_scenery_object_71, NULL) },
+    { mission_street_city_land_table_land_entries_fields_602((ANY_OBJECT*)&mission_street_city_scenery_object_72, NULL) },
+    { mission_street_city_land_table_land_entries_fields_603((ANY_OBJECT*)&mission_street_city_scenery_object_73, NULL) },
+    { mission_street_city_land_table_land_entries_fields_604((ANY_OBJECT*)&mission_street_city_scenery_object_74, NULL) },
+    { mission_street_city_land_table_land_entries_fields_605((ANY_OBJECT*)&mission_street_city_land_table_object_53, NULL) },
+    { mission_street_city_land_table_land_entries_fields_606((ANY_OBJECT*)&mission_street_city_scenery_object_75, NULL) },
+    { mission_street_city_land_table_land_entries_fields_607((ANY_OBJECT*)&mission_street_city_land_table_object_54, NULL) },
+    { mission_street_city_land_table_land_entries_fields_608((ANY_OBJECT*)&mission_street_city_scenery_object_76, NULL) },
+    { mission_street_city_land_table_land_entries_fields_609((ANY_OBJECT*)&mission_street_city_land_table_object_55, NULL) },
+    { mission_street_city_land_table_land_entries_fields_610((ANY_OBJECT*)&mission_street_city_scenery_object_77, NULL) },
+    { mission_street_city_land_table_land_entries_fields_611((ANY_OBJECT*)&mission_street_city_scenery_object_78, NULL) },
+    { mission_street_city_land_table_land_entries_fields_612((ANY_OBJECT*)&mission_street_city_scenery_object_79, NULL) },
+    { mission_street_city_land_table_land_entries_fields_613((ANY_OBJECT*)&mission_street_city_scenery_object_80, NULL) },
+    { mission_street_city_land_table_land_entries_fields_614((ANY_OBJECT*)&mission_street_city_scenery_object_81, NULL) },
+    { mission_street_city_land_table_land_entries_fields_615((ANY_OBJECT*)&mission_street_city_scenery_object_82, NULL) },
+    { mission_street_city_land_table_land_entries_fields_616((ANY_OBJECT*)&mission_street_city_scenery_object_83, NULL) },
+    { mission_street_city_land_table_land_entries_fields_617((ANY_OBJECT*)&mission_street_city_scenery_object_84, NULL) },
+    { mission_street_city_land_table_land_entries_fields_618((ANY_OBJECT*)&mission_street_city_scenery_object_85, NULL) },
+    { mission_street_city_land_table_land_entries_fields_619((ANY_OBJECT*)&mission_street_city_scenery_object_86, NULL) },
+    { mission_street_city_land_table_land_entries_fields_620((ANY_OBJECT*)&mission_street_city_scenery_object_87, NULL) },
+    { mission_street_city_land_table_land_entries_fields_621((ANY_OBJECT*)&mission_street_city_scenery_object_88, NULL) },
+    { mission_street_city_land_table_land_entries_fields_622((ANY_OBJECT*)&mission_street_city_scenery_object_89, NULL) },
+    { mission_street_city_land_table_land_entries_fields_623((ANY_OBJECT*)&mission_street_city_scenery_object_90, NULL) },
+    { mission_street_city_land_table_land_entries_fields_624((ANY_OBJECT*)&mission_street_city_scenery_object_91, NULL) },
+    { mission_street_city_land_table_land_entries_fields_625((ANY_OBJECT*)&mission_street_city_scenery_object_92, NULL) },
+    { mission_street_city_land_table_land_entries_fields_626((ANY_OBJECT*)&mission_street_city_scenery_object_93, NULL) },
+    { mission_street_city_land_table_land_entries_fields_627((ANY_OBJECT*)&mission_street_city_scenery_object_94, NULL) },
+    { mission_street_city_land_table_land_entries_fields_628((ANY_OBJECT*)&mission_street_city_land_table_object_56, NULL) },
+    { mission_street_city_land_table_land_entries_fields_629((ANY_OBJECT*)&mission_street_city_land_table_object_57, NULL) },
+    { mission_street_city_land_table_land_entries_fields_630((ANY_OBJECT*)&mission_street_city_land_table_object_58, NULL) },
+    { mission_street_city_land_table_land_entries_fields_631((ANY_OBJECT*)&mission_street_city_land_table_object_59, NULL) },
+    { mission_street_city_land_table_land_entries_fields_632((ANY_OBJECT*)&mission_street_city_scenery_object_95, NULL) },
+    { mission_street_city_land_table_land_entries_fields_633((ANY_OBJECT*)&mission_street_city_scenery_object_96, NULL) },
+    { mission_street_city_land_table_land_entries_fields_634((ANY_OBJECT*)&mission_street_city_land_table_object_60, NULL) },
+    { mission_street_city_land_table_land_entries_fields_635((ANY_OBJECT*)&mission_street_city_land_table_object_61, NULL) },
+    { mission_street_city_land_table_land_entries_fields_636((ANY_OBJECT*)&mission_street_city_land_table_object_62, NULL) },
+    { mission_street_city_land_table_land_entries_fields_637((ANY_OBJECT*)&mission_street_city_land_table_object_63, NULL) },
+    { mission_street_city_land_table_land_entries_fields_638((ANY_OBJECT*)&mission_street_city_land_table_object_64, NULL) },
+    { mission_street_city_land_table_land_entries_fields_639((ANY_OBJECT*)&mission_street_city_land_table_object_65, NULL) },
+    { mission_street_city_land_table_land_entries_fields_640((ANY_OBJECT*)&mission_street_city_land_table_object_66, NULL) },
+    { mission_street_city_land_table_land_entries_fields_641((ANY_OBJECT*)&mission_street_city_land_table_object_67, NULL) },
+    { mission_street_city_land_table_land_entries_fields_642((ANY_OBJECT*)&mission_street_city_land_table_object_68, NULL) },
+    { mission_street_city_land_table_land_entries_fields_643((ANY_OBJECT*)&mission_street_city_land_table_object_69, NULL) },
+    { mission_street_city_land_table_land_entries_fields_644((ANY_OBJECT*)&mission_street_city_scenery_object_97, NULL) },
+    { mission_street_city_land_table_land_entries_fields_645((ANY_OBJECT*)&mission_street_city_scenery_object_98, NULL) },
+    { mission_street_city_land_table_land_entries_fields_646((ANY_OBJECT*)&mission_street_city_land_table_object_70, NULL) },
+    { mission_street_city_land_table_land_entries_fields_647((ANY_OBJECT*)&mission_street_city_scenery_object_99, NULL) },
+    { mission_street_city_land_table_land_entries_fields_648((ANY_OBJECT*)&mission_street_city_land_table_object_71, NULL) },
+    { mission_street_city_land_table_land_entries_fields_649((ANY_OBJECT*)&mission_street_city_scenery_object_100, NULL) },
+    { mission_street_city_land_table_land_entries_fields_650((ANY_OBJECT*)&mission_street_city_land_table_object_72, NULL) },
+    { mission_street_city_land_table_land_entries_fields_651((ANY_OBJECT*)&mission_street_city_scenery_object_101, NULL) },
+    { mission_street_city_land_table_land_entries_fields_652((ANY_OBJECT*)&mission_street_city_scenery_object_102, NULL) },
+    { mission_street_city_land_table_land_entries_fields_653((ANY_OBJECT*)&mission_street_city_scenery_object_103, NULL) },
+    { mission_street_city_land_table_land_entries_fields_654((ANY_OBJECT*)&mission_street_city_scenery_object_104, NULL) },
+    { mission_street_city_land_table_land_entries_fields_655((ANY_OBJECT*)&mission_street_city_scenery_object_105, NULL) },
+    { mission_street_city_land_table_land_entries_fields_656((ANY_OBJECT*)&mission_street_city_scenery_object_106, NULL) },
+    { mission_street_city_land_table_land_entries_fields_657((ANY_OBJECT*)&mission_street_city_scenery_object_107, NULL) },
+    { mission_street_city_land_table_land_entries_fields_658((ANY_OBJECT*)&mission_street_city_land_table_object_73, NULL) },
+    { mission_street_city_land_table_land_entries_fields_659((ANY_OBJECT*)&mission_street_city_scenery_object_108, NULL) },
+    { mission_street_city_land_table_land_entries_fields_660((ANY_OBJECT*)&mission_street_city_land_table_object_74, NULL) },
+    { mission_street_city_land_table_land_entries_fields_661((ANY_OBJECT*)&mission_street_city_land_table_object_75, NULL) },
+    { mission_street_city_land_table_land_entries_fields_662((ANY_OBJECT*)&mission_street_city_land_table_object_76, NULL) },
+    { mission_street_city_land_table_land_entries_fields_663((ANY_OBJECT*)&mission_street_city_scenery_object_109, NULL) },
+    { mission_street_city_land_table_land_entries_fields_664((ANY_OBJECT*)&mission_street_city_scenery_object_110, NULL) },
+    { mission_street_city_land_table_land_entries_fields_665((ANY_OBJECT*)&mission_street_city_land_table_object_77, NULL) },
+    { mission_street_city_land_table_land_entries_fields_666((ANY_OBJECT*)&mission_street_city_land_table_object_78, NULL) },
+    { mission_street_city_land_table_land_entries_fields_667((ANY_OBJECT*)&mission_street_city_land_table_object_79, NULL) },
+    { mission_street_city_land_table_land_entries_fields_668((ANY_OBJECT*)&mission_street_city_land_table_object_80, NULL) },
+    { mission_street_city_land_table_land_entries_fields_669((ANY_OBJECT*)&mission_street_city_land_table_object_81, NULL) },
+    { mission_street_city_land_table_land_entries_fields_670((ANY_OBJECT*)&mission_street_city_scenery_object_111, NULL) },
+    { mission_street_city_land_table_land_entries_fields_671((ANY_OBJECT*)&mission_street_city_scenery_object_112, NULL) },
+    { mission_street_city_land_table_land_entries_fields_672((ANY_OBJECT*)&mission_street_city_scenery_object_113, NULL) },
+};
+
+char mission_street_landtx17_label[9] __attribute__((aligned(4))) = "landtx17";
+
+OBJ_LANDTABLE mission_street_city_land_table = {
+#include "assets/stg17D/mission_street_city_land_table.inc"
+    mission_street_city_land_table_fields_0(mission_street_city_land_table_land_entries, NULL, mission_street_landtx17_label, &mission_street_city_scenery_texture_list)
+};

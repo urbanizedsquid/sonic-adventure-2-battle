@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FlashManagerName!.data:0x20e5b8",
+      "format": "asset:u8:13",
+      "name": "ASSET_FlashManagerName"
+    }
+  ]
+}

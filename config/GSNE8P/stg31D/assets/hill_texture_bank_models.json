@@ -1,0 +1,1104 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_hill_texture_bank_models_03_opaque_mesh_sets_display_list!.data:0x6eee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_03_opaque_mesh_sets_display_list_01!.data:0x6ef40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_04_opaque_mesh_sets_display_list!.data:0x6f220",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_04_opaque_mesh_sets_display_list_01!.data:0x6f280",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_04_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_05_opaque_mesh_sets_display_list!.data:0x6f560",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_05_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_05_opaque_mesh_sets_display_list_01!.data:0x6f5c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_05_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_06_opaque_mesh_sets_display_list!.data:0x6f9c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_06_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_06_opaque_mesh_sets_display_list_01!.data:0x6fa20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_06_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_07_opaque_mesh_sets_display_list!.data:0x6fe20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_07_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_07_opaque_mesh_sets_display_list_01!.data:0x6fe80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_07_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_08_opaque_mesh_sets_display_list!.data:0x70280",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_08_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_08_opaque_mesh_sets_display_list_01!.data:0x702e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_08_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_09_opaque_mesh_sets_display_list!.data:0x70600",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_09_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_09_opaque_mesh_sets_display_list_01!.data:0x70660",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_09_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_10_opaque_mesh_sets_display_list!.data:0x70a00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_10_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_10_opaque_mesh_sets_display_list_01!.data:0x70a60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_10_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_10_opaque_mesh_sets_display_list_02!.data:0x70ac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_10_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_11_opaque_mesh_sets_display_list!.data:0x70ee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_11_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_11_opaque_mesh_sets_display_list_01!.data:0x70f40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_11_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_12_opaque_mesh_sets_display_list!.data:0x71320",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_12_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_12_opaque_mesh_sets_display_list_01!.data:0x71380",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_12_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_12_opaque_mesh_sets_display_list_02!.data:0x713e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_12_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_13_opaque_mesh_sets_display_list!.data:0x71740",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_13_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_13_opaque_mesh_sets_display_list_01!.data:0x717a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_13_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_13_opaque_mesh_sets_display_list_02!.data:0x717e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_13_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_14_opaque_mesh_sets_display_list!.data:0x71b40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_14_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_14_opaque_mesh_sets_display_list_01!.data:0x71ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_14_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_14_opaque_mesh_sets_display_list_02!.data:0x71be0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_14_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_15_opaque_mesh_sets_display_list!.data:0x71f40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_15_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_15_opaque_mesh_sets_display_list_01!.data:0x71fa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_15_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_15_opaque_mesh_sets_display_list_02!.data:0x71fe0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_15_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_16_opaque_mesh_sets_display_list!.data:0x722c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_16_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_16_opaque_mesh_sets_display_list_01!.data:0x72320",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_16_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_17_opaque_mesh_sets_display_list!.data:0x72600",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_17_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_17_opaque_mesh_sets_display_list_01!.data:0x72660",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_17_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_18_opaque_mesh_sets_display_list!.data:0x72a00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_18_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_18_opaque_mesh_sets_display_list_01!.data:0x72a60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_18_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_18_opaque_mesh_sets_display_list_02!.data:0x72ac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_18_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_19_opaque_mesh_sets_display_list!.data:0x72ee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_19_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_19_opaque_mesh_sets_display_list_01!.data:0x72f40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_19_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_20_opaque_mesh_sets_display_list!.data:0x73260",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_20_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_20_opaque_mesh_sets_display_list_01!.data:0x732c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_20_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_21_opaque_mesh_sets_display_list!.data:0x735a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_21_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_21_opaque_mesh_sets_display_list_01!.data:0x73600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_21_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_22_opaque_mesh_sets_display_list!.data:0x738e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_22_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_22_opaque_mesh_sets_display_list_01!.data:0x73940",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_22_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_23_opaque_mesh_sets_display_list!.data:0x73ce0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_23_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_23_opaque_mesh_sets_display_list_01!.data:0x73d40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_23_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_23_opaque_mesh_sets_display_list_02!.data:0x73da0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_23_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_24_opaque_mesh_sets_display_list!.data:0x74140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_24_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_24_opaque_mesh_sets_display_list_01!.data:0x741a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_24_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_24_opaque_mesh_sets_display_list_02!.data:0x74200",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_24_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_25_opaque_mesh_sets_display_list!.data:0x744e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_25_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_25_opaque_mesh_sets_display_list_01!.data:0x74540",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_25_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_26_opaque_mesh_sets_display_list!.data:0x748e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_26_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_26_opaque_mesh_sets_display_list_01!.data:0x74940",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_26_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_26_opaque_mesh_sets_display_list_02!.data:0x749a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_26_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_27_opaque_mesh_sets_display_list!.data:0x74c80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_27_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_27_opaque_mesh_sets_display_list_01!.data:0x74ce0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_27_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_28_opaque_mesh_sets_display_list!.data:0x750e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_28_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_28_opaque_mesh_sets_display_list_01!.data:0x75140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_28_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_29_materials!.data:0x75254",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_29_materials"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_03!.data:0x6ee6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_03"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_04!.data:0x6eebc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_04"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_05!.data:0x6f1ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_05"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_06!.data:0x6f1fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_06"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_07!.data:0x6f4ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_07"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_08!.data:0x6f53c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_08"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_09!.data:0x6f95c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_09"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_10!.data:0x6f9ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_10"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_11!.data:0x6fdb4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_11"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_12!.data:0x6fe04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_12"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_13!.data:0x70214",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_13"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_14!.data:0x70264",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_14"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_15!.data:0x7058c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_15"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_16!.data:0x705dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_16"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_17!.data:0x7098c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_17"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_18!.data:0x709dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_18"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_19!.data:0x709e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_19"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_20!.data:0x70e6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_20"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_21!.data:0x70ebc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_21"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_22!.data:0x712ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_22"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_23!.data:0x712fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_23"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_24!.data:0x71304",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_24"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_25!.data:0x716c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_25"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_26!.data:0x71714",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_26"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_27!.data:0x7171c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_27"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_28!.data:0x71ac4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_28"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_29!.data:0x71b14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_29"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_30!.data:0x71b1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_30"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_31!.data:0x71ec4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_31"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_32!.data:0x71f14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_32"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_33!.data:0x71f1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_33"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_34!.data:0x7225c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_34"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_35!.data:0x722ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_35"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_36!.data:0x7258c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_36"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_37!.data:0x725dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_37"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_38!.data:0x7298c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_38"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_39!.data:0x729dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_39"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_40!.data:0x729e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_40"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_41!.data:0x72e6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_41"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_42!.data:0x72ebc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_42"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_43!.data:0x731ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_43"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_44!.data:0x7323c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_44"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_45!.data:0x7352c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_45"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_46!.data:0x7357c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_46"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_47!.data:0x7386c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_47"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_48!.data:0x738bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_48"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_49!.data:0x73c6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_49"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_50!.data:0x73cbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_50"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_51!.data:0x73cc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_51"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_52!.data:0x740dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_52"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_53!.data:0x7412c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_53"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_54!.data:0x74134",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_54"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_55!.data:0x7447c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_55"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_56!.data:0x744cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_56"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_57!.data:0x7486c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_57"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_58!.data:0x748bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_58"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_59!.data:0x748c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_59"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_60!.data:0x74c1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_60"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_61!.data:0x74c6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_61"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_62!.data:0x7507c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_62"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_63!.data:0x750cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_63"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_30_model_mesh_sets_polygon_indices!.data:0x75268",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_green_hill_hill_texture_bank_models_30_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list!.data:0x6e460",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_01!.data:0x6e4e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_02!.data:0x6e520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_03!.data:0x6e560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_04!.data:0x6e580",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_05!.data:0x6e5e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_06!.data:0x6e660",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_07!.data:0x6e6a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_08!.data:0x6e6e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_opaque_mesh_sets_display_list_08"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_02_opaque_mesh_sets_display_list!.data:0x6eb60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_02_opaque_mesh_sets_display_list_01!.data:0x6ebc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_bank_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_02_vertex_arrays_colors_01!.data:0x6e9c4",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_green_hill_hill_texture_bank_models_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_03_vertex_arrays_colors_01!.data:0x6ed8c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_04_vertex_arrays_colors_01!.data:0x6f0cc",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_04_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_05_vertex_arrays_colors_01!.data:0x6f40c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_05_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_06_vertex_arrays_colors_01!.data:0x6f800",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_06_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_07_vertex_arrays_colors_01!.data:0x6fc70",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_green_hill_hill_texture_bank_models_07_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_08_vertex_arrays_colors_01!.data:0x700d0",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_green_hill_hill_texture_bank_models_08_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_09_vertex_arrays_colors_01!.data:0x704ac",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_09_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_10_vertex_arrays_colors_01!.data:0x7084c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_10_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_11_vertex_arrays_colors_01!.data:0x70d10",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_11_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_12_vertex_arrays_colors_01!.data:0x7116c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_12_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_13_vertex_arrays_colors_01!.data:0x715ac",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_green_hill_hill_texture_bank_models_13_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_14_vertex_arrays_colors_01!.data:0x719ac",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_green_hill_hill_texture_bank_models_14_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_15_vertex_arrays_colors_01!.data:0x71dac",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_green_hill_hill_texture_bank_models_15_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_16_vertex_arrays_colors_01!.data:0x7217c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_16_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_17_vertex_arrays_colors_01!.data:0x724ac",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_17_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_18_vertex_arrays_colors_01!.data:0x7284c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_18_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_19_vertex_arrays_colors_01!.data:0x72d10",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_19_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_20_vertex_arrays_colors_01!.data:0x7310c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_20_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_21_vertex_arrays_colors_01!.data:0x7344c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_21_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_22_vertex_arrays_colors_01!.data:0x7378c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_22_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_23_vertex_arrays_colors_01!.data:0x73b2c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_23_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_24_vertex_arrays_colors_01!.data:0x73f9c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_24_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_25_vertex_arrays_colors_01!.data:0x7439c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_25_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_26_vertex_arrays_colors_01!.data:0x7472c",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_26_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_27_vertex_arrays_colors_01!.data:0x74b3c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_27_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_28_vertex_arrays_colors_01!.data:0x74f20",
+      "format": "asset:Uint32:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_28_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_29_normals!.data:0x753b0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_green_hill_hill_texture_bank_models_29_normals"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_29_positions!.data:0x752d8",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_green_hill_hill_texture_bank_models_29_positions"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_01!.data:0x6eb08",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_materials_02!.data:0x6eb58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_bank_models_materials_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_01!.data:0x6e850",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_02!.data:0x6ec9c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_03!.data:0x6efdc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_03"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_04!.data:0x6f31c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_04"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_05!.data:0x6f65c",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_05"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_06!.data:0x6fafc",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_06"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_07!.data:0x6ff5c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_07"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_08!.data:0x703bc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_08"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_09!.data:0x706fc",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_09"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_10!.data:0x70b6c",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_10"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_11!.data:0x7101c",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_11"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_12!.data:0x7148c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_12"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_13!.data:0x7188c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_13"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_14!.data:0x71c8c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_14"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_15!.data:0x7208c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_15"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_16!.data:0x723bc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_16"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_17!.data:0x726fc",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_17"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_18!.data:0x72b6c",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_18"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_19!.data:0x7301c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_19"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_20!.data:0x7335c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_20"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_21!.data:0x7369c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_21"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_22!.data:0x739dc",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_22"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_23!.data:0x73e4c",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_23"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_24!.data:0x742ac",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_24"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_25!.data:0x745dc",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_25"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_26!.data:0x74a4c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_26"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_positions_27!.data:0x74d7c",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_green_hill_hill_texture_bank_models_positions_27"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_01!.data:0x6ea40",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_02!.data:0x6eddc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_03!.data:0x6f11c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_03"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_04!.data:0x6f45c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_04"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_05!.data:0x6f88c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_05"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_06!.data:0x6fcec",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_06"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_07!.data:0x7014c",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_07"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_08!.data:0x704fc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_08"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_09!.data:0x708bc",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_09"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_10!.data:0x70d9c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_10"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_11!.data:0x711dc",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_11"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_12!.data:0x7160c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_12"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_13!.data:0x71a0c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_13"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_14!.data:0x71e0c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_14"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_15!.data:0x721cc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_15"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_16!.data:0x724fc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_16"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_17!.data:0x728bc",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_17"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_18!.data:0x72d9c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_18"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_19!.data:0x7315c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_19"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_20!.data:0x7349c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_20"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_21!.data:0x737dc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_21"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_22!.data:0x73b9c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_22"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_23!.data:0x7400c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_23"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_24!.data:0x743ec",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_24"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_25!.data:0x7479c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_25"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_26!.data:0x74b8c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_26"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_uvs_27!.data:0x74fac",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_green_hill_hill_texture_bank_models_uvs_27"
+    }
+  ]
+}

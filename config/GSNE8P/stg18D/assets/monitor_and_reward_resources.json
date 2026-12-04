@@ -1,0 +1,209 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_2!.data:0xe68dc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_2"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_4!.data:0xe6f94",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_4"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_8!.data:0xe7ad4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_8"
+    },
+    {
+      "symbol": "ItemMonitorCollision!.data:0xe87c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_collision_shapes_1!.data:0xe7ca4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_collision_shapes_1"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_collision_shapes_2!.data:0xe7d04",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_collision_shapes_2"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_1!.data:0xe688c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_1"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_3!.data:0xe6f44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_3"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_7!.data:0xe7a84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_7"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_1_1_display_list!.data:0xe6900",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_1_2_display_list!.data:0xe69a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_chunk_model_polygon_list!.data:0xe632c",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_5!.data:0xe73e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_5"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_materials_6!.data:0xe7438",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_materials_6"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_2_1_display_list!.data:0xe6fa0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_2_2_display_list!.data:0xe70e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_3_1_display_list!.data:0xe7440",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_3_2_display_list!.data:0xe74e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_4_1_display_list!.data:0xe7ae0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_geometry_meshes_4_2_display_list!.data:0xe7c20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_points_1!.data:0xe6634",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_points_1"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_points_2!.data:0xe6a24",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_points_2"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_points_3!.data:0xe7190",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_points_3"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_points_4!.data:0xe7564",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_points_4"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_signed_halfwords_1!.data:0xe6050",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_signed_halfwords_2!.data:0xe7e3c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_signed_halfwords_3!.data:0xe81c8",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_signed_halfwords_4!.data:0xe84a0",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_signed_halfwords_4"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_textures_1!.data:0xe6784",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_textures_1"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_textures_2!.data:0xe6d9c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_textures_2"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_textures_3!.data:0xe72e0",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_textures_3"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_textures_4!.data:0xe78dc",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_textures_4"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vectors_1!.data:0xe66dc",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vectors_1"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vectors_2!.data:0xe6be0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vectors_2"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vectors_3!.data:0xe7238",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vectors_3"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vectors_4!.data:0xe7720",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vectors_4"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vertex_list_1!.data:0xe60c8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vertex_list_1"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vertex_list_2!.data:0xe63a4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vertex_list_2"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vertex_list_3!.data:0xe7ed4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vertex_list_3"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vertex_list_4!.data:0xe832c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vertex_list_4"
+    },
+    {
+      "symbol": "dry_lagoon_monitor_and_reward_resources_vertex_list_5!.data:0xe8654",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_dry_lagoon_monitor_and_reward_resources_vertex_list_5"
+    }
+  ]
+}

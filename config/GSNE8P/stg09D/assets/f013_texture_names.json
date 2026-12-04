@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_texture_names_motion_node_0_position_keys!.data:0xcd70c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_prison_lane_texture_names_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "prison_lane_texture_names_motion_node_3_position_keys!.data:0xcd72c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_prison_lane_texture_names_motion_node_3_position_keys"
+    }
+  ]
+}

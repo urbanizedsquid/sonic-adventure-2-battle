@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "chaoJumpLaunchVerticalSpeed!.rodata:0x9334",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9334"
+    },
+    {
+      "symbol": "chaoJumpLaunchHorizontalSpeed!.rodata:0x9330",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9330"
+    },
+    {
+      "symbol": "chaoJumpUpwardAccelerationScale!.rodata:0x9338",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9338"
+    }
+  ]
+}

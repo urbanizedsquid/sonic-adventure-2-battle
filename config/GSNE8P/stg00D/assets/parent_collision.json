@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ParentCollisionInfo0!.data:0x46a10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ParentCollisionInfo0"
+    },
+    {
+      "symbol": "ParentCollisionInfo1!.data:0x469e0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ParentCollisionInfo1"
+    }
+  ]
+}

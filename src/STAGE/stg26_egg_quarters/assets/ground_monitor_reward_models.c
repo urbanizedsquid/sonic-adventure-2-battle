@@ -1,0 +1,487 @@
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#define SnowPuffTextureList LostColony2pSnowAndSplashParticlesTextureList_01
+#define shared_bombfire_model_texture_list lost_colony_2p_bombfire_texture_list
+#define egg_quarters_itemp_10ring_label_2 lost_colony_2p_ground_monitor_reward_models_itemp_10ring_name
+#define egg_quarters_sikake_01_128_label_6 lost_colony_2p_ground_monitor_reward_models_sikake_01_128_name
+#define egg_quarters_sikake_04_64_label_6 lost_colony_2p_ground_monitor_reward_models_sikake_04_64_name
+#define egg_quarters_ground_monitor_reward_models_signed_halfwords lost_colony_2p_proximity_reward_model_polygons
+#define ASSET_egg_quarters_ground_monitor_reward_models_signed_halfwords ASSET_lbl_55_data_321B0
+#define egg_quarters_ground_monitor_reward_models_vertex_commands lost_colony_2p_ground_monitor_reward_models_vertex_commands
+#define ASSET_egg_quarters_ground_monitor_reward_models_vertex_commands ASSET_lost_colony_2p_ground_monitor_reward_models_vertex_commands
+#define egg_quarters_ground_monitor_reward_models_texture_names_1 lost_colony_2p_ground_monitor_reward_models_texture_names_01
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_1_1_components lost_colony_2p_ground_monitor_reward_models_points_01
+#define ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_1_components ASSET_lost_colony_2p_ground_monitor_reward_models_points_01
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_1_2_components lost_colony_2p_ground_monitor_reward_models_vectors_01
+#define ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_2_components ASSET_lost_colony_2p_ground_monitor_reward_models_vectors_01
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_1_3_components lost_colony_2p_ground_monitor_reward_models_texcoords_01
+#define ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_3_components ASSET_lost_colony_2p_ground_monitor_reward_models_texcoords_01
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_1 lost_colony_2p_ground_monitor_reward_models_vertex_arrays_01
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_materials lost_colony_2p_ground_monitor_reward_models_ginja_materials_01
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_materials ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_01
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_materials lost_colony_2p_ground_monitor_reward_models_ginja_materials_02
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_materials ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_02
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_display_list lost_colony_2p_ground_monitor_reward_models_byte_stream_01
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_display_list ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_01
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_display_list lost_colony_2p_ground_monitor_reward_models_byte_stream_02
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_display_list ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_02
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_1 lost_colony_2p_ground_monitor_reward_models_mesh_sets_01
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_1_fields_0 lost_colony_2p_ground_monitor_reward_models_mesh_sets_01_fields_0
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_1_fields_1 lost_colony_2p_ground_monitor_reward_models_mesh_sets_01_fields_1
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_2_1_components lost_colony_2p_ground_monitor_reward_models_points_02
+#define ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_1_components ASSET_lost_colony_2p_ground_monitor_reward_models_points_02
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_2_2_components lost_colony_2p_ground_monitor_reward_models_vectors_02
+#define ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_2_components ASSET_lost_colony_2p_ground_monitor_reward_models_vectors_02
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_2_3_components lost_colony_2p_ground_monitor_reward_models_texcoords_02
+#define ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_3_components ASSET_lost_colony_2p_ground_monitor_reward_models_texcoords_02
+#define egg_quarters_ground_monitor_reward_models_vertex_arrays_2 lost_colony_2p_ground_monitor_reward_models_vertex_arrays_02
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_materials lost_colony_2p_ground_monitor_reward_models_ginja_materials_03
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_materials ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_03
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_materials lost_colony_2p_ground_monitor_reward_models_ginja_materials_04
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_materials ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_04
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_display_list lost_colony_2p_ground_monitor_reward_models_byte_stream_03
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_display_list ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_03
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_display_list lost_colony_2p_ground_monitor_reward_models_byte_stream_04
+#define ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_display_list ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_04
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_2 lost_colony_2p_ground_monitor_reward_models_mesh_sets_02
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_2_fields_0 lost_colony_2p_ground_monitor_reward_models_mesh_sets_02_fields_0
+#define egg_quarters_ground_monitor_reward_models_geometry_meshes_2_fields_1 lost_colony_2p_ground_monitor_reward_models_mesh_sets_02_fields_1
+#define egg_quarters_ground_monitor_reward_models_texture_list lost_colony_2p_ground_monitor_reward_models_texture_list
+#define egg_quarters_ground_monitor_reward_models_texture_list_fields_0 lost_colony_2p_ground_monitor_reward_models_texture_list_fields_0
+#define egg_quarters_ground_monitor_reward_models_texture_list_names lost_colony_2p_ground_monitor_reward_models_texture_names
+#define egg_quarters_itemp_10ring_label_3 TextureNameItemp10ring
+#define egg_quarters_sikake_01_128_label_7 lost_colony_2p_item_monitor_models_sikake_01_128_name
+#define egg_quarters_sikake_04_64_label_7 TextureNameSikake0464
+#define egg_quarters_item_monitor_models_texture_list_names lost_colony_2p_item_monitor_models_texture_names
+#define egg_quarters_item_monitor_models_texture_list_names_fields_0 lost_colony_2p_item_monitor_models_texture_names_fields_0
+#define egg_quarters_item_monitor_models_texture_list_names_fields_1 lost_colony_2p_item_monitor_models_texture_names_fields_1
+#define egg_quarters_item_monitor_models_texture_list_names_fields_2 lost_colony_2p_item_monitor_models_texture_names_fields_2
+#define egg_quarters_item_monitor_models_texture_list ItemMonitorTextures
+#define egg_quarters_item_monitor_models_texture_list_fields_0 ItemMonitorTextures_fields_0
+#define egg_quarters_item_monitor_models_chunk_model_1_polygons lost_colony_2p_item_monitor_model2_polygons
+#define ASSET_egg_quarters_item_monitor_models_chunk_model_1_polygons ASSET_lbl_55_data_331AC
+#define egg_quarters_item_monitor_models_chunk_model_1_vertices lost_colony_2p_item_monitor_models_vertex_commands_01
+#define ASSET_egg_quarters_item_monitor_models_chunk_model_1_vertices ASSET_lost_colony_2p_item_monitor_models_vertex_commands_01
+#define egg_quarters_item_monitor_models_chunk_model_1 ItemMonitorModel2
+#define egg_quarters_item_monitor_models_chunk_model_1_fields_0 ItemMonitorModel2_fields_0
+#define egg_quarters_item_monitor_models_chunk_model_2_polygons lost_colony_2p_item_monitor_model1_polygons
+#define ASSET_egg_quarters_item_monitor_models_chunk_model_2_polygons ASSET_lbl_55_data_33538
+#define egg_quarters_item_monitor_models_chunk_model_2_vertices lost_colony_2p_item_monitor_models_vertex_commands_02
+#define ASSET_egg_quarters_item_monitor_models_chunk_model_2_vertices ASSET_lost_colony_2p_item_monitor_models_vertex_commands_02
+#define egg_quarters_item_monitor_models_chunk_model_2 ItemMonitorModel1
+#define egg_quarters_item_monitor_models_chunk_model_2_fields_0 ItemMonitorModel1_fields_0
+#define egg_quarters_item_monitor_models_chunk_model_3_polygons lost_colony_2p_item_monitor_model0_polygons
+#define ASSET_egg_quarters_item_monitor_models_chunk_model_3_polygons ASSET_lbl_55_data_33810
+#define egg_quarters_item_monitor_models_chunk_model_3_vertices lost_colony_2p_item_monitor_models_vertex_commands_03
+#define ASSET_egg_quarters_item_monitor_models_chunk_model_3_vertices ASSET_lost_colony_2p_item_monitor_models_vertex_commands_03
+#define egg_quarters_item_monitor_models_chunk_model_3 ItemMonitorModel0
+#define egg_quarters_item_monitor_models_chunk_model_3_fields_0 ItemMonitorModel0_fields_0
+#define egg_quarters_item_monitor_models_collision_shapes ItemMonitorCollision
+#define ASSET_egg_quarters_item_monitor_models_collision_shapes ASSET_ItemMonitorCollision
+#define egg_quarters_item_monitor_models_texture_lists lost_colony_2p_item_monitor_models_texture_list_table
+#define egg_quarters_item_monitor_models_texture_lists_fields_0 lost_colony_2p_item_monitor_models_texture_list_table_fields_0
+#define egg_quarters_item_monitor_models_reward_records ItemMonitorActions
+#endif
+
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ground_monitor_reward_models.inc"
+#else
+#include "assets/stg26D/ground_monitor_reward_models.inc"
+#endif
+
+#include "OBJECT/chunk_geometry.h"
+
+#include "samt/ninja/gjmodel.h"
+
+#include "common/ground_monitor.h"
+
+extern NJS_TEXLIST HUDItemIconTextures;
+extern NJS_TEXLIST SnowPuffTextureList;
+extern NJS_TEXLIST shared_bombfire_model_texture_list;
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[24];
+    Uint32 end;
+} CnkNormalStream24;
+
+char egg_quarters_itemp_10ring_label_2[13] __attribute__((aligned(32))) = "itemp_10ring";
+
+char egg_quarters_sikake_01_128_label_6[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+char egg_quarters_sikake_04_64_label_6[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+Sint16 egg_quarters_ground_monitor_reward_models_signed_halfwords[60] = {
+ASSET_egg_quarters_ground_monitor_reward_models_signed_halfwords
+};
+
+CnkNormalStream24 egg_quarters_ground_monitor_reward_models_vertex_commands = {
+ASSET_egg_quarters_ground_monitor_reward_models_vertex_commands
+};
+
+NJS_CNK_MODEL ProximityRewardModel = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ProximityRewardModel.inc"
+#else
+#include "assets/stg26D/ProximityRewardModel.inc"
+#endif
+    ProximityRewardModel_fields_0((Sint32*)&egg_quarters_ground_monitor_reward_models_vertex_commands, egg_quarters_ground_monitor_reward_models_signed_halfwords)
+};
+
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+NJS_TEXNAME lost_colony_2p_ground_monitor_reward_models_texture_names_01[3] = { { lost_colony_2p_ground_monitor_reward_models_itemp_10ring_name, 0x0u, 0x0u }, { lost_colony_2p_ground_monitor_reward_models_sikake_01_128_name, 0x0u, 0x0u }, { lost_colony_2p_ground_monitor_reward_models_sikake_04_64_name, 0x0u, 0x0u } };
+#else
+NJS_TEXNAME egg_quarters_ground_monitor_reward_models_texture_names_1[3] = {
+#include "assets/stg26D/egg_quarters_ground_monitor_reward_models_texture_names_1.inc"
+    { egg_quarters_ground_monitor_reward_models_texture_names_1_fields_0(egg_quarters_itemp_10ring_label_2) },
+    { egg_quarters_ground_monitor_reward_models_texture_names_1_fields_1(egg_quarters_sikake_01_128_label_6) },
+    { egg_quarters_ground_monitor_reward_models_texture_names_1_fields_2(egg_quarters_sikake_04_64_label_6) },
+};
+#endif
+
+NJS_TEXLIST ProximityRewardTextures = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ProximityRewardTextures.inc"
+#else
+#include "assets/stg26D/ProximityRewardTextures.inc"
+#endif
+    ProximityRewardTextures_fields_0(egg_quarters_ground_monitor_reward_models_texture_names_1)
+};
+
+NJS_POINT3 egg_quarters_ground_monitor_reward_models_vertex_arrays_1_1_components[14] = {
+ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_1_components
+};
+
+NJS_VECTOR egg_quarters_ground_monitor_reward_models_vertex_arrays_1_2_components[14] = {
+ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_2_components
+};
+
+NJS_TEX egg_quarters_ground_monitor_reward_models_vertex_arrays_1_3_components[50] = {
+ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_3_components
+};
+
+GJS_ARRAY egg_quarters_ground_monitor_reward_models_vertex_arrays_1[4] = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/lost/colony_2p_ground_monitor_reward_models_vertex_arrays_01.inc"
+#else
+#include "assets/stg26D/egg_quarters_ground_monitor_reward_models_vertex_arrays_1.inc"
+#endif
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+    colony_2p_ground_monitor_reward_models_vertex_arrays_01_fields_0(lost_colony_2p_ground_monitor_reward_models_points_01, lost_colony_2p_ground_monitor_reward_models_vectors_01, lost_colony_2p_ground_monitor_reward_models_texcoords_01),
+#else
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_1_fields_0(egg_quarters_ground_monitor_reward_models_vertex_arrays_1_1_components) },
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_1_fields_1(egg_quarters_ground_monitor_reward_models_vertex_arrays_1_2_components) },
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_1_fields_2(egg_quarters_ground_monitor_reward_models_vertex_arrays_1_3_components) },
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_1_fields_3(NULL) },
+#endif
+};
+
+GJS_MATERIAL egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_materials[10] = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_materials[1] = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_materials
+};
+
+Uint8 egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET egg_quarters_ground_monitor_reward_models_geometry_meshes_1[2] = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/lost_colony_2p_ground_monitor_reward_models_mesh_sets_01.inc"
+#else
+#include "assets/stg26D/egg_quarters_ground_monitor_reward_models_geometry_meshes_1.inc"
+#endif
+    { egg_quarters_ground_monitor_reward_models_geometry_meshes_1_fields_0(egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_materials, egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_display_list) },
+    { egg_quarters_ground_monitor_reward_models_geometry_meshes_1_fields_1(egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_materials, egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MODEL ProximityRewardBaseModel = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ProximityRewardBaseModel.inc"
+#else
+#include "assets/stg26D/ProximityRewardBaseModel.inc"
+#endif
+    ProximityRewardBaseModel_fields_0(egg_quarters_ground_monitor_reward_models_vertex_arrays_1, NULL, egg_quarters_ground_monitor_reward_models_geometry_meshes_1, NULL)
+};
+
+NJS_POINT3 egg_quarters_ground_monitor_reward_models_vertex_arrays_2_1_components[37] = {
+ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_1_components
+};
+
+NJS_VECTOR egg_quarters_ground_monitor_reward_models_vertex_arrays_2_2_components[37] = {
+ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_2_components
+};
+
+NJS_TEX egg_quarters_ground_monitor_reward_models_vertex_arrays_2_3_components[90] = {
+ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_3_components
+};
+
+GJS_ARRAY egg_quarters_ground_monitor_reward_models_vertex_arrays_2[4] = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/lost/colony_2p_ground_monitor_reward_models_vertex_arrays_02.inc"
+#else
+#include "assets/stg26D/egg_quarters_ground_monitor_reward_models_vertex_arrays_2.inc"
+#endif
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+    colony_2p_ground_monitor_reward_models_vertex_arrays_02_fields_0(lost_colony_2p_ground_monitor_reward_models_points_02, lost_colony_2p_ground_monitor_reward_models_vectors_02, lost_colony_2p_ground_monitor_reward_models_texcoords_02),
+#else
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_2_fields_0(egg_quarters_ground_monitor_reward_models_vertex_arrays_2_1_components) },
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_2_fields_1(egg_quarters_ground_monitor_reward_models_vertex_arrays_2_2_components) },
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_2_fields_2(egg_quarters_ground_monitor_reward_models_vertex_arrays_2_3_components) },
+    { egg_quarters_ground_monitor_reward_models_vertex_arrays_2_fields_3(NULL) },
+#endif
+};
+
+GJS_MATERIAL egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_materials[10] = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_materials
+};
+
+GJS_MATERIAL egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_materials[1] = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_materials
+};
+
+Uint8 egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_display_list
+};
+
+GJS_MESHSET egg_quarters_ground_monitor_reward_models_geometry_meshes_2[2] = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/lost_colony_2p_ground_monitor_reward_models_mesh_sets_02.inc"
+#else
+#include "assets/stg26D/egg_quarters_ground_monitor_reward_models_geometry_meshes_2.inc"
+#endif
+    { egg_quarters_ground_monitor_reward_models_geometry_meshes_2_fields_0(egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_materials, egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_display_list) },
+    { egg_quarters_ground_monitor_reward_models_geometry_meshes_2_fields_1(egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_materials, egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_display_list) },
+};
+
+GJS_MODEL ProximityRewardCoverModel = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ProximityRewardCoverModel.inc"
+#else
+#include "assets/stg26D/ProximityRewardCoverModel.inc"
+#endif
+    ProximityRewardCoverModel_fields_0(egg_quarters_ground_monitor_reward_models_vertex_arrays_2, NULL, egg_quarters_ground_monitor_reward_models_geometry_meshes_2, NULL)
+};
+
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+NJS_TEXNAME lost_colony_2p_ground_monitor_reward_models_texture_names[3] = {
+#include "assets/stg55D/lost_colony_2p_ground_monitor_reward_models_texture_names.inc"
+    { lost_colony_2p_ground_monitor_reward_models_texture_names_fields_0(lost_colony_2p_ground_monitor_reward_models_itemp_10ring_name) },
+    { lost_colony_2p_ground_monitor_reward_models_texture_names_fields_1(lost_colony_2p_ground_monitor_reward_models_sikake_01_128_name) },
+    { lost_colony_2p_ground_monitor_reward_models_texture_names_fields_2(lost_colony_2p_ground_monitor_reward_models_sikake_04_64_name) },
+};
+#else
+NJS_TEXNAME egg_quarters_ground_monitor_reward_models_texture_list_names[3] = { { egg_quarters_itemp_10ring_label_2, 0x0u, 0x0u }, { egg_quarters_sikake_01_128_label_6, 0x0u, 0x0u }, { egg_quarters_sikake_04_64_label_6, 0x0u, 0x0u } };
+#endif
+
+NJS_TEXLIST egg_quarters_ground_monitor_reward_models_texture_list = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/lost_colony_2p_ground_monitor_reward_models_texture_list.inc"
+#else
+#include "assets/stg26D/egg_quarters_ground_monitor_reward_models_texture_list.inc"
+#endif
+    egg_quarters_ground_monitor_reward_models_texture_list_fields_0(egg_quarters_ground_monitor_reward_models_texture_list_names)
+};
+
+CCL_INFO GroundMonitorActiveCollision[2] = {
+ASSET_GroundMonitorActiveCollision
+};
+
+CCL_INFO GroundMonitorBrokenCollision[2] = {
+ASSET_GroundMonitorBrokenCollision
+};
+
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+NJS_TEXLIST *lost_colony_2p_ground_monitor_reward_models_texture_list_table[6] = { &ProximityRewardTextures, &lost_colony_2p_ground_monitor_reward_models_texture_list, &HUDItemIconTextures, &LostColony2pSnowAndSplashParticlesTextureList_01, &lost_colony_2p_bombfire_texture_list, NULL };
+#else
+NJS_TEXLIST *egg_quarters_ground_monitor_reward_models_texture_lists[6] = {
+#include "assets/stg26D/egg_quarters_ground_monitor_reward_models_texture_lists.inc"
+    egg_quarters_ground_monitor_reward_models_texture_lists_fields_0(&ProximityRewardTextures, &egg_quarters_ground_monitor_reward_models_texture_list, &HUDItemIconTextures, &SnowPuffTextureList, &shared_bombfire_model_texture_list),
+};
+#endif
+
+extern void GroundMonitorGrantSpecial(task *, s32);
+extern void GroundMonitorGrantRing5(task *, s32);
+extern void GroundMonitorGrantLife(task *, s32);
+extern void GroundMonitorGrantRing10(task *, s32);
+extern void GroundMonitorGrantRing20(task *, s32);
+extern void GroundItemGrantBarrier(task *, s32);
+extern void GroundItemGrantGrowth(task *, s32);
+extern void GroundItemGrantMechHP12(task *, s32);
+extern void GroundItemGrantThunderBarrier(task *, s32);
+extern void GroundItemGrantNone(task *, s32);
+extern void GroundItemGrantInvincibility(task *, s32);
+
+GroundMonitorAction GroundMonitorActions[11] = {
+    { 8, GroundMonitorGrantSpecial },
+    { 2, GroundMonitorGrantRing5 },
+    { 10, GroundMonitorGrantLife },
+    { 0, GroundMonitorGrantRing10 },
+    { 1, GroundMonitorGrantRing20 },
+    { 3, GroundItemGrantBarrier },
+    { 4, GroundItemGrantGrowth },
+    { 5, GroundItemGrantMechHP12 },
+    { 6, GroundItemGrantThunderBarrier },
+    { 7, GroundItemGrantNone },
+    { 9, GroundItemGrantInvincibility },
+};
+
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/item_monitor_models.inc"
+#else
+#include "assets/stg26D/item_monitor_models.inc"
+#endif
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#include "common/item_monitor.h"
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[30];
+    Uint32 end;
+} CnkNormalStream30;
+size_assert(CnkNormalStream30, 732);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[14];
+    Uint32 end;
+} CnkNormalStream14;
+size_assert(CnkNormalStream14, 348);
+
+extern NJS_TEXLIST HUDItemIconTextures;
+extern NJS_TEXLIST SnowPuffTextureList;
+extern void ItemMonitorGrantSpecial(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void ItemMonitorGrantRing5(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void ItemMonitorGrantLife(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void ItemMonitorGrantRing10(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void ItemMonitorGrantRing20(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void GroundMonitorGiveBarrierAndScore(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void GroundMonitorGrantGrowth(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void GroundMonitorGrantMechHP12(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void GroundMonitorGiveThunderBarrierAndScore(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void GroundMonitorGrantNone(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+extern void GroundMonitorGiveInvincibilityAndScore(ItemMonitorRewardOwner *, ItemMonitorRewardPlayer);
+
+char ItemGrowthTaskName[11] __attribute__((aligned(4))) = "ExpManExec";
+
+char egg_quarters_itemp_10ring_label_3[13] __attribute__((aligned(16))) = "itemp_10ring";
+
+char egg_quarters_sikake_01_128_label_7[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+char egg_quarters_sikake_04_64_label_7[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+NJS_TEXNAME egg_quarters_item_monitor_models_texture_list_names[3] = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/lost_colony_2p_item_monitor_models_texture_names.inc"
+#else
+#include "assets/stg26D/egg_quarters_item_monitor_models_texture_list_names.inc"
+#endif
+    { egg_quarters_item_monitor_models_texture_list_names_fields_0(egg_quarters_itemp_10ring_label_3) },
+    { egg_quarters_item_monitor_models_texture_list_names_fields_1(egg_quarters_sikake_01_128_label_7) },
+    { egg_quarters_item_monitor_models_texture_list_names_fields_2(egg_quarters_sikake_04_64_label_7) },
+};
+
+NJS_TEXLIST egg_quarters_item_monitor_models_texture_list = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ItemMonitorTextures.inc"
+#else
+#include "assets/stg26D/egg_quarters_item_monitor_models_texture_list.inc"
+#endif
+    egg_quarters_item_monitor_models_texture_list_fields_0(egg_quarters_item_monitor_models_texture_list_names)
+};
+
+Sint16 egg_quarters_item_monitor_models_chunk_model_1_polygons[76] = {
+ASSET_egg_quarters_item_monitor_models_chunk_model_1_polygons
+};
+
+CnkNormalStream30 egg_quarters_item_monitor_models_chunk_model_1_vertices = {
+ASSET_egg_quarters_item_monitor_models_chunk_model_1_vertices
+};
+
+NJS_CNK_MODEL egg_quarters_item_monitor_models_chunk_model_1 = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ItemMonitorModel2.inc"
+#else
+#include "assets/stg26D/egg_quarters_item_monitor_models_chunk_model_1.inc"
+#endif
+    egg_quarters_item_monitor_models_chunk_model_1_fields_0((Sint32 *)&egg_quarters_item_monitor_models_chunk_model_1_vertices, egg_quarters_item_monitor_models_chunk_model_1_polygons)
+};
+
+Sint16 egg_quarters_item_monitor_models_chunk_model_2_polygons[178] = {
+ASSET_egg_quarters_item_monitor_models_chunk_model_2_polygons
+};
+
+CnkNormalStream14 egg_quarters_item_monitor_models_chunk_model_2_vertices = {
+ASSET_egg_quarters_item_monitor_models_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL egg_quarters_item_monitor_models_chunk_model_2 = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ItemMonitorModel1.inc"
+#else
+#include "assets/stg26D/egg_quarters_item_monitor_models_chunk_model_2.inc"
+#endif
+    egg_quarters_item_monitor_models_chunk_model_2_fields_0((Sint32 *)&egg_quarters_item_monitor_models_chunk_model_2_vertices, egg_quarters_item_monitor_models_chunk_model_2_polygons)
+};
+
+Sint16 egg_quarters_item_monitor_models_chunk_model_3_polygons[218] = {
+ASSET_egg_quarters_item_monitor_models_chunk_model_3_polygons
+};
+
+CnkNormalStream14 egg_quarters_item_monitor_models_chunk_model_3_vertices = {
+ASSET_egg_quarters_item_monitor_models_chunk_model_3_vertices
+};
+
+NJS_CNK_MODEL egg_quarters_item_monitor_models_chunk_model_3 = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/ItemMonitorModel0.inc"
+#else
+#include "assets/stg26D/egg_quarters_item_monitor_models_chunk_model_3.inc"
+#endif
+    egg_quarters_item_monitor_models_chunk_model_3_fields_0((Sint32 *)&egg_quarters_item_monitor_models_chunk_model_3_vertices, egg_quarters_item_monitor_models_chunk_model_3_polygons)
+};
+
+CCL_INFO egg_quarters_item_monitor_models_collision_shapes = {
+ASSET_egg_quarters_item_monitor_models_collision_shapes
+};
+
+NJS_TEXLIST *egg_quarters_item_monitor_models_texture_lists[4] = {
+#if defined(GROUND_MONITOR_REWARD_MODELS_LOST_COLONY_2P)
+#include "assets/stg55D/lost_colony_2p_item_monitor_models_texture_list_table.inc"
+#else
+#include "assets/stg26D/egg_quarters_item_monitor_models_texture_lists.inc"
+#endif
+    egg_quarters_item_monitor_models_texture_lists_fields_0(&egg_quarters_item_monitor_models_texture_list, &HUDItemIconTextures, &SnowPuffTextureList),
+};
+
+Reward egg_quarters_item_monitor_models_reward_records[11] = {
+    { 8, ItemMonitorGrantSpecial },
+    { 2, ItemMonitorGrantRing5 },
+    { 10, ItemMonitorGrantLife },
+    { 0, ItemMonitorGrantRing10 },
+    { 1, ItemMonitorGrantRing20 },
+    { 3, GroundMonitorGiveBarrierAndScore },
+    { 4, GroundMonitorGrantGrowth },
+    { 5, GroundMonitorGrantMechHP12 },
+    { 6, GroundMonitorGiveThunderBarrierAndScore },
+    { 7, GroundMonitorGrantNone },
+    { 9, GroundMonitorGiveInvincibilityAndScore },
+};

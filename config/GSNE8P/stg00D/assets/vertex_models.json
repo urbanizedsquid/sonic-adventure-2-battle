@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_scene_child_polygon_list!.data:0x7b708",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_shared_scene_meshes_and_models_polygon_list_copy_4"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_sibling_child_polygon_list!.data:0x79fb0",
+      "format": "asset:Sint16:439",
+      "name": "ASSET_shared_scene_meshes_and_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_sibling_polygon_list!.data:0x7a784",
+      "format": "asset:Sint16:493",
+      "name": "ASSET_shared_scene_meshes_and_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_polygon_list!.data:0x7b0e4",
+      "format": "asset:Sint16:307",
+      "name": "ASSET_shared_scene_meshes_and_models_polygon_list_copy_3"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_sibling_child_vertex_commands!.data:0x7a320",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_sibling_vertex_commands!.data:0x7ab60",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_child_vertex_commands!.data:0x7b34c",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_3"
+    },
+    {
+      "symbol": "chain_enemy_scene_child_vertex_commands!.data:0x7b7ec",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_scene_meshes_and_models_vertex_commands_copy_4"
+    }
+  ]
+}

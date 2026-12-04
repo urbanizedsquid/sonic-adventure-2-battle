@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0x66ac8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x66a7c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x66aa4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x66aa8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x66aac",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x66ab0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0x66a80",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x66a8c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x66a98",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_01_opaque_mesh_sets_display_list!.data:0x65780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_02_opaque_mesh_sets_display_list!.data:0x65980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_02_opaque_mesh_sets_mesh_materials!.data:0x6591c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_02_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_02_vertex_arrays_normals_01!.data:0x65874",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_02_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_02_vertex_arrays_positions!.data:0x6582c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_02_vertex_arrays_uvs_02!.data:0x658bc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_02_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_mesh_materials!.data:0x65f8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_mesh_materials_01!.data:0x65fdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_mesh_materials_02!.data:0x65fe4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_04_materials!.data:0x662cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_04_materials"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_mesh_sets_polygon_indices!.data:0x662e0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_vector_keys_06!.data:0x66a00",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_vector_keys_06"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_vector_keys_07!.data:0x66a20",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_vector_keys_07"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_display_list!.data:0x66000",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_display_list_01!.data:0x66100",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_display_list_02!.data:0x66160",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_vertex_arrays_normals_01!.data:0x65bdc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_vertex_arrays_positions!.data:0x65a2c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_03_vertex_arrays_uvs_02!.data:0x65d8c",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_03_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_04_normals!.data:0x66418",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_04_normals"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_04_positions!.data:0x6634c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_04_positions"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_angle_keys_01!.data:0x665a4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_angle_keys_01"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_angle_keys_02!.data:0x66654",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_angle_keys_02"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_angle_keys_03!.data:0x66734",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_angle_keys_03"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_angle_keys_04!.data:0x66814",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_angle_keys_04"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_angle_keys_05!.data:0x668f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_angle_keys_05"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_vector_keys_01!.data:0x66544",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_vector_keys_02!.data:0x665e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_vector_keys_03!.data:0x666c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_vector_keys_03"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_vector_keys_04!.data:0x667a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_vector_keys_04"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_vector_keys_05!.data:0x66884",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mad_space_2p_f004_launcher_ginja_vector_keys_05"
+    }
+  ]
+}

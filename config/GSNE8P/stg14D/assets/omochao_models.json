@@ -1,0 +1,444 @@
+{
+  "members": [
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject01ModelOpaqueMeshsetsMeshset0Materials!.data:0xf177c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_23"
+    },
+    {
+      "symbol": "shared_omochao_models_ginja_materials_copy_24!.data:0xf1be4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject03ModelOpaqueMeshsetsMeshset0Materials!.data:0xf2014",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_25"
+    },
+    {
+      "symbol": "shared_omochao_models_ginja_materials_copy_26!.data:0xf2484",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05SiblingModelTransparentMeshsetsMeshset0Materials!.data:0xf27a4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05ModelOpaqueMeshsetsMeshset0Materials!.data:0xf2a5c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_28"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset2Materials!.data:0xf3264",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_31"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject07ModelOpaqueMeshsetsMeshset0Materials!.data:0xf37e0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_32"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelOpaqueMeshsetsMeshset0Materials!.data:0xf3c80",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_33"
+    },
+    {
+      "symbol": "TextureNameSikake2464!.data:0xf3e58",
+      "format": "asset:u8:13",
+      "name": "ASSET_TextureNameSikake2464"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_01!.data:0xf3f8c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_02!.data:0xf3fec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_03!.data:0xf404c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_04!.data:0xf407c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_acceleration_step!.data:0xf3e2c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_acceleration_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_progress_threshold!.data:0xf3e30",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_progress_threshold"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_acceleration_damping!.data:0xf3e34",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_acceleration_damping"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_growth_step!.data:0xf3e48",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_growth_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_shrink_step!.data:0xf3e4c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_shrink_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_step!.data:0xf3e50",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_scale!.data:0xf3e54",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_scale"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_position_y_offset!.data:0xf3f5c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_position_y_offset"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_takeoff_vertical_impulse!.data:0xf3f88",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_takeoff_vertical_impulse"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_01!.data:0xf3e38",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_02!.data:0xf3e3c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_03!.data:0xf3e40",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_04!.data:0xf3e44",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_10!.data:0xf40ac",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_10"
+    },
+    {
+      "symbol": "radical_highway_mhsys_text!.data:0xf3f44",
+      "format": "asset:u8:6",
+      "name": "ASSET_radical_highway_mhsys_text"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_07!.data:0xf3f4c",
+      "format": "asset:Sint32:2",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_07"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject01ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf17e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_23"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject03ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf2080",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05SiblingModelTransparentMeshsetsMeshset0DisplayList!.data:0xf2800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_omochao_models_display_list_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf2ac0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_omochao_models_display_list_copy_28"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject07ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf3840",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_omochao_models_display_list_copy_32"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf3ce0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_33"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset0Materials!.data:0xf3204",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_29"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset1Materials!.data:0xf3254",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_30"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject02ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf1c40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_omochao_models_display_list_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject04ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf24e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_omochao_models_display_list_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xf3280",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_omochao_models_display_list_copy_29"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset1DisplayList!.data:0xf3300",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_omochao_models_display_list_copy_30"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset2DisplayList!.data:0xf3440",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_omochao_models_display_list_copy_31"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject01ModelVertexArraysAttribute0Positions!.data:0xf1514",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_omochao_models_points_copy_19"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject02ModelVertexArraysAttribute0Positions!.data:0xf192c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_omochao_models_points_copy_20"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject03ModelVertexArraysAttribute0Positions!.data:0xf1dac",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_omochao_models_points_copy_21"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject04ModelVertexArraysAttribute0Positions!.data:0xf21cc",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_omochao_models_points_copy_22"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05SiblingModelVertexArraysAttribute0Positions!.data:0xf264c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_shared_omochao_models_points_copy_23"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05ModelVertexArraysAttribute0Positions!.data:0xf28ac",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_shared_omochao_models_points_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelVertexArraysAttribute0Positions!.data:0xf2b8c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_shared_omochao_models_points_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject07ModelVertexArraysAttribute0Positions!.data:0xf356c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_shared_omochao_models_points_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelVertexArraysAttribute0Positions!.data:0xf394c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_shared_omochao_models_points_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject01ModelPolygonList!.data:0xef47c",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_19"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject02ModelPolygonList!.data:0xef7a4",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_20"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject03ModelPolygonList!.data:0xefb30",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_21"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject04ModelPolygonList!.data:0xefe58",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_22"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject05ModelPolygonList!.data:0xf01e4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_23"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject06ModelPolygonList!.data:0xf038c",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject07ModelPolygonList!.data:0xf05b8",
+      "format": "asset:Sint16:548",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject08ModelPolygonList!.data:0xf0e1c",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject09ModelPolygonList!.data:0xf1124",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject01ModelVertexArraysAttribute2Texcoords!.data:0xf1664",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_19"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject02ModelVertexArraysAttribute2Texcoords!.data:0xf1aac",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_20"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject03ModelVertexArraysAttribute2Texcoords!.data:0xf1efc",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_21"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject04ModelVertexArraysAttribute2Texcoords!.data:0xf234c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_22"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05SiblingModelVertexArraysAttribute2Texcoords!.data:0xf273c",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_23"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05ModelVertexArraysAttribute2Texcoords!.data:0xf29b4",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelVertexArraysAttribute2Texcoords!.data:0xf2f4c",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject07ModelVertexArraysAttribute2Texcoords!.data:0xf3704",
+      "format": "asset:NJS_TEX:39",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelVertexArraysAttribute2Texcoords!.data:0xf3b5c",
+      "format": "asset:NJS_TEX:57",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject01ModelVertexArraysAttribute1Normals!.data:0xf15bc",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_omochao_models_vectors_copy_19"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject02ModelVertexArraysAttribute1Normals!.data:0xf19ec",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_shared_omochao_models_vectors_copy_20"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject03ModelVertexArraysAttribute1Normals!.data:0xf1e54",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_omochao_models_vectors_copy_21"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject04ModelVertexArraysAttribute1Normals!.data:0xf228c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_shared_omochao_models_vectors_copy_22"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05SiblingModelVertexArraysAttribute1Normals!.data:0xf26c4",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_shared_omochao_models_vectors_copy_23"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05ModelVertexArraysAttribute1Normals!.data:0xf2930",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_shared_omochao_models_vectors_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelVertexArraysAttribute1Normals!.data:0xf2d6c",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_shared_omochao_models_vectors_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject07ModelVertexArraysAttribute1Normals!.data:0xf3638",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_shared_omochao_models_vectors_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelVertexArraysAttribute1Normals!.data:0xf3a54",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_shared_omochao_models_vectors_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject01ModelVertexCommands!.data:0xef5f8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_19"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject02ModelVertexCommands!.data:0xef954",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_20"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject03ModelVertexCommands!.data:0xefcac",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_21"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject04ModelVertexCommands!.data:0xf0008",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_22"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject05ModelVertexCommands!.data:0xf0240",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_23"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject06ModelVertexCommands!.data:0xf0454",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject07ModelVertexCommands!.data:0xf0a00",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject08ModelVertexCommands!.data:0xf0f30",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject09ModelVertexCommands!.data:0xf12a8",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_27"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_lifecycle_float_value!.rodata:0x0",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_39_rodata_0"
+    },
+    {
+      "symbol": "mission_2p_lifecycle_float_value_2!.rodata:0x4",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_39_rodata_4"
+    }
+  ]
+}

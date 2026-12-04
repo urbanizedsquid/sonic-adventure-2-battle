@@ -1,0 +1,5716 @@
+#include "assets/stg22D/ginja_scene_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+#include "src/STAGE/stg22_crazy_gadget/assets/ginja_scene_assets_data/scene_ginja_geometry_declarations.inc"
+
+#include "src/STAGE/stg22_crazy_gadget/assets/ginja_scene_assets_data/texture_bindings_and_geometry.inc"
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_88 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_88.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_88_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_88, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_1_components[264] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_2_components[264] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_3_components[392] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_89_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_89_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_89_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_89_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_89_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_89_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_89_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_89_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_89_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_4_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_89_1_display_list[1056] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_89_2_display_list[1088] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_89_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_89_4_display_list[416] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_89_4_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_89[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_89.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_89_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_89_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_89_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_89_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_89_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_89_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_89_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_89_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_89_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_89_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_89_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_89_4_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_89_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_89_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_89_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_89_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_89, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_89 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_89.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_89_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_89_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_1_components[168] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_2_components[168] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_3_components[224] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_90_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_90_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_90_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_90_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_90_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_90_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_90_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_90_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_90_2_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_90_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_90_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_90_2_display_list[512] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_90_2_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_90[2] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_90.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_90_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_90_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_90_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_90_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_90_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_90_2_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_90_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_90_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_90_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_90_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_90, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_90 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_90.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_90_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_90_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_1_components[168] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_2_components[168] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_3_components[224] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_91_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_91_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_91_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_91_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_91_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_91_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_91_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_91_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_91_2_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_91_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_91_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_91_2_display_list[512] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_91_2_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_91[2] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_91.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_91_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_91_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_91_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_91_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_91_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_91_2_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_91_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_91_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_91_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_91_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_91, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_91 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_91.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_91_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_91_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_1_components[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_2_components[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_3_components[32] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_92_ve_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_model_92_ve_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_92_ve_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_92_ve_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_92_ve_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_92_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_92_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_92_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_92_2_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_92_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_92_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_92_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_92_2_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_92[2] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_92.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_92_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_92_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_92_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_92_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_92_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_92_2_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_model_92 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_92.inc"
+    crazy_gadget_ginja_scene_assets_geometry_model_92_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_92_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_92, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_92 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_92.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_92_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_92, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_1_components[208] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_2_components[208] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_3_components[324] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_93_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_93_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_93_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_93_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_93_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_93_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_93_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_93_2_materials[3] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_93_2_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_93_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_93_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_93_2_display_list[1184] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_93_2_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_93[2] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_93.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_93_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_93_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_93_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_93_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_93_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_93_2_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_93_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_93_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_93_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_93_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_93, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_93 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_93.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_93_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_93_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_1_components[72] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_2_components[72] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_3_components[116] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_94_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_94_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_94_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_94_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_94_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_94_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_94_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_94_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_94_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_94_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_5_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_94_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_94_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_94_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_94_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_94_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_94_5_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_94[5] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_94.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_94_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_94_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_94_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_94_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_94_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_94_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_94_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_94_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_94_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_94_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_94_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_94_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_94_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_94_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_94_5_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_94_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_94_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_94_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_94_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_94, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_94 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_94.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_94_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_94_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_1_components[30] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_2_components[30] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_3_components[44] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_95_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_95_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_95_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_95_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_95_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_95_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_95_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_95_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_95_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_95_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_95_3_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_95_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_95_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_95_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_95_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_95_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_95_3_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_95[3] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_95.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_95_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_95_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_95_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_95_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_95_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_95_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_95_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_95_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_95_3_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_95_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_95_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_95_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_95_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_95, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_95 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_95.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_95_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_95_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_1_components[121] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_2_components[121] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_3_components[158] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_96_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_96_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_96_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_96_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_96_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_5_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_6_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_6_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_7_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_7_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_8_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_8_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_9_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_9_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_96_10_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_10_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_6_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_7_display_list[192] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_7_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_8_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_8_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_9_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_96_10_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_96_10_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_96[10] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_96.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_96_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_96_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_96_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_96_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_96_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_5(crazy_gadget_ginja_scene_assets_geometry_meshes_96_6_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_6_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_6(crazy_gadget_ginja_scene_assets_geometry_meshes_96_7_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_7_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_7(crazy_gadget_ginja_scene_assets_geometry_meshes_96_8_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_8_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_8(crazy_gadget_ginja_scene_assets_geometry_meshes_96_9_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_9_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_96_fields_9(crazy_gadget_ginja_scene_assets_geometry_meshes_96_10_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_96_10_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_96_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_96_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_96_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_96_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_96, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_96 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_96.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_96_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_96_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_1_components[124] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_2_components[124] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_3_components[146] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_97_m_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_97_m_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_97_m_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_97_m_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_97_m_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_97_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_97_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_97_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_97_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_97_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_5_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_97_6_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_6_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_97_7_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_7_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_97_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_97_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_97_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_97_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_97_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_97_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_6_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_97_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_97_7_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_97[7] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_97.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_97_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_97_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_97_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_97_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_97_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_97_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_97_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_97_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_97_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_97_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_97_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_97_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_97_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_97_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_97_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_97_fields_5(crazy_gadget_ginja_scene_assets_geometry_meshes_97_6_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_97_6_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_97_fields_6(crazy_gadget_ginja_scene_assets_geometry_meshes_97_7_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_97_7_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_97_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_97_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_97_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_97_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_97, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_97 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_97.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_97_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_97_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_1_components[33] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_2_components[33] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_3_components[55] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_98_ve_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_model_98_ve_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_98_ve_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_98_ve_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_98_ve_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_98_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_98_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_98_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_98_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_98_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_98_3_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_98_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_98_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_98_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_98_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_98_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_98_3_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_98[3] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_98.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_98_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_98_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_98_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_98_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_98_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_98_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_98_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_98_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_98_3_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_model_98 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_98.inc"
+    crazy_gadget_ginja_scene_assets_geometry_model_98_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_98_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_98, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_98 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_98.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_98_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_98, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_1_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_2_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_3_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_99_ve_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_model_99_ve_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_99_ve_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_99_ve_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_99_ve_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_99_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_99_1_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_99_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_99_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_99[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_99.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_99_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_99_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_99_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_model_99 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_99.inc"
+    crazy_gadget_ginja_scene_assets_geometry_model_99_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_99_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_99, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_99 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_99.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_99_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_99, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_1_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_2_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_3_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_100_v_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_model_100_v_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_100_v_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_100_v_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_100_v_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_100_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_100_1_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_100_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_100_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_100[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_100.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_100_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_100_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_100_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_model_100 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_100.inc"
+    crazy_gadget_ginja_scene_assets_geometry_model_100_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_100_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_100, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_100 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_100.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_100_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_100, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_1_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_2_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_3_components[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_101_v_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_model_101_v_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_101_v_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_101_v_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_101_v_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_101_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_101_1_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_101_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_101_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_101[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_101.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_101_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_101_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_101_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_model_101 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_101.inc"
+    crazy_gadget_ginja_scene_assets_geometry_model_101_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_101_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_101, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_101 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_101.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_101_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_101, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_1_components[52] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_2_components[52] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_3_components[60] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_102_v_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_model_102_v_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_102_v_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_102_v_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_102_v_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_102_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_102_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_102_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_102_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_102_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_5_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_102_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_102_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_102_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_102_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_102_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_102_5_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_102[5] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_102.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_102_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_102_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_102_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_102_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_102_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_102_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_102_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_102_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_102_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_102_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_102_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_102_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_102_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_102_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_102_5_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_model_102 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_102.inc"
+    crazy_gadget_ginja_scene_assets_geometry_model_102_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_102_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_102, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_102 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_102.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_102_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_102, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_1_components[34] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_2_components[34] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_3_components[44] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_103_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_103_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_103_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_103_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_103_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_103_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_103_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_103_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_103_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_4_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_103_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_103_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_103_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_103_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_103_4_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_103[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_103.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_103_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_103_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_103_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_103_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_103_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_103_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_103_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_103_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_103_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_103_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_103_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_103_4_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_103_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_103_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_103_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_103_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_103, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_103 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_103.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_103_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_103_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_1_components[142] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_2_components[142] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_3_components[216] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_104_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_104_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_104_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_104_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_104_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_104_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_104_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_104_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_104_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_104_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_5_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_104_6_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_6_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_104_7_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_7_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_104_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_104_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_104_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_104_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_104_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_104_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_6_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_104_7_display_list[224] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_104_7_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_104[7] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_104.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_104_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_104_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_104_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_104_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_104_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_104_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_104_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_104_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_104_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_104_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_104_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_104_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_104_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_104_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_104_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_104_fields_5(crazy_gadget_ginja_scene_assets_geometry_meshes_104_6_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_104_6_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_104_fields_6(crazy_gadget_ginja_scene_assets_geometry_meshes_104_7_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_104_7_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_104_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_104_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_104_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_104_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_104, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_104 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_104.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_104_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_104_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_1_components[220] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_2_components[220] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_3_components[294] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_105_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_105_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_105_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_105_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_105_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_105_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_105_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_105_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_105_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_105_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_5_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_105_6_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_6_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_105_7_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_7_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_105_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_105_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_105_3_display_list[416] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_105_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_105_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_105_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_6_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_105_7_display_list[224] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_105_7_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_105[7] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_105.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_105_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_105_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_105_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_105_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_105_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_105_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_105_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_105_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_105_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_105_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_105_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_105_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_105_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_105_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_105_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_105_fields_5(crazy_gadget_ginja_scene_assets_geometry_meshes_105_6_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_105_6_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_105_fields_6(crazy_gadget_ginja_scene_assets_geometry_meshes_105_7_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_105_7_display_list) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_106_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_106_1_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_106_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_106_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_106[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_106.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_106_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_106_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_106_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_105_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_105_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_105_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_105_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_105, crazy_gadget_ginja_scene_assets_geometry_meshes_106)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_105 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_105.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_105_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_105_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_1_components[198] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_2_components[198] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_3_components[244] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_106_v_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_model_106_v_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_106_v_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_106_v_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_model_106_v_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_107_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_107_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_107_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_107_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_107_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_5_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_107_6_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_6_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_107_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_107_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_107_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_107_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_107_5_display_list[384] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_107_6_display_list[256] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_107_6_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_107[6] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_107.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_107_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_107_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_107_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_107_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_107_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_107_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_107_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_107_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_107_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_107_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_107_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_107_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_107_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_107_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_107_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_107_fields_5(crazy_gadget_ginja_scene_assets_geometry_meshes_107_6_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_107_6_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_model_106 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_model_106.inc"
+    crazy_gadget_ginja_scene_assets_geometry_model_106_fields_0(crazy_gadget_ginja_scene_assets_geometry_model_106_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_107, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_106 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_106.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_106_fields_0(&crazy_gadget_ginja_scene_assets_geometry_model_106, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_1_components[88] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_2_components[88] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_3_components[200] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_107_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_107_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_107_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_107_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_107_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_108_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_108_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_108_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_108_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_108_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_5_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_108_1_display_list[384] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_108_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_108_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_108_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_108_5_display_list[192] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_108_5_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_108[5] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_108.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_108_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_108_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_108_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_108_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_108_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_108_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_108_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_108_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_108_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_108_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_108_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_108_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_108_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_108_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_108_5_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_107_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_107_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_107_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_107_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_108, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_107 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_107.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_107_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_107_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_1_components[218] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_2_components[218] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_3_components[470] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_108_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_108_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_108_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_108_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_108_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_109_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_109_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_109_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_109_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_109_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_5_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_109_6_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_6_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_109_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_109_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_109_3_display_list[320] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_109_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_109_5_display_list[736] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_109_6_display_list[640] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_109_6_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_109[6] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_109.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_109_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_109_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_109_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_109_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_109_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_109_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_109_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_109_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_109_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_109_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_109_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_109_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_109_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_109_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_109_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_109_fields_5(crazy_gadget_ginja_scene_assets_geometry_meshes_109_6_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_109_6_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_108_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_108_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_108_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_108_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_109, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_108 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_108.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_108_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_108_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_1_components[205] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_2_components[205] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_3_components[479] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_109_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_109_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_109_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_109_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_109_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_110_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_110_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_110_4_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_110_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_5_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_110_6_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_6_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_110_7_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_7_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_110_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_110_2_display_list[384] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_110_3_display_list[448] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_110_4_display_list[448] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_110_5_display_list[832] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_110_6_display_list[256] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_6_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_110_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_110_7_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_110[7] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_110.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_110_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_110_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_110_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_110_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_110_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_110_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_110_fields_2(NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_110_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_110_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_110_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_110_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_110_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_110_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_110_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_110_fields_5(crazy_gadget_ginja_scene_assets_geometry_meshes_110_6_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_110_6_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_110_fields_6(crazy_gadget_ginja_scene_assets_geometry_meshes_110_7_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_110_7_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_109_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_109_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_109_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_109_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_110, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_109 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_109.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_109_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_109_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_1_components[188] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_2_components[188] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_3_components[473] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_110_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_110_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_110_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_110_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_110_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_111_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_111_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_111_3_materials[3] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_111_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_5_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_111_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_111_2_display_list[736] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_111_3_display_list[800] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_111_4_display_list[320] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_111_5_display_list[352] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_111_5_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_111[5] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_111.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_111_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_111_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_111_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_111_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_111_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_111_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_111_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_111_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_111_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_111_fields_3(NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_111_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_111_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_111_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_111_5_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_110_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_110_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_110_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_110_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_111, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_110 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_110.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_110_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_110_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_1_components[266] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_2_components[266] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_3_components[586] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_111_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_111_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_111_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_111_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_111_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_112_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_112_2_materials[3] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_112_3_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_3_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_112_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_5_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_112_1_display_list[1344] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_112_2_display_list[768] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_112_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_112_4_display_list[960] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_112_5_display_list[1184] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_5_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_112_6_display_list[608] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_112_6_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_112[6] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_112.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_112_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_112_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_112_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_112_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_112_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_112_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_112_fields_2(crazy_gadget_ginja_scene_assets_geometry_meshes_112_3_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_112_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_112_fields_3(NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_112_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_112_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_112_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_112_5_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_112_fields_5(NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_112_6_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_111_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_111_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_111_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_111_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_112, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_111 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_111.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_111_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_111_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_1_components[120] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_2_components[120] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_3_components[248] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_112_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_112_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_112_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_112_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_112_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_113_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_113_2_materials[2] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_2_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_113_4_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_4_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_113_5_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_5_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_113_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_113_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_2_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_113_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_3_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_113_4_display_list[448] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_4_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_113_5_display_list[192] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_113_5_display_list
+};
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_113[5] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_113.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_113_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_113_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_113_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_113_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_113_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_113_2_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_113_fields_2(NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_113_3_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_113_fields_3(crazy_gadget_ginja_scene_assets_geometry_meshes_113_4_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_113_4_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_113_fields_4(crazy_gadget_ginja_scene_assets_geometry_meshes_113_5_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_113_5_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_112_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_112_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_112_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_112_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_113, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_112 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_112.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_112_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_112_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_1_components[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_1_components
+};
+
+Uint32 crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_2_components[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_3_components[56] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_113_arrays.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_object_113_arrays_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_1_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_113_arrays_fields_1(crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_2_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_113_arrays_fields_2(crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays_3_components) },
+    { crazy_gadget_ginja_scene_assets_geometry_object_113_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_114_1_materials[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_114_1_materials
+};
+
+GJS_MATERIAL crazy_gadget_ginja_scene_assets_geometry_meshes_114_2_materials[1] = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_114_2_materials
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_114_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_114_1_display_list
+};
+
+Uint8 crazy_gadget_ginja_scene_assets_geometry_meshes_114_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_ginja_scene_assets_geometry_meshes_114_2_display_list
+};
+
+/* SDK scene geometry and resource records, in original order. */
+extern GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_114[2];
+extern GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_113_model;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_113;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_1[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_1_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_1_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_1_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_1;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_1;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_2[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_2_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_2_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_2_model_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_2_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_2;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_3[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_3_model_meshes_1_indices[52];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_3_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_3_model_points[30];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_3_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_3;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_4[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_4_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_4_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_4_model_points[28];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_4_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_4;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_5[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_5_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_5_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_5_points[9];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_5;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_5;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_6[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_6_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_6_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_6_model_points[23];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_6_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_6;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_7[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_7_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_7_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_7_points[9];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_7;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_7;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_8[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_8_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_8_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_8_model_points[20];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_8_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_8;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_9[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_9_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_9_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_9_points[22];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_9;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_9;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_10[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_10_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_10_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_10_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_10;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_10;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_11[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_11_model_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_11_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_11_model_points[16];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_11_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_11;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_12[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_12_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_12_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_12_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_12;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_12;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_13[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_13_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_13_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_13_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_13;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_13;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_14[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_14_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_14_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_14_model_points[22];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_14_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_14;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_15[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_15_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_15_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_15_model_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_15_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_15;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_16[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_16_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_16_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_16_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_16;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_16;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_17[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_17_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_17_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_17_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_17;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_17;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_18[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_18_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_18_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_18_model_points[20];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_18_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_18;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_19[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_19_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_19_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_19_model_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_19_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_19;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_20[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_20_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_20_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_20_model_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_20_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_20;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_21[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_21_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_21_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_21_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_21;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_21;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_22[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_22_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_22_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_22_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_22;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_22;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_23[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_23_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_23_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_23_model_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_23_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_23;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_24[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_24_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_24_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_24_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_24;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_24;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_25[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_25_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_25_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_25_model_points[27];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_25_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_25;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_26[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_26_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_26_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_26_points[10];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_26;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_26;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_27[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_27_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_27_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_27_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_27;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_27;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_28[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_28_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_28_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_28_model_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_28_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_28;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_29[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_29_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_29_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_29_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_29;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_29;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_30[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_30_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_30_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_30_model_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_30_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_30;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_31[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_31_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_31_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_31_model_points[19];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_31_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_31;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_32[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_32_meshes_1_indices[118];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_32_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_32_points[53];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_32;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_32;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_33[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_33_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_33_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_33_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_33;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_33;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_34[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_34_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_34_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_34_points[10];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_34;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_34;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_35[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_35_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_35_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_35_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_35;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_35;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_36[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_36_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_36_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_36_model_points[26];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_36_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_36;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_37[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_37_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_37_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_37_model_points[21];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_37_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_37;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_38[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_38_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_38_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_38_model_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_38_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_38;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_39[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_39_model_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_39_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_39_model_points[23];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_39_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_39;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_40[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_40_model_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_40_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_40_model_points[26];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_40_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_40;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_41[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_41_model_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_41_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_41_model_points[27];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_41_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_41;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_42[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_42_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_42_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_42_model_points[9];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_42_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_42;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_43[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_43_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_43_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_43_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_43;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_43;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_44[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_44_meshes_1_indices[110];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_44_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_44_points[48];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_44;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_44;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_45[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_45_meshes_1_indices[12];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_45_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_45_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_45;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_45;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_46[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_46_meshes_1_indices[54];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_46_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_46_points[29];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_46;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_46;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_47[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_47_model_meshes_1_indices[52];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_47_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_47_model_points[20];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_47_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_47;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_48[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_48_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_48_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_48_points[30];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_48;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_48;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_49[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_49_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_49_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_49_model_points[9];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_49_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_49;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_50[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_50_meshes_1_indices[52];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_50_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_50_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_50;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_50;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_51[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_51_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_51_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_51_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_51;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_51;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_52[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_52_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_52_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_52_model_points[13];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_52_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_52;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_53[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_53_meshes_1_indices[62];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_53_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_53_points[31];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_53;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_53;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_54[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_54_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_54_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_54_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_54;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_54;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_55[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_55_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_55_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_55_points[31];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_55;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_55;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_56[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_56_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_56_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_56_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_56;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_56;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_57[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_57_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_57_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_57_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_57;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_57;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_58[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_58_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_58_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_58_points[25];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_58;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_58;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_59[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_59_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_59_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_59_points[10];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_59;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_59;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_60[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_60_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_60_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_60_points[23];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_60;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_60;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_61[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_61_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_61_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_61_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_61;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_61;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_62[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_62_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_62_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_62_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_62;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_62;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_63[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_63_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_63_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_63_model_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_63_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_63;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_64[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_64_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_64_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_64_model_points[15];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_64_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_64;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_65[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_65_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_65_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_65_model_points[15];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_65_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_65;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_66[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_66_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_66_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_66_points[15];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_66;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_66;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_67[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_67_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_67_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_67_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_67;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_67;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_68[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_68_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_68_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_68_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_68;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_68;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_69[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_69_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_69_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_69_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_69;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_69;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_70[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_70_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_70_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_70_points[22];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_70;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_70;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_71[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_71_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_71_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_71_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_71;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_71;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_72[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_72_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_72_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_72_points[20];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_72;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_72;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_73[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_73_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_73_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_73_model_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_73_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_73;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_74[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_74_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_74_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_74_model_points[9];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_74_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_74;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_75[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_75_model_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_75_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_75_model_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_75_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_75;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_76[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_76_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_76_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_76_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_76;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_76;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_77[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_77_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_77_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_77_model_points[16];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_77_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_77;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_78[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_78_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_78_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_78_model_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_78_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_78;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_79[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_79_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_79_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_79_model_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_79_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_79;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_80[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_80_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_80_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_80_model_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_80_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_80;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_81[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_81_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_81_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_81_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_81;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_81;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_82[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_82_model_meshes_1_indices[98];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_82_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_82_model_points[42];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_82_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_82;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_83[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_83_model_meshes_1_indices[98];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_83_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_83_model_points[44];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_83_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_83;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_84[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_84_model_meshes_1_indices[66];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_84_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_84_model_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_84_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_84;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_85[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_85_model_meshes_1_indices[80];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_85_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_85_model_points[32];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_85_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_85;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_86[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_86_model_meshes_1_indices[74];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_86_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_86_model_points[30];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_86_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_86;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_87[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_87_model_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_87_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_87_model_points[20];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_87_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_87;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_88[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_88_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_88_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_88_model_points[20];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_88_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_88;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_89[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_89_model_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_89_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_89_model_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_89_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_89;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_90[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_90_model_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_90_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_90_model_points[16];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_90_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_90;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_91[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_91_model_meshes_1_indices[12];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_91_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_91_model_points[10];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_91_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_91;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_92[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_92_model_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_92_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_92_model_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_92_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_92;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_93[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_93_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_93_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_93_model_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_93_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_93;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_94[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_94_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_94_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_94_model_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_94_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_94;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_95[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_95_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_95_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_95_model_points[26];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_95_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_95;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_96[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_96_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_96_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_96_model_points[22];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_96_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_96;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_97[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_97_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_97_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_97_model_points[26];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_97_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_97;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_98[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_98_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_98_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_98_model_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_98_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_98;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_99[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_99_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_99_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_99_model_points[14];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_99_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_99;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_100[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_100_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_100_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_100_model_points[30];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_100_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_100;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_101[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_101_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_101_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_101_model_points[10];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_101_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_101;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_102[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_102_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_102_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_102_model_points[12];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_102_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_102;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_103[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_103_model_meshes_1_indices[44];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_103_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_103_model_points[24];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_103_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_103;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_104[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_104_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_104_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_104_model_points[29];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_104_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_104;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_105[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_105_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_105_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_105_model_points[10];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_105_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_105;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_106[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_106_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_106_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_106_model_points[18];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_106_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_106;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_107[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_107_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_107_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_107_model_points[9];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_107_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_107;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_108[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_108_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_108_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_108_model_points[8];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_108_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_108;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_109[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_109_model_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_109_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_109_model_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_109_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_109;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_110[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_model_110_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_110_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_model_110_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_model_110;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_110;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_111[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_111_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_111_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_111_model_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_111_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_111;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_112[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_112_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_112_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_112_model_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_112_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_112;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_113[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_113_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_113_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_113_model_points[33];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_113_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_113;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_114[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_114_model_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_114_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_114_model_points[27];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_114_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_114;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_115[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_115_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_115_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_115_model_points[33];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_115_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_115;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_116[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_116_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_116_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_116_model_points[6];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_116_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_116;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_117[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_117_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_117_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_117_model_points[15];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_117_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_117;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_118[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_118_model_meshes_1_indices[70];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_118_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_118_model_points[42];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_118_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_118;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_119[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_119_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_119_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_119_model_points[9];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_119_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_119;
+extern NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_120[1];
+extern Sint16 crazy_gadget_ginja_scene_assets_object_120_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_120_model_meshes[1];
+extern NJS_POINT3 crazy_gadget_ginja_scene_assets_object_120_model_points[15];
+extern NJS_MODEL crazy_gadget_ginja_scene_assets_object_120_model;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_120;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_114;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_115;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_116;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_117;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_118;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_119;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_120;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_121;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_122;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_123;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_124;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_125;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_126;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_127;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_128;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_129;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_130;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_131;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_132;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_133;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_134;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_135;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_136;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_137;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_138;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_139;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_140;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_141;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_142;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_143;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_144;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_145;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_146;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_147;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_148;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_149;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_150;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_151;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_152;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_153;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_154;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_155;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_156;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_157;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_158;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_159;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_160;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_161;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_162;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_163;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_164;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_165;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_166;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_167;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_168;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_169;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_170;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_171;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_172;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_173;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_174;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_175;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_176;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_177;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_178;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_179;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_180;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_181;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_182;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_183;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_184;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_185;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_186;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_187;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_188;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_189;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_190;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_191;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_192;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_193;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_194;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_195;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_196;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_197;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_198;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_199;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_200;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_201;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_202;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_203;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_204;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_205;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_206;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_207;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_208;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_209;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_210;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_211;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_212;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_213;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_214;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_215;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_216;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_217;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_218;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_219;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_220;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_221;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_222;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_223;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_224;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_225;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_226;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_227;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_228;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_229;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_230;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_231;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_232;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_233;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_234;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_235;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_236;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_237;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_238;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_239;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_240;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_241;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_242;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_243;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_244;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_245;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_246;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_247;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_248;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_249;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_250;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_251;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_252;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_253;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_254;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_255;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_256;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_257;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_258;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_259;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_260;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_261;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_262;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_263;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_264;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_265;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_266;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_267;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_268;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_269;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_270;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_271;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_272;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_273;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_274;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_275;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_276;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_277;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_278;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_279;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_280;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_281;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_282;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_283;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_284;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_285;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_286;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_287;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_288;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_289;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_290;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_291;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_292;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_293;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_294;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_295;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_296;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_297;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_298;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_299;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_300;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_301;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_302;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_303;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_304;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_305;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_306;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_307;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_308;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_309;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_310;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_311;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_312;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_313;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_314;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_315;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_316;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_317;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_318;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_319;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_320;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_321;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_322;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_323;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_324;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_325;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_326;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_327;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_328;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_329;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_330;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_331;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_332;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_333;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_334;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_335;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_336;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_337;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_338;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_339;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_340;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_341;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_342;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_343;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_344;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_345;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_346;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_347;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_348;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_349;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_350;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_351;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_352;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_353;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_354;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_355;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_356;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_357;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_358;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_359;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_360;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_361;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_362;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_363;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_364;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_365;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_366;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_367;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_368;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_369;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_370;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_371;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_372;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_373;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_374;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_375;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_376;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_377;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_378;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_379;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_380;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_381;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_382;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_383;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_384;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_385;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_386;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_387;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_388;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_389;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_390;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_391;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_392;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_393;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_394;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_395;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_396;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_397;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_398;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_399;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_400;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_401;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_402;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_403;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_404;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_405;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_406;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_407;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_408;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_409;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_410;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_411;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_412;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_413;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_414;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_415;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_416;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_417;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_418;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_419;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_420;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_421;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_422;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_423;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_424;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_425;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_426;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_427;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_428;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_429;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_430;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_431;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_432;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_433;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_434;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_435;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_436;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_437;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_438;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_439;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_440;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_441;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_442;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_443;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_444;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_445;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_446;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_447;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_448;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_449;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_450;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_451;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_452;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_453;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_454;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_455;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_456;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_457;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_458;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_459;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_460;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_461;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_462;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_463;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_464;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_465;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_466;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_467;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_468;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_469;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_470;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_471;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_472;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_473;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_474;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_475;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_476;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_477;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_478;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_479;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_480;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_481;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_482;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_483;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_484;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_485;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_486;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_487;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_488;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_489;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_490;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_491;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_492;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_493;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_494;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_495;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_496;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_497;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_498;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_499;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_500;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_501;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_502;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_503;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_504;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_505;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_506;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_507;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_508;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_509;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_510;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_511;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_512;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_513;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_514;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_515;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_516;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_517;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_518;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_519;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_520;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_521;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_522;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_523;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_524;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_525;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_526;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_527;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_528;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_529;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_530;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_531;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_532;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_533;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_534;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_535;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_536;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_537;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_538;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_539;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_540;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_541;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_542;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_543;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_544;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_545;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_546;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_547;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_548;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_549;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_550;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_551;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_552;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_553;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_554;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_555;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_556;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_557;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_558;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_559;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_560;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_561;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_562;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_563;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_564;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_565;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_566;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_567;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_568;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_569;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_570;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_571;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_572;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_573;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_574;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_575;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_576;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_577;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_578;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_579;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_580;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_581;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_582;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_583;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_584;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_585;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_586;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_587;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_588;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_589;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_590;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_591;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_592;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_593;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_594;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_595;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_596;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_597;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_598;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_599;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_600;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_601;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_602;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_603;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_604;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_605;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_606;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_607;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_608;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_609;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_610;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_611;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_612;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_613;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_614;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_615;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_616;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_617;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_618;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_619;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_620;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_621;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_622;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_623;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_624;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_625;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_626;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_627;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_628;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_629;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_630;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_631;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_632;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_633;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_634;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_635;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_636;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_637;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_638;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_639;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_640;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_641;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_642;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_643;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_644;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_645;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_646;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_647;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_648;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_649;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_650;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_651;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_652;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_653;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_654;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_655;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_656;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_657;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_658;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_659;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_660;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_661;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_662;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_663;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_664;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_665;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_666;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_667;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_668;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_669;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_670;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_671;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_672;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_673;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_674;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_675;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_676;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_677;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_678;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_679;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_680;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_681;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_682;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_683;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_684;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_685;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_686;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_687;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_688;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_689;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_690;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_691;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_692;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_693;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_694;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_695;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_696;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_697;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_698;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_699;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_700;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_701;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_702;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_703;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_704;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_705;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_706;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_707;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_708;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_709;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_710;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_711;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_712;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_713;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_714;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_715;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_716;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_717;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_718;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_719;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_720;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_721;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_722;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_723;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_724;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_725;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_726;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_727;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_728;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_729;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_730;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_731;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_732;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_733;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_734;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_735;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_736;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_737;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_738;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_739;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_740;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_741;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_742;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_743;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_744;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_745;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_746;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_747;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_748;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_749;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_750;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_751;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_752;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_753;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_754;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_755;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_756;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_757;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_758;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_759;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_760;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_761;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_762;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_763;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_764;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_765;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_766;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_767;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_768;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_769;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_770;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_771;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_772;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_773;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_774;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_775;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_776;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_777;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_778;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_779;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_780;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_781;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_782;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_783;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_784;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_785;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_786;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_787;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_788;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_789;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_790;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_791;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_792;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_793;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_794;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_795;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_796;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_797;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_798;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_799;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_800;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_801;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_802;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_803;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_804;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_805;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_806;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_807;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_808;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_809;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_810;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_811;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_812;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_813;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_814;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_815;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_816;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_817;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_818;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_819;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_820;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_821;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_822;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_823;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_824;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_825;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_826;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_827;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_828;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_829;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_830;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_831;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_832;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_833;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_834;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_835;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_836;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_837;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_838;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_839;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_840;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_841;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_842;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_843;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_844;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_845;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_846;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_847;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_848;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_849;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_850;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_851;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_852;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_853;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_854;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_855;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_856;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_857;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_858;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_859;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_860;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_861;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_862;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_863;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_864;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_865;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_866;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_867;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_868;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_869;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_870;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_871;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_872;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_873;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_874;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_875;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_876;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_877;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_878;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_879;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_880;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_881;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_882;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_883;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_884;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_885;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_886;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_887;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_888;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_889;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_890;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_891;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_892;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_893;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_894;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_895;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_896;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_897;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_898;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_899;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_900;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_901;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_902;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_903;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_904;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_905;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_906;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_907;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_908;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_909;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_910;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_911;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_912;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_913;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_914;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_915;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_916;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_917;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_918;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_919;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_920;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_921;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_922;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_923;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_924;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_925;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_926;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_927;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_928;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_929;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_930;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_931;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_932;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_933;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_934;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_935;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_936;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_937;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_938;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_939;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_940;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_941;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_942;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_943;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_944;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_945;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_946;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_947;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_948;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_949;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_950;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_951;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_952;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_953;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_954;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_955;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_956;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_957;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_958;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_959;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_960;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_961;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_962;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_963;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_964;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_965;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_966;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_967;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_968;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_969;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_970;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_971;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_972;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_973;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_974;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_975;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_976;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_977;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_978;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_979;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_980;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_981;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_982;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_983;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_984;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_985;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_986;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_987;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_988;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_989;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_990;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_991;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_992;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_993;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_994;
+extern GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_995;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_121;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_122;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_123;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_124;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_125;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_126;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_127;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_128;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_129;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_130;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_131;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_132;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_133;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_134;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_135;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_136;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_137;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_138;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_139;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_140;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_141;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_142;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_143;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_144;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_145;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_146;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_147;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_148;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_149;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_150;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_151;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_152;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_153;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_154;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_155;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_156;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_157;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_158;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_159;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_160;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_161;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_162;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_163;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_164;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_165;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_166;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_167;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_168;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_169;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_170;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_171;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_172;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_173;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_174;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_175;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_176;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_177;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_178;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_179;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_180;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_181;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_182;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_183;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_184;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_185;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_186;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_187;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_188;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_189;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_190;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_191;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_192;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_193;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_194;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_195;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_196;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_197;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_198;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_199;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_200;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_201;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_202;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_203;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_204;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_205;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_206;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_207;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_208;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_209;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_210;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_211;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_212;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_213;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_214;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_215;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_216;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_217;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_218;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_219;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_220;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_221;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_222;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_223;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_224;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_225;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_226;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_227;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_228;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_229;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_230;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_231;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_232;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_233;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_234;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_235;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_236;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_237;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_238;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_239;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_240;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_241;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_242;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_243;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_244;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_245;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_246;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_247;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_248;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_249;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_250;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_251;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_252;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_253;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_254;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_255;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_256;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_257;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_258;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_259;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_260;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_261;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_262;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_263;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_264;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_265;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_266;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_267;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_268;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_269;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_270;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_271;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_272;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_273;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_274;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_275;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_276;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_277;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_278;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_279;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_280;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_281;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_282;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_283;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_284;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_285;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_286;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_287;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_288;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_289;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_290;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_291;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_292;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_293;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_294;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_295;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_296;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_297;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_298;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_299;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_300;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_301;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_302;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_303;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_304;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_305;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_306;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_307;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_308;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_309;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_310;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_311;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_312;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_313;
+extern NJS_OBJECT crazy_gadget_ginja_scene_assets_object_314;
+
+GJS_MESHSET crazy_gadget_ginja_scene_assets_geometry_meshes_114[2] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_meshes_114.inc"
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_114_fields_0(crazy_gadget_ginja_scene_assets_geometry_meshes_114_1_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_114_1_display_list) },
+    { crazy_gadget_ginja_scene_assets_geometry_meshes_114_fields_1(crazy_gadget_ginja_scene_assets_geometry_meshes_114_2_materials, crazy_gadget_ginja_scene_assets_geometry_meshes_114_2_display_list) },
+};
+
+GJS_MODEL crazy_gadget_ginja_scene_assets_geometry_object_113_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_113_model.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_113_model_fields_0(crazy_gadget_ginja_scene_assets_geometry_object_113_model_vertex_arrays, NULL, crazy_gadget_ginja_scene_assets_geometry_meshes_114, NULL)
+};
+
+GJS_OBJECT crazy_gadget_ginja_scene_assets_geometry_object_113 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_geometry_object_113.inc"
+    crazy_gadget_ginja_scene_assets_geometry_object_113_fields_0(&crazy_gadget_ginja_scene_assets_geometry_object_113_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_1[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_1
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_1_meshes_1_indices[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_1_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_1_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_1_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_1_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_1_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_1_points[6] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_1_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_1 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_1.inc"
+    crazy_gadget_ginja_scene_assets_model_1_fields_0(crazy_gadget_ginja_scene_assets_model_1_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_1_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_1)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_1 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_1.inc"
+    crazy_gadget_ginja_scene_assets_object_1_fields_0(&crazy_gadget_ginja_scene_assets_model_1, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_2[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_2
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_2_model_meshes_1_indices[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_2_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_2_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_2_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_2_model_points[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_2_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_2_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_2_model.inc"
+    crazy_gadget_ginja_scene_assets_object_2_model_fields_0(crazy_gadget_ginja_scene_assets_object_2_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_2_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_2)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_2 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_2.inc"
+    crazy_gadget_ginja_scene_assets_object_2_fields_0(&crazy_gadget_ginja_scene_assets_object_2_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_3[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_3
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_3_model_meshes_1_indices[52] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_3_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_3_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_3_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_3_model_points[30] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_3_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_3_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_3_model.inc"
+    crazy_gadget_ginja_scene_assets_object_3_model_fields_0(crazy_gadget_ginja_scene_assets_object_3_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_3_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_3)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_3 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_3.inc"
+    crazy_gadget_ginja_scene_assets_object_3_fields_0(&crazy_gadget_ginja_scene_assets_object_3_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_4[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_4
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_4_model_meshes_1_indices[42] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_4_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_4_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_4_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_4_model_points[28] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_4_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_4_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_4_model.inc"
+    crazy_gadget_ginja_scene_assets_object_4_model_fields_0(crazy_gadget_ginja_scene_assets_object_4_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_4_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_4)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_4 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_4.inc"
+    crazy_gadget_ginja_scene_assets_object_4_fields_0(&crazy_gadget_ginja_scene_assets_object_4_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_5[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_5
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_5_meshes_1_indices[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_5_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_5_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_5_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_5_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_5_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_5_points[9] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_5_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_5 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_5.inc"
+    crazy_gadget_ginja_scene_assets_model_5_fields_0(crazy_gadget_ginja_scene_assets_model_5_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_5_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_5)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_5 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_5.inc"
+    crazy_gadget_ginja_scene_assets_object_5_fields_0(&crazy_gadget_ginja_scene_assets_model_5, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_6[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_6
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_6_model_meshes_1_indices[48] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_6_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_6_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_6_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_6_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_6_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_6_model_points[23] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_6_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_6_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_6_model.inc"
+    crazy_gadget_ginja_scene_assets_object_6_model_fields_0(crazy_gadget_ginja_scene_assets_object_6_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_6_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_6)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_6 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_6.inc"
+    crazy_gadget_ginja_scene_assets_object_6_fields_0(&crazy_gadget_ginja_scene_assets_object_6_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_7[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_7
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_7_meshes_1_indices[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_7_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_7_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_7_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_7_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_7_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_7_points[9] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_7_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_7 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_7.inc"
+    crazy_gadget_ginja_scene_assets_model_7_fields_0(crazy_gadget_ginja_scene_assets_model_7_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_7_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_7)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_7 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_7.inc"
+    crazy_gadget_ginja_scene_assets_object_7_fields_0(&crazy_gadget_ginja_scene_assets_model_7, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_8[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_8
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_8_model_meshes_1_indices[36] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_8_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_8_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_8_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_8_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_8_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_8_model_points[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_8_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_8_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_8_model.inc"
+    crazy_gadget_ginja_scene_assets_object_8_model_fields_0(crazy_gadget_ginja_scene_assets_object_8_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_8_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_8)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_8 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_8.inc"
+    crazy_gadget_ginja_scene_assets_object_8_fields_0(&crazy_gadget_ginja_scene_assets_object_8_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_9[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_9
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_9_meshes_1_indices[36] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_9_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_9_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_9_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_9_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_9_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_9_points[22] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_9_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_9 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_9.inc"
+    crazy_gadget_ginja_scene_assets_model_9_fields_0(crazy_gadget_ginja_scene_assets_model_9_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_9_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_9)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_9 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_9.inc"
+    crazy_gadget_ginja_scene_assets_object_9_fields_0(&crazy_gadget_ginja_scene_assets_model_9, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_10[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_10
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_10_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_10_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_10_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_10_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_10_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_10_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_10_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_10_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_10 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_10.inc"
+    crazy_gadget_ginja_scene_assets_model_10_fields_0(crazy_gadget_ginja_scene_assets_model_10_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_10_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_10)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_10 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_10.inc"
+    crazy_gadget_ginja_scene_assets_object_10_fields_0(&crazy_gadget_ginja_scene_assets_model_10, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_11[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_11
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_11_model_meshes_1_indices[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_11_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_11_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_11_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_11_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_11_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_11_model_points[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_11_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_11_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_11_model.inc"
+    crazy_gadget_ginja_scene_assets_object_11_model_fields_0(crazy_gadget_ginja_scene_assets_object_11_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_11_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_11)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_11 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_11.inc"
+    crazy_gadget_ginja_scene_assets_object_11_fields_0(&crazy_gadget_ginja_scene_assets_object_11_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_12[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_12
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_12_meshes_1_indices[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_12_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_12_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_12_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_12_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_12_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_12_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_12_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_12 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_12.inc"
+    crazy_gadget_ginja_scene_assets_model_12_fields_0(crazy_gadget_ginja_scene_assets_model_12_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_12_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_12)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_12 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_12.inc"
+    crazy_gadget_ginja_scene_assets_object_12_fields_0(&crazy_gadget_ginja_scene_assets_model_12, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_13[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_13
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_13_meshes_1_indices[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_13_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_13_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_13_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_13_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_13_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_13_points[6] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_13_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_13 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_13.inc"
+    crazy_gadget_ginja_scene_assets_model_13_fields_0(crazy_gadget_ginja_scene_assets_model_13_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_13_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_13)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_13 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_13.inc"
+    crazy_gadget_ginja_scene_assets_object_13_fields_0(&crazy_gadget_ginja_scene_assets_model_13, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_14[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_14
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_14_model_meshes_1_indices[38] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_14_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_14_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_14_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_14_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_14_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_14_model_points[22] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_14_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_14_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_14_model.inc"
+    crazy_gadget_ginja_scene_assets_object_14_model_fields_0(crazy_gadget_ginja_scene_assets_object_14_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_14_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_14)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_14 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_14.inc"
+    crazy_gadget_ginja_scene_assets_object_14_fields_0(&crazy_gadget_ginja_scene_assets_object_14_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_15[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_15
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_15_model_meshes_1_indices[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_15_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_15_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_15_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_15_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_15_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_15_model_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_15_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_15_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_15_model.inc"
+    crazy_gadget_ginja_scene_assets_object_15_model_fields_0(crazy_gadget_ginja_scene_assets_object_15_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_15_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_15)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_15 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_15.inc"
+    crazy_gadget_ginja_scene_assets_object_15_fields_0(&crazy_gadget_ginja_scene_assets_object_15_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_16[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_16
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_16_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_16_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_16_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_16_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_16_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_16_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_16_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_16_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_16 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_16.inc"
+    crazy_gadget_ginja_scene_assets_model_16_fields_0(crazy_gadget_ginja_scene_assets_model_16_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_16_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_16)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_16 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_16.inc"
+    crazy_gadget_ginja_scene_assets_object_16_fields_0(&crazy_gadget_ginja_scene_assets_model_16, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_17[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_17
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_17_meshes_1_indices[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_17_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_17_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_17_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_17_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_17_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_17_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_17_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_17 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_17.inc"
+    crazy_gadget_ginja_scene_assets_model_17_fields_0(crazy_gadget_ginja_scene_assets_model_17_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_17_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_17)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_17 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_17.inc"
+    crazy_gadget_ginja_scene_assets_object_17_fields_0(&crazy_gadget_ginja_scene_assets_model_17, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_18[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_18
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_18_model_meshes_1_indices[36] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_18_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_18_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_18_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_18_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_18_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_18_model_points[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_18_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_18_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_18_model.inc"
+    crazy_gadget_ginja_scene_assets_object_18_model_fields_0(crazy_gadget_ginja_scene_assets_object_18_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_18_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_18)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_18 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_18.inc"
+    crazy_gadget_ginja_scene_assets_object_18_fields_0(&crazy_gadget_ginja_scene_assets_object_18_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_19[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_19
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_19_model_meshes_1_indices[28] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_19_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_19_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_19_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_19_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_19_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_19_model_points[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_19_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_19_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_19_model.inc"
+    crazy_gadget_ginja_scene_assets_object_19_model_fields_0(crazy_gadget_ginja_scene_assets_object_19_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_19_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_19)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_19 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_19.inc"
+    crazy_gadget_ginja_scene_assets_object_19_fields_0(&crazy_gadget_ginja_scene_assets_object_19_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_20[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_20
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_20_model_meshes_1_indices[28] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_20_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_20_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_20_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_20_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_20_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_20_model_points[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_20_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_20_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_20_model.inc"
+    crazy_gadget_ginja_scene_assets_object_20_model_fields_0(crazy_gadget_ginja_scene_assets_object_20_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_20_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_20)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_20 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_20.inc"
+    crazy_gadget_ginja_scene_assets_object_20_fields_0(&crazy_gadget_ginja_scene_assets_object_20_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_21[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_21
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_21_meshes_1_indices[38] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_21_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_21_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_21_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_21_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_21_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_21_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_21_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_21 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_21.inc"
+    crazy_gadget_ginja_scene_assets_model_21_fields_0(crazy_gadget_ginja_scene_assets_model_21_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_21_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_21)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_21 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_21.inc"
+    crazy_gadget_ginja_scene_assets_object_21_fields_0(&crazy_gadget_ginja_scene_assets_model_21, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_22[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_22
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_22_meshes_1_indices[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_22_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_22_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_22_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_22_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_22_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_22_points[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_22_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_22 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_22.inc"
+    crazy_gadget_ginja_scene_assets_model_22_fields_0(crazy_gadget_ginja_scene_assets_model_22_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_22_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_22)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_22 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_22.inc"
+    crazy_gadget_ginja_scene_assets_object_22_fields_0(&crazy_gadget_ginja_scene_assets_model_22, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_23[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_23
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_23_model_meshes_1_indices[40] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_23_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_23_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_23_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_23_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_23_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_23_model_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_23_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_23_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_23_model.inc"
+    crazy_gadget_ginja_scene_assets_object_23_model_fields_0(crazy_gadget_ginja_scene_assets_object_23_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_23_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_23)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_23 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_23.inc"
+    crazy_gadget_ginja_scene_assets_object_23_fields_0(&crazy_gadget_ginja_scene_assets_object_23_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_24[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_24
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_24_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_24_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_24_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_24_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_24_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_24_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_24_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_24_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_24 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_24.inc"
+    crazy_gadget_ginja_scene_assets_model_24_fields_0(crazy_gadget_ginja_scene_assets_model_24_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_24_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_24)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_24 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_24.inc"
+    crazy_gadget_ginja_scene_assets_object_24_fields_0(&crazy_gadget_ginja_scene_assets_model_24, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_25[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_25
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_25_model_meshes_1_indices[58] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_25_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_25_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_25_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_25_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_25_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_25_model_points[27] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_25_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_25_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_25_model.inc"
+    crazy_gadget_ginja_scene_assets_object_25_model_fields_0(crazy_gadget_ginja_scene_assets_object_25_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_25_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_25)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_25 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_25.inc"
+    crazy_gadget_ginja_scene_assets_object_25_fields_0(&crazy_gadget_ginja_scene_assets_object_25_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_26[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_26
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_26_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_26_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_26_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_26_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_26_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_26_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_26_points[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_26_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_26 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_26.inc"
+    crazy_gadget_ginja_scene_assets_model_26_fields_0(crazy_gadget_ginja_scene_assets_model_26_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_26_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_26)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_26 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_26.inc"
+    crazy_gadget_ginja_scene_assets_object_26_fields_0(&crazy_gadget_ginja_scene_assets_model_26, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_27[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_27
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_27_meshes_1_indices[26] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_27_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_27_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_27_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_27_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_27_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_27_points[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_27_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_27 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_27.inc"
+    crazy_gadget_ginja_scene_assets_model_27_fields_0(crazy_gadget_ginja_scene_assets_model_27_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_27_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_27)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_27 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_27.inc"
+    crazy_gadget_ginja_scene_assets_object_27_fields_0(&crazy_gadget_ginja_scene_assets_model_27, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_28[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_28
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_28_model_meshes_1_indices[42] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_28_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_28_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_28_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_28_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_28_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_28_model_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_28_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_28_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_28_model.inc"
+    crazy_gadget_ginja_scene_assets_object_28_model_fields_0(crazy_gadget_ginja_scene_assets_object_28_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_28_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_28)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_28 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_28.inc"
+    crazy_gadget_ginja_scene_assets_object_28_fields_0(&crazy_gadget_ginja_scene_assets_object_28_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_29[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_29
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_29_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_29_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_29_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_29_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_29_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_29_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_29_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_29_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_29 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_29.inc"
+    crazy_gadget_ginja_scene_assets_model_29_fields_0(crazy_gadget_ginja_scene_assets_model_29_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_29_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_29)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_29 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_29.inc"
+    crazy_gadget_ginja_scene_assets_object_29_fields_0(&crazy_gadget_ginja_scene_assets_model_29, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_30[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_30
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_30_model_meshes_1_indices[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_30_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_30_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_30_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_30_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_30_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_30_model_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_30_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_30_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_30_model.inc"
+    crazy_gadget_ginja_scene_assets_object_30_model_fields_0(crazy_gadget_ginja_scene_assets_object_30_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_30_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_30)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_30 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_30.inc"
+    crazy_gadget_ginja_scene_assets_object_30_fields_0(&crazy_gadget_ginja_scene_assets_object_30_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_31[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_31
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_31_model_meshes_1_indices[36] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_31_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_31_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_31_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_31_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_31_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_31_model_points[19] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_31_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_31_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_31_model.inc"
+    crazy_gadget_ginja_scene_assets_object_31_model_fields_0(crazy_gadget_ginja_scene_assets_object_31_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_31_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_31)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_31 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_31.inc"
+    crazy_gadget_ginja_scene_assets_object_31_fields_0(&crazy_gadget_ginja_scene_assets_object_31_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_32[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_32
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_32_meshes_1_indices[118] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_32_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_32_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_32_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_32_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_32_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_32_points[53] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_32_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_32 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_32.inc"
+    crazy_gadget_ginja_scene_assets_model_32_fields_0(crazy_gadget_ginja_scene_assets_model_32_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_32_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_32)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_32 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_32.inc"
+    crazy_gadget_ginja_scene_assets_object_32_fields_0(&crazy_gadget_ginja_scene_assets_model_32, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_33[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_33
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_33_meshes_1_indices[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_33_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_33_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_33_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_33_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_33_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_33_points[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_33_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_33 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_33.inc"
+    crazy_gadget_ginja_scene_assets_model_33_fields_0(crazy_gadget_ginja_scene_assets_model_33_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_33_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_33)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_33 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_33.inc"
+    crazy_gadget_ginja_scene_assets_object_33_fields_0(&crazy_gadget_ginja_scene_assets_model_33, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_34[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_34
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_34_meshes_1_indices[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_34_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_34_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_34_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_34_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_34_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_34_points[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_34_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_34 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_34.inc"
+    crazy_gadget_ginja_scene_assets_model_34_fields_0(crazy_gadget_ginja_scene_assets_model_34_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_34_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_34)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_34 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_34.inc"
+    crazy_gadget_ginja_scene_assets_object_34_fields_0(&crazy_gadget_ginja_scene_assets_model_34, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_35[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_35
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_35_meshes_1_indices[34] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_35_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_35_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_35_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_35_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_35_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_35_points[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_35_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_35 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_35.inc"
+    crazy_gadget_ginja_scene_assets_model_35_fields_0(crazy_gadget_ginja_scene_assets_model_35_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_35_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_35)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_35 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_35.inc"
+    crazy_gadget_ginja_scene_assets_object_35_fields_0(&crazy_gadget_ginja_scene_assets_model_35, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_36[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_36
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_36_model_meshes_1_indices[68] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_36_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_36_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_36_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_36_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_36_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_36_model_points[26] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_36_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_36_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_36_model.inc"
+    crazy_gadget_ginja_scene_assets_object_36_model_fields_0(crazy_gadget_ginja_scene_assets_object_36_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_36_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_36)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_36 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_36.inc"
+    crazy_gadget_ginja_scene_assets_object_36_fields_0(&crazy_gadget_ginja_scene_assets_object_36_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_37[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_37
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_37_model_meshes_1_indices[46] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_37_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_37_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_37_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_37_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_37_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_37_model_points[21] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_37_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_37_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_37_model.inc"
+    crazy_gadget_ginja_scene_assets_object_37_model_fields_0(crazy_gadget_ginja_scene_assets_object_37_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_37_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_37)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_37 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_37.inc"
+    crazy_gadget_ginja_scene_assets_object_37_fields_0(&crazy_gadget_ginja_scene_assets_object_37_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_38[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_38
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_38_model_meshes_1_indices[28] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_38_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_38_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_38_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_38_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_38_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_38_model_points[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_38_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_38_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_38_model.inc"
+    crazy_gadget_ginja_scene_assets_object_38_model_fields_0(crazy_gadget_ginja_scene_assets_object_38_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_38_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_38)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_38 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_38.inc"
+    crazy_gadget_ginja_scene_assets_object_38_fields_0(&crazy_gadget_ginja_scene_assets_object_38_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_39[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_39
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_39_model_meshes_1_indices[30] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_39_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_39_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_39_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_39_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_39_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_39_model_points[23] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_39_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_39_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_39_model.inc"
+    crazy_gadget_ginja_scene_assets_object_39_model_fields_0(crazy_gadget_ginja_scene_assets_object_39_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_39_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_39)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_39 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_39.inc"
+    crazy_gadget_ginja_scene_assets_object_39_fields_0(&crazy_gadget_ginja_scene_assets_object_39_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_40[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_40
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_40_model_meshes_1_indices[60] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_40_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_40_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_40_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_40_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_40_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_40_model_points[26] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_40_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_40_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_40_model.inc"
+    crazy_gadget_ginja_scene_assets_object_40_model_fields_0(crazy_gadget_ginja_scene_assets_object_40_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_40_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_40)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_40 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_40.inc"
+    crazy_gadget_ginja_scene_assets_object_40_fields_0(&crazy_gadget_ginja_scene_assets_object_40_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_41[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_41
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_41_model_meshes_1_indices[56] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_41_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_41_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_41_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_41_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_41_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_41_model_points[27] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_41_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_41_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_41_model.inc"
+    crazy_gadget_ginja_scene_assets_object_41_model_fields_0(crazy_gadget_ginja_scene_assets_object_41_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_41_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_41)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_41 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_41.inc"
+    crazy_gadget_ginja_scene_assets_object_41_fields_0(&crazy_gadget_ginja_scene_assets_object_41_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_42[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_42
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_42_model_meshes_1_indices[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_42_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_42_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_42_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_42_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_42_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_42_model_points[9] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_42_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_42_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_42_model.inc"
+    crazy_gadget_ginja_scene_assets_object_42_model_fields_0(crazy_gadget_ginja_scene_assets_object_42_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_42_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_42)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_42 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_42.inc"
+    crazy_gadget_ginja_scene_assets_object_42_fields_0(&crazy_gadget_ginja_scene_assets_object_42_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_43[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_43
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_43_meshes_1_indices[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_43_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_43_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_43_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_43_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_43_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_43_points[6] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_43_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_43 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_43.inc"
+    crazy_gadget_ginja_scene_assets_model_43_fields_0(crazy_gadget_ginja_scene_assets_model_43_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_43_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_43)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_43 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_43.inc"
+    crazy_gadget_ginja_scene_assets_object_43_fields_0(&crazy_gadget_ginja_scene_assets_model_43, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_44[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_44
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_44_meshes_1_indices[110] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_44_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_44_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_44_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_44_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_44_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_44_points[48] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_44_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_44 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_44.inc"
+    crazy_gadget_ginja_scene_assets_model_44_fields_0(crazy_gadget_ginja_scene_assets_model_44_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_44_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_44)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_44 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_44.inc"
+    crazy_gadget_ginja_scene_assets_object_44_fields_0(&crazy_gadget_ginja_scene_assets_model_44, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_45[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_45
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_45_meshes_1_indices[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_45_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_45_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_45_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_45_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_45_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_45_points[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_45_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_45 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_45.inc"
+    crazy_gadget_ginja_scene_assets_model_45_fields_0(crazy_gadget_ginja_scene_assets_model_45_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_45_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_45)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_45 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_45.inc"
+    crazy_gadget_ginja_scene_assets_object_45_fields_0(&crazy_gadget_ginja_scene_assets_model_45, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_46[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_46
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_46_meshes_1_indices[54] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_46_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_46_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_46_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_46_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_46_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_46_points[29] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_46_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_46 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_46.inc"
+    crazy_gadget_ginja_scene_assets_model_46_fields_0(crazy_gadget_ginja_scene_assets_model_46_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_46_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_46)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_46 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_46.inc"
+    crazy_gadget_ginja_scene_assets_object_46_fields_0(&crazy_gadget_ginja_scene_assets_model_46, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_47[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_47
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_47_model_meshes_1_indices[52] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_47_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_47_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_47_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_47_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_47_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_47_model_points[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_47_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_47_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_47_model.inc"
+    crazy_gadget_ginja_scene_assets_object_47_model_fields_0(crazy_gadget_ginja_scene_assets_object_47_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_47_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_47)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_47 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_47.inc"
+    crazy_gadget_ginja_scene_assets_object_47_fields_0(&crazy_gadget_ginja_scene_assets_object_47_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_48[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_48
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_48_meshes_1_indices[48] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_48_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_48_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_48_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_48_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_48_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_48_points[30] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_48_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_48 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_48.inc"
+    crazy_gadget_ginja_scene_assets_model_48_fields_0(crazy_gadget_ginja_scene_assets_model_48_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_48_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_48)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_48 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_48.inc"
+    crazy_gadget_ginja_scene_assets_object_48_fields_0(&crazy_gadget_ginja_scene_assets_model_48, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_49[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_49
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_49_model_meshes_1_indices[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_49_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_49_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_49_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_49_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_49_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_49_model_points[9] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_49_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_49_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_49_model.inc"
+    crazy_gadget_ginja_scene_assets_object_49_model_fields_0(crazy_gadget_ginja_scene_assets_object_49_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_49_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_49)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_49 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_49.inc"
+    crazy_gadget_ginja_scene_assets_object_49_fields_0(&crazy_gadget_ginja_scene_assets_object_49_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_50[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_50
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_50_meshes_1_indices[52] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_50_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_50_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_50_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_50_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_50_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_50_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_50_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_50 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_50.inc"
+    crazy_gadget_ginja_scene_assets_model_50_fields_0(crazy_gadget_ginja_scene_assets_model_50_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_50_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_50)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_50 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_50.inc"
+    crazy_gadget_ginja_scene_assets_object_50_fields_0(&crazy_gadget_ginja_scene_assets_model_50, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_51[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_51
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_51_meshes_1_indices[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_51_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_51_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_51_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_51_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_51_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_51_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_51_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_51 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_51.inc"
+    crazy_gadget_ginja_scene_assets_model_51_fields_0(crazy_gadget_ginja_scene_assets_model_51_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_51_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_51)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_51 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_51.inc"
+    crazy_gadget_ginja_scene_assets_object_51_fields_0(&crazy_gadget_ginja_scene_assets_model_51, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_52[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_52
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_52_model_meshes_1_indices[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_52_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_52_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_52_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_52_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_52_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_52_model_points[13] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_52_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_52_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_52_model.inc"
+    crazy_gadget_ginja_scene_assets_object_52_model_fields_0(crazy_gadget_ginja_scene_assets_object_52_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_52_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_52)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_52 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_52.inc"
+    crazy_gadget_ginja_scene_assets_object_52_fields_0(&crazy_gadget_ginja_scene_assets_object_52_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_53[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_53
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_53_meshes_1_indices[62] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_53_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_53_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_53_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_53_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_53_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_53_points[31] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_53_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_53 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_53.inc"
+    crazy_gadget_ginja_scene_assets_model_53_fields_0(crazy_gadget_ginja_scene_assets_model_53_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_53_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_53)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_53 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_53.inc"
+    crazy_gadget_ginja_scene_assets_object_53_fields_0(&crazy_gadget_ginja_scene_assets_model_53, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_54[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_54
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_54_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_54_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_54_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_54_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_54_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_54_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_54_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_54_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_54 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_54.inc"
+    crazy_gadget_ginja_scene_assets_model_54_fields_0(crazy_gadget_ginja_scene_assets_model_54_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_54_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_54)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_54 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_54.inc"
+    crazy_gadget_ginja_scene_assets_object_54_fields_0(&crazy_gadget_ginja_scene_assets_model_54, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_55[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_55
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_55_meshes_1_indices[68] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_55_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_55_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_55_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_55_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_55_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_55_points[31] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_55_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_55 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_55.inc"
+    crazy_gadget_ginja_scene_assets_model_55_fields_0(crazy_gadget_ginja_scene_assets_model_55_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_55_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_55)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_55 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_55.inc"
+    crazy_gadget_ginja_scene_assets_object_55_fields_0(&crazy_gadget_ginja_scene_assets_model_55, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_56[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_56
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_56_meshes_1_indices[36] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_56_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_56_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_56_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_56_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_56_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_56_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_56_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_56 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_56.inc"
+    crazy_gadget_ginja_scene_assets_model_56_fields_0(crazy_gadget_ginja_scene_assets_model_56_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_56_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_56)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_56 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_56.inc"
+    crazy_gadget_ginja_scene_assets_object_56_fields_0(&crazy_gadget_ginja_scene_assets_model_56, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_57[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_57
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_57_meshes_1_indices[40] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_57_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_57_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_57_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_57_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_57_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_57_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_57_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_57 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_57.inc"
+    crazy_gadget_ginja_scene_assets_model_57_fields_0(crazy_gadget_ginja_scene_assets_model_57_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_57_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_57)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_57 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_57.inc"
+    crazy_gadget_ginja_scene_assets_object_57_fields_0(&crazy_gadget_ginja_scene_assets_model_57, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_58[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_58
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_58_meshes_1_indices[56] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_58_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_58_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_58_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_58_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_58_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_58_points[25] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_58_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_58 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_58.inc"
+    crazy_gadget_ginja_scene_assets_model_58_fields_0(crazy_gadget_ginja_scene_assets_model_58_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_58_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_58)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_58 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_58.inc"
+    crazy_gadget_ginja_scene_assets_object_58_fields_0(&crazy_gadget_ginja_scene_assets_model_58, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_59[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_59
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_59_meshes_1_indices[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_59_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_59_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_59_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_59_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_59_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_59_points[10] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_59_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_59 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_59.inc"
+    crazy_gadget_ginja_scene_assets_model_59_fields_0(crazy_gadget_ginja_scene_assets_model_59_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_59_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_59)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_59 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_59.inc"
+    crazy_gadget_ginja_scene_assets_object_59_fields_0(&crazy_gadget_ginja_scene_assets_model_59, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_60[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_60
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_60_meshes_1_indices[40] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_60_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_60_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_60_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_60_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_60_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_60_points[23] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_60_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_60 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_60.inc"
+    crazy_gadget_ginja_scene_assets_model_60_fields_0(crazy_gadget_ginja_scene_assets_model_60_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_60_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_60)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_60 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_60.inc"
+    crazy_gadget_ginja_scene_assets_object_60_fields_0(&crazy_gadget_ginja_scene_assets_model_60, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_61[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_61
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_61_meshes_1_indices[26] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_61_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_61_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_61_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_61_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_61_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_61_points[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_61_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_61 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_61.inc"
+    crazy_gadget_ginja_scene_assets_model_61_fields_0(crazy_gadget_ginja_scene_assets_model_61_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_61_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_61)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_61 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_61.inc"
+    crazy_gadget_ginja_scene_assets_object_61_fields_0(&crazy_gadget_ginja_scene_assets_model_61, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_62[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_62
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_62_meshes_1_indices[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_62_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_62_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_62_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_62_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_62_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_62_points[6] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_62_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_62 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_62.inc"
+    crazy_gadget_ginja_scene_assets_model_62_fields_0(crazy_gadget_ginja_scene_assets_model_62_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_62_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_62)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_62 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_62.inc"
+    crazy_gadget_ginja_scene_assets_object_62_fields_0(&crazy_gadget_ginja_scene_assets_model_62, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_63[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_63
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_63_model_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_63_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_63_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_63_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_63_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_63_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_63_model_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_63_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_63_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_63_model.inc"
+    crazy_gadget_ginja_scene_assets_object_63_model_fields_0(crazy_gadget_ginja_scene_assets_object_63_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_63_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_63)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_63 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_63.inc"
+    crazy_gadget_ginja_scene_assets_object_63_fields_0(&crazy_gadget_ginja_scene_assets_object_63_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_64[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_64
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_64_model_meshes_1_indices[22] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_64_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_64_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_64_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_64_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_64_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_64_model_points[15] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_64_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_64_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_64_model.inc"
+    crazy_gadget_ginja_scene_assets_object_64_model_fields_0(crazy_gadget_ginja_scene_assets_object_64_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_64_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_64)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_64 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_64.inc"
+    crazy_gadget_ginja_scene_assets_object_64_fields_0(&crazy_gadget_ginja_scene_assets_object_64_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_65[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_65
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_65_model_meshes_1_indices[22] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_65_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_65_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_65_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_65_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_65_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_65_model_points[15] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_65_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_65_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_65_model.inc"
+    crazy_gadget_ginja_scene_assets_object_65_model_fields_0(crazy_gadget_ginja_scene_assets_object_65_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_65_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_65)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_65 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_65.inc"
+    crazy_gadget_ginja_scene_assets_object_65_fields_0(&crazy_gadget_ginja_scene_assets_object_65_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_66[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_66
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_66_meshes_1_indices[22] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_66_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_66_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_66_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_66_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_66_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_66_points[15] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_66_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_66 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_66.inc"
+    crazy_gadget_ginja_scene_assets_model_66_fields_0(crazy_gadget_ginja_scene_assets_model_66_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_66_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_66)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_66 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_66.inc"
+    crazy_gadget_ginja_scene_assets_object_66_fields_0(&crazy_gadget_ginja_scene_assets_model_66, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_67[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_67
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_67_meshes_1_indices[28] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_67_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_67_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_67_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_67_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_67_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_67_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_67_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_67 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_67.inc"
+    crazy_gadget_ginja_scene_assets_model_67_fields_0(crazy_gadget_ginja_scene_assets_model_67_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_67_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_67)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_67 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_67.inc"
+    crazy_gadget_ginja_scene_assets_object_67_fields_0(&crazy_gadget_ginja_scene_assets_model_67, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_68[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_68
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_68_meshes_1_indices[22] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_68_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_68_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_68_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_68_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_68_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_68_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_68_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_68 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_68.inc"
+    crazy_gadget_ginja_scene_assets_model_68_fields_0(crazy_gadget_ginja_scene_assets_model_68_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_68_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_68)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_68 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_68.inc"
+    crazy_gadget_ginja_scene_assets_object_68_fields_0(&crazy_gadget_ginja_scene_assets_model_68, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_69[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_69
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_69_meshes_1_indices[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_69_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_69_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_69_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_69_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_69_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_69_points[8] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_69_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_69 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_69.inc"
+    crazy_gadget_ginja_scene_assets_model_69_fields_0(crazy_gadget_ginja_scene_assets_model_69_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_69_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_69)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_69 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_69.inc"
+    crazy_gadget_ginja_scene_assets_object_69_fields_0(&crazy_gadget_ginja_scene_assets_model_69, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_70[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_70
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_70_meshes_1_indices[46] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_70_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_70_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_70_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_70_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_70_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_70_points[22] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_70_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_70 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_70.inc"
+    crazy_gadget_ginja_scene_assets_model_70_fields_0(crazy_gadget_ginja_scene_assets_model_70_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_70_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_70)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_70 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_70.inc"
+    crazy_gadget_ginja_scene_assets_object_70_fields_0(&crazy_gadget_ginja_scene_assets_model_70, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_71[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_71
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_71_meshes_1_indices[26] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_71_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_71_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_71_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_71_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_71_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_71_points[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_71_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_71 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_71.inc"
+    crazy_gadget_ginja_scene_assets_model_71_fields_0(crazy_gadget_ginja_scene_assets_model_71_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_71_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_71)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_71 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_71.inc"
+    crazy_gadget_ginja_scene_assets_object_71_fields_0(&crazy_gadget_ginja_scene_assets_model_71, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_72[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_72
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_72_meshes_1_indices[28] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_72_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_72_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_72_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_72_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_72_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_72_points[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_72_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_72 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_72.inc"
+    crazy_gadget_ginja_scene_assets_model_72_fields_0(crazy_gadget_ginja_scene_assets_model_72_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_72_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_72)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_72 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_72.inc"
+    crazy_gadget_ginja_scene_assets_object_72_fields_0(&crazy_gadget_ginja_scene_assets_model_72, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_73[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_73
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_73_model_meshes_1_indices[58] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_73_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_73_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_73_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_73_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_73_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_73_model_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_73_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_73_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_73_model.inc"
+    crazy_gadget_ginja_scene_assets_object_73_model_fields_0(crazy_gadget_ginja_scene_assets_object_73_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_73_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_73)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_73 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_73.inc"
+    crazy_gadget_ginja_scene_assets_object_73_fields_0(&crazy_gadget_ginja_scene_assets_object_73_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_74[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_74
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_74_model_meshes_1_indices[18] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_74_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_74_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_74_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_74_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_74_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_74_model_points[9] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_74_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_74_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_74_model.inc"
+    crazy_gadget_ginja_scene_assets_object_74_model_fields_0(crazy_gadget_ginja_scene_assets_object_74_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_74_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_74)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_74 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_74.inc"
+    crazy_gadget_ginja_scene_assets_object_74_fields_0(&crazy_gadget_ginja_scene_assets_object_74_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_75[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_75
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_75_model_meshes_1_indices[56] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_75_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_75_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_75_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_75_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_75_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_75_model_points[24] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_75_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_75_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_75_model.inc"
+    crazy_gadget_ginja_scene_assets_object_75_model_fields_0(crazy_gadget_ginja_scene_assets_object_75_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_75_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_75)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_75 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_75.inc"
+    crazy_gadget_ginja_scene_assets_object_75_fields_0(&crazy_gadget_ginja_scene_assets_object_75_model, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_76[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_76
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_model_76_meshes_1_indices[14] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_76_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_model_76_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_76_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_model_76_meshes_fields_0(crazy_gadget_ginja_scene_assets_model_76_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_model_76_points[12] = {
+ASSET_crazy_gadget_ginja_scene_assets_model_76_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_model_76 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_model_76.inc"
+    crazy_gadget_ginja_scene_assets_model_76_fields_0(crazy_gadget_ginja_scene_assets_model_76_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_model_76_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_76)
+};
+
+NJS_OBJECT crazy_gadget_ginja_scene_assets_object_76 = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_76.inc"
+    crazy_gadget_ginja_scene_assets_object_76_fields_0(&crazy_gadget_ginja_scene_assets_model_76, NULL, NULL)
+};
+
+NJS_MATERIAL crazy_gadget_sdk_scene_assets_ninja_materials_77[1] = {
+ASSET_crazy_gadget_sdk_scene_assets_ninja_materials_77
+};
+
+Sint16 crazy_gadget_ginja_scene_assets_object_77_model_meshes_1_indices[20] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_77_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 crazy_gadget_ginja_scene_assets_object_77_model_meshes[1] = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_77_model_meshes.inc"
+    { crazy_gadget_ginja_scene_assets_object_77_model_meshes_fields_0(crazy_gadget_ginja_scene_assets_object_77_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 crazy_gadget_ginja_scene_assets_object_77_model_points[16] = {
+ASSET_crazy_gadget_ginja_scene_assets_object_77_model_points
+};
+
+NJS_MODEL crazy_gadget_ginja_scene_assets_object_77_model = {
+#include "assets/stg22D/crazy_gadget_ginja_scene_assets_object_77_model.inc"
+    crazy_gadget_ginja_scene_assets_object_77_model_fields_0(crazy_gadget_ginja_scene_assets_object_77_model_points, NULL, (NJS_MESHSET*)&crazy_gadget_ginja_scene_assets_object_77_model_meshes, crazy_gadget_sdk_scene_assets_ninja_materials_77)
+};
+
+#include "src/STAGE/stg22_crazy_gadget/assets/ginja_scene_assets_data/scene_objects.inc"

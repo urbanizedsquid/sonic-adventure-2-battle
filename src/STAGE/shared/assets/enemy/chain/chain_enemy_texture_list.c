@@ -1,0 +1,135 @@
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#define cannons_core_rouge_enemy5_name final_chase_chain_enemy_texture_and_model_enemy5_texture_name
+#define cannons_core_rouge_chaos_name final_chase_chain_enemy_texture_and_model_chaos_texture_name
+#define cannons_core_rouge_chaoseye_name final_chase_chain_enemy_texture_and_model_chaoseye_texture_name
+#define cannons_core_rouge_p_shadow_name final_chase_chain_enemy_texture_and_model_p_shadow_texture_name
+#define cannons_core_rouge_wwa_001_name final_chase_chain_enemy_texture_and_model_wwa_001_texture_name
+#define cannons_core_rouge_wwa_003_name final_chase_chain_enemy_texture_and_model_wwa_003_texture_name
+#define cannons_core_rouge_wwa_005_name final_chase_chain_enemy_texture_and_model_wwa_005_texture_name
+#define cannons_core_rouge_wwa_007_name final_chase_chain_enemy_texture_and_model_wwa_007_texture_name
+#define cannons_core_rouge_wwa_009_name final_chase_chain_enemy_texture_and_model_wwa_009_texture_name
+#define cannons_core_rouge_wwa_011_name final_chase_chain_enemy_texture_and_model_wwa_011_texture_name
+#define cannons_core_rouge_wwa_013_name final_chase_chain_enemy_texture_and_model_wwa_013_texture_name
+#define cannons_core_rouge_scene_texture_names_09 final_chase_chain_enemy_texture_and_model_texture_names
+#define cannons_core_rouge_scene_texture_names_09_fields_0 final_chase_chain_enemy_texture_and_model_texture_names_fields_0
+#define cannons_core_rouge_scene_texture_names_09_fields_1 final_chase_chain_enemy_texture_and_model_texture_names_fields_1
+#define cannons_core_rouge_scene_texture_names_09_fields_2 final_chase_chain_enemy_texture_and_model_texture_names_fields_2
+#define cannons_core_rouge_scene_texture_names_09_fields_3 final_chase_chain_enemy_texture_and_model_texture_names_fields_3
+#define cannons_core_rouge_scene_texture_names_09_fields_4 final_chase_chain_enemy_texture_and_model_texture_names_fields_4
+#define cannons_core_rouge_scene_texture_names_09_fields_5 final_chase_chain_enemy_texture_and_model_texture_names_fields_5
+#define cannons_core_rouge_scene_texture_names_09_fields_6 final_chase_chain_enemy_texture_and_model_texture_names_fields_6
+#define cannons_core_rouge_scene_texture_names_09_fields_7 final_chase_chain_enemy_texture_and_model_texture_names_fields_7
+#define cannons_core_rouge_scene_texture_names_09_fields_8 final_chase_chain_enemy_texture_and_model_texture_names_fields_8
+#define cannons_core_rouge_scene_texture_names_09_fields_9 final_chase_chain_enemy_texture_and_model_texture_names_fields_9
+#define cannons_core_rouge_scene_texture_names_09_fields_10 final_chase_chain_enemy_texture_and_model_texture_names_fields_10
+#define chain_enemy_texture_list_02 chain_enemy_texture_list_01
+#define chain_enemy_texture_list_02_fields_0 chain_enemy_texture_list_01_fields_0
+#define cannons_core_rouge_scene_82_model_polygons final_chase_chain_enemy_texture_and_model_polygons
+#define ASSET_cannons_core_rouge_scene_82_model_polygons ASSET_final_chase_chain_enemy_texture_and_model_polygons
+#define cannons_core_rouge_scene_82_model_vertices final_chase_chain_enemy_texture_and_model_vertices
+#define ASSET_cannons_core_rouge_scene_82_model_vertices ASSET_final_chase_chain_enemy_texture_and_model_vertices
+#define cannons_core_rouge_scene_82_model final_chase_chain_enemy_texture_and_model_model
+#define cannons_core_rouge_scene_82_model_fields_0 final_chase_chain_enemy_texture_and_model_model_fields_0
+#define cannons_core_rouge_scene_object_82 final_chase_chain_enemy_texture_and_model_object
+#define cannons_core_rouge_scene_object_82_fields_0 final_chase_chain_enemy_texture_and_model_object_fields_0
+#endif
+
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#include "assets/stg40D/chain_enemy_texture_and_model.inc"
+#else
+#include "assets/stg37D/chain_enemy_texture_list.inc"
+#endif
+
+#include "OBJECT/chunk_geometry.h"
+
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#include "samt/ninja/njmotion.h"
+#else
+
+#endif
+typedef struct {
+    Uint32 header;
+    Uint16 vertexCount;
+    Uint16 firstIndex;
+    CnkNormalVertex vertices[43];
+    Uint32 end;
+} CnkNormalVertexList43;
+size_assert(CnkNormalVertexList43, 1044);
+
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+extern Sint16 final_chase_chain_enemy_texture_and_model_polygons[440];
+#else
+
+#endif
+char cannons_core_rouge_enemy5_name[7] __attribute__((aligned(4))) = "ENEMY5";
+char cannons_core_rouge_chaos_name[6] __attribute__((aligned(4))) = "chaos";
+char cannons_core_rouge_chaoseye_name[9] __attribute__((aligned(4))) = "chaoseye";
+char cannons_core_rouge_p_shadow_name[9] __attribute__((aligned(4))) = "p_shadow";
+char cannons_core_rouge_wwa_001_name[8] __attribute__((aligned(4))) = "wwA_001";
+char cannons_core_rouge_wwa_003_name[8] __attribute__((aligned(4))) = "wwA_003";
+char cannons_core_rouge_wwa_005_name[8] __attribute__((aligned(4))) = "wwA_005";
+char cannons_core_rouge_wwa_007_name[8] __attribute__((aligned(4))) = "wwA_007";
+char cannons_core_rouge_wwa_009_name[8] __attribute__((aligned(4))) = "wwA_009";
+char cannons_core_rouge_wwa_011_name[8] __attribute__((aligned(4))) = "wwA_011";
+char cannons_core_rouge_wwa_013_name[8] __attribute__((aligned(4))) = "wwA_013";
+
+NJS_TEXNAME cannons_core_rouge_scene_texture_names_09[11] = {
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#include "assets/stg40D/final_chase_chain_enemy_texture_and_model_texture_names.inc"
+#else
+#include "assets/stg37D/cannons_core_rouge_scene_texture_names_09.inc"
+#endif
+    { cannons_core_rouge_scene_texture_names_09_fields_0(cannons_core_rouge_enemy5_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_1(cannons_core_rouge_chaos_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_2(cannons_core_rouge_chaoseye_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_3(cannons_core_rouge_p_shadow_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_4(cannons_core_rouge_wwa_001_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_5(cannons_core_rouge_wwa_003_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_6(cannons_core_rouge_wwa_005_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_7(cannons_core_rouge_wwa_007_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_8(cannons_core_rouge_wwa_009_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_9(cannons_core_rouge_wwa_011_name) },
+    { cannons_core_rouge_scene_texture_names_09_fields_10(cannons_core_rouge_wwa_013_name) },
+};
+
+NJS_TEXLIST chain_enemy_texture_list_02 = {
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#include "assets/stg40D/chain_enemy_texture_list_01.inc"
+#else
+#include "assets/stg37D/chain_enemy_texture_list_02.inc"
+#endif
+    chain_enemy_texture_list_02_fields_0(cannons_core_rouge_scene_texture_names_09)
+};
+
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#else
+extern Sint16 cannons_core_rouge_scene_82_model_polygons[440];
+#endif
+
+Sint16 cannons_core_rouge_scene_82_model_polygons[440] = {
+ASSET_cannons_core_rouge_scene_82_model_polygons
+};
+
+/* SDK graphs and editable typed vertex geometry. Polygon streams stay original. */
+
+CnkNormalVertexList43 cannons_core_rouge_scene_82_model_vertices = {
+ASSET_cannons_core_rouge_scene_82_model_vertices
+};
+
+NJS_CNK_MODEL cannons_core_rouge_scene_82_model = {
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#include "assets/stg40D/final_chase_chain_enemy_texture_and_model_model.inc"
+#else
+#include "assets/stg37D/cannons_core_rouge_scene_82_model.inc"
+#endif
+    cannons_core_rouge_scene_82_model_fields_0((Sint32*)&cannons_core_rouge_scene_82_model_vertices, cannons_core_rouge_scene_82_model_polygons)
+};
+
+NJS_CNK_OBJECT cannons_core_rouge_scene_object_82 = {
+#if defined(STAGE_STG40_FINAL_CHASE_ASSETS_CHAIN_ENEMY_TEXTURE_AND_MODEL_VARIANT)
+#include "assets/stg40D/final_chase_chain_enemy_texture_and_model_object.inc"
+#else
+#include "assets/stg37D/cannons_core_rouge_scene_object_82.inc"
+#endif
+    cannons_core_rouge_scene_object_82_fields_0(&cannons_core_rouge_scene_82_model, 0, 0)
+};

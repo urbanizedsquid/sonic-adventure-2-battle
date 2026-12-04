@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_collision_shapes_03!.data:0x5ed4c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_mad_space_scene_collision_shapes_03"
+    },
+    {
+      "symbol": "mad_space_scene_30_vertices!.data:0x5ebf0",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_mad_space_scene_30_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_model_09_polygons!.data:0x5eb20",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_mad_space_scene_model_09_polygons"
+    }
+  ]
+}

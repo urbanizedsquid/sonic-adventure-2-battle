@@ -1,0 +1,495 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+
+
+
+
+stg29D/assets/render_objects.c:
+	.data start:0x00047960 end:0x0004A074 align:32
+
+
+
+
+
+
+
+
+
+stg29D/assets/omochao_actor_state.c:
+	.bss        start:0x00000CF8 end:0x00000D08 align:8
+
+
+stg29D/assets/ninja_meshes.c:
+	.data start:0x0003C820 end:0x0003ECC0 align:32
+
+
+
+stg29D/assets/gpu_geometry.c:
+	.data       start:0x00000000 end:0x00021FAC align:32
+
+
+
+
+
+
+
+
+
+STAGE/stg29_tails_vs_eggman_2/capsule_damage_collision.c:
+	.text        start:0x000007F0 end:0x00000874
+
+STAGE/stg29_tails_vs_eggman_2/capsule_bomb_destroy.c:
+	.text        start:0x000009C0 end:0x00000A04
+
+STAGE/stg29_tails_vs_eggman_2/capsule_bomb_render.c:
+	.text       start:0x000011D4 end:0x000017D4
+	.rodata     start:0x00000060 end:0x00000080 align:8
+	.data start:0x00027040 end:0x0002AB60 align:32
+
+
+STAGE/stg29_ewvstw2/capsule_bomb.c:
+	.text       start:0x00000874 end:0x000009B8
+
+stg29D/assets/stage_lifecycle_constants.c:
+	.rodata     start:0x00000020 end:0x00000058 align:8
+
+STAGE/stg29_ewvstw2/capsule_bomb_update.c:
+	.text       start:0x00000A04 end:0x000011D4
+	.rodata     start:0x00000058 end:0x00000060 align:8
+
+
+
+STAGE/stg29_ewvstw2/rival_walker_controller.c:
+	.bss        start:0x00000218 end:0x00000620 align:8
+	.data       start:0x0002AB60 end:0x0002AF44 align:32
+	.text       start:0x000017D4 end:0x00003760
+	.rodata     start:0x00000080 end:0x00000110
+
+STAGE/stg29/contact_shadow_query.c:
+	.text       start:0x00003760 end:0x00003880
+
+STAGE/stg29_ewvstw2/contact_capture_trail.c:
+	.text       start:0x00003880 end:0x0000791C
+	.rodata     start:0x00000110 end:0x00000204
+
+
+STAGE/stg29_ewvstw2/region_query_omochao.c:
+	.text       start:0x0000791C end:0x00007A48
+	.rodata     start:0x00000208 end:0x00000214
+	.bss        start:0x00000620 end:0x00000624 align:8
+
+STAGE/stg29_ewvstw2/scaled_effect_model.c:
+	.text       start:0x00007A48 end:0x00007B10
+	.rodata     start:0x00000218 end:0x00000220
+
+boss_bigfootD/common/ef_crash3d_core.c:
+	.data       start:0x0002AF48 end:0x0002B3E8 align:8
+	.text       start:0x00007B10 end:0x000097FC
+	.rodata     start:0x00000220 end:0x00000284
+	.bss        start:0x00000630 end:0x00000638 align:8
+
+
+common/camera_shake.c:
+	.text       start:0x000097FC end:0x00009DC4
+	.rodata     start:0x00000288 end:0x000002B0
+	.data       start:0x0002B3E8 end:0x0002B41F align:8
+	.bss        start:0x00000638 end:0x0000063C align:8
+
+common/falling_particle.c:
+	.text       start:0x00009DC4 end:0x0000A020
+	.rodata     start:0x000002B0 end:0x000002D8
+
+common/flash_effect.c:
+	.text       start:0x0000A020 end:0x0000A67C
+	.rodata     start:0x000002D8 end:0x00000310
+
+common/item_icons.c:
+	.text       start:0x0000A67C end:0x0000B0F0
+	.rodata     start:0x00000310 end:0x00000358
+
+common/spark_particle.c:
+	.text       start:0x0000B0F0 end:0x0000B3FC
+	.rodata     start:0x00000358 end:0x00000380
+
+STAGE/shared/fog_manager/stage_fog.c:
+	.text       start:0x0000B3FC end:0x0000BB24
+	.rodata     start:0x00000380 end:0x000003A8
+	.bss        start:0x00000640 end:0x00000658 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x0000BB24 end:0x0000C3B4
+	.rodata     start:0x000003A8 end:0x000003EC
+
+STAGE/stg29_ewvstw2/ring_seed_effect.c:
+	.text       start:0x0000C3B4 end:0x0000CA5C
+	.rodata     start:0x000003F0 end:0x0000040C
+	.bss        start:0x00000658 end:0x00000660 align:8
+
+STAGE/stg29_ewvstw2/flutter_particle.c:
+	.text       start:0x0000CA5C end:0x0000D980
+	.rodata     start:0x00000410 end:0x00000478
+	.data       start:0x0002BBE8 end:0x0002BCF8
+
+
+STAGE/stg29_ewvstw2/collision_volume.c:
+	.text       start:0x0000D980 end:0x0000DD24
+	.rodata     start:0x00000478 end:0x00000480
+	.data       start:0x0002BCF8 end:0x0002BDE8 align:8
+
+common/sine_particle.c:
+	.text       start:0x0000DD24 end:0x0000E38C
+	.rodata     start:0x00000480 end:0x000004B4
+
+common/drift_particle.c:
+	.text       start:0x0000E38C end:0x0000EB5C
+	.rodata     start:0x000004B8 end:0x000004F4
+
+common/snow_particle.c:
+	.text       start:0x0000EC6C end:0x0000F684
+	.rodata     start:0x000004F8 end:0x00000538
+
+STAGE/stg29/randomized_particle.c:
+	.text       start:0x0000F684 end:0x0000F8E0
+	.rodata     start:0x00000538 end:0x00000560
+
+STAGE/stg29_ewvstw2/six_point_particle.c:
+	.text       start:0x0000F8E0 end:0x000100E8
+	.rodata     start:0x00000560 end:0x00000584
+	.data       start:0x0002C2E0 end:0x0002C318 align:8
+	.bss        start:0x00000660 end:0x0000066C align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x000100E8 end:0x000102A4
+	.rodata     start:0x00000588 end:0x000005B0
+
+common/drifting_particle.c:
+	.text       start:0x000102A4 end:0x00010654
+	.rodata     start:0x000005B0 end:0x000005E0
+
+common/stage_message_files.c:
+	.text       start:0x00010654 end:0x000107F8
+
+
+
+STAGE/stg29_ewvstw2/launch_platform.c:
+	.text       start:0x000107F8 end:0x000111B8
+	.rodata     start:0x000005E0 end:0x00000620
+	.data       start:0x0002C420 end:0x0002DD50 align:32
+	.bss        start:0x00000670 end:0x00000674 align:8
+
+STAGE/stg29_ewvstw2/mobile_land_repeat.c:
+	.text       start:0x000111B8 end:0x0001163C
+	.rodata     start:0x00000620 end:0x0000063C
+	.data       start:0x0002DE80 end:0x0002EA88 align:8
+
+STAGE/stg29_ewvstw2/bunchin.c:
+	.text       start:0x00011838 end:0x00012C94
+	.rodata     start:0x00000640 end:0x00000684
+	.bss        start:0x00000678 end:0x0000067C align:8
+
+STAGE/shared/iron_container_with_cache/iron_container.c:
+	.text       start:0x00012C94 end:0x000138AC
+	.rodata     start:0x00000688 end:0x000006D0
+	.bss        start:0x00000680 end:0x00000684 align:8
+
+STAGE/shared/wood_container_with_cache/wood_container.c:
+	.text       start:0x000138AC end:0x000146F0
+	.rodata     start:0x000006D0 end:0x00000724
+	.bss        start:0x00000688 end:0x0000068C align:8
+
+common/ring_placement.c:
+	.text       start:0x000146F0 end:0x00015040
+	.rodata     start:0x00000728 end:0x0000073C
+
+
+STAGE/stg29_ewvstw2/placement_target.c:
+	.text       start:0x00015A44 end:0x00016468
+	.rodata     start:0x00000760 end:0x00000780
+	.bss        start:0x00000698 end:0x00000CE0 align:8
+
+
+STAGE/stg29_ewvstw2/particle_emitter.c:
+	.text       start:0x00016468 end:0x00016E3C
+	.rodata     start:0x00000780 end:0x000007B0
+	.data       start:0x00032BC8 end:0x00032C44
+
+
+STAGE/stg29_ewvstw2/hint_box.c:
+	.data       start:0x00032C48 end:0x00034DA0 align:8
+	.text       start:0x00016E3C end:0x0001785C
+	.rodata     start:0x000007B0 end:0x000007DC
+	.bss        start:0x00000CE0 end:0x00000CE4 align:8
+
+STAGE/stg29_ewvstw2/rotating_platform.c:
+	.data       start:0x00034DA0 end:0x00035574 align:8
+	.text       start:0x0001785C end:0x000183C8
+	.rodata     start:0x000007E0 end:0x00000808
+	.bss        start:0x00000CE8 end:0x00000CEC align:8
+
+STAGE/stg29_ewvstw2/ground_item_controller.c:
+	.text       start:0x000183C8 end:0x00019228
+	.rodata     start:0x00000808 end:0x00000838
+	.data       start:0x00036540 end:0x0003654B align:8
+
+common/item_growth_task/ground_item_controller.c:
+	.text       start:0x00019228 end:0x000194A8
+	.rodata     start:0x00000838 end:0x00000840
+
+
+
+stg29D/assets/ground_monitor_reward_models.c:
+	.data       start:0x00035580 end:0x00036540 align:32
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x000194A8 end:0x0001A024
+	.text       start:0x0001A024 end:0x0001A150
+	.data       start:0x00036FD0 end:0x00036FF8
+	.rodata     start:0x00000840 end:0x0000087C
+
+
+
+
+
+
+STAGE/stg29_tails_vs_eggman_2/floating_reward.c:
+	.text       start:0x0001A150 end:0x0001A294
+	.text       start:0x0001A294 end:0x0001ACF4
+	.text       start:0x0001ACF4 end:0x0001AF50
+	.data       start:0x00036FF8 end:0x0003795C align:8
+	.rodata     start:0x00000880 end:0x000008D0
+
+
+STAGE/stg29_ewvstw2/omochao.c:
+	.data       start:0x00037960 end:0x0003C808 align:32
+	.text       start:0x0001B678 end:0x0001FDB8
+	.rodata     start:0x000008D0 end:0x000009B4
+
+STAGE/stg29_ewvstw2/fragment_collapse.c:
+	.text       start:0x0001FDB8 end:0x00020884
+	.rodata     start:0x000009B8 end:0x00000A00
+	.bss        start:0x00000D08 end:0x00000D10 align:8
+
+stg17D/assets/item_growth_state.c:
+	.bss        start:0x00000CF0 end:0x00000CF4 align:8
+
+
+OBJECT/o_ring.c:
+	.text       start:0x000208E0 end:0x00022B30
+	.rodata     start:0x00000A00 end:0x00000A98
+	.data       start:0x0003ECC0 end:0x00040160
+	.bss        start:0x00000D10 end:0x00000D20
+
+
+common/range_task_idle.c:
+	.text       start:0x00022B30 end:0x00022B58
+
+
+STAGE/stg29_ewvstw2/launcher_with_collision_presets.c:
+	.text       start:0x00022B58 end:0x000247BC
+	.rodata     start:0x00000A98 end:0x00000B30 align:8
+	.data       start:0x00040160 end:0x00043E2C align:32
+
+common/switch_movable.c:
+	.text       start:0x000247BC end:0x00026260
+	.rodata     start:0x00000B30 end:0x00000BC0
+
+STAGE/stg29_ewvstw2/opacity_chunk.c:
+	.text       start:0x0002648C end:0x0002669C
+	.rodata     start:0x00000BC0 end:0x00000BC4
+	.data       start:0x00046DC0 end:0x0004775E align:8
+
+STAGE/stg29_tails_vs_eggman_2/falling_placement.c:
+	.text       start:0x0002669C end:0x00026A40
+	.rodata     start:0x00000BC8 end:0x00000BEC
+	.data       start:0x00047760 end:0x00047944 align:8
+
+
+OBJECT/o_spring.c:
+	.text       start:0x00026A40 end:0x00027B64
+	.rodata     start:0x00000BF0 end:0x00000C4C
+	.bss        start:0x00000D20 end:0x00000D24
+
+common/phase_particle_core.c:
+	.text       start:0x00027B64 end:0x00028D14
+	.rodata     start:0x00000C50 end:0x00000C90
+
+STAGE/stg29_ewvstw2/bouncing_switch_task.c:
+	.text       start:0x00028D14 end:0x00028D8C
+	.text       start:0x00028D8C end:0x0002A0D0
+	.rodata     start:0x00000C90 end:0x00000D10
+	.data       start:0x0004B1A8 end:0x0004B1F4 align:8
+
+
+
+
+common/switch_state_utilities.c:
+	.text       start:0x0002A0D0 end:0x0002A338
+
+STAGE/stg29_ewvstw2/spring_player_platform.c:
+	.data       start:0x0004B200 end:0x0004CEEC align:32
+	.text       start:0x0002A338 end:0x0002B880
+	.rodata     start:0x00000D10 end:0x00000D70
+	.bss        start:0x00000D28 end:0x00000D2C align:8
+
+
+
+common/boss_gauge.c:
+	.text       start:0x0002CF50 end:0x0002D8B4
+	.rodata     start:0x00000E38 end:0x00000EA0
+
+
+
+
+STAGE/stg29/boss_title.c:
+	.text       start:0x0002D8B4 end:0x0002EF68
+	.rodata     start:0x00000EA0 end:0x00000F8C
+	.bss        start:0x00000D38 end:0x00000D40 align:8
+	.data       start:0x0004F518 end:0x0004F556 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg29D/auto_00_00000000_text.c; complete allocated sections retained.
+STAGE/stg29_ewvstw2/stage_lifecycle.c:
+	.text       start:0x00000000 end:0x000007F0
+	.data       start:0x00021FB0 end:0x00027024 align:8
+	.rodata     start:0x00000000 end:0x0000001C
+	.bss        start:0x00000000 end:0x00000214 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg29D/auto_00_0001111C_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg29D/auto_00_0002646C_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg29D/auto_00_0002B880_text.c; complete allocated sections retained.
+STAGE/stg29_ewvstw2/modmod.c:
+	.text        start:0x0002B880 end:0x0002B9E0
+	.rodata     start:0x00000D70 end:0x00000D74
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg29D/auto_00_0002B9E0_text.c; complete allocated sections retained.
+STAGE/stg29_ewvstw2/timed_burst.c:
+	.data       start:0x0004CEF0 end:0x0004F3AB align:8
+	.text       start:0x0002B9E0 end:0x0002CF50
+	.rodata     start:0x00000D78 end:0x00000E34
+	.bss        start:0x00000D30 end:0x00000D38 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg29D/auto_00_0002D8B4_text.c; complete allocated sections retained.
+
+STAGE/stg29_ewvstw2/model_animation.c:
+	.text       start:0x0001163C end:0x00011838
+
+
+STAGE/stg29_ewvstw2/fabsf.c:
+	.text        start:0x000009B8 end:0x000009C0 align:4
+
+STAGE/stg29_ewvstw2/stage_services.c:
+	.text       start:0x0001AF50 end:0x0001B678
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg29_ewvstw2/stage_render_resources.c:
+	.text       start:0x00015040 end:0x00015A44
+	.rodata     start:0x00000740 end:0x00000760
+	.bss        start:0x00000690 end:0x00000694 align:8
+
+# Parent-owned collision lifecycle.
+STAGE/stg29/parent_collision.c:
+	.text       start:0x00026260 end:0x0002648C
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00020884 end:0x000208E0
+
+STAGE/stg29/stop_lsd_and_lockon.c:
+	.text       start:0x0000EB5C end:0x0000EC6C
+
+
+STAGE/stg29_ewvstw2/assets/item_icon_textures.c:
+	.data       start:0x0002B630 end:0x0002B933 align:8
+
+STAGE/stg29_ewvstw2/assets/lens_flare_textures.c:
+	.data       start:0x0002B938 end:0x0002BBE8 align:8
+
+
+
+STAGE/stg29_ewvstw2/assets/sikake_07_model.c:
+	.data       start:0x0002DD50 end:0x0002DE80 align:8
+
+stg29D/assets/sikake_20_models.c:
+	.data       start:0x0002FE40 end:0x00030B28 align:32
+
+STAGE/stg29_ewvstw2/assets/wood_container_texture_list.c:
+	.data       start:0x00030B40 end:0x00031A70 align:32
+
+STAGE/stg29_ewvstw2/assets/placement_target_models.c:
+	.data       start:0x00031B20 end:0x00032BC4 align:8
+
+
+
+
+STAGE/stg29_ewvstw2/assets/boss_gauge_textures.c:
+	.data       start:0x0004F3B0 end:0x0004F518 align:8
+
+
+stg29D/assets/bunchin_models.c:
+	.data       start:0x0002EAA0 end:0x0002FE34 align:32
+
+stg29D/assets/switch_movable_texture_list.c:
+	.data       start:0x00043E40 end:0x00046CA8 align:32
+
+stg29D/assets/switch_and_parent_collision_records.c:
+	.data start:0x00046CA8 end:0x00046DC0 align:8
+
+stg29D/assets/ginja_and_particle_settings.c:
+	.data       start:0x0004A200 end:0x0004B1A8 align:8
+
+
+stg29D/assets/ground_monitor_model_sequences.c:
+	.data       start:0x00036550 end:0x00036FD0 align:8
+
+
+
+
+stg29D/assets/particle_resource_settings.c:
+	.data       start:0x0002BDE8 end:0x0002C2E0 align:8
+
+
+
+stg29D/assets/bombfire_runtime_records.c:
+	.data       start:0x0002B420 end:0x0002B630 align:8
+
+
+stg29D/assets/spinning_particle_and_archive_settings.c:
+	.data       start:0x0002C318 end:0x0002C41D align:8
+
+stg29D/assets/wood_fragment_and_ring_bindings.c:
+	.data       start:0x00031A70 end:0x00031B1D align:8
+
+
+
+
+
+
+
+stg29D/assets/render_object_records.c:
+	.data       start:0x0004A078 end:0x0004A200 align:8
+
+
+
+stg17D/assets/object_fog_state.c:
+	.bss        start:0x00000628 end:0x0000062C align:8

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "six_point_bounce!.data:0x101038",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_bounce"
+    },
+    {
+      "symbol": "six_point_drag!.data:0x101034",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_drag"
+    },
+    {
+      "symbol": "six_point_gravity!.data:0x10103c",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_gravity"
+    },
+    {
+      "symbol": "six_point_size!.data:0x101040",
+      "format": "asset:f32",
+      "name": "ASSET_six_point_size"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_upgrade_item_uv_and_polygon_uvprogram_one_strip32!.data:0x77ff0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_mad_space_upgrade_item_uv_and_polygon_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "mad_space_scene_22_model_polygons!.data:0x7809c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_mad_space_scene_22_model_polygons"
+    }
+  ]
+}

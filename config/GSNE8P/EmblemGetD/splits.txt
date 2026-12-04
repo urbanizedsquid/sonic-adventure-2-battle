@@ -1,0 +1,38 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+EmblemGetD/module.c:
+	.text       start:0x00000000 end:0x00000734
+	.data       start:0x00000000 end:0x00001660 align:8
+	.rodata     start:0x00000000 end:0x00000008
+	.bss        start:0x00000000 end:0x00000010 align:8
+
+
+
+
+
+
+EmblemGetD/emblem_scene.c:
+	.text       start:0x00000734 end:0x000011A0
+	.rodata     start:0x00000008 end:0x00000050
+	.bss        start:0x00000010 end:0x00000074 align:8
+	.data       start:0x00001660 end:0x0002D300 align:8
+
+
+
+
+EmblemGetD/spark_particle.c:
+	.text       start:0x000011A0 end:0x000014AC
+	.rodata     start:0x00000050 end:0x00000078
+	.data       start:0x0002D300 end:0x0002D390 align:8
+
+# request83: five-callback wholeTU; unchanged actual profiles/Raw/publics/refs; external collision records retained.
+EmblemGetD/collision_callbacks.c:
+	.text       start:0x000014AC end:0x000017A0
+	.rodata     start:0x00000078 end:0x0000007C
+	.data       start:0x0002D390 end:0x0002D450 align:8

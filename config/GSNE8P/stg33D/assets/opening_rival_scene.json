@@ -1,0 +1,484 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_01_transparent_mesh_sets_display_list!.data:0x760",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_01_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_03_transparent_mesh_sets_display_list!.data:0x12a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_03_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_05_transparent_mesh_sets_display_list!.data:0x1de0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_05_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_07_transparent_mesh_sets_display_list!.data:0x2920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_07_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_01!.data:0x544",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_02!.data:0x594",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_03!.data:0x59c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_04!.data:0x5a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_04"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_05!.data:0x700",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_05"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_06!.data:0xadc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_06"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_07!.data:0xb2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_07"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_08!.data:0xb34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_08"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_09!.data:0xb3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_09"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_10!.data:0x1090",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_10"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_11!.data:0x10e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_11"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_12!.data:0x10e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_12"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_13!.data:0x10f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_13"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_14!.data:0x1240",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_14"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_15!.data:0x161c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_15"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_16!.data:0x166c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_16"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_17!.data:0x1674",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_17"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_18!.data:0x167c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_18"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_19!.data:0x1bd0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_19"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_20!.data:0x1c20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_20"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_21!.data:0x1c28",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_21"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_22!.data:0x1c30",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_22"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_23!.data:0x1d80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_23"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_24!.data:0x215c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_24"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_25!.data:0x21ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_25"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_26!.data:0x21b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_26"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_27!.data:0x21bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_27"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_28!.data:0x2710",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_28"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_29!.data:0x2760",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_29"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_30!.data:0x2768",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_30"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_31!.data:0x2770",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_31"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_32!.data:0x28c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_32"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_33!.data:0x2c9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_33"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_34!.data:0x2cec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_34"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_35!.data:0x2cf4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_35"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_materials_36!.data:0x2cfc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_materials_36"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list!.data:0x5c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list_01!.data:0x600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list_02!.data:0x640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list_03!.data:0x680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_01_vertex_arrays_colors_01!.data:0x3b0",
+      "format": "asset:Uint32:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_01_vertex_arrays_positions!.data:0x1d0",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list!.data:0xb60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list_01!.data:0xba0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list_02!.data:0xc20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list_03!.data:0xc60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_02_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_02_vertex_arrays_colors_01!.data:0x96c",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_02_vertex_arrays_positions!.data:0x7ec",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list!.data:0x1100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list_01!.data:0x1140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list_02!.data:0x1180",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list_03!.data:0x11c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_03_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_03_vertex_arrays_colors_01!.data:0xefc",
+      "format": "asset:Uint32:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_03_vertex_arrays_positions!.data:0xd1c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_03_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list!.data:0x16a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list_01!.data:0x16e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list_02!.data:0x1760",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list_03!.data:0x17a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_04_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_04_vertex_arrays_colors_01!.data:0x14ac",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_04_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_04_vertex_arrays_positions!.data:0x132c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_04_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list!.data:0x1c40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list_01!.data:0x1c80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list_02!.data:0x1cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list_03!.data:0x1d00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_05_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_05_vertex_arrays_colors_01!.data:0x1a3c",
+      "format": "asset:Uint32:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_05_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_05_vertex_arrays_positions!.data:0x185c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_05_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list!.data:0x21e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list_01!.data:0x2220",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list_02!.data:0x22a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list_03!.data:0x22e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_06_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_06_vertex_arrays_colors_01!.data:0x1fec",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_06_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_06_vertex_arrays_positions!.data:0x1e6c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_06_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list!.data:0x2780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list_01!.data:0x27c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list_02!.data:0x2800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list_03!.data:0x2840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_07_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_07_vertex_arrays_colors_01!.data:0x257c",
+      "format": "asset:Uint32:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_07_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_07_vertex_arrays_positions!.data:0x239c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_07_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_01!.data:0x450",
+      "format": "asset:NJS_TEX:45",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_02!.data:0x9ec",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_03!.data:0xf9c",
+      "format": "asset:NJS_TEX:45",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_04!.data:0x152c",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_04"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_05!.data:0x1adc",
+      "format": "asset:NJS_TEX:45",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_05"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_06!.data:0x206c",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_06"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_07!.data:0x261c",
+      "format": "asset:NJS_TEX:45",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_07"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_uvs_08!.data:0x2bac",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_uvs_08"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_vertex_arrays_colors_01!.data:0x2b2c",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_opening_rival_scene_vertex_arrays_positions!.data:0x29ac",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_knuckles_vs_rouge_opening_rival_scene_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rival_stage_controller_display_list!.data:0x2d20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_rival_stage_controller_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rival_stage_controller_display_list_01!.data:0x2d60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_knuckles_vs_rouge_rival_stage_controller_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rival_stage_controller_display_list_02!.data:0x2de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_rival_stage_controller_display_list_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rival_stage_controller_display_list_03!.data:0x2e20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_knuckles_vs_rouge_rival_stage_controller_display_list_03"
+    }
+  ]
+}

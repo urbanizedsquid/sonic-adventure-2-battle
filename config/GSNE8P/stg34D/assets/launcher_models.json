@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_launcher_models_materials_03!.data:0x158f20",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_cannons_core_sonic_launcher_models_materials_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_materials_06!.data:0x1596ec",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_cannons_core_sonic_launcher_models_materials_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_collision_shapes!.data:0x1598fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cannons_core_sonic_launcher_models_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_stiffness!.data:0x15992c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_15992C"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_impulse!.data:0x159930",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_159930"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_damping!.data:0x159934",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_159934"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_materials_01!.data:0x158ec8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_sonic_launcher_models_materials_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_materials_02!.data:0x158f18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_launcher_models_materials_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_materials_04!.data:0x159694",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_sonic_launcher_models_materials_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_materials_05!.data:0x1596e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_launcher_models_materials_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list!.data:0x158f40",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list_01!.data:0x159000",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list_02!.data:0x159060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list_03!.data:0x1590a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cannons_core_sonic_launcher_models_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_02_opaque_mesh_sets_display_list!.data:0x159700",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_cannons_core_sonic_launcher_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_02_opaque_mesh_sets_display_list_01!.data:0x159820",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cannons_core_sonic_launcher_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_02_opaque_mesh_sets_display_list_02!.data:0x159880",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cannons_core_sonic_launcher_models_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_positions_01!.data:0x1588b8",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_cannons_core_sonic_launcher_models_positions_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_positions_02!.data:0x159184",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_cannons_core_sonic_launcher_models_positions_02"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x158cc0",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_cannons_core_sonic_launcher_models_uvs_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_uvs_02!.data:0x159514",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_cannons_core_sonic_launcher_models_uvs_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_vectors_01!.data:0x158abc",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_cannons_core_sonic_launcher_models_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_launcher_models_vectors_02!.data:0x15934c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_cannons_core_sonic_launcher_models_vectors_02"
+    }
+  ]
+}

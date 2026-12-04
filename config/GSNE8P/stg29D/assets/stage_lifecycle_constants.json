@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "tails_vs_eggman_2_capsule_bomb_vertical_scatter_range!.rodata:0x2c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_2C"
+    },
+    {
+      "symbol": "ewvstw2_lifecycle_constants_float_value_2!.rodata:0x40",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_40"
+    },
+    {
+      "symbol": "ewvstw2_lifecycle_constants_float_value!.rodata:0x34",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_34"
+    },
+    {
+      "symbol": "ewvstw2_lifecycle_constants_float_value_3!.rodata:0x44",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_44"
+    },
+    {
+      "symbol": "eggman_tails_2_capsule_bomb_explosion_shake_radius!.rodata:0x4c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_4C"
+    },
+    {
+      "symbol": "eggman_tails_2_capsule_bomb_delayed_shake_radius!.rodata:0x54",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_54"
+    },
+    {
+      "symbol": "tails_vs_eggman_2_capsule_bomb_layer_vertical_offset!.rodata:0x3c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_3C"
+    },
+    {
+      "symbol": "eggman_tails_2_capsule_bomb_exec_float_half!.rodata:0x24",
+      "format": "asset:f32",
+      "name": "ASSET_eggman_tails_2_capsule_bomb_exec_float_half"
+    },
+    {
+      "symbol": "eggman_tails_2_capsule_bomb_exec_float_three!.rodata:0x38",
+      "format": "asset:f32",
+      "name": "ASSET_eggman_tails_2_capsule_bomb_exec_float_three"
+    },
+    {
+      "symbol": "eggman_tails_2_capsule_bomb_exec_float_two!.rodata:0x28",
+      "format": "asset:f32",
+      "name": "ASSET_eggman_tails_2_capsule_bomb_exec_float_two"
+    },
+    {
+      "symbol": "ewvstw2_lifecycle_constants_float_value_4!.rodata:0x50",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_rodata_50"
+    },
+    {
+      "symbol": "eggman_tails_2_stage_lifecycle_constants_float_zero!.rodata:0x48",
+      "format": "asset:f32",
+      "name": "ASSET_eggman_tails_2_stage_lifecycle_constants_float_zero"
+    }
+  ]
+}

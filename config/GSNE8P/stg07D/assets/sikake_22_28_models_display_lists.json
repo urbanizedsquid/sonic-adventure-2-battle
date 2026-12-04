@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_materials_1!.data:0x5e2a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_materials_2!.data:0x5e2a8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_materials_3!.data:0x5e2b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_materials_3"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_meshes_1_display_list!.data:0x5e2c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_meshes_2_display_list!.data:0x5e3a0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_meshes_3_display_list!.data:0x5e560",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_meshes_4_display_list!.data:0x5e600",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_geometry_meshes_5_display_list!.data:0x5e740",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_materials!.data:0x5e814",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_materials"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_model_meshes_1_indices!.data:0x5e828",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_model_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_points!.data:0x5e950",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_points"
+    },
+    {
+      "symbol": "aquatic_mine_interaction_models_and_messages_vectors!.data:0x5ebf0",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_aquatic_mine_interaction_models_and_messages_vectors"
+    }
+  ]
+}

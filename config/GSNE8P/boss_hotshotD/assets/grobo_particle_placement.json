@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_particle_placement_points!.rodata:0x1e08",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_hot_shot_grobo_particle_placement_points"
+    },
+    {
+      "symbol": "hot_shot_grobo_tex_texture_name!.data:0x9d2cc",
+      "format": "asset:u8:10",
+      "name": "ASSET_hot_shot_grobo_tex_texture_name"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "BurstAngleMultiplier!.rodata:0x9cb0",
+      "format": "asset:f32",
+      "name": "ASSET_BurstAngleMultiplier"
+    },
+    {
+      "symbol": "BurstPitchSpreadDegrees!.rodata:0x9cbc",
+      "format": "asset:f32",
+      "name": "ASSET_BurstPitchSpreadDegrees"
+    },
+    {
+      "symbol": "BurstYawSpreadDegrees!.rodata:0x9cb8",
+      "format": "asset:f32",
+      "name": "ASSET_BurstYawSpreadDegrees"
+    },
+    {
+      "symbol": "BurstZeroAxisComponent!.rodata:0x9cb4",
+      "format": "asset:f32",
+      "name": "ASSET_BurstZeroAxisComponent"
+    }
+  ]
+}

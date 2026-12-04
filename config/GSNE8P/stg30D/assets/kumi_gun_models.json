@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_kumi_gun_models_polygons!.data:0x13b5f0",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_final_rush_kumi_gun_models_polygons"
+    },
+    {
+      "symbol": "final_rush_kumi_gun_models_vertices!.data:0x13b8cc",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_final_rush_kumi_gun_models_vertices"
+    }
+  ]
+}

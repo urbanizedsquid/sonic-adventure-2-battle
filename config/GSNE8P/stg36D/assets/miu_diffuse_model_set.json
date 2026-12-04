@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_01_model_polygon_commands!.data:0x6aa20",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_vertex_commands_01!.data:0x6aa5c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_02_model_polygon_commands!.data:0x6aaf8",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_vertex_commands_02!.data:0x6ab34",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_03_model_polygon_commands!.data:0x6abd0",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_vertex_commands_03!.data:0x6ac0c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_04_model_polygon_commands!.data:0x6aca8",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_vertex_commands_04!.data:0x6ace4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_05_model_polygon_commands!.data:0x6ad80",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_vertex_commands_05!.data:0x6adf4",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_model_06_polygon_commands!.data:0x6af28",
+      "format": "asset:Sint16:482",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_model_06_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_diffuse_model_set_vertex_commands_06!.data:0x6b2ec",
+      "format": "asset:CnkDiffuseStream89",
+      "name": "ASSET_cannons_core_tails_miu_diffuse_model_set_vertex_commands_06"
+    }
+  ]
+}

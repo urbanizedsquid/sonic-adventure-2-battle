@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_2p_biribiri_create_float_value!.data:0xea8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_EA8"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_distance_threshold!.data:0xed8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_ED8"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_signed_word!.data:0xedc",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_2p_bat_models_signed_word"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_word_values!.data:0xebc",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_59_data_EBC"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_word_values_2!.data:0xec0",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_59_data_EC0"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_word_values_3!.data:0xec4",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_59_data_EC4"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_word_values_4!.data:0xec8",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_59_data_EC8"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_word_values_5!.data:0xecc",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_59_data_ECC"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_word_values_6!.data:0xed0",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_59_data_ED0"
+    },
+    {
+      "symbol": "deathchamber_2p_biribiri_create_word_values_7!.data:0xed4",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_59_data_ED4"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_model_01_polygon_commands!.data:0x300",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_2p_bat_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_vertex_commands_01!.data:0x3c4",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_2p_bat_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_model_02_polygon_commands!.data:0x4ec",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_2p_bat_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_vertex_commands_02!.data:0x5b0",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_2p_bat_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_model_03_polygon_commands!.data:0x6d8",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_2p_bat_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_vertex_commands_03!.data:0x79c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_2p_bat_models_vertex_commands_03"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_model_04_polygon_commands!.data:0x8c4",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_2p_bat_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_vertex_commands_04!.data:0x988",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_2p_bat_models_vertex_commands_04"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_model_05_polygon_commands!.data:0xab0",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_2p_bat_models_model_05_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_vertex_commands_05!.data:0xb74",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_2p_bat_models_vertex_commands_05"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_model_06_polygon_commands!.data:0xc9c",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_2p_bat_models_model_06_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bat_models_vertex_commands_06!.data:0xd60",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_2p_bat_models_vertex_commands_06"
+    }
+  ]
+}

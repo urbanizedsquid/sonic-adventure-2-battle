@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_2_capsule_bomb_delayed_shake_velocity!.data:0x2abd8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_data_2ABD8"
+    },
+    {
+      "symbol": "eggman_tails_2_capsule_bomb_explosion_shake_velocity!.data:0x2abd4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_data_2ABD4"
+    },
+    {
+      "symbol": "eggman_tails_2_rival_arena_center_radius!.data:0x2ad5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_data_2AD5C"
+    },
+    {
+      "symbol": "eggman_tails_2_rival_arena_boundary_radius!.data:0x2ad58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_data_2AD58"
+    },
+    {
+      "symbol": "tails_vs_eggman_2_capsule_damage_radius_growth_step!.data:0x2abd0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_29_data_2ABD0"
+    },
+    {
+      "symbol": "eggman_tails_2_capsule_model_bindings_points!.data:0x2ad4c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eggman_tails_2_capsule_model_bindings_points"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last2_material_animations_chunk_material_animation_03_keys!.data:0x30f8",
+      "format": "asset:s16:40",
+      "name": "ASSET_lbl_89_data_30F8"
+    },
+    {
+      "symbol": "boss_last2_material_animations_chunk_material_animation_04_keys!.data:0x316c",
+      "format": "asset:s16:40",
+      "name": "ASSET_lbl_89_data_316C"
+    },
+    {
+      "symbol": "boss_last2_material_animations_chunk_material_animation_01_keys!.data:0x2e10",
+      "format": "asset:s16:180",
+      "name": "ASSET_lbl_89_data_2E10"
+    },
+    {
+      "symbol": "boss_last2_material_animations_chunk_material_animation_02_keys!.data:0x2f9c",
+      "format": "asset:s16:156",
+      "name": "ASSET_lbl_89_data_2F9C"
+    }
+  ]
+}

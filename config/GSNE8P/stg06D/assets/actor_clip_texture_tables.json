@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_05!.data:0x9a05c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_05"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_06!.data:0x9a060",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_06"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_08!.data:0x9a074",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_08"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_07!.data:0x9a06c",
+      "format": "asset:s32:2",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_07"
+    }
+  ]
+}

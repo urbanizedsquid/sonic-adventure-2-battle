@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_01_01!.data:0x832c0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_02_01!.data:0x835bc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_02_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_04!.data:0x84374",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_02_01!.data:0x83620",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_02_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_materials!.data:0x8486c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_01!.data:0x83270",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_01_02!.data:0x8435c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_02_02!.data:0x84364",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_02_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_03_01!.data:0x8430c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_03_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_materials_03_02!.data:0x8436c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_materials_03_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_normals!.data:0x84928",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_normals"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_normals_01_02!.data:0x83504",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_normals_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_positions_02!.data:0x834bc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_positions_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_positions_04!.data:0x848c8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_positions_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_mesh_sets_polygon_indices!.data:0x84880",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_uvs_02_02!.data:0x8354c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_uvs_02_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_01!.data:0x832e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_01_01!.data:0x833e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_01_02!.data:0x844c0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_02_02!.data:0x84620",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_02_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_03_01!.data:0x84380",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_03_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_03_02!.data:0x84640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_03_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_display_list_04!.data:0x84680",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_display_list_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_normals_01_01!.data:0x82fc8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_normals_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_normals_01_03!.data:0x83ad4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_normals_01_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_positions_01!.data:0x82e90",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_positions_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_positions_03!.data:0x836cc",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_positions_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_uvs_02_01!.data:0x83100",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_uvs_02_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_scene_uvs_02_03!.data:0x83edc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_aquatic_mine_2p_sikake_scene_uvs_02_03"
+    }
+  ]
+}

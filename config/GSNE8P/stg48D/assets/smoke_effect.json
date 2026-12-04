@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "HiddenBase2pSmokeEffectVectors_01!.rodata:0x12e4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_HiddenBase2pSmokeEffectVectors_01"
+    },
+    {
+      "symbol": "HiddenBase2pSmokeEffectVectors_02!.rodata:0x12f0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_HiddenBase2pSmokeEffectVectors_02"
+    }
+  ]
+}

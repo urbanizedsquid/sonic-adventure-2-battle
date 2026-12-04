@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_display_list!.data:0x521a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_display_list_01!.data:0x52280",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_display_list_02!.data:0x52440",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_display_list_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_display_list_03!.data:0x524e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_display_list_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_display_list_04!.data:0x52620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_display_list_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_materials!.data:0x526f4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_mesh_materials!.data:0x52128",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_mesh_materials_01!.data:0x52178",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_mesh_materials_02!.data:0x52180",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_mesh_materials_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_mesh_materials_03!.data:0x52188",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_mesh_materials_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_mesh_materials_04!.data:0x52198",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_mesh_materials_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_normals!.data:0x52ad0",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_normals"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_normals_01!.data:0x516b8",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_positions_01!.data:0x510b8",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_positions_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_positions_02!.data:0x52830",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_positions_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_mesh_sets_02_polygon_indices!.data:0x52708",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_interaction_models_uvs_02!.data:0x51cb8",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_aquatic_mine_2p_stage_interaction_models_uvs_02"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "ahx_matrix_storage!.data:0x801d54d0",
+      "format": "asset:Fields_R_A2080_f32_E",
+      "name": "ASSET_ahx_matrix_storage"
+    },
+    {
+      "symbol": "ahxSynthesisWindowScale!.sdata2:0x803b10a0",
+      "format": "asset:f32",
+      "name": "ASSET_ahxSynthesisWindowScale"
+    },
+    {
+      "symbol": "ahxWindowAccumulatorInitialValue!.sdata2:0x803b1090",
+      "format": "asset:f32",
+      "name": "ASSET_ahxWindowAccumulatorInitialValue"
+    },
+    {
+      "symbol": "ahxSynthesisOutputUpperLimit!.sdata2:0x803b1094",
+      "format": "asset:f32",
+      "name": "ASSET_ahxSynthesisOutputUpperLimit"
+    },
+    {
+      "symbol": "ahxSubbandTransformZeros!.sdata2:0x803b1088",
+      "format": "asset:f32:2",
+      "name": "ASSET_ahxSubbandTransformZeros"
+    },
+    {
+      "symbol": "ahxSynthesisOutputLowerLimit!.sdata2:0x803b1098",
+      "format": "asset:f32:2",
+      "name": "ASSET_ahxSynthesisOutputLowerLimit"
+    }
+  ]
+}

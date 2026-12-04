@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_sikake_18_19_models_chunk_model_1_polygon_list!.data:0xcb574",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_crazy_gadget_sikake_18_19_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_sikake_18_19_models_chunk_model_2_polygon_list!.data:0xcb9cc",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_crazy_gadget_sikake_18_19_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_sikake_18_19_models_chunk_model_3_polygon_list!.data:0xcbc8c",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_crazy_gadget_sikake_18_19_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_sikake_18_19_models_vertex_list_1!.data:0xcb724",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_crazy_gadget_sikake_18_19_models_vertex_list_1"
+    },
+    {
+      "symbol": "crazy_gadget_sikake_18_19_models_vertex_list_2!.data:0xcbad4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_crazy_gadget_sikake_18_19_models_vertex_list_2"
+    },
+    {
+      "symbol": "crazy_gadget_sikake_18_19_models_vertex_list_3!.data:0xcbe18",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_crazy_gadget_sikake_18_19_models_vertex_list_3"
+    }
+  ]
+}

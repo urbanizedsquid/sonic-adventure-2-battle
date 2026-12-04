@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkinderAlKindergartenRoomStartupFloatConstant_02!.rodata:0x6c",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlKindergartenRoomStartupFloatConstant_02"
+    },
+    {
+      "symbol": "KinderMusicFilename!.rodata:0x74",
+      "format": "asset:u8:13",
+      "name": "ASSET_KinderMusicFilename"
+    },
+    {
+      "symbol": "KinderRoomMessageArchive!.rodata:0x84",
+      "format": "asset:u8:16",
+      "name": "ASSET_KinderRoomMessageArchive"
+    },
+    {
+      "symbol": "kinderRoomFadeRightEdge!.rodata:0x94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_74_rodata_94"
+    },
+    {
+      "symbol": "kinderRoomFadeBottomEdge!.rodata:0x98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_74_rodata_98"
+    },
+    {
+      "symbol": "chao_stg_kinder_al_kinder_draw_room_fade_float_negative_one!.rodata:0x9c",
+      "format": "asset:f32",
+      "name": "ASSET_chao_stg_kinder_al_kinder_draw_room_fade_float_negative_one"
+    },
+    {
+      "symbol": "chao_stg_kinder_al_kinder_room_master_executor_float_zero!.rodata:0x68",
+      "format": "asset:f32",
+      "name": "ASSET_chao_stg_kinder_al_kinder_room_master_executor_float_zero"
+    },
+    {
+      "symbol": "texarchive_al_stg_kinder_obj_tex!.rodata:0x50",
+      "format": "asset:u8:22",
+      "name": "ASSET_texarchive_al_stg_kinder_obj_tex"
+    }
+  ]
+}

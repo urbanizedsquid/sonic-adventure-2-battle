@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_dash_pad_default_speed!.rodata:0xbe4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_rodata_BE4"
+    },
+    {
+      "symbol": "pyramid_cave_dash_pad_update_float_zero!.rodata:0xbe0",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_dash_pad_update_float_zero"
+    },
+    {
+      "symbol": "pyramid_cave_dash_pad_depth_limit!.rodata:0xbd0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_rodata_BD0"
+    },
+    {
+      "symbol": "pyramid_cave_speed_booster_vec3_records!.rodata:0xbd4",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_pyramid_cave_speed_booster_vec3_records"
+    },
+    {
+      "symbol": "pyramid_cave_speed_booster_float_values_1!.rodata:0xbc8",
+      "format": "asset:float:2",
+      "name": "ASSET_pyramid_cave_speed_booster_float_values_1"
+    },
+    {
+      "symbol": "pyramid_cave_speed_booster_float_values_2!.rodata:0xbe8",
+      "format": "asset:float:2",
+      "name": "ASSET_pyramid_cave_speed_booster_float_values_2"
+    }
+  ]
+}

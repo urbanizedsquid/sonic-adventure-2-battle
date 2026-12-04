@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "gbaLinkAlternateGameCodes!.rodata:0x80175fdc",
+      "format": "asset:u32:3",
+      "name": "ASSET_gbaLinkAlternateGameCodes"
+    },
+    {
+      "symbol": "gbaLinkGameCodes!.rodata:0x80175fd0",
+      "format": "asset:u32:3",
+      "name": "ASSET_gbaLinkGameCodes"
+    },
+    {
+      "symbol": "gbaLinkHandshakeWords!.sdata2:0x803b0638",
+      "format": "asset:u32:2",
+      "name": "ASSET_gbaLinkHandshakeWords"
+    }
+  ]
+}

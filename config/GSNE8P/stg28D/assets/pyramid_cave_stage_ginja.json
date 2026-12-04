@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_stage_ginja_materials_1!.data:0x87ef0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_stage_ginja_materials_1"
+    },
+    {
+      "symbol": "pyramid_cave_stage_ginja_materials_2!.data:0x87f40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_stage_ginja_materials_2"
+    },
+    {
+      "symbol": "pyramid_cave_stage_ginja_mesh_sets_01_display_list!.data:0x87f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lbl_28_data_87F60"
+    },
+    {
+      "symbol": "pyramid_cave_stage_ginja_mesh_sets_02_display_list!.data:0x87f80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lbl_28_data_87F80"
+    },
+    {
+      "symbol": "pyramid_cave_stage_points!.data:0x87da0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pyramid_cave_stage_points"
+    },
+    {
+      "symbol": "pyramid_cave_stage_resource_signed_halfwords_bank_1!.data:0x88038",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_pyramid_cave_stage_resource_signed_halfwords_bank_1"
+    },
+    {
+      "symbol": "pyramid_cave_stage_resource_signed_halfwords_bank_2!.data:0x88490",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_pyramid_cave_stage_resource_signed_halfwords_bank_2"
+    },
+    {
+      "symbol": "pyramid_cave_stage_resource_signed_halfwords_bank_3!.data:0x88750",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_pyramid_cave_stage_resource_signed_halfwords_bank_3"
+    },
+    {
+      "symbol": "pyramid_cave_stage_texcoords!.data:0x87e60",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_pyramid_cave_stage_texcoords"
+    },
+    {
+      "symbol": "pyramid_cave_stage_vectors!.data:0x87e00",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_pyramid_cave_stage_vectors"
+    },
+    {
+      "symbol": "pyramid_cave_stage_vertex_commands_1!.data:0x881e8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_pyramid_cave_stage_vertex_commands_1"
+    },
+    {
+      "symbol": "pyramid_cave_stage_vertex_commands_2!.data:0x88598",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pyramid_cave_stage_vertex_commands_2"
+    },
+    {
+      "symbol": "pyramid_cave_stage_vertex_commands_3!.data:0x888dc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_pyramid_cave_stage_vertex_commands_3"
+    }
+  ]
+}

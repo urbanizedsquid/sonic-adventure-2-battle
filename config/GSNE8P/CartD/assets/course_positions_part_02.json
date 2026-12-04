@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cart_hazard_display_jamaexecuter_name!.data:0x1ffbe4",
+      "format": "asset:u8:13",
+      "name": "ASSET_cart_hazard_display_jamaexecuter_name"
+    },
+    {
+      "symbol": "cart_hazard_display_signed_word!.data:0x1ffbc8",
+      "format": "asset:s32",
+      "name": "ASSET_cart_hazard_display_signed_word"
+    }
+  ]
+}

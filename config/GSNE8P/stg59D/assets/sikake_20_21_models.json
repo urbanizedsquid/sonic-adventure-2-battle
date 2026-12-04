@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_20_21_models_points_2!.data:0x43020",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_sikake_20_21_models_points_2"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_vectors_2!.data:0x43080",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_sikake_20_21_models_vectors_2"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_texture_coords_2!.data:0x430e0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_sikake_20_21_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_ginja_materials_2!.data:0x43170",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_20_21_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_ginja_materials_2_group_2!.data:0x431c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_20_21_models_ginja_materials_2_group_2"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_bytes_3!.data:0x431e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_sikake_20_21_models_bytes_3"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_bytes_4!.data:0x43200",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_sikake_20_21_models_bytes_4"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_signed_halfwords_4!.data:0x432b8",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_shared_sikake_20_21_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_cnk_normal_stream16_records_2!.data:0x433e4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_sikake_20_21_models_cnk_normal_stream16_records_2"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_signed_halfwords_5!.data:0x435a8",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_shared_sikake_20_21_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_cnk_normal_stream19_records_2!.data:0x43714",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_shared_sikake_20_21_models_cnk_normal_stream19_records_2"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_signed_halfwords_6!.data:0x43914",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_shared_sikake_20_21_models_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_sikake_20_21_models_cnk_normal_stream18_records_2!.data:0x43a4c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_shared_sikake_20_21_models_cnk_normal_stream18_records_2"
+    }
+  ]
+}

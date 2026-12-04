@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_trigger_active!.data:0x73fae",
+      "format": "asset:s8",
+      "name": "ASSET_pumpkin_hill_trigger_active"
+    },
+    {
+      "symbol": "pumpkin_hill_upgrade_pickup_and_score_data_collision_shapes!.data:0x73f38",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pumpkin_hill_upgrade_pickup_and_score_data_collision_shapes"
+    },
+    {
+      "symbol": "upgrade_item_display_vertical_pulse_scale!.data:0x73f2c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_display_vertical_pulse_scale"
+    },
+    {
+      "symbol": "upgrade_item_pickup_sound_volume_offset!.data:0x73f18",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_pickup_sound_volume_offset"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_start_color!.data:0x73f30",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_start_color"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_end_color!.data:0x73f34",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_end_color"
+    },
+    {
+      "symbol": "pumpkin_hill_trigger_actions!.data:0x73f98",
+      "format": "asset:s16:11",
+      "name": "ASSET_pumpkin_hill_trigger_actions"
+    }
+  ]
+}

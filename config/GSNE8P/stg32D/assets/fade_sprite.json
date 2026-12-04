@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "stg32_fade_sprite_quad_storage!.rodata:0x1630",
+      "format": "asset:Fields_R_A4_R_R_f32_f32_f32_E_f32_f32_u32_E_E",
+      "name": "ASSET_stg32_fade_sprite_quad_storage"
+    },
+    {
+      "symbol": "MeteorHerdFadeSpriteFloatValues_01!.rodata:0x1690",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdFadeSpriteFloatValues_01"
+    },
+    {
+      "symbol": "MeteorHerdFadeSpriteFloatValues_02!.rodata:0x1694",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdFadeSpriteFloatValues_02"
+    },
+    {
+      "symbol": "MeteorHerdFadeSpriteFloatValues_03!.rodata:0x1698",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdFadeSpriteFloatValues_03"
+    },
+    {
+      "symbol": "MeteorHerdFadeSpriteFloatValues_04!.rodata:0x169c",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdFadeSpriteFloatValues_04"
+    }
+  ]
+}

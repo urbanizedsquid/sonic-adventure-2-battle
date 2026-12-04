@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_plant_motion_and_polygon_variant_signed_halfwords!.data:0x65ef0",
+      "format": "asset:Sint16:856",
+      "name": "ASSET_dry_lagoon_plant_motion_and_polygon_variant_signed_halfwords"
+    }
+  ]
+}

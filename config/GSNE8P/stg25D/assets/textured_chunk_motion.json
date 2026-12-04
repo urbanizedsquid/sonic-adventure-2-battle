@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_textured_chunk_motions_chunk_object_model_polygon_list!.data:0xa2e10",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_death_chamber_textured_chunk_motions_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_textured_chunk_motions_motion_2_node_0_scale_keys!.data:0xa2f80",
+      "format": "asset:NJS_MKEY_F:60",
+      "name": "ASSET_death_chamber_textured_chunk_motions_motion_2_node_0_scale_keys"
+    },
+    {
+      "symbol": "death_chamber_textured_chunk_motions_vectors_1!.data:0xa27f0",
+      "format": "asset:NJS_VECTOR:41",
+      "name": "ASSET_death_chamber_textured_chunk_motions_vectors_1"
+    },
+    {
+      "symbol": "death_chamber_textured_chunk_motions_vectors_2!.data:0xa29dc",
+      "format": "asset:NJS_VECTOR:41",
+      "name": "ASSET_death_chamber_textured_chunk_motions_vectors_2"
+    },
+    {
+      "symbol": "death_chamber_textured_chunk_motions_vectors_3!.data:0xa2bc8",
+      "format": "asset:NJS_VECTOR:41",
+      "name": "ASSET_death_chamber_textured_chunk_motions_vectors_3"
+    },
+    {
+      "symbol": "death_chamber_textured_chunk_motions_vertex_list!.data:0xa2e94",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_death_chamber_textured_chunk_motions_vertex_list"
+    }
+  ]
+}

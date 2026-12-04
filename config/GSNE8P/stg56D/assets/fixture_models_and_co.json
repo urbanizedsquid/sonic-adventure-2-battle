@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_fixture_models_and_collision_ring_name!.data:0x317d8",
+      "format": "asset:u8:5",
+      "name": "ASSET_eternal_engine_2p_fixture_models_and_collision_ring_name"
+    },
+    {
+      "symbol": "eternal_engine_2p_fixture_models_and_collision_model_polygons!.data:0x31820",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_eternal_engine_2p_fixture_models_and_collision_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_fixture_models_and_collision_vertices!.data:0x31ac0",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_eternal_engine_2p_fixture_models_and_collision_vertices"
+    }
+  ]
+}

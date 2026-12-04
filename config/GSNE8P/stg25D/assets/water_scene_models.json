@@ -1,0 +1,129 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_11_polygon_list!.data:0xcef20",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_11_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_12_polygon_list!.data:0xcefb8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_12_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_13_polygon_list!.data:0xcf050",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_13_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_4_polygon_list!.data:0xcaee4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_6_polygon_list!.data:0xcb340",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_7_polygon_list!.data:0xcb460",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_7_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_8_polygon_list!.data:0xcb570",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_8_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_10!.data:0xcef54",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_10"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_11!.data:0xcefec",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_11"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_12!.data:0xcf084",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_12"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_3!.data:0xcaf4c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_3"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_5!.data:0xcb3a8",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_5"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_6!.data:0xcb4b8",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_6"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_7!.data:0xcb5c8",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_7"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_10_polygon_list!.data:0xce254",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_10_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_2_polygon_list!.data:0xca7ac",
+      "format": "asset:Sint16:152",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_3_polygon_list!.data:0xcab14",
+      "format": "asset:Sint16:140",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_model_5_polygon_list!.data:0xcb004",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_chunk_object_model_polygon_list!.data:0xcb690",
+      "format": "asset:Sint16:2516",
+      "name": "ASSET_death_chamber_water_scene_models_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_motion_node_0_position_keys!.data:0xcde94",
+      "format": "asset:NJS_MKEY_F:57",
+      "name": "ASSET_death_chamber_water_scene_models_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_1!.data:0xca8dc",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_1"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_2!.data:0xcac2c",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_2"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_4!.data:0xcb108",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_4"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_8!.data:0xcca38",
+      "format": "asset:CnkDiffuseStream320",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_8"
+    },
+    {
+      "symbol": "death_chamber_water_scene_models_vertex_list_9!.data:0xce6d8",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_death_chamber_water_scene_models_vertex_list_9"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_chain_enemy_chunk_object_shape!.data:0xdda4c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_chase_chain_enemy_chunk_object_shape"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_chunk_object_shape_01!.data:0xddb0c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_chase_chain_enemy_chunk_object_shape_01"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_chunk_object_shape_03!.data:0xddaac",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_chase_chain_enemy_chunk_object_shape_03"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_chunk_object_shape_09!.data:0xddb6c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_chase_chain_enemy_chunk_object_shape_09"
+    }
+  ]
+}

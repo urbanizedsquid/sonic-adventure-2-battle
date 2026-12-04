@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_10!.data:0x564c0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_10"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_6!.data:0x55c94",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_6"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_1!.data:0x55c1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_1"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_2!.data:0x55c6c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_3!.data:0x55c7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_3"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_4!.data:0x55c84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_4"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_5!.data:0x55c8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_5"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_7!.data:0x56458",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_7"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_8!.data:0x564a8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_8"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_materials_9!.data:0x564b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_materials_9"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_materials_1!.data:0x56704",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_materials_1"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_materials_2!.data:0x56864",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_materials_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_materials_3!.data:0x56a94",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_materials_3"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_object_1_model_meshes_1_indices!.data:0x56718",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_object_2_model_meshes_1_indices!.data:0x56878",
+      "format": "asset:Sint16:18",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_object_3_model_meshes_1_indices!.data:0x56aa8",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_points_3!.data:0x56744",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_points_3"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_points_5!.data:0x56ae8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_points_5"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_vectors_2!.data:0x567a4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_vectors_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_vectors_4!.data:0x56b48",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_vectors_4"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_1_1_display_list!.data:0x55ca0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_1_2_display_list!.data:0x55cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_1_3_display_list!.data:0x55d00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_1_4_display_list!.data:0x55d60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_1_5_display_list!.data:0x55dc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_1_5_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_1_6_display_list!.data:0x55de0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_1_6_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_2_1_display_list!.data:0x564e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_2_2_display_list!.data:0x56540",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_2_3_display_list!.data:0x565a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_geometry_meshes_2_4_display_list!.data:0x56600",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_points_1!.data:0x5561c",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_points_1"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_points_2!.data:0x55f48",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_points_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_points_4!.data:0x568b4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_points_4"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_textures_1!.data:0x55a9c",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_textures_1"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_textures_2!.data:0x562c8",
+      "format": "asset:NJS_TEX:84",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_textures_2"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_vectors_1!.data:0x5585c",
+      "format": "asset:NJS_VECTOR:48",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_vectors_1"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_vectors_3!.data:0x56974",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_vectors_3"
+    },
+    {
+      "symbol": "lost_colony_miu_stage_prop_variants_vertex_arrays_2_2_components!.data:0x561e8",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_lost_colony_miu_stage_prop_variants_vertex_arrays_2_2_components"
+    }
+  ]
+}

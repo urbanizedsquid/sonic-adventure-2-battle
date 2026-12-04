@@ -1,0 +1,550 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+
+
+
+
+
+
+stg45D/assets/sikake_17_models.c:
+	.data       start:0x00030B40 end:0x00032FE0 align:32
+
+stg45D/assets/movable_switch_models.c:
+	.data start:0x00038160 end:0x0003AFC8 align:32
+
+
+
+
+stg45D/assets/stage_sound_bank.c:
+	.rodata     start:0x000000E8 end:0x00000138 align:8
+
+
+stg45D/assets/saku_chunk_model_pair.c:
+	.data       start:0x0001E660 end:0x0001F5C8 align:8
+
+
+
+
+stg45D/assets/render_objects.c:
+	.data       start:0x00004560 end:0x0000FF94 align:32
+
+
+
+
+stg45D/assets/sikake_20_models.c:
+	.data       start:0x00029EE0 end:0x0002ABC8 align:32
+
+stg45D/assets/wood_container_models.c:
+	.data       start:0x0002ABE0 end:0x0002CC64 align:32
+
+
+
+
+stg45D/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x000264C0 end:0x00028B28 align:32
+
+
+
+stg45D/assets/ninja_meshes.c:
+	.data       start:0x000219C8 end:0x00023A4C align:8
+
+
+
+
+
+
+
+
+
+
+
+stg45D/assets/opening_ginja_scene.c:
+	.data       start:0x00000560 end:0x0000455C align:32
+
+
+
+
+
+
+
+
+
+stg45D/assets/rotating_platform_textures.c:
+	.data       start:0x0002CCE8 end:0x0002E734 align:8
+
+stg45D/assets/weapons_bed_launcher_root.c:
+	.data       start:0x00034768 end:0x00036C20 align:8
+
+
+stg45D/assets/ginja_geometry.c:
+	.data start:0x0003B300 end:0x0003DA18 align:32
+
+
+
+
+stg45D/assets/sikake_01_texture_mesh.c:
+	.data       start:0x00034480 end:0x00034768 align:32
+
+
+
+
+
+
+
+STAGE/stg45/fence.c:
+	.text       start:0x00001288 end:0x00001688
+	.rodata     start:0x00000040 end:0x00000060
+	.data       start:0x0001E600 end:0x0001E65F align:8
+
+
+STAGE/stg45_sandocean_2p/scaled_model_draw.c:
+	.text       start:0x000030AC end:0x00003320
+
+common/task_light_lifecycle_with_release/task_light_lifecycle.c:
+	.text       start:0x00003434 end:0x000035A8
+
+
+STAGE/stg45_sandocean_2p/pillar3.c:
+	.text       start:0x00002AF4 end:0x00002D64
+	.rodata     start:0x000000D0 end:0x000000D4
+
+STAGE/stg45_sandocean_2p/pillar2.c:
+	.text       start:0x000028F0 end:0x00002AF4
+	.rodata     start:0x000000C8 end:0x000000CC
+
+
+STAGE/stg45_sandocean_2p/fire_pedestal.c:
+	.text       start:0x00001D34 end:0x000021EC
+	.rodata     start:0x00000070 end:0x00000094
+	.data       start:0x00021488 end:0x000219C4 align:8
+
+STAGE/stg45_sandocean_2p/sdk_fabsf.c:
+	.text        start:0x00001688 end:0x00001690
+
+
+
+
+STAGE/stg45_sand_ocean_2p/allocate_timed_burst_task.c:
+	.text        start:0x00025450 end:0x000254CC
+
+STAGE/stg45_sandocean_2p/pillar4.c:
+	.text       start:0x00002D64 end:0x00003040
+	.rodata     start:0x000000D8 end:0x000000E4
+
+STAGE/stg45_sand_ocean_2p/o_tsubo.c:
+	.text        start:0x000025C8 end:0x00002654
+	.text       start:0x00002654 end:0x0000276C
+	.text        start:0x0000276C end:0x000027D4
+	.text       start:0x000027D4 end:0x000028F0
+	.rodata     start:0x000000B8 end:0x000000C4
+
+STAGE/stg45_sandocean_2p/chimney.c:
+	.text       start:0x000021EC end:0x000025C8
+	.rodata     start:0x00000098 end:0x000000B4
+
+
+
+
+STAGE/stg45_sandocean_2p/planar_offset.c:
+	.text       start:0x00003040 end:0x000030AC
+
+STAGE/stg45_sandocean_2p/oscillating_platform_surface.c:
+	.text       start:0x00001690 end:0x00001D34
+	.rodata     start:0x00000060 end:0x00000070
+	.data start:0x0001F5E0 end:0x00021488 align:32
+
+STAGE/stg45_sandocean_2p/player_motion_shutdown.c:
+	.text start:0x00000160 end:0x00000A94
+	.text       start:0x00000A94 end:0x00000C6C
+	.rodata start:0x00000008 end:0x0000001C
+	.data       start:0x000103C0 end:0x0001E5E8 align:32
+
+common/stage_entry.c:
+	.text       start:0x00000C6C end:0x00000C98
+
+STAGE/stg45_sandocean_2p/stage_main.c:
+	.text start:0x00000C98 end:0x00001288
+	.rodata     start:0x00000020 end:0x00000040
+	.data       start:0x0001E5E8 end:0x0001E600 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+STAGE/sand_ocean_2p/local_light_controller.c:
+	.text       start:0x000035A8 end:0x00004654
+	.rodata     start:0x00000138 end:0x00000160
+
+
+stg45D/assets/pillar_models.c:
+	.data       start:0x00023A50 end:0x0002504F align:8
+
+
+
+
+STAGE/stg45/stage_light_file_default_suffix.c:
+	.text       start:0x00004654 end:0x000048B4
+	.data       start:0x00025050 end:0x00025058
+
+STAGE/stg45_sand_ocean_2p/register_stacked_object.c:
+	.text       start:0x000048B4 end:0x00006C74
+	.rodata     start:0x00000160 end:0x000001C4
+
+STAGE/stg45_sand_ocean_2p/region_query.c:
+	.text       start:0x00006C74 end:0x00006DA0
+	.rodata     start:0x000001C8 end:0x000001D4
+	.bss        start:0x00000418 end:0x0000041C align:8
+
+STAGE/stg45_sand_ocean_2p/blended_radius_chunk_draw.c:
+	.text       start:0x00006DA0 end:0x00006E68
+	.rodata     start:0x000001D8 end:0x000001E0
+
+STAGE/stg45_sandocean_2p/debris.c:
+	.text       start:0x00006E68 end:0x00008D80
+	.rodata     start:0x000001E0 end:0x00000244
+	.bss        start:0x00000428 end:0x00000430 align:8
+
+common/falling_particle.c:
+	.text       start:0x00008D80 end:0x00008FDC
+	.rodata     start:0x00000248 end:0x00000270
+
+STAGE/stg45_sand_ocean_2p/flash_effect.c:
+	.text       start:0x00008FDC end:0x00009550
+	.rodata     start:0x00000270 end:0x000002A8
+	.data       start:0x000256F0 end:0x000256FC align:8
+
+common/item_icons.c:
+	.text       start:0x00009550 end:0x00009FC4
+	.rodata     start:0x000002A8 end:0x000002F0
+
+common/spark_particle.c:
+	.text       start:0x00009FC4 end:0x0000A2D0
+	.rodata     start:0x000002F0 end:0x00000318
+
+STAGE/stg45_sand_ocean_2p/fog_gc_manager_free.c:
+	.text       start:0x0000A2D0 end:0x0000A358
+	.rodata     start:0x00000318 end:0x00000320
+	.bss        start:0x00000430 end:0x00000434 align:8
+
+common/lens_flare.c:
+	.text       start:0x0000A358 end:0x0000ABE8
+	.rodata     start:0x00000320 end:0x00000364
+
+STAGE/stg45_sandocean_2p/ring_seed_effect.c:
+	.text       start:0x0000ABE8 end:0x0000B290
+	.rodata     start:0x00000368 end:0x00000384
+	.data       start:0x00025C68 end:0x00025C80 align:8
+	.bss        start:0x00000438 end:0x00000440 align:8
+
+stg45D/assets/bombfire_model.c:
+	.data       start:0x00025058 end:0x00025600 align:8
+
+
+
+
+stg45D/assets/item_icon_textures.c:
+	.data       start:0x00025700 end:0x00025940 align:8
+
+STAGE/stg45_sandocean_2p/assets/lens_flare_textures.c:
+	.data       start:0x00025940 end:0x00025C68 align:8
+
+
+STAGE/stg45_sandocean_2p/smoke_particle.c:
+	.text       start:0x0000B290 end:0x0000C1B4
+	.rodata     start:0x00000388 end:0x000003F0
+	.data       start:0x00025C80 end:0x00025E80 align:8
+
+common/collision_volume.c:
+	.text       start:0x0000C1B4 end:0x0000C558
+	.rodata     start:0x000003F0 end:0x000003F8
+
+STAGE/stg45_sand_ocean_2p/sine_particle.c:
+	.text       start:0x0000C558 end:0x0000CBC0
+	.rodata     start:0x000003F8 end:0x0000042C
+	.data       start:0x00025F28 end:0x00025F98 align:8
+
+common/drift_particle.c:
+	.text       start:0x0000CBC0 end:0x0000D390
+	.rodata     start:0x00000430 end:0x0000046C
+
+common/snow_particle.c:
+	.text       start:0x0000D4A0 end:0x0000DEB8
+	.rodata     start:0x00000470 end:0x000004B0
+
+STAGE/stg45/randomized_particle.c:
+	.text       start:0x0000DEB8 end:0x0000E114
+	.rodata     start:0x000004B0 end:0x000004D8
+
+STAGE/shared/particles/six_point_particle.c:
+	.text       start:0x0000E114 end:0x0000E91C
+	.rodata     start:0x000004D8 end:0x000004FC
+	.bss        start:0x00000440 end:0x0000044C align:8
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0000E91C end:0x0000EAD8
+	.rodata     start:0x00000500 end:0x00000528
+
+common/drifting_particle.c:
+	.text       start:0x0000EAD8 end:0x0000EE88
+	.rodata     start:0x00000528 end:0x00000558
+
+
+stg45D/triple_spring.c:
+	.text       start:0x0000EE88 end:0x0000F324
+	.rodata     start:0x00000558 end:0x00000574
+
+STAGE/stg45_sand_ocean_2p/dash_pad_draw_chunk.c:
+	.text       start:0x0000F324 end:0x0000F848
+	.rodata     start:0x00000578 end:0x00000598
+	.bss        start:0x00000450 end:0x00000454 align:8
+
+common/mobile_land_repeat.c:
+	.text       start:0x0000F848 end:0x0000FCCC
+	.rodata     start:0x00000598 end:0x000005B4
+
+
+common/model_box_helpers.c:
+	.text       start:0x0000FCCC end:0x0000FEC8
+
+STAGE/stg45_sand_ocean_2p/bunchin_platform.c:
+	.text       start:0x0000FEC8 end:0x00011324
+	.rodata     start:0x000005B8 end:0x000005FC
+	.data start:0x00028B40 end:0x00029ED4 align:32
+	.bss        start:0x00000458 end:0x0000045C align:8
+
+STAGE/shared/containers/iron_container_with_cache_state.c:
+	.text       start:0x00011324 end:0x00011F3C
+	.rodata     start:0x00000600 end:0x00000648
+	.bss        start:0x00000460 end:0x00000464 align:8
+
+STAGE/shared/containers/wood_container_with_state.c:
+	.text       start:0x00011F3C end:0x00012D80
+	.rodata     start:0x00000648 end:0x0000069C
+	.bss        start:0x00000468 end:0x0000046C align:8
+
+common/ring_placement.c:
+	.text       start:0x00012D80 end:0x000136D0
+	.rodata     start:0x000006A0 end:0x000006B4
+
+
+
+STAGE/stg45_sand_ocean_2p/placement_target.c:
+	.text       start:0x000140D4 end:0x00014AF8
+	.rodata     start:0x000006D8 end:0x000006F8
+	.bss        start:0x00000478 end:0x00000AC0 align:8
+
+
+
+STAGE/stg45_sandocean_2p/particle_emitter.c:
+	.text       start:0x00014AF8 end:0x000154CC
+	.rodata     start:0x000006F8 end:0x00000728
+	.data       start:0x0002CC68 end:0x0002CCE4
+
+STAGE/stg45_sand_ocean_2p/rotating_platform.c:
+	.text       start:0x000154CC end:0x00016038
+	.rodata     start:0x00000728 end:0x00000750
+	.bss        start:0x00000AC0 end:0x00000AC4 align:8
+
+STAGE/stg45/ground_item_controller.c:
+	.text       start:0x00016038 end:0x00017118
+	.rodata     start:0x00000750 end:0x00000788
+	.bss        start:0x00000AC8 end:0x00000ACC align:8
+
+
+
+
+stg45D/assets/ground_monitor_reward_models.c:
+	.data       start:0x0002E740 end:0x00030190 align:32
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x00017118 end:0x00017C94
+	.text       start:0x00017C94 end:0x00017DC0
+	.data       start:0x00030190 end:0x000301B8
+	.rodata     start:0x00000788 end:0x000007C4
+
+
+common/floating_reward_dispatch.c:
+	.text       start:0x00017DC0 end:0x00017F04
+	.data       start:0x000301B8 end:0x00030B10
+
+
+STAGE/stg45_sand_ocean_2p/floating_reward.c:
+	.text       start:0x00017F04 end:0x00018964
+	.text       start:0x00018964 end:0x00018BC0
+	.rodata     start:0x000007C8 end:0x00000818
+	.data       start:0x00030B10 end:0x00030B1C align:8
+
+
+STAGE/stg43_cosmicwall/fragment_collapse.c:
+	.text       start:0x0001915C end:0x00019C28
+	.rodata     start:0x00000818 end:0x00000860
+	.bss        start:0x00000AD0 end:0x00000AD8 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00019C84 end:0x0001BED4
+	.rodata     start:0x00000860 end:0x000008F8
+	.data       start:0x00032FE0 end:0x00034480
+	.bss        start:0x00000AD8 end:0x00000AE8
+
+stg45D/assets/trajectory_launcher_models_motions_and_collision.c:
+	.data       start:0x00036C20 end:0x00038108 align:32
+
+common/launcher_presets/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0001BED4 end:0x0001DB38
+	.rodata     start:0x000008F8 end:0x00000990
+	.data       start:0x00038108 end:0x0003814C
+
+common/switch_movable.c:
+	.text       start:0x0001DB38 end:0x0001F5DC
+	.rodata     start:0x00000990 end:0x00000A20
+
+STAGE/stg45_sand_ocean_2p/falling_placement.c:
+	.text       start:0x0001F808 end:0x0001FBAC
+	.rodata     start:0x00000A20 end:0x00000A44
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x0001FBAC end:0x00020CD0
+	.rodata     start:0x00000A48 end:0x00000AA4
+	.bss        start:0x00000AE8 end:0x00000AEC
+
+STAGE/stg45/smoke_effect.c:
+	.text       start:0x00020CD0 end:0x000228E4
+	.rodata     start:0x00000AA8 end:0x00000B24
+	.data       start:0x0003DA18 end:0x0003DC26 align:8
+
+STAGE/stg45_sandocean_2p/bouncing_switch_dispatch.c:
+	.text       start:0x000228E4 end:0x0002295C
+
+
+STAGE/stg45_sand_ocean_2p/bouncing_switch.c:
+	.text       start:0x0002295C end:0x00023CA0
+	.rodata     start:0x00000B28 end:0x00000BA8
+	.data       start:0x0003DC28 end:0x0003EC1C align:8
+
+
+common/switch_state_utilities.c:
+	.text       start:0x00023CA0 end:0x00023F08
+
+
+STAGE/stg45_sandocean_2p/spring_player_platform.c:
+	.text       start:0x00023F08 end:0x00025450
+	.rodata     start:0x00000BA8 end:0x00000C08
+	.bss        start:0x00000AF0 end:0x00000AF4 align:8
+	.data       start:0x0003EC20 end:0x0004090C align:32
+
+stg39D/common/timed_burst.c:
+	.text       start:0x000254CC end:0x00026894
+	.rodata     start:0x00000C08 end:0x00000CC4
+	.data       start:0x00042838 end:0x00042860
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg45D/auto_00_00000000_text.c; complete allocated sections retained.
+STAGE/stg45_sandocean_2p/modmod.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+	.data       start:0x00000000 end:0x00000558 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg45D/auto_00_0000F7AC_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg45D/auto_00_0001F7E8_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg45D/auto_00_00026894_text.c; complete allocated sections retained.
+STAGE/stg45_sand_ocean_2p/timed_burst_texture_dest.c:
+	.bss        start:0x00000AF8 end:0x00000AFC align:8
+	.text       start:0x00026894 end:0x0002694C
+	.data       start:0x00042860 end:0x00042873 align:8
+
+STAGE/stg45_sandocean_2p/stage_services.c:
+	.text       start:0x00018BC0 end:0x0001915C
+	.data       start:0x00030B20 end:0x00030B28 align:8
+
+# Shared stage resource lifecycle and command processing.
+OBJECT/shared/stage_render_resources_with_state/stage_render_resources.c:
+	.text       start:0x000136D0 end:0x000140D4
+	.rodata     start:0x000006B8 end:0x000006D8
+	.bss        start:0x00000470 end:0x00000474 align:8
+
+# Parent-owned collision lifecycle.
+STAGE/stg45/parent_collision.c:
+	.text       start:0x0001F5DC end:0x0001F808
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00019C28 end:0x00019C84
+
+STAGE/stg45_sandocean_2p/torch_light.c:
+	.text       start:0x00003320 end:0x00003434
+
+STAGE/stg54/timed_burst_spawn.c:
+	.text        start:0x0002694C end:0x000269C0
+
+STAGE/stg45/stop_lsd_and_lockon.c:
+	.text       start:0x0000D390 end:0x0000D4A0
+
+
+stg45D/assets/task_light_state.c:
+	.bss        start:0x00000008 end:0x0000000C align:8
+
+
+
+
+stg45D/assets/scenery_render_bindings.c:
+	.data       start:0x0000FF98 end:0x000103A4 align:8
+
+stg45D/assets/ginja_scene_texture_bindings.c:
+	.data       start:0x0003AFC8 end:0x0003B2E4 align:8
+
+
+stg45D/assets/scenery_collision_definitions.c:
+	.data       start:0x00026278 end:0x000264A4 align:8
+
+stg45D/assets/placement_motion_settings.c:
+	.data       start:0x00025F98 end:0x00026274 align:8
+
+stg45D/assets/stage_prop_collision_settings.c:
+	.data       start:0x00025E80 end:0x00025F28 align:8
+
+
+
+stg45D/assets/bombfire_motion.c:
+	.data       start:0x00025600 end:0x000256ED align:8
+
+
+
+
+stg45D/assets/timed_burst_texture_resources.c:
+	.data       start:0x00040910 end:0x00042838 align:8
+
+
+stg45D/assets/wood_container_registry.c:
+	.bss        start:0x00000010 end:0x00000418 align:8
+
+stg45D/assets/object_fog_state.c:
+	.bss        start:0x00000420 end:0x00000424 align:8

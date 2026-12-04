@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_mesh_materials_02!.data:0x35a0c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_mesh_materials_02"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_mesh_materials_03!.data:0x35240",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_mesh_materials_03"
+    },
+    {
+      "symbol": "SpringCollision!.data:0x35c1c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SpringCollision"
+    },
+    {
+      "symbol": "SpringDamping!.data:0x35c54",
+      "format": "asset:f32",
+      "name": "ASSET_SpringDamping"
+    },
+    {
+      "symbol": "SpringImpulse!.data:0x35c50",
+      "format": "asset:f32",
+      "name": "ASSET_SpringImpulse"
+    },
+    {
+      "symbol": "SpringStiffness!.data:0x35c4c",
+      "format": "asset:f32",
+      "name": "ASSET_SpringStiffness"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_collision_shapes!.data:0x36460",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_collision_shapes"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_sikake_uv_keys!.data:0x363fc",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_R_s16_s16_E_E",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_sikake_uv_keys"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_mesh_materials!.data:0x359b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_mesh_materials_01!.data:0x351e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_mesh_materials_01_01!.data:0x35238",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_mesh_materials_01_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_mesh_materials_01_02!.data:0x35a04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_mesh_materials_01_02"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_01_vertices!.data:0x35f18",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_01_vertices"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_02_vertices!.data:0x362e8",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_02_vertices"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_display_list_01!.data:0x35260",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_display_list_01_01!.data:0x35320",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_display_list_01_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_display_list_01_02!.data:0x35b40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_display_list_01_02"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_display_list_02!.data:0x35a20",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_display_list_02"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_display_list_02_01!.data:0x35380",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_display_list_02_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_display_list_02_02!.data:0x35ba0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_display_list_02_02"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_display_list_03!.data:0x353c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_display_list_03"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_normals_01!.data:0x3566c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_normals_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_polygons_01!.data:0x35c7c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_polygons_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_polygons_02!.data:0x36290",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_polygons_02"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_positions!.data:0x354a4",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_positions"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x34fe0",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_uvs_02_01"
+    },
+    {
+      "symbol": "short_deck_2p_spring_sikake_models_uvs_02_02!.data:0x35834",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_short_deck_2p_spring_sikake_models_uvs_02_02"
+    }
+  ]
+}

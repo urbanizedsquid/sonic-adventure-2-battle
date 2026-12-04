@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_model_animation_animated_model_polygons!.data:0x613d4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_32_data_613D4"
+    },
+    {
+      "symbol": "meteor_herd_chunk_strip_model_vertex_commands!.data:0x6143c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_meteor_herd_chunk_strip_model_vertex_commands"
+    }
+  ]
+}

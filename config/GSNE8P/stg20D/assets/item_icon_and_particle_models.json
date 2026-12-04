@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "RingSeedBounce!.data:0x3651c",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x36518",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x36520",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "WorldItemIconVertices!.data:0x3613c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_WorldItemIconVertices"
+    },
+    {
+      "symbol": "tails_vs_eggman_crash_fragment_gravity_step!.data:0x35d04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_35D04"
+    },
+    {
+      "symbol": "tails_vs_eggman_1_debris_fragment_lifetime_variation!.data:0x35d0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_35D0C"
+    },
+    {
+      "symbol": "eggman_tails_item_icon_and_particle_models_debris_axis_order!.data:0x35d10",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_eggman_tails_item_icon_and_particle_models_debris_axis_order"
+    },
+    {
+      "symbol": "eggman_tails_item_icon_and_particle_models_signed_words!.data:0x35d08",
+      "format": "asset:s32",
+      "name": "ASSET_eggman_tails_item_icon_and_particle_models_signed_words"
+    },
+    {
+      "symbol": "eggman_tails_item_icon_and_particle_models_texture_animation!.data:0x3632c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_eggman_tails_item_icon_and_particle_models_texture_animation"
+    },
+    {
+      "symbol": "eggman_tails_itemp_10ring_label_2!.data:0x35f78",
+      "format": "asset:u8:13",
+      "name": "ASSET_eggman_tails_itemp_10ring_label_2"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x363ec",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0x35f60",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x35f6c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashHookDataRecord"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0x36248",
+      "format": "asset:Sint32:6",
+      "name": "ASSET_FogGCDensityModes"
+    },
+    {
+      "symbol": "eggman_tails_ring_seed_color!.data:0x36510",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_eggman_tails_ring_seed_color"
+    }
+  ]
+}

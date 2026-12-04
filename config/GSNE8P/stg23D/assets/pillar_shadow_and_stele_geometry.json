@@ -1,0 +1,269 @@
+{
+  "members": [
+    {
+      "symbol": "HiddenBaseRuntimeGinjaMeshSet1Entry0DisplayList!.data:0xcf800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_1"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_10!.data:0xd03e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_10"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_11!.data:0xd0480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_11"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_12!.data:0xd08e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_12"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_13!.data:0xd0940",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_13"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_14!.data:0xd09a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_14"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_15!.data:0xd0a40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_15"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_16!.data:0xd0ea0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_16"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_17!.data:0xd0f00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_17"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_18!.data:0xd0f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_18"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_19!.data:0xd1000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_19"
+    },
+    {
+      "symbol": "HiddenBaseRuntimeGinjaMeshSet1Entry1DisplayList!.data:0xcf860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_2"
+    },
+    {
+      "symbol": "HiddenBaseRuntimeGinjaMeshSet2Entry0DisplayList!.data:0xcf900",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_3"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_4!.data:0xcfd60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_4"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_5!.data:0xcfdc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_5"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_6!.data:0xcfe20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_6"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_7!.data:0xcfec0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_7"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_8!.data:0xd0320",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_8"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_display_list_copy_9!.data:0xd0380",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_pillar_shadow_and_stele_display_list_copy_9"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_1!.data:0xcf798",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_10!.data:0xd0304",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_10"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_11!.data:0xd0430",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_11"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_12!.data:0xd086c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_12"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_13!.data:0xd08bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_13"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_14!.data:0xd08c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_14"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_15!.data:0xd09f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_15"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_16!.data:0xd0e2c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_16"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_17!.data:0xd0e7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_17"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_18!.data:0xd0e84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_18"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_19!.data:0xd0fb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_19"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_2!.data:0xcf7e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_3!.data:0xcf8a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_4!.data:0xcfcfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_5!.data:0xcfd4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_6!.data:0xcfd54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_7!.data:0xcfe70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_8!.data:0xd02ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_8"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_ginja_materials_9!.data:0xd02fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_pillar_shadow_and_stele_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_components_1!.data:0xcf668",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_shared_pillar_shadow_and_stele_components_1"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_components_2!.data:0xcfb6c",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_components_2"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_components_3!.data:0xd011c",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_components_3"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_components_4!.data:0xd06dc",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_components_4"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_components_5!.data:0xd0c9c",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_components_5"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_points_1!.data:0xcf518",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_shared_pillar_shadow_and_stele_points_1"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_points_2!.data:0xcf9bc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_points_2"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_points_3!.data:0xcff6c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_points_3"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_points_4!.data:0xd052c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_points_4"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_points_5!.data:0xd0aec",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_pillar_shadow_and_stele_points_5"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_texcoords_1!.data:0xcf6d8",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_pillar_shadow_and_stele_texcoords_1"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_texcoords_2!.data:0xcfbfc",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_shared_pillar_shadow_and_stele_texcoords_2"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_texcoords_3!.data:0xd01ac",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_shared_pillar_shadow_and_stele_texcoords_3"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_texcoords_4!.data:0xd076c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_shared_pillar_shadow_and_stele_texcoords_4"
+    },
+    {
+      "symbol": "shared_runtime_semantic_final_57_ca0_59868_texcoords_5!.data:0xd0d2c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_shared_pillar_shadow_and_stele_texcoords_5"
+    }
+  ]
+}

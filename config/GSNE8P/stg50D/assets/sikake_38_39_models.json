@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_02_vertices!.data:0x33248",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_03_vertices!.data:0x33314",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_03_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_display_list!.data:0x32fa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_display_list_01!.data:0x32fc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_mesh_materials!.data:0x32f30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_mesh_materials_01!.data:0x32f80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_polygons_02!.data:0x33214",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_polygons_02"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_polygons_03!.data:0x332e0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_polygons_03"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_01_vertices!.data:0x3311c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_normals_01!.data:0x32e40",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_polygons_01!.data:0x33084",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_polygons_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_positions!.data:0x32de0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_positions"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_38_39_models_uvs_02!.data:0x32ea0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mad_space_2p_sikake_38_39_models_uvs_02"
+    }
+  ]
+}

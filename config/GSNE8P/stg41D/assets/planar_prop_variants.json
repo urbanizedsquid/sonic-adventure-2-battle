@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_planar_prop_variants_float_value!.data:0x5a4c",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_planar_prop_variants_float_value"
+    },
+    {
+      "symbol": "wild_canyon_2p_planar_prop_variants_signed_word!.data:0x5a48",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_2p_planar_prop_variants_signed_word"
+    }
+  ]
+}

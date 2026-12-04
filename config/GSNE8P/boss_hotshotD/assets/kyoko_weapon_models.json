@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_kyoko_weapon_models_vertex_commands!.data:0x98b70",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_hot_shot_kyoko_weapon_models_vertex_commands"
+    },
+    {
+      "symbol": "hot_shot_kyoko_weapon_models_uvprogram_strips14_records!.data:0x98fbc",
+      "format": "asset:UVProgramStrips14",
+      "name": "ASSET_hot_shot_kyoko_weapon_models_uvprogram_strips14_records"
+    }
+  ]
+}

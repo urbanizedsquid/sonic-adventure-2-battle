@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "calc_advance_as_possible_float_zero!.sdata2:0x803aed54",
+      "format": "asset:f32",
+      "name": "ASSET_calc_advance_as_possible_float_zero"
+    },
+    {
+      "symbol": "reformChainPreviousNormalWeight!.sdata:0x803ad3ec",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainPreviousNormalWeight"
+    },
+    {
+      "symbol": "reformVertexIntensityDecay!.sdata:0x803ad3cc",
+      "format": "asset:f32",
+      "name": "ASSET_reformVertexIntensityDecay"
+    },
+    {
+      "symbol": "reformVertexIntensityLimit!.sdata:0x803ad3d4",
+      "format": "asset:f32",
+      "name": "ASSET_reformVertexIntensityLimit"
+    },
+    {
+      "symbol": "reformVertexPhaseStep!.sdata:0x803ad3c0",
+      "format": "asset:s32",
+      "name": "ASSET_reformVertexPhaseStep"
+    },
+    {
+      "symbol": "reformChainIdleInputMagnitudeLimit!.sdata:0x803ad3f0",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainIdleInputMagnitudeLimit"
+    },
+    {
+      "symbol": "reformChainRelaxationInputLimit!.sdata:0x803ad3f4",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainRelaxationInputLimit"
+    },
+    {
+      "symbol": "reformChainBasePullStep!.sdata:0x803ad3dc",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainBasePullStep"
+    },
+    {
+      "symbol": "reformChainPullStepRatio!.sdata:0x803ad3d8",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainPullStepRatio"
+    },
+    {
+      "symbol": "reformChainPullPositionXThreshold!.sdata:0x803ad3f8",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainPullPositionXThreshold"
+    },
+    {
+      "symbol": "reformChainIdleNormalXLimit!.sdata:0x803ad3e0",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainIdleNormalXLimit"
+    },
+    {
+      "symbol": "reformChainInnerPullBiasPerLink!.sdata:0x803ad3e4",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainInnerPullBiasPerLink"
+    },
+    {
+      "symbol": "reformChainOuterPullBiasPerLink!.sdata:0x803ad3e8",
+      "format": "asset:f32",
+      "name": "ASSET_reformChainOuterPullBiasPerLink"
+    },
+    {
+      "symbol": "reformIntensityRestThreshold!.sdata:0x803ad3d0",
+      "format": "asset:f32",
+      "name": "ASSET_reformIntensityRestThreshold"
+    },
+    {
+      "symbol": "reformIntensityDecayThreshold!.sdata:0x803ad3c4",
+      "format": "asset:f32",
+      "name": "ASSET_reformIntensityDecayThreshold"
+    },
+    {
+      "symbol": "reformHighIntensityDecayFactor!.sdata:0x803ad3c8",
+      "format": "asset:f32",
+      "name": "ASSET_reformHighIntensityDecayFactor"
+    },
+    {
+      "symbol": "reformChainInitialPositions!.data:0x80195f90",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_reformChainInitialPositions"
+    },
+    {
+      "symbol": "reformChainReferencePositions!.data:0x80196014",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_reformChainReferencePositions"
+    }
+  ]
+}

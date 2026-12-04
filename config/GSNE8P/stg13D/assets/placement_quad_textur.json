@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_wind_sound_emit_probability!.data:0x1400dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_1400DC"
+    },
+    {
+      "symbol": "city_escape_patrol_car_pitch_distance_step_limit!.data:0x1400d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_1400D8"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pool_quest_rotating_platform_chunk_model_02_polygon_commands!.data:0x4d400",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_lbl_49_data_4D400"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_01_geometry_vertices_02!.data:0x4d438",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_aquatic_mine_2p_sikake_01_geometry_vertices_02"
+    },
+    {
+      "symbol": "pool_quest_rotating_platform_chunk_model_01_polygon_commands!.data:0x4c170",
+      "format": "asset:Sint16:898",
+      "name": "ASSET_lbl_49_data_4C170"
+    },
+    {
+      "symbol": "pool_quest_rotating_platform_chunk_model_03_polygon_commands!.data:0x4d4ec",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_lbl_49_data_4D4EC"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_01_geometry_vertices_01!.data:0x4c874",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_aquatic_mine_2p_sikake_01_geometry_vertices_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_01_geometry_vertices_03!.data:0x4d7ac",
+      "format": "asset:CnkNormalStream27",
+      "name": "ASSET_aquatic_mine_2p_sikake_01_geometry_vertices_03"
+    }
+  ]
+}

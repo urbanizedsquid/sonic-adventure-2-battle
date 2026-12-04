@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_aircraft_loop_sound_parameters!.rodata:0x2048",
+      "format": "asset:float:2",
+      "name": "ASSET_big_foot_aircraft_loop_sound_parameters"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "FinalChaseLensFlareTexturesTextureAnimationValues!.data:0x7a1c4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_FinalChaseLensFlareTexturesTextureAnimationValues"
+    },
+    {
+      "symbol": "RingSeedBounce!.data:0x7a3b4",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x7a3b0",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x7a3b8",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "collisionCylinderInfo!.data:0x7a4a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionCylinderInfo"
+    },
+    {
+      "symbol": "collisionRectangleInfo!.data:0x7a4d8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionRectangleInfo"
+    },
+    {
+      "symbol": "collisionSphereInfo!.data:0x7a478",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionSphereInfo"
+    },
+    {
+      "symbol": "collisionWallCircleInfo!.data:0x7a538",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallCircleInfo"
+    },
+    {
+      "symbol": "collisionWallInfo!.data:0x7a508",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallInfo"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x7a284",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "FinalChaseLensFlareTexturesUnsignedWordValues!.data:0x7a3a8",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_FinalChaseLensFlareTexturesUnsignedWordValues"
+    }
+  ]
+}

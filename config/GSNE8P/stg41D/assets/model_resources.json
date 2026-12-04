@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "shared_model_resources_ginja_materials_1!.data:0x98ee4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_model_resources_ginja_materials_2!.data:0x98f34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_2"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet1Entry0DisplayList!.data:0x98f40",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_shared_model_resources_display_list_copy_1"
+    },
+    {
+      "symbol": "PumpkinHillModelBankMeshSet1Entry1DisplayList!.data:0x991e0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_shared_model_resources_display_list_copy_2"
+    },
+    {
+      "symbol": "shared_model_resources_points_1!.data:0x97c24",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_shared_model_resources_points_1"
+    },
+    {
+      "symbol": "shared_model_resources_polygon_list_2!.data:0x996d8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_shared_model_resources_polygon_list_2"
+    },
+    {
+      "symbol": "shared_model_resources_polygon_list_3!.data:0x99a28",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_shared_model_resources_polygon_list_3"
+    },
+    {
+      "symbol": "shared_model_resources_texcoords_1!.data:0x98a64",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_shared_model_resources_texcoords_1"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_1!.data:0x98344",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_shared_model_resources_vectors_1"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_1!.data:0x99538",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_shared_model_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_2!.data:0x997f8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_shared_model_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_model_resources_vertex_commands_3!.data:0x99c5c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_model_resources_vertex_commands_3"
+    }
+  ]
+}

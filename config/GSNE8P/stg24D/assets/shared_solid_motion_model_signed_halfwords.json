@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_solid_motion_model_signed_halfwords!.data:0x904e0",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_shared_solid_motion_model_signed_halfwords"
+    }
+  ]
+}

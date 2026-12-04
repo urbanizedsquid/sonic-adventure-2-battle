@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "KarateCongratulationsTaskName!.data:0x67f60",
+      "format": "asset:u8:9",
+      "name": "ASSET_KarateCongratulationsTaskName"
+    },
+    {
+      "symbol": "chaostgkarate_karate_messages_private_congratulations_name!.data:0x67f50",
+      "format": "asset:u8:16",
+      "name": "ASSET_chaostgkarate_karate_messages_private_congratulations_name"
+    },
+    {
+      "symbol": "chaostgkarate_karate_messages_private_one_up_adx_name!.data:0x67f6c",
+      "format": "asset:u8:11",
+      "name": "ASSET_chaostgkarate_karate_messages_private_one_up_adx_name"
+    },
+    {
+      "symbol": "texname_al_karate_cong_rainbow!.data:0x67d78",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_karate_cong_rainbow"
+    },
+    {
+      "symbol": "texname_al_karate_congratulations_all!.data:0x67d58",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_karate_congratulations_all"
+    }
+  ]
+}

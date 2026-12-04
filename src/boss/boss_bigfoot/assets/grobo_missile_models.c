@@ -1,0 +1,234 @@
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#define big_foot_grobo_missile_models_texture_list_1_names hot_shot_grobo_missile_and_beam_models_texture_list_names
+#define big_foot_grobo_missile_models_texture_list_1_names_fields_0 hot_shot_grobo_missile_and_beam_models_texture_list_names_fields_0
+#define big_foot_grobo_missile_models_texture_list_1_names_fields_1 hot_shot_grobo_missile_and_beam_models_texture_list_names_fields_1
+#define big_foot_grobo_missile_models_texture_list_1_names_fields_2 hot_shot_grobo_missile_and_beam_models_texture_list_names_fields_2
+#define big_foot_grobo_missile_models_texture_list_1 hot_shot_grobo_missile_and_beam_models_texture_list
+#define big_foot_grobo_missile_models_texture_list_1_fields_0 hot_shot_grobo_missile_and_beam_models_texture_list_fields_0
+#define big_foot_grobo_missile_models_texture_list_2_names hot_shot_grobo_missile_and_beam_models_texture_names_2
+#define big_foot_grobo_missile_models_texture_list_2_names_fields_0 hot_shot_grobo_missile_and_beam_models_texture_names_2_fields_0
+#define big_foot_grobo_missile_models_texture_list_2 BeamTextures
+#define big_foot_grobo_missile_models_texture_list_2_fields_0 BeamTextures_fields_0
+#define big_foot_grobo_missile_models_chunk_model_1_polygon_list hot_shot_grobo_missile_and_beam_models_chunk_model_1_polygons
+#define ASSET_big_foot_grobo_missile_models_chunk_model_1_polygon_list ASSET_hot_shot_grobo_missile_and_beam_models_chunk_model_1_polygons
+#define big_foot_grobo_missile_models_vertex_list_1 hot_shot_grobo_missile_and_beam_models_chunk_model_1_vertices
+#define ASSET_big_foot_grobo_missile_models_vertex_list_1 ASSET_hot_shot_grobo_missile_and_beam_models_chunk_model_1_vertices
+#define big_foot_grobo_missile_models_chunk_model_1 hot_shot_grobo_missile_and_beam_models_chunk_model_1
+#define big_foot_grobo_missile_models_chunk_model_1_fields_0 hot_shot_grobo_missile_and_beam_models_chunk_model_1_fields_0
+#define big_foot_grobo_missile_models_chunk_model_2_polygon_list hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_polygons
+#define ASSET_big_foot_grobo_missile_models_chunk_model_2_polygon_list ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_polygons
+#define big_foot_grobo_missile_models_vertex_list_2 hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_vertices
+#define ASSET_big_foot_grobo_missile_models_vertex_list_2 ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_vertices
+#define big_foot_grobo_missile_models_chunk_model_2 hot_shot_grobo_missile_and_beam_models_chunk_object_1_model
+#define big_foot_grobo_missile_models_chunk_model_2_fields_0 hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_fields_0
+#define shared_grobo_missile_models_chunk_objects_1 hot_shot_grobo_missile_and_beam_models_chunk_object_1
+#define big_foot_grobo_missile_models_chunk_model_3_polygon_list hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_polygons
+#define ASSET_big_foot_grobo_missile_models_chunk_model_3_polygon_list ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_polygons
+#define big_foot_grobo_missile_models_vertex_list_3 hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_vertices
+#define ASSET_big_foot_grobo_missile_models_vertex_list_3 ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_vertices
+#define big_foot_grobo_missile_models_chunk_model_3 hot_shot_grobo_missile_and_beam_models_chunk_object_2_model
+#define big_foot_grobo_missile_models_chunk_model_3_fields_0 hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_fields_0
+#define shared_grobo_missile_models_chunk_objects_2 hot_shot_grobo_missile_and_beam_models_chunk_object_2
+#define big_foot_grobo_missile_models_chunk_model_4_polygon_list hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_polygons
+#define ASSET_big_foot_grobo_missile_models_chunk_model_4_polygon_list ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_polygons
+#define big_foot_grobo_missile_models_vertex_list_4 hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_vertices
+#define ASSET_big_foot_grobo_missile_models_vertex_list_4 ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_vertices
+#define big_foot_grobo_missile_models_chunk_model_4 hot_shot_grobo_missile_and_beam_models_chunk_object_3_model
+#define big_foot_grobo_missile_models_chunk_model_4_fields_0 hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_fields_0
+#define shared_grobo_missile_models_chunk_objects_3 hot_shot_grobo_missile_and_beam_models_chunk_object_3
+#endif
+
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/grobo_missile_and_beam_models.inc"
+#else
+#include "assets/boss_bigfootD/grobo_missile_models.inc"
+#endif
+
+#include "OBJECT/chunk_geometry.h"
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[34];
+    Uint32 end;
+} CnkNormalStream34;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[18];
+    Uint32 end;
+} CnkDiffuseStream18;
+size_assert(CnkNormalStream34, 828);
+size_assert(CnkDiffuseStream18, 300);
+
+char Jet1TextureName[5] __attribute__((aligned(4))) = "jet1";
+
+char E102newbeamTextureName[12] __attribute__((aligned(4))) = "e102newbeam";
+
+char C6Ht16TextureName[8] __attribute__((aligned(4))) = "c6_ht16";
+
+NJS_TEXNAME big_foot_grobo_missile_models_texture_list_1_names[3] = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_texture_list_names.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_texture_list_1_names.inc"
+#endif
+    { big_foot_grobo_missile_models_texture_list_1_names_fields_0(Jet1TextureName) },
+    { big_foot_grobo_missile_models_texture_list_1_names_fields_1(E102newbeamTextureName) },
+    { big_foot_grobo_missile_models_texture_list_1_names_fields_2(C6Ht16TextureName) },
+};
+
+NJS_TEXLIST big_foot_grobo_missile_models_texture_list_1 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_texture_list.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_texture_list_1.inc"
+#endif
+    big_foot_grobo_missile_models_texture_list_1_fields_0(big_foot_grobo_missile_models_texture_list_1_names)
+};
+
+NJS_TEXNAME big_foot_grobo_missile_models_texture_list_2_names[1] = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_texture_names_2.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_texture_list_2_names.inc"
+#endif
+    { big_foot_grobo_missile_models_texture_list_2_names_fields_0(Jet1TextureName) },
+};
+
+NJS_TEXLIST big_foot_grobo_missile_models_texture_list_2 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/BeamTextures.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_texture_list_2.inc"
+#endif
+    big_foot_grobo_missile_models_texture_list_2_fields_0(big_foot_grobo_missile_models_texture_list_2_names)
+};
+
+Sint16 big_foot_grobo_missile_models_chunk_model_1_polygon_list[184] = {
+ASSET_big_foot_grobo_missile_models_chunk_model_1_polygon_list
+};
+
+CnkNormalStream34 big_foot_grobo_missile_models_vertex_list_1 = {
+ASSET_big_foot_grobo_missile_models_vertex_list_1
+};
+
+NJS_CNK_MODEL big_foot_grobo_missile_models_chunk_model_1 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_chunk_model_1.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_chunk_model_1.inc"
+#endif
+    big_foot_grobo_missile_models_chunk_model_1_fields_0((Sint32*)&big_foot_grobo_missile_models_vertex_list_1, big_foot_grobo_missile_models_chunk_model_1_polygon_list)
+};
+
+NJS_CNK_OBJECT GroboMissileModel = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/G/roboMissileModel.inc"
+#else
+#include "assets/boss_bigfootD/GroboMissileModel.inc"
+#endif
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+    roboMissileModel_fields_0(&hot_shot_grobo_missile_and_beam_models_chunk_model_1)
+#else
+    GroboMissileModel_fields_0(&big_foot_grobo_missile_models_chunk_model_1, NULL, NULL)
+#endif
+};
+
+Sint16 big_foot_grobo_missile_models_chunk_model_2_polygon_list[36] = {
+ASSET_big_foot_grobo_missile_models_chunk_model_2_polygon_list
+};
+
+CnkDiffuseStream18 big_foot_grobo_missile_models_vertex_list_2 = {
+ASSET_big_foot_grobo_missile_models_vertex_list_2
+};
+
+NJS_CNK_MODEL big_foot_grobo_missile_models_chunk_model_2 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_chunk_object_1_model.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_chunk_model_2.inc"
+#endif
+    big_foot_grobo_missile_models_chunk_model_2_fields_0((Sint32*)&big_foot_grobo_missile_models_vertex_list_2, big_foot_grobo_missile_models_chunk_model_2_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_grobo_missile_models_chunk_objects_1 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_chunk_object_1.inc"
+#else
+#include "assets/boss_bigfootD/shared_grobo_missile_models_chunk_objects_1.inc"
+#endif
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+    hot_shot_grobo_missile_and_beam_models_chunk_object_1_fields_0(&hot_shot_grobo_missile_and_beam_models_chunk_object_1_model)
+#else
+    shared_grobo_missile_models_chunk_objects_1_fields_0(&big_foot_grobo_missile_models_chunk_model_2, NULL, NULL)
+#endif
+};
+
+Sint16 big_foot_grobo_missile_models_chunk_model_3_polygon_list[36] = {
+ASSET_big_foot_grobo_missile_models_chunk_model_3_polygon_list
+};
+
+CnkDiffuseStream18 big_foot_grobo_missile_models_vertex_list_3 = {
+ASSET_big_foot_grobo_missile_models_vertex_list_3
+};
+
+NJS_CNK_MODEL big_foot_grobo_missile_models_chunk_model_3 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_chunk_object_2_model.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_chunk_model_3.inc"
+#endif
+    big_foot_grobo_missile_models_chunk_model_3_fields_0((Sint32*)&big_foot_grobo_missile_models_vertex_list_3, big_foot_grobo_missile_models_chunk_model_3_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_grobo_missile_models_chunk_objects_2 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_chunk_object_2.inc"
+#else
+#include "assets/boss_bigfootD/shared_grobo_missile_models_chunk_objects_2.inc"
+#endif
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+    hot_shot_grobo_missile_and_beam_models_chunk_object_2_fields_0(&hot_shot_grobo_missile_and_beam_models_chunk_object_2_model)
+#else
+    shared_grobo_missile_models_chunk_objects_2_fields_0(&big_foot_grobo_missile_models_chunk_model_3, NULL, NULL)
+#endif
+};
+
+Sint16 big_foot_grobo_missile_models_chunk_model_4_polygon_list[36] = {
+ASSET_big_foot_grobo_missile_models_chunk_model_4_polygon_list
+};
+
+CnkDiffuseStream18 big_foot_grobo_missile_models_vertex_list_4 = {
+ASSET_big_foot_grobo_missile_models_vertex_list_4
+};
+
+NJS_CNK_MODEL big_foot_grobo_missile_models_chunk_model_4 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_chunk_object_3_model.inc"
+#else
+#include "assets/boss_bigfootD/big_foot_grobo_missile_models_chunk_model_4.inc"
+#endif
+    big_foot_grobo_missile_models_chunk_model_4_fields_0((Sint32*)&big_foot_grobo_missile_models_vertex_list_4, big_foot_grobo_missile_models_chunk_model_4_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_grobo_missile_models_chunk_objects_3 = {
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_grobo_missile_and_beam_models_chunk_object_3.inc"
+#else
+#include "assets/boss_bigfootD/shared_grobo_missile_models_chunk_objects_3.inc"
+#endif
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+    hot_shot_grobo_missile_and_beam_models_chunk_object_3_fields_0(&hot_shot_grobo_missile_and_beam_models_chunk_object_3_model)
+#else
+    shared_grobo_missile_models_chunk_objects_3_fields_0(&big_foot_grobo_missile_models_chunk_model_4, NULL, NULL)
+#endif
+};
+
+#if defined(BOSS_BOSS_HOTSHOT_ASSETS_GROBO_MISSILE_AND_BEAM_MODELS_VARIANT)
+char hot_shot_bsspec_f6_label[] = {
+ASSET_hot_shot_bsspec_f6_label
+};
+#else
+char big_foot_bsspec_f6_label[10] __attribute__((aligned(4))) = "bsspec_f6";
+#endif

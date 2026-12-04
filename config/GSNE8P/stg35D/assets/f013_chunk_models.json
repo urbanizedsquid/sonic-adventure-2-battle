@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_models_chunk_models_1_vertex_list!.data:0x124e40",
+      "format": "asset:Fields_R_u32_u16_u16_A40_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shared_f013_chunk_models_vertices_copy_1"
+    },
+    {
+      "symbol": "shared_chunk_models_chunk_models_2_vertex_list!.data:0x125380",
+      "format": "asset:Fields_R_u32_u16_u16_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shared_f013_chunk_models_vertices_copy_2"
+    },
+    {
+      "symbol": "shared_chunk_models_chunk_models_3_vertex_list!.data:0x125650",
+      "format": "asset:Fields_R_u32_u16_u16_A19_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shared_f013_chunk_models_vertices_copy_3"
+    },
+    {
+      "symbol": "shared_chunk_models_chunk_models_4_vertex_list!.data:0x1259bc",
+      "format": "asset:Fields_R_u32_u16_u16_A19_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shared_f013_chunk_models_vertices_copy_4"
+    }
+  ]
+}

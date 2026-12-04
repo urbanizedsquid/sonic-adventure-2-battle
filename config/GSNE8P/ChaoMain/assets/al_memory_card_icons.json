@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "alCardAlternateBanner!.rodata:0x2be0",
+      "format": "asset:Uint8:3584",
+      "name": "ASSET_alCardAlternateBanner"
+    },
+    {
+      "symbol": "alCardPrimaryBanner!.rodata:0x1de0",
+      "format": "asset:Uint8:3584",
+      "name": "ASSET_alCardPrimaryBanner"
+    }
+  ]
+}

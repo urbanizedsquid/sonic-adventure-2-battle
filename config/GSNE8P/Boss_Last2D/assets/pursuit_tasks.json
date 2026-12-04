@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2PursuitTasksCollisionShapes!.rodata:0x1c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_BossLast2PursuitTasksCollisionShapes"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksFloatValue_02!.data:0x3f98",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2PursuitTasksFloatValue_02"
+    },
+    {
+      "symbol": "finalhazardPursuitCurveRateFactor!.data:0x3fa0",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardPursuitCurveRateFactor"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksLast2PursuitScaleRuleValues!.data:0x3fac",
+      "format": "asset:Fields_R_f32_f32_A4_u8_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_BossLast2PursuitTasksLast2PursuitScaleRuleValues"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksLast2TrailStyleValues!.data:0x40f4",
+      "format": "asset:Fields_R_u16_u16_u16_Z2_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_BossLast2PursuitTasksLast2TrailStyleValues"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksNjsPolygonVtxValues!.data:0x4020",
+      "format": "asset:Fields_R_f32_f32_f32_u32_E:8",
+      "name": "ASSET_BossLast2PursuitTasksNjsPolygonVtxValues"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksSignedShort_01!.data:0x3f90",
+      "format": "asset:s16",
+      "name": "ASSET_BossLast2PursuitTasksSignedShort_01"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksSignedShort_02!.data:0x3f92",
+      "format": "asset:s16",
+      "name": "ASSET_BossLast2PursuitTasksSignedShort_02"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksSignedShort_03!.data:0x3f94",
+      "format": "asset:s16",
+      "name": "ASSET_BossLast2PursuitTasksSignedShort_03"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksSignedWord_01!.data:0x3f9c",
+      "format": "asset:s32",
+      "name": "ASSET_BossLast2PursuitTasksSignedWord_01"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksSignedWord_02!.data:0x3fec",
+      "format": "asset:s32",
+      "name": "ASSET_BossLast2PursuitTasksSignedWord_02"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksTextureAnimation!.data:0x412c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_BossLast2PursuitTasksTextureAnimation"
+    },
+    {
+      "symbol": "boss_last2_bl2_ikura_smoke_exec_name!.data:0x40e0",
+      "format": "asset:u8:18",
+      "name": "ASSET_boss_last2_bl2_ikura_smoke_exec_name"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksFloatValues!.data:0x3ff0",
+      "format": "asset:f32:3",
+      "name": "ASSET_BossLast2PursuitTasksFloatValues"
+    },
+    {
+      "symbol": "BossLast2PursuitTasksUnsignedWordValues!.data:0x40a0",
+      "format": "asset:u32:16",
+      "name": "ASSET_BossLast2PursuitTasksUnsignedWordValues"
+    },
+    {
+      "symbol": "boss_last2_pursuit_tasks_polygons_01!.data:0x3420",
+      "format": "asset:Sint16:425",
+      "name": "ASSET_boss_last2_pursuit_tasks_polygons_01"
+    },
+    {
+      "symbol": "boss_last2_pursuit_tasks_polygons_02!.data:0x3bf0",
+      "format": "asset:Sint16:165",
+      "name": "ASSET_boss_last2_pursuit_tasks_polygons_02"
+    },
+    {
+      "symbol": "boss_last2_pursuit_tasks_vertices_01!.data:0x3774",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_boss_last2_pursuit_tasks_vertices_01"
+    },
+    {
+      "symbol": "boss_last2_pursuit_tasks_vertices_02!.data:0x3d3c",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_boss_last2_pursuit_tasks_vertices_02"
+    }
+  ]
+}

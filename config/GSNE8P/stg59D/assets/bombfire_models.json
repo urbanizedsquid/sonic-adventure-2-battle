@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "TimedBurstTaskName!.data:0xfb89c",
+      "format": "asset:u8:5",
+      "name": "ASSET_TimedBurstTaskName"
+    },
+    {
+      "symbol": "death_chamber_2p_bombfire_models_bombfire_uv_program!.data:0xfb3f4",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_death_chamber_2p_bombfire_models_bombfire_uv_program"
+    },
+    {
+      "symbol": "death_chamber_2p_bombfire_models_model_01_polygon_commands!.data:0xf99a8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_death_chamber_2p_bombfire_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bombfire_models_vertex_commands_01!.data:0xf9bd4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_death_chamber_2p_bombfire_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_timed_burst_model_polygon_commands!.data:0xf9ef8",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_lbl_59_data_F9EF8"
+    },
+    {
+      "symbol": "death_chamber_2p_bombfire_models_vertex_commands_02!.data:0xfa574",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_death_chamber_2p_bombfire_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_bombfire_models_model_02_polygon_commands!.data:0xfafe8",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_death_chamber_2p_bombfire_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_bombfire_models_vertex_commands_03!.data:0xfb0d0",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_death_chamber_2p_bombfire_models_vertex_commands_03"
+    }
+  ]
+}

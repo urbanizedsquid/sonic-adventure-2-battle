@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "GreenHillDashPadDepthLimit!.rodata:0x640",
+      "format": "asset:f32",
+      "name": "ASSET_GreenHillDashPadDepthLimit"
+    },
+    {
+      "symbol": "GreenHillLaunchPlatformFloatConstant_01!.rodata:0x650",
+      "format": "asset:f32",
+      "name": "ASSET_GreenHillLaunchPlatformFloatConstant_01"
+    },
+    {
+      "symbol": "GreenHillLaunchPlatformFloatConstant_02!.rodata:0x654",
+      "format": "asset:f32",
+      "name": "ASSET_GreenHillLaunchPlatformFloatConstant_02"
+    },
+    {
+      "symbol": "GreenHillLaunchPlatformVectors!.rodata:0x644",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_GreenHillLaunchPlatformVectors"
+    },
+    {
+      "symbol": "GreenHillLaunchPlatformFloatValues_01!.rodata:0x638",
+      "format": "asset:float:2",
+      "name": "ASSET_GreenHillLaunchPlatformFloatValues_01"
+    },
+    {
+      "symbol": "GreenHillLaunchPlatformFloatValues_02!.rodata:0x658",
+      "format": "asset:float:2",
+      "name": "ASSET_GreenHillLaunchPlatformFloatValues_02"
+    }
+  ]
+}

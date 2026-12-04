@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_collision_shapes_06!.data:0x1d1a54",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_chain_enemy_collision_shapes_06"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_07!.data:0x1d1ab4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_07"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_08!.data:0x1d1e14",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_08"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_09!.data:0x1d2174",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_09"
+    },
+    {
+      "symbol": "cannons_core_sonic_vector_arrays_vectors!.data:0x1d16c0",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_vector_arrays_vectors"
+    },
+    {
+      "symbol": "cannons_core_sonic_vector_arrays_vectors_01!.data:0x1d0d78",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_vector_arrays_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_vector_arrays_vectors_02!.data:0x1d1090",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_vector_arrays_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_vector_arrays_vectors_03!.data:0x1d13a8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_vector_arrays_vectors_03"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_stage_prop_texture_and_shapes_collision_shapes_1!.data:0x28d9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eggman_tails_stage_prop_texture_and_shapes_collision_shapes_1"
+    },
+    {
+      "symbol": "eggman_tails_stage_prop_texture_and_shapes_collision_shapes_2!.data:0x28dcc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eggman_tails_stage_prop_texture_and_shapes_collision_shapes_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_breakable_geometry_object_1_model_vertex_arrays_2_components!.data:0x28ee4",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eggman_tails_arena_breakable_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_stage_prop_texture_and_shapes_geometry_materials!.data:0x28f44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_stage_prop_texture_and_shapes_geometry_materials"
+    },
+    {
+      "symbol": "eggman_tails_stage_prop_texture_and_shapes_points!.data:0x28eb4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eggman_tails_stage_prop_texture_and_shapes_points"
+    },
+    {
+      "symbol": "eggman_tails_stage_prop_texture_and_shapes_textures!.data:0x28ef4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_eggman_tails_stage_prop_texture_and_shapes_textures"
+    }
+  ]
+}

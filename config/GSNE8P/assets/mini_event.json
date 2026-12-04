@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "miniEventArchiveFormat!.rodata:0x801741ec",
+      "format": "asset:u8:11",
+      "name": "ASSET_miniEventArchiveFormat"
+    },
+    {
+      "symbol": "miniEventDarkMessagesFormat!.rodata:0x80174208",
+      "format": "asset:u8:14",
+      "name": "ASSET_miniEventDarkMessagesFormat"
+    },
+    {
+      "symbol": "miniEventDirectory!.sdata2:0x803aeac8",
+      "format": "asset:u8:6",
+      "name": "ASSET_miniEventDirectory"
+    },
+    {
+      "symbol": "miniEventHeroMessagesFormat!.rodata:0x801741f8",
+      "format": "asset:u8:14",
+      "name": "ASSET_miniEventHeroMessagesFormat"
+    },
+    {
+      "symbol": "miniEventLastMessagesFormat!.rodata:0x80174218",
+      "format": "asset:u8:14",
+      "name": "ASSET_miniEventLastMessagesFormat"
+    },
+    {
+      "symbol": "miniEventParentDirectory!.sdata2:0x803aead0",
+      "format": "asset:u8:3",
+      "name": "ASSET_miniEventParentDirectory"
+    },
+    {
+      "symbol": "miniEventScriptFormat!.rodata:0x80174228",
+      "format": "asset:u8:15",
+      "name": "ASSET_miniEventScriptFormat"
+    },
+    {
+      "symbol": "miniEventTaskName!.rodata:0x801741dc",
+      "format": "asset:u8:14",
+      "name": "ASSET_miniEventTaskName"
+    }
+  ]
+}

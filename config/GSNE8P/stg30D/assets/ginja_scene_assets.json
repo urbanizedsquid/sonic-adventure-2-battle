@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_burst_effect_velocity_y_step!.data:0x835e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_30_data_835E0"
+    },
+    {
+      "symbol": "final_rush_burst_effect_float_value_2!.data:0x835e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_30_data_835E4"
+    },
+    {
+      "symbol": "final_rush_burst_effect_float_value_3!.data:0x835e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_30_data_835E8"
+    },
+    {
+      "symbol": "final_rush_burst_effect_float_value_4!.data:0x835ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_30_data_835EC"
+    },
+    {
+      "symbol": "final_rush_burst_effect_vectors!.data:0x835a0",
+      "format": "asset:Float:12",
+      "name": "ASSET_lbl_30_data_835A0"
+    },
+    {
+      "symbol": "final_rush_burst_effect_float_value!.data:0x835d0",
+      "format": "asset:Float:4",
+      "name": "ASSET_lbl_30_data_835D0"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_01_opaque_mesh_sets_display_list!.data:0x818c0",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_final_rush_ginja_scene_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_01_opaque_mesh_sets_display_list_01!.data:0x81aa0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_final_rush_ginja_scene_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_01_opaque_mesh_sets_display_list_02!.data:0x81bc0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_final_rush_ginja_scene_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_01_opaque_mesh_sets_display_list_03!.data:0x81c80",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_final_rush_ginja_scene_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_01_opaque_mesh_sets_display_list_04!.data:0x81de0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_ginja_scene_01_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_02_opaque_mesh_sets_display_list!.data:0x82640",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_final_rush_ginja_scene_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_02_opaque_mesh_sets_display_list_01!.data:0x827a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_final_rush_ginja_scene_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_03_opaque_mesh_sets_display_list!.data:0x82d60",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_ginja_scene_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_03_opaque_mesh_sets_display_list_01!.data:0x82e40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_ginja_scene_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_04_opaque_mesh_sets_display_list!.data:0x833a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_final_rush_ginja_scene_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_04_opaque_mesh_sets_display_list_01!.data:0x834a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_ginja_scene_04_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_points_01!.data:0x80598",
+      "format": "asset:NJS_POINT3:219",
+      "name": "ASSET_final_rush_ginja_scene_points_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_unsigned_words_01!.data:0x80fdc",
+      "format": "asset:Uint32:219",
+      "name": "ASSET_final_rush_ginja_scene_unsigned_words_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_texcoords_01!.data:0x81348",
+      "format": "asset:NJS_TEX:302",
+      "name": "ASSET_final_rush_ginja_scene_texcoords_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_01!.data:0x81840",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_01"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_02!.data:0x81890",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_02"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_03!.data:0x81898",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_03"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_04!.data:0x818a0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_04"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_05!.data:0x818b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_05"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_points_02!.data:0x81f8c",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_final_rush_ginja_scene_points_02"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_unsigned_words_02!.data:0x822a4",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_final_rush_ginja_scene_unsigned_words_02"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_texcoords_02!.data:0x823ac",
+      "format": "asset:NJS_TEX:120",
+      "name": "ASSET_final_rush_ginja_scene_texcoords_02"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_06!.data:0x825cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_06"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_07!.data:0x8261c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_07"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_points_03!.data:0x828fc",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_final_rush_ginja_scene_points_03"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_unsigned_words_03!.data:0x82ae8",
+      "format": "asset:Uint32:41",
+      "name": "ASSET_final_rush_ginja_scene_unsigned_words_03"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_texcoords_03!.data:0x82b8c",
+      "format": "asset:NJS_TEX:79",
+      "name": "ASSET_final_rush_ginja_scene_texcoords_03"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_08!.data:0x82d08",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_08"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_09!.data:0x82d58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_09"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_points_04!.data:0x82f3c",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_final_rush_ginja_scene_points_04"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_unsigned_words_04!.data:0x83134",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_final_rush_ginja_scene_unsigned_words_04"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_texcoords_04!.data:0x831dc",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_final_rush_ginja_scene_texcoords_04"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_10!.data:0x8333c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_10"
+    },
+    {
+      "symbol": "final_rush_ginja_scene_ginja_materials_11!.data:0x8338c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_ginja_scene_ginja_materials_11"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "enemyFragmentChoice0Polygons!.data:0x80185850",
+      "format": "asset:Fields_R_u16_u16_u32_u32_u32_u16_u16_u16_s16_A6_u16_u16_Z2_E",
+      "name": "ASSET_enemyFragmentChoice0Polygons"
+    },
+    {
+      "symbol": "enemyFragmentChoice0Vertices!.data:0x80185878",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A4_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_enemyFragmentChoice0Vertices"
+    },
+    {
+      "symbol": "enemyFragmentChoice1Polygons!.data:0x80185934",
+      "format": "asset:Fields_R_u16_u16_u32_u32_u32_u16_u16_u16_s16_A10_u16_u16_Z2_E",
+      "name": "ASSET_enemyFragmentChoice1Polygons"
+    },
+    {
+      "symbol": "enemyFragmentChoice1Vertices!.data:0x80185964",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_enemyFragmentChoice1Vertices"
+    },
+    {
+      "symbol": "create_held_enemy_ball_collision_shapes!.data:0x80185a8c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_create_held_enemy_ball_collision_shapes"
+    },
+    {
+      "symbol": "enemy_dmyenemy_text!.rodata:0x80173fc4",
+      "format": "asset:u8:9",
+      "name": "ASSET_enemy_dmyenemy_text"
+    },
+    {
+      "symbol": "enemy_enemyballexec_text!.rodata:0x80173fb4",
+      "format": "asset:u8:14",
+      "name": "ASSET_enemy_enemyballexec_text"
+    },
+    {
+      "symbol": "enemyDefaultPhysicsResponse!.sdata2:0x803ae7b8",
+      "format": "asset:f32",
+      "name": "ASSET_enemyDefaultPhysicsResponse"
+    },
+    {
+      "symbol": "enemyContactHeightCorrectionScale!.sdata2:0x803ae7b0",
+      "format": "asset:f32",
+      "name": "ASSET_enemyContactHeightCorrectionScale"
+    },
+    {
+      "symbol": "enemy_float_zero!.sdata2:0x803ae7c0",
+      "format": "asset:f32",
+      "name": "ASSET_enemy_float_zero"
+    },
+    {
+      "symbol": "enemyFloorContactBacktrackFactor!.sdata2:0x803ae7bc",
+      "format": "asset:f32",
+      "name": "ASSET_enemyFloorContactBacktrackFactor"
+    },
+    {
+      "symbol": "enemyHitScaleVelocityDamping!.sdata2:0x803ae7b4",
+      "format": "asset:f32",
+      "name": "ASSET_enemyHitScaleVelocityDamping"
+    },
+    {
+      "symbol": "enemyFloorWallSampleDirections!.rodata:0x80173f78",
+      "format": "asset:NJS_VECTOR:5",
+      "name": "ASSET_enemyFloorWallSampleDirections"
+    },
+    {
+      "symbol": "enemyTargetPlayerOffsets!.data:0x80185a50",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_enemyTargetPlayerOffsets"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "RaceDarkCourseChoices!.data:0x93e48",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_E:4",
+      "name": "ASSET_RaceDarkCourseChoices"
+    },
+    {
+      "symbol": "RaceHeroCourseChoices!.data:0x93df8",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_E:4",
+      "name": "ASSET_RaceHeroCourseChoices"
+    },
+    {
+      "symbol": "RaceJewelCourseChoices!.data:0x93d08",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_E:12",
+      "name": "ASSET_RaceJewelCourseChoices"
+    }
+  ]
+}

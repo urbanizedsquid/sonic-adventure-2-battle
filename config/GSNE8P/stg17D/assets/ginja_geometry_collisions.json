@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_1!.data:0x7778c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_1"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_10!.data:0x77b7c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_10"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_11!.data:0x77c3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_11"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_12!.data:0x77d2c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_12"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_13!.data:0x77dbc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_13"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_14!.data:0x77dec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_14"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_15!.data:0x77e1c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_15"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_16!.data:0x77e4c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_16"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_2!.data:0x777bc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:7",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_2"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_3!.data:0x7790c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:7",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_3"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_4!.data:0x77a5c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_4"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_5!.data:0x77a8c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_5"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_6!.data:0x77abc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_6"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_7!.data:0x77aec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_7"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_8!.data:0x77b1c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_8"
+    },
+    {
+      "symbol": "mission_street_ginja_geometry_collision_shapes_9!.data:0x77b4c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_ginja_geometry_collision_shapes_9"
+    }
+  ]
+}

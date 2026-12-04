@@ -1,0 +1,166 @@
+#include "assets/stg16D/sikake_texture_catalog.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njtexture.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+#include <STAGE/stage_texture_binding.h>
+typedef struct {
+    Uint16 count;
+    Uint16 countPadding;
+    OBJ_ITEMENTRY *entries;
+} StageItemTableGC;
+typedef struct {
+    Uint32 flags;
+    void *entries;
+} StagePlayerRegion;
+typedef struct {Sint32 axis[3];} StageAxisMap;
+typedef struct {
+    Uint32 bindingWord;
+    NJS_TEXLIST *textures;
+    Uint32 runtime8;
+    void *drawModel;
+} SpringAssetBinding;
+typedef struct {
+    Uint32 flags;
+    NJS_TEXLIST *textures;
+    Uint32 runtime8;
+    void *clip;
+} ClipTextureBinding;
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 packed;
+    NJS_POINT3 **slot;
+} CONTROL_SLOT;
+typedef struct {
+    NJS_TEXLIST *list;
+    Uint32 reserved;
+} TextureListReference;
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern char wild_canyon_sikake_01_128_label_1[14];
+extern char wild_canyon_sikake_02_128_label_1[14];
+extern char wild_canyon_sikake_08_64_label_1[13];
+extern char wild_canyon_sikake_15_64_label[13];
+extern NJS_TEXNAME wild_canyon_sikake_texture_catalog_texture_list_names[4];
+extern NJS_TEXLIST wild_canyon_sikake_texture_catalog_texture_list;
+extern NJS_POINT3 wild_canyon_sikake_texture_catalog_points[43];
+extern NJS_VECTOR wild_canyon_sikake_texture_catalog_vectors[43];
+extern NJS_TEX triple_spring_head_texcoords[114];
+extern GJS_ARRAY wild_canyon_speed_booster_ginja_models_vertex_arrays_1[4];
+extern GJS_MATERIAL wild_canyon_speed_booster_ginja_models_ginja_materials_1[10];
+extern GJS_MATERIAL wild_canyon_speed_booster_ginja_models_ginja_materials_2[1];
+extern GJS_MATERIAL wild_canyon_speed_booster_ginja_models_ginja_materials_3[1];
+extern Uint8 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list[192];
+extern Uint8 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_01[96];
+extern Uint8 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_02[64];
+extern Uint8 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_03[128];
+extern GJS_MESHSET wild_canyon_speed_booster_ginja_models_ginja_mesh_sets_1[4];
+extern GJS_MODEL wild_canyon_speed_booster_ginja_models_ginja_models_1;
+extern NJS_POINT3 wild_canyon_speed_booster_ginja_models_points[38];
+extern NJS_VECTOR wild_canyon_speed_booster_ginja_models_vectors[38];
+extern NJS_TEX wild_canyon_speed_booster_ginja_models_texcoords_2[80];
+extern GJS_ARRAY wild_canyon_speed_booster_ginja_models_vertex_arrays_2[4];
+extern GJS_MATERIAL wild_canyon_speed_booster_ginja_models_ginja_materials_4[10];
+extern GJS_MATERIAL wild_canyon_speed_booster_ginja_models_ginja_materials_5[1];
+extern GJS_MATERIAL wild_canyon_speed_booster_ginja_models_ginja_materials_6[1];
+extern Uint8 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list[288];
+extern Uint8 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list_01[96];
+extern Uint8 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list_02[32];
+extern GJS_MESHSET wild_canyon_speed_booster_ginja_models_ginja_mesh_sets_2[3];
+extern GJS_MODEL wild_canyon_speed_booster_ginja_models_ginja_models_2;
+
+char wild_canyon_sikake_01_128_label_1[14] __attribute__((aligned(16))) = "sikake_01_128";
+char wild_canyon_sikake_02_128_label_1[14] __attribute__((aligned(4))) = "sikake_02_128";
+char wild_canyon_sikake_08_64_label_1[13] __attribute__((aligned(4))) = "sikake_08_64";
+char wild_canyon_sikake_15_64_label[13] __attribute__((aligned(4))) = "sikake_15_64";
+
+NJS_TEXNAME wild_canyon_sikake_texture_catalog_texture_list_names[4] = {
+#include "assets/stg16D/wild_canyon_sikake_texture_catalog_texture_list_names.inc"
+    { wild_canyon_sikake_texture_catalog_texture_list_names_fields_0(wild_canyon_sikake_01_128_label_1) },
+    { wild_canyon_sikake_texture_catalog_texture_list_names_fields_1(wild_canyon_sikake_02_128_label_1) },
+    { wild_canyon_sikake_texture_catalog_texture_list_names_fields_2(wild_canyon_sikake_08_64_label_1) },
+    { wild_canyon_sikake_texture_catalog_texture_list_names_fields_3(wild_canyon_sikake_15_64_label) },
+};
+
+NJS_TEXLIST wild_canyon_sikake_texture_catalog_texture_list = {
+#include "assets/stg16D/wild_canyon_sikake_texture_catalog_texture_list.inc"
+    wild_canyon_sikake_texture_catalog_texture_list_fields_0(wild_canyon_sikake_texture_catalog_texture_list_names)
+};
+
+NJS_POINT3 wild_canyon_sikake_texture_catalog_points[43] = {
+ASSET_wild_canyon_sikake_texture_catalog_points
+};
+
+NJS_VECTOR wild_canyon_sikake_texture_catalog_vectors[43] = {
+ASSET_wild_canyon_sikake_texture_catalog_vectors
+};
+
+/* Keep Wild Canyon's model, collision, and texture symbols. */
+#define shared_sikake_01_02_models_points_copy wild_canyon_sikake_texture_catalog_points
+#define shared_sikake_01_02_models_vectors_copy wild_canyon_sikake_texture_catalog_vectors
+#define SpringTextures wild_canyon_sikake_texture_catalog_texture_list
+
+#define cannons_core_rouge_speed_booster_ginja_models_vertex_arrays_01 wild_canyon_speed_booster_ginja_models_vertex_arrays_1
+#define cannons_core_rouge_speed_booster_ginja_models_materials_01 wild_canyon_speed_booster_ginja_models_ginja_materials_1
+#define cannons_core_rouge_speed_booster_ginja_models_materials_02 wild_canyon_speed_booster_ginja_models_ginja_materials_2
+#define cannons_core_rouge_speed_booster_ginja_models_materials_03 wild_canyon_speed_booster_ginja_models_ginja_materials_3
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_01 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_01
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_02 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_02
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_03 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01_display_list_03
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_01 wild_canyon_speed_booster_ginja_models_ginja_mesh_sets_1
+#define SpringHead wild_canyon_speed_booster_ginja_models_ginja_models_1
+#define cannons_core_rouge_speed_booster_ginja_models_positions wild_canyon_speed_booster_ginja_models_points
+#define cannons_core_rouge_speed_booster_ginja_models_vectors wild_canyon_speed_booster_ginja_models_vectors
+#define cannons_core_rouge_speed_booster_ginja_models_uvs_02 wild_canyon_speed_booster_ginja_models_texcoords_2
+#define cannons_core_rouge_speed_booster_ginja_models_vertex_arrays_02 wild_canyon_speed_booster_ginja_models_vertex_arrays_2
+#define cannons_core_rouge_speed_booster_ginja_models_materials_04 wild_canyon_speed_booster_ginja_models_ginja_materials_4
+#define cannons_core_rouge_speed_booster_ginja_models_materials_05 wild_canyon_speed_booster_ginja_models_ginja_materials_5
+#define cannons_core_rouge_speed_booster_ginja_models_materials_06 wild_canyon_speed_booster_ginja_models_ginja_materials_6
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list_01 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list_01
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list_02 wild_canyon_cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02_display_list_02
+#define cannons_core_rouge_speed_booster_ginja_models_mesh_sets_02 wild_canyon_speed_booster_ginja_models_ginja_mesh_sets_2
+#define SpringBase wild_canyon_speed_booster_ginja_models_ginja_models_2
+#define cannons_core_rouge_speed_booster_ginja_models_texture_list_table wild_canyon_speed_booster_ginja_models_texture_list_table
+#define SpringCollision wild_canyon_speed_booster_ginja_models_resource_payload
+#define SpringStiffness wild_canyon_update_triple_spring_float_quarter
+#define SpringImpulse wild_canyon_update_triple_spring_float_one
+#define SpringDamping wild_canyon_spring_damping
+
+#include "src/STAGE/shared/assets/enemy/ghost/speed_booster_ginja_models.inc"
+
+#define radical_highway_sikake_02_128_label_2 wild_canyon_sikake_02_128_label_2
+#define radical_highway_dash_pad_base_texture_names wild_canyon_sikake_02_texture_names_resource_payload_1
+#define radical_highway_dash_pad_base_texture wild_canyon_sikake_02_texture_names_texture_lists_1
+#define radical_highway_dash_pad_base_polygon_list wild_canyon_sikake_02_texture_names_resource_payload_2
+#define radical_highway_dash_pad_base_vertex_commands wild_canyon_sikake_02_texture_names_resource_payload_3
+#define radical_highway_dash_pad_base_model wild_canyon_dash_pad_base_model
+#define radical_highway_sikake_06_64_label_2 wild_canyon_sikake_06_64_label_1
+#define radical_highway_dash_pad_animated_texture_names wild_canyon_sikake_02_texture_names_resource_payload_4
+#define radical_highway_dash_pad_animated_texture wild_canyon_sikake_02_texture_names_texture_lists_2
+#define radical_highway_dash_pad_animated_polygon_list wild_canyon_sikake_02_texture_names_resource_payload_5
+#define radical_highway_dash_pad_animated_vertex_commands wild_canyon_sikake_02_texture_names_resource_payload_6
+#define radical_highway_dash_pad_animated_model wild_canyon_dash_pad_animated_model
+#define radical_highway_sikake_dash_pad_models_resource_payload wild_canyon_sikake_02_texture_names_resource_payload_7
+#define radical_highway_dash_pad_material_animation wild_canyon_dash_pad_material_animation
+#define radical_highway_dash_pad_cached_model wild_canyon_dash_pad_cached_model
+#define radical_highway_dash_pad_collision wild_canyon_dash_pad_collision
+#include "src/STAGE/shared/assets/platform/launchers/sikake_dash_pad_models.inc"

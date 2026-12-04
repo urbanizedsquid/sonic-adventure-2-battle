@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "highway_radical_highway_kumi_models_motion_keys!.data:0x1128d4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_lbl_14_data_1128D4"
+    },
+    {
+      "symbol": "highway_radical_highway_kumi_models_motion_keys_2!.data:0x112904",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_lbl_14_data_112904"
+    },
+    {
+      "symbol": "KumiEnemyChild1VertexCommands!.data:0x112768",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_family_f003_models_vertex_commands_copy_5"
+    },
+    {
+      "symbol": "KumiEnemyChild5VertexCommands!.data:0x111144",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_family_f003_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "KumiEnemyChild4VertexCommands!.data:0x1116e8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_family_f003_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "KumiEnemyChild3VertexCommands!.data:0x111aec",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_family_f003_models_vertex_commands_copy_3"
+    },
+    {
+      "symbol": "KumiEnemyChild2VertexCommands!.data:0x1121b8",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_shared_family_f003_models_vertex_commands_copy_4"
+    }
+  ]
+}

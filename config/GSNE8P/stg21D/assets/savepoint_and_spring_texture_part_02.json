@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_stage_resource_signed_halfwords_bank_35!.data:0xb2204",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_sand_ocean_stage_resource_signed_halfwords_bank_35"
+    },
+    {
+      "symbol": "sand_ocean_stage_vertex_commands_35!.data:0xb263c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_sand_ocean_stage_vertex_commands_35"
+    }
+  ]
+}

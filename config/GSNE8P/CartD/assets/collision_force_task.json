@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CartCollisionForceTaskFloatValues!.rodata:0x418",
+      "format": "asset:float:2",
+      "name": "ASSET_CartCollisionForceTaskFloatValues"
+    }
+  ]
+}

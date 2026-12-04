@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_e1000_limb_probe_x_constants!.rodata:0x1628",
+      "format": "asset:float:2",
+      "name": "ASSET_basic_test_e1000_limb_probe_x_constants"
+    },
+    {
+      "symbol": "basic_test_e1000_enemy_float_zero!.rodata:0x15f8",
+      "format": "asset:float:1",
+      "name": "ASSET_basic_test_e1000_enemy_float_zero"
+    }
+  ]
+}

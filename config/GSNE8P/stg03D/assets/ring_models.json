@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_ring_models_signed_halfwords_1!.data:0x11f8cc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_green_forest_ring_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "green_forest_ring_models_vertex_commands_1!.data:0x11f98c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_green_forest_ring_models_vertex_commands_1"
+    },
+    {
+      "symbol": "green_forest_ring_models_signed_halfwords_2!.data:0x11fa88",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_green_forest_ring_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "green_forest_ring_models_vertex_commands_2!.data:0x11ff58",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_green_forest_ring_models_vertex_commands_2"
+    },
+    {
+      "symbol": "green_forest_ring_models_signed_halfwords_3!.data:0x12042c",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_green_forest_ring_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "green_forest_ring_models_vertex_commands_3!.data:0x1205ec",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_green_forest_ring_models_vertex_commands_3"
+    }
+  ]
+}

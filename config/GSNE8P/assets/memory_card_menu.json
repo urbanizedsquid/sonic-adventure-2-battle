@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "cardAltIconBannerFilename!.rodata:0x801760c8",
+      "format": "asset:u8:14",
+      "name": "ASSET_cardAltIconBannerFilename"
+    },
+    {
+      "symbol": "cardChaoSaveFilename!.rodata:0x80176048",
+      "format": "asset:u8:13",
+      "name": "ASSET_cardChaoSaveFilename"
+    },
+    {
+      "symbol": "cardChaoSearchFilename!.rodata:0x80176058",
+      "format": "asset:u8:13",
+      "name": "ASSET_cardChaoSearchFilename"
+    },
+    {
+      "symbol": "cardCloseTaskName!.rodata:0x80176068",
+      "format": "asset:u8:23",
+      "name": "ASSET_cardCloseTaskName"
+    },
+    {
+      "symbol": "cardEmblemsCommentFormat!.rodata:0x80176090",
+      "format": "asset:u8:15",
+      "name": "ASSET_cardEmblemsCommentFormat"
+    },
+    {
+      "symbol": "cardFailureMessageEnglish!.rodata:0x80176030",
+      "format": "asset:u8:10",
+      "name": "ASSET_cardFailureMessageEnglish"
+    },
+    {
+      "symbol": "cardGameSaveFilename!.rodata:0x8017603c",
+      "format": "asset:u8:11",
+      "name": "ASSET_cardGameSaveFilename"
+    },
+    {
+      "symbol": "cardIconBannerFilename!.rodata:0x801760b8",
+      "format": "asset:u8:13",
+      "name": "ASSET_cardIconBannerFilename"
+    },
+    {
+      "symbol": "cardIndicatorTaskName!.rodata:0x801760d8",
+      "format": "asset:u8:18",
+      "name": "ASSET_cardIndicatorTaskName"
+    },
+    {
+      "symbol": "cardLoadingMessageEnglish!.rodata:0x80176014",
+      "format": "asset:u8:12",
+      "name": "ASSET_cardLoadingMessageEnglish"
+    },
+    {
+      "symbol": "cardOneEmblemCommentFormat!.rodata:0x80176080",
+      "format": "asset:u8:15",
+      "name": "ASSET_cardOneEmblemCommentFormat"
+    },
+    {
+      "symbol": "cardSavingMessageEnglish!.rodata:0x80175ff8",
+      "format": "asset:u8:11",
+      "name": "ASSET_cardSavingMessageEnglish"
+    },
+    {
+      "symbol": "cardWriteTaskName!.rodata:0x801760a0",
+      "format": "asset:u8:21",
+      "name": "ASSET_cardWriteTaskName"
+    },
+    {
+      "symbol": "saveCapacityCardChannel!.sdata:0x803ad578",
+      "format": "asset:s32",
+      "name": "ASSET_saveCapacityCardChannel"
+    }
+  ]
+}

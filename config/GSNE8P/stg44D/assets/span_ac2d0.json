@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_vertices!.data:0xb91ac",
+      "format": "asset:Fields_R_u32_u32_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_mad_space_vertices"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_05!.data:0xb90f0",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_animated_enemy_signed_halfword_05"
+    }
+  ]
+}

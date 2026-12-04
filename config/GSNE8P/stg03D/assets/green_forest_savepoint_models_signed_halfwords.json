@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_savepoint_models_signed_halfwords!.data:0x118bfc",
+      "format": "asset:s16:308",
+      "name": "ASSET_green_forest_savepoint_models_signed_halfwords"
+    }
+  ]
+}

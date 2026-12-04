@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_chain_enemy_object_vectors_01!.data:0xb3c34",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_chain_enemy_object_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_object_vectors_02!.data:0xb3c94",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_chain_enemy_object_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_object_vectors_03!.data:0xb3cf4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_chain_enemy_object_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_object_vectors_04!.data:0xb3d54",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_chain_enemy_object_vectors_04"
+    }
+  ]
+}

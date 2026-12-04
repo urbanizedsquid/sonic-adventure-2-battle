@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_attachment_bullet_assets_collision_shapes!.data:0xe3e24",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_attachment_bullet_assets_collision_shapes"
+    },
+    {
+      "symbol": "egg_quarters_attachment_projectile_assets_signed_halfwords_1!.data:0xe3b2c",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_egg_quarters_attachment_projectile_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "egg_quarters_attachment_projectile_assets_vertex_commands_1!.data:0xe3bd4",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_egg_quarters_attachment_projectile_assets_vertex_commands_1"
+    },
+    {
+      "symbol": "egg_quarters_attachment_projectile_assets_signed_halfwords_2!.data:0xe3d00",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_egg_quarters_attachment_projectile_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "egg_quarters_attachment_projectile_assets_vertex_commands_2!.data:0xe3d50",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_egg_quarters_attachment_projectile_assets_vertex_commands_2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_plant_alpha_models_signed_halfwords_1!.data:0x61f6c",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_shared_plant_alpha_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_plant_alpha_models_cnk_diffuse_stream36_records!.data:0x6206c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_shared_plant_alpha_models_cnk_diffuse_stream36_records"
+    },
+    {
+      "symbol": "shared_plant_alpha_models_signed_halfwords_2!.data:0x6231c",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_shared_plant_alpha_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_plant_alpha_models_cnk_diffuse_stream42_records!.data:0x62440",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_shared_plant_alpha_models_cnk_diffuse_stream42_records"
+    }
+  ]
+}

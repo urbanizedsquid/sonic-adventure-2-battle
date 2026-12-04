@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hintBoxModelVertices!.data:0x78a80",
+      "format": "asset:Fields_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_hintBoxModelVertices"
+    },
+    {
+      "symbol": "shared_hint_box_overlay_assets_hint_box_overlay_polygons_records!.data:0x78a4c",
+      "format": "asset:Fields_R_R_u16_u16_R_u16_u16_E_R_u16_u16_E_E_R_u16_u16_E_R_u16_u16_u16_R_s16_A4_R_u16_s16_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_shared_hint_box_overlay_assets_hint_box_overlay_polygons_records"
+    }
+  ]
+}

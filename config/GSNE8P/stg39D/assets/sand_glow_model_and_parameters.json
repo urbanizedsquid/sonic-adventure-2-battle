@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "GlowSpriteFirstColor!.data:0x2f204",
+      "format": "asset:u32",
+      "name": "ASSET_GlowSpriteFirstColor"
+    },
+    {
+      "symbol": "GlowSpriteScale!.data:0x2f200",
+      "format": "asset:f32",
+      "name": "ASSET_GlowSpriteScale"
+    },
+    {
+      "symbol": "GlowSpriteSecondColor!.data:0x2f208",
+      "format": "asset:u32",
+      "name": "ASSET_GlowSpriteSecondColor"
+    },
+    {
+      "symbol": "mission_2p_sand_glow_model_and_parameters_signed_word!.data:0x2f224",
+      "format": "asset:s32",
+      "name": "ASSET_mission_2p_sand_glow_model_and_parameters_signed_word"
+    },
+    {
+      "symbol": "GlowSpritePosition!.data:0x2f218",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_GlowSpritePosition"
+    },
+    {
+      "symbol": "mission_2p_sand_glow_model_and_parameters_opaque_mesh_sets_display_list!.data:0x2f140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_2p_sand_glow_model_and_parameters_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_sand_glow_model_and_parameters_positions!.data:0x2f20c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_mission_2p_sand_glow_model_and_parameters_positions"
+    }
+  ]
+}

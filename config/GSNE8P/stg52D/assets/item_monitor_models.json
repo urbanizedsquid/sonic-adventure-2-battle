@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "downtown_race_item_monitor_model2_polygons!.data:0x18eccc",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_52_data_18ECCC"
+    },
+    {
+      "symbol": "short_city_2p_item_monitor_models_vertex_commands_01!.data:0x18ed64",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_short_city_2p_item_monitor_models_vertex_commands_01"
+    },
+    {
+      "symbol": "downtown_race_item_monitor_model1_polygons!.data:0x18f058",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_52_data_18F058"
+    },
+    {
+      "symbol": "short_city_2p_item_monitor_models_vertex_commands_02!.data:0x18f1bc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_short_city_2p_item_monitor_models_vertex_commands_02"
+    },
+    {
+      "symbol": "downtown_race_item_monitor_model0_polygons!.data:0x18f330",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_52_data_18F330"
+    },
+    {
+      "symbol": "short_city_2p_item_monitor_models_vertex_commands_03!.data:0x18f4e4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_short_city_2p_item_monitor_models_vertex_commands_03"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_materials_1!.data:0xabd38",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_materials_1"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_materials_2!.data:0xac378",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_materials_2"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_materials_3!.data:0xac9b8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_materials_3"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_collision_shapes!.data:0xb02d8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_death_chamber_treasure_chest_models_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_17_polygon_list!.data:0xaecf8",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_17_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_materials!.data:0xafd84",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_treasure_chest_models_materials"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_object_model_meshes_1_indices!.data:0xafd98",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_death_chamber_treasure_chest_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_17!.data:0xaed54",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_17"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_10_polygon_list!.data:0xadd58",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_10_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_11_polygon_list!.data:0xaded0",
+      "format": "asset:Sint16:222",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_11_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_12_polygon_list!.data:0xae2d0",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_12_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_13_polygon_list!.data:0xae4d0",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_13_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_14_polygon_list!.data:0xae7dc",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_14_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_15_polygon_list!.data:0xae9ac",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_15_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_16_polygon_list!.data:0xaeb7c",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_16_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_18_polygon_list!.data:0xaee08",
+      "format": "asset:Sint16:222",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_18_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_19_polygon_list!.data:0xaf208",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_19_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_1_polygon_list!.data:0xacb88",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_20_polygon_list!.data:0xaf380",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_20_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_21_polygon_list!.data:0xaf580",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_21_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_22_polygon_list!.data:0xaf88c",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_22_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_23_polygon_list!.data:0xafa5c",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_23_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_24_polygon_list!.data:0xafc1c",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_24_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_2_polygon_list!.data:0xacca8",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_3_polygon_list!.data:0xace20",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_4_polygon_list!.data:0xad020",
+      "format": "asset:Sint16:222",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_5_polygon_list!.data:0xad420",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_6_polygon_list!.data:0xad72c",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_7_polygon_list!.data:0xad8fc",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_7_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_8_polygon_list!.data:0xadabc",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_8_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_chunk_model_9_polygon_list!.data:0xadc38",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_death_chamber_treasure_chest_models_chunk_model_9_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_meshes_1_1_display_list!.data:0xabda0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_meshes_2_1_display_list!.data:0xac3e0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_meshes_3_1_display_list!.data:0xaca20",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays_2_components!.data:0xabb08",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays_2_components!.data:0xac148",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays_2_components!.data:0xac788",
+      "format": "asset:Uint32:48",
+      "name": "ASSET_death_chamber_treasure_chest_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_points_1!.data:0xab8c8",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_death_chamber_treasure_chest_models_points_1"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_points_2!.data:0xabf08",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_death_chamber_treasure_chest_models_points_2"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_points_3!.data:0xac548",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_death_chamber_treasure_chest_models_points_3"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_points_4!.data:0xafdf0",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_death_chamber_treasure_chest_models_points_4"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_textures_1!.data:0xabbc8",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_death_chamber_treasure_chest_models_textures_1"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_textures_2!.data:0xac208",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_death_chamber_treasure_chest_models_textures_2"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_textures_3!.data:0xac848",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_death_chamber_treasure_chest_models_textures_3"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vectors!.data:0xafe98",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_death_chamber_treasure_chest_models_vectors"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_1!.data:0xacbe4",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_1"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_10!.data:0xaddcc",
+      "format": "asset:CnkDiffuseStream14",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_10"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_11!.data:0xae08c",
+      "format": "asset:CnkDiffuseStream34",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_11"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_12!.data:0xae36c",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_12"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_13!.data:0xae5b8",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_13"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_14!.data:0xae878",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_14"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_15!.data:0xaea38",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_15"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_16!.data:0xaec00",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_16"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_18!.data:0xaefc4",
+      "format": "asset:CnkDiffuseStream34",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_18"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_19!.data:0xaf27c",
+      "format": "asset:CnkDiffuseStream14",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_19"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_2!.data:0xacd1c",
+      "format": "asset:CnkDiffuseStream14",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_2"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_20!.data:0xaf41c",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_20"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_21!.data:0xaf668",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_21"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_22!.data:0xaf928",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_22"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_23!.data:0xafae8",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_23"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_24!.data:0xafca0",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_24"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_3!.data:0xacebc",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_3"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_4!.data:0xad1dc",
+      "format": "asset:CnkDiffuseStream34",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_4"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_5!.data:0xad508",
+      "format": "asset:CnkDiffuseStream32",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_5"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_6!.data:0xad7c8",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_6"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_7!.data:0xad988",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_7"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_8!.data:0xadb40",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_8"
+    },
+    {
+      "symbol": "death_chamber_treasure_chest_models_vertex_list_9!.data:0xadc94",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_death_chamber_treasure_chest_models_vertex_list_9"
+    }
+  ]
+}

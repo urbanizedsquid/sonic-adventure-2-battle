@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "DryLagoon2pStageMainSeTblValues!.rodata:0x2a8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:11",
+      "name": "ASSET_DryLagoon2pStageMainSeTblValues"
+    }
+  ]
+}

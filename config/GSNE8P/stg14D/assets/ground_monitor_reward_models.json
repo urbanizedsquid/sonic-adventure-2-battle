@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_monitor_reward_models_ginja_materials_1!.data:0xd4a50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ground_monitor_reward_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_ginja_materials_2!.data:0xd5104",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ground_monitor_reward_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_mesh_set_1_01_display_list!.data:0xd4ac0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lbl_14_data_D4AC0"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_mesh_set_1_02_display_list!.data:0xd4b60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lbl_14_data_D4B60"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_points_2!.data:0xd4be4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_shared_ground_monitor_reward_models_points_2"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_mesh_set_2_01_display_list!.data:0xd5160",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_lbl_14_data_D5160"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_texcoords_2!.data:0xd4f5c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_shared_ground_monitor_reward_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_vectors_2!.data:0xd4da0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_shared_ground_monitor_reward_models_vectors_2"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_vertex_commands!.data:0xd4568",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ground_monitor_reward_models_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_sikake_17_models_byte_stream_01!.data:0x91f40",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_meteor_herd_sikake_17_models_byte_stream_01"
+    },
+    {
+      "symbol": "meteor_herd_sikake_17_models_byte_stream_02!.data:0x921e0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_meteor_herd_sikake_17_models_byte_stream_02"
+    },
+    {
+      "symbol": "meteor_herd_sikake_17_models_model_02_polygon_commands!.data:0x92458",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_meteor_herd_sikake_17_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_sikake_17_models_vertex_commands_01!.data:0x92538",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_meteor_herd_sikake_17_models_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_sikake_17_models_model_03_polygon_commands!.data:0x926d8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_meteor_herd_sikake_17_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_sikake_17_models_vertex_commands_02!.data:0x927f8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_meteor_herd_sikake_17_models_vertex_commands_02"
+    },
+    {
+      "symbol": "meteor_herd_sikake_17_models_model_04_polygon_commands!.data:0x92a28",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_meteor_herd_sikake_17_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_sikake_17_models_vertex_commands_03!.data:0x92c5c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_meteor_herd_sikake_17_models_vertex_commands_03"
+    }
+  ]
+}

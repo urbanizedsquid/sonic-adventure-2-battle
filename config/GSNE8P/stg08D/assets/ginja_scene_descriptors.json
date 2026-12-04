@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_ginja_scene_descriptors_collision_shapes_1!.data:0x4ad78",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_security_hall_ginja_scene_descriptors_collision_shapes_1"
+    },
+    {
+      "symbol": "security_hall_ginja_scene_descriptors_collision_shapes_2!.data:0x4adb0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_security_hall_ginja_scene_descriptors_collision_shapes_2"
+    },
+    {
+      "symbol": "security_hall_ginja_scene_descriptors_unsigned_words_1!.data:0x4ad58",
+      "format": "asset:u32",
+      "name": "ASSET_security_hall_ginja_scene_descriptors_unsigned_words_1"
+    },
+    {
+      "symbol": "security_hall_ginja_scene_descriptors_unsigned_words_2!.data:0x4ad5c",
+      "format": "asset:u32",
+      "name": "ASSET_security_hall_ginja_scene_descriptors_unsigned_words_2"
+    },
+    {
+      "symbol": "security_hall_ginja_scene_descriptors_word_data!.data:0x4adac",
+      "format": "asset:u32",
+      "name": "ASSET_security_hall_ginja_scene_descriptors_word_data"
+    },
+    {
+      "symbol": "security_hall_device_broken_side_smoke_probability!.data:0x4ad60",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_4AD60"
+    },
+    {
+      "symbol": "security_hall_object_tank_exec_float_one_2!.data:0x4ad68",
+      "format": "asset:f32",
+      "name": "ASSET_security_hall_object_tank_exec_float_one_2"
+    },
+    {
+      "symbol": "security_hall_object_tank_exec_float_three!.data:0x4ad64",
+      "format": "asset:f32",
+      "name": "ASSET_security_hall_object_tank_exec_float_three"
+    },
+    {
+      "symbol": "security_hall_ginja_scene_descriptors_points!.data:0x4ad6c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_security_hall_ginja_scene_descriptors_points"
+    }
+  ]
+}

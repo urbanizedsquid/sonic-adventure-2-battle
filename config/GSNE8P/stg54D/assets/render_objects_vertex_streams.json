@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_render_objects_short_values!.data:0x13b2d8",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_meteor_herd_render_objects_short_values"
+    },
+    {
+      "symbol": "meteor_herd_render_objects_vertices!.data:0x13b5a8",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_meteor_herd_render_objects_vertices"
+    }
+  ]
+}

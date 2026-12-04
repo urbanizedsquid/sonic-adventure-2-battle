@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "menuVoiceSelectionTable!.data:0x801cdca8",
+      "format": "asset:s32:308",
+      "name": "ASSET_menuVoiceSelectionTable"
+    }
+  ]
+}

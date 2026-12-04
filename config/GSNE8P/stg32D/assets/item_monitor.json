@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdItemMonitorCollisionOffset!.data:0x7286c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_MeteorHerdItemMonitorCollisionOffset"
+    }
+  ]
+}

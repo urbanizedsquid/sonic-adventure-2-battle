@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_golem_scene_textures_model_polygons!.data:0x11de10",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_death_chamber_2p_golem_scene_textures_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_golem_scene_textures_vertices!.data:0x11df2c",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_death_chamber_2p_golem_scene_textures_vertices"
+    }
+  ]
+}

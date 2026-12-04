@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_expanding_projectile_resources_texture_animation!.data:0x9ded4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_security_hall_expanding_projectile_resources_texture_animation"
+    },
+    {
+      "symbol": "EnemyLaserCollisionShape!.data:0x9de48",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_expanding_projectile_resources_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "security_hall_expanding_projectile_resources_vertex_list!.data:0x9dc88",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_security_hall_expanding_projectile_resources_vertex_list"
+    },
+    {
+      "symbol": "expandingProjectileStartPolygonCommands!.data:0x9dbc0",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_effect_collision_and_projectile_collision_polygon_stream"
+    }
+  ]
+}

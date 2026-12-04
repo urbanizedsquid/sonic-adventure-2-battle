@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_materials_4!.data:0xa6320",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_materials_4"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_materials_5!.data:0xa6968",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_materials_5"
+    },
+    {
+      "symbol": "GlowSpriteFirstColor!.data:0xa6a84",
+      "format": "asset:u32",
+      "name": "ASSET_GlowSpriteFirstColor"
+    },
+    {
+      "symbol": "GlowSpriteScale!.data:0xa6a80",
+      "format": "asset:f32",
+      "name": "ASSET_GlowSpriteScale"
+    },
+    {
+      "symbol": "GlowSpriteSecondColor!.data:0xa6a88",
+      "format": "asset:u32",
+      "name": "ASSET_GlowSpriteSecondColor"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_route_points!.data:0xa66fc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_route_points"
+    },
+    {
+      "symbol": "GlowSpritePosition!.data:0xa6a98",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_GlowSpritePosition"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_materials_1!.data:0xa62c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_materials_2!.data:0xa6310",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_materials_2"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_materials_3!.data:0xa6318",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_materials_3"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_meshes_2_1_display_list!.data:0xa69c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_points_3!.data:0xa6a8c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_points_3"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_signed_words!.data:0xa6aa4",
+      "format": "asset:s32:1",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_signed_words"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_meshes_1_1_display_list!.data:0xa6340",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_meshes_1_2_display_list!.data:0xa6500",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_meshes_1_3_display_list!.data:0xa6580",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_meshes_1_4_display_list!.data:0xa6600",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_model_2_vertex_arrays_2_components!.data:0xa688c",
+      "format": "asset:Uint32:17",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_geometry_object_model_vertex_arrays_2_components!.data:0xa5d60",
+      "format": "asset:Uint32:164",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_points_1!.data:0xa55b0",
+      "format": "asset:NJS_POINT3:164",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_points_1"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_points_2!.data:0xa67c0",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_points_2"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_textures_1!.data:0xa5ff0",
+      "format": "asset:NJS_TEX:164",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_textures_1"
+    },
+    {
+      "symbol": "radical_highway_highway_glow_prop_assets_textures_2!.data:0xa68d0",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_radical_highway_highway_glow_prop_assets_textures_2"
+    }
+  ]
+}

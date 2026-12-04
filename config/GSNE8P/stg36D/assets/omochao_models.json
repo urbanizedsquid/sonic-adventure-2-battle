@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "OmochaoActorGinjaObject02ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xa3180",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_omochao_models_display_list_copy_13"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject04ModelOpaqueMeshsetsMeshset0DisplayList!.data:0xa3a20",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_omochao_models_display_list_copy_15"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelOpaqueMeshsetsMeshset1DisplayList!.data:0xa4840",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_omochao_models_display_list_copy_19"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelVertexArraysAttribute0Positions!.data:0xa40cc",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_shared_omochao_models_points_copy_16"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject08ModelVertexArraysAttribute0Positions!.data:0xa4e8c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_shared_omochao_models_points_copy_18"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelVertexArraysAttribute2Texcoords!.data:0xa448c",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_16"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelVertexArraysAttribute1Normals!.data:0xa42ac",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_shared_omochao_models_vectors_copy_16"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject08ModelVertexArraysAttribute1Normals!.data:0xa4f94",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_shared_omochao_models_vectors_copy_18"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject01ModelVertexCommands!.data:0xa0b38",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_10"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject02ModelVertexCommands!.data:0xa0e94",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_11"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject03ModelVertexCommands!.data:0xa11ec",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_12"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject04ModelVertexCommands!.data:0xa1548",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_13"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject06ModelVertexCommands!.data:0xa1994",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_15"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject07ModelVertexCommands!.data:0xa1f40",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_16"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject08ModelVertexCommands!.data:0xa2470",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_17"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject09ModelVertexCommands!.data:0xa27e8",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_18"
+    }
+  ]
+}

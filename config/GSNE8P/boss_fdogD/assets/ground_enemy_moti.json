@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_ground_enemy_motion_and_models_motion_node_1_position_keys!.data:0x66c6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_flying_dog_ground_enemy_motion_and_models_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_and_models_motion_node_3_position_keys!.data:0x66c8c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_flying_dog_ground_enemy_motion_and_models_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_and_models_vertex_list!.data:0x66970",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_flying_dog_ground_enemy_motion_and_models_vertex_list"
+    }
+  ]
+}

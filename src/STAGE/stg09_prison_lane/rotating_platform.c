@@ -1,0 +1,265 @@
+
+
+
+#include "common/rotating_platform.h"
+// Draw a ring shadow just above the supplied position.
+void RotatingPlatformDrawShadow(task *unused, NJS_VECTOR *position, float scale)
+{
+    njPushMatrixEx();
+    njTranslate(0, position->x, 0.1f + position->y, position->z);
+    njScale(0, scale, 1.0f, scale);
+    DrawRingShadow();
+    njPopMatrix(1);
+}
+// Register the platform's collision shapes and initialise its height and rotation.
+void RotatingPlatformInitialize(task *task) {
+    taskwk *work = task->twp;
+    if (CheckRangeOut(task)) return;
+    task->mwp = syCalloc(1, sizeof(RotatingPlatformMotion));
+    if (task->mwp) {
+        if (rotating_platform_signed_word_state) task->disp = RotatingPlatformDisplayClipped;
+        else {
+            task->disp = RotatingPlatformDisplayChunk;
+            if (!(work->ang.z & 1)) task->disp_sort = RotatingPlatformDisplayShadows;
+        }
+        task->exec = RotatingPlatformExecute;
+        task->dest = RotatingPlatformDestroy;
+        work->mode = 0;
+        work->ang.x = 0;
+        work->ang.z &= 3;
+        CCL_Init(task, rotating_platform_collision_shapes, 4, 4);
+        work->cwp->info[1].center.x = 20.0f * (1.0f + work->scl.x);
+        work->cwp->info[2].center.x = -(20.0f * (1.0f + work->scl.x));
+        work->cwp->info[3].b = 20.0f * (1.0f + work->scl.x);
+        CCL_CalcRangeFromWork(work->cwp);
+        ((RotatingPlatformMotion *)task->mwp)->baseHeight = work->pos.y;
+        work->wtimer = 1;
+        work->ang.y = 0;
+        ((RotatingPlatformMotion *)task->mwp)->endSpinAngle = 0;
+        work->btimer = 0;
+        task->work.f = -1000000.0f;
+    }
+}
+// Free the platform's motion work and clear its pointer.
+void RotatingPlatformDestroy(task *task)
+{
+    syFree( task -> mwp );
+     task -> mwp  =  0 ;
+}
+/** Spins the platform, moves its collision and emits effects at its ends. The placement can enable vertical travel that reverses at the set limits. */
+void RotatingPlatformExecute(task *task)
+{
+    taskwk *work = task->twp;
+    float circumference;
+    float rate;
+    float spinCircumference;
+    float spinRate;
+    Angle3 shadow;
+    NJS_VECTOR velocity;
+    NJS_VECTOR worldVelocity;
+    NJS_VECTOR position;
+    NJS_VECTOR worldPosition;
+    if (CheckRangeOut(task)) return;
+    CCL_Entry(task);
+    if (work->wtimer) {
+        if (work->wtimer == 1) {
+            float height = GetShadowPos(work->pos.x, 10.0f + work->pos.y, work->pos.z, &shadow);
+            task->work.f = height;
+            if (-1000000.0f != height) {
+                if (!(work->ang.z & 2)) work->pos.y = height;
+                work->wtimer = 0;
+            }
+            else work->wtimer = 40;
+        }
+        else work->wtimer--;
+    }
+    else if (!sa2GameState.timeStopMask && !(work->ang.z & 1) && work->btimer++ > 6) {
+        float travel;
+        work->btimer = 0;
+        velocity.x = 0.0f;
+        velocity.y = 0.0f;
+        circumference = 6.28f * (20.0f * (1.0f + work->scl.x));
+        rate = (1.0f + work->scl.y) / 360.0f;
+        travel = circumference * rate;
+        velocity.z = -travel;
+        position.x = 20.0f * (1.0f + work->scl.x);
+        position.y = 0.0f;
+        position.z = 0.0f;
+        njPushMatrixEx();
+        njUnitMatrix(0);
+        njTranslateV(0, &work->pos);
+        njRotateY(0, work->ang.y);
+        njCalcPoint(0, &position, &worldPosition);
+        njCalcVector(0, &velocity, &worldVelocity);
+        SpawnRandomPhaseParticle(&worldPosition, &worldVelocity, rotatingPlatformParticleScalar);
+        njRotateY(0, 0x8000);
+        njCalcPoint(0, &position, &worldPosition);
+        njCalcVector(0, &velocity, &worldVelocity);
+        SpawnFadingPhaseParticle(&worldPosition, &worldVelocity, rotatingPlatformParticleScalar);
+        njPopMatrix(1);
+    }
+    if (work->ang.z & 2) {
+        switch (work->mode) { // Reverse at the upper and lower travel limits.
+        default:
+            work->pos.y += 0.1f;
+            if (work->pos.y > work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight) {
+                work->pos.y = work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight;
+                work->mode = 2;
+            }
+            break;
+        case 2:
+            work->pos.y -= 0.1f;
+            if (work->pos.y < -work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight) {
+                work->pos.y = -work->scl.z + ((RotatingPlatformMotion *)task->mwp)->baseHeight;
+                work->mode = 1;
+            }
+            break;
+        }
+    }
+    if (!sa2GameState.timeStopMask) {
+        float travel;
+        work->ang.y += (s32)(182.044449f * (1.0f + work->scl.y));
+        spinCircumference = 6.28f * (20.0f * (1.0f + work->scl.x));
+        spinRate = (1.0f + work->scl.y) / 360.0f;
+        travel = spinCircumference * spinRate;
+        /* Hardware angles wrap modulo 2^32. */ ((RotatingPlatformMotion *)task->mwp)->endSpinAngle -= (s32)(182.044449f * (360.0f * (travel / 69.08f)));
+        SE_CallV2_Timer(0x1019, work, 1, 0, 30, &work->pos);
+    }
+}
+// Draw the hub, mirrored arms and counter-rotating ends.
+void RotatingPlatformDisplayChunk(task *task)
+{
+    taskwk *work = task->twp;
+    njPushMatrix(0);
+    njTranslate(0, work->pos.x, 10.0f + work->pos.y, work->pos.z);
+    njRotateY(0, work->ang.y);
+    njSetTexture(&rotating_platform_texture_list_02);
+    njCnkCacheDrawModel(&rotating_platform_chunk_model_03);
+    njPushMatrix(0);
+    njScale(0, 1.0f + work->scl.x, 1.0f, 1.0f);
+    njCnkCacheDrawModel(&rotating_platform_chunk_model_02);
+    njPopMatrix(1);
+    njPushMatrix(0);
+    njTranslate(0, 20.0f * (1.0f + work->scl.x), 0.0f, 0.0f);
+    njRotateX(0, ((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njSetTexture(&rotating_platform_texture_list_01);
+    njCnkCacheDrawModel(&rotating_platform_chunk_model_01);
+    njPopMatrix(1);
+    njPushMatrix(0);
+    njScale(0, -(1.0f + work->scl.x), 1.0f, 1.0f);
+    njCnkCacheDrawModel(&rotating_platform_chunk_model_02);
+    njPopMatrix(1);
+    njTranslate(0, -(20.0f * (1.0f + work->scl.x)), 0.0f, 0.0f);
+    njRotateX(0, -((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njRotateY(0, 0x8000);
+    njSetTexture(&rotating_platform_texture_list_01);
+    njCnkCacheDrawModel(&rotating_platform_chunk_model_01);
+    njPopMatrix(1);
+}
+// Draw shadows under the hub and both ends at the stored ground height.
+void RotatingPlatformDisplayShadows(task *task)
+{
+    taskwk *work = task->twp;
+    if (!(work->ang.z & 1)) {
+        njPushMatrix(0);
+        njTranslate(0, work->pos.x, 0.1f + task->work.f, work->pos.z);
+        njRotateY(0, work->ang.y);
+        RotatingPlatformDrawShadow(task, &rotating_platform_vectors_01, rotatingPlatformCenterShadowScale);
+        njPushMatrix(0);
+        njTranslate(0, 20.0f * (1.0f + work->scl.x), 0.0f, 0.0f);
+        RotatingPlatformDrawShadow(task, &rotating_platform_vectors_01, rotatingPlatformEndShadowScale);
+        njPopMatrix(1);
+        njTranslate(0, -(20.0f * (1.0f + work->scl.x)), 0.0f, 0.0f);
+        RotatingPlatformDrawShadow(task, &rotating_platform_vectors_01, rotatingPlatformEndShadowScale);
+        njPopMatrix(1);
+    }
+}
+// Draw the cached platform models with shadows under the hub and both ends.
+void RotatingPlatformDisplayClipped(task *task)
+{
+    taskwk *work = task->twp;
+    GJS_MODEL **barModel;
+    GJS_MODEL **endModel;
+    njPushMatrixEx();
+    njTranslate(0, work->pos.x, 10.0f + work->pos.y, work->pos.z);
+    njRotateY(0, work->ang.y);
+    njPushMatrixEx();
+    njSetTexture(&rotating_platform_texture_list_02);
+    ds_DrawModelClip(rotating_platform_render_bindings[1].cachedModel);
+    RotatingPlatformDrawShadow(task, &rotating_platform_vectors_02, rotatingPlatformCenterShadowScale);
+    njScale(0, 1.0f + work->scl.x, 1.0f, 1.0f);
+    barModel = &rotating_platform_render_bindings[2].cachedModel;
+    ds_DrawModelClip(*barModel);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, 20.0f * (1.0f + work->scl.x), 0.0f, 0.0f);
+    RotatingPlatformDrawShadow(task, &rotating_platform_vectors_02, rotatingPlatformEndShadowScale);
+    njRotateX(0, ((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njSetTexture(&rotating_platform_texture_list_01);
+    endModel = &rotating_platform_render_bindings[0].cachedModel;
+    ds_DrawModelClip(*endModel);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njScale(0, -(1.0f + work->scl.x), 1.0f, 1.0f);
+    ds_DrawModelClip(*barModel);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, -(20.0f * (1.0f + work->scl.x)), 0.0f, 0.0f);
+    RotatingPlatformDrawShadow(task, &rotating_platform_vectors_02, rotatingPlatformEndShadowScale);
+    njRotateX(0, -((RotatingPlatformMotion *)task->mwp)->endSpinAngle);
+    njRotateY(0, 0x8000);
+    njSetTexture(&rotating_platform_texture_list_01);
+    ds_DrawModelClip(*endModel);
+    njPopMatrix(2);
+}
+
+
+
+
+
+
+
+
+
+
+
+#include "src/OBJECT/shared/assets/terrain/geometry/sikake_01_geometry.inc"
+
+#include "assets/stg09D/rotating_platform_state.inc"
+
+#include "common/rotating_platform.h"
+
+extern NJS_TEXLIST shared_dust_texture_list;
+
+NJS_TEXLIST *prison_lane_rotating_platform_state_texture_lists[4] = {
+#include "assets/stg09D/prison_lane_rotating_platform_state_texture_lists.inc"
+    prison_lane_rotating_platform_state_texture_lists_fields_0(&rotating_platform_texture_list_01, &rotating_platform_texture_list_02, &shared_dust_texture_list),
+};
+
+RotatingPlatformModelEntry rotating_platform_render_bindings[3] = {
+#include "assets/stg09D/F021_data_23F68.inc"
+    { F021_data_23F68_fields_0(&rotating_platform_texture_list_01, NULL) },
+    { F021_data_23F68_fields_1(&rotating_platform_texture_list_02, NULL) },
+    { F021_data_23F68_fields_2(&rotating_platform_texture_list_02, NULL) },
+};
+
+CCL_INFO rotating_platform_collision_shapes[4] = {
+ASSET_rotating_platform_collision_shapes
+};
+
+f32 rotatingPlatformCenterShadowScale =
+ASSET_rotatingPlatformCenterShadowScale
+;
+f32 rotatingPlatformEndShadowScale =
+ASSET_rotatingPlatformEndShadowScale
+;
+f32 rotatingPlatformParticleScalar =
+ASSET_rotatingPlatformParticleScalar
+;
+NJS_VECTOR rotating_platform_vectors_01 = {
+ASSET_rotating_platform_vectors_01
+};
+
+NJS_VECTOR rotating_platform_vectors_02 = {
+ASSET_rotating_platform_vectors_02
+};

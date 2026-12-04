@@ -1,0 +1,391 @@
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#define white_jungle_sikake_17_64_label_2 city_escape_sikake_17_64_label_2
+#define white_jungle_sikake_17_models_texture_names_1 city_escape_sikake_17_models_texture_list_1_names
+#define FragmentCollapseTextures city_escape_sikake_17_models_texture_list_1
+#define white_jungle_sikake_17_models_vertex_arrays_1_components city_escape_sikake_17_models_vertex_arrays_1_components
+#define white_jungle_sikake_17_models_vertex_arrays_2_components city_escape_sikake_17_models_vertex_arrays_2_components
+#define white_jungle_sikake_17_models_vertex_arrays_3_components city_escape_sikake_17_models_vertex_arrays_3_components
+#define white_jungle_sikake_17_models_vertex_arrays city_escape_sikake_17_models_vertex_arrays
+#define white_jungle_sikake_17_models_geometry_meshes_1_materials city_escape_sikake_17_models_geometry_meshes_1_materials
+#define white_jungle_sikake_17_models_geometry_meshes_2_materials city_escape_sikake_17_models_geometry_meshes_2_materials
+#define white_jungle_sikake_17_models_geometry_meshes_1_display_list city_escape_sikake_17_models_geometry_meshes_1_display_list
+#define white_jungle_sikake_17_models_geometry_meshes_2_display_list city_escape_sikake_17_models_geometry_meshes_2_display_list
+#define white_jungle_sikake_17_models_geometry_meshes city_escape_sikake_17_models_geometry_meshes
+#define FragmentCollapseModel city_escape_sikake_17_models_geometry_model
+#define white_jungle_sikake_17_models_texture_list_1_names city_escape_sikake_17_models_texture_list_2_names
+#define white_jungle_sikake_17_models_texture_list_1 city_escape_sikake_17_models_texture_list_2
+#define white_jungle_sikake_17_models_chunk_model_1_polygons city_escape_sikake_17_models_chunk_model_1_polygons
+#define white_jungle_sikake_17_models_chunk_model_1_vertices city_escape_sikake_17_models_chunk_model_1_vertices
+#define white_jungle_sikake_17_models_chunk_model_1 city_escape_sikake_17_models_chunk_model_1
+#define white_jungle_sikake_17_models_texture_list_2_names city_escape_sikake_17_models_texture_list_3_names
+#define white_jungle_sikake_17_models_texture_list_2 city_escape_sikake_17_models_texture_list_3
+#define white_jungle_sikake_17_models_chunk_model_2_polygons city_escape_sikake_17_models_chunk_model_2_polygons
+#define white_jungle_sikake_17_models_chunk_model_2_vertices city_escape_sikake_17_models_chunk_model_2_vertices
+#define white_jungle_sikake_17_models_chunk_model_2 city_escape_sikake_17_models_chunk_model_2
+#define white_jungle_sikake_17_models_texture_list_3_names city_escape_sikake_17_models_texture_list_4_names
+#define white_jungle_sikake_17_models_texture_list_3 city_escape_sikake_17_models_texture_list_4
+#define white_jungle_sikake_17_models_chunk_model_3_polygons city_escape_sikake_17_models_chunk_model_3_polygons
+#define white_jungle_sikake_17_models_chunk_model_3_vertices city_escape_sikake_17_models_chunk_model_3_vertices
+#define white_jungle_sikake_17_models_chunk_model_3 city_escape_sikake_17_models_chunk_model_3
+#define white_jungle_sikake_17_models_texture_names_1_fields_0 city_escape_sikake_17_models_texture_list_1_names_fields_0
+#define FragmentCollapseTextures_fields_0 city_escape_sikake_17_models_texture_list_1_fields_0
+#define ASSET_white_jungle_sikake_17_models_vertex_arrays_1_components ASSET_city_escape_sikake_17_models_vertex_arrays_1_components
+#define ASSET_white_jungle_sikake_17_models_vertex_arrays_2_components ASSET_city_escape_sikake_17_models_vertex_arrays_2_components
+#define ASSET_white_jungle_sikake_17_models_vertex_arrays_3_components ASSET_city_escape_sikake_17_models_vertex_arrays_3_components
+#define white_jungle_sikake_17_models_vertex_arrays_fields_0 city_escape_sikake_17_models_vertex_arrays_fields_0
+#define white_jungle_sikake_17_models_vertex_arrays_fields_1 city_escape_sikake_17_models_vertex_arrays_fields_1
+#define white_jungle_sikake_17_models_vertex_arrays_fields_2 city_escape_sikake_17_models_vertex_arrays_fields_2
+#define white_jungle_sikake_17_models_vertex_arrays_fields_3 city_escape_sikake_17_models_vertex_arrays_fields_3
+#define ASSET_white_jungle_sikake_17_models_geometry_meshes_1_materials ASSET_city_escape_sikake_17_models_geometry_meshes_1_materials
+#define ASSET_white_jungle_sikake_17_models_geometry_meshes_2_materials ASSET_city_escape_sikake_17_models_geometry_meshes_2_materials
+#define ASSET_white_jungle_sikake_17_models_geometry_meshes_1_display_list ASSET_city_escape_sikake_17_models_geometry_meshes_1_display_list
+#define ASSET_white_jungle_sikake_17_models_geometry_meshes_2_display_list ASSET_city_escape_sikake_17_models_geometry_meshes_2_display_list
+#define white_jungle_sikake_17_models_geometry_meshes_fields_0 city_escape_sikake_17_models_geometry_meshes_fields_0
+#define white_jungle_sikake_17_models_geometry_meshes_fields_1 city_escape_sikake_17_models_geometry_meshes_fields_1
+#define FragmentCollapseModel_fields_0 city_escape_sikake_17_models_geometry_model_fields_0
+#define white_jungle_sikake_17_models_texture_list_1_names_fields_0 city_escape_sikake_17_models_texture_list_2_names_fields_0
+#define white_jungle_sikake_17_models_texture_list_1_fields_0 city_escape_sikake_17_models_texture_list_2_fields_0
+#define ASSET_white_jungle_sikake_17_models_chunk_model_1_polygons ASSET_city_escape_sikake_17_models_chunk_model_1_polygons
+#define ASSET_white_jungle_sikake_17_models_chunk_model_1_vertices ASSET_city_escape_sikake_17_models_chunk_model_1_vertices
+#define white_jungle_sikake_17_models_chunk_model_1_fields_0 city_escape_sikake_17_models_chunk_model_1_fields_0
+#define white_jungle_sikake_17_models_texture_list_2_names_fields_0 city_escape_sikake_17_models_texture_list_3_names_fields_0
+#define white_jungle_sikake_17_models_texture_list_2_fields_0 city_escape_sikake_17_models_texture_list_3_fields_0
+#define ASSET_white_jungle_sikake_17_models_chunk_model_2_polygons ASSET_city_escape_sikake_17_models_chunk_model_2_polygons
+#define ASSET_white_jungle_sikake_17_models_chunk_model_2_vertices ASSET_city_escape_sikake_17_models_chunk_model_2_vertices
+#define white_jungle_sikake_17_models_chunk_model_2_fields_0 city_escape_sikake_17_models_chunk_model_2_fields_0
+#define white_jungle_sikake_17_models_texture_list_3_names_fields_0 city_escape_sikake_17_models_texture_list_4_names_fields_0
+#define white_jungle_sikake_17_models_texture_list_3_fields_0 city_escape_sikake_17_models_texture_list_4_fields_0
+#define ASSET_white_jungle_sikake_17_models_chunk_model_3_polygons ASSET_city_escape_sikake_17_models_chunk_model_3_polygons
+#define ASSET_white_jungle_sikake_17_models_chunk_model_3_vertices ASSET_city_escape_sikake_17_models_chunk_model_3_vertices
+#define white_jungle_sikake_17_models_chunk_model_3_fields_0 city_escape_sikake_17_models_chunk_model_3_fields_0
+#define fragment_collapse wood_container
+#define white_jungle_sikake_17_models_texture_lists_fields_0 city_escape_wood_container_fragment_records_texture_lists_fields_0
+#define FragmentCollapseSpec WoodFragmentSpec
+#define fragmentCollapseSpecs city_escape_wood_container_fragment_records_wood_fragment_spec_records
+#define FragmentCollapseRenderInfo ModelRenderInfo
+#define fragmentCollapseVisuals city_escape_wood_container_fragment_records_model_render_info
+#define fragmentCollapseCollisionShapes city_escape_wood_container_fragment_records_collision_shapes
+#define ASSET_fragmentCollapseCollisionShapes ASSET_city_escape_wood_container_fragment_records_collision_shapes
+#endif
+
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/sikake_17_models.inc"
+#else
+#include "assets/stg04D/sikake_17_models.inc"
+#endif
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include <OBJECT/chunk_geometry.h>
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[15];
+    Uint32 end;
+} CnkNormalStream15;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[21];
+    Uint32 end;
+} CnkNormalStream21;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[37];
+    Uint32 end;
+} CnkNormalStream37;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex) == 24) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream15[(sizeof(CnkNormalStream15) == 372) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream21[(sizeof(CnkNormalStream21) == 516) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream37[(sizeof(CnkNormalStream37) == 900) ? 1 : -1];
+extern char white_jungle_sikake_17_64_label_2[13];
+extern NJS_TEXNAME white_jungle_sikake_17_models_texture_names_1[1];
+extern NJS_TEXLIST FragmentCollapseTextures;
+extern NJS_POINT3 white_jungle_sikake_17_models_vertex_arrays_1_components[152];
+extern NJS_VECTOR white_jungle_sikake_17_models_vertex_arrays_2_components[152];
+extern NJS_TEX white_jungle_sikake_17_models_vertex_arrays_3_components[272];
+extern GJS_ARRAY white_jungle_sikake_17_models_vertex_arrays[4];
+extern GJS_MATERIAL white_jungle_sikake_17_models_geometry_meshes_1_materials[10];
+extern GJS_MATERIAL white_jungle_sikake_17_models_geometry_meshes_2_materials[1];
+extern Uint8 white_jungle_sikake_17_models_geometry_meshes_1_display_list[672];
+extern Uint8 white_jungle_sikake_17_models_geometry_meshes_2_display_list[544];
+extern GJS_MESHSET white_jungle_sikake_17_models_geometry_meshes[2];
+extern GJS_MODEL FragmentCollapseModel;
+extern NJS_TEXNAME white_jungle_sikake_17_models_texture_list_1_names[1];
+extern NJS_TEXLIST white_jungle_sikake_17_models_texture_list_1;
+extern Sint16 white_jungle_sikake_17_models_chunk_model_1_polygons[112];
+extern CnkNormalStream15 white_jungle_sikake_17_models_chunk_model_1_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_17_models_chunk_model_1;
+extern NJS_TEXNAME white_jungle_sikake_17_models_texture_list_2_names[1];
+extern NJS_TEXLIST white_jungle_sikake_17_models_texture_list_2;
+extern Sint16 white_jungle_sikake_17_models_chunk_model_2_polygons[144];
+extern CnkNormalStream21 white_jungle_sikake_17_models_chunk_model_2_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_17_models_chunk_model_2;
+extern NJS_TEXNAME white_jungle_sikake_17_models_texture_list_3_names[1];
+extern NJS_TEXLIST white_jungle_sikake_17_models_texture_list_3;
+extern Sint16 white_jungle_sikake_17_models_chunk_model_3_polygons[282];
+extern CnkNormalStream37 white_jungle_sikake_17_models_chunk_model_3_vertices;
+extern NJS_CNK_MODEL white_jungle_sikake_17_models_chunk_model_3;
+
+char white_jungle_sikake_17_64_label_2[13] __attribute__((aligned(4))) = "sikake_17_64";
+
+NJS_TEXNAME white_jungle_sikake_17_models_texture_names_1[1] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_1_names.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_names_1.inc"
+#endif
+    { white_jungle_sikake_17_models_texture_names_1_fields_0(white_jungle_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST FragmentCollapseTextures = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_1.inc"
+#else
+#include "assets/stg04D/FragmentCollapseTextures.inc"
+#endif
+    FragmentCollapseTextures_fields_0(white_jungle_sikake_17_models_texture_names_1)
+};
+
+NJS_POINT3 white_jungle_sikake_17_models_vertex_arrays_1_components[152] = {
+ASSET_white_jungle_sikake_17_models_vertex_arrays_1_components
+};
+
+NJS_VECTOR white_jungle_sikake_17_models_vertex_arrays_2_components[152] = {
+ASSET_white_jungle_sikake_17_models_vertex_arrays_2_components
+};
+
+NJS_TEX white_jungle_sikake_17_models_vertex_arrays_3_components[272] = {
+ASSET_white_jungle_sikake_17_models_vertex_arrays_3_components
+};
+
+GJS_ARRAY white_jungle_sikake_17_models_vertex_arrays[4] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_vertex_arrays.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_vertex_arrays.inc"
+#endif
+    { white_jungle_sikake_17_models_vertex_arrays_fields_0(white_jungle_sikake_17_models_vertex_arrays_1_components) },
+    { white_jungle_sikake_17_models_vertex_arrays_fields_1(white_jungle_sikake_17_models_vertex_arrays_2_components) },
+    { white_jungle_sikake_17_models_vertex_arrays_fields_2(white_jungle_sikake_17_models_vertex_arrays_3_components) },
+    { white_jungle_sikake_17_models_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL white_jungle_sikake_17_models_geometry_meshes_1_materials[10] = {
+ASSET_white_jungle_sikake_17_models_geometry_meshes_1_materials
+};
+
+GJS_MATERIAL white_jungle_sikake_17_models_geometry_meshes_2_materials[1] = {
+ASSET_white_jungle_sikake_17_models_geometry_meshes_2_materials
+};
+
+Uint8 white_jungle_sikake_17_models_geometry_meshes_1_display_list[672] __attribute__((aligned(32))) = {
+ASSET_white_jungle_sikake_17_models_geometry_meshes_1_display_list
+};
+
+Uint8 white_jungle_sikake_17_models_geometry_meshes_2_display_list[544] __attribute__((aligned(32))) = {
+ASSET_white_jungle_sikake_17_models_geometry_meshes_2_display_list
+};
+
+GJS_MESHSET white_jungle_sikake_17_models_geometry_meshes[2] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_geometry_meshes.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_geometry_meshes.inc"
+#endif
+    { white_jungle_sikake_17_models_geometry_meshes_fields_0(white_jungle_sikake_17_models_geometry_meshes_1_materials, white_jungle_sikake_17_models_geometry_meshes_1_display_list) },
+    { white_jungle_sikake_17_models_geometry_meshes_fields_1(white_jungle_sikake_17_models_geometry_meshes_2_materials, white_jungle_sikake_17_models_geometry_meshes_2_display_list) },
+};
+
+GJS_MODEL FragmentCollapseModel = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_geometry_model.inc"
+#else
+#include "assets/stg04D/FragmentCollapseModel.inc"
+#endif
+    FragmentCollapseModel_fields_0(white_jungle_sikake_17_models_vertex_arrays, NULL, white_jungle_sikake_17_models_geometry_meshes, NULL)
+};
+
+NJS_TEXNAME white_jungle_sikake_17_models_texture_list_1_names[1] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_2_names.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_list_1_names.inc"
+#endif
+    { white_jungle_sikake_17_models_texture_list_1_names_fields_0(white_jungle_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST white_jungle_sikake_17_models_texture_list_1 = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_2.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_list_1.inc"
+#endif
+    white_jungle_sikake_17_models_texture_list_1_fields_0(white_jungle_sikake_17_models_texture_list_1_names)
+};
+
+Sint16 white_jungle_sikake_17_models_chunk_model_1_polygons[112] = {
+ASSET_white_jungle_sikake_17_models_chunk_model_1_polygons
+};
+
+CnkNormalStream15 white_jungle_sikake_17_models_chunk_model_1_vertices = {
+ASSET_white_jungle_sikake_17_models_chunk_model_1_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_17_models_chunk_model_1 = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_chunk_model_1.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_chunk_model_1.inc"
+#endif
+    white_jungle_sikake_17_models_chunk_model_1_fields_0((Sint32*)&white_jungle_sikake_17_models_chunk_model_1_vertices, white_jungle_sikake_17_models_chunk_model_1_polygons)
+};
+
+NJS_TEXNAME white_jungle_sikake_17_models_texture_list_2_names[1] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_3_names.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_list_2_names.inc"
+#endif
+    { white_jungle_sikake_17_models_texture_list_2_names_fields_0(white_jungle_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST white_jungle_sikake_17_models_texture_list_2 = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_3.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_list_2.inc"
+#endif
+    white_jungle_sikake_17_models_texture_list_2_fields_0(white_jungle_sikake_17_models_texture_list_2_names)
+};
+
+Sint16 white_jungle_sikake_17_models_chunk_model_2_polygons[144] = {
+ASSET_white_jungle_sikake_17_models_chunk_model_2_polygons
+};
+
+CnkNormalStream21 white_jungle_sikake_17_models_chunk_model_2_vertices = {
+ASSET_white_jungle_sikake_17_models_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_17_models_chunk_model_2 = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_chunk_model_2.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_chunk_model_2.inc"
+#endif
+    white_jungle_sikake_17_models_chunk_model_2_fields_0((Sint32*)&white_jungle_sikake_17_models_chunk_model_2_vertices, white_jungle_sikake_17_models_chunk_model_2_polygons)
+};
+
+NJS_TEXNAME white_jungle_sikake_17_models_texture_list_3_names[1] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_4_names.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_list_3_names.inc"
+#endif
+    { white_jungle_sikake_17_models_texture_list_3_names_fields_0(white_jungle_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST white_jungle_sikake_17_models_texture_list_3 = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_texture_list_4.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_list_3.inc"
+#endif
+    white_jungle_sikake_17_models_texture_list_3_fields_0(white_jungle_sikake_17_models_texture_list_3_names)
+};
+
+Sint16 white_jungle_sikake_17_models_chunk_model_3_polygons[282] = {
+ASSET_white_jungle_sikake_17_models_chunk_model_3_polygons
+};
+
+CnkNormalStream37 white_jungle_sikake_17_models_chunk_model_3_vertices = {
+ASSET_white_jungle_sikake_17_models_chunk_model_3_vertices
+};
+
+NJS_CNK_MODEL white_jungle_sikake_17_models_chunk_model_3 = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_sikake_17_models_chunk_model_3.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_chunk_model_3.inc"
+#endif
+    white_jungle_sikake_17_models_chunk_model_3_fields_0((Sint32*)&white_jungle_sikake_17_models_chunk_model_3_vertices, white_jungle_sikake_17_models_chunk_model_3_polygons)
+};
+
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/wood_container_fragme.inc"
+#else
+
+#endif
+#include <common/fragment_collapse.h>
+
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+extern NJS_TEXLIST city_escape_sikake_17_models_texture_list_1;
+extern NJS_TEXLIST city_escape_sikake_17_models_texture_list_2;
+extern NJS_TEXLIST city_escape_sikake_17_models_texture_list_3;
+extern NJS_TEXLIST city_escape_sikake_17_models_texture_list_4;
+extern NJS_CNK_MODEL city_escape_sikake_17_models_chunk_model_1;
+extern NJS_CNK_MODEL city_escape_sikake_17_models_chunk_model_2;
+extern NJS_CNK_MODEL city_escape_sikake_17_models_chunk_model_3;
+
+NJS_TEXLIST *city_escape_wood_container_fragment_records_texture_lists[5] = {
+#else
+NJS_TEXLIST *white_jungle_sikake_17_models_texture_lists[] = {
+#endif
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg13D/city_escape_wood_container_fragment_records_texture_lists.inc"
+#else
+#include "assets/stg04D/white_jungle_sikake_17_models_texture_lists.inc"
+#endif
+    white_jungle_sikake_17_models_texture_lists_fields_0(&FragmentCollapseTextures, &white_jungle_sikake_17_models_texture_list_1, &white_jungle_sikake_17_models_texture_list_2, &white_jungle_sikake_17_models_texture_list_3),
+};
+
+FragmentCollapseSpec fragmentCollapseSpecs[3] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+    { &city_escape_sikake_17_models_texture_list_2, &city_escape_sikake_17_models_chunk_model_1, 16 },
+    { &city_escape_sikake_17_models_texture_list_3, &city_escape_sikake_17_models_chunk_model_2, 4 },
+    { &city_escape_sikake_17_models_texture_list_4, &city_escape_sikake_17_models_chunk_model_3, 4 },
+#else
+#include "assets/stg04D/F030_specs.inc"
+    { F030_specs_fields_0(&white_jungle_sikake_17_models_texture_list_1, &white_jungle_sikake_17_models_chunk_model_1) },
+    { F030_specs_fields_1(&white_jungle_sikake_17_models_texture_list_2, &white_jungle_sikake_17_models_chunk_model_2) },
+    { F030_specs_fields_2(&white_jungle_sikake_17_models_texture_list_3, &white_jungle_sikake_17_models_chunk_model_3) },
+#endif
+};
+
+FragmentCollapseRenderInfo fragmentCollapseVisuals[4] = {
+#if defined(STAGE_STG13_CITY_ESCAPE_SIKAKE_17_MODELS_VARIANT)
+    { 0x00000001u, &city_escape_sikake_17_models_texture_list_1, 0, NULL },
+    { 0x00000000u, &city_escape_sikake_17_models_texture_list_2, 0, NULL },
+    { 0x00000000u, &city_escape_sikake_17_models_texture_list_3, 0, NULL },
+    { 0x00000000u, &city_escape_sikake_17_models_texture_list_4, 0, NULL },
+#else
+#include "assets/stg04D/F030_visuals.inc"
+    { F030_visuals_fields_0(&FragmentCollapseTextures, NULL) },
+    { F030_visuals_fields_1(&white_jungle_sikake_17_models_texture_list_1, NULL) },
+    { F030_visuals_fields_2(&white_jungle_sikake_17_models_texture_list_2, NULL) },
+    { F030_visuals_fields_3(&white_jungle_sikake_17_models_texture_list_3, NULL) },
+#endif
+};
+
+CCL_INFO fragmentCollapseCollisionShapes[1] = {
+ASSET_fragmentCollapseCollisionShapes
+};

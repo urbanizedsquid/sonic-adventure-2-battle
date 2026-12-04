@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_ring_group_models_signed_halfwords_1!.data:0xb836c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_white_jungle_ring_group_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "white_jungle_ring_group_models_vertex_commands_1!.data:0xb842c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_white_jungle_ring_group_models_vertex_commands_1"
+    },
+    {
+      "symbol": "white_jungle_ring_group_models_signed_halfwords_2!.data:0xb8528",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_white_jungle_ring_group_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "white_jungle_ring_group_models_vertex_commands_2!.data:0xb89f8",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_white_jungle_ring_group_models_vertex_commands_2"
+    },
+    {
+      "symbol": "white_jungle_ring_group_models_signed_halfwords_3!.data:0xb8ecc",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_white_jungle_ring_group_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "white_jungle_ring_group_models_vertex_commands_3!.data:0xb908c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_white_jungle_ring_group_models_vertex_commands_3"
+    }
+  ]
+}

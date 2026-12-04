@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "al_race_al_race_result_sprite_inputs_model_polygons!.data:0x2d910",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_R_u16_u16_E_R_u16_u16_u16_A163_s16_E_R_u16_u16_E_R_u16_u16_u16_A39_s16_E_R_u16_u16_E_R_u16_u16_u16_A125_s16_E_R_u16_u16_E_R_u16_u16_u16_A3217_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_al_race_al_race_result_sprite_inputs_model_polygons"
+    },
+    {
+      "symbol": "al_race_al_race_result_sprite_inputs_model_vertices!.data:0x2f538",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A248_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_al_race_al_race_result_sprite_inputs_model_vertices"
+    },
+    {
+      "symbol": "chaostgrace_al_race_result_sprite_inputs_texture_animation_values!.data:0x31460",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:13",
+      "name": "ASSET_chaostgrace_al_race_result_sprite_inputs_texture_animation_values"
+    },
+    {
+      "symbol": "texname_al_race_fileselect_suuji!.data:0x2d800",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_race_fileselect_suuji"
+    },
+    {
+      "symbol": "texname_al_race_sonic_emblm01!.data:0x2d820",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_race_sonic_emblm01"
+    },
+    {
+      "symbol": "texname_al_race_sonic_emblm03!.data:0x2d840",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_race_sonic_emblm03"
+    },
+    {
+      "symbol": "texname_al_race_sonic_emblm04!.data:0x2d860",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_race_sonic_emblm04"
+    },
+    {
+      "symbol": "texname_al_race_sonic_emblm05!.data:0x2d880",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_race_sonic_emblm05"
+    },
+    {
+      "symbol": "texname_al_race_sstx_body!.data:0x2d8a0",
+      "format": "asset:u8:29",
+      "name": "ASSET_texname_al_race_sstx_body"
+    },
+    {
+      "symbol": "al_race_al_race_result_sprite_inputs_angle_keys!.data:0x30cd4",
+      "format": "asset:NJS_MKEY_A:119",
+      "name": "ASSET_al_race_al_race_result_sprite_inputs_angle_keys"
+    }
+  ]
+}

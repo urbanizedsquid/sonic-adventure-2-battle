@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesStageRuntimeScalarsSignedWord_01!.data:0x80370",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesStageRuntimeScalarsSignedWord_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesStageRuntimeScalarsSignedWord_02!.data:0x80374",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesStageRuntimeScalarsSignedWord_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesStageRuntimeScalarsSignedWord_03!.data:0x80378",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesStageRuntimeScalarsSignedWord_03"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesStageRuntimeScalarsSignedWord_04!.data:0x8037c",
+      "format": "asset:s32",
+      "name": "ASSET_CannonsCoreKnucklesStageRuntimeScalarsSignedWord_04"
+    }
+  ]
+}

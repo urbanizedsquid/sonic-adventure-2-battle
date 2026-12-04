@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_movable_model_variants_signed_words!.data:0x8c974",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_movable_model_variants_signed_words"
+    }
+  ]
+}

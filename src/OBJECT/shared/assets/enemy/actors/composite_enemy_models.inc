@@ -1,0 +1,447 @@
+#include "assets/stg36D/composite_enemy_models.inc"
+
+#ifndef GOLEM_CHILD_MODEL_DATA
+#define GOLEM_CHILD_MODEL_DATA(name) name
+#endif
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include <OBJECT/chunk_geometry.h>
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[67];
+    Uint32 end;
+} CnkNormalStream67;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[11];
+    Uint32 end;
+} CnkNormalStream11;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[9];
+    Uint32 end;
+} CnkNormalStream9;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[39];
+    Uint32 end;
+} CnkNormalStream39;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[52];
+    Uint32 end;
+} CnkNormalStream52;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[32];
+    Uint32 end;
+} CnkNormalStream32;
+#include <OBJECT/chunk_normal_stream42.h>
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex) == 24) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream67[(sizeof(CnkNormalStream67) == 1620) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream11[(sizeof(CnkNormalStream11) == 276) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream9[(sizeof(CnkNormalStream9) == 228) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream39[(sizeof(CnkNormalStream39) == 948) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream52[(sizeof(CnkNormalStream52) == 1260) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream32[(sizeof(CnkNormalStream32) == 780) ? 1 : -1];
+extern CnkNormalStream52 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_07);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_06_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_06);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_08_polygon_commands)[304];
+extern CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_08);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_08);
+extern NJS_CNK_OBJECT golem_child_chunk_object_02;
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_07_model_polygon_commands)[120];
+extern CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_09);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_07_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_07);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_08_model_polygon_commands)[298];
+extern CnkNormalStream32 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_10);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_08_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_08);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data)[420];
+extern CnkNormalStream52 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_11);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_09_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_09);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_2)[304];
+extern CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_12);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_12);
+extern NJS_CNK_OBJECT golem_child_chunk_object_03;
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_3)[388];
+extern CnkNormalStream42 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_13);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_10_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_10);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_4)[702];
+extern CnkNormalStream67 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_14);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_11_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_11);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_5)[120];
+extern CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_15);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_12_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_12);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_6)[114];
+extern CnkNormalStream9 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_16);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_13_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_13);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_7)[304];
+extern CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_17);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_17);
+extern NJS_CNK_OBJECT golem_child_chunk_object_04;
+#ifndef GOLEM_CHILD_MODEL_01_POLYGONS
+extern Sint16 cannons_core_tails_composite_enemy_models_01_model_polygons[702];
+#define GOLEM_CHILD_MODEL_01_POLYGONS cannons_core_tails_composite_enemy_models_01_model_polygons
+#endif
+extern CnkNormalStream67 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_01);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_01_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_01);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_02_model_polygon_commands)[120];
+extern CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_02);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_02_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_02);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_03_model_polygon_commands)[114];
+extern CnkNormalStream9 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_03);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_03_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_03);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_04_polygon_commands)[304];
+extern CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_04);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_04);
+extern NJS_CNK_OBJECT golem_child_chunk_object_01;
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_04_model_polygon_commands)[120];
+extern CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_05);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_04_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_04);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_05_model_polygon_commands)[114];
+extern CnkNormalStream9 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_06);
+extern NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_05_model);
+extern NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_05);
+extern Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_06_model_polygon_commands)[420];
+
+CnkNormalStream67 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_01) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_01_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_01_model.inc"
+    cannons_core_tails_composite_enemy_models_01_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_01), GOLEM_CHILD_MODEL_01_POLYGONS)
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_01) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_01.inc"
+    cannons_core_tails_composite_enemy_models_object_01_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_01_model), NULL, NULL)
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_02_model_polygon_commands)[120] = {
+ASSET_cannons_core_tails_composite_enemy_models_02_model_polygon_commands
+};
+
+CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_02) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_02_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_02_model.inc"
+    cannons_core_tails_composite_enemy_models_02_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_02), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_02_model_polygon_commands))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_02) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_02.inc"
+    cannons_core_tails_composite_enemy_models_object_02_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_02_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_01))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_03_model_polygon_commands)[114] = {
+ASSET_cannons_core_tails_composite_enemy_models_03_model_polygon_commands
+};
+
+CnkNormalStream9 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_03) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_03_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_03_model.inc"
+    cannons_core_tails_composite_enemy_models_03_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_03), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_03_model_polygon_commands))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_03) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_03.inc"
+    cannons_core_tails_composite_enemy_models_object_03_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_03_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_02))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_04_polygon_commands)[304] = {
+ASSET_cannons_core_tails_composite_enemy_models_model_04_polygon_commands
+};
+
+CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_04) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_04) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_model_04.inc"
+    cannons_core_tails_composite_enemy_models_model_04_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_04), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_04_polygon_commands))
+};
+
+NJS_CNK_OBJECT golem_child_chunk_object_01 = {
+#include "assets/stg36D/golem_child_chunk_object_01.inc"
+    golem_child_chunk_object_01_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_04), &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_03), NULL)
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_04_model_polygon_commands)[120] = {
+ASSET_cannons_core_tails_composite_enemy_models_04_model_polygon_commands
+};
+
+CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_05) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_04_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_04_model.inc"
+    cannons_core_tails_composite_enemy_models_04_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_05), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_04_model_polygon_commands))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_04) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_04.inc"
+    cannons_core_tails_composite_enemy_models_object_04_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_04_model), NULL, NULL)
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_05_model_polygon_commands)[114] = {
+ASSET_cannons_core_tails_composite_enemy_models_05_model_polygon_commands
+};
+
+CnkNormalStream9 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_06) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_06
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_05_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_05_model.inc"
+    cannons_core_tails_composite_enemy_models_05_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_06), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_05_model_polygon_commands))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_05) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_05.inc"
+    cannons_core_tails_composite_enemy_models_object_05_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_05_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_04))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_06_model_polygon_commands)[420] = {
+ASSET_cannons_core_tails_composite_enemy_models_06_model_polygon_commands
+};
+
+CnkNormalStream52 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_07) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_07
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_06_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_06_model.inc"
+    cannons_core_tails_composite_enemy_models_06_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_07), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_06_model_polygon_commands))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_06) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_06.inc"
+    cannons_core_tails_composite_enemy_models_object_06_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_06_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_05))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_08_polygon_commands)[304] = {
+ASSET_cannons_core_tails_composite_enemy_models_model_08_polygon_commands
+};
+
+CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_08) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_08
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_08) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_model_08.inc"
+    cannons_core_tails_composite_enemy_models_model_08_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_08), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_08_polygon_commands))
+};
+
+NJS_CNK_OBJECT golem_child_chunk_object_02 = {
+#include "assets/stg36D/golem_child_chunk_object_02.inc"
+    golem_child_chunk_object_02_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_08), &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_06), NULL)
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_07_model_polygon_commands)[120] = {
+ASSET_cannons_core_tails_composite_enemy_models_07_model_polygon_commands
+};
+
+CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_09) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_09
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_07_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_07_model.inc"
+    cannons_core_tails_composite_enemy_models_07_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_09), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_07_model_polygon_commands))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_07) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_07.inc"
+    cannons_core_tails_composite_enemy_models_object_07_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_07_model), NULL, NULL)
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_08_model_polygon_commands)[298] = {
+ASSET_cannons_core_tails_composite_enemy_models_08_model_polygon_commands
+};
+
+CnkNormalStream32 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_10) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_10
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_08_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_08_model.inc"
+    cannons_core_tails_composite_enemy_models_08_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_10), GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_08_model_polygon_commands))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_08) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_08.inc"
+    cannons_core_tails_composite_enemy_models_object_08_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_08_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_07))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data)[420] = {
+ASSET_lbl_36_data_1015CC
+};
+
+CnkNormalStream52 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_11) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_11
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_09_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_09_model.inc"
+    cannons_core_tails_composite_enemy_models_09_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_11), GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_09) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_09.inc"
+    cannons_core_tails_composite_enemy_models_object_09_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_09_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_08))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_2)[304] = {
+ASSET_lbl_36_data_101E50
+};
+
+CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_12) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_12
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_12) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_model_12.inc"
+    cannons_core_tails_composite_enemy_models_model_12_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_12), GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_2))
+};
+
+NJS_CNK_OBJECT golem_child_chunk_object_03 = {
+#include "assets/stg36D/golem_child_chunk_object_03.inc"
+    golem_child_chunk_object_03_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_12), &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_09), NULL)
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_3)[388] = {
+ASSET_lbl_36_data_1024B4
+};
+
+CnkNormalStream42 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_13) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_13
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_10_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_10_model.inc"
+    cannons_core_tails_composite_enemy_models_10_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_13), GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_3))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_10) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_10.inc"
+    cannons_core_tails_composite_enemy_models_object_10_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_10_model), NULL, NULL)
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_4)[702] = {
+ASSET_lbl_36_data_102C08
+};
+
+CnkNormalStream67 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_14) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_14
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_11_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_11_model.inc"
+    cannons_core_tails_composite_enemy_models_11_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_14), GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_4))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_11) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_11.inc"
+    cannons_core_tails_composite_enemy_models_object_11_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_11_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_10))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_5)[120] = {
+ASSET_lbl_36_data_103828
+};
+
+CnkNormalStream11 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_15) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_15
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_12_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_12_model.inc"
+    cannons_core_tails_composite_enemy_models_12_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_15), GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_5))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_12) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_12.inc"
+    cannons_core_tails_composite_enemy_models_object_12_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_12_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_11))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_6)[114] = {
+ASSET_lbl_36_data_103A7C
+};
+
+CnkNormalStream9 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_16) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_16
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_13_model) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_13_model.inc"
+    cannons_core_tails_composite_enemy_models_13_model_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_16), GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_6))
+};
+
+NJS_CNK_OBJECT GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_13) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_object_13.inc"
+    cannons_core_tails_composite_enemy_models_object_13_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_13_model), NULL, &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_12))
+};
+
+Sint16 GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_7)[304] = {
+ASSET_lbl_36_data_103C94
+};
+
+CnkNormalStream39 GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_17) = {
+ASSET_cannons_core_tails_composite_enemy_models_vertex_commands_17
+};
+
+NJS_CNK_MODEL GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_17) = {
+#include "assets/stg36D/cannons_core_tails_composite_enemy_models_model_17.inc"
+    cannons_core_tails_composite_enemy_models_model_17_fields_0((Sint32*)&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_vertex_commands_17), GOLEM_CHILD_MODEL_DATA(cannonscoretails_composite_enemy_models_data_7))
+};
+
+NJS_CNK_OBJECT golem_child_chunk_object_04 = {
+#include "assets/stg36D/golem_child_chunk_object_04.inc"
+    golem_child_chunk_object_04_fields_0(&GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_model_17), &GOLEM_CHILD_MODEL_DATA(cannons_core_tails_composite_enemy_models_object_13), NULL)
+};
+
+#undef GOLEM_CHILD_MODEL_01_POLYGONS
+#undef GOLEM_CHILD_MODEL_DATA

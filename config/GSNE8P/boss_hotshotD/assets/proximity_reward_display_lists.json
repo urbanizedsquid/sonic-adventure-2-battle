@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_proximity_reward_base_model_bindings_geometry_meshes_1_display_list!.data:0x2e840",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_hot_shot_proximity_reward_base_model_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "hot_shot_proximity_reward_base_model_bindings_geometry_meshes_2_display_list!.data:0x2e8e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_hot_shot_proximity_reward_base_model_bindings_geometry_meshes_2_display_list"
+    }
+  ]
+}

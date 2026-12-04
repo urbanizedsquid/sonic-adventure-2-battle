@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_omochao_signed_words!.data:0x240560",
+      "format": "asset:s32",
+      "name": "ASSET_city_escape_omochao_signed_words"
+    },
+    {
+      "symbol": "city_escape_omochao_vectors_1!.data:0x240548",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_city_escape_omochao_vectors_1"
+    },
+    {
+      "symbol": "city_escape_omochao_vectors_2!.data:0x240554",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_city_escape_omochao_vectors_2"
+    }
+  ]
+}

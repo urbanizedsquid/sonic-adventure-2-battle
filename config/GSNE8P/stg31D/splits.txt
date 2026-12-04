@@ -1,0 +1,880 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+
+stg31D/assets/ring_group_textures.c:
+	.data       start:0x00083DC8 end:0x00083E70
+
+
+
+STAGE/stg31_greenhill/assets/sikake_38_39_models.c:
+	.data       start:0x00089940 end:0x0008A0D0 align:32
+
+STAGE/stg31_greenhill/assets/iron_container_display_textures.c:
+	.data       start:0x0008A0E0 end:0x0008ADC8 align:32
+
+
+
+STAGE/stg31_greenhill/sikake_31_32_models.c:
+	.data start:0x000982E0 end:0x00098740 align:32
+
+stg31D/assets/solid_motion_model.c:
+	.data       start:0x00098CA0 end:0x00099348 align:8
+
+
+
+
+
+STAGE/stg31_greenhill/item_monitor_textures.c:
+	.data       start:0x00096ED0 end:0x00097950 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg31_greenhill/sikake_01_geometry.c:
+	.data       start:0x00094470 end:0x00095E10 align:8
+
+
+
+
+
+STAGE/stg31_greenhill/ring_and_activation_controls.c:
+	.data start:0x00099348 end:0x000993A8 align:8
+
+
+
+
+
+
+
+
+
+STAGE/stg31_greenhill/sikake_collision_box.c:
+	.data       start:0x0008BD88 end:0x0008CE68 align:8
+
+
+
+
+
+
+
+STAGE/stg31_greenhill/snow_particle_settings.c:
+	.data       start:0x000840C8 end:0x00084220 align:8
+
+
+STAGE/stg31_greenhill/randomized_splash_particles.c:
+	.data start:0x00084220 end:0x00084358 align:8
+
+
+STAGE/stg31_greenhill/hill_texture_subset.c:
+	.data start:0x0006D100 end:0x0006DB9C align:32
+
+STAGE/stg31_greenhill/hill_texture_bank.c:
+	.data       start:0x0006DBA0 end:0x0006E450 align:8
+
+
+stg31D/assets/hill_texture_bank_models.c:
+	.data       start:0x0006E460 end:0x000754F4 align:32
+
+
+STAGE/stg31_greenhill/hill_object_texture_list.c:
+	.data       start:0x00075500 end:0x00079C04 align:32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg31_greenhill/dust_textures.c:
+	.data start:0x000C8F58 end:0x000C9000 align:8
+
+
+
+
+
+
+
+
+
+STAGE/stg31_greenhill/sikake_01_texture_names.c:
+	.data start:0x000C90E0 end:0x000C92C0 align:8
+
+STAGE/stg31_greenhill/tsuchi_yama_texture_names.c:
+	.data start:0x00084390 end:0x00084424 align:8
+
+
+
+
+STAGE/stg31_greenhill/pipe_spray_origin.c:
+	.data start:0x000898E0 end:0x00089924 align:8
+
+STAGE/stg31_greenhill/sikake_09_texture_names.c:
+	.data       start:0x0008CEE8 end:0x0008DCDD align:8
+
+
+
+STAGE/stg31_greenhill/omochao_runtime_controls.c:
+	.data start:0x000B5870 end:0x000B5898 align:8
+
+STAGE/stg31_greenhill/sikake_24_texture_names.c:
+	.data start:0x000B5898 end:0x000B59C8 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg31D/assets/bounded_golem_child_models.c:
+	.data start:0x000D9240 end:0x000DC200 align:8
+	.bss        start:0x00002C28 end:0x00002C2C align:8
+
+STAGE/stg31_greenhill/stage_render_resources.c:
+	.text       start:0x000175D4 end:0x00017FD8
+	.rodata     start:0x00000838 end:0x00000858
+	.bss        start:0x00000498 end:0x0000049C align:8
+
+STAGE/stg31_greenhill/golem_child.c:
+	.text       start:0x000436C0 end:0x00046270
+	.text       start:0x00046270 end:0x000463C0
+	.rodata     start:0x000014D0 end:0x00001580
+	.data       start:0x000D2C68 end:0x000D9240 align:8
+	.bss        start:0x00002C20 end:0x00002C28 align:8
+
+STAGE/stg31_greenhill/stage_environment.c:
+	.text start:0x00002374 end:0x00002880
+	.rodata start:0x000000A8 end:0x000000CC
+	.bss        start:0x00000008 end:0x0000001C align:8
+	.data       start:0x0007B660 end:0x0007D330 align:8
+
+common/empty_task_callback.inc.c:
+	.text        start:0x00002880 end:0x00002884
+
+STAGE/stg31_greenhill/platform.c:
+	.text       start:0x00000000 end:0x00000984
+	.rodata     start:0x00000000 end:0x00000028
+	.data start:0x00079C20 end:0x0007AD60 align:32
+
+STAGE/stg31_greenhill/fallashiba.c:
+	.text       start:0x00000984 end:0x00001010
+	.rodata     start:0x00000028 end:0x00000058
+
+STAGE/stg31_greenhill/plant_initialize.c:
+	.text       start:0x00001010 end:0x000016E4
+	.data       start:0x0007AD60 end:0x0007AE64 align:8
+	.rodata     start:0x00000058 end:0x00000078
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+
+STAGE/stg31_greenhill/spike.c:
+	.text       start:0x000016E4 end:0x000018FC
+	.rodata     start:0x00000078 end:0x0000007C
+	.data       start:0x0007AE80 end:0x0007B654 align:32
+
+STAGE/stg31_greenhill/route_controller.c:
+	.text       start:0x000018FC end:0x00002374
+	.rodata     start:0x00000080 end:0x000000A4
+	.data       start:0x0007B658 end:0x0007B65C align:8
+
+
+STAGE/stg31/stage_light_file_default_suffix.c:
+	.text       start:0x00002D48 end:0x00002FA8
+	.data       start:0x000821C8 end:0x000821D0
+
+STAGE/stg31/contact_shadow_query.c:
+	.text       start:0x00002FA8 end:0x000030C8
+
+STAGE/stg31_greenhill/contact_capture_trail.c:
+	.text       start:0x000030C8 end:0x00007814
+	.text       start:0x00007814 end:0x000078A0
+	.rodata     start:0x000000D0 end:0x000001DC
+	.data       start:0x000821D0 end:0x000821DC align:8
+
+stg31D/assets/capture_registry_storage.c:
+	.bss        start:0x00000020 end:0x00000428 align:8
+
+
+STAGE/stg31_greenhill/region_query.c:
+	.text       start:0x000078A0 end:0x000079CC
+	.rodata     start:0x000001E0 end:0x000001EC
+	.bss        start:0x00000428 end:0x0000042C align:8
+
+STAGE/stg31_greenhill/stage_scene_hooks.c:
+	.text       start:0x000079CC end:0x000079D4
+
+common/stage_particle_advance.c:
+	.text       start:0x000079D4 end:0x00007AA4
+
+STAGE/stg31_greenhill/big_splash.c:
+	.text       start:0x00007AA4 end:0x00008504
+	.rodata     start:0x000001F0 end:0x00000278
+	.data       start:0x000821E0 end:0x00083000 align:8
+	.bss        start:0x00000438 end:0x0000043C align:8
+
+STAGE/stg31_greenhill/scaled_effect_model.c:
+	.text       start:0x00008504 end:0x000085CC
+	.rodata     start:0x00000278 end:0x00000280
+
+STAGE/stg31_greenhill/ef_crash3d.c:
+	.text       start:0x000085CC end:0x0000A508
+	.rodata     start:0x00000280 end:0x000002E4
+	.data       start:0x00083438 end:0x00083570 align:8
+	.bss        start:0x00000440 end:0x00000448 align:8
+
+STAGE/stg31_greenhill/falling_particle.c:
+	.text       start:0x0000A508 end:0x0000A764
+	.rodata     start:0x000002E8 end:0x00000310
+	.data       start:0x00083570 end:0x00083650 align:8
+
+
+stg31D/assets/object_fog_state.c:
+	.bss        start:0x00000430 end:0x00000434 align:8
+
+
+
+
+
+STAGE/stg31_green_hill/flash_effect_core.c:
+	.text       start:0x0000A764 end:0x0000ACD8
+	.rodata     start:0x00000310 end:0x00000348
+	.data       start:0x00083650 end:0x000836A4 align:8
+
+common/item_icons.c:
+	.text       start:0x0000ACD8 end:0x0000B74C
+	.rodata     start:0x00000348 end:0x00000390
+
+STAGE/stg31_greenhill/spark_particle.c:
+	.text       start:0x0000B74C end:0x0000BA58
+	.rodata     start:0x00000390 end:0x000003B8
+	.data       start:0x000838E8 end:0x00083978 align:8
+
+STAGE/stg31_greenhill/stage_fog_reset.c:
+	.text       start:0x0000BA58 end:0x0000BAE0
+	.rodata     start:0x000003B8 end:0x000003C0
+	.bss        start:0x00000448 end:0x0000044C align:8
+
+common/lens_flare.c:
+	.text       start:0x0000BAE0 end:0x0000C370
+	.rodata     start:0x000003C0 end:0x00000404
+
+STAGE/green_hill/ring_seed_effect.c:
+	.text       start:0x0000C370 end:0x0000CA18
+	.rodata     start:0x00000408 end:0x00000428
+	.data       start:0x00083C08 end:0x00083DC8 align:8
+	.bss        start:0x00000450 end:0x00000458 align:8
+
+STAGE/stg31_greenhill/flutter_particle.c:
+	.text       start:0x0000CA18 end:0x0000D2D0
+	.rodata     start:0x00000428 end:0x00000470
+
+
+common/collision_volume.c:
+	.text       start:0x0000D2D0 end:0x0000D674
+	.rodata     start:0x00000470 end:0x00000478
+
+STAGE/stg31_greenhill/sine_particle.c:
+	.text       start:0x0000D674 end:0x0000DCDC
+	.rodata     start:0x00000478 end:0x000004AC
+	.data       start:0x00083E70 end:0x00083EE0 align:8
+
+common/drift_particle.c:
+	.text       start:0x0000DCDC end:0x0000E4AC
+	.rodata     start:0x000004B0 end:0x000004EC
+
+common/snow_particle.c:
+	.text       start:0x0000E72C end:0x0000F144
+	.rodata     start:0x000004F0 end:0x00000530
+
+common/randomized_particle.c:
+	.text       start:0x0000F144 end:0x0000F568
+	.rodata     start:0x00000530 end:0x0000055C
+
+STAGE/stg31_greenhill/six_point_particle.c:
+	.text       start:0x0000F568 end:0x0000FD70
+	.rodata     start:0x00000560 end:0x00000584
+	.data       start:0x00084358 end:0x00084390 align:8
+	.bss        start:0x00000458 end:0x00000464 align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0000FD70 end:0x0000FF2C
+	.rodata     start:0x00000588 end:0x000005B0
+
+common/expanding_effect.c:
+	.text       start:0x0000FF2C end:0x00010228
+	.rodata     start:0x000005B0 end:0x000005D0
+
+OBJECT/wphole.c:
+	.text       start:0x00010228 end:0x00011268
+	.rodata     start:0x000005D0 end:0x00000620
+
+STAGE/stg31_greenhill/stage_message_files_with_dense_tables.c:
+	.text       start:0x00011268 end:0x000115A8
+	.data       start:0x00084428 end:0x00084B85 align:8
+
+STAGE/stg31_greenhill/launch_platform.c:
+	.text       start:0x000115A8 end:0x00011F68
+	.rodata     start:0x00000620 end:0x00000660
+	.bss        start:0x00000468 end:0x0000046C align:8
+	.data       start:0x00084BA0 end:0x000864D0 align:32
+
+common/mobile_land_repeat.c:
+	.text       start:0x00011F68 end:0x000123EC
+	.rodata     start:0x00000660 end:0x0000067C
+
+STAGE/stg31_greenhill/bunchin.c:
+	.data       start:0x00087220 end:0x000885B8 align:32
+	.text       start:0x000125E8 end:0x00013A44
+	.rodata     start:0x00000680 end:0x000006C4
+	.bss        start:0x00000470 end:0x00000474 align:8
+
+STAGE/stg31_greenhill/chao_key.c:
+	.text       start:0x00013A44 end:0x00014504
+	.rodata     start:0x000006C8 end:0x00000714
+	.data       start:0x000885B8 end:0x00088E08 align:8
+	.bss        start:0x00000478 end:0x0000047C align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00014504 end:0x000148B8
+	.rodata     start:0x00000718 end:0x00000738
+
+STAGE/stg31_greenhill/falling_reward_box.c:
+	.text       start:0x000148B8 end:0x0001513C
+	.text       start:0x0001513C end:0x00015228
+	.rodata     start:0x00000738 end:0x00000780
+	.bss        start:0x00000480 end:0x00000484 align:8
+
+STAGE/shared/iron_container_with_cache/iron_container.c:
+	.text       start:0x00015228 end:0x00015E40
+	.rodata     start:0x00000780 end:0x000007C8
+	.bss        start:0x00000488 end:0x0000048C align:8
+
+
+
+
+
+
+STAGE/shared/wood_container_with_cache/wood_container.c:
+	.text       start:0x00015E40 end:0x00016C84
+	.rodata     start:0x000007C8 end:0x0000081C
+	.bss        start:0x00000490 end:0x00000494 align:8
+
+common/ring_placement.c:
+	.text       start:0x00016C84 end:0x000175D4
+	.rodata     start:0x00000820 end:0x00000834
+
+STAGE/stg31_green_hill/placement_target.c:
+	.text       start:0x00017FD8 end:0x000189FC
+	.rodata     start:0x00000858 end:0x00000878
+	.bss        start:0x000004A0 end:0x00000AE8 align:8
+
+STAGE/stg31_greenhill/particle_emitter.c:
+	.text       start:0x000189FC end:0x000193D0
+	.rodata     start:0x00000878 end:0x000008A8
+	.data       start:0x0008CE68 end:0x0008CEE4
+
+
+STAGE/stg31_greenhill/emerald.c:
+	.text       start:0x000193D0 end:0x0001BF80
+	.rodata     start:0x000008A8 end:0x000008F8
+	.bss        start:0x00000AE8 end:0x00000AEC align:8
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x0001BF80 end:0x0001C1E0
+	.rodata     start:0x000008F8 end:0x00000900
+
+STAGE/green_hill/goal_ring.c:
+	.text       start:0x0001C1E0 end:0x0001D4FC
+	.rodata     start:0x00000900 end:0x00000958
+	.data       start:0x0008DCE0 end:0x00094440 align:8
+	.bss        start:0x00000AF0 end:0x00000AF4 align:8
+
+
+stg31D/assets/hint_box_message_state.c:
+	.bss        start:0x00000AF8 end:0x00000AFC align:8
+
+
+
+
+stg31D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000B18 end:0x00000B28 align:8
+
+
+common/message_file_cache.c:
+	.text       start:0x0001D4FC end:0x0001D5C4
+
+STAGE/stg31_greenhill/hint_box.c:
+	.text       start:0x0001D5C4 end:0x0001DFE4
+	.rodata     start:0x00000958 end:0x00000984
+	.data       start:0x00094440 end:0x00094470 align:8
+
+STAGE/stg31_green_hill/rotating_platform.c:
+	.text       start:0x0001DFE4 end:0x0001EB50
+	.rodata     start:0x00000988 end:0x000009B0
+	.data       start:0x00095E10 end:0x00095EF4
+	.bss        start:0x00000B00 end:0x00000B04 align:8
+
+STAGE/stg31_green_hill/ground_item_controller.c:
+	.text       start:0x0001EB50 end:0x0001FCF8
+	.rodata     start:0x000009B0 end:0x000009E8
+	.bss        start:0x00000B08 end:0x00000B0C align:8
+	.data       start:0x00095F00 end:0x00096ED0 align:32
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x0001FCF8 end:0x00020874
+	.text       start:0x00020874 end:0x000209A0
+	.data       start:0x00097950 end:0x00097978
+	.rodata     start:0x000009E8 end:0x00000A24
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x000209A0 end:0x00021670
+	.data       start:0x00097978 end:0x000982D0
+	.rodata     start:0x00000A28 end:0x00000A6C
+
+
+
+STAGE/stg31_green_hill/o_kdasiba.c:
+	.text       start:0x00021670 end:0x00022024
+	.rodata     start:0x00000A70 end:0x00000ABC
+	.data       start:0x00098740 end:0x00098C88 align:8
+
+common/triggered_solid_motion.c:
+	.text       start:0x00022024 end:0x00022A40
+	.rodata     start:0x00000AC0 end:0x00000AF4
+
+stg31D/conditional_item.c:
+	.text       start:0x00022A40 end:0x00022C58
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00022C58 end:0x00023BCC
+	.rodata     start:0x00000AF8 end:0x00000B28
+
+common/conditional_spring.c:
+	.text       start:0x00023BCC end:0x00023F00
+
+common/activation_field.c:
+	.text       start:0x00023F00 end:0x0002511C
+	.rodata     start:0x00000B28 end:0x00000B50
+
+common/stage_interaction.c:
+	.text       start:0x0002511C end:0x00025B80
+	.rodata     start:0x00000B50 end:0x00000B80
+
+STAGE/stg31_greenhill/upgrade_item.c:
+	.text       start:0x00025B80 end:0x00027CD0
+	.rodata     start:0x00000B80 end:0x00000BF0
+	.data       start:0x000B07D8 end:0x000B0DD8 align:8
+	.bss        start:0x00000B10 end:0x00000B18 align:8
+
+STAGE/stg31_green_hill/omochao_fallback_dialogue.c:
+	.text       start:0x000286E8 end:0x0002CAF4
+	.rodata     start:0x00000BF0 end:0x00000CD4
+	.data       start:0x000B59C8 end:0x000B5CE4 align:8
+
+STAGE/stg31_greenhill/fragment_collapse.c:
+	.text       start:0x0002CAF4 end:0x0002D5C0
+	.rodata     start:0x00000CD8 end:0x00000D20
+	.bss        start:0x00000B28 end:0x00000B30 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x0002D61C end:0x0002F8D8
+	.rodata     start:0x00000D20 end:0x00000DB8
+	.data       start:0x000B81A0 end:0x000B9A20
+	.bss        start:0x00000B30 end:0x00000B40
+
+common/range_task_idle.c:
+	.text       start:0x0002F8D8 end:0x0002F900
+
+STAGE/stg31_greenhill/launcher_with_collision_presets.c:
+	.text       start:0x0002F900 end:0x00031564
+	.rodata     start:0x00000DB8 end:0x00000E50
+	.data       start:0x000B9A20 end:0x000BD6EC align:32
+
+common/switch_movable.c:
+	.text       start:0x00031564 end:0x00033008
+	.rodata     start:0x00000E50 end:0x00000EE0
+
+common/savepoint.c:
+	.text       start:0x00033214 end:0x000342A4
+	.rodata     start:0x00000EE0 end:0x00000F14
+	.data       start:0x000C2990 end:0x000C29DC
+
+STAGE/stg31_greenhill/rotating_pickup.c:
+	.text       start:0x00034908 end:0x00035DB4
+	.rodata     start:0x00000F18 end:0x00000F68
+	.data start:0x000C5AF8 end:0x000C5B88 align:8
+
+STAGE/stg31_greenhill/o_skull.c:
+	.text       start:0x00035DD4 end:0x0003660C
+	.rodata     start:0x00000F68 end:0x00000FA0
+
+stg31D/soap_switch.c:
+	.text       start:0x0003660C end:0x000367F8
+
+STAGE/stg31_greenhill/falling_placement.c:
+	.text       start:0x000367F8 end:0x00036B9C
+	.rodata     start:0x00000FA0 end:0x00000FC8
+
+OBJECT/o_spring.c:
+	.text       start:0x00036B9C end:0x00037CC0
+	.rodata     start:0x00000FC8 end:0x00001024
+	.bss        start:0x00000B58 end:0x00000B5C
+
+STAGE/stg31_greenhill/phase_particle_core.c:
+	.text       start:0x00037CC0 end:0x00038E70
+	.rodata     start:0x00001028 end:0x00001068
+	.data       start:0x000C9000 end:0x000C90E0 align:8
+
+STAGE/stg31_greenhill/bouncing_switch.c:
+	.text       start:0x00038F04 end:0x00038F7C
+	.text       start:0x00038F7C end:0x0003A6B4
+	.rodata     start:0x00001068 end:0x000010F0
+
+
+
+STAGE/stg31_greenhill/spring_player_platform.c:
+	.text       start:0x0003A6B4 end:0x0003BBFC
+	.rodata     start:0x000010F0 end:0x00001150
+	.data       start:0x000CA140 end:0x000CBE2C align:32
+	.bss        start:0x00000B60 end:0x00000B64 align:8
+
+common/player_reward_trigger.c:
+	.text       start:0x0003BC84 end:0x0003BEB0
+	.rodata     start:0x00001150 end:0x00001158
+
+common/streak.c:
+	.text       start:0x0003C014 end:0x0003C5C8
+	.rodata     start:0x00001160 end:0x00001188
+
+
+
+
+
+
+
+common/enemy_bomb_with_texture_task/enemy_bomb.c:
+	.text       start:0x0003C5C8 end:0x0003E044
+	.rodata     start:0x00001188 end:0x0000121C
+	.bss        start:0x00000B68 end:0x00000B6C align:8
+
+STAGE/stg31_green_hill/shrinking_sprite.c:
+	.data       start:0x000CD008 end:0x000CD2C8 align:8
+	.text       start:0x0003E044 end:0x0003E5B4
+	.rodata     start:0x00001220 end:0x00001260
+	.bss        start:0x00000B70 end:0x00000B74 align:8
+
+STAGE/stg31_green_hill/enemy_bullet.c:
+	.text       start:0x0003E5B4 end:0x0003F31C
+	.rodata     start:0x00001260 end:0x000012A4
+	.data       start:0x000CD2C8 end:0x000CD638 align:8
+	.bss        start:0x00000B78 end:0x00000B7C align:8
+
+STAGE/stg31_greenhill/expanding_projectile.c:
+	.text       start:0x0003F31C end:0x0003FB90
+	.rodata     start:0x000012A8 end:0x000012E0
+	.data       start:0x000CD638 end:0x000CD8A0 align:8
+	.text       start:0x0003FB90 end:0x0003FD14
+	.bss        start:0x00000B80 end:0x00000B84 align:8
+
+STAGE/stg31_greenhill/fade_sprite_with_queue.c:
+	.text       start:0x0003FD14 end:0x00040324
+	.rodata     start:0x000012E0 end:0x00001374
+	.bss        start:0x00000B88 end:0x00002B90 align:8
+
+
+
+STAGE/stg31_greenhill/enemy_light_with_texture_task.c:
+	.text       start:0x00040324 end:0x00040480
+	.bss        start:0x00002B90 end:0x00002B94 align:8
+
+STAGE/stg31_greenhill/timed_burst.c:
+	.text       start:0x00040480 end:0x000418C4
+	.text       start:0x000418C4 end:0x000419F0
+	.rodata     start:0x00001378 end:0x00001434
+	.data       start:0x000CDC08 end:0x000CFB6B align:8
+	.bss        start:0x00002B98 end:0x00002B9C align:8
+
+
+
+STAGE/stg31_greenhill/e_beeton.c:
+	.data       start:0x000CFB70 end:0x000D142C align:8
+	.text       start:0x000419F0 end:0x00042B30
+	.rodata     start:0x00001438 end:0x00001490
+	.bss        start:0x00002BA0 end:0x00002BDC align:8
+
+
+STAGE/stg31_greenhill/e_bata.c:
+	.text       start:0x00042B30 end:0x000436C0
+	.rodata     start:0x00001490 end:0x000014D0
+	.bss        start:0x00002BE0 end:0x00002C1C align:8
+	.data       start:0x000D1430 end:0x000D2C63 align:8
+
+
+
+
+
+STAGE/stg31_green_hill/bounded_golem_child.c:
+	.text       start:0x000463C0 end:0x00048940
+	.text       start:0x00048940 end:0x00048A34
+	.rodata     start:0x00001580 end:0x00001630
+
+
+
+STAGE/stg31_greenhill/e_saru.c:
+	.text       start:0x00048A34 end:0x00048A70
+	.text       start:0x00048A70 end:0x00049F08
+	.bss        start:0x00002C30 end:0x00002C34 align:8
+	.rodata     start:0x00001630 end:0x000016C0
+	.data       start:0x000DC200 end:0x000E24C5 align:8
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg31D/auto_00_00002348_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg31D/auto_00_0000E4AC_text.c; complete allocated sections retained.
+STAGE/stg31_greenhill/stop_lsd_and_lockon.c:
+	.data       start:0x00083EE0 end:0x000840C8 align:8
+	.text       start:0x0000E4AC end:0x0000E72C
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg31D/auto_00_00011ECC_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg31D/auto_00_00035DB4_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x00035DB4 end:0x00035DD4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg31D/auto_00_00038E70_text.c; complete allocated sections retained.
+common/pressure_point_registry.c:
+	.text        start:0x00038E70 end:0x00038F04
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg31D/auto_00_0003BBFC_text.c; complete allocated sections retained.
+STAGE/stg31_greenhill/wsmmls.c:
+	.text        start:0x0003BBFC end:0x0003BC84
+
+STAGE/stg31_greenhill/model_animation.c:
+	.text       start:0x000123EC end:0x000125E8
+
+STAGE/stg31_greenhill/stage_services.c:
+	.text       start:0x00027CD0 end:0x000286E8
+	.data       start:0x000B0DD8 end:0x000B0E4F align:8
+
+common/message_cycle.c:
+	.text       start:0x000342A4 end:0x00034908
+
+stg31D/assets/ginja_scene_assets.c:
+	.data start:0x00000000 end:0x0006101C align:32
+
+stg31D/assets/ginja_geometry.c:
+	.data       start:0x00061020 end:0x0006CD9C align:32
+
+stg31D/assets/model_resources.c:
+	.text       start:0x00002884 end:0x00002C24
+	.data       start:0x0007D940 end:0x000821C4 align:32
+
+
+
+
+
+stg31D/assets/render_objects.c:
+	.data start:0x000C6840 end:0x000C8F54 align:32
+
+# Ninja model, motion, and resource definitions.
+
+
+# Parent-owned collision lifecycle.
+STAGE/stg31_greenhill/parent_collision.c:
+	.data       start:0x000C0568 end:0x000C0680 align:8
+	.text       start:0x00033008 end:0x00033214
+
+
+common/ring_group_binding.c:
+	.text        start:0x0002D5C0 end:0x0002D61C
+
+stg31D/reward_trigger_display.c:
+	.text       start:0x0003BEB0 end:0x0003BEB4
+
+STAGE/stg31_green_hill/chunk_prop.c:
+	.text       start:0x0003BEB4 end:0x0003C014
+	.rodata     start:0x00001158 end:0x0000115C
+	.data start:0x000CBE30 end:0x000CC388 align:8
+
+
+
+
+
+
+STAGE/stg31_greenhill/assets/bombfire_model.c:
+	.data start:0x00083000 end:0x00083434 align:8
+
+STAGE/stg31_greenhill/assets/item_icon_textures.c:
+	.data start:0x000836A8 end:0x000838E3 align:8
+
+STAGE/stg31_greenhill/assets/sikake_07_model.c:
+	.data       start:0x000864D0 end:0x00086600 align:8
+
+STAGE/stg31_greenhill/assets/chao_pipe_model.c:
+	.data       start:0x00088E08 end:0x000898E0
+
+STAGE/stg31_greenhill/assets/wood_container_texture_list.c:
+	.data       start:0x0008ADE0 end:0x0008BD88 align:32
+
+
+
+
+
+
+STAGE/stg31_greenhill/assets/vertex_models.c:
+	.data       start:0x000993C0 end:0x0009B1E8 align:32
+
+stg31D/assets/normal_chunk_bank.c:
+	.data       start:0x0009B1E8 end:0x000B07D6 align:8
+
+STAGE/stg31_greenhill/assets/object_meshes.c:
+	.data start:0x000B5D00 end:0x000B703C align:32
+
+
+STAGE/stg31_greenhill/assets/savepoint_models.c:
+	.data       start:0x000C0680 end:0x000C2990 align:8
+
+STAGE/stg31_greenhill/assets/sikake_25_chunk_geometry.c:
+	.data       start:0x000C5BC0 end:0x000C6508 align:8
+
+
+STAGE/stg31_greenhill/assets/enemy_bomb_models.c:
+	.data       start:0x000CC388 end:0x000CD008 align:8
+
+
+
+STAGE/stg31_greenhill/assets/lens_flare_textures.c:
+	.data start:0x00083978 end:0x00083C04 align:8
+
+
+
+
+
+STAGE/stg31_greenhill/assets/omochao_models.c:
+	.data start:0x000B0E60 end:0x000B5870 align:32
+
+STAGE/stg31_greenhill/assets/sikake_model_set.c:
+	.data       start:0x000BD700 end:0x000C0568 align:32
+
+STAGE/stg31_greenhill/assets/sikake_12_13_16_models.c:
+	.data start:0x000C29E0 end:0x000C5AF8 align:32
+
+
+STAGE/stg31_greenhill/chunk_land_draw.c:
+	.text       start:0x00002C24 end:0x00002D48
+
+STAGE/stg31_greenhill/composite_chunk_models.c:
+	.data       start:0x000C92C0 end:0x000CA134 align:8
+
+
+
+
+
+STAGE/stg31_greenhill/hint_task_names.c:
+	.data start:0x000C5B88 end:0x000C5BC0 align:8
+
+
+
+
+
+
+
+STAGE/stg31_greenhill/mobile_land_models.c:
+	.data start:0x00086600 end:0x00087208 align:8
+
+
+
+STAGE/stg31_greenhill/ginja_and_chunk_scenery_models.c:
+	.data start:0x000B7040 end:0x000B81A0 align:32
+
+
+
+stg31D/assets/hill_chunk_land_table.c:
+	.data       start:0x0006CDA0 end:0x0006D0FC align:8
+
+
+
+
+
+
+
+stg31D/assets/chunk_scene_model_and_textures.c:
+	.data       start:0x000CD8A0 end:0x000CDC08 align:8
+
+
+
+
+
+
+
+
+stg31D/assets/kdasiba_bob_settings.c:
+	.data start:0x00098C88 end:0x00098C9C align:8
+
+
+
+
+
+
+
+
+
+stg31D/assets/chunk_display_prefix.c:
+	.data       start:0x000C6508 end:0x000C6834 align:8
+
+
+
+
+
+stg31D/assets/hill_paths.c:
+	.data       start:0x0007D340 end:0x0007D93D align:32
+
+
+stg31D/assets/savepoint_with_aligned_hint_state.c:
+	.bss        start:0x00000B40 end:0x00000B58 align:8

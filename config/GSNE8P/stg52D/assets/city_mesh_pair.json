@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_city_mesh_pair_collision_shapes!.data:0x3d5f4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_city_2p_city_mesh_pair_collision_shapes"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_points_01!.data:0x3ce14",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_short_city_2p_city_mesh_pair_points_01"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_unsigned_words_01!.data:0x3d000",
+      "format": "asset:Uint32:41",
+      "name": "ASSET_short_city_2p_city_mesh_pair_unsigned_words_01"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_texcoords_01!.data:0x3d0a4",
+      "format": "asset:NJS_TEX:56",
+      "name": "ASSET_short_city_2p_city_mesh_pair_texcoords_01"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_ginja_materials_01!.data:0x3d1c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_city_mesh_pair_ginja_materials_01"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_ginja_materials_02!.data:0x3d214",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_city_mesh_pair_ginja_materials_02"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_byte_stream_01!.data:0x3d220",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_city_mesh_pair_byte_stream_01"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_byte_stream_02!.data:0x3d280",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_city_mesh_pair_byte_stream_02"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_ginja_materials_03!.data:0x3d2e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_city_mesh_pair_ginja_materials_03"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_byte_stream_03!.data:0x3d340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_city_mesh_pair_byte_stream_03"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_points_02!.data:0x3d40c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_city_mesh_pair_points_02"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_unsigned_words_02!.data:0x3d46c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_city_mesh_pair_unsigned_words_02"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_texcoords_02!.data:0x3d48c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_city_mesh_pair_texcoords_02"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_ginja_materials_04!.data:0x3d4ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_city_mesh_pair_ginja_materials_04"
+    },
+    {
+      "symbol": "short_city_2p_city_mesh_pair_byte_stream_04!.data:0x3d540",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_city_mesh_pair_byte_stream_04"
+    }
+  ]
+}

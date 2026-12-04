@@ -1,0 +1,129 @@
+{
+  "members": [
+    {
+      "symbol": "hintBoxCollisionShapes!.data:0x86880",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hintBoxCollisionShapes"
+    },
+    {
+      "symbol": "hintBoxMessageCount!.data:0x868b0",
+      "format": "asset:s32",
+      "name": "ASSET_hintBoxMessageCount"
+    },
+    {
+      "symbol": "shared_goal_ring_collision_shapes_copy!.data:0x85928",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_goal_ring_collision_shapes_copy"
+    },
+    {
+      "symbol": "GoalRingTrailScale!.data:0x85990",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_1"
+    },
+    {
+      "symbol": "GoalRingParticleSpeed!.data:0x85994",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_2"
+    },
+    {
+      "symbol": "GoalRingParticleRise!.data:0x85998",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_3"
+    },
+    {
+      "symbol": "GoalRingRiseStep!.data:0x859a4",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_4"
+    },
+    {
+      "symbol": "GoalRingIdleAnimationStep!.data:0x859a8",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_5"
+    },
+    {
+      "symbol": "GoalRingActiveAnimationStep!.data:0x859ac",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_6"
+    },
+    {
+      "symbol": "GoalRingIdleRotationStep!.data:0x85988",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_1"
+    },
+    {
+      "symbol": "GoalRingActiveRotationStep!.data:0x8598c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_2"
+    },
+    {
+      "symbol": "GoalRingPulseOnFrames!.data:0x8599c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_3"
+    },
+    {
+      "symbol": "GoalRingPulsePeriod!.data:0x859a0",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_4"
+    },
+    {
+      "symbol": "GoalRingCallbackAngle!.data:0x859ec",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_5"
+    },
+    {
+      "symbol": "hintBoxModelVertices!.data:0x867d8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hintBoxModelVertices"
+    },
+    {
+      "symbol": "GoalRingTrailPointA!.data:0x859b0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_1"
+    },
+    {
+      "symbol": "GoalRingTrailPointB!.data:0x859bc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_2"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionA!.data:0x859c8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_3"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionB!.data:0x859d4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_4"
+    },
+    {
+      "symbol": "GoalRingCallbackPoint!.data:0x859e0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_5"
+    },
+    {
+      "symbol": "GoalRingRoundShadowScale!.data:0x859f0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_6"
+    },
+    {
+      "symbol": "GoalRingAnimatedShadowScale!.data:0x859fc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_7"
+    },
+    {
+      "symbol": "white_jungle_goal_ring_and_hint_box_chunk_model_2_polygon_list!.data:0x867a4",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_white_jungle_goal_ring_and_hint_box_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "white_jungle_goal_ring_and_hint_box_signed_halfwords!.data:0x85a9c",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_white_jungle_goal_ring_and_hint_box_signed_halfwords"
+    },
+    {
+      "symbol": "white_jungle_goal_ring_and_hint_box_cnk_normal_stream77_records!.data:0x85ffc",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_white_jungle_goal_ring_and_hint_box_cnk_normal_stream77_records"
+    }
+  ]
+}

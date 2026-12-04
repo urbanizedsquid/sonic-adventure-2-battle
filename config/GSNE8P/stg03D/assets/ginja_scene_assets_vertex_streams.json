@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_1_components!.data:0x91c4",
+      "format": "asset:NJS_POINT3:123",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_2_components!.data:0x9788",
+      "format": "asset:Uint32:123",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_3_components!.data:0x9974",
+      "format": "asset:NJS_TEX:171",
+      "name": "ASSET_green_forest_ginja_scene_assets_geometry_model_15_vertex_arrays_3_components"
+    }
+  ]
+}

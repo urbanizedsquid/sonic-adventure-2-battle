@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_ginja_sikake_01_15_models_collision_shapes!.data:0xc421c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_radical_highway_ginja_sikake_01_15_models_collision_shapes"
+    },
+    {
+      "symbol": "radical_highway_spring_damping!.data:0xc4254",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_C4254"
+    },
+    {
+      "symbol": "radical_highway_update_triple_spring_float_one!.data:0xc4250",
+      "format": "asset:f32",
+      "name": "ASSET_radical_highway_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "radical_highway_update_triple_spring_float_quarter!.data:0xc424c",
+      "format": "asset:f32",
+      "name": "ASSET_radical_highway_update_triple_spring_float_quarter"
+    }
+  ]
+}

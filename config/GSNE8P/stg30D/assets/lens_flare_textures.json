@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "FinalRushLensFlareTexturesFloatValue_01!.data:0xbe420",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushLensFlareTexturesFloatValue_01"
+    },
+    {
+      "symbol": "FinalRushLensFlareTexturesFloatValue_02!.data:0xbe424",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushLensFlareTexturesFloatValue_02"
+    },
+    {
+      "symbol": "FinalRushLensFlareTexturesFloatValue_03!.data:0xbe428",
+      "format": "asset:f32",
+      "name": "ASSET_FinalRushLensFlareTexturesFloatValue_03"
+    },
+    {
+      "symbol": "FinalRushLensFlareTexturesTextureAnimationValues!.data:0xbe234",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_FinalRushLensFlareTexturesTextureAnimationValues"
+    },
+    {
+      "symbol": "collisionCylinderInfo!.data:0xbe518",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionCylinderInfo"
+    },
+    {
+      "symbol": "collisionRectangleInfo!.data:0xbe548",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionRectangleInfo"
+    },
+    {
+      "symbol": "collisionSphereInfo!.data:0xbe4e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionSphereInfo"
+    },
+    {
+      "symbol": "collisionWallCircleInfo!.data:0xbe5a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallCircleInfo"
+    },
+    {
+      "symbol": "collisionWallInfo!.data:0xbe578",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallInfo"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0xbe2f4",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "FinalRushLensFlareTexturesUnsignedWordValues!.data:0xbe418",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_FinalRushLensFlareTexturesUnsignedWordValues"
+    }
+  ]
+}

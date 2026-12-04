@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_grobo_beam_color!.data:0x92560",
+      "format": "asset:f32:4",
+      "name": "ASSET_flying_dog_grobo_beam_color"
+    },
+    {
+      "symbol": "flying_dog_grobo_bomb_settings!.data:0x92570",
+      "format": "asset:f32:8",
+      "name": "ASSET_flying_dog_grobo_bomb_settings"
+    }
+  ]
+}

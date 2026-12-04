@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdSceneCollisionShapes!.data:0x60b3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_MeteorHerdSceneCollisionShapes"
+    },
+    {
+      "symbol": "MeteorHerdSpringDamping!.data:0x60b74",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdSpringDamping"
+    },
+    {
+      "symbol": "MeteorHerdSpringImpulse!.data:0x60b70",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdSpringImpulse"
+    },
+    {
+      "symbol": "MeteorHerdSpringStiffness!.data:0x60b6c",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdSpringStiffness"
+    }
+  ]
+}

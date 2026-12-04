@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "MobileLandZero!.rodata:0x8a0",
+      "format": "asset:f32",
+      "name": "ASSET_MobileLandZero"
+    }
+  ]
+}

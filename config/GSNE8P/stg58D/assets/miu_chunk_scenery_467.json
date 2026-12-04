@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_miu_secondary_scenery_models_model_polygon_commands!.data:0x2390",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_iron_gate_2p_miu_secondary_scenery_models_model_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_secondary_scenery_models_vertex_commands_01!.data:0x25ec",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_iron_gate_2p_miu_secondary_scenery_models_vertex_commands_01"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_secondary_scenery_models_model_02_polygon_commands!.data:0x2a38",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_iron_gate_2p_miu_secondary_scenery_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_secondary_scenery_models_vertex_commands_02!.data:0x2b08",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_iron_gate_2p_miu_secondary_scenery_models_vertex_commands_02"
+    }
+  ]
+}

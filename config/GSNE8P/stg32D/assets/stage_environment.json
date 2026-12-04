@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdEnvironmentSeTblValues!.rodata:0x2d0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:12",
+      "name": "ASSET_MeteorHerdEnvironmentSeTblValues"
+    }
+  ]
+}

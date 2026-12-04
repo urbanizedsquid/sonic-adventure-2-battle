@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgraceRaceCourseObstacleCollisionShapes!.rodata:0xb8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_ChaostgraceRaceCourseObstacleCollisionShapes"
+    },
+    {
+      "symbol": "ChaostgraceRaceCourseObstacleFloatConstant_01!.rodata:0x118",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgraceRaceCourseObstacleFloatConstant_01"
+    },
+    {
+      "symbol": "ChaostgraceRaceCourseObstacleFloatConstant_02!.rodata:0x11c",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgraceRaceCourseObstacleFloatConstant_02"
+    },
+    {
+      "symbol": "ChaostgraceRaceCourseObstacleFloatConstant_03!.rodata:0x120",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgraceRaceCourseObstacleFloatConstant_03"
+    },
+    {
+      "symbol": "ChaostgraceRaceCourseObstacleFloatConstant_04!.rodata:0x124",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgraceRaceCourseObstacleFloatConstant_04"
+    },
+    {
+      "symbol": "chaoRaceObstacleSpringRestScaleY!.data:0xe90",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceObstacleSpringRestScaleY"
+    },
+    {
+      "symbol": "chaoRaceObstacleSpringStiffness!.data:0xe94",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceObstacleSpringStiffness"
+    },
+    {
+      "symbol": "chaoRaceObstacleSpringVelocityDamping!.data:0xe98",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceObstacleSpringVelocityDamping"
+    },
+    {
+      "symbol": "chaoRaceObstacleShrinkScaleFactor!.data:0xe9c",
+      "format": "asset:f32",
+      "name": "ASSET_chaoRaceObstacleShrinkScaleFactor"
+    }
+  ]
+}

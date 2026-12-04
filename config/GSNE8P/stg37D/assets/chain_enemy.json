@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreRougeChainEnemyPathTable!.data:0x10881c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_CannonsCoreRougeChainEnemyPathTable"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_06!.data:0x107bc4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_chain_enemy_collision_shapes_06"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_07!.data:0x107c24",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_07"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_08!.data:0x107f84",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_08"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_09!.data:0x1082e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:18",
+      "name": "ASSET_chain_enemy_collision_shapes_09"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_10!.data:0x1087ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_chain_enemy_collision_shapes_10"
+    },
+    {
+      "symbol": "chain_enemy_e_chaostex_name_02!.data:0x108758",
+      "format": "asset:u8:11",
+      "name": "ASSET_chain_enemy_e_chaostex_name_02"
+    },
+    {
+      "symbol": "chain_enemy_man_tex_name_02!.data:0x108764",
+      "format": "asset:u8:7",
+      "name": "ASSET_chain_enemy_man_tex_name_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_chain_enemy_shape_01!.data:0x107200",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_rouge_chain_enemy_shape_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_chain_enemy_shape_02!.data:0x107518",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_rouge_chain_enemy_shape_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_chain_enemy_shape_03!.data:0x107830",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_rouge_chain_enemy_shape_03"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x8d978",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "final_chase_item_monitor_model2_polygons!.data:0x8cfec",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_40_data_8CFEC"
+    },
+    {
+      "symbol": "final_chase_item_monitor_model1_polygons!.data:0x8d378",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_40_data_8D378"
+    },
+    {
+      "symbol": "final_chase_item_monitor_model0_polygons!.data:0x8d650",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_40_data_8D650"
+    },
+    {
+      "symbol": "final_chase_item_monitor_models_vertices_01!.data:0x8d084",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_final_chase_item_monitor_models_vertices_01"
+    },
+    {
+      "symbol": "final_chase_item_monitor_models_vertices_02!.data:0x8d4dc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_final_chase_item_monitor_models_vertices_02"
+    },
+    {
+      "symbol": "final_chase_item_monitor_models_vertices_03!.data:0x8d804",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_final_chase_item_monitor_models_vertices_03"
+    }
+  ]
+}

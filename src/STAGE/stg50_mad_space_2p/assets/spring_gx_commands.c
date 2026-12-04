@@ -1,0 +1,89 @@
+#include "assets/stg50D/spring_gx_commands.inc"
+
+#include "OBJECT/chunk_geometry.h"
+
+#define GX_BE16(value) (((value) >> 8) & 255), ((value) & 255)
+#define GX_DRAW_TRIANGLES(count) 0x90, GX_BE16(count)
+#define GX_NOP 0
+#define GX_VERTEX_P8_N8_T8(position, normal, uv) (position), (normal), (uv)
+
+u8 mad_space_2p_spring_player_platform_models_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_mad_space_2p_spring_player_platform_models_opaque_mesh_sets_display_list
+};
+
+#include "assets/stg50D/spring_player_platfor.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ninja chunk models, object hierarchies, polygon commands, and vertex streams. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+extern GJS_MESHSET mad_space_2p_spring_player_platform_models_opaque_mesh_sets[1];
+extern GJS_MODEL mad_space_2p_spring_player_platform_models_model;
+extern GJS_OBJECT mad_space_2p_spring_player_platform_models_object;
+extern NJS_POINT3 mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_positions[86];
+extern NJS_VECTOR mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_normals_01[86];
+extern NJS_TEX mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_uvs_02[252];
+extern GJS_ARRAY mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays[4];
+extern GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_03[1];
+extern GJS_OBJECT mad_space_2p_scenery_ginja_models_object;
+extern GJS_ARRAY mad_space_2p_spring_player_platform_models_vertex_arrays[4];
+extern GJS_MATERIAL mad_space_2p_spring_player_platform_models_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 mad_space_2p_spring_player_platform_models_opaque_mesh_sets_display_list[64];
+
+GJS_MESHSET mad_space_2p_spring_player_platform_models_opaque_mesh_sets[1] = {
+#include "assets/stg50D/mad_space_2p_spring_player_platform_models_opaque_mesh_sets.inc"
+    { mad_space_2p_spring_player_platform_models_opaque_mesh_sets_fields_0(mad_space_2p_spring_player_platform_models_opaque_mesh_sets_mesh_materials, mad_space_2p_spring_player_platform_models_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL mad_space_2p_spring_player_platform_models_model = {
+#include "assets/stg50D/mad_space_2p_spring_player_platform_models_model.inc"
+    mad_space_2p_spring_player_platform_models_model_fields_0(mad_space_2p_spring_player_platform_models_vertex_arrays, NULL, mad_space_2p_spring_player_platform_models_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT mad_space_2p_spring_player_platform_models_object = {
+#include "assets/stg50D/mad_space_2p_spring_player_platform_models_object.inc"
+    mad_space_2p_spring_player_platform_models_object_fields_0(&mad_space_2p_spring_player_platform_models_model, &mad_space_2p_scenery_ginja_models_object, NULL)
+};
+
+NJS_POINT3 mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_positions[86] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_positions
+};
+
+NJS_VECTOR mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_normals_01[86] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_normals_01
+};
+
+NJS_TEX mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_uvs_02[252] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays[4] = {
+#include "assets/stg50D/mad_space_2p/spring_ginja_basic_models_and_settings_01_vertex_arrays.inc"
+    spring_ginja_basic_models_and_settings_01_vertex_arrays_fields_0(mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_positions, mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_normals_01, mad_space_2p_spring_ginja_basic_models_and_settings_01_vertex_arrays_uvs_02),
+};
+
+GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_03
+};
+
+GJS_MATERIAL mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_04[1] = {
+ASSET_mad_space_2p_spring_ginja_basic_models_and_settings_01_opaque_mesh_sets_mesh_materials_04
+};

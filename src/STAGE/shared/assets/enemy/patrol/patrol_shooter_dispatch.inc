@@ -1,0 +1,82 @@
+#include "assets/stg04D/patrol_shooter_dispatch.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/enemy_motion_entry_gc.h"
+
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_1_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_2_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_3_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_4_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_5_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_6_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_7_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_8_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_9_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_10_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_11_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_model_12;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_object_12_model;
+extern NJS_CNK_MODEL white_jungle_patrol_shooter_models_chunk_model_14;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_1;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_11;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_10;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_2;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_13;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_12;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_4;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_3;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_6;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_5;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_7;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_8;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_9;
+
+CCL_INFO ai_enemy_collision_shapes[4] = {
+ASSET_ai_enemy_collision_shapes
+};
+NJS_CNK_MODEL *ai_enemy_chunk_model_pointers[16] = {
+#include "assets/stg04D/ai_enemy_chunk_model_pointers.inc"
+    ai_enemy_chunk_model_pointers_fields_0(&white_jungle_patrol_shooter_models_chunk_object_1_model, &white_jungle_patrol_shooter_models_chunk_object_2_model, &white_jungle_patrol_shooter_models_chunk_object_3_model, &white_jungle_patrol_shooter_models_chunk_object_4_model, &white_jungle_patrol_shooter_models_chunk_object_5_model, &white_jungle_patrol_shooter_models_chunk_object_6_model, &white_jungle_patrol_shooter_models_chunk_object_7_model, &white_jungle_patrol_shooter_models_chunk_object_8_model, &white_jungle_patrol_shooter_models_chunk_object_9_model, &white_jungle_patrol_shooter_models_chunk_object_2_model, &white_jungle_patrol_shooter_models_chunk_object_10_model, &white_jungle_patrol_shooter_models_chunk_object_11_model, &white_jungle_patrol_shooter_models_chunk_model_12, &white_jungle_patrol_shooter_models_chunk_object_12_model, &white_jungle_patrol_shooter_models_chunk_model_14),
+};
+
+/* Existing enemy/quad record definitions; unknown animation controls remain explicit and uncredited. */
+#include <OBJECT/enemy_motion_entry_gc.h>
+
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_1;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_2;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_3;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_4;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_5;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_6;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_7;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_8;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_9;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_10;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_11;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_12;
+extern NJS_MOTION white_jungle_patrol_shooter_models_motion_13;
+
+GC_GolemMotionEntry ai_enemy_resource_descriptor[17] = {
+#include "assets/stg04D/ai_enemy_resource_descriptor.inc"
+    { ai_enemy_resource_descriptor_fields_0(&white_jungle_patrol_shooter_models_motion_1) },
+    { ai_enemy_resource_descriptor_fields_1(&white_jungle_patrol_shooter_models_motion_11) },
+    { ai_enemy_resource_descriptor_fields_2(&white_jungle_patrol_shooter_models_motion_11) },
+    { ai_enemy_resource_descriptor_fields_3(&white_jungle_patrol_shooter_models_motion_10) },
+    { ai_enemy_resource_descriptor_fields_4(&white_jungle_patrol_shooter_models_motion_10) },
+    { ai_enemy_resource_descriptor_fields_5(&white_jungle_patrol_shooter_models_motion_2) },
+    { ai_enemy_resource_descriptor_fields_6(&white_jungle_patrol_shooter_models_motion_13) },
+    { ai_enemy_resource_descriptor_fields_7(&white_jungle_patrol_shooter_models_motion_12) },
+    { ai_enemy_resource_descriptor_fields_8(&white_jungle_patrol_shooter_models_motion_4) },
+    { ai_enemy_resource_descriptor_fields_9(&white_jungle_patrol_shooter_models_motion_4) },
+    { ai_enemy_resource_descriptor_fields_10(&white_jungle_patrol_shooter_models_motion_3) },
+    { ai_enemy_resource_descriptor_fields_11(&white_jungle_patrol_shooter_models_motion_6) },
+    { ai_enemy_resource_descriptor_fields_12(&white_jungle_patrol_shooter_models_motion_5) },
+    { ai_enemy_resource_descriptor_fields_13(&white_jungle_patrol_shooter_models_motion_5) },
+    { ai_enemy_resource_descriptor_fields_14(&white_jungle_patrol_shooter_models_motion_7) },
+    { ai_enemy_resource_descriptor_fields_15(&white_jungle_patrol_shooter_models_motion_8) },
+    { ai_enemy_resource_descriptor_fields_16(&white_jungle_patrol_shooter_models_motion_9) },
+};
+
+char ai_enemy_e_aitex_name[8] __attribute__((aligned(4))) = "E_AITEX";
+char ai_enemy_man_tex_name[7] __attribute__((aligned(4))) = "ManTex";

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_22!.data:0xa1b4c",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_22"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_23!.data:0xa20ac",
+      "format": "asset:Sint16:374",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_23"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_22!.data:0xa1c30",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_death_chamber_stage_vertex_commands_22"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_23!.data:0xa2398",
+      "format": "asset:CnkNormalStream41",
+      "name": "ASSET_death_chamber_stage_vertex_commands_23"
+    }
+  ]
+}

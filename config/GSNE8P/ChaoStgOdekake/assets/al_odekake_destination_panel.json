@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "AL_OdekakeToridasuPortWindowTaskName!.data:0x1744",
+      "format": "asset:u8:27",
+      "name": "ASSET_AL_OdekakeToridasuPortWindowTaskName"
+    }
+  ]
+}

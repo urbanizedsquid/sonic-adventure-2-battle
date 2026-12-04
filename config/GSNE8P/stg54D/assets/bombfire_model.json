@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_bombfire_model_model_polygon_commands!.data:0x16a9d8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_pyramid_cave_2p_bombfire_model_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_bombfire_model_vertex_commands_01!.data:0x16ac04",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_pyramid_cave_2p_bombfire_model_vertex_commands_01"
+    },
+    {
+      "symbol": "grind_race_timed_burst_model_polygon_commands!.data:0x16af28",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_lbl_54_data_16AF28"
+    },
+    {
+      "symbol": "pyramid_cave_2p_bombfire_model_vertex_commands_02!.data:0x16b5a4",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_pyramid_cave_2p_bombfire_model_vertex_commands_02"
+    }
+  ]
+}

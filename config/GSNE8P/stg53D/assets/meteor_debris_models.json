@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_collision_shapes!.data:0xfca0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_collision_shapes"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_points_01!.data:0xe6e4",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_unsigned_words_01!.data:0xe840",
+      "format": "asset:Uint32:29",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_unsigned_words_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_texcoords_01!.data:0xe8b4",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_texcoords_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_byte_stream_01!.data:0xe9e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_byte_stream_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_points_02!.data:0xeaec",
+      "format": "asset:NJS_POINT3:80",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_unsigned_words_02!.data:0xeeac",
+      "format": "asset:Uint32:80",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_unsigned_words_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_texcoords_02!.data:0xefec",
+      "format": "asset:NJS_TEX:84",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_texcoords_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_ginja_materials!.data:0xf17c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_ginja_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_byte_stream_02!.data:0xf1e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_byte_stream_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_byte_stream_03!.data:0xf260",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_byte_stream_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_ninja_materials!.data:0xf3dc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_ninja_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_03_model_mesh_sets_polygon_indices!.data:0xf3f0",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_03_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_points_03!.data:0xf434",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_points_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_vectors!.data:0xf4a0",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_vectors"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_model_01_polygon_commands!.data:0xf580",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_vertex_commands_01!.data:0xf634",
+      "format": "asset:CnkDiffuseStream19",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_model_02_polygon_commands!.data:0xf79c",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_vertex_commands_02!.data:0xf838",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_model_03_polygon_commands!.data:0xf988",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_debris_models_vertex_commands_03!.data:0xfa98",
+      "format": "asset:CnkDiffuseStream11",
+      "name": "ASSET_cosmic_wall_2p_meteor_debris_models_vertex_commands_03"
+    }
+  ]
+}

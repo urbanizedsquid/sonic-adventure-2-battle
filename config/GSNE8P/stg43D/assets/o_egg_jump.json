@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWallSceneDoubleConstant_01!.rodata:0x28",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_CosmicWallSceneDoubleConstant_01"
+    },
+    {
+      "symbol": "CosmicWallSceneDoubleConstant_02!.rodata:0x30",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_CosmicWallSceneDoubleConstant_02"
+    }
+  ]
+}

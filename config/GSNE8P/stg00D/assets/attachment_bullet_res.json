@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_attachment_bullet_resources_signed_halfwords_2!.data:0x51358",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_basic_test_attachment_bullet_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "basic_test_attachment_bullet_resources_vertex_commands_2!.data:0x513a8",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_basic_test_attachment_bullet_resources_vertex_commands_2"
+    }
+  ]
+}

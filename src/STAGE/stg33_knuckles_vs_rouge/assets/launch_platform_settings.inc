@@ -1,0 +1,50 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "assets/stg33D/launch_platform.inc"
+#define LAUNCH_PLATFORM_LEGACY_UV
+#include <common/fragment_collapse.h>
+#define LAUNCH_PAD_RENDER_INFO FragmentCollapseRenderInfo
+#define LAUNCH_PAD_CACHED_MODEL cachedModel
+#define SpringZero KnucklesVsRougeLaunchPlatformFloatValues_01
+#define SpringCollision KnucklesVsRougeLaunchPlatformCollisionShapes_01
+#define SpringTextures radical_highway_spring_textures
+#define SpringBase triple_spring_base_ginja_model
+#define SpringHead triple_spring_head_ginja_model
+#define SpringImpulse KnucklesVsRougeSpringImpulse
+#define SpringDamping KnucklesVsRougeSpringDamping
+#define SpringStiffness KnucklesVsRougeSpringStiffness
+#define DashPadPassesDepth CapturePointPassesDepth
+#define DashPadAnimatedModel dash_pad_animated_chunk_model
+#define DashPadMaterialAnimation KnucklesVsRougeLaunchPlatformUvChangeInfo
+#define DashPadAnimatedTexture dash_pad_animated_texture_list
+#define DashPadBaseTexture dash_pad_base_texture_list
+#define DashPadBaseModel dash_pad_base_chunk_model
+#define DashPadCachedModel KnucklesVsRougeLaunchPlatformFragmentCollapseRenderInfo
+#define DashPadCollision KnucklesVsRougeLaunchPlatformCollisionShapes_02
+#define DashPadUseCachedModel KnucklesVsRougeLaunchPlatformSignedWordStorage
+#define DashPadDepthLimit KnucklesVsRougeDashPadDepthLimit
+#define DashPadZeroVelocity KnucklesVsRougeLaunchPlatformVectors
+#define DashPadZero KnucklesVsRougeLaunchPlatformFloatConstant_01
+#define DashPadDefaultSpeed KnucklesVsRougeLaunchPlatformFloatConstant_02
+#define DashPadDefaultCooldown KnucklesVsRougeLaunchPlatformFloatValues_02
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float KnucklesVsRougeLaunchPlatformFloatValues_01[2] = {
+ASSET_KnucklesVsRougeLaunchPlatformFloatValues_01
+};
+#else
+const float KnucklesVsRougeDashPadDepthLimit =
+ASSET_KnucklesVsRougeDashPadDepthLimit
+;
+const Vec3 KnucklesVsRougeLaunchPlatformVectors = {
+ASSET_KnucklesVsRougeLaunchPlatformVectors
+};
+const float KnucklesVsRougeLaunchPlatformFloatConstant_01 =
+ASSET_KnucklesVsRougeLaunchPlatformFloatConstant_01
+;
+const float KnucklesVsRougeLaunchPlatformFloatConstant_02 =
+ASSET_KnucklesVsRougeLaunchPlatformFloatConstant_02
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float KnucklesVsRougeLaunchPlatformFloatValues_02[2] = {
+ASSET_KnucklesVsRougeLaunchPlatformFloatValues_02
+};
+#endif

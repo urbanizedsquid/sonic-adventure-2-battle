@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_01!.data:0xf7c18",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_02!.data:0xf7f30",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_03!.data:0xf8248",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_04!.data:0xf8560",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_secondary_vectors_04"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "gNinjaBoxAdjacentFaceIndices!.rodata:0x80177110",
+      "format": "asset:Fields_R_A6_R_A4_s32_E_E",
+      "name": "ASSET_gNinjaBoxAdjacentFaceIndices"
+    },
+    {
+      "symbol": "gNinjaBoxFaceVertexIndices!.rodata:0x801770b0",
+      "format": "asset:Fields_R_A6_R_A4_s32_E_E",
+      "name": "ASSET_gNinjaBoxFaceVertexIndices"
+    },
+    {
+      "symbol": "geometry_edge_order!.rodata:0x80177170",
+      "format": "asset:Fields_R_A6_s32_E",
+      "name": "ASSET_geometry_edge_order"
+    }
+  ]
+}

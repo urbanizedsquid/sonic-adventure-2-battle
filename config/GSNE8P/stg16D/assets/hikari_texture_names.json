@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_hikari_texture_names_chunk_model_1_polygon_list!.data:0x8c670",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_wild_canyon_hikari_texture_names_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_hikari_texture_names_chunk_model_2_polygon_list!.data:0x8c8ec",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_wild_canyon_hikari_texture_names_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_hikari_texture_names_vertex_list_1!.data:0x8c728",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_wild_canyon_hikari_texture_names_vertex_list_1"
+    },
+    {
+      "symbol": "wild_canyon_hikari_texture_names_vertex_list_2!.data:0x8c96c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_wild_canyon_hikari_texture_names_vertex_list_2"
+    }
+  ]
+}

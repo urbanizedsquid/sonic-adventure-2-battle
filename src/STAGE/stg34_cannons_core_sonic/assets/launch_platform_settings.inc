@@ -1,0 +1,51 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "assets/stg34D/launch_platform.inc"
+#define LAUNCH_PLATFORM_SPRING_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_CACHE_TYPE s32
+#include <common/model_render_info.h>
+#define LAUNCH_PAD_RENDER_INFO ModelRenderInfo
+#define LAUNCH_PAD_CACHED_MODEL cachedModel
+#define SpringZero CannonsCoreSonicLaunchPlatformFloatValues_01
+#define SpringCollision cannons_core_sonic_launcher_models_collision_shapes
+#define SpringTextures cannons_core_sonic_launcher_models_texture_list
+#define SpringBase cannons_core_sonic_launcher_models_model_02
+#define SpringHead cannons_core_sonic_launcher_models_model_01
+#define SpringImpulse cannons_core_sonic_spring_impulse
+#define SpringDamping cannons_core_sonic_spring_damping
+#define SpringStiffness cannons_core_sonic_spring_stiffness
+#define DashPadPassesDepth CapturePointPassesDepth
+#define DashPadAnimatedModel cannons_core_sonic_dash_pad_models_model_02
+#define DashPadMaterialAnimation cannons_core_sonic_dash_pad_models_chunk_material_animation
+#define DashPadAnimatedTexture cannons_core_sonic_dash_pad_models_texture_list_02
+#define DashPadBaseTexture cannons_core_sonic_dash_pad_models_texture_list_01
+#define DashPadBaseModel cannons_core_sonic_dash_pad_models_model_01
+#define DashPadCachedModel cannons_core_sonic_dash_pad_models_render_info
+#define DashPadCollision cannons_core_sonic_dash_pad_models_collision_shapes
+#define DashPadUseCachedModel cannons_core_sonic_dash_pad_use_cached_model
+#define DashPadDepthLimit CannonsCoreSonicDashPadDepthLimit
+#define DashPadZeroVelocity CannonsCoreSonicLaunchPlatformVectors
+#define DashPadZero CannonsCoreSonicLaunchPlatformFloatConstant_01
+#define DashPadDefaultSpeed CannonsCoreSonicLaunchPlatformFloatConstant_02
+#define DashPadDefaultCooldown CannonsCoreSonicLaunchPlatformFloatValues_02
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float CannonsCoreSonicLaunchPlatformFloatValues_01[2] = {
+ASSET_CannonsCoreSonicLaunchPlatformFloatValues_01
+};
+#else
+const float CannonsCoreSonicDashPadDepthLimit =
+ASSET_CannonsCoreSonicDashPadDepthLimit
+;
+const Vec3 CannonsCoreSonicLaunchPlatformVectors = {
+ASSET_CannonsCoreSonicLaunchPlatformVectors
+};
+const float CannonsCoreSonicLaunchPlatformFloatConstant_01 =
+ASSET_CannonsCoreSonicLaunchPlatformFloatConstant_01
+;
+const float CannonsCoreSonicLaunchPlatformFloatConstant_02 =
+ASSET_CannonsCoreSonicLaunchPlatformFloatConstant_02
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float CannonsCoreSonicLaunchPlatformFloatValues_02[2] = {
+ASSET_CannonsCoreSonicLaunchPlatformFloatValues_02
+};
+#endif

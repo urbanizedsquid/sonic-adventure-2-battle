@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_ggc0155_chunk_object_model_vertex_list!.data:0xd1ad4",
+      "format": "asset:Fields_R_u32_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_sand_ocean_ggc0155_chunk_object_model_vertex_list"
+    },
+    {
+      "symbol": "sand_ocean_ggc0155_chunk_object_model_polygon_list!.data:0xd1988",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_sand_ocean_ggc0155_chunk_object_model_polygon_list"
+    }
+  ]
+}

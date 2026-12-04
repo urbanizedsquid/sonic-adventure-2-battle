@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "family_points_01!.data:0x247e80",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x247e8c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    }
+  ]
+}

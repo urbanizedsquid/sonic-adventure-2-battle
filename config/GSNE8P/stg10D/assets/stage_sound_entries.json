@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_stage_sound_entries_sound_table!.rodata:0x2d8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:13",
+      "name": "ASSET_metal_harbor_stage_sound_entries_sound_table"
+    }
+  ]
+}

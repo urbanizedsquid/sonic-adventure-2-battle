@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceF002EffectAndCollisionSettingsCollisionShapes!.data:0x8ca18",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_MadSpaceF002EffectAndCollisionSettingsCollisionShapes"
+    },
+    {
+      "symbol": "upgrade_item_display_vertical_pulse_scale!.data:0x8ca0c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_display_vertical_pulse_scale"
+    },
+    {
+      "symbol": "upgrade_item_pickup_sound_volume_offset!.data:0x8c9f8",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_pickup_sound_volume_offset"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_start_color!.data:0x8ca10",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_start_color"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_end_color!.data:0x8ca14",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_end_color"
+    }
+  ]
+}

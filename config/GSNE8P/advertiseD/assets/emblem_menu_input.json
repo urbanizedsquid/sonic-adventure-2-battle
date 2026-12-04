@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_emblem_result_exec_name!.data:0x99790",
+      "format": "asset:u8:17",
+      "name": "ASSET_advertise_emblem_result_exec_name"
+    },
+    {
+      "symbol": "advertise_emblem_result_name!.data:0x997a4",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_emblem_result_name"
+    },
+    {
+      "symbol": "emblemChallengeSonicStageList!.data:0x997f0",
+      "format": "asset:int:7",
+      "name": "ASSET_emblemChallengeSonicStageList"
+    },
+    {
+      "symbol": "emblemChallengeKnucklesStageList!.data:0x9980c",
+      "format": "asset:int:6",
+      "name": "ASSET_emblemChallengeKnucklesStageList"
+    },
+    {
+      "symbol": "emblemChallengeTailsWalkerStageList!.data:0x99824",
+      "format": "asset:int:6",
+      "name": "ASSET_emblemChallengeTailsWalkerStageList"
+    },
+    {
+      "symbol": "emblemChallengeShadowStageList!.data:0x9983c",
+      "format": "asset:int:5",
+      "name": "ASSET_emblemChallengeShadowStageList"
+    },
+    {
+      "symbol": "emblemChallengeRougeStageList!.data:0x99850",
+      "format": "asset:int:6",
+      "name": "ASSET_emblemChallengeRougeStageList"
+    },
+    {
+      "symbol": "emblemChallengeEggmanWalkerStageList!.data:0x99868",
+      "format": "asset:int:6",
+      "name": "ASSET_emblemChallengeEggmanWalkerStageList"
+    }
+  ]
+}

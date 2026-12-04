@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_collision_shapes_01!.data:0x8df50",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:8",
+      "name": "ASSET_golem_child_collision_shapes_01"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_02_model_polygon_commands!.data:0x88e50",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_lost_colony_2p_golem_child_02_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_01!.data:0x88f34",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_model_03_polygon_commands!.data:0x89068",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_lost_colony_2p_golem_child_model_03_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_02!.data:0x892c8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_03_model_polygon_commands!.data:0x896cc",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_lost_colony_2p_golem_child_03_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_03!.data:0x897bc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_03"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_04_model_polygon_commands!.data:0x89920",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_lost_colony_2p_golem_child_04_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_04!.data:0x89a04",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_04"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_05_model_polygon_commands!.data:0x89b38",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_lost_colony_2p_golem_child_05_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_05!.data:0x89e80",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_05"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_model_07_polygon_commands!.data:0x8a3bc",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_lost_colony_2p_golem_child_model_07_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_06!.data:0x8a61c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_06"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_06_model_polygon_commands!.data:0x8aa20",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_lost_colony_2p_golem_child_06_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_07!.data:0x8ab10",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_07"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_07_model_polygon_commands!.data:0x8ac74",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_lost_colony_2p_golem_child_07_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_08!.data:0x8aec8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_08"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_08_model_polygon_commands!.data:0x8b224",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_lost_colony_2p_golem_child_08_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_09!.data:0x8b56c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_09"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_model_11_polygon_commands!.data:0x8baa8",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_lost_colony_2p_golem_child_model_11_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_10!.data:0x8bd08",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_10"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_09_model_polygon_commands!.data:0x8c10c",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_lost_colony_2p_golem_child_09_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_11!.data:0x8c414",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_11"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_10_model_polygon_commands!.data:0x8c860",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_lost_colony_2p_golem_child_10_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_12!.data:0x8cddc",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_12"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_11_model_polygon_commands!.data:0x8d480",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_lost_colony_2p_golem_child_11_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_13!.data:0x8d570",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_13"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_12_model_polygon_commands!.data:0x8d6d4",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_lost_colony_2p_golem_child_12_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_14!.data:0x8d7b8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_14"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_model_16_polygon_commands!.data:0x8d8ec",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_lost_colony_2p_golem_child_model_16_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_vertex_commands_15!.data:0x8db4c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_2p_golem_child_vertex_commands_15"
+    }
+  ]
+}

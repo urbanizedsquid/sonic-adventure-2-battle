@@ -1,0 +1,1002 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+stg38D/assets/capture_registry_storage.c:
+	.bss        start:0x000004A8 end:0x000008B0 align:8
+
+
+# Shared stage resource lifecycle and command processing.
+
+stg38D/assets/spark_and_fog_resources.c:
+	.data       start:0x000943C0 end:0x0009442B align:8
+
+STAGE/stg38_cannonscoreknuckles/assets/lens_flare_textures.c:
+	.data       start:0x00094430 end:0x000944DC align:8
+
+stg38D/assets/chao_pipe_models.c:
+	.data       start:0x00099840 end:0x0009A2C0 align:8
+
+STAGE/stg38_cannonscoreknuckles/assets/ginja_ring_and_sikake_models.c:
+	.data       start:0x000A5B60 end:0x000A69F0 align:32
+
+stg38D/assets/item_monitor_models.c:
+	.data       start:0x000A69F0 end:0x000A75B0 align:16
+
+
+
+
+
+
+STAGE/stg38_cannons_core_knuckles/assets/modmod_chunk_models.c:
+	.data       start:0x00000000 end:0x00000568
+
+
+
+STAGE/stg38_cannonscoreknuckles/assets/item_icon_textures.c:
+	.data       start:0x00094128 end:0x00094363 align:8
+
+
+
+STAGE/stg38_cannonscoreknuckles/assets/omochao_models.c:
+	.data       start:0x000C0A40 end:0x000C56D0 align:32
+
+STAGE/stg38_cannonscoreknuckles/assets/savepoint_models.c:
+	.data       start:0x000D0280 end:0x000D2590
+
+
+
+
+STAGE/stg38_cannonscoreknuckles/stage_render_resources.c:
+	.text       start:0x00022538 end:0x00022F3C
+	.rodata     start:0x00000BC0 end:0x00000BE0
+	.bss        start:0x00000938 end:0x0000093C align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+common/rail_enemy.c:
+	.text       start:0x00054188 end:0x00054300
+	.data       start:0x001060E8 end:0x00106104
+
+common/kumi_enemy_texture_tasks.c:
+	.text       start:0x00054300 end:0x0005441C
+
+
+STAGE/shared/reward_trigger_display.c:
+	.text       start:0x00045C98 end:0x00045C9C
+
+
+STAGE/stg38_cannonscoreknuckles/proximity_reward.c:
+	.text       start:0x0003EEA8 end:0x0003EF94
+
+STAGE/stg38_cannonscoreknuckles/goal_ring_with_model_bank.c:
+	.text       start:0x00024334 end:0x00025650
+	.rodata     start:0x00000C30 end:0x00000C88
+	.data       start:0x000A3148 end:0x000A3228 align:8
+	.bss        start:0x00000F88 end:0x00000F8C align:8
+
+
+STAGE/stg38_cannonscoreknuckles/task_light_lifecycle.c:
+	.text       start:0x0000BE68 end:0x0000BFDC
+	.bss        start:0x000004A0 end:0x000004A4 align:8
+
+stg38D/assets/ginja_scene_assets.c:
+	.data start:0x000D62A0 end:0x000D8BC0 align:32
+
+stg38D/assets/pickup_texture_settings.c:
+	.data       start:0x0009D8C8 end:0x0009D93D align:8
+
+stg38D/assets/sdk_scene_assets.c:
+	.data start:0x0009D940 end:0x000A3148 align:8
+
+
+
+stg38D/assets/kd_lk_chunk_models.c:
+	.data       start:0x00000648 end:0x00007700
+
+
+
+
+
+stg38D/assets/miu_texture_names.c:
+	.data       start:0x0003CC40 end:0x0003CCAD align:8
+
+
+
+stg38D/assets/land_scene_models.c:
+	.data start:0x0003CCC0 end:0x000776E4 align:32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg38D/assets/miu_chunk_models.c:
+	.data       start:0x000923A0 end:0x00092C3F align:8
+
+
+
+
+
+
+
+
+
+stg38D/assets/explosion_textures.c:
+	.data start:0x00094020 end:0x000940C8 align:8
+
+stg38D/assets/glint_textures.c:
+	.data start:0x00094368 end:0x000943C0 align:8
+
+
+
+stg38D/assets/rocket_thrust_textures.c:
+	.data start:0x000947B8 end:0x000948A0 align:8
+
+stg38D/assets/snow_textures.c:
+	.data start:0x00094970 end:0x00094A18 align:8
+
+
+
+
+
+stg38D/assets/triple_spring_models.c:
+	.data       start:0x00095440 end:0x00096D7D align:32
+
+
+
+
+stg38D/assets/sand_ocean_chao_key_models.c:
+	.data       start:0x00098F98 end:0x000997A8 align:8
+
+
+
+
+
+stg38D/assets/chao_key_resources.c:
+	.data       start:0x000997E8 end:0x00099840
+
+stg38D/assets/iron_container_resources.c:
+	.data       start:0x0009A2C0 end:0x0009B7A8 align:32
+
+
+
+
+stg38D/assets/placement_target_chunk_models.c:
+	.data       start:0x0009B7C0 end:0x0009D840 align:32
+
+STAGE/stg38_cannonscoreknuckles/modmod.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+
+STAGE/stg38_cannonscoreknuckles/global_light_volume.c:
+	.text       start:0x00000160 end:0x000004AC
+	.data       start:0x00000568 end:0x00000641 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+STAGE/stg38_cannonscoreknuckles/planar_effect_helpers.c:
+	.text       start:0x000004AC end:0x000007E0
+	.rodata     start:0x00000008 end:0x0000000C align:8
+
+STAGE/stg38_cannonscoreknuckles/background_scene_callbacks.c:
+	.text       start:0x00000924 end:0x00000984
+	.text       start:0x00000984 end:0x00002128
+	.rodata     start:0x00000010 end:0x00000080
+	.bss        start:0x00000008 end:0x0000044C align:8
+	.data       start:0x00007700 end:0x00037F90 align:8
+
+
+
+
+STAGE/stg38/fabsf.c:
+	.text       start:0x00002128 end:0x00002130
+
+STAGE/stg38_cannonscoreknuckles/mizugomi.c:
+	.text       start:0x00002130 end:0x00003558
+	.rodata     start:0x00000080 end:0x000000B0
+	.data       start:0x0003CCB0 end:0x0003CCB4 align:8
+
+STAGE/stg38_cannonscoreknuckles/stream.c:
+	.text       start:0x00003558 end:0x00003B8C
+	.rodata     start:0x000000B0 end:0x000000E8
+	.text       start:0x00003B8C end:0x00003C18
+	.data       start:0x000776E8 end:0x00077710 align:8
+
+STAGE/stg38_cannonscoreknuckles/upstream.c:
+	.text       start:0x00003C18 end:0x0000434C
+	.rodata     start:0x000000E8 end:0x00000110
+	.data       start:0x00077710 end:0x00077740 align:8
+	.bss        start:0x00000450 end:0x00000454 align:8
+
+
+STAGE/stg38_cannonscoreknuckles/player_motion_shutdown.c:
+	.text       start:0x0000434C end:0x00004550
+	.data       start:0x00077740 end:0x0007F850 align:8
+
+
+
+STAGE/stg38_cannons_core_knuckles/stage_environment.c:
+	.text       start:0x00004550 end:0x00004E20
+	.rodata     start:0x00000110 end:0x0000014C align:8
+	.data       start:0x0007F850 end:0x00085FA0 align:8
+	.bss        start:0x00000458 end:0x00000460 align:8
+
+STAGE/stg38_cannonscoreknuckles/moving_step.c:
+	.text       start:0x00004E20 end:0x0000643C
+	.rodata     start:0x00000150 end:0x000001A0 align:8
+
+STAGE/stg38_cannonscoreknuckles/block.c:
+	.text       start:0x0000643C end:0x000079AC
+	.rodata     start:0x000001A0 end:0x000001F0 align:8
+
+STAGE/stg38_cannonscoreknuckles/block2.c:
+	.text       start:0x000079AC end:0x00008D60
+	.rodata     start:0x000001F0 end:0x00000230 align:8
+	.data       start:0x00085FA0 end:0x0008611D align:8
+
+STAGE/stg38_cannonscoreknuckles/cc_switch.c:
+	.text       start:0x00008D60 end:0x0000A41C
+	.rodata     start:0x00000230 end:0x000002A4 align:8
+	.bss        start:0x00000460 end:0x00000474 align:8
+	.data       start:0x00086120 end:0x0009239D align:8
+
+STAGE/stg38_cannonscoreknuckles/goal_door.c:
+	.text       start:0x0000A41C end:0x0000AAB0
+	.rodata     start:0x000002A8 end:0x000002C8 align:8
+
+STAGE/stg38_cannonscoreknuckles/clear_switch.c:
+	.text       start:0x0000AAB0 end:0x0000B1E0
+	.rodata     start:0x000002C8 end:0x000003A8 align:8
+
+
+STAGE/stg38_cannonscoreknuckles/segmented_barrier_child.c:
+	.text       start:0x0000B1E0 end:0x0000B24C
+	.bss        start:0x00000498 end:0x000004A0 align:8
+	.text       start:0x0000B24C end:0x0000BE68
+	.rodata     start:0x000003A8 end:0x000003E4
+
+STAGE/shared/task_light_controller.c:
+	.text       start:0x0000BFDC end:0x0000CB80
+	.rodata     start:0x000003E8 end:0x000003F0
+
+
+STAGE/stg38_cannonscoreknuckles/region_query_omochao.c:
+	.text       start:0x00010F04 end:0x00011030
+	.rodata     start:0x000004E0 end:0x000004EC
+	.bss        start:0x000008B0 end:0x000008B4 align:8
+
+common/stage_particle_advance.c:
+	.text       start:0x00011030 end:0x00011100
+
+STAGE/stg38_cannonscoreknuckles/big_splash.c:
+	.text       start:0x00011100 end:0x00011B60
+	.rodata     start:0x000004F0 end:0x00000578
+	.data       start:0x00092C58 end:0x00093A71 align:8
+	.bss        start:0x000008C0 end:0x000008C4 align:8
+
+STAGE/stg38_cannonscoreknuckles/scaled_effect_model.c:
+	.text       start:0x00011B60 end:0x00011C28
+	.rodata     start:0x00000578 end:0x00000580
+
+STAGE/stg38_cannonscoreknuckles/ef_crash3d.c:
+	.text       start:0x00011C28 end:0x00013B64
+	.rodata     start:0x00000580 end:0x000005E4
+	.bss        start:0x000008C8 end:0x000008D0 align:8
+	.data       start:0x00093A78 end:0x00093FE8 align:8
+
+STAGE/stg38_cannonscoreknuckles/falling_particle.c:
+	.text       start:0x00013B64 end:0x00013DC0
+	.rodata     start:0x000005E8 end:0x00000610
+	.data       start:0x00093FE8 end:0x00094020 align:8
+
+STAGE/stg38_cannonscoreknuckles/flash_effect.c:
+	.text       start:0x00013DC0 end:0x0001441C
+	.rodata     start:0x00000610 end:0x00000648
+	.data       start:0x000940C8 end:0x00094128 align:8
+
+common/item_icons.c:
+	.text       start:0x0001441C end:0x00014E90
+	.rodata     start:0x00000648 end:0x00000690
+
+common/spark_particle.c:
+	.text       start:0x00014E90 end:0x0001519C
+	.rodata     start:0x00000690 end:0x000006B8
+
+STAGE/stg38_cannonscoreknuckles/stage_fog_with_manager.c:
+	.text       start:0x0001519C end:0x000158EC
+	.rodata     start:0x000006B8 end:0x000006E0
+	.bss        start:0x000008D0 end:0x000008E8 align:8
+
+
+STAGE/stg38_cannonscoreknuckles/ring_seed_effect.c:
+	.text       start:0x000158EC end:0x00015F94
+	.rodata     start:0x000006E0 end:0x000006FC
+	.bss        start:0x000008E8 end:0x000008F0 align:8
+
+STAGE/stg38_cannonscoreknuckles/flutter_particle.c:
+	.text       start:0x00015F94 end:0x0001684C
+	.rodata     start:0x00000700 end:0x00000748
+
+
+common/collision_volume.c:
+	.text       start:0x0001684C end:0x00016BF0
+	.rodata     start:0x00000748 end:0x00000750
+
+STAGE/stg38_cannonscoreknuckles/sine_particle.c:
+	.text       start:0x00016BF0 end:0x00017258
+	.rodata     start:0x00000750 end:0x00000784
+	.data       start:0x00094748 end:0x000947B8 align:8
+
+STAGE/stg38_cannonscoreknuckles/drift_particle.c:
+	.text       start:0x00017258 end:0x00017A28
+	.rodata     start:0x00000788 end:0x000007C4
+	.data       start:0x000948A0 end:0x00094910 align:8
+
+STAGE/stg38/collision_marker.c:
+	.text       start:0x00017A28 end:0x00017B98
+	.data       start:0x00094910 end:0x00094970
+
+common/snow_particle.c:
+	.text       start:0x00017B98 end:0x000185B0
+	.rodata     start:0x000007C8 end:0x00000808
+
+STAGE/stg38_cannonscoreknuckles/randomized_particle.c:
+	.data       start:0x00094A18 end:0x00094C00 align:8
+	.text       start:0x000185B0 end:0x000189D4
+	.rodata     start:0x00000808 end:0x00000834
+
+
+STAGE/stg38_cannonscoreknuckles/six_point_particle.c:
+	.text       start:0x000189D4 end:0x000191DC
+	.rodata     start:0x00000838 end:0x0000085C
+	.data       start:0x00094C00 end:0x00094C38 align:8
+	.bss        start:0x000008F0 end:0x000008FC align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x000191DC end:0x00019398
+	.rodata     start:0x00000860 end:0x00000888
+
+common/expanding_effect.c:
+	.text       start:0x00019398 end:0x00019694
+	.rodata     start:0x00000888 end:0x000008A8
+
+OBJECT/wphole.c:
+	.text       start:0x00019694 end:0x0001A6D4
+	.rodata     start:0x000008A8 end:0x000008F8
+
+common/stage_message_files.c:
+	.text       start:0x0001A6D4 end:0x0001A878
+
+
+
+STAGE/stg38_cannonscoreknuckles/launch_platform.c:
+	.text       start:0x0001A878 end:0x0001B238
+	.rodata     start:0x000008F8 end:0x00000938
+	.bss        start:0x00000900 end:0x00000904 align:8
+
+
+stg38D/mobile_land_repeat.c:
+	.text       start:0x0001B238 end:0x0001B6BC
+	.rodata     start:0x00000938 end:0x00000954
+
+STAGE/stg38_cannonscoreknuckles/mobile_land_animation.c:
+	.text       start:0x0001B6BC end:0x0001B7BC
+	.data start:0x00096D80 end:0x00096EA0 align:8
+
+STAGE/stg38_cannonscoreknuckles/bubble_effects.c:
+	.text       start:0x0001B7BC end:0x0001D450
+	.rodata     start:0x00000958 end:0x00000A08
+	.data       start:0x00097AA8 end:0x00097BE4 align:8
+	.bss        start:0x00000908 end:0x0000090C align:8
+
+STAGE/stg38_cannonscoreknuckles/bunchin.c:
+	.text       start:0x0001D450 end:0x0001E9A8
+	.rodata     start:0x00000A08 end:0x00000A4C
+	.bss        start:0x00000910 end:0x00000914 align:8
+	.data       start:0x00097C00 end:0x00098F94 align:32
+
+
+common/chao_key_with_pickup_state/chao_key.c:
+	.text       start:0x0001E9A8 end:0x0001F468
+	.rodata     start:0x00000A50 end:0x00000A9C
+	.data       start:0x000997A8 end:0x000997E8 align:8
+	.bss        start:0x00000918 end:0x0000091C align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001F468 end:0x0001F81C
+	.rodata     start:0x00000AA0 end:0x00000AC0
+
+STAGE/stg38_cannonscoreknuckles/falling_reward_box.c:
+	.text       start:0x0001F81C end:0x000200A0
+	.text       start:0x000200A0 end:0x0002018C
+	.rodata     start:0x00000AC0 end:0x00000B08
+	.bss        start:0x00000920 end:0x00000924 align:8
+
+STAGE/shared/iron_container_with_cache/iron_container.c:
+	.text       start:0x0002018C end:0x00020DA4
+	.rodata     start:0x00000B08 end:0x00000B50
+	.bss        start:0x00000928 end:0x0000092C align:8
+
+STAGE/shared/wood_container_with_cache/wood_container.c:
+	.text       start:0x00020DA4 end:0x00021BE8
+	.rodata     start:0x00000B50 end:0x00000BA4
+	.bss        start:0x00000930 end:0x00000934 align:8
+
+common/ring_placement.c:
+	.text       start:0x00021BE8 end:0x00022538
+	.rodata     start:0x00000BA8 end:0x00000BBC
+
+
+STAGE/shared/placement_target.c:
+	.text       start:0x00022F3C end:0x00023960
+	.rodata     start:0x00000BE0 end:0x00000C00
+	.bss        start:0x00000940 end:0x00000F88 align:8
+	.data       start:0x0009D840 end:0x0009D848 align:8
+
+
+STAGE/stg38_cannonscoreknuckles/particle_emitter.c:
+	.text       start:0x00023960 end:0x00024334
+	.rodata     start:0x00000C00 end:0x00000C30
+	.data       start:0x0009D848 end:0x0009D8C4
+
+
+
+
+
+stg38D/assets/hint_box_geometry.c:
+	.data start:0x000A3228 end:0x000A40A0 align:8
+
+
+
+stg38D/assets/city_escape_rotating_platform.c:
+	.data       start:0x000A4108 end:0x000A5B30 align:8
+
+stg38D/assets/kd_platform_and_door_data.c:
+	.data       start:0x000A7F40 end:0x000A9008 align:32
+
+
+
+stg38D/assets/interaction_models.c:
+	.data start:0x000A9020 end:0x000AADB0 align:32
+
+
+
+
+
+STAGE/stg38_cannonscoreknuckles/hint_box.c:
+	.text       start:0x00025650 end:0x00026070
+	.rodata     start:0x00000C88 end:0x00000CB4
+	.data       start:0x000A40A0 end:0x000A4108 align:8
+	.bss        start:0x00000F90 end:0x00000F94 align:8
+
+common/rotating_platform_local_state.c:
+	.text       start:0x00026070 end:0x00026BDC
+	.rodata     start:0x00000CB8 end:0x00000CE0
+	.data       start:0x000A5B30 end:0x000A5B54 align:8
+	.bss        start:0x00000F98 end:0x00000F9C align:8
+
+STAGE/shared/item_growth/ground_item_controller.c:
+	.text       start:0x00026BDC end:0x00027D84
+	.rodata     start:0x00000CE0 end:0x00000D18
+	.bss        start:0x00000FA0 end:0x00000FA4 align:8
+
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x00027D84 end:0x00028900
+	.text       start:0x00028900 end:0x00028A2C
+	.data       start:0x000A75B0 end:0x000A75D8
+	.rodata     start:0x00000D18 end:0x00000D54
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x00028A2C end:0x000296FC
+	.data       start:0x000A75D8 end:0x000A7F30
+	.rodata     start:0x00000D58 end:0x00000D9C
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x000296FC end:0x0002A0B0
+	.rodata     start:0x00000DA0 end:0x00000DEC
+
+STAGE/stg38_cannonscoreknuckles/kd_door.c:
+	.text       start:0x0002A0B0 end:0x0002AACC
+	.rodata     start:0x00000DF0 end:0x00000E28
+
+stg38D/conditional_item.c:
+	.text       start:0x0002AACC end:0x0002ACE4
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002ACE4 end:0x0002BC58
+	.rodata     start:0x00000E28 end:0x00000E58
+
+common/conditional_spring.c:
+	.text       start:0x0002BC58 end:0x0002BF8C
+
+STAGE/stg38_cannonscoreknuckles/kd_warp_hole.c:
+	.text       start:0x0002BF8C end:0x0002D1A8
+	.rodata     start:0x00000E58 end:0x00000E80
+
+common/stage_interaction.c:
+	.text       start:0x0002D1A8 end:0x0002DC0C
+	.rodata     start:0x00000E80 end:0x00000EB0
+
+STAGE/stg38_cannonscoreknuckles/upgrade_item.c:
+	.data       start:0x000AC010 end:0x000C0A38 align:8
+	.text       start:0x0002DC0C end:0x0002FD5C
+	.rodata     start:0x00000EB0 end:0x00000F20
+	.bss        start:0x00000FA8 end:0x00000FB0 align:8
+
+STAGE/stg38_cannons_core_knuckles/omochao.c:
+	.text       start:0x000304B0 end:0x00034BF0
+	.rodata     start:0x00000F20 end:0x00001004
+	.data       start:0x000C56D0 end:0x000C58E8 align:8
+
+
+stg38D/assets/sikake_17_models.c:
+	.data start:0x000C5900 end:0x000C7DA0 align:32
+
+STAGE/stg38_cannonscoreknuckles/fragment_collapse.c:
+	.text       start:0x00034BF0 end:0x000356BC
+	.rodata     start:0x00001008 end:0x00001050
+	.bss        start:0x00000FC0 end:0x00000FC8 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00035718 end:0x000380E4
+	.rodata     start:0x00001050 end:0x000010F0
+	.data       start:0x000C7DA0 end:0x000C9620
+	.bss        start:0x00000FC8 end:0x00000FD8
+
+
+STAGE/stg38_cannonscoreknuckles/launcher_with_collision_presets.c:
+	.text       start:0x000380E4 end:0x00039D48
+	.rodata     start:0x000010F0 end:0x00001188
+	.data       start:0x000C9620 end:0x000CD2EC align:32
+
+stg38D/assets/movable_switch_models.c:
+	.data start:0x000CD300 end:0x000D0168 align:32
+
+stg38D/assets/switch_control_data.c:
+	.data       start:0x000D0168 end:0x000D0220 align:8
+
+
+stg38D/assets/dust_textures.c:
+	.data start:0x000D8BC0 end:0x000D8C60 align:8
+
+
+
+
+common/switch_movable.c:
+	.text       start:0x00039D48 end:0x0003B7EC
+	.rodata     start:0x00001188 end:0x00001218
+
+STAGE/stg38_cannonscoreknuckles/savepoint.c:
+	.text       start:0x0003B9F8 end:0x0003CA88
+	.rodata     start:0x00001218 end:0x0000124C
+	.data       start:0x000D2590 end:0x000D25DC
+	.bss        start:0x00000FD8 end:0x00000FDC align:8
+
+STAGE/stg38_cannonscoreknuckles/rotating_pickup.c:
+	.text       start:0x0003D0EC end:0x0003E598
+	.rodata     start:0x00001250 end:0x000012A0
+
+STAGE/stg38_cannonscoreknuckles/proximity_reward_dispatch.c:
+	.text       start:0x0003E598 end:0x0003E6C4
+
+common/proximity_reward.c:
+	.text       start:0x0003E6C4 end:0x0003EEA8
+	.rodata     start:0x000012A0 end:0x000012CC
+
+common/qfabsf.c:
+	.text       start:0x0003EF94 end:0x0003EFB4
+
+STAGE/stg38_cannonscoreknuckles/movable_skull.c:
+	.text       start:0x0003EFB4 end:0x0003F7EC
+	.rodata     start:0x000012D0 end:0x00001308
+
+stg38D/soap_switch.c:
+	.text       start:0x0003F7EC end:0x0003F9D8
+
+STAGE/stg38_cannonscoreknuckles/solid_box.c:
+	.text       start:0x0003F9D8 end:0x0003FD7C
+	.rodata     start:0x00001308 end:0x00001330
+
+
+OBJECT/o_spring.c:
+	.text       start:0x0003FD7C end:0x00040EA0
+	.rodata     start:0x00001330 end:0x0000138C
+	.bss        start:0x00000FF0 end:0x00000FF4
+
+
+STAGE/stg38_cannonscoreknuckles/smoke_effect.c:
+	.text       start:0x00040EA0 end:0x00042CEC
+	.rodata     start:0x00001390 end:0x00001424
+	.data       start:0x000D8C60 end:0x000D9E1C align:8
+
+STAGE/stg38_cannonscoreknuckles/bouncing_switch.c:
+	.text       start:0x00042CEC end:0x00042D64
+	.text       start:0x00042D64 end:0x0004449C
+	.rodata     start:0x00001428 end:0x000014B0
+
+
+
+
+
+STAGE/stg38_cannonscoreknuckles/spring_player_platform.c:
+	.data       start:0x000D9E20 end:0x000DBB0C align:32
+	.text       start:0x0004449C end:0x000459E4
+	.rodata     start:0x000014B0 end:0x00001510
+	.bss        start:0x00000FF8 end:0x00000FFC align:8
+
+
+
+
+
+STAGE/stg38_cannonscoreknuckles/wsmmls.c:
+	.text       start:0x000459E4 end:0x00045A6C
+
+common/player_reward_trigger.c:
+	.text       start:0x00045A6C end:0x00045C98
+	.rodata     start:0x00001510 end:0x00001518
+
+STAGE/stg38_cannonscoreknuckles/streak.c:
+	.text       start:0x00045C9C end:0x00046250
+	.rodata     start:0x00001518 end:0x00001540
+	.data       start:0x000DBB10 end:0x000DBB1D align:8
+
+
+STAGE/stg38_cannonscoreknuckles/enemy_bomb.c:
+	.text       start:0x00046250 end:0x00047CCC
+	.rodata     start:0x00001540 end:0x000015D4
+	.data       start:0x000DBB20 end:0x000DC790 align:8
+	.bss        start:0x00001000 end:0x00001004 align:8
+
+STAGE/stg38_cannonscoreknuckles/attachment_projectile.c:
+	.text       start:0x00047CCC end:0x00048C6C
+	.rodata     start:0x000015D8 end:0x00001630
+	.bss        start:0x00001008 end:0x0000100C align:8
+	.data       start:0x000DCA20 end:0x000DDB80 align:8
+
+
+
+STAGE/stg38_cannonscoreknuckles/shrinking_sprite.c:
+	.text       start:0x00048C6C end:0x000491DC
+	.rodata     start:0x00001630 end:0x00001670
+	.bss        start:0x00001010 end:0x00001014 align:8
+
+STAGE/stg38_cannonscoreknuckles/enemy_bullet.c:
+	.text       start:0x000491DC end:0x00049F44
+	.rodata     start:0x00001670 end:0x000016B8
+	.data       start:0x000DDB80 end:0x000DDB9C
+	.bss        start:0x00001018 end:0x0000101C align:8
+
+STAGE/stg38_cannonscoreknuckles/enemy_laser.c:
+	.text       start:0x00049F44 end:0x0004ABB4
+	.rodata     start:0x000016B8 end:0x000016F0
+	.bss        start:0x00001020 end:0x00001024 align:8
+	.data       start:0x000DDBA0 end:0x000DDE08 align:8
+
+STAGE/stg38_cannonscoreknuckles/enemy_light_particle_queue.c:
+	.text       start:0x0004ABB4 end:0x0004AED0
+	.rodata     start:0x000016F0 end:0x00001760
+	.bss        start:0x00001028 end:0x00003030 align:8
+
+
+common/fade_sprite.c:
+	.text       start:0x0004AED0 end:0x0004B1C4
+	.rodata     start:0x00001760 end:0x00001784
+
+STAGE/stg38_cannonscoreknuckles/enemy_light_with_texture_task.c:
+	.text       start:0x0004B1C4 end:0x0004B320
+	.bss        start:0x00003030 end:0x00003034 align:8
+
+STAGE/stg38_cannonscoreknuckles/timed_burst.c:
+	.text       start:0x0004B320 end:0x0004C764
+	.text       start:0x0004C764 end:0x0004C890
+	.rodata     start:0x00001788 end:0x00001844
+	.data       start:0x000DE170 end:0x000E00D3 align:8
+	.bss        start:0x00003038 end:0x0000303C align:8
+
+
+
+stg38D/assets/phasing_enemy_models.c:
+	.data       start:0x000E00D8 end:0x000E1FBF align:8
+
+
+
+STAGE/shared/animated_enemy_with_texture_state/animated_enemy.c:
+	.text       start:0x0004C890 end:0x0004C8CC
+	.text       start:0x0004C8CC end:0x0004D6AC
+	.rodata     start:0x00001848 end:0x00001890
+	.data       start:0x000E1FC0 end:0x000E1FDC
+	.bss        start:0x00003040 end:0x00003044 align:8
+
+
+
+
+stg38D/assets/chain_enemy_texture_names.c:
+	.data       start:0x000E1FE0 end:0x000E28A0 align:8
+
+
+
+
+
+
+STAGE/stg38_cannonscoreknuckles/chain_enemy_texture_tasks.c:
+	.text       start:0x0004D6AC end:0x0004D6E8
+
+STAGE/stg38_cannonscoreknuckles/chain_enemy.c:
+	.text       start:0x0004D6E8 end:0x00053EF4
+	.text       start:0x00053EF4 end:0x0005407C
+	.text       start:0x0005407C end:0x00054188
+	.rodata     start:0x00001890 end:0x0000196C
+	.data       start:0x000E28A0 end:0x001060E8 align:8
+
+
+
+
+STAGE/stg38_cannons_core_knuckles/assets/kumi_enemy_guard_model_motion_and_textures.c:
+	.data       start:0x00106108 end:0x00107CD0 align:8
+
+
+stg38D/assets/ground_enemy_texture_models.c:
+	.data       start:0x0010E518 end:0x0011550F align:8
+
+STAGE/stg38_cannonscoreknuckles/kumi_enemy.c:
+	.text       start:0x0005441C end:0x00056848
+	.rodata     start:0x00001970 end:0x00001A0C
+	.data       start:0x0010E4C8 end:0x0010E514 align:8
+
+
+STAGE/shared/textured_ground_enemy_with_texture_state/textured_ground_enemy_local_state.c:
+	.text       start:0x00056848 end:0x00058924
+	.rodata     start:0x00001A10 end:0x00001AE0
+	.data       start:0x00115510 end:0x0011554C
+	.bss        start:0x000030C8 end:0x000030D0 align:8
+
+
+stg38D/assets/patrol_shooter_models_and_motions.c:
+	.data       start:0x00115550 end:0x001250E0 align:8
+
+
+
+common/patrol_shooter_texture_tasks.c:
+	.text       start:0x00058924 end:0x00058960
+
+
+STAGE/stg38_cannonscoreknuckles/patrol_shooter_task.c:
+	.text       start:0x00058960 end:0x0005B3D0
+	.rodata     start:0x00001AE0 end:0x00001BB8
+	.data       start:0x001250E0 end:0x00125138
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg38_cannonscoreknuckles/golem_child.c:
+	.text       start:0x0005B3D0 end:0x0005DF80
+	.text       start:0x0005DF80 end:0x0005E0D0
+	.rodata     start:0x00001BB8 end:0x00001C68
+	.data       start:0x00125138 end:0x0012B710 align:8
+	.bss        start:0x00003108 end:0x00003110 align:8
+
+
+
+stg38D/kyoko_actor.c:
+	.text       start:0x0005E0D0 end:0x000604F4
+	.rodata     start:0x00001C68 end:0x00001D28
+	.data       start:0x0012F0F0 end:0x0012F17C
+
+STAGE/stg38_cannonscoreknuckles/lighting.c:
+	.text       start:0x0000CB80 end:0x00010F04
+	.data       start:0x00092C40 end:0x00092C54 align:8
+	.rodata     start:0x000003F0 end:0x000004DC
+
+STAGE/stg38_cannonscoreknuckles/stage_services.c:
+	.text       start:0x0002FD5C end:0x000304B0
+
+common/message_cycle.c:
+	.text       start:0x0003CA88 end:0x0003D0EC
+
+
+stg38D/assets/sikake_12_13_16_models.c:
+	.data start:0x000D25E0 end:0x000D3F60 align:8
+
+stg38D/assets/gpu_geometry.c:
+	.data       start:0x000D3F60 end:0x000D6168 align:32
+
+
+stg38D/assets/sikake_25_collision_and_textures.c:
+	.data start:0x000D6168 end:0x000D62A0 align:8
+
+stg38D/assets/chunk_models.c:
+	.data start:0x00107CD0 end:0x0010A0F0 align:8
+
+
+stg38D/assets/object_meshes.c:
+	.data       start:0x0010A358 end:0x0010E4C6 align:8
+
+
+
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+# Parent-owned collision lifecycle.
+STAGE/stg38_cannonscoreknuckles/switch_movable.c:
+	.text       start:0x0003B7EC end:0x0003B9F8
+	.data start:0x000D0220 end:0x000D0280 align:8
+
+
+
+
+common/ring_group_binding.c:
+	.text       start:0x000356BC end:0x00035718
+
+common/vib_slight.c:
+	.text       start:0x000007E0 end:0x00000924
+
+stg38D/assets/ring_seed_and_collision_data.c:
+	.data       start:0x000944E0 end:0x000946A0 align:8
+
+stg38D/assets/ring_group_textures.c:
+	.data       start:0x000946A0 end:0x00094748
+
+STAGE/stg38_cannons_core_knuckles/assets/activation_drifting_style.c:
+	.data       start:0x00094CD0 end:0x0009542D
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg38D/assets/ggs0108.c:
+	.data       start:0x0012B710 end:0x0012F0F0 align:8
+
+
+
+
+stg38D/assets/kd_lk_water_mesh.c:
+	.data       start:0x00037F90 end:0x0003CC40 align:8
+
+stg38D/assets/tsuchi_yama_texture.c:
+	.data start:0x00094C38 end:0x00094CCC align:8
+
+stg38D/assets/mobile_land_model.c:
+	.data       start:0x00096EA0 end:0x00097AA8 align:8
+
+
+
+
+stg38D/assets/attachment_flight_and_uv_assets.c:
+	.data start:0x000DC790 end:0x000DCA20 align:8
+
+
+stg38D/assets/expanding_projectile_resources.c:
+	.data       start:0x000DDE08 end:0x000DE170 align:8
+
+stg38D/assets/cannons_core_kumi_texture_models.c:
+	.data start:0x0010A0F0 end:0x0010A358 align:8
+
+
+
+stg38D/assets/interaction_messages.c:
+	.data       start:0x000AADB0 end:0x000AC010 align:8
+
+
+
+
+
+
+
+stg38D/assets/scene_camera_state.c:
+	.bss        start:0x00000478 end:0x00000494 align:8
+
+
+
+
+stg38D/assets/object_fog_state.c:
+	.bss        start:0x000008B8 end:0x000008BC align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg38D/assets/omochao_actor_state.c:
+	.bss        start:0x00000FB0 end:0x00000FC0 align:8
+
+
+
+stg38D/assets/hint_message_cycle_state.c:
+	.bss        start:0x00000FE0 end:0x00000FF0 align:8
+
+
+
+
+
+
+
+
+
+
+stg38D/assets/chain_enemy_storage.c:
+	.bss        start:0x00003048 end:0x000030B0 align:8
+
+stg38D/assets/kumi_texture_task_handles.c:
+	.bss        start:0x000030B0 end:0x000030C4 align:8
+
+
+stg38D/assets/patrol_shooter_state.c:
+	.bss        start:0x000030D0 end:0x00003108 align:8
+
+
+stg38D/assets/kyoko_texture_state.c:
+	.bss        start:0x00003110 end:0x00003114 align:8

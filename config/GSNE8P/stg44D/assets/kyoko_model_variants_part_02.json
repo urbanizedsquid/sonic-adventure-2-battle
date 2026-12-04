@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "madspace_kyoko_model_variants_halfwords_3!.data:0x104b90",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_kyoko_model_variants_part_02_polygon_stream"
+    },
+    {
+      "symbol": "mad_space_kyoko_enemy_chunk_object_04_sibling_object_child_object_child_object_sibling_object_model_vertex_stream!.data:0x104e54",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_kyoko_model_variants_part_02_vertex_stream"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_capture_bullet_textures_and_models_collision_shapes_copy!.data:0xd4384",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_capture_bullet_textures_and_models_collision_shapes_copy"
+    },
+    {
+      "symbol": "pyramid_race_capture_bullet_projectile_chunk_model_polygon_commands!.data:0xd408c",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_47_data_D408C"
+    },
+    {
+      "symbol": "short_pyramid_2p_capture_bullet_textures_and_models_vertex_commands_01!.data:0xd4134",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_short_pyramid_2p_capture_bullet_textures_and_models_vertex_commands_01"
+    },
+    {
+      "symbol": "pyramid_race_capture_bullet_trail_chunk_model_polygon_commands!.data:0xd4260",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_47_data_D4260"
+    },
+    {
+      "symbol": "short_pyramid_2p_capture_bullet_textures_and_models_vertex_commands_02!.data:0xd42b0",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_short_pyramid_2p_capture_bullet_textures_and_models_vertex_commands_02"
+    }
+  ]
+}

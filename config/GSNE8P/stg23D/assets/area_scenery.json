@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stage_resources_uv_program_5!.data:0xda02c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_hidden_base_stage_resources_uv_program_5"
+    }
+  ]
+}

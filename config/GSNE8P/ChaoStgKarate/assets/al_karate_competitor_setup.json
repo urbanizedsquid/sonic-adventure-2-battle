@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkarateAlKarateCompetitorSetupPositions!.data:0x1888",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_ChaostgkarateAlKarateCompetitorSetupPositions"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateCompetitorSetupUnsignedShortValues!.data:0x1118",
+      "format": "asset:u16:224",
+      "name": "ASSET_ChaostgkarateAlKarateCompetitorSetupUnsignedShortValues"
+    }
+  ]
+}

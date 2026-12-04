@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "emblemResultStageLabelDepth!.rodata:0x7c8",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultStageLabelDepth"
+    },
+    {
+      "symbol": "emblemMenuUnitValue!.rodata:0x7cc",
+      "format": "asset:f32",
+      "name": "ASSET_emblemMenuUnitValue"
+    },
+    {
+      "symbol": "emblemMenuZero!.rodata:0x7d0",
+      "format": "asset:f32",
+      "name": "ASSET_emblemMenuZero"
+    },
+    {
+      "symbol": "emblemResultNumericRowDigitSpacing!.rodata:0x7d4",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultNumericRowDigitSpacing"
+    },
+    {
+      "symbol": "emblemResultElapsedTimeOrigin!.rodata:0x7d8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_emblemResultElapsedTimeOrigin"
+    },
+    {
+      "symbol": "emblemResultSaveSummaryOrigin!.rodata:0x7e4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_emblemResultSaveSummaryOrigin"
+    }
+  ]
+}

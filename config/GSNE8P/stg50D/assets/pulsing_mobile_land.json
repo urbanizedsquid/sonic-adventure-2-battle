@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpace2pPulsingMobileLandSeTblValues!.rodata:0x1b0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:13",
+      "name": "ASSET_MadSpace2pPulsingMobileLandSeTblValues"
+    }
+  ]
+}

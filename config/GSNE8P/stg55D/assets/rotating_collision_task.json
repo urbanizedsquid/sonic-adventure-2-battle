@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "LostColony2pRotatingCollisionTaskFloatValues!.rodata:0x140",
+      "format": "asset:float:2",
+      "name": "ASSET_LostColony2pRotatingCollisionTaskFloatValues"
+    }
+  ]
+}

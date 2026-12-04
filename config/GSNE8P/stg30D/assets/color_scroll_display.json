@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ColorScrollOne!.rodata:0x1ac",
+      "format": "asset:f32",
+      "name": "ASSET_ColorScrollOne"
+    }
+  ]
+}

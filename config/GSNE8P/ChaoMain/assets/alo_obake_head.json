@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_ObakeHeadExecutorTaskName!.rodata:0x87a8",
+      "format": "asset:u8:22",
+      "name": "ASSET_ALO_ObakeHeadExecutorTaskName"
+    },
+    {
+      "symbol": "chao_headwear_floor_bounce!.rodata:0x87c8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87C8"
+    },
+    {
+      "symbol": "chao_headwear_held_radius!.rodata:0x87d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87D8"
+    },
+    {
+      "symbol": "chao_headwear_move_offset_y!.rodata:0x87c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87C4"
+    },
+    {
+      "symbol": "chao_headwear_held_rotation_scale!.rodata:0x87d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87D0"
+    },
+    {
+      "symbol": "chao_headwear_gravity!.rodata:0x87c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87C0"
+    },
+    {
+      "symbol": "chao_headwear_contact_shadow_y_offset!.rodata:0x87ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87EC"
+    },
+    {
+      "symbol": "chao_headwear_eggshell_draw_and_shadow_y_offset!.rodata:0x87e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87E8"
+    },
+    {
+      "symbol": "chao_headwear_visibility_radius!.rodata:0x87dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87DC"
+    },
+    {
+      "symbol": "chao_headwear_flagged_draw_y_offset!.rodata:0x87e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87E4"
+    },
+    {
+      "symbol": "alo_obake_head_displayer_float_two!.rodata:0x87e0",
+      "format": "asset:f32",
+      "name": "ASSET_alo_obake_head_displayer_float_two"
+    },
+    {
+      "symbol": "alo_obake_head_executor_float_0_24!.rodata:0x87f4",
+      "format": "asset:f32",
+      "name": "ASSET_alo_obake_head_executor_float_0_24"
+    },
+    {
+      "symbol": "chao_headwear_floor_friction_and_shadow_y_scale!.rodata:0x87cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87CC"
+    },
+    {
+      "symbol": "chao_headwear_water_action_and_shadow_width!.rodata:0x87f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_87F0"
+    },
+    {
+      "symbol": "alo_obake_head_float_zero!.rodata:0x87d4",
+      "format": "asset:f32",
+      "name": "ASSET_alo_obake_head_float_zero"
+    },
+    {
+      "symbol": "alo_obake_head_move_float_0_01!.rodata:0x87f8",
+      "format": "asset:f32",
+      "name": "ASSET_alo_obake_head_move_float_0_01"
+    }
+  ]
+}

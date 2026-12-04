@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_01_model_polygons!.data:0xb13e0",
+      "format": "asset:Sint16:173",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_01_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_02_model_polygons!.data:0xb17a8",
+      "format": "asset:Sint16:223",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_02_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_default_models_04_model_polygons!.data:0xb2008",
+      "format": "asset:Sint16:131",
+      "name": "ASSET_mad_space_2p_ground_enemy_default_models_04_model_polygons"
+    }
+  ]
+}

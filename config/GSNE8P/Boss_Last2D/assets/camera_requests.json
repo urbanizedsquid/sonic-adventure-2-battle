@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2CameraRequestsNjsMkeyA1Values_05!.data:0x2da0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_BossLast2CameraRequestsNjsMkeyA1Values_05"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsVectorKeys_05!.data:0x2cd0",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_BossLast2CameraRequestsVectorKeys_05"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsVectorKeys_06!.data:0x2d30",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_BossLast2CameraRequestsVectorKeys_06"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsNjsMkeyA1Values_01!.data:0x1838",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_BossLast2CameraRequestsNjsMkeyA1Values_01"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsNjsMkeyA1Values_02!.data:0x1848",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_BossLast2CameraRequestsNjsMkeyA1Values_02"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsNjsMkeyA1Values_03!.data:0x2c84",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_BossLast2CameraRequestsNjsMkeyA1Values_03"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsNjsMkeyA1Values_04!.data:0x2c94",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_BossLast2CameraRequestsNjsMkeyA1Values_04"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsVectorKeys_01!.data:0x1018",
+      "format": "asset:NJS_MKEY_F:65",
+      "name": "ASSET_BossLast2CameraRequestsVectorKeys_01"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsVectorKeys_02!.data:0x1428",
+      "format": "asset:NJS_MKEY_F:65",
+      "name": "ASSET_BossLast2CameraRequestsVectorKeys_02"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsVectorKeys_03!.data:0x1884",
+      "format": "asset:NJS_MKEY_F:160",
+      "name": "ASSET_BossLast2CameraRequestsVectorKeys_03"
+    },
+    {
+      "symbol": "BossLast2CameraRequestsVectorKeys_04!.data:0x2284",
+      "format": "asset:NJS_MKEY_F:160",
+      "name": "ASSET_BossLast2CameraRequestsVectorKeys_04"
+    }
+  ]
+}

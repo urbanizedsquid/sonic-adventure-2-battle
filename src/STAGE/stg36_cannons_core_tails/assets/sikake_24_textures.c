@@ -1,0 +1,41 @@
+#include "src/OBJECT/shared/assets/scene/texture_banks/sikake_24_textures.inc"
+#include <include/STAGE/stg17_mission_street/omochao_ribbon.h>
+
+ActorRibbonConfig omochao_ribbon_config = {
+#include "assets/stg36D/omochao_ribbon_config.inc"
+    omochao_ribbon_config_fields_0(&shared_sikake_24_textures_texture_lists)
+};
+
+#include "assets/stg36D/sikake_24_textures.inc"
+
+#define OmochaoFallbackTextureList OmochaoActorTextureList
+#define shared_sikake_24_texture_list shared_sikake_24_textures_texture_lists
+#define shared_actor_clip_texture_tables_texture_lists cannons_core_tails_stage_texture_archives_texture_list_values_pointer_08
+#define omochao_fallback_dialogue_render_bindings omochao_render_bindings
+#define omochao_fallback_dialogue_signed_word_05 omochao_signed_word_01
+#define omochao_fallback_dialogue_signed_word_06 omochao_signed_word_02
+#define stg32_mhsys_name stg36_mhsys_name
+#define omochao_fallback_dialogue_signed_word_07 omochao_signed_word_03
+#define omochao_fallback_dialogue_signed_word_08 omochao_signed_word_04
+#define omochao_fallback_dialogue_signed_word_09 omochao_signed_word_05
+#define omochao_fallback_dialogue_position_y_offset omochao_float_08
+#define omochao_fallback_dialogue_characters omochao_characters_01
+#define omochao_fallback_dialogue_takeoff_vertical_impulse omochao_float_09
+#define omochao_fallback_dialogue_collision_shapes_01 omochao_collision_shapes_01
+#define omochao_fallback_dialogue_collision_shapes_02 omochao_collision_shapes_02
+
+#include "src/STAGE/shared/assets/scene/texture_banks/actor_clipping_actor_clip_texture_tables.inc"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+CCL_INFO omochao_collision_shapes_03[1] = {
+ASSET_omochao_collision_shapes_03
+};
+
+CCL_INFO omochao_collision_shapes_04[1] = {
+ASSET_omochao_collision_shapes_04
+};
+
+u32 omochao_unsigned_word_05 =
+ASSET_omochao_unsigned_word_05
+;

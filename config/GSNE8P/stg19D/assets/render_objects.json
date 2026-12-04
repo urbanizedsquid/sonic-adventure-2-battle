@@ -1,0 +1,424 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_1!.data:0x78c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_1"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_10!.data:0x9ee0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_10"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_11!.data:0xa2dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_11"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_12!.data:0xa32c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_12"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_13!.data:0xa944",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_13"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_14!.data:0xa994",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_14"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_15!.data:0xb054",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_15"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_17!.data:0xbea8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_17"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_18!.data:0xbf50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_18"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_19!.data:0xbfa0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_19"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_2!.data:0x7914",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_2"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_20!.data:0xc1f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_20"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_21!.data:0xca80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_21"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_22!.data:0xcad0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_22"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_23!.data:0xcbe0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_23"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_24!.data:0xcc30",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_24"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_3!.data:0x7a00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_3"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_4!.data:0x8264",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_4"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_7!.data:0x9560",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_7"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_8!.data:0x9db8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_8"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_9!.data:0x9e90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_9"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_13_1_display_list!.data:0xbf00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_15_1_display_list!.data:0xc240",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_16_1_display_list!.data:0xcae0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_16_2_display_list!.data:0xcb80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_1_1_display_list!.data:0x7920",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_1_2_display_list!.data:0x79a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_2_1_display_list!.data:0x7a60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_3_1_display_list!.data:0x82c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_7_1_display_list!.data:0x9e20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_9_1_display_list!.data:0xa340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_9_2_display_list!.data:0xa380",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_11_vertex_arrays_2_components!.data:0xc180",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_11_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_11!.data:0xc138",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_sonic_shadow_render_objects_points_11"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_11!.data:0xc198",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_sonic_shadow_render_objects_textures_11"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_16!.data:0xb770",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_16"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_5!.data:0x8330",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_5"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_materials_6!.data:0x8ad0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_materials_6"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_10_1_display_list!.data:0xa9a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_10_2_display_list!.data:0xa9e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_11_1_display_list!.data:0xb0c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_12_1_display_list!.data:0xb7c0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_14_1_display_list!.data:0xbfc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_14_2_display_list!.data:0xc020",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_17_1_display_list!.data:0xcc40",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_17_2_display_list!.data:0xcd60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_4_1_display_list!.data:0x8380",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_5_1_display_list!.data:0x8b20",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_6_1_display_list!.data:0x95c0",
+      "format": "asset:Uint8:576",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_8_1_display_list!.data:0x9f00",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_meshes_8_2_display_list!.data:0x9fc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_10_vertex_arrays_2_components!.data:0xbc4c",
+      "format": "asset:Uint32:57",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_10_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_12_vertex_arrays_2_components!.data:0xc6e8",
+      "format": "asset:Uint32:85",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_12_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_1_vertex_arrays_2_components!.data:0x7620",
+      "format": "asset:Uint32:67",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_2_vertex_arrays_2_components!.data:0x7f40",
+      "format": "asset:Uint32:81",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_3_vertex_arrays_2_components!.data:0x882c",
+      "format": "asset:Uint32:63",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_4_vertex_arrays_2_components!.data:0x913c",
+      "format": "asset:Uint32:95",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_5_vertex_arrays_2_components!.data:0x9b14",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_5_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_6_vertex_arrays_2_components!.data:0xa1cc",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_6_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_7_vertex_arrays_2_components!.data:0xa6e4",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_7_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_8_vertex_arrays_2_components!.data:0xae04",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_8_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_geometry_model_9_vertex_arrays_2_components!.data:0xb4d8",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_sonic_shadow_render_objects_geometry_model_9_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_1!.data:0x72fc",
+      "format": "asset:NJS_POINT3:67",
+      "name": "ASSET_sonic_shadow_render_objects_points_1"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_10!.data:0xb9a0",
+      "format": "asset:NJS_POINT3:57",
+      "name": "ASSET_sonic_shadow_render_objects_points_10"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_12!.data:0xc2ec",
+      "format": "asset:NJS_POINT3:85",
+      "name": "ASSET_sonic_shadow_render_objects_points_12"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_2!.data:0x7b74",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_sonic_shadow_render_objects_points_2"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_3!.data:0x8538",
+      "format": "asset:NJS_POINT3:63",
+      "name": "ASSET_sonic_shadow_render_objects_points_3"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_4!.data:0x8cc8",
+      "format": "asset:NJS_POINT3:95",
+      "name": "ASSET_sonic_shadow_render_objects_points_4"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_5!.data:0x9874",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_sonic_shadow_render_objects_points_5"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_6!.data:0xa094",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_sonic_shadow_render_objects_points_6"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_7!.data:0xa414",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_sonic_shadow_render_objects_points_7"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_8!.data:0xab34",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_sonic_shadow_render_objects_points_8"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_points_9!.data:0xb238",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_sonic_shadow_render_objects_points_9"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_1!.data:0x772c",
+      "format": "asset:NJS_TEX:86",
+      "name": "ASSET_sonic_shadow_render_objects_textures_1"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_10!.data:0xbd30",
+      "format": "asset:NJS_TEX:78",
+      "name": "ASSET_sonic_shadow_render_objects_textures_10"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_12!.data:0xc83c",
+      "format": "asset:NJS_TEX:129",
+      "name": "ASSET_sonic_shadow_render_objects_textures_12"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_2!.data:0x8084",
+      "format": "asset:NJS_TEX:104",
+      "name": "ASSET_sonic_shadow_render_objects_textures_2"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_3!.data:0x8928",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_sonic_shadow_render_objects_textures_3"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_4!.data:0x92b8",
+      "format": "asset:NJS_TEX:154",
+      "name": "ASSET_sonic_shadow_render_objects_textures_4"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_5!.data:0x9bf4",
+      "format": "asset:NJS_TEX:97",
+      "name": "ASSET_sonic_shadow_render_objects_textures_5"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_6!.data:0xa234",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_sonic_shadow_render_objects_textures_6"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_7!.data:0xa7d4",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_sonic_shadow_render_objects_textures_7"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_8!.data:0xaef4",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_sonic_shadow_render_objects_textures_8"
+    },
+    {
+      "symbol": "sonic_shadow_render_objects_textures_9!.data:0xb5b8",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_sonic_shadow_render_objects_textures_9"
+    }
+  ]
+}

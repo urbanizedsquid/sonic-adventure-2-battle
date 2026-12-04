@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "alMessageWindowFrameDepth!.rodata:0x6240",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageWindowFrameDepth"
+    },
+    {
+      "symbol": "alMessageWindowFrameHeight!.rodata:0x623c",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageWindowFrameHeight"
+    },
+    {
+      "symbol": "alMessageWindowFrameMiddleVStart!.rodata:0x626c",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageWindowFrameMiddleVStart"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameTopVStart!.rodata:0x624c",
+      "format": "asset:f32",
+      "name": "ASSET_message_window_task_name_float_values"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameTopVEnd!.rodata:0x6250",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6250"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameBottomVStart!.rodata:0x625c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_625C"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameBottomVEnd!.rodata:0x6260",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6260"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameLeftUStart!.rodata:0x6244",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6244"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameLeftUEnd!.rodata:0x6248",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6248"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameRightUStart!.rodata:0x6254",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6254"
+    },
+    {
+      "symbol": "chaoMessageWindowFrameRightUEnd!.rodata:0x6258",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6258"
+    }
+  ]
+}

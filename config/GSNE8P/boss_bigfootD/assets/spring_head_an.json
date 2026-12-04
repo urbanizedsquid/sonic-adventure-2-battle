@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_spring_head_and_collision_models_materials!.data:0x85b0c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_big_foot_spring_head_and_collision_models_materials"
+    },
+    {
+      "symbol": "big_foot_spring_head_and_collision_models_model_meshes_1_indices!.data:0x85b20",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_big_foot_spring_head_and_collision_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "big_foot_spring_head_and_collision_models_points!.data:0x85b68",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_big_foot_spring_head_and_collision_models_points"
+    },
+    {
+      "symbol": "big_foot_spring_head_and_collision_models_vectors!.data:0x85bc8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_big_foot_spring_head_and_collision_models_vectors"
+    }
+  ]
+}

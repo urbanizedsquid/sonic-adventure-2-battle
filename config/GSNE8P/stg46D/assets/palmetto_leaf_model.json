@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_palmetto_leaf_model_model_polygons!.data:0x1fc68",
+      "format": "asset:Sint16:432",
+      "name": "ASSET_dry_lagoon_2p_palmetto_leaf_model_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_palmetto_leaf_model_vertices!.data:0x1ffc8",
+      "format": "asset:CnkDiffuseStream88",
+      "name": "ASSET_dry_lagoon_2p_palmetto_leaf_model_vertices"
+    }
+  ]
+}

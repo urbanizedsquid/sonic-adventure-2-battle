@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_stage_sound_bank_sound_table!.rodata:0x3f8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:11",
+      "name": "ASSET_dry_lagoon_stage_sound_bank_sound_table"
+    }
+  ]
+}

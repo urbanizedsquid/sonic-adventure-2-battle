@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_path_bomber_linked_part_vertices!.data:0xdf450",
+      "format": "asset:Fields_R_u32_u16_u16_A56_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_path_bomber_linked_part_vertices"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_linked_part_angle_keys!.data:0xdfa24",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_meteor_herd_path_bomber_linked_part_angle_keys"
+    },
+    {
+      "symbol": "meteor_herd_path_bomber_linked_part_vector_keys!.data:0xdfa54",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_meteor_herd_path_bomber_linked_part_vector_keys"
+    }
+  ]
+}

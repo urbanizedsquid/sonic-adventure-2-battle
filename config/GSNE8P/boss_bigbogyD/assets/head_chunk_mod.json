@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_head_chunk_models_chunk_object_model_polygon_list!.data:0x41250",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_king_boom_boo_head_chunk_models_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_head_chunk_models_vertex_list!.data:0x41350",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_king_boom_boo_head_chunk_models_vertex_list"
+    }
+  ]
+}

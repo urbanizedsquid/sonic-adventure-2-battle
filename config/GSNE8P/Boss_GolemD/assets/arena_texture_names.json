@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_arena_texture_names_geometry_materials_1!.data:0xb9e6c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_egg_golem_arena_texture_names_geometry_materials_1"
+    },
+    {
+      "symbol": "egg_golem_arena_texture_names_geometry_materials_2!.data:0xba164",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_egg_golem_arena_texture_names_geometry_materials_2"
+    },
+    {
+      "symbol": "egg_golem_arena_texture_names_geometry_meshes_1_display_list!.data:0xb9ec0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_golem_arena_texture_names_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_golem_arena_texture_names_geometry_object_model_vertex_arrays_2_components!.data:0xb9dec",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_egg_golem_arena_texture_names_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_golem_arena_texture_names_points_1!.data:0xb9d8c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_egg_golem_arena_texture_names_points_1"
+    },
+    {
+      "symbol": "egg_golem_arena_texture_names_textures_1!.data:0xb9e0c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_egg_golem_arena_texture_names_textures_1"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_meshes_1_display_list!.data:0xba1c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_golem_arena_texture_names_points_2!.data:0xb9f6c",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_egg_golem_arena_texture_names_points_2"
+    },
+    {
+      "symbol": "egg_golem_arena_texture_names_textures_2!.data:0xba09c",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_egg_golem_arena_texture_names_textures_2"
+    },
+    {
+      "symbol": "egg_golem_ninja_vertex_assets_geometry_model_vertex_arrays_2_components!.data:0xba050",
+      "format": "asset:Uint32:19",
+      "name": "ASSET_egg_golem_ninja_vertex_assets_geometry_model_vertex_arrays_2_components"
+    }
+  ]
+}

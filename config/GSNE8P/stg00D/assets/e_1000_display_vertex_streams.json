@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_scene_chunk_children_chunk_object_1_model_vertices!.data:0xc4940",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_basic_test_scene_chunk_children_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_children_chunk_object_2_model_polygons!.data:0xc4b04",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_basic_test_scene_chunk_children_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_children_chunk_object_2_model_vertices!.data:0xc4d4c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_basic_test_scene_chunk_children_chunk_object_2_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,2734 @@
+Sections:
+	.init       type:code align:4
+	.text       type:code align:16
+	.ctors      type:rodata align:32
+	.dtors      type:rodata align:32
+	.rodata     type:rodata align:32
+	.data       type:data align:8
+	.bss        type:bss align:64
+	.sdata      type:data align:4
+	.sbss       type:bss align:32
+	.sdata2     type:rodata align:16
+
+
+
+# Original unit src/OBJECT/main_bss_followup_gc/f000ch.c; typed stock Raw and final ELF exports exact.
+MAIN/player_transform_history.c:
+	.sdata2     start:0x803B0100 end:0x803B0108 align:8
+	.sbss       start:0x803ADB30 end:0x803ADB36 align:8
+    .text       start:0x800C6860 end:0x800C718C
+	.bss        start:0x80208B30 end:0x8020C5A0
+
+# Original unit src/OBJECT/main/data100/player_position_history.c; typed stock Raw and final ELF exports exact.
+
+# Original unit src/OBJECT/main/data100/player_angle_history.c; typed stock Raw and final ELF exports exact.
+
+# Original unit src/OBJECT/main/data100/collision_pool.c; typed stock Raw and final ELF exports exact.
+
+# Original unit src/OBJECT/main/data100/collision_triangle_cache.c; typed stock Raw and final ELF exports exact.
+
+# Original unit src/OBJECT/main/data100/collision_results.c; typed stock Raw and final ELF exports exact.
+
+
+# Section-start collision group: CCL searches/dispatcher/initializers share state
+# and the 0x803AE520..0x803AE5C8 scalar pool across the task-window endpoint.
+# CCL_Init ends at 0x8000FA04; the next destructor belongs to cartAWindowExec
+# (string 0x801731C8, registered by fn_8000FBFC), with a new pool at 0x803AE5C8.
+MAIN/c_colli.c:
+	.bss        start:0x801DE600 end:0x801E33B0 align:8
+	.sbss       start:0x803AD7A0 end:0x803AD7C4 align:8
+	.rodata     start:0x80173180 end:0x801731C8 align:8
+	.text       start:0x80005500 end:0x8000FA04
+	.data       start:0x8017AAE0 end:0x8017BE10
+	.sdata2     start:0x803AE520 end:0x803AE5C4 align:8
+
+# cartAWindowExec callbacks (string 0x801731C8) share HUD renderers and pool
+# 0x803AE5C8..0x803AE62C through fn_80010CC4; the next group owns music state.
+MAIN/hud.c:
+	.sdata      start:0x803AD2C0 end:0x803AD340 align:8
+	.rodata     start:0x801731C8 end:0x801734F8 align:8
+	.data       start:0x8017BE10 end:0x8017C7A0 align:8
+	.text       start:0x8000FA04 end:0x80010DB8
+	.sdata2     start:0x803AE5C8 end:0x803AE6E8 align:8
+
+# Filename comparator feeds music table 0x80180FA0; JingleTask/ADX_TaskLoop
+# strings and shared state 0x803AD7C8..0x803AD7D4 tie this audio group together.
+MAIN/assets/music_filenames.c:
+	.rodata     start:0x80173538 end:0x80173F08 align:8
+	.data       start:0x80180FA0 end:0x80181210 align:8
+
+MAIN/bgm.c:
+	.sdata      start:0x803AD340 end:0x803AD354 align:8
+	.rodata     start:0x801734F8 end:0x80173538 align:8
+	.sbss       start:0x803AD7C8 end:0x803AD7D8 align:8
+	.bss        start:0x801E33B0 end:0x801E4A34 align:8
+	.text       start:0x80010DB8 end:0x80012EA4
+
+# New zero/one/sqrt/angle pool at 0x803AE6E8..0x803AE710, shared by these
+# vector/orientation helpers after the final audio callback at 0x80012EA0.
+MAIN/geometry.c:
+	.text       start:0x80012EA4 end:0x80013944
+	.sdata2     start:0x803AE6E8 end:0x803AE718
+
+# ChaosDrive string 0x80173F5C, registered task callbacks and new pool at
+# 0x803AE718; conservatively retain the adjacent drawing helpers in this group.
+
+
+MAIN/field_draw.c:
+	.text       start:0x8001451C end:0x8001475C
+	.sdata2     start:0x803AE768 end:0x803AE774
+	.data       start:0x80183730 end:0x8018580C align:8
+
+MAIN/chaos_drive.c:
+	.rodata     start:0x80173F08 end:0x80173F67 align:8
+	.text       start:0x80013944 end:0x8001451C
+	.sdata2     start:0x803AE718 end:0x803AE768
+	.data       start:0x80181210 end:0x8018372C
+	.sdata      start:0x803AD358 end:0x803AD368
+
+# New viewport pool at 0x803AE778; shared state 0x801E4A38 and _nj_screen_
+# continues through 0x80014CD8; 0x80014D7C starts the DrawLine3DExec task group.
+MAIN/viewport.c:
+	.data       start:0x80185810 end:0x80185830 align:8
+	.sbss       start:0x803AD7D8 end:0x803AD7DC align:8
+	.bss        start:0x801E4A38 end:0x801E4AB8 align:8
+	.text       start:0x8001475C end:0x80014D7C
+	.sdata2     start:0x803AE778 end:0x803AE7A8 align:8
+
+# Viewport predecessor ends 0x80014D7C. New DrawLine3DExec task string
+# 0x80173F68, private task slots 0x80185830 and pool 0x803AE7A8 (1.0f)
+# distinguish the line renderer from viewport state at 0x801E4A38/AE780.
+MAIN/draw_line3d.c:
+	.sdata2     start:0x803AE7A8 end:0x803AE7AC align:8
+	.sbss       start:0x803AD7E0 end:0x803AD7E4 align:8
+	.data       start:0x80185830 end:0x80185850 align:8
+	.text       start:0x80014D7C end:0x80015730
+	.rodata     start:0x80173F68 end:0x80173F78
+
+# EnemyBallExec factory starts 0x80015730 (string 0x80173FB4) with local
+# callbacks 15884/15888/1594C. Shared 0x803AE7B0..AE868 controls connect
+# later dmyEnemy and enemy-control helpers; do not split that shared pool.
+# Animation fn_80015C40 owns the 12-slot 80185AEC..80185B1C table.
+# Its 0.1/zero/one/conversion literals lie at AE7B8/AE7C0/AE7D4/AE7D8.
+
+MAIN/enemy.c:
+	.rodata     start:0x80173F78 end:0x80173FCD align:8
+	.text       start:0x80015730 end:0x80018F90
+	.data       start:0x80185850 end:0x80185B1C align:8
+	.sdata2     start:0x803AE7B0 end:0x803AE86C align:8
+	.bss        start:0x801E4AB8 end:0x801E4BB8 align:8
+	.sbss       start:0x803AD7E8 end:0x803AD7EE align:8
+
+# Extra_Exec factory at 19CCC installs reset 18F90 and exec 19700, with
+# the new zero/one pool AE878/AE8A0 and shared list 0x801E4BB8. Include
+# character-type helper 19D20 used by Extra_Get and its siblings; 19D78
+# begins the separate ActiveSubprg/OSUnlink loader state and prefix pool.
+# The item display uses the 25 texture IDs at 80173FD0 and its task creator uses the following Extra_Exec name.
+MAIN/extra.c:
+	.sbss       start:0x803AD7F0 end:0x803AD7F4 align:8
+	.text       start:0x80018F90 end:0x80019D78
+	.rodata     start:0x80173FD0 end:0x80174040 align:8
+	.data       start:0x80185B20 end:0x801871CC align:8
+	.sdata2     start:0x803AE870 end:0x803AE8D0 align:8
+	.bss        start:0x801E4BB8 end:0x801E4E50 align:8
+
+# ActiveSubprg callbacks and OSLink/OSUnlink use loader state AD7F8..AD814.
+# CHAOMAIN/string base 0x80174040 and suffix pool AE8F8..AE944 connect
+# the stage/character loaders through fn_8001ACAC. At 1ADD4, new state
+# initialization starts at 0x801E4E50/0x801E50B4 instead of the REL buffers.
+
+
+MAIN/subprogram.c:
+	.sdata2     start:0x803AE8D0 end:0x803AE950 align:8
+	.sbss       start:0x803AD7F8 end:0x803AD818 align:8
+	.rodata     start:0x80174040 end:0x80174160 align:8
+	.data       start:0x801871D0 end:0x801872E8 align:8
+	.text       start:0x80019D78 end:0x8001AE9C
+	.bss        start:0x801E4E50 end:0x801E52B4 align:8
+
+# Initializers/getters at 1ADD4 feed the stage state machine at 1F368;
+# pfo->exec.subprgmanager (string 0x8017416C) and PRESSSTART (0x80174190)
+# tie the callbacks and transition helpers together. Shared scalar pool
+# AE960..AEA00 includes zero/one AE970/AE974 across rendering and spawning.
+# Keep that group past the provisional 1F368 endpoint. At 21C4C, the new
+# controller block 0x801E5310/0x801E5348 and small state AD860..AD89C begin;
+# its analog helper 22048 uses a separate zero/one pool AEA08/AEA34.
+
+MAIN/subprogram_manager.c:
+	.sdata      start:0x803AD368 end:0x803AD374
+	.sbss       start:0x803AD818 end:0x803AD85C align:8
+	.bss        start:0x801E52B8 end:0x801E5310 align:8
+	.text       start:0x8001AE9C end:0x80021C4C
+	.sdata2     start:0x803AE950 end:0x803AEA04 align:8
+	.data       start:0x801872E8 end:0x801950E8 align:8
+	.rodata     start:0x80174160 end:0x8017419B align:8
+
+# Game startup installs this SavedState. The controller code that follows pools
+# its seven arrays from the independently addressed 0x801E5348 base.
+
+MAIN/saved_state.c:
+    .text       start:0x80021C4C end:0x80021C5C
+    .bss        start:0x801E5310 end:0x801E5348 align:8
+	.sbss       start:0x803AD860 end:0x803AD864 align:8
+
+MAIN/pad_read.c:
+	.data       start:0x801950E8 end:0x8019512C align:8
+	.sdata      start:0x803AD378 end:0x803AD390
+	.bss        start:0x801E5348 end:0x801E55F8 align:8
+	.sdata2     start:0x803AEA08 end:0x803AEA48 align:8
+	.text       start:0x80021C5C end:0x80022EE0
+	.sbss       start:0x803AD868 end:0x803AD89A align:8
+
+# Retrace waits/reset/init/callback share the new timer state AD8A0..AD8B0.
+# Initializer 22F08 installs 22F5C with VISetPostRetraceCallback; the four
+# functions are distinct from pad modes and the following land buffers.
+MAIN/retrace.c:
+	.text       start:0x80022EE0 end:0x80022F90
+	.sbss       start:0x803AD8A0 end:0x803AD8B4 align:8
+
+# New angle/zero pool AEA48/AEA50 and state AD8B8..AD91C identify land;
+# BSS 0x801E55F8/0x801E5624 precedes the next GX light records. The
+# LandManager task uses string 0x801741A0. Include LandChangeLandTable
+# and its allocation/free helpers through 24BF4, past nominal 24964.
+# At 24CB8, GX light setup starts BSS 0x801E5630/0x801E5870 and zero AEAA0.
+# The bitmap loader selects its palette through the 25-entry switch at 80195130.
+# The local 32-byte land table is followed by both public 12-byte gravity vectors.
+MAIN/land_manager.c:
+	.data       start:0x80195130 end:0x80195194 align:8
+	.sbss       start:0x803AD8B8 end:0x803AD920 align:8
+	.sdata      start:0x803AD390 end:0x803AD3A8
+	.text       start:0x80022F90 end:0x80024CB8
+	.sdata2     start:0x803AEA48 end:0x803AEA98
+	.bss        start:0x801E55F8 end:0x801E5630 align:8
+	.rodata     start:0x801741A0 end:0x801741AC align:8
+
+# Fresh zero/one pool AEAA0/AEAA4 and material/light state 801E5630/801E5870,
+# AD920..AD927 distinguish these GX-light setters from the preceding land
+# manager.
+MAIN/lighting.c:
+	.sbss       start:0x803AD920 end:0x803AD928 align:8
+	.bss        start:0x801E5630 end:0x801E59F0 align:8
+	.text       start:0x80024CB8 end:0x80025140
+	.sdata2     start:0x803AEA98 end:0x803AEAB4 align:8
+
+# miniEventExec string 801741DC, EVENT prefix AEAC8 and event state
+# AD928..AD944 tie the adjacent callbacks/loaders together; next group starts
+# Minimal pools/tasks.
+
+MAIN/mini_event.c:
+	.sdata      start:0x803AD3A8 end:0x803AD3B4
+    .rodata     start:0x801741B0 end:0x80174238 align:8
+	.bss        start:0x801E59F0 end:0x801E5B88 align:8
+	.sdata2     start:0x803AEAB8 end:0x803AEAE0 align:8
+	.text       start:0x80025140 end:0x80025C7C
+	.sbss       start:0x803AD928 end:0x803AD948 align:8
+
+# Minimal_Exec, MinimalCaptureEffect_Exec and MinimalCounterExecutor strings
+# plus MINIMAL_%s.PRS tie this group to 801E5B88/AD948 and shared AEB60..AEC08
+# scalar controls.
+
+
+MAIN/minimal.c:
+	.sbss       start:0x803AD948 end:0x803AD949 align:8
+	.sdata      start:0x803AD3B8 end:0x803AD3C0 align:8
+	.sdata2     start:0x803AEAE0 end:0x803AEC0C
+	.data start:0x80195198 end:0x80195F90 align:8
+	.bss start:0x801E5B88 end:0x801E5BD8 align:8
+	.text       start:0x80025C7C end:0x80027C2C
+	.rodata     start:0x80174238 end:0x801742D0 align:8
+
+# New zero and double sqrt constants AEC10/AEC18/AEC20 start the math/control
+# helpers; shared constants and callbacks continue through
+# VectorAngle/Control3D/advance helpers, so retain this conservative larger
+# group.
+MAIN/control3d.c:
+	.sbss       start:0x803AD950 end:0x803AD95C align:8
+	.sdata      start:0x803AD3C0 end:0x803AD3FC
+	.data       start:0x80195F90 end:0x801960E8 align:8
+	.text       start:0x80027C2C end:0x8002BB5C
+	.sdata2     start:0x803AEC10 end:0x803AED58 align:8
+
+# MissionWindow/MissionMessageDisplayerExecutor and EX_MISSION strings, new
+# AED78/AED7C zero/one pool and state AD960..AD966 connect window drawing and
+# message loading.
+MAIN/mission_message.c:
+	.sbss       start:0x803AD960 end:0x803AD968 align:8
+	.text       start:0x8002BB5C end:0x8002CB88
+	.sdata2     start:0x803AED58 end:0x803AEDD8 align:8
+	.data       start:0x801960E8 end:0x801964D0 align:8
+	.rodata     start:0x801742D0 end:0x8017430B align:8
+
+# New zero/one pool AEDD8/AEDDC feeds the named motion accessors/link helpers
+# through MotionControl and MotionInit; D8E0 is the existing adv2_move
+# boundary.
+MAIN/motion.c:
+	.text       start:0x8002CB88 end:0x8002D8E0
+	.data       start:0x801964D0 end:0x801964F0
+	.sdata2     start:0x803AEDD8 end:0x803AEDFC
+
+chao/adv2/adv2_move.c:
+	.text       start:0x8002D8E0 end:0x8002F628
+	.sdata2     start:0x803AEE00 end:0x803AEE6C
+	.rodata     start:0x80174310 end:0x80174340 align:8
+
+# Pointer-base fixups for motion tracks and recursive model/child/sibling
+# trees occupy two leaf/recursive helpers after adv2_move; the next code
+# starts VibTask and controller-motor state.
+Ninja/ninja_relocation.c:
+	.text       start:0x8002F628 end:0x8002FEEC
+	.data       start:0x801964F0 end:0x80196500 align:8
+    .rodata     start:0x80174340 end:0x80174350 align:8
+	.sdata2     start:0x803AEE70 end:0x803AEE88 align:8
+
+# VibTask string at 0x803AEE80, controller slots 0x801E5358/table 0x80174340,
+# PADControlMotor calls and shared FCE0/FDCC/FE70 callbacks identify the
+# rumble group.
+
+# late_DrawModel and epTaskExec/ParticleCoreTask strings share deferred-render
+# state AD968..AD99C and pool AEE88..AEEA0 across model and particle helpers.
+# Keep this large callback/helper closure intact; 345D0 starts a fresh player-
+# position pool.
+MAIN/late_draw.c:
+	.sbss       start:0x803AD968 end:0x803AD9A0 align:8
+	.bss        start:0x801E5BD8 end:0x801E5C48 align:8
+	.sdata      start:0x803AD400 end:0x803AD408
+	.data       start:0x80196500 end:0x80196548 align:8
+    .rodata     start:0x80174350 end:0x80174370 align:8
+	.text       start:0x8002FEEC end:0x800345D0
+	.sdata2     start:0x803AEE88 end:0x803AEEA8 align:8
+
+# Fresh zero/one pool 0x803AEEAC/0x803AEEB0 and controls through AEEF0
+# accompany SetVelocityP and shared 35518/35618/35750 player helpers. At
+# 35814, new visual-task controls and data 0x80196548 begin.
+MAIN/player_position.c:
+	.text       start:0x800345D0 end:0x80035814
+	.sdata2     start:0x803AEEA8 end:0x803AEEF8 align:8
+	.sdata      start:0x803AD408 end:0x803AD410
+
+# Visual task 35814 and adjacent 0x3C-work factory 35A08 use distinct
+# AEEF4..AEF08 controls and the exec string. Conservatively retain both before
+# the new OSGetTick timer state; the factory callback is supplied by callers.
+MAIN/task_effect.c:
+	.text       start:0x80035814 end:0x80035A7C
+	.data       start:0x80196548 end:0x80196578 align:8
+	.sdata2     start:0x803AEEF8 end:0x803AEF0D align:8
+
+# OSGetTick helpers share new AD9A0..AD9A8 timer state and 1000/60 constants
+# at 0x803AEF10/0x803AEF14 through 35C10. At 35C54, a separate
+# CCL_IsHitPlayer/IsThisTaskPlayer group starts.
+MAIN/frame_timer.c:
+	.text       start:0x80035A7C end:0x80035C54
+	.sdata2     start:0x803AEF10 end:0x803AEF20
+	.sbss       start:0x803AD9A0 end:0x803AD9AC
+
+# CCL/player helpers begin after the OSGetTick timer state. Retain this larger
+# group: shared zero/one EF28/EF58 and player state 801E5C48 continue through
+# motion allocation/PLCOMMTN.PRS (80174414) and the final angle helper 5071C.
+# At 50844, fresh zero/one AF140/AF148, data 80197400 and psExecuteFlute
+# (80174428) start a new task group. Nominal 3D678/43600 are internal helpers.
+# Complete compiler switch tables and scalar pool; all consumers are in this TU.
+MAIN/player_common.c:
+	.text       start:0x80035C54 end:0x80050844
+	.rodata     start:0x80174370 end:0x80174428 align:8
+	.data       start:0x80196578 end:0x80197400 align:8
+	.bss        start:0x801E5C48 end:0x801E77A8 align:8
+	.sdata      start:0x803AD410 end:0x803AD420 align:8
+	.sbss       start:0x803AD9B0 end:0x803AD9D8 align:8
+	.sdata2     start:0x803AEF20 end:0x803AF13C align:8
+
+# psExecuteFlute/psExecuteNote and pose-task strings 80174428..801744AC,
+# shared zero/one AF140/AF148 and controls through AF20C bind this player
+# helper group. Its last movement helper ends at 57160; save snapshots then
+# introduce 801E7820/801EACC0 and AD9E8 instead of the player task state.
+
+
+MAIN/player_sub.c:
+	.rodata     start:0x80174428 end:0x801744D8 align:8
+	.text       start:0x80050844 end:0x80057160
+	.data       start:0x80197400 end:0x801B33C4 align:8
+	.sdata2     start:0x803AF140 end:0x803AF210 align:8
+	.bss        start:0x801E77A8 end:0x801E77D8 align:8
+	.sbss       start:0x803AD9D8 end:0x803AD9E8 align:8
+
+# Snapshot restore at 57160 copies 0x34A0 bytes from 801EACC0 to
+# 801E7820; initializer 57228 clears staging records at 801F2340.
+# Shared card/record helpers use SONIC2B__S01/D01 at
+# 801B33C8/801B33D8 and the AF210..AF218 pool. Keep the 5A510 record
+# helpers and save/card callbacks through 5BCDC together. At 5C460, new
+# zero/one AF220/AF224 and angle/conversion doubles AF228/AF230 start
+# independent path/vector helpers, after the save helper ends at 5C460.
+MAIN/save_data.c:
+	.text       start:0x80057160 end:0x8005C460
+	.rodata     start:0x801744D8 end:0x801744F7 align:8
+	.data       start:0x801B33C8 end:0x801B34C8 align:8
+	.sdata      start:0x803AD420 end:0x803AD438 align:8
+	.sbss       start:0x803AD9E8 end:0x803AD9F0 align:8
+	.sdata2     start:0x803AF210 end:0x803AF220 align:8
+	.bss        start:0x801E7820 end:0x801F2340 align:8
+
+# Fresh zero/one pool 0x803AF220/0x803AF224 ties the path/point queries to
+# ManagePath (0x801744F8) and task slot 0x803AD9F0. Keep its constructor,
+# executor and destructor with the path helpers; 5D198 starts the status pool.
+
+MAIN/path.c:
+	.rodata     start:0x801744F8 end:0x80174503 align:8
+	.text       start:0x8005C460 end:0x8005D198
+	.sdata2     start:0x803AF220 end:0x803AF238 align:8
+	.sbss       start:0x803AD9F0 end:0x803AD9F4 align:8
+
+# DisplayTotalRings (0x80174528), boss/timer/ScoreWindow strings and data
+# 0x801B34C8 share the new 0x803AF23C zero/AF288 one status/score/ring pool.
+# Retain the stage-table tail past nominal 601AC. At 65048, set%04d at
+# 0x803AF360 and the 65048/651EC file-loading/merging closure begin.
+# Seventeen private switch tables contain 219 targets within this unit.
+# The contiguous tail also owns the fade quad, sequence commands and events.
+MAIN/stage_effect_callbacks.c:
+	.bss        start:0x801E77D8 end:0x801E7820 align:8
+
+
+
+MAIN/save_working_payload.c:
+	.bss        start:0x801F2340 end:0x801F57E0 align:8
+
+
+MAIN/stage_status.c:
+	.sbss       start:0x803AD9F8 end:0x803ADA08 align:8
+	.sdata      start:0x803AD438 end:0x803AD460 align:8
+	.text       start:0x8005D198 end:0x8006462C
+	.rodata     start:0x80174508 end:0x8017463B align:8
+	.data       start:0x801B34C8 end:0x801B5A28 align:8
+	.sdata2     start:0x803AF238 end:0x803AF360 align:8
+	.bss        start:0x801F57E0 end:0x801F5958 align:8
+
+# The fade routines start at 8006462C. Their quad begins a new .data pool
+# after the AddNumRing jump tables. The transition commands use the final four BSS words.
+MAIN/stage_transition.c:
+	.sdata      start:0x803AD460 end:0x803AD464 align:8
+	.text       start:0x8006462C end:0x80065048
+	.data       start:0x801B5A28 end:0x801B626C align:8
+	.bss        start:0x801F5958 end:0x801F5968 align:8
+
+# Set-file loading/merging starts at set%04d (0x803AF360), after stage_status.
+# Filenames 0x80174640, SetObject 0x80174688, flags/range helpers and manager
+# state 0x801F5968/0x803ADA08..0x803ADA2C group the remaining SET block.
+# Stage-status fn_80064F08 still bridges into those manager globals.
+
+MAIN/set_manager.c:
+	.sdata      start:0x803AD468 end:0x803AD46C align:8
+	.bss        start:0x801F5968 end:0x801FB958 align:8
+	.text       start:0x80065048 end:0x80066484
+	.sdata2     start:0x803AF360 end:0x803AF37C
+	.sbss       start:0x803ADA08 end:0x803ADA30
+	.rodata     start:0x80174640 end:0x80174692 align:8
+
+# New texture/projection state 0x803ADA30/0x803ADA32 and matrices/buffers
+# 0x801FB958/0x801FC158 begin after SetObject. Keep projection with shadow
+# queries: shared one/zero pool 0x803AF380/0x803AF384 reaches GetShadowPos.
+# 0x80067C94 starts audio state 0x803ADA38 and its separate 0x803AF3B8 pool.
+MAIN/shadow.c:
+	.data       start:0x801B6270 end:0x801B6458 align:8
+	.bss        start:0x801FB958 end:0x801FC1F8
+	.sdata2     start:0x803AF380 end:0x803AF3B8 align:8
+	.text       start:0x80066484 end:0x80067C94
+	.rodata     start:0x80174698 end:0x801746A4 align:8
+	.sdata      start:0x803AD470 end:0x803AD478
+	.sbss       start:0x803ADA30 end:0x803ADA34 align:8
+
+# Continue at the predecessor's actual 0x80067C94 endpoint. Shared sound
+# context 0x803ADA38 and zero pool 0x803AF3B8 tie SE_Call, bank/stream controls
+# and AI/AR/AX/MIX setup together through 0x8006D7DC (e_test.mlt at 0x801746B4).
+MAIN/sound.c:
+	.sdata      start:0x803AD478 end:0x803AD488 align:8
+	.text       start:0x80067C94 end:0x8006D878
+	.rodata     start:0x801746A8 end:0x801746BF align:8
+	.sbss       start:0x803ADA38 end:0x803ADA3C align:8
+	.sdata2     start:0x803AF3B8 end:0x803AF41A align:8
+
+# Fresh interpolation pool 0x803AF420/0x803AF438/0x803AF444 and coefficient
+# banks 0x801FC1F8 (two 0x660-byte banks) tie the format-directed interpolator,
+# weight initializer and alignment parser together. 0x8006F070 starts
+# mission_bg (0x801746C0), new strings at 0x803AF458 and mission UI state ADA40.
+# Literals 100, signed/unsigned conversion biases and coefficient weights use 0x803AF420..0x803AF458.
+MAIN/interpolation.c:
+	.text       start:0x8006D878 end:0x8006F070
+	.data       start:0x801B6458 end:0x801B65F0
+	.sdata2     start:0x803AF420 end:0x803AF458
+	.bss        start:0x801FC1F8 end:0x801FCEB8
+
+# mission_bg and grouped mission textures at 0x801746C0; new UI state 0x803ADA40.
+# Shared zero 0x803AF4A4 and literals through 0x803AF51C tie all 16 callbacks together.
+
+
+MAIN/mission_ui_assets.c:
+	.sdata      start:0x803AD488 end:0x803AD49C align:8
+    .text start:0x8006F070 end:0x800706B0
+    .data start:0x801B65F0 end:0x801B6BD0 align:8
+    .sdata2 start:0x803AF458 end:0x803AF520 align:8
+    .rodata start:0x801746C0 end:0x80174768 align:8
+	.sbss       start:0x803ADA40 end:0x803ADA44 align:8
+
+# Task lists btp (0x801FCEB8) and makethread (0x803ADA48) replace mission UI state.
+# Keep scheduling, child displays, allocation/destruction and the 0x803AF520..530 pool.
+# GetTask installs no_op_80071F58 as the default executor; keep this real empty hook.
+
+MAIN/task.c:
+	.sdata2     start:0x803AF520 end:0x803AF534 align:8
+	.bss        start:0x801FCEB8 end:0x801FCED8 align:8
+	.text       start:0x800706B0 end:0x80071F5C
+	.sbss       start:0x803ADA48 end:0x803ADA50 align:8
+
+# New text buffers 0x803ADA50/54/58/5C and tables 0x801B6BD0/6BE4 follow task defaults.
+# Texture binding/lifecycle and PRS loaders share registry state 0x801FCED8/801FCF58;
+# CONSOLE and %s.PRS strings occupy 0x803AF538/540 before the next numeric pool.
+MAIN/resource_load.c:
+	.sbss       start:0x803ADA50 end:0x803ADA60 align:8
+	.rodata     start:0x80174768 end:0x80174818 align:8
+	.data       start:0x801B6BD0 end:0x801B6C18 align:8
+	.sdata      start:0x803AD4A0 end:0x803AD4A8 align:8
+	.sdata2     start:0x803AF538 end:0x803AF548 align:8
+	.text       start:0x80071F5C end:0x80072A94
+	.bss        start:0x801FCED8 end:0x801FE758 align:8
+
+# Chunk texture-selector/UV animation uses zero/one 0x803AF548/54C and biases
+# 0x803AF550/558. Keep all six helpers/dispatcher, including empty hook 0x80072B28.
+# Stop before player scalar 0x803ADA70 and new zero 0x803AF568, which is reused
+# through and beyond nominal 0x80077904; that address has no independent pool reset.
+MAIN/chunk_texture_animation.c:
+	.text       start:0x80072A94 end:0x80073324
+	.sdata2     start:0x803AF548 end:0x803AF564 align:8
+
+# Sonic/Amy 2P task strings (0x80174824..0x80174880), callback closure and
+# the shared zero/one pool AF568/AF56C tie helpers to the 7E89C dispatcher.
+# It calls 18 in-group helpers; 77904 and 7E89C introduce no new zero/one pair.
+# Retain the existing player_update owner at 83E44; its scalar refs overlap.
+# Seven private Sonic switch tables directly precede the existing player_update
+# table; both slice endpoints are 4 mod 8, with no intervening padding.
+# The shared Sonic/update/create literal pool starts after the AF560 float and
+# four zero bytes; AMYTEX and five tail zeros end before cc_ring at AF720.
+MAIN/sonic_control.c:
+	.text       start:0x80073324 end:0x80087848 align:4
+	.data       start:0x801B6C18 end:0x801BBA3C
+	.sdata      start:0x803AD4A8 end:0x803AD4C4
+	.sdata2     start:0x803AF568 end:0x803AF720
+	.rodata     start:0x80174818 end:0x80174988
+	.bss        start:0x801FE758 end:0x801FEA94
+	.sbss       start:0x803ADA60 end:0x803ADA74
+
+
+
+
+
+MAIN/player_effect.c:
+	.rodata     start:0x80174988 end:0x80174CF8 align:8
+	.sdata      start:0x803AD4C8 end:0x803AD4E8 align:8
+	.sbss       start:0x803ADA78 end:0x803ADA88 align:8
+	.text       start:0x80087848 end:0x8008BEDC
+	.sdata2     start:0x803AF720 end:0x803AF843 align:8
+	.data       start:0x801BBA40 end:0x801BE590 align:8
+
+# Continue at the predecessor's actual 0x8008BEDC endpoint. Ground queries,
+# emerald manager/Knuckles2P/sunglasses callbacks and KnucklesTheEchidna
+# constructors (0x80174DF4 = 0x80174CF8 + 0xFC) share 0x803AF85C/860/864.
+# Keep the 0x8009B8FC dispatcher and 0x8009F8A0 executor with their helpers
+# through all four 0x420-work constructors; the nominal 0x80092C00 cut is
+# inside this pool. 0x800A26A0 starts a new exec string at 0x803AFA28 and
+# scale/conversion pool 0x803AFA30/34/50, with no later AF85C/860/864 reuse.
+# Knuckles' language-pointer table and nine private switch tables; four zero
+# tail bytes precede the next eight-aligned Tails data object at 0x801C2C38.
+# Complete private language/float pool at 0x803AF848..0x803AFA28, bounded by
+# ManTex plus alignment padding before it and the next particle exec string.
+# Whole TU: matching code/data order, Knuckles task/asset strings at 80174CF8,
+# full mutable assets before the language/switch tables, and private BSS/sdata/sbss.
+# Nine tables have 382 targets within this code; five language pointers use AF848.
+# Preserve physical alignment tails: rodata 174F81..F88, data 1C2C34..38,
+# and sdata2 3AFA24..28. The next code/literal owner is hunter_particles.
+MAIN/knuckles_control.c:
+	.text       start:0x8008BEDC end:0x800A26A0
+	.rodata     start:0x80174CF8 end:0x80174F88
+	.data       start:0x801BE590 end:0x801C2C38
+	.bss        start:0x801FEA98 end:0x801FECB4
+	.sdata      start:0x803AD4E8 end:0x803AD518
+	.sbss       start:0x803ADA88 end:0x803ADAA0
+	.sdata2     start:0x803AF848 end:0x803AFA24
+
+# New exec particle task/string 0x803AFA28 and scale/conversion pool AFA30/34/50.
+# Conservatively retain these callbacks with the following Tails controller:
+# its shared zero AFA84 and scalar pool continue across the nominal A8654 cut,
+# through MilesTailsPrower (0x80174F88) constructor 0x800A9930 and its callbacks.
+# 0x800A9B84 starts fresh zero 0x803AFB38; no AFA28..AFB34 reuse follows.
+# Verified 62-slot fn_800A8654 table at 801C3760..801C3858.
+# The exact 803AFB28..803AFB30 unsigned-conversion literal serves fn_800A60A8.
+# Hunter particle creation, update and display use their own literal bank.
+MAIN/hunter_particles.c:
+	.text       start:0x800A26A0 end:0x800A2B3C align:4
+	.data       start:0x801C2C38 end:0x801C2C70
+	.sdata2     start:0x803AFA28 end:0x803AFA60
+
+MAIN/tails_control.c:
+	.text       start:0x800A2B3C end:0x800A9B84 align:4
+	.data       start:0x801C2C70 end:0x801C3858
+	.sdata      start:0x803AD518 end:0x803AD530
+	.sdata2     start:0x803AFA60 end:0x803AFB38
+	.rodata     start:0x80174F88 end:0x80174FC8
+	.bss        start:0x801FECB8 end:0x801FED88
+	.sbss       start:0x803ADAA0 end:0x803ADAC0
+
+MAIN/walker_control.c:
+	.sbss       start:0x803ADAC0 end:0x803ADAC4 align:8
+	.text       start:0x800A9B84 end:0x800B5F98
+	.rodata     start:0x80174FC8 end:0x80175118 align:8
+	.data       start:0x801C3858 end:0x801C8558 align:8
+	.bss        start:0x801FED88 end:0x801FF238 align:8
+	.sdata2     start:0x803AFB38 end:0x803AFC64 align:8
+
+# New exec task at B5F98 uses fresh AFC68..AFC88 pool after Walker.
+# AFC68..AFD78 reuse ends at BAC90; retain its callbacks/constructors together.
+# BAE18 starts PlayerEffectEctoplasmExecutor (80175160), installing BAE80;
+# BAE80 begins fresh AFD80 coefficients with no later AFC68..AFD78 reuse.
+
+MAIN/player_weapon_effects.c:
+	.rodata     start:0x80175118 end:0x80175160 align:8
+	.text       start:0x800B5F98 end:0x800BAE18
+	.data       start:0x801C8558 end:0x801C9688
+	.sdata2     start:0x803AFC68 end:0x803AFD7C align:8
+	.sdata      start:0x803AD530 end:0x803AD534 align:8
+
+# Ectoplasm and Black Wave own distinct task code, resources and literal pools.
+MAIN/player_ectoplasm_effects.c:
+	.rodata     start:0x80175160 end:0x80175198 align:8
+	.text       start:0x800BAE18 end:0x800BB41C
+	.data       start:0x801C9688 end:0x801C970C align:8
+	.sdata2     start:0x803AFD80 end:0x803AFDC4 align:8
+
+MAIN/player_black_wave.c:
+	.rodata     start:0x80175198 end:0x801751CC align:8
+	.text       start:0x800BB41C end:0x800BB93C
+	.data       start:0x801C9710 end:0x801C9744 align:8
+	.sdata2     start:0x803AFDC8 end:0x803AFDF8 align:8
+
+MAIN/player_aux_effects.c:
+	.rodata     start:0x801751D0 end:0x801751DE align:8
+	.text       start:0x800BB93C end:0x800BC700
+	.data       start:0x801C9748 end:0x801C9B58 align:8
+	.sdata2     start:0x803AFDF8 end:0x803AFE44 align:8
+
+# Chaos Spear uses its own afterimage vector, task name and compiler literals.
+MAIN/player_chaos_spear_effects.c:
+	.rodata     start:0x801751E0 end:0x80175205 align:8
+	.text       start:0x800BC700 end:0x800BCC18
+	.sdata2     start:0x803AFE48 end:0x803AFE74 align:8
+
+# ConfuStar and CrashStar use their own animation, models and compiler literals.
+MAIN/player_star_effects.c:
+	.rodata     start:0x80175208 end:0x8017521E align:8
+	.text       start:0x800BCC18 end:0x800BD120
+	.data       start:0x801C9B58 end:0x801C9EA0 align:8
+	.sdata2     start:0x803AFE78 end:0x803AFE9C align:8
+
+# Shared AFEA0..AFEE8 barrier/prominence pools cross nominal BDFBC, through
+# BE234. Retain BE308 and TBarrier/NBarrier constructors BE374/BE408 with
+# their installed earlier callbacks. BE49C starts LineExecute (80175278)
+# and fresh AFEF8/AFF00/AFF08 pool; no old barrier-pool reuse follows.
+MAIN/player_barrier_effects.c:
+	.sdata      start:0x803AD538 end:0x803AD540 align:8
+	.data       start:0x801C9EA0 end:0x801CAF1C align:8
+	.sdata2     start:0x803AFEA0 end:0x803AFEF4
+	.text       start:0x800BD120 end:0x800BE49C
+	.rodata     start:0x80175220 end:0x80175278
+
+# LineExecute string 80175278 and AFEF8..AFF28 pool; callbacks BE774/BE7E8
+# remain with BE49C. BE850 starts GunfireExecute and a fresh AFF30 bank.
+MAIN/line_effect.c:
+	.text       start:0x800BE49C end:0x800BE850
+	.sdata2     start:0x803AFEF8 end:0x803AFF30 align:8
+	.rodata     start:0x80175278 end:0x80175284
+
+# Gunfire/Wave/Powder constructors and installed callbacks share AFF30,
+# AFF38/AFF48 and AFF5C/AFF60 through BF6A4. BFB78 starts fresh AFF70,
+# AFF74/AFF78/AFF7C/AFF80 and the following thunder executor strings.
+MAIN/gunfire_effects.c:
+	.data       start:0x801CAF20 end:0x801CBC28 align:8
+	.sdata2 start:0x803AFF30 end:0x803AFF70 align:8
+	.text       start:0x800BE850 end:0x800BFB78
+	.rodata     start:0x80175288 end:0x801752B8
+
+# EffectThunderExecutor/LightExecutor (801752B8/52D0) and shared AFF78,
+# AFF7C/AFF80 stay with both constructors and C0028/C0410/C04B4 callbacks.
+# C0524 starts KissHeart with fresh AFFA0..AFFAC coefficients.
+MAIN/thunder_effects.c:
+	.rodata     start:0x801752B8 end:0x801752F0 align:8
+	.text       start:0x800BFB78 end:0x800C0524
+	.sdata2     start:0x803AFF70 end:0x803AFF9C align:8
+
+# KissHeart/StormingHeart/WindCutter strings and callbacks share AFFA0,
+# AFFA8/AFFAC, AFFB8, AFFC0 and AFFCC/AFFD0 through C12A8; keep them together.
+# C1324 changes to camera tables (80175368) and 0x98-byte mode records;
+# C151C starts fresh B0018/B001C/B0020/B0024, reused through C3260.
+MAIN/heart_wind_effects.c:
+	.rodata     start:0x801752F0 end:0x80175368
+	.sdata2     start:0x803AFFA0 end:0x803B0018 align:8
+	.text       start:0x800C0524 end:0x800C1324
+
+# Native signed-conversion constants recur at 803B0030, 803B0068, 803B00A8
+# and 803B00D0. The region tests use the 803B0080 zero and 801CBC28 plane.
+MAIN/camera_work.c:
+	.bss        start:0x801FF238 end:0x80208784 align:8
+	.sbss       start:0x803ADAD0 end:0x803ADAD8 align:8
+
+
+
+
+MAIN/camera_entry_pool.c:
+	.text       start:0x800C1324 end:0x800C14AC
+	.sbss       start:0x803ADAC8 end:0x803ADACC align:8
+	.rodata     start:0x80175368 end:0x80175378 align:8
+
+MAIN/camera_collision.c:
+	.sbss       start:0x803ADAD8 end:0x803ADAEC align:8
+	.bss        start:0x80208788 end:0x8020881C align:8
+	.text       start:0x800C14AC end:0x800C34FC
+	.sdata2     start:0x803B0018 end:0x803B0038 align:8
+
+MAIN/camera_startup.c:
+	.text       start:0x800C34FC end:0x800C3720
+	.sdata2     start:0x803B0038 end:0x803B0054 align:8
+
+MAIN/camera_task.c:
+	.rodata     start:0x80175378 end:0x80175398 align:8
+	.sbss       start:0x803ADAF0 end:0x803ADB20 align:8
+	.bss        start:0x80208820 end:0x80208980 align:8
+	.text       start:0x800C3720 end:0x800C45A8
+	.sdata2     start:0x803B0058 end:0x803B0078 align:8
+
+
+MAIN/camera_regions.c:
+	.rodata     start:0x80175398 end:0x801753B0 align:8
+	.sbss       start:0x803ADB20 end:0x803ADB24 align:8
+    .text       start:0x800C45A8 end:0x800C5144
+    .sdata2     start:0x803B0078 end:0x803B0084 align:8
+    .data       start:0x801CBC28 end:0x801CBC40 align:8
+
+MAIN/camera_vector.c:
+    .text       start:0x800C5144 end:0x800C5730
+    .sdata2     start:0x803B0088 end:0x803B00B8
+
+
+
+
+MAIN/camera_system.c:
+    .text       start:0x800C5730 end:0x800C6860
+    .sdata2     start:0x803B00B8 end:0x803B00FC
+    .data       start:0x801CBC40 end:0x801CBE20 align:8
+	.bss        start:0x80208980 end:0x80208B2C align:8
+	.sbss       start:0x803ADB28 end:0x803ADB30 align:8
+
+# Player camera state and view selection use the two- and four-view layout tables.
+MAIN/camera_player_view.c:
+	.sdata2     start:0x803B0108 end:0x803B0110 align:8
+    .text       start:0x800C718C end:0x800C77F8
+    .data       start:0x801CBE20 end:0x801CC0F0 align:8
+
+# Existing camera callback table 80175410 selects these modes. C77F8 starts
+# fresh B01D8..B0278 coefficients; keep C7AAC with C77F8's B01EC zero,
+# and the 20C5A0/20C5B0/20C5C0/20C5E0 state helpers with their users.
+# C91C4 starts 20C6E0/20C8D0 state and a fresh B0280 bank at C91FC.
+
+
+MAIN/camera_dispatch.c:
+	.sdata2     start:0x803B0110 end:0x803B01D7 align:8
+    .rodata      start:0x801753B0 end:0x80175618 align:8
+
+MAIN/camera_orbit.c:
+	.text       start:0x800C77F8 end:0x800C7E30
+	.sdata2     start:0x803B01D8 end:0x803B020C align:8
+	.bss        start:0x8020C5A0 end:0x8020C6E0 align:8
+
+
+MAIN/camera_target_adjust.c:
+	.rodata     start:0x80175618 end:0x80175628 align:8
+	.sbss       start:0x803ADB38 end:0x803ADB3C align:8
+	.text       start:0x800C7E30 end:0x800C86A4
+	.sdata2     start:0x803B0210 end:0x803B0234 align:8
+
+MAIN/camera_follow.c:
+	.sbss       start:0x803ADB40 end:0x803ADB44 align:8
+        .text       start:0x800C86A4 end:0x800C8E18
+        .sdata2     start:0x803B0238 end:0x803B0260 align:8
+
+# Independent manual-adjust callbacks each begin a fresh 10/2/5 coefficient bank.
+MAIN/camera_manual_adjust.c:
+	.text       start:0x800C8E18 end:0x800C903C
+	.sdata2     start:0x803B0260 end:0x803B0270
+
+MAIN/camera_manual_adjust_2p.c:
+	.text       start:0x800C903C end:0x800C91C4
+	.sdata2     start:0x803B0270 end:0x803B0280
+
+# Camera algorithms share 20C6E0/20C8D0, B02BC (C9B30/C9CA8), B0370
+# (CB35C/CB6A0), and B03FC/B0400/B0408 (CC32C/CD23C). Keep those helpers
+# together through CD818, selected by callback table 801755A8. No direct
+# B0280..B0468 SDA reuse occurs outside this range in the Original DOL.
+# CE124 begins the DB88 linked-list path; CE154 starts fresh B0470..B0480,
+# shared by later collision/TOUCH-poly routines. Preserve that next group.
+# Retain history/early modes and the 9B30/9CA8 callback pair before the
+# thirteen fresh equal-value literals at A864; cross-file public calls remain.
+MAIN/camera_history_follow.c:
+	.text       start:0x800C91C4 end:0x800C96BC
+	.sdata2     start:0x803B0280 end:0x803B028C
+	.bss        start:0x8020C6E0 end:0x8020C8E0 align:8
+
+MAIN/camera_init_klamath.c:
+	.text       start:0x800C96BC end:0x800C99C4
+	.sdata2     start:0x803B0290 end:0x803B02A4
+
+MAIN/camera_ashland.c:
+	.text       start:0x800C99C4 end:0x800C9B30
+	.sdata2     start:0x803B02A8 end:0x803B02B8
+
+# The fixed-target/normal-follow pair shares B02BC and saved mode DB4C.
+# Its B02B8 pool restarts seven values from the preceding history/adjustment TU.
+
+MAIN/camera_normal_follow.c:
+	.rodata     start:0x80175628 end:0x80175638 align:8
+	.text       start:0x800C9B30 end:0x800CA864
+	.sdata2     start:0x803B02B8 end:0x803B0318
+	.sbss       start:0x803ADB48 end:0x803ADB50
+	.sdata      start:0x803AD540 end:0x803AD544 align:8
+
+# A864 begins fresh copies of thirteen prior values plus vector 80175638;
+# The SS request and callback share B0430..B0438. The adjustments have a separate half at B0438.
+MAIN/camera_algorithms.c:
+	.rodata     start:0x80175638 end:0x80175648 align:8
+	.sbss       start:0x803ADB50 end:0x803ADB54 align:8
+	.sdata2 start:0x803B0318 end:0x803B036C
+	.text start:0x800CA864 end:0x800CB248
+
+# Motion release, playback and setup share CameraMotionWork. The playback bank
+# starts with its own zero and the unsigned frame conversion at 803B0378.
+MAIN/camera_motion_modes.c:
+	.sdata2 start:0x803B0370 end:0x803B0380
+	.text start:0x800CB248 end:0x800CB968
+	.bss        start:0x8020C8E0 end:0x8020C8F0 align:8
+
+# The two-player orbit owns the plane and blend constants through its angle conversion.
+# The following distance check loads a fresh half at 803B03E0.
+MAIN/camera_two_player.c:
+	.sdata2 start:0x803B0380 end:0x803B03E0
+	.text start:0x800CB968 end:0x800CBFDC
+
+MAIN/camera_position_modes.c:
+	.sdata2 start:0x803B03E0 end:0x803B03F4
+	.text start:0x800CBFDC end:0x800CC32C
+
+# SPACE and its segment projection share the B03F8..B0430 constants.
+MAIN/camera_space.c:
+	.sdata2 start:0x803B03F8 end:0x803B042C
+	.text start:0x800CC32C end:0x800CD4FC
+
+MAIN/camera_ss.c:
+	.sdata2 start:0x803B0430 end:0x803B0438
+	.text start:0x800CD4FC end:0x800CD748
+	.bss        start:0x8020C8F0 end:0x8020C900 align:8
+
+MAIN/space_camera_player_mask.c:
+	.sbss       start:0x803ADB60 end:0x803ADB64 align:8
+
+MAIN/camera_adjustments.c:
+	.sbss       start:0x803ADB58 end:0x803ADB60 align:8
+	.data start:0x801CC0F0 end:0x801CC148 align:8
+	.bss start:0x8020C900 end:0x8020C998 align:8
+	.sdata2 start:0x803B0438 end:0x803B046C
+	.text start:0x800CD748 end:0x800CE124
+
+# CE124 starts the DB88 collision-list path; CE154 opens B0470..B0480,
+# reused through D0F3C. TOUCH/OBJECT/STRIP overflow strings at 80175658,
+# 80175678/801756EC and DB80/DB84/DB88 helpers remain together. B04E0
+# is last used at D14C8; no selected pool is directly reused outside this range.
+# Private numeric literal prefix: complete bytes and all 40 SDA uses agree.
+MAIN/polygon_collision.c:
+	.bss   start:0x8020C998 end:0x80298D10 align:8
+	.data   start:0x801CC148 end:0x801CC164 align:8
+	.sbss   start:0x803ADB68 end:0x803ADB8C align:8
+	.rodata   start:0x80175648 end:0x80175707 align:8
+	.sdata2   start:0x803B0470 end:0x803B04E4
+	.text   start:0x800CE124 end:0x800D2684
+
+# D2684 changes to self-contained PRS: LSB flag bits, literal/short and
+# 13-bit backreferences, zero long-copy terminator; no global/pool/callee refs.
+# Its eight direct DOL callers are file-loading helpers 1A088..1A8A8,
+# 7237C/72458. D282C instead starts DBAC state used by the startup/frame loop.
+MAIN/game_startup.c:
+	.text       start:0x800D2684 end:0x800D3C30
+	.sdata      start:0x803AD548 end:0x803AD550 align:8
+	.sdata2     start:0x803B04E8 end:0x803B0548 align:8
+	.sbss       start:0x803ADB90 end:0x803ADBB4 align:8
+	.bss        start:0x80298D10 end:0x80298F68 align:8
+	.data       start:0x801CC168 end:0x801CC2C0 align:8
+	.rodata     start:0x80175708 end:0x8017573B align:8
+
+# The PRS decoder ends with its terminal return at D2828. The DBAC setter
+# at D282C, platform setup, frame setup, mode loop and main follow.
+# The initialized game state precedes the mode loop's 26-entry switch table.
+# GCNDefault.str at 80175708, new B04E8..B053C bank and DB90..DBB0 state;
+# D2834/D2C20 share B04EC/B04F4/B04FC. D3C30 begins fresh B0548/B054C.
+
+# Eggman control/action helpers share B054C/B0558/B0578 through D62C4
+# and D82A0, crossing nominal D82A0. Keep D92E4 with its installed D82A0
+# executor and D58C8/D5F38/D6240 helpers: name Eggman at B05DC, EGGTEX
+# at B05E4, EGGMDL.PRS/EGGMTN.PRS at 80175740/574C, real 0x36C allocation.
+# D942C starts a distinct B05F0/B05F8/B0628/B0630 record-bank selector;
+# no B0548..B05E4 direct SDA reuse follows outside this conservative owner.
+# Complete Eggman literal/name pool: 29 floats, four doubles, Eggman/EGGTEX
+# and six zero alignment bytes. All 117 numeric loads are local; retain
+# the already owned five switch tables and expand the existing bias cell.
+# Request79 whole TU: EGGMDL.PRS/EGGMTN.PRS rodata, resource bank and
+# private BSS/SBSS follow this code in cross-section link order. All mapped
+# incoming references close within Eggman (main-tu-map-walker-tails.md).
+# Keep the full 20-function text span and existing literal pool; no source
+# fragments or adjacent sound-bank/startup code belong inside this TU.
+MAIN/eggman_control.c:
+	.text       start:0x800D3C30 end:0x800D942C
+	.rodata     start:0x80175740 end:0x80175758
+	.data       start:0x801CC2C0 end:0x801CD1B0
+	.bss        start:0x80298F68 end:0x80298FE0
+	.sbss       start:0x803ADBB8 end:0x803ADBBC align:8
+	.sdata2     start:0x803B0548 end:0x803B05F0
+
+# D942C starts B05F0/B05F8/B0628/B0630 record-bank selection and 1CD1B0
+# tables used through D97D0 with language filenames and sound service 6CF88.
+# D991C instead begins HIO/cache/mailbox transfer state at 80298FE0/DBC0.
+MAIN/player_sound_banks.c:
+	.rodata     start:0x80175758 end:0x80175FD0
+	.data       start:0x801CD1B0 end:0x801CD6F0 align:8
+	.sdata      start:0x803AD550 end:0x803AD560 align:8
+	.sdata2     start:0x803B05F0 end:0x803B0638 align:8
+	.text       start:0x800D942C end:0x800D991C
+
+# D991C HIORead/HIOWrite/mailbox/cache protocol uses 80298FE0 and DBC0.
+# D9C84 starts the distinct 802B7040 memory-card context.
+
+
+MAIN/host_io_transfer.c:
+	.text       start:0x800D991C end:0x800D9C84
+	.sbss       start:0x803ADBC0 end:0x803ADBC4 align:8
+	.bss        start:0x80298FE0 end:0x802B7000 align:8
+
+# Shared stage fog and light filename buffers used by the REL loaders.
+MAIN/stage_file_names.c:
+	.bss        start:0x802B7000 end:0x802B7040 align:8
+	.sbss       start:0x803ADBC8 end:0x803ADBCC align:8
+
+# D9C84..DB5D4 share card contexts 802B7040/7130 and DBD0/DBD4/DBD8;
+# ChaoCHAO and GSBJ/GSBE/GSBP/ASOJ/ASOE/ASOP checks stay together.
+# DB604 first accesses the following 802B7160 file/menu context.
+MAIN/gba_link.c:
+	.sbss       start:0x803ADBD0 end:0x803ADBDC align:8
+	.sdata2     start:0x803B0638 end:0x803B0640 align:8
+	.rodata     start:0x80175FD0 end:0x80175FE8 align:8
+	.text       start:0x800D9C84 end:0x800DB604
+	.data       start:0x801CD6F0 end:0x801CD7C8 align:8
+	.bss        start:0x802B7040 end:0x802B7158 align:8
+
+# Keep DB604 802B7160 getter with SONIC2B__ALF / CardCloseOperationExec,
+# Emblem display and B0640..B0678 consumers through DD730; DBF0 reaches DD9B0.
+# DDA3C starts distinct DC0C/DC10/DC14 reset state, not these card records.
+# The card operations and 32-byte-aligned artwork share one compiler BSS pool.
+MAIN/memory_card_menu.c:
+	.text       start:0x800DB604 end:0x800DDA3C
+	.data       start:0x801CD7C8 end:0x801CD8B0 align:8
+	.rodata     start:0x80175FE8 end:0x801760F0
+	.sdata2     start:0x803B0640 end:0x803B0680
+	.sbss       start:0x803ADBE0 end:0x803ADC04
+	.sdata      start:0x803AD560 end:0x803AD584 align:8
+	.bss        start:0x802B7160 end:0x802B99E0 align:32
+
+# DDA3C/DDA48 clear DC0C/DC10/DC14 and 802B99E0/1CD8B0 state,
+# with stage 34..38 handling. DDABC starts the fresh B0680 float bank.
+
+# DDABC..DE3F8 share B0680..B06B8, matrix-vector movement and CCL_Entry.
+# Keep ObjectMovableInitialize(DE884) with its matching task flags/motion modes;
+# DE924 begins wrappers into the following message callbacks.
+MAIN/object_movable.c:
+	.sdata      start:0x803AD588 end:0x803AD58C align:8
+	.bss        start:0x802B99E0 end:0x802B9A00 align:8
+	.data       start:0x801CD8B0 end:0x801CD8D0 align:8
+	.text       start:0x800DDA3C end:0x800DE924
+	.sdata2     start:0x803B0680 end:0x803B06C0
+	.sbss       start:0x803ADC08 end:0x803ADC18 align:8
+
+# DE924 wrappers, EfMsgWnd0Exec, DC18..DC28 and B06C0..B0718 stay together.
+# Nominal E2194 is inside the mapping closure: retain E2194/E236C/E2414.
+# E2470 begins the following particle family: actual descriptor words
+# 801CDC20/801CDC58 point there, and E2694 passes descriptor 801CDC38.
+MAIN/message_widgets.c:
+	.sdata      start:0x803AD590 end:0x803AD5A0 align:8
+	.text       start:0x800DE924 end:0x800E2470
+	.data       start:0x801CD8D0 end:0x801CDB38 align:8
+	.sdata2     start:0x803B06C0 end:0x803B071C align:8
+	.rodata     start:0x801760F0 end:0x80176298 align:8
+	.sbss       start:0x803ADC18 end:0x803ADC29 align:8
+	.bss        start:0x802B9A00 end:0x802BA760
+
+# E2470 starts particle callbacks selected by DOL words 801CDBE8 (E253C)
+# and 801CDC20/801CDC58 (E2470). Keep all five descriptor emitters with
+# CDBC8/CDC00/CDC38, optional emitter callback ADC30 and B0780..B07B0.
+# E2B70 starts ADC38 and the following reset/disc callback registration.
+
+MAIN/particle_emitters.c:
+	.sdata      start:0x803AD5A0 end:0x803AD5A8
+	.data       start:0x801CDB38 end:0x801CDC70 align:8
+	.sdata2     start:0x803B0720 end:0x803B07B4 align:8
+	.text       start:0x800E2470 end:0x800E2B70
+	.sbss       start:0x803ADC30 end:0x803ADC34 align:8
+
+# E33B4 registers E2B70/E2B78/E2BDC/E2CD4/E2D98; retain their DVD/VI/reset
+# flow, ADC38/ADC3C, dummy.bin, CDC70 jump table and B07B8..B07C4 together.
+MAIN/disc_error_control.c:
+	.sdata2     start:0x803B07B8 end:0x803B07C8 align:8
+	.rodata     start:0x80176298 end:0x801762A8 align:8
+	.text       start:0x800E2B70 end:0x800E3440
+	.data       start:0x801CDC70 end:0x801CDCA4
+	.bss        start:0x802BA760 end:0x802BA83C align:32
+	.sbss       start:0x803ADC38 end:0x803ADC40 align:8
+
+# Menu callers select a voice by row and character index.
+MAIN/menu_voice.c:
+	.text       start:0x800E3440 end:0x800E3494
+	.data       start:0x801CDCA8 end:0x801CE178 align:8
+
+Dolphin/base/PPCArch.c:
+	.text       start:0x800E3494 end:0x800E34F8
+
+Dolphin/os/OS.c:
+	.text       start:0x800E34F8 end:0x800E3D84
+	.data       start:0x801CE178 end:0x801CE333
+	.sbss       start:0x803ADC40 end:0x803ADC60
+
+Dolphin/os/OSAlarm.c:
+	.text       start:0x800E3D84 end:0x800E44A8
+	.sbss       start:0x803ADC60 end:0x803ADC68
+
+Dolphin/os/OSAlloc.c:
+	.text       start:0x800E44A8 end:0x800E4B08
+	.data       start:0x801CE338 end:0x801CE6D0
+	.sdata      start:0x803AD5A8 end:0x803AD5AC
+	.sbss       start:0x803ADC68 end:0x803ADC78
+
+Dolphin/os/OSArena.c:
+	.text       start:0x800E4B08 end:0x800E4B74
+	.sdata      start:0x803AD5B0 end:0x803AD5B8
+	.sbss       start:0x803ADC78 end:0x803ADC80
+
+Dolphin/os/OSAudioSystem.c:
+	.text       start:0x800E4B74 end:0x800E4E08
+	.data       start:0x801CE6D0 end:0x801CE750
+
+Dolphin/os/OSCache.c:
+	.text       start:0x800E4E08 end:0x800E5388
+	.data       start:0x801CE750 end:0x801CE980
+
+Dolphin/os/OSContext.c:
+	.text       start:0x800E5388 end:0x800E5BF0
+	.data       start:0x801CE980 end:0x801CEB58
+
+Dolphin/os/OSError.c:
+	.text       start:0x800E5BF0 end:0x800E5FB8
+	.data       start:0x801CEB58 end:0x801CEE78
+	.bss        start:0x802BA840 end:0x802BA880
+	.sdata      start:0x803AD5B8 end:0x803AD5C0
+
+Dolphin/os/OSExi.c:
+	.text       start:0x800E5FB8 end:0x800E7854
+	.bss        start:0x802BA880 end:0x802BA940
+
+Dolphin/os/OSFont.c:
+	.text       start:0x800E7854 end:0x800E78AC
+	.sdata      start:0x803AD5C0 end:0x803AD5C8
+
+Dolphin/os/OSInterrupt.c:
+	.text       start:0x800E78AC end:0x800E8114
+	.data       start:0x801CEE78 end:0x801CEEA8
+	.sbss       start:0x803ADC80 end:0x803ADC98
+
+Dolphin/os/OSLink.c:
+	.text       start:0x800E8114 end:0x800E88A4
+	.data       start:0x801CEEA8 end:0x801CEEF8
+
+Dolphin/os/OSMemory.c:
+	.text       start:0x800E88A4 end:0x800E8B84
+	.data       start:0x801CEEF8 end:0x801CEF08
+
+Dolphin/os/OSMutex.c:
+	.text       start:0x800E8B84 end:0x800E8BF4
+
+Dolphin/os/OSReboot.c:
+	.text       start:0x800E8BF4 end:0x800E8E0C
+	.bss        start:0x802BA940 end:0x802BA960
+	.sbss       start:0x803ADC98 end:0x803ADCA4
+
+Dolphin/os/OSReset.c:
+	.text       start:0x800E8E0C end:0x800E91E0
+	.sbss       start:0x803ADCA8 end:0x803ADCB0
+
+Dolphin/os/OSResetSW.c:
+	.text       start:0x800E91E0 end:0x800E9600
+	.sbss       start:0x803ADCB0 end:0x803ADCD0
+
+Dolphin/os/OSRtc.c:
+	.text       start:0x800E9600 end:0x800EA098
+	.bss        start:0x802BA960 end:0x802BA9B8
+
+Dolphin/os/OSSerial.c:
+	.text       start:0x800EA098 end:0x800EB8BC
+	.data       start:0x801CEF08 end:0x801CEFD0
+	.bss        start:0x802BA9B8 end:0x802BABB8
+	.sbss       start:0x803ADCD0 end:0x803ADCDC
+
+Dolphin/os/OSSync.c:
+	.text       start:0x800EB8BC end:0x800EB940
+
+Dolphin/os/OSThread.c:
+	.text       start:0x800EB940 end:0x800ECB48
+	.bss        start:0x802BABB8 end:0x802BB5A0
+	.sbss       start:0x803ADCE0 end:0x803ADCF0
+
+Dolphin/os/OSTime.c:
+	.text       start:0x800ECB48 end:0x800ECC24
+
+Dolphin/os/OSUartExi.c:
+	.text       start:0x800ECC24 end:0x800ECE74
+	.sbss       start:0x803ADCF0 end:0x803ADCF4
+
+Dolphin/os/__start.c:
+	.init       start:0x80003100 end:0x80003330
+
+Dolphin/os/__ppc_eabi_init.cpp:
+	.init       start:0x80003330 end:0x80003384
+	.text       start:0x800ECE74 end:0x800ECF08
+
+db/db.c:
+	.text       start:0x800ECF08 end:0x800ECFF4
+	.data       start:0x801CEFD0 end:0x801CEFE8
+	.sbss       start:0x803ADCF8 end:0x803ADD00
+
+Dolphin/mtx/mtx.c:
+	.text       start:0x800ECFF4 end:0x800EDAB8
+	.sdata      start:0x803AD5C8 end:0x803AD5D0
+	.sdata2     start:0x803B07C8 end:0x803B07D8
+
+Dolphin/mtx/mtxvec.c:
+	.text       start:0x800EDAB8 end:0x800EDBEC
+
+Dolphin/mtx/mtx44.c:
+	.text       start:0x800EDBEC end:0x800EDDF0
+	.sdata2     start:0x803B07D8 end:0x803B07F0
+
+Dolphin/mtx/vec.c:
+	.text       start:0x800EDDF0 end:0x800EDE70
+	.sdata2     start:0x803B07F0 end:0x803B07F8
+
+Dolphin/dvd/dvdlow.c:
+	.text       start:0x800EDE70 end:0x800EECC4
+	.bss        start:0x802BB5A0 end:0x802BB670
+	.sdata      start:0x803AD5D0 end:0x803AD5D8
+	.sbss       start:0x803ADD00 end:0x803ADD48
+
+Dolphin/dvd/dvdfs.c:
+	.text       start:0x800EECC4 end:0x800EF5F8
+	.data       start:0x801CEFE8 end:0x801CF14B
+	.sdata      start:0x803AD5D8 end:0x803AD5E0
+	.sbss       start:0x803ADD48 end:0x803ADD68
+
+Dolphin/dvd/dvd.c:
+	.text       start:0x800EF5F8 end:0x800F19AC
+	.data       start:0x801CF150 end:0x801CF268
+	.bss        start:0x802BB680 end:0x802BB758 align:32
+	.sdata      start:0x803AD5E0 end:0x803AD5E8
+	.sbss       start:0x803ADD68 end:0x803ADDB0
+
+Dolphin/dvd/dvdqueue.c:
+	.text       start:0x800F19AC end:0x800F1BA4
+	.bss        start:0x802BB758 end:0x802BB778
+
+Dolphin/dvd/dvderror.c:
+	.text       start:0x800F1BA4 end:0x800F1CFC
+	.data       start:0x801CF268 end:0x801CF2A8
+
+Dolphin/dvd/fstload.c:
+	.text       start:0x800F1CFC end:0x800F1F3C
+	.data       start:0x801CF2A8 end:0x801CF318
+	.bss        start:0x802BB778 end:0x802BB7E8
+	.sdata      start:0x803AD5E8 end:0x803AD5F8
+	.sbss       start:0x803ADDB0 end:0x803ADDC0
+
+Dolphin/vi/vi.c:
+	.text       start:0x800F1F3C end:0x800F38D0
+	.data       start:0x801CF318 end:0x801CF5D9
+	.bss        start:0x802BB7E8 end:0x802BB930
+	.sbss       start:0x803ADDC0 end:0x803ADE10
+
+Dolphin/pad/Padclamp.c:
+	.text       start:0x800F38D0 end:0x800F3B08
+	.sdata      start:0x803AD5F8 end:0x803AD600
+
+Dolphin/pad/Pad.c:
+	.text       start:0x800F3B08 end:0x800F56E4
+	.data       start:0x801CF5E0 end:0x801CF678
+	.bss        start:0x802BB930 end:0x802BB980
+	.sdata      start:0x803AD600 end:0x803AD628
+	.sbss       start:0x803ADE10 end:0x803ADE40
+
+Dolphin/ai/ai.c:
+	.text       start:0x800F56E4 end:0x800F5FA4
+	.sbss       start:0x803ADE40 end:0x803ADE80
+
+Dolphin/ar/ar.c:
+	.text       start:0x800F5FA4 end:0x800F71EC
+	.sbss       start:0x803ADE80 end:0x803ADE98
+	.sdata2     start:0x803B07F8 end:0x803B0808
+
+Dolphin/ar/arq.c:
+	.text       start:0x800F71EC end:0x800F7580
+	.sbss       start:0x803ADE98 end:0x803ADEC0
+
+Dolphin/ax/AX.c:
+	.text       start:0x800F7580 end:0x800F75E8
+
+Dolphin/ax/AXAlloc.c:
+	.text       start:0x800F75E8 end:0x800F7ABC
+	.bss        start:0x802BB980 end:0x802BBA80
+	.sbss       start:0x803ADEC0 end:0x803ADEC4
+
+Dolphin/ax/AXAux.c:
+	.text       start:0x800F7ABC end:0x800F7DF0
+	.bss        start:0x802BBA80 end:0x802BE780
+	.sbss       start:0x803ADEC8 end:0x803ADEF4
+
+Dolphin/ax/AXCL.c:
+	.text       start:0x800F7DF0 end:0x800F8278
+	.bss        start:0x802BE780 end:0x802BED80
+	.sbss       start:0x803ADEF8 end:0x803ADF08
+
+# AXOut storage ends at 802C3588/803ADF24; AXSPB starts retain 32/8-byte alignment.
+Dolphin/ax/AXOut.c:
+	.text       start:0x800F8278 end:0x800F8934
+	.bss        start:0x802BED80 end:0x802C3588
+	.sbss       start:0x803ADF08 end:0x803ADF24
+
+Dolphin/ax/AXSPB.c:
+	.text       start:0x800F8934 end:0x800F8DFC
+	.bss        start:0x802C35A0 end:0x802C35D6
+	.sbss       start:0x803ADF28 end:0x803ADF4C
+
+Dolphin/ax/AXVPB.c:
+	.text       start:0x800F8DFC end:0x800FA040
+	.data       start:0x801CF678 end:0x801CF70C
+	.bss        start:0x802C35E0 end:0x802D33E0
+	.sbss       start:0x803ADF50 end:0x803ADF5C
+	.sdata2     start:0x803B0808 end:0x803B080C
+
+Dolphin/ax/DSPCode.c:
+	.data       start:0x801CF720 end:0x801D1100 align:32
+	.sdata      start:0x803AD628 end:0x803AD62A align:8
+
+Dolphin/ax/AXProf.c:
+	.text       start:0x800FA040 end:0x800FA088
+	.sbss       start:0x803ADF60 end:0x803ADF70
+
+Dolphin/axfx/reverb_hi.c:
+	.text       start:0x800FA088 end:0x800FAECC
+	.data       start:0x801D1100 end:0x801D1120
+	.sdata2     start:0x803B0810 end:0x803B084C
+
+Dolphin/axfx/reverb_std.c:
+	.text       start:0x800FAECC end:0x800FB870
+	.data       start:0x801D1120 end:0x801D1130
+	.sdata2     start:0x803B0850 end:0x803B0888
+
+Dolphin/axfx/chorus.c:
+	.text       start:0x800FB870 end:0x800FC258
+	.data       start:0x801D1130 end:0x801D1930
+	.sdata2     start:0x803B0888 end:0x803B0890
+
+Dolphin/axfx/delay.c:
+	.text       start:0x800FC258 end:0x800FC760
+	.sdata      start:0x803AD630 end:0x803AD638
+
+
+Dolphin/mix/mix.c:
+	.text       start:0x800FC760 end:0x800FE0E4
+	.data       start:0x801D1930 end:0x801D24F0
+	.bss        start:0x802D33E0 end:0x802D49E0
+	.sbss       start:0x803ADF70 end:0x803ADF7C
+
+Dolphin/dsp/dsp.c:
+	.text       start:0x800FE0E4 end:0x800FE410
+	.data       start:0x801D24F0 end:0x801D2525
+	.sbss       start:0x803ADF80 end:0x803ADF88
+
+
+Dolphin/dsp/dsp_task.c:
+	.text       start:0x800FE410 end:0x800FEC94
+	.data       start:0x801D2528 end:0x801D2668
+	.sbss       start:0x803ADF88 end:0x803ADFA0
+
+Dolphin/hio/hio.c:
+	.text       start:0x800FEC94 end:0x800FF010
+	.sdata      start:0x803AD638 end:0x803AD640
+	.sbss       start:0x803ADFA0 end:0x803ADFA8
+
+Dolphin/gx/GXInit.c:
+	.text       start:0x800FF010 end:0x801000B8
+	.bss        start:0x802D49E0 end:0x802D4F58
+	.sdata      start:0x803AD640 end:0x803AD648
+	.sbss       start:0x803ADFA8 end:0x803ADFB8
+	.sdata2     start:0x803B0890 end:0x803B08B0
+
+
+Dolphin/gx/GXAttr.c:
+	.text       start:0x801000B8 end:0x801014F0
+	.sbss       start:0x803ADFB8 end:0x803ADFD8
+	.data       start:0x801D2668 end:0x801D2788
+	.sdata      start:0x803AD648 end:0x803AD658
+
+Dolphin/gx/GXMisc.c:
+	.text       start:0x801014F0 end:0x801018BC
+	.sbss       start:0x803ADFD8 end:0x803ADFEC
+
+
+Dolphin/gx/GXGeometry.c:
+	.text       start:0x801018BC end:0x80101C74
+
+Dolphin/gx/GXFrameBuf.c:
+	.text       start:0x80101C74 end:0x80102810
+	.data       start:0x801D2788 end:0x801D2878
+	.sdata2     start:0x803B08B0 end:0x803B08C0
+
+Dolphin/gx/GXLight.c:
+	.text       start:0x80102810 end:0x80103128
+	.data       start:0x801D2878 end:0x801D2898
+	.sdata2     start:0x803B08C0 end:0x803B08F8
+
+Dolphin/gx/GXTexture.c:
+	.text       start:0x80103128 end:0x801044A8
+	.data       start:0x801D2898 end:0x801D2ABC
+	.sdata      start:0x803AD658 end:0x803AD696
+	.sdata2     start:0x803B08F8 end:0x803B0920
+
+
+Dolphin/gx/GXTev.c:
+	.text       start:0x801044A8 end:0x80104D48
+	.data       start:0x801D2AC0 end:0x801D2AE8
+
+Dolphin/gx/GXPixel.c:
+	.text       start:0x80104D48 end:0x80105490
+	.data       start:0x801D2AE8 end:0x801D2B08
+	.sdata2     start:0x803B0920 end:0x803B0950
+
+
+Dolphin/gx/GXDisplayList.c:
+	.text       start:0x80105490 end:0x80105504
+
+Dolphin/gx/GXTransform.c:
+	.text       start:0x80105504 end:0x80105CB8
+	.sdata2     start:0x803B0950 end:0x803B0970
+
+Dolphin/gx/GXPerf.c:
+	.text       start:0x80105CB8 end:0x80106560
+	.data       start:0x801D2B08 end:0x801D2BF4
+
+
+Dolphin/TRK_MINNOW_DOLPHIN/nubevent.c:
+	.text       start:0x80106560 end:0x80106924
+	.bss        start:0x802D4F58 end:0x802D4F80
+
+Dolphin/TRK_MINNOW_DOLPHIN/nubinit.c:
+	.text       start:0x80106924 end:0x80106AB8
+	.rodata     start:0x801762A8 end:0x801762C8
+	.bss        start:0x802D4F80 end:0x802D4F84
+
+Dolphin/TRK_MINNOW_DOLPHIN/msg.c:
+	.text       start:0x80106AB8 end:0x80106AE0
+
+Dolphin/TRK_MINNOW_DOLPHIN/msgbuf.c:
+	.text       start:0x80106AE0 end:0x80107328
+	.bss        start:0x802D4F88 end:0x802D6938
+
+Dolphin/TRK_MINNOW_DOLPHIN/serpoll.c:
+	.text       start:0x80107328 end:0x801074F0
+	.bss        start:0x802D6938 end:0x802D6950
+
+Dolphin/TRK_MINNOW_DOLPHIN/usr_put.c:
+	.text       start:0x801074F0 end:0x801074F4
+
+Dolphin/TRK_MINNOW_DOLPHIN/dispatch.c:
+	.text       start:0x801074F4 end:0x8010758C
+	.data       start:0x801D2BF8 end:0x801D2C80
+	.bss        start:0x802D6950 end:0x802D6958
+
+Dolphin/TRK_MINNOW_DOLPHIN/msghndlr.c:
+	.text       start:0x8010758C end:0x80108830
+	.data       start:0x801D2C80 end:0x801D2CB8
+
+Dolphin/TRK_MINNOW_DOLPHIN/support.c:
+	.text       start:0x80108830 end:0x80108D9C
+
+
+
+Dolphin/TRK_MINNOW_DOLPHIN/flush_cache.c:
+	.text       start:0x80108D9C end:0x80108DD4
+
+Dolphin/TRK_MINNOW_DOLPHIN/mem_TRK.c:
+	.init       start:0x80003384 end:0x800033D8
+	.text       start:0x80108DD4 end:0x80108E98
+
+Dolphin/TRK_MINNOW_DOLPHIN/targimpl.c:
+	.text       start:0x80108E98 end:0x8010A474
+	.rodata     start:0x801762C8 end:0x80176314
+	.data       start:0x801D2CB8 end:0x801D2CE8
+	.bss        start:0x802D6958 end:0x802D6ED8
+
+Dolphin/TRK_MINNOW_DOLPHIN/__exception.s:
+	.init       start:0x800033D8 end:0x8000530C
+
+Dolphin/TRK_MINNOW_DOLPHIN/dolphin_trk.c:
+	.init       start:0x8000530C end:0x8000532C
+	.text       start:0x8010A474 end:0x8010A6B4
+	.data       start:0x801D2CE8 end:0x801D2D28
+	.bss        start:0x802D6ED8 end:0x802D6EE0
+
+Dolphin/TRK_MINNOW_DOLPHIN/mpc_7xx_603e.c:
+	.text       start:0x8010A6B4 end:0x8010AA2C
+
+Dolphin/TRK_MINNOW_DOLPHIN/main_TRK.c:
+	.text       start:0x8010AA2C end:0x8010AA74
+	.bss        start:0x802D6EE0 end:0x802D6EE8
+
+Dolphin/TRK_MINNOW_DOLPHIN/dolphin_trk_glue.c:
+	.text       start:0x8010AA74 end:0x8010ADCC
+	.data       start:0x801D2D28 end:0x801D2D48
+	.bss        start:0x802D6EE8 end:0x802D6EE8
+
+Dolphin/MSL_C/PPCEABI/bare/H/ansi_files.c:
+	.data       start:0x801D2D48 end:0x801D2E20
+
+Dolphin/TRK_MINNOW_DOLPHIN/targcont.c:
+	.text       start:0x8010ADCC end:0x8010AE00
+
+Dolphin/Runtime/PPCEABI/H/__va_arg.c:
+	.text       start:0x8010AE00 end:0x8010AEF4
+
+Dolphin/Runtime/PPCEABI/H/global_destructor_chain.c:
+	.text       start:0x8010AEF4 end:0x8010AF3C
+	.dtors      start:0x80173160 end:0x80173164
+	.sbss       start:0x803ADFF0 end:0x803ADFF8
+
+Dolphin/Runtime/PPCEABI/H/runtime.c:
+	.text       start:0x8010AF3C end:0x8010B458
+	.rodata     start:0x80176318 end:0x80176330
+
+Dolphin/MSL_C/PPCEABI/bare/H/abort_exit.c:
+	.text       start:0x8010B458 end:0x8010B564
+	.bss        start:0x802D6EE8 end:0x802D70E8
+	.sbss       start:0x803ADFF8 end:0x803AE010
+
+Dolphin/MSL_C/PPCEABI/bare/H/errno.c:
+	.sbss       start:0x803AE010 end:0x803AE014
+
+# Original unit src/OBJECT/main/data100/dvd_read_stack.c; typed stock Raw and final ELF exports exact.
+
+
+
+
+
+
+
+# The wait thread run request and exit acknowledgement share the last two small-data words.
+
+
+# Original unit src/OBJECT/main/data100/mws_svm_instance_workspaces.c; typed stock Raw and final ELF exports exact.
+
+# Original unit src/OBJECT/main/data100/transform_work64.c; typed stock Raw and final ELF exports exact.
+
+
+# Original unit src/OBJECT/main/data100/decoder_workspace.c; typed stock Raw and final ELF exports exact.
+
+# Original unit src/OBJECT/main/data100/yuv_component_lookup.c; typed stock Raw and final ELF exports exact.
+
+Dolphin/MSL_C/PPCEABI/bare/H/ansi_fp.c:
+	.text       start:0x8010B564 end:0x8010B918
+	.rodata     start:0x80176330 end:0x801763B8
+	.sdata2     start:0x803B0970 end:0x803B0998
+
+Dolphin/MSL_C/PPCEABI/bare/H/buffer_io.c:
+	.text       start:0x8010B918 end:0x8010BA18
+
+Dolphin/MSL_C/PPCEABI/bare/H/critical_regions.ppc_eabi.c:
+	.text       start:0x8010BA18 end:0x8010BA1C
+
+Dolphin/MSL_C/PPCEABI/bare/H/ctype.c:
+	.text       start:0x8010BA1C end:0x8010BA6C
+	.rodata     start:0x801763B8 end:0x801766B8
+
+Dolphin/MSL_C/PPCEABI/bare/H/direct_io.c:
+	.text       start:0x8010BA6C end:0x8010BD48
+
+Dolphin/MSL_C/PPCEABI/bare/H/mbstring.c:
+	.text       start:0x8010BD48 end:0x8010BD84
+
+Dolphin/MSL_C/PPCEABI/bare/H/mem.c:
+	.text       start:0x8010BD84 end:0x8010BED0
+
+Dolphin/MSL_C/PPCEABI/bare/H/mem_funcs.c:
+	.text       start:0x8010BED0 end:0x8010C1AC
+
+Dolphin/MSL_C/PPCEABI/bare/H/misc_io.c:
+	.text       start:0x8010C1AC end:0x8010C1B0
+
+Dolphin/MSL_C/PPCEABI/bare/H/printf.c:
+	.text       start:0x8010C1B0 end:0x8010DC80
+	.rodata     start:0x801766B8 end:0x801766C8
+	.data       start:0x801D2E20 end:0x801D3040
+	.sdata      start:0x803AD698 end:0x803AD6A0
+	.sdata2     start:0x803B0998 end:0x803B09A0
+
+Dolphin/MSL_C/PPCEABI/bare/H/rand.c:
+	.text       start:0x8010DC80 end:0x8010DCAC
+	.sdata      start:0x803AD6A0 end:0x803AD6A4
+
+Dolphin/MSL_C/PPCEABI/bare/H/scanf.c:
+	.text       start:0x8010DCAC end:0x8010DD3C
+
+Dolphin/MSL_C/PPCEABI/bare/H/string.c:
+	.text       start:0x8010DD3C end:0x8010E0CC
+	.sdata      start:0x803AD6A8 end:0x803AD6B0
+
+Dolphin/MSL_C/PPCEABI/bare/H/strtoul.c:
+	.text       start:0x8010E0CC end:0x8010E4D8
+	.data       start:0x801D3040 end:0x801D3084
+
+Dolphin/MSL_C/PPCEABI/bare/H/float.c:
+	.data       start:0x801D3088 end:0x801D3090
+
+Dolphin/MSL_C/PPCEABI/bare/H/uart_console_io.c:
+	.text       start:0x8010E4D8 end:0x8010E658
+	.sbss       start:0x803AE018 end:0x803AE020
+
+Dolphin/MSL_C/PPCEABI/bare/H/wchar_io.c:
+	.text       start:0x8010E658 end:0x8010E6D8
+
+Dolphin/MSL_C/PPCEABI/bare/H/e_asin.c:
+	.text       start:0x8010E6D8 end:0x8010E6E0
+
+Dolphin/MSL_C/PPCEABI/bare/H/e_log.c:
+	.text       start:0x8010E6E0 end:0x8010E968
+	.sbss       start:0x803AE020 end:0x803AE028
+	.sdata2     start:0x803B09A0 end:0x803B0A20
+
+Dolphin/MSL_C/PPCEABI/bare/H/e_log10.c:
+	.text       start:0x8010E968 end:0x8010EA84
+	.sbss       start:0x803AE028 end:0x803AE030
+	.sdata2     start:0x803B0A20 end:0x803B0A50
+
+Dolphin/MSL_C/PPCEABI/bare/H/e_pow.c:
+	.text       start:0x8010EA84 end:0x8010F2BC
+	.rodata     start:0x801766C8 end:0x801766F8
+	.sdata2     start:0x803B0A50 end:0x803B0B60
+
+Dolphin/MSL_C/PPCEABI/bare/H/e_rem_pio2.c:
+	.text       start:0x8010F2BC end:0x8010F6B0
+	.rodata     start:0x801766F8 end:0x80176880
+	.sdata2     start:0x803B0B60 end:0x803B0BB8
+
+Dolphin/MSL_C/PPCEABI/bare/H/fminmaxdim.c:
+	.text       start:0x8010F6B0 end:0x8010F730
+
+Dolphin/MSL_C/PPCEABI/bare/H/k_cos.c:
+	.text       start:0x8010F730 end:0x8010F828
+	.sdata2     start:0x803B0BB8 end:0x803B0C00
+
+Dolphin/MSL_C/PPCEABI/bare/H/k_rem_pio2.c:
+	.text       start:0x8010F828 end:0x801108CC
+	.rodata     start:0x80176880 end:0x801768D0
+	.sdata2     start:0x803B0C00 end:0x803B0C40
+
+Dolphin/MSL_C/PPCEABI/bare/H/k_sin.c:
+	.text       start:0x801108CC end:0x80110970
+	.sdata2     start:0x803B0C40 end:0x803B0C78
+
+Dolphin/MSL_C/PPCEABI/bare/H/s_copysign.c:
+	.text       start:0x80110970 end:0x8011099C
+
+Dolphin/MSL_C/PPCEABI/bare/H/s_cos.c:
+	.text       start:0x8011099C end:0x80110A7C
+	.sdata2     start:0x803B0C78 end:0x803B0C80
+
+Dolphin/MSL_C/PPCEABI/bare/H/s_floor.c:
+	.text       start:0x80110A7C end:0x80110BE8
+	.sdata2     start:0x803B0C80 end:0x803B0C90
+
+Dolphin/MSL_C/PPCEABI/bare/H/s_frexp.c:
+	.text       start:0x80110BE8 end:0x80110C84
+	.sdata2     start:0x803B0C90 end:0x803B0C98
+
+Dolphin/MSL_C/PPCEABI/bare/H/s_ldexp.c:
+	.text       start:0x80110C84 end:0x80110DFC
+	.sdata2     start:0x803B0C98 end:0x803B0CC0
+
+Dolphin/MSL_C/PPCEABI/bare/H/w_log.c:
+	.text       start:0x80110DFC end:0x80110E1C
+
+Dolphin/MSL_C/PPCEABI/bare/H/w_log10.c:
+	.text       start:0x80110E1C end:0x80110E3C
+
+Dolphin/MSL_C/PPCEABI/bare/H/w_pow.c:
+	.text       start:0x80110E3C end:0x80110E5C
+
+Dolphin/MSL_C/PPCEABI/bare/H/hyperbolicsf.c:
+	.text       start:0x80110E5C end:0x80110E64
+
+Dolphin/MSL_C/PPCEABI/bare/H/inverse_trig.c:
+	.text       start:0x80110E64 end:0x80111240
+	.rodata     start:0x801768D0 end:0x80176988
+	.sdata2     start:0x803B0CC0 end:0x803B0CE0
+
+Dolphin/MSL_C/PPCEABI/bare/H/ceilfloor.c:
+	.text       start:0x80111240 end:0x80111390
+	.sdata2     start:0x803B0CE0 end:0x803B0CE8
+
+Dolphin/MSL_C/PPCEABI/bare/H/trigf.c:
+	.text       start:0x80111390 end:0x8011177C
+	.ctors      start:0x80173140 end:0x80173144
+	.rodata     start:0x80176988 end:0x80176998
+	.data       start:0x801D3090 end:0x801D30A0
+	.sdata2     start:0x803B0CE8 end:0x803B0D00
+
+Dolphin/MSL_C/PPCEABI/bare/H/common_float_tables.c:
+	.rodata     start:0x80176998 end:0x80176DE8
+
+Dolphin/MSL_C/PPCEABI/bare/H/math_inlines.c:
+	.text       start:0x8011177C end:0x8011180C
+	.sdata2     start:0x803B0D00 end:0x803B0D18
+
+Dolphin/MSL_C/PPCEABI/bare/H/powf.c:
+	.text       start:0x8011180C end:0x80111F4C
+	.rodata     start:0x80176DE8 end:0x80177030
+	.sdata2     start:0x803B0D18 end:0x803B0D50
+
+Dolphin/MSL_C/PPCEABI/bare/H/logf.c:
+	.text       start:0x80111F4C end:0x801120B8
+	.sdata2     start:0x803B0D50 end:0x803B0D70
+
+
+Ninja/njFraction.c:
+	.text       start:0x801120B8 end:0x80112320
+	.sdata2     start:0x803B0D70 end:0x803B0D88
+	.sbss       start:0x803AE030 end:0x803AE034
+
+Ninja/njRoundOff.c:
+	.text       start:0x80112320 end:0x8011235C
+	.sdata2     start:0x803B0D88 end:0x803B0D8C
+
+
+Ninja/njRoundUp.c:
+	.text       start:0x8011235C end:0x801123EC
+	.sdata2     start:0x803B0D90 end:0x803B0D94
+
+
+# njInitCamera starts the unassigned prefix after njSinCos at 1123EC.
+# Camera/projection uses _nj_screen_, clip/FOV state and B0D98..B0E10;
+# 112A1C begins the following shared motion-context callbacks at AE04C.
+# Separate signed-conversion pools identify the camera, screen and projection SDK units.
+
+Ninja/ninja_camera.c:
+	.text       start:0x801123EC end:0x8011261C
+	.rodata     start:0x80177030 end:0x80177040 align:8
+	.sdata2     start:0x803B0D98 end:0x803B0DC0 align:8
+
+
+Ninja/ninja_screen.c:
+	.sbss       start:0x803AE038 end:0x803AE040 align:8
+	.text       start:0x8011261C end:0x80112818
+	.sdata2     start:0x803B0DC0 end:0x803B0DE4 align:8
+
+Ninja/ninja_projection.c:
+	.bss        start:0x802D70E8 end:0x802D7140 align:8
+	.text       start:0x80112818 end:0x80112A1C
+	.sdata2     start:0x803B0DE8 end:0x803B0E18 align:8
+
+# 112A1C camera animation, interpolation and object traversal share AE04C,
+# AE040/AE048 and B0E18..B0E60. Keep their callback dispatch together.
+# 113FE8 instead initializes the fresh AE050..AE06C debug-text context.
+Ninja/ninja_motion_interpolation.c:
+	.text       start:0x80112A1C end:0x801134D0
+	.sdata2     start:0x803B0E18 end:0x803B0E50 align:8
+	.bss        start:0x802D7140 end:0x802D7168 align:8
+
+
+
+Ninja/ninja_motion_blend.c:
+	.text       start:0x801134D0 end:0x801137A8
+	.sbss       start:0x803AE040 end:0x803AE044 align:8
+	.sdata2     start:0x803B0E50 end:0x803B0E54 align:8
+
+Ninja/ninja_motion.c:
+	.sbss       start:0x803AE048 end:0x803AE050 align:8
+	.rodata     start:0x80177040 end:0x80177050 align:8
+	.text       start:0x801137A8 end:0x80113F98
+	.data       start:0x801D30A0 end:0x801D30C4 align:8
+	.sdata      start:0x803AD6B0 end:0x803AD6B8 align:8
+	.bss        start:0x802D7168 end:0x802D71F8 align:8
+    .sdata2     start:0x803B0E58 end:0x803B0E68 align:8
+
+
+
+
+
+
+
+# GQR1 color conversions have rendering callers and use native paired-single instructions.
+MAIN/ninja_gx_color_conversion.o:
+	.text       start:0x80113F98 end:0x80113FE8
+
+# Debug state AE050..AE06C and B0E68..B0E94 span 113FE8..114B28.
+# Retain the five trailing GX wrappers: their only parent caller is 114B28.
+# 114EE8 starts njAddVector and the matrix/vector group, with fresh B0E98.
+
+Ninja/ninja_debug_text.c:
+	.sdata      start:0x803AD6B8 end:0x803AD6C0 align:8
+	.text       start:0x80113FE8 end:0x80114EE8
+	.data       start:0x801D30E0 end:0x801D5118 align:32
+	.sdata2     start:0x803B0E68 end:0x803B0E98 align:8
+	.bss        start:0x802D71F8 end:0x802D7218 align:8
+	.sbss       start:0x803AE050 end:0x803AE070 align:8
+
+# njAddVector through njTranslateEx share matrix/vector/quaternion operations,
+# _nj_current_matrix_ptr_, base/stack state and B0E98..B0EF8.
+# Stop at 1161CC: that 56-byte byte-swap helper is called by the following
+# 116204 XIBG/TRVG loader; preserve both in the automatic remainder.
+MAIN/ninja_matrix.c:
+	.text       start:0x80114EE8 end:0x8011551C
+	.sdata2     start:0x803B0E98 end:0x803B0EAC align:8
+	.sdata      start:0x803AD6C0 end:0x803AD6C8 align:8
+
+
+
+
+
+
+# Quaternion blend has a distinct aligned unity and zero literal pool.
+Ninja/ninja_quaternion_blend.c:
+	.text       start:0x8011551C end:0x80115660
+	.sdata2     start:0x803B0EB0 end:0x803B0EB8 align:8
+
+# Reflection has its own zero/radians-to-angle/scale compiler literal pool.
+Ninja/ninja_matrix_reflection.c:
+	.text       start:0x80115660 end:0x801158A8
+	.sdata2     start:0x803B0EB8 end:0x803B0EE0 align:8
+
+Ninja/njRotateZ.c:
+	.text       start:0x801158A8 end:0x80115928
+	.sdata2     start:0x803B0EE0 end:0x803B0EF0 align:8
+
+
+MAIN/ninja_matrix_setup.c:
+	.text       start:0x80115928 end:0x80115C60
+	.sdata      start:0x803AD6C8 end:0x803AD6D0 align:8
+
+# Rotate X has the second independent angle and signed conversion literal cell.
+Ninja/njRotateX.c:
+	.text       start:0x80115C60 end:0x80115CE0
+	.sdata2     start:0x803B0EF0 end:0x803B0F00 align:8
+
+MAIN/ninja_matrix_transform.c:
+	.sdata      start:0x803AD6D0 end:0x803AD6D4 align:8
+	.text       start:0x80115CE0 end:0x801161CC
+
+# Texture loading, surface transfer, texture manager and palette operations.
+Ninja/ninja_texture_resources.c:
+	.text       start:0x801161CC end:0x80118498
+	.sdata      start:0x803AD6D8 end:0x803AD6E1 align:8
+	.rodata     start:0x80177050 end:0x801770A0
+	.sbss       start:0x803AE070 end:0x803AE0F8 align:8
+	.data       start:0x801D5118 end:0x801D5138
+	.sdata2     start:0x803B0F00 end:0x803B0F40 align:8
+	.bss        start:0x802D7218 end:0x802D7754 align:8
+
+# Context initialization, blend modes and display copy state.
+
+# Original gjSystem.c panic string at801D5118; VI/GX setup/flip/retrace cluster
+# and shared immutable pool803B0F00..3F end before new texture-buffer state.
+Ninja/ninja_display_state.c:
+	.bss        start:0x80357758 end:0x80357C60 align:8
+
+
+
+# New buffer state AE0F8/FC; D5138 dispatches four handlers1867C/18810/1896C/18A3C.
+# Stop at18BFC: following byte-swap helper is called only by18E78/18FC0 parsers.
+Ninja/ninja_texture_load.c:
+	.data       start:0x801D5138 end:0x801D5148 align:8
+	.sdata      start:0x803AD6E8 end:0x803AD6F0 align:8
+	.bss        start:0x80357C60 end:0x80357C80 align:8
+	.text       start:0x80118498 end:0x80118BFC
+	.sbss       start:0x803AE0F8 end:0x803AE100
+
+# Cursor AE100/104 and swap18BFC stay within the ten-function texture loader;
+# all seven swap calls belong to18E78/18FC0, before a duplicate swap at1921C.
+Ninja/ninja_asset_archive.c:
+	.text       start:0x80118BFC end:0x801196EC
+	.sbss       start:0x803AE100 end:0x803AE108
+
+
+Ninja/ninja_memory.c:
+	.text       start:0x801196EC end:0x801199B0
+	.sbss       start:0x803AE108 end:0x803AE110
+	.rodata     start:0x801770A0 end:0x801770B0 align:8
+
+# Independent swap1921C/value-swap19254 stay with NJ/GJ/POF0 loader19284;
+# four/two helper calls are local and no preceding archive cursor is referenced.
+
+# Known njMemCopy variants/MAlloc/syCalloc/syFree; E108/10C heap dispatch
+# and801770A0 callbacks1989C/198C4/198EC/19944 form the memory group.
+
+# New PADRead/PADClamp/PADReset cluster uses BSS357C80/357E60/357F60;
+# private19BD8/19C4C helpers are called only by19A04.
+
+
+
+# 19C74 initializes matrix-stack globals, identity matrix and48-byte copy;
+# next19CE8 switches to independent DVD context rather than matrix state.
+
+
+# New file state AE110/114/118, DVDOpen/Close and sector reads;
+# Original gdfs.c / illegal-file-access panic text identifies this file block.
+
+# New immutable pool B0F40..67 and draw flag AE120; GX primitive setup
+# keeps A280/A5AC vertex FIFO helpers and their direct callers together.
+
+Ninja/ninja_peripheral_input.c:
+	.text       start:0x801199B0 end:0x80119CE8
+	.sdata      start:0x803AD6F0 end:0x803AD6F8 align:8
+	.data       start:0x801D5148 end:0x801D5208
+	.bss        start:0x80357C80 end:0x80357F90 align:8
+
+
+Ninja/gdfs.c:
+	.text       start:0x80119CE8 end:0x80119FD8
+	.sdata      start:0x803AD6F8 end:0x803AD700 align:8
+	.data       start:0x801D5208 end:0x801D521C
+	.sbss       start:0x803AE110 end:0x803AE11C align:8
+
+Ninja/ninja_gx_primitives.c:
+	.text       start:0x80119FD8 end:0x8011A6D4
+	.sdata2     start:0x803B0F40 end:0x803B0F68
+	.sbss       start:0x803AE120 end:0x803AE128
+
+# A6D4 is called only by A76C, which uses 0x801770B0/77110/77170 tables and the 0x803B0F68 pool.
+Ninja/ninja_box_overlap.c:
+	.text       start:0x8011A6D4 end:0x8011B3E0
+	.rodata     start:0x801770B0 end:0x80177188
+	.sdata2     start:0x803B0F68 end:0x803B0F78
+
+# These three distance and intersection routines each own an independent, aligned float pool.
+Ninja/njDistanceL2PL.c:
+	.text       start:0x8011B3E0 end:0x8011B51C
+	.sdata2     start:0x803B0F78 end:0x803B0F7C align:8
+
+Ninja/njDistanceP2L.c:
+	.text       start:0x8011B51C end:0x8011B65C
+	.sdata2     start:0x803B0F80 end:0x803B0F88 align:8
+
+Ninja/njDistanceP2P.c:
+	.text       start:0x8011B65C end:0x8011B7B8
+	.sdata2     start:0x803B0F88 end:0x803B0F94 align:8
+
+
+Ninja/ninja_geometry.c:
+	.text       start:0x8011B7B8 end:0x8011BDB4
+	.sdata2     start:0x803B0F98 end:0x803B0FA4 align:8
+
+
+Ninja/ninja_line_parallel.c:
+	.text       start:0x8011BDB4 end:0x8011C380
+	.sdata2     start:0x803B0FA8 end:0x803B0FAC align:8
+	.sdata      start:0x803AD700 end:0x803AD718 align:8
+	.bss        start:0x80357F90 end:0x80357FB0 align:8
+	.data       start:0x801D5220 end:0x801D5260 align:8
+	.sbss       start:0x803AE128 end:0x803AE13A align:8
+
+
+
+# C03C owns the GX texture lookup and its GXTexObj at 80357F90.
+
+# The alternate entry and paired matrix code share the same native span.
+
+# Native assertion names nuReLoadTexture.c at801D5248 and calls16788;
+# C21C changes to the paired-single current-matrix identity operation.
+
+# C21C loads _nj_current_matrix_ptr_ and the AD714 1.0f scalar, then fills its48-byte identity matrix; four shadow/polygon callers consume this no-argument operation.
+# C1A4 is the distinct nuReLoadTexture.c assertion/texture bridge; C254 changes to the separate AE128..139 GX fog cache. Data owners stay unchanged.
+
+
+# Separate fog cache AE128..139/GXSetFog and known njEnable/DisableFog;
+# next C380/C3A0 motion setup wrappers have a separate owner outside fog.
+
+# C380 forwards motion/frame to113B10 and C3A0 forwards the object callback
+# to113B08/AE048. Neither reads fog, texture, matrix or local literal state.
+# Keep this conservative declaration-only wrapper pair separate from both neighbors.
+Ninja/ninja_motion_setup.c:
+	.text       start:0x8011C380 end:0x8011C3C0
+
+# Independent texture-file loader uses357860 status and file open/read/close;
+# stops before the new vertex state/FIFO cluster and its B0FB0 literal.
+
+# New vertex state AE0B4/0B8 and private C5F4/C5F8/C608/C614 FIFO helpers
+# all used by C508; its distinct B0FB0 literal is confined to this draw block.
+Ninja/ninja_vertex_draw.c:
+	.text       start:0x8011C3C0 end:0x8011C628
+	.sdata2     start:0x803B0FB0 end:0x803B0FB4
+
+# Material/chunk state AE0E8/140..15C, named njCnkCacheDrawModel and
+# B0FB8..C4 pool; retain recursive model walker and every D594..DA1C FIFO helper.
+Ninja/ninja_texture_draw.c:
+	.sdata      start:0x803AD718 end:0x803AD720 align:8
+	.sbss       start:0x803AE140 end:0x803AE160 align:8
+	.bss        start:0x80357FB0 end:0x803580E0 align:8
+	.text       start:0x8011C628 end:0x8011E3B4
+	.sdata2     start:0x803B0FB8 end:0x803B0FC8 align:8
+
+# njDrawTexture3DEx keeps E288/E330..E350 FIFO helpers and public E364 hook;
+# stop before E3B4 line setup: its AE160 state continues into E568 beyond E544.
+
+# Line setup stores AE160 for E568; E544/E548/E554 FIFO helpers stay with their sole caller.
+Ninja/ninja_line_draw.c:
+	.text       start:0x8011E3B4 end:0x8011E5E0
+	.sbss       start:0x803AE160 end:0x803AE168 align:8
+	.sdata2     start:0x803B0FC8 end:0x803B0FD0 align:8
+
+# E5E0 uses its own -1 pool at 0x803B0FD0 and only its trailing E6BC/E6C0/E6D0/E6DC helpers.
+Ninja/ninja_textured_polygon.c:
+	.text       start:0x8011E5E0 end:0x8011E6F0
+	.sdata2     start:0x803B0FD0 end:0x803B0FD4
+
+# The color rectangle has an independent -1 pool and its own FIFO writers.
+Ninja/ninja_billboard_color.c:
+	.text       start:0x8011E6F0 end:0x8011E8E4
+	.sdata2     start:0x803B0FD8 end:0x803B0FDC align:8
+
+# The sprite renderers share the color, depth, UV and conversion constants.
+Ninja/ninja_billboard_draw.c:
+	.text       start:0x8011E8E4 end:0x8011F57C
+	.sdata2     start:0x803B0FE0 end:0x803B0FFC align:8
+	.data       start:0x801D5260 end:0x801D52B0 align:8
+	.sbss       start:0x803AE168 end:0x803AE170 align:8
+
+# Five F21C callback adapters bind chunk drawing to later motion traversal; next F2E4 starts AE168 point state.
+
+# New AE168/FF8 point state; F4D4 helpers stay with F440, followed by default-driver stubs and fog diagnostics.
+
+# New 1000..1010 pool; projection/matrix, texture and vertex/channel GX state helpers precede gjLight.c.
+
+# Original gjLight.c/illegal Light ID strings; FB74 checker and all five callers share light state and 1018 pool.
+
+# FEF4 begins primitive emission; FFD0/20124 FIFO groups remain with all callers including 20158.
+
+# Node/motion matrix traversal and shared AD6B0/AE170/AE178 plus D52E8/D5318 tables; next21850 opens1030 pool.
+# Separate 8-byte-aligned switch tables and duplicate 1.0f pools mark the
+# shape-link transition at 80120F20; fixed-profile Raw agrees for both TUs.
+
+
+Ninja/ninja_render_state.c:
+	.text       start:0x8011F57C end:0x8011FB74
+	.sdata2     start:0x803B1000 end:0x803B1018
+	.bss        start:0x803580E0 end:0x80358100 align:8
+
+Ninja/gjLight.c:
+	.text       start:0x8011FB74 end:0x8011FEF4
+	.data       start:0x801D52B0 end:0x801D52E8 align:8
+	.sdata2     start:0x803B1018 end:0x803B101C align:8
+
+Ninja/ninja_motion_draw.c:
+	.text       start:0x8011FEF4 end:0x80120F20
+	.sdata2     start:0x803B1020 end:0x803B1024 align:8
+	.data       start:0x801D52E8 end:0x801D5314 align:8
+	.sbss       start:0x803AE170 end:0x803AE178 align:8
+
+
+# Ginja draw-state helpers use the 1030..103C bank and AE0D0..0F0 state.
+# Motion palettes and object walkers restart their matrix literals at 1050.
+
+Ninja/ninja_shape_blend.c:
+	.text       start:0x80120F20 end:0x80121850 align:4
+	.data       start:0x801D5318 end:0x801D5348 align:8
+	.bss        start:0x80358100 end:0x80358148 align:8
+	.sbss       start:0x803AE178 end:0x803AE180 align:8
+	.sdata2     start:0x803B1028 end:0x803B1030 align:8
+
+Ninja/ninja_ginja_state.c:
+	.text       start:0x80121850 end:0x80122BA4 align:4
+	.sdata2     start:0x803B1030 end:0x803B1050 align:8
+	.sbss       start:0x803AE180 end:0x803AE1B0 align:8
+	.bss        start:0x80358148 end:0x803581C4 align:8
+	.data       start:0x801D5348 end:0x801D5470 align:8
+
+
+# Motion palette and object walkers begin a separate four-float matrix bank.
+Ninja/ninja_ginja_motion.c:
+	.sbss       start:0x803AE1B0 end:0x803AE1B8 align:8
+	.text       start:0x80122BA4 end:0x8012338C align:4
+	.bss        start:0x803581C8 end:0x80358410 align:8
+	.sdata2     start:0x803B1050 end:0x803B1060 align:8
+
+# New DVD worker2338C/thread creator234CC and callbacks AE1B8..1CC,
+# thread358410/stack358720; next235E0 is named EXI2 stub cluster.
+MAIN/dvd_threaded_read.c:
+	.text       start:0x8012338C end:0x801235E0
+	.bss        start:0x80358410 end:0x8035A730
+	.sbss       start:0x803AE1B8 end:0x803AE1D0 align:8
+
+# Named EXI2/AMC stubs belong to the SDK debug-transport table selected by
+# InitMetroTRKCommTable. Preserve four4B returns and four8B constant returns;
+# both neighbors change to independent DVD-worker and CRI callback state.
+Dolphin/amcstubs/AmcExi2Stubs.c:
+	.text       start:0x801235E0 end:0x80123D5C
+	.bss        start:0x8035A730 end:0x8035A9A0
+	.rodata     start:0x80177188 end:0x801771D8
+	.sbss       start:0x803AE1D0 end:0x803AE1F0
+
+# After unchanged EXI2 stubs, cvFsInit/Finish and SVM_DelCbSvr/SetCbSvr strings177188/1A8
+# share callback state35A730/AE1D0..1E4.
+
+# Ring backend: table801D5470 has nine methods, UUID801771D8, pool8035A9A0 and counter803AE1F0; constructor243DC retains callback245EC.
+CRI/sj_rbf.c:
+	.data       start:0x801D5470 end:0x801D54A0 align:8
+	.text       start:0x80123D5C end:0x801245F0
+	.rodata     start:0x801771D8 end:0x801771E8
+	.sbss       start:0x803AE1F0 end:0x803AE1F8
+	.bss        start:0x8035A9A0 end:0x8035D9A0
+
+# New read cohort: table801D54A0/UUID801771E8/pool8035D9A0/counter803AE1F8; retain callback24BE4 and unresolved lock/lifecycle/chunk support.
+
+CRI/sj_mem.c:
+	.text       start:0x801245F0 end:0x80124BE8
+	.rodata     start:0x801771E8 end:0x801771F8
+	.data       start:0x801D54A0 end:0x801D54D0
+	.bss        start:0x8035D9A0 end:0x8035DE20
+	.sbss       start:0x803AE1F8 end:0x803AE1FC align:8
+
+CRI/sj_crs.c:
+	.text       start:0x80124BE8 end:0x80124C60
+	.sbss       start:0x803AE200 end:0x803AE208
+
+CRI/sj_uni.c:
+	.text       start:0x80124C60 end:0x80124D54
+	.bss        start:0x8035DE20 end:0x8035EA20
+	.sbss       start:0x803AE208 end:0x803AE210
+
+
+CRI/lsc_err.c:
+	.bss        start:0x8035EA20 end:0x8035EB20 align:8
+	.text       start:0x80124D54 end:0x80124E6C
+	.sbss       start:0x803AE210 end:0x803AE218 align:8
+
+
+CRI/lsc.c:
+	.rodata     start:0x801771F8 end:0x80177298 align:8
+	.bss        start:0x8035EB20 end:0x80362EA0 align:8
+	.text       start:0x80124E6C end:0x8012535C
+	.sbss       start:0x803AE218 end:0x803AE228 align:8
+
+CRI/lsc_ini.c:
+	.rodata     start:0x80177298 end:0x80177323 align:8
+	.text       start:0x8012535C end:0x801257A4
+	.sbss       start:0x803AE228 end:0x803AE22C align:8
+	.sdata2     start:0x803B1060 end:0x803B1068 align:8
+	.bss        start:0x80362EA0 end:0x80362EC8 align:8
+
+
+# CVFS/GC Ver.2.22 string177328, path/dispatch362EC8 and device table363008 with
+# AE230..238; helpers257A4/26160/268FC stay here. Next26DC8 opens D9550/AE240 bitstream
+# tables.
+
+CRI/cri_cvfs.c:
+	.rodata     start:0x80177328 end:0x80177E38 align:8
+	.text       start:0x801257A4 end:0x80126DC8
+	.bss        start:0x80362EC8 end:0x80363340
+	.sbss       start:0x803AE230 end:0x803AE23C align:8
+	.sdata2     start:0x803B1068 end:0x803B1072 align:8
+
+# Original D9550 bit masks and AE240 bit-reader counter plus363340 context pool; retain refill27104 and constructors27328/27358.
+CRI/cri_bitstream.c:
+	.bss        start:0x80363340 end:0x803634A0 align:8
+	.text       start:0x80126DC8 end:0x801274E0
+	.sbss       start:0x803AE240 end:0x803AE248 align:8
+
+# New backwards data jump to D7550, AHX decode tables D95D8..9970 and1078 pool; keep ADXT_AttachAHX diagnostic28D00 with decode callers.
+CRI/ahx_grouped_sample_tables.c:
+	.data       start:0x801D95D8 end:0x801DA570 align:8
+
+
+
+
+CRI/cri_ahx_decode.c:
+	.sdata      start:0x803AD720 end:0x803AD728 align:8
+	.rodata     start:0x80177E38 end:0x80177E64 align:8
+	.bss        start:0x803634A0 end:0x803636C8
+	.sdata2     start:0x803B1078 end:0x803B1088
+	.text       start:0x801274E0 end:0x80128DB0
+	.sbss       start:0x803AE248 end:0x803AE250 align:8
+
+# Matrix kernel uses float zero at 0x803B1088; next phase family starts a separate pool at 0x803B1090.
+
+# Sixteen phase kernels share 0x803B1090/1094/1098; the reverse 16-entry dispatch at 0x801D9750 selects exactly this cohort.
+
+CRI/cri_ahx_phase_kernels.c:
+	.data       start:0x801D54D0 end:0x801D7550 align:8
+	.text       start:0x80128DB0 end:0x8012A2E0
+	.sdata2     start:0x803B1088 end:0x803B10A4 align:8
+
+# New3636C8 context slots and AE250..260 state; A2E0 zero-result hook is called by A6D8 and A860 in this block.
+CRI/cri_ahx_stream.c:
+	.bss        start:0x803636C8 end:0x80363710
+	.data       start:0x801DA570 end:0x801DADF0 align:8
+	.text       start:0x8012A2E0 end:0x8012AF34
+	.sbss       start:0x803AE250 end:0x803AE268
+	.rodata     start:0x80177E68 end:0x80177E98 align:8
+	.sdata2     start:0x803B10A8 end:0x803B10B0 align:8
+
+# New AE268..274 decode counters/callbacks and10B0 pool; retain AIFF/snd/SPSD/WAVE parsers and ADXB_DecodeHeaderAdx diagnostics through ED70.
+CRI/adx_sfa.c:
+	.rodata     start:0x80177E98 end:0x80177EC8 align:8
+	.sdata2     start:0x803B10B0 end:0x803B10B8 align:8
+	.sbss       start:0x803AE268 end:0x803AE270 align:8
+	.text       start:0x8012AF34 end:0x8012AF58
+
+CRI/adx_bahx.c:
+	.sbss       start:0x803AE270 end:0x803AE278 align:8
+	.text       start:0x8012AF58 end:0x8012AFD8
+
+CRI/adx_baif.c:
+	.sdata2     start:0x803B10B8 end:0x803B10C8 align:8
+	.text       start:0x8012AFD8 end:0x8012BC40
+
+CRI/adx_bau.c:
+	.data       start:0x801DADF0 end:0x801DAFF0 align:8
+	.sdata2     start:0x803B10C8 end:0x803B10D8 align:8
+	.text       start:0x8012BC40 end:0x8012CC30
+
+CRI/adx_bsc.c:
+	.rodata     start:0x80177EC8 end:0x80177F0B align:8
+	.bss        start:0x80363710 end:0x80364290
+	.text       start:0x8012CC30 end:0x8012D834
+
+CRI/adx_bsps.c:
+	.sdata2     start:0x803B10D8 end:0x803B1100 align:8
+	.text       start:0x8012D834 end:0x8012ED70
+	.sdata      start:0x803AD728 end:0x803AD730 align:8
+
+
+# ED70/EDA8/EDE0 share AE278 recursion state and call paired CRI lock/unlock services; EDEC starts metadata validators.
+
+# EDEC..F01C are complete 8000/8001 metadata validation/getter leaves; F09C starts a new 1100..1138 double/cosine pool.
+CRI/adx_crs.c:
+	.text       start:0x8012ED70 end:0x8012F29C
+	.sbss       start:0x803AE278 end:0x803AE280 align:8
+	.sdata2     start:0x803B1100 end:0x803B1140 align:8
+
+
+# F09C owns the cosine coefficient helper and 1100..1138 pool; F29C opens AE280 and the 177F10/178310 block tables.
+
+# F29C dispatcher and three full block kernels share 177F10/178310 tables and 1140..1148 constants; F9F8 starts diagnostics.
+
+
+CRI/adx_dcd5.c:
+	.sbss       start:0x803AE280 end:0x803AE288 align:8
+	.text       start:0x8012F29C end:0x8012F9F8
+	.sdata2     start:0x803B1140 end:0x803B1150 align:8
+	.rodata     start:0x80177F10 end:0x80178710 align:8
+
+# F9F8/FA88 format paired diagnostics using space string1150; FD00..FE48 share 364290/3642B0 and AE288/28C callbacks.
+CRI/adx_errs.c:
+	.sbss       start:0x803AE288 end:0x803AE290 align:8
+	.bss        start:0x80364290 end:0x803643B0
+	.text       start:0x8012F9F8 end:0x8012FE84
+	.sdata2     start:0x803B1150 end:0x803B1152
+
+# Keep FE84 public zero hook with runtime init/finish and 3643B0/364DF0/365230 contexts; shared state has later public users.
+CRI/adx_inis.c:
+	.text       start:0x8012FE84 end:0x8012FFD8
+	.sdata      start:0x803AD730 end:0x803AD734 align:8
+	.sbss       start:0x803AE290 end:0x803AE29C
+	.bss        start:0x803643B0 end:0x80364DF0 align:8
+
+CRI/adx_insh.c:
+	.text       start:0x8012FFD8 end:0x8013017C
+	.bss        start:0x80364DF0 end:0x80365230 align:8
+
+CRI/adx_amp.c:
+	.text       start:0x8013017C end:0x80132990
+	.bss        start:0x80365230 end:0x80367BF0 align:8
+	.sdata2     start:0x803B1158 end:0x803B1170 align:8
+	.sdata      start:0x803AD738 end:0x803AD740 align:8
+
+
+# 31044 opens 3665B0 decoder context; retain all kernels/helpers through32A54 with new1160 pool, before367BF0 streams.
+
+
+# ADXSTM owns the request and seek helpers from 32990 and the reader pool, diagnostics, and reset through 33448.
+
+CRI/adx_stmc.c:
+	.text       start:0x80132990 end:0x80133448
+	.rodata     start:0x80178710 end:0x80178770
+	.sdata      start:0x803AD740 end:0x803AD74C
+	.sbss       start:0x803AE2A0 end:0x803AE2AC
+	.bss        start:0x80367BF0 end:0x803685F0
+
+# 33448 opens AE2D0 callback cohort; retain1170..1190 playback constants and all creation/error helpers through351CC.
+
+
+CRI/adx_tlk.c:
+	.text       start:0x80133448 end:0x801346E8
+	.rodata     start:0x80178770 end:0x801787A0
+	.sdata2     start:0x803B1170 end:0x803B1190 align:8
+	.sbss       start:0x803AE2B0 end:0x803AE2D4
+
+CRI/adx_tlk2.c:
+	.text       start:0x801346E8 end:0x80134854
+	.rodata     start:0x801787A0 end:0x80178878
+	.sdata2     start:0x803B1190 end:0x803B1198 align:8
+	.bss        start:0x803685F0 end:0x803686F0
+
+CRI/adx_tsvr.c:
+	.sbss       start:0x803AE2D8 end:0x803AE2E4 align:8
+	.text       start:0x80134854 end:0x8013533C
+	.rodata     start:0x80178878 end:0x801788E8
+
+# 3533C opens AE2E8 ADPCM dispatch state and686F0 decoder pool; retain all coefficient/configure/reset helpers through356B0.
+CRI/adx_xpnd.c:
+	.sbss       start:0x803AE2E8 end:0x803AE2EC align:8
+	.text       start:0x8013533C end:0x8013592C
+	.bss        start:0x803686F0 end:0x80368A30
+
+
+# 356E0 begins the380CC..393E4 backend bridge thunks; keep the35704 public empty hook and35868 composite thunk in the bridge cohort.
+
+# 3592C opens1198/AE2F0 runtime guard, then8A30/6DA30/6E050 OS-thread state; keepGCD11A0 device initialization anderror forwarder before36004 read state.
+# ADXGC creates all three threads from this stack and thread storage.
+CRI/adx_mgc.c:
+	.bss        start:0x80368A30 end:0x8036E360 align:8
+	.data       start:0x801DAFF0 end:0x801DB008 align:8
+	.sbss       start:0x803AE2F0 end:0x803AE330 align:8
+	.sdata      start:0x803AD750 end:0x803AD758 align:8
+	.sdata2     start:0x803B1198 end:0x803B11A0 align:8
+	.rodata     start:0x801788E8 end:0x80178948 align:8
+	.text       start:0x8013592C end:0x80135F54
+
+CRI/adx_sugc.c:
+	.text       start:0x80135F54 end:0x80136004
+	.sdata2     start:0x803B11A0 end:0x803B11A8 align:8
+
+# ADXF_Finish and ADXF_Init use one BSS base for command counts, history, partitions and read jobs.
+# The build pointer references the adjacent ADXF/GC banner. Both are followed by native linker alignment.
+CRI/adx_fini.c:
+	.text       start:0x80136004 end:0x8013614C
+	.bss        start:0x8036E360 end:0x80370B00 align:8
+	.sbss       start:0x803AE330 end:0x803AE348 align:8
+	.rodata     start:0x80178948 end:0x80178976 align:8
+	.sdata2     start:0x803B11A8 end:0x803B11AC align:8
+
+# The reader uses separate command count and history addresses. It owns the sector buffer and its two pointers.
+CRI/adx_fcch.c:
+	.text       start:0x8013614C end:0x8013616C
+
+CRI/adx_fs.c:
+	.sdata2     start:0x803B11B0 end:0x803B11B4 align:8
+	.bss        start:0x80370B00 end:0x80372B80 align:8
+	.rodata     start:0x80178978 end:0x80178FDC align:8
+	.text       start:0x8013616C end:0x80137248
+	.sbss       start:0x803AE348 end:0x803AE350 align:8
+
+# GCCI version80178FE0 follows four extra zero bytes at78FDC; all13 DB008 hooks and AE350/354/358 state stay with DVD callback37248.
+CRI/gcci.c:
+	.data       start:0x801DB008 end:0x801DB070 align:8
+	.bss        start:0x80372B80 end:0x80373B2C align:8
+	.rodata     start:0x80178FE0 end:0x80179240 align:8
+	.text       start:0x80137248 end:0x80138020
+	.sbss       start:0x803AE350 end:0x803AE35C align:8
+
+
+CRI/gcci_sub.c:
+	.text       start:0x80138020 end:0x80138028
+	.bss        start:0x80373B30 end:0x80373C30 align:8
+	.sdata      start:0x803AD758 end:0x803AD75C align:8
+
+# 38028 opensAE360/364 error callbacks; retain the complete374DF0 backend/voice/helper cohort, AE368/36C lifecycle and all380CC..393E4 bridge providers before39404 ARAM getters.
+
+CRI/rna_err.c:
+	.text       start:0x80138028 end:0x8013808C
+	.bss        start:0x80373C30 end:0x80373D30 align:8
+	.sbss       start:0x803AE360 end:0x803AE368 align:8
+
+CRI/rna_crs.c:
+	.text       start:0x8013808C end:0x801380CC
+
+CRI/ax_rna.c:
+	.data       start:0x801DB070 end:0x801DB0EC align:8
+	.bss        start:0x80373D30 end:0x80375AF0 align:8
+	.rodata     start:0x80179240 end:0x801793B0 align:8
+	.text       start:0x801380CC end:0x80139404
+	.sbss       start:0x803AE368 end:0x803AE374 align:8
+	.sdata2     start:0x803B11B8 end:0x803B11BC align:8
+
+# 39404 opens ARAM getters/allocation helpers; keep75AF0 pool and completeAE378..388 initialization/free lifecycle through396D4 before3978C starts the separateAE3A4 ARQ work area.
+CRI/rna_res.c:
+	.bss        start:0x80375AF0 end:0x80375C70 align:8
+	.text       start:0x80139404 end:0x8013978C
+	.rodata     start:0x801793B0 end:0x80179400
+	.sbss       start:0x803AE378 end:0x803AE390
+
+# 3978C opens ARQ/gcaxSndMemory.c allocation services; the final memory diagnostic ends at 1794DC.
+GCAX/gcaxSndMemory.c:
+	.rodata     start:0x80179400 end:0x801794DC align:8
+	.text       start:0x8013978C end:0x8013A154
+
+# A154 opens GCAX.CONF parser/table state after four zero bytes before 8-aligned 1794E0; retain the remaining sound cohort and all data owners.
+CRI/ahx_allocation_table.c:
+	.data       start:0x801D7550 end:0x801D95D4 align:8
+
+
+
+
+GCAX/gcax_sound.c:
+	.bss        start:0x80375C70 end:0x80376090 align:8
+	.rodata     start:0x801794E0 end:0x801799BC align:8
+	.text       start:0x8013A154 end:0x8013BE18
+	.sdata2     start:0x803B11C0 end:0x803B11FC align:8
+	.data       start:0x801DB0F0 end:0x801DD1B4 align:8
+	.sbss       start:0x803AE390 end:0x803AE39C
+	.sdata      start:0x803AD760 end:0x803AD768 align:8
+
+# Voice allocation, envelopes and pitch share the private 184-byte literal pool.
+
+GCAX/gcax_voice.c:
+	.data       start:0x801DD1B8 end:0x801DD618 align:8
+	.text       start:0x8013BE18 end:0x8013E5A8
+	.sdata2     start:0x803B1200 end:0x803B12B8
+	.sdata      start:0x803AD768 end:0x803AD76C align:8
+
+# Channel state, bank handles and sequence loading follow the voice services.
+GCAX/gcax_channel_mix.c:
+	.text       start:0x8013E5A8 end:0x80141168
+	.sdata2     start:0x803B12B8 end:0x803B1304 align:8
+	.sbss       start:0x803AE3A0 end:0x803AE3A8
+	.rodata     start:0x801799C0 end:0x80179A28
+
+
+# 41168 opens scheduler-only 130C/1310 literals and fresh 1318/1320 biases; signed 1320 duplicates earlier 12F8.
+# 415A4 has one indexed direct caller at 4129C in 41168. Preserve both bodies, pragma scopes and existing data owners.
+GCAX/gcax_scheduler.c:
+	.text       start:0x80141168 end:0x801416EC
+	.sdata2     start:0x803B1308 end:0x803B1328
+
+# 416EC opens376190 Sofdec work state and1328/132C literals; retain the complete1238 work-area clear, mwPly create/start/stop lifecycle, error formatter, FS hooks and all read bridges through4405C.
+# 44064 begins independent double-precision DCT arithmetic with fresh1360 zero, followed by CRI DCT/GC diagnostics and390228/390428/AE410 tables. Existing data owners stay unchanged.
+# The player error formatter owns this separate 256-byte text buffer.
+
+
+# The player factory addresses the first AFS diagnostic and the private workspace as its two pool bases.
+sofdec/mwply/mwsfd.c:
+	.data       start:0x801DD618 end:0x801DD660 align:8
+	.bss        start:0x80376090 end:0x803773C8 align:8
+	.rodata     start:0x80179A28 end:0x80179E88
+	.sdata2     start:0x803B1328 end:0x803B1348
+	.text       start:0x801416EC end:0x80142E2C
+	.sbss       start:0x803AE3A8 end:0x803AE3C0
+
+
+sofdec/mwply/mwsfdsub.c:
+	.data       start:0x801DD660 end:0x801DD718 align:8
+	.bss        start:0x803773C8 end:0x80390128 align:8
+	.rodata     start:0x80179E88 end:0x8017A108
+	.sdata2     start:0x803B1348 end:0x803B1360
+	.text       start:0x80142E2C end:0x80143CCC
+	.sbss       start:0x803AE3C0 end:0x803AE3FC
+	.sdata      start:0x803AD770 end:0x803AD778 align:8
+
+sofdec/mwply/mwsfdsvm.c:
+	.text       start:0x80143CCC end:0x80144064
+	.bss        start:0x80390128 end:0x80390228 align:8
+	.sbss       start:0x803AE400 end:0x803AE410 align:8
+
+
+
+# 44064 opens double DCT with1360 zero; keep44348 cosine matrices390228/390428,
+# 4444C CRI DCT/GC1.669 diagnostic, DD718 quantizer transforms/GQR7 setup,
+# 390628 scale/lookup construction and45068 initialization through45240.
+# 45240 changes to memcpy/bitstream helpers and later AE424/428 MPS state;
+# leave that automatic remainder and all existing data/MPEG owners unchanged.
+MAIN/dct_ac.c:
+	.text       start:0x80144064 end:0x8014444C
+	.bss        start:0x80390228 end:0x80390628 align:8
+	.sbss       start:0x803AE410 end:0x803AE414
+	.sdata2     start:0x803B1360 end:0x803B1388
+
+MAIN/dct_ver.c:
+	.rodata     start:0x8017A108 end:0x8017A13A align:8
+	.text       start:0x8014444C end:0x80144458
+
+
+MAIN/cri_dct.c:
+	.data       start:0x801DD718 end:0x801DD748 align:8
+	.rodata     start:0x8017A140 end:0x8017A180 align:8
+	.sdata2     start:0x803B1388 end:0x803B13A0 align:8
+	.text       start:0x80144458 end:0x80145240
+	.sbss       start:0x803AE418 end:0x803AE41C align:8
+	.bss        start:0x80390628 end:0x80394828
+
+# CRI MPS/GC1.669 parser and0xC0-handle lifecycle: AE420/424/428;
+#46994 publishes17A180 MPS version and initializes all handles/hooks.
+#46AB0 starts fresh17A1B8 quantizer/zigzag data and394828 DCT state.
+# Keep those decoder resources, the following automatic remainder and data owners.
+sofdec/sfdcore/memcpy/mcp_not.c:
+	.text       start:0x80145240 end:0x80146558
+	.data       start:0x801DD748 end:0x801DD764
+
+
+
+
+CRI/mps_lib.c:
+	.text       start:0x80146558 end:0x80146AB0
+	.rodata     start:0x8017A180 end:0x8017A1B2
+	.sbss       start:0x803AE420 end:0x803AE42C align:8
+
+# 46AB0 opens17A1B8 scan/quantizer tables and394828/394868 mappings;
+# 46DA0/46E4C adapt six coefficient blocks to the published DCT kernels.
+# 47290 changes to frame-skip/callback scheduling; keep later decoder and data owners.
+CRI/mpv_bdec.c:
+	.text       start:0x80146AB0 end:0x80146DA0
+	.rodata     start:0x8017A1B8 end:0x8017A258 align:8
+	.bss        start:0x80394828 end:0x803948A8 align:8
+
+
+CRI/mpv_cdec.c:
+	.text       start:0x80146DA0 end:0x80147290
+	.sdata2     start:0x803B13A0 end:0x803B13A8
+
+# Counter callback replay, six-block prediction/copy and17A258 pixel dispatch;
+# retain the3948A8/AE430 saturation-table setup through48634's positive-size stub.
+# 48638 starts motion-code lookup parsing; all eight dispatch entries and their
+# four later pixel-kernel providers, existing data and coefficient owners stay external.
+CRI/cri_mpeg_prediction.c:
+	.rodata     start:0x8017A258 end:0x8017A278 align:8
+	.sbss       start:0x803AE430 end:0x803AE434 align:8
+	.text       start:0x80147290 end:0x80148634
+	.bss        start:0x803948A8 end:0x80394CA8 align:8
+
+# Three related slice/macroblock loops share AE464..48C VLC state,48AA0 motion
+# deltas and48C2C/48C40 predictor resets; keep all six together before4928C's
+# bounded start-code scanner. Lookup tables, callbacks and all later owners stay external.
+CRI/mpv_dec.c:
+	.text       start:0x80148634 end:0x8014928C
+
+# Three bounded forward/copy/reverse start-code scanners share49578 classification;
+# keep4962C's padded-input validator with them before49958 introduces394CA8
+# global/per-decoder errors. DD768 holds the macroblock address-increment VLCs.
+sofdec/sfdcore/mpv/mpv_deli.c:
+	.text       start:0x8014928C end:0x8014962C
+
+CRI/mpv_emp.c:
+	.text       start:0x8014962C end:0x80149958
+	.data       start:0x801DD768 end:0x801DD7B0
+
+CRI/mpv_err.c:
+	.text       start:0x80149958 end:0x80149AC0
+	.bss        start:0x80394CA8 end:0x80394CBC align:8
+
+# Error/callback reporting and five-word reset prefix share394CA8 / decoder1BC.
+# B680 passes decoder+1BC to49A80; B8F4 calls49A9C then49ABC before VLC setup.
+# 49AC0 begins input scanning/decode control; keep error prefix together. Global
+# The five-word state ends at 394CBC. The next owner starts on alignment at 394CC0.
+
+# Input/start-code control, slice/header parsing and complete B2EC path share
+# decoder state and17A278 heterogeneous callbacks. Include B418's AE438
+# validator/publication helper with its seven direct prefix callers; B448 then
+# opens the394CC0 arena/service cohort. Keep callback/data owners unchanged.
+CRI/mpv_frm.c:
+	.text       start:0x80149AC0 end:0x80149D04
+
+CRI/mpv_get.c:
+	.text       start:0x80149D04 end:0x80149F60
+
+sofdec/sfdcore/mpv/mpv_hdec.c:
+	.rodata     start:0x8017A278 end:0x8017A37C align:8
+	.text       start:0x80149F60 end:0x8014B418
+
+# B448 opens394CC0 service options/HID2 state and0x2000-byte decoder slots.
+# Keep B680 acquisition with B7E0/B81C initialization and B8F4 bootstrap;
+# all9 routines share this lifecycle before BB04's independent pixel kernels.
+# Retain394CC0/17A380 data and every AE430..458 pointer owner externally.
+MAIN/cri_mpeg_decoder_service.c:
+	.bss        start:0x80394CC0 end:0x80394D00 align:8
+	.sbss       start:0x803AE438 end:0x803AE440 align:8
+	.text       start:0x8014B418 end:0x8014BB04
+	.rodata     start:0x8017A380 end:0x8017A3A4 align:8
+
+# Four17A258 pixel providers share the8/10/14/18 interpolation work view and have
+# no outgoing helper calls. Keep C9C8's actual4B hook before C9CC opens17A3A8 /
+# 394D00 VLC-table setup; preserve all repeated dispatch entries and data owners.
+MAIN/cri_mpeg_pixel_kernels.c:
+	.text       start:0x8014BB04 end:0x8014C9CC
+	.data       start:0x801DD7B0 end:0x801DD7D0
+
+# C9CC/CAB4 install17A3A8/394D00 defaults and AE440..48C lookup views;
+# retain all table builders and F004 initializer closure through F11C's constant
+# layout gate. DB24 returns its halfword cursor directly to D30C. F138 then
+# starts context29C/240 counter replay; keep later decoder/coefficient owners.
+CRI/mpv_vlc.c:
+	.rodata     start:0x8017A3A8 end:0x8017A498 align:8
+	.bss        start:0x80394D00 end:0x80395B00
+	.sbss       start:0x803AE440 end:0x803AE490 align:8
+	.text       start:0x8014C9CC end:0x80159E04
+	.sdata2     start:0x803B13A8 end:0x803B13C4 align:8
+	.data       start:0x801DD7D0 end:0x801DDFF0 align:8
+
+# F138 counter/callback replay, cache-line plane copy and PSQ reconstruction
+# share IO/layout/picture/motion records and13A8 before50B6C coefficient pools.
+# Keep complete A458/A478 dispatch and GQR3/4/5 setup/plane-layout closure;
+# all table/literal/data owners and all repeated dispatch entries stay external.
+
+
+# 50B6C opens13B0/13B8 coefficient literals;54CC4 adds13C0 before the59E04 Sofdec method-table boundary.
+# Retain both complete256-entry DD7D0/DDBD0 switch target sets and allfour A478 motion-dispatch kernels through59E04, including the complete8-entry DDFD0 switch.
+# No direct helper calls leave these kernels; the two VLC switches, pixel-copy switch,
+# and coefficient literals belong to this TU. Earlier callers/selectors stay external.
+
+
+# 63CA0 opens AE4B8 reentrancy guard/63CBC-to657A8 dispatch; retain63D40 ring helper and65A1C default callbacks together.
+# Audio table 17A498 has 14 hooks; audio-only references to 395B00/AE490
+# and 13C8..13D8 bind 33 functions with A3C0-installed B1C4/B1EC/B214/B23C.
+CRI/sfd_adxt.c:
+	.bss        start:0x80395B00 end:0x80395B20 align:8
+	.sbss       start:0x803AE490 end:0x803AE494 align:8
+	.sdata2     start:0x803B13C8 end:0x803B13E0 align:8
+	.rodata     start:0x8017A498 end:0x8017A4E8 align:8
+	.text       start:0x80159E04 end:0x8015B264
+
+# B264 starts independent14-hook table17A4E8/FF000A01 buffer adapter; retain
+# all remaining control/MPS/video helpers conservatively before published63CA0.
+
+sofdec/sfdcore/sfd/sfd_aoap.c:
+	.text       start:0x8015B264 end:0x8015D330
+	.rodata     start:0x8017A4E8 end:0x8017A520 align:8
+	.bss        start:0x80395B20 end:0x80395D24 align:8
+
+
+
+
+CRI/sfd_lib.c:
+	.text       start:0x8015D330 end:0x8015D824
+	.rodata     start:0x8017A520 end:0x8017A558 align:8
+	.sbss       start:0x803AE498 end:0x803AE4A8 align:8
+	.bss        start:0x80395D28 end:0x80395F34 align:8
+
+sofdec/sfdcore/sfd/sfd_mem.c:
+	.text       start:0x8015D824 end:0x8015EF44
+	.rodata     start:0x8017A558 end:0x8017A5D8 align:8
+	.sbss       start:0x803AE4A8 end:0x803AE4B0 align:8
+	.bss        start:0x80395F38 end:0x80397748 align:8
+
+
+CRI/sfd_mpv.c:
+	.bss        start:0x80397748 end:0x803AB76C align:8
+	.rodata     start:0x8017A5D8 end:0x8017A670 align:8
+	.text       start:0x8015EF44 end:0x8016257C
+	.sbss       start:0x803AE4B0 end:0x803AE4B8 align:8
+
+sofdec/sfdcore/sfd/sfd_mpvf.c:
+	.text       start:0x8016257C end:0x80164414
+	.data       start:0x801DDFF0 end:0x801DE00C align:8
+	.rodata     start:0x8017A670 end:0x8017A804 align:8
+	.sbss       start:0x803AE4B8 end:0x803AE4BC align:8
+
+
+
+# Broad state owner keeps AE4C0..CC and13E0/13E8/13EC pools before66810 timing; shared17A670/17A808 tables and earlier APIs remain external.
+
+
+
+
+CRI/sfd_set.c:
+	.text       start:0x80164414 end:0x801647B0
+
+CRI/sfd_tim.c:
+	.sbss       start:0x803AE4C0 end:0x803AE4D0 align:8
+	.rodata     start:0x8017A808 end:0x8017A878 align:8
+	.sdata2     start:0x803B13E0 end:0x803B13F0 align:8
+	.text       start:0x801647B0 end:0x80165D28
+
+CRI/sfd_trn.c:
+	.text       start:0x80165D28 end:0x801663D8
+
+CRI/sfd_uo.c:
+	.text       start:0x801663D8 end:0x801665C0
+	.rodata     start:0x8017A878 end:0x8017A8B0 align:8
+
+CRI/sfd_vom.c:
+	.text       start:0x801665C0 end:0x80166810
+	.rodata     start:0x8017A8B0 end:0x8017A8E8 align:8
+
+
+# 66810 starts64-bit statistics records; keep668D4 average helper with66994 timing logger, AE4D0..4E0/13F0..1400 pools and67354 CSV header initializer.
+
+CRI/sfd_tmr.c:
+	.text       start:0x80166810 end:0x801668D4
+
+CRI/sfd_tst.c:
+	.sdata2     start:0x803B13F0 end:0x803B1408 align:8
+	.rodata     start:0x8017A8E8 end:0x8017AA58 align:8
+	.text       start:0x801668D4 end:0x80167520
+	.sbss       start:0x803AE4D0 end:0x803AE4E8
+
+# SFH header queries, validation and the caller-owned reader pool share MovieReader.
+
+sofdec/sfdcore/sfh/sfh_main.c:
+	.text       start:0x80167520 end:0x801697EC
+	.rodata     start:0x8017AA58 end:0x8017AAA5 align:8
+	.data       start:0x801DE010 end:0x801DE034
+	.bss        start:0x803AB770 end:0x803AB77C align:8
+	.sdata2     start:0x803B1408 end:0x803B140D align:8
+	.sbss       start:0x803AE4E8 end:0x803AE4F0 align:8
+
+sofdec/sfdcore/uty/cmptime.c:
+	.text       start:0x801697EC end:0x80169870
+	.sdata2     start:0x803B1410 end:0x803B1418
+
+sofdec/sfdcore/uty/memcpyd.c:
+	.text       start:0x80169870 end:0x80169934
+
+sofdec/sfdcore/uty/memsetd.c:
+	.text       start:0x80169934 end:0x801699AC
+
+sofdec/sfdcore/uty/muldiv.c:
+	.text       start:0x801699AC end:0x80169A34
+	.sdata2     start:0x803B1418 end:0x803B1420
+
+# Fresh signed bias803B1428 plus half1420 at69A34; no cross-cut calls. Preserve the rounded arithmetic/clock/GQR tail and Native-only entries.
+MAIN/cri_time_rounding_constant.c:
+	.sdata2     start:0x803B1420 end:0x803B1428 align:8
+
+sofdec/sfdcore/uty/muldivr.c:
+	.text       start:0x80169A34 end:0x80169AD8
+	.sdata2     start:0x803B1428 end:0x803B1430
+
+MAIN/cri_time_math.c:
+	.text       start:0x80169AD8 end:0x80169B9C
+
+
+# The GQR4 converter precedes the scalar CFT lookup initializer.
+MAIN/cri_video_convert.c:
+	.text       start:0x80169B9C end:0x80169FD0
+
+# CFT initializes five YUV tables from this coefficient and signed-conversion pool.
+CRI/cri_video_convert_init.c:
+	.text       start:0x80169FD0 end:0x8016A150
+	.sdata2     start:0x803B1430 end:0x803B1450 align:8
+	.bss        start:0x803AB780 end:0x803ACB80
+	.sdata      start:0x803AD778 end:0x803AD77C align:8
+	.sbss       start:0x803AE4F0 end:0x803AE4F4 align:8
+	.rodata     start:0x8017AAA8 end:0x8017AAD9 align:8
+
+# SDK GBA.c: command/init/status-reset callbacks and interrupt-guarded process status; reset descriptor 801DE038 points to 8016A310.
+Dolphin/gba/GBA.c:
+	.data       start:0x801DE038 end:0x801DE048 align:8
+	.bss        start:0x803ACB80 end:0x803AD080 align:32
+	.text       start:0x8016A150 end:0x8016A494
+	.sbss       start:0x803AE4F8 end:0x803AE500
+
+
+
+# SDK GBAJoyBoot.c: all 11 emitted boot/callback functions through F39; D54 initializer 801DE048 and complete callback chain. Source bodies/profile preserved.
+Dolphin/gba/GBAJoyBoot.c:
+	.text       start:0x8016A494 end:0x8016B358
+	.data       start:0x801DE048 end:0x801DE075 align:8
+
+# SDK GBARead.c: ReadProc/async/sync, with local completion references and matching surviving sizes/order. Source bodies/profile preserved.
+
+# SDK GBAWrite.c: WriteProc/async/sync, with local completion references and matching surviving sizes/order. Source bodies/profile preserved.
+
+# SDK GBAXfer.c: handler/sync callback/wait/type callback/transfer/delay; matching six-function roster and ordered callback installation. Source bodies/profile preserved.
+
+Dolphin/gba/GBARead.c:
+	.text       start:0x8016B358 end:0x8016B978
+
+
+# Original GBAKey.c strings and DE078 DSP task image; retain B978/BA54 callbacks with BAFC before DebuggerDriver.
+Dolphin/gba/GBAKey.c:
+	.data       start:0x801DE078 end:0x801DE420 align:8
+	.text       start:0x8016B978 end:0x8016BBE0
+
+Dolphin/OdemuExi2/DebuggerDriver.c:
+	.text       start:0x8016BBE0 end:0x8016C660
+	.sdata      start:0x803AD780 end:0x803AD788
+	.sbss       start:0x803AE500 end:0x803AE515
+
+Dolphin/card/CARDNet.c:
+	.sdata      start:0x803AD788 end:0x803AD78A
+
+Dolphin/odenotstub/odenotstub.c:
+	.text       start:0x8016C660 end:0x8016C668
+
+Dolphin/card/CARDBios.c:
+	.text       start:0x8016C668 end:0x8016D9B8
+	.data       start:0x801DE420 end:0x801DE430 align:8
+	.bss        start:0x803AD080 end:0x803AD2C0
+
+Dolphin/card/CARDUnlock.c:
+	.text       start:0x8016D9B8 end:0x8016EBCC
+	.data       start:0x801DE440 end:0x801DE5A0 align:32
+
+Dolphin/card/CARDRdwr.c:
+	.text       start:0x8016EBCC end:0x8016EE64
+
+Dolphin/card/CARDBlock.c:
+	.text       start:0x8016EE64 end:0x8016F268
+
+Dolphin/card/CARDDir.c:
+	.text       start:0x8016F268 end:0x8016F4CC
+
+Dolphin/card/CARDCheck.c:
+	.text       start:0x8016F4CC end:0x80170434
+
+Dolphin/card/CARDMount.c:
+	.text       start:0x80170434 end:0x80170E58
+	.data       start:0x801DE5A0 end:0x801DE5E0
+
+Dolphin/card/CARDFormat.c:
+	.text       start:0x80170E58 end:0x80171648
+
+Dolphin/card/CARDOpen.c:
+	.text       start:0x80171648 end:0x80171A9C
+
+
+Dolphin/card/CARDRead.c:
+	.text       start:0x80171A9C end:0x801726B4
+
+
+Dolphin/card/CARDDelete.c:
+	.text       start:0x801726B4 end:0x801728B0
+
+Dolphin/card/CARDStat.c:
+	.text       start:0x801728B0 end:0x80172D90
+
+Dolphin/card/CARDStatEX.c:
+	.text       start:0x80172D90 end:0x80173124
+
+Dolphin/Runtime/PPCEABI/H/__mem.c:
+	.init       start:0x8000532C end:0x80005470
+
+
+Ninja/njSinCosTable.c:
+	.bss        start:0x802D7758 end:0x80357758 align:8
+
+
+MAIN/menu_resume_state.c:
+	.data       start:0x8017C7A0 end:0x80180FA0 align:8

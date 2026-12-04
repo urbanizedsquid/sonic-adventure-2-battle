@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_placement_break_vertical_speed!.data:0x23a40",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_45_data_23A40"
+    },
+    {
+      "symbol": "sand_ocean_2p_placement_break_horizontal_speed!.data:0x23a44",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_45_data_23A44"
+    },
+    {
+      "symbol": "sand_ocean_2p_placement_break_upward_velocity!.data:0x23a48",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_45_data_23A48"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_signed_word!.data:0x23a34",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_signed_word"
+    },
+    {
+      "symbol": "shared_breakable_pot_models_collision_shapes_copy!.data:0x23a04",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_breakable_pot_models_collision_shapes_copy"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_03_vertices!.data:0x23558",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_03_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_04_vertices!.data:0x2363c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_04_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_05_vertices!.data:0x23750",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_05_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_model_03_polygons!.data:0x2351c",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_model_03_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_model_04_polygons!.data:0x235e0",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_model_04_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_model_05_polygons!.data:0x236f4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_model_05_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_01_vertices!.data:0x22f98",
+      "format": "asset:CnkDiffuseStream47",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_01_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_02_vertices!.data:0x23394",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_02_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_06_vertices!.data:0x23874",
+      "format": "asset:CnkDiffuseStream11",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_06_vertices"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_model_01_polygons!.data:0x22d40",
+      "format": "asset:Sint16:300",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_model_01_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_model_02_polygons!.data:0x232c0",
+      "format": "asset:Sint16:106",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_model_02_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_breakable_pot_models_model_06_polygons!.data:0x23808",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_sand_ocean_2p_breakable_pot_models_model_06_polygons"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_chunk_models_04_model_polygons!.data:0xfedc8",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_cannons_core_rouge_chunk_models_04_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_chunk_models_01_model_polygons!.data:0xfd670",
+      "format": "asset:Sint16:439",
+      "name": "ASSET_cannons_core_rouge_chunk_models_01_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_chunk_models_01_vertices!.data:0xfd9e0",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_rouge_chunk_models_01_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_chunk_models_02_model_polygons!.data:0xfde44",
+      "format": "asset:Sint16:493",
+      "name": "ASSET_cannons_core_rouge_chunk_models_02_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_chunk_models_02_vertices!.data:0xfe220",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_rouge_chunk_models_02_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_chunk_models_03_model_polygons!.data:0xfe7a4",
+      "format": "asset:Sint16:307",
+      "name": "ASSET_cannons_core_rouge_chunk_models_03_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_chunk_models_03_vertices!.data:0xfea0c",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_rouge_chunk_models_03_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_chunk_models_04_vertices!.data:0xfeeac",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_rouge_chunk_models_04_vertices"
+    }
+  ]
+}

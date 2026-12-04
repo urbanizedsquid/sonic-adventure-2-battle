@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_patrol_shooter_variant_models_01_child_2_model_polygons!.data:0x1432d0",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_lbl_30_data_1432D0"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_models_145660_polygons_01!.data:0x145568",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_final_rush_patrol_shooter_models_145660_polygons_01"
+    },
+    {
+      "symbol": "final_rush_model_31_01_sibling_child_2_model_polygons!.data:0x149eb8",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_lbl_30_data_149EB8"
+    },
+    {
+      "symbol": "final_rush_chunk_scene_models_polygons_01!.data:0x142558",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_final_rush_chunk_scene_models_polygons_01"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_variant_models_polygons_01!.data:0x143978",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_final_rush_patrol_shooter_variant_models_polygons_01"
+    },
+    {
+      "symbol": "final_rush_model_12_polygons_01!.data:0x1444b8",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_final_rush_model_12_polygons_01"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_linked_models_polygons_01!.data:0x145c10",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_final_rush_patrol_shooter_linked_models_polygons_01"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_model_parts_02_sibling_child_model_polygons!.data:0x146260",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_30_data_146260"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_model_parts_polygons_01!.data:0x146b20",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_final_rush_patrol_shooter_model_parts_polygons_01"
+    },
+    {
+      "symbol": "final_rush_model_30_polygons_01!.data:0x147820",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_final_rush_model_30_polygons_01"
+    },
+    {
+      "symbol": "final_rush_ai_enemy_halfwords!.data:0x148db8",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_lbl_30_data_148DB8"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_models_149600_polygons_01!.data:0x1494c8",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_final_rush_patrol_shooter_models_149600_polygons_01"
+    },
+    {
+      "symbol": "final_rush_model_31_01_sibling_model_polygons!.data:0x14a560",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_30_data_14A560"
+    },
+    {
+      "symbol": "final_rush_model_31_polygons_01!.data:0x14abe0",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_final_rush_model_31_polygons_01"
+    }
+  ]
+}

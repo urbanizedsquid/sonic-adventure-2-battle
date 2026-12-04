@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_kumi_ground_variant_models_motion_1_node_1_rotation_keys!.data:0xfbef8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_eternal_engine_kumi_ground_variant_models_motion_1_node_1_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_kumi_ground_variant_models_motion_1_node_6_position_keys!.data:0xfbf28",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_eternal_engine_kumi_ground_variant_models_motion_1_node_6_position_keys"
+    },
+    {
+      "symbol": "eternal_engine_kumi_ground_variant_models_motion_2_node_4_position_keys!.data:0xfbfd4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_eternal_engine_kumi_ground_variant_models_motion_2_node_4_position_keys"
+    },
+    {
+      "symbol": "eternal_engine_kumi_ground_variant_models_motion_2_node_5_position_keys!.data:0xfc024",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_eternal_engine_kumi_ground_variant_models_motion_2_node_5_position_keys"
+    }
+  ]
+}

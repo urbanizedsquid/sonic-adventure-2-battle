@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x386d4",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x386d8",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x386dc",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pActivationGCRadiusBase"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x386e0",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pActivationGCRadiusFactor"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x386e4",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pActivationGCWidth"
+    },
+    {
+      "symbol": "IronGate2pF066FragmentBaseScale!.data:0x3867c",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pF066FragmentBaseScale"
+    },
+    {
+      "symbol": "IronGate2pF066FragmentRandomScale!.data:0x38680",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pF066FragmentRandomScale"
+    },
+    {
+      "symbol": "IronGate2pF066FragmentSpeed!.data:0x38684",
+      "format": "asset:f32",
+      "name": "ASSET_IronGate2pF066FragmentSpeed"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_chunk_model_collision_shapes_01!.data:0x3849c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_iron_gate_2p_sikake_stage_chunk_model_collision_shapes_01"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_chunk_model_collision_shapes_02!.data:0x3858c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_iron_gate_2p_sikake_stage_chunk_model_collision_shapes_02"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_chunk_model_model_polygon_commands!.data:0x38020",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_iron_gate_2p_sikake_stage_chunk_model_model_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_chunk_model_vertex_commands!.data:0x381e0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_iron_gate_2p_sikake_stage_chunk_model_vertex_commands"
+    }
+  ]
+}

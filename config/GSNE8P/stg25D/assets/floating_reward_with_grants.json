@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardVertices!.data:0xe5010",
+      "format": "asset:Fields_R_u32_u16_u16_A49_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_FloatingRewardVertices"
+    },
+    {
+      "symbol": "FloatingRewardPolygons!.data:0xe4c3c",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_FloatingRewardPolygons"
+    }
+  ]
+}

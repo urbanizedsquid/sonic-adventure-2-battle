@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_stage_startup_names_bgclip_name!.data:0x131428",
+      "format": "asset:u8:7",
+      "name": "ASSET_pyramid_cave_2p_stage_startup_names_bgclip_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_stage_startup_names_bgexec_name!.data:0x13144c",
+      "format": "asset:u8:7",
+      "name": "ASSET_pyramid_cave_2p_stage_startup_names_bgexec_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_stage_startup_names_dz_pc_pot_wall128_name!.data:0x1314bc",
+      "format": "asset:u8:18",
+      "name": "ASSET_pyramid_cave_2p_stage_startup_names_dz_pc_pot_wall128_name"
+    }
+  ]
+}

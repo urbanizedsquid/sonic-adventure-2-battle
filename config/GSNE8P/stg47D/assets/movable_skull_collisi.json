@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "movable_object_collision_shapes!.data:0xcc9b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_shared_chunk_display_collision_and_model_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "skull_collision_shapes!.data:0xcca40",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_chunk_display_collision_and_model_collision_shapes_copy_2"
+    }
+  ]
+}

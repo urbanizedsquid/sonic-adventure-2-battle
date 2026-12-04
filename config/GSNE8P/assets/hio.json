@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "Chan!.sdata:0x803ad638",
+      "format": "asset:s32",
+      "name": "ASSET_Chan"
+    }
+  ]
+}

@@ -1,0 +1,1689 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_01!.data:0x27b40",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_01!.data:0x27bd0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_02!.data:0x27c60",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_03!.data:0x27cf0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_04!.data:0x27d80",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_05!.data:0x27e10",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_05"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_06!.data:0x27ea0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_06"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_07!.data:0x27f30",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_07"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_08!.data:0x27fc0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_08"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_09!.data:0x28050",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_09"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_10!.data:0x280e0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_10"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_11!.data:0x28170",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_11"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_12!.data:0x281f0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_12"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_13!.data:0x28280",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_13"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_14!.data:0x28310",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_14"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_15!.data:0x28360",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_15"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_16!.data:0x283f0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_16"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_17!.data:0x28480",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_17"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_18!.data:0x28510",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_18"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_19!.data:0x285a0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_19"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_20!.data:0x28630",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_20"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_21!.data:0x286c0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_21"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_22!.data:0x28750",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_22"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_23!.data:0x287e0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_23"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_02!.data:0x28c5c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_24!.data:0x28cdc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_24"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_25!.data:0x28d5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_25"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_26!.data:0x28ddc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_26"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_27!.data:0x28e5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_27"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_28!.data:0x28edc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_28"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_29!.data:0x28f5c",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_29"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_30!.data:0x28fbc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_30"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_31!.data:0x2903c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_31"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_32!.data:0x290bc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_32"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_33!.data:0x2913c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_33"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_34!.data:0x291bc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_34"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_35!.data:0x2920c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_35"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_36!.data:0x2928c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_36"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_37!.data:0x2930c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_37"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_38!.data:0x2935c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_38"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_39!.data:0x293dc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_39"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_40!.data:0x2942c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_40"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_41!.data:0x2947c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_41"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_42!.data:0x294fc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_42"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_43!.data:0x2957c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_43"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_44!.data:0x295fc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_44"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_45!.data:0x2964c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_45"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_46!.data:0x2969c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_46"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_03!.data:0x29b08",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_47!.data:0x29b48",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_47"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_48!.data:0x29b88",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_48"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_49!.data:0x29bc8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_49"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_50!.data:0x29c08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_50"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_51!.data:0x29c48",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_51"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_52!.data:0x29c88",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_52"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_53!.data:0x29cc8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_53"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_54!.data:0x29d08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_54"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_55!.data:0x29d48",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_55"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_56!.data:0x29d88",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_56"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_57!.data:0x29dc8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_57"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_58!.data:0x29e08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_58"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_59!.data:0x29e48",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_59"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_60!.data:0x29e88",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_60"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_61!.data:0x29ec8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_61"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_62!.data:0x29f08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_62"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_63!.data:0x29f48",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_63"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_64!.data:0x29f88",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_64"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_65!.data:0x29fc8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_65"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_66!.data:0x2a008",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_66"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_67!.data:0x2a028",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_67"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_68!.data:0x2a048",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_68"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_04!.data:0x2a474",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_69!.data:0x2a574",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_69"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_70!.data:0x2a674",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_70"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_71!.data:0x2a774",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_71"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_72!.data:0x2a874",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_72"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_73!.data:0x2a974",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_73"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_74!.data:0x2aa74",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_74"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_75!.data:0x2ab34",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_75"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_76!.data:0x2ac34",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_76"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_77!.data:0x2ad34",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_77"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_78!.data:0x2ae34",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_78"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_79!.data:0x2af34",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_79"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_80!.data:0x2aff4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_80"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_81!.data:0x2b0f4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_81"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_82!.data:0x2b1f4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_82"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_83!.data:0x2b2f4",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_83"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_84!.data:0x2b3b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_84"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_85!.data:0x2b4b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_85"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_86!.data:0x2b5b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_86"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_87!.data:0x2b6b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_87"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_88!.data:0x2b7b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_88"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_89!.data:0x2b8b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_89"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_90!.data:0x2b9b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_90"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_91!.data:0x2bab4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_91"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_92!.data:0x2bbb4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_92"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_05!.data:0x2c0a0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_05"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_93!.data:0x2c0c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_93"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_94!.data:0x2c140",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_94"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_95!.data:0x2c1c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_95"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_96!.data:0x2c240",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_96"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_97!.data:0x2c2c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_97"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_98!.data:0x2c340",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_98"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_99!.data:0x2c3c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_99"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_100!.data:0x2c440",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_100"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_101!.data:0x2c4c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_101"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_102!.data:0x2c540",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_102"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_103!.data:0x2c5c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_103"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_104!.data:0x2c640",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_104"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_105!.data:0x2c6c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_105"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_106!.data:0x2c740",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_106"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_107!.data:0x2c7c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_107"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_108!.data:0x2c840",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_108"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_109!.data:0x2c8c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_109"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_110!.data:0x2c940",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_110"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_111!.data:0x2c9c0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_111"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_112!.data:0x2ca40",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_112"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_113!.data:0x2cac0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_113"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_114!.data:0x2cb40",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_114"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_115!.data:0x2cbc0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_115"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_06!.data:0x2d02c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_06"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_116!.data:0x2d0ac",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_116"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_117!.data:0x2d0cc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_117"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_118!.data:0x2d14c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_118"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_119!.data:0x2d1cc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_119"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_120!.data:0x2d24c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_120"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_121!.data:0x2d2cc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_121"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_122!.data:0x2d34c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_122"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_123!.data:0x2d3cc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_123"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_124!.data:0x2d44c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_124"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_125!.data:0x2d4cc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_125"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_126!.data:0x2d54c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_126"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_127!.data:0x2d56c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_127"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_128!.data:0x2d5ec",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_128"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_129!.data:0x2d65c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_129"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_130!.data:0x2d6dc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_130"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_131!.data:0x2d6fc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_131"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_132!.data:0x2d71c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_132"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_133!.data:0x2d79c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_133"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_134!.data:0x2d81c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_134"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_135!.data:0x2d89c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_135"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_136!.data:0x2d91c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_136"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_137!.data:0x2d99c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_137"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_07!.data:0x2de08",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_07"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_138!.data:0x2de88",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_138"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_139!.data:0x2df08",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_139"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_140!.data:0x2df88",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_140"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_141!.data:0x2e008",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_141"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_142!.data:0x2e088",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_142"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_143!.data:0x2e108",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_143"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_144!.data:0x2e178",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_144"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_145!.data:0x2e1f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_145"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_146!.data:0x2e278",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_146"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_147!.data:0x2e2f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_147"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_148!.data:0x2e378",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_148"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_149!.data:0x2e3f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_149"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_150!.data:0x2e478",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_150"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_151!.data:0x2e4f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_151"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_152!.data:0x2e578",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_152"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_153!.data:0x2e5f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_153"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_154!.data:0x2e678",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_154"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_155!.data:0x2e6d8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_155"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_156!.data:0x2e758",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_156"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_157!.data:0x2e7d8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_157"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_158!.data:0x2e858",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_158"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_159!.data:0x2e8d8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_159"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_160!.data:0x2e958",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_160"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_161!.data:0x2e9d8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_161"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_162!.data:0x2ea58",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_162"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_163!.data:0x2ead8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_163"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_164!.data:0x2eb58",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_164"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_165!.data:0x2ebd8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_165"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_166!.data:0x2ec58",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_166"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_08!.data:0x2ecd8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_08"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_167!.data:0x2ecf8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_167"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_09!.data:0x2f164",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_09"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_168!.data:0x2f1e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_168"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_169!.data:0x2f264",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_169"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_170!.data:0x2f2e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_170"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_171!.data:0x2f364",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_171"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_172!.data:0x2f3e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_172"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_173!.data:0x2f464",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_173"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_174!.data:0x2f4e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_174"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_175!.data:0x2f564",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_175"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_176!.data:0x2f5e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_176"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_177!.data:0x2f664",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_177"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_178!.data:0x2f6e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_178"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_179!.data:0x2f764",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_179"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_180!.data:0x2f7e4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_180"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_181!.data:0x2f814",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_181"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_182!.data:0x2f844",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_182"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_183!.data:0x2f8c4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_183"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_184!.data:0x2f944",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_184"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_10!.data:0x2f9c4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_10"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_11!.data:0x2f9e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_11"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_185!.data:0x2fa04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_185"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_186!.data:0x2fa84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_186"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_187!.data:0x2fb04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_187"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_188!.data:0x2fb84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_188"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_189!.data:0x2fc04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_189"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_190!.data:0x2fc84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_190"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_191!.data:0x2fd04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_191"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_192!.data:0x2fd84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_192"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_193!.data:0x2fe04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_193"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_194!.data:0x2fe84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_194"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_195!.data:0x2ff04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_195"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_196!.data:0x2ff84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_196"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_12!.data:0x30004",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_12"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_197!.data:0x30034",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_197"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_13!.data:0x304a0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_13"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_198!.data:0x304c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_198"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_199!.data:0x30500",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_199"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_200!.data:0x30540",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_200"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_201!.data:0x30580",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_201"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_202!.data:0x305c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_202"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_203!.data:0x30600",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_203"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_204!.data:0x30640",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_204"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_205!.data:0x30680",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_205"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_206!.data:0x306c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_206"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_207!.data:0x30700",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_207"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_208!.data:0x30740",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_208"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_209!.data:0x30780",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_209"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_210!.data:0x307c0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_210"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_211!.data:0x307e0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_211"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_212!.data:0x30800",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_212"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_213!.data:0x30820",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_213"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_214!.data:0x30860",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_214"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_215!.data:0x30880",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_215"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_216!.data:0x308c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_216"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_217!.data:0x30900",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_217"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_218!.data:0x30940",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_218"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_219!.data:0x30980",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_219"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_220!.data:0x309c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_220"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_221!.data:0x30a00",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_221"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_222!.data:0x30a40",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_222"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_223!.data:0x30a80",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_223"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_224!.data:0x30ac0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_224"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_225!.data:0x30b00",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_225"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_226!.data:0x30b40",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_226"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_14!.data:0x30b80",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_14"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_227!.data:0x30ba0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_227"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_15!.data:0x30fcc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_15"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_228!.data:0x30fec",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_228"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_229!.data:0x310fc",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_229"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_230!.data:0x3120c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_230"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_231!.data:0x3131c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_231"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_232!.data:0x3142c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_232"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_233!.data:0x3153c",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_233"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_234!.data:0x3162c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_234"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_235!.data:0x3173c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_235"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_236!.data:0x3184c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_236"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_237!.data:0x3195c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_237"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_238!.data:0x31a6c",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_238"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_239!.data:0x31b5c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_239"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_240!.data:0x31c6c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_240"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_241!.data:0x31d7c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_241"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_242!.data:0x31e8c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_242"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_243!.data:0x31f9c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_243"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_244!.data:0x3209c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_244"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_245!.data:0x3210c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_245"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_246!.data:0x3221c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_246"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_247!.data:0x3232c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_247"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_248!.data:0x3243c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_248"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_249!.data:0x3254c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_249"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_250!.data:0x3265c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_250"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_251!.data:0x3276c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_251"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_252!.data:0x3287c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_252"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_253!.data:0x3298c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_253"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_254!.data:0x32a9c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_254"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_255!.data:0x32b7c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_255"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_256!.data:0x32c5c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_256"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_16!.data:0x32d6c",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_16"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_257!.data:0x32dfc",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_257"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_17!.data:0x332f8",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_17"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_258!.data:0x33378",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_258"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_259!.data:0x333f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_259"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_260!.data:0x33478",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_260"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_261!.data:0x334f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_261"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_262!.data:0x33578",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_262"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_263!.data:0x335f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_263"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_264!.data:0x33678",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_264"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_265!.data:0x336f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_265"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_266!.data:0x33778",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_266"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_267!.data:0x337f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_267"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_268!.data:0x33878",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_268"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_269!.data:0x338f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_269"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_270!.data:0x33978",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_270"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_271!.data:0x339f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_271"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_272!.data:0x33a78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_272"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_273!.data:0x33af8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_273"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_274!.data:0x33b78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_274"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_275!.data:0x33bf8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_275"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_276!.data:0x33c78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_276"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_277!.data:0x33cf8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_277"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_278!.data:0x33d78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_278"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_279!.data:0x33df8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_279"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_280!.data:0x33e78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_280"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_281!.data:0x33ef8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_281"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_282!.data:0x33f78",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_282"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_283!.data:0x33ff8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_283"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_284!.data:0x34078",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_284"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_285!.data:0x340f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_285"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_286!.data:0x34178",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_286"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_18!.data:0x341f8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_18"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_287!.data:0x34228",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_287"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_19!.data:0x34694",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_19"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_288!.data:0x346b4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_288"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_289!.data:0x346f4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_289"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_290!.data:0x34734",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_290"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_291!.data:0x34774",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_291"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_292!.data:0x347b4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_292"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_293!.data:0x347f4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_293"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_294!.data:0x34834",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_294"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_295!.data:0x34874",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_295"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_296!.data:0x348b4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_296"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_297!.data:0x348f4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_297"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_298!.data:0x34934",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_298"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_299!.data:0x34974",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_299"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_300!.data:0x349b4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_300"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_301!.data:0x349f4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_301"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_302!.data:0x34a34",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_302"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_303!.data:0x34a54",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_303"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_304!.data:0x34a94",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_304"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_305!.data:0x34ac4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_305"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_306!.data:0x34b04",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_306"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_307!.data:0x34b44",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_307"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_308!.data:0x34b84",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_308"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_309!.data:0x34bc4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_309"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_310!.data:0x34c04",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_310"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_311!.data:0x34c44",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_311"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_312!.data:0x34c84",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_312"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_313!.data:0x34cc4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_313"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_314!.data:0x34d04",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_314"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_315!.data:0x34d44",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_315"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_316!.data:0x34d84",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_316"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_float_keys_20!.data:0x34dc4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_float_keys_20"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sdk_scene_angle_keys_317!.data:0x34de4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_sdk_scene_angle_keys_317"
+    }
+  ]
+}

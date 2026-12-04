@@ -1,0 +1,37 @@
+#include "assets/stg15D/attachment_bullet_assets.inc"
+#include "OBJECT/chunk_geometry.h"
+
+#define shared_attachment_bullet_assets_enemy5_text_1 dry_lagoon_enemy5_label_1
+
+#define BulletGCTextures city_escape_bullet_gc_textures
+
+
+#define BulletGCModel EnemyBulletCoreChunkModel
+#define BulletGCObject EnemyBulletCoreCacheObject
+
+
+#define BulletGCTrailModel EnemyBulletTrailChunkModel
+#define BulletGCTrailObject EnemyBulletTrailAlphaCacheObject
+#define BulletGCCollision shared_attachment_bullet_assets_collision_shapes
+#define BulletGCTextureName shared_attachment_bullet_assets_e_bultex_text
+#define BulletGCCacheTaskName shared_bullet_texture_task_name
+#define BulletGCTaskName city_escape_bullet_gc_task_name
+
+#include "src/OBJECT/shared/assets/enemy/projectile/projectile_chunk_stream_types.inc"
+#include "src/OBJECT/shared/assets/enemy/projectile/projectile_resource_bank.inc"
+
+#undef shared_attachment_bullet_assets_enemy5_text_1
+#undef shared_attachment_bullet_assets_texture_names_2
+#undef BulletGCTextures
+#undef shared_attachment_bullet_assets_signed_halfwords_1
+#undef shared_attachment_bullet_assets_cnk_diffuse_stream13_records
+#undef BulletGCModel
+#undef BulletGCObject
+#undef shared_attachment_bullet_assets_signed_halfwords_2
+#undef shared_attachment_bullet_assets_cnk_normal_stream5_records
+#undef BulletGCTrailModel
+#undef BulletGCTrailObject
+#undef BulletGCCollision
+#undef BulletGCTextureName
+#undef BulletGCCacheTaskName
+#undef BulletGCTaskName

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_sikake_02_06_models_uvpad_program_records!.data:0xdcbfc",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_R_s16_s16_E_E",
+      "name": "ASSET_green_forest_sikake_02_06_models_uvpad_program_records"
+    }
+  ]
+}

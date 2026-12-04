@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_5_materials!.data:0x121e34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_5_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_1_display_list!.data:0x121e40",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_2_display_list!.data:0x121f80",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_3_display_list!.data:0x1220e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_4_display_list!.data:0x122100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_5_display_list!.data:0x122140",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_ninja_materials!.data:0x12232c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_forest_spring_platform_models_ninja_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_model_meshes_1_indices!.data:0x122340",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_green_forest_spring_platform_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_model_points!.data:0x122388",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_green_forest_spring_platform_models_model_points"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_model_normals!.data:0x1223e8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_green_forest_spring_platform_models_model_normals"
+    }
+  ]
+}

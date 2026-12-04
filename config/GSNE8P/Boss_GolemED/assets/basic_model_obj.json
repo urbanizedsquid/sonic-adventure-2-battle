@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_basic_model_object_ninja_materials!.data:0xcacf8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_eggman_basic_model_object_ninja_materials"
+    },
+    {
+      "symbol": "egg_golem_eggman_basic_model_object_model_meshes_1_indices!.data:0xcad0c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_egg_golem_eggman_basic_model_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_golem_eggman_basic_model_object_model_points!.data:0xcad30",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_egg_golem_eggman_basic_model_object_model_points"
+    },
+    {
+      "symbol": "egg_golem_eggman_basic_model_object_model_normals!.data:0xcad60",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_egg_golem_eggman_basic_model_object_model_normals"
+    }
+  ]
+}

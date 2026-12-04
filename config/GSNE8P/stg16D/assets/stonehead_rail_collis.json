@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_stonehead_rail_collision_collision_shapes!.data:0x769ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_wild_canyon_stonehead_rail_collision_collision_shapes"
+    },
+    {
+      "symbol": "wild_canyon_stonehead_rail_collision_signed_words!.data:0x76a4c",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_stonehead_rail_collision_signed_words"
+    }
+  ]
+}

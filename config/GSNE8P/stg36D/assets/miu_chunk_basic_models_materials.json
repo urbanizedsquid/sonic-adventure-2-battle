@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_collision_shapes!.data:0x66784",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_float_value!.data:0x66780",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_float_value"
+    },
+    {
+      "symbol": "cannons_core_tails_moving_platform_phase_step!.data:0x6677c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_6677C"
+    },
+    {
+      "symbol": "cannons_core_tails_object_step_exec_tone_10_volume!.data:0x667b4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_667B4"
+    },
+    {
+      "symbol": "cannons_core_tails_object_step_exec_tone_17_volume!.data:0x667b8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_667B8"
+    },
+    {
+      "symbol": "cannons_core_tails_object_step_exec_tone_18_volume!.data:0x667bc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_36_data_667BC"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_model_01_polygon_commands!.data:0x62f3c",
+      "format": "asset:Sint16:994",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_vertex_commands_01!.data:0x63700",
+      "format": "asset:CnkDiffuseStream227",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_ninja_materials_01!.data:0x64554",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_ninja_materials_01"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_01_model_face_indices!.data:0x64568",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_lbl_36_data_64568"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_points_01!.data:0x64648",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_points_01"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_vectors_01!.data:0x64828",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_model_03_polygon_commands!.data:0x64af8",
+      "format": "asset:Sint16:1048",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_vertex_commands_02!.data:0x65328",
+      "format": "asset:CnkDiffuseStream241",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_ninja_materials_02!.data:0x6625c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_ninja_materials_02"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_02_model_face_indices!.data:0x66270",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_lbl_36_data_66270"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_points_02!.data:0x66350",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_points_02"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_chunk_basic_models_vectors_02!.data:0x66530",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_cannons_core_tails_miu_chunk_basic_models_vectors_02"
+    }
+  ]
+}

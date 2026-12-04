@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreEggmanSlidingPanelCollisionShapes!.data:0x74f38",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_CannonsCoreEggmanSlidingPanelCollisionShapes"
+    },
+    {
+      "symbol": "CannonsCoreEggmanSlidingPanelVectors_01!.data:0x74f98",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_CannonsCoreEggmanSlidingPanelVectors_01"
+    },
+    {
+      "symbol": "CannonsCoreEggmanSlidingPanelVectors_02!.data:0x74fa4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_CannonsCoreEggmanSlidingPanelVectors_02"
+    }
+  ]
+}

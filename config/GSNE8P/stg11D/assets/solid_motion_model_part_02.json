@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_door_dust_base_speed!.data:0x73c84",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_11_data_73C84"
+    },
+    {
+      "symbol": "iron_gate_emit_solid_motion_fragments_float_one_2!.data:0x73c80",
+      "format": "asset:f32",
+      "name": "ASSET_iron_gate_emit_solid_motion_fragments_float_one_2"
+    }
+  ]
+}

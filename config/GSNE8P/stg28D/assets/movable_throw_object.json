@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "shared_movable_throw_object_aligned_scalar_records!.rodata:0x1390",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_shared_movable_throw_object_aligned_scalar_records"
+    },
+    {
+      "symbol": "shared_movable_throw_object_scalar_records_1!.rodata:0x1368",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_throw_object_scalar_records_1"
+    },
+    {
+      "symbol": "shared_movable_throw_object_scalar_records_2!.rodata:0x1378",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_throw_object_scalar_records_2"
+    },
+    {
+      "symbol": "shared_movable_throw_object_scalar_records_3!.rodata:0x137c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_throw_object_scalar_records_3"
+    },
+    {
+      "symbol": "shared_movable_throw_object_scalar_records_4!.rodata:0x1380",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_throw_object_scalar_records_4"
+    },
+    {
+      "symbol": "shared_movable_throw_object_scalar_records_5!.rodata:0x1384",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_throw_object_scalar_records_5"
+    },
+    {
+      "symbol": "shared_movable_throw_object_scalar_records_6!.rodata:0x1388",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_throw_object_scalar_records_6"
+    },
+    {
+      "symbol": "shared_movable_throw_object_scalar_records_7!.rodata:0x138c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_shared_movable_throw_object_scalar_records_7"
+    }
+  ]
+}

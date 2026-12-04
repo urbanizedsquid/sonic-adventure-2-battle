@@ -1,0 +1,1081 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+stg18D/assets/sikake_38_39_models.c:
+	.data       start:0x000D9A40 end:0x000DA1D0 align:32
+
+stg18D/assets/ginja_sikake_20_21_models.c:
+	.data       start:0x000DA1E0 end:0x000DAEC8 align:32
+
+
+STAGE/stg18_drylagoon/stage_render_resources.c:
+	.text       start:0x00022960 end:0x00023364
+	.rodata     start:0x00000C20 end:0x00000C40
+	.bss        start:0x00000700 end:0x00000704
+
+
+
+
+
+
+STAGE/stg18_drylagoon/water_splash.c:
+	.text       start:0x00001DB0 end:0x00001F4C
+	.data       start:0x000006D8 end:0x000061CA align:8
+
+STAGE/stg18_drylagoon/o_plant2.c:
+	.text       start:0x00001F4C end:0x000021E0
+	.rodata     start:0x00000058 end:0x00000068
+
+STAGE/stg18_drylagoon/o_plant3.c:
+	.text       start:0x000021E0 end:0x00002474
+	.rodata     start:0x00000068 end:0x00000078
+
+STAGE/stg18_dry_lagoon/o_butterfly.c:
+	.text       start:0x00002474 end:0x00002BB0
+	.rodata     start:0x00000078 end:0x000000B0
+	.bss        start:0x00000008 end:0x0000000C align:8
+
+
+STAGE/stg18_drylagoon/chin.c:
+	.text       start:0x00002BB0 end:0x000031B8
+	.rodata     start:0x000000B0 end:0x000000D0
+	.bss        start:0x00000010 end:0x00000014 align:8
+
+STAGE/stg18_dry_lagoon/o_chin2.c:
+	.text       start:0x000031B8 end:0x000034DC
+	.rodata     start:0x000000D0 end:0x000000E0
+	.bss        start:0x00000018 end:0x0000001C align:8
+
+STAGE/stg18_dry_lagoon/o_chin3.c:
+	.text       start:0x000034DC end:0x00003800
+	.rodata     start:0x000000E0 end:0x000000F0
+	.bss        start:0x00000020 end:0x00000024 align:8
+
+STAGE/stg18_drylagoon/breakable_rock.c:
+	.text       start:0x00003800 end:0x00004544
+	.rodata     start:0x000000F0 end:0x00000148
+	.bss        start:0x00000028 end:0x0000002C align:8
+
+common/swarm.c:
+	.text       start:0x00004544 end:0x000055BC
+	.text       start:0x000055BC end:0x00005648
+	.rodata     start:0x00000148 end:0x000001C0
+
+
+STAGE/stg18_dry_lagoon/o_kame.c:
+	.text       start:0x00005AA4 end:0x000089EC
+	.rodata     start:0x000001D8 end:0x00000238
+	.bss start:0x00000030 end:0x00000040 align:8
+
+STAGE/stg18_dry_lagoon/o_tsubo.c:
+	.text       start:0x000089EC end:0x00008DE4
+	.rodata     start:0x00000238 end:0x00000240
+
+common/run_triggered_animation_secondary/run_triggered_animation.c:
+	.text       start:0x00008DE4 end:0x000091D8
+	.rodata     start:0x00000240 end:0x00000254
+
+STAGE/stg18_drylagoon/minitsubo.c:
+	.text       start:0x000091D8 end:0x000094DC
+	.rodata     start:0x00000258 end:0x000002B0
+
+STAGE/stg18_drylagoon/scaled_model_draw.c:
+	.text       start:0x00009684 end:0x000098C0
+
+STAGE/stg18_drylagoon/water_visibility.c:
+	.text       start:0x00009BF8 end:0x00009EB8
+	.rodata     start:0x000002B0 end:0x000002DC align:8
+
+STAGE/stg18_drylagoon/camera_regions.c:
+	.text       start:0x000098C0 end:0x00009BF8
+
+
+STAGE/stg18_drylagoon/stage_repeat_rumble.c:
+	.text       start:0x00009EB8 end:0x00009FFC
+	.data       start:0x00090A40 end:0x00090A4E
+
+STAGE/stg18_drylagoon/palm.c:
+	.text       start:0x00009FFC end:0x0000A35C
+	.rodata     start:0x000002E0 end:0x000002F0
+
+STAGE/stg18_drylagoon/scaled_collision_actor.c:
+	.text       start:0x0000A35C end:0x0000AA9C
+	.rodata     start:0x000002F0 end:0x00000300
+	.data       start:0x00092868 end:0x00092EC0 align:8
+	.bss        start:0x00000040 end:0x00000044 align:8
+
+STAGE/stg18_drylagoon/sasa.c:
+	.text       start:0x0000AA9C end:0x0000AEF0
+	.rodata     start:0x00000300 end:0x00000314
+	.data       start:0x00092EC0 end:0x000990E0 align:32
+
+STAGE/stg18_drylagoon/shelf.c:
+	.text       start:0x0000AEF0 end:0x0000B1D0
+	.rodata     start:0x00000318 end:0x00000328
+	.data       start:0x000990E0 end:0x00099A60 align:32
+
+
+STAGE/stg18_drylagoon/stake.c:
+	.text       start:0x0000B82C end:0x0000BAA0
+	.rodata     start:0x00000348 end:0x00000350
+	.data       start:0x00099AA0 end:0x0009A078 align:32
+
+STAGE/stg18_drylagoon/stage_status_texture_draw.c:
+	.text       start:0x0000BAA0 end:0x0000C3DC
+	.rodata     start:0x00000350 end:0x000003A0
+	.data       start:0x0009A078 end:0x0009BA98 align:8
+
+STAGE/stg18_drylagoon/wind_volume.c:
+	.text       start:0x0000C3DC end:0x0000CCF0
+	.rodata     start:0x000003A0 end:0x000003C8
+	.data       start:0x0009BA98 end:0x0009BACC align:8
+	.bss        start:0x00000048 end:0x0000004C align:8
+
+
+STAGE/stg18_dry_lagoon/transport_device.c:
+	.text       start:0x0000CCF0 end:0x0000D570
+	.rodata     start:0x000003C8 end:0x000003F4
+	.data       start:0x0009BAD0 end:0x0009BED8 align:8
+
+STAGE/stg18_drylagoon/player_motion_shutdown.c:
+	.text       start:0x0000D570 end:0x0000D748
+	.data       start:0x0009BED8 end:0x000AAB88 align:8
+
+common/stage_entry.c:
+	.text       start:0x0000D748 end:0x0000D774
+
+STAGE/stg18_drylagoon/stage_main.c:
+	.data        start:0x000AAB88 end:0x000ACF04 align:8
+	.text        start:0x0000D774 end:0x0000E728
+	.rodata      start:0x000003F8 end:0x000004B8 align:8
+
+
+
+STAGE/stg18_drylagoon/stage_light_file_default_suffix.c:
+	.text       start:0x0000E728 end:0x0000E988
+	.data       start:0x000D22E8 end:0x000D22F0
+
+STAGE/stg18_dry_lagoon/contact_shadow_query.c:
+	.text       start:0x0000E988 end:0x0000EAA8
+	.text       start:0x0000EAA8 end:0x00012914
+	.rodata     start:0x000004B8 end:0x000005A4
+	.data start:0x000D22F0 end:0x000D22FC align:8
+
+
+STAGE/stg18_drylagoon/region_query.c:
+	.text       start:0x00012914 end:0x00012A40
+	.rodata     start:0x000005A8 end:0x000005B4
+	.bss start:0x00000680 end:0x00000684 align:8
+
+STAGE/stg18_drylagoon/big_splash.c:
+	.rodata      start:0x000005B8 end:0x00000640
+	.data        start:0x000D2300 end:0x000D3119 align:8
+	.bss         start:0x00000690 end:0x00000694 align:8
+	.text        start:0x00012A40 end:0x00012B10
+	.text        start:0x00012B10 end:0x00013570
+
+STAGE/stg18_drylagoon/scaled_effect_model.c:
+	.text       start:0x00013570 end:0x00013638
+	.rodata     start:0x00000640 end:0x00000648
+
+STAGE/stg18_drylagoon/ef_crash3d.c:
+	.text       start:0x00013638 end:0x00015574
+	.rodata     start:0x00000648 end:0x000006AC
+	.bss start:0x00000698 end:0x000006A0 align:8
+
+common/falling_particle.c:
+	.text       start:0x00015574 end:0x000157D0
+	.rodata     start:0x000006B0 end:0x000006D8
+
+common/flash_effect_core/flash_effect.c:
+	.text       start:0x000157D0 end:0x00015D44
+	.rodata     start:0x000006D8 end:0x00000710
+
+common/item_icons.c:
+	.text       start:0x00015D44 end:0x000167B8
+	.rodata     start:0x00000710 end:0x00000758
+
+common/spark_particle.c:
+	.text       start:0x000167B8 end:0x00016AC4
+	.rodata     start:0x00000758 end:0x00000780
+
+STAGE/stg18_drylagoon/stage_fog.c:
+	.text       start:0x00016AC4 end:0x00017214
+	.rodata     start:0x00000780 end:0x000007A8
+	.data start:0x000D3A98 end:0x000D3ACB align:8
+	.bss start:0x000006A0 end:0x000006B8 align:8
+
+
+STAGE/stg18_drylagoon/stage_lens_flare.c:
+	.text       start:0x00017214 end:0x0001780C
+	.rodata     start:0x000007A8 end:0x000007F0
+
+STAGE/stg18_drylagoon/ring_seed_effect.c:
+	.text       start:0x0001780C end:0x00017EB4
+	.rodata     start:0x000007F0 end:0x0000080C
+	.bss        start:0x000006B8 end:0x000006C0
+
+
+
+common/flutter_particle_emission.c:
+	.text       start:0x00017EB4 end:0x0001876C
+	.rodata     start:0x00000810 end:0x00000858
+
+
+STAGE/stg18_drylagoon/collision_volume.c:
+	.text       start:0x0001876C end:0x00018B10
+	.rodata     start:0x00000858 end:0x00000860
+	.data       start:0x000D3E18 end:0x000D3F08 align:8
+
+STAGE/stg18_drylagoon/sine_particle.c:
+	.text       start:0x00018B10 end:0x00019178
+	.rodata     start:0x00000860 end:0x00000894
+	.data       start:0x000D3FB0 end:0x000D4020
+
+common/drift_particle.c:
+	.text       start:0x00019178 end:0x00019948
+	.rodata     start:0x00000898 end:0x000008D4
+
+STAGE/stg18/collision_marker.c:
+	.text       start:0x00019948 end:0x00019AB8
+	.data       start:0x000D4178 end:0x000D41D8
+
+common/snow_particle.c:
+	.text       start:0x00019AB8 end:0x0001A4D0
+	.rodata     start:0x000008D8 end:0x00000918
+
+STAGE/stg18_drylagoon/randomized_particle.c:
+	.text       start:0x0001A4D0 end:0x0001A8F4
+	.rodata     start:0x00000918 end:0x00000944
+	.data       start:0x000D43F8 end:0x000D4468 align:8
+
+STAGE/stg18_drylagoon/six_point_particle.c:
+	.text       start:0x0001A8F4 end:0x0001B0FC
+	.rodata     start:0x00000948 end:0x0000096C
+	.data       start:0x000D4468 end:0x000D44A0 align:8
+	.bss start:0x000006C0 end:0x000006CC align:8
+
+STAGE/stg18_drylagoon/ef_tsuchi.c:
+	.text       start:0x0001B0FC end:0x0001B2B8
+	.rodata     start:0x00000970 end:0x00000998
+	.data start:0x000D44A0 end:0x000D4534 align:8
+
+common/expanding_effect.c:
+	.text       start:0x0001B2B8 end:0x0001B5B4
+	.rodata     start:0x00000998 end:0x000009B8
+
+OBJECT/wphole.c:
+	.text       start:0x0001B5B4 end:0x0001C5F4
+	.rodata     start:0x000009B8 end:0x00000A08
+
+
+
+
+common/mobile_land_repeat.c:
+	.text       start:0x0001D2F4 end:0x0001D778
+	.rodata     start:0x00000A48 end:0x00000A64
+
+STAGE/shared/bunchin.c:
+	.text       start:0x0001D974 end:0x0001EDD0
+	.rodata     start:0x00000A68 end:0x00000AAC
+	.bss start:0x000006D8 end:0x000006DC align:8
+
+STAGE/stg18_drylagoon/chao_key.c:
+	.text       start:0x0001EDD0 end:0x0001F890
+	.rodata     start:0x00000AB0 end:0x00000AFC
+	.bss        start:0x000006E0 end:0x000006E4
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001F890 end:0x0001FC44
+	.rodata     start:0x00000B00 end:0x00000B20
+
+STAGE/stg18_drylagoon/o_container_chao.c:
+	.text       start:0x0001FC44 end:0x000205B4
+	.rodata     start:0x00000B20 end:0x00000B68
+	.bss start:0x000006E8 end:0x000006EC align:8
+
+STAGE/shared/iron_container.c:
+	.text       start:0x000205B4 end:0x000211CC
+	.rodata     start:0x00000B68 end:0x00000BB0
+	.bss start:0x000006F0 end:0x000006F4 align:8
+
+STAGE/stg18_dry_lagoon/wood_container.c:
+	.text       start:0x000211CC end:0x00022010
+	.rodata     start:0x00000BB0 end:0x00000C04
+	.data       start:0x000DAEE0 end:0x000DCF64 align:32
+	.bss start:0x000006F8 end:0x000006FC align:8
+
+common/ring_placement.c:
+	.text       start:0x00022010 end:0x00022960
+	.rodata     start:0x00000C08 end:0x00000C1C
+
+
+STAGE/stg18_drylagoon/placement_target.c:
+	.text       start:0x00023364 end:0x00023D88
+	.rodata     start:0x00000C40 end:0x00000C60
+	.bss        start:0x00000708 end:0x00000D50
+
+
+
+STAGE/stg18_drylagoon/particle_emitter.c:
+	.text       start:0x00023D88 end:0x0002475C
+	.rodata     start:0x00000C60 end:0x00000C90
+	.data       start:0x000DCF68 end:0x000DCFE4
+
+
+
+
+STAGE/stg18_drylagoon/goal_ring.c:
+	.text       start:0x00027B30 end:0x00028E4C
+	.rodata     start:0x00000CF8 end:0x00000D50
+	.data       start:0x000DDDF8 end:0x000E36F0 align:8
+	.bss        start:0x00000D58 end:0x00000D5C
+
+
+common/message_file_cache.c:
+	.text       start:0x00028E4C end:0x00028F14
+
+common/hint_box.c:
+	.text       start:0x00028F14 end:0x00029934
+	.rodata     start:0x00000D50 end:0x00000D7C
+
+STAGE/stg18_drylagoon/rotating_platform_with_runtime_state.c:
+	.text       start:0x00029934 end:0x0002A4A0
+	.rodata     start:0x00000D80 end:0x00000DA8
+	.bss        start:0x00000D68 end:0x00000D6C
+
+STAGE/stg18_dry_lagoon/o_itembox.c:
+	.text       start:0x0002A4A0 end:0x0002BC90
+	.rodata     start:0x00000DA8 end:0x00000DE0
+	.bss start:0x00000D70 end:0x00000D74 align:8
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x0002BC90 end:0x0002C80C
+	.text       start:0x0002C80C end:0x0002C938
+	.data       start:0x000E8860 end:0x000E8888
+	.rodata     start:0x00000DE0 end:0x00000E1C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x0002C938 end:0x0002D608
+	.data       start:0x000E8888 end:0x000E91E0
+	.rodata     start:0x00000E20 end:0x00000E64
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x0002D608 end:0x0002DFBC
+	.rodata     start:0x00000E68 end:0x00000EB4
+
+STAGE/stg18_drylagoon/kd_door.c:
+	.text       start:0x0002DFBC end:0x0002E9D8
+	.rodata     start:0x00000EB8 end:0x00000EF0
+
+STAGE/stg18_drylagoon/conditional_item.c:
+	.text       start:0x0002E9D8 end:0x0002EBF0
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002EBF0 end:0x0002FB64
+	.rodata     start:0x00000EF0 end:0x00000F20
+
+common/conditional_spring.c:
+	.text       start:0x0002FB64 end:0x0002FE98
+
+common/activation_field.c:
+	.text       start:0x0002FE98 end:0x000310B4
+	.rodata     start:0x00000F20 end:0x00000F48
+
+common/stage_interaction.c:
+	.text       start:0x000310B4 end:0x00031B18
+	.rodata     start:0x00000F48 end:0x00000F78
+
+STAGE/stg18_drylagoon/upgrade_item.c:
+	.text       start:0x00031B18 end:0x00033C68
+	.rodata     start:0x00000F78 end:0x00000FE8
+	.data       start:0x001016D8 end:0x00101CD8 align:8
+	.bss start:0x00000D78 end:0x00000D80 align:8
+
+STAGE/stg18_drylagoon/omochao_fallback_dialogue.c:
+	.text       start:0x00033C68 end:0x00034380
+	.text       start:0x00034380 end:0x0003878C
+	.rodata     start:0x00000FE8 end:0x000010CC
+	.data       start:0x00101CE0 end:0x00106B64 align:32
+
+STAGE/stg18_drylagoon/fragment_collapse.c:
+	.text       start:0x0003878C end:0x00039258
+	.rodata     start:0x000010D0 end:0x00001118
+	.bss start:0x00000D90 end:0x00000D98 align:8
+	.data       start:0x00106B80 end:0x00109020 align:32
+
+stg18D/assets/capture_registry_storage.c:
+	.bss        start:0x00000278 end:0x00000680 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x000392B4 end:0x0003BC80
+	.rodata     start:0x00001118 end:0x000011B8
+	.data       start:0x00109020 end:0x0010A8A0
+	.bss        start:0x00000D98 end:0x00000DA8
+
+common/launcher_with_owned_collision/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0003BC80 end:0x0003D8E4
+	.rodata     start:0x000011B8 end:0x00001250
+	.data       start:0x0010E4C8 end:0x0010E56C
+
+STAGE/stg18_dry_lagoon/switch_movable.c:
+	.text       start:0x0003D8E4 end:0x0003F594
+	.rodata     start:0x00001250 end:0x000012E0
+	.data start:0x0010E580 end:0x00111500 align:32
+
+STAGE/stg18_dry_lagoon/savepoint.c:
+	.text       start:0x0003F594 end:0x00040624
+	.rodata     start:0x000012E0 end:0x00001314
+	.data       start:0x00111500 end:0x0011385C
+
+STAGE/shared/hint_monitor.c:
+	.text       start:0x00040624 end:0x00040C88
+	.text       start:0x00040C88 end:0x000422B8
+	.rodata     start:0x00001318 end:0x00001368
+
+STAGE/stg18_drylagoon/proximity_reward.c:
+	.text       start:0x000422B8 end:0x00042CB4
+	.rodata     start:0x00001368 end:0x00001394
+	.data start:0x00116A40 end:0x00116A98 align:8
+
+
+
+STAGE/stg18_drylagoon/oscillating_spring.c:
+	.text       start:0x00042CB4 end:0x00043AE4
+	.rodata     start:0x00001398 end:0x000013F8
+
+STAGE/stg18_drylagoon/movable_skull.c:
+	.text       start:0x00043B04 end:0x0004433C
+	.rodata     start:0x000013F8 end:0x00001430
+
+STAGE/stg18_drylagoon/soap_switch.c:
+	.text       start:0x0004433C end:0x00044528
+
+STAGE/stg18_drylagoon/solid_box.c:
+	.text       start:0x00044528 end:0x000448CC
+	.rodata     start:0x00001430 end:0x00001458
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x000448CC end:0x000459F0
+	.rodata     start:0x00001458 end:0x000014B4
+	.bss        start:0x00000DC0 end:0x00000DC4
+
+common/surface_particles/phase_particle.c:
+	.text       start:0x000459F0 end:0x000475F4
+	.rodata     start:0x000014B8 end:0x00001544
+
+
+
+STAGE/stg18_drylagoon/bouncing_switch.c:
+	.text        start:0x000475F4 end:0x00047688
+	.text       start:0x00047688 end:0x00047700
+	.text       start:0x00047700 end:0x00048E38
+	.rodata     start:0x00001548 end:0x000015D0
+
+STAGE/stg18_drylagoon/spring_player_platform.c:
+	.text       start:0x00048E38 end:0x0004A380
+	.rodata     start:0x000015D0 end:0x00001630
+	.data       start:0x0011B7C0 end:0x0011D4AC align:32
+	.bss start:0x00000DC8 end:0x00000DCC align:8
+
+
+
+STAGE/stg18_drylagoon/streak.c:
+	.text       start:0x0004A638 end:0x0004ABEC
+	.rodata     start:0x00001638 end:0x00001660
+	.data       start:0x0011D4B0 end:0x0011D4C0 align:8
+
+
+STAGE/stg18_drylagoon/enemy_bomb.c:
+	.text       start:0x0004ABEC end:0x0004C668
+	.rodata     start:0x00001660 end:0x000016F4
+	.data       start:0x0011D4C0 end:0x0011E3B6 align:8
+	.bss start:0x00000DD0 end:0x00000DD4 align:8
+
+STAGE/stg18_drylagoon/attachment_projectile.c:
+	.text       start:0x0004C668 end:0x0004D608
+	.rodata     start:0x000016F8 end:0x00001750
+	.data       start:0x0011E3B8 end:0x0011F198 align:8
+	.bss start:0x00000DD8 end:0x00000DDC align:8
+
+STAGE/stg18_dry_lagoon/shrinking_sprite.c:
+	.text       start:0x0004D608 end:0x0004DB78
+	.rodata     start:0x00001750 end:0x00001790
+	.data       start:0x0011F198 end:0x0011F1D0 align:8
+	.bss        start:0x00000DE0 end:0x00000DE4
+
+
+
+STAGE/stg18_drylagoon/enemy_bullet_with_cache.c:
+	.text       start:0x0004DB78 end:0x0004E8E0
+	.rodata     start:0x00001790 end:0x000017D8
+	.data       start:0x0011F1D0 end:0x0011F540 align:8
+	.bss start:0x00000DE8 end:0x00000DEC align:8
+
+STAGE/stg18_drylagoon/enemy_laser.c:
+	.text       start:0x0004E8E0 end:0x0004F450
+	.rodata     start:0x000017D8 end:0x00001810
+	.bss start:0x00000DF0 end:0x00000DF4 align:8
+
+
+STAGE/stg18_dry_lagoon/enemy_light.c:
+	.text       start:0x0004F450 end:0x0004FBBC
+	.rodata     start:0x00001810 end:0x000018A4
+	.bss        start:0x00000DF8 end:0x00002E04
+
+
+STAGE/shared/timed_burst_with_dry_lagoon_models/timed_burst_texture_state.c:
+	.text       start:0x0004FBBC end:0x0005112C
+	.rodata     start:0x000018A8 end:0x00001964
+	.data       start:0x0011FB10 end:0x00121A73
+	.bss start:0x00002E08 end:0x00002E0C align:8
+
+
+
+OBJECT/shared/animated_enemy/with_texture_state/animated_enemy.c:
+	.text       start:0x0005112C end:0x00051F48
+	.rodata     start:0x00001968 end:0x000019B0
+	.data       start:0x00123960 end:0x0012397C
+	.bss start:0x00002E10 end:0x00002E14 align:8
+
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x00051F48 end:0x00054490
+	.rodata     start:0x000019B0 end:0x00001A4C
+	.data       start:0x0012BD40 end:0x0012BD8C align:8
+	.bss start:0x00002E18 end:0x00002E2C align:8
+
+
+
+STAGE/shared/textured_ground_enemy_with_texture_state/textured_ground_enemy_local_state.c:
+	.text       start:0x00054490 end:0x0005656C
+	.rodata     start:0x00001A50 end:0x00001B20
+	.data       start:0x00132D88 end:0x00132DC4
+	.bss start:0x00002E30 end:0x00002E38 align:8
+
+
+
+STAGE/shared/ai_enemy.c:
+	.text       start:0x0005656C end:0x00059018
+	.rodata     start:0x00001B20 end:0x00001BF8
+	.data       start:0x00142958 end:0x001429B0
+	.bss start:0x00002E38 end:0x00002E70 align:8
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_00000000_text.c; complete allocated sections retained.
+STAGE/stg18_drylagoon/chunk_prop.c:
+	.text       start:0x00000000 end:0x0000075C
+	.rodata     start:0x00000000 end:0x00000004
+	.data       start:0x00000000 end:0x00000660 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_00005648_text.c; complete allocated sections retained.
+STAGE/stg18_drylagoon/run_triggered_animation.c:
+	.text        start:0x00005648 end:0x00005AA4
+	.rodata     start:0x000001C0 end:0x000001D4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_00008D78_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_0000AA9C_text.c; complete allocated sections retained.
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_0000E694_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_0001C5F4_text.c; complete allocated sections retained.
+STAGE/stg18_drylagoon/stage_message_files.c:
+	.text       start:0x0001C5F4 end:0x0001C934
+	.text       start:0x0001C934 end:0x0001D2F4
+	.data       start:0x000D4C88 end:0x000D4C95
+	.rodata     start:0x00000A08 end:0x00000A48
+	.bss start:0x000006D0 end:0x000006D4 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_0001D258_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_00043AE4_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x00043AE4 end:0x00043B04
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_000475F4_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_0004A380_text.c; complete allocated sections retained.
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text        start:0x0004A380 end:0x0004A638
+	.rodata     start:0x00001630 end:0x00001638
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg18D/auto_00_00059018_text.c; complete allocated sections retained.
+STAGE/stg18_dry_lagoon/kyoko_enemy.c:
+	.text        start:0x00059018 end:0x0005B478
+	.rodata      start:0x00001BF8 end:0x00001CB8
+	.data        start:0x001429B0 end:0x0014641C align:8
+	.bss         start:0x00002E70 end:0x00002E74 align:8
+
+STAGE/stg18_drylagoon/model_animation.c:
+	.text       start:0x0001D778 end:0x0001D974
+
+# Original unit src/OBJECT/stg18D/assets/data100_B0040.c; typed stock Raw and final PLF exports exact.
+stg18D/assets/ginja_scene_assets.c:
+	.data start:0x000061E0 end:0x000560EC align:32
+
+STAGE/stg18_drylagoon/assets/aquaplant_model_and_motion.c:
+	.data start:0x000560F0 end:0x000571B0 align:8
+
+STAGE/stg18_drylagoon/assets/maruha_model_and_motion.c:
+	.data start:0x000571B0 end:0x00058710 align:8
+
+stg18D/assets/sdk_scene_assets.c:
+	.data       start:0x0006B180 end:0x0008B720 align:32
+
+
+
+# Original unit src/OBJECT/stg18D/assets/data100_9EB60.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_1320.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_9BED8.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg18D/assets/data100_94CC0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_97360.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_64640.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_698C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_9A600.c; typed stock Raw and final PLF exports exact.
+STAGE/stg18_drylagoon/assets/ground_enemy_mode_1_assets.c:
+	.data start:0x001313F0 end:0x00132D87 align:8
+
+STAGE/stg18_drylagoon/side_wind.c:
+	.data       start:0x00099A60 end:0x00099AA0 align:8
+	.text       start:0x0000B1D0 end:0x0000B82C
+	.rodata     start:0x00000328 end:0x00000348 align:8
+
+
+
+
+# Original unit src/OBJECT/stg18D/assets/data100_11E3C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_61320.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_665A0.c; typed stock Raw and final PLF exports exact.
+
+
+
+# Original unit src/OBJECT/stg18D/assets/data100_96A00.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_AFAF8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_12D6F8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_9BAE0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_D65E0.c; typed stock Raw and final PLF exports exact.
+STAGE/stg18_drylagoon/assets/speed_booster_models_and_pad.c:
+	.data       start:0x000D4CA0 end:0x000D65DD align:32
+
+
+OBJECT/stg18D/assets/crazy_gadget_mobile_land.c:
+	.data       start:0x000D65E0 end:0x000D7308 align:8
+
+# Original unit src/OBJECT/stg18D/assets/data100_92D00.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_D35C0.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg18D/assets/falling_particle_assets.c:
+	.data       start:0x000D35C0 end:0x000D37C4 align:8
+
+# Original unit src/OBJECT/stg18D/assets/data100_D2300.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_D41E0.c; typed stock Raw and final PLF exports exact.
+OBJECT/stg18D/assets/snow_particle_assets.c:
+	.data       start:0x000D41D8 end:0x000D432C align:8
+
+# Original unit src/OBJECT/stg18D/assets/data100_1114A0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_D3A20.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_AC568.c; typed stock Raw and final PLF exports exact.
+
+
+STAGE/stg18_drylagoon/assets/lagoon_player_paths.c:
+	.data       start:0x000ACF08 end:0x000D22E4 align:8
+	.bss        start:0x00000050 end:0x00000274 align:8
+
+# Original unit src/OBJECT/stg18D/assets/data100_11F110.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_660.c; typed stock Raw and final PLF exports exact.
+STAGE/stg18_drylagoon/mizugomi.c:
+	.data       start:0x00000660 end:0x000006D4 align:8
+	.text       start:0x0000075C end:0x00001B60
+	.rodata     start:0x00000008 end:0x00000058
+	.text       start:0x00001B60 end:0x00001DA8
+
+# Original unit src/OBJECT/stg18D/assets/data100_D44A0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_628.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_D3A08.c; typed stock Raw and final PLF exports exact.
+stg18D/assets/kiran_textures.c:
+	.data       start:0x000D3A08 end:0x000D3A98 align:8
+
+# Original unit src/OBJECT/stg18D/assets/data100_61B8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_58710.c; typed stock Raw and final PLF exports exact.
+STAGE/stg18_dry_lagoon/assets/dry_lagoon_lagoon_butterfly_assets_motion_tracks.c:
+	.data       start:0x00058710 end:0x00058FFC align:8
+
+
+stg18D/assets/lagoon_canoe_assets.c:
+	.data start:0x00059000 end:0x0005A2CC align:32
+
+stg18D/assets/lagoon_stone_prop_assets.c:
+	.data       start:0x0005A2D0 end:0x00060904 align:8
+
+STAGE/stg18_drylagoon/assets/lagoon_breakable_assets.c:
+	.data start:0x0008B720 end:0x0008D5F4 align:32
+
+STAGE/stg18_drylagoon/assets/run_triggered_animation_assets.c:
+	.data start:0x0008D5F8 end:0x00090028 align:8
+
+STAGE/stg18_drylagoon/assets/minitsubo_assets.c:
+	.data start:0x00090028 end:0x00090A3C align:8
+
+
+# Original unit src/OBJECT/stg18D/assets/data100_90A40.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_6C0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_D22E8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_D41D8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_CB220.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/sprite_queue_storage_gc/stg18D.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggm0034.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0108.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0109.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/bulk_geometry/ggc0153.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0095.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0097.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0096.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_130F08.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0033.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0034.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg18D/assets/data100_11E130.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/verified/partial_scalars_gc/stg18D_278.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/verified/partial_scalars_gc/stg18D_2C0.c; typed stock Raw and final PLF exports exact.
+
+# Native Original word-aligned neighbour; no Source or matching credit.
+# Native Original word-aligned neighbour; no Source or matching credit.
+STAGE/stg18_drylagoon/assets/palmetto_models.c:
+	.data start:0x00090A60 end:0x00092864 align:32
+
+
+
+
+
+
+
+stg18D/assets/model_resources.c:
+	.data start:0x00117720 end:0x0011A554 align:32
+
+
+
+
+
+
+stg18D/assets/ninja_meshes.c:
+	.data start:0x00125548 end:0x00127968 align:8
+
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text       start:0x00039258 end:0x000392B4
+
+STAGE/stg18_drylagoon/planar_effect_helpers.c:
+	.text       start:0x000094DC end:0x00009618
+
+STAGE/stg18_drylagoon/planar_offset.c:
+	.text       start:0x00009618 end:0x00009684
+
+stg18D/assets/bombfire_model.c:
+	.data       start:0x000D3120 end:0x000D35BE align:8
+
+stg18D/assets/huditem_icon_task.c:
+	.data       start:0x000D37C8 end:0x000D3A03
+
+stg18D/assets/ring_group_textures.c:
+	.data       start:0x000D3F08 end:0x000D3FB0
+
+stg18D/assets/activation_trail_minimum_speed.c:
+	.data       start:0x000D4538 end:0x000D4C88
+
+stg18D/assets/bunchin_models.c:
+	.data       start:0x000D7320 end:0x000D86B4 align:32
+
+stg18D/assets/eternal_engine_chao_key_models.c:
+	.data       start:0x000D86B8 end:0x000D8F08 align:8
+
+stg18D/assets/chao_pipe_model.c:
+	.data       start:0x000D8F08 end:0x000D9A24
+
+
+
+STAGE/stg18_dry_lagoon/emerald_paths.c:
+	.data       start:0x000DCFE8 end:0x000DDDF8 align:8
+	.text       start:0x0002475C end:0x000278D0
+	.rodata     start:0x00000C90 end:0x00000CF8
+	.bss start:0x00000D50 end:0x00000D54 align:8
+	.text       start:0x000278D0 end:0x00027B30
+
+stg18D/assets/eternal_engine_hint_box_textures.c:
+	.data       start:0x000E36F0 end:0x000E4428 align:8
+
+stg18D/assets/sikake_01_geometry.c:
+	.data       start:0x000E45D0 end:0x000E5EF8 align:8
+
+STAGE/stg18_drylagoon/assets/rotating_platform_parameters.c:
+	.data start:0x000E5EF8 end:0x000E601C align:8
+
+STAGE/stg18_drylagoon/assets/monitor_and_reward_resources.c:
+	.data start:0x000E6020 end:0x000E8860 align:32
+
+
+stg18D/assets/interaction_models.c:
+	.data       start:0x000EA2C0 end:0x000EC050 align:32
+
+stg18D/assets/upgrade_item_model.c:
+	.data       start:0x000EC0E8 end:0x000ED2B0 align:8
+
+
+
+
+
+
+stg18D/assets/rotating_pickup_models.c:
+	.data       start:0x00113860 end:0x00116A3F align:32
+
+
+
+
+
+stg18D/assets/phasing_enemy_models.c:
+	.data       start:0x00121A78 end:0x001238E8 align:8
+
+stg18D/assets/radical_highway_kumi_models.c:
+	.data       start:0x00123980 end:0x00125548 align:8
+
+
+
+
+stg18D/assets/kumi_second_variant_assets.c:
+	.data       start:0x00128C18 end:0x00129C68 align:8
+
+
+stg18D/assets/kumi_texture_uv_assets.c:
+	.data       start:0x00129C68 end:0x0012BD3E align:8
+
+stg18D/assets/textured_ground_enemy_models_and_motion.c:
+	.data       start:0x0012BD90 end:0x0012F580 align:8
+
+
+
+
+
+
+STAGE/stg18_drylagoon/assets/dry_lagoon_ground_enemy_variant_three.c:
+	.data start:0x0012F580 end:0x001309F0 align:8
+
+
+
+
+stg18D/fabsf.c:
+	.text       start:0x00001DA8 end:0x00001DB0
+
+
+
+STAGE/stg18_drylagoon/assets/lens_flare_textures.c:
+	.data       start:0x000D3AD0 end:0x000D3D44 align:8
+
+STAGE/stg18_drylagoon/assets/rocket_thrust_textures.c:
+	.data       start:0x000D4020 end:0x000D4178 align:8
+
+STAGE/stg18_drylagoon/assets/splash_textures.c:
+	.data       start:0x000D4330 end:0x000D43F8 align:8
+
+
+
+STAGE/stg18_drylagoon/assets/door_motion_settings.c:
+	.data       start:0x000E9BA0 end:0x000EA2A8 align:8
+
+
+STAGE/stg18_drylagoon/assets/interaction_messages.c:
+	.data       start:0x000EC050 end:0x000EC0E8 align:8
+
+STAGE/stg18_drylagoon/assets/sikake_01_texture_mesh.c:
+	.data       start:0x0010A8A0 end:0x0010E4C8 align:32
+
+STAGE/stg18_drylagoon/assets/sikake_25_geometry.c:
+	.data       start:0x00116AA0 end:0x00117714 align:16
+
+STAGE/stg18_drylagoon/assets/dust_textures.c:
+	.data       start:0x0011A558 end:0x0011A776 align:8
+
+
+
+STAGE/stg18_drylagoon/assets/expanding_projectile_meshes.c:
+	.data       start:0x0011F540 end:0x0011F7A8 align:8
+
+STAGE/stg18_drylagoon/assets/expanding_projectile_resources.c:
+	.data       start:0x0011F7A8 end:0x0011FB10 align:8
+
+
+
+
+STAGE/stg18_drylagoon/assets/fish_models_and_textures.c:
+	.data       start:0x00060908 end:0x00060BF4 align:8
+
+STAGE/stg18_drylagoon/assets/plant_texture_and_polygons.c:
+	.data       start:0x00060BF8 end:0x0006B174 align:8
+
+
+
+
+STAGE/stg18_drylagoon/assets/hint_box_models_and_collision.c:
+	.data       start:0x000E4428 end:0x000E45D0 align:8
+
+STAGE/stg18_drylagoon/assets/kdasiba_models.c:
+	.data       start:0x000E91E0 end:0x000E9B9C align:32
+
+STAGE/stg18_drylagoon/assets/upgrade_item_uv_animation_and_models.c:
+	.data       start:0x000ED2B0 end:0x001013D7 align:8
+
+STAGE/stg18_drylagoon/assets/upgrade_item_pickup_effect_assets.c:
+	.data       start:0x001013D8 end:0x001016D6 align:8
+
+
+
+
+
+STAGE/stg18_drylagoon/assets/textured_chunk_display_model.c:
+	.data       start:0x0011A778 end:0x0011B7BC align:8
+
+
+STAGE/stg18_drylagoon/assets/kumi_root_motions_and_textures.c:
+	.data       start:0x00127968 end:0x00128C18 align:8
+
+
+STAGE/stg18_drylagoon/assets/ground_enemy_models_and_motion.c:
+	.data       start:0x001309F0 end:0x001313F0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg18_drylagoon/assets/patrol_shooter_models_and_textures.c:
+	.data       start:0x00132DC8 end:0x00142957 align:8
+
+
+
+stg18D/assets/ring_seed_parameters.c:
+	.data       start:0x000D3D48 end:0x000D3E14 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg18D/assets/object_fog_state.c:
+	.bss start:0x00000688 end:0x0000068C align:8
+
+
+
+
+
+
+
+
+
+
+
+stg18D/assets/stage_dialogue_state.c:
+	.bss start:0x00000D80 end:0x00000D90 align:8
+
+stg18D/assets/savepoint_hint_and_pickup_state.c:
+	.bss start:0x00000DA8 end:0x00000DC0 align:8
+
+
+stg18D/assets/goldk_runtime_records.c:
+	.data start:0x001238E8 end:0x0012395F align:8
+
+
+
+
+
+
+stg18D/assets/hint_box_message_state.c:
+	.bss start:0x00000D60 end:0x00000D64 align:8

@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "emblemResultHeadingX!.data:0x98e18",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultHeadingX"
+    },
+    {
+      "symbol": "emblemResultHeadingY!.data:0x98e1c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultHeadingY"
+    },
+    {
+      "symbol": "emblemResultFirstHeadingArrowOffsetX!.data:0x98e20",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultFirstHeadingArrowOffsetX"
+    },
+    {
+      "symbol": "emblemResultSecondHeadingArrowOffsetX!.data:0x98e24",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSecondHeadingArrowOffsetX"
+    },
+    {
+      "symbol": "emblemResultSelectedCharacterIconOffsetX!.data:0x98e28",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSelectedCharacterIconOffsetX"
+    },
+    {
+      "symbol": "emblemResultMissionFlagSpacingX!.data:0x98e4c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultMissionFlagSpacingX"
+    },
+    {
+      "symbol": "emblemResultMissionRankMarkerScale!.data:0x98e50",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultMissionRankMarkerScale"
+    },
+    {
+      "symbol": "emblemResultCompactMissionFlagSpacingX!.data:0x98e54",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultCompactMissionFlagSpacingX"
+    },
+    {
+      "symbol": "emblemResultCompactMissionRankMarkerScale!.data:0x98e58",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultCompactMissionRankMarkerScale"
+    },
+    {
+      "symbol": "emblemResultCompactMissionFlagScale!.data:0x98e5c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultCompactMissionFlagScale"
+    },
+    {
+      "symbol": "emblemResultBannerRowPosition!.data:0x98dcc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_emblemResultBannerRowPosition"
+    },
+    {
+      "symbol": "emblemResultCategoryHeadingFrames!.data:0x98dd8",
+      "format": "asset:s32:16",
+      "name": "ASSET_emblemResultCategoryHeadingFrames"
+    },
+    {
+      "symbol": "emblemResultCharacterIconFrames!.data:0x98e2c",
+      "format": "asset:s32:8",
+      "name": "ASSET_emblemResultCharacterIconFrames"
+    },
+    {
+      "symbol": "emblemResultHelpMessagePosition!.data:0x97d58",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_emblemResultHelpMessagePosition"
+    }
+  ]
+}

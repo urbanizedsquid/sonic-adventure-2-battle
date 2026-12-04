@@ -1,0 +1,11 @@
+char cannons_core_tails_stage_pickup_texture_names_bombfire_name[9] __attribute__((aligned(4))) = "bombfire";
+char cannons_core_tails_stage_pickup_texture_names_itemp_10ring_name[13] __attribute__((aligned(4))) = "itemp_10ring";
+char cannons_core_tails_stage_pickup_texture_names_itemp_1up_name[10] __attribute__((aligned(4))) = "itemp_1up";
+char cannons_core_tails_stage_pickup_texture_names_itemp_1up2_name[11] __attribute__((aligned(4))) = "itemp_1up2";
+char cannons_core_tails_stage_pickup_texture_names_itemp_1up3_name[11] __attribute__((aligned(4))) = "itemp_1up3";
+char cannons_core_tails_stage_pickup_texture_names_itemp_1up4_name[11] __attribute__((aligned(4))) = "itemp_1up4";
+char cannons_core_tails_stage_pickup_texture_names_itemp_1up5_name[11] __attribute__((aligned(4))) = "itemp_1up5";
+char cannons_core_tails_stage_pickup_texture_names_itemp_1up6_name[11] __attribute__((aligned(4))) = "itemp_1up6";
+char cannons_core_tails_stage_pickup_texture_names_itemp_20ring_name[13] __attribute__((aligned(4))) = "itemp_20ring";
+char cannons_core_tails_stage_pickup_texture_names_itemp_5ring_name[12] __attribute__((aligned(4))) = "itemp_5ring";
+char cannons_core_tails_stage_pickup_texture_names_itemp_barrier_name[14] __attribute__((aligned(4))) = "itemp_barrier";

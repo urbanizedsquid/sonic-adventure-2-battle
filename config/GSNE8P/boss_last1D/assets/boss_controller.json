@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1BossControllerCollisionShapes!.data:0x93514",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:58",
+      "name": "ASSET_BossLast1BossControllerCollisionShapes"
+    },
+    {
+      "symbol": "BossLast1BossControllerFloatValue!.data:0x9474c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast1BossControllerFloatValue"
+    },
+    {
+      "symbol": "BossLast1BossControllerFloatValues!.data:0x94744",
+      "format": "asset:f32:2",
+      "name": "ASSET_BossLast1BossControllerFloatValues"
+    },
+    {
+      "symbol": "BossLast1BossControllerLast1CollisionOffset32Values!.data:0x93ff4",
+      "format": "asset:Fields_R_s8_Z3_R_f32_f32_f32_E_R_R_f32_f32_f32_E_f32_E_E:58",
+      "name": "ASSET_BossLast1BossControllerLast1CollisionOffset32Values"
+    },
+    {
+      "symbol": "BossLast1BossControllerLast1ModeMapValues!.rodata:0x780",
+      "format": "asset:Fields_R_s8_u8_E:10",
+      "name": "ASSET_BossLast1BossControllerLast1ModeMapValues"
+    },
+    {
+      "symbol": "BossLast1BossControllerSignedByteValues!.rodata:0x768",
+      "format": "asset:s8:24",
+      "name": "ASSET_BossLast1BossControllerSignedByteValues"
+    },
+    {
+      "symbol": "BossLast1BossControllerSignedShortValues!.rodata:0x6e8",
+      "format": "asset:s16:16",
+      "name": "ASSET_BossLast1BossControllerSignedShortValues"
+    },
+    {
+      "symbol": "BossLast1BossControllerVectors_01!.rodata:0x7bc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1BossControllerVectors_01"
+    },
+    {
+      "symbol": "BossLast1BossControllerVectors_02!.rodata:0x840",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1BossControllerVectors_02"
+    },
+    {
+      "symbol": "BossLast1BossControllerVectors_03!.rodata:0x84c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1BossControllerVectors_03"
+    },
+    {
+      "symbol": "BossLast1BossControllerVectors_04!.rodata:0x85c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1BossControllerVectors_04"
+    },
+    {
+      "symbol": "BossLast1BossControllerVectors_05!.rodata:0x868",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1BossControllerVectors_05"
+    },
+    {
+      "symbol": "BossLast1TaskUpdateCharacters!.data:0x94890",
+      "format": "asset:u8:3",
+      "name": "ASSET_BossLast1TaskUpdateCharacters"
+    }
+  ]
+}

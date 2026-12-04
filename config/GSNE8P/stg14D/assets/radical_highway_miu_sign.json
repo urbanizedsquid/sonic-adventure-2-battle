@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_stage_lighting_1!.data:0x88af4",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_radical_highway_stage_lighting_1"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_bytes_bank!.data:0x88a80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_radical_highway_stage_resource_bytes_bank"
+    }
+  ]
+}

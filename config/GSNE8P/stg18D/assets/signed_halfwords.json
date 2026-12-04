@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_stg21_d_d47_d8_chunk_object_model_polygon_list!.data:0x12eb90",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_signed_halfwords"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_sasa_height_factor!.data:0x22320",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_46_data_22320"
+    },
+    {
+      "symbol": "dry_lagoon_2p_sasa_radius_factor!.data:0x22324",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_46_data_22324"
+    },
+    {
+      "symbol": "dry_lagoon_2p_vertex_models_vectors_01!.data:0x205c0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_vertex_models_vectors_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_vertex_models_vectors_02!.data:0x209e0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_vertex_models_vectors_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_vertex_models_vectors_03!.data:0x20e00",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_vertex_models_vectors_03"
+    },
+    {
+      "symbol": "dry_lagoon_2p_vertex_models_vectors_04!.data:0x21220",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_vertex_models_vectors_04"
+    },
+    {
+      "symbol": "dry_lagoon_2p_vertex_models_vectors_05!.data:0x21640",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_vertex_models_vectors_05"
+    },
+    {
+      "symbol": "dry_lagoon_2p_vertex_models_vectors_06!.data:0x21a60",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_vertex_models_vectors_06"
+    },
+    {
+      "symbol": "dry_lagoon_2p_vertex_models_vectors_07!.data:0x21e80",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_2p_vertex_models_vectors_07"
+    }
+  ]
+}

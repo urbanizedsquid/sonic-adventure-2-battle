@@ -1,0 +1,276 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+
+
+# The task name and the display switch precede the editor labels at 0x30.
+event/playback_transition.c:
+	.text       start:0x00000000 end:0x000003BC
+	.rodata     start:0x00000000 end:0x00000018
+	.data       start:0x00000000 end:0x00000030
+
+
+event/reflections.c:
+	.text       start:0x000011BC end:0x00001CDC
+	.rodata     start:0x00000050 end:0x0000006C
+	.data       start:0x00000260 end:0x00000288
+	.bss        start:0x00000030 end:0x00000334
+
+eventD/playback_buffer_addresses.c:
+	.data       start:0x00000288 end:0x00000290 align:8
+
+event/movie.c:
+	.text       start:0x00001CDC end:0x00002640 align:4
+	.rodata     start:0x00000070 end:0x00000080 align:8
+	.data       start:0x00000290 end:0x000002C4 align:8
+	.bss        start:0x00000338 end:0x000004C0 align:8
+
+eventD/preview_movie_assets.c:
+	.data       start:0x000002C8 end:0x00000349 align:8
+
+eventD/subtitle_and_sprite_defaults.c:
+	.data       start:0x00000350 end:0x00000373 align:8
+
+eventD/assets/preview_camera_state.c:
+	.bss        start:0x000004C0 end:0x00000500 align:8
+
+event/scene_effect_setup.c:
+	.text       start:0x00002640 end:0x000027E0
+	.rodata     start:0x00000080 end:0x00000088
+
+event/subtitles.c:
+	.text       start:0x000027E0 end:0x00002E5C
+	.bss        start:0x00000500 end:0x00000660 align:8
+
+event/character_model_setup.c:
+	.text       start:0x00002E5C end:0x00003024
+	.rodata     start:0x00000088 end:0x00000098
+
+event/event_sprites.c:
+	.text        start:0x00003024 end:0x000034FC
+	.rodata     start:0x00000098 end:0x000000B4
+
+event/timed_sprite_cues.c:
+	.text       start:0x000034FC end:0x00003E84
+	.bss        start:0x00000660 end:0x00000D70 align:8
+	.rodata     start:0x000000B8 end:0x000000D4
+
+event/event_select.c:
+	.text       start:0x00003E84 end:0x00004FB8
+	.rodata     start:0x000000D8 end:0x000000F4
+	.data       start:0x00001028 end:0x000013C8 align:8
+
+event/scene_resources.c:
+	.text       start:0x00004FB8 end:0x00005C68
+	.rodata     start:0x000000F8 end:0x00000120
+
+eventD/assets/resource_names.c:
+	.data       start:0x000013C8 end:0x000019B0 align:8
+
+event/particle_emitter.c:
+	.text       start:0x00005C68 end:0x00005D58
+	.rodata     start:0x00000120 end:0x00000124
+
+eventD/playback_scalar_constants.c:
+	.rodata     start:0x00000128 end:0x00000158 align:8
+
+
+
+
+eventD/assets/event_object_state.c:
+	.bss        start:0x00001F30 end:0x00002330 align:8
+
+event/playback_manager.c:
+	.text       start:0x00005E40 end:0x00009A98
+	.rodata     start:0x00000158 end:0x00000174
+	.data       start:0x000019B0 end:0x00001BA1 align:8
+
+eventD/playback_lifecycle_state.c:
+	.bss        start:0x00000D70 end:0x000014C0 align:8
+
+
+# Both debug views share the conversion literal at 0x18. The square-root helper also reads 0x24.
+event/editor_display_views.c:
+	.text       start:0x000003BC end:0x000011BC
+	.rodata     start:0x00000018 end:0x00000050
+	.data       start:0x00000030 end:0x00000260
+	.bss        start:0x00000000 end:0x00000030 align:8
+
+
+
+event/scene_bindings.c:
+	.text       start:0x0000A10C end:0x0000A760
+	.rodata     start:0x00000178 end:0x0000017C
+	.bss        start:0x000014C0 end:0x00001BA4 align:8
+
+
+EVENT/timed_tracks.c:
+	.text       start:0x0000A760 end:0x0000C758
+	.rodata     start:0x00000180 end:0x00000198
+	.bss        start:0x00001F10 end:0x00001F30 align:8
+
+
+event/display_sprite.c:
+	.text       start:0x0000C758 end:0x0000CFF8
+	.bss        start:0x00002330 end:0x000023A4 align:8
+	.rodata     start:0x00000198 end:0x000001C0
+
+
+event/trails.c:
+	.text       start:0x0000CFF8 end:0x0000DBD4
+	.rodata     start:0x000001D0 end:0x000001DC
+
+event/trail_defaults.c:
+	.rodata     start:0x000001C0 end:0x000001D0
+
+
+eventD/spark_particle_resources.c:
+	.data       start:0x00001D58 end:0x0000205C align:8
+
+
+
+
+eventD/splash_and_drifting_particle_assets.c:
+	.data       start:0x00002578 end:0x000026A4 align:8
+
+
+event/flame_particle.c:
+	.text       start:0x0000DBD4 end:0x0000DE30
+	.rodata     start:0x000001E0 end:0x00000208
+	.data       start:0x00001C78 end:0x00001CB0 align:8
+
+common/spark_particle.c:
+	.text       start:0x0000DE30 end:0x0000E13C
+	.rodata     start:0x00000208 end:0x00000230
+
+event/lens_flare_display.c:
+	.text       start:0x0000E13C end:0x0000E734
+	.rodata     start:0x00000230 end:0x00000278
+
+event/animated_particle_helpers.c:
+	.text       start:0x0000E734 end:0x0000EB30
+	.text       start:0x0000EB30 end:0x0000EDC0
+	.rodata     start:0x00000278 end:0x000002B0
+
+
+event/fading_ring_particle.c:
+	.text       start:0x0000EDC0 end:0x0000F0F4
+	.rodata     start:0x000002B0 end:0x000002E0
+	.data       start:0x00002240 end:0x00002278 align:8
+
+event/tilted_particle.c:
+	.text       start:0x0000F0F4 end:0x0000F3E0
+	.rodata     start:0x000002E0 end:0x00000308
+	.data       start:0x00002360 end:0x00002398 align:8
+
+event/phase_particles.c:
+	.text       start:0x0000F3E0 end:0x0000FB2C
+	.rodata     start:0x00000308 end:0x00000340
+	.data       start:0x00002440 end:0x000024B0 align:8
+
+event/splash_particle.c:
+	.text       start:0x0000FB2C end:0x0000FD88
+	.rodata     start:0x00000340 end:0x00000368
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0000FD88 end:0x0000FF44
+	.rodata     start:0x00000368 end:0x00000390
+
+common/drifting_particle.c:
+	.text       start:0x0000FF44 end:0x000102F4
+	.rodata     start:0x00000390 end:0x000003C0
+
+event/angular_particles.c:
+	.text       start:0x000102F4 end:0x00010A88
+	.rodata     start:0x000003C0 end:0x000003F0
+	.data       start:0x00002750 end:0x000027C0 align:8
+
+eventD/credit_roll_state.c:
+	.bss        start:0x000023A8 end:0x000023DC align:8
+
+event/credit_roll.c:
+	.text       start:0x00010A88 end:0x000112A8
+	.rodata     start:0x000003F0 end:0x00000418
+
+event/credit_glyph_metrics.c:
+	.text       start:0x000112A8 end:0x00011318
+	.rodata     start:0x00000418 end:0x00000420
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/eventD/auto_00_00001D0C_text.c; complete allocated sections retained.
+# Original unit boundary: src/OBJECT/direct_dtk/eventD/auto_00_00005D58_text.c; complete allocated sections retained.
+event/playback_task_support.c:
+	.text        start:0x00005D58 end:0x00005E40
+
+eventD/assets/playback_work.c:
+	.bss        start:0x00001BA8 end:0x00001F10 align:8
+
+event/playback_lifecycle.c:
+	.text       start:0x00009A98 end:0x0000A0E0
+
+# Original unit boundary: src/OBJECT/direct_dtk/eventD/auto_00_0000A0E0_text.c; complete allocated sections retained.
+event/module.c:
+	.text        start:0x0000A0E0 end:0x0000A10C
+
+
+# Complete task callback lifecycle.
+
+
+
+event/credit_glyphs.c:
+	.text       start:0x00011318 end:0x000116D8
+	.rodata     start:0x00000420 end:0x0000044C
+
+
+
+common/card_warning_display.c:
+	.text       start:0x000116D8 end:0x00011E88
+	.data       start:0x0000C4D8 end:0x0000C607
+
+
+common/card_warning_task.c:
+	.text       start:0x00011E88 end:0x00011F00
+
+event/credit_data.c:
+	.data       start:0x000027C0 end:0x0000BFA4
+
+event/credit_font.c:
+	.data       start:0x0000BFA8 end:0x0000C4D8
+
+
+event/shared_effect_texture_catalog.c:
+	.data       start:0x00000378 end:0x00001028 align:8
+
+event/assets/boss_golemeggman_flame_textures.c:
+	.data       start:0x00001BA8 end:0x00001C78 align:8
+
+event/assets/boss_golem_explosion_textures.c:
+	.data       start:0x00001CB0 end:0x00001D58 align:8
+
+event/assets/ring_textures.c:
+	.data       start:0x00002198 end:0x00002240 align:8
+
+event/assets/rocket_thrust_textures.c:
+	.data       start:0x00002278 end:0x00002360 align:8
+
+event/assets/snow_textures.c:
+	.data       start:0x00002398 end:0x00002440 align:8
+
+event/assets/splash_textures.c:
+	.data       start:0x000024B0 end:0x00002578 align:8
+
+event/assets/dust_textures.c:
+	.data       start:0x000026A8 end:0x00002750
+
+
+event/spark_and_collision_settings.c:
+	.data       start:0x00002060 end:0x00002198 align:8

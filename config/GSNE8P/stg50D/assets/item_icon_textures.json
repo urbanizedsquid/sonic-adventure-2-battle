@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "WorldItemIconVertices!.data:0x2d39c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_WorldItemIconVertices"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0x2d4a8",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_FogGCDensityModes"
+    }
+  ]
+}

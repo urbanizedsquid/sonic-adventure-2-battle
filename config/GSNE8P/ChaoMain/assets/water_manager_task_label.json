@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "WaterManagerTaskName!.rodata:0x81c8",
+      "format": "asset:u8:21",
+      "name": "ASSET_WaterManagerTaskName"
+    }
+  ]
+}

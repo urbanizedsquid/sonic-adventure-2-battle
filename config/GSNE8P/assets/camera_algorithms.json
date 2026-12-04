@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "characterFollowInitialEyeOffset!.rodata:0x80175638",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_camera_mode_knuckles_l_z_offset_minus_85"
+    }
+  ]
+}

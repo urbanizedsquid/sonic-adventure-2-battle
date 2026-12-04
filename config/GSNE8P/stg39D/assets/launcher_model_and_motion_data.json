@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_materials_01!.data:0x5b77c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_materials_01"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_materials_04!.data:0x5be44",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_materials_04"
+    },
+    {
+      "symbol": "family_collision_shapes!.data:0x5c928",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x5c8dc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x5c904",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x5c908",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x5c90c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x5c910",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0x5c8e0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x5c8ec",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x5c8f8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_01_opaque_mesh_sets_display_list!.data:0x5b5e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_02_opaque_mesh_sets_display_list!.data:0x5b7e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_04_materials!.data:0x5c12c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_04_materials"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_materials_02!.data:0x5bdec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_materials_02"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_materials_03!.data:0x5be3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_materials_03"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_positions_01!.data:0x5b68c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_positions_01"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_model_02_mesh_sets_polygon_indices!.data:0x5c140",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_uvs_01!.data:0x5b71c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_uvs_01"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vector_keys_06!.data:0x5c860",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vector_keys_06"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vector_keys_07!.data:0x5c880",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vector_keys_07"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vectors_01!.data:0x5b6d4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vectors_01"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_03_opaque_mesh_sets_display_list!.data:0x5be60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_03_opaque_mesh_sets_display_list_01!.data:0x5bf60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_03_opaque_mesh_sets_display_list_02!.data:0x5bfc0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_04_normals!.data:0x5c278",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_04_normals"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_04_positions!.data:0x5c1ac",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_04_positions"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_angle_keys_01!.data:0x5c404",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_angle_keys_01"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_angle_keys_02!.data:0x5c4b4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_angle_keys_02"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_angle_keys_03!.data:0x5c594",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_angle_keys_03"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_angle_keys_04!.data:0x5c674",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_angle_keys_04"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_angle_keys_05!.data:0x5c754",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_angle_keys_05"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_positions_02!.data:0x5b88c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_positions_02"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_uvs_02!.data:0x5bbec",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_uvs_02"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vector_keys_01!.data:0x5c3a4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vector_keys_01"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vector_keys_02!.data:0x5c444",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vector_keys_02"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vector_keys_03!.data:0x5c524",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vector_keys_03"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vector_keys_04!.data:0x5c604",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vector_keys_04"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vector_keys_05!.data:0x5c6e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vector_keys_05"
+    },
+    {
+      "symbol": "mission_2p_launcher_model_and_motion_vectors_02!.data:0x5ba3c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_mission_2p_launcher_model_and_motion_vectors_02"
+    }
+  ]
+}

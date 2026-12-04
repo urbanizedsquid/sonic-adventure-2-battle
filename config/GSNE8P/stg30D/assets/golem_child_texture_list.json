@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_chunk_model_vertices!.data:0x151bac",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_golem_child_mesh_vertex_commands"
+    },
+    {
+      "symbol": "shared_stage_resource_signed_halfwords_bank_24!.data:0x151aac",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_shared_stage_resource_signed_halfwords_bank_24"
+    }
+  ]
+}

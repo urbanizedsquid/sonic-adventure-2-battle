@@ -1,0 +1,129 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0x807a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x8075c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x80784",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x80788",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x8078c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x80790",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0x80760",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x8076c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x80778",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_11!.data:0x806e0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_5_data_806E0"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_12!.data:0x80700",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_5_data_80700"
+    },
+    {
+      "symbol": "pumpkin_hill_model_materials!.data:0x7ffac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lbl_5_data_7FFAC"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_halfwords!.data:0x7ffc0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_lbl_5_data_7FFC0"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_2!.data:0x80284",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_lbl_5_data_80284"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_4!.data:0x80334",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_5_data_80334"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_6!.data:0x80414",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_5_data_80414"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_8!.data:0x804f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_5_data_804F4"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_10!.data:0x805d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_5_data_805D4"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys!.data:0x80224",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_lbl_5_data_80224"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_3!.data:0x802c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_5_data_802C4"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_5!.data:0x803a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_5_data_803A4"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_7!.data:0x80484",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_5_data_80484"
+    },
+    {
+      "symbol": "pumpkin_sikake_01_texture_motion_keys_9!.data:0x80564",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_5_data_80564"
+    },
+    {
+      "symbol": "pumpkin_hill_points!.data:0x8002c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_pumpkin_hill_points"
+    },
+    {
+      "symbol": "pumpkin_hill_vectors!.data:0x800f8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_pumpkin_hill_vectors"
+    }
+  ]
+}

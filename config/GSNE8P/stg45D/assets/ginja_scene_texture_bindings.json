@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "FallingPlacementCollision!.data:0x3b2b4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_FallingPlacementCollision"
+    },
+    {
+      "symbol": "parent_collision_info_1!.data:0x3b080",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_scene_geometry_and_materials_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "parent_collision_info_0!.data:0x3b0b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_scene_geometry_and_materials_collision_shapes_copy_2"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_velocity_jitter!.data:0x3b070",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_velocity_jitter"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_floor_y_offset!.data:0x3b074",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_floor_y_offset"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_base_size!.data:0x3b078",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_base_size"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_size_variation!.data:0x3b07c",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_size_variation"
+    },
+    {
+      "symbol": "switch_movable_vectors!.data:0x3b064",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_switch_movable_vectors"
+    },
+    {
+      "symbol": "sand_ocean_2p_ginja_scene_texture_bindings_model_polygons!.data:0x3b120",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_sand_ocean_2p_ginja_scene_texture_bindings_model_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_ginja_scene_texture_bindings_vertices!.data:0x3b1c8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_sand_ocean_2p_ginja_scene_texture_bindings_vertices"
+    }
+  ]
+}

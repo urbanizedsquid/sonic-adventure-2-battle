@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "AL_MinimalCreateManagerExecutorTaskName!.rodata:0x5e28",
+      "format": "asset:u8:32",
+      "name": "ASSET_AL_MinimalCreateManagerExecutorTaskName"
+    },
+    {
+      "symbol": "chaoSmallAnimalLaunchVerticalVariation!.rodata:0x5e50",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E50"
+    },
+    {
+      "symbol": "chaoSmallAnimalLaunchForwardBaseScale!.rodata:0x5e5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E5C"
+    },
+    {
+      "symbol": "chaoSmallAnimalLaunchVerticalBaseScale!.rodata:0x5e4c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E4C"
+    },
+    {
+      "symbol": "chaoSmallAnimalLaunchYawAngleScale!.rodata:0x5e64",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E64"
+    },
+    {
+      "symbol": "chaoSmallAnimalSpawnOffsetY!.rodata:0x5e48",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E48"
+    },
+    {
+      "symbol": "chaoSmallAnimalLaunchYawVariation!.rodata:0x5e68",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E68"
+    },
+    {
+      "symbol": "al_minimal_launch_tuning_float_half!.rodata:0x5e54",
+      "format": "asset:f32",
+      "name": "ASSET_al_minimal_launch_tuning_float_half"
+    },
+    {
+      "symbol": "chaoSmallAnimalLaunchRandUnitScale!.rodata:0x5e58",
+      "format": "asset:f32",
+      "name": "ASSET_chaoSmallAnimalLaunchRandUnitScale"
+    },
+    {
+      "symbol": "al_minimal_launch_tuning_float_quarter!.rodata:0x5e60",
+      "format": "asset:f32",
+      "name": "ASSET_al_minimal_launch_tuning_float_quarter"
+    },
+    {
+      "symbol": "alm_colli_info!.rodata:0x5d80",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_alm_colli_info"
+    },
+    {
+      "symbol": "alItemManagerLaunchVector!.rodata:0x5e10",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_alItemManagerLaunchVector"
+    },
+    {
+      "symbol": "alMinimalManagerLaunchVector!.rodata:0x5e1c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_alMinimalManagerLaunchVector"
+    }
+  ]
+}

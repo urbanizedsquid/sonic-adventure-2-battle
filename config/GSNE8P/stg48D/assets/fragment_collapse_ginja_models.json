@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_01_vertices!.data:0x133b78",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_01_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_02_vertices!.data:0x133e38",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_02_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_display_list!.data:0x133580",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_display_list"
+    },
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_display_list_01!.data:0x133820",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_display_list_01"
+    },
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_polygons_01!.data:0x133a98",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_polygons_01"
+    },
+    {
+      "symbol": "hidden_base_2p_fragment_collapse_ginja_models_polygons_02!.data:0x133d18",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_hidden_base_2p_fragment_collapse_ginja_models_polygons_02"
+    }
+  ]
+}

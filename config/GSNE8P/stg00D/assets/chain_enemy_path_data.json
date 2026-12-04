@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_chain_enemy_resource_payload!.data:0x8515c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_eternal_engine_chain_enemy_route_paths_route_1_points"
+    }
+  ]
+}

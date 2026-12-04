@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_ripple_and_activation_trail_resources_chunk_model_polygon_list!.data:0x36d1c",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_eggman_tails_ripple_and_activation_trail_resources_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "eggman_tails_ripple_and_activation_trail_resources_vertex_list!.data:0x36ed0",
+      "format": "asset:CnkNormalStream48",
+      "name": "ASSET_eggman_tails_ripple_and_activation_trail_resources_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_SeedExecutorTaskName!.rodata:0x8998",
+      "format": "asset:u8:17",
+      "name": "ASSET_ALO_SeedExecutorTaskName"
+    },
+    {
+      "symbol": "alo_seed_create_collision_shapes!.rodata:0x8908",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_alo_seed_create_collision_shapes"
+    },
+    {
+      "symbol": "chao_seed_held_offset!.rodata:0x89bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89BC"
+    },
+    {
+      "symbol": "chao_seed_held_radius!.rodata:0x89c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89C0"
+    },
+    {
+      "symbol": "chao_seed_move_offset_y!.rodata:0x89b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89B0"
+    },
+    {
+      "symbol": "chaoSeedHeldRotationScale!.rodata:0x89b8",
+      "format": "asset:f32",
+      "name": "ASSET_chaoSeedHeldRotationScale"
+    },
+    {
+      "symbol": "chao_seed_gravity!.rodata:0x89ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89AC"
+    },
+    {
+      "symbol": "chao_seed_shadow_y_offset!.rodata:0x89d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89D8"
+    },
+    {
+      "symbol": "chao_seed_shadow_horizontal_scale!.rodata:0x89d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89D4"
+    },
+    {
+      "symbol": "chao_seed_visibility_radius_and_model_scale!.rodata:0x89c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89C4"
+    },
+    {
+      "symbol": "chao_seed_flagged_draw_y_offset!.rodata:0x89d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89D0"
+    },
+    {
+      "symbol": "alo_seed_executor_display_float_one!.rodata:0x89c8",
+      "format": "asset:f32",
+      "name": "ASSET_alo_seed_executor_display_float_one"
+    },
+    {
+      "symbol": "alo_seed_executor_float_0_08!.rodata:0x89dc",
+      "format": "asset:f32",
+      "name": "ASSET_alo_seed_executor_float_0_08"
+    },
+    {
+      "symbol": "chao_seed_floor_response_and_shadow_y_scale!.rodata:0x89b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_89B4"
+    },
+    {
+      "symbol": "alo_seed_float_zero!.rodata:0x89cc",
+      "format": "asset:f32",
+      "name": "ASSET_alo_seed_float_zero"
+    },
+    {
+      "symbol": "alo_seed_move_on_ground_float_0_01!.rodata:0x89e0",
+      "format": "asset:f32",
+      "name": "ASSET_alo_seed_move_on_ground_float_0_01"
+    }
+  ]
+}

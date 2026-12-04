@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "BulletGCCollision!.data:0x9603c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_BulletGCCollision"
+    },
+    {
+      "symbol": "BulletGCTextureName!.data:0x9606c",
+      "format": "asset:u8:9",
+      "name": "ASSET_BulletGCTextureName"
+    },
+    {
+      "symbol": "prison_lane_bullet_texture_names_signed_halfwords_2!.data:0x95f18",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_prison_lane_bullet_texture_names_signed_halfwords_2"
+    },
+    {
+      "symbol": "prison_lane_bullet_texture_names_vertex_list_2!.data:0x95f68",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_prison_lane_bullet_texture_names_vertex_list_2"
+    },
+    {
+      "symbol": "prison_lane_bullet_texture_names_signed_halfwords_1!.data:0x95d44",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_prison_lane_bullet_texture_names_signed_halfwords_1"
+    },
+    {
+      "symbol": "prison_lane_bullet_texture_names_vertex_list_1!.data:0x95dec",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_prison_lane_bullet_texture_names_vertex_list_1"
+    }
+  ]
+}

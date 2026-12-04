@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "movableObjectGroundHorizontalDamping!.sdata2:0x803b068c",
+      "format": "asset:f32",
+      "name": "ASSET_movableObjectGroundHorizontalDamping"
+    },
+    {
+      "symbol": "movableObjectAirHorizontalDamping!.sdata2:0x803b0688",
+      "format": "asset:f32",
+      "name": "ASSET_movableObjectAirHorizontalDamping"
+    },
+    {
+      "symbol": "movableLargeMediumCollisionRadius!.sdata2:0x803b06a0",
+      "format": "asset:f32",
+      "name": "ASSET_movableLargeMediumCollisionRadius"
+    },
+    {
+      "symbol": "movableObjectMaxVerticalSpeed!.sdata2:0x803b0694",
+      "format": "asset:f32",
+      "name": "ASSET_movableObjectMaxVerticalSpeed"
+    },
+    {
+      "symbol": "movableObjectDefaultGravity!.sdata2:0x803b0684",
+      "format": "asset:f32",
+      "name": "ASSET_movableObjectDefaultGravity"
+    },
+    {
+      "symbol": "movableObjectMinVerticalSpeed!.sdata2:0x803b0698",
+      "format": "asset:f32",
+      "name": "ASSET_movableObjectMinVerticalSpeed"
+    },
+    {
+      "symbol": "object_movable_float_one!.sdata2:0x803b0690",
+      "format": "asset:f32",
+      "name": "ASSET_object_movable_float_one"
+    },
+    {
+      "symbol": "object_movable_float_zero!.sdata2:0x803b0680",
+      "format": "asset:f32",
+      "name": "ASSET_object_movable_float_zero"
+    },
+    {
+      "symbol": "movableLargeInitialCollisionOffsetY!.sdata2:0x803b069c",
+      "format": "asset:f32",
+      "name": "ASSET_movableLargeInitialCollisionOffsetY"
+    },
+    {
+      "symbol": "movableLargeSecondaryCollisionOffsetY!.sdata2:0x803b06a4",
+      "format": "asset:f32",
+      "name": "ASSET_movableLargeSecondaryCollisionOffsetY"
+    },
+    {
+      "symbol": "movableMediumInitialCollisionOffsetY!.sdata2:0x803b06a8",
+      "format": "asset:f32",
+      "name": "ASSET_movableMediumInitialCollisionOffsetY"
+    },
+    {
+      "symbol": "movableSmallHorizontalDamping!.sdata2:0x803b06b0",
+      "format": "asset:f32",
+      "name": "ASSET_movableSmallHorizontalDamping"
+    },
+    {
+      "symbol": "movableSmallInitialCollisionOffsetY!.sdata2:0x803b06b4",
+      "format": "asset:f32",
+      "name": "ASSET_movableSmallInitialCollisionOffsetY"
+    },
+    {
+      "symbol": "movableSmallCollisionRadius!.sdata2:0x803b06b8",
+      "format": "asset:f32",
+      "name": "ASSET_movableSmallCollisionRadius"
+    },
+    {
+      "symbol": "movableSmallDefaultVerticalAcceleration!.sdata2:0x803b06ac",
+      "format": "asset:f32",
+      "name": "ASSET_movableSmallDefaultVerticalAcceleration"
+    }
+  ]
+}

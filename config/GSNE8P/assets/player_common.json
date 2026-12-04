@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "commonPlayerMotionFilename!.rodata:0x80174414",
+      "format": "asset:u8:13",
+      "name": "ASSET_commonPlayerMotionFilename"
+    },
+    {
+      "symbol": "playerBgmPauseTaskName!.rodata:0x801743b4",
+      "format": "asset:u8:19",
+      "name": "ASSET_playerBgmPauseTaskName"
+    },
+    {
+      "symbol": "playerBreathCounterTaskName!.rodata:0x80174404",
+      "format": "asset:u8:15",
+      "name": "ASSET_playerBreathCounterTaskName"
+    },
+    {
+      "symbol": "playerCountdownMusicFile!.rodata:0x801743c8",
+      "format": "asset:u8:10",
+      "name": "ASSET_playerCountdownMusicFile"
+    },
+    {
+      "symbol": "playerFallDeathTaskName!.rodata:0x801743e8",
+      "format": "asset:u8:28",
+      "name": "ASSET_playerFallDeathTaskName"
+    },
+    {
+      "symbol": "playerInvincibleMusicFile!.rodata:0x80174388",
+      "format": "asset:u8:13",
+      "name": "ASSET_playerInvincibleMusicFile"
+    },
+    {
+      "symbol": "playerMissedTaskName!.rodata:0x801743d4",
+      "format": "asset:u8:17",
+      "name": "ASSET_playerMissedTaskName"
+    },
+    {
+      "symbol": "playerSpeedUpMusicFile!.rodata:0x801743a8",
+      "format": "asset:u8:12",
+      "name": "ASSET_playerSpeedUpMusicFile"
+    },
+    {
+      "symbol": "playerSpeedUpTaskName!.rodata:0x80174398",
+      "format": "asset:u8:14",
+      "name": "ASSET_playerSpeedUpTaskName"
+    },
+    {
+      "symbol": "playerPathAirResistanceSpeedThreshold!.sdata:0x803ad410",
+      "format": "asset:f32",
+      "name": "ASSET_playerPathAirResistanceSpeedThreshold"
+    },
+    {
+      "symbol": "playerLandAttr100PlayerEightProbeHeight!.sdata:0x803ad418",
+      "format": "asset:f32",
+      "name": "ASSET_playerLandAttr100PlayerEightProbeHeight"
+    },
+    {
+      "symbol": "playerLandAttr100PlayerEightAdhesionOffsetY!.sdata:0x803ad414",
+      "format": "asset:f32",
+      "name": "ASSET_playerLandAttr100PlayerEightAdhesionOffsetY"
+    },
+    {
+      "symbol": "player_sink_after_miss_exec_positive_z_axis!.rodata:0x80174370",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_player_sink_after_miss_exec_positive_z_axis"
+    },
+    {
+      "symbol": "player_sink_before_miss_exec_positive_z_axis!.rodata:0x8017437c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_player_sink_before_miss_exec_positive_z_axis"
+    }
+  ]
+}

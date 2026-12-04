@@ -1,0 +1,3210 @@
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_41 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_41.inc"
+    prison_lane_sdk_scene_assets_geometry_model_41_fields_0(prison_lane_sdk_scene_assets_geometry_model_41_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_41, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_41 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_41.inc"
+    prison_lane_sdk_scene_assets_geometry_object_41_fields_0(&prison_lane_sdk_scene_assets_geometry_model_41, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_1_components[193] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_2_components[193] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_3_components[356] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_42_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_42_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_42_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_42_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_42_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_42_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_42_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_42_6_materials[2] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_6_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_42_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_42_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_42_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_42_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_42_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_42_6_display_list[1568] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_42_6_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_42[6] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_42.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_42_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_42_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_42_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_42_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_42_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_42_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_42_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_42_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_42_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_42_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_42_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_42_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_42_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_42_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_42_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_42_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_42_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_42_6_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_42 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_42.inc"
+    prison_lane_sdk_scene_assets_geometry_model_42_fields_0(prison_lane_sdk_scene_assets_geometry_model_42_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_42, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_42 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_42.inc"
+    prison_lane_sdk_scene_assets_geometry_object_42_fields_0(&prison_lane_sdk_scene_assets_geometry_model_42, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_1_components[141] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_2_components[141] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_3_components[220] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_43_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_43_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_8_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_9_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_9_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_10_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_10_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_11_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_11_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_12_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_12_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_43_13_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_13_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_8_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_9_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_9_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_10_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_11_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_11_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_12_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_12_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_43_13_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_43_13_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_43[13] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_43.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_43_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_43_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_43_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_43_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_43_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_43_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_43_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_43_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_8_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_8(prison_lane_sdk_scene_assets_geometry_meshes_43_9_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_9_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_9(prison_lane_sdk_scene_assets_geometry_meshes_43_10_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_10_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_10(prison_lane_sdk_scene_assets_geometry_meshes_43_11_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_11_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_11(prison_lane_sdk_scene_assets_geometry_meshes_43_12_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_12_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_43_fields_12(prison_lane_sdk_scene_assets_geometry_meshes_43_13_materials, prison_lane_sdk_scene_assets_geometry_meshes_43_13_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_43 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_43.inc"
+    prison_lane_sdk_scene_assets_geometry_model_43_fields_0(prison_lane_sdk_scene_assets_geometry_model_43_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_43, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_43 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_43.inc"
+    prison_lane_sdk_scene_assets_geometry_object_43_fields_0(&prison_lane_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_1_components[9] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_2_components[9] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_3_components[12] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_44_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_44_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_44_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_44_1_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_44_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_44_1_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_44[1] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_44.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_44_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_44_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_44_1_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_44_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_44_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_44_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_44_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_44, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_44 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_44.inc"
+    prison_lane_sdk_scene_assets_geometry_object_44_fields_0(&prison_lane_sdk_scene_assets_geometry_object_44_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_1_components[85] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_2_components[85] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_3_components[185] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_45_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_45_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_45_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_8_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_7_display_list[192] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_45_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_45_8_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_45[8] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_45.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_45_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_45_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_45_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_45_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_45_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_45_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_45_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_45_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_45_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_45_8_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_45_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_45_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_45_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_45_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_45, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_45 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_45.inc"
+    prison_lane_sdk_scene_assets_geometry_object_45_fields_0(&prison_lane_sdk_scene_assets_geometry_object_45_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_1_components[12] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_2_components[12] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_3_components[18] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_46_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_46_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_46_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_46_1_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_46_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_46_1_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_46[1] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_46.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_46_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_46_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_46_1_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_46_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_46_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_46_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_46_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_46, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_46 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_46.inc"
+    prison_lane_sdk_scene_assets_geometry_object_46_fields_0(&prison_lane_sdk_scene_assets_geometry_object_46_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_1_components[23] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_2_components[23] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_3_components[31] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_47_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_47_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_47_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_47_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_47_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_47_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_47_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_47_4_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_47_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_47_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_47_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_47_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_47_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_47_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_47_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_47_4_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_47[4] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_47.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_47_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_47_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_47_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_47_fields_1(NULL, prison_lane_sdk_scene_assets_geometry_meshes_47_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_47_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_47_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_47_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_47_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_47_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_47_4_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_47_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_47_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_47_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_47_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_47, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_47 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_47.inc"
+    prison_lane_sdk_scene_assets_geometry_object_47_fields_0(&prison_lane_sdk_scene_assets_geometry_object_47_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_1_components[139] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_2_components[139] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_3_components[176] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_48_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_48_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_48_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_48_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_48_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_48_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_48_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_48_3_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_48_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_48_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_48_2_display_list[416] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_48_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_48_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_48_3_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_48[3] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_48.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_48_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_48_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_48_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_48_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_48_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_48_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_48_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_48_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_48_3_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_48_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_48_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_48_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_48_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_48, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_48 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_48.inc"
+    prison_lane_sdk_scene_assets_geometry_object_48_fields_0(&prison_lane_sdk_scene_assets_geometry_object_48_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_1_components[22] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_2_components[22] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_3_components[52] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_49_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_49_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_49_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_49_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_49_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_49_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_49_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_49_3_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_49_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_49_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_49_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_49_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_49_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_49_3_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_49[3] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_49.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_49_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_49_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_49_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_49_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_49_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_49_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_49_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_49_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_49_3_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_49 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_49.inc"
+    prison_lane_sdk_scene_assets_geometry_model_49_fields_0(prison_lane_sdk_scene_assets_geometry_model_49_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_49, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_49 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_49.inc"
+    prison_lane_sdk_scene_assets_geometry_object_49_fields_0(&prison_lane_sdk_scene_assets_geometry_model_49, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_1_components[67] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_2_components[67] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_3_components[134] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_50_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_50_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_50_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_8_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_50_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_50_8_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_50[8] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_50.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_50_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_50_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_50_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_50_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_50_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_50_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_50_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_50_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_50_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_50_8_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_50_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_50_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_50_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_50_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_50, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_50 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_50.inc"
+    prison_lane_sdk_scene_assets_geometry_object_50_fields_0(&prison_lane_sdk_scene_assets_geometry_object_50_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_1_components[49] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_2_components[49] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_3_components[88] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_51_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_51_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_51_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_51_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_51_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_5_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_51_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_51_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_51_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_51_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_51_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_51_5_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_51[5] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_51.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_51_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_51_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_51_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_51_fields_1(NULL, prison_lane_sdk_scene_assets_geometry_meshes_51_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_51_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_51_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_51_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_51_fields_3(NULL, prison_lane_sdk_scene_assets_geometry_meshes_51_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_51_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_51_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_51_5_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_51_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_51_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_51_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_51_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_51, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_51 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_51.inc"
+    prison_lane_sdk_scene_assets_geometry_object_51_fields_0(&prison_lane_sdk_scene_assets_geometry_object_51_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_1_components[30] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_2_components[30] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_3_components[58] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_52_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_52_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_52_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_52_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_52_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_52_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_52_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_5_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_52_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_52_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_52_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_52_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_52_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_52_5_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_52[5] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_52.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_52_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_52_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_52_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_52_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_52_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_52_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_52_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_52_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_52_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_52_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_52_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_52_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_52_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_52_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_52_5_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_52_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_52_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_52_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_52_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_52, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_52 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_52.inc"
+    prison_lane_sdk_scene_assets_geometry_object_52_fields_0(&prison_lane_sdk_scene_assets_geometry_object_52_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_1_components[38] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_2_components[38] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_3_components[104] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_53_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_53_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_8_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_10_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_10_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_53_12_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_12_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_8_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_9_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_10_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_11_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_11_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_53_12_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_53_12_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_53[12] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_53.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_53_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_53_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_53_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_53_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_53_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_53_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_53_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_53_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_8_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_8(NULL, prison_lane_sdk_scene_assets_geometry_meshes_53_9_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_9(prison_lane_sdk_scene_assets_geometry_meshes_53_10_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_10_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_10(NULL, prison_lane_sdk_scene_assets_geometry_meshes_53_11_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_53_fields_11(prison_lane_sdk_scene_assets_geometry_meshes_53_12_materials, prison_lane_sdk_scene_assets_geometry_meshes_53_12_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_53_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_53_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_53_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_53_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_53, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_53 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_53.inc"
+    prison_lane_sdk_scene_assets_geometry_object_53_fields_0(&prison_lane_sdk_scene_assets_geometry_object_53_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_1_components[8] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_2_components[8] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_3_components[16] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_54_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_54_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_54_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_54_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_54_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_54_2_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_54_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_54_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_54_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_54_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_54_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_54_3_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_54[3] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_54.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_54_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_54_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_54_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_54_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_54_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_54_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_54_fields_2(NULL, prison_lane_sdk_scene_assets_geometry_meshes_54_3_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_54 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_54.inc"
+    prison_lane_sdk_scene_assets_geometry_model_54_fields_0(prison_lane_sdk_scene_assets_geometry_model_54_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_54, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_54 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_54.inc"
+    prison_lane_sdk_scene_assets_geometry_object_54_fields_0(&prison_lane_sdk_scene_assets_geometry_model_54, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_1_components[85] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_2_components[85] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_3_components[126] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_55_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_55_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_8_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_55_9_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_9_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_7_display_list[192] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_8_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_55_9_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_55_9_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_55[9] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_55.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_55_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_55_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_55_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_55_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_55_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_55_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_55_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_55_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_8_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_55_fields_8(prison_lane_sdk_scene_assets_geometry_meshes_55_9_materials, prison_lane_sdk_scene_assets_geometry_meshes_55_9_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_55 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_55.inc"
+    prison_lane_sdk_scene_assets_geometry_model_55_fields_0(prison_lane_sdk_scene_assets_geometry_model_55_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_55, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_55 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_55.inc"
+    prison_lane_sdk_scene_assets_geometry_object_55_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_1_components[80] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_2_components[80] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_3_components[110] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_56_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_56_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_8_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_56_9_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_9_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_3_display_list[256] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_8_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_56_9_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_56_9_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_56[9] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_56.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_56_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_56_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_56_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_56_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_56_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_5(NULL, prison_lane_sdk_scene_assets_geometry_meshes_56_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_56_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_56_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_8_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_56_fields_8(prison_lane_sdk_scene_assets_geometry_meshes_56_9_materials, prison_lane_sdk_scene_assets_geometry_meshes_56_9_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_56 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_56.inc"
+    prison_lane_sdk_scene_assets_geometry_model_56_fields_0(prison_lane_sdk_scene_assets_geometry_model_56_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_56, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_56 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_56.inc"
+    prison_lane_sdk_scene_assets_geometry_object_56_fields_0(&prison_lane_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_1_components[103] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_2_components[103] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_3_components[104] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_57_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_57_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_8_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_57_9_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_9_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_8_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_57_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_57_9_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_57[9] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_57.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_57_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_57_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_57_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_57_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_57_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_57_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_57_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_57_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_8_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_57_fields_8(prison_lane_sdk_scene_assets_geometry_meshes_57_9_materials, prison_lane_sdk_scene_assets_geometry_meshes_57_9_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_57 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_57.inc"
+    prison_lane_sdk_scene_assets_geometry_model_57_fields_0(prison_lane_sdk_scene_assets_geometry_model_57_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_57, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_57 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_57.inc"
+    prison_lane_sdk_scene_assets_geometry_object_57_fields_0(&prison_lane_sdk_scene_assets_geometry_model_57, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_1_components[156] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_2_components[156] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_3_components[182] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_58_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_58_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_58_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_8_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_7_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_8_display_list[160] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_8_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_58_9_display_list[160] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_58_9_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_58[9] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_58.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_58_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_58_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_58_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_58_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_58_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_58_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_58_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_58_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_58_8_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_58_fields_8(NULL, prison_lane_sdk_scene_assets_geometry_meshes_58_9_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_58 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_58.inc"
+    prison_lane_sdk_scene_assets_geometry_model_58_fields_0(prison_lane_sdk_scene_assets_geometry_model_58_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_58, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_58 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_58.inc"
+    prison_lane_sdk_scene_assets_geometry_object_58_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_1_components[98] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_2_components[98] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_3_components[102] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_59_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_59_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_59_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_8_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_59_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_59_8_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_59[8] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_59.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_59_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_59_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_59_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_59_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_59_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_59_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_59_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_59_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_59_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_59_8_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_59 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_59.inc"
+    prison_lane_sdk_scene_assets_geometry_model_59_fields_0(prison_lane_sdk_scene_assets_geometry_model_59_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_59, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_59 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_59.inc"
+    prison_lane_sdk_scene_assets_geometry_object_59_fields_0(&prison_lane_sdk_scene_assets_geometry_model_59, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_1_components[130] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_2_components[130] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_3_components[204] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays[4] = {
+#include "assets/stg09D/prison/lane_sdk_scene_assets_geometry_model_60_vertex_arrays.inc"
+    lane_sdk_scene_assets_geometry_model_60_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_6_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_7_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_7_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_8_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_8_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_9_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_9_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_10_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_10_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_60_11_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_11_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_6_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_7_display_list[224] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_7_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_8_display_list[192] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_8_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_9_display_list[192] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_9_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_10_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_60_11_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_60_11_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_60[11] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_60.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_60_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_60_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_60_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_60_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_60_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_60_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_6_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_6(prison_lane_sdk_scene_assets_geometry_meshes_60_7_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_7_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_7(prison_lane_sdk_scene_assets_geometry_meshes_60_8_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_8_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_8(prison_lane_sdk_scene_assets_geometry_meshes_60_9_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_9_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_9(prison_lane_sdk_scene_assets_geometry_meshes_60_10_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_10_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_60_fields_10(prison_lane_sdk_scene_assets_geometry_meshes_60_11_materials, prison_lane_sdk_scene_assets_geometry_meshes_60_11_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_model_60 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_model_60.inc"
+    prison_lane_sdk_scene_assets_geometry_model_60_fields_0(prison_lane_sdk_scene_assets_geometry_model_60_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_60, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_60 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_60.inc"
+    prison_lane_sdk_scene_assets_geometry_object_60_fields_0(&prison_lane_sdk_scene_assets_geometry_model_60, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_1_components[61] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_2_components[61] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_3_components[98] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_61_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_61_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_61_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_61_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_61_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_61_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_61_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_5_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_61_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_61_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_61_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_61_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_61_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_61_5_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_61[5] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_61.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_61_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_61_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_61_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_61_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_61_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_61_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_61_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_61_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_61_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_61_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_61_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_61_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_61_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_61_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_61_5_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_61_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_61_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_61_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_61_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_61, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_61 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_61.inc"
+    prison_lane_sdk_scene_assets_geometry_object_61_fields_0(&prison_lane_sdk_scene_assets_geometry_object_61_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_1_components[55] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_2_components[55] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_3_components[98] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_62_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_62_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_62_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_62_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_62_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_62_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_62_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_62_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_6_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_62_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_62_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_62_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_62_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_62_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_62_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_62_6_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_62[6] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_62.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_62_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_62_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_62_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_62_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_62_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_62_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_62_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_62_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_62_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_62_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_62_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_62_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_62_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_62_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_62_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_62_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_62_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_62_6_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_62_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_62_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_62_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_62_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_62, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_62 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_62.inc"
+    prison_lane_sdk_scene_assets_geometry_object_62_fields_0(&prison_lane_sdk_scene_assets_geometry_object_62_model, NULL, NULL)
+};
+
+NJS_POINT3 prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_1_components[48] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_1_components
+};
+
+Uint32 prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_2_components[48] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_3_components[66] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/sdk_scene_assets_geometry_object_63_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_63_model_vertex_arrays_fields_0(prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_1_components, prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_2_components, prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_63_1_materials[10] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_1_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_63_2_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_2_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_63_3_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_3_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_63_4_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_4_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_63_5_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_5_materials
+};
+
+GJS_MATERIAL prison_lane_sdk_scene_assets_geometry_meshes_63_6_materials[1] = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_6_materials
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_63_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_1_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_63_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_2_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_63_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_3_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_63_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_4_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_63_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_5_display_list
+};
+
+Uint8 prison_lane_sdk_scene_assets_geometry_meshes_63_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_sdk_scene_assets_geometry_meshes_63_6_display_list
+};
+
+GJS_MESHSET prison_lane_sdk_scene_assets_geometry_meshes_63[6] = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_meshes_63.inc"
+    { prison_lane_sdk_scene_assets_geometry_meshes_63_fields_0(prison_lane_sdk_scene_assets_geometry_meshes_63_1_materials, prison_lane_sdk_scene_assets_geometry_meshes_63_1_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_63_fields_1(prison_lane_sdk_scene_assets_geometry_meshes_63_2_materials, prison_lane_sdk_scene_assets_geometry_meshes_63_2_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_63_fields_2(prison_lane_sdk_scene_assets_geometry_meshes_63_3_materials, prison_lane_sdk_scene_assets_geometry_meshes_63_3_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_63_fields_3(prison_lane_sdk_scene_assets_geometry_meshes_63_4_materials, prison_lane_sdk_scene_assets_geometry_meshes_63_4_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_63_fields_4(prison_lane_sdk_scene_assets_geometry_meshes_63_5_materials, prison_lane_sdk_scene_assets_geometry_meshes_63_5_display_list) },
+    { prison_lane_sdk_scene_assets_geometry_meshes_63_fields_5(prison_lane_sdk_scene_assets_geometry_meshes_63_6_materials, prison_lane_sdk_scene_assets_geometry_meshes_63_6_display_list) },
+};
+
+GJS_MODEL prison_lane_sdk_scene_assets_geometry_object_63_model = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_63_model.inc"
+    prison_lane_sdk_scene_assets_geometry_object_63_model_fields_0(prison_lane_sdk_scene_assets_geometry_object_63_model_vertex_arrays, NULL, prison_lane_sdk_scene_assets_geometry_meshes_63, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_63 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_63.inc"
+    prison_lane_sdk_scene_assets_geometry_object_63_fields_0(&prison_lane_sdk_scene_assets_geometry_object_63_model, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_96 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_96.inc"
+    prison_lane_sdk_scene_assets_object_96_fields_0(&prison_lane_sdk_scene_assets_model_15, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_97 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_97.inc"
+    prison_lane_sdk_scene_assets_object_97_fields_0(&prison_lane_sdk_scene_assets_model_17, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_98 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_98.inc"
+    prison_lane_sdk_scene_assets_object_98_fields_0(&prison_lane_sdk_scene_assets_model_18, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_99 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_99.inc"
+    prison_lane_sdk_scene_assets_object_99_fields_0(&prison_lane_sdk_scene_assets_model_28, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_100 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_100.inc"
+    prison_lane_sdk_scene_assets_object_100_fields_0(&prison_lane_sdk_scene_assets_model_28, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_101 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_101.inc"
+    prison_lane_sdk_scene_assets_object_101_fields_0(&prison_lane_sdk_scene_assets_model_30, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_102 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_102.inc"
+    prison_lane_sdk_scene_assets_object_102_fields_0(&prison_lane_sdk_scene_assets_model_30, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_103 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_103.inc"
+    prison_lane_sdk_scene_assets_object_103_fields_0(&prison_lane_sdk_scene_assets_model_36, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_104 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_104.inc"
+    prison_lane_sdk_scene_assets_object_104_fields_0(&prison_lane_sdk_scene_assets_model_36, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_105 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_105.inc"
+    prison_lane_sdk_scene_assets_object_105_fields_0(&prison_lane_sdk_scene_assets_model_36, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_106 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_106.inc"
+    prison_lane_sdk_scene_assets_object_106_fields_0(&prison_lane_sdk_scene_assets_model_39, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_107 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_107.inc"
+    prison_lane_sdk_scene_assets_object_107_fields_0(&prison_lane_sdk_scene_assets_model_39, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_108 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_108.inc"
+    prison_lane_sdk_scene_assets_object_108_fields_0(&prison_lane_sdk_scene_assets_model_39, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_109 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_109.inc"
+    prison_lane_sdk_scene_assets_object_109_fields_0(&prison_lane_sdk_scene_assets_model_44, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_110 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_110.inc"
+    prison_lane_sdk_scene_assets_object_110_fields_0(&prison_lane_sdk_scene_assets_model_46, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_111 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_111.inc"
+    prison_lane_sdk_scene_assets_object_111_fields_0(&prison_lane_sdk_scene_assets_model_46, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_112 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_112.inc"
+    prison_lane_sdk_scene_assets_object_112_fields_0(&prison_lane_sdk_scene_assets_model_46, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_113 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_113.inc"
+    prison_lane_sdk_scene_assets_object_113_fields_0(&prison_lane_sdk_scene_assets_model_46, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_114 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_114.inc"
+    prison_lane_sdk_scene_assets_object_114_fields_0(&prison_lane_sdk_scene_assets_model_69, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_115 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_115.inc"
+    prison_lane_sdk_scene_assets_object_115_fields_0(&prison_lane_sdk_scene_assets_model_88, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_116 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_116.inc"
+    prison_lane_sdk_scene_assets_object_116_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_117 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_117.inc"
+    prison_lane_sdk_scene_assets_object_117_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_118 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_118.inc"
+    prison_lane_sdk_scene_assets_object_118_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_119 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_119.inc"
+    prison_lane_sdk_scene_assets_object_119_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_120 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_120.inc"
+    prison_lane_sdk_scene_assets_object_120_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_121 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_121.inc"
+    prison_lane_sdk_scene_assets_object_121_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_122 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_122.inc"
+    prison_lane_sdk_scene_assets_object_122_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_123 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_123.inc"
+    prison_lane_sdk_scene_assets_object_123_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_124 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_124.inc"
+    prison_lane_sdk_scene_assets_object_124_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_125 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_125.inc"
+    prison_lane_sdk_scene_assets_object_125_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_126 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_126.inc"
+    prison_lane_sdk_scene_assets_object_126_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_127 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_127.inc"
+    prison_lane_sdk_scene_assets_object_127_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_128 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_128.inc"
+    prison_lane_sdk_scene_assets_object_128_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_129 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_129.inc"
+    prison_lane_sdk_scene_assets_object_129_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_130 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_130.inc"
+    prison_lane_sdk_scene_assets_object_130_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_131 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_131.inc"
+    prison_lane_sdk_scene_assets_object_131_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_132 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_132.inc"
+    prison_lane_sdk_scene_assets_object_132_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_133 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_133.inc"
+    prison_lane_sdk_scene_assets_object_133_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_134 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_134.inc"
+    prison_lane_sdk_scene_assets_object_134_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_135 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_135.inc"
+    prison_lane_sdk_scene_assets_object_135_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_136 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_136.inc"
+    prison_lane_sdk_scene_assets_object_136_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_137 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_137.inc"
+    prison_lane_sdk_scene_assets_object_137_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_138 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_138.inc"
+    prison_lane_sdk_scene_assets_object_138_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+NJS_OBJECT prison_lane_sdk_scene_assets_object_139 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_object_139.inc"
+    prison_lane_sdk_scene_assets_object_139_fields_0(&prison_lane_sdk_scene_assets_model_93, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_64 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_64.inc"
+    prison_lane_sdk_scene_assets_geometry_object_64_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_65 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_65.inc"
+    prison_lane_sdk_scene_assets_geometry_object_65_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_66 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_66.inc"
+    prison_lane_sdk_scene_assets_geometry_object_66_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_67 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_67.inc"
+    prison_lane_sdk_scene_assets_geometry_object_67_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_68 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_68.inc"
+    prison_lane_sdk_scene_assets_geometry_object_68_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_69 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_69.inc"
+    prison_lane_sdk_scene_assets_geometry_object_69_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_70 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_70.inc"
+    prison_lane_sdk_scene_assets_geometry_object_70_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_71 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_71.inc"
+    prison_lane_sdk_scene_assets_geometry_object_71_fields_0(&prison_lane_sdk_scene_assets_geometry_model_5, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_72 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_72.inc"
+    prison_lane_sdk_scene_assets_geometry_object_72_fields_0(&prison_lane_sdk_scene_assets_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_73 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_73.inc"
+    prison_lane_sdk_scene_assets_geometry_object_73_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_74 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_74.inc"
+    prison_lane_sdk_scene_assets_geometry_object_74_fields_0(&prison_lane_sdk_scene_assets_geometry_model_37, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_75 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_75.inc"
+    prison_lane_sdk_scene_assets_geometry_object_75_fields_0(&prison_lane_sdk_scene_assets_geometry_model_38, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_76 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_76.inc"
+    prison_lane_sdk_scene_assets_geometry_object_76_fields_0(&prison_lane_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_77 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_77.inc"
+    prison_lane_sdk_scene_assets_geometry_object_77_fields_0(&prison_lane_sdk_scene_assets_geometry_model_40, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_78 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_78.inc"
+    prison_lane_sdk_scene_assets_geometry_object_78_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_79 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_79.inc"
+    prison_lane_sdk_scene_assets_geometry_object_79_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_80 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_80.inc"
+    prison_lane_sdk_scene_assets_geometry_object_80_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_81 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_81.inc"
+    prison_lane_sdk_scene_assets_geometry_object_81_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_82 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_82.inc"
+    prison_lane_sdk_scene_assets_geometry_object_82_fields_0(&prison_lane_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_83 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_83.inc"
+    prison_lane_sdk_scene_assets_geometry_object_83_fields_0(&prison_lane_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_84 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_84.inc"
+    prison_lane_sdk_scene_assets_geometry_object_84_fields_0(&prison_lane_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_85 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_85.inc"
+    prison_lane_sdk_scene_assets_geometry_object_85_fields_0(&prison_lane_sdk_scene_assets_geometry_model_42, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_86 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_86.inc"
+    prison_lane_sdk_scene_assets_geometry_object_86_fields_0(&prison_lane_sdk_scene_assets_geometry_model_42, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_87 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_87.inc"
+    prison_lane_sdk_scene_assets_geometry_object_87_fields_0(&prison_lane_sdk_scene_assets_geometry_model_42, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_88 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_88.inc"
+    prison_lane_sdk_scene_assets_geometry_object_88_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_89 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_89.inc"
+    prison_lane_sdk_scene_assets_geometry_object_89_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_90 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_90.inc"
+    prison_lane_sdk_scene_assets_geometry_object_90_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_91 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_91.inc"
+    prison_lane_sdk_scene_assets_geometry_object_91_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_92 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_92.inc"
+    prison_lane_sdk_scene_assets_geometry_object_92_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_93 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_93.inc"
+    prison_lane_sdk_scene_assets_geometry_object_93_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_94 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_94.inc"
+    prison_lane_sdk_scene_assets_geometry_object_94_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_95 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_95.inc"
+    prison_lane_sdk_scene_assets_geometry_object_95_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_96 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_96.inc"
+    prison_lane_sdk_scene_assets_geometry_object_96_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_97 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_97.inc"
+    prison_lane_sdk_scene_assets_geometry_object_97_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_98 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_98.inc"
+    prison_lane_sdk_scene_assets_geometry_object_98_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_99 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_99.inc"
+    prison_lane_sdk_scene_assets_geometry_object_99_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_100 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_100.inc"
+    prison_lane_sdk_scene_assets_geometry_object_100_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_101 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_101.inc"
+    prison_lane_sdk_scene_assets_geometry_object_101_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_102 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_102.inc"
+    prison_lane_sdk_scene_assets_geometry_object_102_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_103 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_103.inc"
+    prison_lane_sdk_scene_assets_geometry_object_103_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_104 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_104.inc"
+    prison_lane_sdk_scene_assets_geometry_object_104_fields_0(&prison_lane_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_105 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_105.inc"
+    prison_lane_sdk_scene_assets_geometry_object_105_fields_0(&prison_lane_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_106 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_106.inc"
+    prison_lane_sdk_scene_assets_geometry_object_106_fields_0(&prison_lane_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_107 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_107.inc"
+    prison_lane_sdk_scene_assets_geometry_object_107_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_108 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_108.inc"
+    prison_lane_sdk_scene_assets_geometry_object_108_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_109 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_109.inc"
+    prison_lane_sdk_scene_assets_geometry_object_109_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_110 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_110.inc"
+    prison_lane_sdk_scene_assets_geometry_object_110_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_111 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_111.inc"
+    prison_lane_sdk_scene_assets_geometry_object_111_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_112 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_112.inc"
+    prison_lane_sdk_scene_assets_geometry_object_112_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_113 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_113.inc"
+    prison_lane_sdk_scene_assets_geometry_object_113_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_114 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_114.inc"
+    prison_lane_sdk_scene_assets_geometry_object_114_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_115 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_115.inc"
+    prison_lane_sdk_scene_assets_geometry_object_115_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_116 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_116.inc"
+    prison_lane_sdk_scene_assets_geometry_object_116_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_117 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_117.inc"
+    prison_lane_sdk_scene_assets_geometry_object_117_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_118 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_118.inc"
+    prison_lane_sdk_scene_assets_geometry_object_118_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_119 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_119.inc"
+    prison_lane_sdk_scene_assets_geometry_object_119_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_120 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_120.inc"
+    prison_lane_sdk_scene_assets_geometry_object_120_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_121 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_121.inc"
+    prison_lane_sdk_scene_assets_geometry_object_121_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_122 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_122.inc"
+    prison_lane_sdk_scene_assets_geometry_object_122_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_123 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_123.inc"
+    prison_lane_sdk_scene_assets_geometry_object_123_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_124 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_124.inc"
+    prison_lane_sdk_scene_assets_geometry_object_124_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_125 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_125.inc"
+    prison_lane_sdk_scene_assets_geometry_object_125_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_126 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_126.inc"
+    prison_lane_sdk_scene_assets_geometry_object_126_fields_0(&prison_lane_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_127 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_127.inc"
+    prison_lane_sdk_scene_assets_geometry_object_127_fields_0(&prison_lane_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_128 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_128.inc"
+    prison_lane_sdk_scene_assets_geometry_object_128_fields_0(&prison_lane_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_129 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_129.inc"
+    prison_lane_sdk_scene_assets_geometry_object_129_fields_0(&prison_lane_sdk_scene_assets_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_130 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_130.inc"
+    prison_lane_sdk_scene_assets_geometry_object_130_fields_0(&prison_lane_sdk_scene_assets_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_131 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_131.inc"
+    prison_lane_sdk_scene_assets_geometry_object_131_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_132 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_132.inc"
+    prison_lane_sdk_scene_assets_geometry_object_132_fields_0(&prison_lane_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_133 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_133.inc"
+    prison_lane_sdk_scene_assets_geometry_object_133_fields_0(&prison_lane_sdk_scene_assets_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_134 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_134.inc"
+    prison_lane_sdk_scene_assets_geometry_object_134_fields_0(&prison_lane_sdk_scene_assets_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_135 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_135.inc"
+    prison_lane_sdk_scene_assets_geometry_object_135_fields_0(&prison_lane_sdk_scene_assets_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_136 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_136.inc"
+    prison_lane_sdk_scene_assets_geometry_object_136_fields_0(&prison_lane_sdk_scene_assets_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_137 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_137.inc"
+    prison_lane_sdk_scene_assets_geometry_object_137_fields_0(&prison_lane_sdk_scene_assets_geometry_model_30, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_138 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_138.inc"
+    prison_lane_sdk_scene_assets_geometry_object_138_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_139 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_139.inc"
+    prison_lane_sdk_scene_assets_geometry_object_139_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_140 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_140.inc"
+    prison_lane_sdk_scene_assets_geometry_object_140_fields_0(&prison_lane_sdk_scene_assets_geometry_model_41, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_141 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_141.inc"
+    prison_lane_sdk_scene_assets_geometry_object_141_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_142 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_142.inc"
+    prison_lane_sdk_scene_assets_geometry_object_142_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_143 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_143.inc"
+    prison_lane_sdk_scene_assets_geometry_object_143_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_144 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_144.inc"
+    prison_lane_sdk_scene_assets_geometry_object_144_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_145 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_145.inc"
+    prison_lane_sdk_scene_assets_geometry_object_145_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_146 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_146.inc"
+    prison_lane_sdk_scene_assets_geometry_object_146_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_147 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_147.inc"
+    prison_lane_sdk_scene_assets_geometry_object_147_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_148 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_148.inc"
+    prison_lane_sdk_scene_assets_geometry_object_148_fields_0(&prison_lane_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_149 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_149.inc"
+    prison_lane_sdk_scene_assets_geometry_object_149_fields_0(&prison_lane_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_150 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_150.inc"
+    prison_lane_sdk_scene_assets_geometry_object_150_fields_0(&prison_lane_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_151 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_151.inc"
+    prison_lane_sdk_scene_assets_geometry_object_151_fields_0(&prison_lane_sdk_scene_assets_geometry_model_42, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_152 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_152.inc"
+    prison_lane_sdk_scene_assets_geometry_object_152_fields_0(&prison_lane_sdk_scene_assets_geometry_model_42, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_153 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_153.inc"
+    prison_lane_sdk_scene_assets_geometry_object_153_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_154 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_154.inc"
+    prison_lane_sdk_scene_assets_geometry_object_154_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_155 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_155.inc"
+    prison_lane_sdk_scene_assets_geometry_object_155_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_156 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_156.inc"
+    prison_lane_sdk_scene_assets_geometry_object_156_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_157 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_157.inc"
+    prison_lane_sdk_scene_assets_geometry_object_157_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_158 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_158.inc"
+    prison_lane_sdk_scene_assets_geometry_object_158_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_159 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_159.inc"
+    prison_lane_sdk_scene_assets_geometry_object_159_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_160 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_160.inc"
+    prison_lane_sdk_scene_assets_geometry_object_160_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_161 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_161.inc"
+    prison_lane_sdk_scene_assets_geometry_object_161_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_162 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_162.inc"
+    prison_lane_sdk_scene_assets_geometry_object_162_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_163 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_163.inc"
+    prison_lane_sdk_scene_assets_geometry_object_163_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_164 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_164.inc"
+    prison_lane_sdk_scene_assets_geometry_object_164_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_165 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_165.inc"
+    prison_lane_sdk_scene_assets_geometry_object_165_fields_0(&prison_lane_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_166 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_166.inc"
+    prison_lane_sdk_scene_assets_geometry_object_166_fields_0(&prison_lane_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_167 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_167.inc"
+    prison_lane_sdk_scene_assets_geometry_object_167_fields_0(&prison_lane_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_168 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_168.inc"
+    prison_lane_sdk_scene_assets_geometry_object_168_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_169 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_169.inc"
+    prison_lane_sdk_scene_assets_geometry_object_169_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_170 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_170.inc"
+    prison_lane_sdk_scene_assets_geometry_object_170_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_171 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_171.inc"
+    prison_lane_sdk_scene_assets_geometry_object_171_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_172 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_172.inc"
+    prison_lane_sdk_scene_assets_geometry_object_172_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_173 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_173.inc"
+    prison_lane_sdk_scene_assets_geometry_object_173_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_174 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_174.inc"
+    prison_lane_sdk_scene_assets_geometry_object_174_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_175 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_175.inc"
+    prison_lane_sdk_scene_assets_geometry_object_175_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_176 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_176.inc"
+    prison_lane_sdk_scene_assets_geometry_object_176_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_177 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_177.inc"
+    prison_lane_sdk_scene_assets_geometry_object_177_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_178 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_178.inc"
+    prison_lane_sdk_scene_assets_geometry_object_178_fields_0(&prison_lane_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_179 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_179.inc"
+    prison_lane_sdk_scene_assets_geometry_object_179_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_180 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_180.inc"
+    prison_lane_sdk_scene_assets_geometry_object_180_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_181 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_181.inc"
+    prison_lane_sdk_scene_assets_geometry_object_181_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_182 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_182.inc"
+    prison_lane_sdk_scene_assets_geometry_object_182_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_183 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_183.inc"
+    prison_lane_sdk_scene_assets_geometry_object_183_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_184 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_184.inc"
+    prison_lane_sdk_scene_assets_geometry_object_184_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_185 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_185.inc"
+    prison_lane_sdk_scene_assets_geometry_object_185_fields_0(&prison_lane_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_186 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_186.inc"
+    prison_lane_sdk_scene_assets_geometry_object_186_fields_0(&prison_lane_sdk_scene_assets_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_187 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_187.inc"
+    prison_lane_sdk_scene_assets_geometry_object_187_fields_0(&prison_lane_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_188 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_188.inc"
+    prison_lane_sdk_scene_assets_geometry_object_188_fields_0(&prison_lane_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_189 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_189.inc"
+    prison_lane_sdk_scene_assets_geometry_object_189_fields_0(&prison_lane_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_190 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_190.inc"
+    prison_lane_sdk_scene_assets_geometry_object_190_fields_0(&prison_lane_sdk_scene_assets_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_191 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_191.inc"
+    prison_lane_sdk_scene_assets_geometry_object_191_fields_0(&prison_lane_sdk_scene_assets_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_192 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_192.inc"
+    prison_lane_sdk_scene_assets_geometry_object_192_fields_0(&prison_lane_sdk_scene_assets_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_193 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_193.inc"
+    prison_lane_sdk_scene_assets_geometry_object_193_fields_0(&prison_lane_sdk_scene_assets_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_194 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_194.inc"
+    prison_lane_sdk_scene_assets_geometry_object_194_fields_0(&prison_lane_sdk_scene_assets_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_195 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_195.inc"
+    prison_lane_sdk_scene_assets_geometry_object_195_fields_0(&prison_lane_sdk_scene_assets_geometry_model_49, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_196 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_196.inc"
+    prison_lane_sdk_scene_assets_geometry_object_196_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_197 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_197.inc"
+    prison_lane_sdk_scene_assets_geometry_object_197_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_198 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_198.inc"
+    prison_lane_sdk_scene_assets_geometry_object_198_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_199 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_199.inc"
+    prison_lane_sdk_scene_assets_geometry_object_199_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_200 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_200.inc"
+    prison_lane_sdk_scene_assets_geometry_object_200_fields_0(&prison_lane_sdk_scene_assets_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_201 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_201.inc"
+    prison_lane_sdk_scene_assets_geometry_object_201_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_202 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_202.inc"
+    prison_lane_sdk_scene_assets_geometry_object_202_fields_0(&prison_lane_sdk_scene_assets_geometry_model_37, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_203 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_203.inc"
+    prison_lane_sdk_scene_assets_geometry_object_203_fields_0(&prison_lane_sdk_scene_assets_geometry_model_38, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_204 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_204.inc"
+    prison_lane_sdk_scene_assets_geometry_object_204_fields_0(&prison_lane_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_205 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_205.inc"
+    prison_lane_sdk_scene_assets_geometry_object_205_fields_0(&prison_lane_sdk_scene_assets_geometry_model_40, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_206 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_206.inc"
+    prison_lane_sdk_scene_assets_geometry_object_206_fields_0(&prison_lane_sdk_scene_assets_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_207 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_207.inc"
+    prison_lane_sdk_scene_assets_geometry_object_207_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_208 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_208.inc"
+    prison_lane_sdk_scene_assets_geometry_object_208_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_209 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_209.inc"
+    prison_lane_sdk_scene_assets_geometry_object_209_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_210 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_210.inc"
+    prison_lane_sdk_scene_assets_geometry_object_210_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_211 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_211.inc"
+    prison_lane_sdk_scene_assets_geometry_object_211_fields_0(&prison_lane_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_212 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_212.inc"
+    prison_lane_sdk_scene_assets_geometry_object_212_fields_0(&prison_lane_sdk_scene_assets_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_213 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_213.inc"
+    prison_lane_sdk_scene_assets_geometry_object_213_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_214 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_214.inc"
+    prison_lane_sdk_scene_assets_geometry_object_214_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_215 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_215.inc"
+    prison_lane_sdk_scene_assets_geometry_object_215_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_216 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_216.inc"
+    prison_lane_sdk_scene_assets_geometry_object_216_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_217 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_217.inc"
+    prison_lane_sdk_scene_assets_geometry_object_217_fields_0(&prison_lane_sdk_scene_assets_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_218 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_218.inc"
+    prison_lane_sdk_scene_assets_geometry_object_218_fields_0(&prison_lane_sdk_scene_assets_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_219 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_219.inc"
+    prison_lane_sdk_scene_assets_geometry_object_219_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_220 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_220.inc"
+    prison_lane_sdk_scene_assets_geometry_object_220_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_221 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_221.inc"
+    prison_lane_sdk_scene_assets_geometry_object_221_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_222 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_222.inc"
+    prison_lane_sdk_scene_assets_geometry_object_222_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_223 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_223.inc"
+    prison_lane_sdk_scene_assets_geometry_object_223_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_224 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_224.inc"
+    prison_lane_sdk_scene_assets_geometry_object_224_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_225 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_225.inc"
+    prison_lane_sdk_scene_assets_geometry_object_225_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_226 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_226.inc"
+    prison_lane_sdk_scene_assets_geometry_object_226_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_227 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_227.inc"
+    prison_lane_sdk_scene_assets_geometry_object_227_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_228 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_228.inc"
+    prison_lane_sdk_scene_assets_geometry_object_228_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_229 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_229.inc"
+    prison_lane_sdk_scene_assets_geometry_object_229_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_230 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_230.inc"
+    prison_lane_sdk_scene_assets_geometry_object_230_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_231 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_231.inc"
+    prison_lane_sdk_scene_assets_geometry_object_231_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_232 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_232.inc"
+    prison_lane_sdk_scene_assets_geometry_object_232_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_233 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_233.inc"
+    prison_lane_sdk_scene_assets_geometry_object_233_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_234 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_234.inc"
+    prison_lane_sdk_scene_assets_geometry_object_234_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_235 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_235.inc"
+    prison_lane_sdk_scene_assets_geometry_object_235_fields_0(&prison_lane_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_236 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_236.inc"
+    prison_lane_sdk_scene_assets_geometry_object_236_fields_0(&prison_lane_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_237 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_237.inc"
+    prison_lane_sdk_scene_assets_geometry_object_237_fields_0(&prison_lane_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_238 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_238.inc"
+    prison_lane_sdk_scene_assets_geometry_object_238_fields_0(&prison_lane_sdk_scene_assets_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_239 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_239.inc"
+    prison_lane_sdk_scene_assets_geometry_object_239_fields_0(&prison_lane_sdk_scene_assets_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_240 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_240.inc"
+    prison_lane_sdk_scene_assets_geometry_object_240_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_241 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_241.inc"
+    prison_lane_sdk_scene_assets_geometry_object_241_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_242 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_242.inc"
+    prison_lane_sdk_scene_assets_geometry_object_242_fields_0(&prison_lane_sdk_scene_assets_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_243 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_243.inc"
+    prison_lane_sdk_scene_assets_geometry_object_243_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_244 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_244.inc"
+    prison_lane_sdk_scene_assets_geometry_object_244_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_245 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_245.inc"
+    prison_lane_sdk_scene_assets_geometry_object_245_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_246 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_246.inc"
+    prison_lane_sdk_scene_assets_geometry_object_246_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_247 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_247.inc"
+    prison_lane_sdk_scene_assets_geometry_object_247_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_248 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_248.inc"
+    prison_lane_sdk_scene_assets_geometry_object_248_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_249 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_249.inc"
+    prison_lane_sdk_scene_assets_geometry_object_249_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_250 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_250.inc"
+    prison_lane_sdk_scene_assets_geometry_object_250_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_251 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_251.inc"
+    prison_lane_sdk_scene_assets_geometry_object_251_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_252 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_252.inc"
+    prison_lane_sdk_scene_assets_geometry_object_252_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_253 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_253.inc"
+    prison_lane_sdk_scene_assets_geometry_object_253_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_254 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_254.inc"
+    prison_lane_sdk_scene_assets_geometry_object_254_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_255 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_255.inc"
+    prison_lane_sdk_scene_assets_geometry_object_255_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_256 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_256.inc"
+    prison_lane_sdk_scene_assets_geometry_object_256_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_257 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_257.inc"
+    prison_lane_sdk_scene_assets_geometry_object_257_fields_0(&prison_lane_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_258 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_258.inc"
+    prison_lane_sdk_scene_assets_geometry_object_258_fields_0(&prison_lane_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_259 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_259.inc"
+    prison_lane_sdk_scene_assets_geometry_object_259_fields_0(&prison_lane_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_260 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_260.inc"
+    prison_lane_sdk_scene_assets_geometry_object_260_fields_0(&prison_lane_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_261 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_261.inc"
+    prison_lane_sdk_scene_assets_geometry_object_261_fields_0(&prison_lane_sdk_scene_assets_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_262 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_262.inc"
+    prison_lane_sdk_scene_assets_geometry_object_262_fields_0(&prison_lane_sdk_scene_assets_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_263 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_263.inc"
+    prison_lane_sdk_scene_assets_geometry_object_263_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_264 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_264.inc"
+    prison_lane_sdk_scene_assets_geometry_object_264_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_265 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_265.inc"
+    prison_lane_sdk_scene_assets_geometry_object_265_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_266 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_266.inc"
+    prison_lane_sdk_scene_assets_geometry_object_266_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_267 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_267.inc"
+    prison_lane_sdk_scene_assets_geometry_object_267_fields_0(&prison_lane_sdk_scene_assets_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_268 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_268.inc"
+    prison_lane_sdk_scene_assets_geometry_object_268_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_269 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_269.inc"
+    prison_lane_sdk_scene_assets_geometry_object_269_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT prison_lane_sdk_scene_assets_geometry_object_270 = {
+#include "assets/stg09D/prison_lane_sdk_scene_assets_geometry_object_270.inc"
+    prison_lane_sdk_scene_assets_geometry_object_270_fields_0(&prison_lane_sdk_scene_assets_geometry_model_58, NULL, NULL)
+};

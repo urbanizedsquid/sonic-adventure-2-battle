@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_stage_accessory_chunk_models_model_polygons!.data:0x32214",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_eternal_engine_2p_stage_accessory_chunk_models_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_stage_accessory_chunk_models_vertices!.data:0x32424",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_eternal_engine_2p_stage_accessory_chunk_models_vertices"
+    }
+  ]
+}

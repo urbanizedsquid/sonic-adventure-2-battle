@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "iron_container_collision_shapes!.data:0x59af8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_iron_container_collision_shapes"
+    },
+    {
+      "symbol": "pipe_colli_info!.data:0x58654",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pipe_colli_info"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_collision_shapes!.data:0x58e00",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_security_hall_pipe_and_container_models_collision_shapes"
+    },
+    {
+      "symbol": "pipe_src_point!.data:0x58640",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_pipe_src_point"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_chunk_model_2_polygon_list!.data:0x58b14",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_security_hall_pipe_and_container_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_chunk_model_3_polygon_list!.data:0x58be0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_security_hall_pipe_and_container_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_materials_1!.data:0x58830",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_materials_1"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_materials_2!.data:0x58880",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_materials_2"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_materials_3!.data:0x58fd0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_materials_3"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_materials_4!.data:0x59020",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_materials_4"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_meshes_1_1_display_list!.data:0x588a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_meshes_1_2_display_list!.data:0x588c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_meshes_2_1_display_list!.data:0x59040",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_geometry_meshes_2_2_display_list!.data:0x59060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_security_hall_pipe_and_container_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vertex_list_2!.data:0x58b48",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_security_hall_pipe_and_container_models_vertex_list_2"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vertex_list_3!.data:0x58c14",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_security_hall_pipe_and_container_models_vertex_list_3"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_chunk_model_1_polygon_list!.data:0x58984",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_security_hall_pipe_and_container_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_chunk_model_4_polygon_list!.data:0x59118",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_security_hall_pipe_and_container_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_chunk_model_5_polygon_list!.data:0x59408",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_security_hall_pipe_and_container_models_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_chunk_model_6_polygon_list!.data:0x59774",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_security_hall_pipe_and_container_models_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_points_1!.data:0x586e0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_security_hall_pipe_and_container_models_points_1"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_points_2!.data:0x58e80",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_security_hall_pipe_and_container_models_points_2"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_textures_1!.data:0x587a0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_security_hall_pipe_and_container_models_textures_1"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_textures_2!.data:0x58f40",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_security_hall_pipe_and_container_models_textures_2"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vectors_1!.data:0x58740",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_security_hall_pipe_and_container_models_vectors_1"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vectors_2!.data:0x58ee0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_security_hall_pipe_and_container_models_vectors_2"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vertex_list_1!.data:0x58a1c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_security_hall_pipe_and_container_models_vertex_list_1"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vertex_list_4!.data:0x59244",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_security_hall_pipe_and_container_models_vertex_list_4"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vertex_list_5!.data:0x59574",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_security_hall_pipe_and_container_models_vertex_list_5"
+    },
+    {
+      "symbol": "security_hall_pipe_and_container_models_vertex_list_6!.data:0x598ac",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_security_hall_pipe_and_container_models_vertex_list_6"
+    }
+  ]
+}

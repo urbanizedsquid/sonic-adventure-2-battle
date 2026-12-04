@@ -1,0 +1,649 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_stage_resources_uv_program_1!.data:0xc880c",
+      "format": "asset:Fields_R_s16_s16_A6_R_s16_s16_A10_R_s16_s16_E_E_E",
+      "name": "ASSET_dry_lagoon_stage_resources_uv_program_1"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_36!.data:0xafb1c",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_36"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_37!.data:0xafeb0",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_37"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_38!.data:0xb0244",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_38"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_39!.data:0xb05d8",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_39"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_40!.data:0xb097c",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_40"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_41!.data:0xb0d10",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_41"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_42!.data:0xb10a4",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_42"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_43!.data:0xb1438",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_43"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_44!.data:0xb17dc",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_44"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_45!.data:0xb1b70",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_45"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_46!.data:0xb1f04",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_46"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_47!.data:0xb2298",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_47"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_48!.data:0xb263c",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_48"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_49!.data:0xb29d0",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_49"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_50!.data:0xb2d64",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_50"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_51!.data:0xb30f8",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_51"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_52!.data:0xb348c",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_52"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_53!.data:0xb3820",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_53"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_54!.data:0xb3bb4",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_54"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_55!.data:0xb3f48",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_55"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_56!.data:0xb42dc",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_56"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_57!.data:0xb4670",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_57"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_58!.data:0xb4a04",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_58"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_59!.data:0xb4d98",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_59"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_60!.data:0xb512c",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_60"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_61!.data:0xb54c0",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_61"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_62!.data:0xb5854",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_62"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_63!.data:0xb5be8",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_63"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_64!.data:0xb5f7c",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_64"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_65!.data:0xb6310",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_65"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_66!.data:0xb66a4",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_66"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_67!.data:0xb6a38",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_67"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_68!.data:0xb6dcc",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_68"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_69!.data:0xb7818",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_69"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_70!.data:0xb8264",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_70"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_71!.data:0xb8cb0",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_71"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_72!.data:0xb96fc",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_72"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_73!.data:0xba148",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_73"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_74!.data:0xbab94",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_74"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_75!.data:0xbb5e0",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_75"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_76!.data:0xbc02c",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_76"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_77!.data:0xbca78",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_77"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_78!.data:0xbd4c4",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_78"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_79!.data:0xbdf10",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_79"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_80!.data:0xbe95c",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_80"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_81!.data:0xbf3a8",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_81"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_82!.data:0xbfdf4",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_82"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_83!.data:0xc0840",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_83"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_84!.data:0xc128c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_84"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_85!.data:0xc19e4",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_85"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_86!.data:0xc213c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_86"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_87!.data:0xc2894",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_87"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_88!.data:0xc2fec",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_88"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_89!.data:0xc3744",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_89"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_90!.data:0xc3e9c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_90"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_91!.data:0xc45f4",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_91"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_92!.data:0xc4d4c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_92"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_93!.data:0xc54a4",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_93"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_94!.data:0xc5bfc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_94"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_95!.data:0xc6354",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_95"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_96!.data:0xc6aac",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_96"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_97!.data:0xc7204",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_97"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_98!.data:0xc795c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_98"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_99!.data:0xc80b4",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_99"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_100!.data:0xc7d00",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_100"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_101!.data:0xc8458",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_101"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_38!.data:0xafcac",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_38"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_39!.data:0xb0040",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_39"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_40!.data:0xb03d4",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_40"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_41!.data:0xb0768",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_41"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_42!.data:0xb0b0c",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_42"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_43!.data:0xb0ea0",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_43"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_44!.data:0xb1234",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_44"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_45!.data:0xb15c8",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_45"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_46!.data:0xb196c",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_46"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_47!.data:0xb1d00",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_47"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_48!.data:0xb2094",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_48"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_49!.data:0xb2428",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_49"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_50!.data:0xb27cc",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_50"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_51!.data:0xb2b60",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_51"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_52!.data:0xb2ef4",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_52"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_53!.data:0xb3288",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_53"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_54!.data:0xb361c",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_54"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_55!.data:0xb39b0",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_55"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_56!.data:0xb3d44",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_56"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_57!.data:0xb40d8",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_57"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_58!.data:0xb446c",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_58"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_59!.data:0xb4800",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_59"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_60!.data:0xb4b94",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_60"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_61!.data:0xb4f28",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_61"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_62!.data:0xb52bc",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_62"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_63!.data:0xb5650",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_63"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_64!.data:0xb59e4",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_64"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_65!.data:0xb5d78",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_65"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_66!.data:0xb610c",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_66"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_67!.data:0xb64a0",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_67"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_68!.data:0xb6834",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_68"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_69!.data:0xb6bc8",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_69"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_70!.data:0xb7324",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_70"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_71!.data:0xb7d70",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_71"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_72!.data:0xb87bc",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_72"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_73!.data:0xb9208",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_73"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_74!.data:0xb9c54",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_74"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_75!.data:0xba6a0",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_75"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_76!.data:0xbb0ec",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_76"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_77!.data:0xbbb38",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_77"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_78!.data:0xbc584",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_78"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_79!.data:0xbcfd0",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_79"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_80!.data:0xbda1c",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_80"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_81!.data:0xbe468",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_81"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_82!.data:0xbeeb4",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_82"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_83!.data:0xbf900",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_83"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_84!.data:0xc034c",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_84"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_85!.data:0xc0d98",
+      "format": "asset:CnkDiffuseStream77",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_85"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_86!.data:0xc1630",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_86"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_87!.data:0xc1d88",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_87"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_88!.data:0xc24e0",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_88"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_89!.data:0xc2c38",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_89"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_90!.data:0xc3390",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_90"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_91!.data:0xc3ae8",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_91"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_92!.data:0xc4240",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_92"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_93!.data:0xc4998",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_93"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_94!.data:0xc50f0",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_94"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_95!.data:0xc5848",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_95"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_96!.data:0xc5fa0",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_96"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_97!.data:0xc66f8",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_97"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_98!.data:0xc6e50",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_98"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_99!.data:0xc75a8",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_99"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0xdf578",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_collision_shapes_1!.data:0xdea50",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_collision_shapes_1"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_collision_shapes_2!.data:0xdeab0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_collision_shapes_2"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_materials_1!.data:0xde150",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_materials_1"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_materials_2!.data:0xde1a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_materials_2"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_materials_3!.data:0xde804",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_materials_3"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_materials_4!.data:0xde854",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_materials_4"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_1_1_display_list!.data:0xde1c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_1_2_display_list!.data:0xde260",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_chunk_model_polygon_list!.data:0xddbf0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_2_1_display_list!.data:0xde860",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_2_2_display_list!.data:0xde9a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_points_1!.data:0xddef8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_points_1"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_points_2!.data:0xde2e4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_points_2"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_signed_halfwords_1!.data:0xdebec",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_signed_halfwords_2!.data:0xdef78",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_signed_halfwords_3!.data:0xdf250",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_textures_1!.data:0xde048",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_textures_1"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_textures_2!.data:0xde65c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_textures_2"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_vectors_1!.data:0xddfa0",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_vectors_1"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_vectors_2!.data:0xde4a0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_vectors_2"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_vertex_list_1!.data:0xddc68",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_vertex_list_1"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_vertex_list_2!.data:0xdec84",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_vertex_list_2"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_vertex_list_3!.data:0xdf0dc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_vertex_list_3"
+    },
+    {
+      "symbol": "pyramid_cave_ground_reward_and_monitor_models_vertex_list_4!.data:0xdf404",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pyramid_cave_ground_reward_and_monitor_models_vertex_list_4"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "RingSeedBounce!.data:0x4a4f4",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x4a4f0",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x4a4f8",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x4a3c4",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "mission_2p_lens_flare_textures_texture_animation_values!.data:0x4a304",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_mission_2p_lens_flare_textures_texture_animation_values"
+    },
+    {
+      "symbol": "tails_vs_eggman_2_ring_seed_color!.data:0x4a4e8",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_lbl_29_data_2BBC8"
+    }
+  ]
+}

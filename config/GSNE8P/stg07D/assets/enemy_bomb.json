@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_enemy_projectile_and_light_resources_texture_animation!.data:0x9242c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_aquatic_mine_enemy_projectile_and_light_resources_texture_animation"
+    },
+    {
+      "symbol": "shared_attachment_bullet_assets_collision_shapes!.data:0x9239c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_attachment_bullet_assets_collision_shapes"
+    },
+    {
+      "symbol": "aquatic_mine_enemy_projectile_and_light_resources_signed_halfwords_2!.data:0x92278",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_aquatic_mine_enemy_projectile_and_light_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "aquatic_mine_enemy_projectile_and_light_resources_vertex_list_2!.data:0x922c8",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_aquatic_mine_enemy_projectile_and_light_resources_vertex_list_2"
+    },
+    {
+      "symbol": "aquatic_mine_enemy_projectile_and_light_resources_signed_halfwords_1!.data:0x920a4",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_aquatic_mine_enemy_projectile_and_light_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "aquatic_mine_enemy_projectile_and_light_resources_vertex_list_1!.data:0x9214c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_aquatic_mine_enemy_projectile_and_light_resources_vertex_list_1"
+    }
+  ]
+}

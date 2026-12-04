@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_spring_and_sikake_models_collision_shapes!.data:0x82d7c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_aquatic_mine_2p_spring_and_sikake_models_collision_shapes"
+    },
+    {
+      "symbol": "aquaticmine_2p_pressure_switch_word_values!.data:0x82d70",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_49_data_82D70"
+    },
+    {
+      "symbol": "aquaticmine_2p_pressure_switch_word_values_2!.data:0x82d74",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_49_data_82D74"
+    },
+    {
+      "symbol": "pool_quest_bouncing_switch_display_blend_end_color!.data:0x82d78",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_49_data_82D78"
+    },
+    {
+      "symbol": "aquatic_mine_2p_spring_and_sikake_models_01_vertices!.data:0x81e6c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_aquatic_mine_2p_spring_and_sikake_models_01_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_spring_and_sikake_models_02_vertices!.data:0x82438",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_aquatic_mine_2p_spring_and_sikake_models_02_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_spring_and_sikake_models_03_vertices!.data:0x82acc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_2p_spring_and_sikake_models_03_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_spring_and_sikake_models_polygons_01!.data:0x81dac",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_aquatic_mine_2p_spring_and_sikake_models_polygons_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_spring_and_sikake_models_polygons_02!.data:0x81f68",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_aquatic_mine_2p_spring_and_sikake_models_polygons_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_spring_and_sikake_models_polygons_03!.data:0x8290c",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_aquatic_mine_2p_spring_and_sikake_models_polygons_03"
+    }
+  ]
+}

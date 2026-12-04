@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_01!.data:0xcb3b0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_01"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_02!.data:0xcb4c4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_02"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_03!.data:0xcb6f0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_03"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_04!.data:0xcb840",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_04"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_05!.data:0xcbd8c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_05"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_06!.data:0xcc01c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_06"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_07!.data:0xcc07c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_07"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_08!.data:0xcc168",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_08"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_09!.data:0xcc36c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_09"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_10!.data:0xcc4d0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_10"
+    },
+    {
+      "symbol": "cosmic_wall_path_enemy_alt_routes_path_table_11!.data:0xcc5bc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_cosmic_wall_path_enemy_alt_routes_path_table_11"
+    }
+  ]
+}

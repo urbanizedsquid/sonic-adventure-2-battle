@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_1_vertex_arrays_1_components!.data:0x4768c",
+      "format": "asset:NJS_POINT3:87",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_1_vertex_arrays_2_components!.data:0x47aa0",
+      "format": "asset:Uint32:87",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_1_vertex_arrays_3_components!.data:0x47bfc",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_1_1_materials!.data:0x47db4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_1_2_materials!.data:0x47e04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_1_1_display_list!.data:0x47e20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_1_2_display_list!.data:0x47e40",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_2_vertex_arrays_1_components!.data:0x4805c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_2_vertex_arrays_2_components!.data:0x480bc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_2_vertex_arrays_3_components!.data:0x480dc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_2_1_materials!.data:0x4813c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_2_2_materials!.data:0x4818c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_2_1_display_list!.data:0x481a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_2_2_display_list!.data:0x481c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_3_vertex_arrays_1_components!.data:0x4825c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_3_vertex_arrays_2_components!.data:0x484f0",
+      "format": "asset:Uint32:55",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_model_3_vertex_arrays_3_components!.data:0x485cc",
+      "format": "asset:NJS_TEX:65",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_3_1_materials!.data:0x48710",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_3_2_materials!.data:0x48760",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_3_3_materials!.data:0x48768",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_3_1_display_list!.data:0x48780",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_3_2_display_list!.data:0x487e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_animated_model_texture_resources_geometry_meshes_3_3_display_list!.data:0x48840",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_animated_model_texture_resources_geometry_meshes_3_3_display_list"
+    }
+  ]
+}

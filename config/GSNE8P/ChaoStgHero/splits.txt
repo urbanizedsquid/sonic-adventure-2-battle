@@ -1,0 +1,34 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+chao/garden/hero/al_hero_garden.c:
+	.text       start:0x00000000 end:0x00000FE4
+	.bss        start:0x00000000 end:0x00000004 align:8
+	.rodata     start:0x00000000 end:0x000001AC align:8
+	.data       start:0x00000000 end:0x000179D8 align:32
+
+
+
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgHero/auto_00_0000004C_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgHero/auto_00_00000E1C_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgHero/auto_00_00000E68_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgHero/auto_00_00000EB4_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgHero/auto_00_00000F00_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgHero/auto_00_00000F4C_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/ChaoStgHero/auto_00_00000F98_text.c; complete allocated sections retained.

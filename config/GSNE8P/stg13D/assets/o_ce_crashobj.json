@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_o_ce_crashobj_float_one!.rodata:0x150",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_o_ce_crashobj_float_one"
+    },
+    {
+      "symbol": "city_escape_crash_object_positive_side_normal_threshold!.rodata:0x144",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_rodata_144"
+    },
+    {
+      "symbol": "city_escape_crash_object_contact_velocity_damping!.rodata:0x14c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_rodata_14C"
+    },
+    {
+      "symbol": "city_escape_crash_object_negative_side_normal_threshold!.rodata:0x148",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_rodata_148"
+    },
+    {
+      "symbol": "city_escape_object_crash_obj_exec_float_three!.rodata:0x154",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_object_crash_obj_exec_float_three"
+    }
+  ]
+}

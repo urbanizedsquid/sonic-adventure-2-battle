@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_item_monitor_textures_signed_halfwords_1!.data:0xa17dc",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_wild_canyon_item_monitor_textures_signed_halfwords_1"
+    },
+    {
+      "symbol": "wild_canyon_item_monitor_textures_signed_halfwords_2!.data:0xa1b68",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_wild_canyon_item_monitor_textures_signed_halfwords_2"
+    },
+    {
+      "symbol": "wild_canyon_item_monitor_textures_signed_halfwords_3!.data:0xa1e40",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_wild_canyon_item_monitor_textures_signed_halfwords_3"
+    },
+    {
+      "symbol": "wild_canyon_item_monitor_textures_vertex_list_1!.data:0xa1874",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_wild_canyon_item_monitor_textures_vertex_list_1"
+    },
+    {
+      "symbol": "wild_canyon_item_monitor_textures_vertex_list_2!.data:0xa1ccc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_wild_canyon_item_monitor_textures_vertex_list_2"
+    },
+    {
+      "symbol": "wild_canyon_item_monitor_textures_vertex_list_3!.data:0xa1ff4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_wild_canyon_item_monitor_textures_vertex_list_3"
+    }
+  ]
+}

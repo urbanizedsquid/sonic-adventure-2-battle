@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_menu_icon_texture_bank_texture_animation_values!.data:0x9e4c0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:13",
+      "name": "ASSET_advertise_menu_icon_texture_bank_texture_animation_values"
+    },
+    {
+      "symbol": "DisptestBg0TextureName!.data:0x9e0f0",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg0TextureName"
+    },
+    {
+      "symbol": "DisptestBg1TextureName!.data:0x9e110",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg1TextureName"
+    },
+    {
+      "symbol": "DisptestBg2TextureName!.data:0x9e130",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg2TextureName"
+    },
+    {
+      "symbol": "DisptestBg3TextureName!.data:0x9e150",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg3TextureName"
+    },
+    {
+      "symbol": "DisptestBg4TextureName!.data:0x9e170",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg4TextureName"
+    },
+    {
+      "symbol": "DisptestBg5TextureName!.data:0x9e190",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg5TextureName"
+    },
+    {
+      "symbol": "DisptestBg6TextureName!.data:0x9e1b0",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg6TextureName"
+    },
+    {
+      "symbol": "DisptestBg7TextureName!.data:0x9e1d0",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestBg7TextureName"
+    },
+    {
+      "symbol": "DisptestSprAddTextureName!.data:0x9e210",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestSprAddTextureName"
+    },
+    {
+      "symbol": "DisptestSprTextureName!.data:0x9e1f0",
+      "format": "asset:u8:29",
+      "name": "ASSET_DisptestSprTextureName"
+    },
+    {
+      "symbol": "TvsetBg00TextureName!.data:0x9e230",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg00TextureName"
+    },
+    {
+      "symbol": "TvsetBg01TextureName!.data:0x9e250",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg01TextureName"
+    },
+    {
+      "symbol": "TvsetBg02TextureName!.data:0x9e270",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg02TextureName"
+    },
+    {
+      "symbol": "TvsetBg03TextureName!.data:0x9e290",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg03TextureName"
+    },
+    {
+      "symbol": "TvsetBg04TextureName!.data:0x9e2b0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg04TextureName"
+    },
+    {
+      "symbol": "TvsetBg05TextureName!.data:0x9e2d0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg05TextureName"
+    },
+    {
+      "symbol": "TvsetBg06TextureName!.data:0x9e2f0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg06TextureName"
+    },
+    {
+      "symbol": "TvsetBg07TextureName!.data:0x9e310",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetBg07TextureName"
+    },
+    {
+      "symbol": "TvsetButtonAllTextureName!.data:0x9e330",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetButtonAllTextureName"
+    },
+    {
+      "symbol": "TvsetButtonMaruITextureName!.data:0x9e370",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetButtonMaruITextureName"
+    },
+    {
+      "symbol": "TvsetButtonMaruTextureName!.data:0x9e350",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetButtonMaruTextureName"
+    },
+    {
+      "symbol": "TvsetTitleTextureName!.data:0x9e390",
+      "format": "asset:u8:29",
+      "name": "ASSET_TvsetTitleTextureName"
+    }
+  ]
+}

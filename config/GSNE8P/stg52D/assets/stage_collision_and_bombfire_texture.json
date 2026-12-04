@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_stage_collision_and_bombfire_texture_collision_shapes!.data:0x17b3ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_short_city_2p_stage_collision_and_bombfire_texture_collision_shapes"
+    }
+  ]
+}

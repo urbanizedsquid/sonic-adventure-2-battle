@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "SurfaceUvUrate!.data:0x79658",
+      "format": "asset:s32",
+      "name": "ASSET_SurfaceUvUrate"
+    },
+    {
+      "symbol": "final_chase_surface_uv_models_materials!.data:0x79530",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_chase_surface_uv_models_materials"
+    },
+    {
+      "symbol": "final_chase_surface_uv_models_transparent_mesh_sets_display_list!.data:0x79580",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_chase_surface_uv_models_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_chase_surface_uv_models_positions!.data:0x79360",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_final_chase_surface_uv_models_positions"
+    },
+    {
+      "symbol": "final_chase_surface_uv_models_uvs!.data:0x794a0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_final_chase_surface_uv_models_uvs"
+    },
+    {
+      "symbol": "final_chase_surface_uv_models_vertex_arrays_colors_01!.data:0x79450",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_final_chase_surface_uv_models_vertex_arrays_colors_01"
+    }
+  ]
+}

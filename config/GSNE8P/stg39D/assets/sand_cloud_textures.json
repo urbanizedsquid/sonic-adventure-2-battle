@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_sand_cloud_textures_positions!.data:0x2ef40",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_mission_2p_sand_cloud_textures_positions"
+    },
+    {
+      "symbol": "mission_2p_sand_cloud_textures_uvs!.data:0x2f050",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_mission_2p_sand_cloud_textures_uvs"
+    },
+    {
+      "symbol": "mission_2p_sand_glow_model_and_parameters_vertex_arrays_colors_01!.data:0x2f00c",
+      "format": "asset:Uint32:17",
+      "name": "ASSET_mission_2p_sand_glow_model_and_parameters_vertex_arrays_colors_01"
+    }
+  ]
+}

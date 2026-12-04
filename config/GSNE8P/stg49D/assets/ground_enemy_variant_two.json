@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_variant_two_float_keys_5!.data:0xa082c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_two_float_keys_5"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_two_float_keys_6!.data:0xa084c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_two_float_keys_6"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_two_float_keys_7!.data:0xa086c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_two_float_keys_7"
+    }
+  ]
+}

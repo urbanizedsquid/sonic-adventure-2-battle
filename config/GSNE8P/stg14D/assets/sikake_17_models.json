@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_sikake_17_64_label_2!.data:0xf42c0",
+      "format": "asset:u8:13",
+      "name": "ASSET_radical_highway_sikake_17_64_label_2"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_geometry_materials_1!.data:0xf55a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_sikake_17_models_geometry_materials_1"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_chunk_model_1_polygon_list!.data:0xf5b18",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_radical_highway_sikake_17_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_chunk_model_2_polygon_list!.data:0xf5d98",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_radical_highway_sikake_17_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_chunk_model_3_polygon_list!.data:0xf60e8",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_radical_highway_sikake_17_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_geometry_meshes_1_display_list!.data:0xf5600",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_radical_highway_sikake_17_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_geometry_meshes_2_display_list!.data:0xf58a0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_radical_highway_sikake_17_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_points!.data:0xf42e4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_radical_highway_sikake_17_models_points"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_textures!.data:0xf5124",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_radical_highway_sikake_17_models_textures"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_vectors!.data:0xf4a04",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_radical_highway_sikake_17_models_vectors"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_vertex_list_1!.data:0xf5bf8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_radical_highway_sikake_17_models_vertex_list_1"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_vertex_list_2!.data:0xf5eb8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_radical_highway_sikake_17_models_vertex_list_2"
+    },
+    {
+      "symbol": "radical_highway_sikake_17_models_vertex_list_3!.data:0xf631c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_radical_highway_sikake_17_models_vertex_list_3"
+    }
+  ]
+}

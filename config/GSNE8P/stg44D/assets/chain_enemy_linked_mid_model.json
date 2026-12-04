@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_9!.data:0xbca80",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_9!.data:0xbe150",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_02"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_01_chunk_model_vertex_stream!.data:0xba390",
+      "format": "asset:Fields_R_u32_u32_A55_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A4_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_8_model_vertex_stream!.data:0xbabf4",
+      "format": "asset:Fields_R_u32_u32_A36_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A2_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_02"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_7_model_vertex_stream!.data:0xbb0d4",
+      "format": "asset:Fields_R_u32_u32_A11_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_03"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_5_model_vertex_stream!.data:0xbb320",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_04"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_4_model_vertex_stream!.data:0xbb694",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_05"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_3_model_vertex_stream!.data:0xbbae8",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_06"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_model_vertex_stream!.data:0xbbf04",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_07"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_8_model_vertex_stream!.data:0xbcabc",
+      "format": "asset:Fields_R_u32_u32_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_08"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_7_model_vertex_stream!.data:0xbcd30",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_09"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_6_model_vertex_stream!.data:0xbd034",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_10"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_5_model_vertex_stream!.data:0xbd290",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_11"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_4_model_vertex_stream!.data:0xbd4ec",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_12"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_3_model_vertex_stream!.data:0xbd748",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_13"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_2_model_vertex_stream!.data:0xbd8fc",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_14"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_model_vertex_stream!.data:0xbdce0",
+      "format": "asset:Fields_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_15"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_8_model_vertex_stream!.data:0xbe188",
+      "format": "asset:Fields_R_u32_u32_A7_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_16"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_7_model_vertex_stream!.data:0xbe3e4",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_17"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_6_model_vertex_stream!.data:0xbe6e8",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_18"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_5_model_vertex_stream!.data:0xbe944",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_19"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_4_model_vertex_stream!.data:0xbeba0",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_20"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_3_model_vertex_stream!.data:0xbedfc",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_21"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_2_model_vertex_stream!.data:0xbefb0",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_22"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_04_child_model_vertex_stream!.data:0xbf394",
+      "format": "asset:Fields_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_23"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_05_child_object_model_vertex_stream!.data:0xbfbe4",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_stream_24"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_7_model_polygon_stream!.data:0xbaff0",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_chain_enemy_linked_mid_model_polygon_stream"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_03_child_8_model_polygon_stream!.data:0xbcab8",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_chain_enemy_linked_mid_model_polygon_stream_02"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_01!.data:0xbc148",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_chain_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_motion_angle_keys_01!.data:0xbc4ec",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_linked_mid_model_angle_tracks"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_motion_angle_keys_02!.data:0xbc5ac",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_linked_mid_model_angle_tracks_02"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_motion_angle_keys_03!.data:0xbc66c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_linked_mid_model_angle_tracks_03"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_motion_angle_keys_04!.data:0xbc72c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_linked_mid_model_angle_tracks_04"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_motion_angle_keys_05!.data:0xbc7ec",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_linked_mid_model_angle_tracks_05"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_motion_angle_keys_06!.data:0xbc8ac",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_linked_mid_model_angle_tracks_06"
+    },
+    {
+      "symbol": "chain_enemy_01_chunk_model_polygons!.data:0xb9fb0",
+      "format": "asset:Sint16:496",
+      "name": "ASSET_chain_enemy_linked_mid_model_polygon_stream_03"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_02_child_8_model_polygon_stream!.data:0xba98c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_chain_enemy_linked_mid_model_polygon_stream_04"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_05_child_object_model_polygon_stream!.data:0xbf874",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_chain_enemy_linked_mid_model_polygon_stream_05"
+    }
+  ]
+}

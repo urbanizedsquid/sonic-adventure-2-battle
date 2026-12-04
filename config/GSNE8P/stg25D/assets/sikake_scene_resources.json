@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_scene_resources_bytes_3!.data:0x1181a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_sikake_scene_resources_bytes_3"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_ginja_materials_1!.data:0x117df0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_scene_resources_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_ginja_materials_4!.data:0x118e8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_sikake_scene_resources_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_ginja_materials_5!.data:0x118edc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_scene_resources_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_ginja_materials_6!.data:0x118ee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_scene_resources_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_ginja_materials_7!.data:0x118eec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_scene_resources_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_ninja_materials!.data:0x1193ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_scene_resources_ninja_materials"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_points_2!.data:0x11803c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_sikake_scene_resources_points_2"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_points_4!.data:0x119448",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_sikake_scene_resources_points_4"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_signed_halfwords!.data:0x119400",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_shared_sikake_scene_resources_signed_halfwords"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_texcoords_2!.data:0x1180cc",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_sikake_scene_resources_texcoords_2"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_vectors_2!.data:0x118084",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_sikake_scene_resources_vectors_2"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_vectors_4!.data:0x1194a8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_sikake_scene_resources_vectors_4"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_bytes_1!.data:0x117e60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_sikake_scene_resources_bytes_1"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_bytes_4!.data:0x118f00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_sikake_scene_resources_bytes_4"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_bytes_5!.data:0x119040",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_shared_sikake_scene_resources_bytes_5"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_bytes_8!.data:0x119200",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_sikake_scene_resources_bytes_8"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_points_1!.data:0x117a10",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_sikake_scene_resources_points_1"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_points_3!.data:0x11824c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_shared_sikake_scene_resources_points_3"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_texcoords_1!.data:0x117c80",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_shared_sikake_scene_resources_texcoords_1"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_texcoords_3!.data:0x118a5c",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_shared_sikake_scene_resources_texcoords_3"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_vectors_1!.data:0x117b48",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_shared_sikake_scene_resources_vectors_1"
+    },
+    {
+      "symbol": "shared_sikake_scene_resources_vectors_3!.data:0x118654",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_shared_sikake_scene_resources_vectors_3"
+    }
+  ]
+}

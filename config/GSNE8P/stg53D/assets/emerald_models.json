@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_emerald_normal_stream!.data:0x2c484",
+      "format": "asset:Fields_R_u32_u32_A44_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_emerald_normal_stream"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_sikake_09_32_name!.data:0x2c2e8",
+      "format": "asset:u8:13",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_sikake_09_32_name"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_vertices_01!.data:0x2c910",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_vertices_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_vertices_02!.data:0x2caa4",
+      "format": "asset:Fields_R_u32_u32_A21_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_vertices_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_vertices_03!.data:0x2cc60",
+      "format": "asset:Fields_R_u32_u32_A17_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_vertices_03"
+    },
+    {
+      "symbol": "emerald_path_count!.data:0x2cdac",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_path_count"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_polygons_01!.data:0x2c8c8",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_polygons_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_polygons_02!.data:0x2ca54",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_polygons_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_models_polygons_03!.data:0x2cc18",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_cosmic_wall_2p_emerald_models_polygons_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_emerald_chunk_model_polygon_stream!.data:0x2c334",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_lbl_53_data_2C334"
+    }
+  ]
+}

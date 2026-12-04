@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_geometry_meshes_2_materials!.data:0x234e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_geometry_meshes_1_display_list!.data:0x23500",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_geometry_meshes_2_display_list!.data:0x23520",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_chunk_model_1_polygons!.data:0x235d8",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_chunk_model_1_vertices!.data:0x23704",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_chunk_model_2_polygons!.data:0x238c8",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_chunk_model_2_vertices!.data:0x23a34",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_chunk_model_3_polygons!.data:0x23c34",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "hot_shot_iron_container_and_fragment_models_chunk_model_3_vertices!.data:0x23d6c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_hot_shot_iron_container_and_fragment_models_chunk_model_3_vertices"
+    }
+  ]
+}

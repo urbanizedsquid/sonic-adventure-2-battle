@@ -1,0 +1,425 @@
+#include "assets/stg07D/miu_loco002_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#define CNK_VERTEX_UV(index,u,v) (index),(u),(v)
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[8];
+    Uint32 end;
+} CnkDiffuseStream8;
+size_assert(CnkDiffuseStream8, 140);
+
+extern char aquatic_mine_miu128_loco002_label_2[15];
+extern char aquatic_mine_pum128_17_label_2[10];
+extern char aquatic_mine_pum128_19_label_2[10];
+extern char aquatic_mine_pum128_22_label_2[10];
+extern NJS_TEXNAME aquatic_mine_miu_loco002_models_texture_list_1_names[4];
+extern NJS_TEXLIST aquatic_mine_miu_loco002_models_texture_list_1;
+extern NJS_POINT3 aquatic_mine_miu_loco002_models_points_1[73];
+extern Uint32 aquatic_mine_miu_loco002_models_geometry_object_model_vertex_arrays_2_components[73];
+extern NJS_TEX aquatic_mine_miu_loco002_models_textures[82];
+extern GJS_ARRAY aquatic_mine_miu_loco002_models_geometry_object_model_vertex_arrays[4];
+extern GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_1[10];
+extern GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_2[1];
+extern GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_3[1];
+extern GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_4[1];
+extern Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_1_display_list[224];
+extern Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_2_display_list[32];
+extern Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_3_display_list[96];
+extern Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_4_display_list[32];
+extern GJS_MESHSET aquatic_mine_miu_loco002_models_geometry_meshes[4];
+extern GJS_MODEL aquatic_mine_miu_loco002_models_geometry_object_model;
+extern GJS_OBJECT aquatic_mine_miu_loco002_models_geometry_object;
+extern NJS_MATERIAL aquatic_mine_miu_loco002_models_materials[1];
+extern Sint16 aquatic_mine_miu_loco002_models_model_meshes_1_indices[25];
+extern NJS_MESHSET_GC24 aquatic_mine_miu_loco002_models_model_meshes[1];
+extern NJS_POINT3 aquatic_mine_miu_loco002_models_points_2[14];
+extern NJS_VECTOR aquatic_mine_miu_loco002_models_vectors[14];
+extern NJS_MODEL aquatic_mine_miu_loco002_models_model;
+extern NJS_OBJECT shared_miu_loco002_models_objects;
+extern char aquatic_mine_miu128_mi003_label_1[13];
+extern Sint16 aquatic_mine_miu_loco002_models_chunk_object_model_polygon_list[39];
+extern CnkDiffuseStream8 aquatic_mine_miu_loco002_models_vertex_list;
+extern NJS_CNK_MODEL aquatic_mine_miu_loco002_models_chunk_object_model;
+extern NJS_CNK_OBJECT aquatic_mine_miu_loco002_models_chunk_object;
+extern char aquatic_mine_miu128_mi004_label_1[13];
+extern char aquatic_mine_miu128_mi005_label_1[13];
+extern NJS_TEXNAME aquatic_mine_miu_loco002_models_texture_list_2_names[3];
+extern NJS_TEXLIST aquatic_mine_miu_loco002_models_texture_list_2;
+
+char aquatic_mine_miu128_loco002_label_2[15] __attribute__((aligned(4))) = "miu128_loco002";
+
+char aquatic_mine_pum128_17_label_2[10] __attribute__((aligned(4))) = "pum128_17";
+
+char aquatic_mine_pum128_19_label_2[10] __attribute__((aligned(4))) = "pum128_19";
+
+char aquatic_mine_pum128_22_label_2[10] __attribute__((aligned(4))) = "pum128_22";
+
+NJS_TEXNAME aquatic_mine_miu_loco002_models_texture_list_1_names[4] = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_texture_list_1_names.inc"
+    { aquatic_mine_miu_loco002_models_texture_list_1_names_fields_0(aquatic_mine_miu128_loco002_label_2) },
+    { aquatic_mine_miu_loco002_models_texture_list_1_names_fields_1(aquatic_mine_pum128_17_label_2) },
+    { aquatic_mine_miu_loco002_models_texture_list_1_names_fields_2(aquatic_mine_pum128_19_label_2) },
+    { aquatic_mine_miu_loco002_models_texture_list_1_names_fields_3(aquatic_mine_pum128_22_label_2) },
+};
+
+NJS_TEXLIST aquatic_mine_miu_loco002_models_texture_list_1 = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_texture_list_1.inc"
+    aquatic_mine_miu_loco002_models_texture_list_1_fields_0(aquatic_mine_miu_loco002_models_texture_list_1_names)
+};
+
+NJS_POINT3 aquatic_mine_miu_loco002_models_points_1[73] = {
+ASSET_aquatic_mine_miu_loco002_models_points_1
+};
+
+Uint32 aquatic_mine_miu_loco002_models_geometry_object_model_vertex_arrays_2_components[73] = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_object_model_vertex_arrays_2_components
+};
+
+NJS_TEX aquatic_mine_miu_loco002_models_textures[82] = {
+ASSET_aquatic_mine_miu_loco002_models_textures
+};
+
+GJS_ARRAY aquatic_mine_miu_loco002_models_geometry_object_model_vertex_arrays[4] = {
+#include "assets/stg07D/aquatic/mine_miu_loco002_models_geometry_object_model_vertex_arrays.inc"
+    mine_miu_loco002_models_geometry_object_model_vertex_arrays_fields_0(aquatic_mine_miu_loco002_models_points_1, aquatic_mine_miu_loco002_models_geometry_object_model_vertex_arrays_2_components, aquatic_mine_miu_loco002_models_textures),
+};
+
+GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_1[10] = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_materials_1
+};
+
+GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_2[1] = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_materials_2
+};
+
+GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_3[1] = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_materials_3
+};
+
+GJS_MATERIAL aquatic_mine_miu_loco002_models_geometry_materials_4[1] = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_materials_4
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_meshes_1_display_list
+};
+
+Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_meshes_2_display_list
+};
+
+Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_meshes_3_display_list
+};
+
+Uint8 aquatic_mine_miu_loco002_models_geometry_meshes_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_loco002_models_geometry_meshes_4_display_list
+};
+
+GJS_MESHSET aquatic_mine_miu_loco002_models_geometry_meshes[4] = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_geometry_meshes.inc"
+    { aquatic_mine_miu_loco002_models_geometry_meshes_fields_0(aquatic_mine_miu_loco002_models_geometry_materials_1, aquatic_mine_miu_loco002_models_geometry_meshes_1_display_list) },
+    { aquatic_mine_miu_loco002_models_geometry_meshes_fields_1(aquatic_mine_miu_loco002_models_geometry_materials_2, aquatic_mine_miu_loco002_models_geometry_meshes_2_display_list) },
+    { aquatic_mine_miu_loco002_models_geometry_meshes_fields_2(aquatic_mine_miu_loco002_models_geometry_materials_3, aquatic_mine_miu_loco002_models_geometry_meshes_3_display_list) },
+    { aquatic_mine_miu_loco002_models_geometry_meshes_fields_3(aquatic_mine_miu_loco002_models_geometry_materials_4, aquatic_mine_miu_loco002_models_geometry_meshes_4_display_list) },
+};
+
+GJS_MODEL aquatic_mine_miu_loco002_models_geometry_object_model = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_geometry_object_model.inc"
+    aquatic_mine_miu_loco002_models_geometry_object_model_fields_0(aquatic_mine_miu_loco002_models_geometry_object_model_vertex_arrays, NULL, aquatic_mine_miu_loco002_models_geometry_meshes, NULL)
+};
+
+GJS_OBJECT aquatic_mine_miu_loco002_models_geometry_object = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_geometry_object.inc"
+    aquatic_mine_miu_loco002_models_geometry_object_fields_0(&aquatic_mine_miu_loco002_models_geometry_object_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_miu_loco002_models_materials[1] = {
+ASSET_aquatic_mine_miu_loco002_models_materials
+};
+
+Sint16 aquatic_mine_miu_loco002_models_model_meshes_1_indices[25] = {
+ASSET_aquatic_mine_miu_loco002_models_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_miu_loco002_models_model_meshes[1] = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_model_meshes.inc"
+    { aquatic_mine_miu_loco002_models_model_meshes_fields_0(aquatic_mine_miu_loco002_models_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_miu_loco002_models_points_2[14] = {
+ASSET_aquatic_mine_miu_loco002_models_points_2
+};
+
+NJS_VECTOR aquatic_mine_miu_loco002_models_vectors[14] = {
+ASSET_aquatic_mine_miu_loco002_models_vectors
+};
+
+NJS_MODEL aquatic_mine_miu_loco002_models_model = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_model.inc"
+    aquatic_mine_miu_loco002_models_model_fields_0(aquatic_mine_miu_loco002_models_points_2, aquatic_mine_miu_loco002_models_vectors, (NJS_MESHSET*)&aquatic_mine_miu_loco002_models_model_meshes, aquatic_mine_miu_loco002_models_materials)
+};
+
+NJS_OBJECT shared_miu_loco002_models_objects = {
+#include "assets/stg07D/shared_miu_loco002_models_objects.inc"
+    shared_miu_loco002_models_objects_fields_0(&aquatic_mine_miu_loco002_models_model, NULL, NULL)
+};
+
+char aquatic_mine_miu128_mi003_label_1[13] __attribute__((aligned(4))) = "miu128_mi003";
+
+Sint16 aquatic_mine_miu_loco002_models_chunk_object_model_polygon_list[39] = {
+ASSET_aquatic_mine_miu_loco002_models_chunk_object_model_polygon_list
+};
+
+CnkDiffuseStream8 aquatic_mine_miu_loco002_models_vertex_list = {
+ASSET_aquatic_mine_miu_loco002_models_vertex_list
+};
+
+NJS_CNK_MODEL aquatic_mine_miu_loco002_models_chunk_object_model = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_chunk_object_model.inc"
+    aquatic_mine_miu_loco002_models_chunk_object_model_fields_0((Sint32*)&aquatic_mine_miu_loco002_models_vertex_list, aquatic_mine_miu_loco002_models_chunk_object_model_polygon_list)
+};
+
+NJS_CNK_OBJECT aquatic_mine_miu_loco002_models_chunk_object = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_chunk_object.inc"
+    aquatic_mine_miu_loco002_models_chunk_object_fields_0(&aquatic_mine_miu_loco002_models_chunk_object_model, NULL, NULL)
+};
+
+char aquatic_mine_miu128_mi004_label_1[13] __attribute__((aligned(4))) = "miu128_mi004";
+
+char aquatic_mine_miu128_mi005_label_1[13] __attribute__((aligned(4))) = "miu128_mi005";
+
+NJS_TEXNAME aquatic_mine_miu_loco002_models_texture_list_2_names[3] = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_texture_list_2_names.inc"
+    { aquatic_mine_miu_loco002_models_texture_list_2_names_fields_0(aquatic_mine_miu128_mi003_label_1) },
+    { aquatic_mine_miu_loco002_models_texture_list_2_names_fields_1(aquatic_mine_miu128_mi004_label_1) },
+    { aquatic_mine_miu_loco002_models_texture_list_2_names_fields_2(aquatic_mine_miu128_mi005_label_1) },
+};
+
+NJS_TEXLIST aquatic_mine_miu_loco002_models_texture_list_2 = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_texture_list_2.inc"
+    aquatic_mine_miu_loco002_models_texture_list_2_fields_0(aquatic_mine_miu_loco002_models_texture_list_2_names)
+};
+
+NJS_TEXLIST *aquatic_mine_miu_loco002_models_texture_lists[3] = {
+#include "assets/stg07D/aquatic_mine_miu_loco002_models_texture_lists.inc"
+    aquatic_mine_miu_loco002_models_texture_lists_fields_0(&aquatic_mine_miu_loco002_models_texture_list_1, &aquatic_mine_miu_loco002_models_texture_list_2),
+};
+
+#include "assets/stg07D/miu_ginja_collision_m.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+
+extern char aquatic_mine_miu128_mi001_label_1[13];
+extern char aquatic_mine_miu64_mo002_label_2[12];
+extern char aquatic_mine_miu64_mo014_label_3[12];
+extern char aquatic_mine_miu64_ms004_label_1[12];
+extern NJS_TEXNAME aquatic_mine_miu_ginja_collision_models_texture_list_names[4];
+extern NJS_TEXLIST aquatic_mine_miu_ginja_collision_models_texture_list;
+extern NJS_POINT3 aquatic_mine_miu_ginja_collision_models_points_1[4];
+extern Uint32 aquatic_mine_miu_ginja_collision_models_geometry_object_1_model_vertex_arrays_2_components[4];
+extern NJS_TEX aquatic_mine_miu_ginja_collision_models_textures_1[4];
+extern GJS_ARRAY aquatic_mine_miu_ginja_collision_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_1[10];
+extern Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_1_1_display_list[32];
+extern GJS_MESHSET aquatic_mine_miu_ginja_collision_models_geometry_meshes_1[1];
+extern GJS_MODEL aquatic_mine_miu_ginja_collision_models_geometry_object_1_model;
+extern GJS_OBJECT aquatic_mine_miu_ginja_collision_models_geometry_object_1;
+extern NJS_POINT3 aquatic_mine_miu_ginja_collision_models_points_2[106];
+extern Uint32 aquatic_mine_miu_ginja_collision_models_geometry_object_2_model_vertex_arrays_2_components[106];
+extern NJS_TEX aquatic_mine_miu_ginja_collision_models_textures_2[181];
+extern GJS_ARRAY aquatic_mine_miu_ginja_collision_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_2[10];
+extern GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_3[1];
+extern GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_4[1];
+extern GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_5[1];
+extern Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_1_display_list[192];
+extern Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_2_display_list[320];
+extern Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_3_display_list[128];
+extern Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_4_display_list[128];
+extern GJS_MESHSET aquatic_mine_miu_ginja_collision_models_geometry_meshes_2[4];
+extern GJS_MODEL aquatic_mine_miu_ginja_collision_models_geometry_object_2_model;
+extern GJS_OBJECT aquatic_mine_miu_ginja_collision_models_geometry_object_2;
+extern NJS_MATERIAL aquatic_mine_miu_ginja_collision_models_materials[1];
+extern Sint16 aquatic_mine_miu_ginja_collision_models_object_model_meshes_1_indices[51];
+extern NJS_MESHSET_GC24 aquatic_mine_miu_ginja_collision_models_object_model_meshes[1];
+extern NJS_POINT3 aquatic_mine_miu_ginja_collision_models_points_3[18];
+extern NJS_VECTOR aquatic_mine_miu_ginja_collision_models_vectors[18];
+extern NJS_MODEL aquatic_mine_miu_ginja_collision_models_object_model;
+extern NJS_OBJECT aquatic_mine_miu_ginja_collision_models_object;
+
+char aquatic_mine_miu128_mi001_label_1[13] __attribute__((aligned(4))) = "miu128_mi001";
+
+char aquatic_mine_miu64_mo002_label_2[12] __attribute__((aligned(4))) = "miu64_mo002";
+
+char aquatic_mine_miu64_mo014_label_3[12] __attribute__((aligned(4))) = "miu64_mo014";
+
+char aquatic_mine_miu64_ms004_label_1[12] __attribute__((aligned(4))) = "miu64_ms004";
+
+NJS_TEXNAME aquatic_mine_miu_ginja_collision_models_texture_list_names[4] = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_texture_list_names.inc"
+    { aquatic_mine_miu_ginja_collision_models_texture_list_names_fields_0(aquatic_mine_miu128_mi001_label_1) },
+    { aquatic_mine_miu_ginja_collision_models_texture_list_names_fields_1(aquatic_mine_miu64_mo002_label_2) },
+    { aquatic_mine_miu_ginja_collision_models_texture_list_names_fields_2(aquatic_mine_miu64_mo014_label_3) },
+    { aquatic_mine_miu_ginja_collision_models_texture_list_names_fields_3(aquatic_mine_miu64_ms004_label_1) },
+};
+
+NJS_TEXLIST aquatic_mine_miu_ginja_collision_models_texture_list = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_texture_list.inc"
+    aquatic_mine_miu_ginja_collision_models_texture_list_fields_0(aquatic_mine_miu_ginja_collision_models_texture_list_names)
+};
+
+NJS_POINT3 aquatic_mine_miu_ginja_collision_models_points_1[4] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_points_1
+};
+
+Uint32 aquatic_mine_miu_ginja_collision_models_geometry_object_1_model_vertex_arrays_2_components[4] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX aquatic_mine_miu_ginja_collision_models_textures_1[4] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_textures_1
+};
+
+GJS_ARRAY aquatic_mine_miu_ginja_collision_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg07D/aquatic_mine_miu_ginja/collision_models_geometry_object_1_model_vertex_arrays.inc"
+    collision_models_geometry_object_1_model_vertex_arrays_fields_0(aquatic_mine_miu_ginja_collision_models_points_1, aquatic_mine_miu_ginja_collision_models_geometry_object_1_model_vertex_arrays_2_components, aquatic_mine_miu_ginja_collision_models_textures_1),
+};
+
+GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_1[10] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_materials_1
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET aquatic_mine_miu_ginja_collision_models_geometry_meshes_1[1] = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_geometry_meshes_1.inc"
+    { aquatic_mine_miu_ginja_collision_models_geometry_meshes_1_fields_0(aquatic_mine_miu_ginja_collision_models_geometry_materials_1, aquatic_mine_miu_ginja_collision_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL aquatic_mine_miu_ginja_collision_models_geometry_object_1_model = {
+#include "assets/stg07D/aquatic/mine_miu_ginja_collision_models_geometry_object_1_model.inc"
+    mine_miu_ginja_collision_models_geometry_object_1_model_fields_0(aquatic_mine_miu_ginja_collision_models_geometry_object_1_model_vertex_arrays, aquatic_mine_miu_ginja_collision_models_geometry_meshes_1)
+};
+
+GJS_OBJECT aquatic_mine_miu_ginja_collision_models_geometry_object_1 = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_geometry_object_1.inc"
+    aquatic_mine_miu_ginja_collision_models_geometry_object_1_fields_0(&aquatic_mine_miu_ginja_collision_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_miu_ginja_collision_models_points_2[106] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_points_2
+};
+
+Uint32 aquatic_mine_miu_ginja_collision_models_geometry_object_2_model_vertex_arrays_2_components[106] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX aquatic_mine_miu_ginja_collision_models_textures_2[181] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_textures_2
+};
+
+GJS_ARRAY aquatic_mine_miu_ginja_collision_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg07D/aquatic_mine_miu_ginja/collision_models_geometry_object_2_model_vertex_arrays.inc"
+    collision_models_geometry_object_2_model_vertex_arrays_fields_0(aquatic_mine_miu_ginja_collision_models_points_2, aquatic_mine_miu_ginja_collision_models_geometry_object_2_model_vertex_arrays_2_components, aquatic_mine_miu_ginja_collision_models_textures_2),
+};
+
+GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_2[10] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_materials_2
+};
+
+GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_3[1] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_materials_3
+};
+
+GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_4[1] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_materials_4
+};
+
+GJS_MATERIAL aquatic_mine_miu_ginja_collision_models_geometry_materials_5[1] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_materials_5
+};
+
+Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_2_display_list
+};
+
+Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_3_display_list
+};
+
+Uint8 aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_4_display_list
+};
+
+GJS_MESHSET aquatic_mine_miu_ginja_collision_models_geometry_meshes_2[4] = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_geometry_meshes_2.inc"
+    { aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_fields_0(aquatic_mine_miu_ginja_collision_models_geometry_materials_2, aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_1_display_list) },
+    { aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_fields_1(aquatic_mine_miu_ginja_collision_models_geometry_materials_3, aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_2_display_list) },
+    { aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_fields_2(aquatic_mine_miu_ginja_collision_models_geometry_materials_4, aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_3_display_list) },
+    { aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_fields_3(aquatic_mine_miu_ginja_collision_models_geometry_materials_5, aquatic_mine_miu_ginja_collision_models_geometry_meshes_2_4_display_list) },
+};
+
+GJS_MODEL aquatic_mine_miu_ginja_collision_models_geometry_object_2_model = {
+#include "assets/stg07D/aquatic/mine_miu_ginja_collision_models_geometry_object_2_model.inc"
+    mine_miu_ginja_collision_models_geometry_object_2_model_fields_0(aquatic_mine_miu_ginja_collision_models_geometry_object_2_model_vertex_arrays, aquatic_mine_miu_ginja_collision_models_geometry_meshes_2)
+};
+
+GJS_OBJECT aquatic_mine_miu_ginja_collision_models_geometry_object_2 = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_geometry_object_2.inc"
+    aquatic_mine_miu_ginja_collision_models_geometry_object_2_fields_0(&aquatic_mine_miu_ginja_collision_models_geometry_object_2_model, &aquatic_mine_miu_ginja_collision_models_geometry_object_1, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_miu_ginja_collision_models_materials[1] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_materials
+};
+
+Sint16 aquatic_mine_miu_ginja_collision_models_object_model_meshes_1_indices[51] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_miu_ginja_collision_models_object_model_meshes[1] = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_object_model_meshes.inc"
+    { aquatic_mine_miu_ginja_collision_models_object_model_meshes_fields_0(aquatic_mine_miu_ginja_collision_models_object_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_miu_ginja_collision_models_points_3[18] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_points_3
+};
+
+NJS_VECTOR aquatic_mine_miu_ginja_collision_models_vectors[18] = {
+ASSET_aquatic_mine_miu_ginja_collision_models_vectors
+};
+
+NJS_MODEL aquatic_mine_miu_ginja_collision_models_object_model = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_object_model.inc"
+    aquatic_mine_miu_ginja_collision_models_object_model_fields_0(aquatic_mine_miu_ginja_collision_models_points_3, aquatic_mine_miu_ginja_collision_models_vectors, (NJS_MESHSET*)&aquatic_mine_miu_ginja_collision_models_object_model_meshes, aquatic_mine_miu_ginja_collision_models_materials)
+};
+
+NJS_OBJECT aquatic_mine_miu_ginja_collision_models_object = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_object.inc"
+    aquatic_mine_miu_ginja_collision_models_object_fields_0(&aquatic_mine_miu_ginja_collision_models_object_model, NULL, NULL)
+};
+
+NJS_TEXLIST *aquatic_mine_miu_ginja_collision_models_texture_lists[2] = {
+#include "assets/stg07D/aquatic_mine_miu_ginja_collision_models_texture_lists.inc"
+    aquatic_mine_miu_ginja_collision_models_texture_lists_fields_0(&aquatic_mine_miu_ginja_collision_models_texture_list),
+};

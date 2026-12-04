@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_monitor_reward_models_ginja_materials_1_group_2!.data:0x59640",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ground_monitor_reward_models_ginja_materials_1_group_2"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_ginja_materials_2_group_2!.data:0x59cf4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ground_monitor_reward_models_ginja_materials_2_group_2"
+    }
+  ]
+}

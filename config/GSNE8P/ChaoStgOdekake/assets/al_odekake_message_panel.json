@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "SayounaraWindowExecutorTaskName!.data:0x158c",
+      "format": "asset:u8:24",
+      "name": "ASSET_SayounaraWindowExecutorTaskName"
+    },
+    {
+      "symbol": "OdekakeWarningMessageScales!.rodata:0x228",
+      "format": "asset:f32:5",
+      "name": "ASSET_OdekakeWarningMessageScales"
+    }
+  ]
+}

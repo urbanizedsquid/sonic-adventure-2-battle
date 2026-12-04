@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_path_bomber_paths_route_points_1!.data:0x1c0520",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:60",
+      "name": "ASSET_shared_path_bomber_paths_route_points_1"
+    },
+    {
+      "symbol": "shared_path_bomber_paths_route_points_2!.data:0x1c09e0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_shared_path_bomber_paths_route_points_2"
+    }
+  ]
+}

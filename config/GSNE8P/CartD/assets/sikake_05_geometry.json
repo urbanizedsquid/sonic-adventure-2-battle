@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cart_sikake_05_geometry_model_polygon_commands!.data:0x2ef2c4",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_cart_sikake_05_geometry_model_polygon_commands"
+    },
+    {
+      "symbol": "cart_sikake_05_geometry_vertex_commands!.data:0x2ef378",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cart_sikake_05_geometry_vertex_commands"
+    }
+  ]
+}

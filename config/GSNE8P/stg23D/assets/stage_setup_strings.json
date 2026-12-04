@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_kd_hb_pyramid2_label!.data:0xf13cc",
+      "format": "asset:u8:15",
+      "name": "ASSET_hidden_base_kd_hb_pyramid2_label"
+    },
+    {
+      "symbol": "hidden_base_stage_setup_sound_table!.rodata:0x360",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:9",
+      "name": "ASSET_hidden_base_stage_setup_sound_table"
+    }
+  ]
+}

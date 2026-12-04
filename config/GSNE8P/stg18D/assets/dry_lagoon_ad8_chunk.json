@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_chunk_model_pair_1_sibling_2_model_polygon_list!.data:0x12d6f8",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_dry_lagoon_ad8_chunk_polygon_stream"
+    },
+    {
+      "symbol": "dry_lagoon_chunk_model_pair_1_sibling_2_model_vertex_list!.data:0x12d8e4",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_dry_lagoon_ad8_chunk_vertex_stream"
+    }
+  ]
+}

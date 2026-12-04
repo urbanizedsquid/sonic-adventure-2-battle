@@ -1,0 +1,74 @@
+#ifdef ATTACHMENT_MODELS_IRON_GATE_2P_NAMES
+/* Bind the shared resource definitions to the Stage58 symbols. */
+#define radical_highway_attachment_models_chunk_object_model_polygon_list iron_gate_2p_attachment_models_chunk_object_model_polygon_list
+#define radical_highway_attachment_models_vertex_list_1 iron_gate_2p_attachment_models_vertex_list_1
+#define radical_highway_attachment_models_chunk_object_model iron_gate_2p_attachment_models_chunk_object_model
+#define radical_highway_attachment_models_chunk_object iron_gate_2p_attachment_models_chunk_object
+#define radical_highway_attachment_models_chunk_model_2_polygon_list irongate_2p_patrol_shooter_task_data
+#define radical_highway_attachment_models_vertex_list_2 iron_gate_2p_attachment_models_vertex_list_2
+#define radical_highway_attachment_models_chunk_model_2 iron_gate_2p_attachment_models_chunk_model_2
+#define shared_chunk_models_signed_halfwords iron_gate_2p_chunk_models_01_model_polygons
+#define prison_lane_flying_enemy_models_chunk_models_1_vertex_list iron_gate_2p_chunk_models_01_model_vertices
+#define radical_highway_ninja_vertex_assets_chunk_model_12 iron_gate_2p_ninja_vertex_model_12
+#define radical_highway_ninja_vertex_assets_chunk_object_11 iron_gate_2p_ninja_vertex_object_11
+#endif
+
+#include "assets/stg14D/f010_attachment_models.inc"
+
+#include <include/STAGE/stg30_final_rush/patrol_shooter_geometry.h>
+
+size_assert(NJS_CNK_MODEL, 24);
+size_assert(NJS_CNK_OBJECT, 56);
+
+extern NJS_CNK_MODEL radical_highway_ninja_vertex_assets_chunk_model_12;
+extern NJS_CNK_OBJECT radical_highway_ninja_vertex_assets_chunk_object_11;
+
+NJS_CNK_OBJECT golem_chunk_object_02 = {
+#include "assets/stg14D/golem_chunk_object_02.inc"
+    golem_chunk_object_02_fields_0(&radical_highway_ninja_vertex_assets_chunk_model_12, NULL, NULL)
+};
+
+Sint16 radical_highway_attachment_models_chunk_object_model_polygon_list[442] = {
+ASSET_radical_highway_attachment_models_chunk_object_model_polygon_list
+};
+
+CnkNormalStream46 radical_highway_attachment_models_vertex_list_1 = {
+ASSET_radical_highway_attachment_models_vertex_list_1
+};
+
+NJS_CNK_MODEL radical_highway_attachment_models_chunk_object_model = {
+#include "assets/stg14D/radical_highway_f010_attachment_models_chunk_object_model.inc"
+    radical_highway_f010_attachment_models_chunk_object_model_fields_0((Sint32 *)&radical_highway_attachment_models_vertex_list_1, radical_highway_attachment_models_chunk_object_model_polygon_list)
+};
+
+NJS_CNK_OBJECT radical_highway_attachment_models_chunk_object = {
+#include "assets/stg14D/radical_highway_f010_attachment_models_chunk_object.inc"
+    radical_highway_f010_attachment_models_chunk_object_fields_0(&radical_highway_attachment_models_chunk_object_model, &golem_chunk_object_02, &radical_highway_ninja_vertex_assets_chunk_object_11)
+};
+
+/* This polygon stream also serves the Final Rush attachment model. */
+#define patrolShooterAttachmentPolygonCommands radical_highway_attachment_models_chunk_model_2_polygon_list
+#include "src/OBJECT/shared/assets/enemy/patrol/patrol_shooter_attachment_polygons.inc"
+#undef patrolShooterAttachmentPolygonCommands
+
+CnkNormalStream18 radical_highway_attachment_models_vertex_list_2 = {
+ASSET_radical_highway_attachment_models_vertex_list_2
+};
+
+NJS_CNK_MODEL radical_highway_attachment_models_chunk_model_2 = {
+#include "assets/stg14D/radical_highway_f010_attachment_models_chunk_model_2.inc"
+    radical_highway_f010_attachment_models_chunk_model_2_fields_0((Sint32 *)&radical_highway_attachment_models_vertex_list_2, radical_highway_attachment_models_chunk_model_2_polygon_list)
+};
+
+NJS_CNK_OBJECT ai_enemy_chunk_object_02 = {
+#include "assets/stg14D/ai_enemy_chunk_object_02.inc"
+    ai_enemy_chunk_object_02_fields_0(&radical_highway_attachment_models_chunk_model_2, &radical_highway_attachment_models_chunk_object, NULL)
+};
+
+Sint16 shared_chunk_models_signed_halfwords[124] = {
+ASSET_shared_chunk_models_signed_halfwords
+};
+
+CnkNormalStream11 prison_lane_flying_enemy_models_chunk_models_1_vertex_list = {
+ASSET_lbl_9_data_BB274
+};

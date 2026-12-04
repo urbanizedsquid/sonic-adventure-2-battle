@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_moving_object_model_variants_chunk_model_polygon_list!.data:0xae67c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_moving_object_model_variants_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_moving_object_model_variants_vertex_list!.data:0xae6b0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_moving_object_model_variants_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "BigSplashPolygonMaterial!.data:0xaeb28",
+      "format": "asset:Sint16:91",
+      "name": "ASSET_BigSplashPolygonMaterial"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_01!.data:0xaee7c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_01"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_02!.data:0xaef9c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_02"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_03!.data:0xaf0bc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_03"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_04!.data:0xaf1dc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_04"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_05!.data:0xaf2fc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_05"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_06!.data:0xaf41c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_06"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_07!.data:0xaf53c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_07"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vectors_08!.data:0xaf65c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vectors_08"
+    },
+    {
+      "symbol": "death_chamber_2p_vertex_models_vertices!.data:0xaebe0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_2p_vertex_models_vertices"
+    }
+  ]
+}

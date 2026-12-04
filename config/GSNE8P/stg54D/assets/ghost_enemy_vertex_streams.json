@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_02_model_polygons!.data:0x174cf4",
+      "format": "asset:Sint16:73",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_02_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_03_model_polygons!.data:0x174f4c",
+      "format": "asset:Sint16:73",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_03_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_05_model_polygons!.data:0x17622c",
+      "format": "asset:Sint16:73",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_05_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_06_model_polygons!.data:0x176484",
+      "format": "asset:Sint16:73",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_06_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_01_vertices!.data:0x174350",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_01_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_02_vertices!.data:0x174d88",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_02_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_03_vertices!.data:0x174fe0",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_03_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_04_model_polygons!.data:0x1751a4",
+      "format": "asset:Sint16:881",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_04_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_04_vertices!.data:0x175888",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_04_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_05_vertices!.data:0x1762c0",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_05_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_06_vertices!.data:0x176518",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_06_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_07_model_polygons!.data:0x1766dc",
+      "format": "asset:Sint16:895",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_07_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ghost_model_group_07_vertices!.data:0x176ddc",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_pyramid_cave_2p_ghost_model_group_07_vertices"
+    }
+  ]
+}

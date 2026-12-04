@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_stage_collision_shapes_6!.data:0x83f58",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_sand_ocean_stage_collision_shapes_6"
+    },
+    {
+      "symbol": "sand_ocean_stage_resource_signed_halfwords_bank_32!.data:0x835cc",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_sand_ocean_stage_resource_signed_halfwords_bank_32"
+    },
+    {
+      "symbol": "sand_ocean_stage_resource_signed_halfwords_bank_33!.data:0x83958",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_sand_ocean_stage_resource_signed_halfwords_bank_33"
+    },
+    {
+      "symbol": "sand_ocean_stage_resource_signed_halfwords_bank_34!.data:0x83c30",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_sand_ocean_stage_resource_signed_halfwords_bank_34"
+    },
+    {
+      "symbol": "sand_ocean_stage_vertex_commands_32!.data:0x83664",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_sand_ocean_stage_vertex_commands_32"
+    },
+    {
+      "symbol": "sand_ocean_stage_vertex_commands_33!.data:0x83abc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sand_ocean_stage_vertex_commands_33"
+    },
+    {
+      "symbol": "sand_ocean_stage_vertex_commands_34!.data:0x83de4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sand_ocean_stage_vertex_commands_34"
+    }
+  ]
+}

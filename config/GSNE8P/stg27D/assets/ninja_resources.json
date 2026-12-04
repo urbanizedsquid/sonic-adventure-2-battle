@@ -1,0 +1,314 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_ninja_resources_signed_halfwords_1!.data:0x764b0",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lost_colony_ninja_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_vertex_commands_1!.data:0x76780",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_lost_colony_ninja_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_signed_halfwords_2!.data:0x774a0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lost_colony_ninja_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_vertex_commands_2!.data:0x774f0",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_lost_colony_ninja_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_signed_halfwords_3!.data:0x775e8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lost_colony_ninja_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_vertex_commands_3!.data:0x77638",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_lost_colony_ninja_resources_vertex_commands_3"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_1_model_polygons!.data:0x77794",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_1_model_vertices!.data:0x7789c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_2_model_polygons!.data:0x77a78",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_2_model_vertices!.data:0x77b78",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_3_model_polygons!.data:0x77d24",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_3_model_vertices!.data:0x77e30",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_4_model_polygons!.data:0x77fdc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_4_model_vertices!.data:0x7809c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_5_model_polygons!.data:0x78200",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_5_model_vertices!.data:0x78308",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_6_model_polygons!.data:0x784e4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_6_model_vertices!.data:0x78518",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_7_model_polygons!.data:0x785d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_7_model_vertices!.data:0x78608",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_8_polygons!.data:0x786c4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_8_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_8_vertices!.data:0x78974",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_8_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_9_polygons!.data:0x78d78",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_9_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_9_vertices!.data:0x78eec",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_9_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_float_keys_1!.data:0x79170",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_ninja_resources_float_keys_1"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_1!.data:0x79190",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_1"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_2!.data:0x791b0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_2"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_3!.data:0x79250",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_3"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_4!.data:0x792f0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_4"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_5!.data:0x79390",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_5"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_6!.data:0x79430",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_6"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_7!.data:0x794d0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_7"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_8!.data:0x794f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_8"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_9!.data:0x79510",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_9"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_8_model_polygons!.data:0x79694",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_8_model_vertices!.data:0x7979c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_9_model_polygons!.data:0x79978",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_9_model_vertices!.data:0x79a78",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_10_model_polygons!.data:0x79c24",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_10_model_vertices!.data:0x79d30",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_11_model_polygons!.data:0x79edc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_11_model_vertices!.data:0x79f9c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_12_model_polygons!.data:0x7a100",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_12_model_vertices!.data:0x7a208",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_13_model_polygons!.data:0x7a3e4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_13_model_vertices!.data:0x7a418",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_14_model_polygons!.data:0x7a4d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_object_14_model_vertices!.data:0x7a508",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_17_polygons!.data:0x7a5c4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_17_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_17_vertices!.data:0x7a874",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_17_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_18_polygons!.data:0x7ac78",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_18_polygons"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_chunk_model_18_vertices!.data:0x7adec",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_lost_colony_ninja_resources_chunk_model_18_vertices"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_float_keys_2!.data:0x7b070",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_lost_colony_ninja_resources_float_keys_2"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_10!.data:0x7b1b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_10"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_11!.data:0x7b1d0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_11"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_12!.data:0x7b310",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_12"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_13!.data:0x7b450",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_13"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_14!.data:0x7b590",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_14"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_15!.data:0x7b6d0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_15"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_16!.data:0x7b810",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_16"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_17!.data:0x7b950",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_17"
+    },
+    {
+      "symbol": "lost_colony_ninja_resources_angle_keys_18!.data:0x7ba90",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_lost_colony_ninja_resources_angle_keys_18"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_camera_low_region_z_limit!.rodata:0x294",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_294"
+    },
+    {
+      "symbol": "dry_lagoon_camera_low_region_height_limit!.rodata:0x27c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_27C"
+    },
+    {
+      "symbol": "dry_lagoon_camera_upper_region_height_check_z!.rodata:0x2a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_2A0"
+    },
+    {
+      "symbol": "dry_lagoon_camera_inner_regions_x_boundary!.rodata:0x290",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_290"
+    },
+    {
+      "symbol": "dry_lagoon_camera_upper_region_max_z!.rodata:0x29c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_29C"
+    },
+    {
+      "symbol": "dry_lagoon_camera_upper_region_height_limit!.rodata:0x2a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_2A4"
+    },
+    {
+      "symbol": "dry_lagoon_camera_upper_region_max_x!.rodata:0x298",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_298"
+    },
+    {
+      "symbol": "dry_lagoon_camera_front_region_z_limit!.rodata:0x280",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_280"
+    },
+    {
+      "symbol": "dry_lagoon_camera_front_region_x_split!.rodata:0x284",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_284"
+    },
+    {
+      "symbol": "dry_lagoon_camera_east_region_x_limit!.rodata:0x28c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_28C"
+    },
+    {
+      "symbol": "dry_lagoon_camera_west_region_x_limit!.rodata:0x288",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_288"
+    },
+    {
+      "symbol": "dry_lagoon_camera_central_regions_water_height!.rodata:0x2a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_2A8"
+    },
+    {
+      "symbol": "dry_lagoon_camera_default_water_height!.rodata:0x2ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_rodata_2AC"
+    },
+    {
+      "symbol": "dry_lagoon_minitsubo_float_zero!.rodata:0x278",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_minitsubo_float_zero"
+    }
+  ]
+}

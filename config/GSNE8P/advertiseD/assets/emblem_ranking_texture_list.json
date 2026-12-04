@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "emblemResultCategory4StageCatalog!.data:0x9b8a0",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:4",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_01"
+    },
+    {
+      "symbol": "emblemResultCategory5StageCatalog!.data:0x9b930",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:1",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_02"
+    },
+    {
+      "symbol": "emblemResultCategory6StageCatalog!.data:0x9b954",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:31",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_03"
+    },
+    {
+      "symbol": "emblemResultCategory7StageCatalog!.data:0x9bdb0",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:31",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_04"
+    },
+    {
+      "symbol": "emblemResultCategory8StageCatalog!.data:0x9c20c",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:1",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_05"
+    }
+  ]
+}

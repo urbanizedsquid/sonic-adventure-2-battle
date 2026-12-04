@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "wood_container_collision_shapes!.data:0x15fa28",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_wood_container_collision_shapes"
+    },
+    {
+      "symbol": "wood_container_chunk_polygon_list!.data:0x15eac0",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_lbl_34_data_15EAC0"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_vertex_commands_01!.data:0x15eb6c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_points!.data:0x15ec50",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_points"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_vectors!.data:0x15ecb0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_vectors"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_texcoords!.data:0x15ed10",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_texcoords"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_ginja_materials_01!.data:0x15eda0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_ginja_materials_02!.data:0x15edf0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_byte_stream_01!.data:0x15ee00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_byte_stream_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_byte_stream_02!.data:0x15ee20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_byte_stream_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_model_01_polygon_commands!.data:0x15eed8",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_vertex_commands_02!.data:0x15f088",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_model_02_polygon_commands!.data:0x15f330",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_vertex_commands_03!.data:0x15f438",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_model_03_polygon_commands!.data:0x15f5f0",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_breakable_container_models_vertex_commands_04!.data:0x15f77c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_sonic_breakable_container_models_vertex_commands_04"
+    }
+  ]
+}

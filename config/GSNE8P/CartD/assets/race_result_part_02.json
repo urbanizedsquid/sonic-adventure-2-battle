@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cart_cart_course_gate_resultcart_name!.data:0x2ee0d8",
+      "format": "asset:u8:11",
+      "name": "ASSET_cart_cart_course_gate_resultcart_name"
+    },
+    {
+      "symbol": "cart_cart_course_gate_signed_word!.data:0x2ee120",
+      "format": "asset:s32",
+      "name": "ASSET_cart_cart_course_gate_signed_word"
+    },
+    {
+      "symbol": "cart_cart_course_gate_vectors!.data:0x2ee124",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cart_cart_course_gate_vectors"
+    }
+  ]
+}

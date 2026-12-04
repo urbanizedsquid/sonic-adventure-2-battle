@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_acceleration_step!.data:0x7d4ec",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_acceleration_step"
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+Boss_GolemD/assets/render_objects.c:
+	.data start:0x000BC3C0 end:0x000BD864 align:32
+
+Boss_GolemD/assets/vertex_models.c:
+	.data start:0x000D4638 end:0x000D5134 align:8
+
+Boss_GolemD/assets/ninja_meshes.c:
+	.data       start:0x00000880 end:0x000B9CB8 align:32
+
+
+Boss_GolemD/assets/chunk_models.c:
+	.data start:0x000C3800 end:0x000C5028 align:8
+
+Boss_GolemD/assets/model_resources.c:
+	.data start:0x000C5080 end:0x000C6FDC align:32
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+Boss_GolemD/assets/scene_resources.c:
+	.data start:0x000C6FE0 end:0x000CD68C align:8
+
+
+
+Boss_GolemD/assets/sdk_scene_assets.c:
+	.data start:0x000E3A28 end:0x000F7AE0 align:8
+
+
+
+
+
+
+Boss_GolemD/assets/barrier_textures.c:
+	.data       start:0x000CD690 end:0x000CECAD align:8
+
+
+Boss_GolemD/assets/crash_textures.c:
+	.data start:0x000CFEA8 end:0x000CFFC0 align:8
+
+
+Boss_GolemD/assets/boss_golem_explosion_textures.c:
+	.data start:0x000CFFC0 end:0x000D0068 align:8
+
+Boss_GolemD/assets/glint_textures.c:
+	.data start:0x000D0300 end:0x000D0358 align:8
+
+
+Boss_GolemD/assets/ring_textures.c:
+	.data start:0x000D0520 end:0x000D05C8 align:8
+
+Boss_GolemD/assets/rocket_thrust_textures.c:
+	.data start:0x000D0638 end:0x000D0720 align:8
+
+Boss_GolemD/assets/snow_textures.c:
+	.data start:0x000D07F0 end:0x000D0898 align:8
+
+
+Boss_GolemD/assets/splash_textures.c:
+	.data start:0x000D0960 end:0x000D0A80 align:8
+
+Boss_GolemD/assets/diffuse_geometry.c:
+	.data       start:0x000D24F0 end:0x000D3228 align:8
+
+
+
+
+Boss_GolemD/assets/sikake_18_geometry.c:
+	.data       start:0x000D5EE0 end:0x000D7F20 align:32
+
+STAGE/boss_golem/opaque_explosion.c:
+	.text       start:0x00000000 end:0x00000590
+	.rodata     start:0x00000000 end:0x00000020
+	.data       start:0x00000000 end:0x00000038 align:8
+
+boss/golem/golem_create.c:
+    .text       start:0x00000590 end:0x00000C8C
+    .rodata     start:0x00000020 end:0x00000828
+
+boss/golem/sqrtf.c:
+	.text       start:0x00000C8C end:0x00000D18
+	.rodata     start:0x00000828 end:0x00000838
+
+boss/golem/golem_controller.c:
+	.text       start:0x00000D18 end:0x00002460
+	.rodata     start:0x00000838 end:0x00000848
+
+
+
+
+
+
+
+boss/golem/set_object_catalog.c:
+	.data       start:0x000CECB0 end:0x000CF9E6 align:8
+
+Boss_GolemD/hud_item_texture_registry.c:
+	.data       start:0x000D00C0 end:0x000D02FB align:8
+
+
+
+
+
+boss/golem/hero_body_effect_settings.c:
+	.data       start:0x000001E8 end:0x000003B8 align:8
+
+
+
+
+
+
+boss/golem/tsuchi_yama_texture.c:
+	.data       start:0x000D0AB8 end:0x000D0B50 align:8
+
+boss/golem/activation_trail_texture.c:
+	.data       start:0x000D0B50 end:0x000D0BB0 align:8
+
+
+
+
+
+STAGE/boss_golem/omochao.c:
+	.data       start:0x000FCC48 end:0x000FCF88 align:8
+	.text       start:0x0002B8CC end:0x0003000C
+	.rodata     start:0x00001400 end:0x000014E4
+
+
+
+
+
+
+
+boss/golem/sikake_models_and_textures.c:
+	.data       start:0x000D0BC0 end:0x000D24B0 align:32
+
+
+
+
+
+
+
+STAGE/boss_golem/launcher_with_collision_presets.c:
+	.text       start:0x00032D84 end:0x000349E8
+	.rodata     start:0x000015C8 end:0x00001660
+	.data       start:0x00103080 end:0x00104598 align:32
+
+
+
+Boss_GolemD/assets/omochao_ginja_models.c:
+	.data       start:0x000FA4A0 end:0x000FCC47 align:32
+
+
+boss/golem/arena_texture_names.c:
+	.data       start:0x000B9CC0 end:0x000BC3A4 align:32
+
+boss/golem/opacity_collision_settings.c:
+	.data       start:0x0010A3B0 end:0x0010A440 align:8
+
+
+
+boss/golem/omochao_texture_names.c:
+	.data       start:0x000F80E0 end:0x000FA48C align:8
+
+boss/golem/launcher_texture_names.c:
+	.data       start:0x001008E0 end:0x00100BC8 align:32
+
+
+
+
+
+
+
+
+
+
+boss/golem/arena_camera.c:
+	.rodata     start:0x00000848 end:0x0000087C align:8
+	.text       start:0x00002460 end:0x00003FD4
+	.data       start:0x000003B8 end:0x00000490 align:8
+	.bss start:0x000004E8 end:0x000004F0 align:8
+
+boss/golem/attack_movement.c:
+	.text       start:0x00003FD4 end:0x00005288
+	.rodata     start:0x00000880 end:0x00000910
+	.data       start:0x00000490 end:0x00000518 align:8
+
+boss/golem/body_parts.c:
+	.text       start:0x00005288 end:0x00007AB8
+	.rodata     start:0x00000910 end:0x000009C8
+	.data       start:0x00000518 end:0x00000648 align:8
+	.bss start:0x000004F0 end:0x000005D4 align:8
+
+
+boss/golem/golem_paired_attacks.c:
+	.data       start:0x00000648 end:0x00000880 align:8
+	.text       start:0x00007AB8 end:0x0000A400
+	.rodata     start:0x000009C8 end:0x000009F0
+
+
+boss/golem/arm_lifecycle.c:
+	.text       start:0x0000A400 end:0x0000AAEC
+	.rodata     start:0x000009F0 end:0x00000A10
+
+
+
+boss/golem/arm_callbacks.c:
+	.text       start:0x0000AAEC end:0x0000B218
+	.text       start:0x0000B218 end:0x0000D330
+	.text       start:0x0000D330 end:0x0000D39C
+	.text       start:0x0000D39C end:0x0000D654
+	.data       start:0x000BE780 end:0x000C37F0 align:32
+	.bss        start:0x000005D8 end:0x00000740 align:8
+	.rodata     start:0x00000A10 end:0x00000A6C
+
+
+boss/golem/smoke_and_rumble.c:
+	.text       start:0x0000D654 end:0x0000DAEC
+	.rodata     start:0x00000A70 end:0x00000AAC
+	.data start:0x000C37F0 end:0x000C3800 align:8
+
+STAGE/shared/golem_lift.c:
+	.text       start:0x0000DAEC end:0x0000F15C
+	.rodata     start:0x00000AB0 end:0x00000B10
+	.data       start:0x000C5028 end:0x000C5070 align:8
+	.bss start:0x00000740 end:0x00000744 align:8
+
+
+STAGE/boss_golem/golem_platform.c:
+	.text       start:0x0000F15C end:0x0000F778
+	.rodata     start:0x00000B10 end:0x00000B24
+
+
+
+boss/golem/module.c:
+	.text       start:0x0000F778 end:0x0000F950
+	.text       start:0x0000F950 end:0x00010154
+    .rodata     start:0x00000B28 end:0x00000BF0
+    .data       start:0x000CF9E8 end:0x000CFA08
+	.bss start:0x00000748 end:0x00000768 align:8
+
+boss/boss_golem/contact_shadow_query.c:
+	.text       start:0x00010154 end:0x00010274
+	.text       start:0x00010274 end:0x00014040
+	.rodata     start:0x00000BF0 end:0x00000CDC
+	.data start:0x000CFA08 end:0x000CFA14 align:8
+
+
+STAGE/boss_golem/region_query_with_registry.c:
+	.text       start:0x00014040 end:0x0001416C
+	.rodata     start:0x00000CE0 end:0x00000CEC
+	.bss        start:0x00000B70 end:0x00000B74 align:8
+
+boss/golem/blended_radius_draw.c:
+	.text       start:0x0001416C end:0x00014234
+	.rodata     start:0x00000CF0 end:0x00000CF8
+	.data       start:0x000CFA18 end:0x000CFE4C align:8
+
+STAGE/boss_golem/ef_crash3d.c:
+	.text       start:0x00014234 end:0x00015A08
+	.rodata     start:0x00000CF8 end:0x00000D5C
+	.data       start:0x000CFE50 end:0x000CFEA8 align:8
+	.bss        start:0x00000B80 end:0x00000B88 align:8
+
+common/falling_particle.c:
+	.text       start:0x00015A08 end:0x00015C64
+	.rodata     start:0x00000D60 end:0x00000D88
+
+STAGE/boss_golem/flash_effect_core.c:
+	.text       start:0x00015C64 end:0x000161D8
+	.rodata     start:0x00000D88 end:0x00000DC0
+	.data       start:0x000D0068 end:0x000D00BC align:8
+
+common/item_icons.c:
+	.text       start:0x000161D8 end:0x00016C4C
+	.rodata     start:0x00000DC0 end:0x00000E08
+
+STAGE/boss_golem/spark_particle.c:
+	.text       start:0x00016C4C end:0x00016F58
+	.rodata     start:0x00000E08 end:0x00000E30
+	.data       start:0x000D0358 end:0x000D0390 align:8
+
+STAGE/boss_golem/ring_seed_effect.c:
+	.text       start:0x00016F58 end:0x00017600
+	.rodata     start:0x00000E30 end:0x00000E4C
+	.bss        start:0x00000B88 end:0x00000B90 align:8
+	.data start:0x000D0390 end:0x000D03B0 align:8
+
+
+
+STAGE/boss_golem/flutter_particle.c:
+	.text       start:0x00017600 end:0x00017EB8
+	.rodata     start:0x00000E50 end:0x00000E98
+	.data       start:0x000D03B0 end:0x000D0460 align:8
+
+
+
+
+STAGE/boss_golem/static_collision_tasks.c:
+	.text       start:0x00017EB8 end:0x000181AC
+	.rodata     start:0x00000E98 end:0x00000EA0
+	.data start:0x000D0460 end:0x000D0520 align:8
+
+STAGE/boss_golem/sine_particle.c:
+	.text       start:0x000181AC end:0x00018814
+	.rodata     start:0x00000EA0 end:0x00000ED4
+	.data       start:0x000D05C8 end:0x000D0638 align:8
+
+STAGE/boss_golem/drift_particle_styles.c:
+	.text       start:0x00018814 end:0x00018FE4
+	.rodata     start:0x00000ED8 end:0x00000F14
+	.data       start:0x000D0720 end:0x000D0790 align:8
+
+STAGE/boss_golem/collision_marker.c:
+	.text       start:0x00018FE4 end:0x00019154
+	.data       start:0x000D0790 end:0x000D07F0
+
+STAGE/boss_golem/snow_particle.c:
+	.text       start:0x00019154 end:0x00019B6C
+	.rodata     start:0x00000F18 end:0x00000F58
+	.data       start:0x000D0898 end:0x000D0948 align:8
+
+common/randomized_particle.c:
+	.text       start:0x00019B6C end:0x00019F90
+	.rodata     start:0x00000F58 end:0x00000F84
+
+# request83: four-callback lifecycle plus exact typed texture/runtime globals.
+# The 28-byte descriptor prefix and following floats share one data contribution.
+# RO/BSS tail alignment is implicit; no padding objects. W5 golem-trio evidence.
+Boss_GolemD/six_point_particle.c:
+	.text       start:0x00019F90 end:0x0001A798
+	.rodata     start:0x00000F88 end:0x00000FAC
+	.data       start:0x000D0A80 end:0x000D0AB8
+	.bss        start:0x00000B90 end:0x00000B9C
+
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001A798 end:0x0001A954
+	.rodata     start:0x00000FB0 end:0x00000FD8
+
+common/drifting_particle.c:
+	.text       start:0x0001A954 end:0x0001AD04
+	.rodata     start:0x00000FD8 end:0x00001008
+
+STAGE/boss_golem/stage_message_files.c:
+	.text       start:0x0001AD04 end:0x0001AEA8
+	.data start:0x000D0BB0 end:0x000D0BC0 align:8
+
+
+Boss_GolemD/triple_spring.c:
+	.text       start:0x0001AEA8 end:0x0001B344
+	.rodata     start:0x00001008 end:0x00001024
+
+STAGE/boss_golem/dash_pad_cached_model.c:
+	.text       start:0x0001B344 end:0x0001B7CC
+	.rodata     start:0x00001028 end:0x00001044
+	.data       start:0x000D24B0 end:0x000D24F0 align:8
+	.bss        start:0x00000BA0 end:0x00000BA4 align:8
+
+STAGE/shared/mobile_land_repeat/mobile_land_repeat.c:
+	.text       start:0x0001B7CC end:0x0001B868
+	.text       start:0x0001B868 end:0x0001BCEC
+	.rodata     start:0x00001048 end:0x00001064
+
+
+
+STAGE/boss_golem/bunchin.c:
+	.text       start:0x0001BCEC end:0x0001BEE8
+	.text       start:0x0001BEE8 end:0x0001D344
+	.rodata     start:0x00001068 end:0x000010AC
+	.data       start:0x000D4518 end:0x000D45D8 align:8
+	.bss        start:0x00000BA8 end:0x00000BAC align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001D344 end:0x0001D6F8
+	.rodata     start:0x000010B0 end:0x000010D0
+
+boss/golem/iron_container.c:
+	.text       start:0x0001D6F8 end:0x0001E310
+	.rodata     start:0x000010D0 end:0x00001118
+	.bss        start:0x00000BB0 end:0x00000BB4 align:8
+
+STAGE/boss_golem/wood_container.c:
+	.text       start:0x0001E310 end:0x0001F154
+	.rodata     start:0x00001118 end:0x0000116C
+	.bss        start:0x00000BB8 end:0x00000BBC align:8
+
+common/ring_placement.c:
+	.text       start:0x0001F154 end:0x0001FAA4
+	.rodata     start:0x00001170 end:0x00001184
+
+
+STAGE/boss_golem/placement_target_collision_queue.c:
+	.text       start:0x000204A8 end:0x00020ECC
+	.rodata     start:0x000011A8 end:0x000011C8
+	.data       start:0x000D7F20 end:0x000D7F68 align:8
+	.bss        start:0x00000BC8 end:0x00001210 align:8
+
+
+
+boss/golem/particle_emitter_registry.c:
+	.text       start:0x00020ECC end:0x000218A0
+	.rodata     start:0x000011C8 end:0x000011F8
+	.data       start:0x000D7F68 end:0x000D7FE4
+
+Boss_GolemD/assets/sikake_09_textures.c:
+	.data start:0x000D7FE8 end:0x000D8020 align:8
+
+
+
+Boss_GolemD/assets/sikake_01_geometry.c:
+	.data start:0x000DE6C8 end:0x000E0030 align:8
+
+
+
+
+
+STAGE/boss_golem/emerald.c:
+	.text       start:0x000218A0 end:0x000246B0
+	.rodata     start:0x000011F8 end:0x00001250
+	.data       start:0x000D8020 end:0x000D8D98 align:8
+	.bss        start:0x00001210 end:0x00001214 align:8
+
+
+
+STAGE/boss_golem/goal_ring.c:
+	.text       start:0x000246B0 end:0x000259CC
+	.rodata     start:0x00001250 end:0x000012A8
+	.data       start:0x000D8D98 end:0x000DE6C8 align:8
+	.bss        start:0x00001218 end:0x0000121C align:8
+
+STAGE/boss_golem/rotating_platform.c:
+	.text       start:0x000259CC end:0x00026538
+	.rodata     start:0x000012A8 end:0x000012D0
+	.data start:0x000E0030 end:0x000E0114 align:8
+	.bss        start:0x00001220 end:0x00001224 align:8
+
+STAGE/boss_golem/ground_item_controller.c:
+	.text       start:0x00026538 end:0x000276E0
+	.rodata     start:0x000012D0 end:0x00001308
+	.bss        start:0x00001228 end:0x0000122C align:8
+
+
+
+Boss_GolemD/item_runtime.c:
+	.text       start:0x000276E0 end:0x0002825C
+	.data start:0x000E1100 end:0x000E1B98 align:8
+	.rodata     start:0x00001308 end:0x00001340
+
+Boss_GolemD/assets/sikake_23_geometry.c:
+	.data       start:0x000E24F0 end:0x000E3A28 align:8
+
+
+
+
+STAGE/boss_golem/floating_reward_with_grants.c:
+	.text       start:0x00028388 end:0x00029058
+	.data       start:0x000E1B98 end:0x000E24F0
+	.rodata     start:0x00001348 end:0x0000138C
+
+common/floating_reward.c:
+	.text       start:0x0002825C end:0x00028388
+	.rodata     start:0x00001340 end:0x00001344
+
+
+
+STAGE/boss_golem/upgrade_item.c:
+	.data       start:0x000F7AE0 end:0x000F80E0
+	.text       start:0x00029058 end:0x0002B1A8
+	.rodata     start:0x00001390 end:0x00001400
+	.bss        start:0x00001230 end:0x00001238 align:8
+
+
+
+
+STAGE/boss_golem/fragment_collapse.c:
+	.text       start:0x0003000C end:0x00030AD8
+	.rodata     start:0x000014E8 end:0x00001530
+	.bss        start:0x00001248 end:0x00001250 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00030B34 end:0x00032D84
+	.rodata     start:0x00001530 end:0x000015C8
+	.data       start:0x000FF440 end:0x001008E0
+	.bss        start:0x00001250 end:0x00001260
+
+
+Boss_GolemD/assets/sikake_model_set.c:
+	.data start:0x001045A0 end:0x00107408 align:32
+
+
+Boss_GolemD/assets/sikake_25_geometry.c:
+	.data start:0x00109A60 end:0x0010A3B0 align:8
+
+
+common/switch_movable.c:
+	.text       start:0x000349E8 end:0x0003648C
+	.rodata     start:0x00001660 end:0x000016F0
+
+common/object_kind_shadow.c:
+	.text       start:0x00036698 end:0x00036914
+	.rodata     start:0x000016F0 end:0x0000170C
+
+boss/common/movable_task_lifecycle.c:
+	.text       start:0x00036914 end:0x00036C60
+	.data       start:0x00107520 end:0x00107700 align:8
+
+
+
+
+
+
+
+STAGE/boss_golem/savepoint.c:
+	.text       start:0x00036C60 end:0x00037CF0
+	.rodata     start:0x00001710 end:0x00001744
+	.data       start:0x00109A10 end:0x00109A5C
+	.bss        start:0x00001260 end:0x00001264 align:8
+
+common/opacity_chunk_task/opacity_chunk.c:
+	.text       start:0x00037CF0 end:0x00037F20
+	.rodata     start:0x00001748 end:0x0000174C
+
+
+Boss_GolemD/soap_switch.c:
+	.text       start:0x00037F20 end:0x0003810C
+
+OBJECT/o_spring.c:
+	.text       start:0x0003810C end:0x00039230
+	.rodata     start:0x00001750 end:0x000017AC
+	.bss        start:0x00001268 end:0x0000126C
+
+STAGE/boss_golem/smoke_effect.c:
+	.text       start:0x00039230 end:0x0003AE44
+	.rodata     start:0x000017B0 end:0x0000182C
+	.data       start:0x0010A440 end:0x0010CD66 align:32
+
+boss/golem/bouncing_switch_dispatch.c:
+	.text       start:0x0003AE44 end:0x0003AEBC
+	.text       start:0x0003AEBC end:0x0003AF08
+
+
+STAGE/boss_golem/bouncing_switch.c:
+	.text       start:0x0003AF08 end:0x0003C200
+	.rodata     start:0x00001830 end:0x000018B0
+	.data start:0x0010DD10 end:0x0010DD60 align:8
+
+common/chunk_prop.c:
+	.text       start:0x0003C468 end:0x0003C5C8
+	.rodata     start:0x000018B0 end:0x000018B4
+
+
+STAGE/boss_golem/timed_burst.c:
+	.text       start:0x0003C5C8 end:0x0003DB38
+	.rodata     start:0x000018B8 end:0x00001974
+	.data       start:0x001101E0 end:0x0011021B
+	.bss        start:0x00001270 end:0x00001274 align:8
+
+Boss_GolemD/assets/boss_gauge_textures.c:
+	.data start:0x00110220 end:0x00110388 align:8
+
+
+
+boss/golem/task_work.c:
+    .text       start:0x0003DB38 end:0x0003DCD4
+
+STAGE/boss_golem/boss_gauge_config.c:
+	.text       start:0x0003DCD4 end:0x0003E638
+	.rodata     start:0x00001978 end:0x000019E0
+	.data       start:0x00110388 end:0x001103B8 align:8
+
+common/golem_camera_position.c:
+	.text       start:0x0003E638 end:0x0003E66C
+
+boss/golem/omochao_hint_spawn.c:
+	.text       start:0x0003E66C end:0x0003E728
+	.rodata     start:0x000019E0 end:0x000019E8
+
+STAGE/boss_golem/boss_title.c:
+	.text       start:0x0003E728 end:0x0003FDDC
+	.rodata     start:0x000019E8 end:0x00001AD4
+	.data       start:0x001103B8 end:0x001103C6
+	.bss        start:0x00001278 end:0x00001280 align:8
+
+Boss_GolemD/stage_services.c:
+	.text       start:0x0002B1A8 end:0x0002B8CC
+
+# Shared stage resource lifecycle and command processing.
+STAGE/boss_golem/stage_render_resources_with_file_state.c:
+	.text       start:0x0001FAA4 end:0x000204A8
+	.rodata     start:0x00001188 end:0x000011A8
+	.bss        start:0x00000BC0 end:0x00000BC4 align:8
+
+# Parent-owned collision lifecycle.
+STAGE/boss_golem/switch_movable.c:
+	.text        start:0x0003648C end:0x00036698
+	.data start:0x001074C0 end:0x00107520 align:8
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00030AD8 end:0x00030B34
+
+common/switch_state_utilities.c:
+	.text       start:0x0003C200 end:0x0003C468
+
+Boss_GolemD/assets/chunk_model_and_texture_data.c:
+	.data       start:0x00107700 end:0x00109A10 align:8
+
+
+
+Boss_GolemD/assets/chunk_geometry_and_textures.c:
+	.data start:0x000D3240 end:0x000D4518 align:32
+
+
+
+Boss_GolemD/assets/model_chunk_streams.c:
+	.data start:0x0010DD60 end:0x0010E2B8 align:8
+
+
+Boss_GolemD/assets/motion_chunk_root.c:
+	.data start:0x00100BC8 end:0x00103080 align:8
+
+
+
+
+
+
+Boss_GolemD/assets/chunk_texture_keys.c:
+	.data       start:0x000D45D8 end:0x000D4638 align:8
+
+
+Boss_GolemD/assets/fragment_collapse_display_lists.c:
+	.data       start:0x000FE2E0 end:0x000FF440 align:32
+
+Boss_GolemD/assets/arena_platform_display_streams.c:
+	.data       start:0x000E0120 end:0x000E10FD align:32
+
+
+
+
+Boss_GolemD/assets/object_effect_texture_names.c:
+	.data       start:0x000D5140 end:0x000D5EC8 align:32
+
+
+Boss_GolemD/assets/timed_burst_texture_list.c:
+	.data       start:0x0010E2B8 end:0x001101E0 align:8
+
+
+Boss_GolemD/assets/fragment_collapse_models.c:
+	.data start:0x000FCFA0 end:0x000FE2DC align:32
+
+Boss_GolemD/assets/ginja_and_particle_settings.c:
+	.data start:0x0010CD68 end:0x0010DD10 align:8
+
+Boss_GolemD/assets/arena_wall_positions_and_colors.c:
+	.data start:0x000BDA60 end:0x000BE76C align:32
+
+Boss_GolemD/assets/arena_landtable.c:
+	.data start:0x000BD868 end:0x000BDA58 align:8
+
+Boss_GolemD/assets/switch_control_data.c:
+	.data start:0x00107408 end:0x001074C0 align:8
+
+
+
+
+
+Boss_GolemD/assets/title_and_texture_registry.c:
+	.data       start:0x00000038 end:0x000001E8 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Boss_GolemD/assets/arena_splash_names.c:
+	.data start:0x000D0948 end:0x000D095F align:8
+
+
+
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/capture_registry_storage.c:
+	.bss        start:0x00000768 end:0x00000B70 align:8
+
+
+Boss_GolemD/assets/object_fog_state.c:
+	.bss        start:0x00000B78 end:0x00000B7C align:8
+
+Boss_GolemD/assets/golem_joint_state.c:
+	.bss start:0x00000000 end:0x000004E4 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Boss_GolemD/assets/omochao_actor_state.c:
+	.bss        start:0x00001238 end:0x00001248 align:8

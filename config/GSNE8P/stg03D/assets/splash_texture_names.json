@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "BigSplashFadeMultiplier!.data:0xd99d0",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFadeMultiplier"
+    },
+    {
+      "symbol": "BigSplashFirstFrameOpacity!.data:0xd99d8",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFirstFrameOpacity"
+    },
+    {
+      "symbol": "BigSplashFrameStep!.data:0xd99c8",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFrameStep"
+    },
+    {
+      "symbol": "BigSplashHeightScale!.data:0xd99c4",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashHeightScale"
+    },
+    {
+      "symbol": "BigSplashInitialOpacity!.data:0xd99cc",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashInitialOpacity"
+    },
+    {
+      "symbol": "BigSplashOpacityStep!.data:0xd99d4",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashOpacityStep"
+    }
+  ]
+}

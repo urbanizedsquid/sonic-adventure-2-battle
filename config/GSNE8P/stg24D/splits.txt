@@ -1,0 +1,905 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+stg24D/assets/activation_trail_settings.c:
+	.data       start:0x00090B60 end:0x00090BA8 align:8
+
+
+
+
+
+
+
+
+
+stg24D/assets/bullet_task_names.c:
+	.data       start:0x000C4E18 end:0x000C4E38 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg24_eternalengine/snow_particle.c:
+	.text       start:0x0001ADD8 end:0x0001B058
+	.text       start:0x0001B058 end:0x0001BA70
+	.data       start:0x0007BF08 end:0x0007C1B8 align:8
+	.rodata     start:0x00000970 end:0x000009B0
+
+
+
+stg24D/assets/eternal_engine_emerald_scene_names.c:
+	.data       start:0x00085498 end:0x000854E0 align:8
+
+stg24D/assets/expanding_projectile_models_and_textures.c:
+	.data       start:0x000C4E38 end:0x000C5408 align:8
+
+
+
+
+
+
+
+stg24D/assets/ground_monitor_runtime_assets.c:
+	.data       start:0x0008E590 end:0x0008F150 align:16
+
+
+
+stg24D/assets/interaction_messages.c:
+	.data       start:0x00092950 end:0x000929E8 align:8
+
+stg24D/assets/item_icon_registry_resources.c:
+	.data       start:0x0007B778 end:0x0007BA98 align:8
+
+
+
+
+
+stg24D/assets/land_and_poison_tables.c:
+	.data       start:0x00049518 end:0x0004A674 align:8
+
+
+
+
+
+
+stg24D/assets/omochao_fallback_message.c:
+	.data       start:0x0008BC70 end:0x0008BCA8 align:8
+
+
+
+
+
+stg24D/assets/placement_target_settings.c:
+	.data       start:0x00084610 end:0x00084664 align:8
+
+
+
+
+
+stg24D/assets/scene_background_textures.c:
+	.data       start:0x00079C80 end:0x00079E50 align:32
+	.bss        start:0x00000638 end:0x00000678 align:8
+
+stg24D/assets/scene_ginja_and_miu_resources.c:
+	.data       start:0x0007A1E0 end:0x0007AD34 align:32
+
+
+stg24D/assets/scene_planar_geometry.c:
+	.data       start:0x00079E60 end:0x0007A1C8 align:32
+
+
+stg24D/assets/sikake_47_model.c:
+	.data       start:0x000BDD08 end:0x000BE034 align:8
+
+stg24D/assets/sikake_prop_models.c:
+	.data       start:0x000BA1E0 end:0x000BBB60 align:8
+
+
+
+
+stg24D/assets/spinning_particle_and_activation_trail.c:
+	.data       start:0x0007C280 end:0x0007C38D align:8
+
+
+
+
+
+
+
+STAGE/stg24_eternalengine/enemy_bomb.c:
+	.data       start:0x000C3B98 end:0x000C4A90 align:8
+	.text       start:0x00048DB0 end:0x0004A82C
+	.rodata     start:0x000015E8 end:0x0000167C
+	.bss        start:0x00000D88 end:0x00000D8C align:8
+
+stg24D/assets/switch_collision_and_motion.c:
+	.data       start:0x000C1888 end:0x000C1934 align:8
+
+
+
+
+stg24D/assets/upgrade_item_records.c:
+	.data       start:0x000A7FD8 end:0x000A864F align:8
+
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x0002C4E0 end:0x0002D05C
+	.text       start:0x0002D05C end:0x0002D188
+	.data       start:0x0008F150 end:0x0008F178
+	.rodata     start:0x00000E48 end:0x00000E84
+
+stg24D/assets/ring_group_textures.c:
+	.data       start:0x0007BC98 end:0x0007BD40
+
+STAGE/stg24_eternalengine/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x0007C3A0 end:0x0007E080 align:32
+
+
+STAGE/stg24_eternalengine/assets/ginja_ring_and_sikake_models.c:
+	.data       start:0x0008D700 end:0x0008E590 align:32
+
+
+STAGE/stg24_eternalengine/assets/ginja_and_particle_settings.c:
+	.data       start:0x000C08E0 end:0x000C1888 align:8
+
+
+
+stg24D/assets/render_objects.c:
+	.data start:0x000BBB60 end:0x000BD3C0 align:32
+
+
+
+
+
+
+stg24D/assets/ginja_geometry.c:
+	.data start:0x00055500 end:0x000575E8 align:32
+
+stg24D/assets/ginja_scene_assets.c:
+	.data       start:0x000BE040 end:0x000C0800 align:32
+
+
+# Ninja model, motion, and resource definitions.
+stg24D/assets/vertex_resources.c:
+	.data start:0x00041000 end:0x00043DA4 align:8
+
+
+
+STAGE/stg24_eternalengine/hatch_air.c:
+	.data       start:0x00000000 end:0x0000004D align:8
+	.text       start:0x00000000 end:0x000008BC
+	.rodata     start:0x00000000 end:0x00000040
+
+stg24D/assets/scene_geometry.c:
+	.data start:0x00000060 end:0x00040FFC align:32
+
+stg24D/assets/scene_land_table.c:
+	.data start:0x00043DA8 end:0x00049514 align:8
+
+
+stg24D/assets/miu_chunk_basic_models.c:
+	.data start:0x0004A680 end:0x0004E888 align:32
+
+stg24D/assets/et64_mixed_models.c:
+	.data       start:0x0004E8A0 end:0x0004F9F8 align:32
+
+
+
+stg24D/assets/miu_scene_models_secondary.c:
+	.data       start:0x00051940 end:0x00055460 align:32
+
+
+stg24D/assets/miu_model_group.c:
+	.data start:0x00057600 end:0x00058FF4 align:32
+
+
+
+
+stg24D/assets/miu_mixed_models.c:
+	.data       start:0x00067FA0 end:0x0006C7E4 align:32
+
+
+stg24D/assets/miu_diffuse_model_pair.c:
+	.data       start:0x0006C800 end:0x0006D4D0 align:32
+
+
+
+
+stg24D/assets/miu_model_set.c:
+	.data       start:0x000716A0 end:0x00074110 align:32
+
+
+stg24D/assets/transform_motion_keys.c:
+	.data start:0x00074128 end:0x00074F14 align:8
+
+stg24D/assets/barrier_texture_names.c:
+	.data start:0x00074F18 end:0x00076605 align:8
+
+
+
+
+
+
+STAGE/stg24_eternalengine/step.c:
+	.text       start:0x000008BC end:0x00001F50
+	.rodata     start:0x00000040 end:0x00000090
+
+STAGE/stg24_eternalengine/bridge.c:
+	.text       start:0x00001F50 end:0x00002C28
+	.rodata     start:0x00000090 end:0x000000C8
+
+STAGE/stg24_eternalengine/breakable_beacon.c:
+	.data       start:0x0004FA00 end:0x00051928 align:32
+	.text       start:0x00002C28 end:0x000037D4
+	.rodata     start:0x000000C8 end:0x000000EC align:8
+
+common/capsule_bomb.c:
+	.text       start:0x000037D4 end:0x00004688
+	.rodata     start:0x000000F0 end:0x00000150
+	.data       start:0x00055460 end:0x000554E7 align:8
+
+STAGE/stg24_eternalengine/o_eecont.c:
+	.text       start:0x00004688 end:0x00004AD0
+	.rodata     start:0x00000150 end:0x00000168
+
+STAGE/stg24_eternalengine/kazobj_setup.c:
+	.text       start:0x00004AD0 end:0x00004DFC
+	.rodata     start:0x00000168 end:0x00000178
+
+
+
+
+STAGE/stg24_eternal_engine/sum_platform_harmonics.c:
+	.text       start:0x00004DFC end:0x00007108
+	.rodata     start:0x00000178 end:0x0000020C
+	.data       start:0x00059000 end:0x00067F98 align:32
+
+STAGE/stg24_eternalengine/hatch.c:
+	.text       start:0x00007108 end:0x00008810
+	.rodata     start:0x00000210 end:0x00000288
+
+STAGE/stg24_eternalengine/lift_platform.c:
+	.text       start:0x00008810 end:0x00009D78
+	.rodata     start:0x00000288 end:0x000002E0
+
+STAGE/stg24/tinted_stage_prop.c:
+	.text       start:0x00009D78 end:0x0000A354
+	.rodata     start:0x000002E0 end:0x00000310
+
+
+common/sliding_panel.c:
+	.text       start:0x0000A354 end:0x0000B2DC
+	.rodata     start:0x00000310 end:0x00000360
+	.data       start:0x0006D4E0 end:0x00071694 align:32
+
+STAGE/stg24_eternalengine/o_tank.c:
+	.text       start:0x0000B2DC end:0x0000BD50
+	.rodata     start:0x00000360 end:0x000003B4
+
+STAGE/stg24_eternalengine/rumble_sequence.c:
+	.text       start:0x0000BD50 end:0x0000C1DC
+	.rodata     start:0x000003B8 end:0x000003C0
+	.data       start:0x00074110 end:0x00074128 align:8
+
+
+
+
+
+
+STAGE/stg24_eternalengine/stage_environment.c:
+	.bss        start:0x00000000 end:0x00000230 align:8
+	.data       start:0x00076608 end:0x00079C80 align:8
+	.text start:0x0000C1DC end:0x0000D28C
+	.rodata     start:0x000003C0 end:0x000004F0 align:8
+
+
+
+STAGE/stg24_eternalengine/ditch.c:
+	.text       start:0x0000D28C end:0x0000D678
+	.rodata     start:0x000004F0 end:0x00000528
+
+
+STAGE/stg24_eternal_engine/o_lazer.c:
+	.text       start:0x0000D678 end:0x0000E12C
+	.rodata     start:0x00000528 end:0x00000568
+
+STAGE/stg24_eternalengine/contact_capture_trail.c:
+	.text       start:0x0000E4AC end:0x00013334
+	.rodata     start:0x00000568 end:0x0000067C
+	.data       start:0x0007AD40 end:0x0007ADF8 align:8
+
+
+STAGE/stg24_eternalengine/flash_effect.c:
+	.data       start:0x0007B3E0 end:0x0007B4E0 align:8
+	.text       start:0x00016274 end:0x000168D0
+	.rodata     start:0x00000750 end:0x00000788
+
+stg24D/assets/item_icon_textures.c:
+	.data start:0x0007B4E0 end:0x0007B71B align:8
+
+stg24D/assets/kiran_textures.c:
+	.data start:0x0007B720 end:0x0007B778 align:8
+
+
+
+STAGE/stg24_eternalengine/gravity_query_registry.c:
+	.text       start:0x00013334 end:0x000133D8
+
+common/region_query.c:
+	.text       start:0x000133D8 end:0x00013504
+	.rodata     start:0x00000680 end:0x0000068C
+
+STAGE/stg24_eternalengine/scaled_effect_model.c:
+	.text       start:0x00013504 end:0x000135CC
+	.rodata     start:0x00000690 end:0x00000698
+
+STAGE/stg24_eternal_engine/ef_crash3d_extended.c:
+	.text       start:0x000135CC end:0x00015A50
+	.rodata     start:0x00000698 end:0x000006FC
+	.data       start:0x0007B230 end:0x0007B298 align:8
+
+STAGE/stg24/earth_shake.c:
+	.text       start:0x00015A50 end:0x00016018
+	.rodata     start:0x00000700 end:0x00000728
+	.data       start:0x0007B298 end:0x0007B3A0 align:8
+
+STAGE/stg24_eternalengine/falling_particle.c:
+	.text       start:0x00016018 end:0x00016274
+	.rodata     start:0x00000728 end:0x00000750
+	.data       start:0x0007B3A0 end:0x0007B3E0 align:8
+
+
+common/item_icons.c:
+	.text       start:0x000168D0 end:0x00017344
+	.rodata     start:0x00000788 end:0x000007D0
+
+common/spark_particle.c:
+	.text       start:0x00017344 end:0x00017650
+	.rodata     start:0x000007D0 end:0x000007F8
+
+STAGE/stg24_eternal_engine/stage_fog_with_manager.c:
+	.text       start:0x00017650 end:0x00017DA0
+	.rodata     start:0x000007F8 end:0x00000820
+
+
+common/lens_flare.c:
+	.text       start:0x00017DA0 end:0x00018630
+	.rodata     start:0x00000820 end:0x00000864
+
+STAGE/stg24_eternalengine/ring_seed_effect.c:
+	.text       start:0x00018630 end:0x00018CD8
+	.rodata     start:0x00000868 end:0x00000884
+
+STAGE/stg24_eternalengine/smoke_particle.c:
+	.text       start:0x00018CD8 end:0x00019BFC
+	.rodata     start:0x00000888 end:0x000008F0
+	.data       start:0x0007BA98 end:0x0007BBA8
+
+stg24D/assets/rocket_thrust_textures.c:
+	.data start:0x0007BDC0 end:0x0007BE98 align:8
+
+
+
+
+
+STAGE/stg24_eternalengine/collision_volume.c:
+	.text       start:0x00019BFC end:0x00019FA0
+	.rodata     start:0x000008F0 end:0x000008F8
+	.data       start:0x0007BBA8 end:0x0007BC98 align:8
+
+STAGE/stg24_eternalengine/sine_particle.c:
+	.text       start:0x00019FA0 end:0x0001A608
+	.rodata     start:0x000008F8 end:0x0000092C
+	.data       start:0x0007BD40 end:0x0007BDC0 align:8
+
+STAGE/stg24_eternal_engine/drift_particle.c:
+	.text       start:0x0001A608 end:0x0001ADD8
+	.rodata     start:0x00000930 end:0x0000096C
+	.data       start:0x0007BE98 end:0x0007BF08 align:8
+
+
+
+STAGE/stg24_eternalengine/randomized_particle.c:
+	.text       start:0x0001BA70 end:0x0001BE94
+	.rodata     start:0x000009B0 end:0x000009DC
+	.data       start:0x0007C1B8 end:0x0007C228 align:8
+
+stg24D/six_point_particle.c:
+	.text       start:0x0001BE94 end:0x0001C69C
+	.rodata     start:0x000009E0 end:0x00000A04 align:8
+	.data       start:0x0007C228 end:0x0007C260
+	.bss        start:0x00000678 end:0x00000684
+
+stg24D/assets/tsuchi_yama_texture_names.c:
+	.data start:0x0007C260 end:0x0007C280 align:8
+
+
+stg24D/assets/mobile_land_models.c:
+	.data       start:0x0007E080 end:0x0007EA08
+
+
+stg24D/assets/bunchin_models.c:
+	.data start:0x0007EA20 end:0x0007FDB4 align:32
+
+
+
+
+
+
+stg24D/assets/sikake_20_21_models.c:
+	.data       start:0x000818E0 end:0x000825C8 align:32
+
+stg24D/assets/breakable_container_models.c:
+	.data       start:0x000825E0 end:0x00084610 align:32
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001C69C end:0x0001C858
+	.rodata     start:0x00000A08 end:0x00000A30
+
+OBJECT/wphole.c:
+	.text       start:0x0001C858 end:0x0001D898
+	.rodata     start:0x00000A30 end:0x00000A80
+
+common/stage_message_files_with_dense_tables.c:
+	.text       start:0x0001D898 end:0x0001DBD8
+
+
+
+STAGE/stg24_eternalengine/launch_platform.c:
+	.bss        start:0x00000688 end:0x00000690 align:8
+	.text       start:0x0001DBD8 end:0x0001E598
+	.text       start:0x0001E598 end:0x0001EA1C
+	.rodata     start:0x00000A80 end:0x00000ADC
+	.text       start:0x0001EA1C end:0x0001EC18
+
+
+
+common/bunchin/bunchin_platform.c:
+	.text       start:0x0001EC18 end:0x00020074
+	.rodata     start:0x00000AE0 end:0x00000B24
+
+STAGE/stg24_eternalengine/chao_key.c:
+	.data       start:0x0007FDB8 end:0x00080628 align:8
+	.text       start:0x00020074 end:0x00020B34
+	.rodata     start:0x00000B28 end:0x00000B74
+
+STAGE/stg24_eternal_engine/o_chaopipe.c:
+	.text       start:0x00020B34 end:0x00020EE8
+	.rodata     start:0x00000B78 end:0x00000B98
+	.data       start:0x00080628 end:0x00081124 align:8
+
+STAGE/stg24_eternalengine/falling_reward_box.c:
+	.text       start:0x00020EE8 end:0x00021858
+	.rodata     start:0x00000B98 end:0x00000BE0
+	.data       start:0x00081140 end:0x000818D0 align:32
+
+common/iron_container.c:
+	.text       start:0x00021858 end:0x00022470
+	.rodata     start:0x00000BE0 end:0x00000C28
+
+OBJECT/shared/wood_container/wood_container.c:
+	.text       start:0x00022470 end:0x000232B4
+	.rodata     start:0x00000C28 end:0x00000C7C
+	.bss start:0x000006B0 end:0x000006B4 align:8
+
+common/ring_placement.c:
+	.text       start:0x000232B4 end:0x00023C04
+	.rodata     start:0x00000C80 end:0x00000C94
+
+
+STAGE/shared/placement_target_registry.c:
+	.text       start:0x00024608 end:0x000251E4
+	.rodata     start:0x00000CB8 end:0x00000CD8
+	.bss        start:0x000006C0 end:0x00000D08 align:8
+
+
+
+STAGE/stg24_eternalengine/particle_emitter.c:
+	.text       start:0x000251E4 end:0x00025BB8
+	.rodata     start:0x00000CD8 end:0x00000D08
+	.data       start:0x00084668 end:0x000846E4
+
+stg24D/assets/collectible_models.c:
+	.data       start:0x000846E8 end:0x00085440 align:8
+
+stg21D/assets/emerald_transform_labels.c:
+	.data       start:0x00085440 end:0x00085468
+
+stg21D/assets/collectible_collision.c:
+	.data start:0x00085468 end:0x00085498 align:8
+
+
+
+
+
+STAGE/stg24_eternal_engine/floating_reward_with_grants.c:
+	.text       start:0x0002D188 end:0x0002DE58
+	.data start:0x0008F178 end:0x0008FAD0 align:8
+	.rodata     start:0x00000E88 end:0x00000ECC
+
+
+
+
+stg24D/assets/sikake_22_31_32_models.c:
+	.data       start:0x0008FAE0 end:0x0009049C align:32
+
+stg24D/assets/solid_motion_model.c:
+	.data start:0x000904A0 end:0x00090B5D align:8
+
+stg24D/assets/interaction_models.c:
+	.data start:0x00090BC0 end:0x00092950 align:32
+
+stg24D/assets/upgrade_item_model.c:
+	.data       start:0x000929E8 end:0x00093C38 align:8
+
+
+stg24D/assets/upgrade_item_models.c:
+	.data       start:0x00093C38 end:0x000A7FD6 align:8
+
+
+
+OBJECT/shared/emerald_with_pickup/emerald.c:
+	.text       start:0x00025BB8 end:0x000289C8
+	.rodata     start:0x00000D08 end:0x00000D60
+
+
+STAGE/stg24_eternalengine/goal_ring_with_model_bank.c:
+	.text       start:0x000289C8 end:0x00029CE4
+	.rodata     start:0x00000D60 end:0x00000DB8
+	.data       start:0x000854E0 end:0x0008ADC8 align:8
+
+
+
+common/message_file_cache.c:
+	.text       start:0x00029CE4 end:0x00029DAC
+
+STAGE/stg24_eternalengine/hint_box.c:
+	.text       start:0x00029DAC end:0x0002A7CC
+	.rodata     start:0x00000DB8 end:0x00000DE4
+	.data start:0x0008ADC8 end:0x0008BC70 align:8
+
+STAGE/stg24_eternal_engine/rotating_platform_external_state.c:
+	.text       start:0x0002A7CC end:0x0002B338
+	.rodata     start:0x00000DE8 end:0x00000E10
+	.data       start:0x0008BCA8 end:0x0008D6F4 align:8
+
+STAGE/shared/ground_item_controller.c:
+	.text       start:0x0002B338 end:0x0002C4E0
+	.rodata     start:0x00000E10 end:0x00000E48
+
+
+
+
+
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x0002DE58 end:0x0002E80C
+	.rodata     start:0x00000ED0 end:0x00000F1C
+
+common/triggered_solid_motion.c:
+	.text       start:0x0002E80C end:0x0002F228
+	.rodata     start:0x00000F20 end:0x00000F54
+
+stg24D/conditional_item.c:
+	.text       start:0x0002F228 end:0x0002F440
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002F440 end:0x000303B4
+	.rodata     start:0x00000F58 end:0x00000F88
+
+common/conditional_spring.c:
+	.text       start:0x000303B4 end:0x000306E8
+
+common/activation_field.c:
+	.text       start:0x000306E8 end:0x00031904
+	.rodata     start:0x00000F88 end:0x00000FB0
+
+common/stage_interaction.c:
+	.text       start:0x00031904 end:0x00032368
+	.rodata     start:0x00000FB0 end:0x00000FE0
+
+STAGE/shared/upgrade_item.c:
+	.text       start:0x00032368 end:0x000344B8
+	.rodata     start:0x00000FE0 end:0x00001050
+
+STAGE/stg24_eternal_engine/omochao_fallback_dialogue.c:
+	.text       start:0x000344B8 end:0x00034ED0
+	.text       start:0x00034ED0 end:0x000392DC
+	.rodata     start:0x00001050 end:0x00001134
+	.data       start:0x000A8660 end:0x000AD4E4 align:32
+
+
+STAGE/stg24_eternalengine/fragment_collapse.c:
+	.text       start:0x000392DC end:0x00039DA8
+	.rodata     start:0x00001138 end:0x00001180
+	.data       start:0x000AD500 end:0x000AF9A0 align:32
+
+OBJECT/o_ring.c:
+	.text       start:0x00039E04 end:0x0003C0C0
+	.rodata     start:0x00001180 end:0x00001218
+	.data       start:0x000AF9A0 end:0x000B1220
+	.bss        start:0x00000D50 end:0x00000D60
+
+
+
+common/range_task_idle.c:
+	.text       start:0x0003C0C0 end:0x0003C0E8
+
+STAGE/stg24_eternal_engine/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0003C0E8 end:0x0003DD4C
+	.rodata     start:0x00001218 end:0x000012B0
+	.data       start:0x000B1220 end:0x000B4EEC align:32
+
+
+
+
+
+
+STAGE/stg24_eternal_engine/switch_movable.c:
+	.text       start:0x0003DD4C end:0x0003F9FC
+	.rodata     start:0x000012B0 end:0x00001340
+	.data start:0x000B4F00 end:0x000B7E80 align:32
+
+STAGE/stg24_eternal_engine/savepoint.c:
+	.text       start:0x0003F9FC end:0x00040A8C
+	.rodata     start:0x00001340 end:0x00001374
+	.data       start:0x000B7E80 end:0x000BA1DC
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x000410F0 end:0x0004259C
+	.rodata     start:0x00001378 end:0x000013C8
+
+common/qfabsf.c:
+	.text       start:0x0004259C end:0x000425BC
+
+STAGE/stg24_eternalengine/o_skull.c:
+	.text       start:0x000425BC end:0x00042DF4
+	.rodata     start:0x000013C8 end:0x00001400
+
+stg24D/soap_switch.c:
+	.text       start:0x00042DF4 end:0x00042FE0
+
+STAGE/stg24_eternalengine/falling_placement.c:
+	.text       start:0x00042FE0 end:0x00043384
+	.rodata     start:0x00001400 end:0x00001428
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x00043384 end:0x000444A8
+	.rodata     start:0x00001428 end:0x00001484
+	.bss        start:0x00000D78 end:0x00000D7C
+
+
+
+
+STAGE/stg24_eternalengine/phase_particle_core.c:
+	.text       start:0x000444A8 end:0x00045658
+	.rodata     start:0x00001488 end:0x000014C8
+	.data       start:0x000C0800 end:0x000C08E0 align:8
+
+
+
+
+STAGE/stg24_eternalengine/bouncing_switch.c:
+	.text       start:0x00045658 end:0x000456EC
+	.text       start:0x000456EC end:0x00045764
+	.text       start:0x00045764 end:0x00046E9C
+	.rodata     start:0x000014C8 end:0x00001550
+
+STAGE/stg24_eternalengine/spring_player_platform.c:
+	.text       start:0x00046E9C end:0x000483E4
+	.rodata     start:0x00001550 end:0x000015B0
+	.data       start:0x000C1940 end:0x000C362C align:32
+	.bss        start:0x00000D80 end:0x00000D84 align:8
+
+OBJECT/stg24D/assets/eternal_engine_stage_vertex.c:
+	.data       start:0x000C3630 end:0x000C3B88
+
+
+
+
+
+STAGE/shared/wsmmls/player_reward_trigger.c:
+	.text       start:0x000483E4 end:0x0004869C
+	.rodata     start:0x000015B0 end:0x000015B8
+
+
+
+STAGE/stg24_eternalengine/streak.c:
+	.text       start:0x000487FC end:0x00048DB0
+	.rodata     start:0x000015C0 end:0x000015E8
+	.data       start:0x000C3B88 end:0x000C3B98 align:8
+
+
+
+
+
+
+STAGE/stg24_eternalengine/shrinking_sprite.c:
+	.text       start:0x0004A82C end:0x0004AD9C
+	.rodata     start:0x00001680 end:0x000016C0
+	.data       start:0x000C4A90 end:0x000C4AC8 align:8
+
+STAGE/stg24_eternalengine/enemy_bullet.c:
+	.text       start:0x0004AD9C end:0x0004BB04
+	.rodata     start:0x000016C0 end:0x00001704
+	.data       start:0x000C4AC8 end:0x000C4E15 align:8
+
+STAGE/stg24/enemy_laser.c:
+	.text       start:0x0004BB04 end:0x0004C5FC
+	.rodata     start:0x00001708 end:0x00001740
+
+STAGE/stg24_eternalengine/enemy_light_particle_queue.c:
+	.text       start:0x0004C5FC end:0x0004C918
+	.text       start:0x0004C918 end:0x0004CD68
+	.rodata     start:0x00001740 end:0x000017D4
+	.bss        start:0x00000DB0 end:0x00002DB0
+
+
+
+
+STAGE/stg24_eternalengine/timed_burst.c:
+	.text       start:0x0004CD68 end:0x0004E2D8
+	.data start:0x000C5408 end:0x000C7370 align:8
+	.rodata     start:0x000017D8 end:0x00001894
+
+
+
+
+STAGE/stg24_eternalengine/path_enemy_control.c:
+	.text       start:0x0004E2D8 end:0x000501F0
+	.rodata     start:0x00001898 end:0x00001930
+	.data       start:0x000C7370 end:0x000D1EA8 align:8
+
+
+STAGE/stg24_eternal_engine/animated_enemy.c:
+	.text       start:0x000501F0 end:0x0005100C
+	.rodata     start:0x00001930 end:0x00001978
+	.data       start:0x000D1EA8 end:0x000D3DAC
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg24_eternalengine/chain_enemy.c:
+	.text       start:0x0005100C end:0x00057854
+	.text       start:0x00057854 end:0x000579DC
+	.text       start:0x000579DC end:0x00057AE8
+	.rodata     start:0x00001978 end:0x00001A54
+	.data       start:0x000D3DB0 end:0x000F7EB8 align:8
+	.bss        start:0x00002DD0 end:0x00002E38 align:8
+
+
+
+
+
+
+
+
+
+
+common/rail_enemy.c:
+	.text       start:0x00057AE8 end:0x00057C60
+	.data       start:0x000F7EB8 end:0x000F7ED4
+
+STAGE/stg24_eternal_engine/kumi_enemy.c:
+	.text       start:0x00057C60 end:0x0005A1A8
+	.rodata     start:0x00001A58 end:0x00001AF4
+	.data       start:0x000F7ED8 end:0x001002E4 align:8
+
+
+
+STAGE/stg24_eternal_engine/golem_child.c:
+	.text       start:0x0005A1A8 end:0x0005CD58
+	.text       start:0x0005CD58 end:0x0005CE6C
+	.rodata     start:0x00001AF8 end:0x00001BA8
+	.data       start:0x001002E8 end:0x001068C0 align:8
+
+
+
+STAGE/stg24_eternalengine/stage_light_file_loader.c:
+	.text       start:0x0000E12C end:0x0000E4AC
+	.data       start:0x0007AD38 end:0x0007AD40
+
+
+common/message_cycle.c:
+	.text       start:0x00040A8C end:0x000410F0
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg24_eternalengine/stage_render_resources.c:
+	.text       start:0x00023C04 end:0x00024608
+	.rodata     start:0x00000C98 end:0x00000CB8
+	.bss start:0x000006B8 end:0x000006BC align:8
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00039DA8 end:0x00039E04
+
+
+common/chunk_prop.c:
+	.text       start:0x0004869C end:0x000487FC
+	.rodata     start:0x000015B8 end:0x000015BC
+
+
+
+stg24D/assets/bombfire_model.c:
+	.data       start:0x0007ADF8 end:0x0007B22C align:8
+
+stg24D/assets/sikake_25_chunk_geometry.c:
+	.data       start:0x000BD3C0 end:0x000BDD08 align:8
+
+stg24D/assets/capture_registry_storage.c:
+	.bss start:0x00000230 end:0x00000638 align:8
+
+
+stg24D/assets/eternal_engine_object_interaction_state.c:
+	.bss start:0x00000D08 end:0x00000D50 align:8
+
+stg24D/assets/prison_lane_savepoint_and_hint_state.c:
+	.bss start:0x00000D60 end:0x00000D78 align:8
+
+stg24D/assets/eternal_engine_model_cache_state.c:
+	.bss start:0x00000690 end:0x000006AC align:8
+
+
+
+stg24D/assets/eternal_engine_projectile_effect_state.c:
+	.bss start:0x00000D90 end:0x00000DB0 align:8
+
+stg24D/assets/eternal_engine_enemy_texture_state.c:
+	.bss start:0x00002DB0 end:0x00002DCC align:8
+
+stg24D/assets/eternal_engine_enemy_family_state.c:
+	.bss start:0x00002E38 end:0x00002E58 align:8

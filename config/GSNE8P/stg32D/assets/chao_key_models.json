@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "chaoKeyDisplayPitch!.data:0x63ca4",
+      "format": "asset:s32",
+      "name": "ASSET_chaoKeyDisplayPitch"
+    },
+    {
+      "symbol": "chaoKeyYawStep!.data:0x63ca0",
+      "format": "asset:s32",
+      "name": "ASSET_chaoKeyYawStep"
+    },
+    {
+      "symbol": "meteor_herd_chao_key_models_model_polygon_commands!.data:0x634f4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_meteor_herd_chao_key_models_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_chao_key_models_vertex_commands_01!.data:0x63528",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_meteor_herd_chao_key_models_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_chao_key_chunk_model_polygons!.data:0x635e4",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_lbl_32_data_635E4"
+    },
+    {
+      "symbol": "meteor_herd_chao_key_models_vertex_commands_02!.data:0x6375c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_meteor_herd_chao_key_models_vertex_commands_02"
+    }
+  ]
+}

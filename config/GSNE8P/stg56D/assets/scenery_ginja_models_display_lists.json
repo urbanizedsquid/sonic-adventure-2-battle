@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "EternalEngine2pSpringDamping!.data:0x2d1d4",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pSpringDamping"
+    },
+    {
+      "symbol": "EternalEngine2pSpringImpulse!.data:0x2d1d0",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pSpringImpulse"
+    },
+    {
+      "symbol": "EternalEngine2pSpringStiffness!.data:0x2d1cc",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pSpringStiffness"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_collision_shapes!.data:0x2d19c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_collision_shapes"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_materials_01!.data:0x2c768",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_materials_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_materials_02!.data:0x2c7b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_materials_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_materials_03!.data:0x2c7c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_materials_03"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_materials_04!.data:0x2cf34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_materials_04"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_materials_05!.data:0x2cf84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_materials_05"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_materials_06!.data:0x2cf8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_materials_06"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list!.data:0x2c7e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list_01!.data:0x2c8a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list_02!.data:0x2c900",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list_03!.data:0x2c940",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_02_opaque_mesh_sets_display_list!.data:0x2cfa0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_02_opaque_mesh_sets_display_list_01!.data:0x2d0c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_02_opaque_mesh_sets_display_list_02!.data:0x2d120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_positions_01!.data:0x2c158",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_positions_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_positions_02!.data:0x2ca24",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_positions_02"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x2c560",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_uvs_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_uvs_02!.data:0x2cdb4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_uvs_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_vectors_01!.data:0x2c35c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_vectors_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_ginja_models_vectors_02!.data:0x2cbec",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_eternal_engine_2p_scenery_ginja_models_vectors_02"
+    }
+  ]
+}

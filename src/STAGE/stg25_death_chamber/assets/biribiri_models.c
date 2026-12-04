@@ -1,0 +1,1931 @@
+#include "assets/stg25D/biribiri_model_geometry.inc"
+
+/* Death Chamber biribiri models and their texture bindings. */
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+typedef struct {
+    NJS_POINT3 position;
+    Uint32 diffuse;
+} CnkDiffuseVertex;
+size_assert(CnkDiffuseVertex, 16);
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+size_assert(CnkDiffuseStream4, 76);
+extern char TextureNameDzDcBiribiri512[18];
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_1_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_1;
+extern Sint16 death_chamber_biribiri_models_chunk_model_1_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_1;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_1;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_2_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_2;
+extern Sint16 death_chamber_biribiri_models_chunk_model_2_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_2;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_2;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_3_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_3;
+extern Sint16 death_chamber_biribiri_models_chunk_model_3_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_3;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_3;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_4_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_4;
+extern Sint16 death_chamber_biribiri_models_chunk_model_4_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_4;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_4;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_5_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_5;
+extern Sint16 death_chamber_biribiri_models_chunk_model_5_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_5;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_5;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_6_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_6;
+extern Sint16 death_chamber_biribiri_models_chunk_model_6_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_6;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_6;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_7_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_7;
+extern Sint16 death_chamber_biribiri_models_chunk_model_7_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_7;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_7;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_8_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_8;
+extern Sint16 death_chamber_biribiri_models_chunk_model_8_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_8;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_8;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_9_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_9;
+extern Sint16 death_chamber_biribiri_models_chunk_model_9_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_9;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_9;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_10_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_10;
+extern Sint16 death_chamber_biribiri_models_chunk_model_10_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_10;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_10;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_11_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_11;
+extern Sint16 death_chamber_biribiri_models_chunk_model_11_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_11;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_11;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_12_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_12;
+extern Sint16 death_chamber_biribiri_models_chunk_model_12_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_12;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_12;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_13_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_13;
+extern Sint16 death_chamber_biribiri_models_chunk_model_13_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_13;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_13;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_14_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_14;
+extern Sint16 death_chamber_biribiri_models_chunk_model_14_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_14;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_14;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_15_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_15;
+extern Sint16 death_chamber_biribiri_models_chunk_model_15_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_15;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_15;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_16_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_16;
+extern Sint16 death_chamber_biribiri_models_chunk_model_16_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_16;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_16;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_17_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_17;
+extern Sint16 death_chamber_biribiri_models_chunk_model_17_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_17;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_17;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_18_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_18;
+extern Sint16 death_chamber_biribiri_models_chunk_model_18_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_18;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_18;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_19_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_19;
+extern Sint16 death_chamber_biribiri_models_chunk_model_19_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_19;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_19;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_20_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_20;
+extern Sint16 death_chamber_biribiri_models_chunk_model_20_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_20;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_20;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_21_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_21;
+extern Sint16 death_chamber_biribiri_models_chunk_model_21_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_21;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_21;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_22_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_22;
+extern Sint16 death_chamber_biribiri_models_chunk_model_22_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_22;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_22;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_23_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_23;
+extern Sint16 death_chamber_biribiri_models_chunk_model_23_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_23;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_23;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_24_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_24;
+extern Sint16 death_chamber_biribiri_models_chunk_model_24_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_24;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_24;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_25_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_25;
+extern Sint16 death_chamber_biribiri_models_chunk_model_25_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_25;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_25;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_26_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_26;
+extern Sint16 death_chamber_biribiri_models_chunk_model_26_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_26;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_26;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_27_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_27;
+extern Sint16 death_chamber_biribiri_models_chunk_model_27_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_27;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_27;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_28_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_28;
+extern Sint16 death_chamber_biribiri_models_chunk_model_28_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_28;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_28;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_29_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_29;
+extern Sint16 death_chamber_biribiri_models_chunk_model_29_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_29;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_29;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_30_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_30;
+extern Sint16 death_chamber_biribiri_models_chunk_model_30_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_30;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_30;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_31_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_31;
+extern Sint16 death_chamber_biribiri_models_chunk_model_31_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_31;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_31;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_32_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_32;
+extern Sint16 death_chamber_biribiri_models_chunk_model_32_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_32;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_32;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_33_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_33;
+extern Sint16 death_chamber_biribiri_models_chunk_model_33_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_33;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_33;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_34_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_34;
+extern Sint16 death_chamber_biribiri_models_chunk_model_34_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_34;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_34;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_35_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_35;
+extern Sint16 death_chamber_biribiri_models_chunk_model_35_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_35;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_35;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_36_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_36;
+extern Sint16 death_chamber_biribiri_models_chunk_model_36_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_36;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_36;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_37_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_37;
+extern Sint16 death_chamber_biribiri_models_chunk_model_37_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_37;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_37;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_38_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_38;
+extern Sint16 death_chamber_biribiri_models_chunk_model_38_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_38;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_38;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_39_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_39;
+extern Sint16 death_chamber_biribiri_models_chunk_model_39_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_39;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_39;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_40_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_40;
+extern Sint16 death_chamber_biribiri_models_chunk_model_40_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_40;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_40;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_41_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_41;
+extern Sint16 death_chamber_biribiri_models_chunk_model_41_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_41;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_41;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_42_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_42;
+extern Sint16 death_chamber_biribiri_models_chunk_model_42_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_42;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_42;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_43_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_43;
+extern Sint16 death_chamber_biribiri_models_chunk_model_43_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_43;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_43;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_44_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_44;
+extern Sint16 death_chamber_biribiri_models_chunk_model_44_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_44;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_44;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_45_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_45;
+extern Sint16 death_chamber_biribiri_models_chunk_model_45_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_45;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_45;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_46_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_46;
+extern Sint16 death_chamber_biribiri_models_chunk_model_46_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_46;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_46;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_47_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_47;
+extern Sint16 death_chamber_biribiri_models_chunk_model_47_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_47;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_47;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_48_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_48;
+extern Sint16 death_chamber_biribiri_models_chunk_model_48_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_48;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_48;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_49_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_49;
+extern Sint16 death_chamber_biribiri_models_chunk_model_49_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_49;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_49;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_50_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_50;
+extern Sint16 death_chamber_biribiri_models_chunk_model_50_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_50;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_50;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_51_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_51;
+extern Sint16 death_chamber_biribiri_models_chunk_model_51_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_51;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_51;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_52_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_52;
+extern Sint16 death_chamber_biribiri_models_chunk_model_52_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_52;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_52;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_53_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_53;
+extern Sint16 death_chamber_biribiri_models_chunk_model_53_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_53;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_53;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_54_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_54;
+extern Sint16 death_chamber_biribiri_models_chunk_model_54_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_54;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_54;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_55_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_55;
+extern Sint16 death_chamber_biribiri_models_chunk_model_55_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_55;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_55;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_56_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_56;
+extern Sint16 death_chamber_biribiri_models_chunk_model_56_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_56;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_56;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_57_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_57;
+extern Sint16 death_chamber_biribiri_models_chunk_model_57_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_57;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_57;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_58_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_58;
+extern Sint16 death_chamber_biribiri_models_chunk_model_58_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_58;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_58;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_59_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_59;
+extern Sint16 death_chamber_biribiri_models_chunk_model_59_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_59;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_59;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_60_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_60;
+extern Sint16 death_chamber_biribiri_models_chunk_model_60_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_60;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_60;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_61_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_61;
+extern Sint16 death_chamber_biribiri_models_chunk_model_61_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_61;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_61;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_62_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_62;
+extern Sint16 death_chamber_biribiri_models_chunk_model_62_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_62;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_62;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_63_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_63;
+extern Sint16 death_chamber_biribiri_models_chunk_model_63_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_63;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_63;
+extern NJS_TEXNAME death_chamber_biribiri_models_texture_list_64_names[1];
+extern NJS_TEXLIST death_chamber_biribiri_models_texture_list_64;
+extern Sint16 death_chamber_biribiri_models_chunk_model_64_polygon_list[26];
+extern CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_64;
+extern NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_64;
+
+char TextureNameDzDcBiribiri512[18] __attribute__((aligned(4))) = "dz_dc_biribiri512";
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_1_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_1_names.inc"
+    { death_chamber_biribiri_models_texture_list_1_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_1 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_1.inc"
+    death_chamber_biribiri_models_texture_list_1_fields_0(death_chamber_biribiri_models_texture_list_1_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_1_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_1_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_1 = {
+ASSET_death_chamber_biribiri_models_vertex_list_1
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_1 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_1.inc"
+    death_chamber_biribiri_models_chunk_model_1_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_1, death_chamber_biribiri_models_chunk_model_1_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_2_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_2_names.inc"
+    { death_chamber_biribiri_models_texture_list_2_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_2 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_2.inc"
+    death_chamber_biribiri_models_texture_list_2_fields_0(death_chamber_biribiri_models_texture_list_2_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_2_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_2_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_2 = {
+ASSET_death_chamber_biribiri_models_vertex_list_2
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_2 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_2.inc"
+    death_chamber_biribiri_models_chunk_model_2_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_2, death_chamber_biribiri_models_chunk_model_2_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_3_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_3_names.inc"
+    { death_chamber_biribiri_models_texture_list_3_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_3 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_3.inc"
+    death_chamber_biribiri_models_texture_list_3_fields_0(death_chamber_biribiri_models_texture_list_3_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_3_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_3_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_3 = {
+ASSET_death_chamber_biribiri_models_vertex_list_3
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_3 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_3.inc"
+    death_chamber_biribiri_models_chunk_model_3_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_3, death_chamber_biribiri_models_chunk_model_3_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_4_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_4_names.inc"
+    { death_chamber_biribiri_models_texture_list_4_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_4 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_4.inc"
+    death_chamber_biribiri_models_texture_list_4_fields_0(death_chamber_biribiri_models_texture_list_4_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_4_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_4_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_4 = {
+ASSET_death_chamber_biribiri_models_vertex_list_4
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_4 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_4.inc"
+    death_chamber_biribiri_models_chunk_model_4_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_4, death_chamber_biribiri_models_chunk_model_4_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_5_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_5_names.inc"
+    { death_chamber_biribiri_models_texture_list_5_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_5 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_5.inc"
+    death_chamber_biribiri_models_texture_list_5_fields_0(death_chamber_biribiri_models_texture_list_5_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_5_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_5_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_5 = {
+ASSET_death_chamber_biribiri_models_vertex_list_5
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_5 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_5.inc"
+    death_chamber_biribiri_models_chunk_model_5_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_5, death_chamber_biribiri_models_chunk_model_5_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_6_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_6_names.inc"
+    { death_chamber_biribiri_models_texture_list_6_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_6 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_6.inc"
+    death_chamber_biribiri_models_texture_list_6_fields_0(death_chamber_biribiri_models_texture_list_6_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_6_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_6_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_6 = {
+ASSET_death_chamber_biribiri_models_vertex_list_6
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_6 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_6.inc"
+    death_chamber_biribiri_models_chunk_model_6_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_6, death_chamber_biribiri_models_chunk_model_6_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_7_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_7_names.inc"
+    { death_chamber_biribiri_models_texture_list_7_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_7 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_7.inc"
+    death_chamber_biribiri_models_texture_list_7_fields_0(death_chamber_biribiri_models_texture_list_7_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_7_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_7_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_7 = {
+ASSET_death_chamber_biribiri_models_vertex_list_7
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_7 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_7.inc"
+    death_chamber_biribiri_models_chunk_model_7_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_7, death_chamber_biribiri_models_chunk_model_7_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_8_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_8_names.inc"
+    { death_chamber_biribiri_models_texture_list_8_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_8 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_8.inc"
+    death_chamber_biribiri_models_texture_list_8_fields_0(death_chamber_biribiri_models_texture_list_8_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_8_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_8_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_8 = {
+ASSET_death_chamber_biribiri_models_vertex_list_8
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_8 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_8.inc"
+    death_chamber_biribiri_models_chunk_model_8_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_8, death_chamber_biribiri_models_chunk_model_8_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_9_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_9_names.inc"
+    { death_chamber_biribiri_models_texture_list_9_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_9 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_9.inc"
+    death_chamber_biribiri_models_texture_list_9_fields_0(death_chamber_biribiri_models_texture_list_9_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_9_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_9_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_9 = {
+ASSET_death_chamber_biribiri_models_vertex_list_9
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_9 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_9.inc"
+    death_chamber_biribiri_models_chunk_model_9_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_9, death_chamber_biribiri_models_chunk_model_9_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_10_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_10_names.inc"
+    { death_chamber_biribiri_models_texture_list_10_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_10 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_10.inc"
+    death_chamber_biribiri_models_texture_list_10_fields_0(death_chamber_biribiri_models_texture_list_10_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_10_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_10_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_10 = {
+ASSET_death_chamber_biribiri_models_vertex_list_10
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_10 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_10.inc"
+    death_chamber_biribiri_models_chunk_model_10_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_10, death_chamber_biribiri_models_chunk_model_10_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_11_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_11_names.inc"
+    { death_chamber_biribiri_models_texture_list_11_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_11 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_11.inc"
+    death_chamber_biribiri_models_texture_list_11_fields_0(death_chamber_biribiri_models_texture_list_11_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_11_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_11_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_11 = {
+ASSET_death_chamber_biribiri_models_vertex_list_11
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_11 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_11.inc"
+    death_chamber_biribiri_models_chunk_model_11_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_11, death_chamber_biribiri_models_chunk_model_11_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_12_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_12_names.inc"
+    { death_chamber_biribiri_models_texture_list_12_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_12 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_12.inc"
+    death_chamber_biribiri_models_texture_list_12_fields_0(death_chamber_biribiri_models_texture_list_12_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_12_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_12_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_12 = {
+ASSET_death_chamber_biribiri_models_vertex_list_12
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_12 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_12.inc"
+    death_chamber_biribiri_models_chunk_model_12_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_12, death_chamber_biribiri_models_chunk_model_12_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_13_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_13_names.inc"
+    { death_chamber_biribiri_models_texture_list_13_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_13 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_13.inc"
+    death_chamber_biribiri_models_texture_list_13_fields_0(death_chamber_biribiri_models_texture_list_13_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_13_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_13_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_13 = {
+ASSET_death_chamber_biribiri_models_vertex_list_13
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_13 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_13.inc"
+    death_chamber_biribiri_models_chunk_model_13_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_13, death_chamber_biribiri_models_chunk_model_13_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_14_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_14_names.inc"
+    { death_chamber_biribiri_models_texture_list_14_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_14 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_14.inc"
+    death_chamber_biribiri_models_texture_list_14_fields_0(death_chamber_biribiri_models_texture_list_14_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_14_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_14_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_14 = {
+ASSET_death_chamber_biribiri_models_vertex_list_14
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_14 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_14.inc"
+    death_chamber_biribiri_models_chunk_model_14_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_14, death_chamber_biribiri_models_chunk_model_14_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_15_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_15_names.inc"
+    { death_chamber_biribiri_models_texture_list_15_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_15 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_15.inc"
+    death_chamber_biribiri_models_texture_list_15_fields_0(death_chamber_biribiri_models_texture_list_15_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_15_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_15_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_15 = {
+ASSET_death_chamber_biribiri_models_vertex_list_15
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_15 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_15.inc"
+    death_chamber_biribiri_models_chunk_model_15_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_15, death_chamber_biribiri_models_chunk_model_15_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_16_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_16_names.inc"
+    { death_chamber_biribiri_models_texture_list_16_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_16 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_16.inc"
+    death_chamber_biribiri_models_texture_list_16_fields_0(death_chamber_biribiri_models_texture_list_16_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_16_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_16_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_16 = {
+ASSET_death_chamber_biribiri_models_vertex_list_16
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_16 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_16.inc"
+    death_chamber_biribiri_models_chunk_model_16_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_16, death_chamber_biribiri_models_chunk_model_16_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_17_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_17_names.inc"
+    { death_chamber_biribiri_models_texture_list_17_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_17 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_17.inc"
+    death_chamber_biribiri_models_texture_list_17_fields_0(death_chamber_biribiri_models_texture_list_17_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_17_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_17_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_17 = {
+ASSET_death_chamber_biribiri_models_vertex_list_17
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_17 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_17.inc"
+    death_chamber_biribiri_models_chunk_model_17_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_17, death_chamber_biribiri_models_chunk_model_17_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_18_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_18_names.inc"
+    { death_chamber_biribiri_models_texture_list_18_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_18 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_18.inc"
+    death_chamber_biribiri_models_texture_list_18_fields_0(death_chamber_biribiri_models_texture_list_18_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_18_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_18_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_18 = {
+ASSET_death_chamber_biribiri_models_vertex_list_18
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_18 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_18.inc"
+    death_chamber_biribiri_models_chunk_model_18_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_18, death_chamber_biribiri_models_chunk_model_18_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_19_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_19_names.inc"
+    { death_chamber_biribiri_models_texture_list_19_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_19 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_19.inc"
+    death_chamber_biribiri_models_texture_list_19_fields_0(death_chamber_biribiri_models_texture_list_19_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_19_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_19_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_19 = {
+ASSET_death_chamber_biribiri_models_vertex_list_19
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_19 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_19.inc"
+    death_chamber_biribiri_models_chunk_model_19_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_19, death_chamber_biribiri_models_chunk_model_19_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_20_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_20_names.inc"
+    { death_chamber_biribiri_models_texture_list_20_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_20 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_20.inc"
+    death_chamber_biribiri_models_texture_list_20_fields_0(death_chamber_biribiri_models_texture_list_20_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_20_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_20_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_20 = {
+ASSET_death_chamber_biribiri_models_vertex_list_20
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_20 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_20.inc"
+    death_chamber_biribiri_models_chunk_model_20_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_20, death_chamber_biribiri_models_chunk_model_20_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_21_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_21_names.inc"
+    { death_chamber_biribiri_models_texture_list_21_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_21 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_21.inc"
+    death_chamber_biribiri_models_texture_list_21_fields_0(death_chamber_biribiri_models_texture_list_21_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_21_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_21_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_21 = {
+ASSET_death_chamber_biribiri_models_vertex_list_21
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_21 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_21.inc"
+    death_chamber_biribiri_models_chunk_model_21_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_21, death_chamber_biribiri_models_chunk_model_21_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_22_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_22_names.inc"
+    { death_chamber_biribiri_models_texture_list_22_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_22 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_22.inc"
+    death_chamber_biribiri_models_texture_list_22_fields_0(death_chamber_biribiri_models_texture_list_22_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_22_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_22_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_22 = {
+ASSET_death_chamber_biribiri_models_vertex_list_22
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_22 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_22.inc"
+    death_chamber_biribiri_models_chunk_model_22_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_22, death_chamber_biribiri_models_chunk_model_22_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_23_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_23_names.inc"
+    { death_chamber_biribiri_models_texture_list_23_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_23 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_23.inc"
+    death_chamber_biribiri_models_texture_list_23_fields_0(death_chamber_biribiri_models_texture_list_23_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_23_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_23_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_23 = {
+ASSET_death_chamber_biribiri_models_vertex_list_23
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_23 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_23.inc"
+    death_chamber_biribiri_models_chunk_model_23_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_23, death_chamber_biribiri_models_chunk_model_23_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_24_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_24_names.inc"
+    { death_chamber_biribiri_models_texture_list_24_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_24 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_24.inc"
+    death_chamber_biribiri_models_texture_list_24_fields_0(death_chamber_biribiri_models_texture_list_24_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_24_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_24_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_24 = {
+ASSET_death_chamber_biribiri_models_vertex_list_24
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_24 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_24.inc"
+    death_chamber_biribiri_models_chunk_model_24_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_24, death_chamber_biribiri_models_chunk_model_24_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_25_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_25_names.inc"
+    { death_chamber_biribiri_models_texture_list_25_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_25 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_25.inc"
+    death_chamber_biribiri_models_texture_list_25_fields_0(death_chamber_biribiri_models_texture_list_25_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_25_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_25_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_25 = {
+ASSET_death_chamber_biribiri_models_vertex_list_25
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_25 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_25.inc"
+    death_chamber_biribiri_models_chunk_model_25_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_25, death_chamber_biribiri_models_chunk_model_25_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_26_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_26_names.inc"
+    { death_chamber_biribiri_models_texture_list_26_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_26 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_26.inc"
+    death_chamber_biribiri_models_texture_list_26_fields_0(death_chamber_biribiri_models_texture_list_26_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_26_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_26_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_26 = {
+ASSET_death_chamber_biribiri_models_vertex_list_26
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_26 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_26.inc"
+    death_chamber_biribiri_models_chunk_model_26_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_26, death_chamber_biribiri_models_chunk_model_26_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_27_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_27_names.inc"
+    { death_chamber_biribiri_models_texture_list_27_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_27 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_27.inc"
+    death_chamber_biribiri_models_texture_list_27_fields_0(death_chamber_biribiri_models_texture_list_27_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_27_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_27_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_27 = {
+ASSET_death_chamber_biribiri_models_vertex_list_27
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_27 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_27.inc"
+    death_chamber_biribiri_models_chunk_model_27_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_27, death_chamber_biribiri_models_chunk_model_27_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_28_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_28_names.inc"
+    { death_chamber_biribiri_models_texture_list_28_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_28 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_28.inc"
+    death_chamber_biribiri_models_texture_list_28_fields_0(death_chamber_biribiri_models_texture_list_28_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_28_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_28_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_28 = {
+ASSET_death_chamber_biribiri_models_vertex_list_28
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_28 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_28.inc"
+    death_chamber_biribiri_models_chunk_model_28_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_28, death_chamber_biribiri_models_chunk_model_28_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_29_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_29_names.inc"
+    { death_chamber_biribiri_models_texture_list_29_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_29 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_29.inc"
+    death_chamber_biribiri_models_texture_list_29_fields_0(death_chamber_biribiri_models_texture_list_29_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_29_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_29_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_29 = {
+ASSET_death_chamber_biribiri_models_vertex_list_29
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_29 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_29.inc"
+    death_chamber_biribiri_models_chunk_model_29_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_29, death_chamber_biribiri_models_chunk_model_29_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_30_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_30_names.inc"
+    { death_chamber_biribiri_models_texture_list_30_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_30 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_30.inc"
+    death_chamber_biribiri_models_texture_list_30_fields_0(death_chamber_biribiri_models_texture_list_30_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_30_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_30_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_30 = {
+ASSET_death_chamber_biribiri_models_vertex_list_30
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_30 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_30.inc"
+    death_chamber_biribiri_models_chunk_model_30_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_30, death_chamber_biribiri_models_chunk_model_30_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_31_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_31_names.inc"
+    { death_chamber_biribiri_models_texture_list_31_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_31 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_31.inc"
+    death_chamber_biribiri_models_texture_list_31_fields_0(death_chamber_biribiri_models_texture_list_31_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_31_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_31_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_31 = {
+ASSET_death_chamber_biribiri_models_vertex_list_31
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_31 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_31.inc"
+    death_chamber_biribiri_models_chunk_model_31_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_31, death_chamber_biribiri_models_chunk_model_31_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_32_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_32_names.inc"
+    { death_chamber_biribiri_models_texture_list_32_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_32 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_32.inc"
+    death_chamber_biribiri_models_texture_list_32_fields_0(death_chamber_biribiri_models_texture_list_32_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_32_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_32_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_32 = {
+ASSET_death_chamber_biribiri_models_vertex_list_32
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_32 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_32.inc"
+    death_chamber_biribiri_models_chunk_model_32_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_32, death_chamber_biribiri_models_chunk_model_32_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_33_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_33_names.inc"
+    { death_chamber_biribiri_models_texture_list_33_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_33 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_33.inc"
+    death_chamber_biribiri_models_texture_list_33_fields_0(death_chamber_biribiri_models_texture_list_33_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_33_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_33_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_33 = {
+ASSET_death_chamber_biribiri_models_vertex_list_33
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_33 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_33.inc"
+    death_chamber_biribiri_models_chunk_model_33_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_33, death_chamber_biribiri_models_chunk_model_33_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_34_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_34_names.inc"
+    { death_chamber_biribiri_models_texture_list_34_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_34 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_34.inc"
+    death_chamber_biribiri_models_texture_list_34_fields_0(death_chamber_biribiri_models_texture_list_34_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_34_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_34_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_34 = {
+ASSET_death_chamber_biribiri_models_vertex_list_34
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_34 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_34.inc"
+    death_chamber_biribiri_models_chunk_model_34_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_34, death_chamber_biribiri_models_chunk_model_34_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_35_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_35_names.inc"
+    { death_chamber_biribiri_models_texture_list_35_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_35 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_35.inc"
+    death_chamber_biribiri_models_texture_list_35_fields_0(death_chamber_biribiri_models_texture_list_35_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_35_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_35_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_35 = {
+ASSET_death_chamber_biribiri_models_vertex_list_35
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_35 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_35.inc"
+    death_chamber_biribiri_models_chunk_model_35_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_35, death_chamber_biribiri_models_chunk_model_35_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_36_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_36_names.inc"
+    { death_chamber_biribiri_models_texture_list_36_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_36 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_36.inc"
+    death_chamber_biribiri_models_texture_list_36_fields_0(death_chamber_biribiri_models_texture_list_36_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_36_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_36_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_36 = {
+ASSET_death_chamber_biribiri_models_vertex_list_36
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_36 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_36.inc"
+    death_chamber_biribiri_models_chunk_model_36_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_36, death_chamber_biribiri_models_chunk_model_36_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_37_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_37_names.inc"
+    { death_chamber_biribiri_models_texture_list_37_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_37 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_37.inc"
+    death_chamber_biribiri_models_texture_list_37_fields_0(death_chamber_biribiri_models_texture_list_37_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_37_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_37_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_37 = {
+ASSET_death_chamber_biribiri_models_vertex_list_37
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_37 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_37.inc"
+    death_chamber_biribiri_models_chunk_model_37_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_37, death_chamber_biribiri_models_chunk_model_37_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_38_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_38_names.inc"
+    { death_chamber_biribiri_models_texture_list_38_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_38 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_38.inc"
+    death_chamber_biribiri_models_texture_list_38_fields_0(death_chamber_biribiri_models_texture_list_38_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_38_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_38_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_38 = {
+ASSET_death_chamber_biribiri_models_vertex_list_38
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_38 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_38.inc"
+    death_chamber_biribiri_models_chunk_model_38_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_38, death_chamber_biribiri_models_chunk_model_38_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_39_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_39_names.inc"
+    { death_chamber_biribiri_models_texture_list_39_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_39 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_39.inc"
+    death_chamber_biribiri_models_texture_list_39_fields_0(death_chamber_biribiri_models_texture_list_39_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_39_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_39_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_39 = {
+ASSET_death_chamber_biribiri_models_vertex_list_39
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_39 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_39.inc"
+    death_chamber_biribiri_models_chunk_model_39_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_39, death_chamber_biribiri_models_chunk_model_39_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_40_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_40_names.inc"
+    { death_chamber_biribiri_models_texture_list_40_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_40 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_40.inc"
+    death_chamber_biribiri_models_texture_list_40_fields_0(death_chamber_biribiri_models_texture_list_40_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_40_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_40_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_40 = {
+ASSET_death_chamber_biribiri_models_vertex_list_40
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_40 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_40.inc"
+    death_chamber_biribiri_models_chunk_model_40_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_40, death_chamber_biribiri_models_chunk_model_40_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_41_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_41_names.inc"
+    { death_chamber_biribiri_models_texture_list_41_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_41 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_41.inc"
+    death_chamber_biribiri_models_texture_list_41_fields_0(death_chamber_biribiri_models_texture_list_41_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_41_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_41_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_41 = {
+ASSET_death_chamber_biribiri_models_vertex_list_41
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_41 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_41.inc"
+    death_chamber_biribiri_models_chunk_model_41_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_41, death_chamber_biribiri_models_chunk_model_41_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_42_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_42_names.inc"
+    { death_chamber_biribiri_models_texture_list_42_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_42 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_42.inc"
+    death_chamber_biribiri_models_texture_list_42_fields_0(death_chamber_biribiri_models_texture_list_42_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_42_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_42_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_42 = {
+ASSET_death_chamber_biribiri_models_vertex_list_42
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_42 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_42.inc"
+    death_chamber_biribiri_models_chunk_model_42_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_42, death_chamber_biribiri_models_chunk_model_42_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_43_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_43_names.inc"
+    { death_chamber_biribiri_models_texture_list_43_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_43 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_43.inc"
+    death_chamber_biribiri_models_texture_list_43_fields_0(death_chamber_biribiri_models_texture_list_43_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_43_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_43_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_43 = {
+ASSET_death_chamber_biribiri_models_vertex_list_43
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_43 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_43.inc"
+    death_chamber_biribiri_models_chunk_model_43_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_43, death_chamber_biribiri_models_chunk_model_43_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_44_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_44_names.inc"
+    { death_chamber_biribiri_models_texture_list_44_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_44 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_44.inc"
+    death_chamber_biribiri_models_texture_list_44_fields_0(death_chamber_biribiri_models_texture_list_44_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_44_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_44_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_44 = {
+ASSET_death_chamber_biribiri_models_vertex_list_44
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_44 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_44.inc"
+    death_chamber_biribiri_models_chunk_model_44_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_44, death_chamber_biribiri_models_chunk_model_44_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_45_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_45_names.inc"
+    { death_chamber_biribiri_models_texture_list_45_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_45 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_45.inc"
+    death_chamber_biribiri_models_texture_list_45_fields_0(death_chamber_biribiri_models_texture_list_45_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_45_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_45_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_45 = {
+ASSET_death_chamber_biribiri_models_vertex_list_45
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_45 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_45.inc"
+    death_chamber_biribiri_models_chunk_model_45_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_45, death_chamber_biribiri_models_chunk_model_45_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_46_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_46_names.inc"
+    { death_chamber_biribiri_models_texture_list_46_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_46 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_46.inc"
+    death_chamber_biribiri_models_texture_list_46_fields_0(death_chamber_biribiri_models_texture_list_46_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_46_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_46_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_46 = {
+ASSET_death_chamber_biribiri_models_vertex_list_46
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_46 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_46.inc"
+    death_chamber_biribiri_models_chunk_model_46_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_46, death_chamber_biribiri_models_chunk_model_46_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_47_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_47_names.inc"
+    { death_chamber_biribiri_models_texture_list_47_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_47 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_47.inc"
+    death_chamber_biribiri_models_texture_list_47_fields_0(death_chamber_biribiri_models_texture_list_47_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_47_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_47_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_47 = {
+ASSET_death_chamber_biribiri_models_vertex_list_47
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_47 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_47.inc"
+    death_chamber_biribiri_models_chunk_model_47_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_47, death_chamber_biribiri_models_chunk_model_47_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_48_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_48_names.inc"
+    { death_chamber_biribiri_models_texture_list_48_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_48 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_48.inc"
+    death_chamber_biribiri_models_texture_list_48_fields_0(death_chamber_biribiri_models_texture_list_48_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_48_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_48_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_48 = {
+ASSET_death_chamber_biribiri_models_vertex_list_48
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_48 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_48.inc"
+    death_chamber_biribiri_models_chunk_model_48_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_48, death_chamber_biribiri_models_chunk_model_48_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_49_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_49_names.inc"
+    { death_chamber_biribiri_models_texture_list_49_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_49 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_49.inc"
+    death_chamber_biribiri_models_texture_list_49_fields_0(death_chamber_biribiri_models_texture_list_49_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_49_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_49_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_49 = {
+ASSET_death_chamber_biribiri_models_vertex_list_49
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_49 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_49.inc"
+    death_chamber_biribiri_models_chunk_model_49_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_49, death_chamber_biribiri_models_chunk_model_49_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_50_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_50_names.inc"
+    { death_chamber_biribiri_models_texture_list_50_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_50 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_50.inc"
+    death_chamber_biribiri_models_texture_list_50_fields_0(death_chamber_biribiri_models_texture_list_50_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_50_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_50_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_50 = {
+ASSET_death_chamber_biribiri_models_vertex_list_50
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_50 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_50.inc"
+    death_chamber_biribiri_models_chunk_model_50_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_50, death_chamber_biribiri_models_chunk_model_50_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_51_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_51_names.inc"
+    { death_chamber_biribiri_models_texture_list_51_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_51 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_51.inc"
+    death_chamber_biribiri_models_texture_list_51_fields_0(death_chamber_biribiri_models_texture_list_51_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_51_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_51_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_51 = {
+ASSET_death_chamber_biribiri_models_vertex_list_51
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_51 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_51.inc"
+    death_chamber_biribiri_models_chunk_model_51_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_51, death_chamber_biribiri_models_chunk_model_51_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_52_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_52_names.inc"
+    { death_chamber_biribiri_models_texture_list_52_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_52 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_52.inc"
+    death_chamber_biribiri_models_texture_list_52_fields_0(death_chamber_biribiri_models_texture_list_52_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_52_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_52_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_52 = {
+ASSET_death_chamber_biribiri_models_vertex_list_52
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_52 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_52.inc"
+    death_chamber_biribiri_models_chunk_model_52_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_52, death_chamber_biribiri_models_chunk_model_52_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_53_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_53_names.inc"
+    { death_chamber_biribiri_models_texture_list_53_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_53 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_53.inc"
+    death_chamber_biribiri_models_texture_list_53_fields_0(death_chamber_biribiri_models_texture_list_53_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_53_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_53_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_53 = {
+ASSET_death_chamber_biribiri_models_vertex_list_53
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_53 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_53.inc"
+    death_chamber_biribiri_models_chunk_model_53_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_53, death_chamber_biribiri_models_chunk_model_53_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_54_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_54_names.inc"
+    { death_chamber_biribiri_models_texture_list_54_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_54 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_54.inc"
+    death_chamber_biribiri_models_texture_list_54_fields_0(death_chamber_biribiri_models_texture_list_54_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_54_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_54_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_54 = {
+ASSET_death_chamber_biribiri_models_vertex_list_54
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_54 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_54.inc"
+    death_chamber_biribiri_models_chunk_model_54_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_54, death_chamber_biribiri_models_chunk_model_54_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_55_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_55_names.inc"
+    { death_chamber_biribiri_models_texture_list_55_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_55 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_55.inc"
+    death_chamber_biribiri_models_texture_list_55_fields_0(death_chamber_biribiri_models_texture_list_55_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_55_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_55_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_55 = {
+ASSET_death_chamber_biribiri_models_vertex_list_55
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_55 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_55.inc"
+    death_chamber_biribiri_models_chunk_model_55_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_55, death_chamber_biribiri_models_chunk_model_55_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_56_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_56_names.inc"
+    { death_chamber_biribiri_models_texture_list_56_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_56 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_56.inc"
+    death_chamber_biribiri_models_texture_list_56_fields_0(death_chamber_biribiri_models_texture_list_56_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_56_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_56_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_56 = {
+ASSET_death_chamber_biribiri_models_vertex_list_56
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_56 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_56.inc"
+    death_chamber_biribiri_models_chunk_model_56_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_56, death_chamber_biribiri_models_chunk_model_56_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_57_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_57_names.inc"
+    { death_chamber_biribiri_models_texture_list_57_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_57 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_57.inc"
+    death_chamber_biribiri_models_texture_list_57_fields_0(death_chamber_biribiri_models_texture_list_57_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_57_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_57_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_57 = {
+ASSET_death_chamber_biribiri_models_vertex_list_57
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_57 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_57.inc"
+    death_chamber_biribiri_models_chunk_model_57_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_57, death_chamber_biribiri_models_chunk_model_57_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_58_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_58_names.inc"
+    { death_chamber_biribiri_models_texture_list_58_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_58 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_58.inc"
+    death_chamber_biribiri_models_texture_list_58_fields_0(death_chamber_biribiri_models_texture_list_58_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_58_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_58_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_58 = {
+ASSET_death_chamber_biribiri_models_vertex_list_58
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_58 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_58.inc"
+    death_chamber_biribiri_models_chunk_model_58_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_58, death_chamber_biribiri_models_chunk_model_58_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_59_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_59_names.inc"
+    { death_chamber_biribiri_models_texture_list_59_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_59 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_59.inc"
+    death_chamber_biribiri_models_texture_list_59_fields_0(death_chamber_biribiri_models_texture_list_59_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_59_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_59_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_59 = {
+ASSET_death_chamber_biribiri_models_vertex_list_59
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_59 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_59.inc"
+    death_chamber_biribiri_models_chunk_model_59_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_59, death_chamber_biribiri_models_chunk_model_59_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_60_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_60_names.inc"
+    { death_chamber_biribiri_models_texture_list_60_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_60 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_60.inc"
+    death_chamber_biribiri_models_texture_list_60_fields_0(death_chamber_biribiri_models_texture_list_60_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_60_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_60_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_60 = {
+ASSET_death_chamber_biribiri_models_vertex_list_60
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_60 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_60.inc"
+    death_chamber_biribiri_models_chunk_model_60_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_60, death_chamber_biribiri_models_chunk_model_60_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_61_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_61_names.inc"
+    { death_chamber_biribiri_models_texture_list_61_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_61 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_61.inc"
+    death_chamber_biribiri_models_texture_list_61_fields_0(death_chamber_biribiri_models_texture_list_61_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_61_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_61_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_61 = {
+ASSET_death_chamber_biribiri_models_vertex_list_61
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_61 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_61.inc"
+    death_chamber_biribiri_models_chunk_model_61_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_61, death_chamber_biribiri_models_chunk_model_61_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_62_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_62_names.inc"
+    { death_chamber_biribiri_models_texture_list_62_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_62 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_62.inc"
+    death_chamber_biribiri_models_texture_list_62_fields_0(death_chamber_biribiri_models_texture_list_62_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_62_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_62_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_62 = {
+ASSET_death_chamber_biribiri_models_vertex_list_62
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_62 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_62.inc"
+    death_chamber_biribiri_models_chunk_model_62_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_62, death_chamber_biribiri_models_chunk_model_62_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_63_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_63_names.inc"
+    { death_chamber_biribiri_models_texture_list_63_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_63 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_63.inc"
+    death_chamber_biribiri_models_texture_list_63_fields_0(death_chamber_biribiri_models_texture_list_63_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_63_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_63_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_63 = {
+ASSET_death_chamber_biribiri_models_vertex_list_63
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_63 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_63.inc"
+    death_chamber_biribiri_models_chunk_model_63_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_63, death_chamber_biribiri_models_chunk_model_63_polygon_list)
+};
+
+NJS_TEXNAME death_chamber_biribiri_models_texture_list_64_names[1] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_64_names.inc"
+    { death_chamber_biribiri_models_texture_list_64_names_fields_0(TextureNameDzDcBiribiri512) },
+};
+
+NJS_TEXLIST death_chamber_biribiri_models_texture_list_64 = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_list_64.inc"
+    death_chamber_biribiri_models_texture_list_64_fields_0(death_chamber_biribiri_models_texture_list_64_names)
+};
+
+Sint16 death_chamber_biribiri_models_chunk_model_64_polygon_list[26] = {
+ASSET_death_chamber_biribiri_models_chunk_model_64_polygon_list
+};
+
+CnkDiffuseStream4 death_chamber_biribiri_models_vertex_list_64 = {
+ASSET_death_chamber_biribiri_models_vertex_list_64
+};
+
+NJS_CNK_MODEL death_chamber_biribiri_models_chunk_model_64 = {
+#include "assets/stg25D/death_chamber_biribiri_models_chunk_model_64.inc"
+    death_chamber_biribiri_models_chunk_model_64_fields_0((Sint32*)&death_chamber_biribiri_models_vertex_list_64, death_chamber_biribiri_models_chunk_model_64_polygon_list)
+};
+
+NJS_CNK_MODEL *death_chamber_biribiri_models_chunk_model_table[64] = {
+    &death_chamber_biribiri_models_chunk_model_1, &death_chamber_biribiri_models_chunk_model_2, &death_chamber_biribiri_models_chunk_model_3, &death_chamber_biribiri_models_chunk_model_4,
+    &death_chamber_biribiri_models_chunk_model_5, &death_chamber_biribiri_models_chunk_model_6, &death_chamber_biribiri_models_chunk_model_7, &death_chamber_biribiri_models_chunk_model_8,
+    &death_chamber_biribiri_models_chunk_model_9, &death_chamber_biribiri_models_chunk_model_10, &death_chamber_biribiri_models_chunk_model_11, &death_chamber_biribiri_models_chunk_model_12,
+    &death_chamber_biribiri_models_chunk_model_13, &death_chamber_biribiri_models_chunk_model_14, &death_chamber_biribiri_models_chunk_model_15, &death_chamber_biribiri_models_chunk_model_16,
+    &death_chamber_biribiri_models_chunk_model_17, &death_chamber_biribiri_models_chunk_model_18, &death_chamber_biribiri_models_chunk_model_19, &death_chamber_biribiri_models_chunk_model_20,
+    &death_chamber_biribiri_models_chunk_model_21, &death_chamber_biribiri_models_chunk_model_22, &death_chamber_biribiri_models_chunk_model_23, &death_chamber_biribiri_models_chunk_model_24,
+    &death_chamber_biribiri_models_chunk_model_25, &death_chamber_biribiri_models_chunk_model_26, &death_chamber_biribiri_models_chunk_model_27, &death_chamber_biribiri_models_chunk_model_28,
+    &death_chamber_biribiri_models_chunk_model_29, &death_chamber_biribiri_models_chunk_model_30, &death_chamber_biribiri_models_chunk_model_31, &death_chamber_biribiri_models_chunk_model_32,
+    &death_chamber_biribiri_models_chunk_model_33, &death_chamber_biribiri_models_chunk_model_34, &death_chamber_biribiri_models_chunk_model_35, &death_chamber_biribiri_models_chunk_model_36,
+    &death_chamber_biribiri_models_chunk_model_37, &death_chamber_biribiri_models_chunk_model_38, &death_chamber_biribiri_models_chunk_model_39, &death_chamber_biribiri_models_chunk_model_40,
+    &death_chamber_biribiri_models_chunk_model_41, &death_chamber_biribiri_models_chunk_model_42, &death_chamber_biribiri_models_chunk_model_43, &death_chamber_biribiri_models_chunk_model_44,
+    &death_chamber_biribiri_models_chunk_model_45, &death_chamber_biribiri_models_chunk_model_46, &death_chamber_biribiri_models_chunk_model_47, &death_chamber_biribiri_models_chunk_model_48,
+    &death_chamber_biribiri_models_chunk_model_49, &death_chamber_biribiri_models_chunk_model_50, &death_chamber_biribiri_models_chunk_model_51, &death_chamber_biribiri_models_chunk_model_52,
+    &death_chamber_biribiri_models_chunk_model_53, &death_chamber_biribiri_models_chunk_model_54, &death_chamber_biribiri_models_chunk_model_55, &death_chamber_biribiri_models_chunk_model_56,
+    &death_chamber_biribiri_models_chunk_model_57, &death_chamber_biribiri_models_chunk_model_58, &death_chamber_biribiri_models_chunk_model_59, &death_chamber_biribiri_models_chunk_model_60,
+    &death_chamber_biribiri_models_chunk_model_61, &death_chamber_biribiri_models_chunk_model_62, &death_chamber_biribiri_models_chunk_model_63, &death_chamber_biribiri_models_chunk_model_64,
+};
+
+NJS_TEXLIST *death_chamber_biribiri_models_texture_lists[65] = {
+#include "assets/stg25D/death_chamber_biribiri_models_texture_lists.inc"
+    death_chamber_biribiri_models_texture_lists_fields_0(
+        &death_chamber_biribiri_models_texture_list_1,
+        &death_chamber_biribiri_models_texture_list_2,
+        &death_chamber_biribiri_models_texture_list_3,
+        &death_chamber_biribiri_models_texture_list_4,
+        &death_chamber_biribiri_models_texture_list_5,
+        &death_chamber_biribiri_models_texture_list_6,
+        &death_chamber_biribiri_models_texture_list_7,
+        &death_chamber_biribiri_models_texture_list_8,
+        &death_chamber_biribiri_models_texture_list_9,
+        &death_chamber_biribiri_models_texture_list_10,
+        &death_chamber_biribiri_models_texture_list_11,
+        &death_chamber_biribiri_models_texture_list_12,
+        &death_chamber_biribiri_models_texture_list_13,
+        &death_chamber_biribiri_models_texture_list_14,
+        &death_chamber_biribiri_models_texture_list_15,
+        &death_chamber_biribiri_models_texture_list_16,
+        &death_chamber_biribiri_models_texture_list_17,
+        &death_chamber_biribiri_models_texture_list_18,
+        &death_chamber_biribiri_models_texture_list_19,
+        &death_chamber_biribiri_models_texture_list_20,
+        &death_chamber_biribiri_models_texture_list_21,
+        &death_chamber_biribiri_models_texture_list_22,
+        &death_chamber_biribiri_models_texture_list_23,
+        &death_chamber_biribiri_models_texture_list_24,
+        &death_chamber_biribiri_models_texture_list_25,
+        &death_chamber_biribiri_models_texture_list_26,
+        &death_chamber_biribiri_models_texture_list_27,
+        &death_chamber_biribiri_models_texture_list_28,
+        &death_chamber_biribiri_models_texture_list_29,
+        &death_chamber_biribiri_models_texture_list_30,
+        &death_chamber_biribiri_models_texture_list_31,
+        &death_chamber_biribiri_models_texture_list_32,
+        &death_chamber_biribiri_models_texture_list_33,
+        &death_chamber_biribiri_models_texture_list_34,
+        &death_chamber_biribiri_models_texture_list_35,
+        &death_chamber_biribiri_models_texture_list_36,
+        &death_chamber_biribiri_models_texture_list_37,
+        &death_chamber_biribiri_models_texture_list_38,
+        &death_chamber_biribiri_models_texture_list_39,
+        &death_chamber_biribiri_models_texture_list_40,
+        &death_chamber_biribiri_models_texture_list_41,
+        &death_chamber_biribiri_models_texture_list_42,
+        &death_chamber_biribiri_models_texture_list_43,
+        &death_chamber_biribiri_models_texture_list_44,
+        &death_chamber_biribiri_models_texture_list_45,
+        &death_chamber_biribiri_models_texture_list_46,
+        &death_chamber_biribiri_models_texture_list_47,
+        &death_chamber_biribiri_models_texture_list_48,
+        &death_chamber_biribiri_models_texture_list_49,
+        &death_chamber_biribiri_models_texture_list_50,
+        &death_chamber_biribiri_models_texture_list_51,
+        &death_chamber_biribiri_models_texture_list_52,
+        &death_chamber_biribiri_models_texture_list_53,
+        &death_chamber_biribiri_models_texture_list_54,
+        &death_chamber_biribiri_models_texture_list_55,
+        &death_chamber_biribiri_models_texture_list_56,
+        &death_chamber_biribiri_models_texture_list_57,
+        &death_chamber_biribiri_models_texture_list_58,
+        &death_chamber_biribiri_models_texture_list_59,
+        &death_chamber_biribiri_models_texture_list_60,
+        &death_chamber_biribiri_models_texture_list_61,
+        &death_chamber_biribiri_models_texture_list_62,
+        &death_chamber_biribiri_models_texture_list_63,
+        &death_chamber_biribiri_models_texture_list_64
+    ),
+};
+
+s32 death_chamber_biribiri_models_signed_words =
+ASSET_death_chamber_biribiri_models_signed_words
+;
+f32 deathchamber_biribiri_models_float_value =
+ASSET_lbl_25_data_821BC
+;
+u32 death_chamber_biribiri_models_unsigned_words =
+ASSET_death_chamber_biribiri_models_unsigned_words
+;

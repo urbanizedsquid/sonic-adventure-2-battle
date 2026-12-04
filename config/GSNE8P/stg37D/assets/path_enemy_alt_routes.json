@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_01!.data:0x108980",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_02!.data:0x108a94",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_03!.data:0x108cc0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_04!.data:0x108e10",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_04"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_05!.data:0x10935c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_05"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_06!.data:0x1095ec",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_06"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_07!.data:0x10964c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_07"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_08!.data:0x109738",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_08"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_09!.data:0x10993c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_09"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_10!.data:0x109aa0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_10"
+    },
+    {
+      "symbol": "cannons_core_rouge_path_enemy_alt_routes_path_table_11!.data:0x109b8c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_cannons_core_rouge_path_enemy_alt_routes_path_table_11"
+    }
+  ]
+}

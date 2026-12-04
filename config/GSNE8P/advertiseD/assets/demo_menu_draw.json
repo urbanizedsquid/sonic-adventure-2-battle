@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_tgs_title_exec_name!.data:0x203e10",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_tgs_title_exec_name"
+    },
+    {
+      "symbol": "advertise_tgs_title_name!.data:0x203e20",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_tgs_title_name"
+    },
+    {
+      "symbol": "advertiseDemoMenuBlinkOpacity!.data:0x203e08",
+      "format": "asset:Float:2",
+      "name": "ASSET_advertise_demo_menu_draw_float_values"
+    }
+  ]
+}

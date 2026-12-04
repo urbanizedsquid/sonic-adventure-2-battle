@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_wall_collision_pair_collision_shapes_01!.data:0x1313c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pyramid_cave_2p_wall_collision_pair_collision_shapes_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_wall_collision_pair_collision_shapes_02!.data:0x1313f8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pyramid_cave_2p_wall_collision_pair_collision_shapes_02"
+    }
+  ]
+}

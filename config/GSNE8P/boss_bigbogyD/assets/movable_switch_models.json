@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "shared_movable_switch_models_sikake_01_128_text_bank!.data:0x76f40",
+      "format": "asset:u8:14",
+      "name": "ASSET_shared_movable_switch_models_sikake_01_128_text_bank"
+    },
+    {
+      "symbol": "shared_movable_switch_models_sikake_02_128_text_bank!.data:0x76f50",
+      "format": "asset:u8:14",
+      "name": "ASSET_shared_movable_switch_models_sikake_02_128_text_bank"
+    },
+    {
+      "symbol": "shared_movable_switch_models_sikake_03_64_text_bank!.data:0x76f60",
+      "format": "asset:u8:13",
+      "name": "ASSET_shared_movable_switch_models_sikake_03_64_text_bank"
+    },
+    {
+      "symbol": "shared_movable_switch_models_sikake_04_64_text_bank!.data:0x78664",
+      "format": "asset:u8:13",
+      "name": "ASSET_shared_movable_switch_models_sikake_04_64_text_bank"
+    },
+    {
+      "symbol": "shared_movable_switch_models_sikake_15_64_text_bank!.data:0x78674",
+      "format": "asset:u8:13",
+      "name": "ASSET_shared_movable_switch_models_sikake_15_64_text_bank"
+    },
+    {
+      "symbol": "shared_movable_switch_models_bytes_bank_3!.data:0x79760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_movable_switch_models_bytes_bank_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_bank_1!.data:0x77054",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_bank_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_bank_2!.data:0x77240",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_bank_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_bank_3!.data:0x7742c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_bank_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_cnk_normal_stream9_records_bank_4!.data:0x78568",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_movable_switch_models_cnk_normal_stream9_records_bank_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_bank_1!.data:0x782cc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_bank_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_bank_2!.data:0x7834c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_bank_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_float_keys_bank_3!.data:0x783cc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_movable_switch_models_float_keys_bank_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_points_bank_4!.data:0x79b98",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_shared_movable_switch_models_points_bank_4"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_bank_1!.data:0x76f9c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_bank_1"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_bank_2!.data:0x77188",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_bank_2"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_bank_3!.data:0x77374",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_bank_3"
+    },
+    {
+      "symbol": "shared_movable_switch_models_signed_halfwords_bank_5!.data:0x784ac",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_shared_movable_switch_models_signed_halfwords_bank_5"
+    },
+    {
+      "symbol": "shared_movable_switch_models_vectors_bank_4!.data:0x79c70",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_shared_movable_switch_models_vectors_bank_4"
+    }
+  ]
+}

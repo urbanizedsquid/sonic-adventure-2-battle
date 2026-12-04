@@ -1,0 +1,804 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+STAGE/shared/item_monitor.c:
+	.text       start:0x00023B5C end:0x000246D8
+	.text       start:0x000246D8 end:0x00024804
+	.data       start:0x00066710 end:0x00066738
+	.rodata     start:0x00000B08 end:0x00000B44
+
+stg08D/assets/activation_particle_data.c:
+	.data       start:0x000537C8 end:0x000538F5 align:8
+
+stg08D/assets/chao_key_texture_links.c:
+	.data       start:0x00057B18 end:0x00057B68 align:8
+
+stg08D/assets/container_collision_and_breakage.c:
+	.data       start:0x0005AA70 end:0x0005AB1D align:8
+
+stg08D/assets/effect_collision_and_projectile.c:
+	.data       start:0x0009D528 end:0x0009DF23 align:8
+
+stg08D/assets/emerald_texture_and_chunk_models.c:
+	.data       start:0x0005BC48 end:0x0005CA9D align:8
+
+
+
+stg08D/assets/kumi_enemy_models_and_textures.c:
+	.data       start:0x000AE458 end:0x000B4C8E align:8
+
+stg08D/assets/trajectory_launcher_geometry_and_motion.c:
+	.data       start:0x0008AF80 end:0x0008C468 align:32
+
+stg08D/assets/weapons_bed_launcher_root.c:
+	.data       start:0x00088AC8 end:0x0008AF80 align:8
+
+stg08D/assets/textured_ground_enemy_variant.c:
+	.data       start:0x000B9940 end:0x000BBCD7 align:8
+
+
+
+stg08D/assets/golem_archive_name.c:
+	.data       start:0x000BBD18 end:0x000BBD1F align:8
+
+
+stg08D/assets/ground_enemy_model_motion.c:
+	.data       start:0x000B8198 end:0x000B84D0 align:8
+
+stg08D/assets/ground_enemy_uv_models.c:
+	.data       start:0x000B84D0 end:0x000B9940 align:8
+
+stg08D/assets/ground_monitor_reward_models.c:
+	.data       start:0x00064CC0 end:0x00065C9D align:32
+
+
+stg08D/assets/hint_box_overlay_and_message.c:
+	.data       start:0x000630C0 end:0x00063268 align:8
+
+
+
+
+stg08D/assets/item_monitor_geometry_and_actions.c:
+	.data       start:0x00065CA0 end:0x00066710 align:8
+
+stg08D/assets/kdasiba_ginja_models.c:
+	.data       start:0x000673A0 end:0x00067500 align:32
+
+stg08D/assets/kdasiba_solids_and_effects.c:
+	.data       start:0x00067A48 end:0x00068168 align:8
+
+stg08D/assets/kdasiba_vertex_and_material_data.c:
+	.data       start:0x000670A0 end:0x00067390 align:32
+
+
+
+stg08D/assets/mobile_land_ginja_models.c:
+	.data       start:0x00055360 end:0x00055F68 align:8
+
+
+
+
+stg08D/assets/phasing_enemy_controls.c:
+	.data       start:0x000AC838 end:0x000AC8AF align:8
+
+stg08D/assets/pipe_and_container_models.c:
+	.data       start:0x00058640 end:0x00059B28 align:32
+
+stg08D/assets/ring_particle_models.c:
+	.data       start:0x00053280 end:0x00053448 align:8
+
+
+stg08D/assets/security_hall_rotating_platform_texture_entries.c:
+	.data       start:0x00064B90 end:0x00064BD0 align:8
+
+
+stg08D/assets/sikake_01_texture_mesh.c:
+	.data       start:0x000887E0 end:0x00088AC8 align:32
+
+stg08D/assets/sikake_25_collision_and_models.c:
+	.data       start:0x00095328 end:0x00095654 align:8
+
+stg08D/assets/snow_and_splash_particles.c:
+	.data       start:0x000534A8 end:0x00053790 align:8
+
+stg08D/assets/stage_prop_ginja_models.c:
+	.data       start:0x00053900 end:0x00055230 align:32
+
+stg08D/assets/switch_launcher_runtime.c:
+	.data       start:0x0008F328 end:0x0008F440 align:8
+
+
+stg08D/assets/upgrade_uv_polygons.c:
+	.data       start:0x0006B1F8 end:0x0007F596 align:8
+
+STAGE/stg08_securityhall/stage_render_resources.c:
+	.text       start:0x0001ADF8 end:0x0001B7FC
+	.rodata     start:0x00000948 end:0x00000968
+	.bss        start:0x00004D98 end:0x00004D9C align:8
+
+stg08D/assets/ginja_scene_assets.c:
+	.data start:0x000345E0 end:0x0003F9B0 align:32
+
+stg08D/assets/sdk_scene_assets.c:
+	.data start:0x0005CAA0 end:0x00062388 align:8
+
+stg08D/assets/scenery.c:
+	.data       start:0x00000040 end:0x00032D94 align:32
+
+
+
+STAGE/stg08_securityhall/paper.c:
+	.text       start:0x00000000 end:0x00000CB8
+	.rodata     start:0x00000000 end:0x00000044
+	.bss        start:0x00000000 end:0x00000008 align:8
+	.data       start:0x00000000 end:0x0000002C align:8
+
+
+STAGE/stg08_securityhall/breakable_placement.c:
+	.text       start:0x00000CB8 end:0x00000EF8
+	.rodata     start:0x00000048 end:0x0000005C
+	.data       start:0x00032DA0 end:0x000345C4 align:32
+
+STAGE/stg08_securityhall/cashbox.c:
+	.text       start:0x00000EF8 end:0x00002440
+	.rodata     start:0x00000060 end:0x000000C0
+	.bss        start:0x00000008 end:0x000030C8 align:8
+
+
+STAGE/stg08_securityhall/moving_container.c:
+	.text       start:0x00002440 end:0x00002D6C
+	.rodata     start:0x000000C0 end:0x000000F8
+
+
+STAGE/stg08_securityhall/dobjf.c:
+	.text       start:0x00002D6C end:0x00003368
+	.rodata     start:0x000000F8 end:0x00000118
+
+
+STAGE/stg08_securityhall/fog_switch.c:
+	.text       start:0x00003368 end:0x0000368C
+
+
+STAGE/stg08_securityhall/lazer.c:
+	.text       start:0x0000368C end:0x00004114
+	.rodata     start:0x00000118 end:0x00000170
+	.bss        start:0x000030C8 end:0x000030CC align:8
+
+STAGE/stg08_securityhall/queued_glow.c:
+	.text       start:0x00004114 end:0x000043F8
+	.rodata     start:0x00000170 end:0x00000174
+	.bss        start:0x000030D0 end:0x000044D8 align:8
+
+
+STAGE/stg08_securityhall/platform_debris_emitter.c:
+	.text       start:0x000043F8 end:0x00004A20
+	.rodata     start:0x00000178 end:0x00000198
+	.bss        start:0x000044D8 end:0x000044DC align:8
+
+
+common/check_stage_task_range.c:
+	.text       start:0x00004A20 end:0x00004A48
+
+STAGE/security_hall/stage_prop.c:
+	.text       start:0x00004A48 end:0x00004DD0
+	.rodata     start:0x00000198 end:0x000001AC
+
+STAGE/stg08_securityhall/breakable_security_device.c:
+	.text       start:0x00004DD0 end:0x00005638
+	.rodata     start:0x000001B0 end:0x000001F8
+
+STAGE/stg08_securityhall/wind.c:
+	.text       start:0x00005638 end:0x00005A1C
+	.text       start:0x00005A1C end:0x00005BF4
+	.rodata     start:0x000001F8 end:0x00000200
+	.bss        start:0x000044E0 end:0x000044E8 align:8
+	.data       start:0x0004ADE0 end:0x0004CA7C align:8
+
+
+common/stage_entry.c:
+	.text       start:0x00005BF4 end:0x00005C20
+
+STAGE/stg08_securityhall/stage_setup.c:
+	.text       start:0x00005C20 end:0x0000681C
+	.rodata     start:0x00000200 end:0x00000258
+	.data       start:0x0004CA80 end:0x00052279 align:8
+	.bss        start:0x000044E8 end:0x00004918 align:8
+
+STAGE/stg08/stage_light_file_default_suffix.c:
+	.text       start:0x0000681C end:0x00006A7C
+	.data       start:0x00052280 end:0x00052288
+
+STAGE/stg08/contact_shadow_query.c:
+	.text       start:0x00006A7C end:0x00006B9C
+
+STAGE/security_hall/capture_ribbon.c:
+	.text       start:0x00006B9C end:0x0000B340
+	.text       start:0x0000B340 end:0x0000B3CC
+	.rodata     start:0x00000258 end:0x00000374
+	.data       start:0x00052288 end:0x000523D0 align:8
+	.bss        start:0x00004918 end:0x00004D20 align:8
+
+STAGE/stg08_securityhall/region_query.c:
+	.text       start:0x0000B3CC end:0x0000B4F8
+	.rodata     start:0x00000378 end:0x00000384
+	.bss        start:0x00004D20 end:0x00004D24 align:8
+
+OBJECT/original/benchmark_01a138e8/stg08D/stage_scene_hooks.c:
+	.text       start:0x0000B4F8 end:0x0000B500
+
+STAGE/stg08_securityhall/scaled_effect_model.c:
+	.text       start:0x0000B500 end:0x0000B5C8
+	.rodata     start:0x00000388 end:0x00000390
+
+STAGE/stg08_securityhall/ef_crash3d.c:
+	.text       start:0x0000B5C8 end:0x0000D504
+	.rodata     start:0x00000390 end:0x000003F4
+	.bss        start:0x00004D30 end:0x00004D38 align:8
+
+common/falling_particle.c:
+	.text       start:0x0000D504 end:0x0000D760
+	.rodata     start:0x000003F8 end:0x00000420
+
+common/flash_effect.c:
+	.text       start:0x0000D760 end:0x0000DDBC
+	.rodata     start:0x00000420 end:0x00000458
+
+common/item_icons.c:
+	.text       start:0x0000DDBC end:0x0000E830
+	.rodata     start:0x00000458 end:0x000004A0
+
+common/spark_particle.c:
+	.text       start:0x0000E830 end:0x0000EB3C
+	.rodata     start:0x000004A0 end:0x000004C8
+
+STAGE/stg08_securityhall/stage_fog.c:
+	.text       start:0x0000EB3C end:0x0000F28C
+	.rodata     start:0x000004C8 end:0x000004F0
+	.bss        start:0x00004D38 end:0x00004D50 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x0000F28C end:0x0000FB1C
+	.rodata     start:0x000004F0 end:0x00000534
+
+STAGE/stg08_securityhall/ring_seed_effect.c:
+	.text       start:0x0000FB1C end:0x000101C4
+	.rodata     start:0x00000538 end:0x00000554
+	.bss        start:0x00004D50 end:0x00004D58 align:8
+
+
+
+common/flutter_particle_emission.c:
+	.text       start:0x000101C4 end:0x00010A7C
+	.rodata     start:0x00000558 end:0x000005A0
+
+
+STAGE/stg08_securityhall/collision_volume.c:
+	.text       start:0x00010A7C end:0x00010E20
+	.rodata     start:0x000005A0 end:0x000005A8
+	.data       start:0x000530E8 end:0x000531D8 align:8
+
+common/sine_particle.c:
+	.text       start:0x00010E20 end:0x00011488
+	.rodata     start:0x000005A8 end:0x000005DC
+
+common/drift_particle.c:
+	.text       start:0x00011488 end:0x00011C58
+	.rodata     start:0x000005E0 end:0x0000061C
+
+STAGE/stg08/collision_marker.c:
+	.text       start:0x00011C58 end:0x00011DC8
+	.data       start:0x00053448 end:0x000534A8
+
+STAGE/stg08_securityhall/snow_particle.c:
+	.text       start:0x00011DC8 end:0x00012C64
+	.rodata     start:0x00000620 end:0x00000660
+
+common/randomized_particle.c:
+	.text       start:0x00012C64 end:0x00013088
+	.rodata     start:0x00000660 end:0x0000068C
+
+STAGE/stg08_securityhall/six_point_particle.c:
+	.text       start:0x00013088 end:0x00013890
+	.rodata     start:0x00000690 end:0x000006B4
+	.data       start:0x00053790 end:0x000537C8 align:8
+	.bss        start:0x00004D58 end:0x00004D64 align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00013890 end:0x00013A4C
+	.rodata     start:0x000006B8 end:0x000006E0
+
+OBJECT/activation_trail_with_stage_messages/wphole.c:
+	.text       start:0x00013A4C end:0x00014A8C
+	.text       start:0x00014A8C end:0x00014DCC
+	.rodata     start:0x000006E0 end:0x00000730
+
+
+
+
+STAGE/stg08_securityhall/launch_platform.c:
+	.text       start:0x00014DCC end:0x0001578C
+	.rodata     start:0x00000730 end:0x00000770
+	.bss        start:0x00004D68 end:0x00004D6C align:8
+
+
+common/mobile_land_repeat.c:
+	.text       start:0x0001578C end:0x00015C10
+	.rodata     start:0x00000770 end:0x0000078C
+
+STAGE/stg08_securityhall/model_animation.c:
+	.text       start:0x00015C10 end:0x00015E0C
+	.data       start:0x00055230 end:0x00055360 align:8
+
+STAGE/stg08_securityhall/bunchin.c:
+	.text       start:0x00015E0C end:0x00017268
+	.rodata     start:0x00000790 end:0x000007D4
+	.bss        start:0x00004D70 end:0x00004D74 align:8
+	.data       start:0x00055F80 end:0x00057314 align:32
+
+STAGE/stg08_securityhall/chao_key.c:
+	.text       start:0x00017268 end:0x00017D28
+	.rodata     start:0x000007D8 end:0x00000824
+	.bss        start:0x00004D78 end:0x00004D7C align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00017D28 end:0x000180DC
+	.rodata     start:0x00000828 end:0x00000848
+
+STAGE/stg08_securityhall/o_container_chao.c:
+	.text       start:0x000180DC end:0x00018A4C
+	.rodata     start:0x00000848 end:0x00000890
+	.bss        start:0x00004D80 end:0x00004D84 align:8
+
+STAGE/stg08_securityhall/iron_container.c:
+	.text       start:0x00018A4C end:0x00019664
+	.rodata     start:0x00000890 end:0x000008D8
+	.bss        start:0x00004D88 end:0x00004D8C align:8
+
+STAGE/stg08_securityhall/wood_container.c:
+	.text       start:0x00019664 end:0x0001A4A8
+	.rodata     start:0x000008D8 end:0x0000092C
+	.bss        start:0x00004D90 end:0x00004D94 align:8
+
+common/ring_placement.c:
+	.text       start:0x0001A4A8 end:0x0001ADF8
+	.rodata     start:0x00000930 end:0x00000944
+
+
+STAGE/stg08_securityhall/placement_target.c:
+	.text       start:0x0001B7FC end:0x0001C220
+	.rodata     start:0x00000968 end:0x00000988
+	.bss        start:0x00004DA0 end:0x000053E8 align:8
+	.data       start:0x0005AB20 end:0x0005BBC4 align:8
+
+
+
+STAGE/stg08_securityhall/particle_emitter.c:
+	.text       start:0x0001C220 end:0x0001CBF4
+	.rodata     start:0x00000988 end:0x000009B8
+	.data       start:0x0005BBC8 end:0x0005BC44
+
+STAGE/stg08_securityhall/emerald.c:
+	.text       start:0x0001CBF4 end:0x00020044
+	.rodata     start:0x000009B8 end:0x00000A20
+	.bss        start:0x000053E8 end:0x000053EC align:8
+
+STAGE/stg08_securityhall/goal_ring.c:
+	.text       start:0x00020044 end:0x00021360
+	.rodata     start:0x00000A20 end:0x00000A78
+	.bss        start:0x000053F0 end:0x000053F4 align:8
+
+
+
+OBJECT/hint_box_with_message_cache_and_state/hint_box.c:
+	.text       start:0x00021360 end:0x00021428
+	.text       start:0x00021428 end:0x00021E48
+	.rodata     start:0x00000A78 end:0x00000AA4
+	.bss        start:0x000053F8 end:0x000053FC align:8
+
+
+STAGE/stg08_securityhall/rotating_platform.c:
+	.text       start:0x00021E48 end:0x000229B4
+	.rodata     start:0x00000AA8 end:0x00000AD0
+	.data       start:0x00064BD0 end:0x00064CB4 align:8
+	.bss        start:0x00005400 end:0x00005404 align:8
+
+STAGE/shared/item_growth/ground_item_controller.c:
+	.text       start:0x000229B4 end:0x00023B5C
+	.rodata     start:0x00000AD0 end:0x00000B08
+	.bss        start:0x00005408 end:0x0000540C align:8
+
+
+
+
+
+
+STAGE/stg08_securityhall/floating_reward_with_grants.c:
+	.text       start:0x00024804 end:0x000254D4
+	.data       start:0x00066738 end:0x00067090
+	.rodata     start:0x00000B48 end:0x00000B8C
+
+
+
+
+OBJECT/shared/kdasiba/o_kdasiba.c:
+	.text       start:0x000254D4 end:0x00025E88
+	.rodata     start:0x00000B90 end:0x00000BDC
+	.data       start:0x00067500 end:0x00067A48 align:8
+
+STAGE/stg08_security_hall/kd_door.c:
+	.text       start:0x00025E88 end:0x000268A4
+	.rodata     start:0x00000BE0 end:0x00000C18
+
+STAGE/stg08_securityhall/conditional_child.c:
+	.text       start:0x000268A4 end:0x00026ABC
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00026ABC end:0x00027A30
+	.rodata     start:0x00000C18 end:0x00000C48
+
+common/conditional_spring.c:
+	.text       start:0x00027A30 end:0x00027D64
+
+STAGE/stg08_securityhall/kd_warp_hole.c:
+	.text       start:0x00027D64 end:0x00028F80
+	.rodata     start:0x00000C48 end:0x00000C70
+
+
+STAGE/stg08_securityhall/upgrade_item.c:
+	.text       start:0x000299E4 end:0x0002BB34
+	.rodata     start:0x00000CA0 end:0x00000D10
+	.bss        start:0x00005410 end:0x00005418 align:8
+
+STAGE/stg08_securityhall/timed_score_trigger.c:
+	.text       start:0x0002BB34 end:0x0002BE34
+
+STAGE/stg08_securityhall/stage_dialog_bank.c:
+	.text       start:0x0002BE34 end:0x0002BE94
+	.text       start:0x0002BE94 end:0x0002C00C
+
+STAGE/security_hall/omochao_fallback_dialogue.c:
+	.text       start:0x0002C00C end:0x00030418
+	.rodata     start:0x00000D10 end:0x00000DF4
+	.data       start:0x000848B0 end:0x00084AA4 align:8
+
+STAGE/stg08_securityhall/fragment_collapse.c:
+	.text       start:0x00030418 end:0x00030EE4
+	.rodata     start:0x00000DF8 end:0x00000E40
+	.bss        start:0x00005428 end:0x00005430 align:8
+	.data       start:0x00084AC0 end:0x00086F60 align:32
+
+OBJECT/o_ring.c:
+	.text       start:0x00030F40 end:0x0003390C
+	.rodata     start:0x00000E40 end:0x00000EE0
+	.data       start:0x00086F60 end:0x000887E0
+	.bss        start:0x00005430 end:0x00005440
+
+
+common/range_task_idle.c:
+	.text       start:0x0003390C end:0x00033934
+
+common/launcher_presets/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00033934 end:0x00035598
+	.rodata     start:0x00000EE0 end:0x00000F78
+	.data       start:0x0008C468 end:0x0008C4AC
+
+common/switch_movable.c:
+	.text       start:0x00035598 end:0x0003703C
+	.rodata     start:0x00000F78 end:0x00001008
+
+STAGE/stg08_security_hall/savepoint.c:
+	.text       start:0x00037248 end:0x000382D8
+	.rodata     start:0x00001008 end:0x0000103C
+	.data       start:0x0008F440 end:0x0009179C
+
+STAGE/stg08_security_hall/proximity_reward.c:
+	.text       start:0x00039F6C end:0x0003A87C
+	.text       start:0x0003A87C end:0x0003A968
+	.rodata     start:0x00001090 end:0x000010BC
+
+
+
+STAGE/stg08_security_hall/oscillating_spring.c:
+	.text       start:0x0003A968 end:0x0003B798
+	.rodata     start:0x000010C0 end:0x00001120
+
+common/qfabsf.c:
+	.text       start:0x0003B798 end:0x0003B7B8
+
+STAGE/stg08_securityhall/o_skull.c:
+	.text       start:0x0003B7B8 end:0x0003BFF0
+	.rodata     start:0x00001120 end:0x00001158
+
+STAGE/stg08_securityhall/soap_switch.c:
+	.text       start:0x0003BFF0 end:0x0003C1DC
+
+STAGE/stg08_securityhall/falling_placement.c:
+	.text       start:0x0003C1DC end:0x0003C580
+	.rodata     start:0x00001158 end:0x00001180
+
+
+
+OBJECT/o_spring.c:
+	.text       start:0x0003C580 end:0x0003D6A4
+	.rodata     start:0x00001180 end:0x000011DC
+	.bss        start:0x00005458 end:0x0000545C
+
+common/phase_particle.c:
+	.text       start:0x0003D6A4 end:0x0003E9F8
+	.rodata     start:0x000011E0 end:0x0000123C
+
+common/pressure_point_registry.c:
+	.text       start:0x0003E9F8 end:0x0003EA8C
+
+
+
+STAGE/stg08_securityhall/bouncing_switch.c:
+	.text       start:0x0003EA8C end:0x0003EB04
+	.text       start:0x0003EB04 end:0x0004023C
+	.rodata     start:0x00001240 end:0x000012C8
+
+STAGE/stg08_securityhall/spring_player_platform.c:
+	.text       start:0x0004023C end:0x00041784
+	.rodata     start:0x000012C8 end:0x00001328
+	.data       start:0x00099680 end:0x0009B36C align:32
+	.bss        start:0x00005460 end:0x00005464 align:8
+
+STAGE/stg08_securityhall/player_reward_trigger.c:
+	.text       start:0x00041784 end:0x00041A38
+	.text       start:0x00041A38 end:0x00041A3C
+	.rodata     start:0x00001328 end:0x00001330
+
+
+
+common/streak.c:
+	.text       start:0x00041B9C end:0x00042150
+	.rodata     start:0x00001338 end:0x00001360
+
+
+STAGE/stg08_securityhall/enemy_bomb.c:
+	.text       start:0x00042150 end:0x00043BCC
+	.rodata     start:0x00001360 end:0x000013F4
+	.data       start:0x0009C548 end:0x0009C7AF align:8
+	.bss        start:0x00005468 end:0x0000546C align:8
+
+STAGE/stg08_securityhall/attachment_projectile.c:
+	.text       start:0x00043BCC end:0x00044B6C
+	.rodata     start:0x000013F8 end:0x00001450
+	.bss        start:0x00005470 end:0x00005474 align:8
+
+
+
+
+STAGE/stg08_securityhall/shrinking_sprite_with_texture_task.c:
+	.text       start:0x00044B6C end:0x000450DC
+	.rodata     start:0x00001450 end:0x00001490
+	.bss        start:0x00005478 end:0x0000547C align:8
+
+STAGE/stg08_securityhall/enemy_bullet.c:
+	.text       start:0x000450DC end:0x00045E44
+	.rodata     start:0x00001490 end:0x000014D4
+	.bss        start:0x00005480 end:0x00005484 align:8
+
+STAGE/stg08_securityhall/enemy_laser.c:
+	.text       start:0x00045E44 end:0x000469B4
+	.rodata     start:0x000014D8 end:0x00001510
+	.bss        start:0x00005488 end:0x0000548C align:8
+
+
+STAGE/security_hall/enemy_light.c:
+	.text       start:0x000469B4 end:0x00046FC4
+	.rodata     start:0x00001510 end:0x000015A4
+	.bss        start:0x00005490 end:0x0000749C align:8
+	.text       start:0x00046FC4 end:0x00047120
+
+STAGE/stg08_security_hall/timed_burst.c:
+	.text       start:0x00047120 end:0x00048564
+	.rodata     start:0x000015A8 end:0x00001664
+	.data       start:0x0009DF28 end:0x0009FE8B align:8
+	.text       start:0x00048564 end:0x00048690
+	.bss        start:0x000074A0 end:0x000074A4 align:8
+
+
+STAGE/security_hall/path_enemy/path_enemy.c:
+	.text       start:0x00048690 end:0x0004A5A8
+	.rodata     start:0x00001668 end:0x00001700
+	.data       start:0x0009FE90 end:0x000AA9C8 align:8
+	.bss        start:0x000074A8 end:0x000074B0 align:8
+
+
+
+
+STAGE/stg08_security_hall/animated_enemy.c:
+	.text       start:0x0004A5A8 end:0x0004A5E4
+	.text       start:0x0004A5E4 end:0x0004B3C4
+	.rodata     start:0x00001700 end:0x00001748
+	.data       start:0x000AC8B0 end:0x000AC8CC
+	.bss        start:0x000074B0 end:0x000074B4 align:8
+
+
+STAGE/shared/kumi_enemy_with_resources/kumi_enemy.c:
+	.text       start:0x0004B3C4 end:0x0004D90C
+	.rodata     start:0x00001748 end:0x000017E4
+	.data       start:0x000B4C90 end:0x000B4CDC align:8
+	.bss        start:0x000074B8 end:0x000074CC align:8
+
+
+
+STAGE/shared/textured_ground_enemy_with_texture_state/textured_ground_enemy_local_state.c:
+	.text       start:0x0004D90C end:0x0004F9E8
+	.rodata     start:0x000017E8 end:0x000018B8
+	.data       start:0x000BBCD8 end:0x000BBD14
+	.bss        start:0x000074D0 end:0x000074D8 align:8
+
+stg08D/assets/golem.c:
+	.data       start:0x000BBD20 end:0x000CB8A7 align:8
+
+
+STAGE/shared/patrol_shooter/patrol_shooter.c:
+	.text       start:0x0004F9E8 end:0x00052494
+	.rodata     start:0x000018B8 end:0x00001990
+	.data       start:0x000CB8A8 end:0x000CB900
+	.bss        start:0x000074D8 end:0x00007510 align:8
+
+STAGE/stg08_security_hall/kyoko_enemy.c:
+	.text       start:0x00052494 end:0x000548F4
+	.rodata     start:0x00001990 end:0x00001A50
+	.data       start:0x000CB900 end:0x000CF36C align:8
+	.bss        start:0x00007510 end:0x00007514 align:8
+
+
+STAGE/shared/hint_monitor.c:
+	.text       start:0x000382D8 end:0x0003893C
+	.text       start:0x0003893C end:0x00039F6C
+	.rodata     start:0x00001040 end:0x00001090
+
+
+stg08D/assets/ginja_geometry.c:
+	.data start:0x0003F9C0 end:0x00044C68 align:32
+
+
+stg08D/assets/model_resources.c:
+	.data       start:0x00095660 end:0x00099674 align:32
+
+
+
+
+
+
+stg08D/assets/ginja_scene_props.c:
+	.data       start:0x00044C80 end:0x00046C08 align:32
+
+stg08D/assets/ginja_scene_models.c:
+	.data       start:0x00046C20 end:0x0004ADE0 align:32
+
+
+
+
+stg08D/assets/vertex_models.c:
+	.data start:0x000B6648 end:0x000B8198 align:8
+
+
+
+stg08D/assets/omochao_models.c:
+	.data start:0x0007FC20 end:0x000848B0 align:32
+
+STAGE/stg08/switch_movable.c:
+	.text        start:0x0003703C end:0x00037248
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00030EE4 end:0x00030F40
+
+
+STAGE/stg08_securityhall/chunk_prop.c:
+	.text       start:0x00041A3C end:0x00041B9C
+	.rodata     start:0x00001330 end:0x00001334
+	.data       start:0x0009B370 end:0x0009B8C8 align:8
+
+
+
+STAGE/stg08_securityhall/assets/bombfire_model.c:
+	.data       start:0x000523D0 end:0x00052D83 align:8
+
+
+STAGE/stg08_securityhall/assets/lens_flare_textures.c:
+	.data       start:0x00052D88 end:0x000530E4 align:8
+
+STAGE/stg08_securityhall/assets/chao_key_models.c:
+	.data       start:0x00057318 end:0x00057B18 align:8
+
+STAGE/stg08_securityhall/assets/chao_pipe_model.c:
+	.data       start:0x00057B68 end:0x00058640
+
+STAGE/stg08_securityhall/assets/wood_container_texture_list.c:
+	.data       start:0x00059B40 end:0x0005AA70 align:32
+
+STAGE/stg08_securityhall/assets/hint_box_textures.c:
+	.data       start:0x00062388 end:0x000630C0 align:8
+
+STAGE/stg08_securityhall/assets/sikake_01_geometry.c:
+	.data       start:0x00063268 end:0x00064B90 align:8
+
+STAGE/stg08_securityhall/stage_interaction.c:
+	.data       start:0x00068180 end:0x00069FA8 align:32
+	.text       start:0x00028F80 end:0x000299E4
+	.rodata     start:0x00000C70 end:0x00000CA0
+
+STAGE/stg08_securityhall/assets/upgrade_item_model.c:
+	.data       start:0x00069FA8 end:0x0006B1F8 align:8
+
+STAGE/stg08_securityhall/assets/sikake_25_chunk_geometry.c:
+	.data       start:0x000949E0 end:0x00095328 align:16
+
+STAGE/stg08_securityhall/assets/enemy_bomb_models.c:
+	.data       start:0x0009B8C8 end:0x0009C548 align:8
+
+STAGE/stg08_securityhall/assets/enemy_bomb_enemy_bomb.c:
+	.data       start:0x0009C7B0 end:0x0009D528
+
+STAGE/stg08_securityhall/assets/phasing_enemy_models.c:
+	.data       start:0x000AA9C8 end:0x000AC838 align:8
+
+STAGE/stg08_securityhall/assets/ground_enemy_variant_one.c:
+	.data       start:0x000B4CE0 end:0x000B6648 align:8
+
+
+
+stg08D/assets/switch_movable_texture_list.c:
+	.data       start:0x0008C4C0 end:0x0008F328 align:32
+
+stg08D/assets/sikake_12_13_16_models.c:
+	.data       start:0x000917A0 end:0x000949D8 align:32
+
+
+
+stg08D/assets/radical_highway_kumi_models.c:
+	.data       start:0x000AC8D0 end:0x000AE458 align:8
+
+
+stg08D/assets/ring_group_textures.c:
+	.data       start:0x000531D8 end:0x00053280
+
+
+stg08D/assets/upgrade_pickup_and_score_data.c:
+	.data       start:0x0007F598 end:0x0007FC0F align:8
+
+
+
+
+
+
+
+
+
+stg08D/assets/object_fog_state.c:
+	.bss        start:0x00004D28 end:0x00004D2C align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg08D/assets/stage_dialogue_state.c:
+	.bss        start:0x00005418 end:0x00005428 align:8
+
+
+stg08D/assets/savepoint_with_aligned_hint_state.c:
+	.bss        start:0x00005440 end:0x00005458 align:8

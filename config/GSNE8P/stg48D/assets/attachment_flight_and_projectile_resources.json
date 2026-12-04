@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0x1490e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0x149174",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0x149204",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    },
+    {
+      "symbol": "hidden_base_2p_attachment_flight_and_projectile_02_model_vertices!.data:0x149538",
+      "format": "asset:Fields_R_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_hidden_base_2p_attachment_flight_and_projectile_02_model_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_attachment_flight_and_projectile_attachment_uv_program!.data:0x149070",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A18_R_s16_s16_E_E_E",
+      "name": "ASSET_hidden_base_2p_attachment_flight_and_projectile_attachment_uv_program"
+    },
+    {
+      "symbol": "hidden_base_2p_attachment_flight_and_projectile_collision_shapes!.data:0x14960c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hidden_base_2p_attachment_flight_and_projectile_collision_shapes"
+    },
+    {
+      "symbol": "hidden_base_2p_attachment_flight_and_projectile_02_model_polygons!.data:0x1494e8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_hidden_base_2p_attachment_flight_and_projectile_02_model_polygons"
+    },
+    {
+      "symbol": "hidden_base_2p_attachment_flight_and_projectile_01_model_polygons!.data:0x149314",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_hidden_base_2p_attachment_flight_and_projectile_01_model_polygons"
+    },
+    {
+      "symbol": "hidden_base_2p_attachment_flight_and_projectile_01_vertices!.data:0x1493bc",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_hidden_base_2p_attachment_flight_and_projectile_01_vertices"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_47_model_chunk_model_polygons!.data:0x250ef0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_city_escape_sikake_47_model_chunk_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_47_model_chunk_model_vertices!.data:0x250f98",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_city_escape_sikake_47_model_chunk_model_vertices"
+    }
+  ]
+}

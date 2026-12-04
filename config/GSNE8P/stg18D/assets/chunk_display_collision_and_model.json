@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_chunk_display_collision_and_model_collision_shapes!.data:0x1176e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_dry_lagoon_chunk_display_collision_and_model_collision_shapes"
+    },
+    {
+      "symbol": "movable_object_collision_shapes!.data:0x1173f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_shared_chunk_display_collision_and_model_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "skull_collision_shapes!.data:0x117480",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_chunk_display_collision_and_model_collision_shapes_copy_2"
+    },
+    {
+      "symbol": "shared_chunk_display_collision_collision_shapes_copy!.data:0x1174b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_chunk_display_collision_collision_shapes_copy"
+    },
+    {
+      "symbol": "dry_lagoon_chunk_display_collision_and_model_signed_halfwords!.data:0x117550",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_dry_lagoon_chunk_display_collision_and_model_signed_halfwords"
+    },
+    {
+      "symbol": "dry_lagoon_chunk_display_collision_and_model_vertex_list!.data:0x1175f8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_dry_lagoon_chunk_display_collision_and_model_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "MobileLandTemplateModelPositions!.data:0x15aa3c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_points_copy_1"
+    },
+    {
+      "symbol": "MobileLandTemplateModelNormals!.data:0x15ab74",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_vectors_copy_1"
+    },
+    {
+      "symbol": "white_jungle_model_animation_static_model_vertex_list!.data:0x15a520",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_lbl_4_data_78CC0"
+    }
+  ]
+}

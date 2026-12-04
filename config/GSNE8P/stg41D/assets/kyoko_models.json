@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "kyoko_enemy_collision_shapes!.data:0xc7c24",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kyoko_enemy_collision_shapes"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot7TracksNode4AngleKeys!.data:0xc7ad8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_10"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot7TracksNode5AngleKeys!.data:0xc7af8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_11"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot7TracksNode6AngleKeys!.data:0xc7b18",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_12"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot7TracksNode7AngleKeys!.data:0xc7b38",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_13"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot7TracksNode1AngleKeys!.data:0xc7a98",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_9"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot7TracksNode0FloatKeys!.data:0xc7a78",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_kyoko_motion_float_keys_copy_5"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot7TracksNode3FloatKeys!.data:0xc7ab8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_kyoko_motion_float_keys_copy_6"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot1TracksNode4AngleKeys!.data:0xc76c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_1"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot1TracksNode5AngleKeys!.data:0xc7700",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_2"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot1TracksNode6AngleKeys!.data:0xc7740",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_3"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot1TracksNode7AngleKeys!.data:0xc7780",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_4"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot6TracksNode4AngleKeys!.data:0xc78ec",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_5"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot6TracksNode5AngleKeys!.data:0xc791c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_6"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot6TracksNode6AngleKeys!.data:0xc794c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_7"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot6TracksNode7AngleKeys!.data:0xc797c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kyoko_motion_angle_keys_copy_8"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot1TracksNode0FloatKeys!.data:0xc7640",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_kyoko_motion_float_keys_copy_1"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot1TracksNode3FloatKeys!.data:0xc7680",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_kyoko_motion_float_keys_copy_2"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot6TracksNode0FloatKeys!.data:0xc788c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kyoko_motion_float_keys_copy_3"
+    },
+    {
+      "symbol": "KyokoEnemyMotionSlot6TracksNode3FloatKeys!.data:0xc78bc",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kyoko_motion_float_keys_copy_4"
+    }
+  ]
+}

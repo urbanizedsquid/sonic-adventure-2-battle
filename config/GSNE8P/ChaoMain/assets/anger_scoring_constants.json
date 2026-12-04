@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "chaoAngerStandAggressionScale!.rodata:0x8b04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8B04"
+    },
+    {
+      "symbol": "al_score_behavior_anger_float_one!.rodata:0x8b00",
+      "format": "asset:f32",
+      "name": "ASSET_al_score_behavior_anger_float_one"
+    },
+    {
+      "symbol": "chaoAngerScoreBaseline!.rodata:0x8afc",
+      "format": "asset:f32",
+      "name": "ASSET_chaoAngerScoreBaseline"
+    },
+    {
+      "symbol": "chaoAngerStandFirstVoiceCutoff!.rodata:0x8af4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AF4"
+    },
+    {
+      "symbol": "chaoAngerStandSecondVoiceCutoff!.rodata:0x8af8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8AF8"
+    }
+  ]
+}

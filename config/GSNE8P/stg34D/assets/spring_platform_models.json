@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "spring_player_platform_collision_shapes!.data:0x19fa10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_spring_player_platform_collision_shapes"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_0!.data:0x19f9a8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_0"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_1!.data:0x19f9ac",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_1"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_4!.data:0x19f9b0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_4"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_5!.data:0x19f9b4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_5"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_7!.data:0x19f9b8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_7"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_6!.data:0x19f9bc",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_6"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_8!.data:0x19f9c0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_8"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_12!.data:0x19f9c4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_12"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_15!.data:0x19f9c8",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_15"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_16!.data:0x19f9cc",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_16"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_14!.data:0x19f9d0",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_14"
+    },
+    {
+      "symbol": "spring_player_platform_rider_y_offset_character_13!.data:0x19f9d4",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_rider_y_offset_character_13"
+    },
+    {
+      "symbol": "spring_player_platform_max_vertical_speed!.data:0x19fa40",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_max_vertical_speed"
+    },
+    {
+      "symbol": "spring_player_platform_vertical_acceleration_scale!.data:0x19fa44",
+      "format": "asset:f32",
+      "name": "ASSET_spring_player_platform_vertical_acceleration_scale"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_points_01!.data:0x19de50",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_points_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_vectors_01!.data:0x19df88",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_texcoords_01!.data:0x19e0c0",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_texcoords_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_01!.data:0x19e230",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_02!.data:0x19e280",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_01!.data:0x19e2a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_02!.data:0x19e3a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_points_02!.data:0x19e47c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_points_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_vectors_02!.data:0x19e4c4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_texcoords_02!.data:0x19e50c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_texcoords_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_03!.data:0x19e57c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_03!.data:0x19e5e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_points_03!.data:0x19e68c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_points_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_vectors_03!.data:0x19ea94",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_texcoords_03!.data:0x19ee9c",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_texcoords_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_04!.data:0x19f2cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_05!.data:0x19f31c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_06!.data:0x19f324",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_07!.data:0x19f32c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ginja_materials_08!.data:0x19f334",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ginja_materials_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_04!.data:0x19f340",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_05!.data:0x19f480",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_06!.data:0x19f5e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_07!.data:0x19f600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_byte_stream_08!.data:0x19f640",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_byte_stream_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_ninja_materials!.data:0x19f82c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_ninja_materials"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_model_04_face_indices!.data:0x19f840",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_lbl_34_data_19F840"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_points_04!.data:0x19f888",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_points_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_spring_platform_models_vectors_04!.data:0x19f8e8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_sonic_spring_platform_models_vectors_04"
+    }
+  ]
+}

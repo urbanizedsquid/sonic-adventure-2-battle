@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_neon_door_key_data_signed_words_1!.data:0x9b6d0",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_neon_door_key_data_signed_words_1"
+    },
+    {
+      "symbol": "pyramid_cave_neon_door_key_data_signed_words_2!.data:0x9b6d4",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_neon_door_key_data_signed_words_2"
+    }
+  ]
+}

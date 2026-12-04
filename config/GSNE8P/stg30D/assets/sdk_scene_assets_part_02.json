@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_hint_box_overlay_models_model_polygon_commands!.data:0xcd79c",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_final_rush_hint_box_overlay_models_model_polygon_commands"
+    },
+    {
+      "symbol": "final_rush_hint_box_geometry_vertex_commands!.data:0xcdcfc",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_final_rush_hint_box_geometry_vertex_commands"
+    }
+  ]
+}

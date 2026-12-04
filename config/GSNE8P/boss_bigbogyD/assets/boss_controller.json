@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_boss_controller_collision_shapes!.rodata:0x2a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:11",
+      "name": "ASSET_king_boom_boo_boss_controller_collision_shapes"
+    },
+    {
+      "symbol": "kingBoomBooHoverVariation!.rodata:0x510",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_rodata_510"
+    },
+    {
+      "symbol": "kingBoomBooShadowCameraDistance!.data:0x394",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_394"
+    },
+    {
+      "symbol": "kingBoomBooShadowViewDirectionScale!.data:0x398",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_398"
+    },
+    {
+      "symbol": "king_boom_boo_boss_controller_points!.rodata:0x4d4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_king_boom_boo_boss_controller_points"
+    },
+    {
+      "symbol": "king_boom_boo_boss_controller_signed_words_1!.data:0x2fc",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_boss_controller_signed_words_1"
+    },
+    {
+      "symbol": "king_boom_boo_boss_controller_signed_words_2!.data:0x300",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_boss_controller_signed_words_2"
+    },
+    {
+      "symbol": "king_boom_boo_boss_controller_signed_words_3!.data:0x320",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_boss_controller_signed_words_3"
+    },
+    {
+      "symbol": "king_boom_boo_boss_controller_signed_words_4!.data:0x324",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_boss_controller_signed_words_4"
+    },
+    {
+      "symbol": "kingBoomBooSandglassChaseHeightStep!.data:0x2f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_2F8"
+    },
+    {
+      "symbol": "kingBoomBooShadowProjectionNear!.data:0x39c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_39C"
+    }
+  ]
+}

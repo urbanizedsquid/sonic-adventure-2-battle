@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_scene_uvprogram_strips4x3!.data:0x140be0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_metal_harbor_2p_scene_uvprogram_strips4x3"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_animated_chunk_model_polygons!.data:0x140ad4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_57_data_140AD4"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_vertices_01!.data:0x140b3c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_metal_harbor_2p_scene_vertices_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_static_chunk_model_polygons!.data:0x140c84",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_lbl_57_data_140C84"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_vertex_commands!.data:0x140e60",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_metal_harbor_2p_mobile_land_vertex_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_ninja_materials_01!.data:0x141124",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_metal_harbor_2p_mobile_land_ninja_materials_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_01_face_indices_01!.data:0x141174",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_57_data_141174"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_01_face_indices_02!.data:0x1411e8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_57_data_1411E8"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_01_face_indices_03!.data:0x1411f4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_57_data_1411F4"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_01_face_indices_04!.data:0x141210",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_57_data_141210"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_texcoords_01!.data:0x14121c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_metal_harbor_2p_mobile_land_texcoords_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_texcoords_02!.data:0x1412d4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_metal_harbor_2p_mobile_land_texcoords_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_texcoords_03!.data:0x1412e4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_metal_harbor_2p_mobile_land_texcoords_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_texcoords_04!.data:0x14130c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_metal_harbor_2p_mobile_land_texcoords_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_points_01!.data:0x14137c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_metal_harbor_2p_mobile_land_points_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_vectors_01!.data:0x1414b4",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_metal_harbor_2p_mobile_land_vectors_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_ninja_materials_02!.data:0x14164c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_mobile_land_ninja_materials_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_02_mesh_sets_polygon_indices!.data:0x141660",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_metal_harbor_2p_scene_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_texcoords_05!.data:0x141680",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_metal_harbor_2p_mobile_land_texcoords_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_points_02!.data:0x1416c8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_metal_harbor_2p_mobile_land_points_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_mobile_land_vectors_02!.data:0x141728",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_metal_harbor_2p_mobile_land_vectors_02"
+    }
+  ]
+}

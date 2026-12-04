@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_platform_spin_acceleration!.data:0x7c9c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_7C9C0"
+    },
+    {
+      "symbol": "mission_street_platform_spin_rebound_factor!.data:0x7c9c8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_7C9C8"
+    },
+    {
+      "symbol": "mission_street_platform_tilt_return_factor!.data:0x7c9c4",
+      "format": "asset:f32",
+      "name": "ASSET_mission_street_platform_tilt_return_factor"
+    },
+    {
+      "symbol": "mission_street_platform_tilt_settle_angle!.data:0x7c9bc",
+      "format": "asset:f32",
+      "name": "ASSET_mission_street_platform_tilt_settle_angle"
+    },
+    {
+      "symbol": "mission_street_object_slane2_exec_float_two_1!.data:0x7caac",
+      "format": "asset:f32",
+      "name": "ASSET_mission_street_object_slane2_exec_float_two_1"
+    },
+    {
+      "symbol": "mission_street_platform_motion_settings_collision_shapes!.data:0x7ca4c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_mission_street_platform_motion_settings_collision_shapes"
+    }
+  ]
+}

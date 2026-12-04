@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_title_scroll_arasujiamy_name!.data:0x1ee0",
+      "format": "asset:u8:11",
+      "name": "ASSET_advertise_title_scroll_arasujiamy_name"
+    },
+    {
+      "symbol": "advertise_title_scroll_arasujirouge_name!.data:0x1ed0",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_title_scroll_arasujirouge_name"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "chaoBreedingApproachMotionSpeed!.rodata:0x9034",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9034"
+    },
+    {
+      "symbol": "chaoBreedingEggForwardOffset!.rodata:0x9044",
+      "format": "asset:f32",
+      "name": "ASSET_chaoBreedingEggForwardOffset"
+    },
+    {
+      "symbol": "chaoBreedingRetreatLift!.rodata:0x9040",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9040"
+    },
+    {
+      "symbol": "chaoBreedingDanceMotionSpeed!.rodata:0x9038",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9038"
+    },
+    {
+      "symbol": "chaoBreedingPostRetreatDelayRange!.rodata:0x9048",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9048"
+    },
+    {
+      "symbol": "chaoBreedingRandUnitScale!.rodata:0x904c",
+      "format": "asset:f32",
+      "name": "ASSET_chaoBreedingRandUnitScale"
+    },
+    {
+      "symbol": "chaoBreedingRetreatSpeed!.rodata:0x903c",
+      "format": "asset:f32",
+      "name": "ASSET_chaoBreedingRetreatSpeed"
+    }
+  ]
+}

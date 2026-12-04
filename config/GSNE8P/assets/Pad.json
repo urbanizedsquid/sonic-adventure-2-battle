@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "AnalogMode!.sdata:0x803ad608",
+      "format": "asset:u32",
+      "name": "ASSET_AnalogMode"
+    },
+    {
+      "symbol": "CmdCalibrate!.sdata:0x803ad618",
+      "format": "asset:u32",
+      "name": "ASSET_CmdCalibrate"
+    },
+    {
+      "symbol": "CmdReadOrigin!.sdata:0x803ad614",
+      "format": "asset:u32",
+      "name": "ASSET_CmdReadOrigin"
+    },
+    {
+      "symbol": "ResettingChan!.sdata:0x803ad600",
+      "format": "asset:s32",
+      "name": "ASSET_ResettingChan"
+    },
+    {
+      "symbol": "Spec!.sdata:0x803ad60c",
+      "format": "asset:u32",
+      "name": "ASSET_Spec"
+    }
+  ]
+}

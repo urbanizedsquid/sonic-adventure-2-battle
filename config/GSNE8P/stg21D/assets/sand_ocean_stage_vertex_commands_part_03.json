@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_o_fire3_signed_words!.data:0x670b8",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_o_fire3_signed_words"
+    },
+    {
+      "symbol": "sand_ocean_tall_flame_sound_range!.data:0x670bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_670BC"
+    },
+    {
+      "symbol": "sand_ocean_stage_resources_collision_shapes_3!.data:0x67058",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_sand_ocean_stage_resources_collision_shapes_3"
+    },
+    {
+      "symbol": "sand_ocean_stage_resource_signed_halfwords_bank_10!.data:0x66a40",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_sand_ocean_stage_resource_signed_halfwords_bank_10"
+    },
+    {
+      "symbol": "sand_ocean_stage_vertex_commands_9!.data:0x66c9c",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_sand_ocean_stage_vertex_commands_9"
+    }
+  ]
+}

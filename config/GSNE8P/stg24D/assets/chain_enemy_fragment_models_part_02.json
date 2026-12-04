@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_transform_motion_secondary_vectors_1!.data:0xed874",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_eternal_engine_transform_motion_secondary_vectors_1"
+    },
+    {
+      "symbol": "eternal_engine_transform_motion_secondary_vectors_2!.data:0xedba4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_eternal_engine_transform_motion_secondary_vectors_2"
+    },
+    {
+      "symbol": "eternal_engine_transform_motion_secondary_vectors_3!.data:0xeded4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_eternal_engine_transform_motion_secondary_vectors_3"
+    }
+  ]
+}

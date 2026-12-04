@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_model_resources_geometry_materials_1!.data:0xe7748",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_model_resources_geometry_materials_1"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_materials_2!.data:0xe7798",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_model_resources_geometry_materials_2"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_materials_3!.data:0xe77a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_model_resources_geometry_materials_3"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_materials_4!.data:0xe77a8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_death_chamber_model_resources_geometry_materials_4"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_materials_5!.data:0xe77b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_model_resources_geometry_materials_5"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_meshes_1_display_list!.data:0xe77c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_death_chamber_model_resources_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_meshes_2_display_list!.data:0xe78a0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_death_chamber_model_resources_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_meshes_3_display_list!.data:0xe7a60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_death_chamber_model_resources_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_meshes_4_display_list!.data:0xe7b00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_model_resources_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "death_chamber_model_resources_geometry_meshes_5_display_list!.data:0xe7c40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_death_chamber_model_resources_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "death_chamber_model_resources_materials!.data:0xe7d14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_model_resources_materials"
+    },
+    {
+      "symbol": "death_chamber_model_resources_model_meshes_1_indices!.data:0xe7d28",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_death_chamber_model_resources_model_meshes_1_indices"
+    },
+    {
+      "symbol": "death_chamber_model_resources_points_1!.data:0xe66d8",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_death_chamber_model_resources_points_1"
+    },
+    {
+      "symbol": "death_chamber_model_resources_points_2!.data:0xe7e50",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_death_chamber_model_resources_points_2"
+    },
+    {
+      "symbol": "death_chamber_model_resources_textures!.data:0xe72d8",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_death_chamber_model_resources_textures"
+    },
+    {
+      "symbol": "death_chamber_model_resources_vectors_1!.data:0xe6cd8",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_death_chamber_model_resources_vectors_1"
+    },
+    {
+      "symbol": "death_chamber_model_resources_vectors_2!.data:0xe80f0",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_death_chamber_model_resources_vectors_2"
+    }
+  ]
+}

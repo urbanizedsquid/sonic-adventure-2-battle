@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "SpringCollision!.data:0x3853c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SpringCollision"
+    },
+    {
+      "symbol": "SpringDamping!.data:0x38574",
+      "format": "asset:f32",
+      "name": "ASSET_SpringDamping"
+    },
+    {
+      "symbol": "SpringImpulse!.data:0x38570",
+      "format": "asset:f32",
+      "name": "ASSET_SpringImpulse"
+    },
+    {
+      "symbol": "SpringStiffness!.data:0x3856c",
+      "format": "asset:f32",
+      "name": "ASSET_SpringStiffness"
+    }
+  ]
+}

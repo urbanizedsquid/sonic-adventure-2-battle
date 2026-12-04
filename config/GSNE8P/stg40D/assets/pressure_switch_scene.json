@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_pressure_switch_scene_models_collision_shapes!.data:0xc0194",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_final_chase_pressure_switch_scene_models_collision_shapes"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_1_9!.data:0xc0188",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_40_data_C0188"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_2_9!.data:0xc018c",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_40_data_C018C"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_3_9!.data:0xc0190",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_40_data_C0190"
+    },
+    {
+      "symbol": "final_chase_pressure_switch_scene_models_01_vertices!.data:0xbf850",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_final_chase_pressure_switch_scene_models_01_vertices"
+    },
+    {
+      "symbol": "final_chase_pressure_switch_scene_models_02_vertices!.data:0xbfee4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_final_chase_pressure_switch_scene_models_02_vertices"
+    },
+    {
+      "symbol": "final_chase_pressure_switch_scene_models_model_02_polygons!.data:0xbfd24",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_final_chase_pressure_switch_scene_models_model_02_polygons"
+    }
+  ]
+}

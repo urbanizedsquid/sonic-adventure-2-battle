@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FogRaderExecTaskName!.data:0x66518",
+      "format": "asset:u8:13",
+      "name": "ASSET_FogRaderExecTaskName"
+    }
+  ]
+}

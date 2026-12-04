@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_golem_child_chunk_model_vertex_stream!.data:0x156b84",
+      "format": "asset:Fields_R_u32_u16_u16_A67_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_golem_child_large_lin_vertex_stream"
+    }
+  ]
+}

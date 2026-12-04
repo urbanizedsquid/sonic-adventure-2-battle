@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_capture_ribbon_collision_shapes_1!.data:0xc402c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_crazy_gadget_capture_ribbon_collision_shapes_1"
+    },
+    {
+      "symbol": "crazy_gadget_capture_ribbon_collision_shapes_2!.data:0xc408c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_crazy_gadget_capture_ribbon_collision_shapes_2"
+    },
+    {
+      "symbol": "crazy_gadget_capture_ribbon_collision_shapes_3!.data:0xc40ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_crazy_gadget_capture_ribbon_collision_shapes_3"
+    },
+    {
+      "symbol": "crazy_gadget_capture_ribbon_vec_records!.rodata:0x698",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_crazy_gadget_capture_ribbon_vec_records"
+    },
+    {
+      "symbol": "crazy_gadget_capture_ribbon_vectors!.data:0xc4020",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_crazy_gadget_capture_ribbon_vectors"
+    }
+  ]
+}

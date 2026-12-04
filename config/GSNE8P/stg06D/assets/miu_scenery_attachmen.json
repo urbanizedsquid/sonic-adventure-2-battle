@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_miu_scenery_attachment_geometry_materials!.data:0x53b60",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_sky_rail_miu_scenery_attachment_geometry_materials"
+    },
+    {
+      "symbol": "sky_rail_pnp_impact_impulse_scale!.data:0x53ca4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_53CA4"
+    },
+    {
+      "symbol": "sky_rail_pnp_impact_velocity_scale!.data:0x53ca0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_53CA0"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_attachment_geometry_meshes_1_display_list!.data:0x53bc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sky_rail_miu_scenery_attachment_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_attachment_points!.data:0x53880",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sky_rail_miu_scenery_attachment_points"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_attachment_textures!.data:0x53ac0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_sky_rail_miu_scenery_attachment_textures"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_attachment_vectors!.data:0x539a0",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_sky_rail_miu_scenery_attachment_vectors"
+    }
+  ]
+}

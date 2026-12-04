@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_chain_enemy_attachment_mesh_model_polygon_commands!.data:0xc8858",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cannons_core_tails_chain_enemy_attachment_mesh_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_attachment_mesh_vertex_commands!.data:0xc8c34",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_tails_chain_enemy_attachment_mesh_vertex_commands"
+    }
+  ]
+}

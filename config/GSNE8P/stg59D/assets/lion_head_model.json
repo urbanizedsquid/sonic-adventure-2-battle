@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_lion_head_model_collision_shapes!.data:0x1513c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_death_chamber_2p_lion_head_model_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_2p_lion_head_model_signed_word!.data:0x151cc",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_2p_lion_head_model_signed_word"
+    },
+    {
+      "symbol": "death_chamber_2p_lion_head_model_byte_stream!.data:0x14fe0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_death_chamber_2p_lion_head_model_byte_stream"
+    }
+  ]
+}

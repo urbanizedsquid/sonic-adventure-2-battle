@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_background_chunk_model_01_background_uv_pattern4x4!.data:0x3fb1c",
+      "format": "asset:Fields_R_s16_s16_A4_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_cannons_core_tails_background_chunk_model_01_background_uv_pattern4x4"
+    },
+    {
+      "symbol": "cannons_core_tails_background_chunk_model_01_vertex_commands!.data:0x3fa40",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_tails_background_chunk_model_01_vertex_commands"
+    }
+  ]
+}

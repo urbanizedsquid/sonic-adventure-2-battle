@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "StgInfoAscTextureName!.data:0x71e0",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgInfoAscTextureName"
+    },
+    {
+      "symbol": "StgInfoSprTextureName!.data:0x7200",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgInfoSprTextureName"
+    },
+    {
+      "symbol": "StgInfoxAscTextureName!.data:0x71c0",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgInfoxAscTextureName"
+    },
+    {
+      "symbol": "StgPlateBtnLTextureName!.data:0x7220",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgPlateBtnLTextureName"
+    },
+    {
+      "symbol": "StgPlateBtnMTextureName!.data:0x7240",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgPlateBtnMTextureName"
+    },
+    {
+      "symbol": "StgPlateBtnSTextureName!.data:0x7260",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgPlateBtnSTextureName"
+    },
+    {
+      "symbol": "StgStagechrChTextureName!.data:0x7280",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrChTextureName"
+    },
+    {
+      "symbol": "StgStagechrEgTextureName!.data:0x72a0",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrEgTextureName"
+    },
+    {
+      "symbol": "StgStagechrKnTextureName!.data:0x72c0",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrKnTextureName"
+    },
+    {
+      "symbol": "StgStagechrQsTextureName!.data:0x72e0",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrQsTextureName"
+    },
+    {
+      "symbol": "StgStagechrRgTextureName!.data:0x7300",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrRgTextureName"
+    },
+    {
+      "symbol": "StgStagechrSdTextureName!.data:0x7320",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrSdTextureName"
+    },
+    {
+      "symbol": "StgStagechrSnTextureName!.data:0x7340",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrSnTextureName"
+    },
+    {
+      "symbol": "StgStagechrTlTextureName!.data:0x7360",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStagechrTlTextureName"
+    },
+    {
+      "symbol": "StgStageselCsolTextureName!.data:0x73a0",
+      "format": "asset:u8:29",
+      "name": "ASSET_StgStageselCsolTextureName"
+    }
+  ]
+}

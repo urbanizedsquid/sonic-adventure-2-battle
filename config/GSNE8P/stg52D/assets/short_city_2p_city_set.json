@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_swing_launcher_light_records!.data:0x36234",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_shared_swing_launcher_light_records"
+    },
+    {
+      "symbol": "short_city_2p_scene_mesh_sets_display_list!.data:0x361c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_scene_mesh_sets_display_list"
+    }
+  ]
+}

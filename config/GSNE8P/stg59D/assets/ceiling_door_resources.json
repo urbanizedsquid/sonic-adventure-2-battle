@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "DeathChamber2pCeilingDoorCollisionShapes_01!.data:0xbadc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_DeathChamber2pCeilingDoorCollisionShapes_01"
+    },
+    {
+      "symbol": "DeathChamber2pCeilingDoorCollisionShapes_02!.data:0xbb0c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_DeathChamber2pCeilingDoorCollisionShapes_02"
+    },
+    {
+      "symbol": "DeathChamber2pCeilingDoorFloatValue_01!.data:0xbad4",
+      "format": "asset:f32",
+      "name": "ASSET_DeathChamber2pCeilingDoorFloatValue_01"
+    },
+    {
+      "symbol": "DeathChamber2pCeilingDoorFloatValue_02!.data:0xbb40",
+      "format": "asset:f32",
+      "name": "ASSET_DeathChamber2pCeilingDoorFloatValue_02"
+    },
+    {
+      "symbol": "DeathChamber2pCeilingDoorSignedWord_01!.data:0xbad8",
+      "format": "asset:s32",
+      "name": "ASSET_DeathChamber2pCeilingDoorSignedWord_01"
+    },
+    {
+      "symbol": "DeathChamber2pCeilingDoorSignedWord_02!.data:0xbb3c",
+      "format": "asset:s32",
+      "name": "ASSET_DeathChamber2pCeilingDoorSignedWord_02"
+    },
+    {
+      "symbol": "DeathChamber2pCeilingDoorSignedWord_03!.data:0xbb44",
+      "format": "asset:s32",
+      "name": "ASSET_DeathChamber2pCeilingDoorSignedWord_03"
+    }
+  ]
+}

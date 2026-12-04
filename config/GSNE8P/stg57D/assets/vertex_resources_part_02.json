@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_early_chunk_model_and_names_pr128_8_name!.data:0xfe18",
+      "format": "asset:u8:8",
+      "name": "ASSET_metal_harbor_2p_early_chunk_model_and_names_pr128_8_name"
+    },
+    {
+      "symbol": "metalharbor_2p_mizugomi_evaluate_waves_halfwords!.data:0xfa88",
+      "format": "asset:Sint16:432",
+      "name": "ASSET_lbl_57_data_FA88"
+    }
+  ]
+}

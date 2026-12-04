@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xbd5fc",
+      "format": "asset:f32",
+      "name": "ASSET_green_hill_f004_motion_parameter"
+    }
+  ]
+}

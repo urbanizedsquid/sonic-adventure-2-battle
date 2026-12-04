@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "SpringSelectionVolume!.data:0x2598c",
+      "format": "asset:s32",
+      "name": "ASSET_SpringSelectionVolume"
+    },
+    {
+      "symbol": "SpringSoundLevel!.data:0x25988",
+      "format": "asset:s32",
+      "name": "ASSET_SpringSoundLevel"
+    }
+  ]
+}

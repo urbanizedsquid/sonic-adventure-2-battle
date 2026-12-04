@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_stage_wave_models_chunk_object_model_polygons!.data:0x50730",
+      "format": "asset:Sint16:683",
+      "name": "ASSET_weapons_bed_stage_wave_models_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_stage_wave_models_chunk_object_model_vertices!.data:0x50c88",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_weapons_bed_stage_wave_models_chunk_object_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_01_opaque_mesh_sets_materials!.data:0x65730",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_50_data_65730"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_01_model_vertex_attribute_1_vectors!.data:0x65688",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_50_data_65688"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_01_model_vertex_attribute_0_points!.data:0x65640",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lbl_50_data_65640"
+    },
+    {
+      "symbol": "mad_space_2p_f004_launcher_ginja_01_model_vertex_attribute_2_texcoords!.data:0x656d0",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_lbl_50_data_656D0"
+    }
+  ]
+}

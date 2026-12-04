@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_stage_resource_uvattribute_program_102_be0_records_bank!.data:0xd5520",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_R_s16_s16_A1_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_death_chamber_stage_resource_uvattribute_program_records_bank"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_six_point_drag!.data:0x2bfac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_data_2BFAC"
+    },
+    {
+      "symbol": "eternal_engine_2p_six_point_bounce!.data:0x2bfb0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_data_2BFB0"
+    },
+    {
+      "symbol": "eternal_engine_2p_six_point_gravity!.data:0x2bfb4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_data_2BFB4"
+    },
+    {
+      "symbol": "eternal_engine_2p_six_point_size!.data:0x2bfb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_data_2BFB8"
+    }
+  ]
+}

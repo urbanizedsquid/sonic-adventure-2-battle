@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_splash_textures_p_exp_name!.data:0x135b98",
+      "format": "asset:u8:6",
+      "name": "ASSET_pyramid_cave_2p_splash_textures_p_exp_name"
+    },
+    {
+      "symbol": "pyramid_cave_2p_splash_textures_sikake_37_32_name!.data:0x135bd8",
+      "format": "asset:u8:13",
+      "name": "ASSET_pyramid_cave_2p_splash_textures_sikake_37_32_name"
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_1!.data:0xee278",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream43_records_1!.data:0xee5e8",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream43_records_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_2!.data:0xeea4c",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream55_records_1!.data:0xeee28",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream55_records_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_3!.data:0xef3ac",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream36_records_1!.data:0xef614",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream36_records_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_4!.data:0xef9d0",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream11_records_1!.data:0xefab4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream11_records_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_1!.data:0xefc18",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_2!.data:0xefc68",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_3!.data:0xefcd8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_3"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_4!.data:0xefd74",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_4"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_5!.data:0xefdb4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_5"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_6!.data:0xefdf4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_6"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_7!.data:0xefe34",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_7"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_8!.data:0xefe74",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_8"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_9!.data:0xefeb4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_9"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_5!.data:0xeffb0",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream43_records_2!.data:0xf0320",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream43_records_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_6!.data:0xf0784",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream55_records_2!.data:0xf0b60",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream55_records_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_7!.data:0xf10e4",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream36_records_2!.data:0xf134c",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream36_records_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_signed_halfwords_8!.data:0xf1708",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_shared_chain_enemy_assets_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream11_records_2!.data:0xf17ec",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream11_records_2"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_18!.data:0xf1950",
+      "format": "asset:Sint16:424",
+      "name": "ASSET_chain_enemy_signed_halfword_18"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_cnk_normal_stream66_records!.data:0xf1ca0",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_shared_chain_enemy_assets_cnk_normal_stream66_records"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_float_keys_1!.data:0xf232c",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_shared_chain_enemy_assets_float_keys_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_10!.data:0xf23ec",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_10"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_11!.data:0xf24ac",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_11"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_float_keys_2!.data:0xf256c",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_shared_chain_enemy_assets_float_keys_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_12!.data:0xf262c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_12"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_angle_keys_13!.data:0xf26ec",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_chain_enemy_assets_angle_keys_13"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_vectors_1!.data:0xf27f8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_chain_enemy_assets_vectors_1"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_vectors_2!.data:0xf2b10",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_chain_enemy_assets_vectors_2"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_vectors_3!.data:0xf2e28",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_chain_enemy_assets_vectors_3"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_vectors_4!.data:0xf3140",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_chain_enemy_assets_vectors_4"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_vectors_5!.data:0xf3458",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_chain_enemy_assets_vectors_5"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_vectors_6!.data:0xf3770",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_chain_enemy_assets_vectors_6"
+    },
+    {
+      "symbol": "shared_chain_enemy_assets_vectors_7!.data:0xf3a88",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_shared_chain_enemy_assets_vectors_7"
+    }
+  ]
+}

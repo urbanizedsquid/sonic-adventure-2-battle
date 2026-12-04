@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "adxAttachAhxErrorId!.rodata:0x80177e38",
+      "format": "asset:u8:24",
+      "name": "ASSET_adxAttachAhxErrorId"
+    },
+    {
+      "symbol": "adxAttachAhxErrorText!.rodata:0x80177e50",
+      "format": "asset:u8:20",
+      "name": "ASSET_adxAttachAhxErrorText"
+    },
+    {
+      "symbol": "ahxAllocationSubbandLimits!.sdata:0x803ad720",
+      "format": "asset:s32:2",
+      "name": "ASSET_ahxAllocationSubbandLimits"
+    }
+  ]
+}

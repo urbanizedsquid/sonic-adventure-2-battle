@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_chunk_model_vertex_list!.data:0x1517f4",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_kumi_variant_texture_models_mesh_01_vertex_list"
+    },
+    {
+      "symbol": "crazy_gadget_linked_chunk_model_branches_chunk_object_1_model_polygon_list!.data:0x1514d0",
+      "format": "asset:Sint16:402",
+      "name": "ASSET_lbl_22_data_1405A0"
+    }
+  ]
+}

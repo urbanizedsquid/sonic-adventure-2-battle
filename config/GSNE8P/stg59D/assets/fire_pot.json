@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "DeathChamber2pFirePotSetupFloatConstant_01!.rodata:0x1f0",
+      "format": "asset:f32",
+      "name": "ASSET_DeathChamber2pFirePotSetupFloatConstant_01"
+    },
+    {
+      "symbol": "DeathChamber2pFirePotSetupFloatConstant_02!.rodata:0x1f4",
+      "format": "asset:f32",
+      "name": "ASSET_DeathChamber2pFirePotSetupFloatConstant_02"
+    },
+    {
+      "symbol": "DeathChamber2pFirePotSetupFloatConstant_03!.rodata:0x1f8",
+      "format": "asset:f32",
+      "name": "ASSET_DeathChamber2pFirePotSetupFloatConstant_03"
+    }
+  ]
+}

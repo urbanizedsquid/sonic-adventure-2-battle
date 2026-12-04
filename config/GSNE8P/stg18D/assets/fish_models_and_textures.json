@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_fish_models_and_textures_chunk_model_1_polygon_list!.data:0x6092c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_dry_lagoon_fish_models_and_textures_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_fish_models_and_textures_chunk_model_2_polygon_list!.data:0x60a20",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_dry_lagoon_fish_models_and_textures_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_fish_models_and_textures_chunk_model_3_polygon_list!.data:0x60b14",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_dry_lagoon_fish_models_and_textures_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_fish_models_and_textures_vertex_list_1!.data:0x60960",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_dry_lagoon_fish_models_and_textures_vertex_list_1"
+    },
+    {
+      "symbol": "dry_lagoon_fish_models_and_textures_vertex_list_2!.data:0x60a54",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_dry_lagoon_fish_models_and_textures_vertex_list_2"
+    },
+    {
+      "symbol": "dry_lagoon_fish_models_and_textures_vertex_list_3!.data:0x60b48",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_dry_lagoon_fish_models_and_textures_vertex_list_3"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_weapons_bed_rotating_prop_assets_geometry_materials_1!.data:0x48b60",
+      "format": "asset:Fields_R_u8_Z3_u32_E:10",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_rotating_prop_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_weapons_bed_rotating_prop_assets_geometry_materials_3!.data:0x48f0c",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_rotating_prop_assets_geometry_materials_3"
+    }
+  ]
+}

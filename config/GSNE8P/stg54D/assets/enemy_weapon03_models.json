@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "grind_race_enemy_bomb_chunk_model_01_polygon_commands!.data:0x1696e8",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_54_data_1696E8"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_weapon03_models_vertex_commands_01!.data:0x16991c",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_pyramid_cave_2p_enemy_weapon03_models_vertex_commands_01"
+    },
+    {
+      "symbol": "grind_race_enemy_bomb_chunk_model_02_polygon_commands!.data:0x169c70",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_54_data_169C70"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_weapon03_models_vertex_commands_02!.data:0x169dbc",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_pyramid_cave_2p_enemy_weapon03_models_vertex_commands_02"
+    },
+    {
+      "symbol": "grind_race_enemy_bomb_chunk_model_03_polygon_commands!.data:0x169fc0",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_54_data_169FC0"
+    },
+    {
+      "symbol": "pyramid_cave_2p_enemy_weapon03_models_vertex_commands_03!.data:0x16a10c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_pyramid_cave_2p_enemy_weapon03_models_vertex_commands_03"
+    }
+  ]
+}

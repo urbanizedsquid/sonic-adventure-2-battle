@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_miu_ce002_models_chunk_model_1_polygon_list!.data:0x44224",
+      "format": "asset:Sint16:424",
+      "name": "ASSET_big_foot_miu_ce002_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "big_foot_miu_ce002_models_chunk_model_2_polygon_list!.data:0x44cfc",
+      "format": "asset:Sint16:272",
+      "name": "ASSET_big_foot_miu_ce002_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "big_foot_miu_ce002_models_vertex_list_1!.data:0x44574",
+      "format": "asset:CnkDiffuseStream108",
+      "name": "ASSET_big_foot_miu_ce002_models_vertex_list_1"
+    },
+    {
+      "symbol": "big_foot_miu_ce002_models_vertex_list_2!.data:0x44f1c",
+      "format": "asset:CnkDiffuseStream65",
+      "name": "ASSET_big_foot_miu_ce002_models_vertex_list_2"
+    }
+  ]
+}

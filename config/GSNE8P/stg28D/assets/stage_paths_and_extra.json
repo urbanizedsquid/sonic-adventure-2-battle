@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_1!.data:0xcc740",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:42",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_1"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_10!.data:0xce044",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:18",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_10"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_11!.data:0xce1bc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:18",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_11"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_12!.data:0xce334",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:18",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_12"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_13!.data:0xce4ac",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:12",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_13"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_2!.data:0xcca98",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:42",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_2"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_3!.data:0xccdf0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:42",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_3"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_4!.data:0xcd148",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:45",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_4"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_5!.data:0xcd4dc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:45",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_5"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_6!.data:0xcd870",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:43",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_6"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_7!.data:0xcdbdc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:18",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_7"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_8!.data:0xcdd54",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:18",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_8"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_angle_route_points_9!.data:0xcdecc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:18",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_angle_route_points_9"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_chunk_model_1_vertex_list!.data:0xcea74",
+      "format": "asset:Fields_R_u32_u16_u16_A96_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_chunk_model_1_vertex_list"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_chunk_model_2_vertex_list!.data:0xcf108",
+      "format": "asset:Fields_R_u32_u16_u16_A8_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_chunk_model_2_vertex_list"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_chunk_model_2_polygon_list!.data:0xcf0b8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_stage_paths_and_extra_models_chunk_model_1_polygon_list!.data:0xce634",
+      "format": "asset:Sint16:544",
+      "name": "ASSET_pyramid_cave_stage_paths_and_extra_models_chunk_model_1_polygon_list"
+    }
+  ]
+}

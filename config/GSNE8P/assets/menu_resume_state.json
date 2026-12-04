@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "advertiseMenuResumeState!.data:0x8017c7a0",
+      "format": "asset:Fields_R_R_s32_Z18428_E_E",
+      "name": "ASSET_advertiseMenuResumeState"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_variant_models_polygons!.data:0x10f1c4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_variant_models_polygons"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_variant_models_vertices_01!.data:0x10ef28",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_variant_models_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_variant_models_vertices_02!.data:0x10f35c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_variant_models_vertices_02"
+    }
+  ]
+}

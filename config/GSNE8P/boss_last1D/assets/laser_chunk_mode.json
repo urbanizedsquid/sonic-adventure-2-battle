@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "biolizardLaserPolygons!.data:0xeff40",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_lbl_86_data_EFF40"
+    },
+    {
+      "symbol": "boss_last1_laser_chunk_model_and_texture_vertices!.data:0xf0008",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_boss_last1_laser_chunk_model_and_texture_vertices"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_treasure_hint_entries_treasure_hint_entry_records!.data:0xc9f68",
+      "format": "asset:Fields_R_s8_s8_A3_s16_E:149",
+      "name": "ASSET_death_chamber_treasure_hint_entries_treasure_hint_entry_records"
+    }
+  ]
+}

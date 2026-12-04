@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_scene_angle_keys_01!.data:0xe1468",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_final_chase_scene_angle_keys_01"
+    },
+    {
+      "symbol": "final_chase_scene_angle_keys_02!.data:0xe1518",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_final_chase_scene_angle_keys_02"
+    },
+    {
+      "symbol": "final_chase_scene_angle_keys_03!.data:0xe1578",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_final_chase_scene_angle_keys_03"
+    },
+    {
+      "symbol": "final_chase_scene_polygons_15!.data:0xe1684",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_final_chase_scene_polygons_15"
+    },
+    {
+      "symbol": "final_chase_scene_vertices_15!.data:0xe19f4",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_final_chase_scene_vertices_15"
+    }
+  ]
+}

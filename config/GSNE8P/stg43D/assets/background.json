@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWallBackgroundSeTblValues!.rodata:0x238",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:19",
+      "name": "ASSET_CosmicWallBackgroundSeTblValues"
+    }
+  ]
+}

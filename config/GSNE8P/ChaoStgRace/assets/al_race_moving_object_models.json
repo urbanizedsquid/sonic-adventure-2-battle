@@ -1,0 +1,449 @@
+{
+  "members": [
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_object_10!.data:0x1de48",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_object_10"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_object_19!.data:0x200bc",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_object_19"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_01!.data:0x1cd70",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A33_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_01"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_02!.data:0x1cedc",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A57_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_02"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_03!.data:0x1d0c0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_03"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_04!.data:0x1d1e0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_04"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_05!.data:0x1d300",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A101_s16_E_R_u16_u16_E_R_u16_u16_u16_A53_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_05"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_06!.data:0x1d664",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A107_s16_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_06"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_07!.data:0x1d9fc",
+      "format": "asset:Fields_R_u16_u16_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_07"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_08!.data:0x1e2e8",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A33_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_08"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_09!.data:0x1e454",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A57_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_09"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_10!.data:0x1e638",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_10"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_11!.data:0x1e758",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_11"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_12!.data:0x1e9b4",
+      "format": "asset:Fields_R_u16_u16_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A221_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_R_u16_u16_E_R_u16_u16_u16_A25_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_12"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_13!.data:0x20164",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_13"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_14!.data:0x20324",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_14"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_15!.data:0x204e4",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_15"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_16!.data:0x206a4",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A45_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_16"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_17!.data:0x20864",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A71_s16_E_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A63_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_17"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_18!.data:0x20b94",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A151_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_18"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_19!.data:0x20f18",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A355_s16_E_R_u16_u16_E_R_u16_u16_u16_A33_s16_E_R_u16_u16_E_R_u16_u16_u16_A155_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_19"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_20!.data:0x21a54",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A409_s16_E_R_u16_u16_E_R_u16_u16_u16_A43_s16_E_R_u16_u16_E_R_u16_u16_u16_A81_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_20"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_21!.data:0x2254c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A363_s16_E_R_u16_u16_E_R_u16_u16_u16_A17_s16_E_R_u16_u16_E_R_u16_u16_u16_A75_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_21"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_22!.data:0x22f34",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A355_s16_E_R_u16_u16_E_R_u16_u16_u16_A33_s16_E_R_u16_u16_E_R_u16_u16_u16_A155_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_22"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_23!.data:0x23a70",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A409_s16_E_R_u16_u16_E_R_u16_u16_u16_A43_s16_E_R_u16_u16_E_R_u16_u16_u16_A81_s16_E_R_u16_u16_E_R_u16_u16_u16_A13_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_23"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_24!.data:0x24568",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A363_s16_E_R_u16_u16_E_R_u16_u16_u16_A17_s16_E_R_u16_u16_E_R_u16_u16_u16_A75_s16_E_R_u16_u16_E_R_u16_u16_u16_A27_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_24"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_25!.data:0x24f50",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A355_s16_E_R_u16_u16_E_R_u16_u16_u16_A33_s16_E_R_u16_u16_E_R_u16_u16_u16_A155_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_25"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_26!.data:0x25a28",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A387_s16_E_R_u16_u16_E_R_u16_u16_u16_A43_s16_E_R_u16_u16_E_R_u16_u16_u16_A81_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_26"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_polygons_27!.data:0x26430",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A349_s16_E_R_u16_u16_E_R_u16_u16_u16_A17_s16_E_R_u16_u16_E_R_u16_u16_u16_A75_s16_E_u16_Z2_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_polygons_27"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_01!.data:0x1cdf0",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_01"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_02!.data:0x1cf8c",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_02"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_03!.data:0x1d10c",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_03"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_04!.data:0x1d22c",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_04"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_05!.data:0x1d458",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A18_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_05"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_06!.data:0x1d7b8",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A18_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_06"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_07!.data:0x1da00",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A17_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_R_u16_u16_u16_u16_A19_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_07"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_08!.data:0x1de80",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A18_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_R_u16_u16_u16_u16_A11_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u16_u16_u16_u16_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_08"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_09!.data:0x1e368",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_09"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_10!.data:0x1e504",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_10"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_11!.data:0x1e684",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_11"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_12!.data:0x1e7a4",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_12"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_13!.data:0x1e878",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_13"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_14!.data:0x201d8",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A10_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_14"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_15!.data:0x20398",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A10_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_15"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_16!.data:0x20558",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A10_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_16"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_17!.data:0x20718",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A10_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_17"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_18!.data:0x209a0",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A17_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_18"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_19!.data:0x20cdc",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_19"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_20!.data:0x213a8",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A101_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_20"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_21!.data:0x21ed0",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A98_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_21"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_22!.data:0x22948",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A89_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_22"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_23!.data:0x233c4",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A101_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_23"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_24!.data:0x23eec",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A98_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_24"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_25!.data:0x24964",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A89_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_25"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_26!.data:0x253bc",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A97_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_26"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_27!.data:0x25e54",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A88_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_27"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_vertices_28!.data:0x267d0",
+      "format": "asset:Fields_R_R_u16_u16_u16_u16_A75_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_vertices_28"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_01!.data:0x1ed38",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_01"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_02!.data:0x1edb8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_02"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_03!.data:0x1ee38",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_03"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_04!.data:0x1eeb8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_04"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_05!.data:0x1ef38",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_05"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_06!.data:0x1efb8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_06"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_07!.data:0x1f038",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_07"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_08!.data:0x1f0b8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_08"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_09!.data:0x1f138",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_09"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_10!.data:0x1f1b8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_10"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_11!.data:0x1f238",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_11"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_12!.data:0x1f2b8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_12"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_13!.data:0x1f464",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_13"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_14!.data:0x1f4e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_14"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_15!.data:0x1f564",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_15"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_16!.data:0x1f5e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_16"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_17!.data:0x1f664",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_17"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_18!.data:0x1f6e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_18"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_19!.data:0x1f764",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_19"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_20!.data:0x1f7e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_20"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_21!.data:0x1f864",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_21"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_22!.data:0x1f8e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_22"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_23!.data:0x1f964",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_23"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_24!.data:0x1fb10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_24"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_25!.data:0x1fb90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_25"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_26!.data:0x1fc10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_26"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_27!.data:0x1fc90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_27"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_28!.data:0x1fd10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_28"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_29!.data:0x1fd90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_29"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_30!.data:0x1fe10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_30"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_31!.data:0x1fe90",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_31"
+    },
+    {
+      "symbol": "chaostgrace_al_race_moving_object_models_angle_keys_32!.data:0x1ff10",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgrace_al_race_moving_object_models_angle_keys_32"
+    }
+  ]
+}

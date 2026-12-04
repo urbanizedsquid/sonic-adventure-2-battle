@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_miu_projectile_render_settings_bytes!.data:0x67f40",
+      "format": "asset:Fields_R_s32_f32_f32_u32_u32_u32_u32_E",
+      "name": "ASSET_eternal_engine_miu_projectile_render_settings_bytes"
+    }
+  ]
+}

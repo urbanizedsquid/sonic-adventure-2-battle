@@ -1,0 +1,179 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_01_transparent_mesh_sets_mesh_materials!.data:0x6c0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_01_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_02_transparent_mesh_sets_mesh_materials!.data:0x8c4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_02_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_04_transparent_mesh_sets_mesh_materials!.data:0x152c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_04_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "cosmicwall_2p_miu_cross_models_word_values!.data:0x1a18",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_53_data_1A18"
+    },
+    {
+      "symbol": "cosmicwall_2p_miu_cross_models_word_values_2!.data:0x1a1c",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_53_data_1A1C"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_points_01!.data:0x5c8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_unsigned_words_01!.data:0x628",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_unsigned_words_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_texcoords_01!.data:0x648",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_texcoords_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_01!.data:0x720",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_points_02!.data:0x7cc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_unsigned_words_02!.data:0x82c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_unsigned_words_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_texcoords_02!.data:0x84c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_texcoords_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_02!.data:0x920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_points_03!.data:0x9cc",
+      "format": "asset:NJS_POINT3:80",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_points_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_unsigned_words_03!.data:0xd8c",
+      "format": "asset:Uint32:80",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_unsigned_words_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_texcoords_03!.data:0xecc",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_texcoords_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_ginja_materials_01!.data:0x10cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_ginja_materials_02!.data:0x111c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_ginja_materials_03!.data:0x1124",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_ginja_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_03!.data:0x1140",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_04!.data:0x11e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_05!.data:0x1280",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_06!.data:0x1320",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_points_04!.data:0x1434",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_points_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_unsigned_words_04!.data:0x1494",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_unsigned_words_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_texcoords_04!.data:0x14b4",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_texcoords_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_07!.data:0x1580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_points_05!.data:0x162c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_points_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_unsigned_words_05!.data:0x171c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_unsigned_words_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_texcoords_05!.data:0x176c",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_texcoords_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_ginja_materials_04!.data:0x183c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_ginja_materials_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_ginja_materials_05!.data:0x188c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_ginja_materials_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_08!.data:0x18a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_09!.data:0x1900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_09"
+    },
+    {
+      "symbol": "cosmic_wall_2p_miu_cross_stage_models_byte_stream_10!.data:0x1960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_2p_miu_cross_stage_models_byte_stream_10"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "bigfoot_camera_flare_size!.data:0x28058",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_28058"
+    },
+    {
+      "symbol": "bigfoot_camera_flare_rotation_scale!.data:0x28060",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_28060"
+    },
+    {
+      "symbol": "big_foot_flare_color!.data:0x2805c",
+      "format": "asset:u32",
+      "name": "ASSET_big_foot_flare_color"
+    }
+  ]
+}

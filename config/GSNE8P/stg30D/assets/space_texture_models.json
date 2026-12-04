@@ -1,0 +1,399 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_space_texture_models_01_model_polygon_commands!.data:0xa5490",
+      "format": "asset:Sint16:834",
+      "name": "ASSET_final_rush_space_texture_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_vertex_commands_01!.data:0xa5b14",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_final_rush_space_texture_models_vertex_commands_01"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_02_model_polygon_commands!.data:0xa62b0",
+      "format": "asset:Sint16:836",
+      "name": "ASSET_final_rush_space_texture_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_vertex_commands_02!.data:0xa6938",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_final_rush_space_texture_models_vertex_commands_02"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_points_01!.data:0xa70d4",
+      "format": "asset:NJS_POINT3:114",
+      "name": "ASSET_final_rush_space_texture_models_points_01"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_unsigned_words_01!.data:0xa762c",
+      "format": "asset:Uint32:114",
+      "name": "ASSET_final_rush_space_texture_models_unsigned_words_01"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_texcoords_01!.data:0xa77f4",
+      "format": "asset:NJS_TEX:264",
+      "name": "ASSET_final_rush_space_texture_models_texcoords_01"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_01!.data:0xa7c54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_01"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_02!.data:0xa7ca4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_02"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_03!.data:0xa7cac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_03"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_01!.data:0xa7cc0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_01"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_02!.data:0xa7da0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_02"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_03!.data:0xa7e80",
+      "format": "asset:Uint8:576",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_03"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_points_02!.data:0xa814c",
+      "format": "asset:NJS_POINT3:114",
+      "name": "ASSET_final_rush_space_texture_models_points_02"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_unsigned_words_02!.data:0xa86a4",
+      "format": "asset:Uint32:114",
+      "name": "ASSET_final_rush_space_texture_models_unsigned_words_02"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_texcoords_02!.data:0xa886c",
+      "format": "asset:NJS_TEX:264",
+      "name": "ASSET_final_rush_space_texture_models_texcoords_02"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_04!.data:0xa8ccc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_04"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_05!.data:0xa8d1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_05"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_06!.data:0xa8d24",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_06"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_04!.data:0xa8d40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_04"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_05!.data:0xa8e20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_05"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_06!.data:0xa8f00",
+      "format": "asset:Uint8:576",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_06"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_points_03!.data:0xa91cc",
+      "format": "asset:NJS_POINT3:215",
+      "name": "ASSET_final_rush_space_texture_models_points_03"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_unsigned_words_03!.data:0xa9be0",
+      "format": "asset:Uint32:215",
+      "name": "ASSET_final_rush_space_texture_models_unsigned_words_03"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_texcoords_03!.data:0xa9f3c",
+      "format": "asset:NJS_TEX:416",
+      "name": "ASSET_final_rush_space_texture_models_texcoords_03"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_07!.data:0xaa5fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_07"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_07!.data:0xaa660",
+      "format": "asset:Uint8:1728",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_07"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_08!.data:0xaad30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_08"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_08!.data:0xaad80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_08"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_points_04!.data:0xaaed4",
+      "format": "asset:NJS_POINT3:1014",
+      "name": "ASSET_final_rush_space_texture_models_points_04"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_unsigned_words_04!.data:0xade5c",
+      "format": "asset:Uint32:1014",
+      "name": "ASSET_final_rush_space_texture_models_unsigned_words_04"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_texcoords_04!.data:0xaee34",
+      "format": "asset:NJS_TEX:1318",
+      "name": "ASSET_final_rush_space_texture_models_texcoords_04"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_09!.data:0xb030c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_09"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_10!.data:0xb035c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_10"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_11!.data:0xb0364",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_11"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_12!.data:0xb036c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_12"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_13!.data:0xb0374",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_13"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_14!.data:0xb037c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_14"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_15!.data:0xb038c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_15"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_16!.data:0xb0394",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_16"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_17!.data:0xb039c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_17"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_18!.data:0xb03a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_18"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_19!.data:0xb03ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_19"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_20!.data:0xb03b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_20"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_21!.data:0xb03bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_21"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_22!.data:0xb03c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_22"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_23!.data:0xb03cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_23"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_24!.data:0xb03d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_24"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_25!.data:0xb03dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_25"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_26!.data:0xb03e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_26"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_27!.data:0xb03ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_27"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_28!.data:0xb03f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_28"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_29!.data:0xb03fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_29"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_30!.data:0xb0404",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_30"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_ginja_materials_31!.data:0xb040c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_space_texture_models_ginja_materials_31"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_09!.data:0xb0420",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_09"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_10!.data:0xb0540",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_10"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_11!.data:0xb0640",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_11"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_12!.data:0xb0720",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_12"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_13!.data:0xb0900",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_13"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_14!.data:0xb0a60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_14"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_15!.data:0xb0b60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_15"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_16!.data:0xb0be0",
+      "format": "asset:Uint8:992",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_16"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_17!.data:0xb0fc0",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_17"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_18!.data:0xb1260",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_18"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_19!.data:0xb1420",
+      "format": "asset:Uint8:768",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_19"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_20!.data:0xb1720",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_20"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_21!.data:0xb1940",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_21"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_22!.data:0xb1a20",
+      "format": "asset:Uint8:896",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_22"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_23!.data:0xb1da0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_23"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_24!.data:0xb1f60",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_24"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_25!.data:0xb2080",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_25"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_26!.data:0xb21e0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_26"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_27!.data:0xb2340",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_27"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_28!.data:0xb2500",
+      "format": "asset:Uint8:1216",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_28"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_29!.data:0xb29c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_29"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_30!.data:0xb2a60",
+      "format": "asset:Uint8:832",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_30"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_31!.data:0xb2da0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_31"
+    },
+    {
+      "symbol": "final_rush_space_texture_models_byte_stream_32!.data:0xb2e80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_final_rush_space_texture_models_byte_stream_32"
+    }
+  ]
+}

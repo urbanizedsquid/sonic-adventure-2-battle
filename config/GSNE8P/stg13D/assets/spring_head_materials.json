@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_1_1_materials!.data:0x20faa8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_1_2_materials!.data:0x20faf8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_1_4_materials!.data:0x20fb00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_1_4_materials"
+    }
+  ]
+}

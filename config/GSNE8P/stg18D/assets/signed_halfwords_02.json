@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "groundEnemyVariantPolygonCommands!.data:0x1309f0",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_signed_halfwords_02"
+    }
+  ]
+}

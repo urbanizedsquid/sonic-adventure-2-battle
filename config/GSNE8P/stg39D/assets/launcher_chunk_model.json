@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_launcher_chunk_model_materials!.data:0x5b590",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_2p_launcher_chunk_model_materials"
+    },
+    {
+      "symbol": "mission_2p_launcher_chunk_model_positions!.data:0x5b4a0",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_mission_2p_launcher_chunk_model_positions"
+    },
+    {
+      "symbol": "mission_2p_launcher_chunk_model_uvs!.data:0x5b530",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mission_2p_launcher_chunk_model_uvs"
+    },
+    {
+      "symbol": "mission_2p_launcher_chunk_model_vectors!.data:0x5b4e8",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_mission_2p_launcher_chunk_model_vectors"
+    }
+  ]
+}

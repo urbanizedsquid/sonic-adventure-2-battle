@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_ginja_sikake_01_15_models_collision_shapes!.data:0x85e3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_mission_street_ginja_sikake_01_15_models_collision_shapes"
+    },
+    {
+      "symbol": "mission_street_spring_damping!.data:0x85e74",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_85E74"
+    },
+    {
+      "symbol": "mission_street_update_triple_spring_float_one!.data:0x85e70",
+      "format": "asset:f32",
+      "name": "ASSET_mission_street_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "mission_street_update_triple_spring_float_quarter!.data:0x85e6c",
+      "format": "asset:f32",
+      "name": "ASSET_mission_street_update_triple_spring_float_quarter"
+    }
+  ]
+}

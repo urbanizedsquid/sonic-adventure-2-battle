@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_dash_pad_linked_models_signed_halfwords!.data:0x484d4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_big_foot_dash_pad_linked_models_signed_halfwords"
+    },
+    {
+      "symbol": "big_foot_dash_pad_linked_models_vertex_list!.data:0x4853c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_big_foot_dash_pad_linked_models_vertex_list"
+    }
+  ]
+}

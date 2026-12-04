@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials_01!.data:0x3be4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_05!.data:0x4834",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_05"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_collision_shapes!.data:0x4f68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_collision_shapes"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials!.data:0x3b94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials!.data:0x47c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_01!.data:0x4814",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_02!.data:0x481c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_03!.data:0x4824",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_04!.data:0x482c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_04"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_03_materials!.data:0x4b9c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_03_materials"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_04_materials!.data:0x4dec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_04_materials"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_04_normals!.data:0x4e94",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_04_normals"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_04_positions!.data:0x4e34",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_04_positions"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_03_model_face_indices!.data:0x4bb0",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_lbl_51_data_4BB0"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_04_model_face_indices!.data:0x4e00",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_51_data_4E00"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list!.data:0x3c00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list_01!.data:0x3c60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_colors_01!.data:0x3964",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_positions!.data:0x36c4",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_uvs_02!.data:0x3a44",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list!.data:0x4840",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_01!.data:0x48e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_02!.data:0x4960",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_03!.data:0x4a00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_04!.data:0x4a60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_05!.data:0x4aa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_colors_01!.data:0x4348",
+      "format": "asset:Uint32:121",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_positions!.data:0x3d9c",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_uvs_02!.data:0x452c",
+      "format": "asset:NJS_TEX:150",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_03_normals!.data:0x4ccc",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_03_normals"
+    },
+    {
+      "symbol": "short_deck_2p_axis_platform_models_and_debris_03_positions!.data:0x4c0c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_short_deck_2p_axis_platform_models_and_debris_03_positions"
+    }
+  ]
+}

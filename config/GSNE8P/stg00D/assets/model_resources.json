@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_model_resources_chunk_model_6_polygon_list!.data:0xb1ad0",
+      "format": "asset:Sint16:758",
+      "name": "ASSET_basic_test_model_resources_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "basic_test_model_resources_chunk_object_2_model_polygon_list!.data:0xb0798",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_basic_test_model_resources_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "basic_test_model_resources_chunk_object_3_model_polygon_list!.data:0xb0a54",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_basic_test_model_resources_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "basic_test_model_resources_chunk_object_4_model_polygon_list!.data:0xb0d10",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_basic_test_model_resources_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "basic_test_model_resources_chunk_object_5_model_polygon_list!.data:0xb122c",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_basic_test_model_resources_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "basic_test_model_resources_chunk_object_6_model_polygon_list!.data:0xb15b4",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_basic_test_model_resources_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "basic_test_model_resources_vertex_list_1!.data:0xb0878",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_basic_test_model_resources_vertex_list_1"
+    },
+    {
+      "symbol": "basic_test_model_resources_vertex_list_2!.data:0xb0b34",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_basic_test_model_resources_vertex_list_2"
+    },
+    {
+      "symbol": "basic_test_model_resources_vertex_list_3!.data:0xb0f60",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_basic_test_model_resources_vertex_list_3"
+    },
+    {
+      "symbol": "basic_test_model_resources_vertex_list_4!.data:0xb1378",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_basic_test_model_resources_vertex_list_4"
+    },
+    {
+      "symbol": "basic_test_model_resources_vertex_list_5!.data:0xb1804",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_basic_test_model_resources_vertex_list_5"
+    },
+    {
+      "symbol": "basic_test_model_resources_vertex_list_6!.data:0xb20bc",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_basic_test_model_resources_vertex_list_6"
+    }
+  ]
+}

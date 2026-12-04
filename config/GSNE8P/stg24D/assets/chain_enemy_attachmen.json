@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_model_7_vertices!.data:0xdd380",
+      "format": "asset:Fields_R_R_u32_u16_u16_A12_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_model_7_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_model_8_vertices!.data:0xddee8",
+      "format": "asset:Fields_R_R_u32_u16_u16_A8_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_model_8_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_1_model_vertices!.data:0xdb2d0",
+      "format": "asset:Fields_R_R_u32_u16_u16_A36_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_2_model_vertices!.data:0xdb770",
+      "format": "asset:Fields_R_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_4_model_vertices!.data:0xdb90c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A1_R_A3_f32_A3_f32_u32_E_E_R_u32_u16_u16_A24_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_5_model_vertices!.data:0xdbc2c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A24_R_A3_f32_A3_f32_u32_E_E_R_u32_u16_u16_A12_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_6_model_vertices!.data:0xdc080",
+      "format": "asset:Fields_R_R_u32_u16_u16_A21_R_A3_f32_A3_f32_u32_E_E_R_u32_u16_u16_A10_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_8_model_vertices!.data:0xdc480",
+      "format": "asset:Fields_R_R_u32_u16_u16_A6_R_A3_f32_A3_f32_E_E_R_u32_u16_u16_A10_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_model_8_polygon_list!.data:0xdde80",
+      "format": "asset:Sint16:51",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_model_8_polygon_list"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_2_model_polygon_list!.data:0xdb68c",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_1_node_10_rotation_keys!.data:0xdd5ac",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_1_node_10_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_1_node_8_rotation_keys!.data:0xdd52c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_1_node_8_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_1_node_9_rotation_keys!.data:0xdd56c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_1_node_9_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_2_node_10_rotation_keys!.data:0xdd828",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_2_node_10_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_2_node_9_rotation_keys!.data:0xdd7e8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_2_node_9_rotation_keys"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_11!.data:0xdc68c",
+      "format": "asset:Sint16:1657",
+      "name": "ASSET_chain_enemy_signed_halfword_11"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_chunk_object_1_model_polygon_list!.data:0xdb068",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_3_node_10_rotation_keys!.data:0xddbd4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_3_node_10_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_3_node_8_rotation_keys!.data:0xdda74",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_3_node_8_rotation_keys"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_attachment_geometry_motion_3_node_9_rotation_keys!.data:0xddb24",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_eternal_engine_chain_enemy_attachment_geometry_motion_3_node_9_rotation_keys"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_vector_keys_01!.data:0x7ee14",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_vector_keys_01"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_vector_keys_02!.data:0x7ee34",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_vector_keys_02"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_01_vertices!.data:0x7d738",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_01_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_02_model_polygons!.data:0x7d9d4",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_02_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_02_vertices!.data:0x7db08",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_02_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_03_model_polygons!.data:0x7dda4",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_03_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_03_vertices!.data:0x7e018",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_03_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_04_model_polygons!.data:0x7e3d4",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_04_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_04_vertices!.data:0x7e4e8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_04_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_05_model_polygons!.data:0x7e6c4",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_05_model_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_05_vertices!.data:0x7e7cc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_05_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_textured_ground_enemy_chunk_model_03_polygon_commands!.data:0x7e9a8",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_58_data_7E9A8"
+    },
+    {
+      "symbol": "iron_gate_2p_ground_enemy_variant_three_vertices_06!.data:0x7eb18",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_iron_gate_2p_ground_enemy_variant_three_vertices_06"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "sofdecPictureClockRates!.rodata:0x8017a808",
+      "format": "asset:int:9",
+      "name": "ASSET_sofdecPictureClockRates"
+    }
+  ]
+}

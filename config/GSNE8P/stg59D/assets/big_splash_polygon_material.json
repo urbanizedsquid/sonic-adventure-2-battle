@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FootstepContactDotThreshold!.data:0xaea4c",
+      "format": "asset:f32",
+      "name": "ASSET_FootstepContactDotThreshold"
+    }
+  ]
+}

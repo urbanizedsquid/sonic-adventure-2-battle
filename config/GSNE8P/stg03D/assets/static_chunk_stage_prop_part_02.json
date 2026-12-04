@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_global_light_player_hits!.data:0xd89d0",
+      "format": "asset:s32:2",
+      "name": "ASSET_green_forest_global_light_player_hits"
+    },
+    {
+      "symbol": "green_forest_global_light_previous_hits!.data:0xd89d8",
+      "format": "asset:s32:2",
+      "name": "ASSET_green_forest_global_light_previous_hits"
+    }
+  ]
+}

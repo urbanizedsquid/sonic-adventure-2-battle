@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_02_model_polygons!.data:0x2e688",
+      "format": "asset:Sint16:91",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_02_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_02_vertices!.data:0x2e740",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_02_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_03_model_polygons!.data:0x2e874",
+      "format": "asset:Sint16:91",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_03_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_03_vertices!.data:0x2e92c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_03_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_materials!.data:0x30088",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_materials"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_positions!.data:0x2ff98",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_uvs!.data:0x30028",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_uvs"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_vector_keys_04!.data:0x2feec",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_vector_keys_04"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_vector_keys_05!.data:0x2ff0c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_vector_keys_05"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_vectors!.data:0x2ffe0",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_vectors"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_04_vertices!.data:0x2f050",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_04_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_05_vertices!.data:0x2fcf8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_05_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_model_01_polygons!.data:0x2ea60",
+      "format": "asset:Sint16:759",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_model_01_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_model_02_polygons!.data:0x2fba4",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_model_02_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_switch_movable_chunk_model_polygon_commands!.data:0x2f9ac",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_lbl_33_data_2F9AC"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_vector_keys_01!.data:0x2f7cc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_vector_keys_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_vector_keys_02!.data:0x2f84c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_vector_keys_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_vector_keys_03!.data:0x2f8cc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_vector_keys_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_vertices!.data:0x2fa68",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_vertices"
+    }
+  ]
+}

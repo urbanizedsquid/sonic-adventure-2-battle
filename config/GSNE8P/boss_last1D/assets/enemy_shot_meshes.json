@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "biolizardEnemyShotPolygons!.data:0xefcd8",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_lbl_86_data_EFCD8"
+    },
+    {
+      "symbol": "boss_last1_enemy_shot_meshes_vertices!.data:0xefe2c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_boss_last1_enemy_shot_meshes_vertices"
+    }
+  ]
+}

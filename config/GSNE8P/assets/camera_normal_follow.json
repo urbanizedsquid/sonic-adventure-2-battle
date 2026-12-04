@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cameraTriggerSensitivity!.sdata:0x803ad540",
+      "format": "asset:f32",
+      "name": "ASSET_cameraTriggerSensitivity"
+    },
+    {
+      "symbol": "normalFollowInitialEyeOffset!.rodata:0x80175628",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_camera_mode_knukles_z_offset_minus_42_5"
+    }
+  ]
+}

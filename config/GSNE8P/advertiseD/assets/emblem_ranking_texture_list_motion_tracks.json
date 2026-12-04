@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "emblemResultCategory1StageCatalog!.data:0x9b2dc",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:20",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_01_02"
+    },
+    {
+      "symbol": "emblemResultCategory2StageCatalog!.data:0x9b5ac",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:18",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_02_02"
+    },
+    {
+      "symbol": "emblemResultCategory3StageCatalog!.data:0x9b834",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_A10_s8_Z2_E:3",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_stage_entry_values_03_02"
+    },
+    {
+      "symbol": "emblemResultSpriteFrames!.data:0x99ea0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:259",
+      "name": "ASSET_advertise_emblem_ranking_texture_list_texture_animation_values"
+    }
+  ]
+}

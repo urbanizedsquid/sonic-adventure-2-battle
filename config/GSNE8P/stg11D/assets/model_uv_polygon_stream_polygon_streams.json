@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_normal_chunk_bank_chunk_object_1_model_polygon_list!.data:0x76d9c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_cannons_core_knuckles_normal_chunk_bank_01_model_polygons"
+    },
+    {
+      "symbol": "shared_uv_polygon_stream_signed_halfwords!.data:0x76cf0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_shared_uv_polygon_stream_signed_halfwords"
+    }
+  ]
+}

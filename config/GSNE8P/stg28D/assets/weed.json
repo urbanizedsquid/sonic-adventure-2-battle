@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_is_player_inside_weed_float_four!.data:0xb6084",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_is_player_inside_weed_float_four"
+    },
+    {
+      "symbol": "pyramid_cave_is_player_inside_weed_float_two_2!.data:0xb6080",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_is_player_inside_weed_float_two_2"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_1!.data:0xb4934",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_pyramid_cave_weed_vectors_1"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_10!.data:0xb5e20",
+      "format": "asset:NJS_VECTOR:42",
+      "name": "ASSET_pyramid_cave_weed_vectors_10"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_2!.data:0xb4ae4",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_pyramid_cave_weed_vectors_2"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_3!.data:0xb4c94",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_pyramid_cave_weed_vectors_3"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_4!.data:0xb4e44",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_pyramid_cave_weed_vectors_4"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_5!.data:0xb4ff4",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_pyramid_cave_weed_vectors_5"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_6!.data:0xb5640",
+      "format": "asset:NJS_VECTOR:42",
+      "name": "ASSET_pyramid_cave_weed_vectors_6"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_7!.data:0xb5838",
+      "format": "asset:NJS_VECTOR:42",
+      "name": "ASSET_pyramid_cave_weed_vectors_7"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_8!.data:0xb5a30",
+      "format": "asset:NJS_VECTOR:42",
+      "name": "ASSET_pyramid_cave_weed_vectors_8"
+    },
+    {
+      "symbol": "pyramid_cave_weed_vectors_9!.data:0xb5c28",
+      "format": "asset:NJS_VECTOR:42",
+      "name": "ASSET_pyramid_cave_weed_vectors_9"
+    },
+    {
+      "symbol": "pyramid_cave_weed_chunk_object_model_polygons!.data:0xb51fc",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_pyramid_cave_weed_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_weed_chunk_object_model_vertices!.data:0xb5320",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_pyramid_cave_weed_chunk_object_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceMadSpaceRouteAndCollisionCollisionShapes_01!.data:0x307d4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_MadSpaceMadSpaceRouteAndCollisionCollisionShapes_01"
+    },
+    {
+      "symbol": "MadSpaceMadSpaceRouteAndCollisionCollisionShapes_02!.data:0x30804",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_MadSpaceMadSpaceRouteAndCollisionCollisionShapes_02"
+    },
+    {
+      "symbol": "MadSpaceMadSpaceRouteAndCollisionFloatValue_01!.data:0x307cc",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceMadSpaceRouteAndCollisionFloatValue_01"
+    },
+    {
+      "symbol": "MadSpaceMadSpaceRouteAndCollisionFloatValue_02!.data:0x307d0",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceMadSpaceRouteAndCollisionFloatValue_02"
+    },
+    {
+      "symbol": "MadSpaceMadSpaceRouteAndCollisionPathTable!.data:0x30834",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:51",
+      "name": "ASSET_MadSpaceMadSpaceRouteAndCollisionPathTable"
+    },
+    {
+      "symbol": "MadSpaceMadSpaceRouteAndCollisionSignedWord!.data:0x307c8",
+      "format": "asset:s32",
+      "name": "ASSET_MadSpaceMadSpaceRouteAndCollisionSignedWord"
+    }
+  ]
+}

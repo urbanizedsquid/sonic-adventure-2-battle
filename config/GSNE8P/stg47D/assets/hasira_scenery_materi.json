@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_points_01!.data:0x52dc4",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_points_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_vectors_01!.data:0x52ee4",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_vectors_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_texcoords!.data:0x53004",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_texcoords"
+    },
+    {
+      "symbol": "short_pyramid_2p_hasira_scene_models_ginja_materials!.data:0x530a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_pyramid_2p_hasira_scene_models_ginja_materials"
+    }
+  ]
+}

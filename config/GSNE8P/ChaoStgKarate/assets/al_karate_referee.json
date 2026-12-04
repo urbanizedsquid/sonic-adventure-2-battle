@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "KarateDrummerMgrExecTaskName!.data:0x173f8",
+      "format": "asset:u8:21",
+      "name": "ASSET_KarateDrummerMgrExecTaskName"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateRefereePositions!.data:0x17410",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_ChaostgkarateAlKarateRefereePositions"
+    }
+  ]
+}

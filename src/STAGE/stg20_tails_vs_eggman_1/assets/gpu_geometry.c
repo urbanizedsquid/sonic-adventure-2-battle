@@ -1,0 +1,4052 @@
+#include "assets/stg20D/gpu_geometry.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char eggman_tails_pr128_12_label_1[9];
+extern char eggman_tails_pr128_14_label_1[9];
+extern char eggman_tails_pr128_15_label_1[9];
+extern char eggman_tails_pr128_16_label_1[9];
+extern char eggman_tails_pr128_17_label_1[9];
+extern char eggman_tails_pr128_20_label_1[9];
+extern char eggman_tails_pr128_21_label_1[9];
+extern char eggman_tails_pr128_22_label_1[9];
+extern char eggman_tails_pr128_24_label_1[9];
+extern char eggman_tails_pr128_26_label_1[9];
+extern char eggman_tails_pr128_27_label_1[9];
+extern char eggman_tails_pr128_28_label_1[9];
+extern char eggman_tails_pr128_29_label_1[9];
+extern char eggman_tails_pr128_32_label_1[9];
+extern char eggman_tails_pr128_33_label_1[9];
+extern char eggman_tails_pr128_34_label_1[9];
+extern char eggman_tails_pr128_35_label_1[9];
+extern char eggman_tails_pr128_6_label_1[8];
+extern char eggman_tails_pr128_7_label_1[8];
+extern char eggman_tails_pr256_2_label_1[8];
+extern char eggman_tails_pr256_7_label_1[8];
+extern char eggman_tails_pr32_1_label_1[7];
+extern char eggman_tails_pr32_2_label_1[7];
+extern char eggman_tails_pr32_4_label_1[7];
+extern char eggman_tails_pr64_1_label_1[7];
+extern char eggman_tails_pr64_11_label_1[8];
+extern char eggman_tails_pr64_12_label_1[8];
+extern char eggman_tails_pr64_18_label_1[8];
+extern char eggman_tails_pr64_19_label_1[8];
+extern char eggman_tails_pr64_20_label_1[8];
+extern char eggman_tails_pr64_21_label_1[8];
+extern char eggman_tails_pr64_3_label_1[7];
+extern char eggman_tails_pr_2kage32_label_1[11];
+extern char eggman_tails_pr_3kage32_label_1[11];
+extern char eggman_tails_pr_kage32_label_1[10];
+extern char eggman_tails_pr128_25_label_1[9];
+extern NJS_TEXNAME eggman_tails_gpu_geometry_texture_list_names[36];
+extern NJS_TEXLIST eggman_tails_gpu_geometry_texture_list;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_1[1];
+extern Sint16 eggman_tails_gpu_geometry_model_1_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_model_1_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_1[21];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_1;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_1;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_object_2_model_materials[1];
+extern Sint16 eggman_tails_gpu_geometry_object_2_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_2_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_2[26];
+extern NJS_MODEL eggman_tails_gpu_geometry_object_2_model;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_2;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_2[1];
+extern Sint16 eggman_tails_gpu_geometry_object_3_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_3_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_3[8];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_2;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_3;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_3[1];
+extern Sint16 eggman_tails_gpu_geometry_object_4_model_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_4_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_4[16];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_3;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_4;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_4[1];
+extern Sint16 eggman_tails_gpu_geometry_model_5_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_model_5_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_5[8];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_4;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_5;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_5[1];
+extern Sint16 eggman_tails_gpu_geometry_object_6_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_6_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_6[23];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_5;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_6;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_6[1];
+extern Sint16 eggman_tails_gpu_geometry_model_7_meshes_1_indices[8];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_model_7_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_7[6];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_6;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_7;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_7[1];
+extern Sint16 eggman_tails_gpu_geometry_object_8_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_8_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_8[35];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_7;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_8;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_8[1];
+extern Sint16 eggman_tails_gpu_geometry_object_9_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_9_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_9[15];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_8;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_9;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_9[1];
+extern Sint16 eggman_tails_gpu_geometry_object_10_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_10_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_10[23];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_9;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_10;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_10[1];
+extern Sint16 eggman_tails_gpu_geometry_object_11_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_11_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_11[22];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_10;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_11;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_11[1];
+extern Sint16 eggman_tails_gpu_geometry_object_12_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_12_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_12[16];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_11;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_12;
+extern NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_12[1];
+extern Sint16 eggman_tails_gpu_geometry_object_13_model_meshes_1_indices[44];
+extern NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_13_model_meshes[1];
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_13[20];
+extern NJS_MODEL eggman_tails_gpu_geometry_ninja_models_12;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_13;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_14[8];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_1[8];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_1[14];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_1[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_1_2_materials[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_1_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_1_2_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_1[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_1;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_1;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_15[9];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_2[9];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_2[24];
+extern GJS_ARRAY eggman_tails_gpu_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_2_1_materials[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_2_1_display_list[96];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_2[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_model_2;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_2;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_16[48];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_3[48];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_3[48];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_2[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_3_1_materials[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_3_1_display_list[224];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_3[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_2;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_3;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_17[30];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_4[30];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_4[48];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_3[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_1_materials[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_2_materials[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_3_materials[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_4_materials[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_4_1_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_4_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_4_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_4_4_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_4[4];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_3;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_4;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_18[46];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_5[46];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_5[96];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_4[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_1_materials[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_2_materials[2];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_3_materials[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_4_materials[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_5_materials[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_14[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_15[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_16[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_17[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_18[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_4_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_5_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_6_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_7_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_8_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_9_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_10_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_5_11_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_5[11];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_46_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_5;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_19[64];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_6[64];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_6[164];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_5[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_19[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_20[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_21[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_22[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_6_1_display_list[256];
+extern Uint8 eggman_tails_gpu_geometry_meshes_6_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_6_3_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_6_4_display_list[224];
+extern Uint8 eggman_tails_gpu_geometry_meshes_6_5_display_list[96];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_6[5];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_4;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_6;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_20[8];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_7[8];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_7[20];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_6[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_23[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_24[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_25[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_7_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_7_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_7_3_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_7[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_5;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_7;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_21[37];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_8[37];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_8[68];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_7[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_26[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_27[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_28[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_29[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_30[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_31[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_32[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_8_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_8_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_8_3_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_8_4_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_8_5_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_8_6_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_8_7_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_8[7];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_6;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_8;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_22[12];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_9[12];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_9[12];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_8[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_33[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_9_1_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_9[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_7;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_9;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_23[170];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_10[170];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_10[170];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_9[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_34[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_10_1_display_list[288];
+extern Uint8 eggman_tails_gpu_geometry_meshes_10_2_display_list[384];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_10[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_8;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_10;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_24[16];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_11[16];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_11[34];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_10[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_35[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_36[2];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_37[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_38[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_11_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_11_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_11_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_11_4_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_11[4];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_9;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_11;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_25[25];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_12[25];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_12[46];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_11[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_39[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_40[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_41[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_12_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_12_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_12_3_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_12[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_10;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_12;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_26[8];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_13[8];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_13[8];
+extern GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_12[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_42[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_13_1_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_13[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_ginja_models_11;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_13;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_27[8];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_14[8];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_14[16];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_14_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_43[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_44[2];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_45[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_14_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_14_2_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_14_3_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_14[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_14_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_14;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_28[25];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_15[25];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_15[41];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_15_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_46[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_47[2];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_48[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_49[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_50[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_51[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_15_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_15_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_15_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_15_4_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_15_5_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_15_6_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_15[6];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_15_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_15;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_29[30];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_16[30];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_16[68];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_16_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_52[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_53[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_54[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_16_1_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_16_2_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_16_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_16_4_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_16_5_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_16[5];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_16_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_16;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_30[15];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_17[15];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_17[30];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_17_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_55[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_56[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_17_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_17_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_17_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_17_4_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_17[4];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_17_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_17;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_31[24];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_18[24];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_18[42];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_18_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_57[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_58[2];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_59[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_60[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_18_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_18_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_18_3_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_18_4_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_18_5_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_18[5];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_18_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_18;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_32[36];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_19[36];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_19[62];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_19_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_61[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_62[2];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_63[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_19_1_display_list[192];
+extern Uint8 eggman_tails_gpu_geometry_meshes_19_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_19_3_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_19[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_19_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_19;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_33[38];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_20[38];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_20[64];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_20_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_64[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_65[2];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_66[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_67[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_68[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_20_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_20_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_20_3_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_20_4_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_20_5_display_list[96];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_20[5];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_20_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_20;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_34[18];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_21[18];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_21[20];
+extern GJS_ARRAY eggman_tails_gpu_geometry_model_21_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_69[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_21_1_display_list[96];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_21[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_model_21;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_21;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_35[9];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_22[9];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_22[13];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_22_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_70[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_71[2];
+extern Uint8 eggman_tails_gpu_geometry_meshes_22_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_22_2_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_22[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_22_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_22;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_36[12];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_23[12];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_23[12];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_23_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_72[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_23_1_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_23[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_23_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_23;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_37[8];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_24[8];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_24[8];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_24_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_73[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_24_1_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_24[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_24_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_24;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_38[12];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_25[12];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_25[12];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_25_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_74[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_75[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_25_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_25_2_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_25[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_25_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_25;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_39[16];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_26[16];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_26[16];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_26_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_76[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_26_1_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_26[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_26_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_26;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_40[12];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_27[12];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_27[12];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_27_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_77[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_27_1_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_27[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_27_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_27;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_41[12];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_28[12];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_28[12];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_28_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_78[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_28_1_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_28[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_28_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_28;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_42[13];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_29[13];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_29[20];
+extern GJS_ARRAY eggman_tails_gpu_geometry_model_29_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_79[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_80[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_29_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_29_2_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_29[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_model_29;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_29;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_43[21];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_30[21];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_30[48];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_30_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_81[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_82[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_30_1_display_list[128];
+extern Uint8 eggman_tails_gpu_geometry_meshes_30_2_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_30[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_30_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_30;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_44[8];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_31[8];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_31[17];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_31_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_83[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_84[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_85[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_31_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_31_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_31_3_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_31[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_31_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_31;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_45[16];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_32[16];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_32[44];
+extern GJS_ARRAY eggman_tails_gpu_geometry_model_32_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_86[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_87[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_88[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_89[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_32_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_32_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_32_3_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_32_4_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_32[4];
+extern GJS_MODEL eggman_tails_gpu_geometry_model_32;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_32;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_46[31];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_33[31];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_33[66];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_33_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_90[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_91[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_92[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_93[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_94[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_95[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_96[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_2_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_4_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_5_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_6_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_7_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_33_8_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_33[8];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_33_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_33;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_47[16];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_34[16];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_34[42];
+extern GJS_ARRAY eggman_tails_gpu_geometry_model_34_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_97[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_98[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_34_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_34_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_34_3_display_list[160];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_34[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_model_34;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_34;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_48[120];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_35[120];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_35[300];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_35_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_99[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_100[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_101[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_102[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_103[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_104[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_105[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_106[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_107[2];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_1_display_list[320];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_3_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_4_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_5_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_6_display_list[128];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_7_display_list[256];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_8_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_9_display_list[256];
+extern Uint8 eggman_tails_gpu_geometry_meshes_35_10_display_list[128];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_35[10];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_35_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_35;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_49[8];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_36[8];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_36[12];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_36_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_108[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_109[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_110[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_36_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_36_2_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_36_3_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_36[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_36_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_36;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_50[56];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_37[56];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_37[148];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_37_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_111[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_112[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_113[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_114[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_115[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_116[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_117[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_118[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_119[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_120[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_1_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_2_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_3_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_4_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_5_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_6_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_7_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_8_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_9_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_37_10_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_37[10];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_37_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_37;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_51[32];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_38[32];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_38[64];
+extern GJS_ARRAY eggman_tails_gpu_geometry_model_38_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_121[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_122[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_123[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_124[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_125[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_38_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_38_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_38_3_display_list[96];
+extern Uint8 eggman_tails_gpu_geometry_meshes_38_4_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_38_5_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_38[5];
+extern GJS_MODEL eggman_tails_gpu_geometry_model_38;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_38;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_52[18];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_39[18];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_39[24];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_39_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_126[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_127[2];
+extern Uint8 eggman_tails_gpu_geometry_meshes_39_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_39_2_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_39[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_39_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_39;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_53[56];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_40[56];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_40[120];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_40_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_128[10];
+extern Uint8 eggman_tails_gpu_geometry_meshes_40_1_display_list[512];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_40[1];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_40_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_40;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_54[25];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_41[25];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_41[46];
+extern GJS_ARRAY eggman_tails_gpu_geometry_object_41_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_129[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_130[1];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_131[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_41_1_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_41_2_display_list[64];
+extern Uint8 eggman_tails_gpu_geometry_meshes_41_3_display_list[64];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_41[3];
+extern GJS_MODEL eggman_tails_gpu_geometry_object_41_model;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_41;
+extern NJS_POINT3 eggman_tails_gpu_geometry_points_55[7];
+extern NJS_VECTOR eggman_tails_gpu_geometry_vectors_42[7];
+extern NJS_TEX eggman_tails_gpu_geometry_textures_42[11];
+extern GJS_ARRAY eggman_tails_gpu_geometry_model_42_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_132[10];
+extern GJS_MATERIAL eggman_tails_gpu_geometry_materials_133[1];
+extern Uint8 eggman_tails_gpu_geometry_meshes_42_1_display_list[32];
+extern Uint8 eggman_tails_gpu_geometry_meshes_42_2_display_list[32];
+extern GJS_MESHSET eggman_tails_gpu_geometry_meshes_42[2];
+extern GJS_MODEL eggman_tails_gpu_geometry_model_42;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_42;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_14;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_15;
+extern NJS_OBJECT eggman_tails_gpu_geometry_objects_16;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_43;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_44;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_45;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_46;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_47;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_48;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_49;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_50;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_51;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_52;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_53;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_54;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_55;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_56;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_57;
+extern GJS_OBJECT eggman_tails_gpu_geometry_object_58;
+extern OBJ_LANDENTRY eggman_tails_gpu_geometry_land_entries[74];
+extern char eggman_tails_landtx20_label[9];
+
+char eggman_tails_pr128_12_label_1[9] __attribute__((aligned(4))) = "pr128_12";
+
+char eggman_tails_pr128_14_label_1[9] __attribute__((aligned(4))) = "pr128_14";
+
+char eggman_tails_pr128_15_label_1[9] __attribute__((aligned(4))) = "pr128_15";
+
+char eggman_tails_pr128_16_label_1[9] __attribute__((aligned(4))) = "pr128_16";
+
+char eggman_tails_pr128_17_label_1[9] __attribute__((aligned(4))) = "pr128_17";
+
+char eggman_tails_pr128_20_label_1[9] __attribute__((aligned(4))) = "pr128_20";
+
+char eggman_tails_pr128_21_label_1[9] __attribute__((aligned(4))) = "pr128_21";
+
+char eggman_tails_pr128_22_label_1[9] __attribute__((aligned(4))) = "pr128_22";
+
+char eggman_tails_pr128_24_label_1[9] __attribute__((aligned(4))) = "pr128_24";
+
+char eggman_tails_pr128_26_label_1[9] __attribute__((aligned(4))) = "pr128_26";
+
+char eggman_tails_pr128_27_label_1[9] __attribute__((aligned(4))) = "pr128_27";
+
+char eggman_tails_pr128_28_label_1[9] __attribute__((aligned(4))) = "pr128_28";
+
+char eggman_tails_pr128_29_label_1[9] __attribute__((aligned(4))) = "pr128_29";
+
+char eggman_tails_pr128_32_label_1[9] __attribute__((aligned(4))) = "pr128_32";
+
+char eggman_tails_pr128_33_label_1[9] __attribute__((aligned(4))) = "pr128_33";
+
+char eggman_tails_pr128_34_label_1[9] __attribute__((aligned(4))) = "pr128_34";
+
+char eggman_tails_pr128_35_label_1[9] __attribute__((aligned(4))) = "pr128_35";
+
+char eggman_tails_pr128_6_label_1[8] __attribute__((aligned(4))) = "pr128_6";
+
+char eggman_tails_pr128_7_label_1[8] __attribute__((aligned(4))) = "pr128_7";
+
+char eggman_tails_pr256_2_label_1[8] __attribute__((aligned(4))) = "pr256_2";
+
+char eggman_tails_pr256_7_label_1[8] __attribute__((aligned(4))) = "pr256_7";
+
+char eggman_tails_pr32_1_label_1[7] __attribute__((aligned(4))) = "pr32_1";
+
+char eggman_tails_pr32_2_label_1[7] __attribute__((aligned(4))) = "pr32_2";
+
+char eggman_tails_pr32_4_label_1[7] __attribute__((aligned(4))) = "pr32_4";
+
+char eggman_tails_pr64_1_label_1[7] __attribute__((aligned(4))) = "pr64_1";
+
+char eggman_tails_pr64_11_label_1[8] __attribute__((aligned(4))) = "pr64_11";
+
+char eggman_tails_pr64_12_label_1[8] __attribute__((aligned(4))) = "pr64_12";
+
+char eggman_tails_pr64_18_label_1[8] __attribute__((aligned(4))) = "pr64_18";
+
+char eggman_tails_pr64_19_label_1[8] __attribute__((aligned(4))) = "pr64_19";
+
+char eggman_tails_pr64_20_label_1[8] __attribute__((aligned(4))) = "pr64_20";
+
+char eggman_tails_pr64_21_label_1[8] __attribute__((aligned(4))) = "pr64_21";
+
+char eggman_tails_pr64_3_label_1[7] __attribute__((aligned(4))) = "pr64_3";
+
+char eggman_tails_pr_2kage32_label_1[11] __attribute__((aligned(4))) = "pr_2kage32";
+
+char eggman_tails_pr_3kage32_label_1[11] __attribute__((aligned(4))) = "pr_3kage32";
+
+char eggman_tails_pr_kage32_label_1[10] __attribute__((aligned(4))) = "pr_kage32";
+
+char eggman_tails_pr128_25_label_1[9] __attribute__((aligned(4))) = "pr128_25";
+
+NJS_TEXNAME eggman_tails_gpu_geometry_texture_list_names[36] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_texture_list_names.inc"
+    { eggman_tails_gpu_geometry_texture_list_names_fields_0(eggman_tails_pr128_12_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_1(eggman_tails_pr128_14_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_2(eggman_tails_pr128_15_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_3(eggman_tails_pr128_16_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_4(eggman_tails_pr128_17_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_5(eggman_tails_pr128_20_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_6(eggman_tails_pr128_21_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_7(eggman_tails_pr128_22_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_8(eggman_tails_pr128_24_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_9(eggman_tails_pr128_26_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_10(eggman_tails_pr128_27_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_11(eggman_tails_pr128_28_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_12(eggman_tails_pr128_29_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_13(eggman_tails_pr128_32_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_14(eggman_tails_pr128_33_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_15(eggman_tails_pr128_34_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_16(eggman_tails_pr128_35_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_17(eggman_tails_pr128_6_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_18(eggman_tails_pr128_7_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_19(eggman_tails_pr256_2_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_20(eggman_tails_pr256_7_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_21(eggman_tails_pr32_1_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_22(eggman_tails_pr32_2_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_23(eggman_tails_pr32_4_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_24(eggman_tails_pr64_1_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_25(eggman_tails_pr64_11_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_26(eggman_tails_pr64_12_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_27(eggman_tails_pr64_18_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_28(eggman_tails_pr64_19_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_29(eggman_tails_pr64_20_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_30(eggman_tails_pr64_21_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_31(eggman_tails_pr64_3_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_32(eggman_tails_pr_2kage32_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_33(eggman_tails_pr_3kage32_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_34(eggman_tails_pr_kage32_label_1) },
+    { eggman_tails_gpu_geometry_texture_list_names_fields_35(eggman_tails_pr128_25_label_1) },
+};
+
+NJS_TEXLIST eggman_tails_gpu_geometry_texture_list = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_texture_list.inc"
+    eggman_tails_gpu_geometry_texture_list_fields_0(eggman_tails_gpu_geometry_texture_list_names)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_1[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_1
+};
+
+Sint16 eggman_tails_gpu_geometry_model_1_meshes_1_indices[30] = {
+ASSET_eggman_tails_gpu_geometry_model_1_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_model_1_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_1_meshes.inc"
+    { eggman_tails_gpu_geometry_model_1_meshes_fields_0(eggman_tails_gpu_geometry_model_1_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_1[21] = {
+ASSET_eggman_tails_gpu_geometry_points_1
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_1 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_1.inc"
+    eggman_tails_gpu_geometry_ninja_models_1_fields_0(eggman_tails_gpu_geometry_points_1, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_model_1_meshes, eggman_tails_gpu_geometry_ninja_materials_1)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_1 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_1.inc"
+    eggman_tails_gpu_geometry_objects_1_fields_0(&eggman_tails_gpu_geometry_ninja_models_1, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_object_2_model_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_object_2_model_materials
+};
+
+Sint16 eggman_tails_gpu_geometry_object_2_model_meshes_1_indices[42] = {
+ASSET_eggman_tails_gpu_geometry_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_2_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_2_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_2_model_meshes_fields_0(eggman_tails_gpu_geometry_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_2[26] = {
+ASSET_eggman_tails_gpu_geometry_points_2
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_object_2_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_2_model.inc"
+    eggman_tails_gpu_geometry_object_2_model_fields_0(eggman_tails_gpu_geometry_points_2, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_2_model_meshes, eggman_tails_gpu_geometry_object_2_model_materials)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_2 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_2.inc"
+    eggman_tails_gpu_geometry_objects_2_fields_0(&eggman_tails_gpu_geometry_object_2_model, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_2[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_2
+};
+
+Sint16 eggman_tails_gpu_geometry_object_3_model_meshes_1_indices[16] = {
+ASSET_eggman_tails_gpu_geometry_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_3_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_3_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_3_model_meshes_fields_0(eggman_tails_gpu_geometry_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_3[8] = {
+ASSET_eggman_tails_gpu_geometry_points_3
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_2 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_2.inc"
+    eggman_tails_gpu_geometry_ninja_models_2_fields_0(eggman_tails_gpu_geometry_points_3, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_3_model_meshes, eggman_tails_gpu_geometry_ninja_materials_2)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_3 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_3.inc"
+    eggman_tails_gpu_geometry_objects_3_fields_0(&eggman_tails_gpu_geometry_ninja_models_2, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_3[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_3
+};
+
+Sint16 eggman_tails_gpu_geometry_object_4_model_meshes_1_indices[30] = {
+ASSET_eggman_tails_gpu_geometry_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_4_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_4_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_4_model_meshes_fields_0(eggman_tails_gpu_geometry_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_4[16] = {
+ASSET_eggman_tails_gpu_geometry_points_4
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_3 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_3.inc"
+    eggman_tails_gpu_geometry_ninja_models_3_fields_0(eggman_tails_gpu_geometry_points_4, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_4_model_meshes, eggman_tails_gpu_geometry_ninja_materials_3)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_4 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_4.inc"
+    eggman_tails_gpu_geometry_objects_4_fields_0(&eggman_tails_gpu_geometry_ninja_models_3, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_4[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_4
+};
+
+Sint16 eggman_tails_gpu_geometry_model_5_meshes_1_indices[20] = {
+ASSET_eggman_tails_gpu_geometry_model_5_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_model_5_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_5_meshes.inc"
+    { eggman_tails_gpu_geometry_model_5_meshes_fields_0(eggman_tails_gpu_geometry_model_5_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_5[8] = {
+ASSET_eggman_tails_gpu_geometry_points_5
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_4 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_4.inc"
+    eggman_tails_gpu_geometry_ninja_models_4_fields_0(eggman_tails_gpu_geometry_points_5, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_model_5_meshes, eggman_tails_gpu_geometry_ninja_materials_4)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_5 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_5.inc"
+    eggman_tails_gpu_geometry_objects_5_fields_0(&eggman_tails_gpu_geometry_ninja_models_4, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_5[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_5
+};
+
+Sint16 eggman_tails_gpu_geometry_object_6_model_meshes_1_indices[46] = {
+ASSET_eggman_tails_gpu_geometry_object_6_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_6_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_6_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_6_model_meshes_fields_0(eggman_tails_gpu_geometry_object_6_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_6[23] = {
+ASSET_eggman_tails_gpu_geometry_points_6
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_5 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_5.inc"
+    eggman_tails_gpu_geometry_ninja_models_5_fields_0(eggman_tails_gpu_geometry_points_6, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_6_model_meshes, eggman_tails_gpu_geometry_ninja_materials_5)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_6 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_6.inc"
+    eggman_tails_gpu_geometry_objects_6_fields_0(&eggman_tails_gpu_geometry_ninja_models_5, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_6[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_6
+};
+
+Sint16 eggman_tails_gpu_geometry_model_7_meshes_1_indices[8] = {
+ASSET_eggman_tails_gpu_geometry_model_7_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_model_7_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_7_meshes.inc"
+    { eggman_tails_gpu_geometry_model_7_meshes_fields_0(eggman_tails_gpu_geometry_model_7_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_7[6] = {
+ASSET_eggman_tails_gpu_geometry_points_7
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_6 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_6.inc"
+    eggman_tails_gpu_geometry_ninja_models_6_fields_0(eggman_tails_gpu_geometry_points_7, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_model_7_meshes, eggman_tails_gpu_geometry_ninja_materials_6)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_7 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_7.inc"
+    eggman_tails_gpu_geometry_objects_7_fields_0(&eggman_tails_gpu_geometry_ninja_models_6, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_7[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_7
+};
+
+Sint16 eggman_tails_gpu_geometry_object_8_model_meshes_1_indices[58] = {
+ASSET_eggman_tails_gpu_geometry_object_8_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_8_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_8_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_8_model_meshes_fields_0(eggman_tails_gpu_geometry_object_8_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_8[35] = {
+ASSET_eggman_tails_gpu_geometry_points_8
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_7 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_7.inc"
+    eggman_tails_gpu_geometry_ninja_models_7_fields_0(eggman_tails_gpu_geometry_points_8, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_8_model_meshes, eggman_tails_gpu_geometry_ninja_materials_7)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_8 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_8.inc"
+    eggman_tails_gpu_geometry_objects_8_fields_0(&eggman_tails_gpu_geometry_ninja_models_7, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_8[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_8
+};
+
+Sint16 eggman_tails_gpu_geometry_object_9_model_meshes_1_indices[28] = {
+ASSET_eggman_tails_gpu_geometry_object_9_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_9_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_9_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_9_model_meshes_fields_0(eggman_tails_gpu_geometry_object_9_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_9[15] = {
+ASSET_eggman_tails_gpu_geometry_points_9
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_8 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_8.inc"
+    eggman_tails_gpu_geometry_ninja_models_8_fields_0(eggman_tails_gpu_geometry_points_9, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_9_model_meshes, eggman_tails_gpu_geometry_ninja_materials_8)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_9 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_9.inc"
+    eggman_tails_gpu_geometry_objects_9_fields_0(&eggman_tails_gpu_geometry_ninja_models_8, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_9[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_9
+};
+
+Sint16 eggman_tails_gpu_geometry_object_10_model_meshes_1_indices[32] = {
+ASSET_eggman_tails_gpu_geometry_object_10_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_10_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_10_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_10_model_meshes_fields_0(eggman_tails_gpu_geometry_object_10_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_10[23] = {
+ASSET_eggman_tails_gpu_geometry_points_10
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_9 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_9.inc"
+    eggman_tails_gpu_geometry_ninja_models_9_fields_0(eggman_tails_gpu_geometry_points_10, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_10_model_meshes, eggman_tails_gpu_geometry_ninja_materials_9)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_10 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_10.inc"
+    eggman_tails_gpu_geometry_objects_10_fields_0(&eggman_tails_gpu_geometry_ninja_models_9, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_10[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_10
+};
+
+Sint16 eggman_tails_gpu_geometry_object_11_model_meshes_1_indices[42] = {
+ASSET_eggman_tails_gpu_geometry_object_11_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_11_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_11_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_11_model_meshes_fields_0(eggman_tails_gpu_geometry_object_11_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_11[22] = {
+ASSET_eggman_tails_gpu_geometry_points_11
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_10 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_10.inc"
+    eggman_tails_gpu_geometry_ninja_models_10_fields_0(eggman_tails_gpu_geometry_points_11, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_11_model_meshes, eggman_tails_gpu_geometry_ninja_materials_10)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_11 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_11.inc"
+    eggman_tails_gpu_geometry_objects_11_fields_0(&eggman_tails_gpu_geometry_ninja_models_10, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_11[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_11
+};
+
+Sint16 eggman_tails_gpu_geometry_object_12_model_meshes_1_indices[28] = {
+ASSET_eggman_tails_gpu_geometry_object_12_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_12_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_12_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_12_model_meshes_fields_0(eggman_tails_gpu_geometry_object_12_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_12[16] = {
+ASSET_eggman_tails_gpu_geometry_points_12
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_11 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_11.inc"
+    eggman_tails_gpu_geometry_ninja_models_11_fields_0(eggman_tails_gpu_geometry_points_12, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_12_model_meshes, eggman_tails_gpu_geometry_ninja_materials_11)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_12 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_12.inc"
+    eggman_tails_gpu_geometry_objects_12_fields_0(&eggman_tails_gpu_geometry_ninja_models_11, NULL, NULL)
+};
+
+NJS_MATERIAL eggman_tails_gpu_geometry_ninja_materials_12[1] = {
+ASSET_eggman_tails_gpu_geometry_ninja_materials_12
+};
+
+Sint16 eggman_tails_gpu_geometry_object_13_model_meshes_1_indices[44] = {
+ASSET_eggman_tails_gpu_geometry_object_13_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_gpu_geometry_object_13_model_meshes[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_13_model_meshes.inc"
+    { eggman_tails_gpu_geometry_object_13_model_meshes_fields_0(eggman_tails_gpu_geometry_object_13_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_13[20] = {
+ASSET_eggman_tails_gpu_geometry_points_13
+};
+
+NJS_MODEL eggman_tails_gpu_geometry_ninja_models_12 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ninja_models_12.inc"
+    eggman_tails_gpu_geometry_ninja_models_12_fields_0(eggman_tails_gpu_geometry_points_13, NULL, (NJS_MESHSET*)&eggman_tails_gpu_geometry_object_13_model_meshes, eggman_tails_gpu_geometry_ninja_materials_12)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_13 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_13.inc"
+    eggman_tails_gpu_geometry_objects_13_fields_0(&eggman_tails_gpu_geometry_ninja_models_12, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_14[8] = {
+ASSET_eggman_tails_gpu_geometry_points_14
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_1[8] = {
+ASSET_eggman_tails_gpu_geometry_vectors_1
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_1[14] = {
+ASSET_eggman_tails_gpu_geometry_textures_1
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_1[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_1.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_1_fields_0(eggman_tails_gpu_geometry_points_14) },
+    { eggman_tails_gpu_geometry_vertex_arrays_1_fields_1(eggman_tails_gpu_geometry_vectors_1) },
+    { eggman_tails_gpu_geometry_vertex_arrays_1_fields_2(eggman_tails_gpu_geometry_textures_1) },
+    { eggman_tails_gpu_geometry_vertex_arrays_1_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_1_1_materials[10] = {
+ASSET_eggman_tails_gpu_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_1_2_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_meshes_1_2_materials
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_1_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_1_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_1[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_1.inc"
+    { eggman_tails_gpu_geometry_meshes_1_fields_0(eggman_tails_gpu_geometry_meshes_1_1_materials, eggman_tails_gpu_geometry_meshes_1_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_1_fields_1(eggman_tails_gpu_geometry_meshes_1_2_materials, eggman_tails_gpu_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_1 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_1.inc"
+    eggman_tails_gpu_geometry_ginja_models_1_fields_0(eggman_tails_gpu_geometry_vertex_arrays_1, NULL, eggman_tails_gpu_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_1 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_1.inc"
+    eggman_tails_gpu_geometry_ginja_objects_1_fields_0(&eggman_tails_gpu_geometry_ginja_models_1, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_15[9] = {
+ASSET_eggman_tails_gpu_geometry_points_15
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_2[9] = {
+ASSET_eggman_tails_gpu_geometry_vectors_2
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_2[24] = {
+ASSET_eggman_tails_gpu_geometry_textures_2
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_2_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_model_2_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_15) },
+    { eggman_tails_gpu_geometry_model_2_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_2) },
+    { eggman_tails_gpu_geometry_model_2_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_2) },
+    { eggman_tails_gpu_geometry_model_2_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_2_1_materials[10] = {
+ASSET_eggman_tails_gpu_geometry_meshes_2_1_materials
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_2_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_2[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_2.inc"
+    { eggman_tails_gpu_geometry_meshes_2_fields_0(eggman_tails_gpu_geometry_meshes_2_1_materials, eggman_tails_gpu_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_model_2 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_2.inc"
+    eggman_tails_gpu_geometry_model_2_fields_0(eggman_tails_gpu_geometry_model_2_vertex_arrays, NULL, NULL, eggman_tails_gpu_geometry_meshes_2)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_2 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_2.inc"
+    eggman_tails_gpu_geometry_ginja_objects_2_fields_0(&eggman_tails_gpu_geometry_model_2, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_16[48] = {
+ASSET_eggman_tails_gpu_geometry_points_16
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_3[48] = {
+ASSET_eggman_tails_gpu_geometry_vectors_3
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_3[48] = {
+ASSET_eggman_tails_gpu_geometry_textures_3
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_2[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_2.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_2_fields_0(eggman_tails_gpu_geometry_points_16) },
+    { eggman_tails_gpu_geometry_vertex_arrays_2_fields_1(eggman_tails_gpu_geometry_vectors_3) },
+    { eggman_tails_gpu_geometry_vertex_arrays_2_fields_2(eggman_tails_gpu_geometry_textures_3) },
+    { eggman_tails_gpu_geometry_vertex_arrays_2_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_3_1_materials[10] = {
+ASSET_eggman_tails_gpu_geometry_meshes_3_1_materials
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_3_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_3[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_3.inc"
+    { eggman_tails_gpu_geometry_meshes_3_fields_0(eggman_tails_gpu_geometry_meshes_3_1_materials, eggman_tails_gpu_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_2 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_2.inc"
+    eggman_tails_gpu_geometry_ginja_models_2_fields_0(eggman_tails_gpu_geometry_vertex_arrays_2, NULL, eggman_tails_gpu_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_3 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_3.inc"
+    eggman_tails_gpu_geometry_ginja_objects_3_fields_0(&eggman_tails_gpu_geometry_ginja_models_2, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_17[30] = {
+ASSET_eggman_tails_gpu_geometry_points_17
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_4[30] = {
+ASSET_eggman_tails_gpu_geometry_vectors_4
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_4[48] = {
+ASSET_eggman_tails_gpu_geometry_textures_4
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_3[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_3.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_3_fields_0(eggman_tails_gpu_geometry_points_17) },
+    { eggman_tails_gpu_geometry_vertex_arrays_3_fields_1(eggman_tails_gpu_geometry_vectors_4) },
+    { eggman_tails_gpu_geometry_vertex_arrays_3_fields_2(eggman_tails_gpu_geometry_textures_4) },
+    { eggman_tails_gpu_geometry_vertex_arrays_3_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_1_materials[10] = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_1_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_2_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_2_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_3_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_3_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_4_4_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_4_materials
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_4_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_4_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_4_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_4_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_4_4_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_4[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_4.inc"
+    { eggman_tails_gpu_geometry_meshes_4_fields_0(eggman_tails_gpu_geometry_meshes_4_1_materials, eggman_tails_gpu_geometry_meshes_4_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_4_fields_1(eggman_tails_gpu_geometry_meshes_4_2_materials, eggman_tails_gpu_geometry_meshes_4_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_4_fields_2(eggman_tails_gpu_geometry_meshes_4_3_materials, eggman_tails_gpu_geometry_meshes_4_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_4_fields_3(eggman_tails_gpu_geometry_meshes_4_4_materials, eggman_tails_gpu_geometry_meshes_4_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_3 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_3.inc"
+    eggman_tails_gpu_geometry_ginja_models_3_fields_0(eggman_tails_gpu_geometry_vertex_arrays_3, NULL, eggman_tails_gpu_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_4 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_4.inc"
+    eggman_tails_gpu_geometry_ginja_objects_4_fields_0(&eggman_tails_gpu_geometry_ginja_models_3, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_18[46] = {
+ASSET_eggman_tails_gpu_geometry_points_18
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_5[46] = {
+ASSET_eggman_tails_gpu_geometry_vectors_5
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_5[96] = {
+ASSET_eggman_tails_gpu_geometry_textures_5
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_4[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_4.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_4_fields_0(eggman_tails_gpu_geometry_points_18) },
+    { eggman_tails_gpu_geometry_vertex_arrays_4_fields_1(eggman_tails_gpu_geometry_vectors_5) },
+    { eggman_tails_gpu_geometry_vertex_arrays_4_fields_2(eggman_tails_gpu_geometry_textures_5) },
+    { eggman_tails_gpu_geometry_vertex_arrays_4_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_1_materials[10] = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_1_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_2_materials[2] = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_2_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_3_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_3_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_4_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_4_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_meshes_5_5_materials[1] = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_5_materials
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_14[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_14
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_15[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_15
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_16[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_16
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_17[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_17
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_18[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_18
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_5_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_6_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_7_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_8_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_9_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_10_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_5_11_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_5_11_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_5[11] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_5.inc"
+    { eggman_tails_gpu_geometry_meshes_5_fields_0(eggman_tails_gpu_geometry_meshes_5_1_materials, eggman_tails_gpu_geometry_meshes_5_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_1(eggman_tails_gpu_geometry_meshes_5_2_materials, eggman_tails_gpu_geometry_meshes_5_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_2(eggman_tails_gpu_geometry_meshes_5_3_materials, eggman_tails_gpu_geometry_meshes_5_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_3(eggman_tails_gpu_geometry_meshes_5_4_materials, eggman_tails_gpu_geometry_meshes_5_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_4(eggman_tails_gpu_geometry_meshes_5_5_materials, eggman_tails_gpu_geometry_meshes_5_5_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_5(eggman_tails_gpu_geometry_materials_14, eggman_tails_gpu_geometry_meshes_5_6_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_6(eggman_tails_gpu_geometry_materials_15, eggman_tails_gpu_geometry_meshes_5_7_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_7(eggman_tails_gpu_geometry_materials_16, eggman_tails_gpu_geometry_meshes_5_8_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_8(eggman_tails_gpu_geometry_materials_17, eggman_tails_gpu_geometry_meshes_5_9_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_9(eggman_tails_gpu_geometry_materials_18, eggman_tails_gpu_geometry_meshes_5_10_display_list) },
+    { eggman_tails_gpu_geometry_meshes_5_fields_10(NULL, eggman_tails_gpu_geometry_meshes_5_11_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_46_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_46_model.inc"
+    eggman_tails_gpu_geometry_object_46_model_fields_0(eggman_tails_gpu_geometry_vertex_arrays_4, NULL, eggman_tails_gpu_geometry_meshes_5, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_5 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_5.inc"
+    eggman_tails_gpu_geometry_ginja_objects_5_fields_0(&eggman_tails_gpu_geometry_object_46_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_19[64] = {
+ASSET_eggman_tails_gpu_geometry_points_19
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_6[64] = {
+ASSET_eggman_tails_gpu_geometry_vectors_6
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_6[164] = {
+ASSET_eggman_tails_gpu_geometry_textures_6
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_5[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_5.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_5_fields_0(eggman_tails_gpu_geometry_points_19) },
+    { eggman_tails_gpu_geometry_vertex_arrays_5_fields_1(eggman_tails_gpu_geometry_vectors_6) },
+    { eggman_tails_gpu_geometry_vertex_arrays_5_fields_2(eggman_tails_gpu_geometry_textures_6) },
+    { eggman_tails_gpu_geometry_vertex_arrays_5_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_19[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_19
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_20[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_20
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_21[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_21
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_22[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_22
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_6_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_6_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_6_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_6_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_6_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_6_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_6_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_6_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_6_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_6_5_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_6[5] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_6.inc"
+    { eggman_tails_gpu_geometry_meshes_6_fields_0(eggman_tails_gpu_geometry_materials_19, eggman_tails_gpu_geometry_meshes_6_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_6_fields_1(eggman_tails_gpu_geometry_materials_20, eggman_tails_gpu_geometry_meshes_6_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_6_fields_2(NULL, eggman_tails_gpu_geometry_meshes_6_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_6_fields_3(eggman_tails_gpu_geometry_materials_21, eggman_tails_gpu_geometry_meshes_6_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_6_fields_4(eggman_tails_gpu_geometry_materials_22, eggman_tails_gpu_geometry_meshes_6_5_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_4 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_4.inc"
+    eggman_tails_gpu_geometry_ginja_models_4_fields_0(eggman_tails_gpu_geometry_vertex_arrays_5, NULL, eggman_tails_gpu_geometry_meshes_6, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_6 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_6.inc"
+    eggman_tails_gpu_geometry_ginja_objects_6_fields_0(&eggman_tails_gpu_geometry_ginja_models_4, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_20[8] = {
+ASSET_eggman_tails_gpu_geometry_points_20
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_7[8] = {
+ASSET_eggman_tails_gpu_geometry_vectors_7
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_7[20] = {
+ASSET_eggman_tails_gpu_geometry_textures_7
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_6[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_6.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_6_fields_0(eggman_tails_gpu_geometry_points_20) },
+    { eggman_tails_gpu_geometry_vertex_arrays_6_fields_1(eggman_tails_gpu_geometry_vectors_7) },
+    { eggman_tails_gpu_geometry_vertex_arrays_6_fields_2(eggman_tails_gpu_geometry_textures_7) },
+    { eggman_tails_gpu_geometry_vertex_arrays_6_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_23[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_23
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_24[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_24
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_25[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_25
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_7_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_7_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_7_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_7_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_7_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_7_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_7[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_7.inc"
+    { eggman_tails_gpu_geometry_meshes_7_fields_0(eggman_tails_gpu_geometry_materials_23, eggman_tails_gpu_geometry_meshes_7_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_7_fields_1(eggman_tails_gpu_geometry_materials_24, eggman_tails_gpu_geometry_meshes_7_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_7_fields_2(eggman_tails_gpu_geometry_materials_25, eggman_tails_gpu_geometry_meshes_7_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_5 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_5.inc"
+    eggman_tails_gpu_geometry_ginja_models_5_fields_0(eggman_tails_gpu_geometry_vertex_arrays_6, NULL, eggman_tails_gpu_geometry_meshes_7, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_7 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_7.inc"
+    eggman_tails_gpu_geometry_ginja_objects_7_fields_0(&eggman_tails_gpu_geometry_ginja_models_5, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_21[37] = {
+ASSET_eggman_tails_gpu_geometry_points_21
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_8[37] = {
+ASSET_eggman_tails_gpu_geometry_vectors_8
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_8[68] = {
+ASSET_eggman_tails_gpu_geometry_textures_8
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_7[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_7.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_7_fields_0(eggman_tails_gpu_geometry_points_21) },
+    { eggman_tails_gpu_geometry_vertex_arrays_7_fields_1(eggman_tails_gpu_geometry_vectors_8) },
+    { eggman_tails_gpu_geometry_vertex_arrays_7_fields_2(eggman_tails_gpu_geometry_textures_8) },
+    { eggman_tails_gpu_geometry_vertex_arrays_7_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_26[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_26
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_27[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_27
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_28[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_28
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_29[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_29
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_30[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_30
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_31[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_31
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_32[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_32
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_8_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_8_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_8_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_8_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_8_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_8_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_8_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_8_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_8_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_8_5_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_8_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_8_6_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_8_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_8_7_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_8[7] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_8.inc"
+    { eggman_tails_gpu_geometry_meshes_8_fields_0(eggman_tails_gpu_geometry_materials_26, eggman_tails_gpu_geometry_meshes_8_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_8_fields_1(eggman_tails_gpu_geometry_materials_27, eggman_tails_gpu_geometry_meshes_8_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_8_fields_2(eggman_tails_gpu_geometry_materials_28, eggman_tails_gpu_geometry_meshes_8_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_8_fields_3(eggman_tails_gpu_geometry_materials_29, eggman_tails_gpu_geometry_meshes_8_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_8_fields_4(eggman_tails_gpu_geometry_materials_30, eggman_tails_gpu_geometry_meshes_8_5_display_list) },
+    { eggman_tails_gpu_geometry_meshes_8_fields_5(eggman_tails_gpu_geometry_materials_31, eggman_tails_gpu_geometry_meshes_8_6_display_list) },
+    { eggman_tails_gpu_geometry_meshes_8_fields_6(eggman_tails_gpu_geometry_materials_32, eggman_tails_gpu_geometry_meshes_8_7_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_6 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_6.inc"
+    eggman_tails_gpu_geometry_ginja_models_6_fields_0(eggman_tails_gpu_geometry_vertex_arrays_7, NULL, eggman_tails_gpu_geometry_meshes_8, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_8 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_8.inc"
+    eggman_tails_gpu_geometry_ginja_objects_8_fields_0(&eggman_tails_gpu_geometry_ginja_models_6, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_22[12] = {
+ASSET_eggman_tails_gpu_geometry_points_22
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_9[12] = {
+ASSET_eggman_tails_gpu_geometry_vectors_9
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_9[12] = {
+ASSET_eggman_tails_gpu_geometry_textures_9
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_8[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_8.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_8_fields_0(eggman_tails_gpu_geometry_points_22) },
+    { eggman_tails_gpu_geometry_vertex_arrays_8_fields_1(eggman_tails_gpu_geometry_vectors_9) },
+    { eggman_tails_gpu_geometry_vertex_arrays_8_fields_2(eggman_tails_gpu_geometry_textures_9) },
+    { eggman_tails_gpu_geometry_vertex_arrays_8_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_33[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_33
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_9_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_9_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_9[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_9.inc"
+    { eggman_tails_gpu_geometry_meshes_9_fields_0(eggman_tails_gpu_geometry_materials_33, eggman_tails_gpu_geometry_meshes_9_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_7 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_7.inc"
+    eggman_tails_gpu_geometry_ginja_models_7_fields_0(eggman_tails_gpu_geometry_vertex_arrays_8, NULL, eggman_tails_gpu_geometry_meshes_9, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_9 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_9.inc"
+    eggman_tails_gpu_geometry_ginja_objects_9_fields_0(&eggman_tails_gpu_geometry_ginja_models_7, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_23[170] = {
+ASSET_eggman_tails_gpu_geometry_points_23
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_10[170] = {
+ASSET_eggman_tails_gpu_geometry_vectors_10
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_10[170] = {
+ASSET_eggman_tails_gpu_geometry_textures_10
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_9[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_9.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_9_fields_0(eggman_tails_gpu_geometry_points_23) },
+    { eggman_tails_gpu_geometry_vertex_arrays_9_fields_1(eggman_tails_gpu_geometry_vectors_10) },
+    { eggman_tails_gpu_geometry_vertex_arrays_9_fields_2(eggman_tails_gpu_geometry_textures_10) },
+    { eggman_tails_gpu_geometry_vertex_arrays_9_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_34[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_34
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_10_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_10_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_10_2_display_list[384] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_10_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_10[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_10.inc"
+    { eggman_tails_gpu_geometry_meshes_10_fields_0(eggman_tails_gpu_geometry_materials_34, eggman_tails_gpu_geometry_meshes_10_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_10_fields_1(NULL, eggman_tails_gpu_geometry_meshes_10_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_8 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_8.inc"
+    eggman_tails_gpu_geometry_ginja_models_8_fields_0(eggman_tails_gpu_geometry_vertex_arrays_9, NULL, eggman_tails_gpu_geometry_meshes_10, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_10 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_10.inc"
+    eggman_tails_gpu_geometry_ginja_objects_10_fields_0(&eggman_tails_gpu_geometry_ginja_models_8, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_24[16] = {
+ASSET_eggman_tails_gpu_geometry_points_24
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_11[16] = {
+ASSET_eggman_tails_gpu_geometry_vectors_11
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_11[34] = {
+ASSET_eggman_tails_gpu_geometry_textures_11
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_10[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_10.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_10_fields_0(eggman_tails_gpu_geometry_points_24) },
+    { eggman_tails_gpu_geometry_vertex_arrays_10_fields_1(eggman_tails_gpu_geometry_vectors_11) },
+    { eggman_tails_gpu_geometry_vertex_arrays_10_fields_2(eggman_tails_gpu_geometry_textures_11) },
+    { eggman_tails_gpu_geometry_vertex_arrays_10_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_35[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_35
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_36[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_36
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_37[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_37
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_38[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_38
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_11_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_11_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_11_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_11_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_11_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_11_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_11_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_11_4_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_11[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_11.inc"
+    { eggman_tails_gpu_geometry_meshes_11_fields_0(eggman_tails_gpu_geometry_materials_35, eggman_tails_gpu_geometry_meshes_11_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_11_fields_1(eggman_tails_gpu_geometry_materials_36, eggman_tails_gpu_geometry_meshes_11_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_11_fields_2(eggman_tails_gpu_geometry_materials_37, eggman_tails_gpu_geometry_meshes_11_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_11_fields_3(eggman_tails_gpu_geometry_materials_38, eggman_tails_gpu_geometry_meshes_11_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_9 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_9.inc"
+    eggman_tails_gpu_geometry_ginja_models_9_fields_0(eggman_tails_gpu_geometry_vertex_arrays_10, NULL, eggman_tails_gpu_geometry_meshes_11, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_11 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_11.inc"
+    eggman_tails_gpu_geometry_ginja_objects_11_fields_0(&eggman_tails_gpu_geometry_ginja_models_9, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_25[25] = {
+ASSET_eggman_tails_gpu_geometry_points_25
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_12[25] = {
+ASSET_eggman_tails_gpu_geometry_vectors_12
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_12[46] = {
+ASSET_eggman_tails_gpu_geometry_textures_12
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_11[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_11.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_11_fields_0(eggman_tails_gpu_geometry_points_25) },
+    { eggman_tails_gpu_geometry_vertex_arrays_11_fields_1(eggman_tails_gpu_geometry_vectors_12) },
+    { eggman_tails_gpu_geometry_vertex_arrays_11_fields_2(eggman_tails_gpu_geometry_textures_12) },
+    { eggman_tails_gpu_geometry_vertex_arrays_11_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_39[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_39
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_40[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_40
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_41[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_41
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_12_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_12_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_12_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_12_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_12_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_12_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_12[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_12.inc"
+    { eggman_tails_gpu_geometry_meshes_12_fields_0(eggman_tails_gpu_geometry_materials_39, eggman_tails_gpu_geometry_meshes_12_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_12_fields_1(eggman_tails_gpu_geometry_materials_40, eggman_tails_gpu_geometry_meshes_12_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_12_fields_2(eggman_tails_gpu_geometry_materials_41, eggman_tails_gpu_geometry_meshes_12_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_10 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_10.inc"
+    eggman_tails_gpu_geometry_ginja_models_10_fields_0(eggman_tails_gpu_geometry_vertex_arrays_11, NULL, eggman_tails_gpu_geometry_meshes_12, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_12 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_12.inc"
+    eggman_tails_gpu_geometry_ginja_objects_12_fields_0(&eggman_tails_gpu_geometry_ginja_models_10, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_26[8] = {
+ASSET_eggman_tails_gpu_geometry_points_26
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_13[8] = {
+ASSET_eggman_tails_gpu_geometry_vectors_13
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_13[8] = {
+ASSET_eggman_tails_gpu_geometry_textures_13
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_vertex_arrays_12[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_vertex_arrays_12.inc"
+    { eggman_tails_gpu_geometry_vertex_arrays_12_fields_0(eggman_tails_gpu_geometry_points_26) },
+    { eggman_tails_gpu_geometry_vertex_arrays_12_fields_1(eggman_tails_gpu_geometry_vectors_13) },
+    { eggman_tails_gpu_geometry_vertex_arrays_12_fields_2(eggman_tails_gpu_geometry_textures_13) },
+    { eggman_tails_gpu_geometry_vertex_arrays_12_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_42[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_42
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_13_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_13_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_13[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_13.inc"
+    { eggman_tails_gpu_geometry_meshes_13_fields_0(eggman_tails_gpu_geometry_materials_42, eggman_tails_gpu_geometry_meshes_13_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_ginja_models_11 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_models_11.inc"
+    eggman_tails_gpu_geometry_ginja_models_11_fields_0(eggman_tails_gpu_geometry_vertex_arrays_12, NULL, eggman_tails_gpu_geometry_meshes_13, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_13 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_13.inc"
+    eggman_tails_gpu_geometry_ginja_objects_13_fields_0(&eggman_tails_gpu_geometry_ginja_models_11, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_27[8] = {
+ASSET_eggman_tails_gpu_geometry_points_27
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_14[8] = {
+ASSET_eggman_tails_gpu_geometry_vectors_14
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_14[16] = {
+ASSET_eggman_tails_gpu_geometry_textures_14
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_14_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_14_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_14_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_27) },
+    { eggman_tails_gpu_geometry_object_14_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_14) },
+    { eggman_tails_gpu_geometry_object_14_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_14) },
+    { eggman_tails_gpu_geometry_object_14_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_43[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_43
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_44[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_44
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_45[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_45
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_14_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_14_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_14_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_14_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_14_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_14_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_14[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_14.inc"
+    { eggman_tails_gpu_geometry_meshes_14_fields_0(eggman_tails_gpu_geometry_materials_43, eggman_tails_gpu_geometry_meshes_14_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_14_fields_1(eggman_tails_gpu_geometry_materials_44, eggman_tails_gpu_geometry_meshes_14_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_14_fields_2(eggman_tails_gpu_geometry_materials_45, eggman_tails_gpu_geometry_meshes_14_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_14_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_14_model.inc"
+    eggman_tails_gpu_geometry_object_14_model_fields_0(eggman_tails_gpu_geometry_object_14_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_14 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_14.inc"
+    eggman_tails_gpu_geometry_ginja_objects_14_fields_0(&eggman_tails_gpu_geometry_object_14_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_28[25] = {
+ASSET_eggman_tails_gpu_geometry_points_28
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_15[25] = {
+ASSET_eggman_tails_gpu_geometry_vectors_15
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_15[41] = {
+ASSET_eggman_tails_gpu_geometry_textures_15
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_15_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_15_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_15_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_28) },
+    { eggman_tails_gpu_geometry_object_15_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_15) },
+    { eggman_tails_gpu_geometry_object_15_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_15) },
+    { eggman_tails_gpu_geometry_object_15_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_46[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_46
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_47[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_47
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_48[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_48
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_49[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_49
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_50[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_50
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_51[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_51
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_15_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_15_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_15_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_15_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_15_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_15_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_15_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_15_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_15_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_15_5_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_15_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_15_6_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_15[6] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_15.inc"
+    { eggman_tails_gpu_geometry_meshes_15_fields_0(eggman_tails_gpu_geometry_materials_46, eggman_tails_gpu_geometry_meshes_15_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_15_fields_1(eggman_tails_gpu_geometry_materials_47, eggman_tails_gpu_geometry_meshes_15_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_15_fields_2(eggman_tails_gpu_geometry_materials_48, eggman_tails_gpu_geometry_meshes_15_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_15_fields_3(eggman_tails_gpu_geometry_materials_49, eggman_tails_gpu_geometry_meshes_15_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_15_fields_4(eggman_tails_gpu_geometry_materials_50, eggman_tails_gpu_geometry_meshes_15_5_display_list) },
+    { eggman_tails_gpu_geometry_meshes_15_fields_5(eggman_tails_gpu_geometry_materials_51, eggman_tails_gpu_geometry_meshes_15_6_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_15_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_15_model.inc"
+    eggman_tails_gpu_geometry_object_15_model_fields_0(eggman_tails_gpu_geometry_object_15_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_15, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_15 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_15.inc"
+    eggman_tails_gpu_geometry_ginja_objects_15_fields_0(&eggman_tails_gpu_geometry_object_15_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_29[30] = {
+ASSET_eggman_tails_gpu_geometry_points_29
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_16[30] = {
+ASSET_eggman_tails_gpu_geometry_vectors_16
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_16[68] = {
+ASSET_eggman_tails_gpu_geometry_textures_16
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_16_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_16_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_16_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_29) },
+    { eggman_tails_gpu_geometry_object_16_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_16) },
+    { eggman_tails_gpu_geometry_object_16_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_16) },
+    { eggman_tails_gpu_geometry_object_16_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_52[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_52
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_53[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_53
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_54[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_54
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_16_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_16_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_16_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_16_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_16_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_16_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_16_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_16_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_16_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_16_5_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_16[5] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_16.inc"
+    { eggman_tails_gpu_geometry_meshes_16_fields_0(eggman_tails_gpu_geometry_materials_52, eggman_tails_gpu_geometry_meshes_16_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_16_fields_1(eggman_tails_gpu_geometry_materials_53, eggman_tails_gpu_geometry_meshes_16_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_16_fields_2(eggman_tails_gpu_geometry_materials_54, eggman_tails_gpu_geometry_meshes_16_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_16_fields_3(NULL, eggman_tails_gpu_geometry_meshes_16_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_16_fields_4(NULL, eggman_tails_gpu_geometry_meshes_16_5_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_16_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_16_model.inc"
+    eggman_tails_gpu_geometry_object_16_model_fields_0(eggman_tails_gpu_geometry_object_16_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_16, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_ginja_objects_16 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_ginja_objects_16.inc"
+    eggman_tails_gpu_geometry_ginja_objects_16_fields_0(&eggman_tails_gpu_geometry_object_16_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_30[15] = {
+ASSET_eggman_tails_gpu_geometry_points_30
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_17[15] = {
+ASSET_eggman_tails_gpu_geometry_vectors_17
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_17[30] = {
+ASSET_eggman_tails_gpu_geometry_textures_17
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_17_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_17_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_17_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_30) },
+    { eggman_tails_gpu_geometry_object_17_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_17) },
+    { eggman_tails_gpu_geometry_object_17_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_17) },
+    { eggman_tails_gpu_geometry_object_17_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_55[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_55
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_56[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_56
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_17_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_17_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_17_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_17_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_17_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_17_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_17_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_17_4_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_17[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_17.inc"
+    { eggman_tails_gpu_geometry_meshes_17_fields_0(eggman_tails_gpu_geometry_materials_55, eggman_tails_gpu_geometry_meshes_17_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_17_fields_1(eggman_tails_gpu_geometry_materials_56, eggman_tails_gpu_geometry_meshes_17_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_17_fields_2(NULL, eggman_tails_gpu_geometry_meshes_17_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_17_fields_3(NULL, eggman_tails_gpu_geometry_meshes_17_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_17_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_17_model.inc"
+    eggman_tails_gpu_geometry_object_17_model_fields_0(eggman_tails_gpu_geometry_object_17_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_17, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_17 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_17.inc"
+    eggman_tails_gpu_geometry_object_17_fields_0(&eggman_tails_gpu_geometry_object_17_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_31[24] = {
+ASSET_eggman_tails_gpu_geometry_points_31
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_18[24] = {
+ASSET_eggman_tails_gpu_geometry_vectors_18
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_18[42] = {
+ASSET_eggman_tails_gpu_geometry_textures_18
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_18_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_18_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_18_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_31) },
+    { eggman_tails_gpu_geometry_object_18_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_18) },
+    { eggman_tails_gpu_geometry_object_18_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_18) },
+    { eggman_tails_gpu_geometry_object_18_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_57[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_57
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_58[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_58
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_59[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_59
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_60[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_60
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_18_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_18_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_18_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_18_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_18_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_18_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_18_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_18_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_18_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_18_5_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_18[5] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_18.inc"
+    { eggman_tails_gpu_geometry_meshes_18_fields_0(eggman_tails_gpu_geometry_materials_57, eggman_tails_gpu_geometry_meshes_18_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_18_fields_1(eggman_tails_gpu_geometry_materials_58, eggman_tails_gpu_geometry_meshes_18_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_18_fields_2(NULL, eggman_tails_gpu_geometry_meshes_18_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_18_fields_3(eggman_tails_gpu_geometry_materials_59, eggman_tails_gpu_geometry_meshes_18_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_18_fields_4(eggman_tails_gpu_geometry_materials_60, eggman_tails_gpu_geometry_meshes_18_5_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_18_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_18_model.inc"
+    eggman_tails_gpu_geometry_object_18_model_fields_0(eggman_tails_gpu_geometry_object_18_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_18, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_18 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_18.inc"
+    eggman_tails_gpu_geometry_object_18_fields_0(&eggman_tails_gpu_geometry_object_18_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_32[36] = {
+ASSET_eggman_tails_gpu_geometry_points_32
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_19[36] = {
+ASSET_eggman_tails_gpu_geometry_vectors_19
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_19[62] = {
+ASSET_eggman_tails_gpu_geometry_textures_19
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_19_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_19_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_19_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_32) },
+    { eggman_tails_gpu_geometry_object_19_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_19) },
+    { eggman_tails_gpu_geometry_object_19_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_19) },
+    { eggman_tails_gpu_geometry_object_19_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_61[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_61
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_62[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_62
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_63[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_63
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_19_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_19_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_19_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_19_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_19_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_19_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_19[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_19.inc"
+    { eggman_tails_gpu_geometry_meshes_19_fields_0(eggman_tails_gpu_geometry_materials_61, eggman_tails_gpu_geometry_meshes_19_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_19_fields_1(eggman_tails_gpu_geometry_materials_62, eggman_tails_gpu_geometry_meshes_19_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_19_fields_2(eggman_tails_gpu_geometry_materials_63, eggman_tails_gpu_geometry_meshes_19_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_19_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_19_model.inc"
+    eggman_tails_gpu_geometry_object_19_model_fields_0(eggman_tails_gpu_geometry_object_19_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_19, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_19 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_19.inc"
+    eggman_tails_gpu_geometry_object_19_fields_0(&eggman_tails_gpu_geometry_object_19_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_33[38] = {
+ASSET_eggman_tails_gpu_geometry_points_33
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_20[38] = {
+ASSET_eggman_tails_gpu_geometry_vectors_20
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_20[64] = {
+ASSET_eggman_tails_gpu_geometry_textures_20
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_20_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_20_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_20_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_33) },
+    { eggman_tails_gpu_geometry_object_20_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_20) },
+    { eggman_tails_gpu_geometry_object_20_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_20) },
+    { eggman_tails_gpu_geometry_object_20_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_64[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_64
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_65[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_65
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_66[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_66
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_67[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_67
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_68[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_68
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_20_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_20_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_20_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_20_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_20_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_20_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_20_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_20_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_20_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_20_5_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_20[5] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_20.inc"
+    { eggman_tails_gpu_geometry_meshes_20_fields_0(eggman_tails_gpu_geometry_materials_64, eggman_tails_gpu_geometry_meshes_20_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_20_fields_1(eggman_tails_gpu_geometry_materials_65, eggman_tails_gpu_geometry_meshes_20_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_20_fields_2(eggman_tails_gpu_geometry_materials_66, eggman_tails_gpu_geometry_meshes_20_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_20_fields_3(eggman_tails_gpu_geometry_materials_67, eggman_tails_gpu_geometry_meshes_20_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_20_fields_4(eggman_tails_gpu_geometry_materials_68, eggman_tails_gpu_geometry_meshes_20_5_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_20_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_20_model.inc"
+    eggman_tails_gpu_geometry_object_20_model_fields_0(eggman_tails_gpu_geometry_object_20_model_vertex_arrays, NULL, NULL, eggman_tails_gpu_geometry_meshes_20)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_20 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_20.inc"
+    eggman_tails_gpu_geometry_object_20_fields_0(&eggman_tails_gpu_geometry_object_20_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_34[18] = {
+ASSET_eggman_tails_gpu_geometry_points_34
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_21[18] = {
+ASSET_eggman_tails_gpu_geometry_vectors_21
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_21[20] = {
+ASSET_eggman_tails_gpu_geometry_textures_21
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_model_21_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_21_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_model_21_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_34) },
+    { eggman_tails_gpu_geometry_model_21_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_21) },
+    { eggman_tails_gpu_geometry_model_21_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_21) },
+    { eggman_tails_gpu_geometry_model_21_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_69[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_69
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_21_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_21_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_21[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_21.inc"
+    { eggman_tails_gpu_geometry_meshes_21_fields_0(eggman_tails_gpu_geometry_materials_69, eggman_tails_gpu_geometry_meshes_21_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_model_21 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_21.inc"
+    eggman_tails_gpu_geometry_model_21_fields_0(eggman_tails_gpu_geometry_model_21_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_21, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_21 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_21.inc"
+    eggman_tails_gpu_geometry_object_21_fields_0(&eggman_tails_gpu_geometry_model_21, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_35[9] = {
+ASSET_eggman_tails_gpu_geometry_points_35
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_22[9] = {
+ASSET_eggman_tails_gpu_geometry_vectors_22
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_22[13] = {
+ASSET_eggman_tails_gpu_geometry_textures_22
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_22_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_22_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_22_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_35) },
+    { eggman_tails_gpu_geometry_object_22_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_22) },
+    { eggman_tails_gpu_geometry_object_22_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_22) },
+    { eggman_tails_gpu_geometry_object_22_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_70[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_70
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_71[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_71
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_22_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_22_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_22_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_22_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_22[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_22.inc"
+    { eggman_tails_gpu_geometry_meshes_22_fields_0(eggman_tails_gpu_geometry_materials_70, eggman_tails_gpu_geometry_meshes_22_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_22_fields_1(eggman_tails_gpu_geometry_materials_71, eggman_tails_gpu_geometry_meshes_22_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_22_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_22_model.inc"
+    eggman_tails_gpu_geometry_object_22_model_fields_0(eggman_tails_gpu_geometry_object_22_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_22, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_22 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_22.inc"
+    eggman_tails_gpu_geometry_object_22_fields_0(&eggman_tails_gpu_geometry_object_22_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_36[12] = {
+ASSET_eggman_tails_gpu_geometry_points_36
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_23[12] = {
+ASSET_eggman_tails_gpu_geometry_vectors_23
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_23[12] = {
+ASSET_eggman_tails_gpu_geometry_textures_23
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_23_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_23_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_23_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_36) },
+    { eggman_tails_gpu_geometry_object_23_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_23) },
+    { eggman_tails_gpu_geometry_object_23_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_23) },
+    { eggman_tails_gpu_geometry_object_23_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_72[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_72
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_23_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_23_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_23[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_23.inc"
+    { eggman_tails_gpu_geometry_meshes_23_fields_0(eggman_tails_gpu_geometry_materials_72, eggman_tails_gpu_geometry_meshes_23_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_23_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_23_model.inc"
+    eggman_tails_gpu_geometry_object_23_model_fields_0(eggman_tails_gpu_geometry_object_23_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_23, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_23 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_23.inc"
+    eggman_tails_gpu_geometry_object_23_fields_0(&eggman_tails_gpu_geometry_object_23_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_37[8] = {
+ASSET_eggman_tails_gpu_geometry_points_37
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_24[8] = {
+ASSET_eggman_tails_gpu_geometry_vectors_24
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_24[8] = {
+ASSET_eggman_tails_gpu_geometry_textures_24
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_24_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_24_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_24_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_37) },
+    { eggman_tails_gpu_geometry_object_24_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_24) },
+    { eggman_tails_gpu_geometry_object_24_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_24) },
+    { eggman_tails_gpu_geometry_object_24_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_73[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_73
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_24_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_24_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_24[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_24.inc"
+    { eggman_tails_gpu_geometry_meshes_24_fields_0(eggman_tails_gpu_geometry_materials_73, eggman_tails_gpu_geometry_meshes_24_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_24_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_24_model.inc"
+    eggman_tails_gpu_geometry_object_24_model_fields_0(eggman_tails_gpu_geometry_object_24_model_vertex_arrays, NULL, NULL, eggman_tails_gpu_geometry_meshes_24)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_24 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_24.inc"
+    eggman_tails_gpu_geometry_object_24_fields_0(&eggman_tails_gpu_geometry_object_24_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_38[12] = {
+ASSET_eggman_tails_gpu_geometry_points_38
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_25[12] = {
+ASSET_eggman_tails_gpu_geometry_vectors_25
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_25[12] = {
+ASSET_eggman_tails_gpu_geometry_textures_25
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_25_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_25_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_25_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_38) },
+    { eggman_tails_gpu_geometry_object_25_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_25) },
+    { eggman_tails_gpu_geometry_object_25_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_25) },
+    { eggman_tails_gpu_geometry_object_25_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_74[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_74
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_75[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_75
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_25_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_25_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_25_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_25_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_25[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_25.inc"
+    { eggman_tails_gpu_geometry_meshes_25_fields_0(eggman_tails_gpu_geometry_materials_74, eggman_tails_gpu_geometry_meshes_25_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_25_fields_1(eggman_tails_gpu_geometry_materials_75, eggman_tails_gpu_geometry_meshes_25_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_25_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_25_model.inc"
+    eggman_tails_gpu_geometry_object_25_model_fields_0(eggman_tails_gpu_geometry_object_25_model_vertex_arrays, NULL, NULL, eggman_tails_gpu_geometry_meshes_25)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_25 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_25.inc"
+    eggman_tails_gpu_geometry_object_25_fields_0(&eggman_tails_gpu_geometry_object_25_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_39[16] = {
+ASSET_eggman_tails_gpu_geometry_points_39
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_26[16] = {
+ASSET_eggman_tails_gpu_geometry_vectors_26
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_26[16] = {
+ASSET_eggman_tails_gpu_geometry_textures_26
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_26_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_26_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_26_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_39) },
+    { eggman_tails_gpu_geometry_object_26_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_26) },
+    { eggman_tails_gpu_geometry_object_26_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_26) },
+    { eggman_tails_gpu_geometry_object_26_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_76[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_76
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_26_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_26_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_26[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_26.inc"
+    { eggman_tails_gpu_geometry_meshes_26_fields_0(eggman_tails_gpu_geometry_materials_76, eggman_tails_gpu_geometry_meshes_26_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_26_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_26_model.inc"
+    eggman_tails_gpu_geometry_object_26_model_fields_0(eggman_tails_gpu_geometry_object_26_model_vertex_arrays, NULL, NULL, eggman_tails_gpu_geometry_meshes_26)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_26 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_26.inc"
+    eggman_tails_gpu_geometry_object_26_fields_0(&eggman_tails_gpu_geometry_object_26_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_40[12] = {
+ASSET_eggman_tails_gpu_geometry_points_40
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_27[12] = {
+ASSET_eggman_tails_gpu_geometry_vectors_27
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_27[12] = {
+ASSET_eggman_tails_gpu_geometry_textures_27
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_27_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_27_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_27_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_40) },
+    { eggman_tails_gpu_geometry_object_27_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_27) },
+    { eggman_tails_gpu_geometry_object_27_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_27) },
+    { eggman_tails_gpu_geometry_object_27_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_77[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_77
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_27_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_27_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_27[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_27.inc"
+    { eggman_tails_gpu_geometry_meshes_27_fields_0(eggman_tails_gpu_geometry_materials_77, eggman_tails_gpu_geometry_meshes_27_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_27_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_27_model.inc"
+    eggman_tails_gpu_geometry_object_27_model_fields_0(eggman_tails_gpu_geometry_object_27_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_27, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_27 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_27.inc"
+    eggman_tails_gpu_geometry_object_27_fields_0(&eggman_tails_gpu_geometry_object_27_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_41[12] = {
+ASSET_eggman_tails_gpu_geometry_points_41
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_28[12] = {
+ASSET_eggman_tails_gpu_geometry_vectors_28
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_28[12] = {
+ASSET_eggman_tails_gpu_geometry_textures_28
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_28_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_28_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_28_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_41) },
+    { eggman_tails_gpu_geometry_object_28_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_28) },
+    { eggman_tails_gpu_geometry_object_28_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_28) },
+    { eggman_tails_gpu_geometry_object_28_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_78[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_78
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_28_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_28_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_28[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_28.inc"
+    { eggman_tails_gpu_geometry_meshes_28_fields_0(eggman_tails_gpu_geometry_materials_78, eggman_tails_gpu_geometry_meshes_28_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_28_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_28_model.inc"
+    eggman_tails_gpu_geometry_object_28_model_fields_0(eggman_tails_gpu_geometry_object_28_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_28, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_28 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_28.inc"
+    eggman_tails_gpu_geometry_object_28_fields_0(&eggman_tails_gpu_geometry_object_28_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_42[13] = {
+ASSET_eggman_tails_gpu_geometry_points_42
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_29[13] = {
+ASSET_eggman_tails_gpu_geometry_vectors_29
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_29[20] = {
+ASSET_eggman_tails_gpu_geometry_textures_29
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_model_29_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_29_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_model_29_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_42) },
+    { eggman_tails_gpu_geometry_model_29_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_29) },
+    { eggman_tails_gpu_geometry_model_29_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_29) },
+    { eggman_tails_gpu_geometry_model_29_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_79[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_79
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_80[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_80
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_29_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_29_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_29_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_29_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_29[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_29.inc"
+    { eggman_tails_gpu_geometry_meshes_29_fields_0(eggman_tails_gpu_geometry_materials_79, eggman_tails_gpu_geometry_meshes_29_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_29_fields_1(eggman_tails_gpu_geometry_materials_80, eggman_tails_gpu_geometry_meshes_29_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_model_29 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_29.inc"
+    eggman_tails_gpu_geometry_model_29_fields_0(eggman_tails_gpu_geometry_model_29_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_29, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_29 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_29.inc"
+    eggman_tails_gpu_geometry_object_29_fields_0(&eggman_tails_gpu_geometry_model_29, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_43[21] = {
+ASSET_eggman_tails_gpu_geometry_points_43
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_30[21] = {
+ASSET_eggman_tails_gpu_geometry_vectors_30
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_30[48] = {
+ASSET_eggman_tails_gpu_geometry_textures_30
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_30_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_30_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_30_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_43) },
+    { eggman_tails_gpu_geometry_object_30_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_30) },
+    { eggman_tails_gpu_geometry_object_30_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_30) },
+    { eggman_tails_gpu_geometry_object_30_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_81[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_81
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_82[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_82
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_30_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_30_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_30_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_30_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_30[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_30.inc"
+    { eggman_tails_gpu_geometry_meshes_30_fields_0(eggman_tails_gpu_geometry_materials_81, eggman_tails_gpu_geometry_meshes_30_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_30_fields_1(eggman_tails_gpu_geometry_materials_82, eggman_tails_gpu_geometry_meshes_30_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_30_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_30_model.inc"
+    eggman_tails_gpu_geometry_object_30_model_fields_0(eggman_tails_gpu_geometry_object_30_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_30, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_30 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_30.inc"
+    eggman_tails_gpu_geometry_object_30_fields_0(&eggman_tails_gpu_geometry_object_30_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_44[8] = {
+ASSET_eggman_tails_gpu_geometry_points_44
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_31[8] = {
+ASSET_eggman_tails_gpu_geometry_vectors_31
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_31[17] = {
+ASSET_eggman_tails_gpu_geometry_textures_31
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_31_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_31_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_31_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_44) },
+    { eggman_tails_gpu_geometry_object_31_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_31) },
+    { eggman_tails_gpu_geometry_object_31_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_31) },
+    { eggman_tails_gpu_geometry_object_31_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_83[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_83
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_84[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_84
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_85[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_85
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_31_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_31_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_31_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_31_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_31_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_31_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_31[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_31.inc"
+    { eggman_tails_gpu_geometry_meshes_31_fields_0(eggman_tails_gpu_geometry_materials_83, eggman_tails_gpu_geometry_meshes_31_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_31_fields_1(eggman_tails_gpu_geometry_materials_84, eggman_tails_gpu_geometry_meshes_31_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_31_fields_2(eggman_tails_gpu_geometry_materials_85, eggman_tails_gpu_geometry_meshes_31_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_31_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_31_model.inc"
+    eggman_tails_gpu_geometry_object_31_model_fields_0(eggman_tails_gpu_geometry_object_31_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_31, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_31 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_31.inc"
+    eggman_tails_gpu_geometry_object_31_fields_0(&eggman_tails_gpu_geometry_object_31_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_45[16] = {
+ASSET_eggman_tails_gpu_geometry_points_45
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_32[16] = {
+ASSET_eggman_tails_gpu_geometry_vectors_32
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_32[44] = {
+ASSET_eggman_tails_gpu_geometry_textures_32
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_model_32_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_32_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_model_32_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_45) },
+    { eggman_tails_gpu_geometry_model_32_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_32) },
+    { eggman_tails_gpu_geometry_model_32_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_32) },
+    { eggman_tails_gpu_geometry_model_32_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_86[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_86
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_87[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_87
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_88[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_88
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_89[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_89
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_32_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_32_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_32_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_32_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_32_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_32_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_32_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_32_4_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_32[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_32.inc"
+    { eggman_tails_gpu_geometry_meshes_32_fields_0(eggman_tails_gpu_geometry_materials_86, eggman_tails_gpu_geometry_meshes_32_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_32_fields_1(eggman_tails_gpu_geometry_materials_87, eggman_tails_gpu_geometry_meshes_32_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_32_fields_2(eggman_tails_gpu_geometry_materials_88, eggman_tails_gpu_geometry_meshes_32_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_32_fields_3(eggman_tails_gpu_geometry_materials_89, eggman_tails_gpu_geometry_meshes_32_4_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_model_32 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_32.inc"
+    eggman_tails_gpu_geometry_model_32_fields_0(eggman_tails_gpu_geometry_model_32_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_32, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_32 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_32.inc"
+    eggman_tails_gpu_geometry_object_32_fields_0(&eggman_tails_gpu_geometry_model_32, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_46[31] = {
+ASSET_eggman_tails_gpu_geometry_points_46
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_33[31] = {
+ASSET_eggman_tails_gpu_geometry_vectors_33
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_33[66] = {
+ASSET_eggman_tails_gpu_geometry_textures_33
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_33_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_33_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_33_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_46) },
+    { eggman_tails_gpu_geometry_object_33_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_33) },
+    { eggman_tails_gpu_geometry_object_33_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_33) },
+    { eggman_tails_gpu_geometry_object_33_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_90[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_90
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_91[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_91
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_92[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_92
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_93[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_93
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_94[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_94
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_95[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_95
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_96[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_96
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_5_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_6_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_7_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_33_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_33_8_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_33[8] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_33.inc"
+    { eggman_tails_gpu_geometry_meshes_33_fields_0(eggman_tails_gpu_geometry_materials_90, eggman_tails_gpu_geometry_meshes_33_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_33_fields_1(eggman_tails_gpu_geometry_materials_91, eggman_tails_gpu_geometry_meshes_33_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_33_fields_2(eggman_tails_gpu_geometry_materials_92, eggman_tails_gpu_geometry_meshes_33_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_33_fields_3(eggman_tails_gpu_geometry_materials_93, eggman_tails_gpu_geometry_meshes_33_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_33_fields_4(eggman_tails_gpu_geometry_materials_94, eggman_tails_gpu_geometry_meshes_33_5_display_list) },
+    { eggman_tails_gpu_geometry_meshes_33_fields_5(NULL, eggman_tails_gpu_geometry_meshes_33_6_display_list) },
+    { eggman_tails_gpu_geometry_meshes_33_fields_6(eggman_tails_gpu_geometry_materials_95, eggman_tails_gpu_geometry_meshes_33_7_display_list) },
+    { eggman_tails_gpu_geometry_meshes_33_fields_7(eggman_tails_gpu_geometry_materials_96, eggman_tails_gpu_geometry_meshes_33_8_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_33_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_33_model.inc"
+    eggman_tails_gpu_geometry_object_33_model_fields_0(eggman_tails_gpu_geometry_object_33_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_33, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_33 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_33.inc"
+    eggman_tails_gpu_geometry_object_33_fields_0(&eggman_tails_gpu_geometry_object_33_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_47[16] = {
+ASSET_eggman_tails_gpu_geometry_points_47
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_34[16] = {
+ASSET_eggman_tails_gpu_geometry_vectors_34
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_34[42] = {
+ASSET_eggman_tails_gpu_geometry_textures_34
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_model_34_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_34_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_model_34_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_47) },
+    { eggman_tails_gpu_geometry_model_34_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_34) },
+    { eggman_tails_gpu_geometry_model_34_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_34) },
+    { eggman_tails_gpu_geometry_model_34_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_97[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_97
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_98[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_98
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_34_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_34_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_34_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_34_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_34_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_34_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_34[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_34.inc"
+    { eggman_tails_gpu_geometry_meshes_34_fields_0(eggman_tails_gpu_geometry_materials_97, eggman_tails_gpu_geometry_meshes_34_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_34_fields_1(eggman_tails_gpu_geometry_materials_98, eggman_tails_gpu_geometry_meshes_34_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_34_fields_2(NULL, eggman_tails_gpu_geometry_meshes_34_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_model_34 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_34.inc"
+    eggman_tails_gpu_geometry_model_34_fields_0(eggman_tails_gpu_geometry_model_34_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_34, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_34 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_34.inc"
+    eggman_tails_gpu_geometry_object_34_fields_0(&eggman_tails_gpu_geometry_model_34, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_48[120] = {
+ASSET_eggman_tails_gpu_geometry_points_48
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_35[120] = {
+ASSET_eggman_tails_gpu_geometry_vectors_35
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_35[300] = {
+ASSET_eggman_tails_gpu_geometry_textures_35
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_35_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_35_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_35_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_48) },
+    { eggman_tails_gpu_geometry_object_35_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_35) },
+    { eggman_tails_gpu_geometry_object_35_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_35) },
+    { eggman_tails_gpu_geometry_object_35_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_99[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_99
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_100[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_100
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_101[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_101
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_102[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_102
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_103[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_103
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_104[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_104
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_105[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_105
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_106[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_106
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_107[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_107
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_5_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_6_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_7_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_7_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_8_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_9_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_9_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_35_10_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_35_10_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_35[10] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_35.inc"
+    { eggman_tails_gpu_geometry_meshes_35_fields_0(eggman_tails_gpu_geometry_materials_99, eggman_tails_gpu_geometry_meshes_35_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_1(eggman_tails_gpu_geometry_materials_100, eggman_tails_gpu_geometry_meshes_35_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_2(eggman_tails_gpu_geometry_materials_101, eggman_tails_gpu_geometry_meshes_35_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_3(eggman_tails_gpu_geometry_materials_102, eggman_tails_gpu_geometry_meshes_35_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_4(eggman_tails_gpu_geometry_materials_103, eggman_tails_gpu_geometry_meshes_35_5_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_5(eggman_tails_gpu_geometry_materials_104, eggman_tails_gpu_geometry_meshes_35_6_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_6(eggman_tails_gpu_geometry_materials_105, eggman_tails_gpu_geometry_meshes_35_7_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_7(eggman_tails_gpu_geometry_materials_106, eggman_tails_gpu_geometry_meshes_35_8_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_8(eggman_tails_gpu_geometry_materials_107, eggman_tails_gpu_geometry_meshes_35_9_display_list) },
+    { eggman_tails_gpu_geometry_meshes_35_fields_9(NULL, eggman_tails_gpu_geometry_meshes_35_10_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_35_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_35_model.inc"
+    eggman_tails_gpu_geometry_object_35_model_fields_0(eggman_tails_gpu_geometry_object_35_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_35, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_35 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_35.inc"
+    eggman_tails_gpu_geometry_object_35_fields_0(&eggman_tails_gpu_geometry_object_35_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_49[8] = {
+ASSET_eggman_tails_gpu_geometry_points_49
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_36[8] = {
+ASSET_eggman_tails_gpu_geometry_vectors_36
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_36[12] = {
+ASSET_eggman_tails_gpu_geometry_textures_36
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_36_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_36_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_36_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_49) },
+    { eggman_tails_gpu_geometry_object_36_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_36) },
+    { eggman_tails_gpu_geometry_object_36_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_36) },
+    { eggman_tails_gpu_geometry_object_36_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_108[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_108
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_109[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_109
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_110[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_110
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_36_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_36_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_36_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_36_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_36_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_36_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_36[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_36.inc"
+    { eggman_tails_gpu_geometry_meshes_36_fields_0(eggman_tails_gpu_geometry_materials_108, eggman_tails_gpu_geometry_meshes_36_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_36_fields_1(eggman_tails_gpu_geometry_materials_109, eggman_tails_gpu_geometry_meshes_36_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_36_fields_2(eggman_tails_gpu_geometry_materials_110, eggman_tails_gpu_geometry_meshes_36_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_36_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_36_model.inc"
+    eggman_tails_gpu_geometry_object_36_model_fields_0(eggman_tails_gpu_geometry_object_36_model_vertex_arrays, NULL, NULL, eggman_tails_gpu_geometry_meshes_36)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_36 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_36.inc"
+    eggman_tails_gpu_geometry_object_36_fields_0(&eggman_tails_gpu_geometry_object_36_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_50[56] = {
+ASSET_eggman_tails_gpu_geometry_points_50
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_37[56] = {
+ASSET_eggman_tails_gpu_geometry_vectors_37
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_37[148] = {
+ASSET_eggman_tails_gpu_geometry_textures_37
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_37_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_37_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_37_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_50) },
+    { eggman_tails_gpu_geometry_object_37_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_37) },
+    { eggman_tails_gpu_geometry_object_37_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_37) },
+    { eggman_tails_gpu_geometry_object_37_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_111[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_111
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_112[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_112
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_113[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_113
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_114[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_114
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_115[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_115
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_116[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_116
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_117[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_117
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_118[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_118
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_119[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_119
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_120[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_120
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_5_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_6_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_7_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_8_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_9_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_37_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_37_10_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_37[10] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_37.inc"
+    { eggman_tails_gpu_geometry_meshes_37_fields_0(eggman_tails_gpu_geometry_materials_111, eggman_tails_gpu_geometry_meshes_37_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_1(eggman_tails_gpu_geometry_materials_112, eggman_tails_gpu_geometry_meshes_37_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_2(eggman_tails_gpu_geometry_materials_113, eggman_tails_gpu_geometry_meshes_37_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_3(eggman_tails_gpu_geometry_materials_114, eggman_tails_gpu_geometry_meshes_37_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_4(eggman_tails_gpu_geometry_materials_115, eggman_tails_gpu_geometry_meshes_37_5_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_5(eggman_tails_gpu_geometry_materials_116, eggman_tails_gpu_geometry_meshes_37_6_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_6(eggman_tails_gpu_geometry_materials_117, eggman_tails_gpu_geometry_meshes_37_7_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_7(eggman_tails_gpu_geometry_materials_118, eggman_tails_gpu_geometry_meshes_37_8_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_8(eggman_tails_gpu_geometry_materials_119, eggman_tails_gpu_geometry_meshes_37_9_display_list) },
+    { eggman_tails_gpu_geometry_meshes_37_fields_9(eggman_tails_gpu_geometry_materials_120, eggman_tails_gpu_geometry_meshes_37_10_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_37_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_37_model.inc"
+    eggman_tails_gpu_geometry_object_37_model_fields_0(eggman_tails_gpu_geometry_object_37_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_37, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_37 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_37.inc"
+    eggman_tails_gpu_geometry_object_37_fields_0(&eggman_tails_gpu_geometry_object_37_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_51[32] = {
+ASSET_eggman_tails_gpu_geometry_points_51
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_38[32] = {
+ASSET_eggman_tails_gpu_geometry_vectors_38
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_38[64] = {
+ASSET_eggman_tails_gpu_geometry_textures_38
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_model_38_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_38_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_model_38_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_51) },
+    { eggman_tails_gpu_geometry_model_38_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_38) },
+    { eggman_tails_gpu_geometry_model_38_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_38) },
+    { eggman_tails_gpu_geometry_model_38_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_121[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_121
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_122[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_122
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_123[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_123
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_124[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_124
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_125[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_125
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_38_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_38_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_38_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_38_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_38_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_38_3_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_38_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_38_4_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_38_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_38_5_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_38[5] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_38.inc"
+    { eggman_tails_gpu_geometry_meshes_38_fields_0(eggman_tails_gpu_geometry_materials_121, eggman_tails_gpu_geometry_meshes_38_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_38_fields_1(eggman_tails_gpu_geometry_materials_122, eggman_tails_gpu_geometry_meshes_38_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_38_fields_2(eggman_tails_gpu_geometry_materials_123, eggman_tails_gpu_geometry_meshes_38_3_display_list) },
+    { eggman_tails_gpu_geometry_meshes_38_fields_3(eggman_tails_gpu_geometry_materials_124, eggman_tails_gpu_geometry_meshes_38_4_display_list) },
+    { eggman_tails_gpu_geometry_meshes_38_fields_4(eggman_tails_gpu_geometry_materials_125, eggman_tails_gpu_geometry_meshes_38_5_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_model_38 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_38.inc"
+    eggman_tails_gpu_geometry_model_38_fields_0(eggman_tails_gpu_geometry_model_38_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_38, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_38 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_38.inc"
+    eggman_tails_gpu_geometry_object_38_fields_0(&eggman_tails_gpu_geometry_model_38, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_52[18] = {
+ASSET_eggman_tails_gpu_geometry_points_52
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_39[18] = {
+ASSET_eggman_tails_gpu_geometry_vectors_39
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_39[24] = {
+ASSET_eggman_tails_gpu_geometry_textures_39
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_39_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_39_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_39_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_52) },
+    { eggman_tails_gpu_geometry_object_39_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_39) },
+    { eggman_tails_gpu_geometry_object_39_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_39) },
+    { eggman_tails_gpu_geometry_object_39_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_126[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_126
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_127[2] = {
+ASSET_eggman_tails_gpu_geometry_materials_127
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_39_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_39_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_39_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_39_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_39[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_39.inc"
+    { eggman_tails_gpu_geometry_meshes_39_fields_0(eggman_tails_gpu_geometry_materials_126, eggman_tails_gpu_geometry_meshes_39_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_39_fields_1(eggman_tails_gpu_geometry_materials_127, eggman_tails_gpu_geometry_meshes_39_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_39_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_39_model.inc"
+    eggman_tails_gpu_geometry_object_39_model_fields_0(eggman_tails_gpu_geometry_object_39_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_39, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_39 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_39.inc"
+    eggman_tails_gpu_geometry_object_39_fields_0(&eggman_tails_gpu_geometry_object_39_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_53[56] = {
+ASSET_eggman_tails_gpu_geometry_points_53
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_40[56] = {
+ASSET_eggman_tails_gpu_geometry_vectors_40
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_40[120] = {
+ASSET_eggman_tails_gpu_geometry_textures_40
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_40_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_40_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_40_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_53) },
+    { eggman_tails_gpu_geometry_object_40_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_40) },
+    { eggman_tails_gpu_geometry_object_40_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_40) },
+    { eggman_tails_gpu_geometry_object_40_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_128[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_128
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_40_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_40_1_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_40[1] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_40.inc"
+    { eggman_tails_gpu_geometry_meshes_40_fields_0(eggman_tails_gpu_geometry_materials_128, eggman_tails_gpu_geometry_meshes_40_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_40_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_40_model.inc"
+    eggman_tails_gpu_geometry_object_40_model_fields_0(eggman_tails_gpu_geometry_object_40_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_40, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_40 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_40.inc"
+    eggman_tails_gpu_geometry_object_40_fields_0(&eggman_tails_gpu_geometry_object_40_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_54[25] = {
+ASSET_eggman_tails_gpu_geometry_points_54
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_41[25] = {
+ASSET_eggman_tails_gpu_geometry_vectors_41
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_41[46] = {
+ASSET_eggman_tails_gpu_geometry_textures_41
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_object_41_model_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_41_model_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_object_41_model_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_54) },
+    { eggman_tails_gpu_geometry_object_41_model_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_41) },
+    { eggman_tails_gpu_geometry_object_41_model_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_41) },
+    { eggman_tails_gpu_geometry_object_41_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_129[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_129
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_130[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_130
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_131[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_131
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_41_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_41_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_41_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_41_2_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_41_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_41_3_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_41[3] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_41.inc"
+    { eggman_tails_gpu_geometry_meshes_41_fields_0(eggman_tails_gpu_geometry_materials_129, eggman_tails_gpu_geometry_meshes_41_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_41_fields_1(eggman_tails_gpu_geometry_materials_130, eggman_tails_gpu_geometry_meshes_41_2_display_list) },
+    { eggman_tails_gpu_geometry_meshes_41_fields_2(eggman_tails_gpu_geometry_materials_131, eggman_tails_gpu_geometry_meshes_41_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_object_41_model = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_41_model.inc"
+    eggman_tails_gpu_geometry_object_41_model_fields_0(eggman_tails_gpu_geometry_object_41_model_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_41, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_41 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_41.inc"
+    eggman_tails_gpu_geometry_object_41_fields_0(&eggman_tails_gpu_geometry_object_41_model, NULL, NULL)
+};
+
+NJS_POINT3 eggman_tails_gpu_geometry_points_55[7] = {
+ASSET_eggman_tails_gpu_geometry_points_55
+};
+
+NJS_VECTOR eggman_tails_gpu_geometry_vectors_42[7] = {
+ASSET_eggman_tails_gpu_geometry_vectors_42
+};
+
+NJS_TEX eggman_tails_gpu_geometry_textures_42[11] = {
+ASSET_eggman_tails_gpu_geometry_textures_42
+};
+
+GJS_ARRAY eggman_tails_gpu_geometry_model_42_vertex_arrays[4] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_42_vertex_arrays.inc"
+    { eggman_tails_gpu_geometry_model_42_vertex_arrays_fields_0(eggman_tails_gpu_geometry_points_55) },
+    { eggman_tails_gpu_geometry_model_42_vertex_arrays_fields_1(eggman_tails_gpu_geometry_vectors_42) },
+    { eggman_tails_gpu_geometry_model_42_vertex_arrays_fields_2(eggman_tails_gpu_geometry_textures_42) },
+    { eggman_tails_gpu_geometry_model_42_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_132[10] = {
+ASSET_eggman_tails_gpu_geometry_materials_132
+};
+
+GJS_MATERIAL eggman_tails_gpu_geometry_materials_133[1] = {
+ASSET_eggman_tails_gpu_geometry_materials_133
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_42_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_42_1_display_list
+};
+
+Uint8 eggman_tails_gpu_geometry_meshes_42_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_gpu_geometry_meshes_42_2_display_list
+};
+
+GJS_MESHSET eggman_tails_gpu_geometry_meshes_42[2] = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_meshes_42.inc"
+    { eggman_tails_gpu_geometry_meshes_42_fields_0(eggman_tails_gpu_geometry_materials_132, eggman_tails_gpu_geometry_meshes_42_1_display_list) },
+    { eggman_tails_gpu_geometry_meshes_42_fields_1(eggman_tails_gpu_geometry_materials_133, eggman_tails_gpu_geometry_meshes_42_2_display_list) },
+};
+
+GJS_MODEL eggman_tails_gpu_geometry_model_42 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_model_42.inc"
+    eggman_tails_gpu_geometry_model_42_fields_0(eggman_tails_gpu_geometry_model_42_vertex_arrays, NULL, eggman_tails_gpu_geometry_meshes_42, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_42 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_42.inc"
+    eggman_tails_gpu_geometry_object_42_fields_0(&eggman_tails_gpu_geometry_model_42, NULL, NULL)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_14 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_14.inc"
+    eggman_tails_gpu_geometry_objects_14_fields_0(&eggman_tails_gpu_geometry_ninja_models_1, NULL, NULL)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_15 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_15.inc"
+    eggman_tails_gpu_geometry_objects_15_fields_0(&eggman_tails_gpu_geometry_ninja_models_4, NULL, NULL)
+};
+
+NJS_OBJECT eggman_tails_gpu_geometry_objects_16 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_objects_16.inc"
+    eggman_tails_gpu_geometry_objects_16_fields_0(&eggman_tails_gpu_geometry_ninja_models_6, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_43 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_43.inc"
+    eggman_tails_gpu_geometry_object_43_fields_0(&eggman_tails_gpu_geometry_ginja_models_1, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_44 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_44.inc"
+    eggman_tails_gpu_geometry_object_44_fields_0(&eggman_tails_gpu_geometry_ginja_models_1, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_45 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_45.inc"
+    eggman_tails_gpu_geometry_object_45_fields_0(&eggman_tails_gpu_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_46 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_46.inc"
+    eggman_tails_gpu_geometry_object_46_fields_0(&eggman_tails_gpu_geometry_object_46_model, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_47 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_47.inc"
+    eggman_tails_gpu_geometry_object_47_fields_0(&eggman_tails_gpu_geometry_ginja_models_5, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_48 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_48.inc"
+    eggman_tails_gpu_geometry_object_48_fields_0(&eggman_tails_gpu_geometry_ginja_models_5, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_49 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_49.inc"
+    eggman_tails_gpu_geometry_object_49_fields_0(&eggman_tails_gpu_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_50 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_50.inc"
+    eggman_tails_gpu_geometry_object_50_fields_0(&eggman_tails_gpu_geometry_model_29, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_51 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_51.inc"
+    eggman_tails_gpu_geometry_object_51_fields_0(&eggman_tails_gpu_geometry_model_29, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_52 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_52.inc"
+    eggman_tails_gpu_geometry_object_52_fields_0(&eggman_tails_gpu_geometry_model_29, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_53 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_53.inc"
+    eggman_tails_gpu_geometry_object_53_fields_0(&eggman_tails_gpu_geometry_model_32, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_54 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_54.inc"
+    eggman_tails_gpu_geometry_object_54_fields_0(&eggman_tails_gpu_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_55 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_55.inc"
+    eggman_tails_gpu_geometry_object_55_fields_0(&eggman_tails_gpu_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_56 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_56.inc"
+    eggman_tails_gpu_geometry_object_56_fields_0(&eggman_tails_gpu_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_57 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_57.inc"
+    eggman_tails_gpu_geometry_object_57_fields_0(&eggman_tails_gpu_geometry_model_38, NULL, NULL)
+};
+
+GJS_OBJECT eggman_tails_gpu_geometry_object_58 = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_object_58.inc"
+    eggman_tails_gpu_geometry_object_58_fields_0(&eggman_tails_gpu_geometry_model_42, NULL, NULL)
+};
+
+OBJ_LANDENTRY eggman_tails_gpu_geometry_land_entries[74] __attribute__((aligned(8))) = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_land_entries.inc"
+    { eggman_tails_gpu_geometry_land_entries_fields_0((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_58, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_1((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_42, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_2((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_41, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_3((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_40, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_4((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_39, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_5((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_57, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_6((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_38, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_7((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_37, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_8((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_36, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_9((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_35, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_10((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_56, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_11((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_55, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_12((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_54, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_13((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_34, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_14((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_33, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_15((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_53, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_16((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_32, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_17((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_31, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_18((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_30, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_19((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_52, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_20((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_51, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_21((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_50, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_22((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_29, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_23((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_28, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_24((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_27, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_25((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_26, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_26((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_25, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_27((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_24, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_28((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_23, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_29((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_22, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_30((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_49, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_31((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_21, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_32((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_20, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_33((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_19, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_34((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_18, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_35((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_17, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_36((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_16, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_37((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_15, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_38((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_14, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_39((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_13, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_40((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_12, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_41((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_11, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_42((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_10, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_43((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_9, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_44((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_8, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_45((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_48, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_46((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_47, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_47((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_7, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_48((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_6, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_49((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_46, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_50((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_5, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_51((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_4, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_52((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_3, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_53((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_45, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_54((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_2, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_55((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_44, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_56((ANY_OBJECT*)&eggman_tails_gpu_geometry_object_43, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_57((ANY_OBJECT*)&eggman_tails_gpu_geometry_ginja_objects_1, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_58((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_1, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_59((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_14, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_60((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_2, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_61((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_3, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_62((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_4, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_63((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_5, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_64((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_15, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_65((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_6, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_66((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_7, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_67((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_16, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_68((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_8, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_69((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_9, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_70((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_10, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_71((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_11, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_72((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_12, NULL) },
+    { eggman_tails_gpu_geometry_land_entries_fields_73((ANY_OBJECT*)&eggman_tails_gpu_geometry_objects_13, NULL) },
+};
+
+char eggman_tails_landtx20_label[9] __attribute__((aligned(4))) = "landtx20";
+
+OBJ_LANDTABLE eggman_tails_gpu_geometry_land_table = {
+#include "assets/stg20D/eggman_tails_gpu_geometry_land_table.inc"
+    eggman_tails_gpu_geometry_land_table_fields_0(eggman_tails_gpu_geometry_land_entries, NULL, eggman_tails_landtx20_label, &eggman_tails_gpu_geometry_texture_list)
+};

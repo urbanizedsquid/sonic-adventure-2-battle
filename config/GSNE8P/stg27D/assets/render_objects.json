@@ -1,0 +1,254 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_render_objects_bytes_1!.data:0x5da40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_render_objects_bytes_1"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_2!.data:0x5dd80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_2"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_3!.data:0x5ddc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_3"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_4!.data:0x5de00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_render_objects_bytes_4"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_1!.data:0x5d9e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_1"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_10!.data:0x5e8dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_10"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_11!.data:0x5e8e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_11"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_12!.data:0x5e8ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_12"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_13!.data:0x5f104",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_13"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_14!.data:0x5f154",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_14"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_15!.data:0x5f15c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_15"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_16!.data:0x5f164",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_16"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_17!.data:0x5fc84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_17"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_18!.data:0x5fcd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_18"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_19!.data:0x5fcdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_19"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_2!.data:0x5dd18",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_2"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_20!.data:0x5fce4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_20"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_3!.data:0x5dd68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_3"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_4!.data:0x5dd70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_4"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_5!.data:0x5e2bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_5"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_6!.data:0x5e30c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_6"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_7!.data:0x5e314",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_7"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_8!.data:0x5e31c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_8"
+    },
+    {
+      "symbol": "lost_colony_render_objects_ginja_materials_9!.data:0x5e88c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_render_objects_ginja_materials_9"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_10!.data:0x5e960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_render_objects_bytes_10"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_11!.data:0x5e980",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_render_objects_bytes_11"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_12!.data:0x5e9a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_render_objects_bytes_12"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_13!.data:0x5f180",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_render_objects_bytes_13"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_14!.data:0x5f200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_14"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_15!.data:0x5f240",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_15"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_16!.data:0x5f280",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_16"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_17!.data:0x5f2c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_render_objects_bytes_17"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_18!.data:0x5fd00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_render_objects_bytes_18"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_19!.data:0x5fd80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_render_objects_bytes_19"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_20!.data:0x5fe00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_20"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_21!.data:0x5fe40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_lost_colony_render_objects_bytes_21"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_5!.data:0x5e340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_render_objects_bytes_5"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_6!.data:0x5e3a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_6"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_7!.data:0x5e3e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_render_objects_bytes_7"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_8!.data:0x5e420",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_render_objects_bytes_8"
+    },
+    {
+      "symbol": "lost_colony_render_objects_bytes_9!.data:0x5e900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_render_objects_bytes_9"
+    },
+    {
+      "symbol": "lost_colony_render_objects_points_2!.data:0x5dba8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_lost_colony_render_objects_points_2"
+    },
+    {
+      "symbol": "lost_colony_render_objects_texcoords_1!.data:0x5d924",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_lost_colony_render_objects_texcoords_1"
+    },
+    {
+      "symbol": "lost_colony_render_objects_texcoords_2!.data:0x5dc88",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_lost_colony_render_objects_texcoords_2"
+    },
+    {
+      "symbol": "lost_colony_render_objects_texcoords_3!.data:0x5e1cc",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_lost_colony_render_objects_texcoords_3"
+    },
+    {
+      "symbol": "lost_colony_render_objects_texcoords_4!.data:0x5e784",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_lost_colony_render_objects_texcoords_4"
+    },
+    {
+      "symbol": "lost_colony_render_objects_unsigned_words_1!.data:0x5d8a4",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_lost_colony_render_objects_unsigned_words_1"
+    },
+    {
+      "symbol": "lost_colony_render_objects_unsigned_words_2!.data:0x5dc50",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_lost_colony_render_objects_unsigned_words_2"
+    },
+    {
+      "symbol": "lost_colony_render_objects_unsigned_words_3!.data:0x5e11c",
+      "format": "asset:Uint32:44",
+      "name": "ASSET_lost_colony_render_objects_unsigned_words_3"
+    },
+    {
+      "symbol": "lost_colony_render_objects_unsigned_words_4!.data:0x5e6f0",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_lost_colony_render_objects_unsigned_words_4"
+    }
+  ]
+}

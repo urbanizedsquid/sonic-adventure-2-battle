@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_chain_enemy_weighted_mesh_polygons_01!.data:0xc27c0",
+      "format": "asset:Sint16:496",
+      "name": "ASSET_chain_enemy_texture_models_signed_halfwords"
+    }
+  ]
+}

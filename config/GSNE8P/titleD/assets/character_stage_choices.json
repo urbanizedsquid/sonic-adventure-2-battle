@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "title_character_stage_choices_miles_name!.data:0xfb4",
+      "format": "asset:u8:6",
+      "name": "ASSET_title_character_stage_choices_miles_name"
+    },
+    {
+      "symbol": "title_character_stage_choices_title_stage_entry_values!.data:0xfdc",
+      "format": "asset:Fields_R_s16_s16_E:11",
+      "name": "ASSET_title_character_stage_choices_title_stage_entry_values"
+    },
+    {
+      "symbol": "title_city_escape_level_2_name!.data:0x1034",
+      "format": "asset:u8:20",
+      "name": "ASSET_title_city_escape_level_2_name"
+    },
+    {
+      "symbol": "title_cosmic_wall_name!.data:0xe8c",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_cosmic_wall_name"
+    },
+    {
+      "symbol": "title_downtown_race_level_1_name!.data:0x1008",
+      "format": "asset:u8:22",
+      "name": "ASSET_title_downtown_race_level_1_name"
+    },
+    {
+      "symbol": "title_eggman_vs_tails_2_name!.data:0xdbc",
+      "format": "asset:u8:18",
+      "name": "ASSET_title_eggman_vs_tails_2_name"
+    },
+    {
+      "symbol": "title_eggman_vs_tails_name!.data:0xd68",
+      "format": "asset:u8:16",
+      "name": "ASSET_title_eggman_vs_tails_name"
+    },
+    {
+      "symbol": "title_eternal_engine_name!.data:0xdac",
+      "format": "asset:u8:15",
+      "name": "ASSET_title_eternal_engine_name"
+    },
+    {
+      "symbol": "title_final_chase_level_4_name!.data:0x10c4",
+      "format": "asset:u8:20",
+      "name": "ASSET_title_final_chase_level_4_name"
+    },
+    {
+      "symbol": "title_final_rush_level_4_name!.data:0x10b0",
+      "format": "asset:u8:19",
+      "name": "ASSET_title_final_rush_level_4_name"
+    },
+    {
+      "symbol": "title_greenforest_level_3_name!.data:0x1074",
+      "format": "asset:u8:20",
+      "name": "ASSET_title_greenforest_level_3_name"
+    },
+    {
+      "symbol": "title_grind_race_level_1_name!.data:0x1020",
+      "format": "asset:u8:19",
+      "name": "ASSET_title_grind_race_level_1_name"
+    },
+    {
+      "symbol": "title_hidden_base_name!.data:0xda0",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_hidden_base_name"
+    },
+    {
+      "symbol": "title_iron_gate_name!.data:0xe5c",
+      "format": "asset:u8:10",
+      "name": "ASSET_title_iron_gate_name"
+    },
+    {
+      "symbol": "title_lost_colony_name!.data:0xe74",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_lost_colony_name"
+    },
+    {
+      "symbol": "title_metal_harbor_level_2_name!.data:0x1048",
+      "format": "asset:u8:21",
+      "name": "ASSET_title_metal_harbor_level_2_name"
+    },
+    {
+      "symbol": "title_mission_street_name!.data:0xd84",
+      "format": "asset:u8:15",
+      "name": "ASSET_title_mission_street_name"
+    },
+    {
+      "symbol": "title_prison_lane_name!.data:0xd78",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_prison_lane_name"
+    },
+    {
+      "symbol": "title_radical_highway_level_3_name!.data:0x1098",
+      "format": "asset:u8:24",
+      "name": "ASSET_title_radical_highway_level_3_name"
+    },
+    {
+      "symbol": "title_route_101_name!.data:0xd94",
+      "format": "asset:u8:10",
+      "name": "ASSET_title_route_101_name"
+    },
+    {
+      "symbol": "title_sand_ocean_name!.data:0xe68",
+      "format": "asset:u8:11",
+      "name": "ASSET_title_sand_ocean_name"
+    },
+    {
+      "symbol": "title_skyrail_level_3_name!.data:0x1088",
+      "format": "asset:u8:16",
+      "name": "ASSET_title_skyrail_level_3_name"
+    },
+    {
+      "symbol": "title_weapons_bed_name!.data:0xe80",
+      "format": "asset:u8:12",
+      "name": "ASSET_title_weapons_bed_name"
+    },
+    {
+      "symbol": "title_whitejungle_level_2_name!.data:0x1060",
+      "format": "asset:u8:20",
+      "name": "ASSET_title_whitejungle_level_2_name"
+    },
+    {
+      "symbol": "title_character_choices_integer_value_3!.data:0xd38",
+      "format": "asset:int:12",
+      "name": "ASSET_lbl_1_data_D38"
+    },
+    {
+      "symbol": "title_character_choices_integer_value_4!.data:0xe00",
+      "format": "asset:int:5",
+      "name": "ASSET_lbl_1_data_E00"
+    },
+    {
+      "symbol": "title_character_choices_integer_value_5!.data:0xe28",
+      "format": "asset:int:13",
+      "name": "ASSET_lbl_1_data_E28"
+    },
+    {
+      "symbol": "title_character_choices_integer_value_6!.data:0xecc",
+      "format": "asset:int:13",
+      "name": "ASSET_lbl_1_data_ECC"
+    },
+    {
+      "symbol": "titleStagePlayerCharacters!.data:0xf94",
+      "format": "asset:int:8",
+      "name": "ASSET_lbl_1_data_F94"
+    }
+  ]
+}

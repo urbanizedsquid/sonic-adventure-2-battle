@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_models_angle_keys_01!.data:0xcb938",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_models_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_models_angle_keys_02!.data:0xcb978",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_models_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_models_angle_keys_03!.data:0xcbbc4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_models_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_models_angle_keys_04!.data:0xcbc74",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_models_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_models_angle_keys_05!.data:0xcbd24",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_models_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_models_model_polygon_commands!.data:0xcbfd0",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_models_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_models_vertex_commands!.data:0xcc038",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_models_vertex_commands"
+    }
+  ]
+}

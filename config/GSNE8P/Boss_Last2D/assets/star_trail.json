@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2StarTrailFloatValue_01!.data:0x36ddc",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2StarTrailFloatValue_01"
+    },
+    {
+      "symbol": "BossLast2StarTrailFloatValue_02!.data:0x36de0",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2StarTrailFloatValue_02"
+    },
+    {
+      "symbol": "BossLast2StarTrailFloatValue_03!.data:0x36df0",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2StarTrailFloatValue_03"
+    },
+    {
+      "symbol": "BossLast2StarTrailFloatValue_04!.data:0x36df4",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2StarTrailFloatValue_04"
+    },
+    {
+      "symbol": "BossLast2StarTrailFloatValue_05!.data:0x36df8",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2StarTrailFloatValue_05"
+    },
+    {
+      "symbol": "BossLast2StarTrailFloatValue_06!.data:0x36dfc",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2StarTrailFloatValue_06"
+    },
+    {
+      "symbol": "BossLast2StarTrailUnsignedWord!.data:0x36e00",
+      "format": "asset:u32",
+      "name": "ASSET_BossLast2StarTrailUnsignedWord"
+    },
+    {
+      "symbol": "HikariTextureName!.data:0x36dc0",
+      "format": "asset:u8:7",
+      "name": "ASSET_HikariTextureName"
+    },
+    {
+      "symbol": "boss_last2_hosi_exec_name!.data:0x36de4",
+      "format": "asset:u8:9",
+      "name": "ASSET_boss_last2_hosi_exec_name"
+    }
+  ]
+}

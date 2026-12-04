@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "EternalEngine2pCollisionWallCircleInfo!.data:0x2ba68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_EternalEngine2pCollisionWallCircleInfo"
+    },
+    {
+      "symbol": "EternalEngine2pGLensFlareDefinitions!.data:0x2b7b4",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_EternalEngine2pGLensFlareDefinitions"
+    },
+    {
+      "symbol": "eternal_engine_2p_flare_particles_and_collision_collision_shapes_01!.data:0x2b9a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eternal_engine_2p_flare_particles_and_collision_collision_shapes_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_flare_particles_and_collision_collision_shapes_02!.data:0x2b9d8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eternal_engine_2p_flare_particles_and_collision_collision_shapes_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_flare_particles_and_collision_collision_shapes_03!.data:0x2ba08",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eternal_engine_2p_flare_particles_and_collision_collision_shapes_03"
+    },
+    {
+      "symbol": "eternal_engine_2p_flare_particles_and_collision_collision_shapes_04!.data:0x2ba38",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_eternal_engine_2p_flare_particles_and_collision_collision_shapes_04"
+    },
+    {
+      "symbol": "eternal_engine_2p_flare_particles_and_collision_texture_animation_values!.data:0x2b6f4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_eternal_engine_2p_flare_particles_and_collision_texture_animation_values"
+    },
+    {
+      "symbol": "eternalengine_2p_flare_particles_and_collision_word_values!.data:0x2b8d8",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_lbl_56_data_2B8D8"
+    }
+  ]
+}

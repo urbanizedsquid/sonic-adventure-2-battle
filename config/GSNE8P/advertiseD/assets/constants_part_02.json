@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "alphaTitleUnitValue!.rodata:0x268",
+      "format": "asset:f32",
+      "name": "ASSET_constants_part_02_float_values"
+    },
+    {
+      "symbol": "alphaTitleTextureAttributeAngleScale!.rodata:0x26c",
+      "format": "asset:f32",
+      "name": "ASSET_constants_part_02_float_values_02"
+    }
+  ]
+}

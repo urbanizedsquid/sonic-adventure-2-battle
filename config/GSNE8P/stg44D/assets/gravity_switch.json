@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceGravitySwitchFloatConstant_01!.rodata:0x90",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceGravitySwitchFloatConstant_01"
+    },
+    {
+      "symbol": "MadSpaceGravitySwitchFloatConstant_02!.rodata:0x94",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceGravitySwitchFloatConstant_02"
+    },
+    {
+      "symbol": "MadSpaceGravitySwitchFloatConstant_03!.rodata:0x98",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceGravitySwitchFloatConstant_03"
+    },
+    {
+      "symbol": "MadSpaceGravitySwitchFloatConstant_04!.rodata:0x9c",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceGravitySwitchFloatConstant_04"
+    }
+  ]
+}

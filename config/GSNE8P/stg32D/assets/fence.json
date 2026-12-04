@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdFenceFloatValues_01!.rodata:0x178",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdFenceFloatValues_01"
+    },
+    {
+      "symbol": "MeteorHerdFenceFloatValues_02!.rodata:0x17c",
+      "format": "asset:f32:1",
+      "name": "ASSET_MeteorHerdFenceFloatValues_02"
+    }
+  ]
+}

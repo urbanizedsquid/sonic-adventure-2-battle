@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseDownloadDownloadSettings_02!.data:0x903a8",
+      "format": "asset:Fields_R_s32_E",
+      "name": "ASSET_AdvertiseDownloadDownloadSettings_02"
+    },
+    {
+      "symbol": "advertise_download_exec_name!.data:0x903ac",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_download_exec_name"
+    }
+  ]
+}

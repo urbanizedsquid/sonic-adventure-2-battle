@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_adx_exec_text!.data:0x9aac8",
+      "format": "asset:u8:13",
+      "name": "ASSET_hot_shot_grobo_adx_exec_text"
+    },
+    {
+      "symbol": "hot_shot_voice_sequence_hotshot_voice_step_records!.data:0x9aa38",
+      "format": "asset:Fields_R_s32_s32_u16_s16_s8_Z3_E:9",
+      "name": "ASSET_hot_shot_voice_sequence_hotshot_voice_step_records"
+    }
+  ]
+}

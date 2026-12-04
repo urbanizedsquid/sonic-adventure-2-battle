@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "core_knuckles_ground_enemy_models_and_motions_01_model_polygon_commands!.data:0x10fe80",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_core_knuckles_ground_enemy_models_and_motions_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_01!.data:0x11006c",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_01"
+    },
+    {
+      "symbol": "core_knuckles_ground_enemy_models_and_motions_02_model_polygon_commands!.data:0x110320",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_core_knuckles_ground_enemy_models_and_motions_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_02!.data:0x11046c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_02"
+    },
+    {
+      "symbol": "core_knuckles_ground_enemy_models_and_motions_03_model_polygon_commands!.data:0x110708",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_core_knuckles_ground_enemy_models_and_motions_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_03!.data:0x11084c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_03"
+    },
+    {
+      "symbol": "core_knuckles_ground_enemy_models_and_motions_04_model_polygon_commands!.data:0x110ab8",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_core_knuckles_ground_enemy_models_and_motions_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_04!.data:0x110c78",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_04"
+    },
+    {
+      "symbol": "core_knuckles_ground_enemy_models_and_motions_05_model_polygon_commands!.data:0x110f14",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_core_knuckles_ground_enemy_models_and_motions_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_05!.data:0x1110ac",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_05"
+    },
+    {
+      "symbol": "core_knuckles_ground_enemy_models_and_motions_06_model_polygon_commands!.data:0x111318",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_core_knuckles_ground_enemy_models_and_motions_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_06!.data:0x111408",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_textured_ground_enemy_chunk_model_02_polygon_commands!.data:0x1115b4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_38_data_1115B4"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_07!.data:0x111724",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_01!.data:0x111a20",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_02!.data:0x111a70",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_03!.data:0x111ac0",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_04!.data:0x111b10",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_angle_keys!.data:0x111b60",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_angle_keys"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_05!.data:0x111c2c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_06!.data:0x111c4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_07!.data:0x111c6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_models_and_motions_float_keys_07"
+    }
+  ]
+}

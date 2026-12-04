@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_path_bomber_model_variants_polygons!.data:0xdced0",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_mad_space_path_bomber_model_variants_polygons"
+    },
+    {
+      "symbol": "mad_space_path_bomber_model_variants_vertices!.data:0xdd1ac",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_mad_space_path_bomber_model_variants_vertices"
+    }
+  ]
+}

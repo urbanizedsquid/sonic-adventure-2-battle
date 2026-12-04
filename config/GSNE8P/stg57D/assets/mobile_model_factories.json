@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "MetalHarbor2pMobileModelFactoriesCollisionShapes_01!.data:0x1ab80",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_MetalHarbor2pMobileModelFactoriesCollisionShapes_01"
+    },
+    {
+      "symbol": "MetalHarbor2pMobileModelFactoriesCollisionShapes_02!.data:0x1abe0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_MetalHarbor2pMobileModelFactoriesCollisionShapes_02"
+    },
+    {
+      "symbol": "MetalHarbor2pMobileModelFactoriesCollisionShapes_03!.data:0x1ac40",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_MetalHarbor2pMobileModelFactoriesCollisionShapes_03"
+    },
+    {
+      "symbol": "MetalHarbor2pMobileModelFactoriesCollisionShapes_04!.data:0x1aca0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_MetalHarbor2pMobileModelFactoriesCollisionShapes_04"
+    }
+  ]
+}

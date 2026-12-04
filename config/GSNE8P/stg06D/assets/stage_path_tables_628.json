@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_stage_path_tables_angle_route_points_1!.data:0x62810",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:24",
+      "name": "ASSET_sky_rail_stage_path_tables_angle_route_points_1"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_10!.data:0x64d08",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:58",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_10"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_11!.data:0x651a0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:93",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_11"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_12!.data:0x658f4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:37",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_12"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_13!.data:0x65be8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:37",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_13"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_14!.data:0x65edc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:93",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_14"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_15!.data:0x66630",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:9",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_15"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_16!.data:0x666f4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:21",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_16"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_17!.data:0x668a8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_17"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_18!.data:0x66908",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_18"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_2!.data:0x62a00",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:24",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_2"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_3!.data:0x62bf0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_3"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_4!.data:0x62d40",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_4"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_5!.data:0x62e90",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:70",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_5"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_6!.data:0x63418",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:70",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_6"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_7!.data:0x639a0",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:99",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_7"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_8!.data:0x6416c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:99",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_8"
+    },
+    {
+      "symbol": "sky_rail_stage_path_tables_62810_angle_route_points_9!.data:0x64938",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:48",
+      "name": "ASSET_sky_rail_stage_path_tables_62810_angle_route_points_9"
+    }
+  ]
+}

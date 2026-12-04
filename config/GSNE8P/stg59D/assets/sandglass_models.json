@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_sandglass_models_model_01_polygon_commands!.data:0x21d90",
+      "format": "asset:Sint16:918",
+      "name": "ASSET_death_chamber_2p_sandglass_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_sandglass_models_vertex_commands_01!.data:0x224bc",
+      "format": "asset:CnkNormalStream176",
+      "name": "ASSET_death_chamber_2p_sandglass_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_sandglass_models_model_02_polygon_commands!.data:0x2358c",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_death_chamber_2p_sandglass_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_sandglass_models_vertex_commands_02!.data:0x23670",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_death_chamber_2p_sandglass_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_sandglass_models_model_polygon_commands!.data:0x23aec",
+      "format": "asset:Sint16:374",
+      "name": "ASSET_death_chamber_2p_sandglass_models_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_sandglass_models_vertex_commands_03!.data:0x23dd8",
+      "format": "asset:CnkNormalStream41",
+      "name": "ASSET_death_chamber_2p_sandglass_models_vertex_commands_03"
+    }
+  ]
+}

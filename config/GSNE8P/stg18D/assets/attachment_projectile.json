@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_attachment_projectile_collision_shapes!.data:0x11f110",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_dry_lagoon_attachment_projectile_collision_shapes"
+    },
+    {
+      "symbol": "dry_lagoon_attachment_gc_attached_model_vertices!.data:0x11ee4c",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_lbl_18_data_11EE4C"
+    },
+    {
+      "symbol": "dry_lagoon_attachment_gc_flight_polygon_list!.data:0x11e3d4",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_18_data_11E3D4"
+    },
+    {
+      "symbol": "dry_lagoon_attachment_gc_flight_model_vertices!.data:0x11e500",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_lbl_18_data_11E500"
+    },
+    {
+      "symbol": "dry_lagoon_attachment_gc_collapse_polygon_list!.data:0x11e614",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_18_data_11E614"
+    },
+    {
+      "symbol": "dry_lagoon_attachment_gc_collapse_model_vertices!.data:0x11e85c",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_lbl_18_data_11E85C"
+    },
+    {
+      "symbol": "dry_lagoon_attachment_gc_attached_polygon_list!.data:0x11eb80",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_18_data_11EB80"
+    }
+  ]
+}

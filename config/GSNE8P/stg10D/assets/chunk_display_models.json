@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_chunk_display_model_polygons!.data:0x19e150",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_10_data_19E150"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_chunk_display_models_vertex_commands!.data:0x19e1f8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_metal_harbor_2p_stage_chunk_display_models_vertex_commands"
+    }
+  ]
+}

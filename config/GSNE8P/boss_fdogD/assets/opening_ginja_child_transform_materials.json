@@ -1,0 +1,179 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_object_4!.data:0x1d8c",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_object_4"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_1!.data:0xfc0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_1"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_10!.data:0x2124",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_10"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_11!.data:0x2174",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_11"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_12!.data:0x217c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_12"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_2!.data:0x147c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_2"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_3!.data:0x14cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_3"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_4!.data:0x14d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_4"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_5!.data:0x1650",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_5"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_6!.data:0x1adc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_6"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_7!.data:0x1b2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_7"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_8!.data:0x1b34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_8"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_materials_9!.data:0x1cb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_materials_9"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_1_1_display_list!.data:0x1020",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_3_1_display_list!.data:0x16a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_5_1_display_list!.data:0x1d00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_2_1_display_list!.data:0x14e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_2_2_display_list!.data:0x15e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_2_3_display_list!.data:0x1600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_4_1_display_list!.data:0x1b40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_4_2_display_list!.data:0x1c40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_4_3_display_list!.data:0x1c60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_6_1_display_list!.data:0x21a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_6_2_display_list!.data:0x2280",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_6_2_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_geometry_meshes_6_3_display_list!.data:0x22a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_flying_dog_opening_ginja_models_geometry_meshes_6_3_display_list"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_points_1!.data:0x10cc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_flying_dog_opening_ginja_models_points_1"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_points_2!.data:0x172c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_flying_dog_opening_ginja_models_points_2"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_points_3!.data:0x1dc4",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_flying_dog_opening_ginja_models_points_3"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_textures_1!.data:0x130c",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_flying_dog_opening_ginja_models_textures_1"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_textures_2!.data:0x196c",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_flying_dog_opening_ginja_models_textures_2"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_textures_3!.data:0x2004",
+      "format": "asset:NJS_TEX:56",
+      "name": "ASSET_flying_dog_opening_ginja_models_textures_3"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_vectors_1!.data:0x11ec",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_flying_dog_opening_ginja_models_vectors_1"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_vectors_2!.data:0x184c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_flying_dog_opening_ginja_models_vectors_2"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_vectors_3!.data:0x1ee4",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_flying_dog_opening_ginja_models_vectors_3"
+    },
+    {
+      "symbol": "flying_dog_opening_ginja_models_vectors_4!.data:0x234c",
+      "format": "asset:NJS_VECTOR:689",
+      "name": "ASSET_flying_dog_opening_ginja_models_vectors_4"
+    }
+  ]
+}

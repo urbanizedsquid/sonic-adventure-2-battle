@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "rotating_pickup_collision_shapes!.data:0xdb278",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_rotating_pickup_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_09!.data:0xdb180",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_09"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_01!.data:0xd9f94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_02!.data:0xd9fe4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_03!.data:0xdacd8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_04!.data:0xdad28",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_05!.data:0xdad30",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_06!.data:0xdad38",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_07!.data:0xdad40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_08!.data:0xdad48",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_08"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_09!.data:0xdb120",
+      "format": "asset:GJS_MATERIAL:9",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_09"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_01!.data:0xda000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_02!.data:0xda040",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_03!.data:0xdad60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_04!.data:0xdae00",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_05!.data:0xdaec0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_06!.data:0xdafc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_07!.data:0xdb000",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_08!.data:0xdb0a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_08"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_positions!.data:0xda31c",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_positions"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_uvs_01!.data:0xd9cf0",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_uvs_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_uvs_02!.data:0xda9c4",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_uvs_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_vectors_01!.data:0xd9a80",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_vectors_02!.data:0xda670",
+      "format": "asset:NJS_VECTOR:71",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_vectors_02"
+    }
+  ]
+}

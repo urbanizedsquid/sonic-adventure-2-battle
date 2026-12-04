@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "EternalEngine2pPlacementTargetCollision!.data:0x32840",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_EternalEngine2pPlacementTargetCollision"
+    },
+    {
+      "symbol": "EternalEngine2pPlacementTargetFlareSize!.data:0x3287c",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pPlacementTargetFlareSize"
+    },
+    {
+      "symbol": "eternal_engine_2p_fragment_collapse_controls_float_value!.data:0x32880",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_2p_fragment_collapse_controls_float_value"
+    },
+    {
+      "symbol": "EternalEngine2pPlacementTargetFlarePoint!.data:0x32870",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_EternalEngine2pPlacementTargetFlarePoint"
+    }
+  ]
+}

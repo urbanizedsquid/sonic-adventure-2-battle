@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_scrolling_model_materials!.data:0x94a08",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_final_rush_scrolling_model_materials"
+    },
+    {
+      "symbol": "final_rush_scrolling_model_unsigned_word!.data:0x94b74",
+      "format": "asset:u32",
+      "name": "ASSET_final_rush_scrolling_model_unsigned_word"
+    },
+    {
+      "symbol": "final_rush_scrolling_model_transparent_mesh_sets_display_list!.data:0x94a60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_final_rush_scrolling_model_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_scrolling_model_positions!.data:0x94720",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_final_rush_scrolling_model_positions"
+    },
+    {
+      "symbol": "final_rush_scrolling_model_uvs!.data:0x94920",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_final_rush_scrolling_model_uvs"
+    },
+    {
+      "symbol": "final_rush_scrolling_model_vertex_arrays_colors_01!.data:0x948a0",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_final_rush_scrolling_model_vertex_arrays_colors_01"
+    }
+  ]
+}

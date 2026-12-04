@@ -1,0 +1,404 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_hatch_a_upper_airflow_radius!.data:0x6aaf4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_6AAF4"
+    },
+    {
+      "symbol": "eternal_engine_hatch_a_airflow_force_scale!.data:0x6aaf0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_6AAF0"
+    },
+    {
+      "symbol": "eternal_engine_hatch_b_airflow_radius!.data:0x6aafc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_6AAFC"
+    },
+    {
+      "symbol": "eternal_engine_calc_hatch_bair_force_float_two!.data:0x6aaf8",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_calc_hatch_bair_force_float_two"
+    },
+    {
+      "symbol": "eternalengine_miu_mixed_models_float_value!.data:0x6aae8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_6AAE8"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_float_half!.data:0x6aae4",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_miu_mixed_models_float_half"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_unsigned_words!.data:0x6aaec",
+      "format": "asset:u32",
+      "name": "ASSET_eternal_engine_miu_mixed_models_unsigned_words"
+    },
+    {
+      "symbol": "eternalengine_miu_mixed_models_float_value_3!.data:0x6ab04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_6AB04"
+    },
+    {
+      "symbol": "eternalengine_miu_mixed_models_float_value_2!.data:0x6ab00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_6AB00"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_1_vertex_arrays_1_components!.data:0x68064",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_1_vertex_arrays_2_components!.data:0x68394",
+      "format": "asset:Uint32:68",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_1_vertex_arrays_3_components!.data:0x684a4",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_1_1_materials!.data:0x68604",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_1_2_materials!.data:0x68654",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_1_1_display_list!.data:0x68660",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_1_2_display_list!.data:0x68700",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_2_vertex_arrays_1_components!.data:0x687c4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_2_vertex_arrays_2_components!.data:0x68824",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_2_vertex_arrays_3_components!.data:0x68844",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_2_1_materials!.data:0x688c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_2_1_display_list!.data:0x68920",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_3_vertex_arrays_1_components!.data:0x689b4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_3_vertex_arrays_2_components!.data:0x689e4",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_3_vertex_arrays_3_components!.data:0x689f4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_3_1_materials!.data:0x68a44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_3_1_display_list!.data:0x68aa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_4_vertex_arrays_1_components!.data:0x68af4",
+      "format": "asset:NJS_POINT3:53",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_4_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_4_vertex_arrays_2_components!.data:0x68d70",
+      "format": "asset:Uint32:53",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_4_vertex_arrays_3_components!.data:0x68e44",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_4_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_1_materials!.data:0x68fec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_2_materials!.data:0x6903c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_3_materials!.data:0x69044",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_4_materials!.data:0x6904c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_1_display_list!.data:0x69060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_2_display_list!.data:0x690c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_3_display_list!.data:0x69120",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_4_4_display_list!.data:0x691a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_4_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_ninja_materials_1!.data:0x69284",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_ninja_materials_1"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_object_1_model_meshes_1_indices!.data:0x69298",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_eternal_engine_miu_mixed_models_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_object_1_model_points!.data:0x692bc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_object_1_model_points"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_object_1_model_normals!.data:0x692ec",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_object_1_model_normals"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x693f4",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x696c4",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x697b4",
+      "format": "asset:NJS_TEX:72",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_5_1_materials!.data:0x69914",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_5_2_materials!.data:0x69964",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_5_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_5_1_display_list!.data:0x69980",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_5_2_display_list!.data:0x69a20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x69b1c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x69b4c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x69b5c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_6_1_materials!.data:0x69bac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_6_1_display_list!.data:0x69c00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_3_model_vertex_arrays_1_components!.data:0x69c8c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_3_model_vertex_arrays_2_components!.data:0x69cbc",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_3_model_vertex_arrays_3_components!.data:0x69ccc",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_7_1_materials!.data:0x69d1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_7_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_7_1_display_list!.data:0x69d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_4_model_vertex_arrays_1_components!.data:0x69e0c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_4_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_4_model_vertex_arrays_2_components!.data:0x69e3c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_object_4_model_vertex_arrays_3_components!.data:0x69e4c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_object_4_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_8_1_materials!.data:0x69e9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_8_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_8_1_display_list!.data:0x69f00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_9_vertex_arrays_1_components!.data:0x69f8c",
+      "format": "asset:NJS_POINT3:72",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_9_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_9_vertex_arrays_2_components!.data:0x6a2ec",
+      "format": "asset:Uint32:72",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_9_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_model_9_vertex_arrays_3_components!.data:0x6a40c",
+      "format": "asset:NJS_TEX:116",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_model_9_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_1_materials!.data:0x6a61c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_2_materials!.data:0x6a66c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_3_materials!.data:0x6a674",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_4_materials!.data:0x6a67c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_5_materials!.data:0x6a684",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_1_display_list!.data:0x6a6a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_2_display_list!.data:0x6a740",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_3_display_list!.data:0x6a7a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_4_display_list!.data:0x6a7e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_geometry_meshes_9_5_display_list!.data:0x6a860",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_miu_mixed_models_geometry_meshes_9_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_ninja_materials_2!.data:0x6a974",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_miu_mixed_models_ninja_materials_2"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_object_2_model_meshes_1_indices!.data:0x6a988",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_eternal_engine_miu_mixed_models_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_object_2_model_points!.data:0x6a9b4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_miu_mixed_models_object_2_model_points"
+    },
+    {
+      "symbol": "eternal_engine_miu_mixed_models_object_2_model_normals!.data:0x6aa14",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eternal_engine_miu_mixed_models_object_2_model_normals"
+    }
+  ]
+}

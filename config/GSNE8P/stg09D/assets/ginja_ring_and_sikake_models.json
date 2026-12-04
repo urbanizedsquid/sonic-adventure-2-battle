@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "ProximityRewardGinjaMeshSet2Entry1DisplayList!.data:0x5e960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_display_list_copy_4"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_points_1!.data:0x5deb8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_points_1"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_signed_halfwords!.data:0x5dbb0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_signed_halfwords"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_texcoords_1!.data:0x5e008",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_vectors_1!.data:0x5df60",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_vectors_1"
+    }
+  ]
+}

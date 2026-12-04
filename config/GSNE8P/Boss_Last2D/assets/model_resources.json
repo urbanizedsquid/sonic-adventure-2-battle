@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last2_stage_lighting_lighting_values!.data:0x38220",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:4",
+      "name": "ASSET_boss_last2_stage_lighting_lighting_values"
+    },
+    {
+      "symbol": "boss_last2_stage_lighting_signed_word!.data:0x382b8",
+      "format": "asset:s32",
+      "name": "ASSET_boss_last2_stage_lighting_signed_word"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_signed_word_02!.data:0x10a1d4",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_signed_word_02"
+    },
+    {
+      "symbol": "emerald_unsigned_word!.data:0x10a1d0",
+      "format": "asset:u32",
+      "name": "ASSET_emerald_unsigned_word"
+    }
+  ]
+}

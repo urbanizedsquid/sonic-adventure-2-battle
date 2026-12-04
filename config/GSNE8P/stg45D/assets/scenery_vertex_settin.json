@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_scenery_vertex_settings_model_polygons!.data:0x214d8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sand_ocean_2p_scenery_vertex_settings_model_polygons"
+    },
+    {
+      "symbol": "sand_ocean_2p_scenery_vertex_settings_vertices!.data:0x2150c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_2p_scenery_vertex_settings_vertices"
+    }
+  ]
+}

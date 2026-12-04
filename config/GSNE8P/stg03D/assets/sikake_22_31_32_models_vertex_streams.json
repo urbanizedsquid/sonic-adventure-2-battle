@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_vertex_arrays_1_components!.data:0xeead0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_vertex_arrays_2_components!.data:0xeeb90",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_vertex_arrays_3_components!.data:0xeec50",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_geometry_meshes_1_materials!.data:0xeed30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_geometry_meshes_2_materials!.data:0xeed80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_geometry_meshes_3_materials!.data:0xeed88",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_geometry_meshes_1_display_list!.data:0xeeda0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_geometry_meshes_2_display_list!.data:0xeede0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "green_forest_sikake_22_31_32_models_geometry_meshes_3_display_list!.data:0xeee20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_sikake_22_31_32_models_geometry_meshes_3_display_list"
+    }
+  ]
+}

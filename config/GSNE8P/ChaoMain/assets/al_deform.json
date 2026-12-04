@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alObjectDeformationLookup!.data:0xb30",
+      "format": "asset:u16:40",
+      "name": "ASSET_alObjectDeformationLookup"
+    }
+  ]
+}

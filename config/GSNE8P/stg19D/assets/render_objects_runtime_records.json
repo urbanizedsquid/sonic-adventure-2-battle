@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sonicvsshadow_render_float_value!.data:0x14fbc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_data_14FBC"
+    },
+    {
+      "symbol": "sonicvsshadow_render_float_value_2!.data:0x14fc0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_data_14FC0"
+    }
+  ]
+}

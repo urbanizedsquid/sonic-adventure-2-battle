@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_01_model_polygon_commands!.data:0x4b460",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_vertex_commands_01!.data:0x4b480",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_vertex_commands_01"
+    }
+  ]
+}

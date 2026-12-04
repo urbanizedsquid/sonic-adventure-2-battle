@@ -1,0 +1,2059 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_geometry_components_copy_11!.data:0x6525c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_shared_ginja_geometry_components_copy_11"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_14!.data:0x66af8",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_14"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_15!.data:0x66c7c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_15"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_18!.data:0x67938",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_shared_ginja_geometry_components_copy_18"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_19!.data:0x67b2c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_shared_ginja_geometry_components_copy_19"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_2!.data:0x619bc",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_shared_ginja_geometry_components_copy_2"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_20!.data:0x67d0c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_shared_ginja_geometry_components_copy_20"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_22!.data:0x6855c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_22"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_23!.data:0x686dc",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_23"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_24!.data:0x6885c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_24"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_34_components!.data:0x69e48",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_shared_ginja_geometry_components_copy_28"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_35_components!.data:0x6a01c",
+      "format": "asset:Uint32:7",
+      "name": "ASSET_shared_ginja_geometry_components_copy_29"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_43_components!.data:0x6cee8",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_shared_ginja_geometry_components_copy_37"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_46_components!.data:0x6db68",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_shared_ginja_geometry_components_copy_40"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_42!.data:0x6e1cc",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_shared_ginja_geometry_components_copy_42"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_43!.data:0x6e438",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_shared_ginja_geometry_components_copy_43"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_44!.data:0x6e6b8",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_shared_ginja_geometry_components_copy_44"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_52_components!.data:0x704b4",
+      "format": "asset:Uint32:11",
+      "name": "ASSET_shared_ginja_geometry_components_copy_46"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_48!.data:0x709e4",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_shared_ginja_geometry_components_copy_48"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_5!.data:0x62c9c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_shared_ginja_geometry_components_copy_5"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_52!.data:0x746d4",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_52"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_54!.data:0x74b70",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_54"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot17ObjectModelVertexArraysAttribute1Colors!.data:0x75a30",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_shared_ginja_geometry_components_copy_58"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_8!.data:0x63f7c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_shared_ginja_geometry_components_copy_8"
+    },
+    {
+      "symbol": "shared_ginja_model_50_mesh_sets_display_list_00!.data:0x705a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_103"
+    },
+    {
+      "symbol": "shared_ginja_model_51_mesh_sets_display_list_00!.data:0x708a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_104"
+    },
+    {
+      "symbol": "shared_ginja_model_51_mesh_sets_display_list_01!.data:0x70900",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_105"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_106!.data:0x70b00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_106"
+    },
+    {
+      "symbol": "shared_ginja_model_56_mesh_sets_display_list_00!.data:0x747a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_127"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_128!.data:0x74a20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_128"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_129!.data:0x74a40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_129"
+    },
+    {
+      "symbol": "shared_ginja_model_57_mesh_sets_display_list_02!.data:0x74a80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_130"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_131!.data:0x74c20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_131"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_132!.data:0x74f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_132"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_133!.data:0x74f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_133"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay8RemainingObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x74fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_134"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay8RemainingObjectModelOpaqueMeshsetsMeshset3DisplayList!.data:0x75000",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_135"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_136!.data:0x75460",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_136"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot15ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x75480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_137"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot15ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x754e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_138"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot15ObjectModelOpaqueMeshsetsMeshset3DisplayList!.data:0x75500",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_139"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot16ObjectModelOpaqueMeshsetsDisplayList!.data:0x758c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_140"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot16ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x758e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_141"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot16ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x75920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_142"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_143!.data:0x75ae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_143"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot19ObjectModelOpaqueMeshsetsDisplayList!.data:0x76f20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_148"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot19ObjectModelTransparentMeshsetsDisplayList!.data:0x76fc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_149"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_40!.data:0x61860",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_40"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_41!.data:0x61ac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_41"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_44!.data:0x62b40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_44"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_45!.data:0x62da0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_45"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_48!.data:0x63e20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_48"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_49!.data:0x64080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_49"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_52!.data:0x65100",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_52"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_53!.data:0x65360",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_53"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot04ObjectModelOpaqueMeshsetsDisplayList!.data:0x66820",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_56"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_58!.data:0x66bc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_58"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_59!.data:0x66d40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_59"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot05ObjectModelOpaqueMeshsetsDisplayList!.data:0x677a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_63"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot05ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x67800",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_64"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_65!.data:0x67a20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_65"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectChildSiblingModelTransparentMeshsetsDisplayList!.data:0x67c00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_66"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_67!.data:0x67de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_67"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_69!.data:0x68620",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_69"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_70!.data:0x687a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_70"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_71!.data:0x68920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_71"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot08ObjectModelOpaqueMeshsetsDisplayList!.data:0x68c60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_72"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_74!.data:0x69c60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_74"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay2RemainingObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x69c80",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_75"
+    },
+    {
+      "symbol": "shared_ginja_model_32_mesh_sets_display_list_00!.data:0x69f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_76"
+    },
+    {
+      "symbol": "shared_ginja_model_33_mesh_sets_display_list_00!.data:0x6a100",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_77"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectModelOpaqueMeshsetsDisplayList!.data:0x6a9a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_79"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x6aa00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_80"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelTransparentMeshsetsDisplayList!.data:0x6bb80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_85"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelTransparentMeshsetsDisplayList!.data:0x6c360",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_88"
+    },
+    {
+      "symbol": "shared_ginja_model_39_mesh_sets_display_list_00!.data:0x6c620",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_89"
+    },
+    {
+      "symbol": "shared_ginja_model_41_mesh_sets_display_list_00!.data:0x6cfc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_91"
+    },
+    {
+      "symbol": "shared_ginja_model_44_mesh_sets_display_list_00!.data:0x6dc40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_94"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay6RemainingObjectModelOpaqueMeshsetsDisplayList!.data:0x6dfe0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_95"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectChildSiblingSiblingModelOpaqueMeshsetsDisplayList!.data:0x6e300",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_96"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_97!.data:0x6e560",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_97"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_98!.data:0x6e7e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_98"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_10!.data:0x61a5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_10"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_100!.data:0x74bd0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_100"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_101!.data:0x74ee4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_101"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_102!.data:0x74f34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_102"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_103!.data:0x74f3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_103"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay8RemainingObjectModelOpaqueMeshsetsMeshset3Materials!.data:0x74f44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_104"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot15ObjectModelOpaqueMeshsetsMaterials!.data:0x753f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_105"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_106!.data:0x75444",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_106"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_107!.data:0x7544c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_107"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_108!.data:0x75454",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_108"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_109!.data:0x7584c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_109"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_11!.data:0x625bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_11"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot16ObjectModelOpaqueMeshsetsMeshset1Materials!.data:0x7589c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_110"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_111!.data:0x758a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_111"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_112!.data:0x75a90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_112"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_113!.data:0x76864",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_113"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_114!.data:0x768b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_114"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_115!.data:0x768bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_115"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelOpaqueMeshsetsMeshset3Materials!.data:0x768c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_116"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_117!.data:0x76ec4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_117"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_118!.data:0x76f70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_118"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_119!.data:0x7753c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_119"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_12!.data:0x6260c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_12"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_120!.data:0x7758c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_120"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_121!.data:0x77594",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_121"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_13!.data:0x62ae8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_13"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_14!.data:0x62d3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_14"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_15!.data:0x6389c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_15"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_16!.data:0x638ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_16"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_17!.data:0x63dc8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_17"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_18!.data:0x6401c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_18"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_19!.data:0x64b7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_19"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_20!.data:0x64bcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_20"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_21!.data:0x650a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_21"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_22!.data:0x652fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_22"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_23!.data:0x65e5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_23"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_24!.data:0x65eac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_24"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot04ObjectModelOpaqueMeshsetsMaterials!.data:0x667b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_25"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_27!.data:0x66b58",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_27"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_28!.data:0x66cdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_28"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_29!.data:0x672e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_29"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_30!.data:0x67334",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_30"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_31!.data:0x6733c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_31"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_32!.data:0x6773c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_32"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_33!.data:0x6778c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_33"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_34!.data:0x679b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_34"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_35!.data:0x67bac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_35"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_36!.data:0x67d8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_36"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_37!.data:0x6830c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_37"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_38!.data:0x685bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_38"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_39!.data:0x6873c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_39"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_40!.data:0x688bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_40"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_41!.data:0x68c0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_41"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_42!.data:0x695a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_42"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay2RemainingObjectModelOpaqueMeshsetsMaterials!.data:0x69c00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_43"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_44!.data:0x69c50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_44"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_45!.data:0x69ed8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_45"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_46!.data:0x6a09c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_46"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_48!.data:0x6a92c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_48"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_49!.data:0x6a97c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_49"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_50!.data:0x6af78",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_50"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_51!.data:0x6b8f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_51"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_52!.data:0x6b940",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_52"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_53!.data:0x6b948",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_53"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelTransparentMeshsetsMaterials!.data:0x6bb30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_54"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelTransparentMeshsetsMaterials!.data:0x6c300",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_57"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_58!.data:0x6c5c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_58"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_59!.data:0x6ccac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_59"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_60!.data:0x6cf58",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_60"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_63!.data:0x6dbd8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_63"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_64!.data:0x6df78",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_64"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_65!.data:0x6e298",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_65"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_66!.data:0x6e504",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_66"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_67!.data:0x6e784",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_67"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_68!.data:0x6fc94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_68"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_69!.data:0x6fce4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_69"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelOpaqueMeshsetsMeshset2Materials!.data:0x6fcec",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_70"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_71!.data:0x6fcfc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_71"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_72!.data:0x70550",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_72"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_73!.data:0x70834",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_73"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_74!.data:0x70884",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_74"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_75!.data:0x70ab0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_75"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_76!.data:0x71a2c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_76"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_77!.data:0x71a7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_77"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_78!.data:0x71a84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_78"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset3Materials!.data:0x71a8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_79"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_80!.data:0x71a94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_80"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_81!.data:0x71a9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_81"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset6Materials!.data:0x71aa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_82"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMaterials!.data:0x730cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_83"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset1Materials!.data:0x7311c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_84"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset2Materials!.data:0x73124",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_85"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset3Materials!.data:0x7312c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_86"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_87!.data:0x73134",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_87"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_88!.data:0x7313c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_88"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_89!.data:0x73144",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_89"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_9!.data:0x617f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_9"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_90!.data:0x7314c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_90"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelOpaqueMeshsetsMaterials!.data:0x74228",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_91"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_92!.data:0x74278",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_92"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelOpaqueMeshsetsMeshset2Materials!.data:0x74280",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_93"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_94!.data:0x74288",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_94"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_95!.data:0x74290",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_95"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_96!.data:0x74734",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_96"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_97!.data:0x749bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_97"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_98!.data:0x74a0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_98"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_99!.data:0x74a14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_99"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot00ObjectChildModelVertexArraysAttribute0Positions!.data:0x62c0c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_shared_ginja_geometry_points_copy_11"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot03ObjectChildModelVertexArraysAttribute0Positions!.data:0x63eec",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_shared_ginja_geometry_points_copy_14"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot02ObjectChildModelVertexArraysAttribute0Positions!.data:0x651cc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_shared_ginja_geometry_points_copy_17"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_copy_20!.data:0x66ac8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_20"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_copy_21!.data:0x66c4c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_21"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectChildSiblingSiblingModelVertexArraysAttribute0Positions!.data:0x678d8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ginja_geometry_points_copy_24"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectChildSiblingModelVertexArraysAttribute0Positions!.data:0x67acc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ginja_geometry_points_copy_25"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectChildModelVertexArraysAttribute0Positions!.data:0x67cac",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ginja_geometry_points_copy_26"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot08ObjectChildSiblingSiblingModelVertexArraysAttribute0Positions!.data:0x6852c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_28"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot08ObjectChildSiblingModelVertexArraysAttribute0Positions!.data:0x686ac",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_29"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot08ObjectChildModelVertexArraysAttribute0Positions!.data:0x6882c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_30"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_34_positions!.data:0x69dd0",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_shared_ginja_geometry_points_copy_34"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_35_positions!.data:0x69fc8",
+      "format": "asset:NJS_POINT3:7",
+      "name": "ASSET_shared_ginja_geometry_points_copy_35"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_43_positions!.data:0x6cea0",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_ginja_geometry_points_copy_43"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_46_positions!.data:0x6db20",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_ginja_geometry_points_copy_46"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectChildSiblingSiblingModelVertexArraysAttribute0Positions!.data:0x6e160",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_shared_ginja_geometry_points_copy_48"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectChildSiblingModelVertexArraysAttribute0Positions!.data:0x6e3cc",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_shared_ginja_geometry_points_copy_49"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_copy_50!.data:0x6e64c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_shared_ginja_geometry_points_copy_50"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_52_positions!.data:0x70430",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_shared_ginja_geometry_points_copy_52"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_copy_54!.data:0x70978",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_shared_ginja_geometry_points_copy_54"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_58_positions!.data:0x746a4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_58"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_60_positions!.data:0x74b40",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_60"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot17ObjectModelVertexArraysAttribute0Positions!.data:0x75a00",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_shared_ginja_geometry_points_copy_64"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot01ObjectChildModelVertexArraysAttribute0Positions!.data:0x6192c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_shared_ginja_geometry_points_copy_8"
+    },
+    {
+      "symbol": "shared_ginja_geometry_signed_halfwords!.data:0x6c6f8",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_shared_ginja_geometry_signed_halfwords"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_11!.data:0x62ccc",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_11"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_14!.data:0x63fac",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_14"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_17!.data:0x6528c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_17"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_20!.data:0x66b08",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_20"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_21!.data:0x66c8c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_21"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_24!.data:0x67958",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_24"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectChildSiblingModelVertexArraysAttribute2Texcoords!.data:0x67b4c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_25"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_26!.data:0x67d2c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_26"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_28!.data:0x6856c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_28"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_29!.data:0x686ec",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_29"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_30!.data:0x6886c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_30"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_34_texcoords!.data:0x69e70",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_34"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_35_texcoords!.data:0x6a038",
+      "format": "asset:NJS_TEX:9",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_35"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_43_texcoords!.data:0x6cf00",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_43"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_46_texcoords!.data:0x6db80",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_46"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectChildSiblingSiblingModelVertexArraysAttribute2Texcoords!.data:0x6e1f0",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_48"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_49!.data:0x6e45c",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_49"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectChildModelVertexArraysAttribute2Texcoords!.data:0x6e6dc",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_50"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_52_texcoords!.data:0x704e0",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_52"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_54!.data:0x70a08",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_54"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_58_texcoords!.data:0x746e4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_58"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_60_texcoords!.data:0x74b80",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_60"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot17ObjectModelVertexArraysAttribute2Texcoords!.data:0x75a40",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_64"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_8!.data:0x619ec",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_8"
+    },
+    {
+      "symbol": "CatalogFragmentModel_vertex_commands!.data:0x6c734",
+      "format": "asset:CnkDiffuseStream5",
+      "name": "ASSET_shared_ginja_geometry_vertex_commands_copy_5"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_1!.data:0x61734",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ginja_geometry_components_copy_1"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_10!.data:0x64fe8",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ginja_geometry_components_copy_10"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot04ObjectModelVertexArraysAttribute1Colors!.data:0x6650c",
+      "format": "asset:Uint32:63",
+      "name": "ASSET_shared_ginja_geometry_components_copy_13"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot06ObjectModelVertexArraysAttribute1Colors!.data:0x670a8",
+      "format": "asset:Uint32:61",
+      "name": "ASSET_shared_ginja_geometry_components_copy_16"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot05ObjectModelVertexArraysAttribute1Colors!.data:0x67660",
+      "format": "asset:Uint32:19",
+      "name": "ASSET_shared_ginja_geometry_components_copy_17"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectModelVertexArraysAttribute1Colors!.data:0x680fc",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_shared_ginja_geometry_components_copy_21"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot08ObjectModelVertexArraysAttribute1Colors!.data:0x68ae4",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_shared_ginja_geometry_components_copy_25"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay2RemainingObjectModelVertexArraysAttribute1Colors!.data:0x69a68",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_shared_ginja_geometry_components_copy_27"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectChildModelVertexArraysAttribute1Colors!.data:0x6a364",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_shared_ginja_geometry_components_copy_30"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectModelVertexArraysAttribute1Colors!.data:0x6a80c",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_shared_ginja_geometry_components_copy_31"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot10ObjectModelVertexArraysAttribute1Colors!.data:0x6acf4",
+      "format": "asset:Uint32:42",
+      "name": "ASSET_shared_ginja_geometry_components_copy_32"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelVertexArraysAttribute1Colors!.data:0x6bf08",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_shared_ginja_geometry_components_copy_34"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_41_components!.data:0x6c4cc",
+      "format": "asset:Uint32:17",
+      "name": "ASSET_shared_ginja_geometry_components_copy_35"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot12ObjectModelVertexArraysAttribute1Colors!.data:0x6ca8c",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_shared_ginja_geometry_components_copy_36"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay5RemainingObjectModelVertexArraysAttribute1Colors!.data:0x6d2b0",
+      "format": "asset:Uint32:54",
+      "name": "ASSET_shared_ginja_geometry_components_copy_38"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot13ObjectModelVertexArraysAttribute1Colors!.data:0x6d830",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_shared_ginja_geometry_components_copy_39"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_4!.data:0x62a28",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ginja_geometry_components_copy_4"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay6RemainingObjectModelVertexArraysAttribute1Colors!.data:0x6de28",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_shared_ginja_geometry_components_copy_41"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_53_components!.data:0x7073c",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_shared_ginja_geometry_components_copy_47"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_59_components!.data:0x748ec",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ginja_geometry_components_copy_53"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay8RemainingObjectModelVertexArraysAttribute1Colors!.data:0x74dcc",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_shared_ginja_geometry_components_copy_55"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot15ObjectModelVertexArraysAttribute1Colors!.data:0x752a4",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_shared_ginja_geometry_components_copy_56"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot16ObjectModelVertexArraysAttribute1Colors!.data:0x7572c",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_shared_ginja_geometry_components_copy_57"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot19ObjectModelVertexArraysAttribute1Colors!.data:0x76db4",
+      "format": "asset:Uint32:23",
+      "name": "ASSET_shared_ginja_geometry_components_copy_60"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot20ObjectModelVertexArraysAttribute1Colors!.data:0x77340",
+      "format": "asset:Uint32:51",
+      "name": "ASSET_shared_ginja_geometry_components_copy_61"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_7!.data:0x63d08",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ginja_geometry_components_copy_7"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x6fee0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_100"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsDisplayList!.data:0x71ac0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_107"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x71b40",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_108"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x71c00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_109"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset3DisplayList!.data:0x71c20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_110"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset4DisplayList!.data:0x71d00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_111"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset6DisplayList!.data:0x71e60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_113"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsDisplayList!.data:0x73160",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_114"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x731a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_115"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset4DisplayList!.data:0x73400",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_118"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset6DisplayList!.data:0x735a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_120"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset7DisplayList!.data:0x735c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_121"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelOpaqueMeshsetsDisplayList!.data:0x742a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_122"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x742e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_123"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x74340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_124"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelOpaqueMeshsetsDisplayList!.data:0x768e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_144"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x76a80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_146"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelOpaqueMeshsetsMeshset3DisplayList!.data:0x76b60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_147"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot20ObjectModelOpaqueMeshsetsDisplayList!.data:0x775a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_150"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot20ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x77660",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_151"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot20ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x776a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_152"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_43!.data:0x62820",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_43"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_47!.data:0x63b00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_47"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_51!.data:0x64de0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_51"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_55!.data:0x660c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_55"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot06ObjectModelOpaqueMeshsetsDisplayList!.data:0x67360",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_60"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot06ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x67420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_61"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot06ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x67460",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_62"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelOpaqueMeshsetsDisplayList!.data:0x6b960",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_82"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x6ba40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_83"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x6bae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_84"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelOpaqueMeshsetsDisplayList!.data:0x6c1a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_86"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x6c280",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_87"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot13ObjectModelOpaqueMeshsetsDisplayList!.data:0x6d9e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_93"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot04ObjectModelTransparentMeshsetsMaterials!.data:0x66890",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_26"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_47!.data:0x6a530",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_47"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_55!.data:0x6c148",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_55"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelOpaqueMeshsetsMeshset1Materials!.data:0x6c198",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_56"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_61!.data:0x6d4b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_61"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_copy_62!.data:0x6d990",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_copy_62"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot00ObjectChildSiblingModelVertexArraysAttribute0Positions!.data:0x62968",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ginja_geometry_points_copy_10"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot03ObjectChildSiblingModelVertexArraysAttribute0Positions!.data:0x63c48",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ginja_geometry_points_copy_13"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot02ObjectChildSiblingModelVertexArraysAttribute0Positions!.data:0x64f28",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ginja_geometry_points_copy_16"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot05ObjectModelVertexArraysAttribute0Positions!.data:0x6757c",
+      "format": "asset:NJS_POINT3:19",
+      "name": "ASSET_shared_ginja_geometry_points_copy_23"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_41_positions!.data:0x6c400",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_shared_ginja_geometry_points_copy_41"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_59_positions!.data:0x7482c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ginja_geometry_points_copy_59"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot01ObjectChildSiblingModelVertexArraysAttribute0Positions!.data:0x61674",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ginja_geometry_points_copy_7"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_10!.data:0x62a68",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_10"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_13!.data:0x63d48",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_13"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_16!.data:0x65028",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_16"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot05ObjectModelVertexArraysAttribute2Texcoords!.data:0x676ac",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_23"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot08ObjectModelVertexArraysAttribute2Texcoords!.data:0x68b4c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_31"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay2RemainingObjectModelVertexArraysAttribute2Texcoords!.data:0x69af8",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_33"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectChildModelVertexArraysAttribute2Texcoords!.data:0x6a3f8",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_36"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectModelVertexArraysAttribute2Texcoords!.data:0x6a86c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_37"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_41_texcoords!.data:0x6c510",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_41"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot12ObjectModelVertexArraysAttribute2Texcoords!.data:0x6cb7c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_42"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay5RemainingObjectModelVertexArraysAttribute2Texcoords!.data:0x6d388",
+      "format": "asset:NJS_TEX:58",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_44"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot13ObjectModelVertexArraysAttribute2Texcoords!.data:0x6d8c0",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_45"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay6RemainingObjectModelVertexArraysAttribute2Texcoords!.data:0x6dea8",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_47"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_53_texcoords!.data:0x70794",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_53"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_59_texcoords!.data:0x7492c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_59"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay8RemainingObjectModelVertexArraysAttribute2Texcoords!.data:0x74e2c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_61"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot15ObjectModelVertexArraysAttribute2Texcoords!.data:0x7532c",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_62"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot16ObjectModelVertexArraysAttribute2Texcoords!.data:0x75794",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_63"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot19ObjectModelVertexArraysAttribute2Texcoords!.data:0x76e10",
+      "format": "asset:NJS_TEX:29",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_66"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot20ObjectModelVertexArraysAttribute2Texcoords!.data:0x7740c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_67"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_7!.data:0x61774",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_7"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_12!.data:0x659f4",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_shared_ginja_geometry_components_copy_12"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay1RemainingObjectModelVertexArraysAttribute1Colors!.data:0x691f4",
+      "format": "asset:Uint32:95",
+      "name": "ASSET_shared_ginja_geometry_components_copy_26"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_3!.data:0x62154",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_shared_ginja_geometry_components_copy_3"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelVertexArraysAttribute1Colors!.data:0x6b618",
+      "format": "asset:Uint32:78",
+      "name": "ASSET_shared_ginja_geometry_components_copy_33"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelVertexArraysAttribute1Colors!.data:0x6f394",
+      "format": "asset:Uint32:230",
+      "name": "ASSET_shared_ginja_geometry_components_copy_45"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelVertexArraysAttribute1Colors!.data:0x7140c",
+      "format": "asset:Uint32:166",
+      "name": "ASSET_shared_ginja_geometry_components_copy_49"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelVertexArraysAttribute1Colors!.data:0x72984",
+      "format": "asset:Uint32:208",
+      "name": "ASSET_shared_ginja_geometry_components_copy_50"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelVertexArraysAttribute1Colors!.data:0x73d48",
+      "format": "asset:Uint32:134",
+      "name": "ASSET_shared_ginja_geometry_components_copy_51"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelVertexArraysAttribute1Colors!.data:0x762f8",
+      "format": "asset:Uint32:153",
+      "name": "ASSET_shared_ginja_geometry_components_copy_59"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_6!.data:0x63434",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_shared_ginja_geometry_components_copy_6"
+    },
+    {
+      "symbol": "shared_ginja_geometry_components_copy_9!.data:0x64714",
+      "format": "asset:Uint32:126",
+      "name": "ASSET_shared_ginja_geometry_components_copy_9"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x6ff60",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_101"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelOpaqueMeshsetsMeshset3DisplayList!.data:0x70200",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_102"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelOpaqueMeshsetsMeshset5DisplayList!.data:0x71d60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_112"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset2DisplayList!.data:0x73200",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_116"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset3DisplayList!.data:0x73300",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_117"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelOpaqueMeshsetsMeshset5DisplayList!.data:0x73420",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_119"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelOpaqueMeshsetsMeshset3DisplayList!.data:0x743a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_125"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelOpaqueMeshsetsMeshset4DisplayList!.data:0x744a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_126"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelOpaqueMeshsetsMeshset1DisplayList!.data:0x76900",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_145"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_42!.data:0x62620",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_42"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_46!.data:0x63900",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_46"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_50!.data:0x64be0",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_50"
+    },
+    {
+      "symbol": "shared_ginja_geometry_display_list_copy_54!.data:0x65ec0",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_54"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot04ObjectModelTransparentMeshsetsDisplayList!.data:0x668e0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_57"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectModelOpaqueMeshsetsDisplayList!.data:0x68360",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_68"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay1RemainingObjectModelOpaqueMeshsetsDisplayList!.data:0x69600",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_73"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectChildModelOpaqueMeshsetsDisplayList!.data:0x6a580",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_78"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot10ObjectModelOpaqueMeshsetsDisplayList!.data:0x6afe0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_81"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot12ObjectModelOpaqueMeshsetsDisplayList!.data:0x6cd00",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_90"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay5RemainingObjectModelOpaqueMeshsetsDisplayList!.data:0x6d500",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_92"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelOpaqueMeshsetsDisplayList!.data:0x6fd20",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_99"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot00ObjectModelVertexArraysAttribute0Positions!.data:0x62e4c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_shared_ginja_geometry_points_copy_12"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot03ObjectModelVertexArraysAttribute0Positions!.data:0x6412c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_shared_ginja_geometry_points_copy_15"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot02ObjectModelVertexArraysAttribute0Positions!.data:0x6540c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_shared_ginja_geometry_points_copy_18"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot04ObjectModelVertexArraysAttribute0Positions!.data:0x66218",
+      "format": "asset:NJS_POINT3:63",
+      "name": "ASSET_shared_ginja_geometry_points_copy_19"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot06ObjectModelVertexArraysAttribute0Positions!.data:0x66dcc",
+      "format": "asset:NJS_POINT3:61",
+      "name": "ASSET_shared_ginja_geometry_points_copy_22"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectModelVertexArraysAttribute0Positions!.data:0x67e8c",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_shared_ginja_geometry_points_copy_27"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot08ObjectModelVertexArraysAttribute0Positions!.data:0x689ac",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_ginja_geometry_points_copy_31"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay1RemainingObjectModelVertexArraysAttribute0Positions!.data:0x68d80",
+      "format": "asset:NJS_POINT3:95",
+      "name": "ASSET_shared_ginja_geometry_points_copy_32"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay2RemainingObjectModelVertexArraysAttribute0Positions!.data:0x698b8",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_ginja_geometry_points_copy_33"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectChildModelVertexArraysAttribute0Positions!.data:0x6a1a8",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_shared_ginja_geometry_points_copy_36"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot09ObjectModelVertexArraysAttribute0Positions!.data:0x6a6ec",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_shared_ginja_geometry_points_copy_37"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot10ObjectModelVertexArraysAttribute0Positions!.data:0x6aafc",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_shared_ginja_geometry_points_copy_38"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelVertexArraysAttribute0Positions!.data:0x6b270",
+      "format": "asset:NJS_POINT3:78",
+      "name": "ASSET_shared_ginja_geometry_points_copy_39"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelVertexArraysAttribute0Positions!.data:0x6bc38",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_shared_ginja_geometry_points_copy_40"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot12ObjectModelVertexArraysAttribute0Positions!.data:0x6c7bc",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_shared_ginja_geometry_points_copy_42"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay5RemainingObjectModelVertexArraysAttribute0Positions!.data:0x6d028",
+      "format": "asset:NJS_POINT3:54",
+      "name": "ASSET_shared_ginja_geometry_points_copy_44"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot13ObjectModelVertexArraysAttribute0Positions!.data:0x6d680",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_ginja_geometry_points_copy_45"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay6RemainingObjectModelVertexArraysAttribute0Positions!.data:0x6dca8",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_shared_ginja_geometry_points_copy_47"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelVertexArraysAttribute0Positions!.data:0x6e8cc",
+      "format": "asset:NJS_POINT3:230",
+      "name": "ASSET_shared_ginja_geometry_points_copy_51"
+    },
+    {
+      "symbol": "shared_ginja_vertex_array_group_53_positions!.data:0x70634",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_shared_ginja_geometry_points_copy_53"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelVertexArraysAttribute0Positions!.data:0x70c44",
+      "format": "asset:NJS_POINT3:166",
+      "name": "ASSET_shared_ginja_geometry_points_copy_55"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelVertexArraysAttribute0Positions!.data:0x71fc4",
+      "format": "asset:NJS_POINT3:208",
+      "name": "ASSET_shared_ginja_geometry_points_copy_56"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelVertexArraysAttribute0Positions!.data:0x73700",
+      "format": "asset:NJS_POINT3:134",
+      "name": "ASSET_shared_ginja_geometry_points_copy_57"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay8RemainingObjectModelVertexArraysAttribute0Positions!.data:0x74cac",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_shared_ginja_geometry_points_copy_61"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot15ObjectModelVertexArraysAttribute0Positions!.data:0x7510c",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_shared_ginja_geometry_points_copy_62"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot16ObjectModelVertexArraysAttribute0Positions!.data:0x755f4",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_ginja_geometry_points_copy_63"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelVertexArraysAttribute0Positions!.data:0x75bcc",
+      "format": "asset:NJS_POINT3:153",
+      "name": "ASSET_shared_ginja_geometry_points_copy_65"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot19ObjectModelVertexArraysAttribute0Positions!.data:0x76ca0",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_shared_ginja_geometry_points_copy_66"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot20ObjectModelVertexArraysAttribute0Positions!.data:0x770dc",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_shared_ginja_geometry_points_copy_67"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot01ObjectModelVertexArraysAttribute0Positions!.data:0x61b6c",
+      "format": "asset:NJS_POINT3:126",
+      "name": "ASSET_shared_ginja_geometry_points_copy_9"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_12!.data:0x6362c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_12"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_15!.data:0x6490c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_15"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_18!.data:0x65bec",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_18"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot04ObjectModelVertexArraysAttribute2Texcoords!.data:0x66608",
+      "format": "asset:NJS_TEX:92",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_19"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot06ObjectModelVertexArraysAttribute2Texcoords!.data:0x6719c",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_22"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot07ObjectModelVertexArraysAttribute2Texcoords!.data:0x681cc",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_27"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay1RemainingObjectModelVertexArraysAttribute2Texcoords!.data:0x69370",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_32"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot10ObjectModelVertexArraysAttribute2Texcoords!.data:0x6ad9c",
+      "format": "asset:NJS_TEX:103",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_38"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot11ObjectModelVertexArraysAttribute2Texcoords!.data:0x6b750",
+      "format": "asset:NJS_TEX:88",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_39"
+    },
+    {
+      "symbol": "MissionStreetBreakDisplay4RemainingObjectModelVertexArraysAttribute2Texcoords!.data:0x6bff8",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_40"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot14ObjectModelVertexArraysAttribute2Texcoords!.data:0x6f72c",
+      "format": "asset:NJS_TEX:330",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_51"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot00ObjectModelVertexArraysAttribute2Texcoords!.data:0x716a4",
+      "format": "asset:NJS_TEX:210",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_55"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot01ObjectModelVertexArraysAttribute2Texcoords!.data:0x72cc4",
+      "format": "asset:NJS_TEX:242",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_56"
+    },
+    {
+      "symbol": "MissionStreetCatalog2Slot02ObjectModelVertexArraysAttribute2Texcoords!.data:0x73f60",
+      "format": "asset:NJS_TEX:162",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_57"
+    },
+    {
+      "symbol": "MissionStreetCatalogSlot18ObjectModelVertexArraysAttribute2Texcoords!.data:0x7655c",
+      "format": "asset:NJS_TEX:178",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_65"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_copy_9!.data:0x6234c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_shared_ginja_geometry_texcoords_copy_9"
+    }
+  ]
+}

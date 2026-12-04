@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_01!.data:0x2658",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_01"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_02!.data:0x2708",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_02"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_03!.data:0x27b8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_03"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_04!.data:0x2868",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_04"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_05!.data:0x2988",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_05"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_06!.data:0x2a38",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_06"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_07!.data:0x2a78",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_07"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_08!.data:0x2ab8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_08"
+    },
+    {
+      "symbol": "angle_keys_al_cave_omochao_node_09!.data:0x2b68",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_angle_keys_al_cave_omochao_node_09"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_00!.data:0x25a8",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_position_keys_al_cave_omochao_node_00"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_01!.data:0x2638",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_01"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_02!.data:0x26e8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_02"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_03!.data:0x2798",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_03"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_04!.data:0x2848",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_04"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_05!.data:0x28f8",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_position_keys_al_cave_omochao_node_05"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_06!.data:0x2a18",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_06"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_07!.data:0x2a58",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_07"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_08!.data:0x2a98",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_08"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_09!.data:0x2b48",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_position_keys_al_cave_omochao_node_09"
+    },
+    {
+      "symbol": "position_keys_al_cave_omochao_node_10!.data:0x2b88",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_position_keys_al_cave_omochao_node_10"
+    },
+    {
+      "symbol": "scale_keys_al_cave_omochao_node_10!.data:0x2c18",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_scale_keys_al_cave_omochao_node_10"
+    }
+  ]
+}

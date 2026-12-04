@@ -1,0 +1,259 @@
+{
+  "members": [
+    {
+      "symbol": "OmochaoActorChunkObject05ModelPolygonList!.data:0x3dd64",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_14"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject06ModelPolygonList!.data:0x3df0c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_15"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject01ModelOpaqueMeshsetsMeshset0Materials!.data:0x3f2fc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_12"
+    },
+    {
+      "symbol": "shared_omochao_models_ginja_materials_copy_13!.data:0x3f764",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_13"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject03ModelOpaqueMeshsetsMeshset0Materials!.data:0x3fb94",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_14"
+    },
+    {
+      "symbol": "shared_omochao_models_ginja_materials_copy_15!.data:0x40004",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_15"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05SiblingModelTransparentMeshsetsMeshset0Materials!.data:0x40324",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_16"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05ModelOpaqueMeshsetsMeshset0Materials!.data:0x405dc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_17"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelOpaqueMeshsetsMeshset2Materials!.data:0x40de4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_20"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject07ModelOpaqueMeshsetsMeshset0Materials!.data:0x41360",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_21"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject08ModelOpaqueMeshsetsMeshset0Materials!.data:0x41800",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_22"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject01ModelPolygonList!.data:0x3cffc",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_10"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject02ModelPolygonList!.data:0x3d324",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_11"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject03ModelPolygonList!.data:0x3d6b0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_12"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject04ModelPolygonList!.data:0x3d9d8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_13"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject07ModelPolygonList!.data:0x3e138",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_16"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject08ModelPolygonList!.data:0x3e99c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_17"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject09ModelPolygonList!.data:0x3eca4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_18"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject01ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x3f360",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_12"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject03ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x3fc00",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_14"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05SiblingModelTransparentMeshsetsMeshset0DisplayList!.data:0x40380",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_omochao_models_display_list_copy_16"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x40640",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_omochao_models_display_list_copy_17"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject07ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x413c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_omochao_models_display_list_copy_21"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject08ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x41860",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_22"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelOpaqueMeshsetsMeshset0Materials!.data:0x40d84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_18"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelOpaqueMeshsetsMeshset1Materials!.data:0x40dd4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_19"
+    },
+    {
+      "symbol": "OmochaoActorChunkObject05ModelVertexCommands!.data:0x3ddc0",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_14"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x40e00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_omochao_models_display_list_copy_18"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject06ModelOpaqueMeshsetsMeshset2DisplayList!.data:0x40fc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_omochao_models_display_list_copy_20"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject01ModelVertexArraysAttribute0Positions!.data:0x3f094",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_omochao_models_points_copy_10"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject02ModelVertexArraysAttribute0Positions!.data:0x3f4ac",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_omochao_models_points_copy_11"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject03ModelVertexArraysAttribute0Positions!.data:0x3f92c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_omochao_models_points_copy_12"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject04ModelVertexArraysAttribute0Positions!.data:0x3fd4c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_omochao_models_points_copy_13"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05SiblingModelVertexArraysAttribute0Positions!.data:0x401cc",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_shared_omochao_models_points_copy_14"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05ModelVertexArraysAttribute0Positions!.data:0x4042c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_shared_omochao_models_points_copy_15"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject07ModelVertexArraysAttribute0Positions!.data:0x410ec",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_shared_omochao_models_points_copy_17"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject01ModelVertexArraysAttribute2Texcoords!.data:0x3f1e4",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_10"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject02ModelVertexArraysAttribute2Texcoords!.data:0x3f62c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_11"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject03ModelVertexArraysAttribute2Texcoords!.data:0x3fa7c",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_12"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject04ModelVertexArraysAttribute2Texcoords!.data:0x3fecc",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_13"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05SiblingModelVertexArraysAttribute2Texcoords!.data:0x402bc",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_14"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05ModelVertexArraysAttribute2Texcoords!.data:0x40534",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_15"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject07ModelVertexArraysAttribute2Texcoords!.data:0x41284",
+      "format": "asset:NJS_TEX:39",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_17"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject08ModelVertexArraysAttribute2Texcoords!.data:0x416dc",
+      "format": "asset:NJS_TEX:57",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_18"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject01ModelVertexArraysAttribute1Normals!.data:0x3f13c",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_omochao_models_vectors_copy_10"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject02ModelVertexArraysAttribute1Normals!.data:0x3f56c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_shared_omochao_models_vectors_copy_11"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject03ModelVertexArraysAttribute1Normals!.data:0x3f9d4",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_omochao_models_vectors_copy_12"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject04ModelVertexArraysAttribute1Normals!.data:0x3fe0c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_shared_omochao_models_vectors_copy_13"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05SiblingModelVertexArraysAttribute1Normals!.data:0x40244",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_shared_omochao_models_vectors_copy_14"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject05ModelVertexArraysAttribute1Normals!.data:0x404b0",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_shared_omochao_models_vectors_copy_15"
+    },
+    {
+      "symbol": "OmochaoActorGinjaObject07ModelVertexArraysAttribute1Normals!.data:0x411b8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_shared_omochao_models_vectors_copy_17"
+    }
+  ]
+}

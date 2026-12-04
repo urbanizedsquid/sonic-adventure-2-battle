@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_signed_word_01!.data:0x20b148",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_01"
+    },
+    {
+      "symbol": "omochao_signed_word_02!.data:0x20b14c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_02"
+    }
+  ]
+}

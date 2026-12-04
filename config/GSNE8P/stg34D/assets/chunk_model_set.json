@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0x1a16f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "shared_attachment_bullet_assets_collision_shapes!.data:0x1a1ac4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_attachment_bullet_assets_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_sonic_enemy_bullet_trail_chunk_model_polygon_commands!.data:0x1a19a0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_34_data_1A19A0"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_model_set_vertices_02!.data:0x1a19f0",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_cannons_core_sonic_chunk_model_set_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_enemy_bullet_core_chunk_model_polygon_commands!.data:0x1a17cc",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_34_data_1A17CC"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_model_set_vertices_01!.data:0x1a1874",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_cannons_core_sonic_chunk_model_set_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_attachment_gc_flight_model_polygons!.data:0x1a09b4",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_34_data_1A09B4"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_model_set_vertex_commands_01!.data:0x1a0ae0",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_cannons_core_sonic_chunk_model_set_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_attachment_gc_collapse_model_polygons!.data:0x1a0bf4",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_34_data_1A0BF4"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_model_set_vertex_commands_02!.data:0x1a0e3c",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_sonic_chunk_model_set_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_attachment_gc_attached_model_polygons!.data:0x1a1160",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_34_data_1A1160"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_model_set_vertex_commands_03!.data:0x1a142c",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_cannons_core_sonic_chunk_model_set_vertex_commands_03"
+    }
+  ]
+}

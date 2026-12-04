@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_signed_halfword_17!.data:0x7b950",
+      "format": "asset:Sint16:554",
+      "name": "ASSET_chain_enemy_signed_halfword_17"
+    },
+    {
+      "symbol": "basic_test_prop_model_motion_chunk_model_vertices!.data:0x7bda4",
+      "format": "asset:CnkNormalStream68",
+      "name": "ASSET_basic_test_prop_model_motion_chunk_model_vertices"
+    },
+    {
+      "symbol": "basic_test_prop_model_motion_angle_keys_1!.data:0x7c460",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_prop_model_motion_angle_keys_1"
+    },
+    {
+      "symbol": "basic_test_prop_model_motion_angle_keys_2!.data:0x7c490",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_prop_model_motion_angle_keys_2"
+    },
+    {
+      "symbol": "basic_test_prop_model_motion_angle_keys_3!.data:0x7c4c0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_prop_model_motion_angle_keys_3"
+    },
+    {
+      "symbol": "basic_test_prop_model_motion_vectors_1",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_basic_test_prop_model_motion_vectors_1"
+    },
+    {
+      "symbol": "basic_test_prop_model_motion_vectors_2",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_basic_test_prop_model_motion_vectors_2"
+    },
+    {
+      "symbol": "basic_test_prop_model_motion_vectors_3",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_basic_test_prop_model_motion_vectors_3"
+    }
+  ]
+}

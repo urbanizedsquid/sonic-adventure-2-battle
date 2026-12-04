@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "al_seed_dark_root_polygons!.data:0xbc534",
+      "format": "asset:Sint16:270",
+      "name": "ASSET_al_seed_dark_root_polygons"
+    },
+    {
+      "symbol": "al_seed_dark_root_vertices!.data:0xbc750",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_al_seed_dark_root_vertices"
+    },
+    {
+      "symbol": "al_seed_hero_root_polygons!.data:0xbbfd8",
+      "format": "asset:Sint16:268",
+      "name": "ASSET_al_seed_hero_root_polygons"
+    },
+    {
+      "symbol": "al_seed_hero_root_vertices!.data:0xbc1f0",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_al_seed_hero_root_vertices"
+    },
+    {
+      "symbol": "al_seed_maru_root_polygons!.data:0xbcb0c",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_al_seed_maru_root_polygons"
+    },
+    {
+      "symbol": "al_seed_maru_root_vertices!.data:0xbcc98",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_al_seed_maru_root_vertices"
+    },
+    {
+      "symbol": "al_seed_morimori_root_polygons!.data:0xbb3f8",
+      "format": "asset:Sint16:244",
+      "name": "ASSET_al_seed_morimori_root_polygons"
+    },
+    {
+      "symbol": "al_seed_morimori_root_vertices!.data:0xbb5e0",
+      "format": "asset:CnkNormalStream41",
+      "name": "ASSET_al_seed_morimori_root_vertices"
+    },
+    {
+      "symbol": "al_seed_pakupaku_root_polygons!.data:0xbba14",
+      "format": "asset:Sint16:212",
+      "name": "ASSET_al_seed_pakupaku_root_polygons"
+    },
+    {
+      "symbol": "al_seed_pakupaku_root_vertices!.data:0xbbbbc",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_al_seed_pakupaku_root_vertices"
+    },
+    {
+      "symbol": "al_seed_sankaku_root_polygons!.data:0xbcf94",
+      "format": "asset:Sint16:222",
+      "name": "ASSET_al_seed_sankaku_root_polygons"
+    },
+    {
+      "symbol": "al_seed_sankaku_root_vertices!.data:0xbd150",
+      "format": "asset:CnkNormalStream27",
+      "name": "ASSET_al_seed_sankaku_root_vertices"
+    },
+    {
+      "symbol": "al_seed_sikaku_root_polygons!.data:0xbd434",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_al_seed_sikaku_root_polygons"
+    },
+    {
+      "symbol": "al_seed_sikaku_root_vertices!.data:0xbd660",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_al_seed_sikaku_root_vertices"
+    }
+  ]
+}

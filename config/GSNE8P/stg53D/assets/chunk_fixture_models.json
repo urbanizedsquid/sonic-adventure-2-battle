@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x38794",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x38798",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "KDDoorVerticalCollision!.data:0x3855c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_collision_shapes_01"
+    },
+    {
+      "symbol": "KDDoorHorizontalCollision!.data:0x3864c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_collision_shapes_02"
+    },
+    {
+      "symbol": "KDDoorFragmentBaseScale!.data:0x3873c",
+      "format": "asset:f32",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_float_value_01"
+    },
+    {
+      "symbol": "KDDoorFragmentRandomScale!.data:0x38740",
+      "format": "asset:f32",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_float_value_02"
+    },
+    {
+      "symbol": "KDDoorFragmentSpeed!.data:0x38744",
+      "format": "asset:f32",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_float_value_03"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x3879c",
+      "format": "asset:f32",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_float_value_04"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x387a0",
+      "format": "asset:f32",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_float_value_05"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x387a4",
+      "format": "asset:f32",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_float_value_06"
+    },
+    {
+      "symbol": "KDDoorPrimaryShakeTerms!.data:0x38514",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_harmonic_term_values_01"
+    },
+    {
+      "symbol": "KDDoorSecondaryShakeTerms!.data:0x3852c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_harmonic_term_values_02"
+    },
+    {
+      "symbol": "KDDoorShakeTermsZ!.data:0x38544",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_harmonic_term_values_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_fixture_models_model_polygon_commands!.data:0x380e0",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_fixture_models_vertex_commands!.data:0x382a0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cosmic_wall_2p_chunk_fixture_models_vertex_commands"
+    }
+  ]
+}

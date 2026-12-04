@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_vector_keys_01!.data:0x2757c",
+      "format": "asset:NJS_MKEY_F:100",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_vector_keys_01"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_vector_keys_02!.data:0x27bbc",
+      "format": "asset:NJS_MKEY_F:100",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_vector_keys_02"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_02_model_polygon_commands!.data:0x27138",
+      "format": "asset:Sint16:122",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_vertex_commands_02!.data:0x2722c",
+      "format": "asset:CnkDiffuseStream19",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_03_model_polygon_commands!.data:0x273b8",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_vertex_commands_03!.data:0x27428",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_vertex_commands_03"
+    }
+  ]
+}

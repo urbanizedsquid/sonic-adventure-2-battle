@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child2_child1_child1_object!.data:0xc5998",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_shared_trajectory_launcher_child_chunk_objects_copy_5"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child2_model_polygon_list!.data:0xc5e4c",
+      "format": "asset:Sint16:79",
+      "name": "ASSET_shared_trajectory_launcher_child_polygon_list_copy_5"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child2_model_vertex_commands!.data:0xc5eec",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_6"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child5_model_polygon_list!.data:0xc486c",
+      "format": "asset:Sint16:317",
+      "name": "ASSET_shared_trajectory_launcher_child_polygon_list_copy_1"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child4_model_polygon_list!.data:0xc4e2c",
+      "format": "asset:Sint16:311",
+      "name": "ASSET_shared_trajectory_launcher_child_polygon_list_copy_2"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child3_model_polygon_list!.data:0xc53e0",
+      "format": "asset:Sint16:313",
+      "name": "ASSET_shared_trajectory_launcher_child_polygon_list_copy_3"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child2_child1_model_polygon_list!.data:0xc59d0",
+      "format": "asset:Sint16:215",
+      "name": "ASSET_shared_trajectory_launcher_child_polygon_list_copy_4"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child1_model_polygon_list!.data:0xc6008",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_shared_trajectory_launcher_child_polygon_list_copy_6"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_root_model_polygon_list!.data:0xc6394",
+      "format": "asset:Sint16:363",
+      "name": "ASSET_shared_trajectory_launcher_child_polygon_list_copy_7"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child6_model_vertex_commands!.data:0xc4528",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child5_model_vertex_commands!.data:0xc4ae8",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child4_model_vertex_commands!.data:0xc509c",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_3"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child3_model_vertex_commands!.data:0xc5654",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_4"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child2_child1_model_vertex_commands!.data:0xc5b80",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_5"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_child1_model_vertex_commands!.data:0xc61a0",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_7"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_child_scene_root_model_vertex_commands!.data:0xc666c",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_shared_trajectory_launcher_child_vertex_commands_copy_8"
+    }
+  ]
+}

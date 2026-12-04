@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_breakable_container_models_geometry_materials_2!.data:0xc9710",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_radical_highway_breakable_container_models_geometry_materials_2"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_geometry_materials_1!.data:0xc96c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_radical_highway_breakable_container_models_geometry_materials_1"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_geometry_meshes_1_display_list!.data:0xc9720",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_radical_highway_breakable_container_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_geometry_meshes_2_display_list!.data:0xc9740",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_radical_highway_breakable_container_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_chunk_model_1_polygon_list!.data:0xc97f8",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_radical_highway_breakable_container_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_chunk_model_2_polygon_list!.data:0xc9c50",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_radical_highway_breakable_container_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_chunk_model_3_polygon_list!.data:0xc9f10",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_radical_highway_breakable_container_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_points!.data:0xc9570",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_breakable_container_models_points"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_signed_halfwords!.data:0xc93e0",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_radical_highway_breakable_container_models_signed_halfwords"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_textures!.data:0xc9630",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_radical_highway_breakable_container_models_textures"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_vectors!.data:0xc95d0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_radical_highway_breakable_container_models_vectors"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_vertex_list_1!.data:0xc948c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_radical_highway_breakable_container_models_vertex_list_1"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_vertex_list_2!.data:0xc99a8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_radical_highway_breakable_container_models_vertex_list_2"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_vertex_list_3!.data:0xc9d58",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_radical_highway_breakable_container_models_vertex_list_3"
+    },
+    {
+      "symbol": "radical_highway_breakable_container_models_vertex_list_4!.data:0xca09c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_radical_highway_breakable_container_models_vertex_list_4"
+    }
+  ]
+}

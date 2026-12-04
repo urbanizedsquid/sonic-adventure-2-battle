@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreSonicTimeSwitchFloatConstant_01!.rodata:0x290",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicTimeSwitchFloatConstant_01"
+    },
+    {
+      "symbol": "CannonsCoreSonicTimeSwitchFloatConstant_02!.rodata:0x294",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicTimeSwitchFloatConstant_02"
+    },
+    {
+      "symbol": "CannonsCoreSonicTimeSwitchFloatConstant_03!.rodata:0x298",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreSonicTimeSwitchFloatConstant_03"
+    }
+  ]
+}

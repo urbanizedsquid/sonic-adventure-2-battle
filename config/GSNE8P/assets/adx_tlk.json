@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "adxtInputBlockThresholdRatio!.sdata2:0x803b1188",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_adxtInputBlockThresholdRatio"
+    },
+    {
+      "symbol": "adxtInitialTimingError!.sdata2:0x803b1178",
+      "format": "asset:f32",
+      "name": "ASSET_adxtInitialTimingError"
+    },
+    {
+      "symbol": "adxtMillisecondsPerSecond!.sdata2:0x803b117c",
+      "format": "asset:f32",
+      "name": "ASSET_adxtMillisecondsPerSecond"
+    },
+    {
+      "symbol": "adxtPositiveResyncThresholdMs!.sdata2:0x803b1180",
+      "format": "asset:f32",
+      "name": "ASSET_adxtPositiveResyncThresholdMs"
+    },
+    {
+      "symbol": "adxtNegativeResyncThresholdMs!.sdata2:0x803b1184",
+      "format": "asset:f32",
+      "name": "ASSET_adxtNegativeResyncThresholdMs"
+    }
+  ]
+}

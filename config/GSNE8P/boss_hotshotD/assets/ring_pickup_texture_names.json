@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_ring_pickup_texture_names_signed_halfwords_1!.data:0x2f26c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_hot_shot_ring_pickup_texture_names_signed_halfwords_1"
+    },
+    {
+      "symbol": "hot_shot_item_monitor_chunk_models_vertex_commands_1!.data:0x2f304",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_hot_shot_item_monitor_chunk_models_vertex_commands_1"
+    },
+    {
+      "symbol": "hot_shot_ring_pickup_texture_names_signed_halfwords_2!.data:0x2f5f8",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_hot_shot_ring_pickup_texture_names_signed_halfwords_2"
+    },
+    {
+      "symbol": "hot_shot_item_monitor_chunk_models_vertex_commands_2!.data:0x2f75c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_hot_shot_item_monitor_chunk_models_vertex_commands_2"
+    },
+    {
+      "symbol": "hot_shot_ring_pickup_texture_names_signed_halfwords_3!.data:0x2f8d0",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_hot_shot_ring_pickup_texture_names_signed_halfwords_3"
+    },
+    {
+      "symbol": "hot_shot_item_monitor_chunk_models_vertex_commands_3!.data:0x2fa84",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_hot_shot_item_monitor_chunk_models_vertex_commands_3"
+    }
+  ]
+}

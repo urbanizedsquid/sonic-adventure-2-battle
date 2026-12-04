@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_05_model_vertex_stream!.data:0xc0424",
+      "format": "asset:Fields_R_u32_u16_u16_A55_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_streams"
+    },
+    {
+      "symbol": "mad_space_chain_enemy_chunk_object_05_model_polygon_stream!.data:0xc0048",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_chain_enemy_linked_mid_model_vertex_streams_polygon"
+    }
+  ]
+}

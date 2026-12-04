@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "advertiseMenuDrawUnitScale!.rodata:0x28",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_rodata_28"
+    },
+    {
+      "symbol": "advertiseDrawZero!.rodata:0x30",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_rodata_30"
+    }
+  ]
+}

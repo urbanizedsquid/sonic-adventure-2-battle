@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "BulletGCCollision!.data:0xc447c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_BulletGCCollision"
+    },
+    {
+      "symbol": "final_chase_enemy_laser_draw_flight_model_polygon_stream!.data:0xc44d8",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_lbl_40_data_C44D8"
+    },
+    {
+      "symbol": "enemy_laser_draw_flight_model_vertices!.data:0xc462c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_lbl_40_data_C462C"
+    }
+  ]
+}

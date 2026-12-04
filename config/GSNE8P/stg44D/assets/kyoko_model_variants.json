@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_kyoko_model_variants_polygons_01!.data:0x1038d0",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_mad_space_kyoko_model_variants_polygons_01"
+    },
+    {
+      "symbol": "mad_space_kyoko_model_variants_polygons_02!.data:0x103f4c",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_mad_space_kyoko_model_variants_polygons_02"
+    },
+    {
+      "symbol": "mad_space_kyoko_model_variants_polygons_03!.data:0x104204",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_mad_space_kyoko_model_variants_polygons_03"
+    },
+    {
+      "symbol": "mad_space_kyoko_model_variants_polygons_04!.data:0x104564",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_mad_space_kyoko_model_variants_polygons_04"
+    },
+    {
+      "symbol": "mad_space_kyoko_model_variants_vertices_01!.data:0x103b30",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_mad_space_kyoko_model_variants_vertices_01"
+    },
+    {
+      "symbol": "mad_space_kyoko_model_variants_vertices_02!.data:0x104070",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_mad_space_kyoko_model_variants_vertices_02"
+    },
+    {
+      "symbol": "mad_space_kyoko_model_variants_vertices_03!.data:0x104340",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mad_space_kyoko_model_variants_vertices_03"
+    },
+    {
+      "symbol": "mad_space_kyoko_model_variants_vertices_04!.data:0x1046ac",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mad_space_kyoko_model_variants_vertices_04"
+    }
+  ]
+}

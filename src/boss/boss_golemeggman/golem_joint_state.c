@@ -1,0 +1,16 @@
+#include <include/boss/boss_golem/eggman_parts_private.h>
+
+task *egg_golem_eggman_golem_joint_state_task_3[3];
+NJS_MATRIX egg_golem_eggman_golem_joint_state_matrix_3[9];
+NJS_MATRIX egg_golem_eggman_golem_joint_state_matrix_2[9];
+NJS_POINT3 egg_golem_eggman_golem_joint_state_points_3;
+NJS_POINT3 egg_golem_eggman_golem_joint_state_points_2;
+NJS_POINT3 egg_golem_eggman_golem_joint_state_points_1;
+task *egg_golem_eggman_golem_joint_state_task_2[9];
+task *egg_golem_eggman_golem_joint_state_task_1;
+NJS_MATRIX egg_golem_eggman_golem_joint_state_matrix_1;
+f32 egg_golem_eggman_golem_joint_state_float_values_3;
+f32 egg_golem_eggman_golem_joint_state_float_values_2;
+f32 egg_golem_eggman_golem_joint_state_float_values_1;
+int egg_golem_eggman_golem_joint_state_signed_words;
+Boss *egg_golem_eggman_golem;

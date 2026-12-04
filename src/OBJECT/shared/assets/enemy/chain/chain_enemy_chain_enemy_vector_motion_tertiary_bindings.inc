@@ -1,0 +1,5 @@
+#include "src/STAGE/stg24_eternal_engine/assets/chain_enemy_vector_motion_tertiary.inc"
+#include "src/STAGE/stg24_eternal_engine/assets/transform_motion_model.inc"
+#include "src/OBJECT/shared/assets/enemy/chain/chain_enemy_object.inc"
+#include "src/STAGE/stg24_eternal_engine/assets/chain_enemy_fragment_motions.inc"
+#include "src/STAGE/stg24_eternal_engine/assets/chain_enemy_fragment_models.inc"

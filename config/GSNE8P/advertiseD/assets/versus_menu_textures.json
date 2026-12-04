@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "Mode2pvsBg0TextureName!.data:0x3ebc",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg0TextureName"
+    },
+    {
+      "symbol": "Mode2pvsBg1TextureName!.data:0x3edc",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg1TextureName"
+    },
+    {
+      "symbol": "Mode2pvsBg2TextureName!.data:0x3efc",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg2TextureName"
+    },
+    {
+      "symbol": "Mode2pvsBg3TextureName!.data:0x3f1c",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg3TextureName"
+    },
+    {
+      "symbol": "Mode2pvsBg4TextureName!.data:0x3f3c",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg4TextureName"
+    },
+    {
+      "symbol": "Mode2pvsBg5TextureName!.data:0x3f5c",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg5TextureName"
+    },
+    {
+      "symbol": "Mode2pvsBg6TextureName!.data:0x3f7c",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg6TextureName"
+    },
+    {
+      "symbol": "Mode2pvsBg7TextureName!.data:0x3f9c",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsBg7TextureName"
+    },
+    {
+      "symbol": "Mode2pvsButtonAllITextureName!.data:0x3d30",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsButtonAllITextureName"
+    },
+    {
+      "symbol": "Mode2pvsButtonAllTextureName!.data:0x3d10",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsButtonAllTextureName"
+    },
+    {
+      "symbol": "Mode2pvsButtonTextureName!.data:0x3cf0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsButtonTextureName"
+    },
+    {
+      "symbol": "Mode2pvsChrAddTextureName!.data:0x3d70",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsChrAddTextureName"
+    },
+    {
+      "symbol": "Mode2pvsChrCosTextureName!.data:0x3d90",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsChrCosTextureName"
+    },
+    {
+      "symbol": "Mode2pvsChrTextureName!.data:0x3d50",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsChrTextureName"
+    },
+    {
+      "symbol": "Mode2pvsDarkTextureName!.data:0x3b70",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsDarkTextureName"
+    },
+    {
+      "symbol": "Mode2pvsHeroTextureName!.data:0x3b90",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsHeroTextureName"
+    },
+    {
+      "symbol": "Mode2pvsNumbersTextureName!.data:0x3db0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsNumbersTextureName"
+    },
+    {
+      "symbol": "Mode2pvsSelectDarkTextureName!.data:0x3bb0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsSelectDarkTextureName"
+    },
+    {
+      "symbol": "Mode2pvsSelectHeroTextureName!.data:0x3bd0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsSelectHeroTextureName"
+    },
+    {
+      "symbol": "Mode2pvsSpr0TextureName!.data:0x3bf0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsSpr0TextureName"
+    },
+    {
+      "symbol": "Mode2pvsStgselEITextureName!.data:0x3c50",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsStgselEITextureName"
+    },
+    {
+      "symbol": "Mode2pvsStgselETextureName!.data:0x3c30",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsStgselETextureName"
+    },
+    {
+      "symbol": "Mode2pvsStgselITextureName!.data:0x3c70",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsStgselITextureName"
+    },
+    {
+      "symbol": "Mode2pvsStgselTextureName!.data:0x3c10",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsStgselTextureName"
+    },
+    {
+      "symbol": "Mode2pvsStgselTitleTextureName!.data:0x3c90",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsStgselTitleTextureName"
+    },
+    {
+      "symbol": "Mode2pvsTitleTextureName!.data:0x3cb0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsTitleTextureName"
+    },
+    {
+      "symbol": "Mode2pvsYajirusiTextureName!.data:0x3cd0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Mode2pvsYajirusiTextureName"
+    },
+    {
+      "symbol": "advertise_versus_menu_textures_texture_animation_values!.data:0x4024",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:102",
+      "name": "ASSET_advertise_versus_menu_textures_texture_animation_values"
+    }
+  ]
+}

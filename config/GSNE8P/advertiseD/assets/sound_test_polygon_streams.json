@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_sound_test_scene_lighting!.data:0x9e760",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_advertise_sound_test_scene_lighting"
+    },
+    {
+      "symbol": "soundTestTrackCatalog!.data:0xa1708",
+      "format": "asset:Fields_R_s32_s32_s32_s32_E:111",
+      "name": "ASSET_soundTestTrackCatalog"
+    },
+    {
+      "symbol": "advertise_sound_test_scene_texture_animation_values!.data:0xa0bc8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:144",
+      "name": "ASSET_advertise_sound_test_scene_texture_animation_values"
+    },
+    {
+      "symbol": "advertise_sound_test_scene_model_polygons!.data:0x9eaf4",
+      "format": "asset:Sint16:1083",
+      "name": "ASSET_advertise_sound_test_scene_model_polygons"
+    },
+    {
+      "symbol": "soundTestGroup0TrackIds!.data:0xa1df8",
+      "format": "asset:Sint32:15",
+      "name": "ASSET_lbl_91_data_A1DF8"
+    },
+    {
+      "symbol": "soundTestGroup1TrackIds!.data:0xa1e34",
+      "format": "asset:Sint32:41",
+      "name": "ASSET_lbl_91_data_A1E34"
+    },
+    {
+      "symbol": "soundTestGroup2TrackIds!.data:0xa1ed8",
+      "format": "asset:Sint32:22",
+      "name": "ASSET_lbl_91_data_A1ED8"
+    },
+    {
+      "symbol": "soundTestGroup3TrackIds!.data:0xa1f30",
+      "format": "asset:Sint32:13",
+      "name": "ASSET_lbl_91_data_A1F30"
+    },
+    {
+      "symbol": "soundTestGroup4TrackIds!.data:0xa1f64",
+      "format": "asset:Sint32:6",
+      "name": "ASSET_lbl_91_data_A1F64"
+    },
+    {
+      "symbol": "soundTestGroup5TrackIds!.data:0xa1f7c",
+      "format": "asset:Sint32:8",
+      "name": "ASSET_lbl_91_data_A1F7C"
+    },
+    {
+      "symbol": "advertise_sound_test_scene_vertices!.data:0x9f36c",
+      "format": "asset:CnkNormalStream256",
+      "name": "ASSET_advertise_sound_test_scene_vertices"
+    }
+  ]
+}

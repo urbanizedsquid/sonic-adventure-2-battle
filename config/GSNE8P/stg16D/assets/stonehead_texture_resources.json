@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_stonehead_texture_resources_chunk_model_polygon_list!.data:0x75c58",
+      "format": "asset:Sint16:666",
+      "name": "ASSET_wild_canyon_stonehead_texture_resources_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_stonehead_texture_resources_vertex_list!.data:0x7618c",
+      "format": "asset:CnkDiffuseStream85",
+      "name": "ASSET_wild_canyon_stonehead_texture_resources_vertex_list"
+    }
+  ]
+}

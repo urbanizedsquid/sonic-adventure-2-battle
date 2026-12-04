@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "LargeTitleBarExecutorTaskName!.data:0x78",
+      "format": "asset:u8:22",
+      "name": "ASSET_LargeTitleBarExecutorTaskName"
+    }
+  ]
+}

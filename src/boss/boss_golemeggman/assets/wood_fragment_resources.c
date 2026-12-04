@@ -1,0 +1,65 @@
+#include "assets/Boss_GolemED/wood_fragment_resources.inc"
+
+#include <common/wood_container.h>
+
+extern NJS_TEXLIST shared_breakable_container_models_texture_list_1;
+extern NJS_TEXLIST shared_breakable_container_models_texture_list_2;
+extern NJS_TEXLIST shared_breakable_container_models_texture_list_3;
+extern NJS_CNK_MODEL shared_breakable_container_models_chunk_model_1;
+extern NJS_CNK_MODEL shared_breakable_container_models_chunk_model_2;
+extern NJS_CNK_MODEL shared_breakable_container_models_chunk_model_3;
+
+NJS_TEXLIST *egg_golem_eggman_wood_fragment_resources_texture_lists[5] = {
+#include "assets/Boss_GolemED/egg_golem_eggman_wood_fragment_resources_texture_lists.inc"
+    egg_golem_eggman_wood_fragment_resources_texture_lists_fields_0(&wood_container_texture_list, &shared_breakable_container_models_texture_list_1, &shared_breakable_container_models_texture_list_2, &shared_breakable_container_models_texture_list_3),
+};
+
+WoodFragmentSpec wood_container_resource_descriptor[3] = {
+#include "assets/Boss_GolemED/wood_container_resource_descriptor.inc"
+    { wood_container_resource_descriptor_fields_0(&shared_breakable_container_models_texture_list_1, &shared_breakable_container_models_chunk_model_1) },
+    { wood_container_resource_descriptor_fields_1(&shared_breakable_container_models_texture_list_2, &shared_breakable_container_models_chunk_model_2) },
+    { wood_container_resource_descriptor_fields_2(&shared_breakable_container_models_texture_list_3, &shared_breakable_container_models_chunk_model_3) },
+};
+
+ModelRenderInfo wood_container_render_bindings[4] = {
+#include "assets/Boss_GolemED/wood_container_word_values.inc"
+    { wood_container_word_values_fields_0(&wood_container_texture_list, NULL) },
+    { wood_container_word_values_fields_1(&shared_breakable_container_models_texture_list_1, NULL) },
+    { wood_container_word_values_fields_2(&shared_breakable_container_models_texture_list_2, NULL) },
+    { wood_container_word_values_fields_3(&shared_breakable_container_models_texture_list_3, NULL) },
+};
+
+CCL_INFO wood_container_collision_shapes[1] = {
+ASSET_wood_container_collision_shapes
+};
+
+char RingPlacementTaskName[] __attribute__((aligned(4))) = "Ring";
+
+/* Use the shared placement target geometry with the arena texture registry. */
+#define PlacementTargetBaseAccentSikake02128TextureName egg_golem_eggman_sikake_02_128_label_5
+#define PlacementTargetBaseSikake5164TextureName egg_golem_eggman_sikake_51_64_label
+#define PlacementTargetBaseTextureNames PlacementTargetBaseTextures_texture_names
+#define shared_placement_target_models_signed_halfwords_1 eggmanGolemPlacementTargetBasePolygons
+#define shared_placement_target_models_cnk_normal_stream72_records eggmanGolemPlacementTargetBaseNormalVertices
+#define placementTargetBaseChunkModel eggmanGolemPlacementTargetBaseModel
+#define PlacementTargetSikake5232TextureName egg_golem_eggman_sikake_52_32_label
+#define shared_placement_target_models_texture_names_copy_2 egg_golem_eggman_shared_placement_target_models_texture_names_copy_2
+#define shared_placement_target_texture_list eggmanGolemPlacementTargetSikake52TextureList
+#define PlacementTargetAccentTextureNames PlacementTargetAccentTextures_texture_names
+#define shared_placement_target_models_signed_halfwords_2 eggmanGolemPlacementTargetAccentPolygons
+#define shared_placement_target_models_cnk_diffuse_stream60_records eggmanGolemPlacementTargetAccentDiffuseVertices
+#define shared_placement_target_models_texture_names_copy_4 egg_golem_eggman_shared_placement_target_models_texture_names_copy_4
+#define sky_rail_placement_target_models_texture_list_table egg_golem_eggman_placement_target_models_texture_list_table
+#include "src/OBJECT/shared/assets/terrain/placement/placement_target_chunk_models.inc"
+
+#include "common/model_render_info.h"
+
+NJS_TEXLIST *sky_rail_placement_target_models_texture_list_table[5] = {
+    &PlacementTargetBaseTextures, &PlacementTargetFlareTextures,
+    &PlacementTargetAccentTextures, &shared_placement_target_texture_list, NULL,
+};
+
+ModelRenderInfo PlacementTargetGinjaModels = {
+#include "assets/Boss_GolemED/PlacementTargetGinjaModels.inc"
+    PlacementTargetGinjaModels_fields_0(&PlacementTargetBaseTextures, NULL)
+};

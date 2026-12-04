@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_collision_shapes_02!.data:0x120f3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_golem_child_collision_shapes_02"
+    },
+    {
+      "symbol": "golem_child_unsigned_word!.data:0x120f9c",
+      "format": "asset:u32",
+      "name": "ASSET_golem_child_unsigned_word"
+    },
+    {
+      "symbol": "cannons_core_eggman_composite_enemy_collision_angles!.data:0x12100c",
+      "format": "asset:Angle:9",
+      "name": "ASSET_cannons_core_eggman_composite_enemy_collision_angles"
+    },
+    {
+      "symbol": "cannons_core_eggman_composite_enemy_collision_vectors!.data:0x120fa0",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_cannons_core_eggman_composite_enemy_collision_vectors"
+    },
+    {
+      "symbol": "golem_child_points!.data:0x121044",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_golem_child_points"
+    }
+  ]
+}

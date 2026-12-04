@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_sikake_25_chunk_models_signed_halfwords!.data:0xb4e44",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_white_jungle_sikake_25_chunk_models_signed_halfwords"
+    },
+    {
+      "symbol": "white_jungle_sikake_25_chunk_models_vertex_list!.data:0xb527c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_white_jungle_sikake_25_chunk_models_vertex_list"
+    }
+  ]
+}

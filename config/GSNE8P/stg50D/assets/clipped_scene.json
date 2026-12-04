@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpace2pClippedSceneFloatValues_01!.rodata:0x148",
+      "format": "asset:float:1",
+      "name": "ASSET_MadSpace2pClippedSceneFloatValues_01"
+    },
+    {
+      "symbol": "MadSpace2pClippedSceneFloatValues_02!.rodata:0x14c",
+      "format": "asset:float:1",
+      "name": "ASSET_MadSpace2pClippedSceneFloatValues_02"
+    }
+  ]
+}

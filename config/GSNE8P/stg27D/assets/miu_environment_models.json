@@ -1,0 +1,299 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_1!.data:0x56dc0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_1"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_10!.data:0x57d74",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_10"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_15!.data:0x580fc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_15"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_20!.data:0x587f4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_20"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_6!.data:0x5731c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_6"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_9!.data:0x57a3c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_9"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_1!.data:0x56e20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_1"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_10!.data:0x57de0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_10"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_21!.data:0x58b20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_21"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_22!.data:0x58ca0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_22"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_11!.data:0x58094",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_11"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_12!.data:0x580e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_12"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_13!.data:0x580ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_13"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_14!.data:0x580f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_14"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_16!.data:0x5878c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_16"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_17!.data:0x587dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_17"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_18!.data:0x587e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_18"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_19!.data:0x587ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_19"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_2!.data:0x572b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_2"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_21!.data:0x58ad0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_21"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_22!.data:0x58c50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_22"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_3!.data:0x57304",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_3"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_4!.data:0x5730c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_4"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_5!.data:0x57314",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_5"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_7!.data:0x579e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_7"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_ginja_materials_8!.data:0x57a34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_environment_models_ginja_materials_8"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_points_1!.data:0x56d10",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_lost_colony_miu_environment_models_points_1"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_points_4!.data:0x57cc4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_lost_colony_miu_environment_models_points_4"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_points_7!.data:0x58a40",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_lost_colony_miu_environment_models_points_7"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_points_8!.data:0x58bc0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_lost_colony_miu_environment_models_points_8"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_1!.data:0x56d70",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_1"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_4!.data:0x57d24",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_4"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_7!.data:0x58a80",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_7"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_8!.data:0x58c00",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_8"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_unsigned_words_1!.data:0x58a70",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_lost_colony_miu_environment_models_unsigned_words_1"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_unsigned_words_2!.data:0x58bf0",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_lost_colony_miu_environment_models_unsigned_words_2"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_vectors_1!.data:0x56d40",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_lost_colony_miu_environment_models_vectors_1"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_vectors_4!.data:0x57cf4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_lost_colony_miu_environment_models_vectors_4"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_11!.data:0x58120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_11"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_12!.data:0x58140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_12"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_13!.data:0x58180",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_13"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_14!.data:0x581c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_14"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_15!.data:0x58200",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_15"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_16!.data:0x58800",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_16"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_17!.data:0x588a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_17"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_18!.data:0x588e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_18"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_19!.data:0x58920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_19"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_2!.data:0x57340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_2"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_20!.data:0x58960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_20"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_3!.data:0x57380",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_3"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_4!.data:0x573a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_4"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_5!.data:0x57440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_5"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_6!.data:0x57480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_6"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_7!.data:0x57a60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_7"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_8!.data:0x57a80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_8"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_bytes_9!.data:0x57b00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_miu_environment_models_bytes_9"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_points_5!.data:0x57e6c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_lost_colony_miu_environment_models_points_5"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_texcoords_5!.data:0x57fbc",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_lost_colony_miu_environment_models_texcoords_5"
+    },
+    {
+      "symbol": "lost_colony_miu_environment_models_vectors_5!.data:0x57f14",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_lost_colony_miu_environment_models_vectors_5"
+    }
+  ]
+}

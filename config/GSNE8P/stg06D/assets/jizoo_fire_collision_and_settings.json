@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_collision_shape_collision_shapes_1!.data:0x4dd10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_sky_rail_collision_shape_collision_shapes_1"
+    },
+    {
+      "symbol": "sky_rail_collision_shape_collision_shapes_2!.data:0x4dd9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sky_rail_collision_shape_collision_shapes_2"
+    },
+    {
+      "symbol": "sky_rail_create_jizoo_fire_particle_float_three!.data:0x4dd94",
+      "format": "asset:f32",
+      "name": "ASSET_sky_rail_create_jizoo_fire_particle_float_three"
+    },
+    {
+      "symbol": "sky_rail_jizoo_fire_velocity_spread!.data:0x4dd90",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_4DD90"
+    },
+    {
+      "symbol": "sky_rail_jizoo_fire_initial_size_variation!.data:0x4dd8c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_4DD8C"
+    },
+    {
+      "symbol": "sky_rail_jizoo_fire_initial_size!.data:0x4dd88",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_4DD88"
+    },
+    {
+      "symbol": "sky_rail_jizoo_fire_vertical_acceleration!.data:0x4dd98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_4DD98"
+    },
+    {
+      "symbol": "sky_rail_collision_shape_vectors_1!.data:0x4dd70",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sky_rail_collision_shape_vectors_1"
+    },
+    {
+      "symbol": "sky_rail_collision_shape_vectors_2!.data:0x4dd7c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sky_rail_collision_shape_vectors_2"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "RingTriggerTaskName!.data:0xaed98",
+      "format": "asset:u8:5",
+      "name": "ASSET_RingTriggerTaskName"
+    }
+  ]
+}

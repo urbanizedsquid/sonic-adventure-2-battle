@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_rh011_model_geometry_materials!.data:0x61174",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_rh011_model_geometry_materials"
+    },
+    {
+      "symbol": "mission_street_rh011_model_geometry_meshes_1_display_list!.data:0x611e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_street_rh011_model_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "mission_street_rh011_model_geometry_model_vertex_arrays_2_components!.data:0x61094",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_mission_street_rh011_model_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "mission_street_rh011_model_points!.data:0x60fa4",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_mission_street_rh011_model_points"
+    },
+    {
+      "symbol": "mission_street_rh011_model_textures!.data:0x610e4",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mission_street_rh011_model_textures"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_golem_child_chunk_model_polygon_commands!.data:0x11a9a4",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lbl_37_data_11A9A4"
+    },
+    {
+      "symbol": "cannons_core_rouge_composite_enemy_model_vertex_commands!.data:0x11aaa4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_rouge_composite_enemy_model_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_ring_pickup_models_chunk_model_1_polygon_list!.data:0x5370c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_king_boom_boo_ring_pickup_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_ring_pickup_models_chunk_model_2_polygon_list!.data:0x53a98",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_king_boom_boo_ring_pickup_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_ring_pickup_models_chunk_model_3_polygon_list!.data:0x53d70",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_king_boom_boo_ring_pickup_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_ring_pickup_models_vertex_list_1!.data:0x537a4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_king_boom_boo_ring_pickup_models_vertex_list_1"
+    },
+    {
+      "symbol": "king_boom_boo_ring_pickup_models_vertex_list_2!.data:0x53bfc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_king_boom_boo_ring_pickup_models_vertex_list_2"
+    },
+    {
+      "symbol": "king_boom_boo_ring_pickup_models_vertex_list_3!.data:0x53f24",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_king_boom_boo_ring_pickup_models_vertex_list_3"
+    }
+  ]
+}

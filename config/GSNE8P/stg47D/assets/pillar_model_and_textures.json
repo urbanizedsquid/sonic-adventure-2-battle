@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_pillar_model_and_textures_signed_halfwords!.data:0x57ef4",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_shared_pillar_model_and_textures_signed_halfwords"
+    },
+    {
+      "symbol": "shared_pillar_model_and_textures_cnk_diffuse_stream44_records!.data:0x58100",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_shared_pillar_model_and_textures_cnk_diffuse_stream44_records"
+    }
+  ]
+}

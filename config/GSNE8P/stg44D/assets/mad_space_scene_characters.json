@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "EmeraldPickupCollision!.data:0x6984c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_EmeraldPickupCollision"
+    },
+    {
+      "symbol": "mad_space_emerald_spark_velocity_range!.data:0x69844",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_44_data_69844"
+    },
+    {
+      "symbol": "mad_space_emerald_spark_size!.data:0x69848",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_44_data_69848"
+    },
+    {
+      "symbol": "mad_space_emerald_path_count!.data:0x695cc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_44_data_695CC"
+    },
+    {
+      "symbol": "mad_space_emerald_pulse_rise_frames!.data:0x69814",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_44_data_69814"
+    },
+    {
+      "symbol": "mad_space_emerald_pulse_period!.data:0x69810",
+      "format": "asset:u32",
+      "name": "ASSET_mad_space_scene_character_data_unsigned_words"
+    },
+    {
+      "symbol": "mad_space_scene_34_vertices!.data:0x68ca4",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_mad_space_scene_34_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_35_vertices!.data:0x69130",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_mad_space_scene_35_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_36_vertices!.data:0x692c4",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_mad_space_scene_36_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_37_vertices!.data:0x69480",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_mad_space_scene_37_vertices"
+    },
+    {
+      "symbol": "mad_space_scene_model_13_polygons!.data:0x68b54",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_mad_space_scene_model_13_polygons"
+    },
+    {
+      "symbol": "mad_space_scene_model_14_polygons!.data:0x690e8",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_mad_space_scene_model_14_polygons"
+    },
+    {
+      "symbol": "mad_space_scene_model_15_polygons!.data:0x69274",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_mad_space_scene_model_15_polygons"
+    },
+    {
+      "symbol": "mad_space_scene_model_16_polygons!.data:0x69438",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_mad_space_scene_model_16_polygons"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_signed_halfword_17!.data:0xff010",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_chain_enemy_signed_halfword_17"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_fragment_models_model_vertices!.data:0xff464",
+      "format": "asset:Fields_R_R_u32_u16_u16_A68_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_fragment_models_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_fragment_models_angle_keys_01!.data:0xffb20",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_fragment_models_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_fragment_models_angle_keys_02!.data:0xffb50",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_fragment_models_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_fragment_models_angle_keys_03!.data:0xffb80",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_fragment_models_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_fragment_models_vectors_01!.data:0xffc0c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_fragment_models_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_fragment_models_vectors_02!.data:0xfff3c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_fragment_models_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_fragment_models_vectors_03!.data:0x10026c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_fragment_models_vectors_03"
+    }
+  ]
+}

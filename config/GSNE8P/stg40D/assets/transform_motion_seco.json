@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_transform_motion_secondary_shape!.data:0xecf14",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_transform_motion_secondary_shape"
+    },
+    {
+      "symbol": "final_chase_transform_motion_secondary_shape_01!.data:0xed244",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_transform_motion_secondary_shape_01"
+    },
+    {
+      "symbol": "final_chase_transform_motion_secondary_shape_02!.data:0xed574",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_final_chase_transform_motion_secondary_shape_02"
+    }
+  ]
+}

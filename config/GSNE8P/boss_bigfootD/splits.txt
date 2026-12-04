@@ -1,0 +1,944 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+boss_bigfootD/assets/ground_enemy_variant_one.c:
+	.data start:0x00092CA0 end:0x00094608 align:8
+
+boss_bigfootD/assets/ground_enemy_variant_two.c:
+	.data start:0x00094608 end:0x00096490 align:8
+
+
+
+
+boss_bigfootD/assets/timed_burst_models.c:
+	.data start:0x00088928 end:0x0008A850 align:8
+
+
+boss_bigfootD/assets/render_objects.c:
+	.data start:0x000807E0 end:0x00082EF4 align:32
+
+
+
+
+boss_bigfootD/assets/shouko_textures_and_chunk_models.c:
+	.data start:0x000AFE98 end:0x000B3138 align:8
+
+
+
+boss_bigfootD/assets/movable_switch_models.c:
+	.data start:0x0007A940 end:0x0007D7A8 align:32
+
+boss_bigfootD/assets/scene_chunk_models.c:
+	.data start:0x00076C80 end:0x0007A850 align:32
+
+
+boss_bigfootD/assets/sikake_01_geometry.c:
+	.data start:0x00054688 end:0x00055FB0 align:8
+
+boss_bigfootD/assets/bunchin_models.c:
+	.data start:0x00049200 end:0x0004A4D8 align:32
+
+boss_bigfootD/assets/upgrade_item_model.c:
+	.data start:0x000584B0 end:0x00059700 align:8
+
+boss_bigfootD/assets/sikake_01_models.c:
+	.data start:0x00083080 end:0x00084028 align:8
+
+STAGE/boss_bigfoot/attachment_projectile.c:
+	.data start:0x000871D0 end:0x00087F28 align:8
+	.bss        start:0x00000C80 end:0x00000C84 align:8
+	.text       start:0x0003DEEC end:0x0003EE8C
+	.rodata     start:0x00001490 end:0x000014E8
+
+boss_bigfootD/assets/sikake_17_models.c:
+	.data start:0x00072F60 end:0x00075358 align:32
+
+boss_bigfootD/assets/ginja_geometry.c:
+	.data start:0x00016EE0 end:0x00025594 align:32
+
+boss_bigfootD/assets/ginja_scene_assets.c:
+	.data       start:0x00028080 end:0x0003E787 align:32
+
+
+
+# Ninja model, motion, and resource definitions.
+boss_bigfootD/assets/scene_resources.c:
+	.data start:0x0004ED90 end:0x000545A8 align:8
+
+
+
+
+boss_bigfootD/assets/omochao_models.c:
+	.data start:0x0006E0A0 end:0x00072D30 align:32
+
+
+
+
+boss_bigfootD/grobo_texture_registry.c:
+	.data       start:0x000C2D18 end:0x000C2E58 align:8
+
+
+boss_bigfootD/hud_item_texture_registry.c:
+	.data       start:0x00046078 end:0x000462B3 align:8
+
+boss/bigfoot/particle_texture_list.c:
+	.data       start:0x00045E58 end:0x00046050 align:8
+
+boss/bigfoot/phase_particle_settings.c:
+	.data       start:0x00082EF8 end:0x00083080 align:8
+
+boss_bigfootD/assets/boss_gauge_textures.c:
+	.data       start:0x000C18C8 end:0x000C1A30 align:8
+
+STAGE/boss_bigfoot/ghost_enemy.c:
+	.data start:0x000B3A10 end:0x000BDE58 align:8
+	.text       start:0x0004EDF0 end:0x00051AA0
+	.rodata     start:0x00001A88 end:0x00001B3C
+	.bss        start:0x00002D20 end:0x00002D24 align:8
+
+boss/bigfoot/tsuchi_yama_texture.c:
+	.data       start:0x00046A70 end:0x00046B08 align:8
+
+boss/bigfoot/activation_trail_texture.c:
+	.data       start:0x00046B08 end:0x00046B68 align:8
+
+
+
+
+
+
+
+boss/bigfoot/title_and_effect_textures.c:
+	.data       start:0x000C3908 end:0x000C3DB8 align:8
+
+
+boss/bigfoot/rocket_thrust_particles.c:
+	.data       start:0x000465F0 end:0x00046748 align:8
+
+boss/bigfoot/snow_particle_settings.c:
+	.data       start:0x000467A8 end:0x00046900 align:8
+
+boss/bigfoot/randomized_splash_particles.c:
+	.data       start:0x00046900 end:0x00046A38 align:8
+
+
+boss/bigfoot/grobo_texture_names.c:
+	.data       start:0x000C2C10 end:0x000C2D18 align:8
+
+
+boss/bigfoot/spring_texture_list.c:
+	.data       start:0x00046B80 end:0x00048470 align:32
+
+
+boss/bigfoot/bunchin_auxiliary_textures.c:
+	.data       start:0x0004A598 end:0x0004A5F8 align:8
+
+
+
+
+
+
+
+boss/bigfoot/ring_particle_texture_bindings.c:
+	.data       start:0x000464D8 end:0x000465F0 align:8
+
+
+
+
+boss/bigfoot/placement_registry_with_trigger_state.c:
+	.bss        start:0x000005C8 end:0x00000C10 align:8
+
+boss/bigfoot/capture_registry_storage.c:
+	.bss        start:0x00000168 end:0x00000570 align:8
+
+
+boss/bigfoot/spring_player_platform_textures_models_and_collision.c:
+	.data       start:0x00084080 end:0x00085D28 align:32
+
+
+boss/bigfoot/fragment_collapse_resources.c:
+	.data       start:0x00075358 end:0x00075400 align:8
+
+
+
+boss/bigfoot/chao_pipe_settings.c:
+	.data       start:0x0004B0B0 end:0x0004B0F4 align:8
+
+boss_bigfootD/object_messenger_resources.c:
+	.data       start:0x00072F08 end:0x00072F48 align:8
+
+STAGE/boss_bigfoot/launcher_with_collision_presets.c:
+	.text       start:0x000319F0 end:0x00033654
+	.rodata     start:0x000010A0 end:0x00001138
+	.data       start:0x0007A850 end:0x0007A938 align:8
+
+
+
+boss/bigfoot/scene_mesh_bindings.c:
+	.data       start:0x0000ACC0 end:0x00016EC4 align:32
+
+
+
+
+boss/bigfoot/spark_particle_settings.c:
+	.data       start:0x000462B8 end:0x00046348 align:8
+
+boss/bigfoot/opacity_collision_settings.c:
+	.data       start:0x00080750 end:0x000807E0 align:8
+
+
+
+
+
+
+
+
+
+
+
+boss/bigfoot/movable_switch_settings.c:
+	.data       start:0x0007D7A8 end:0x0007D860 align:8
+
+STAGE/boss_bigfoot/enemy_shouko.c:
+	.data start:0x000B3138 end:0x000B3A10 align:8
+	.text       start:0x0004C780 end:0x0004EDF0
+	.rodata     start:0x000019F8 end:0x00001A88
+
+
+
+STAGE/boss_bigfoot/ai_enemy.c:
+	.data       start:0x00099CD8 end:0x000A98C0 align:8
+	.text       start:0x00046FD4 end:0x00049A80
+	.rodata     start:0x00001870 end:0x00001948
+	.bss        start:0x00002CD8 end:0x00002D10 align:8
+
+
+
+boss/bigfoot/attachment_and_shrinking_settings.c:
+	.data       start:0x00087F28 end:0x00087FE8 align:8
+
+
+boss/bigfoot/placement_target_settings.c:
+	.data       start:0x0004DEE0 end:0x0004DF28 align:8
+
+
+boss_bigfootD/assets/motion_table.c:
+	.rodata     start:0x00000000 end:0x000001E8 align:8
+
+boss/big_foot/boss_actor.c:
+	.text       start:0x00000000 end:0x00006434
+	.rodata     start:0x000001E8 end:0x000004FC align:8
+	.data       start:0x00000000 end:0x00000388 align:8
+	.bss        start:0x00000000 end:0x00000144 align:8
+
+
+boss/bigfoot/stage_setup.c:
+	.data       start:0x00025E80 end:0x00027FF4 align:8
+	.text       start:0x00006434 end:0x000066BC
+	.bss        start:0x00000148 end:0x0000014C align:8
+
+STAGE/boss_bigfoot/arena_bounds.c:
+	.text       start:0x000066BC end:0x000067F4
+	.rodata     start:0x00000500 end:0x00000510
+
+boss/bigfoot/camera_flare_trail.c:
+	.text       start:0x000067F4 end:0x00006F54
+	.rodata     start:0x00000510 end:0x00000530
+
+boss_bigfootD/positional_sound.c:
+	.text       start:0x00006F54 end:0x000070F8
+	.rodata     start:0x00000530 end:0x00000538
+	.bss        start:0x00000150 end:0x00000154 align:8
+
+
+
+boss/bigfoot/box_runtime_data.c:
+	.data       start:0x0003E788 end:0x00044104 align:8
+
+boss/big_foot/box_dynamics.c:
+	.text       start:0x000070F8 end:0x0000BAC0
+	.rodata     start:0x00000540 end:0x00000618 align:8
+	.bss        start:0x00000158 end:0x00000160 align:8
+
+
+boss/bigfoot/object_catalog.c:
+	.text       start:0x0000BAC0 end:0x0000D2DC
+	.text       start:0x0000D2DC end:0x0000D430
+	.rodata     start:0x00000618 end:0x00000668
+
+
+common/legacy_debris.c:
+	.text       start:0x0000D430 end:0x0000E0CC
+	.rodata     start:0x00000668 end:0x000006AC
+	.bss        start:0x00000160 end:0x00000168 align:8
+
+boss/bigfoot/contact_resolution.c:
+	.text       start:0x0000E0CC end:0x000124F4
+	.rodata     start:0x000006B0 end:0x000007A4
+	.data       start:0x00044108 end:0x0004597C align:8
+
+STAGE/boss_bigfoot/region_query_with_registry.c:
+	.text       start:0x000124F4 end:0x00012620
+	.rodata     start:0x000007A8 end:0x000007B4
+	.bss        start:0x00000570 end:0x00000574 align:8
+
+boss/bigfoot/blended_radius_draw.c:
+	.text       start:0x00012620 end:0x000126E8
+	.rodata     start:0x000007B8 end:0x000007C0
+
+boss/bigfoot/common/ef_crash3d_core.c:
+	.text       start:0x000126E8 end:0x00014884
+	.rodata     start:0x000007C0 end:0x0000082C
+	.data       start:0x00045DB8 end:0x00045E20 align:8
+	.bss        start:0x00000580 end:0x00000588 align:8
+
+STAGE/boss_bigfoot/earth_shake.c:
+	.text       start:0x00014884 end:0x00014E4C
+	.rodata     start:0x00000830 end:0x00000858
+	.data       start:0x00045E20 end:0x00045E58 align:8
+	.bss        start:0x00000588 end:0x0000058C align:8
+
+common/falling_particle.c:
+	.text       start:0x00014E4C end:0x000150A8
+	.rodata     start:0x00000858 end:0x00000880
+
+STAGE/boss_bigfoot/flash_manager.c:
+	.text       start:0x000150A8 end:0x000157DC
+	.rodata     start:0x00000880 end:0x000008B8
+	.data       start:0x00046050 end:0x00046074 align:8
+
+common/item_icons.c:
+	.text       start:0x000157DC end:0x00016250
+	.rodata     start:0x000008B8 end:0x00000900
+
+common/spark_particle.c:
+	.text       start:0x00016250 end:0x0001655C
+	.rodata     start:0x00000900 end:0x00000928
+
+STAGE/boss_bigfoot/ring_seed_effect.c:
+	.text       start:0x0001655C end:0x00016C04
+	.rodata     start:0x00000928 end:0x00000944
+	.bss        start:0x00000590 end:0x00000598 align:8
+	.data start:0x00046348 end:0x00046368 align:8
+
+
+# request83: flutter lifecycle and radial emitter; exact code/RO; styles stay external.
+
+STAGE/boss_bigfoot/flutter_particle.c:
+	.text       start:0x00016C04 end:0x000174BC
+	.rodata     start:0x00000948 end:0x00000990
+	.data       start:0x00046368 end:0x00046418 align:8
+
+
+
+
+STAGE/boss_bigfoot/static_collision_tasks.c:
+	.text       start:0x000174BC end:0x000177B0
+	.rodata     start:0x00000990 end:0x00000998
+	.data       start:0x00046418 end:0x000464D8 align:8
+
+common/sine_particle.c:
+	.text       start:0x000177B0 end:0x00017E18
+	.rodata     start:0x00000998 end:0x000009CC
+
+common/drift_particle.c:
+	.text       start:0x00017E18 end:0x000185E8
+	.rodata     start:0x000009D0 end:0x00000A0C
+
+STAGE/boss_bigfoot/collision_marker.c:
+	.text       start:0x000185E8 end:0x00018758
+	.data       start:0x00046748 end:0x000467A8
+
+common/snow_particle.c:
+	.text       start:0x00018758 end:0x00019170
+	.rodata     start:0x00000A10 end:0x00000A50
+
+common/randomized_particle.c:
+	.text       start:0x00019170 end:0x00019594
+	.rodata     start:0x00000A50 end:0x00000A7C
+
+# request83: four-callback lifecycle and its typed texture/runtime globals.
+# Retail DATA has a 28-byte texture prefix followed immediately by runtime floats.
+# RO/BSS end alignment is implicit; no padding objects. W5 boss-full-tu-joins.
+boss_bigfootD/six_point_particle.c:
+	.text       start:0x00019594 end:0x00019D9C
+	.rodata     start:0x00000A80 end:0x00000AA4
+	.data       start:0x00046A38 end:0x00046A70
+	.bss        start:0x00000598 end:0x000005A4
+
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00019D9C end:0x00019F58
+	.rodata     start:0x00000AA8 end:0x00000AD0
+
+common/drifting_particle.c:
+	.text       start:0x00019F58 end:0x0001A308
+	.rodata     start:0x00000AD0 end:0x00000B00
+
+STAGE/boss_bigfoot/stage_message_files.c:
+	.text       start:0x0001A308 end:0x0001A4AC
+	.data start:0x00046B68 end:0x00046B75 align:8
+
+
+boss_bigfootD/triple_spring.c:
+	.text       start:0x0001A4AC end:0x0001A948
+	.rodata     start:0x00000B00 end:0x00000B1C
+
+STAGE/boss_bigfoot/dash_pad_cached_model.c:
+	.text       start:0x0001A948 end:0x0001ADD0
+	.rodata     start:0x00000B20 end:0x00000B3C
+	.data       start:0x00048470 end:0x000484B0 align:8
+	.bss        start:0x000005A8 end:0x000005AC align:8
+
+boss/common/mobile_land_repeat.c:
+	.text       start:0x0001ADD0 end:0x0001AE6C
+	.text       start:0x0001AE6C end:0x0001B2F0
+	.rodata     start:0x00000B40 end:0x00000B5C
+
+
+
+STAGE/boss_bigfoot/bunchin.c:
+	.text       start:0x0001B2F0 end:0x0001B4EC
+	.text       start:0x0001B4EC end:0x0001C948
+	.rodata     start:0x00000B60 end:0x00000BA4
+	.data       start:0x0004A4D8 end:0x0004A598 align:8
+	.bss        start:0x000005B0 end:0x000005B4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001C948 end:0x0001CCFC
+	.rodata     start:0x00000BA8 end:0x00000BC8
+
+boss/bigfoot/iron_container.c:
+	.text       start:0x0001CCFC end:0x0001D914
+	.rodata     start:0x00000BC8 end:0x00000C10
+	.bss        start:0x000005B8 end:0x000005BC align:8
+
+STAGE/boss_bigfoot/wood_container.c:
+	.text       start:0x0001D914 end:0x0001E758
+	.rodata     start:0x00000C10 end:0x00000C64
+	.bss        start:0x000005C0 end:0x000005C4 align:8
+
+common/ring_placement.c:
+	.text       start:0x0001E758 end:0x0001F0A8
+	.rodata     start:0x00000C68 end:0x00000C7C
+
+common/placement_target.c:
+	.text       start:0x0001F0A8 end:0x0001FACC
+	.rodata     start:0x00000C80 end:0x00000CA0
+
+
+
+boss/bigfoot/particle_texture_registry.c:
+	.text       start:0x0001FACC end:0x000204A0
+	.rodata     start:0x00000CA0 end:0x00000CD0
+	.data       start:0x0004DF28 end:0x0004DFA4
+
+STAGE/boss_bigfoot/emerald.c:
+	.text       start:0x000204A0 end:0x000232B0
+	.rodata     start:0x00000CD0 end:0x00000D28
+	.bss        start:0x00000C10 end:0x00000C14 align:8
+	.data       start:0x0004DFA8 end:0x0004ED90 align:8
+
+
+
+STAGE/boss_bigfoot/goal_ring_sorted_display.c:
+	.text       start:0x000232B0 end:0x000245CC
+	.rodata     start:0x00000D28 end:0x00000D80
+	.bss        start:0x00000C18 end:0x00000C1C align:8
+	.data       start:0x000545A8 end:0x00054688 align:8
+
+STAGE/boss_bigfoot/rotating_platform.c:
+	.text       start:0x000245CC end:0x00025138
+	.rodata     start:0x00000D80 end:0x00000DA8
+	.data       start:0x00055FF0 end:0x000560D4 align:8
+	.bss        start:0x00000C20 end:0x00000C24 align:8
+
+STAGE/boss_bigfoot/ground_item_controller.c:
+	.text       start:0x00025138 end:0x000262E0
+	.rodata     start:0x00000DA8 end:0x00000DE0
+	.bss        start:0x00000C28 end:0x00000C2C align:8
+
+
+
+
+boss/bigfoot/item_monitor_dispatch.c:
+	.text       start:0x000262E0 end:0x00026E5C
+	.data       start:0x000570C0 end:0x00057B58 align:8
+	.rodata     start:0x00000DE0 end:0x00000E18
+
+
+STAGE/boss_bigfoot/floating_reward_with_grants.c:
+	.text       start:0x00026F88 end:0x00027C58
+	.data       start:0x00057B58 end:0x000584B0
+	.rodata     start:0x00000E20 end:0x00000E64
+
+common/floating_reward.c:
+	.text       start:0x00026E5C end:0x00026F88
+	.rodata     start:0x00000E18 end:0x00000E1C
+
+
+
+STAGE/boss_bigfoot/upgrade_item.c:
+	.text       start:0x00027C58 end:0x00029DA8
+	.rodata     start:0x00000E68 end:0x00000ED8
+	.data       start:0x0006DC90 end:0x0006E0A0 align:8
+	.bss        start:0x00000C30 end:0x00000C38 align:8
+
+STAGE/stg38_cannonscoreknuckles/omochao.c:
+	.text       start:0x0002A4CC end:0x0002EC0C
+	.rodata     start:0x00000ED8 end:0x00000FBC
+	.data       start:0x00072D30 end:0x00072F08
+
+STAGE/boss_bigfoot/fragment_collapse.c:
+	.text       start:0x0002EC0C end:0x0002F6D8
+	.rodata     start:0x00000FC0 end:0x00001008
+	.bss        start:0x00000C48 end:0x00000C50 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x0002F734 end:0x000319F0
+	.rodata     start:0x00001008 end:0x000010A0
+	.data       start:0x00075400 end:0x00076C80
+	.bss        start:0x00000C50 end:0x00000C60
+
+
+common/switch_movable.c:
+	.text       start:0x00033654 end:0x000350F8
+	.rodata     start:0x00001138 end:0x000011C8
+
+common/object_kind_shadow.c:
+	.text       start:0x00035304 end:0x00035580
+	.rodata     start:0x000011C8 end:0x000011E4
+
+boss/common/movable_task_lifecycle.c:
+	.text       start:0x00035580 end:0x000358CC
+	.data       start:0x0007D8C0 end:0x0007DAA0 align:8
+
+
+
+
+
+
+
+boss_bigfootD/assets/savepoint_models.c:
+	.data start:0x0007DAA0 end:0x0007FDB0 align:8
+
+STAGE/boss_bigfoot/savepoint.c:
+	.text       start:0x000358CC end:0x0003695C
+	.rodata     start:0x000011E8 end:0x0000121C
+	.data       start:0x0007FDB0 end:0x0007FDFC
+	.bss        start:0x00000C60 end:0x00000C64 align:8
+
+common/opacity_chunk_task/opacity_chunk.c:
+	.text       start:0x0003695C end:0x00036B8C
+	.rodata     start:0x00001220 end:0x00001224
+
+
+boss_bigfootD/soap_switch.c:
+	.text       start:0x00036B8C end:0x00036D78
+
+OBJECT/o_spring.c:
+	.text       start:0x00036D78 end:0x00037E9C
+	.rodata     start:0x00001228 end:0x00001284
+	.bss        start:0x00000C68 end:0x00000C6C
+
+common/phase_particle.c:
+	.text       start:0x00037E9C end:0x000391F0
+	.rodata     start:0x00001288 end:0x000012E4
+
+boss/bigfoot/bouncing_switch_dispatch.c:
+	.text       start:0x000391F0 end:0x00039268
+
+
+STAGE/boss_bigfoot/bouncing_switch.c:
+	.text       start:0x00039268 end:0x0003A5AC
+	.rodata     start:0x000012E8 end:0x00001368
+	.data start:0x00084028 end:0x00084074 align:8
+
+
+common/switch_state_utilities.c:
+	.text       start:0x0003A5AC end:0x0003A814
+
+STAGE/boss_bigfoot/spring_player_platform.c:
+	.text       start:0x0003A814 end:0x0003BD5C
+	.rodata     start:0x00001368 end:0x000013C8
+	.data       start:0x00085D28 end:0x00085D6C
+	.bss        start:0x00000C70 end:0x00000C74 align:8
+
+
+common/chunk_prop.c:
+	.text       start:0x0003BD5C end:0x0003BEBC
+	.rodata     start:0x000013C8 end:0x000013CC
+
+common/streak.c:
+	.text       start:0x0003BEBC end:0x0003C470
+	.rodata     start:0x000013D0 end:0x000013F8
+
+
+STAGE/boss_bigfoot/enemy_bomb.c:
+	.text       start:0x0003C470 end:0x0003DEEC
+	.rodata     start:0x000013F8 end:0x0000148C
+	.data start:0x000862D8 end:0x000871D0 align:8
+	.bss        start:0x00000C78 end:0x00000C7C align:8
+
+
+
+
+
+STAGE/boss_bigfoot/shrinking_sprite_with_texture_task.c:
+	.text       start:0x0003EE8C end:0x0003F3FC
+	.rodata     start:0x000014E8 end:0x00001528
+	.bss        start:0x00000C88 end:0x00000C8C align:8
+
+STAGE/boss_bigfoot/enemy_bullet.c:
+	.text       start:0x0003F3FC end:0x00040164
+	.rodata     start:0x00001528 end:0x0000156C
+	.data start:0x00087FE8 end:0x00088354 align:8
+	.bss        start:0x00000C90 end:0x00000C94 align:8
+
+STAGE/boss_bigfoot/enemy_laser.c:
+	.text       start:0x00040164 end:0x00040CD4
+	.rodata     start:0x00001570 end:0x000015A8
+	.bss        start:0x00000C98 end:0x00000C9C align:8
+
+
+
+STAGE/boss_bigfoot/fade_sprite.c:
+	.text       start:0x00040CD4 end:0x00041440
+	.rodata     start:0x000015A8 end:0x0000163C
+	.bss        start:0x00000CA0 end:0x00002CAC align:8
+
+STAGE/boss_bigfoot/timed_burst_texture_state.c:
+	.text       start:0x00041440 end:0x000429B0
+	.rodata     start:0x00001640 end:0x000016FC
+	.data       start:0x0008A850 end:0x0008A88B
+	.bss        start:0x00002CB0 end:0x00002CB4 align:8
+
+
+
+STAGE/boss_bigfoot/kumi_enemy.c:
+	.data start:0x0008A890 end:0x00092C9C align:8
+	.text       start:0x000429B0 end:0x00044EF8
+	.rodata     start:0x00001700 end:0x0000179C
+	.bss        start:0x00002CB8 end:0x00002CCC align:8
+
+
+
+STAGE/boss_bigfoot/textured_ground_enemy.c:
+	.data start:0x00096490 end:0x00099CD4 align:8
+	.text       start:0x00044EF8 end:0x00046FD4
+	.rodata     start:0x000017A0 end:0x00001870
+	.bss        start:0x00002CD0 end:0x00002CD8 align:8
+
+
+
+
+
+
+STAGE/boss_bigfoot/golem_child.c:
+	.text       start:0x00049A80 end:0x0004C780
+	.rodata     start:0x00001948 end:0x000019F8
+	.data start:0x000A98C0 end:0x000AFE98 align:8
+	.bss        start:0x00002D10 end:0x00002D18 align:8
+
+
+
+
+
+
+
+STAGE/boss_bigfoot/kyoko_enemy.c:
+	.data start:0x000BDE58 end:0x000C18C4 align:8
+	.text       start:0x00051AA0 end:0x00053F00
+	.rodata     start:0x00001B40 end:0x00001C00
+	.bss        start:0x00002D28 end:0x00002D2C align:8
+
+
+STAGE/boss_bigfoot/boss_gauge_config.c:
+	.text       start:0x0005409C end:0x00054A00
+	.rodata     start:0x00001C00 end:0x00001C68
+	.data       start:0x000C1A30 end:0x000C1A60 align:8
+
+boss/bigfoot/camera_position.c:
+	.text       start:0x00054A00 end:0x00054A34
+
+boss/bigfoot/omochao_hint.c:
+	.text       start:0x00054A34 end:0x00054AF0
+	.rodata     start:0x00001C68 end:0x00001C70
+
+STAGE/boss_bigfoot/voice_sequence.c:
+	.text       start:0x00054AF0 end:0x00054EF8
+	.data start:0x000C1A60 end:0x000C1AFD align:8
+
+
+
+STAGE/boss_bigfoot/aircraft_effect_sprite.c:
+	.text       start:0x00054EF8 end:0x0005543C
+	.rodata     start:0x00001C70 end:0x00001CF0
+
+boss/bigfoot/distance_camera_shake.c:
+	.text       start:0x0005543C end:0x0005553C
+	.rodata     start:0x00001CF0 end:0x00001CFC
+
+boss/bigfoot/boss_aim.c:
+	.text       start:0x0005553C end:0x00055E58
+	.text       start:0x00055E58 end:0x00056094
+	.data start:0x000C1B00 end:0x000C23F8 align:8
+	.rodata     start:0x00001D00 end:0x00001D80
+
+
+
+
+
+boss/bigfoot/endpoint_beam.c:
+	.text       start:0x00056094 end:0x00056B9C
+	.rodata     start:0x00001D80 end:0x00001E04
+	.data       start:0x000C23F8 end:0x000C26B8 align:8
+
+STAGE/boss_bigfoot/grobo_beam_particles.c:
+	.text       start:0x00056B9C end:0x00057198
+	.rodata     start:0x00001E08 end:0x00001E3C
+	.data       start:0x000C26B8 end:0x000C26CC align:8
+
+STAGE/boss_bigfoot/grobo_particle_placement.c:
+	.text       start:0x00057198 end:0x000573A0
+	.rodata     start:0x00001E40 end:0x00001E58
+	.data       start:0x000C26D0 end:0x000C270E align:8
+
+boss/bigfoot/grobo_collision_damage.c:
+	.text       start:0x000573F8 end:0x00057494
+
+boss/bigfoot/particle_placement.c:
+	.text       start:0x00057494 end:0x00057618
+	.rodata     start:0x00001E58 end:0x00001E78
+
+
+STAGE/boss_bigfoot/grobo_missile_behavior.c:
+	.text       start:0x00057618 end:0x00058914
+	.rodata     start:0x00001E78 end:0x00001F98
+	.data start:0x000C2710 end:0x000C277F align:8
+
+common/grobo_missile_particles.c:
+	.text       start:0x00058914 end:0x000589D0
+
+STAGE/shared/boss_collision_attachment.c:
+	.text       start:0x000589D0 end:0x00058DB4
+	.rodata     start:0x00001F98 end:0x0000202C
+
+boss/bigfoot/aircraft_loop_sound_update.c:
+	.text       start:0x00058DB4 end:0x00058F58
+	.rodata     start:0x00002030 end:0x00002048
+
+common/aircraft_loop_sound_reset.c:
+	.text       start:0x00058F58 end:0x00058F6C
+
+boss/bigfoot/aircraft_loop_sound_start.c:
+	.text       start:0x00058F6C end:0x00059024
+
+boss/bigfoot/aircraft_loop_sound.c:
+	.text       start:0x00059024 end:0x0005909C
+	.rodata     start:0x00002048 end:0x00002050
+
+
+
+
+boss/bigfoot/glyph_display.c:
+	.text       start:0x0005909C end:0x00059EB0
+	.text       start:0x00059EB0 end:0x0005A038
+	.rodata     start:0x00002050 end:0x00002128
+	.data       start:0x000C3DB8 end:0x000C3EB0 align:8
+
+boss/bigfoot/boss_sound_bank.c:
+	.text       start:0x0005A038 end:0x0005A068
+	.rodata start:0x00002128 end:0x000021D0 align:8
+	.data start:0x000C3EB0 end:0x000C3EBD align:8
+
+
+boss_bigfootD/stage_services.c:
+	.text       start:0x00029DA8 end:0x0002A4CC
+
+# Parent-owned collision lifecycle.
+STAGE/boss_bigfoot/switch_movable.c:
+	.text        start:0x000350F8 end:0x00035304
+	.data       start:0x0007D860 end:0x0007D8C0 align:8
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x0002F6D8 end:0x0002F734
+
+boss_bigfootD/task_work.c:
+	.text       start:0x00053F00 end:0x0005409C
+
+
+
+
+
+
+STAGE/boss_bigfoot/assets/bombfire_model.c:
+	.data       start:0x00045980 end:0x00045DB4 align:8
+
+STAGE/boss_bigfoot/assets/sikake_01_15_models.c:
+	.data       start:0x0004A5F8 end:0x0004B0B0 align:8
+
+
+
+
+common/grobo_collision_reset.c:
+	.text       start:0x000573A0 end:0x000573F8
+
+
+
+
+
+
+
+
+
+
+
+boss_bigfootD/assets/grobo_missile_models.c:
+	.data start:0x000C2E58 end:0x000C3906 align:8
+
+boss_bigfootD/assets/bunchin_variant_models.c:
+	.data       start:0x0004BEA0 end:0x0004DEE0 align:32
+
+boss_bigfootD/assets/bunchin_stage_textures.c:
+	.data       start:0x0004B100 end:0x0004BE88 align:32
+
+boss_bigfootD/assets/opacity_chunk_model.c:
+	.data       start:0x0007FE00 end:0x00080750 align:8
+
+
+boss_bigfootD/assets/ginja_vertex_and_mesh_data.c:
+	.data       start:0x000003A0 end:0x0000ACB8 align:32
+
+
+
+
+
+boss_bigfootD/assets/grobo_missile_chunk_models.c:
+	.data       start:0x000C2780 end:0x000C2C0E align:8
+
+boss_bigfootD/assets/dash_pad_linked_models.c:
+	.data       start:0x000484B0 end:0x000491E8 align:8
+
+
+
+
+
+
+boss_bigfootD/assets/proximity_reward_base_models.c:
+	.data       start:0x000560E0 end:0x000570BD align:32
+
+
+boss_bigfootD/assets/arena_chunk_models.c:
+	.data       start:0x00085D70 end:0x000862D5 align:8
+
+boss_bigfootD/assets/shockwave_material_and_polygon_commands.c:
+	.data       start:0x00059700 end:0x0006DC90 align:8
+
+boss_bigfootD/assets/laser_chunk_model_and_texture.c:
+	.data       start:0x000885C0 end:0x00088928 align:8
+
+
+
+
+boss_bigfootD/assets/enemy_shot_meshes.c:
+	.data start:0x00088358 end:0x000885C0 align:8
+
+
+boss_bigfootD/assets/additional_stage_texture_names.c:
+	.data start:0x00027FF8 end:0x0002806C align:8
+
+boss_bigfootD/assets/arena_land_table.c:
+	.data start:0x00025598 end:0x00025E7F align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+boss_bigfootD/assets/sikake_texture_and_render_settings.c:
+	.data start:0x00055FB0 end:0x00055FF0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+boss_bigfootD/assets/object_fog_state.c:
+	.bss        start:0x00000578 end:0x0000057C align:8
+
+
+
+
+
+
+
+
+
+
+
+
+boss_bigfootD/assets/omochao_actor_state.c:
+	.bss        start:0x00000C38 end:0x00000C48 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+boss_bigfootD/assets/shouko_texture_state.c:
+	.bss        start:0x00002D18 end:0x00002D1C align:8
+
+
+
+
+
+
+
+
+
+
+
+boss_bigfootD/assets/aircraft_loop_sound_state.c:
+	.bss        start:0x00002D30 end:0x00002D34 align:8
+
+
+boss_bigfootD/assets/box_collision_dimensions.c:
+	.rodata     start:0x00000538 end:0x00000540 align:8

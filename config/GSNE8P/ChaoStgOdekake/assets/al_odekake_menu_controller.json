@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "AL_OdekakeMenuMasterTaskName!.data:0x1508",
+      "format": "asset:u8:21",
+      "name": "ASSET_AL_OdekakeMenuMasterTaskName"
+    }
+  ]
+}

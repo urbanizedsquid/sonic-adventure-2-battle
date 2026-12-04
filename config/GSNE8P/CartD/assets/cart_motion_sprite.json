@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cart_cart_motion_sprite_positions!.data:0x3c08",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cart_cart_motion_sprite_positions"
+    }
+  ]
+}

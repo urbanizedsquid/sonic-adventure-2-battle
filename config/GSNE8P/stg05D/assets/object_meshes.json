@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_1!.data:0x92328",
+      "format": "asset:Sint16:277",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_object_meshes_signed_halfwords_2!.data:0x92878",
+      "format": "asset:Sint16:829",
+      "name": "ASSET_shared_object_meshes_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_1!.data:0x92554",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_shared_object_meshes_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_object_meshes_vertex_commands_2!.data:0x92ef4",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_shared_object_meshes_vertex_commands_2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_mesh_materials!.data:0x193bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays_colors_01!.data:0x1935c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays_positions!.data:0x1932c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays_uvs_02!.data:0x1936c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_01_vertex_arrays_uvs_02"
+    }
+  ]
+}

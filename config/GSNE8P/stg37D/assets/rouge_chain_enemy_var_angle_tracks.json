@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_signed_halfword_14!.data:0xfbeb4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_chain_enemy_signed_halfword_14"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_15!.data:0xfc6fc",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_chain_enemy_signed_halfword_15"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_16!.data:0xfcf1c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_chain_enemy_signed_halfword_16"
+    },
+    {
+      "symbol": "cannons_core_rouge_chain_enemy_chunk_model_04_vertex_stream!.data:0xfc220",
+      "format": "asset:Fields_R_R_u32_u16_u16_A72_R_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_type"
+    },
+    {
+      "symbol": "cannons_core_rouge_chain_enemy_chunk_model_05_vertex_stream!.data:0xfca58",
+      "format": "asset:Fields_R_R_u32_u16_u16_A74_R_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_type_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_lbl_37_data_fd2_ac_type!.data:0xfd2ac",
+      "format": "asset:Fields_R_R_u32_u16_u16_A58_R_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_ac_type"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_01!.data:0xfb4bc",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_02!.data:0xfb52c",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_03!.data:0xfb58c",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_04!.data:0xfb798",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_05!.data:0xfb8a8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_06!.data:0xfb9b8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_06"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_07!.data:0xfbac8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_07"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_08!.data:0xfbbd8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_08"
+    },
+    {
+      "symbol": "cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_09!.data:0xfbce8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_rouge_rouge_chain_enemy_variant_motions_angle_keys_09"
+    }
+  ]
+}

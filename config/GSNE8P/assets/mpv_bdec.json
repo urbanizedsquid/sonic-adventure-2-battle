@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "default_intra_quantization!.rodata:0x8017a218",
+      "format": "asset:u8:64",
+      "name": "ASSET_default_intra_quantization"
+    },
+    {
+      "symbol": "mpegInitialBlockMasks!.rodata:0x8017a1b8",
+      "format": "asset:s16:16",
+      "name": "ASSET_mpegInitialBlockMasks"
+    },
+    {
+      "symbol": "zigzag_to_sequence!.rodata:0x8017a1d8",
+      "format": "asset:s8:64",
+      "name": "ASSET_zigzag_to_sequence"
+    }
+  ]
+}

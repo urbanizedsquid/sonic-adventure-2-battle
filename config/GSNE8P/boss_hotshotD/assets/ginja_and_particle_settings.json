@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "bouncingSwitchDetailPolygonCommands!.data:0x5b204",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_ginja_and_particle_settings_polygon_list_1"
+    },
+    {
+      "symbol": "bouncingSwitchDetailNormalVertices!.data:0x5b2c4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_ginja_and_particle_settings_vertex_commands_1"
+    }
+  ]
+}

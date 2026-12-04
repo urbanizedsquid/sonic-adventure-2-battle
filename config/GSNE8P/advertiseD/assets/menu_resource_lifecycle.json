@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "menuPathProjectionCameraYOffset!.rodata:0x860",
+      "format": "asset:f32",
+      "name": "ASSET_menuPathProjectionCameraYOffset"
+    }
+  ]
+}

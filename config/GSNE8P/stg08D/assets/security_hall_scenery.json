@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_security_hall_scenery_collision_shapes!.data:0x34594",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_security_hall_security_hall_scenery_collision_shapes"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_materials_1!.data:0x3379c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_materials_1"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_materials_2!.data:0x337ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_materials_2"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_materials_3!.data:0x337f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_materials_3"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_materials_4!.data:0x33a90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_materials_4"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_materials_5!.data:0x33ae0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_materials_5"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_meshes_2_1_display_list!.data:0x33b00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_meshes_2_2_display_list!.data:0x33b20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_chunk_model_1_polygon_list!.data:0x33bdc",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_security_hall_security_hall_scenery_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_chunk_model_2_polygon_list!.data:0x340bc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_security_hall_security_hall_scenery_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_chunk_model_3_polygon_list!.data:0x34284",
+      "format": "asset:Sint16:118",
+      "name": "ASSET_security_hall_security_hall_scenery_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_meshes_1_1_display_list!.data:0x33800",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_meshes_1_2_display_list!.data:0x338c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_meshes_1_3_display_list!.data:0x339e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_geometry_object_model_vertex_arrays_2_components!.data:0x33328",
+      "format": "asset:Uint32:107",
+      "name": "ASSET_security_hall_security_hall_scenery_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_points!.data:0x32e24",
+      "format": "asset:NJS_POINT3:107",
+      "name": "ASSET_security_hall_security_hall_scenery_points"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_textures!.data:0x334d4",
+      "format": "asset:NJS_TEX:162",
+      "name": "ASSET_security_hall_security_hall_scenery_textures"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_vertex_list_1!.data:0x33d58",
+      "format": "asset:CnkDiffuseStream50",
+      "name": "ASSET_security_hall_security_hall_scenery_vertex_list_1"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_vertex_list_2!.data:0x3417c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_security_hall_security_hall_scenery_vertex_list_2"
+    },
+    {
+      "symbol": "security_hall_security_hall_scenery_vertex_list_3!.data:0x34370",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_security_hall_security_hall_scenery_vertex_list_3"
+    }
+  ]
+}

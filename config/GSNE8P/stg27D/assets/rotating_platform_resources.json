@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "rotating_platform_collision_shapes!.data:0x7e5b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_rotating_platform_collision_shapes"
+    },
+    {
+      "symbol": "rotatingPlatformCenterShadowScale!.data:0x7e670",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformCenterShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformEndShadowScale!.data:0x7e674",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformEndShadowScale"
+    },
+    {
+      "symbol": "rotatingPlatformParticleScalar!.data:0x7e678",
+      "format": "asset:f32",
+      "name": "ASSET_rotatingPlatformParticleScalar"
+    },
+    {
+      "symbol": "lost_colony_rotating_platform_resources_signed_halfwords_2!.data:0x7df18",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_lost_colony_rotating_platform_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "lost_colony_rotating_platform_resources_vertex_list_2!.data:0x7df50",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_rotating_platform_resources_vertex_list_2"
+    },
+    {
+      "symbol": "rotating_platform_vectors_01!.data:0x7e67c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_01"
+    },
+    {
+      "symbol": "rotating_platform_vectors_02!.data:0x7e688",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_rotating_platform_vectors_02"
+    },
+    {
+      "symbol": "lost_colony_rotating_platform_resources_signed_halfwords_1!.data:0x7cc88",
+      "format": "asset:Sint16:898",
+      "name": "ASSET_lost_colony_rotating_platform_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "lost_colony_rotating_platform_resources_signed_halfwords_3!.data:0x7e004",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_lost_colony_rotating_platform_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "lost_colony_rotating_platform_resources_vertex_list_1!.data:0x7d38c",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_lost_colony_rotating_platform_resources_vertex_list_1"
+    },
+    {
+      "symbol": "lost_colony_rotating_platform_resources_vertex_list_3!.data:0x7e2c4",
+      "format": "asset:CnkNormalStream27",
+      "name": "ASSET_lost_colony_rotating_platform_resources_vertex_list_3"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x68154",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x68158",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0x67a54",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0x67a58",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "securityhall_kdasiba_solids_and_effects_float_value!.data:0x68104",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_68104"
+    },
+    {
+      "symbol": "security_hall_emit_solid_motion_fragments_float_one_1!.data:0x680fc",
+      "format": "asset:f32",
+      "name": "ASSET_security_hall_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "security_hall_emit_solid_motion_fragments_float_one_2!.data:0x68100",
+      "format": "asset:f32",
+      "name": "ASSET_security_hall_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "security_hall_kdasiba_solids_and_effects_collision_shapes_1!.data:0x67f1c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_security_hall_kdasiba_solids_and_effects_collision_shapes_1"
+    },
+    {
+      "symbol": "security_hall_kdasiba_solids_and_effects_collision_shapes_2!.data:0x6800c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_security_hall_kdasiba_solids_and_effects_collision_shapes_2"
+    },
+    {
+      "symbol": "security_hall_kdasiba_solids_and_effects_harmonics_1!.data:0x67ed4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_security_hall_kdasiba_solids_and_effects_harmonics_1"
+    },
+    {
+      "symbol": "security_hall_kdasiba_solids_and_effects_harmonics_2!.data:0x67eec",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_security_hall_kdasiba_solids_and_effects_harmonics_2"
+    },
+    {
+      "symbol": "security_hall_kdasiba_solids_and_effects_harmonics_3!.data:0x67f04",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_security_hall_kdasiba_solids_and_effects_harmonics_3"
+    },
+    {
+      "symbol": "security_hall_kdasiba_solids_and_effects_chunk_model_polygon_list!.data:0x67aa0",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_security_hall_kdasiba_solids_and_effects_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "security_hall_kdasiba_solids_and_effects_vertex_list!.data:0x67c60",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_security_hall_kdasiba_solids_and_effects_vertex_list"
+    }
+  ]
+}

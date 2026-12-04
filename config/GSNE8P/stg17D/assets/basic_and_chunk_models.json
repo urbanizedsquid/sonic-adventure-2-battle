@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_basic_and_chunk_models_materials_2!.data:0x8724c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_basic_and_chunk_models_materials_2"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_model_2_meshes_1_indices!.data:0x87260",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_mission_street_basic_and_chunk_models_model_2_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_points_2!.data:0x872c8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mission_street_basic_and_chunk_models_points_2"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_textures_5!.data:0x87280",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_mission_street_basic_and_chunk_models_textures_5"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_vectors_2!.data:0x87328",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mission_street_basic_and_chunk_models_vectors_2"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_materials_1!.data:0x86d24",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_mission_street_basic_and_chunk_models_materials_1"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_model_1_meshes_1_indices!.data:0x86d74",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_mission_street_basic_and_chunk_models_model_1_meshes_1_indices"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_model_1_meshes_2_indices!.data:0x86de8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_and_chunk_models_model_1_meshes_2_indices"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_model_1_meshes_3_indices!.data:0x86df4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_mission_street_basic_and_chunk_models_model_1_meshes_3_indices"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_model_1_meshes_4_indices!.data:0x86e10",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_mission_street_basic_and_chunk_models_model_1_meshes_4_indices"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_points_1!.data:0x86f7c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_mission_street_basic_and_chunk_models_points_1"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_textures_1!.data:0x86e1c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_mission_street_basic_and_chunk_models_textures_1"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_textures_2!.data:0x86ed4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_mission_street_basic_and_chunk_models_textures_2"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_textures_3!.data:0x86ee4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_mission_street_basic_and_chunk_models_textures_3"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_textures_4!.data:0x86f0c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_mission_street_basic_and_chunk_models_textures_4"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_vectors_1!.data:0x870b4",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_mission_street_basic_and_chunk_models_vectors_1"
+    },
+    {
+      "symbol": "mission_street_basic_and_chunk_models_vertex_list!.data:0x86a60",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_mission_street_basic_and_chunk_models_vertex_list"
+    }
+  ]
+}

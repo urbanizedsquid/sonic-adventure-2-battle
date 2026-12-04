@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "dct_version!.rodata:0x8017a108",
+      "format": "asset:u8:50",
+      "name": "ASSET_dct_version"
+    }
+  ]
+}

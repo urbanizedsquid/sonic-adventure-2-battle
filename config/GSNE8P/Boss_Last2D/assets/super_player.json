@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2SuperPlayerBossColorReference!.data:0x3eb2c",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A49_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_BossLast2SuperPlayerBossColorReference"
+    },
+    {
+      "symbol": "BossLast2SuperPlayerCollisionShapes!.data:0x3fc78",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_BossLast2SuperPlayerCollisionShapes"
+    },
+    {
+      "symbol": "BossLast2SuperPlayerFloatConstant!.rodata:0x538",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2SuperPlayerFloatConstant"
+    },
+    {
+      "symbol": "finalhazardPlayerHorizontalLimitRadius!.data:0x3fff0",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardPlayerHorizontalLimitRadius"
+    },
+    {
+      "symbol": "finalhazardPlayerCeilingY!.data:0x3fff4",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardPlayerCeilingY"
+    },
+    {
+      "symbol": "finalhazardPlayerFloorY!.data:0x3fff8",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardPlayerFloorY"
+    },
+    {
+      "symbol": "finalhazardPlayerMaxX!.data:0x3fffc",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardPlayerMaxX"
+    },
+    {
+      "symbol": "finalhazardPlayerSonicSwitchZ!.data:0x40000",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardPlayerSonicSwitchZ"
+    },
+    {
+      "symbol": "finalhazardPlayerShadowSwitchZ!.data:0x40004",
+      "format": "asset:f32",
+      "name": "ASSET_finalhazardPlayerShadowSwitchZ"
+    },
+    {
+      "symbol": "finalhazardSuperSonicActions!.data:0x3ee48",
+      "format": "asset:Fields_R_u16_u16_u16_s16_f32_f32_E:110",
+      "name": "ASSET_finalhazardSuperSonicActions"
+    },
+    {
+      "symbol": "finalhazardSuperShadowActions!.data:0x3f528",
+      "format": "asset:Fields_R_u16_u16_u16_s16_f32_f32_E:117",
+      "name": "ASSET_finalhazardSuperShadowActions"
+    },
+    {
+      "symbol": "boss_last2_last_boss2_game_players_manager_executor_name!.data:0x40030",
+      "format": "asset:u8:36",
+      "name": "ASSET_boss_last2_last_boss2_game_players_manager_executor_name"
+    },
+    {
+      "symbol": "BossLast2SuperPlayerPositions!.data:0x3ffe4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_BossLast2SuperPlayerPositions"
+    },
+    {
+      "symbol": "BossLast2SuperPlayerModel_polygons!.data:0x3e280",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_lbl_89_data_3E280"
+    },
+    {
+      "symbol": "boss_last2_super_player_models_vertex_commands_02!.data:0x3e504",
+      "format": "asset:CnkDiffuseStream64",
+      "name": "ASSET_boss_last2_super_player_models_vertex_commands_02"
+    },
+    {
+      "symbol": "finalHazardSuperPlayerUvAnimationKeys!.data:0x3e960",
+      "format": "asset:Sint16:212",
+      "name": "ASSET_lbl_89_data_3E960"
+    }
+  ]
+}

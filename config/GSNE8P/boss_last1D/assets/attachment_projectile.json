@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_attachment_projectile_halfwords_3!.data:0xef318",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_86_data_EF318"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_12!.data:0xef5e4",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_boss_last1_scene_vertices_12"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_timed_burst_halfwords!.data:0x1a7b28",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_lbl_30_data_10AAC8"
+    },
+    {
+      "symbol": "shared_timed_burst_models_signed_halfwords_7!.data:0x1a6a38",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_shared_timed_burst_models_signed_halfwords_7"
+    },
+    {
+      "symbol": "TimedBurstModel_vertex_commands!.data:0x1a70b4",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_shared_timed_burst_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "shared_timed_burst_models_chunk_models_vertex_commands!.data:0x1a7c10",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_shared_timed_burst_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "metal_harbor_timed_burst_models_timed_burst_uv_program_records!.data:0x1a7f34",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_metal_harbor_timed_burst_models_timed_burst_uv_program_records"
+    },
+    {
+      "symbol": "metal_harbor_timed_burst_models_chunk_model_polygons!.data:0x1a64e8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_metal_harbor_timed_burst_models_chunk_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_timed_burst_models_chunk_model_vertices!.data:0x1a6714",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_metal_harbor_timed_burst_models_chunk_model_vertices"
+    }
+  ]
+}

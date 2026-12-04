@@ -1,0 +1,74 @@
+; The GameCube OS resets the DSP with this 128-byte program in main memory.
+; The memory scan and mailbox handshake follow the initialization sequence in
+; the Dolphin GameCube DSP User's Manual, section "Initialization".
+; https://github.com/dolphin-emu/dolphin/blob/44a1e006d172b426c489581ee1c362b82438438d/docs/DSP/GameCube_DSP_Users_Manual/GameCube_DSP_Users_Manual.tex
+
+IROM_BASE:    equ 0x8000
+IROM_WORDS:   equ 0x1000
+COEF_WORDS:   equ 0x0800
+IMAGE_WORDS:  equ 64
+
+; Each hardware vector occupies two words.
+    jmp reset
+    jmp stack_exception
+    jmp reserved2
+    jmp accelerator_read_overflow
+    jmp accelerator_write_overflow
+    jmp accelerator_sample_overflow
+    jmp reserved6
+    jmp external_interrupt
+
+reset:
+    ; Disable interrupts during the reset probe.
+    sbclr #6
+    sbclr #3
+    sbclr #4
+    sbclr #5
+
+; Read the whole instruction ROM through the instruction-space load port.
+    lri $ar0, #IROM_BASE
+    lri $wr0, #0xffff
+    lri $ix0, #IROM_WORDS
+    bloop $ix0, end_irom_probe
+    ilrri $ac0.m, @$ar0
+end_irom_probe:
+    nop
+
+; Clear DRAM. The post-increment leaves AR0 at the coefficient ROM base.
+    clr $acc0
+    mrr $ar0, $ac0.m
+    loop $ix0
+    srri @$ar0, $ac0.m
+    lri $ix0, #COEF_WORDS
+    bloop $ix0, end_coef_probe
+    lrri $ac0.m, @$ar0
+end_coef_probe:
+    nop
+
+; Wait for the CPU to empty its mailbox, then signal initialization complete.
+wait_for_mailbox:
+    lr $ac0.m, @DMBH
+    andf $ac0.m, #0x8000
+    jlnz wait_for_mailbox
+    si @DMBH, #0x0054
+    si @DMBL, #0x4348
+    halt
+
+stack_exception:
+    rti
+reserved2:
+    rti
+accelerator_read_overflow:
+    rti
+accelerator_write_overflow:
+    rti
+accelerator_sample_overflow:
+    rti
+reserved6:
+    rti
+external_interrupt:
+    rti
+
+; The OS copies 128 bytes into its DSP reset work buffer.
+    org IMAGE_WORDS-1
+    nop

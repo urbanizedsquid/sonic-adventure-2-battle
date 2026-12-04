@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_mesh_materials_01!.data:0x721c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_mesh_materials_01!.data:0x74dc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_04!.data:0x7d64",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_collision_shapes_01!.data:0x8190",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_collision_shapes_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_collision_shapes_02!.data:0x821c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_collision_shapes_02"
+    },
+    {
+      "symbol": "aquatic_mine_jizoo_fire_exec_float_half!.data:0x817c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_49_data_817C"
+    },
+    {
+      "symbol": "aquaticmine_2p_particle_emitter_models_float_value!.data:0x8180",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_49_data_8180"
+    },
+    {
+      "symbol": "aquaticmine_2p_particle_emitter_models_float_value_2!.data:0x8208",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_49_data_8208"
+    },
+    {
+      "symbol": "aquaticmine_2p_particle_emitter_models_float_value_3!.data:0x820c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_49_data_820C"
+    },
+    {
+      "symbol": "aquaticmine_2p_particle_emitter_models_float_value_4!.data:0x8210",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_49_data_8210"
+    },
+    {
+      "symbol": "aquatic_mine_create_stage_emitter_particle_float_three!.data:0x8214",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_49_data_8214"
+    },
+    {
+      "symbol": "aquaticmine_2p_particle_emitter_models_float_value_5!.data:0x8218",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_49_data_8218"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_display_list!.data:0x7240",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_display_list_01!.data:0x7280",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_mesh_materials!.data:0x71cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_display_list!.data:0x7500",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_display_list_01!.data:0x7520",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_mesh_materials!.data:0x748c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_02_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials!.data:0x7cfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_01!.data:0x7d4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_02!.data:0x7d54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_03!.data:0x7d5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_vectors_04!.data:0x81f0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_vectors_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_vectors_05!.data:0x81fc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_vectors_05"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_01_vertex_arrays_normals_01!.data:0x7094",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_01_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_01_vertex_arrays_positions!.data:0x6fec",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_01_vertex_arrays_uvs_02!.data:0x713c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_02_vertex_arrays_normals_01!.data:0x739c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_02_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_02_vertex_arrays_positions!.data:0x733c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_02_vertex_arrays_uvs_02!.data:0x73fc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_02_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list!.data:0x7d80",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_01!.data:0x7ec0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_02!.data:0x7f20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_03!.data:0x7f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_04!.data:0x7fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_vertex_arrays_normals_01!.data:0x7830",
+      "format": "asset:NJS_VECTOR:47",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_vertex_arrays_positions!.data:0x75fc",
+      "format": "asset:NJS_POINT3:47",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_particle_emitter_models_03_vertex_arrays_uvs_02!.data:0x7a64",
+      "format": "asset:NJS_TEX:150",
+      "name": "ASSET_aquatic_mine_2p_particle_emitter_models_03_vertex_arrays_uvs_02"
+    }
+  ]
+}

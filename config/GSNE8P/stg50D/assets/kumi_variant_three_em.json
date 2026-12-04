@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "madspace_2p_gun_texture_chunk_models_data!.data:0xb60d0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_lbl_50_data_B60D0"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_1_models_01_model_polygons!.data:0xb61bc",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_1_models_01_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_kumi_variant_three_emitter_vertices!.data:0xb631c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_kumi_variant_three_emitter_vertices"
+    }
+  ]
+}

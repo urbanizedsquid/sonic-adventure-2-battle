@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_stg18_d_5_butterfly_origin_records!.rodata:0xa8",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_dry_lagoon_stg18_d_5_butterfly_origin_records"
+    }
+  ]
+}

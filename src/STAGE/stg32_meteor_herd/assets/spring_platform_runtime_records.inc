@@ -1,0 +1,3 @@
+#define AquaticMine2pSpringPlatformRuntimeRecordsTextureListPointers MeteorHerdObjectTextureListsTextureListValuesPointer_04
+#include "src/OBJECT/shared/assets/platform/launchers/spring_platform_runtime_records.inc"
+#undef AquaticMine2pSpringPlatformRuntimeRecordsTextureListPointers

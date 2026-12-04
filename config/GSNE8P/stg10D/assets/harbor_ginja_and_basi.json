@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_collision_shapes!.data:0x8dd2c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_collision_shapes"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_1_components!.data:0x8c844",
+      "format": "asset:NJS_POINT3:169",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_2_components!.data:0x8d030",
+      "format": "asset:Uint32:169",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_3_components!.data:0x8d2d4",
+      "format": "asset:NJS_TEX:204",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_materials!.data:0x8d644",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_materials!.data:0x8d694",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_materials!.data:0x8d69c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_materials!.data:0x8d6a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_materials!.data:0x8d6ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_materials!.data:0x8d6b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_materials!.data:0x8d6bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_display_list!.data:0x8d6e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_display_list!.data:0x8d780",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_display_list!.data:0x8d800",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_display_list!.data:0x8d940",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_display_list!.data:0x8d980",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_display_list!.data:0x8d9e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_display_list"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_display_list!.data:0x8da20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_display_list"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_ninja_materials!.data:0x8dad4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_object_model_meshes_1_indices!.data:0x8dae8",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_object_model_points!.data:0x8db44",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_object_model_points"
+    },
+    {
+      "symbol": "metal_harbor_harbor_ginja_and_basic_models_object_model_normals!.data:0x8dc04",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_metal_harbor_harbor_ginja_and_basic_models_object_model_normals"
+    }
+  ]
+}

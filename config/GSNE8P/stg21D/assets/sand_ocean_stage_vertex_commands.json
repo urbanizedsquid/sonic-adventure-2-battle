@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_fire_pedestal_signed_words!.data:0x6750c",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_fire_pedestal_signed_words"
+    },
+    {
+      "symbol": "sand_ocean_fire_pedestal_sound_range!.data:0x67510",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_67510"
+    },
+    {
+      "symbol": "sand_ocean_stage_resources_collision_shapes_4!.data:0x674dc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sand_ocean_stage_resources_collision_shapes_4"
+    }
+  ]
+}

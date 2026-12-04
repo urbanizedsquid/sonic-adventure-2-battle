@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_miu_material_animation_signed_halfwords!.data:0x99108",
+      "format": "asset:Sint16:432",
+      "name": "ASSET_metal_harbor_miu_material_animation_signed_halfwords"
+    }
+  ]
+}

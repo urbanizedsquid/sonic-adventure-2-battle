@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_attachment_models_chunk_object_model_polygon_list!.data:0x11f3d8",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_radical_highway_attachment_models_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_attachment_models_vertex_list_1!.data:0x11f74c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_radical_highway_attachment_models_vertex_list_1"
+    },
+    {
+      "symbol": "radical_highway_attachment_models_vertex_list_2!.data:0x11fd40",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_radical_highway_attachment_models_vertex_list_2"
+    },
+    {
+      "symbol": "shared_chunk_models_signed_halfwords!.data:0x11ff4c",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_chunk_models_signed_halfwords"
+    },
+    {
+      "symbol": "prison_lane_flying_enemy_models_chunk_models_1_vertex_list!.data:0x120044",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_lbl_9_data_BB274"
+    }
+  ]
+}

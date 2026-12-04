@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_timed_burst_chunk_model_1_polygons!.data:0x2592a8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_city_escape_timed_burst_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "city_escape_timed_burst_chunk_model_1_vertices!.data:0x2594d4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_city_escape_timed_burst_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "city_escape_timed_burst_signed_halfwords!.data:0x2597f8",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_city_escape_timed_burst_signed_halfwords"
+    },
+    {
+      "symbol": "city_escape_timed_burst_models_vertex_commands!.data:0x259e74",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_city_escape_timed_burst_models_vertex_commands"
+    },
+    {
+      "symbol": "city_escape_timed_burst_chunk_model_2_polygons!.data:0x25a8e8",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_city_escape_timed_burst_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "city_escape_timed_burst_chunk_model_2_vertices!.data:0x25a9d0",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_city_escape_timed_burst_chunk_model_2_vertices"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_short_values_04!.data:0xed930",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_boss_last1_scene_short_values_04"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_04_02!.data:0xed974",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_boss_last1_scene_vertices_04_02"
+    }
+  ]
+}

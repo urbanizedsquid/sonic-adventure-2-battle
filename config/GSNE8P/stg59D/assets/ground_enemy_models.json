@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_2p_textured_ground_enemy_data_2!.data:0x107f3c",
+      "format": "asset:Fields_R_u32_u16_u16_A22_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_ground_enemy_models_vertex_stream"
+    },
+    {
+      "symbol": "deathchamber_2p_textured_ground_enemy_halfwords_2!.data:0x107df8",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_ground_enemy_models_polygon_stream"
+    }
+  ]
+}

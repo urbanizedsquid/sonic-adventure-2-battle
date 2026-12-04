@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value_6!.data:0x42c64",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C64"
+    },
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value_5!.data:0x42c60",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C60"
+    },
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value_7!.data:0x42c68",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C68"
+    },
+    {
+      "symbol": "sand_ocean_platform_speed_rebound_factor!.data:0x42c08",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C08"
+    },
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value_4!.data:0x42c58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C58"
+    },
+    {
+      "symbol": "sand_ocean_o_dai_signed_words_4!.data:0x42c3c",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_o_dai_signed_words_4"
+    },
+    {
+      "symbol": "sand_ocean_o_dai_signed_words_5!.data:0x42c40",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_o_dai_signed_words_5"
+    },
+    {
+      "symbol": "sand_ocean_o_dai_signed_words_6!.data:0x42c44",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_o_dai_signed_words_6"
+    },
+    {
+      "symbol": "sand_ocean_o_dai_signed_words_7!.data:0x42c48",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_o_dai_signed_words_7"
+    },
+    {
+      "symbol": "sand_ocean_o_dai_signed_words_8!.data:0x42c5c",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_o_dai_signed_words_8"
+    },
+    {
+      "symbol": "sand_ocean_o_dai_unsigned_words!.data:0x42c18",
+      "format": "asset:u32",
+      "name": "ASSET_sand_ocean_o_dai_unsigned_words"
+    },
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value_8!.data:0x42d00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42D00"
+    },
+    {
+      "symbol": "sand_ocean_placement_target_projected_depth_limit!.data:0x42d04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42D04"
+    },
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value!.data:0x42c1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C1C"
+    },
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value_3!.data:0x42c38",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C38"
+    },
+    {
+      "symbol": "sand_ocean_stacked_layer_update_position_y_step!.data:0x42c34",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_stacked_layer_update_position_y_step"
+    },
+    {
+      "symbol": "sandocean_fence_models_and_collision_float_value_2!.data:0x42c20",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_42C20"
+    },
+    {
+      "symbol": "sand_ocean_stacked_layer_update_float_one!.data:0x42c24",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_stacked_layer_update_float_one"
+    },
+    {
+      "symbol": "sand_ocean_stage_collision_shapes_1!.data:0x42ba8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_sand_ocean_stage_collision_shapes_1"
+    },
+    {
+      "symbol": "sand_ocean_stage_collision_shapes_2!.data:0x42bd8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_sand_ocean_stage_collision_shapes_2"
+    },
+    {
+      "symbol": "sand_ocean_stage_collision_shapes_3!.data:0x42c6c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sand_ocean_stage_collision_shapes_3"
+    },
+    {
+      "symbol": "sand_ocean_stage_collision_shapes_4!.data:0x42cc4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sand_ocean_stage_collision_shapes_4"
+    },
+    {
+      "symbol": "sand_ocean_stage_points_1!.data:0x42cf4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_sand_ocean_stage_points_1"
+    },
+    {
+      "symbol": "sand_ocean_stage_resources_vectors!.data:0x42c28",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sand_ocean_stage_resources_vectors"
+    }
+  ]
+}

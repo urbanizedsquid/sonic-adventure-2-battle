@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_01_model_polygon_commands!.data:0xf1e00",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_01!.data:0xf2170",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_02_model_polygon_commands!.data:0xf25d4",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_02!.data:0xf29b0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_03_model_polygon_commands!.data:0xf2f34",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_03!.data:0xf319c",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_model_04_polygon_commands!.data:0xf3558",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_model_04_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_04!.data:0xf363c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_01!.data:0xf37a0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_02!.data:0xf37f0",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_03!.data:0xf3860",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_04!.data:0xf38fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_05!.data:0xf393c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_06!.data:0xf397c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_07!.data:0xf39bc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_08!.data:0xf39fc",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_08"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_09!.data:0xf3a3c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_09"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_04_model_polygon_commands!.data:0xf3b38",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_05!.data:0xf3ea8",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_05_model_polygon_commands!.data:0xf430c",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_06!.data:0xf46e8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_06_model_polygon_commands!.data:0xf4c6c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_07!.data:0xf4ed4",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_07_model_polygon_commands!.data:0xf5290",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_08!.data:0xf5374",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_08"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_18!.data:0xf54d8",
+      "format": "asset:Sint16:424",
+      "name": "ASSET_chain_enemy_signed_halfword_18"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_vertex_commands_09!.data:0xf5828",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_float_keys_01!.data:0xf5eb4",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_10!.data:0xf5f74",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_10"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_11!.data:0xf6034",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_11"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_float_keys_02!.data:0xf60f4",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_float_keys_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_12!.data:0xf61b4",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_12"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_models_angle_keys_13!.data:0xf6274",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_models_angle_keys_13"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_vectors_01!.data:0xf6380",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_vectors_02!.data:0xf6698",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_vectors_03!.data:0xf69b0",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_vectors_04!.data:0xf6cc8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_vectors_05!.data:0xf6fe0",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_vectors_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_vectors_06!.data:0xf72f8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_vectors_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_vector_motion_vectors_07!.data:0xf7610",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_vector_motion_vectors_07"
+    }
+  ]
+}

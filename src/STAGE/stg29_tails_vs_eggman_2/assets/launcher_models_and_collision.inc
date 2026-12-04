@@ -1,0 +1,587 @@
+/** The walker rematch's mounted rocket launcher, with switch gating, rider capture and scripted flight. */
+#include "assets/stg29D/launcher_with_collision_presets.inc"
+
+#define shared_sikake_01_texture_mesh_sikake_01_128_text eggman_tails_2_sikake_01_128_label_7
+#define green_forest_sikake_02_128_texture_name eggman_tails_2_sikake_02_128_label_4
+#define green_forest_sikake_03_64_texture_name eggman_tails_2_sikake_03_64_label_2
+#define shared_sikake_01_texture_mesh_texture_names eggman_tails_2_shared_sikake_01_texture_mesh_texture_names
+#define shared_chunk_scene_assets_chunk_models_1_polygon_commands shared_sikake_01_texture_mesh_signed_halfwords
+
+#include "src/OBJECT/shared/assets/scene/texture_banks/sikake_01_texture_mesh.inc"
+
+#include "assets/stg08D/ninja_vertex_assets.inc"
+#include "assets/stg13D/ninja_vertex_assets.inc"
+#include "assets/stg25D/ninja_vertex_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* Ninja scene models, vertex commands, and their typed resources. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#include "OBJECT/chunk_normal_stream17.h"
+#include "OBJECT/chunk_normal_stream26.h"
+#include "OBJECT/chunk_normal_stream31.h"
+#include "OBJECT/chunk_normal_stream33.h"
+#include "OBJECT/chunk_normal_stream8.h"
+extern CnkNormalStream31 shared_trajectory_launcher_scene_child6_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_child6_model;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child6_object;
+extern Sint16 shared_trajectory_launcher_scene_child5_polygon_list[318];
+extern CnkNormalStream31 shared_trajectory_launcher_scene_child5_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_child5_model;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child5_object;
+extern Sint16 shared_trajectory_launcher_scene_child4_polygon_list[312];
+extern CnkNormalStream31 shared_trajectory_launcher_scene_child4_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_child4_model;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child4_object;
+extern Sint16 shared_trajectory_launcher_scene_child3_polygon_list[314];
+extern CnkNormalStream31 shared_trajectory_launcher_scene_child3_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_child3_model;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child3_object;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child2_child1_child1_object;
+extern Sint16 shared_trajectory_launcher_scene_child2_child1_polygon_list[216];
+extern CnkNormalStream26 shared_trajectory_launcher_scene_child2_child1_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_child2_child1_model;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child2_child1_object;
+extern Sint16 shared_trajectory_launcher_scene_child2_polygon_list[80];
+extern CnkNormalStream8 shared_trajectory_launcher_scene_child2_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_child2_model;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child2_object;
+extern Sint16 shared_trajectory_launcher_scene_child1_polygon_list[204];
+extern CnkNormalStream17 shared_trajectory_launcher_scene_child1_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_child1_model;
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child1_object;
+extern Sint16 shared_trajectory_launcher_scene_root_polygon_list[364];
+extern CnkNormalStream33 shared_trajectory_launcher_scene_root_vertex_commands;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_root_model;
+extern Sint16 shared_sikake_01_texture_mesh_signed_halfwords[326];
+
+CnkNormalStream31 shared_trajectory_launcher_scene_child6_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_1
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_child6_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_1.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_1_fields_0((Sint32*)&shared_trajectory_launcher_scene_child6_vertex_commands, shared_sikake_01_texture_mesh_signed_halfwords)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child6_object = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_objects_copy_1.inc"
+    shared_trajectory_launcher_model_chunk_objects_copy_1_fields_0(&shared_trajectory_launcher_scene_child6_model, NULL, NULL)
+};
+
+Sint16 shared_trajectory_launcher_scene_child5_polygon_list[318] = {
+ASSET_shared_trajectory_launcher_model_polygon_list_copy_1
+};
+
+CnkNormalStream31 shared_trajectory_launcher_scene_child5_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_2
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_child5_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_2.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_2_fields_0((Sint32*)&shared_trajectory_launcher_scene_child5_vertex_commands, shared_trajectory_launcher_scene_child5_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child5_object = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_objects_copy_2.inc"
+    shared_trajectory_launcher_model_chunk_objects_copy_2_fields_0(&shared_trajectory_launcher_scene_child5_model, NULL, &shared_trajectory_launcher_scene_child6_object)
+};
+
+Sint16 shared_trajectory_launcher_scene_child4_polygon_list[312] = {
+ASSET_shared_trajectory_launcher_model_polygon_list_copy_2
+};
+
+CnkNormalStream31 shared_trajectory_launcher_scene_child4_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_3
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_child4_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_3.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_3_fields_0((Sint32*)&shared_trajectory_launcher_scene_child4_vertex_commands, shared_trajectory_launcher_scene_child4_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child4_object = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_objects_copy_3.inc"
+    shared_trajectory_launcher_model_chunk_objects_copy_3_fields_0(&shared_trajectory_launcher_scene_child4_model, NULL, &shared_trajectory_launcher_scene_child5_object)
+};
+
+Sint16 shared_trajectory_launcher_scene_child3_polygon_list[314] = {
+ASSET_shared_trajectory_launcher_model_polygon_list_copy_3
+};
+
+CnkNormalStream31 shared_trajectory_launcher_scene_child3_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_4
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_child3_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_4.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_4_fields_0((Sint32*)&shared_trajectory_launcher_scene_child3_vertex_commands, shared_trajectory_launcher_scene_child3_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child3_object = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_objects_copy_4.inc"
+    shared_trajectory_launcher_model_chunk_objects_copy_4_fields_0(&shared_trajectory_launcher_scene_child3_model, NULL, &shared_trajectory_launcher_scene_child4_object)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child2_child1_child1_object = {
+ASSET_shared_trajectory_launcher_model_chunk_objects_copy_5
+};
+
+Sint16 shared_trajectory_launcher_scene_child2_child1_polygon_list[216] = {
+ASSET_shared_trajectory_launcher_model_polygon_list_copy_4
+};
+
+CnkNormalStream26 shared_trajectory_launcher_scene_child2_child1_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_5
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_child2_child1_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_5.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_5_fields_0((Sint32*)&shared_trajectory_launcher_scene_child2_child1_vertex_commands, shared_trajectory_launcher_scene_child2_child1_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child2_child1_object = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_objects_copy_6.inc"
+    shared_trajectory_launcher_model_chunk_objects_copy_6_fields_0(&shared_trajectory_launcher_scene_child2_child1_model, &shared_trajectory_launcher_scene_child2_child1_child1_object, NULL)
+};
+
+Sint16 shared_trajectory_launcher_scene_child2_polygon_list[80] = {
+ASSET_shared_trajectory_launcher_model_polygon_list_copy_5
+};
+
+CnkNormalStream8 shared_trajectory_launcher_scene_child2_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_6
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_child2_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_6.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_6_fields_0((Sint32*)&shared_trajectory_launcher_scene_child2_vertex_commands, shared_trajectory_launcher_scene_child2_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child2_object = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_objects_copy_7.inc"
+    shared_trajectory_launcher_model_chunk_objects_copy_7_fields_0(&shared_trajectory_launcher_scene_child2_model, &shared_trajectory_launcher_scene_child2_child1_object, &shared_trajectory_launcher_scene_child3_object)
+};
+
+Sint16 shared_trajectory_launcher_scene_child1_polygon_list[204] = {
+ASSET_shared_trajectory_launcher_model_polygon_list_copy_6
+};
+
+CnkNormalStream17 shared_trajectory_launcher_scene_child1_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_7
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_child1_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_7.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_7_fields_0((Sint32*)&shared_trajectory_launcher_scene_child1_vertex_commands, shared_trajectory_launcher_scene_child1_polygon_list)
+};
+
+NJS_CNK_OBJECT shared_trajectory_launcher_scene_child1_object = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_objects_copy_8.inc"
+    shared_trajectory_launcher_model_chunk_objects_copy_8_fields_0(&shared_trajectory_launcher_scene_child1_model, NULL, &shared_trajectory_launcher_scene_child2_object)
+};
+
+Sint16 shared_trajectory_launcher_scene_root_polygon_list[364] = {
+ASSET_shared_trajectory_launcher_model_polygon_list_copy_7
+};
+
+CnkNormalStream33 shared_trajectory_launcher_scene_root_vertex_commands = {
+ASSET_shared_trajectory_launcher_model_vertex_commands_copy_8
+};
+
+NJS_CNK_MODEL shared_trajectory_launcher_scene_root_model = {
+#include "assets/stg08D/shared_trajectory_launcher_model_chunk_models_copy_8.inc"
+    shared_trajectory_launcher_model_chunk_models_copy_8_fields_0((Sint32*)&shared_trajectory_launcher_scene_root_vertex_commands, shared_trajectory_launcher_scene_root_polygon_list)
+};
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include <OBJECT/particle_gc_phase_initial.h>
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+
+
+
+
+
+extern NJS_CNK_OBJECT shared_trajectory_launcher_scene_child1_object;
+extern NJS_CNK_MODEL shared_trajectory_launcher_scene_root_model;
+
+NJS_CNK_OBJECT family_chunk_object = {
+#include "assets/stg29D/family_chunk_object.inc"
+    family_chunk_object_fields_0(&shared_trajectory_launcher_scene_root_model, &shared_trajectory_launcher_scene_child1_object, NULL)
+};
+
+#include "common/trajectory_launcher_types.h"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+extern NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_1[6];
+extern NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_1[6];
+extern NJS_TEX eggman_tails_2_launcher_with_collision_presets_textures_1[8];
+extern GJS_ARRAY eggman_tails_2_launcher_with_collision_presets_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_1[10];
+extern Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_1_1_display_list[64];
+extern GJS_MESHSET eggman_tails_2_launcher_with_collision_presets_geometry_meshes_1[1];
+extern GJS_MODEL eggman_tails_2_launcher_with_collision_presets_geometry_object_1_model;
+extern GJS_OBJECT eggman_tails_2_launcher_with_collision_presets_geometry_object_1;
+extern NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_2[6];
+extern NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_2[6];
+extern NJS_TEX eggman_tails_2_launcher_with_collision_presets_textures_2[8];
+extern GJS_ARRAY eggman_tails_2_launcher_with_collision_presets_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_2[10];
+extern Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_2_1_display_list[64];
+extern GJS_MESHSET eggman_tails_2_launcher_with_collision_presets_geometry_meshes_2[1];
+extern GJS_MODEL eggman_tails_2_launcher_with_collision_presets_geometry_object_2_model;
+extern GJS_OBJECT eggman_tails_2_launcher_with_collision_presets_geometry_object_2;
+extern NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_3[36];
+extern NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_3[36];
+extern NJS_TEX eggman_tails_2_launcher_with_collision_presets_textures_3[112];
+extern GJS_ARRAY eggman_tails_2_launcher_with_collision_presets_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_3[10];
+extern GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_4[1];
+extern GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_5[1];
+extern Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_1_display_list[256];
+extern Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_2_display_list[96];
+extern Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_3_display_list[192];
+extern GJS_MESHSET eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3[3];
+extern GJS_MODEL eggman_tails_2_launcher_with_collision_presets_geometry_model_3;
+
+NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_1[6] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_points_1
+};
+
+NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_1[6] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_vectors_1
+};
+
+NJS_TEX eggman_tails_2_launcher_with_collision_presets_textures_1[8] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_textures_1
+};
+
+GJS_ARRAY eggman_tails_2_launcher_with_collision_presets_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg29D/eggman_tails_2_launcher_with/collision_presets_geometry_object_1_model_vertex_arrays.inc"
+    collision_presets_geometry_object_1_model_vertex_arrays_fields_0(eggman_tails_2_launcher_with_collision_presets_points_1, eggman_tails_2_launcher_with_collision_presets_vectors_1, eggman_tails_2_launcher_with_collision_presets_textures_1),
+};
+
+GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_1[10] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_materials_1
+};
+
+Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET eggman_tails_2_launcher_with_collision_presets_geometry_meshes_1[1] = {
+#include "assets/stg29D/eggman/tails_2_launcher_with_collision_presets_geometry_meshes_1.inc"
+    { tails_2_launcher_with_collision_presets_geometry_meshes_1_fields_0(eggman_tails_2_launcher_with_collision_presets_geometry_materials_1, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_2_launcher_with_collision_presets_geometry_object_1_model = {
+#include "assets/stg29D/eggman_tails_2/launcher_with_collision_presets_geometry_object_1_model.inc"
+    launcher_with_collision_presets_geometry_object_1_model_fields_0(eggman_tails_2_launcher_with_collision_presets_geometry_object_1_model_vertex_arrays, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_1)
+};
+
+GJS_OBJECT eggman_tails_2_launcher_with_collision_presets_geometry_object_1 = {
+#include "assets/stg29D/eggman/tails_2_launcher_with_collision_presets_geometry_object_1.inc"
+    tails_2_launcher_with_collision_presets_geometry_object_1_fields_0(&eggman_tails_2_launcher_with_collision_presets_geometry_object_1_model)
+};
+
+NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_2[6] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_points_2
+};
+
+NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_2[6] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_vectors_2
+};
+
+NJS_TEX eggman_tails_2_launcher_with_collision_presets_textures_2[8] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_textures_2
+};
+
+GJS_ARRAY eggman_tails_2_launcher_with_collision_presets_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg29D/eggman_tails_2_launcher_with/collision_presets_geometry_object_2_model_vertex_arrays.inc"
+    collision_presets_geometry_object_2_model_vertex_arrays_fields_0(eggman_tails_2_launcher_with_collision_presets_points_2, eggman_tails_2_launcher_with_collision_presets_vectors_2, eggman_tails_2_launcher_with_collision_presets_textures_2),
+};
+
+GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_2[10] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_materials_2
+};
+
+Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET eggman_tails_2_launcher_with_collision_presets_geometry_meshes_2[1] = {
+#include "assets/stg29D/eggman/tails_2_launcher_with_collision_presets_geometry_meshes_2.inc"
+    { tails_2_launcher_with_collision_presets_geometry_meshes_2_fields_0(eggman_tails_2_launcher_with_collision_presets_geometry_materials_2, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL eggman_tails_2_launcher_with_collision_presets_geometry_object_2_model = {
+#include "assets/stg29D/eggman_tails_2/launcher_with_collision_presets_geometry_object_2_model.inc"
+    launcher_with_collision_presets_geometry_object_2_model_fields_0(eggman_tails_2_launcher_with_collision_presets_geometry_object_2_model_vertex_arrays, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_2)
+};
+
+GJS_OBJECT eggman_tails_2_launcher_with_collision_presets_geometry_object_2 = {
+#include "assets/stg29D/eggman/tails_2_launcher_with_collision_presets_geometry_object_2.inc"
+    tails_2_launcher_with_collision_presets_geometry_object_2_fields_0(&eggman_tails_2_launcher_with_collision_presets_geometry_object_2_model, &eggman_tails_2_launcher_with_collision_presets_geometry_object_1)
+};
+
+NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_3[36] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_points_3
+};
+
+NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_3[36] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_vectors_3
+};
+
+NJS_TEX eggman_tails_2_launcher_with_collision_presets_textures_3[112] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_textures_3
+};
+
+GJS_ARRAY eggman_tails_2_launcher_with_collision_presets_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg29D/eggman_tails_2_launcher/with_collision_presets_geometry_model_3_vertex_arrays.inc"
+    with_collision_presets_geometry_model_3_vertex_arrays_fields_0(eggman_tails_2_launcher_with_collision_presets_points_3, eggman_tails_2_launcher_with_collision_presets_vectors_3, eggman_tails_2_launcher_with_collision_presets_textures_3),
+};
+
+GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_3[10] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_materials_3
+};
+
+GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_4[1] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_materials_4
+};
+
+GJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_geometry_materials_5[1] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_materials_5
+};
+
+Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_1_display_list
+};
+
+Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_2_display_list
+};
+
+Uint8 eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_3_display_list
+};
+
+GJS_MESHSET eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3[3] = {
+#include "assets/stg29D/eggman/tails_2_launcher_with_collision_presets_geometry_meshes_3.inc"
+    { tails_2_launcher_with_collision_presets_geometry_meshes_3_fields_0(eggman_tails_2_launcher_with_collision_presets_geometry_materials_3, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_1_display_list) },
+    { tails_2_launcher_with_collision_presets_geometry_meshes_3_fields_1(eggman_tails_2_launcher_with_collision_presets_geometry_materials_4, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_2_display_list) },
+    { tails_2_launcher_with_collision_presets_geometry_meshes_3_fields_2(eggman_tails_2_launcher_with_collision_presets_geometry_materials_5, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3_3_display_list) },
+};
+
+GJS_MODEL eggman_tails_2_launcher_with_collision_presets_geometry_model_3 = {
+#include "assets/stg29D/eggman_tails_2_launcher_with_collision_presets/geometry_model_3.inc"
+    geometry_model_3_fields_0(eggman_tails_2_launcher_with_collision_presets_geometry_model_3_vertex_arrays, NULL, eggman_tails_2_launcher_with_collision_presets_geometry_meshes_3, NULL)
+};
+
+
+/* Model and animation records following the published F004 model bank. */
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern char eggman_tails_2_sikake_02_128_label_4[14];
+extern char eggman_tails_2_sikake_03_64_label_2[13];
+extern GJS_OBJECT eggman_tails_2_launcher_with_collision_presets_geometry_object_2;
+extern GJS_MODEL eggman_tails_2_launcher_with_collision_presets_geometry_model_3;
+
+extern NJS_TEXNAME eggman_tails_2_launcher_with_collision_presets_texture_names[2];
+
+extern NJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_materials[1];
+extern Sint16 eggman_tails_2_launcher_with_collision_presets_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 eggman_tails_2_launcher_with_collision_presets_model_meshes[1];
+extern NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_4[17];
+extern NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_4[17];
+extern NJS_MODEL eggman_tails_2_launcher_with_collision_presets_model;
+
+extern NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_1[6];
+extern NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_1[4];
+extern NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_2[7];
+extern NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_2[7];
+extern NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_3[7];
+extern NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_3[7];
+extern NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_4[7];
+extern NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_4[7];
+extern NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_5[7];
+extern NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_5[7];
+extern NJS_MDATA2 eggman_tails_2_launcher_with_collision_presets_motion_tracks_1[9];
+
+extern NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_6[2];
+extern NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_7[2];
+extern NJS_MDATA2 eggman_tails_2_launcher_with_collision_presets_motion_tracks_2[3];
+
+GJS_OBJECT family_object_01 = {
+#include "assets/stg29D/family_object_01.inc"
+    family_object_01_fields_0(&eggman_tails_2_launcher_with_collision_presets_geometry_model_3, &eggman_tails_2_launcher_with_collision_presets_geometry_object_2, NULL)
+};
+
+NJS_TEXNAME eggman_tails_2_launcher_with_collision_presets_texture_names[2] = {{eggman_tails_2_sikake_02_128_label_4, 0x0u, 0x0u}, {eggman_tails_2_sikake_03_64_label_2, 0x0u, 0x0u}};
+
+NJS_TEXLIST family_texture_list_02 = {
+#include "assets/stg29D/family_texture_list_02.inc"
+    family_texture_list_02_fields_0(eggman_tails_2_launcher_with_collision_presets_texture_names)
+};
+
+NJS_MATERIAL eggman_tails_2_launcher_with_collision_presets_materials[1] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_materials
+};
+
+Sint16 eggman_tails_2_launcher_with_collision_presets_model_meshes_1_indices[42] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eggman_tails_2_launcher_with_collision_presets_model_meshes[1] = {
+#include "assets/stg29D/eggman_tails_2_launcher_with_collision_presets_model_meshes.inc"
+    { eggman_tails_2_launcher_with_collision_presets_model_meshes_fields_0(eggman_tails_2_launcher_with_collision_presets_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eggman_tails_2_launcher_with_collision_presets_points_4[17] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_points_4
+};
+
+NJS_VECTOR eggman_tails_2_launcher_with_collision_presets_vectors_4[17] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_vectors_4
+};
+
+NJS_MODEL eggman_tails_2_launcher_with_collision_presets_model = {
+#include "assets/stg29D/eggman_tails_2_launcher_with_collision_presets_model.inc"
+    eggman_tails_2_launcher_with_collision_presets_model_fields_0(eggman_tails_2_launcher_with_collision_presets_points_4, eggman_tails_2_launcher_with_collision_presets_vectors_4, (NJS_MESHSET *)&eggman_tails_2_launcher_with_collision_presets_model_meshes, eggman_tails_2_launcher_with_collision_presets_materials)
+};
+
+RocketBasicObject family_object_02 = {
+#include "assets/stg29D/family_object_02.inc"
+    family_object_02_fields_0((RocketBasicModel *)&eggman_tails_2_launcher_with_collision_presets_model, NULL, NULL)
+};
+
+NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_1[6] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_float_keys_1
+};
+
+NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_1[4] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_angle_keys_1
+};
+
+NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_2[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_float_keys_2
+};
+
+NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_2[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_angle_keys_2
+};
+
+NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_3[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_float_keys_3
+};
+
+NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_3[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_angle_keys_3
+};
+
+NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_4[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_float_keys_4
+};
+
+NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_4[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_angle_keys_4
+};
+
+NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_5[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_float_keys_5
+};
+
+NJS_MKEY_A eggman_tails_2_launcher_with_collision_presets_angle_keys_5[7] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_angle_keys_5
+};
+
+NJS_MDATA2 eggman_tails_2_launcher_with_collision_presets_motion_tracks_1[9] = {
+#include "assets/stg29D/eggman/tails_2_launcher_with_collision_presets_motion_tracks_1.inc"
+    tails_2_launcher_with_collision_presets_motion_tracks_1_fields_0(eggman_tails_2_launcher_with_collision_presets_float_keys_1, eggman_tails_2_launcher_with_collision_presets_angle_keys_1, eggman_tails_2_launcher_with_collision_presets_float_keys_2, eggman_tails_2_launcher_with_collision_presets_angle_keys_2, eggman_tails_2_launcher_with_collision_presets_float_keys_3, eggman_tails_2_launcher_with_collision_presets_angle_keys_3, eggman_tails_2_launcher_with_collision_presets_float_keys_4, eggman_tails_2_launcher_with_collision_presets_angle_keys_4, eggman_tails_2_launcher_with_collision_presets_float_keys_5, eggman_tails_2_launcher_with_collision_presets_angle_keys_5),
+};
+
+NJS_MOTION family_motion_01 = {
+#include "assets/stg29D/family_motion_01.inc"
+    family_motion_01_fields_0(eggman_tails_2_launcher_with_collision_presets_motion_tracks_1)
+};
+
+NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_6[2] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_float_keys_6
+};
+
+NJS_MKEY_F eggman_tails_2_launcher_with_collision_presets_float_keys_7[2] = {
+ASSET_eggman_tails_2_launcher_with_collision_presets_float_keys_7
+};
+
+NJS_MDATA2 eggman_tails_2_launcher_with_collision_presets_motion_tracks_2[3] = {
+#include "assets/stg29D/eggman/tails_2_launcher_with_collision_presets_motion_tracks_2.inc"
+    tails_2_launcher_with_collision_presets_motion_tracks_2_fields_0(eggman_tails_2_launcher_with_collision_presets_float_keys_6, eggman_tails_2_launcher_with_collision_presets_float_keys_7),
+};
+
+NJS_MOTION family_motion_02 = {
+#include "assets/stg29D/family_motion_02.inc"
+    family_motion_02_fields_0(eggman_tails_2_launcher_with_collision_presets_motion_tracks_2)
+};
+
+f32 trajectory_launcher_child_travel_limit_y =
+ASSET_trajectory_launcher_child_travel_limit_y
+;
+NJS_POINT3 family_points_01 = {
+ASSET_family_points_01
+};
+NJS_POINT3 family_points_02 = {
+ASSET_family_points_02
+};
+NJS_VECTOR family_vectors = {
+ASSET_family_vectors
+};
+f32 trajectory_launcher_drift_particle_velocity_jitter =
+ASSET_trajectory_launcher_drift_particle_velocity_jitter
+;
+f32 trajectory_launcher_drift_particle_floor_y_offset =
+ASSET_trajectory_launcher_drift_particle_floor_y_offset
+;
+f32 trajectory_launcher_drift_particle_base_size =
+ASSET_trajectory_launcher_drift_particle_base_size
+;
+
+#include <samt/sonic/c_colli/ccl_info.h>
+
+extern NJS_TEXLIST eggman_tails_2_drift_particle_texture_bindings_texture_list_1;
+#include <MAIN/particle_textures_api.h>
+f32 trajectory_launcher_drift_particle_size_variation =
+ASSET_trajectory_launcher_drift_particle_size_variation
+;
+
+NJS_TEXLIST *eggman_tails_2_launcher_with_collision_presets_texture_lists[5] = {
+    &family_texture_list_01, &family_texture_list_02, &eggman_tails_2_drift_particle_texture_bindings_texture_list_1, &al_fast_animated_particle_textures, NULL,
+};
+CCL_INFO family_collision_shapes[2] = {
+ASSET_family_collision_shapes
+};

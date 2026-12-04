@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_path_count!.data:0xb63ec",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_path_count"
+    },
+    {
+      "symbol": "boss_last1_f006_texture_models_01_vertices!.data:0xb5f50",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_boss_last1_f006_texture_models_01_vertices"
+    },
+    {
+      "symbol": "boss_last1_f006_texture_models_02_vertices!.data:0xb60e4",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_boss_last1_f006_texture_models_02_vertices"
+    },
+    {
+      "symbol": "boss_last1_f006_texture_models_03_vertices!.data:0xb62a0",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_boss_last1_f006_texture_models_03_vertices"
+    },
+    {
+      "symbol": "boss_last1_texture_models_model_01_polygons!.data:0xb5f08",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_boss_last1_texture_models_model_01_polygons"
+    },
+    {
+      "symbol": "boss_last1_texture_models_model_02_polygons!.data:0xb6094",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_boss_last1_texture_models_model_02_polygons"
+    },
+    {
+      "symbol": "boss_last1_texture_models_model_03_polygons!.data:0xb6258",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_boss_last1_texture_models_model_03_polygons"
+    },
+    {
+      "symbol": "biolizardEmeraldPolygons!.data:0xb5974",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_lbl_86_data_B5974"
+    },
+    {
+      "symbol": "boss_last1_f006_texture_models_vertices!.data:0xb5ac4",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_boss_last1_f006_texture_models_vertices"
+    }
+  ]
+}

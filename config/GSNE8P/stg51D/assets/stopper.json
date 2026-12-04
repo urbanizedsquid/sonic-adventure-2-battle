@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ShortDeck2pStopperFloatValues!.rodata:0x1c0",
+      "format": "asset:float:2",
+      "name": "ASSET_ShortDeck2pStopperFloatValues"
+    }
+  ]
+}

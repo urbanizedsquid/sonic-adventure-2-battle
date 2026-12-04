@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_scene_assets_bytes_5!.data:0x7eb00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_scene_assets_bytes_5"
+    },
+    {
+      "symbol": "shared_ginja_scene_assets_bytes_6!.data:0x7eb40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_ginja_scene_assets_bytes_6"
+    }
+  ]
+}

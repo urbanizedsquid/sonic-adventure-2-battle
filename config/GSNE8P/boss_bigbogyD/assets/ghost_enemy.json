@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ghost_enemy_collision_shapes!.data:0xba254",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_ghost_enemy_collision_shapes"
+    },
+    {
+      "symbol": "king_boom_boo_ghost_enemy_angle_keys!.data:0xba1e8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_king_boom_boo_ghost_enemy_angle_keys"
+    }
+  ]
+}

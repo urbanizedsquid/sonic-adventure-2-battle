@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_diffuse_vertex_model_primary_chunk_model_polygons!.data:0xa9208",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_diffuse_vertex_model_primary_chunk_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_diffuse_vertex_model_primary_chunk_model_vertices!.data:0xa923c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_diffuse_vertex_model_primary_chunk_model_vertices"
+    }
+  ]
+}

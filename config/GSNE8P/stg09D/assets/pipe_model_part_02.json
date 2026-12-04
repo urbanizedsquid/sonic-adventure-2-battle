@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_pipe_model_signed_halfwords!.data:0x50ae8",
+      "format": "asset:Sint16:554",
+      "name": "ASSET_shared_pipe_model_signed_halfwords"
+    },
+    {
+      "symbol": "shared_pipe_model_vertex_commands!.data:0x50f3c",
+      "format": "asset:CnkNormalStream64",
+      "name": "ASSET_shared_pipe_model_vertex_commands"
+    }
+  ]
+}

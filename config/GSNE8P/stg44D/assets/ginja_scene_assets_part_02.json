@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_01!.data:0xa3b60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_02!.data:0xa3ba0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_02"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_03!.data:0xa3f60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_03"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_07!.data:0xa4d00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_07"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_08!.data:0xa50e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_08"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_05!.data:0xa48c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_05"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_06!.data:0xa4900",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_06"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_byte_values_04!.data:0xa4400",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_mad_space_ginja_scene_byte_values_04"
+    }
+  ]
+}

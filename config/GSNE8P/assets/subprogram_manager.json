@@ -1,0 +1,339 @@
+{
+  "members": [
+    {
+      "symbol": "lastRestoredStagePlayerState!.sdata:0x803ad370",
+      "format": "asset:u32",
+      "name": "ASSET_lastRestoredStagePlayerState"
+    },
+    {
+      "symbol": "press_start_texture_archive!.rodata:0x80174190",
+      "format": "asset:u8:11",
+      "name": "ASSET_press_start_texture_archive"
+    },
+    {
+      "symbol": "press_start_texture_name!.rodata:0x80174160",
+      "format": "asset:u8:11",
+      "name": "ASSET_press_start_texture_name"
+    },
+    {
+      "symbol": "subprogram_manager_game2ptex_text!.rodata:0x80174184",
+      "format": "asset:u8:10",
+      "name": "ASSET_subprogram_manager_game2ptex_text"
+    },
+    {
+      "symbol": "subprogram_manager_pfo_exec_subprgmanager_text!.rodata:0x8017416c",
+      "format": "asset:u8:24",
+      "name": "ASSET_subprogram_manager_pfo_exec_subprgmanager_text"
+    },
+    {
+      "symbol": "speedRaceStageChoices!.data:0x801949ac",
+      "format": "asset:s32:12",
+      "name": "ASSET_speedRaceStageChoices"
+    },
+    {
+      "symbol": "treasureHuntStageChoices!.data:0x801949dc",
+      "format": "asset:s32:24",
+      "name": "ASSET_treasureHuntStageChoices"
+    },
+    {
+      "symbol": "sonic_winner_camera_position_keys!.data:0x801872e8",
+      "format": "asset:NJS_MKEY_F:80",
+      "name": "ASSET_sonic_winner_camera_position_keys"
+    },
+    {
+      "symbol": "sonic_winner_camera_target_keys!.data:0x801877e8",
+      "format": "asset:NJS_MKEY_F:68",
+      "name": "ASSET_sonic_winner_camera_target_keys"
+    },
+    {
+      "symbol": "sonic_winner_camera_roll_keys!.data:0x80187c28",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_sonic_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "sonic_winner_camera_angle_keys!.data:0x80187c38",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_sonic_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "shadow_winner_camera_position_keys!.data:0x80187c74",
+      "format": "asset:NJS_MKEY_F:71",
+      "name": "ASSET_shadow_winner_camera_position_keys"
+    },
+    {
+      "symbol": "shadow_winner_camera_target_keys!.data:0x801880e4",
+      "format": "asset:NJS_MKEY_F:37",
+      "name": "ASSET_shadow_winner_camera_target_keys"
+    },
+    {
+      "symbol": "shadow_winner_camera_roll_keys!.data:0x80188334",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shadow_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "shadow_winner_camera_angle_keys!.data:0x80188344",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shadow_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "knuckles_winner_camera_position_keys!.data:0x80188380",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_knuckles_winner_camera_position_keys"
+    },
+    {
+      "symbol": "knuckles_winner_camera_target_keys!.data:0x80188b00",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_knuckles_winner_camera_target_keys"
+    },
+    {
+      "symbol": "knuckles_winner_camera_roll_keys!.data:0x80188b20",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_knuckles_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "knuckles_winner_camera_angle_keys!.data:0x80188b30",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_knuckles_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "egg_walker_winner_camera_position_keys!.data:0x80188b6c",
+      "format": "asset:NJS_MKEY_F:80",
+      "name": "ASSET_egg_walker_winner_camera_position_keys"
+    },
+    {
+      "symbol": "egg_walker_winner_camera_target_keys!.data:0x8018906c",
+      "format": "asset:NJS_MKEY_F:79",
+      "name": "ASSET_egg_walker_winner_camera_target_keys"
+    },
+    {
+      "symbol": "egg_walker_winner_camera_roll_keys!.data:0x8018955c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_egg_walker_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "egg_walker_winner_camera_angle_keys!.data:0x8018956c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_egg_walker_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "tails_walker_winner_camera_position_keys!.data:0x801895a8",
+      "format": "asset:NJS_MKEY_F:80",
+      "name": "ASSET_tails_walker_winner_camera_position_keys"
+    },
+    {
+      "symbol": "tails_walker_winner_camera_target_keys!.data:0x80189aa8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_tails_walker_winner_camera_target_keys"
+    },
+    {
+      "symbol": "tails_walker_winner_camera_roll_keys!.data:0x80189ac8",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tails_walker_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "tails_walker_winner_camera_angle_keys!.data:0x80189ad8",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tails_walker_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "rouge_winner_camera_position_keys!.data:0x80189b14",
+      "format": "asset:NJS_MKEY_F:139",
+      "name": "ASSET_rouge_winner_camera_position_keys"
+    },
+    {
+      "symbol": "rouge_winner_camera_target_keys!.data:0x8018a3c4",
+      "format": "asset:NJS_MKEY_F:33",
+      "name": "ASSET_rouge_winner_camera_target_keys"
+    },
+    {
+      "symbol": "rouge_winner_camera_roll_keys!.data:0x8018a5d4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_rouge_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "rouge_winner_camera_angle_keys!.data:0x8018a5e4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_rouge_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "amy_winner_camera_position_keys!.data:0x8018a620",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_amy_winner_camera_position_keys"
+    },
+    {
+      "symbol": "amy_winner_camera_target_keys!.data:0x8018ada0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_amy_winner_camera_target_keys"
+    },
+    {
+      "symbol": "amy_winner_camera_roll_keys!.data:0x8018adc0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_amy_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "amy_winner_camera_angle_keys!.data:0x8018add0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_amy_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "tical_winner_camera_position_keys!.data:0x8018ae0c",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_tical_winner_camera_position_keys"
+    },
+    {
+      "symbol": "tical_winner_camera_target_keys!.data:0x8018b58c",
+      "format": "asset:NJS_MKEY_F:119",
+      "name": "ASSET_tical_winner_camera_target_keys"
+    },
+    {
+      "symbol": "tical_winner_camera_roll_keys!.data:0x8018bcfc",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tical_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "tical_winner_camera_angle_keys!.data:0x8018bd0c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tical_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "super_sonic_winner_camera_position_keys!.data:0x8018bd48",
+      "format": "asset:NJS_MKEY_F:49",
+      "name": "ASSET_super_sonic_winner_camera_position_keys"
+    },
+    {
+      "symbol": "super_sonic_winner_camera_target_keys!.data:0x8018c058",
+      "format": "asset:NJS_MKEY_F:52",
+      "name": "ASSET_super_sonic_winner_camera_target_keys"
+    },
+    {
+      "symbol": "super_sonic_winner_camera_roll_keys!.data:0x8018c398",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_super_sonic_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "super_sonic_winner_camera_angle_keys!.data:0x8018c3a8",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_super_sonic_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "super_shadow_winner_camera_position_keys!.data:0x8018c3e4",
+      "format": "asset:NJS_MKEY_F:49",
+      "name": "ASSET_super_shadow_winner_camera_position_keys"
+    },
+    {
+      "symbol": "super_shadow_winner_camera_target_keys!.data:0x8018c6f4",
+      "format": "asset:NJS_MKEY_F:43",
+      "name": "ASSET_super_shadow_winner_camera_target_keys"
+    },
+    {
+      "symbol": "super_shadow_winner_camera_roll_keys!.data:0x8018c9a4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_super_shadow_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "super_shadow_winner_camera_angle_keys!.data:0x8018c9b4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_super_shadow_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "metal_sonic_winner_camera_position_keys!.data:0x8018c9f0",
+      "format": "asset:NJS_MKEY_F:80",
+      "name": "ASSET_metal_sonic_winner_camera_position_keys"
+    },
+    {
+      "symbol": "metal_sonic_winner_camera_target_keys!.data:0x8018cef0",
+      "format": "asset:NJS_MKEY_F:74",
+      "name": "ASSET_metal_sonic_winner_camera_target_keys"
+    },
+    {
+      "symbol": "metal_sonic_winner_camera_roll_keys!.data:0x8018d390",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_metal_sonic_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "metal_sonic_winner_camera_angle_keys!.data:0x8018d3a0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_metal_sonic_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "chaos0_winner_camera_position_keys!.data:0x8018d3dc",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_chaos0_winner_camera_position_keys"
+    },
+    {
+      "symbol": "chaos0_winner_camera_target_keys!.data:0x8018db5c",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_chaos0_winner_camera_target_keys"
+    },
+    {
+      "symbol": "chaos0_winner_camera_roll_keys!.data:0x8018e2dc",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_chaos0_winner_camera_roll_keys"
+    },
+    {
+      "symbol": "chaos0_winner_camera_angle_keys!.data:0x8018e2ec",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_chaos0_winner_camera_angle_keys"
+    },
+    {
+      "symbol": "shared_result_default_camera_position_keys!.data:0x8018e328",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_shared_result_default_camera_position_keys"
+    },
+    {
+      "symbol": "shared_result_default_camera_target_keys!.data:0x8018eaa8",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_shared_result_default_camera_target_keys"
+    },
+    {
+      "symbol": "shared_result_default_camera_roll_keys!.data:0x8018f228",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shared_result_default_camera_roll_keys"
+    },
+    {
+      "symbol": "shared_result_default_camera_angle_keys!.data:0x8018f238",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shared_result_default_camera_angle_keys"
+    },
+    {
+      "symbol": "shared_result_treasure_hunter_camera_position_keys!.data:0x8018f274",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_shared_result_treasure_hunter_camera_position_keys"
+    },
+    {
+      "symbol": "shared_result_treasure_hunter_camera_target_keys!.data:0x8018f9f4",
+      "format": "asset:NJS_MKEY_F:113",
+      "name": "ASSET_shared_result_treasure_hunter_camera_target_keys"
+    },
+    {
+      "symbol": "shared_result_treasure_hunter_camera_roll_keys!.data:0x80190104",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shared_result_treasure_hunter_camera_roll_keys"
+    },
+    {
+      "symbol": "shared_result_treasure_hunter_camera_angle_keys!.data:0x80190114",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shared_result_treasure_hunter_camera_angle_keys"
+    },
+    {
+      "symbol": "shared_result_walker_camera_position_keys!.data:0x80190150",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_shared_result_walker_camera_position_keys"
+    },
+    {
+      "symbol": "shared_result_walker_camera_target_keys!.data:0x801908d0",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_shared_result_walker_camera_target_keys"
+    },
+    {
+      "symbol": "shared_result_walker_camera_roll_keys!.data:0x80191050",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shared_result_walker_camera_roll_keys"
+    },
+    {
+      "symbol": "shared_result_walker_camera_angle_keys!.data:0x80191060",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shared_result_walker_camera_angle_keys"
+    }
+  ]
+}

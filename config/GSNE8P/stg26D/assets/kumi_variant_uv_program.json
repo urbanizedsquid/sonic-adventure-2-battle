@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_kumi_variant_uv_program_ground_enemy_uvprogram_records!.data:0xf3ec0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_egg_quarters_kumi_variant_uv_program_ground_enemy_uvprogram_records"
+    },
+    {
+      "symbol": "egg_quarters_ground_enemy_variant_three_chunk_object_1_model_polygons!.data:0xf3f5c",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_egg_quarters_ground_enemy_variant_three_chunk_object_1_model_polygons"
+    }
+  ]
+}

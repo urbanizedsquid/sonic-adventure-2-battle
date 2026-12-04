@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_jizoo_fire_size_growth_per_frame!.data:0x4dd00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_4DD00"
+    },
+    {
+      "symbol": "sky_rail_jizoo_fire_exec_float_half!.data:0x4dcfc",
+      "format": "asset:f32",
+      "name": "ASSET_sky_rail_jizoo_fire_exec_float_half"
+    }
+  ]
+}

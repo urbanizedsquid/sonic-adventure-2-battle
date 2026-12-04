@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_polygons_13_db98_signed_halfwords!.data:0x13db98",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_shared_ground_enemy_variant_secondary_mesh_signed_halfwords"
+    }
+  ]
+}

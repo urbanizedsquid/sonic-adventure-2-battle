@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_pyramid_background_model_chunk_model_vertex_list!.data:0xf145c",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_hidden_base_pyramid_background_model_chunk_model_vertex_list"
+    },
+    {
+      "symbol": "hidden_base_pyramid_background_model_chunk_model_polygon_list!.data:0xf13f0",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_hidden_base_pyramid_background_model_chunk_model_polygon_list"
+    }
+  ]
+}

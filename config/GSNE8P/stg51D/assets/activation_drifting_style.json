@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "StageLanguageLetters!.data:0x34b40",
+      "format": "asset:u8:8",
+      "name": "ASSET_StageLanguageLetters"
+    }
+  ]
+}

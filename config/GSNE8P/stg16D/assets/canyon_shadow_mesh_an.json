@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_materials!.data:0x53184",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_materials"
+    },
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_object_model_meshes_1_indices!.data:0x53198",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_points!.data:0x531e4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_points"
+    },
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_vectors!.data:0x53244",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_vectors"
+    },
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_chunk_model_1_polygon_list!.data:0x52268",
+      "format": "asset:Sint16:312",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_chunk_model_2_polygon_list!.data:0x52a10",
+      "format": "asset:Sint16:312",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_vertex_list_1!.data:0x524d8",
+      "format": "asset:CnkDiffuseStream80",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_vertex_list_1"
+    },
+    {
+      "symbol": "wild_canyon_canyon_shadow_mesh_and_textures_vertex_list_2!.data:0x52c80",
+      "format": "asset:CnkDiffuseStream78",
+      "name": "ASSET_wild_canyon_canyon_shadow_mesh_and_textures_vertex_list_2"
+    }
+  ]
+}

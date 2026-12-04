@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_translucent_barrier_data_collision_shapes!.data:0xb44dc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_pyramid_cave_translucent_barrier_data_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_translucent_barrier_data_parameters!.data:0xb44d4",
+      "format": "asset:f32:2",
+      "name": "ASSET_pyramid_cave_translucent_barrier_data_parameters"
+    },
+    {
+      "symbol": "pyramid_cave_translucent_barrier_data_points!.data:0xb4218",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_pyramid_cave_translucent_barrier_data_points"
+    },
+    {
+      "symbol": "pyramid_cave_translucent_barrier_data_vectors!.data:0xb4338",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_pyramid_cave_translucent_barrier_data_vectors"
+    }
+  ]
+}

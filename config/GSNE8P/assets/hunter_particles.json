@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "hunter_particles_exec_text!.sdata2:0x803afa28",
+      "format": "asset:u8:5",
+      "name": "ASSET_hunter_particles_exec_text"
+    }
+  ]
+}

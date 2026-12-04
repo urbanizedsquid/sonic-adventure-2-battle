@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_chunk_geometry_stream_polygons!.data:0x13d310",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_green_forest_chunk_geometry_stream_polygons"
+    },
+    {
+      "symbol": "green_forest_chunk_geometry_stream_vertices!.data:0x13d4fc",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_green_forest_chunk_geometry_stream_vertices"
+    }
+  ]
+}

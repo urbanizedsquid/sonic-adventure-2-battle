@@ -1,0 +1,846 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+OBJECT/shared/stage_render_resources_with_state/stage_render_resources.c:
+	.text       start:0x0001A0D4 end:0x0001AAD8
+	.rodata     start:0x00000910 end:0x00000930
+	.bss start:0x000006E0 end:0x000006E4 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg53_cosmicwall_2p/rail_enemy_recovery_actions.c:
+	.text       start:0x00045CA0 end:0x00045EF4
+	.text       start:0x00045EF4 end:0x0004607C
+
+
+STAGE/stg53_cosmicwall_2p/rail_enemy_display.c:
+	.text       start:0x0004607C end:0x00046188
+	.text       start:0x00046188 end:0x00046300
+	.data       start:0x00072DE8 end:0x000752F8 align:8
+
+
+STAGE/stg04_fogjungle/kumi_enemy.c:
+	.text       start:0x00046300 end:0x00048848
+	.rodata     start:0x000015A8 end:0x00001644
+	.data       start:0x0007D6B8 end:0x0007D704 align:8
+
+
+STAGE/shared/reward_trigger_display.c:
+	.text       start:0x0003E640 end:0x0003E644
+
+
+
+
+
+STAGE/stg53_cosmicwall_2p/stage_task_display.c:
+	.text        start:0x000241D8 end:0x000241DC
+
+STAGE/stg53_cosmic_wall_2p/stage_scene_hooks.c:
+	.text        start:0x00009DCC end:0x00009DD4
+
+stg53D/assets/miu_cross_stage_models.c:
+	.data       start:0x00000560 end:0x00002970 align:32
+
+
+
+
+
+
+
+
+STAGE/stg53_cosmic_wall_2p/o_arrow.c:
+	.text       start:0x00000160 end:0x00000328
+	.rodata     start:0x00000008 end:0x00000010
+
+
+STAGE/stg53_cosmic_wall_2p/o_gate.c:
+	.text       start:0x00000328 end:0x000006D8
+	.text       start:0x000006D8 end:0x00000784
+	.rodata     start:0x00000010 end:0x00000040
+
+
+
+
+
+
+STAGE/stg53_cosmicwall_2p/scrolling_child_model.c:
+	.text       start:0x00000784 end:0x000008F0
+	.rodata     start:0x00000040 end:0x00000048
+	.data start:0x00002980 end:0x0000472C align:32
+
+STAGE/stg53_cosmicwall_2p/lazer_lifecycle.c:
+	.text       start:0x000008F0 end:0x00000A2C
+	.text       start:0x00000A2C end:0x00001110
+	.rodata     start:0x00000048 end:0x00000094
+
+
+STAGE/stg53_cosmic_wall_2p/o_lock_on.c:
+	.text       start:0x00001110 end:0x0000168C
+	.rodata     start:0x00000098 end:0x000000C0
+
+STAGE/stg53_cosmicwall_2p/meteor_bullet_setup.c:
+	.text       start:0x0000168C end:0x00001704
+	.text       start:0x00001704 end:0x0000256C
+	.rodata     start:0x000000C0 end:0x000000F8
+	.data       start:0x00009FC0 end:0x0000BC1C align:8
+
+
+STAGE/stg53_cosmicwall_2p/drill_collision_registry.c:
+	.text       start:0x0000256C end:0x00002688
+
+common/signend.c:
+	.text       start:0x00002688 end:0x0000287C
+	.rodata     start:0x000000F8 end:0x00000100
+
+
+STAGE/stg53_cosmicwall_2p/frstage.c:
+	.text       start:0x0000287C end:0x00002C78
+	.rodata     start:0x00000100 end:0x0000011C
+	.data start:0x0000CBC0 end:0x0000E6B8 align:32
+
+STAGE/stg53_cosmic_wall_2p/o_vulcan.c:
+	.text       start:0x00002C78 end:0x000032C0
+	.rodata     start:0x00000120 end:0x00000168
+	.data start:0x0000E6C0 end:0x0000FCD8 align:32
+
+
+
+STAGE/stg53_cosmic_wall_2p/epilog.c:
+	.text       start:0x000032C0 end:0x00003CE4
+	.rodata     start:0x00000168 end:0x00000220
+	.data       start:0x00011740 end:0x00013CF0 align:8
+
+
+STAGE/stg53_cosmicwall_2p/player_motion_shutdown.c:
+	.text       start:0x00003CE4 end:0x00003EBC
+	.text       start:0x00003EBC end:0x00004030
+	.data       start:0x00021D38 end:0x00022A24 align:8
+	.bss        start:0x00000258 end:0x0000025C align:8
+
+
+STAGE/stg53_cosmic_wall_2p/contact_resolve_ceiling.c:
+	.text       start:0x000050EC end:0x00009CA0
+	.rodata     start:0x00000228 end:0x00000334
+	.data       start:0x00022A28 end:0x00022ECC align:8
+	.bss        start:0x00000260 end:0x00000680 align:8
+
+common/region_query.c:
+	.text       start:0x00009CA0 end:0x00009DCC
+	.rodata     start:0x00000338 end:0x00000344
+
+STAGE/stg53_cosmic_wall_2p/blended_radius_chunk_draw.c:
+	.text       start:0x00009DD4 end:0x00009E9C
+	.rodata     start:0x00000348 end:0x00000350
+
+STAGE/stg53_cosmicwall_2p/ef_crash3d.c:
+	.text       start:0x00009E9C end:0x0000CD18
+	.rodata     start:0x00000350 end:0x000003BC
+	.data       start:0x00022ED0 end:0x0002312D align:8
+
+common/falling_particle.c:
+	.text       start:0x0000CD18 end:0x0000CF74
+	.rodata     start:0x000003C0 end:0x000003E8
+
+STAGE/stg53_cosmic_wall_2p/flash_effect.c:
+	.text       start:0x0000CF74 end:0x0000D5D0
+	.rodata     start:0x000003E8 end:0x00000420
+	.data start:0x00023130 end:0x00023148 align:8
+
+common/item_icons.c:
+	.text       start:0x0000D5D0 end:0x0000E044
+	.rodata     start:0x00000420 end:0x00000468
+
+common/spark_particle.c:
+	.text       start:0x0000E044 end:0x0000E350
+	.rodata     start:0x00000468 end:0x00000490
+
+STAGE/stg53_cosmic_wall_2p/stage_fog.c:
+	.text       start:0x0000E350 end:0x0000EA78
+	.rodata     start:0x00000490 end:0x000004B8
+	.bss start:0x00000680 end:0x00000698 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x0000EA78 end:0x0000F308
+	.rodata     start:0x000004B8 end:0x000004FC
+
+STAGE/stg53_cosmicwall_2p/ring_seed_effect.c:
+	.text       start:0x0000F308 end:0x0000F9B0
+	.rodata     start:0x00000500 end:0x0000051C
+	.data       start:0x000236E0 end:0x00023700 align:8
+
+STAGE/stg53_cosmic_wall_2p/flutter_particle.c:
+	.text       start:0x0000F9B0 end:0x00010268
+	.rodata     start:0x00000520 end:0x00000568
+	.data start:0x00023700 end:0x000237AC align:8
+
+
+STAGE/stg53_cosmicwall_2p/collision_volume.c:
+	.text       start:0x00010268 end:0x0001060C
+	.rodata     start:0x00000568 end:0x00000570
+	.data start:0x000237B0 end:0x000238A0 align:8
+
+STAGE/shared/particles/sine_particle.c:
+	.text       start:0x0001060C end:0x00010C74
+	.rodata     start:0x00000570 end:0x000005A4
+	.data start:0x00023948 end:0x000239B8 align:8
+
+common/drift_particle.c:
+	.text       start:0x00010C74 end:0x00011444
+	.rodata     start:0x000005A8 end:0x000005E4
+
+common/snow_particle.c:
+	.text       start:0x000116C4 end:0x000120DC
+	.rodata     start:0x000005E8 end:0x00000628
+
+common/randomized_particle.c:
+	.text       start:0x000120DC end:0x00012500
+	.rodata     start:0x00000628 end:0x00000654
+
+common/six_point_particle.c:
+	.text       start:0x00012500 end:0x00012D08
+	.rodata     start:0x00000658 end:0x0000067C
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00012D08 end:0x00012EC4
+	.rodata     start:0x00000680 end:0x000006A8
+
+OBJECT/wphole.c:
+	.text       start:0x00012EC4 end:0x00013F04
+	.rodata     start:0x000006A8 end:0x000006F8
+
+common/stage_message_files.c:
+	.text       start:0x00013F04 end:0x000140A8
+
+
+stg53D/triple_spring.c:
+	.text       start:0x000140A8 end:0x00014544
+	.rodata     start:0x000006F8 end:0x00000714
+
+common/dash_pad.c:
+	.text       start:0x00014544 end:0x000149CC
+	.rodata     start:0x00000718 end:0x00000734
+
+common/mobile_land_repeat.c:
+	.text       start:0x00014A68 end:0x00014EEC
+	.rodata     start:0x00000738 end:0x00000754
+
+
+STAGE/stg53_cosmic_wall_2p/model_box_helpers.c:
+	.text       start:0x00014EEC end:0x000150E8
+	.data       start:0x000258E0 end:0x00026608 align:8
+
+STAGE/stg53_cosmic_wall_2p/bunchin_platform.c:
+	.text       start:0x000150E8 end:0x00016544
+	.rodata     start:0x00000758 end:0x0000079C
+	.data       start:0x00026620 end:0x000279B4 align:32
+
+common/chao_key.c:
+	.text       start:0x00016544 end:0x00017004
+	.rodata     start:0x000007A0 end:0x000007EC
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00017004 end:0x000173B8
+	.rodata     start:0x000007F0 end:0x00000810
+
+STAGE/stg53_cosmicwall_2p/chao_key_box.c:
+	.text       start:0x000173B8 end:0x00017D28
+	.rodata     start:0x00000810 end:0x00000858
+	.data       start:0x00028D40 end:0x000294D0 align:32
+
+STAGE/stg53_cosmic_wall_2p/iron_container.c:
+	.text       start:0x00017D28 end:0x00018940
+	.rodata     start:0x00000858 end:0x000008A0
+	.data start:0x000294E0 end:0x0002A1C8 align:32
+
+STAGE/shared/containers/wood_container_with_state.c:
+	.text       start:0x00018940 end:0x00019784
+	.rodata     start:0x000008A0 end:0x000008F4
+	.bss start:0x000006D8 end:0x000006DC align:8
+
+common/ring_placement.c:
+	.text       start:0x00019784 end:0x0001A0D4
+	.rodata     start:0x000008F8 end:0x0000090C
+
+
+STAGE/stg53_cosmicwall_2p/placement_target.c:
+	.text       start:0x0001AAD8 end:0x0001B4FC
+	.rodata     start:0x00000930 end:0x00000950
+	.bss        start:0x000006E8 end:0x00000D30 align:8
+
+stg53D/assets/object_interaction_state.c:
+	.bss start:0x00000D30 end:0x00000D78 align:8
+
+
+
+STAGE/stg53_cosmicwall_2p/particle_emitter.c:
+	.text       start:0x0001B4FC end:0x0001BED0
+	.rodata     start:0x00000950 end:0x00000980
+	.data       start:0x0002C268 end:0x0002C2E4
+
+stg53D/assets/emerald_models.c:
+	.data       start:0x0002C2E8 end:0x000329C8 align:8
+
+OBJECT/shared/emerald_with_pickup/emerald.c:
+	.text       start:0x0001BED0 end:0x0001ECE0
+	.rodata     start:0x00000980 end:0x000009D8
+
+
+common/goal_ring.c:
+	.text       start:0x0001ECE0 end:0x0001ECE4
+	.text       start:0x0001ECE4 end:0x0001FFFC
+	.rodata     start:0x000009D8 end:0x00000A30
+
+
+common/hint_box.c:
+	.text       start:0x0001FFFC end:0x00020A1C
+	.rodata     start:0x00000A30 end:0x00000A5C
+
+STAGE/stg53_cosmic_wall_2p/rotating_platform.c:
+	.text       start:0x00020A1C end:0x00021588
+	.rodata     start:0x00000A60 end:0x00000A88
+	.data start:0x000338A8 end:0x000352F4 align:8
+
+STAGE/stg53_cosmicwall_2p/ground_item_controller.c:
+	.text       start:0x00021588 end:0x00022730
+	.rodata     start:0x00000A88 end:0x00000AC0
+
+
+
+
+
+STAGE/stg53_cosmic_wall_2p/item_monitor.c:
+	.text       start:0x00022730 end:0x000232AC
+	.text       start:0x000232AC end:0x000233D8
+	.data       start:0x000362E0 end:0x00036D78 align:8
+	.rodata     start:0x00000AC0 end:0x00000AFC
+
+
+common/floating_reward_dispatch.c:
+	.text       start:0x000233D8 end:0x0002351C
+	.data       start:0x00036D78 end:0x000376D0
+
+
+STAGE/stg53_cosmic_wall_2p/floating_reward.c:
+	.text       start:0x0002351C end:0x00023F7C
+	.text       start:0x00023F7C end:0x000241D8
+	.rodata     start:0x00000B00 end:0x00000B50
+	.data start:0x000376D0 end:0x000376DC align:8
+
+
+STAGE/stg53_cosmicwall_2p/stage_volume_setup.c:
+	.text       start:0x000241DC end:0x0002420C
+
+STAGE/stg53_cosmic_wall_2p/o_kdasiba.c:
+	.text       start:0x0002420C end:0x00024BC0
+	.rodata     start:0x00000B50 end:0x00000B9C
+	.data       start:0x000376E0 end:0x0003809C align:32
+
+STAGE/stg53_cosmic_wall_2p/kd_door_sum_shake_harmonics.c:
+	.text       start:0x00024BC0 end:0x000255DC
+	.rodata     start:0x00000BA0 end:0x00000BD8
+
+stg53D/conditional_item.c:
+	.text       start:0x000255DC end:0x000257F4
+
+OBJECT/o_kddrng.c:
+	.text       start:0x000257F4 end:0x00026768
+	.rodata     start:0x00000BD8 end:0x00000C08
+
+common/conditional_spring.c:
+	.text       start:0x00026768 end:0x00026A9C
+
+STAGE/stg53_cosmic_wall_2p/kd_warp_hole.c:
+	.text       start:0x00026A9C end:0x00027CB8
+	.rodata     start:0x00000C08 end:0x00000C30
+
+STAGE/stg53_cosmic_wall_2p/stage_interaction.c:
+	.text       start:0x00027CB8 end:0x0002871C
+	.rodata     start:0x00000C30 end:0x00000C60
+	.data       start:0x000387C0 end:0x0003A5E8 align:32
+
+STAGE/stg53_cosmic_wall_2p/upgrade_item.c:
+	.text       start:0x0002871C end:0x0002A86C
+	.rodata     start:0x00000C60 end:0x00000CD0
+	.data       start:0x0004FC20 end:0x000501B8 align:8
+
+STAGE/stg53_cosmic_wall_2p/omochao_fallback_dialogue.c:
+	.text       start:0x0002B284 end:0x0002F690
+	.rodata     start:0x00000CD0 end:0x00000DB4
+	.data       start:0x00050260 end:0x000550E4 align:32
+
+STAGE/stg53_cosmic_wall_2p/fragment_collapse.c:
+	.text       start:0x0002F690 end:0x0003015C
+	.rodata     start:0x00000DB8 end:0x00000E00
+	.data       start:0x00055100 end:0x000575A0 align:32
+
+
+OBJECT/o_ring.c:
+	.text       start:0x000301B8 end:0x00032474
+	.rodata     start:0x00000E00 end:0x00000E98
+	.data       start:0x000575A0 end:0x00058E20
+	.bss        start:0x00000D78 end:0x00000D88
+
+
+common/range_task_idle.c:
+	.text       start:0x00032474 end:0x0003249C
+
+STAGE/stg53_cosmic_wall_2p/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0003249C end:0x00034100
+	.rodata     start:0x00000E98 end:0x00000F30
+	.data       start:0x0005CA48 end:0x0005CAEC align:8
+
+OBJECT/shared/switch_movable/switch_movable.c:
+	.text       start:0x00034100 end:0x00035DB0
+	.rodata     start:0x00000F30 end:0x00000FC0
+
+stg53D/assets/sikake_model_set.c:
+	.data       start:0x0005CB00 end:0x0005FA80 align:32
+
+
+STAGE/stg53_cosmic_wall_2p/savepoint.c:
+	.text       start:0x00035DB0 end:0x00036E40
+	.rodata     start:0x00000FC0 end:0x00000FF4
+	.data       start:0x0005FA80 end:0x00061DDC align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x000374A4 end:0x00038950
+	.rodata     start:0x00000FF8 end:0x00001048
+
+STAGE/stg53_cosmicwall_2p/o_skull.c:
+	.text       start:0x00038970 end:0x000391A8
+	.rodata     start:0x00001048 end:0x00001080
+
+STAGE/stg53_cosmic_wall_2p/o_solid_box.c:
+	.text       start:0x000391A8 end:0x000394E0
+	.rodata     start:0x00001080 end:0x000010A8
+
+
+common/chunk_model_display.c:
+	.text       start:0x000394E0 end:0x0003954C
+
+STAGE/stg53_cosmic_wall_2p/o_spring.c:
+	.text       start:0x0003954C end:0x0003A670
+	.rodata     start:0x000010A8 end:0x00001104
+	.bss        start:0x00000DA0 end:0x00000DA4
+	.data       start:0x00065BE0 end:0x000682F4 align:32
+
+stg53D/assets/savepoint_with_aligned_hint_state.c:
+	.bss        start:0x00000D88 end:0x00000DA0 align:8
+
+
+
+stg53D/assets/projectile_effect_task_state.c:
+	.bss        start:0x00000DB8 end:0x00000DCC align:8
+
+common/phase_particle_core.c:
+	.text       start:0x0003A670 end:0x0003B820
+	.rodata     start:0x00001108 end:0x00001148
+
+STAGE/stg53_cosmicwall_2p/bouncing_switch_dispatch.c:
+	.text       start:0x0003B820 end:0x0003B898
+
+
+common/bouncing_switch.c:
+	.text       start:0x0003B898 end:0x0003CBDC
+	.rodata     start:0x00001148 end:0x000011C8
+
+
+common/switch_state_utilities.c:
+	.text       start:0x0003CBDC end:0x0003CE44
+
+stg53D/assets/sikake_12_13_16_rotating_pickup_models.c:
+	.data       start:0x00061DE0 end:0x00064EF8 align:32
+
+
+stg53D/assets/ginja_stage_models.c:
+	.data       start:0x00069480 end:0x0006B128 align:32
+
+STAGE/stg53_cosmicwall_2p/spring_player_platform.c:
+	.text       start:0x0003CE44 end:0x0003E38C
+	.rodata     start:0x000011C8 end:0x00001228
+	.data       start:0x0006B128 end:0x0006B16C
+	.bss        start:0x00000DA8 end:0x00000DAC align:8
+
+common/player_reward_trigger.c:
+	.text       start:0x0003E414 end:0x0003E640
+	.rodata     start:0x00001228 end:0x00001230
+
+STAGE/stg53_cosmic_wall_2p/streak.c:
+	.text       start:0x0003E644 end:0x0003EBF8
+	.rodata     start:0x00001230 end:0x00001258
+	.data start:0x0006B170 end:0x0006B17D align:8
+
+
+STAGE/stg53_cosmicwall_2p/enemy_bomb.c:
+	.text       start:0x0003EBF8 end:0x00040674
+	.rodata     start:0x00001258 end:0x000012EC
+	.bss        start:0x00000DB0 end:0x00000DB4 align:8
+	.data       start:0x0006B180 end:0x0006C076 align:8
+
+
+
+common/shrinking_sprite.c:
+	.text       start:0x00040674 end:0x00040BE4
+	.rodata     start:0x000012F0 end:0x00001330
+
+STAGE/stg53/enemy_bullet.c:
+	.text       start:0x00040BE4 end:0x0004194C
+	.rodata     start:0x00001330 end:0x00001378
+	.data start:0x0006C400 end:0x0006C41C align:8
+
+STAGE/stg53/enemy_laser.c:
+	.text       start:0x0004194C end:0x00042444
+	.rodata     start:0x00001378 end:0x000013B0
+
+
+STAGE/stg53_cosmicwall_2p/fade_sprite.c:
+	.text       start:0x00042444 end:0x00042A54
+	.rodata     start:0x000013B0 end:0x00001444
+	.bss        start:0x00000DD0 end:0x00002DD8 align:8
+
+stg53D/assets/enemy_texture_task_state.c:
+	.bss        start:0x00002DD8 end:0x00002E0C align:8
+
+stg53D/assets/golem_child_state.c:
+	.bss        start:0x00002E10 end:0x00002E18 align:8
+
+common/enemy_light.c:
+	.text       start:0x00042A54 end:0x00042BB0
+
+STAGE/stg53_cosmic_wall_2p/timed_burst_with_spawn.c:
+	.text       start:0x00042BB0 end:0x00043FF4
+	.rodata     start:0x00001448 end:0x00001504
+	.data       start:0x0006C9F0 end:0x0006E953 align:8
+	.text       start:0x00043FF4 end:0x00044120
+
+
+
+common/animated_enemy.c:
+	.text       start:0x00044120 end:0x0004415C
+	.text       start:0x0004415C end:0x00044F3C
+	.rodata     start:0x00001508 end:0x00001550
+	.data       start:0x00070840 end:0x0007085C
+
+stg53D/assets/goldk_models.c:
+	.data       start:0x0006E958 end:0x0007083F align:8
+
+
+
+
+
+
+common/golem_child_texture_tasks.c:
+	.text       start:0x00048848 end:0x00048884
+
+STAGE/stg53_cosmic_wall_2p/golem_child.c:
+	.text       start:0x00048884 end:0x0004B3F8
+	.text       start:0x0004B3F8 end:0x0004B50C
+	.rodata     start:0x00001648 end:0x000016F8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_00000000_text.c; complete allocated sections retained.
+STAGE/stg53_cosmicwall_2p/modmod.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+	.data       start:0x00000000 end:0x00000558 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_00000160_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_00003298_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_00011444_text.c; complete allocated sections retained.
+STAGE/stg53/stop_lsd_and_lockon.c:
+	.text        start:0x00011444 end:0x000116C4
+	.data start:0x00023B70 end:0x00023BA0 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_000149CC_text.c; complete allocated sections retained.
+STAGE/stg53_cosmic_wall_2p/mobile_land_actor_update.c:
+	.text        start:0x000149CC end:0x00014A68
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_00038950_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x00038950 end:0x00038970
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_0003E38C_text.c; complete allocated sections retained.
+STAGE/stg53_cosmic_wall_2p/o_wsmmls.c:
+	.text        start:0x0003E38C end:0x0003E414
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg53D/auto_00_0004B3F8_text.c; complete allocated sections retained.
+
+STAGE/stg53/task_light_controller.c:
+	.text        start:0x00004030 end:0x000050EC
+	.rodata      start:0x00000220 end:0x00000228
+
+STAGE/stg53_cosmicwall_2p/stage_services.c:
+	.text       start:0x0002A86C end:0x0002B284
+	.data        start:0x00050238 end:0x0005024F align:8
+
+common/message_cycle.c:
+	.text       start:0x00036E40 end:0x000374A4
+
+stg53D/assets/scene_texture_registry.c:
+	.data start:0x0000BC20 end:0x0000BE18 align:8
+
+
+stg53D/assets/sign_end_models.c:
+	.data start:0x0000BE20 end:0x0000CBB8 align:32
+
+
+
+
+stg53D/assets/cosmic_scenery_models.c:
+	.data start:0x0000FCE0 end:0x0001173C align:32
+
+stg53D/assets/ginja_scene_assets.c:
+	.data       start:0x00013D00 end:0x0001EE4C align:32
+
+
+
+stg53D/assets/ginja_geometry.c:
+	.data start:0x00007220 end:0x00009FAC align:32
+
+
+stg53D/assets/model_resources.c:
+	.data start:0x0001EE60 end:0x00021D38 align:32
+
+
+stg53D/assets/kumi_enemy_guard_model_motion_and_textures.c:
+	.data       start:0x000752F8 end:0x00076EC0 align:8
+
+stg53D/assets/chunk_models.c:
+	.data start:0x00076EC0 end:0x000792E0 align:8
+
+
+stg53D/assets/golem_child_models.c:
+	.data       start:0x0007D708 end:0x00083CE0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg53D/assets/chunk_display_base_models.c:
+	.data       start:0x00064FC0 end:0x000659DE align:8
+
+
+stg53D/assets/chunk_display_model.c:
+	.data       start:0x000659E0 end:0x00065BD4 align:8
+
+stg53D/assets/projectile_models_and_collision.c:
+	.data       start:0x0006C078 end:0x0006C3FD align:8
+
+stg53D/assets/expanding_projectile_resources.c:
+	.data       start:0x0006C420 end:0x0006C9EB align:8
+
+
+
+stg53D/assets/enemy_scene_resources.c:
+	.data       start:0x0007C6B8 end:0x0007D6B6 align:8
+
+
+
+
+stg53D/assets/render_objects.c:
+	.data start:0x00004740 end:0x00007214 align:32
+
+
+
+stg53D/assets/triple_spring_models.c:
+	.data       start:0x00023FA0 end:0x000258DD align:32
+
+
+
+stg53D/assets/chao_key_models.c:
+	.data       start:0x000279B8 end:0x00028D24 align:8
+
+
+
+stg53D/assets/wood_container_models.c:
+	.data start:0x0002A1E0 end:0x0002B1B8 align:32
+
+stg53D/assets/ring_target_models.c:
+	.data start:0x0002B1B8 end:0x0002C264 align:8
+
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x0003015C end:0x000301B8
+
+stg53D/assets/hint_box_models.c:
+	.data       start:0x000329C8 end:0x000338A8 align:8
+
+stg53D/assets/ground_monitor_reward_models.c:
+	.data       start:0x00035300 end:0x00036190 align:32
+
+stg53D/assets/upgrade_item_model.c:
+	.data       start:0x0003A5E8 end:0x0003B838 align:8
+
+
+
+
+
+
+stg53D/assets/kumi_third_variant_assets.c:
+	.data       start:0x0007B5E0 end:0x0007C6B8 align:8
+
+
+
+
+
+
+
+stg53D/assets/chunk_fixture_models.c:
+	.data       start:0x000380A0 end:0x000387A8 align:8
+
+
+
+
+STAGE/stg53_cosmicwall_2p/rail_enemy_path.c:
+	.text       start:0x00044F3C end:0x00045CA0
+	.rodata     start:0x00001550 end:0x000015A8 align:8
+	.data       start:0x00070860 end:0x00072DE7 align:8
+
+
+
+
+
+
+stg53D/assets/item_icon_textures.c:
+	.data start:0x00023148 end:0x00023383 align:8
+
+stg53D/assets/spark_and_fog_resources.c:
+	.data       start:0x00023388 end:0x0002344B align:8
+
+
+stg53D/assets/lens_flare_textures.c:
+	.data start:0x00023450 end:0x000236DC align:8
+
+
+stg53D/assets/ring_group_textures.c:
+	.data start:0x000238A0 end:0x00023948 align:8
+
+
+stg53D/assets/launcher_effect_textures.c:
+	.data       start:0x000239B8 end:0x00023B70 align:8
+
+
+stg53D/assets/snow_textures.c:
+	.data       start:0x00023BA0 end:0x00023D0F align:8
+
+
+stg53D/assets/splash_textures.c:
+	.data       start:0x00023D10 end:0x00023F95 align:8
+
+
+
+
+
+
+
+
+
+stg53D/assets/ground_monitor_rewards_and_collision.c:
+	.data start:0x00036190 end:0x000362CB align:8
+
+
+
+stg53D/assets/model_uv_polygon_stream.c:
+	.data       start:0x0003B838 end:0x0004F8D7 align:8
+
+stg53D/assets/upgrade_particle_resources.c:
+	.data start:0x0004F8D8 end:0x0004FC1E align:8
+
+stg53D/assets/upgrade_item_settings_and_sequence_trigger_collision.c:
+	.data start:0x000501B8 end:0x00050238 align:8
+
+
+stg53D/assets/sikake_01_texture_mesh.c:
+	.data       start:0x00058E20 end:0x0005CA48 align:32
+
+
+
+stg53D/assets/hint_box_render_settings.c:
+	.data start:0x00064EF8 end:0x00064FBF align:8
+
+stg53D/assets/phase_particle_resources.c:
+	.data       start:0x000682F8 end:0x00069474 align:8
+
+
+stg53D/assets/cosmic_wall_2p_object_meshes.c:
+	.data       start:0x000792E0 end:0x0007B5E0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg53D/assets/background_and_drill_state.c:
+	.bss        start:0x00000000 end:0x00000258 align:8
+
+
+
+
+
+stg53D/assets/particle_and_model_state.c:
+	.bss start:0x00000698 end:0x000006D4 align:8
+
+
+
+
+stg53D/assets/miu_fragment_texture_name.c:
+	.data start:0x00009FB0 end:0x00009FBE align:8
+
+stg53D/assets/ground_monitor_reward_name.c:
+	.data start:0x000362D0 end:0x000362DD align:8

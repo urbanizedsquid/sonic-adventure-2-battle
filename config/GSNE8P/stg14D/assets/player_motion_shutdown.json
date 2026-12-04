@@ -1,0 +1,1139 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_13_rotation_keys!.data:0xaad88",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_14_rotation_keys!.data:0xaae88",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_17_rotation_keys!.data:0xaaea8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_18_rotation_keys!.data:0xaafa8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_19_rotation_keys!.data:0xab028",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_23_rotation_keys!.data:0xab108",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_24_rotation_keys!.data:0xab208",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_27_rotation_keys!.data:0xab228",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_28_rotation_keys!.data:0xab328",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_28_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_29_rotation_keys!.data:0xab428",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_29_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_31_rotation_keys!.data:0xab528",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_31_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_32_rotation_keys!.data:0xab548",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_33_rotation_keys!.data:0xab648",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_33_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_37_rotation_keys!.data:0xab718",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_38_rotation_keys!.data:0xab818",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_39_rotation_keys!.data:0xab918",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_41_rotation_keys!.data:0xaba18",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_44_rotation_keys!.data:0xabb18",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_4_rotation_keys!.data:0xaaa58",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_51_rotation_keys!.data:0xabc18",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_53_rotation_keys!.data:0xabd18",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_56_rotation_keys!.data:0xabe18",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_57_rotation_keys!.data:0xabf18",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_58_rotation_keys!.data:0xac018",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_60_rotation_keys!.data:0xac118",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_7_rotation_keys!.data:0xaab58",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_8_rotation_keys!.data:0xaac58",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_1_node_9_rotation_keys!.data:0xaacc8",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_1_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_0_position_keys!.data:0xac604",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_0_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_13_rotation_keys!.data:0xacc64",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_14_rotation_keys!.data:0xace64",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_17_rotation_keys!.data:0xad064",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_18_rotation_keys!.data:0xad264",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_19_rotation_keys!.data:0xad464",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_23_rotation_keys!.data:0xad664",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_24_rotation_keys!.data:0xad864",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_27_rotation_keys!.data:0xada64",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_28_rotation_keys!.data:0xada84",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_28_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_29_rotation_keys!.data:0xadaa4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_29_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_2_position_keys!.data:0xac624",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_2_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_32_rotation_keys!.data:0xadac4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_33_rotation_keys!.data:0xadcc4",
+      "format": "asset:NJS_MKEY_A:25",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_33_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_37_rotation_keys!.data:0xade54",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_38_rotation_keys!.data:0xae054",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_39_rotation_keys!.data:0xae254",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_41_rotation_keys!.data:0xae454",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_44_rotation_keys!.data:0xae564",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_4_rotation_keys!.data:0xac644",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_51_rotation_keys!.data:0xae764",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_53_rotation_keys!.data:0xae964",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_56_rotation_keys!.data:0xaeb64",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_57_rotation_keys!.data:0xaed64",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_58_rotation_keys!.data:0xaef64",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_60_rotation_keys!.data:0xaf164",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_7_rotation_keys!.data:0xac664",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_8_rotation_keys!.data:0xac864",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_2_node_9_rotation_keys!.data:0xaca64",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_2_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_0_position_keys!.data:0xaf660",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_0_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_13_rotation_keys!.data:0xafee0",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_14_rotation_keys!.data:0xb00f0",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_17_rotation_keys!.data:0xb0300",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_18_rotation_keys!.data:0xb0510",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_19_rotation_keys!.data:0xb0720",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_23_rotation_keys!.data:0xb0930",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_24_rotation_keys!.data:0xb0b40",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_27_rotation_keys!.data:0xb0d50",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_28_rotation_keys!.data:0xb0f60",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_28_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_29_rotation_keys!.data:0xb1050",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_29_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_2_position_keys!.data:0xaf680",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_2_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_32_rotation_keys!.data:0xb1140",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_33_rotation_keys!.data:0xb1350",
+      "format": "asset:NJS_MKEY_A:26",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_33_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_37_rotation_keys!.data:0xb14f0",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_38_rotation_keys!.data:0xb1700",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_39_rotation_keys!.data:0xb1910",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_41_rotation_keys!.data:0xb1b20",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_44_rotation_keys!.data:0xb1b40",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_4_rotation_keys!.data:0xaf6a0",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_51_rotation_keys!.data:0xb1d50",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_53_rotation_keys!.data:0xb1f60",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_56_rotation_keys!.data:0xb2170",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_57_rotation_keys!.data:0xb2380",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_58_rotation_keys!.data:0xb2590",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_60_rotation_keys!.data:0xb27a0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_7_rotation_keys!.data:0xaf8b0",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_8_rotation_keys!.data:0xafac0",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_3_node_9_rotation_keys!.data:0xafcd0",
+      "format": "asset:NJS_MKEY_A:33",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_3_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_0_position_keys!.data:0xb2bac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_0_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_13_rotation_keys!.data:0xb2c6c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_14_rotation_keys!.data:0xb2c8c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_17_rotation_keys!.data:0xb2cac",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_18_rotation_keys!.data:0xb2ccc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_19_rotation_keys!.data:0xb2cec",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_23_rotation_keys!.data:0xb2d0c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_24_rotation_keys!.data:0xb2d2c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_27_rotation_keys!.data:0xb2d4c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_2_position_keys!.data:0xb2bcc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_2_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_32_rotation_keys!.data:0xb2d6c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_37_rotation_keys!.data:0xb2d8c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_38_rotation_keys!.data:0xb2dac",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_39_rotation_keys!.data:0xb2dcc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_41_rotation_keys!.data:0xb2dec",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_44_rotation_keys!.data:0xb2e0c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_4_rotation_keys!.data:0xb2bec",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_51_rotation_keys!.data:0xb2e2c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_53_rotation_keys!.data:0xb2e4c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_56_rotation_keys!.data:0xb2e6c",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_57_rotation_keys!.data:0xb2ecc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_58_rotation_keys!.data:0xb2eec",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_60_rotation_keys!.data:0xb2f1c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_7_rotation_keys!.data:0xb2c0c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_8_rotation_keys!.data:0xb2c2c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_4_node_9_rotation_keys!.data:0xb2c4c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_4_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_0_position_keys!.data:0xb3328",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_0_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_13_rotation_keys!.data:0xb33e8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_14_rotation_keys!.data:0xb3408",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_17_rotation_keys!.data:0xb3428",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_18_rotation_keys!.data:0xb3448",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_19_rotation_keys!.data:0xb3468",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_23_rotation_keys!.data:0xb3488",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_24_rotation_keys!.data:0xb34a8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_27_rotation_keys!.data:0xb34c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_2_position_keys!.data:0xb3348",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_2_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_32_rotation_keys!.data:0xb34e8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_37_rotation_keys!.data:0xb3508",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_38_rotation_keys!.data:0xb3528",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_39_rotation_keys!.data:0xb3548",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_41_rotation_keys!.data:0xb3568",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_44_rotation_keys!.data:0xb3588",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_4_rotation_keys!.data:0xb3368",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_51_rotation_keys!.data:0xb35a8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_53_rotation_keys!.data:0xb35c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_56_rotation_keys!.data:0xb35e8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_57_rotation_keys!.data:0xb3618",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_58_rotation_keys!.data:0xb3638",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_60_rotation_keys!.data:0xb3658",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_7_rotation_keys!.data:0xb3388",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_8_rotation_keys!.data:0xb33a8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_5_node_9_rotation_keys!.data:0xb33c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_5_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_0_position_keys!.data:0xb3a64",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_0_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_13_rotation_keys!.data:0xb42a4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_14_rotation_keys!.data:0xb44a4",
+      "format": "asset:NJS_MKEY_A:25",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_17_rotation_keys!.data:0xb4634",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_18_rotation_keys!.data:0xb4834",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_19_rotation_keys!.data:0xb4a34",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_23_rotation_keys!.data:0xb4c34",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_24_rotation_keys!.data:0xb4e34",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_27_rotation_keys!.data:0xb5034",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_28_rotation_keys!.data:0xb5234",
+      "format": "asset:NJS_MKEY_A:28",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_28_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_29_rotation_keys!.data:0xb53f4",
+      "format": "asset:NJS_MKEY_A:29",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_29_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_2_position_keys!.data:0xb3a84",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_2_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_31_rotation_keys!.data:0xb55c4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_31_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_32_rotation_keys!.data:0xb55e4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_33_rotation_keys!.data:0xb5604",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_33_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_37_rotation_keys!.data:0xb5624",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_38_rotation_keys!.data:0xb5644",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_39_rotation_keys!.data:0xb5664",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_41_rotation_keys!.data:0xb5684",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_44_rotation_keys!.data:0xb56a4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_4_rotation_keys!.data:0xb3aa4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_51_rotation_keys!.data:0xb58a4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_53_rotation_keys!.data:0xb5aa4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_56_rotation_keys!.data:0xb5ca4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_57_rotation_keys!.data:0xb5cc4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_58_rotation_keys!.data:0xb5ce4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_60_rotation_keys!.data:0xb5d04",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_7_rotation_keys!.data:0xb3ca4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_8_rotation_keys!.data:0xb3ea4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_6_node_9_rotation_keys!.data:0xb40a4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_6_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_0_position_keys!.data:0xb6110",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_0_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_13_rotation_keys!.data:0xb6950",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_14_rotation_keys!.data:0xb6b50",
+      "format": "asset:NJS_MKEY_A:28",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_17_rotation_keys!.data:0xb6d10",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_18_rotation_keys!.data:0xb6f10",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_19_rotation_keys!.data:0xb7110",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_23_rotation_keys!.data:0xb7310",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_24_rotation_keys!.data:0xb7510",
+      "format": "asset:NJS_MKEY_A:28",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_27_rotation_keys!.data:0xb76d0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_28_rotation_keys!.data:0xb78d0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_28_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_29_rotation_keys!.data:0xb7ad0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_29_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_2_position_keys!.data:0xb6130",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_2_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_31_rotation_keys!.data:0xb7cd0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_31_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_32_rotation_keys!.data:0xb7cf0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_33_rotation_keys!.data:0xb7d10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_33_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_37_rotation_keys!.data:0xb7d30",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_38_rotation_keys!.data:0xb7d50",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_39_rotation_keys!.data:0xb7d70",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_41_rotation_keys!.data:0xb7d90",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_44_rotation_keys!.data:0xb7db0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_4_rotation_keys!.data:0xb6150",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_51_rotation_keys!.data:0xb7fb0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_53_rotation_keys!.data:0xb81b0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_56_rotation_keys!.data:0xb83b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_57_rotation_keys!.data:0xb83d0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_58_rotation_keys!.data:0xb83f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_60_rotation_keys!.data:0xb8410",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_7_rotation_keys!.data:0xb6350",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_8_rotation_keys!.data:0xb6550",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_7_node_9_rotation_keys!.data:0xb6750",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_7_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_13_rotation_keys!.data:0xb8a9c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_14_rotation_keys!.data:0xb8b2c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_14_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_17_rotation_keys!.data:0xb8b4c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_17_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_18_rotation_keys!.data:0xb8bdc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_18_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_19_rotation_keys!.data:0xb8c6c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_19_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_23_rotation_keys!.data:0xb8cfc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_23_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_24_rotation_keys!.data:0xb8d8c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_24_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_27_rotation_keys!.data:0xb8dcc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_27_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_28_rotation_keys!.data:0xb8e5c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_28_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_29_rotation_keys!.data:0xb8eec",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_29_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_2_position_keys!.data:0xb881c",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_2_position_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_2_rotation_keys!.data:0xb88ac",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_2_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_32_rotation_keys!.data:0xb8f7c",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_32_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_33_rotation_keys!.data:0xb8fdc",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_33_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_37_rotation_keys!.data:0xb903c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_37_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_38_rotation_keys!.data:0xb908c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_38_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_39_rotation_keys!.data:0xb90dc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_39_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_41_rotation_keys!.data:0xb912c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_41_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_44_rotation_keys!.data:0xb91bc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_44_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_4_rotation_keys!.data:0xb88cc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_51_rotation_keys!.data:0xb924c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_51_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_53_rotation_keys!.data:0xb92dc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_53_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_56_rotation_keys!.data:0xb936c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_56_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_57_rotation_keys!.data:0xb93ec",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_57_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_58_rotation_keys!.data:0xb943c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_58_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_60_rotation_keys!.data:0xb948c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_60_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_7_rotation_keys!.data:0xb88ec",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_8_rotation_keys!.data:0xb897c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_player_motion_shutdown_motion_8_node_9_rotation_keys!.data:0xb8a0c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_player_motion_shutdown_motion_8_node_9_rotation_keys"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_01!.rodata:0xc0",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_01"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_02!.rodata:0xc4",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_02"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_03!.rodata:0xc8",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_03"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_04!.rodata:0xcc",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_04"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_05!.rodata:0x110",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_05"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_06!.rodata:0x114",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_06"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_07!.rodata:0x118",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_07"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_08!.rodata:0x11c",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_08"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_09!.rodata:0x120",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_09"
+    },
+    {
+      "symbol": "SonicVsShadowFinalRidePlatformFloatValues_10!.rodata:0x124",
+      "format": "asset:float:1",
+      "name": "ASSET_SonicVsShadowFinalRidePlatformFloatValues_10"
+    }
+  ]
+}

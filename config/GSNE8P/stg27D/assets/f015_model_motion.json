@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_f015_model_motion_2_node_1_position_keys!.data:0xd0874",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_f015_model_motion_2_node_1_position_keys"
+    },
+    {
+      "symbol": "lost_colony_f015_model_motion_2_node_3_position_keys!.data:0xd0894",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_f015_model_motion_2_node_3_position_keys"
+    },
+    {
+      "symbol": "lost_colony_f015_model_motion_2_node_4_position_keys!.data:0xd08b4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_f015_model_motion_2_node_4_position_keys"
+    },
+    {
+      "symbol": "lost_colony_f015_model_motion_1_node_1_position_keys!.data:0xd0668",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_f015_model_motion_1_node_1_position_keys"
+    },
+    {
+      "symbol": "lost_colony_f015_model_motion_1_node_3_position_keys!.data:0xd06b8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_f015_model_motion_1_node_3_position_keys"
+    },
+    {
+      "symbol": "lost_colony_f015_model_motion_1_node_4_position_keys!.data:0xd0708",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_f015_model_motion_1_node_4_position_keys"
+    },
+    {
+      "symbol": "lost_colony_f015_model_motion_1_node_6_position_keys!.data:0xd0758",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_f015_model_motion_1_node_6_position_keys"
+    },
+    {
+      "symbol": "lost_colony_f015_model_motion_1_node_6_rotation_keys!.data:0xd07a8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_lost_colony_f015_model_motion_1_node_6_rotation_keys"
+    }
+  ]
+}

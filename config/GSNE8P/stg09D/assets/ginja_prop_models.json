@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_ginja_prop_models_geometry_materials_1!.data:0x8411c",
+      "format": "asset:Fields_R_u8_Z3_u32_E:10",
+      "name": "ASSET_basic_test_ginja_prop_models_geometry_materials_1"
+    },
+    {
+      "symbol": "prison_lane_ginja_prop_models_geometry_materials_2!.data:0x847e4",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_basic_test_ginja_prop_models_geometry_materials_2"
+    }
+  ]
+}

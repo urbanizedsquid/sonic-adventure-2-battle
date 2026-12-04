@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_upgrade_item_chunk_model_01_polygons!.data:0xc5c2c",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_lbl_59_data_C5C2C"
+    },
+    {
+      "symbol": "death_chamber_2p_upgrade_primary_model_vertex_commands!.data:0xc615c",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_death_chamber_2p_upgrade_primary_model_vertex_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_upgrade_item_chunk_model_02_polygons!.data:0xc6924",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_59_data_C6924"
+    },
+    {
+      "symbol": "death_chamber_2p_upgrade_secondary_models_vertex_commands_01!.data:0xc6958",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_death_chamber_2p_upgrade_secondary_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_upgrade_item_chunk_model_03_polygons!.data:0xc6a00",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_lbl_59_data_C6A00"
+    },
+    {
+      "symbol": "death_chamber_2p_upgrade_secondary_models_vertex_commands_02!.data:0xc6adc",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_death_chamber_2p_upgrade_secondary_models_vertex_commands_02"
+    }
+  ]
+}

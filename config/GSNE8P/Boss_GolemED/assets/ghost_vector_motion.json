@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ghost_vector_motion_vectors_1!.data:0x1406d8",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_shared_ghost_vector_motion_vectors_1"
+    },
+    {
+      "symbol": "shared_ghost_vector_motion_vectors_2!.data:0x140b7c",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_shared_ghost_vector_motion_vectors_2"
+    },
+    {
+      "symbol": "shared_ghost_vector_motion_vectors_3!.data:0x141020",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_shared_ghost_vector_motion_vectors_3"
+    }
+  ]
+}

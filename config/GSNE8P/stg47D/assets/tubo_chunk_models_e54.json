@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_07_polygon_commands!.data:0x5d5fc",
+      "format": "asset:Sint16:1156",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_07_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_vertex_commands_07!.data:0x5df04",
+      "format": "asset:CnkDiffuseStream156",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_vertex_commands_07"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_model_08_polygon_commands!.data:0x5e8fc",
+      "format": "asset:Sint16:424",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_model_08_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_tubo_chunk_models_vertex_commands_08!.data:0x5ec4c",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_short_pyramid_2p_tubo_chunk_models_vertex_commands_08"
+    }
+  ]
+}

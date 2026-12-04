@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_emerald_models_signed_words!.data:0x1c9ac",
+      "format": "asset:s32",
+      "name": "ASSET_basic_test_emerald_models_signed_words"
+    }
+  ]
+}

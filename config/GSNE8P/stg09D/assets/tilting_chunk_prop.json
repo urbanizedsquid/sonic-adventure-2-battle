@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_tilting_chunk_prop_chunk_object_1_model_polygon_list!.data:0x43b40",
+      "format": "asset:Sint16:290",
+      "name": "ASSET_prison_lane_tilting_chunk_prop_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_tilting_chunk_prop_chunk_object_2_model_polygon_list!.data:0x44100",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_prison_lane_tilting_chunk_prop_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_tilting_chunk_prop_chunk_object_3_model_polygon_list!.data:0x442e4",
+      "format": "asset:Sint16:274",
+      "name": "ASSET_prison_lane_tilting_chunk_prop_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_tilting_chunk_prop_vertex_list_1!.data:0x43d84",
+      "format": "asset:CnkDiffuseStream50",
+      "name": "ASSET_prison_lane_tilting_chunk_prop_vertex_list_1"
+    },
+    {
+      "symbol": "prison_lane_tilting_chunk_prop_vertex_list_2!.data:0x44188",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_prison_lane_tilting_chunk_prop_vertex_list_2"
+    },
+    {
+      "symbol": "prison_lane_tilting_chunk_prop_vertex_list_3!.data:0x44508",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_prison_lane_tilting_chunk_prop_vertex_list_3"
+    }
+  ]
+}

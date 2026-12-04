@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0xd9634",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0xd9638",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "crazy_gadget_kd_door_fragment_velocity!.data:0xd95e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_data_D95E4"
+    },
+    {
+      "symbol": "crazy_gadget_emit_solid_motion_fragments_float_one_1!.data:0xd95dc",
+      "format": "asset:f32",
+      "name": "ASSET_crazy_gadget_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "crazy_gadget_emit_solid_motion_fragments_float_one_2!.data:0xd95e0",
+      "format": "asset:f32",
+      "name": "ASSET_crazy_gadget_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_collision_shapes_1!.data:0xd93fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_crazy_gadget_solid_motion_model_collision_shapes_1"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_collision_shapes_2!.data:0xd94ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_crazy_gadget_solid_motion_model_collision_shapes_2"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_float_values_bank_1!.data:0xd963c",
+      "format": "asset:f32",
+      "name": "ASSET_crazy_gadget_solid_motion_model_float_values_bank_1"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_float_values_bank_2!.data:0xd9640",
+      "format": "asset:f32",
+      "name": "ASSET_crazy_gadget_solid_motion_model_float_values_bank_2"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_float_values_bank_3!.data:0xd9644",
+      "format": "asset:f32",
+      "name": "ASSET_crazy_gadget_solid_motion_model_float_values_bank_3"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_harmonics_1!.data:0xd93b4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_crazy_gadget_solid_motion_model_harmonics_1"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_harmonics_2!.data:0xd93cc",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_crazy_gadget_solid_motion_model_harmonics_2"
+    },
+    {
+      "symbol": "crazy_gadget_solid_motion_model_harmonics_3!.data:0xd93e4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_crazy_gadget_solid_motion_model_harmonics_3"
+    }
+  ]
+}

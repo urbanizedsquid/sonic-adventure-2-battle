@@ -1,0 +1,2 @@
+#define sand_ocean_2p_stage_prop_collision_settings_texture_list RingGroupTextures
+#include "src/OBJECT/shared/assets/effects/particles/sine_particle_descriptors.inc"

@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "SpringMotionLowerCollisionInfo!.data:0xa3eec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_SpringMotionLowerCollisionInfo"
+    },
+    {
+      "symbol": "deathchamber_spring_motion_execute_float_value_2!.data:0xa3f44",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_A3F44"
+    },
+    {
+      "symbol": "deathchamber_spring_motion_execute_float_value!.data:0xa3f1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_A3F1C"
+    },
+    {
+      "symbol": "death_chamber_spring_motion_signed_words_1!.data:0xa3f38",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_spring_motion_signed_words_1"
+    },
+    {
+      "symbol": "death_chamber_spring_motion_signed_words_2!.data:0xa3f3c",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_spring_motion_signed_words_2"
+    },
+    {
+      "symbol": "death_chamber_spring_motion_signed_words_3!.data:0xa3f40",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_spring_motion_signed_words_3"
+    },
+    {
+      "symbol": "death_chamber_spring_selection_volume!.data:0xa3f4c",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_spring_selection_volume"
+    },
+    {
+      "symbol": "death_chamber_spring_sound_level!.data:0xa3f48",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_spring_sound_level"
+    },
+    {
+      "symbol": "death_chamber_stage_collision_shapes_3!.data:0xa3ebc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_death_chamber_stage_collision_shapes_3"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_25!.data:0xa3cd0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_25"
+    },
+    {
+      "symbol": "death_chamber_stage_vectors_1!.data:0xa3a70",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_stage_vectors_1"
+    },
+    {
+      "symbol": "death_chamber_stage_vectors_2!.data:0xa3af4",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_stage_vectors_2"
+    },
+    {
+      "symbol": "death_chamber_stage_vectors_3!.data:0xa3b78",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_stage_vectors_3"
+    },
+    {
+      "symbol": "death_chamber_stage_vectors_4!.data:0xa3bfc",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_death_chamber_stage_vectors_4"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_25!.data:0xa3d48",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_death_chamber_stage_vertex_commands_25"
+    }
+  ]
+}

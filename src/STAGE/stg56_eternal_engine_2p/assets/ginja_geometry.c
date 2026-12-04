@@ -1,0 +1,2593 @@
+#include "assets/stg56D/ginja_geometry.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char ginja_geometry_miu64_cg009_name[12];
+extern char ginja_geometry_y_co128_02_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_05_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_06_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_07_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_08_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_10_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_11_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_13_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_14_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_15_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co128_16_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co256_01_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co256_03_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co256_04_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co32_01_name[10];
+extern char eternal_engine_2p_ginja_geometry_y_co32_04_name[10];
+extern char eternal_engine_2p_ginja_geometry_y_co512_02_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co512_06_name[11];
+extern char eternal_engine_2p_ginja_geometry_y_co64_01_name[10];
+extern char eternal_engine_2p_ginja_geometry_y_co64_13_name[10];
+extern char eternal_engine_2p_ginja_geometry_y_co64_15_name[10];
+extern char eternal_engine_2p_ginja_geometry_y_co64_6_name[9];
+extern char eternal_engine_2p_ginja_geometry_y_co8_01_name[9];
+extern char eternal_engine_2p_ginja_geometry_y_co8_05_name[9];
+extern char eternal_engine_2p_ginja_geometry_miu256_cg001_name[13];
+extern NJS_TEXNAME eternal_engine_2p_ginja_geometry_texture_names[26];
+extern NJS_TEXLIST eternal_engine_2p_ginja_geometry_texture_list;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_01[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_01_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_01[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_01_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_01[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_01_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_01;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_02[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_02_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_02[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_02_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_02[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_02_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_02;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_03[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_03_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_03[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_03_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_03[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_03_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_03;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_04[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_04_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_04[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_04_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_04[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_04_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_04;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_05[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_05_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_05[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_05_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_05[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_05_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_05;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_06[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_06_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_06[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_06_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_06[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_06_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_06;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_07[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_07_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_07[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_07_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_07[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_07_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_07;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_08[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_08_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_08[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_08_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_08[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_08_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_08;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_09[37];
+extern Uint32 eternal_engine_2p_ginja_geometry_09_vertex_arrays_colors_01[37];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_09[62];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_09_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_09[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets_display_list[224];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_09_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_09;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_10[64];
+extern Uint32 eternal_engine_2p_ginja_geometry_10_vertex_arrays_colors_01[64];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_10[100];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_10_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_10[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets_display_list[448];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_10_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_10;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_11[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_11_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_11[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_11_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_11[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_11_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_11;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_12[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_12_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_12[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_12_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_12[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_12_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_12;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_13[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_13_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_13[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_13_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_13[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_13_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_13;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_14[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_14_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_14[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_14_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_14[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_14_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_14;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_15[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_15_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_15[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_15_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_15[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_15_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_15;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_16[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_16_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_16[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_16_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_16[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_16_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_16;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_17[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_17_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_17[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_17_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_17[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_17_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_17;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_18[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_18_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_18[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_18_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_18[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_18_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_18;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_19[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_19_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_19[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_19_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_19[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_19_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_19;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_20[64];
+extern Uint32 eternal_engine_2p_ginja_geometry_20_vertex_arrays_colors_01[64];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_20[100];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_20_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_20[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets_display_list[448];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_20_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_20;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_21[40];
+extern Uint32 eternal_engine_2p_ginja_geometry_21_vertex_arrays_colors_01[40];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_21[70];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_21_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_21[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets_display_list[288];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_21_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_21;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_22[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_22_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_22[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_22_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_22[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_22_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_22;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_23[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_23_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_23[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_23_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_23[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_23_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_23;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_24[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_24_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_24[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_24_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_24[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_24_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_24;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_25[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_25_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_25[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_25_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_25[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_25_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_25;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_26[4];
+extern Uint32 eternal_engine_2p_ginja_geometry_26_vertex_arrays_colors_01[4];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_26[4];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_26_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_26[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_26_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_26;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_27[144];
+extern Uint32 eternal_engine_2p_ginja_geometry_27_vertex_arrays_colors_01[144];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_27[168];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_27_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_27[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_28[2];
+extern Uint8 eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list[448];
+extern Uint8 eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list_01[352];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_27_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_27;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_28[140];
+extern Uint32 eternal_engine_2p_ginja_geometry_28_vertex_arrays_colors_01[140];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_28[164];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_28_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_29[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_30[2];
+extern Uint8 eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list[448];
+extern Uint8 eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01[320];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_28_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_28;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_29[144];
+extern Uint32 eternal_engine_2p_ginja_geometry_29_vertex_arrays_colors_01[144];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_29[168];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_29_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_31[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_32[2];
+extern Uint8 eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list[448];
+extern Uint8 eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01[352];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_29_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_29;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_30[154];
+extern Uint32 eternal_engine_2p_ginja_geometry_30_vertex_arrays_colors_01[154];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_30[295];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_30_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_33[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_34[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list[1632];
+extern Uint8 eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list_01[128];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_30_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_30;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_31[39];
+extern Uint32 eternal_engine_2p_ginja_geometry_31_vertex_arrays_colors_01[39];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_31[68];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_31_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_35[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets_display_list[256];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_31_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_31;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_32[154];
+extern Uint32 eternal_engine_2p_ginja_geometry_32_vertex_arrays_colors_01[154];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_32[295];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_32_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_36[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_37[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list[1632];
+extern Uint8 eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list_01[128];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_32_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_32;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_33[84];
+extern Uint32 eternal_engine_2p_ginja_geometry_33_vertex_arrays_colors_01[84];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_33[109];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_33_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_38[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_39[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list[256];
+extern Uint8 eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list_01[224];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_33_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_33;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_34[215];
+extern Uint32 eternal_engine_2p_ginja_geometry_34_vertex_arrays_colors_01[215];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_34[345];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_34_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_40[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets_display_list[1984];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_34_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_34;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_35[80];
+extern Uint32 eternal_engine_2p_ginja_geometry_35_vertex_arrays_colors_01[80];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_35[88];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_35_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_41[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets_display_list[384];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_35_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_35;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_36[78];
+extern Uint32 eternal_engine_2p_ginja_geometry_36_vertex_arrays_colors_01[78];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_36[151];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_36_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_42[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_43[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list[544];
+extern Uint8 eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list_01[160];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_36_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_36;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_37[154];
+extern Uint32 eternal_engine_2p_ginja_geometry_37_vertex_arrays_colors_01[154];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_37[295];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_37_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_44[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_45[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list[1632];
+extern Uint8 eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list_01[128];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_37_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_37;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_38[215];
+extern Uint32 eternal_engine_2p_ginja_geometry_38_vertex_arrays_colors_01[215];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_38[345];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_38_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_46[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets_display_list[1984];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_38_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_38;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_39[77];
+extern Uint32 eternal_engine_2p_ginja_geometry_39_vertex_arrays_colors_01[77];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_39[98];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_39_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_47[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_48[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list[256];
+extern Uint8 eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list_01[192];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets[2];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_39_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_39;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_40[63];
+extern Uint32 eternal_engine_2p_ginja_geometry_40_vertex_arrays_colors_01[63];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_40[107];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_40_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_49[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_50[2];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_51[1];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_52[1];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_53[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list[32];
+extern Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_01[32];
+extern Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_02[32];
+extern Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_03[352];
+extern Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_04[64];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets[5];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_40_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_40;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_41[232];
+extern Uint32 eternal_engine_2p_ginja_geometry_41_vertex_arrays_colors_01[232];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_41[480];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_41_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_54[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_55[1];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_56[1];
+extern Uint8 eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list[1760];
+extern Uint8 eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_01[608];
+extern Uint8 eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_02[608];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets[3];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_41_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_41;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_42[41];
+extern Uint32 eternal_engine_2p_ginja_geometry_42_vertex_arrays_colors_01[41];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_42[70];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_42_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_57[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets_display_list[288];
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_42_model;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_42;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_43[24];
+extern Uint32 eternal_engine_2p_ginja_geometry_43_vertex_arrays_colors_01[24];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_43[28];
+extern GJS_ARRAY eternal_engine_2p_ginja_geometry_43_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_58[10];
+extern Uint8 eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets_display_list[160];
+
+char ginja_geometry_miu64_cg009_name[12] __attribute__((aligned(4))) = "miu64_cg009";
+
+char ginja_geometry_y_co128_02_name[11] __attribute__((aligned(4))) = "y_co128_02";
+
+char eternal_engine_2p_ginja_geometry_y_co128_05_name[11] __attribute__((aligned(4))) = "y_co128_05";
+
+char eternal_engine_2p_ginja_geometry_y_co128_06_name[11] __attribute__((aligned(4))) = "y_co128_06";
+
+char eternal_engine_2p_ginja_geometry_y_co128_07_name[11] __attribute__((aligned(4))) = "y_co128_07";
+
+char eternal_engine_2p_ginja_geometry_y_co128_08_name[11] __attribute__((aligned(4))) = "y_co128_08";
+
+char eternal_engine_2p_ginja_geometry_y_co128_10_name[11] __attribute__((aligned(4))) = "y_co128_10";
+
+char eternal_engine_2p_ginja_geometry_y_co128_11_name[11] __attribute__((aligned(4))) = "y_co128_11";
+
+char eternal_engine_2p_ginja_geometry_y_co128_13_name[11] __attribute__((aligned(4))) = "y_co128_13";
+
+char eternal_engine_2p_ginja_geometry_y_co128_14_name[11] __attribute__((aligned(4))) = "y_co128_14";
+
+char eternal_engine_2p_ginja_geometry_y_co128_15_name[11] __attribute__((aligned(4))) = "y_co128_15";
+
+char eternal_engine_2p_ginja_geometry_y_co128_16_name[11] __attribute__((aligned(4))) = "y_co128_16";
+
+char eternal_engine_2p_ginja_geometry_y_co256_01_name[11] __attribute__((aligned(4))) = "y_co256_01";
+
+char eternal_engine_2p_ginja_geometry_y_co256_03_name[11] __attribute__((aligned(4))) = "y_co256_03";
+
+char eternal_engine_2p_ginja_geometry_y_co256_04_name[11] __attribute__((aligned(4))) = "y_co256_04";
+
+char eternal_engine_2p_ginja_geometry_y_co32_01_name[10] __attribute__((aligned(4))) = "y_co32_01";
+
+char eternal_engine_2p_ginja_geometry_y_co32_04_name[10] __attribute__((aligned(4))) = "y_co32_04";
+
+char eternal_engine_2p_ginja_geometry_y_co512_02_name[11] __attribute__((aligned(4))) = "y_co512_02";
+
+char eternal_engine_2p_ginja_geometry_y_co512_06_name[11] __attribute__((aligned(4))) = "y_co512_06";
+
+char eternal_engine_2p_ginja_geometry_y_co64_01_name[10] __attribute__((aligned(4))) = "y_co64_01";
+
+char eternal_engine_2p_ginja_geometry_y_co64_13_name[10] __attribute__((aligned(4))) = "y_co64_13";
+
+char eternal_engine_2p_ginja_geometry_y_co64_15_name[10] __attribute__((aligned(4))) = "y_co64_15";
+
+char eternal_engine_2p_ginja_geometry_y_co64_6_name[9] __attribute__((aligned(4))) = "y_co64_6";
+
+char eternal_engine_2p_ginja_geometry_y_co8_01_name[9] __attribute__((aligned(4))) = "y_co8_01";
+
+char eternal_engine_2p_ginja_geometry_y_co8_05_name[9] __attribute__((aligned(4))) = "y_co8_05";
+
+char eternal_engine_2p_ginja_geometry_miu256_cg001_name[13] __attribute__((aligned(4))) = "miu256_cg001";
+
+NJS_TEXNAME eternal_engine_2p_ginja_geometry_texture_names[26] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_texture_names.inc"
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_0(ginja_geometry_miu64_cg009_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_1(ginja_geometry_y_co128_02_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_2(eternal_engine_2p_ginja_geometry_y_co128_05_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_3(eternal_engine_2p_ginja_geometry_y_co128_06_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_4(eternal_engine_2p_ginja_geometry_y_co128_07_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_5(eternal_engine_2p_ginja_geometry_y_co128_08_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_6(eternal_engine_2p_ginja_geometry_y_co128_10_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_7(eternal_engine_2p_ginja_geometry_y_co128_11_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_8(eternal_engine_2p_ginja_geometry_y_co128_13_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_9(eternal_engine_2p_ginja_geometry_y_co128_14_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_10(eternal_engine_2p_ginja_geometry_y_co128_15_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_11(eternal_engine_2p_ginja_geometry_y_co128_16_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_12(eternal_engine_2p_ginja_geometry_y_co256_01_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_13(eternal_engine_2p_ginja_geometry_y_co256_03_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_14(eternal_engine_2p_ginja_geometry_y_co256_04_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_15(eternal_engine_2p_ginja_geometry_y_co32_01_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_16(eternal_engine_2p_ginja_geometry_y_co32_04_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_17(eternal_engine_2p_ginja_geometry_y_co512_02_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_18(eternal_engine_2p_ginja_geometry_y_co512_06_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_19(eternal_engine_2p_ginja_geometry_y_co64_01_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_20(eternal_engine_2p_ginja_geometry_y_co64_13_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_21(eternal_engine_2p_ginja_geometry_y_co64_15_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_22(eternal_engine_2p_ginja_geometry_y_co64_6_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_23(eternal_engine_2p_ginja_geometry_y_co8_01_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_24(eternal_engine_2p_ginja_geometry_y_co8_05_name) },
+    { eternal_engine_2p_ginja_geometry_texture_names_fields_25(eternal_engine_2p_ginja_geometry_miu256_cg001_name) },
+};
+
+NJS_TEXLIST eternal_engine_2p_ginja_geometry_texture_list = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_texture_list.inc"
+    eternal_engine_2p_ginja_geometry_texture_list_fields_0(eternal_engine_2p_ginja_geometry_texture_names)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_01
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_01_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_01_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_01
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_01_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_01_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_01_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_01) },
+    { eternal_engine_2p_ginja_geometry_01_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_01_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_01_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_01) },
+    { eternal_engine_2p_ginja_geometry_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_01[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_01
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_01, eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_01_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_01_model.inc"
+    eternal_engine_2p_ginja_geometry_01_model_fields_0(eternal_engine_2p_ginja_geometry_01_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_01_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_01 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_01.inc"
+    eternal_engine_2p_ginja_geometry_object_01_fields_0(&eternal_engine_2p_ginja_geometry_01_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_02[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_02
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_02_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_02_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_02[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_02
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_02_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_02_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_02_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_02) },
+    { eternal_engine_2p_ginja_geometry_02_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_02_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_02_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_02) },
+    { eternal_engine_2p_ginja_geometry_02_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_02[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_02
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_02, eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_02_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_02_model.inc"
+    eternal_engine_2p_ginja_geometry_02_model_fields_0(eternal_engine_2p_ginja_geometry_02_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_02 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_02.inc"
+    eternal_engine_2p_ginja_geometry_object_02_fields_0(&eternal_engine_2p_ginja_geometry_02_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_03[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_03
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_03_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_03_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_03[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_03
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_03_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_03_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_03_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_03) },
+    { eternal_engine_2p_ginja_geometry_03_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_03_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_03_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_03) },
+    { eternal_engine_2p_ginja_geometry_03_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_03[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_03
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_03, eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_03_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_03_model.inc"
+    eternal_engine_2p_ginja_geometry_03_model_fields_0(eternal_engine_2p_ginja_geometry_03_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_03_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_03 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_03.inc"
+    eternal_engine_2p_ginja_geometry_object_03_fields_0(&eternal_engine_2p_ginja_geometry_03_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_04[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_04
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_04_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_04_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_04[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_04
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_04_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_04_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_04_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_04) },
+    { eternal_engine_2p_ginja_geometry_04_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_04_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_04_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_04) },
+    { eternal_engine_2p_ginja_geometry_04_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_04[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_04
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_04, eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_04_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_04_model.inc"
+    eternal_engine_2p_ginja_geometry_04_model_fields_0(eternal_engine_2p_ginja_geometry_04_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_04_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_04 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_04.inc"
+    eternal_engine_2p_ginja_geometry_object_04_fields_0(&eternal_engine_2p_ginja_geometry_04_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_05[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_05
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_05_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_05_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_05[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_05
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_05_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_05_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_05_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_05) },
+    { eternal_engine_2p_ginja_geometry_05_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_05_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_05_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_05) },
+    { eternal_engine_2p_ginja_geometry_05_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_05[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_05
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_05, eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_05_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_05_model.inc"
+    eternal_engine_2p_ginja_geometry_05_model_fields_0(eternal_engine_2p_ginja_geometry_05_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_05_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_05 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_05.inc"
+    eternal_engine_2p_ginja_geometry_object_05_fields_0(&eternal_engine_2p_ginja_geometry_05_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_06[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_06
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_06_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_06_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_06[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_06
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_06_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_06_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_06_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_06) },
+    { eternal_engine_2p_ginja_geometry_06_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_06_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_06_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_06) },
+    { eternal_engine_2p_ginja_geometry_06_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_06[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_06
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_06, eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_06_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_06_model.inc"
+    eternal_engine_2p_ginja_geometry_06_model_fields_0(eternal_engine_2p_ginja_geometry_06_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_06_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_06 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_06.inc"
+    eternal_engine_2p_ginja_geometry_object_06_fields_0(&eternal_engine_2p_ginja_geometry_06_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_07[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_07
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_07_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_07_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_07[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_07
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_07_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_07_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_07_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_07) },
+    { eternal_engine_2p_ginja_geometry_07_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_07_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_07_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_07) },
+    { eternal_engine_2p_ginja_geometry_07_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_07[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_07
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_07, eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_07_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_07_model.inc"
+    eternal_engine_2p_ginja_geometry_07_model_fields_0(eternal_engine_2p_ginja_geometry_07_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_07_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_07 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_07.inc"
+    eternal_engine_2p_ginja_geometry_object_07_fields_0(&eternal_engine_2p_ginja_geometry_07_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_08[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_08
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_08_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_08_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_08[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_08
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_08_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_08_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_08_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_08) },
+    { eternal_engine_2p_ginja_geometry_08_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_08_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_08_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_08) },
+    { eternal_engine_2p_ginja_geometry_08_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_08[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_08
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_08, eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_08_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_08_model.inc"
+    eternal_engine_2p_ginja_geometry_08_model_fields_0(eternal_engine_2p_ginja_geometry_08_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_08_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_08 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_08.inc"
+    eternal_engine_2p_ginja_geometry_object_08_fields_0(&eternal_engine_2p_ginja_geometry_08_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_09[37] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_09
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_09_vertex_arrays_colors_01[37] = {
+ASSET_eternal_engine_2p_ginja_geometry_09_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_09[62] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_09
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_09_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_09_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_09_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_09) },
+    { eternal_engine_2p_ginja_geometry_09_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_09_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_09_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_09) },
+    { eternal_engine_2p_ginja_geometry_09_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_09[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_09
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets_display_list[224] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_09, eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_09_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_09_model.inc"
+    eternal_engine_2p_ginja_geometry_09_model_fields_0(eternal_engine_2p_ginja_geometry_09_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_09_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_09 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_09.inc"
+    eternal_engine_2p_ginja_geometry_object_09_fields_0(&eternal_engine_2p_ginja_geometry_09_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_10[64] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_10
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_10_vertex_arrays_colors_01[64] = {
+ASSET_eternal_engine_2p_ginja_geometry_10_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_10[100] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_10
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_10_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_10_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_10_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_10) },
+    { eternal_engine_2p_ginja_geometry_10_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_10_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_10_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_10) },
+    { eternal_engine_2p_ginja_geometry_10_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_10[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_10
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets_display_list[448] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_10, eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_10_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_10_model.inc"
+    eternal_engine_2p_ginja_geometry_10_model_fields_0(eternal_engine_2p_ginja_geometry_10_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_10_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_10 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_10.inc"
+    eternal_engine_2p_ginja_geometry_object_10_fields_0(&eternal_engine_2p_ginja_geometry_10_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_11[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_11
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_11_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_11_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_11[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_11
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_11_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_11_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_11_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_11) },
+    { eternal_engine_2p_ginja_geometry_11_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_11_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_11_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_11) },
+    { eternal_engine_2p_ginja_geometry_11_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_11[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_11
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_11, eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_11_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_11_model.inc"
+    eternal_engine_2p_ginja_geometry_11_model_fields_0(eternal_engine_2p_ginja_geometry_11_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_11_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_11 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_11.inc"
+    eternal_engine_2p_ginja_geometry_object_11_fields_0(&eternal_engine_2p_ginja_geometry_11_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_12[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_12
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_12_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_12_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_12[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_12
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_12_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_12_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_12_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_12) },
+    { eternal_engine_2p_ginja_geometry_12_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_12_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_12_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_12) },
+    { eternal_engine_2p_ginja_geometry_12_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_12[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_12
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_12, eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_12_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_12_model.inc"
+    eternal_engine_2p_ginja_geometry_12_model_fields_0(eternal_engine_2p_ginja_geometry_12_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_12_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_12 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_12.inc"
+    eternal_engine_2p_ginja_geometry_object_12_fields_0(&eternal_engine_2p_ginja_geometry_12_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_13[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_13
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_13_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_13_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_13[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_13
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_13_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_13_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_13_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_13) },
+    { eternal_engine_2p_ginja_geometry_13_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_13_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_13_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_13) },
+    { eternal_engine_2p_ginja_geometry_13_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_13[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_13
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_13, eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_13_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_13_model.inc"
+    eternal_engine_2p_ginja_geometry_13_model_fields_0(eternal_engine_2p_ginja_geometry_13_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_13_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_13 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_13.inc"
+    eternal_engine_2p_ginja_geometry_object_13_fields_0(&eternal_engine_2p_ginja_geometry_13_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_14[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_14
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_14_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_14_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_14[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_14
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_14_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_14_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_14_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_14) },
+    { eternal_engine_2p_ginja_geometry_14_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_14_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_14_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_14) },
+    { eternal_engine_2p_ginja_geometry_14_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_14[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_14
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_14, eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_14_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_14_model.inc"
+    eternal_engine_2p_ginja_geometry_14_model_fields_0(eternal_engine_2p_ginja_geometry_14_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_14_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_14 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_14.inc"
+    eternal_engine_2p_ginja_geometry_object_14_fields_0(&eternal_engine_2p_ginja_geometry_14_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_15[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_15
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_15_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_15_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_15[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_15
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_15_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_15_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_15_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_15) },
+    { eternal_engine_2p_ginja_geometry_15_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_15_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_15_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_15) },
+    { eternal_engine_2p_ginja_geometry_15_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_15[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_15
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_15, eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_15_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_15_model.inc"
+    eternal_engine_2p_ginja_geometry_15_model_fields_0(eternal_engine_2p_ginja_geometry_15_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_15_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_15 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_15.inc"
+    eternal_engine_2p_ginja_geometry_object_15_fields_0(&eternal_engine_2p_ginja_geometry_15_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_16[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_16
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_16_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_16_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_16[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_16
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_16_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_16_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_16_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_16) },
+    { eternal_engine_2p_ginja_geometry_16_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_16_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_16_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_16) },
+    { eternal_engine_2p_ginja_geometry_16_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_16[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_16
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_16, eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_16_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_16_model.inc"
+    eternal_engine_2p_ginja_geometry_16_model_fields_0(eternal_engine_2p_ginja_geometry_16_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_16_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_16 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_16.inc"
+    eternal_engine_2p_ginja_geometry_object_16_fields_0(&eternal_engine_2p_ginja_geometry_16_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_17[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_17
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_17_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_17_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_17[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_17
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_17_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_17_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_17_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_17) },
+    { eternal_engine_2p_ginja_geometry_17_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_17_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_17_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_17) },
+    { eternal_engine_2p_ginja_geometry_17_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_17[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_17
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_17, eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_17_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_17_model.inc"
+    eternal_engine_2p_ginja_geometry_17_model_fields_0(eternal_engine_2p_ginja_geometry_17_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_17_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_17 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_17.inc"
+    eternal_engine_2p_ginja_geometry_object_17_fields_0(&eternal_engine_2p_ginja_geometry_17_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_18[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_18
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_18_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_18_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_18[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_18
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_18_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_18_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_18_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_18) },
+    { eternal_engine_2p_ginja_geometry_18_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_18_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_18_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_18) },
+    { eternal_engine_2p_ginja_geometry_18_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_18[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_18
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_18, eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_18_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_18_model.inc"
+    eternal_engine_2p_ginja_geometry_18_model_fields_0(eternal_engine_2p_ginja_geometry_18_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_18_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_18 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_18.inc"
+    eternal_engine_2p_ginja_geometry_object_18_fields_0(&eternal_engine_2p_ginja_geometry_18_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_19[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_19
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_19_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_19_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_19[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_19
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_19_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_19_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_19_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_19) },
+    { eternal_engine_2p_ginja_geometry_19_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_19_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_19_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_19) },
+    { eternal_engine_2p_ginja_geometry_19_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_19[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_19
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_19, eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_19_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_19_model.inc"
+    eternal_engine_2p_ginja_geometry_19_model_fields_0(eternal_engine_2p_ginja_geometry_19_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_19_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_19 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_19.inc"
+    eternal_engine_2p_ginja_geometry_object_19_fields_0(&eternal_engine_2p_ginja_geometry_19_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_20[64] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_20
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_20_vertex_arrays_colors_01[64] = {
+ASSET_eternal_engine_2p_ginja_geometry_20_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_20[100] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_20
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_20_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_20_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_20_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_20) },
+    { eternal_engine_2p_ginja_geometry_20_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_20_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_20_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_20) },
+    { eternal_engine_2p_ginja_geometry_20_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_20[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_20
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets_display_list[448] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_20, eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_20_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_20_model.inc"
+    eternal_engine_2p_ginja_geometry_20_model_fields_0(eternal_engine_2p_ginja_geometry_20_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_20_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_20 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_20.inc"
+    eternal_engine_2p_ginja_geometry_object_20_fields_0(&eternal_engine_2p_ginja_geometry_20_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_21[40] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_21
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_21_vertex_arrays_colors_01[40] = {
+ASSET_eternal_engine_2p_ginja_geometry_21_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_21[70] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_21
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_21_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_21_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_21_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_21) },
+    { eternal_engine_2p_ginja_geometry_21_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_21_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_21_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_21) },
+    { eternal_engine_2p_ginja_geometry_21_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_21[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_21
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets_display_list[288] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_21, eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_21_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_21_model.inc"
+    eternal_engine_2p_ginja_geometry_21_model_fields_0(eternal_engine_2p_ginja_geometry_21_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_21_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_21 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_21.inc"
+    eternal_engine_2p_ginja_geometry_object_21_fields_0(&eternal_engine_2p_ginja_geometry_21_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_22[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_22
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_22_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_22_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_22[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_22
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_22_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_22_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_22_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_22) },
+    { eternal_engine_2p_ginja_geometry_22_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_22_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_22_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_22) },
+    { eternal_engine_2p_ginja_geometry_22_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_22[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_22
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_22, eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_22_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_22_model.inc"
+    eternal_engine_2p_ginja_geometry_22_model_fields_0(eternal_engine_2p_ginja_geometry_22_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_22_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_22 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_22.inc"
+    eternal_engine_2p_ginja_geometry_object_22_fields_0(&eternal_engine_2p_ginja_geometry_22_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_23[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_23
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_23_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_23_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_23[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_23
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_23_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_23_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_23_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_23) },
+    { eternal_engine_2p_ginja_geometry_23_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_23_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_23_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_23) },
+    { eternal_engine_2p_ginja_geometry_23_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_23[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_23
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_23, eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_23_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_23_model.inc"
+    eternal_engine_2p_ginja_geometry_23_model_fields_0(eternal_engine_2p_ginja_geometry_23_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_23_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_23 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_23.inc"
+    eternal_engine_2p_ginja_geometry_object_23_fields_0(&eternal_engine_2p_ginja_geometry_23_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_24[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_24
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_24_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_24_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_24[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_24
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_24_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_24_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_24_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_24) },
+    { eternal_engine_2p_ginja_geometry_24_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_24_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_24_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_24) },
+    { eternal_engine_2p_ginja_geometry_24_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_24[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_24
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_24, eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_24_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_24_model.inc"
+    eternal_engine_2p_ginja_geometry_24_model_fields_0(eternal_engine_2p_ginja_geometry_24_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_24_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_24 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_24.inc"
+    eternal_engine_2p_ginja_geometry_object_24_fields_0(&eternal_engine_2p_ginja_geometry_24_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_25[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_25
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_25_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_25_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_25[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_25
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_25_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_25_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_25_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_25) },
+    { eternal_engine_2p_ginja_geometry_25_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_25_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_25_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_25) },
+    { eternal_engine_2p_ginja_geometry_25_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_25[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_25
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_25, eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_25_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_25_model.inc"
+    eternal_engine_2p_ginja_geometry_25_model_fields_0(eternal_engine_2p_ginja_geometry_25_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_25_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_25 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_25.inc"
+    eternal_engine_2p_ginja_geometry_object_25_fields_0(&eternal_engine_2p_ginja_geometry_25_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_26[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_26
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_26_vertex_arrays_colors_01[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_26_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_26[4] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_26
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_26_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_26_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_26_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_26) },
+    { eternal_engine_2p_ginja_geometry_26_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_26_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_26_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_26) },
+    { eternal_engine_2p_ginja_geometry_26_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_26[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_26
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_26, eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_26_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_26_model.inc"
+    eternal_engine_2p_ginja_geometry_26_model_fields_0(eternal_engine_2p_ginja_geometry_26_vertex_arrays, NULL, NULL, eternal_engine_2p_ginja_geometry_26_transparent_mesh_sets)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_26 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_26.inc"
+    eternal_engine_2p_ginja_geometry_object_26_fields_0(&eternal_engine_2p_ginja_geometry_26_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_27[144] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_27
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_27_vertex_arrays_colors_01[144] = {
+ASSET_eternal_engine_2p_ginja_geometry_27_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_27[168] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_27
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_27_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_27_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_27_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_27) },
+    { eternal_engine_2p_ginja_geometry_27_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_27_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_27_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_27) },
+    { eternal_engine_2p_ginja_geometry_27_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_27[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_27
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_28[2] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_28
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list[448] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list_01[352] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_27, eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_28, eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_27_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_27_model.inc"
+    eternal_engine_2p_ginja_geometry_27_model_fields_0(eternal_engine_2p_ginja_geometry_27_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_27_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_27 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_27.inc"
+    eternal_engine_2p_ginja_geometry_object_27_fields_0(&eternal_engine_2p_ginja_geometry_27_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_28[140] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_28
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_28_vertex_arrays_colors_01[140] = {
+ASSET_eternal_engine_2p_ginja_geometry_28_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_28[164] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_28
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_28_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_28_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_28_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_28) },
+    { eternal_engine_2p_ginja_geometry_28_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_28_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_28_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_28) },
+    { eternal_engine_2p_ginja_geometry_28_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_29[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_29
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_30[2] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_30
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list[448] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01[320] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_29, eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_30, eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_28_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_28_model.inc"
+    eternal_engine_2p_ginja_geometry_28_model_fields_0(eternal_engine_2p_ginja_geometry_28_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_28_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_28 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_28.inc"
+    eternal_engine_2p_ginja_geometry_object_28_fields_0(&eternal_engine_2p_ginja_geometry_28_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_29[144] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_29
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_29_vertex_arrays_colors_01[144] = {
+ASSET_eternal_engine_2p_ginja_geometry_29_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_29[168] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_29
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_29_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_29_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_29_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_29) },
+    { eternal_engine_2p_ginja_geometry_29_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_29_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_29_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_29) },
+    { eternal_engine_2p_ginja_geometry_29_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_31[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_31
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_32[2] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_32
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list[448] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01[352] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_31, eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_32, eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_29_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_29_model.inc"
+    eternal_engine_2p_ginja_geometry_29_model_fields_0(eternal_engine_2p_ginja_geometry_29_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_29_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_29 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_29.inc"
+    eternal_engine_2p_ginja_geometry_object_29_fields_0(&eternal_engine_2p_ginja_geometry_29_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_30[154] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_30
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_30_vertex_arrays_colors_01[154] = {
+ASSET_eternal_engine_2p_ginja_geometry_30_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_30[295] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_30
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_30_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_30_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_30_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_30) },
+    { eternal_engine_2p_ginja_geometry_30_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_30_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_30_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_30) },
+    { eternal_engine_2p_ginja_geometry_30_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_33[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_33
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_34[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_34
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list[1632] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_33, eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_34, eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_30_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_30_model.inc"
+    eternal_engine_2p_ginja_geometry_30_model_fields_0(eternal_engine_2p_ginja_geometry_30_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_30_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_30 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_30.inc"
+    eternal_engine_2p_ginja_geometry_object_30_fields_0(&eternal_engine_2p_ginja_geometry_30_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_31[39] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_31
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_31_vertex_arrays_colors_01[39] = {
+ASSET_eternal_engine_2p_ginja_geometry_31_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_31[68] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_31
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_31_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_31_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_31_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_31) },
+    { eternal_engine_2p_ginja_geometry_31_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_31_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_31_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_31) },
+    { eternal_engine_2p_ginja_geometry_31_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_35[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_35
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_35, eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_31_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_31_model.inc"
+    eternal_engine_2p_ginja_geometry_31_model_fields_0(eternal_engine_2p_ginja_geometry_31_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_31_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_31 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_31.inc"
+    eternal_engine_2p_ginja_geometry_object_31_fields_0(&eternal_engine_2p_ginja_geometry_31_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_32[154] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_32
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_32_vertex_arrays_colors_01[154] = {
+ASSET_eternal_engine_2p_ginja_geometry_32_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_32[295] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_32
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_32_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_32_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_32_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_32) },
+    { eternal_engine_2p_ginja_geometry_32_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_32_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_32_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_32) },
+    { eternal_engine_2p_ginja_geometry_32_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_36[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_36
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_37[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_37
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list[1632] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_36, eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_37, eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_32_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_32_model.inc"
+    eternal_engine_2p_ginja_geometry_32_model_fields_0(eternal_engine_2p_ginja_geometry_32_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_32_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_32 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_32.inc"
+    eternal_engine_2p_ginja_geometry_object_32_fields_0(&eternal_engine_2p_ginja_geometry_32_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_33[84] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_33
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_33_vertex_arrays_colors_01[84] = {
+ASSET_eternal_engine_2p_ginja_geometry_33_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_33[109] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_33
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_33_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_33_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_33_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_33) },
+    { eternal_engine_2p_ginja_geometry_33_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_33_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_33_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_33) },
+    { eternal_engine_2p_ginja_geometry_33_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_38[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_38
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_39[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_39
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list_01[224] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_38, eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_39, eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_33_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_33_model.inc"
+    eternal_engine_2p_ginja_geometry_33_model_fields_0(eternal_engine_2p_ginja_geometry_33_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_33_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_33 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_33.inc"
+    eternal_engine_2p_ginja_geometry_object_33_fields_0(&eternal_engine_2p_ginja_geometry_33_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_34[215] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_34
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_34_vertex_arrays_colors_01[215] = {
+ASSET_eternal_engine_2p_ginja_geometry_34_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_34[345] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_34
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_34_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_34_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_34_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_34) },
+    { eternal_engine_2p_ginja_geometry_34_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_34_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_34_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_34) },
+    { eternal_engine_2p_ginja_geometry_34_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_40[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_40
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets_display_list[1984] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_40, eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_34_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_34_model.inc"
+    eternal_engine_2p_ginja_geometry_34_model_fields_0(eternal_engine_2p_ginja_geometry_34_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_34_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_34 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_34.inc"
+    eternal_engine_2p_ginja_geometry_object_34_fields_0(&eternal_engine_2p_ginja_geometry_34_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_35[80] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_35
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_35_vertex_arrays_colors_01[80] = {
+ASSET_eternal_engine_2p_ginja_geometry_35_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_35[88] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_35
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_35_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_35_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_35_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_35) },
+    { eternal_engine_2p_ginja_geometry_35_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_35_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_35_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_35) },
+    { eternal_engine_2p_ginja_geometry_35_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_41[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_41
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets_display_list[384] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_41, eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_35_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_35_model.inc"
+    eternal_engine_2p_ginja_geometry_35_model_fields_0(eternal_engine_2p_ginja_geometry_35_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_35_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_35 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_35.inc"
+    eternal_engine_2p_ginja_geometry_object_35_fields_0(&eternal_engine_2p_ginja_geometry_35_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_36[78] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_36
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_36_vertex_arrays_colors_01[78] = {
+ASSET_eternal_engine_2p_ginja_geometry_36_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_36[151] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_36
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_36_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_36_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_36_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_36) },
+    { eternal_engine_2p_ginja_geometry_36_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_36_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_36_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_36) },
+    { eternal_engine_2p_ginja_geometry_36_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_42[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_42
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_43[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_43
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list[544] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list_01[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_42, eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_43, eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_36_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_36_model.inc"
+    eternal_engine_2p_ginja_geometry_36_model_fields_0(eternal_engine_2p_ginja_geometry_36_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_36_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_36 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_36.inc"
+    eternal_engine_2p_ginja_geometry_object_36_fields_0(&eternal_engine_2p_ginja_geometry_36_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_37[154] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_37
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_37_vertex_arrays_colors_01[154] = {
+ASSET_eternal_engine_2p_ginja_geometry_37_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_37[295] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_37
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_37_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_37_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_37_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_37) },
+    { eternal_engine_2p_ginja_geometry_37_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_37_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_37_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_37) },
+    { eternal_engine_2p_ginja_geometry_37_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_44[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_44
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_45[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_45
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list[1632] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_44, eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_45, eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_37_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_37_model.inc"
+    eternal_engine_2p_ginja_geometry_37_model_fields_0(eternal_engine_2p_ginja_geometry_37_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_37_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_37 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_37.inc"
+    eternal_engine_2p_ginja_geometry_object_37_fields_0(&eternal_engine_2p_ginja_geometry_37_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_38[215] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_38
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_38_vertex_arrays_colors_01[215] = {
+ASSET_eternal_engine_2p_ginja_geometry_38_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_38[345] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_38
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_38_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_38_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_38_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_38) },
+    { eternal_engine_2p_ginja_geometry_38_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_38_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_38_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_38) },
+    { eternal_engine_2p_ginja_geometry_38_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_46[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_46
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets_display_list[1984] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_46, eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_38_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_38_model.inc"
+    eternal_engine_2p_ginja_geometry_38_model_fields_0(eternal_engine_2p_ginja_geometry_38_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_38_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_38 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_38.inc"
+    eternal_engine_2p_ginja_geometry_object_38_fields_0(&eternal_engine_2p_ginja_geometry_38_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_39[77] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_39
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_39_vertex_arrays_colors_01[77] = {
+ASSET_eternal_engine_2p_ginja_geometry_39_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_39[98] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_39
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_39_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_39_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_39_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_39) },
+    { eternal_engine_2p_ginja_geometry_39_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_39_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_39_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_39) },
+    { eternal_engine_2p_ginja_geometry_39_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_47[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_47
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_48[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_48
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list_01[192] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets[2] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_47, eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_48, eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_39_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_39_model.inc"
+    eternal_engine_2p_ginja_geometry_39_model_fields_0(eternal_engine_2p_ginja_geometry_39_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_39_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_39 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_39.inc"
+    eternal_engine_2p_ginja_geometry_object_39_fields_0(&eternal_engine_2p_ginja_geometry_39_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_40[63] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_40
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_40_vertex_arrays_colors_01[63] = {
+ASSET_eternal_engine_2p_ginja_geometry_40_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_40[107] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_40
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_40_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_40_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_40_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_40) },
+    { eternal_engine_2p_ginja_geometry_40_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_40_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_40_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_40) },
+    { eternal_engine_2p_ginja_geometry_40_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_49[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_49
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_50[2] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_50
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_51[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_51
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_52[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_52
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_53[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_53
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_01
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_02
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_03[352] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_03
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_04[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_04
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets[5] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_49, eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_50, eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_01) },
+    { eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_fields_2(eternal_engine_2p_ginja_geometry_materials_51, eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_02) },
+    { eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_fields_3(eternal_engine_2p_ginja_geometry_materials_52, eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_03) },
+    { eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_fields_4(eternal_engine_2p_ginja_geometry_materials_53, eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets_display_list_04) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_40_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_40_model.inc"
+    eternal_engine_2p_ginja_geometry_40_model_fields_0(eternal_engine_2p_ginja_geometry_40_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_40_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_40 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_40.inc"
+    eternal_engine_2p_ginja_geometry_object_40_fields_0(&eternal_engine_2p_ginja_geometry_40_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_41[232] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_41
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_41_vertex_arrays_colors_01[232] = {
+ASSET_eternal_engine_2p_ginja_geometry_41_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_41[480] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_41
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_41_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_41_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_41_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_41) },
+    { eternal_engine_2p_ginja_geometry_41_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_41_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_41_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_41) },
+    { eternal_engine_2p_ginja_geometry_41_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_54[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_54
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_55[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_55
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_56[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_56
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list[1760] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_01[608] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_01
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_02[608] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets[3] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_54, eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list) },
+    { eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_fields_1(eternal_engine_2p_ginja_geometry_materials_55, eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_01) },
+    { eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_fields_2(eternal_engine_2p_ginja_geometry_materials_56, eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_41_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_41_model.inc"
+    eternal_engine_2p_ginja_geometry_41_model_fields_0(eternal_engine_2p_ginja_geometry_41_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_41_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_41 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_41.inc"
+    eternal_engine_2p_ginja_geometry_object_41_fields_0(&eternal_engine_2p_ginja_geometry_41_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_42[41] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_42
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_42_vertex_arrays_colors_01[41] = {
+ASSET_eternal_engine_2p_ginja_geometry_42_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_42[70] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_42
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_42_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_42_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_42_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_42) },
+    { eternal_engine_2p_ginja_geometry_42_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_42_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_42_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_42) },
+    { eternal_engine_2p_ginja_geometry_42_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_57[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_57
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets_display_list[288] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_57, eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_42_model = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_42_model.inc"
+    eternal_engine_2p_ginja_geometry_42_model_fields_0(eternal_engine_2p_ginja_geometry_42_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_42_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_42 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_42.inc"
+    eternal_engine_2p_ginja_geometry_object_42_fields_0(&eternal_engine_2p_ginja_geometry_42_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_43[24] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_43
+};
+
+Uint32 eternal_engine_2p_ginja_geometry_43_vertex_arrays_colors_01[24] = {
+ASSET_eternal_engine_2p_ginja_geometry_43_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_43[28] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_43
+};
+
+GJS_ARRAY eternal_engine_2p_ginja_geometry_43_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_43_vertex_arrays.inc"
+    { eternal_engine_2p_ginja_geometry_43_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_43) },
+    { eternal_engine_2p_ginja_geometry_43_vertex_arrays_fields_1(eternal_engine_2p_ginja_geometry_43_vertex_arrays_colors_01) },
+    { eternal_engine_2p_ginja_geometry_43_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_43) },
+    { eternal_engine_2p_ginja_geometry_43_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_58[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_58
+};
+
+Uint8 eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets_display_list
+};
+
+/* Ninja scene models, vertex commands, and their typed resources. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+extern GJS_MESHSET eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets[1];
+extern GJS_MODEL eternal_engine_2p_ginja_geometry_model_43;
+extern GJS_OBJECT eternal_engine_2p_ginja_geometry_object_43;
+extern NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_44[374];
+extern Uint32 eternal_engine_2p_model_01_vertex_arrays_colors_01[374];
+extern NJS_TEX eternal_engine_2p_ginja_geometry_uvs_44[680];
+extern GJS_ARRAY eternal_engine_2p_model_01_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_59[10];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_60[1];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_61[2];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_62[1];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_63[1];
+extern GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_64[1];
+
+GJS_MESHSET eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets[1] = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets.inc"
+    { eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets_fields_0(eternal_engine_2p_ginja_geometry_materials_58, eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL eternal_engine_2p_ginja_geometry_model_43 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_model_43.inc"
+    eternal_engine_2p_ginja_geometry_model_43_fields_0(eternal_engine_2p_ginja_geometry_43_vertex_arrays, NULL, eternal_engine_2p_ginja_geometry_43_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT eternal_engine_2p_ginja_geometry_object_43 = {
+#include "assets/stg56D/eternal_engine_2p_ginja_geometry_object_43.inc"
+    eternal_engine_2p_ginja_geometry_object_43_fields_0(&eternal_engine_2p_ginja_geometry_model_43, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_2p_ginja_geometry_positions_44[374] = {
+ASSET_eternal_engine_2p_ginja_geometry_positions_44
+};
+
+Uint32 eternal_engine_2p_model_01_vertex_arrays_colors_01[374] = {
+ASSET_eternal_engine_2p_model_01_vertex_arrays_colors_01
+};
+
+NJS_TEX eternal_engine_2p_ginja_geometry_uvs_44[680] = {
+ASSET_eternal_engine_2p_ginja_geometry_uvs_44
+};
+
+GJS_ARRAY eternal_engine_2p_model_01_vertex_arrays[4] = {
+#include "assets/stg56D/eternal_engine_2p_model_01_vertex_arrays.inc"
+    { eternal_engine_2p_model_01_vertex_arrays_fields_0(eternal_engine_2p_ginja_geometry_positions_44) },
+    { eternal_engine_2p_model_01_vertex_arrays_fields_1(eternal_engine_2p_model_01_vertex_arrays_colors_01) },
+    { eternal_engine_2p_model_01_vertex_arrays_fields_2(eternal_engine_2p_ginja_geometry_uvs_44) },
+    { eternal_engine_2p_model_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_59[10] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_59
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_60[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_60
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_61[2] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_61
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_62[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_62
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_63[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_63
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_64[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_64
+};
+
+GJS_MATERIAL eternal_engine_2p_ginja_geometry_materials_65[1] = {
+ASSET_eternal_engine_2p_ginja_geometry_materials_65
+};

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternalengine_miu_model_set_float_value!.data:0x74098",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_74098"
+    },
+    {
+      "symbol": "eternal_engine_object_tank_exec_float_one_2!.data:0x740a0",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_object_tank_exec_float_one_2"
+    },
+    {
+      "symbol": "eternal_engine_object_tank_exec_float_three!.data:0x7409c",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_object_tank_exec_float_three"
+    },
+    {
+      "symbol": "eternal_engine_miu_debris_and_effect_settings_vectors!.data:0x740a4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_eternal_engine_miu_debris_and_effect_settings_vectors"
+    }
+  ]
+}

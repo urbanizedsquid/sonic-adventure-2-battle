@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_signed_halfword_01!.data:0xd1ef8",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_animated_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "eternal_engine_phasing_enemy_models_chunk_object_1_model_vertices!.data:0xd2230",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_eternal_engine_phasing_enemy_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_02!.data:0xd267c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_animated_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "eternal_engine_phasing_enemy_models_chunk_object_2_model_vertices!.data:0xd27ec",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_eternal_engine_phasing_enemy_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_03!.data:0xd29c8",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_animated_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "eternal_engine_phasing_enemy_models_chunk_object_3_model_vertices!.data:0xd2bf0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_eternal_engine_phasing_enemy_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_04!.data:0xd2e8c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_animated_enemy_signed_halfword_04"
+    },
+    {
+      "symbol": "eternal_engine_phasing_enemy_models_chunk_object_4_model_vertices!.data:0xd32bc",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_eternal_engine_phasing_enemy_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_05!.data:0xd37b0",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_animated_enemy_signed_halfword_05"
+    },
+    {
+      "symbol": "eternal_engine_phasing_enemy_models_chunk_object_5_model_vertices!.data:0xd386c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_eternal_engine_phasing_enemy_models_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_phasing_enemy_models_angle_keys!.data:0xd39d8",
+      "format": "asset:NJS_MKEY_A:23",
+      "name": "ASSET_eternal_engine_phasing_enemy_models_angle_keys"
+    },
+    {
+      "symbol": "eternal_engine_phasing_enemy_models_float_keys!.data:0xd3b48",
+      "format": "asset:NJS_MKEY_F:23",
+      "name": "ASSET_eternal_engine_phasing_enemy_models_float_keys"
+    }
+  ]
+}

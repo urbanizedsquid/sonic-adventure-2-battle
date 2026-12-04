@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_basic_object_model_materials!.data:0x13c2cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_basic_object_model_materials"
+    },
+    {
+      "symbol": "metal_harbor_2p_background_configuration_byte_stream!.data:0x13c2b4",
+      "format": "asset:u8:8",
+      "name": "ASSET_metal_harbor_2p_background_configuration_byte_stream"
+    }
+  ]
+}

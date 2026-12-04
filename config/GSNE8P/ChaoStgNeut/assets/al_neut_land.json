@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "chao_stg_neut_al_stg_neut_tex_name!.data:0xf590",
+      "format": "asset:u8:16",
+      "name": "ASSET_chao_stg_neut_al_stg_neut_tex_name"
+    },
+    {
+      "symbol": "setname_al_neut_c_climb!.data:0xf5fc",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_al_neut_c_climb"
+    },
+    {
+      "symbol": "setname_al_neut_c_cube!.data:0xf5d4",
+      "format": "asset:u8:7",
+      "name": "ASSET_setname_al_neut_c_cube"
+    },
+    {
+      "symbol": "setname_al_neut_c_cyl!.data:0xf5cc",
+      "format": "asset:u8:6",
+      "name": "ASSET_setname_al_neut_c_cyl"
+    },
+    {
+      "symbol": "setname_al_neut_c_sphere!.data:0xf5c0",
+      "format": "asset:u8:9",
+      "name": "ASSET_setname_al_neut_c_sphere"
+    },
+    {
+      "symbol": "setname_al_neut_entrance!.data:0xf5f0",
+      "format": "asset:u8:9",
+      "name": "ASSET_setname_al_neut_entrance"
+    },
+    {
+      "symbol": "setname_al_neut_lobby!.data:0xf5e8",
+      "format": "asset:u8:6",
+      "name": "ASSET_setname_al_neut_lobby"
+    },
+    {
+      "symbol": "setname_al_neut_plant_a!.data:0xf604",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_al_neut_plant_a"
+    },
+    {
+      "symbol": "setname_al_neut_plant_b!.data:0xf60c",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_al_neut_plant_b"
+    },
+    {
+      "symbol": "setname_al_neut_plant_c00!.data:0xf614",
+      "format": "asset:u8:10",
+      "name": "ASSET_setname_al_neut_plant_c00"
+    },
+    {
+      "symbol": "setname_al_neut_plant_c01!.data:0xf620",
+      "format": "asset:u8:10",
+      "name": "ASSET_setname_al_neut_plant_c01"
+    },
+    {
+      "symbol": "setname_al_neut_plant_c02!.data:0xf62c",
+      "format": "asset:u8:10",
+      "name": "ASSET_setname_al_neut_plant_c02"
+    },
+    {
+      "symbol": "setname_al_neut_wall_plane!.data:0xf5dc",
+      "format": "asset:u8:11",
+      "name": "ASSET_setname_al_neut_wall_plane"
+    }
+  ]
+}

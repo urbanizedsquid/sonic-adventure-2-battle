@@ -1,0 +1,5 @@
+#include <STAGE/stg38_cannons_core_knuckles_stage_runtime_private.h>
+
+task *cannons_core_knuckles_scene_camera_state_task_pointer;
+NJS_POINT3 cannons_core_knuckles_scene_camera_state_positions_02;
+NJS_POINT3 cannons_core_knuckles_scene_camera_state_positions_01;

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_static_chunk_stage_prop_chunk_object_1_model_polygons!.data:0xd8320",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_green_forest_static_chunk_stage_prop_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "green_forest_static_chunk_stage_prop_chunk_object_1_model_vertices!.data:0xd8384",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_green_forest_static_chunk_stage_prop_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "green_forest_static_chunk_stage_prop_chunk_object_2_model_polygons!.data:0xd84a0",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_green_forest_static_chunk_stage_prop_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "green_forest_static_chunk_stage_prop_chunk_object_2_model_vertices!.data:0xd867c",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_green_forest_static_chunk_stage_prop_chunk_object_2_model_vertices"
+    }
+  ]
+}

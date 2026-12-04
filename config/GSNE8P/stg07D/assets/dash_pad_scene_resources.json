@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "DashPadCollision!.data:0x4a0e0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_DashPadCollision"
+    },
+    {
+      "symbol": "SpringCollision!.data:0x4989c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_SpringCollision"
+    },
+    {
+      "symbol": "SpringDamping!.data:0x498d4",
+      "format": "asset:f32",
+      "name": "ASSET_SpringDamping"
+    },
+    {
+      "symbol": "SpringImpulse!.data:0x498d0",
+      "format": "asset:f32",
+      "name": "ASSET_SpringImpulse"
+    },
+    {
+      "symbol": "SpringStiffness!.data:0x498cc",
+      "format": "asset:f32",
+      "name": "ASSET_SpringStiffness"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_uv_program!.data:0x4a07c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_R_s16_s16_E_E",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_uv_program"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x48c60",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_vertex_arrays_1_3_components"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_1_materials!.data:0x48e68",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_2_materials!.data:0x48eb8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_4_materials!.data:0x48ec0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_4_materials"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_1_display_list!.data:0x48ee0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_2_display_list!.data:0x48fa0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_3_display_list!.data:0x49000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_4_display_list!.data:0x49040",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_vertex_arrays_2_1_components!.data:0x49124",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_vertex_arrays_2_1_components"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_vertex_arrays_2_2_components!.data:0x492ec",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_vertex_arrays_2_3_components!.data:0x494b4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_vertex_arrays_2_3_components"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_1_materials!.data:0x49634",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_2_materials!.data:0x49684",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_3_materials!.data:0x4968c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_3_materials"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_1_display_list!.data:0x496a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_2_display_list!.data:0x497c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_3_display_list!.data:0x49820",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_signed_halfwords_1!.data:0x498fc",
+      "format": "asset:Sint16:333",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_vertex_commands_1!.data:0x49b98",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_signed_halfwords_2!.data:0x49f10",
+      "format": "asset:Sint16:43",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "aquatic_mine_dash_pad_scene_resources_vertex_commands_2!.data:0x49f68",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_aquatic_mine_dash_pad_scene_resources_vertex_commands_2"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_angle_keys_27!.data:0xc7708",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_mad_space_scene_angle_keys_27"
+    },
+    {
+      "symbol": "mad_space_scene_angle_keys_28!.data:0xc77b8",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_mad_space_scene_angle_keys_28"
+    },
+    {
+      "symbol": "mad_space_scene_angle_keys_29!.data:0xc7818",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_mad_space_scene_angle_keys_29"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_47!.data:0xc7924",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_mad_space_scene_polygons_47"
+    },
+    {
+      "symbol": "mad_space_scene_polygons_48!.data:0xc80f8",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_mad_space_scene_polygons_48"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_48!.data:0xc7c94",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_mad_space_scene_vertices_48"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_49!.data:0xc84d4",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_mad_space_scene_vertices_49"
+    }
+  ]
+}

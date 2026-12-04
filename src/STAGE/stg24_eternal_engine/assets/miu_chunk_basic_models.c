@@ -1,0 +1,547 @@
+#include "assets/stg24D/miu_chunk_basic_models.inc"
+
+#include <samt/core.h>
+#include <sa2b_types.h>
+#include <samt/ninja/njdraw.h>
+#include <samt/ninja/njchunk.h>
+#include <samt/ninja/njmotion.h>
+#include <samt/ninja/gjmodel.h>
+#include <samt/ninja/njbasic.h>
+#include <samt/sonic/task.h>
+#include <samt/sonic/c_colli/ccl_info.h>
+#include <samt/sonic/uvcng.h>
+#include <samt/sonic/land.h>
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include <samt/sonic/set.h>
+#include <samt/sonic/texture.h>
+#include <samt/sonic/light.h>
+#include <samt/sonic/path.h>
+#include <OBJECT/debris_piece_canonical_types.h>
+#include <OBJECT/particle_gc_phase_local.h>
+#include <stddef.h>
+
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+extern char eternal_engine_et64_3_label_2[7];
+extern char eternal_engine_miu128_cg005_label_2[13];
+extern char eternal_engine_miu128_cg016_label_2[13];
+extern char eternal_engine_miu64_cg003_label_2[12];
+extern char eternal_engine_miu64_cg005_label_1[12];
+extern char eternal_engine_miu64_cg006_label_1[12];
+extern char eternal_engine_miu64_cg007_label_2[12];
+extern char eternal_engine_miu64_cg010_label_2[12];
+extern char eternal_engine_miu64_cg020_label_2[12];
+extern NJS_TEXNAME eternal_engine_miu_chunk_basic_models_texture_list_1_names[9];
+extern NJS_TEXLIST eternal_engine_miu_chunk_basic_models_texture_list_1;
+extern NJS_POINT3 eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_1_components[227];
+extern Uint32 eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_2_components[227];
+extern NJS_TEX eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_3_components[294];
+extern GJS_ARRAY eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_materials[2];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_materials[1];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_display_list[160];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_display_list[256];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_display_list[320];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_display_list[64];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_display_list[160];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_display_list[160];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_display_list[64];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_display_list[64];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_display_list[192];
+extern GJS_MESHSET eternal_engine_miu_chunk_basic_models_geometry_meshes_1[9];
+extern GJS_MODEL eternal_engine_miu_chunk_basic_models_geometry_model_1;
+extern NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_1[1];
+extern Sint16 eternal_engine_miu_chunk_basic_models_object_1_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_1_model_meshes[1];
+extern NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_1_model_points[8];
+extern NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_1_model_normals[8];
+extern NJS_MODEL eternal_engine_miu_chunk_basic_models_object_1_model;
+extern NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_1;
+extern NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_2[1];
+extern Sint16 eternal_engine_miu_chunk_basic_models_object_2_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_2_model_meshes[1];
+extern NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_2_model_points[8];
+extern NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_2_model_normals[8];
+extern NJS_MODEL eternal_engine_miu_chunk_basic_models_object_2_model;
+extern NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_2;
+extern NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_3[1];
+extern Sint16 eternal_engine_miu_chunk_basic_models_object_3_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_3_model_meshes[1];
+extern NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_3_model_points[16];
+extern NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_3_model_normals[16];
+extern NJS_MODEL eternal_engine_miu_chunk_basic_models_object_3_model;
+extern NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_3;
+extern char eternal_engine_miu128_cg007_label_2[13];
+extern NJS_TEXNAME eternal_engine_miu_chunk_basic_models_texture_list_2_names[10];
+extern NJS_TEXLIST eternal_engine_miu_chunk_basic_models_texture_list_2;
+extern NJS_POINT3 eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_1_components[241];
+extern Uint32 eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_2_components[241];
+extern NJS_TEX eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_3_components[310];
+extern GJS_ARRAY eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_materials[10];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_materials[2];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_materials[1];
+extern GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_materials[1];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_display_list[160];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_display_list[256];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_display_list[320];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_display_list[160];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_display_list[160];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_display_list[64];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_display_list[32];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_display_list[192];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_display_list[128];
+extern Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_display_list[64];
+extern GJS_MESHSET eternal_engine_miu_chunk_basic_models_geometry_meshes_2[10];
+extern GJS_MODEL eternal_engine_miu_chunk_basic_models_geometry_model_2;
+extern NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_4[1];
+extern Sint16 eternal_engine_miu_chunk_basic_models_object_4_model_meshes_1_indices[98];
+extern NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_4_model_meshes[1];
+extern NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_4_model_points[40];
+extern NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_4_model_normals[40];
+extern NJS_MODEL eternal_engine_miu_chunk_basic_models_object_4_model;
+extern NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_4;
+
+char eternal_engine_et64_3_label_2[7] __attribute__((aligned(4))) = "et64_3";
+
+char eternal_engine_miu128_cg005_label_2[13] __attribute__((aligned(4))) = "miu128_cg005";
+
+char eternal_engine_miu128_cg016_label_2[13] __attribute__((aligned(4))) = "miu128_cg016";
+
+char eternal_engine_miu64_cg003_label_2[12] __attribute__((aligned(4))) = "miu64_cg003";
+
+char eternal_engine_miu64_cg005_label_1[12] __attribute__((aligned(4))) = "miu64_cg005";
+
+char eternal_engine_miu64_cg006_label_1[12] __attribute__((aligned(4))) = "miu64_cg006";
+
+char eternal_engine_miu64_cg007_label_2[12] __attribute__((aligned(4))) = "miu64_cg007";
+
+char eternal_engine_miu64_cg010_label_2[12] __attribute__((aligned(4))) = "miu64_cg010";
+
+char eternal_engine_miu64_cg020_label_2[12] __attribute__((aligned(4))) = "miu64_cg020";
+
+NJS_TEXNAME eternal_engine_miu_chunk_basic_models_texture_list_1_names[9] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_texture_list_1_names.inc"
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_0(eternal_engine_et64_3_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_1(eternal_engine_miu128_cg005_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_2(eternal_engine_miu128_cg016_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_3(eternal_engine_miu64_cg003_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_4(eternal_engine_miu64_cg005_label_1) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_5(eternal_engine_miu64_cg006_label_1) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_6(eternal_engine_miu64_cg007_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_7(eternal_engine_miu64_cg010_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_1_names_fields_8(eternal_engine_miu64_cg020_label_2) },
+};
+
+NJS_TEXLIST eternal_engine_miu_chunk_basic_models_texture_list_1 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_texture_list_1.inc"
+    eternal_engine_miu_chunk_basic_models_texture_list_1_fields_0(eternal_engine_miu_chunk_basic_models_texture_list_1_names)
+};
+
+NJS_POINT3 eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_1_components[227] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_1_components
+};
+
+Uint32 eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_2_components[227] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_3_components[294] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_3_components
+};
+
+GJS_ARRAY eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg24D/eternal_engine/miu_chunk_basic_models_geometry_model_1_vertex_arrays.inc"
+    miu_chunk_basic_models_geometry_model_1_vertex_arrays_fields_0(eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_1_components, eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_2_components, eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_materials[10] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_materials[2] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_materials
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_display_list[192] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_display_list
+};
+
+GJS_MESHSET eternal_engine_miu_chunk_basic_models_geometry_meshes_1[9] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_geometry_meshes_1.inc"
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_0(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_1_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_1(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_2_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_2(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_3_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_3(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_4_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_4(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_5_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_5(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_6_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_6(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_7_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_7(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_8_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_1_fields_8(eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_1_9_display_list) },
+};
+
+GJS_MODEL eternal_engine_miu_chunk_basic_models_geometry_model_1 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_geometry_model_1.inc"
+    eternal_engine_miu_chunk_basic_models_geometry_model_1_fields_0(eternal_engine_miu_chunk_basic_models_geometry_model_1_vertex_arrays, NULL, eternal_engine_miu_chunk_basic_models_geometry_meshes_1, NULL)
+};
+
+NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_1[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_ninja_materials_1
+};
+
+Sint16 eternal_engine_miu_chunk_basic_models_object_1_model_meshes_1_indices[22] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_1_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_1_model_meshes[1] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_1_model_meshes.inc"
+    { eternal_engine_miu_chunk_basic_models_object_1_model_meshes_fields_0(eternal_engine_miu_chunk_basic_models_object_1_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_1_model_points[8] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_1_model_points
+};
+
+NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_1_model_normals[8] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_1_model_normals
+};
+
+NJS_MODEL eternal_engine_miu_chunk_basic_models_object_1_model = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_1_model.inc"
+    eternal_engine_miu_chunk_basic_models_object_1_model_fields_0(eternal_engine_miu_chunk_basic_models_object_1_model_points, eternal_engine_miu_chunk_basic_models_object_1_model_normals, (NJS_MESHSET*)&eternal_engine_miu_chunk_basic_models_object_1_model_meshes, eternal_engine_miu_chunk_basic_models_ninja_materials_1)
+};
+
+NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_1 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_1.inc"
+    eternal_engine_miu_chunk_basic_models_object_1_fields_0(&eternal_engine_miu_chunk_basic_models_object_1_model, NULL, NULL)
+};
+
+NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_2[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_ninja_materials_2
+};
+
+Sint16 eternal_engine_miu_chunk_basic_models_object_2_model_meshes_1_indices[22] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_2_model_meshes[1] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_2_model_meshes.inc"
+    { eternal_engine_miu_chunk_basic_models_object_2_model_meshes_fields_0(eternal_engine_miu_chunk_basic_models_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_2_model_points[8] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_2_model_points
+};
+
+NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_2_model_normals[8] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_2_model_normals
+};
+
+NJS_MODEL eternal_engine_miu_chunk_basic_models_object_2_model = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_2_model.inc"
+    eternal_engine_miu_chunk_basic_models_object_2_model_fields_0(eternal_engine_miu_chunk_basic_models_object_2_model_points, eternal_engine_miu_chunk_basic_models_object_2_model_normals, (NJS_MESHSET*)&eternal_engine_miu_chunk_basic_models_object_2_model_meshes, eternal_engine_miu_chunk_basic_models_ninja_materials_2)
+};
+
+NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_2 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_2.inc"
+    eternal_engine_miu_chunk_basic_models_object_2_fields_0(&eternal_engine_miu_chunk_basic_models_object_2_model, NULL, &eternal_engine_miu_chunk_basic_models_object_1)
+};
+
+NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_3[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_ninja_materials_3
+};
+
+Sint16 eternal_engine_miu_chunk_basic_models_object_3_model_meshes_1_indices[46] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_3_model_meshes[1] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_3_model_meshes.inc"
+    { eternal_engine_miu_chunk_basic_models_object_3_model_meshes_fields_0(eternal_engine_miu_chunk_basic_models_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_3_model_points[16] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_3_model_points
+};
+
+NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_3_model_normals[16] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_3_model_normals
+};
+
+NJS_MODEL eternal_engine_miu_chunk_basic_models_object_3_model = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_3_model.inc"
+    eternal_engine_miu_chunk_basic_models_object_3_model_fields_0(eternal_engine_miu_chunk_basic_models_object_3_model_points, eternal_engine_miu_chunk_basic_models_object_3_model_normals, (NJS_MESHSET*)&eternal_engine_miu_chunk_basic_models_object_3_model_meshes, eternal_engine_miu_chunk_basic_models_ninja_materials_3)
+};
+
+NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_3 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_3.inc"
+    eternal_engine_miu_chunk_basic_models_object_3_fields_0(&eternal_engine_miu_chunk_basic_models_object_3_model, &eternal_engine_miu_chunk_basic_models_object_2, NULL)
+};
+
+char eternal_engine_miu128_cg007_label_2[13] __attribute__((aligned(4))) = "miu128_cg007";
+
+NJS_TEXNAME eternal_engine_miu_chunk_basic_models_texture_list_2_names[10] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_texture_list_2_names.inc"
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_0(eternal_engine_et64_3_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_1(eternal_engine_miu128_cg005_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_2(eternal_engine_miu128_cg016_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_3(eternal_engine_miu64_cg003_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_4(eternal_engine_miu64_cg006_label_1) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_5(eternal_engine_miu64_cg007_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_6(eternal_engine_miu64_cg010_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_7(eternal_engine_miu64_cg020_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_8(eternal_engine_miu128_cg007_label_2) },
+    { eternal_engine_miu_chunk_basic_models_texture_list_2_names_fields_9(eternal_engine_miu64_cg005_label_1) },
+};
+
+NJS_TEXLIST eternal_engine_miu_chunk_basic_models_texture_list_2 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_texture_list_2.inc"
+    eternal_engine_miu_chunk_basic_models_texture_list_2_fields_0(eternal_engine_miu_chunk_basic_models_texture_list_2_names)
+};
+
+NJS_POINT3 eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_1_components[241] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_1_components
+};
+
+Uint32 eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_2_components[241] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_3_components[310] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_3_components
+};
+
+GJS_ARRAY eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg24D/eternal_engine/miu_chunk_basic_models_geometry_model_2_vertex_arrays.inc"
+    miu_chunk_basic_models_geometry_model_2_vertex_arrays_fields_0(eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_1_components, eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_2_components, eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_materials[10] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_materials[2] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_materials
+};
+
+GJS_MATERIAL eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_materials[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_materials
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_display_list[160] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_display_list[192] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_display_list[128] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_display_list
+};
+
+Uint8 eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_display_list
+};
+
+GJS_MESHSET eternal_engine_miu_chunk_basic_models_geometry_meshes_2[10] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_geometry_meshes_2.inc"
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_0(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_1_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_1(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_2_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_2(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_3_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_3(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_4_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_4(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_5_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_5(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_6_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_6(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_7_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_7(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_8_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_8(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_9_display_list) },
+    { eternal_engine_miu_chunk_basic_models_geometry_meshes_2_fields_9(eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_materials, eternal_engine_miu_chunk_basic_models_geometry_meshes_2_10_display_list) },
+};
+
+GJS_MODEL eternal_engine_miu_chunk_basic_models_geometry_model_2 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_geometry_model_2.inc"
+    eternal_engine_miu_chunk_basic_models_geometry_model_2_fields_0(eternal_engine_miu_chunk_basic_models_geometry_model_2_vertex_arrays, NULL, eternal_engine_miu_chunk_basic_models_geometry_meshes_2, NULL)
+};
+
+NJS_MATERIAL eternal_engine_miu_chunk_basic_models_ninja_materials_4[1] = {
+ASSET_eternal_engine_miu_chunk_basic_models_ninja_materials_4
+};
+
+Sint16 eternal_engine_miu_chunk_basic_models_object_4_model_meshes_1_indices[98] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eternal_engine_miu_chunk_basic_models_object_4_model_meshes[1] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_4_model_meshes.inc"
+    { eternal_engine_miu_chunk_basic_models_object_4_model_meshes_fields_0(eternal_engine_miu_chunk_basic_models_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eternal_engine_miu_chunk_basic_models_object_4_model_points[40] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_4_model_points
+};
+
+NJS_VECTOR eternal_engine_miu_chunk_basic_models_object_4_model_normals[40] = {
+ASSET_eternal_engine_miu_chunk_basic_models_object_4_model_normals
+};
+
+NJS_MODEL eternal_engine_miu_chunk_basic_models_object_4_model = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_4_model.inc"
+    eternal_engine_miu_chunk_basic_models_object_4_model_fields_0(eternal_engine_miu_chunk_basic_models_object_4_model_points, eternal_engine_miu_chunk_basic_models_object_4_model_normals, (NJS_MESHSET*)&eternal_engine_miu_chunk_basic_models_object_4_model_meshes, eternal_engine_miu_chunk_basic_models_ninja_materials_4)
+};
+
+NJS_OBJECT eternal_engine_miu_chunk_basic_models_object_4 = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_object_4.inc"
+    eternal_engine_miu_chunk_basic_models_object_4_fields_0(&eternal_engine_miu_chunk_basic_models_object_4_model, NULL, NULL)
+};
+
+NJS_TEXLIST *eternal_engine_miu_chunk_basic_models_texture_lists[3] = {
+#include "assets/stg24D/eternal_engine_miu_chunk_basic_models_texture_lists.inc"
+    eternal_engine_miu_chunk_basic_models_texture_lists_fields_0(&eternal_engine_miu_chunk_basic_models_texture_list_1, &eternal_engine_miu_chunk_basic_models_texture_list_2),
+};
+
+s32 eternal_engine_miu_chunk_basic_models_signed_words =
+ASSET_eternal_engine_miu_chunk_basic_models_signed_words
+;
+f32 eternal_engine_moving_step_exec_float_three =
+ASSET_eternal_engine_moving_step_exec_float_three
+;
+
+CCL_INFO eternal_engine_miu_chunk_basic_models_collision_shapes[2] = {
+ASSET_eternal_engine_miu_chunk_basic_models_collision_shapes
+};

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_timed_burst_model_signed_halfwords!.data:0x1120f0",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_shared_timed_burst_model_signed_halfwords"
+    },
+    {
+      "symbol": "shared_timed_burst_model_cnk_normal_stream32_records!.data:0x11231c",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_shared_timed_burst_model_cnk_normal_stream32_records"
+    }
+  ]
+}

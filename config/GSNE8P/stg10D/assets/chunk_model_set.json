@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_1_model_polygons!.data:0x94324",
+      "format": "asset:Sint16:316",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_1_model_vertices!.data:0x9459c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_2_model_polygons!.data:0x94a48",
+      "format": "asset:Sint16:316",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_2_model_vertices!.data:0x94cc0",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_3_model_polygons!.data:0x9516c",
+      "format": "asset:Sint16:988",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_3_model_vertices!.data:0x95924",
+      "format": "asset:CnkNormalStream146",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_4_model_polygons!.data:0x967cc",
+      "format": "asset:Sint16:310",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_4_model_vertices!.data:0x96a38",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_5_model_polygons!.data:0x96ee4",
+      "format": "asset:Sint16:316",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_5_model_vertices!.data:0x9715c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_6_model_polygons!.data:0x97608",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_chunk_model_set_chunk_object_6_model_vertices!.data:0x982fc",
+      "format": "asset:CnkNormalStream146",
+      "name": "ASSET_metal_harbor_chunk_model_set_chunk_object_6_model_vertices"
+    }
+  ]
+}

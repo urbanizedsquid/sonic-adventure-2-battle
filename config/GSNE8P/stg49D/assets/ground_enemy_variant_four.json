@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_ground_enemy_variant_four_f015_uvprogram!.data:0xa3e9c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A1_A12_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_R_s16_s16_A1_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_aquatic_mine_2p_ground_enemy_variant_four_f015_uvprogram"
+    },
+    {
+      "symbol": "textured_ground_enemy_collision_shapes!.data:0xa3f38",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_textured_ground_enemy_collision_shapes"
+    }
+  ]
+}

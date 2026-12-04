@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_01_texture_mesh_signed_halfwords!.data:0x17405c",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_shared_sikake_01_texture_mesh_signed_halfwords"
+    }
+  ]
+}

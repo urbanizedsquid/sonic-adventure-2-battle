@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_path_enemy_damage_model4_polygon_commands!.data:0xacd6c",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_44_data_ACD6C"
+    },
+    {
+      "symbol": "mad_space_path_enemy_damage_model5_polygon_commands!.data:0xad3dc",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lbl_44_data_AD3DC"
+    },
+    {
+      "symbol": "mad_space_path_enemy_texture_and_damage_models_vertices_01!.data:0xad038",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_mad_space_path_enemy_texture_and_damage_models_vertices_01"
+    },
+    {
+      "symbol": "mad_space_path_enemy_texture_and_damage_models_vertices_02!.data:0xad8cc",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_mad_space_path_enemy_texture_and_damage_models_vertices_02"
+    }
+  ]
+}

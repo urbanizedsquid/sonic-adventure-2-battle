@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_patrol_shooter_models_chunk_object_33_model_vertices!.data:0x14b250",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_green_forest_patrol_shooter_models_chunk_object_33_model_vertices"
+    },
+    {
+      "symbol": "green_forest_patrol_shooter_models_chunk_object_34_model_polygons!.data:0x14b3cc",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_green_forest_patrol_shooter_models_chunk_object_34_model_polygons"
+    },
+    {
+      "symbol": "green_forest_patrol_shooter_models_chunk_object_34_model_vertices!.data:0x14b504",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_green_forest_patrol_shooter_models_chunk_object_34_model_vertices"
+    }
+  ]
+}

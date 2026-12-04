@@ -1,0 +1,146 @@
+#include "assets/stg06D/angle_keys_copy.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njdraw.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include <stddef.h>
+
+extern NJS_MKEY_F sand_ocean_kyoko_motion_slots_01_and_02_track_00_float_keys[4];
+extern NJS_MKEY_F sand_ocean_kyoko_motion_slots_01_and_02_track_03_float_keys[4];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node4_angle_keys[4];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node5_angle_keys[4];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node6_angle_keys[4];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node7_angle_keys[4];
+extern NJS_MDATA2 sand_ocean_kyoko_motion_slots_01_and_02_tracks[12];
+extern NJS_MOTION sand_ocean_kyoko_motion_slots_01_and_02;
+extern NJS_MKEY_F sand_ocean_kyoko_motion_slots_06_and_08_track_00_float_keys[3];
+extern NJS_MKEY_F sand_ocean_kyoko_motion_slots_06_and_08_track_03_float_keys[3];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node4_angle_keys[3];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node5_angle_keys[3];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node6_angle_keys[3];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node7_angle_keys[3];
+extern NJS_MDATA2 sand_ocean_kyoko_motion_slots_06_and_08_tracks[12];
+extern NJS_MOTION sand_ocean_kyoko_motion_slots_06_and_08;
+extern NJS_MKEY_F sand_ocean_kyoko_motion_slot_07_track_00_float_keys[2];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node1_angle_keys[2];
+extern NJS_MKEY_F sand_ocean_kyoko_motion_slot_07_track_03_float_keys[2];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node4_angle_keys[2];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node5_angle_keys[2];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node6_angle_keys[2];
+extern NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node7_angle_keys[2];
+extern NJS_MDATA2 sand_ocean_kyoko_motion_slot_07_tracks[12];
+extern NJS_MOTION sand_ocean_kyoko_motion_slot_07;
+
+NJS_MKEY_F sand_ocean_kyoko_motion_slots_01_and_02_track_00_float_keys[4] = {
+ASSET_shared_kyoko_motion_float_keys_copy_1
+};
+
+NJS_MKEY_F sand_ocean_kyoko_motion_slots_01_and_02_track_03_float_keys[4] = {
+ASSET_shared_kyoko_motion_float_keys_copy_2
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node4_angle_keys[4] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_1
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node5_angle_keys[4] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_2
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node6_angle_keys[4] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_3
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot1_tracks_node7_angle_keys[4] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_4
+};
+
+NJS_MDATA2 sand_ocean_kyoko_motion_slots_01_and_02_tracks[12] = {
+#include "assets/boss_bigbogyD/kyoko_motion_tracks_copy_1.inc"
+    kyoko_motion_tracks_copy_1_fields_0(sand_ocean_kyoko_motion_slots_01_and_02_track_00_float_keys, sand_ocean_kyoko_motion_slots_01_and_02_track_03_float_keys, sand_ocean_kyoko_enemy_motion_slot1_tracks_node4_angle_keys, sand_ocean_kyoko_enemy_motion_slot1_tracks_node5_angle_keys, sand_ocean_kyoko_enemy_motion_slot1_tracks_node6_angle_keys, sand_ocean_kyoko_enemy_motion_slot1_tracks_node7_angle_keys)
+};
+
+NJS_MOTION sand_ocean_kyoko_motion_slots_01_and_02 = {
+#include "assets/boss_bigbogyD/kyoko_motions_copy_1.inc"
+    kyoko_motions_copy_1_fields_0(sand_ocean_kyoko_motion_slots_01_and_02_tracks)
+};
+
+NJS_MKEY_F sand_ocean_kyoko_motion_slots_06_and_08_track_00_float_keys[3] = {
+ASSET_shared_kyoko_motion_float_keys_copy_3
+};
+
+NJS_MKEY_F sand_ocean_kyoko_motion_slots_06_and_08_track_03_float_keys[3] = {
+ASSET_shared_kyoko_motion_float_keys_copy_4
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node4_angle_keys[3] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_5
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node5_angle_keys[3] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_6
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node6_angle_keys[3] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_7
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot6_tracks_node7_angle_keys[3] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_8
+};
+
+NJS_MDATA2 sand_ocean_kyoko_motion_slots_06_and_08_tracks[12] = {
+#include "assets/boss_bigbogyD/kyoko_motion_tracks_copy_2.inc"
+    kyoko_motion_tracks_copy_2_fields_0(sand_ocean_kyoko_motion_slots_06_and_08_track_00_float_keys, sand_ocean_kyoko_motion_slots_06_and_08_track_03_float_keys, sand_ocean_kyoko_enemy_motion_slot6_tracks_node4_angle_keys, sand_ocean_kyoko_enemy_motion_slot6_tracks_node5_angle_keys, sand_ocean_kyoko_enemy_motion_slot6_tracks_node6_angle_keys, sand_ocean_kyoko_enemy_motion_slot6_tracks_node7_angle_keys)
+};
+
+NJS_MOTION sand_ocean_kyoko_motion_slots_06_and_08 = {
+#include "assets/boss_bigbogyD/kyoko_motions_copy_2.inc"
+    kyoko_motions_copy_2_fields_0(sand_ocean_kyoko_motion_slots_06_and_08_tracks)
+};
+
+NJS_MKEY_F sand_ocean_kyoko_motion_slot_07_track_00_float_keys[2] = {
+ASSET_shared_kyoko_motion_float_keys_copy_5
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node1_angle_keys[2] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_9
+};
+
+NJS_MKEY_F sand_ocean_kyoko_motion_slot_07_track_03_float_keys[2] = {
+ASSET_shared_kyoko_motion_float_keys_copy_6
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node4_angle_keys[2] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_10
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node5_angle_keys[2] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_11
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node6_angle_keys[2] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_12
+};
+
+NJS_MKEY_A sand_ocean_kyoko_enemy_motion_slot7_tracks_node7_angle_keys[2] = {
+ASSET_shared_kyoko_motion_angle_keys_copy_13
+};
+
+NJS_MDATA2 sand_ocean_kyoko_motion_slot_07_tracks[12] = {
+#include "assets/boss_bigbogyD/kyoko_motion_tracks_copy_3.inc"
+    kyoko_motion_tracks_copy_3_fields_0(sand_ocean_kyoko_motion_slot_07_track_00_float_keys, sand_ocean_kyoko_enemy_motion_slot7_tracks_node1_angle_keys, sand_ocean_kyoko_motion_slot_07_track_03_float_keys, sand_ocean_kyoko_enemy_motion_slot7_tracks_node4_angle_keys, sand_ocean_kyoko_enemy_motion_slot7_tracks_node5_angle_keys, sand_ocean_kyoko_enemy_motion_slot7_tracks_node6_angle_keys, sand_ocean_kyoko_enemy_motion_slot7_tracks_node7_angle_keys)
+};
+
+NJS_MOTION sand_ocean_kyoko_motion_slot_07 = {
+#include "assets/boss_bigbogyD/kyoko_motions_copy_3.inc"
+    kyoko_motions_copy_3_fields_0(sand_ocean_kyoko_motion_slot_07_tracks)
+};
+
+typedef char NJS_MOTIONSize[(sizeof(NJS_MOTION) == 12) ? 1 : -1];
+
+typedef char NJS_MDATA2Size[(sizeof(NJS_MDATA2) == 16) ? 1 : -1];

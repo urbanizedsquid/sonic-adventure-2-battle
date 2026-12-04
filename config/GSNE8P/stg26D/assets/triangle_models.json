@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_1_vertex_arrays_1_components!.data:0x4c83c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_1_vertex_arrays_2_components!.data:0x4c86c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_1_vertex_arrays_3_components!.data:0x4c87c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_meshes_1_1_materials!.data:0x4c8cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_meshes_1_1_display_list!.data:0x4c920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_2_vertex_arrays_1_components!.data:0x4c994",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_2_vertex_arrays_2_components!.data:0x4c9c4",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_2_vertex_arrays_3_components!.data:0x4c9d4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_meshes_2_1_materials!.data:0x4ca24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_meshes_2_1_display_list!.data:0x4ca80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_3_vertex_arrays_1_components!.data:0x4caf4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_3_vertex_arrays_2_components!.data:0x4cb24",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_model_3_vertex_arrays_3_components!.data:0x4cb34",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_meshes_3_1_materials!.data:0x4cb84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_geometry_meshes_3_1_display_list!.data:0x4cbe0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_egg_quarters_triangle_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_chunk_model_1_polygons!.data:0x4cc34",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_triangle_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_chunk_model_1_vertices!.data:0x4cc68",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_triangle_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_chunk_model_2_polygons!.data:0x4cccc",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_triangle_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_chunk_model_2_vertices!.data:0x4cd00",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_triangle_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_chunk_model_3_polygons!.data:0x4cd64",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_triangle_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "egg_quarters_triangle_models_chunk_model_3_vertices!.data:0x4cd98",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_triangle_models_chunk_model_3_vertices"
+    }
+  ]
+}

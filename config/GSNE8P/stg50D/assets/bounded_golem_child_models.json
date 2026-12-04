@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_1_polygon_list!.data:0xce4cc",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_bounded_golem_child_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_2_polygon_list!.data:0xcf0ec",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_shared_bounded_golem_child_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "madspace_2p_golem_child_models_data!.data:0xcf330",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_50_data_CF330"
+    },
+    {
+      "symbol": "madspace_2p_golem_child_models_data_2!.data:0xcf548",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_50_data_CF548"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_5_polygon_list!.data:0xcfb78",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_shared_bounded_golem_child_models_polygon_list_copy_5"
+    },
+    {
+      "symbol": "madspace_2p_golem_child_models_data_3!.data:0xcfdbc",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_lbl_50_data_CFDBC"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_7_polygon_list!.data:0xcffd4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_bounded_golem_child_models_polygon_list_copy_7"
+    },
+    {
+      "symbol": "madspace_2p_golem_child_models_data_4!.data:0xd0858",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_50_data_D0858"
+    },
+    {
+      "symbol": "basic_test_bounded_golem_child_chunk_model_polygon_list!.data:0xce1f4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A14_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_lbl_2_data_ACD1C"
+    },
+    {
+      "symbol": "basic_test_bounded_golem_child_chunk_model_vertex_list!.data:0xce2f4",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_lbl_2_data_ACE1C"
+    },
+    {
+      "symbol": "basictest_golem_child_data!.data:0xce468",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A14_A2_s16_E",
+      "name": "ASSET_lbl_2_data_ACF90"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_1_vertex_list!.data:0xcea48",
+      "format": "asset:Fields_R_u32_u16_u16_A67_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_1"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_2_vertex_list!.data:0xcf1cc",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_2"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_vertices_copy_3!.data:0xcf414",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_3"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_vertices_copy_4!.data:0xcf774",
+      "format": "asset:Fields_R_u32_u16_u16_A39_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_4"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_5_vertex_list!.data:0xcfc58",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_5"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_vertices_copy_6!.data:0xcfea0",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_6"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_chunk_models_7_vertex_list!.data:0xd031c",
+      "format": "asset:Fields_R_u32_u16_u16_A52_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_7"
+    },
+    {
+      "symbol": "shared_bounded_golem_child_models_vertices_copy_8!.data:0xd0a84",
+      "format": "asset:Fields_R_u32_u16_u16_A39_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_bounded_golem_child_models_vertices_copy_8"
+    }
+  ]
+}

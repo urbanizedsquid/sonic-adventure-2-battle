@@ -1,0 +1,146 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+chao/kindergarten/rooms/bl.c:
+	.data       start:0x00044720 end:0x0005109C align:32
+
+chao/kindergarten/rooms/cl.c:
+	.data       start:0x000510A0 end:0x000638CC align:32
+
+chao/kindergarten/rooms/co.c:
+	.data       start:0x000638E0 end:0x000748AC align:32
+
+chao/kindergarten/rooms/fo.c:
+	.data       start:0x000748C0 end:0x000868CC align:32
+
+chao/kindergarten/rooms/he.c:
+	.data       start:0x000868E0 end:0x00092414 align:32
+
+chao/kindergarten/rooms/ho.c:
+	.data       start:0x00092420 end:0x000A5754 align:32
+
+chao/kindergarten/al_kinder_land.c:
+	.data       start:0x000B4A50 end:0x000B6090 align:8
+
+chao/kindergarten/rooms/pr.c:
+	.data       start:0x000A5760 end:0x000B4A4C align:32
+
+chao/kindergarten/al_kindergarten_room_texture_names.c:
+	.rodata     start:0x000037B0 end:0x000047DD align:8
+
+chao/kindergarten/alg_kinder_camera.c:
+	.text       start:0x00000000 end:0x00000144
+	.rodata     start:0x00000000 end:0x0000000C align:8
+	.bss        start:0x00000000 end:0x0000001C align:8
+
+chao/kindergarten/alg_kinder_module.c:
+	.text       start:0x00000144 end:0x000001BC
+	.rodata     start:0x00000010 end:0x00000050 align:8
+
+
+chao/kindergarten/al_kindergarten_room_startup_resources.c:
+	.rodata     start:0x00000050 end:0x000000A0 align:8
+
+chao/kindergarten/alg_kinder_room.c:
+	.text       start:0x000001BC end:0x00000890
+	.data       start:0x00000000 end:0x00000068 align:8
+	.bss        start:0x00000020 end:0x00000040 align:8
+
+chao/kindergarten/alg_kinder_title.c:
+	.text       start:0x00000890 end:0x00000A40
+	.rodata     start:0x000000A0 end:0x00000358 align:8
+	.data       start:0x00000068 end:0x00000070 align:8
+	.bss        start:0x00000040 end:0x00000138 align:8
+
+chao/kindergarten/alg_kinder_bl.c:
+	.text       start:0x00000A40 end:0x00004D3C
+	.rodata     start:0x00000358 end:0x00000DCC align:8
+	.data       start:0x00000070 end:0x000001E8 align:8
+
+chao/kindergarten/classroom.c:
+	.text       start:0x00004D3C end:0x00006A00
+	.text       start:0x00006A00 end:0x00008170
+	.rodata     start:0x00000DD0 end:0x00000FD0 align:8
+	.data       start:0x000001E8 end:0x00000650 align:8
+	.bss        start:0x00000138 end:0x0000013C align:8
+
+chao/kindergarten/alg_kinder_entry.c:
+	.text       start:0x00008170 end:0x00008C04
+	.rodata     start:0x00000FD0 end:0x000013CC align:8
+	.bss        start:0x00000140 end:0x00000158 align:8
+
+chao/kindergarten/alg_kinder_name.c:
+	.text       start:0x00008C04 end:0x0000B1C8
+	.rodata     start:0x000013D0 end:0x00001C64 align:8
+	.data       start:0x00000650 end:0x000007B0 align:8
+	.bss        start:0x00000158 end:0x00000164 align:8
+
+
+chao/kindergarten/alg_kinder_doctor.c:
+	.text       start:0x0000B1C8 end:0x0000DC14
+	.rodata     start:0x00001C68 end:0x00002B00 align:8
+	.data       start:0x000007B0 end:0x00000890 align:8
+	.bss        start:0x00000168 end:0x00000174 align:8
+
+chao/kindergarten/alg_kinder.c:
+	.text       start:0x0000DC14 end:0x0000DF64
+	.rodata     start:0x00002B00 end:0x00002B3C align:8
+	.bss        start:0x00000178 end:0x00000184 align:8
+
+chao/kindergarten/alg_kinder_message.c:
+	.text       start:0x0000DF64 end:0x0000F16C
+	.rodata     start:0x00002B40 end:0x00002D28 align:8
+	.data       start:0x00000890 end:0x00000B14 align:8
+	.bss        start:0x00000188 end:0x000001A8 align:8
+
+chao/kindergarten/alg_kinder_gx_display.c:
+	.text       start:0x0000F16C end:0x0000FEFC
+	.rodata     start:0x00003130 end:0x00003168 align:8
+
+
+chao/kindergarten/alg_kinder_principal.c:
+	.text       start:0x0000FEFC end:0x000117A0
+	.rodata     start:0x00003168 end:0x000035EC align:8
+	.data       start:0x00044438 end:0x00044468 align:8
+
+chao/kindergarten/alg_kinder_model_marker.c:
+	.text       start:0x000117A0 end:0x0001198C
+	.rodata     start:0x000035F0 end:0x00003600 align:8
+
+chao/kindergarten/alg_kinder_idle_motion.c:
+	.text       start:0x0001198C end:0x00011C70
+	.rodata     start:0x00003600 end:0x00003634 align:8
+	.data       start:0x00044468 end:0x00044474 align:8
+
+chao/kindergarten/alg_kinder_doctor_marker.c:
+	.text       start:0x00011C70 end:0x00011F80
+	.rodata     start:0x00003638 end:0x00003668 align:8
+	.data       start:0x00044478 end:0x000444A8 align:8
+
+chao/kindergarten/alg_kinder_door.c:
+	.text       start:0x00011F80 end:0x00012178
+	.rodata     start:0x00003668 end:0x000036BC align:8
+
+chao/kindergarten/alg_kinder_room_motion.c:
+	.text       start:0x00012178 end:0x00012498
+	.rodata     start:0x000036C0 end:0x00003700 align:8
+	.data       start:0x000444A8 end:0x000444B4 align:8
+
+chao/kindergarten/alg_kinder_actor_motion.c:
+	.text       start:0x00012498 end:0x00012834
+	.rodata     start:0x00003700 end:0x00003740 align:8
+	.data       start:0x000444B8 end:0x000444F0 align:8
+
+chao/kindergarten/alg_kinder_display_tasks.c:
+	.text       start:0x00012834 end:0x00013E7C
+	.rodata     start:0x00003740 end:0x000037B0 align:8
+	.data       start:0x000444F0 end:0x00044720 align:8
+
+chao/kindergarten/al_lesson_models.c:
+	.rodata     start:0x00002D28 end:0x00003130 align:8
+	.data       start:0x00000B20 end:0x00044434 align:32

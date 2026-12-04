@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_time_switch_rotation_keys_angle_keys_01!.data:0x14b238",
+      "format": "asset:NJS_MKEY_A:240",
+      "name": "ASSET_cannons_core_sonic_time_switch_rotation_keys_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_rotation_keys_angle_keys_02!.data:0x14c138",
+      "format": "asset:NJS_MKEY_A:240",
+      "name": "ASSET_cannons_core_sonic_time_switch_rotation_keys_angle_keys_02"
+    }
+  ]
+}

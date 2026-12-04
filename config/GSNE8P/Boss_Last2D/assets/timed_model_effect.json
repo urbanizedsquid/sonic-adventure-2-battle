@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2TimedModelEffectPositions!.data:0x310",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_BossLast2TimedModelEffectPositions"
+    },
+    {
+      "symbol": "timed_model_effect_signed_halfword!.data:0x0",
+      "format": "asset:s16:374",
+      "name": "ASSET_timed_model_effect_signed_halfword"
+    }
+  ]
+}

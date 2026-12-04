@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_task_light_file_strings_collision_shapes!.data:0x157374",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_sonic_task_light_file_strings_collision_shapes"
+    },
+    {
+      "symbol": "cannons_core_sonic_task_light_file_strings_vectors!.data:0x157368",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cannons_core_sonic_task_light_file_strings_vectors"
+    }
+  ]
+}

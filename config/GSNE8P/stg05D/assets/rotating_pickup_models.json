@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "rotating_pickup_mesh_group_01_draw_list_00!.data:0x87a40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_rotating_pickup_models_display_list_copy_1"
+    },
+    {
+      "symbol": "rotating_pickup_mesh_group_02_draw_list_00!.data:0x887a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_rotating_pickup_models_display_list_copy_3"
+    },
+    {
+      "symbol": "rotating_pickup_mesh_group_02_draw_list_01!.data:0x88840",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_rotating_pickup_models_display_list_copy_4"
+    },
+    {
+      "symbol": "rotating_pickup_mesh_group_02_draw_list_03!.data:0x88a00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_rotating_pickup_models_display_list_copy_6"
+    },
+    {
+      "symbol": "rotating_pickup_mesh_group_02_draw_list_04!.data:0x88a40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_rotating_pickup_models_display_list_copy_7"
+    },
+    {
+      "symbol": "rotating_pickup_mesh_group_02_draw_list_05!.data:0x88ae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_rotating_pickup_models_display_list_copy_8"
+    }
+  ]
+}

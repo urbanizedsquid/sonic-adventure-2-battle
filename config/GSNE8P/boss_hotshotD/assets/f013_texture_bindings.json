@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_f013_texture_bindings_motion_node_0_position_keys!.data:0x990ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_hot_shot_f013_texture_bindings_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "hot_shot_f013_texture_bindings_motion_node_3_position_keys!.data:0x990cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_hot_shot_f013_texture_bindings_motion_node_3_position_keys"
+    }
+  ]
+}

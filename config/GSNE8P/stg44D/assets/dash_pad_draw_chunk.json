@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceDashPadDepthLimit!.rodata:0x868",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceDashPadDepthLimit"
+    },
+    {
+      "symbol": "MadSpaceSceneFloatConstant_05!.rodata:0x878",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceSceneFloatConstant_05"
+    },
+    {
+      "symbol": "MadSpaceSceneFloatConstant_06!.rodata:0x87c",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpaceSceneFloatConstant_06"
+    },
+    {
+      "symbol": "MadSpaceSceneVectors!.rodata:0x86c",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_MadSpaceSceneVectors"
+    },
+    {
+      "symbol": "MadSpaceSceneFloatValues_15!.rodata:0x880",
+      "format": "asset:float:2",
+      "name": "ASSET_MadSpaceSceneFloatValues_15"
+    }
+  ]
+}

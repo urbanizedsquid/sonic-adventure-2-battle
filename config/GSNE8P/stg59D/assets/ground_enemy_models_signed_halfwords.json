@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_textured_ground_enemy_chunk_model_03_polygon_commands!.data:0x10a868",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_ground_enemy_models_signed_halfwords"
+    }
+  ]
+}

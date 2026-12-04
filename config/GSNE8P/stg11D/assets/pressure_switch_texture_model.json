@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_pressure_switch_models_chunk_model_1_polygon_list!.data:0xa39a0",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_pressure_switch_texture_model_polygon_stream"
+    },
+    {
+      "symbol": "cannons_core_knuckles_pressure_switch_models_model_02_polygon_stream!.data:0xa4344",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_lbl_38_data_D994C"
+    },
+    {
+      "symbol": "pressure_switch_chunk_model_01_vertex_commands!.data:0xa3e70",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_shared_pressure_switch_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "pressure_switch_chunk_model_02_vertex_commands!.data:0xa4504",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_pressure_switch_models_vertex_commands_copy_2"
+    }
+  ]
+}

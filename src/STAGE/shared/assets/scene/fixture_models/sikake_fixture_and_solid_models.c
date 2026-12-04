@@ -1,0 +1,461 @@
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+#define SIKAKE_FIXTURE_SIKAKE_FIXTURE_AND_SOLID_MODELS_DATA "assets/stg50D/sikake_fixture_and_solid_models.inc"
+#define sikake_fixture_model_texture_list mad_space_2p_ginja_geometry_texture_list
+#define sikake_fixture_sikake_22_64_texture_name_02 mad_space_2p_sikake_fixture_and_solid_models_sikake_22_64_texture_name_02
+#define sikake_fixture_sikake_31_128_texture_name_02 mad_space_2p_sikake_fixture_and_solid_models_sikake_31_128_texture_name_02
+#define sikake_fixture_texture_names mad_space_2p_sikake_fixture_and_solid_models_texture_names
+#define sikake_fixture_polygons mad_space_2p_sikake_fixture_and_solid_models_polygons
+#define sikake_fixture_02_vertices mad_space_2p_sikake_fixture_and_solid_models_vertices
+#define sikake_fixture_sikake_22_64_texture_name_01 mad_space_2p_sikake_fixture_and_solid_models_sikake_22_64_texture_name_01
+#define sikake_fixture_sikake_31_128_texture_name_01 mad_space_2p_sikake_fixture_and_solid_models_sikake_31_128_texture_name_01
+#define sikake_fixture_sikake_32_64_name mad_space_2p_sikake_fixture_and_solid_models_sikake_32_64_name
+#define sikake_fixture_positions mad_space_2p_sikake_fixture_and_solid_models_positions
+#define SIKAKE_FIXTURE_POSITIONS_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_positions
+#define sikake_fixture_normals_01 mad_space_2p_sikake_fixture_and_solid_models_normals_01
+#define SIKAKE_FIXTURE_NORMALS_01_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_normals_01
+#define sikake_fixture_uvs_02 mad_space_2p_sikake_fixture_and_solid_models_uvs_02
+#define SIKAKE_FIXTURE_UVS_02_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_uvs_02
+#define sikake_fixture_mesh_materials mad_space_2p_sikake_fixture_and_solid_models_mesh_materials
+#define SIKAKE_FIXTURE_MESH_MATERIALS_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_mesh_materials
+#define sikake_fixture_mesh_materials_01 mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_01
+#define SIKAKE_FIXTURE_MESH_MATERIALS_01_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_01
+#define sikake_fixture_mesh_materials_02 mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_02
+#define SIKAKE_FIXTURE_MESH_MATERIALS_02_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_02
+#define sikake_fixture_display_list mad_space_2p_sikake_fixture_and_solid_models_display_list
+#define SIKAKE_FIXTURE_DISPLAY_LIST_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_display_list
+#define sikake_fixture_display_list_01 mad_space_2p_sikake_fixture_and_solid_models_display_list_01
+#define SIKAKE_FIXTURE_DISPLAY_LIST_01_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_display_list_01
+#define sikake_fixture_display_list_02 mad_space_2p_sikake_fixture_and_solid_models_display_list_02
+#define SIKAKE_FIXTURE_DISPLAY_LIST_02_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_display_list_02
+#define sikake_fixture_mesh_sets_01 mad_space_2p_sikake_fixture_and_solid_models_mesh_sets
+#define SIKAKE_FIXTURE_MINE_2P_SIKAKE_FIXTURE_AND_SOLID_MODELS_MESH_SETS_01_DATA "assets/stg50D/mad_space_2p_sikake_fixture_and_solid_models_mesh_sets.inc"
+#define sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_0 mad_space_2p_sikake_fixture_and_solid_models_mesh_sets_fields_0
+#define sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_1 mad_space_2p_sikake_fixture_and_solid_models_mesh_sets_fields_1
+#define sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_2 mad_space_2p_sikake_fixture_and_solid_models_mesh_sets_fields_2
+#define SIKAKE_FIXTURE_KDASIBAMODEL_DATA "assets/stg50D/KDasibaModel.inc"
+#define sikake_fixture_vertex_arrays mad_space_2p_sikake_fixture_and_solid_models_vertex_arrays
+#define sikake_fixture_texture_names_01 mad_space_2p_sikake_fixture_and_solid_models_texture_names_01
+#define SIKAKE_FIXTURE_KDASIBATEXTURES_DATA "assets/stg50D/KDasibaTextures.inc"
+#define sikake_fixture_moving_platform_polygons shared_kdasiba_models_signed_halfwords
+#define SIKAKE_FIXTURE_MOVING_PLATFORM_POLYGONS_VALUES ASSET_shared_kdasiba_models_signed_halfwords
+#define sikake_fixture_vertices KDasibaChunkModel_vertices
+#define SIKAKE_FIXTURE_VERTICES_VALUES ASSET_lbl_50_data_41CF4
+#define SIKAKE_FIXTURE_KDASIBACHUNKMODEL_DATA "assets/stg50D/KDasibaChunkModel.inc"
+#define sikake_fixture_01_materials shared_sikake_fixture_and_solid_models_ninja_materials_copy
+#define SIKAKE_FIXTURE_01_MATERIALS_VALUES ASSET_shared_sikake_fixture_and_solid_models_ninja_materials_copy
+#define sikake_fixture_mesh_sets_polygon_indices shared_sikake_fixture_and_solid_models_indices_copy
+#define SIKAKE_FIXTURE_MESH_SETS_POLYGON_INDICES_VALUES ASSET_shared_sikake_fixture_and_solid_models_indices_copy
+#define sikake_fixture_mesh_sets shared_sikake_fixture_and_solid_models_mesh_sets_copy
+#define SIKAKE_FIXTURE_MESH_SETS_DATA "assets/stg50D/shared_sikake_fixture_and_solid_models_mesh_sets_copy.inc"
+#define sikake_fixture_mesh_sets_fields_0 shared_sikake_fixture_and_solid_models_mesh_sets_copy_fields_0
+#define sikake_fixture_01_positions shared_sikake_fixture_and_solid_models_points_copy
+#define SIKAKE_FIXTURE_01_POSITIONS_VALUES ASSET_shared_sikake_fixture_and_solid_models_points_copy
+#define sikake_fixture_01_normals shared_sikake_fixture_and_solid_models_vectors_copy
+#define SIKAKE_FIXTURE_01_NORMALS_VALUES ASSET_shared_sikake_fixture_and_solid_models_vectors_copy
+#define sikake_fixture_model_01 shared_sikake_fixture_and_solid_models_ninja_models_copy
+#define SIKAKE_FIXTURE_MODEL_01_DATA "assets/stg50D/shared_sikake_fixture_and_solid_models_ninja_models_copy.inc"
+#define sikake_fixture_model_01_fields_0 shared_sikake_fixture_and_solid_models_ninja_models_copy_fields_0
+#define SIKAKE_FIXTURE_KDASIBACOLLISION_DATA "assets/stg50D/KDasibaCollision.inc"
+#define sikake_fixture_texture_list_table_01 mad_space_2p_sikake_fixture_and_solid_models_texture_list_table_01
+#define SIKAKE_FIXTURE_POLYGONS_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_polygons
+#define SIKAKE_FIXTURE_02_VERTICES_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_vertices
+#define SIKAKE_FIXTURE_MODEL_02_DATA "assets/stg50D/mad_space_2p_sikake_fixture_and_solid_models_model.inc"
+#define sikake_fixture_model_02_fields_0 mad_space_2p_sikake_fixture_and_solid_models_model_fields_0
+#define sikake_fixture_texture_list_table_02 mad_space_2p_sikake_fixture_and_solid_models_texture_list_table_02
+#define SIKAKE_FIXTURE_HARMONIC_VALUES_01_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_harmonic_values_01
+#define SIKAKE_FIXTURE_HARMONIC_VALUES_02_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_harmonic_values_02
+#define SIKAKE_FIXTURE_HARMONIC_VALUES_03_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_harmonic_values_03
+#define SIKAKE_FIXTURE_COLLISION_SHAPES_01_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_collision_shapes_01
+#define SIKAKE_FIXTURE_COLLISION_SHAPES_02_VALUES ASSET_mad_space_2p_sikake_fixture_and_solid_models_collision_shapes_02
+#define sikake_fixture_texture_list_table_03 mad_space_2p_sikake_fixture_and_solid_models_texture_list_table_03
+#define sikake_fixture_texture_names_02 mad_space_2p_sikake_fixture_and_solid_models_texture_names_02
+#define SIKAKE_FIXTURE_ACTIVATIONTRAILGLOWTEXTURES_DATA "assets/stg50D/ActivationTrailGlowTextures.inc"
+#define sikake_fixture_texture_list_table_04 mad_space_2p_sikake_fixture_and_solid_models_texture_list_table_04
+#else
+#define SIKAKE_FIXTURE_SIKAKE_FIXTURE_AND_SOLID_MODELS_DATA "assets/stg49D/sikake_fixture_and_solid_models.inc"
+#define sikake_fixture_model_texture_list aquatic_mine_2p_model_texture_list
+#define sikake_fixture_sikake_22_64_texture_name_02 aquatic_mine_2p_sikake_fixture_and_solid_models_sikake_22_64_texture_name_02
+#define sikake_fixture_sikake_31_128_texture_name_02 aquatic_mine_2p_sikake_fixture_and_solid_models_sikake_31_128_texture_name_02
+#define sikake_fixture_texture_names aquatic_mine_2p_sikake_fixture_and_solid_models_texture_names
+#define sikake_fixture_polygons aquatic_mine_2p_sikake_fixture_and_solid_models_polygons
+#define sikake_fixture_02_vertices aquatic_mine_2p_sikake_fixture_and_solid_models_02_vertices
+#define sikake_fixture_sikake_22_64_texture_name_01 aquatic_mine_2p_sikake_fixture_and_solid_models_sikake_22_64_texture_name_01
+#define sikake_fixture_sikake_31_128_texture_name_01 aquatic_mine_2p_sikake_fixture_and_solid_models_sikake_31_128_texture_name_01
+#define sikake_fixture_sikake_32_64_name aquatic_mine_2p_sikake_fixture_and_solid_models_sikake_32_64_name
+#define sikake_fixture_positions aquatic_mine_2p_sikake_fixture_and_solid_models_positions
+#define SIKAKE_FIXTURE_POSITIONS_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_positions
+#define sikake_fixture_normals_01 aquatic_mine_2p_sikake_fixture_and_solid_models_normals_01
+#define SIKAKE_FIXTURE_NORMALS_01_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_normals_01
+#define sikake_fixture_uvs_02 aquatic_mine_2p_sikake_fixture_and_solid_models_uvs_02
+#define SIKAKE_FIXTURE_UVS_02_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_uvs_02
+#define sikake_fixture_mesh_materials aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_materials
+#define SIKAKE_FIXTURE_MESH_MATERIALS_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_materials
+#define sikake_fixture_mesh_materials_01 aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_materials_01
+#define SIKAKE_FIXTURE_MESH_MATERIALS_01_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_materials_01
+#define sikake_fixture_mesh_materials_02 aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_materials_02
+#define SIKAKE_FIXTURE_MESH_MATERIALS_02_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_materials_02
+#define sikake_fixture_display_list aquatic_mine_2p_sikake_fixture_and_solid_models_display_list
+#define SIKAKE_FIXTURE_DISPLAY_LIST_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_display_list
+#define sikake_fixture_display_list_01 aquatic_mine_2p_sikake_fixture_and_solid_models_display_list_01
+#define SIKAKE_FIXTURE_DISPLAY_LIST_01_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_display_list_01
+#define sikake_fixture_display_list_02 aquatic_mine_2p_sikake_fixture_and_solid_models_display_list_02
+#define SIKAKE_FIXTURE_DISPLAY_LIST_02_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_display_list_02
+#define sikake_fixture_mesh_sets_01 aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01
+#define SIKAKE_FIXTURE_MINE_2P_SIKAKE_FIXTURE_AND_SOLID_MODELS_MESH_SETS_01_DATA "assets/stg49D/aquatic/mine_2p_sikake_fixture_and_solid_models_mesh_sets_01.inc"
+#define sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_0 mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_0
+#define sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_1 mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_1
+#define sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_2 mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_2
+#define SIKAKE_FIXTURE_KDASIBAMODEL_DATA "assets/stg49D/KDasibaModel.inc"
+#define sikake_fixture_vertex_arrays aquatic_mine_2p_sikake_fixture_and_solid_models_vertex_arrays
+#define sikake_fixture_texture_names_01 aquatic_mine_2p_sikake_fixture_and_solid_models_texture_names_01
+#define SIKAKE_FIXTURE_KDASIBATEXTURES_DATA "assets/stg49D/KDasibaTextures.inc"
+
+#define SIKAKE_FIXTURE_MOVING_PLATFORM_POLYGONS_VALUES ASSET_lbl_49_data_503C0
+#define sikake_fixture_vertices aquatic_mine_2p_sikake_fixture_and_solid_models_vertices
+#define SIKAKE_FIXTURE_VERTICES_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_vertices
+#define SIKAKE_FIXTURE_KDASIBACHUNKMODEL_DATA "assets/stg49D/KDasibaChunkModel.inc"
+#define sikake_fixture_01_materials aquatic_mine_2p_sikake_fixture_and_solid_models_01_materials
+#define SIKAKE_FIXTURE_01_MATERIALS_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_01_materials
+#define sikake_fixture_mesh_sets_polygon_indices aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_sets_polygon_indices
+#define SIKAKE_FIXTURE_MESH_SETS_POLYGON_INDICES_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_sets_polygon_indices
+#define sikake_fixture_mesh_sets aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_sets
+#define SIKAKE_FIXTURE_MESH_SETS_DATA "assets/stg49D/aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_sets.inc"
+#define sikake_fixture_mesh_sets_fields_0 aquatic_mine_2p_sikake_fixture_and_solid_models_mesh_sets_fields_0
+#define sikake_fixture_01_positions aquatic_mine_2p_sikake_fixture_and_solid_models_01_positions
+#define SIKAKE_FIXTURE_01_POSITIONS_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_01_positions
+#define sikake_fixture_01_normals aquatic_mine_2p_sikake_fixture_and_solid_models_01_normals
+#define SIKAKE_FIXTURE_01_NORMALS_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_01_normals
+#define sikake_fixture_model_01 aquatic_mine_2p_sikake_fixture_and_solid_models_model_01
+#define SIKAKE_FIXTURE_MODEL_01_DATA "assets/stg49D/aquatic_mine_2p_sikake_fixture_and_solid_models_model_01.inc"
+#define sikake_fixture_model_01_fields_0 aquatic_mine_2p_sikake_fixture_and_solid_models_model_01_fields_0
+#define SIKAKE_FIXTURE_KDASIBACOLLISION_DATA "assets/stg49D/KDasibaCollision.inc"
+#define sikake_fixture_texture_list_table_01 aquatic_mine_2p_sikake_fixture_and_solid_models_texture_list_table_01
+#define SIKAKE_FIXTURE_POLYGONS_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_polygons
+#define SIKAKE_FIXTURE_02_VERTICES_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_02_vertices
+#define SIKAKE_FIXTURE_MODEL_02_DATA "assets/stg49D/aquatic_mine_2p_sikake_fixture_and_solid_models_model_02.inc"
+#define sikake_fixture_model_02_fields_0 aquatic_mine_2p_sikake_fixture_and_solid_models_model_02_fields_0
+#define sikake_fixture_texture_list_table_02 aquatic_mine_2p_sikake_fixture_and_solid_models_texture_list_table_02
+#define SIKAKE_FIXTURE_HARMONIC_VALUES_01_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_harmonic_values_01
+#define SIKAKE_FIXTURE_HARMONIC_VALUES_02_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_harmonic_values_02
+#define SIKAKE_FIXTURE_HARMONIC_VALUES_03_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_harmonic_values_03
+#define SIKAKE_FIXTURE_COLLISION_SHAPES_01_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_collision_shapes_01
+#define SIKAKE_FIXTURE_COLLISION_SHAPES_02_VALUES ASSET_aquatic_mine_2p_sikake_fixture_and_solid_models_collision_shapes_02
+#define sikake_fixture_texture_list_table_03 aquatic_mine_2p_sikake_fixture_and_solid_models_texture_list_table_03
+#define sikake_fixture_texture_names_02 aquatic_mine_2p_sikake_fixture_and_solid_models_texture_names_02
+#define SIKAKE_FIXTURE_ACTIVATIONTRAILGLOWTEXTURES_DATA "assets/stg49D/ActivationTrailGlowTextures.inc"
+#define sikake_fixture_texture_list_table_04 aquatic_mine_2p_sikake_fixture_and_solid_models_texture_list_table_04
+#endif
+
+#include SIKAKE_FIXTURE_SIKAKE_FIXTURE_AND_SOLID_MODELS_DATA
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#include "samt/ninja/njbasic.h"
+
+#include "samt/ninja/gjmodel.h"
+
+typedef struct CnkNormalStream16 {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[16];
+    Uint32 end;
+} CnkNormalStream16;
+size_assert(CnkNormalStream16, 396);
+
+typedef struct {
+    s32 frequency;
+    f32 amplitude;
+} Harmonic;
+size_assert(Harmonic, 8);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[24];
+    Uint32 end;
+} CnkNormalStream24;
+size_assert(CnkNormalStream24, 588);
+
+extern NJS_TEXLIST KDasibaTextures;
+extern NJS_TEXLIST RingGroupTextures;
+extern NJS_TEXLIST KDDoorTextures;
+extern NJS_TEXLIST sikake_fixture_model_texture_list;
+#include <OBJECT/ring_textures.h>
+
+#include <OBJECT/wphole.h>
+
+extern NJS_CNK_MODEL KDDoorModel;
+extern char sikake_fixture_sikake_22_64_texture_name_02[13];
+extern char sikake_fixture_sikake_31_128_texture_name_02[14];
+extern NJS_TEXNAME sikake_fixture_texture_names[2];
+extern Sint16 sikake_fixture_polygons[224];
+extern CnkNormalStream24 sikake_fixture_02_vertices;
+
+char sikake_fixture_sikake_22_64_texture_name_01[13] __attribute__((aligned(4))) = "sikake_22_64";
+
+char sikake_fixture_sikake_31_128_texture_name_01[14] __attribute__((aligned(4))) = "sikake_31_128";
+
+char sikake_fixture_sikake_32_64_name[13] __attribute__((aligned(4))) = "sikake_32_64";
+
+NJS_POINT3 sikake_fixture_positions[16] = {
+SIKAKE_FIXTURE_POSITIONS_VALUES
+};
+
+NJS_VECTOR sikake_fixture_normals_01[16] = {
+SIKAKE_FIXTURE_NORMALS_01_VALUES
+};
+
+NJS_TEX sikake_fixture_uvs_02[40] = {
+SIKAKE_FIXTURE_UVS_02_VALUES
+};
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+GJS_ARRAY mad_space_2p_sikake_fixture_and_solid_models_vertex_arrays[4] = {
+#include "assets/stg50D/mad_space_2p_sikake_fixture_and_solid_models_vertex_arrays.inc"
+    { mad_space_2p_sikake_fixture_and_solid_models_vertex_arrays_fields_0(mad_space_2p_sikake_fixture_and_solid_models_positions) },
+    { mad_space_2p_sikake_fixture_and_solid_models_vertex_arrays_fields_1(mad_space_2p_sikake_fixture_and_solid_models_normals_01) },
+    { mad_space_2p_sikake_fixture_and_solid_models_vertex_arrays_fields_2(mad_space_2p_sikake_fixture_and_solid_models_uvs_02) },
+    { mad_space_2p_sikake_fixture_and_solid_models_vertex_arrays_fields_3(NULL) },
+};
+#else
+GJS_ARRAY aquatic_mine_2p_sikake_fixture_and_solid_models_vertex_arrays[4] = {
+#include "assets/stg49D/aquatic/mine_2p_sikake_fixture_and_solid_models_vertex_arrays.inc"
+    mine_2p_sikake_fixture_and_solid_models_vertex_arrays_fields_0(aquatic_mine_2p_sikake_fixture_and_solid_models_positions, aquatic_mine_2p_sikake_fixture_and_solid_models_normals_01, aquatic_mine_2p_sikake_fixture_and_solid_models_uvs_02),
+};
+#endif
+GJS_MATERIAL sikake_fixture_mesh_materials[10] = {
+SIKAKE_FIXTURE_MESH_MATERIALS_VALUES
+};
+
+GJS_MATERIAL sikake_fixture_mesh_materials_01[1] = {
+SIKAKE_FIXTURE_MESH_MATERIALS_01_VALUES
+};
+
+GJS_MATERIAL sikake_fixture_mesh_materials_02[1] = {
+SIKAKE_FIXTURE_MESH_MATERIALS_02_VALUES
+};
+
+Uint8 sikake_fixture_display_list[64] __attribute__((aligned(32))) = {
+SIKAKE_FIXTURE_DISPLAY_LIST_VALUES
+};
+
+Uint8 sikake_fixture_display_list_01[64] __attribute__((aligned(32))) = {
+SIKAKE_FIXTURE_DISPLAY_LIST_01_VALUES
+};
+
+Uint8 sikake_fixture_display_list_02[96] __attribute__((aligned(32))) = {
+SIKAKE_FIXTURE_DISPLAY_LIST_02_VALUES
+};
+
+GJS_MESHSET sikake_fixture_mesh_sets_01[3] = {
+#include SIKAKE_FIXTURE_MINE_2P_SIKAKE_FIXTURE_AND_SOLID_MODELS_MESH_SETS_01_DATA
+    { sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_0(sikake_fixture_mesh_materials, sikake_fixture_display_list) },
+    { sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_1(sikake_fixture_mesh_materials_01, sikake_fixture_display_list_01) },
+    { sikake_fixture_mine_2p_sikake_fixture_and_solid_models_mesh_sets_01_fields_2(sikake_fixture_mesh_materials_02, sikake_fixture_display_list_02) },
+};
+
+GJS_MODEL KDasibaModel = {
+#include SIKAKE_FIXTURE_KDASIBAMODEL_DATA
+    KDasibaModel_fields_0(sikake_fixture_vertex_arrays, NULL, sikake_fixture_mesh_sets_01, NULL)
+};
+
+NJS_TEXNAME sikake_fixture_texture_names_01[3] = {
+    { sikake_fixture_sikake_22_64_texture_name_01, 0x0u, 0x0u },
+    { sikake_fixture_sikake_31_128_texture_name_01, 0x0u, 0x0u },
+    { sikake_fixture_sikake_32_64_name, 0x0u, 0x0u }
+};
+
+NJS_TEXLIST KDasibaTextures = {
+#include SIKAKE_FIXTURE_KDASIBATEXTURES_DATA
+    KDasibaTextures_fields_0(sikake_fixture_texture_names_01)
+};
+
+Sint16 sikake_fixture_moving_platform_polygons[154] = {
+SIKAKE_FIXTURE_MOVING_PLATFORM_POLYGONS_VALUES
+};
+
+CnkNormalStream16 sikake_fixture_vertices = {
+SIKAKE_FIXTURE_VERTICES_VALUES
+};
+
+NJS_CNK_MODEL KDasibaChunkModel = {
+#include SIKAKE_FIXTURE_KDASIBACHUNKMODEL_DATA
+    KDasibaChunkModel_fields_0((Sint32*)&sikake_fixture_vertices, sikake_fixture_moving_platform_polygons)
+};
+
+NJS_MATERIAL sikake_fixture_01_materials[1] = {
+SIKAKE_FIXTURE_01_MATERIALS_VALUES
+};
+
+Sint16 sikake_fixture_mesh_sets_polygon_indices[50] = {
+SIKAKE_FIXTURE_MESH_SETS_POLYGON_INDICES_VALUES
+};
+
+NJS_MESHSET_GC24 sikake_fixture_mesh_sets[1] = {
+#include SIKAKE_FIXTURE_MESH_SETS_DATA
+    { sikake_fixture_mesh_sets_fields_0(sikake_fixture_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sikake_fixture_01_positions[16] = {
+SIKAKE_FIXTURE_01_POSITIONS_VALUES
+};
+
+NJS_VECTOR sikake_fixture_01_normals[16] = {
+SIKAKE_FIXTURE_01_NORMALS_VALUES
+};
+
+NJS_MODEL sikake_fixture_model_01 = {
+#include SIKAKE_FIXTURE_MODEL_01_DATA
+    sikake_fixture_model_01_fields_0(sikake_fixture_01_positions, sikake_fixture_01_normals, (NJS_MESHSET*)&sikake_fixture_mesh_sets, sikake_fixture_01_materials)
+};
+
+NJS_OBJECT KDasibaCollision = {
+#include SIKAKE_FIXTURE_KDASIBACOLLISION_DATA
+    KDasibaCollision_fields_0(&sikake_fixture_model_01, NULL, NULL)
+};
+
+NJS_TEXLIST *sikake_fixture_texture_list_table_01[3] = { &KDasibaTextures, &RingGroupTextures, NULL };
+
+f32 KDasibaBobAmplitude =
+ASSET_KDasibaBobAmplitude
+;
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+s32 KDasibaPhaseStep =
+ASSET_KDasibaPhaseStep
+;
+#else
+s32 KDasibaPhaseStep = 768;
+#endif
+
+char sikake_fixture_sikake_22_64_texture_name_02[13] __attribute__((aligned(32))) = "sikake_22_64";
+
+char sikake_fixture_sikake_31_128_texture_name_02[14] __attribute__((aligned(4))) = "sikake_31_128";
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+NJS_TEXNAME mad_space_2p_sikake_fixture_and_solid_models_texture_names[2] = {
+#include "assets/stg50D/mad_space_2p_sikake_fixture_and_solid_models_texture_names.inc"
+    { mad_space_2p_sikake_fixture_and_solid_models_texture_names_fields_0(mad_space_2p_sikake_fixture_and_solid_models_sikake_22_64_texture_name_02) },
+    { mad_space_2p_sikake_fixture_and_solid_models_texture_names_fields_1(mad_space_2p_sikake_fixture_and_solid_models_sikake_31_128_texture_name_02) },
+};
+
+NJS_TEXLIST KDDoorTextures = {
+#include "assets/stg50D/mad_space_2p_sikake_fixture_and_solid_models_texture_list.inc"
+    mad_space_2p_sikake_fixture_and_solid_models_texture_list_fields_0(mad_space_2p_sikake_fixture_and_solid_models_texture_names)
+};
+#else
+NJS_TEXNAME aquatic_mine_2p_sikake_fixture_and_solid_models_texture_names[2] = { { aquatic_mine_2p_sikake_fixture_and_solid_models_sikake_22_64_texture_name_02, 0x0u, 0x0u }, { aquatic_mine_2p_sikake_fixture_and_solid_models_sikake_31_128_texture_name_02, 0x0u, 0x0u } };
+
+NJS_TEXLIST KDDoorTextures = { aquatic_mine_2p_sikake_fixture_and_solid_models_texture_names, 2 };
+#endif
+Sint16 sikake_fixture_polygons[224] = {
+SIKAKE_FIXTURE_POLYGONS_VALUES
+};
+
+CnkNormalStream24 sikake_fixture_02_vertices = {
+SIKAKE_FIXTURE_02_VERTICES_VALUES
+};
+
+NJS_CNK_MODEL KDDoorModel = {
+#include SIKAKE_FIXTURE_MODEL_02_DATA
+    sikake_fixture_model_02_fields_0((Sint32*)&sikake_fixture_02_vertices, sikake_fixture_polygons)
+};
+
+NJS_TEXLIST *sikake_fixture_texture_list_table_02[4] = { &KDDoorTextures, &RingGroupTextures, &sikake_fixture_model_texture_list, NULL };
+
+Harmonic KDDoorPrimaryShakeTerms[3] = {
+SIKAKE_FIXTURE_HARMONIC_VALUES_01_VALUES
+};
+
+Harmonic KDDoorSecondaryShakeTerms[3] = {
+SIKAKE_FIXTURE_HARMONIC_VALUES_02_VALUES
+};
+
+Harmonic KDDoorShakeTermsZ[3] = {
+SIKAKE_FIXTURE_HARMONIC_VALUES_03_VALUES
+};
+
+CCL_INFO KDDoorVerticalCollision[5] = {
+SIKAKE_FIXTURE_COLLISION_SHAPES_01_VALUES
+};
+
+CCL_INFO KDDoorHorizontalCollision[5] = {
+SIKAKE_FIXTURE_COLLISION_SHAPES_02_VALUES
+};
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+f32 KDDoorFragmentBaseScale =
+ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_01
+;
+#else
+f32 KDDoorFragmentBaseScale = 1.0f;
+#endif
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+f32 KDDoorFragmentRandomScale =
+ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_02
+;
+#else
+f32 KDDoorFragmentRandomScale = 1.0f;
+#endif
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+f32 KDDoorFragmentSpeed =
+ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_03
+;
+#else
+f32 KDDoorFragmentSpeed = 0.200000003f;
+#endif
+
+NJS_TEXLIST *sikake_fixture_texture_list_table_03[4] = { &RingChunkTextureList, &RingGinjaTextureList, &RingGroupTextures, NULL };
+
+char RingTriggerTaskName[5] __attribute__((aligned(4))) = "Ring";
+
+char TextureNameSikake33128[14] __attribute__((aligned(4))) = "sikake_33_128";
+
+NJS_TEXNAME sikake_fixture_texture_names_02[1] = {
+    { TextureNameSikake33128, 0x0u, 0x0u },
+};
+
+NJS_TEXLIST ActivationTrailGlowTextures = {
+#include SIKAKE_FIXTURE_ACTIVATIONTRAILGLOWTEXTURES_DATA
+    ActivationTrailGlowTextures_fields_0(sikake_fixture_texture_names_02)
+};
+
+NJS_TEXLIST *sikake_fixture_texture_list_table_04[4] = { &ActivationTrailGlowTextures, &RingGroupTextures, &ActivationTrailTextures, NULL };
+
+Angle ActivationTrailGlowRate0 =
+ASSET_ActivationTrailGlowRate0
+;
+
+Angle ActivationTrailGlowRate1 =
+ASSET_ActivationTrailGlowRate1
+;
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+f32 ActivationGCRadiusBase =
+ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_04
+;
+#else
+f32 ActivationGCRadiusBase = 10.0f;
+#endif
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+f32 ActivationGCRadiusFactor =
+ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_05
+;
+#else
+f32 ActivationGCRadiusFactor = 4.0f;
+#endif
+
+
+#if defined(SIKAKE_SOLID_FIXTURES_MAD_SPACE_2P)
+f32 ActivationGCWidth =
+ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_06
+;
+#else
+f32 ActivationGCWidth = 0.400000006f;
+#endif

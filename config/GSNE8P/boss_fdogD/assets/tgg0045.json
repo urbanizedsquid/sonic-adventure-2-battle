@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_tgg0045_signed_words!.data:0x8ddcc",
+      "format": "asset:Fields_R_u32_u16_u16_A6_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_tgg0045_signed_words"
+    },
+    {
+      "symbol": "shared_tgg0045_signed_halfwords!.data:0x8dd58",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_shared_tgg0045_signed_halfwords"
+    }
+  ]
+}

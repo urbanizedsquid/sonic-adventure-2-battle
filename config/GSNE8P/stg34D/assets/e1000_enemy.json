@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreSonicE1000EnemyFloatValues_01!.rodata:0x1b70",
+      "format": "asset:float:1",
+      "name": "ASSET_CannonsCoreSonicE1000EnemyFloatValues_01"
+    },
+    {
+      "symbol": "CannonsCoreSonicE1000EnemyFloatValues_02!.rodata:0x1ba0",
+      "format": "asset:float:2",
+      "name": "ASSET_CannonsCoreSonicE1000EnemyFloatValues_02"
+    }
+  ]
+}

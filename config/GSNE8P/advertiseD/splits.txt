@@ -1,0 +1,594 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:32
+
+# Original unit src/OBJECT/advertiseD/data/sprite_queue_context_F8_C0FC.c; typed stock Raw and final PLF exports exact.
+
+
+advertiseD/menu_material.c:
+	.text        start:0x00002400 end:0x00002454
+
+# Ninja model, motion, and resource definitions.
+
+
+
+
+
+
+advertiseD/versus_menu_textures.c:
+	.data       start:0x00003B70 end:0x0000481C align:8
+
+advertiseD/story_select_textures.c:
+	.data       start:0x00004A48 end:0x00005094 align:8
+
+
+
+advertiseD/assets/menu_theme_and_stage_lists.c:
+	.data       start:0x00096DE0 end:0x00099790 align:8
+
+
+
+
+advertiseD/assets/ninja_vertex_assets.c:
+	.data start:0x000733F0 end:0x000903A4 align:8
+
+advertiseD/assets/multiplayer_menu_scene_and_motion_assets.c:
+	.data       start:0x000A1FD0 end:0x00203E08 align:8
+
+advertiseD/assets/event_scene_geometry_and_resources.c:
+	.data       start:0x00008448 end:0x000731EC align:8
+
+
+
+# Original unit src/OBJECT/advertiseD/data/stage_label_storage14504.c; typed stock Raw and final PLF exports exact.
+OBJECT/advertiseD/data/emblem_result_storage.c:
+	.bss        start:0x0000E088 end:0x00011E5C align:8
+
+# Original typed data unit; stock C, exact allocated shape, references and exports.
+
+advertiseD/menu_navigation.c:
+	.text       start:0x00002454 end:0x00002C10
+	.rodata      start:0x00000038 end:0x00000040
+
+advertiseD/menu_transition_constants.c:
+	.rodata     start:0x00000028 end:0x00000034 align:8
+
+
+
+# Original unit src/OBJECT/advertiseD/data/object_matrices_63A80_63D20.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/verified/data/typed_remaining_4A0.c; typed stock Raw and final PLF exports exact.
+advertiseD/assets/menu_help_and_bindings.c:
+	.data       start:0x000004A0 end:0x00000548 align:8
+
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v17_670.c; typed stock Raw and final PLF exports exact.
+advertiseD/menu_transition_colors.c:
+	.data       start:0x00000590 end:0x0000096C align:8
+
+
+
+
+
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v4_EA0.c; typed stock Raw and final PLF exports exact.
+advertiseD/title_input_texture_bank.c:
+	.data       start:0x00000000 end:0x00000394 align:8
+
+
+advertiseD/assets/menu_setting_and_texanim.c:
+	.data       start:0x00000EA0 end:0x00001F44 align:8
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v9_1F48.c; typed stock Raw and final PLF exports exact.
+
+# Story character-panel motion defaults, captions and display resources.
+OBJECT/advertiseD/data/story_character_panel_resources.c:
+	.data       start:0x00004820 end:0x00004A46 align:8
+
+# Original unit src/OBJECT/advertiseD/verified/data/typed_remaining_4920.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v13_5098.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v17_5DF0.c; typed stock Raw and final PLF exports exact.
+advertiseD/main_menu_textures.c:
+	.data       start:0x00005638 end:0x00005DEC align:8
+
+
+advertiseD/assets/title_transition_assets.c:
+	.data       start:0x00005DF0 end:0x00006698 align:8
+
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_6698.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v13_6D78.c; typed stock Raw and final PLF exports exact.
+advertiseD/assets/panel_defaults_and_points.c:
+	.data       start:0x00006D78 end:0x000070A0 align:8
+
+
+# Original typed data unit; stock C, exact allocated shape, references and exports.
+advertiseD/stage_map_texture_lists.c:
+	.data       start:0x000071C0 end:0x00008330 align:8
+
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_8050.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_8330.c; typed stock Raw and final PLF exports exact.
+
+
+
+
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_73280.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_733A8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_903D0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_90770.c; typed stock Raw and final PLF exports exact.
+
+advertiseD/assets/menu_camera_and_lighting.c:
+	.data       start:0x00090770 end:0x000908DD align:8
+
+
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_98E60.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v12_997F0.c; typed stock Raw and final PLF exports exact.
+
+# Original typed data unit; stock C, exact allocated shape, references and exports.
+advertiseD/emblem_ranking_texture_list.c:
+	.data       start:0x00099918 end:0x0009C270 align:8
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v11_9B8A0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v12_9C370.c; typed stock Raw and final PLF exports exact.
+advertiseD/assets/versus_roster_and_stage_presets.c:
+	.data       start:0x0009C370 end:0x0009C530 align:8
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_9C698.c; typed stock Raw and final PLF exports exact.
+
+
+
+# Original unit src/OBJECT/advertiseD/verified/data/typed_remaining_9E760.c; typed stock Raw and final PLF exports exact.
+
+advertiseD/menu_icon_texture_bank.c:
+	.data       start:0x0009E0F0 end:0x0009E5C4 align:8
+
+
+# Original typed data unit; stock C, exact allocated shape, references and exports.
+
+
+
+# Original typed data unit; stock C, exact allocated shape, references and exports.
+
+
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_203E08.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v14_205160.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/advertiseD/data/assets_v8_206560.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/integrate_01a14057/collision_numeric/advertiseD/constants_00000000.c; typed stock Raw and final PLF exports exact.
+OBJECT/integrate_01a14057/collision_numeric/advertiseD/title_menu_constant.c:
+	.rodata     start:0x00000000 end:0x00000008
+
+advertise/title_menu_input.c:
+	.text       start:0x00000000 end:0x00001068
+	.data       start:0x00000398 end:0x000004A0
+	.bss        start:0x00000000 end:0x0000000C
+
+advertise/title_menu.c:
+	.text       start:0x00001068 end:0x00001D0C
+	.rodata     start:0x00000008 end:0x00000024
+	.data       start:0x00000548 end:0x0000055F
+
+
+advertise/display_task.c:
+	.text       start:0x00001D0C end:0x00002400
+	.data       start:0x00000560 end:0x00000590
+	.bss        start:0x000000E8 end:0x000000F4
+
+advertiseD/startup_sound_effects.c:
+	.rodata     start:0x00000040 end:0x00000090 align:8
+
+common/advertise_sprite_queue.c:
+	.text       start:0x00002C10 end:0x00003080
+	.rodata     start:0x00000090 end:0x00000094
+	.bss        start:0x000000F8 end:0x0000C0FC
+
+advertiseD/card_confirmation_state.c:
+	.bss        start:0x0000C110 end:0x0000C128 align:8
+
+
+
+
+advertise/options_menu.c:
+	.text       start:0x000033A4 end:0x00005640
+	.rodata     start:0x00000098 end:0x000000EC
+	.data       start:0x00000970 end:0x00000EA0 align:8
+	.bss        start:0x0000C128 end:0x0000C278 align:8
+
+advertise/story_summary.c:
+	.text       start:0x00005640 end:0x00005E88
+	.rodata     start:0x000000F0 end:0x00000120
+	.bss        start:0x0000C350 end:0x0000C3A4 align:8
+	.data       start:0x00001F48 end:0x00003B24
+
+advertiseD/ring_menu_state.c:
+	.bss        start:0x0000C278 end:0x0000C350 align:8
+
+advertise/versus_menu.c:
+	.text       start:0x00005E88 end:0x00007F9C
+	.rodata     start:0x00000120 end:0x000001B0
+	.data       start:0x00003B28 end:0x00003B69
+	.bss        start:0x0000C3A8 end:0x0000C450
+
+advertise/character_panel_draw.c:
+	.text       start:0x00007F9C end:0x00009E04
+	.rodata     start:0x000001B0 end:0x00000238
+
+advertise/new_menu.c:
+	.text       start:0x0000A0A4 end:0x0000B14C
+	.rodata     start:0x00000238 end:0x00000268
+	.bss        start:0x0000C568 end:0x0000C774
+	.data       start:0x00005098 end:0x00005634 align:8
+
+# Original unit src/OBJECT/integrate_01a14057/collision_numeric/advertiseD/constants_00000268.c; typed stock Raw and final PLF exports exact.
+OBJECT/integrate_01a14057/collision_numeric/advertiseD/alpha_title_sprite_constants.c:
+	.rodata     start:0x00000268 end:0x00000270
+
+advertise/alpha_title.c:
+	.text       start:0x0000B14C end:0x0000C188
+	.rodata     start:0x00000270 end:0x00000290
+	.bss        start:0x0000C818 end:0x0000D150
+
+# Original unit src/OBJECT/integrate_01a14057/next_numeric/advertiseD/advertiseD_9.c; typed stock Raw and final PLF exports exact.
+OBJECT/integrate_01a14057/next_numeric/advertiseD/alpha_title_particle_and_scroll_constants.c:
+	.rodata     start:0x00000290 end:0x000002B0
+
+advertise/main_menu.c:
+	.data       start:0x00006698 end:0x00006D78
+	.text       start:0x0000C188 end:0x0000D020
+	.rodata     start:0x000002B0 end:0x000002E0
+	.bss        start:0x0000D150 end:0x0000D344
+
+
+
+advertise/stage_map.c:
+	.text       start:0x0000D020 end:0x000101E0
+	.rodata     start:0x000002E0 end:0x0000048C
+	.data       start:0x000070A0 end:0x000071A7 align:8
+
+
+
+advertise/stage_map_launch.c:
+	.text       start:0x000101E0 end:0x00010740
+	.data       start:0x000071A8 end:0x000071C0 align:8
+
+advertiseD/menu_digits.c:
+	.text       start:0x00010740 end:0x00011514
+	.rodata     start:0x00000490 end:0x000004B0
+	.bss        start:0x0000D4F8 end:0x0000D510 align:8
+
+
+advertiseD/kart_record_state.c:
+	.bss        start:0x0000D510 end:0x0000D5EC align:8
+
+advertiseD/kart_display.c:
+	.data       start:0x00008330 end:0x00008441 align:8
+	.text       start:0x00011514 end:0x00013EF4
+	.rodata     start:0x000004B0 end:0x00000558
+
+advertiseD/menu_hud_draw.c:
+	.data       start:0x000731F0 end:0x000733F0 align:8
+	.text       start:0x00013EF4 end:0x000168AC
+	.rodata     start:0x00000558 end:0x00000738
+	.bss        start:0x0000D5F0 end:0x0000DF6C
+
+advertise/download.c:
+	.text       start:0x000168AC end:0x00016A44
+	.data       start:0x000903A8 end:0x000903C0
+	.bss        start:0x0000DF70 end:0x0000DF88
+
+advertiseD/boss_attack_menu_state.c:
+	.bss        start:0x0000DF88 end:0x0000DFB0 align:8
+
+advertiseD/boss_attack_menu.c:
+	.text       start:0x00016A44 end:0x0001722C
+	.rodata     start:0x00000738 end:0x00000764
+	.data       start:0x000903C0 end:0x00090770
+
+
+advertise/screen_effect.c:
+	.text       start:0x0001875C end:0x00018DE0
+	.rodata     start:0x000007B0 end:0x000007C8
+	.data       start:0x00096BD8 end:0x00096DE0
+	.bss        start:0x0000E060 end:0x0000E084
+
+# Original unit src/OBJECT/advertiseD/data/readonly_menu_v3_7C8.c; typed stock Raw and final PLF exports exact.
+OBJECT/advertiseD/data/emblem_result_constants.c:
+	.rodata     start:0x000007C8 end:0x000007F0
+
+advertise/emblem_result.c:
+	.text       start:0x00018DE0 end:0x0001B5C4
+	.rodata     start:0x000007F0 end:0x00000818
+
+advertiseD/emblem_menu_input.c:
+	.text       start:0x0001B5C4 end:0x0001D89C
+	.data       start:0x00099790 end:0x00099918 align:8
+
+
+advertiseD/versus_character_input.c:
+	.text       start:0x0001D89C end:0x000201D8
+	.data       start:0x0009C270 end:0x0009C370 align:8
+
+advertiseD/menu_input.c:
+	.text       start:0x000201D8 end:0x000226B8
+	.data       start:0x0009C530 end:0x0009C644 align:8
+
+
+
+
+# Card reset/close/controller/helper family:6functions. Named music13B +natural3zero bytes precede its64Bswitch.
+# All94REL string/table references preserve original9C648/9C658addresses, includingoutsidefn24920 stringconsumer.
+advertiseD/card_menu.c:
+	.text       start:0x000226B8 end:0x00024364
+	.data       start:0x0009C648 end:0x0009C698 align:8
+
+advertise/system_save.c:
+	.text       start:0x00024364 end:0x0002483C
+	.rodata     start:0x00000818 end:0x00000828
+
+advertiseD/kart_selection.c:
+	.data       start:0x0009C698 end:0x0009C6F4
+	.text       start:0x0002483C end:0x000269E8
+
+menu/advertise/kart_navigation.c:
+	.text       start:0x000269E8 end:0x00027F98
+	.rodata     start:0x00000828 end:0x00000830
+	.data       start:0x0009C6F8 end:0x0009C750 align:8
+
+
+advertiseD/versus_character_selection_state.c:
+	.bss        start:0x00011E60 end:0x00011E74 align:8
+
+advertiseD/memory_card_menu_state.c:
+	.bss        start:0x00011E78 end:0x00061FF0 align:8
+
+advertiseD/options_input.c:
+	.text       start:0x00027F98 end:0x0002A67C
+	.bss        start:0x00061FF0 end:0x00062014
+	.rodata     start:0x00000830 end:0x00000848
+	.data       start:0x0009C750 end:0x0009C7EC align:8
+
+advertiseD/menu_state_resume.c:
+	.text       start:0x0002A67C end:0x0002B208 align:4
+	.data       start:0x0009C7F0 end:0x0009C824 align:8
+
+advertiseD/sound_test_menu_input.c:
+	.text       start:0x0002B208 end:0x0002BAC8 align:4
+	.data       start:0x0009C828 end:0x0009C84C align:8
+
+advertiseD/menu_launch_and_roster_input.c:
+	.text       start:0x0002BAC8 end:0x0002EAD0 align:4
+	.data       start:0x0009C850 end:0x0009DCBC align:8
+	.bss        start:0x00062028 end:0x00062034 align:8
+
+
+
+advertiseD/title_mode_menu_input.c:
+	.text       start:0x0002EAD0 end:0x0002F0FC align:4
+	.data       start:0x0009DCC0 end:0x0009DCE4 align:8
+
+advertiseD/versus_menu_dispatch.c:
+	.text       start:0x0002F0FC end:0x00030740 align:4
+	.data       start:0x0009DCE8 end:0x0009DE5C align:8
+
+advertiseD/menu_state_dispatch.c:
+	.text       start:0x00030740 end:0x00030B84
+	.data       start:0x0009DE60 end:0x0009DEB4
+
+advertiseD/menu_resource_lifecycle.c:
+	.text       start:0x00030B84 end:0x00031458
+	.data       start:0x0009DEB8 end:0x0009E018
+	.rodata     start:0x00000848 end:0x00000864
+
+advertiseD/menu_state_pointer_table.c:
+	.data       start:0x0009E018 end:0x0009E0EA align:8
+
+
+advertiseD/menu_icon_projection.c:
+	.text       start:0x00031458 end:0x000315A0
+	.rodata     start:0x00000868 end:0x00000870
+
+advertiseD/menu_icon_motion.c:
+	.text       start:0x000315A0 end:0x00031FB4
+	.rodata     start:0x00000870 end:0x000008B0
+
+
+
+advertise/sound_test.c:
+	.text       start:0x00031FB4 end:0x00033330
+	.rodata     start:0x000008B0 end:0x0000091C
+	.data       start:0x0009E5C8 end:0x000A1FCC align:8
+	.bss        start:0x000620E8 end:0x00063790
+
+advertiseD/demo_menu_draw.c:
+	.data       start:0x00203E08 end:0x00203E30
+	.text       start:0x00033330 end:0x00033CC4
+	.rodata     start:0x00000920 end:0x00000948
+	.bss        start:0x00063928 end:0x00063938
+
+advertiseD/character_menu_draw.c:
+	.text       start:0x00033CC4 end:0x000366CC
+	.rodata     start:0x00000948 end:0x0000097C
+	.data       start:0x002043F8 end:0x00204DDA align:8
+
+
+
+advertise/contact_capture.c:
+	.text       start:0x00037D18 end:0x0003AC38
+	.rodata     start:0x000009A8 end:0x00000A98
+	.data       start:0x002064C0 end:0x002064CC align:8
+
+advertise/region_query_with_registry.c:
+	.text       start:0x0003AC38 end:0x0003AD64
+	.rodata     start:0x00000A98 end:0x00000AA4
+	.bss        start:0x00063D98 end:0x00063D9C align:8
+
+advertise/spark_particle.c:
+	.text       start:0x0003AD64 end:0x0003B070
+	.rodata     start:0x00000AA8 end:0x00000AD0
+	.data       start:0x002064D0 end:0x00206560 align:8
+
+
+advertise/static_collision_tasks.c:
+	.text       start:0x0003B070 end:0x0003B364
+	.rodata     start:0x00000AD0 end:0x00000AD8
+	.data       start:0x00206560 end:0x00206620
+
+advertise/stage_message_files.c:
+	.text       start:0x0003B364 end:0x0003B508
+	.data       start:0x00206620 end:0x0020662D align:8
+
+
+
+
+
+
+advertiseD/omochao_actor.c:
+	.data       start:0x00206640 end:0x0020B4D4 align:32
+	.text       start:0x0003B508 end:0x0003FDD4
+	.rodata     start:0x00000AD8 end:0x00000BBC
+	.bss        start:0x00063DA0 end:0x00063DA4 align:8
+
+advertiseD/float_phase_particle.c:
+	.text       start:0x0003FDD4 end:0x00040080
+	.text       start:0x00040080 end:0x00040830
+	.rodata     start:0x00000BC0 end:0x00000BE8
+	.data       start:0x0020B4D8 end:0x0020B6E7 align:8
+	.bss        start:0x00063DB8 end:0x00063DBC align:8
+
+
+
+
+
+advertiseD/sound_and_story_selection.c:
+	.bss        start:0x00062018 end:0x00062024 align:8
+
+
+advertiseD/menu_sequence_control.c:
+	.bss        start:0x00062038 end:0x00062064 align:8
+
+advertiseD/menu_icon_draw_state.c:
+	.bss        start:0x00062068 end:0x0006209C align:8
+
+advertiseD/menu_icon_control_state.c:
+	.bss        start:0x000620A0 end:0x000620E8 align:8
+
+
+advertiseD/omochao_actor_state.c:
+	.bss        start:0x00063DA8 end:0x00063DB8 align:8
+
+advertiseD/demo_panel_state.c:
+	.bss        start:0x00063938 end:0x0006396C align:8
+
+
+advertise/message_draw_queue.c:
+	.text       start:0x000408A8 end:0x000409C8
+	.bss        start:0x00063DC0 end:0x00063F84
+
+
+
+advertiseD/keep_message.c:
+	.text       start:0x00040AA8 end:0x00041234
+	.data       start:0x0020B6E8 end:0x002335D4
+	.rodata     start:0x00000BE8 end:0x00000BF0
+
+# Original unit src/OBJECT/advertiseD/verified/bss/motion_runtime.c; canonical current types, strict Raw and Native exports exact.
+advertiseD/match_settings_draw_state.c:
+	.bss        start:0x00063980 end:0x00063D90 align:32
+
+# Original unit src/OBJECT/advertiseD/verified/bss/selection_table.c; canonical current types, strict Raw and Native exports exact.
+
+
+advertiseD/camera_menu_tasks.c:
+	.text       start:0x0001722C end:0x0001875C
+	.rodata     start:0x00000768 end:0x000007B0
+	.data       start:0x000908E0 end:0x00096BD4 align:8
+	.bss        start:0x0000DFB0 end:0x0000DFFC align:8
+
+
+
+
+
+
+advertiseD/title_menu_panel_state.c:
+	.bss        start:0x00000010 end:0x000000E4 align:8
+
+advertiseD/story_character_panel_state.c:
+	.bss        start:0x0000C450 end:0x0000C564 align:8
+
+
+advertiseD/menu_choice_panel_state.c:
+	.bss        start:0x0000C778 end:0x0000C818 align:8
+
+advertiseD/versus_character_panel_state.c:
+	.bss        start:0x00063790 end:0x00063924 align:8
+
+advertiseD/main_menu_choice_state.c:
+	.bss        start:0x0000D348 end:0x0000D4F8 align:8
+
+
+
+advertiseD/camera_menu_selection_state.c:
+	.bss        start:0x0000E000 end:0x0000E05C align:8
+
+
+advertiseD/match_settings_layout.c:
+	.data       start:0x00204DE0 end:0x00205194 align:8
+
+advertiseD/match_settings.c:
+	.rodata     start:0x00000980 end:0x000009A8
+	.text       start:0x000366CC end:0x00037D18
+	.data start:0x00205198 end:0x002064BC align:8
+	.bss        start:0x00063D90 end:0x00063D94 align:8
+
+advertiseD/menu_text_lookup.c:
+	.text       start:0x000409C8 end:0x00040AA8
+
+advertise/menu_fade.c:
+	.text       start:0x00003080 end:0x000033A4
+	.bss        start:0x0000C100 end:0x0000C10C align:8
+
+advertise/story_main.c:
+	.text       start:0x00009E04 end:0x0000A09C
+
+
+
+common/card_warning_task.c:
+	.text       start:0x00040830 end:0x000408A8
+
+advertiseD/sdk_fabsf.c:
+	.text       start:0x0000A09C end:0x0000A0A4
+
+advertiseD/demo_menu_texture_bank.c:
+	.data       start:0x00203E30 end:0x002043F8 align:8

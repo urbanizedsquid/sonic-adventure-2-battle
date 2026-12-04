@@ -1,0 +1,10 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+
+
+chao/motion/al_motion_bank.c:
+	.rodata     start:0x00000000 end:0x0007A55C align:8
+	.text       start:0x00000000 end:0x00000058

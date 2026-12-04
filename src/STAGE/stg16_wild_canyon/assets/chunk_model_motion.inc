@@ -1,0 +1,256 @@
+#include <OBJECT/chunk_normal_stream28.h>
+#include <MAIN/chunk_texture_animation.h>
+
+#include "assets/stg16D/chunk_model_motion.inc"
+
+/* Keep Wild Canyon's retail symbols for the shared model motion. */
+#define basic_test_stage_chunk_objects wild_canyon_ground_enemy_variant_texture_state_chunk_object
+#define basic_test_chunk_model_motion_vertices_1 wild_canyon_chunk_model_motion_vertices_1
+#define basic_test_chunk_model_motion_chunk_models_1 wild_canyon_chunk_model_motion_chunk_models_1
+#define basic_test_chunk_model_motion_chunk_objects_1 wild_canyon_chunk_model_motion_chunk_objects_1
+#define basic_test_chunk_model_motion_polygons_1 wild_canyon_chunk_model_motion_polygons_1
+#define basic_test_chunk_model_motion_vertices_2 wild_canyon_chunk_model_motion_vertices_2
+#define basic_test_chunk_model_motion_chunk_models_2 wild_canyon_chunk_model_motion_chunk_models_2
+#define basic_test_chunk_model_motion_chunk_objects_2 wild_canyon_chunk_model_motion_chunk_objects_2
+#define basic_test_chunk_model_motion_polygons_2 wild_canyon_chunk_model_motion_polygons_2
+#define basic_test_chunk_model_motion_vertices_3 wild_canyon_chunk_model_motion_vertices_3
+#define basic_test_chunk_model_motion_chunk_models_3 wild_canyon_chunk_model_motion_chunk_models_3
+#define basic_test_chunk_model_motion_chunk_objects_3 wild_canyon_chunk_model_motion_chunk_objects_3
+#define basic_test_chunk_model_motion_polygons_3 wild_canyon_chunk_model_motion_polygons_3
+#define basic_test_chunk_model_motion_vertices_4 wild_canyon_chunk_model_motion_vertices_4
+#define basic_test_chunk_model_motion_chunk_models_4 wild_canyon_chunk_model_motion_chunk_models_4
+#define basic_test_chunk_model_motion_chunk_objects_4 wild_canyon_chunk_model_motion_chunk_objects_4
+#define basic_test_chunk_model_motion_signed_halfwords wild_canyon_chunk_model_motion_resource_payload
+#define basic_test_chunk_model_motion_vertex_commands wild_canyon_chunk_model_motion_vertex_commands
+#define basic_test_chunk_model_motion_float_keys_1 wild_canyon_chunk_model_motion_float_keys_1
+#define basic_test_chunk_model_motion_float_keys_2 wild_canyon_chunk_model_motion_float_keys_2
+#define basic_test_chunk_model_motion_motion_tracks wild_canyon_chunk_model_motion_motion_tracks
+#define basic_test_chunk_model_motion_motions wild_canyon_chunk_model_motion_motions
+
+#include "assets/stg00D/chunk_model_motion_vertex_streams.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "OBJECT/chunk_normal_stream14.h"
+
+#include "OBJECT/chunk_normal_stream16.h"
+size_assert(CnkNormalStream16, 396);
+
+size_assert(CnkNormalStream28, 684);
+
+typedef struct CnkNormalStream30 {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[30];
+    Uint32 end;
+} CnkNormalStream30;
+size_assert(CnkNormalStream30, 732);
+
+typedef struct CnkNormalStream44 {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[44];
+    Uint32 end;
+} CnkNormalStream44;
+size_assert(CnkNormalStream44, 1068);
+
+extern NJS_CNK_OBJECT basic_test_stage_chunk_objects;
+extern Sint16 dry_lagoon_ground_enemy_mode_1_assets_chunk_models_1_polygon_list[112];
+
+CnkNormalStream14 basic_test_chunk_model_motion_vertices_1 = {
+ASSET_basic_test_chunk_model_motion_vertices_1
+};
+
+NJS_CNK_MODEL basic_test_chunk_model_motion_chunk_models_1 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_models_1.inc"
+    basic_test_chunk_model_motion_chunk_models_1_fields_0((Sint32*)&basic_test_chunk_model_motion_vertices_1, dry_lagoon_ground_enemy_mode_1_assets_chunk_models_1_polygon_list)
+};
+
+NJS_CNK_OBJECT basic_test_chunk_model_motion_chunk_objects_1 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_objects_1.inc"
+    basic_test_chunk_model_motion_chunk_objects_1_fields_0(&basic_test_chunk_model_motion_chunk_models_1, NULL, NULL)
+};
+
+Sint16 basic_test_chunk_model_motion_polygons_1[334] = {
+ASSET_basic_test_chunk_model_motion_polygons_1
+};
+
+CnkNormalStream30 basic_test_chunk_model_motion_vertices_2 = {
+ASSET_basic_test_chunk_model_motion_vertices_2
+};
+
+NJS_CNK_MODEL basic_test_chunk_model_motion_chunk_models_2 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_models_2.inc"
+    basic_test_chunk_model_motion_chunk_models_2_fields_0((Sint32*)&basic_test_chunk_model_motion_vertices_2, basic_test_chunk_model_motion_polygons_1)
+};
+
+NJS_CNK_OBJECT basic_test_chunk_model_motion_chunk_objects_2 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_objects_2.inc"
+    basic_test_chunk_model_motion_chunk_objects_2_fields_0(&basic_test_chunk_model_motion_chunk_models_2, NULL, &basic_test_chunk_model_motion_chunk_objects_1)
+};
+
+Sint16 basic_test_chunk_model_motion_polygons_2[130] = {
+ASSET_basic_test_chunk_model_motion_polygons_2
+};
+
+CnkNormalStream16 basic_test_chunk_model_motion_vertices_3 = {
+ASSET_basic_test_chunk_model_motion_vertices_3
+};
+
+NJS_CNK_MODEL basic_test_chunk_model_motion_chunk_models_3 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_models_3.inc"
+    basic_test_chunk_model_motion_chunk_models_3_fields_0((Sint32*)&basic_test_chunk_model_motion_vertices_3, basic_test_chunk_model_motion_polygons_2)
+};
+
+NJS_CNK_OBJECT basic_test_chunk_model_motion_chunk_objects_3 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_objects_3.inc"
+    basic_test_chunk_model_motion_chunk_objects_3_fields_0(&basic_test_chunk_model_motion_chunk_models_3, &basic_test_chunk_model_motion_chunk_objects_2, &basic_test_stage_chunk_objects)
+};
+
+Sint16 basic_test_chunk_model_motion_polygons_3[302] = {
+ASSET_basic_test_chunk_model_motion_polygons_3
+};
+
+CnkNormalStream44 basic_test_chunk_model_motion_vertices_4 = {
+ASSET_basic_test_chunk_model_motion_vertices_4
+};
+
+NJS_CNK_MODEL basic_test_chunk_model_motion_chunk_models_4 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_models_4.inc"
+    basic_test_chunk_model_motion_chunk_models_4_fields_0((Sint32*)&basic_test_chunk_model_motion_vertices_4, basic_test_chunk_model_motion_polygons_3)
+};
+
+NJS_CNK_OBJECT basic_test_chunk_model_motion_chunk_objects_4 = {
+#include "assets/stg16D/basic_test_chunk_model_motion_chunk_objects_4.inc"
+    basic_test_chunk_model_motion_chunk_objects_4_fields_0(&basic_test_chunk_model_motion_chunk_models_4, NULL, &basic_test_chunk_model_motion_chunk_objects_3)
+};
+
+Sint16 basic_test_chunk_model_motion_signed_halfwords[184] = {
+ASSET_basic_test_chunk_model_motion_signed_halfwords
+};
+
+CnkNormalStream28 basic_test_chunk_model_motion_vertex_commands = {
+ASSET_basic_test_chunk_model_motion_vertex_commands
+};
+
+NJS_CNK_MODEL textured_ground_enemy_chunk_model_04 = {
+#include "assets/stg16D/textured_ground_enemy_chunk_model_04.inc"
+    textured_ground_enemy_chunk_model_04_fields_0((Sint32*)&basic_test_chunk_model_motion_vertex_commands, basic_test_chunk_model_motion_signed_halfwords)
+};
+
+NJS_CNK_OBJECT textured_ground_enemy_chunk_object_04 = {
+#include "assets/stg16D/textured_ground_enemy_chunk_object_04.inc"
+    textured_ground_enemy_chunk_object_04_fields_0(&textured_ground_enemy_chunk_model_04, &basic_test_chunk_model_motion_chunk_objects_4, NULL)
+};
+
+NJS_MKEY_F basic_test_chunk_model_motion_float_keys_1[2] = {
+ASSET_basic_test_chunk_model_motion_float_keys_1
+};
+
+NJS_MKEY_F basic_test_chunk_model_motion_float_keys_2[2] = {
+ASSET_basic_test_chunk_model_motion_float_keys_2
+};
+
+NJS_MDATA2 basic_test_chunk_model_motion_motion_tracks[6] = {
+#include "assets/stg16D/basic_test_chunk_model_motion_motion_tracks.inc"
+    basic_test_chunk_model_motion_motion_tracks_fields_0(basic_test_chunk_model_motion_float_keys_1, basic_test_chunk_model_motion_float_keys_2)
+};
+
+NJS_MOTION basic_test_chunk_model_motion_motions = {
+#include "assets/stg16D/basic_test_chunk_model_motion_motions.inc"
+    basic_test_chunk_model_motion_motions_fields_0(basic_test_chunk_model_motion_motion_tracks)
+};
+
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/sonic/uvcng.h"
+
+#include "OBJECT/ground_enemy_uv_program.h"
+
+GroundEnemyUVProgram wild_canyon_chunk_model_motion_ground_enemy_uvprogram_records = {
+ASSET_wild_canyon_chunk_model_motion_ground_enemy_uvprogram_records
+};
+
+ChunkMaterialAnimationGC textured_ground_enemy_resource_descriptor_01 = {
+#include "assets/stg16D/textured_ground_enemy_resource_descriptor_01.inc"
+    textured_ground_enemy_resource_descriptor_01_fields_0(NULL, (const ChunkAnimationKeys *)&wild_canyon_chunk_model_motion_ground_enemy_uvprogram_records, NULL, NULL, NULL)
+};
+
+#include "assets/stg16D/textured_ground_enemy_collision_shapes.inc"
+
+#include "OBJECT/enemy_motion_entry_gc.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_CNK_MODEL textured_ground_enemy_model_table_01_entry_00;
+extern NJS_CNK_MODEL textured_ground_enemy_model_table_01_entry_01;
+extern NJS_CNK_MODEL textured_ground_enemy_model_table_01_entry_02;
+extern NJS_CNK_MODEL textured_ground_enemy_model_table_01_entry_03;
+extern NJS_CNK_MODEL textured_ground_enemy_model_table_01_entry_04;
+extern NJS_CNK_MODEL textured_ground_enemy_chunk_model_01;
+extern NJS_CNK_MODEL wild_canyon_ground_enemy_variant_texture_state_chunk_object_model;
+extern NJS_CNK_MODEL wild_canyon_chunk_model_motion_chunk_models_1;
+extern NJS_CNK_MODEL wild_canyon_chunk_model_motion_chunk_models_2;
+extern NJS_CNK_MODEL wild_canyon_chunk_model_motion_chunk_models_3;
+extern NJS_CNK_MODEL wild_canyon_chunk_model_motion_chunk_models_4;
+extern NJS_CNK_MODEL textured_ground_enemy_chunk_model_04;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_1;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_2;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_3;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_4;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_5;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_6;
+extern NJS_CNK_MODEL textured_ground_enemy_chunk_model_02;
+extern NJS_CNK_MODEL wild_canyon_ground_enemy_variant_three_chunk_models_1;
+extern NJS_CNK_MODEL wild_canyon_ground_enemy_variant_three_chunk_models_2;
+extern NJS_CNK_MODEL wild_canyon_ground_enemy_variant_three_chunk_models_3;
+extern NJS_CNK_MODEL wild_canyon_ground_enemy_variant_three_chunk_models_4;
+extern NJS_CNK_MODEL wild_canyon_ground_enemy_variant_three_chunk_object_model;
+extern NJS_CNK_MODEL textured_ground_enemy_chunk_model_03;
+extern NJS_MOTION shared_ground_enemy_variant_one_motions_copy;
+extern NJS_MOTION shared_ground_enemy_models_and_motions_motions_2;
+extern NJS_MOTION shared_ground_enemy_models_and_motions_motions_1;
+extern NJS_MOTION wild_canyon_ground_enemy_variant_uv_program_motion;
+extern NJS_MOTION wild_canyon_chunk_model_motion_motions;
+
+CCL_INFO textured_ground_enemy_collision_shapes[4] = {
+ASSET_textured_ground_enemy_collision_shapes
+};
+
+NJS_CNK_MODEL *textured_ground_enemy_chunk_model_pointers_01[7] = {
+#include "assets/stg16D/textured_ground_enemy_chunk_model_pointers_01.inc"
+    textured_ground_enemy_chunk_model_pointers_01_fields_0(&textured_ground_enemy_model_table_01_entry_00, &textured_ground_enemy_model_table_01_entry_01, &textured_ground_enemy_model_table_01_entry_02, &textured_ground_enemy_model_table_01_entry_03, &textured_ground_enemy_model_table_01_entry_04, &textured_ground_enemy_chunk_model_01),
+};
+
+NJS_CNK_MODEL *textured_ground_enemy_chunk_model_pointers_02[7] = {
+#include "assets/stg16D/textured_ground_enemy_chunk_model_pointers_02.inc"
+    textured_ground_enemy_chunk_model_pointers_02_fields_0(&wild_canyon_ground_enemy_variant_texture_state_chunk_object_model, &wild_canyon_chunk_model_motion_chunk_models_1, &wild_canyon_chunk_model_motion_chunk_models_2, &wild_canyon_chunk_model_motion_chunk_models_3, &wild_canyon_chunk_model_motion_chunk_models_4, &textured_ground_enemy_chunk_model_04),
+};
+
+NJS_CNK_MODEL *textured_ground_enemy_chunk_model_pointers_03[8] = {
+#include "assets/stg16D/textured_ground_enemy_chunk_model_pointers_03.inc"
+    textured_ground_enemy_chunk_model_pointers_03_fields_0(&shared_ground_enemy_models_and_motions_chunk_models_1, &shared_ground_enemy_models_and_motions_chunk_models_2, &shared_ground_enemy_models_and_motions_chunk_models_3, &shared_ground_enemy_models_and_motions_chunk_models_4, &shared_ground_enemy_models_and_motions_chunk_models_5, &shared_ground_enemy_models_and_motions_chunk_models_6, &textured_ground_enemy_chunk_model_02),
+};
+
+NJS_CNK_MODEL *textured_ground_enemy_chunk_model_pointers_04[7] = {
+#include "assets/stg16D/textured_ground_enemy_chunk_model_pointers_04.inc"
+    textured_ground_enemy_chunk_model_pointers_04_fields_0(&wild_canyon_ground_enemy_variant_three_chunk_models_1, &wild_canyon_ground_enemy_variant_three_chunk_models_2, &wild_canyon_ground_enemy_variant_three_chunk_models_3, &wild_canyon_ground_enemy_variant_three_chunk_models_4, &wild_canyon_ground_enemy_variant_three_chunk_object_model, &textured_ground_enemy_chunk_model_03),
+};
+
+GC_GolemMotionEntry textured_ground_enemy_resource_descriptor_02[9] = {
+#include "assets/stg16D/textured_ground_enemy_resource_descriptor_02.inc"
+    { textured_ground_enemy_resource_descriptor_02_fields_0(&shared_ground_enemy_variant_one_motions_copy) },
+    { textured_ground_enemy_resource_descriptor_02_fields_1(&shared_ground_enemy_variant_one_motions_copy) },
+    { textured_ground_enemy_resource_descriptor_02_fields_2(&shared_ground_enemy_models_and_motions_motions_2) },
+    { textured_ground_enemy_resource_descriptor_02_fields_3(&shared_ground_enemy_models_and_motions_motions_1) },
+    { textured_ground_enemy_resource_descriptor_02_fields_4(&shared_ground_enemy_models_and_motions_motions_2) },
+    { textured_ground_enemy_resource_descriptor_02_fields_5(&wild_canyon_ground_enemy_variant_uv_program_motion) },
+    { textured_ground_enemy_resource_descriptor_02_fields_6(&wild_canyon_ground_enemy_variant_uv_program_motion) },
+    { textured_ground_enemy_resource_descriptor_02_fields_7(&wild_canyon_chunk_model_motion_motions) },
+    { textured_ground_enemy_resource_descriptor_02_fields_8(&wild_canyon_chunk_model_motion_motions) },
+};
+
+char textured_ground_enemy_e_t_emitex_name[] __attribute__((aligned(4))) = "E_T_EMITEX";
+char textured_ground_enemy_man_tex_name[] __attribute__((aligned(4))) = "ManTex";

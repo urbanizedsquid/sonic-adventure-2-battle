@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_vertex_models_ground_enemy_uvprogram_records!.data:0x129d54",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_death_chamber_vertex_models_ground_enemy_uvprogram_records"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_motion_node_1_position_keys!.data:0x129c88",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_vertex_models_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_motion_node_3_position_keys!.data:0x129ca8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_vertex_models_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_motion_node_4_position_keys!.data:0x129cc8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_death_chamber_vertex_models_motion_node_4_position_keys"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_chunk_object_1_model_polygon_list!.data:0x128528",
+      "format": "asset:Sint16:165",
+      "name": "ASSET_death_chamber_vertex_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_chunk_object_2_model_polygon_list!.data:0x128910",
+      "format": "asset:Sint16:173",
+      "name": "ASSET_death_chamber_vertex_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_chunk_object_3_model_polygon_list!.data:0x128cd8",
+      "format": "asset:Sint16:223",
+      "name": "ASSET_death_chamber_vertex_models_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_chunk_object_4_model_polygon_list!.data:0x129134",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_death_chamber_vertex_models_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_chunk_object_5_model_polygon_list!.data:0x129538",
+      "format": "asset:Sint16:131",
+      "name": "ASSET_death_chamber_vertex_models_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_signed_halfwords!.data:0x12981c",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_death_chamber_vertex_models_signed_halfwords"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_vertex_list_1!.data:0x128674",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_vertex_models_vertex_list_1"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_vertex_list_2!.data:0x128a6c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_death_chamber_vertex_models_vertex_list_2"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_vertex_list_3!.data:0x128e98",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_vertex_models_vertex_list_3"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_vertex_list_4!.data:0x1292cc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_death_chamber_vertex_models_vertex_list_4"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_vertex_list_5!.data:0x129640",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_death_chamber_vertex_models_vertex_list_5"
+    },
+    {
+      "symbol": "death_chamber_vertex_models_vertex_list_6!.data:0x12998c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_death_chamber_vertex_models_vertex_list_6"
+    }
+  ]
+}

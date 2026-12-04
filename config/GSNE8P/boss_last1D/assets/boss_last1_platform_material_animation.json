@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "biolizardDashPadPolygons!.data:0xaff54",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_86_data_AFF54"
+    },
+    {
+      "symbol": "boss_last1_scene_vertices_01!.data:0xaffbc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_boss_last1_scene_vertices_01"
+    }
+  ]
+}

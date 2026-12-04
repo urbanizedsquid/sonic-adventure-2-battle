@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "EmeraldPickupCollision!.data:0x68544",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_EmeraldPickupCollision"
+    },
+    {
+      "symbol": "emerald_points!.data:0x68574",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_emerald_points"
+    }
+  ]
+}

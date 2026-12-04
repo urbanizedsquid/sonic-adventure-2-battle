@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_textured_ground_enemy_data!.data:0x84430",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_55_data_84430"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_vertex_commands_01!.data:0x84630",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_02_model_polygon_commands!.data:0x848cc",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_vertex_commands_02!.data:0x84a00",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_03_model_polygon_commands!.data:0x84c9c",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_vertex_commands_03!.data:0x84f10",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_vertex_commands_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_04_model_polygon_commands!.data:0x852cc",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_vertex_commands_04!.data:0x853e0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_vertex_commands_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_05_model_polygon_commands!.data:0x855bc",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_uv_models_vertex_commands_05!.data:0x856c4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_ground_enemy_uv_models_vertex_commands_05"
+    }
+  ]
+}

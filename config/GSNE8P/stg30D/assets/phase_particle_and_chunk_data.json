@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_phase_particle_and_chunk_model_polygons!.data:0x103b84",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_final_rush_phase_particle_and_chunk_model_polygons"
+    },
+    {
+      "symbol": "final_rush_phase_particle_and_chunk_vertices!.data:0x103c44",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_final_rush_phase_particle_and_chunk_vertices"
+    }
+  ]
+}

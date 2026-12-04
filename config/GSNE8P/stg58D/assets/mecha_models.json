@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_mecha_models_ginja_materials_5!.data:0xca6c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_shared_mecha_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_mecha_models_ginja_materials_6!.data:0xcd1c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_mecha_models_ginja_materials_6"
+    }
+  ]
+}

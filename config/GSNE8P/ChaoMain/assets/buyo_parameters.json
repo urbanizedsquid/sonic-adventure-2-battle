@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "al_buyo_param_table!.data:0x440",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_f32_R_f32_f32_f32_E_E:20",
+      "name": "ASSET_al_buyo_param_table"
+    }
+  ]
+}

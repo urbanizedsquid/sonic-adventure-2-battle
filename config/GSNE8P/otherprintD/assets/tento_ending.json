@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "TentoEnding00TextureName!.data:0x3d0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding00TextureName"
+    },
+    {
+      "symbol": "TentoEnding01TextureName!.data:0x3f0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding01TextureName"
+    },
+    {
+      "symbol": "TentoEnding02TextureName!.data:0x410",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding02TextureName"
+    },
+    {
+      "symbol": "TentoEnding03TextureName!.data:0x430",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding03TextureName"
+    },
+    {
+      "symbol": "TentoEnding04TextureName!.data:0x450",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding04TextureName"
+    },
+    {
+      "symbol": "TentoEnding05TextureName!.data:0x470",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding05TextureName"
+    },
+    {
+      "symbol": "TentoEnding06TextureName!.data:0x490",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding06TextureName"
+    },
+    {
+      "symbol": "TentoEnding07TextureName!.data:0x4b0",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoEnding07TextureName"
+    },
+    {
+      "symbol": "tentoEndingArchiveName!.data:0x538",
+      "format": "asset:u8:12",
+      "name": "ASSET_tentoEndingArchiveName"
+    },
+    {
+      "symbol": "tentoEndingTaskName!.data:0x544",
+      "format": "asset:u8:16",
+      "name": "ASSET_tentoEndingTaskName"
+    }
+  ]
+}

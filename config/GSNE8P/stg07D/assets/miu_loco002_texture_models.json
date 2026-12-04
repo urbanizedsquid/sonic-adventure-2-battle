@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_miu_loco002_texture_models_points!.data:0x34f30",
+      "format": "asset:NJS_POINT3:53",
+      "name": "ASSET_aquatic_mine_miu_loco002_texture_models_points"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_ginja_and_collision_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x351ac",
+      "format": "asset:Uint32:53",
+      "name": "ASSET_aquatic_mine_scenery_ginja_and_collision_models_geometry_object_1_model_vertex_arrays_2_components"
+    }
+  ]
+}

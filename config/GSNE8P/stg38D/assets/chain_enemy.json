@@ -1,0 +1,234 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_01_02!.data:0x1020d4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_01_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_02_02!.data:0x1020f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_02_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_03_02!.data:0x102184",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_03_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_04_02!.data:0x1021f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_04_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vector_keys_01!.data:0x102064",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vector_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vector_keys_02!.data:0x102164",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vector_keys_02"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_01_model_polygon_commands!.data:0xfc4a8",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_chain_enemy_models_and_motions_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_01!.data:0xfc818",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_01"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_02_model_polygon_commands!.data:0xfcc7c",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_chain_enemy_models_and_motions_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_02!.data:0xfd058",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_02"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_03_model_polygon_commands!.data:0xfd5dc",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_chain_enemy_models_and_motions_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_03!.data:0xfd844",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_03"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_model_04_polygon_commands!.data:0xfdc00",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_chain_enemy_models_and_motions_model_04_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_04!.data:0xfdce4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_01_01!.data:0xfde48",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_01_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_02_01!.data:0xfde98",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_02_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_03_01!.data:0xfdf08",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_03_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_04_01!.data:0xfdfa4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_04_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_05!.data:0xfdfe4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_06!.data:0xfe024",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_07!.data:0xfe064",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_07"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_08!.data:0xfe0a4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_08"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_09!.data:0xfe0e4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_09"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_04_model_polygon_commands!.data:0xfe1e0",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_chain_enemy_models_and_motions_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_05!.data:0xfe550",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_05"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_05_model_polygon_commands!.data:0xfe9b4",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_chain_enemy_models_and_motions_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_06!.data:0xfed90",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_06"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_06_model_polygon_commands!.data:0xff314",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_chain_enemy_models_and_motions_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_07!.data:0xff57c",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_07"
+    },
+    {
+      "symbol": "chain_enemy_models_and_motions_07_model_polygon_commands!.data:0xff938",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_chain_enemy_models_and_motions_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_08!.data:0xffa1c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_08"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_18!.data:0xffb80",
+      "format": "asset:Sint16:424",
+      "name": "ASSET_chain_enemy_signed_halfword_18"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_09!.data:0xffed0",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_float_keys_01!.data:0x10055c",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_10!.data:0x10061c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_10"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_11!.data:0x1006dc",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_11"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_float_keys_02!.data:0x10079c",
+      "format": "asset:NJS_MKEY_F:12",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_float_keys_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_12!.data:0x10085c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_12"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_13!.data:0x10091c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_models_and_motions_angle_keys_13"
+    },
+    {
+      "symbol": "cannons_core_knuckles_seven_key_vector_motion_vectors_01!.data:0x100a28",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_knuckles_seven_key_vector_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_seven_key_vector_motion_vectors_02!.data:0x100d40",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_knuckles_seven_key_vector_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_seven_key_vector_motion_vectors_03!.data:0x101058",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_knuckles_seven_key_vector_motion_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_seven_key_vector_motion_vectors_04!.data:0x101370",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_knuckles_seven_key_vector_motion_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_seven_key_vector_motion_vectors_05!.data:0x101688",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_knuckles_seven_key_vector_motion_vectors_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_seven_key_vector_motion_vectors_06!.data:0x1019a0",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_knuckles_seven_key_vector_motion_vectors_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_seven_key_vector_motion_vectors_07!.data:0x101cb8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_knuckles_seven_key_vector_motion_vectors_07"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreEggmanEnemyBulletFloatValues!.rodata:0x1780",
+      "format": "asset:float:2",
+      "name": "ASSET_CannonsCoreEggmanEnemyBulletFloatValues"
+    }
+  ]
+}

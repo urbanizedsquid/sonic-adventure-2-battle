@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_city_background_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x202658",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E:40",
+      "name": "ASSET_city_escape_city_background_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_city_background_arrays_geometry_materials_1!.data:0x202810",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_city_background_arrays_geometry_materials_1"
+    },
+    {
+      "symbol": "city_escape_city_background_arrays_geometry_materials_2!.data:0x202860",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_city_background_arrays_geometry_materials_2"
+    },
+    {
+      "symbol": "city_escape_city_background_arrays_textures!.data:0x2026f8",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_city_escape_city_background_arrays_textures"
+    },
+    {
+      "symbol": "city_escape_city_background_arrays_points!.data:0x202478",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_city_escape_city_background_arrays_points"
+    }
+  ]
+}

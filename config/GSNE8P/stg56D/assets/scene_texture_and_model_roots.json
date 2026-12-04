@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_02_opaque_mesh_sets_display_list!.data:0x30b80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_02_opaque_mesh_sets_display_list_01!.data:0x30ba0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_materials_01!.data:0x30b20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_materials_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_materials_02!.data:0x30b70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_materials_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_01_vertices!.data:0x308ec",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_01_vertices"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_model_01_polygons!.data:0x30840",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_model_01_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_positions!.data:0x309d0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_positions"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_uvs!.data:0x30a90",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_uvs"
+    },
+    {
+      "symbol": "eternal_engine_2p_scene_texture_and_model_roots_vectors!.data:0x30a30",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eternal_engine_2p_scene_texture_and_model_roots_vectors"
+    }
+  ]
+}

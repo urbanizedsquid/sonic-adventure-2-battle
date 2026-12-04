@@ -1,0 +1,279 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_14!.data:0x6155c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_14"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_18!.data:0x61c80",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_18"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_4!.data:0x60648",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_4"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_8!.data:0x60c54",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_8"
+    },
+    {
+      "symbol": "lost_colony_last_step_execute_float_three_2!.data:0x6218c",
+      "format": "asset:f32",
+      "name": "ASSET_lost_colony_last_step_execute_float_three_2"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_collision_shapes!.data:0x62158",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_collision_shapes"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_word_data!.data:0x62188",
+      "format": "asset:u32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_word_data"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_1!.data:0x605e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_1"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_10!.data:0x6153c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_10"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_11!.data:0x61544",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_11"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_12!.data:0x6154c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_12"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_13!.data:0x61554",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_13"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_15!.data:0x61c20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_15"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_16!.data:0x61c70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_16"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_17!.data:0x61c78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_17"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_2!.data:0x60638",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_2"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_3!.data:0x60640",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_3"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_5!.data:0x60bf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_5"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_6!.data:0x60c44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_6"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_7!.data:0x60c4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_7"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_materials_9!.data:0x614ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_materials_9"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_materials!.data:0x61edc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_materials"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_object_model_meshes_1_indices!.data:0x61ef0",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_1_1_display_list!.data:0x60660",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_1_2_display_list!.data:0x60680",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_1_3_display_list!.data:0x60720",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_1_4_display_list!.data:0x60740",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_2_1_display_list!.data:0x60c60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_2_2_display_list!.data:0x60c80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_2_3_display_list!.data:0x60d20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_2_4_display_list!.data:0x60d40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_3_1_display_list!.data:0x61580",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_3_2_display_list!.data:0x615a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_3_3_display_list!.data:0x615e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_3_4_display_list!.data:0x61640",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_3_5_display_list!.data:0x616c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_3_6_display_list!.data:0x616e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_3_6_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_4_1_display_list!.data:0x61ca0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_4_2_display_list!.data:0x61ce0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_4_3_display_list!.data:0x61d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_meshes_4_4_display_list!.data:0x61da0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_meshes_4_4_display_list"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_geometry_object_3_model_vertex_arrays_2_components!.data:0x61a00",
+      "format": "asset:Uint32:44",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_points_1!.data:0x60210",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_points_1"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_points_2!.data:0x6081c",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_points_2"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_points_3!.data:0x60e1c",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_points_3"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_points_4!.data:0x617f0",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_points_4"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_points_5!.data:0x61f6c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_points_5"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_textures_1!.data:0x604b0",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_textures_1"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_textures_2!.data:0x60abc",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_textures_2"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_textures_3!.data:0x6135c",
+      "format": "asset:NJS_TEX:84",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_textures_3"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_textures_4!.data:0x61ab0",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_textures_4"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_vectors_1!.data:0x60360",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_vectors_1"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_vectors_2!.data:0x6096c",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_vectors_2"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_vectors_3!.data:0x610bc",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_vectors_3"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_scenery_models_vectors_4!.data:0x6202c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_lost_colony_miu_ginja_scenery_models_vectors_4"
+    }
+  ]
+}

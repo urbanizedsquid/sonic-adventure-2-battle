@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_points_01!.data:0xbe88",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_unsigned_words_01!.data:0xbee8",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_unsigned_words_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_texcoords_01!.data:0xbf08",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_texcoords_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_byte_stream_01!.data:0xbfc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_byte_stream_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_points_02!.data:0xc04c",
+      "format": "asset:NJS_POINT3:92",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_unsigned_words_02!.data:0xc49c",
+      "format": "asset:Uint32:92",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_unsigned_words_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_texcoords_02!.data:0xc60c",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_texcoords_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_ginja_materials_01!.data:0xc844",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_ginja_materials_02!.data:0xc894",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_byte_stream_02!.data:0xc8c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_byte_stream_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_byte_stream_03!.data:0xc9c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_byte_stream_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sign_end_models_byte_stream_04!.data:0xca80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_2p_sign_end_models_byte_stream_04"
+    }
+  ]
+}

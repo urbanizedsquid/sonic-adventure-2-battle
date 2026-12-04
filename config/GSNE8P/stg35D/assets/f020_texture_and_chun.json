@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_f020_texture_and_chunk_model_model_polygon_commands!.data:0x1210cc",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_cannons_core_eggman_f020_texture_and_chunk_model_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_texture_and_chunk_model_vertex_commands!.data:0x1214c4",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_cannons_core_eggman_texture_and_chunk_model_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_display_collision_collision_shapes_copy!.data:0x164070",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_chunk_display_collision_collision_shapes_copy"
+    },
+    {
+      "symbol": "CarryableSkullCollisionShapes!.data:0x163fb0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_shared_sikake_46_47_render_and_collision_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "SmallSkullCollisionShape!.data:0x164040",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_sikake_46_47_render_and_collision_collision_shapes_copy_2"
+    },
+    {
+      "symbol": "grind_race_object_halfwords!.data:0x163684",
+      "format": "asset:Sint16:539",
+      "name": "ASSET_lbl_54_data_163684"
+    },
+    {
+      "symbol": "pyramid_cave_2p_object_meshes_vertices!.data:0x163abc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_pyramid_cave_2p_object_meshes_vertices"
+    }
+  ]
+}

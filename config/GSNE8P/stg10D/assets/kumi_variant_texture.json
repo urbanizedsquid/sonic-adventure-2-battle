@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_kumi_variant_texture_models_angle_keys!.data:0x1b8e90",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_metal_harbor_kumi_variant_texture_models_angle_keys"
+    },
+    {
+      "symbol": "metal_harbor_kumi_variant_texture_models_float_keys_1!.data:0x1b8ec0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_metal_harbor_kumi_variant_texture_models_float_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_kumi_variant_texture_models_float_keys_2!.data:0x1b8f6c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_metal_harbor_kumi_variant_texture_models_float_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_kumi_variant_texture_models_float_keys_3!.data:0x1b8fbc",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_metal_harbor_kumi_variant_texture_models_float_keys_3"
+    }
+  ]
+}

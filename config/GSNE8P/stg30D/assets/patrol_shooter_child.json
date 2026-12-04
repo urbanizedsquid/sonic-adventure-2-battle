@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_patrol_shooter_child_models_polygons!.data:0x148b5c",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_final_rush_patrol_shooter_child_models_polygons"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_child_models_vertices_01!.data:0x148950",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_final_rush_patrol_shooter_child_models_vertices_01"
+    },
+    {
+      "symbol": "final_rush_patrol_shooter_child_models_vertices_02!.data:0x148c54",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_final_rush_patrol_shooter_child_models_vertices_02"
+    }
+  ]
+}

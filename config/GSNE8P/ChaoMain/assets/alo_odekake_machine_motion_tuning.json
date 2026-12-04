@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "chaoOdekakeMachineEjectionYawRangeScale!.rodata:0x8868",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_alo_odekake_machine_motion_tuning_motion_channels"
+    },
+    {
+      "symbol": "chaoOdekakeMachineEjectionRandomScale!.rodata:0x8874",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8874"
+    },
+    {
+      "symbol": "chaoOdekakeMachineEjectionSpawnDistance!.rodata:0x8860",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8860"
+    },
+    {
+      "symbol": "alo_odekake_machine_executor_velocity_y!.rodata:0x887c",
+      "format": "asset:f32",
+      "name": "ASSET_alo_odekake_machine_executor_velocity_y"
+    },
+    {
+      "symbol": "chaoOdekakeMachineRingCounterY!.rodata:0x8884",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8884"
+    },
+    {
+      "symbol": "chaoOdekakeMachineRingCounterX!.rodata:0x8880",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8880"
+    },
+    {
+      "symbol": "chaoOdekakeMachineEjectionRandomBias!.rodata:0x8870",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8870"
+    },
+    {
+      "symbol": "chaoTransportMachineRandUnitScale!.rodata:0x8878",
+      "format": "asset:f32",
+      "name": "ASSET_chaoTransportMachineRandUnitScale"
+    }
+  ]
+}

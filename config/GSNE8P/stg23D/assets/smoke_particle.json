@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "BlackSmokeGeneratorName!.data:0xf4094",
+      "format": "asset:u8:24",
+      "name": "ASSET_BlackSmokeGeneratorName"
+    },
+    {
+      "symbol": "BrokenDownSmokeName!.data:0xf40b4",
+      "format": "asset:u8:20",
+      "name": "ASSET_BrokenDownSmokeName"
+    },
+    {
+      "symbol": "SmokeCircleBasePosition!.rodata:0x77c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_SmokeCircleBasePosition"
+    },
+    {
+      "symbol": "SmokeCircleBaseVelocity!.rodata:0x770",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_SmokeCircleBaseVelocity"
+    }
+  ]
+}

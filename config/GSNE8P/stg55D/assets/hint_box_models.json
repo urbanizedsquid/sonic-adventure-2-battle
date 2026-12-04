@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "hintBoxCollisionShapes!.data:0x306c0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hintBoxCollisionShapes"
+    },
+    {
+      "symbol": "hintBoxMessageCount!.data:0x306f0",
+      "format": "asset:s32",
+      "name": "ASSET_hintBoxMessageCount"
+    },
+    {
+      "symbol": "lost_colony_2p_hint_box_models_model_02_polygon_commands!.data:0x305e4",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_lost_colony_2p_hint_box_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "hintBoxModelVertices!.data:0x30618",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hintBoxModelVertices"
+    }
+  ]
+}

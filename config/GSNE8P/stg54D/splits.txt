@@ -1,0 +1,548 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+STAGE/stg54_grind_race/goal_ring.c:
+	.text        start:0x00013B4C end:0x00013B50
+	.text start:0x00013B50 end:0x00014E68
+	.rodata     start:0x00000700 end:0x00000758
+	.data       start:0x0013B150 end:0x00140B9E align:8
+
+
+STAGE/stg54_grind_race/timed_burst_texture_load.c:
+	.text        start:0x0002EC7C end:0x0002ECF8
+
+
+
+STAGE/stg54/timed_burst.c:
+	.text       start:0x0002D7FC end:0x0002EC40
+	.text        start:0x0002EC40 end:0x0002EC78
+	.rodata     start:0x00000E28 end:0x00000EE4
+	.data       start:0x0016C018 end:0x0016C91B align:8
+
+
+STAGE/stg54/timed_burst_spawn.c:
+	.text       start:0x0002ECF8 end:0x0002ED6C
+
+STAGE/stg54_grind_race/animated_enemy_texture_release.c:
+	.text        start:0x0002ED6C end:0x0002EDA4
+	.text       start:0x0002EDA4 end:0x0002FB88
+	.rodata     start:0x00000EE8 end:0x00000F30
+	.data       start:0x0016E808 end:0x0016E824
+
+STAGE/stg54_grind_race/empty_task_callback.inc.c:
+	.text        start:0x0002EC78 end:0x0002EC7C
+
+stg54D/assets/ginja_scene_assets.c:
+	.data start:0x001640E0 end:0x001667FF align:32
+
+
+stg54D/assets/sikake_20_21_models.c:
+	.data start:0x00000000 end:0x00000CA8 align:32
+
+stg54D/assets/sikake_18_19_models.c:
+	.data start:0x00000CC0 end:0x00001B74 align:32
+
+stg54D/assets/pillar_and_wall_textures.c:
+	.data start:0x00001B78 end:0x00001C7D align:8
+
+
+
+
+
+stg54D/assets/pillar_textures.c:
+	.data start:0x00006A60 end:0x00006B14 align:8
+
+stg54D/assets/door_and_mesh_textures.c:
+	.data       start:0x00006B18 end:0x000075FE align:8
+
+
+
+stg54D/assets/sandglass_textures.c:
+	.data       start:0x00007600 end:0x00007A6C align:16
+
+
+stg54D/assets/translucent_barrier_data.c:
+	.data       start:0x00007A70 end:0x0000D51D align:8
+
+
+stg54D/assets/empty_texture_lists.c:
+	.data start:0x0000D520 end:0x0000D554 align:8
+
+stg54D/assets/crouchwall_and_flag_textures.c:
+	.data start:0x0000D558 end:0x0000D684 align:8
+
+
+stg54D/assets/sikake_mesh_and_texture_program.c:
+	.data       start:0x0000D6A0 end:0x0000D99C align:32
+
+
+stg54D/assets/scene_geometry.c:
+	.data start:0x0001C780 end:0x00106724 align:32
+
+stg54D/assets/pickup_texture_names.c:
+	.data       start:0x00106728 end:0x0010677F align:8
+
+
+
+
+
+
+
+
+
+
+
+
+stg54D/assets/scenery_bombfire_model.c:
+	.data       start:0x00134CB8 end:0x00135228 align:8
+
+
+stg54D/assets/glint_textures.c:
+	.data start:0x00135510 end:0x001356C4 align:8
+
+
+
+stg54D/assets/ring_textures.c:
+	.data       start:0x001357B8 end:0x001358DE align:8
+
+
+stg54D/assets/rocket_and_snow_textures.c:
+	.data start:0x001358E0 end:0x00135ADF align:8
+
+
+
+
+
+stg54D/assets/sand_ocean_chao_key_models.c:
+	.data       start:0x00139638 end:0x00139E88 align:8
+
+
+
+stg54D/assets/chao_key_resources.c:
+	.data       start:0x00139E88 end:0x00139EE0
+
+
+
+
+
+stg54D/assets/sikake_03_04_11_12_textures.c:
+	.data start:0x00140BA0 end:0x00140C44 align:8
+
+stg54D/assets/rotating_platform.c:
+	.data       start:0x00140C48 end:0x00142670 align:8
+
+
+
+
+
+
+
+stg54D/assets/scenery_texture_registry.c:
+	.data       start:0x00144A80 end:0x00144B84 align:32
+
+
+
+
+
+
+common/iron_container_direct.c:
+	.text       start:0x00000000 end:0x00000A10
+	.rodata     start:0x00000000 end:0x00000048
+
+STAGE/stg54_grind_race/o_contwood.c:
+	.text       start:0x00000A18 end:0x0000157C
+	.rodata     start:0x00000048 end:0x000000A0
+
+STAGE/stg54_pyramidcave_2p/chimney.c:
+	.text       start:0x0000157C end:0x00001EB8
+	.rodata     start:0x000000A0 end:0x000000D0
+
+STAGE/stg54/collision_glow.c:
+	.text       start:0x00001EB8 end:0x000026A8
+	.rodata     start:0x000000D0 end:0x000000FC
+
+
+STAGE/stg54_grind_race/sqrtf.c:
+	.text       start:0x000026A8 end:0x000028B8
+	.rodata     start:0x00000100 end:0x00000118
+	.data start:0x0000D9A0 end:0x0001C630 align:8
+
+STAGE/stg54_grind_race/o_neon.c:
+	.text       start:0x000028B8 end:0x00002F68
+	.rodata     start:0x00000118 end:0x00000140
+
+STAGE/stg54_grind_race/o_wall.c:
+	.text       start:0x00002F68 end:0x00003A3C
+	.rodata     start:0x00000140 end:0x00000180
+
+STAGE/stg54_grind_race/o_solid_box.c:
+	.text       start:0x00003A3C end:0x00003DE0
+	.rodata     start:0x00000180 end:0x000001A8
+
+
+
+STAGE/stg54_pyramidcave_2p/stage_main.c:
+	.text       start:0x00003DE0 end:0x00005044
+	.data       start:0x0001C630 end:0x0001C761 align:8
+	.rodata     start:0x000001A8 end:0x00000278
+
+
+STAGE/stg54/animated_platform.c:
+	.text       start:0x00005044 end:0x00005638
+	.rodata     start:0x00000278 end:0x000002A0
+	.data start:0x001314E0 end:0x00134C9F align:8
+
+STAGE/stg54_grind_race/destroy_task_light_controller.c:
+	.text       start:0x00005638 end:0x000064E8
+	.rodata     start:0x000002A0 end:0x000002A8
+
+STAGE/stg54_pyramidcave_2p/stage_lighting.c:
+	.text       start:0x000064E8 end:0x0000A56C
+	.rodata     start:0x000002A8 end:0x00000394
+	.data       start:0x00134CA0 end:0x00134CB4
+
+STAGE/stg54_pyramidcave_2p/region_query.c:
+	.text       start:0x0000A56C end:0x0000A6A0
+	.rodata     start:0x00000398 end:0x000003A4
+
+STAGE/stg54_grind_race/blended_radius_chunk_draw.c:
+	.text       start:0x0000A6A0 end:0x0000A768
+	.rodata     start:0x000003A8 end:0x000003B0
+
+common/ef_crash3d.c:
+	.text       start:0x0000A768 end:0x0000C6A4
+	.rodata     start:0x000003B0 end:0x00000414
+
+
+common/spark_particle.c:
+	.text       start:0x0000D118 end:0x0000D424
+	.rodata     start:0x00000460 end:0x00000488
+
+STAGE/stg54_grind_race/flutter_particle_create.c:
+	.text       start:0x0000D424 end:0x0000D968
+	.rodata     start:0x00000488 end:0x000004D0
+
+STAGE/stg54_pyramidcave_2p/collision_volume.c:
+	.text       start:0x0000D968 end:0x0000DD0C
+	.rodata     start:0x000004D0 end:0x000004D8
+	.data start:0x001356C8 end:0x001357B8 align:8
+
+common/sine_particle.c:
+	.text       start:0x0000DD0C end:0x0000E374
+	.rodata     start:0x000004D8 end:0x0000050C
+
+STAGE/stg54_grind_race/item_box_create_snow_particle.c:
+	.text       start:0x0000E374 end:0x0000E73C
+	.rodata     start:0x00000510 end:0x00000540
+
+STAGE/stg54_grind_race/randomized_particle_create_colored.c:
+	.text       start:0x0000E73C end:0x0000EB78
+	.rodata     start:0x00000540 end:0x00000564
+	.data start:0x00135AE0 end:0x00135C0D align:8
+
+
+STAGE/stg54/triple_spring.c:
+	.text       start:0x0000EB78 end:0x0000F014
+	.rodata     start:0x00000568 end:0x00000584
+
+STAGE/stg54_grind_race/dash_pad_draw_chunk.c:
+	.text       start:0x0000F014 end:0x0000F49C
+	.rodata     start:0x00000588 end:0x000005A8
+
+STAGE/stg54_grind_race/mobile_land_actor_update.c:
+	.text       start:0x0000F49C end:0x0000FABC
+	.rodata     start:0x000005A8 end:0x000005C4
+	.data       start:0x00137560 end:0x00138288 align:8
+
+common/bunchin_platform.c:
+	.text       start:0x0000FABC end:0x00011014
+	.rodata     start:0x000005C8 end:0x0000060C
+	.data start:0x001382A0 end:0x00139634 align:32
+
+common/chao_key.c:
+	.text       start:0x00011014 end:0x00011AD4
+	.rodata     start:0x00000610 end:0x0000065C
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00011AD4 end:0x00011E88
+	.rodata     start:0x00000660 end:0x00000680
+
+STAGE/stg54/chao_key_box.c:
+	.text       start:0x00011E88 end:0x0001270C
+	.text       start:0x0001270C end:0x000127F8
+	.rodata     start:0x00000680 end:0x000006C8
+	.data       start:0x0013A9C0 end:0x0013B150 align:32
+
+
+STAGE/stg54/ring_group.c:
+	.text       start:0x000127F8 end:0x00013148
+	.rodata     start:0x000006C8 end:0x000006E0
+
+common/stage_resources.c:
+	.text       start:0x00013148 end:0x00013B4C
+	.rodata     start:0x000006E0 end:0x00000700
+
+
+common/rotating_platform_external_state.c:
+	.text       start:0x00014E68 end:0x000159D4
+	.rodata     start:0x00000758 end:0x00000780
+	.data       start:0x00142670 end:0x00142694 align:8
+
+STAGE/stg54_pyramidcave_2p/item_monitor_particle.c:
+	.text       start:0x000159D4 end:0x000167C4
+	.rodata     start:0x00000780 end:0x000007B0
+
+common/item_growth_task/ground_item_controller.c:
+	.text       start:0x000167C4 end:0x00016A44
+	.rodata     start:0x000007B0 end:0x000007B8
+
+STAGE/stg54_pyramidcave_2p/item_monitor.c:
+	.text       start:0x00016A44 end:0x000176EC
+	.rodata     start:0x000007B8 end:0x000007F4
+	.data       start:0x001426A0 end:0x00144118 align:32
+
+STAGE/stg54_grind_race/o_kddrng.c:
+	.text       start:0x000183BC end:0x00019780
+	.rodata     start:0x00000840 end:0x00000878
+
+
+STAGE/stg54_grind_race/upgrade_item.c:
+	.text       start:0x00019780 end:0x0001B8D0
+	.rodata     start:0x00000878 end:0x000008E8
+	.data       start:0x00144BA0 end:0x0015A830 align:32
+
+STAGE/stg54_grind_race/omochao_fallback_dialogue.c:
+	.text       start:0x0001C2B8 end:0x000206C4
+	.rodata     start:0x000008E8 end:0x000009CC
+	.data       start:0x0015A8C0 end:0x0015F744 align:32
+
+
+stg54D/assets/sikake_17_textures.c:
+	.data start:0x0015F760 end:0x0015F7D4 align:32
+
+common/ring_group_binding.c:
+	.text        start:0x000206C4 end:0x00020720
+
+OBJECT/o_ring.c:
+	.text       start:0x00020720 end:0x000229DC
+	.rodata     start:0x000009D0 end:0x00000A68
+	.data       start:0x0015F7E0 end:0x00161060 align:32
+	.bss        start:0x00000490 end:0x000004A0
+
+stg54D/assets/sikake_01_04_15_textures.c:
+	.data start:0x00161060 end:0x001611FE align:32
+
+stg54D/assets/sikake_12_13_16_textures.c:
+	.data start:0x00163560 end:0x0016364C align:32
+
+stg54D/assets/dust_textures.c:
+	.data start:0x00166800 end:0x001668A0 align:8
+
+stg54D/assets/phase_particle_settings.c:
+	.data       start:0x001668A0 end:0x0016798C align:8
+
+
+
+
+
+
+
+common/savepoint.c:
+	.text       start:0x000229DC end:0x00023A6C
+	.rodata     start:0x00000A68 end:0x00000A9C
+	.data       start:0x00163500 end:0x0016354C
+
+common/qfabsf.c:
+	.text       start:0x00023A6C end:0x00023A8C
+
+STAGE/stg54_pyramidcave_2p/o_skull.c:
+	.text       start:0x00023A8C end:0x000242C4
+	.rodata     start:0x00000AA0 end:0x00000AD8
+
+stg54D/soap_switch.c:
+	.text       start:0x000242C4 end:0x000244B0
+
+OBJECT/o_spring.c:
+	.text       start:0x000244B0 end:0x000255D4
+	.rodata     start:0x00000AD8 end:0x00000B34
+	.bss        start:0x000004A8 end:0x000004AC align:8
+
+
+common/phase_particle_core.c:
+	.text       start:0x000255D4 end:0x00026784
+	.rodata     start:0x00000B38 end:0x00000B78
+
+STAGE/stg54_pyramidcave_2p/ring_group.c:
+	.text       start:0x00026784 end:0x000276DC
+	.rodata     start:0x00000B78 end:0x00000BA4
+
+common/bouncing_switch_dispatch.c:
+	.text       start:0x000276DC end:0x00027754
+
+
+common/bouncing_switch.c:
+	.text       start:0x00027754 end:0x00028A98
+	.rodata     start:0x00000BA8 end:0x00000C28
+
+
+common/switch_state_utilities.c:
+	.text       start:0x00028A98 end:0x00028D00
+
+STAGE/stg54_grind_race/spring_player_platform.c:
+	.text       start:0x00028D00 end:0x0002A248
+	.rodata     start:0x00000C28 end:0x00000C88
+	.data       start:0x001679A0 end:0x0016968C align:32
+
+stg54D/assets/enemy_weapon03_models.c:
+	.data       start:0x00169690 end:0x0016A92C align:8
+
+
+
+stg54D/assets/bombfire_model.c:
+	.data start:0x0016A9B8 end:0x0016C018 align:8
+
+
+stg54D/assets/goldk_models.c:
+	.data       start:0x0016C920 end:0x0016E807 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg54_pyramidcave_2p/streak.c:
+	.text       start:0x0002A248 end:0x0002A7FC
+	.rodata     start:0x00000C88 end:0x00000CB0
+
+STAGE/stg54_pyramidcave_2p/enemy_bomb.c:
+	.text       start:0x0002A7FC end:0x0002C278
+	.rodata     start:0x00000CB0 end:0x00000D44
+
+STAGE/stg54_pyramidcave_2p/enemy_texture_manager.c:
+	.text       start:0x0002C278 end:0x0002C328
+
+STAGE/stg54/enemy_bullet.c:
+	.text       start:0x0002C328 end:0x0002D090
+	.rodata     start:0x00000D48 end:0x00000D90
+
+STAGE/stg54_pyramidcave_2p/enemy_light.c:
+	.text       start:0x0002D090 end:0x0002D6A0
+	.text       start:0x0002D6A0 end:0x0002D7FC
+	.rodata     start:0x00000D90 end:0x00000E24
+	.bss        start:0x000004D8 end:0x000024D8
+	.data       start:0x0016A930 end:0x0016A9B3 align:8
+
+
+
+
+
+
+STAGE/stg54_pyramidcave_2p/ghost_enemy.c:
+	.text       start:0x0002FB88 end:0x00032870
+	.rodata     start:0x00000F30 end:0x00000FE4
+	.data       start:0x0016E828 end:0x0017E200 align:8
+
+
+
+
+
+
+STAGE/stg54_grind_race/man_tex.c:
+	.text       start:0x00032870 end:0x000341D0
+	.rodata     start:0x00000FE8 end:0x00001058
+	.data       start:0x0017E200 end:0x0017E230
+
+STAGE/stg34_cannons_core_sonic/e_saru_init.c:
+	.text       start:0x000341D0 end:0x0003420C
+	.text       start:0x0003420C end:0x000356A4
+	.rodata     start:0x00001058 end:0x000010E8
+	.data       start:0x0017E230 end:0x001844F5 align:8
+
+
+STAGE/stg54_pyramidcave_2p/stage_services.c:
+	.text       start:0x0001B8D0 end:0x0001C2B8
+	.data       start:0x0015A830 end:0x0015A8A7 align:8
+
+stg54D/assets/ninja_vertex_assets.c:
+	.data       start:0x00161200 end:0x00163500 align:8
+	.bss        start:0x000004A0 end:0x000004A4 align:8
+
+stg54D/assets/chunk_scene_assets.c:
+	.data       start:0x00001C80 end:0x00006A5E align:8
+
+
+
+
+
+stg54D/assets/model_resources.c:
+	.data       start:0x00106780 end:0x001314DE align:8
+
+
+stg54D/assets/chunk_models.c:
+	.data start:0x00139EE0 end:0x0013A9A4 align:8
+
+
+stg54D/assets/object_meshes.c:
+	.data start:0x00163660 end:0x001640D0 align:32
+
+
+STAGE/stg54_grind_race/floating_reward_with_grants.c:
+	.text       start:0x000176EC end:0x00017830
+	.text       start:0x00017830 end:0x000183BC
+	.data start:0x00144118 end:0x00144A70 align:8
+	.rodata     start:0x000007F8 end:0x0000083C
+
+
+
+
+
+stg54D/assets/render_objects.c:
+	.data       start:0x00135C20 end:0x0013755D align:32
+
+
+
+common/item_icons.c:
+	.text       start:0x0000C6A4 end:0x0000D118
+	.rodata     start:0x00000418 end:0x00000460
+
+stg54D/assets/explosion_textures.c:
+	.data       start:0x00135228 end:0x001352D0 align:8
+
+stg54D/assets/huditem_icon_task.c:
+	.data       start:0x001352D0 end:0x0013550B
+
+
+
+STAGE/stg54_pyramidcave_2p/fabsf.c:
+	.text       start:0x00000A10 end:0x00000A18
+
+stg54D/assets/capture_registry_storage.c:
+	.bss        start:0x00000018 end:0x00000490 align:8
+
+stg54D/assets/stage_entry_state.c:
+	.bss        start:0x00000000 end:0x00000014 align:8
+
+
+stg54D/assets/projectile_and_sprite_task_state.c:
+	.bss        start:0x000004B0 end:0x000004D8 align:8
+
+stg54D/assets/enemy_texture_and_matrix_state.c:
+	.bss        start:0x000024D8 end:0x00002564 align:8

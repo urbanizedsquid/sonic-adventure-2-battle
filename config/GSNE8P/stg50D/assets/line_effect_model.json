@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_line_effect_model_transparent_mesh_sets_display_list!.data:0x1ee0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_line_effect_model_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_line_effect_model_transparent_mesh_sets_mesh_materials!.data:0x1e7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_line_effect_model_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_line_effect_model_vertex_arrays_colors_01!.data:0x1dfc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_mad_space_2p_line_effect_model_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_line_effect_model_vertex_arrays_positions!.data:0x1d9c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_2p_line_effect_model_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_line_effect_model_vertex_arrays_uvs_02!.data:0x1e1c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mad_space_2p_line_effect_model_vertex_arrays_uvs_02"
+    }
+  ]
+}

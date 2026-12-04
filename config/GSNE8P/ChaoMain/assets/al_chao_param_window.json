@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "chaoParamWindowFadeInStep!.rodata:0x9b18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B18"
+    },
+    {
+      "symbol": "chaoParamWindowFadeOutStep!.rodata:0x9b1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B1C"
+    },
+    {
+      "symbol": "chaoParamWindowWidthAnimationStep!.rodata:0x9b10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B10"
+    },
+    {
+      "symbol": "chaoParamWindowOpenWidth!.rodata:0x9b14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B14"
+    },
+    {
+      "symbol": "chaoParamWindowPreviewInsetY!.rodata:0x9b24",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B24"
+    },
+    {
+      "symbol": "chaoParamWindowPreviewOffsetX!.rodata:0x9b20",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B20"
+    },
+    {
+      "symbol": "chaoParamWindowPreviewProjectionDepth!.rodata:0x9b28",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B28"
+    }
+  ]
+}

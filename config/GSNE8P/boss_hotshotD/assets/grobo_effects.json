@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_beam_color!.data:0x9b7c0",
+      "format": "asset:f32:4",
+      "name": "ASSET_hot_shot_grobo_beam_color"
+    },
+    {
+      "symbol": "hot_shot_grobo_bomb_settings!.data:0x9b7d0",
+      "format": "asset:f32:8",
+      "name": "ASSET_hot_shot_grobo_bomb_settings"
+    },
+    {
+      "symbol": "hot_shot_grobo_effects_collision_shapes!.data:0x9b7f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_hot_shot_grobo_effects_collision_shapes"
+    },
+    {
+      "symbol": "hot_shot_grobo_effects_signed_halfwords!.data:0x9b3e8",
+      "format": "asset:Sint16:474",
+      "name": "ASSET_hot_shot_grobo_effects_signed_halfwords"
+    }
+  ]
+}

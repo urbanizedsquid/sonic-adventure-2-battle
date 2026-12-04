@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_e_ghostex2_texture_name!.data:0xbdb54",
+      "format": "asset:u8:11",
+      "name": "ASSET_basic_test_e_ghostex2_texture_name"
+    },
+    {
+      "symbol": "basic_test_e_ghostex3_texture_name!.data:0xbdb60",
+      "format": "asset:u8:11",
+      "name": "ASSET_basic_test_e_ghostex3_texture_name"
+    },
+    {
+      "symbol": "basic_test_e_ghostex_texture_name!.data:0xbdb48",
+      "format": "asset:u8:10",
+      "name": "ASSET_basic_test_e_ghostex_texture_name"
+    },
+    {
+      "symbol": "basic_test_man_tex_texture_name_2!.data:0xbdb6c",
+      "format": "asset:u8:7",
+      "name": "ASSET_basic_test_man_tex_texture_name_2"
+    }
+  ]
+}

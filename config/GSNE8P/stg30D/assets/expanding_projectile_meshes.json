@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_expanding_projectile_texture_animation!.data:0x109414",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_final_rush_expanding_projectile_texture_animation"
+    },
+    {
+      "symbol": "final_rush_expanding_projectile_vertices!.data:0x1091c8",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_final_rush_expanding_projectile_vertices"
+    }
+  ]
+}

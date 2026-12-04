@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "camera_task_cameracons_text!.rodata:0x80175388",
+      "format": "asset:u8:11",
+      "name": "ASSET_camera_task_cameracons_text"
+    }
+  ]
+}

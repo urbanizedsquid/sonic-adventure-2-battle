@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_expanding_projectile_meshes_signed_halfwords!.data:0xc4e38",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_eternal_engine_expanding_projectile_meshes_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_expanding_projectile_meshes_vertex_list!.data:0xc4f8c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_eternal_engine_expanding_projectile_meshes_vertex_list"
+    }
+  ]
+}

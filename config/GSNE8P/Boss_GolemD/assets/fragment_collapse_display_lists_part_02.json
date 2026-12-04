@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_fragment_collapse_display_lists_geometry_meshes_1_display_list!.data:0xfe2e0",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_egg_golem_fragment_collapse_display_lists_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_golem_fragment_collapse_display_lists_geometry_meshes_2_display_list!.data:0xfe580",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_egg_golem_fragment_collapse_display_lists_geometry_meshes_2_display_list"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "shared_wall_paint_models_collision_shapes_copy!.data:0x9be9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_wall_paint_models_collision_shapes_copy"
+    },
+    {
+      "symbol": "shared_transport_device_float_values_2!.data:0x9becc",
+      "format": "asset:f32:3",
+      "name": "ASSET_shared_transport_device_float_values_2"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_34!.data:0x9baf4",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_34"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_signed_halfwords_bank_35!.data:0x9bcc8",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_dry_lagoon_stage_resource_signed_halfwords_bank_35"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_36!.data:0x9bb90",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_36"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_37!.data:0x9bd64",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_37"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "meteorherd_aircont_float_value!.rodata:0x2a8",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_32_rodata_20"
+    },
+    {
+      "symbol": "meteorherd_aircont_float_value_2!.rodata:0x2ac",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_32_rodata_24"
+    },
+    {
+      "symbol": "meteorherd_aircont_float_value_3!.rodata:0x2b0",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_32_rodata_28"
+    },
+    {
+      "symbol": "meteorherd_aircont_float_value_4!.rodata:0x2b4",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_32_rodata_2C"
+    }
+  ]
+}

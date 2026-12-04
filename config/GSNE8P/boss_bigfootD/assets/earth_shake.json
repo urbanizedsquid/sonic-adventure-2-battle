@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_earth_shake_vec_records!.data:0x45e20",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_big_foot_earth_shake_vec_records"
+    },
+    {
+      "symbol": "bigFootEarthShakeReboundFactor!.data:0x45e44",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_45E44"
+    },
+    {
+      "symbol": "bigFootEarthShakeVelocityDamping!.data:0x45e40",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_data_45E40"
+    },
+    {
+      "symbol": "big_foot_es_shake_rad_float_half!.data:0x45e48",
+      "format": "asset:f32",
+      "name": "ASSET_big_foot_es_shake_rad_float_half"
+    }
+  ]
+}

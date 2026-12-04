@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "criMulDivRoundingOffset!.sdata2:0x803b1420",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_criMulDivRoundingOffset"
+    }
+  ]
+}

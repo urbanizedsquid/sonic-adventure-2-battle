@@ -1,0 +1,373 @@
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#define ASSET_metal_harbor_sikake_17_models_chunk_model_1_polygons ASSET_egg_quarters_sikake_17_models_chunk_model_1_polygons
+#define ASSET_metal_harbor_sikake_17_models_chunk_model_1_vertices ASSET_egg_quarters_sikake_17_models_chunk_model_1_vertices
+#define ASSET_metal_harbor_sikake_17_models_chunk_model_2_polygons ASSET_egg_quarters_sikake_17_models_chunk_model_2_polygons
+#define ASSET_metal_harbor_sikake_17_models_chunk_model_2_vertices ASSET_egg_quarters_sikake_17_models_chunk_model_2_vertices
+#define ASSET_metal_harbor_sikake_17_models_chunk_model_3_polygons ASSET_egg_quarters_sikake_17_models_chunk_model_3_polygons
+#define ASSET_metal_harbor_sikake_17_models_chunk_model_3_vertices ASSET_egg_quarters_sikake_17_models_chunk_model_3_vertices
+#define ASSET_metal_harbor_sikake_17_models_geometry_meshes_1_display_list ASSET_egg_quarters_sikake_17_models_geometry_meshes_1_display_list
+#define ASSET_metal_harbor_sikake_17_models_geometry_meshes_1_materials ASSET_egg_quarters_sikake_17_models_geometry_meshes_1_materials
+#define ASSET_metal_harbor_sikake_17_models_geometry_meshes_2_display_list ASSET_egg_quarters_sikake_17_models_geometry_meshes_2_display_list
+#define ASSET_metal_harbor_sikake_17_models_geometry_meshes_2_materials ASSET_egg_quarters_sikake_17_models_geometry_meshes_2_materials
+#define ASSET_metal_harbor_sikake_17_models_vertex_arrays_1_components ASSET_egg_quarters_sikake_17_models_vertex_arrays_1_components
+#define ASSET_metal_harbor_sikake_17_models_vertex_arrays_2_components ASSET_egg_quarters_sikake_17_models_vertex_arrays_2_components
+#define ASSET_metal_harbor_sikake_17_models_vertex_arrays_3_components ASSET_egg_quarters_sikake_17_models_vertex_arrays_3_components
+#define metal_harbor_fragment_collapse_resources_texture_lists egg_quarters_fragment_collapse_resources_texture_lists
+#define metal_harbor_fragment_collapse_resources_texture_lists_fields_0 egg_quarters_fragment_collapse_resources_texture_lists_fields_0
+#define metal_harbor_sikake_17_64_label_2 egg_quarters_sikake_17_64_label_2
+#define metal_harbor_sikake_17_models_chunk_model_1 egg_quarters_sikake_17_models_chunk_model_1
+#define metal_harbor_sikake_17_models_chunk_model_1_fields_0 egg_quarters_sikake_17_models_chunk_model_1_fields_0
+#define metal_harbor_sikake_17_models_chunk_model_1_polygons egg_quarters_sikake_17_models_chunk_model_1_polygons
+#define metal_harbor_sikake_17_models_chunk_model_1_vertices egg_quarters_sikake_17_models_chunk_model_1_vertices
+#define metal_harbor_sikake_17_models_chunk_model_2 egg_quarters_sikake_17_models_chunk_model_2
+#define metal_harbor_sikake_17_models_chunk_model_2_fields_0 egg_quarters_sikake_17_models_chunk_model_2_fields_0
+#define metal_harbor_sikake_17_models_chunk_model_2_polygons egg_quarters_sikake_17_models_chunk_model_2_polygons
+#define metal_harbor_sikake_17_models_chunk_model_2_vertices egg_quarters_sikake_17_models_chunk_model_2_vertices
+#define metal_harbor_sikake_17_models_chunk_model_3 egg_quarters_sikake_17_models_chunk_model_3
+#define metal_harbor_sikake_17_models_chunk_model_3_fields_0 egg_quarters_sikake_17_models_chunk_model_3_fields_0
+#define metal_harbor_sikake_17_models_chunk_model_3_polygons egg_quarters_sikake_17_models_chunk_model_3_polygons
+#define metal_harbor_sikake_17_models_chunk_model_3_vertices egg_quarters_sikake_17_models_chunk_model_3_vertices
+#define metal_harbor_sikake_17_models_geometry_meshes egg_quarters_sikake_17_models_geometry_meshes
+#define metal_harbor_sikake_17_models_geometry_meshes_1_display_list egg_quarters_sikake_17_models_geometry_meshes_1_display_list
+#define metal_harbor_sikake_17_models_geometry_meshes_1_materials egg_quarters_sikake_17_models_geometry_meshes_1_materials
+#define metal_harbor_sikake_17_models_geometry_meshes_2_display_list egg_quarters_sikake_17_models_geometry_meshes_2_display_list
+#define metal_harbor_sikake_17_models_geometry_meshes_2_materials egg_quarters_sikake_17_models_geometry_meshes_2_materials
+#define metal_harbor_sikake_17_models_geometry_meshes_fields_0 egg_quarters_sikake_17_models_geometry_meshes_fields_0
+#define metal_harbor_sikake_17_models_geometry_meshes_fields_1 egg_quarters_sikake_17_models_geometry_meshes_fields_1
+#define metal_harbor_sikake_17_models_texture_list_1 egg_quarters_sikake_17_models_texture_list_1
+#define metal_harbor_sikake_17_models_texture_list_1_fields_0 egg_quarters_sikake_17_models_texture_list_1_fields_0
+#define metal_harbor_sikake_17_models_texture_list_1_names egg_quarters_sikake_17_models_texture_list_1_names
+#define metal_harbor_sikake_17_models_texture_list_1_names_fields_0 egg_quarters_sikake_17_models_texture_list_1_names_fields_0
+#define metal_harbor_sikake_17_models_texture_list_2 egg_quarters_sikake_17_models_texture_list_2
+#define metal_harbor_sikake_17_models_texture_list_2_fields_0 egg_quarters_sikake_17_models_texture_list_2_fields_0
+#define metal_harbor_sikake_17_models_texture_list_2_names egg_quarters_sikake_17_models_texture_list_2_names
+#define metal_harbor_sikake_17_models_texture_list_2_names_fields_0 egg_quarters_sikake_17_models_texture_list_2_names_fields_0
+#define metal_harbor_sikake_17_models_texture_list_3 egg_quarters_sikake_17_models_texture_list_3
+#define metal_harbor_sikake_17_models_texture_list_3_fields_0 egg_quarters_sikake_17_models_texture_list_3_fields_0
+#define metal_harbor_sikake_17_models_texture_list_3_names egg_quarters_sikake_17_models_texture_list_3_names
+#define metal_harbor_sikake_17_models_texture_list_3_names_fields_0 egg_quarters_sikake_17_models_texture_list_3_names_fields_0
+#define metal_harbor_sikake_17_models_texture_names_1 egg_quarters_sikake_17_models_texture_names_1
+#define metal_harbor_sikake_17_models_texture_names_1_fields_0 egg_quarters_sikake_17_models_texture_names_1_fields_0
+#define metal_harbor_sikake_17_models_vertex_arrays egg_quarters_sikake_17_models_vertex_arrays
+#define metal_harbor_sikake_17_models_vertex_arrays_1_components egg_quarters_sikake_17_models_vertex_arrays_1_components
+#define metal_harbor_sikake_17_models_vertex_arrays_2_components egg_quarters_sikake_17_models_vertex_arrays_2_components
+#define metal_harbor_sikake_17_models_vertex_arrays_3_components egg_quarters_sikake_17_models_vertex_arrays_3_components
+#define metal_harbor_sikake_17_models_vertex_arrays_fields_0 egg_quarters_sikake_17_models_vertex_arrays_fields_0
+#define metal_harbor_sikake_17_models_vertex_arrays_fields_1 egg_quarters_sikake_17_models_vertex_arrays_fields_1
+#define metal_harbor_sikake_17_models_vertex_arrays_fields_2 egg_quarters_sikake_17_models_vertex_arrays_fields_2
+#define metal_harbor_sikake_17_models_vertex_arrays_fields_3 egg_quarters_sikake_17_models_vertex_arrays_fields_3
+#endif
+
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/sikake_17_models.inc"
+#else
+#include "assets/stg10D/sikake_17_models.inc"
+#endif
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[15];
+    Uint32 end;
+} CnkNormalStream15;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[21];
+    Uint32 end;
+} CnkNormalStream21;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[37];
+    Uint32 end;
+} CnkNormalStream37;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkNormalStream15[(sizeof(CnkNormalStream15)==372)?1:-1];
+typedef char CheckSize_CnkNormalStream21[(sizeof(CnkNormalStream21)==516)?1:-1];
+typedef char CheckSize_CnkNormalStream37[(sizeof(CnkNormalStream37)==900)?1:-1];
+extern char metal_harbor_sikake_17_64_label_2[13];
+extern NJS_TEXNAME metal_harbor_sikake_17_models_texture_names_1[1];
+extern NJS_TEXLIST FragmentCollapseTextures;
+extern NJS_POINT3 metal_harbor_sikake_17_models_vertex_arrays_1_components[152];
+extern NJS_VECTOR metal_harbor_sikake_17_models_vertex_arrays_2_components[152];
+extern NJS_TEX metal_harbor_sikake_17_models_vertex_arrays_3_components[272];
+extern GJS_ARRAY metal_harbor_sikake_17_models_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_sikake_17_models_geometry_meshes_1_materials[10];
+extern GJS_MATERIAL metal_harbor_sikake_17_models_geometry_meshes_2_materials[1];
+extern Uint8 metal_harbor_sikake_17_models_geometry_meshes_1_display_list[672];
+extern Uint8 metal_harbor_sikake_17_models_geometry_meshes_2_display_list[544];
+extern GJS_MESHSET metal_harbor_sikake_17_models_geometry_meshes[2];
+extern GJS_MODEL FragmentCollapseModel;
+extern NJS_TEXNAME metal_harbor_sikake_17_models_texture_list_1_names[1];
+extern NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_1;
+extern Sint16 metal_harbor_sikake_17_models_chunk_model_1_polygons[112];
+extern CnkNormalStream15 metal_harbor_sikake_17_models_chunk_model_1_vertices;
+extern NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_1;
+extern NJS_TEXNAME metal_harbor_sikake_17_models_texture_list_2_names[1];
+extern NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_2;
+extern Sint16 metal_harbor_sikake_17_models_chunk_model_2_polygons[144];
+extern CnkNormalStream21 metal_harbor_sikake_17_models_chunk_model_2_vertices;
+extern NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_2;
+extern NJS_TEXNAME metal_harbor_sikake_17_models_texture_list_3_names[1];
+extern NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_3;
+extern Sint16 metal_harbor_sikake_17_models_chunk_model_3_polygons[282];
+extern CnkNormalStream37 metal_harbor_sikake_17_models_chunk_model_3_vertices;
+extern NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_3;
+
+char metal_harbor_sikake_17_64_label_2[13] __attribute__((aligned(4))) = "sikake_17_64";
+
+NJS_TEXNAME metal_harbor_sikake_17_models_texture_names_1[1] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_texture_names_1.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_texture_names_1.inc"
+#endif
+    { metal_harbor_sikake_17_models_texture_names_1_fields_0(metal_harbor_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST FragmentCollapseTextures = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/FragmentCollapseTextures.inc"
+#else
+#include "assets/stg10D/FragmentCollapseTextures.inc"
+#endif
+    FragmentCollapseTextures_fields_0(metal_harbor_sikake_17_models_texture_names_1)
+};
+
+NJS_POINT3 metal_harbor_sikake_17_models_vertex_arrays_1_components[152] = {
+ASSET_metal_harbor_sikake_17_models_vertex_arrays_1_components
+};
+
+NJS_VECTOR metal_harbor_sikake_17_models_vertex_arrays_2_components[152] = {
+ASSET_metal_harbor_sikake_17_models_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_sikake_17_models_vertex_arrays_3_components[272] = {
+ASSET_metal_harbor_sikake_17_models_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_sikake_17_models_vertex_arrays[4] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_vertex_arrays.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_vertex_arrays.inc"
+#endif
+    { metal_harbor_sikake_17_models_vertex_arrays_fields_0(metal_harbor_sikake_17_models_vertex_arrays_1_components) },
+    { metal_harbor_sikake_17_models_vertex_arrays_fields_1(metal_harbor_sikake_17_models_vertex_arrays_2_components) },
+    { metal_harbor_sikake_17_models_vertex_arrays_fields_2(metal_harbor_sikake_17_models_vertex_arrays_3_components) },
+    { metal_harbor_sikake_17_models_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_sikake_17_models_geometry_meshes_1_materials[10] = {
+ASSET_metal_harbor_sikake_17_models_geometry_meshes_1_materials
+};
+
+GJS_MATERIAL metal_harbor_sikake_17_models_geometry_meshes_2_materials[1] = {
+ASSET_metal_harbor_sikake_17_models_geometry_meshes_2_materials
+};
+
+Uint8 metal_harbor_sikake_17_models_geometry_meshes_1_display_list[672] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_sikake_17_models_geometry_meshes_1_display_list
+};
+
+Uint8 metal_harbor_sikake_17_models_geometry_meshes_2_display_list[544] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_sikake_17_models_geometry_meshes_2_display_list
+};
+
+GJS_MESHSET metal_harbor_sikake_17_models_geometry_meshes[2] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_geometry_meshes.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_geometry_meshes.inc"
+#endif
+    { metal_harbor_sikake_17_models_geometry_meshes_fields_0(metal_harbor_sikake_17_models_geometry_meshes_1_materials, metal_harbor_sikake_17_models_geometry_meshes_1_display_list) },
+    { metal_harbor_sikake_17_models_geometry_meshes_fields_1(metal_harbor_sikake_17_models_geometry_meshes_2_materials, metal_harbor_sikake_17_models_geometry_meshes_2_display_list) },
+};
+
+GJS_MODEL FragmentCollapseModel = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/FragmentCollapseModel.inc"
+#else
+#include "assets/stg10D/FragmentCollapseModel.inc"
+#endif
+    FragmentCollapseModel_fields_0(metal_harbor_sikake_17_models_vertex_arrays, NULL, metal_harbor_sikake_17_models_geometry_meshes, NULL)
+};
+
+NJS_TEXNAME metal_harbor_sikake_17_models_texture_list_1_names[1] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_texture_list_1_names.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_texture_list_1_names.inc"
+#endif
+    { metal_harbor_sikake_17_models_texture_list_1_names_fields_0(metal_harbor_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_1 = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_texture_list_1.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_texture_list_1.inc"
+#endif
+    metal_harbor_sikake_17_models_texture_list_1_fields_0(metal_harbor_sikake_17_models_texture_list_1_names)
+};
+
+Sint16 metal_harbor_sikake_17_models_chunk_model_1_polygons[112] = {
+ASSET_metal_harbor_sikake_17_models_chunk_model_1_polygons
+};
+
+CnkNormalStream15 metal_harbor_sikake_17_models_chunk_model_1_vertices = {
+ASSET_metal_harbor_sikake_17_models_chunk_model_1_vertices
+};
+
+NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_1 = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_chunk_model_1.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_chunk_model_1.inc"
+#endif
+    metal_harbor_sikake_17_models_chunk_model_1_fields_0((Sint32*)&metal_harbor_sikake_17_models_chunk_model_1_vertices, metal_harbor_sikake_17_models_chunk_model_1_polygons)
+};
+
+NJS_TEXNAME metal_harbor_sikake_17_models_texture_list_2_names[1] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_texture_list_2_names.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_texture_list_2_names.inc"
+#endif
+    { metal_harbor_sikake_17_models_texture_list_2_names_fields_0(metal_harbor_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_2 = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_texture_list_2.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_texture_list_2.inc"
+#endif
+    metal_harbor_sikake_17_models_texture_list_2_fields_0(metal_harbor_sikake_17_models_texture_list_2_names)
+};
+
+Sint16 metal_harbor_sikake_17_models_chunk_model_2_polygons[144] = {
+ASSET_metal_harbor_sikake_17_models_chunk_model_2_polygons
+};
+
+CnkNormalStream21 metal_harbor_sikake_17_models_chunk_model_2_vertices = {
+ASSET_metal_harbor_sikake_17_models_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_2 = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_chunk_model_2.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_chunk_model_2.inc"
+#endif
+    metal_harbor_sikake_17_models_chunk_model_2_fields_0((Sint32*)&metal_harbor_sikake_17_models_chunk_model_2_vertices, metal_harbor_sikake_17_models_chunk_model_2_polygons)
+};
+
+NJS_TEXNAME metal_harbor_sikake_17_models_texture_list_3_names[1] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_texture_list_3_names.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_texture_list_3_names.inc"
+#endif
+    { metal_harbor_sikake_17_models_texture_list_3_names_fields_0(metal_harbor_sikake_17_64_label_2) },
+};
+
+NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_3 = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_texture_list_3.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_texture_list_3.inc"
+#endif
+    metal_harbor_sikake_17_models_texture_list_3_fields_0(metal_harbor_sikake_17_models_texture_list_3_names)
+};
+
+Sint16 metal_harbor_sikake_17_models_chunk_model_3_polygons[282] = {
+ASSET_metal_harbor_sikake_17_models_chunk_model_3_polygons
+};
+
+CnkNormalStream37 metal_harbor_sikake_17_models_chunk_model_3_vertices = {
+ASSET_metal_harbor_sikake_17_models_chunk_model_3_vertices
+};
+
+NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_3 = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_sikake_17_models_chunk_model_3.inc"
+#else
+#include "assets/stg10D/metal_harbor_sikake_17_models_chunk_model_3.inc"
+#endif
+    metal_harbor_sikake_17_models_chunk_model_3_fields_0((Sint32*)&metal_harbor_sikake_17_models_chunk_model_3_vertices, metal_harbor_sikake_17_models_chunk_model_3_polygons)
+};
+
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/fragment_collapse_res.inc"
+#else
+#include "assets/stg10D/fragment_collapse_res.inc"
+#endif
+
+#include "common/fragment_collapse.h"
+
+extern NJS_TEXLIST FragmentCollapseTextures;
+extern NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_1;
+extern NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_2;
+extern NJS_TEXLIST metal_harbor_sikake_17_models_texture_list_3;
+extern NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_1;
+extern NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_2;
+extern NJS_CNK_MODEL metal_harbor_sikake_17_models_chunk_model_3;
+
+NJS_TEXLIST *metal_harbor_fragment_collapse_resources_texture_lists[5] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/egg_quarters_fragment_collapse_resources_texture_lists.inc"
+#else
+#include "assets/stg10D/metal_harbor_fragment_collapse_resources_texture_lists.inc"
+#endif
+    metal_harbor_fragment_collapse_resources_texture_lists_fields_0(&FragmentCollapseTextures, &metal_harbor_sikake_17_models_texture_list_1, &metal_harbor_sikake_17_models_texture_list_2, &metal_harbor_sikake_17_models_texture_list_3),
+};
+
+FragmentCollapseSpec fragmentCollapseSpecs[3] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/F030_specs.inc"
+#else
+#include "assets/stg10D/F030_specs.inc"
+#endif
+    { F030_specs_fields_0(&metal_harbor_sikake_17_models_texture_list_1, &metal_harbor_sikake_17_models_chunk_model_1) },
+    { F030_specs_fields_1(&metal_harbor_sikake_17_models_texture_list_2, &metal_harbor_sikake_17_models_chunk_model_2) },
+    { F030_specs_fields_2(&metal_harbor_sikake_17_models_texture_list_3, &metal_harbor_sikake_17_models_chunk_model_3) },
+};
+
+FragmentCollapseRenderInfo fragmentCollapseVisuals[4] = {
+#if defined(STAGE_STG26_EGG_QUARTERS_SIKAKE_17_MODELS_VARIANT)
+#include "assets/stg26D/F030_visuals.inc"
+#else
+#include "assets/stg10D/F030_visuals.inc"
+#endif
+    { F030_visuals_fields_0(&FragmentCollapseTextures, NULL) },
+    { F030_visuals_fields_1(&metal_harbor_sikake_17_models_texture_list_1, NULL) },
+    { F030_visuals_fields_2(&metal_harbor_sikake_17_models_texture_list_2, NULL) },
+    { F030_visuals_fields_3(&metal_harbor_sikake_17_models_texture_list_3, NULL) },
+};
+
+CCL_INFO fragmentCollapseCollisionShapes[1] = {
+ASSET_fragmentCollapseCollisionShapes
+};

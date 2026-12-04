@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CnkWaterManagerTaskName!.rodata:0x81a0",
+      "format": "asset:u8:24",
+      "name": "ASSET_CnkWaterManagerTaskName"
+    },
+    {
+      "symbol": "chao_water_manager_task_y!.rodata:0x81bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_81BC"
+    },
+    {
+      "symbol": "chaoTextureAnimationDirectionBoundary!.rodata:0x81b8",
+      "format": "asset:f32",
+      "name": "ASSET_chaoTextureAnimationDirectionBoundary"
+    }
+  ]
+}

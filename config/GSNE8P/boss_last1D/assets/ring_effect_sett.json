@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_ring_effect_settings_bl1ikurasmokeexec_name!.data:0x8ab8",
+      "format": "asset:u8:18",
+      "name": "ASSET_boss_last1_ring_effect_settings_bl1ikurasmokeexec_name"
+    },
+    {
+      "symbol": "boss_last1_ring_effect_settings_last1_ring_config28_values!.data:0x8acc",
+      "format": "asset:Fields_R_u16_u16_u16_Z2_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_boss_last1_ring_effect_settings_last1_ring_config28_values"
+    },
+    {
+      "symbol": "boss_last1_ring_effect_settings_texture_animation!.data:0x8b04",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_boss_last1_ring_effect_settings_texture_animation"
+    }
+  ]
+}

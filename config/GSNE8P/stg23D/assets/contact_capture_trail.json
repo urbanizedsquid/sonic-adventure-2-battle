@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hiddenbase_contact_capture_trail_float_value!.rodata:0x52c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_rodata_52C"
+    },
+    {
+      "symbol": "hiddenbase_contact_capture_trail_float_value_2!.rodata:0x530",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_rodata_530"
+    }
+  ]
+}

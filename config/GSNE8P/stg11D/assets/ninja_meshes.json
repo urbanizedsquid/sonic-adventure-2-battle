@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_ninja_meshes_motion_node_3_rotation_keys!.data:0xbdc4c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_iron_gate_ninja_meshes_motion_node_3_rotation_keys"
+    },
+    {
+      "symbol": "iron_gate_ninja_meshes_motion_node_6_position_keys!.data:0xbdc7c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_iron_gate_ninja_meshes_motion_node_6_position_keys"
+    }
+  ]
+}

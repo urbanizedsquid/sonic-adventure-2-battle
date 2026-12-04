@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "TitleDisplayadxsofdeclogoTaskName!.data:0x1adc",
+      "format": "asset:u8:21",
+      "name": "ASSET_TitleDisplayadxsofdeclogoTaskName"
+    },
+    {
+      "symbol": "TitleDisplaysegalogoTaskName!.data:0x14a8",
+      "format": "asset:u8:16",
+      "name": "ASSET_TitleDisplaysegalogoTaskName"
+    },
+    {
+      "symbol": "TitleDisplaysonicteamlogoTaskName!.data:0x17b8",
+      "format": "asset:u8:21",
+      "name": "ASSET_TitleDisplaysonicteamlogoTaskName"
+    },
+    {
+      "symbol": "TitleDisplaytaikenalertTaskName!.data:0x1e10",
+      "format": "asset:u8:19",
+      "name": "ASSET_TitleDisplaytaikenalertTaskName"
+    },
+    {
+      "symbol": "TitleDisplaytaikencomingsoonTaskName!.data:0x2134",
+      "format": "asset:u8:24",
+      "name": "ASSET_TitleDisplaytaikencomingsoonTaskName"
+    },
+    {
+      "symbol": "taikenAlertArchive!.data:0x1df4",
+      "format": "asset:u8:12",
+      "name": "ASSET_taikenAlertArchive"
+    },
+    {
+      "symbol": "taikenComingSoonArchive!.data:0x2124",
+      "format": "asset:u8:13",
+      "name": "ASSET_taikenComingSoonArchive"
+    },
+    {
+      "symbol": "taikenEnglishAlertArchive!.data:0x1e00",
+      "format": "asset:u8:13",
+      "name": "ASSET_taikenEnglishAlertArchive"
+    },
+    {
+      "symbol": "titleAdxSofdecArchive!.data:0x1ad0",
+      "format": "asset:u8:9",
+      "name": "ASSET_titleAdxSofdecArchive"
+    },
+    {
+      "symbol": "titleComingSoonMusic!.data:0x214c",
+      "format": "asset:u8:11",
+      "name": "ASSET_titleComingSoonMusic"
+    },
+    {
+      "symbol": "titleEnglishLogoArchive!.data:0x149c",
+      "format": "asset:u8:9",
+      "name": "ASSET_titleEnglishLogoArchive"
+    },
+    {
+      "symbol": "titleLogoArchive!.data:0x1494",
+      "format": "asset:u8:8",
+      "name": "ASSET_titleLogoArchive"
+    }
+  ]
+}

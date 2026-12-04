@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "MobileLandChildMeshset0Indices!.data:0x15eb60",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_5"
+    },
+    {
+      "symbol": "MobileLandChildModelMaterials!.data:0x15eb4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_ninja_materials_copy_2"
+    },
+    {
+      "symbol": "MobileLandChildModelPositions!.data:0x15ebc8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_points_copy_2"
+    },
+    {
+      "symbol": "MobileLandChildMeshset0Texcoords!.data:0x15eb80",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_5"
+    },
+    {
+      "symbol": "MobileLandChildModelNormals!.data:0x15ec28",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_vectors_copy_2"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset0Indices!.data:0x15e674",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_1"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset1Indices!.data:0x15e6e8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_2"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset2Indices!.data:0x15e6f4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_3"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset3Indices!.data:0x15e710",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_indices_copy_4"
+    },
+    {
+      "symbol": "MobileLandTemplateModelMaterials!.data:0x15e624",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_ninja_materials_copy_1"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset0Texcoords!.data:0x15e71c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_1"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset1Texcoords!.data:0x15e7d4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_2"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset2Texcoords!.data:0x15e7e4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_3"
+    },
+    {
+      "symbol": "MobileLandTemplateMeshset3Texcoords!.data:0x15e80c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_scenery_texture_and_model_resources_texcoords_copy_4"
+    }
+  ]
+}

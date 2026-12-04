@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannonscoreeggman_golem_child_halfwords_5!.data:0x129d20",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_linked_model_polygons_signed_halfwords"
+    }
+  ]
+}

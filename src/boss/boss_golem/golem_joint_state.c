@@ -1,0 +1,25 @@
+#include <include/boss/boss_golem/parts_private.h>
+
+size_assert(NJS_MATRIX, 0x30);
+
+NJS_MATRIX egg_golem_golem_joint_state_matrix_4[9];
+NJS_MATRIX egg_golem_golem_joint_state_matrix_3[9];
+NJS_MATRIX egg_golem_golem_joint_state_matrix_2[4];
+NJS_POINT3 egg_golem_golem_joint_state_points_3;
+NJS_POINT3 egg_golem_golem_joint_state_points_2;
+NJS_POINT3 egg_golem_golem_joint_state_points_1;
+Angle3 egg_golem_golem_joint_state_angles_3;
+Angle3 egg_golem_golem_joint_state_angles_2;
+Angle3 egg_golem_golem_joint_state_angles_1;
+s32 egg_golem_golem_joint_state_signed_words;
+task *egg_golem_golem_joint_state_task_2[9];
+task *egg_golem_golem_joint_state_task_1;
+NJS_MATRIX egg_golem_golem_joint_state_matrix_1;
+f32 egg_golem_golem_joint_state_float_values_7;
+f32 egg_golem_golem_joint_state_float_values_6;
+f32 egg_golem_golem_joint_state_float_values_5;
+f32 egg_golem_golem_joint_state_float_values_4;
+f32 egg_golem_golem_joint_state_float_values_3;
+f32 egg_golem_golem_joint_state_float_values_2;
+f32 egg_golem_golem_joint_state_float_values_1;
+Boss *egg_golem_golem;

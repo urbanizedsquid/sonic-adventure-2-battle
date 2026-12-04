@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreTailsCannonsCoreSlidingPanelVectors_01!.data:0x6ee98",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_CannonsCoreTailsCannonsCoreSlidingPanelVectors_01"
+    },
+    {
+      "symbol": "CannonsCoreTailsCannonsCoreSlidingPanelVectors_02!.data:0x6eea4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_CannonsCoreTailsCannonsCoreSlidingPanelVectors_02"
+    }
+  ]
+}

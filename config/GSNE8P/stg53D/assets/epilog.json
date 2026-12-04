@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWall2pSceneSoundEntryValues!.rodata:0x180",
+      "format": "asset:Fields_R_u8_u8_u16_s32_E:19",
+      "name": "ASSET_CosmicWall2pSceneSoundEntryValues"
+    }
+  ]
+}

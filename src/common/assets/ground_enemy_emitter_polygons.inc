@@ -1,0 +1,4 @@
+#include "assets/stg59D/ground_enemy_emitter_polygons.inc"
+
+
+ASSET_death_chamber_2p_ninja_meshes_01_model_polygons

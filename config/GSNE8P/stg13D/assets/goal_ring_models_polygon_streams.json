@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_hint_box_textures_chunk_model_polygons!.data:0x21dedc",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_city_escape_hint_box_textures_chunk_model_polygons"
+    },
+    {
+      "symbol": "city_escape_hint_box_textures_chunk_model_vertices!.data:0x21e43c",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_city_escape_hint_box_textures_chunk_model_vertices"
+    }
+  ]
+}

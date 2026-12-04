@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_02_opaque_mesh_sets_display_list!.data:0x114e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_02_opaque_mesh_sets_display_list_01!.data:0x11580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_materials_01!.data:0x11470",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_materials_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_materials_02!.data:0x114c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_materials_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_materials_03!.data:0x11b24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_materials_03"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_materials_04!.data:0x11b74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_materials_04"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_model_01_polygons!.data:0x10f10",
+      "format": "asset:Sint16:59",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_model_01_polygons"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_01_vertices!.data:0x10f88",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_01_vertices"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_03_opaque_mesh_sets_display_list!.data:0x11b80",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_03_opaque_mesh_sets_display_list_01!.data:0x11cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_positions_01!.data:0x11218",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_positions_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_positions_02!.data:0x11604",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_positions_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_uvs_01!.data:0x11368",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_uvs_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_uvs_02!.data:0x1197c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_uvs_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_vectors_01!.data:0x112c0",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_vectors_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_render_objects_vectors_02!.data:0x117c0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_sonic_vs_shadow_final_render_objects_vectors_02"
+    }
+  ]
+}

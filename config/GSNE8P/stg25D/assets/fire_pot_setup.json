@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_fire_pot_setup_float_value!.rodata:0x1f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_rodata_1F8"
+    },
+    {
+      "symbol": "death_chamber_object_fire_pot_disp_dely_float_zero!.rodata:0x1f4",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_object_fire_pot_disp_dely_float_zero"
+    },
+    {
+      "symbol": "death_chamber_fire_pot_sound_height_scale!.rodata:0x1f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_rodata_1F0"
+    }
+  ]
+}

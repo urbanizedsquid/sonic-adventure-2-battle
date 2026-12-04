@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "BunchinBounceDamping!.data:0x139584",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0x13958c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0x13961c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0x139624",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0x139620",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0x139580",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0x13957c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0x13962c",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinPulseStep!.data:0x139630",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinPulseStep"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0x139578",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0x139588",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0x139628",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_display_list!.data:0x138da0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_materials!.data:0x138e74",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_materials"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_mesh_materials!.data:0x138d60",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_mesh_materials"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_normals!.data:0x138f2c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_normals"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_positions!.data:0x138ecc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_positions"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_mesh_sets_polygon_indices!.data:0x138e88",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "grind_race_bunchin_upper_surface_model_polygons!.data:0x1394d0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_lbl_54_data_1394D0"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_vertices_04!.data:0x1394f0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_vertices_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_normals_01!.data:0x138c10",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_normals_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_positions_01!.data:0x138af0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_positions_01"
+    },
+    {
+      "symbol": "grind_race_bunchin_top_chunk_model_polygons!.data:0x1382e0",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_lbl_54_data_1382E0"
+    },
+    {
+      "symbol": "grind_race_bunchin_frame_chunk_model_polygons!.data:0x1387dc",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_lbl_54_data_1387DC"
+    },
+    {
+      "symbol": "grind_race_bunchin_lower_surface_model_polygons!.data:0x139010",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_lbl_54_data_139010"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_vertices_01!.data:0x138474",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_vertices_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_vertices_02!.data:0x13888c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_vertices_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ginja_geometry_vertices_03!.data:0x13926c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_pyramid_cave_2p_ginja_geometry_vertices_03"
+    }
+  ]
+}

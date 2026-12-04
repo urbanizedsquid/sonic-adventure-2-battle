@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "iron_container_display_model_vertex_attribute_0_points!.data:0x598e0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_iron_container_geometry_points"
+    },
+    {
+      "symbol": "iron_container_display_model_vertex_attribute_2_texcoords!.data:0x599a0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_iron_container_geometry_texcoords"
+    },
+    {
+      "symbol": "iron_container_display_model_vertex_attribute_1_vectors!.data:0x59940",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_iron_container_geometry_vectors"
+    }
+  ]
+}

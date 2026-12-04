@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_01_model_polygons!.data:0x2e49c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_01_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_models_01_vertices!.data:0x2e554",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_knuckles_vs_rouge_chunk_models_01_vertices"
+    }
+  ]
+}

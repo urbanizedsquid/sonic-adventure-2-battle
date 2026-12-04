@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_golem_child_first_chunk_vertices!.data:0xe2538",
+      "format": "asset:Fields_R_u32_u16_u16_A67_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_golem_child_mesh_01_vertices"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_polygons!.data:0xe2bdc",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_meteor_herd_composite_enemy_models_polygons"
+    },
+    {
+      "symbol": "meteor_herd_composite_enemy_models_vertices!.data:0xe2ccc",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_meteor_herd_composite_enemy_models_vertices"
+    }
+  ]
+}

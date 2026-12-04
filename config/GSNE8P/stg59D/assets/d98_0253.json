@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bullet_texture_task_name!.data:0xf9398",
+      "format": "asset:u8:7",
+      "name": "ASSET_shared_bullet_texture_task_name"
+    }
+  ]
+}

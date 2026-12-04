@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_hill_texture_subset_mesh_materials_03!.data:0x6d7cc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_green_hill_hill_texture_subset_mesh_materials_03"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_materials!.data:0x6da1c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_subset_materials"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_mesh_materials!.data:0x6d76c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_texture_subset_mesh_materials"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_mesh_materials_01!.data:0x6d7bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_subset_mesh_materials_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_mesh_materials_02!.data:0x6d7c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_texture_subset_mesh_materials_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_normals!.data:0x6dad4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_green_hill_hill_texture_subset_normals"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_positions_02!.data:0x6da74",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_green_hill_hill_texture_subset_positions_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_mesh_sets_polygon_indices!.data:0x6da30",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_green_hill_hill_texture_subset_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_colors_01!.data:0x6d4bc",
+      "format": "asset:Uint32:72",
+      "name": "ASSET_green_hill_hill_texture_subset_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_display_list!.data:0x6d7e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_hill_texture_subset_display_list"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_display_list_01!.data:0x6d880",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_hill_texture_subset_display_list_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_display_list_02!.data:0x6d900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_hill_texture_subset_display_list_02"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_display_list_03!.data:0x6d960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_hill_texture_subset_display_list_03"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_positions_01!.data:0x6d15c",
+      "format": "asset:NJS_POINT3:72",
+      "name": "ASSET_green_hill_hill_texture_subset_positions_01"
+    },
+    {
+      "symbol": "green_hill_hill_texture_subset_uvs_02!.data:0x6d5dc",
+      "format": "asset:NJS_TEX:84",
+      "name": "ASSET_green_hill_hill_texture_subset_uvs_02"
+    }
+  ]
+}

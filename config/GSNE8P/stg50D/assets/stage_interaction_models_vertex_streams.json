@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_interaction_pickup_uvprogram_one_strip32!.data:0x45830",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_mad_space_2p_interaction_pickup_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "mad_space_2p_upgrade_item_chunk_model_02_polygons!.data:0x45384",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_50_data_45384"
+    },
+    {
+      "symbol": "mad_space_2p_interaction_pickup_vertices_02!.data:0x453b8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_mad_space_2p_interaction_pickup_vertices_02"
+    },
+    {
+      "symbol": "mad_space_2p_upgrade_item_chunk_model_01_polygons!.data:0x4468c",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_lbl_50_data_4468C"
+    },
+    {
+      "symbol": "mad_space_2p_upgrade_item_chunk_model_03_polygons!.data:0x45460",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_lbl_50_data_45460"
+    },
+    {
+      "symbol": "mad_space_2p_interaction_pickup_vertices_01!.data:0x44bbc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_mad_space_2p_interaction_pickup_vertices_01"
+    },
+    {
+      "symbol": "mad_space_2p_interaction_pickup_vertices_03!.data:0x4553c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_mad_space_2p_interaction_pickup_vertices_03"
+    },
+    {
+      "symbol": "mad_space_2p_normal_chunk_bank_01_model_polygons!.data:0x458dc",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_mad_space_2p_normal_chunk_bank_01_model_polygons"
+    }
+  ]
+}

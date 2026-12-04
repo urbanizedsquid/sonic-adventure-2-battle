@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_collision_shapes!.data:0x16a8d4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pyramid_cave_2p_collision_shapes"
+    },
+    {
+      "symbol": "grind_race_e_bultex_text!.data:0x16a904",
+      "format": "asset:u8:9",
+      "name": "ASSET_lbl_54_data_16A904"
+    }
+  ]
+}

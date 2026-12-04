@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_kumi_models_enemy_01_label!.data:0x86e90",
+      "format": "asset:u8:9",
+      "name": "ASSET_shared_kumi_models_enemy_01_label"
+    },
+    {
+      "symbol": "shared_kumi_models_gun01_label!.data:0x88a18",
+      "format": "asset:u8:6",
+      "name": "ASSET_shared_kumi_models_gun01_label"
+    },
+    {
+      "symbol": "shared_kumi_models_gun_logo001_label!.data:0x86e9c",
+      "format": "asset:u8:12",
+      "name": "ASSET_shared_kumi_models_gun_logo001_label"
+    },
+    {
+      "symbol": "shared_kumi_models_gun_num01_label!.data:0x86ea8",
+      "format": "asset:u8:10",
+      "name": "ASSET_shared_kumi_models_gun_num01_label"
+    },
+    {
+      "symbol": "shared_kumi_models_sikake_01_128_label!.data:0x8d148",
+      "format": "asset:u8:14",
+      "name": "ASSET_shared_kumi_models_sikake_01_128_label"
+    }
+  ]
+}

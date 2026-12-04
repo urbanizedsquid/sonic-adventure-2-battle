@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "golem_child_collision_shapes_01!.data:0x113338",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:8",
+      "name": "ASSET_golem_child_collision_shapes_01"
+    },
+    {
+      "symbol": "golem_child_collision_shapes_02!.data:0x11350c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_golem_child_collision_shapes_02"
+    },
+    {
+      "symbol": "golem_child_unsigned_word!.data:0x11356c",
+      "format": "asset:u32",
+      "name": "ASSET_golem_child_unsigned_word"
+    },
+    {
+      "symbol": "final_chase_golem_child_runtime_models_angles!.data:0x1135dc",
+      "format": "asset:Angle:9",
+      "name": "ASSET_final_chase_golem_child_runtime_models_angles"
+    },
+    {
+      "symbol": "final_chase_golem_child_runtime_models_vectors!.data:0x113570",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_final_chase_golem_child_runtime_models_vectors"
+    },
+    {
+      "symbol": "golem_child_points!.data:0x113614",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_golem_child_points"
+    }
+  ]
+}

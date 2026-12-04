@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_angle_keys_39!.data:0xd30f8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_mad_space_scene_angle_keys_39"
+    },
+    {
+      "symbol": "mad_space_scene_angle_keys_40!.data:0xd3128",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_mad_space_scene_angle_keys_40"
+    },
+    {
+      "symbol": "mad_space_scene_shape_01_04!.data:0xd34e4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_01_04"
+    },
+    {
+      "symbol": "mad_space_scene_shape_02_03!.data:0xd3814",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_02_03"
+    },
+    {
+      "symbol": "mad_space_scene_shape_04!.data:0xd31b4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_mad_space_scene_shape_04"
+    }
+  ]
+}

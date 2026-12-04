@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "CameraShakeBounce!.data:0x2b40c",
+      "format": "asset:f32",
+      "name": "ASSET_CameraShakeBounce"
+    },
+    {
+      "symbol": "CameraShakeControllerName!.data:0x2b3f4",
+      "format": "asset:u8:18",
+      "name": "ASSET_CameraShakeControllerName"
+    },
+    {
+      "symbol": "CameraShakeDrag!.data:0x2b408",
+      "format": "asset:f32",
+      "name": "ASSET_CameraShakeDrag"
+    },
+    {
+      "symbol": "CameraShakeImpulseName!.data:0x2b414",
+      "format": "asset:u8:11",
+      "name": "ASSET_CameraShakeImpulseName"
+    },
+    {
+      "symbol": "CameraShakeSpring!.data:0x2b410",
+      "format": "asset:f32",
+      "name": "ASSET_CameraShakeSpring"
+    },
+    {
+      "symbol": "CameraShakeZero!.data:0x2b3e8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_CameraShakeZero"
+    }
+  ]
+}

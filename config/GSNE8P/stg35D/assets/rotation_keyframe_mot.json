@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_rotation_keyframe_motion_byte!.data:0x79668",
+      "format": "asset:u8",
+      "name": "ASSET_cannons_core_eggman_rotation_keyframe_motion_byte"
+    },
+    {
+      "symbol": "cannons_core_eggman_rotation_keyframe_motion_collision_shapes_01!.data:0x79684",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_eggman_rotation_keyframe_motion_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_rotation_keyframe_motion_collision_shapes_02!.data:0x796c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_cannons_core_eggman_rotation_keyframe_motion_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_time_switch_lower_displacement_offset!.data:0x79664",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_35_data_79664"
+    },
+    {
+      "symbol": "cannons_core_eggman_time_switch_collision_radius_squared!.data:0x79670",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_35_data_79670"
+    },
+    {
+      "symbol": "cannons_core_eggman_update_time_switch_tilt_y_increment!.data:0x796b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_35_data_796B8"
+    },
+    {
+      "symbol": "cannons_core_eggman_time_switch_trigger_displacement_fraction!.data:0x796bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_35_data_796BC"
+    },
+    {
+      "symbol": "cannons_core_eggman_time_switch_running!.data:0x7966c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_35_data_7966C"
+    },
+    {
+      "symbol": "cannons_core_eggman_time_switch_warning_volume!.data:0x796b4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_35_data_796B4"
+    },
+    {
+      "symbol": "cannons_core_eggman_rotation_keyframe_motion_angle_keys_01!.data:0x77810",
+      "format": "asset:NJS_MKEY_A:240",
+      "name": "ASSET_cannons_core_eggman_rotation_keyframe_motion_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_rotation_keyframe_motion_angle_keys_02!.data:0x78710",
+      "format": "asset:NJS_MKEY_A:240",
+      "name": "ASSET_cannons_core_eggman_rotation_keyframe_motion_angle_keys_02"
+    }
+  ]
+}

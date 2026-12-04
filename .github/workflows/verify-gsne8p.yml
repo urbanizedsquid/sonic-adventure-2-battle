@@ -1,0 +1,48 @@
+name: Verify GSNE8P
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main'
+    runs-on: [self-hosted, windows, x64, sa2b-iso]
+    timeout-minutes: 60
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+
+      - name: Build and verify the retail outputs and source provenance
+        run: |
+          if (-not $env:SA2B_CI_ISO -or -not (Test-Path -LiteralPath $env:SA2B_CI_ISO -PathType Leaf)) {
+            throw 'Set SA2B_CI_ISO on the runner to a local GSNE8P disc image.'
+          }
+          python build.py --disc "$env:SA2B_CI_ISO"
+          exit $LASTEXITCODE
+
+      - name: Verify stock progress
+        run: |
+          @'
+          import json
+          from pathlib import Path
+          import subprocess
+
+          from build import ninja_command
+
+          subprocess.run([ninja_command(), 'progress'], check=True)
+          measures = json.loads(Path('build/GSNE8P/report.json').read_bytes())['measures']
+          totals = {'code': 24443580, 'data': 83563510, 'functions': 69769}
+          for name, expected in totals.items():
+              matched = int(measures[f'matched_{name}'])
+              total = int(measures[f'total_{name}'])
+              if matched != total or total != expected:
+                  raise SystemExit(f'{name}: matched {matched} of {total}, expected {expected}')
+          '@ | python -
+          exit $LASTEXITCODE

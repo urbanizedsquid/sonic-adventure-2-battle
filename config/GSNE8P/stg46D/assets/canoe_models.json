@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_materials_06!.data:0x3a08",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_materials_06"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_materials_01!.data:0x3998",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_materials_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_materials_02!.data:0x39e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_materials_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_materials_03!.data:0x39f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_materials_03"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_materials_04!.data:0x39f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_materials_04"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_materials_05!.data:0x3a00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_materials_05"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list!.data:0x3a20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_01!.data:0x3a80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_02!.data:0x3ae0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_03!.data:0x3b20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_04!.data:0x3bc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_05!.data:0x3c00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_06!.data:0x3c40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_07!.data:0x3cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_01_vertex_arrays_colors_01!.data:0x3594",
+      "format": "asset:Uint32:75",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_02_materials!.data:0x3da4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_02_materials"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_02_normals!.data:0x4198",
+      "format": "asset:NJS_VECTOR:49",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_02_normals"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_02_positions!.data:0x3f4c",
+      "format": "asset:NJS_POINT3:49",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_02_positions"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_positions!.data:0x3210",
+      "format": "asset:NJS_POINT3:75",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_positions"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_model_mesh_sets_polygon_indices!.data:0x3db8",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_canoe_models_uvs!.data:0x36c0",
+      "format": "asset:NJS_TEX:166",
+      "name": "ASSET_dry_lagoon_2p_canoe_models_uvs"
+    }
+  ]
+}

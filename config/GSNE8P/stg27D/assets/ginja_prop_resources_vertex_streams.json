@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_ginja_prop_resources_points_1!.data:0x67474",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_lost_colony_ginja_prop_resources_points_1"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_points_2!.data:0x678ec",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_lost_colony_ginja_prop_resources_points_2"
+    }
+  ]
+}

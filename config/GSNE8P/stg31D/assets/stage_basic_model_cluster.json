@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_lighting_values!.data:0x8210c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_lighting_values"
+    },
+    {
+      "symbol": "green_hill_backdrop_single_model_v_scroll_rate!.data:0x821b8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_31_data_821B8"
+    },
+    {
+      "symbol": "green_hill_backdrop_shared_v_scroll_rate!.data:0x821bc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_31_data_821BC"
+    },
+    {
+      "symbol": "green_hill_camera_backdrop_yaw_step!.data:0x821c0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_31_data_821C0"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_02_materials!.data:0x81e7c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_02_materials"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_01_model_mesh_sets_polygon_indices!.data:0x81c40",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_01_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_02_model_mesh_sets_polygon_indices!.data:0x81e90",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_02_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_01_normals!.data:0x81d50",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_01_normals"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_01_positions!.data:0x81c84",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_01_positions"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_02_normals!.data:0x81fbc",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_02_normals"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_02_positions!.data:0x81ee4",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_02_positions"
+    }
+  ]
+}

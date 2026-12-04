@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "arm_callbacks_parts_spin_damping!.data:0xc37b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37B8"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformFragmentTrailSize!.data:0xc37d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37D4"
+    },
+    {
+      "symbol": "egg_golem_ashiba_impact_sound!.data:0xc373c",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_ashiba_impact_sound"
+    },
+    {
+      "symbol": "egg_golem_ashiba_impact_time!.data:0xc37b4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_ashiba_impact_time"
+    },
+    {
+      "symbol": "egg_golem_ashiba_lift_ticks!.data:0xc3738",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_ashiba_lift_ticks"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformFragmentChance!.data:0xc37d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37D0"
+    },
+    {
+      "symbol": "egg_golem_ashiba_shake_time!.data:0xc37a4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_ashiba_shake_time"
+    },
+    {
+      "symbol": "egg_golem_ashiba_spin_x!.data:0xc379c",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_ashiba_spin_x"
+    },
+    {
+      "symbol": "egg_golem_ashiba_spin_z!.data:0xc37a0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_ashiba_spin_z"
+    },
+    {
+      "symbol": "egg_golem_object_ashiba_exec_text!.data:0xc377c",
+      "format": "asset:u8:17",
+      "name": "ASSET_egg_golem_object_ashiba_exec_text"
+    },
+    {
+      "symbol": "egg_golem_parts_lifetime!.data:0xc37c0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_parts_lifetime"
+    },
+    {
+      "symbol": "egg_golem_parts_spin!.data:0xc37bc",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_parts_spin"
+    },
+    {
+      "symbol": "arm_callbacks_parts_fade!.data:0xc37c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37C4"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformFragmentSize!.data:0xc37cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37CC"
+    },
+    {
+      "symbol": "arm_callbacks_parts_speed!.data:0xc37c8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37C8"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformKickX!.data:0xc3790",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C3790"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformKickZ!.data:0xc3798",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C3798"
+    },
+    {
+      "symbol": "egg_golem_start_ashiba_shake_float_one!.data:0xc3794",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_start_ashiba_shake_float_one"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformImpactStrength!.data:0xc37b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37B0"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformDamping!.data:0xc37a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37A8"
+    },
+    {
+      "symbol": "eggGolemSonicPlatformSpring!.data:0xc37ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_C37AC"
+    }
+  ]
+}

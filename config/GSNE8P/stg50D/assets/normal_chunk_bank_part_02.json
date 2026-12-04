@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_stage_trigger_actions_characters!.data:0x5a2ce",
+      "format": "asset:s8",
+      "name": "ASSET_mad_space_2p_stage_trigger_actions_characters"
+    },
+    {
+      "symbol": "mad_space_2p_trigger_actions!.data:0x5a2b8",
+      "format": "asset:short:11",
+      "name": "ASSET_lbl_50_data_5A2B8"
+    }
+  ]
+}

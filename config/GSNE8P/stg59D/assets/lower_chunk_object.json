@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_lower_chunk_object_model_polygon_commands!.data:0x24dc0",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_death_chamber_2p_lower_chunk_object_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_lower_chunk_object_vertex_commands!.data:0x24ec0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_death_chamber_2p_lower_chunk_object_vertex_commands"
+    }
+  ]
+}

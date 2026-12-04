@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "SandOcean2pSmokeEffectVectors_01!.rodata:0xaec",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_SandOcean2pSmokeEffectVectors_01"
+    },
+    {
+      "symbol": "SandOcean2pSmokeEffectVectors_02!.rodata:0xaf8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_SandOcean2pSmokeEffectVectors_02"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_vector_keys_01!.data:0xb6024",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_vector_keys_02!.data:0xb6044",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_01_vertices!.data:0xb4948",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_02_model_polygons!.data:0xb4be4",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_02_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_02_vertices!.data:0xb4d18",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_03_model_polygons!.data:0xb4fb4",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_03_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_03_vertices!.data:0xb5228",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_03_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_04_model_polygons!.data:0xb55e4",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_04_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_04_vertices!.data:0xb56f8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_04_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_05_model_polygons!.data:0xb58d4",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_05_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_05_vertices!.data:0xb59dc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_05_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_textured_ground_enemy_chunk_model_03_polygon_commands!.data:0xb5bb8",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_50_data_B5BB8"
+    },
+    {
+      "symbol": "mad_space_2p_ground_enemy_mode_4_models_vertices!.data:0xb5d28",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_mad_space_2p_ground_enemy_mode_4_models_vertices"
+    }
+  ]
+}

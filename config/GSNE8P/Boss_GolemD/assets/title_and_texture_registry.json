@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_title_and_texture_registry_glyph_records_1!.data:0x38",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_Z2_E:12",
+      "name": "ASSET_egg_golem_title_and_texture_registry_glyph_records_1"
+    },
+    {
+      "symbol": "egg_golem_title_and_texture_registry_glyph_records_2!.data:0xf8",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_Z2_E:9",
+      "name": "ASSET_egg_golem_title_and_texture_registry_glyph_records_2"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "ObjectEyeExecTaskName!.data:0x542bc",
+      "format": "asset:u8:14",
+      "name": "ASSET_ObjectEyeExecTaskName"
+    },
+    {
+      "symbol": "egg_quarters_laser_models_collision_shapes!.data:0x5425c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_egg_quarters_laser_models_collision_shapes"
+    },
+    {
+      "symbol": "eggquater_object_eye_float_value!.data:0x54218",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_54218"
+    },
+    {
+      "symbol": "eggquater_object_eye_float_value_2!.data:0x5421c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_5421C"
+    },
+    {
+      "symbol": "egg_quarters_laser_models_signed_words_1!.data:0x54220",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_laser_models_signed_words_1"
+    },
+    {
+      "symbol": "egg_quarters_laser_models_signed_words_2!.data:0x542cc",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_laser_models_signed_words_2"
+    },
+    {
+      "symbol": "egg_quarters_laser_models_chunk_model_1_polygons!.data:0x537e4",
+      "format": "asset:Sint16:470",
+      "name": "ASSET_egg_quarters_laser_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_quarters_laser_models_chunk_model_1_vertices!.data:0x53b90",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_egg_quarters_laser_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_quarters_laser_models_chunk_model_2_polygons!.data:0x54118",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_egg_quarters_laser_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "egg_quarters_laser_models_chunk_model_2_vertices!.data:0x54168",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_egg_quarters_laser_models_chunk_model_2_vertices"
+    }
+  ]
+}

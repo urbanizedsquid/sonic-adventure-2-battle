@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_2p_enemy_uni_release_textures_data!.data:0x11d1d0",
+      "format": "asset:Fields_R_u32_u16_u16_A46_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_golem_scene_models_mesh_01_model_vertices"
+    },
+    {
+      "symbol": "deathchamber_2p_enemy_uni_release_textures_halfwords_2!.data:0x11d67c",
+      "format": "asset:Sint16:306",
+      "name": "ASSET_golem_scene_models_mesh_02_model_polygons"
+    }
+  ]
+}

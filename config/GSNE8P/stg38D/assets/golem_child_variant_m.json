@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_golem_child_variant_models_polygons_02!.data:0x126b8c",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_knuckles_golem_child_variant_models_polygons_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_golem_child_variant_models_vertices_01!.data:0x126788",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_knuckles_golem_child_variant_models_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_golem_child_variant_models_vertices_02!.data:0x126c7c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_golem_child_variant_models_vertices_02"
+    }
+  ]
+}

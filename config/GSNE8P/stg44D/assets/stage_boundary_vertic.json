@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_normals_05!.data:0x5bf64",
+      "format": "asset:NJS_VECTOR:13",
+      "name": "ASSET_mad_space_scene_normals_05"
+    },
+    {
+      "symbol": "mad_space_scene_positions_72!.data:0x5bec8",
+      "format": "asset:NJS_POINT3:13",
+      "name": "ASSET_mad_space_scene_positions_72"
+    }
+  ]
+}

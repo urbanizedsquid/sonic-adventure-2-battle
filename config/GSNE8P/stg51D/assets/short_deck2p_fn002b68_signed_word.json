@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ShortDeck2pFn002b68SignedWord!.data:0x13e78",
+      "format": "asset:s32",
+      "name": "ASSET_ShortDeck2pFn002b68SignedWord"
+    },
+    {
+      "symbol": "ShortDeck2pFn002b68UnsignedWord!.data:0x13e7c",
+      "format": "asset:u32",
+      "name": "ASSET_ShortDeck2pFn002b68UnsignedWord"
+    }
+  ]
+}

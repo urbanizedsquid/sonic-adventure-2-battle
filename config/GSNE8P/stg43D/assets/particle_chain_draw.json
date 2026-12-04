@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ParticleChainOpacityScale!.rodata:0x13e4",
+      "format": "asset:f32",
+      "name": "ASSET_CosmicWallParticleChainOpacity"
+    },
+    {
+      "symbol": "ParticleChainPointSize!.rodata:0x13e0",
+      "format": "asset:f32",
+      "name": "ASSET_CosmicWallParticleChainSize"
+    }
+  ]
+}

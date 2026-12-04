@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_04!.data:0xc14",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_04"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_collision_shapes!.data:0x1034",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_collision_shapes"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials!.data:0xbac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_01!.data:0xbfc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_02!.data:0xc04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_03!.data:0xc0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_transparent_mesh_sets_display_list!.data:0xfa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_transparent_mesh_sets_mesh_materials!.data:0xf50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list!.data:0xc20",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_01!.data:0xd60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_02!.data:0xdc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_03!.data:0xde0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_04!.data:0xe60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_vertex_arrays_colors_01!.data:0x6f8",
+      "format": "asset:Uint32:133",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_vertex_arrays_positions!.data:0xbc",
+      "format": "asset:NJS_POINT3:133",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_wall_geometry_and_collision_vertex_arrays_uvs_02!.data:0x90c",
+      "format": "asset:NJS_TEX:152",
+      "name": "ASSET_short_deck_2p_wall_geometry_and_collision_vertex_arrays_uvs_02"
+    }
+  ]
+}

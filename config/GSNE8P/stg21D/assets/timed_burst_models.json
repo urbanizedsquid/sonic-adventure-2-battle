@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_timed_burst_models_uv_program!.data:0xbc59c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_sand_ocean_timed_burst_models_uv_program"
+    },
+    {
+      "symbol": "final_rush_timed_burst_halfwords!.data:0xbc190",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_lbl_30_data_10AAC8"
+    },
+    {
+      "symbol": "shared_timed_burst_models_signed_halfwords_7!.data:0xbb0a0",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_shared_timed_burst_models_signed_halfwords_7"
+    },
+    {
+      "symbol": "TimedBurstModel_vertex_commands!.data:0xbb71c",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_shared_timed_burst_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "shared_timed_burst_models_chunk_models_vertex_commands!.data:0xbc278",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_shared_timed_burst_models_vertex_commands_copy_2"
+    }
+  ]
+}

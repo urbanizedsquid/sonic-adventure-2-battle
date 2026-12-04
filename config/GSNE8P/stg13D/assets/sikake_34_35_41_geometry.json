@@ -1,0 +1,339 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_1_model_polygons!.data:0x23b73c",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_1_model_vertices!.data:0x23b8b8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_2_model_polygons!.data:0x23ba64",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_2_model_vertices!.data:0x23bc14",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_3_model_polygons!.data:0x23bdf0",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_3_model_vertices!.data:0x23bf6c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_4_model_polygons!.data:0x23c118",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_4_model_vertices!.data:0x23c2c8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_5_model_polygons!.data:0x23c4a4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_5_model_vertices!.data:0x23c500",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_6_model_polygons!.data:0x23c64c",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_6_model_vertices!.data:0x23c714",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_7_model_polygons!.data:0x23c878",
+      "format": "asset:Sint16:548",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_7_model_vertices!.data:0x23ccc0",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_8_model_polygons!.data:0x23d0dc",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_8_model_vertices!.data:0x23d1f0",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_9_model_polygons!.data:0x23d3e4",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_chunk_object_9_model_vertices!.data:0x23d568",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_1_model_vertex_arrays_1_components!.data:0x23d7d4",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_1_model_vertex_arrays_2_components!.data:0x23d87c",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_1_model_vertex_arrays_3_components!.data:0x23d924",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_1_1_materials!.data:0x23da3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_1_1_display_list!.data:0x23daa0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_2_model_vertex_arrays_1_components!.data:0x23dbec",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_2_model_vertex_arrays_2_components!.data:0x23dcac",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_2_model_vertex_arrays_3_components!.data:0x23dd6c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_2_1_materials!.data:0x23dea4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_2_1_display_list!.data:0x23df00",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_3_model_vertex_arrays_1_components!.data:0x23e06c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_3_model_vertex_arrays_2_components!.data:0x23e114",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_3_model_vertex_arrays_3_components!.data:0x23e1bc",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_3_1_materials!.data:0x23e2d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_3_1_display_list!.data:0x23e340",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_4_model_vertex_arrays_1_components!.data:0x23e48c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_4_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_4_model_vertex_arrays_2_components!.data:0x23e54c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_4_model_vertex_arrays_3_components!.data:0x23e60c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_4_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_4_1_materials!.data:0x23e744",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_4_1_display_list!.data:0x23e7a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_5_model_vertex_arrays_1_components!.data:0x23e90c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_5_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_5_model_vertex_arrays_2_components!.data:0x23e984",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_5_model_vertex_arrays_3_components!.data:0x23e9fc",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_5_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_5_1_materials!.data:0x23ea64",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_5_1_display_list!.data:0x23eac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_6_model_vertex_arrays_1_components!.data:0x23eb6c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_6_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_6_model_vertex_arrays_2_components!.data:0x23ebf0",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_6_model_vertex_arrays_3_components!.data:0x23ec74",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_6_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_6_1_materials!.data:0x23ed1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_6_1_display_list!.data:0x23ed80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_7_model_vertex_arrays_1_components!.data:0x23ee4c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_7_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_7_model_vertex_arrays_2_components!.data:0x23f02c",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_7_model_vertex_arrays_3_components!.data:0x23f20c",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_7_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_7_1_materials!.data:0x23f4c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_7_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_7_2_materials!.data:0x23f514",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_7_2_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_7_3_materials!.data:0x23f524",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_7_3_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_7_1_display_list!.data:0x23f540",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_7_2_display_list!.data:0x23f5c0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_7_3_display_list!.data:0x23f700",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_7_3_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_8_model_vertex_arrays_1_components!.data:0x23f82c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_8_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_8_model_vertex_arrays_2_components!.data:0x23f8f8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_8_model_vertex_arrays_3_components!.data:0x23f9c4",
+      "format": "asset:NJS_TEX:39",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_8_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_8_1_materials!.data:0x23faa0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_8_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_8_1_display_list!.data:0x23fb00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_9_model_vertex_arrays_1_components!.data:0x23fc0c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_9_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_9_model_vertex_arrays_2_components!.data:0x23fd14",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_object_9_model_vertex_arrays_3_components!.data:0x23fe1c",
+      "format": "asset:NJS_TEX:57",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_object_9_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_9_1_materials!.data:0x23ff40",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_9_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_34_35_41_geometry_meshes_9_1_display_list!.data:0x23ffa0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_city_escape_sikake_34_35_41_geometry_meshes_9_1_display_list"
+    }
+  ]
+}

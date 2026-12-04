@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_vector_motion_tertiary_polygons!.data:0x1baef4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_vector_motion_tertiary_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_chain_enemy_vector_motion_tertiary_vertices!.data:0x1baf5c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A8_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_chain_enemy_vector_motion_tertiary_vertices"
+    }
+  ]
+}

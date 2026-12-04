@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alGbaChaoTypePalettes!.rodata:0xe18",
+      "format": "asset:u16:64",
+      "name": "ASSET_alGbaChaoTypePalettes"
+    }
+  ]
+}

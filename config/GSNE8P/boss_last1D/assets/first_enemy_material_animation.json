@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_first_enemy_material_animation_model_uv_program!.data:0xfde10",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_boss_last1_first_enemy_material_animation_model_uv_program"
+    },
+    {
+      "symbol": "boss_last1_first_enemy_material_animation_model_polygons!.data:0xfdeac",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_boss_last1_first_enemy_material_animation_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_first_enemy_material_animation_model_vertices!.data:0xfe010",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_boss_last1_first_enemy_material_animation_model_vertices"
+    },
+    {
+      "symbol": "boss_last1_scene_22_model_polygons!.data:0xfe2ac",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_boss_last1_scene_22_model_polygons"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_polygons_1!.data:0x10d3d8",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_polygons_1"
+    },
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_vertices_1!.data:0x10d638",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_vertices_1"
+    },
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_polygons_2!.data:0x10da54",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_polygons_2"
+    },
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_vertices_2!.data:0x10db78",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_vertices_2"
+    },
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_polygons_3!.data:0x10dd0c",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_polygons_3"
+    },
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_vertices_3!.data:0x10de48",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_vertices_3"
+    },
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_polygons_4!.data:0x10e06c",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_polygons_4"
+    },
+    {
+      "symbol": "egg_quarters_kyoko_model_variants_vertices_4!.data:0x10e1b4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_egg_quarters_kyoko_model_variants_vertices_4"
+    }
+  ]
+}

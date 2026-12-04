@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_upgrade_item_models_signed_halfwords_1!.data:0xdda74",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_egg_golem_eggman_upgrade_item_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_upgrade_item_models_vertex_commands_1!.data:0xddfa4",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_egg_golem_eggman_upgrade_item_models_vertex_commands_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_upgrade_item_models_signed_halfwords_2!.data:0xde76c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_golem_eggman_upgrade_item_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_upgrade_item_models_vertex_commands_2!.data:0xde7a0",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_egg_golem_eggman_upgrade_item_models_vertex_commands_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_upgrade_item_models_signed_halfwords_3!.data:0xde848",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_egg_golem_eggman_upgrade_item_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "egg_golem_eggman_upgrade_item_models_vertex_commands_3!.data:0xde924",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_egg_golem_eggman_upgrade_item_models_vertex_commands_3"
+    }
+  ]
+}

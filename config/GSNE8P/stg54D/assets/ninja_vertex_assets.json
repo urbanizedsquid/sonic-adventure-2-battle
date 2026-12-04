@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "grind_race_savepoint_negative_yaw_chunk_model_polygon_commands!.data:0x161214",
+      "format": "asset:Sint16:396",
+      "name": "ASSET_lbl_54_data_161214"
+    },
+    {
+      "symbol": "grind_race_savepoint_positive_yaw_chunk_model_polygon_commands!.data:0x1619a8",
+      "format": "asset:Sint16:396",
+      "name": "ASSET_lbl_54_data_1619A8"
+    },
+    {
+      "symbol": "grind_race_savepoint_body_chunk_model_polygon_commands!.data:0x16213c",
+      "format": "asset:Sint16:846",
+      "name": "ASSET_lbl_54_data_16213C"
+    },
+    {
+      "symbol": "grind_race_ninja_vertex_halfwords!.data:0x162fac",
+      "format": "asset:s16:308",
+      "name": "ASSET_lbl_54_data_162FAC"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ninja_vertex_vertices_01!.data:0x16152c",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_pyramid_cave_2p_ninja_vertex_vertices_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ninja_vertex_vertices_02!.data:0x161cc0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_pyramid_cave_2p_ninja_vertex_vertices_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_ninja_vertex_vertices_03!.data:0x1627d8",
+      "format": "asset:CnkNormalStream82",
+      "name": "ASSET_pyramid_cave_2p_ninja_vertex_vertices_03"
+    }
+  ]
+}

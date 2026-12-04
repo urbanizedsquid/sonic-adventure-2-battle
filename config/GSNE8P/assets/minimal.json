@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "minimalCounterPolygons!.data:0x80195198",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A16_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A15_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A15_R_u16_A2_s16_E_E_R_s16_A16_R_u16_A2_s16_E_E_R_s16_A16_R_u16_A2_s16_E_E_R_s16_A16_R_u16_A2_s16_E_E_R_s16_A16_R_u16_A2_s16_E_E_R_s16_A16_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_minimalCounterPolygons"
+    },
+    {
+      "symbol": "minimalArchiveFormat!.rodata:0x8017428c",
+      "format": "asset:u8:15",
+      "name": "ASSET_minimalArchiveFormat"
+    },
+    {
+      "symbol": "minimalArchiveKeyARA!.sdata2:0x803aeb38",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyARA"
+    },
+    {
+      "symbol": "minimalArchiveKeyBATMAN!.sdata2:0x803aeb48",
+      "format": "asset:u8:7",
+      "name": "ASSET_minimalArchiveKeyBATMAN"
+    },
+    {
+      "symbol": "minimalArchiveKeyBONE!.sdata2:0x803aeb40",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyBONE"
+    },
+    {
+      "symbol": "minimalArchiveKeyCHIT!.sdata2:0x803aeaf8",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyCHIT"
+    },
+    {
+      "symbol": "minimalArchiveKeyDRA!.sdata2:0x803aeb50",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyDRA"
+    },
+    {
+      "symbol": "minimalArchiveKeyGOMA!.sdata2:0x803aeae4",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyGOMA"
+    },
+    {
+      "symbol": "minimalArchiveKeyGORI!.sdata2:0x803aeb14",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyGORI"
+    },
+    {
+      "symbol": "minimalArchiveKeyHAN!.sdata2:0x803aeb3c",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyHAN"
+    },
+    {
+      "symbol": "minimalArchiveKeyINO!.sdata2:0x803aeb00",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyINO"
+    },
+    {
+      "symbol": "minimalArchiveKeyKON!.sdata2:0x803aeb28",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyKON"
+    },
+    {
+      "symbol": "minimalArchiveKeyKUJA!.sdata2:0x803aeb1c",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyKUJA"
+    },
+    {
+      "symbol": "minimalArchiveKeyKUMA!.sdata2:0x803aeb04",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyKUMA"
+    },
+    {
+      "symbol": "minimalArchiveKeyOUM!.sdata2:0x803aeb24",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyOUM"
+    },
+    {
+      "symbol": "minimalArchiveKeyPEN!.sdata2:0x803aeae0",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyPEN"
+    },
+    {
+      "symbol": "minimalArchiveKeyPHEN!.sdata2:0x803aeb58",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyPHEN"
+    },
+    {
+      "symbol": "minimalArchiveKeyRAKO!.sdata2:0x803aeaec",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyRAKO"
+    },
+    {
+      "symbol": "minimalArchiveKeySHEP!.sdata2:0x803aeb30",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeySHEP"
+    },
+    {
+      "symbol": "minimalArchiveKeySKA!.sdata2:0x803aeb2c",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeySKA"
+    },
+    {
+      "symbol": "minimalArchiveKeyTORA!.sdata2:0x803aeb0c",
+      "format": "asset:u8:5",
+      "name": "ASSET_minimalArchiveKeyTORA"
+    },
+    {
+      "symbol": "minimalArchiveKeyUNI!.sdata2:0x803aeb54",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyUNI"
+    },
+    {
+      "symbol": "minimalArchiveKeyUSA!.sdata2:0x803aeaf4",
+      "format": "asset:u8:4",
+      "name": "ASSET_minimalArchiveKeyUSA"
+    },
+    {
+      "symbol": "minimalCaptureTaskName!.rodata:0x8017429c",
+      "format": "asset:u8:26",
+      "name": "ASSET_minimalCaptureTaskName"
+    },
+    {
+      "symbol": "minimalCollisionInfo!.rodata:0x80174238",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_minimalCollisionInfo"
+    },
+    {
+      "symbol": "minimalCounterTaskName!.rodata:0x801742b8",
+      "format": "asset:u8:23",
+      "name": "ASSET_minimalCounterTaskName"
+    },
+    {
+      "symbol": "minimalSpriteAnim!.rodata:0x80174268",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_minimalSpriteAnim"
+    },
+    {
+      "symbol": "minimalTaskName!.rodata:0x8017427c",
+      "format": "asset:u8:13",
+      "name": "ASSET_minimalTaskName"
+    },
+    {
+      "symbol": "minimalLandCollisionSearchRadius!.sdata2:0x803aeba8",
+      "format": "asset:f32",
+      "name": "ASSET_minimalLandCollisionSearchRadius"
+    },
+    {
+      "symbol": "minimalCaptureRadiusSquaredMode6!.sdata2:0x803aeb9c",
+      "format": "asset:f32",
+      "name": "ASSET_minimalCaptureRadiusSquaredMode6"
+    },
+    {
+      "symbol": "minimalCaptureRadiusSquaredMode7!.sdata2:0x803aeb90",
+      "format": "asset:f32",
+      "name": "ASSET_minimalCaptureRadiusSquaredMode7"
+    },
+    {
+      "symbol": "minimalCaptureCeilingMode6!.sdata2:0x803aeba0",
+      "format": "asset:f32",
+      "name": "ASSET_minimalCaptureCeilingMode6"
+    },
+    {
+      "symbol": "minimalCaptureCeilingMode7!.sdata2:0x803aeb98",
+      "format": "asset:f32",
+      "name": "ASSET_minimalCaptureCeilingMode7"
+    },
+    {
+      "symbol": "minimalDefaultCaptureRadiusSquared!.sdata2:0x803aeba4",
+      "format": "asset:f32",
+      "name": "ASSET_minimalDefaultCaptureRadiusSquared"
+    },
+    {
+      "symbol": "minimalFlutterVerticalDrift!.sdata2:0x803aebac",
+      "format": "asset:f32",
+      "name": "ASSET_minimalFlutterVerticalDrift"
+    },
+    {
+      "symbol": "minimalCaptureLowerHeight!.sdata2:0x803aeb94",
+      "format": "asset:f32",
+      "name": "ASSET_minimalCaptureLowerHeight"
+    },
+    {
+      "symbol": "minimalNumberDisplayScale!.sdata2:0x803aeb8c",
+      "format": "asset:f32",
+      "name": "ASSET_minimalNumberDisplayScale"
+    },
+    {
+      "symbol": "minimal_vertex_list!.data:0x801954e0",
+      "format": "asset:Fields_R_u32_u32_A58_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_minimal_vertex_list"
+    }
+  ]
+}

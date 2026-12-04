@@ -1,0 +1,65 @@
+#if defined(FRAGMENT_COLLAPSE_SETTINGS_SCOPED_BINDINGS)
+#define shared_sikake_17_models_texture_list_1 weapons_bed_2p_render_objects_texture_list_1
+#define shared_sikake_17_models_texture_list_2 weapons_bed_2p_render_objects_texture_list_2
+#define shared_sikake_17_models_texture_list_3 weapons_bed_2p_render_objects_texture_list_3
+#define shared_sikake_17_models_chunk_model_1 weapons_bed_2p_render_objects_chunk_model_1
+#define shared_sikake_17_models_chunk_model_2 weapons_bed_2p_render_objects_chunk_model_2
+#define shared_sikake_17_models_chunk_model_3 weapons_bed_2p_render_objects_chunk_model_3
+#define FinalRushFragmentCollapseTextureListPointers weapons_bed_2p_fragment_collapse_settings_texture_list_table
+#elif defined(STG36_CANNONS_CORE_TAILS_FRAGMENT_COLLAPSE_SETTINGS_SCOPED_BINDINGS)
+#define weapons_bed_2p_render_objects_texture_list_1 shared_sikake_17_models_texture_list_1
+#define weapons_bed_2p_render_objects_texture_list_2 shared_sikake_17_models_texture_list_2
+#define weapons_bed_2p_render_objects_texture_list_3 shared_sikake_17_models_texture_list_3
+#define weapons_bed_2p_render_objects_chunk_model_1 shared_sikake_17_models_chunk_model_1
+#define weapons_bed_2p_render_objects_chunk_model_2 shared_sikake_17_models_chunk_model_2
+#define weapons_bed_2p_render_objects_chunk_model_3 shared_sikake_17_models_chunk_model_3
+#define weapons_bed_2p_fragment_collapse_settings_texture_list_table stg36_object_texture_groups_pointer_table_07
+#define shared_sikake_17_models_texture_list_1 weapons_bed_2p_render_objects_texture_list_1
+#define shared_sikake_17_models_texture_list_2 weapons_bed_2p_render_objects_texture_list_2
+#define shared_sikake_17_models_texture_list_3 weapons_bed_2p_render_objects_texture_list_3
+#define shared_sikake_17_models_chunk_model_1 weapons_bed_2p_render_objects_chunk_model_1
+#define shared_sikake_17_models_chunk_model_2 weapons_bed_2p_render_objects_chunk_model_2
+#define shared_sikake_17_models_chunk_model_3 weapons_bed_2p_render_objects_chunk_model_3
+#define FinalRushFragmentCollapseTextureListPointers weapons_bed_2p_fragment_collapse_settings_texture_list_table
+#endif
+
+#include "assets/stg30D/fragment_collapse_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#include "common/fragment_collapse.h"
+
+extern NJS_TEXLIST FragmentCollapseTextures;
+extern NJS_TEXLIST shared_sikake_17_models_texture_list_1;
+extern NJS_TEXLIST shared_sikake_17_models_texture_list_2;
+extern NJS_TEXLIST shared_sikake_17_models_texture_list_3;
+extern NJS_CNK_MODEL shared_sikake_17_models_chunk_model_1;
+extern NJS_CNK_MODEL shared_sikake_17_models_chunk_model_2;
+extern NJS_CNK_MODEL shared_sikake_17_models_chunk_model_3;
+
+NJS_TEXLIST *FinalRushFragmentCollapseTextureListPointers[5] = {
+#include "assets/stg30D/FinalRushFragmentCollapseTextureListPointers.inc"
+    FinalRushFragmentCollapseTextureListPointers_fields_0(&FragmentCollapseTextures, &shared_sikake_17_models_texture_list_1, &shared_sikake_17_models_texture_list_2, &shared_sikake_17_models_texture_list_3),
+};
+
+FragmentCollapseSpec fragmentCollapseSpecs[3] = {
+#include "assets/stg30D/F030_specs.inc"
+    { F030_specs_fields_0(&shared_sikake_17_models_texture_list_1, &shared_sikake_17_models_chunk_model_1) },
+    { F030_specs_fields_1(&shared_sikake_17_models_texture_list_2, &shared_sikake_17_models_chunk_model_2) },
+    { F030_specs_fields_2(&shared_sikake_17_models_texture_list_3, &shared_sikake_17_models_chunk_model_3) },
+};
+
+FragmentCollapseRenderInfo fragmentCollapseVisuals[4] = {
+#include "assets/stg30D/F030_visuals.inc"
+    { F030_visuals_fields_0(&FragmentCollapseTextures, NULL) },
+    { F030_visuals_fields_1(&shared_sikake_17_models_texture_list_1, NULL) },
+    { F030_visuals_fields_2(&shared_sikake_17_models_texture_list_2, NULL) },
+    { F030_visuals_fields_3(&shared_sikake_17_models_texture_list_3, NULL) },
+};
+
+CCL_INFO fragmentCollapseCollisionShapes[1] = {
+ASSET_fragmentCollapseCollisionShapes
+};

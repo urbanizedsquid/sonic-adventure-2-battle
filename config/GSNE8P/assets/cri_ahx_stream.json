@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ahx_window_storage!.data:0x801da570",
+      "format": "asset:Fields_R_A544_f32_E",
+      "name": "ASSET_ahx_window_storage"
+    },
+    {
+      "symbol": "criAhxVersionString!.rodata:0x80177e68",
+      "format": "asset:u8:45",
+      "name": "ASSET_criAhxVersionString"
+    }
+  ]
+}

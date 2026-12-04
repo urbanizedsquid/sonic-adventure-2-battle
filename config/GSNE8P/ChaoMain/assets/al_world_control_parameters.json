@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "ALW_ControlTaskName!.rodata:0x8218",
+      "format": "asset:u8:12",
+      "name": "ASSET_ALW_ControlTaskName"
+    },
+    {
+      "symbol": "chaoObakeHeadSpawnBaseChance!.rodata:0x822c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_822C"
+    },
+    {
+      "symbol": "chaoWorldLightPositionScale!.rodata:0x8224",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8224"
+    },
+    {
+      "symbol": "chaoObakeHeadSpawnHeadingAngleScale!.rodata:0x823c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_823C"
+    },
+    {
+      "symbol": "alw_control_velocity_y!.rodata:0x8238",
+      "format": "asset:f32",
+      "name": "ASSET_alw_control_velocity_y"
+    },
+    {
+      "symbol": "chaoObakeHeadSpawnHeadingRange!.rodata:0x8240",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8240"
+    },
+    {
+      "symbol": "chaoWorldControlRandUnitScale!.rodata:0x8228",
+      "format": "asset:f32",
+      "name": "ASSET_chaoWorldControlRandUnitScale"
+    },
+    {
+      "symbol": "alw_control_float_two!.rodata:0x8230",
+      "format": "asset:f32",
+      "name": "ASSET_alw_control_float_two"
+    },
+    {
+      "symbol": "alw_control_float_zero!.rodata:0x8234",
+      "format": "asset:f32",
+      "name": "ASSET_alw_control_float_zero"
+    },
+    {
+      "symbol": "alw_control_vector_one_10_minus_one!.rodata:0x820c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_alw_control_vector_one_10_minus_one"
+    },
+    {
+      "symbol": "nbMaxEntry!.rodata:0x81e0",
+      "format": "asset:u32:11",
+      "name": "ASSET_nbMaxEntry"
+    }
+  ]
+}

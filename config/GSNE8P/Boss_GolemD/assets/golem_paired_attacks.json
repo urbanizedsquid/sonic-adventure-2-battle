@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_defeat_explosion_end_radius!.data:0x864",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_864"
+    },
+    {
+      "symbol": "egg_golem_defeat_explosion_start_radius!.data:0x860",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_860"
+    },
+    {
+      "symbol": "egg_golem_golem_paired_attacks_signed_words!.data:0x868",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_golem_paired_attacks_signed_words"
+    },
+    {
+      "symbol": "egg_golem_golem_paired_attacks_word_data!.data:0x87c",
+      "format": "asset:u32",
+      "name": "ASSET_egg_golem_golem_paired_attacks_word_data"
+    }
+  ]
+}

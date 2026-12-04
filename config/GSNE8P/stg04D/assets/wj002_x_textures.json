@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_rain_billboard_base_extent!.data:0x74788",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_74788"
+    },
+    {
+      "symbol": "white_jungle_rain_billboard_height_variation!.data:0x7478c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_7478C"
+    },
+    {
+      "symbol": "white_jungle_rain_field_radius!.data:0x74784",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_74784"
+    }
+  ]
+}

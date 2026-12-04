@@ -1,0 +1,260 @@
+#include "assets/stg14D/chunk_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "include/STAGE/stg30_final_rush/patrol_shooter_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ninja chunk models, object hierarchies, polygon commands, and vertex streams. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_1;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_1;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_1[239];
+extern CnkNormalStream22 shared_flying_enemy_models_cnk_normal_stream22_records_1;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_2;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_2;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_2[163];
+extern CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_1;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_3;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_3;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_3[155];
+extern CnkNormalStream21 shared_flying_enemy_models_cnk_normal_stream21_records;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_4;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_4;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_4[163];
+extern CnkNormalStream23 shared_flying_enemy_models_cnk_normal_stream23_records_1;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_5;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_5;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_5[141];
+extern CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_2;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_6;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_6;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_6[123];
+extern CnkNormalStream11 shared_flying_enemy_models_cnk_normal_stream11_records;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_7;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_7;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_7[239];
+extern CnkNormalStream22 shared_flying_enemy_models_cnk_normal_stream22_records_2;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_8;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_8;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_8[163];
+extern CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_3;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_9;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_9;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_9[155];
+extern CnkNormalStream23 shared_flying_enemy_models_cnk_normal_stream23_records_2;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_10;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_10;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_10[135];
+extern CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_4;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_11;
+extern NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_11;
+extern Sint16 shared_flying_enemy_models_signed_halfwords_11[251];
+extern CnkNormalStream31 shared_flying_enemy_models_cnk_normal_stream31_records;
+extern NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_12;
+extern Sint16 shared_chunk_models_signed_halfwords[124];
+extern CnkNormalStream11 prison_lane_flying_enemy_models_chunk_models_1_vertex_list;
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_1 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_1.inc"
+    shared_flying_enemy_models_chunk_models_1_fields_0((Sint32*)&prison_lane_flying_enemy_models_chunk_models_1_vertex_list, shared_chunk_models_signed_halfwords)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_1 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_1.inc"
+    shared_flying_enemy_models_chunk_objects_1_fields_0(&shared_flying_enemy_models_chunk_models_1, NULL, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_1[239] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_1
+};
+
+CnkNormalStream22 shared_flying_enemy_models_cnk_normal_stream22_records_1 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream22_records_1
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_2 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_2.inc"
+    shared_flying_enemy_models_chunk_models_2_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream22_records_1, shared_flying_enemy_models_signed_halfwords_1)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_2 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_2.inc"
+    shared_flying_enemy_models_chunk_objects_2_fields_0(&shared_flying_enemy_models_chunk_models_2, &shared_flying_enemy_models_chunk_objects_1, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_2[163] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_2
+};
+
+CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_1 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_1
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_3 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_3.inc"
+    shared_flying_enemy_models_chunk_models_3_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream12_records_1, shared_flying_enemy_models_signed_halfwords_2)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_3 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_3.inc"
+    shared_flying_enemy_models_chunk_objects_3_fields_0(&shared_flying_enemy_models_chunk_models_3, &shared_flying_enemy_models_chunk_objects_2, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_3[155] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_3
+};
+
+CnkNormalStream21 shared_flying_enemy_models_cnk_normal_stream21_records = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream21_records
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_4 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_4.inc"
+    shared_flying_enemy_models_chunk_models_4_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream21_records, shared_flying_enemy_models_signed_halfwords_3)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_4 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_4.inc"
+    shared_flying_enemy_models_chunk_objects_4_fields_0(&shared_flying_enemy_models_chunk_models_4, NULL, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_4[163] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_4
+};
+
+CnkNormalStream23 shared_flying_enemy_models_cnk_normal_stream23_records_1 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream23_records_1
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_5 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_5.inc"
+    shared_flying_enemy_models_chunk_models_5_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream23_records_1, shared_flying_enemy_models_signed_halfwords_4)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_5 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_5.inc"
+    shared_flying_enemy_models_chunk_objects_5_fields_0(&shared_flying_enemy_models_chunk_models_5, &shared_flying_enemy_models_chunk_objects_4, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_5[141] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_5
+};
+
+CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_2 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_2
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_6 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_6.inc"
+    shared_flying_enemy_models_chunk_models_6_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream12_records_2, shared_flying_enemy_models_signed_halfwords_5)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_6 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_6.inc"
+    shared_flying_enemy_models_chunk_objects_6_fields_0(&shared_flying_enemy_models_chunk_models_6, &shared_flying_enemy_models_chunk_objects_5, &shared_flying_enemy_models_chunk_objects_3)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_6[123] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_6
+};
+
+CnkNormalStream11 shared_flying_enemy_models_cnk_normal_stream11_records = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream11_records
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_7 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_7.inc"
+    shared_flying_enemy_models_chunk_models_7_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream11_records, shared_flying_enemy_models_signed_halfwords_6)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_7 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_7.inc"
+    shared_flying_enemy_models_chunk_objects_7_fields_0(&shared_flying_enemy_models_chunk_models_7, NULL, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_7[239] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_7
+};
+
+CnkNormalStream22 shared_flying_enemy_models_cnk_normal_stream22_records_2 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream22_records_2
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_8 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_8.inc"
+    shared_flying_enemy_models_chunk_models_8_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream22_records_2, shared_flying_enemy_models_signed_halfwords_7)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_8 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_8.inc"
+    shared_flying_enemy_models_chunk_objects_8_fields_0(&shared_flying_enemy_models_chunk_models_8, &shared_flying_enemy_models_chunk_objects_7, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_8[163] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_8
+};
+
+CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_3 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_3
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_9 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_9.inc"
+    shared_flying_enemy_models_chunk_models_9_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream12_records_3, shared_flying_enemy_models_signed_halfwords_8)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_9 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_9.inc"
+    shared_flying_enemy_models_chunk_objects_9_fields_0(&shared_flying_enemy_models_chunk_models_9, &shared_flying_enemy_models_chunk_objects_8, &shared_flying_enemy_models_chunk_objects_6)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_9[155] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_9
+};
+
+CnkNormalStream23 shared_flying_enemy_models_cnk_normal_stream23_records_2 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream23_records_2
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_10 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_10.inc"
+    shared_flying_enemy_models_chunk_models_10_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream23_records_2, shared_flying_enemy_models_signed_halfwords_9)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_10 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_10.inc"
+    shared_flying_enemy_models_chunk_objects_10_fields_0(&shared_flying_enemy_models_chunk_models_10, NULL, NULL)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_10[135] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_10
+};
+
+CnkNormalStream12 shared_flying_enemy_models_cnk_normal_stream12_records_4 = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_4
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_11 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_11.inc"
+    shared_flying_enemy_models_chunk_models_11_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream12_records_4, shared_flying_enemy_models_signed_halfwords_10)
+};
+
+NJS_CNK_OBJECT shared_flying_enemy_models_chunk_objects_11 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_objects_11.inc"
+    shared_flying_enemy_models_chunk_objects_11_fields_0(&shared_flying_enemy_models_chunk_models_11, &shared_flying_enemy_models_chunk_objects_10, &shared_flying_enemy_models_chunk_objects_9)
+};
+
+Sint16 shared_flying_enemy_models_signed_halfwords_11[251] = {
+ASSET_shared_flying_enemy_models_signed_halfwords_11
+};
+
+CnkNormalStream31 shared_flying_enemy_models_cnk_normal_stream31_records = {
+ASSET_shared_flying_enemy_models_cnk_normal_stream31_records
+};
+
+NJS_CNK_MODEL shared_flying_enemy_models_chunk_models_12 = {
+#include "assets/stg14D/shared_flying_enemy_models_chunk_models_12.inc"
+    shared_flying_enemy_models_chunk_models_12_fields_0((Sint32*)&shared_flying_enemy_models_cnk_normal_stream31_records, shared_flying_enemy_models_signed_halfwords_11)
+};

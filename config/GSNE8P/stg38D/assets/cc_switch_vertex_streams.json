@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_signed_word!.data:0x92370",
+      "format": "asset:s32",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_signed_word"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_03_materials!.data:0x920c4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_03_materials"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_model_face_indices!.data:0x920d8",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_38_data_920D8"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_01_vertices!.data:0x91730",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_01_vertices"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_02_vertices!.data:0x91da0",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_02_vertices"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_03_normals!.data:0x92234",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_03_normals"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_03_positions!.data:0x92168",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_03_positions"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_model_01_polygons!.data:0x913a8",
+      "format": "asset:Sint16:452",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_model_01_polygons"
+    },
+    {
+      "symbol": "cannons_core_knuckles_switch_platform_models_model_02_polygons!.data:0x91ae4",
+      "format": "asset:Sint16:350",
+      "name": "ASSET_cannons_core_knuckles_switch_platform_models_model_02_polygons"
+    }
+  ]
+}

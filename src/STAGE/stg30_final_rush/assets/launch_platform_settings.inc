@@ -1,0 +1,48 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "assets/stg30D/launch_platform.inc"
+#define LAUNCH_PLATFORM_SPRING_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_COLLISION_ARRAY
+#define SpringZero FinalRushLaunchPlatformFloatValues_01
+#define SpringCollision final_rush_ginja_sikake_01_15_models_collision_shapes
+#define SpringTextures final_rush_ginja_sikake_01_15_models_texture_list
+#define SpringBase final_rush_ginja_sikake_01_15_models_model_02
+#define SpringHead final_rush_ginja_sikake_01_15_models_model_01
+#define SpringImpulse final_rush_spring_impulse
+#define SpringDamping final_rush_spring_damping
+#define SpringStiffness final_rush_spring_stiffness
+#define DashPadPassesDepth CapturePointPassesDepth
+#define DashPadAnimatedModel dash_pad_animated_chunk_model
+#define DashPadMaterialAnimation FinalRushSikake0206ModelsChunkMaterialAnimation
+#define DashPadAnimatedTexture dash_pad_animated_texture_list
+#define DashPadBaseTexture dash_pad_base_texture_list
+#define DashPadBaseModel dash_pad_base_chunk_model
+#define DashPadCachedModel FinalRushSikake0206ModelsRenderInfo
+#define DashPadCollision FinalRushSikake0206ModelsCollisionShapes
+#define DashPadUseCachedModel final_rush_dash_pad_use_cached_model
+#define DashPadDepthLimit FinalRushDashPadDepthLimit
+#define DashPadZeroVelocity FinalRushLaunchPlatformVectors
+#define DashPadZero FinalRushLaunchPlatformFloatConstant_01
+#define DashPadDefaultSpeed FinalRushLaunchPlatformFloatConstant_02
+#define DashPadDefaultCooldown FinalRushLaunchPlatformFloatValues_02
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float FinalRushLaunchPlatformFloatValues_01[2] = {
+ASSET_FinalRushLaunchPlatformFloatValues_01
+};
+#else
+const float FinalRushDashPadDepthLimit =
+ASSET_FinalRushDashPadDepthLimit
+;
+const Vec3 FinalRushLaunchPlatformVectors = {
+ASSET_FinalRushLaunchPlatformVectors
+};
+const float FinalRushLaunchPlatformFloatConstant_01 =
+ASSET_FinalRushLaunchPlatformFloatConstant_01
+;
+const float FinalRushLaunchPlatformFloatConstant_02 =
+ASSET_FinalRushLaunchPlatformFloatConstant_02
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float FinalRushLaunchPlatformFloatValues_02[2] = {
+ASSET_FinalRushLaunchPlatformFloatValues_02
+};
+#endif

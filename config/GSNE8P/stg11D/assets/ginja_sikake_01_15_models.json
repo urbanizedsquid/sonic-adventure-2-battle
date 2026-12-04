@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_ginja_sikake_01_15_models_collision_shapes!.data:0x6045c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_iron_gate_ginja_sikake_01_15_models_collision_shapes"
+    },
+    {
+      "symbol": "iron_gate_spring_damping!.data:0x60494",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_11_data_60494"
+    },
+    {
+      "symbol": "iron_gate_update_triple_spring_float_one!.data:0x60490",
+      "format": "asset:f32",
+      "name": "ASSET_iron_gate_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "iron_gate_update_triple_spring_float_quarter!.data:0x6048c",
+      "format": "asset:f32",
+      "name": "ASSET_iron_gate_update_triple_spring_float_quarter"
+    }
+  ]
+}

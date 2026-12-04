@@ -1,0 +1,4 @@
+NJS_TEXLIST *city_escape_truck_runtime_records_texture_lists[9] = {
+#include "assets/stg13D/city_escape_truck_runtime_records_texture_lists.inc"
+    city_escape_truck_runtime_records_texture_lists_fields_0(&city_escape_truck_textures_texture_list, &city_escape_truck_models_texture_list_1, &city_escape_truck_models_texture_list_3, &city_escape_truck_models_texture_list_4, &city_escape_truck_models_texture_list_5, &DustTextureList, &city_escape_truck_models_texture_list_2, &city_escape_truck_models_texture_list_6),
+};

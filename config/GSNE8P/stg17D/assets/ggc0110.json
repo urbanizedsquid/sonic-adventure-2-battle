@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_ggc0110_route_points_1!.data:0xf69d0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:60",
+      "name": "ASSET_mission_street_ggc0110_route_points_1"
+    },
+    {
+      "symbol": "mission_street_ggc0110_route_points_2!.data:0xf6e90",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_mission_street_ggc0110_route_points_2"
+    },
+    {
+      "symbol": "mission_street_ggc0110_vertex_list_2!.data:0xf6848",
+      "format": "asset:Fields_R_u32_u32_A25_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_mission_street_ggc0110_vertex_list_2"
+    },
+    {
+      "symbol": "mission_street_ggc0110_chunk_model_2_polygon_list!.data:0xf6728",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_mission_street_ggc0110_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "mission_street_ggc0110_vertex_list_1!.data:0xf645c",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_mission_street_ggc0110_vertex_list_1"
+    }
+  ]
+}

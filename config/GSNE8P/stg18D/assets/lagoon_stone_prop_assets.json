@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_materials_1!.data:0x5a71c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_materials_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_materials_2!.data:0x5ac4c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_materials_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_materials_3!.data:0x5b154",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_materials_3"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_object_1_model_meshes_1_indices!.data:0x5a730",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_object_2_model_meshes_1_indices!.data:0x5ac60",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_object_3_model_meshes_1_indices!.data:0x5b168",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_points_2!.data:0x5acc8",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_points_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_points_3!.data:0x5b1d8",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_points_3"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_vectors_2!.data:0x5ad40",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_vectors_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_vectors_3!.data:0x5b250",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_vectors_3"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_chunk_model_1_polygon_list!.data:0x5a314",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_chunk_model_2_polygon_list!.data:0x5a990",
+      "format": "asset:Sint16:140",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_chunk_model_3_polygon_list!.data:0x5ae8c",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_points_1!.data:0x5a7b4",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_points_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_vectors_1!.data:0x5a844",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_vectors_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_vertex_list_1!.data:0x5a478",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_vertex_list_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_vertex_list_2!.data:0x5aaa8",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_vertex_list_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_stone_prop_assets_vertex_list_3!.data:0x5afc0",
+      "format": "asset:CnkDiffuseStream23",
+      "name": "ASSET_dry_lagoon_lagoon_stone_prop_assets_vertex_list_3"
+    }
+  ]
+}

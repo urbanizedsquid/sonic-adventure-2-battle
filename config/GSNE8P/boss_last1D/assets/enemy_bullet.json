@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1EnemyBulletSignedShortValues_02!.data:0xefb58",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_BossLast1EnemyBulletSignedShortValues_02"
+    },
+    {
+      "symbol": "BossLast1EnemyBulletVertices_02!.data:0xefba8",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_BossLast1EnemyBulletVertices_02"
+    },
+    {
+      "symbol": "BulletGCCollision!.data:0xefc7c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_BulletGCCollision"
+    },
+    {
+      "symbol": "BossLast1EnemyBulletSignedShortValues_01!.data:0xef984",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_BossLast1EnemyBulletSignedShortValues_01"
+    },
+    {
+      "symbol": "BossLast1EnemyBulletVertices_01!.data:0xefa2c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_BossLast1EnemyBulletVertices_01"
+    }
+  ]
+}

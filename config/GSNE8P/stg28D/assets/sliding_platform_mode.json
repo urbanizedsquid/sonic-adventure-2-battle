@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_object_eye_disp_translation_z!.data:0x93b1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_93B1C"
+    },
+    {
+      "symbol": "pyramid_cave_cave_door_intensity_distance_scale!.data:0x92fe8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_92FE8"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_collision_shapes!.data:0x92ff0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_signed_words_1!.data:0x92fec",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_signed_words_1"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_signed_words_2!.data:0x93050",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_signed_words_2"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_signed_words_3!.data:0x93054",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_signed_words_3"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_signed_words_4!.data:0x93058",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_signed_words_4"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_chunk_model_2_polygon_list!.data:0x93950",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_materials!.data:0x939e8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_materials"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_object_model_meshes_1_indices!.data:0x939fc",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_points!.data:0x93a34",
+      "format": "asset:NJS_POINT3:5",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_points"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_vectors!.data:0x93a70",
+      "format": "asset:NJS_VECTOR:5",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_vectors"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_vertex_list_2!.data:0x93984",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_vertex_list_2"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_chunk_model_1_polygon_list!.data:0x930b8",
+      "format": "asset:Sint16:492",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_sliding_platform_models_vertex_list_1!.data:0x93490",
+      "format": "asset:CnkDiffuseStream71",
+      "name": "ASSET_pyramid_cave_sliding_platform_models_vertex_list_1"
+    }
+  ]
+}

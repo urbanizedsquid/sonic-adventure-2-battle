@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_hammer_shake_distance_scale!.rodata:0x290",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_rodata_290"
+    },
+    {
+      "symbol": "mission_street_hammer_impact_camera_shake_amplitude!.data:0x60f60",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_60F60"
+    },
+    {
+      "symbol": "mission_street_hammer_impact_rumble_falloff_distance!.rodata:0x294",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_rodata_294"
+    },
+    {
+      "symbol": "mission_street_hammer3_distance_threshold!.rodata:0x28c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_rodata_28C"
+    },
+    {
+      "symbol": "mission_o_hammer3_float_value_2!.data:0x60ed8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_60ED8"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_collision_shapes_1!.data:0x60ee0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_o_hammer3_collision_shapes_1"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_collision_shapes_2!.data:0x60f10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_mission_street_o_hammer3_collision_shapes_2"
+    },
+    {
+      "symbol": "mission_street_hammer_swing_motion_damping!.data:0x60edc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_60EDC"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_signed_words_1!.data:0x60f40",
+      "format": "asset:s32",
+      "name": "ASSET_mission_street_o_hammer3_signed_words_1"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_signed_words_2!.data:0x60f44",
+      "format": "asset:s32",
+      "name": "ASSET_mission_street_o_hammer3_signed_words_2"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_signed_words_3!.data:0x60f48",
+      "format": "asset:s32",
+      "name": "ASSET_mission_street_o_hammer3_signed_words_3"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_signed_words_4!.data:0x60f4c",
+      "format": "asset:s32",
+      "name": "ASSET_mission_street_o_hammer3_signed_words_4"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_signed_words_5!.data:0x60f64",
+      "format": "asset:s32",
+      "name": "ASSET_mission_street_o_hammer3_signed_words_5"
+    },
+    {
+      "symbol": "mission_street_o_hammer3_vectors!.rodata:0x204",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_mission_street_o_hammer3_vectors"
+    }
+  ]
+}

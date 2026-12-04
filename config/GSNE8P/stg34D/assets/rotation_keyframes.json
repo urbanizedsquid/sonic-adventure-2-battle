@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_rotation_keyframes_model_vertices!.data:0x1bf03c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A43_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_rotation_keyframes_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_rotation_keyframes_angle_keys_01!.data:0x1beb60",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_cannons_core_sonic_rotation_keyframes_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_rotation_keyframes_angle_keys_02!.data:0x1bebc0",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_sonic_rotation_keyframes_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_rotation_keyframes_model_polygons!.data:0x1beccc",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_sonic_rotation_keyframes_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_rotation_keyframes_angle_keys!.data:0x1beab0",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_sonic_rotation_keyframes_angle_keys"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "shared_enemy5_models_signed_halfwords_1!.data:0xe165c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_shared_enemy5_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_enemy5_models_cnk_diffuse_stream15_records!.data:0xe1788",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_shared_enemy5_models_cnk_diffuse_stream15_records"
+    },
+    {
+      "symbol": "shared_enemy5_models_signed_halfwords_2!.data:0xe189c",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_shared_enemy5_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_enemy5_models_cnk_normal_stream32_records!.data:0xe1ae4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_shared_enemy5_models_cnk_normal_stream32_records"
+    },
+    {
+      "symbol": "shared_enemy5_models_signed_halfwords_3!.data:0xe1e08",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_shared_enemy5_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_enemy5_models_cnk_diffuse_stream42_records!.data:0xe20d4",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_shared_enemy5_models_cnk_diffuse_stream42_records"
+    }
+  ]
+}

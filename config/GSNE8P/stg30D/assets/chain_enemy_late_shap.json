@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_chain_enemy_late_shape_motion_vectors_01!.data:0x138720",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_final_rush_chain_enemy_late_shape_motion_vectors_01"
+    },
+    {
+      "symbol": "final_rush_chain_enemy_late_shape_motion_vectors_02!.data:0x138a38",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_final_rush_chain_enemy_late_shape_motion_vectors_02"
+    },
+    {
+      "symbol": "final_rush_vector_sample_pair_vectors_01!.data:0x1380f0",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_final_rush_vector_sample_pair_vectors_01"
+    },
+    {
+      "symbol": "final_rush_vector_sample_pair_vectors_02!.data:0x138408",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_final_rush_vector_sample_pair_vectors_02"
+    }
+  ]
+}

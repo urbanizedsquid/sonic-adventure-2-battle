@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0x13d9f8",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x13d9f0",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x13d9ec",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x13d9f4",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "shared_bombfire_blend_end_color!.data:0x13d9e0",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_blend_end_color"
+    },
+    {
+      "symbol": "shared_bombfire_model_unsigned_words!.data:0x13d9dc",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_model_unsigned_words"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0x13dc48",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    }
+  ]
+}

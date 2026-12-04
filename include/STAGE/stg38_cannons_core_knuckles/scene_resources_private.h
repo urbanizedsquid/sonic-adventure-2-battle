@@ -1,0 +1,41 @@
+#ifndef STG38_SCENE_RESOURCES_PRIVATE_H
+#define STG38_SCENE_RESOURCES_PRIVATE_H
+
+#include <samt/ninja/njtexture.h>
+#include <samt/sonic/file_ctl.h>
+
+extern SUBPRG_HEADER CannonsCoreKnucklesBackgroundClipAndLightsSubprgHeader;
+extern NJS_TEXLIST cannons_core_knuckles_pressure_switch_texture_model_texture_list;
+extern NJS_TEXLIST cannons_core_knuckles_chunk_strip_model_texture_list;
+extern NJS_TEXLIST CannonsCoreKnucklesMiuTextureNamesTextureList;
+extern NJS_TEXLIST *cannons_core_knuckles_sdk_scene_texture_list_table[];
+extern NJS_TEXLIST *CannonsCoreKnucklesPickupTextureSettingsTextureListPointers[];
+extern NJS_TEXLIST *CannonsCoreKnucklesGroundMonitorRuntimeTextureListPointers[];
+extern NJS_TEXLIST *CannonsCoreKnucklesItemMonitorActionsTextureListPointers[];
+extern NJS_TEXLIST *cannons_core_knuckles_bunchin_models_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_triple_spring_models_texture_list_reference[];
+extern NJS_TEXLIST *cannons_core_knuckles_placement_target_models_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_sikake_38_39_models_texture_list_table[];
+extern NJS_TEXLIST *CannonsCoreKnucklesFragmentCollapseRecordsTextureListPointers[];
+extern NJS_TEXLIST *CannonsCoreKnucklesStageFragmentModelRecordsTextureListPointers[];
+extern NJS_TEXLIST *cannons_core_knuckles_normal_chunk_bank_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_model_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_gpu_geometry_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_kd_platform_and_door_texture_list_table_01[];
+extern NJS_TEXLIST *CannonsCoreKnucklesRingAndActivationTexturesTextureListPointers_02[];
+extern NJS_TEXLIST *cannons_core_knuckles_kd_platform_and_door_texture_list_table_02[];
+extern NJS_TEXLIST *CannonsCoreKnucklesContainerResourceBindingsTextureListPointers[];
+extern NJS_TEXLIST *CannonsCoreKnucklesParticleEmitterTextureListPointers[];
+extern NJS_TEXLIST *cannons_core_knuckles_omochao_models_texture_list_table[];
+extern NJS_TEXLIST *CannonsCoreKnucklesRingAndActivationTexturesTextureListPointers_01[];
+extern NJS_TEXLIST *cannons_core_knuckles_ginja_scene_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_scene_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_black_box_texture_list_table_01[];
+extern NJS_TEXLIST *cannons_core_knuckles_black_box_texture_list_table_02[];
+extern NJS_TEXLIST *CannonsCoreKnucklesSceneTextureAndCollisionSettingsTextureListPointers[];
+extern NJS_TEXLIST *CannonsCoreKnucklesBarrierCollisionTextureListPointers[];
+extern NJS_TEXLIST *cannons_core_knuckles_time_switch_motion_texture_list_table[];
+extern NJS_TEXLIST *cannons_core_knuckles_switch_platform_models_texture_list_table[];
+extern NJS_TEXLIST cannons_core_knuckles_land_scene_models_texture_list;
+
+#endif

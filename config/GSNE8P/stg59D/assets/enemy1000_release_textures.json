@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "DeathChamber2pSceneFloatValues_04!.rodata:0x1cd8",
+      "format": "asset:float:1",
+      "name": "ASSET_DeathChamber2pSceneFloatValues_04"
+    },
+    {
+      "symbol": "DeathChamber2pSceneFloatValues_05!.rodata:0x1d08",
+      "format": "asset:float:2",
+      "name": "ASSET_DeathChamber2pSceneFloatValues_05"
+    }
+  ]
+}

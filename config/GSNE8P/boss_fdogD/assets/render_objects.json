@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_render_objects_uv_program!.data:0x8fd5c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_E",
+      "name": "ASSET_flying_dog_render_objects_uv_program"
+    },
+    {
+      "symbol": "flying_dog_render_objects_signed_halfwords!.data:0x8f6e4",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_flying_dog_render_objects_signed_halfwords"
+    },
+    {
+      "symbol": "flying_dog_render_objects_vertex_list!.data:0x8f910",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_flying_dog_render_objects_vertex_list"
+    }
+  ]
+}

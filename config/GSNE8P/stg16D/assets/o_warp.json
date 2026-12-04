@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_warp_player_frame_constants!.rodata:0x320",
+      "format": "asset:float:2",
+      "name": "ASSET_wild_canyon_warp_player_frame_constants"
+    }
+  ]
+}

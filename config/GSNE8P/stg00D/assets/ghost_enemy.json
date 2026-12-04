@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_enemy_variant_motion_resources_collision_shapes!.data:0xbd9f4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_basic_test_enemy_variant_motion_resources_collision_shapes"
+    },
+    {
+      "symbol": "basic_test_enemy_variant_motion_resources_motion_2_node_0_rotation_keys!.data:0xbd988",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_basic_test_enemy_variant_motion_resources_motion_2_node_0_rotation_keys"
+    },
+    {
+      "symbol": "shared_enemy_variant_motion_resources_vectors_1!.data:0xbcb48",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_shared_enemy_variant_motion_resources_vectors_1"
+    },
+    {
+      "symbol": "shared_enemy_variant_motion_resources_vectors_2!.data:0xbcfec",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_shared_enemy_variant_motion_resources_vectors_2"
+    },
+    {
+      "symbol": "basic_test_enemy_variant_motion_resources_vectors",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_basic_test_enemy_variant_motion_resources_vectors"
+    }
+  ]
+}

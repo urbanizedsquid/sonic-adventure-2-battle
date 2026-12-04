@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_01_01!.data:0x4e160",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_01_02!.data:0x4e814",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_01_02"
+    },
+    {
+      "symbol": "GroundMonitorActiveCollision!.data:0x4ea10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorActiveCollision"
+    },
+    {
+      "symbol": "GroundMonitorBrokenCollision!.data:0x4ea70",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorBrokenCollision"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_display_list_01!.data:0x4e180",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_display_list_01_01!.data:0x4e220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_display_list_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_01!.data:0x4e110",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_02!.data:0x4e7c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_mesh_materials_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_display_list_01_02!.data:0x4e960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_display_list_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_display_list_02!.data:0x4e820",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_display_list_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_normals_01_01!.data:0x4df60",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_normals_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_normals_01_02!.data:0x4e460",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_normals_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_positions_01!.data:0x4deb8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_positions_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_positions_02!.data:0x4e2a4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_positions_02"
+    },
+    {
+      "symbol": "pool_quest_proximity_reward_model_polygons!.data:0x4dbb0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_49_data_4DBB0"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_uvs_02_01!.data:0x4e008",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_uvs_02_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_uvs_02_02!.data:0x4e61c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_uvs_02_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_ground_monitor_reward_models_vertices!.data:0x4dc28",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_aquatic_mine_2p_ground_monitor_reward_models_vertices"
+    }
+  ]
+}

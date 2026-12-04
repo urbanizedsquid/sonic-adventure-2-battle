@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_meshes_1_1_display_list!.data:0x10a480",
+      "format": "asset:Uint8:576",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_meshes_2_1_display_list!.data:0x10b2a0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_meshes_3_1_display_list!.data:0x10c100",
+      "format": "asset:Uint8:640",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_meshes_4_1_display_list!.data:0x10cf60",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components!.data:0x10a764",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components!.data:0x10ad64",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components!.data:0x10af64",
+      "format": "asset:NJS_TEX:170",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_meshes_2_1_materials!.data:0x10b24c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components!.data:0x10b5a4",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components!.data:0x10bba4",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components!.data:0x10bda4",
+      "format": "asset:NJS_TEX:172",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_meshes_3_1_materials!.data:0x10c094",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components!.data:0x10c424",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components!.data:0x10ca24",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components!.data:0x10cc24",
+      "format": "asset:NJS_TEX:170",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_ginja_scene_assets_geometry_meshes_4_1_materials!.data:0x10cf0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_ginja_scene_assets_geometry_meshes_4_1_materials"
+    }
+  ]
+}

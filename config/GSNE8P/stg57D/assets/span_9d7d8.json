@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "BulletGCCollision!.data:0x18899c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_BulletGCCollision"
+    },
+    {
+      "symbol": "metal_harbor_2p_enemy_laser_flight_chunk_model_polygon_commands!.data:0x1889f8",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_lbl_57_data_1889F8"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_motion_continuation_vertex_commands!.data:0x188b4c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_metal_harbor_2p_stage_motion_continuation_vertex_commands"
+    }
+  ]
+}

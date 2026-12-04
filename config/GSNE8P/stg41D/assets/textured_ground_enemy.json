@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "textured_ground_enemy_e_emitex_name!.data:0xc4400",
+      "format": "asset:u8:9",
+      "name": "ASSET_textured_ground_enemy_e_emitex_name"
+    }
+  ]
+}

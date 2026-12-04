@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_mobile_land_models_signed_halfwords_2!.data:0x16744",
+      "format": "asset:Sint16:238",
+      "name": "ASSET_basic_test_mobile_land_models_signed_halfwords_2"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:32
+
+
+
+chao/race/al_race_lifecycle.c:
+	.text       start:0x00000000 end:0x00001FA0
+	.rodata     start:0x00000000 end:0x000000B8 align:8
+	.data       start:0x00000000 end:0x00000E90 align:8
+	.bss        start:0x00000000 end:0x000007A4 align:8
+
+
+chao/race/al_race_scenery.c:
+	.text       start:0x0000271C end:0x00002E8C
+	.rodata     start:0x00000168 end:0x0000017C align:8
+	.data       start:0x00000EA0 end:0x0000DA9C align:8
+
+
+chao/race/alo_race_fruit.c:
+	.text       start:0x00003354 end:0x00003B34
+	.rodata     start:0x000001C8 end:0x00000260
+
+chao/race/al_race_moving_object.c:
+	.text       start:0x00003B34 end:0x000040E4
+	.rodata     start:0x00000260 end:0x000002B0 align:8
+
+chao/race/al_race_pickup.c:
+	.text       start:0x000040E4 end:0x00004F40
+	.rodata     start:0x000002B0 end:0x0000035C align:8
+	.data       start:0x0000DAA0 end:0x0000E098 align:8
+
+
+chao/race/alo_race_karitoy.c:
+	.text       start:0x00004F40 end:0x0000579C
+	.rodata     start:0x00000360 end:0x000003D8 align:8
+
+chao/race/al_race_choice_draw.c:
+	.text       start:0x0000579C end:0x00005928
+	.rodata     start:0x000003D8 end:0x000003DC align:8
+
+
+
+
+ChaoStgRace/race_fruit_tree.c:
+	.text       start:0x00006294 end:0x00006E88
+	.rodata     start:0x000003F8 end:0x000004C0 align:8
+	.data       start:0x00011680 end:0x000118D4 align:8
+
+chao/race/al_race_congratulations.c:
+	.text       start:0x00006E88 end:0x000071C4 align:4
+	.rodata     start:0x000004C0 end:0x00000A44 align:8
+
+chao/race/al_race_ui.c:
+	.text       start:0x000071C4 end:0x000074B0 align:4
+	.rodata     start:0x00000A48 end:0x00000A64 align:8
+
+chao/race/al_race_camera_notice.c:
+	.text       start:0x000074B0 end:0x00007B3C align:4
+	.rodata     start:0x00000A68 end:0x00000A9C align:8
+
+
+chao/race/al_race_course_map.c:
+	.text       start:0x00007B3C end:0x00007FF8 align:4
+	.rodata     start:0x00000AA0 end:0x00000AC0 align:8
+
+ChaoStgRace/race_finish_notice_setup.c:
+	.text       start:0x00007FF8 end:0x000098D0
+	.rodata     start:0x00000AC0 end:0x00000B38
+
+
+chao/race/al_race_goal_notice.c:
+	.text       start:0x000098D0 end:0x00009DE8 align:4
+	.rodata     start:0x00000B38 end:0x00000B54 align:8
+
+chao/race/al_race_result_hud.c:
+	.text       start:0x00009DE8 end:0x0000A860 align:4
+	.rodata     start:0x00000B58 end:0x00000B88 align:8
+
+chao/race/al_race_award_presenter.c:
+	.text       start:0x0000A860 end:0x0000AC84
+	.rodata     start:0x00000B88 end:0x00000BA4 align:8
+	.data       start:0x000118D8 end:0x0001C8D9 align:8
+
+chao/race/al_race_bonus_notice.c:
+	.text       start:0x0000AC84 end:0x0000AFA4
+	.rodata     start:0x00000BA8 end:0x00000BC8 align:8
+	.data       start:0x0001C8E0 end:0x0001C900 align:8
+
+chao/race/al_race_obstacle.c:
+	.text       start:0x0000AFA4 end:0x0000C250
+	.rodata     start:0x00000BC8 end:0x00000C0C align:8
+
+
+chao/race/al_race_chao_route_behavior.c:
+	.text       start:0x0000C250 end:0x0000C3BC
+	.rodata     start:0x00000C10 end:0x00000C14
+
+chao/race/al_race_movement.c:
+	.text       start:0x0000C3BC end:0x0000DAA0
+	.rodata     start:0x00000C18 end:0x00000CDC
+
+
+
+
+chao/race/al_race_camera_manager.c:
+	.data       start:0x0001C900 end:0x0001CBA8 align:8
+	.text       start:0x0000DAA0 end:0x0000E560
+	.bss        start:0x000007C0 end:0x00008C5C align:32
+	.rodata     start:0x00000CE0 end:0x00000CF8 align:8
+
+
+
+
+
+chao/race/al_race_camera_pan.c:
+	.data       start:0x0001CBA8 end:0x0001CBC0 align:8
+	.text       start:0x0000E560 end:0x0000E924
+	.rodata     start:0x00000CF8 end:0x00000D0C
+
+
+chao/race/al_race_camera_event.c:
+	.text       start:0x0000E924 end:0x0000EBA0
+	.rodata     start:0x00000D10 end:0x00000D14 align:8
+
+chao/race/al_race_intro_camera.c:
+	.text       start:0x0000EBA0 end:0x0000F4B8
+	.rodata     start:0x00000D18 end:0x00000D4C align:8
+	.bss        start:0x00008C60 end:0x00008C64 align:8
+	.data       start:0x0001CBC0 end:0x0001CC20 align:8
+
+chao/race/al_race_routing.c:
+	.text       start:0x0000F4B8 end:0x00010260
+	.rodata     start:0x00000D50 end:0x00000D80 align:8
+	.data       start:0x0001CC20 end:0x0001CD6C align:8
+	.bss        start:0x00008C68 end:0x00008C6C align:8
+
+
+
+
+chao/race/al_race_number.c:
+	.data       start:0x0002D7A8 end:0x00031568 align:8
+	.text       start:0x00010990 end:0x00011340
+	.rodata     start:0x00000D88 end:0x00000DD0 align:8
+	.bss        start:0x00008C80 end:0x00008CE4 align:8
+
+chao/race/al_stage_messages.c:
+	.text       start:0x00011340 end:0x000113FC
+	.data       start:0x00031568 end:0x00059448 align:8
+
+
+ChaoStgRace/collision_callbacks.c:
+	.text       start:0x00011708 end:0x000119FC
+	.rodata     start:0x00000DF8 end:0x00000DFC
+	.data       start:0x000594D8 end:0x00059598 align:8
+
+chao/race/al_race_chao.c:
+	.text       start:0x00010260 end:0x00010480
+
+chao/karate/al_karate_messages.c:
+	.text       start:0x00010480 end:0x00010990
+	.rodata     start:0x00000D80 end:0x00000D88 align:8
+	.data       start:0x0002D538 end:0x0002D7A8 align:8
+	.bss        start:0x00008C70 end:0x00008C80 align:8
+
+
+
+ChaoStgRace/race_course_obstacle.c:
+	.text       start:0x00001FA0 end:0x0000271C
+	.rodata     start:0x000000B8 end:0x00000164 align:8
+	.data       start:0x00000E90 end:0x00000EA0 align:8
+
+chao/race/al_race_spring.c:
+	.text       start:0x00002E8C end:0x00003354
+	.rodata     start:0x00000180 end:0x000001C4 align:8
+
+ChaoStgRace/race_spectator_model.c:
+	.text       start:0x00005928 end:0x00006294
+	.rodata     start:0x000003E0 end:0x000003F8 align:8
+
+
+
+
+
+
+
+
+chao/race/al_race_toy_models.c:
+	.data       start:0x0000E098 end:0x00011680 align:8
+
+
+chao/race/al_race_model_and_texture_resources.c:
+	.data       start:0x0001CD70 end:0x0002D400 align:8
+
+
+chao/race/al_race_object_table.c:
+	.data       start:0x0002D400 end:0x0002D538 align:8
+
+
+chao/karate/al_karate_spark_particle_settings.c:
+	.text       start:0x000113FC end:0x00011708
+	.rodata     start:0x00000DD0 end:0x00000DF8
+	.data       start:0x00059448 end:0x000594D8 align:8
+
+
+chao/race/al_race_water_column_textures.c:
+	.data       start:0x00059598 end:0x000595BC align:8

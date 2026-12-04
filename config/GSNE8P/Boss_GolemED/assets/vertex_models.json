@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_models_collision_shapes!.data:0x1964",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_chunk_models_collision_shapes"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_1!.data:0x18fc",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_1"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_10!.data:0x1920",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_10"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_11!.data:0x1924",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_11"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_12!.data:0x1928",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_12"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_13!.data:0x1994",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_13"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_2!.data:0x1900",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_2"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_3!.data:0x1904",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_3"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_4!.data:0x1908",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_4"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_5!.data:0x190c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_5"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_6!.data:0x1910",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_6"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_7!.data:0x1914",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_7"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_8!.data:0x1918",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_8"
+    },
+    {
+      "symbol": "shared_chunk_models_float_values_9!.data:0x191c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_chunk_models_float_values_9"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_chunk_object_2_model_polygon_list!.data:0x704",
+      "format": "asset:Sint16:51",
+      "name": "ASSET_egg_golem_eggman_vertex_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_materials!.data:0x1780",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_eggman_vertex_models_materials"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_model_meshes_1_indices!.data:0x1794",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_egg_golem_eggman_vertex_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_points!.data:0x17dc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_egg_golem_eggman_vertex_models_points"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_vectors!.data:0x183c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_egg_golem_eggman_vertex_models_vectors"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_vertex_list_2!.data:0x76c",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_egg_golem_eggman_vertex_models_vertex_list_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_chunk_model_3_polygon_list!.data:0x858",
+      "format": "asset:Sint16:861",
+      "name": "ASSET_egg_golem_eggman_vertex_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_chunk_object_1_model_polygon_list!.data:0x220",
+      "format": "asset:Sint16:267",
+      "name": "ASSET_egg_golem_eggman_vertex_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_vertex_list_1!.data:0x438",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_egg_golem_eggman_vertex_models_vertex_list_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_vertex_models_vertex_list_3!.data:0xf14",
+      "format": "asset:CnkNormalStream86",
+      "name": "ASSET_egg_golem_eggman_vertex_models_vertex_list_3"
+    }
+  ]
+}

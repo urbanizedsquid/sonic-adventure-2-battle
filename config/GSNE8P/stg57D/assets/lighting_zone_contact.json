@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "LightingZoneContact!.data:0x13c540",
+      "format": "asset:s32:2",
+      "name": "ASSET_LightingZoneContact"
+    },
+    {
+      "symbol": "LightingZoneWasContact!.data:0x13c548",
+      "format": "asset:s32:2",
+      "name": "ASSET_LightingZoneWasContact"
+    }
+  ]
+}

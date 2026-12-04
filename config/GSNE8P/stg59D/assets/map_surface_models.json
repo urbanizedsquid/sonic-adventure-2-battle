@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_map_surface_models_points_01!.data:0x15238",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_death_chamber_2p_map_surface_models_points_01"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_unsigned_words_01!.data:0x15838",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_death_chamber_2p_map_surface_models_unsigned_words_01"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_texcoords_01!.data:0x15a38",
+      "format": "asset:NJS_TEX:152",
+      "name": "ASSET_death_chamber_2p_map_surface_models_texcoords_01"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_01!.data:0x15cd8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_01"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_02!.data:0x15d28",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_02"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_01!.data:0x15d40",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_01"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_02!.data:0x15ee0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_02"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_points_02!.data:0x16004",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_points_02"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_unsigned_words_02!.data:0x16034",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_unsigned_words_02"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_texcoords_02!.data:0x16044",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_texcoords_02"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_03!.data:0x16100",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_03"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_points_03!.data:0x16180",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_points_03"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_unsigned_words_03!.data:0x161b0",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_unsigned_words_03"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_texcoords_03!.data:0x161c0",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_texcoords_03"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_04!.data:0x16210",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_04"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_04!.data:0x16260",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_04"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_points_04!.data:0x162b4",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_death_chamber_2p_map_surface_models_points_04"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_unsigned_words_04!.data:0x168b4",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_death_chamber_2p_map_surface_models_unsigned_words_04"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_texcoords_04!.data:0x16ab4",
+      "format": "asset:NJS_TEX:152",
+      "name": "ASSET_death_chamber_2p_map_surface_models_texcoords_04"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_05!.data:0x16d54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_05"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_06!.data:0x16da4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_06"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_05!.data:0x16dc0",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_05"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_06!.data:0x16f60",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_06"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_points_05!.data:0x170b0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_points_05"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_unsigned_words_05!.data:0x170e0",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_unsigned_words_05"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_texcoords_05!.data:0x170f0",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_texcoords_05"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_07!.data:0x17140",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_07"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_07!.data:0x171a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_07"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_points_06!.data:0x171f4",
+      "format": "asset:NJS_POINT3:129",
+      "name": "ASSET_death_chamber_2p_map_surface_models_points_06"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_unsigned_words_06!.data:0x17800",
+      "format": "asset:Uint32:129",
+      "name": "ASSET_death_chamber_2p_map_surface_models_unsigned_words_06"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_texcoords_06!.data:0x17a04",
+      "format": "asset:NJS_TEX:154",
+      "name": "ASSET_death_chamber_2p_map_surface_models_texcoords_06"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_08!.data:0x17cac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_08"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_ginja_materials_09!.data:0x17cfc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_map_surface_models_ginja_materials_09"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_08!.data:0x17d20",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_08"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_byte_stream_09!.data:0x17ec0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_death_chamber_2p_map_surface_models_byte_stream_09"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_model_07_polygon_commands!.data:0x18008",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_2p_map_surface_models_model_07_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_map_surface_models_vertex_commands!.data:0x1803c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_2p_map_surface_models_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_timed_burst_models_uv_program!.data:0x18aa34",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_aquatic_mine_timed_burst_models_uv_program"
+    }
+  ]
+}

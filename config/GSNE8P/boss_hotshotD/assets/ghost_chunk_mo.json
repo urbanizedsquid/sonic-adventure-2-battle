@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_obake01_label!.data:0x8c8b8",
+      "format": "asset:u8:8",
+      "name": "ASSET_hot_shot_obake01_label"
+    },
+    {
+      "symbol": "hot_shot_obake02_label!.data:0x8c8c0",
+      "format": "asset:u8:8",
+      "name": "ASSET_hot_shot_obake02_label"
+    },
+    {
+      "symbol": "hot_shot_obake_eye01_label!.data:0x8c8c8",
+      "format": "asset:u8:12",
+      "name": "ASSET_hot_shot_obake_eye01_label"
+    },
+    {
+      "symbol": "hot_shot_ghost_chunk_models_chunk_object_2_model_polygon_list!.data:0x8c8d4",
+      "format": "asset:Sint16:1175",
+      "name": "ASSET_hot_shot_ghost_chunk_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "hot_shot_ghost_chunk_models_vertex_list!.data:0x8d204",
+      "format": "asset:CnkNormalStream140",
+      "name": "ASSET_hot_shot_ghost_chunk_models_vertex_list"
+    }
+  ]
+}

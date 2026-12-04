@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_ground_enemy_variant_models_ground_enemy_uv_program!.data:0x85db8",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_A2_s16_E_A2_R_s16_s16_A7_A2_s16_E_E",
+      "name": "ASSET_lost_colony_2p_ground_enemy_variant_models_ground_enemy_uv_program"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_variant_models_vertex_commands_01!.data:0x85a10",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_lost_colony_2p_ground_enemy_variant_models_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_variant_models_float_keys_01!.data:0x85d0c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_2p_ground_enemy_variant_models_float_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_variant_models_float_keys_02!.data:0x85d2c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_2p_ground_enemy_variant_models_float_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_variant_models_model_polygon_commands!.data:0x85ea4",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_lbl_55_data_85EA4"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_enemy_variant_models_vertex_commands_02!.data:0x86004",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_ground_enemy_variant_models_vertex_commands_02"
+    }
+  ]
+}

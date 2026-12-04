@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_aircraft_effect_sprite_animation_records!.rodata:0x1960",
+      "format": "asset:Fields_R_u16_u16_u16_u16_u16_u16_u16_u16_u16_u16_E",
+      "name": "ASSET_flying_dog_aircraft_effect_sprite_animation_records"
+    },
+    {
+      "symbol": "flying_dog_set_grobo_close_camera_follow_float_half!.rodata:0x1998",
+      "format": "asset:f32",
+      "name": "ASSET_flying_dog_set_grobo_close_camera_follow_float_half"
+    }
+  ]
+}

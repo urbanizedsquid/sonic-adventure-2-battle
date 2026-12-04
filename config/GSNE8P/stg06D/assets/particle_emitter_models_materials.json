@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "shared_particle_emitter_models_bytes_1!.data:0x4cdc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_particle_emitter_models_bytes_1"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_2!.data:0x4ce00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_particle_emitter_models_bytes_2"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_3!.data:0x4d080",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_particle_emitter_models_bytes_3"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_4!.data:0x4d0a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_particle_emitter_models_bytes_4"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_1!.data:0x4cd4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_3!.data:0x4d00c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_5!.data:0x4d87c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_6!.data:0x4d8cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_7!.data:0x4d8d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_8!.data:0x4d8dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_8"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_6!.data:0x4da40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_particle_emitter_models_bytes_6"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_7!.data:0x4daa0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_particle_emitter_models_bytes_7"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_8!.data:0x4db00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_particle_emitter_models_bytes_8"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_9!.data:0x4db40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_particle_emitter_models_bytes_9"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_points_1!.data:0x4cb6c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_particle_emitter_models_points_1"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_points_2!.data:0x4cebc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_particle_emitter_models_points_2"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_texcoords_1!.data:0x4ccbc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_particle_emitter_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_texcoords_2!.data:0x4cf7c",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_shared_particle_emitter_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_vectors_1!.data:0x4cc14",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_particle_emitter_models_vectors_1"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_vectors_2!.data:0x4cf1c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_particle_emitter_models_vectors_2"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_bytes_5!.data:0x4d900",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_particle_emitter_models_bytes_5"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_points_3!.data:0x4d17c",
+      "format": "asset:NJS_POINT3:47",
+      "name": "ASSET_shared_particle_emitter_models_points_3"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_texcoords_3!.data:0x4d5e4",
+      "format": "asset:NJS_TEX:150",
+      "name": "ASSET_shared_particle_emitter_models_texcoords_3"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_vectors_3!.data:0x4d3b0",
+      "format": "asset:NJS_VECTOR:47",
+      "name": "ASSET_shared_particle_emitter_models_vectors_3"
+    }
+  ]
+}

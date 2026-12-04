@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_sikake_23_geometry_signed_halfwords_1!.data:0xe2514",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_egg_golem_sikake_23_geometry_signed_halfwords_1"
+    },
+    {
+      "symbol": "egg_golem_sikake_23_geometry_vertex_commands_1!.data:0xe2a44",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_egg_golem_sikake_23_geometry_vertex_commands_1"
+    },
+    {
+      "symbol": "egg_golem_sikake_23_geometry_signed_halfwords_2!.data:0xe320c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_golem_sikake_23_geometry_signed_halfwords_2"
+    },
+    {
+      "symbol": "egg_golem_sikake_23_geometry_vertex_commands_2!.data:0xe3240",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_egg_golem_sikake_23_geometry_vertex_commands_2"
+    },
+    {
+      "symbol": "egg_golem_sikake_23_geometry_signed_halfwords_3!.data:0xe32e8",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_egg_golem_sikake_23_geometry_signed_halfwords_3"
+    },
+    {
+      "symbol": "egg_golem_sikake_23_geometry_vertex_commands_3!.data:0xe33c4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_egg_golem_sikake_23_geometry_vertex_commands_3"
+    },
+    {
+      "symbol": "egg_golem_sikake_23_geometry_uvprogram_strips32_records!.data:0xe36b8",
+      "format": "asset:UVProgramStrips32",
+      "name": "ASSET_egg_golem_sikake_23_geometry_uvprogram_strips32_records"
+    }
+  ]
+}

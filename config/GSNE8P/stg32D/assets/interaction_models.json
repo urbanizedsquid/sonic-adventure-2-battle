@@ -1,0 +1,134 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_interaction_models_collision_shapes_01!.data:0x7405c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_meteor_herd_interaction_models_collision_shapes_01"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_collision_shapes_02!.data:0x7414c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_meteor_herd_interaction_models_collision_shapes_02"
+    },
+    {
+      "symbol": "meteor_herd_kd_door_shake_y!.data:0x74014",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_lbl_32_data_74014"
+    },
+    {
+      "symbol": "meteor_herd_kd_door_shake_x!.data:0x7402c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_lbl_32_data_7402C"
+    },
+    {
+      "symbol": "meteor_herd_kd_door_shake_z!.data:0x74044",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_lbl_32_data_74044"
+    },
+    {
+      "symbol": "meteor_herd_kd_door_fragment_scale!.data:0x7423c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_7423C"
+    },
+    {
+      "symbol": "meteor_herd_kd_door_fragment_spread!.data:0x74240",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_74240"
+    },
+    {
+      "symbol": "meteor_herd_kd_door_fragment_velocity!.data:0x74244",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_74244"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x742a4",
+      "format": "asset:f32",
+      "name": "ASSET_meteor_herd_interaction_models_float_value_04"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_points_01!.data:0x74338",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_meteor_herd_interaction_models_points_01"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_vectors_01!.data:0x74938",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_meteor_herd_interaction_models_vectors_01"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_texcoords!.data:0x74f38",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_meteor_herd_interaction_models_texcoords"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_ginja_materials_01!.data:0x753a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_interaction_models_ginja_materials_01"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_ginja_materials_02!.data:0x753f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_interaction_models_ginja_materials_02"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_ginja_materials_03!.data:0x75400",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_interaction_models_ginja_materials_03"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_ginja_materials_04!.data:0x75408",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_meteor_herd_interaction_models_ginja_materials_04"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_ginja_materials_05!.data:0x75418",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_interaction_models_ginja_materials_05"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_byte_stream_01!.data:0x75420",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_meteor_herd_interaction_models_byte_stream_01"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_byte_stream_02!.data:0x75500",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_meteor_herd_interaction_models_byte_stream_02"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_byte_stream_03!.data:0x756c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_meteor_herd_interaction_models_byte_stream_03"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_byte_stream_04!.data:0x75760",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_meteor_herd_interaction_models_byte_stream_04"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_byte_stream_05!.data:0x758a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_meteor_herd_interaction_models_byte_stream_05"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_ninja_materials!.data:0x75974",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_interaction_models_ninja_materials"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_model_02_mesh_sets_polygon_indices!.data:0x75988",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_meteor_herd_interaction_models_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_points_02!.data:0x75ab0",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_meteor_herd_interaction_models_points_02"
+    },
+    {
+      "symbol": "meteor_herd_interaction_models_vectors_02!.data:0x75d50",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_meteor_herd_interaction_models_vectors_02"
+    }
+  ]
+}

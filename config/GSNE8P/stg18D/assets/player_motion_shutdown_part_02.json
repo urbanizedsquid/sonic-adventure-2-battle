@@ -1,0 +1,1484 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_13_rotation_keys!.data:0xaa0d4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_14_rotation_keys!.data:0xaa114",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_17_rotation_keys!.data:0xaa154",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_18_rotation_keys!.data:0xaa194",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_19_rotation_keys!.data:0xaa1d4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_23_rotation_keys!.data:0xaa214",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_24_rotation_keys!.data:0xaa254",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_27_rotation_keys!.data:0xaa294",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_28_rotation_keys!.data:0xaa2d4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_29_rotation_keys!.data:0xaa314",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_2_position_keys!.data:0xa9fb4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_2_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_31_rotation_keys!.data:0xaa354",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_32_rotation_keys!.data:0xaa374",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_33_rotation_keys!.data:0xaa3b4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_37_rotation_keys!.data:0xaa3e4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_38_rotation_keys!.data:0xaa424",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_39_rotation_keys!.data:0xaa464",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_40_rotation_keys!.data:0xaa4a4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_40_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_41_rotation_keys!.data:0xaa4e4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_44_rotation_keys!.data:0xaa524",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_4_rotation_keys!.data:0xa9fd4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_51_rotation_keys!.data:0xaa564",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_53_rotation_keys!.data:0xaa5a4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_56_rotation_keys!.data:0xaa5e4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_57_rotation_keys!.data:0xaa624",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_58_rotation_keys!.data:0xaa664",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_59_rotation_keys!.data:0xaa6a4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_59_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_60_position_keys!.data:0xaa6e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_60_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_60_rotation_keys!.data:0xaa704",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_7_rotation_keys!.data:0xaa014",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_8_rotation_keys!.data:0xaa054",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_10_node_9_rotation_keys!.data:0xaa094",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_10_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_13_rotation_keys!.data:0x9c2d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_14_rotation_keys!.data:0x9c3d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_17_rotation_keys!.data:0x9c4d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_18_rotation_keys!.data:0x9c5d8",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_19_rotation_keys!.data:0x9c6b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_23_rotation_keys!.data:0x9c7b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_27_rotation_keys!.data:0x9c8b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_28_rotation_keys!.data:0x9c9b8",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_29_rotation_keys!.data:0x9ca88",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_32_rotation_keys!.data:0x9cb88",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_33_rotation_keys!.data:0x9cc88",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_37_rotation_keys!.data:0x9cd58",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_38_rotation_keys!.data:0x9ce58",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_39_rotation_keys!.data:0x9cf58",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_41_rotation_keys!.data:0x9d058",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_44_rotation_keys!.data:0x9d158",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_4_rotation_keys!.data:0x9bed8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_51_rotation_keys!.data:0x9d258",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_53_rotation_keys!.data:0x9d358",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_56_rotation_keys!.data:0x9d458",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_57_rotation_keys!.data:0x9d558",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_58_rotation_keys!.data:0x9d628",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_60_rotation_keys!.data:0x9d6f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_7_rotation_keys!.data:0x9bfd8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_8_rotation_keys!.data:0x9c0d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_1_node_9_rotation_keys!.data:0x9c1d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_1_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_13_rotation_keys!.data:0x9dd64",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_17_rotation_keys!.data:0x9ddd4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_18_rotation_keys!.data:0x9de54",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_19_rotation_keys!.data:0x9ded4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_23_rotation_keys!.data:0x9df54",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_27_rotation_keys!.data:0x9dfa4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_28_rotation_keys!.data:0x9e024",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_29_rotation_keys!.data:0x9e0a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_32_rotation_keys!.data:0x9e124",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_33_rotation_keys!.data:0x9e1a4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_37_rotation_keys!.data:0x9e1f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_38_rotation_keys!.data:0x9e274",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_39_rotation_keys!.data:0x9e2f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_41_rotation_keys!.data:0x9e374",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_44_rotation_keys!.data:0x9e3f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_51_rotation_keys!.data:0x9e474",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_53_rotation_keys!.data:0x9e4f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_56_rotation_keys!.data:0x9e574",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_57_rotation_keys!.data:0x9e5f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_58_rotation_keys!.data:0x9e674",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_60_rotation_keys!.data:0x9e6f4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_7_rotation_keys!.data:0x9dbe4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_8_rotation_keys!.data:0x9dc64",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_2_node_9_rotation_keys!.data:0x9dce4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_2_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_13_rotation_keys!.data:0x9f360",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_14_rotation_keys!.data:0x9f560",
+      "format": "asset:NJS_MKEY_A:26",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_17_rotation_keys!.data:0x9f700",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_18_rotation_keys!.data:0x9f900",
+      "format": "asset:NJS_MKEY_A:27",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_19_rotation_keys!.data:0x9fab0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_23_rotation_keys!.data:0x9fcb0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_24_rotation_keys!.data:0x9feb0",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_27_rotation_keys!.data:0x9ff80",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_31_rotation_keys!.data:0xa0180",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_32_rotation_keys!.data:0xa0290",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_33_rotation_keys!.data:0xa03a0",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_37_rotation_keys!.data:0xa0460",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_38_rotation_keys!.data:0xa0660",
+      "format": "asset:NJS_MKEY_A:27",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_39_rotation_keys!.data:0xa0810",
+      "format": "asset:NJS_MKEY_A:27",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_41_rotation_keys!.data:0xa09c0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_44_rotation_keys!.data:0xa0bc0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_4_rotation_keys!.data:0x9eb60",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_51_rotation_keys!.data:0xa0dc0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_53_rotation_keys!.data:0xa0fc0",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_56_rotation_keys!.data:0xa11c0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_57_rotation_keys!.data:0xa12d0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_58_rotation_keys!.data:0xa13e0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_60_rotation_keys!.data:0xa14f0",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_7_rotation_keys!.data:0x9ed60",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_8_rotation_keys!.data:0x9ef60",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_3_node_9_rotation_keys!.data:0x9f160",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_3_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_13_rotation_keys!.data:0xa1eec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_17_rotation_keys!.data:0xa1fec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_18_rotation_keys!.data:0xa20ec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_19_rotation_keys!.data:0xa21ec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_23_rotation_keys!.data:0xa22ec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_24_rotation_keys!.data:0xa23ec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_27_rotation_keys!.data:0xa24ec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_2_position_keys!.data:0xa19ec",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_2_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_31_rotation_keys!.data:0xa25ec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_32_rotation_keys!.data:0xa26ec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_33_rotation_keys!.data:0xa27ec",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_37_rotation_keys!.data:0xa289c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_38_rotation_keys!.data:0xa299c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_39_rotation_keys!.data:0xa2a6c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_41_rotation_keys!.data:0xa2b3c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_44_rotation_keys!.data:0xa2c3c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_4_rotation_keys!.data:0xa1aec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_51_rotation_keys!.data:0xa2d3c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_53_rotation_keys!.data:0xa2e3c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_56_rotation_keys!.data:0xa2f3c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_57_rotation_keys!.data:0xa303c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_58_rotation_keys!.data:0xa313c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_60_rotation_keys!.data:0xa323c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_7_rotation_keys!.data:0xa1bec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_8_rotation_keys!.data:0xa1cec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_4_node_9_rotation_keys!.data:0xa1dec",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_4_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_13_rotation_keys!.data:0xa39a8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_14_rotation_keys!.data:0xa3a28",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_17_rotation_keys!.data:0xa3a98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_18_rotation_keys!.data:0xa3b18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_19_rotation_keys!.data:0xa3b98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_23_rotation_keys!.data:0xa3c18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_24_rotation_keys!.data:0xa3c98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_27_rotation_keys!.data:0xa3d18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_28_rotation_keys!.data:0xa3d98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_29_rotation_keys!.data:0xa3e18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_2_position_keys!.data:0xa3728",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_2_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_31_rotation_keys!.data:0xa3e98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_32_rotation_keys!.data:0xa3f18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_33_rotation_keys!.data:0xa3f98",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_37_rotation_keys!.data:0xa3ff8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_38_rotation_keys!.data:0xa4078",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_39_rotation_keys!.data:0xa40f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_40_rotation_keys!.data:0xa4178",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_40_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_41_rotation_keys!.data:0xa41f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_44_rotation_keys!.data:0xa4278",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_4_rotation_keys!.data:0xa37a8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_51_rotation_keys!.data:0xa42f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_53_rotation_keys!.data:0xa4378",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_56_rotation_keys!.data:0xa43f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_57_rotation_keys!.data:0xa4478",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_58_rotation_keys!.data:0xa44f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_59_rotation_keys!.data:0xa4578",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_59_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_60_position_keys!.data:0xa45f8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_60_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_60_rotation_keys!.data:0xa4618",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_7_rotation_keys!.data:0xa3828",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_8_rotation_keys!.data:0xa38a8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_5_node_9_rotation_keys!.data:0xa3928",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_5_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_13_rotation_keys!.data:0xa4d04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_14_rotation_keys!.data:0xa4d84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_17_rotation_keys!.data:0xa4e04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_18_rotation_keys!.data:0xa4e84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_19_rotation_keys!.data:0xa4f04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_23_rotation_keys!.data:0xa4f84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_24_rotation_keys!.data:0xa5004",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_27_rotation_keys!.data:0xa5084",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_28_rotation_keys!.data:0xa5104",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_29_rotation_keys!.data:0xa5134",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_2_position_keys!.data:0xa4a84",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_2_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_31_rotation_keys!.data:0xa5164",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_32_rotation_keys!.data:0xa51e4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_33_rotation_keys!.data:0xa5264",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_35_position_keys!.data:0xa52e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_35_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_36_position_keys!.data:0xa5304",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_36_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_37_rotation_keys!.data:0xa5324",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_38_rotation_keys!.data:0xa53a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_39_rotation_keys!.data:0xa5424",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_40_rotation_keys!.data:0xa54a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_40_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_41_rotation_keys!.data:0xa5524",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_44_rotation_keys!.data:0xa55a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_4_rotation_keys!.data:0xa4b04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_51_rotation_keys!.data:0xa5624",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_53_rotation_keys!.data:0xa56a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_56_rotation_keys!.data:0xa5724",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_57_rotation_keys!.data:0xa57a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_58_rotation_keys!.data:0xa5824",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_59_rotation_keys!.data:0xa58a4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_59_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_60_position_keys!.data:0xa5924",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_60_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_60_rotation_keys!.data:0xa5954",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_7_rotation_keys!.data:0xa4b84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_8_rotation_keys!.data:0xa4c04",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_6_node_9_rotation_keys!.data:0xa4c84",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_6_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_13_rotation_keys!.data:0xa5ee0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_14_rotation_keys!.data:0xa5f20",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_17_rotation_keys!.data:0xa5f60",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_18_rotation_keys!.data:0xa5fa0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_19_rotation_keys!.data:0xa5fe0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_23_rotation_keys!.data:0xa6020",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_24_rotation_keys!.data:0xa6060",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_27_rotation_keys!.data:0xa60a0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_28_rotation_keys!.data:0xa60e0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_29_rotation_keys!.data:0xa6100",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_2_position_keys!.data:0xa5dc0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_2_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_31_rotation_keys!.data:0xa6120",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_32_rotation_keys!.data:0xa6140",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_33_rotation_keys!.data:0xa6180",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_37_rotation_keys!.data:0xa61a0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_38_rotation_keys!.data:0xa61e0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_39_rotation_keys!.data:0xa6220",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_40_rotation_keys!.data:0xa6260",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_40_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_41_rotation_keys!.data:0xa62a0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_44_rotation_keys!.data:0xa62e0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_4_rotation_keys!.data:0xa5de0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_51_rotation_keys!.data:0xa6320",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_53_rotation_keys!.data:0xa6360",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_56_rotation_keys!.data:0xa63a0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_57_rotation_keys!.data:0xa63e0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_58_rotation_keys!.data:0xa6420",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_59_rotation_keys!.data:0xa6460",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_59_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_60_position_keys!.data:0xa64a0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_60_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_60_rotation_keys!.data:0xa64c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_7_rotation_keys!.data:0xa5e20",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_8_rotation_keys!.data:0xa5e60",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_7_node_9_rotation_keys!.data:0xa5ea0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_7_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_13_rotation_keys!.data:0xa6d4c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_14_rotation_keys!.data:0xa6e5c",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_17_rotation_keys!.data:0xa6f4c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_18_rotation_keys!.data:0xa705c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_19_rotation_keys!.data:0xa716c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_23_rotation_keys!.data:0xa727c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_24_rotation_keys!.data:0xa738c",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_27_rotation_keys!.data:0xa747c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_28_rotation_keys!.data:0xa758c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_29_rotation_keys!.data:0xa769c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_2_position_keys!.data:0xa68ec",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_2_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_31_rotation_keys!.data:0xa77ac",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_32_rotation_keys!.data:0xa78bc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_33_rotation_keys!.data:0xa79bc",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_37_rotation_keys!.data:0xa7a2c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_38_rotation_keys!.data:0xa7b3c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_39_rotation_keys!.data:0xa7c4c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_40_rotation_keys!.data:0xa7d5c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_40_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_41_rotation_keys!.data:0xa7e6c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_44_rotation_keys!.data:0xa7f7c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_4_rotation_keys!.data:0xa690c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_51_rotation_keys!.data:0xa808c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_53_rotation_keys!.data:0xa819c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_56_rotation_keys!.data:0xa82ac",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_57_rotation_keys!.data:0xa83bc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_58_rotation_keys!.data:0xa849c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_59_rotation_keys!.data:0xa857c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_59_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_60_position_keys!.data:0xa868c",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_60_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_60_rotation_keys!.data:0xa871c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_7_rotation_keys!.data:0xa6a1c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_8_rotation_keys!.data:0xa6b2c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_8_node_9_rotation_keys!.data:0xa6c3c",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_8_node_9_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_13_rotation_keys!.data:0xa8e98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_13_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_14_rotation_keys!.data:0xa8f18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_14_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_17_rotation_keys!.data:0xa8f98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_17_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_18_rotation_keys!.data:0xa9018",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_18_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_19_rotation_keys!.data:0xa9098",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_19_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_23_rotation_keys!.data:0xa9118",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_23_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_24_rotation_keys!.data:0xa9198",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_24_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_27_rotation_keys!.data:0xa9218",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_27_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_28_rotation_keys!.data:0xa9298",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_28_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_29_rotation_keys!.data:0xa9318",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_29_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_2_position_keys!.data:0xa8c18",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_2_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_31_rotation_keys!.data:0xa9398",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_31_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_32_rotation_keys!.data:0xa9418",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_32_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_33_rotation_keys!.data:0xa9498",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_33_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_37_rotation_keys!.data:0xa9518",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_37_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_38_rotation_keys!.data:0xa9598",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_38_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_39_rotation_keys!.data:0xa9618",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_39_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_40_rotation_keys!.data:0xa9698",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_40_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_41_rotation_keys!.data:0xa9718",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_41_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_44_rotation_keys!.data:0xa9798",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_44_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_4_rotation_keys!.data:0xa8c98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_4_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_51_rotation_keys!.data:0xa9818",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_51_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_53_rotation_keys!.data:0xa9898",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_53_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_56_rotation_keys!.data:0xa9918",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_56_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_57_rotation_keys!.data:0xa9998",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_57_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_58_rotation_keys!.data:0xa9a18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_58_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_59_rotation_keys!.data:0xa9a98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_59_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_60_position_keys!.data:0xa9b18",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_60_position_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_60_rotation_keys!.data:0xa9b48",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_60_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_7_rotation_keys!.data:0xa8d18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_7_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_8_rotation_keys!.data:0xa8d98",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_8_rotation_keys"
+    },
+    {
+      "symbol": "dry_lagoon_player_motion_shutdown_motion_9_node_9_rotation_keys!.data:0xa8e18",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_dry_lagoon_player_motion_shutdown_motion_9_node_9_rotation_keys"
+    }
+  ]
+}

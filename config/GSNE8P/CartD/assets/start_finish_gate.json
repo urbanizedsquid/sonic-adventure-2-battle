@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "CartRaceStartSignedWord_01!.data:0x2ec188",
+      "format": "asset:s32",
+      "name": "ASSET_CartRaceStartSignedWord_01"
+    },
+    {
+      "symbol": "CartRaceStartSignedWord_02!.data:0x2ec198",
+      "format": "asset:s32",
+      "name": "ASSET_CartRaceStartSignedWord_02"
+    },
+    {
+      "symbol": "cart_start_exec_name!.data:0x2ec18c",
+      "format": "asset:u8:10",
+      "name": "ASSET_cart_start_exec_name"
+    },
+    {
+      "symbol": "cart_start_goal_exec_name!.data:0x2ec19c",
+      "format": "asset:u8:14",
+      "name": "ASSET_cart_start_goal_exec_name"
+    }
+  ]
+}

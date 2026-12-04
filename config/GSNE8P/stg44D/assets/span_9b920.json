@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_cnk_vertex_normal20_01!.data:0xa8e14",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_mad_space_cnk_vertex_normal20_01"
+    },
+    {
+      "symbol": "mad_space_cnk_vertex_normal20_02!.data:0xa9164",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_mad_space_cnk_vertex_normal20_02"
+    },
+    {
+      "symbol": "mad_space_cnk_vertex_normal34!.data:0xa8974",
+      "format": "asset:Fields_R_u32_u32_A34_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_mad_space_cnk_vertex_normal34"
+    },
+    {
+      "symbol": "mad_space_enemy_bomb_chunk_model_01_polygon_commands!.data:0xa8740",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_44_data_A8740"
+    },
+    {
+      "symbol": "mad_space_enemy_bomb_chunk_model_02_polygon_commands!.data:0xa8cc8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_44_data_A8CC8"
+    },
+    {
+      "symbol": "mad_space_enemy_bomb_chunk_model_03_polygon_commands!.data:0xa9018",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_44_data_A9018"
+    }
+  ]
+}

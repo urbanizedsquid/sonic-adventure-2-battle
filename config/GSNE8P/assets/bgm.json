@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "bgmVolumeAttenuation!.sdata:0x803ad340",
+      "format": "asset:s32",
+      "name": "ASSET_bgmVolumeAttenuation"
+    },
+    {
+      "symbol": "currentVoiceArchiveLanguage!.sdata:0x803ad344",
+      "format": "asset:s8",
+      "name": "ASSET_currentVoiceArchiveLanguage"
+    }
+  ]
+}

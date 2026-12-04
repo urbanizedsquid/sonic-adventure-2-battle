@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cart_race_hud_records_cart_hud_number_01!.data:0x2ede30",
+      "format": "asset:Fields_R_u8_u8_Z2_s32_s32_R_f32_f32_f32_E_f32_u32_E",
+      "name": "ASSET_cart_race_hud_records_cart_hud_number_01"
+    },
+    {
+      "symbol": "cart_race_hud_records_cart_hud_number_02!.data:0x2ede50",
+      "format": "asset:Fields_R_u8_u8_Z2_s32_s32_R_f32_f32_f32_E_f32_u32_E",
+      "name": "ASSET_cart_race_hud_records_cart_hud_number_02"
+    },
+    {
+      "symbol": "cart_race_hud_records_cart_hud_number_03!.data:0x2ede70",
+      "format": "asset:Fields_R_u8_u8_Z2_s32_s32_R_f32_f32_f32_E_f32_u32_E",
+      "name": "ASSET_cart_race_hud_records_cart_hud_number_03"
+    },
+    {
+      "symbol": "cart_race_hud_records_texture_animation_values!.data:0x2edb88",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:34",
+      "name": "ASSET_cart_race_hud_records_texture_animation_values"
+    },
+    {
+      "symbol": "cart_race_hud_word_values!.data:0x2edb78",
+      "format": "asset:int:4",
+      "name": "ASSET_lbl_81_data_2EDB78"
+    }
+  ]
+}

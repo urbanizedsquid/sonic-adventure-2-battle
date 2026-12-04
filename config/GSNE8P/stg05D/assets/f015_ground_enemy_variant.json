@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_ground_enemy_variant_chunk_object_model_polygon_list!.data:0xa5f14",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_pumpkin_hill_ground_enemy_variant_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "pumpkin_hill_stage_resources_uv_program!.data:0xa5e28",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_A2_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_pumpkin_hill_stage_resources_uv_program"
+    },
+    {
+      "symbol": "pumpkin_hill_ground_enemy_variant_motion_node_1_position_keys!.data:0xa5d7c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pumpkin_hill_ground_enemy_variant_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "pumpkin_hill_ground_enemy_variant_motion_node_3_position_keys!.data:0xa5d9c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pumpkin_hill_ground_enemy_variant_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "pumpkin_hill_ground_enemy_variant_vertex_list_1!.data:0xa5a80",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_pumpkin_hill_ground_enemy_variant_vertex_list_1"
+    },
+    {
+      "symbol": "pumpkin_hill_ground_enemy_variant_vertex_list_2!.data:0xa6074",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pumpkin_hill_ground_enemy_variant_vertex_list_2"
+    }
+  ]
+}

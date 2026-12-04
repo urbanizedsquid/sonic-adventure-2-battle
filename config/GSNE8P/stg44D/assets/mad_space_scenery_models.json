@@ -1,0 +1,184 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_01!.data:0x287f8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_06!.data:0x2908c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_06"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_07!.data:0x29518",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_07"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_12!.data:0x29c8c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_12"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_01_opaque_mesh_sets_display_list!.data:0x28860",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_mad_space_scenery_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_03_opaque_mesh_sets_display_list!.data:0x29580",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_mad_space_scenery_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_02!.data:0x29024",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_02"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_03!.data:0x29074",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_03"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_04!.data:0x2907c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_04"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_05!.data:0x29084",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_05"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_08!.data:0x29c24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_08"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_09!.data:0x29c74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_09"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_10!.data:0x29c7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_10"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_materials_11!.data:0x29c84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_mad_space_scenery_models_materials_11"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_01_vertex_arrays_colors_01!.data:0x28730",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_mad_space_mad_space_scenery_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list!.data:0x290a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_01!.data:0x29120",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_02!.data:0x29180",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_03!.data:0x291a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_04!.data:0x29220",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_mad_space_scenery_models_02_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_02_vertex_arrays_colors_01!.data:0x28d04",
+      "format": "asset:Uint32:82",
+      "name": "ASSET_mad_space_mad_space_scenery_models_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_03_vertex_arrays_colors_01!.data:0x29450",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_mad_space_mad_space_scenery_models_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list!.data:0x29ca0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_01!.data:0x29d20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_02!.data:0x29d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_03!.data:0x29da0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_04!.data:0x29e20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_mad_space_scenery_models_04_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_04_vertex_arrays_colors_01!.data:0x2994c",
+      "format": "asset:Uint32:64",
+      "name": "ASSET_mad_space_mad_space_scenery_models_04_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_positions_01!.data:0x28670",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_mad_space_mad_space_scenery_models_positions_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_positions_02!.data:0x2892c",
+      "format": "asset:NJS_POINT3:82",
+      "name": "ASSET_mad_space_mad_space_scenery_models_positions_02"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_positions_03!.data:0x29390",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_mad_space_mad_space_scenery_models_positions_03"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_positions_04!.data:0x2964c",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_mad_space_mad_space_scenery_models_positions_04"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_uvs_01!.data:0x28770",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_mad_space_mad_space_scenery_models_uvs_01"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_uvs_02!.data:0x28e4c",
+      "format": "asset:NJS_TEX:102",
+      "name": "ASSET_mad_space_mad_space_scenery_models_uvs_02"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_uvs_03!.data:0x29490",
+      "format": "asset:NJS_TEX:18",
+      "name": "ASSET_mad_space_mad_space_scenery_models_uvs_03"
+    },
+    {
+      "symbol": "mad_space_mad_space_scenery_models_uvs_04!.data:0x29a4c",
+      "format": "asset:NJS_TEX:102",
+      "name": "ASSET_mad_space_mad_space_scenery_models_uvs_04"
+    }
+  ]
+}

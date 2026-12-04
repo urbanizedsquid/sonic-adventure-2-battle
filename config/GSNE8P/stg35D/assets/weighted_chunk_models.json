@@ -1,0 +1,164 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_object_02!.data:0xe750c",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_object_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_object_11!.data:0xe8e14",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_object_11"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_01_model_vertices!.data:0xe73a8",
+      "format": "asset:Fields_R_u32_u16_u16_A11_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_01_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_03_model_vertices!.data:0xe7548",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_03_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_04_model_vertices!.data:0xe77fc",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_04_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_05_model_vertices!.data:0xe7b70",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_05_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_06_model_vertices!.data:0xe7dcc",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_06_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_07_model_vertices!.data:0xe8028",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_07_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_08_model_vertices!.data:0xe832c",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_08_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_09_model_vertices!.data:0xe8668",
+      "format": "asset:Fields_R_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_09_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_10_model_vertices!.data:0xe88e0",
+      "format": "asset:Fields_R_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A37_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_10_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_12_model_vertices!.data:0xe8e4c",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_12_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_13_model_vertices!.data:0xe9100",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_13_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_14_model_vertices!.data:0xe9474",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_14_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_15_model_vertices!.data:0xe96d0",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_15_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_16_model_vertices!.data:0xe992c",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_16_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_17_model_vertices!.data:0xe9c30",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_17_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_18_model_vertices!.data:0xe9f6c",
+      "format": "asset:Fields_R_u32_u32_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_18_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_19_model_vertices!.data:0xea1e4",
+      "format": "asset:Fields_R_u32_u32_A5_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A37_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_19_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_model_18_vertices!.data:0xeb564",
+      "format": "asset:Fields_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A74_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_model_18_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_03_model_polygons!.data:0xe7544",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_03_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_01!.data:0xec1ec",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_02!.data:0xec25c",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_03!.data:0xec2bc",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_04!.data:0xec4c8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_05!.data:0xec5d8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_06!.data:0xec6e8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_07!.data:0xec7f8",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_08!.data:0xec908",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_08"
+    },
+    {
+      "symbol": "cannons_core_eggman_weighted_chunk_models_angle_keys_09!.data:0xeca18",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_cannons_core_eggman_weighted_chunk_models_angle_keys_09"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_13!.data:0xea718",
+      "format": "asset:Sint16:1830",
+      "name": "ASSET_chain_enemy_signed_halfword_13"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_14!.data:0xecbe4",
+      "format": "asset:Sint16:438",
+      "name": "ASSET_chain_enemy_signed_halfword_14"
+    }
+  ]
+}

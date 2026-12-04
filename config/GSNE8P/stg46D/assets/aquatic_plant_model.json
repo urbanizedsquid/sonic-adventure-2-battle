@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_aquatic_plant_model_model_vertices!.data:0xaab0",
+      "format": "asset:Fields_R_u32_u32_A171_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_dry_lagoon_2p_aquatic_plant_model_model_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_aquatic_plant_model_model_polygons!.data:0xa400",
+      "format": "asset:Sint16:856",
+      "name": "ASSET_dry_lagoon_2p_aquatic_plant_model_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_aquatic_plant_model_vectors!.data:0xb5bc",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_aquatic_plant_model_vectors"
+    }
+  ]
+}

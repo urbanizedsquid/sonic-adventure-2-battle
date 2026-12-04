@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xc2980",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xc32a4",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xc1a60",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xc2188",
+      "format": "asset:Sint16:171",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xc24bc",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    }
+  ]
+}

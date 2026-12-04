@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_diffuse_chunk_model_signed_halfwords!.data:0x70",
+      "format": "asset:Sint16:678",
+      "name": "ASSET_shared_diffuse_chunk_model_signed_halfwords"
+    },
+    {
+      "symbol": "shared_diffuse_chunk_model_cnk_diffuse_stream121_records!.data:0x5bc",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_shared_diffuse_chunk_model_cnk_diffuse_stream121_records"
+    }
+  ]
+}

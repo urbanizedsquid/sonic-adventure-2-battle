@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_dust_chunk_model_polygons!.data:0xdf0cc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_egg_quarters_dust_chunk_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_dust_chunk_model_vertices!.data:0xdf18c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_egg_quarters_dust_chunk_model_vertices"
+    }
+  ]
+}

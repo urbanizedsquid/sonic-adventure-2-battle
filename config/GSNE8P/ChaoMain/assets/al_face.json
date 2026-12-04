@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "AL_EyeTexIdList!.rodata:0xc08",
+      "format": "asset:u16:14",
+      "name": "ASSET_AL_EyeTexIdList"
+    },
+    {
+      "symbol": "AL_MouthTexIdList!.rodata:0xc24",
+      "format": "asset:u16:26",
+      "name": "ASSET_AL_MouthTexIdList"
+    },
+    {
+      "symbol": "EyeColorTexIdList!.rodata:0xc58",
+      "format": "asset:u16:9",
+      "name": "ASSET_EyeColorTexIdList"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_single_texture_chunk_model_signed_halfwords!.data:0x7dcf4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_eternal_engine_single_texture_chunk_model_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_single_texture_chunk_model_vertex_commands!.data:0x7dd5c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_eternal_engine_single_texture_chunk_model_vertex_commands"
+    }
+  ]
+}

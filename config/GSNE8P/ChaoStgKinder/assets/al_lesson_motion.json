@@ -1,0 +1,1284 @@
+{
+  "members": [
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_01!.data:0x2f148",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_01!.data:0x2f1c4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_02!.data:0x2f2c4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_03!.data:0x2f3c4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_04!.data:0x2f4c4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_02!.data:0x2f5c4",
+      "format": "asset:NJS_MKEY_F:15",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_05!.data:0x2f6b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_06!.data:0x2f7b4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_03!.data:0x2f950",
+      "format": "asset:NJS_MKEY_F:14",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_07!.data:0x2fa30",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_07"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_08!.data:0x2fb50",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_08"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_09!.data:0x2fc60",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_09"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_10!.data:0x2fd80",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_10"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_11!.data:0x2fe50",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_11"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_04!.data:0x2fea0",
+      "format": "asset:NJS_MKEY_F:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_05!.data:0x2ffc0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_12!.data:0x2ffe0",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_12"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_06!.data:0x30100",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_13!.data:0x30120",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_13"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_14!.data:0x302dc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_14"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_07!.data:0x3035c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_07"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_15!.data:0x3037c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_15"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_08!.data:0x303fc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_08"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_16!.data:0x3041c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_16"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_09!.data:0x3049c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_09"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_17!.data:0x304bc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_17"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_10!.data:0x3053c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_10"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_11!.data:0x305bc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_11"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_18!.data:0x305dc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_18"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_12!.data:0x3065c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_12"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_19!.data:0x3067c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_19"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_20!.data:0x30798",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_20"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_21!.data:0x30818",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_21"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_22!.data:0x308d4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_22"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_23!.data:0x30980",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_23"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_24!.data:0x30a00",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_24"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_25!.data:0x30abc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_25"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_26!.data:0x30b68",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_26"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_27!.data:0x30c14",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_27"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_13!.data:0x30cc0",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_13"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_28!.data:0x30dc0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_28"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_29!.data:0x30e50",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_29"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_30!.data:0x30f50",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_30"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_31!.data:0x31050",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_31"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_32!.data:0x31150",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_32"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_33!.data:0x31250",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_33"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_34!.data:0x31340",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_34"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_35!.data:0x31430",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_35"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_14!.data:0x314c0",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_14"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_36!.data:0x31550",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_36"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_37!.data:0x315c0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_37"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_38!.data:0x31650",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_38"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_15!.data:0x316e0",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_15"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_39!.data:0x318bc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_39"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_40!.data:0x319bc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_40"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_41!.data:0x31abc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_41"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_42!.data:0x31bbc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_42"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_43!.data:0x31cbc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_43"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_44!.data:0x31dbc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_44"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_45!.data:0x31ebc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_45"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_46!.data:0x31fbc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_46"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_47!.data:0x320bc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_47"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_48!.data:0x321bc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_48"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_49!.data:0x322bc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_49"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_16!.data:0x323bc",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_16"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_50!.data:0x3245c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_50"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_51!.data:0x325c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_51"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_52!.data:0x32648",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_52"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_53!.data:0x326c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_53"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_54!.data:0x32748",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_54"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_55!.data:0x327c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_55"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_56!.data:0x32848",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_56"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_57!.data:0x328c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_57"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_58!.data:0x32948",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_58"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_59!.data:0x329c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_59"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_60!.data:0x32a48",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_60"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_61!.data:0x32ac8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_61"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_17!.data:0x32b48",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_17"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_18!.data:0x32cf4",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_18"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_62!.data:0x32df4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_62"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_19!.data:0x32ef4",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_19"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_63!.data:0x32ff4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_63"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_20!.data:0x330f4",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_20"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_64!.data:0x331f4",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_64"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_21!.data:0x332f4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_21"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_65!.data:0x33314",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_65"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_22!.data:0x33414",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_22"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_66!.data:0x33434",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_66"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_23!.data:0x33534",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_23"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_24!.data:0x33554",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_24"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_67!.data:0x33574",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_67"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_68!.data:0x33674",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_68"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_69!.data:0x33774",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_69"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_70!.data:0x33874",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_70"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_25!.data:0x33a50",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_25"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_26!.data:0x33a70",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_26"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_71!.data:0x33af0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_71"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_27!.data:0x33b70",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_27"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_72!.data:0x33bf0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_72"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_73!.data:0x33c70",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_73"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_74!.data:0x33cf0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_74"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_75!.data:0x33d70",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_75"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_76!.data:0x33df0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_76"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_77!.data:0x33e70",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_77"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_78!.data:0x33ef0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_78"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_79!.data:0x33f70",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_79"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_80!.data:0x33ff0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_80"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_28!.data:0x3414c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_28"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_81!.data:0x3416c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_81"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_29!.data:0x3418c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_29"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_30!.data:0x341ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_30"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_82!.data:0x341cc",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_82"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_83!.data:0x342cc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_83"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_84!.data:0x342ec",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_84"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_85!.data:0x3430c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_85"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_86!.data:0x3440c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_86"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_87!.data:0x3450c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_87"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_88!.data:0x3460c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_88"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_89!.data:0x3470c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_89"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_90!.data:0x3480c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_90"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_91!.data:0x3490c",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_91"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_92!.data:0x34ae8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_92"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_93!.data:0x34be8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_93"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_94!.data:0x34d24",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_94"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_31!.data:0x34e34",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_31"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_95!.data:0x34f34",
+      "format": "asset:NJS_MKEY_A:19",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_95"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_96!.data:0x35064",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_96"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_97!.data:0x35154",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_97"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_98!.data:0x35294",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_98"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_99!.data:0x353d4",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_99"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_100!.data:0x35514",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_100"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_101!.data:0x35654",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_101"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_32!.data:0x356a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_32"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_102!.data:0x35714",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_102"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_103!.data:0x35834",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_103"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_104!.data:0x35a20",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_104"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_105!.data:0x35af0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_105"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_106!.data:0x35c30",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_106"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_107!.data:0x35d70",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_107"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_108!.data:0x35e40",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_108"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_109!.data:0x35ee0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_109"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_33!.data:0x35f80",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_33"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_110!.data:0x36020",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_110"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_34!.data:0x360c0",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_34"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_111!.data:0x36160",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_111"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_112!.data:0x362a0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_112"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_113!.data:0x364ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_113"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_114!.data:0x3652c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_114"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_115!.data:0x365ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_115"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_116!.data:0x3662c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_116"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_117!.data:0x366ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_117"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_118!.data:0x3672c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_118"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_35!.data:0x367ac",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_35"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_119!.data:0x3682c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_119"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_120!.data:0x3687c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_120"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_121!.data:0x3689c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_121"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_122!.data:0x36988",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_122"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_123!.data:0x36a48",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_123"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_124!.data:0x36b08",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_124"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_36!.data:0x36bc8",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_36"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_125!.data:0x36c58",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_125"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_126!.data:0x36d18",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_126"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_01!.data:0x36ef4",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_01_01!.data:0x37188",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_01_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_02_01!.data:0x3741c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_02_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_03_01!.data:0x376b0",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_03_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_04_01!.data:0x37944",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_04_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_05_01!.data:0x37bd8",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_05_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_06_01!.data:0x37e6c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_06_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_07_01!.data:0x38100",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_07_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_08_01!.data:0x38394",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_08_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_09_01!.data:0x38628",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_09_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_10_01!.data:0x388bc",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_10_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_02!.data:0x38ba8",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_01_02!.data:0x38e3c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_01_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_02_02!.data:0x390d0",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_02_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_03_02!.data:0x39364",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_03_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_04_02!.data:0x395f8",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_04_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_05_02!.data:0x3988c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_05_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_06_02!.data:0x39b20",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_06_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_07_02!.data:0x39db4",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_07_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_08_02!.data:0x3a048",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_08_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_09_02!.data:0x3a2dc",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_09_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_10_02!.data:0x3a570",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_10_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_37!.data:0x3a978",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_37"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_127!.data:0x3a998",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_127"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_128!.data:0x3aa28",
+      "format": "asset:NJS_MKEY_A:19",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_128"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_38!.data:0x3ab58",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_38"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_129!.data:0x3ab98",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_129"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_130!.data:0x3abb8",
+      "format": "asset:NJS_MKEY_A:19",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_130"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_39!.data:0x3ace8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_39"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_131!.data:0x3ad28",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_131"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_132!.data:0x3ad48",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_132"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_40!.data:0x3ae68",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_40"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_03!.data:0x3aff4",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_01_03!.data:0x3b288",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_01_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_02_03!.data:0x3b51c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_02_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_03_03!.data:0x3b7b0",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_03_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_04_03!.data:0x3ba44",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_04_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_05_03!.data:0x3bcd8",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_05_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_06_03!.data:0x3bf6c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_06_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_07_03!.data:0x3c200",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_07_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_08_03!.data:0x3c494",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_08_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_09_03!.data:0x3c728",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_09_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_10_03!.data:0x3c9bc",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_10_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_11_01!.data:0x3cc50",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_11_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_12_01!.data:0x3cee4",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_12_01"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_04!.data:0x3d1e0",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_01_04!.data:0x3d474",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_01_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_02_04!.data:0x3d708",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_02_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_03_04!.data:0x3d99c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_03_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_04_04!.data:0x3dc30",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_04_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_05_04!.data:0x3dec4",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_05_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_06_04!.data:0x3e158",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_06_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_07_04!.data:0x3e3ec",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_07_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_08_04!.data:0x3e680",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_08_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_09_04!.data:0x3e914",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_09_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_10_04!.data:0x3eba8",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_10_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_11_02!.data:0x3ee3c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_11_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_12_02!.data:0x3f0d0",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_12_02"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_133!.data:0x3f4e8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_133"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_134!.data:0x3f5e8",
+      "format": "asset:NJS_MKEY_A:18",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_134"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_41!.data:0x3f708",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_41"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_135!.data:0x3f738",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_135"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_136!.data:0x3f768",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_136"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_42!.data:0x3f8a8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_42"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_137!.data:0x3f8e8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_137"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_angle_keys_138!.data:0x3f978",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_angle_keys_138"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_vector_keys_43!.data:0x3fab8",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_vector_keys_43"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_05!.data:0x3fca4",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_01_05!.data:0x3ff38",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_01_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_02_05!.data:0x401cc",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_02_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_03_05!.data:0x40460",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_03_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_04_05!.data:0x406f4",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_04_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_05_05!.data:0x40988",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_05_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_06_05!.data:0x40c1c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_06_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_07_05!.data:0x40eb0",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_07_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_08_05!.data:0x41144",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_08_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_09_05!.data:0x413d8",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_09_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_10_05!.data:0x4166c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_10_05"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_11_03!.data:0x41900",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_11_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_12_03!.data:0x41b94",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_12_03"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_06!.data:0x41e90",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_01_06!.data:0x42124",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_01_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_02_06!.data:0x423b8",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_02_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_03_06!.data:0x4264c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_03_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_04_06!.data:0x428e0",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_04_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_05_06!.data:0x42b74",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_05_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_06_06!.data:0x42e08",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_06_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_07_06!.data:0x4309c",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_07_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_08_06!.data:0x43330",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_08_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_09_06!.data:0x435c4",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_09_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_10_06!.data:0x43858",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_10_06"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_11_04!.data:0x43aec",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_11_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_12_04!.data:0x43d80",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_12_04"
+    },
+    {
+      "symbol": "chaostgkinder_al_lesson_motion_shape_13!.data:0x44014",
+      "format": "asset:NJS_VECTOR:55",
+      "name": "ASSET_chaostgkinder_al_lesson_motion_shape_13"
+    }
+  ]
+}

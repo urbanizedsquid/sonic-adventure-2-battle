@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "emblemResultNumericValueOffsetX!.data:0x98e60",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultNumericValueOffsetX"
+    },
+    {
+      "symbol": "emblemResultNumericSuffixOffsetX!.data:0x98e64",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultNumericSuffixOffsetX"
+    },
+    {
+      "symbol": "emblemResultListOriginX!.data:0x98e68",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultListOriginX"
+    },
+    {
+      "symbol": "emblemResultListOriginY!.data:0x98e6c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultListOriginY"
+    },
+    {
+      "symbol": "emblemResultListOriginZ!.data:0x98e70",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultListOriginZ"
+    },
+    {
+      "symbol": "emblemResultListRowSpacingY!.data:0x98e74",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultListRowSpacingY"
+    },
+    {
+      "symbol": "emblemResultSelectedLabelScale!.data:0x98e78",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSelectedLabelScale"
+    },
+    {
+      "symbol": "emblemResultElapsedTimeOffsetX!.data:0x98e7c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultElapsedTimeOffsetX"
+    },
+    {
+      "symbol": "emblemResultElapsedTimeOffsetY!.data:0x98e80",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultElapsedTimeOffsetY"
+    },
+    {
+      "symbol": "emblemResultTimeDigitScale!.data:0x98e84",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultTimeDigitScale"
+    },
+    {
+      "symbol": "emblemResultSummaryHeaderSpriteOffsetX!.data:0x98e88",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummaryHeaderSpriteOffsetX"
+    },
+    {
+      "symbol": "emblemResultSummaryHeaderSpriteOffsetY!.data:0x98e8c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummaryHeaderSpriteOffsetY"
+    },
+    {
+      "symbol": "emblemResultAlternateTimeLabelOffsetX!.data:0x98e90",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultAlternateTimeLabelOffsetX"
+    },
+    {
+      "symbol": "emblemResultAlternateTimeLabelOffsetY!.data:0x98e94",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultAlternateTimeLabelOffsetY"
+    },
+    {
+      "symbol": "emblemResultEmblemCountLabelOffsetX!.data:0x98e98",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemCountLabelOffsetX"
+    },
+    {
+      "symbol": "emblemResultEmblemCountLabelOffsetY!.data:0x98e9c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemCountLabelOffsetY"
+    },
+    {
+      "symbol": "emblemResultEmblemCountOffsetX!.data:0x98ea0",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemCountOffsetX"
+    },
+    {
+      "symbol": "emblemResultEmblemCountOffsetY!.data:0x98ea4",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemCountOffsetY"
+    },
+    {
+      "symbol": "emblemResultEmblemTotalLabelOffsetX!.data:0x98ea8",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemTotalLabelOffsetX"
+    },
+    {
+      "symbol": "emblemResultEmblemTotalLabelOffsetY!.data:0x98eac",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemTotalLabelOffsetY"
+    },
+    {
+      "symbol": "emblemResultEmblemTotalOffsetX!.data:0x98eb0",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemTotalOffsetX"
+    },
+    {
+      "symbol": "emblemResultSummaryPlayTimeOffsetX!.data:0x98eb4",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummaryPlayTimeOffsetX"
+    },
+    {
+      "symbol": "emblemResultSummaryPlayTimeOffsetY!.data:0x98eb8",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummaryPlayTimeOffsetY"
+    },
+    {
+      "symbol": "emblemResultAlternateTimeOffsetX!.data:0x98ebc",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultAlternateTimeOffsetX"
+    },
+    {
+      "symbol": "emblemResultSummarySuffixOffsetX!.data:0x98ec0",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummarySuffixOffsetX"
+    },
+    {
+      "symbol": "emblemResultSummarySuffixOffsetY!.data:0x98ec4",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummarySuffixOffsetY"
+    },
+    {
+      "symbol": "emblemResultSummaryNumberOffsetX!.data:0x98ec8",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummaryNumberOffsetX"
+    },
+    {
+      "symbol": "emblemResultSummaryNumberOffsetY!.data:0x98ecc",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummaryNumberOffsetY"
+    },
+    {
+      "symbol": "emblemResultEmblemCountDigitScale!.data:0x98ed0",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemCountDigitScale"
+    },
+    {
+      "symbol": "emblemResultEmblemTotalDigitScale!.data:0x98ed4",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultEmblemTotalDigitScale"
+    },
+    {
+      "symbol": "emblemResultAlternateTimeDigitScale!.data:0x98ed8",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultAlternateTimeDigitScale"
+    },
+    {
+      "symbol": "emblemResultSummaryNumberDigitScale!.data:0x98edc",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultSummaryNumberDigitScale"
+    },
+    {
+      "symbol": "emblemResultListDetailsOffsetX!.data:0x98ee0",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultListDetailsOffsetX"
+    },
+    {
+      "symbol": "emblemResultMessageLineHeight!.data:0x9977c",
+      "format": "asset:f32",
+      "name": "ASSET_emblemResultMessageLineHeight"
+    },
+    {
+      "symbol": "emblemResultMessageLayouts!.data:0x98ee4",
+      "format": "asset:Fields_R_A5_s32_s32_f32_A5_A3_f32_E:25",
+      "name": "ASSET_emblemResultMessageLayouts"
+    },
+    {
+      "symbol": "emblemResultMessageColorNeedsInit!.data:0x99780",
+      "format": "asset:s32",
+      "name": "ASSET_emblemResultMessageColorNeedsInit"
+    },
+    {
+      "symbol": "emblemResultOptionalIconPosition!.data:0x99784",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_emblemResultOptionalIconPosition"
+    }
+  ]
+}

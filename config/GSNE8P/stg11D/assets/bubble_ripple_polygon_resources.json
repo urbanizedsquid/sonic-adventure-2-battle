@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_bubble_ripple_polygon_resources_signed_halfwords!.data:0x5ec64",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_iron_gate_bubble_ripple_polygon_resources_signed_halfwords"
+    }
+  ]
+}

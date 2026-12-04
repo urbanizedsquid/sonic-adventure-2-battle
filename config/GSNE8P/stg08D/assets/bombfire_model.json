@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0x52818",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x52810",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x5280c",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x52814",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "shared_bombfire_blend_end_color!.data:0x52800",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_blend_end_color"
+    },
+    {
+      "symbol": "shared_bombfire_model_unsigned_words!.data:0x527fc",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_model_unsigned_words"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0x52a68",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x52a74",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashHookDataRecord"
+    }
+  ]
+}

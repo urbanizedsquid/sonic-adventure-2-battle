@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "MovableSwitchGinjaMeshSet1Entry0DisplayList!.data:0x10c5c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_data100_e22_c0_display_list_copy_1"
+    },
+    {
+      "symbol": "MovableSwitchGinjaMeshSet2Entry0DisplayList!.data:0x10c7c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_data100_e22_c0_display_list_copy_2"
+    },
+    {
+      "symbol": "boss_last1_switch_movable_texture_list_motion_keys_4!.data:0x10c3cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_86_data_E3D6C"
+    },
+    {
+      "symbol": "boss_last1_switch_movable_texture_list_motion_keys_5!.data:0x10c3ec",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_86_data_E3D8C"
+    },
+    {
+      "symbol": "movable_switch_ginja_mesh_set3_entry0_materials!.data:0x10d0d8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_86_data_E4A78"
+    },
+    {
+      "symbol": "movable_switch_ginja_mesh_set3_entry1_materials!.data:0x10d128",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lbl_86_data_E4AC8"
+    },
+    {
+      "symbol": "boss_last1_switch_movable_texture_list_halfwords!.data:0x10d4e0",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_lbl_86_data_E4E80"
+    },
+    {
+      "symbol": "switch_movable_object_02_model_materials!.data:0x10d4cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lbl_86_data_E4E6C"
+    },
+    {
+      "symbol": "switch_movable_object_01_child_sibling_model_vertex_attribute_0_points!.data:0x10c478",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lbl_86_data_E3E18"
+    },
+    {
+      "symbol": "switch_movable_object_01_child_model_vertex_attribute_0_points!.data:0x10c66c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lbl_86_data_E400C"
+    },
+    {
+      "symbol": "switch_movable_object_01_child_sibling_model_vertex_attribute_2_texcoords!.data:0x10c508",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_lbl_86_data_E3EA8"
+    },
+    {
+      "symbol": "switch_movable_object_01_child_model_vertex_attribute_2_texcoords!.data:0x10c6fc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_lbl_86_data_E409C"
+    },
+    {
+      "symbol": "switch_movable_object_01_child_sibling_model_vertex_attribute_1_vectors!.data:0x10c4c0",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_86_data_E3E60"
+    },
+    {
+      "symbol": "switch_movable_object_01_child_model_vertex_attribute_1_vectors!.data:0x10c6b4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_86_data_E4054"
+    },
+    {
+      "symbol": "MovableSwitchGinjaMeshSet3Entry1DisplayList!.data:0x10d1a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_data100_e22_c0_display_list_copy_4"
+    },
+    {
+      "symbol": "MovableSwitchGinjaMeshSet3Entry2DisplayList!.data:0x10d2a0",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_shared_data100_e22_c0_display_list_copy_5"
+    },
+    {
+      "symbol": "switch_movable_object_01_model_vertex_attribute_0_points!.data:0x10c86c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_lbl_86_data_E420C"
+    },
+    {
+      "symbol": "switch_movable_01_chunk_polygon_list!.data:0x10af40",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_lbl_86_data_E28E0"
+    },
+    {
+      "symbol": "switch_movable_02_chunk_polygon_list!.data:0x10c084",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_lbl_86_data_E3A24"
+    },
+    {
+      "symbol": "switch_movable_object_01_model_vertex_attribute_2_texcoords!.data:0x10ce0c",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_lbl_86_data_E47AC"
+    },
+    {
+      "symbol": "switch_movable_object_01_model_vertex_attribute_1_vectors!.data:0x10cb3c",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_lbl_86_data_E44DC"
+    },
+    {
+      "symbol": "switch_movable_01_chunk_model_vertices!.data:0x10b530",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_lbl_86_data_E2ED0"
+    },
+    {
+      "symbol": "switch_movable_02_chunk_model_vertices!.data:0x10c1d8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_lbl_86_data_E3B78"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_mesh_materials_01!.data:0x56434",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_mesh_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_mesh_materials!.data:0x563e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_mesh_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_display_list!.data:0x56440",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_display_list"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_display_list_01!.data:0x566e0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_display_list_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_normals_01!.data:0x55844",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_normals_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_polygons_01!.data:0x56958",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_polygons_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_polygons_02!.data:0x56bd8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_polygons_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_polygons_03!.data:0x56f28",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_polygons_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_positions!.data:0x55124",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_positions"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_uvs_02!.data:0x55f64",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_uvs_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_vertices_01!.data:0x56a38",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_vertices_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_vertices_02!.data:0x56cf8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_vertices_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_sikake_17_geometry_vertices_03!.data:0x5715c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_cosmic_wall_2p_sikake_17_geometry_vertices_03"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_vertex_models_polygons_04!.data:0x1bc9d8",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_cannons_core_sonic_vertex_models_polygons_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_polygons_01!.data:0x1bb280",
+      "format": "asset:Sint16:439",
+      "name": "ASSET_cannons_core_sonic_vertex_models_polygons_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_polygons_02!.data:0x1bba54",
+      "format": "asset:Sint16:493",
+      "name": "ASSET_cannons_core_sonic_vertex_models_polygons_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_polygons_03!.data:0x1bc3b4",
+      "format": "asset:Sint16:307",
+      "name": "ASSET_cannons_core_sonic_vertex_models_polygons_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_vertices_01!.data:0x1bb5f0",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_sonic_vertex_models_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_vertices_02!.data:0x1bbe30",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_sonic_vertex_models_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_vertices_03!.data:0x1bc61c",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_sonic_vertex_models_vertices_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_vertices_04!.data:0x1bcabc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_vertex_models_vertices_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_vertex_models_vertices_05!.data:0x1bd048",
+      "format": "asset:CnkNormalStream68",
+      "name": "ASSET_cannons_core_sonic_vertex_models_vertices_05"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_12!.data:0x1bcc20",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_chain_enemy_signed_halfword_12"
+    }
+  ]
+}

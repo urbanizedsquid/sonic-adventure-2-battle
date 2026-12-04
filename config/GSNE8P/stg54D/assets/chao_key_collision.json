@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chaoKeyCollectionDestination!.data:0x139e78",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_E",
+      "name": "ASSET_chaoKeyCollectionDestination"
+    },
+    {
+      "symbol": "chaoKeyCollectionScale!.data:0x139e84",
+      "format": "asset:f32",
+      "name": "ASSET_chaoKeyCollectionScale"
+    }
+  ]
+}

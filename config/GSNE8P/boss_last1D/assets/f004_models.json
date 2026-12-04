@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_model_materials!.data:0xe1a2c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lbl_86_data_E1A2C"
+    },
+    {
+      "symbol": "boss_last1_family_f004_models_model_mesh_sets_polygon_indices!.data:0xe1a40",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_boss_last1_family_f004_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_02_node_01_vector_keys!.data:0xe2160",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_86_data_E2160"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_02_node_02_vector_keys!.data:0xe2180",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_86_data_E2180"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_03_angle_keys!.data:0xe1d04",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_lbl_86_data_E1D04"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_05_angle_keys!.data:0xe1db4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_86_data_E1DB4"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_06_angle_keys!.data:0xe1e94",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_86_data_E1E94"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_07_angle_keys!.data:0xe1f74",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_86_data_E1F74"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_08_angle_keys!.data:0xe2054",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_86_data_E2054"
+    },
+    {
+      "symbol": "boss_last1_vectors!.data:0xe1b78",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_boss_last1_vectors"
+    },
+    {
+      "symbol": "boss_last1_points!.data:0xe1aac",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_boss_last1_points"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_01_vector_keys!.data:0xe1ca4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_lbl_86_data_E1CA4"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_05_vector_keys!.data:0xe1d44",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_86_data_E1D44"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_06_vector_keys!.data:0xe1e24",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_86_data_E1E24"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_07_vector_keys!.data:0xe1f04",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_86_data_E1F04"
+    },
+    {
+      "symbol": "biolizard_trajectory_launcher_motion_01_node_08_vector_keys!.data:0xe1fe4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_86_data_E1FE4"
+    }
+  ]
+}

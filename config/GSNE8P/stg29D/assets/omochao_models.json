@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_float_01!.data:0x3c36c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_01"
+    },
+    {
+      "symbol": "omochao_float_02!.data:0x3c370",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_02"
+    },
+    {
+      "symbol": "omochao_float_03!.data:0x3c374",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_03"
+    },
+    {
+      "symbol": "omochao_float_04!.data:0x3c388",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_04"
+    },
+    {
+      "symbol": "omochao_float_05!.data:0x3c38c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_05"
+    },
+    {
+      "symbol": "omochao_float_06!.data:0x3c390",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_06"
+    },
+    {
+      "symbol": "omochao_float_07!.data:0x3c394",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_07"
+    },
+    {
+      "symbol": "omochao_unsigned_word_01!.data:0x3c378",
+      "format": "asset:u32",
+      "name": "ASSET_omochao_unsigned_word_01"
+    },
+    {
+      "symbol": "omochao_unsigned_word_02!.data:0x3c37c",
+      "format": "asset:u32",
+      "name": "ASSET_omochao_unsigned_word_02"
+    },
+    {
+      "symbol": "omochao_unsigned_word_03!.data:0x3c380",
+      "format": "asset:u32",
+      "name": "ASSET_omochao_unsigned_word_03"
+    },
+    {
+      "symbol": "omochao_unsigned_word_04!.data:0x3c384",
+      "format": "asset:u32",
+      "name": "ASSET_omochao_unsigned_word_04"
+    }
+  ]
+}

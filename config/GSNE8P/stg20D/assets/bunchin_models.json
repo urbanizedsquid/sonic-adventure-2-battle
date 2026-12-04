@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_bunchin_models_geometry_materials!.data:0x3a580",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_eggman_tails_bunchin_models_geometry_materials"
+    },
+    {
+      "symbol": "BunchinBounceDamping!.data:0x3ada4",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0x3adac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0x3ae3c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0x3ae44",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0x3ae40",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0x3ada0",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0x3ad9c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0x3ae4c",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinPulseStep!.data:0x3ae50",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinPulseStep"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0x3ad98",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0x3ada8",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0x3ae48",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_geometry_meshes_1_display_list!.data:0x3a5c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eggman_tails_bunchin_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_materials!.data:0x3a694",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_bunchin_models_materials"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_model_meshes_1_indices!.data:0x3a6a8",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_eggman_tails_bunchin_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_points_2!.data:0x3a6ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_bunchin_models_points_2"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_signed_halfwords_4!.data:0x3acf0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_eggman_tails_bunchin_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_vectors_2!.data:0x3a74c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_bunchin_models_vectors_2"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_vertex_list_4!.data:0x3ad10",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_eggman_tails_bunchin_models_vertex_list_4"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_points_1!.data:0x3a310",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_eggman_tails_bunchin_models_points_1"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_signed_halfwords_1!.data:0x39b00",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_eggman_tails_bunchin_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_signed_halfwords_2!.data:0x39ffc",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_eggman_tails_bunchin_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_signed_halfwords_3!.data:0x3a830",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_eggman_tails_bunchin_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_vectors_1!.data:0x3a430",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_eggman_tails_bunchin_models_vectors_1"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_vertex_list_1!.data:0x39c94",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_eggman_tails_bunchin_models_vertex_list_1"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_vertex_list_2!.data:0x3a0ac",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_eggman_tails_bunchin_models_vertex_list_2"
+    },
+    {
+      "symbol": "eggman_tails_bunchin_models_vertex_list_3!.data:0x3aa8c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_eggman_tails_bunchin_models_vertex_list_3"
+    }
+  ]
+}

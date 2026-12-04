@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "nearBufferFull!.rodata:0x801756b4",
+      "format": "asset:u8:27",
+      "name": "ASSET_nearBufferFull"
+    },
+    {
+      "symbol": "nearBufferMany!.rodata:0x801756d0",
+      "format": "asset:u8:27",
+      "name": "ASSET_nearBufferMany"
+    },
+    {
+      "symbol": "objectBufferFull!.rodata:0x80175678",
+      "format": "asset:u8:28",
+      "name": "ASSET_objectBufferFull"
+    },
+    {
+      "symbol": "rangeBufferFull!.rodata:0x80175694",
+      "format": "asset:u8:32",
+      "name": "ASSET_rangeBufferFull"
+    },
+    {
+      "symbol": "stripBufferFull!.rodata:0x801756ec",
+      "format": "asset:u8:27",
+      "name": "ASSET_stripBufferFull"
+    },
+    {
+      "symbol": "touchBufferFull!.rodata:0x80175658",
+      "format": "asset:u8:32",
+      "name": "ASSET_touchBufferFull"
+    },
+    {
+      "symbol": "collisionDebugTriangleColors!.data:0x801cc148",
+      "format": "asset:NJS_COLOR:3",
+      "name": "ASSET_collisionDebugTriangleColors"
+    },
+    {
+      "symbol": "landSweepDistanceLimits!.rodata:0x80175648",
+      "format": "asset:f32:4",
+      "name": "ASSET_landSweepDistanceLimits"
+    }
+  ]
+}

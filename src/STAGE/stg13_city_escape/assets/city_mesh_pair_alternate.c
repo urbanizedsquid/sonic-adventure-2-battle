@@ -1,0 +1,173 @@
+#include "assets/stg13D/city_mesh_pair_alternate.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern char city_escape_miu256_ce001_label_4[13];
+extern char city_escape_miu32_ce003_label_3[12];
+extern char city_escape_miu64_ce001_label_3[12];
+extern NJS_TEXNAME city_escape_city_mesh_pair_alternate_texture_list_names[3];
+extern NJS_TEXLIST city_escape_city_mesh_pair_alternate_texture_list;
+extern NJS_POINT3 city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_1_components[41];
+extern Uint32 city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_2_components[41];
+extern NJS_TEX city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_3_components[56];
+extern GJS_ARRAY city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_materials[1];
+extern Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_display_list[96];
+extern Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_display_list[64];
+extern GJS_MESHSET city_escape_city_mesh_pair_alternate_geometry_meshes_1[2];
+extern GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_materials[10];
+extern Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_display_list[96];
+extern GJS_MESHSET city_escape_city_mesh_pair_alternate_geometry_meshes_2[1];
+extern GJS_MODEL city_escape_city_mesh_pair_alternate_geometry_object_1_model;
+extern GJS_OBJECT city_escape_city_mesh_pair_alternate_geometry_object_1;
+extern NJS_POINT3 city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_1_components[4];
+extern Uint32 city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_2_components[4];
+extern NJS_TEX city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_materials[10];
+extern Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_display_list[32];
+extern GJS_MESHSET city_escape_city_mesh_pair_alternate_geometry_meshes_3[1];
+extern GJS_MODEL city_escape_city_mesh_pair_alternate_geometry_object_2_model;
+extern GJS_OBJECT city_escape_city_mesh_pair_alternate_geometry_object_2;
+
+char city_escape_miu256_ce001_label_4[13] __attribute__((aligned(4))) = "miu256_ce001";
+
+char city_escape_miu32_ce003_label_3[12] __attribute__((aligned(4))) = "miu32_ce003";
+
+char city_escape_miu64_ce001_label_3[12] __attribute__((aligned(4))) = "miu64_ce001";
+
+NJS_TEXNAME city_escape_city_mesh_pair_alternate_texture_list_names[3] = { { city_escape_miu256_ce001_label_4, 0x0u, 0x0u }, { city_escape_miu32_ce003_label_3, 0x0u, 0x0u }, { city_escape_miu64_ce001_label_3, 0x0u, 0x0u } };
+
+NJS_TEXLIST city_escape_city_mesh_pair_alternate_texture_list = { city_escape_city_mesh_pair_alternate_texture_list_names, 3 };
+
+NJS_POINT3 city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_1_components[41] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_1_components
+};
+
+Uint32 city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_2_components[41] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_3_components[56] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg13D/geometry_object_1_model_vertex_arrays.inc"
+    { geometry_object_1_model_vertex_arrays_fields_0(city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_1_components) },
+    { geometry_object_1_model_vertex_arrays_fields_1(city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_2_components) },
+    { geometry_object_1_model_vertex_arrays_fields_2(city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays_3_components) },
+    { geometry_object_1_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_materials[10] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_materials[1] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_materials
+};
+
+Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_display_list
+};
+
+Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET city_escape_city_mesh_pair_alternate_geometry_meshes_1[2] = {
+#include "assets/stg13D/city_mesh_pair_alternate_geometry_meshes_1.inc"
+    { city_mesh_pair_alternate_geometry_meshes_1_fields_0(city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_materials, city_escape_city_mesh_pair_alternate_geometry_meshes_1_1_display_list) },
+    { city_mesh_pair_alternate_geometry_meshes_1_fields_1(city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_materials, city_escape_city_mesh_pair_alternate_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_materials[10] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_materials
+};
+
+Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET city_escape_city_mesh_pair_alternate_geometry_meshes_2[1] = {
+#include "assets/stg13D/city_mesh_pair_alternate_geometry_meshes_2.inc"
+    { city_mesh_pair_alternate_geometry_meshes_2_fields_0(city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_materials, city_escape_city_mesh_pair_alternate_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL city_escape_city_mesh_pair_alternate_geometry_object_1_model = {
+#include "assets/stg13D/mesh_pair_alternate_geometry_object_1_model.inc"
+    mesh_pair_alternate_geometry_object_1_model_fields_0(city_escape_city_mesh_pair_alternate_geometry_object_1_model_vertex_arrays, NULL, city_escape_city_mesh_pair_alternate_geometry_meshes_1, city_escape_city_mesh_pair_alternate_geometry_meshes_2)
+};
+
+GJS_OBJECT city_escape_city_mesh_pair_alternate_geometry_object_1 = {
+#include "assets/stg13D/city_mesh_pair_alternate_geometry_object_1.inc"
+    city_mesh_pair_alternate_geometry_object_1_fields_0(&city_escape_city_mesh_pair_alternate_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_1_components[4] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_1_components
+};
+
+Uint32 city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_2_components[4] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_3_components[4] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg13D/geometry_object_2_model_vertex_arrays.inc"
+    { geometry_object_2_model_vertex_arrays_fields_0(city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_1_components) },
+    { geometry_object_2_model_vertex_arrays_fields_1(city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_2_components) },
+    { geometry_object_2_model_vertex_arrays_fields_2(city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays_3_components) },
+    { geometry_object_2_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_materials[10] = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_materials
+};
+
+Uint8 city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET city_escape_city_mesh_pair_alternate_geometry_meshes_3[1] = {
+#include "assets/stg13D/city_mesh_pair_alternate_geometry_meshes_3.inc"
+    { city_mesh_pair_alternate_geometry_meshes_3_fields_0(city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_materials, city_escape_city_mesh_pair_alternate_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL city_escape_city_mesh_pair_alternate_geometry_object_2_model = {
+#include "assets/stg13D/mesh_pair_alternate_geometry_object_2_model.inc"
+    mesh_pair_alternate_geometry_object_2_model_fields_0(city_escape_city_mesh_pair_alternate_geometry_object_2_model_vertex_arrays, NULL, NULL, city_escape_city_mesh_pair_alternate_geometry_meshes_3)
+};
+
+GJS_OBJECT city_escape_city_mesh_pair_alternate_geometry_object_2 = {
+#include "assets/stg13D/city_mesh_pair_alternate_geometry_object_2.inc"
+    city_mesh_pair_alternate_geometry_object_2_fields_0(&city_escape_city_mesh_pair_alternate_geometry_object_2_model, &city_escape_city_mesh_pair_alternate_geometry_object_1, NULL)
+};
+
+NJS_TEXLIST *city_escape_city_mesh_pair_alternate_texture_lists[5] = {
+#include "assets/stg13D/city_escape_city_mesh_pair_alternate_texture_lists.inc"
+    city_escape_city_mesh_pair_alternate_texture_lists_fields_0(&city_escape_city_mesh_pair_alternate_texture_list),
+};

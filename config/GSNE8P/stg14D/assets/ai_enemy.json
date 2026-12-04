@@ -1,0 +1,774 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_1!.data:0x123ec8",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_1"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_1!.data:0x123f48",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_1"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_2!.data:0x123fc8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_2"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_3!.data:0x124048",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_3"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_4!.data:0x1240c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_4"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_5!.data:0x124148",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_5"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_6!.data:0x1241c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_6"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_7!.data:0x124248",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_7"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_8!.data:0x1242c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_8"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_2!.data:0x124348",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_2"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_9!.data:0x1243c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_9"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_10!.data:0x124448",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_10"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_11!.data:0x1244c8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_11"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_12!.data:0x124634",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_12"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_3!.data:0x1246c4",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_3"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_13!.data:0x124754",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_13"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_14!.data:0x1247e4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_14"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_15!.data:0x124874",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_15"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_16!.data:0x124904",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_16"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_17!.data:0x124994",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_17"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_18!.data:0x124a24",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_18"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_19!.data:0x124ab4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_19"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_4!.data:0x124b44",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_4"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_20!.data:0x124bd4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_20"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_21!.data:0x124c64",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_21"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_22!.data:0x124cf4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_22"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_23!.data:0x124e70",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_23"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_5!.data:0x124ea0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_5"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_24!.data:0x124ed0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_24"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_25!.data:0x124f00",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_25"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_26!.data:0x124f30",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_26"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_27!.data:0x124f60",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_27"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_28!.data:0x124f90",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_28"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_29!.data:0x124fc0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_29"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_6!.data:0x1250dc",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_6"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_30!.data:0x12518c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_30"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_7!.data:0x12523c",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_7"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_8!.data:0x1252dc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_8"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_31!.data:0x1252fc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_31"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_32!.data:0x1253ac",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_32"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_33!.data:0x12545c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_33"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_34!.data:0x12550c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_34"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_35!.data:0x1255bc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_35"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_36!.data:0x12566c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_36"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_37!.data:0x12571c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_37"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_9!.data:0x1257cc",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_9"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_10!.data:0x12586c",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_10"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_38!.data:0x12591c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_38"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_39!.data:0x1259cc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_39"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_40!.data:0x125a7c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_40"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_11!.data:0x125c18",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_11"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_41!.data:0x125c38",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_41"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_12!.data:0x125c58",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_12"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_42!.data:0x125c78",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_42"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_43!.data:0x125c98",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_43"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_44!.data:0x125cb8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_44"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_45!.data:0x125cd8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_45"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_46!.data:0x125cf8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_46"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_47!.data:0x125d18",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_47"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_48!.data:0x125d38",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_48"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_13!.data:0x125d58",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_13"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_49!.data:0x125d78",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_49"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_50!.data:0x125d98",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_50"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_51!.data:0x125db8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_51"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_14!.data:0x125ec4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_14"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_52!.data:0x125f14",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_52"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_15!.data:0x125f64",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_15"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_16!.data:0x125fb4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_16"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_53!.data:0x125fd4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_53"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_54!.data:0x126024",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_54"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_55!.data:0x126074",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_55"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_56!.data:0x1260c4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_56"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_57!.data:0x126114",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_57"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_58!.data:0x126164",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_58"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_59!.data:0x1261b4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_59"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_60!.data:0x126204",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_60"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_61!.data:0x126254",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_61"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_62!.data:0x1262a4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_62"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_17!.data:0x1263e0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_17"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_63!.data:0x126420",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_63"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_18!.data:0x126460",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_18"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_64!.data:0x1264a0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_64"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_65!.data:0x1264e0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_65"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_66!.data:0x126520",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_66"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_67!.data:0x126560",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_67"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_68!.data:0x1265a0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_68"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_69!.data:0x1265e0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_69"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_70!.data:0x126620",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_70"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_71!.data:0x126660",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_71"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_72!.data:0x1266a0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_72"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_73!.data:0x1266e0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_73"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_19!.data:0x12680c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_19"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_74!.data:0x12688c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_74"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_20!.data:0x12690c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_20"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_75!.data:0x12692c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_75"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_76!.data:0x1269ac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_76"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_77!.data:0x126a2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_77"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_78!.data:0x126aac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_78"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_79!.data:0x126b2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_79"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_80!.data:0x126bac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_80"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_81!.data:0x126c2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_81"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_82!.data:0x126cac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_82"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_83!.data:0x126d2c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_83"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_84!.data:0x126dac",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_84"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_21!.data:0x126f18",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_21"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_85!.data:0x126f58",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_85"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_22!.data:0x126f98",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_22"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_86!.data:0x126fd8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_86"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_87!.data:0x127018",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_87"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_88!.data:0x127058",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_88"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_89!.data:0x127098",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_89"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_90!.data:0x1270d8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_90"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_91!.data:0x127118",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_91"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_92!.data:0x127158",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_92"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_93!.data:0x127198",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_93"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_23!.data:0x1272c4",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_23"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_94!.data:0x127394",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_94"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_24!.data:0x127464",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_24"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_95!.data:0x127534",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_95"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_96!.data:0x127604",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_96"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_97!.data:0x1276d4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_97"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_98!.data:0x1277a4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_98"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_99!.data:0x127874",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_99"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_100!.data:0x127944",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_100"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_101!.data:0x127a14",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_101"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_25!.data:0x127ae4",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_25"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_102!.data:0x127b14",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_102"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_103!.data:0x127be4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_103"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_104!.data:0x127cb4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_104"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_26!.data:0x127e70",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_26"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_105!.data:0x127f00",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_105"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_27!.data:0x127f90",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_27"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_106!.data:0x128020",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_106"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_107!.data:0x1280b0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_107"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_108!.data:0x128140",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_108"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_109!.data:0x1281d0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_109"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_110!.data:0x128260",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_110"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_111!.data:0x1282f0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_111"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_112!.data:0x128380",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_112"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_28!.data:0x128410",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_28"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_113!.data:0x1284a0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_113"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_114!.data:0x128530",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_114"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_115!.data:0x1285c0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_115"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_29!.data:0x12873c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_29"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_116!.data:0x12878c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_116"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_float_keys_30!.data:0x1287dc",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_radical_highway_vertex_resources_float_keys_30"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_117!.data:0x12882c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_117"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_118!.data:0x12887c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_118"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_119!.data:0x1288cc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_119"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_120!.data:0x12891c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_120"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_121!.data:0x12896c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_121"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_122!.data:0x1289bc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_122"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_123!.data:0x128a0c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_123"
+    },
+    {
+      "symbol": "radical_highway_vertex_resources_angle_keys_124!.data:0x128a5c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_radical_highway_vertex_resources_angle_keys_124"
+    }
+  ]
+}

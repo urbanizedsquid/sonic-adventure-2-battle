@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "GroboTextureName!.data:0xc2704",
+      "format": "asset:u8:10",
+      "name": "ASSET_GroboTextureName"
+    },
+    {
+      "symbol": "big_foot_grobo_particle_placement_points!.rodata:0x1e40",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_big_foot_grobo_particle_placement_points"
+    }
+  ]
+}

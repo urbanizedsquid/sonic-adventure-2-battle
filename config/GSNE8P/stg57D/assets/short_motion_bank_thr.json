@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "kyoko_enemy_collision_shapes!.data:0x19c5a4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kyoko_enemy_collision_shapes"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_float_keys_01!.data:0x19bfc0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_float_keys_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_float_keys_02!.data:0x19c000",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_float_keys_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_01!.data:0x19c040",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_02!.data:0x19c080",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_03!.data:0x19c0c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_04!.data:0x19c100",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_float_keys_03!.data:0x19c20c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_float_keys_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_float_keys_04!.data:0x19c23c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_float_keys_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_05!.data:0x19c26c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_06!.data:0x19c29c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_06"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_07!.data:0x19c2cc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_07"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_08!.data:0x19c2fc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_08"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_float_keys_05!.data:0x19c3f8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_float_keys_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_09!.data:0x19c418",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_09"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_float_keys_06!.data:0x19c438",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_float_keys_06"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_10!.data:0x19c458",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_10"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_11!.data:0x19c478",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_11"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_12!.data:0x19c498",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_12"
+    },
+    {
+      "symbol": "metal_harbor_2p_short_motion_bank_three_angle_keys_13!.data:0x19c4b8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_2p_short_motion_bank_three_angle_keys_13"
+    }
+  ]
+}

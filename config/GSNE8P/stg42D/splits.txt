@@ -1,0 +1,347 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+common/omochao_actor_state.c:
+	.bss        start:0x00000690 end:0x000006A0 align:8
+
+
+
+
+
+
+
+
+
+stg42D/assets/hint_box_textures.c:
+	.data start:0x00010000 end:0x00010E78 align:8
+
+
+stg42D/assets/chunk_display_collision.c:
+	.data       start:0x0001ED08 end:0x0001EF58 align:8
+
+
+
+
+
+stg42D/assets/ground_monitor_runtime_data.c:
+	.data       start:0x00010EE0 end:0x00011EBD align:32
+
+
+
+
+
+
+stg42D/assets/ninja_meshes.c:
+	.data       start:0x00001460 end:0x00001E8C align:8
+
+
+
+
+
+
+stg42D/assets/effect_texture_names.c:
+	.data       start:0x00001E90 end:0x00001F1E align:8
+
+
+
+
+stg42D/assets/stage_light_and_contact_settings.c:
+	.data       start:0x0000D0E8 end:0x0000D0FC align:8
+
+stg42D/assets/sdk_scene_assets.c:
+	.data start:0x000036D8 end:0x0000D0E4 align:8
+
+
+
+
+stg42D/assets/splash_particle_settings.c:
+	.data       start:0x0000E060 end:0x0000E28C align:8
+
+STAGE/stg42_sonicvsshadow2/arena_controller.c:
+	.text       start:0x00000000 end:0x000019C8
+	.rodata     start:0x00000000 end:0x000000C0
+	.data       start:0x00000000 end:0x0000027C align:8
+
+STAGE/stg42_sonicvsshadow2/ride_platform.c:
+	.text       start:0x000019C8 end:0x000024BC
+	.rodata     start:0x000000C0 end:0x00000128
+	.data       start:0x00000280 end:0x0000145D align:32
+
+
+
+STAGE/stg42_sonicvsshadow2/triggered_particle_burst.c:
+	.text       start:0x000024BC end:0x00002CC4
+	.rodata     start:0x00000128 end:0x000001BC
+
+
+
+
+STAGE/stg42_sonicvsshadow2/stage_setup.c:
+	.text       start:0x00002CC4 end:0x0000352C
+	.rodata     start:0x000001C0 end:0x000001E0
+	.data       start:0x00001F20 end:0x000036D4 align:8
+	.bss        start:0x00000000 end:0x0000021C align:8
+
+
+
+STAGE/stg42_sonic_vs_shadow_2/contact_resolve_ceiling.c:
+	.text       start:0x000038AC end:0x00007558
+	.rodata     start:0x000001E0 end:0x000002DC
+
+stg42D/assets/wood_container_registry.c:
+	.bss        start:0x00000220 end:0x00000628 align:8
+
+STAGE/stg42_sonic_vs_shadow_2/region_query.c:
+	.text       start:0x00007558 end:0x00007684
+	.rodata     start:0x000002E0 end:0x000002EC
+	.bss        start:0x00000628 end:0x0000062C align:8
+
+STAGE/stg19_sonicvsshadow/assets/bombfire_model.c:
+	.data       start:0x0000D100 end:0x0000D534 align:8
+
+STAGE/stg42_sonic_vs_shadow_2/blended_radius_chunk_draw.c:
+	.text       start:0x00007684 end:0x0000774C
+	.text       start:0x0000774C end:0x00009438
+	.rodata     start:0x000002F0 end:0x0000035C
+	.data        start:0x0000D538 end:0x0000D5A0 align:8
+	.bss        start:0x00000638 end:0x00000640 align:8
+
+
+
+STAGE/stg42_sonic_vs_shadow_2/falling_particle_create.c:
+	.text       start:0x00009438 end:0x00009694
+	.rodata     start:0x00000360 end:0x00000388
+
+
+common/flash_effect_core/flash_effect.c:
+	.text       start:0x00009694 end:0x00009C08
+	.rodata     start:0x00000388 end:0x000003C0
+
+common/item_icons.c:
+	.text       start:0x00009C08 end:0x0000A67C
+	.rodata     start:0x000003C0 end:0x00000408
+
+common/spark_particle.c:
+	.text       start:0x0000A67C end:0x0000A988
+	.rodata     start:0x00000408 end:0x00000430
+
+STAGE/stg42_sonic_vs_shadow_2/stage_fog.c:
+	.text       start:0x0000A988 end:0x0000B0B0
+	.rodata     start:0x00000430 end:0x00000458
+	.bss        start:0x00000640 end:0x00000658 align:8
+
+
+STAGE/stg42_sonicvsshadow2/ring_seed_effect.c:
+	.text       start:0x0000B0B0 end:0x0000B758
+	.rodata     start:0x00000458 end:0x00000474
+	.bss        start:0x00000658 end:0x00000660 align:8
+
+common/flutter_particle.c:
+	.text       start:0x0000B758 end:0x0000BE94
+	.rodata     start:0x00000478 end:0x000004A8
+
+stg42D/assets/spark_fog_and_flutter_resources.c:
+	.data       start:0x0000D9E8 end:0x0000DB7C align:8
+
+
+STAGE/stg51_deck_race/collision_volume.c:
+	.text       start:0x0000BE94 end:0x0000C238
+	.rodata     start:0x000004A8 end:0x000004B0
+	.data        start:0x0000DB80 end:0x0000DC70 align:8
+
+common/sine_particle.c:
+	.text       start:0x0000C238 end:0x0000C8A0
+	.rodata     start:0x000004B0 end:0x000004E4
+
+STAGE/stg42_sonic_vs_shadow_2/create_drift_particle.c:
+	.text       start:0x0000C8A0 end:0x0000CB8C
+	.rodata     start:0x000004E8 end:0x00000510
+
+STAGE/stg42/collision_marker.c:
+	.text       start:0x0000CB8C end:0x0000CCFC
+	.data       start:0x0000DEA8 end:0x0000DF08
+
+
+stg42D/assets/snow_particle_settings.c:
+	.data       start:0x0000DF08 end:0x0000E05C align:8
+
+common/snow_particle.c:
+	.text       start:0x0000CCFC end:0x0000D714
+	.rodata     start:0x00000510 end:0x00000550
+
+STAGE/stg42_sonic_vs_shadow_2/randomized_particle_create.c:
+	.text       start:0x0000D714 end:0x0000D970
+	.rodata     start:0x00000550 end:0x00000578
+
+
+STAGE/shared/particles/six_point_particle.c:
+	.text       start:0x0000D970 end:0x0000E178
+	.rodata     start:0x00000578 end:0x000005A0
+	.bss        start:0x00000660 end:0x0000066C align:8
+
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0000E178 end:0x0000E334
+	.rodata     start:0x000005A0 end:0x000005C8
+
+common/drifting_particle.c:
+	.text       start:0x0000E334 end:0x0000E6E4
+	.rodata     start:0x000005C8 end:0x000005F8
+
+STAGE/shared/archive_keys/stage_message_files.c:
+	.text       start:0x0000E6E4 end:0x0000E888
+	.data        start:0x0000E290 end:0x0000E29D align:8
+
+STAGE/stg42_sonic_vs_shadow_2/iron_container.c:
+	.text       start:0x0000E888 end:0x0000F4A0
+	.rodata     start:0x000005F8 end:0x00000640
+	.data       start:0x0000E2A0 end:0x0000EF88 align:32
+	.bss        start:0x00000670 end:0x00000674 align:8
+
+STAGE/stg42_sonic_vs_shadow_2/wood_container_with_state.c:
+	.text       start:0x0000F4A0 end:0x000102E4
+	.rodata     start:0x00000640 end:0x00000694
+	.bss        start:0x00000678 end:0x0000067C align:8
+	.data       start:0x0000EFA0 end:0x0000FF78 align:32
+
+STAGE/stg42_sonic_vs_shadow_2/ring_placement.c:
+	.text       start:0x000102E4 end:0x00010C34
+	.rodata     start:0x00000698 end:0x000006AC
+	.data       start:0x0000FF78 end:0x0000FF7D align:8
+
+
+
+STAGE/stg42_sonicvsshadow2/particle_emitter.c:
+	.text       start:0x00010C34 end:0x00011608
+	.rodata     start:0x000006B0 end:0x000006E0
+	.data       start:0x0000FF80 end:0x0000FFFC
+
+
+
+STAGE/stg42_sonic_vs_shadow_2/hint_box.c:
+	.text       start:0x00011608 end:0x00012028
+	.rodata     start:0x000006E0 end:0x0000070C
+	.data        start:0x00010E78 end:0x00010EE0 align:8
+	.bss        start:0x00000680 end:0x00000684 align:8
+
+STAGE/stg42/ground_item_controller.c:
+	.text       start:0x00012028 end:0x00012FD0
+	.rodata     start:0x00000710 end:0x00000748
+	.bss        start:0x00000688 end:0x0000068C align:8
+
+
+
+
+
+STAGE/stg42_sonic_vs_shadow_2/duel_item_monitor.c:
+	.text       start:0x00012FD0 end:0x00013B4C
+	.text       start:0x00013B4C end:0x00013C04
+	.data       start:0x00011EC0 end:0x00012958 align:8
+	.rodata     start:0x00000748 end:0x00000784
+
+
+
+STAGE/stg42_sonic_vs_shadow_2/omochao.c:
+	.text       start:0x00014344 end:0x00018A84
+	.rodata     start:0x00000788 end:0x0000086C
+	.data       start:0x00012960 end:0x00017808 align:32
+
+STAGE/stg42_sonic_vs_shadow_2/fragment_collapse.c:
+	.text       start:0x00018A84 end:0x00019550
+	.rodata     start:0x00000870 end:0x000008B8
+	.bss        start:0x000006A0 end:0x000006A8 align:8
+	.data       start:0x00017820 end:0x00019CC0 align:32
+
+
+
+
+OBJECT/o_ring.c:
+	.text       start:0x000195AC end:0x0001B7FC
+	.rodata     start:0x000008B8 end:0x00000950
+	.data       start:0x00019CC0 end:0x0001B160
+	.bss        start:0x000006A8 end:0x000006B8
+
+STAGE/stg42_sonic_vs_shadow_2/rotating_pickup.c:
+	.text       start:0x0001BF34 end:0x0001D3E0
+	.rodata     start:0x00000950 end:0x000009A0
+	.data        start:0x0001E2F8 end:0x0001E388 align:8
+
+STAGE/stg42_sonicvsshadow2/o_skull.c:
+	.text       start:0x0001D3E0 end:0x0001DC18
+	.rodata     start:0x000009A0 end:0x000009D8
+
+STAGE/stg42_sonic_vs_shadow_2/phase_particle.c:
+	.text       start:0x0001DC18 end:0x0001EDC8
+	.rodata     start:0x000009D8 end:0x00000A18
+
+STAGE/stg42_sonic_vs_shadow_2/spring_player_platform.c:
+	.text       start:0x0001EDC8 end:0x00020310
+	.rodata     start:0x00000A18 end:0x00000A78
+	.data       start:0x0001EF60 end:0x00020C4C align:32
+	.bss        start:0x000006C8 end:0x000006CC align:8
+
+STAGE/stg42_sonicvsshadow2/chunk_prop.c:
+	.text       start:0x00020310 end:0x00020470
+	.rodata     start:0x00000A78 end:0x00000A7C
+	.data       start:0x00020C50 end:0x000211A8 align:8
+
+STAGE/stg42_sonicvsshadow2/boss_gauge.c:
+	.text       start:0x00020470 end:0x00020DD4
+	.rodata     start:0x00000A80 end:0x00000AE8
+	.data       start:0x000211A8 end:0x0002134E align:8
+
+STAGE/stg42/boss_title.c:
+	.bss        start:0x000006D0 end:0x000006D8
+	.text       start:0x00020DD4 end:0x00022488
+	.rodata     start:0x00000AE8 end:0x00000BD4
+
+STAGE/stg42/lighting.c:
+	.text       start:0x0000352C end:0x000038AC
+
+STAGE/stg42_sonicvsshadow2/stage_services.c:
+	.text       start:0x00013C04 end:0x00014344
+
+STAGE/stg42_sonicvsshadow2/message_cycle.c:
+	.data       start:0x0001B160 end:0x0001E2F8 align:32
+	.text       start:0x0001B7FC end:0x0001BF34
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00019550 end:0x000195AC
+
+stg42D/assets/particle_descriptors.c:
+	.data       start:0x0000D5A0 end:0x0000D7A4 align:8
+
+stg42D/assets/huditem_icon_task.c:
+	.data       start:0x0000D7A8 end:0x0000D9E3
+
+
+stg42D/assets/hint_task_names.c:
+	.data       start:0x0001E388 end:0x0001E3BF align:8
+
+stg42D/assets/sikake_25_chunk_geometry.c:
+	.data       start:0x0001E3C0 end:0x0001ED08 align:8
+
+
+stg42D/assets/sine_and_thrust_particle_settings.c:
+	.data        start:0x0000DC70 end:0x0000DEA8 align:8
+
+
+stg17D/assets/object_fog_state.c:
+	.bss        start:0x00000630 end:0x00000634 align:8
+
+
+
+
+
+
+
+stg19D/assets/hint_message_cycle_state.c:
+	.bss        start:0x000006B8 end:0x000006C8 align:8

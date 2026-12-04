@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "kyoko_enemy_collision_shapes!.data:0xa953c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kyoko_enemy_collision_shapes"
+    },
+    {
+      "symbol": "weapons_bed_2p_chunk_model_cnk_normal_vertex_list42_records!.data:0xa8910",
+      "format": "asset:Fields_R_u32_u16_u16_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_f013_kyoko_model_and_motions_mesh_01_cnk_normal_vertex_list42_records"
+    },
+    {
+      "symbol": "weapons_bed_2p_stage_resources_uv_program!.data:0xa8d5c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_E",
+      "name": "ASSET_weapons_bed_2p_stage_resources_uv_program"
+    },
+    {
+      "symbol": "weapons_bed_2p_kyoko_motion_node_00_vector_keys!.data:0xa8e4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_15_data_A8E4C"
+    },
+    {
+      "symbol": "weapons_bed_2p_kyoko_motion_node_03_vector_keys!.data:0xa8e6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_15_data_A8E6C"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_pressure_switch_cnk_normal_vertex_list24_records!.data:0x2546bc",
+      "format": "asset:Fields_R_u32_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_city_escape_pressure_switch_cnk_normal_vertex_list24_records"
+    },
+    {
+      "symbol": "city_escape_pressure_switch_cnk_normal_vertex_list50_records!.data:0x254028",
+      "format": "asset:Fields_R_u32_u16_u16_A50_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_city_escape_pressure_switch_cnk_normal_vertex_list50_records"
+    },
+    {
+      "symbol": "city_escape_pressure_switch_signed_halfwords_1!.data:0x253b58",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_city_escape_pressure_switch_signed_halfwords_1"
+    },
+    {
+      "symbol": "city_escape_pressure_switch_signed_halfwords_2!.data:0x2544fc",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_city_escape_pressure_switch_signed_halfwords_2"
+    }
+  ]
+}

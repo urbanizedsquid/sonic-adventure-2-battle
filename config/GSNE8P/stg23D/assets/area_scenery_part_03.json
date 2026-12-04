@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_14!.data:0xd99fc",
+      "format": "asset:Sint16:274",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_14"
+    },
+    {
+      "symbol": "hidden_base_stage_vertex_commands_13!.data:0xd9c20",
+      "format": "asset:CnkDiffuseStream59",
+      "name": "ASSET_hidden_base_stage_vertex_commands_13"
+    }
+  ]
+}

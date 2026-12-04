@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "MainMenuBarExecutorTaskName!.data:0x14f0",
+      "format": "asset:u8:20",
+      "name": "ASSET_MainMenuBarExecutorTaskName"
+    }
+  ]
+}

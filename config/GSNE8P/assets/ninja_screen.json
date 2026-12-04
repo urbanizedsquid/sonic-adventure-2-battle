@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ninjaScreenScaleReciprocalNumerator!.sdata2:0x803b0de0",
+      "format": "asset:f32",
+      "name": "ASSET_ninjaScreenScaleReciprocalNumerator"
+    },
+    {
+      "symbol": "ninjaScreenHalfExtentScale!.sdata2:0x803b0dd8",
+      "format": "asset:f32",
+      "name": "ASSET_ninjaScreenHalfExtentScale"
+    },
+    {
+      "symbol": "ninjaInclusiveClipEdgeAdjustment!.sdata2:0x803b0ddc",
+      "format": "asset:f32",
+      "name": "ASSET_ninjaInclusiveClipEdgeAdjustment"
+    }
+  ]
+}

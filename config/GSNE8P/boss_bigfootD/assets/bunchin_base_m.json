@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_bunchin_base_models_geometry_materials_1!.data:0x4b330",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_big_foot_bunchin_base_models_geometry_materials_1"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_geometry_materials_2!.data:0x4b380",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_big_foot_bunchin_base_models_geometry_materials_2"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_geometry_meshes_1_display_list!.data:0x4b3a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_big_foot_bunchin_base_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_geometry_meshes_2_display_list!.data:0x4b3c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_big_foot_bunchin_base_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_chunk_model_1_polygon_list!.data:0x4b478",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_big_foot_bunchin_base_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_chunk_model_2_polygon_list!.data:0x4b768",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_big_foot_bunchin_base_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_chunk_model_3_polygon_list!.data:0x4bad4",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_big_foot_bunchin_base_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_points!.data:0x4b1e0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_big_foot_bunchin_base_models_points"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_textures!.data:0x4b2a0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_big_foot_bunchin_base_models_textures"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_vectors!.data:0x4b240",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_big_foot_bunchin_base_models_vectors"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_vertex_list_1!.data:0x4b5a4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_big_foot_bunchin_base_models_vertex_list_1"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_vertex_list_2!.data:0x4b8d4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_big_foot_bunchin_base_models_vertex_list_2"
+    },
+    {
+      "symbol": "big_foot_bunchin_base_models_vertex_list_3!.data:0x4bc0c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_big_foot_bunchin_base_models_vertex_list_3"
+    }
+  ]
+}

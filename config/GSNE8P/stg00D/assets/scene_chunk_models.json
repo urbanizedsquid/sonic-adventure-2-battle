@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_scene_chunk_models_chunk_object_1_model_vertices!.data:0x93840",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_basic_test_scene_chunk_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_models_chunk_object_2_model_polygons!.data:0x93adc",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_basic_test_scene_chunk_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_models_chunk_object_2_model_vertices!.data:0x93d50",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_basic_test_scene_chunk_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_models_chunk_object_3_model_polygons!.data:0x9410c",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_basic_test_scene_chunk_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_models_chunk_object_3_model_vertices!.data:0x94220",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_basic_test_scene_chunk_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_models_chunk_object_4_model_polygons!.data:0x943fc",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_basic_test_scene_chunk_models_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_models_chunk_object_4_model_vertices!.data:0x94504",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_basic_test_scene_chunk_models_chunk_object_4_model_vertices"
+    }
+  ]
+}

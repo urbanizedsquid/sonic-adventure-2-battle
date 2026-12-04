@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_stage_node_position_blend!.data:0x7f460",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_7F460"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_signed_words!.data:0x7f494",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_signed_words"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_unsigned_words_1!.data:0x7f474",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_unsigned_words_1"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_unsigned_words_2!.data:0x7f478",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_unsigned_words_2"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_unsigned_words_3!.data:0x7f47c",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_unsigned_words_3"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_unsigned_words_4!.data:0x7f480",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_unsigned_words_4"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_unsigned_words_5!.data:0x7f484",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_unsigned_words_5"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_unsigned_words_6!.data:0x7f488",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_unsigned_words_6"
+    },
+    {
+      "symbol": "death_chamber_linked_stage_nodes_unsigned_words_7!.data:0x7f48c",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_linked_stage_nodes_unsigned_words_7"
+    },
+    {
+      "symbol": "deathchamber_death_chamber_linked_float_value!.data:0x7f498",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_7F498"
+    },
+    {
+      "symbol": "deathchamber_death_chamber_linked_distance_threshold!.data:0x7f490",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_7F490"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_4!.data:0x7e8b8",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_4"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_5!.data:0x7eaa4",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_5"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_6!.data:0x7ec90",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_6"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_7!.data:0x7ee7c",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_7"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_8!.data:0x7f068",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_8"
+    },
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_9!.data:0x7f254",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_9"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_4!.data:0x7e97c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_stage_vertex_commands_4"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_5!.data:0x7eb68",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_stage_vertex_commands_5"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_6!.data:0x7ed54",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_stage_vertex_commands_6"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_7!.data:0x7ef40",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_stage_vertex_commands_7"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_8!.data:0x7f12c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_stage_vertex_commands_8"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_9!.data:0x7f318",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_death_chamber_stage_vertex_commands_9"
+    }
+  ]
+}

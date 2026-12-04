@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_proximity_reward_texture_and_vertex_data_points!.data:0x25318",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_flying_dog_proximity_reward_texture_and_vertex_data_points"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_texture_and_vertex_data_signed_halfwords!.data:0x25010",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_flying_dog_proximity_reward_texture_and_vertex_data_signed_halfwords"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_texture_and_vertex_data_textures!.data:0x25468",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_flying_dog_proximity_reward_texture_and_vertex_data_textures"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_texture_and_vertex_data_vectors!.data:0x253c0",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_flying_dog_proximity_reward_texture_and_vertex_data_vectors"
+    },
+    {
+      "symbol": "flying_dog_proximity_reward_texture_and_vertex_data_vertex_list!.data:0x25088",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_flying_dog_proximity_reward_texture_and_vertex_data_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,344 @@
+{
+  "members": [
+    {
+      "symbol": "upgrade_item_collision_shapes!.data:0x782e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_upgrade_item_collision_shapes"
+    },
+    {
+      "symbol": "upgrade_item_animated_billboard_size!.data:0x783f4",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_animated_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_pickup_glow_y_offset!.data:0x783fc",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_pickup_glow_y_offset"
+    },
+    {
+      "symbol": "upgrade_item_particle_velocity_jitter!.data:0x78400",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_particle_velocity_jitter"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_initial_size!.data:0x78404",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_fast_growing_particle_initial_size!.data:0x78408",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_fast_growing_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_indexed_particle_initial_size!.data:0x7840c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_indexed_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_base_y_velocity!.data:0x78410",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_base_y_velocity"
+    },
+    {
+      "symbol": "upgrade_item_orbit_center_billboard_size!.data:0x78420",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_orbit_center_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_orbiting_billboard_size!.data:0x78424",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_orbiting_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_radius_z!.data:0x7842c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_sprite_orbit_radius_z"
+    },
+    {
+      "symbol": "upgrade_item_animated_billboard_color!.data:0x783f8",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_animated_billboard_color"
+    },
+    {
+      "symbol": "upgrade_item_orbit_center_billboard_color!.data:0x78428",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_orbit_center_billboard_color"
+    },
+    {
+      "symbol": "upgrade_item_orbiting_sprite_count!.data:0x78430",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_orbiting_sprite_count"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_pitch_rate!.data:0x78434",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_pitch_rate"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_yaw_rate!.data:0x78438",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_yaw_rate"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_pitch_spacing!.data:0x7843c",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_pitch_spacing"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_yaw_spacing!.data:0x78440",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_yaw_spacing"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_interval!.data:0x78414",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_interval"
+    },
+    {
+      "symbol": "upgrade_item_fast_growing_particle_interval!.data:0x78418",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_fast_growing_particle_interval"
+    },
+    {
+      "symbol": "upgrade_item_indexed_particle_interval!.data:0x7841c",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_indexed_particle_interval"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_24_model_polygons!.data:0x75b40",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_24_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_24_model_vertices!.data:0x767b0",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_24_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_1_model_vertices!.data:0x643a0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_2_model_polygons!.data:0x6481c",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_2_model_vertices!.data:0x657b0",
+      "format": "asset:CnkNormalStream232",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_3_model_polygons!.data:0x66dcc",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_3_model_vertices!.data:0x66e28",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_4_model_polygons!.data:0x66f2c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_4_model_vertices!.data:0x6709c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_5_model_polygons!.data:0x672c0",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_5_model_vertices!.data:0x67614",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_6_model_polygons!.data:0x67a18",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_6_model_vertices!.data:0x67a74",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_7_model_polygons!.data:0x67b78",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_7_model_vertices!.data:0x67ce8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_8_model_polygons!.data:0x67f0c",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_8_model_vertices!.data:0x68c00",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_9_model_polygons!.data:0x69e2c",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_9_model_vertices!.data:0x6a424",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_10_model_polygons!.data:0x6ae40",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_10_model_vertices!.data:0x6b518",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_11_model_polygons!.data:0x6bfdc",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_11_model_vertices!.data:0x6c0dc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_12_model_polygons!.data:0x6c378",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_12_model_vertices!.data:0x6c970",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_13_model_polygons!.data:0x6d2fc",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_13_model_vertices!.data:0x6d9ec",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_14_model_polygons!.data:0x6e408",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_14_model_vertices!.data:0x6e820",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_15_model_polygons!.data:0x6efb4",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_15_model_vertices!.data:0x6f488",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_16_model_polygons!.data:0x6fc4c",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_16_model_vertices!.data:0x6fda0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_17_model_polygons!.data:0x7003c",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_17_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_17_model_vertices!.data:0x70868",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_17_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_18_model_polygons!.data:0x714f4",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_18_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_18_model_vertices!.data:0x71cb0",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_18_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_19_model_polygons!.data:0x724ec",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_19_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_19_model_vertices!.data:0x726f0",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_19_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_20_model_polygons!.data:0x72cbc",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_20_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_20_model_vertices!.data:0x72e6c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_20_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_21_model_polygons!.data:0x73048",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_21_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_21_model_vertices!.data:0x731c0",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_21_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_22_model_polygons!.data:0x735dc",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_22_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_22_model_vertices!.data:0x737e8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_22_model_vertices"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_23_model_polygons!.data:0x73ab4",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_23_model_polygons"
+    },
+    {
+      "symbol": "prison_lane_normal_chunk_bank_chunk_object_23_model_vertices!.data:0x745e4",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_prison_lane_normal_chunk_bank_chunk_object_23_model_vertices"
+    }
+  ]
+}

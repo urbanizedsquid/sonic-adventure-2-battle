@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "Bgtex34ArchiveName!.data:0x156e5c",
+      "format": "asset:u8:8",
+      "name": "ASSET_Bgtex34ArchiveName"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_path_table_01!.data:0x156158",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:14",
+      "name": "ASSET_cannons_core_sonic_stage_paths_path_table_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_path_table_02!.data:0x156280",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_cannons_core_sonic_stage_paths_path_table_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_path_table_03!.data:0x156394",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_cannons_core_sonic_stage_paths_path_table_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_path_table_04!.data:0x1563f4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:7",
+      "name": "ASSET_cannons_core_sonic_stage_paths_path_table_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_path_table_05!.data:0x156490",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:5",
+      "name": "ASSET_cannons_core_sonic_stage_paths_path_table_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_path_table_06!.data:0x156504",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:117",
+      "name": "ASSET_cannons_core_sonic_stage_paths_path_table_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_01_materials!.data:0x156e7c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_stage_paths_01_materials"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_01_normals!.data:0x156ee4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_sonic_stage_paths_01_normals"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_01_positions!.data:0x156eb4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_sonic_stage_paths_01_positions"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_02_materials!.data:0x156f74",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_stage_paths_02_materials"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_02_normals!.data:0x156fdc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_sonic_stage_paths_02_normals"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_02_positions!.data:0x156fac",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_sonic_stage_paths_02_positions"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_materials_03!.data:0x15706c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_stage_paths_materials_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_01_model_mesh_sets_polygon_indices!.data:0x156e90",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cannons_core_sonic_stage_paths_01_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_sonic_stage_paths_02_model_mesh_sets_polygon_indices!.data:0x156f88",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cannons_core_sonic_stage_paths_02_model_mesh_sets_polygon_indices"
+    }
+  ]
+}

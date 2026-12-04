@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_draw_robot_position_node_position_z_step!.data:0x664f0",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_draw_robot_position_node_position_z_step"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_trail_node_size_amplitude!.data:0x664ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_664EC"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_particle_lifetime_scale!.data:0x664fc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_664FC"
+    },
+    {
+      "symbol": "egg_quarters_patrol_fog_fast_fade_distance!.data:0x66500",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_66500"
+    },
+    {
+      "symbol": "egg_quarters_patrol_fog_slow_fade_distance!.data:0x66504",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_66504"
+    },
+    {
+      "symbol": "egg_quarters_fog_rader_exec_float_one!.data:0x66508",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_fog_rader_exec_float_one"
+    },
+    {
+      "symbol": "egg_quarters_fog_rader_exec_float_two_2!.data:0x6650c",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_fog_rader_exec_float_two_2"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_visibility_distance!.data:0x663dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_663DC"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_collision_shapes_1!.data:0x66440",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_collision_shapes_1"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_collision_shapes_2!.data:0x664a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_collision_shapes_2"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_player_aim_weight!.data:0x663d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_663D4"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_route_move_distance!.data:0x663d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_663D8"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_tracking_collision_scale!.data:0x663e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_663E0"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_1!.data:0x663b4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_1"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_10!.data:0x664f8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_10"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_2!.data:0x663b8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_2"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_3!.data:0x663bc",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_3"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_4!.data:0x663c0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_4"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_5!.data:0x663c4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_5"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_6!.data:0x663c8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_6"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_7!.data:0x664d0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_7"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_8!.data:0x664e8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_8"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_signed_words_9!.data:0x664f4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_signed_words_9"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_unsigned_words_1!.data:0x66510",
+      "format": "asset:u32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_unsigned_words_1"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_unsigned_words_2!.data:0x66514",
+      "format": "asset:u32",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_unsigned_words_2"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_trail_node_z_offset!.data:0x664e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_664E4"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_route_yaw_weight!.data:0x663d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_663D0"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_route_pitch_weight!.data:0x663cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_663CC"
+    },
+    {
+      "symbol": "egg_quarters_patrol_robot_follow_path_float_three!.data:0x663e4",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_patrol_robot_follow_path_float_three"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_points_1!.data:0x6641c",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_points_1"
+    },
+    {
+      "symbol": "egg_quarters_npc_runtime_resources_points_2!.data:0x66434",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_egg_quarters_npc_runtime_resources_points_2"
+    }
+  ]
+}

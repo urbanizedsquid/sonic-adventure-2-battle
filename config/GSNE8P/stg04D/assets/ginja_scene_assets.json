@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xafa3c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xafa64",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xafa68",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xafa6c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xafa70",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0xafa40",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xafa4c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xafa58",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_float_keys_6!.data:0xaf9c0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ginja_scene_assets_float_keys_6"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_float_keys_7!.data:0xaf9e0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ginja_scene_assets_float_keys_7"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_materials!.data:0xaf28c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_ginja_scene_assets_materials"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_model_meshes_1_indices!.data:0xaf2a0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_white_jungle_ginja_scene_assets_model_meshes_1_indices"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_angle_keys_1!.data:0xaf564",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_white_jungle_ginja_scene_assets_angle_keys_1"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_angle_keys_2!.data:0xaf614",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_angle_keys_2"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_angle_keys_3!.data:0xaf6f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_angle_keys_3"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_angle_keys_4!.data:0xaf7d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_angle_keys_4"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_angle_keys_5!.data:0xaf8b4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_angle_keys_5"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_float_keys_1!.data:0xaf504",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_white_jungle_ginja_scene_assets_float_keys_1"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_float_keys_2!.data:0xaf5a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_float_keys_2"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_float_keys_3!.data:0xaf684",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_float_keys_3"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_float_keys_4!.data:0xaf764",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_float_keys_4"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_float_keys_5!.data:0xaf844",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_white_jungle_ginja_scene_assets_float_keys_5"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_points!.data:0xaf30c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_white_jungle_ginja_scene_assets_points"
+    },
+    {
+      "symbol": "white_jungle_ginja_scene_assets_vectors!.data:0xaf3d8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_white_jungle_ginja_scene_assets_vectors"
+    }
+  ]
+}

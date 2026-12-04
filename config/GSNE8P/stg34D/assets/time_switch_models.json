@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_polygon_list_01!.data:0x148a60",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_lbl_34_data_148A60"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_vertex_commands_01!.data:0x148e98",
+      "format": "asset:CnkDiffuseStream61",
+      "name": "ASSET_cannons_core_sonic_time_switch_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_01_polygon_list!.data:0x149314",
+      "format": "asset:Sint16:1012",
+      "name": "ASSET_lbl_34_data_149314"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_vertex_commands_02!.data:0x149afc",
+      "format": "asset:CnkDiffuseStream162",
+      "name": "ASSET_cannons_core_sonic_time_switch_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_02_polygon_list!.data:0x14a578",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_34_data_14A578"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_vertex_commands_03!.data:0x14a5ac",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_sonic_time_switch_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_03_polygon_list!.data:0x14a648",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_34_data_14A648"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_vertex_commands_04!.data:0x14a67c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_sonic_time_switch_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_04_polygon_list!.data:0x14a718",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_34_data_14A718"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_vertex_commands_05!.data:0x14a74c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_sonic_time_switch_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_05_polygon_list!.data:0x14a818",
+      "format": "asset:Sint16:236",
+      "name": "ASSET_lbl_34_data_14A818"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_vertex_commands_06!.data:0x14a9f0",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_sonic_time_switch_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_06_polygon_list!.data:0x14ad0c",
+      "format": "asset:Sint16:236",
+      "name": "ASSET_lbl_34_data_14AD0C"
+    },
+    {
+      "symbol": "cannons_core_sonic_time_switch_models_vertex_commands_07!.data:0x14aee4",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_sonic_time_switch_models_vertex_commands_07"
+    }
+  ]
+}

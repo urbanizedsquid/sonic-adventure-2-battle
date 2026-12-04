@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_render_objects_chunk_model_1_polygon_list!.data:0x86318",
+      "format": "asset:Sint16:111",
+      "name": "ASSET_security_hall_render_objects_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "security_hall_render_objects_geometry_materials_1!.data:0x85da4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_render_objects_geometry_materials_1"
+    },
+    {
+      "symbol": "security_hall_render_objects_geometry_materials_2!.data:0x85df4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_render_objects_geometry_materials_2"
+    },
+    {
+      "symbol": "security_hall_render_objects_chunk_model_2_polygon_list!.data:0x86598",
+      "format": "asset:Sint16:143",
+      "name": "ASSET_security_hall_render_objects_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "security_hall_render_objects_chunk_model_3_polygon_list!.data:0x868e8",
+      "format": "asset:Sint16:281",
+      "name": "ASSET_security_hall_render_objects_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "security_hall_render_objects_geometry_meshes_1_display_list!.data:0x85e00",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_security_hall_render_objects_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "security_hall_render_objects_geometry_meshes_2_display_list!.data:0x860a0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_security_hall_render_objects_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "security_hall_render_objects_points!.data:0x84ae4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_security_hall_render_objects_points"
+    },
+    {
+      "symbol": "security_hall_render_objects_textures!.data:0x85924",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_security_hall_render_objects_textures"
+    },
+    {
+      "symbol": "security_hall_render_objects_vectors!.data:0x85204",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_security_hall_render_objects_vectors"
+    },
+    {
+      "symbol": "security_hall_render_objects_vertex_list_1!.data:0x863f8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_security_hall_render_objects_vertex_list_1"
+    },
+    {
+      "symbol": "security_hall_render_objects_vertex_list_2!.data:0x866b8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_security_hall_render_objects_vertex_list_2"
+    },
+    {
+      "symbol": "security_hall_render_objects_vertex_list_3!.data:0x86b1c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_security_hall_render_objects_vertex_list_3"
+    }
+  ]
+}

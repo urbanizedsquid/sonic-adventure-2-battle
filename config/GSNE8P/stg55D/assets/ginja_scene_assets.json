@@ -1,0 +1,929 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_ginja_scene_16_opaque_mesh_sets_display_list!.data:0x14040",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_2p_ginja_scene_16_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_20_opaque_mesh_sets_display_list!.data:0x165e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_ginja_scene_20_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list!.data:0x11fa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_01!.data:0x11fe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_02!.data:0x12020",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_03!.data:0x12060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_04!.data:0x120a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_05!.data:0x12100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_12_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list!.data:0x12700",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_01!.data:0x12720",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_02!.data:0x12740",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_03!.data:0x12780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_04!.data:0x127c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_05!.data:0x12800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_13_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list!.data:0x12de0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_01!.data:0x12e00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_02!.data:0x12e40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_03!.data:0x12e80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_04!.data:0x12ec0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_05!.data:0x12f00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_14_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list!.data:0x13940",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_01!.data:0x13960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_02!.data:0x13980",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_03!.data:0x139a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_04!.data:0x139c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_05!.data:0x13a00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_06!.data:0x13a60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_07!.data:0x13ae0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_08!.data:0x13b20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_09!.data:0x13b60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_15_opaque_mesh_sets_display_list_09"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list!.data:0x14ae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_01!.data:0x14b00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_02!.data:0x14b40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_03!.data:0x14b80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_04!.data:0x14bc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_05!.data:0x14c00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_06!.data:0x14c40",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_07!.data:0x14d00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_08!.data:0x14d40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_17_opaque_mesh_sets_display_list_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list!.data:0x157a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_01!.data:0x157c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_02!.data:0x157e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_03!.data:0x15840",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_04!.data:0x15860",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_05!.data:0x158a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_06!.data:0x15900",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_07!.data:0x15980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_08!.data:0x159c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_18_opaque_mesh_sets_display_list_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list!.data:0x16060",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_01!.data:0x16080",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_02!.data:0x160c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_03!.data:0x16100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_04!.data:0x16140",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_05!.data:0x161c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_06!.data:0x16200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ginja_scene_19_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_01!.data:0x10c94",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_01_mesh_sets_polygon_indices!.data:0x10ca8",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_01_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_01!.data:0x10cd4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_02!.data:0x10d94",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_02_mesh_sets_polygon_indices!.data:0x10da8",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_02!.data:0x10ddc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_03!.data:0x10ecc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_03_mesh_sets_polygon_indices!.data:0x10ee0",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_03_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_03!.data:0x10f20",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_04!.data:0x11004",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_04_mesh_sets_polygon_indices!.data:0x11018",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_04_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_04!.data:0x11050",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_05!.data:0x11134",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_05_mesh_sets_polygon_indices!.data:0x11148",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_05_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_05!.data:0x11178",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_06!.data:0x11238",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_06_mesh_sets_polygon_indices!.data:0x1124c",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_06_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_06!.data:0x11280",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_07!.data:0x1134c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_07_mesh_sets_polygon_indices!.data:0x11360",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_07_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_07!.data:0x11388",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_08!.data:0x11430",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_08_mesh_sets_polygon_indices!.data:0x11444",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_08_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_08!.data:0x11478",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_09!.data:0x11568",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_09"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_09_mesh_sets_polygon_indices!.data:0x1157c",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_09_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_09!.data:0x115a4",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_09"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_10!.data:0x1164c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_10"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_model_10_mesh_sets_polygon_indices!.data:0x11660",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lost_colony_2p_ginja_scene_model_10_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_10!.data:0x116ac",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_10"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ninja_materials_11!.data:0x1179c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ninja_materials_11"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_11_model_mesh_sets_polygon_indices!.data:0x117b0",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_lost_colony_2p_ginja_scene_11_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_11!.data:0x117d8",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_11"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_12!.data:0x11880",
+      "format": "asset:NJS_POINT3:54",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_12"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_01!.data:0x11b08",
+      "format": "asset:NJS_VECTOR:54",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_01!.data:0x11d90",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_01!.data:0x11f10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_02!.data:0x11f60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_03!.data:0x11f68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_04!.data:0x11f70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_05!.data:0x11f78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_06!.data:0x11f80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_13!.data:0x121fc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_13"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_02!.data:0x123ac",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_02!.data:0x1255c",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_07!.data:0x1266c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_08!.data:0x126bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_09!.data:0x126c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_09"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_10!.data:0x126cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_10"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_11!.data:0x126d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_11"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_12!.data:0x126dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_12"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_14!.data:0x128fc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_14"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_03!.data:0x12aac",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_03!.data:0x12c5c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_13!.data:0x12d5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_13"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_14!.data:0x12dac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_14"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_15!.data:0x12db4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_15"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_16!.data:0x12dbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_16"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_17!.data:0x12dc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_17"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_18!.data:0x12dcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_18"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_15!.data:0x12ffc",
+      "format": "asset:NJS_POINT3:70",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_15"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_04!.data:0x13344",
+      "format": "asset:NJS_VECTOR:70",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_04!.data:0x1368c",
+      "format": "asset:NJS_TEX:116",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_19!.data:0x1389c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_19"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_20!.data:0x138ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_20"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_21!.data:0x138f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_21"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_22!.data:0x138fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_22"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_23!.data:0x13904",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_23"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_24!.data:0x1390c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_24"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_25!.data:0x13914",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_25"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_26!.data:0x1391c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_26"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_27!.data:0x13924",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_27"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_16!.data:0x13c9c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_16"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_05!.data:0x13dd4",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_05!.data:0x13f0c",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_28!.data:0x13fec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_28"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_17!.data:0x1414c",
+      "format": "asset:NJS_POINT3:73",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_17"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_06!.data:0x144b8",
+      "format": "asset:NJS_VECTOR:73",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_06!.data:0x14824",
+      "format": "asset:NJS_TEX:124",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_29!.data:0x14a54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_29"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_30!.data:0x14aa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_30"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_31!.data:0x14aac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_31"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_32!.data:0x14ab4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_32"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_33!.data:0x14abc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_33"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_34!.data:0x14ac4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_34"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_35!.data:0x14acc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_35"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_36!.data:0x14ad4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_36"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_18!.data:0x14e6c",
+      "format": "asset:NJS_POINT3:70",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_18"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_07!.data:0x151b4",
+      "format": "asset:NJS_VECTOR:70",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_07!.data:0x154fc",
+      "format": "asset:NJS_TEX:116",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_37!.data:0x1570c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_37"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_38!.data:0x1575c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_38"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_39!.data:0x15764",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_39"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_40!.data:0x1576c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_40"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_41!.data:0x15774",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_41"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_42!.data:0x1577c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_42"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_43!.data:0x15784",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_43"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_44!.data:0x1578c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_44"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_19!.data:0x15aec",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_19"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_unsigned_words!.data:0x15d50",
+      "format": "asset:Uint32:51",
+      "name": "ASSET_lost_colony_2p_ginja_scene_unsigned_words"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_08!.data:0x15e1c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_45!.data:0x15fc4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_45"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_46!.data:0x16014",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_46"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_47!.data:0x1601c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_47"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_48!.data:0x16024",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_48"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_49!.data:0x1602c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_49"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_50!.data:0x16034",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_50"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_51!.data:0x1603c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_51"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_points_20!.data:0x1630c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_lost_colony_2p_ginja_scene_points_20"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_vectors_08!.data:0x163fc",
+      "format": "asset:NJS_VECTOR:20",
+      "name": "ASSET_lost_colony_2p_ginja_scene_vectors_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_texcoords_09!.data:0x164ec",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_lost_colony_2p_ginja_scene_texcoords_09"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_ginja_materials_52!.data:0x1657c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ginja_scene_ginja_materials_52"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_float_keys_01!.data:0x18000",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_float_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_float_keys_02!.data:0x18100",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_float_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_01!.data:0x18120",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_02!.data:0x18140",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_03!.data:0x18240",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_04!.data:0x18340",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_05!.data:0x18360",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_05"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_06!.data:0x18460",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_06"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_07!.data:0x18560",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_07"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_08!.data:0x18580",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_08"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_09!.data:0x185a0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_09"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_10!.data:0x185c0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_10"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_11!.data:0x186c0",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_11"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_12!.data:0x18780",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_12"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_13!.data:0x187a0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_13"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_14!.data:0x188a0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_14"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_15!.data:0x189a0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_15"
+    },
+    {
+      "symbol": "lost_colony_2p_ginja_scene_angle_keys_16!.data:0x189c0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_lost_colony_2p_ginja_scene_angle_keys_16"
+    }
+  ]
+}

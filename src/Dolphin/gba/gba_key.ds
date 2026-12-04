@@ -1,0 +1,389 @@
+; SPDX-License-Identifier: GPL-2.0-only
+; Adapted from Dolphin DSPSpy, Source/DSPSpy/gba.txt, contributed by Shawn Hoffman.
+; https://github.com/dolphin-emu/dolphin/blob/44a1e006d172b426c489581ee1c362b82438438d/Source/DSPSpy/gba.txt
+; Modified 2026-11-28 to run as a hardware task: removed DSPSpy tracing and its
+; test exit, restored the exception vectors, padding and two DSP ROM calls
+; documented in the original source. See ../COPYING.DSPSpy for the license.
+
+; Exception vectors
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+halt
+rti
+halt
+
+sbset       #0x06
+sbclr       #0x03
+sbclr       #0x04
+sbset       #0x05
+lri         $CR, #0x00ff
+lri         $WR0, #0xffff
+lri         $WR1, #0xffff
+lri         $WR2, #0xffff
+lri         $WR3, #0xffff
+set40
+m0
+clr15
+
+; Initialize the DSP mailboxes.
+
+call        0x807e			; loop until DSP->CPU mailbox is empty
+si          @DMBH, #0xdcd1
+si          @DMBL, #0x0000	; sendmail 0xdcd10000
+si          @DIRQ, #0x0001
+
+; wait for CPU mail == 0xabbaxxxx
+wait_cpu_init:
+call        0x8078
+lrs         $AC0.L, @CMBL
+cmpi        $AC0.M, #0xabba
+jnz         wait_cpu_init
+
+; Next mail has the mram addr of the data to fetch
+set16
+call        0x8078
+lrs         $AX0.L, @CMBL
+andi        $AC0.M, #0x0fff
+mrr         $AX0.H, $AC0.M
+lri         $AX1.H, #0x0000	; DSP-DRAM addr
+lri         $AX1.L, #0x0020	; length (32 bytes = 16 words, word 9 and 10 are addr where result should DMA'd to in main mem)
+lri         $IX3, #0x0000	; there will be no ucode/iram upload
+lri         $AR0, #do_main	; return addr after DRAM upload
+jmp         0x80bc			; DRAM upload !!
+; $AX0.H-$AX0.L - CPU(PPC) addr = mail & 0x0fffffff
+; upload data from mainmem to DSP DRAM and jump to 0x41 after that
+
+; ucode addr 0x0041
+do_main:
+; The CPU supplied the transfer parameters in DSP DRAM.
+
+call        CalculateJoyBootKey		; Derive the response from the challenge and transfer parameters.
+call        0x807e					; loop until DSP->CPU mailbox is empty
+
+si          @DMBH, #0xdcd1
+si          @DMBL, #0x0003			; sendmail 0xdcd10003 (aka... calc is over, result is in main mem now)
+si          @DIRQ, #0x0001
+set40
+
+; wait for CPU to tell us what to do after calc'ing
+wait_cpu_end:
+call        0x8078
+cmpi        $AC0.M, #0xcdd1
+jnz         wait_cpu_end
+
+lrs         $AC0.M, @CMBL
+cmpi        $AC0.M, #0x0001
+jz          PrepareBootUcode		; if CPU->DSP mail was 0xcdd10001 -> 005e_PrepareBootUcode()
+
+cmpi        $AC0.M, #0x0002
+jz          0x8000					; if CPU->DSP mail was 0xcdd10002 -> DSP reset ( jmp to irom(0x8000))
+
+
+jmp         wait_cpu_end			; wait for next mail from CPU
+halt
+
+
+PrepareBootUcode:
+set16
+call        0x8078
+lrs         $AC0.L, @CMBL
+call        0x8078
+lrs         $AC0.L, @CMBL
+call        0x8078
+lrs         $AC0.L, @CMBL
+call        0x8078
+lr          $IX1, @CMBL
+andi        $AC0.M, #0x0fff
+mrr         $IX0, $AC0.M
+call        0x8078
+lr          $IX3, @CMBL
+call        0x8078
+lr          $IX2, @CMBL
+call        0x8078
+lr          $AR0, @CMBL
+call        0x8078
+lrs         $AX0.L, @CMBL
+andi        $AC0.M, #0x0fff
+mrr         $AX0.H, $AC0.M
+call        0x8078
+lrs         $AX1.L, @CMBL
+call        0x8078
+lrs         $AX1.H, @CMBL
+sbclr       #0x05
+sbclr       #0x06
+jmp         0x80b5		; BootUcode()
+halt
+
+
+; Calculate the response using the input words and coefficients in DSP ROM.
+; result is @0x22,@0x23 and written back to main memory to dmem-0x08:dmem-0x09
+CalculateJoyBootKey:
+; {
+clr         $ACC0
+lri         $AR1, #0x0010
+loopi       #0x20
+	srri        @$AR1, $AC0.M
+lr          $AC1.M, @0x1456
+andi        $AC1.M, #0xffd0
+clrp'mv     : $AX1.L, $AC1.M		; assembler doesn't like .m here
+lri         $AR0, #0x0000
+lri         $IX2, #0x0000
+lri         $AR2, #0x001f
+lr          $AC0.M, @0x15f6
+lsl         $ACC0, #8
+lr          $AC1.M, @0x1766
+andi        $AC1.M, #0x00ff
+mrr         $AX0.H, $AC1.M
+call        0x88e5
+mrr         $AX0.L, $AC0.L
+clr'mv      $ACC0 : $AX1.H, $AC0.M	; assembler doesn't like .m here
+lrri        $AC0.M, @$AR0
+lsr         $ACC0, #-8
+mrr         $AC1.M, $AC0.L
+mrr         $AX0.H, $AC0.M
+call        0x8809
+call        0x8723
+dar         $AR2
+clr'dr      $ACC0 : $AR2
+lr          $AC0.M, @0x166c
+lsl         $ACC0, #4
+andi        $AC0.M, #0xff00
+lr          $AC1.M, @0x1231
+lsr         $ACC1, #-8
+andi        $AC1.M, #0x00ff
+mrr         $AX0.H, $AC1.M
+call        0x88e5
+mrr         $AX0.L, $AC0.L
+clr'mv      $ACC0 : $AX1.H, $AC0.M	; assembler doesn't like .m here
+lrri        $AC0.M, @$AR0
+lsr         $ACC0, #-8
+mrr         $AC1.M, $AC0.L
+mrr         $AX0.H, $AC0.M
+call        0x8809
+call        0x8723
+clr         $ACC0
+clr         $ACC1
+lr          $AC1.H, @0x0005
+asr16       $ACC1
+cmp
+jz          Unk_00e5
+jl          Unk_00f3
+
+; if ( > ) {
+; length 12
+lri         $AR2, #0x0010
+lri         $IX2, #0x0001
+lr          $AC0.H, @0x171b
+asr16       $ACC0
+neg         $ACC1
+add         $ACC1, $ACC0
+lsl         $ACC1, #1
+mrr         $AX0.H, $AC1.M
+lr          $AC1.M, @0x0003
+lsl         $ACC1, #4
+call        0x8809
+jmp         Unk_0102
+
+; } else if ( == 0) {
+; length 8
+Unk_00e5:
+lri         $AR2, #0x0011
+lr          $AC1.M, @0x0003
+lsl         $ACC1, #1
+mrr         $AX0.H, $AC1.M
+lr          $AC0.M, @0x1043
+andi        $AC0.M, #0xfff0
+call        0x88e5
+jmp         Unk_0102
+
+; } else if ( < ) {
+; length 10
+Unk_00f3:
+lri         $AR2, #0x0010
+lri         $IX2, #0x0001
+lr          $AC0.H, @0x1285
+asr16       $ACC0
+add         $ACC1, $ACC0
+lsl         $ACC1, #1
+lr          $AC0.M, @0x0003
+lsl         $ACC0, #4
+mrr         $AX0.H, $AC0.M
+call        0x8809
+; }
+
+Unk_0102:
+lri         $AR3, #0x0013
+srri        @$AR3, $AC0.M
+clr's       $ACC1 : @$AR3, $AC0.L
+lri         $AR3, #0x0013
+lr          $AC1.M, @0x0007
+lr          $AC0.M, @0x11b8
+andi        $AC0.M, #0xfff0 ;66
+mrr         $AX0.H, $AC0.M
+
+call        0x81f4
+
+lsl16       $ACC1
+
+call        0x8458
+
+
+set40
+lri         $AR2, #0x0015
+lr          $AC0.M, @0x0006
+lr          $AX0.H, @0x165b
+call        0x88e5
+asr         $ACC0, #-3
+lsl         $ACC0, #3
+srri        @$AR2, $AC0.M
+srri        @$AR2, $AC0.L
+lri         $AR2, #0x0016
+lr          $AC0.M, @0x1723
+asr         $ACC0, #-12
+lr          $AX0.H, @0x166b
+call        0x88e5
+tst         $ACC0
+jge         Unk_012e
+
+clr         $ACC0
+
+Unk_012e:
+asr         $ACC0, #-3
+set16
+;step 4
+lr          $AC1.M, @0x1491
+andi        $AC1.M, #0xd0f0
+mrr         $IX1, $AC1.M
+lr          $AC1.M, @0x1468
+lr          $AC1.H, @0x11fc
+lsr         $ACC1, #-4
+mrr         $IX2, $AC1.M
+lr          $AC1.H, @0x11b8
+asr16       $ACC1
+lsl         $ACC0, #24
+lsr         $ACC0, #-8
+mrr         $AX0.H, $AC0.M
+mrr         $AC1.M, $AC0.M
+mrr         $AX1.H, $IX1
+andr        $AC0.M, $AX1.H
+lsl         $ACC0, #2
+mrr         $AX1.H, $IX2
+andr        $AC1.M, $AX1.H
+lsl         $ACC1, #1
+add         $ACC0, $ACC1
+lsl         $ACC1, #24
+asr16       $ACC1
+andr        $AC1.M, $AX0.H
+add         $ACC0, $ACC1
+lr          $AC1.M, @0x0012
+orc         $AC1.M, $AC0.M
+sr          @0x0012, $AC1.M
+lsr         $ACC0, #-16
+lr          $AC1.M, @0x0011
+orc         $AC1.M, $AC0.M
+sr          @0x0011, $AC1.M
+mrr         $AC1.L, $IX1
+lsl         $ACC1, #1
+mrr         $AC1.M, $IX2
+lsl16       $ACC1
+asr         $ACC1, #-8
+lsr16       $ACC1
+mrr         $AX0.H, $AC1.M
+mrr         $AX1.H, $AC1.L
+clr         $ACC0
+lr          $AC0.M, @0x0011
+andr        $AC0.M, $AX0.H
+clr         $ACC1
+lr          $AC1.M, @0x0012
+andr        $AC1.M, $AX0.H
+add         $ACC0, $ACC1
+lr          $AC1.M, @0x0012
+lsr         $ACC1, #-8
+add         $ACC0, $ACC1
+
+clr         $ACC1
+mrr         $AC1.M, $AC0.M
+lsl         $ACC1, #8
+orr         $AC1.M, $AX1.H
+lr          $AC0.M, @0x0011
+orc         $AC0.M, $AC1.M
+lr          $AC1.M, @0x0012
+orr         $AC1.M, $AX1.H
+mrr         $IX1, $AC1.M
+lr          $AX0.H, @0x15f1
+andr        $AC1.M, $AX0.H
+jz          else_0192
+; if () {
+
+	lr          $AC1.M, @0x10e2
+	lsl         $ACC1, #8
+	mrr         $AX0.H, $AC1.M
+	lr          $AC1.M, @0x103b
+	decm        $AC1.M
+	orr         $AC1.M, $AX0.H
+	xorc        $AC0.M, $AC1.M
+	sr          @0x0022, $AC0.M
+	lr          $AC0.L, @0x1229
+	lr          $AC1.L, @0x11f8
+	sub         $ACC0, $ACC1
+	lsl16       $ACC0
+	mrr         $AC1.M, $IX1
+	xorc        $AC0.M, $AC1.M
+	jmp         Unk_01a5
+
+; } else {
+else_0192:
+	lr          $AC1.M, @0x10ca
+	lsl         $ACC1, #8
+	mrr         $AX0.H, $AC1.M
+	lr          $AC1.M, @0x1043
+	incm        $AC1.M
+	orr         $AC1.M, $AX0.H
+	xorc        $AC0.M, $AC1.M
+	sr          @0x0022, $AC0.M
+	lr          $AC0.L, @0x1259
+	lr          $AC1.L, @0x16fe
+	add         $ACC0, $ACC1
+	lsl16       $ACC0
+	mrr         $AC1.M, $IX1
+	xorc        $AC0.M, $AC1.M
+; }
+
+Unk_01a5:
+; this is where result is written to main memory
+; DSP mem 0x20-0x23 (8 bytes) are written back (DMA limitation),
+; but only values @22 and @23 were modified (result is 32bit)
+sr          @0x0023, $AC0.M
+lr          $AX0.H, @0x0008	; CPU addr high
+lr          $AX0.L, @0x0009	; CPU addr low
+lri         $AX1.H, #0x0020	; DSP addr
+lri         $AX1.L, #0x0008	; length
+lri         $IX3, #0x0000	; there will be no iram DMA
+call        0x808b			; DRAM->CPU <<<--- important!!
+ret
+; }
+
+; Pad the DSP instruction image to its DMA transfer size.
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop
+nop

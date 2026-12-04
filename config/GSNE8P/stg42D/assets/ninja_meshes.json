@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_vs_shadow_final_ninja_meshes_02_model_polygons!.data:0x1a30",
+      "format": "asset:Sint16:115",
+      "name": "ASSET_sonic_vs_shadow_final_ninja_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ninja_meshes_02_vertices!.data:0x1b18",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_sonic_vs_shadow_final_ninja_meshes_02_vertices"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ninja_meshes_03_model_polygons!.data:0x1c84",
+      "format": "asset:Sint16:91",
+      "name": "ASSET_sonic_vs_shadow_final_ninja_meshes_03_model_polygons"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ninja_meshes_03_vertices!.data:0x1d3c",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_sonic_vs_shadow_final_ninja_meshes_03_vertices"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ninja_meshes_01_model_polygons!.data:0x14c4",
+      "format": "asset:Sint16:319",
+      "name": "ASSET_sonic_vs_shadow_final_ninja_meshes_01_model_polygons"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ninja_meshes_01_vertices!.data:0x1744",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_sonic_vs_shadow_final_ninja_meshes_01_vertices"
+    }
+  ]
+}

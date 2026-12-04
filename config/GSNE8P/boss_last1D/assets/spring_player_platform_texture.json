@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_platform_ginja_mesh_set1_entry1_materials!.data:0xebee0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_platform_ginja_mesh_set2_entry0_materials!.data:0xec1dc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_platform_ginja_mesh_set3_entry4_materials!.data:0xecf94",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_spring_player_platform_texture_ginja_materials_8"
+    }
+  ]
+}

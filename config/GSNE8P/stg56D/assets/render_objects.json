@@ -1,0 +1,184 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_render_objects_01_opaque_mesh_sets_display_list!.data:0x23e00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_2p_render_objects_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_01_vertex_arrays_colors_01!.data:0x23d3c",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_eternal_engine_2p_render_objects_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_03_opaque_mesh_sets_display_list!.data:0x24500",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_2p_render_objects_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_03_vertex_arrays_colors_01!.data:0x24434",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_eternal_engine_2p_render_objects_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_01!.data:0x23dac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_02!.data:0x241b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_03!.data:0x24204",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_03"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_04!.data:0x2420c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_04"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_05!.data:0x244a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_05"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_06!.data:0x248b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_06"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_07!.data:0x24904",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_07"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_08!.data:0x2490c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_08"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_09!.data:0x252a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_09"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_10!.data:0x252f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_10"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_11!.data:0x252fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_11"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_12!.data:0x25304",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_12"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_materials_13!.data:0x2530c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_2p_render_objects_materials_13"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_positions_01!.data:0x23cf4",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eternal_engine_2p_render_objects_positions_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_positions_03!.data:0x243ec",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eternal_engine_2p_render_objects_positions_03"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_uvs_01!.data:0x23d54",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_eternal_engine_2p_render_objects_uvs_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_uvs_03!.data:0x2444c",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_eternal_engine_2p_render_objects_uvs_03"
+    },
+    {
+      "symbol": "eternal_engine_2p_chunk_models_01_vertex_arrays_colors_01!.data:0x24ed0",
+      "format": "asset:Uint32:83",
+      "name": "ASSET_eternal_engine_2p_chunk_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_02_opaque_mesh_sets_display_list!.data:0x24220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_2p_render_objects_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_02_opaque_mesh_sets_display_list_01!.data:0x24260",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_2p_render_objects_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_02_opaque_mesh_sets_display_list_02!.data:0x242e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_2p_render_objects_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_02_vertex_arrays_colors_01!.data:0x24000",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_eternal_engine_2p_render_objects_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_04_opaque_mesh_sets_display_list!.data:0x24920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_2p_render_objects_04_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_04_opaque_mesh_sets_display_list_01!.data:0x24960",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_2p_render_objects_04_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_04_opaque_mesh_sets_display_list_02!.data:0x249e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_2p_render_objects_04_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_04_vertex_arrays_colors_01!.data:0x24700",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_eternal_engine_2p_render_objects_04_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_positions_02!.data:0x23e8c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_eternal_engine_2p_render_objects_positions_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_positions_04!.data:0x2458c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_eternal_engine_2p_render_objects_positions_04"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_positions_05!.data:0x24aec",
+      "format": "asset:NJS_POINT3:83",
+      "name": "ASSET_eternal_engine_2p_render_objects_positions_05"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_uvs_02!.data:0x2407c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_eternal_engine_2p_render_objects_uvs_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_uvs_04!.data:0x2477c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_eternal_engine_2p_render_objects_uvs_04"
+    },
+    {
+      "symbol": "eternal_engine_2p_render_objects_uvs_05!.data:0x2501c",
+      "format": "asset:NJS_TEX:146",
+      "name": "ASSET_eternal_engine_2p_render_objects_uvs_05"
+    }
+  ]
+}

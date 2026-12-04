@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_materials!.data:0x379c8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_materials"
+    },
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0x38094",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0x38098",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_points_01!.data:0x37710",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_vectors_01!.data:0x377d0",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_texcoords!.data:0x37890",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_texcoords"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_ginja_materials_01!.data:0x37970",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_ginja_materials_02!.data:0x379c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_byte_stream_01!.data:0x379e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_byte_stream_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_byte_stream_02!.data:0x37a20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_byte_stream_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_byte_stream_03!.data:0x37a60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_byte_stream_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_k_dasiba_chunk_model_polygons!.data:0x37b40",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_lbl_53_data_37B40"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_vertex_commands!.data:0x37c74",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_vertex_commands"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_ninja_materials!.data:0x37e18",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_ninja_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_model_mesh_sets_polygon_indices!.data:0x37e2c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_points_02!.data:0x37ea8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_ginja_fixture_models_vectors_02!.data:0x37f68",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_cosmic_wall_2p_ginja_fixture_models_vectors_02"
+    }
+  ]
+}

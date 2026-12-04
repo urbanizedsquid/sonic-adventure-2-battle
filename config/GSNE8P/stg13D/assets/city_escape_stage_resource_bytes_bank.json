@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_stage_resource_bytes_bank!.data:0x13b1c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_stage_resource_bytes_bank"
+    }
+  ]
+}

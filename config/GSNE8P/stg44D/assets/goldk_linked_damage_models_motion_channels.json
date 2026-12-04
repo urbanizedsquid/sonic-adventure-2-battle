@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_collision_shapes!.data:0xb9664",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_animated_enemy_collision_shapes"
+    },
+    {
+      "symbol": "mad_space_goldk_animation_controls_angle_keys!.data:0xb9318",
+      "format": "asset:NJS_MKEY_A:23",
+      "name": "ASSET_mad_space_goldk_animation_controls_angle_keys"
+    },
+    {
+      "symbol": "mad_space_goldk_animation_controls_vector_keys!.data:0xb9488",
+      "format": "asset:NJS_MKEY_F:23",
+      "name": "ASSET_mad_space_goldk_animation_controls_vector_keys"
+    }
+  ]
+}

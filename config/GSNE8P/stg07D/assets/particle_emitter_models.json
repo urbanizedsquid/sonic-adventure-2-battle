@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_2!.data:0x231bc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_4!.data:0x2347c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_particle_emitter_models_ginja_materials_9!.data:0x23d04",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_shared_particle_emitter_models_ginja_materials_9"
+    }
+  ]
+}

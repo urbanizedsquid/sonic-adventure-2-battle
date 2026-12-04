@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_chain_enemy_motion_dispatch_angle_keys_01!.data:0xf3544",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_final_chase_chain_enemy_motion_dispatch_angle_keys_01"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_motion_dispatch_angle_keys_02!.data:0xf3564",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_final_chase_chain_enemy_motion_dispatch_angle_keys_02"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_motion_dispatch_angle_keys_03!.data:0xf35f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_final_chase_chain_enemy_motion_dispatch_angle_keys_03"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_motion_dispatch_angle_keys_04!.data:0xf3664",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_final_chase_chain_enemy_motion_dispatch_angle_keys_04"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_motion_dispatch_vector_keys_01!.data:0xf34d4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_final_chase_chain_enemy_motion_dispatch_vector_keys_01"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_motion_dispatch_vector_keys_02!.data:0xf35d4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_final_chase_chain_enemy_motion_dispatch_vector_keys_02"
+    }
+  ]
+}

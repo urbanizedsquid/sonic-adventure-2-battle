@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_vertices_4!.data:0xd6ba8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_vertices_4"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_polygons_5!.data:0xd6e44",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_polygons_5"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_two_vertices_5!.data:0xd6fdc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_white_jungle_ground_enemy_variant_two_vertices_5"
+    }
+  ]
+}

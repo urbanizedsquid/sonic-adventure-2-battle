@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_01!.data:0x6e3c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_01"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_02!.data:0x6e410",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_02"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_03!.data:0x6e418",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_03"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_04!.data:0x6e420",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_04"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_05!.data:0x6e428",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_05"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_06!.data:0x6e430",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_06"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_07!.data:0x6e438",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_07"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_08!.data:0x6e440",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_08"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_materials_09!.data:0x6e448",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_hill_vertex_streams_materials_09"
+    },
+    {
+      "symbol": "green_hill_hill_texture_bank_models_01_vertex_arrays_colors_01!.data:0x6e01c",
+      "format": "asset:Uint32:81",
+      "name": "ASSET_green_hill_hill_texture_bank_models_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_positions!.data:0x6dc50",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_green_hill_hill_vertex_streams_positions"
+    },
+    {
+      "symbol": "green_hill_hill_vertex_streams_uvs!.data:0x6e160",
+      "format": "asset:NJS_TEX:136",
+      "name": "ASSET_green_hill_hill_vertex_streams_uvs"
+    }
+  ]
+}

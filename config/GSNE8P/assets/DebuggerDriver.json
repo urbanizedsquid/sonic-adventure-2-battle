@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "SendCount!.sdata:0x803ad780",
+      "format": "asset:u8",
+      "name": "ASSET_SendCount"
+    }
+  ]
+}

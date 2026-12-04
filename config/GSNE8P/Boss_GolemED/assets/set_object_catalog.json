@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eggmanGolemArenaLiftUpperTravel!.data:0xca480",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_CA480"
+    },
+    {
+      "symbol": "eggmanGolemArenaLiftPlacementRadius!.data:0xca478",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_CA478"
+    },
+    {
+      "symbol": "eggmanGolemArenaLiftPlacementHeight!.data:0xca47c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_CA47C"
+    },
+    {
+      "symbol": "egg_golem_eggman_set_object_catalog_signed_words!.data:0xca484",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_set_object_catalog_signed_words"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_scene_chunk_linked_objects_chunk_model_2_vertex_list!.data:0x91c64",
+      "format": "asset:Fields_R_u32_u32_A48_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_flying_dog_scene_chunk_linked_objects_chunk_model_2_vertex_list"
+    },
+    {
+      "symbol": "flying_dog_scene_chunk_linked_objects_chunk_object_model_vertex_list!.data:0x918d0",
+      "format": "asset:Fields_R_u32_u32_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_flying_dog_scene_chunk_linked_objects_chunk_object_model_vertex_list"
+    },
+    {
+      "symbol": "flying_dog_scene_chunk_linked_objects_chunk_model_2_polygon_list!.data:0x91bcc",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_flying_dog_scene_chunk_linked_objects_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_scene_chunk_linked_objects_chunk_object_model_polygon_list!.data:0x91878",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_flying_dog_scene_chunk_linked_objects_chunk_object_model_polygon_list"
+    }
+  ]
+}

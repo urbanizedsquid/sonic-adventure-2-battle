@@ -1,0 +1,31 @@
+#if defined(BOSS_BOSS_HOTSHOT_CONTINUATIONS_COLLECTIBLE_MODELS_VARIANT)
+#define flying_dog_collectible_models_texture_lists hot_shot_collectible_models_texture_lists
+#define flying_dog_collectible_models_texture_lists_fields_0 hot_shot_collectible_models_texture_lists_fields_0
+#define flying_dog_spark_particle_settings_texture_list hot_shot_spark_particle_settings_texture_list
+#endif
+
+#if defined(BOSS_BOSS_HOTSHOT_CONTINUATIONS_COLLECTIBLE_MODELS_VARIANT)
+#include "assets/boss_hotshotD/collectible_models.inc"
+#else
+#include "assets/boss_fdogD/collectible_models.inc"
+#endif
+
+#include "src/STAGE/shared/assets/collectible_models.inc"
+
+extern NJS_TEXLIST shared_collectible_models_texture_lists_1;
+extern NJS_TEXLIST shared_collectible_models_texture_lists_2;
+extern NJS_TEXLIST shared_collectible_models_texture_lists_3;
+extern NJS_TEXLIST flying_dog_ring_particle_texture_bindings_texture_list;
+extern NJS_TEXLIST flying_dog_spark_particle_settings_texture_list;
+
+NJS_TEXLIST *flying_dog_collectible_models_texture_lists[6] = {
+#if defined(BOSS_BOSS_HOTSHOT_CONTINUATIONS_COLLECTIBLE_MODELS_VARIANT)
+#include "assets/boss_hotshotD/hot_shot_collectible_models_texture_lists.inc"
+#else
+#include "assets/boss_fdogD/flying_dog_collectible_models_texture_lists.inc"
+#endif
+    flying_dog_collectible_models_texture_lists_fields_0(&shared_collectible_models_texture_lists_1, &shared_collectible_models_texture_lists_2, &shared_collectible_models_texture_lists_3, &flying_dog_ring_particle_texture_bindings_texture_list, &flying_dog_spark_particle_settings_texture_list),
+};
+s32 emerald_path_count =
+ASSET_emerald_path_count
+;

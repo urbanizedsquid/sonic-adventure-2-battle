@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_common_enemy_motion_textures_motion_1_node_1_rotation_keys!.data:0x5d7b0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_flying_dog_common_enemy_motion_textures_motion_1_node_1_rotation_keys"
+    },
+    {
+      "symbol": "flying_dog_common_enemy_motion_textures_motion_1_node_6_position_keys!.data:0x5d7e0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_flying_dog_common_enemy_motion_textures_motion_1_node_6_position_keys"
+    },
+    {
+      "symbol": "flying_dog_common_enemy_motion_textures_motion_2_node_4_position_keys!.data:0x5d88c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_flying_dog_common_enemy_motion_textures_motion_2_node_4_position_keys"
+    },
+    {
+      "symbol": "flying_dog_common_enemy_motion_textures_motion_2_node_5_position_keys!.data:0x5d8dc",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_flying_dog_common_enemy_motion_textures_motion_2_node_5_position_keys"
+    }
+  ]
+}

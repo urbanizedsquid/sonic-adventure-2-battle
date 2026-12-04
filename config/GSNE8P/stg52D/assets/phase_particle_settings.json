@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_phase_particle_settings_vertices!.data:0x1c0f7c",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_short_city_2p_phase_particle_settings_vertices"
+    },
+    {
+      "symbol": "short_city_2p_phase_particle_settings_polygons!.data:0x1c0ebc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_short_city_2p_phase_particle_settings_polygons"
+    }
+  ]
+}

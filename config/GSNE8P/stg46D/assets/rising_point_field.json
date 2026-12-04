@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatConstant_01!.rodata:0x18",
+      "format": "asset:f32",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatConstant_01"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatConstant_02!.rodata:0x1c",
+      "format": "asset:f32",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatConstant_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_mizugomi_update_points_y!.rodata:0x8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_lbl_46_rodata_8"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatValues_01!.rodata:0x20",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatValues_01"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatValues_02!.rodata:0x24",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatValues_02"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatValues_03!.rodata:0x28",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatValues_03"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatValues_04!.rodata:0x2c",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatValues_04"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatValues_05!.rodata:0x30",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatValues_05"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatValues_06!.rodata:0x34",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatValues_06"
+    },
+    {
+      "symbol": "DryLagoon2pRisingPointFieldFloatValues_07!.rodata:0x38",
+      "format": "asset:float:2",
+      "name": "ASSET_DryLagoon2pRisingPointFieldFloatValues_07"
+    }
+  ]
+}

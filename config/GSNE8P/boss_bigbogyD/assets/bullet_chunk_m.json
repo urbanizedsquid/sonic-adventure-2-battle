@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_bullet_chunk_models_signed_halfwords!.data:0x84604",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_king_boom_boo_bullet_chunk_models_signed_halfwords"
+    },
+    {
+      "symbol": "king_boom_boo_bullet_chunk_models_vertex_list!.data:0x846ac",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_king_boom_boo_bullet_chunk_models_vertex_list"
+    }
+  ]
+}

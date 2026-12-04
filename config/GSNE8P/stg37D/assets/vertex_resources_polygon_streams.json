@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_hint_box_overlay_models_model_02_polygons!.data:0xa9ae4",
+      "format": "asset:Fields_R_R_u16_u16_R_u16_u16_E_R_u16_u16_E_E_R_u16_u16_E_R_u16_u16_u16_R_s16_A4_R_u16_s16_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_cannons_core_rouge_hint_box_overlay_models_model_02_polygons"
+    },
+    {
+      "symbol": "hintBoxModelVertices!.data:0xa9b18",
+      "format": "asset:Fields_R_u16_u16_u16_u16_A4_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_hintBoxModelVertices"
+    }
+  ]
+}

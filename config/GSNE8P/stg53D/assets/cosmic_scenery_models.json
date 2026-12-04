@@ -1,0 +1,134 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_points_01!.data:0xfda8",
+      "format": "asset:NJS_POINT3:190",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_unsigned_words!.data:0x10690",
+      "format": "asset:Uint32:190",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_unsigned_words"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_texcoords!.data:0x10988",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_texcoords"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_01!.data:0x10df8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_02!.data:0x10e48",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_03!.data:0x10e50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_04!.data:0x10e58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_05!.data:0x10e60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_06!.data:0x10e68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_07!.data:0x10e70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ginja_materials_08!.data:0x10e78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ginja_materials_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_01!.data:0x10ea0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_02!.data:0x10ee0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_03!.data:0x10f60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_04!.data:0x11000",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_05!.data:0x11060",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_06!.data:0x11140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_07!.data:0x11180",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_08!.data:0x11220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_byte_stream_09!.data:0x11260",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_byte_stream_09"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ninja_materials_01!.data:0x113ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ninja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_mesh_sets_01_polygon_indices!.data:0x11400",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_mesh_sets_01_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_points_02!.data:0x11434",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_ninja_materials_02!.data:0x11524",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_ninja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_mesh_sets_02_polygon_indices!.data:0x11538",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_cosmic_scenery_models_points_03!.data:0x115bc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_cosmic_wall_2p_cosmic_scenery_models_points_03"
+    }
+  ]
+}

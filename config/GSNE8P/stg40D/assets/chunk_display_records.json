@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_chunk_display_records_collision_shapes!.data:0xbc8c4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_final_chase_chunk_display_records_collision_shapes"
+    },
+    {
+      "symbol": "shared_chunk_display_collision_collision_shapes_copy!.data:0xbc690",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_chunk_display_collision_collision_shapes_copy"
+    },
+    {
+      "symbol": "CarryableSkullCollisionShapes!.data:0xbc5d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_shared_sikake_46_47_render_and_collision_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "SmallSkullCollisionShape!.data:0xbc660",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_sikake_46_47_render_and_collision_collision_shapes_copy_2"
+    },
+    {
+      "symbol": "final_chase_chunk_display_model_polygons!.data:0xbc730",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_40_data_BC730"
+    },
+    {
+      "symbol": "final_chase_chunk_display_records_vertices!.data:0xbc7d8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_final_chase_chunk_display_records_vertices"
+    }
+  ]
+}

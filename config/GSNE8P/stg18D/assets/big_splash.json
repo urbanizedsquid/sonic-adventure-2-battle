@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "BigSplashFadeMultiplier!.data:0xd3108",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFadeMultiplier"
+    },
+    {
+      "symbol": "BigSplashFirstFrameOpacity!.data:0xd3110",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFirstFrameOpacity"
+    },
+    {
+      "symbol": "BigSplashFrameStep!.data:0xd3100",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashFrameStep"
+    },
+    {
+      "symbol": "BigSplashHeightScale!.data:0xd30fc",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashHeightScale"
+    },
+    {
+      "symbol": "BigSplashInitialOpacity!.data:0xd3104",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashInitialOpacity"
+    },
+    {
+      "symbol": "BigSplashOpacityStep!.data:0xd310c",
+      "format": "asset:f32",
+      "name": "ASSET_BigSplashOpacityStep"
+    },
+    {
+      "symbol": "BigSplashPolygonMaterial!.data:0xd23d8",
+      "format": "asset:Sint16:91",
+      "name": "ASSET_BigSplashPolygonMaterial"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors_5!.data:0xd2bac",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D2BAC"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors_6!.data:0xd2ccc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D2CCC"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors_7!.data:0xd2dec",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D2DEC"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors_8!.data:0xd2f0c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D2F0C"
+    },
+    {
+      "symbol": "dry_lagoon_big_splash_chunk_model_vertices!.data:0xd2490",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_18_data_D2490"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors!.data:0xd272c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D272C"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors_2!.data:0xd284c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D284C"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors_3!.data:0xd296c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D296C"
+    },
+    {
+      "symbol": "drylagoon_big_splash_vectors_4!.data:0xd2a8c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_lbl_18_data_D2A8C"
+    }
+  ]
+}

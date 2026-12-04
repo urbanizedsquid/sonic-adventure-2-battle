@@ -1,0 +1,2816 @@
+#include "assets/stg49D/ginja_scene_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char aquatic_mine_2p_ginja_scene_miu64_loco005_texture_name[14];
+extern char aquatic_mine_2p_ginja_scene_pum128_1_texture_name[9];
+extern char aquatic_mine_2p_ginja_scene_pum128_13_texture_name[10];
+extern char aquatic_mine_2p_ginja_scene_pum128_14_texture_name[10];
+extern char aquatic_mine_2p_ginja_scene_pum128_17_texture_name[10];
+extern char aquatic_mine_2p_ginja_scene_pum128_18_texture_name[10];
+extern char aquatic_mine_2p_ginja_scene_pum128_19_texture_name[10];
+extern char aquatic_mine_2p_ginja_scene_pum128_22_texture_name[10];
+extern char aquatic_mine_2p_ginja_scene_pum128_4_texture_name[9];
+extern char aquatic_mine_2p_ginja_scene_pum128_5_texture_name[9];
+extern char aquatic_mine_2p_ginja_scene_pum128_7_texture_name[9];
+extern char aquatic_mine_2p_ginja_scene_pum64_2_texture_name[8];
+extern char aquatic_mine_2p_ginja_scene_pum64_4_texture_name[8];
+extern char aquatic_mine_2p_ginja_scene_pum64_8_texture_name[8];
+extern char aquatic_mine_2p_ginja_scene_vsaqua128_1_texture_name[12];
+extern char aquatic_mine_2p_ginja_scene_vsaqua128_2_texture_name[12];
+extern char aquatic_mine_2p_ginja_scene_vsaqua128_3_texture_name[12];
+extern char aquatic_mine_2p_ginja_scene_vsaqua256_3_texture_name[12];
+extern char aquatic_mine_2p_ginja_scene_vsaqua256_4_texture_name[12];
+extern char aquatic_mine_2p_ginja_scene_vsaqua512_1_texture_name[12];
+extern char aquatic_mine_2p_ginja_scene_vsaqua256_2_texture_name[12];
+extern NJS_TEXNAME aquatic_mine_2p_ginja_scene_texture_descriptors[21];
+extern NJS_TEXLIST aquatic_mine_2p_ginja_scene_texture_list;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_01[14];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_01[14];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_01[24];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_01[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_01[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_02[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_01[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_01[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_01_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_01;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_02[10];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_02[10];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_02[20];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_02[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_03[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_04[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_02[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_02[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_02_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_02;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_03[4];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_03[4];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_03[4];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_03[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_05[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_03[32];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_03[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_model_03;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_03;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_04[22];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_04[22];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_04[28];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_04[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_06[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_07[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_08[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_04[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_03[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_01[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_04[3];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_04_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_04;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_05[16];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_05[16];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_05[16];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_05[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_09[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_05[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_05[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_05_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_05;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_06[20];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_06[20];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_06[32];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_06[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_10[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_11[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_06_01[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_04[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_06[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_06_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_06;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_07[23];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_07[23];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_07[41];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_07[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_12[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_13[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_14[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_15[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_07_01[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_05[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_02[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_03_01[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_04_01[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_05_01[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07[6];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_07_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_07;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_08[22];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_08[22];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_08[28];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_08[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_16[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_17[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_18[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_08[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_06[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_03[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_08[3];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_08_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_08;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_09[60];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_09[60];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_09[68];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_09[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_19[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_20[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_09[160];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_07[192];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_09[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_09_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_09;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_10[20];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_10[20];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_10[28];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_10[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_21[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_22[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_23[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_10[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_08[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_04[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_10[3];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_10_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_10;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_11[28];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_11[28];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_11[50];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_11[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_24[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_25[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_26[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_27[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_28[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_11[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_09[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_05[96];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_03_02[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_04_02[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11[5];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_11_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_11;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_12[60];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_12[60];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_12[80];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_12[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_29[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_30[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_31[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_12[128];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_10[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_06[128];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_03_03[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12[4];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_12_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_12;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_13[16];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_13[16];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_13[16];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_13[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_32[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_13[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_13[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_13_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_13;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_14[12];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_14[12];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_14[16];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_14[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_33[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_14[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_14[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_14_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_14;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_15[43];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_15[43];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_15[52];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_15[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_34[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_35[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_36[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_15[192];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_11[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_07[32];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_15[3];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_model_15;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_15;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_16[98];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_16[98];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_16[186];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_16[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_37[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_38[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_39[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_40[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_41[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_42[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_43[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_16[96];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_12[96];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_08[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_03_04[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_04_03[128];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_05_02[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_06_02[160];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_07_02[160];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16[8];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_16_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_16;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_17[31];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_17[31];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_17[66];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_17[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_44[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_45[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_46[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_17[96];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_13[128];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_09[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_17[3];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_17_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_17;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_18[22];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_18[22];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_18[34];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_18[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_47[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_48[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_18[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_14[128];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_18[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_18_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_18;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_19[12];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_19[12];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_19[30];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_19[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_49[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_50[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_51[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_19[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_15[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_10[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_19[3];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_19_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_19;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_20[11];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_20[11];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_20[12];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_20[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_52[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_20[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_20[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_20_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_20;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_21[28];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_21[28];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_21[42];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_21[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_53[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_54[1];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_55[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_21[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_16[96];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_02_11[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_21[3];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_21_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_21;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_22[20];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_22[20];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_22[24];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_22[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_56[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_22[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_22[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_22_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_22;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_23[21];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_23[21];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_23[34];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_23[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_57[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_58[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_23[64];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_17[96];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_23[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_23_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_23;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_24[4];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_24[4];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_24[4];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_24[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_59[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_24[32];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_24[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_24_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_24;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_25[4];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_25[4];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_25[4];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_25[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_60[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_25[32];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_25[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_25_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_25;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_26[4];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_26[4];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_26[4];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_26[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_61[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_26[32];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_26[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_26_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_26;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_27[12];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_27[12];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_27[12];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_27[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_62[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_27[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_27[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_27_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_27;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_28[12];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_28[12];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_28[12];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_28[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_63[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_28[32];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_18[64];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_28[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_28_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_28;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_29[34];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_29[34];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_29[60];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_29[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_64[10];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_65[1];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_29[224];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_01_19[32];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_29[2];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_29_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_29;
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_30[4];
+extern Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_30[4];
+extern NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_30[4];
+extern GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_30[4];
+extern GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_66[10];
+extern Uint8 aquatic_mine_2p_ginja_scene_display_list_30[32];
+extern GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_30[1];
+extern GJS_MODEL aquatic_mine_2p_ginja_scene_30_model;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_30;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_01[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_01_polygon_indices[58];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_01[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_31[25];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_31_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_31;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_02[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_02_polygon_indices[42];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_02[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_32[18];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_32_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_32;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_03[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_03_polygon_indices[148];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_03[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_33[69];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_33_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_33;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_04[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_04_polygon_indices[124];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_04[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_34[55];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_34_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_34;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_05[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_05_polygon_indices[134];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_05[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_35[58];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_35_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_35;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_06[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_06_polygon_indices[38];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_06[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_36[16];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_36_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_36;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_07[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_07_polygon_indices[12];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_07[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_37[7];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_37_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_37;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_08[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_08_polygon_indices[30];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_08[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_38[12];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_38_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_38;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_09[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_09_polygon_indices[18];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_09[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_39[10];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_model_39;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_39;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_10[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_10_polygon_indices[14];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_10[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_40[8];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_40_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_40;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_11[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_11_polygon_indices[26];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_11[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_41[13];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_41_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_41;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_12[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_12_polygon_indices[56];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_12[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_42[40];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_42_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_42;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_13[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_13_polygon_indices[36];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_13[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_43[16];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_43_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_43;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_14[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_14_polygon_indices[16];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_14[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_44[8];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_44_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_44;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_15[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_15_polygon_indices[90];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_15[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_45[60];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_45_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_45;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_16[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_16_polygon_indices[84];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_16[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_46[54];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_46_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_46;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_17[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_17_polygon_indices[26];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_17[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_47[14];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_47_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_47;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_18[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_18_polygon_indices[34];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_18[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_48[16];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_48_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_48;
+extern NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_19[1];
+extern Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_19_polygon_indices[20];
+extern NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_19[1];
+extern NJS_POINT3 aquatic_mine_2p_ginja_scene_points_49[8];
+extern NJS_MODEL aquatic_mine_2p_ginja_scene_49_model;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_49;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_50;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_51;
+extern GJS_OBJECT aquatic_mine_2p_ginja_scene_object_52;
+extern NJS_OBJECT aquatic_mine_2p_ginja_scene_object_53;
+extern OBJ_LANDENTRY aquatic_mine_2p_ginja_scene_land_entries[53];
+extern char aquatic_mine_2p_ginja_landtx49_name[9];
+extern OBJ_LANDTABLE aquatic_mine_2p_ginja_scene_land_table;
+
+char aquatic_mine_2p_ginja_scene_miu64_loco005_texture_name[14] __attribute__((aligned(4))) = "miu64_loco005";
+
+char aquatic_mine_2p_ginja_scene_pum128_1_texture_name[9] __attribute__((aligned(4))) = "pum128_1";
+
+char aquatic_mine_2p_ginja_scene_pum128_13_texture_name[10] __attribute__((aligned(4))) = "pum128_13";
+
+char aquatic_mine_2p_ginja_scene_pum128_14_texture_name[10] __attribute__((aligned(4))) = "pum128_14";
+
+char aquatic_mine_2p_ginja_scene_pum128_17_texture_name[10] __attribute__((aligned(4))) = "pum128_17";
+
+char aquatic_mine_2p_ginja_scene_pum128_18_texture_name[10] __attribute__((aligned(4))) = "pum128_18";
+
+char aquatic_mine_2p_ginja_scene_pum128_19_texture_name[10] __attribute__((aligned(4))) = "pum128_19";
+
+char aquatic_mine_2p_ginja_scene_pum128_22_texture_name[10] __attribute__((aligned(4))) = "pum128_22";
+
+char aquatic_mine_2p_ginja_scene_pum128_4_texture_name[9] __attribute__((aligned(4))) = "pum128_4";
+
+char aquatic_mine_2p_ginja_scene_pum128_5_texture_name[9] __attribute__((aligned(4))) = "pum128_5";
+
+char aquatic_mine_2p_ginja_scene_pum128_7_texture_name[9] __attribute__((aligned(4))) = "pum128_7";
+
+char aquatic_mine_2p_ginja_scene_pum64_2_texture_name[8] __attribute__((aligned(4))) = "pum64_2";
+
+char aquatic_mine_2p_ginja_scene_pum64_4_texture_name[8] __attribute__((aligned(4))) = "pum64_4";
+
+char aquatic_mine_2p_ginja_scene_pum64_8_texture_name[8] __attribute__((aligned(4))) = "pum64_8";
+
+char aquatic_mine_2p_ginja_scene_vsaqua128_1_texture_name[12] __attribute__((aligned(4))) = "vsaqua128_1";
+
+char aquatic_mine_2p_ginja_scene_vsaqua128_2_texture_name[12] __attribute__((aligned(4))) = "vsaqua128_2";
+
+char aquatic_mine_2p_ginja_scene_vsaqua128_3_texture_name[12] __attribute__((aligned(4))) = "vsaqua128_3";
+
+char aquatic_mine_2p_ginja_scene_vsaqua256_3_texture_name[12] __attribute__((aligned(4))) = "vsaqua256_3";
+
+char aquatic_mine_2p_ginja_scene_vsaqua256_4_texture_name[12] __attribute__((aligned(4))) = "vsaqua256_4";
+
+char aquatic_mine_2p_ginja_scene_vsaqua512_1_texture_name[12] __attribute__((aligned(4))) = "vsaqua512_1";
+
+char aquatic_mine_2p_ginja_scene_vsaqua256_2_texture_name[12] __attribute__((aligned(4))) = "vsaqua256_2";
+
+NJS_TEXNAME aquatic_mine_2p_ginja_scene_texture_descriptors[21] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_texture_descriptors.inc"
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_0(aquatic_mine_2p_ginja_scene_miu64_loco005_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_1(aquatic_mine_2p_ginja_scene_pum128_1_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_2(aquatic_mine_2p_ginja_scene_pum128_13_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_3(aquatic_mine_2p_ginja_scene_pum128_14_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_4(aquatic_mine_2p_ginja_scene_pum128_17_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_5(aquatic_mine_2p_ginja_scene_pum128_18_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_6(aquatic_mine_2p_ginja_scene_pum128_19_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_7(aquatic_mine_2p_ginja_scene_pum128_22_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_8(aquatic_mine_2p_ginja_scene_pum128_4_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_9(aquatic_mine_2p_ginja_scene_pum128_5_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_10(aquatic_mine_2p_ginja_scene_pum128_7_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_11(aquatic_mine_2p_ginja_scene_pum64_2_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_12(aquatic_mine_2p_ginja_scene_pum64_4_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_13(aquatic_mine_2p_ginja_scene_pum64_8_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_14(aquatic_mine_2p_ginja_scene_vsaqua128_1_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_15(aquatic_mine_2p_ginja_scene_vsaqua128_2_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_16(aquatic_mine_2p_ginja_scene_vsaqua128_3_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_17(aquatic_mine_2p_ginja_scene_vsaqua256_3_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_18(aquatic_mine_2p_ginja_scene_vsaqua256_4_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_19(aquatic_mine_2p_ginja_scene_vsaqua512_1_texture_name) },
+    { aquatic_mine_2p_ginja_scene_texture_descriptors_fields_20(aquatic_mine_2p_ginja_scene_vsaqua256_2_texture_name) },
+};
+
+NJS_TEXLIST aquatic_mine_2p_ginja_scene_texture_list = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_texture_list.inc"
+    aquatic_mine_2p_ginja_scene_texture_list_fields_0(aquatic_mine_2p_ginja_scene_texture_descriptors)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_01[14] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_01
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_01[14] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_01
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_01[24] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_01
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_01[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_01.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_01_fields_0(aquatic_mine_2p_ginja_scene_points_01) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_01_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_01) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_01_fields_2(aquatic_mine_2p_ginja_scene_texcoords_01) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_01_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_01[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_01
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_02[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_02
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_01[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_01
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_01[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_01.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_01_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_01, aquatic_mine_2p_ginja_scene_display_list_01) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_01_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_02, aquatic_mine_2p_ginja_scene_display_list_01_01) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_01_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_01_model.inc"
+    aquatic_mine_2p_ginja_scene_01_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_01, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_01, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_01 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_01.inc"
+    aquatic_mine_2p_ginja_scene_object_01_fields_0(&aquatic_mine_2p_ginja_scene_01_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_02[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_02
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_02[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_02
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_02[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_02
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_02[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_02.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_02_fields_0(aquatic_mine_2p_ginja_scene_points_02) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_02_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_02) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_02_fields_2(aquatic_mine_2p_ginja_scene_texcoords_02) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_02_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_03[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_03
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_04[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_04
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_02[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_02
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_02[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_02.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_02_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_03, aquatic_mine_2p_ginja_scene_display_list_02) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_02_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_04, aquatic_mine_2p_ginja_scene_display_list_01_02) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_02_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_02_model.inc"
+    aquatic_mine_2p_ginja_scene_02_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_02, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_02, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_02 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_02.inc"
+    aquatic_mine_2p_ginja_scene_object_02_fields_0(&aquatic_mine_2p_ginja_scene_02_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_03[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_03
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_03[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_03
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_03[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_03
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_03[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_03.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_03_fields_0(aquatic_mine_2p_ginja_scene_points_03) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_03_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_03) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_03_fields_2(aquatic_mine_2p_ginja_scene_texcoords_03) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_03_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_05[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_05
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_03
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_03[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_03.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_03_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_05, aquatic_mine_2p_ginja_scene_display_list_03) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_model_03 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_model_03.inc"
+    aquatic_mine_2p_ginja_scene_model_03_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_03, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_03, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_03 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_03.inc"
+    aquatic_mine_2p_ginja_scene_object_03_fields_0(&aquatic_mine_2p_ginja_scene_model_03, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_04[22] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_04
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_04[22] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_04
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_04[28] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_04
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_04[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_04.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_04_fields_0(aquatic_mine_2p_ginja_scene_points_04) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_04_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_04) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_04_fields_2(aquatic_mine_2p_ginja_scene_texcoords_04) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_04_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_06[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_06
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_07[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_07
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_08[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_08
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_04
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_03[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_03
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_01[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_01
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_04[3] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_04.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_04_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_06, aquatic_mine_2p_ginja_scene_display_list_04) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_04_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_07, aquatic_mine_2p_ginja_scene_display_list_01_03) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_04_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_08, aquatic_mine_2p_ginja_scene_display_list_02_01) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_04_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_04_model.inc"
+    aquatic_mine_2p_ginja_scene_04_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_04, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_04, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_04 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_04.inc"
+    aquatic_mine_2p_ginja_scene_object_04_fields_0(&aquatic_mine_2p_ginja_scene_04_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_05[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_05
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_05[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_05
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_05[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_05
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_05[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_05.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_05_fields_0(aquatic_mine_2p_ginja_scene_points_05) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_05_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_05) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_05_fields_2(aquatic_mine_2p_ginja_scene_texcoords_05) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_05_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_09[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_09
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_05[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_05
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_05[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_05.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_05_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_09, aquatic_mine_2p_ginja_scene_display_list_05) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_05_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_05_model.inc"
+    aquatic_mine_2p_ginja_scene_05_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_05, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_05, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_05 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_05.inc"
+    aquatic_mine_2p_ginja_scene_object_05_fields_0(&aquatic_mine_2p_ginja_scene_05_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_06[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_06
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_06[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_06
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_06[32] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_06
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_06[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_06.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_06_fields_0(aquatic_mine_2p_ginja_scene_points_06) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_06_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_06) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_06_fields_2(aquatic_mine_2p_ginja_scene_texcoords_06) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_06_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_10[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_10
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_11[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_11
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_06_01[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_06_01
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_04[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_04
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_06[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_06.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_06_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_10, aquatic_mine_2p_ginja_scene_display_list_06_01) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_06_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_11, aquatic_mine_2p_ginja_scene_display_list_01_04) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_06_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_06_model.inc"
+    aquatic_mine_2p_ginja_scene_06_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_06, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_06, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_06 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_06.inc"
+    aquatic_mine_2p_ginja_scene_object_06_fields_0(&aquatic_mine_2p_ginja_scene_06_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_07[23] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_07
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_07[23] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_07
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_07[41] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_07
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_07[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_07.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_07_fields_0(aquatic_mine_2p_ginja_scene_points_07) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_07_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_07) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_07_fields_2(aquatic_mine_2p_ginja_scene_texcoords_07) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_07_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_12[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_12
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_13[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_13
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_14[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_14
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_15[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_15
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_07_01[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_07_01
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_05[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_05
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_02[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_02
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_03_01[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_03_01
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_04_01[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_04_01
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_05_01[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_05_01
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07[6] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_12, aquatic_mine_2p_ginja_scene_display_list_07_01) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_13, aquatic_mine_2p_ginja_scene_display_list_01_05) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07_fields_2(NULL, aquatic_mine_2p_ginja_scene_display_list_02_02) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07_fields_3(aquatic_mine_2p_ginja_scene_ginja_materials_14, aquatic_mine_2p_ginja_scene_display_list_03_01) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07_fields_4(aquatic_mine_2p_ginja_scene_ginja_materials_15, aquatic_mine_2p_ginja_scene_display_list_04_01) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07_fields_5(NULL, aquatic_mine_2p_ginja_scene_display_list_05_01) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_07_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_07_model.inc"
+    aquatic_mine_2p_ginja_scene_07_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_07, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_07, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_07 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_07.inc"
+    aquatic_mine_2p_ginja_scene_object_07_fields_0(&aquatic_mine_2p_ginja_scene_07_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_08[22] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_08
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_08[22] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_08
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_08[28] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_08
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_08[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_08.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_08_fields_0(aquatic_mine_2p_ginja_scene_points_08) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_08_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_08) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_08_fields_2(aquatic_mine_2p_ginja_scene_texcoords_08) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_08_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_16[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_16
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_17[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_17
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_18[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_18
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_08[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_08
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_06[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_06
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_03[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_03
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_08[3] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_08.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_08_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_16, aquatic_mine_2p_ginja_scene_display_list_08) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_08_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_17, aquatic_mine_2p_ginja_scene_display_list_01_06) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_08_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_18, aquatic_mine_2p_ginja_scene_display_list_02_03) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_08_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_08_model.inc"
+    aquatic_mine_2p_ginja_scene_08_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_08, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_08, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_08 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_08.inc"
+    aquatic_mine_2p_ginja_scene_object_08_fields_0(&aquatic_mine_2p_ginja_scene_08_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_09[60] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_09
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_09[60] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_09
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_09[68] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_09
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_09[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_09.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_09_fields_0(aquatic_mine_2p_ginja_scene_points_09) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_09_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_09) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_09_fields_2(aquatic_mine_2p_ginja_scene_texcoords_09) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_09_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_19[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_19
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_20[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_20
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_09[160] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_09
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_07[192] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_07
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_09[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_09.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_09_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_19, aquatic_mine_2p_ginja_scene_display_list_09) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_09_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_20, aquatic_mine_2p_ginja_scene_display_list_01_07) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_09_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_09_model.inc"
+    aquatic_mine_2p_ginja_scene_09_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_09, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_09, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_09 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_09.inc"
+    aquatic_mine_2p_ginja_scene_object_09_fields_0(&aquatic_mine_2p_ginja_scene_09_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_10[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_10
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_10[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_10
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_10[28] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_10
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_10[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_10.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_10_fields_0(aquatic_mine_2p_ginja_scene_points_10) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_10_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_10) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_10_fields_2(aquatic_mine_2p_ginja_scene_texcoords_10) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_10_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_21[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_21
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_22[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_22
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_23[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_23
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_10[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_10
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_08[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_08
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_04[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_04
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_10[3] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_10.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_10_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_21, aquatic_mine_2p_ginja_scene_display_list_10) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_10_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_22, aquatic_mine_2p_ginja_scene_display_list_01_08) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_10_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_23, aquatic_mine_2p_ginja_scene_display_list_02_04) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_10_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_10_model.inc"
+    aquatic_mine_2p_ginja_scene_10_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_10, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_10, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_10 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_10.inc"
+    aquatic_mine_2p_ginja_scene_object_10_fields_0(&aquatic_mine_2p_ginja_scene_10_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_11[28] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_11
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_11[28] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_11
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_11[50] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_11
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_11[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_11.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_11_fields_0(aquatic_mine_2p_ginja_scene_points_11) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_11_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_11) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_11_fields_2(aquatic_mine_2p_ginja_scene_texcoords_11) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_11_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_24[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_24
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_25[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_25
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_26[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_26
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_27[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_27
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_28[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_28
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_11[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_11
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_09[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_09
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_05[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_05
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_03_02[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_03_02
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_04_02[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_04_02
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11[5] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_24, aquatic_mine_2p_ginja_scene_display_list_11) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_25, aquatic_mine_2p_ginja_scene_display_list_01_09) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_26, aquatic_mine_2p_ginja_scene_display_list_02_05) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11_fields_3(aquatic_mine_2p_ginja_scene_ginja_materials_27, aquatic_mine_2p_ginja_scene_display_list_03_02) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11_fields_4(aquatic_mine_2p_ginja_scene_ginja_materials_28, aquatic_mine_2p_ginja_scene_display_list_04_02) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_11_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_11_model.inc"
+    aquatic_mine_2p_ginja_scene_11_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_11, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_11, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_11 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_11.inc"
+    aquatic_mine_2p_ginja_scene_object_11_fields_0(&aquatic_mine_2p_ginja_scene_11_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_12[60] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_12
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_12[60] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_12
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_12[80] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_12
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_12[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_12.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_12_fields_0(aquatic_mine_2p_ginja_scene_points_12) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_12_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_12) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_12_fields_2(aquatic_mine_2p_ginja_scene_texcoords_12) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_12_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_29[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_29
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_30[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_30
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_31[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_31
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_12[128] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_12
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_10[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_10
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_06[128] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_06
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_03_03[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_03_03
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_29, aquatic_mine_2p_ginja_scene_display_list_12) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_30, aquatic_mine_2p_ginja_scene_display_list_01_10) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12_fields_2(NULL, aquatic_mine_2p_ginja_scene_display_list_02_06) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12_fields_3(aquatic_mine_2p_ginja_scene_ginja_materials_31, aquatic_mine_2p_ginja_scene_display_list_03_03) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_12_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_12_model.inc"
+    aquatic_mine_2p_ginja_scene_12_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_12, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_12, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_12 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_12.inc"
+    aquatic_mine_2p_ginja_scene_object_12_fields_0(&aquatic_mine_2p_ginja_scene_12_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_13[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_13
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_13[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_13
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_13[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_13
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_13[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_13.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_13_fields_0(aquatic_mine_2p_ginja_scene_points_13) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_13_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_13) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_13_fields_2(aquatic_mine_2p_ginja_scene_texcoords_13) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_13_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_32[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_32
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_13[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_13
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_13[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_13.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_13_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_32, aquatic_mine_2p_ginja_scene_display_list_13) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_13_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_13_model.inc"
+    aquatic_mine_2p_ginja_scene_13_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_13, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_13, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_13 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_13.inc"
+    aquatic_mine_2p_ginja_scene_object_13_fields_0(&aquatic_mine_2p_ginja_scene_13_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_14[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_14
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_14[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_14
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_14[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_14
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_14[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_14.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_14_fields_0(aquatic_mine_2p_ginja_scene_points_14) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_14_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_14) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_14_fields_2(aquatic_mine_2p_ginja_scene_texcoords_14) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_14_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_33[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_33
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_14[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_14
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_14[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_14.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_14_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_33, aquatic_mine_2p_ginja_scene_display_list_14) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_14_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_14_model.inc"
+    aquatic_mine_2p_ginja_scene_14_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_14, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_14, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_14 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_14.inc"
+    aquatic_mine_2p_ginja_scene_object_14_fields_0(&aquatic_mine_2p_ginja_scene_14_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_15[43] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_15
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_15[43] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_15
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_15[52] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_15
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_15[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_15.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_15_fields_0(aquatic_mine_2p_ginja_scene_points_15) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_15_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_15) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_15_fields_2(aquatic_mine_2p_ginja_scene_texcoords_15) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_15_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_34[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_34
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_35[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_35
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_36[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_36
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_15[192] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_15
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_11[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_11
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_07[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_07
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_15[3] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_15.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_15_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_34, aquatic_mine_2p_ginja_scene_display_list_15) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_15_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_35, aquatic_mine_2p_ginja_scene_display_list_01_11) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_15_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_36, aquatic_mine_2p_ginja_scene_display_list_02_07) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_model_15 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_model_15.inc"
+    aquatic_mine_2p_ginja_scene_model_15_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_15, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_15, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_15 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_15.inc"
+    aquatic_mine_2p_ginja_scene_object_15_fields_0(&aquatic_mine_2p_ginja_scene_model_15, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_16[98] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_16
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_16[98] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_16
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_16[186] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_16
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_16[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_16.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_16_fields_0(aquatic_mine_2p_ginja_scene_points_16) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_16_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_16) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_16_fields_2(aquatic_mine_2p_ginja_scene_texcoords_16) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_16_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_37[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_37
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_38[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_38
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_39[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_39
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_40[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_40
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_41[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_41
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_42[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_42
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_43[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_43
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_16[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_16
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_12[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_12
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_08[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_08
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_03_04[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_03_04
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_04_03[128] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_04_03
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_05_02[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_05_02
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_06_02[160] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_06_02
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_07_02[160] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_07_02
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16[8] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_37, aquatic_mine_2p_ginja_scene_display_list_16) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_38, aquatic_mine_2p_ginja_scene_display_list_01_12) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_2(NULL, aquatic_mine_2p_ginja_scene_display_list_02_08) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_3(aquatic_mine_2p_ginja_scene_ginja_materials_39, aquatic_mine_2p_ginja_scene_display_list_03_04) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_4(aquatic_mine_2p_ginja_scene_ginja_materials_40, aquatic_mine_2p_ginja_scene_display_list_04_03) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_5(aquatic_mine_2p_ginja_scene_ginja_materials_41, aquatic_mine_2p_ginja_scene_display_list_05_02) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_6(aquatic_mine_2p_ginja_scene_ginja_materials_42, aquatic_mine_2p_ginja_scene_display_list_06_02) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16_fields_7(aquatic_mine_2p_ginja_scene_ginja_materials_43, aquatic_mine_2p_ginja_scene_display_list_07_02) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_16_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_16_model.inc"
+    aquatic_mine_2p_ginja_scene_16_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_16, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_16, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_16 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_16.inc"
+    aquatic_mine_2p_ginja_scene_object_16_fields_0(&aquatic_mine_2p_ginja_scene_16_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_17[31] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_17
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_17[31] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_17
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_17[66] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_17
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_17[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_17.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_17_fields_0(aquatic_mine_2p_ginja_scene_points_17) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_17_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_17) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_17_fields_2(aquatic_mine_2p_ginja_scene_texcoords_17) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_17_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_44[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_44
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_45[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_45
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_46[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_46
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_17[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_17
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_13[128] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_13
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_09[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_09
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_17[3] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_17.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_17_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_44, aquatic_mine_2p_ginja_scene_display_list_17) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_17_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_45, aquatic_mine_2p_ginja_scene_display_list_01_13) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_17_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_46, aquatic_mine_2p_ginja_scene_display_list_02_09) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_17_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_17_model.inc"
+    aquatic_mine_2p_ginja_scene_17_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_17, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_17, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_17 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_17.inc"
+    aquatic_mine_2p_ginja_scene_object_17_fields_0(&aquatic_mine_2p_ginja_scene_17_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_18[22] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_18
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_18[22] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_18
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_18[34] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_18
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_18[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_18.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_18_fields_0(aquatic_mine_2p_ginja_scene_points_18) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_18_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_18) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_18_fields_2(aquatic_mine_2p_ginja_scene_texcoords_18) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_18_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_47[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_47
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_48[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_48
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_18[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_18
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_14[128] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_14
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_18[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_18.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_18_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_47, aquatic_mine_2p_ginja_scene_display_list_18) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_18_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_48, aquatic_mine_2p_ginja_scene_display_list_01_14) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_18_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_18_model.inc"
+    aquatic_mine_2p_ginja_scene_18_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_18, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_18, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_18 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_18.inc"
+    aquatic_mine_2p_ginja_scene_object_18_fields_0(&aquatic_mine_2p_ginja_scene_18_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_19[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_19
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_19[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_19
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_19[30] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_19
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_19[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_19.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_19_fields_0(aquatic_mine_2p_ginja_scene_points_19) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_19_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_19) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_19_fields_2(aquatic_mine_2p_ginja_scene_texcoords_19) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_19_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_49[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_49
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_50[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_50
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_51[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_51
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_19[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_19
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_15[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_15
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_10[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_10
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_19[3] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_19.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_19_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_49, aquatic_mine_2p_ginja_scene_display_list_19) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_19_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_50, aquatic_mine_2p_ginja_scene_display_list_01_15) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_19_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_51, aquatic_mine_2p_ginja_scene_display_list_02_10) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_19_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_19_model.inc"
+    aquatic_mine_2p_ginja_scene_19_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_19, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_19, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_19 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_19.inc"
+    aquatic_mine_2p_ginja_scene_object_19_fields_0(&aquatic_mine_2p_ginja_scene_19_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_20[11] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_20
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_20[11] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_20
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_20[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_20
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_20[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_20.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_20_fields_0(aquatic_mine_2p_ginja_scene_points_20) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_20_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_20) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_20_fields_2(aquatic_mine_2p_ginja_scene_texcoords_20) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_20_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_52[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_52
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_20[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_20
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_20[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_20.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_20_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_52, aquatic_mine_2p_ginja_scene_display_list_20) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_20_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_20_model.inc"
+    aquatic_mine_2p_ginja_scene_20_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_20, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_20, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_20 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_20.inc"
+    aquatic_mine_2p_ginja_scene_object_20_fields_0(&aquatic_mine_2p_ginja_scene_20_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_21[28] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_21
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_21[28] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_21
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_21[42] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_21
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_21[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_21.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_21_fields_0(aquatic_mine_2p_ginja_scene_points_21) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_21_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_21) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_21_fields_2(aquatic_mine_2p_ginja_scene_texcoords_21) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_21_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_53[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_53
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_54[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_54
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_55[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_55
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_21[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_21
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_16[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_16
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_02_11[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_02_11
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_21[3] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_21.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_21_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_53, aquatic_mine_2p_ginja_scene_display_list_21) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_21_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_54, aquatic_mine_2p_ginja_scene_display_list_01_16) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_21_fields_2(aquatic_mine_2p_ginja_scene_ginja_materials_55, aquatic_mine_2p_ginja_scene_display_list_02_11) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_21_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_21_model.inc"
+    aquatic_mine_2p_ginja_scene_21_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_21, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_21, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_21 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_21.inc"
+    aquatic_mine_2p_ginja_scene_object_21_fields_0(&aquatic_mine_2p_ginja_scene_21_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_22[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_22
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_22[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_22
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_22[24] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_22
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_22[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_22.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_22_fields_0(aquatic_mine_2p_ginja_scene_points_22) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_22_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_22) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_22_fields_2(aquatic_mine_2p_ginja_scene_texcoords_22) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_22_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_56[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_56
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_22[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_22
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_22[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_22.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_22_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_56, aquatic_mine_2p_ginja_scene_display_list_22) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_22_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_22_model.inc"
+    aquatic_mine_2p_ginja_scene_22_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_22, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_22, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_22 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_22.inc"
+    aquatic_mine_2p_ginja_scene_object_22_fields_0(&aquatic_mine_2p_ginja_scene_22_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_23[21] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_23
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_23[21] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_23
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_23[34] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_23
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_23[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_23.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_23_fields_0(aquatic_mine_2p_ginja_scene_points_23) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_23_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_23) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_23_fields_2(aquatic_mine_2p_ginja_scene_texcoords_23) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_23_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_57[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_57
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_58[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_58
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_23[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_23
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_17[96] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_17
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_23[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_23.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_23_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_57, aquatic_mine_2p_ginja_scene_display_list_23) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_23_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_58, aquatic_mine_2p_ginja_scene_display_list_01_17) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_23_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_23_model.inc"
+    aquatic_mine_2p_ginja_scene_23_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_23, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_23, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_23 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_23.inc"
+    aquatic_mine_2p_ginja_scene_object_23_fields_0(&aquatic_mine_2p_ginja_scene_23_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_24[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_24
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_24[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_24
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_24[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_24
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_24[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_24.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_24_fields_0(aquatic_mine_2p_ginja_scene_points_24) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_24_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_24) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_24_fields_2(aquatic_mine_2p_ginja_scene_texcoords_24) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_24_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_59[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_59
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_24[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_24
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_24[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_24.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_24_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_59, aquatic_mine_2p_ginja_scene_display_list_24) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_24_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_24_model.inc"
+    aquatic_mine_2p_ginja_scene_24_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_24, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_24, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_24 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_24.inc"
+    aquatic_mine_2p_ginja_scene_object_24_fields_0(&aquatic_mine_2p_ginja_scene_24_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_25[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_25
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_25[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_25
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_25[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_25
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_25[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_25.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_25_fields_0(aquatic_mine_2p_ginja_scene_points_25) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_25_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_25) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_25_fields_2(aquatic_mine_2p_ginja_scene_texcoords_25) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_25_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_60[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_60
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_25[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_25
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_25[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_25.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_25_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_60, aquatic_mine_2p_ginja_scene_display_list_25) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_25_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_25_model.inc"
+    aquatic_mine_2p_ginja_scene_25_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_25, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_25, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_25 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_25.inc"
+    aquatic_mine_2p_ginja_scene_object_25_fields_0(&aquatic_mine_2p_ginja_scene_25_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_26[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_26
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_26[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_26
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_26[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_26
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_26[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_26.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_26_fields_0(aquatic_mine_2p_ginja_scene_points_26) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_26_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_26) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_26_fields_2(aquatic_mine_2p_ginja_scene_texcoords_26) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_26_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_61[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_61
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_26[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_26
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_26[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_26.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_26_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_61, aquatic_mine_2p_ginja_scene_display_list_26) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_26_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_26_model.inc"
+    aquatic_mine_2p_ginja_scene_26_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_26, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_26, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_26 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_26.inc"
+    aquatic_mine_2p_ginja_scene_object_26_fields_0(&aquatic_mine_2p_ginja_scene_26_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_27[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_27
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_27[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_27
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_27[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_27
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_27[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_27.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_27_fields_0(aquatic_mine_2p_ginja_scene_points_27) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_27_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_27) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_27_fields_2(aquatic_mine_2p_ginja_scene_texcoords_27) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_27_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_62[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_62
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_27[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_27
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_27[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_27.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_27_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_62, aquatic_mine_2p_ginja_scene_display_list_27) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_27_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_27_model.inc"
+    aquatic_mine_2p_ginja_scene_27_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_27, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_27, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_27 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_27.inc"
+    aquatic_mine_2p_ginja_scene_object_27_fields_0(&aquatic_mine_2p_ginja_scene_27_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_28[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_28
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_28[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_28
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_28[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_28
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_28[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_28.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_28_fields_0(aquatic_mine_2p_ginja_scene_points_28) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_28_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_28) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_28_fields_2(aquatic_mine_2p_ginja_scene_texcoords_28) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_28_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_63[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_63
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_28[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_28
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_18[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_18
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_28[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_28.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_28_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_63, aquatic_mine_2p_ginja_scene_display_list_28) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_28_fields_1(NULL, aquatic_mine_2p_ginja_scene_display_list_01_18) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_28_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_28_model.inc"
+    aquatic_mine_2p_ginja_scene_28_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_28, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_28, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_28 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_28.inc"
+    aquatic_mine_2p_ginja_scene_object_28_fields_0(&aquatic_mine_2p_ginja_scene_28_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_29[34] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_29
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_29[34] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_29
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_29[60] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_29
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_29[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_29.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_29_fields_0(aquatic_mine_2p_ginja_scene_points_29) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_29_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_29) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_29_fields_2(aquatic_mine_2p_ginja_scene_texcoords_29) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_29_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_64[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_64
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_65[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_65
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_29[224] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_29
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_01_19[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_01_19
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_29[2] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_29.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_29_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_64, aquatic_mine_2p_ginja_scene_display_list_29) },
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_29_fields_1(aquatic_mine_2p_ginja_scene_ginja_materials_65, aquatic_mine_2p_ginja_scene_display_list_01_19) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_29_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_29_model.inc"
+    aquatic_mine_2p_ginja_scene_29_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_29, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_29, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_29 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_29.inc"
+    aquatic_mine_2p_ginja_scene_object_29_fields_0(&aquatic_mine_2p_ginja_scene_29_model, NULL, NULL)
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_30[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_30
+};
+
+Uint32 aquatic_mine_2p_ginja_scene_unsigned_words_30[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_unsigned_words_30
+};
+
+NJS_TEX aquatic_mine_2p_ginja_scene_texcoords_30[4] = {
+ASSET_aquatic_mine_2p_ginja_scene_texcoords_30
+};
+
+GJS_ARRAY aquatic_mine_2p_ginja_scene_vertex_components_30[4] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_vertex_components_30.inc"
+    { aquatic_mine_2p_ginja_scene_vertex_components_30_fields_0(aquatic_mine_2p_ginja_scene_points_30) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_30_fields_1(aquatic_mine_2p_ginja_scene_unsigned_words_30) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_30_fields_2(aquatic_mine_2p_ginja_scene_texcoords_30) },
+    { aquatic_mine_2p_ginja_scene_vertex_components_30_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_ginja_scene_ginja_materials_66[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_ginja_materials_66
+};
+
+Uint8 aquatic_mine_2p_ginja_scene_display_list_30[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_ginja_scene_display_list_30
+};
+
+GJS_MESHSET aquatic_mine_2p_ginja_scene_opaque_mesh_sets_30[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_opaque_mesh_sets_30.inc"
+    { aquatic_mine_2p_ginja_scene_opaque_mesh_sets_30_fields_0(aquatic_mine_2p_ginja_scene_ginja_materials_66, aquatic_mine_2p_ginja_scene_display_list_30) },
+};
+
+GJS_MODEL aquatic_mine_2p_ginja_scene_30_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_30_model.inc"
+    aquatic_mine_2p_ginja_scene_30_model_fields_0(aquatic_mine_2p_ginja_scene_vertex_components_30, NULL, aquatic_mine_2p_ginja_scene_opaque_mesh_sets_30, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_30 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_30.inc"
+    aquatic_mine_2p_ginja_scene_object_30_fields_0(&aquatic_mine_2p_ginja_scene_30_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_01[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_01
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_01_polygon_indices[58] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_01_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_01[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_01.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_01_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_01_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_31[25] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_31
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_31_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_31_model.inc"
+    aquatic_mine_2p_ginja_scene_31_model_fields_0(aquatic_mine_2p_ginja_scene_points_31, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_01, aquatic_mine_2p_ginja_scene_ninja_materials_01)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_31 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_31.inc"
+    aquatic_mine_2p_ginja_scene_object_31_fields_0(&aquatic_mine_2p_ginja_scene_31_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_02[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_02
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_02_polygon_indices[42] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_02_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_02[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_02.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_02_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_02_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_32[18] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_32
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_32_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_32_model.inc"
+    aquatic_mine_2p_ginja_scene_32_model_fields_0(aquatic_mine_2p_ginja_scene_points_32, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_02, aquatic_mine_2p_ginja_scene_ninja_materials_02)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_32 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_32.inc"
+    aquatic_mine_2p_ginja_scene_object_32_fields_0(&aquatic_mine_2p_ginja_scene_32_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_03[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_03
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_03_polygon_indices[148] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_03_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_03[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_03.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_03_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_03_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_33[69] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_33
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_33_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_33_model.inc"
+    aquatic_mine_2p_ginja_scene_33_model_fields_0(aquatic_mine_2p_ginja_scene_points_33, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_03, aquatic_mine_2p_ginja_scene_ninja_materials_03)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_33 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_33.inc"
+    aquatic_mine_2p_ginja_scene_object_33_fields_0(&aquatic_mine_2p_ginja_scene_33_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_04[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_04
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_04_polygon_indices[124] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_04_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_04[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_04.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_04_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_04_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_34[55] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_34
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_34_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_34_model.inc"
+    aquatic_mine_2p_ginja_scene_34_model_fields_0(aquatic_mine_2p_ginja_scene_points_34, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_04, aquatic_mine_2p_ginja_scene_ninja_materials_04)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_34 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_34.inc"
+    aquatic_mine_2p_ginja_scene_object_34_fields_0(&aquatic_mine_2p_ginja_scene_34_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_05[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_05
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_05_polygon_indices[134] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_05_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_05[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_05.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_05_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_05_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_35[58] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_35
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_35_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_35_model.inc"
+    aquatic_mine_2p_ginja_scene_35_model_fields_0(aquatic_mine_2p_ginja_scene_points_35, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_05, aquatic_mine_2p_ginja_scene_ninja_materials_05)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_35 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_35.inc"
+    aquatic_mine_2p_ginja_scene_object_35_fields_0(&aquatic_mine_2p_ginja_scene_35_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_06[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_06
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_06_polygon_indices[38] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_06_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_06[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_06.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_06_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_06_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_36[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_36
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_36_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_36_model.inc"
+    aquatic_mine_2p_ginja_scene_36_model_fields_0(aquatic_mine_2p_ginja_scene_points_36, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_06, aquatic_mine_2p_ginja_scene_ninja_materials_06)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_36 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_36.inc"
+    aquatic_mine_2p_ginja_scene_object_36_fields_0(&aquatic_mine_2p_ginja_scene_36_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_07[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_07
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_07_polygon_indices[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_07_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_07[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_07.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_07_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_07_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_37[7] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_37
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_37_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_37_model.inc"
+    aquatic_mine_2p_ginja_scene_37_model_fields_0(aquatic_mine_2p_ginja_scene_points_37, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_07, aquatic_mine_2p_ginja_scene_ninja_materials_07)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_37 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_37.inc"
+    aquatic_mine_2p_ginja_scene_object_37_fields_0(&aquatic_mine_2p_ginja_scene_37_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_08[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_08
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_08_polygon_indices[30] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_08_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_08[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_08.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_08_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_08_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_38[12] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_38
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_38_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_38_model.inc"
+    aquatic_mine_2p_ginja_scene_38_model_fields_0(aquatic_mine_2p_ginja_scene_points_38, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_08, aquatic_mine_2p_ginja_scene_ninja_materials_08)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_38 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_38.inc"
+    aquatic_mine_2p_ginja_scene_object_38_fields_0(&aquatic_mine_2p_ginja_scene_38_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_09[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_09
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_09_polygon_indices[18] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_09_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_09[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_09.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_09_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_09_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_39[10] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_39
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_model_39 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_model_39.inc"
+    aquatic_mine_2p_ginja_scene_model_39_fields_0(aquatic_mine_2p_ginja_scene_points_39, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_09, aquatic_mine_2p_ginja_scene_ninja_materials_09)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_39 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_39.inc"
+    aquatic_mine_2p_ginja_scene_object_39_fields_0(&aquatic_mine_2p_ginja_scene_model_39, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_10[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_10
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_10_polygon_indices[14] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_10_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_10[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_10.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_10_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_10_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_40[8] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_40
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_40_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_40_model.inc"
+    aquatic_mine_2p_ginja_scene_40_model_fields_0(aquatic_mine_2p_ginja_scene_points_40, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_10, aquatic_mine_2p_ginja_scene_ninja_materials_10)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_40 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_40.inc"
+    aquatic_mine_2p_ginja_scene_object_40_fields_0(&aquatic_mine_2p_ginja_scene_40_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_11[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_11
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_11_polygon_indices[26] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_11_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_11[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_11.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_11_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_11_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_41[13] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_41
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_41_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_41_model.inc"
+    aquatic_mine_2p_ginja_scene_41_model_fields_0(aquatic_mine_2p_ginja_scene_points_41, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_11, aquatic_mine_2p_ginja_scene_ninja_materials_11)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_41 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_41.inc"
+    aquatic_mine_2p_ginja_scene_object_41_fields_0(&aquatic_mine_2p_ginja_scene_41_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_12[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_12
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_12_polygon_indices[56] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_12_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_12[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_12.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_12_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_12_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_42[40] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_42
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_42_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_42_model.inc"
+    aquatic_mine_2p_ginja_scene_42_model_fields_0(aquatic_mine_2p_ginja_scene_points_42, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_12, aquatic_mine_2p_ginja_scene_ninja_materials_12)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_42 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_42.inc"
+    aquatic_mine_2p_ginja_scene_object_42_fields_0(&aquatic_mine_2p_ginja_scene_42_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_13[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_13
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_13_polygon_indices[36] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_13_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_13[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_13.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_13_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_13_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_43[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_43
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_43_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_43_model.inc"
+    aquatic_mine_2p_ginja_scene_43_model_fields_0(aquatic_mine_2p_ginja_scene_points_43, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_13, aquatic_mine_2p_ginja_scene_ninja_materials_13)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_43 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_43.inc"
+    aquatic_mine_2p_ginja_scene_object_43_fields_0(&aquatic_mine_2p_ginja_scene_43_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_14[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_14
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_14_polygon_indices[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_14_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_14[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_14.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_14_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_14_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_44[8] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_44
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_44_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_44_model.inc"
+    aquatic_mine_2p_ginja_scene_44_model_fields_0(aquatic_mine_2p_ginja_scene_points_44, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_14, aquatic_mine_2p_ginja_scene_ninja_materials_14)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_44 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_44.inc"
+    aquatic_mine_2p_ginja_scene_object_44_fields_0(&aquatic_mine_2p_ginja_scene_44_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_15[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_15
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_15_polygon_indices[90] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_15_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_15[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_15.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_15_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_15_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_45[60] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_45
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_45_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_45_model.inc"
+    aquatic_mine_2p_ginja_scene_45_model_fields_0(aquatic_mine_2p_ginja_scene_points_45, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_15, aquatic_mine_2p_ginja_scene_ninja_materials_15)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_45 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_45.inc"
+    aquatic_mine_2p_ginja_scene_object_45_fields_0(&aquatic_mine_2p_ginja_scene_45_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_16[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_16
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_16_polygon_indices[84] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_16_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_16[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_16.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_16_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_16_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_46[54] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_46
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_46_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_46_model.inc"
+    aquatic_mine_2p_ginja_scene_46_model_fields_0(aquatic_mine_2p_ginja_scene_points_46, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_16, aquatic_mine_2p_ginja_scene_ninja_materials_16)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_46 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_46.inc"
+    aquatic_mine_2p_ginja_scene_object_46_fields_0(&aquatic_mine_2p_ginja_scene_46_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_17[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_17
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_17_polygon_indices[26] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_17_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_17[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_17.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_17_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_17_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_47[14] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_47
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_47_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_47_model.inc"
+    aquatic_mine_2p_ginja_scene_47_model_fields_0(aquatic_mine_2p_ginja_scene_points_47, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_17, aquatic_mine_2p_ginja_scene_ninja_materials_17)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_47 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_47.inc"
+    aquatic_mine_2p_ginja_scene_object_47_fields_0(&aquatic_mine_2p_ginja_scene_47_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_18[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_18
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_18_polygon_indices[34] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_18_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_18[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_18.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_18_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_18_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_48[16] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_48
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_48_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_48_model.inc"
+    aquatic_mine_2p_ginja_scene_48_model_fields_0(aquatic_mine_2p_ginja_scene_points_48, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_18, aquatic_mine_2p_ginja_scene_ninja_materials_18)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_48 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_48.inc"
+    aquatic_mine_2p_ginja_scene_object_48_fields_0(&aquatic_mine_2p_ginja_scene_48_model, NULL, NULL)
+};
+
+NJS_MATERIAL aquatic_mine_2p_ginja_scene_ninja_materials_19[1] = {
+ASSET_aquatic_mine_2p_ginja_scene_ninja_materials_19
+};
+
+Sint16 aquatic_mine_2p_ginja_scene_mesh_sets_19_polygon_indices[20] = {
+ASSET_aquatic_mine_2p_ginja_scene_mesh_sets_19_polygon_indices
+};
+
+NJS_MESHSET_GC24 aquatic_mine_2p_ginja_scene_mesh_sets_19[1] = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_mesh_sets_19.inc"
+    { aquatic_mine_2p_ginja_scene_mesh_sets_19_fields_0(aquatic_mine_2p_ginja_scene_mesh_sets_19_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 aquatic_mine_2p_ginja_scene_points_49[8] = {
+ASSET_aquatic_mine_2p_ginja_scene_points_49
+};
+
+NJS_MODEL aquatic_mine_2p_ginja_scene_49_model = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_49_model.inc"
+    aquatic_mine_2p_ginja_scene_49_model_fields_0(aquatic_mine_2p_ginja_scene_points_49, NULL, (NJS_MESHSET*)&aquatic_mine_2p_ginja_scene_mesh_sets_19, aquatic_mine_2p_ginja_scene_ninja_materials_19)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_49 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_49.inc"
+    aquatic_mine_2p_ginja_scene_object_49_fields_0(&aquatic_mine_2p_ginja_scene_49_model, NULL, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_50 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_50.inc"
+    aquatic_mine_2p_ginja_scene_object_50_fields_0(&aquatic_mine_2p_ginja_scene_model_03, NULL, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_51 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_51.inc"
+    aquatic_mine_2p_ginja_scene_object_51_fields_0(&aquatic_mine_2p_ginja_scene_model_15, NULL, NULL)
+};
+
+GJS_OBJECT aquatic_mine_2p_ginja_scene_object_52 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_52.inc"
+    aquatic_mine_2p_ginja_scene_object_52_fields_0(&aquatic_mine_2p_ginja_scene_model_15, NULL, NULL)
+};
+
+NJS_OBJECT aquatic_mine_2p_ginja_scene_object_53 = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_object_53.inc"
+    aquatic_mine_2p_ginja_scene_object_53_fields_0(&aquatic_mine_2p_ginja_scene_model_39, NULL, NULL)
+};
+
+OBJ_LANDENTRY aquatic_mine_2p_ginja_scene_land_entries[53] __attribute__((aligned(8))) = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_land_entries.inc"
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_0((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_30, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_1((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_29, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_2((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_28, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_3((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_27, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_4((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_26, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_5((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_25, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_6((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_24, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_7((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_23, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_8((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_22, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_9((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_21, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_10((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_20, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_11((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_19, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_12((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_18, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_13((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_17, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_14((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_16, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_15((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_52, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_16((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_51, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_17((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_15, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_18((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_14, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_19((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_13, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_20((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_12, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_21((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_11, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_22((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_10, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_23((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_09, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_24((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_08, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_25((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_07, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_26((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_06, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_27((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_05, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_28((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_04, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_29((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_03, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_30((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_02, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_31((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_50, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_32((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_01, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_33((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_31, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_34((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_32, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_35((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_33, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_36((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_34, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_37((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_35, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_38((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_36, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_39((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_37, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_40((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_38, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_41((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_39, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_42((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_53, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_43((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_40, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_44((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_41, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_45((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_42, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_46((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_43, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_47((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_44, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_48((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_45, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_49((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_46, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_50((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_47, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_51((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_48, NULL) },
+    { aquatic_mine_2p_ginja_scene_land_entries_fields_52((ANY_OBJECT*)&aquatic_mine_2p_ginja_scene_object_49, NULL) },
+};
+
+char aquatic_mine_2p_ginja_landtx49_name[9] __attribute__((aligned(4))) = "landtx49";
+
+OBJ_LANDTABLE aquatic_mine_2p_ginja_scene_land_table = {
+#include "assets/stg49D/aquatic_mine_2p_ginja_scene_land_table.inc"
+    aquatic_mine_2p_ginja_scene_land_table_fields_0(aquatic_mine_2p_ginja_scene_land_entries, NULL, aquatic_mine_2p_ginja_landtx49_name, &aquatic_mine_2p_ginja_scene_texture_list)
+};
+

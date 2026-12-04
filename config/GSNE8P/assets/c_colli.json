@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "cclDebugMeshAPolygons!.data:0x8017aae0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_u32_E_u16_u16_u16_R_s16_A3_u16_E_R_s16_A5_u16_E_R_s16_A6_u16_E_R_s16_A8_u16_E_R_s16_A10_u16_E_R_s16_A5_u16_E_R_s16_A12_u16_E_R_s16_A14_u16_E_R_s16_A16_u16_E_R_s16_A3_u16_E_R_s16_A5_u16_E_R_s16_A7_u16_E_R_s16_A4_u16_E_R_s16_A9_u16_E_R_s16_A11_u16_E_R_s16_A13_u16_E_R_s16_A15_u16_E_R_s16_A18_u16_E_R_s16_A54_u16_E_u16_Z2_E",
+      "name": "ASSET_cclDebugMeshAPolygons"
+    },
+    {
+      "symbol": "cclDebugMeshAVertices!.data:0x8017acd4",
+      "format": "asset:Fields_R_u32_u32_A92_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cclDebugMeshAVertices"
+    },
+    {
+      "symbol": "cclDebugMeshBPolygons!.data:0x8017b5d0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_u16_u16_u16_R_s16_A22_u16_E_R_s16_A22_u16_E_R_s16_A3_u16_E_R_s16_A22_u16_E_R_s16_A5_u16_E_R_s16_A5_u16_E_R_s16_A5_u16_E_u16_Z2_E",
+      "name": "ASSET_cclDebugMeshBPolygons"
+    },
+    {
+      "symbol": "cclDebugMeshBVertices!.data:0x8017b69c",
+      "format": "asset:Fields_R_u32_u32_A41_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cclDebugMeshBVertices"
+    },
+    {
+      "symbol": "cclDebugMeshCPolygons!.data:0x8017bad0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_u16_u16_u16_R_s16_A22_u16_E_u16_Z2_E",
+      "name": "ASSET_cclDebugMeshCPolygons"
+    },
+    {
+      "symbol": "cclDebugMeshCVertices!.data:0x8017bb14",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cclDebugMeshCVertices"
+    },
+    {
+      "symbol": "cylinderRectangleInitialContactNormal!.rodata:0x801731bc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ccl_check_cylinder_rectangle_pair_z_offset_100"
+    },
+    {
+      "symbol": "ccl_check_person_cylinder2_pair_positive_y_axis!.rodata:0x8017318c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ccl_check_person_cylinder2_pair_positive_y_axis"
+    },
+    {
+      "symbol": "ccl_check_person_rectangle3_pair_origin!.rodata:0x80173198",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ccl_check_person_rectangle3_pair_origin"
+    },
+    {
+      "symbol": "personRectangle3InitialContactNormal!.rodata:0x801731a4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ccl_check_person_rectangle3_pair_z_offset_100"
+    },
+    {
+      "symbol": "personRectangleInitialContactNormal!.rodata:0x80173180",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ccl_check_person_rectangle_pair_z_offset_100"
+    },
+    {
+      "symbol": "sphereRectangleInitialContactNormal!.rodata:0x801731b0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ccl_check_sphere_rectangle_pair_z_offset_100"
+    },
+    {
+      "symbol": "collisionDamageMasks!.data:0x8017bd68",
+      "format": "asset:Sint8:10",
+      "name": "ASSET_collisionDamageMasks"
+    },
+    {
+      "symbol": "collisionOtherPushMasks!.data:0x8017bd50",
+      "format": "asset:Sint8:10",
+      "name": "ASSET_collisionOtherPushMasks"
+    },
+    {
+      "symbol": "collisionPairAttributeMasks!.data:0x8017bd74",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_collisionPairAttributeMasks"
+    },
+    {
+      "symbol": "collisionSelfPushMasks!.data:0x8017bd5c",
+      "format": "asset:Sint8:10",
+      "name": "ASSET_collisionSelfPushMasks"
+    }
+  ]
+}

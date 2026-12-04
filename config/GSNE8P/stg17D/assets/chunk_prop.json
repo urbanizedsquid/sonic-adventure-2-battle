@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mission_chunk_prop_halfwords!.data:0xcc378",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_17_data_CC378"
+    },
+    {
+      "symbol": "mission_chunk_prop_data!.data:0xcc3e0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lbl_17_data_CC3E0"
+    }
+  ]
+}

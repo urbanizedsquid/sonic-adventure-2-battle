@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "amyActions!.data:0x801b926c",
+      "format": "asset:Fields_R_u16_u16_u16_s16_f32_f32_E:249",
+      "name": "ASSET_amyActions"
+    },
+    {
+      "symbol": "amyFlashTaskName!.rodata:0x80174840",
+      "format": "asset:u8:17",
+      "name": "ASSET_amyFlashTaskName"
+    },
+    {
+      "symbol": "sonicRailReleaseOffsetY!.sdata2:0x803af5c0",
+      "format": "asset:f32",
+      "name": "ASSET_sonicRailReleaseOffsetY"
+    },
+    {
+      "symbol": "sonicAlternateContactFallSpeedY!.sdata2:0x803af650",
+      "format": "asset:f32",
+      "name": "ASSET_sonicAlternateContactFallSpeedY"
+    },
+    {
+      "symbol": "lightDashExitSpeed!.sdata:0x803ad4b8",
+      "format": "asset:f32",
+      "name": "ASSET_lightDashExitSpeed"
+    },
+    {
+      "symbol": "metalSonicActions!.data:0x801ba1fc",
+      "format": "asset:Fields_R_u16_u16_u16_s16_f32_f32_E:249",
+      "name": "ASSET_metalSonicActions"
+    },
+    {
+      "symbol": "posBar2PTaskName!.rodata:0x80174818",
+      "format": "asset:u8:12",
+      "name": "ASSET_posBar2PTaskName"
+    },
+    {
+      "symbol": "railGrindSpeedFactor!.sdata:0x803ad4bc",
+      "format": "asset:f32",
+      "name": "ASSET_railGrindSpeedFactor"
+    },
+    {
+      "symbol": "railJumpLift!.sdata:0x803ad4b0",
+      "format": "asset:f32",
+      "name": "ASSET_railJumpLift"
+    },
+    {
+      "symbol": "railJumpLiftSpeedScale!.sdata:0x803ad4b4",
+      "format": "asset:f32",
+      "name": "ASSET_railJumpLiftSpeedScale"
+    },
+    {
+      "symbol": "railJumpTurnAngle!.sdata:0x803ad4a8",
+      "format": "asset:s32",
+      "name": "ASSET_railJumpTurnAngle"
+    },
+    {
+      "symbol": "railJumpTurnSpeedScale!.sdata:0x803ad4ac",
+      "format": "asset:s32",
+      "name": "ASSET_railJumpTurnSpeedScale"
+    },
+    {
+      "symbol": "shadowActions!.data:0x801b82dc",
+      "format": "asset:Fields_R_u16_u16_u16_s16_f32_f32_E:249",
+      "name": "ASSET_shadowActions"
+    },
+    {
+      "symbol": "sonicActions!.data:0x801b762c",
+      "format": "asset:Fields_R_u16_u16_u16_s16_f32_f32_E:203",
+      "name": "ASSET_sonicActions"
+    },
+    {
+      "symbol": "sonicLightSpinChargeTaskName!.rodata:0x80174824",
+      "format": "asset:u8:27",
+      "name": "ASSET_sonicLightSpinChargeTaskName"
+    },
+    {
+      "symbol": "sonicTimeStopTaskName!.rodata:0x80174854",
+      "format": "asset:u8:19",
+      "name": "ASSET_sonicTimeStopTaskName"
+    },
+    {
+      "symbol": "sonicWindCutterTaskName!.rodata:0x80174868",
+      "format": "asset:u8:21",
+      "name": "ASSET_sonicWindCutterTaskName"
+    },
+    {
+      "symbol": "sonic_control_amytex_text!.sdata2:0x803af714",
+      "format": "asset:u8:7",
+      "name": "ASSET_sonic_control_amytex_text"
+    },
+    {
+      "symbol": "sonicTurnMinimumSpeed!.sdata2:0x803af6b0",
+      "format": "asset:f32",
+      "name": "ASSET_sonicTurnMinimumSpeed"
+    },
+    {
+      "symbol": "sonicRailAirResistanceSpeedThreshold!.sdata2:0x803af5e4",
+      "format": "asset:f32",
+      "name": "ASSET_sonicRailAirResistanceSpeedThreshold"
+    },
+    {
+      "symbol": "sonicInitialTargetSearchDistance!.sdata2:0x803af678",
+      "format": "asset:f32",
+      "name": "ASSET_sonicInitialTargetSearchDistance"
+    },
+    {
+      "symbol": "sonicContactFallSpeedY!.sdata2:0x803af654",
+      "format": "asset:f32",
+      "name": "ASSET_sonicContactFallSpeedY"
+    },
+    {
+      "symbol": "sonic_control_float_one!.sdata2:0x803af56c",
+      "format": "asset:f32",
+      "name": "ASSET_sonic_control_float_one"
+    },
+    {
+      "symbol": "sonic_the_hedgehog_float_one_eighth!.sdata2:0x803af6f0",
+      "format": "asset:f32",
+      "name": "ASSET_sonic_the_hedgehog_float_one_eighth"
+    },
+    {
+      "symbol": "sonicRailLateralAccelerationScale!.sdata:0x803ad4c0",
+      "format": "asset:f32",
+      "name": "ASSET_sonicRailLateralAccelerationScale"
+    },
+    {
+      "symbol": "metalSonicRailTrickCameraAngleKeys!.data:0x801b75f0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_metalSonicRailTrickCameraAngleKeys"
+    },
+    {
+      "symbol": "metalSonicRailTrickCameraPositionKeys!.data:0x801b7220",
+      "format": "asset:NJS_MKEY_F:30",
+      "name": "ASSET_metalSonicRailTrickCameraPositionKeys"
+    },
+    {
+      "symbol": "metalSonicRailTrickCameraRollKeys!.data:0x801b75e0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_metalSonicRailTrickCameraRollKeys"
+    },
+    {
+      "symbol": "metalSonicRailTrickCameraTargetKeys!.data:0x801b7400",
+      "format": "asset:NJS_MKEY_F:30",
+      "name": "ASSET_metalSonicRailTrickCameraTargetKeys"
+    },
+    {
+      "symbol": "railTrickHighCameraAngleKeys!.data:0x801b6e88",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_railTrickHighCameraAngleKeys"
+    },
+    {
+      "symbol": "railTrickHighCameraPositionKeys!.data:0x801b6c18",
+      "format": "asset:NJS_MKEY_F:36",
+      "name": "ASSET_railTrickHighCameraPositionKeys"
+    },
+    {
+      "symbol": "railTrickHighCameraRollKeys!.data:0x801b6e78",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_railTrickHighCameraRollKeys"
+    },
+    {
+      "symbol": "railTrickHighCameraTargetKeys!.data:0x801b6e58",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_railTrickHighCameraTargetKeys"
+    },
+    {
+      "symbol": "railTrickMiddleCameraAngleKeys!.data:0x801b71e4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_railTrickMiddleCameraAngleKeys"
+    },
+    {
+      "symbol": "railTrickMiddleCameraPositionKeys!.data:0x801b6ec4",
+      "format": "asset:NJS_MKEY_F:28",
+      "name": "ASSET_railTrickMiddleCameraPositionKeys"
+    },
+    {
+      "symbol": "railTrickMiddleCameraRollKeys!.data:0x801b71d4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_railTrickMiddleCameraRollKeys"
+    },
+    {
+      "symbol": "railTrickMiddleCameraTargetKeys!.data:0x801b7084",
+      "format": "asset:NJS_MKEY_F:21",
+      "name": "ASSET_railTrickMiddleCameraTargetKeys"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_ginja_geometry_collision_shapes_1!.data:0x5e924",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sky_rail_ginja_geometry_collision_shapes_1"
+    },
+    {
+      "symbol": "sky_rail_ginja_geometry_collision_shapes_2!.data:0x5e954",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sky_rail_ginja_geometry_collision_shapes_2"
+    },
+    {
+      "symbol": "sky_rail_ginja_geometry_collision_shapes_3!.data:0x5e98c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sky_rail_ginja_geometry_collision_shapes_3"
+    },
+    {
+      "symbol": "sky_rail_ginja_geometry_collision_shapes_4!.data:0x5e9bc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sky_rail_ginja_geometry_collision_shapes_4"
+    },
+    {
+      "symbol": "sky_rail_ginja_geometry_collision_shapes_5!.data:0x5e9ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sky_rail_ginja_geometry_collision_shapes_5"
+    },
+    {
+      "symbol": "sky_rail_ginja_geometry_signed_words!.data:0x5e984",
+      "format": "asset:s32",
+      "name": "ASSET_sky_rail_ginja_geometry_signed_words"
+    },
+    {
+      "symbol": "sky_rail_mobile_land_pitch_amplitude_degrees!.data:0x5e988",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_6_data_5E988"
+    }
+  ]
+}

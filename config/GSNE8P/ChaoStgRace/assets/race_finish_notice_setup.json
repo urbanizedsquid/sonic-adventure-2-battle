@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgraceRaceFinishNoticeSetupAlParameterColor_01!.rodata:0xad0",
+      "format": "asset:Fields_R_u32_E",
+      "name": "ASSET_ChaostgraceRaceFinishNoticeSetupAlParameterColor_01"
+    },
+    {
+      "symbol": "ChaostgraceRaceFinishNoticeSetupAlParameterColor_02!.rodata:0xb30",
+      "format": "asset:Fields_R_u32_E",
+      "name": "ASSET_ChaostgraceRaceFinishNoticeSetupAlParameterColor_02"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_model_vertex_arrays_1_components!.data:0x6555c",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_model_vertex_arrays_2_components!.data:0x656ac",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_model_vertex_arrays_3_components!.data:0x6571c",
+      "format": "asset:NJS_TEX:49",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_1_1_materials!.data:0x65820",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_1_2_materials!.data:0x65870",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_1_3_materials!.data:0x65878",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_1_1_display_list!.data:0x65880",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_1_2_display_list!.data:0x658e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_1_3_display_list!.data:0x65920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_2_1_materials!.data:0x65970",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_geometry_meshes_2_1_display_list!.data:0x659c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_white_jungle_green_shadow_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_ninja_materials!.data:0x65a14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_green_shadow_models_ninja_materials"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_object_model_meshes_1_indices!.data:0x65a28",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_white_jungle_green_shadow_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_object_model_points!.data:0x65a58",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_white_jungle_green_shadow_models_object_model_points"
+    },
+    {
+      "symbol": "white_jungle_green_shadow_models_object_model_normals!.data:0x65aa0",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_white_jungle_green_shadow_models_object_model_normals"
+    }
+  ]
+}

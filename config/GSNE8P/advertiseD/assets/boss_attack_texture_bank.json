@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_boss_attack_texture_bank_texture_animation_values!.data:0x9066c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:13",
+      "name": "ASSET_advertise_boss_attack_texture_bank_texture_animation_values"
+    },
+    {
+      "symbol": "BossatButtonAllTextureName!.data:0x90528",
+      "format": "asset:u8:29",
+      "name": "ASSET_BossatButtonAllTextureName"
+    },
+    {
+      "symbol": "BossatButtonBaseTextureName!.data:0x90548",
+      "format": "asset:u8:29",
+      "name": "ASSET_BossatButtonBaseTextureName"
+    },
+    {
+      "symbol": "BossatCsolTextureName!.data:0x90568",
+      "format": "asset:u8:29",
+      "name": "ASSET_BossatCsolTextureName"
+    },
+    {
+      "symbol": "BossatTitleTextureName!.data:0x90588",
+      "format": "asset:u8:29",
+      "name": "ASSET_BossatTitleTextureName"
+    },
+    {
+      "symbol": "BossatWindowTextureName!.data:0x905a8",
+      "format": "asset:u8:29",
+      "name": "ASSET_BossatWindowTextureName"
+    }
+  ]
+}

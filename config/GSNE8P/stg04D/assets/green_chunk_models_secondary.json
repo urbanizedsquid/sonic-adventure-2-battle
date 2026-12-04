@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_collision_shapes!.data:0x654a0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_collision_shapes"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_points!.data:0x654d0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_points"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_chunk_object_1_model_polygons!.data:0x64574",
+      "format": "asset:Sint16:256",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_chunk_object_1_model_vertices!.data:0x64774",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_chunk_object_2_model_polygons!.data:0x64ad0",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_chunk_object_2_model_vertices!.data:0x64cbc",
+      "format": "asset:CnkDiffuseStream41",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_chunk_object_3_model_polygons!.data:0x64fa8",
+      "format": "asset:Sint16:318",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_green_chunk_models_secondary_chunk_object_3_model_vertices!.data:0x65224",
+      "format": "asset:CnkDiffuseStream34",
+      "name": "ASSET_white_jungle_green_chunk_models_secondary_chunk_object_3_model_vertices"
+    }
+  ]
+}

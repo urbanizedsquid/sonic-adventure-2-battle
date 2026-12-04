@@ -1,0 +1,8308 @@
+#include "assets/stg08D/scenery.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+#include "OBJECT/chunk_geometry.h"
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern char security_hall_pr256_2_label[8];
+extern Uint32 security_hall_scenery_geometry_model_37_vertex_arrays_2_components[26];
+extern NJS_TEX security_hall_scenery_textures_37[48];
+extern GJS_ARRAY security_hall_scenery_geometry_model_37_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_141[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_142[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_143[1];
+extern Uint8 security_hall_scenery_geometry_meshes_37_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_37_2_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_37_3_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_37[3];
+extern GJS_MODEL security_hall_scenery_geometry_model_37;
+extern GJS_OBJECT security_hall_scenery_geometry_object_37;
+extern NJS_POINT3 security_hall_scenery_points_38[82];
+extern char security_hall_pr256_3_label[8];
+extern Uint32 security_hall_scenery_geometry_model_38_vertex_arrays_2_components[82];
+extern NJS_TEX security_hall_scenery_textures_38[142];
+extern GJS_ARRAY security_hall_scenery_geometry_model_38_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_144[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_145[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_146[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_147[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_148[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_149[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_150[1];
+extern Uint8 security_hall_scenery_geometry_meshes_38_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_38_2_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_38_3_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_38_4_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_38_5_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_38_6_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_38_7_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_38[7];
+extern GJS_MODEL security_hall_scenery_geometry_model_38;
+extern GJS_OBJECT security_hall_scenery_geometry_object_38;
+extern char security_hall_pr256_4_label[8];
+extern NJS_POINT3 security_hall_scenery_points_39[503];
+extern char security_hall_pr256_5_label[8];
+extern char security_hall_pr32_1_label[7];
+extern Uint32 security_hall_scenery_geometry_object_39_model_vertex_arrays_2_components[503];
+extern char security_hall_pr64_1_label_1[7];
+extern NJS_TEX security_hall_scenery_textures_39[692];
+extern char security_hall_pr64_11_label[8];
+extern char security_hall_pr64_12_label[8];
+extern GJS_ARRAY security_hall_scenery_geometry_object_39_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_151[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_152[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_153[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_154[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_155[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_156[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_157[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_158[1];
+extern Uint8 security_hall_scenery_geometry_meshes_39_1_display_list[192];
+extern Uint8 security_hall_scenery_geometry_meshes_39_2_display_list[192];
+extern Uint8 security_hall_scenery_geometry_meshes_39_3_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_39_4_display_list[608];
+extern Uint8 security_hall_scenery_geometry_meshes_39_5_display_list[288];
+extern char security_hall_pr64_2_label[7];
+extern Uint8 security_hall_scenery_geometry_meshes_39_6_display_list[1696];
+extern Uint8 security_hall_scenery_geometry_meshes_39_7_display_list[1312];
+extern char security_hall_pr64_3_label_1[7];
+extern Uint8 security_hall_scenery_geometry_meshes_39_8_display_list[352];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_39[8];
+extern GJS_MODEL security_hall_scenery_geometry_object_39_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_39;
+extern NJS_POINT3 security_hall_scenery_points_40[378];
+extern char security_hall_pr64_5_label[7];
+extern char security_hall_pr128_11_label[9];
+extern Uint32 security_hall_scenery_geometry_object_40_model_vertex_arrays_2_components[378];
+extern NJS_TEXNAME security_hall_scenery_texture_list_names[29];
+extern NJS_TEX security_hall_scenery_textures_40[620];
+extern GJS_ARRAY security_hall_scenery_geometry_object_40_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_159[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_160[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_161[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_162[1];
+extern Uint8 security_hall_scenery_geometry_meshes_40_1_display_list[1888];
+extern Uint8 security_hall_scenery_geometry_meshes_40_2_display_list[1728];
+extern Uint8 security_hall_scenery_geometry_meshes_40_3_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_40_4_display_list[320];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_40[4];
+extern GJS_MODEL security_hall_scenery_geometry_object_40_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_40;
+extern NJS_POINT3 security_hall_scenery_points_41[64];
+extern Uint32 security_hall_scenery_geometry_object_41_model_vertex_arrays_2_components[64];
+extern NJS_TEX security_hall_scenery_textures_41[64];
+extern GJS_ARRAY security_hall_scenery_geometry_object_41_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_163[10];
+extern Uint8 security_hall_scenery_geometry_meshes_41_1_display_list[320];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_41[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_41_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_41;
+extern NJS_POINT3 security_hall_scenery_points_42[93];
+extern Uint32 security_hall_scenery_geometry_object_42_model_vertex_arrays_2_components[93];
+extern NJS_TEX security_hall_scenery_textures_42[100];
+extern GJS_ARRAY security_hall_scenery_geometry_object_42_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_164[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_165[1];
+extern Uint8 security_hall_scenery_geometry_meshes_42_1_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_42_2_display_list[160];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_42[2];
+extern GJS_MODEL security_hall_scenery_geometry_object_42_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_42;
+extern NJS_POINT3 security_hall_scenery_points_43[34];
+extern Uint32 security_hall_scenery_geometry_object_43_model_vertex_arrays_2_components[34];
+extern NJS_TEX security_hall_scenery_textures_43[34];
+extern GJS_ARRAY security_hall_scenery_geometry_object_43_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_166[10];
+extern Uint8 security_hall_scenery_geometry_meshes_43_1_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_43[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_43_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_43;
+extern NJS_POINT3 security_hall_scenery_points_44[20];
+extern Uint32 security_hall_scenery_geometry_object_44_model_vertex_arrays_2_components[20];
+extern NJS_TEX security_hall_scenery_textures_44[20];
+extern GJS_ARRAY security_hall_scenery_geometry_object_44_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_167[10];
+extern Uint8 security_hall_scenery_geometry_meshes_44_1_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_44[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_44_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_44;
+extern NJS_POINT3 security_hall_scenery_points_45[34];
+extern Uint32 security_hall_scenery_geometry_object_45_model_vertex_arrays_2_components[34];
+extern NJS_TEX security_hall_scenery_textures_45[34];
+extern GJS_ARRAY security_hall_scenery_geometry_object_45_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_168[10];
+extern Uint8 security_hall_scenery_geometry_meshes_45_1_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_45[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_45_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_45;
+extern NJS_POINT3 security_hall_scenery_points_46[34];
+extern Uint32 security_hall_scenery_geometry_object_46_model_vertex_arrays_2_components[34];
+extern NJS_TEX security_hall_scenery_textures_46[34];
+extern GJS_ARRAY security_hall_scenery_geometry_object_46_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_169[10];
+extern Uint8 security_hall_scenery_geometry_meshes_46_1_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_46[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_46_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_46;
+extern NJS_POINT3 security_hall_scenery_points_47[105];
+extern Uint32 security_hall_scenery_geometry_object_47_model_vertex_arrays_2_components[105];
+extern NJS_TEX security_hall_scenery_textures_47[204];
+extern GJS_ARRAY security_hall_scenery_geometry_object_47_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_170[10];
+extern Uint8 security_hall_scenery_geometry_meshes_47_1_display_list[576];
+extern Uint8 security_hall_scenery_geometry_meshes_47_2_display_list[192];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_47[2];
+extern GJS_MODEL security_hall_scenery_geometry_object_47_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_47;
+extern NJS_POINT3 security_hall_scenery_points_48[4];
+extern Uint32 security_hall_scenery_geometry_object_48_model_vertex_arrays_2_components[4];
+extern NJS_TEX security_hall_scenery_textures_48[4];
+extern GJS_ARRAY security_hall_scenery_geometry_object_48_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_171[10];
+extern Uint8 security_hall_scenery_geometry_meshes_48_1_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_48[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_48_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_48;
+extern NJS_POINT3 security_hall_scenery_points_49[4];
+extern Uint32 security_hall_scenery_geometry_object_49_model_vertex_arrays_2_components[4];
+extern NJS_TEX security_hall_scenery_textures_49[4];
+extern GJS_ARRAY security_hall_scenery_geometry_object_49_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_172[10];
+extern Uint8 security_hall_scenery_geometry_meshes_49_1_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_49[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_49_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_49;
+extern NJS_POINT3 security_hall_scenery_points_50[8];
+extern Uint32 security_hall_scenery_geometry_model_50_vertex_arrays_2_components[8];
+extern NJS_TEX security_hall_scenery_textures_50[12];
+extern GJS_ARRAY security_hall_scenery_geometry_model_50_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_173[10];
+extern Uint8 security_hall_scenery_geometry_meshes_50_1_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_50[1];
+extern GJS_MODEL security_hall_scenery_geometry_model_50;
+extern GJS_OBJECT security_hall_scenery_geometry_object_50;
+extern NJS_POINT3 security_hall_scenery_points_51[8];
+extern Uint32 security_hall_scenery_geometry_model_51_vertex_arrays_2_components[8];
+extern NJS_TEX security_hall_scenery_textures_51[8];
+extern GJS_ARRAY security_hall_scenery_geometry_model_51_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_174[10];
+extern Uint8 security_hall_scenery_geometry_meshes_51_1_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_51[1];
+extern GJS_MODEL security_hall_scenery_geometry_model_51;
+extern GJS_OBJECT security_hall_scenery_geometry_object_51;
+extern NJS_POINT3 security_hall_scenery_points_52[22];
+extern Uint32 security_hall_scenery_geometry_object_52_model_vertex_arrays_2_components[22];
+extern NJS_TEX security_hall_scenery_textures_52[32];
+extern GJS_ARRAY security_hall_scenery_geometry_object_52_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_175[10];
+extern Uint8 security_hall_scenery_geometry_meshes_52_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_52_2_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_52[2];
+extern GJS_MODEL security_hall_scenery_geometry_object_52_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_52;
+extern NJS_POINT3 security_hall_scenery_points_53[12];
+extern Uint32 security_hall_scenery_geometry_model_53_vertex_arrays_2_components[12];
+extern NJS_TEX security_hall_scenery_textures_53[14];
+extern GJS_ARRAY security_hall_scenery_geometry_model_53_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_176[10];
+extern Uint8 security_hall_scenery_geometry_meshes_53_1_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_53[1];
+extern GJS_MODEL security_hall_scenery_geometry_model_53;
+extern GJS_OBJECT security_hall_scenery_geometry_object_53;
+extern NJS_POINT3 security_hall_scenery_points_54[20];
+extern Uint32 security_hall_scenery_geometry_object_54_model_vertex_arrays_2_components[20];
+extern NJS_TEX security_hall_scenery_textures_54[48];
+extern GJS_ARRAY security_hall_scenery_geometry_object_54_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_177[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_178[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_179[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_180[1];
+extern Uint8 security_hall_scenery_geometry_meshes_54_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_54_2_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_54_3_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_54_4_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_54_5_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_54[5];
+extern GJS_MODEL security_hall_scenery_geometry_object_54_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_54;
+extern NJS_POINT3 security_hall_scenery_points_55[16];
+extern Uint32 security_hall_scenery_geometry_object_55_model_vertex_arrays_2_components[16];
+extern NJS_TEX security_hall_scenery_textures_55[24];
+extern GJS_ARRAY security_hall_scenery_geometry_object_55_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_181[10];
+extern Uint8 security_hall_scenery_geometry_meshes_55_1_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_55[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_55_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_55;
+extern NJS_POINT3 security_hall_scenery_points_56[242];
+extern Uint32 security_hall_scenery_geometry_model_56_vertex_arrays_2_components[242];
+extern NJS_TEX security_hall_scenery_textures_56[333];
+extern GJS_ARRAY security_hall_scenery_geometry_model_56_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_182[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_183[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_184[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_185[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_186[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_187[1];
+extern Uint8 security_hall_scenery_geometry_meshes_56_1_display_list[288];
+extern Uint8 security_hall_scenery_geometry_meshes_56_2_display_list[416];
+extern Uint8 security_hall_scenery_geometry_meshes_56_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_56_4_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_56_5_display_list[480];
+extern Uint8 security_hall_scenery_geometry_meshes_56_6_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_56[6];
+extern GJS_MODEL security_hall_scenery_geometry_model_56;
+extern GJS_OBJECT security_hall_scenery_geometry_object_56;
+extern NJS_POINT3 security_hall_scenery_points_57[110];
+extern Uint32 security_hall_scenery_geometry_model_57_vertex_arrays_2_components[110];
+extern NJS_TEX security_hall_scenery_textures_57[158];
+extern GJS_ARRAY security_hall_scenery_geometry_model_57_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_188[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_189[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_190[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_191[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_192[1];
+extern Uint8 security_hall_scenery_geometry_meshes_57_1_display_list[128];
+extern Uint8 security_hall_scenery_geometry_meshes_57_2_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_57_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_57_4_display_list[192];
+extern Uint8 security_hall_scenery_geometry_meshes_57_5_display_list[224];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_57[5];
+extern GJS_MODEL security_hall_scenery_geometry_model_57;
+extern GJS_OBJECT security_hall_scenery_geometry_object_57;
+extern NJS_POINT3 security_hall_scenery_points_58[94];
+extern Uint32 security_hall_scenery_geometry_model_58_vertex_arrays_2_components[94];
+extern NJS_TEX security_hall_scenery_textures_58[128];
+extern GJS_ARRAY security_hall_scenery_geometry_model_58_vertex_arrays[4];
+extern Uint32 security_hall_scenery_geometry_object_4_model_vertex_arrays_2_components[356];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_193[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_194[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_195[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_196[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_197[1];
+extern Uint8 security_hall_scenery_geometry_meshes_58_1_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_58_2_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_58_3_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_58_4_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_58_5_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_58[5];
+extern GJS_MODEL security_hall_scenery_geometry_model_58;
+extern GJS_OBJECT security_hall_scenery_geometry_object_58;
+extern NJS_POINT3 security_hall_scenery_points_59[351];
+extern Uint32 security_hall_scenery_geometry_model_59_vertex_arrays_2_components[351];
+extern NJS_TEX security_hall_scenery_textures_59[360];
+extern GJS_ARRAY security_hall_scenery_geometry_model_59_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_198[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_199[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_200[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_201[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_202[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_203[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_204[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_205[1];
+extern Uint8 security_hall_scenery_geometry_meshes_59_1_display_list[352];
+extern Uint8 security_hall_scenery_geometry_meshes_59_2_display_list[128];
+extern Uint8 security_hall_scenery_geometry_meshes_59_3_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_59_4_display_list[192];
+extern Uint8 security_hall_scenery_geometry_meshes_59_5_display_list[544];
+extern Uint8 security_hall_scenery_geometry_meshes_59_6_display_list[640];
+extern Uint8 security_hall_scenery_geometry_meshes_59_7_display_list[672];
+extern Uint8 security_hall_scenery_geometry_meshes_59_8_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_59[8];
+extern GJS_MODEL security_hall_scenery_geometry_model_59;
+extern GJS_OBJECT security_hall_scenery_geometry_object_59;
+extern NJS_POINT3 security_hall_scenery_points_60[331];
+extern Uint32 security_hall_scenery_geometry_model_60_vertex_arrays_2_components[331];
+extern NJS_TEX security_hall_scenery_textures_60[382];
+extern GJS_ARRAY security_hall_scenery_geometry_model_60_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_206[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_207[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_208[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_209[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_210[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_211[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_212[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_213[1];
+extern Uint8 security_hall_scenery_geometry_meshes_60_1_display_list[480];
+extern Uint8 security_hall_scenery_geometry_meshes_60_2_display_list[256];
+extern Uint8 security_hall_scenery_geometry_meshes_60_3_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_60_4_display_list[192];
+extern Uint8 security_hall_scenery_geometry_meshes_60_5_display_list[736];
+extern Uint8 security_hall_scenery_geometry_meshes_60_6_display_list[896];
+extern Uint8 security_hall_scenery_geometry_meshes_60_7_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_60_8_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_60[8];
+extern GJS_MODEL security_hall_scenery_geometry_model_60;
+extern GJS_OBJECT security_hall_scenery_geometry_object_60;
+extern NJS_POINT3 security_hall_scenery_points_61[44];
+extern Uint32 security_hall_scenery_geometry_model_61_vertex_arrays_2_components[44];
+extern NJS_TEX security_hall_scenery_textures_61[44];
+extern GJS_ARRAY security_hall_scenery_geometry_model_61_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_214[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_215[1];
+extern Uint8 security_hall_scenery_geometry_meshes_61_1_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_61_2_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_61[2];
+extern GJS_MODEL security_hall_scenery_geometry_model_61;
+extern GJS_OBJECT security_hall_scenery_geometry_object_61;
+extern NJS_POINT3 security_hall_scenery_points_62[32];
+extern NJS_TEX security_hall_scenery_textures_4[464];
+extern Uint32 security_hall_scenery_geometry_model_62_vertex_arrays_2_components[32];
+extern NJS_TEX security_hall_scenery_textures_62[32];
+extern GJS_ARRAY security_hall_scenery_geometry_model_62_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_216[10];
+extern Uint8 security_hall_scenery_geometry_meshes_62_1_display_list[160];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_62[1];
+extern GJS_MODEL security_hall_scenery_geometry_model_62;
+extern GJS_OBJECT security_hall_scenery_geometry_object_62;
+extern NJS_POINT3 security_hall_scenery_points_63[97];
+extern Uint32 security_hall_scenery_geometry_object_63_model_vertex_arrays_2_components[97];
+extern NJS_TEX security_hall_scenery_textures_63[150];
+extern GJS_ARRAY security_hall_scenery_geometry_object_63_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_217[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_218[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_219[1];
+extern Uint8 security_hall_scenery_geometry_meshes_63_1_display_list[352];
+extern Uint8 security_hall_scenery_geometry_meshes_63_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_63_3_display_list[192];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_63[3];
+extern GJS_MODEL security_hall_scenery_geometry_object_63_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_63;
+extern NJS_POINT3 security_hall_scenery_points_64[192];
+extern Uint32 security_hall_scenery_geometry_model_64_vertex_arrays_2_components[192];
+extern NJS_TEX security_hall_scenery_textures_64[192];
+extern GJS_ARRAY security_hall_scenery_geometry_model_64_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_220[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_221[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_222[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_223[1];
+extern Uint8 security_hall_scenery_geometry_meshes_64_1_display_list[256];
+extern Uint8 security_hall_scenery_geometry_meshes_64_2_display_list[320];
+extern Uint8 security_hall_scenery_geometry_meshes_64_3_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_64_4_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_64[4];
+extern GJS_MODEL security_hall_scenery_geometry_model_64;
+extern GJS_OBJECT security_hall_scenery_geometry_object_64;
+extern NJS_POINT3 security_hall_scenery_points_65[92];
+extern Uint32 security_hall_scenery_geometry_object_65_model_vertex_arrays_2_components[92];
+extern NJS_TEX security_hall_scenery_textures_65[124];
+extern GJS_ARRAY security_hall_scenery_geometry_object_65_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_224[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_225[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_226[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_227[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_228[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_229[1];
+extern Uint8 security_hall_scenery_geometry_meshes_65_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_65_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_65_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_65_4_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_65_5_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_65_6_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_65_7_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_65[7];
+extern GJS_MODEL security_hall_scenery_geometry_object_65_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_65;
+extern NJS_MATERIAL security_hall_scenery_materials_1[1];
+extern Sint16 security_hall_scenery_object_1_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_1_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_66[34];
+extern NJS_MODEL security_hall_scenery_object_1_model;
+extern NJS_OBJECT security_hall_scenery_object_1;
+extern NJS_MATERIAL security_hall_scenery_materials_2[1];
+extern Sint16 security_hall_scenery_model_2_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_2_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_67[20];
+extern NJS_MODEL security_hall_scenery_model_2;
+extern NJS_OBJECT security_hall_scenery_object_2;
+extern NJS_MATERIAL security_hall_scenery_materials_3[1];
+extern Sint16 security_hall_scenery_model_3_meshes_1_indices[52];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_3_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_68[32];
+extern NJS_MODEL security_hall_scenery_model_3;
+extern NJS_OBJECT security_hall_scenery_object_3;
+extern NJS_MATERIAL security_hall_scenery_materials_4[1];
+extern Sint16 security_hall_scenery_object_4_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_4_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_69[20];
+extern NJS_MODEL security_hall_scenery_object_4_model;
+extern NJS_OBJECT security_hall_scenery_object_4;
+extern NJS_MATERIAL security_hall_scenery_materials_5[1];
+extern Sint16 security_hall_scenery_object_5_model_meshes_1_indices[124];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_5_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_70[60];
+extern NJS_MODEL security_hall_scenery_object_5_model;
+extern NJS_OBJECT security_hall_scenery_object_5;
+extern NJS_MATERIAL security_hall_scenery_materials_6[1];
+extern Sint16 security_hall_scenery_object_6_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_6_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_71[36];
+extern NJS_MODEL security_hall_scenery_object_6_model;
+extern NJS_OBJECT security_hall_scenery_object_6;
+extern NJS_MATERIAL security_hall_scenery_materials_7[1];
+extern Sint16 security_hall_scenery_object_7_model_meshes_1_indices[116];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_7_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_72[60];
+extern NJS_MODEL security_hall_scenery_object_7_model;
+extern NJS_OBJECT security_hall_scenery_object_7;
+extern NJS_MATERIAL security_hall_scenery_materials_8[1];
+extern Sint16 security_hall_scenery_object_8_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_8_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_73[20];
+extern NJS_MODEL security_hall_scenery_object_8_model;
+extern NJS_OBJECT security_hall_scenery_object_8;
+extern NJS_MATERIAL security_hall_scenery_materials_9[1];
+extern Sint16 security_hall_scenery_object_9_model_meshes_1_indices[106];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_9_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_74[72];
+extern NJS_MODEL security_hall_scenery_object_9_model;
+extern NJS_OBJECT security_hall_scenery_object_9;
+extern NJS_MATERIAL security_hall_scenery_materials_10[1];
+extern Sint16 security_hall_scenery_object_10_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_10_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_75[20];
+extern NJS_MODEL security_hall_scenery_object_10_model;
+extern NJS_OBJECT security_hall_scenery_object_10;
+extern NJS_MATERIAL security_hall_scenery_materials_11[1];
+extern Sint16 security_hall_scenery_model_11_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_11_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_76[16];
+extern NJS_MODEL security_hall_scenery_model_11;
+extern NJS_OBJECT security_hall_scenery_object_11;
+extern NJS_MATERIAL security_hall_scenery_materials_12[1];
+extern Sint16 security_hall_scenery_object_12_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_12_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_77[22];
+extern NJS_MODEL security_hall_scenery_object_12_model;
+extern NJS_OBJECT security_hall_scenery_object_12;
+extern NJS_MATERIAL security_hall_scenery_materials_13[1];
+extern Sint16 security_hall_scenery_object_13_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_13_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_78[25];
+extern NJS_MODEL security_hall_scenery_object_13_model;
+extern NJS_OBJECT security_hall_scenery_object_13;
+extern NJS_MATERIAL security_hall_scenery_materials_14[1];
+extern Sint16 security_hall_scenery_object_14_model_meshes_1_indices[54];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_14_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_79[29];
+extern NJS_MODEL security_hall_scenery_object_14_model;
+extern NJS_OBJECT security_hall_scenery_object_14;
+extern NJS_MATERIAL security_hall_scenery_materials_15[1];
+extern Sint16 security_hall_scenery_object_15_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_15_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_80[12];
+extern NJS_MODEL security_hall_scenery_object_15_model;
+extern NJS_OBJECT security_hall_scenery_object_15;
+extern NJS_MATERIAL security_hall_scenery_materials_16[1];
+extern Sint16 security_hall_scenery_object_16_model_meshes_1_indices[88];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_16_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_81[48];
+extern NJS_MODEL security_hall_scenery_object_16_model;
+extern NJS_OBJECT security_hall_scenery_object_16;
+extern NJS_MATERIAL security_hall_scenery_materials_17[1];
+extern Sint16 security_hall_scenery_object_17_model_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_17_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_82[40];
+extern NJS_MODEL security_hall_scenery_object_17_model;
+extern NJS_OBJECT security_hall_scenery_object_17;
+extern NJS_MATERIAL security_hall_scenery_materials_18[1];
+extern Sint16 security_hall_scenery_object_18_model_meshes_1_indices[30];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_18_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_83[22];
+extern NJS_MODEL security_hall_scenery_object_18_model;
+extern NJS_OBJECT security_hall_scenery_object_18;
+extern NJS_MATERIAL security_hall_scenery_materials_19[1];
+extern Sint16 security_hall_scenery_object_19_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_19_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_84[12];
+extern NJS_MODEL security_hall_scenery_object_19_model;
+extern NJS_OBJECT security_hall_scenery_object_19;
+extern NJS_MATERIAL security_hall_scenery_materials_20[1];
+extern Sint16 security_hall_scenery_model_20_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_20_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_85[32];
+extern NJS_MODEL security_hall_scenery_model_20;
+extern NJS_OBJECT security_hall_scenery_object_20;
+extern NJS_MATERIAL security_hall_scenery_materials_21[1];
+extern Sint16 security_hall_scenery_object_21_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_21_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_86[40];
+extern NJS_MODEL security_hall_scenery_object_21_model;
+extern NJS_OBJECT security_hall_scenery_object_21;
+extern NJS_MATERIAL security_hall_scenery_materials_22[1];
+extern Sint16 security_hall_scenery_object_22_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_22_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_87[45];
+extern NJS_MODEL security_hall_scenery_object_22_model;
+extern NJS_OBJECT security_hall_scenery_object_22;
+extern NJS_MATERIAL security_hall_scenery_materials_23[1];
+extern Sint16 security_hall_scenery_object_23_model_meshes_1_indices[88];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_23_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_88[48];
+extern NJS_MODEL security_hall_scenery_object_23_model;
+extern NJS_OBJECT security_hall_scenery_object_23;
+extern NJS_MATERIAL security_hall_scenery_materials_24[1];
+extern Sint16 security_hall_scenery_object_24_model_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_24_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_89[35];
+extern NJS_MODEL security_hall_scenery_object_24_model;
+extern NJS_OBJECT security_hall_scenery_object_24;
+extern NJS_MATERIAL security_hall_scenery_materials_25[1];
+extern Sint16 security_hall_scenery_object_25_model_meshes_1_indices[88];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_25_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_90[48];
+extern NJS_MODEL security_hall_scenery_object_25_model;
+extern NJS_OBJECT security_hall_scenery_object_25;
+extern NJS_MATERIAL security_hall_scenery_materials_26[1];
+extern Sint16 security_hall_scenery_object_26_model_meshes_1_indices[68];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_26_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_91[40];
+extern NJS_TEXLIST security_hall_scenery_texture_list;
+extern NJS_MODEL security_hall_scenery_object_26_model;
+extern NJS_OBJECT security_hall_scenery_object_26;
+extern NJS_MATERIAL security_hall_scenery_materials_27[1];
+extern Sint16 security_hall_scenery_object_27_model_meshes_1_indices[88];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_27_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_92[48];
+extern GJS_ARRAY security_hall_scenery_geometry_object_4_model_vertex_arrays[4];
+extern NJS_MODEL security_hall_scenery_object_27_model;
+extern NJS_OBJECT security_hall_scenery_object_27;
+extern NJS_MATERIAL security_hall_scenery_materials_28[1];
+extern Sint16 security_hall_scenery_model_28_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_28_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_93[12];
+extern NJS_MODEL security_hall_scenery_model_28;
+extern NJS_OBJECT security_hall_scenery_object_28;
+extern NJS_MATERIAL security_hall_scenery_materials_29[1];
+extern Sint16 security_hall_scenery_object_29_model_meshes_1_indices[56];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_5[10];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_29_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_94[38];
+extern NJS_MODEL security_hall_scenery_object_29_model;
+extern NJS_POINT3 security_hall_scenery_points_1[4];
+extern NJS_OBJECT security_hall_scenery_object_29;
+extern NJS_MATERIAL security_hall_scenery_materials_30[1];
+extern Sint16 security_hall_scenery_model_30_meshes_1_indices[106];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_30_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_95[56];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_6[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_7[1];
+extern NJS_MODEL security_hall_scenery_model_30;
+extern NJS_OBJECT security_hall_scenery_object_30;
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_8[1];
+extern NJS_MATERIAL security_hall_scenery_materials_31[1];
+extern Sint16 security_hall_scenery_object_31_model_meshes_1_indices[124];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_9[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_10[1];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_31_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_96[59];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_11[1];
+extern Uint8 security_hall_scenery_geometry_meshes_4_1_display_list[1248];
+extern NJS_MODEL security_hall_scenery_object_31_model;
+extern NJS_OBJECT security_hall_scenery_object_31;
+extern NJS_MATERIAL security_hall_scenery_materials_32[1];
+extern Sint16 security_hall_scenery_object_32_model_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_32_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_97[35];
+extern NJS_MODEL security_hall_scenery_object_32_model;
+extern NJS_OBJECT security_hall_scenery_object_32;
+extern NJS_MATERIAL security_hall_scenery_materials_33[1];
+extern Sint16 security_hall_scenery_object_33_model_meshes_1_indices[106];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_33_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_98[59];
+extern NJS_MODEL security_hall_scenery_object_33_model;
+extern NJS_OBJECT security_hall_scenery_object_33;
+extern NJS_MATERIAL security_hall_scenery_materials_34[1];
+extern Sint16 security_hall_scenery_object_34_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_34_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_99[16];
+extern NJS_MODEL security_hall_scenery_object_34_model;
+extern NJS_OBJECT security_hall_scenery_object_34;
+extern NJS_MATERIAL security_hall_scenery_materials_35[1];
+extern Sint16 security_hall_scenery_object_35_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_35_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_100[14];
+extern NJS_MODEL security_hall_scenery_object_35_model;
+extern NJS_OBJECT security_hall_scenery_object_35;
+extern NJS_MATERIAL security_hall_scenery_materials_36[1];
+extern Sint16 security_hall_scenery_object_36_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_36_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_101[16];
+extern NJS_MODEL security_hall_scenery_object_36_model;
+extern NJS_OBJECT security_hall_scenery_object_36;
+extern NJS_MATERIAL security_hall_scenery_materials_37[1];
+extern Sint16 security_hall_scenery_object_37_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 security_hall_scenery_object_37_model_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_102[14];
+extern NJS_MODEL security_hall_scenery_object_37_model;
+extern NJS_OBJECT security_hall_scenery_object_37;
+extern NJS_MATERIAL security_hall_scenery_materials_38[1];
+extern Sint16 security_hall_scenery_model_38_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_38_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_103[16];
+extern NJS_MODEL security_hall_scenery_model_38;
+extern NJS_OBJECT security_hall_scenery_object_38;
+extern NJS_MATERIAL security_hall_scenery_materials_39[1];
+extern Sint16 security_hall_scenery_model_39_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_39_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_104[12];
+extern NJS_MODEL security_hall_scenery_model_39;
+extern NJS_OBJECT security_hall_scenery_object_39;
+extern NJS_MATERIAL security_hall_scenery_materials_40[1];
+extern Sint16 security_hall_scenery_model_40_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_40_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_105[16];
+extern NJS_MODEL security_hall_scenery_model_40;
+extern NJS_OBJECT security_hall_scenery_object_40;
+extern NJS_MATERIAL security_hall_scenery_materials_41[1];
+extern Sint16 security_hall_scenery_model_41_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_41_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_106[16];
+extern NJS_MODEL security_hall_scenery_model_41;
+extern NJS_OBJECT security_hall_scenery_object_41;
+extern NJS_MATERIAL security_hall_scenery_materials_42[1];
+extern Sint16 security_hall_scenery_model_42_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 security_hall_scenery_model_42_meshes[1];
+extern NJS_POINT3 security_hall_scenery_points_107[24];
+extern NJS_MODEL security_hall_scenery_model_42;
+extern NJS_OBJECT security_hall_scenery_object_42;
+extern GJS_OBJECT security_hall_scenery_geometry_object_66;
+extern GJS_OBJECT security_hall_scenery_geometry_object_67;
+extern GJS_OBJECT security_hall_scenery_geometry_object_68;
+extern GJS_OBJECT security_hall_scenery_geometry_object_69;
+extern GJS_OBJECT security_hall_scenery_geometry_object_70;
+extern GJS_OBJECT security_hall_scenery_geometry_object_71;
+extern GJS_OBJECT security_hall_scenery_geometry_object_72;
+extern GJS_OBJECT security_hall_scenery_geometry_object_73;
+extern GJS_OBJECT security_hall_scenery_geometry_object_74;
+extern GJS_OBJECT security_hall_scenery_geometry_object_75;
+extern GJS_OBJECT security_hall_scenery_geometry_object_76;
+extern GJS_OBJECT security_hall_scenery_geometry_object_77;
+extern GJS_OBJECT security_hall_scenery_geometry_object_78;
+extern GJS_OBJECT security_hall_scenery_geometry_object_79;
+extern GJS_OBJECT security_hall_scenery_geometry_object_80;
+extern GJS_OBJECT security_hall_scenery_geometry_object_81;
+extern GJS_OBJECT security_hall_scenery_geometry_object_82;
+extern GJS_OBJECT security_hall_scenery_geometry_object_83;
+extern GJS_OBJECT security_hall_scenery_geometry_object_84;
+extern GJS_OBJECT security_hall_scenery_geometry_object_85;
+extern GJS_OBJECT security_hall_scenery_geometry_object_86;
+extern GJS_OBJECT security_hall_scenery_geometry_object_87;
+extern GJS_OBJECT security_hall_scenery_geometry_object_88;
+extern GJS_OBJECT security_hall_scenery_geometry_object_89;
+extern GJS_OBJECT security_hall_scenery_geometry_object_90;
+extern GJS_OBJECT security_hall_scenery_geometry_object_91;
+extern GJS_OBJECT security_hall_scenery_geometry_object_92;
+extern GJS_OBJECT security_hall_scenery_geometry_object_93;
+extern GJS_OBJECT security_hall_scenery_geometry_object_94;
+extern GJS_OBJECT security_hall_scenery_geometry_object_95;
+extern GJS_OBJECT security_hall_scenery_geometry_object_96;
+extern GJS_OBJECT security_hall_scenery_geometry_object_97;
+extern GJS_OBJECT security_hall_scenery_geometry_object_98;
+extern GJS_OBJECT security_hall_scenery_geometry_object_99;
+extern GJS_OBJECT security_hall_scenery_geometry_object_100;
+extern GJS_OBJECT security_hall_scenery_geometry_object_101;
+extern GJS_OBJECT security_hall_scenery_geometry_object_102;
+extern GJS_OBJECT security_hall_scenery_geometry_object_103;
+extern GJS_OBJECT security_hall_scenery_geometry_object_104;
+extern GJS_OBJECT security_hall_scenery_geometry_object_105;
+extern GJS_OBJECT security_hall_scenery_geometry_object_106;
+extern GJS_OBJECT security_hall_scenery_geometry_object_107;
+extern GJS_OBJECT security_hall_scenery_geometry_object_108;
+extern GJS_OBJECT security_hall_scenery_geometry_object_109;
+extern GJS_OBJECT security_hall_scenery_geometry_object_110;
+extern GJS_OBJECT security_hall_scenery_geometry_object_111;
+extern GJS_OBJECT security_hall_scenery_geometry_object_112;
+extern GJS_OBJECT security_hall_scenery_geometry_object_113;
+extern GJS_OBJECT security_hall_scenery_geometry_object_114;
+extern GJS_OBJECT security_hall_scenery_geometry_object_115;
+extern GJS_OBJECT security_hall_scenery_geometry_object_116;
+extern GJS_OBJECT security_hall_scenery_geometry_object_117;
+extern GJS_OBJECT security_hall_scenery_geometry_object_118;
+extern GJS_OBJECT security_hall_scenery_geometry_object_119;
+extern GJS_OBJECT security_hall_scenery_geometry_object_120;
+extern GJS_OBJECT security_hall_scenery_geometry_object_121;
+extern GJS_OBJECT security_hall_scenery_geometry_object_122;
+extern GJS_OBJECT security_hall_scenery_geometry_object_123;
+extern GJS_OBJECT security_hall_scenery_geometry_object_124;
+extern GJS_OBJECT security_hall_scenery_geometry_object_125;
+extern GJS_OBJECT security_hall_scenery_geometry_object_126;
+extern GJS_OBJECT security_hall_scenery_geometry_object_127;
+extern GJS_OBJECT security_hall_scenery_geometry_object_128;
+extern GJS_OBJECT security_hall_scenery_geometry_object_129;
+extern GJS_OBJECT security_hall_scenery_geometry_object_130;
+extern GJS_OBJECT security_hall_scenery_geometry_object_131;
+extern GJS_OBJECT security_hall_scenery_geometry_object_132;
+extern GJS_OBJECT security_hall_scenery_geometry_object_133;
+extern GJS_OBJECT security_hall_scenery_geometry_object_134;
+extern GJS_OBJECT security_hall_scenery_geometry_object_135;
+extern GJS_OBJECT security_hall_scenery_geometry_object_136;
+extern GJS_OBJECT security_hall_scenery_geometry_object_137;
+extern GJS_OBJECT security_hall_scenery_geometry_object_138;
+extern GJS_OBJECT security_hall_scenery_geometry_object_139;
+extern GJS_OBJECT security_hall_scenery_geometry_object_140;
+extern GJS_OBJECT security_hall_scenery_geometry_object_141;
+extern GJS_OBJECT security_hall_scenery_geometry_object_142;
+extern GJS_OBJECT security_hall_scenery_geometry_object_143;
+extern GJS_OBJECT security_hall_scenery_geometry_object_144;
+extern GJS_OBJECT security_hall_scenery_geometry_object_145;
+extern GJS_OBJECT security_hall_scenery_geometry_object_146;
+extern GJS_OBJECT security_hall_scenery_geometry_object_147;
+extern GJS_OBJECT security_hall_scenery_geometry_object_148;
+extern GJS_OBJECT security_hall_scenery_geometry_object_149;
+extern GJS_OBJECT security_hall_scenery_geometry_object_150;
+extern GJS_OBJECT security_hall_scenery_geometry_object_151;
+extern GJS_OBJECT security_hall_scenery_geometry_object_152;
+extern GJS_OBJECT security_hall_scenery_geometry_object_153;
+extern Uint32 security_hall_scenery_geometry_object_1_model_vertex_arrays_2_components[4];
+extern GJS_OBJECT security_hall_scenery_geometry_object_154;
+extern GJS_OBJECT security_hall_scenery_geometry_object_155;
+extern GJS_OBJECT security_hall_scenery_geometry_object_156;
+extern GJS_OBJECT security_hall_scenery_geometry_object_157;
+extern GJS_OBJECT security_hall_scenery_geometry_object_158;
+extern GJS_OBJECT security_hall_scenery_geometry_object_159;
+extern GJS_OBJECT security_hall_scenery_geometry_object_160;
+extern GJS_OBJECT security_hall_scenery_geometry_object_161;
+extern GJS_OBJECT security_hall_scenery_geometry_object_162;
+extern GJS_OBJECT security_hall_scenery_geometry_object_163;
+extern GJS_OBJECT security_hall_scenery_geometry_object_164;
+extern GJS_OBJECT security_hall_scenery_geometry_object_165;
+extern GJS_OBJECT security_hall_scenery_geometry_object_166;
+extern GJS_OBJECT security_hall_scenery_geometry_object_167;
+extern GJS_OBJECT security_hall_scenery_geometry_object_168;
+extern GJS_OBJECT security_hall_scenery_geometry_object_169;
+extern GJS_OBJECT security_hall_scenery_geometry_object_170;
+extern GJS_OBJECT security_hall_scenery_geometry_object_171;
+extern GJS_OBJECT security_hall_scenery_geometry_object_172;
+extern GJS_OBJECT security_hall_scenery_geometry_object_173;
+extern GJS_OBJECT security_hall_scenery_geometry_object_174;
+extern GJS_OBJECT security_hall_scenery_geometry_object_175;
+extern GJS_OBJECT security_hall_scenery_geometry_object_176;
+extern GJS_OBJECT security_hall_scenery_geometry_object_177;
+extern NJS_OBJECT security_hall_scenery_object_43;
+extern NJS_OBJECT security_hall_scenery_object_44;
+extern NJS_OBJECT security_hall_scenery_object_45;
+extern NJS_OBJECT security_hall_scenery_object_46;
+extern NJS_OBJECT security_hall_scenery_object_47;
+extern NJS_OBJECT security_hall_scenery_object_48;
+extern NJS_OBJECT security_hall_scenery_object_49;
+extern NJS_OBJECT security_hall_scenery_object_50;
+extern NJS_OBJECT security_hall_scenery_object_51;
+extern NJS_OBJECT security_hall_scenery_object_52;
+extern NJS_OBJECT security_hall_scenery_object_53;
+extern NJS_OBJECT security_hall_scenery_object_54;
+extern NJS_OBJECT security_hall_scenery_object_55;
+extern NJS_OBJECT security_hall_scenery_object_56;
+extern NJS_OBJECT security_hall_scenery_object_57;
+extern NJS_OBJECT security_hall_scenery_object_58;
+extern NJS_OBJECT security_hall_scenery_object_59;
+extern NJS_OBJECT security_hall_scenery_object_60;
+extern NJS_OBJECT security_hall_scenery_object_61;
+extern NJS_OBJECT security_hall_scenery_object_62;
+extern NJS_OBJECT security_hall_scenery_object_63;
+extern NJS_OBJECT security_hall_scenery_object_64;
+extern NJS_OBJECT security_hall_scenery_object_65;
+extern NJS_OBJECT security_hall_scenery_object_66;
+extern NJS_OBJECT security_hall_scenery_object_67;
+extern NJS_OBJECT security_hall_scenery_object_68;
+extern NJS_OBJECT security_hall_scenery_object_69;
+extern NJS_OBJECT security_hall_scenery_object_70;
+extern NJS_OBJECT security_hall_scenery_object_71;
+extern NJS_OBJECT security_hall_scenery_object_72;
+extern NJS_OBJECT security_hall_scenery_object_73;
+extern NJS_OBJECT security_hall_scenery_object_74;
+extern NJS_OBJECT security_hall_scenery_object_75;
+extern NJS_OBJECT security_hall_scenery_object_76;
+extern NJS_OBJECT security_hall_scenery_object_77;
+extern NJS_OBJECT security_hall_scenery_object_78;
+extern NJS_OBJECT security_hall_scenery_object_79;
+extern NJS_OBJECT security_hall_scenery_object_80;
+extern NJS_OBJECT security_hall_scenery_object_81;
+extern NJS_OBJECT security_hall_scenery_object_82;
+extern NJS_OBJECT security_hall_scenery_object_83;
+extern NJS_OBJECT security_hall_scenery_object_84;
+extern NJS_OBJECT security_hall_scenery_object_85;
+extern NJS_OBJECT security_hall_scenery_object_86;
+extern NJS_OBJECT security_hall_scenery_object_87;
+extern NJS_OBJECT security_hall_scenery_object_88;
+extern NJS_OBJECT security_hall_scenery_object_89;
+extern NJS_OBJECT security_hall_scenery_object_90;
+extern NJS_OBJECT security_hall_scenery_object_91;
+extern NJS_TEX security_hall_scenery_textures_1[4];
+extern NJS_OBJECT security_hall_scenery_object_92;
+extern NJS_OBJECT security_hall_scenery_object_93;
+extern NJS_OBJECT security_hall_scenery_object_94;
+extern NJS_OBJECT security_hall_scenery_object_95;
+extern NJS_OBJECT security_hall_scenery_object_96;
+extern NJS_OBJECT security_hall_scenery_object_97;
+extern NJS_OBJECT security_hall_scenery_object_98;
+extern NJS_OBJECT security_hall_scenery_object_99;
+extern NJS_OBJECT security_hall_scenery_object_100;
+extern NJS_OBJECT security_hall_scenery_object_101;
+extern NJS_OBJECT security_hall_scenery_object_102;
+extern GJS_ARRAY security_hall_scenery_geometry_object_1_model_vertex_arrays[4];
+extern Uint8 security_hall_scenery_geometry_meshes_4_2_display_list[448];
+extern Uint8 security_hall_scenery_geometry_meshes_4_3_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_4_4_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_4_5_display_list[448];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_1[10];
+extern Uint8 security_hall_scenery_geometry_meshes_4_6_display_list[288];
+extern Uint8 security_hall_scenery_geometry_meshes_4_7_display_list[224];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_4[7];
+extern GJS_MODEL security_hall_scenery_geometry_object_4_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_4;
+extern NJS_POINT3 security_hall_scenery_points_5[26];
+extern Uint32 security_hall_scenery_geometry_object_5_model_vertex_arrays_2_components[26];
+extern NJS_TEX security_hall_scenery_textures_5[52];
+extern Uint8 security_hall_scenery_geometry_meshes_1_1_display_list[32];
+extern GJS_ARRAY security_hall_scenery_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_12[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_13[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_14[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_15[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_16[1];
+extern Uint8 security_hall_scenery_geometry_meshes_5_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_5_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_5_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_5_4_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_5_5_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_1[1];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_5[5];
+extern GJS_MODEL security_hall_scenery_geometry_object_5_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_5;
+extern NJS_POINT3 security_hall_scenery_points_6[8];
+extern GJS_MODEL security_hall_scenery_geometry_object_1_model;
+extern Uint32 security_hall_scenery_geometry_object_6_model_vertex_arrays_2_components[8];
+extern NJS_TEX security_hall_scenery_textures_6[20];
+extern GJS_ARRAY security_hall_scenery_geometry_object_6_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_17[10];
+extern char security_hall_miu128_sh009_label[13];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_18[1];
+extern Uint8 security_hall_scenery_geometry_meshes_6_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_6_2_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_6[2];
+extern GJS_MODEL security_hall_scenery_geometry_object_6_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_6;
+extern GJS_OBJECT security_hall_scenery_geometry_object_1;
+extern NJS_POINT3 security_hall_scenery_points_7[26];
+extern Uint32 security_hall_scenery_geometry_object_7_model_vertex_arrays_2_components[26];
+extern NJS_TEX security_hall_scenery_textures_7[52];
+extern GJS_ARRAY security_hall_scenery_geometry_object_7_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_19[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_20[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_21[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_22[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_23[1];
+extern Uint8 security_hall_scenery_geometry_meshes_7_1_display_list[64];
+extern NJS_POINT3 security_hall_scenery_points_2[53];
+extern Uint8 security_hall_scenery_geometry_meshes_7_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_7_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_7_4_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_7_5_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_7[5];
+extern GJS_MODEL security_hall_scenery_geometry_object_7_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_7;
+extern NJS_POINT3 security_hall_scenery_points_8[26];
+extern Uint32 security_hall_scenery_geometry_object_8_model_vertex_arrays_2_components[26];
+extern NJS_TEX security_hall_scenery_textures_8[52];
+extern GJS_ARRAY security_hall_scenery_geometry_object_8_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_24[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_25[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_26[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_27[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_28[1];
+extern Uint8 security_hall_scenery_geometry_meshes_8_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_8_2_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_8_3_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_8_4_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_8_5_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_8[5];
+extern GJS_MODEL security_hall_scenery_geometry_object_8_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_8;
+extern NJS_POINT3 security_hall_scenery_points_9[33];
+extern Uint32 security_hall_scenery_geometry_object_9_model_vertex_arrays_2_components[33];
+extern NJS_TEX security_hall_scenery_textures_9[52];
+extern GJS_ARRAY security_hall_scenery_geometry_object_9_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_29[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_30[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_31[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_32[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_33[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_34[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_35[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_36[1];
+extern Uint8 security_hall_scenery_geometry_meshes_9_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_9_2_display_list[64];
+extern char security_hall_miu128_sh011_label[13];
+extern Uint8 security_hall_scenery_geometry_meshes_9_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_9_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_9_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_9_6_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_9_7_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_9_8_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_9[8];
+extern GJS_MODEL security_hall_scenery_geometry_object_9_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_9;
+extern NJS_POINT3 security_hall_scenery_points_10[32];
+extern Uint32 security_hall_scenery_geometry_object_10_model_vertex_arrays_2_components[32];
+extern NJS_TEX security_hall_scenery_textures_10[52];
+extern GJS_ARRAY security_hall_scenery_geometry_object_10_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_37[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_38[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_39[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_40[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_41[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_42[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_43[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_44[1];
+extern Uint8 security_hall_scenery_geometry_meshes_10_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_10_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_10_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_10_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_10_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_10_6_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_10_7_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_10_8_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_10[8];
+extern GJS_MODEL security_hall_scenery_geometry_object_10_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_10;
+extern NJS_POINT3 security_hall_scenery_points_11[30];
+extern Uint32 security_hall_scenery_geometry_object_11_model_vertex_arrays_2_components[30];
+extern NJS_TEX security_hall_scenery_textures_11[52];
+extern GJS_ARRAY security_hall_scenery_geometry_object_11_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_45[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_46[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_47[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_48[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_49[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_50[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_51[1];
+extern Uint8 security_hall_scenery_geometry_meshes_11_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_11_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_11_3_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_11_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_11_5_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_11_6_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_11_7_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_11[7];
+extern GJS_MODEL security_hall_scenery_geometry_object_11_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_11;
+extern NJS_POINT3 security_hall_scenery_points_12[25];
+extern Uint32 security_hall_scenery_geometry_model_12_vertex_arrays_2_components[25];
+extern NJS_TEX security_hall_scenery_textures_12[32];
+extern GJS_ARRAY security_hall_scenery_geometry_model_12_vertex_arrays[4];
+extern char security_hall_miu128_sh013_label[13];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_52[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_53[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_54[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_55[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_56[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_57[1];
+extern Uint8 security_hall_scenery_geometry_meshes_12_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_12_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_12_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_12_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_12_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_12_6_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_12_7_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_12[7];
+extern GJS_MODEL security_hall_scenery_geometry_model_12;
+extern GJS_OBJECT security_hall_scenery_geometry_object_12;
+extern NJS_POINT3 security_hall_scenery_points_13[112];
+extern Uint32 security_hall_scenery_geometry_model_13_vertex_arrays_2_components[112];
+extern NJS_TEX security_hall_scenery_textures_13[210];
+extern Uint32 security_hall_scenery_geometry_object_2_model_vertex_arrays_2_components[53];
+extern GJS_ARRAY security_hall_scenery_geometry_model_13_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_58[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_59[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_60[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_61[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_62[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_63[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_64[1];
+extern Uint8 security_hall_scenery_geometry_meshes_13_1_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_13_2_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_13_3_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_13_4_display_list[256];
+extern char security_hall_miu128_sh014_label[13];
+extern Uint8 security_hall_scenery_geometry_meshes_13_5_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_13_6_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_13_7_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_13[7];
+extern GJS_MODEL security_hall_scenery_geometry_model_13;
+extern GJS_OBJECT security_hall_scenery_geometry_object_13;
+extern NJS_POINT3 security_hall_scenery_points_14[28];
+extern Uint32 security_hall_scenery_geometry_model_14_vertex_arrays_2_components[28];
+extern NJS_TEX security_hall_scenery_textures_14[32];
+extern GJS_ARRAY security_hall_scenery_geometry_model_14_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_65[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_66[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_67[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_68[1];
+extern Uint8 security_hall_scenery_geometry_meshes_14_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_14_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_14_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_14_4_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_14[4];
+extern GJS_MODEL security_hall_scenery_geometry_model_14;
+extern GJS_OBJECT security_hall_scenery_geometry_object_14;
+extern NJS_POINT3 security_hall_scenery_points_15[109];
+extern NJS_TEX security_hall_scenery_textures_2[54];
+extern Uint32 security_hall_scenery_geometry_model_15_vertex_arrays_2_components[109];
+extern NJS_TEX security_hall_scenery_textures_15[204];
+extern char security_hall_pr128_12_label[9];
+extern GJS_ARRAY security_hall_scenery_geometry_model_15_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_69[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_70[2];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_71[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_72[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_73[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_74[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_75[1];
+extern Uint8 security_hall_scenery_geometry_meshes_15_1_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_15_2_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_15_3_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_15_4_display_list[256];
+extern Uint8 security_hall_scenery_geometry_meshes_15_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_15_6_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_15_7_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_15[7];
+extern GJS_MODEL security_hall_scenery_geometry_model_15;
+extern GJS_OBJECT security_hall_scenery_geometry_object_15;
+extern NJS_POINT3 security_hall_scenery_points_16[14];
+extern Uint32 security_hall_scenery_geometry_model_16_vertex_arrays_2_components[14];
+extern NJS_TEX security_hall_scenery_textures_16[16];
+extern GJS_ARRAY security_hall_scenery_geometry_model_16_vertex_arrays[4];
+extern GJS_ARRAY security_hall_scenery_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_76[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_77[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_78[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_79[1];
+extern Uint8 security_hall_scenery_geometry_meshes_16_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_16_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_16_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_16_4_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_16[4];
+extern GJS_MODEL security_hall_scenery_geometry_model_16;
+extern GJS_OBJECT security_hall_scenery_geometry_object_16;
+extern NJS_POINT3 security_hall_scenery_points_17[105];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_2[10];
+extern char security_hall_pr128_14_label_1[9];
+extern Uint32 security_hall_scenery_geometry_model_17_vertex_arrays_2_components[105];
+extern NJS_TEX security_hall_scenery_textures_17[204];
+extern Uint8 security_hall_scenery_geometry_meshes_2_1_display_list[192];
+extern GJS_ARRAY security_hall_scenery_geometry_model_17_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_80[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_81[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_82[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_83[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_84[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_85[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_86[2];
+extern Uint8 security_hall_scenery_geometry_meshes_17_1_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_17_2_display_list[256];
+extern Uint8 security_hall_scenery_geometry_meshes_17_3_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_17_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_17_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_17_6_display_list[128];
+extern Uint8 security_hall_scenery_geometry_meshes_17_7_display_list[160];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_17[7];
+extern GJS_MODEL security_hall_scenery_geometry_model_17;
+extern GJS_OBJECT security_hall_scenery_geometry_object_17;
+extern char security_hall_pr128_16_label[9];
+extern NJS_POINT3 security_hall_scenery_points_18[44];
+extern Uint32 security_hall_scenery_geometry_object_18_model_vertex_arrays_2_components[44];
+extern NJS_TEX security_hall_scenery_textures_18[70];
+extern GJS_ARRAY security_hall_scenery_geometry_object_18_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_87[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_88[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_89[1];
+extern Uint8 security_hall_scenery_geometry_meshes_18_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_18_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_18_3_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_18_4_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_18[4];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_2[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_18_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_18;
+extern NJS_POINT3 security_hall_scenery_points_19[36];
+extern GJS_MODEL security_hall_scenery_geometry_object_2_model;
+extern Uint32 security_hall_scenery_geometry_model_19_vertex_arrays_2_components[36];
+extern NJS_TEX security_hall_scenery_textures_19[54];
+extern GJS_OBJECT security_hall_scenery_geometry_object_2;
+extern GJS_ARRAY security_hall_scenery_geometry_model_19_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_90[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_91[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_92[1];
+extern Uint8 security_hall_scenery_geometry_meshes_19_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_19_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_19_3_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_19[3];
+extern GJS_MODEL security_hall_scenery_geometry_model_19;
+extern GJS_OBJECT security_hall_scenery_geometry_object_19;
+extern NJS_POINT3 security_hall_scenery_points_20[15];
+extern char security_hall_pr128_17_label[9];
+extern Uint32 security_hall_scenery_geometry_object_20_model_vertex_arrays_2_components[15];
+extern NJS_TEX security_hall_scenery_textures_20[24];
+extern NJS_POINT3 security_hall_scenery_points_3[26];
+extern GJS_ARRAY security_hall_scenery_geometry_object_20_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_93[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_94[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_95[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_96[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_97[1];
+extern Uint8 security_hall_scenery_geometry_meshes_20_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_20_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_20_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_20_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_20_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_20_6_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_20[6];
+extern GJS_MODEL security_hall_scenery_geometry_object_20_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_20;
+extern NJS_POINT3 security_hall_scenery_points_21[16];
+extern Uint32 security_hall_scenery_geometry_model_21_vertex_arrays_2_components[16];
+extern NJS_TEX security_hall_scenery_textures_21[24];
+extern GJS_ARRAY security_hall_scenery_geometry_model_21_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_98[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_99[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_100[1];
+extern Uint8 security_hall_scenery_geometry_meshes_21_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_21_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_21_3_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_21[3];
+extern GJS_MODEL security_hall_scenery_geometry_model_21;
+extern GJS_OBJECT security_hall_scenery_geometry_object_21;
+extern NJS_POINT3 security_hall_scenery_points_22[9];
+extern Uint32 security_hall_scenery_geometry_model_22_vertex_arrays_2_components[9];
+extern NJS_TEX security_hall_scenery_textures_22[12];
+extern GJS_ARRAY security_hall_scenery_geometry_model_22_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_101[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_102[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_103[1];
+extern Uint8 security_hall_scenery_geometry_meshes_22_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_22_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_22_3_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_22[3];
+extern GJS_MODEL security_hall_scenery_geometry_model_22;
+extern GJS_OBJECT security_hall_scenery_geometry_object_22;
+extern NJS_POINT3 security_hall_scenery_points_23[15];
+extern Uint32 security_hall_scenery_geometry_object_23_model_vertex_arrays_2_components[15];
+extern NJS_TEX security_hall_scenery_textures_23[24];
+extern GJS_ARRAY security_hall_scenery_geometry_object_23_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_104[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_105[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_106[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_107[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_108[1];
+extern Uint8 security_hall_scenery_geometry_meshes_23_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_23_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_23_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_23_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_23_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_23_6_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_23[6];
+extern GJS_MODEL security_hall_scenery_geometry_object_23_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_23;
+extern NJS_POINT3 security_hall_scenery_points_24[25];
+extern char security_hall_pr128_18_label[9];
+extern Uint32 security_hall_scenery_geometry_model_24_vertex_arrays_2_components[25];
+extern NJS_TEX security_hall_scenery_textures_24[32];
+extern GJS_ARRAY security_hall_scenery_geometry_model_24_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_109[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_110[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_111[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_112[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_113[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_114[1];
+extern Uint8 security_hall_scenery_geometry_meshes_24_1_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_24_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_24_3_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_24_4_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_24_5_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_24_6_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_24_7_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_24[7];
+extern GJS_MODEL security_hall_scenery_geometry_model_24;
+extern GJS_OBJECT security_hall_scenery_geometry_object_24;
+extern NJS_POINT3 security_hall_scenery_points_25[21];
+extern Uint32 security_hall_scenery_geometry_object_25_model_vertex_arrays_2_components[21];
+extern NJS_TEX security_hall_scenery_textures_25[36];
+extern GJS_ARRAY security_hall_scenery_geometry_object_25_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_115[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_116[1];
+extern Uint8 security_hall_scenery_geometry_meshes_25_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_25_2_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_25[2];
+extern GJS_MODEL security_hall_scenery_geometry_object_25_model;
+extern Uint32 security_hall_scenery_geometry_object_3_model_vertex_arrays_2_components[26];
+extern GJS_OBJECT security_hall_scenery_geometry_object_25;
+extern NJS_POINT3 security_hall_scenery_points_26[4];
+extern Uint32 security_hall_scenery_geometry_object_26_model_vertex_arrays_2_components[4];
+extern NJS_TEX security_hall_scenery_textures_26[4];
+extern GJS_ARRAY security_hall_scenery_geometry_object_26_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_117[10];
+extern Uint8 security_hall_scenery_geometry_meshes_26_1_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_26[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_26_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_26;
+extern NJS_POINT3 security_hall_scenery_points_27[4];
+extern Uint32 security_hall_scenery_geometry_object_27_model_vertex_arrays_2_components[4];
+extern NJS_TEX security_hall_scenery_textures_27[4];
+extern GJS_ARRAY security_hall_scenery_geometry_object_27_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_118[10];
+extern Uint8 security_hall_scenery_geometry_meshes_27_1_display_list[32];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_27[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_27_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_27;
+extern NJS_POINT3 security_hall_scenery_points_28[77];
+extern char security_hall_pr128_2_label_1[8];
+extern NJS_TEX security_hall_scenery_textures_3[40];
+extern Uint32 security_hall_scenery_geometry_object_28_model_vertex_arrays_2_components[77];
+extern NJS_TEX security_hall_scenery_textures_28[136];
+extern GJS_ARRAY security_hall_scenery_geometry_object_28_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_119[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_120[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_121[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_122[1];
+extern Uint8 security_hall_scenery_geometry_meshes_28_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_28_2_display_list[128];
+extern char security_hall_pr128_27_label_1[9];
+extern Uint8 security_hall_scenery_geometry_meshes_28_3_display_list[128];
+extern Uint8 security_hall_scenery_geometry_meshes_28_4_display_list[128];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_28[4];
+extern GJS_MODEL security_hall_scenery_geometry_object_28_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_28;
+extern NJS_POINT3 security_hall_scenery_points_29[63];
+extern Uint32 security_hall_scenery_geometry_object_29_model_vertex_arrays_2_components[63];
+extern GJS_ARRAY security_hall_scenery_geometry_object_3_model_vertex_arrays[4];
+extern NJS_TEX security_hall_scenery_textures_29[110];
+extern GJS_ARRAY security_hall_scenery_geometry_object_29_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_123[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_124[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_125[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_126[1];
+extern Uint8 security_hall_scenery_geometry_meshes_29_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_29_2_display_list[96];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_3[10];
+extern Uint8 security_hall_scenery_geometry_meshes_29_3_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_29_4_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_29[4];
+extern GJS_MODEL security_hall_scenery_geometry_object_29_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_29;
+extern NJS_POINT3 security_hall_scenery_points_30[54];
+extern char security_hall_pr128_3_label[8];
+extern Uint32 security_hall_scenery_geometry_object_30_model_vertex_arrays_2_components[54];
+extern NJS_TEX security_hall_scenery_textures_30[54];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_4[1];
+extern GJS_ARRAY security_hall_scenery_geometry_object_30_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_127[10];
+extern Uint8 security_hall_scenery_geometry_meshes_30_1_display_list[192];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_30[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_30_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_30;
+extern Uint8 security_hall_scenery_geometry_meshes_3_1_display_list[96];
+extern NJS_POINT3 security_hall_scenery_points_31[23];
+extern Uint32 security_hall_scenery_geometry_object_31_model_vertex_arrays_2_components[23];
+extern NJS_TEX security_hall_scenery_textures_31[38];
+extern GJS_ARRAY security_hall_scenery_geometry_object_31_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_128[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_129[1];
+extern Uint8 security_hall_scenery_geometry_meshes_31_1_display_list[96];
+extern Uint8 security_hall_scenery_geometry_meshes_31_2_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_31_3_display_list[96];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_31[3];
+extern GJS_MODEL security_hall_scenery_geometry_object_31_model;
+extern char security_hall_pr128_4_label[8];
+extern GJS_OBJECT security_hall_scenery_geometry_object_31;
+extern NJS_POINT3 security_hall_scenery_points_32[8];
+extern Uint32 security_hall_scenery_geometry_object_32_model_vertex_arrays_2_components[8];
+extern NJS_TEX security_hall_scenery_textures_32[12];
+extern GJS_ARRAY security_hall_scenery_geometry_object_32_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_130[10];
+extern Uint8 security_hall_scenery_geometry_meshes_32_1_display_list[64];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_32[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_32_model;
+extern Uint8 security_hall_scenery_geometry_meshes_3_2_display_list[128];
+extern GJS_OBJECT security_hall_scenery_geometry_object_32;
+extern NJS_POINT3 security_hall_scenery_points_33[12];
+extern Uint32 security_hall_scenery_geometry_object_33_model_vertex_arrays_2_components[12];
+extern NJS_TEX security_hall_scenery_textures_33[30];
+extern GJS_ARRAY security_hall_scenery_geometry_object_33_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_131[10];
+extern Uint8 security_hall_scenery_geometry_meshes_33_1_display_list[160];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_33[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_33_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_33;
+extern NJS_POINT3 security_hall_scenery_points_34[12];
+extern Uint32 security_hall_scenery_geometry_object_34_model_vertex_arrays_2_components[12];
+extern NJS_TEX security_hall_scenery_textures_34[30];
+extern GJS_ARRAY security_hall_scenery_geometry_object_34_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_132[10];
+extern Uint8 security_hall_scenery_geometry_meshes_34_1_display_list[160];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_34[1];
+extern GJS_MODEL security_hall_scenery_geometry_object_34_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_34;
+extern char security_hall_pr128_6_label[8];
+extern NJS_POINT3 security_hall_scenery_points_35[54];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_3[2];
+extern Uint32 security_hall_scenery_geometry_model_35_vertex_arrays_2_components[54];
+extern NJS_TEX security_hall_scenery_textures_35[56];
+extern GJS_MODEL security_hall_scenery_geometry_object_3_model;
+extern GJS_ARRAY security_hall_scenery_geometry_model_35_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_133[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_134[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_135[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_136[1];
+extern Uint8 security_hall_scenery_geometry_meshes_35_1_display_list[32];
+extern Uint8 security_hall_scenery_geometry_meshes_35_2_display_list[64];
+extern Uint8 security_hall_scenery_geometry_meshes_35_3_display_list[160];
+extern Uint8 security_hall_scenery_geometry_meshes_35_4_display_list[64];
+extern GJS_OBJECT security_hall_scenery_geometry_object_3;
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_35[4];
+extern GJS_MODEL security_hall_scenery_geometry_model_35;
+extern GJS_OBJECT security_hall_scenery_geometry_object_35;
+extern NJS_POINT3 security_hall_scenery_points_36[192];
+extern char security_hall_pr128_7_label_1[8];
+extern NJS_POINT3 security_hall_scenery_points_4[356];
+extern Uint32 security_hall_scenery_geometry_object_36_model_vertex_arrays_2_components[192];
+extern char security_hall_pr128_9_label[8];
+extern NJS_TEX security_hall_scenery_textures_36[358];
+extern char security_hall_pr256_1_label[8];
+extern GJS_ARRAY security_hall_scenery_geometry_object_36_model_vertex_arrays[4];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_137[10];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_138[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_139[1];
+extern GJS_MATERIAL security_hall_scenery_geometry_materials_140[2];
+extern Uint8 security_hall_scenery_geometry_meshes_36_1_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_36_2_display_list[416];
+extern Uint8 security_hall_scenery_geometry_meshes_36_3_display_list[224];
+extern Uint8 security_hall_scenery_geometry_meshes_36_4_display_list[640];
+extern GJS_MESHSET security_hall_scenery_geometry_meshes_36[4];
+extern GJS_MODEL security_hall_scenery_geometry_object_36_model;
+extern GJS_OBJECT security_hall_scenery_geometry_object_36;
+extern NJS_POINT3 security_hall_scenery_points_37[26];
+
+char security_hall_miu128_sh009_label[13] __attribute__((aligned(4))) = "miu128_sh009";
+
+char security_hall_miu128_sh011_label[13] __attribute__((aligned(4))) = "miu128_sh011";
+
+char security_hall_miu128_sh013_label[13] __attribute__((aligned(4))) = "miu128_sh013";
+
+char security_hall_miu128_sh014_label[13] __attribute__((aligned(4))) = "miu128_sh014";
+
+char security_hall_pr128_12_label[9] __attribute__((aligned(4))) = "pr128_12";
+
+char security_hall_pr128_14_label_1[9] __attribute__((aligned(4))) = "pr128_14";
+
+char security_hall_pr128_16_label[9] __attribute__((aligned(4))) = "pr128_16";
+
+char security_hall_pr128_17_label[9] __attribute__((aligned(4))) = "pr128_17";
+
+char security_hall_pr128_18_label[9] __attribute__((aligned(4))) = "pr128_18";
+
+char security_hall_pr128_2_label_1[8] __attribute__((aligned(4))) = "pr128_2";
+
+char security_hall_pr128_27_label_1[9] __attribute__((aligned(4))) = "pr128_27";
+
+char security_hall_pr128_3_label[8] __attribute__((aligned(4))) = "pr128_3";
+
+char security_hall_pr128_4_label[8] __attribute__((aligned(4))) = "pr128_4";
+
+char security_hall_pr128_6_label[8] __attribute__((aligned(4))) = "pr128_6";
+
+char security_hall_pr128_7_label_1[8] __attribute__((aligned(4))) = "pr128_7";
+
+char security_hall_pr128_9_label[8] __attribute__((aligned(4))) = "pr128_9";
+
+char security_hall_pr256_1_label[8] __attribute__((aligned(4))) = "pr256_1";
+
+char security_hall_pr256_2_label[8] __attribute__((aligned(4))) = "pr256_2";
+
+char security_hall_pr256_3_label[8] __attribute__((aligned(4))) = "pr256_3";
+
+char security_hall_pr256_4_label[8] __attribute__((aligned(4))) = "pr256_4";
+
+char security_hall_pr256_5_label[8] __attribute__((aligned(4))) = "pr256_5";
+
+char security_hall_pr32_1_label[7] __attribute__((aligned(4))) = "pr32_1";
+
+char security_hall_pr64_1_label_1[7] __attribute__((aligned(4))) = "pr64_1";
+
+char security_hall_pr64_11_label[8] __attribute__((aligned(4))) = "pr64_11";
+
+char security_hall_pr64_12_label[8] __attribute__((aligned(4))) = "pr64_12";
+
+char security_hall_pr64_2_label[7] __attribute__((aligned(4))) = "pr64_2";
+
+char security_hall_pr64_3_label_1[7] __attribute__((aligned(4))) = "pr64_3";
+
+char security_hall_pr64_5_label[7] __attribute__((aligned(4))) = "pr64_5";
+
+char security_hall_pr128_11_label[9] __attribute__((aligned(4))) = "pr128_11";
+
+NJS_TEXNAME security_hall_scenery_texture_list_names[29] = {
+#include "assets/stg08D/security_hall_scenery_texture_list_names.inc"
+    { security_hall_scenery_texture_list_names_fields_0(security_hall_miu128_sh009_label) },
+    { security_hall_scenery_texture_list_names_fields_1(security_hall_miu128_sh011_label) },
+    { security_hall_scenery_texture_list_names_fields_2(security_hall_miu128_sh013_label) },
+    { security_hall_scenery_texture_list_names_fields_3(security_hall_miu128_sh014_label) },
+    { security_hall_scenery_texture_list_names_fields_4(security_hall_pr128_12_label) },
+    { security_hall_scenery_texture_list_names_fields_5(security_hall_pr128_14_label_1) },
+    { security_hall_scenery_texture_list_names_fields_6(security_hall_pr128_16_label) },
+    { security_hall_scenery_texture_list_names_fields_7(security_hall_pr128_17_label) },
+    { security_hall_scenery_texture_list_names_fields_8(security_hall_pr128_18_label) },
+    { security_hall_scenery_texture_list_names_fields_9(security_hall_pr128_2_label_1) },
+    { security_hall_scenery_texture_list_names_fields_10(security_hall_pr128_27_label_1) },
+    { security_hall_scenery_texture_list_names_fields_11(security_hall_pr128_3_label) },
+    { security_hall_scenery_texture_list_names_fields_12(security_hall_pr128_4_label) },
+    { security_hall_scenery_texture_list_names_fields_13(security_hall_pr128_6_label) },
+    { security_hall_scenery_texture_list_names_fields_14(security_hall_pr128_7_label_1) },
+    { security_hall_scenery_texture_list_names_fields_15(security_hall_pr128_9_label) },
+    { security_hall_scenery_texture_list_names_fields_16(security_hall_pr256_1_label) },
+    { security_hall_scenery_texture_list_names_fields_17(security_hall_pr256_2_label) },
+    { security_hall_scenery_texture_list_names_fields_18(security_hall_pr256_3_label) },
+    { security_hall_scenery_texture_list_names_fields_19(security_hall_pr256_4_label) },
+    { security_hall_scenery_texture_list_names_fields_20(security_hall_pr256_5_label) },
+    { security_hall_scenery_texture_list_names_fields_21(security_hall_pr32_1_label) },
+    { security_hall_scenery_texture_list_names_fields_22(security_hall_pr64_1_label_1) },
+    { security_hall_scenery_texture_list_names_fields_23(security_hall_pr64_11_label) },
+    { security_hall_scenery_texture_list_names_fields_24(security_hall_pr64_12_label) },
+    { security_hall_scenery_texture_list_names_fields_25(security_hall_pr64_2_label) },
+    { security_hall_scenery_texture_list_names_fields_26(security_hall_pr64_3_label_1) },
+    { security_hall_scenery_texture_list_names_fields_27(security_hall_pr64_5_label) },
+    { security_hall_scenery_texture_list_names_fields_28(security_hall_pr128_11_label) },
+};
+
+NJS_TEXLIST security_hall_scenery_texture_list = {
+#include "assets/stg08D/security_hall_scenery_texture_list.inc"
+    security_hall_scenery_texture_list_fields_0(security_hall_scenery_texture_list_names)
+};
+
+NJS_POINT3 security_hall_scenery_points_1[4] = {
+ASSET_security_hall_scenery_points_1
+};
+
+Uint32 security_hall_scenery_geometry_object_1_model_vertex_arrays_2_components[4] = {
+ASSET_security_hall_scenery_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_1[4] = {
+ASSET_security_hall_scenery_textures_1
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_1_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_1_model_vertex_arrays_fields_0(security_hall_scenery_points_1) },
+    { security_hall_scenery_geometry_object_1_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_1_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_1_model_vertex_arrays_fields_2(security_hall_scenery_textures_1) },
+    { security_hall_scenery_geometry_object_1_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_1[10] = {
+ASSET_security_hall_scenery_geometry_materials_1
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 security_hall_scenery_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_1[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_1.inc"
+    { security_hall_scenery_geometry_meshes_1_fields_0(security_hall_scenery_geometry_materials_1, security_hall_scenery_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_1_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_1_model.inc"
+    security_hall_scenery_geometry_object_1_model_fields_0(security_hall_scenery_geometry_object_1_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_1 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_1.inc"
+    security_hall_scenery_geometry_object_1_fields_0(&security_hall_scenery_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_2[53] = {
+ASSET_security_hall_scenery_points_2
+};
+
+Uint32 security_hall_scenery_geometry_object_2_model_vertex_arrays_2_components[53] = {
+ASSET_security_hall_scenery_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_2[54] = {
+ASSET_security_hall_scenery_textures_2
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_2_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_2_model_vertex_arrays_fields_0(security_hall_scenery_points_2) },
+    { security_hall_scenery_geometry_object_2_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_2_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_2_model_vertex_arrays_fields_2(security_hall_scenery_textures_2) },
+    { security_hall_scenery_geometry_object_2_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_2[10] = {
+ASSET_security_hall_scenery_geometry_materials_2
+};
+
+Uint8 security_hall_scenery_geometry_meshes_2_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_2[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_2.inc"
+    { security_hall_scenery_geometry_meshes_2_fields_0(security_hall_scenery_geometry_materials_2, security_hall_scenery_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_2_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_2_model.inc"
+    security_hall_scenery_geometry_object_2_model_fields_0(security_hall_scenery_geometry_object_2_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_2 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_2.inc"
+    security_hall_scenery_geometry_object_2_fields_0(&security_hall_scenery_geometry_object_2_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_3[26] = {
+ASSET_security_hall_scenery_points_3
+};
+
+Uint32 security_hall_scenery_geometry_object_3_model_vertex_arrays_2_components[26] = {
+ASSET_security_hall_scenery_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_3[40] = {
+ASSET_security_hall_scenery_textures_3
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_3_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_3_model_vertex_arrays_fields_0(security_hall_scenery_points_3) },
+    { security_hall_scenery_geometry_object_3_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_3_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_3_model_vertex_arrays_fields_2(security_hall_scenery_textures_3) },
+    { security_hall_scenery_geometry_object_3_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_3[10] = {
+ASSET_security_hall_scenery_geometry_materials_3
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_4[1] = {
+ASSET_security_hall_scenery_geometry_materials_4
+};
+
+Uint8 security_hall_scenery_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_3_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_3_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_3_2_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_3[2] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_3.inc"
+    { security_hall_scenery_geometry_meshes_3_fields_0(security_hall_scenery_geometry_materials_3, security_hall_scenery_geometry_meshes_3_1_display_list) },
+    { security_hall_scenery_geometry_meshes_3_fields_1(security_hall_scenery_geometry_materials_4, security_hall_scenery_geometry_meshes_3_2_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_3_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_3_model.inc"
+    security_hall_scenery_geometry_object_3_model_fields_0(security_hall_scenery_geometry_object_3_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_3 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_3.inc"
+    security_hall_scenery_geometry_object_3_fields_0(&security_hall_scenery_geometry_object_3_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_4[356] = {
+ASSET_security_hall_scenery_points_4
+};
+
+Uint32 security_hall_scenery_geometry_object_4_model_vertex_arrays_2_components[356] = {
+ASSET_security_hall_scenery_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_4[464] = {
+ASSET_security_hall_scenery_textures_4
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_4_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_4_model_vertex_arrays_fields_0(security_hall_scenery_points_4) },
+    { security_hall_scenery_geometry_object_4_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_4_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_4_model_vertex_arrays_fields_2(security_hall_scenery_textures_4) },
+    { security_hall_scenery_geometry_object_4_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_5[10] = {
+ASSET_security_hall_scenery_geometry_materials_5
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_6[2] = {
+ASSET_security_hall_scenery_geometry_materials_6
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_7[1] = {
+ASSET_security_hall_scenery_geometry_materials_7
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_8[1] = {
+ASSET_security_hall_scenery_geometry_materials_8
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_9[1] = {
+ASSET_security_hall_scenery_geometry_materials_9
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_10[1] = {
+ASSET_security_hall_scenery_geometry_materials_10
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_11[1] = {
+ASSET_security_hall_scenery_geometry_materials_11
+};
+
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+Uint8 security_hall_scenery_geometry_meshes_4_1_display_list[1248] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_4_1_display_list
+};
+
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+Uint8 security_hall_scenery_geometry_meshes_4_2_display_list[448] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_4_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_4_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_4_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_4_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_4_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_4_5_display_list[448] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_4_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_4_6_display_list[288] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_4_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_4_7_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_4_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_4[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_4.inc"
+    { security_hall_scenery_geometry_meshes_4_fields_0(security_hall_scenery_geometry_materials_5, security_hall_scenery_geometry_meshes_4_1_display_list) },
+    { security_hall_scenery_geometry_meshes_4_fields_1(security_hall_scenery_geometry_materials_6, security_hall_scenery_geometry_meshes_4_2_display_list) },
+    { security_hall_scenery_geometry_meshes_4_fields_2(security_hall_scenery_geometry_materials_7, security_hall_scenery_geometry_meshes_4_3_display_list) },
+    { security_hall_scenery_geometry_meshes_4_fields_3(security_hall_scenery_geometry_materials_8, security_hall_scenery_geometry_meshes_4_4_display_list) },
+    { security_hall_scenery_geometry_meshes_4_fields_4(security_hall_scenery_geometry_materials_9, security_hall_scenery_geometry_meshes_4_5_display_list) },
+    { security_hall_scenery_geometry_meshes_4_fields_5(security_hall_scenery_geometry_materials_10, security_hall_scenery_geometry_meshes_4_6_display_list) },
+    { security_hall_scenery_geometry_meshes_4_fields_6(security_hall_scenery_geometry_materials_11, security_hall_scenery_geometry_meshes_4_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_4_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_4_model.inc"
+    security_hall_scenery_geometry_object_4_model_fields_0(security_hall_scenery_geometry_object_4_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_4 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_4.inc"
+    security_hall_scenery_geometry_object_4_fields_0(&security_hall_scenery_geometry_object_4_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_5[26] = {
+ASSET_security_hall_scenery_points_5
+};
+
+Uint32 security_hall_scenery_geometry_object_5_model_vertex_arrays_2_components[26] = {
+ASSET_security_hall_scenery_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_5[52] = {
+ASSET_security_hall_scenery_textures_5
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_5_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_5_model_vertex_arrays_fields_0(security_hall_scenery_points_5) },
+    { security_hall_scenery_geometry_object_5_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_5_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_5_model_vertex_arrays_fields_2(security_hall_scenery_textures_5) },
+    { security_hall_scenery_geometry_object_5_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_12[10] = {
+ASSET_security_hall_scenery_geometry_materials_12
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_13[2] = {
+ASSET_security_hall_scenery_geometry_materials_13
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_14[1] = {
+ASSET_security_hall_scenery_geometry_materials_14
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_15[1] = {
+ASSET_security_hall_scenery_geometry_materials_15
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_16[1] = {
+ASSET_security_hall_scenery_geometry_materials_16
+};
+
+Uint8 security_hall_scenery_geometry_meshes_5_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_5_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_5_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_5_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_5_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_5_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_5_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_5_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_5_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_5_5_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_5[5] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_5.inc"
+    { security_hall_scenery_geometry_meshes_5_fields_0(security_hall_scenery_geometry_materials_12, security_hall_scenery_geometry_meshes_5_1_display_list) },
+    { security_hall_scenery_geometry_meshes_5_fields_1(security_hall_scenery_geometry_materials_13, security_hall_scenery_geometry_meshes_5_2_display_list) },
+    { security_hall_scenery_geometry_meshes_5_fields_2(security_hall_scenery_geometry_materials_14, security_hall_scenery_geometry_meshes_5_3_display_list) },
+    { security_hall_scenery_geometry_meshes_5_fields_3(security_hall_scenery_geometry_materials_15, security_hall_scenery_geometry_meshes_5_4_display_list) },
+    { security_hall_scenery_geometry_meshes_5_fields_4(security_hall_scenery_geometry_materials_16, security_hall_scenery_geometry_meshes_5_5_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_5_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_5_model.inc"
+    security_hall_scenery_geometry_object_5_model_fields_0(security_hall_scenery_geometry_object_5_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_5, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_5 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_5.inc"
+    security_hall_scenery_geometry_object_5_fields_0(&security_hall_scenery_geometry_object_5_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_6[8] = {
+ASSET_security_hall_scenery_points_6
+};
+
+Uint32 security_hall_scenery_geometry_object_6_model_vertex_arrays_2_components[8] = {
+ASSET_security_hall_scenery_geometry_object_6_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_6[20] = {
+ASSET_security_hall_scenery_textures_6
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_6_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_6_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_6_model_vertex_arrays_fields_0(security_hall_scenery_points_6) },
+    { security_hall_scenery_geometry_object_6_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_6_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_6_model_vertex_arrays_fields_2(security_hall_scenery_textures_6) },
+    { security_hall_scenery_geometry_object_6_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_17[10] = {
+ASSET_security_hall_scenery_geometry_materials_17
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_18[1] = {
+ASSET_security_hall_scenery_geometry_materials_18
+};
+
+Uint8 security_hall_scenery_geometry_meshes_6_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_6_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_6_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_6_2_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_6[2] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_6.inc"
+    { security_hall_scenery_geometry_meshes_6_fields_0(security_hall_scenery_geometry_materials_17, security_hall_scenery_geometry_meshes_6_1_display_list) },
+    { security_hall_scenery_geometry_meshes_6_fields_1(security_hall_scenery_geometry_materials_18, security_hall_scenery_geometry_meshes_6_2_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_6_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_6_model.inc"
+    security_hall_scenery_geometry_object_6_model_fields_0(security_hall_scenery_geometry_object_6_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_6, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_6 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_6.inc"
+    security_hall_scenery_geometry_object_6_fields_0(&security_hall_scenery_geometry_object_6_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_7[26] = {
+ASSET_security_hall_scenery_points_7
+};
+
+Uint32 security_hall_scenery_geometry_object_7_model_vertex_arrays_2_components[26] = {
+ASSET_security_hall_scenery_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_7[52] = {
+ASSET_security_hall_scenery_textures_7
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_7_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_7_model_vertex_arrays_fields_0(security_hall_scenery_points_7) },
+    { security_hall_scenery_geometry_object_7_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_7_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_7_model_vertex_arrays_fields_2(security_hall_scenery_textures_7) },
+    { security_hall_scenery_geometry_object_7_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_19[10] = {
+ASSET_security_hall_scenery_geometry_materials_19
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_20[2] = {
+ASSET_security_hall_scenery_geometry_materials_20
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_21[1] = {
+ASSET_security_hall_scenery_geometry_materials_21
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_22[1] = {
+ASSET_security_hall_scenery_geometry_materials_22
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_23[1] = {
+ASSET_security_hall_scenery_geometry_materials_23
+};
+
+Uint8 security_hall_scenery_geometry_meshes_7_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_7_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_7_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_7_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_7_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_7_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_7_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_7_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_7_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_7_5_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_7[5] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_7.inc"
+    { security_hall_scenery_geometry_meshes_7_fields_0(security_hall_scenery_geometry_materials_19, security_hall_scenery_geometry_meshes_7_1_display_list) },
+    { security_hall_scenery_geometry_meshes_7_fields_1(security_hall_scenery_geometry_materials_20, security_hall_scenery_geometry_meshes_7_2_display_list) },
+    { security_hall_scenery_geometry_meshes_7_fields_2(security_hall_scenery_geometry_materials_21, security_hall_scenery_geometry_meshes_7_3_display_list) },
+    { security_hall_scenery_geometry_meshes_7_fields_3(security_hall_scenery_geometry_materials_22, security_hall_scenery_geometry_meshes_7_4_display_list) },
+    { security_hall_scenery_geometry_meshes_7_fields_4(security_hall_scenery_geometry_materials_23, security_hall_scenery_geometry_meshes_7_5_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_7_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_7_model.inc"
+    security_hall_scenery_geometry_object_7_model_fields_0(security_hall_scenery_geometry_object_7_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_7, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_7 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_7.inc"
+    security_hall_scenery_geometry_object_7_fields_0(&security_hall_scenery_geometry_object_7_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_8[26] = {
+ASSET_security_hall_scenery_points_8
+};
+
+Uint32 security_hall_scenery_geometry_object_8_model_vertex_arrays_2_components[26] = {
+ASSET_security_hall_scenery_geometry_object_8_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_8[52] = {
+ASSET_security_hall_scenery_textures_8
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_8_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_8_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_8_model_vertex_arrays_fields_0(security_hall_scenery_points_8) },
+    { security_hall_scenery_geometry_object_8_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_8_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_8_model_vertex_arrays_fields_2(security_hall_scenery_textures_8) },
+    { security_hall_scenery_geometry_object_8_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_24[10] = {
+ASSET_security_hall_scenery_geometry_materials_24
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_25[1] = {
+ASSET_security_hall_scenery_geometry_materials_25
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_26[2] = {
+ASSET_security_hall_scenery_geometry_materials_26
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_27[2] = {
+ASSET_security_hall_scenery_geometry_materials_27
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_28[1] = {
+ASSET_security_hall_scenery_geometry_materials_28
+};
+
+Uint8 security_hall_scenery_geometry_meshes_8_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_8_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_8_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_8_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_8_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_8_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_8_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_8_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_8_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_8_5_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_8[5] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_8.inc"
+    { security_hall_scenery_geometry_meshes_8_fields_0(security_hall_scenery_geometry_materials_24, security_hall_scenery_geometry_meshes_8_1_display_list) },
+    { security_hall_scenery_geometry_meshes_8_fields_1(security_hall_scenery_geometry_materials_25, security_hall_scenery_geometry_meshes_8_2_display_list) },
+    { security_hall_scenery_geometry_meshes_8_fields_2(security_hall_scenery_geometry_materials_26, security_hall_scenery_geometry_meshes_8_3_display_list) },
+    { security_hall_scenery_geometry_meshes_8_fields_3(security_hall_scenery_geometry_materials_27, security_hall_scenery_geometry_meshes_8_4_display_list) },
+    { security_hall_scenery_geometry_meshes_8_fields_4(security_hall_scenery_geometry_materials_28, security_hall_scenery_geometry_meshes_8_5_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_8_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_8_model.inc"
+    security_hall_scenery_geometry_object_8_model_fields_0(security_hall_scenery_geometry_object_8_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_8, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_8 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_8.inc"
+    security_hall_scenery_geometry_object_8_fields_0(&security_hall_scenery_geometry_object_8_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_9[33] = {
+ASSET_security_hall_scenery_points_9
+};
+
+Uint32 security_hall_scenery_geometry_object_9_model_vertex_arrays_2_components[33] = {
+ASSET_security_hall_scenery_geometry_object_9_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_9[52] = {
+ASSET_security_hall_scenery_textures_9
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_9_model_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_9_model_vertex_arrays.inc"
+    { security_hall_scenery_geometry_object_9_model_vertex_arrays_fields_0(security_hall_scenery_points_9) },
+    { security_hall_scenery_geometry_object_9_model_vertex_arrays_fields_1(security_hall_scenery_geometry_object_9_model_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_object_9_model_vertex_arrays_fields_2(security_hall_scenery_textures_9) },
+    { security_hall_scenery_geometry_object_9_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_29[10] = {
+ASSET_security_hall_scenery_geometry_materials_29
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_30[2] = {
+ASSET_security_hall_scenery_geometry_materials_30
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_31[1] = {
+ASSET_security_hall_scenery_geometry_materials_31
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_32[1] = {
+ASSET_security_hall_scenery_geometry_materials_32
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_33[1] = {
+ASSET_security_hall_scenery_geometry_materials_33
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_34[1] = {
+ASSET_security_hall_scenery_geometry_materials_34
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_35[1] = {
+ASSET_security_hall_scenery_geometry_materials_35
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_36[1] = {
+ASSET_security_hall_scenery_geometry_materials_36
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_7_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_9_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_9_8_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_9[8] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_9.inc"
+    { security_hall_scenery_geometry_meshes_9_fields_0(security_hall_scenery_geometry_materials_29, security_hall_scenery_geometry_meshes_9_1_display_list) },
+    { security_hall_scenery_geometry_meshes_9_fields_1(security_hall_scenery_geometry_materials_30, security_hall_scenery_geometry_meshes_9_2_display_list) },
+    { security_hall_scenery_geometry_meshes_9_fields_2(security_hall_scenery_geometry_materials_31, security_hall_scenery_geometry_meshes_9_3_display_list) },
+    { security_hall_scenery_geometry_meshes_9_fields_3(security_hall_scenery_geometry_materials_32, security_hall_scenery_geometry_meshes_9_4_display_list) },
+    { security_hall_scenery_geometry_meshes_9_fields_4(security_hall_scenery_geometry_materials_33, security_hall_scenery_geometry_meshes_9_5_display_list) },
+    { security_hall_scenery_geometry_meshes_9_fields_5(security_hall_scenery_geometry_materials_34, security_hall_scenery_geometry_meshes_9_6_display_list) },
+    { security_hall_scenery_geometry_meshes_9_fields_6(security_hall_scenery_geometry_materials_35, security_hall_scenery_geometry_meshes_9_7_display_list) },
+    { security_hall_scenery_geometry_meshes_9_fields_7(security_hall_scenery_geometry_materials_36, security_hall_scenery_geometry_meshes_9_8_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_9_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_9_model.inc"
+    security_hall_scenery_geometry_object_9_model_fields_0(security_hall_scenery_geometry_object_9_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_9, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_9 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_9.inc"
+    security_hall_scenery_geometry_object_9_fields_0(&security_hall_scenery_geometry_object_9_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_10[32] = {
+ASSET_security_hall_scenery_points_10
+};
+
+Uint32 security_hall_scenery_geometry_object_10_model_vertex_arrays_2_components[32] = {
+ASSET_security_hall_scenery_geometry_object_10_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_10[52] = {
+ASSET_security_hall_scenery_textures_10
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_10_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_10_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_10_model_vertex_arrays_fields_0(security_hall_scenery_points_10, security_hall_scenery_geometry_object_10_model_vertex_arrays_2_components, security_hall_scenery_textures_10),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_37[10] = {
+ASSET_security_hall_scenery_geometry_materials_37
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_38[2] = {
+ASSET_security_hall_scenery_geometry_materials_38
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_39[1] = {
+ASSET_security_hall_scenery_geometry_materials_39
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_40[1] = {
+ASSET_security_hall_scenery_geometry_materials_40
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_41[1] = {
+ASSET_security_hall_scenery_geometry_materials_41
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_42[1] = {
+ASSET_security_hall_scenery_geometry_materials_42
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_43[1] = {
+ASSET_security_hall_scenery_geometry_materials_43
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_44[1] = {
+ASSET_security_hall_scenery_geometry_materials_44
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_7_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_10_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_10_8_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_10[8] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_10.inc"
+    { security_hall_scenery_geometry_meshes_10_fields_0(security_hall_scenery_geometry_materials_37, security_hall_scenery_geometry_meshes_10_1_display_list) },
+    { security_hall_scenery_geometry_meshes_10_fields_1(security_hall_scenery_geometry_materials_38, security_hall_scenery_geometry_meshes_10_2_display_list) },
+    { security_hall_scenery_geometry_meshes_10_fields_2(security_hall_scenery_geometry_materials_39, security_hall_scenery_geometry_meshes_10_3_display_list) },
+    { security_hall_scenery_geometry_meshes_10_fields_3(security_hall_scenery_geometry_materials_40, security_hall_scenery_geometry_meshes_10_4_display_list) },
+    { security_hall_scenery_geometry_meshes_10_fields_4(security_hall_scenery_geometry_materials_41, security_hall_scenery_geometry_meshes_10_5_display_list) },
+    { security_hall_scenery_geometry_meshes_10_fields_5(security_hall_scenery_geometry_materials_42, security_hall_scenery_geometry_meshes_10_6_display_list) },
+    { security_hall_scenery_geometry_meshes_10_fields_6(security_hall_scenery_geometry_materials_43, security_hall_scenery_geometry_meshes_10_7_display_list) },
+    { security_hall_scenery_geometry_meshes_10_fields_7(security_hall_scenery_geometry_materials_44, security_hall_scenery_geometry_meshes_10_8_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_10_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_10_model.inc"
+    security_hall_scenery_geometry_object_10_model_fields_0(security_hall_scenery_geometry_object_10_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_10, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_10 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_10.inc"
+    security_hall_scenery_geometry_object_10_fields_0(&security_hall_scenery_geometry_object_10_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_11[30] = {
+ASSET_security_hall_scenery_points_11
+};
+
+Uint32 security_hall_scenery_geometry_object_11_model_vertex_arrays_2_components[30] = {
+ASSET_security_hall_scenery_geometry_object_11_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_11[52] = {
+ASSET_security_hall_scenery_textures_11
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_11_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_11_model_vertex_arrays_fields_0(security_hall_scenery_points_11, security_hall_scenery_geometry_object_11_model_vertex_arrays_2_components, security_hall_scenery_textures_11),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_45[10] = {
+ASSET_security_hall_scenery_geometry_materials_45
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_46[1] = {
+ASSET_security_hall_scenery_geometry_materials_46
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_47[1] = {
+ASSET_security_hall_scenery_geometry_materials_47
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_48[1] = {
+ASSET_security_hall_scenery_geometry_materials_48
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_49[2] = {
+ASSET_security_hall_scenery_geometry_materials_49
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_50[2] = {
+ASSET_security_hall_scenery_geometry_materials_50
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_51[1] = {
+ASSET_security_hall_scenery_geometry_materials_51
+};
+
+Uint8 security_hall_scenery_geometry_meshes_11_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_11_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_11_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_11_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_11_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_11_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_11_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_11_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_11_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_11_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_11_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_11_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_11_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_11_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_11[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_11.inc"
+    { security_hall_scenery_geometry_meshes_11_fields_0(security_hall_scenery_geometry_materials_45, security_hall_scenery_geometry_meshes_11_1_display_list) },
+    { security_hall_scenery_geometry_meshes_11_fields_1(security_hall_scenery_geometry_materials_46, security_hall_scenery_geometry_meshes_11_2_display_list) },
+    { security_hall_scenery_geometry_meshes_11_fields_2(security_hall_scenery_geometry_materials_47, security_hall_scenery_geometry_meshes_11_3_display_list) },
+    { security_hall_scenery_geometry_meshes_11_fields_3(security_hall_scenery_geometry_materials_48, security_hall_scenery_geometry_meshes_11_4_display_list) },
+    { security_hall_scenery_geometry_meshes_11_fields_4(security_hall_scenery_geometry_materials_49, security_hall_scenery_geometry_meshes_11_5_display_list) },
+    { security_hall_scenery_geometry_meshes_11_fields_5(security_hall_scenery_geometry_materials_50, security_hall_scenery_geometry_meshes_11_6_display_list) },
+    { security_hall_scenery_geometry_meshes_11_fields_6(security_hall_scenery_geometry_materials_51, security_hall_scenery_geometry_meshes_11_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_11_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_11_model.inc"
+    security_hall_scenery_geometry_object_11_model_fields_0(security_hall_scenery_geometry_object_11_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_11, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_11 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_11.inc"
+    security_hall_scenery_geometry_object_11_fields_0(&security_hall_scenery_geometry_object_11_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_12[25] = {
+ASSET_security_hall_scenery_points_12
+};
+
+Uint32 security_hall_scenery_geometry_model_12_vertex_arrays_2_components[25] = {
+ASSET_security_hall_scenery_geometry_model_12_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_12[32] = {
+ASSET_security_hall_scenery_textures_12
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_12_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_12_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_12_vertex_arrays_fields_0(security_hall_scenery_points_12) },
+    { security_hall_scenery_geometry_model_12_vertex_arrays_fields_1(security_hall_scenery_geometry_model_12_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_12_vertex_arrays_fields_2(security_hall_scenery_textures_12) },
+    { security_hall_scenery_geometry_model_12_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_52[10] = {
+ASSET_security_hall_scenery_geometry_materials_52
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_53[1] = {
+ASSET_security_hall_scenery_geometry_materials_53
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_54[1] = {
+ASSET_security_hall_scenery_geometry_materials_54
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_55[1] = {
+ASSET_security_hall_scenery_geometry_materials_55
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_56[1] = {
+ASSET_security_hall_scenery_geometry_materials_56
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_57[1] = {
+ASSET_security_hall_scenery_geometry_materials_57
+};
+
+Uint8 security_hall_scenery_geometry_meshes_12_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_12_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_12_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_12_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_12_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_12_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_12_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_12_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_12_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_12_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_12_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_12_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_12_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_12_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_12[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_12.inc"
+    { security_hall_scenery_geometry_meshes_12_fields_0(security_hall_scenery_geometry_materials_52, security_hall_scenery_geometry_meshes_12_1_display_list) },
+    { security_hall_scenery_geometry_meshes_12_fields_1(security_hall_scenery_geometry_materials_53, security_hall_scenery_geometry_meshes_12_2_display_list) },
+    { security_hall_scenery_geometry_meshes_12_fields_2(security_hall_scenery_geometry_materials_54, security_hall_scenery_geometry_meshes_12_3_display_list) },
+    { security_hall_scenery_geometry_meshes_12_fields_3(security_hall_scenery_geometry_materials_55, security_hall_scenery_geometry_meshes_12_4_display_list) },
+    { security_hall_scenery_geometry_meshes_12_fields_4(security_hall_scenery_geometry_materials_56, security_hall_scenery_geometry_meshes_12_5_display_list) },
+    { security_hall_scenery_geometry_meshes_12_fields_5(security_hall_scenery_geometry_materials_57, security_hall_scenery_geometry_meshes_12_6_display_list) },
+    { security_hall_scenery_geometry_meshes_12_fields_6(NULL, security_hall_scenery_geometry_meshes_12_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_12 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_12.inc"
+    security_hall_scenery_geometry_model_12_fields_0(security_hall_scenery_geometry_model_12_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_12, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_12 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_12.inc"
+    security_hall_scenery_geometry_object_12_fields_0(&security_hall_scenery_geometry_model_12, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_13[112] = {
+ASSET_security_hall_scenery_points_13
+};
+
+Uint32 security_hall_scenery_geometry_model_13_vertex_arrays_2_components[112] = {
+ASSET_security_hall_scenery_geometry_model_13_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_13[210] = {
+ASSET_security_hall_scenery_textures_13
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_13_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_13_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_13_vertex_arrays_fields_0(security_hall_scenery_points_13) },
+    { security_hall_scenery_geometry_model_13_vertex_arrays_fields_1(security_hall_scenery_geometry_model_13_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_13_vertex_arrays_fields_2(security_hall_scenery_textures_13) },
+    { security_hall_scenery_geometry_model_13_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_58[10] = {
+ASSET_security_hall_scenery_geometry_materials_58
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_59[2] = {
+ASSET_security_hall_scenery_geometry_materials_59
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_60[1] = {
+ASSET_security_hall_scenery_geometry_materials_60
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_61[1] = {
+ASSET_security_hall_scenery_geometry_materials_61
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_62[1] = {
+ASSET_security_hall_scenery_geometry_materials_62
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_63[1] = {
+ASSET_security_hall_scenery_geometry_materials_63
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_64[1] = {
+ASSET_security_hall_scenery_geometry_materials_64
+};
+
+Uint8 security_hall_scenery_geometry_meshes_13_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_13_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_13_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_13_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_13_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_13_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_13_4_display_list[256] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_13_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_13_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_13_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_13_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_13_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_13_7_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_13_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_13[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_13.inc"
+    { security_hall_scenery_geometry_meshes_13_fields_0(security_hall_scenery_geometry_materials_58, security_hall_scenery_geometry_meshes_13_1_display_list) },
+    { security_hall_scenery_geometry_meshes_13_fields_1(security_hall_scenery_geometry_materials_59, security_hall_scenery_geometry_meshes_13_2_display_list) },
+    { security_hall_scenery_geometry_meshes_13_fields_2(security_hall_scenery_geometry_materials_60, security_hall_scenery_geometry_meshes_13_3_display_list) },
+    { security_hall_scenery_geometry_meshes_13_fields_3(security_hall_scenery_geometry_materials_61, security_hall_scenery_geometry_meshes_13_4_display_list) },
+    { security_hall_scenery_geometry_meshes_13_fields_4(security_hall_scenery_geometry_materials_62, security_hall_scenery_geometry_meshes_13_5_display_list) },
+    { security_hall_scenery_geometry_meshes_13_fields_5(security_hall_scenery_geometry_materials_63, security_hall_scenery_geometry_meshes_13_6_display_list) },
+    { security_hall_scenery_geometry_meshes_13_fields_6(security_hall_scenery_geometry_materials_64, security_hall_scenery_geometry_meshes_13_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_13 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_13.inc"
+    security_hall_scenery_geometry_model_13_fields_0(security_hall_scenery_geometry_model_13_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_13, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_13 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_13.inc"
+    security_hall_scenery_geometry_object_13_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_14[28] = {
+ASSET_security_hall_scenery_points_14
+};
+
+Uint32 security_hall_scenery_geometry_model_14_vertex_arrays_2_components[28] = {
+ASSET_security_hall_scenery_geometry_model_14_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_14[32] = {
+ASSET_security_hall_scenery_textures_14
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_14_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_14_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_14_vertex_arrays_fields_0(security_hall_scenery_points_14) },
+    { security_hall_scenery_geometry_model_14_vertex_arrays_fields_1(security_hall_scenery_geometry_model_14_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_14_vertex_arrays_fields_2(security_hall_scenery_textures_14) },
+    { security_hall_scenery_geometry_model_14_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_65[10] = {
+ASSET_security_hall_scenery_geometry_materials_65
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_66[1] = {
+ASSET_security_hall_scenery_geometry_materials_66
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_67[1] = {
+ASSET_security_hall_scenery_geometry_materials_67
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_68[1] = {
+ASSET_security_hall_scenery_geometry_materials_68
+};
+
+Uint8 security_hall_scenery_geometry_meshes_14_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_14_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_14_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_14_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_14_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_14_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_14_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_14_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_14[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_14.inc"
+    { security_hall_scenery_geometry_meshes_14_fields_0(security_hall_scenery_geometry_materials_65, security_hall_scenery_geometry_meshes_14_1_display_list) },
+    { security_hall_scenery_geometry_meshes_14_fields_1(security_hall_scenery_geometry_materials_66, security_hall_scenery_geometry_meshes_14_2_display_list) },
+    { security_hall_scenery_geometry_meshes_14_fields_2(security_hall_scenery_geometry_materials_67, security_hall_scenery_geometry_meshes_14_3_display_list) },
+    { security_hall_scenery_geometry_meshes_14_fields_3(security_hall_scenery_geometry_materials_68, security_hall_scenery_geometry_meshes_14_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_14 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_14.inc"
+    security_hall_scenery_geometry_model_14_fields_0(security_hall_scenery_geometry_model_14_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_14 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_14.inc"
+    security_hall_scenery_geometry_object_14_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_15[109] = {
+ASSET_security_hall_scenery_points_15
+};
+
+Uint32 security_hall_scenery_geometry_model_15_vertex_arrays_2_components[109] = {
+ASSET_security_hall_scenery_geometry_model_15_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_15[204] = {
+ASSET_security_hall_scenery_textures_15
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_15_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_15_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_15_vertex_arrays_fields_0(security_hall_scenery_points_15) },
+    { security_hall_scenery_geometry_model_15_vertex_arrays_fields_1(security_hall_scenery_geometry_model_15_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_15_vertex_arrays_fields_2(security_hall_scenery_textures_15) },
+    { security_hall_scenery_geometry_model_15_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_69[10] = {
+ASSET_security_hall_scenery_geometry_materials_69
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_70[2] = {
+ASSET_security_hall_scenery_geometry_materials_70
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_71[1] = {
+ASSET_security_hall_scenery_geometry_materials_71
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_72[1] = {
+ASSET_security_hall_scenery_geometry_materials_72
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_73[1] = {
+ASSET_security_hall_scenery_geometry_materials_73
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_74[1] = {
+ASSET_security_hall_scenery_geometry_materials_74
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_75[1] = {
+ASSET_security_hall_scenery_geometry_materials_75
+};
+
+Uint8 security_hall_scenery_geometry_meshes_15_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_15_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_15_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_15_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_15_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_15_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_15_4_display_list[256] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_15_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_15_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_15_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_15_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_15_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_15_7_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_15_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_15[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_15.inc"
+    { security_hall_scenery_geometry_meshes_15_fields_0(security_hall_scenery_geometry_materials_69, security_hall_scenery_geometry_meshes_15_1_display_list) },
+    { security_hall_scenery_geometry_meshes_15_fields_1(security_hall_scenery_geometry_materials_70, security_hall_scenery_geometry_meshes_15_2_display_list) },
+    { security_hall_scenery_geometry_meshes_15_fields_2(security_hall_scenery_geometry_materials_71, security_hall_scenery_geometry_meshes_15_3_display_list) },
+    { security_hall_scenery_geometry_meshes_15_fields_3(security_hall_scenery_geometry_materials_72, security_hall_scenery_geometry_meshes_15_4_display_list) },
+    { security_hall_scenery_geometry_meshes_15_fields_4(security_hall_scenery_geometry_materials_73, security_hall_scenery_geometry_meshes_15_5_display_list) },
+    { security_hall_scenery_geometry_meshes_15_fields_5(security_hall_scenery_geometry_materials_74, security_hall_scenery_geometry_meshes_15_6_display_list) },
+    { security_hall_scenery_geometry_meshes_15_fields_6(security_hall_scenery_geometry_materials_75, security_hall_scenery_geometry_meshes_15_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_15 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_15.inc"
+    security_hall_scenery_geometry_model_15_fields_0(security_hall_scenery_geometry_model_15_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_15, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_15 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_15.inc"
+    security_hall_scenery_geometry_object_15_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_16[14] = {
+ASSET_security_hall_scenery_points_16
+};
+
+Uint32 security_hall_scenery_geometry_model_16_vertex_arrays_2_components[14] = {
+ASSET_security_hall_scenery_geometry_model_16_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_16[16] = {
+ASSET_security_hall_scenery_textures_16
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_16_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_16_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_16_vertex_arrays_fields_0(security_hall_scenery_points_16) },
+    { security_hall_scenery_geometry_model_16_vertex_arrays_fields_1(security_hall_scenery_geometry_model_16_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_16_vertex_arrays_fields_2(security_hall_scenery_textures_16) },
+    { security_hall_scenery_geometry_model_16_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_76[10] = {
+ASSET_security_hall_scenery_geometry_materials_76
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_77[1] = {
+ASSET_security_hall_scenery_geometry_materials_77
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_78[1] = {
+ASSET_security_hall_scenery_geometry_materials_78
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_79[1] = {
+ASSET_security_hall_scenery_geometry_materials_79
+};
+
+Uint8 security_hall_scenery_geometry_meshes_16_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_16_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_16_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_16_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_16_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_16_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_16_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_16_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_16[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_16.inc"
+    { security_hall_scenery_geometry_meshes_16_fields_0(security_hall_scenery_geometry_materials_76, security_hall_scenery_geometry_meshes_16_1_display_list) },
+    { security_hall_scenery_geometry_meshes_16_fields_1(security_hall_scenery_geometry_materials_77, security_hall_scenery_geometry_meshes_16_2_display_list) },
+    { security_hall_scenery_geometry_meshes_16_fields_2(security_hall_scenery_geometry_materials_78, security_hall_scenery_geometry_meshes_16_3_display_list) },
+    { security_hall_scenery_geometry_meshes_16_fields_3(security_hall_scenery_geometry_materials_79, security_hall_scenery_geometry_meshes_16_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_16 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_16.inc"
+    security_hall_scenery_geometry_model_16_fields_0(security_hall_scenery_geometry_model_16_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_16, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_16 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_16.inc"
+    security_hall_scenery_geometry_object_16_fields_0(&security_hall_scenery_geometry_model_16, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_17[105] = {
+ASSET_security_hall_scenery_points_17
+};
+
+Uint32 security_hall_scenery_geometry_model_17_vertex_arrays_2_components[105] = {
+ASSET_security_hall_scenery_geometry_model_17_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_17[204] = {
+ASSET_security_hall_scenery_textures_17
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_17_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_17_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_17_vertex_arrays_fields_0(security_hall_scenery_points_17) },
+    { security_hall_scenery_geometry_model_17_vertex_arrays_fields_1(security_hall_scenery_geometry_model_17_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_17_vertex_arrays_fields_2(security_hall_scenery_textures_17) },
+    { security_hall_scenery_geometry_model_17_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_80[10] = {
+ASSET_security_hall_scenery_geometry_materials_80
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_81[1] = {
+ASSET_security_hall_scenery_geometry_materials_81
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_82[1] = {
+ASSET_security_hall_scenery_geometry_materials_82
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_83[1] = {
+ASSET_security_hall_scenery_geometry_materials_83
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_84[1] = {
+ASSET_security_hall_scenery_geometry_materials_84
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_85[1] = {
+ASSET_security_hall_scenery_geometry_materials_85
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_86[2] = {
+ASSET_security_hall_scenery_geometry_materials_86
+};
+
+Uint8 security_hall_scenery_geometry_meshes_17_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_17_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_17_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_17_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_17_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_17_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_17_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_17_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_17_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_17_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_17_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_17_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_17_7_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_17_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_17[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_17.inc"
+    { security_hall_scenery_geometry_meshes_17_fields_0(security_hall_scenery_geometry_materials_80, security_hall_scenery_geometry_meshes_17_1_display_list) },
+    { security_hall_scenery_geometry_meshes_17_fields_1(security_hall_scenery_geometry_materials_81, security_hall_scenery_geometry_meshes_17_2_display_list) },
+    { security_hall_scenery_geometry_meshes_17_fields_2(security_hall_scenery_geometry_materials_82, security_hall_scenery_geometry_meshes_17_3_display_list) },
+    { security_hall_scenery_geometry_meshes_17_fields_3(security_hall_scenery_geometry_materials_83, security_hall_scenery_geometry_meshes_17_4_display_list) },
+    { security_hall_scenery_geometry_meshes_17_fields_4(security_hall_scenery_geometry_materials_84, security_hall_scenery_geometry_meshes_17_5_display_list) },
+    { security_hall_scenery_geometry_meshes_17_fields_5(security_hall_scenery_geometry_materials_85, security_hall_scenery_geometry_meshes_17_6_display_list) },
+    { security_hall_scenery_geometry_meshes_17_fields_6(security_hall_scenery_geometry_materials_86, security_hall_scenery_geometry_meshes_17_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_17 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_17.inc"
+    security_hall_scenery_geometry_model_17_fields_0(security_hall_scenery_geometry_model_17_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_17, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_17 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_17.inc"
+    security_hall_scenery_geometry_object_17_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_18[44] = {
+ASSET_security_hall_scenery_points_18
+};
+
+Uint32 security_hall_scenery_geometry_object_18_model_vertex_arrays_2_components[44] = {
+ASSET_security_hall_scenery_geometry_object_18_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_18[70] = {
+ASSET_security_hall_scenery_textures_18
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_18_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_18_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_18_model_vertex_arrays_fields_0(security_hall_scenery_points_18, security_hall_scenery_geometry_object_18_model_vertex_arrays_2_components, security_hall_scenery_textures_18),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_87[10] = {
+ASSET_security_hall_scenery_geometry_materials_87
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_88[1] = {
+ASSET_security_hall_scenery_geometry_materials_88
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_89[1] = {
+ASSET_security_hall_scenery_geometry_materials_89
+};
+
+Uint8 security_hall_scenery_geometry_meshes_18_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_18_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_18_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_18_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_18_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_18_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_18_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_18_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_18[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_18.inc"
+    { security_hall_scenery_geometry_meshes_18_fields_0(security_hall_scenery_geometry_materials_87, security_hall_scenery_geometry_meshes_18_1_display_list) },
+    { security_hall_scenery_geometry_meshes_18_fields_1(security_hall_scenery_geometry_materials_88, security_hall_scenery_geometry_meshes_18_2_display_list) },
+    { security_hall_scenery_geometry_meshes_18_fields_2(security_hall_scenery_geometry_materials_89, security_hall_scenery_geometry_meshes_18_3_display_list) },
+    { security_hall_scenery_geometry_meshes_18_fields_3(NULL, security_hall_scenery_geometry_meshes_18_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_18_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_18_model.inc"
+    security_hall_scenery_geometry_object_18_model_fields_0(security_hall_scenery_geometry_object_18_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_18, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_18 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_18.inc"
+    security_hall_scenery_geometry_object_18_fields_0(&security_hall_scenery_geometry_object_18_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_19[36] = {
+ASSET_security_hall_scenery_points_19
+};
+
+Uint32 security_hall_scenery_geometry_model_19_vertex_arrays_2_components[36] = {
+ASSET_security_hall_scenery_geometry_model_19_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_19[54] = {
+ASSET_security_hall_scenery_textures_19
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_19_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_19_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_19_vertex_arrays_fields_0(security_hall_scenery_points_19) },
+    { security_hall_scenery_geometry_model_19_vertex_arrays_fields_1(security_hall_scenery_geometry_model_19_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_19_vertex_arrays_fields_2(security_hall_scenery_textures_19) },
+    { security_hall_scenery_geometry_model_19_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_90[10] = {
+ASSET_security_hall_scenery_geometry_materials_90
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_91[1] = {
+ASSET_security_hall_scenery_geometry_materials_91
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_92[1] = {
+ASSET_security_hall_scenery_geometry_materials_92
+};
+
+Uint8 security_hall_scenery_geometry_meshes_19_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_19_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_19_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_19_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_19_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_19_3_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_19[3] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_19.inc"
+    { security_hall_scenery_geometry_meshes_19_fields_0(security_hall_scenery_geometry_materials_90, security_hall_scenery_geometry_meshes_19_1_display_list) },
+    { security_hall_scenery_geometry_meshes_19_fields_1(security_hall_scenery_geometry_materials_91, security_hall_scenery_geometry_meshes_19_2_display_list) },
+    { security_hall_scenery_geometry_meshes_19_fields_2(security_hall_scenery_geometry_materials_92, security_hall_scenery_geometry_meshes_19_3_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_19 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_19.inc"
+    security_hall_scenery_geometry_model_19_fields_0(security_hall_scenery_geometry_model_19_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_19, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_19 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_19.inc"
+    security_hall_scenery_geometry_object_19_fields_0(&security_hall_scenery_geometry_model_19, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_20[15] = {
+ASSET_security_hall_scenery_points_20
+};
+
+Uint32 security_hall_scenery_geometry_object_20_model_vertex_arrays_2_components[15] = {
+ASSET_security_hall_scenery_geometry_object_20_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_20[24] = {
+ASSET_security_hall_scenery_textures_20
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_20_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_20_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_20_model_vertex_arrays_fields_0(security_hall_scenery_points_20, security_hall_scenery_geometry_object_20_model_vertex_arrays_2_components, security_hall_scenery_textures_20),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_93[10] = {
+ASSET_security_hall_scenery_geometry_materials_93
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_94[1] = {
+ASSET_security_hall_scenery_geometry_materials_94
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_95[1] = {
+ASSET_security_hall_scenery_geometry_materials_95
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_96[1] = {
+ASSET_security_hall_scenery_geometry_materials_96
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_97[1] = {
+ASSET_security_hall_scenery_geometry_materials_97
+};
+
+Uint8 security_hall_scenery_geometry_meshes_20_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_20_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_20_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_20_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_20_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_20_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_20_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_20_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_20_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_20_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_20_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_20_6_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_20[6] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_20.inc"
+    { security_hall_scenery_geometry_meshes_20_fields_0(security_hall_scenery_geometry_materials_93, security_hall_scenery_geometry_meshes_20_1_display_list) },
+    { security_hall_scenery_geometry_meshes_20_fields_1(security_hall_scenery_geometry_materials_94, security_hall_scenery_geometry_meshes_20_2_display_list) },
+    { security_hall_scenery_geometry_meshes_20_fields_2(NULL, security_hall_scenery_geometry_meshes_20_3_display_list) },
+    { security_hall_scenery_geometry_meshes_20_fields_3(security_hall_scenery_geometry_materials_95, security_hall_scenery_geometry_meshes_20_4_display_list) },
+    { security_hall_scenery_geometry_meshes_20_fields_4(security_hall_scenery_geometry_materials_96, security_hall_scenery_geometry_meshes_20_5_display_list) },
+    { security_hall_scenery_geometry_meshes_20_fields_5(security_hall_scenery_geometry_materials_97, security_hall_scenery_geometry_meshes_20_6_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_20_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_20_model.inc"
+    security_hall_scenery_geometry_object_20_model_fields_0(security_hall_scenery_geometry_object_20_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_20, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_20 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_20.inc"
+    security_hall_scenery_geometry_object_20_fields_0(&security_hall_scenery_geometry_object_20_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_21[16] = {
+ASSET_security_hall_scenery_points_21
+};
+
+Uint32 security_hall_scenery_geometry_model_21_vertex_arrays_2_components[16] = {
+ASSET_security_hall_scenery_geometry_model_21_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_21[24] = {
+ASSET_security_hall_scenery_textures_21
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_21_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_21_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_21_vertex_arrays_fields_0(security_hall_scenery_points_21) },
+    { security_hall_scenery_geometry_model_21_vertex_arrays_fields_1(security_hall_scenery_geometry_model_21_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_21_vertex_arrays_fields_2(security_hall_scenery_textures_21) },
+    { security_hall_scenery_geometry_model_21_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_98[10] = {
+ASSET_security_hall_scenery_geometry_materials_98
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_99[1] = {
+ASSET_security_hall_scenery_geometry_materials_99
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_100[1] = {
+ASSET_security_hall_scenery_geometry_materials_100
+};
+
+Uint8 security_hall_scenery_geometry_meshes_21_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_21_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_21_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_21_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_21_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_21_3_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_21[3] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_21.inc"
+    { security_hall_scenery_geometry_meshes_21_fields_0(security_hall_scenery_geometry_materials_98, security_hall_scenery_geometry_meshes_21_1_display_list) },
+    { security_hall_scenery_geometry_meshes_21_fields_1(security_hall_scenery_geometry_materials_99, security_hall_scenery_geometry_meshes_21_2_display_list) },
+    { security_hall_scenery_geometry_meshes_21_fields_2(security_hall_scenery_geometry_materials_100, security_hall_scenery_geometry_meshes_21_3_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_21 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_21.inc"
+    security_hall_scenery_geometry_model_21_fields_0(security_hall_scenery_geometry_model_21_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_21, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_21 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_21.inc"
+    security_hall_scenery_geometry_object_21_fields_0(&security_hall_scenery_geometry_model_21, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_22[9] = {
+ASSET_security_hall_scenery_points_22
+};
+
+Uint32 security_hall_scenery_geometry_model_22_vertex_arrays_2_components[9] = {
+ASSET_security_hall_scenery_geometry_model_22_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_22[12] = {
+ASSET_security_hall_scenery_textures_22
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_22_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_22_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_22_vertex_arrays_fields_0(security_hall_scenery_points_22) },
+    { security_hall_scenery_geometry_model_22_vertex_arrays_fields_1(security_hall_scenery_geometry_model_22_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_22_vertex_arrays_fields_2(security_hall_scenery_textures_22) },
+    { security_hall_scenery_geometry_model_22_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_101[10] = {
+ASSET_security_hall_scenery_geometry_materials_101
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_102[1] = {
+ASSET_security_hall_scenery_geometry_materials_102
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_103[1] = {
+ASSET_security_hall_scenery_geometry_materials_103
+};
+
+Uint8 security_hall_scenery_geometry_meshes_22_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_22_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_22_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_22_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_22_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_22_3_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_22[3] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_22.inc"
+    { security_hall_scenery_geometry_meshes_22_fields_0(security_hall_scenery_geometry_materials_101, security_hall_scenery_geometry_meshes_22_1_display_list) },
+    { security_hall_scenery_geometry_meshes_22_fields_1(security_hall_scenery_geometry_materials_102, security_hall_scenery_geometry_meshes_22_2_display_list) },
+    { security_hall_scenery_geometry_meshes_22_fields_2(security_hall_scenery_geometry_materials_103, security_hall_scenery_geometry_meshes_22_3_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_22 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_22.inc"
+    security_hall_scenery_geometry_model_22_fields_0(security_hall_scenery_geometry_model_22_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_22, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_22 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_22.inc"
+    security_hall_scenery_geometry_object_22_fields_0(&security_hall_scenery_geometry_model_22, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_23[15] = {
+ASSET_security_hall_scenery_points_23
+};
+
+Uint32 security_hall_scenery_geometry_object_23_model_vertex_arrays_2_components[15] = {
+ASSET_security_hall_scenery_geometry_object_23_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_23[24] = {
+ASSET_security_hall_scenery_textures_23
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_23_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_23_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_23_model_vertex_arrays_fields_0(security_hall_scenery_points_23, security_hall_scenery_geometry_object_23_model_vertex_arrays_2_components, security_hall_scenery_textures_23),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_104[10] = {
+ASSET_security_hall_scenery_geometry_materials_104
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_105[1] = {
+ASSET_security_hall_scenery_geometry_materials_105
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_106[1] = {
+ASSET_security_hall_scenery_geometry_materials_106
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_107[1] = {
+ASSET_security_hall_scenery_geometry_materials_107
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_108[1] = {
+ASSET_security_hall_scenery_geometry_materials_108
+};
+
+Uint8 security_hall_scenery_geometry_meshes_23_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_23_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_23_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_23_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_23_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_23_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_23_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_23_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_23_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_23_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_23_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_23_6_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_23[6] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_23.inc"
+    { security_hall_scenery_geometry_meshes_23_fields_0(security_hall_scenery_geometry_materials_104, security_hall_scenery_geometry_meshes_23_1_display_list) },
+    { security_hall_scenery_geometry_meshes_23_fields_1(security_hall_scenery_geometry_materials_105, security_hall_scenery_geometry_meshes_23_2_display_list) },
+    { security_hall_scenery_geometry_meshes_23_fields_2(NULL, security_hall_scenery_geometry_meshes_23_3_display_list) },
+    { security_hall_scenery_geometry_meshes_23_fields_3(security_hall_scenery_geometry_materials_106, security_hall_scenery_geometry_meshes_23_4_display_list) },
+    { security_hall_scenery_geometry_meshes_23_fields_4(security_hall_scenery_geometry_materials_107, security_hall_scenery_geometry_meshes_23_5_display_list) },
+    { security_hall_scenery_geometry_meshes_23_fields_5(security_hall_scenery_geometry_materials_108, security_hall_scenery_geometry_meshes_23_6_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_23_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_23_model.inc"
+    security_hall_scenery_geometry_object_23_model_fields_0(security_hall_scenery_geometry_object_23_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_23, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_23 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_23.inc"
+    security_hall_scenery_geometry_object_23_fields_0(&security_hall_scenery_geometry_object_23_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_24[25] = {
+ASSET_security_hall_scenery_points_24
+};
+
+Uint32 security_hall_scenery_geometry_model_24_vertex_arrays_2_components[25] = {
+ASSET_security_hall_scenery_geometry_model_24_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_24[32] = {
+ASSET_security_hall_scenery_textures_24
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_24_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_24_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_24_vertex_arrays_fields_0(security_hall_scenery_points_24) },
+    { security_hall_scenery_geometry_model_24_vertex_arrays_fields_1(security_hall_scenery_geometry_model_24_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_24_vertex_arrays_fields_2(security_hall_scenery_textures_24) },
+    { security_hall_scenery_geometry_model_24_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_109[10] = {
+ASSET_security_hall_scenery_geometry_materials_109
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_110[1] = {
+ASSET_security_hall_scenery_geometry_materials_110
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_111[1] = {
+ASSET_security_hall_scenery_geometry_materials_111
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_112[1] = {
+ASSET_security_hall_scenery_geometry_materials_112
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_113[1] = {
+ASSET_security_hall_scenery_geometry_materials_113
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_114[1] = {
+ASSET_security_hall_scenery_geometry_materials_114
+};
+
+Uint8 security_hall_scenery_geometry_meshes_24_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_24_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_24_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_24_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_24_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_24_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_24_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_24_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_24_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_24_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_24_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_24_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_24_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_24_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_24[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_24.inc"
+    { security_hall_scenery_geometry_meshes_24_fields_0(security_hall_scenery_geometry_materials_109, security_hall_scenery_geometry_meshes_24_1_display_list) },
+    { security_hall_scenery_geometry_meshes_24_fields_1(security_hall_scenery_geometry_materials_110, security_hall_scenery_geometry_meshes_24_2_display_list) },
+    { security_hall_scenery_geometry_meshes_24_fields_2(security_hall_scenery_geometry_materials_111, security_hall_scenery_geometry_meshes_24_3_display_list) },
+    { security_hall_scenery_geometry_meshes_24_fields_3(security_hall_scenery_geometry_materials_112, security_hall_scenery_geometry_meshes_24_4_display_list) },
+    { security_hall_scenery_geometry_meshes_24_fields_4(security_hall_scenery_geometry_materials_113, security_hall_scenery_geometry_meshes_24_5_display_list) },
+    { security_hall_scenery_geometry_meshes_24_fields_5(security_hall_scenery_geometry_materials_114, security_hall_scenery_geometry_meshes_24_6_display_list) },
+    { security_hall_scenery_geometry_meshes_24_fields_6(NULL, security_hall_scenery_geometry_meshes_24_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_24 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_24.inc"
+    security_hall_scenery_geometry_model_24_fields_0(security_hall_scenery_geometry_model_24_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_24, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_24 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_24.inc"
+    security_hall_scenery_geometry_object_24_fields_0(&security_hall_scenery_geometry_model_24, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_25[21] = {
+ASSET_security_hall_scenery_points_25
+};
+
+Uint32 security_hall_scenery_geometry_object_25_model_vertex_arrays_2_components[21] = {
+ASSET_security_hall_scenery_geometry_object_25_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_25[36] = {
+ASSET_security_hall_scenery_textures_25
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_25_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_25_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_25_model_vertex_arrays_fields_0(security_hall_scenery_points_25, security_hall_scenery_geometry_object_25_model_vertex_arrays_2_components, security_hall_scenery_textures_25),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_115[10] = {
+ASSET_security_hall_scenery_geometry_materials_115
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_116[1] = {
+ASSET_security_hall_scenery_geometry_materials_116
+};
+
+Uint8 security_hall_scenery_geometry_meshes_25_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_25_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_25_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_25_2_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_25[2] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_25.inc"
+    { security_hall_scenery_geometry_meshes_25_fields_0(security_hall_scenery_geometry_materials_115, security_hall_scenery_geometry_meshes_25_1_display_list) },
+    { security_hall_scenery_geometry_meshes_25_fields_1(security_hall_scenery_geometry_materials_116, security_hall_scenery_geometry_meshes_25_2_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_25_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_25_model.inc"
+    security_hall_scenery_geometry_object_25_model_fields_0(security_hall_scenery_geometry_object_25_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_25, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_25 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_25.inc"
+    security_hall_scenery_geometry_object_25_fields_0(&security_hall_scenery_geometry_object_25_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_26[4] = {
+ASSET_security_hall_scenery_points_26
+};
+
+Uint32 security_hall_scenery_geometry_object_26_model_vertex_arrays_2_components[4] = {
+ASSET_security_hall_scenery_geometry_object_26_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_26[4] = {
+ASSET_security_hall_scenery_textures_26
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_26_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_26_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_26_model_vertex_arrays_fields_0(security_hall_scenery_points_26, security_hall_scenery_geometry_object_26_model_vertex_arrays_2_components, security_hall_scenery_textures_26),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_117[10] = {
+ASSET_security_hall_scenery_geometry_materials_117
+};
+
+Uint8 security_hall_scenery_geometry_meshes_26_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_26_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_26[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_26.inc"
+    { security_hall_scenery_geometry_meshes_26_fields_0(security_hall_scenery_geometry_materials_117, security_hall_scenery_geometry_meshes_26_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_26_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_26_model.inc"
+    security_hall_scenery_geometry_object_26_model_fields_0(security_hall_scenery_geometry_object_26_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_26, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_26 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_26.inc"
+    security_hall_scenery_geometry_object_26_fields_0(&security_hall_scenery_geometry_object_26_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_27[4] = {
+ASSET_security_hall_scenery_points_27
+};
+
+Uint32 security_hall_scenery_geometry_object_27_model_vertex_arrays_2_components[4] = {
+ASSET_security_hall_scenery_geometry_object_27_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_27[4] = {
+ASSET_security_hall_scenery_textures_27
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_27_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_27_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_27_model_vertex_arrays_fields_0(security_hall_scenery_points_27, security_hall_scenery_geometry_object_27_model_vertex_arrays_2_components, security_hall_scenery_textures_27),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_118[10] = {
+ASSET_security_hall_scenery_geometry_materials_118
+};
+
+Uint8 security_hall_scenery_geometry_meshes_27_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_27_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_27[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_27.inc"
+    { security_hall_scenery_geometry_meshes_27_fields_0(security_hall_scenery_geometry_materials_118, security_hall_scenery_geometry_meshes_27_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_27_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_27_model.inc"
+    security_hall_scenery_geometry_object_27_model_fields_0(security_hall_scenery_geometry_object_27_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_27, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_27 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_27.inc"
+    security_hall_scenery_geometry_object_27_fields_0(&security_hall_scenery_geometry_object_27_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_28[77] = {
+ASSET_security_hall_scenery_points_28
+};
+
+Uint32 security_hall_scenery_geometry_object_28_model_vertex_arrays_2_components[77] = {
+ASSET_security_hall_scenery_geometry_object_28_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_28[136] = {
+ASSET_security_hall_scenery_textures_28
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_28_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_28_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_28_model_vertex_arrays_fields_0(security_hall_scenery_points_28, security_hall_scenery_geometry_object_28_model_vertex_arrays_2_components, security_hall_scenery_textures_28),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_119[10] = {
+ASSET_security_hall_scenery_geometry_materials_119
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_120[1] = {
+ASSET_security_hall_scenery_geometry_materials_120
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_121[1] = {
+ASSET_security_hall_scenery_geometry_materials_121
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_122[1] = {
+ASSET_security_hall_scenery_geometry_materials_122
+};
+
+Uint8 security_hall_scenery_geometry_meshes_28_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_28_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_28_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_28_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_28_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_28_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_28_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_28_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_28[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_28.inc"
+    { security_hall_scenery_geometry_meshes_28_fields_0(security_hall_scenery_geometry_materials_119, security_hall_scenery_geometry_meshes_28_1_display_list) },
+    { security_hall_scenery_geometry_meshes_28_fields_1(security_hall_scenery_geometry_materials_120, security_hall_scenery_geometry_meshes_28_2_display_list) },
+    { security_hall_scenery_geometry_meshes_28_fields_2(security_hall_scenery_geometry_materials_121, security_hall_scenery_geometry_meshes_28_3_display_list) },
+    { security_hall_scenery_geometry_meshes_28_fields_3(security_hall_scenery_geometry_materials_122, security_hall_scenery_geometry_meshes_28_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_28_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_28_model.inc"
+    security_hall_scenery_geometry_object_28_model_fields_0(security_hall_scenery_geometry_object_28_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_28, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_28 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_28.inc"
+    security_hall_scenery_geometry_object_28_fields_0(&security_hall_scenery_geometry_object_28_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_29[63] = {
+ASSET_security_hall_scenery_points_29
+};
+
+Uint32 security_hall_scenery_geometry_object_29_model_vertex_arrays_2_components[63] = {
+ASSET_security_hall_scenery_geometry_object_29_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_29[110] = {
+ASSET_security_hall_scenery_textures_29
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_29_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_29_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_29_model_vertex_arrays_fields_0(security_hall_scenery_points_29, security_hall_scenery_geometry_object_29_model_vertex_arrays_2_components, security_hall_scenery_textures_29),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_123[10] = {
+ASSET_security_hall_scenery_geometry_materials_123
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_124[1] = {
+ASSET_security_hall_scenery_geometry_materials_124
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_125[1] = {
+ASSET_security_hall_scenery_geometry_materials_125
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_126[1] = {
+ASSET_security_hall_scenery_geometry_materials_126
+};
+
+Uint8 security_hall_scenery_geometry_meshes_29_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_29_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_29_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_29_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_29_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_29_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_29_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_29_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_29[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_29.inc"
+    { security_hall_scenery_geometry_meshes_29_fields_0(security_hall_scenery_geometry_materials_123, security_hall_scenery_geometry_meshes_29_1_display_list) },
+    { security_hall_scenery_geometry_meshes_29_fields_1(security_hall_scenery_geometry_materials_124, security_hall_scenery_geometry_meshes_29_2_display_list) },
+    { security_hall_scenery_geometry_meshes_29_fields_2(security_hall_scenery_geometry_materials_125, security_hall_scenery_geometry_meshes_29_3_display_list) },
+    { security_hall_scenery_geometry_meshes_29_fields_3(security_hall_scenery_geometry_materials_126, security_hall_scenery_geometry_meshes_29_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_29_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_29_model.inc"
+    security_hall_scenery_geometry_object_29_model_fields_0(security_hall_scenery_geometry_object_29_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_29, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_29 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_29.inc"
+    security_hall_scenery_geometry_object_29_fields_0(&security_hall_scenery_geometry_object_29_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_30[54] = {
+ASSET_security_hall_scenery_points_30
+};
+
+Uint32 security_hall_scenery_geometry_object_30_model_vertex_arrays_2_components[54] = {
+ASSET_security_hall_scenery_geometry_object_30_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_30[54] = {
+ASSET_security_hall_scenery_textures_30
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_30_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_30_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_30_model_vertex_arrays_fields_0(security_hall_scenery_points_30, security_hall_scenery_geometry_object_30_model_vertex_arrays_2_components, security_hall_scenery_textures_30),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_127[10] = {
+ASSET_security_hall_scenery_geometry_materials_127
+};
+
+Uint8 security_hall_scenery_geometry_meshes_30_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_30_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_30[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_30.inc"
+    { security_hall_scenery_geometry_meshes_30_fields_0(security_hall_scenery_geometry_materials_127, security_hall_scenery_geometry_meshes_30_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_30_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_30_model.inc"
+    security_hall_scenery_geometry_object_30_model_fields_0(security_hall_scenery_geometry_object_30_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_30, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_30 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_30.inc"
+    security_hall_scenery_geometry_object_30_fields_0(&security_hall_scenery_geometry_object_30_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_31[23] = {
+ASSET_security_hall_scenery_points_31
+};
+
+Uint32 security_hall_scenery_geometry_object_31_model_vertex_arrays_2_components[23] = {
+ASSET_security_hall_scenery_geometry_object_31_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_31[38] = {
+ASSET_security_hall_scenery_textures_31
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_31_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_31_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_31_model_vertex_arrays_fields_0(security_hall_scenery_points_31, security_hall_scenery_geometry_object_31_model_vertex_arrays_2_components, security_hall_scenery_textures_31),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_128[10] = {
+ASSET_security_hall_scenery_geometry_materials_128
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_129[1] = {
+ASSET_security_hall_scenery_geometry_materials_129
+};
+
+Uint8 security_hall_scenery_geometry_meshes_31_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_31_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_31_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_31_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_31_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_31_3_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_31[3] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_31.inc"
+    { security_hall_scenery_geometry_meshes_31_fields_0(security_hall_scenery_geometry_materials_128, security_hall_scenery_geometry_meshes_31_1_display_list) },
+    { security_hall_scenery_geometry_meshes_31_fields_1(security_hall_scenery_geometry_materials_129, security_hall_scenery_geometry_meshes_31_2_display_list) },
+    { security_hall_scenery_geometry_meshes_31_fields_2(NULL, security_hall_scenery_geometry_meshes_31_3_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_31_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_31_model.inc"
+    security_hall_scenery_geometry_object_31_model_fields_0(security_hall_scenery_geometry_object_31_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_31, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_31 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_31.inc"
+    security_hall_scenery_geometry_object_31_fields_0(&security_hall_scenery_geometry_object_31_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_32[8] = {
+ASSET_security_hall_scenery_points_32
+};
+
+Uint32 security_hall_scenery_geometry_object_32_model_vertex_arrays_2_components[8] = {
+ASSET_security_hall_scenery_geometry_object_32_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_32[12] = {
+ASSET_security_hall_scenery_textures_32
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_32_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_32_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_32_model_vertex_arrays_fields_0(security_hall_scenery_points_32, security_hall_scenery_geometry_object_32_model_vertex_arrays_2_components, security_hall_scenery_textures_32),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_130[10] = {
+ASSET_security_hall_scenery_geometry_materials_130
+};
+
+Uint8 security_hall_scenery_geometry_meshes_32_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_32_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_32[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_32.inc"
+    { security_hall_scenery_geometry_meshes_32_fields_0(security_hall_scenery_geometry_materials_130, security_hall_scenery_geometry_meshes_32_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_32_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_32_model.inc"
+    security_hall_scenery_geometry_object_32_model_fields_0(security_hall_scenery_geometry_object_32_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_32, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_32 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_32.inc"
+    security_hall_scenery_geometry_object_32_fields_0(&security_hall_scenery_geometry_object_32_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_33[12] = {
+ASSET_security_hall_scenery_points_33
+};
+
+Uint32 security_hall_scenery_geometry_object_33_model_vertex_arrays_2_components[12] = {
+ASSET_security_hall_scenery_geometry_object_33_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_33[30] = {
+ASSET_security_hall_scenery_textures_33
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_33_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_33_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_33_model_vertex_arrays_fields_0(security_hall_scenery_points_33, security_hall_scenery_geometry_object_33_model_vertex_arrays_2_components, security_hall_scenery_textures_33),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_131[10] = {
+ASSET_security_hall_scenery_geometry_materials_131
+};
+
+Uint8 security_hall_scenery_geometry_meshes_33_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_33_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_33[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_33.inc"
+    { security_hall_scenery_geometry_meshes_33_fields_0(security_hall_scenery_geometry_materials_131, security_hall_scenery_geometry_meshes_33_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_33_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_33_model.inc"
+    security_hall_scenery_geometry_object_33_model_fields_0(security_hall_scenery_geometry_object_33_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_33, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_33 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_33.inc"
+    security_hall_scenery_geometry_object_33_fields_0(&security_hall_scenery_geometry_object_33_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_34[12] = {
+ASSET_security_hall_scenery_points_34
+};
+
+Uint32 security_hall_scenery_geometry_object_34_model_vertex_arrays_2_components[12] = {
+ASSET_security_hall_scenery_geometry_object_34_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_34[30] = {
+ASSET_security_hall_scenery_textures_34
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_34_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_34_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_34_model_vertex_arrays_fields_0(security_hall_scenery_points_34, security_hall_scenery_geometry_object_34_model_vertex_arrays_2_components, security_hall_scenery_textures_34),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_132[10] = {
+ASSET_security_hall_scenery_geometry_materials_132
+};
+
+Uint8 security_hall_scenery_geometry_meshes_34_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_34_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_34[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_34.inc"
+    { security_hall_scenery_geometry_meshes_34_fields_0(security_hall_scenery_geometry_materials_132, security_hall_scenery_geometry_meshes_34_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_34_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_34_model.inc"
+    security_hall_scenery_geometry_object_34_model_fields_0(security_hall_scenery_geometry_object_34_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_34, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_34 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_34.inc"
+    security_hall_scenery_geometry_object_34_fields_0(&security_hall_scenery_geometry_object_34_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_35[54] = {
+ASSET_security_hall_scenery_points_35
+};
+
+Uint32 security_hall_scenery_geometry_model_35_vertex_arrays_2_components[54] = {
+ASSET_security_hall_scenery_geometry_model_35_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_35[56] = {
+ASSET_security_hall_scenery_textures_35
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_35_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_35_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_35_vertex_arrays_fields_0(security_hall_scenery_points_35) },
+    { security_hall_scenery_geometry_model_35_vertex_arrays_fields_1(security_hall_scenery_geometry_model_35_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_35_vertex_arrays_fields_2(security_hall_scenery_textures_35) },
+    { security_hall_scenery_geometry_model_35_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_133[10] = {
+ASSET_security_hall_scenery_geometry_materials_133
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_134[1] = {
+ASSET_security_hall_scenery_geometry_materials_134
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_135[1] = {
+ASSET_security_hall_scenery_geometry_materials_135
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_136[1] = {
+ASSET_security_hall_scenery_geometry_materials_136
+};
+
+Uint8 security_hall_scenery_geometry_meshes_35_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_35_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_35_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_35_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_35_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_35_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_35_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_35_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_35[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_35.inc"
+    { security_hall_scenery_geometry_meshes_35_fields_0(security_hall_scenery_geometry_materials_133, security_hall_scenery_geometry_meshes_35_1_display_list) },
+    { security_hall_scenery_geometry_meshes_35_fields_1(security_hall_scenery_geometry_materials_134, security_hall_scenery_geometry_meshes_35_2_display_list) },
+    { security_hall_scenery_geometry_meshes_35_fields_2(security_hall_scenery_geometry_materials_135, security_hall_scenery_geometry_meshes_35_3_display_list) },
+    { security_hall_scenery_geometry_meshes_35_fields_3(security_hall_scenery_geometry_materials_136, security_hall_scenery_geometry_meshes_35_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_35 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_35.inc"
+    security_hall_scenery_geometry_model_35_fields_0(security_hall_scenery_geometry_model_35_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_35, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_35 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_35.inc"
+    security_hall_scenery_geometry_object_35_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_36[192] = {
+ASSET_security_hall_scenery_points_36
+};
+
+Uint32 security_hall_scenery_geometry_object_36_model_vertex_arrays_2_components[192] = {
+ASSET_security_hall_scenery_geometry_object_36_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_36[358] = {
+ASSET_security_hall_scenery_textures_36
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_36_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_36_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_36_model_vertex_arrays_fields_0(security_hall_scenery_points_36, security_hall_scenery_geometry_object_36_model_vertex_arrays_2_components, security_hall_scenery_textures_36),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_137[10] = {
+ASSET_security_hall_scenery_geometry_materials_137
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_138[1] = {
+ASSET_security_hall_scenery_geometry_materials_138
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_139[1] = {
+ASSET_security_hall_scenery_geometry_materials_139
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_140[2] = {
+ASSET_security_hall_scenery_geometry_materials_140
+};
+
+Uint8 security_hall_scenery_geometry_meshes_36_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_36_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_36_2_display_list[416] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_36_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_36_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_36_3_display_list
+};
+
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+Uint8 security_hall_scenery_geometry_meshes_36_4_display_list[640] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_36_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_36[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_36.inc"
+    { security_hall_scenery_geometry_meshes_36_fields_0(security_hall_scenery_geometry_materials_137, security_hall_scenery_geometry_meshes_36_1_display_list) },
+    { security_hall_scenery_geometry_meshes_36_fields_1(security_hall_scenery_geometry_materials_138, security_hall_scenery_geometry_meshes_36_2_display_list) },
+    { security_hall_scenery_geometry_meshes_36_fields_2(security_hall_scenery_geometry_materials_139, security_hall_scenery_geometry_meshes_36_3_display_list) },
+    { security_hall_scenery_geometry_meshes_36_fields_3(security_hall_scenery_geometry_materials_140, security_hall_scenery_geometry_meshes_36_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_36_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_36_model.inc"
+    security_hall_scenery_geometry_object_36_model_fields_0(security_hall_scenery_geometry_object_36_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_36, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_36 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_36.inc"
+    security_hall_scenery_geometry_object_36_fields_0(&security_hall_scenery_geometry_object_36_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_37[26] = {
+ASSET_security_hall_scenery_points_37
+};
+
+Uint32 security_hall_scenery_geometry_model_37_vertex_arrays_2_components[26] = {
+ASSET_security_hall_scenery_geometry_model_37_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_37[48] = {
+ASSET_security_hall_scenery_textures_37
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_37_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_37_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_37_vertex_arrays_fields_0(security_hall_scenery_points_37) },
+    { security_hall_scenery_geometry_model_37_vertex_arrays_fields_1(security_hall_scenery_geometry_model_37_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_37_vertex_arrays_fields_2(security_hall_scenery_textures_37) },
+    { security_hall_scenery_geometry_model_37_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_141[10] = {
+ASSET_security_hall_scenery_geometry_materials_141
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_142[1] = {
+ASSET_security_hall_scenery_geometry_materials_142
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_143[1] = {
+ASSET_security_hall_scenery_geometry_materials_143
+};
+
+Uint8 security_hall_scenery_geometry_meshes_37_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_37_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_37_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_37_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_37_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_37_3_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_37[3] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_37.inc"
+    { security_hall_scenery_geometry_meshes_37_fields_0(security_hall_scenery_geometry_materials_141, security_hall_scenery_geometry_meshes_37_1_display_list) },
+    { security_hall_scenery_geometry_meshes_37_fields_1(security_hall_scenery_geometry_materials_142, security_hall_scenery_geometry_meshes_37_2_display_list) },
+    { security_hall_scenery_geometry_meshes_37_fields_2(security_hall_scenery_geometry_materials_143, security_hall_scenery_geometry_meshes_37_3_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_37 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_37.inc"
+    security_hall_scenery_geometry_model_37_fields_0(security_hall_scenery_geometry_model_37_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_37, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_37 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_37.inc"
+    security_hall_scenery_geometry_object_37_fields_0(&security_hall_scenery_geometry_model_37, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_38[82] = {
+ASSET_security_hall_scenery_points_38
+};
+
+Uint32 security_hall_scenery_geometry_model_38_vertex_arrays_2_components[82] = {
+ASSET_security_hall_scenery_geometry_model_38_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_38[142] = {
+ASSET_security_hall_scenery_textures_38
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_38_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_38_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_38_vertex_arrays_fields_0(security_hall_scenery_points_38) },
+    { security_hall_scenery_geometry_model_38_vertex_arrays_fields_1(security_hall_scenery_geometry_model_38_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_38_vertex_arrays_fields_2(security_hall_scenery_textures_38) },
+    { security_hall_scenery_geometry_model_38_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_144[10] = {
+ASSET_security_hall_scenery_geometry_materials_144
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_145[1] = {
+ASSET_security_hall_scenery_geometry_materials_145
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_146[1] = {
+ASSET_security_hall_scenery_geometry_materials_146
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_147[1] = {
+ASSET_security_hall_scenery_geometry_materials_147
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_148[1] = {
+ASSET_security_hall_scenery_geometry_materials_148
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_149[1] = {
+ASSET_security_hall_scenery_geometry_materials_149
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_150[1] = {
+ASSET_security_hall_scenery_geometry_materials_150
+};
+
+Uint8 security_hall_scenery_geometry_meshes_38_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_38_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_38_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_38_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_38_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_38_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_38_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_38_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_38_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_38_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_38_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_38_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_38_7_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_38_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_38[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_38.inc"
+    { security_hall_scenery_geometry_meshes_38_fields_0(security_hall_scenery_geometry_materials_144, security_hall_scenery_geometry_meshes_38_1_display_list) },
+    { security_hall_scenery_geometry_meshes_38_fields_1(security_hall_scenery_geometry_materials_145, security_hall_scenery_geometry_meshes_38_2_display_list) },
+    { security_hall_scenery_geometry_meshes_38_fields_2(security_hall_scenery_geometry_materials_146, security_hall_scenery_geometry_meshes_38_3_display_list) },
+    { security_hall_scenery_geometry_meshes_38_fields_3(security_hall_scenery_geometry_materials_147, security_hall_scenery_geometry_meshes_38_4_display_list) },
+    { security_hall_scenery_geometry_meshes_38_fields_4(security_hall_scenery_geometry_materials_148, security_hall_scenery_geometry_meshes_38_5_display_list) },
+    { security_hall_scenery_geometry_meshes_38_fields_5(security_hall_scenery_geometry_materials_149, security_hall_scenery_geometry_meshes_38_6_display_list) },
+    { security_hall_scenery_geometry_meshes_38_fields_6(security_hall_scenery_geometry_materials_150, security_hall_scenery_geometry_meshes_38_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_38 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_38.inc"
+    security_hall_scenery_geometry_model_38_fields_0(security_hall_scenery_geometry_model_38_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_38, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_38 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_38.inc"
+    security_hall_scenery_geometry_object_38_fields_0(&security_hall_scenery_geometry_model_38, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_39[503] = {
+ASSET_security_hall_scenery_points_39
+};
+
+Uint32 security_hall_scenery_geometry_object_39_model_vertex_arrays_2_components[503] = {
+ASSET_security_hall_scenery_geometry_object_39_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_39[692] = {
+ASSET_security_hall_scenery_textures_39
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_39_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_39_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_39_model_vertex_arrays_fields_0(security_hall_scenery_points_39, security_hall_scenery_geometry_object_39_model_vertex_arrays_2_components, security_hall_scenery_textures_39),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_151[10] = {
+ASSET_security_hall_scenery_geometry_materials_151
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_152[1] = {
+ASSET_security_hall_scenery_geometry_materials_152
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_153[1] = {
+ASSET_security_hall_scenery_geometry_materials_153
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_154[1] = {
+ASSET_security_hall_scenery_geometry_materials_154
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_155[1] = {
+ASSET_security_hall_scenery_geometry_materials_155
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_156[2] = {
+ASSET_security_hall_scenery_geometry_materials_156
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_157[1] = {
+ASSET_security_hall_scenery_geometry_materials_157
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_158[1] = {
+ASSET_security_hall_scenery_geometry_materials_158
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_4_display_list[608] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_5_display_list[288] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_6_display_list[1696] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_7_display_list[1312] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_7_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_39_8_display_list[352] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_39_8_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_39[8] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_39.inc"
+    { security_hall_scenery_geometry_meshes_39_fields_0(security_hall_scenery_geometry_materials_151, security_hall_scenery_geometry_meshes_39_1_display_list) },
+    { security_hall_scenery_geometry_meshes_39_fields_1(security_hall_scenery_geometry_materials_152, security_hall_scenery_geometry_meshes_39_2_display_list) },
+    { security_hall_scenery_geometry_meshes_39_fields_2(security_hall_scenery_geometry_materials_153, security_hall_scenery_geometry_meshes_39_3_display_list) },
+    { security_hall_scenery_geometry_meshes_39_fields_3(security_hall_scenery_geometry_materials_154, security_hall_scenery_geometry_meshes_39_4_display_list) },
+    { security_hall_scenery_geometry_meshes_39_fields_4(security_hall_scenery_geometry_materials_155, security_hall_scenery_geometry_meshes_39_5_display_list) },
+    { security_hall_scenery_geometry_meshes_39_fields_5(security_hall_scenery_geometry_materials_156, security_hall_scenery_geometry_meshes_39_6_display_list) },
+    { security_hall_scenery_geometry_meshes_39_fields_6(security_hall_scenery_geometry_materials_157, security_hall_scenery_geometry_meshes_39_7_display_list) },
+    { security_hall_scenery_geometry_meshes_39_fields_7(security_hall_scenery_geometry_materials_158, security_hall_scenery_geometry_meshes_39_8_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_39_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_39_model.inc"
+    security_hall_scenery_geometry_object_39_model_fields_0(security_hall_scenery_geometry_object_39_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_39, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_39 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_39.inc"
+    security_hall_scenery_geometry_object_39_fields_0(&security_hall_scenery_geometry_object_39_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_40[378] = {
+ASSET_security_hall_scenery_points_40
+};
+
+Uint32 security_hall_scenery_geometry_object_40_model_vertex_arrays_2_components[378] = {
+ASSET_security_hall_scenery_geometry_object_40_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_40[620] = {
+ASSET_security_hall_scenery_textures_40
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_40_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_40_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_40_model_vertex_arrays_fields_0(security_hall_scenery_points_40, security_hall_scenery_geometry_object_40_model_vertex_arrays_2_components, security_hall_scenery_textures_40),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_159[10] = {
+ASSET_security_hall_scenery_geometry_materials_159
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_160[1] = {
+ASSET_security_hall_scenery_geometry_materials_160
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_161[1] = {
+ASSET_security_hall_scenery_geometry_materials_161
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_162[1] = {
+ASSET_security_hall_scenery_geometry_materials_162
+};
+
+Uint8 security_hall_scenery_geometry_meshes_40_1_display_list[1888] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_40_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_40_2_display_list[1728] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_40_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_40_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_40_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_40_4_display_list[320] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_40_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_40[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_40.inc"
+    { security_hall_scenery_geometry_meshes_40_fields_0(security_hall_scenery_geometry_materials_159, security_hall_scenery_geometry_meshes_40_1_display_list) },
+    { security_hall_scenery_geometry_meshes_40_fields_1(security_hall_scenery_geometry_materials_160, security_hall_scenery_geometry_meshes_40_2_display_list) },
+    { security_hall_scenery_geometry_meshes_40_fields_2(security_hall_scenery_geometry_materials_161, security_hall_scenery_geometry_meshes_40_3_display_list) },
+    { security_hall_scenery_geometry_meshes_40_fields_3(security_hall_scenery_geometry_materials_162, security_hall_scenery_geometry_meshes_40_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_40_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_40_model.inc"
+    security_hall_scenery_geometry_object_40_model_fields_0(security_hall_scenery_geometry_object_40_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_40, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_40 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_40.inc"
+    security_hall_scenery_geometry_object_40_fields_0(&security_hall_scenery_geometry_object_40_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_41[64] = {
+ASSET_security_hall_scenery_points_41
+};
+
+Uint32 security_hall_scenery_geometry_object_41_model_vertex_arrays_2_components[64] = {
+ASSET_security_hall_scenery_geometry_object_41_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_41[64] = {
+ASSET_security_hall_scenery_textures_41
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_41_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_41_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_41_model_vertex_arrays_fields_0(security_hall_scenery_points_41, security_hall_scenery_geometry_object_41_model_vertex_arrays_2_components, security_hall_scenery_textures_41),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_163[10] = {
+ASSET_security_hall_scenery_geometry_materials_163
+};
+
+Uint8 security_hall_scenery_geometry_meshes_41_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_41_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_41[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_41.inc"
+    { security_hall_scenery_geometry_meshes_41_fields_0(security_hall_scenery_geometry_materials_163, security_hall_scenery_geometry_meshes_41_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_41_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_41_model.inc"
+    security_hall_scenery_geometry_object_41_model_fields_0(security_hall_scenery_geometry_object_41_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_41, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_41 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_41.inc"
+    security_hall_scenery_geometry_object_41_fields_0(&security_hall_scenery_geometry_object_41_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_42[93] = {
+ASSET_security_hall_scenery_points_42
+};
+
+Uint32 security_hall_scenery_geometry_object_42_model_vertex_arrays_2_components[93] = {
+ASSET_security_hall_scenery_geometry_object_42_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_42[100] = {
+ASSET_security_hall_scenery_textures_42
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_42_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_42_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_42_model_vertex_arrays_fields_0(security_hall_scenery_points_42, security_hall_scenery_geometry_object_42_model_vertex_arrays_2_components, security_hall_scenery_textures_42),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_164[10] = {
+ASSET_security_hall_scenery_geometry_materials_164
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_165[1] = {
+ASSET_security_hall_scenery_geometry_materials_165
+};
+
+Uint8 security_hall_scenery_geometry_meshes_42_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_42_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_42_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_42_2_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_42[2] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_42.inc"
+    { security_hall_scenery_geometry_meshes_42_fields_0(security_hall_scenery_geometry_materials_164, security_hall_scenery_geometry_meshes_42_1_display_list) },
+    { security_hall_scenery_geometry_meshes_42_fields_1(security_hall_scenery_geometry_materials_165, security_hall_scenery_geometry_meshes_42_2_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_42_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_42_model.inc"
+    security_hall_scenery_geometry_object_42_model_fields_0(security_hall_scenery_geometry_object_42_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_42, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_42 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_42.inc"
+    security_hall_scenery_geometry_object_42_fields_0(&security_hall_scenery_geometry_object_42_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_43[34] = {
+ASSET_security_hall_scenery_points_43
+};
+
+Uint32 security_hall_scenery_geometry_object_43_model_vertex_arrays_2_components[34] = {
+ASSET_security_hall_scenery_geometry_object_43_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_43[34] = {
+ASSET_security_hall_scenery_textures_43
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_43_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_43_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_43_model_vertex_arrays_fields_0(security_hall_scenery_points_43, security_hall_scenery_geometry_object_43_model_vertex_arrays_2_components, security_hall_scenery_textures_43),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_166[10] = {
+ASSET_security_hall_scenery_geometry_materials_166
+};
+
+Uint8 security_hall_scenery_geometry_meshes_43_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_43_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_43[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_43.inc"
+    { security_hall_scenery_geometry_meshes_43_fields_0(security_hall_scenery_geometry_materials_166, security_hall_scenery_geometry_meshes_43_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_43_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_43_model.inc"
+    security_hall_scenery_geometry_object_43_model_fields_0(security_hall_scenery_geometry_object_43_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_43, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_43 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_43.inc"
+    security_hall_scenery_geometry_object_43_fields_0(&security_hall_scenery_geometry_object_43_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_44[20] = {
+ASSET_security_hall_scenery_points_44
+};
+
+Uint32 security_hall_scenery_geometry_object_44_model_vertex_arrays_2_components[20] = {
+ASSET_security_hall_scenery_geometry_object_44_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_44[20] = {
+ASSET_security_hall_scenery_textures_44
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_44_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_44_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_44_model_vertex_arrays_fields_0(security_hall_scenery_points_44, security_hall_scenery_geometry_object_44_model_vertex_arrays_2_components, security_hall_scenery_textures_44),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_167[10] = {
+ASSET_security_hall_scenery_geometry_materials_167
+};
+
+Uint8 security_hall_scenery_geometry_meshes_44_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_44_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_44[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_44.inc"
+    { security_hall_scenery_geometry_meshes_44_fields_0(security_hall_scenery_geometry_materials_167, security_hall_scenery_geometry_meshes_44_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_44_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_44_model.inc"
+    security_hall_scenery_geometry_object_44_model_fields_0(security_hall_scenery_geometry_object_44_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_44, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_44 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_44.inc"
+    security_hall_scenery_geometry_object_44_fields_0(&security_hall_scenery_geometry_object_44_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_45[34] = {
+ASSET_security_hall_scenery_points_45
+};
+
+Uint32 security_hall_scenery_geometry_object_45_model_vertex_arrays_2_components[34] = {
+ASSET_security_hall_scenery_geometry_object_45_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_45[34] = {
+ASSET_security_hall_scenery_textures_45
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_45_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_45_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_45_model_vertex_arrays_fields_0(security_hall_scenery_points_45, security_hall_scenery_geometry_object_45_model_vertex_arrays_2_components, security_hall_scenery_textures_45),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_168[10] = {
+ASSET_security_hall_scenery_geometry_materials_168
+};
+
+Uint8 security_hall_scenery_geometry_meshes_45_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_45_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_45[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_45.inc"
+    { security_hall_scenery_geometry_meshes_45_fields_0(security_hall_scenery_geometry_materials_168, security_hall_scenery_geometry_meshes_45_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_45_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_45_model.inc"
+    security_hall_scenery_geometry_object_45_model_fields_0(security_hall_scenery_geometry_object_45_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_45, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_45 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_45.inc"
+    security_hall_scenery_geometry_object_45_fields_0(&security_hall_scenery_geometry_object_45_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_46[34] = {
+ASSET_security_hall_scenery_points_46
+};
+
+Uint32 security_hall_scenery_geometry_object_46_model_vertex_arrays_2_components[34] = {
+ASSET_security_hall_scenery_geometry_object_46_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_46[34] = {
+ASSET_security_hall_scenery_textures_46
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_46_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_46_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_46_model_vertex_arrays_fields_0(security_hall_scenery_points_46, security_hall_scenery_geometry_object_46_model_vertex_arrays_2_components, security_hall_scenery_textures_46),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_169[10] = {
+ASSET_security_hall_scenery_geometry_materials_169
+};
+
+Uint8 security_hall_scenery_geometry_meshes_46_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_46_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_46[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_46.inc"
+    { security_hall_scenery_geometry_meshes_46_fields_0(security_hall_scenery_geometry_materials_169, security_hall_scenery_geometry_meshes_46_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_46_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_46_model.inc"
+    security_hall_scenery_geometry_object_46_model_fields_0(security_hall_scenery_geometry_object_46_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_46, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_46 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_46.inc"
+    security_hall_scenery_geometry_object_46_fields_0(&security_hall_scenery_geometry_object_46_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_47[105] = {
+ASSET_security_hall_scenery_points_47
+};
+
+Uint32 security_hall_scenery_geometry_object_47_model_vertex_arrays_2_components[105] = {
+ASSET_security_hall_scenery_geometry_object_47_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_47[204] = {
+ASSET_security_hall_scenery_textures_47
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_47_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_47_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_47_model_vertex_arrays_fields_0(security_hall_scenery_points_47, security_hall_scenery_geometry_object_47_model_vertex_arrays_2_components, security_hall_scenery_textures_47),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_170[10] = {
+ASSET_security_hall_scenery_geometry_materials_170
+};
+
+Uint8 security_hall_scenery_geometry_meshes_47_1_display_list[576] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_47_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_47_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_47_2_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_47[2] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_47.inc"
+    { security_hall_scenery_geometry_meshes_47_fields_0(security_hall_scenery_geometry_materials_170, security_hall_scenery_geometry_meshes_47_1_display_list) },
+    { security_hall_scenery_geometry_meshes_47_fields_1(NULL, security_hall_scenery_geometry_meshes_47_2_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_47_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_47_model.inc"
+    security_hall_scenery_geometry_object_47_model_fields_0(security_hall_scenery_geometry_object_47_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_47, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_47 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_47.inc"
+    security_hall_scenery_geometry_object_47_fields_0(&security_hall_scenery_geometry_object_47_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_48[4] = {
+ASSET_security_hall_scenery_points_48
+};
+
+Uint32 security_hall_scenery_geometry_object_48_model_vertex_arrays_2_components[4] = {
+ASSET_security_hall_scenery_geometry_object_48_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_48[4] = {
+ASSET_security_hall_scenery_textures_48
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_48_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_48_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_48_model_vertex_arrays_fields_0(security_hall_scenery_points_48, security_hall_scenery_geometry_object_48_model_vertex_arrays_2_components, security_hall_scenery_textures_48),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_171[10] = {
+ASSET_security_hall_scenery_geometry_materials_171
+};
+
+Uint8 security_hall_scenery_geometry_meshes_48_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_48_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_48[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_48.inc"
+    { security_hall_scenery_geometry_meshes_48_fields_0(security_hall_scenery_geometry_materials_171, security_hall_scenery_geometry_meshes_48_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_48_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_48_model.inc"
+    security_hall_scenery_geometry_object_48_model_fields_0(security_hall_scenery_geometry_object_48_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_48, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_48 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_48.inc"
+    security_hall_scenery_geometry_object_48_fields_0(&security_hall_scenery_geometry_object_48_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_49[4] = {
+ASSET_security_hall_scenery_points_49
+};
+
+Uint32 security_hall_scenery_geometry_object_49_model_vertex_arrays_2_components[4] = {
+ASSET_security_hall_scenery_geometry_object_49_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_49[4] = {
+ASSET_security_hall_scenery_textures_49
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_49_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_49_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_49_model_vertex_arrays_fields_0(security_hall_scenery_points_49, security_hall_scenery_geometry_object_49_model_vertex_arrays_2_components, security_hall_scenery_textures_49),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_172[10] = {
+ASSET_security_hall_scenery_geometry_materials_172
+};
+
+Uint8 security_hall_scenery_geometry_meshes_49_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_49_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_49[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_49.inc"
+    { security_hall_scenery_geometry_meshes_49_fields_0(security_hall_scenery_geometry_materials_172, security_hall_scenery_geometry_meshes_49_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_49_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_49_model.inc"
+    security_hall_scenery_geometry_object_49_model_fields_0(security_hall_scenery_geometry_object_49_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_49, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_49 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_49.inc"
+    security_hall_scenery_geometry_object_49_fields_0(&security_hall_scenery_geometry_object_49_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_50[8] = {
+ASSET_security_hall_scenery_points_50
+};
+
+Uint32 security_hall_scenery_geometry_model_50_vertex_arrays_2_components[8] = {
+ASSET_security_hall_scenery_geometry_model_50_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_50[12] = {
+ASSET_security_hall_scenery_textures_50
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_50_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_50_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_50_vertex_arrays_fields_0(security_hall_scenery_points_50) },
+    { security_hall_scenery_geometry_model_50_vertex_arrays_fields_1(security_hall_scenery_geometry_model_50_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_50_vertex_arrays_fields_2(security_hall_scenery_textures_50) },
+    { security_hall_scenery_geometry_model_50_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_173[10] = {
+ASSET_security_hall_scenery_geometry_materials_173
+};
+
+Uint8 security_hall_scenery_geometry_meshes_50_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_50_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_50[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_50.inc"
+    { security_hall_scenery_geometry_meshes_50_fields_0(security_hall_scenery_geometry_materials_173, security_hall_scenery_geometry_meshes_50_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_50 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_50.inc"
+    security_hall_scenery_geometry_model_50_fields_0(security_hall_scenery_geometry_model_50_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_50, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_50 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_50.inc"
+    security_hall_scenery_geometry_object_50_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_51[8] = {
+ASSET_security_hall_scenery_points_51
+};
+
+Uint32 security_hall_scenery_geometry_model_51_vertex_arrays_2_components[8] = {
+ASSET_security_hall_scenery_geometry_model_51_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_51[8] = {
+ASSET_security_hall_scenery_textures_51
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_51_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_51_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_51_vertex_arrays_fields_0(security_hall_scenery_points_51) },
+    { security_hall_scenery_geometry_model_51_vertex_arrays_fields_1(security_hall_scenery_geometry_model_51_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_51_vertex_arrays_fields_2(security_hall_scenery_textures_51) },
+    { security_hall_scenery_geometry_model_51_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_174[10] = {
+ASSET_security_hall_scenery_geometry_materials_174
+};
+
+Uint8 security_hall_scenery_geometry_meshes_51_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_51_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_51[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_51.inc"
+    { security_hall_scenery_geometry_meshes_51_fields_0(security_hall_scenery_geometry_materials_174, security_hall_scenery_geometry_meshes_51_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_51 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_51.inc"
+    security_hall_scenery_geometry_model_51_fields_0(security_hall_scenery_geometry_model_51_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_51, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_51 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_51.inc"
+    security_hall_scenery_geometry_object_51_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_52[22] = {
+ASSET_security_hall_scenery_points_52
+};
+
+Uint32 security_hall_scenery_geometry_object_52_model_vertex_arrays_2_components[22] = {
+ASSET_security_hall_scenery_geometry_object_52_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_52[32] = {
+ASSET_security_hall_scenery_textures_52
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_52_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_52_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_52_model_vertex_arrays_fields_0(security_hall_scenery_points_52, security_hall_scenery_geometry_object_52_model_vertex_arrays_2_components, security_hall_scenery_textures_52),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_175[10] = {
+ASSET_security_hall_scenery_geometry_materials_175
+};
+
+Uint8 security_hall_scenery_geometry_meshes_52_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_52_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_52_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_52_2_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_52[2] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_52.inc"
+    { security_hall_scenery_geometry_meshes_52_fields_0(security_hall_scenery_geometry_materials_175, security_hall_scenery_geometry_meshes_52_1_display_list) },
+    { security_hall_scenery_geometry_meshes_52_fields_1(NULL, security_hall_scenery_geometry_meshes_52_2_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_52_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_52_model.inc"
+    security_hall_scenery_geometry_object_52_model_fields_0(security_hall_scenery_geometry_object_52_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_52, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_52 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_52.inc"
+    security_hall_scenery_geometry_object_52_fields_0(&security_hall_scenery_geometry_object_52_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_53[12] = {
+ASSET_security_hall_scenery_points_53
+};
+
+Uint32 security_hall_scenery_geometry_model_53_vertex_arrays_2_components[12] = {
+ASSET_security_hall_scenery_geometry_model_53_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_53[14] = {
+ASSET_security_hall_scenery_textures_53
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_53_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_53_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_53_vertex_arrays_fields_0(security_hall_scenery_points_53) },
+    { security_hall_scenery_geometry_model_53_vertex_arrays_fields_1(security_hall_scenery_geometry_model_53_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_53_vertex_arrays_fields_2(security_hall_scenery_textures_53) },
+    { security_hall_scenery_geometry_model_53_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_176[10] = {
+ASSET_security_hall_scenery_geometry_materials_176
+};
+
+Uint8 security_hall_scenery_geometry_meshes_53_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_53_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_53[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_53.inc"
+    { security_hall_scenery_geometry_meshes_53_fields_0(security_hall_scenery_geometry_materials_176, security_hall_scenery_geometry_meshes_53_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_53 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_53.inc"
+    security_hall_scenery_geometry_model_53_fields_0(security_hall_scenery_geometry_model_53_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_53, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_53 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_53.inc"
+    security_hall_scenery_geometry_object_53_fields_0(&security_hall_scenery_geometry_model_53, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_54[20] = {
+ASSET_security_hall_scenery_points_54
+};
+
+Uint32 security_hall_scenery_geometry_object_54_model_vertex_arrays_2_components[20] = {
+ASSET_security_hall_scenery_geometry_object_54_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_54[48] = {
+ASSET_security_hall_scenery_textures_54
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_54_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_54_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_54_model_vertex_arrays_fields_0(security_hall_scenery_points_54, security_hall_scenery_geometry_object_54_model_vertex_arrays_2_components, security_hall_scenery_textures_54),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_177[10] = {
+ASSET_security_hall_scenery_geometry_materials_177
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_178[1] = {
+ASSET_security_hall_scenery_geometry_materials_178
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_179[1] = {
+ASSET_security_hall_scenery_geometry_materials_179
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_180[1] = {
+ASSET_security_hall_scenery_geometry_materials_180
+};
+
+Uint8 security_hall_scenery_geometry_meshes_54_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_54_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_54_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_54_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_54_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_54_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_54_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_54_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_54_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_54_5_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_54[5] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_54.inc"
+    { security_hall_scenery_geometry_meshes_54_fields_0(security_hall_scenery_geometry_materials_177, security_hall_scenery_geometry_meshes_54_1_display_list) },
+    { security_hall_scenery_geometry_meshes_54_fields_1(security_hall_scenery_geometry_materials_178, security_hall_scenery_geometry_meshes_54_2_display_list) },
+    { security_hall_scenery_geometry_meshes_54_fields_2(security_hall_scenery_geometry_materials_179, security_hall_scenery_geometry_meshes_54_3_display_list) },
+    { security_hall_scenery_geometry_meshes_54_fields_3(security_hall_scenery_geometry_materials_180, security_hall_scenery_geometry_meshes_54_4_display_list) },
+    { security_hall_scenery_geometry_meshes_54_fields_4(NULL, security_hall_scenery_geometry_meshes_54_5_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_54_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_54_model.inc"
+    security_hall_scenery_geometry_object_54_model_fields_0(security_hall_scenery_geometry_object_54_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_54, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_54 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_54.inc"
+    security_hall_scenery_geometry_object_54_fields_0(&security_hall_scenery_geometry_object_54_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_55[16] = {
+ASSET_security_hall_scenery_points_55
+};
+
+Uint32 security_hall_scenery_geometry_object_55_model_vertex_arrays_2_components[16] = {
+ASSET_security_hall_scenery_geometry_object_55_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_55[24] = {
+ASSET_security_hall_scenery_textures_55
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_55_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_55_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_55_model_vertex_arrays_fields_0(security_hall_scenery_points_55, security_hall_scenery_geometry_object_55_model_vertex_arrays_2_components, security_hall_scenery_textures_55),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_181[10] = {
+ASSET_security_hall_scenery_geometry_materials_181
+};
+
+Uint8 security_hall_scenery_geometry_meshes_55_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_55_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_55[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_55.inc"
+    { security_hall_scenery_geometry_meshes_55_fields_0(security_hall_scenery_geometry_materials_181, security_hall_scenery_geometry_meshes_55_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_55_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_55_model.inc"
+    security_hall_scenery_geometry_object_55_model_fields_0(security_hall_scenery_geometry_object_55_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_55, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_55 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_55.inc"
+    security_hall_scenery_geometry_object_55_fields_0(&security_hall_scenery_geometry_object_55_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_56[242] = {
+ASSET_security_hall_scenery_points_56
+};
+
+Uint32 security_hall_scenery_geometry_model_56_vertex_arrays_2_components[242] = {
+ASSET_security_hall_scenery_geometry_model_56_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_56[333] = {
+ASSET_security_hall_scenery_textures_56
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_56_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_56_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_56_vertex_arrays_fields_0(security_hall_scenery_points_56) },
+    { security_hall_scenery_geometry_model_56_vertex_arrays_fields_1(security_hall_scenery_geometry_model_56_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_56_vertex_arrays_fields_2(security_hall_scenery_textures_56) },
+    { security_hall_scenery_geometry_model_56_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_182[10] = {
+ASSET_security_hall_scenery_geometry_materials_182
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_183[1] = {
+ASSET_security_hall_scenery_geometry_materials_183
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_184[1] = {
+ASSET_security_hall_scenery_geometry_materials_184
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_185[1] = {
+ASSET_security_hall_scenery_geometry_materials_185
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_186[2] = {
+ASSET_security_hall_scenery_geometry_materials_186
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_187[1] = {
+ASSET_security_hall_scenery_geometry_materials_187
+};
+
+Uint8 security_hall_scenery_geometry_meshes_56_1_display_list[288] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_56_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_56_2_display_list[416] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_56_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_56_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_56_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_56_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_56_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_56_5_display_list[480] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_56_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_56_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_56_6_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_56[6] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_56.inc"
+    { security_hall_scenery_geometry_meshes_56_fields_0(security_hall_scenery_geometry_materials_182, security_hall_scenery_geometry_meshes_56_1_display_list) },
+    { security_hall_scenery_geometry_meshes_56_fields_1(security_hall_scenery_geometry_materials_183, security_hall_scenery_geometry_meshes_56_2_display_list) },
+    { security_hall_scenery_geometry_meshes_56_fields_2(security_hall_scenery_geometry_materials_184, security_hall_scenery_geometry_meshes_56_3_display_list) },
+    { security_hall_scenery_geometry_meshes_56_fields_3(security_hall_scenery_geometry_materials_185, security_hall_scenery_geometry_meshes_56_4_display_list) },
+    { security_hall_scenery_geometry_meshes_56_fields_4(security_hall_scenery_geometry_materials_186, security_hall_scenery_geometry_meshes_56_5_display_list) },
+    { security_hall_scenery_geometry_meshes_56_fields_5(security_hall_scenery_geometry_materials_187, security_hall_scenery_geometry_meshes_56_6_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_56 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_56.inc"
+    security_hall_scenery_geometry_model_56_fields_0(security_hall_scenery_geometry_model_56_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_56, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_56 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_56.inc"
+    security_hall_scenery_geometry_object_56_fields_0(&security_hall_scenery_geometry_model_56, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_57[110] = {
+ASSET_security_hall_scenery_points_57
+};
+
+Uint32 security_hall_scenery_geometry_model_57_vertex_arrays_2_components[110] = {
+ASSET_security_hall_scenery_geometry_model_57_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_57[158] = {
+ASSET_security_hall_scenery_textures_57
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_57_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_57_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_57_vertex_arrays_fields_0(security_hall_scenery_points_57) },
+    { security_hall_scenery_geometry_model_57_vertex_arrays_fields_1(security_hall_scenery_geometry_model_57_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_57_vertex_arrays_fields_2(security_hall_scenery_textures_57) },
+    { security_hall_scenery_geometry_model_57_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_188[10] = {
+ASSET_security_hall_scenery_geometry_materials_188
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_189[1] = {
+ASSET_security_hall_scenery_geometry_materials_189
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_190[1] = {
+ASSET_security_hall_scenery_geometry_materials_190
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_191[1] = {
+ASSET_security_hall_scenery_geometry_materials_191
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_192[1] = {
+ASSET_security_hall_scenery_geometry_materials_192
+};
+
+Uint8 security_hall_scenery_geometry_meshes_57_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_57_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_57_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_57_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_57_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_57_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_57_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_57_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_57_5_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_57_5_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_57[5] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_57.inc"
+    { security_hall_scenery_geometry_meshes_57_fields_0(security_hall_scenery_geometry_materials_188, security_hall_scenery_geometry_meshes_57_1_display_list) },
+    { security_hall_scenery_geometry_meshes_57_fields_1(security_hall_scenery_geometry_materials_189, security_hall_scenery_geometry_meshes_57_2_display_list) },
+    { security_hall_scenery_geometry_meshes_57_fields_2(security_hall_scenery_geometry_materials_190, security_hall_scenery_geometry_meshes_57_3_display_list) },
+    { security_hall_scenery_geometry_meshes_57_fields_3(security_hall_scenery_geometry_materials_191, security_hall_scenery_geometry_meshes_57_4_display_list) },
+    { security_hall_scenery_geometry_meshes_57_fields_4(security_hall_scenery_geometry_materials_192, security_hall_scenery_geometry_meshes_57_5_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_57 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_57.inc"
+    security_hall_scenery_geometry_model_57_fields_0(security_hall_scenery_geometry_model_57_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_57, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_57 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_57.inc"
+    security_hall_scenery_geometry_object_57_fields_0(&security_hall_scenery_geometry_model_57, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_58[94] = {
+ASSET_security_hall_scenery_points_58
+};
+
+Uint32 security_hall_scenery_geometry_model_58_vertex_arrays_2_components[94] = {
+ASSET_security_hall_scenery_geometry_model_58_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_58[128] = {
+ASSET_security_hall_scenery_textures_58
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_58_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_58_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_58_vertex_arrays_fields_0(security_hall_scenery_points_58) },
+    { security_hall_scenery_geometry_model_58_vertex_arrays_fields_1(security_hall_scenery_geometry_model_58_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_58_vertex_arrays_fields_2(security_hall_scenery_textures_58) },
+    { security_hall_scenery_geometry_model_58_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_193[10] = {
+ASSET_security_hall_scenery_geometry_materials_193
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_194[1] = {
+ASSET_security_hall_scenery_geometry_materials_194
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_195[1] = {
+ASSET_security_hall_scenery_geometry_materials_195
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_196[1] = {
+ASSET_security_hall_scenery_geometry_materials_196
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_197[1] = {
+ASSET_security_hall_scenery_geometry_materials_197
+};
+
+Uint8 security_hall_scenery_geometry_meshes_58_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_58_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_58_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_58_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_58_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_58_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_58_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_58_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_58_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_58_5_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_58[5] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_58.inc"
+    { security_hall_scenery_geometry_meshes_58_fields_0(security_hall_scenery_geometry_materials_193, security_hall_scenery_geometry_meshes_58_1_display_list) },
+    { security_hall_scenery_geometry_meshes_58_fields_1(security_hall_scenery_geometry_materials_194, security_hall_scenery_geometry_meshes_58_2_display_list) },
+    { security_hall_scenery_geometry_meshes_58_fields_2(security_hall_scenery_geometry_materials_195, security_hall_scenery_geometry_meshes_58_3_display_list) },
+    { security_hall_scenery_geometry_meshes_58_fields_3(security_hall_scenery_geometry_materials_196, security_hall_scenery_geometry_meshes_58_4_display_list) },
+    { security_hall_scenery_geometry_meshes_58_fields_4(security_hall_scenery_geometry_materials_197, security_hall_scenery_geometry_meshes_58_5_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_58 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_58.inc"
+    security_hall_scenery_geometry_model_58_fields_0(security_hall_scenery_geometry_model_58_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_58, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_58 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_58.inc"
+    security_hall_scenery_geometry_object_58_fields_0(&security_hall_scenery_geometry_model_58, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_59[351] = {
+ASSET_security_hall_scenery_points_59
+};
+
+Uint32 security_hall_scenery_geometry_model_59_vertex_arrays_2_components[351] = {
+ASSET_security_hall_scenery_geometry_model_59_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_59[360] = {
+ASSET_security_hall_scenery_textures_59
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_59_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_59_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_59_vertex_arrays_fields_0(security_hall_scenery_points_59) },
+    { security_hall_scenery_geometry_model_59_vertex_arrays_fields_1(security_hall_scenery_geometry_model_59_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_59_vertex_arrays_fields_2(security_hall_scenery_textures_59) },
+    { security_hall_scenery_geometry_model_59_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_198[10] = {
+ASSET_security_hall_scenery_geometry_materials_198
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_199[1] = {
+ASSET_security_hall_scenery_geometry_materials_199
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_200[1] = {
+ASSET_security_hall_scenery_geometry_materials_200
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_201[1] = {
+ASSET_security_hall_scenery_geometry_materials_201
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_202[1] = {
+ASSET_security_hall_scenery_geometry_materials_202
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_203[2] = {
+ASSET_security_hall_scenery_geometry_materials_203
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_204[1] = {
+ASSET_security_hall_scenery_geometry_materials_204
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_205[1] = {
+ASSET_security_hall_scenery_geometry_materials_205
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_5_display_list[544] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_6_display_list[640] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_7_display_list[672] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_7_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_59_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_59_8_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_59[8] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_59.inc"
+    { security_hall_scenery_geometry_meshes_59_fields_0(security_hall_scenery_geometry_materials_198, security_hall_scenery_geometry_meshes_59_1_display_list) },
+    { security_hall_scenery_geometry_meshes_59_fields_1(security_hall_scenery_geometry_materials_199, security_hall_scenery_geometry_meshes_59_2_display_list) },
+    { security_hall_scenery_geometry_meshes_59_fields_2(security_hall_scenery_geometry_materials_200, security_hall_scenery_geometry_meshes_59_3_display_list) },
+    { security_hall_scenery_geometry_meshes_59_fields_3(security_hall_scenery_geometry_materials_201, security_hall_scenery_geometry_meshes_59_4_display_list) },
+    { security_hall_scenery_geometry_meshes_59_fields_4(security_hall_scenery_geometry_materials_202, security_hall_scenery_geometry_meshes_59_5_display_list) },
+    { security_hall_scenery_geometry_meshes_59_fields_5(security_hall_scenery_geometry_materials_203, security_hall_scenery_geometry_meshes_59_6_display_list) },
+    { security_hall_scenery_geometry_meshes_59_fields_6(security_hall_scenery_geometry_materials_204, security_hall_scenery_geometry_meshes_59_7_display_list) },
+    { security_hall_scenery_geometry_meshes_59_fields_7(security_hall_scenery_geometry_materials_205, security_hall_scenery_geometry_meshes_59_8_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_59 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_59.inc"
+    security_hall_scenery_geometry_model_59_fields_0(security_hall_scenery_geometry_model_59_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_59, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_59 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_59.inc"
+    security_hall_scenery_geometry_object_59_fields_0(&security_hall_scenery_geometry_model_59, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_60[331] = {
+ASSET_security_hall_scenery_points_60
+};
+
+Uint32 security_hall_scenery_geometry_model_60_vertex_arrays_2_components[331] = {
+ASSET_security_hall_scenery_geometry_model_60_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_60[382] = {
+ASSET_security_hall_scenery_textures_60
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_60_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_60_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_60_vertex_arrays_fields_0(security_hall_scenery_points_60) },
+    { security_hall_scenery_geometry_model_60_vertex_arrays_fields_1(security_hall_scenery_geometry_model_60_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_60_vertex_arrays_fields_2(security_hall_scenery_textures_60) },
+    { security_hall_scenery_geometry_model_60_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_206[10] = {
+ASSET_security_hall_scenery_geometry_materials_206
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_207[1] = {
+ASSET_security_hall_scenery_geometry_materials_207
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_208[1] = {
+ASSET_security_hall_scenery_geometry_materials_208
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_209[1] = {
+ASSET_security_hall_scenery_geometry_materials_209
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_210[1] = {
+ASSET_security_hall_scenery_geometry_materials_210
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_211[2] = {
+ASSET_security_hall_scenery_geometry_materials_211
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_212[1] = {
+ASSET_security_hall_scenery_geometry_materials_212
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_213[1] = {
+ASSET_security_hall_scenery_geometry_materials_213
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_1_display_list[480] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_5_display_list[736] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_6_display_list[896] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_7_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_7_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_60_8_display_list[128] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_60_8_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_60[8] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_60.inc"
+    { security_hall_scenery_geometry_meshes_60_fields_0(security_hall_scenery_geometry_materials_206, security_hall_scenery_geometry_meshes_60_1_display_list) },
+    { security_hall_scenery_geometry_meshes_60_fields_1(security_hall_scenery_geometry_materials_207, security_hall_scenery_geometry_meshes_60_2_display_list) },
+    { security_hall_scenery_geometry_meshes_60_fields_2(security_hall_scenery_geometry_materials_208, security_hall_scenery_geometry_meshes_60_3_display_list) },
+    { security_hall_scenery_geometry_meshes_60_fields_3(security_hall_scenery_geometry_materials_209, security_hall_scenery_geometry_meshes_60_4_display_list) },
+    { security_hall_scenery_geometry_meshes_60_fields_4(security_hall_scenery_geometry_materials_210, security_hall_scenery_geometry_meshes_60_5_display_list) },
+    { security_hall_scenery_geometry_meshes_60_fields_5(security_hall_scenery_geometry_materials_211, security_hall_scenery_geometry_meshes_60_6_display_list) },
+    { security_hall_scenery_geometry_meshes_60_fields_6(security_hall_scenery_geometry_materials_212, security_hall_scenery_geometry_meshes_60_7_display_list) },
+    { security_hall_scenery_geometry_meshes_60_fields_7(security_hall_scenery_geometry_materials_213, security_hall_scenery_geometry_meshes_60_8_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_60 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_60.inc"
+    security_hall_scenery_geometry_model_60_fields_0(security_hall_scenery_geometry_model_60_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_60, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_60 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_60.inc"
+    security_hall_scenery_geometry_object_60_fields_0(&security_hall_scenery_geometry_model_60, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_61[44] = {
+ASSET_security_hall_scenery_points_61
+};
+
+Uint32 security_hall_scenery_geometry_model_61_vertex_arrays_2_components[44] = {
+ASSET_security_hall_scenery_geometry_model_61_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_61[44] = {
+ASSET_security_hall_scenery_textures_61
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_61_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_61_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_61_vertex_arrays_fields_0(security_hall_scenery_points_61) },
+    { security_hall_scenery_geometry_model_61_vertex_arrays_fields_1(security_hall_scenery_geometry_model_61_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_61_vertex_arrays_fields_2(security_hall_scenery_textures_61) },
+    { security_hall_scenery_geometry_model_61_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_214[10] = {
+ASSET_security_hall_scenery_geometry_materials_214
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_215[1] = {
+ASSET_security_hall_scenery_geometry_materials_215
+};
+
+Uint8 security_hall_scenery_geometry_meshes_61_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_61_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_61_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_61_2_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_61[2] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_61.inc"
+    { security_hall_scenery_geometry_meshes_61_fields_0(security_hall_scenery_geometry_materials_214, security_hall_scenery_geometry_meshes_61_1_display_list) },
+    { security_hall_scenery_geometry_meshes_61_fields_1(security_hall_scenery_geometry_materials_215, security_hall_scenery_geometry_meshes_61_2_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_61 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_61.inc"
+    security_hall_scenery_geometry_model_61_fields_0(security_hall_scenery_geometry_model_61_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_61, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_61 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_61.inc"
+    security_hall_scenery_geometry_object_61_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_62[32] = {
+ASSET_security_hall_scenery_points_62
+};
+
+Uint32 security_hall_scenery_geometry_model_62_vertex_arrays_2_components[32] = {
+ASSET_security_hall_scenery_geometry_model_62_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_62[32] = {
+ASSET_security_hall_scenery_textures_62
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_62_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_62_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_62_vertex_arrays_fields_0(security_hall_scenery_points_62) },
+    { security_hall_scenery_geometry_model_62_vertex_arrays_fields_1(security_hall_scenery_geometry_model_62_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_62_vertex_arrays_fields_2(security_hall_scenery_textures_62) },
+    { security_hall_scenery_geometry_model_62_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_216[10] = {
+ASSET_security_hall_scenery_geometry_materials_216
+};
+
+Uint8 security_hall_scenery_geometry_meshes_62_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_62_1_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_62[1] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_62.inc"
+    { security_hall_scenery_geometry_meshes_62_fields_0(security_hall_scenery_geometry_materials_216, security_hall_scenery_geometry_meshes_62_1_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_62 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_62.inc"
+    security_hall_scenery_geometry_model_62_fields_0(security_hall_scenery_geometry_model_62_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_62, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_62 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_62.inc"
+    security_hall_scenery_geometry_object_62_fields_0(&security_hall_scenery_geometry_model_62, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_63[97] = {
+ASSET_security_hall_scenery_points_63
+};
+
+Uint32 security_hall_scenery_geometry_object_63_model_vertex_arrays_2_components[97] = {
+ASSET_security_hall_scenery_geometry_object_63_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_63[150] = {
+ASSET_security_hall_scenery_textures_63
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_63_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_63_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_63_model_vertex_arrays_fields_0(security_hall_scenery_points_63, security_hall_scenery_geometry_object_63_model_vertex_arrays_2_components, security_hall_scenery_textures_63),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_217[10] = {
+ASSET_security_hall_scenery_geometry_materials_217
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_218[1] = {
+ASSET_security_hall_scenery_geometry_materials_218
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_219[1] = {
+ASSET_security_hall_scenery_geometry_materials_219
+};
+
+Uint8 security_hall_scenery_geometry_meshes_63_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_63_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_63_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_63_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_63_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_63_3_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_63[3] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_63.inc"
+    { security_hall_scenery_geometry_meshes_63_fields_0(security_hall_scenery_geometry_materials_217, security_hall_scenery_geometry_meshes_63_1_display_list) },
+    { security_hall_scenery_geometry_meshes_63_fields_1(security_hall_scenery_geometry_materials_218, security_hall_scenery_geometry_meshes_63_2_display_list) },
+    { security_hall_scenery_geometry_meshes_63_fields_2(security_hall_scenery_geometry_materials_219, security_hall_scenery_geometry_meshes_63_3_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_63_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_63_model.inc"
+    security_hall_scenery_geometry_object_63_model_fields_0(security_hall_scenery_geometry_object_63_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_63, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_63 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_63.inc"
+    security_hall_scenery_geometry_object_63_fields_0(&security_hall_scenery_geometry_object_63_model, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_64[192] = {
+ASSET_security_hall_scenery_points_64
+};
+
+Uint32 security_hall_scenery_geometry_model_64_vertex_arrays_2_components[192] = {
+ASSET_security_hall_scenery_geometry_model_64_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_64[192] = {
+ASSET_security_hall_scenery_textures_64
+};
+
+GJS_ARRAY security_hall_scenery_geometry_model_64_vertex_arrays[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_64_vertex_arrays.inc"
+    { security_hall_scenery_geometry_model_64_vertex_arrays_fields_0(security_hall_scenery_points_64) },
+    { security_hall_scenery_geometry_model_64_vertex_arrays_fields_1(security_hall_scenery_geometry_model_64_vertex_arrays_2_components) },
+    { security_hall_scenery_geometry_model_64_vertex_arrays_fields_2(security_hall_scenery_textures_64) },
+    { security_hall_scenery_geometry_model_64_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_220[10] = {
+ASSET_security_hall_scenery_geometry_materials_220
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_221[1] = {
+ASSET_security_hall_scenery_geometry_materials_221
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_222[1] = {
+ASSET_security_hall_scenery_geometry_materials_222
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_223[1] = {
+ASSET_security_hall_scenery_geometry_materials_223
+};
+
+Uint8 security_hall_scenery_geometry_meshes_64_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_64_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_64_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_64_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_64_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_64_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_64_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_64_4_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_64[4] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_64.inc"
+    { security_hall_scenery_geometry_meshes_64_fields_0(security_hall_scenery_geometry_materials_220, security_hall_scenery_geometry_meshes_64_1_display_list) },
+    { security_hall_scenery_geometry_meshes_64_fields_1(security_hall_scenery_geometry_materials_221, security_hall_scenery_geometry_meshes_64_2_display_list) },
+    { security_hall_scenery_geometry_meshes_64_fields_2(security_hall_scenery_geometry_materials_222, security_hall_scenery_geometry_meshes_64_3_display_list) },
+    { security_hall_scenery_geometry_meshes_64_fields_3(security_hall_scenery_geometry_materials_223, security_hall_scenery_geometry_meshes_64_4_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_model_64 = {
+#include "assets/stg08D/security_hall_scenery_geometry_model_64.inc"
+    security_hall_scenery_geometry_model_64_fields_0(security_hall_scenery_geometry_model_64_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_64, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_64 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_64.inc"
+    security_hall_scenery_geometry_object_64_fields_0(&security_hall_scenery_geometry_model_64, NULL, NULL)
+};
+
+NJS_POINT3 security_hall_scenery_points_65[92] = {
+ASSET_security_hall_scenery_points_65
+};
+
+Uint32 security_hall_scenery_geometry_object_65_model_vertex_arrays_2_components[92] = {
+ASSET_security_hall_scenery_geometry_object_65_model_vertex_arrays_2_components
+};
+
+NJS_TEX security_hall_scenery_textures_65[124] = {
+ASSET_security_hall_scenery_textures_65
+};
+
+GJS_ARRAY security_hall_scenery_geometry_object_65_model_vertex_arrays[4] = {
+#include "assets/stg08D/security/hall_scenery_geometry_object_65_model_vertex_arrays.inc"
+    hall_scenery_geometry_object_65_model_vertex_arrays_fields_0(security_hall_scenery_points_65, security_hall_scenery_geometry_object_65_model_vertex_arrays_2_components, security_hall_scenery_textures_65),
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_224[10] = {
+ASSET_security_hall_scenery_geometry_materials_224
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_225[1] = {
+ASSET_security_hall_scenery_geometry_materials_225
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_226[1] = {
+ASSET_security_hall_scenery_geometry_materials_226
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_227[1] = {
+ASSET_security_hall_scenery_geometry_materials_227
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_228[1] = {
+ASSET_security_hall_scenery_geometry_materials_228
+};
+
+GJS_MATERIAL security_hall_scenery_geometry_materials_229[1] = {
+ASSET_security_hall_scenery_geometry_materials_229
+};
+
+Uint8 security_hall_scenery_geometry_meshes_65_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_65_1_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_65_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_65_2_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_65_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_65_3_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_65_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_65_4_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_65_5_display_list[224] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_65_5_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_65_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_65_6_display_list
+};
+
+Uint8 security_hall_scenery_geometry_meshes_65_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_security_hall_scenery_geometry_meshes_65_7_display_list
+};
+
+GJS_MESHSET security_hall_scenery_geometry_meshes_65[7] = {
+#include "assets/stg08D/security_hall_scenery_geometry_meshes_65.inc"
+    { security_hall_scenery_geometry_meshes_65_fields_0(security_hall_scenery_geometry_materials_224, security_hall_scenery_geometry_meshes_65_1_display_list) },
+    { security_hall_scenery_geometry_meshes_65_fields_1(NULL, security_hall_scenery_geometry_meshes_65_2_display_list) },
+    { security_hall_scenery_geometry_meshes_65_fields_2(security_hall_scenery_geometry_materials_225, security_hall_scenery_geometry_meshes_65_3_display_list) },
+    { security_hall_scenery_geometry_meshes_65_fields_3(security_hall_scenery_geometry_materials_226, security_hall_scenery_geometry_meshes_65_4_display_list) },
+    { security_hall_scenery_geometry_meshes_65_fields_4(security_hall_scenery_geometry_materials_227, security_hall_scenery_geometry_meshes_65_5_display_list) },
+    { security_hall_scenery_geometry_meshes_65_fields_5(security_hall_scenery_geometry_materials_228, security_hall_scenery_geometry_meshes_65_6_display_list) },
+    { security_hall_scenery_geometry_meshes_65_fields_6(security_hall_scenery_geometry_materials_229, security_hall_scenery_geometry_meshes_65_7_display_list) },
+};
+
+GJS_MODEL security_hall_scenery_geometry_object_65_model = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_65_model.inc"
+    security_hall_scenery_geometry_object_65_model_fields_0(security_hall_scenery_geometry_object_65_model_vertex_arrays, NULL, security_hall_scenery_geometry_meshes_65, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_65 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_65.inc"
+    security_hall_scenery_geometry_object_65_fields_0(&security_hall_scenery_geometry_object_65_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_1[1] = {
+ASSET_security_hall_scenery_materials_1
+};
+
+Sint16 security_hall_scenery_object_1_model_meshes_1_indices[46] = {
+ASSET_security_hall_scenery_object_1_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_1_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_1_model_meshes.inc"
+    { security_hall_scenery_object_1_model_meshes_fields_0(security_hall_scenery_object_1_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_66[34] = {
+ASSET_security_hall_scenery_points_66
+};
+
+NJS_MODEL security_hall_scenery_object_1_model = {
+#include "assets/stg08D/security_hall_scenery_object_1_model.inc"
+    security_hall_scenery_object_1_model_fields_0(security_hall_scenery_points_66, NULL, (NJS_MESHSET*)&security_hall_scenery_object_1_model_meshes, security_hall_scenery_materials_1)
+};
+
+NJS_OBJECT security_hall_scenery_object_1 = {
+#include "assets/stg08D/security_hall_scenery_object_1.inc"
+    security_hall_scenery_object_1_fields_0(&security_hall_scenery_object_1_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_2[1] = {
+ASSET_security_hall_scenery_materials_2
+};
+
+Sint16 security_hall_scenery_model_2_meshes_1_indices[34] = {
+ASSET_security_hall_scenery_model_2_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_2_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_2_meshes.inc"
+    { security_hall_scenery_model_2_meshes_fields_0(security_hall_scenery_model_2_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_67[20] = {
+ASSET_security_hall_scenery_points_67
+};
+
+NJS_MODEL security_hall_scenery_model_2 = {
+#include "assets/stg08D/security_hall_scenery_model_2.inc"
+    security_hall_scenery_model_2_fields_0(security_hall_scenery_points_67, NULL, (NJS_MESHSET*)&security_hall_scenery_model_2_meshes, security_hall_scenery_materials_2)
+};
+
+NJS_OBJECT security_hall_scenery_object_2 = {
+#include "assets/stg08D/security_hall_scenery_object_2.inc"
+    security_hall_scenery_object_2_fields_0(&security_hall_scenery_model_2, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_3[1] = {
+ASSET_security_hall_scenery_materials_3
+};
+
+Sint16 security_hall_scenery_model_3_meshes_1_indices[52] = {
+ASSET_security_hall_scenery_model_3_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_3_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_3_meshes.inc"
+    { security_hall_scenery_model_3_meshes_fields_0(security_hall_scenery_model_3_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_68[32] = {
+ASSET_security_hall_scenery_points_68
+};
+
+NJS_MODEL security_hall_scenery_model_3 = {
+#include "assets/stg08D/security_hall_scenery_model_3.inc"
+    security_hall_scenery_model_3_fields_0(security_hall_scenery_points_68, NULL, (NJS_MESHSET*)&security_hall_scenery_model_3_meshes, security_hall_scenery_materials_3)
+};
+
+NJS_OBJECT security_hall_scenery_object_3 = {
+#include "assets/stg08D/security_hall_scenery_object_3.inc"
+    security_hall_scenery_object_3_fields_0(&security_hall_scenery_model_3, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_4[1] = {
+ASSET_security_hall_scenery_materials_4
+};
+
+Sint16 security_hall_scenery_object_4_model_meshes_1_indices[36] = {
+ASSET_security_hall_scenery_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_4_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_4_model_meshes.inc"
+    { security_hall_scenery_object_4_model_meshes_fields_0(security_hall_scenery_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_69[20] = {
+ASSET_security_hall_scenery_points_69
+};
+
+NJS_MODEL security_hall_scenery_object_4_model = {
+#include "assets/stg08D/security_hall_scenery_object_4_model.inc"
+    security_hall_scenery_object_4_model_fields_0(security_hall_scenery_points_69, NULL, (NJS_MESHSET*)&security_hall_scenery_object_4_model_meshes, security_hall_scenery_materials_4)
+};
+
+NJS_OBJECT security_hall_scenery_object_4 = {
+#include "assets/stg08D/security_hall_scenery_object_4.inc"
+    security_hall_scenery_object_4_fields_0(&security_hall_scenery_object_4_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_5[1] = {
+ASSET_security_hall_scenery_materials_5
+};
+
+Sint16 security_hall_scenery_object_5_model_meshes_1_indices[124] = {
+ASSET_security_hall_scenery_object_5_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_5_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_5_model_meshes.inc"
+    { security_hall_scenery_object_5_model_meshes_fields_0(security_hall_scenery_object_5_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_70[60] = {
+ASSET_security_hall_scenery_points_70
+};
+
+NJS_MODEL security_hall_scenery_object_5_model = {
+#include "assets/stg08D/security_hall_scenery_object_5_model.inc"
+    security_hall_scenery_object_5_model_fields_0(security_hall_scenery_points_70, NULL, (NJS_MESHSET*)&security_hall_scenery_object_5_model_meshes, security_hall_scenery_materials_5)
+};
+
+NJS_OBJECT security_hall_scenery_object_5 = {
+#include "assets/stg08D/security_hall_scenery_object_5.inc"
+    security_hall_scenery_object_5_fields_0(&security_hall_scenery_object_5_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_6[1] = {
+ASSET_security_hall_scenery_materials_6
+};
+
+Sint16 security_hall_scenery_object_6_model_meshes_1_indices[48] = {
+ASSET_security_hall_scenery_object_6_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_6_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_6_model_meshes.inc"
+    { security_hall_scenery_object_6_model_meshes_fields_0(security_hall_scenery_object_6_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_71[36] = {
+ASSET_security_hall_scenery_points_71
+};
+
+NJS_MODEL security_hall_scenery_object_6_model = {
+#include "assets/stg08D/security_hall_scenery_object_6_model.inc"
+    security_hall_scenery_object_6_model_fields_0(security_hall_scenery_points_71, NULL, (NJS_MESHSET*)&security_hall_scenery_object_6_model_meshes, security_hall_scenery_materials_6)
+};
+
+NJS_OBJECT security_hall_scenery_object_6 = {
+#include "assets/stg08D/security_hall_scenery_object_6.inc"
+    security_hall_scenery_object_6_fields_0(&security_hall_scenery_object_6_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_7[1] = {
+ASSET_security_hall_scenery_materials_7
+};
+
+Sint16 security_hall_scenery_object_7_model_meshes_1_indices[116] = {
+ASSET_security_hall_scenery_object_7_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_7_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_7_model_meshes.inc"
+    { security_hall_scenery_object_7_model_meshes_fields_0(security_hall_scenery_object_7_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_72[60] = {
+ASSET_security_hall_scenery_points_72
+};
+
+NJS_MODEL security_hall_scenery_object_7_model = {
+#include "assets/stg08D/security_hall_scenery_object_7_model.inc"
+    security_hall_scenery_object_7_model_fields_0(security_hall_scenery_points_72, NULL, (NJS_MESHSET*)&security_hall_scenery_object_7_model_meshes, security_hall_scenery_materials_7)
+};
+
+NJS_OBJECT security_hall_scenery_object_7 = {
+#include "assets/stg08D/security_hall_scenery_object_7.inc"
+    security_hall_scenery_object_7_fields_0(&security_hall_scenery_object_7_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_8[1] = {
+ASSET_security_hall_scenery_materials_8
+};
+
+Sint16 security_hall_scenery_object_8_model_meshes_1_indices[36] = {
+ASSET_security_hall_scenery_object_8_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_8_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_8_model_meshes.inc"
+    { security_hall_scenery_object_8_model_meshes_fields_0(security_hall_scenery_object_8_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_73[20] = {
+ASSET_security_hall_scenery_points_73
+};
+
+NJS_MODEL security_hall_scenery_object_8_model = {
+#include "assets/stg08D/security_hall_scenery_object_8_model.inc"
+    security_hall_scenery_object_8_model_fields_0(security_hall_scenery_points_73, NULL, (NJS_MESHSET*)&security_hall_scenery_object_8_model_meshes, security_hall_scenery_materials_8)
+};
+
+NJS_OBJECT security_hall_scenery_object_8 = {
+#include "assets/stg08D/security_hall_scenery_object_8.inc"
+    security_hall_scenery_object_8_fields_0(&security_hall_scenery_object_8_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_9[1] = {
+ASSET_security_hall_scenery_materials_9
+};
+
+Sint16 security_hall_scenery_object_9_model_meshes_1_indices[106] = {
+ASSET_security_hall_scenery_object_9_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_9_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_9_model_meshes.inc"
+    { security_hall_scenery_object_9_model_meshes_fields_0(security_hall_scenery_object_9_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_74[72] = {
+ASSET_security_hall_scenery_points_74
+};
+
+NJS_MODEL security_hall_scenery_object_9_model = {
+#include "assets/stg08D/security_hall_scenery_object_9_model.inc"
+    security_hall_scenery_object_9_model_fields_0(security_hall_scenery_points_74, NULL, (NJS_MESHSET*)&security_hall_scenery_object_9_model_meshes, security_hall_scenery_materials_9)
+};
+
+NJS_OBJECT security_hall_scenery_object_9 = {
+#include "assets/stg08D/security_hall_scenery_object_9.inc"
+    security_hall_scenery_object_9_fields_0(&security_hall_scenery_object_9_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_10[1] = {
+ASSET_security_hall_scenery_materials_10
+};
+
+Sint16 security_hall_scenery_object_10_model_meshes_1_indices[36] = {
+ASSET_security_hall_scenery_object_10_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_10_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_10_model_meshes.inc"
+    { security_hall_scenery_object_10_model_meshes_fields_0(security_hall_scenery_object_10_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_75[20] = {
+ASSET_security_hall_scenery_points_75
+};
+
+NJS_MODEL security_hall_scenery_object_10_model = {
+#include "assets/stg08D/security_hall_scenery_object_10_model.inc"
+    security_hall_scenery_object_10_model_fields_0(security_hall_scenery_points_75, NULL, (NJS_MESHSET*)&security_hall_scenery_object_10_model_meshes, security_hall_scenery_materials_10)
+};
+
+NJS_OBJECT security_hall_scenery_object_10 = {
+#include "assets/stg08D/security_hall_scenery_object_10.inc"
+    security_hall_scenery_object_10_fields_0(&security_hall_scenery_object_10_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_11[1] = {
+ASSET_security_hall_scenery_materials_11
+};
+
+Sint16 security_hall_scenery_model_11_meshes_1_indices[28] = {
+ASSET_security_hall_scenery_model_11_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_11_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_11_meshes.inc"
+    { security_hall_scenery_model_11_meshes_fields_0(security_hall_scenery_model_11_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_76[16] = {
+ASSET_security_hall_scenery_points_76
+};
+
+NJS_MODEL security_hall_scenery_model_11 = {
+#include "assets/stg08D/security_hall_scenery_model_11.inc"
+    security_hall_scenery_model_11_fields_0(security_hall_scenery_points_76, NULL, (NJS_MESHSET*)&security_hall_scenery_model_11_meshes, security_hall_scenery_materials_11)
+};
+
+NJS_OBJECT security_hall_scenery_object_11 = {
+#include "assets/stg08D/security_hall_scenery_object_11.inc"
+    security_hall_scenery_object_11_fields_0(&security_hall_scenery_model_11, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_12[1] = {
+ASSET_security_hall_scenery_materials_12
+};
+
+Sint16 security_hall_scenery_object_12_model_meshes_1_indices[42] = {
+ASSET_security_hall_scenery_object_12_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_12_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_12_model_meshes.inc"
+    { security_hall_scenery_object_12_model_meshes_fields_0(security_hall_scenery_object_12_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_77[22] = {
+ASSET_security_hall_scenery_points_77
+};
+
+NJS_MODEL security_hall_scenery_object_12_model = {
+#include "assets/stg08D/security_hall_scenery_object_12_model.inc"
+    security_hall_scenery_object_12_model_fields_0(security_hall_scenery_points_77, NULL, (NJS_MESHSET*)&security_hall_scenery_object_12_model_meshes, security_hall_scenery_materials_12)
+};
+
+NJS_OBJECT security_hall_scenery_object_12 = {
+#include "assets/stg08D/security_hall_scenery_object_12.inc"
+    security_hall_scenery_object_12_fields_0(&security_hall_scenery_object_12_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_13[1] = {
+ASSET_security_hall_scenery_materials_13
+};
+
+Sint16 security_hall_scenery_object_13_model_meshes_1_indices[48] = {
+ASSET_security_hall_scenery_object_13_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_13_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_13_model_meshes.inc"
+    { security_hall_scenery_object_13_model_meshes_fields_0(security_hall_scenery_object_13_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_78[25] = {
+ASSET_security_hall_scenery_points_78
+};
+
+NJS_MODEL security_hall_scenery_object_13_model = {
+#include "assets/stg08D/security_hall_scenery_object_13_model.inc"
+    security_hall_scenery_object_13_model_fields_0(security_hall_scenery_points_78, NULL, (NJS_MESHSET*)&security_hall_scenery_object_13_model_meshes, security_hall_scenery_materials_13)
+};
+
+NJS_OBJECT security_hall_scenery_object_13 = {
+#include "assets/stg08D/security_hall_scenery_object_13.inc"
+    security_hall_scenery_object_13_fields_0(&security_hall_scenery_object_13_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_14[1] = {
+ASSET_security_hall_scenery_materials_14
+};
+
+Sint16 security_hall_scenery_object_14_model_meshes_1_indices[54] = {
+ASSET_security_hall_scenery_object_14_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_14_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_14_model_meshes.inc"
+    { security_hall_scenery_object_14_model_meshes_fields_0(security_hall_scenery_object_14_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_79[29] = {
+ASSET_security_hall_scenery_points_79
+};
+
+NJS_MODEL security_hall_scenery_object_14_model = {
+#include "assets/stg08D/security_hall_scenery_object_14_model.inc"
+    security_hall_scenery_object_14_model_fields_0(security_hall_scenery_points_79, NULL, (NJS_MESHSET*)&security_hall_scenery_object_14_model_meshes, security_hall_scenery_materials_14)
+};
+
+NJS_OBJECT security_hall_scenery_object_14 = {
+#include "assets/stg08D/security_hall_scenery_object_14.inc"
+    security_hall_scenery_object_14_fields_0(&security_hall_scenery_object_14_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_15[1] = {
+ASSET_security_hall_scenery_materials_15
+};
+
+Sint16 security_hall_scenery_object_15_model_meshes_1_indices[28] = {
+ASSET_security_hall_scenery_object_15_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_15_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_15_model_meshes.inc"
+    { security_hall_scenery_object_15_model_meshes_fields_0(security_hall_scenery_object_15_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_80[12] = {
+ASSET_security_hall_scenery_points_80
+};
+
+NJS_MODEL security_hall_scenery_object_15_model = {
+#include "assets/stg08D/security_hall_scenery_object_15_model.inc"
+    security_hall_scenery_object_15_model_fields_0(security_hall_scenery_points_80, NULL, (NJS_MESHSET*)&security_hall_scenery_object_15_model_meshes, security_hall_scenery_materials_15)
+};
+
+NJS_OBJECT security_hall_scenery_object_15 = {
+#include "assets/stg08D/security_hall_scenery_object_15.inc"
+    security_hall_scenery_object_15_fields_0(&security_hall_scenery_object_15_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_16[1] = {
+ASSET_security_hall_scenery_materials_16
+};
+
+Sint16 security_hall_scenery_object_16_model_meshes_1_indices[88] = {
+ASSET_security_hall_scenery_object_16_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_16_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_16_model_meshes.inc"
+    { security_hall_scenery_object_16_model_meshes_fields_0(security_hall_scenery_object_16_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_81[48] = {
+ASSET_security_hall_scenery_points_81
+};
+
+NJS_MODEL security_hall_scenery_object_16_model = {
+#include "assets/stg08D/security_hall_scenery_object_16_model.inc"
+    security_hall_scenery_object_16_model_fields_0(security_hall_scenery_points_81, NULL, (NJS_MESHSET*)&security_hall_scenery_object_16_model_meshes, security_hall_scenery_materials_16)
+};
+
+NJS_OBJECT security_hall_scenery_object_16 = {
+#include "assets/stg08D/security_hall_scenery_object_16.inc"
+    security_hall_scenery_object_16_fields_0(&security_hall_scenery_object_16_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_17[1] = {
+ASSET_security_hall_scenery_materials_17
+};
+
+Sint16 security_hall_scenery_object_17_model_meshes_1_indices[56] = {
+ASSET_security_hall_scenery_object_17_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_17_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_17_model_meshes.inc"
+    { security_hall_scenery_object_17_model_meshes_fields_0(security_hall_scenery_object_17_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_82[40] = {
+ASSET_security_hall_scenery_points_82
+};
+
+NJS_MODEL security_hall_scenery_object_17_model = {
+#include "assets/stg08D/security_hall_scenery_object_17_model.inc"
+    security_hall_scenery_object_17_model_fields_0(security_hall_scenery_points_82, NULL, (NJS_MESHSET*)&security_hall_scenery_object_17_model_meshes, security_hall_scenery_materials_17)
+};
+
+NJS_OBJECT security_hall_scenery_object_17 = {
+#include "assets/stg08D/security_hall_scenery_object_17.inc"
+    security_hall_scenery_object_17_fields_0(&security_hall_scenery_object_17_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_18[1] = {
+ASSET_security_hall_scenery_materials_18
+};
+
+Sint16 security_hall_scenery_object_18_model_meshes_1_indices[30] = {
+ASSET_security_hall_scenery_object_18_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_18_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_18_model_meshes.inc"
+    { security_hall_scenery_object_18_model_meshes_fields_0(security_hall_scenery_object_18_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_83[22] = {
+ASSET_security_hall_scenery_points_83
+};
+
+NJS_MODEL security_hall_scenery_object_18_model = {
+#include "assets/stg08D/security_hall_scenery_object_18_model.inc"
+    security_hall_scenery_object_18_model_fields_0(security_hall_scenery_points_83, NULL, (NJS_MESHSET*)&security_hall_scenery_object_18_model_meshes, security_hall_scenery_materials_18)
+};
+
+NJS_OBJECT security_hall_scenery_object_18 = {
+#include "assets/stg08D/security_hall_scenery_object_18.inc"
+    security_hall_scenery_object_18_fields_0(&security_hall_scenery_object_18_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_19[1] = {
+ASSET_security_hall_scenery_materials_19
+};
+
+Sint16 security_hall_scenery_object_19_model_meshes_1_indices[28] = {
+ASSET_security_hall_scenery_object_19_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_19_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_19_model_meshes.inc"
+    { security_hall_scenery_object_19_model_meshes_fields_0(security_hall_scenery_object_19_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_84[12] = {
+ASSET_security_hall_scenery_points_84
+};
+
+NJS_MODEL security_hall_scenery_object_19_model = {
+#include "assets/stg08D/security_hall_scenery_object_19_model.inc"
+    security_hall_scenery_object_19_model_fields_0(security_hall_scenery_points_84, NULL, (NJS_MESHSET*)&security_hall_scenery_object_19_model_meshes, security_hall_scenery_materials_19)
+};
+
+NJS_OBJECT security_hall_scenery_object_19 = {
+#include "assets/stg08D/security_hall_scenery_object_19.inc"
+    security_hall_scenery_object_19_fields_0(&security_hall_scenery_object_19_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_20[1] = {
+ASSET_security_hall_scenery_materials_20
+};
+
+Sint16 security_hall_scenery_model_20_meshes_1_indices[58] = {
+ASSET_security_hall_scenery_model_20_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_20_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_20_meshes.inc"
+    { security_hall_scenery_model_20_meshes_fields_0(security_hall_scenery_model_20_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_85[32] = {
+ASSET_security_hall_scenery_points_85
+};
+
+NJS_MODEL security_hall_scenery_model_20 = {
+#include "assets/stg08D/security_hall_scenery_model_20.inc"
+    security_hall_scenery_model_20_fields_0(security_hall_scenery_points_85, NULL, (NJS_MESHSET*)&security_hall_scenery_model_20_meshes, security_hall_scenery_materials_20)
+};
+
+NJS_OBJECT security_hall_scenery_object_20 = {
+#include "assets/stg08D/security_hall_scenery_object_20.inc"
+    security_hall_scenery_object_20_fields_0(&security_hall_scenery_model_20, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_21[1] = {
+ASSET_security_hall_scenery_materials_21
+};
+
+Sint16 security_hall_scenery_object_21_model_meshes_1_indices[68] = {
+ASSET_security_hall_scenery_object_21_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_21_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_21_model_meshes.inc"
+    { security_hall_scenery_object_21_model_meshes_fields_0(security_hall_scenery_object_21_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_86[40] = {
+ASSET_security_hall_scenery_points_86
+};
+
+NJS_MODEL security_hall_scenery_object_21_model = {
+#include "assets/stg08D/security_hall_scenery_object_21_model.inc"
+    security_hall_scenery_object_21_model_fields_0(security_hall_scenery_points_86, NULL, (NJS_MESHSET*)&security_hall_scenery_object_21_model_meshes, security_hall_scenery_materials_21)
+};
+
+NJS_OBJECT security_hall_scenery_object_21 = {
+#include "assets/stg08D/security_hall_scenery_object_21.inc"
+    security_hall_scenery_object_21_fields_0(&security_hall_scenery_object_21_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_22[1] = {
+ASSET_security_hall_scenery_materials_22
+};
+
+Sint16 security_hall_scenery_object_22_model_meshes_1_indices[82] = {
+ASSET_security_hall_scenery_object_22_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_22_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_22_model_meshes.inc"
+    { security_hall_scenery_object_22_model_meshes_fields_0(security_hall_scenery_object_22_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_87[45] = {
+ASSET_security_hall_scenery_points_87
+};
+
+NJS_MODEL security_hall_scenery_object_22_model = {
+#include "assets/stg08D/security_hall_scenery_object_22_model.inc"
+    security_hall_scenery_object_22_model_fields_0(security_hall_scenery_points_87, NULL, (NJS_MESHSET*)&security_hall_scenery_object_22_model_meshes, security_hall_scenery_materials_22)
+};
+
+NJS_OBJECT security_hall_scenery_object_22 = {
+#include "assets/stg08D/security_hall_scenery_object_22.inc"
+    security_hall_scenery_object_22_fields_0(&security_hall_scenery_object_22_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_23[1] = {
+ASSET_security_hall_scenery_materials_23
+};
+
+Sint16 security_hall_scenery_object_23_model_meshes_1_indices[88] = {
+ASSET_security_hall_scenery_object_23_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_23_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_23_model_meshes.inc"
+    { security_hall_scenery_object_23_model_meshes_fields_0(security_hall_scenery_object_23_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_88[48] = {
+ASSET_security_hall_scenery_points_88
+};
+
+NJS_MODEL security_hall_scenery_object_23_model = {
+#include "assets/stg08D/security_hall_scenery_object_23_model.inc"
+    security_hall_scenery_object_23_model_fields_0(security_hall_scenery_points_88, NULL, (NJS_MESHSET*)&security_hall_scenery_object_23_model_meshes, security_hall_scenery_materials_23)
+};
+
+NJS_OBJECT security_hall_scenery_object_23 = {
+#include "assets/stg08D/security_hall_scenery_object_23.inc"
+    security_hall_scenery_object_23_fields_0(&security_hall_scenery_object_23_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_24[1] = {
+ASSET_security_hall_scenery_materials_24
+};
+
+Sint16 security_hall_scenery_object_24_model_meshes_1_indices[60] = {
+ASSET_security_hall_scenery_object_24_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_24_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_24_model_meshes.inc"
+    { security_hall_scenery_object_24_model_meshes_fields_0(security_hall_scenery_object_24_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_89[35] = {
+ASSET_security_hall_scenery_points_89
+};
+
+NJS_MODEL security_hall_scenery_object_24_model = {
+#include "assets/stg08D/security_hall_scenery_object_24_model.inc"
+    security_hall_scenery_object_24_model_fields_0(security_hall_scenery_points_89, NULL, (NJS_MESHSET*)&security_hall_scenery_object_24_model_meshes, security_hall_scenery_materials_24)
+};
+
+NJS_OBJECT security_hall_scenery_object_24 = {
+#include "assets/stg08D/security_hall_scenery_object_24.inc"
+    security_hall_scenery_object_24_fields_0(&security_hall_scenery_object_24_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_25[1] = {
+ASSET_security_hall_scenery_materials_25
+};
+
+Sint16 security_hall_scenery_object_25_model_meshes_1_indices[88] = {
+ASSET_security_hall_scenery_object_25_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_25_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_25_model_meshes.inc"
+    { security_hall_scenery_object_25_model_meshes_fields_0(security_hall_scenery_object_25_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_90[48] = {
+ASSET_security_hall_scenery_points_90
+};
+
+NJS_MODEL security_hall_scenery_object_25_model = {
+#include "assets/stg08D/security_hall_scenery_object_25_model.inc"
+    security_hall_scenery_object_25_model_fields_0(security_hall_scenery_points_90, NULL, (NJS_MESHSET*)&security_hall_scenery_object_25_model_meshes, security_hall_scenery_materials_25)
+};
+
+NJS_OBJECT security_hall_scenery_object_25 = {
+#include "assets/stg08D/security_hall_scenery_object_25.inc"
+    security_hall_scenery_object_25_fields_0(&security_hall_scenery_object_25_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_26[1] = {
+ASSET_security_hall_scenery_materials_26
+};
+
+Sint16 security_hall_scenery_object_26_model_meshes_1_indices[68] = {
+ASSET_security_hall_scenery_object_26_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_26_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_26_model_meshes.inc"
+    { security_hall_scenery_object_26_model_meshes_fields_0(security_hall_scenery_object_26_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_91[40] = {
+ASSET_security_hall_scenery_points_91
+};
+
+NJS_MODEL security_hall_scenery_object_26_model = {
+#include "assets/stg08D/security_hall_scenery_object_26_model.inc"
+    security_hall_scenery_object_26_model_fields_0(security_hall_scenery_points_91, NULL, (NJS_MESHSET*)&security_hall_scenery_object_26_model_meshes, security_hall_scenery_materials_26)
+};
+
+NJS_OBJECT security_hall_scenery_object_26 = {
+#include "assets/stg08D/security_hall_scenery_object_26.inc"
+    security_hall_scenery_object_26_fields_0(&security_hall_scenery_object_26_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_27[1] = {
+ASSET_security_hall_scenery_materials_27
+};
+
+Sint16 security_hall_scenery_object_27_model_meshes_1_indices[88] = {
+ASSET_security_hall_scenery_object_27_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_27_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_27_model_meshes.inc"
+    { security_hall_scenery_object_27_model_meshes_fields_0(security_hall_scenery_object_27_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_92[48] = {
+ASSET_security_hall_scenery_points_92
+};
+
+NJS_MODEL security_hall_scenery_object_27_model = {
+#include "assets/stg08D/security_hall_scenery_object_27_model.inc"
+    security_hall_scenery_object_27_model_fields_0(security_hall_scenery_points_92, NULL, (NJS_MESHSET*)&security_hall_scenery_object_27_model_meshes, security_hall_scenery_materials_27)
+};
+
+NJS_OBJECT security_hall_scenery_object_27 = {
+#include "assets/stg08D/security_hall_scenery_object_27.inc"
+    security_hall_scenery_object_27_fields_0(&security_hall_scenery_object_27_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_28[1] = {
+ASSET_security_hall_scenery_materials_28
+};
+
+Sint16 security_hall_scenery_model_28_meshes_1_indices[22] = {
+ASSET_security_hall_scenery_model_28_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_28_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_28_meshes.inc"
+    { security_hall_scenery_model_28_meshes_fields_0(security_hall_scenery_model_28_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_93[12] = {
+ASSET_security_hall_scenery_points_93
+};
+
+NJS_MODEL security_hall_scenery_model_28 = {
+#include "assets/stg08D/security_hall_scenery_model_28.inc"
+    security_hall_scenery_model_28_fields_0(security_hall_scenery_points_93, NULL, (NJS_MESHSET*)&security_hall_scenery_model_28_meshes, security_hall_scenery_materials_28)
+};
+
+NJS_OBJECT security_hall_scenery_object_28 = {
+#include "assets/stg08D/security_hall_scenery_object_28.inc"
+    security_hall_scenery_object_28_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_29[1] = {
+ASSET_security_hall_scenery_materials_29
+};
+
+Sint16 security_hall_scenery_object_29_model_meshes_1_indices[56] = {
+ASSET_security_hall_scenery_object_29_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_29_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_29_model_meshes.inc"
+    { security_hall_scenery_object_29_model_meshes_fields_0(security_hall_scenery_object_29_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_94[38] = {
+ASSET_security_hall_scenery_points_94
+};
+
+NJS_MODEL security_hall_scenery_object_29_model = {
+#include "assets/stg08D/security_hall_scenery_object_29_model.inc"
+    security_hall_scenery_object_29_model_fields_0(security_hall_scenery_points_94, NULL, (NJS_MESHSET*)&security_hall_scenery_object_29_model_meshes, security_hall_scenery_materials_29)
+};
+
+NJS_OBJECT security_hall_scenery_object_29 = {
+#include "assets/stg08D/security_hall_scenery_object_29.inc"
+    security_hall_scenery_object_29_fields_0(&security_hall_scenery_object_29_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_30[1] = {
+ASSET_security_hall_scenery_materials_30
+};
+
+Sint16 security_hall_scenery_model_30_meshes_1_indices[106] = {
+ASSET_security_hall_scenery_model_30_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_30_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_30_meshes.inc"
+    { security_hall_scenery_model_30_meshes_fields_0(security_hall_scenery_model_30_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_95[56] = {
+ASSET_security_hall_scenery_points_95
+};
+
+NJS_MODEL security_hall_scenery_model_30 = {
+#include "assets/stg08D/security_hall_scenery_model_30.inc"
+    security_hall_scenery_model_30_fields_0(security_hall_scenery_points_95, NULL, (NJS_MESHSET*)&security_hall_scenery_model_30_meshes, security_hall_scenery_materials_30)
+};
+
+NJS_OBJECT security_hall_scenery_object_30 = {
+#include "assets/stg08D/security_hall_scenery_object_30.inc"
+    security_hall_scenery_object_30_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_31[1] = {
+ASSET_security_hall_scenery_materials_31
+};
+
+Sint16 security_hall_scenery_object_31_model_meshes_1_indices[124] = {
+ASSET_security_hall_scenery_object_31_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_31_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_31_model_meshes.inc"
+    { security_hall_scenery_object_31_model_meshes_fields_0(security_hall_scenery_object_31_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_96[59] = {
+ASSET_security_hall_scenery_points_96
+};
+
+NJS_MODEL security_hall_scenery_object_31_model = {
+#include "assets/stg08D/security_hall_scenery_object_31_model.inc"
+    security_hall_scenery_object_31_model_fields_0(security_hall_scenery_points_96, NULL, (NJS_MESHSET*)&security_hall_scenery_object_31_model_meshes, security_hall_scenery_materials_31)
+};
+
+NJS_OBJECT security_hall_scenery_object_31 = {
+#include "assets/stg08D/security_hall_scenery_object_31.inc"
+    security_hall_scenery_object_31_fields_0(&security_hall_scenery_object_31_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_32[1] = {
+ASSET_security_hall_scenery_materials_32
+};
+
+Sint16 security_hall_scenery_object_32_model_meshes_1_indices[60] = {
+ASSET_security_hall_scenery_object_32_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_32_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_32_model_meshes.inc"
+    { security_hall_scenery_object_32_model_meshes_fields_0(security_hall_scenery_object_32_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_97[35] = {
+ASSET_security_hall_scenery_points_97
+};
+
+NJS_MODEL security_hall_scenery_object_32_model = {
+#include "assets/stg08D/security_hall_scenery_object_32_model.inc"
+    security_hall_scenery_object_32_model_fields_0(security_hall_scenery_points_97, NULL, (NJS_MESHSET*)&security_hall_scenery_object_32_model_meshes, security_hall_scenery_materials_32)
+};
+
+NJS_OBJECT security_hall_scenery_object_32 = {
+#include "assets/stg08D/security_hall_scenery_object_32.inc"
+    security_hall_scenery_object_32_fields_0(&security_hall_scenery_object_32_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_33[1] = {
+ASSET_security_hall_scenery_materials_33
+};
+
+Sint16 security_hall_scenery_object_33_model_meshes_1_indices[106] = {
+ASSET_security_hall_scenery_object_33_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_33_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_33_model_meshes.inc"
+    { security_hall_scenery_object_33_model_meshes_fields_0(security_hall_scenery_object_33_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_98[59] = {
+ASSET_security_hall_scenery_points_98
+};
+
+NJS_MODEL security_hall_scenery_object_33_model = {
+#include "assets/stg08D/security_hall_scenery_object_33_model.inc"
+    security_hall_scenery_object_33_model_fields_0(security_hall_scenery_points_98, NULL, (NJS_MESHSET*)&security_hall_scenery_object_33_model_meshes, security_hall_scenery_materials_33)
+};
+
+NJS_OBJECT security_hall_scenery_object_33 = {
+#include "assets/stg08D/security_hall_scenery_object_33.inc"
+    security_hall_scenery_object_33_fields_0(&security_hall_scenery_object_33_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_34[1] = {
+ASSET_security_hall_scenery_materials_34
+};
+
+Sint16 security_hall_scenery_object_34_model_meshes_1_indices[18] = {
+ASSET_security_hall_scenery_object_34_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_34_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_34_model_meshes.inc"
+    { security_hall_scenery_object_34_model_meshes_fields_0(security_hall_scenery_object_34_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_99[16] = {
+ASSET_security_hall_scenery_points_99
+};
+
+NJS_MODEL security_hall_scenery_object_34_model = {
+#include "assets/stg08D/security_hall_scenery_object_34_model.inc"
+    security_hall_scenery_object_34_model_fields_0(security_hall_scenery_points_99, NULL, (NJS_MESHSET*)&security_hall_scenery_object_34_model_meshes, security_hall_scenery_materials_34)
+};
+
+NJS_OBJECT security_hall_scenery_object_34 = {
+#include "assets/stg08D/security_hall_scenery_object_34.inc"
+    security_hall_scenery_object_34_fields_0(&security_hall_scenery_object_34_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_35[1] = {
+ASSET_security_hall_scenery_materials_35
+};
+
+Sint16 security_hall_scenery_object_35_model_meshes_1_indices[16] = {
+ASSET_security_hall_scenery_object_35_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_35_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_35_model_meshes.inc"
+    { security_hall_scenery_object_35_model_meshes_fields_0(security_hall_scenery_object_35_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_100[14] = {
+ASSET_security_hall_scenery_points_100
+};
+
+NJS_MODEL security_hall_scenery_object_35_model = {
+#include "assets/stg08D/security_hall_scenery_object_35_model.inc"
+    security_hall_scenery_object_35_model_fields_0(security_hall_scenery_points_100, NULL, (NJS_MESHSET*)&security_hall_scenery_object_35_model_meshes, security_hall_scenery_materials_35)
+};
+
+NJS_OBJECT security_hall_scenery_object_35 = {
+#include "assets/stg08D/security_hall_scenery_object_35.inc"
+    security_hall_scenery_object_35_fields_0(&security_hall_scenery_object_35_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_36[1] = {
+ASSET_security_hall_scenery_materials_36
+};
+
+Sint16 security_hall_scenery_object_36_model_meshes_1_indices[18] = {
+ASSET_security_hall_scenery_object_36_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_36_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_36_model_meshes.inc"
+    { security_hall_scenery_object_36_model_meshes_fields_0(security_hall_scenery_object_36_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_101[16] = {
+ASSET_security_hall_scenery_points_101
+};
+
+NJS_MODEL security_hall_scenery_object_36_model = {
+#include "assets/stg08D/security_hall_scenery_object_36_model.inc"
+    security_hall_scenery_object_36_model_fields_0(security_hall_scenery_points_101, NULL, (NJS_MESHSET*)&security_hall_scenery_object_36_model_meshes, security_hall_scenery_materials_36)
+};
+
+NJS_OBJECT security_hall_scenery_object_36 = {
+#include "assets/stg08D/security_hall_scenery_object_36.inc"
+    security_hall_scenery_object_36_fields_0(&security_hall_scenery_object_36_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_37[1] = {
+ASSET_security_hall_scenery_materials_37
+};
+
+Sint16 security_hall_scenery_object_37_model_meshes_1_indices[16] = {
+ASSET_security_hall_scenery_object_37_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_object_37_model_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_object_37_model_meshes.inc"
+    { security_hall_scenery_object_37_model_meshes_fields_0(security_hall_scenery_object_37_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_102[14] = {
+ASSET_security_hall_scenery_points_102
+};
+
+NJS_MODEL security_hall_scenery_object_37_model = {
+#include "assets/stg08D/security_hall_scenery_object_37_model.inc"
+    security_hall_scenery_object_37_model_fields_0(security_hall_scenery_points_102, NULL, (NJS_MESHSET*)&security_hall_scenery_object_37_model_meshes, security_hall_scenery_materials_37)
+};
+
+NJS_OBJECT security_hall_scenery_object_37 = {
+#include "assets/stg08D/security_hall_scenery_object_37.inc"
+    security_hall_scenery_object_37_fields_0(&security_hall_scenery_object_37_model, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_38[1] = {
+ASSET_security_hall_scenery_materials_38
+};
+
+Sint16 security_hall_scenery_model_38_meshes_1_indices[32] = {
+ASSET_security_hall_scenery_model_38_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_38_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_38_meshes.inc"
+    { security_hall_scenery_model_38_meshes_fields_0(security_hall_scenery_model_38_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_103[16] = {
+ASSET_security_hall_scenery_points_103
+};
+
+NJS_MODEL security_hall_scenery_model_38 = {
+#include "assets/stg08D/security_hall_scenery_model_38.inc"
+    security_hall_scenery_model_38_fields_0(security_hall_scenery_points_103, NULL, (NJS_MESHSET*)&security_hall_scenery_model_38_meshes, security_hall_scenery_materials_38)
+};
+
+NJS_OBJECT security_hall_scenery_object_38 = {
+#include "assets/stg08D/security_hall_scenery_object_38.inc"
+    security_hall_scenery_object_38_fields_0(&security_hall_scenery_model_38, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_39[1] = {
+ASSET_security_hall_scenery_materials_39
+};
+
+Sint16 security_hall_scenery_model_39_meshes_1_indices[26] = {
+ASSET_security_hall_scenery_model_39_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_39_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_39_meshes.inc"
+    { security_hall_scenery_model_39_meshes_fields_0(security_hall_scenery_model_39_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_104[12] = {
+ASSET_security_hall_scenery_points_104
+};
+
+NJS_MODEL security_hall_scenery_model_39 = {
+#include "assets/stg08D/security_hall_scenery_model_39.inc"
+    security_hall_scenery_model_39_fields_0(security_hall_scenery_points_104, NULL, (NJS_MESHSET*)&security_hall_scenery_model_39_meshes, security_hall_scenery_materials_39)
+};
+
+NJS_OBJECT security_hall_scenery_object_39 = {
+#include "assets/stg08D/security_hall_scenery_object_39.inc"
+    security_hall_scenery_object_39_fields_0(&security_hall_scenery_model_39, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_40[1] = {
+ASSET_security_hall_scenery_materials_40
+};
+
+Sint16 security_hall_scenery_model_40_meshes_1_indices[32] = {
+ASSET_security_hall_scenery_model_40_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_40_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_40_meshes.inc"
+    { security_hall_scenery_model_40_meshes_fields_0(security_hall_scenery_model_40_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_105[16] = {
+ASSET_security_hall_scenery_points_105
+};
+
+NJS_MODEL security_hall_scenery_model_40 = {
+#include "assets/stg08D/security_hall_scenery_model_40.inc"
+    security_hall_scenery_model_40_fields_0(security_hall_scenery_points_105, NULL, (NJS_MESHSET*)&security_hall_scenery_model_40_meshes, security_hall_scenery_materials_40)
+};
+
+NJS_OBJECT security_hall_scenery_object_40 = {
+#include "assets/stg08D/security_hall_scenery_object_40.inc"
+    security_hall_scenery_object_40_fields_0(&security_hall_scenery_model_40, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_41[1] = {
+ASSET_security_hall_scenery_materials_41
+};
+
+Sint16 security_hall_scenery_model_41_meshes_1_indices[28] = {
+ASSET_security_hall_scenery_model_41_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_41_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_41_meshes.inc"
+    { security_hall_scenery_model_41_meshes_fields_0(security_hall_scenery_model_41_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_106[16] = {
+ASSET_security_hall_scenery_points_106
+};
+
+NJS_MODEL security_hall_scenery_model_41 = {
+#include "assets/stg08D/security_hall_scenery_model_41.inc"
+    security_hall_scenery_model_41_fields_0(security_hall_scenery_points_106, NULL, (NJS_MESHSET*)&security_hall_scenery_model_41_meshes, security_hall_scenery_materials_41)
+};
+
+NJS_OBJECT security_hall_scenery_object_41 = {
+#include "assets/stg08D/security_hall_scenery_object_41.inc"
+    security_hall_scenery_object_41_fields_0(&security_hall_scenery_model_41, NULL, NULL)
+};
+
+NJS_MATERIAL security_hall_scenery_materials_42[1] = {
+ASSET_security_hall_scenery_materials_42
+};
+
+Sint16 security_hall_scenery_model_42_meshes_1_indices[56] = {
+ASSET_security_hall_scenery_model_42_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 security_hall_scenery_model_42_meshes[1] = {
+#include "assets/stg08D/security_hall_scenery_model_42_meshes.inc"
+    { security_hall_scenery_model_42_meshes_fields_0(security_hall_scenery_model_42_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 security_hall_scenery_points_107[24] = {
+ASSET_security_hall_scenery_points_107
+};
+
+NJS_MODEL security_hall_scenery_model_42 = {
+#include "assets/stg08D/security_hall_scenery_model_42.inc"
+    security_hall_scenery_model_42_fields_0(security_hall_scenery_points_107, NULL, (NJS_MESHSET*)&security_hall_scenery_model_42_meshes, security_hall_scenery_materials_42)
+};
+
+NJS_OBJECT security_hall_scenery_object_42 = {
+#include "assets/stg08D/security_hall_scenery_object_42.inc"
+    security_hall_scenery_object_42_fields_0(&security_hall_scenery_model_42, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_66 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_66.inc"
+    security_hall_scenery_geometry_object_66_fields_0(&security_hall_scenery_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_67 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_67.inc"
+    security_hall_scenery_geometry_object_67_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_68 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_68.inc"
+    security_hall_scenery_geometry_object_68_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_69 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_69.inc"
+    security_hall_scenery_geometry_object_69_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_70 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_70.inc"
+    security_hall_scenery_geometry_object_70_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_71 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_71.inc"
+    security_hall_scenery_geometry_object_71_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_72 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_72.inc"
+    security_hall_scenery_geometry_object_72_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_73 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_73.inc"
+    security_hall_scenery_geometry_object_73_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_74 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_74.inc"
+    security_hall_scenery_geometry_object_74_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_75 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_75.inc"
+    security_hall_scenery_geometry_object_75_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_76 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_76.inc"
+    security_hall_scenery_geometry_object_76_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_77 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_77.inc"
+    security_hall_scenery_geometry_object_77_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_78 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_78.inc"
+    security_hall_scenery_geometry_object_78_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_79 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_79.inc"
+    security_hall_scenery_geometry_object_79_fields_0(&security_hall_scenery_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_80 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_80.inc"
+    security_hall_scenery_geometry_object_80_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_81 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_81.inc"
+    security_hall_scenery_geometry_object_81_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_82 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_82.inc"
+    security_hall_scenery_geometry_object_82_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_83 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_83.inc"
+    security_hall_scenery_geometry_object_83_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_84 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_84.inc"
+    security_hall_scenery_geometry_object_84_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_85 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_85.inc"
+    security_hall_scenery_geometry_object_85_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_86 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_86.inc"
+    security_hall_scenery_geometry_object_86_fields_0(&security_hall_scenery_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_87 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_87.inc"
+    security_hall_scenery_geometry_object_87_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_88 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_88.inc"
+    security_hall_scenery_geometry_object_88_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_89 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_89.inc"
+    security_hall_scenery_geometry_object_89_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_90 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_90.inc"
+    security_hall_scenery_geometry_object_90_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_91 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_91.inc"
+    security_hall_scenery_geometry_object_91_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_92 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_92.inc"
+    security_hall_scenery_geometry_object_92_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_93 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_93.inc"
+    security_hall_scenery_geometry_object_93_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_94 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_94.inc"
+    security_hall_scenery_geometry_object_94_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_95 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_95.inc"
+    security_hall_scenery_geometry_object_95_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_96 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_96.inc"
+    security_hall_scenery_geometry_object_96_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_97 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_97.inc"
+    security_hall_scenery_geometry_object_97_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_98 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_98.inc"
+    security_hall_scenery_geometry_object_98_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_99 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_99.inc"
+    security_hall_scenery_geometry_object_99_fields_0(&security_hall_scenery_geometry_model_15, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_100 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_100.inc"
+    security_hall_scenery_geometry_object_100_fields_0(&security_hall_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_101 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_101.inc"
+    security_hall_scenery_geometry_object_101_fields_0(&security_hall_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_102 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_102.inc"
+    security_hall_scenery_geometry_object_102_fields_0(&security_hall_scenery_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_103 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_103.inc"
+    security_hall_scenery_geometry_object_103_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_104 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_104.inc"
+    security_hall_scenery_geometry_object_104_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_105 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_105.inc"
+    security_hall_scenery_geometry_object_105_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_106 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_106.inc"
+    security_hall_scenery_geometry_object_106_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_107 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_107.inc"
+    security_hall_scenery_geometry_object_107_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_108 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_108.inc"
+    security_hall_scenery_geometry_object_108_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_109 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_109.inc"
+    security_hall_scenery_geometry_object_109_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_110 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_110.inc"
+    security_hall_scenery_geometry_object_110_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_111 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_111.inc"
+    security_hall_scenery_geometry_object_111_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_112 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_112.inc"
+    security_hall_scenery_geometry_object_112_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_113 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_113.inc"
+    security_hall_scenery_geometry_object_113_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_114 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_114.inc"
+    security_hall_scenery_geometry_object_114_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_115 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_115.inc"
+    security_hall_scenery_geometry_object_115_fields_0(&security_hall_scenery_geometry_model_17, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_116 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_116.inc"
+    security_hall_scenery_geometry_object_116_fields_0(&security_hall_scenery_geometry_model_19, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_117 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_117.inc"
+    security_hall_scenery_geometry_object_117_fields_0(&security_hall_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_118 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_118.inc"
+    security_hall_scenery_geometry_object_118_fields_0(&security_hall_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_119 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_119.inc"
+    security_hall_scenery_geometry_object_119_fields_0(&security_hall_scenery_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_120 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_120.inc"
+    security_hall_scenery_geometry_object_120_fields_0(&security_hall_scenery_geometry_model_22, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_121 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_121.inc"
+    security_hall_scenery_geometry_object_121_fields_0(&security_hall_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_122 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_122.inc"
+    security_hall_scenery_geometry_object_122_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_123 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_123.inc"
+    security_hall_scenery_geometry_object_123_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_124 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_124.inc"
+    security_hall_scenery_geometry_object_124_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_125 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_125.inc"
+    security_hall_scenery_geometry_object_125_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_126 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_126.inc"
+    security_hall_scenery_geometry_object_126_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_127 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_127.inc"
+    security_hall_scenery_geometry_object_127_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_128 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_128.inc"
+    security_hall_scenery_geometry_object_128_fields_0(&security_hall_scenery_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_129 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_129.inc"
+    security_hall_scenery_geometry_object_129_fields_0(&security_hall_scenery_geometry_model_37, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_130 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_130.inc"
+    security_hall_scenery_geometry_object_130_fields_0(&security_hall_scenery_geometry_model_38, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_131 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_131.inc"
+    security_hall_scenery_geometry_object_131_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_132 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_132.inc"
+    security_hall_scenery_geometry_object_132_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_133 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_133.inc"
+    security_hall_scenery_geometry_object_133_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_134 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_134.inc"
+    security_hall_scenery_geometry_object_134_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_135 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_135.inc"
+    security_hall_scenery_geometry_object_135_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_136 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_136.inc"
+    security_hall_scenery_geometry_object_136_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_137 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_137.inc"
+    security_hall_scenery_geometry_object_137_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_138 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_138.inc"
+    security_hall_scenery_geometry_object_138_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_139 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_139.inc"
+    security_hall_scenery_geometry_object_139_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_140 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_140.inc"
+    security_hall_scenery_geometry_object_140_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_141 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_141.inc"
+    security_hall_scenery_geometry_object_141_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_142 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_142.inc"
+    security_hall_scenery_geometry_object_142_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_143 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_143.inc"
+    security_hall_scenery_geometry_object_143_fields_0(&security_hall_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_144 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_144.inc"
+    security_hall_scenery_geometry_object_144_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_145 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_145.inc"
+    security_hall_scenery_geometry_object_145_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_146 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_146.inc"
+    security_hall_scenery_geometry_object_146_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_147 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_147.inc"
+    security_hall_scenery_geometry_object_147_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_148 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_148.inc"
+    security_hall_scenery_geometry_object_148_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_149 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_149.inc"
+    security_hall_scenery_geometry_object_149_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_150 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_150.inc"
+    security_hall_scenery_geometry_object_150_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_151 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_151.inc"
+    security_hall_scenery_geometry_object_151_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_152 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_152.inc"
+    security_hall_scenery_geometry_object_152_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_153 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_153.inc"
+    security_hall_scenery_geometry_object_153_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_154 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_154.inc"
+    security_hall_scenery_geometry_object_154_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_155 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_155.inc"
+    security_hall_scenery_geometry_object_155_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_156 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_156.inc"
+    security_hall_scenery_geometry_object_156_fields_0(&security_hall_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_157 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_157.inc"
+    security_hall_scenery_geometry_object_157_fields_0(&security_hall_scenery_geometry_model_53, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_158 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_158.inc"
+    security_hall_scenery_geometry_object_158_fields_0(&security_hall_scenery_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_159 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_159.inc"
+    security_hall_scenery_geometry_object_159_fields_0(&security_hall_scenery_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_160 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_160.inc"
+    security_hall_scenery_geometry_object_160_fields_0(&security_hall_scenery_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_161 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_161.inc"
+    security_hall_scenery_geometry_object_161_fields_0(&security_hall_scenery_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_162 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_162.inc"
+    security_hall_scenery_geometry_object_162_fields_0(&security_hall_scenery_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_163 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_163.inc"
+    security_hall_scenery_geometry_object_163_fields_0(&security_hall_scenery_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_164 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_164.inc"
+    security_hall_scenery_geometry_object_164_fields_0(&security_hall_scenery_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_165 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_165.inc"
+    security_hall_scenery_geometry_object_165_fields_0(&security_hall_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_166 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_166.inc"
+    security_hall_scenery_geometry_object_166_fields_0(&security_hall_scenery_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_167 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_167.inc"
+    security_hall_scenery_geometry_object_167_fields_0(&security_hall_scenery_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_168 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_168.inc"
+    security_hall_scenery_geometry_object_168_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_169 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_169.inc"
+    security_hall_scenery_geometry_object_169_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_170 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_170.inc"
+    security_hall_scenery_geometry_object_170_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_171 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_171.inc"
+    security_hall_scenery_geometry_object_171_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_172 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_172.inc"
+    security_hall_scenery_geometry_object_172_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_173 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_173.inc"
+    security_hall_scenery_geometry_object_173_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_174 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_174.inc"
+    security_hall_scenery_geometry_object_174_fields_0(&security_hall_scenery_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_175 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_175.inc"
+    security_hall_scenery_geometry_object_175_fields_0(&security_hall_scenery_geometry_model_62, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_176 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_176.inc"
+    security_hall_scenery_geometry_object_176_fields_0(&security_hall_scenery_geometry_model_62, NULL, NULL)
+};
+
+GJS_OBJECT security_hall_scenery_geometry_object_177 = {
+#include "assets/stg08D/security_hall_scenery_geometry_object_177.inc"
+    security_hall_scenery_geometry_object_177_fields_0(&security_hall_scenery_geometry_model_64, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_43 = {
+#include "assets/stg08D/security_hall_scenery_object_43.inc"
+    security_hall_scenery_object_43_fields_0(&security_hall_scenery_model_2, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_44 = {
+#include "assets/stg08D/security_hall_scenery_object_44.inc"
+    security_hall_scenery_object_44_fields_0(&security_hall_scenery_model_3, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_45 = {
+#include "assets/stg08D/security_hall_scenery_object_45.inc"
+    security_hall_scenery_object_45_fields_0(&security_hall_scenery_model_3, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_46 = {
+#include "assets/stg08D/security_hall_scenery_object_46.inc"
+    security_hall_scenery_object_46_fields_0(&security_hall_scenery_model_2, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_47 = {
+#include "assets/stg08D/security_hall_scenery_object_47.inc"
+    security_hall_scenery_object_47_fields_0(&security_hall_scenery_model_2, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_48 = {
+#include "assets/stg08D/security_hall_scenery_object_48.inc"
+    security_hall_scenery_object_48_fields_0(&security_hall_scenery_model_2, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_49 = {
+#include "assets/stg08D/security_hall_scenery_object_49.inc"
+    security_hall_scenery_object_49_fields_0(&security_hall_scenery_model_2, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_50 = {
+#include "assets/stg08D/security_hall_scenery_object_50.inc"
+    security_hall_scenery_object_50_fields_0(&security_hall_scenery_model_11, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_51 = {
+#include "assets/stg08D/security_hall_scenery_object_51.inc"
+    security_hall_scenery_object_51_fields_0(&security_hall_scenery_model_20, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_52 = {
+#include "assets/stg08D/security_hall_scenery_object_52.inc"
+    security_hall_scenery_object_52_fields_0(&security_hall_scenery_model_20, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_53 = {
+#include "assets/stg08D/security_hall_scenery_object_53.inc"
+    security_hall_scenery_object_53_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_54 = {
+#include "assets/stg08D/security_hall_scenery_object_54.inc"
+    security_hall_scenery_object_54_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_55 = {
+#include "assets/stg08D/security_hall_scenery_object_55.inc"
+    security_hall_scenery_object_55_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_56 = {
+#include "assets/stg08D/security_hall_scenery_object_56.inc"
+    security_hall_scenery_object_56_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_57 = {
+#include "assets/stg08D/security_hall_scenery_object_57.inc"
+    security_hall_scenery_object_57_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_58 = {
+#include "assets/stg08D/security_hall_scenery_object_58.inc"
+    security_hall_scenery_object_58_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_59 = {
+#include "assets/stg08D/security_hall_scenery_object_59.inc"
+    security_hall_scenery_object_59_fields_0(&security_hall_scenery_model_28, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_60 = {
+#include "assets/stg08D/security_hall_scenery_object_60.inc"
+    security_hall_scenery_object_60_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_61 = {
+#include "assets/stg08D/security_hall_scenery_object_61.inc"
+    security_hall_scenery_object_61_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_62 = {
+#include "assets/stg08D/security_hall_scenery_object_62.inc"
+    security_hall_scenery_object_62_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_63 = {
+#include "assets/stg08D/security_hall_scenery_object_63.inc"
+    security_hall_scenery_object_63_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_64 = {
+#include "assets/stg08D/security_hall_scenery_object_64.inc"
+    security_hall_scenery_object_64_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_65 = {
+#include "assets/stg08D/security_hall_scenery_object_65.inc"
+    security_hall_scenery_object_65_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_66 = {
+#include "assets/stg08D/security_hall_scenery_object_66.inc"
+    security_hall_scenery_object_66_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_67 = {
+#include "assets/stg08D/security_hall_scenery_object_67.inc"
+    security_hall_scenery_object_67_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_68 = {
+#include "assets/stg08D/security_hall_scenery_object_68.inc"
+    security_hall_scenery_object_68_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_69 = {
+#include "assets/stg08D/security_hall_scenery_object_69.inc"
+    security_hall_scenery_object_69_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_70 = {
+#include "assets/stg08D/security_hall_scenery_object_70.inc"
+    security_hall_scenery_object_70_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_71 = {
+#include "assets/stg08D/security_hall_scenery_object_71.inc"
+    security_hall_scenery_object_71_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_72 = {
+#include "assets/stg08D/security_hall_scenery_object_72.inc"
+    security_hall_scenery_object_72_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_73 = {
+#include "assets/stg08D/security_hall_scenery_object_73.inc"
+    security_hall_scenery_object_73_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_74 = {
+#include "assets/stg08D/security_hall_scenery_object_74.inc"
+    security_hall_scenery_object_74_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_75 = {
+#include "assets/stg08D/security_hall_scenery_object_75.inc"
+    security_hall_scenery_object_75_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_76 = {
+#include "assets/stg08D/security_hall_scenery_object_76.inc"
+    security_hall_scenery_object_76_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_77 = {
+#include "assets/stg08D/security_hall_scenery_object_77.inc"
+    security_hall_scenery_object_77_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_78 = {
+#include "assets/stg08D/security_hall_scenery_object_78.inc"
+    security_hall_scenery_object_78_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_79 = {
+#include "assets/stg08D/security_hall_scenery_object_79.inc"
+    security_hall_scenery_object_79_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_80 = {
+#include "assets/stg08D/security_hall_scenery_object_80.inc"
+    security_hall_scenery_object_80_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_81 = {
+#include "assets/stg08D/security_hall_scenery_object_81.inc"
+    security_hall_scenery_object_81_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_82 = {
+#include "assets/stg08D/security_hall_scenery_object_82.inc"
+    security_hall_scenery_object_82_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_83 = {
+#include "assets/stg08D/security_hall_scenery_object_83.inc"
+    security_hall_scenery_object_83_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_84 = {
+#include "assets/stg08D/security_hall_scenery_object_84.inc"
+    security_hall_scenery_object_84_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_85 = {
+#include "assets/stg08D/security_hall_scenery_object_85.inc"
+    security_hall_scenery_object_85_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_86 = {
+#include "assets/stg08D/security_hall_scenery_object_86.inc"
+    security_hall_scenery_object_86_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_87 = {
+#include "assets/stg08D/security_hall_scenery_object_87.inc"
+    security_hall_scenery_object_87_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_88 = {
+#include "assets/stg08D/security_hall_scenery_object_88.inc"
+    security_hall_scenery_object_88_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_89 = {
+#include "assets/stg08D/security_hall_scenery_object_89.inc"
+    security_hall_scenery_object_89_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_90 = {
+#include "assets/stg08D/security_hall_scenery_object_90.inc"
+    security_hall_scenery_object_90_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_91 = {
+#include "assets/stg08D/security_hall_scenery_object_91.inc"
+    security_hall_scenery_object_91_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_92 = {
+#include "assets/stg08D/security_hall_scenery_object_92.inc"
+    security_hall_scenery_object_92_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_93 = {
+#include "assets/stg08D/security_hall_scenery_object_93.inc"
+    security_hall_scenery_object_93_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_94 = {
+#include "assets/stg08D/security_hall_scenery_object_94.inc"
+    security_hall_scenery_object_94_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_95 = {
+#include "assets/stg08D/security_hall_scenery_object_95.inc"
+    security_hall_scenery_object_95_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_96 = {
+#include "assets/stg08D/security_hall_scenery_object_96.inc"
+    security_hall_scenery_object_96_fields_0(&security_hall_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_97 = {
+#include "assets/stg08D/security_hall_scenery_object_97.inc"
+    security_hall_scenery_object_97_fields_0(&security_hall_scenery_model_38, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_98 = {
+#include "assets/stg08D/security_hall_scenery_object_98.inc"
+    security_hall_scenery_object_98_fields_0(&security_hall_scenery_model_39, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_99 = {
+#include "assets/stg08D/security_hall_scenery_object_99.inc"
+    security_hall_scenery_object_99_fields_0(&security_hall_scenery_model_40, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_100 = {
+#include "assets/stg08D/security_hall_scenery_object_100.inc"
+    security_hall_scenery_object_100_fields_0(&security_hall_scenery_model_40, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_101 = {
+#include "assets/stg08D/security_hall_scenery_object_101.inc"
+    security_hall_scenery_object_101_fields_0(&security_hall_scenery_model_41, NULL, NULL)
+};
+
+NJS_OBJECT security_hall_scenery_object_102 = {
+#include "assets/stg08D/security_hall_scenery_object_102.inc"
+    security_hall_scenery_object_102_fields_0(&security_hall_scenery_model_42, NULL, NULL)
+};
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+
+
+
+
+
+extern GJS_OBJECT security_hall_scenery_geometry_object_37;
+extern GJS_OBJECT security_hall_scenery_geometry_object_38;
+extern GJS_OBJECT security_hall_scenery_geometry_object_39;
+extern GJS_OBJECT security_hall_scenery_geometry_object_40;
+extern GJS_OBJECT security_hall_scenery_geometry_object_41;
+extern GJS_OBJECT security_hall_scenery_geometry_object_42;
+extern GJS_OBJECT security_hall_scenery_geometry_object_43;
+extern GJS_OBJECT security_hall_scenery_geometry_object_44;
+extern GJS_OBJECT security_hall_scenery_geometry_object_45;
+extern GJS_OBJECT security_hall_scenery_geometry_object_46;
+extern GJS_OBJECT security_hall_scenery_geometry_object_47;
+extern GJS_OBJECT security_hall_scenery_geometry_object_48;
+extern GJS_OBJECT security_hall_scenery_geometry_object_49;
+extern GJS_OBJECT security_hall_scenery_geometry_object_50;
+extern GJS_OBJECT security_hall_scenery_geometry_object_51;
+extern GJS_OBJECT security_hall_scenery_geometry_object_52;
+extern GJS_OBJECT security_hall_scenery_geometry_object_53;
+extern GJS_OBJECT security_hall_scenery_geometry_object_54;
+extern GJS_OBJECT security_hall_scenery_geometry_object_55;
+extern GJS_OBJECT security_hall_scenery_geometry_object_56;
+extern GJS_OBJECT security_hall_scenery_geometry_object_57;
+extern GJS_OBJECT security_hall_scenery_geometry_object_58;
+extern GJS_OBJECT security_hall_scenery_geometry_object_59;
+extern GJS_OBJECT security_hall_scenery_geometry_object_60;
+extern GJS_OBJECT security_hall_scenery_geometry_object_61;
+extern GJS_OBJECT security_hall_scenery_geometry_object_62;
+extern GJS_OBJECT security_hall_scenery_geometry_object_63;
+extern GJS_OBJECT security_hall_scenery_geometry_object_64;
+extern GJS_OBJECT security_hall_scenery_geometry_object_65;
+extern NJS_OBJECT security_hall_scenery_object_1;
+extern NJS_OBJECT security_hall_scenery_object_2;
+extern NJS_OBJECT security_hall_scenery_object_3;
+extern NJS_OBJECT security_hall_scenery_object_4;
+extern NJS_OBJECT security_hall_scenery_object_5;
+extern NJS_OBJECT security_hall_scenery_object_6;
+extern NJS_OBJECT security_hall_scenery_object_7;
+extern NJS_OBJECT security_hall_scenery_object_8;
+extern NJS_OBJECT security_hall_scenery_object_9;
+extern NJS_OBJECT security_hall_scenery_object_10;
+extern NJS_OBJECT security_hall_scenery_object_11;
+extern NJS_OBJECT security_hall_scenery_object_12;
+extern NJS_OBJECT security_hall_scenery_object_13;
+extern NJS_OBJECT security_hall_scenery_object_14;
+extern NJS_OBJECT security_hall_scenery_object_15;
+extern NJS_OBJECT security_hall_scenery_object_16;
+extern NJS_OBJECT security_hall_scenery_object_17;
+extern NJS_OBJECT security_hall_scenery_object_18;
+extern NJS_OBJECT security_hall_scenery_object_19;
+extern NJS_OBJECT security_hall_scenery_object_20;
+extern NJS_OBJECT security_hall_scenery_object_21;
+extern NJS_OBJECT security_hall_scenery_object_22;
+extern NJS_OBJECT security_hall_scenery_object_23;
+extern NJS_OBJECT security_hall_scenery_object_24;
+extern NJS_OBJECT security_hall_scenery_object_25;
+extern NJS_TEXLIST security_hall_scenery_texture_list;
+extern NJS_OBJECT security_hall_scenery_object_26;
+extern NJS_OBJECT security_hall_scenery_object_27;
+extern NJS_OBJECT security_hall_scenery_object_28;
+extern NJS_OBJECT security_hall_scenery_object_29;
+extern NJS_OBJECT security_hall_scenery_object_30;
+extern NJS_OBJECT security_hall_scenery_object_31;
+extern NJS_OBJECT security_hall_scenery_object_32;
+extern NJS_OBJECT security_hall_scenery_object_33;
+extern NJS_OBJECT security_hall_scenery_object_34;
+extern NJS_OBJECT security_hall_scenery_object_35;
+extern NJS_OBJECT security_hall_scenery_object_36;
+extern NJS_OBJECT security_hall_scenery_object_37;
+extern NJS_OBJECT security_hall_scenery_object_38;
+extern NJS_OBJECT security_hall_scenery_object_39;
+extern NJS_OBJECT security_hall_scenery_object_40;
+extern NJS_OBJECT security_hall_scenery_object_41;
+extern NJS_OBJECT security_hall_scenery_object_42;
+extern GJS_OBJECT security_hall_scenery_geometry_object_66;
+extern GJS_OBJECT security_hall_scenery_geometry_object_67;
+extern GJS_OBJECT security_hall_scenery_geometry_object_68;
+extern GJS_OBJECT security_hall_scenery_geometry_object_69;
+extern GJS_OBJECT security_hall_scenery_geometry_object_70;
+extern GJS_OBJECT security_hall_scenery_geometry_object_71;
+extern GJS_OBJECT security_hall_scenery_geometry_object_72;
+extern GJS_OBJECT security_hall_scenery_geometry_object_73;
+extern GJS_OBJECT security_hall_scenery_geometry_object_74;
+extern GJS_OBJECT security_hall_scenery_geometry_object_75;
+extern GJS_OBJECT security_hall_scenery_geometry_object_76;
+extern GJS_OBJECT security_hall_scenery_geometry_object_77;
+extern GJS_OBJECT security_hall_scenery_geometry_object_78;
+extern GJS_OBJECT security_hall_scenery_geometry_object_79;
+extern GJS_OBJECT security_hall_scenery_geometry_object_80;
+extern GJS_OBJECT security_hall_scenery_geometry_object_81;
+extern GJS_OBJECT security_hall_scenery_geometry_object_82;
+extern GJS_OBJECT security_hall_scenery_geometry_object_83;
+extern GJS_OBJECT security_hall_scenery_geometry_object_84;
+extern GJS_OBJECT security_hall_scenery_geometry_object_85;
+extern GJS_OBJECT security_hall_scenery_geometry_object_86;
+extern GJS_OBJECT security_hall_scenery_geometry_object_87;
+extern GJS_OBJECT security_hall_scenery_geometry_object_88;
+extern GJS_OBJECT security_hall_scenery_geometry_object_89;
+extern GJS_OBJECT security_hall_scenery_geometry_object_90;
+extern GJS_OBJECT security_hall_scenery_geometry_object_91;
+extern GJS_OBJECT security_hall_scenery_geometry_object_92;
+extern GJS_OBJECT security_hall_scenery_geometry_object_93;
+extern GJS_OBJECT security_hall_scenery_geometry_object_94;
+extern GJS_OBJECT security_hall_scenery_geometry_object_95;
+extern GJS_OBJECT security_hall_scenery_geometry_object_96;
+extern GJS_OBJECT security_hall_scenery_geometry_object_97;
+extern GJS_OBJECT security_hall_scenery_geometry_object_98;
+extern GJS_OBJECT security_hall_scenery_geometry_object_99;
+extern GJS_OBJECT security_hall_scenery_geometry_object_100;
+extern GJS_OBJECT security_hall_scenery_geometry_object_101;
+extern GJS_OBJECT security_hall_scenery_geometry_object_102;
+extern GJS_OBJECT security_hall_scenery_geometry_object_103;
+extern GJS_OBJECT security_hall_scenery_geometry_object_104;
+extern GJS_OBJECT security_hall_scenery_geometry_object_105;
+extern GJS_OBJECT security_hall_scenery_geometry_object_106;
+extern GJS_OBJECT security_hall_scenery_geometry_object_107;
+extern GJS_OBJECT security_hall_scenery_geometry_object_108;
+extern GJS_OBJECT security_hall_scenery_geometry_object_109;
+extern GJS_OBJECT security_hall_scenery_geometry_object_110;
+extern GJS_OBJECT security_hall_scenery_geometry_object_111;
+extern GJS_OBJECT security_hall_scenery_geometry_object_112;
+extern GJS_OBJECT security_hall_scenery_geometry_object_113;
+extern GJS_OBJECT security_hall_scenery_geometry_object_114;
+extern GJS_OBJECT security_hall_scenery_geometry_object_115;
+extern GJS_OBJECT security_hall_scenery_geometry_object_116;
+extern GJS_OBJECT security_hall_scenery_geometry_object_117;
+extern GJS_OBJECT security_hall_scenery_geometry_object_118;
+extern GJS_OBJECT security_hall_scenery_geometry_object_119;
+extern GJS_OBJECT security_hall_scenery_geometry_object_120;
+extern GJS_OBJECT security_hall_scenery_geometry_object_121;
+extern GJS_OBJECT security_hall_scenery_geometry_object_122;
+extern GJS_OBJECT security_hall_scenery_geometry_object_123;
+extern GJS_OBJECT security_hall_scenery_geometry_object_124;
+extern GJS_OBJECT security_hall_scenery_geometry_object_125;
+extern GJS_OBJECT security_hall_scenery_geometry_object_126;
+extern GJS_OBJECT security_hall_scenery_geometry_object_127;
+extern GJS_OBJECT security_hall_scenery_geometry_object_128;
+extern GJS_OBJECT security_hall_scenery_geometry_object_129;
+extern GJS_OBJECT security_hall_scenery_geometry_object_130;
+extern GJS_OBJECT security_hall_scenery_geometry_object_131;
+extern GJS_OBJECT security_hall_scenery_geometry_object_132;
+extern GJS_OBJECT security_hall_scenery_geometry_object_133;
+extern GJS_OBJECT security_hall_scenery_geometry_object_134;
+extern GJS_OBJECT security_hall_scenery_geometry_object_135;
+extern GJS_OBJECT security_hall_scenery_geometry_object_136;
+extern GJS_OBJECT security_hall_scenery_geometry_object_137;
+extern GJS_OBJECT security_hall_scenery_geometry_object_138;
+extern GJS_OBJECT security_hall_scenery_geometry_object_139;
+extern GJS_OBJECT security_hall_scenery_geometry_object_140;
+extern GJS_OBJECT security_hall_scenery_geometry_object_141;
+extern GJS_OBJECT security_hall_scenery_geometry_object_142;
+extern GJS_OBJECT security_hall_scenery_geometry_object_143;
+extern GJS_OBJECT security_hall_scenery_geometry_object_144;
+extern GJS_OBJECT security_hall_scenery_geometry_object_145;
+extern GJS_OBJECT security_hall_scenery_geometry_object_146;
+extern GJS_OBJECT security_hall_scenery_geometry_object_147;
+extern GJS_OBJECT security_hall_scenery_geometry_object_148;
+extern GJS_OBJECT security_hall_scenery_geometry_object_149;
+extern GJS_OBJECT security_hall_scenery_geometry_object_150;
+extern GJS_OBJECT security_hall_scenery_geometry_object_151;
+extern GJS_OBJECT security_hall_scenery_geometry_object_152;
+extern GJS_OBJECT security_hall_scenery_geometry_object_153;
+extern GJS_OBJECT security_hall_scenery_geometry_object_154;
+extern GJS_OBJECT security_hall_scenery_geometry_object_155;
+extern GJS_OBJECT security_hall_scenery_geometry_object_156;
+extern GJS_OBJECT security_hall_scenery_geometry_object_157;
+extern GJS_OBJECT security_hall_scenery_geometry_object_158;
+extern GJS_OBJECT security_hall_scenery_geometry_object_159;
+extern GJS_OBJECT security_hall_scenery_geometry_object_160;
+extern GJS_OBJECT security_hall_scenery_geometry_object_161;
+extern GJS_OBJECT security_hall_scenery_geometry_object_162;
+extern GJS_OBJECT security_hall_scenery_geometry_object_163;
+extern GJS_OBJECT security_hall_scenery_geometry_object_164;
+extern GJS_OBJECT security_hall_scenery_geometry_object_165;
+extern GJS_OBJECT security_hall_scenery_geometry_object_166;
+extern GJS_OBJECT security_hall_scenery_geometry_object_167;
+extern GJS_OBJECT security_hall_scenery_geometry_object_168;
+extern GJS_OBJECT security_hall_scenery_geometry_object_169;
+extern GJS_OBJECT security_hall_scenery_geometry_object_170;
+extern GJS_OBJECT security_hall_scenery_geometry_object_171;
+extern GJS_OBJECT security_hall_scenery_geometry_object_172;
+extern GJS_OBJECT security_hall_scenery_geometry_object_173;
+extern GJS_OBJECT security_hall_scenery_geometry_object_174;
+extern GJS_OBJECT security_hall_scenery_geometry_object_175;
+extern GJS_OBJECT security_hall_scenery_geometry_object_176;
+extern GJS_OBJECT security_hall_scenery_geometry_object_177;
+extern NJS_OBJECT security_hall_scenery_object_43;
+extern NJS_OBJECT security_hall_scenery_object_44;
+extern NJS_OBJECT security_hall_scenery_object_45;
+extern NJS_OBJECT security_hall_scenery_object_46;
+extern NJS_OBJECT security_hall_scenery_object_47;
+extern NJS_OBJECT security_hall_scenery_object_48;
+extern NJS_OBJECT security_hall_scenery_object_49;
+extern NJS_OBJECT security_hall_scenery_object_50;
+extern NJS_OBJECT security_hall_scenery_object_51;
+extern NJS_OBJECT security_hall_scenery_object_52;
+extern NJS_OBJECT security_hall_scenery_object_53;
+extern NJS_OBJECT security_hall_scenery_object_54;
+extern NJS_OBJECT security_hall_scenery_object_55;
+extern NJS_OBJECT security_hall_scenery_object_56;
+extern NJS_OBJECT security_hall_scenery_object_57;
+extern NJS_OBJECT security_hall_scenery_object_58;
+extern NJS_OBJECT security_hall_scenery_object_59;
+extern NJS_OBJECT security_hall_scenery_object_60;
+extern NJS_OBJECT security_hall_scenery_object_61;
+extern NJS_OBJECT security_hall_scenery_object_62;
+extern NJS_OBJECT security_hall_scenery_object_63;
+extern NJS_OBJECT security_hall_scenery_object_64;
+extern NJS_OBJECT security_hall_scenery_object_65;
+extern NJS_OBJECT security_hall_scenery_object_66;
+extern NJS_OBJECT security_hall_scenery_object_67;
+extern NJS_OBJECT security_hall_scenery_object_68;
+extern NJS_OBJECT security_hall_scenery_object_69;
+extern NJS_OBJECT security_hall_scenery_object_70;
+extern NJS_OBJECT security_hall_scenery_object_71;
+extern NJS_OBJECT security_hall_scenery_object_72;
+extern NJS_OBJECT security_hall_scenery_object_73;
+extern NJS_OBJECT security_hall_scenery_object_74;
+extern NJS_OBJECT security_hall_scenery_object_75;
+extern NJS_OBJECT security_hall_scenery_object_76;
+extern NJS_OBJECT security_hall_scenery_object_77;
+extern NJS_OBJECT security_hall_scenery_object_78;
+extern NJS_OBJECT security_hall_scenery_object_79;
+extern NJS_OBJECT security_hall_scenery_object_80;
+extern NJS_OBJECT security_hall_scenery_object_81;
+extern NJS_OBJECT security_hall_scenery_object_82;
+extern NJS_OBJECT security_hall_scenery_object_83;
+extern NJS_OBJECT security_hall_scenery_object_84;
+extern NJS_OBJECT security_hall_scenery_object_85;
+extern NJS_OBJECT security_hall_scenery_object_86;
+extern NJS_OBJECT security_hall_scenery_object_87;
+extern NJS_OBJECT security_hall_scenery_object_88;
+extern NJS_OBJECT security_hall_scenery_object_89;
+extern NJS_OBJECT security_hall_scenery_object_90;
+extern NJS_OBJECT security_hall_scenery_object_91;
+extern NJS_OBJECT security_hall_scenery_object_92;
+extern NJS_OBJECT security_hall_scenery_object_93;
+extern NJS_OBJECT security_hall_scenery_object_94;
+extern NJS_OBJECT security_hall_scenery_object_95;
+extern NJS_OBJECT security_hall_scenery_object_96;
+extern NJS_OBJECT security_hall_scenery_object_97;
+extern NJS_OBJECT security_hall_scenery_object_98;
+extern NJS_OBJECT security_hall_scenery_object_99;
+extern NJS_OBJECT security_hall_scenery_object_100;
+extern NJS_OBJECT security_hall_scenery_object_101;
+extern NJS_OBJECT security_hall_scenery_object_102;
+extern GJS_OBJECT security_hall_scenery_geometry_object_4;
+extern GJS_OBJECT security_hall_scenery_geometry_object_5;
+extern GJS_OBJECT security_hall_scenery_geometry_object_6;
+extern GJS_OBJECT security_hall_scenery_geometry_object_1;
+extern GJS_OBJECT security_hall_scenery_geometry_object_7;
+extern GJS_OBJECT security_hall_scenery_geometry_object_8;
+extern GJS_OBJECT security_hall_scenery_geometry_object_9;
+extern GJS_OBJECT security_hall_scenery_geometry_object_10;
+extern GJS_OBJECT security_hall_scenery_geometry_object_11;
+extern GJS_OBJECT security_hall_scenery_geometry_object_12;
+extern GJS_OBJECT security_hall_scenery_geometry_object_13;
+extern GJS_OBJECT security_hall_scenery_geometry_object_14;
+extern GJS_OBJECT security_hall_scenery_geometry_object_15;
+extern GJS_OBJECT security_hall_scenery_geometry_object_16;
+extern GJS_OBJECT security_hall_scenery_geometry_object_17;
+extern GJS_OBJECT security_hall_scenery_geometry_object_18;
+extern GJS_OBJECT security_hall_scenery_geometry_object_2;
+extern GJS_OBJECT security_hall_scenery_geometry_object_19;
+extern GJS_OBJECT security_hall_scenery_geometry_object_20;
+extern GJS_OBJECT security_hall_scenery_geometry_object_21;
+extern GJS_OBJECT security_hall_scenery_geometry_object_22;
+extern GJS_OBJECT security_hall_scenery_geometry_object_23;
+extern GJS_OBJECT security_hall_scenery_geometry_object_24;
+extern GJS_OBJECT security_hall_scenery_geometry_object_25;
+extern GJS_OBJECT security_hall_scenery_geometry_object_26;
+extern GJS_OBJECT security_hall_scenery_geometry_object_27;
+extern GJS_OBJECT security_hall_scenery_geometry_object_28;
+extern GJS_OBJECT security_hall_scenery_geometry_object_29;
+extern GJS_OBJECT security_hall_scenery_geometry_object_30;
+extern GJS_OBJECT security_hall_scenery_geometry_object_31;
+extern GJS_OBJECT security_hall_scenery_geometry_object_32;
+extern GJS_OBJECT security_hall_scenery_geometry_object_33;
+extern GJS_OBJECT security_hall_scenery_geometry_object_34;
+extern GJS_OBJECT security_hall_scenery_geometry_object_3;
+extern GJS_OBJECT security_hall_scenery_geometry_object_35;
+extern GJS_OBJECT security_hall_scenery_geometry_object_36;
+
+OBJ_LANDENTRY security_hall_security_hall_land_table[279] __attribute__((aligned(8))) = {
+#include "assets/stg08D/security_hall_security_hall_land_resource_payload.inc"
+    { security_hall_security_hall_land_resource_payload_fields_0(&security_hall_scenery_geometry_object_65, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_1(&security_hall_scenery_geometry_object_177, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_2(&security_hall_scenery_geometry_object_64, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_3(&security_hall_scenery_geometry_object_63, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_4(&security_hall_scenery_geometry_object_176, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_5(&security_hall_scenery_geometry_object_175, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_6(&security_hall_scenery_geometry_object_62, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_7(&security_hall_scenery_geometry_object_174, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_8(&security_hall_scenery_geometry_object_173, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_9(&security_hall_scenery_geometry_object_172, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_10(&security_hall_scenery_geometry_object_171, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_11(&security_hall_scenery_geometry_object_170, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_12(&security_hall_scenery_geometry_object_169, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_13(&security_hall_scenery_geometry_object_168, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_14(&security_hall_scenery_geometry_object_61, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_15(&security_hall_scenery_geometry_object_167, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_16(&security_hall_scenery_geometry_object_60, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_17(&security_hall_scenery_geometry_object_166, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_18(&security_hall_scenery_geometry_object_165, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_19(&security_hall_scenery_geometry_object_59, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_20(&security_hall_scenery_geometry_object_164, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_21(&security_hall_scenery_geometry_object_163, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_22(&security_hall_scenery_geometry_object_162, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_23(&security_hall_scenery_geometry_object_161, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_24(&security_hall_scenery_geometry_object_160, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_25(&security_hall_scenery_geometry_object_58, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_26(&security_hall_scenery_geometry_object_159, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_27(&security_hall_scenery_geometry_object_57, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_28(&security_hall_scenery_geometry_object_158, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_29(&security_hall_scenery_geometry_object_56, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_30(&security_hall_scenery_geometry_object_55, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_31(&security_hall_scenery_geometry_object_54, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_32(&security_hall_scenery_geometry_object_157, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_33(&security_hall_scenery_geometry_object_53, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_34(&security_hall_scenery_geometry_object_52, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_35(&security_hall_scenery_geometry_object_156, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_36(&security_hall_scenery_geometry_object_155, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_37(&security_hall_scenery_geometry_object_154, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_38(&security_hall_scenery_geometry_object_153, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_39(&security_hall_scenery_geometry_object_152, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_40(&security_hall_scenery_geometry_object_151, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_41(&security_hall_scenery_geometry_object_150, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_42(&security_hall_scenery_geometry_object_149, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_43(&security_hall_scenery_geometry_object_148, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_44(&security_hall_scenery_geometry_object_147, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_45(&security_hall_scenery_geometry_object_146, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_46(&security_hall_scenery_geometry_object_145, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_47(&security_hall_scenery_geometry_object_144, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_48(&security_hall_scenery_geometry_object_51, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_49(&security_hall_scenery_geometry_object_143, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_50(&security_hall_scenery_geometry_object_142, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_51(&security_hall_scenery_geometry_object_141, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_52(&security_hall_scenery_geometry_object_140, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_53(&security_hall_scenery_geometry_object_139, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_54(&security_hall_scenery_geometry_object_138, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_55(&security_hall_scenery_geometry_object_137, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_56(&security_hall_scenery_geometry_object_136, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_57(&security_hall_scenery_geometry_object_135, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_58(&security_hall_scenery_geometry_object_134, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_59(&security_hall_scenery_geometry_object_133, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_60(&security_hall_scenery_geometry_object_132, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_61(&security_hall_scenery_geometry_object_131, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_62(&security_hall_scenery_geometry_object_50, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_63(&security_hall_scenery_geometry_object_49, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_64(&security_hall_scenery_geometry_object_48, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_65(&security_hall_scenery_geometry_object_47, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_66(&security_hall_scenery_geometry_object_46, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_67(&security_hall_scenery_geometry_object_45, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_68(&security_hall_scenery_geometry_object_44, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_69(&security_hall_scenery_geometry_object_43, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_70(&security_hall_scenery_geometry_object_42, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_71(&security_hall_scenery_geometry_object_41, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_72(&security_hall_scenery_geometry_object_40, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_73(&security_hall_scenery_geometry_object_39, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_74(&security_hall_scenery_geometry_object_130, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_75(&security_hall_scenery_geometry_object_38, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_76(&security_hall_scenery_geometry_object_129, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_77(&security_hall_scenery_geometry_object_37, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_78(&security_hall_scenery_geometry_object_36, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_79(&security_hall_scenery_geometry_object_128, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_80(&security_hall_scenery_geometry_object_127, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_81(&security_hall_scenery_geometry_object_126, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_82(&security_hall_scenery_geometry_object_125, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_83(&security_hall_scenery_geometry_object_124, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_84(&security_hall_scenery_geometry_object_123, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_85(&security_hall_scenery_geometry_object_122, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_86(&security_hall_scenery_geometry_object_35, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_87(&security_hall_scenery_geometry_object_34, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_88(&security_hall_scenery_geometry_object_33, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_89(&security_hall_scenery_geometry_object_32, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_90(&security_hall_scenery_geometry_object_31, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_91(&security_hall_scenery_geometry_object_30, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_92(&security_hall_scenery_geometry_object_29, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_93(&security_hall_scenery_geometry_object_28, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_94(&security_hall_scenery_geometry_object_27, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_95(&security_hall_scenery_geometry_object_26, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_96(&security_hall_scenery_geometry_object_25, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_97(&security_hall_scenery_geometry_object_121, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_98(&security_hall_scenery_geometry_object_24, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_99(&security_hall_scenery_geometry_object_23, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_100(&security_hall_scenery_geometry_object_120, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_101(&security_hall_scenery_geometry_object_22, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_102(&security_hall_scenery_geometry_object_119, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_103(&security_hall_scenery_geometry_object_118, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_104(&security_hall_scenery_geometry_object_117, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_105(&security_hall_scenery_geometry_object_21, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_106(&security_hall_scenery_geometry_object_20, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_107(&security_hall_scenery_geometry_object_116, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_108(&security_hall_scenery_geometry_object_19, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_109(&security_hall_scenery_geometry_object_18, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_110(&security_hall_scenery_geometry_object_115, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_111(&security_hall_scenery_geometry_object_114, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_112(&security_hall_scenery_geometry_object_113, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_113(&security_hall_scenery_geometry_object_112, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_114(&security_hall_scenery_geometry_object_111, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_115(&security_hall_scenery_geometry_object_110, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_116(&security_hall_scenery_geometry_object_109, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_117(&security_hall_scenery_geometry_object_108, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_118(&security_hall_scenery_geometry_object_107, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_119(&security_hall_scenery_geometry_object_106, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_120(&security_hall_scenery_geometry_object_105, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_121(&security_hall_scenery_geometry_object_104, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_122(&security_hall_scenery_geometry_object_103, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_123(&security_hall_scenery_geometry_object_17, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_124(&security_hall_scenery_geometry_object_102, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_125(&security_hall_scenery_geometry_object_101, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_126(&security_hall_scenery_geometry_object_100, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_127(&security_hall_scenery_geometry_object_16, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_128(&security_hall_scenery_geometry_object_99, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_129(&security_hall_scenery_geometry_object_98, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_130(&security_hall_scenery_geometry_object_97, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_131(&security_hall_scenery_geometry_object_96, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_132(&security_hall_scenery_geometry_object_95, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_133(&security_hall_scenery_geometry_object_94, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_134(&security_hall_scenery_geometry_object_93, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_135(&security_hall_scenery_geometry_object_92, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_136(&security_hall_scenery_geometry_object_91, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_137(&security_hall_scenery_geometry_object_90, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_138(&security_hall_scenery_geometry_object_89, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_139(&security_hall_scenery_geometry_object_88, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_140(&security_hall_scenery_geometry_object_87, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_141(&security_hall_scenery_geometry_object_15, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_142(&security_hall_scenery_geometry_object_86, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_143(&security_hall_scenery_geometry_object_85, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_144(&security_hall_scenery_geometry_object_84, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_145(&security_hall_scenery_geometry_object_83, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_146(&security_hall_scenery_geometry_object_82, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_147(&security_hall_scenery_geometry_object_81, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_148(&security_hall_scenery_geometry_object_80, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_149(&security_hall_scenery_geometry_object_14, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_150(&security_hall_scenery_geometry_object_79, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_151(&security_hall_scenery_geometry_object_78, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_152(&security_hall_scenery_geometry_object_77, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_153(&security_hall_scenery_geometry_object_76, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_154(&security_hall_scenery_geometry_object_75, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_155(&security_hall_scenery_geometry_object_74, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_156(&security_hall_scenery_geometry_object_73, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_157(&security_hall_scenery_geometry_object_72, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_158(&security_hall_scenery_geometry_object_71, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_159(&security_hall_scenery_geometry_object_70, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_160(&security_hall_scenery_geometry_object_69, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_161(&security_hall_scenery_geometry_object_68, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_162(&security_hall_scenery_geometry_object_67, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_163(&security_hall_scenery_geometry_object_13, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_164(&security_hall_scenery_geometry_object_66, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_165(&security_hall_scenery_geometry_object_12, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_166(&security_hall_scenery_geometry_object_11, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_167(&security_hall_scenery_geometry_object_10, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_168(&security_hall_scenery_geometry_object_9, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_169(&security_hall_scenery_geometry_object_8, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_170(&security_hall_scenery_geometry_object_7, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_171(&security_hall_scenery_geometry_object_6, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_172(&security_hall_scenery_geometry_object_5, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_173(&security_hall_scenery_geometry_object_4, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_174(&security_hall_scenery_geometry_object_3, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_175(&security_hall_scenery_geometry_object_2, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_176(&security_hall_scenery_geometry_object_1, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_177(&security_hall_scenery_object_43, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_178(&security_hall_scenery_object_44, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_179(&security_hall_scenery_object_45, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_180(&security_hall_scenery_object_1, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_181(&security_hall_scenery_object_2, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_182(&security_hall_scenery_object_3, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_183(&security_hall_scenery_object_46, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_184(&security_hall_scenery_object_47, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_185(&security_hall_scenery_object_48, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_186(&security_hall_scenery_object_49, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_187(&security_hall_scenery_object_4, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_188(&security_hall_scenery_object_5, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_189(&security_hall_scenery_object_6, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_190(&security_hall_scenery_object_7, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_191(&security_hall_scenery_object_8, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_192(&security_hall_scenery_object_9, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_193(&security_hall_scenery_object_10, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_194(&security_hall_scenery_object_11, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_195(&security_hall_scenery_object_50, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_196(&security_hall_scenery_object_12, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_197(&security_hall_scenery_object_13, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_198(&security_hall_scenery_object_14, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_199(&security_hall_scenery_object_15, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_200(&security_hall_scenery_object_16, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_201(&security_hall_scenery_object_17, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_202(&security_hall_scenery_object_18, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_203(&security_hall_scenery_object_19, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_204(&security_hall_scenery_object_20, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_205(&security_hall_scenery_object_51, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_206(&security_hall_scenery_object_52, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_207(&security_hall_scenery_object_21, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_208(&security_hall_scenery_object_22, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_209(&security_hall_scenery_object_23, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_210(&security_hall_scenery_object_24, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_211(&security_hall_scenery_object_25, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_212(&security_hall_scenery_object_26, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_213(&security_hall_scenery_object_27, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_214(&security_hall_scenery_object_28, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_215(&security_hall_scenery_object_53, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_216(&security_hall_scenery_object_54, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_217(&security_hall_scenery_object_55, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_218(&security_hall_scenery_object_56, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_219(&security_hall_scenery_object_57, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_220(&security_hall_scenery_object_58, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_221(&security_hall_scenery_object_59, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_222(&security_hall_scenery_object_29, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_223(&security_hall_scenery_object_30, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_224(&security_hall_scenery_object_60, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_225(&security_hall_scenery_object_61, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_226(&security_hall_scenery_object_62, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_227(&security_hall_scenery_object_63, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_228(&security_hall_scenery_object_64, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_229(&security_hall_scenery_object_65, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_230(&security_hall_scenery_object_66, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_231(&security_hall_scenery_object_67, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_232(&security_hall_scenery_object_68, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_233(&security_hall_scenery_object_69, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_234(&security_hall_scenery_object_70, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_235(&security_hall_scenery_object_71, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_236(&security_hall_scenery_object_72, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_237(&security_hall_scenery_object_73, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_238(&security_hall_scenery_object_74, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_239(&security_hall_scenery_object_75, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_240(&security_hall_scenery_object_76, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_241(&security_hall_scenery_object_77, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_242(&security_hall_scenery_object_78, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_243(&security_hall_scenery_object_79, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_244(&security_hall_scenery_object_80, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_245(&security_hall_scenery_object_81, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_246(&security_hall_scenery_object_82, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_247(&security_hall_scenery_object_83, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_248(&security_hall_scenery_object_84, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_249(&security_hall_scenery_object_85, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_250(&security_hall_scenery_object_86, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_251(&security_hall_scenery_object_87, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_252(&security_hall_scenery_object_88, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_253(&security_hall_scenery_object_89, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_254(&security_hall_scenery_object_90, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_255(&security_hall_scenery_object_91, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_256(&security_hall_scenery_object_92, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_257(&security_hall_scenery_object_93, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_258(&security_hall_scenery_object_94, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_259(&security_hall_scenery_object_95, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_260(&security_hall_scenery_object_96, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_261(&security_hall_scenery_object_31, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_262(&security_hall_scenery_object_32, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_263(&security_hall_scenery_object_33, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_264(&security_hall_scenery_object_34, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_265(&security_hall_scenery_object_35, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_266(&security_hall_scenery_object_36, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_267(&security_hall_scenery_object_37, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_268(&security_hall_scenery_object_38, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_269(&security_hall_scenery_object_97, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_270(&security_hall_scenery_object_39, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_271(&security_hall_scenery_object_98, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_272(&security_hall_scenery_object_40, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_273(&security_hall_scenery_object_99, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_274(&security_hall_scenery_object_100, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_275(&security_hall_scenery_object_41, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_276(&security_hall_scenery_object_101, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_277(&security_hall_scenery_object_42, NULL) },
+    { security_hall_security_hall_land_resource_payload_fields_278(&security_hall_scenery_object_102, NULL) },
+};
+
+char security_hall_landtx08_label[9] __attribute__((aligned(4))) = "landtx08";
+
+OBJ_LANDTABLE security_hall_security_hall_land_land_table = {
+#include "assets/stg08D/security_hall_security_hall_land_land_table.inc"
+    security_hall_security_hall_land_land_table_fields_0(security_hall_security_hall_land_table, NULL, security_hall_landtx08_label, &security_hall_scenery_texture_list)
+};

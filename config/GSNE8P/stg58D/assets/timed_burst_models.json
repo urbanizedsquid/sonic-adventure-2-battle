@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_timed_burst_models_timed_burst_uv_program!.data:0x6f534",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_iron_gate_2p_timed_burst_models_timed_burst_uv_program"
+    },
+    {
+      "symbol": "iron_gate_2p_timed_burst_models_01_vertices!.data:0x6dd14",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_iron_gate_2p_timed_burst_models_01_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_timed_burst_models_02_vertices!.data:0x6f210",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_iron_gate_2p_timed_burst_models_02_vertices"
+    },
+    {
+      "symbol": "iron_gate_2p_timed_burst_models_model_01_polygons!.data:0x6dae8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_iron_gate_2p_timed_burst_models_model_01_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_timed_burst_models_model_02_polygons!.data:0x6f128",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_iron_gate_2p_timed_burst_models_model_02_polygons"
+    },
+    {
+      "symbol": "iron_gate_2p_timed_burst_model_polygon_commands!.data:0x6e038",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_lbl_58_data_6E038"
+    },
+    {
+      "symbol": "iron_gate_2p_timed_burst_models_vertices_02!.data:0x6e6b4",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_iron_gate_2p_timed_burst_models_vertices_02"
+    }
+  ]
+}

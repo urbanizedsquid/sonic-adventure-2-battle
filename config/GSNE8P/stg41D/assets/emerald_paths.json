@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_01!.data:0x61be0",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_02!.data:0x61e54",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_03!.data:0x61ff0",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_04!.data:0x6212c",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_05!.data:0x62508",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_05"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_06!.data:0x62704",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_06"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_07!.data:0x628d0",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_07"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_08!.data:0x62cac",
+      "format": "asset:NJS_POINT3:61",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_08"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_09!.data:0x62f98",
+      "format": "asset:NJS_POINT3:91",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_09"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_10!.data:0x633ec",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_10"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_11!.data:0x63660",
+      "format": "asset:NJS_POINT3:57",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_11"
+    },
+    {
+      "symbol": "wild_canyon_2p_emerald_paths_positions_12!.data:0x6391c",
+      "format": "asset:NJS_POINT3:101",
+      "name": "ASSET_wild_canyon_2p_emerald_paths_positions_12"
+    }
+  ]
+}

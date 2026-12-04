@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_lens_flare_textures_gc_lens_flare_records!.data:0xd3c3c",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_dry_lagoon_lens_flare_textures_gc_lens_flare_records"
+    },
+    {
+      "symbol": "dry_lagoon_lens_flare_textures_texture_animation!.data:0xd3b7c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_dry_lagoon_lens_flare_textures_texture_animation"
+    }
+  ]
+}

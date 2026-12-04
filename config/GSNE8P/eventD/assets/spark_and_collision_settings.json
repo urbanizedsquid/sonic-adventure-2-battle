@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_static_collision_tasks_collision_shapes_1!.data:0x20d8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_static_collision_tasks_collision_shapes_1"
+    },
+    {
+      "symbol": "shared_static_collision_tasks_collision_shapes_2!.data:0x2108",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_static_collision_tasks_collision_shapes_2"
+    },
+    {
+      "symbol": "shared_static_collision_tasks_collision_shapes_3!.data:0x2138",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_static_collision_tasks_collision_shapes_3"
+    },
+    {
+      "symbol": "shared_static_collision_tasks_collision_shapes_4!.data:0x2168",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_static_collision_tasks_collision_shapes_4"
+    }
+  ]
+}

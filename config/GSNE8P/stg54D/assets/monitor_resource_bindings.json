@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pGroundMonitorBrokenCollision!.data:0x143590",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_PyramidCave2pGroundMonitorBrokenCollision"
+    },
+    {
+      "symbol": "pyramid_cave_2p_monitor_resource_bindings_collision_shapes_01!.data:0x143530",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_2p_monitor_resource_bindings_collision_shapes_01"
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components!.data:0xb6890",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components!.data:0xb69c8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components!.data:0xb6b00",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_1_1_materials!.data:0xb6c70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_1_2_materials!.data:0xb6cc0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_1_1_display_list!.data:0xb6ce0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_1_2_display_list!.data:0xb6de0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components!.data:0xb6ebc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components!.data:0xb6f04",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components!.data:0xb6f4c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_2_1_materials!.data:0xb6fbc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_2_1_display_list!.data:0xb7020",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_1_components!.data:0xb70cc",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_2_components!.data:0xb74d4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_3_components!.data:0xb78dc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_1_materials!.data:0xb7d0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_2_materials!.data:0xb7d5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_3_materials!.data:0xb7d64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_4_materials!.data:0xb7d6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_4_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_5_materials!.data:0xb7d74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_5_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_1_display_list!.data:0xb7d80",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_2_display_list!.data:0xb7ec0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_3_display_list!.data:0xb8020",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_4_display_list!.data:0xb8040",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_geometry_meshes_3_5_display_list!.data:0xb8080",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_sand_ocean_spring_platform_models_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_ninja_materials!.data:0xb826c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_spring_platform_models_ninja_materials"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_model_meshes_1_indices!.data:0xb8280",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_sand_ocean_spring_platform_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_model_points!.data:0xb82c8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_sand_ocean_spring_platform_models_model_points"
+    },
+    {
+      "symbol": "sand_ocean_spring_platform_models_model_normals!.data:0xb8328",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_sand_ocean_spring_platform_models_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_ambient_sound_min_repeat_delay!.rodata:0x330",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_rodata_330"
+    },
+    {
+      "symbol": "security_hall_ambient_sound_variant_random_scale!.rodata:0x32c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_rodata_32C"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+/* Use the shared Golem Child models with Green Hill's retail symbols. */
+#define final_rush_golem_child_uv_models_uv_program stg31_golem_child_uv_models_resource_storage
+#define shared_golem_child_uv_polygons_1 green_hill_golem_child_uv_polygons_1
+#define shared_golem_child_uv_vertices_1 green_hill_golem_child_uv_vertices_1
+#define final_rush_golem_child_uv_models_model_01 GreenHillGolemChildRuntimeModel_01
+#define final_rush_golem_child_uv_models_object_01 green_hill_golem_child_uv_models_object_01
+#define shared_golem_child_uv_polygons_2 green_hill_golem_child_uv_polygons_2
+#define shared_golem_child_uv_vertices_2 green_hill_golem_child_uv_vertices_2
+#define final_rush_golem_child_uv_models_model_02 GreenHillGolemChildRuntimeModel_02
+#define final_rush_golem_child_uv_models_object_02 green_hill_golem_child_uv_models_object_02
+
+#include "src/OBJECT/shared/assets/enemy/golem_child/golem_child_uv_models.inc"
+
+#include "assets/stg24D/composite_enemy_model_vertex_streams.inc"
+
+#include <OBJECT/golem_child_geometry.h>
+#include "src/OBJECT/shared/assets/enemy/golem_child/golem_child_first_mesh_polygons.inc"
+
+size_assert(CnkNormalStream9, 228);
+
+extern NJS_CNK_OBJECT green_hill_golem_child_uv_models_object_02;
+
+CnkNormalStream9 green_hill_golem_child_sibling_model_chunk_object_model_vertex_stream = {
+ASSET_eternal_engine_composite_enemy_models_chunk_object_1_model_vertices
+};
+
+NJS_CNK_MODEL green_hill_golem_child_sibling_model_chunk_object_model = {
+#include "assets/stg31D/green_hill_data_semantic_remaining_0011bc68_0011bd4c_model.inc"
+    green_hill_data_semantic_remaining_0011bc68_0011bd4c_model_fields_0((Sint32*)&green_hill_golem_child_sibling_model_chunk_object_model_vertex_stream, cannonscoreeggman_golem_child_halfwords)
+};
+
+NJS_CNK_OBJECT green_hill_golem_child_sibling_model_chunk_object = {
+#include "assets/stg31D/green_hill_data_semantic_remaining_0011bc68_0011bd4c_object.inc"
+    green_hill_data_semantic_remaining_0011bc68_0011bd4c_object_fields_0(&green_hill_golem_child_sibling_model_chunk_object_model, &green_hill_golem_child_uv_models_object_02)
+};

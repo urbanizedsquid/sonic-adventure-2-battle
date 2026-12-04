@@ -1,0 +1,223 @@
+
+#include <common/six_point_seed.h>
+
+s32 six_point_instances;
+task *six_point_task;
+SIX_POINT_POOL *six_point_pool;
+
+
+/* Shared stage particle callbacks; storage remains with existing owners. */
+#include <common/six_point_dynamics.h>
+
+void SixPointParticle_Create(const NJS_POINT3 *position, const NJS_VECTOR *velocity, f32 spread, f32 floor_y)
+{
+    task *created;
+    SIX_POINT_PARTICLE *entry;
+    s32 index;
+    NJS_VECTOR v;
+    if (six_point_task == 0) {
+        created = CreateElementalTask(IM_NONE, LEV_2, SixPointParticle_Exec, six_point_name);
+        if (created != 0) {
+            created->disp = SixPointParticle_Draw;
+            created->exec = SixPointParticle_Exec;
+            created->dest = SixPointParticle_Destroy;
+            six_point_task = created;
+            ++six_point_instances;
+        }
+    }
+    if (six_point_task != 0 && six_point_pool == 0)
+        six_point_pool = syCalloc(1, sizeof(SIX_POINT_POOL));
+    if (six_point_task != 0 && six_point_pool != 0) {
+        if ((index = six_point_pool->count) >= 254)
+            six_point_pool->first = (six_point_pool->first + 1) % 255;
+        else
+            ++index;
+        six_point_pool->count = index;
+        index += six_point_pool->first;
+        --index;
+        if (index < 0) index = 254;
+        index %= 255;
+        entry = &six_point_pool->entries[index];
+        spread *= 2.0f;
+        v.x = spread * (0.000030517578125f * rand() - 0.5f);
+        v.y = spread * (0.000030517578125f * rand() - 0.5f);
+        v.z = spread * (0.000030517578125f * rand() - 0.5f);
+        v.x += velocity->x;
+        v.y += velocity->y;
+        v.z += velocity->z;
+        entry->velocity.vector.x = v.x;
+        entry->velocity.vector.y = v.y;
+        entry->velocity.vector.z = v.z;
+        v.x = position->x;
+        v.y = position->y;
+        v.z = position->z;
+        entry->points[0].vector.x = v.x;
+        entry->points[0].vector.y = v.y;
+        entry->points[0].vector.z = v.z;
+        entry->points[1].vector.x = v.x;
+        entry->points[1].vector.y = v.y;
+        entry->points[1].vector.z = v.z;
+        entry->points[2].vector.x = v.x;
+        entry->points[2].vector.y = v.y;
+        entry->points[2].vector.z = v.z;
+        entry->points[3].vector.x = v.x;
+        entry->points[3].vector.y = v.y;
+        entry->points[3].vector.z = v.z;
+        entry->points[4].vector.x = v.x;
+        entry->points[4].vector.y = v.y;
+        entry->points[4].vector.z = v.z;
+        entry->points[5].vector.x = v.x;
+        entry->points[5].vector.y = v.y;
+        entry->points[5].vector.z = v.z;
+        entry->floor_y = floor_y;
+        entry->life = 80;
+    } else {
+        if (six_point_pool != 0) {
+            syFree(six_point_pool);
+            six_point_pool = 0;
+        }
+        if (six_point_task != 0) DestroyTask(six_point_task);
+    }
+}
+
+void SixPointParticle_Exec(task *tp)
+{
+    SIX_POINT_VECTOR *point;
+    s32 count;
+    s32 index;
+    s32 last_expired;
+    s32 point_index;
+    SIX_POINT_PARTICLE *entry;
+    f32 *component;
+    s32 old_first;
+    s32 *first;
+    f32 vx;
+    f32 vy;
+    f32 vz;
+    f32 x;
+    f32 y;
+    f32 z;
+    if (six_point_pool == NULL) {
+        DestroyTask(tp);
+        return;
+    }
+    count = six_point_pool->count;
+    index = six_point_pool->first;
+    last_expired = -1;
+    while (count-- != 0) {
+        entry = &six_point_pool->entries[index];
+        component = entry->velocity.components;
+        vx = *component++;
+        vy = *component++;
+        vz = *component;
+        component = entry->points[0].components;
+        x = *component++;
+        y = *component++;
+        z = *component;
+        vx *= six_point_drag;
+        vy = (vy * six_point_drag) - six_point_gravity;
+        vz *= six_point_drag;
+        x += vx;
+        y += vy;
+        z += vz;
+        if (y < entry->floor_y) {
+            y = entry->floor_y;
+            vy = fabsf(vy);
+            vy = six_point_bounce * vy;
+        }
+        component = entry->velocity.components;
+        *component++ = vx;
+        *component++ = vy;
+        *component = vz;
+        component = entry->points[0].components;
+        *component++ = x;
+        *component++ = y;
+        *component = z;
+        point_index = 1;
+        point = &entry->points[1];
+        for (; point_index < 6; ++point_index) {
+            vx *= 0.97f * six_point_drag;
+            vy = (0.97f * (vy * six_point_drag)) - six_point_gravity;
+            vz *= 0.97f * six_point_drag;
+            x += vx;
+            y += vy;
+            z += vz;
+            if (y < entry->floor_y) {
+                y = entry->floor_y;
+                vy = fabsf(vy);
+                vy = six_point_bounce * vy;
+            }
+            component = point->components;
+            *component++ = x;
+            *component++ = y;
+            *component = z;
+            ++point;
+        }
+        --entry->life;
+        /* Original trims through the last expired entry, including earlier live ones. */
+        if (entry->life <= 0)
+            last_expired = index;
+        index = (index + 1) % 255;
+    }
+    if (last_expired >= 0) {
+        SIX_POINT_POOL *pool;
+        s32 old_end;
+        s32 new_first;
+        pool = six_point_pool;
+        old_first = *(first = &pool->first);
+        old_end = old_first + pool->count;
+        if ((new_first = (last_expired + 1) % 255) < old_first) {
+            *first = new_first;
+            new_first += 255;
+        } else {
+            *first = new_first;
+        }
+        six_point_pool->count = old_end - new_first;
+    }
+    if (six_point_pool->count == 0)
+        DestroyTask(tp);
+}
+
+
+void SixPointParticle_Draw(task *tp)
+{
+    s32 count;
+    s32 index;
+    s32 point_index;
+    SIX_POINT_PARTICLE *entry;
+    u32 channel;
+    f32 size;
+    f32 minimum_size;
+    if (six_point_pool == NULL)
+        return;
+    count = six_point_pool->count;
+    index = six_point_pool->first;
+    while (count-- != 0) {
+        entry = &six_point_pool->entries[index];
+        index = (index + 1) % 255;
+        channel = 0;
+        size = six_point_size / 6.0f;
+        for (point_index = 0; point_index < 6; channel += 51u, ++point_index) {
+            /* The first submitted size is two sixths; preserve successive rounding. */
+            size += six_point_size / 6.0f;
+            njSetTexture(&six_point_texture_list);
+            njPointDriverBegin(0, 0xFF000000u + (channel << 16) + (channel << 8) + channel, 0);
+            if (size < (minimum_size = 0.023f))
+                njPointDriverDraw(&entry->points[point_index].vector, 1, minimum_size, minimum_size);
+            else
+                njPointDriverDraw(&entry->points[point_index].vector, 1, size, size);
+            njPointDriverEnd();
+        }
+    }
+}
+
+void SixPointParticle_Destroy(task *tp)
+{
+    if (six_point_pool != NULL) {
+        syFree(six_point_pool);
+        six_point_pool = NULL;
+    }
+    if (six_point_task == tp)
+        six_point_task = NULL;
+    --six_point_instances;
+}

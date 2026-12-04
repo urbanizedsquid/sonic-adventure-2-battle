@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FlutterParticleCirclePosition!.rodata:0x5dc",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlutterParticleCirclePosition"
+    },
+    {
+      "symbol": "FlutterParticleCircleVelocity!.rodata:0x5d0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlutterParticleCircleVelocity"
+    }
+  ]
+}

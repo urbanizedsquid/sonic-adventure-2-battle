@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_ambient_sound_min_repeat_delay!.rodata:0x330",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_5_rodata_330"
+    },
+    {
+      "symbol": "pumpkin_hill_com_obj_dmy_se_text!.data:0x46ac0",
+      "format": "asset:u8:12",
+      "name": "ASSET_pumpkin_hill_com_obj_dmy_se_text"
+    },
+    {
+      "symbol": "pumpkin_hill_ambient_sound_variant_random_scale!.rodata:0x32c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_5_rodata_32C"
+    }
+  ]
+}

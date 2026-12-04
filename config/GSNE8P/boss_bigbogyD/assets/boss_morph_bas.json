@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_boss_morph_base_model_collision_shapes_1!.data:0x41d8c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_king_boom_boo_boss_morph_base_model_collision_shapes_1"
+    },
+    {
+      "symbol": "king_boom_boo_boss_morph_base_model_collision_shapes_2!.data:0x41dbc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_king_boom_boo_boss_morph_base_model_collision_shapes_2"
+    },
+    {
+      "symbol": "king_boom_boo_boss_morph_base_model_float_half!.data:0x41dec",
+      "format": "asset:f32",
+      "name": "ASSET_king_boom_boo_boss_morph_base_model_float_half"
+    },
+    {
+      "symbol": "kingBoomBooSandglassSandAlpha!.data:0x41df0",
+      "format": "asset:f32",
+      "name": "ASSET_kingBoomBooSandglassSandAlpha"
+    },
+    {
+      "symbol": "king_boom_boo_boss_morph_base_model_chunk_model_polygon_list!.data:0x41ba0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_king_boom_boo_boss_morph_base_model_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_boss_morph_base_model_vertex_list!.data:0x41c18",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_king_boom_boo_boss_morph_base_model_vertex_list"
+    }
+  ]
+}

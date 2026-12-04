@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "TitleCosmicWallLevel3Text!.data:0x12f4",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleCosmicWallLevel3Text"
+    },
+    {
+      "symbol": "TitleDeathChamberLevel4Text!.data:0x11f0",
+      "format": "asset:u8:22",
+      "name": "ASSET_TitleDeathChamberLevel4Text"
+    },
+    {
+      "symbol": "TitleDeckRaceLevel1Text!.data:0x1260",
+      "format": "asset:u8:18",
+      "name": "ASSET_TitleDeckRaceLevel1Text"
+    },
+    {
+      "symbol": "TitleDemoEntries!.data:0x13e0",
+      "format": "asset:Fields_R_s8_s8_A2_s8_E:6",
+      "name": "ASSET_TitleDemoEntries"
+    },
+    {
+      "symbol": "TitleDryLagoonLevel2Text!.data:0x115c",
+      "format": "asset:u8:19",
+      "name": "ASSET_TitleDryLagoonLevel2Text"
+    },
+    {
+      "symbol": "TitleEggQuarterLevel2Text!.data:0x1170",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleEggQuarterLevel2Text"
+    },
+    {
+      "symbol": "TitleEternalEngineLevel4Text!.data:0x1308",
+      "format": "asset:u8:23",
+      "name": "ASSET_TitleEternalEngineLevel4Text"
+    },
+    {
+      "symbol": "TitleHiddenBaseLevel2Text!.data:0x12b4",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleHiddenBaseLevel2Text"
+    },
+    {
+      "symbol": "TitleIronGateLevel2Text!.data:0x12a0",
+      "format": "asset:u8:18",
+      "name": "ASSET_TitleIronGateLevel2Text"
+    },
+    {
+      "symbol": "TitleLostColonyLevel4Text!.data:0x1320",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleLostColonyLevel4Text"
+    },
+    {
+      "symbol": "TitleMadSpaceLevel4Text!.data:0x11dc",
+      "format": "asset:u8:18",
+      "name": "ASSET_TitleMadSpaceLevel4Text"
+    },
+    {
+      "symbol": "TitleMechVersusStageIds!.data:0x1234",
+      "format": "asset:Fields_R_s16_s16_E:11",
+      "name": "ASSET_TitleMechVersusStageIds"
+    },
+    {
+      "symbol": "TitleMeteorHerdLevel3Text!.data:0x11c8",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleMeteorHerdLevel3Text"
+    },
+    {
+      "symbol": "TitleMissionStreetLevel3Text!.data:0x12c8",
+      "format": "asset:u8:23",
+      "name": "ASSET_TitleMissionStreetLevel3Text"
+    },
+    {
+      "symbol": "TitlePlanetQuestLevel1Text!.data:0x1144",
+      "format": "asset:u8:21",
+      "name": "ASSET_TitlePlanetQuestLevel1Text"
+    },
+    {
+      "symbol": "TitlePoolQuestLevel1Text!.data:0x1130",
+      "format": "asset:u8:19",
+      "name": "ASSET_TitlePoolQuestLevel1Text"
+    },
+    {
+      "symbol": "TitlePumpkinHillLevel3Text!.data:0x11b0",
+      "format": "asset:u8:21",
+      "name": "ASSET_TitlePumpkinHillLevel3Text"
+    },
+    {
+      "symbol": "TitlePyramidRaceLevel1Text!.data:0x1274",
+      "format": "asset:u8:21",
+      "name": "ASSET_TitlePyramidRaceLevel1Text"
+    },
+    {
+      "symbol": "TitleSandOceanLevel3Text!.data:0x12e0",
+      "format": "asset:u8:19",
+      "name": "ASSET_TitleSandOceanLevel3Text"
+    },
+    {
+      "symbol": "TitleSecurityHallLevel2Text!.data:0x1184",
+      "format": "asset:u8:22",
+      "name": "ASSET_TitleSecurityHallLevel2Text"
+    },
+    {
+      "symbol": "TitleTreasureVersusStageIds!.data:0x1104",
+      "format": "asset:Fields_R_s16_s16_E:11",
+      "name": "ASSET_TitleTreasureVersusStageIds"
+    },
+    {
+      "symbol": "TitleWeaponsBedLevel2Text!.data:0x128c",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleWeaponsBedLevel2Text"
+    },
+    {
+      "symbol": "TitleWildCanyonLevel3Text!.data:0x119c",
+      "format": "asset:u8:20",
+      "name": "ASSET_TitleWildCanyonLevel3Text"
+    }
+  ]
+}

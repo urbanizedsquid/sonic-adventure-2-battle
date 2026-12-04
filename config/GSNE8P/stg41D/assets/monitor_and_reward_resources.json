@@ -1,0 +1,209 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x79848",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_collision_shapes_01!.data:0x78d24",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_collision_shapes_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_collision_shapes_02!.data:0x78d84",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_collision_shapes_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_01!.data:0x7790c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_02!.data:0x7795c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_03!.data:0x77fc4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_04!.data:0x78014",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_07!.data:0x78b04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_07"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_08!.data:0x78b54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_08"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_mesh_sets_01_display_list!.data:0x77980",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_mesh_sets_01_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_mesh_sets_01_display_list_01!.data:0x77a20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_mesh_sets_01_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_01_vertices!.data:0x77424",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_01_vertices"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_02_opaque_mesh_sets_display_list!.data:0x784c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_02_opaque_mesh_sets_display_list_01!.data:0x78560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_03_opaque_mesh_sets_display_list!.data:0x78b60",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_03_opaque_mesh_sets_display_list_01!.data:0x78ca0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_05!.data:0x78468",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_05"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_materials_06!.data:0x784b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_materials_06"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_mesh_sets_02_display_list!.data:0x78020",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_mesh_sets_02_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_mesh_sets_02_display_list_01!.data:0x78160",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_mesh_sets_02_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_model_01_polygons!.data:0x773ac",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_model_01_polygons"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_positions_01!.data:0x776b4",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_positions_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_positions_02!.data:0x77aa4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_positions_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_positions_03!.data:0x78210",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_positions_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_positions_04!.data:0x785e4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_positions_04"
+    },
+    {
+      "symbol": "monitor_reward_polygon_words_1!.data:0x770d0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_41_data_770D0"
+    },
+    {
+      "symbol": "monitor_reward_polygon_words_2!.data:0x78ebc",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_41_data_78EBC"
+    },
+    {
+      "symbol": "monitor_reward_polygon_words_3!.data:0x79248",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_41_data_79248"
+    },
+    {
+      "symbol": "monitor_reward_polygon_words_4!.data:0x79520",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_41_data_79520"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_uvs_01!.data:0x77804",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_uvs_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_uvs_02!.data:0x77e1c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_uvs_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_uvs_03!.data:0x78360",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_uvs_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_uvs_04!.data:0x7895c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_uvs_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vectors_01!.data:0x7775c",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vectors_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vectors_02!.data:0x77c60",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vectors_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vectors_03!.data:0x782b8",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vectors_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vectors_04!.data:0x787a0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vectors_04"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vertices_01!.data:0x77148",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vertices_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vertices_02!.data:0x78f54",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vertices_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vertices_03!.data:0x793ac",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vertices_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_monitor_and_reward_vertices_04!.data:0x796d4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_wild_canyon_2p_monitor_and_reward_vertices_04"
+    }
+  ]
+}

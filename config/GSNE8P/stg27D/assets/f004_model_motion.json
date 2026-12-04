@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_stage_float_keys_6!.data:0xa5d20",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_stage_float_keys_6"
+    },
+    {
+      "symbol": "lost_colony_stage_float_keys_7!.data:0xa5d40",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_stage_float_keys_7"
+    },
+    {
+      "symbol": "lost_colony_stage_resource_signed_halfwords_bank!.data:0xa5600",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_lost_colony_stage_resource_signed_halfwords_bank"
+    },
+    {
+      "symbol": "lost_colony_stage_angle_keys_1!.data:0xa58c4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_lost_colony_stage_angle_keys_1"
+    },
+    {
+      "symbol": "lost_colony_stage_angle_keys_2!.data:0xa5974",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_stage_angle_keys_2"
+    },
+    {
+      "symbol": "lost_colony_stage_angle_keys_3!.data:0xa5a54",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_stage_angle_keys_3"
+    },
+    {
+      "symbol": "lost_colony_stage_angle_keys_4!.data:0xa5b34",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_stage_angle_keys_4"
+    },
+    {
+      "symbol": "lost_colony_stage_angle_keys_5!.data:0xa5c14",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_stage_angle_keys_5"
+    },
+    {
+      "symbol": "lost_colony_stage_float_keys_1!.data:0xa5864",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_lost_colony_stage_float_keys_1"
+    },
+    {
+      "symbol": "lost_colony_stage_float_keys_2!.data:0xa5904",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_stage_float_keys_2"
+    },
+    {
+      "symbol": "lost_colony_stage_float_keys_3!.data:0xa59e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_stage_float_keys_3"
+    },
+    {
+      "symbol": "lost_colony_stage_float_keys_4!.data:0xa5ac4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_stage_float_keys_4"
+    },
+    {
+      "symbol": "lost_colony_stage_float_keys_5!.data:0xa5ba4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_stage_float_keys_5"
+    },
+    {
+      "symbol": "lost_colony_stage_points!.data:0xa566c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_lost_colony_stage_points"
+    },
+    {
+      "symbol": "lost_colony_stage_vectors!.data:0xa5738",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_lost_colony_stage_vectors"
+    }
+  ]
+}

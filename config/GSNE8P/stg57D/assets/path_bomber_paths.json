@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_path_bomber_paths_path_table_01!.data:0x1984e8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:60",
+      "name": "ASSET_metal_harbor_2p_path_bomber_paths_path_table_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_path_bomber_paths_path_table_02!.data:0x1989a8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_2p_path_bomber_paths_path_table_02"
+    }
+  ]
+}

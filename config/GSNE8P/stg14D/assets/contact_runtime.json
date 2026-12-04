@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_contact_runtime_collision_data_collision_shapes_1!.data:0xc1b9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_radical_highway_contact_runtime_collision_data_collision_shapes_1"
+    },
+    {
+      "symbol": "radical_highway_contact_runtime_collision_data_collision_shapes_2!.data:0xc1bfc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_radical_highway_contact_runtime_collision_data_collision_shapes_2"
+    },
+    {
+      "symbol": "radical_highway_contact_runtime_collision_data_collision_shapes_3!.data:0xc1c5c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_radical_highway_contact_runtime_collision_data_collision_shapes_3"
+    },
+    {
+      "symbol": "radical_highway_contact_runtime_collision_data_vectors!.data:0xc1b90",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_radical_highway_contact_runtime_collision_data_vectors"
+    }
+  ]
+}

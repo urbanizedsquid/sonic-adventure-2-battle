@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sandocean_kyoko_enemy_data!.data:0xdd50c",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_kyoko_enemy_vertex_stream"
+    },
+    {
+      "symbol": "sandocean_kyoko_enemy_halfwords!.data:0xdd498",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_kyoko_enemy_polygon_stream"
+    }
+  ]
+}

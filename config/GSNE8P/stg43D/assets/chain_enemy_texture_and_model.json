@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_27_model_vertices!.data:0xafb2c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A43_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_27_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_object_09!.data:0xac9c8",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_object_09"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_object_18!.data:0xae098",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_object_18"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_01_model_vertices!.data:0xaab3c",
+      "format": "asset:Fields_R_u32_u32_A36_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A2_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_01_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_02_model_vertices!.data:0xab01c",
+      "format": "asset:Fields_R_u32_u32_A11_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_02_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_04_model_vertices!.data:0xab268",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_04_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_05_model_vertices!.data:0xab5dc",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_05_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_06_model_vertices!.data:0xaba30",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_06_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_08_model_vertices!.data:0xabe4c",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_08_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_10_model_vertices!.data:0xaca04",
+      "format": "asset:Fields_R_u32_u32_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_10_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_11_model_vertices!.data:0xacc78",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_11_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_12_model_vertices!.data:0xacf7c",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_12_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_13_model_vertices!.data:0xad1d8",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_13_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_14_model_vertices!.data:0xad434",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_14_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_15_model_vertices!.data:0xad690",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_15_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_16_model_vertices!.data:0xad844",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_16_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_17_model_vertices!.data:0xadc28",
+      "format": "asset:Fields_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_17_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_19_model_vertices!.data:0xae0d0",
+      "format": "asset:Fields_R_u32_u32_A7_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_19_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_20_model_vertices!.data:0xae32c",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_20_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_21_model_vertices!.data:0xae630",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_21_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_22_model_vertices!.data:0xae88c",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_22_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_23_model_vertices!.data:0xaeae8",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_23_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_24_model_vertices!.data:0xaed44",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_24_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_25_model_vertices!.data:0xaeef8",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_25_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_26_model_vertices!.data:0xaf2dc",
+      "format": "asset:Fields_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_26_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_model_01_vertices!.data:0xaa2d8",
+      "format": "asset:Fields_R_u32_u32_A55_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A4_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_model_01_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_02_model_polygons!.data:0xaaf38",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_02_model_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_10_model_polygons!.data:0xaca00",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_10_model_polygons"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_10!.data:0xac090",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_chain_enemy_signed_halfword_10"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_01_model_polygons!.data:0xaa8d4",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_01_model_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_27_model_polygons!.data:0xaf7bc",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_27_model_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_angle_keys_01!.data:0xac434",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_angle_keys_02!.data:0xac4f4",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_angle_keys_03!.data:0xac5b4",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_angle_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_angle_keys_04!.data:0xac674",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_angle_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_angle_keys_05!.data:0xac734",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_angle_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_angle_keys_06!.data:0xac7f4",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_angle_keys_06"
+    },
+    {
+      "symbol": "cosmic_wall_chunk_geometry_and_motions_model_01_polygons!.data:0xa9ef8",
+      "format": "asset:Sint16:496",
+      "name": "ASSET_cosmic_wall_chunk_geometry_and_motions_model_01_polygons"
+    }
+  ]
+}

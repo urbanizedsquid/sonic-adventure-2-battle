@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_points_01!.data:0x23b8",
+      "format": "asset:NJS_POINT3:100",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_points_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_unsigned_words!.data:0x2868",
+      "format": "asset:Uint32:100",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_unsigned_words"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_texcoords!.data:0x29f8",
+      "format": "asset:NJS_TEX:118",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_texcoords"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_01!.data:0x2c10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_02!.data:0x2c60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_03!.data:0x2c68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_04!.data:0x2c70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_05!.data:0x2c78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_byte_stream_01!.data:0x2c80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_byte_stream_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_byte_stream_02!.data:0x2cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_byte_stream_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_byte_stream_03!.data:0x2d00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_byte_stream_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_byte_stream_04!.data:0x2d20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_byte_stream_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_byte_stream_05!.data:0x2d80",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_byte_stream_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_06!.data:0x2ed0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_ginja_materials_06"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_byte_stream_06!.data:0x2f20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_byte_stream_06"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_ninja_materials!.data:0x2f74",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_model_mesh_sets_polygon_indices!.data:0x2f88",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_points_02!.data:0x2fc8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_points_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_miu_mh001_mh003_models_vectors!.data:0x3028",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_metal_harbor_2p_miu_mh001_mh003_models_vectors"
+    }
+  ]
+}

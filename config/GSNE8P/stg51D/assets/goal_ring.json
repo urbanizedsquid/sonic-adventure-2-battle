@@ -1,0 +1,414 @@
+{
+  "members": [
+    {
+      "symbol": "shared_goal_ring_collision_shapes_copy!.data:0x434a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_goal_ring_collision_shapes_copy"
+    },
+    {
+      "symbol": "GoalRingTrailScale!.data:0x43510",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_1"
+    },
+    {
+      "symbol": "GoalRingParticleSpeed!.data:0x43514",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_2"
+    },
+    {
+      "symbol": "GoalRingParticleRise!.data:0x43518",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_3"
+    },
+    {
+      "symbol": "GoalRingRiseStep!.data:0x43524",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_4"
+    },
+    {
+      "symbol": "GoalRingIdleAnimationStep!.data:0x43528",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_5"
+    },
+    {
+      "symbol": "GoalRingActiveAnimationStep!.data:0x4352c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_6"
+    },
+    {
+      "symbol": "GoalRingIdleRotationStep!.data:0x43508",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_1"
+    },
+    {
+      "symbol": "GoalRingActiveRotationStep!.data:0x4350c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_2"
+    },
+    {
+      "symbol": "GoalRingPulseOnFrames!.data:0x4351c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_3"
+    },
+    {
+      "symbol": "GoalRingPulsePeriod!.data:0x43520",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_4"
+    },
+    {
+      "symbol": "GoalRingCallbackAngle!.data:0x4356c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_5"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_sikake_14_32_name!.data:0x3dc90",
+      "format": "asset:u8:13",
+      "name": "ASSET_short_deck_2p_goal_ring_sikake_14_32_name"
+    },
+    {
+      "symbol": "GoalRingTrailPointA!.data:0x43530",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_1"
+    },
+    {
+      "symbol": "GoalRingTrailPointB!.data:0x4353c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_2"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionA!.data:0x43548",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_3"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionB!.data:0x43554",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_4"
+    },
+    {
+      "symbol": "GoalRingCallbackPoint!.data:0x43560",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_5"
+    },
+    {
+      "symbol": "GoalRingRoundShadowScale!.data:0x43570",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_6"
+    },
+    {
+      "symbol": "GoalRingAnimatedShadowScale!.data:0x4357c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_7"
+    },
+    {
+      "symbol": "deck_race_goal_ring_gcbase_model_polygon_commands!.data:0x3dcd0",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_51_data_3DCD0"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_01!.data:0x3dfa0",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_01"
+    },
+    {
+      "symbol": "deck_race_goal_ring_gcstandard_mission_indicator_model_polygon_commands!.data:0x3ecc0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_51_data_3ECC0"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_02!.data:0x3ed10",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_02"
+    },
+    {
+      "symbol": "deck_race_goal_ring_gcalternate_mission_indicator_model_polygon_commands!.data:0x3ee08",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_51_data_3EE08"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_03!.data:0x3ee58",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_03"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_01_model_polygon_commands!.data:0x3efb4",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_short_deck_2p_goal_ring_01_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_04!.data:0x3f0bc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_04"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_02_model_polygon_commands!.data:0x3f298",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_short_deck_2p_goal_ring_02_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_05!.data:0x3f398",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_05"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_03_model_polygon_commands!.data:0x3f544",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_short_deck_2p_goal_ring_03_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_06!.data:0x3f650",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_06"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_04_model_polygon_commands!.data:0x3f7fc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_short_deck_2p_goal_ring_04_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_07!.data:0x3f8bc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_07"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_05_model_polygon_commands!.data:0x3fa20",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_short_deck_2p_goal_ring_05_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_08!.data:0x3fb28",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_08"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_06_model_polygon_commands!.data:0x3fd04",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_short_deck_2p_goal_ring_06_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_09!.data:0x3fd38",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_09"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_07_model_polygon_commands!.data:0x3fdf4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_short_deck_2p_goal_ring_07_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_10!.data:0x3fe28",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_10"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_model_01_polygon_commands!.data:0x3fee4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_short_deck_2p_goal_ring_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_11!.data:0x40194",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_11"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_model_02_polygon_commands!.data:0x40598",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_short_deck_2p_goal_ring_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_12!.data:0x4070c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_12"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_float_keys_01!.data:0x40990",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_deck_2p_goal_ring_float_keys_01"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_01!.data:0x409b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_01"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_02!.data:0x409d0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_02"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_03!.data:0x40a70",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_03"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_04!.data:0x40b10",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_04"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_05!.data:0x40bb0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_05"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_06!.data:0x40c50",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_06"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_07!.data:0x40cf0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_07"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_08!.data:0x40d10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_08"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_09!.data:0x40d30",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_09"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_08_model_polygon_commands!.data:0x40eb4",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_short_deck_2p_goal_ring_08_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_13!.data:0x40fbc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_13"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_09_model_polygon_commands!.data:0x41198",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_short_deck_2p_goal_ring_09_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_14!.data:0x41298",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_14"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_10_model_polygon_commands!.data:0x41444",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_short_deck_2p_goal_ring_10_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_15!.data:0x41550",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_15"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_11_model_polygon_commands!.data:0x416fc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_short_deck_2p_goal_ring_11_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_16!.data:0x417bc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_16"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_12_model_polygon_commands!.data:0x41920",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_short_deck_2p_goal_ring_12_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_17!.data:0x41a28",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_17"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_13_model_polygon_commands!.data:0x41c04",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_short_deck_2p_goal_ring_13_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_18!.data:0x41c38",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_18"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_14_model_polygon_commands!.data:0x41cf4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_short_deck_2p_goal_ring_14_model_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_19!.data:0x41d28",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_19"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_model_03_polygon_commands!.data:0x41de4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_short_deck_2p_goal_ring_model_03_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_20!.data:0x42094",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_20"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_model_04_polygon_commands!.data:0x42498",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_short_deck_2p_goal_ring_model_04_polygon_commands"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_vertex_commands_21!.data:0x4260c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_short_deck_2p_goal_ring_vertex_commands_21"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_float_keys_02!.data:0x42890",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_short_deck_2p_goal_ring_float_keys_02"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_10!.data:0x429d0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_10"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_11!.data:0x429f0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_11"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_12!.data:0x42b30",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_12"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_13!.data:0x42c70",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_13"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_14!.data:0x42db0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_14"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_15!.data:0x42ef0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_15"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_16!.data:0x43030",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_16"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_17!.data:0x43170",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_17"
+    },
+    {
+      "symbol": "short_deck_2p_goal_ring_angle_keys_18!.data:0x432b0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_short_deck_2p_goal_ring_angle_keys_18"
+    }
+  ]
+}

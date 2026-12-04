@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "optionsMenuLabelX!.data:0x8bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_8BC"
+    },
+    {
+      "symbol": "optionsMenuLabelY!.data:0x8c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_8C0"
+    },
+    {
+      "symbol": "optionsSpeechLabelY!.data:0x8c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_8C4"
+    },
+    {
+      "symbol": "optionsMenuLabelZ!.data:0x8c8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_8C8"
+    },
+    {
+      "symbol": "optionsMenuLabelRowSpacing!.data:0x8cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_8CC"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_fade_values!.data:0x690",
+      "format": "asset:Fields_R_s32_s32_E",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_fade_values"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_layout!.data:0x720",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_s32_s32_A7_R_R_f32_f32_f32_E_f32_E_A11_R_R_f32_f32_f32_E_f32_E_f32_E",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_layout"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_01!.data:0x6e8",
+      "format": "asset:Fields_R_s32_s32_E:7",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_01"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_02!.data:0x8d0",
+      "format": "asset:Fields_R_s32_s32_E:2",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_02"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_03!.data:0x8e0",
+      "format": "asset:Fields_R_s32_s32_E:2",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_03"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_04!.data:0x8f0",
+      "format": "asset:Fields_R_s32_s32_E:2",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_04"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_05!.data:0x900",
+      "format": "asset:Fields_R_s32_s32_E:2",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_05"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_06!.data:0x910",
+      "format": "asset:Fields_R_s32_s32_E:5",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_06"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_07!.data:0x938",
+      "format": "asset:Fields_R_s32_s32_E:2",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_07"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_menu_textures_08!.data:0x948",
+      "format": "asset:Fields_R_s32_s32_E:2",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_menu_textures_08"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_options_name!.data:0x964",
+      "format": "asset:u8:8",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_options_name"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_optionsexec_name!.data:0x958",
+      "format": "asset:u8:12",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_optionsexec_name"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_screen_point16_values!.data:0x670",
+      "format": "asset:Fields_R_s16_s16_E:8",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_screen_point16_values"
+    },
+    {
+      "symbol": "advertise_menu_fade_and_texture_layout_positions!.data:0x868",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_advertise_menu_fade_and_texture_layout_positions"
+    },
+    {
+      "symbol": "optionsMenuSpriteIndices!.data:0x890",
+      "format": "asset:int:11",
+      "name": "ASSET_lbl_91_data_890"
+    }
+  ]
+}

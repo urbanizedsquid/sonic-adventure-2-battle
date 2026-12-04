@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_enemy_bomb_chunk_model_01_polygon_commands!.data:0xbba88",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_36_data_BBA88"
+    },
+    {
+      "symbol": "cannons_core_tails_enemy_bomb_models_vertex_commands_01!.data:0xbbcbc",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_cannons_core_tails_enemy_bomb_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_tails_enemy_bomb_chunk_model_02_polygon_commands!.data:0xbc010",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_36_data_BC010"
+    },
+    {
+      "symbol": "cannons_core_tails_enemy_bomb_models_vertex_commands_02!.data:0xbc15c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_tails_enemy_bomb_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_tails_enemy_bomb_chunk_model_03_polygon_commands!.data:0xbc360",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_36_data_BC360"
+    },
+    {
+      "symbol": "cannons_core_tails_enemy_bomb_models_vertex_commands_03!.data:0xbc4ac",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_tails_enemy_bomb_models_vertex_commands_03"
+    }
+  ]
+}

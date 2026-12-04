@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "emblemAwardSpriteFrames!.data:0x5318",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:13",
+      "name": "ASSET_emblemAwardSpriteFrames"
+    }
+  ]
+}

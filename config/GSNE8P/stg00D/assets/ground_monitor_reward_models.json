@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_monitor_reward_models_points_1!.data:0x243b8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_shared_ground_monitor_reward_models_points_1"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_mesh_set_2_02_display_list!.data:0x24e60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lbl_14_data_D52A0"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_signed_halfwords!.data:0x240b0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_shared_ground_monitor_reward_models_signed_halfwords"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_texcoords_1!.data:0x24508",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_shared_ground_monitor_reward_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_ground_monitor_reward_models_vectors_1!.data:0x24460",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_shared_ground_monitor_reward_models_vectors_1"
+    }
+  ]
+}

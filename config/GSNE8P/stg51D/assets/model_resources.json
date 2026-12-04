@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_model_collision_shapes!.data:0x1ee08",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_short_deck_2p_model_collision_shapes"
+    },
+    {
+      "symbol": "deck_race_truck_roller_degrees_per_travel_unit!.data:0x1ee04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_1EE04"
+    },
+    {
+      "symbol": "deck_race_truck_initial_bounce_speed!.data:0x1ee38",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_1EE38"
+    },
+    {
+      "symbol": "deck_race_truck_bounce_gravity!.data:0x1ee3c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_1EE3C"
+    },
+    {
+      "symbol": "deck_race_truck_bounce_restitution!.data:0x1ee40",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_1EE40"
+    },
+    {
+      "symbol": "deck_race_truck_bounce_tilt_degrees!.data:0x1ee44",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_1EE44"
+    },
+    {
+      "symbol": "deck_race_truck_velocity_multiplier!.data:0x1ee48",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_1EE48"
+    }
+  ]
+}

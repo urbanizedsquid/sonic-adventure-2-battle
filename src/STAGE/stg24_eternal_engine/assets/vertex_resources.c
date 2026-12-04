@@ -1,0 +1,1145 @@
+#include "assets/stg24D/vertex_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+typedef struct CnkDiffuseStream12 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[12];
+    Uint32 end;
+} CnkDiffuseStream12;
+size_assert(CnkDiffuseStream12, 204);
+
+typedef struct CnkDiffuseStream38 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[38];
+    Uint32 end;
+} CnkDiffuseStream38;
+size_assert(CnkDiffuseStream38, 620);
+
+typedef struct CnkDiffuseStream4 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+size_assert(CnkDiffuseStream4, 76);
+
+typedef struct CnkDiffuseStream5 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[5];
+    Uint32 end;
+} CnkDiffuseStream5;
+size_assert(CnkDiffuseStream5, 92);
+
+typedef struct CnkDiffuseStream6 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[6];
+    Uint32 end;
+} CnkDiffuseStream6;
+size_assert(CnkDiffuseStream6, 108);
+
+typedef struct CnkDiffuseStream8 {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[8];
+    Uint32 end;
+} CnkDiffuseStream8;
+size_assert(CnkDiffuseStream8, 140);
+
+extern char eternal_engine_tx_poison001_label_1[13];
+extern char eternal_engine_tx_poison002_label_1[13];
+extern char eternal_engine_tx_poison003_label_1[13];
+extern char eternal_engine_tx_poison004_label_1[13];
+extern char eternal_engine_tx_poison005_label_1[13];
+extern char eternal_engine_tx_poison006_label_1[13];
+extern char eternal_engine_tx_poison007_label_1[13];
+extern char eternal_engine_tx_poison008_label_1[13];
+extern char eternal_engine_tx_poison009_label_1[13];
+extern char eternal_engine_tx_poison010_label_1[13];
+extern char eternal_engine_tx_poison011_label_1[13];
+extern char eternal_engine_tx_poison012_label_1[13];
+extern char eternal_engine_tx_poison013_label_1[13];
+extern NJS_TEXNAME eternal_engine_vertex_resources_texture_list_1_names[13];
+extern NJS_TEXLIST eternal_engine_vertex_resources_texture_list_1;
+extern Sint16 eternal_engine_vertex_resources_chunk_object_1_model_polygons[20];
+extern CnkDiffuseStream4 eternal_engine_vertex_resources_chunk_object_1_model_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_object_1_model;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_1;
+extern char TextureNameTxLight001[12];
+extern char TextureNameTxLight002[12];
+extern char TextureNameTxLight003[12];
+extern char eternal_engine_tx_light004_label_1[12];
+extern char eternal_engine_tx_light005_label_1[12];
+extern NJS_TEXNAME eternal_engine_vertex_resources_texture_list_2_names[5];
+extern NJS_TEXLIST eternal_engine_vertex_resources_texture_list_2;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_2_polygons[64];
+extern CnkDiffuseStream8 eternal_engine_vertex_resources_chunk_model_2_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_2;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_2;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_3_polygons[76];
+extern CnkDiffuseStream12 eternal_engine_vertex_resources_chunk_model_3_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_3;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_3;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_4_polygons[30];
+extern CnkDiffuseStream6 eternal_engine_vertex_resources_chunk_model_4_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_4;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_4;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_5_polygons[64];
+extern CnkDiffuseStream8 eternal_engine_vertex_resources_chunk_model_5_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_5;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_5;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_6_polygons[52];
+extern CnkDiffuseStream5 eternal_engine_vertex_resources_chunk_model_6_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_6;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_6;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_7_polygons[50];
+extern CnkDiffuseStream8 eternal_engine_vertex_resources_chunk_model_7_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_7;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_7;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_8_polygons[68];
+extern CnkDiffuseStream12 eternal_engine_vertex_resources_chunk_model_8_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_8;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_8;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_9_polygons[30];
+extern CnkDiffuseStream6 eternal_engine_vertex_resources_chunk_model_9_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_9;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_9;
+extern Sint16 eternal_engine_vertex_resources_chunk_model_10_polygons[30];
+extern CnkDiffuseStream6 eternal_engine_vertex_resources_chunk_model_10_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_10;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_10;
+extern Sint16 eternal_engine_vertex_resources_chunk_object_11_model_polygons[198];
+extern CnkDiffuseStream38 eternal_engine_vertex_resources_chunk_object_11_model_vertices;
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_object_11_model;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_11;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_12;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_13;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_14;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_15;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_16;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_17;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_18;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_19;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_20;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_21;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_22;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_23;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_24;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_25;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_26;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_27;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_28;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_29;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_30;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_31;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_32;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_33;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_34;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_35;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_36;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_37;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_38;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_39;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_40;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_41;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_42;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_43;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_44;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_45;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_46;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_47;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_48;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_49;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_50;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_51;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_52;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_53;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_54;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_55;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_56;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_57;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_58;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_59;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_60;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_61;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_62;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_63;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_64;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_65;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_66;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_67;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_68;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_69;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_70;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_71;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_72;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_73;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_74;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_75;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_76;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_77;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_78;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_79;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_80;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_81;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_82;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_83;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_84;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_85;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_86;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_87;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_88;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_89;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_90;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_91;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_92;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_93;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_94;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_95;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_96;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_97;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_98;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_99;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_100;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_101;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_102;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_103;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_104;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_105;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_106;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_107;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_108;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_109;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_110;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_111;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_112;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_113;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_114;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_115;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_116;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_117;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_118;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_119;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_120;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_121;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_122;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_123;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_124;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_125;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_126;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_127;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_128;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_129;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_130;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_131;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_132;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_133;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_134;
+extern NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_135;
+
+char eternal_engine_tx_poison001_label_1[13] __attribute__((aligned(4))) = "tx_poison001";
+
+char eternal_engine_tx_poison002_label_1[13] __attribute__((aligned(4))) = "tx_poison002";
+
+char eternal_engine_tx_poison003_label_1[13] __attribute__((aligned(4))) = "tx_poison003";
+
+char eternal_engine_tx_poison004_label_1[13] __attribute__((aligned(4))) = "tx_poison004";
+
+char eternal_engine_tx_poison005_label_1[13] __attribute__((aligned(4))) = "tx_poison005";
+
+char eternal_engine_tx_poison006_label_1[13] __attribute__((aligned(4))) = "tx_poison006";
+
+char eternal_engine_tx_poison007_label_1[13] __attribute__((aligned(4))) = "tx_poison007";
+
+char eternal_engine_tx_poison008_label_1[13] __attribute__((aligned(4))) = "tx_poison008";
+
+char eternal_engine_tx_poison009_label_1[13] __attribute__((aligned(4))) = "tx_poison009";
+
+char eternal_engine_tx_poison010_label_1[13] __attribute__((aligned(4))) = "tx_poison010";
+
+char eternal_engine_tx_poison011_label_1[13] __attribute__((aligned(4))) = "tx_poison011";
+
+char eternal_engine_tx_poison012_label_1[13] __attribute__((aligned(4))) = "tx_poison012";
+
+char eternal_engine_tx_poison013_label_1[13] __attribute__((aligned(4))) = "tx_poison013";
+
+NJS_TEXNAME eternal_engine_vertex_resources_texture_list_1_names[13] = {
+#include "assets/stg24D/eternal_engine_vertex_resources_texture_list_1_names.inc"
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_0(eternal_engine_tx_poison001_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_1(eternal_engine_tx_poison002_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_2(eternal_engine_tx_poison003_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_3(eternal_engine_tx_poison004_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_4(eternal_engine_tx_poison005_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_5(eternal_engine_tx_poison006_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_6(eternal_engine_tx_poison007_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_7(eternal_engine_tx_poison008_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_8(eternal_engine_tx_poison009_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_9(eternal_engine_tx_poison010_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_10(eternal_engine_tx_poison011_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_11(eternal_engine_tx_poison012_label_1) },
+    { eternal_engine_vertex_resources_texture_list_1_names_fields_12(eternal_engine_tx_poison013_label_1) },
+};
+
+NJS_TEXLIST eternal_engine_vertex_resources_texture_list_1 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_texture_list_1.inc"
+    eternal_engine_vertex_resources_texture_list_1_fields_0(eternal_engine_vertex_resources_texture_list_1_names)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_object_1_model_polygons[20] = {
+ASSET_eternal_engine_vertex_resources_chunk_object_1_model_polygons
+};
+
+CnkDiffuseStream4 eternal_engine_vertex_resources_chunk_object_1_model_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_object_1_model_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_object_1_model = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_1_model.inc"
+    eternal_engine_vertex_resources_chunk_object_1_model_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_object_1_model_vertices, eternal_engine_vertex_resources_chunk_object_1_model_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_1 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_1.inc"
+    eternal_engine_vertex_resources_chunk_object_1_fields_0(&eternal_engine_vertex_resources_chunk_object_1_model, NULL, NULL)
+};
+
+char TextureNameTxLight001[12] __attribute__((aligned(4))) = "tx_light001";
+
+char TextureNameTxLight002[12] __attribute__((aligned(4))) = "tx_light002";
+
+char TextureNameTxLight003[12] __attribute__((aligned(4))) = "tx_light003";
+
+char eternal_engine_tx_light004_label_1[12] __attribute__((aligned(4))) = "tx_light004";
+
+char eternal_engine_tx_light005_label_1[12] __attribute__((aligned(4))) = "tx_light005";
+
+NJS_TEXNAME eternal_engine_vertex_resources_texture_list_2_names[5] = {
+#include "assets/stg24D/eternal_engine_vertex_resources_texture_list_2_names.inc"
+    { eternal_engine_vertex_resources_texture_list_2_names_fields_0(TextureNameTxLight001) },
+    { eternal_engine_vertex_resources_texture_list_2_names_fields_1(TextureNameTxLight002) },
+    { eternal_engine_vertex_resources_texture_list_2_names_fields_2(TextureNameTxLight003) },
+    { eternal_engine_vertex_resources_texture_list_2_names_fields_3(eternal_engine_tx_light004_label_1) },
+    { eternal_engine_vertex_resources_texture_list_2_names_fields_4(eternal_engine_tx_light005_label_1) },
+};
+
+NJS_TEXLIST eternal_engine_vertex_resources_texture_list_2 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_texture_list_2.inc"
+    eternal_engine_vertex_resources_texture_list_2_fields_0(eternal_engine_vertex_resources_texture_list_2_names)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_2_polygons[64] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_2_polygons
+};
+
+CnkDiffuseStream8 eternal_engine_vertex_resources_chunk_model_2_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_2 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_2.inc"
+    eternal_engine_vertex_resources_chunk_model_2_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_2_vertices, eternal_engine_vertex_resources_chunk_model_2_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_2 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_2.inc"
+    eternal_engine_vertex_resources_chunk_object_2_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_3_polygons[76] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_3_polygons
+};
+
+CnkDiffuseStream12 eternal_engine_vertex_resources_chunk_model_3_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_3_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_3 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_3.inc"
+    eternal_engine_vertex_resources_chunk_model_3_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_3_vertices, eternal_engine_vertex_resources_chunk_model_3_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_3 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_3.inc"
+    eternal_engine_vertex_resources_chunk_object_3_fields_0(&eternal_engine_vertex_resources_chunk_model_3, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_4_polygons[30] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_4_polygons
+};
+
+CnkDiffuseStream6 eternal_engine_vertex_resources_chunk_model_4_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_4_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_4 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_4.inc"
+    eternal_engine_vertex_resources_chunk_model_4_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_4_vertices, eternal_engine_vertex_resources_chunk_model_4_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_4 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_4.inc"
+    eternal_engine_vertex_resources_chunk_object_4_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_5_polygons[64] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_5_polygons
+};
+
+CnkDiffuseStream8 eternal_engine_vertex_resources_chunk_model_5_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_5_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_5 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_5.inc"
+    eternal_engine_vertex_resources_chunk_model_5_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_5_vertices, eternal_engine_vertex_resources_chunk_model_5_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_5 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_5.inc"
+    eternal_engine_vertex_resources_chunk_object_5_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_6_polygons[52] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_6_polygons
+};
+
+CnkDiffuseStream5 eternal_engine_vertex_resources_chunk_model_6_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_6_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_6 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_6.inc"
+    eternal_engine_vertex_resources_chunk_model_6_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_6_vertices, eternal_engine_vertex_resources_chunk_model_6_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_6 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_6.inc"
+    eternal_engine_vertex_resources_chunk_object_6_fields_0(&eternal_engine_vertex_resources_chunk_model_6, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_7_polygons[50] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_7_polygons
+};
+
+CnkDiffuseStream8 eternal_engine_vertex_resources_chunk_model_7_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_7_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_7 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_7.inc"
+    eternal_engine_vertex_resources_chunk_model_7_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_7_vertices, eternal_engine_vertex_resources_chunk_model_7_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_7 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_7.inc"
+    eternal_engine_vertex_resources_chunk_object_7_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_8_polygons[68] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_8_polygons
+};
+
+CnkDiffuseStream12 eternal_engine_vertex_resources_chunk_model_8_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_8_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_8 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_8.inc"
+    eternal_engine_vertex_resources_chunk_model_8_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_8_vertices, eternal_engine_vertex_resources_chunk_model_8_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_8 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_8.inc"
+    eternal_engine_vertex_resources_chunk_object_8_fields_0(&eternal_engine_vertex_resources_chunk_model_8, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_9_polygons[30] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_9_polygons
+};
+
+CnkDiffuseStream6 eternal_engine_vertex_resources_chunk_model_9_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_9_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_9 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_9.inc"
+    eternal_engine_vertex_resources_chunk_model_9_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_9_vertices, eternal_engine_vertex_resources_chunk_model_9_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_9 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_9.inc"
+    eternal_engine_vertex_resources_chunk_object_9_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_model_10_polygons[30] = {
+ASSET_eternal_engine_vertex_resources_chunk_model_10_polygons
+};
+
+CnkDiffuseStream6 eternal_engine_vertex_resources_chunk_model_10_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_model_10_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_10 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_model_10.inc"
+    eternal_engine_vertex_resources_chunk_model_10_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_model_10_vertices, eternal_engine_vertex_resources_chunk_model_10_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_10 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_10.inc"
+    eternal_engine_vertex_resources_chunk_object_10_fields_0(&eternal_engine_vertex_resources_chunk_model_10, NULL, NULL)
+};
+
+Sint16 eternal_engine_vertex_resources_chunk_object_11_model_polygons[198] = {
+ASSET_eternal_engine_vertex_resources_chunk_object_11_model_polygons
+};
+
+CnkDiffuseStream38 eternal_engine_vertex_resources_chunk_object_11_model_vertices = {
+ASSET_eternal_engine_vertex_resources_chunk_object_11_model_vertices
+};
+
+NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_object_11_model = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_11_model.inc"
+    eternal_engine_vertex_resources_chunk_object_11_model_fields_0((Sint32*)&eternal_engine_vertex_resources_chunk_object_11_model_vertices, eternal_engine_vertex_resources_chunk_object_11_model_polygons)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_11 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_11.inc"
+    eternal_engine_vertex_resources_chunk_object_11_fields_0(&eternal_engine_vertex_resources_chunk_object_11_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_12 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_12.inc"
+    eternal_engine_vertex_resources_chunk_object_12_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_13 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_13.inc"
+    eternal_engine_vertex_resources_chunk_object_13_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_14 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_14.inc"
+    eternal_engine_vertex_resources_chunk_object_14_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_15 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_15.inc"
+    eternal_engine_vertex_resources_chunk_object_15_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_16 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_16.inc"
+    eternal_engine_vertex_resources_chunk_object_16_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_17 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_17.inc"
+    eternal_engine_vertex_resources_chunk_object_17_fields_0(&eternal_engine_vertex_resources_chunk_model_6, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_18 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_18.inc"
+    eternal_engine_vertex_resources_chunk_object_18_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_19 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_19.inc"
+    eternal_engine_vertex_resources_chunk_object_19_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_20 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_20.inc"
+    eternal_engine_vertex_resources_chunk_object_20_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_21 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_21.inc"
+    eternal_engine_vertex_resources_chunk_object_21_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_22 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_22.inc"
+    eternal_engine_vertex_resources_chunk_object_22_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_23 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_23.inc"
+    eternal_engine_vertex_resources_chunk_object_23_fields_0(&eternal_engine_vertex_resources_chunk_model_6, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_24 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_24.inc"
+    eternal_engine_vertex_resources_chunk_object_24_fields_0(&eternal_engine_vertex_resources_chunk_model_6, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_25 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_25.inc"
+    eternal_engine_vertex_resources_chunk_object_25_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_26 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_26.inc"
+    eternal_engine_vertex_resources_chunk_object_26_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_27 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_27.inc"
+    eternal_engine_vertex_resources_chunk_object_27_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_28 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_28.inc"
+    eternal_engine_vertex_resources_chunk_object_28_fields_0(&eternal_engine_vertex_resources_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_29 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_29.inc"
+    eternal_engine_vertex_resources_chunk_object_29_fields_0(&eternal_engine_vertex_resources_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_30 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_30.inc"
+    eternal_engine_vertex_resources_chunk_object_30_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_31 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_31.inc"
+    eternal_engine_vertex_resources_chunk_object_31_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_32 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_32.inc"
+    eternal_engine_vertex_resources_chunk_object_32_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_33 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_33.inc"
+    eternal_engine_vertex_resources_chunk_object_33_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_34 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_34.inc"
+    eternal_engine_vertex_resources_chunk_object_34_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_35 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_35.inc"
+    eternal_engine_vertex_resources_chunk_object_35_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_36 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_36.inc"
+    eternal_engine_vertex_resources_chunk_object_36_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_37 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_37.inc"
+    eternal_engine_vertex_resources_chunk_object_37_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_38 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_38.inc"
+    eternal_engine_vertex_resources_chunk_object_38_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_39 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_39.inc"
+    eternal_engine_vertex_resources_chunk_object_39_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_40 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_40.inc"
+    eternal_engine_vertex_resources_chunk_object_40_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_41 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_41.inc"
+    eternal_engine_vertex_resources_chunk_object_41_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_42 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_42.inc"
+    eternal_engine_vertex_resources_chunk_object_42_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_43 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_43.inc"
+    eternal_engine_vertex_resources_chunk_object_43_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_44 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_44.inc"
+    eternal_engine_vertex_resources_chunk_object_44_fields_0(&eternal_engine_vertex_resources_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_45 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_45.inc"
+    eternal_engine_vertex_resources_chunk_object_45_fields_0(&eternal_engine_vertex_resources_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_46 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_46.inc"
+    eternal_engine_vertex_resources_chunk_object_46_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_47 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_47.inc"
+    eternal_engine_vertex_resources_chunk_object_47_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_48 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_48.inc"
+    eternal_engine_vertex_resources_chunk_object_48_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_49 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_49.inc"
+    eternal_engine_vertex_resources_chunk_object_49_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_50 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_50.inc"
+    eternal_engine_vertex_resources_chunk_object_50_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_51 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_51.inc"
+    eternal_engine_vertex_resources_chunk_object_51_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_52 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_52.inc"
+    eternal_engine_vertex_resources_chunk_object_52_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_53 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_53.inc"
+    eternal_engine_vertex_resources_chunk_object_53_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_54 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_54.inc"
+    eternal_engine_vertex_resources_chunk_object_54_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_55 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_55.inc"
+    eternal_engine_vertex_resources_chunk_object_55_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_56 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_56.inc"
+    eternal_engine_vertex_resources_chunk_object_56_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_57 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_57.inc"
+    eternal_engine_vertex_resources_chunk_object_57_fields_0(&eternal_engine_vertex_resources_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_58 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_58.inc"
+    eternal_engine_vertex_resources_chunk_object_58_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_59 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_59.inc"
+    eternal_engine_vertex_resources_chunk_object_59_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_60 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_60.inc"
+    eternal_engine_vertex_resources_chunk_object_60_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_61 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_61.inc"
+    eternal_engine_vertex_resources_chunk_object_61_fields_0(&eternal_engine_vertex_resources_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_62 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_62.inc"
+    eternal_engine_vertex_resources_chunk_object_62_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_63 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_63.inc"
+    eternal_engine_vertex_resources_chunk_object_63_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_64 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_64.inc"
+    eternal_engine_vertex_resources_chunk_object_64_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_65 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_65.inc"
+    eternal_engine_vertex_resources_chunk_object_65_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_66 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_66.inc"
+    eternal_engine_vertex_resources_chunk_object_66_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_67 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_67.inc"
+    eternal_engine_vertex_resources_chunk_object_67_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_68 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_68.inc"
+    eternal_engine_vertex_resources_chunk_object_68_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_69 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_69.inc"
+    eternal_engine_vertex_resources_chunk_object_69_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_70 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_70.inc"
+    eternal_engine_vertex_resources_chunk_object_70_fields_0(&eternal_engine_vertex_resources_chunk_model_10, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_71 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_71.inc"
+    eternal_engine_vertex_resources_chunk_object_71_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_72 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_72.inc"
+    eternal_engine_vertex_resources_chunk_object_72_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_73 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_73.inc"
+    eternal_engine_vertex_resources_chunk_object_73_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_74 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_74.inc"
+    eternal_engine_vertex_resources_chunk_object_74_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_75 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_75.inc"
+    eternal_engine_vertex_resources_chunk_object_75_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_76 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_76.inc"
+    eternal_engine_vertex_resources_chunk_object_76_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_77 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_77.inc"
+    eternal_engine_vertex_resources_chunk_object_77_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_78 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_78.inc"
+    eternal_engine_vertex_resources_chunk_object_78_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_79 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_79.inc"
+    eternal_engine_vertex_resources_chunk_object_79_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_80 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_80.inc"
+    eternal_engine_vertex_resources_chunk_object_80_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_81 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_81.inc"
+    eternal_engine_vertex_resources_chunk_object_81_fields_0(&eternal_engine_vertex_resources_chunk_model_9, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_82 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_82.inc"
+    eternal_engine_vertex_resources_chunk_object_82_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_83 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_83.inc"
+    eternal_engine_vertex_resources_chunk_object_83_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_84 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_84.inc"
+    eternal_engine_vertex_resources_chunk_object_84_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_85 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_85.inc"
+    eternal_engine_vertex_resources_chunk_object_85_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_86 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_86.inc"
+    eternal_engine_vertex_resources_chunk_object_86_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_87 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_87.inc"
+    eternal_engine_vertex_resources_chunk_object_87_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_88 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_88.inc"
+    eternal_engine_vertex_resources_chunk_object_88_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_89 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_89.inc"
+    eternal_engine_vertex_resources_chunk_object_89_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_90 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_90.inc"
+    eternal_engine_vertex_resources_chunk_object_90_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_91 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_91.inc"
+    eternal_engine_vertex_resources_chunk_object_91_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_92 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_92.inc"
+    eternal_engine_vertex_resources_chunk_object_92_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_93 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_93.inc"
+    eternal_engine_vertex_resources_chunk_object_93_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_94 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_94.inc"
+    eternal_engine_vertex_resources_chunk_object_94_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_95 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_95.inc"
+    eternal_engine_vertex_resources_chunk_object_95_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_96 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_96.inc"
+    eternal_engine_vertex_resources_chunk_object_96_fields_0(&eternal_engine_vertex_resources_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_97 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_97.inc"
+    eternal_engine_vertex_resources_chunk_object_97_fields_0(&eternal_engine_vertex_resources_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_98 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_98.inc"
+    eternal_engine_vertex_resources_chunk_object_98_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_99 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_99.inc"
+    eternal_engine_vertex_resources_chunk_object_99_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_100 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_100.inc"
+    eternal_engine_vertex_resources_chunk_object_100_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_101 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_101.inc"
+    eternal_engine_vertex_resources_chunk_object_101_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_102 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_102.inc"
+    eternal_engine_vertex_resources_chunk_object_102_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_103 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_103.inc"
+    eternal_engine_vertex_resources_chunk_object_103_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_104 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_104.inc"
+    eternal_engine_vertex_resources_chunk_object_104_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_105 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_105.inc"
+    eternal_engine_vertex_resources_chunk_object_105_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_106 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_106.inc"
+    eternal_engine_vertex_resources_chunk_object_106_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_107 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_107.inc"
+    eternal_engine_vertex_resources_chunk_object_107_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_108 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_108.inc"
+    eternal_engine_vertex_resources_chunk_object_108_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_109 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_109.inc"
+    eternal_engine_vertex_resources_chunk_object_109_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_110 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_110.inc"
+    eternal_engine_vertex_resources_chunk_object_110_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_111 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_111.inc"
+    eternal_engine_vertex_resources_chunk_object_111_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_112 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_112.inc"
+    eternal_engine_vertex_resources_chunk_object_112_fields_0(&eternal_engine_vertex_resources_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_113 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_113.inc"
+    eternal_engine_vertex_resources_chunk_object_113_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_114 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_114.inc"
+    eternal_engine_vertex_resources_chunk_object_114_fields_0(&eternal_engine_vertex_resources_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_115 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_115.inc"
+    eternal_engine_vertex_resources_chunk_object_115_fields_0(&eternal_engine_vertex_resources_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_116 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_116.inc"
+    eternal_engine_vertex_resources_chunk_object_116_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_117 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_117.inc"
+    eternal_engine_vertex_resources_chunk_object_117_fields_0(&eternal_engine_vertex_resources_chunk_model_6, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_118 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_118.inc"
+    eternal_engine_vertex_resources_chunk_object_118_fields_0(&eternal_engine_vertex_resources_chunk_model_6, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_119 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_119.inc"
+    eternal_engine_vertex_resources_chunk_object_119_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_120 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_120.inc"
+    eternal_engine_vertex_resources_chunk_object_120_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_121 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_121.inc"
+    eternal_engine_vertex_resources_chunk_object_121_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_122 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_122.inc"
+    eternal_engine_vertex_resources_chunk_object_122_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_123 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_123.inc"
+    eternal_engine_vertex_resources_chunk_object_123_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_124 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_124.inc"
+    eternal_engine_vertex_resources_chunk_object_124_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_125 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_125.inc"
+    eternal_engine_vertex_resources_chunk_object_125_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_126 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_126.inc"
+    eternal_engine_vertex_resources_chunk_object_126_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_127 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_127.inc"
+    eternal_engine_vertex_resources_chunk_object_127_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_128 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_128.inc"
+    eternal_engine_vertex_resources_chunk_object_128_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_129 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_129.inc"
+    eternal_engine_vertex_resources_chunk_object_129_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_130 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_130.inc"
+    eternal_engine_vertex_resources_chunk_object_130_fields_0(&eternal_engine_vertex_resources_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_131 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_131.inc"
+    eternal_engine_vertex_resources_chunk_object_131_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_132 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_132.inc"
+    eternal_engine_vertex_resources_chunk_object_132_fields_0(&eternal_engine_vertex_resources_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_133 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_133.inc"
+    eternal_engine_vertex_resources_chunk_object_133_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_134 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_134.inc"
+    eternal_engine_vertex_resources_chunk_object_134_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_135 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_135.inc"
+    eternal_engine_vertex_resources_chunk_object_135_fields_0(&eternal_engine_vertex_resources_chunk_model_7, NULL, NULL)
+};
+
+#include "samt/ninja/njchunk.h"
+
+extern NJS_CNK_MODEL eternal_engine_vertex_resources_chunk_model_5;
+
+NJS_CNK_OBJECT eternal_engine_vertex_resources_chunk_object_136 = {
+#include "assets/stg24D/eternal_engine_vertex_resources_chunk_object_136.inc"
+    eternal_engine_vertex_resources_chunk_object_136_fields_0(&eternal_engine_vertex_resources_chunk_model_5, NULL, NULL)
+};

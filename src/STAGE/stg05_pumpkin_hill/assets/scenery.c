@@ -1,0 +1,7587 @@
+#include "assets/stg05D/scenery.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern char pumpkin_hill_miu64_loco005_label_1[14];
+extern char pumpkin_hill_pum128_1_label[9];
+extern char pumpkin_hill_pum32_2_label[8];
+extern Uint32 pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_2_components[50];
+extern NJS_TEX pumpkin_hill_scenery_textures_7[140];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_28[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_29[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_30[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_31[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_32[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_33[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_34[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_7_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_7_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_7_3_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_7_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_7_5_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_7_6_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_7_7_display_list[128];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_7[7];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_7_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_7;
+extern char pumpkin_hill_pum64_1_label[8];
+extern NJS_POINT3 pumpkin_hill_scenery_points_62[52];
+extern Uint32 pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_2_components[52];
+extern NJS_TEX pumpkin_hill_scenery_textures_8[108];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_35[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_36[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_37[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_38[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_39[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_40[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_8_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_8_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_8_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_8_4_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_8_5_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_8_6_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_8[6];
+extern char pumpkin_hill_pum64_2_label[8];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_8_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_8;
+extern NJS_POINT3 pumpkin_hill_scenery_points_63[48];
+extern NJS_MODEL pumpkin_hill_scenery_object_3_model;
+extern Uint32 pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_2_components[48];
+extern NJS_TEX pumpkin_hill_scenery_textures_9[101];
+extern NJS_OBJECT pumpkin_hill_scenery_object_3;
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_41[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_42[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_43[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_44[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_45[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_46[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_47[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_48[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_49[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_50[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_3_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_6_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_7_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_8_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_9_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_9_10_display_list[96];
+extern char pumpkin_hill_pum64_4_label_1[8];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_4[1];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_9[10];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_9_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_9;
+extern NJS_POINT3 pumpkin_hill_scenery_points_64[12];
+extern Sint16 pumpkin_hill_scenery_object_4_model_meshes_1_indices[42];
+extern Uint32 pumpkin_hill_scenery_geometry_model_10_vertex_arrays_2_components[12];
+extern NJS_TEX pumpkin_hill_scenery_textures_10[16];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_10_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_51[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_10_1_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_10[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_10;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_10;
+extern NJS_POINT3 pumpkin_hill_scenery_points_65[138];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_4_model_meshes[1];
+extern char pumpkin_hill_pum64_5_label[8];
+extern NJS_POINT3 pumpkin_hill_scenery_points_4[19];
+extern Uint32 pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_2_components[138];
+extern NJS_TEX pumpkin_hill_scenery_textures_11[277];
+extern char pumpkin_hill_pum32_1_label_1[8];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_52[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_53[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_54[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_55[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_56[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_57[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_58[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_59[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_60[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_61[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_62[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_63[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_64[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_2_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_5_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_6_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_7_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_8_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_9_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_10_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_11_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_12_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_13_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_14_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_11_15_display_list[96];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_11[15];
+extern NJS_MODEL pumpkin_hill_scenery_object_4_model;
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_11_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_11;
+extern NJS_POINT3 pumpkin_hill_scenery_points_66[204];
+extern NJS_TEXNAME pumpkin_hill_scenery_texture_list_names[27];
+extern NJS_OBJECT pumpkin_hill_scenery_object_4;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_5[1];
+extern Sint16 pumpkin_hill_scenery_model_5_meshes_1_indices[50];
+extern Uint32 pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_2_components[204];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_5_meshes[1];
+extern NJS_TEX pumpkin_hill_scenery_textures_12[250];
+extern NJS_POINT3 pumpkin_hill_scenery_points_5[24];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_65[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_66[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_67[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_68[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_69[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_70[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_71[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_72[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_2_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_4_display_list[544];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_5_display_list[224];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_7_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_8_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_9_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_12_10_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_12[10];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_12_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_12;
+extern NJS_POINT3 pumpkin_hill_scenery_points_67[102];
+extern Uint32 pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_2_components[102];
+extern NJS_TEX pumpkin_hill_scenery_textures_13[209];
+extern NJS_MODEL pumpkin_hill_scenery_model_5;
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_73[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_74[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_75[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_76[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_77[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_78[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_79[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_80[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_81[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_82[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_83[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_84[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_85[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_86[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_2_display_list[64];
+extern NJS_OBJECT pumpkin_hill_scenery_object_5;
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_3_display_list[160];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_4_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_6_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_7_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_8_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_9_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_10_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_11_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_12_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_13_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_13_14_display_list[32];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_13[14];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_6[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_13_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_13;
+extern NJS_POINT3 pumpkin_hill_scenery_points_68[12];
+extern Sint16 pumpkin_hill_scenery_object_6_model_meshes_1_indices[52];
+extern Uint32 pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_2_components[12];
+extern NJS_TEX pumpkin_hill_scenery_textures_14[16];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_87[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_14_1_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_14[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_14_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_14;
+extern NJS_POINT3 pumpkin_hill_scenery_points_69[51];
+extern Uint32 pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_2_components[51];
+extern NJS_TEX pumpkin_hill_scenery_textures_15[100];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_6_model_meshes[1];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_88[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_89[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_90[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_91[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_92[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_15_1_display_list[128];
+extern NJS_POINT3 pumpkin_hill_scenery_points_6[48];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_15_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_15_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_15_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_15_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_15_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_15_7_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_15[7];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_15_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_15;
+extern NJS_POINT3 pumpkin_hill_scenery_points_70[61];
+extern Uint32 pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_2_components[61];
+extern NJS_TEX pumpkin_hill_scenery_textures_16[138];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_93[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_94[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_95[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_96[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_97[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_98[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_99[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_16_1_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_16_2_display_list[160];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_16_3_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_16_4_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_16_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_16_6_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_16_7_display_list[32];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_16[7];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_16_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_16;
+extern NJS_POINT3 pumpkin_hill_scenery_points_71[110];
+extern Uint32 pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_2_components[110];
+extern NJS_TEX pumpkin_hill_scenery_textures_17[232];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_100[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_101[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_102[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_103[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_104[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_105[2];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_17_1_display_list[512];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_17_2_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_17_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_17_4_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_17_5_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_17_6_display_list[160];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_17[6];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_17_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_17;
+extern NJS_POINT3 pumpkin_hill_scenery_points_72[106];
+extern Uint32 pumpkin_hill_scenery_geometry_model_18_vertex_arrays_2_components[106];
+extern NJS_TEX pumpkin_hill_scenery_textures_18[236];
+extern NJS_MODEL pumpkin_hill_scenery_object_6_model;
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_18_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_106[10];
+extern NJS_OBJECT pumpkin_hill_scenery_object_6;
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_107[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_108[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_109[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_110[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_111[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_18_1_display_list[512];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_18_2_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_18_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_18_4_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_18_5_display_list[64];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_7[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_18_6_display_list[128];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_18[6];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_18;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_18;
+extern Sint16 pumpkin_hill_scenery_object_7_model_meshes_1_indices[10];
+extern NJS_POINT3 pumpkin_hill_scenery_points_73[76];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_7_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_7[8];
+extern Uint32 pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_2_components[76];
+extern NJS_TEX pumpkin_hill_scenery_textures_19[178];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_112[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_113[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_114[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_115[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_116[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_117[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_118[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_119[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_1_display_list[96];
+extern NJS_MODEL pumpkin_hill_scenery_object_7_model;
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_2_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_5_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_7_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_8_display_list[64];
+extern NJS_OBJECT pumpkin_hill_scenery_object_7;
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_9_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_10_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_19_11_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_19[11];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_19_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_19;
+extern NJS_POINT3 pumpkin_hill_scenery_points_74[47];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_8[1];
+extern Uint32 pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_2_components[47];
+extern NJS_TEX pumpkin_hill_scenery_textures_20[88];
+extern Sint16 pumpkin_hill_scenery_object_8_model_meshes_1_indices[68];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_120[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_121[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_122[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_123[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_124[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_125[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_126[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_20_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_20_2_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_20_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_20_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_20_5_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_20_6_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_20_7_display_list[32];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_20[7];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_20_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_20;
+extern NJS_POINT3 pumpkin_hill_scenery_points_75[107];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_8_model_meshes[1];
+extern Uint32 pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_2_components[107];
+extern NJS_POINT3 pumpkin_hill_scenery_points_8[30];
+extern NJS_TEX pumpkin_hill_scenery_textures_21[212];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_127[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_128[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_21_1_display_list[416];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_21_2_display_list[384];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_21[2];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_21_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_21;
+extern NJS_POINT3 pumpkin_hill_scenery_points_76[143];
+extern Uint32 pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_2_components[143];
+extern NJS_TEX pumpkin_hill_scenery_textures_22[170];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_129[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_130[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_131[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_132[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_133[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_134[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_1_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_2_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_3_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_4_display_list[64];
+extern NJS_MODEL pumpkin_hill_scenery_object_8_model;
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_6_display_list[192];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_7_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_8_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_9_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_22_10_display_list[128];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_22[10];
+extern NJS_OBJECT pumpkin_hill_scenery_object_8;
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_22_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_22;
+extern NJS_POINT3 pumpkin_hill_scenery_points_77[12];
+extern Uint32 pumpkin_hill_scenery_geometry_model_23_vertex_arrays_2_components[12];
+extern NJS_TEX pumpkin_hill_scenery_textures_23[16];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_23_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_135[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_23_1_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_23[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_23;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_23;
+extern char pumpkin_hill_pum128_10_label_1[10];
+extern NJS_POINT3 pumpkin_hill_scenery_points_78[123];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_9[1];
+extern Sint16 pumpkin_hill_scenery_model_9_meshes_1_indices[62];
+extern Uint32 pumpkin_hill_scenery_geometry_model_24_vertex_arrays_2_components[123];
+extern NJS_TEX pumpkin_hill_scenery_textures_24[262];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_9_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_9[24];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_24_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_136[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_137[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_138[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_139[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_140[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_24_1_display_list[512];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_24_2_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_24_3_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_24_4_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_24_5_display_list[288];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_24[5];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_24;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_24;
+extern NJS_POINT3 pumpkin_hill_scenery_points_79[159];
+extern Uint32 pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_2_components[159];
+extern NJS_TEX pumpkin_hill_scenery_textures_25[336];
+extern NJS_MODEL pumpkin_hill_scenery_model_9;
+extern NJS_OBJECT pumpkin_hill_scenery_object_9;
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_141[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_142[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_143[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_144[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_145[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_146[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_147[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_148[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_149[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_150[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_151[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_152[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_153[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_154[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_155[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_156[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_4_display_list[64];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_10[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_5_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_7_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_8_display_list[128];
+extern Sint16 pumpkin_hill_scenery_model_10_meshes_1_indices[78];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_9_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_10_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_11_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_12_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_13_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_14_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_15_display_list[160];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_16_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_17_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_25_18_display_list[96];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_25[18];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_25_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_25;
+extern NJS_POINT3 pumpkin_hill_scenery_points_80[35];
+extern Uint32 pumpkin_hill_scenery_geometry_model_26_vertex_arrays_2_components[35];
+extern NJS_TEX pumpkin_hill_scenery_textures_26[73];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_26_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_157[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_158[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_159[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_26_1_display_list[128];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_10_meshes[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_26_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_26_3_display_list[96];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_26[3];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_26;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_26;
+extern NJS_POINT3 pumpkin_hill_scenery_points_81[19];
+extern NJS_POINT3 pumpkin_hill_scenery_points_10[36];
+extern Uint32 pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_2_components[19];
+extern NJS_TEX pumpkin_hill_scenery_textures_27[36];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_160[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_161[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_162[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_27_1_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_27_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_27_3_display_list[32];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_27[3];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_27_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_27;
+extern NJS_POINT3 pumpkin_hill_scenery_points_82[29];
+extern Uint32 pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_2_components[29];
+extern NJS_TEX pumpkin_hill_scenery_textures_28[38];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_163[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_164[2];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_28_1_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_28_2_display_list[96];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_28[2];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_28_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_28;
+extern NJS_POINT3 pumpkin_hill_scenery_points_83[24];
+extern Uint32 pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_2_components[24];
+extern NJS_TEX pumpkin_hill_scenery_textures_29[28];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_165[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_29_1_display_list[160];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_29[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_29_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_29;
+extern NJS_POINT3 pumpkin_hill_scenery_points_84[48];
+extern Uint32 pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_2_components[48];
+extern NJS_TEX pumpkin_hill_scenery_textures_30[85];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_166[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_167[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_168[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_169[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_170[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_30_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_30_2_display_list[160];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_30_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_30_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_30_5_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_30[5];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_30_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_30;
+extern NJS_POINT3 pumpkin_hill_scenery_points_85[45];
+extern Uint32 pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_2_components[45];
+extern NJS_TEX pumpkin_hill_scenery_textures_31[118];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_171[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_172[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_173[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_174[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_175[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_176[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_177[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_31_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_31_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_31_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_31_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_31_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_31_6_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_31_7_display_list[128];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_31[7];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_31_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_31;
+extern NJS_MODEL pumpkin_hill_scenery_model_10;
+extern NJS_POINT3 pumpkin_hill_scenery_points_86[51];
+extern Uint32 pumpkin_hill_scenery_geometry_model_32_vertex_arrays_2_components[51];
+extern NJS_OBJECT pumpkin_hill_scenery_object_10;
+extern NJS_TEX pumpkin_hill_scenery_textures_32[88];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_32_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_178[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_179[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_180[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_181[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_182[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_183[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_184[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_185[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_3_display_list[64];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_11[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_4_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_5_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_7_display_list[64];
+extern Sint16 pumpkin_hill_scenery_object_11_model_meshes_1_indices[156];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_32_8_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_32[8];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_32;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_32;
+extern NJS_POINT3 pumpkin_hill_scenery_points_87[35];
+extern Uint32 pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_2_components[35];
+extern NJS_TEX pumpkin_hill_scenery_textures_33[54];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_186[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_187[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_188[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_33_1_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_33_2_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_33_3_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_33[3];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_33_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_33;
+extern NJS_POINT3 pumpkin_hill_scenery_points_88[32];
+extern Uint32 pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_2_components[32];
+extern NJS_TEX pumpkin_hill_scenery_textures_34[34];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_189[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_34_1_display_list[160];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_34[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_34_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_34;
+extern NJS_POINT3 pumpkin_hill_scenery_points_89[51];
+extern Uint32 pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_2_components[51];
+extern NJS_TEX pumpkin_hill_scenery_textures_35[89];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_190[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_191[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_192[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_193[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_194[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_35_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_35_2_display_list[160];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_35_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_35_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_35_5_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_35[5];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_35_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_35;
+extern NJS_POINT3 pumpkin_hill_scenery_points_90[39];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_11_model_meshes[1];
+extern Uint32 pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_2_components[39];
+extern NJS_TEX pumpkin_hill_scenery_textures_36[64];
+extern NJS_POINT3 pumpkin_hill_scenery_points_11[113];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_195[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_196[2];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_36_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_36_2_display_list[256];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_36[2];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_36_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_36;
+extern NJS_POINT3 pumpkin_hill_scenery_points_91[26];
+extern Uint32 pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_2_components[26];
+extern NJS_TEX pumpkin_hill_scenery_textures_37[32];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_197[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_37_1_display_list[160];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_37[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_37_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_37;
+extern NJS_POINT3 pumpkin_hill_scenery_points_92[86];
+extern Uint32 pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_2_components[86];
+extern NJS_TEX pumpkin_hill_scenery_textures_38[146];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_198[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_199[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_200[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_38_1_display_list[192];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_38_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_38_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_38_4_display_list[256];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_38[4];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_38_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_38;
+extern NJS_POINT3 pumpkin_hill_scenery_points_93[207];
+extern Uint32 pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_2_components[207];
+extern NJS_TEX pumpkin_hill_scenery_textures_39[270];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_201[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_202[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_39_1_display_list[512];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_39_2_display_list[672];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_39[2];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_39_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_39;
+extern NJS_POINT3 pumpkin_hill_scenery_points_94[33];
+extern Uint32 pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_2_components[33];
+extern NJS_TEX pumpkin_hill_scenery_textures_40[36];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_203[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_40_1_display_list[192];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_40[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_40_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_40;
+extern NJS_POINT3 pumpkin_hill_scenery_points_95[297];
+extern Uint32 pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_2_components[297];
+extern NJS_TEX pumpkin_hill_scenery_textures_41[340];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_204[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_205[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_41_1_display_list[928];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_41_2_display_list[1152];
+extern NJS_TEXLIST pumpkin_hill_scenery_texture_list;
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_41[2];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_41_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_41;
+extern NJS_POINT3 pumpkin_hill_scenery_points_96[30];
+extern Uint32 pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_2_components[30];
+extern NJS_TEX pumpkin_hill_scenery_textures_42[54];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_206[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_207[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_208[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_209[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_210[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_211[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_42_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_42_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_42_3_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_42_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_42_5_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_42_6_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_42[6];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_42_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_42;
+extern NJS_POINT3 pumpkin_hill_scenery_points_97[115];
+extern NJS_MODEL pumpkin_hill_scenery_object_11_model;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_1[1];
+extern NJS_OBJECT pumpkin_hill_scenery_object_11;
+extern char pumpkin_hill_pum128_12_label_1[10];
+extern Uint32 pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_2_components[115];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_12[1];
+extern NJS_TEX pumpkin_hill_scenery_textures_43[130];
+extern Sint16 pumpkin_hill_scenery_object_12_model_meshes_1_indices[142];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_212[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_213[2];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_43_1_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_43_2_display_list[448];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_43[2];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_43_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_43;
+extern NJS_POINT3 pumpkin_hill_scenery_points_98[29];
+extern Uint32 pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_2_components[29];
+extern NJS_TEX pumpkin_hill_scenery_textures_44[54];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_214[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_215[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_216[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_217[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_218[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_219[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_44_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_44_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_44_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_44_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_44_5_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_44_6_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_44[6];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_44_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_44;
+extern NJS_POINT3 pumpkin_hill_scenery_points_99[43];
+extern Uint32 pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_2_components[43];
+extern NJS_TEX pumpkin_hill_scenery_textures_45[50];
+extern Sint16 pumpkin_hill_scenery_object_1_model_meshes_1_indices[76];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_220[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_221[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_45_1_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_45_2_display_list[128];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_45[2];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_45_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_45;
+extern NJS_POINT3 pumpkin_hill_scenery_points_100[173];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_12_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_12[87];
+extern Uint32 pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_2_components[173];
+extern NJS_TEX pumpkin_hill_scenery_textures_46[401];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_222[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_223[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_224[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_225[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_226[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_227[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_228[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_229[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_230[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_231[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_3_display_list[256];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_4_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_6_display_list[384];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_7_display_list[608];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_8_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_9_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_46_10_display_list[288];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_46[10];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_46_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_46;
+extern NJS_POINT3 pumpkin_hill_scenery_points_101[18];
+extern Uint32 pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_2_components[18];
+extern NJS_TEX pumpkin_hill_scenery_textures_47[30];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_232[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_47_1_display_list[128];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_47[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_47_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_47;
+extern NJS_POINT3 pumpkin_hill_scenery_points_102[52];
+extern Uint32 pumpkin_hill_scenery_geometry_model_48_vertex_arrays_2_components[52];
+extern NJS_TEX pumpkin_hill_scenery_textures_48[102];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_48_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_233[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_234[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_235[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_236[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_237[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_238[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_239[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_48_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_48_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_48_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_48_4_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_48_5_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_48_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_48_7_display_list[96];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_48[7];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_48;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_48;
+extern NJS_POINT3 pumpkin_hill_scenery_points_103[37];
+extern Uint32 pumpkin_hill_scenery_geometry_model_49_vertex_arrays_2_components[37];
+extern NJS_TEX pumpkin_hill_scenery_textures_49[80];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_49_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_240[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_241[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_242[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_243[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_244[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_245[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_246[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_49_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_49_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_49_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_49_4_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_49_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_49_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_49_7_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_49[7];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_49;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_49;
+extern NJS_POINT3 pumpkin_hill_scenery_points_104[35];
+extern Uint32 pumpkin_hill_scenery_geometry_model_50_vertex_arrays_2_components[35];
+extern NJS_TEX pumpkin_hill_scenery_textures_50[70];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_50_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_247[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_248[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_249[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_250[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_251[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_252[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_50_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_50_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_50_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_50_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_50_5_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_50_6_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_50[6];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_50;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_50;
+extern NJS_POINT3 pumpkin_hill_scenery_points_105[24];
+extern Uint32 pumpkin_hill_scenery_geometry_model_51_vertex_arrays_2_components[24];
+extern NJS_TEX pumpkin_hill_scenery_textures_51[51];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_51_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_253[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_254[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_255[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_256[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_257[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_258[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_51_1_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_51_2_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_51_3_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_51_4_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_51_5_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_51_6_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_51[6];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_51;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_51;
+extern NJS_POINT3 pumpkin_hill_scenery_points_106[20];
+extern Uint32 pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_2_components[20];
+extern NJS_TEX pumpkin_hill_scenery_textures_52[52];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_259[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_260[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_261[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_52_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_52_2_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_52_3_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_52[3];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_52_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_52;
+extern NJS_POINT3 pumpkin_hill_scenery_points_107[31];
+extern Uint32 pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_2_components[31];
+extern NJS_TEX pumpkin_hill_scenery_textures_53[76];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_262[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_263[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_264[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_53_1_display_list[160];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_53_2_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_53_3_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_53[3];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_53_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_53;
+extern NJS_POINT3 pumpkin_hill_scenery_points_108[33];
+extern Uint32 pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_2_components[33];
+extern NJS_TEX pumpkin_hill_scenery_textures_54[52];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays[4];
+extern NJS_MODEL pumpkin_hill_scenery_object_12_model;
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_265[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_266[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_267[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_54_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_54_2_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_54_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_54_4_display_list[64];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_54[4];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_54_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_54;
+extern NJS_POINT3 pumpkin_hill_scenery_points_109[22];
+extern NJS_OBJECT pumpkin_hill_scenery_object_12;
+extern Uint32 pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_2_components[22];
+extern NJS_TEX pumpkin_hill_scenery_textures_55[48];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_268[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_269[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_270[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_271[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_55_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_55_2_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_55_3_display_list[32];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_55_4_display_list[64];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_13[1];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_55[4];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_55_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_55;
+extern NJS_OBJECT pumpkin_hill_scenery_object_55;
+extern NJS_OBJECT pumpkin_hill_scenery_object_56;
+extern NJS_OBJECT pumpkin_hill_scenery_object_57;
+extern Sint16 pumpkin_hill_scenery_object_13_model_meshes_1_indices[96];
+extern NJS_OBJECT pumpkin_hill_scenery_object_58;
+extern NJS_OBJECT pumpkin_hill_scenery_object_59;
+extern NJS_OBJECT pumpkin_hill_scenery_object_60;
+extern NJS_OBJECT pumpkin_hill_scenery_object_61;
+extern NJS_OBJECT pumpkin_hill_scenery_object_62;
+extern NJS_OBJECT pumpkin_hill_scenery_object_63;
+extern NJS_OBJECT pumpkin_hill_scenery_object_64;
+extern NJS_OBJECT pumpkin_hill_scenery_object_65;
+extern NJS_OBJECT pumpkin_hill_scenery_object_66;
+extern NJS_OBJECT pumpkin_hill_scenery_object_67;
+extern NJS_OBJECT pumpkin_hill_scenery_object_68;
+extern NJS_OBJECT pumpkin_hill_scenery_object_69;
+extern NJS_OBJECT pumpkin_hill_scenery_object_70;
+extern NJS_OBJECT pumpkin_hill_scenery_object_71;
+extern NJS_OBJECT pumpkin_hill_scenery_object_72;
+extern NJS_OBJECT pumpkin_hill_scenery_object_73;
+extern NJS_OBJECT pumpkin_hill_scenery_object_74;
+extern NJS_OBJECT pumpkin_hill_scenery_object_75;
+extern NJS_OBJECT pumpkin_hill_scenery_object_76;
+extern NJS_OBJECT pumpkin_hill_scenery_object_77;
+extern NJS_OBJECT pumpkin_hill_scenery_object_78;
+extern NJS_OBJECT pumpkin_hill_scenery_object_79;
+extern NJS_OBJECT pumpkin_hill_scenery_object_80;
+extern NJS_OBJECT pumpkin_hill_scenery_object_81;
+extern NJS_OBJECT pumpkin_hill_scenery_object_82;
+extern NJS_OBJECT pumpkin_hill_scenery_object_83;
+extern NJS_OBJECT pumpkin_hill_scenery_object_84;
+extern NJS_OBJECT pumpkin_hill_scenery_object_85;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_56;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_57;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_58;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_59;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_60;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_61;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_62;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_63;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_64;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_65;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_66;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_67;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_68;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_69;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_70;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_71;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_72;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_73;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_74;
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_13_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_13[50];
+extern NJS_MODEL pumpkin_hill_scenery_object_13_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_13;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_14[1];
+extern Sint16 pumpkin_hill_scenery_object_14_model_meshes_1_indices[96];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_14_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_14[45];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_1_model_meshes[1];
+extern char pumpkin_hill_pum128_13_label_1[10];
+extern NJS_POINT3 pumpkin_hill_scenery_points_1[36];
+extern NJS_MODEL pumpkin_hill_scenery_object_14_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_14;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_15[1];
+extern Sint16 pumpkin_hill_scenery_object_15_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_15_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_15[17];
+extern NJS_MODEL pumpkin_hill_scenery_object_15_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_15;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_16[1];
+extern Sint16 pumpkin_hill_scenery_object_16_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_16_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_16[17];
+extern NJS_MODEL pumpkin_hill_scenery_object_16_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_16;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_17[1];
+extern Sint16 pumpkin_hill_scenery_object_17_model_meshes_1_indices[138];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_17_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_17[50];
+extern NJS_MODEL pumpkin_hill_scenery_object_17_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_17;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_18[1];
+extern Sint16 pumpkin_hill_scenery_object_18_model_meshes_1_indices[322];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_18_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_18[135];
+extern char pumpkin_hill_pum128_14_label[10];
+extern NJS_MODEL pumpkin_hill_scenery_object_18_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_18;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_19[1];
+extern Sint16 pumpkin_hill_scenery_model_19_meshes_1_indices[118];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_19_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_19[46];
+extern NJS_MODEL pumpkin_hill_scenery_model_19;
+extern NJS_OBJECT pumpkin_hill_scenery_object_19;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_20[1];
+extern Sint16 pumpkin_hill_scenery_model_20_meshes_1_indices[72];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_20_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_20[30];
+extern NJS_MODEL pumpkin_hill_scenery_model_20;
+extern NJS_OBJECT pumpkin_hill_scenery_object_20;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_21[1];
+extern Sint16 pumpkin_hill_scenery_model_21_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_21_meshes[1];
+extern char pumpkin_hill_pum128_2_label[9];
+extern NJS_POINT3 pumpkin_hill_scenery_points_21[16];
+extern NJS_MODEL pumpkin_hill_scenery_model_21;
+extern NJS_OBJECT pumpkin_hill_scenery_object_21;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_22[1];
+extern Sint16 pumpkin_hill_scenery_model_22_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_22_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_22[12];
+extern NJS_MODEL pumpkin_hill_scenery_model_22;
+extern NJS_OBJECT pumpkin_hill_scenery_object_22;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_23[1];
+extern Sint16 pumpkin_hill_scenery_model_23_meshes_1_indices[12];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_23_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_23[9];
+extern NJS_MODEL pumpkin_hill_scenery_object_1_model;
+extern NJS_MODEL pumpkin_hill_scenery_model_23;
+extern NJS_OBJECT pumpkin_hill_scenery_object_23;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_24[1];
+extern Sint16 pumpkin_hill_scenery_object_24_model_meshes_1_indices[66];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_24_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_24[33];
+extern NJS_OBJECT pumpkin_hill_scenery_object_1;
+extern NJS_MODEL pumpkin_hill_scenery_object_24_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_24;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_25[1];
+extern Sint16 pumpkin_hill_scenery_object_25_model_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_25_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_25[30];
+extern NJS_MODEL pumpkin_hill_scenery_object_25_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_25;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_26[1];
+extern Sint16 pumpkin_hill_scenery_object_26_model_meshes_1_indices[246];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_2[1];
+extern Sint16 pumpkin_hill_scenery_object_2_model_meshes_1_indices[252];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_26_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_26[125];
+extern char pumpkin_hill_pum128_3_label[9];
+extern NJS_MODEL pumpkin_hill_scenery_object_26_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_26;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_27[1];
+extern Sint16 pumpkin_hill_scenery_model_27_meshes_1_indices[72];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_27_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_27[30];
+extern NJS_MODEL pumpkin_hill_scenery_model_27;
+extern NJS_OBJECT pumpkin_hill_scenery_object_27;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_28[1];
+extern Sint16 pumpkin_hill_scenery_object_28_model_meshes_1_indices[78];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_28_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_28[36];
+extern NJS_MODEL pumpkin_hill_scenery_object_28_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_28;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_29[1];
+extern Sint16 pumpkin_hill_scenery_model_29_meshes_1_indices[76];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_29_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_29[36];
+extern char pumpkin_hill_pum128_4_label[9];
+extern NJS_MODEL pumpkin_hill_scenery_model_29;
+extern NJS_OBJECT pumpkin_hill_scenery_object_29;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_30[1];
+extern Sint16 pumpkin_hill_scenery_model_30_meshes_1_indices[122];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_30_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_30[51];
+extern NJS_MODEL pumpkin_hill_scenery_model_30;
+extern NJS_OBJECT pumpkin_hill_scenery_object_30;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_31[1];
+extern Sint16 pumpkin_hill_scenery_object_31_model_meshes_1_indices[58];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_31_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_31[27];
+extern NJS_MODEL pumpkin_hill_scenery_object_31_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_31;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_32[1];
+extern Sint16 pumpkin_hill_scenery_object_32_model_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_32_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_32[22];
+extern NJS_MODEL pumpkin_hill_scenery_object_32_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_32;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_33[1];
+extern Sint16 pumpkin_hill_scenery_object_33_model_meshes_1_indices[136];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_33_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_33[114];
+extern char pumpkin_hill_pum128_5_label[9];
+extern NJS_MODEL pumpkin_hill_scenery_object_33_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_33;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_34[1];
+extern Sint16 pumpkin_hill_scenery_object_34_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_34_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_34[16];
+extern NJS_MODEL pumpkin_hill_scenery_object_34_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_34;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_35[1];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_2_model_meshes[1];
+extern Sint16 pumpkin_hill_scenery_object_35_model_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_35_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_35[48];
+extern NJS_POINT3 pumpkin_hill_scenery_points_2[96];
+extern NJS_MODEL pumpkin_hill_scenery_object_35_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_35;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_36[1];
+extern Sint16 pumpkin_hill_scenery_object_36_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_36_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_36[24];
+extern NJS_MODEL pumpkin_hill_scenery_object_36_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_36;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_37[1];
+extern Sint16 pumpkin_hill_scenery_object_37_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_37_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_37[16];
+extern NJS_MODEL pumpkin_hill_scenery_object_37_model;
+extern char pumpkin_hill_pum128_6_label[9];
+extern NJS_OBJECT pumpkin_hill_scenery_object_37;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_38[1];
+extern Sint16 pumpkin_hill_scenery_object_38_model_meshes_1_indices[148];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_38_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_38[116];
+extern NJS_MODEL pumpkin_hill_scenery_object_38_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_38;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_39[1];
+extern Sint16 pumpkin_hill_scenery_object_39_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_39_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_39[16];
+extern NJS_MODEL pumpkin_hill_scenery_object_39_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_39;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_40[1];
+extern Sint16 pumpkin_hill_scenery_object_40_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_40_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_40[16];
+extern NJS_MODEL pumpkin_hill_scenery_object_40_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_40;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_41[1];
+extern Sint16 pumpkin_hill_scenery_object_41_model_meshes_1_indices[80];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_41_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_41[60];
+extern char pumpkin_hill_pum128_7_label_1[9];
+extern NJS_MODEL pumpkin_hill_scenery_object_41_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_41;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_42[1];
+extern Sint16 pumpkin_hill_scenery_object_42_model_meshes_1_indices[228];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_42_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_42[155];
+extern NJS_MODEL pumpkin_hill_scenery_object_42_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_42;
+extern char pumpkin_hill_pum128_8_label[9];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_43[1];
+extern Sint16 pumpkin_hill_scenery_object_43_model_meshes_1_indices[52];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_43_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_43[28];
+extern NJS_MODEL pumpkin_hill_scenery_object_43_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_43;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_44[1];
+extern Sint16 pumpkin_hill_scenery_object_44_model_meshes_1_indices[162];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_44_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_44[104];
+extern NJS_MODEL pumpkin_hill_scenery_object_44_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_44;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_45[1];
+extern Sint16 pumpkin_hill_scenery_object_45_model_meshes_1_indices[330];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_45_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_45[208];
+extern char pumpkin_hill_pum128_9_label[9];
+extern NJS_MODEL pumpkin_hill_scenery_object_45_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_45;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_46[1];
+extern Sint16 pumpkin_hill_scenery_object_46_model_meshes_1_indices[122];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_46_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_46[72];
+extern char pumpkin_hill_pum256_1_label_1[9];
+extern NJS_MODEL pumpkin_hill_scenery_object_46_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_46;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_47[1];
+extern Sint16 pumpkin_hill_scenery_object_47_model_meshes_1_indices[54];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_47_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_47[32];
+extern NJS_MODEL pumpkin_hill_scenery_object_47_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_47;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_48[1];
+extern Sint16 pumpkin_hill_scenery_model_48_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_48_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_48[12];
+extern NJS_MODEL pumpkin_hill_scenery_model_48;
+extern NJS_OBJECT pumpkin_hill_scenery_object_48;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_49[1];
+extern Sint16 pumpkin_hill_scenery_model_49_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_49_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_49[18];
+extern NJS_MODEL pumpkin_hill_scenery_model_49;
+extern NJS_OBJECT pumpkin_hill_scenery_object_49;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_50[1];
+extern Sint16 pumpkin_hill_scenery_model_50_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_50_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_50[15];
+extern NJS_MODEL pumpkin_hill_scenery_model_50;
+extern NJS_OBJECT pumpkin_hill_scenery_object_50;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_51[1];
+extern Sint16 pumpkin_hill_scenery_model_51_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_model_51_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_51[12];
+extern NJS_MODEL pumpkin_hill_scenery_model_51;
+extern NJS_OBJECT pumpkin_hill_scenery_object_51;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_52[1];
+extern Sint16 pumpkin_hill_scenery_object_52_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_52_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_52[27];
+extern char pumpkin_hill_pum256_2_label_1[9];
+extern NJS_MODEL pumpkin_hill_scenery_object_52_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_52;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_53[1];
+extern Sint16 pumpkin_hill_scenery_object_53_model_meshes_1_indices[148];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_53_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_53[70];
+extern NJS_MODEL pumpkin_hill_scenery_object_53_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_53;
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_54[1];
+extern Sint16 pumpkin_hill_scenery_object_54_model_meshes_1_indices[186];
+extern NJS_MODEL pumpkin_hill_scenery_object_2_model;
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_54_model_meshes[1];
+extern NJS_POINT3 pumpkin_hill_scenery_points_54[133];
+extern NJS_OBJECT pumpkin_hill_scenery_object_2;
+extern char pumpkin_hill_pum256_3_label[9];
+extern NJS_MATERIAL pumpkin_hill_scenery_materials_3[1];
+extern NJS_MODEL pumpkin_hill_scenery_object_54_model;
+extern NJS_OBJECT pumpkin_hill_scenery_object_54;
+extern NJS_POINT3 pumpkin_hill_scenery_points_55[36];
+extern Sint16 pumpkin_hill_scenery_object_3_model_meshes_1_indices[174];
+extern Uint32 pumpkin_hill_scenery_geometry_model_1_vertex_arrays_2_components[36];
+extern NJS_TEX pumpkin_hill_scenery_textures_1[76];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_1[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_1_1_display_list[256];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_1[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_1;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_1;
+extern NJS_POINT3 pumpkin_hill_scenery_points_56[139];
+extern char pumpkin_hill_pum256_4_label[9];
+extern Uint32 pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_2_components[139];
+extern NJS_TEX pumpkin_hill_scenery_textures_2[332];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_2[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_3[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_4[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_5[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_6[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_7[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_8[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_9[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_10[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_11[2];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_12[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_13[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_14[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_2_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_3_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_4_display_list[128];
+extern char pumpkin_hill_pum256_5_label[9];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_5_display_list[96];
+extern NJS_MESHSET_GC24 pumpkin_hill_scenery_object_3_model_meshes[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_6_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_7_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_8_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_9_display_list[96];
+extern NJS_POINT3 pumpkin_hill_scenery_points_3[70];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_10_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_11_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_12_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_13_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_2_14_display_list[224];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_2[14];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_2_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_2;
+extern NJS_POINT3 pumpkin_hill_scenery_points_57[85];
+extern Uint32 pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_2_components[85];
+extern NJS_TEX pumpkin_hill_scenery_textures_3[205];
+extern char pumpkin_hill_pum256_6_label[9];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_15[10];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_16[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_17[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_18[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_19[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_20[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_21[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_22[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_23[1];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_24[1];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_1_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_2_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_3_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_4_display_list[96];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_5_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_6_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_7_display_list[160];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_8_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_9_display_list[128];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_10_display_list[64];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_3_11_display_list[32];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_3[11];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_3_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_3;
+extern NJS_POINT3 pumpkin_hill_scenery_points_58[36];
+extern Uint32 pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_2_components[36];
+extern NJS_TEX pumpkin_hill_scenery_textures_4[74];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_25[10];
+extern char pumpkin_hill_pum256_7_label[9];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_4_1_display_list[256];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_4[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_4_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_4;
+extern NJS_POINT3 pumpkin_hill_scenery_points_59[26];
+extern Uint32 pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_2_components[26];
+extern NJS_TEX pumpkin_hill_scenery_textures_5[28];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_26[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_5_1_display_list[96];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_5[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_object_5_model;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_5;
+extern NJS_POINT3 pumpkin_hill_scenery_points_60[36];
+extern Uint32 pumpkin_hill_scenery_geometry_model_6_vertex_arrays_2_components[36];
+extern NJS_TEX pumpkin_hill_scenery_textures_6[74];
+extern GJS_ARRAY pumpkin_hill_scenery_geometry_model_6_vertex_arrays[4];
+extern GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_27[10];
+extern Uint8 pumpkin_hill_scenery_geometry_meshes_6_1_display_list[256];
+extern GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_6[1];
+extern GJS_MODEL pumpkin_hill_scenery_geometry_model_6;
+extern GJS_OBJECT pumpkin_hill_scenery_geometry_object_6;
+extern NJS_POINT3 pumpkin_hill_scenery_points_61[50];
+
+char pumpkin_hill_miu64_loco005_label_1[14] __attribute__((aligned(4))) = "miu64_loco005";
+
+char pumpkin_hill_pum128_1_label[9] __attribute__((aligned(4))) = "pum128_1";
+
+char pumpkin_hill_pum128_10_label_1[10] __attribute__((aligned(4))) = "pum128_10";
+
+char pumpkin_hill_pum128_12_label_1[10] __attribute__((aligned(4))) = "pum128_12";
+
+char pumpkin_hill_pum128_13_label_1[10] __attribute__((aligned(4))) = "pum128_13";
+
+char pumpkin_hill_pum128_14_label[10] __attribute__((aligned(4))) = "pum128_14";
+
+char pumpkin_hill_pum128_2_label[9] __attribute__((aligned(4))) = "pum128_2";
+
+char pumpkin_hill_pum128_3_label[9] __attribute__((aligned(4))) = "pum128_3";
+
+char pumpkin_hill_pum128_4_label[9] __attribute__((aligned(4))) = "pum128_4";
+
+char pumpkin_hill_pum128_5_label[9] __attribute__((aligned(4))) = "pum128_5";
+
+char pumpkin_hill_pum128_6_label[9] __attribute__((aligned(4))) = "pum128_6";
+
+char pumpkin_hill_pum128_7_label_1[9] __attribute__((aligned(4))) = "pum128_7";
+
+char pumpkin_hill_pum128_8_label[9] __attribute__((aligned(4))) = "pum128_8";
+
+char pumpkin_hill_pum128_9_label[9] __attribute__((aligned(4))) = "pum128_9";
+
+char pumpkin_hill_pum256_1_label_1[9] __attribute__((aligned(4))) = "pum256_1";
+
+char pumpkin_hill_pum256_2_label_1[9] __attribute__((aligned(4))) = "pum256_2";
+
+char pumpkin_hill_pum256_3_label[9] __attribute__((aligned(4))) = "pum256_3";
+
+char pumpkin_hill_pum256_4_label[9] __attribute__((aligned(4))) = "pum256_4";
+
+char pumpkin_hill_pum256_5_label[9] __attribute__((aligned(4))) = "pum256_5";
+
+char pumpkin_hill_pum256_6_label[9] __attribute__((aligned(4))) = "pum256_6";
+
+char pumpkin_hill_pum256_7_label[9] __attribute__((aligned(4))) = "pum256_7";
+
+char pumpkin_hill_pum32_2_label[8] __attribute__((aligned(4))) = "pum32_2";
+
+char pumpkin_hill_pum64_1_label[8] __attribute__((aligned(4))) = "pum64_1";
+
+char pumpkin_hill_pum64_2_label[8] __attribute__((aligned(4))) = "pum64_2";
+
+char pumpkin_hill_pum64_4_label_1[8] __attribute__((aligned(4))) = "pum64_4";
+
+char pumpkin_hill_pum64_5_label[8] __attribute__((aligned(4))) = "pum64_5";
+
+char pumpkin_hill_pum32_1_label_1[8] __attribute__((aligned(4))) = "pum32_1";
+
+NJS_TEXNAME pumpkin_hill_scenery_texture_list_names[27] = {
+#include "assets/stg05D/pumpkin_hill_scenery_texture_list_names.inc"
+    { pumpkin_hill_scenery_texture_list_names_fields_0(pumpkin_hill_miu64_loco005_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_1(pumpkin_hill_pum128_1_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_2(pumpkin_hill_pum128_10_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_3(pumpkin_hill_pum128_12_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_4(pumpkin_hill_pum128_13_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_5(pumpkin_hill_pum128_14_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_6(pumpkin_hill_pum128_2_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_7(pumpkin_hill_pum128_3_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_8(pumpkin_hill_pum128_4_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_9(pumpkin_hill_pum128_5_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_10(pumpkin_hill_pum128_6_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_11(pumpkin_hill_pum128_7_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_12(pumpkin_hill_pum128_8_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_13(pumpkin_hill_pum128_9_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_14(pumpkin_hill_pum256_1_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_15(pumpkin_hill_pum256_2_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_16(pumpkin_hill_pum256_3_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_17(pumpkin_hill_pum256_4_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_18(pumpkin_hill_pum256_5_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_19(pumpkin_hill_pum256_6_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_20(pumpkin_hill_pum256_7_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_21(pumpkin_hill_pum32_2_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_22(pumpkin_hill_pum64_1_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_23(pumpkin_hill_pum64_2_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_24(pumpkin_hill_pum64_4_label_1) },
+    { pumpkin_hill_scenery_texture_list_names_fields_25(pumpkin_hill_pum64_5_label) },
+    { pumpkin_hill_scenery_texture_list_names_fields_26(pumpkin_hill_pum32_1_label_1) },
+};
+
+NJS_TEXLIST pumpkin_hill_scenery_texture_list = {
+#include "assets/stg05D/pumpkin_hill_scenery_texture_list.inc"
+    pumpkin_hill_scenery_texture_list_fields_0(pumpkin_hill_scenery_texture_list_names)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_1[1] = {
+ASSET_pumpkin_hill_scenery_materials_1
+};
+
+Sint16 pumpkin_hill_scenery_object_1_model_meshes_1_indices[76] = {
+ASSET_pumpkin_hill_scenery_object_1_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_1_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_1_model_meshes.inc"
+    { pumpkin_hill_scenery_object_1_model_meshes_fields_0(pumpkin_hill_scenery_object_1_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_1[36] = {
+ASSET_pumpkin_hill_scenery_points_1
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_1_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_1_model.inc"
+    pumpkin_hill_scenery_object_1_model_fields_0(pumpkin_hill_scenery_points_1, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_1_model_meshes, pumpkin_hill_scenery_materials_1)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_1 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_1.inc"
+    pumpkin_hill_scenery_object_1_fields_0(&pumpkin_hill_scenery_object_1_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_2[1] = {
+ASSET_pumpkin_hill_scenery_materials_2
+};
+
+Sint16 pumpkin_hill_scenery_object_2_model_meshes_1_indices[252] = {
+ASSET_pumpkin_hill_scenery_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_2_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_2_model_meshes.inc"
+    { pumpkin_hill_scenery_object_2_model_meshes_fields_0(pumpkin_hill_scenery_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_2[96] = {
+ASSET_pumpkin_hill_scenery_points_2
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_2_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_2_model.inc"
+    pumpkin_hill_scenery_object_2_model_fields_0(pumpkin_hill_scenery_points_2, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_2_model_meshes, pumpkin_hill_scenery_materials_2)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_2 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_2.inc"
+    pumpkin_hill_scenery_object_2_fields_0(&pumpkin_hill_scenery_object_2_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_3[1] = {
+ASSET_pumpkin_hill_scenery_materials_3
+};
+
+Sint16 pumpkin_hill_scenery_object_3_model_meshes_1_indices[174] = {
+ASSET_pumpkin_hill_scenery_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_3_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_3_model_meshes.inc"
+    { pumpkin_hill_scenery_object_3_model_meshes_fields_0(pumpkin_hill_scenery_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_3[70] = {
+ASSET_pumpkin_hill_scenery_points_3
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_3_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_3_model.inc"
+    pumpkin_hill_scenery_object_3_model_fields_0(pumpkin_hill_scenery_points_3, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_3_model_meshes, pumpkin_hill_scenery_materials_3)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_3 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_3.inc"
+    pumpkin_hill_scenery_object_3_fields_0(&pumpkin_hill_scenery_object_3_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_4[1] = {
+ASSET_pumpkin_hill_scenery_materials_4
+};
+
+Sint16 pumpkin_hill_scenery_object_4_model_meshes_1_indices[42] = {
+ASSET_pumpkin_hill_scenery_object_4_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_4_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_4_model_meshes.inc"
+    { pumpkin_hill_scenery_object_4_model_meshes_fields_0(pumpkin_hill_scenery_object_4_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_4[19] = {
+ASSET_pumpkin_hill_scenery_points_4
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_4_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_4_model.inc"
+    pumpkin_hill_scenery_object_4_model_fields_0(pumpkin_hill_scenery_points_4, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_4_model_meshes, pumpkin_hill_scenery_materials_4)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_4 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_4.inc"
+    pumpkin_hill_scenery_object_4_fields_0(&pumpkin_hill_scenery_object_4_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_5[1] = {
+ASSET_pumpkin_hill_scenery_materials_5
+};
+
+Sint16 pumpkin_hill_scenery_model_5_meshes_1_indices[50] = {
+ASSET_pumpkin_hill_scenery_model_5_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_5_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_5_meshes.inc"
+    { pumpkin_hill_scenery_model_5_meshes_fields_0(pumpkin_hill_scenery_model_5_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_5[24] = {
+ASSET_pumpkin_hill_scenery_points_5
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_5 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_5.inc"
+    pumpkin_hill_scenery_model_5_fields_0(pumpkin_hill_scenery_points_5, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_5_meshes, pumpkin_hill_scenery_materials_5)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_5 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_5.inc"
+    pumpkin_hill_scenery_object_5_fields_0(&pumpkin_hill_scenery_model_5, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_6[1] = {
+ASSET_pumpkin_hill_scenery_materials_6
+};
+
+Sint16 pumpkin_hill_scenery_object_6_model_meshes_1_indices[52] = {
+ASSET_pumpkin_hill_scenery_object_6_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_6_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_6_model_meshes.inc"
+    { pumpkin_hill_scenery_object_6_model_meshes_fields_0(pumpkin_hill_scenery_object_6_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_6[48] = {
+ASSET_pumpkin_hill_scenery_points_6
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_6_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_6_model.inc"
+    pumpkin_hill_scenery_object_6_model_fields_0(pumpkin_hill_scenery_points_6, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_6_model_meshes, pumpkin_hill_scenery_materials_6)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_6 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_6.inc"
+    pumpkin_hill_scenery_object_6_fields_0(&pumpkin_hill_scenery_object_6_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_7[1] = {
+ASSET_pumpkin_hill_scenery_materials_7
+};
+
+Sint16 pumpkin_hill_scenery_object_7_model_meshes_1_indices[10] = {
+ASSET_pumpkin_hill_scenery_object_7_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_7_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_7_model_meshes.inc"
+    { pumpkin_hill_scenery_object_7_model_meshes_fields_0(pumpkin_hill_scenery_object_7_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_7[8] = {
+ASSET_pumpkin_hill_scenery_points_7
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_7_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_7_model.inc"
+    pumpkin_hill_scenery_object_7_model_fields_0(pumpkin_hill_scenery_points_7, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_7_model_meshes, pumpkin_hill_scenery_materials_7)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_7 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_7.inc"
+    pumpkin_hill_scenery_object_7_fields_0(&pumpkin_hill_scenery_object_7_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_8[1] = {
+ASSET_pumpkin_hill_scenery_materials_8
+};
+
+Sint16 pumpkin_hill_scenery_object_8_model_meshes_1_indices[68] = {
+ASSET_pumpkin_hill_scenery_object_8_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_8_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_8_model_meshes.inc"
+    { pumpkin_hill_scenery_object_8_model_meshes_fields_0(pumpkin_hill_scenery_object_8_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_8[30] = {
+ASSET_pumpkin_hill_scenery_points_8
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_8_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_8_model.inc"
+    pumpkin_hill_scenery_object_8_model_fields_0(pumpkin_hill_scenery_points_8, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_8_model_meshes, pumpkin_hill_scenery_materials_8)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_8 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_8.inc"
+    pumpkin_hill_scenery_object_8_fields_0(&pumpkin_hill_scenery_object_8_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_9[1] = {
+ASSET_pumpkin_hill_scenery_materials_9
+};
+
+Sint16 pumpkin_hill_scenery_model_9_meshes_1_indices[62] = {
+ASSET_pumpkin_hill_scenery_model_9_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_9_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_9_meshes.inc"
+    { pumpkin_hill_scenery_model_9_meshes_fields_0(pumpkin_hill_scenery_model_9_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_9[24] = {
+ASSET_pumpkin_hill_scenery_points_9
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_9 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_9.inc"
+    pumpkin_hill_scenery_model_9_fields_0(pumpkin_hill_scenery_points_9, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_9_meshes, pumpkin_hill_scenery_materials_9)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_9 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_9.inc"
+    pumpkin_hill_scenery_object_9_fields_0(&pumpkin_hill_scenery_model_9, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_10[1] = {
+ASSET_pumpkin_hill_scenery_materials_10
+};
+
+Sint16 pumpkin_hill_scenery_model_10_meshes_1_indices[78] = {
+ASSET_pumpkin_hill_scenery_model_10_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_10_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_10_meshes.inc"
+    { pumpkin_hill_scenery_model_10_meshes_fields_0(pumpkin_hill_scenery_model_10_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_10[36] = {
+ASSET_pumpkin_hill_scenery_points_10
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_10 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_10.inc"
+    pumpkin_hill_scenery_model_10_fields_0(pumpkin_hill_scenery_points_10, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_10_meshes, pumpkin_hill_scenery_materials_10)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_10 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_10.inc"
+    pumpkin_hill_scenery_object_10_fields_0(&pumpkin_hill_scenery_model_10, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_11[1] = {
+ASSET_pumpkin_hill_scenery_materials_11
+};
+
+Sint16 pumpkin_hill_scenery_object_11_model_meshes_1_indices[156] = {
+ASSET_pumpkin_hill_scenery_object_11_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_11_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_11_model_meshes.inc"
+    { pumpkin_hill_scenery_object_11_model_meshes_fields_0(pumpkin_hill_scenery_object_11_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_11[113] = {
+ASSET_pumpkin_hill_scenery_points_11
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_11_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_11_model.inc"
+    pumpkin_hill_scenery_object_11_model_fields_0(pumpkin_hill_scenery_points_11, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_11_model_meshes, pumpkin_hill_scenery_materials_11)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_11 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_11.inc"
+    pumpkin_hill_scenery_object_11_fields_0(&pumpkin_hill_scenery_object_11_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_12[1] = {
+ASSET_pumpkin_hill_scenery_materials_12
+};
+
+Sint16 pumpkin_hill_scenery_object_12_model_meshes_1_indices[142] = {
+ASSET_pumpkin_hill_scenery_object_12_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_12_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_12_model_meshes.inc"
+    { pumpkin_hill_scenery_object_12_model_meshes_fields_0(pumpkin_hill_scenery_object_12_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_12[87] = {
+ASSET_pumpkin_hill_scenery_points_12
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_12_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_12_model.inc"
+    pumpkin_hill_scenery_object_12_model_fields_0(pumpkin_hill_scenery_points_12, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_12_model_meshes, pumpkin_hill_scenery_materials_12)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_12 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_12.inc"
+    pumpkin_hill_scenery_object_12_fields_0(&pumpkin_hill_scenery_object_12_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_13[1] = {
+ASSET_pumpkin_hill_scenery_materials_13
+};
+
+Sint16 pumpkin_hill_scenery_object_13_model_meshes_1_indices[96] = {
+ASSET_pumpkin_hill_scenery_object_13_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_13_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_13_model_meshes.inc"
+    { pumpkin_hill_scenery_object_13_model_meshes_fields_0(pumpkin_hill_scenery_object_13_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_13[50] = {
+ASSET_pumpkin_hill_scenery_points_13
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_13_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_13_model.inc"
+    pumpkin_hill_scenery_object_13_model_fields_0(pumpkin_hill_scenery_points_13, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_13_model_meshes, pumpkin_hill_scenery_materials_13)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_13 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_13.inc"
+    pumpkin_hill_scenery_object_13_fields_0(&pumpkin_hill_scenery_object_13_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_14[1] = {
+ASSET_pumpkin_hill_scenery_materials_14
+};
+
+Sint16 pumpkin_hill_scenery_object_14_model_meshes_1_indices[96] = {
+ASSET_pumpkin_hill_scenery_object_14_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_14_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_14_model_meshes.inc"
+    { pumpkin_hill_scenery_object_14_model_meshes_fields_0(pumpkin_hill_scenery_object_14_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_14[45] = {
+ASSET_pumpkin_hill_scenery_points_14
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_14_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_14_model.inc"
+    pumpkin_hill_scenery_object_14_model_fields_0(pumpkin_hill_scenery_points_14, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_14_model_meshes, pumpkin_hill_scenery_materials_14)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_14 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_14.inc"
+    pumpkin_hill_scenery_object_14_fields_0(&pumpkin_hill_scenery_object_14_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_15[1] = {
+ASSET_pumpkin_hill_scenery_materials_15
+};
+
+Sint16 pumpkin_hill_scenery_object_15_model_meshes_1_indices[40] = {
+ASSET_pumpkin_hill_scenery_object_15_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_15_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_15_model_meshes.inc"
+    { pumpkin_hill_scenery_object_15_model_meshes_fields_0(pumpkin_hill_scenery_object_15_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_15[17] = {
+ASSET_pumpkin_hill_scenery_points_15
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_15_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_15_model.inc"
+    pumpkin_hill_scenery_object_15_model_fields_0(pumpkin_hill_scenery_points_15, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_15_model_meshes, pumpkin_hill_scenery_materials_15)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_15 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_15.inc"
+    pumpkin_hill_scenery_object_15_fields_0(&pumpkin_hill_scenery_object_15_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_16[1] = {
+ASSET_pumpkin_hill_scenery_materials_16
+};
+
+Sint16 pumpkin_hill_scenery_object_16_model_meshes_1_indices[40] = {
+ASSET_pumpkin_hill_scenery_object_16_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_16_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_16_model_meshes.inc"
+    { pumpkin_hill_scenery_object_16_model_meshes_fields_0(pumpkin_hill_scenery_object_16_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_16[17] = {
+ASSET_pumpkin_hill_scenery_points_16
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_16_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_16_model.inc"
+    pumpkin_hill_scenery_object_16_model_fields_0(pumpkin_hill_scenery_points_16, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_16_model_meshes, pumpkin_hill_scenery_materials_16)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_16 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_16.inc"
+    pumpkin_hill_scenery_object_16_fields_0(&pumpkin_hill_scenery_object_16_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_17[1] = {
+ASSET_pumpkin_hill_scenery_materials_17
+};
+
+Sint16 pumpkin_hill_scenery_object_17_model_meshes_1_indices[138] = {
+ASSET_pumpkin_hill_scenery_object_17_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_17_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_17_model_meshes.inc"
+    { pumpkin_hill_scenery_object_17_model_meshes_fields_0(pumpkin_hill_scenery_object_17_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_17[50] = {
+ASSET_pumpkin_hill_scenery_points_17
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_17_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_17_model.inc"
+    pumpkin_hill_scenery_object_17_model_fields_0(pumpkin_hill_scenery_points_17, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_17_model_meshes, pumpkin_hill_scenery_materials_17)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_17 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_17.inc"
+    pumpkin_hill_scenery_object_17_fields_0(&pumpkin_hill_scenery_object_17_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_18[1] = {
+ASSET_pumpkin_hill_scenery_materials_18
+};
+
+Sint16 pumpkin_hill_scenery_object_18_model_meshes_1_indices[322] = {
+ASSET_pumpkin_hill_scenery_object_18_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_18_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_18_model_meshes.inc"
+    { pumpkin_hill_scenery_object_18_model_meshes_fields_0(pumpkin_hill_scenery_object_18_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_18[135] = {
+ASSET_pumpkin_hill_scenery_points_18
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_18_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_18_model.inc"
+    pumpkin_hill_scenery_object_18_model_fields_0(pumpkin_hill_scenery_points_18, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_18_model_meshes, pumpkin_hill_scenery_materials_18)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_18 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_18.inc"
+    pumpkin_hill_scenery_object_18_fields_0(&pumpkin_hill_scenery_object_18_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_19[1] = {
+ASSET_pumpkin_hill_scenery_materials_19
+};
+
+Sint16 pumpkin_hill_scenery_model_19_meshes_1_indices[118] = {
+ASSET_pumpkin_hill_scenery_model_19_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_19_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_19_meshes.inc"
+    { pumpkin_hill_scenery_model_19_meshes_fields_0(pumpkin_hill_scenery_model_19_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_19[46] = {
+ASSET_pumpkin_hill_scenery_points_19
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_19 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_19.inc"
+    pumpkin_hill_scenery_model_19_fields_0(pumpkin_hill_scenery_points_19, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_19_meshes, pumpkin_hill_scenery_materials_19)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_19 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_19.inc"
+    pumpkin_hill_scenery_object_19_fields_0(&pumpkin_hill_scenery_model_19, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_20[1] = {
+ASSET_pumpkin_hill_scenery_materials_20
+};
+
+Sint16 pumpkin_hill_scenery_model_20_meshes_1_indices[72] = {
+ASSET_pumpkin_hill_scenery_model_20_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_20_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_20_meshes.inc"
+    { pumpkin_hill_scenery_model_20_meshes_fields_0(pumpkin_hill_scenery_model_20_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_20[30] = {
+ASSET_pumpkin_hill_scenery_points_20
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_20 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_20.inc"
+    pumpkin_hill_scenery_model_20_fields_0(pumpkin_hill_scenery_points_20, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_20_meshes, pumpkin_hill_scenery_materials_20)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_20 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_20.inc"
+    pumpkin_hill_scenery_object_20_fields_0(&pumpkin_hill_scenery_model_20, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_21[1] = {
+ASSET_pumpkin_hill_scenery_materials_21
+};
+
+Sint16 pumpkin_hill_scenery_model_21_meshes_1_indices[22] = {
+ASSET_pumpkin_hill_scenery_model_21_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_21_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_21_meshes.inc"
+    { pumpkin_hill_scenery_model_21_meshes_fields_0(pumpkin_hill_scenery_model_21_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_21[16] = {
+ASSET_pumpkin_hill_scenery_points_21
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_21 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_21.inc"
+    pumpkin_hill_scenery_model_21_fields_0(pumpkin_hill_scenery_points_21, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_21_meshes, pumpkin_hill_scenery_materials_21)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_21 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_21.inc"
+    pumpkin_hill_scenery_object_21_fields_0(&pumpkin_hill_scenery_model_21, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_22[1] = {
+ASSET_pumpkin_hill_scenery_materials_22
+};
+
+Sint16 pumpkin_hill_scenery_model_22_meshes_1_indices[18] = {
+ASSET_pumpkin_hill_scenery_model_22_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_22_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_22_meshes.inc"
+    { pumpkin_hill_scenery_model_22_meshes_fields_0(pumpkin_hill_scenery_model_22_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_22[12] = {
+ASSET_pumpkin_hill_scenery_points_22
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_22 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_22.inc"
+    pumpkin_hill_scenery_model_22_fields_0(pumpkin_hill_scenery_points_22, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_22_meshes, pumpkin_hill_scenery_materials_22)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_22 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_22.inc"
+    pumpkin_hill_scenery_object_22_fields_0(&pumpkin_hill_scenery_model_22, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_23[1] = {
+ASSET_pumpkin_hill_scenery_materials_23
+};
+
+Sint16 pumpkin_hill_scenery_model_23_meshes_1_indices[12] = {
+ASSET_pumpkin_hill_scenery_model_23_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_23_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_23_meshes.inc"
+    { pumpkin_hill_scenery_model_23_meshes_fields_0(pumpkin_hill_scenery_model_23_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_23[9] = {
+ASSET_pumpkin_hill_scenery_points_23
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_23 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_23.inc"
+    pumpkin_hill_scenery_model_23_fields_0(pumpkin_hill_scenery_points_23, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_23_meshes, pumpkin_hill_scenery_materials_23)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_23 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_23.inc"
+    pumpkin_hill_scenery_object_23_fields_0(&pumpkin_hill_scenery_model_23, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_24[1] = {
+ASSET_pumpkin_hill_scenery_materials_24
+};
+
+Sint16 pumpkin_hill_scenery_object_24_model_meshes_1_indices[66] = {
+ASSET_pumpkin_hill_scenery_object_24_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_24_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_24_model_meshes.inc"
+    { pumpkin_hill_scenery_object_24_model_meshes_fields_0(pumpkin_hill_scenery_object_24_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_24[33] = {
+ASSET_pumpkin_hill_scenery_points_24
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_24_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_24_model.inc"
+    pumpkin_hill_scenery_object_24_model_fields_0(pumpkin_hill_scenery_points_24, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_24_model_meshes, pumpkin_hill_scenery_materials_24)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_24 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_24.inc"
+    pumpkin_hill_scenery_object_24_fields_0(&pumpkin_hill_scenery_object_24_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_25[1] = {
+ASSET_pumpkin_hill_scenery_materials_25
+};
+
+Sint16 pumpkin_hill_scenery_object_25_model_meshes_1_indices[60] = {
+ASSET_pumpkin_hill_scenery_object_25_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_25_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_25_model_meshes.inc"
+    { pumpkin_hill_scenery_object_25_model_meshes_fields_0(pumpkin_hill_scenery_object_25_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_25[30] = {
+ASSET_pumpkin_hill_scenery_points_25
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_25_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_25_model.inc"
+    pumpkin_hill_scenery_object_25_model_fields_0(pumpkin_hill_scenery_points_25, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_25_model_meshes, pumpkin_hill_scenery_materials_25)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_25 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_25.inc"
+    pumpkin_hill_scenery_object_25_fields_0(&pumpkin_hill_scenery_object_25_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_26[1] = {
+ASSET_pumpkin_hill_scenery_materials_26
+};
+
+Sint16 pumpkin_hill_scenery_object_26_model_meshes_1_indices[246] = {
+ASSET_pumpkin_hill_scenery_object_26_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_26_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_26_model_meshes.inc"
+    { pumpkin_hill_scenery_object_26_model_meshes_fields_0(pumpkin_hill_scenery_object_26_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_26[125] = {
+ASSET_pumpkin_hill_scenery_points_26
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_26_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_26_model.inc"
+    pumpkin_hill_scenery_object_26_model_fields_0(pumpkin_hill_scenery_points_26, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_26_model_meshes, pumpkin_hill_scenery_materials_26)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_26 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_26.inc"
+    pumpkin_hill_scenery_object_26_fields_0(&pumpkin_hill_scenery_object_26_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_27[1] = {
+ASSET_pumpkin_hill_scenery_materials_27
+};
+
+Sint16 pumpkin_hill_scenery_model_27_meshes_1_indices[72] = {
+ASSET_pumpkin_hill_scenery_model_27_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_27_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_27_meshes.inc"
+    { pumpkin_hill_scenery_model_27_meshes_fields_0(pumpkin_hill_scenery_model_27_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_27[30] = {
+ASSET_pumpkin_hill_scenery_points_27
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_27 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_27.inc"
+    pumpkin_hill_scenery_model_27_fields_0(pumpkin_hill_scenery_points_27, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_27_meshes, pumpkin_hill_scenery_materials_27)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_27 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_27.inc"
+    pumpkin_hill_scenery_object_27_fields_0(&pumpkin_hill_scenery_model_27, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_28[1] = {
+ASSET_pumpkin_hill_scenery_materials_28
+};
+
+Sint16 pumpkin_hill_scenery_object_28_model_meshes_1_indices[78] = {
+ASSET_pumpkin_hill_scenery_object_28_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_28_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_28_model_meshes.inc"
+    { pumpkin_hill_scenery_object_28_model_meshes_fields_0(pumpkin_hill_scenery_object_28_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_28[36] = {
+ASSET_pumpkin_hill_scenery_points_28
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_28_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_28_model.inc"
+    pumpkin_hill_scenery_object_28_model_fields_0(pumpkin_hill_scenery_points_28, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_28_model_meshes, pumpkin_hill_scenery_materials_28)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_28 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_28.inc"
+    pumpkin_hill_scenery_object_28_fields_0(&pumpkin_hill_scenery_object_28_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_29[1] = {
+ASSET_pumpkin_hill_scenery_materials_29
+};
+
+Sint16 pumpkin_hill_scenery_model_29_meshes_1_indices[76] = {
+ASSET_pumpkin_hill_scenery_model_29_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_29_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_29_meshes.inc"
+    { pumpkin_hill_scenery_model_29_meshes_fields_0(pumpkin_hill_scenery_model_29_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_29[36] = {
+ASSET_pumpkin_hill_scenery_points_29
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_29 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_29.inc"
+    pumpkin_hill_scenery_model_29_fields_0(pumpkin_hill_scenery_points_29, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_29_meshes, pumpkin_hill_scenery_materials_29)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_29 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_29.inc"
+    pumpkin_hill_scenery_object_29_fields_0(&pumpkin_hill_scenery_model_29, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_30[1] = {
+ASSET_pumpkin_hill_scenery_materials_30
+};
+
+Sint16 pumpkin_hill_scenery_model_30_meshes_1_indices[122] = {
+ASSET_pumpkin_hill_scenery_model_30_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_30_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_30_meshes.inc"
+    { pumpkin_hill_scenery_model_30_meshes_fields_0(pumpkin_hill_scenery_model_30_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_30[51] = {
+ASSET_pumpkin_hill_scenery_points_30
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_30 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_30.inc"
+    pumpkin_hill_scenery_model_30_fields_0(pumpkin_hill_scenery_points_30, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_30_meshes, pumpkin_hill_scenery_materials_30)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_30 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_30.inc"
+    pumpkin_hill_scenery_object_30_fields_0(&pumpkin_hill_scenery_model_30, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_31[1] = {
+ASSET_pumpkin_hill_scenery_materials_31
+};
+
+Sint16 pumpkin_hill_scenery_object_31_model_meshes_1_indices[58] = {
+ASSET_pumpkin_hill_scenery_object_31_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_31_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_31_model_meshes.inc"
+    { pumpkin_hill_scenery_object_31_model_meshes_fields_0(pumpkin_hill_scenery_object_31_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_31[27] = {
+ASSET_pumpkin_hill_scenery_points_31
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_31_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_31_model.inc"
+    pumpkin_hill_scenery_object_31_model_fields_0(pumpkin_hill_scenery_points_31, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_31_model_meshes, pumpkin_hill_scenery_materials_31)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_31 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_31.inc"
+    pumpkin_hill_scenery_object_31_fields_0(&pumpkin_hill_scenery_object_31_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_32[1] = {
+ASSET_pumpkin_hill_scenery_materials_32
+};
+
+Sint16 pumpkin_hill_scenery_object_32_model_meshes_1_indices[50] = {
+ASSET_pumpkin_hill_scenery_object_32_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_32_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_32_model_meshes.inc"
+    { pumpkin_hill_scenery_object_32_model_meshes_fields_0(pumpkin_hill_scenery_object_32_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_32[22] = {
+ASSET_pumpkin_hill_scenery_points_32
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_32_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_32_model.inc"
+    pumpkin_hill_scenery_object_32_model_fields_0(pumpkin_hill_scenery_points_32, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_32_model_meshes, pumpkin_hill_scenery_materials_32)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_32 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_32.inc"
+    pumpkin_hill_scenery_object_32_fields_0(&pumpkin_hill_scenery_object_32_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_33[1] = {
+ASSET_pumpkin_hill_scenery_materials_33
+};
+
+Sint16 pumpkin_hill_scenery_object_33_model_meshes_1_indices[136] = {
+ASSET_pumpkin_hill_scenery_object_33_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_33_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_33_model_meshes.inc"
+    { pumpkin_hill_scenery_object_33_model_meshes_fields_0(pumpkin_hill_scenery_object_33_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_33[114] = {
+ASSET_pumpkin_hill_scenery_points_33
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_33_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_33_model.inc"
+    pumpkin_hill_scenery_object_33_model_fields_0(pumpkin_hill_scenery_points_33, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_33_model_meshes, pumpkin_hill_scenery_materials_33)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_33 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_33.inc"
+    pumpkin_hill_scenery_object_33_fields_0(&pumpkin_hill_scenery_object_33_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_34[1] = {
+ASSET_pumpkin_hill_scenery_materials_34
+};
+
+Sint16 pumpkin_hill_scenery_object_34_model_meshes_1_indices[38] = {
+ASSET_pumpkin_hill_scenery_object_34_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_34_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_34_model_meshes.inc"
+    { pumpkin_hill_scenery_object_34_model_meshes_fields_0(pumpkin_hill_scenery_object_34_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_34[16] = {
+ASSET_pumpkin_hill_scenery_points_34
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_34_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_34_model.inc"
+    pumpkin_hill_scenery_object_34_model_fields_0(pumpkin_hill_scenery_points_34, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_34_model_meshes, pumpkin_hill_scenery_materials_34)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_34 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_34.inc"
+    pumpkin_hill_scenery_object_34_fields_0(&pumpkin_hill_scenery_object_34_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_35[1] = {
+ASSET_pumpkin_hill_scenery_materials_35
+};
+
+Sint16 pumpkin_hill_scenery_object_35_model_meshes_1_indices[50] = {
+ASSET_pumpkin_hill_scenery_object_35_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_35_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_35_model_meshes.inc"
+    { pumpkin_hill_scenery_object_35_model_meshes_fields_0(pumpkin_hill_scenery_object_35_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_35[48] = {
+ASSET_pumpkin_hill_scenery_points_35
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_35_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_35_model.inc"
+    pumpkin_hill_scenery_object_35_model_fields_0(pumpkin_hill_scenery_points_35, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_35_model_meshes, pumpkin_hill_scenery_materials_35)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_35 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_35.inc"
+    pumpkin_hill_scenery_object_35_fields_0(&pumpkin_hill_scenery_object_35_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_36[1] = {
+ASSET_pumpkin_hill_scenery_materials_36
+};
+
+Sint16 pumpkin_hill_scenery_object_36_model_meshes_1_indices[48] = {
+ASSET_pumpkin_hill_scenery_object_36_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_36_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_36_model_meshes.inc"
+    { pumpkin_hill_scenery_object_36_model_meshes_fields_0(pumpkin_hill_scenery_object_36_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_36[24] = {
+ASSET_pumpkin_hill_scenery_points_36
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_36_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_36_model.inc"
+    pumpkin_hill_scenery_object_36_model_fields_0(pumpkin_hill_scenery_points_36, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_36_model_meshes, pumpkin_hill_scenery_materials_36)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_36 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_36.inc"
+    pumpkin_hill_scenery_object_36_fields_0(&pumpkin_hill_scenery_object_36_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_37[1] = {
+ASSET_pumpkin_hill_scenery_materials_37
+};
+
+Sint16 pumpkin_hill_scenery_object_37_model_meshes_1_indices[18] = {
+ASSET_pumpkin_hill_scenery_object_37_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_37_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_37_model_meshes.inc"
+    { pumpkin_hill_scenery_object_37_model_meshes_fields_0(pumpkin_hill_scenery_object_37_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_37[16] = {
+ASSET_pumpkin_hill_scenery_points_37
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_37_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_37_model.inc"
+    pumpkin_hill_scenery_object_37_model_fields_0(pumpkin_hill_scenery_points_37, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_37_model_meshes, pumpkin_hill_scenery_materials_37)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_37 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_37.inc"
+    pumpkin_hill_scenery_object_37_fields_0(&pumpkin_hill_scenery_object_37_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_38[1] = {
+ASSET_pumpkin_hill_scenery_materials_38
+};
+
+Sint16 pumpkin_hill_scenery_object_38_model_meshes_1_indices[148] = {
+ASSET_pumpkin_hill_scenery_object_38_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_38_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_38_model_meshes.inc"
+    { pumpkin_hill_scenery_object_38_model_meshes_fields_0(pumpkin_hill_scenery_object_38_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_38[116] = {
+ASSET_pumpkin_hill_scenery_points_38
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_38_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_38_model.inc"
+    pumpkin_hill_scenery_object_38_model_fields_0(pumpkin_hill_scenery_points_38, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_38_model_meshes, pumpkin_hill_scenery_materials_38)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_38 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_38.inc"
+    pumpkin_hill_scenery_object_38_fields_0(&pumpkin_hill_scenery_object_38_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_39[1] = {
+ASSET_pumpkin_hill_scenery_materials_39
+};
+
+Sint16 pumpkin_hill_scenery_object_39_model_meshes_1_indices[38] = {
+ASSET_pumpkin_hill_scenery_object_39_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_39_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_39_model_meshes.inc"
+    { pumpkin_hill_scenery_object_39_model_meshes_fields_0(pumpkin_hill_scenery_object_39_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_39[16] = {
+ASSET_pumpkin_hill_scenery_points_39
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_39_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_39_model.inc"
+    pumpkin_hill_scenery_object_39_model_fields_0(pumpkin_hill_scenery_points_39, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_39_model_meshes, pumpkin_hill_scenery_materials_39)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_39 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_39.inc"
+    pumpkin_hill_scenery_object_39_fields_0(&pumpkin_hill_scenery_object_39_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_40[1] = {
+ASSET_pumpkin_hill_scenery_materials_40
+};
+
+Sint16 pumpkin_hill_scenery_object_40_model_meshes_1_indices[28] = {
+ASSET_pumpkin_hill_scenery_object_40_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_40_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_40_model_meshes.inc"
+    { pumpkin_hill_scenery_object_40_model_meshes_fields_0(pumpkin_hill_scenery_object_40_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_40[16] = {
+ASSET_pumpkin_hill_scenery_points_40
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_40_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_40_model.inc"
+    pumpkin_hill_scenery_object_40_model_fields_0(pumpkin_hill_scenery_points_40, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_40_model_meshes, pumpkin_hill_scenery_materials_40)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_40 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_40.inc"
+    pumpkin_hill_scenery_object_40_fields_0(&pumpkin_hill_scenery_object_40_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_41[1] = {
+ASSET_pumpkin_hill_scenery_materials_41
+};
+
+Sint16 pumpkin_hill_scenery_object_41_model_meshes_1_indices[80] = {
+ASSET_pumpkin_hill_scenery_object_41_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_41_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_41_model_meshes.inc"
+    { pumpkin_hill_scenery_object_41_model_meshes_fields_0(pumpkin_hill_scenery_object_41_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_41[60] = {
+ASSET_pumpkin_hill_scenery_points_41
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_41_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_41_model.inc"
+    pumpkin_hill_scenery_object_41_model_fields_0(pumpkin_hill_scenery_points_41, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_41_model_meshes, pumpkin_hill_scenery_materials_41)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_41 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_41.inc"
+    pumpkin_hill_scenery_object_41_fields_0(&pumpkin_hill_scenery_object_41_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_42[1] = {
+ASSET_pumpkin_hill_scenery_materials_42
+};
+
+Sint16 pumpkin_hill_scenery_object_42_model_meshes_1_indices[228] = {
+ASSET_pumpkin_hill_scenery_object_42_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_42_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_42_model_meshes.inc"
+    { pumpkin_hill_scenery_object_42_model_meshes_fields_0(pumpkin_hill_scenery_object_42_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_42[155] = {
+ASSET_pumpkin_hill_scenery_points_42
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_42_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_42_model.inc"
+    pumpkin_hill_scenery_object_42_model_fields_0(pumpkin_hill_scenery_points_42, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_42_model_meshes, pumpkin_hill_scenery_materials_42)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_42 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_42.inc"
+    pumpkin_hill_scenery_object_42_fields_0(&pumpkin_hill_scenery_object_42_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_43[1] = {
+ASSET_pumpkin_hill_scenery_materials_43
+};
+
+Sint16 pumpkin_hill_scenery_object_43_model_meshes_1_indices[52] = {
+ASSET_pumpkin_hill_scenery_object_43_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_43_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_43_model_meshes.inc"
+    { pumpkin_hill_scenery_object_43_model_meshes_fields_0(pumpkin_hill_scenery_object_43_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_43[28] = {
+ASSET_pumpkin_hill_scenery_points_43
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_43_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_43_model.inc"
+    pumpkin_hill_scenery_object_43_model_fields_0(pumpkin_hill_scenery_points_43, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_43_model_meshes, pumpkin_hill_scenery_materials_43)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_43 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_43.inc"
+    pumpkin_hill_scenery_object_43_fields_0(&pumpkin_hill_scenery_object_43_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_44[1] = {
+ASSET_pumpkin_hill_scenery_materials_44
+};
+
+Sint16 pumpkin_hill_scenery_object_44_model_meshes_1_indices[162] = {
+ASSET_pumpkin_hill_scenery_object_44_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_44_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_44_model_meshes.inc"
+    { pumpkin_hill_scenery_object_44_model_meshes_fields_0(pumpkin_hill_scenery_object_44_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_44[104] = {
+ASSET_pumpkin_hill_scenery_points_44
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_44_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_44_model.inc"
+    pumpkin_hill_scenery_object_44_model_fields_0(pumpkin_hill_scenery_points_44, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_44_model_meshes, pumpkin_hill_scenery_materials_44)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_44 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_44.inc"
+    pumpkin_hill_scenery_object_44_fields_0(&pumpkin_hill_scenery_object_44_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_45[1] = {
+ASSET_pumpkin_hill_scenery_materials_45
+};
+
+Sint16 pumpkin_hill_scenery_object_45_model_meshes_1_indices[330] = {
+ASSET_pumpkin_hill_scenery_object_45_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_45_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_45_model_meshes.inc"
+    { pumpkin_hill_scenery_object_45_model_meshes_fields_0(pumpkin_hill_scenery_object_45_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_45[208] = {
+ASSET_pumpkin_hill_scenery_points_45
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_45_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_45_model.inc"
+    pumpkin_hill_scenery_object_45_model_fields_0(pumpkin_hill_scenery_points_45, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_45_model_meshes, pumpkin_hill_scenery_materials_45)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_45 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_45.inc"
+    pumpkin_hill_scenery_object_45_fields_0(&pumpkin_hill_scenery_object_45_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_46[1] = {
+ASSET_pumpkin_hill_scenery_materials_46
+};
+
+Sint16 pumpkin_hill_scenery_object_46_model_meshes_1_indices[122] = {
+ASSET_pumpkin_hill_scenery_object_46_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_46_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_46_model_meshes.inc"
+    { pumpkin_hill_scenery_object_46_model_meshes_fields_0(pumpkin_hill_scenery_object_46_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_46[72] = {
+ASSET_pumpkin_hill_scenery_points_46
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_46_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_46_model.inc"
+    pumpkin_hill_scenery_object_46_model_fields_0(pumpkin_hill_scenery_points_46, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_46_model_meshes, pumpkin_hill_scenery_materials_46)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_46 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_46.inc"
+    pumpkin_hill_scenery_object_46_fields_0(&pumpkin_hill_scenery_object_46_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_47[1] = {
+ASSET_pumpkin_hill_scenery_materials_47
+};
+
+Sint16 pumpkin_hill_scenery_object_47_model_meshes_1_indices[54] = {
+ASSET_pumpkin_hill_scenery_object_47_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_47_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_47_model_meshes.inc"
+    { pumpkin_hill_scenery_object_47_model_meshes_fields_0(pumpkin_hill_scenery_object_47_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_47[32] = {
+ASSET_pumpkin_hill_scenery_points_47
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_47_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_47_model.inc"
+    pumpkin_hill_scenery_object_47_model_fields_0(pumpkin_hill_scenery_points_47, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_47_model_meshes, pumpkin_hill_scenery_materials_47)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_47 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_47.inc"
+    pumpkin_hill_scenery_object_47_fields_0(&pumpkin_hill_scenery_object_47_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_48[1] = {
+ASSET_pumpkin_hill_scenery_materials_48
+};
+
+Sint16 pumpkin_hill_scenery_model_48_meshes_1_indices[22] = {
+ASSET_pumpkin_hill_scenery_model_48_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_48_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_48_meshes.inc"
+    { pumpkin_hill_scenery_model_48_meshes_fields_0(pumpkin_hill_scenery_model_48_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_48[12] = {
+ASSET_pumpkin_hill_scenery_points_48
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_48 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_48.inc"
+    pumpkin_hill_scenery_model_48_fields_0(pumpkin_hill_scenery_points_48, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_48_meshes, pumpkin_hill_scenery_materials_48)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_48 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_48.inc"
+    pumpkin_hill_scenery_object_48_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_49[1] = {
+ASSET_pumpkin_hill_scenery_materials_49
+};
+
+Sint16 pumpkin_hill_scenery_model_49_meshes_1_indices[26] = {
+ASSET_pumpkin_hill_scenery_model_49_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_49_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_49_meshes.inc"
+    { pumpkin_hill_scenery_model_49_meshes_fields_0(pumpkin_hill_scenery_model_49_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_49[18] = {
+ASSET_pumpkin_hill_scenery_points_49
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_49 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_49.inc"
+    pumpkin_hill_scenery_model_49_fields_0(pumpkin_hill_scenery_points_49, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_49_meshes, pumpkin_hill_scenery_materials_49)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_49 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_49.inc"
+    pumpkin_hill_scenery_object_49_fields_0(&pumpkin_hill_scenery_model_49, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_50[1] = {
+ASSET_pumpkin_hill_scenery_materials_50
+};
+
+Sint16 pumpkin_hill_scenery_model_50_meshes_1_indices[22] = {
+ASSET_pumpkin_hill_scenery_model_50_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_50_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_50_meshes.inc"
+    { pumpkin_hill_scenery_model_50_meshes_fields_0(pumpkin_hill_scenery_model_50_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_50[15] = {
+ASSET_pumpkin_hill_scenery_points_50
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_50 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_50.inc"
+    pumpkin_hill_scenery_model_50_fields_0(pumpkin_hill_scenery_points_50, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_50_meshes, pumpkin_hill_scenery_materials_50)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_50 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_50.inc"
+    pumpkin_hill_scenery_object_50_fields_0(&pumpkin_hill_scenery_model_50, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_51[1] = {
+ASSET_pumpkin_hill_scenery_materials_51
+};
+
+Sint16 pumpkin_hill_scenery_model_51_meshes_1_indices[18] = {
+ASSET_pumpkin_hill_scenery_model_51_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_model_51_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_51_meshes.inc"
+    { pumpkin_hill_scenery_model_51_meshes_fields_0(pumpkin_hill_scenery_model_51_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_51[12] = {
+ASSET_pumpkin_hill_scenery_points_51
+};
+
+NJS_MODEL pumpkin_hill_scenery_model_51 = {
+#include "assets/stg05D/pumpkin_hill_scenery_model_51.inc"
+    pumpkin_hill_scenery_model_51_fields_0(pumpkin_hill_scenery_points_51, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_model_51_meshes, pumpkin_hill_scenery_materials_51)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_51 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_51.inc"
+    pumpkin_hill_scenery_object_51_fields_0(&pumpkin_hill_scenery_model_51, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_52[1] = {
+ASSET_pumpkin_hill_scenery_materials_52
+};
+
+Sint16 pumpkin_hill_scenery_object_52_model_meshes_1_indices[38] = {
+ASSET_pumpkin_hill_scenery_object_52_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_52_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_52_model_meshes.inc"
+    { pumpkin_hill_scenery_object_52_model_meshes_fields_0(pumpkin_hill_scenery_object_52_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_52[27] = {
+ASSET_pumpkin_hill_scenery_points_52
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_52_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_52_model.inc"
+    pumpkin_hill_scenery_object_52_model_fields_0(pumpkin_hill_scenery_points_52, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_52_model_meshes, pumpkin_hill_scenery_materials_52)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_52 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_52.inc"
+    pumpkin_hill_scenery_object_52_fields_0(&pumpkin_hill_scenery_object_52_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_53[1] = {
+ASSET_pumpkin_hill_scenery_materials_53
+};
+
+Sint16 pumpkin_hill_scenery_object_53_model_meshes_1_indices[148] = {
+ASSET_pumpkin_hill_scenery_object_53_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_53_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_53_model_meshes.inc"
+    { pumpkin_hill_scenery_object_53_model_meshes_fields_0(pumpkin_hill_scenery_object_53_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_53[70] = {
+ASSET_pumpkin_hill_scenery_points_53
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_53_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_53_model.inc"
+    pumpkin_hill_scenery_object_53_model_fields_0(pumpkin_hill_scenery_points_53, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_53_model_meshes, pumpkin_hill_scenery_materials_53)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_53 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_53.inc"
+    pumpkin_hill_scenery_object_53_fields_0(&pumpkin_hill_scenery_object_53_model, NULL, NULL)
+};
+
+NJS_MATERIAL pumpkin_hill_scenery_materials_54[1] = {
+ASSET_pumpkin_hill_scenery_materials_54
+};
+
+Sint16 pumpkin_hill_scenery_object_54_model_meshes_1_indices[186] = {
+ASSET_pumpkin_hill_scenery_object_54_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 pumpkin_hill_scenery_object_54_model_meshes[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_54_model_meshes.inc"
+    { pumpkin_hill_scenery_object_54_model_meshes_fields_0(pumpkin_hill_scenery_object_54_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_54[133] = {
+ASSET_pumpkin_hill_scenery_points_54
+};
+
+NJS_MODEL pumpkin_hill_scenery_object_54_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_54_model.inc"
+    pumpkin_hill_scenery_object_54_model_fields_0(pumpkin_hill_scenery_points_54, NULL, (NJS_MESHSET*)&pumpkin_hill_scenery_object_54_model_meshes, pumpkin_hill_scenery_materials_54)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_54 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_54.inc"
+    pumpkin_hill_scenery_object_54_fields_0(&pumpkin_hill_scenery_object_54_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_55[36] = {
+ASSET_pumpkin_hill_scenery_points_55
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_1_vertex_arrays_2_components[36] = {
+ASSET_pumpkin_hill_scenery_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_1[76] = {
+ASSET_pumpkin_hill_scenery_textures_1
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_1_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_1_vertex_arrays_fields_0(pumpkin_hill_scenery_points_55) },
+    { pumpkin_hill_scenery_geometry_model_1_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_1_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_1_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_1) },
+    { pumpkin_hill_scenery_geometry_model_1_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_1[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_1
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 pumpkin_hill_scenery_geometry_meshes_1_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_1[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_1.inc"
+    { pumpkin_hill_scenery_geometry_meshes_1_fields_0(pumpkin_hill_scenery_geometry_materials_1, pumpkin_hill_scenery_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_1 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_1.inc"
+    pumpkin_hill_scenery_geometry_model_1_fields_0(pumpkin_hill_scenery_geometry_model_1_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_1 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_1.inc"
+    pumpkin_hill_scenery_geometry_object_1_fields_0(&pumpkin_hill_scenery_geometry_model_1, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_56[139] = {
+ASSET_pumpkin_hill_scenery_points_56
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_2_components[139] = {
+ASSET_pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_2[332] = {
+ASSET_pumpkin_hill_scenery_textures_2
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_56) },
+    { pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_2) },
+    { pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_2[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_2
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_3[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_3
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_4[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_4
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_5[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_5
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_6[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_6
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_7[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_7
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_8[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_8
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_9[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_9
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_10[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_10
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_11[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_11
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_12[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_12
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_13[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_13
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_14[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_14
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_9_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_10_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_10_display_list
+};
+
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_11_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_11_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_12_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_12_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_13_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_13_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_2_14_display_list[224] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_2_14_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_2[14] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_2.inc"
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_0(pumpkin_hill_scenery_geometry_materials_2, pumpkin_hill_scenery_geometry_meshes_2_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_1(NULL, pumpkin_hill_scenery_geometry_meshes_2_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_2(pumpkin_hill_scenery_geometry_materials_3, pumpkin_hill_scenery_geometry_meshes_2_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_3(pumpkin_hill_scenery_geometry_materials_4, pumpkin_hill_scenery_geometry_meshes_2_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_4(pumpkin_hill_scenery_geometry_materials_5, pumpkin_hill_scenery_geometry_meshes_2_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_5(pumpkin_hill_scenery_geometry_materials_6, pumpkin_hill_scenery_geometry_meshes_2_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_6(pumpkin_hill_scenery_geometry_materials_7, pumpkin_hill_scenery_geometry_meshes_2_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_7(pumpkin_hill_scenery_geometry_materials_8, pumpkin_hill_scenery_geometry_meshes_2_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_8(pumpkin_hill_scenery_geometry_materials_9, pumpkin_hill_scenery_geometry_meshes_2_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_9(pumpkin_hill_scenery_geometry_materials_10, pumpkin_hill_scenery_geometry_meshes_2_10_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_10(pumpkin_hill_scenery_geometry_materials_11, pumpkin_hill_scenery_geometry_meshes_2_11_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_11(pumpkin_hill_scenery_geometry_materials_12, pumpkin_hill_scenery_geometry_meshes_2_12_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_12(pumpkin_hill_scenery_geometry_materials_13, pumpkin_hill_scenery_geometry_meshes_2_13_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_2_fields_13(pumpkin_hill_scenery_geometry_materials_14, pumpkin_hill_scenery_geometry_meshes_2_14_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_2_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_2_model.inc"
+    pumpkin_hill_scenery_geometry_object_2_model_fields_0(pumpkin_hill_scenery_geometry_object_2_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_2 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_2.inc"
+    pumpkin_hill_scenery_geometry_object_2_fields_0(&pumpkin_hill_scenery_geometry_object_2_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_57[85] = {
+ASSET_pumpkin_hill_scenery_points_57
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_2_components[85] = {
+ASSET_pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_3[205] = {
+ASSET_pumpkin_hill_scenery_textures_3
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_57) },
+    { pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_3) },
+    { pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_15[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_15
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_16[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_16
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_17[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_17
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_18[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_18
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_19[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_19
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_20[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_20
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_21[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_21
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_22[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_22
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_23[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_23
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_24[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_24
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_7_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_9_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_10_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_3_11_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_3_11_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_3[11] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_3.inc"
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_0(pumpkin_hill_scenery_geometry_materials_15, pumpkin_hill_scenery_geometry_meshes_3_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_1(pumpkin_hill_scenery_geometry_materials_16, pumpkin_hill_scenery_geometry_meshes_3_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_2(pumpkin_hill_scenery_geometry_materials_17, pumpkin_hill_scenery_geometry_meshes_3_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_3(pumpkin_hill_scenery_geometry_materials_18, pumpkin_hill_scenery_geometry_meshes_3_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_4(pumpkin_hill_scenery_geometry_materials_19, pumpkin_hill_scenery_geometry_meshes_3_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_5(pumpkin_hill_scenery_geometry_materials_20, pumpkin_hill_scenery_geometry_meshes_3_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_6(pumpkin_hill_scenery_geometry_materials_21, pumpkin_hill_scenery_geometry_meshes_3_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_7(pumpkin_hill_scenery_geometry_materials_22, pumpkin_hill_scenery_geometry_meshes_3_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_8(pumpkin_hill_scenery_geometry_materials_23, pumpkin_hill_scenery_geometry_meshes_3_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_9(pumpkin_hill_scenery_geometry_materials_24, pumpkin_hill_scenery_geometry_meshes_3_10_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_3_fields_10(NULL, pumpkin_hill_scenery_geometry_meshes_3_11_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_3_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_3_model.inc"
+    pumpkin_hill_scenery_geometry_object_3_model_fields_0(pumpkin_hill_scenery_geometry_object_3_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_3 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_3.inc"
+    pumpkin_hill_scenery_geometry_object_3_fields_0(&pumpkin_hill_scenery_geometry_object_3_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_58[36] = {
+ASSET_pumpkin_hill_scenery_points_58
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_2_components[36] = {
+ASSET_pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_4[74] = {
+ASSET_pumpkin_hill_scenery_textures_4
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_58) },
+    { pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_4) },
+    { pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_25[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_25
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_4_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_4[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_4.inc"
+    { pumpkin_hill_scenery_geometry_meshes_4_fields_0(pumpkin_hill_scenery_geometry_materials_25, pumpkin_hill_scenery_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_4_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_4_model.inc"
+    pumpkin_hill_scenery_geometry_object_4_model_fields_0(pumpkin_hill_scenery_geometry_object_4_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_4 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_4.inc"
+    pumpkin_hill_scenery_geometry_object_4_fields_0(&pumpkin_hill_scenery_geometry_object_4_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_59[26] = {
+ASSET_pumpkin_hill_scenery_points_59
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_2_components[26] = {
+ASSET_pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_5[28] = {
+ASSET_pumpkin_hill_scenery_textures_5
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_59) },
+    { pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_5) },
+    { pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_26[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_26
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_5_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_5[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_5.inc"
+    { pumpkin_hill_scenery_geometry_meshes_5_fields_0(pumpkin_hill_scenery_geometry_materials_26, pumpkin_hill_scenery_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_5_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_5_model.inc"
+    pumpkin_hill_scenery_geometry_object_5_model_fields_0(pumpkin_hill_scenery_geometry_object_5_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_5, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_5 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_5.inc"
+    pumpkin_hill_scenery_geometry_object_5_fields_0(&pumpkin_hill_scenery_geometry_object_5_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_60[36] = {
+ASSET_pumpkin_hill_scenery_points_60
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_6_vertex_arrays_2_components[36] = {
+ASSET_pumpkin_hill_scenery_geometry_model_6_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_6[74] = {
+ASSET_pumpkin_hill_scenery_textures_6
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_6_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_6_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_6_vertex_arrays_fields_0(pumpkin_hill_scenery_points_60) },
+    { pumpkin_hill_scenery_geometry_model_6_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_6_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_6_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_6) },
+    { pumpkin_hill_scenery_geometry_model_6_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_27[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_27
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_6_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_6_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_6[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_6.inc"
+    { pumpkin_hill_scenery_geometry_meshes_6_fields_0(pumpkin_hill_scenery_geometry_materials_27, pumpkin_hill_scenery_geometry_meshes_6_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_6 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_6.inc"
+    pumpkin_hill_scenery_geometry_model_6_fields_0(pumpkin_hill_scenery_geometry_model_6_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_6, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_6 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_6.inc"
+    pumpkin_hill_scenery_geometry_object_6_fields_0(&pumpkin_hill_scenery_geometry_model_6, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_61[50] = {
+ASSET_pumpkin_hill_scenery_points_61
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_2_components[50] = {
+ASSET_pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_7[140] = {
+ASSET_pumpkin_hill_scenery_textures_7
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_61) },
+    { pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_7) },
+    { pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_28[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_28
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_29[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_29
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_30[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_30
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_31[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_31
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_32[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_32
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_33[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_33
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_34[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_34
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_7_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_7_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_7_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_7_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_7_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_7_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_7_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_7_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_7_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_7_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_7_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_7_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_7_7_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_7_7_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_7[7] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_7.inc"
+    { pumpkin_hill_scenery_geometry_meshes_7_fields_0(pumpkin_hill_scenery_geometry_materials_28, pumpkin_hill_scenery_geometry_meshes_7_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_7_fields_1(pumpkin_hill_scenery_geometry_materials_29, pumpkin_hill_scenery_geometry_meshes_7_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_7_fields_2(pumpkin_hill_scenery_geometry_materials_30, pumpkin_hill_scenery_geometry_meshes_7_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_7_fields_3(pumpkin_hill_scenery_geometry_materials_31, pumpkin_hill_scenery_geometry_meshes_7_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_7_fields_4(pumpkin_hill_scenery_geometry_materials_32, pumpkin_hill_scenery_geometry_meshes_7_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_7_fields_5(pumpkin_hill_scenery_geometry_materials_33, pumpkin_hill_scenery_geometry_meshes_7_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_7_fields_6(pumpkin_hill_scenery_geometry_materials_34, pumpkin_hill_scenery_geometry_meshes_7_7_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_7_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_7_model.inc"
+    pumpkin_hill_scenery_geometry_object_7_model_fields_0(pumpkin_hill_scenery_geometry_object_7_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_7, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_7 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_7.inc"
+    pumpkin_hill_scenery_geometry_object_7_fields_0(&pumpkin_hill_scenery_geometry_object_7_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_62[52] = {
+ASSET_pumpkin_hill_scenery_points_62
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_2_components[52] = {
+ASSET_pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_8[108] = {
+ASSET_pumpkin_hill_scenery_textures_8
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_62) },
+    { pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_8) },
+    { pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_35[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_35
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_36[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_36
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_37[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_37
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_38[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_38
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_39[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_39
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_40[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_40
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_8_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_8_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_8_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_8_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_8_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_8_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_8_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_8_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_8_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_8_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_8_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_8_6_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_8[6] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_8.inc"
+    { pumpkin_hill_scenery_geometry_meshes_8_fields_0(pumpkin_hill_scenery_geometry_materials_35, pumpkin_hill_scenery_geometry_meshes_8_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_8_fields_1(pumpkin_hill_scenery_geometry_materials_36, pumpkin_hill_scenery_geometry_meshes_8_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_8_fields_2(pumpkin_hill_scenery_geometry_materials_37, pumpkin_hill_scenery_geometry_meshes_8_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_8_fields_3(pumpkin_hill_scenery_geometry_materials_38, pumpkin_hill_scenery_geometry_meshes_8_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_8_fields_4(pumpkin_hill_scenery_geometry_materials_39, pumpkin_hill_scenery_geometry_meshes_8_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_8_fields_5(pumpkin_hill_scenery_geometry_materials_40, pumpkin_hill_scenery_geometry_meshes_8_6_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_8_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_8_model.inc"
+    pumpkin_hill_scenery_geometry_object_8_model_fields_0(pumpkin_hill_scenery_geometry_object_8_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_8, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_8 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_8.inc"
+    pumpkin_hill_scenery_geometry_object_8_fields_0(&pumpkin_hill_scenery_geometry_object_8_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_63[48] = {
+ASSET_pumpkin_hill_scenery_points_63
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_2_components[48] = {
+ASSET_pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_9[101] = {
+ASSET_pumpkin_hill_scenery_textures_9
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_63) },
+    { pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_9) },
+    { pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_41[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_41
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_42[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_42
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_43[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_43
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_44[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_44
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_45[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_45
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_46[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_46
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_47[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_47
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_48[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_48
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_49[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_49
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_50[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_50
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_9_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_9_10_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_9_10_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_9[10] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_9.inc"
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_0(pumpkin_hill_scenery_geometry_materials_41, pumpkin_hill_scenery_geometry_meshes_9_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_1(pumpkin_hill_scenery_geometry_materials_42, pumpkin_hill_scenery_geometry_meshes_9_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_2(pumpkin_hill_scenery_geometry_materials_43, pumpkin_hill_scenery_geometry_meshes_9_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_3(pumpkin_hill_scenery_geometry_materials_44, pumpkin_hill_scenery_geometry_meshes_9_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_4(pumpkin_hill_scenery_geometry_materials_45, pumpkin_hill_scenery_geometry_meshes_9_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_5(pumpkin_hill_scenery_geometry_materials_46, pumpkin_hill_scenery_geometry_meshes_9_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_6(pumpkin_hill_scenery_geometry_materials_47, pumpkin_hill_scenery_geometry_meshes_9_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_7(pumpkin_hill_scenery_geometry_materials_48, pumpkin_hill_scenery_geometry_meshes_9_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_8(pumpkin_hill_scenery_geometry_materials_49, pumpkin_hill_scenery_geometry_meshes_9_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_9_fields_9(pumpkin_hill_scenery_geometry_materials_50, pumpkin_hill_scenery_geometry_meshes_9_10_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_9_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_9_model.inc"
+    pumpkin_hill_scenery_geometry_object_9_model_fields_0(pumpkin_hill_scenery_geometry_object_9_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_9, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_9 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_9.inc"
+    pumpkin_hill_scenery_geometry_object_9_fields_0(&pumpkin_hill_scenery_geometry_object_9_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_64[12] = {
+ASSET_pumpkin_hill_scenery_points_64
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_10_vertex_arrays_2_components[12] = {
+ASSET_pumpkin_hill_scenery_geometry_model_10_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_10[16] = {
+ASSET_pumpkin_hill_scenery_textures_10
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_10_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_10_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_10_vertex_arrays_fields_0(pumpkin_hill_scenery_points_64) },
+    { pumpkin_hill_scenery_geometry_model_10_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_10_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_10_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_10) },
+    { pumpkin_hill_scenery_geometry_model_10_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_51[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_51
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_10_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_10_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_10[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_10.inc"
+    { pumpkin_hill_scenery_geometry_meshes_10_fields_0(pumpkin_hill_scenery_geometry_materials_51, pumpkin_hill_scenery_geometry_meshes_10_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_10 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_10.inc"
+    pumpkin_hill_scenery_geometry_model_10_fields_0(pumpkin_hill_scenery_geometry_model_10_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_10, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_10 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_10.inc"
+    pumpkin_hill_scenery_geometry_object_10_fields_0(&pumpkin_hill_scenery_geometry_model_10, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_65[138] = {
+ASSET_pumpkin_hill_scenery_points_65
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_2_components[138] = {
+ASSET_pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_11[277] = {
+ASSET_pumpkin_hill_scenery_textures_11
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_65) },
+    { pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_11) },
+    { pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_52[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_52
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_53[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_53
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_54[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_54
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_55[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_55
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_56[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_56
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_57[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_57
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_58[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_58
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_59[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_59
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_60[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_60
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_61[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_61
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_62[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_62
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_63[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_63
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_64[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_64
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_10_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_11_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_11_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_12_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_12_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_13_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_13_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_14_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_14_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_11_15_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_11_15_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_11[15] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_11.inc"
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_0(pumpkin_hill_scenery_geometry_materials_52, pumpkin_hill_scenery_geometry_meshes_11_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_1(pumpkin_hill_scenery_geometry_materials_53, pumpkin_hill_scenery_geometry_meshes_11_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_2(pumpkin_hill_scenery_geometry_materials_54, pumpkin_hill_scenery_geometry_meshes_11_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_3(pumpkin_hill_scenery_geometry_materials_55, pumpkin_hill_scenery_geometry_meshes_11_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_4(pumpkin_hill_scenery_geometry_materials_56, pumpkin_hill_scenery_geometry_meshes_11_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_5(NULL, pumpkin_hill_scenery_geometry_meshes_11_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_6(NULL, pumpkin_hill_scenery_geometry_meshes_11_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_7(pumpkin_hill_scenery_geometry_materials_57, pumpkin_hill_scenery_geometry_meshes_11_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_8(pumpkin_hill_scenery_geometry_materials_58, pumpkin_hill_scenery_geometry_meshes_11_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_9(pumpkin_hill_scenery_geometry_materials_59, pumpkin_hill_scenery_geometry_meshes_11_10_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_10(pumpkin_hill_scenery_geometry_materials_60, pumpkin_hill_scenery_geometry_meshes_11_11_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_11(pumpkin_hill_scenery_geometry_materials_61, pumpkin_hill_scenery_geometry_meshes_11_12_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_12(pumpkin_hill_scenery_geometry_materials_62, pumpkin_hill_scenery_geometry_meshes_11_13_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_13(pumpkin_hill_scenery_geometry_materials_63, pumpkin_hill_scenery_geometry_meshes_11_14_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_11_fields_14(pumpkin_hill_scenery_geometry_materials_64, pumpkin_hill_scenery_geometry_meshes_11_15_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_11_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_11_model.inc"
+    pumpkin_hill_scenery_geometry_object_11_model_fields_0(pumpkin_hill_scenery_geometry_object_11_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_11, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_11 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_11.inc"
+    pumpkin_hill_scenery_geometry_object_11_fields_0(&pumpkin_hill_scenery_geometry_object_11_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_66[204] = {
+ASSET_pumpkin_hill_scenery_points_66
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_2_components[204] = {
+ASSET_pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_12[250] = {
+ASSET_pumpkin_hill_scenery_textures_12
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_66) },
+    { pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_12) },
+    { pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_65[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_65
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_66[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_66
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_67[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_67
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_68[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_68
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_69[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_69
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_70[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_70
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_71[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_71
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_72[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_72
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_4_display_list[544] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_5_display_list[224] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_12_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_12_10_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_12[10] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_12.inc"
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_0(pumpkin_hill_scenery_geometry_materials_65, pumpkin_hill_scenery_geometry_meshes_12_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_1(pumpkin_hill_scenery_geometry_materials_66, pumpkin_hill_scenery_geometry_meshes_12_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_2(pumpkin_hill_scenery_geometry_materials_67, pumpkin_hill_scenery_geometry_meshes_12_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_3(pumpkin_hill_scenery_geometry_materials_68, pumpkin_hill_scenery_geometry_meshes_12_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_4(pumpkin_hill_scenery_geometry_materials_69, pumpkin_hill_scenery_geometry_meshes_12_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_5(pumpkin_hill_scenery_geometry_materials_70, pumpkin_hill_scenery_geometry_meshes_12_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_6(NULL, pumpkin_hill_scenery_geometry_meshes_12_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_7(NULL, pumpkin_hill_scenery_geometry_meshes_12_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_8(pumpkin_hill_scenery_geometry_materials_71, pumpkin_hill_scenery_geometry_meshes_12_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_12_fields_9(pumpkin_hill_scenery_geometry_materials_72, pumpkin_hill_scenery_geometry_meshes_12_10_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_12_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_12_model.inc"
+    pumpkin_hill_scenery_geometry_object_12_model_fields_0(pumpkin_hill_scenery_geometry_object_12_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_12, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_12 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_12.inc"
+    pumpkin_hill_scenery_geometry_object_12_fields_0(&pumpkin_hill_scenery_geometry_object_12_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_67[102] = {
+ASSET_pumpkin_hill_scenery_points_67
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_2_components[102] = {
+ASSET_pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_13[209] = {
+ASSET_pumpkin_hill_scenery_textures_13
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_67) },
+    { pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_13) },
+    { pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_73[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_73
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_74[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_74
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_75[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_75
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_76[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_76
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_77[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_77
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_78[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_78
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_79[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_79
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_80[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_80
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_81[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_81
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_82[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_82
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_83[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_83
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_84[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_84
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_85[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_85
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_86[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_86
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_10_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_11_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_11_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_12_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_12_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_13_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_13_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_13_14_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_13_14_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_13[14] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_13.inc"
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_0(pumpkin_hill_scenery_geometry_materials_73, pumpkin_hill_scenery_geometry_meshes_13_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_1(pumpkin_hill_scenery_geometry_materials_74, pumpkin_hill_scenery_geometry_meshes_13_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_2(pumpkin_hill_scenery_geometry_materials_75, pumpkin_hill_scenery_geometry_meshes_13_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_3(pumpkin_hill_scenery_geometry_materials_76, pumpkin_hill_scenery_geometry_meshes_13_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_4(pumpkin_hill_scenery_geometry_materials_77, pumpkin_hill_scenery_geometry_meshes_13_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_5(pumpkin_hill_scenery_geometry_materials_78, pumpkin_hill_scenery_geometry_meshes_13_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_6(pumpkin_hill_scenery_geometry_materials_79, pumpkin_hill_scenery_geometry_meshes_13_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_7(pumpkin_hill_scenery_geometry_materials_80, pumpkin_hill_scenery_geometry_meshes_13_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_8(pumpkin_hill_scenery_geometry_materials_81, pumpkin_hill_scenery_geometry_meshes_13_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_9(pumpkin_hill_scenery_geometry_materials_82, pumpkin_hill_scenery_geometry_meshes_13_10_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_10(pumpkin_hill_scenery_geometry_materials_83, pumpkin_hill_scenery_geometry_meshes_13_11_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_11(pumpkin_hill_scenery_geometry_materials_84, pumpkin_hill_scenery_geometry_meshes_13_12_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_12(pumpkin_hill_scenery_geometry_materials_85, pumpkin_hill_scenery_geometry_meshes_13_13_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_13_fields_13(pumpkin_hill_scenery_geometry_materials_86, pumpkin_hill_scenery_geometry_meshes_13_14_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_13_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_13_model.inc"
+    pumpkin_hill_scenery_geometry_object_13_model_fields_0(pumpkin_hill_scenery_geometry_object_13_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_13, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_13 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_13.inc"
+    pumpkin_hill_scenery_geometry_object_13_fields_0(&pumpkin_hill_scenery_geometry_object_13_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_68[12] = {
+ASSET_pumpkin_hill_scenery_points_68
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_2_components[12] = {
+ASSET_pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_14[16] = {
+ASSET_pumpkin_hill_scenery_textures_14
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_68) },
+    { pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_14) },
+    { pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_87[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_87
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_14_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_14_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_14[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_14.inc"
+    { pumpkin_hill_scenery_geometry_meshes_14_fields_0(pumpkin_hill_scenery_geometry_materials_87, pumpkin_hill_scenery_geometry_meshes_14_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_14_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_14_model.inc"
+    pumpkin_hill_scenery_geometry_object_14_model_fields_0(pumpkin_hill_scenery_geometry_object_14_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_14 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_14.inc"
+    pumpkin_hill_scenery_geometry_object_14_fields_0(&pumpkin_hill_scenery_geometry_object_14_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_69[51] = {
+ASSET_pumpkin_hill_scenery_points_69
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_2_components[51] = {
+ASSET_pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_15[100] = {
+ASSET_pumpkin_hill_scenery_textures_15
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_69) },
+    { pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_15) },
+    { pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_88[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_88
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_89[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_89
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_90[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_90
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_91[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_91
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_92[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_92
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_15_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_15_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_15_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_15_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_15_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_15_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_15_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_15_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_15_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_15_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_15_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_15_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_15_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_15_7_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_15[7] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_15.inc"
+    { pumpkin_hill_scenery_geometry_meshes_15_fields_0(pumpkin_hill_scenery_geometry_materials_88, pumpkin_hill_scenery_geometry_meshes_15_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_15_fields_1(pumpkin_hill_scenery_geometry_materials_89, pumpkin_hill_scenery_geometry_meshes_15_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_15_fields_2(NULL, pumpkin_hill_scenery_geometry_meshes_15_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_15_fields_3(NULL, pumpkin_hill_scenery_geometry_meshes_15_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_15_fields_4(pumpkin_hill_scenery_geometry_materials_90, pumpkin_hill_scenery_geometry_meshes_15_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_15_fields_5(pumpkin_hill_scenery_geometry_materials_91, pumpkin_hill_scenery_geometry_meshes_15_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_15_fields_6(pumpkin_hill_scenery_geometry_materials_92, pumpkin_hill_scenery_geometry_meshes_15_7_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_15_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_15_model.inc"
+    pumpkin_hill_scenery_geometry_object_15_model_fields_0(pumpkin_hill_scenery_geometry_object_15_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_15, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_15 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_15.inc"
+    pumpkin_hill_scenery_geometry_object_15_fields_0(&pumpkin_hill_scenery_geometry_object_15_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_70[61] = {
+ASSET_pumpkin_hill_scenery_points_70
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_2_components[61] = {
+ASSET_pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_16[138] = {
+ASSET_pumpkin_hill_scenery_textures_16
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_70) },
+    { pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_16) },
+    { pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_93[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_93
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_94[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_94
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_95[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_95
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_96[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_96
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_97[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_97
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_98[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_98
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_99[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_99
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_16_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_16_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_16_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_16_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_16_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_16_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_16_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_16_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_16_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_16_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_16_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_16_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_16_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_16_7_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_16[7] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_16.inc"
+    { pumpkin_hill_scenery_geometry_meshes_16_fields_0(pumpkin_hill_scenery_geometry_materials_93, pumpkin_hill_scenery_geometry_meshes_16_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_16_fields_1(pumpkin_hill_scenery_geometry_materials_94, pumpkin_hill_scenery_geometry_meshes_16_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_16_fields_2(pumpkin_hill_scenery_geometry_materials_95, pumpkin_hill_scenery_geometry_meshes_16_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_16_fields_3(pumpkin_hill_scenery_geometry_materials_96, pumpkin_hill_scenery_geometry_meshes_16_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_16_fields_4(pumpkin_hill_scenery_geometry_materials_97, pumpkin_hill_scenery_geometry_meshes_16_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_16_fields_5(pumpkin_hill_scenery_geometry_materials_98, pumpkin_hill_scenery_geometry_meshes_16_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_16_fields_6(pumpkin_hill_scenery_geometry_materials_99, pumpkin_hill_scenery_geometry_meshes_16_7_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_16_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_16_model.inc"
+    pumpkin_hill_scenery_geometry_object_16_model_fields_0(pumpkin_hill_scenery_geometry_object_16_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_16, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_16 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_16.inc"
+    pumpkin_hill_scenery_geometry_object_16_fields_0(&pumpkin_hill_scenery_geometry_object_16_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_71[110] = {
+ASSET_pumpkin_hill_scenery_points_71
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_2_components[110] = {
+ASSET_pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_17[232] = {
+ASSET_pumpkin_hill_scenery_textures_17
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_71) },
+    { pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_17) },
+    { pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_100[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_100
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_101[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_101
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_102[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_102
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_103[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_103
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_104[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_104
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_105[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_105
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_17_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_17_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_17_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_17_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_17_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_17_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_17_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_17_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_17_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_17_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_17_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_17_6_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_17[6] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_17.inc"
+    { pumpkin_hill_scenery_geometry_meshes_17_fields_0(pumpkin_hill_scenery_geometry_materials_100, pumpkin_hill_scenery_geometry_meshes_17_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_17_fields_1(pumpkin_hill_scenery_geometry_materials_101, pumpkin_hill_scenery_geometry_meshes_17_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_17_fields_2(pumpkin_hill_scenery_geometry_materials_102, pumpkin_hill_scenery_geometry_meshes_17_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_17_fields_3(pumpkin_hill_scenery_geometry_materials_103, pumpkin_hill_scenery_geometry_meshes_17_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_17_fields_4(pumpkin_hill_scenery_geometry_materials_104, pumpkin_hill_scenery_geometry_meshes_17_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_17_fields_5(pumpkin_hill_scenery_geometry_materials_105, pumpkin_hill_scenery_geometry_meshes_17_6_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_17_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_17_model.inc"
+    pumpkin_hill_scenery_geometry_object_17_model_fields_0(pumpkin_hill_scenery_geometry_object_17_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_17, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_17 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_17.inc"
+    pumpkin_hill_scenery_geometry_object_17_fields_0(&pumpkin_hill_scenery_geometry_object_17_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_72[106] = {
+ASSET_pumpkin_hill_scenery_points_72
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_18_vertex_arrays_2_components[106] = {
+ASSET_pumpkin_hill_scenery_geometry_model_18_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_18[236] = {
+ASSET_pumpkin_hill_scenery_textures_18
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_18_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_18_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_18_vertex_arrays_fields_0(pumpkin_hill_scenery_points_72) },
+    { pumpkin_hill_scenery_geometry_model_18_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_18_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_18_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_18) },
+    { pumpkin_hill_scenery_geometry_model_18_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_106[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_106
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_107[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_107
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_108[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_108
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_109[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_109
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_110[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_110
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_111[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_111
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_18_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_18_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_18_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_18_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_18_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_18_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_18_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_18_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_18_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_18_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_18_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_18_6_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_18[6] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_18.inc"
+    { pumpkin_hill_scenery_geometry_meshes_18_fields_0(pumpkin_hill_scenery_geometry_materials_106, pumpkin_hill_scenery_geometry_meshes_18_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_18_fields_1(pumpkin_hill_scenery_geometry_materials_107, pumpkin_hill_scenery_geometry_meshes_18_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_18_fields_2(pumpkin_hill_scenery_geometry_materials_108, pumpkin_hill_scenery_geometry_meshes_18_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_18_fields_3(pumpkin_hill_scenery_geometry_materials_109, pumpkin_hill_scenery_geometry_meshes_18_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_18_fields_4(pumpkin_hill_scenery_geometry_materials_110, pumpkin_hill_scenery_geometry_meshes_18_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_18_fields_5(pumpkin_hill_scenery_geometry_materials_111, pumpkin_hill_scenery_geometry_meshes_18_6_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_18 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_18.inc"
+    pumpkin_hill_scenery_geometry_model_18_fields_0(pumpkin_hill_scenery_geometry_model_18_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_18, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_18 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_18.inc"
+    pumpkin_hill_scenery_geometry_object_18_fields_0(&pumpkin_hill_scenery_geometry_model_18, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_73[76] = {
+ASSET_pumpkin_hill_scenery_points_73
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_2_components[76] = {
+ASSET_pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_19[178] = {
+ASSET_pumpkin_hill_scenery_textures_19
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_73) },
+    { pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_19) },
+    { pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_112[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_112
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_113[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_113
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_114[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_114
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_115[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_115
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_116[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_116
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_117[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_117
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_118[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_118
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_119[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_119
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_9_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_10_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_19_11_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_19_11_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_19[11] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_19.inc"
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_0(pumpkin_hill_scenery_geometry_materials_112, pumpkin_hill_scenery_geometry_meshes_19_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_1(pumpkin_hill_scenery_geometry_materials_113, pumpkin_hill_scenery_geometry_meshes_19_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_2(pumpkin_hill_scenery_geometry_materials_114, pumpkin_hill_scenery_geometry_meshes_19_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_3(pumpkin_hill_scenery_geometry_materials_115, pumpkin_hill_scenery_geometry_meshes_19_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_4(pumpkin_hill_scenery_geometry_materials_116, pumpkin_hill_scenery_geometry_meshes_19_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_5(NULL, pumpkin_hill_scenery_geometry_meshes_19_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_6(pumpkin_hill_scenery_geometry_materials_117, pumpkin_hill_scenery_geometry_meshes_19_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_7(pumpkin_hill_scenery_geometry_materials_118, pumpkin_hill_scenery_geometry_meshes_19_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_8(NULL, pumpkin_hill_scenery_geometry_meshes_19_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_9(NULL, pumpkin_hill_scenery_geometry_meshes_19_10_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_19_fields_10(pumpkin_hill_scenery_geometry_materials_119, pumpkin_hill_scenery_geometry_meshes_19_11_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_19_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_19_model.inc"
+    pumpkin_hill_scenery_geometry_object_19_model_fields_0(pumpkin_hill_scenery_geometry_object_19_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_19, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_19 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_19.inc"
+    pumpkin_hill_scenery_geometry_object_19_fields_0(&pumpkin_hill_scenery_geometry_object_19_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_74[47] = {
+ASSET_pumpkin_hill_scenery_points_74
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_2_components[47] = {
+ASSET_pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_20[88] = {
+ASSET_pumpkin_hill_scenery_textures_20
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_74) },
+    { pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_20) },
+    { pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_120[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_120
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_121[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_121
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_122[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_122
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_123[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_123
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_124[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_124
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_125[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_125
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_126[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_126
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_20_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_20_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_20_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_20_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_20_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_20_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_20_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_20_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_20_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_20_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_20_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_20_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_20_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_20_7_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_20[7] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_20.inc"
+    { pumpkin_hill_scenery_geometry_meshes_20_fields_0(pumpkin_hill_scenery_geometry_materials_120, pumpkin_hill_scenery_geometry_meshes_20_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_20_fields_1(pumpkin_hill_scenery_geometry_materials_121, pumpkin_hill_scenery_geometry_meshes_20_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_20_fields_2(pumpkin_hill_scenery_geometry_materials_122, pumpkin_hill_scenery_geometry_meshes_20_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_20_fields_3(pumpkin_hill_scenery_geometry_materials_123, pumpkin_hill_scenery_geometry_meshes_20_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_20_fields_4(pumpkin_hill_scenery_geometry_materials_124, pumpkin_hill_scenery_geometry_meshes_20_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_20_fields_5(pumpkin_hill_scenery_geometry_materials_125, pumpkin_hill_scenery_geometry_meshes_20_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_20_fields_6(pumpkin_hill_scenery_geometry_materials_126, pumpkin_hill_scenery_geometry_meshes_20_7_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_20_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_20_model.inc"
+    pumpkin_hill_scenery_geometry_object_20_model_fields_0(pumpkin_hill_scenery_geometry_object_20_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_20, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_20 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_20.inc"
+    pumpkin_hill_scenery_geometry_object_20_fields_0(&pumpkin_hill_scenery_geometry_object_20_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_75[107] = {
+ASSET_pumpkin_hill_scenery_points_75
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_2_components[107] = {
+ASSET_pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_21[212] = {
+ASSET_pumpkin_hill_scenery_textures_21
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_75) },
+    { pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_21) },
+    { pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_127[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_127
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_128[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_128
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_21_1_display_list[416] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_21_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_21_2_display_list[384] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_21_2_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_21[2] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_21.inc"
+    { pumpkin_hill_scenery_geometry_meshes_21_fields_0(pumpkin_hill_scenery_geometry_materials_127, pumpkin_hill_scenery_geometry_meshes_21_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_21_fields_1(pumpkin_hill_scenery_geometry_materials_128, pumpkin_hill_scenery_geometry_meshes_21_2_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_21_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_21_model.inc"
+    pumpkin_hill_scenery_geometry_object_21_model_fields_0(pumpkin_hill_scenery_geometry_object_21_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_21, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_21 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_21.inc"
+    pumpkin_hill_scenery_geometry_object_21_fields_0(&pumpkin_hill_scenery_geometry_object_21_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_76[143] = {
+ASSET_pumpkin_hill_scenery_points_76
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_2_components[143] = {
+ASSET_pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_22[170] = {
+ASSET_pumpkin_hill_scenery_textures_22
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_76) },
+    { pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_22) },
+    { pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_129[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_129
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_130[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_130
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_131[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_131
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_132[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_132
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_133[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_133
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_134[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_134
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_6_display_list[192] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_22_10_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_22_10_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_22[10] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_22.inc"
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_0(pumpkin_hill_scenery_geometry_materials_129, pumpkin_hill_scenery_geometry_meshes_22_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_1(NULL, pumpkin_hill_scenery_geometry_meshes_22_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_2(NULL, pumpkin_hill_scenery_geometry_meshes_22_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_3(pumpkin_hill_scenery_geometry_materials_130, pumpkin_hill_scenery_geometry_meshes_22_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_4(NULL, pumpkin_hill_scenery_geometry_meshes_22_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_5(pumpkin_hill_scenery_geometry_materials_131, pumpkin_hill_scenery_geometry_meshes_22_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_6(pumpkin_hill_scenery_geometry_materials_132, pumpkin_hill_scenery_geometry_meshes_22_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_7(pumpkin_hill_scenery_geometry_materials_133, pumpkin_hill_scenery_geometry_meshes_22_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_8(pumpkin_hill_scenery_geometry_materials_134, pumpkin_hill_scenery_geometry_meshes_22_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_22_fields_9(NULL, pumpkin_hill_scenery_geometry_meshes_22_10_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_22_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_22_model.inc"
+    pumpkin_hill_scenery_geometry_object_22_model_fields_0(pumpkin_hill_scenery_geometry_object_22_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_22, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_22 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_22.inc"
+    pumpkin_hill_scenery_geometry_object_22_fields_0(&pumpkin_hill_scenery_geometry_object_22_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_77[12] = {
+ASSET_pumpkin_hill_scenery_points_77
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_23_vertex_arrays_2_components[12] = {
+ASSET_pumpkin_hill_scenery_geometry_model_23_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_23[16] = {
+ASSET_pumpkin_hill_scenery_textures_23
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_23_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_23_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_23_vertex_arrays_fields_0(pumpkin_hill_scenery_points_77) },
+    { pumpkin_hill_scenery_geometry_model_23_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_23_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_23_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_23) },
+    { pumpkin_hill_scenery_geometry_model_23_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_135[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_135
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_23_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_23_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_23[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_23.inc"
+    { pumpkin_hill_scenery_geometry_meshes_23_fields_0(pumpkin_hill_scenery_geometry_materials_135, pumpkin_hill_scenery_geometry_meshes_23_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_23 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_23.inc"
+    pumpkin_hill_scenery_geometry_model_23_fields_0(pumpkin_hill_scenery_geometry_model_23_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_23, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_23 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_23.inc"
+    pumpkin_hill_scenery_geometry_object_23_fields_0(&pumpkin_hill_scenery_geometry_model_23, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_78[123] = {
+ASSET_pumpkin_hill_scenery_points_78
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_24_vertex_arrays_2_components[123] = {
+ASSET_pumpkin_hill_scenery_geometry_model_24_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_24[262] = {
+ASSET_pumpkin_hill_scenery_textures_24
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_24_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_24_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_24_vertex_arrays_fields_0(pumpkin_hill_scenery_points_78) },
+    { pumpkin_hill_scenery_geometry_model_24_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_24_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_24_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_24) },
+    { pumpkin_hill_scenery_geometry_model_24_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_136[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_136
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_137[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_137
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_138[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_138
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_139[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_139
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_140[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_140
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_24_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_24_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_24_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_24_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_24_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_24_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_24_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_24_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_24_5_display_list[288] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_24_5_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_24[5] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_24.inc"
+    { pumpkin_hill_scenery_geometry_meshes_24_fields_0(pumpkin_hill_scenery_geometry_materials_136, pumpkin_hill_scenery_geometry_meshes_24_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_24_fields_1(pumpkin_hill_scenery_geometry_materials_137, pumpkin_hill_scenery_geometry_meshes_24_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_24_fields_2(pumpkin_hill_scenery_geometry_materials_138, pumpkin_hill_scenery_geometry_meshes_24_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_24_fields_3(pumpkin_hill_scenery_geometry_materials_139, pumpkin_hill_scenery_geometry_meshes_24_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_24_fields_4(pumpkin_hill_scenery_geometry_materials_140, pumpkin_hill_scenery_geometry_meshes_24_5_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_24 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_24.inc"
+    pumpkin_hill_scenery_geometry_model_24_fields_0(pumpkin_hill_scenery_geometry_model_24_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_24, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_24 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_24.inc"
+    pumpkin_hill_scenery_geometry_object_24_fields_0(&pumpkin_hill_scenery_geometry_model_24, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_79[159] = {
+ASSET_pumpkin_hill_scenery_points_79
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_2_components[159] = {
+ASSET_pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_25[336] = {
+ASSET_pumpkin_hill_scenery_textures_25
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_79) },
+    { pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_25) },
+    { pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_141[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_141
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_142[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_142
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_143[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_143
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_144[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_144
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_145[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_145
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_146[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_146
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_147[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_147
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_148[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_148
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_149[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_149
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_150[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_150
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_151[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_151
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_152[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_152
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_153[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_153
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_154[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_154
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_155[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_155
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_156[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_156
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_8_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_10_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_10_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_11_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_11_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_12_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_12_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_13_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_13_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_14_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_14_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_15_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_15_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_16_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_16_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_17_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_17_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_25_18_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_25_18_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_25[18] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_25.inc"
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_0(pumpkin_hill_scenery_geometry_materials_141, pumpkin_hill_scenery_geometry_meshes_25_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_1(pumpkin_hill_scenery_geometry_materials_142, pumpkin_hill_scenery_geometry_meshes_25_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_2(pumpkin_hill_scenery_geometry_materials_143, pumpkin_hill_scenery_geometry_meshes_25_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_3(pumpkin_hill_scenery_geometry_materials_144, pumpkin_hill_scenery_geometry_meshes_25_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_4(pumpkin_hill_scenery_geometry_materials_145, pumpkin_hill_scenery_geometry_meshes_25_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_5(pumpkin_hill_scenery_geometry_materials_146, pumpkin_hill_scenery_geometry_meshes_25_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_6(pumpkin_hill_scenery_geometry_materials_147, pumpkin_hill_scenery_geometry_meshes_25_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_7(NULL, pumpkin_hill_scenery_geometry_meshes_25_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_8(pumpkin_hill_scenery_geometry_materials_148, pumpkin_hill_scenery_geometry_meshes_25_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_9(pumpkin_hill_scenery_geometry_materials_149, pumpkin_hill_scenery_geometry_meshes_25_10_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_10(pumpkin_hill_scenery_geometry_materials_150, pumpkin_hill_scenery_geometry_meshes_25_11_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_11(pumpkin_hill_scenery_geometry_materials_151, pumpkin_hill_scenery_geometry_meshes_25_12_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_12(NULL, pumpkin_hill_scenery_geometry_meshes_25_13_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_13(pumpkin_hill_scenery_geometry_materials_152, pumpkin_hill_scenery_geometry_meshes_25_14_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_14(pumpkin_hill_scenery_geometry_materials_153, pumpkin_hill_scenery_geometry_meshes_25_15_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_15(pumpkin_hill_scenery_geometry_materials_154, pumpkin_hill_scenery_geometry_meshes_25_16_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_16(pumpkin_hill_scenery_geometry_materials_155, pumpkin_hill_scenery_geometry_meshes_25_17_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_25_fields_17(pumpkin_hill_scenery_geometry_materials_156, pumpkin_hill_scenery_geometry_meshes_25_18_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_25_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_25_model.inc"
+    pumpkin_hill_scenery_geometry_object_25_model_fields_0(pumpkin_hill_scenery_geometry_object_25_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_25, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_25 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_25.inc"
+    pumpkin_hill_scenery_geometry_object_25_fields_0(&pumpkin_hill_scenery_geometry_object_25_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_80[35] = {
+ASSET_pumpkin_hill_scenery_points_80
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_26_vertex_arrays_2_components[35] = {
+ASSET_pumpkin_hill_scenery_geometry_model_26_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_26[73] = {
+ASSET_pumpkin_hill_scenery_textures_26
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_26_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_26_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_26_vertex_arrays_fields_0(pumpkin_hill_scenery_points_80) },
+    { pumpkin_hill_scenery_geometry_model_26_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_26_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_26_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_26) },
+    { pumpkin_hill_scenery_geometry_model_26_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_157[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_157
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_158[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_158
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_159[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_159
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_26_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_26_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_26_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_26_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_26_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_26_3_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_26[3] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_26.inc"
+    { pumpkin_hill_scenery_geometry_meshes_26_fields_0(pumpkin_hill_scenery_geometry_materials_157, pumpkin_hill_scenery_geometry_meshes_26_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_26_fields_1(pumpkin_hill_scenery_geometry_materials_158, pumpkin_hill_scenery_geometry_meshes_26_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_26_fields_2(pumpkin_hill_scenery_geometry_materials_159, pumpkin_hill_scenery_geometry_meshes_26_3_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_26 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_26.inc"
+    pumpkin_hill_scenery_geometry_model_26_fields_0(pumpkin_hill_scenery_geometry_model_26_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_26, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_26 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_26.inc"
+    pumpkin_hill_scenery_geometry_object_26_fields_0(&pumpkin_hill_scenery_geometry_model_26, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_81[19] = {
+ASSET_pumpkin_hill_scenery_points_81
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_2_components[19] = {
+ASSET_pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_27[36] = {
+ASSET_pumpkin_hill_scenery_textures_27
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_81) },
+    { pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_27) },
+    { pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_160[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_160
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_161[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_161
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_162[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_162
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_27_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_27_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_27_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_27_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_27_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_27_3_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_27[3] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_27.inc"
+    { pumpkin_hill_scenery_geometry_meshes_27_fields_0(pumpkin_hill_scenery_geometry_materials_160, pumpkin_hill_scenery_geometry_meshes_27_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_27_fields_1(pumpkin_hill_scenery_geometry_materials_161, pumpkin_hill_scenery_geometry_meshes_27_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_27_fields_2(pumpkin_hill_scenery_geometry_materials_162, pumpkin_hill_scenery_geometry_meshes_27_3_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_27_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_27_model.inc"
+    pumpkin_hill_scenery_geometry_object_27_model_fields_0(pumpkin_hill_scenery_geometry_object_27_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_27, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_27 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_27.inc"
+    pumpkin_hill_scenery_geometry_object_27_fields_0(&pumpkin_hill_scenery_geometry_object_27_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_82[29] = {
+ASSET_pumpkin_hill_scenery_points_82
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_2_components[29] = {
+ASSET_pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_28[38] = {
+ASSET_pumpkin_hill_scenery_textures_28
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_82) },
+    { pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_28) },
+    { pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_163[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_163
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_164[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_164
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_28_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_28_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_28_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_28_2_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_28[2] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_28.inc"
+    { pumpkin_hill_scenery_geometry_meshes_28_fields_0(pumpkin_hill_scenery_geometry_materials_163, pumpkin_hill_scenery_geometry_meshes_28_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_28_fields_1(pumpkin_hill_scenery_geometry_materials_164, pumpkin_hill_scenery_geometry_meshes_28_2_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_28_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_28_model.inc"
+    pumpkin_hill_scenery_geometry_object_28_model_fields_0(pumpkin_hill_scenery_geometry_object_28_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_28, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_28 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_28.inc"
+    pumpkin_hill_scenery_geometry_object_28_fields_0(&pumpkin_hill_scenery_geometry_object_28_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_83[24] = {
+ASSET_pumpkin_hill_scenery_points_83
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_2_components[24] = {
+ASSET_pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_29[28] = {
+ASSET_pumpkin_hill_scenery_textures_29
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_83) },
+    { pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_29) },
+    { pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_165[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_165
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_29_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_29_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_29[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_29.inc"
+    { pumpkin_hill_scenery_geometry_meshes_29_fields_0(pumpkin_hill_scenery_geometry_materials_165, pumpkin_hill_scenery_geometry_meshes_29_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_29_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_29_model.inc"
+    pumpkin_hill_scenery_geometry_object_29_model_fields_0(pumpkin_hill_scenery_geometry_object_29_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_29, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_29 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_29.inc"
+    pumpkin_hill_scenery_geometry_object_29_fields_0(&pumpkin_hill_scenery_geometry_object_29_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_84[48] = {
+ASSET_pumpkin_hill_scenery_points_84
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_2_components[48] = {
+ASSET_pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_30[85] = {
+ASSET_pumpkin_hill_scenery_textures_30
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_84) },
+    { pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_30) },
+    { pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_166[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_166
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_167[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_167
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_168[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_168
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_169[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_169
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_170[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_170
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_30_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_30_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_30_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_30_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_30_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_30_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_30_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_30_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_30_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_30_5_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_30[5] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_30.inc"
+    { pumpkin_hill_scenery_geometry_meshes_30_fields_0(pumpkin_hill_scenery_geometry_materials_166, pumpkin_hill_scenery_geometry_meshes_30_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_30_fields_1(pumpkin_hill_scenery_geometry_materials_167, pumpkin_hill_scenery_geometry_meshes_30_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_30_fields_2(pumpkin_hill_scenery_geometry_materials_168, pumpkin_hill_scenery_geometry_meshes_30_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_30_fields_3(pumpkin_hill_scenery_geometry_materials_169, pumpkin_hill_scenery_geometry_meshes_30_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_30_fields_4(pumpkin_hill_scenery_geometry_materials_170, pumpkin_hill_scenery_geometry_meshes_30_5_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_30_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_30_model.inc"
+    pumpkin_hill_scenery_geometry_object_30_model_fields_0(pumpkin_hill_scenery_geometry_object_30_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_30, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_30 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_30.inc"
+    pumpkin_hill_scenery_geometry_object_30_fields_0(&pumpkin_hill_scenery_geometry_object_30_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_85[45] = {
+ASSET_pumpkin_hill_scenery_points_85
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_2_components[45] = {
+ASSET_pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_31[118] = {
+ASSET_pumpkin_hill_scenery_textures_31
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_85) },
+    { pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_31) },
+    { pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_171[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_171
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_172[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_172
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_173[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_173
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_174[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_174
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_175[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_175
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_176[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_176
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_177[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_177
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_31_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_31_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_31_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_31_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_31_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_31_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_31_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_31_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_31_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_31_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_31_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_31_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_31_7_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_31_7_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_31[7] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_31.inc"
+    { pumpkin_hill_scenery_geometry_meshes_31_fields_0(pumpkin_hill_scenery_geometry_materials_171, pumpkin_hill_scenery_geometry_meshes_31_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_31_fields_1(pumpkin_hill_scenery_geometry_materials_172, pumpkin_hill_scenery_geometry_meshes_31_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_31_fields_2(pumpkin_hill_scenery_geometry_materials_173, pumpkin_hill_scenery_geometry_meshes_31_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_31_fields_3(pumpkin_hill_scenery_geometry_materials_174, pumpkin_hill_scenery_geometry_meshes_31_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_31_fields_4(pumpkin_hill_scenery_geometry_materials_175, pumpkin_hill_scenery_geometry_meshes_31_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_31_fields_5(pumpkin_hill_scenery_geometry_materials_176, pumpkin_hill_scenery_geometry_meshes_31_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_31_fields_6(pumpkin_hill_scenery_geometry_materials_177, pumpkin_hill_scenery_geometry_meshes_31_7_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_31_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_31_model.inc"
+    pumpkin_hill_scenery_geometry_object_31_model_fields_0(pumpkin_hill_scenery_geometry_object_31_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_31, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_31 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_31.inc"
+    pumpkin_hill_scenery_geometry_object_31_fields_0(&pumpkin_hill_scenery_geometry_object_31_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_86[51] = {
+ASSET_pumpkin_hill_scenery_points_86
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_32_vertex_arrays_2_components[51] = {
+ASSET_pumpkin_hill_scenery_geometry_model_32_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_32[88] = {
+ASSET_pumpkin_hill_scenery_textures_32
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_32_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_32_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_32_vertex_arrays_fields_0(pumpkin_hill_scenery_points_86) },
+    { pumpkin_hill_scenery_geometry_model_32_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_32_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_32_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_32) },
+    { pumpkin_hill_scenery_geometry_model_32_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_178[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_178
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_179[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_179
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_180[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_180
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_181[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_181
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_182[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_182
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_183[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_183
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_184[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_184
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_185[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_185
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_32_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_32_8_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_32[8] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_32.inc"
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_0(pumpkin_hill_scenery_geometry_materials_178, pumpkin_hill_scenery_geometry_meshes_32_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_1(pumpkin_hill_scenery_geometry_materials_179, pumpkin_hill_scenery_geometry_meshes_32_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_2(pumpkin_hill_scenery_geometry_materials_180, pumpkin_hill_scenery_geometry_meshes_32_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_3(pumpkin_hill_scenery_geometry_materials_181, pumpkin_hill_scenery_geometry_meshes_32_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_4(pumpkin_hill_scenery_geometry_materials_182, pumpkin_hill_scenery_geometry_meshes_32_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_5(pumpkin_hill_scenery_geometry_materials_183, pumpkin_hill_scenery_geometry_meshes_32_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_6(pumpkin_hill_scenery_geometry_materials_184, pumpkin_hill_scenery_geometry_meshes_32_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_32_fields_7(pumpkin_hill_scenery_geometry_materials_185, pumpkin_hill_scenery_geometry_meshes_32_8_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_32 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_32.inc"
+    pumpkin_hill_scenery_geometry_model_32_fields_0(pumpkin_hill_scenery_geometry_model_32_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_32, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_32 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_32.inc"
+    pumpkin_hill_scenery_geometry_object_32_fields_0(&pumpkin_hill_scenery_geometry_model_32, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_87[35] = {
+ASSET_pumpkin_hill_scenery_points_87
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_2_components[35] = {
+ASSET_pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_33[54] = {
+ASSET_pumpkin_hill_scenery_textures_33
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_87) },
+    { pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_33) },
+    { pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_186[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_186
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_187[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_187
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_188[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_188
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_33_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_33_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_33_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_33_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_33_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_33_3_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_33[3] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_33.inc"
+    { pumpkin_hill_scenery_geometry_meshes_33_fields_0(pumpkin_hill_scenery_geometry_materials_186, pumpkin_hill_scenery_geometry_meshes_33_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_33_fields_1(pumpkin_hill_scenery_geometry_materials_187, pumpkin_hill_scenery_geometry_meshes_33_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_33_fields_2(pumpkin_hill_scenery_geometry_materials_188, pumpkin_hill_scenery_geometry_meshes_33_3_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_33_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_33_model.inc"
+    pumpkin_hill_scenery_geometry_object_33_model_fields_0(pumpkin_hill_scenery_geometry_object_33_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_33, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_33 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_33.inc"
+    pumpkin_hill_scenery_geometry_object_33_fields_0(&pumpkin_hill_scenery_geometry_object_33_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_88[32] = {
+ASSET_pumpkin_hill_scenery_points_88
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_2_components[32] = {
+ASSET_pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_34[34] = {
+ASSET_pumpkin_hill_scenery_textures_34
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_88) },
+    { pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_34) },
+    { pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_189[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_189
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_34_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_34_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_34[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_34.inc"
+    { pumpkin_hill_scenery_geometry_meshes_34_fields_0(pumpkin_hill_scenery_geometry_materials_189, pumpkin_hill_scenery_geometry_meshes_34_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_34_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_34_model.inc"
+    pumpkin_hill_scenery_geometry_object_34_model_fields_0(pumpkin_hill_scenery_geometry_object_34_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_34, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_34 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_34.inc"
+    pumpkin_hill_scenery_geometry_object_34_fields_0(&pumpkin_hill_scenery_geometry_object_34_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_89[51] = {
+ASSET_pumpkin_hill_scenery_points_89
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_2_components[51] = {
+ASSET_pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_35[89] = {
+ASSET_pumpkin_hill_scenery_textures_35
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_89) },
+    { pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_35) },
+    { pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_190[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_190
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_191[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_191
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_192[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_192
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_193[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_193
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_194[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_194
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_35_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_35_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_35_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_35_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_35_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_35_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_35_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_35_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_35_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_35_5_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_35[5] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_35.inc"
+    { pumpkin_hill_scenery_geometry_meshes_35_fields_0(pumpkin_hill_scenery_geometry_materials_190, pumpkin_hill_scenery_geometry_meshes_35_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_35_fields_1(pumpkin_hill_scenery_geometry_materials_191, pumpkin_hill_scenery_geometry_meshes_35_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_35_fields_2(pumpkin_hill_scenery_geometry_materials_192, pumpkin_hill_scenery_geometry_meshes_35_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_35_fields_3(pumpkin_hill_scenery_geometry_materials_193, pumpkin_hill_scenery_geometry_meshes_35_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_35_fields_4(pumpkin_hill_scenery_geometry_materials_194, pumpkin_hill_scenery_geometry_meshes_35_5_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_35_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_35_model.inc"
+    pumpkin_hill_scenery_geometry_object_35_model_fields_0(pumpkin_hill_scenery_geometry_object_35_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_35, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_35 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_35.inc"
+    pumpkin_hill_scenery_geometry_object_35_fields_0(&pumpkin_hill_scenery_geometry_object_35_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_90[39] = {
+ASSET_pumpkin_hill_scenery_points_90
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_2_components[39] = {
+ASSET_pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_36[64] = {
+ASSET_pumpkin_hill_scenery_textures_36
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_90) },
+    { pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_36) },
+    { pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_195[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_195
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_196[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_196
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_36_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_36_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_36_2_display_list[256] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_36_2_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_36[2] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_36.inc"
+    { pumpkin_hill_scenery_geometry_meshes_36_fields_0(pumpkin_hill_scenery_geometry_materials_195, pumpkin_hill_scenery_geometry_meshes_36_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_36_fields_1(pumpkin_hill_scenery_geometry_materials_196, pumpkin_hill_scenery_geometry_meshes_36_2_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_36_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_36_model.inc"
+    pumpkin_hill_scenery_geometry_object_36_model_fields_0(pumpkin_hill_scenery_geometry_object_36_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_36, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_36 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_36.inc"
+    pumpkin_hill_scenery_geometry_object_36_fields_0(&pumpkin_hill_scenery_geometry_object_36_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_91[26] = {
+ASSET_pumpkin_hill_scenery_points_91
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_2_components[26] = {
+ASSET_pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_37[32] = {
+ASSET_pumpkin_hill_scenery_textures_37
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_91) },
+    { pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_37) },
+    { pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_197[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_197
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_37_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_37_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_37[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_37.inc"
+    { pumpkin_hill_scenery_geometry_meshes_37_fields_0(pumpkin_hill_scenery_geometry_materials_197, pumpkin_hill_scenery_geometry_meshes_37_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_37_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_37_model.inc"
+    pumpkin_hill_scenery_geometry_object_37_model_fields_0(pumpkin_hill_scenery_geometry_object_37_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_37, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_37 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_37.inc"
+    pumpkin_hill_scenery_geometry_object_37_fields_0(&pumpkin_hill_scenery_geometry_object_37_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_92[86] = {
+ASSET_pumpkin_hill_scenery_points_92
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_2_components[86] = {
+ASSET_pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_38[146] = {
+ASSET_pumpkin_hill_scenery_textures_38
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_92) },
+    { pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_38) },
+    { pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_198[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_198
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_199[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_199
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_200[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_200
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_38_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_38_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_38_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_38_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_38_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_38_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_38_4_display_list[256] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_38_4_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_38[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_38.inc"
+    { pumpkin_hill_scenery_geometry_meshes_38_fields_0(pumpkin_hill_scenery_geometry_materials_198, pumpkin_hill_scenery_geometry_meshes_38_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_38_fields_1(pumpkin_hill_scenery_geometry_materials_199, pumpkin_hill_scenery_geometry_meshes_38_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_38_fields_2(NULL, pumpkin_hill_scenery_geometry_meshes_38_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_38_fields_3(pumpkin_hill_scenery_geometry_materials_200, pumpkin_hill_scenery_geometry_meshes_38_4_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_38_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_38_model.inc"
+    pumpkin_hill_scenery_geometry_object_38_model_fields_0(pumpkin_hill_scenery_geometry_object_38_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_38, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_38 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_38.inc"
+    pumpkin_hill_scenery_geometry_object_38_fields_0(&pumpkin_hill_scenery_geometry_object_38_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_93[207] = {
+ASSET_pumpkin_hill_scenery_points_93
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_2_components[207] = {
+ASSET_pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_39[270] = {
+ASSET_pumpkin_hill_scenery_textures_39
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_93) },
+    { pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_39) },
+    { pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_201[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_201
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_202[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_202
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_39_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_39_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_39_2_display_list[672] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_39_2_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_39[2] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_39.inc"
+    { pumpkin_hill_scenery_geometry_meshes_39_fields_0(pumpkin_hill_scenery_geometry_materials_201, pumpkin_hill_scenery_geometry_meshes_39_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_39_fields_1(pumpkin_hill_scenery_geometry_materials_202, pumpkin_hill_scenery_geometry_meshes_39_2_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_39_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_39_model.inc"
+    pumpkin_hill_scenery_geometry_object_39_model_fields_0(pumpkin_hill_scenery_geometry_object_39_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_39, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_39 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_39.inc"
+    pumpkin_hill_scenery_geometry_object_39_fields_0(&pumpkin_hill_scenery_geometry_object_39_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_94[33] = {
+ASSET_pumpkin_hill_scenery_points_94
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_2_components[33] = {
+ASSET_pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_40[36] = {
+ASSET_pumpkin_hill_scenery_textures_40
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_94) },
+    { pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_40) },
+    { pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_203[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_203
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_40_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_40_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_40[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_40.inc"
+    { pumpkin_hill_scenery_geometry_meshes_40_fields_0(pumpkin_hill_scenery_geometry_materials_203, pumpkin_hill_scenery_geometry_meshes_40_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_40_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_40_model.inc"
+    pumpkin_hill_scenery_geometry_object_40_model_fields_0(pumpkin_hill_scenery_geometry_object_40_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_40, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_40 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_40.inc"
+    pumpkin_hill_scenery_geometry_object_40_fields_0(&pumpkin_hill_scenery_geometry_object_40_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_95[297] = {
+ASSET_pumpkin_hill_scenery_points_95
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_2_components[297] = {
+ASSET_pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_41[340] = {
+ASSET_pumpkin_hill_scenery_textures_41
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_95) },
+    { pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_41) },
+    { pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_204[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_204
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_205[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_205
+};
+
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+Uint8 pumpkin_hill_scenery_geometry_meshes_41_1_display_list[928] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_41_1_display_list
+};
+
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+Uint8 pumpkin_hill_scenery_geometry_meshes_41_2_display_list[1152] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_41_2_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_41[2] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_41.inc"
+    { pumpkin_hill_scenery_geometry_meshes_41_fields_0(pumpkin_hill_scenery_geometry_materials_204, pumpkin_hill_scenery_geometry_meshes_41_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_41_fields_1(pumpkin_hill_scenery_geometry_materials_205, pumpkin_hill_scenery_geometry_meshes_41_2_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_41_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_41_model.inc"
+    pumpkin_hill_scenery_geometry_object_41_model_fields_0(pumpkin_hill_scenery_geometry_object_41_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_41, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_41 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_41.inc"
+    pumpkin_hill_scenery_geometry_object_41_fields_0(&pumpkin_hill_scenery_geometry_object_41_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_96[30] = {
+ASSET_pumpkin_hill_scenery_points_96
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_2_components[30] = {
+ASSET_pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_42[54] = {
+ASSET_pumpkin_hill_scenery_textures_42
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_96) },
+    { pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_42) },
+    { pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_206[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_206
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_207[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_207
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_208[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_208
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_209[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_209
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_210[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_210
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_211[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_211
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_42_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_42_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_42_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_42_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_42_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_42_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_42_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_42_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_42_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_42_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_42_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_42_6_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_42[6] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_42.inc"
+    { pumpkin_hill_scenery_geometry_meshes_42_fields_0(pumpkin_hill_scenery_geometry_materials_206, pumpkin_hill_scenery_geometry_meshes_42_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_42_fields_1(pumpkin_hill_scenery_geometry_materials_207, pumpkin_hill_scenery_geometry_meshes_42_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_42_fields_2(pumpkin_hill_scenery_geometry_materials_208, pumpkin_hill_scenery_geometry_meshes_42_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_42_fields_3(pumpkin_hill_scenery_geometry_materials_209, pumpkin_hill_scenery_geometry_meshes_42_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_42_fields_4(pumpkin_hill_scenery_geometry_materials_210, pumpkin_hill_scenery_geometry_meshes_42_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_42_fields_5(pumpkin_hill_scenery_geometry_materials_211, pumpkin_hill_scenery_geometry_meshes_42_6_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_42_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_42_model.inc"
+    pumpkin_hill_scenery_geometry_object_42_model_fields_0(pumpkin_hill_scenery_geometry_object_42_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_42, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_42 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_42.inc"
+    pumpkin_hill_scenery_geometry_object_42_fields_0(&pumpkin_hill_scenery_geometry_object_42_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_97[115] = {
+ASSET_pumpkin_hill_scenery_points_97
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_2_components[115] = {
+ASSET_pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_43[130] = {
+ASSET_pumpkin_hill_scenery_textures_43
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_97) },
+    { pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_43) },
+    { pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_212[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_212
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_213[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_213
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_43_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_43_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_43_2_display_list[448] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_43_2_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_43[2] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_43.inc"
+    { pumpkin_hill_scenery_geometry_meshes_43_fields_0(pumpkin_hill_scenery_geometry_materials_212, pumpkin_hill_scenery_geometry_meshes_43_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_43_fields_1(pumpkin_hill_scenery_geometry_materials_213, pumpkin_hill_scenery_geometry_meshes_43_2_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_43_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_43_model.inc"
+    pumpkin_hill_scenery_geometry_object_43_model_fields_0(pumpkin_hill_scenery_geometry_object_43_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_43, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_43 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_43.inc"
+    pumpkin_hill_scenery_geometry_object_43_fields_0(&pumpkin_hill_scenery_geometry_object_43_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_98[29] = {
+ASSET_pumpkin_hill_scenery_points_98
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_2_components[29] = {
+ASSET_pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_44[54] = {
+ASSET_pumpkin_hill_scenery_textures_44
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_98) },
+    { pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_44) },
+    { pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_214[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_214
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_215[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_215
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_216[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_216
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_217[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_217
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_218[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_218
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_219[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_219
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_44_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_44_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_44_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_44_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_44_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_44_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_44_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_44_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_44_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_44_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_44_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_44_6_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_44[6] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_44.inc"
+    { pumpkin_hill_scenery_geometry_meshes_44_fields_0(pumpkin_hill_scenery_geometry_materials_214, pumpkin_hill_scenery_geometry_meshes_44_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_44_fields_1(pumpkin_hill_scenery_geometry_materials_215, pumpkin_hill_scenery_geometry_meshes_44_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_44_fields_2(pumpkin_hill_scenery_geometry_materials_216, pumpkin_hill_scenery_geometry_meshes_44_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_44_fields_3(pumpkin_hill_scenery_geometry_materials_217, pumpkin_hill_scenery_geometry_meshes_44_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_44_fields_4(pumpkin_hill_scenery_geometry_materials_218, pumpkin_hill_scenery_geometry_meshes_44_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_44_fields_5(pumpkin_hill_scenery_geometry_materials_219, pumpkin_hill_scenery_geometry_meshes_44_6_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_44_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_44_model.inc"
+    pumpkin_hill_scenery_geometry_object_44_model_fields_0(pumpkin_hill_scenery_geometry_object_44_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_44, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_44 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_44.inc"
+    pumpkin_hill_scenery_geometry_object_44_fields_0(&pumpkin_hill_scenery_geometry_object_44_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_99[43] = {
+ASSET_pumpkin_hill_scenery_points_99
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_2_components[43] = {
+ASSET_pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_45[50] = {
+ASSET_pumpkin_hill_scenery_textures_45
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_99) },
+    { pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_45) },
+    { pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_220[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_220
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_221[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_221
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_45_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_45_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_45_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_45_2_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_45[2] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_45.inc"
+    { pumpkin_hill_scenery_geometry_meshes_45_fields_0(pumpkin_hill_scenery_geometry_materials_220, pumpkin_hill_scenery_geometry_meshes_45_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_45_fields_1(pumpkin_hill_scenery_geometry_materials_221, pumpkin_hill_scenery_geometry_meshes_45_2_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_45_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_45_model.inc"
+    pumpkin_hill_scenery_geometry_object_45_model_fields_0(pumpkin_hill_scenery_geometry_object_45_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_45, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_45 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_45.inc"
+    pumpkin_hill_scenery_geometry_object_45_fields_0(&pumpkin_hill_scenery_geometry_object_45_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_100[173] = {
+ASSET_pumpkin_hill_scenery_points_100
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_2_components[173] = {
+ASSET_pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_46[401] = {
+ASSET_pumpkin_hill_scenery_textures_46
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_100) },
+    { pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_46) },
+    { pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_222[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_222
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_223[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_223
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_224[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_224
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_225[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_225
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_226[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_226
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_227[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_227
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_228[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_228
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_229[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_229
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_230[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_230
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_231[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_231
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_3_display_list[256] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_6_display_list[384] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_7_display_list[608] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_7_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_8_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_9_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_9_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_46_10_display_list[288] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_46_10_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_46[10] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_46.inc"
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_0(pumpkin_hill_scenery_geometry_materials_222, pumpkin_hill_scenery_geometry_meshes_46_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_1(pumpkin_hill_scenery_geometry_materials_223, pumpkin_hill_scenery_geometry_meshes_46_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_2(pumpkin_hill_scenery_geometry_materials_224, pumpkin_hill_scenery_geometry_meshes_46_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_3(pumpkin_hill_scenery_geometry_materials_225, pumpkin_hill_scenery_geometry_meshes_46_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_4(pumpkin_hill_scenery_geometry_materials_226, pumpkin_hill_scenery_geometry_meshes_46_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_5(pumpkin_hill_scenery_geometry_materials_227, pumpkin_hill_scenery_geometry_meshes_46_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_6(pumpkin_hill_scenery_geometry_materials_228, pumpkin_hill_scenery_geometry_meshes_46_7_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_7(pumpkin_hill_scenery_geometry_materials_229, pumpkin_hill_scenery_geometry_meshes_46_8_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_8(pumpkin_hill_scenery_geometry_materials_230, pumpkin_hill_scenery_geometry_meshes_46_9_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_46_fields_9(pumpkin_hill_scenery_geometry_materials_231, pumpkin_hill_scenery_geometry_meshes_46_10_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_46_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_46_model.inc"
+    pumpkin_hill_scenery_geometry_object_46_model_fields_0(pumpkin_hill_scenery_geometry_object_46_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_46, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_46 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_46.inc"
+    pumpkin_hill_scenery_geometry_object_46_fields_0(&pumpkin_hill_scenery_geometry_object_46_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_101[18] = {
+ASSET_pumpkin_hill_scenery_points_101
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_2_components[18] = {
+ASSET_pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_47[30] = {
+ASSET_pumpkin_hill_scenery_textures_47
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_101) },
+    { pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_47) },
+    { pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_232[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_232
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_47_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_47_1_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_47[1] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_47.inc"
+    { pumpkin_hill_scenery_geometry_meshes_47_fields_0(pumpkin_hill_scenery_geometry_materials_232, pumpkin_hill_scenery_geometry_meshes_47_1_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_47_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_47_model.inc"
+    pumpkin_hill_scenery_geometry_object_47_model_fields_0(pumpkin_hill_scenery_geometry_object_47_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_47, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_47 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_47.inc"
+    pumpkin_hill_scenery_geometry_object_47_fields_0(&pumpkin_hill_scenery_geometry_object_47_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_102[52] = {
+ASSET_pumpkin_hill_scenery_points_102
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_48_vertex_arrays_2_components[52] = {
+ASSET_pumpkin_hill_scenery_geometry_model_48_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_48[102] = {
+ASSET_pumpkin_hill_scenery_textures_48
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_48_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_48_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_48_vertex_arrays_fields_0(pumpkin_hill_scenery_points_102) },
+    { pumpkin_hill_scenery_geometry_model_48_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_48_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_48_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_48) },
+    { pumpkin_hill_scenery_geometry_model_48_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_233[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_233
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_234[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_234
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_235[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_235
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_236[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_236
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_237[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_237
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_238[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_238
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_239[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_239
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_48_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_48_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_48_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_48_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_48_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_48_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_48_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_48_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_48_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_48_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_48_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_48_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_48_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_48_7_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_48[7] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_48.inc"
+    { pumpkin_hill_scenery_geometry_meshes_48_fields_0(pumpkin_hill_scenery_geometry_materials_233, pumpkin_hill_scenery_geometry_meshes_48_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_48_fields_1(pumpkin_hill_scenery_geometry_materials_234, pumpkin_hill_scenery_geometry_meshes_48_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_48_fields_2(pumpkin_hill_scenery_geometry_materials_235, pumpkin_hill_scenery_geometry_meshes_48_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_48_fields_3(pumpkin_hill_scenery_geometry_materials_236, pumpkin_hill_scenery_geometry_meshes_48_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_48_fields_4(pumpkin_hill_scenery_geometry_materials_237, pumpkin_hill_scenery_geometry_meshes_48_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_48_fields_5(pumpkin_hill_scenery_geometry_materials_238, pumpkin_hill_scenery_geometry_meshes_48_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_48_fields_6(pumpkin_hill_scenery_geometry_materials_239, pumpkin_hill_scenery_geometry_meshes_48_7_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_48 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_48.inc"
+    pumpkin_hill_scenery_geometry_model_48_fields_0(pumpkin_hill_scenery_geometry_model_48_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_48, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_48 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_48.inc"
+    pumpkin_hill_scenery_geometry_object_48_fields_0(&pumpkin_hill_scenery_geometry_model_48, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_103[37] = {
+ASSET_pumpkin_hill_scenery_points_103
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_49_vertex_arrays_2_components[37] = {
+ASSET_pumpkin_hill_scenery_geometry_model_49_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_49[80] = {
+ASSET_pumpkin_hill_scenery_textures_49
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_49_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_49_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_49_vertex_arrays_fields_0(pumpkin_hill_scenery_points_103) },
+    { pumpkin_hill_scenery_geometry_model_49_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_49_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_49_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_49) },
+    { pumpkin_hill_scenery_geometry_model_49_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_240[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_240
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_241[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_241
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_242[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_242
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_243[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_243
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_244[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_244
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_245[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_245
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_246[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_246
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_49_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_49_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_49_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_49_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_49_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_49_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_49_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_49_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_49_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_49_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_49_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_49_6_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_49_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_49_7_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_49[7] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_49.inc"
+    { pumpkin_hill_scenery_geometry_meshes_49_fields_0(pumpkin_hill_scenery_geometry_materials_240, pumpkin_hill_scenery_geometry_meshes_49_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_49_fields_1(pumpkin_hill_scenery_geometry_materials_241, pumpkin_hill_scenery_geometry_meshes_49_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_49_fields_2(pumpkin_hill_scenery_geometry_materials_242, pumpkin_hill_scenery_geometry_meshes_49_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_49_fields_3(pumpkin_hill_scenery_geometry_materials_243, pumpkin_hill_scenery_geometry_meshes_49_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_49_fields_4(pumpkin_hill_scenery_geometry_materials_244, pumpkin_hill_scenery_geometry_meshes_49_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_49_fields_5(pumpkin_hill_scenery_geometry_materials_245, pumpkin_hill_scenery_geometry_meshes_49_6_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_49_fields_6(pumpkin_hill_scenery_geometry_materials_246, pumpkin_hill_scenery_geometry_meshes_49_7_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_49 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_49.inc"
+    pumpkin_hill_scenery_geometry_model_49_fields_0(pumpkin_hill_scenery_geometry_model_49_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_49, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_49 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_49.inc"
+    pumpkin_hill_scenery_geometry_object_49_fields_0(&pumpkin_hill_scenery_geometry_model_49, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_104[35] = {
+ASSET_pumpkin_hill_scenery_points_104
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_50_vertex_arrays_2_components[35] = {
+ASSET_pumpkin_hill_scenery_geometry_model_50_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_50[70] = {
+ASSET_pumpkin_hill_scenery_textures_50
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_50_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_50_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_50_vertex_arrays_fields_0(pumpkin_hill_scenery_points_104) },
+    { pumpkin_hill_scenery_geometry_model_50_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_50_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_50_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_50) },
+    { pumpkin_hill_scenery_geometry_model_50_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_247[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_247
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_248[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_248
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_249[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_249
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_250[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_250
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_251[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_251
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_252[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_252
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_50_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_50_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_50_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_50_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_50_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_50_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_50_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_50_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_50_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_50_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_50_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_50_6_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_50[6] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_50.inc"
+    { pumpkin_hill_scenery_geometry_meshes_50_fields_0(pumpkin_hill_scenery_geometry_materials_247, pumpkin_hill_scenery_geometry_meshes_50_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_50_fields_1(pumpkin_hill_scenery_geometry_materials_248, pumpkin_hill_scenery_geometry_meshes_50_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_50_fields_2(pumpkin_hill_scenery_geometry_materials_249, pumpkin_hill_scenery_geometry_meshes_50_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_50_fields_3(pumpkin_hill_scenery_geometry_materials_250, pumpkin_hill_scenery_geometry_meshes_50_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_50_fields_4(pumpkin_hill_scenery_geometry_materials_251, pumpkin_hill_scenery_geometry_meshes_50_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_50_fields_5(pumpkin_hill_scenery_geometry_materials_252, pumpkin_hill_scenery_geometry_meshes_50_6_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_50 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_50.inc"
+    pumpkin_hill_scenery_geometry_model_50_fields_0(pumpkin_hill_scenery_geometry_model_50_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_50, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_50 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_50.inc"
+    pumpkin_hill_scenery_geometry_object_50_fields_0(&pumpkin_hill_scenery_geometry_model_50, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_105[24] = {
+ASSET_pumpkin_hill_scenery_points_105
+};
+
+Uint32 pumpkin_hill_scenery_geometry_model_51_vertex_arrays_2_components[24] = {
+ASSET_pumpkin_hill_scenery_geometry_model_51_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_51[51] = {
+ASSET_pumpkin_hill_scenery_textures_51
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_model_51_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_51_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_model_51_vertex_arrays_fields_0(pumpkin_hill_scenery_points_105) },
+    { pumpkin_hill_scenery_geometry_model_51_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_model_51_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_model_51_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_51) },
+    { pumpkin_hill_scenery_geometry_model_51_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_253[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_253
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_254[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_254
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_255[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_255
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_256[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_256
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_257[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_257
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_258[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_258
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_51_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_51_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_51_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_51_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_51_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_51_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_51_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_51_4_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_51_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_51_5_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_51_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_51_6_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_51[6] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_51.inc"
+    { pumpkin_hill_scenery_geometry_meshes_51_fields_0(pumpkin_hill_scenery_geometry_materials_253, pumpkin_hill_scenery_geometry_meshes_51_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_51_fields_1(pumpkin_hill_scenery_geometry_materials_254, pumpkin_hill_scenery_geometry_meshes_51_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_51_fields_2(pumpkin_hill_scenery_geometry_materials_255, pumpkin_hill_scenery_geometry_meshes_51_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_51_fields_3(pumpkin_hill_scenery_geometry_materials_256, pumpkin_hill_scenery_geometry_meshes_51_4_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_51_fields_4(pumpkin_hill_scenery_geometry_materials_257, pumpkin_hill_scenery_geometry_meshes_51_5_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_51_fields_5(pumpkin_hill_scenery_geometry_materials_258, pumpkin_hill_scenery_geometry_meshes_51_6_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_model_51 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_model_51.inc"
+    pumpkin_hill_scenery_geometry_model_51_fields_0(pumpkin_hill_scenery_geometry_model_51_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_51, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_51 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_51.inc"
+    pumpkin_hill_scenery_geometry_object_51_fields_0(&pumpkin_hill_scenery_geometry_model_51, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_106[20] = {
+ASSET_pumpkin_hill_scenery_points_106
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_2_components[20] = {
+ASSET_pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_52[52] = {
+ASSET_pumpkin_hill_scenery_textures_52
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_106) },
+    { pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_52) },
+    { pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_259[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_259
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_260[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_260
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_261[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_261
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_52_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_52_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_52_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_52_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_52_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_52_3_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_52[3] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_52.inc"
+    { pumpkin_hill_scenery_geometry_meshes_52_fields_0(pumpkin_hill_scenery_geometry_materials_259, pumpkin_hill_scenery_geometry_meshes_52_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_52_fields_1(pumpkin_hill_scenery_geometry_materials_260, pumpkin_hill_scenery_geometry_meshes_52_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_52_fields_2(pumpkin_hill_scenery_geometry_materials_261, pumpkin_hill_scenery_geometry_meshes_52_3_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_52_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_52_model.inc"
+    pumpkin_hill_scenery_geometry_object_52_model_fields_0(pumpkin_hill_scenery_geometry_object_52_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_52, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_52 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_52.inc"
+    pumpkin_hill_scenery_geometry_object_52_fields_0(&pumpkin_hill_scenery_geometry_object_52_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_107[31] = {
+ASSET_pumpkin_hill_scenery_points_107
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_2_components[31] = {
+ASSET_pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_53[76] = {
+ASSET_pumpkin_hill_scenery_textures_53
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_107) },
+    { pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_53) },
+    { pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_262[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_262
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_263[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_263
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_264[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_264
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_53_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_53_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_53_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_53_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_53_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_53_3_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_53[3] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_53.inc"
+    { pumpkin_hill_scenery_geometry_meshes_53_fields_0(pumpkin_hill_scenery_geometry_materials_262, pumpkin_hill_scenery_geometry_meshes_53_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_53_fields_1(pumpkin_hill_scenery_geometry_materials_263, pumpkin_hill_scenery_geometry_meshes_53_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_53_fields_2(pumpkin_hill_scenery_geometry_materials_264, pumpkin_hill_scenery_geometry_meshes_53_3_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_53_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_53_model.inc"
+    pumpkin_hill_scenery_geometry_object_53_model_fields_0(pumpkin_hill_scenery_geometry_object_53_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_53, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_53 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_53.inc"
+    pumpkin_hill_scenery_geometry_object_53_fields_0(&pumpkin_hill_scenery_geometry_object_53_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_108[33] = {
+ASSET_pumpkin_hill_scenery_points_108
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_2_components[33] = {
+ASSET_pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_54[52] = {
+ASSET_pumpkin_hill_scenery_textures_54
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_108) },
+    { pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_54) },
+    { pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_265[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_265
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_266[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_266
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_267[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_267
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_54_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_54_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_54_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_54_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_54_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_54_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_54_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_54_4_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_54[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_54.inc"
+    { pumpkin_hill_scenery_geometry_meshes_54_fields_0(pumpkin_hill_scenery_geometry_materials_265, pumpkin_hill_scenery_geometry_meshes_54_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_54_fields_1(pumpkin_hill_scenery_geometry_materials_266, pumpkin_hill_scenery_geometry_meshes_54_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_54_fields_2(pumpkin_hill_scenery_geometry_materials_267, pumpkin_hill_scenery_geometry_meshes_54_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_54_fields_3(NULL, pumpkin_hill_scenery_geometry_meshes_54_4_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_54_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_54_model.inc"
+    pumpkin_hill_scenery_geometry_object_54_model_fields_0(pumpkin_hill_scenery_geometry_object_54_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_54, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_54 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_54.inc"
+    pumpkin_hill_scenery_geometry_object_54_fields_0(&pumpkin_hill_scenery_geometry_object_54_model, NULL, NULL)
+};
+
+NJS_POINT3 pumpkin_hill_scenery_points_109[22] = {
+ASSET_pumpkin_hill_scenery_points_109
+};
+
+Uint32 pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_2_components[22] = {
+ASSET_pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_2_components
+};
+
+NJS_TEX pumpkin_hill_scenery_textures_55[48] = {
+ASSET_pumpkin_hill_scenery_textures_55
+};
+
+GJS_ARRAY pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays.inc"
+    { pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_fields_0(pumpkin_hill_scenery_points_109) },
+    { pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_fields_1(pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_2_components) },
+    { pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_fields_2(pumpkin_hill_scenery_textures_55) },
+    { pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_268[10] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_268
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_269[2] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_269
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_270[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_270
+};
+
+GJS_MATERIAL pumpkin_hill_scenery_geometry_materials_271[1] = {
+ASSET_pumpkin_hill_scenery_geometry_materials_271
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_55_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_55_1_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_55_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_55_2_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_55_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_55_3_display_list
+};
+
+Uint8 pumpkin_hill_scenery_geometry_meshes_55_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_pumpkin_hill_scenery_geometry_meshes_55_4_display_list
+};
+
+GJS_MESHSET pumpkin_hill_scenery_geometry_meshes_55[4] = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_meshes_55.inc"
+    { pumpkin_hill_scenery_geometry_meshes_55_fields_0(pumpkin_hill_scenery_geometry_materials_268, pumpkin_hill_scenery_geometry_meshes_55_1_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_55_fields_1(pumpkin_hill_scenery_geometry_materials_269, pumpkin_hill_scenery_geometry_meshes_55_2_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_55_fields_2(pumpkin_hill_scenery_geometry_materials_270, pumpkin_hill_scenery_geometry_meshes_55_3_display_list) },
+    { pumpkin_hill_scenery_geometry_meshes_55_fields_3(pumpkin_hill_scenery_geometry_materials_271, pumpkin_hill_scenery_geometry_meshes_55_4_display_list) },
+};
+
+GJS_MODEL pumpkin_hill_scenery_geometry_object_55_model = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_55_model.inc"
+    pumpkin_hill_scenery_geometry_object_55_model_fields_0(pumpkin_hill_scenery_geometry_object_55_model_vertex_arrays, NULL, pumpkin_hill_scenery_geometry_meshes_55, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_55 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_55.inc"
+    pumpkin_hill_scenery_geometry_object_55_fields_0(&pumpkin_hill_scenery_geometry_object_55_model, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_55 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_55.inc"
+    pumpkin_hill_scenery_object_55_fields_0(&pumpkin_hill_scenery_model_5, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_56 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_56.inc"
+    pumpkin_hill_scenery_object_56_fields_0(&pumpkin_hill_scenery_model_9, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_57 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_57.inc"
+    pumpkin_hill_scenery_object_57_fields_0(&pumpkin_hill_scenery_model_9, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_58 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_58.inc"
+    pumpkin_hill_scenery_object_58_fields_0(&pumpkin_hill_scenery_model_10, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_59 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_59.inc"
+    pumpkin_hill_scenery_object_59_fields_0(&pumpkin_hill_scenery_model_19, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_60 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_60.inc"
+    pumpkin_hill_scenery_object_60_fields_0(&pumpkin_hill_scenery_model_20, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_61 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_61.inc"
+    pumpkin_hill_scenery_object_61_fields_0(&pumpkin_hill_scenery_model_20, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_62 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_62.inc"
+    pumpkin_hill_scenery_object_62_fields_0(&pumpkin_hill_scenery_model_20, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_63 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_63.inc"
+    pumpkin_hill_scenery_object_63_fields_0(&pumpkin_hill_scenery_model_20, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_64 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_64.inc"
+    pumpkin_hill_scenery_object_64_fields_0(&pumpkin_hill_scenery_model_20, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_65 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_65.inc"
+    pumpkin_hill_scenery_object_65_fields_0(&pumpkin_hill_scenery_model_21, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_66 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_66.inc"
+    pumpkin_hill_scenery_object_66_fields_0(&pumpkin_hill_scenery_model_22, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_67 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_67.inc"
+    pumpkin_hill_scenery_object_67_fields_0(&pumpkin_hill_scenery_model_22, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_68 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_68.inc"
+    pumpkin_hill_scenery_object_68_fields_0(&pumpkin_hill_scenery_model_23, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_69 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_69.inc"
+    pumpkin_hill_scenery_object_69_fields_0(&pumpkin_hill_scenery_model_23, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_70 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_70.inc"
+    pumpkin_hill_scenery_object_70_fields_0(&pumpkin_hill_scenery_model_27, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_71 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_71.inc"
+    pumpkin_hill_scenery_object_71_fields_0(&pumpkin_hill_scenery_model_29, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_72 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_72.inc"
+    pumpkin_hill_scenery_object_72_fields_0(&pumpkin_hill_scenery_model_30, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_73 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_73.inc"
+    pumpkin_hill_scenery_object_73_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_74 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_74.inc"
+    pumpkin_hill_scenery_object_74_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_75 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_75.inc"
+    pumpkin_hill_scenery_object_75_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_76 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_76.inc"
+    pumpkin_hill_scenery_object_76_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_77 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_77.inc"
+    pumpkin_hill_scenery_object_77_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_78 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_78.inc"
+    pumpkin_hill_scenery_object_78_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_79 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_79.inc"
+    pumpkin_hill_scenery_object_79_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_80 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_80.inc"
+    pumpkin_hill_scenery_object_80_fields_0(&pumpkin_hill_scenery_model_48, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_81 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_81.inc"
+    pumpkin_hill_scenery_object_81_fields_0(&pumpkin_hill_scenery_model_49, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_82 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_82.inc"
+    pumpkin_hill_scenery_object_82_fields_0(&pumpkin_hill_scenery_model_50, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_83 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_83.inc"
+    pumpkin_hill_scenery_object_83_fields_0(&pumpkin_hill_scenery_model_50, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_84 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_84.inc"
+    pumpkin_hill_scenery_object_84_fields_0(&pumpkin_hill_scenery_model_51, NULL, NULL)
+};
+
+NJS_OBJECT pumpkin_hill_scenery_object_85 = {
+#include "assets/stg05D/pumpkin_hill_scenery_object_85.inc"
+    pumpkin_hill_scenery_object_85_fields_0(&pumpkin_hill_scenery_model_51, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_56 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_56.inc"
+    pumpkin_hill_scenery_geometry_object_56_fields_0(&pumpkin_hill_scenery_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_57 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_57.inc"
+    pumpkin_hill_scenery_geometry_object_57_fields_0(&pumpkin_hill_scenery_geometry_model_6, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_58 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_58.inc"
+    pumpkin_hill_scenery_geometry_object_58_fields_0(&pumpkin_hill_scenery_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_59 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_59.inc"
+    pumpkin_hill_scenery_geometry_object_59_fields_0(&pumpkin_hill_scenery_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_60 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_60.inc"
+    pumpkin_hill_scenery_geometry_object_60_fields_0(&pumpkin_hill_scenery_geometry_model_23, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_61 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_61.inc"
+    pumpkin_hill_scenery_geometry_object_61_fields_0(&pumpkin_hill_scenery_geometry_model_24, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_62 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_62.inc"
+    pumpkin_hill_scenery_geometry_object_62_fields_0(&pumpkin_hill_scenery_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_63 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_63.inc"
+    pumpkin_hill_scenery_geometry_object_63_fields_0(&pumpkin_hill_scenery_geometry_model_32, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_64 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_64.inc"
+    pumpkin_hill_scenery_geometry_object_64_fields_0(&pumpkin_hill_scenery_geometry_model_32, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_65 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_65.inc"
+    pumpkin_hill_scenery_geometry_object_65_fields_0(&pumpkin_hill_scenery_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_66 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_66.inc"
+    pumpkin_hill_scenery_geometry_object_66_fields_0(&pumpkin_hill_scenery_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_67 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_67.inc"
+    pumpkin_hill_scenery_geometry_object_67_fields_0(&pumpkin_hill_scenery_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_68 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_68.inc"
+    pumpkin_hill_scenery_geometry_object_68_fields_0(&pumpkin_hill_scenery_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_69 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_69.inc"
+    pumpkin_hill_scenery_geometry_object_69_fields_0(&pumpkin_hill_scenery_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_70 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_70.inc"
+    pumpkin_hill_scenery_geometry_object_70_fields_0(&pumpkin_hill_scenery_geometry_model_49, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_71 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_71.inc"
+    pumpkin_hill_scenery_geometry_object_71_fields_0(&pumpkin_hill_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_72 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_72.inc"
+    pumpkin_hill_scenery_geometry_object_72_fields_0(&pumpkin_hill_scenery_geometry_model_50, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_73 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_73.inc"
+    pumpkin_hill_scenery_geometry_object_73_fields_0(&pumpkin_hill_scenery_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT pumpkin_hill_scenery_geometry_object_74 = {
+#include "assets/stg05D/pumpkin_hill_scenery_geometry_object_74.inc"
+    pumpkin_hill_scenery_geometry_object_74_fields_0(&pumpkin_hill_scenery_geometry_model_51, NULL, NULL)
+};

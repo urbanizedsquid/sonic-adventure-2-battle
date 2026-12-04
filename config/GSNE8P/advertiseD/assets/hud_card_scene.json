@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_hud_card_scene_card_slot_scene!.data:0x731fc",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_A2_R_f32_f32_f32_f32_f32_f32_f32_f32_E_A2_R_f32_f32_f32_E_s32_f32_E",
+      "name": "ASSET_advertise_hud_card_scene_card_slot_scene"
+    },
+    {
+      "symbol": "advertise_hud_card_scene_positions!.data:0x731f0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_advertise_hud_card_scene_positions"
+    }
+  ]
+}

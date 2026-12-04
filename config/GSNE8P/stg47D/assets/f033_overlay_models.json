@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_f033_overlay_models_model_02_polygon_commands!.data:0x9a8a4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_short_pyramid_2p_f033_overlay_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "hintBoxModelVertices!.data:0x9a8d8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hintBoxModelVertices"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "OpacityChunkOne!.rodata:0x988",
+      "format": "asset:f32",
+      "name": "ASSET_OpacityChunkOne"
+    }
+  ]
+}

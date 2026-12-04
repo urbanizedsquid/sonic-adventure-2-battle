@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_10!.data:0x126cd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_10"
+    },
+    {
+      "symbol": "shared_ginja_geometry_ginja_materials_9!.data:0x126c84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_geometry_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_07_display_list_00!.data:0x126ce0",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_17"
+    },
+    {
+      "symbol": "shared_ginja_mesh_group_07_display_list_01!.data:0x126f80",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_shared_ginja_geometry_display_list_copy_18"
+    },
+    {
+      "symbol": "shared_ginja_geometry_points_7!.data:0x1259c4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_shared_ginja_geometry_points_7"
+    },
+    {
+      "symbol": "shared_ginja_geometry_polygon_list_6!.data:0x127478",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_shared_ginja_geometry_polygon_list_6"
+    },
+    {
+      "symbol": "shared_ginja_geometry_polygon_list_7!.data:0x1277c8",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_shared_ginja_geometry_polygon_list_7"
+    },
+    {
+      "symbol": "shared_ginja_geometry_texcoords_7!.data:0x126804",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_shared_ginja_geometry_texcoords_7"
+    },
+    {
+      "symbol": "shared_ginja_geometry_vectors_7!.data:0x1260e4",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_shared_ginja_geometry_vectors_7"
+    },
+    {
+      "symbol": "shared_ginja_geometry_vertex_commands_5!.data:0x1272d8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_shared_ginja_geometry_vertex_commands_5"
+    },
+    {
+      "symbol": "shared_ginja_geometry_vertex_commands_6!.data:0x127598",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_shared_ginja_geometry_vertex_commands_6"
+    },
+    {
+      "symbol": "shared_ginja_geometry_vertex_commands_7!.data:0x1279fc",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_ginja_geometry_vertex_commands_7"
+    }
+  ]
+}

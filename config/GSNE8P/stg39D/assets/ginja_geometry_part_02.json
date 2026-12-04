@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_2p_flare_size!.data:0x471f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_471F8"
+    },
+    {
+      "symbol": "mission_street_2p_flare_rotation_scale!.data:0x47200",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_39_data_47200"
+    },
+    {
+      "symbol": "mission_2p_catalog_texture_list_unsigned_word!.data:0x471fc",
+      "format": "asset:u32",
+      "name": "ASSET_mission_2p_catalog_texture_list_unsigned_word"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_miu_ig011_ig014_models_collision_shapes!.data:0x45858",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_prison_lane_miu_ig011_ig014_models_collision_shapes"
+    },
+    {
+      "symbol": "prison_lane_miu_ig011_ig014_models_signed_words!.data:0x45854",
+      "format": "asset:s32",
+      "name": "ASSET_prison_lane_miu_ig011_ig014_models_signed_words"
+    },
+    {
+      "symbol": "prison_lane_miu_ig011_ig014_models_chunk_object_1_model_polygon_list!.data:0x44ef4",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_prison_lane_miu_ig011_ig014_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_miu_ig011_ig014_models_chunk_object_2_model_polygon_list!.data:0x451b0",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_prison_lane_miu_ig011_ig014_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_miu_ig011_ig014_models_vertex_list_1!.data:0x44fd4",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_prison_lane_miu_ig011_ig014_models_vertex_list_1"
+    },
+    {
+      "symbol": "prison_lane_miu_ig011_ig014_models_vertex_list_2!.data:0x45460",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_prison_lane_miu_ig011_ig014_models_vertex_list_2"
+    }
+  ]
+}

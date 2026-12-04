@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "hotShotAircraftPitchToVolume!.rodata:0x1ff8",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_83_rodata_1FF8"
+    },
+    {
+      "symbol": "hotShotAircraftVolumeFadeStep!.rodata:0x1ffc",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_83_rodata_1FFC"
+    },
+    {
+      "symbol": "hotShotAircraftSoundFadeStopThreshold!.rodata:0x2000",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_83_rodata_2000"
+    }
+  ]
+}

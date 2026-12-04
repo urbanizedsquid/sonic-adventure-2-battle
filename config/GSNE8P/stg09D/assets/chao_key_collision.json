@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chaoKeyCollectTaskName!.data:0x50a88",
+      "format": "asset:u8:12",
+      "name": "ASSET_chaoKeyCollectTaskName"
+    },
+    {
+      "symbol": "chaoKeyPickupTaskName!.data:0x50a94",
+      "format": "asset:u8:18",
+      "name": "ASSET_chaoKeyPickupTaskName"
+    }
+  ]
+}

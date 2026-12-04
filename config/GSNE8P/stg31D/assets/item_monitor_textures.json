@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "GreenHillItemMonitorTexturesSignedShortValues!.data:0x96f2c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_GreenHillItemMonitorTexturesSignedShortValues"
+    },
+    {
+      "symbol": "GreenHillItemMonitorTexturesVertices!.data:0x96fc4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_GreenHillItemMonitorTexturesVertices"
+    }
+  ]
+}

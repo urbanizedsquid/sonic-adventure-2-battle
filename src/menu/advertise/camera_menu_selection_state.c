@@ -1,0 +1,3 @@
+#include <include/menu/advertise/camera_menu_private.h>
+
+CameraMenuState advertise_camera_menu_selection_state_camera_menu_state;

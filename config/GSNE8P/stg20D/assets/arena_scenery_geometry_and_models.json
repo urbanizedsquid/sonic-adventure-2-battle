@@ -1,0 +1,309 @@
+{
+  "members": [
+    {
+      "symbol": "ewvstw_arena_scenery_and_models_float_value!.data:0x30f58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_30F58"
+    },
+    {
+      "symbol": "tails_vs_eggman_1_breakaway_floor_tilt_scale!.data:0x30f5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_30F5C"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_collision_shapes_1!.data:0x2fad4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_collision_shapes_2!.data:0x30e98",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_collision_shapes_3!.data:0x30ef8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_3"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_collision_shapes_4!.data:0x30f28",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_collision_shapes_4"
+    },
+    {
+      "symbol": "tails_vs_eggman_1_rolling_fixture_tilt_scale!.data:0x2fb08",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_2FB08"
+    },
+    {
+      "symbol": "tails_vs_eggman_1_rolling_fixture_acceleration!.data:0x2fb04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_20_data_2FB04"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_1!.data:0x2f794",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_10!.data:0x30c50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_10"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_11!.data:0x30ca0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_11"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_12!.data:0x30ca8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_12"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_13!.data:0x310a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_13"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_14!.data:0x313fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_14"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_15!.data:0x3144c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_15"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_2!.data:0x2f7e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_3!.data:0x2f7ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_3"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_4!.data:0x2f7f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_4"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_5!.data:0x2f9e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_5"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_6!.data:0x302f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_6"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_7!.data:0x30344",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_7"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_8!.data:0x3067c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_8"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_materials_9!.data:0x306cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_materials_9"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_1_1_display_list!.data:0x2f000",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_3_1_display_list!.data:0x2fa40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_1_display_list!.data:0x306e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_2_display_list!.data:0x30700",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_7_1_display_list!.data:0x31100",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_1_display_list!.data:0x31460",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_2_display_list!.data:0x314c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model_vertex_arrays_2_components!.data:0x305fc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model_vertex_arrays_2_components!.data:0x31018",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_materials!.data:0x3155c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_materials"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_object_model_meshes_1_indices!.data:0x31570",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_points_3!.data:0x3059c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_points_3"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_points_5!.data:0x30fac",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_points_5"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_points_7!.data:0x315bc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_points_7"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_textures_3!.data:0x3061c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_3"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_textures_5!.data:0x3103c",
+      "format": "asset:NJS_TEX:9",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_5"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_vectors!.data:0x3161c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_vectors"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_1_display_list!.data:0x2f800",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_2_display_list!.data:0x2f820",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_3_display_list!.data:0x2f900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_4_display_list!.data:0x2f960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_1_display_list!.data:0x30360",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_2_display_list!.data:0x30380",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_1_display_list!.data:0x30cc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_2_display_list!.data:0x30d20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_3_display_list!.data:0x30d80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_meshes_6_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x2f494",
+      "format": "asset:Uint32:86",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model_vertex_arrays_2_components!.data:0x2ffe0",
+      "format": "asset:Uint32:87",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model_vertex_arrays_2_components!.data:0x30a30",
+      "format": "asset:Uint32:55",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model_vertex_arrays_2_components!.data:0x312dc",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_points_1!.data:0x2f08c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_points_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_points_2!.data:0x2fbcc",
+      "format": "asset:NJS_POINT3:87",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_points_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_points_4!.data:0x3079c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_points_4"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_points_6!.data:0x3118c",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_points_6"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_textures_1!.data:0x2f5ec",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_textures_2!.data:0x3013c",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_textures_4!.data:0x30b0c",
+      "format": "asset:NJS_TEX:65",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_4"
+    },
+    {
+      "symbol": "eggman_tails_arena_scenery_geometry_and_models_textures_6!.data:0x3134c",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_eggman_tails_arena_scenery_geometry_and_models_textures_6"
+    }
+  ]
+}

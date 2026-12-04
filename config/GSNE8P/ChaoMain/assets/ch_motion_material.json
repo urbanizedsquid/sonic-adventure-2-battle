@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "alMaterialKindWhite!.rodata:0x9938",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alMaterialKindWhite"
+    },
+    {
+      "symbol": "alMaterialOverrideWhite!.rodata:0x993c",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alMaterialOverrideWhite"
+    }
+  ]
+}

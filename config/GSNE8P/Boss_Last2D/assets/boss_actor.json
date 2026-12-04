@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast2BossActorFloatConstant_01!.rodata:0x16c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_01"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_02!.rodata:0x184",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_02"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_03!.rodata:0x194",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_03"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_04!.rodata:0x198",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_04"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_05!.rodata:0x19c",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_05"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_06!.rodata:0x1a0",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_06"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_07!.rodata:0x1a4",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_07"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_08!.rodata:0x1b4",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_08"
+    },
+    {
+      "symbol": "BossLast2BossActorFloatConstant_09!.rodata:0x1c4",
+      "format": "asset:f32",
+      "name": "ASSET_BossLast2BossActorFloatConstant_09"
+    },
+    {
+      "symbol": "BossLast2BossActorPositions!.rodata:0x1b8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_BossLast2BossActorPositions"
+    },
+    {
+      "symbol": "BossLast2BossActorVectors_01!.rodata:0x160",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2BossActorVectors_01"
+    },
+    {
+      "symbol": "BossLast2BossActorVectors_02!.rodata:0x178",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2BossActorVectors_02"
+    },
+    {
+      "symbol": "BossLast2BossActorVectors_03!.rodata:0x188",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2BossActorVectors_03"
+    },
+    {
+      "symbol": "BossLast2BossActorVectors_04!.rodata:0x1a8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast2BossActorVectors_04"
+    }
+  ]
+}

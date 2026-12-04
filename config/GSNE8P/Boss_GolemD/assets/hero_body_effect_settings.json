@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "golemSpringPrimaryCollisionExtentA!.data:0x278",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_278"
+    },
+    {
+      "symbol": "golemSpringPrimaryCollisionExtentB!.data:0x27c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_27C"
+    },
+    {
+      "symbol": "golemSpringSecondaryCollisionCenterY!.data:0x280",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_280"
+    },
+    {
+      "symbol": "golemSpringPrimaryCollisionCenterY!.data:0x274",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_274"
+    },
+    {
+      "symbol": "golemFirstArmBaseCollisionOffsetX!.data:0x1e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_1E8"
+    },
+    {
+      "symbol": "golemFirstArmWindupCollisionOffsetX!.data:0x1f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_1F8"
+    },
+    {
+      "symbol": "golemFirstArmSwingCollisionOffsetX!.data:0x208",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_208"
+    },
+    {
+      "symbol": "golemFirstArmWindupCollisionExtentB!.data:0x204",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_204"
+    },
+    {
+      "symbol": "golemFirstArmSwingCollisionExtentA!.data:0x210",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_210"
+    },
+    {
+      "symbol": "golemFirstArmWindupCollisionExtentA!.data:0x200",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_200"
+    },
+    {
+      "symbol": "golemFirstArmSwingCollisionExtentB!.data:0x214",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_214"
+    },
+    {
+      "symbol": "golemFirstArmBaseCollisionOffsetY!.data:0x1ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_1EC"
+    },
+    {
+      "symbol": "golemFirstArmSwingCollisionOffsetY!.data:0x20c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_20C"
+    },
+    {
+      "symbol": "golemFirstArmWindupCollisionOffsetY!.data:0x1fc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_1FC"
+    },
+    {
+      "symbol": "golemCenterImpactJointOffsetZ!.data:0x264",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_264"
+    },
+    {
+      "symbol": "golemCenterImpactJointOffsetY!.data:0x260",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_260"
+    },
+    {
+      "symbol": "golemSecondArmWindupCollisionExtentB!.data:0x240",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_240"
+    },
+    {
+      "symbol": "golemSecondArmSwingCollisionExtentA!.data:0x24c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_24C"
+    },
+    {
+      "symbol": "golemSecondArmWindupCollisionExtentA!.data:0x23c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_23C"
+    },
+    {
+      "symbol": "golemSecondArmSwingCollisionExtentB!.data:0x250",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_250"
+    },
+    {
+      "symbol": "golemSecondArmBaseCollisionOffsetX!.data:0x224",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_224"
+    },
+    {
+      "symbol": "golemSecondArmWindupCollisionOffsetX!.data:0x234",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_234"
+    },
+    {
+      "symbol": "golemSecondArmSwingCollisionOffsetX!.data:0x244",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_244"
+    },
+    {
+      "symbol": "golemSecondArmBaseCollisionOffsetY!.data:0x228",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_228"
+    },
+    {
+      "symbol": "golemSecondArmSwingCollisionOffsetY!.data:0x248",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_248"
+    },
+    {
+      "symbol": "golemSecondArmWindupCollisionOffsetY!.data:0x238",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_238"
+    },
+    {
+      "symbol": "golemSpringCollisionOffsetZ!.data:0x270",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_270"
+    },
+    {
+      "symbol": "golemSpringCollisionOffsetY!.data:0x26c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_26C"
+    },
+    {
+      "symbol": "egg_golem_hero_body_effect_settings_collision_shapes_1!.data:0x284",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_egg_golem_hero_body_effect_settings_collision_shapes_1"
+    },
+    {
+      "symbol": "egg_golem_hero_body_effect_settings_collision_shapes_2!.data:0x2e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_egg_golem_hero_body_effect_settings_collision_shapes_2"
+    },
+    {
+      "symbol": "golemFirstArmBaseCollisionExtentB!.data:0x1f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_1F4"
+    },
+    {
+      "symbol": "golemSecondArmBaseCollisionExtentB!.data:0x230",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_230"
+    },
+    {
+      "symbol": "golemFirstArmBaseCollisionExtentA!.data:0x1f0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_1F0"
+    },
+    {
+      "symbol": "golemSecondArmBaseCollisionExtentA!.data:0x22c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_22C"
+    },
+    {
+      "symbol": "golemAttackCollisionExtentA!.data:0x268",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_268"
+    },
+    {
+      "symbol": "egg_golem_hero_body_effect_settings_points_1!.data:0x218",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_egg_golem_hero_body_effect_settings_points_1"
+    },
+    {
+      "symbol": "egg_golem_hero_body_effect_settings_points_2!.data:0x254",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_egg_golem_hero_body_effect_settings_points_2"
+    }
+  ]
+}

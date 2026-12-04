@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alo_minimal_capture_effect_exec_origin!.rodata:0x8ba0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_alo_minimal_capture_effect_exec_origin"
+    }
+  ]
+}

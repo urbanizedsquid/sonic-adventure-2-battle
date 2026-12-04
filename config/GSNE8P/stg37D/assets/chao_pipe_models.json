@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "pipe_colli_info!.data:0x9fdf4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pipe_colli_info"
+    },
+    {
+      "symbol": "pipe_src_point!.data:0x9fde0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_pipe_src_point"
+    },
+    {
+      "symbol": "shared_chao_pipe_models_signed_halfwords_2!.data:0x9f368",
+      "format": "asset:Sint16:554",
+      "name": "ASSET_shared_chao_pipe_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "pipe_model_vertices!.data:0x9f7bc",
+      "format": "asset:CnkNormalStream64",
+      "name": "ASSET_lbl_10_data_160D9C"
+    }
+  ]
+}

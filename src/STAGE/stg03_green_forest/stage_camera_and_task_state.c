@@ -1,0 +1,14 @@
+#include <samt/core.h>
+#include <samt/ninja/njcommon.h>
+#include <samt/sonic/task.h>
+
+struct _OBJ_EDITTABLE;
+
+task *green_forest_stage_camera_and_task_state_task_2;
+task *green_forest_stage_camera_and_task_state_task_1;
+struct _OBJ_EDITTABLE *green_forest_stage_camera_and_task_state_word_state;
+s32 green_forest_stage_camera_and_task_state_signed_words;
+f32 green_forest_stage_camera_and_task_state_float_values_3;
+f32 green_forest_stage_camera_and_task_state_float_values_2;
+f32 green_forest_stage_camera_and_task_state_float_values_1[2];
+NJS_POINT3 green_forest_stage_camera_and_task_state_points[2];

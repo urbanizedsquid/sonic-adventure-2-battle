@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "SrCopylightTextureName!.data:0x558",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrCopylightTextureName"
+    },
+    {
+      "symbol": "SrLogo10thTextureName!.data:0x578",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrLogo10thTextureName"
+    },
+    {
+      "symbol": "SrLogoAdxTextureName!.data:0x598",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrLogoAdxTextureName"
+    },
+    {
+      "symbol": "SrLogoS78TextureName!.data:0x5b8",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrLogoS78TextureName"
+    },
+    {
+      "symbol": "SrLogoSoapTextureName!.data:0x5d8",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrLogoSoapTextureName"
+    },
+    {
+      "symbol": "SrLogoSofdecTextureName!.data:0x5f8",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrLogoSofdecTextureName"
+    },
+    {
+      "symbol": "SrMojiAllTextureName!.data:0x618",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrMojiAllTextureName"
+    },
+    {
+      "symbol": "SrSegalogoTextureName!.data:0x638",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrSegalogoTextureName"
+    },
+    {
+      "symbol": "SrTeamlogoTextureName!.data:0x658",
+      "format": "asset:u8:29",
+      "name": "ASSET_SrTeamlogoTextureName"
+    },
+    {
+      "symbol": "staffRollSpriteFrames!.data:0x6ec",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:117",
+      "name": "ASSET_staffRollSpriteFrames"
+    }
+  ]
+}

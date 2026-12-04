@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_01!.data:0x1f00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_01"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_02!.data:0x1f20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_02"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_03!.data:0x1f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_03"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_04!.data:0x1f80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_04"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_05!.data:0x1fa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_05"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_06!.data:0x1fe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_06"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_07!.data:0x2020",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_07"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_ginja_materials_07!.data:0x20b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_ginja_materials_07"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_byte_stream_08!.data:0x2100",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_byte_stream_08"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_ninja_materials!.data:0x218c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_ninja_materials"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_02_model_mesh_sets_polygon_indices!.data:0x21a0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_02_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_points_02!.data:0x21d8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_points_02"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_additional_scene_vectors_02!.data:0x2238",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_iron_gate_2p_miu_additional_scene_vectors_02"
+    }
+  ]
+}

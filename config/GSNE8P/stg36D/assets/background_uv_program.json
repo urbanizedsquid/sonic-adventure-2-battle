@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_background_uv_program_background_uv_program4!.data:0x3f76c",
+      "format": "asset:Fields_R_s16_s16_A4_R_s16_s16_A4_A2_s16_E_E",
+      "name": "ASSET_cannons_core_tails_background_uv_program_background_uv_program4"
+    }
+  ]
+}

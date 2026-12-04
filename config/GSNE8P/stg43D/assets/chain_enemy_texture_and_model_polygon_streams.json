@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_chain_enemy_object_model_vertex_stream!.data:0xb0b58",
+      "format": "asset:Fields_R_R_u32_u16_u16_A36_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_texture_and_model_polygon_streams_vertex"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_model_trio_01_model_polygons!.data:0xb0f14",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_cosmic_wall_chain_enemy_model_trio_01_model_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_chain_enemy_object_model_polygon_stream!.data:0xb08f0",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_chain_enemy_texture_and_model_polygon_streams"
+    }
+  ]
+}

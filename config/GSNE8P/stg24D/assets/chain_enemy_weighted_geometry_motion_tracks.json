@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_9!.data:0xd7140",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_models"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_19_child_5_model_vertex_list!.data:0xd59e0",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_vertex_stream"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_19_child_4_model_vertex_list!.data:0xd5d54",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_vertex_stream_02"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_19_child_3_model_vertex_list!.data:0xd61a8",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_vertex_stream_03"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_19_child_model_vertex_list!.data:0xd65c4",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_vertex_stream_04"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_8_model_vertex_list!.data:0xd717c",
+      "format": "asset:Fields_R_u32_u16_u16_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u16_u16_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_vertex_stream_05"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_8_model_polygon_list!.data:0xd7178",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_polygon"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_10!.data:0xd6808",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_chain_enemy_signed_halfword_10"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_motion_angle_keys_06!.data:0xd6f6c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_motion"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_motion_angle_keys_01!.data:0xd6bac",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_motion_02"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_motion_angle_keys_02!.data:0xd6c6c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_motion_03"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_motion_angle_keys_03!.data:0xd6d2c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_motion_04"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_motion_angle_keys_04!.data:0xd6dec",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_motion_05"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_motion_angle_keys_05!.data:0xd6eac",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_weighted_geometry_motion_tracks_motion_06"
+    }
+  ]
+}

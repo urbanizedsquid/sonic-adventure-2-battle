@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_polygons_01!.data:0x7094c",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_polygons_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_polygons_02!.data:0x71120",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_polygons_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_polygons_03!.data:0x71a80",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_polygons_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_polygons_04!.data:0x720a4",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_polygons_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_polygons_05!.data:0x722ec",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_polygons_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_vertices_01!.data:0x70cbc",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_vertices_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_vertices_02!.data:0x714fc",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_vertices_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_vertices_03!.data:0x71ce8",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_vertices_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_vertices_04!.data:0x72188",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_vertices_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_scene_vertices_05!.data:0x72714",
+      "format": "asset:CnkNormalStream68",
+      "name": "ASSET_cosmic_wall_2p_chunk_scene_vertices_05"
+    }
+  ]
+}

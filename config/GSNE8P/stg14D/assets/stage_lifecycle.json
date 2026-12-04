@@ -1,0 +1,394 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_bg_exec_text!.data:0xc1b38",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_bg_exec_text"
+    },
+    {
+      "symbol": "radical_highway_bgm_start_text!.data:0xc1b10",
+      "format": "asset:u8:9",
+      "name": "ASSET_radical_highway_bgm_start_text"
+    },
+    {
+      "symbol": "radical_highway_btl_rh_adx_filename!.data:0xc1b68",
+      "format": "asset:u8:11",
+      "name": "ASSET_radical_highway_btl_rh_adx_filename"
+    },
+    {
+      "symbol": "radical_highway_highway_bmp_text!.data:0xc1af4",
+      "format": "asset:u8:12",
+      "name": "ASSET_radical_highway_highway_bmp_text"
+    },
+    {
+      "symbol": "radical_highway_mh0014_label!.data:0xc1b50",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_mh0014_label"
+    },
+    {
+      "symbol": "radical_highway_r_hwy_adx_filename!.data:0xc1b1c",
+      "format": "asset:u8:10",
+      "name": "ASSET_radical_highway_r_hwy_adx_filename"
+    },
+    {
+      "symbol": "radical_highway_se_ac_rh_mlt_text!.data:0xc1b58",
+      "format": "asset:u8:13",
+      "name": "ASSET_radical_highway_se_ac_rh_mlt_text"
+    },
+    {
+      "symbol": "radical_highway_stage_lifecycle_land_palette_row_records!.data:0xc1a94",
+      "format": "asset:Fields_R_u32_u32_E:9",
+      "name": "ASSET_radical_highway_stage_lifecycle_land_palette_row_records"
+    },
+    {
+      "symbol": "radical_highway_stage_lighting_2!.data:0xc1a3c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_radical_highway_stage_lighting_2"
+    },
+    {
+      "symbol": "radical_highway_stg14_fog_bin_filename!.data:0xc1b40",
+      "format": "asset:u8:14",
+      "name": "ASSET_radical_highway_stg14_fog_bin_filename"
+    },
+    {
+      "symbol": "radical_highway_stg14_light_bin_filename!.data:0xc1b00",
+      "format": "asset:u8:16",
+      "name": "ASSET_radical_highway_stg14_light_bin_filename"
+    },
+    {
+      "symbol": "radical_highway_t9_shado_adx_filename!.data:0xc1b28",
+      "format": "asset:u8:13",
+      "name": "ASSET_radical_highway_t9_shado_adx_filename"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_1!.data:0xc0820",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_1"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_10!.data:0xc1284",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_10"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_11!.data:0xc13b0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_11"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_12!.data:0xc14a8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_12"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_13!.data:0xc15a0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_13"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_14!.data:0xc16cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_14"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_15!.data:0xc17c4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_15"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_16!.data:0xc18bc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_16"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_2!.data:0xc0984",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_2"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_3!.data:0xc0a7c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_3"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_4!.data:0xc0bdc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_4"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_5!.data:0xc0d40",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_5"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_6!.data:0xc0e38",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_6"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_7!.data:0xc0f30",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_7"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_8!.data:0xc1028",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_8"
+    },
+    {
+      "symbol": "radical_highway_stage_ninja_materials_9!.data:0xc118c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_radical_highway_stage_ninja_materials_9"
+    },
+    {
+      "symbol": "radical_highway_stage_points_10!.data:0xc11c4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_10"
+    },
+    {
+      "symbol": "radical_highway_stage_points_11!.data:0xc12c0",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_radical_highway_stage_points_11"
+    },
+    {
+      "symbol": "radical_highway_stage_points_12!.data:0xc13e8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_12"
+    },
+    {
+      "symbol": "radical_highway_stage_points_13!.data:0xc14e0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_13"
+    },
+    {
+      "symbol": "radical_highway_stage_points_14!.data:0xc15dc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_radical_highway_stage_points_14"
+    },
+    {
+      "symbol": "radical_highway_stage_points_15!.data:0xc1704",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_15"
+    },
+    {
+      "symbol": "radical_highway_stage_points_16!.data:0xc17fc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_16"
+    },
+    {
+      "symbol": "radical_highway_stage_points_17!.data:0xc18f4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_17"
+    },
+    {
+      "symbol": "radical_highway_stage_points_18!.data:0xc1adc",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_radical_highway_stage_points_18"
+    },
+    {
+      "symbol": "radical_highway_stage_points_19!.data:0xc1ae8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_radical_highway_stage_points_19"
+    },
+    {
+      "symbol": "radical_highway_stage_points_2!.data:0xc0864",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_stage_points_2"
+    },
+    {
+      "symbol": "radical_highway_stage_points_3!.data:0xc09bc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_3"
+    },
+    {
+      "symbol": "radical_highway_stage_points_4!.data:0xc0abc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_stage_points_4"
+    },
+    {
+      "symbol": "radical_highway_stage_points_5!.data:0xc0c20",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_stage_points_5"
+    },
+    {
+      "symbol": "radical_highway_stage_points_6!.data:0xc0d78",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_6"
+    },
+    {
+      "symbol": "radical_highway_stage_points_7!.data:0xc0e70",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_7"
+    },
+    {
+      "symbol": "radical_highway_stage_points_8!.data:0xc0f68",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_radical_highway_stage_points_8"
+    },
+    {
+      "symbol": "radical_highway_stage_points_9!.data:0xc106c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_radical_highway_stage_points_9"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_1!.data:0xc0834",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_1"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_10!.data:0xc1298",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_10"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_11!.data:0xc13c4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_11"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_12!.data:0xc14bc",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_12"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_13!.data:0xc15b4",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_13"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_14!.data:0xc16e0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_14"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_15!.data:0xc17d8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_15"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_16!.data:0xc18d0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_16"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_2!.data:0xc0998",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_2"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_3!.data:0xc0a90",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_3"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_4!.data:0xc0bf0",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_4"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_5!.data:0xc0d54",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_5"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_6!.data:0xc0e4c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_6"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_7!.data:0xc0f44",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_7"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_8!.data:0xc103c",
+      "format": "asset:Sint16:12",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_8"
+    },
+    {
+      "symbol": "radical_highway_stage_resource_signed_halfwords_bank_9!.data:0xc11a0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_radical_highway_stage_resource_signed_halfwords_bank_9"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_1!.data:0xc08c4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_radical_highway_stage_vectors_1"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_10!.data:0xc1308",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_radical_highway_stage_vectors_10"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_11!.data:0xc1418",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_11"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_12!.data:0xc1510",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_12"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_13!.data:0xc1624",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_radical_highway_stage_vectors_13"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_14!.data:0xc1734",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_14"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_15!.data:0xc182c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_15"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_16!.data:0xc1924",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_16"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_2!.data:0xc09ec",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_2"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_3!.data:0xc0b1c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_radical_highway_stage_vectors_3"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_4!.data:0xc0c80",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_radical_highway_stage_vectors_4"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_5!.data:0xc0da8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_5"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_6!.data:0xc0ea0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_6"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_7!.data:0xc0f98",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_7"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_8!.data:0xc10cc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_radical_highway_stage_vectors_8"
+    },
+    {
+      "symbol": "radical_highway_stage_vectors_9!.data:0xc11f4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_radical_highway_stage_vectors_9"
+    }
+  ]
+}

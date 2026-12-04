@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_water_plant_phase_decrement!.data:0x2a290",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_2A290"
+    },
+    {
+      "symbol": "aquatic_mine_water_plant_phase_increment!.data:0x2a28c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_2A28C"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_shape_motion_points_1!.data:0x298c0",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_aquatic_mine_scenery_shape_motion_points_1"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_shape_motion_points_2!.data:0x29bf0",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_aquatic_mine_scenery_shape_motion_points_2"
+    },
+    {
+      "symbol": "aquatic_mine_scenery_shape_motion_points_3!.data:0x29f20",
+      "format": "asset:NJS_POINT3:68",
+      "name": "ASSET_aquatic_mine_scenery_shape_motion_points_3"
+    }
+  ]
+}

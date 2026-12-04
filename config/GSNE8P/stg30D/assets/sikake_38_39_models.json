@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_sikake_38_39_models_points!.data:0xc3ac0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_sikake_38_39_models_points"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_vectors!.data:0xc3b20",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_rush_sikake_38_39_models_vectors"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_texcoords!.data:0xc3b80",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_final_rush_sikake_38_39_models_texcoords"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_ginja_materials_01!.data:0xc3c10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_sikake_38_39_models_ginja_materials_01"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_ginja_materials_02!.data:0xc3c60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_sikake_38_39_models_ginja_materials_02"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_byte_stream_01!.data:0xc3c80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_final_rush_sikake_38_39_models_byte_stream_01"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_byte_stream_02!.data:0xc3ca0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_sikake_38_39_models_byte_stream_02"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_polygon_list_01!.data:0xc3d64",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_30_data_C3D64"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_vertex_commands_01!.data:0xc3dfc",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_final_rush_sikake_38_39_models_vertex_commands_01"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_polygon_list_02!.data:0xc3ef4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_30_data_C3EF4"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_vertex_commands_02!.data:0xc3f28",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_final_rush_sikake_38_39_models_vertex_commands_02"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_polygon_list_03!.data:0xc3fc0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_30_data_C3FC0"
+    },
+    {
+      "symbol": "final_rush_sikake_38_39_models_vertex_commands_03!.data:0xc3ff4",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_final_rush_sikake_38_39_models_vertex_commands_03"
+    }
+  ]
+}

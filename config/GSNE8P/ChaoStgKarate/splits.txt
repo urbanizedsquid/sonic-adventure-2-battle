@@ -1,0 +1,130 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+
+
+
+chao/karate/al_karate_module.c:
+	.text start:0x00000000 end:0x00000078
+	.data       start:0x00000000 end:0x00000B36 align:8
+
+chao/karate/al_karate_scene_control.c:
+	.text       start:0x00000078 end:0x000005FC
+	.data       start:0x00000B38 end:0x00000C52 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+	.rodata     start:0x00000000 end:0x00000010 align:8
+
+
+
+chao/karate/al_karate_hud.c:
+	.text       start:0x000005FC end:0x00003E3C
+	.rodata     start:0x00000010 end:0x00000230
+	.data       start:0x00000C58 end:0x00001008
+
+chao/karate/al_karate_menu_controller.c:
+	.text       start:0x00003E3C end:0x00005020
+	.rodata     start:0x00000230 end:0x00000268 align:8
+	.bss        start:0x00000008 end:0x00000010 align:8
+
+
+chao/karate/al_karate_competitor_setup.c:
+	.text       start:0x00005020 end:0x000053D8
+	.rodata     start:0x00000268 end:0x00000278
+	.data       start:0x00001008 end:0x000018A0 align:8
+	.bss        start:0x00000010 end:0x00000014 align:8
+
+chao/karate/al_karate_records.c:
+	.text       start:0x000053D8 end:0x00006318
+	.data       start:0x000018A0 end:0x0000196C align:8
+	.rodata     start:0x00000278 end:0x00000298 align:8
+
+
+
+chao/karate/al_karate_hint.c:
+	.text       start:0x00006318 end:0x0000A600
+	.rodata     start:0x00000298 end:0x00000380 align:8
+	.data       start:0x00001970 end:0x00001DA0 align:8
+	.bss        start:0x00000018 end:0x0000001A align:8
+
+
+
+chao/karate/al_karate_camera_update.c:
+	.text       start:0x0000A600 end:0x0000BDBC
+	.rodata     start:0x00000380 end:0x000003D0 align:8
+	.data       start:0x00016690 end:0x000167DD align:8
+
+
+
+chao/karate/al_karate_chao.c:
+	.text       start:0x0000BDBC end:0x0001245C
+	.rodata     start:0x000003D0 end:0x000004DC align:8
+	.data       start:0x000167E0 end:0x00017387 align:8
+
+
+chao/karate/al_karate_arena_scenery.c:
+	.text       start:0x0001245C end:0x000129D8
+	.rodata     start:0x000004E0 end:0x00000508
+	.data       start:0x00017388 end:0x000173F8 align:8
+
+chao/karate/al_karate_referee.c:
+	.text       start:0x000129D8 end:0x000130EC
+	.rodata     start:0x00000508 end:0x000005DC align:8
+	.data       start:0x000173F8 end:0x00017444 align:8
+
+
+chao/karate/al_karate_competitor_comparison.c:
+	.text       start:0x000130EC end:0x000134B8
+	.rodata     start:0x000005E0 end:0x000005E8
+
+chao/karate/al_karate_competitor_center.c:
+	.text       start:0x000134B8 end:0x00013598
+	.rodata     start:0x000005E8 end:0x000005EC
+
+chao/karate/al_karate_text_bank.c:
+	.text       start:0x00013598 end:0x000138C4
+
+
+
+chao/karate/al_karate_messages.c:
+	.text       start:0x000138C4 end:0x00013DD4
+	.rodata     start:0x000005F0 end:0x000005F8
+	.data       start:0x00067D58 end:0x00067FC8 align:8
+	.bss        start:0x00000020 end:0x00000030 align:8
+
+
+chao/karate/al_karate_emblem.c:
+	.text       start:0x00013DD4 end:0x00014784
+	.rodata     start:0x000005F8 end:0x0000063C align:8
+	.data       start:0x00067FC8 end:0x0006BD84 align:8
+	.bss        start:0x00000030 end:0x00000094 align:8
+
+
+chao/karate/al_stage_messages.c:
+	.text       start:0x00014784 end:0x00014840
+	.data       start:0x0006BD88 end:0x00093C64 align:8
+
+chao/karate/al_karate_spark_particle_settings.c:
+	.text       start:0x00014840 end:0x00014B4C
+	.rodata     start:0x00000640 end:0x00000668
+	.data       start:0x00093C68 end:0x00093CF8 align:8
+
+
+ChaoStgKarate/collision_callbacks.c:
+	.text       start:0x00014B4C end:0x00014E40
+	.rodata     start:0x00000668 end:0x0000066C
+	.data       start:0x00093CF8 end:0x00093DB8 align:8
+
+
+
+chao/karate/al_karate_land.c:
+	.data       start:0x00017460 end:0x00067D54 align:32
+
+chao/karate/al_karate_match_models.c:
+	.data       start:0x00001DA0 end:0x00016690 align:8

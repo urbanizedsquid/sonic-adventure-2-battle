@@ -1,0 +1,409 @@
+{
+  "members": [
+    {
+      "symbol": "shared_goal_ring_collision_shapes_copy!.data:0x167188",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_goal_ring_collision_shapes_copy"
+    },
+    {
+      "symbol": "GoalRingTrailScale!.data:0x1671f0",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_1"
+    },
+    {
+      "symbol": "GoalRingParticleSpeed!.data:0x1671f4",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_2"
+    },
+    {
+      "symbol": "GoalRingParticleRise!.data:0x1671f8",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_3"
+    },
+    {
+      "symbol": "GoalRingRiseStep!.data:0x167204",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_4"
+    },
+    {
+      "symbol": "GoalRingIdleAnimationStep!.data:0x167208",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_5"
+    },
+    {
+      "symbol": "GoalRingActiveAnimationStep!.data:0x16720c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_goal_ring_float_values_6"
+    },
+    {
+      "symbol": "GoalRingIdleRotationStep!.data:0x1671e8",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_1"
+    },
+    {
+      "symbol": "GoalRingActiveRotationStep!.data:0x1671ec",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_2"
+    },
+    {
+      "symbol": "GoalRingPulseOnFrames!.data:0x1671fc",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_3"
+    },
+    {
+      "symbol": "GoalRingPulsePeriod!.data:0x167200",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_4"
+    },
+    {
+      "symbol": "GoalRingCallbackAngle!.data:0x16724c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_goal_ring_unsigned_words_5"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_06_model_polygons!.data:0x1639e4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_06_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_06_vertices!.data:0x163a18",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_06_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_07_model_polygons!.data:0x163ad4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_07_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_07_vertices!.data:0x163b08",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_07_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_13_model_polygons!.data:0x1658e4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_13_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_14_model_polygons!.data:0x1659d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_14_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_15_vertices!.data:0x165918",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_15_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_16_vertices!.data:0x165a08",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_16_vertices"
+    },
+    {
+      "symbol": "GoalRingTrailPointA!.data:0x167210",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_1"
+    },
+    {
+      "symbol": "GoalRingTrailPointB!.data:0x16721c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_2"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionA!.data:0x167228",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_3"
+    },
+    {
+      "symbol": "GoalRingTrailDirectionB!.data:0x167234",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_4"
+    },
+    {
+      "symbol": "GoalRingCallbackPoint!.data:0x167240",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_5"
+    },
+    {
+      "symbol": "GoalRingRoundShadowScale!.data:0x167250",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_6"
+    },
+    {
+      "symbol": "GoalRingAnimatedShadowScale!.data:0x16725c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_goal_ring_vectors_7"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_01_model_polygons!.data:0x162c94",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_01_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_01_vertices!.data:0x162d9c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_01_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_02_model_polygons!.data:0x162f78",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_02_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_02_vertices!.data:0x163078",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_02_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_03_model_polygons!.data:0x163224",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_03_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_03_vertices!.data:0x163330",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_03_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_04_model_polygons!.data:0x1634dc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_04_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_04_vertices!.data:0x16359c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_04_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_05_model_polygons!.data:0x163700",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_05_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_05_vertices!.data:0x163808",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_05_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_08_model_polygons!.data:0x164b94",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_08_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_08_vertices!.data:0x163e74",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_08_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_09_model_polygons!.data:0x164e78",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_09_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_09_vertices!.data:0x1643ec",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_09_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_10_model_polygons!.data:0x165124",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_10_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_10_vertices!.data:0x164c9c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_10_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_11_model_polygons!.data:0x1653dc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_11_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_11_vertices!.data:0x164f78",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_11_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_12_model_polygons!.data:0x165600",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_12_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_12_vertices!.data:0x165230",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_12_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_13_vertices!.data:0x16549c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_13_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_14_vertices!.data:0x165708",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_14_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_17_vertices!.data:0x165d74",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_17_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_18_vertices!.data:0x1662ec",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_18_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_01!.data:0x164690",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_02!.data:0x1646b0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_03!.data:0x164750",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_04!.data:0x1647f0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_05!.data:0x164890",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_06!.data:0x164930",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_07!.data:0x1649d0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_08!.data:0x1649f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_09!.data:0x164a10",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_09"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_10!.data:0x1666b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_10"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_11!.data:0x1666d0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_11"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_12!.data:0x166810",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_12"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_13!.data:0x166950",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_13"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_14!.data:0x166a90",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_14"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_15!.data:0x166bd0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_15"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_16!.data:0x166d10",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_16"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_17!.data:0x166e50",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_17"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_angle_keys_18!.data:0x166f90",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_angle_keys_18"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_model_08_polygons!.data:0x163bc4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_model_08_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_model_09_polygons!.data:0x164278",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_model_09_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_model_17_polygons!.data:0x165ac4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_model_17_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_model_18_polygons!.data:0x166178",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_model_18_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_goal_ring_gcbase_model_polygon_commands!.data:0x1619b0",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_34_data_1619B0"
+    },
+    {
+      "symbol": "cannons_core_sonic_goal_ring_gcstandard_mission_indicator_model_polygon_commands!.data:0x1629a0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_34_data_1629A0"
+    },
+    {
+      "symbol": "cannons_core_sonic_goal_ring_gcalternate_mission_indicator_model_polygon_commands!.data:0x162ae8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_34_data_162AE8"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_vector_keys_01!.data:0x164670",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_vector_keys_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_vector_keys_02!.data:0x166570",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_vector_keys_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_vertices_01!.data:0x161c80",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_vertices_02!.data:0x1629f0",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_ninja_vertex_vertices_03!.data:0x162b38",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cannons_core_sonic_ninja_vertex_vertices_03"
+    }
+  ]
+}

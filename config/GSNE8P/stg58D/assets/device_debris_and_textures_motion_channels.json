@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_1!.data:0x15f68",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_1"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_13!.data:0x168c8",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_13"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_16!.data:0x16bb8",
+      "format": "asset:NJS_MKEY_A:15",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_16"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_5!.data:0x16288",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_5"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_8!.data:0x164a8",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_8"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_9!.data:0x16568",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_9"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_float_keys_bank_1!.data:0x15e48",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_player_motion_shutdown_float_keys_bank_1"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_float_keys_bank_3!.data:0x16588",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_player_motion_shutdown_float_keys_bank_3"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_float_keys_bank_4!.data:0x166a8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_player_motion_shutdown_float_keys_bank_4"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_10!.data:0x165a8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_10"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_11!.data:0x166c8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_11"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_12!.data:0x167c8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_12"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_14!.data:0x169b8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_14"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_15!.data:0x16ab8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_15"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_17!.data:0x16ca8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_17"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_2!.data:0x15f88",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_2"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_3!.data:0x16088",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_3"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_4!.data:0x16188",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_4"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_6!.data:0x162a8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_6"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_angle_keys_bank_7!.data:0x163a8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_shared_player_motion_shutdown_angle_keys_bank_7"
+    },
+    {
+      "symbol": "shared_player_motion_shutdown_float_keys_bank_2!.data:0x15e68",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_shared_player_motion_shutdown_float_keys_bank_2"
+    }
+  ]
+}

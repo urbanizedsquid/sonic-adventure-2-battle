@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_vector_keys_10!.data:0xe87e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_scene_vector_keys_10"
+    },
+    {
+      "symbol": "mad_space_scene_vector_keys_11!.data:0xe8804",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_scene_vector_keys_11"
+    },
+    {
+      "symbol": "mad_space_textured_ground_enemy_chunk_model_03_polygon_commands!.data:0xe8378",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_44_data_E8378"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_81_01!.data:0xe84e8",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_mad_space_scene_vertices_81_01"
+    }
+  ]
+}

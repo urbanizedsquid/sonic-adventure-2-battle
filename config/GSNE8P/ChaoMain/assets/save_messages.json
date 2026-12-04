@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoSaveDialogDestructorMessage!.rodata:0x5e8",
+      "format": "asset:u8:24",
+      "name": "ASSET_ChaoSaveDialogDestructorMessage"
+    },
+    {
+      "symbol": "ChaoSaveDialogExecutorTaskName!.rodata:0x3a0",
+      "format": "asset:u8:6",
+      "name": "ASSET_ChaoSaveDialogExecutorTaskName"
+    },
+    {
+      "symbol": "ChaoSaveDialogInitMessage!.rodata:0x4d0",
+      "format": "asset:u8:29",
+      "name": "ASSET_ChaoSaveDialogInitMessage"
+    },
+    {
+      "symbol": "ChaoSaveDialogMissingPrimaryCardModeMessage!.rodata:0x52c",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoSaveDialogMissingPrimaryCardModeMessage"
+    },
+    {
+      "symbol": "ChaoSaveDialogMissingPrimaryFileModeMessage!.rodata:0x4f0",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoSaveDialogMissingPrimaryFileModeMessage"
+    },
+    {
+      "symbol": "ChaoSaveDialogMissingSecondaryCardModeError!.rodata:0x544",
+      "format": "asset:u8:34",
+      "name": "ASSET_ChaoSaveDialogMissingSecondaryCardModeError"
+    },
+    {
+      "symbol": "ChaoSaveDialogMissingSecondaryFileError!.rodata:0x450",
+      "format": "asset:u8:24",
+      "name": "ASSET_ChaoSaveDialogMissingSecondaryFileError"
+    },
+    {
+      "symbol": "ChaoSaveDialogMissingSecondaryFileModeError!.rodata:0x508",
+      "format": "asset:u8:34",
+      "name": "ASSET_ChaoSaveDialogMissingSecondaryFileModeError"
+    },
+    {
+      "symbol": "ChaoSaveDialogOpenError!.rodata:0x3f4",
+      "format": "asset:u8:19",
+      "name": "ASSET_ChaoSaveDialogOpenError"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimaryCardChoice!.rodata:0x3a8",
+      "format": "asset:u8:2",
+      "name": "ASSET_ChaoSaveDialogPrimaryCardChoice"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimaryCloseError!.rodata:0x438",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoSaveDialogPrimaryCloseError"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimaryMountError!.rodata:0x3c4",
+      "format": "asset:u8:22",
+      "name": "ASSET_ChaoSaveDialogPrimaryMountError"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimaryMountModeError!.rodata:0x568",
+      "format": "asset:u8:29",
+      "name": "ASSET_ChaoSaveDialogPrimaryMountModeError"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimaryReadError!.rodata:0x408",
+      "format": "asset:u8:21",
+      "name": "ASSET_ChaoSaveDialogPrimaryReadError"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimarySaveModeError!.rodata:0x5a8",
+      "format": "asset:u8:31",
+      "name": "ASSET_ChaoSaveDialogPrimarySaveModeError"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimaryUnmountError!.rodata:0x468",
+      "format": "asset:u8:30",
+      "name": "ASSET_ChaoSaveDialogPrimaryUnmountError"
+    },
+    {
+      "symbol": "ChaoSaveDialogPrimaryWriteError!.rodata:0x488",
+      "format": "asset:u8:21",
+      "name": "ASSET_ChaoSaveDialogPrimaryWriteError"
+    },
+    {
+      "symbol": "ChaoSaveDialogProbeError!.rodata:0x3b0",
+      "format": "asset:u8:20",
+      "name": "ASSET_ChaoSaveDialogProbeError"
+    },
+    {
+      "symbol": "ChaoSaveDialogSecondaryCardChoice!.rodata:0x3ac",
+      "format": "asset:u8:2",
+      "name": "ASSET_ChaoSaveDialogSecondaryCardChoice"
+    },
+    {
+      "symbol": "ChaoSaveDialogSecondaryCloseError!.rodata:0x4b8",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoSaveDialogSecondaryCloseError"
+    },
+    {
+      "symbol": "ChaoSaveDialogSecondaryMountError!.rodata:0x3dc",
+      "format": "asset:u8:22",
+      "name": "ASSET_ChaoSaveDialogSecondaryMountError"
+    },
+    {
+      "symbol": "ChaoSaveDialogSecondaryMountModeError!.rodata:0x588",
+      "format": "asset:u8:29",
+      "name": "ASSET_ChaoSaveDialogSecondaryMountModeError"
+    },
+    {
+      "symbol": "ChaoSaveDialogSecondaryReadError!.rodata:0x420",
+      "format": "asset:u8:21",
+      "name": "ASSET_ChaoSaveDialogSecondaryReadError"
+    },
+    {
+      "symbol": "ChaoSaveDialogSecondarySaveModeError!.rodata:0x5c8",
+      "format": "asset:u8:31",
+      "name": "ASSET_ChaoSaveDialogSecondarySaveModeError"
+    },
+    {
+      "symbol": "ChaoSaveDialogSecondaryWriteError!.rodata:0x4a0",
+      "format": "asset:u8:21",
+      "name": "ASSET_ChaoSaveDialogSecondaryWriteError"
+    },
+    {
+      "symbol": "chaoConfirmSaveWindowY!.rodata:0x604",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_604"
+    },
+    {
+      "symbol": "chaoConfirmSaveWindowHeight!.rodata:0x60c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_60C"
+    },
+    {
+      "symbol": "chaoConfirmSaveWindowWidth!.rodata:0x608",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_608"
+    },
+    {
+      "symbol": "chaoConfirmSaveWindowX!.rodata:0x600",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_600"
+    }
+  ]
+}

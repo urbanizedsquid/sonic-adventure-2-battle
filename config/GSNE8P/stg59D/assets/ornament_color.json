@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_ornament_color_unsigned_word!.data:0x3c08",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_2p_ornament_color_unsigned_word"
+    }
+  ]
+}

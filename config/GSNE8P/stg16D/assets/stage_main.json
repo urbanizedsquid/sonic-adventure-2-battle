@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_stage_main_float_one!.rodata:0x38c",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_stage_main_float_one"
+    },
+    {
+      "symbol": "wild_canyon_stage_main_float_zero!.rodata:0x388",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_stage_main_float_zero"
+    },
+    {
+      "symbol": "wild_canyon_stage_main_sound_table!.rodata:0x328",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:11",
+      "name": "ASSET_wild_canyon_stage_main_sound_table"
+    },
+    {
+      "symbol": "wild_canyon_stg16_light_bin_filename!.data:0x8d0a0",
+      "format": "asset:u8:16",
+      "name": "ASSET_wild_canyon_stg16_light_bin_filename"
+    },
+    {
+      "symbol": "lbl_16_rodata_390!.rodata:0x390",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_rodata_390"
+    }
+  ]
+}

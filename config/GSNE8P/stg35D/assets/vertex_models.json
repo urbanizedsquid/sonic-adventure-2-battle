@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_vertex_commands_01!.data:0x10405c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_vertex_commands_02!.data:0x104454",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_vertex_commands_03!.data:0x104880",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_vertex_commands_04!.data:0x104cb4",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_vertex_commands_05!.data:0x105028",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_models_primary_vertex_commands_06!.data:0x105374",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_models_primary_vertex_commands_06"
+    }
+  ]
+}

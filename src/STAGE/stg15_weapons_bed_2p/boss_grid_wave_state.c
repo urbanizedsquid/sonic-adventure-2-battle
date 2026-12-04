@@ -1,0 +1,4 @@
+#include <OBJECT/stg15_boss_grid_wave_gc.h>
+
+s32 weapons_bed_2p_boss_grid_wave_state_signed_words;
+BOSS_GRID_WAVE weapons_bed_2p_boss_grid_wave_state_boss_grid_wave_records[5];

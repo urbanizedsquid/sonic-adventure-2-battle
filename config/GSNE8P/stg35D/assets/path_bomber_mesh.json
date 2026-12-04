@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannonscoreeggman_enemy_shouko_halfwords_2!.data:0x123c68",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_path_bomber_mesh_signed_halfwords"
+    }
+  ]
+}

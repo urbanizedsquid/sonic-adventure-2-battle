@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_model_bindings_vectors!.data:0x228",
+      "format": "asset:NJS_VECTOR:32",
+      "name": "ASSET_boss_last1_model_bindings_vectors"
+    }
+  ]
+}

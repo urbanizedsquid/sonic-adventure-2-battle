@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_miu_ginja_models_collision_shapes!.data:0x5d6b4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_lost_colony_miu_ginja_models_collision_shapes"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_models_points!.data:0x5c9d8",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_lost_colony_miu_ginja_models_points"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_models_texcoords!.data:0x5cf78",
+      "format": "asset:NJS_TEX:156",
+      "name": "ASSET_lost_colony_miu_ginja_models_texcoords"
+    },
+    {
+      "symbol": "lost_colony_miu_ginja_models_vectors!.data:0x5cca8",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_lost_colony_miu_ginja_models_vectors"
+    }
+  ]
+}

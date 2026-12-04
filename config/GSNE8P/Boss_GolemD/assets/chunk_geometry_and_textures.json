@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_geometry_materials!.data:0xd3d00",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_geometry_materials"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_geometry_meshes_1_display_list!.data:0xd3d40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_materials!.data:0xd3e14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_materials"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_model_meshes_1_indices!.data:0xd3e28",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_model_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_points_2!.data:0xd3e6c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_points_2"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_signed_halfwords_4!.data:0xd4470",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_signed_halfwords_4"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_vectors_2!.data:0xd3ecc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_vectors_2"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_vertex_list_4!.data:0xd4490",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_vertex_list_4"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_points_1!.data:0xd3a90",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_points_1"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_signed_halfwords_1!.data:0xd3280",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_signed_halfwords_1"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_signed_halfwords_2!.data:0xd377c",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_signed_halfwords_2"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_signed_halfwords_3!.data:0xd3fb0",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_signed_halfwords_3"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_vectors_1!.data:0xd3bb0",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_vectors_1"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_vertex_list_1!.data:0xd3414",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_vertex_list_1"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_vertex_list_2!.data:0xd382c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_vertex_list_2"
+    },
+    {
+      "symbol": "egg_golem_chunk_geometry_and_textures_vertex_list_3!.data:0xd420c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_egg_golem_chunk_geometry_and_textures_vertex_list_3"
+    }
+  ]
+}

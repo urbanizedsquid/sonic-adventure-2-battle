@@ -1,0 +1,221 @@
+#include "assets/stg13D/ginja_scene_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* SDK scene geometry and resource records, in original order. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern Uint8 city_escape_ginja_scene_assets_geometry_meshes_1_1_display_list[576];
+extern GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_1[1];
+extern GJS_MODEL city_escape_ginja_scene_assets_geometry_object_1_model;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_1;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_2;
+extern NJS_POINT3 city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components[128];
+extern Uint32 city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components[128];
+extern NJS_TEX city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components[170];
+extern GJS_ARRAY city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_ginja_scene_assets_geometry_meshes_2_1_materials[10];
+extern Uint8 city_escape_ginja_scene_assets_geometry_meshes_2_1_display_list[608];
+extern GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_2[1];
+extern GJS_MODEL city_escape_ginja_scene_assets_geometry_object_3_model;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_3;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_4;
+extern NJS_POINT3 city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components[128];
+extern Uint32 city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components[128];
+extern NJS_TEX city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components[172];
+extern GJS_ARRAY city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_ginja_scene_assets_geometry_meshes_3_1_materials[10];
+extern Uint8 city_escape_ginja_scene_assets_geometry_meshes_3_1_display_list[640];
+extern GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_3[1];
+extern GJS_MODEL city_escape_ginja_scene_assets_geometry_object_5_model;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_5;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_6;
+extern NJS_POINT3 city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components[128];
+extern Uint32 city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components[128];
+extern NJS_TEX city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components[170];
+extern GJS_ARRAY city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_ginja_scene_assets_geometry_meshes_4_1_materials[10];
+extern Uint8 city_escape_ginja_scene_assets_geometry_meshes_4_1_display_list[608];
+extern GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_4[1];
+extern GJS_MODEL city_escape_ginja_scene_assets_geometry_object_7_model;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_7;
+extern GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_8;
+extern GJS_ARRAY city_escape_ginja_scene_assets_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_ginja_scene_materials_geometry_materials[10];
+
+Uint8 city_escape_ginja_scene_assets_geometry_meshes_1_1_display_list[576] __attribute__((aligned(32))) = {
+ASSET_city_escape_ginja_scene_assets_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_1[1] = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_meshes_1.inc"
+    { city_escape_ginja_scene_assets_geometry_meshes_1_fields_0(city_escape_ginja_scene_materials_geometry_materials, city_escape_ginja_scene_assets_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL city_escape_ginja_scene_assets_geometry_object_1_model = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_1_model.inc"
+    city_escape_ginja_scene_assets_geometry_object_1_model_fields_0(city_escape_ginja_scene_assets_geometry_object_1_model_vertex_arrays, NULL, city_escape_ginja_scene_assets_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_1 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_1.inc"
+    city_escape_ginja_scene_assets_geometry_object_1_fields_0(&city_escape_ginja_scene_assets_geometry_object_1_model, NULL, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_2 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_2.inc"
+    city_escape_ginja_scene_assets_geometry_object_2_fields_0(NULL, &city_escape_ginja_scene_assets_geometry_object_1, NULL)
+};
+
+NJS_POINT3 city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components[128] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components
+};
+
+Uint32 city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components[128] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components[170] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape_ginja_scene_assets/geometry_object_3_model_vertex_arrays.inc"
+    geometry_object_3_model_vertex_arrays_fields_0(city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components, city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components, city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_ginja_scene_assets_geometry_meshes_2_1_materials[10] = {
+ASSET_city_escape_ginja_scene_assets_geometry_meshes_2_1_materials
+};
+
+Uint8 city_escape_ginja_scene_assets_geometry_meshes_2_1_display_list[608] __attribute__((aligned(32))) = {
+ASSET_city_escape_ginja_scene_assets_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_2[1] = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_meshes_2.inc"
+    { city_escape_ginja_scene_assets_geometry_meshes_2_fields_0(city_escape_ginja_scene_assets_geometry_meshes_2_1_materials, city_escape_ginja_scene_assets_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL city_escape_ginja_scene_assets_geometry_object_3_model = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_3_model.inc"
+    city_escape_ginja_scene_assets_geometry_object_3_model_fields_0(city_escape_ginja_scene_assets_geometry_object_3_model_vertex_arrays, NULL, city_escape_ginja_scene_assets_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_3 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_3.inc"
+    city_escape_ginja_scene_assets_geometry_object_3_fields_0(&city_escape_ginja_scene_assets_geometry_object_3_model, NULL, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_4 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_4.inc"
+    city_escape_ginja_scene_assets_geometry_object_4_fields_0(NULL, &city_escape_ginja_scene_assets_geometry_object_3, NULL)
+};
+
+NJS_POINT3 city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components[128] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components
+};
+
+Uint32 city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components[128] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components[172] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry/object_5_model_vertex_arrays.inc"
+    object_5_model_vertex_arrays_fields_0(city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_1_components, city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_2_components, city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_ginja_scene_assets_geometry_meshes_3_1_materials[10] = {
+ASSET_city_escape_ginja_scene_assets_geometry_meshes_3_1_materials
+};
+
+Uint8 city_escape_ginja_scene_assets_geometry_meshes_3_1_display_list[640] __attribute__((aligned(32))) = {
+ASSET_city_escape_ginja_scene_assets_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_3[1] = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_meshes_3.inc"
+    { city_escape_ginja_scene_assets_geometry_meshes_3_fields_0(city_escape_ginja_scene_assets_geometry_meshes_3_1_materials, city_escape_ginja_scene_assets_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL city_escape_ginja_scene_assets_geometry_object_5_model = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_5_model.inc"
+    city_escape_ginja_scene_assets_geometry_object_5_model_fields_0(city_escape_ginja_scene_assets_geometry_object_5_model_vertex_arrays, NULL, city_escape_ginja_scene_assets_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_5 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_5.inc"
+    city_escape_ginja_scene_assets_geometry_object_5_fields_0(&city_escape_ginja_scene_assets_geometry_object_5_model, NULL, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_6 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_6.inc"
+    city_escape_ginja_scene_assets_geometry_object_6_fields_0(NULL, &city_escape_ginja_scene_assets_geometry_object_5, NULL)
+};
+
+NJS_POINT3 city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components[128] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components
+};
+
+Uint32 city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components[128] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components[170] = {
+ASSET_city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry/object_7_model_vertex_arrays.inc"
+    object_7_model_vertex_arrays_fields_0(city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_1_components, city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_2_components, city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_ginja_scene_assets_geometry_meshes_4_1_materials[10] = {
+ASSET_city_escape_ginja_scene_assets_geometry_meshes_4_1_materials
+};
+
+Uint8 city_escape_ginja_scene_assets_geometry_meshes_4_1_display_list[608] __attribute__((aligned(32))) = {
+ASSET_city_escape_ginja_scene_assets_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET city_escape_ginja_scene_assets_geometry_meshes_4[1] = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_meshes_4.inc"
+    { city_escape_ginja_scene_assets_geometry_meshes_4_fields_0(city_escape_ginja_scene_assets_geometry_meshes_4_1_materials, city_escape_ginja_scene_assets_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL city_escape_ginja_scene_assets_geometry_object_7_model = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_7_model.inc"
+    city_escape_ginja_scene_assets_geometry_object_7_model_fields_0(city_escape_ginja_scene_assets_geometry_object_7_model_vertex_arrays, NULL, city_escape_ginja_scene_assets_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_7 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_7.inc"
+    city_escape_ginja_scene_assets_geometry_object_7_fields_0(&city_escape_ginja_scene_assets_geometry_object_7_model, NULL, NULL)
+};
+
+GJS_OBJECT city_escape_ginja_scene_assets_geometry_object_8 = {
+#include "assets/stg13D/city_escape_ginja_scene_assets_geometry_object_8.inc"
+    city_escape_ginja_scene_assets_geometry_object_8_fields_0(NULL, &city_escape_ginja_scene_assets_geometry_object_7, NULL)
+};
+
+
+/* Null-terminated texture-list bundle referenced by the stage resource map. */
+extern NJS_TEXLIST city_escape_vertex_models_texture_list;
+extern NJS_TEXLIST city_escape_sdk_scene_assets_texture_list_1;
+extern NJS_TEXLIST city_escape_sdk_scene_assets_texture_list_2;
+extern NJS_TEXLIST city_escape_sdk_scene_assets_texture_list_3;
+extern NJS_TEXLIST city_escape_sdk_scene_assets_texture_list_4;
+NJS_TEXLIST* city_escape_ginja_scene_assets_texture_lists[6] = { &city_escape_vertex_models_texture_list, &city_escape_sdk_scene_assets_texture_list_1, &city_escape_sdk_scene_assets_texture_list_2, &city_escape_sdk_scene_assets_texture_list_3, &city_escape_sdk_scene_assets_texture_list_4, NULL };

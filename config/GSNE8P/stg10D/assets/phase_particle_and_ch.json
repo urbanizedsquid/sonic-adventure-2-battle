@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_phase_particle_and_chunk_data_polygons!.data:0x1a0be4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_metal_harbor_phase_particle_and_chunk_data_polygons"
+    },
+    {
+      "symbol": "metal_harbor_phase_particle_and_chunk_data_vertices!.data:0x1a0ca4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_metal_harbor_phase_particle_and_chunk_data_vertices"
+    }
+  ]
+}

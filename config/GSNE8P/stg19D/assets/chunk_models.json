@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_1!.data:0x123f0",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_R_u32_u32_A10_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_1"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_2!.data:0x125fc",
+      "format": "asset:Fields_R_R_u32_u32_A10_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_2"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_3!.data:0x127cc",
+      "format": "asset:Fields_R_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_3"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_4!.data:0x128d8",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_4"
+    },
+    {
+      "symbol": "sonic_vs_shadow_1_articulated_chain_speed_multiplier!.data:0x1355c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_data_1355C"
+    },
+    {
+      "symbol": "sonic_shadow_rolling_vine_maximum_capture_speed!.data:0x13554",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_data_13554"
+    },
+    {
+      "symbol": "sonic_shadow_roltuta_tupdate_swing_float_three!.data:0x13558",
+      "format": "asset:f32",
+      "name": "ASSET_sonic_shadow_roltuta_tupdate_swing_float_three"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_points!.data:0x13560",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_sonic_shadow_chunk_models_points"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_10!.data:0x12de4",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_10"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_11!.data:0x12e88",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_11"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_12!.data:0x12f2c",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_12"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_13!.data:0x12fd0",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_13"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_14!.data:0x13074",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_14"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_5!.data:0x12ab0",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_5"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_6!.data:0x12b54",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_6"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_7!.data:0x12bf8",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_7"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_8!.data:0x12c9c",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_8"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_vertex_list_9!.data:0x12d40",
+      "format": "asset:CnkNormalStream3",
+      "name": "ASSET_sonic_shadow_chunk_models_vertex_list_9"
+    },
+    {
+      "symbol": "sonic_shadow_chunk_models_chunk_object_16_model_polygon_list!.data:0x13198",
+      "format": "asset:Sint16:423",
+      "name": "ASSET_sonic_shadow_chunk_models_chunk_object_16_model_polygon_list"
+    }
+  ]
+}

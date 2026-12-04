@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_shape!.data:0x9b0",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_boss_last1_scene_shape"
+    },
+    {
+      "symbol": "boss_last1_scene_shape_01!.data:0xb90",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_boss_last1_scene_shape_01"
+    },
+    {
+      "symbol": "boss_last1_scene_shape_02!.data:0xd70",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_boss_last1_scene_shape_02"
+    }
+  ]
+}

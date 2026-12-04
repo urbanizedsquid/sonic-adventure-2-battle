@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "ChildFlareSize!.data:0xc824",
+      "format": "asset:f32",
+      "name": "ASSET_ChildFlareSize"
+    },
+    {
+      "symbol": "shared_sand_ocean_fence_collision_collision_shapes!.data:0xd768",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_sand_ocean_fence_collision_collision_shapes"
+    },
+    {
+      "symbol": "ChildFlareLimit!.data:0xc828",
+      "format": "asset:f32:2",
+      "name": "ASSET_ChildFlareLimit"
+    },
+    {
+      "symbol": "ChildFlarePoint!.data:0xc818",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_ChildFlarePoint"
+    },
+    {
+      "symbol": "hidden_base_2p_flare_and_fence_models_01_vertices!.data:0xca9c",
+      "format": "asset:CnkDiffuseStream79",
+      "name": "ASSET_hidden_base_2p_flare_and_fence_models_01_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_flare_and_fence_models_02_vertices!.data:0xd210",
+      "format": "asset:CnkDiffuseStream82",
+      "name": "ASSET_hidden_base_2p_flare_and_fence_models_02_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_flare_and_fence_models_polygons_01!.data:0xc850",
+      "format": "asset:Sint16:294",
+      "name": "ASSET_hidden_base_2p_flare_and_fence_models_polygons_01"
+    },
+    {
+      "symbol": "hidden_base_2p_flare_and_fence_models_polygons_02!.data:0xcfc4",
+      "format": "asset:Sint16:294",
+      "name": "ASSET_hidden_base_2p_flare_and_fence_models_polygons_02"
+    }
+  ]
+}

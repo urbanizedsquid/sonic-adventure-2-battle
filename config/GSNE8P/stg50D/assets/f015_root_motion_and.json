@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_uv_program!.data:0xb4748",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_uv_program"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_vector_keys_05!.data:0xb466c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_vector_keys_05"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_vector_keys_06!.data:0xb468c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_vector_keys_06"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_vector_keys_07!.data:0xb46ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_vector_keys_07"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_angle_keys!.data:0xb45a0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_angle_keys"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_vector_keys_01!.data:0xb4460",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_vector_keys_02!.data:0xb44b0",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_vector_keys_03!.data:0xb4500",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_vector_keys_03"
+    },
+    {
+      "symbol": "mad_space_2p_root_motion_and_uv_vector_keys_04!.data:0xb4550",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_2p_root_motion_and_uv_vector_keys_04"
+    }
+  ]
+}

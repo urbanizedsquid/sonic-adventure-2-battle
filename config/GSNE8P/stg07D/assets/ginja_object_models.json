@@ -1,0 +1,249 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_sikake_01_128_label_8!.data:0x8ae60",
+      "format": "asset:u8:14",
+      "name": "ASSET_aquatic_mine_sikake_01_128_label_8"
+    },
+    {
+      "symbol": "spr_colli_info!.data:0x8dbd4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_spr_colli_info"
+    },
+    {
+      "symbol": "spr_colli_info_b!.data:0x8dc04",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_spr_colli_info_b"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_1!.data:0x8c4d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_2!.data:0x8c520",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_3!.data:0x8c8dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_3"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_4!.data:0x8cd7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_4"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_5!.data:0x8d234",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_5"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_6!.data:0x8d284",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_6"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_7!.data:0x8d67c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_7"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_materials_8!.data:0x8da6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_materials_8"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_1_1_display_list!.data:0x8c540",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_1_2_display_list!.data:0x8c580",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_2_1_display_list!.data:0x8c940",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_5_1_display_list!.data:0x8d6e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_6_1_display_list!.data:0x8dac0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_chunk_model_1_polygon_list!.data:0x8ae84",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_aquatic_mine_ginja_object_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_chunk_model_2_polygon_list!.data:0x8b1cc",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_aquatic_mine_ginja_object_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_chunk_model_3_polygon_list!.data:0x8b89c",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_aquatic_mine_ginja_object_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_chunk_model_4_polygon_list!.data:0x8bc54",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_aquatic_mine_ginja_object_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_3_1_display_list!.data:0x8cde0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_4_1_display_list!.data:0x8d2a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_geometry_meshes_4_2_display_list!.data:0x8d2e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_ginja_object_models_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_points_1!.data:0x8c240",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_aquatic_mine_ginja_object_models_points_1"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_points_2!.data:0x8c69c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_ginja_object_models_points_2"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_points_3!.data:0x8ca4c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_ginja_object_models_points_3"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_points_4!.data:0x8cf54",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_ginja_object_models_points_4"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_points_5!.data:0x8d43c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_ginja_object_models_points_5"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_points_6!.data:0x8d7ec",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_ginja_object_models_points_6"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_signed_halfwords_1!.data:0x8b498",
+      "format": "asset:Sint16:280",
+      "name": "ASSET_aquatic_mine_ginja_object_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_signed_halfwords_2!.data:0x8bf20",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_aquatic_mine_ginja_object_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_textures_1!.data:0x8c3d8",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_aquatic_mine_ginja_object_models_textures_1"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_textures_2!.data:0x8c81c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_aquatic_mine_ginja_object_models_textures_2"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_textures_3!.data:0x8cbfc",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_aquatic_mine_ginja_object_models_textures_3"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_textures_4!.data:0x8d104",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_aquatic_mine_ginja_object_models_textures_4"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_textures_5!.data:0x8d5bc",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_aquatic_mine_ginja_object_models_textures_5"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_textures_6!.data:0x8d93c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_aquatic_mine_ginja_object_models_textures_6"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vectors_1!.data:0x8c30c",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vectors_1"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vectors_2!.data:0x8c75c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vectors_2"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vectors_3!.data:0x8cb24",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vectors_3"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vectors_4!.data:0x8d02c",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vectors_4"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vectors_5!.data:0x8d4fc",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vectors_5"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vectors_6!.data:0x8d894",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vectors_6"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vertex_list_1!.data:0x8afd8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vertex_list_1"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vertex_list_2!.data:0x8b2bc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vertex_list_2"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vertex_list_3!.data:0x8b6c8",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vertex_list_3"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vertex_list_4!.data:0x8ba48",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vertex_list_4"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vertex_list_5!.data:0x8bd44",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vertex_list_5"
+    },
+    {
+      "symbol": "aquatic_mine_ginja_object_models_vertex_list_6!.data:0x8c0cc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_aquatic_mine_ginja_object_models_vertex_list_6"
+    }
+  ]
+}

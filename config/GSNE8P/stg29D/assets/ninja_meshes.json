@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_geometry_materials_1!.data:0x3db04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_geometry_materials_2!.data:0x3db54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_chunk_model_1_polygon_list!.data:0x3e078",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_chunk_model_2_polygon_list!.data:0x3e2f8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_geometry_meshes_1_display_list!.data:0x3db60",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_geometry_meshes_2_display_list!.data:0x3de00",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_points!.data:0x3c844",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_points"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_textures!.data:0x3d684",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_textures"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_vectors!.data:0x3cf64",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_vectors"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_vertex_list_1!.data:0x3e158",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "eggman_tails_2_ninja_meshes_vertex_list_2!.data:0x3e418",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_eggman_tails_2_ninja_meshes_vertex_list_2"
+    }
+  ]
+}

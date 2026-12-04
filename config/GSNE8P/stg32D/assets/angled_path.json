@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdAngledPathPathTable!.data:0x52558",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:77",
+      "name": "ASSET_MeteorHerdAngledPathPathTable"
+    },
+    {
+      "symbol": "meteor_herd_space_chunk_models_space128_3_texture_name!.data:0x52b74",
+      "format": "asset:u8:11",
+      "name": "ASSET_meteor_herd_space_chunk_models_space128_3_texture_name"
+    }
+  ]
+}

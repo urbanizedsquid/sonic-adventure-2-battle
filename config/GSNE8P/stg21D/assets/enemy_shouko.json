@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sandocean_enemy_shouko_data!.data:0xdada4",
+      "format": "asset:Fields_R_u32_u16_u16_A76_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_enemy_shouko_vertex_stream"
+    },
+    {
+      "symbol": "sandocean_enemy_shouko_halfwords!.data:0xda7b8",
+      "format": "asset:Sint16:758",
+      "name": "ASSET_enemy_shouko_polygon_stream"
+    }
+  ]
+}

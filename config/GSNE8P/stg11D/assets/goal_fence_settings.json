@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "GoalCollision!.data:0x49530",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_GoalCollision"
+    },
+    {
+      "symbol": "GoalFenceFrequencyA!.data:0x49514",
+      "format": "asset:s32",
+      "name": "ASSET_GoalFenceFrequencyA"
+    },
+    {
+      "symbol": "GoalFenceFrequencyB!.data:0x49520",
+      "format": "asset:s32",
+      "name": "ASSET_GoalFenceFrequencyB"
+    },
+    {
+      "symbol": "GoalFenceScaleAX!.data:0x4951c",
+      "format": "asset:f32",
+      "name": "ASSET_GoalFenceScaleAX"
+    },
+    {
+      "symbol": "GoalFenceScaleAY!.data:0x49518",
+      "format": "asset:f32",
+      "name": "ASSET_GoalFenceScaleAY"
+    },
+    {
+      "symbol": "GoalFenceScaleBX!.data:0x49524",
+      "format": "asset:f32",
+      "name": "ASSET_GoalFenceScaleBX"
+    },
+    {
+      "symbol": "GoalFenceScaleBY!.data:0x49528",
+      "format": "asset:f32",
+      "name": "ASSET_GoalFenceScaleBY"
+    },
+    {
+      "symbol": "GoalFenceScaleBZ!.data:0x4952c",
+      "format": "asset:f32",
+      "name": "ASSET_GoalFenceScaleBZ"
+    },
+    {
+      "symbol": "LargeFenceCollision!.data:0x49650",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_LargeFenceCollision"
+    },
+    {
+      "symbol": "SmallFenceCollision!.data:0x49620",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_SmallFenceCollision"
+    }
+  ]
+}

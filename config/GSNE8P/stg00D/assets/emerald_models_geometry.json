@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_directional_tint_model_0_vertex_commands!.data:0x1c510",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_1_vertex_commands!.data:0x1c6a4",
+      "format": "asset:Fields_R_u32_u32_A21_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_2_vertex_commands!.data:0x1c860",
+      "format": "asset:Fields_R_u32_u32_A17_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_3"
+    }
+  ]
+}

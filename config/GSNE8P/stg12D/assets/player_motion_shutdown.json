@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_fixture_animation_float_keys_1!.data:0x4c4f0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_fixture_animation_float_keys_1"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_float_keys_2!.data:0x4c510",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_weapons_bed_fixture_animation_float_keys_2"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_1!.data:0x4c610",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_1"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_2!.data:0x4c630",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_2"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_3!.data:0x4c730",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_3"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_4!.data:0x4c830",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_4"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_5!.data:0x4c930",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_5"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_6!.data:0x4c950",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_6"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_7!.data:0x4ca50",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_7"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_8!.data:0x4cb50",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_8"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_9!.data:0x4cc10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_9"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_float_keys_3!.data:0x4cc30",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_fixture_animation_float_keys_3"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_10!.data:0x4cc50",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_10"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_float_keys_4!.data:0x4cd50",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_fixture_animation_float_keys_4"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_11!.data:0x4cd70",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_11"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_12!.data:0x4ce70",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_12"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_13!.data:0x4cef0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_13"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_14!.data:0x4cff0",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_14"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_15!.data:0x4d0f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_15"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_16!.data:0x4d170",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_16"
+    },
+    {
+      "symbol": "weapons_bed_fixture_animation_angle_keys_17!.data:0x4d270",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_weapons_bed_fixture_animation_angle_keys_17"
+    }
+  ]
+}

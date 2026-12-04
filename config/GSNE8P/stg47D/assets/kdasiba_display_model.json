@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_vertex_arrays_1_components!.data:0x9e850",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_vertex_arrays_2_components!.data:0x9e910",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_vertex_arrays_3_components!.data:0x9e9d0",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_1_materials!.data:0x9eab0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_2_materials!.data:0x9eb00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_3_materials!.data:0x9eb08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_1_display_list!.data:0x9eb20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_2_display_list!.data:0x9eb60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_22_31_32_models_geometry_meshes_3_display_list!.data:0x9eba0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_sikake_22_31_32_models_geometry_meshes_3_display_list"
+    }
+  ]
+}

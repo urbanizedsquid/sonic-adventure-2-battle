@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_emerald_models_signed_words!.data:0x7206c",
+      "format": "asset:s32",
+      "name": "ASSET_sky_rail_emerald_models_signed_words"
+    }
+  ]
+}

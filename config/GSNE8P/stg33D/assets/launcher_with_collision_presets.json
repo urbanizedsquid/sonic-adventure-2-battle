@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0x2e388",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x2e33c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x2e364",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x2e368",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x2e36c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x2e370",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsSignedShortValues!.data:0x2dba0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsSignedShortValues"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_06!.data:0x2e2c0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_06"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_07!.data:0x2e2e0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_07"
+    },
+    {
+      "symbol": "family_points_01!.data:0x2e340",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x2e34c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x2e358",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_launcher_with_collision_presets_materials!.data:0x2db8c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_launcher_with_collision_presets_materials"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_1_mesh_entry_00_display_list!.data:0x2d040",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_6"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_2_mesh_entry_00_display_list!.data:0x2d240",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_7"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_01!.data:0x2de64",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_01"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_02!.data:0x2df14",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_02"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_03!.data:0x2dff4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_03"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_04!.data:0x2e0d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_04"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_05!.data:0x2e1b4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsAngleKeys_05"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_01!.data:0x2de04",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_01"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_02!.data:0x2dea4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_02"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_03!.data:0x2df84",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_03"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_04!.data:0x2e064",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_04"
+    },
+    {
+      "symbol": "KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_05!.data:0x2e144",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_KnucklesVsRougeLauncherWithCollisionPresetsVectorKeys_05"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_launcher_with_collision_presets_normals!.data:0x2dcd8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_knuckles_vs_rouge_launcher_with_collision_presets_normals"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_launcher_with_collision_presets_positions!.data:0x2dc0c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_knuckles_vs_rouge_launcher_with_collision_presets_positions"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_02_display_list!.data:0x2da20",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_10"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_00_display_list!.data:0x2d8c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_8"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_01_display_list!.data:0x2d9c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_9"
+    }
+  ]
+}

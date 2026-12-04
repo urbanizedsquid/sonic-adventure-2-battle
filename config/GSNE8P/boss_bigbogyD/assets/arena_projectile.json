@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "kingBoomBooBreathScaleDecayFactor!.rodata:0x768",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_rodata_768"
+    },
+    {
+      "symbol": "king_boom_boo_arena_projectile_parameters!.rodata:0x7f0",
+      "format": "asset:f32:2",
+      "name": "ASSET_king_boom_boo_arena_projectile_parameters"
+    },
+    {
+      "symbol": "king_boom_boo_arena_projectile_float_zero!.rodata:0x6b8",
+      "format": "asset:f32",
+      "name": "ASSET_king_boom_boo_arena_projectile_float_zero"
+    },
+    {
+      "symbol": "king_boom_boo_arena_projectile_texture_animation_1!.rodata:0x6e0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_king_boom_boo_arena_projectile_texture_animation_1"
+    },
+    {
+      "symbol": "king_boom_boo_arena_projectile_texture_animation_2!.rodata:0x730",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_king_boom_boo_arena_projectile_texture_animation_2"
+    },
+    {
+      "symbol": "king_boom_boo_arena_projectile_texture_animation_3!.rodata:0x780",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_king_boom_boo_arena_projectile_texture_animation_3"
+    },
+    {
+      "symbol": "kingBoomBooBreathParticleGrowthStep!.rodata:0x764",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_rodata_764"
+    },
+    {
+      "symbol": "king_boom_boo_create_bogy_fire_breath_b_float_half!.rodata:0x714",
+      "format": "asset:f32",
+      "name": "ASSET_king_boom_boo_create_bogy_fire_breath_b_float_half"
+    }
+  ]
+}

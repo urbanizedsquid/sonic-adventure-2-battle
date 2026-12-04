@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "runtime_item_scale_float_one!.rodata:0x6a8c",
+      "format": "asset:f32",
+      "name": "ASSET_runtime_item_scale_float_one"
+    },
+    {
+      "symbol": "runtime_item_scale_float_zero!.rodata:0x6a88",
+      "format": "asset:f32",
+      "name": "ASSET_runtime_item_scale_float_zero"
+    }
+  ]
+}

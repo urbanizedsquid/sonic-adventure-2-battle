@@ -1,0 +1,259 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkarateAlKarateChaoCollisionShapes!.rodata:0x3d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_ChaostgkarateAlKarateChaoCollisionShapes"
+    },
+    {
+      "symbol": "karateFighterBaseStamina!.data:0x167e0",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterBaseStamina"
+    },
+    {
+      "symbol": "karateFighterStaminaStatScale!.data:0x167e4",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterStaminaStatScale"
+    },
+    {
+      "symbol": "karateFighterBaseSwim!.data:0x167e8",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterBaseSwim"
+    },
+    {
+      "symbol": "karateFighterSwimStatScale!.data:0x167ec",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterSwimStatScale"
+    },
+    {
+      "symbol": "karateFighterBaseFly!.data:0x167f0",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterBaseFly"
+    },
+    {
+      "symbol": "karateFighterFlyStatScale!.data:0x167f4",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterFlyStatScale"
+    },
+    {
+      "symbol": "karateFighterRunStatBias!.data:0x167f8",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterRunStatBias"
+    },
+    {
+      "symbol": "karateFighterRunStatDivisor!.data:0x167fc",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterRunStatDivisor"
+    },
+    {
+      "symbol": "karateFighterRunStatScale!.data:0x16800",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterRunStatScale"
+    },
+    {
+      "symbol": "karateFighterBasePower!.data:0x16804",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterBasePower"
+    },
+    {
+      "symbol": "karateFighterPowerStatScale!.data:0x16808",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterPowerStatScale"
+    },
+    {
+      "symbol": "karateFighterBaseSpeed!.data:0x1680c",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterBaseSpeed"
+    },
+    {
+      "symbol": "karateFighterSpeedRunDivisor!.data:0x16810",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterSpeedRunDivisor"
+    },
+    {
+      "symbol": "karateFighterSpeedPowerDivisor!.data:0x16814",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterSpeedPowerDivisor"
+    },
+    {
+      "symbol": "karateFighterIntelligenceStatScale!.data:0x16818",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterIntelligenceStatScale"
+    },
+    {
+      "symbol": "karateFighterAttackThreshold!.data:0x1681c",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterAttackThreshold"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_17!.data:0x16820",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_17"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_18!.data:0x16824",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_18"
+    },
+    {
+      "symbol": "karateFighterAttackResultMeterBonus!.data:0x16828",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterAttackResultMeterBonus"
+    },
+    {
+      "symbol": "karateFighterAttackResultBaseMeterLoss!.data:0x1682c",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterAttackResultBaseMeterLoss"
+    },
+    {
+      "symbol": "karateFighterAttackResultGutsMitigation!.data:0x16830",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterAttackResultGutsMitigation"
+    },
+    {
+      "symbol": "karateFighterAttackResultGutsDivisor!.data:0x16834",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterAttackResultGutsDivisor"
+    },
+    {
+      "symbol": "karateFighterCheerChanceMeterReference!.data:0x16838",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterCheerChanceMeterReference"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_24!.data:0x1683c",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_24"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_25!.data:0x16840",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_25"
+    },
+    {
+      "symbol": "karateFighterBaseCheerMeterGain!.data:0x16844",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterBaseCheerMeterGain"
+    },
+    {
+      "symbol": "karateFighterCheerMeterGutsGain!.data:0x16848",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterCheerMeterGutsGain"
+    },
+    {
+      "symbol": "karateFighterCheerMeterGutsDivisor!.data:0x1684c",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterCheerMeterGutsDivisor"
+    },
+    {
+      "symbol": "karateFighterDamageToMeterLossDivisor!.data:0x16850",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterDamageToMeterLossDivisor"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_30!.data:0x16854",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_30"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_31!.data:0x16858",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_31"
+    },
+    {
+      "symbol": "karateFighterMinimumDamagePerThousandStamina!.data:0x1685c",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterMinimumDamagePerThousandStamina"
+    },
+    {
+      "symbol": "karateFighterAttackThresholdMultiplier!.data:0x16860",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterAttackThresholdMultiplier"
+    },
+    {
+      "symbol": "karateFighterTimedApproachAcceleration!.data:0x16864",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterTimedApproachAcceleration"
+    },
+    {
+      "symbol": "karateFighterTurningApproachAcceleration!.data:0x16868",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterTurningApproachAcceleration"
+    },
+    {
+      "symbol": "karateFighterAttackRunStatScale!.data:0x1686c",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterAttackRunStatScale"
+    },
+    {
+      "symbol": "karateFighterHitReactionAttackRunStatScale!.data:0x16870",
+      "format": "asset:f32",
+      "name": "ASSET_karateFighterHitReactionAttackRunStatScale"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_38!.data:0x16874",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_38"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_39!.data:0x16878",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_39"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_40!.data:0x1687c",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_40"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_41!.data:0x16880",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_41"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_42!.data:0x16884",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_42"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_43!.data:0x16888",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_43"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_44!.data:0x1688c",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_44"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_45!.data:0x16890",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_45"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_46!.data:0x16894",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_46"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_47!.data:0x16898",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_47"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoFloatValue_48!.data:0x1689c",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkarateAlKarateChaoFloatValue_48"
+    },
+    {
+      "symbol": "ChaostgkarateAlKarateChaoKarateMotionDefinitionValues!.data:0x168a0",
+      "format": "asset:Fields_R_u16_u16_s32_s32_s32_s32_f32_A5_f32_E:53",
+      "name": "ASSET_ChaostgkarateAlKarateChaoKarateMotionDefinitionValues"
+    },
+    {
+      "symbol": "KarateChaoExecTaskName!.data:0x17378",
+      "format": "asset:u8:15",
+      "name": "ASSET_KarateChaoExecTaskName"
+    }
+  ]
+}

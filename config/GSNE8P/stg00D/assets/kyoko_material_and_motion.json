@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_scene_chunk_mesh_uv_program!.data:0xd0704",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_A2_s16_E_E",
+      "name": "ASSET_kyoko_material_and_motion_mesh_01_uv_program"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_mesh_float_keys_1!.data:0xd07f4",
+      "format": "asset:Fields_R_u32_A3_f32_E:2",
+      "name": "ASSET_sky_rail_scene_chunk_mesh_float_keys_1"
+    },
+    {
+      "symbol": "basic_test_scene_chunk_mesh_float_keys_2!.data:0xd0814",
+      "format": "asset:Fields_R_u32_A3_f32_E:2",
+      "name": "ASSET_sky_rail_scene_chunk_mesh_float_keys_2"
+    }
+  ]
+}

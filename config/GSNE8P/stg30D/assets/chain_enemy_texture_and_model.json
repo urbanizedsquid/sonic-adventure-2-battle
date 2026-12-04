@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_chain_enemy_texture_and_model_vertices!.data:0x11826c",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_rush_chain_enemy_texture_and_model_vertices"
+    },
+    {
+      "symbol": "final_rush_chain_enemy_texture_and_model_polygons!.data:0x117efc",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_final_rush_chain_enemy_texture_and_model_polygons"
+    }
+  ]
+}

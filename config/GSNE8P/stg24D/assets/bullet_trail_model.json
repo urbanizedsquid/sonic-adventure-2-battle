@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bullet_trail_model_signed_halfwords!.data:0xc4cb8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_shared_bullet_trail_model_signed_halfwords"
+    },
+    {
+      "symbol": "shared_bullet_trail_model_cnk_normal_stream5_records!.data:0xc4d08",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_shared_bullet_trail_model_cnk_normal_stream5_records"
+    }
+  ]
+}

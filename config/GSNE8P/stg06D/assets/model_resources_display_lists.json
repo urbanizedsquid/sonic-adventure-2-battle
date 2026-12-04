@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "family_01_child_sibling_mesh_display_list_00!.data:0xa09e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_model_resources_display_list_copy_41"
+    },
+    {
+      "symbol": "family_01_child_mesh_display_list_00!.data:0xa0be0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_model_resources_display_list_copy_42"
+    },
+    {
+      "symbol": "family_01_child_sibling_mesh_material_00!.data:0xa0990",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_copy_1"
+    },
+    {
+      "symbol": "family_01_root_mesh_material_00!.data:0xa11ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_model_resources_ginja_materials_copy_2"
+    },
+    {
+      "symbol": "family_01_root_mesh_material_01!.data:0xa123c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_model_resources_ginja_materials_copy_3"
+    },
+    {
+      "symbol": "family_01_child_sibling_positions!.data:0xa08a0",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_model_resources_points_copy_1"
+    },
+    {
+      "symbol": "family_01_child_positions!.data:0xa0a8c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_model_resources_points_copy_2"
+    },
+    {
+      "symbol": "family_01_child_sibling_texcoords!.data:0xa0930",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_model_resources_texcoords_copy_1"
+    },
+    {
+      "symbol": "family_01_child_texcoords!.data:0xa0b1c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_model_resources_texcoords_copy_2"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_copy_1!.data:0xa08e8",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_model_resources_vectors_copy_1"
+    },
+    {
+      "symbol": "shared_model_resources_vectors_copy_2!.data:0xa0ad4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_shared_model_resources_vectors_copy_2"
+    },
+    {
+      "symbol": "family_01_root_mesh_display_list_01!.data:0xa1360",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_model_resources_display_list_copy_44"
+    },
+    {
+      "symbol": "family_01_root_mesh_display_list_02!.data:0xa13c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_model_resources_display_list_copy_45"
+    },
+    {
+      "symbol": "family_01_root_mesh_display_list_00!.data:0xa1260",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_model_resources_display_list_copy_43"
+    },
+    {
+      "symbol": "family_01_root_positions!.data:0xa0c8c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_model_resources_points_copy_3"
+    },
+    {
+      "symbol": "family_01_root_texcoords!.data:0xa0fec",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_shared_model_resources_texcoords_copy_3"
+    },
+    {
+      "symbol": "family_01_root_normals!.data:0xa0e3c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_shared_model_resources_vectors_copy_3"
+    }
+  ]
+}

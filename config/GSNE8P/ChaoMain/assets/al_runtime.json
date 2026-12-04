@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoDefaultHearingAndSmellRange!.rodata:0x6ac0",
+      "format": "asset:f32",
+      "name": "ASSET_ChaoDefaultHearingAndSmellRange"
+    },
+    {
+      "symbol": "chao_perception_default_sight_range!.rodata:0x6abc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6ABC"
+    },
+    {
+      "symbol": "chao_runtime_radians_to_angle_units!.rodata:0x6ab0",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_lbl_60_rodata_6AB0"
+    },
+    {
+      "symbol": "chao_perception_unset_target_distance!.rodata:0x6ab8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_6AB8"
+    },
+    {
+      "symbol": "MinimalPartModelIndices!.data:0x43f20",
+      "format": "asset:int:16",
+      "name": "ASSET_MinimalPartModelIndices"
+    },
+    {
+      "symbol": "MinimalPartShapeNodes!.data:0x43ee0",
+      "format": "asset:int:16",
+      "name": "ASSET_MinimalPartShapeNodes"
+    }
+  ]
+}

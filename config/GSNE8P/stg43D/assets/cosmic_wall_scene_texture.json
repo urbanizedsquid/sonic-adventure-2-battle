@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWallGateColorA!.data:0x3c610",
+      "format": "asset:u32",
+      "name": "ASSET_CosmicWallGateColorA"
+    },
+    {
+      "symbol": "CosmicWallGateColorB!.data:0x3c614",
+      "format": "asset:u32",
+      "name": "ASSET_CosmicWallGateColorB"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_spring_player_platform_models_object_child_model_opaque_meshes_1_materials!.data:0x1050a0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_phase_particle_and_chunk_data_materials"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_01_opaque_mesh_sets_materials!.data:0x10539c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_02"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_object_child_model_opaque_meshes_0_materials!.data:0x105050",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_03"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_01_vertex_attribute_0_points!.data:0x10529c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_positions"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_01_vertex_attribute_2_texcoords!.data:0x10532c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_texture"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_01_vertex_attribute_1_vectors!.data:0x1052e4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_positions_02"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_01_opaque_mesh_sets_display_list!.data:0x105400",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_final_rush_spring_player_platform_models_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "final_rush_launcher_attachment_geometry_chunk_model_1_vertices!.data:0x104210",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_vertex_stream"
+    },
+    {
+      "symbol": "final_rush_launcher_attachment_geometry_chunk_model_2_vertices!.data:0x1048a4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_vertex_stream_02"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_object_child_model_opaque_meshes_0_display_list!.data:0x1050c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_display_lists"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_object_child_model_opaque_meshes_1_display_list!.data:0x1051c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_display_lists_02"
+    },
+    {
+      "symbol": "final_rush_launcher_attachment_geometry_chunk_model_1_polygons!.data:0x103d40",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_polygon_stream"
+    },
+    {
+      "symbol": "final_rush_launcher_attachment_geometry_chunk_model_2_polygons!.data:0x1046e4",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_polygon_stream_02"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_object_child_model_vertex_attribute_0_points!.data:0x104c70",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_positions_03"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_object_child_model_vertex_attribute_2_texcoords!.data:0x104ee0",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_texture_02"
+    },
+    {
+      "symbol": "final_rush_spring_player_platform_models_object_child_model_vertex_attribute_1_vectors!.data:0x104da8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_phase_particle_and_chunk_data_materials_positions_04"
+    }
+  ]
+}

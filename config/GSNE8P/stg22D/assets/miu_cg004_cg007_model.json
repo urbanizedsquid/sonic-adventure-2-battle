@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_miu_cg004_cg007_model_geometry_materials_1!.data:0x9c9c0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_crazy_gadget_miu_cg004_cg007_model_geometry_materials_1"
+    },
+    {
+      "symbol": "crazy_gadget_miu_cg004_cg007_model_geometry_materials_2!.data:0x9ca10",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_crazy_gadget_miu_cg004_cg007_model_geometry_materials_2"
+    },
+    {
+      "symbol": "crazy_gadget_miu_cg004_cg007_model_geometry_meshes_1_display_list!.data:0x9ca20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_crazy_gadget_miu_cg004_cg007_model_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "crazy_gadget_miu_cg004_cg007_model_geometry_meshes_2_display_list!.data:0x9cac0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_crazy_gadget_miu_cg004_cg007_model_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "crazy_gadget_miu_cg004_cg007_model_geometry_object_model_vertex_arrays_2_components!.data:0x9c750",
+      "format": "asset:Uint32:60",
+      "name": "ASSET_crazy_gadget_miu_cg004_cg007_model_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "crazy_gadget_miu_cg004_cg007_model_points!.data:0x9c480",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_crazy_gadget_miu_cg004_cg007_model_points"
+    },
+    {
+      "symbol": "crazy_gadget_miu_cg004_cg007_model_textures!.data:0x9c840",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_crazy_gadget_miu_cg004_cg007_model_textures"
+    }
+  ]
+}

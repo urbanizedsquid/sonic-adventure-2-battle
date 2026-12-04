@@ -1,0 +1,53 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "src/STAGE/stg32_meteor_herd/assets/speed_booster_models.inc"
+#include "assets/stg32D/speed_booster.inc"
+#define LAUNCH_PLATFORM_SPRING_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_LEGACY_UV
+#define LAUNCH_PAD_RENDER_INFO ModelRenderInfo
+#define LAUNCH_PAD_CACHED_MODEL cachedModel
+#define LAUNCH_PLATFORM_OWNS_CACHE
+#define SpringZero MeteorHerdSpeedBoosterFloatValues_01
+#define SpringCollision MeteorHerdSceneCollisionShapes
+#define SpringTextures MeteorHerdSpringTextures
+#define SpringBase MeteorHerdSpringBase
+#define SpringHead MeteorHerdSpringHead
+#define SpringImpulse MeteorHerdSpringImpulse
+#define SpringDamping MeteorHerdSpringDamping
+#define SpringStiffness MeteorHerdSpringStiffness
+#define DashPadPassesDepth CapturePointPassesDepth
+#define DashPadAnimatedModel meteor_herd_sikake_02_06_models_model_02
+#define DashPadMaterialAnimation meteor_herd_sikake_02_06_models_uv_change_info
+#define DashPadAnimatedTexture meteor_herd_sikake_02_06_models_texture_list_02
+#define DashPadBaseTexture meteor_herd_sikake_02_06_models_texture_list_01
+#define DashPadBaseModel meteor_herd_sikake_02_06_models_model_01
+#define DashPadCachedModel MeteorHerdSikake0206ModelsRenderInfo
+#define DashPadCollision meteor_herd_speed_booster_collision_collision_shapes
+#define DashPadUseCachedModel MeteorHerdSpeedBoosterSignedWordStorage
+#define DashPadDepthLimit MeteorHerdDashPadDepthLimit
+#define DashPadZeroVelocity MeteorHerdSpeedBoosterVectors
+#define DashPadZero MeteorHerdSpeedBoosterFloatConstant_01
+#define DashPadDefaultSpeed MeteorHerdSpeedBoosterFloatConstant_02
+#define DashPadDefaultCooldown MeteorHerdSpeedBoosterFloatValues_02
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float MeteorHerdSpeedBoosterFloatValues_01[2] = {
+ASSET_MeteorHerdSpeedBoosterFloatValues_01
+};
+#else
+const float MeteorHerdDashPadDepthLimit =
+ASSET_MeteorHerdDashPadDepthLimit
+;
+const Vec3 MeteorHerdSpeedBoosterVectors = {
+ASSET_MeteorHerdSpeedBoosterVectors
+};
+const float MeteorHerdSpeedBoosterFloatConstant_01 =
+ASSET_MeteorHerdSpeedBoosterFloatConstant_01
+;
+const float MeteorHerdSpeedBoosterFloatConstant_02 =
+ASSET_MeteorHerdSpeedBoosterFloatConstant_02
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float MeteorHerdSpeedBoosterFloatValues_02[2] = {
+ASSET_MeteorHerdSpeedBoosterFloatValues_02
+};
+#endif

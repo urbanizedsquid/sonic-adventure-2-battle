@@ -1,0 +1,3661 @@
+#include "assets/stg48D/ginja_geometry.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc01_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc04_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc05_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc06_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc08_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc09_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc11_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc18_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc19_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc22_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc23_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc24_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc26_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc28_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc29_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc30_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc31_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc32_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc33_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gc25_name[11];
+extern NJS_TEXNAME hidden_base_2p_ginja_geometry_01_texture_names[20];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_01;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_01_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_01_model_mesh_sets_polygon_indices[42];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_01_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_01_positions[28];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_01_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_01;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_02_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_02_model_mesh_sets_polygon_indices[26];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_02_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_02_positions[16];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_02_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_02;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_03_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_03_model_mesh_sets_polygon_indices[26];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_03_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_03_positions[15];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_03_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_03;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_04_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_04_model_mesh_sets_polygon_indices[24];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_04_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_04_positions[14];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_04_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_04;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_05_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_05_model_mesh_sets_polygon_indices[22];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_05_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_05_positions[14];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_05_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_05;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_06_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_06_model_mesh_sets_polygon_indices[34];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_06_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_06_positions[16];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_06_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_06;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_07_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_07_model_mesh_sets_polygon_indices[132];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_07_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_07_positions[59];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_07_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_07;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_08_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_08_model_mesh_sets_polygon_indices[24];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_08_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_08_positions[14];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_08_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_08;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_09_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_09_model_mesh_sets_polygon_indices[84];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_09_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_09_positions[40];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_09_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_09;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_10_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_10_model_mesh_sets_polygon_indices[28];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_10_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_10_positions[14];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_10_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_10;
+extern NJS_MATERIAL hidden_base_2p_ginja_geometry_11_materials[1];
+extern Sint16 hidden_base_2p_ginja_geometry_11_model_mesh_sets_polygon_indices[78];
+extern NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_11_model_mesh_sets[1];
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_11_positions[40];
+extern NJS_MODEL hidden_base_2p_ginja_geometry_11_model;
+extern NJS_OBJECT hidden_base_2p_ginja_geometry_object_11;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_12_vertex_arrays_positions[10];
+extern Uint32 hidden_base_2p_ginja_geometry_12_vertex_arrays_colors_01[10];
+extern NJS_TEX hidden_base_2p_ginja_geometry_12_vertex_arrays_uvs_02[15];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_12_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_12_transparent_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_12_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_12;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_13_vertex_arrays_positions[112];
+extern Uint32 hidden_base_2p_ginja_geometry_13_vertex_arrays_colors_01[112];
+extern NJS_TEX hidden_base_2p_ginja_geometry_13_vertex_arrays_uvs_02[202];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_13_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_03[1];
+extern Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list[96];
+extern Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01[448];
+extern Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_02[96];
+extern Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_03[160];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_13_opaque_mesh_sets[4];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_13_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_13;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_14_vertex_arrays_positions[4];
+extern Uint32 hidden_base_2p_ginja_geometry_14_vertex_arrays_colors_01[4];
+extern NJS_TEX hidden_base_2p_ginja_geometry_14_vertex_arrays_uvs_02[4];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_14_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_14_transparent_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_14_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_14;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_15_vertex_arrays_positions[4];
+extern Uint32 hidden_base_2p_ginja_geometry_15_vertex_arrays_colors_01[4];
+extern NJS_TEX hidden_base_2p_ginja_geometry_15_vertex_arrays_uvs_02[4];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_15_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_15_transparent_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_15_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_15;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_16_vertex_arrays_positions[80];
+extern Uint32 hidden_base_2p_ginja_geometry_16_vertex_arrays_colors_01[80];
+extern NJS_TEX hidden_base_2p_ginja_geometry_16_vertex_arrays_uvs_02[155];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_16_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01[1];
+extern Uint8 hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list[416];
+extern Uint8 hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01[224];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_16_opaque_mesh_sets[2];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_16_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_16;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_17_vertex_arrays_positions[443];
+extern Uint32 hidden_base_2p_ginja_geometry_17_vertex_arrays_colors_01[443];
+extern NJS_TEX hidden_base_2p_ginja_geometry_17_vertex_arrays_uvs_02[658];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_17_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_display_list[5248];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_17_opaque_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_17_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_17;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_18_vertex_arrays_positions[10];
+extern Uint32 hidden_base_2p_ginja_geometry_18_vertex_arrays_colors_01[10];
+extern NJS_TEX hidden_base_2p_ginja_geometry_18_vertex_arrays_uvs_02[17];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_18_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_18_transparent_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_18_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_18;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_19_vertex_arrays_positions[17];
+extern Uint32 hidden_base_2p_ginja_geometry_19_vertex_arrays_colors_01[17];
+extern NJS_TEX hidden_base_2p_ginja_geometry_19_vertex_arrays_uvs_02[27];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_19_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_display_list[128];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_19_transparent_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_19_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_19;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_20_vertex_arrays_positions[77];
+extern Uint32 hidden_base_2p_ginja_geometry_20_vertex_arrays_colors_01[77];
+extern NJS_TEX hidden_base_2p_ginja_geometry_20_vertex_arrays_uvs_02[170];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_20_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_display_list[576];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_20_opaque_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_20_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_20;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_21_vertex_arrays_positions[4];
+extern Uint32 hidden_base_2p_ginja_geometry_21_vertex_arrays_colors_01[4];
+extern NJS_TEX hidden_base_2p_ginja_geometry_21_vertex_arrays_uvs_02[4];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_21_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_display_list[32];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_21_transparent_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_21_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_21;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_22_vertex_arrays_positions[120];
+extern Uint32 hidden_base_2p_ginja_geometry_22_vertex_arrays_colors_01[120];
+extern NJS_TEX hidden_base_2p_ginja_geometry_22_vertex_arrays_uvs_02[202];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_22_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_03[1];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_04[2];
+extern Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list[256];
+extern Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_01[192];
+extern Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_02[160];
+extern Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_03[160];
+extern Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_04[96];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_22_opaque_mesh_sets[5];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_22_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_22;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_23_vertex_arrays_positions[14];
+extern Uint32 hidden_base_2p_ginja_geometry_23_vertex_arrays_colors_01[14];
+extern NJS_TEX hidden_base_2p_ginja_geometry_23_vertex_arrays_uvs_02[22];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_23_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_display_list[96];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_23_opaque_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_23_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_23;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_24_vertex_arrays_positions[96];
+extern Uint32 hidden_base_2p_ginja_geometry_24_vertex_arrays_colors_01[96];
+extern NJS_TEX hidden_base_2p_ginja_geometry_24_vertex_arrays_uvs_02[202];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_24_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_display_list[704];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_24_opaque_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_24_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_24;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_25_vertex_arrays_positions[97];
+extern Uint32 hidden_base_2p_ginja_geometry_25_vertex_arrays_colors_01[97];
+extern NJS_TEX hidden_base_2p_ginja_geometry_25_vertex_arrays_uvs_02[202];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_25_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_display_list[704];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_25_opaque_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_25_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_25;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_26_vertex_arrays_positions[120];
+extern Uint32 hidden_base_2p_ginja_geometry_26_vertex_arrays_colors_01[120];
+extern NJS_TEX hidden_base_2p_ginja_geometry_26_vertex_arrays_uvs_02[126];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_26_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_display_list[512];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_26_opaque_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_26_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_26;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_27_vertex_arrays_positions[120];
+extern Uint32 hidden_base_2p_ginja_geometry_27_vertex_arrays_colors_01[120];
+extern NJS_TEX hidden_base_2p_ginja_geometry_27_vertex_arrays_uvs_02[124];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_27_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials[10];
+extern Uint8 hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_display_list[512];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_27_opaque_mesh_sets[1];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_27_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_27;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_28_vertex_arrays_positions[311];
+extern Uint32 hidden_base_2p_ginja_geometry_28_vertex_arrays_colors_01[311];
+extern NJS_TEX hidden_base_2p_ginja_geometry_28_vertex_arrays_uvs_02[642];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_28_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials_01[3];
+extern Uint8 hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list[896];
+extern Uint8 hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01[2976];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_28_opaque_mesh_sets[2];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_28_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_28;
+extern NJS_POINT3 hidden_base_2p_ginja_geometry_29_vertex_arrays_positions[90];
+extern Uint32 hidden_base_2p_ginja_geometry_29_vertex_arrays_colors_01[90];
+extern NJS_TEX hidden_base_2p_ginja_geometry_29_vertex_arrays_uvs_02[139];
+extern GJS_ARRAY hidden_base_2p_ginja_geometry_29_vertex_arrays[4];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials[10];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_01[1];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_02[1];
+extern GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_03[1];
+extern Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list[64];
+extern Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01[320];
+extern Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_02[96];
+extern Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_03[192];
+extern GJS_MESHSET hidden_base_2p_ginja_geometry_29_opaque_mesh_sets[4];
+extern GJS_MODEL hidden_base_2p_ginja_geometry_29_model;
+extern GJS_OBJECT hidden_base_2p_ginja_geometry_object_29;
+extern OBJ_LANDENTRY hidden_base_2p_ginja_geometry_land_entries[29];
+extern char hidden_base_2p_ginja_geometry_landtx48_name[9];
+extern OBJ_LANDTABLE hidden_base_2p_ginja_geometry_land_table;
+extern char hidden_base_2p_ginja_geometry_bombfire_name[9];
+extern char hidden_base_2p_ginja_geometry_itemp_10ring_name[13];
+extern char hidden_base_2p_ginja_geometry_itemp_1up_name[10];
+extern char hidden_base_2p_ginja_geometry_itemp_1up2_name[11];
+extern char hidden_base_2p_ginja_geometry_itemp_1up3_name[11];
+extern char hidden_base_2p_ginja_geometry_itemp_1up4_name[11];
+extern char hidden_base_2p_ginja_geometry_itemp_1up5_name[11];
+extern char hidden_base_2p_ginja_geometry_itemp_1up6_name[11];
+extern char hidden_base_2p_ginja_geometry_itemp_20ring_name[13];
+extern char hidden_base_2p_ginja_geometry_itemp_5ring_name[12];
+extern char hidden_base_2p_ginja_geometry_itemp_barrier_name[14];
+extern char hidden_base_2p_ginja_geometry_itemp_bomb_name[11];
+extern char hidden_base_2p_ginja_geometry_itemp_life_name[11];
+extern char hidden_base_2p_ginja_geometry_itemp_magnet_name[13];
+extern char hidden_base_2p_ginja_geometry_itemp_randomring_name[17];
+extern char hidden_base_2p_ginja_geometry_itemp_speed_name[12];
+extern char hidden_base_2p_ginja_geometry_itemp_super_name[12];
+extern char hidden_base_2p_ginja_geometry_kyotu32_marukage_name[17];
+extern char hidden_base_2p_ginja_geometry_kyotu64_marukage_name[17];
+extern char hidden_base_2p_ginja_geometry_sikake_01_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_02_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_03_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_04_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_05_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_06_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_07_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_08_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_09_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_10_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_11_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_12_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_13_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_14_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_15_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_16_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_17_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_18_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_19_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_20_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_21_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_22_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_23_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_24_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_25_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_26_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_27_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_28_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_29_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_30_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_31_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_32_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_33_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_34_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_35_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_36_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_37_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_38_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_39_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_40_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_41_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_42_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_43_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_44_32_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_45_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_46_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_47_128_name[14];
+extern char hidden_base_2p_ginja_geometry_sikake_48_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_49_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_50_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_51_64_name[13];
+extern char hidden_base_2p_ginja_geometry_sikake_52_32_name[13];
+extern char hidden_base_2p_ginja_geometry_thhikari01_name[11];
+extern char hidden_base_2p_ginja_geometry_thhikari02_name[11];
+extern char hidden_base_2p_ginja_geometry_thhikari03_name[11];
+extern char hidden_base_2p_ginja_geometry_thhikari04_name[11];
+extern char hidden_base_2p_ginja_geometry_thhikari05_name[11];
+extern char hidden_base_2p_ginja_geometry_thhikari06_name[11];
+extern char hidden_base_2p_ginja_geometry_thhikari07_name[11];
+extern char hidden_base_2p_ginja_geometry_thhikari08_name[11];
+extern char hidden_base_2p_ginja_geometry_thtsubu01_name[10];
+extern char hidden_base_2p_ginja_geometry_thtsubu02_name[10];
+extern char hidden_base_2p_ginja_geometry_thtsubu03_name[10];
+extern char hidden_base_2p_ginja_geometry_thtsubu04_name[10];
+extern char hidden_base_2p_ginja_geometry_thtsubu05_name[10];
+extern char hidden_base_2p_ginja_geometry_thtsubu06_name[10];
+extern char hidden_base_2p_ginja_geometry_thtsubu07_name[10];
+extern char hidden_base_2p_ginja_geometry_thtsubu08_name[10];
+extern NJS_TEXNAME hidden_base_2p_ginja_geometry_02_texture_names[87];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_02;
+extern char hidden_base_2p_ginja_geometry_barria_n01_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_n02_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_n03_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_n04_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_n05_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_n06_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_n07_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_n08_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t01_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t02_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t03_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t04_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t05_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t06_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t07_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t08_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t09_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t10_name[11];
+extern char hidden_base_2p_ginja_geometry_barria_t11_name[11];
+extern char hidden_base_2p_ginja_geometry_bomb01_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb02_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb03_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb04_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb05_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb06_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb07_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb08_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb09_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb10_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb11_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb12_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb13_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb14_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb15_name[7];
+extern char hidden_base_2p_ginja_geometry_bomb16_name[7];
+extern char hidden_base_2p_ginja_geometry_bubble_name[7];
+extern char hidden_base_2p_ginja_geometry_dust01_name[7];
+extern char hidden_base_2p_ginja_geometry_dust02_name[7];
+extern char hidden_base_2p_ginja_geometry_dust03_name[7];
+extern char hidden_base_2p_ginja_geometry_dust04_name[7];
+extern char hidden_base_2p_ginja_geometry_dust05_name[7];
+extern char hidden_base_2p_ginja_geometry_dust06_name[7];
+extern char hidden_base_2p_ginja_geometry_dust07_name[7];
+extern char hidden_base_2p_ginja_geometry_dust08_name[7];
+extern char hidden_base_2p_ginja_geometry_exp01_name[6];
+extern char hidden_base_2p_ginja_geometry_exp02_name[6];
+extern char hidden_base_2p_ginja_geometry_exp03_name[6];
+extern char hidden_base_2p_ginja_geometry_exp04_name[6];
+extern char hidden_base_2p_ginja_geometry_exp05_name[6];
+extern char hidden_base_2p_ginja_geometry_exp06_name[6];
+extern char hidden_base_2p_ginja_geometry_exp07_name[6];
+extern char hidden_base_2p_ginja_geometry_exp08_name[6];
+extern char hidden_base_2p_ginja_geometry_flame01_name[8];
+extern char hidden_base_2p_ginja_geometry_flame02_name[8];
+extern char hidden_base_2p_ginja_geometry_flame03_name[8];
+extern char hidden_base_2p_ginja_geometry_flame04_name[8];
+extern char hidden_base_2p_ginja_geometry_flame05_name[8];
+extern char hidden_base_2p_ginja_geometry_flame06_name[8];
+extern char hidden_base_2p_ginja_geometry_flame07_name[8];
+extern char hidden_base_2p_ginja_geometry_flame08_name[8];
+extern char hidden_base_2p_ginja_geometry_flame09_name[8];
+extern char hidden_base_2p_ginja_geometry_flame10_name[8];
+extern char hidden_base_2p_ginja_geometry_kiran01_name[8];
+extern char hidden_base_2p_ginja_geometry_kiran02_name[8];
+extern char hidden_base_2p_ginja_geometry_kiran03_name[8];
+extern char hidden_base_2p_ginja_geometry_kiran04_name[8];
+extern char hidden_base_2p_ginja_geometry_lens01_name[7];
+extern char hidden_base_2p_ginja_geometry_lens02_name[7];
+extern char hidden_base_2p_ginja_geometry_lens03_name[7];
+extern char hidden_base_2p_ginja_geometry_lens04_name[7];
+extern char hidden_base_2p_ginja_geometry_lens05_name[7];
+extern char hidden_base_2p_ginja_geometry_lens06_name[7];
+extern char hidden_base_2p_ginja_geometry_lens07_name[7];
+extern char hidden_base_2p_ginja_geometry_muteki01_name[9];
+extern char hidden_base_2p_ginja_geometry_muteki02_name[9];
+extern char hidden_base_2p_ginja_geometry_muteki03_name[9];
+extern char hidden_base_2p_ginja_geometry_muteki04_name[9];
+extern char hidden_base_2p_ginja_geometry_muteki05_name[9];
+extern char hidden_base_2p_ginja_geometry_muteki06_name[9];
+extern char hidden_base_2p_ginja_geometry_muteki07_name[9];
+extern char hidden_base_2p_ginja_geometry_muteki08_name[9];
+extern char hidden_base_2p_ginja_geometry_mutekiball_name[11];
+extern char hidden_base_2p_ginja_geometry_p_exp_name[6];
+extern char hidden_base_2p_ginja_geometry_pan_jetb01_name[11];
+extern char hidden_base_2p_ginja_geometry_pan_jetb02_name[11];
+extern char hidden_base_2p_ginja_geometry_pan_jetb03_name[11];
+extern char hidden_base_2p_ginja_geometry_panlight_name[9];
+extern char hidden_base_2p_ginja_geometry_ring01_name[7];
+extern char hidden_base_2p_ginja_geometry_ring02_name[7];
+extern char hidden_base_2p_ginja_geometry_ring03_name[7];
+extern char hidden_base_2p_ginja_geometry_ring04_name[7];
+extern char hidden_base_2p_ginja_geometry_ring05_name[7];
+extern char hidden_base_2p_ginja_geometry_ring06_name[7];
+extern char hidden_base_2p_ginja_geometry_ring07_name[7];
+extern char hidden_base_2p_ginja_geometry_ring08_name[7];
+extern char hidden_base_2p_ginja_geometry_roketthrust01_name[14];
+extern char hidden_base_2p_ginja_geometry_roketthrust02_name[14];
+extern char hidden_base_2p_ginja_geometry_roketthrust03_name[14];
+extern char hidden_base_2p_ginja_geometry_roketthrust04_name[14];
+extern char hidden_base_2p_ginja_geometry_roketthrust05_name[14];
+extern char hidden_base_2p_ginja_geometry_roketthrust06_name[14];
+extern char hidden_base_2p_ginja_geometry_roketthrust07_name[14];
+extern char hidden_base_2p_ginja_geometry_roketthrust08_name[14];
+extern char hidden_base_2p_ginja_geometry_snowp01_name[8];
+extern char hidden_base_2p_ginja_geometry_snowp02_name[8];
+extern char hidden_base_2p_ginja_geometry_snowp03_name[8];
+extern char hidden_base_2p_ginja_geometry_snowp04_name[8];
+extern char hidden_base_2p_ginja_geometry_snowp05_name[8];
+extern char hidden_base_2p_ginja_geometry_snowp06_name[8];
+extern char hidden_base_2p_ginja_geometry_snowp07_name[8];
+extern char hidden_base_2p_ginja_geometry_snowp08_name[8];
+extern char hidden_base_2p_ginja_geometry_splash_a01_name[11];
+extern char hidden_base_2p_ginja_geometry_splash_a02_name[11];
+extern char hidden_base_2p_ginja_geometry_splash_a03_name[11];
+extern char hidden_base_2p_ginja_geometry_splash_a04_name[11];
+extern char hidden_base_2p_ginja_geometry_splash_a05_name[11];
+extern char hidden_base_2p_ginja_geometry_splash_a06_name[11];
+extern char hidden_base_2p_ginja_geometry_splash_a07_name[11];
+extern char hidden_base_2p_ginja_geometry_splash_a08_name[11];
+extern char hidden_base_2p_ginja_geometry_tsuchi_yama_name[12];
+extern char hidden_base_2p_ginja_geometry_watercolumn01_name[14];
+extern NJS_TEXNAME hidden_base_2p_ginja_geometry_03_texture_names[121];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_03;
+extern char hidden_base_2p_ginja_geometry_dz_hb_ahata128_name[15];
+extern char hidden_base_2p_ginja_geometry_dz_hb_asiba128_name[15];
+extern char hidden_base_2p_ginja_geometry_dz_hb_asiba32_name[14];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox256_name[16];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox_aa256_name[19];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox_aaa256_name[20];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox_base256_name[21];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox_danmen128_name[23];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox_up256_name[19];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox_upaa256_name[21];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggbox_upaaa256_name[22];
+extern char hidden_base_2p_ginja_geometry_dz_hb_egghasira_sita128_name[24];
+extern char hidden_base_2p_ginja_geometry_dz_hb_egghasira_ue128_name[22];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggwall256_name[17];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggwall_danmen128_name[24];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggwall_koware_aaa256_name[28];
+extern char hidden_base_2p_ginja_geometry_dz_hb_eggwall_koware_bbb256_name[28];
+extern char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_arm256_name[24];
+extern char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_leg64_name[23];
+extern char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_rid64_name[23];
+extern char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_tank128_name[25];
+extern char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_weight128_name[27];
+extern char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_wire8_name[23];
+extern char hidden_base_2p_ginja_geometry_dz_hb_plant_alpha128_name[21];
+extern char hidden_base_2p_ginja_geometry_dz_hb_sarumat128_name[17];
+extern char hidden_base_2p_ginja_geometry_dz_hb_tubo128_name[14];
+extern char hidden_base_2p_ginja_geometry_dz_hb_tubo_kage32_name[18];
+extern char hidden_base_2p_ginja_geometry_kd_hb_asiba4_name[13];
+extern char hidden_base_2p_ginja_geometry_kd_hb_gckemuri01_name[17];
+extern char hidden_base_2p_ginja_geometry_kd_hb_kage3_name[12];
+extern char hidden_base_2p_ginja_geometry_kd_so_saku1_name[12];
+extern NJS_TEXNAME hidden_base_2p_ginja_geometry_04_texture_names[35];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_04;
+extern char hidden_base_2p_ginja_geometry_kd_hb_ami2_name[11];
+extern char hidden_base_2p_ginja_geometry_kd_hb_hasira3_name[14];
+extern char hidden_base_2p_ginja_geometry_kd_hb_hasira4_name[14];
+extern char hidden_base_2p_ginja_geometry_kd_hb_hasira5_name[14];
+extern char hidden_base_2p_ginja_geometry_kd_hb_kabe1_name[12];
+extern char hidden_base_2p_ginja_geometry_kd_hb_kabe2_name[12];
+extern char hidden_base_2p_ginja_geometry_kd_hb_kage1_name[12];
+extern char hidden_base_2p_ginja_geometry_kd_hb_saku1_name[12];
+extern char hidden_base_2p_ginja_geometry_kd_hb_sekihi1_name[14];
+extern char hidden_base_2p_ginja_geometry_kd_hb_sekihi3_name[14];
+extern char hidden_base_2p_ginja_geometry_kd_hb_sekihi5_name[14];
+extern NJS_TEXNAME hidden_base_2p_ginja_geometry_05_texture_names[11];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_05;
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0001_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0002_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0003_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0004_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0005_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0006_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0007_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0008_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0009_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0010_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0011_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0012_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0013_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0014_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0015_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0016_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0017_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0018_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0019_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0020_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0021_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0022_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0023_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0024_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0025_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0026_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0027_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0028_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0029_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0030_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0031_name[18];
+extern char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0032_name[18];
+extern char hidden_base_2p_ginja_geometry_kd_so_yuka1_name[12];
+extern NJS_TEXNAME hidden_base_2p_ginja_geometry_06_texture_names[33];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_06;
+extern char hidden_base_2p_ginja_geometry_sikake_18_128e_name[15];
+extern char hidden_base_2p_ginja_geometry_sikake_20_128e_name[15];
+extern char hidden_base_2p_ginja_geometry_sikake_46_128e_name[15];
+extern char hidden_base_2p_ginja_geometry_sikake_47_128e_name[15];
+extern NJS_TEXNAME hidden_base_2p_ginja_geometry_07_texture_names[4];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_07;
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc01_name[11] __attribute__((aligned(4))) = "kd_hb_gc01";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc04_name[11] __attribute__((aligned(4))) = "kd_hb_gc04";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc05_name[11] __attribute__((aligned(4))) = "kd_hb_gc05";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc06_name[11] __attribute__((aligned(4))) = "kd_hb_gc06";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc08_name[11] __attribute__((aligned(4))) = "kd_hb_gc08";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc09_name[11] __attribute__((aligned(4))) = "kd_hb_gc09";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc11_name[11] __attribute__((aligned(4))) = "kd_hb_gc11";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc18_name[11] __attribute__((aligned(4))) = "kd_hb_gc18";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc19_name[11] __attribute__((aligned(4))) = "kd_hb_gc19";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc22_name[11] __attribute__((aligned(4))) = "kd_hb_gc22";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc23_name[11] __attribute__((aligned(4))) = "kd_hb_gc23";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc24_name[11] __attribute__((aligned(4))) = "kd_hb_gc24";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc26_name[11] __attribute__((aligned(4))) = "kd_hb_gc26";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc28_name[11] __attribute__((aligned(4))) = "kd_hb_gc28";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc29_name[11] __attribute__((aligned(4))) = "kd_hb_gc29";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc30_name[11] __attribute__((aligned(4))) = "kd_hb_gc30";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc31_name[11] __attribute__((aligned(4))) = "kd_hb_gc31";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc32_name[11] __attribute__((aligned(4))) = "kd_hb_gc32";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc33_name[11] __attribute__((aligned(4))) = "kd_hb_gc33";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gc25_name[11] __attribute__((aligned(4))) = "kd_hb_gc25";
+
+NJS_TEXNAME hidden_base_2p_ginja_geometry_01_texture_names[20] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_01_texture_names.inc"
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_0(hidden_base_2p_ginja_geometry_kd_hb_gc01_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_1(hidden_base_2p_ginja_geometry_kd_hb_gc04_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_2(hidden_base_2p_ginja_geometry_kd_hb_gc05_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_3(hidden_base_2p_ginja_geometry_kd_hb_gc06_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_4(hidden_base_2p_ginja_geometry_kd_hb_gc08_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_5(hidden_base_2p_ginja_geometry_kd_hb_gc09_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_6(hidden_base_2p_ginja_geometry_kd_hb_gc11_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_7(hidden_base_2p_ginja_geometry_kd_hb_gc18_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_8(hidden_base_2p_ginja_geometry_kd_hb_gc19_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_9(hidden_base_2p_ginja_geometry_kd_hb_gc22_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_10(hidden_base_2p_ginja_geometry_kd_hb_gc23_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_11(hidden_base_2p_ginja_geometry_kd_hb_gc24_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_12(hidden_base_2p_ginja_geometry_kd_hb_gc26_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_13(hidden_base_2p_ginja_geometry_kd_hb_gc28_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_14(hidden_base_2p_ginja_geometry_kd_hb_gc29_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_15(hidden_base_2p_ginja_geometry_kd_hb_gc30_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_16(hidden_base_2p_ginja_geometry_kd_hb_gc31_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_17(hidden_base_2p_ginja_geometry_kd_hb_gc32_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_18(hidden_base_2p_ginja_geometry_kd_hb_gc33_name) },
+    { hidden_base_2p_ginja_geometry_01_texture_names_fields_19(hidden_base_2p_ginja_geometry_kd_hb_gc25_name) },
+};
+
+NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_01 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_texture_list_01.inc"
+    hidden_base_2p_ginja_geometry_texture_list_01_fields_0(hidden_base_2p_ginja_geometry_01_texture_names)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_01_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_01_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_01_model_mesh_sets_polygon_indices[42] = {
+ASSET_hidden_base_2p_ginja_geometry_01_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_01_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_01_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_01_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_01_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_01_positions[28] = {
+ASSET_hidden_base_2p_ginja_geometry_01_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_01_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_01_model.inc"
+    hidden_base_2p_ginja_geometry_01_model_fields_0(hidden_base_2p_ginja_geometry_01_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_01_model_mesh_sets, hidden_base_2p_ginja_geometry_01_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_01 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_01.inc"
+    hidden_base_2p_ginja_geometry_object_01_fields_0(&hidden_base_2p_ginja_geometry_01_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_02_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_02_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_02_model_mesh_sets_polygon_indices[26] = {
+ASSET_hidden_base_2p_ginja_geometry_02_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_02_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_02_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_02_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_02_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_02_positions[16] = {
+ASSET_hidden_base_2p_ginja_geometry_02_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_02_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_02_model.inc"
+    hidden_base_2p_ginja_geometry_02_model_fields_0(hidden_base_2p_ginja_geometry_02_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_02_model_mesh_sets, hidden_base_2p_ginja_geometry_02_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_02 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_02.inc"
+    hidden_base_2p_ginja_geometry_object_02_fields_0(&hidden_base_2p_ginja_geometry_02_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_03_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_03_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_03_model_mesh_sets_polygon_indices[26] = {
+ASSET_hidden_base_2p_ginja_geometry_03_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_03_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_03_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_03_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_03_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_03_positions[15] = {
+ASSET_hidden_base_2p_ginja_geometry_03_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_03_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_03_model.inc"
+    hidden_base_2p_ginja_geometry_03_model_fields_0(hidden_base_2p_ginja_geometry_03_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_03_model_mesh_sets, hidden_base_2p_ginja_geometry_03_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_03 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_03.inc"
+    hidden_base_2p_ginja_geometry_object_03_fields_0(&hidden_base_2p_ginja_geometry_03_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_04_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_04_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_04_model_mesh_sets_polygon_indices[24] = {
+ASSET_hidden_base_2p_ginja_geometry_04_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_04_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_04_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_04_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_04_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_04_positions[14] = {
+ASSET_hidden_base_2p_ginja_geometry_04_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_04_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_04_model.inc"
+    hidden_base_2p_ginja_geometry_04_model_fields_0(hidden_base_2p_ginja_geometry_04_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_04_model_mesh_sets, hidden_base_2p_ginja_geometry_04_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_04 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_04.inc"
+    hidden_base_2p_ginja_geometry_object_04_fields_0(&hidden_base_2p_ginja_geometry_04_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_05_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_05_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_05_model_mesh_sets_polygon_indices[22] = {
+ASSET_hidden_base_2p_ginja_geometry_05_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_05_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_05_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_05_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_05_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_05_positions[14] = {
+ASSET_hidden_base_2p_ginja_geometry_05_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_05_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_05_model.inc"
+    hidden_base_2p_ginja_geometry_05_model_fields_0(hidden_base_2p_ginja_geometry_05_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_05_model_mesh_sets, hidden_base_2p_ginja_geometry_05_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_05 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_05.inc"
+    hidden_base_2p_ginja_geometry_object_05_fields_0(&hidden_base_2p_ginja_geometry_05_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_06_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_06_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_06_model_mesh_sets_polygon_indices[34] = {
+ASSET_hidden_base_2p_ginja_geometry_06_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_06_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_06_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_06_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_06_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_06_positions[16] = {
+ASSET_hidden_base_2p_ginja_geometry_06_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_06_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_06_model.inc"
+    hidden_base_2p_ginja_geometry_06_model_fields_0(hidden_base_2p_ginja_geometry_06_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_06_model_mesh_sets, hidden_base_2p_ginja_geometry_06_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_06 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_06.inc"
+    hidden_base_2p_ginja_geometry_object_06_fields_0(&hidden_base_2p_ginja_geometry_06_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_07_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_07_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_07_model_mesh_sets_polygon_indices[132] = {
+ASSET_hidden_base_2p_ginja_geometry_07_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_07_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_07_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_07_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_07_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_07_positions[59] = {
+ASSET_hidden_base_2p_ginja_geometry_07_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_07_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_07_model.inc"
+    hidden_base_2p_ginja_geometry_07_model_fields_0(hidden_base_2p_ginja_geometry_07_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_07_model_mesh_sets, hidden_base_2p_ginja_geometry_07_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_07 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_07.inc"
+    hidden_base_2p_ginja_geometry_object_07_fields_0(&hidden_base_2p_ginja_geometry_07_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_08_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_08_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_08_model_mesh_sets_polygon_indices[24] = {
+ASSET_hidden_base_2p_ginja_geometry_08_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_08_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_08_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_08_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_08_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_08_positions[14] = {
+ASSET_hidden_base_2p_ginja_geometry_08_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_08_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_08_model.inc"
+    hidden_base_2p_ginja_geometry_08_model_fields_0(hidden_base_2p_ginja_geometry_08_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_08_model_mesh_sets, hidden_base_2p_ginja_geometry_08_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_08 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_08.inc"
+    hidden_base_2p_ginja_geometry_object_08_fields_0(&hidden_base_2p_ginja_geometry_08_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_09_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_09_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_09_model_mesh_sets_polygon_indices[84] = {
+ASSET_hidden_base_2p_ginja_geometry_09_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_09_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_09_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_09_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_09_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_09_positions[40] = {
+ASSET_hidden_base_2p_ginja_geometry_09_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_09_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_09_model.inc"
+    hidden_base_2p_ginja_geometry_09_model_fields_0(hidden_base_2p_ginja_geometry_09_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_09_model_mesh_sets, hidden_base_2p_ginja_geometry_09_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_09 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_09.inc"
+    hidden_base_2p_ginja_geometry_object_09_fields_0(&hidden_base_2p_ginja_geometry_09_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_10_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_10_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_10_model_mesh_sets_polygon_indices[28] = {
+ASSET_hidden_base_2p_ginja_geometry_10_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_10_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_10_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_10_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_10_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_10_positions[14] = {
+ASSET_hidden_base_2p_ginja_geometry_10_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_10_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_10_model.inc"
+    hidden_base_2p_ginja_geometry_10_model_fields_0(hidden_base_2p_ginja_geometry_10_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_10_model_mesh_sets, hidden_base_2p_ginja_geometry_10_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_10 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_10.inc"
+    hidden_base_2p_ginja_geometry_object_10_fields_0(&hidden_base_2p_ginja_geometry_10_model, NULL, NULL)
+};
+
+NJS_MATERIAL hidden_base_2p_ginja_geometry_11_materials[1] = {
+ASSET_hidden_base_2p_ginja_geometry_11_materials
+};
+
+Sint16 hidden_base_2p_ginja_geometry_11_model_mesh_sets_polygon_indices[78] = {
+ASSET_hidden_base_2p_ginja_geometry_11_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 hidden_base_2p_ginja_geometry_11_model_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_11_model_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_11_model_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_11_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_11_positions[40] = {
+ASSET_hidden_base_2p_ginja_geometry_11_positions
+};
+
+NJS_MODEL hidden_base_2p_ginja_geometry_11_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_11_model.inc"
+    hidden_base_2p_ginja_geometry_11_model_fields_0(hidden_base_2p_ginja_geometry_11_positions, NULL, (NJS_MESHSET*)&hidden_base_2p_ginja_geometry_11_model_mesh_sets, hidden_base_2p_ginja_geometry_11_materials)
+};
+
+NJS_OBJECT hidden_base_2p_ginja_geometry_object_11 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_11.inc"
+    hidden_base_2p_ginja_geometry_object_11_fields_0(&hidden_base_2p_ginja_geometry_11_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_12_vertex_arrays_positions[10] = {
+ASSET_hidden_base_2p_ginja_geometry_12_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_12_vertex_arrays_colors_01[10] = {
+ASSET_hidden_base_2p_ginja_geometry_12_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_12_vertex_arrays_uvs_02[15] = {
+ASSET_hidden_base_2p_ginja_geometry_12_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_12_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_12_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_12_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_12_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_12_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_12_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_12_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_12_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_12_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_12_transparent_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_12_transparent_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_12_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_12_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_12_model.inc"
+    hidden_base_2p_ginja_geometry_12_model_fields_0(hidden_base_2p_ginja_geometry_12_vertex_arrays, NULL, NULL, hidden_base_2p_ginja_geometry_12_transparent_mesh_sets)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_12 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_12.inc"
+    hidden_base_2p_ginja_geometry_object_12_fields_0(&hidden_base_2p_ginja_geometry_12_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_13_vertex_arrays_positions[112] = {
+ASSET_hidden_base_2p_ginja_geometry_13_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_13_vertex_arrays_colors_01[112] = {
+ASSET_hidden_base_2p_ginja_geometry_13_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_13_vertex_arrays_uvs_02[202] = {
+ASSET_hidden_base_2p_ginja_geometry_13_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_13_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_13_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_13_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_13_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_13_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_13_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_13_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_13_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_13_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_03
+};
+
+Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list
+};
+
+Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01[448] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01
+};
+
+Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_02
+};
+
+Uint8 hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_03[160] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_13_opaque_mesh_sets[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_13_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list) },
+    { hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_fields_1(hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_01, hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_01) },
+    { hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_fields_2(hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_02, hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_02) },
+    { hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_fields_3(hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_mesh_materials_03, hidden_base_2p_ginja_geometry_13_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_13_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_13_model.inc"
+    hidden_base_2p_ginja_geometry_13_model_fields_0(hidden_base_2p_ginja_geometry_13_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_13_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_13 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_13.inc"
+    hidden_base_2p_ginja_geometry_object_13_fields_0(&hidden_base_2p_ginja_geometry_13_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_14_vertex_arrays_positions[4] = {
+ASSET_hidden_base_2p_ginja_geometry_14_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_14_vertex_arrays_colors_01[4] = {
+ASSET_hidden_base_2p_ginja_geometry_14_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_14_vertex_arrays_uvs_02[4] = {
+ASSET_hidden_base_2p_ginja_geometry_14_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_14_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_14_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_14_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_14_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_14_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_14_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_14_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_14_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_14_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_14_transparent_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_14_transparent_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_14_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_14_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_14_model.inc"
+    hidden_base_2p_ginja_geometry_14_model_fields_0(hidden_base_2p_ginja_geometry_14_vertex_arrays, NULL, NULL, hidden_base_2p_ginja_geometry_14_transparent_mesh_sets)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_14 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_14.inc"
+    hidden_base_2p_ginja_geometry_object_14_fields_0(&hidden_base_2p_ginja_geometry_14_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_15_vertex_arrays_positions[4] = {
+ASSET_hidden_base_2p_ginja_geometry_15_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_15_vertex_arrays_colors_01[4] = {
+ASSET_hidden_base_2p_ginja_geometry_15_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_15_vertex_arrays_uvs_02[4] = {
+ASSET_hidden_base_2p_ginja_geometry_15_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_15_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_15_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_15_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_15_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_15_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_15_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_15_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_15_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_15_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_15_transparent_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_15_transparent_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_15_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_15_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_15_model.inc"
+    hidden_base_2p_ginja_geometry_15_model_fields_0(hidden_base_2p_ginja_geometry_15_vertex_arrays, NULL, NULL, hidden_base_2p_ginja_geometry_15_transparent_mesh_sets)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_15 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_15.inc"
+    hidden_base_2p_ginja_geometry_object_15_fields_0(&hidden_base_2p_ginja_geometry_15_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_16_vertex_arrays_positions[80] = {
+ASSET_hidden_base_2p_ginja_geometry_16_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_16_vertex_arrays_colors_01[80] = {
+ASSET_hidden_base_2p_ginja_geometry_16_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_16_vertex_arrays_uvs_02[155] = {
+ASSET_hidden_base_2p_ginja_geometry_16_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_16_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_16_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_16_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_16_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_16_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_16_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_16_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_16_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_16_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01
+};
+
+Uint8 hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list[416] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list
+};
+
+Uint8 hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01[224] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_16_opaque_mesh_sets[2] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_16_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list) },
+    { hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_fields_1(hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_mesh_materials_01, hidden_base_2p_ginja_geometry_16_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_16_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_16_model.inc"
+    hidden_base_2p_ginja_geometry_16_model_fields_0(hidden_base_2p_ginja_geometry_16_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_16_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_16 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_16.inc"
+    hidden_base_2p_ginja_geometry_object_16_fields_0(&hidden_base_2p_ginja_geometry_16_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_17_vertex_arrays_positions[443] = {
+ASSET_hidden_base_2p_ginja_geometry_17_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_17_vertex_arrays_colors_01[443] = {
+ASSET_hidden_base_2p_ginja_geometry_17_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_17_vertex_arrays_uvs_02[658] = {
+ASSET_hidden_base_2p_ginja_geometry_17_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_17_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_17_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_17_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_17_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_17_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_17_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_17_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_17_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_17_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_display_list[5248] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_17_opaque_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_17_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_17_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_17_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_17_model.inc"
+    hidden_base_2p_ginja_geometry_17_model_fields_0(hidden_base_2p_ginja_geometry_17_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_17_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_17 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_17.inc"
+    hidden_base_2p_ginja_geometry_object_17_fields_0(&hidden_base_2p_ginja_geometry_17_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_18_vertex_arrays_positions[10] = {
+ASSET_hidden_base_2p_ginja_geometry_18_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_18_vertex_arrays_colors_01[10] = {
+ASSET_hidden_base_2p_ginja_geometry_18_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_18_vertex_arrays_uvs_02[17] = {
+ASSET_hidden_base_2p_ginja_geometry_18_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_18_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_18_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_18_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_18_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_18_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_18_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_18_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_18_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_18_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_18_transparent_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_18_transparent_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_18_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_18_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_18_model.inc"
+    hidden_base_2p_ginja_geometry_18_model_fields_0(hidden_base_2p_ginja_geometry_18_vertex_arrays, NULL, NULL, hidden_base_2p_ginja_geometry_18_transparent_mesh_sets)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_18 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_18.inc"
+    hidden_base_2p_ginja_geometry_object_18_fields_0(&hidden_base_2p_ginja_geometry_18_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_19_vertex_arrays_positions[17] = {
+ASSET_hidden_base_2p_ginja_geometry_19_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_19_vertex_arrays_colors_01[17] = {
+ASSET_hidden_base_2p_ginja_geometry_19_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_19_vertex_arrays_uvs_02[27] = {
+ASSET_hidden_base_2p_ginja_geometry_19_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_19_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_19_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_19_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_19_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_19_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_19_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_19_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_19_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_19_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_19_transparent_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_19_transparent_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_19_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_19_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_19_model.inc"
+    hidden_base_2p_ginja_geometry_19_model_fields_0(hidden_base_2p_ginja_geometry_19_vertex_arrays, NULL, NULL, hidden_base_2p_ginja_geometry_19_transparent_mesh_sets)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_19 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_19.inc"
+    hidden_base_2p_ginja_geometry_object_19_fields_0(&hidden_base_2p_ginja_geometry_19_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_20_vertex_arrays_positions[77] = {
+ASSET_hidden_base_2p_ginja_geometry_20_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_20_vertex_arrays_colors_01[77] = {
+ASSET_hidden_base_2p_ginja_geometry_20_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_20_vertex_arrays_uvs_02[170] = {
+ASSET_hidden_base_2p_ginja_geometry_20_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_20_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_20_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_20_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_20_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_20_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_20_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_20_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_20_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_20_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_display_list[576] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_20_opaque_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_20_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_20_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_20_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_20_model.inc"
+    hidden_base_2p_ginja_geometry_20_model_fields_0(hidden_base_2p_ginja_geometry_20_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_20_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_20 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_20.inc"
+    hidden_base_2p_ginja_geometry_object_20_fields_0(&hidden_base_2p_ginja_geometry_20_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_21_vertex_arrays_positions[4] = {
+ASSET_hidden_base_2p_ginja_geometry_21_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_21_vertex_arrays_colors_01[4] = {
+ASSET_hidden_base_2p_ginja_geometry_21_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_21_vertex_arrays_uvs_02[4] = {
+ASSET_hidden_base_2p_ginja_geometry_21_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_21_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_21_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_21_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_21_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_21_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_21_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_21_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_21_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_21_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_21_transparent_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_21_transparent_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_21_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_21_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_21_model.inc"
+    hidden_base_2p_ginja_geometry_21_model_fields_0(hidden_base_2p_ginja_geometry_21_vertex_arrays, NULL, NULL, hidden_base_2p_ginja_geometry_21_transparent_mesh_sets)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_21 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_21.inc"
+    hidden_base_2p_ginja_geometry_object_21_fields_0(&hidden_base_2p_ginja_geometry_21_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_22_vertex_arrays_positions[120] = {
+ASSET_hidden_base_2p_ginja_geometry_22_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_22_vertex_arrays_colors_01[120] = {
+ASSET_hidden_base_2p_ginja_geometry_22_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_22_vertex_arrays_uvs_02[202] = {
+ASSET_hidden_base_2p_ginja_geometry_22_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_22_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_22_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_22_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_22_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_22_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_22_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_22_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_22_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_22_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_03
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_04[2] = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_04
+};
+
+Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list[256] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list
+};
+
+Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_01[192] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_01
+};
+
+Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_02[160] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_02
+};
+
+Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_03[160] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_03
+};
+
+Uint8 hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_04[96] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_04
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_22_opaque_mesh_sets[5] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_22_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list) },
+    { hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_fields_1(hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_01, hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_01) },
+    { hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_fields_2(hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_02, hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_02) },
+    { hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_fields_3(hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_03, hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_03) },
+    { hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_fields_4(hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_mesh_materials_04, hidden_base_2p_ginja_geometry_22_opaque_mesh_sets_display_list_04) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_22_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_22_model.inc"
+    hidden_base_2p_ginja_geometry_22_model_fields_0(hidden_base_2p_ginja_geometry_22_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_22_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_22 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_22.inc"
+    hidden_base_2p_ginja_geometry_object_22_fields_0(&hidden_base_2p_ginja_geometry_22_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_23_vertex_arrays_positions[14] = {
+ASSET_hidden_base_2p_ginja_geometry_23_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_23_vertex_arrays_colors_01[14] = {
+ASSET_hidden_base_2p_ginja_geometry_23_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_23_vertex_arrays_uvs_02[22] = {
+ASSET_hidden_base_2p_ginja_geometry_23_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_23_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_23_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_23_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_23_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_23_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_23_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_23_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_23_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_23_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_23_opaque_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_23_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_23_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_23_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_23_model.inc"
+    hidden_base_2p_ginja_geometry_23_model_fields_0(hidden_base_2p_ginja_geometry_23_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_23_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_23 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_23.inc"
+    hidden_base_2p_ginja_geometry_object_23_fields_0(&hidden_base_2p_ginja_geometry_23_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_24_vertex_arrays_positions[96] = {
+ASSET_hidden_base_2p_ginja_geometry_24_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_24_vertex_arrays_colors_01[96] = {
+ASSET_hidden_base_2p_ginja_geometry_24_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_24_vertex_arrays_uvs_02[202] = {
+ASSET_hidden_base_2p_ginja_geometry_24_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_24_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_24_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_24_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_24_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_24_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_24_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_24_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_24_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_24_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_display_list[704] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_24_opaque_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_24_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_24_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_24_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_24_model.inc"
+    hidden_base_2p_ginja_geometry_24_model_fields_0(hidden_base_2p_ginja_geometry_24_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_24_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_24 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_24.inc"
+    hidden_base_2p_ginja_geometry_object_24_fields_0(&hidden_base_2p_ginja_geometry_24_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_25_vertex_arrays_positions[97] = {
+ASSET_hidden_base_2p_ginja_geometry_25_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_25_vertex_arrays_colors_01[97] = {
+ASSET_hidden_base_2p_ginja_geometry_25_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_25_vertex_arrays_uvs_02[202] = {
+ASSET_hidden_base_2p_ginja_geometry_25_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_25_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_25_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_25_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_25_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_25_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_25_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_25_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_25_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_25_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_display_list[704] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_25_opaque_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_25_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_25_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_25_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_25_model.inc"
+    hidden_base_2p_ginja_geometry_25_model_fields_0(hidden_base_2p_ginja_geometry_25_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_25_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_25 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_25.inc"
+    hidden_base_2p_ginja_geometry_object_25_fields_0(&hidden_base_2p_ginja_geometry_25_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_26_vertex_arrays_positions[120] = {
+ASSET_hidden_base_2p_ginja_geometry_26_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_26_vertex_arrays_colors_01[120] = {
+ASSET_hidden_base_2p_ginja_geometry_26_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_26_vertex_arrays_uvs_02[126] = {
+ASSET_hidden_base_2p_ginja_geometry_26_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_26_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_26_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_26_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_26_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_26_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_26_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_26_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_26_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_26_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_display_list[512] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_26_opaque_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_26_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_26_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_26_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_26_model.inc"
+    hidden_base_2p_ginja_geometry_26_model_fields_0(hidden_base_2p_ginja_geometry_26_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_26_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_26 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_26.inc"
+    hidden_base_2p_ginja_geometry_object_26_fields_0(&hidden_base_2p_ginja_geometry_26_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_27_vertex_arrays_positions[120] = {
+ASSET_hidden_base_2p_ginja_geometry_27_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_27_vertex_arrays_colors_01[120] = {
+ASSET_hidden_base_2p_ginja_geometry_27_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_27_vertex_arrays_uvs_02[124] = {
+ASSET_hidden_base_2p_ginja_geometry_27_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_27_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_27_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_27_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_27_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_27_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_27_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_27_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_27_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_27_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials
+};
+
+Uint8 hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_display_list[512] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_27_opaque_mesh_sets[1] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_27_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_27_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_27_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_27_model.inc"
+    hidden_base_2p_ginja_geometry_27_model_fields_0(hidden_base_2p_ginja_geometry_27_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_27_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_27 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_27.inc"
+    hidden_base_2p_ginja_geometry_object_27_fields_0(&hidden_base_2p_ginja_geometry_27_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_28_vertex_arrays_positions[311] = {
+ASSET_hidden_base_2p_ginja_geometry_28_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_28_vertex_arrays_colors_01[311] = {
+ASSET_hidden_base_2p_ginja_geometry_28_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_28_vertex_arrays_uvs_02[642] = {
+ASSET_hidden_base_2p_ginja_geometry_28_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_28_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_28_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_28_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_28_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_28_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_28_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_28_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_28_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_28_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials_01[3] = {
+ASSET_hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials_01
+};
+
+Uint8 hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list[896] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list
+};
+
+Uint8 hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01[2976] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_28_opaque_mesh_sets[2] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_28_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list) },
+    { hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_fields_1(hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_mesh_materials_01, hidden_base_2p_ginja_geometry_28_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_28_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_28_model.inc"
+    hidden_base_2p_ginja_geometry_28_model_fields_0(hidden_base_2p_ginja_geometry_28_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_28_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_28 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_28.inc"
+    hidden_base_2p_ginja_geometry_object_28_fields_0(&hidden_base_2p_ginja_geometry_28_model, NULL, NULL)
+};
+
+NJS_POINT3 hidden_base_2p_ginja_geometry_29_vertex_arrays_positions[90] = {
+ASSET_hidden_base_2p_ginja_geometry_29_vertex_arrays_positions
+};
+
+Uint32 hidden_base_2p_ginja_geometry_29_vertex_arrays_colors_01[90] = {
+ASSET_hidden_base_2p_ginja_geometry_29_vertex_arrays_colors_01
+};
+
+NJS_TEX hidden_base_2p_ginja_geometry_29_vertex_arrays_uvs_02[139] = {
+ASSET_hidden_base_2p_ginja_geometry_29_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY hidden_base_2p_ginja_geometry_29_vertex_arrays[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_29_vertex_arrays.inc"
+    { hidden_base_2p_ginja_geometry_29_vertex_arrays_fields_0(hidden_base_2p_ginja_geometry_29_vertex_arrays_positions) },
+    { hidden_base_2p_ginja_geometry_29_vertex_arrays_fields_1(hidden_base_2p_ginja_geometry_29_vertex_arrays_colors_01) },
+    { hidden_base_2p_ginja_geometry_29_vertex_arrays_fields_2(hidden_base_2p_ginja_geometry_29_vertex_arrays_uvs_02) },
+    { hidden_base_2p_ginja_geometry_29_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_03
+};
+
+Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list
+};
+
+Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01[320] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01
+};
+
+Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_02
+};
+
+Uint8 hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_03[192] __attribute__((aligned(32))) = {
+ASSET_hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET hidden_base_2p_ginja_geometry_29_opaque_mesh_sets[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_29_opaque_mesh_sets.inc"
+    { hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_fields_0(hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials, hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list) },
+    { hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_fields_1(hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_01, hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_01) },
+    { hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_fields_2(hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_02, hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_02) },
+    { hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_fields_3(hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_mesh_materials_03, hidden_base_2p_ginja_geometry_29_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL hidden_base_2p_ginja_geometry_29_model = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_29_model.inc"
+    hidden_base_2p_ginja_geometry_29_model_fields_0(hidden_base_2p_ginja_geometry_29_vertex_arrays, NULL, hidden_base_2p_ginja_geometry_29_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT hidden_base_2p_ginja_geometry_object_29 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_object_29.inc"
+    hidden_base_2p_ginja_geometry_object_29_fields_0(&hidden_base_2p_ginja_geometry_29_model, NULL, NULL)
+};
+
+OBJ_LANDENTRY hidden_base_2p_ginja_geometry_land_entries[29] __attribute__((aligned(32))) = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_land_entries.inc"
+    { hidden_base_2p_ginja_geometry_land_entries_fields_0((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_29, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_1((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_28, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_2((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_27, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_3((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_26, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_4((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_25, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_5((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_24, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_6((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_23, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_7((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_22, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_8((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_21, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_9((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_20, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_10((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_19, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_11((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_18, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_12((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_17, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_13((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_16, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_14((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_15, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_15((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_14, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_16((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_13, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_17((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_12, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_18((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_01, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_19((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_02, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_20((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_03, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_21((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_04, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_22((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_05, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_23((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_06, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_24((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_07, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_25((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_08, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_26((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_09, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_27((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_10, NULL) },
+    { hidden_base_2p_ginja_geometry_land_entries_fields_28((ANY_OBJECT*)&hidden_base_2p_ginja_geometry_object_11, NULL) },
+};
+
+char hidden_base_2p_ginja_geometry_landtx48_name[9] __attribute__((aligned(4))) = "landtx48";
+
+OBJ_LANDTABLE hidden_base_2p_ginja_geometry_land_table = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_land_table.inc"
+    hidden_base_2p_ginja_geometry_land_table_fields_0(hidden_base_2p_ginja_geometry_land_entries, NULL, hidden_base_2p_ginja_geometry_landtx48_name, &hidden_base_2p_ginja_geometry_texture_list_01)
+};
+
+char hidden_base_2p_ginja_geometry_bombfire_name[9] __attribute__((aligned(8))) = "bombfire";
+
+char hidden_base_2p_ginja_geometry_itemp_10ring_name[13] __attribute__((aligned(4))) = "itemp_10ring";
+
+char hidden_base_2p_ginja_geometry_itemp_1up_name[10] __attribute__((aligned(4))) = "itemp_1up";
+
+char hidden_base_2p_ginja_geometry_itemp_1up2_name[11] __attribute__((aligned(4))) = "itemp_1up2";
+
+char hidden_base_2p_ginja_geometry_itemp_1up3_name[11] __attribute__((aligned(4))) = "itemp_1up3";
+
+char hidden_base_2p_ginja_geometry_itemp_1up4_name[11] __attribute__((aligned(4))) = "itemp_1up4";
+
+char hidden_base_2p_ginja_geometry_itemp_1up5_name[11] __attribute__((aligned(4))) = "itemp_1up5";
+
+char hidden_base_2p_ginja_geometry_itemp_1up6_name[11] __attribute__((aligned(4))) = "itemp_1up6";
+
+char hidden_base_2p_ginja_geometry_itemp_20ring_name[13] __attribute__((aligned(4))) = "itemp_20ring";
+
+char hidden_base_2p_ginja_geometry_itemp_5ring_name[12] __attribute__((aligned(4))) = "itemp_5ring";
+
+char hidden_base_2p_ginja_geometry_itemp_barrier_name[14] __attribute__((aligned(4))) = "itemp_barrier";
+
+char hidden_base_2p_ginja_geometry_itemp_bomb_name[11] __attribute__((aligned(4))) = "itemp_bomb";
+
+char hidden_base_2p_ginja_geometry_itemp_life_name[11] __attribute__((aligned(4))) = "itemp_life";
+
+char hidden_base_2p_ginja_geometry_itemp_magnet_name[13] __attribute__((aligned(4))) = "itemp_magnet";
+
+char hidden_base_2p_ginja_geometry_itemp_randomring_name[17] __attribute__((aligned(4))) = "itemp_randomring";
+
+char hidden_base_2p_ginja_geometry_itemp_speed_name[12] __attribute__((aligned(4))) = "itemp_speed";
+
+char hidden_base_2p_ginja_geometry_itemp_super_name[12] __attribute__((aligned(4))) = "itemp_super";
+
+char hidden_base_2p_ginja_geometry_kyotu32_marukage_name[17] __attribute__((aligned(4))) = "kyotu32_marukage";
+
+char hidden_base_2p_ginja_geometry_kyotu64_marukage_name[17] __attribute__((aligned(4))) = "kyotu64_marukage";
+
+char hidden_base_2p_ginja_geometry_sikake_01_128_name[14] __attribute__((aligned(4))) = "sikake_01_128";
+
+char hidden_base_2p_ginja_geometry_sikake_02_128_name[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char hidden_base_2p_ginja_geometry_sikake_03_64_name[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+char hidden_base_2p_ginja_geometry_sikake_04_64_name[13] __attribute__((aligned(4))) = "sikake_04_64";
+
+char hidden_base_2p_ginja_geometry_sikake_05_64_name[13] __attribute__((aligned(4))) = "sikake_05_64";
+
+char hidden_base_2p_ginja_geometry_sikake_06_64_name[13] __attribute__((aligned(4))) = "sikake_06_64";
+
+char hidden_base_2p_ginja_geometry_sikake_07_64_name[13] __attribute__((aligned(4))) = "sikake_07_64";
+
+char hidden_base_2p_ginja_geometry_sikake_08_64_name[13] __attribute__((aligned(4))) = "sikake_08_64";
+
+char hidden_base_2p_ginja_geometry_sikake_09_32_name[13] __attribute__((aligned(4))) = "sikake_09_32";
+
+char hidden_base_2p_ginja_geometry_sikake_10_128_name[14] __attribute__((aligned(4))) = "sikake_10_128";
+
+char hidden_base_2p_ginja_geometry_sikake_11_64_name[13] __attribute__((aligned(4))) = "sikake_11_64";
+
+char hidden_base_2p_ginja_geometry_sikake_12_64_name[13] __attribute__((aligned(4))) = "sikake_12_64";
+
+char hidden_base_2p_ginja_geometry_sikake_13_64_name[13] __attribute__((aligned(4))) = "sikake_13_64";
+
+char hidden_base_2p_ginja_geometry_sikake_14_32_name[13] __attribute__((aligned(4))) = "sikake_14_32";
+
+char hidden_base_2p_ginja_geometry_sikake_15_64_name[13] __attribute__((aligned(4))) = "sikake_15_64";
+
+char hidden_base_2p_ginja_geometry_sikake_16_64_name[13] __attribute__((aligned(4))) = "sikake_16_64";
+
+char hidden_base_2p_ginja_geometry_sikake_17_64_name[13] __attribute__((aligned(4))) = "sikake_17_64";
+
+char hidden_base_2p_ginja_geometry_sikake_18_128_name[14] __attribute__((aligned(4))) = "sikake_18_128";
+
+char hidden_base_2p_ginja_geometry_sikake_19_128_name[14] __attribute__((aligned(4))) = "sikake_19_128";
+
+char hidden_base_2p_ginja_geometry_sikake_20_128_name[14] __attribute__((aligned(4))) = "sikake_20_128";
+
+char hidden_base_2p_ginja_geometry_sikake_21_128_name[14] __attribute__((aligned(4))) = "sikake_21_128";
+
+char hidden_base_2p_ginja_geometry_sikake_22_64_name[13] __attribute__((aligned(4))) = "sikake_22_64";
+
+char hidden_base_2p_ginja_geometry_sikake_23_64_name[13] __attribute__((aligned(4))) = "sikake_23_64";
+
+char hidden_base_2p_ginja_geometry_sikake_24_64_name[13] __attribute__((aligned(4))) = "sikake_24_64";
+
+char hidden_base_2p_ginja_geometry_sikake_25_64_name[13] __attribute__((aligned(4))) = "sikake_25_64";
+
+char hidden_base_2p_ginja_geometry_sikake_26_64_name[13] __attribute__((aligned(4))) = "sikake_26_64";
+
+char hidden_base_2p_ginja_geometry_sikake_27_64_name[13] __attribute__((aligned(4))) = "sikake_27_64";
+
+char hidden_base_2p_ginja_geometry_sikake_28_64_name[13] __attribute__((aligned(4))) = "sikake_28_64";
+
+char hidden_base_2p_ginja_geometry_sikake_29_64_name[13] __attribute__((aligned(4))) = "sikake_29_64";
+
+char hidden_base_2p_ginja_geometry_sikake_30_64_name[13] __attribute__((aligned(4))) = "sikake_30_64";
+
+char hidden_base_2p_ginja_geometry_sikake_31_128_name[14] __attribute__((aligned(4))) = "sikake_31_128";
+
+char hidden_base_2p_ginja_geometry_sikake_32_64_name[13] __attribute__((aligned(4))) = "sikake_32_64";
+
+char hidden_base_2p_ginja_geometry_sikake_33_128_name[14] __attribute__((aligned(4))) = "sikake_33_128";
+
+char hidden_base_2p_ginja_geometry_sikake_34_64_name[13] __attribute__((aligned(4))) = "sikake_34_64";
+
+char hidden_base_2p_ginja_geometry_sikake_35_32_name[13] __attribute__((aligned(4))) = "sikake_35_32";
+
+char hidden_base_2p_ginja_geometry_sikake_36_32_name[13] __attribute__((aligned(4))) = "sikake_36_32";
+
+char hidden_base_2p_ginja_geometry_sikake_37_32_name[13] __attribute__((aligned(4))) = "sikake_37_32";
+
+char hidden_base_2p_ginja_geometry_sikake_38_128_name[14] __attribute__((aligned(4))) = "sikake_38_128";
+
+char hidden_base_2p_ginja_geometry_sikake_39_128_name[14] __attribute__((aligned(4))) = "sikake_39_128";
+
+char hidden_base_2p_ginja_geometry_sikake_40_64_name[13] __attribute__((aligned(4))) = "sikake_40_64";
+
+char hidden_base_2p_ginja_geometry_sikake_41_32_name[13] __attribute__((aligned(4))) = "sikake_41_32";
+
+char hidden_base_2p_ginja_geometry_sikake_42_32_name[13] __attribute__((aligned(4))) = "sikake_42_32";
+
+char hidden_base_2p_ginja_geometry_sikake_43_32_name[13] __attribute__((aligned(4))) = "sikake_43_32";
+
+char hidden_base_2p_ginja_geometry_sikake_44_32_name[13] __attribute__((aligned(4))) = "sikake_44_32";
+
+char hidden_base_2p_ginja_geometry_sikake_45_64_name[13] __attribute__((aligned(4))) = "sikake_45_64";
+
+char hidden_base_2p_ginja_geometry_sikake_46_128_name[14] __attribute__((aligned(4))) = "sikake_46_128";
+
+char hidden_base_2p_ginja_geometry_sikake_47_128_name[14] __attribute__((aligned(4))) = "sikake_47_128";
+
+char hidden_base_2p_ginja_geometry_sikake_48_64_name[13] __attribute__((aligned(4))) = "sikake_48_64";
+
+char hidden_base_2p_ginja_geometry_sikake_49_64_name[13] __attribute__((aligned(4))) = "sikake_49_64";
+
+char hidden_base_2p_ginja_geometry_sikake_50_64_name[13] __attribute__((aligned(4))) = "sikake_50_64";
+
+char hidden_base_2p_ginja_geometry_sikake_51_64_name[13] __attribute__((aligned(4))) = "sikake_51_64";
+
+char hidden_base_2p_ginja_geometry_sikake_52_32_name[13] __attribute__((aligned(4))) = "sikake_52_32";
+
+char hidden_base_2p_ginja_geometry_thhikari01_name[11] __attribute__((aligned(4))) = "thhikari01";
+
+char hidden_base_2p_ginja_geometry_thhikari02_name[11] __attribute__((aligned(4))) = "thhikari02";
+
+char hidden_base_2p_ginja_geometry_thhikari03_name[11] __attribute__((aligned(4))) = "thhikari03";
+
+char hidden_base_2p_ginja_geometry_thhikari04_name[11] __attribute__((aligned(4))) = "thhikari04";
+
+char hidden_base_2p_ginja_geometry_thhikari05_name[11] __attribute__((aligned(4))) = "thhikari05";
+
+char hidden_base_2p_ginja_geometry_thhikari06_name[11] __attribute__((aligned(4))) = "thhikari06";
+
+char hidden_base_2p_ginja_geometry_thhikari07_name[11] __attribute__((aligned(4))) = "thhikari07";
+
+char hidden_base_2p_ginja_geometry_thhikari08_name[11] __attribute__((aligned(4))) = "thhikari08";
+
+char hidden_base_2p_ginja_geometry_thtsubu01_name[10] __attribute__((aligned(4))) = "thtsubu01";
+
+char hidden_base_2p_ginja_geometry_thtsubu02_name[10] __attribute__((aligned(4))) = "thtsubu02";
+
+char hidden_base_2p_ginja_geometry_thtsubu03_name[10] __attribute__((aligned(4))) = "thtsubu03";
+
+char hidden_base_2p_ginja_geometry_thtsubu04_name[10] __attribute__((aligned(4))) = "thtsubu04";
+
+char hidden_base_2p_ginja_geometry_thtsubu05_name[10] __attribute__((aligned(4))) = "thtsubu05";
+
+char hidden_base_2p_ginja_geometry_thtsubu06_name[10] __attribute__((aligned(4))) = "thtsubu06";
+
+char hidden_base_2p_ginja_geometry_thtsubu07_name[10] __attribute__((aligned(4))) = "thtsubu07";
+
+char hidden_base_2p_ginja_geometry_thtsubu08_name[10] __attribute__((aligned(4))) = "thtsubu08";
+
+NJS_TEXNAME hidden_base_2p_ginja_geometry_02_texture_names[87] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_02_texture_names.inc"
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_0(hidden_base_2p_ginja_geometry_bombfire_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_1(hidden_base_2p_ginja_geometry_itemp_10ring_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_2(hidden_base_2p_ginja_geometry_itemp_1up_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_3(hidden_base_2p_ginja_geometry_itemp_1up2_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_4(hidden_base_2p_ginja_geometry_itemp_1up3_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_5(hidden_base_2p_ginja_geometry_itemp_1up4_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_6(hidden_base_2p_ginja_geometry_itemp_1up5_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_7(hidden_base_2p_ginja_geometry_itemp_1up6_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_8(hidden_base_2p_ginja_geometry_itemp_20ring_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_9(hidden_base_2p_ginja_geometry_itemp_5ring_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_10(hidden_base_2p_ginja_geometry_itemp_barrier_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_11(hidden_base_2p_ginja_geometry_itemp_bomb_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_12(hidden_base_2p_ginja_geometry_itemp_life_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_13(hidden_base_2p_ginja_geometry_itemp_magnet_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_14(hidden_base_2p_ginja_geometry_itemp_randomring_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_15(hidden_base_2p_ginja_geometry_itemp_speed_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_16(hidden_base_2p_ginja_geometry_itemp_super_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_17(hidden_base_2p_ginja_geometry_kyotu32_marukage_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_18(hidden_base_2p_ginja_geometry_kyotu64_marukage_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_19(hidden_base_2p_ginja_geometry_sikake_01_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_20(hidden_base_2p_ginja_geometry_sikake_02_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_21(hidden_base_2p_ginja_geometry_sikake_03_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_22(hidden_base_2p_ginja_geometry_sikake_04_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_23(hidden_base_2p_ginja_geometry_sikake_05_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_24(hidden_base_2p_ginja_geometry_sikake_06_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_25(hidden_base_2p_ginja_geometry_sikake_07_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_26(hidden_base_2p_ginja_geometry_sikake_08_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_27(hidden_base_2p_ginja_geometry_sikake_09_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_28(hidden_base_2p_ginja_geometry_sikake_10_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_29(hidden_base_2p_ginja_geometry_sikake_11_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_30(hidden_base_2p_ginja_geometry_sikake_12_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_31(hidden_base_2p_ginja_geometry_sikake_13_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_32(hidden_base_2p_ginja_geometry_sikake_14_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_33(hidden_base_2p_ginja_geometry_sikake_15_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_34(hidden_base_2p_ginja_geometry_sikake_16_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_35(hidden_base_2p_ginja_geometry_sikake_17_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_36(hidden_base_2p_ginja_geometry_sikake_18_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_37(hidden_base_2p_ginja_geometry_sikake_19_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_38(hidden_base_2p_ginja_geometry_sikake_20_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_39(hidden_base_2p_ginja_geometry_sikake_21_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_40(hidden_base_2p_ginja_geometry_sikake_22_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_41(hidden_base_2p_ginja_geometry_sikake_23_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_42(hidden_base_2p_ginja_geometry_sikake_24_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_43(hidden_base_2p_ginja_geometry_sikake_25_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_44(hidden_base_2p_ginja_geometry_sikake_26_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_45(hidden_base_2p_ginja_geometry_sikake_27_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_46(hidden_base_2p_ginja_geometry_sikake_28_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_47(hidden_base_2p_ginja_geometry_sikake_29_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_48(hidden_base_2p_ginja_geometry_sikake_30_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_49(hidden_base_2p_ginja_geometry_sikake_31_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_50(hidden_base_2p_ginja_geometry_sikake_32_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_51(hidden_base_2p_ginja_geometry_sikake_33_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_52(hidden_base_2p_ginja_geometry_sikake_34_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_53(hidden_base_2p_ginja_geometry_sikake_35_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_54(hidden_base_2p_ginja_geometry_sikake_36_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_55(hidden_base_2p_ginja_geometry_sikake_37_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_56(hidden_base_2p_ginja_geometry_sikake_38_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_57(hidden_base_2p_ginja_geometry_sikake_39_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_58(hidden_base_2p_ginja_geometry_sikake_40_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_59(hidden_base_2p_ginja_geometry_sikake_41_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_60(hidden_base_2p_ginja_geometry_sikake_42_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_61(hidden_base_2p_ginja_geometry_sikake_43_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_62(hidden_base_2p_ginja_geometry_sikake_44_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_63(hidden_base_2p_ginja_geometry_sikake_45_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_64(hidden_base_2p_ginja_geometry_sikake_46_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_65(hidden_base_2p_ginja_geometry_sikake_47_128_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_66(hidden_base_2p_ginja_geometry_sikake_48_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_67(hidden_base_2p_ginja_geometry_sikake_49_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_68(hidden_base_2p_ginja_geometry_sikake_50_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_69(hidden_base_2p_ginja_geometry_sikake_51_64_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_70(hidden_base_2p_ginja_geometry_sikake_52_32_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_71(hidden_base_2p_ginja_geometry_thhikari01_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_72(hidden_base_2p_ginja_geometry_thhikari02_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_73(hidden_base_2p_ginja_geometry_thhikari03_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_74(hidden_base_2p_ginja_geometry_thhikari04_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_75(hidden_base_2p_ginja_geometry_thhikari05_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_76(hidden_base_2p_ginja_geometry_thhikari06_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_77(hidden_base_2p_ginja_geometry_thhikari07_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_78(hidden_base_2p_ginja_geometry_thhikari08_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_79(hidden_base_2p_ginja_geometry_thtsubu01_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_80(hidden_base_2p_ginja_geometry_thtsubu02_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_81(hidden_base_2p_ginja_geometry_thtsubu03_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_82(hidden_base_2p_ginja_geometry_thtsubu04_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_83(hidden_base_2p_ginja_geometry_thtsubu05_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_84(hidden_base_2p_ginja_geometry_thtsubu06_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_85(hidden_base_2p_ginja_geometry_thtsubu07_name) },
+    { hidden_base_2p_ginja_geometry_02_texture_names_fields_86(hidden_base_2p_ginja_geometry_thtsubu08_name) },
+};
+
+NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_02 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_texture_list_02.inc"
+    hidden_base_2p_ginja_geometry_texture_list_02_fields_0(hidden_base_2p_ginja_geometry_02_texture_names)
+};
+
+char hidden_base_2p_ginja_geometry_barria_n01_name[11] __attribute__((aligned(4))) = "barria_n01";
+
+char hidden_base_2p_ginja_geometry_barria_n02_name[11] __attribute__((aligned(4))) = "barria_n02";
+
+char hidden_base_2p_ginja_geometry_barria_n03_name[11] __attribute__((aligned(4))) = "barria_n03";
+
+char hidden_base_2p_ginja_geometry_barria_n04_name[11] __attribute__((aligned(4))) = "barria_n04";
+
+char hidden_base_2p_ginja_geometry_barria_n05_name[11] __attribute__((aligned(4))) = "barria_n05";
+
+char hidden_base_2p_ginja_geometry_barria_n06_name[11] __attribute__((aligned(4))) = "barria_n06";
+
+char hidden_base_2p_ginja_geometry_barria_n07_name[11] __attribute__((aligned(4))) = "barria_n07";
+
+char hidden_base_2p_ginja_geometry_barria_n08_name[11] __attribute__((aligned(4))) = "barria_n08";
+
+char hidden_base_2p_ginja_geometry_barria_t01_name[11] __attribute__((aligned(4))) = "barria_t01";
+
+char hidden_base_2p_ginja_geometry_barria_t02_name[11] __attribute__((aligned(4))) = "barria_t02";
+
+char hidden_base_2p_ginja_geometry_barria_t03_name[11] __attribute__((aligned(4))) = "barria_t03";
+
+char hidden_base_2p_ginja_geometry_barria_t04_name[11] __attribute__((aligned(4))) = "barria_t04";
+
+char hidden_base_2p_ginja_geometry_barria_t05_name[11] __attribute__((aligned(4))) = "barria_t05";
+
+char hidden_base_2p_ginja_geometry_barria_t06_name[11] __attribute__((aligned(4))) = "barria_t06";
+
+char hidden_base_2p_ginja_geometry_barria_t07_name[11] __attribute__((aligned(4))) = "barria_t07";
+
+char hidden_base_2p_ginja_geometry_barria_t08_name[11] __attribute__((aligned(4))) = "barria_t08";
+
+char hidden_base_2p_ginja_geometry_barria_t09_name[11] __attribute__((aligned(4))) = "barria_t09";
+
+char hidden_base_2p_ginja_geometry_barria_t10_name[11] __attribute__((aligned(4))) = "barria_t10";
+
+char hidden_base_2p_ginja_geometry_barria_t11_name[11] __attribute__((aligned(4))) = "barria_t11";
+
+char hidden_base_2p_ginja_geometry_bomb01_name[7] __attribute__((aligned(4))) = "bomb01";
+
+char hidden_base_2p_ginja_geometry_bomb02_name[7] __attribute__((aligned(4))) = "bomb02";
+
+char hidden_base_2p_ginja_geometry_bomb03_name[7] __attribute__((aligned(4))) = "bomb03";
+
+char hidden_base_2p_ginja_geometry_bomb04_name[7] __attribute__((aligned(4))) = "bomb04";
+
+char hidden_base_2p_ginja_geometry_bomb05_name[7] __attribute__((aligned(4))) = "bomb05";
+
+char hidden_base_2p_ginja_geometry_bomb06_name[7] __attribute__((aligned(4))) = "bomb06";
+
+char hidden_base_2p_ginja_geometry_bomb07_name[7] __attribute__((aligned(4))) = "bomb07";
+
+char hidden_base_2p_ginja_geometry_bomb08_name[7] __attribute__((aligned(4))) = "bomb08";
+
+char hidden_base_2p_ginja_geometry_bomb09_name[7] __attribute__((aligned(4))) = "bomb09";
+
+char hidden_base_2p_ginja_geometry_bomb10_name[7] __attribute__((aligned(4))) = "bomb10";
+
+char hidden_base_2p_ginja_geometry_bomb11_name[7] __attribute__((aligned(4))) = "bomb11";
+
+char hidden_base_2p_ginja_geometry_bomb12_name[7] __attribute__((aligned(4))) = "bomb12";
+
+char hidden_base_2p_ginja_geometry_bomb13_name[7] __attribute__((aligned(4))) = "bomb13";
+
+char hidden_base_2p_ginja_geometry_bomb14_name[7] __attribute__((aligned(4))) = "bomb14";
+
+char hidden_base_2p_ginja_geometry_bomb15_name[7] __attribute__((aligned(4))) = "bomb15";
+
+char hidden_base_2p_ginja_geometry_bomb16_name[7] __attribute__((aligned(4))) = "bomb16";
+
+char hidden_base_2p_ginja_geometry_bubble_name[7] __attribute__((aligned(4))) = "bubble";
+
+char hidden_base_2p_ginja_geometry_dust01_name[7] __attribute__((aligned(4))) = "dust01";
+
+char hidden_base_2p_ginja_geometry_dust02_name[7] __attribute__((aligned(4))) = "dust02";
+
+char hidden_base_2p_ginja_geometry_dust03_name[7] __attribute__((aligned(4))) = "dust03";
+
+char hidden_base_2p_ginja_geometry_dust04_name[7] __attribute__((aligned(4))) = "dust04";
+
+char hidden_base_2p_ginja_geometry_dust05_name[7] __attribute__((aligned(4))) = "dust05";
+
+char hidden_base_2p_ginja_geometry_dust06_name[7] __attribute__((aligned(4))) = "dust06";
+
+char hidden_base_2p_ginja_geometry_dust07_name[7] __attribute__((aligned(4))) = "dust07";
+
+char hidden_base_2p_ginja_geometry_dust08_name[7] __attribute__((aligned(4))) = "dust08";
+
+char hidden_base_2p_ginja_geometry_exp01_name[6] __attribute__((aligned(4))) = "exp01";
+
+char hidden_base_2p_ginja_geometry_exp02_name[6] __attribute__((aligned(4))) = "exp02";
+
+char hidden_base_2p_ginja_geometry_exp03_name[6] __attribute__((aligned(4))) = "exp03";
+
+char hidden_base_2p_ginja_geometry_exp04_name[6] __attribute__((aligned(4))) = "exp04";
+
+char hidden_base_2p_ginja_geometry_exp05_name[6] __attribute__((aligned(4))) = "exp05";
+
+char hidden_base_2p_ginja_geometry_exp06_name[6] __attribute__((aligned(4))) = "exp06";
+
+char hidden_base_2p_ginja_geometry_exp07_name[6] __attribute__((aligned(4))) = "exp07";
+
+char hidden_base_2p_ginja_geometry_exp08_name[6] __attribute__((aligned(4))) = "exp08";
+
+char hidden_base_2p_ginja_geometry_flame01_name[8] __attribute__((aligned(4))) = "flame01";
+
+char hidden_base_2p_ginja_geometry_flame02_name[8] __attribute__((aligned(4))) = "flame02";
+
+char hidden_base_2p_ginja_geometry_flame03_name[8] __attribute__((aligned(4))) = "flame03";
+
+char hidden_base_2p_ginja_geometry_flame04_name[8] __attribute__((aligned(4))) = "flame04";
+
+char hidden_base_2p_ginja_geometry_flame05_name[8] __attribute__((aligned(4))) = "flame05";
+
+char hidden_base_2p_ginja_geometry_flame06_name[8] __attribute__((aligned(4))) = "flame06";
+
+char hidden_base_2p_ginja_geometry_flame07_name[8] __attribute__((aligned(4))) = "flame07";
+
+char hidden_base_2p_ginja_geometry_flame08_name[8] __attribute__((aligned(4))) = "flame08";
+
+char hidden_base_2p_ginja_geometry_flame09_name[8] __attribute__((aligned(4))) = "flame09";
+
+char hidden_base_2p_ginja_geometry_flame10_name[8] __attribute__((aligned(4))) = "flame10";
+
+char hidden_base_2p_ginja_geometry_kiran01_name[8] __attribute__((aligned(4))) = "kiran01";
+
+char hidden_base_2p_ginja_geometry_kiran02_name[8] __attribute__((aligned(4))) = "kiran02";
+
+char hidden_base_2p_ginja_geometry_kiran03_name[8] __attribute__((aligned(4))) = "kiran03";
+
+char hidden_base_2p_ginja_geometry_kiran04_name[8] __attribute__((aligned(4))) = "kiran04";
+
+char hidden_base_2p_ginja_geometry_lens01_name[7] __attribute__((aligned(4))) = "lens01";
+
+char hidden_base_2p_ginja_geometry_lens02_name[7] __attribute__((aligned(4))) = "lens02";
+
+char hidden_base_2p_ginja_geometry_lens03_name[7] __attribute__((aligned(4))) = "lens03";
+
+char hidden_base_2p_ginja_geometry_lens04_name[7] __attribute__((aligned(4))) = "lens04";
+
+char hidden_base_2p_ginja_geometry_lens05_name[7] __attribute__((aligned(4))) = "lens05";
+
+char hidden_base_2p_ginja_geometry_lens06_name[7] __attribute__((aligned(4))) = "lens06";
+
+char hidden_base_2p_ginja_geometry_lens07_name[7] __attribute__((aligned(4))) = "lens07";
+
+char hidden_base_2p_ginja_geometry_muteki01_name[9] __attribute__((aligned(4))) = "muteki01";
+
+char hidden_base_2p_ginja_geometry_muteki02_name[9] __attribute__((aligned(4))) = "muteki02";
+
+char hidden_base_2p_ginja_geometry_muteki03_name[9] __attribute__((aligned(4))) = "muteki03";
+
+char hidden_base_2p_ginja_geometry_muteki04_name[9] __attribute__((aligned(4))) = "muteki04";
+
+char hidden_base_2p_ginja_geometry_muteki05_name[9] __attribute__((aligned(4))) = "muteki05";
+
+char hidden_base_2p_ginja_geometry_muteki06_name[9] __attribute__((aligned(4))) = "muteki06";
+
+char hidden_base_2p_ginja_geometry_muteki07_name[9] __attribute__((aligned(4))) = "muteki07";
+
+char hidden_base_2p_ginja_geometry_muteki08_name[9] __attribute__((aligned(4))) = "muteki08";
+
+char hidden_base_2p_ginja_geometry_mutekiball_name[11] __attribute__((aligned(4))) = "mutekiball";
+
+char hidden_base_2p_ginja_geometry_p_exp_name[6] __attribute__((aligned(4))) = "p_exp";
+
+char hidden_base_2p_ginja_geometry_pan_jetb01_name[11] __attribute__((aligned(4))) = "pan_jetb01";
+
+char hidden_base_2p_ginja_geometry_pan_jetb02_name[11] __attribute__((aligned(4))) = "pan_jetb02";
+
+char hidden_base_2p_ginja_geometry_pan_jetb03_name[11] __attribute__((aligned(4))) = "pan_jetb03";
+
+char hidden_base_2p_ginja_geometry_panlight_name[9] __attribute__((aligned(4))) = "panlight";
+
+char hidden_base_2p_ginja_geometry_ring01_name[7] __attribute__((aligned(4))) = "ring01";
+
+char hidden_base_2p_ginja_geometry_ring02_name[7] __attribute__((aligned(4))) = "ring02";
+
+char hidden_base_2p_ginja_geometry_ring03_name[7] __attribute__((aligned(4))) = "ring03";
+
+char hidden_base_2p_ginja_geometry_ring04_name[7] __attribute__((aligned(4))) = "ring04";
+
+char hidden_base_2p_ginja_geometry_ring05_name[7] __attribute__((aligned(4))) = "ring05";
+
+char hidden_base_2p_ginja_geometry_ring06_name[7] __attribute__((aligned(4))) = "ring06";
+
+char hidden_base_2p_ginja_geometry_ring07_name[7] __attribute__((aligned(4))) = "ring07";
+
+char hidden_base_2p_ginja_geometry_ring08_name[7] __attribute__((aligned(4))) = "ring08";
+
+char hidden_base_2p_ginja_geometry_roketthrust01_name[14] __attribute__((aligned(4))) = "roketthrust01";
+
+char hidden_base_2p_ginja_geometry_roketthrust02_name[14] __attribute__((aligned(4))) = "roketthrust02";
+
+char hidden_base_2p_ginja_geometry_roketthrust03_name[14] __attribute__((aligned(4))) = "roketthrust03";
+
+char hidden_base_2p_ginja_geometry_roketthrust04_name[14] __attribute__((aligned(4))) = "roketthrust04";
+
+char hidden_base_2p_ginja_geometry_roketthrust05_name[14] __attribute__((aligned(4))) = "roketthrust05";
+
+char hidden_base_2p_ginja_geometry_roketthrust06_name[14] __attribute__((aligned(4))) = "roketthrust06";
+
+char hidden_base_2p_ginja_geometry_roketthrust07_name[14] __attribute__((aligned(4))) = "roketthrust07";
+
+char hidden_base_2p_ginja_geometry_roketthrust08_name[14] __attribute__((aligned(4))) = "roketthrust08";
+
+char hidden_base_2p_ginja_geometry_snowp01_name[8] __attribute__((aligned(4))) = "snowp01";
+
+char hidden_base_2p_ginja_geometry_snowp02_name[8] __attribute__((aligned(4))) = "snowp02";
+
+char hidden_base_2p_ginja_geometry_snowp03_name[8] __attribute__((aligned(4))) = "snowp03";
+
+char hidden_base_2p_ginja_geometry_snowp04_name[8] __attribute__((aligned(4))) = "snowp04";
+
+char hidden_base_2p_ginja_geometry_snowp05_name[8] __attribute__((aligned(4))) = "snowp05";
+
+char hidden_base_2p_ginja_geometry_snowp06_name[8] __attribute__((aligned(4))) = "snowp06";
+
+char hidden_base_2p_ginja_geometry_snowp07_name[8] __attribute__((aligned(4))) = "snowp07";
+
+char hidden_base_2p_ginja_geometry_snowp08_name[8] __attribute__((aligned(4))) = "snowp08";
+
+char hidden_base_2p_ginja_geometry_splash_a01_name[11] __attribute__((aligned(4))) = "splash_a01";
+
+char hidden_base_2p_ginja_geometry_splash_a02_name[11] __attribute__((aligned(4))) = "splash_a02";
+
+char hidden_base_2p_ginja_geometry_splash_a03_name[11] __attribute__((aligned(4))) = "splash_a03";
+
+char hidden_base_2p_ginja_geometry_splash_a04_name[11] __attribute__((aligned(4))) = "splash_a04";
+
+char hidden_base_2p_ginja_geometry_splash_a05_name[11] __attribute__((aligned(4))) = "splash_a05";
+
+char hidden_base_2p_ginja_geometry_splash_a06_name[11] __attribute__((aligned(4))) = "splash_a06";
+
+char hidden_base_2p_ginja_geometry_splash_a07_name[11] __attribute__((aligned(4))) = "splash_a07";
+
+char hidden_base_2p_ginja_geometry_splash_a08_name[11] __attribute__((aligned(4))) = "splash_a08";
+
+char hidden_base_2p_ginja_geometry_tsuchi_yama_name[12] __attribute__((aligned(4))) = "tsuchi_yama";
+
+char hidden_base_2p_ginja_geometry_watercolumn01_name[14] __attribute__((aligned(4))) = "watercolumn01";
+
+NJS_TEXNAME hidden_base_2p_ginja_geometry_03_texture_names[121] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_03_texture_names.inc"
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_0(hidden_base_2p_ginja_geometry_barria_n01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_1(hidden_base_2p_ginja_geometry_barria_n02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_2(hidden_base_2p_ginja_geometry_barria_n03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_3(hidden_base_2p_ginja_geometry_barria_n04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_4(hidden_base_2p_ginja_geometry_barria_n05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_5(hidden_base_2p_ginja_geometry_barria_n06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_6(hidden_base_2p_ginja_geometry_barria_n07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_7(hidden_base_2p_ginja_geometry_barria_n08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_8(hidden_base_2p_ginja_geometry_barria_t01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_9(hidden_base_2p_ginja_geometry_barria_t02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_10(hidden_base_2p_ginja_geometry_barria_t03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_11(hidden_base_2p_ginja_geometry_barria_t04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_12(hidden_base_2p_ginja_geometry_barria_t05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_13(hidden_base_2p_ginja_geometry_barria_t06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_14(hidden_base_2p_ginja_geometry_barria_t07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_15(hidden_base_2p_ginja_geometry_barria_t08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_16(hidden_base_2p_ginja_geometry_barria_t09_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_17(hidden_base_2p_ginja_geometry_barria_t10_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_18(hidden_base_2p_ginja_geometry_barria_t11_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_19(hidden_base_2p_ginja_geometry_bomb01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_20(hidden_base_2p_ginja_geometry_bomb02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_21(hidden_base_2p_ginja_geometry_bomb03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_22(hidden_base_2p_ginja_geometry_bomb04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_23(hidden_base_2p_ginja_geometry_bomb05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_24(hidden_base_2p_ginja_geometry_bomb06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_25(hidden_base_2p_ginja_geometry_bomb07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_26(hidden_base_2p_ginja_geometry_bomb08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_27(hidden_base_2p_ginja_geometry_bomb09_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_28(hidden_base_2p_ginja_geometry_bomb10_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_29(hidden_base_2p_ginja_geometry_bomb11_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_30(hidden_base_2p_ginja_geometry_bomb12_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_31(hidden_base_2p_ginja_geometry_bomb13_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_32(hidden_base_2p_ginja_geometry_bomb14_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_33(hidden_base_2p_ginja_geometry_bomb15_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_34(hidden_base_2p_ginja_geometry_bomb16_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_35(hidden_base_2p_ginja_geometry_bubble_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_36(hidden_base_2p_ginja_geometry_dust01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_37(hidden_base_2p_ginja_geometry_dust02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_38(hidden_base_2p_ginja_geometry_dust03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_39(hidden_base_2p_ginja_geometry_dust04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_40(hidden_base_2p_ginja_geometry_dust05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_41(hidden_base_2p_ginja_geometry_dust06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_42(hidden_base_2p_ginja_geometry_dust07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_43(hidden_base_2p_ginja_geometry_dust08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_44(hidden_base_2p_ginja_geometry_exp01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_45(hidden_base_2p_ginja_geometry_exp02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_46(hidden_base_2p_ginja_geometry_exp03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_47(hidden_base_2p_ginja_geometry_exp04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_48(hidden_base_2p_ginja_geometry_exp05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_49(hidden_base_2p_ginja_geometry_exp06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_50(hidden_base_2p_ginja_geometry_exp07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_51(hidden_base_2p_ginja_geometry_exp08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_52(hidden_base_2p_ginja_geometry_flame01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_53(hidden_base_2p_ginja_geometry_flame02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_54(hidden_base_2p_ginja_geometry_flame03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_55(hidden_base_2p_ginja_geometry_flame04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_56(hidden_base_2p_ginja_geometry_flame05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_57(hidden_base_2p_ginja_geometry_flame06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_58(hidden_base_2p_ginja_geometry_flame07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_59(hidden_base_2p_ginja_geometry_flame08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_60(hidden_base_2p_ginja_geometry_flame09_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_61(hidden_base_2p_ginja_geometry_flame10_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_62(hidden_base_2p_ginja_geometry_kiran01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_63(hidden_base_2p_ginja_geometry_kiran02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_64(hidden_base_2p_ginja_geometry_kiran03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_65(hidden_base_2p_ginja_geometry_kiran04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_66(hidden_base_2p_ginja_geometry_lens01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_67(hidden_base_2p_ginja_geometry_lens02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_68(hidden_base_2p_ginja_geometry_lens03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_69(hidden_base_2p_ginja_geometry_lens04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_70(hidden_base_2p_ginja_geometry_lens05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_71(hidden_base_2p_ginja_geometry_lens06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_72(hidden_base_2p_ginja_geometry_lens07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_73(hidden_base_2p_ginja_geometry_muteki01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_74(hidden_base_2p_ginja_geometry_muteki02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_75(hidden_base_2p_ginja_geometry_muteki03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_76(hidden_base_2p_ginja_geometry_muteki04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_77(hidden_base_2p_ginja_geometry_muteki05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_78(hidden_base_2p_ginja_geometry_muteki06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_79(hidden_base_2p_ginja_geometry_muteki07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_80(hidden_base_2p_ginja_geometry_muteki08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_81(hidden_base_2p_ginja_geometry_mutekiball_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_82(hidden_base_2p_ginja_geometry_p_exp_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_83(hidden_base_2p_ginja_geometry_pan_jetb01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_84(hidden_base_2p_ginja_geometry_pan_jetb02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_85(hidden_base_2p_ginja_geometry_pan_jetb03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_86(hidden_base_2p_ginja_geometry_panlight_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_87(hidden_base_2p_ginja_geometry_ring01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_88(hidden_base_2p_ginja_geometry_ring02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_89(hidden_base_2p_ginja_geometry_ring03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_90(hidden_base_2p_ginja_geometry_ring04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_91(hidden_base_2p_ginja_geometry_ring05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_92(hidden_base_2p_ginja_geometry_ring06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_93(hidden_base_2p_ginja_geometry_ring07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_94(hidden_base_2p_ginja_geometry_ring08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_95(hidden_base_2p_ginja_geometry_roketthrust01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_96(hidden_base_2p_ginja_geometry_roketthrust02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_97(hidden_base_2p_ginja_geometry_roketthrust03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_98(hidden_base_2p_ginja_geometry_roketthrust04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_99(hidden_base_2p_ginja_geometry_roketthrust05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_100(hidden_base_2p_ginja_geometry_roketthrust06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_101(hidden_base_2p_ginja_geometry_roketthrust07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_102(hidden_base_2p_ginja_geometry_roketthrust08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_103(hidden_base_2p_ginja_geometry_snowp01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_104(hidden_base_2p_ginja_geometry_snowp02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_105(hidden_base_2p_ginja_geometry_snowp03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_106(hidden_base_2p_ginja_geometry_snowp04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_107(hidden_base_2p_ginja_geometry_snowp05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_108(hidden_base_2p_ginja_geometry_snowp06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_109(hidden_base_2p_ginja_geometry_snowp07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_110(hidden_base_2p_ginja_geometry_snowp08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_111(hidden_base_2p_ginja_geometry_splash_a01_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_112(hidden_base_2p_ginja_geometry_splash_a02_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_113(hidden_base_2p_ginja_geometry_splash_a03_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_114(hidden_base_2p_ginja_geometry_splash_a04_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_115(hidden_base_2p_ginja_geometry_splash_a05_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_116(hidden_base_2p_ginja_geometry_splash_a06_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_117(hidden_base_2p_ginja_geometry_splash_a07_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_118(hidden_base_2p_ginja_geometry_splash_a08_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_119(hidden_base_2p_ginja_geometry_tsuchi_yama_name) },
+    { hidden_base_2p_ginja_geometry_03_texture_names_fields_120(hidden_base_2p_ginja_geometry_watercolumn01_name) },
+};
+
+NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_03 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_texture_list_03.inc"
+    hidden_base_2p_ginja_geometry_texture_list_03_fields_0(hidden_base_2p_ginja_geometry_03_texture_names)
+};
+
+char hidden_base_2p_ginja_geometry_dz_hb_ahata128_name[15] __attribute__((aligned(4))) = "dz_hb_ahata128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_asiba128_name[15] __attribute__((aligned(4))) = "dz_hb_asiba128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_asiba32_name[14] __attribute__((aligned(4))) = "dz_hb_asiba32";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox256_name[16] __attribute__((aligned(4))) = "dz_hb_eggbox256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox_aa256_name[19] __attribute__((aligned(4))) = "dz_hb_eggbox_aa256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox_aaa256_name[20] __attribute__((aligned(4))) = "dz_hb_eggbox_aaa256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox_base256_name[21] __attribute__((aligned(4))) = "dz_hb_eggbox_base256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox_danmen128_name[23] __attribute__((aligned(4))) = "dz_hb_eggbox_danmen128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox_up256_name[19] __attribute__((aligned(4))) = "dz_hb_eggbox_up256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox_upaa256_name[21] __attribute__((aligned(4))) = "dz_hb_eggbox_upaa256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggbox_upaaa256_name[22] __attribute__((aligned(4))) = "dz_hb_eggbox_upaaa256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_egghasira_sita128_name[24] __attribute__((aligned(4))) = "dz_hb_egghasira_sita128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_egghasira_ue128_name[22] __attribute__((aligned(4))) = "dz_hb_egghasira_ue128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggwall256_name[17] __attribute__((aligned(4))) = "dz_hb_eggwall256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggwall_danmen128_name[24] __attribute__((aligned(4))) = "dz_hb_eggwall_danmen128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggwall_koware_aaa256_name[28] __attribute__((aligned(4))) = "dz_hb_eggwall_koware_aaa256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_eggwall_koware_bbb256_name[28] __attribute__((aligned(4))) = "dz_hb_eggwall_koware_bbb256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_arm256_name[24] __attribute__((aligned(4))) = "dz_hb_oilderrick_arm256";
+
+char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_leg64_name[23] __attribute__((aligned(4))) = "dz_hb_oilderrick_leg64";
+
+char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_rid64_name[23] __attribute__((aligned(4))) = "dz_hb_oilderrick_rid64";
+
+char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_tank128_name[25] __attribute__((aligned(4))) = "dz_hb_oilderrick_tank128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_weight128_name[27] __attribute__((aligned(4))) = "dz_hb_oilderrick_weight128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_oilderrick_wire8_name[23] __attribute__((aligned(4))) = "dz_hb_oilderrick_wire8";
+
+char hidden_base_2p_ginja_geometry_dz_hb_plant_alpha128_name[21] __attribute__((aligned(4))) = "dz_hb_plant_alpha128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_sarumat128_name[17] __attribute__((aligned(4))) = "dz_hb_sarumat128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_tubo128_name[14] __attribute__((aligned(4))) = "dz_hb_tubo128";
+
+char hidden_base_2p_ginja_geometry_dz_hb_tubo_kage32_name[18] __attribute__((aligned(4))) = "dz_hb_tubo_kage32";
+
+char hidden_base_2p_ginja_geometry_kd_hb_asiba4_name[13] __attribute__((aligned(4))) = "kd_hb_asiba4";
+
+char hidden_base_2p_ginja_geometry_kd_hb_gckemuri01_name[17] __attribute__((aligned(4))) = "kd_hb_gckemuri01";
+
+char hidden_base_2p_ginja_geometry_kd_hb_kage3_name[12] __attribute__((aligned(4))) = "kd_hb_kage3";
+
+char hidden_base_2p_ginja_geometry_kd_so_saku1_name[12] __attribute__((aligned(4))) = "kd_so_saku1";
+
+NJS_TEXNAME hidden_base_2p_ginja_geometry_04_texture_names[35] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_04_texture_names.inc"
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_0(hidden_base_2p_ginja_geometry_dz_hb_ahata128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_1(hidden_base_2p_ginja_geometry_dz_hb_asiba128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_2(hidden_base_2p_ginja_geometry_dz_hb_asiba32_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_3(hidden_base_2p_ginja_geometry_dz_hb_eggbox256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_4(hidden_base_2p_ginja_geometry_dz_hb_eggbox_aa256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_5(hidden_base_2p_ginja_geometry_dz_hb_eggbox_aaa256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_6(hidden_base_2p_ginja_geometry_dz_hb_eggbox_base256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_7(hidden_base_2p_ginja_geometry_dz_hb_eggbox_danmen128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_8(hidden_base_2p_ginja_geometry_dz_hb_eggbox_up256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_9(hidden_base_2p_ginja_geometry_dz_hb_eggbox_upaa256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_10(hidden_base_2p_ginja_geometry_dz_hb_eggbox_upaaa256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_11(hidden_base_2p_ginja_geometry_dz_hb_egghasira_sita128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_12(hidden_base_2p_ginja_geometry_dz_hb_egghasira_ue128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_13(hidden_base_2p_ginja_geometry_dz_hb_eggwall256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_14(hidden_base_2p_ginja_geometry_dz_hb_eggwall_danmen128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_15(hidden_base_2p_ginja_geometry_dz_hb_eggwall_koware_aaa256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_16(hidden_base_2p_ginja_geometry_dz_hb_eggwall_koware_bbb256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_17(hidden_base_2p_ginja_geometry_dz_hb_oilderrick_arm256_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_18(hidden_base_2p_ginja_geometry_dz_hb_oilderrick_leg64_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_19(hidden_base_2p_ginja_geometry_dz_hb_oilderrick_rid64_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_20(hidden_base_2p_ginja_geometry_dz_hb_oilderrick_tank128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_21(hidden_base_2p_ginja_geometry_dz_hb_oilderrick_weight128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_22(hidden_base_2p_ginja_geometry_dz_hb_oilderrick_wire8_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_23(hidden_base_2p_ginja_geometry_dz_hb_plant_alpha128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_24(hidden_base_2p_ginja_geometry_dz_hb_sarumat128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_25(hidden_base_2p_ginja_geometry_dz_hb_tubo128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_26(hidden_base_2p_ginja_geometry_dz_hb_tubo_kage32_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_27(hidden_base_2p_ginja_geometry_kd_hb_asiba4_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_28(hidden_base_2p_ginja_geometry_kd_hb_gckemuri01_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_29(hidden_base_2p_ginja_geometry_kd_hb_kage3_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_30(hidden_base_2p_ginja_geometry_kd_so_saku1_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_31(hidden_base_2p_ginja_geometry_sikake_18_128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_32(hidden_base_2p_ginja_geometry_sikake_20_128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_33(hidden_base_2p_ginja_geometry_sikake_46_128_name) },
+    { hidden_base_2p_ginja_geometry_04_texture_names_fields_34(hidden_base_2p_ginja_geometry_sikake_47_128_name) },
+};
+
+NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_04 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_texture_list_04.inc"
+    hidden_base_2p_ginja_geometry_texture_list_04_fields_0(hidden_base_2p_ginja_geometry_04_texture_names)
+};
+
+char hidden_base_2p_ginja_geometry_kd_hb_ami2_name[11] __attribute__((aligned(4))) = "kd_hb_ami2";
+
+char hidden_base_2p_ginja_geometry_kd_hb_hasira3_name[14] __attribute__((aligned(4))) = "kd_hb_hasira3";
+
+char hidden_base_2p_ginja_geometry_kd_hb_hasira4_name[14] __attribute__((aligned(4))) = "kd_hb_hasira4";
+
+char hidden_base_2p_ginja_geometry_kd_hb_hasira5_name[14] __attribute__((aligned(4))) = "kd_hb_hasira5";
+
+char hidden_base_2p_ginja_geometry_kd_hb_kabe1_name[12] __attribute__((aligned(4))) = "kd_hb_kabe1";
+
+char hidden_base_2p_ginja_geometry_kd_hb_kabe2_name[12] __attribute__((aligned(4))) = "kd_hb_kabe2";
+
+char hidden_base_2p_ginja_geometry_kd_hb_kage1_name[12] __attribute__((aligned(4))) = "kd_hb_kage1";
+
+char hidden_base_2p_ginja_geometry_kd_hb_saku1_name[12] __attribute__((aligned(4))) = "kd_hb_saku1";
+
+char hidden_base_2p_ginja_geometry_kd_hb_sekihi1_name[14] __attribute__((aligned(4))) = "kd_hb_sekihi1";
+
+char hidden_base_2p_ginja_geometry_kd_hb_sekihi3_name[14] __attribute__((aligned(4))) = "kd_hb_sekihi3";
+
+char hidden_base_2p_ginja_geometry_kd_hb_sekihi5_name[14] __attribute__((aligned(4))) = "kd_hb_sekihi5";
+
+NJS_TEXNAME hidden_base_2p_ginja_geometry_05_texture_names[11] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_05_texture_names.inc"
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_0(hidden_base_2p_ginja_geometry_kd_hb_ami2_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_1(hidden_base_2p_ginja_geometry_kd_hb_hasira3_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_2(hidden_base_2p_ginja_geometry_kd_hb_hasira4_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_3(hidden_base_2p_ginja_geometry_kd_hb_hasira5_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_4(hidden_base_2p_ginja_geometry_kd_hb_kabe1_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_5(hidden_base_2p_ginja_geometry_kd_hb_kabe2_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_6(hidden_base_2p_ginja_geometry_kd_hb_kage1_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_7(hidden_base_2p_ginja_geometry_kd_hb_saku1_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_8(hidden_base_2p_ginja_geometry_kd_hb_sekihi1_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_9(hidden_base_2p_ginja_geometry_kd_hb_sekihi3_name) },
+    { hidden_base_2p_ginja_geometry_05_texture_names_fields_10(hidden_base_2p_ginja_geometry_kd_hb_sekihi5_name) },
+};
+
+NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_05 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_texture_list_05.inc"
+    hidden_base_2p_ginja_geometry_texture_list_05_fields_0(hidden_base_2p_ginja_geometry_05_texture_names)
+};
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0001_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0001";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0002_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0002";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0003_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0003";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0004_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0004";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0005_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0005";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0006_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0006";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0007_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0007";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0008_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0008";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0009_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0009";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0010_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0010";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0011_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0011";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0012_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0012";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0013_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0013";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0014_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0014";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0015_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0015";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0016_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0016";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0017_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0017";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0018_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0018";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0019_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0019";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0020_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0020";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0021_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0021";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0022_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0022";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0023_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0023";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0024_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0024";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0025_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0025";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0026_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0026";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0027_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0027";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0028_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0028";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0029_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0029";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0030_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0030";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0031_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0031";
+
+char hidden_base_2p_ginja_geometry_dz_so_ryuusa_0032_name[18] __attribute__((aligned(4))) = "dz_so_ryuusa_0032";
+
+char hidden_base_2p_ginja_geometry_kd_so_yuka1_name[12] __attribute__((aligned(4))) = "kd_so_yuka1";
+
+NJS_TEXNAME hidden_base_2p_ginja_geometry_06_texture_names[33] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_06_texture_names.inc"
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_0(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0001_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_1(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0002_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_2(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0003_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_3(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0004_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_4(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0005_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_5(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0006_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_6(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0007_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_7(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0008_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_8(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0009_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_9(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0010_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_10(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0011_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_11(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0012_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_12(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0013_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_13(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0014_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_14(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0015_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_15(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0016_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_16(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0017_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_17(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0018_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_18(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0019_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_19(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0020_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_20(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0021_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_21(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0022_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_22(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0023_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_23(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0024_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_24(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0025_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_25(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0026_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_26(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0027_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_27(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0028_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_28(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0029_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_29(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0030_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_30(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0031_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_31(hidden_base_2p_ginja_geometry_dz_so_ryuusa_0032_name) },
+    { hidden_base_2p_ginja_geometry_06_texture_names_fields_32(hidden_base_2p_ginja_geometry_kd_so_yuka1_name) },
+};
+
+NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_06 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_texture_list_06.inc"
+    hidden_base_2p_ginja_geometry_texture_list_06_fields_0(hidden_base_2p_ginja_geometry_06_texture_names)
+};
+
+char hidden_base_2p_ginja_geometry_sikake_18_128e_name[15] __attribute__((aligned(4))) = "sikake_18_128e";
+
+char hidden_base_2p_ginja_geometry_sikake_20_128e_name[15] __attribute__((aligned(4))) = "sikake_20_128e";
+
+char hidden_base_2p_ginja_geometry_sikake_46_128e_name[15] __attribute__((aligned(4))) = "sikake_46_128e";
+
+char hidden_base_2p_ginja_geometry_sikake_47_128e_name[15] __attribute__((aligned(4))) = "sikake_47_128e";
+
+NJS_TEXNAME hidden_base_2p_ginja_geometry_07_texture_names[4] = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_07_texture_names.inc"
+    { hidden_base_2p_ginja_geometry_07_texture_names_fields_0(hidden_base_2p_ginja_geometry_sikake_18_128e_name) },
+    { hidden_base_2p_ginja_geometry_07_texture_names_fields_1(hidden_base_2p_ginja_geometry_sikake_20_128e_name) },
+    { hidden_base_2p_ginja_geometry_07_texture_names_fields_2(hidden_base_2p_ginja_geometry_sikake_46_128e_name) },
+    { hidden_base_2p_ginja_geometry_07_texture_names_fields_3(hidden_base_2p_ginja_geometry_sikake_47_128e_name) },
+};
+
+NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_07 = {
+#include "assets/stg48D/hidden_base_2p_ginja_geometry_texture_list_07.inc"
+    hidden_base_2p_ginja_geometry_texture_list_07_fields_0(hidden_base_2p_ginja_geometry_07_texture_names)
+};
+
+#include <samt/core.h>
+#include <samt/sonic/file_ctl.h>
+extern SUBPRG_HEADER hidden_base_2p_stage_startup_subprg_header;
+void _prolog(void) { SetActiveSubprogram(&hidden_base_2p_stage_startup_subprg_header); }
+
+void _epilog(void)
+{
+}
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/set.h"
+#include "include/chao/shared/al_particle_gc_local.h"
+#include "include/MAIN/set_manager.h"
+
+
+
+extern void BunchinInitialize(task *);
+extern void CollisionModeInit(task *);
+extern void ConditionalSpringBCreate(task *);
+extern void ConditionalSpringCreate(task *);
+extern void CreateOil(task *);
+extern void CreatePillar(task *);
+extern void CreatePlatform(task *);
+extern void ObjectMessenger(task *);
+extern NJS_TEXLIST upgrade_item_texture_list_04;
+extern void ObjectLevelUpItem(task *);
+extern void EnemyKumi(task *);
+extern void ObjectRocketLauncher(task *);
+extern void ObjectRocketMissile(task *);
+extern void ObjectEmerald(task *);
+extern void ObjectUDReel(task *);
+extern void ContainerWood(task *);
+extern void RotatingPlatformInitialize(task *);
+extern void HintMonitorInitialize(task *);
+extern void EnemyGold(task *);
+extern void ContainerIron(task *);
+extern void ObjectOri(task *);
+extern void FallingPlacementInitialize(task *);
+extern void FallingPlacementSecondaryInitialize(task *);
+extern NJS_TEXLIST FloatingRewardTextures;
+extern void FloatingRewardUpdate(task *);
+extern void GlobalLightVolumeInit(task *);
+extern void GroundMonitorUpdate(task *);
+extern void HintBoxInitialize(task *);
+extern void InitializeFogZone(task *);
+extern void InitializeSolidMotion(task *);
+extern void InteractionGCCreate(task *);
+extern void ItemMonitorUpdate(task *);
+extern void MovableObjectStart(task *);
+extern void MovableObjectStaticInitialize(task *);
+extern void ObjectChaoPipe(task *);
+extern void ObjectCollisionCylinder(task *);
+extern void ObjectCollisionRectangle(task *);
+extern void ObjectCollisionSphere(task *);
+extern void ObjectCollisionWall(task *);
+extern void ObjectCollisionWallCircle(task *);
+extern void ObjectKDasiba(task *);
+extern void ObjectSavePoint(task *);
+extern void ObjectSpring(task *);
+extern void ObjectSpringB(task *);
+extern NJS_TEXLIST* OilTextures[2];
+extern void PlacementTargetInit(task *);
+extern NJS_TEXLIST* PlatformTextures[6];
+extern void PressureSwitchMovableInit(task *);
+extern void RangeTaskInitialize(task *);
+extern void Ring(task *);
+extern NJS_TEXLIST RingGroupTextures;
+extern void RingPlacementCircleInit(task *);
+extern void RingPlacementWaveInit(task *);
+extern void RingTriggerCircleInit(task *);
+extern void RingTriggerWaveInit(task *);
+extern NJS_TEXLIST* ScaledVariantChunkTextures[3];
+extern void StageGCResourceTaskInit(task *);
+#include <OBJECT/ring_textures.h>
+
+extern NJS_TEXLIST spring_TexList;
+extern void ObjectKDItemBox(task *);
+extern void ObjectFence(task *);
+extern void InitializeDisplayTask(task *);
+extern void ObjectSoapSw(task *);
+extern void StageVolumeCreate(task *);
+extern void ObjectStopLockOn(task *);
+extern void TripleSpring(task *);
+extern void DashPadUpdate(task *);
+extern void MobileLandActorUpdate(task *);
+extern void ObjectChaoContainer(task *);
+extern void ObjectGoalring(task *);
+extern void ObjectWall(task *);
+extern void ObjectKdwarphole(task *);
+extern void ObjectLightSwitch(task *);
+extern void ObjectDai(task *);
+extern void ObjectSwitch(task *);
+extern void ObjectIronContainer(task *);
+extern void LitChunkCreate(task *);
+extern void ObjectHashira(task *);
+extern void ObjectHata2(task *);
+extern void ObjectHata(task *);
+extern void ObjectKaiten(task *);
+extern void ObjectStaff(task *);
+extern void ObjectTsubo(task *);
+extern void ObjectUgokidai(task *);
+extern void ObjectWeed(task *);
+extern void ObjectContwood(task *);
+extern void ObjectModmod(task *);
+extern NJS_TEXLIST gLensTextureList;
+extern NJS_TEXLIST savepoint_body_texture_list;
+extern NJS_TEXLIST *shared_saku_chunk_model_pair_runtime_pointer_2[3];
+extern NJS_TEXLIST bouncingSwitchDrawTextureList;
+extern NJS_TEXLIST aquatic_mine_model_animation_animated_textures;
+extern NJS_TEXLIST aquatic_mine_model_animation_static_textures;
+extern NJS_TEXLIST hiddenbase_2p_six_point_texture_list_2;
+extern NJS_TEXLIST *hidden_base_2p_scenery_fixture_ginja_models_texture_list_table[2];
+extern NJS_TEXLIST hidden_base_2p_scenery_fixture_ginja_models_texture_list_02;
+extern NJS_TEXLIST hidden_base_2p_scenery_fixture_ginja_models_texture_list_03;
+extern NJS_TEXLIST* hidden_base_2p_lit_fence_texture_list_table[2];
+extern NJS_TEXLIST* hidden_base_2p_scene_tail_00103800_texture_list_table[5];
+extern NJS_TEXLIST *aquatic_mine_chao_key_runtime_controls_texture_list_table[2];
+extern NJS_TEXLIST *security_hall_pipe_and_container_models_texture_lists_1[2];
+extern NJS_TEXLIST *security_hall_pipe_and_container_models_texture_lists_2[6];
+extern NJS_TEXLIST *security_hall_pipe_and_container_models_texture_lists_3[5];
+extern NJS_TEXLIST *hidden_base_2p_container_breakage_texture_list_table[5];
+extern NJS_TEXLIST *hidden_base_2p_placement_target_models_texture_list_table[5];
+extern NJS_TEXLIST* HiddenBase2pParticleEmitterTextureListPointers[13];
+extern NJS_TEXLIST *hidden_base_2p_emerald_models_texture_list_table[6];
+extern NJS_TEXLIST *hidden_base_2p_ninja_vertex_texture_list_table[7];
+extern NJS_TEXLIST *security_hall_hint_box_overlay_and_message_texture_lists[3];
+extern NJS_TEXLIST* hidden_base_2p_rotating_platform_texture_entries_texture_list_table[4];
+extern NJS_TEXLIST* hiddenbase_2p_proximity_reward_and_monitor_texture_list_pointers[6];
+extern NJS_TEXLIST* hidden_base_2p_texture_list_table_02[4];
+extern NJS_TEXLIST *hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_01[3];
+extern NJS_TEXLIST *hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_02[4];
+extern NJS_TEXLIST *hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_03[4];
+extern NJS_TEXLIST *hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_04[4];
+extern NJS_TEXLIST *hidden_base_2p_interaction_models_and_messages_texture_list_table[2];
+extern NJS_TEXLIST* hidden_base_2p_opening_ginja_models_texture_list_table[4];
+extern NJS_TEXLIST* hidden_base_2p_wood_container_fragments_and_collision_texture_list_table[5];
+extern NJS_TEXLIST* hidden_base_2p_opening_shadow_models_texture_list_table[3];
+extern NJS_TEXLIST *hidden_base_2p_chunk_scene_texture_list_table[4];
+extern NJS_TEXLIST *hidden_base_2p_omochao_models_texture_list_table[5];
+extern NJS_TEXLIST *hidden_base_2p_fragment_collapse_texture_list_table[5];
+extern NJS_TEXLIST *hidden_base_2p_launcher_and_ginja_scene_models_texture_list_table[5];
+extern NJS_TEXLIST *hidden_base_2p_switch_launcher_runtime_records_texture_list_table[7];
+extern NJS_TEXLIST *hidden_base_2p_sikake_12_13_16_models_texture_list_table_01[3];
+extern NJS_TEXLIST *hidden_base_2p_sikake_12_13_16_models_texture_list_table_02[2];
+extern NJS_TEXLIST *hidden_base_2p_sikake_12_13_16_models_texture_list_table_03[2];
+extern NJS_TEXLIST* hidden_base_2p_spring_platform_texture_list_table[2];
+extern NJS_TEXLIST *hidden_base_2p_wood_container_ginja_models_texture_list_table[5];
+extern NJS_TEXLIST* hidden_base_2p_falling_placement_secondary_texture_list_table[2];
+extern NJS_TEXLIST* hidden_base_2p_normal_chunk_bank_texture_list_table[3];
+extern NJS_TEXLIST* hidden_base_2p_environment_mapped_prop_texture_list_table[2];
+extern NJS_TEXLIST* hidden_base_2p_runtime_semantic_final_2440_a248_texture_list_table_01[6];
+extern NJS_TEXLIST* hidden_base_2p_sarumat_chunk_geometry_texture_list_table[2];
+extern NJS_TEXLIST* hidden_base_2p_model_texture_list_table[2];
+extern NJS_TEXLIST* hiddenbase_2p_o_staff_texture_list_pointers[7];
+extern NJS_TEXLIST* hidden_base_2p_scene_tail_00064760_texture_list_table_01[5];
+extern NJS_TEXLIST* hidden_base_2p_scene_tail_00064760_texture_list_table_02[8];
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_01;
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_02;
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_03;
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_04;
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_05;
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_06;
+extern NJS_TEXLIST hidden_base_2p_ginja_geometry_texture_list_07;
+extern NJS_TEXLIST* hidden_base_2p_runtime_semantic_final_2440_a248_texture_list_table_02[11];
+extern NJS_TEXLIST* hidden_base_2p_stacked_layer_child_texture_list_table_03[6];
+#include <MAIN/hud_textures_api.h>
+#include <MAIN/particle_textures_api.h>
+
+NJS_TEXLIST* hidden_base_2p_stage_object_texture_and_names_texture_list_table_01[16] = { &spring_TexList, &RingChunkTextureList, &bouncingSwitchDrawTextureList, &hidden_base_2p_scenery_fixture_ginja_models_texture_list_02, &hidden_base_2p_scenery_fixture_ginja_models_texture_list_03, &savepoint_body_texture_list, &aquatic_mine_model_animation_animated_textures, &aquatic_mine_model_animation_static_textures, &hiddenbase_2p_six_point_texture_list_2, &RingGinjaTextureList, &hudEffectTextureList, &FloatingRewardTextures, &RingGroupTextures, &al_fast_animated_particle_textures, &gLensTextureList, NULL };
+
+NJS_TEXLIST **hidden_base_2p_stage_object_texture_and_names_texture_list_table_02[51] = {
+    hidden_base_2p_stage_object_texture_and_names_texture_list_table_01,
+    hidden_base_2p_ninja_vertex_texture_list_table,
+    hidden_base_2p_emerald_models_texture_list_table,
+    hiddenbase_2p_proximity_reward_and_monitor_texture_list_pointers,
+    hidden_base_2p_texture_list_table_02,
+    hidden_base_2p_scene_tail_00103800_texture_list_table,
+    hidden_base_2p_rotating_platform_texture_entries_texture_list_table,
+    hidden_base_2p_scenery_fixture_ginja_models_texture_list_table,
+    hidden_base_2p_placement_target_models_texture_list_table,
+    hidden_base_2p_spring_platform_texture_list_table,
+    security_hall_pipe_and_container_models_texture_lists_1,
+    hidden_base_2p_fragment_collapse_texture_list_table,
+    hidden_base_2p_container_breakage_texture_list_table,
+    security_hall_pipe_and_container_models_texture_lists_3,
+    hidden_base_2p_chunk_scene_texture_list_table,
+    hidden_base_2p_switch_launcher_runtime_records_texture_list_table,
+    hidden_base_2p_sikake_12_13_16_models_texture_list_table_02,
+    hidden_base_2p_launcher_and_ginja_scene_models_texture_list_table,
+    hidden_base_2p_sikake_12_13_16_models_texture_list_table_01,
+    security_hall_hint_box_overlay_and_message_texture_lists,
+    hidden_base_2p_interaction_models_and_messages_texture_list_table,
+    hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_01,
+    hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_04,
+    hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_02,
+    security_hall_pipe_and_container_models_texture_lists_2,
+    aquatic_mine_chao_key_runtime_controls_texture_list_table,
+    HiddenBase2pParticleEmitterTextureListPointers,
+    hidden_base_2p_omochao_models_texture_list_table,
+    hidden_base_2p_scenery_fixture_and_solid_models_texture_list_table_03,
+    hidden_base_2p_sikake_12_13_16_models_texture_list_table_03,
+    hidden_base_2p_scene_tail_00064760_texture_list_table_01,
+    hidden_base_2p_normal_chunk_bank_texture_list_table,
+    hidden_base_2p_opening_shadow_models_texture_list_table,
+    hidden_base_2p_stacked_layer_child_texture_list_table_03,
+    hiddenbase_2p_o_staff_texture_list_pointers,
+    hidden_base_2p_model_texture_list_table,
+    hidden_base_2p_opening_ginja_models_texture_list_table,
+    PlatformTextures,
+    hidden_base_2p_scene_tail_00064760_texture_list_table_02,
+    hidden_base_2p_environment_mapped_prop_texture_list_table,
+    ScaledVariantChunkTextures,
+    hidden_base_2p_runtime_semantic_final_2440_a248_texture_list_table_02,
+    hidden_base_2p_runtime_semantic_final_2440_a248_texture_list_table_01,
+    OilTextures,
+    shared_saku_chunk_model_pair_runtime_pointer_2,
+    hidden_base_2p_lit_fence_texture_list_table,
+    hidden_base_2p_sarumat_chunk_geometry_texture_list_table,
+    hidden_base_2p_wood_container_ginja_models_texture_list_table,
+    hidden_base_2p_wood_container_fragments_and_collision_texture_list_table,
+    hidden_base_2p_falling_placement_secondary_texture_list_table,
+    NULL,
+};
+
+char hidden_base_2p_stage_object_texture_and_names_levupdai_tmtex_name[15] __attribute__((aligned(4))) = "levupdai_tmtex";
+
+char hidden_base_2p_stage_object_texture_and_names_objtex_stg23_name[13] __attribute__((aligned(4))) = "objtex_stg23";
+
+char hidden_base_2p_stage_object_texture_and_names_objtex_stg47_name[13] __attribute__((aligned(4))) = "objtex_stg47";
+
+char hidden_base_2p_stage_object_texture_and_names_efftex_common_name[14] __attribute__((aligned(4))) = "efftex_common";
+
+char hidden_base_2p_stage_object_texture_and_names_objtex_common_name[14] __attribute__((aligned(4))) = "objtex_common";
+
+char hidden_base_2p_stage_object_texture_and_names_stg21_ryuusa_name[13] __attribute__((aligned(4))) = "stg21_ryuusa";
+
+char hidden_base_2p_stage_object_texture_and_names_eggconttex_name[11] __attribute__((aligned(4))) = "eggconttex";
+
+TEX_PVMTABLE hidden_base_2p_stage_object_texture_and_names_texture_archives[9] = {
+    { hidden_base_2p_stage_object_texture_and_names_levupdai_tmtex_name, &upgrade_item_texture_list_04 },
+    { hidden_base_2p_stage_object_texture_and_names_objtex_stg23_name, &hidden_base_2p_ginja_geometry_texture_list_04 },
+    { hidden_base_2p_stage_object_texture_and_names_objtex_stg47_name, &hidden_base_2p_ginja_geometry_texture_list_05 },
+    { hidden_base_2p_stage_object_texture_and_names_efftex_common_name, &hidden_base_2p_ginja_geometry_texture_list_03 },
+    { hidden_base_2p_stage_object_texture_and_names_objtex_common_name, &hidden_base_2p_ginja_geometry_texture_list_02 },
+    { hidden_base_2p_stage_object_texture_and_names_stg21_ryuusa_name, &hidden_base_2p_ginja_geometry_texture_list_06 },
+    { hidden_base_2p_stage_object_texture_and_names_eggconttex_name, &hidden_base_2p_ginja_geometry_texture_list_07 },
+    { NULL, &hidden_base_2p_ginja_geometry_texture_list_01 },
+    { NULL, NULL },
+};
+
+char stg48_ring_name[8] __attribute__((aligned(4))) = "RING   ";
+
+char hidden_base_2p_stage_object_texture_and_names_ring_linear_name[12] __attribute__((aligned(4))) = "RING_LINEAR";
+
+char hidden_base_2p_stage_object_texture_and_names_ring_circle_name[12] __attribute__((aligned(4))) = "RING_CIRCLE";
+
+char stg48_spra_name[8] __attribute__((aligned(4))) = "SPRA   ";
+
+char stg48_sprb_name[8] __attribute__((aligned(4))) = "SPRB   ";
+
+char hidden_base_2p_stage_object_texture_and_names_3spring_name[8] __attribute__((aligned(4))) = "3SPRING";
+
+char stg48_bigjump_name[11] __attribute__((aligned(4))) = "BIGJUMP   ";
+
+char stg48_kasoku_name[8] __attribute__((aligned(4))) = "KASOKU ";
+
+char hidden_base_2p_stage_object_texture_and_names_savepoint_name[10] __attribute__((aligned(4))) = "SAVEPOINT";
+
+char stg48_switch_name[10] __attribute__((aligned(4))) = "SWITCH   ";
+
+char stg48_itembox_name[11] __attribute__((aligned(4))) = "ITEMBOX   ";
+
+char stg48_itemboxair_name[14] __attribute__((aligned(4))) = "ITEMBOXAIR   ";
+
+char hidden_base_2p_stage_object_texture_and_names_itemboxballoon_name[15] __attribute__((aligned(4))) = "ITEMBOXBALLOON";
+
+char hidden_base_2p_stage_object_texture_and_names_levupdai_name[9] __attribute__((aligned(4))) = "LEVUPDAI";
+
+char hidden_base_2p_stage_object_texture_and_names_goalring_name[9] __attribute__((aligned(4))) = "GOALRING";
+
+char hidden_base_2p_stage_object_texture_and_names_emerald_name[8] __attribute__((aligned(4))) = "EMERALD";
+
+char hidden_base_2p_stage_object_texture_and_names_udreel_name[7] __attribute__((aligned(4))) = "UDREEL";
+
+char hidden_base_2p_stage_object_texture_and_names_ori_name[4] __attribute__((aligned(4))) = "ORI";
+
+char hidden_base_2p_stage_object_texture_and_names_dynamite_name[9] __attribute__((aligned(4))) = "DYNAMITE";
+
+char hidden_base_2p_stage_object_texture_and_names_contwood_name[9] __attribute__((aligned(4))) = "CONTWOOD";
+
+char hidden_base_2p_stage_object_texture_and_names_contiron_name[9] __attribute__((aligned(4))) = "CONTIRON";
+
+char stg48_rocket_name[10] __attribute__((aligned(4))) = "ROCKET   ";
+
+char hidden_base_2p_stage_object_texture_and_names_rocketmisssile_name[15] __attribute__((aligned(4))) = "ROCKETMISSSILE";
+
+char hidden_base_2p_stage_object_texture_and_names_schbox_name[7] __attribute__((aligned(4))) = "SCHBOX";
+
+char hidden_base_2p_stage_object_texture_and_names_hintbox_name[8] __attribute__((aligned(4))) = "HINTBOX";
+
+char hidden_base_2p_stage_object_texture_and_names_msger_name[6] __attribute__((aligned(4))) = "MSGER";
+
+char hidden_base_2p_stage_object_texture_and_names_sss_name[4] __attribute__((aligned(4))) = "SSS";
+
+char hidden_base_2p_stage_object_texture_and_names_solidbox_name[9] __attribute__((aligned(4))) = "SOLIDBOX";
+
+char hidden_base_2p_stage_object_texture_and_names_dmyobj_name[7] __attribute__((aligned(4))) = "DMYOBJ";
+
+char stg48_soap_sw_name[8] __attribute__((aligned(4))) = "SOAP SW";
+
+char hidden_base_2p_stage_object_texture_and_names_skull_name[6] __attribute__((aligned(4))) = "SKULL";
+
+char hidden_base_2p_stage_object_texture_and_names_pskull_name[7] __attribute__((aligned(4))) = "PSKULL";
+
+char hidden_base_2p_stage_object_texture_and_names_chaopipe_name[9] __attribute__((aligned(4))) = "CHAOPIPE";
+
+char hidden_base_2p_stage_object_texture_and_names_contchao_name[9] __attribute__((aligned(4))) = "CONTCHAO";
+
+char hidden_base_2p_stage_object_texture_and_names_stoplsd_name[8] __attribute__((aligned(4))) = "STOPLSD";
+
+char hidden_base_2p_stage_object_texture_and_names_knudai_name[7] __attribute__((aligned(4))) = "KNUDAI";
+
+char hidden_base_2p_stage_object_texture_and_names_kdasiba_name[8] __attribute__((aligned(4))) = "KDASIBA";
+
+char hidden_base_2p_stage_object_texture_and_names_kdwarphole_name[11] __attribute__((aligned(4))) = "KDWARPHOLE";
+
+char hidden_base_2p_stage_object_texture_and_names_kddoor_name[7] __attribute__((aligned(4))) = "KDDOOR";
+
+char hidden_base_2p_stage_object_texture_and_names_kditembox_name[10] __attribute__((aligned(4))) = "KDITEMBOX";
+
+char hidden_base_2p_stage_object_texture_and_names_kddrngl_name[8] __attribute__((aligned(4))) = "KDDRNGL";
+
+char hidden_base_2p_stage_object_texture_and_names_kddrngc_name[8] __attribute__((aligned(4))) = "KDDRNGC";
+
+char hidden_base_2p_stage_object_texture_and_names_kdspring_name[9] __attribute__((aligned(4))) = "KDSPRING";
+
+char hidden_base_2p_stage_object_texture_and_names_kdspringb_name[10] __attribute__((aligned(4))) = "KDSPRINGB";
+
+char hidden_base_2p_stage_object_texture_and_names_sphere_name[7] __attribute__((aligned(4))) = "SPHERE";
+
+char hidden_base_2p_stage_object_texture_and_names_ccyl_name[5] __attribute__((aligned(4))) = "CCYL";
+
+char hidden_base_2p_stage_object_texture_and_names_ccube_name[6] __attribute__((aligned(4))) = "CCUBE";
+
+char hidden_base_2p_stage_object_texture_and_names_cwall_name[6] __attribute__((aligned(4))) = "CWALL";
+
+char hidden_base_2p_stage_object_texture_and_names_ccircle_name[8] __attribute__((aligned(4))) = "CCIRCLE";
+
+char stg48_modmod_name[8] __attribute__((aligned(4))) = "MODMOD ";
+
+char hidden_base_2p_stage_object_texture_and_names_effobj0_name[8] __attribute__((aligned(4))) = "EFFOBJ0";
+
+char hidden_base_2p_stage_object_texture_and_names_eflensf0_name[9] __attribute__((aligned(4))) = "EFLENSF0";
+
+char hidden_base_2p_stage_object_texture_and_names_bunchin_name[8] __attribute__((aligned(4))) = "BUNCHIN";
+
+char hidden_base_2p_stage_object_texture_and_names_ironball2_name[10] __attribute__((aligned(4))) = "IRONBALL2";
+
+char stg48_e_kumi_name[7] __attribute__((aligned(4))) = "E KUMI";
+
+char stg48_light_sw_name[9] __attribute__((aligned(4))) = "LIGHT SW";
+
+char hidden_base_2p_stage_object_texture_and_names_tsubo_name[6] __attribute__((aligned(4))) = "TSUBO";
+
+char hidden_base_2p_stage_object_texture_and_names_hata_name[5] __attribute__((aligned(4))) = "HATA";
+
+char hidden_base_2p_stage_object_texture_and_names_hata2_name[6] __attribute__((aligned(4))) = "HATA2";
+
+char hidden_base_2p_stage_object_texture_and_names_dai_name[4] __attribute__((aligned(4))) = "DAI";
+
+char hidden_base_2p_stage_object_texture_and_names_staff_name[6] __attribute__((aligned(4))) = "STAFF";
+
+char hidden_base_2p_stage_object_texture_and_names_pillar_name[7] __attribute__((aligned(4))) = "PILLAR";
+
+char hidden_base_2p_stage_object_texture_and_names_hashira_name[8] __attribute__((aligned(4))) = "HASHIRA";
+
+char hidden_base_2p_stage_object_texture_and_names_koteidai_name[9] __attribute__((aligned(4))) = "KOTEIDAI";
+
+char hidden_base_2p_stage_object_texture_and_names_ugokidai_name[9] __attribute__((aligned(4))) = "UGOKIDAI";
+
+char hidden_base_2p_stage_object_texture_and_names_kaiten_name[7] __attribute__((aligned(4))) = "KAITEN";
+
+char hidden_base_2p_stage_object_texture_and_names_weed_name[5] __attribute__((aligned(4))) = "WEED";
+
+char hidden_base_2p_stage_object_texture_and_names_wall_name[5] __attribute__((aligned(4))) = "WALL";
+
+char hidden_base_2p_stage_object_texture_and_names_block_name[6] __attribute__((aligned(4))) = "BLOCK";
+
+char hidden_base_2p_stage_object_texture_and_names_oil_name[4] __attribute__((aligned(4))) = "OIL";
+
+char hidden_base_2p_stage_object_texture_and_names_stoplockon_name[11] __attribute__((aligned(4))) = "STOPLOCKON";
+
+char hidden_base_2p_stage_object_texture_and_names_fence_name[6] __attribute__((aligned(4))) = "FENCE";
+
+char hidden_base_2p_stage_object_texture_and_names_corner_name[7] __attribute__((aligned(4))) = "CORNER";
+
+char stg48_e_gold_name[7] __attribute__((aligned(4))) = "E GOLD";
+
+char hidden_base_2p_stage_object_texture_and_names_mat_name[4] __attribute__((aligned(4))) = "MAT";
+
+char stg48_g_light_sw_name[11] __attribute__((aligned(4))) = "G LIGHT SW";
+
+OBJ_ITEMENTRY hidden_base_2p_stage_object_texture_and_names_placement_entries[89] = {
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 32, 0.0f, RingPlacementWaveInit, hidden_base_2p_stage_object_texture_and_names_ring_linear_name },
+    { 2u, 2u, 32, 0.0f, RingPlacementCircleInit, hidden_base_2p_stage_object_texture_and_names_ring_circle_name },
+    { 2u, 2u, 0, 0.0f, ObjectSpring, stg48_spra_name },
+    { 2u, 2u, 0, 0.0f, ObjectSpringB, stg48_sprb_name },
+    { 2u, 2u, 0, 0.0f, TripleSpring, hidden_base_2p_stage_object_texture_and_names_3spring_name },
+    { 6u, 2u, 0, 0.0f, MobileLandActorUpdate, stg48_bigjump_name },
+    { 2u, 2u, 0, 0.0f, DashPadUpdate, stg48_kasoku_name },
+    { 14u, 2u, 0, 0.0f, ObjectSavePoint, hidden_base_2p_stage_object_texture_and_names_savepoint_name },
+    { 2u, 2u, 0, 0.0f, ObjectSwitch, stg48_switch_name },
+    { 2u, 2u, 48, 0.0f, GroundMonitorUpdate, stg48_itembox_name },
+    { 2u, 2u, 48, 0.0f, ItemMonitorUpdate, stg48_itemboxair_name },
+    { 2u, 2u, 48, 0.0f, FloatingRewardUpdate, hidden_base_2p_stage_object_texture_and_names_itemboxballoon_name },
+    { 2u, 2u, 0, 0.0f, ObjectLevelUpItem, hidden_base_2p_stage_object_texture_and_names_levupdai_name },
+    { 2u, 2u, 0, 0.0f, ObjectGoalring, hidden_base_2p_stage_object_texture_and_names_goalring_name },
+    { 2u, 2u, 4, 0.0f, ObjectEmerald, hidden_base_2p_stage_object_texture_and_names_emerald_name },
+    { 2u, 2u, 0, 0.0f, ObjectUDReel, hidden_base_2p_stage_object_texture_and_names_udreel_name },
+    { 2u, 2u, 0, 0.0f, ObjectOri, hidden_base_2p_stage_object_texture_and_names_ori_name },
+    { 2u, 2u, 1, 4410000.0f, PlacementTargetInit, hidden_base_2p_stage_object_texture_and_names_dynamite_name },
+    { 2u, 2u, 0, 0.0f, ContainerWood, hidden_base_2p_stage_object_texture_and_names_contwood_name },
+    { 2u, 2u, 0, 0.0f, ContainerIron, hidden_base_2p_stage_object_texture_and_names_contiron_name },
+    { 6u, 2u, 0, 0.0f, ObjectRocketLauncher, stg48_rocket_name },
+    { 6u, 2u, 0, 0.0f, ObjectRocketMissile, hidden_base_2p_stage_object_texture_and_names_rocketmisssile_name },
+    { 2u, 2u, 0, 0.0f, HintMonitorInitialize, hidden_base_2p_stage_object_texture_and_names_schbox_name },
+    { 2u, 2u, 0, 0.0f, HintBoxInitialize, hidden_base_2p_stage_object_texture_and_names_hintbox_name },
+    { 3u, 2u, 0, 0.0f, ObjectMessenger, hidden_base_2p_stage_object_texture_and_names_msger_name },
+    { 3u, 2u, 0, 0.0f, PressureSwitchMovableInit, hidden_base_2p_stage_object_texture_and_names_sss_name },
+    { 2u, 2u, 0, 0.0f, FallingPlacementInitialize, hidden_base_2p_stage_object_texture_and_names_solidbox_name },
+    { 2u, 2u, 0, 0.0f, StageGCResourceTaskInit, hidden_base_2p_stage_object_texture_and_names_dmyobj_name },
+    { 2u, 2u, 0, 0.0f, ObjectSoapSw, stg48_soap_sw_name },
+    { 2u, 2u, 0, 0.0f, MovableObjectStaticInitialize, hidden_base_2p_stage_object_texture_and_names_skull_name },
+    { 3u, 2u, 0, 0.0f, MovableObjectStart, hidden_base_2p_stage_object_texture_and_names_pskull_name },
+    { 2u, 2u, 0, 0.0f, ObjectChaoPipe, hidden_base_2p_stage_object_texture_and_names_chaopipe_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 0, 0.0f, ObjectChaoContainer, hidden_base_2p_stage_object_texture_and_names_contchao_name },
+    { 2u, 2u, 0, 0.0f, StageVolumeCreate, hidden_base_2p_stage_object_texture_and_names_stoplsd_name },
+    { 6u, 2u, 1, 1440000.0f, InteractionGCCreate, hidden_base_2p_stage_object_texture_and_names_knudai_name },
+    { 6u, 2u, 0, 0.0f, ObjectKDasiba, hidden_base_2p_stage_object_texture_and_names_kdasiba_name },
+    { 2u, 2u, 4, 0.0f, ObjectKdwarphole, hidden_base_2p_stage_object_texture_and_names_kdwarphole_name },
+    { 6u, 2u, 1, 1000000.0f, InitializeSolidMotion, hidden_base_2p_stage_object_texture_and_names_kddoor_name },
+    { 2u, 2u, 48, 0.0f, ObjectKDItemBox, hidden_base_2p_stage_object_texture_and_names_kditembox_name },
+    { 2u, 2u, 32, 0.0f, RingTriggerWaveInit, hidden_base_2p_stage_object_texture_and_names_kddrngl_name },
+    { 2u, 2u, 32, 0.0f, RingTriggerCircleInit, hidden_base_2p_stage_object_texture_and_names_kddrngc_name },
+    { 2u, 2u, 0, 0.0f, ConditionalSpringCreate, hidden_base_2p_stage_object_texture_and_names_kdspring_name },
+    { 2u, 2u, 0, 0.0f, ConditionalSpringBCreate, hidden_base_2p_stage_object_texture_and_names_kdspringb_name },
+    { 2u, 2u, 0, 0.0f, ObjectCollisionSphere, hidden_base_2p_stage_object_texture_and_names_sphere_name },
+    { 2u, 2u, 0, 0.0f, ObjectCollisionCylinder, hidden_base_2p_stage_object_texture_and_names_ccyl_name },
+    { 2u, 2u, 0, 0.0f, ObjectCollisionRectangle, hidden_base_2p_stage_object_texture_and_names_ccube_name },
+    { 2u, 2u, 0, 0.0f, ObjectCollisionWall, hidden_base_2p_stage_object_texture_and_names_cwall_name },
+    { 2u, 2u, 0, 0.0f, ObjectCollisionWallCircle, hidden_base_2p_stage_object_texture_and_names_ccircle_name },
+    { 2u, 2u, 0, 0.0f, ObjectModmod, stg48_modmod_name },
+    { 2u, 2u, 0, 0.0f, RangeTaskInitialize, hidden_base_2p_stage_object_texture_and_names_effobj0_name },
+    { 2u, 2u, 2, 0.0f, InitializeFogZone, hidden_base_2p_stage_object_texture_and_names_eflensf0_name },
+    { 6u, 2u, 0, 0.0f, BunchinInitialize, hidden_base_2p_stage_object_texture_and_names_bunchin_name },
+    { 2u, 2u, 0, 0.0f, RotatingPlatformInitialize, hidden_base_2p_stage_object_texture_and_names_ironball2_name },
+    { 2u, 2u, 4, 0.0f, EnemyKumi, stg48_e_kumi_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 0, 0.0f, ObjectLightSwitch, stg48_light_sw_name },
+    { 2u, 2u, 0, 0.0f, ObjectTsubo, hidden_base_2p_stage_object_texture_and_names_tsubo_name },
+    { 2u, 2u, 1, 640000.0f, ObjectHata, hidden_base_2p_stage_object_texture_and_names_hata_name },
+    { 2u, 2u, 1, 640000.0f, ObjectHata2, hidden_base_2p_stage_object_texture_and_names_hata2_name },
+    { 2u, 2u, 1, 640000.0f, ObjectDai, hidden_base_2p_stage_object_texture_and_names_dai_name },
+    { 2u, 2u, 1, 640000.0f, ObjectStaff, hidden_base_2p_stage_object_texture_and_names_staff_name },
+    { 2u, 2u, 1, 1000000.0f, CreatePillar, hidden_base_2p_stage_object_texture_and_names_pillar_name },
+    { 2u, 2u, 1, 1000000.0f, ObjectHashira, hidden_base_2p_stage_object_texture_and_names_hashira_name },
+    { 2u, 2u, 1, 1000000.0f, CreatePlatform, hidden_base_2p_stage_object_texture_and_names_koteidai_name },
+    { 14u, 2u, 1, 1000000.0f, ObjectUgokidai, hidden_base_2p_stage_object_texture_and_names_ugokidai_name },
+    { 14u, 2u, 1, 1000000.0f, ObjectKaiten, hidden_base_2p_stage_object_texture_and_names_kaiten_name },
+    { 2u, 2u, 0, 0.0f, ObjectWeed, hidden_base_2p_stage_object_texture_and_names_weed_name },
+    { 2u, 2u, 1, 640000.0f, ObjectWall, hidden_base_2p_stage_object_texture_and_names_wall_name },
+    { 2u, 2u, 1, 640000.0f, CollisionModeInit, hidden_base_2p_stage_object_texture_and_names_block_name },
+    { 2u, 2u, 1, 9000000.0f, CreateOil, hidden_base_2p_stage_object_texture_and_names_oil_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 1, 640000.0f, ObjectStopLockOn, hidden_base_2p_stage_object_texture_and_names_stoplockon_name },
+    { 2u, 2u, 1, 360000.0f, ObjectFence, hidden_base_2p_stage_object_texture_and_names_fence_name },
+    { 2u, 2u, 1, 360000.0f, LitChunkCreate, hidden_base_2p_stage_object_texture_and_names_corner_name },
+    { 2u, 2u, 4, 0.0f, EnemyGold, stg48_e_gold_name },
+    { 2u, 2u, 1, 360000.0f, InitializeDisplayTask, hidden_base_2p_stage_object_texture_and_names_mat_name },
+    { 2u, 2u, 1, 1000000.0f, GlobalLightVolumeInit, stg48_g_light_sw_name },
+    { 2u, 2u, 16, 0.0f, Ring, stg48_ring_name },
+    { 2u, 2u, 0, 0.0f, ObjectContwood, hidden_base_2p_stage_object_texture_and_names_contwood_name },
+    { 2u, 2u, 0, 0.0f, ObjectIronContainer, hidden_base_2p_stage_object_texture_and_names_contiron_name },
+    { 2u, 2u, 0, 0.0f, FallingPlacementSecondaryInitialize, hidden_base_2p_stage_object_texture_and_names_solidbox_name },
+};
+
+OBJ_ITEMTABLE hidden_base_2p_stage_object_texture_and_names_placement_catalog = { 89, hidden_base_2p_stage_object_texture_and_names_placement_entries };
+
+struct _OBJ_EDITTABLE;
+
+struct _OBJ_EDITTABLE *stg48_stage_set_edit_state_word_storage;
+
+#include "assets/stg48D/stage_lifecycle.inc"
+
+#include <samt/core.h>
+#include <samt/sonic/task.h>
+#include <samt/sonic/player.h>
+#include <samt/sonic/land.h>
+#include <samt/sonic/njctrl.h>
+#include <MAIN/game_state.h>
+#include <MAIN/player_object_callbacks.h>
+#include <MAIN/stage_effect_callback_types.h>
+#include <MAIN/stage_setup_api.h>
+#include <MAIN/scene_draw_api.h>
+#include <samt/core.h>
+#include <samt/sonic/player.h>
+#include <samt/sonic/game.h>
+#include <samt/sonic/adx.h>
+#include <MAIN/bgm_control_api.h>
+
+extern s32 versusIntroMusicPhase;
+extern s32 versusIntroMusicFrame;
+s32 GetStageSubprogramStep(void);
+
+enum { BGM_MUTE_EARLIER_PHASES, BGM_MUTE_OTHER_PHASES };
+
+/* The player intro publishes its phase and frame through these two counters. */
+
+
+extern const char hidden_base_2p_stage_startup_btl_hb_adx_name[];
+
+void DamegeRingScatter(s32);
+void LandSetTableWithFarClip(OBJ_LANDTABLE *, f32);
+void HUDItemIconAdd(s32, s32);
+void BlendedRadiusChunkDraw(f32, f32);
+AL_TRAIL_BUFFER *AL_TrailReservePoints(void *, s32);
+void DrawStageTrailRibbon(void *, AL_TRAIL_BUFFER *, NJS_VECTOR *);
+void AL_TrailFree(void *, AL_TRAIL_BUFFER *);
+extern OBJ_LANDTABLE hidden_base_2p_ginja_geometry_land_table;
+extern OBJ_ITEMTABLE hidden_base_2p_stage_object_texture_and_names_placement_catalog;
+extern PATH_TAG
+    *hidden_base_2p_stage_object_editor_settings_runtime_object_control_values_pointer[];
+extern PL_KILLCOLLI hidden_base_2p_stage_startup_pl_killcolli_values[];
+extern OBJ_EDITTABLE *stg48_stage_set_edit_state_word_storage;
+extern TEX_PVMTABLE hidden_base_2p_stage_object_texture_and_names_texture_archives[];
+extern TEX_PVMTABLE hidden_base_2p_stage_startup_texture_archives[];
+extern NJS_TEXLIST **hidden_base_2p_stage_object_texture_and_names_texture_list_table_02[];
+extern NJS_TEXLIST **hidden_base_2p_stage_startup_texture_list_table_02[];
+extern LIGHT hidden_base_2p_stage_startup_lighting_values[2];
+extern char hidden_base_2p_stage_startup_stg48_light_bin_name[];
+extern char hidden_base_2p_stage_startup_bgmstart_name[];
+extern char hidden_base_2p_stage_startup_bgexec_name[];
+extern char hidden_base_2p_stage_startup_bgexec2_name[];
+extern char hidden_base_2p_stage_startup_se_ac_hb_mlt_name[];
+extern const f32 HiddenBase2pStageLifecycleFloatConstant_01;
+extern const f32 HiddenBase2pStageLifecycleFloatConstant_02;
+extern const f32 HiddenBase2pStageLifecycleFloatConstant_03;
+extern const f32 HiddenBase2pStageLifecycleFloatConstant_04;
+extern const f32 HiddenBase2pStageLifecycleFloatConstant_05;
+extern const f32 HiddenBase2pStageLifecycleFloatConstant_06;
+extern const SE_ENTRY hidden_base_2p_hidden_base_sound_bank_se_entry;
+void BgmStart(task *);
+void BgExec(task *);
+void BgExecDisp(task *);
+void BgExecDispDelayed(task *);
+void BgExec_Destroy(task *);
+void BgExec2(task *);
+void BgExec2DispSort(task *);
+void BgExec2_Destroy(task *);
+s32 LoadStageLightFile(const char *);
+void RegisterStagePlayerMotions(void);
+void CreatePlayerDustTask(s32, s32);
+void gjSuspendFog(void);
+task *CreateBrokenDownSmoke(s32, task *);
+void SetPlacementTargetModelColors(void);
+void LoadTimedBurstTexture(void);
+void FogGCManagerFree(void);
+void gjResumeFog(void);
+void PlayerMotionShutdown(void);
+void HiddenBase2PInit(void)
+{
+    task *tp;
+    gjSetBackColor(0x96A4A4, 0x96A4A4, 0x96A4A4);
+    CreateElementalTask(IM_TWK, LEV_0, BgmStart, hidden_base_2p_stage_startup_bgmstart_name);
+    LandSetTableWithFarClip(&hidden_base_2p_ginja_geometry_land_table,
+                            HiddenBase2pStageLifecycleFloatConstant_01);
+    LoadTextureResourceGroups(hidden_base_2p_stage_object_texture_and_names_texture_archives,
+                              hidden_base_2p_stage_object_texture_and_names_texture_list_table_02);
+    CheckTextureResourceGroupsLoaded(
+        hidden_base_2p_stage_object_texture_and_names_texture_archives,
+        hidden_base_2p_stage_object_texture_and_names_texture_list_table_02);
+    LoadTextureResourceGroups(hidden_base_2p_stage_startup_texture_archives,
+                              hidden_base_2p_stage_startup_texture_list_table_02);
+    CheckTextureResourceGroupsLoaded(hidden_base_2p_stage_startup_texture_archives,
+                                     hidden_base_2p_stage_startup_texture_list_table_02);
+    stg48_stage_set_edit_state_word_storage = set_read_stage(NULL, 0x800);
+    set_start(&hidden_base_2p_stage_object_texture_and_names_placement_catalog,
+              stg48_stage_set_edit_state_word_storage);
+    LoadStageCameraArchive();
+    CreateParticleCoreTask();
+    SetCameraCollisionSecondPoint(HiddenBase2pStageLifecycleFloatConstant_02,
+                                  HiddenBase2pStageLifecycleFloatConstant_03,
+                                  HiddenBase2pStageLifecycleFloatConstant_02);
+    {
+        NJS_POINT2 values;
+        values.x = HiddenBase2pStageLifecycleFloatConstant_03;
+        values.y = HiddenBase2pStageLifecycleFloatConstant_04;
+        njCnkSetDirectLightIntensity(values.x, values.y);
+    }
+    njCnkSetDirectLightColor(HiddenBase2pStageLifecycleFloatConstant_03,
+                             HiddenBase2pStageLifecycleFloatConstant_03,
+                             HiddenBase2pStageLifecycleFloatConstant_03);
+    SetLightRecord(0, &hidden_base_2p_stage_startup_lighting_values[0]);
+    SetLightRecord(1, &hidden_base_2p_stage_startup_lighting_values[1]);
+    SetLightRecord(2, &hidden_base_2p_stage_startup_lighting_values[0]);
+    SetLightRecord(3, &hidden_base_2p_stage_startup_lighting_values[0]);
+    SetPlayerLightIndex(0, 0);
+    SetPlayerLightIndex(0, 1);
+    SetDefaultPlayerLightIndex(0);
+    SetDefaultObjectLightIndex(2);
+    LoadStageLightFile(hidden_base_2p_stage_startup_stg48_light_bin_name);
+    path_create_manager(
+        hidden_base_2p_stage_object_editor_settings_runtime_object_control_values_pointer);
+    tp = CreateElementalTask(IM_TWK, LEV_1, BgExec, hidden_base_2p_stage_startup_bgexec_name);
+    if (tp) {
+        tp->disp = BgExecDisp;
+        tp->disp_dely = BgExecDispDelayed;
+        tp->dest = BgExec_Destroy;
+    }
+    tp = CreateElementalTask(IM_TWK, LEV_0, BgExec2, hidden_base_2p_stage_startup_bgexec2_name);
+    if (tp) {
+        tp->disp_sort = BgExec2DispSort;
+        tp->dest = BgExec2_Destroy;
+    }
+    CreatePlayerFallDeathTask(hidden_base_2p_stage_startup_pl_killcolli_values);
+    RegisterStagePlayerMotions();
+    if (!stagePlayerEffectCallbacks.callback00)
+        stagePlayerEffectCallbacks.callback00 = DamegeRingScatter;
+    if (!stagePlayerEffectCallbacks.callback08)
+        stagePlayerEffectCallbacks.callback08 = HUDItemIconAdd;
+    if (!stagePlayerEffectCallbacks.callback28)
+        stagePlayerEffectCallbacks.callback28 = BlendedRadiusChunkDraw;
+    CreatePlayerDustTask(0, 0);
+    gjSuspendFog();
+    CreateBrokenDownSmoke(0, NULL);
+
+    /* Install the message and trail callbacks for this stage. */
+    chaos_drive_provider.message_widgets = CreateMessageWindowTask;
+    chaos_drive_provider.allocate_trail = AL_TrailReservePoints;
+    chaos_drive_provider.draw_trail = DrawStageTrailRibbon;
+    chaos_drive_provider.dispose_trail = AL_TrailFree;
+    chaos_drive_provider.stageCallbackWords[0] = 0;
+    chaos_drive_provider.stageCallbackWords[1] = 0;
+    chaos_drive_provider.stageCallbackWords[2] = 0;
+    chaos_drive_provider.stageCallbackWords[3] = 0;
+    chaos_drive_provider.stageCallbackWords[4] = 0;
+    chaos_drive_provider.stageCallbackWords[5] = 0;
+    chaos_drive_provider.stageCallbackWords[6] = 0;
+    chaos_drive_provider.stageCallbackWords[7] = 0;
+    chaos_drive_provider.stageCallbackWords[8] = 0;
+    chaos_drive_provider.stageCallbackWords[9] = 0;
+    njClipZ(HiddenBase2pStageLifecycleFloatConstant_05, HiddenBase2pStageLifecycleFloatConstant_06);
+    SoundLoadMenuBank(hidden_base_2p_stage_startup_se_ac_hb_mlt_name,
+                      &hidden_base_2p_hidden_base_sound_bank_se_entry);
+    sa2GameState.landMaskControlBytes[0] = 1;
+    SetPlacementTargetModelColors();
+    LoadTimedBurstTexture();
+}
+// Shut down placed objects, particles and land management, and release the stage textures.
+void HiddenBase2PShutdown(void)
+{
+    FogGCManagerFree();
+    gjResumeFog();
+    if (stagePlayerEffectCallbacks.callback28 == BlendedRadiusChunkDraw)
+        stagePlayerEffectCallbacks.callback28 = 0;
+    if (stagePlayerEffectCallbacks.callback00 == DamegeRingScatter)
+        stagePlayerEffectCallbacks.callback00 = 0;
+    if (stagePlayerEffectCallbacks.callback08 == HUDItemIconAdd)
+        stagePlayerEffectCallbacks.callback08 = 0;
+    DeleteParticleCoreTask();
+    ReleaseTextureResourceGroups(
+        hidden_base_2p_stage_object_texture_and_names_texture_archives,
+        hidden_base_2p_stage_object_texture_and_names_texture_list_table_02);
+    ReleaseTextureResourceGroups(hidden_base_2p_stage_startup_texture_archives,
+                                 hidden_base_2p_stage_startup_texture_list_table_02);
+    set_end();
+    if (stg48_stage_set_edit_state_word_storage) {
+        FreeResourceBuffer(stg48_stage_set_edit_state_word_storage);
+        stg48_stage_set_edit_state_word_storage = NULL;
+    }
+    DestroyLandManagerTask();
+    PlayerMotionShutdown();
+}
+
+/** Starts Hidden Base's battle music on the versus introduction's cue. */
+void BgmStart(task *tp)
+{
+    if (GetStageSubprogramStep() == MD_GAME_MAIN && playertwp[0]->mode == 54 && playertwp[1]->mode == 54) {
+        if (versusIntroMusicPhase == (0)) {
+            if (versusIntroMusicFrame == (12)) {
+                BGM_SetVolume(0);
+                StgPlayMusic(hidden_base_2p_stage_startup_btl_hb_adx_name);
+            } else if (versusIntroMusicFrame < (12)) {
+                BGM_Stop();
+            }
+        } else if ((BGM_MUTE_EARLIER_PHASES) == BGM_MUTE_OTHER_PHASES || versusIntroMusicPhase < (0)) {
+            BGM_Stop();
+        }
+    }
+    if (GetStageSubprogramStep() == MD_GAME_FADEIN) {
+        BGM_Stop();
+    }
+}
+
+void HiddenBase2PUpdate(task *tp)
+{
+}
+
+void BgExec(task *tp)
+{
+}
+
+
+
+void BgExec_Destroy(task *tp)
+{
+}
+
+
+/* Stage model range, environment colors, and clipping planes. */
+const f32 HiddenBase2pStageLifecycleFloatConstant_01 =
+ASSET_HiddenBase2pStageLifecycleFloatConstant_01
+;
+const f32 HiddenBase2pStageLifecycleFloatConstant_02 =
+ASSET_HiddenBase2pStageLifecycleFloatConstant_02
+;
+const f32 HiddenBase2pStageLifecycleFloatConstant_03 =
+ASSET_HiddenBase2pStageLifecycleFloatConstant_03
+;
+const f32 HiddenBase2pStageLifecycleFloatConstant_04 =
+ASSET_HiddenBase2pStageLifecycleFloatConstant_04
+;
+const f32 HiddenBase2pStageLifecycleFloatConstant_05 =
+ASSET_HiddenBase2pStageLifecycleFloatConstant_05
+;
+const f32 HiddenBase2pStageLifecycleFloatConstant_06 =
+ASSET_HiddenBase2pStageLifecycleFloatConstant_06
+;
+
+/* Render paired oscillating scenery, animated background props, and their
+   translucent overlays aligned to the current transformed direction. */
+typedef NJS_POINT3 Vector;
+#include <MAIN/game_state.h>
+ extern s32 CurrentCameraNumber;
+#include <MAIN/ninja_chunk_draw_local.h>
+#include <samt/ninja/njmatrix.h>
+
+extern NJS_TEXLIST hidden_base_2p_ninja_texture_list_02;
+extern NJS_TEXLIST hidden_base_2p_ninja_texture_list_03;
+extern NJS_TEXLIST hidden_base_2p_vertex_texture_list;
+extern NJS_CNK_MODEL hidden_base_2p_ninja_model_01;
+extern NJS_CNK_MODEL hidden_base_2p_ninja_model_02;
+extern void *stg48_bg_exec_disp_pointer_table[];
+extern float acosf(float);
+extern void DrawChunkModelColorMultiply(NJS_CNK_MODEL *, u32);
+
+#define SKIP_SCENERY ((sa2GameState.hiddenViewportMask==1&&CurrentCameraNumber==0)||(sa2GameState.hiddenViewportMask==2&&CurrentCameraNumber==1)||sa2GameState.hiddenViewportMask==3)
+void BgExecDisp(task *tp)
+{
+    int angleX;
+    int time;
+    int angleY1;
+    int angleY2;
+    time = sa2GameState.stageFrameCount;
+    if (SKIP_SCENERY) return;
+    angleX = (int)(6371.0f + 3640.0f * njSin(time * 64));
+    angleY1 = (int)(6371.0f * njSin(time * 128) - 3640.0f);
+    angleY2 = (int)(3640.0f + 6371.0f * njSin(time * 128));
+    njPushMatrixEx();
+    njTranslate(0, 13.0f, 114.0f, -61.0f);
+    njRotateY(0, angleY2);
+    njRotateX(0, angleX);
+    njSetTexture(&hidden_base_2p_ninja_texture_list_02);
+    njCnkDrawDirectModel(&hidden_base_2p_ninja_model_01);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, -13.0f, 114.0f, -61.0f);
+    njRotateY(0, angleY1);
+    njRotateX(0, angleX);
+    njSetTexture(&hidden_base_2p_ninja_texture_list_02);
+    njCnkDrawDirectModel(&hidden_base_2p_ninja_model_01);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, -65.9f, 77.2f, -60.0f);
+    njSetTexture(&hidden_base_2p_vertex_texture_list);
+    njCnkDrawDirectModel(stg48_bg_exec_disp_pointer_table[(sa2GameState.stageFrameCount >> 1) % 87]);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, 68.7f, 68.2f, -59.9f);
+    njSetTexture(&hidden_base_2p_vertex_texture_list);
+    njCnkDrawDirectModel(stg48_bg_exec_disp_pointer_table[((sa2GameState.stageFrameCount >> 1) + 40) % 87]);
+    njPopMatrixEx();
+}
+
+void BgExecDispDelayed(task *tp)
+{
+    int time = sa2GameState.stageFrameCount;
+    int angleX;
+    int angleY1;
+    int angleY2;
+    Vector direction;
+    if (SKIP_SCENERY) return;
+    angleX = (int)(6371.0f + 3640.0f * njSin(time * 64));
+    angleY1 = (int)(6371.0f * njSin(time * 128) - 3640.0f);
+    angleY2 = (int)(3640.0f + 6371.0f * njSin(time * 128));
+    SaveControl3D();
+    SaveConstantAttr();
+    OffControl3D(0x220);
+    OnControl3D(0x810);
+    gjSetRenderControlMask(255, 0x8300);
+    njPushMatrixEx();
+    njTranslate(0, 13.0f, 114.0f, -61.0f);
+    njRotateY(0, angleY2);
+    njRotateX(0, angleX);
+    njGetTranslation(0, &direction);
+    njUnitVector(&direction);
+    njRotateZ(0, (int)(10430.38043493439 * acosf(direction.z)));
+    njSetTexture(&hidden_base_2p_ninja_texture_list_03);
+    DrawChunkModelColorMultiply(&hidden_base_2p_ninja_model_02, 0x40FFFFFF);
+    njPopMatrixEx();
+    njPushMatrixEx();
+    njTranslate(0, -13.0f, 114.0f, -61.0f);
+    njRotateY(0, angleY1);
+    njRotateX(0, angleX);
+    njGetTranslation(0, &direction);
+    njUnitVector(&direction);
+    njRotateZ(0, (int)(10430.38043493439 * acosf(direction.z)));
+    njSetTexture(&hidden_base_2p_ninja_texture_list_03);
+    DrawChunkModelColorMultiply(&hidden_base_2p_ninja_model_02, 0x40FFFFFF);
+    njPopMatrixEx();
+    gjSetChunkBlendFlags(0x2500);
+    __njColorBlendingMode(0, 8);
+    __njColorBlendingMode(1, 6);
+    LoadConstantAttr();
+    LoadControl3D();
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_e_sarutex_texture_name!.data:0xcd6e0",
+      "format": "asset:u8:10",
+      "name": "ASSET_basic_test_e_sarutex_texture_name"
+    },
+    {
+      "symbol": "basic_test_man_tex_texture_name_5!.data:0xcd6ec",
+      "format": "asset:u8:7",
+      "name": "ASSET_basic_test_man_tex_texture_name_5"
+    },
+    {
+      "symbol": "basic_test_tobitiri_collision_motion_dispatch_collision_shapes!.data:0xcd5b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_basic_test_tobitiri_collision_motion_dispatch_collision_shapes"
+    },
+    {
+      "symbol": "basic_test_tobitiri_text!.data:0xcd6f4",
+      "format": "asset:u8:9",
+      "name": "ASSET_basic_test_tobitiri_text"
+    }
+  ]
+}

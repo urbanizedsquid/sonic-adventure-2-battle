@@ -1,0 +1,169 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_ginja_prop_models_components_1!.data:0x425a0",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_basic_test_ginja_prop_models_components_1"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_2!.data:0x425e8",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_basic_test_ginja_prop_models_components_2"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_3!.data:0x42630",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_basic_test_ginja_prop_models_components_3"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_materials_1!.data:0x42690",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_basic_test_ginja_prop_models_materials_1"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_display_list_1!.data:0x426e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_basic_test_ginja_prop_models_display_list_1"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_4!.data:0x4278c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_basic_test_ginja_prop_models_components_4"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_5!.data:0x427d4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_basic_test_ginja_prop_models_components_5"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_6!.data:0x4281c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_basic_test_ginja_prop_models_components_6"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_display_list_2!.data:0x428e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_basic_test_ginja_prop_models_display_list_2"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_7!.data:0x4298c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_basic_test_ginja_prop_models_components_7"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_8!.data:0x42b3c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_basic_test_ginja_prop_models_components_8"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_components_9!.data:0x42cec",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_basic_test_ginja_prop_models_components_9"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_materials_2!.data:0x42eec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_basic_test_ginja_prop_models_materials_2"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_materials_3!.data:0x42f3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_basic_test_ginja_prop_models_materials_3"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_display_list_3!.data:0x42f60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_basic_test_ginja_prop_models_display_list_3"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_display_list_4!.data:0x43060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_basic_test_ginja_prop_models_display_list_4"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_display_list_5!.data:0x430c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_basic_test_ginja_prop_models_display_list_5"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_ninja_materials!.data:0x4322c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_basic_test_ginja_prop_models_ninja_materials"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_indices!.data:0x43240",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_basic_test_ginja_prop_models_indices"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_points!.data:0x432ac",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_basic_test_ginja_prop_models_points"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_normals!.data:0x43378",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_basic_test_ginja_prop_models_normals"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_float_keys_1!.data:0x434a4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_basic_test_ginja_prop_models_float_keys_1"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_angle_keys_1!.data:0x43504",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_basic_test_ginja_prop_models_angle_keys_1"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_float_keys_2!.data:0x43544",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_basic_test_ginja_prop_models_float_keys_2"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_angle_keys_2!.data:0x435b4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_basic_test_ginja_prop_models_angle_keys_2"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_float_keys_3!.data:0x43624",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_basic_test_ginja_prop_models_float_keys_3"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_angle_keys_3!.data:0x43694",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_basic_test_ginja_prop_models_angle_keys_3"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_float_keys_4!.data:0x43704",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_basic_test_ginja_prop_models_float_keys_4"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_angle_keys_4!.data:0x43774",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_basic_test_ginja_prop_models_angle_keys_4"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_float_keys_5!.data:0x437e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_basic_test_ginja_prop_models_float_keys_5"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_angle_keys_5!.data:0x43854",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_basic_test_ginja_prop_models_angle_keys_5"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_float_keys_6!.data:0x43960",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_ginja_prop_models_float_keys_6"
+    },
+    {
+      "symbol": "basic_test_ginja_prop_models_float_keys_7!.data:0x43980",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_ginja_prop_models_float_keys_7"
+    }
+  ]
+}

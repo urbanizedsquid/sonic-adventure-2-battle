@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "EmeraldPickupRadius!.rodata:0xa18",
+      "format": "asset:float:2",
+      "name": "ASSET_EmeraldPickupRadius"
+    }
+  ]
+}

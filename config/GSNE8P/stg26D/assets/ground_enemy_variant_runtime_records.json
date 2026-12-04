@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_variant_one_signed_halfwords_9!.data:0xf0b58",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_shared_ground_enemy_variant_one_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_cnk_normal_stream22_records_1!.data:0xf0cb4",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_ground_enemy_variant_one_cnk_normal_stream22_records_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_signed_halfwords_10!.data:0xf0f20",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_shared_ground_enemy_variant_one_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_cnk_normal_stream24_records_2!.data:0xf10e0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ground_enemy_variant_one_cnk_normal_stream24_records_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_signed_halfwords_11!.data:0xf137c",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_shared_ground_enemy_variant_one_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_cnk_normal_stream22_records_2!.data:0xf1514",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_ground_enemy_variant_one_cnk_normal_stream22_records_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_signed_halfwords_12!.data:0xf1780",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_shared_ground_enemy_variant_one_signed_halfwords_12"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_cnk_normal_stream16_records!.data:0xf1888",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_ground_enemy_variant_one_cnk_normal_stream16_records"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_signed_halfwords_13!.data:0xf1a64",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_shared_ground_enemy_variant_one_signed_halfwords_13"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_cnk_normal_stream28_records!.data:0xf1bd4",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_ground_enemy_variant_one_cnk_normal_stream28_records"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_float_keys_1_storage!.data:0xf1ed0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_one_float_keys_1_storage"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_float_keys_2_storage!.data:0xf1ef0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_one_float_keys_2_storage"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_one_float_keys_3_storage!.data:0xf1f10",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_variant_one_float_keys_3_storage"
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+#define HIDDEN_BASE_ITEM_MONITOR_RESOURCES_SCOPED_BINDINGS
+#include "src/OBJECT/shared/assets/weapons_bed/weapons_bed_item_monitor_resources.inc"
+#undef HIDDEN_BASE_ITEM_MONITOR_RESOURCES_SCOPED_BINDINGS

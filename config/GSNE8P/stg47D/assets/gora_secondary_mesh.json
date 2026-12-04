@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_gora_secondary_mesh_collision_shapes_01!.data:0xf7364",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_pyramid_2p_gora_secondary_mesh_collision_shapes_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_secondary_mesh_collision_shapes_02!.data:0xf7464",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_pyramid_2p_gora_secondary_mesh_collision_shapes_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_secondary_mesh_collision_shapes_03!.data:0xf7494",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_pyramid_2p_gora_secondary_mesh_collision_shapes_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_secondary_mesh_texture_animation!.data:0xf74c4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_short_pyramid_2p_gora_secondary_mesh_texture_animation"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_secondary_mesh_positions!.data:0xf73d4",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_short_pyramid_2p_gora_secondary_mesh_positions"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_secondary_mesh_vectors!.data:0xf741c",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_short_pyramid_2p_gora_secondary_mesh_vectors"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_secondary_mesh_vertex_commands!.data:0xf7188",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_pyramid_2p_gora_secondary_mesh_vertex_commands"
+    }
+  ]
+}

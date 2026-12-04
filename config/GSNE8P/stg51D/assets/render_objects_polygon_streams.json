@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_phase_particle_styles_polygons!.data:0x790c4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_short_deck_2p_phase_particle_styles_polygons"
+    },
+    {
+      "symbol": "short_deck_2p_phase_particle_styles_vertices!.data:0x79184",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_short_deck_2p_phase_particle_styles_vertices"
+    }
+  ]
+}

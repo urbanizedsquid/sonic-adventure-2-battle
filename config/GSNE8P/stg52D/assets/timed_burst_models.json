@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_timed_burst_models_timed_burst_uv_program!.data:0x1c8214",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A14_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_short_city_2p_timed_burst_models_timed_burst_uv_program"
+    },
+    {
+      "symbol": "short_city_2p_timed_burst_models_model_01_polygon_commands!.data:0x1c67c8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_short_city_2p_timed_burst_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_timed_burst_models_vertex_commands_01!.data:0x1c69f4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_short_city_2p_timed_burst_models_vertex_commands_01"
+    },
+    {
+      "symbol": "downtown_race_timed_burst_model_polygon_commands!.data:0x1c6d18",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_lbl_52_data_1C6D18"
+    },
+    {
+      "symbol": "short_city_2p_timed_burst_models_vertex_commands_02!.data:0x1c7394",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_short_city_2p_timed_burst_models_vertex_commands_02"
+    },
+    {
+      "symbol": "short_city_2p_timed_burst_models_model_02_polygon_commands!.data:0x1c7e08",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_short_city_2p_timed_burst_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_timed_burst_models_vertex_commands_03!.data:0x1c7ef0",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_short_city_2p_timed_burst_models_vertex_commands_03"
+    }
+  ]
+}

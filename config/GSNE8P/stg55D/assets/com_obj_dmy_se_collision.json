@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "LostColony2pContactCollisionCollisionShapes_01!.data:0x1f86c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_LostColony2pContactCollisionCollisionShapes_01"
+    },
+    {
+      "symbol": "LostColony2pContactCollisionCollisionShapes_02!.data:0x1f89c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_LostColony2pContactCollisionCollisionShapes_02"
+    },
+    {
+      "symbol": "LostColony2pContactCollisionSignedWordValues!.data:0x1f8cc",
+      "format": "asset:s32:5",
+      "name": "ASSET_LostColony2pContactCollisionSignedWordValues"
+    },
+    {
+      "symbol": "lost_colony_2p_contact_collision_vectors!.data:0x1f860",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_lost_colony_2p_contact_collision_vectors"
+    }
+  ]
+}

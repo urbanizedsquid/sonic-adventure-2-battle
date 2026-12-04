@@ -1,0 +1,39 @@
+#ifndef CHAO_AL_CHAO_HEAD_ITEM_MODELS_H
+#define CHAO_AL_CHAO_HEAD_ITEM_MODELS_H
+
+#include <samt/core.h>
+#include <samt/ninja/njchunk.h>
+
+extern NJS_CNK_OBJECT al_eggshell_front_piece_root;
+extern NJS_CNK_OBJECT al_eggshell_lower_piece_root;
+extern NJS_CNK_OBJECT al_stewpan_front_piece_root;
+extern NJS_CNK_OBJECT al_stewpan_lower_piece_root;
+extern NJS_CNK_OBJECT object_al_egghead_egghead;
+extern NJS_CNK_OBJECT object_al_mask_apple_mask_apple;
+extern NJS_CNK_OBJECT object_al_mask_bucket_mask_bucket;
+extern NJS_CNK_OBJECT object_al_mask_can_mask_can;
+extern NJS_CNK_OBJECT object_al_mask_cdbox_mask_cdbox;
+extern NJS_CNK_OBJECT object_al_mask_flowerpot_mask_flowerpot;
+extern NJS_CNK_OBJECT object_al_mask_paperbag_mask_paperbag;
+extern NJS_CNK_OBJECT object_al_mask_stewpan_mask_stewpan;
+extern NJS_CNK_OBJECT object_al_mask_stump_mask_stump;
+extern NJS_CNK_OBJECT object_al_mask_wmelon_mask_wmelon;
+extern NJS_CNK_OBJECT object_al_mask_wool_a_mask_wool_a;
+extern NJS_CNK_OBJECT object_al_mask_wool_b_mask_wool_b;
+extern NJS_CNK_OBJECT object_al_mask_wool_c_mask_wool_c;
+extern NJS_CNK_OBJECT object_al_mzsk_teethingring_mzsk_teethingring;
+extern NJS_CNK_OBJECT object_al_pumpkin_pumpkin;
+extern NJS_CNK_OBJECT object_al_pumpkinhead_pumpkinhead;
+extern NJS_CNK_OBJECT object_al_skullhead_skullhead;
+extern NJS_CNK_OBJECT object_alo_mask_apple_mask_apple;
+extern NJS_CNK_OBJECT object_alo_mask_bucket_mask_bucket;
+extern NJS_CNK_OBJECT object_alo_mask_can_mask_can;
+extern NJS_CNK_OBJECT object_alo_mask_cdbox_mask_cdbox;
+extern NJS_CNK_OBJECT object_alo_mask_flowerpot_mask_flowerpot;
+extern NJS_CNK_OBJECT object_alo_mask_paperbag_mask_paperbag;
+extern NJS_CNK_OBJECT object_alo_mask_stewpan_mask_stewpan;
+extern NJS_CNK_OBJECT object_alo_mask_stump_mask_stump;
+extern NJS_CNK_OBJECT object_alo_mask_teethingring_mask_teethingring;
+extern NJS_CNK_OBJECT object_alo_mask_wmelon_mask_wmelon;
+
+#endif

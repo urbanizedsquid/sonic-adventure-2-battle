@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_treasure_hint_entry_records!.data:0xaf628",
+      "format": "asset:Fields_R_s8_s8_A3_s16_E:149",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_treasure_hint_entry_records"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_1!.data:0xacf08",
+      "format": "asset:NJS_POINT3:67",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_1"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_2!.data:0xad23c",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_2"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_3!.data:0xad7f8",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_3"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_4!.data:0xada6c",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_4"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_5!.data:0xadc68",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_5"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_6!.data:0xae224",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_6"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_7!.data:0xae420",
+      "format": "asset:NJS_POINT3:181",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_7"
+    },
+    {
+      "symbol": "dry_lagoon_lagoon_player_paths_points_8!.data:0xaecac",
+      "format": "asset:NJS_POINT3:201",
+      "name": "ASSET_dry_lagoon_lagoon_player_paths_points_8"
+    }
+  ]
+}

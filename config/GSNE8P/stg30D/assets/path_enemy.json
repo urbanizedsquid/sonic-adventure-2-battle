@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_path_enemy_damage_model4_polygon_commands!.data:0x10b48c",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_30_data_10B48C"
+    },
+    {
+      "symbol": "final_rush_path_enemy_damage_model5_polygon_commands!.data:0x10bafc",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lbl_30_data_10BAFC"
+    },
+    {
+      "symbol": "final_rush_path_enemy_common_damage_models_vertices_01!.data:0x10b758",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_final_rush_path_enemy_common_damage_models_vertices_01"
+    },
+    {
+      "symbol": "final_rush_path_enemy_common_damage_models_vertices_02!.data:0x10bfec",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_final_rush_path_enemy_common_damage_models_vertices_02"
+    }
+  ]
+}

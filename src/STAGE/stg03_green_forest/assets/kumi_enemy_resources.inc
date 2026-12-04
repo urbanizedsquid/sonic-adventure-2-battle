@@ -1,0 +1,203 @@
+/** Green Forest's Kumi enemy variants, using shared pursuit and effects with local model bindings. */
+/* Keep the Stage03 bindings for the shared provider. */
+#define short_pyramid_2p_backdrop_texture_list_texture_list kumi_enemy_texture_list_01
+#define short_pyramid_2p_set_object_names_kd_hb_2gc27_name green_forest_enemy_01_label_2
+#define short_pyramid_2p_backdrop_chunk_geometry_kd_hb_2gc28_name green_forest_gun01_label_2
+#define short_pyramid_2p_backdrop_chunk_geometry_kd_hb_back2_name green_forest_gun_logo001_label_2
+#define short_pyramid_2p_backdrop_chunk_geometry_kd_hb_pyramid3_name green_forest_gun_num01_label_2
+#include "src/STAGE/shared/assets/scene/texture_banks/backdrop_texture_list.inc"
+
+#include "assets/stg03D/ninja_vertex_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* Ninja scene models, vertex commands, and their typed resources. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#include <OBJECT/chunk_normal_stream24.h>
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[25];
+    Uint32 end;
+} CnkNormalStream25;
+size_assert(CnkNormalStream25,612);
+#include <OBJECT/chunk_normal_stream42.h>
+#include <OBJECT/kumi_chunk_streams.h>
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[51];
+    Uint32 end;
+} CnkNormalStream51;
+size_assert(CnkNormalStream51,1236);
+#include <OBJECT/chunk_normal_stream9.h>
+extern Sint16 green_forest_ninja_vertex_assets_chunk_object_1_model_polygon_list[366];
+extern CnkNormalStream42 green_forest_ninja_vertex_assets_vertex_list_1;
+extern NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_1_model;
+extern NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_1;
+extern Sint16 green_forest_ninja_vertex_assets_chunk_object_2_model_polygon_list[458];
+extern CnkNormalStream51 green_forest_ninja_vertex_assets_vertex_list_2;
+extern NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_2_model;
+extern NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_2;
+extern Sint16 green_forest_ninja_vertex_assets_chunk_object_3_model_polygon_list[218];
+extern CnkNormalStream25 green_forest_ninja_vertex_assets_vertex_list_3;
+extern NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_3_model;
+extern NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_3;
+extern Sint16 green_forest_ninja_vertex_assets_chunk_object_4_model_polygon_list[276];
+extern CnkNormalStream24 green_forest_ninja_vertex_assets_vertex_list_4;
+extern NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_4_model;
+extern NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_4;
+extern Sint16 green_forest_ninja_vertex_assets_chunk_object_5_model_polygon_list[536];
+extern CnkNormalStream49 green_forest_ninja_vertex_assets_vertex_list_5;
+extern NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_5_model;
+extern NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_5;
+extern Sint16 green_forest_ninja_vertex_assets_chunk_object_6_model_polygon_list[94];
+extern CnkNormalStream9 green_forest_ninja_vertex_assets_vertex_list_6;
+extern NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_6_model;
+extern NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_6;
+
+Sint16 green_forest_ninja_vertex_assets_chunk_object_1_model_polygon_list[366] = {
+ASSET_green_forest_ninja_vertex_assets_chunk_object_1_model_polygon_list
+};
+
+CnkNormalStream42 green_forest_ninja_vertex_assets_vertex_list_1 = {
+ASSET_green_forest_ninja_vertex_assets_vertex_list_1
+};
+
+NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_1_model = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_1_model.inc"
+    green_forest_ninja_vertex_assets_chunk_object_1_model_fields_0((Sint32*)&green_forest_ninja_vertex_assets_vertex_list_1, green_forest_ninja_vertex_assets_chunk_object_1_model_polygon_list)
+};
+
+NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_1 = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_1.inc"
+    green_forest_ninja_vertex_assets_chunk_object_1_fields_0(&green_forest_ninja_vertex_assets_chunk_object_1_model, NULL, NULL)
+};
+
+Sint16 green_forest_ninja_vertex_assets_chunk_object_2_model_polygon_list[458] = {
+ASSET_green_forest_ninja_vertex_assets_chunk_object_2_model_polygon_list
+};
+
+CnkNormalStream51 green_forest_ninja_vertex_assets_vertex_list_2 = {
+ASSET_green_forest_ninja_vertex_assets_vertex_list_2
+};
+
+NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_2_model = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_2_model.inc"
+    green_forest_ninja_vertex_assets_chunk_object_2_model_fields_0((Sint32*)&green_forest_ninja_vertex_assets_vertex_list_2, green_forest_ninja_vertex_assets_chunk_object_2_model_polygon_list)
+};
+
+NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_2 = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_2.inc"
+    green_forest_ninja_vertex_assets_chunk_object_2_fields_0(&green_forest_ninja_vertex_assets_chunk_object_2_model, NULL, &green_forest_ninja_vertex_assets_chunk_object_1)
+};
+
+Sint16 green_forest_ninja_vertex_assets_chunk_object_3_model_polygon_list[218] = {
+ASSET_green_forest_ninja_vertex_assets_chunk_object_3_model_polygon_list
+};
+
+CnkNormalStream25 green_forest_ninja_vertex_assets_vertex_list_3 = {
+ASSET_green_forest_ninja_vertex_assets_vertex_list_3
+};
+
+NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_3_model = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_3_model.inc"
+    green_forest_ninja_vertex_assets_chunk_object_3_model_fields_0((Sint32*)&green_forest_ninja_vertex_assets_vertex_list_3, green_forest_ninja_vertex_assets_chunk_object_3_model_polygon_list)
+};
+
+NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_3 = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_3.inc"
+    green_forest_ninja_vertex_assets_chunk_object_3_fields_0(&green_forest_ninja_vertex_assets_chunk_object_3_model, NULL, &green_forest_ninja_vertex_assets_chunk_object_2)
+};
+
+Sint16 green_forest_ninja_vertex_assets_chunk_object_4_model_polygon_list[276] = {
+ASSET_green_forest_ninja_vertex_assets_chunk_object_4_model_polygon_list
+};
+
+CnkNormalStream24 green_forest_ninja_vertex_assets_vertex_list_4 = {
+ASSET_green_forest_ninja_vertex_assets_vertex_list_4
+};
+
+NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_4_model = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_4_model.inc"
+    green_forest_ninja_vertex_assets_chunk_object_4_model_fields_0((Sint32*)&green_forest_ninja_vertex_assets_vertex_list_4, green_forest_ninja_vertex_assets_chunk_object_4_model_polygon_list)
+};
+
+NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_4 = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_4.inc"
+    green_forest_ninja_vertex_assets_chunk_object_4_fields_0(&green_forest_ninja_vertex_assets_chunk_object_4_model, NULL, &green_forest_ninja_vertex_assets_chunk_object_3)
+};
+
+Sint16 green_forest_ninja_vertex_assets_chunk_object_5_model_polygon_list[536] = {
+ASSET_green_forest_ninja_vertex_assets_chunk_object_5_model_polygon_list
+};
+
+CnkNormalStream49 green_forest_ninja_vertex_assets_vertex_list_5 = {
+ASSET_green_forest_ninja_vertex_assets_vertex_list_5
+};
+
+NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_5_model = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_5_model.inc"
+    green_forest_ninja_vertex_assets_chunk_object_5_model_fields_0((Sint32*)&green_forest_ninja_vertex_assets_vertex_list_5, green_forest_ninja_vertex_assets_chunk_object_5_model_polygon_list)
+};
+
+NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_5 = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_5.inc"
+    green_forest_ninja_vertex_assets_chunk_object_5_fields_0(&green_forest_ninja_vertex_assets_chunk_object_5_model, NULL, &green_forest_ninja_vertex_assets_chunk_object_4)
+};
+
+Sint16 green_forest_ninja_vertex_assets_chunk_object_6_model_polygon_list[94] = {
+ASSET_green_forest_ninja_vertex_assets_chunk_object_6_model_polygon_list
+};
+
+CnkNormalStream9 green_forest_ninja_vertex_assets_vertex_list_6 = {
+ASSET_green_forest_ninja_vertex_assets_vertex_list_6
+};
+
+NJS_CNK_MODEL green_forest_ninja_vertex_assets_chunk_object_6_model = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_6_model.inc"
+    green_forest_ninja_vertex_assets_chunk_object_6_model_fields_0((Sint32*)&green_forest_ninja_vertex_assets_vertex_list_6, green_forest_ninja_vertex_assets_chunk_object_6_model_polygon_list)
+};
+
+NJS_CNK_OBJECT green_forest_ninja_vertex_assets_chunk_object_6 = {
+#include "assets/stg03D/green_forest_ninja_vertex_assets_chunk_object_6.inc"
+    green_forest_ninja_vertex_assets_chunk_object_6_fields_0(&green_forest_ninja_vertex_assets_chunk_object_6_model, NULL, &green_forest_ninja_vertex_assets_chunk_object_5)
+};
+
+#define GREEN_FOREST_KUMI_TEXTURE_MODELS_SCOPED_BINDINGS
+#include "src/OBJECT/shared/assets/enemy/kumi/cannons_core_kumi_texture_models.inc"
+#undef GREEN_FOREST_KUMI_TEXTURE_MODELS_SCOPED_BINDINGS
+
+#include "src/STAGE/shared/assets/death_chamber/geometry/death_chamber_chunk_models.inc"
+
+#include <src/OBJECT/shared/assets/enemy/kumi/kumi_object_motion_variant.inc>
+
+#include "src/OBJECT/shared/assets/enemy/kumi/kumi_third_variant_assets.inc"
+
+/* Keep the Stage03 bindings for the shared provider. */
+#define weapons_bed_2p_kumi_enemy_chunk_object_01_child_model aquatic_mine_kumi_enemy_chunk_object_01_child_model
+#define weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_3_model aquatic_mine_kumi_enemy_chunk_object_01_child_sibling_3_model
+#define weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_2_model aquatic_mine_kumi_enemy_chunk_object_01_child_sibling_2_model
+#define weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_4_model aquatic_mine_kumi_enemy_chunk_object_01_child_sibling_4_model
+#define weapons_bed_2p_kumi_enemy_chunk_object_01_child_sibling_model aquatic_mine_kumi_enemy_chunk_object_01_child_sibling_model
+#define shared_chunk_models_chunk_models_2 green_forest_ninja_vertex_assets_chunk_object_2_model
+#define shared_chunk_models_chunk_models_3 green_forest_ninja_vertex_assets_chunk_object_3_model
+#define shared_chunk_models_chunk_models_4 green_forest_ninja_vertex_assets_chunk_object_4_model
+#define shared_chunk_models_chunk_models_1 green_forest_ninja_vertex_assets_chunk_object_1_model
+#define shared_chunk_models_chunk_models_5 green_forest_ninja_vertex_assets_chunk_object_5_model
+#define shared_chunk_models_chunk_models_6 green_forest_ninja_vertex_assets_chunk_object_6_model
+#define KumiEnemyObject03Child5ChunkModel shared_chunk_models_chunk_models_15
+#define KumiEnemyObject03Child3ChunkModel shared_chunk_models_chunk_models_16
+#define KumiEnemyObject03Child2ChunkModel shared_chunk_models_chunk_models_17
+#define KumiEnemyObject03Child6ChunkModel shared_chunk_models_chunk_models_14
+#define KumiEnemyObject03Child1ChunkModel shared_chunk_models_chunk_models_18
+#define weapons_bed_2p_ground_enemy_models_chunk_models_1 shared_ninja_meshes_chunk_models_9
+#define weapons_bed_2p_ground_enemy_models_chunk_models_2 shared_ninja_meshes_chunk_models_10
+
+#define weapons_bed_2p_object_meshes_motion green_forest_kumi_object_motion_variant_motion
+#define weaponsbed_2p_kumi_root_models_and_motions_motion green_forest_kumi_variant_texture_models_motion_01
+#define weaponsbed_2p_kumi_root_models_and_motions_motion_2 green_forest_kumi_variant_texture_models_motion_02
+#define weapons_bed_2p_ground_enemy_models_motions shared_kumi_third_variant_assets_motions
+#include "src/OBJECT/shared/assets/enemy/kumi/kumi_effect_and_variants.inc"

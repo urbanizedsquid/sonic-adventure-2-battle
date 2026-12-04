@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "EventPlaybackControlsCharacters_01!.data:0x1a6c",
+      "format": "asset:u8:12",
+      "name": "ASSET_EventPlaybackControlsCharacters_01"
+    },
+    {
+      "symbol": "EventPlaybackControlsCharacters_04!.data:0x1abc",
+      "format": "asset:u8:14",
+      "name": "ASSET_EventPlaybackControlsCharacters_04"
+    },
+    {
+      "symbol": "EventPlaybackControlsPositions!.data:0x19b4",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_EventPlaybackControlsPositions"
+    },
+    {
+      "symbol": "EventPlaybackControlsSignedWord!.data:0x19b0",
+      "format": "asset:s32",
+      "name": "ASSET_EventPlaybackControlsSignedWord"
+    },
+    {
+      "symbol": "EventPlaybackControlsUnsignedWordValues!.data:0x1a9c",
+      "format": "asset:u32:3",
+      "name": "ASSET_EventPlaybackControlsUnsignedWordValues"
+    },
+    {
+      "symbol": "EventPlaybackManagerCharacters_02!.data:0x1b88",
+      "format": "asset:u8:25",
+      "name": "ASSET_EventPlaybackManagerCharacters_02"
+    },
+    {
+      "symbol": "EventPlaybackManagerSignedWord_01!.data:0x1b80",
+      "format": "asset:s32",
+      "name": "ASSET_EventPlaybackManagerSignedWord_01"
+    },
+    {
+      "symbol": "EventPlaybackManagerSignedWord_02!.data:0x1b84",
+      "format": "asset:s32",
+      "name": "ASSET_EventPlaybackManagerSignedWord_02"
+    },
+    {
+      "symbol": "event_event_exec_name!.data:0x1afc",
+      "format": "asset:u8:10",
+      "name": "ASSET_event_event_exec_name"
+    },
+    {
+      "symbol": "event_pause_name!.data:0x1aa8",
+      "format": "asset:u8:6",
+      "name": "ASSET_event_pause_name"
+    },
+    {
+      "symbol": "event_texture_movie_exec_name!.data:0x1a78",
+      "format": "asset:u8:17",
+      "name": "ASSET_event_texture_movie_exec_name"
+    },
+    {
+      "symbol": "EventPlaybackManagerSignedWordValues!.data:0x1b30",
+      "format": "asset:s32:18",
+      "name": "ASSET_EventPlaybackManagerSignedWordValues"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_animated_enemy_scene_models_chunk_object_model_vertex_list!.data:0xd420c",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_animated_enemy_scene_models_chunk_object_model_vertex_list"
+    },
+    {
+      "symbol": "eternal_engine_animated_enemy_scene_models_chunk_object_model_polygon_list!.data:0xd3e9c",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_eternal_engine_animated_enemy_scene_models_chunk_object_model_polygon_list"
+    }
+  ]
+}

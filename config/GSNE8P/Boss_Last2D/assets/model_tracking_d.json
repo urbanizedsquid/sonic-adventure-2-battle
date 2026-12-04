@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "finalHazardTetherLengthStep!.data:0x31e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_89_data_31E0"
+    },
+    {
+      "symbol": "finalHazardTetherMaximumSpeed!.data:0x31e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_89_data_31E4"
+    },
+    {
+      "symbol": "finalHazardTetherAcceleration!.data:0x31e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_89_data_31E8"
+    },
+    {
+      "symbol": "finalHazardTetherMaximumLength!.data:0x31ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_89_data_31EC"
+    },
+    {
+      "symbol": "finalHazardPursuitShadowUvScrollSpeed!.data:0x31f0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_89_data_31F0"
+    },
+    {
+      "symbol": "finalHazardTetherTexturePhaseStep!.data:0x31f4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_89_data_31F4"
+    },
+    {
+      "symbol": "finalHazardTetherMaximumAngularSpeed!.data:0x31f8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_89_data_31F8"
+    },
+    {
+      "symbol": "finalHazardTetherAngularAcceleration!.data:0x31fc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_89_data_31FC"
+    }
+  ]
+}

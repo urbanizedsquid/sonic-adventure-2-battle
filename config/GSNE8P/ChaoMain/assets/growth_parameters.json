@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FruitGrowParam!.rodata:0x68a4",
+      "format": "asset:Fields_R_s16_s16_A8_s16_E:24",
+      "name": "ASSET_FruitGrowParam"
+    },
+    {
+      "symbol": "MinimalGrowParam!.rodata:0x66b0",
+      "format": "asset:Fields_R_s16_s16_A8_s16_E:25",
+      "name": "ASSET_MinimalGrowParam"
+    }
+  ]
+}

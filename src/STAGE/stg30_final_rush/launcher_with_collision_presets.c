@@ -1,0 +1,582 @@
+
+
+/** Stage-local geometry under the shared rocket launcher runtime. */
+#include "src/STAGE/stg30_final_rush/assets/launcher_models_and_collision.inc"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/** The rocket launcher handles boarding and aim, then hands the trip to the rocket carrying the player. */
+#include "common/trajectory_launcher_types.h"
+
+
+/** Set up the launcher variant and its solid base at the placement. */
+void ObjectRocketLauncher(task *tp)
+{
+    taskwk *work;
+    RocketBasicObject *object;
+    NJS_VECTOR displacement;
+    int pitch;
+    work = tp->twp;
+    if (!CheckRangeOut(tp)) {
+        tp->mwp = (motionwk *)syCalloc(1, sizeof(RocketLauncherTaskWork));
+        if (F004_WORK(tp)) {
+            tp->disp = TrajectoryLauncherDisplay;
+            tp->exec = TrajectoryLauncherExecute;
+            tp->dest = TrajectoryLauncherDestroy;
+            work->mode = 1;
+            F004_WORK(tp)->child = 0;
+            displacement.x = -work->pos.x + work->scl.x;
+            displacement.y = -work->pos.y + work->scl.y;
+            displacement.z = -work->pos.z + work->scl.z;
+            pitch = (int)(10430.38043493439 * atan2f(displacement.y, sqrtf(displacement.z * displacement.z + displacement.x * displacement.x)));
+            work->ang.y = -(int)(10430.38043493439 * atan2f(displacement.z, displacement.x));
+            if ((pitch & 65535) > 0x2000) work->smode = 4;
+            object = &F004_WORK(tp)->object;
+            *object = family_object_02;
+            object->evalflags &= ~3;
+            object->ang[1] = work->ang.y;
+            object->ang[0] = object->ang[2] = 0;
+            object->pos.x = work->pos.x;
+            object->pos.y = work->pos.y;
+            object->pos.z = work->pos.z;
+            {
+                unsigned flags = 0x101;
+                float height = 5.0f + F004_BASIC_MODEL_RADIUS(object->model);
+                if (height > 200.0f) {
+                }
+                else if (height > 100.0f) flags |= 0x20000000;
+                else if (height > 30.0f) flags |= 0x40000000;
+                else flags |= 0x60000000;
+                LandAddMobileEntry(flags, tp, object);
+            }
+            work->ang.x &= 1;
+            work->ang.z &= 31;
+            F004_WORK(tp)->frame38 = 0.0f;
+            F004_WORK(tp)->frame3C = 0.0f;
+            F004_WORK(tp)->activeCount = 0;
+        }
+    }
+}
+// Remove the launcher's mobile land entry before freeing its children and work.
+void TrajectoryLauncherDestroy(task *tp)
+{
+    RocketBasicObject *object;
+    if ((object = (RocketBasicObject *)F004_WORK(tp))->model) LandRemoveMobileEntry(tp, object);
+    FreeTaskC(tp);
+    syFree(F004_WORK(tp));
+    tp->mwp = NULL;
+}
+
+/** Raise and aim the rocket after its trigger, then release it once the player is aboard. */
+void TrajectoryLauncherExecute(task *tp)
+/* yaw, pitch */
+{
+    s32 player;
+    taskwk *twp = tp->twp;
+    if (F004_WORK(tp)->activeCount == 0 && CheckRangeOut(tp)) return;
+    if (twp->mode != 2 && twp->btimer == 0 && (s8)sa2GameState.timeStopMask != 0) goto visibility;
+    if ((s8)sa2GameState.timeStopMask == 0) twp->btimer = 0;
+    switch (twp->mode) {
+    case 1:
+        if (F004_WORK(tp)->child == NULL) {
+            if (!(twp->ang.x & 1) || GetStageSwitchState(twp->ang.z & 31)) {
+                F004_WORK(tp)->child = CreateChildTask(2, TrajectoryLauncherChildInitialize, tp);
+                twp->mode = 2;
+                SE_Call(0x1005, 0, 0, 0);
+            }
+        }
+        if (F004_WORK(tp)->child != NULL) {
+            F004_WORK(tp)->child->twp->smode = -1;
+            F004_WORK(tp)->child->twp->pos = twp->pos;
+            if (twp->smode == 4) {
+                NJS_VECTOR offset;
+                offset.x = 10.0f;
+                offset.y = 0.0f;
+                offset.z = 0.0f;
+                njPushMatrixEx();
+                njUnitMatrix(NULL);
+                njRotateY(NULL, twp->ang.y);
+                njCalcVector(NULL, &offset, &offset);
+                njPopMatrixEx();
+                F004_WORK(tp)->child->twp->pos.x += offset.x;
+                F004_WORK(tp)->child->twp->pos.z += offset.z;
+            }
+            F004_WORK(tp)->child->twp->pos.y -= 1.5f;
+            F004_WORK(tp)->child->twp->ang.z = twp->smode == 4 ? 0x4000 : 0;
+            F004_WORK(tp)->child->twp->ang.y = twp->ang.y;
+            F004_WORK(tp)->child->twp->ang.x = 0;
+            F004_WORK(tp)->frame3C = 0.0f;
+            F004_WORK(tp)->frame38 = 0.0f;
+        }
+        break;
+    case 2:
+        if ((s8)sa2GameState.timeStopMask == 0) F004_WORK(tp)->frame3C += 0.05f;
+        if (F004_WORK(tp)->frame3C >= 1.0f) {
+            F004_WORK(tp)->frame3C = 1.0f;
+            if ((s8)sa2GameState.timeStopMask == 0) F004_WORK(tp)->child->twp->pos.y += 0.15f;
+            if (F004_WORK(tp)->child->twp->pos.y >= twp->pos.y + trajectory_launcher_child_travel_limit_y) {
+                F004_WORK(tp)->child->twp->pos.y = twp->pos.y + trajectory_launcher_child_travel_limit_y;
+                if ((s8)sa2GameState.timeStopMask == 0) F004_WORK(tp)->frame38 += 0.3f;
+                if (F004_WORK(tp)->frame38 >= 7.0f) {
+                    F004_WORK(tp)->frame38 = 7.0f;
+                    if (tp->ctp != NULL) {
+                        colliwk *collision = tp->ctp->twp->cwp;
+                        if ((collision->flag & 1) && collision->my_num == 1) {
+                            player = IsThisTaskPlayer(collision->hit_cwp->mytask);
+                            if (player >= 0) {
+                                F004_WORK(tp)->child->twp->scl = twp->scl;
+                                F004_WORK(tp)->child->twp->smode = (s8)player;
+                                F004_WORK(tp)->child->twp->mode = 1;
+                                F004_WORK(tp)->child->twp->btimer = sa2GameState.timeStopMask;
+                                SetInputP(player, 9, 76);
+                                ++F004_WORK(tp)->activeCount;
+                                twp->mode = 3;
+                                twp->wtimer = 0;
+                                playertwp[player]->ang.x = 0;
+                                playertwp[player]->ang.y = F004_WORK(tp)->child->twp->ang.y;
+                                playertwp[player]->ang.z = 0;
+                                twp->btimer = sa2GameState.timeStopMask;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        break;
+    case 3:
+            {
+        NJS_VECTOR delta;
+        Angle targetAngles[2];
+        /* yaw, pitch */
+        f32 particleSize;
+        NJS_BGRA emissionColor;
+        NJS_POINT3 emissionPoint;
+        AL_PARTICLE_GC *particle;
+        s16 yawStep;
+        Angle pitchStep;
+        F004_WORK(tp)->child->twp->btimer = sa2GameState.timeStopMask;
+        delta.x = -F004_WORK(tp)->child->twp->pos.x + twp->scl.x;
+        delta.y = -F004_WORK(tp)->child->twp->pos.y + twp->scl.y;
+        delta.z = -F004_WORK(tp)->child->twp->pos.z + twp->scl.z;
+        targetAngles[1] = (Angle)(10430.38043493439 * atan2f(delta.y, sqrtf(delta.z * delta.z + delta.x * delta.x)));
+        targetAngles[0] = -(Angle)(10430.38043493439 * atan2f(delta.z, delta.x));
+        pitchStep = targetAngles[1] - F004_WORK(tp)->child->twp->ang.z;
+        yawStep = (s16)(targetAngles[0] - F004_WORK(tp)->child->twp->ang.y);
+        if (yawStep > 0) {
+            if (yawStep > 256) yawStep = 256;
+        }
+            else {
+            if (yawStep < -256) yawStep = -256;
+        }
+        if (yawStep == 0) {
+            if ((s16)pitchStep > 0) {
+                if ((s16)pitchStep > 256) pitchStep = 256;
+            }
+                else {
+                if ((s16)pitchStep < -256) pitchStep = -256;
+            }
+        }
+            else pitchStep = 0;
+        F004_WORK(tp)->child->twp->ang.y += yawStep;
+        F004_WORK(tp)->child->twp->ang.z += (s16)pitchStep;
+        F004_WORK(tp)->child->twp->pos.y = twp->pos.y + trajectory_launcher_child_travel_limit_y;
+        emissionPoint.x = 0.0f;
+        emissionPoint.y = -0.3f;
+        emissionPoint.z = 0.0f;
+        njPushMatrixEx();
+        njUnitMatrix(NULL);
+        njTranslateEx(&F004_WORK(tp)->child->twp->pos);
+        njRotateY(NULL, F004_WORK(tp)->child->twp->ang.y);
+        njRotateZ(NULL, F004_WORK(tp)->child->twp->ang.z);
+        njRotateX(NULL, F004_WORK(tp)->child->twp->ang.x);
+        njRotateY(NULL, 0x4000);
+        njRotateZ(NULL, -0x4000);
+        njRotateX(NULL, 0x4000);
+        if (twp->smode == 4) njTranslate(NULL, family_points_01.x, -family_points_01.y, -family_points_01.z);
+        else njTranslate(NULL, -family_points_01.x, -family_points_01.y, -family_points_01.z);
+        njCalcPoint(NULL, &emissionPoint, &emissionPoint);
+        njCalcVector(NULL, &family_vectors, &delta);
+        njPopMatrixEx();
+        delta.x += trajectory_launcher_drift_particle_velocity_jitter * (0.000030517578125f * rand() - 0.5f);
+        delta.y += trajectory_launcher_drift_particle_velocity_jitter * (0.000030517578125f * rand() - 0.5f);
+        delta.z += trajectory_launcher_drift_particle_velocity_jitter * (0.000030517578125f * rand() - 0.5f);
+        particleSize = trajectory_launcher_drift_particle_base_size + trajectory_launcher_drift_particle_size_variation * (0.000030517578125f * rand());
+        particle = F004_DRIFT_CREATE(&emissionPoint, &delta, particleSize, particleSize + (twp->pos.y + trajectory_launcher_drift_particle_floor_y_offset));
+        if (particle != NULL) {
+            emissionColor.a = 0x90;
+            emissionColor.r = 0xFF;
+            emissionColor.g = 0xFF;
+            emissionColor.b = 0xFF;
+            particle->color = ((u32)emissionColor.a << 24) | ((u32)emissionColor.r << 16) | ((u32)emissionColor.g << 8) | emissionColor.b;
+        }
+        ++twp->wtimer;
+        if ((s32)(u16)F004_WORK(tp)->child->twp->ang.y == (s32)(u16)targetAngles[0] && (s32)(u16)F004_WORK(tp)->child->twp->ang.z == (s32)(u16)targetAngles[1] && twp->wtimer > 7) {
+            F004_WORK(tp)->frame3C -= 0.05f;
+            if (F004_WORK(tp)->frame3C <= 0.0f) {
+                F004_WORK(tp)->frame3C = 0.0f;
+                SetInputP(F004_WORK(tp)->child->twp->smode, 9, 77);
+                twp->wtimer = 0;
+                twp->mode = 1;
+                F004_WORK(tp)->child->twp->mode = 2;
+                F004_WORK(tp)->child = NULL;
+            }
+        }
+    }
+        break;
+    }
+visibility:
+    if (EitherPlayerWithinSphere(&F004_WORK(tp)->object.pos, 32.0f + F004_BASIC_MODEL_RADIUS(F004_WORK(tp)->object.model))) twp->flag |= 0x100;
+    else twp->flag &= ~0x100;
+}
+
+// Draw the launcher at its current animation frame with the shadow aligned to its yaw.
+void TrajectoryLauncherDisplay(task *tp)
+{
+    taskwk *twp = tp->twp;
+    NJS_ANGLE3 angle;
+    angle.x = 0;
+    angle.y = twp->ang.y;
+    angle.z = 0;
+    OnControl3D(0x2400);
+    njPushMatrix(NULL);
+    njTranslateEx(&twp->pos);
+    njRotateY(NULL, twp->ang.y);
+    njSetTexture(&family_texture_list_02);
+    SelectShadowTextures(0xFF, &twp->pos, family_object_01.model->r);
+    gjSetTexMtx(&twp->pos, &angle);
+    gjDrawModelMotion(&family_object_01, &family_motion_02, F004_WORK(tp)->frame3C);
+    ClearShadowTextureState();
+    njPopMatrixEx();
+    OffControl3D(0x2400);
+}
+
+
+void TrajectoryLauncherChildInitialize(task *tp)
+{
+    taskwk *work = tp->twp;
+    taskwk *parent = tp->ptp->twp;
+    if (tp->ptp->mwp) {
+        CCL_Init(tp, family_collision_shapes, 2, 4);
+        {
+            u8 *damage = (u8 *)&work->cwp->info->damage;
+            *damage = *damage & ~3;
+        }
+        tp->exec = TrajectoryLauncherChildExecute;
+        tp->dest = TrajectoryLauncherChildDestroy;
+        tp->disp = TrajectoryLauncherChildDisplay;
+        work->pos = parent->pos;
+        work->ang.x = 0;
+        work->ang.y = parent->ang.y;
+        work->ang.z = parent->smode == 4 ? 0x4000 : 0;
+        if (parent->smode == 4) {
+            NJS_VECTOR offset;
+            offset.x = (-5.0f);
+            offset.y = (-13.0f);
+            offset.z = 0.0f;
+            njPushMatrixEx();
+            njUnitMatrix(0);
+            njRotateY(0, parent->ang.y);
+            njCalcVector(0, &offset, &offset);
+            njPopMatrixEx();
+            work->pos.x += offset.x;
+            work->pos.y += offset.y;
+            work->pos.z += offset.z;
+            work->cwp->info->center.y = -family_collision_shapes[0].center.y;
+        }
+        else {
+            NJS_VECTOR offset;
+            offset.x = (-5.0f);
+            offset.y = (-10.0f);
+            offset.z = 0.0f;
+            njPushMatrixEx();
+            njUnitMatrix(0);
+            njRotateY(0, parent->ang.y);
+            njCalcVector(0, &offset, &offset);
+            njPopMatrixEx();
+            work->pos.x += offset.x;
+            work->pos.y += offset.y;
+            work->pos.z += offset.z;
+        }
+        work->smode = -1;
+        work->mode = 0;
+        tp->work.l = 0;
+    }
+}
+
+
+void TrajectoryLauncherChildDisplay(task *tp)
+{
+    taskwk *work = tp->twp;
+    task *parent = tp->ptp;
+    taskwk *parentWork = parent->twp;
+    njPushMatrixEx();
+    njTranslateEx(&work->pos);
+    njRotateY(0, work->ang.y);
+    njRotateZ(0, work->ang.z);
+    njRotateX(0, work->ang.x);
+    njRotateY(0, 0x4000);
+    njRotateZ(0, -0x4000);
+    njRotateX(0, 0x4000);
+    if (parentWork->smode == 4) {
+        njTranslate(0, family_points_01.x, -family_points_01.y, -family_points_01.z);
+    }
+    else {
+        njTranslate(0, -family_points_01.x, -family_points_01.y, -family_points_01.z);
+    }
+    njSetTexture(&family_texture_list_01);
+    if (parentWork->smode == 4) njRotateY(0, 0x8000);
+    if (((RocketLauncherTaskWork *)parent->mwp)->child == tp) {
+        njCnkDrawCachedMotion(&family_chunk_object, &family_motion_01, ((RocketLauncherTaskWork *)parent->mwp)->frame38);
+    }
+    else {
+        njCnkDrawCachedMotion(&family_chunk_object, &family_motion_01, 7.0f);
+    }
+    njPopMatrixEx();
+}
+
+/** Carry the captured player to the target and restore input when the rocket arrives. */
+void TrajectoryLauncherChildExecute(task *tp)
+/* FreeTask schedules DestroyTask as the next callback; it does
+                 * not release work here. Preserve the original input restore. */
+/* Original input contract: a live captured player with character
+                 * 0, 1, 4, 5, 8, 12, 15 or16. Other values leave x/y unset in the
+                 * original; the parent selection does not prove this domain. */
+{
+    taskwk *twp = tp->twp;
+    taskwk *parent = tp->ptp->twp;
+    u8 playerBits;
+    u8 *damage;
+    if (tp->ptp->mwp == NULL) return;
+    playerBits = (u8)twp->smode;
+    if ((s8)playerBits >= 0) {
+        union {
+            NJS_VECTOR vector;
+            f32 component[3];
+        }
+        delta;
+        if (parent->btimer == 0 && (s8)sa2GameState.timeStopMask != 0) goto entry;
+        if ((s8)sa2GameState.timeStopMask & (1 << (s8)playerBits)) goto entry;
+        if ((s8)sa2GameState.timeStopMask == 0) parent->btimer = 0;
+        tp->work.l = (s32)((u32)tp->work.l + 1u);
+        delta.vector.x = -twp->pos.x + parent->scl.x;
+        delta.vector.y = -twp->pos.y + parent->scl.y;
+        delta.vector.z = -twp->pos.z + parent->scl.z;
+        if (twp->mode > 1) {
+            f32 length = njScalor(&delta.vector);
+            if (length < (9.0f) || (s8)sa2GameState.controllerAndMenuBytes[4] != 0) {
+                NJS_VECTOR zero;
+                twp->pos.x += delta.vector.x;
+                twp->pos.y += delta.vector.y;
+                twp->pos.z += delta.vector.z;
+                zero.x = 0.0f;
+                zero.y = 0.0f;
+                zero.z = 0.0f;
+                CreateAnimatedEnemyParticle(&twp->pos, &zero, (15.0f));
+                /* FreeTask schedules DestroyTask as the next callback; it does
+                 * not release work here. Preserve the original input restore. */
+                FreeTask(tp);
+                SetInputP(twp->smode, 15, 0);
+                return;
+            }
+            else {
+                f32 scale = (9.0f) / length;
+                delta.vector.x *= scale;
+                delta.vector.y *= scale;
+                delta.vector.z *= scale;
+                twp->pos.x += delta.vector.x;
+                twp->pos.y += delta.vector.y;
+                twp->pos.z += delta.vector.z;
+            }
+        }
+        if (twp->mode > 1 && tp->work.l % 19 == 0) {
+            if (tp->work.l < 2) SetPlayerRumble(twp->smode, 3, 60, 1);
+            else SetPlayerRumble(twp->smode, 1, 60, 1);
+        }
+        if (twp->mode > 1) {
+            NJS_POINT3 emissionPoint;
+            f32 *component;
+            AL_PARTICLE_GC *particle;
+            emissionPoint.x = 0.0f;
+            emissionPoint.y = (-0.20000000298023224f);
+            emissionPoint.z = 0.0f;
+            component = delta.component;
+            *component++ *= 0.5f + 0.5f * (3.05175781e-05f * rand());
+            *component++ *= 0.5f + 0.5f * (3.05175781e-05f * rand());
+            *component *= 0.5f + 0.5f * (3.05175781e-05f * rand());
+            njPushMatrixEx();
+            njUnitMatrix(NULL);
+            njTranslateEx(&twp->pos);
+            njRotateY(NULL, twp->ang.y);
+            njRotateZ(NULL, twp->ang.z);
+            njRotateX(NULL, twp->ang.x);
+            njRotateY(NULL, 0x4000);
+            njRotateZ(NULL, -0x4000);
+            njRotateX(NULL, 0x4000);
+            if (parent->smode == 4) njTranslate(NULL, family_points_01.x, -family_points_01.y, -family_points_01.z);
+            else njTranslate(NULL, -family_points_01.x, -family_points_01.y, -family_points_01.z);
+            delta.vector.x += (0.25f) * (3.05175781e-05f * rand() - 0.5f);
+            delta.vector.y += (0.25f) * (3.05175781e-05f * rand() - 0.5f);
+            delta.vector.z += (0.25f) * (3.05175781e-05f * rand() - 0.5f);
+            njCalcPoint(NULL, &emissionPoint, &emissionPoint);
+            particle = CreateDriftParticle(&emissionPoint, &delta.vector, (3.5f) + (3.0f) * (3.05175781e-05f * rand()));
+            if (particle != NULL) particle->color = 0xA0FFFFFF;
+            njPopMatrixEx();
+        }
+        twp->cwp->info[1].attr |= 0x10;
+        if (tp->work.l > 10) {
+            damage = (u8 *)&twp->cwp->info[0].damage;
+            *damage = (*damage & ~3) | 2;
+        }
+        if (twp->smode >= 0) {
+            NJS_POINT3 position;
+            NJS_ANGLE3 angle;
+            njPushMatrixEx();
+            njUnitMatrix(NULL);
+            njTranslateEx(&twp->pos);
+            njRotateY(NULL, twp->ang.y);
+            njRotateZ(NULL, (twp->mode != 1 && parent->smode == 4) ? 0x4000 : 0);
+            GetMatrixAnglesZXY(&angle.x, &angle.y, &angle.z);
+            if (twp->mode == 1) {
+                njCalcPoint(NULL, &family_points_02, &position);
+            }
+            else {
+                NJS_POINT3 offset;
+                offset.z = 0.0f;
+                /* Original input contract: a live captured player with character
+                 * 0, 1, 4, 5, 8, 12, 15 or16. Other values leave x/y unset in the
+                 * original; the parent selection does not prove this domain. */
+                switch ((s8)playerpwp[twp->smode]->character) {
+                case 0:
+                case 1:
+                    offset.x = (-4.3000001907348633f);
+                    offset.y = (-4.9000000953674316f);
+                    break;
+                case 12:
+                    offset.x = (-4.0f);
+                    offset.y = (-6.0f);
+                    break;
+                case 5:
+                    offset.x = (-3.5f);
+                    offset.y = (-5.5999999046325684f);
+                    break;
+                case 8:
+                    offset.x = (-4.0f);
+                    offset.y = (-5.4000000953674316f);
+                    break;
+                case 16:
+                    offset.x = (-6.0f);
+                    offset.y = (-6.0f);
+                    break;
+                case 15:
+                    offset.x = (-4.0999999046325684f);
+                    offset.y = (-5.3000001907348633f);
+                    break;
+                case 4:
+                    offset.x = (-5.5999999046325684f);
+                    offset.y = (-6.0f);
+                    break;
+                }
+                njCalcPoint(NULL, &offset, &position);
+            }
+            njPopMatrixEx();
+            SetPlayerPositionWithHistory(twp->smode, position.x, position.y, position.z);
+            playertwp[twp->smode]->ang.x = angle.x;
+            playertwp[twp->smode]->ang.y = (Angle)(0u - (u32)angle.y);
+            playertwp[twp->smode]->ang.z = angle.z;
+            SE_CallTimed(0x1019, parent, 1, 0, 30);
+        }
+    }
+    else {
+        twp->cwp->info[1].attr &= ~0x10;
+        damage = (u8 *)&twp->cwp->info[0].damage;
+        *damage = *damage & ~3;
+    }
+entry:
+    CCL_Entry(tp);
+}
+
+#include "common/switch_control_registry.h"
+void TrajectoryLauncherChildDestroy(task *tp)
+{
+    taskwk *work = tp->twp;
+    task *parent = tp->ptp;
+    if (work->mode > 1) {
+        SetInputP(work->smode, 15, 0);
+        F004_WORK(parent)->activeCount--;
+    }
+    if (parent->mwp) {
+        task **child = &F004_WORK(parent)->child;
+        if (*child == tp) *child = NULL;
+    }
+    tp->fwp = NULL;
+}
+
+
+void *RegisterStageMessagePoint(s32 identifier, NJS_POINT3 **value)
+{
+    SWITCH_CONTROL_SLOT *slot = switch_movable_control_slots;
+    int i;
+    for (i = 0; i < 16; ++i, ++slot) {
+        if (!slot->slot) {
+            slot->slot = value;
+            slot->packed = identifier;
+            *value = 0;
+            return slot;
+        }
+    }
+    return 0;
+}
+
+
+void *UnregisterStageMessagePoint(NJS_POINT3 **value)
+{
+    SWITCH_CONTROL_SLOT *slot = switch_movable_control_slots;
+    int i;
+    for (i = 0; i < 16; ++i, ++slot) {
+        if (slot->slot == value) {
+            *value = 0;
+            slot->slot = 0;
+            slot->packed = -1;
+            return slot;
+        }
+    }
+    return 0;
+}

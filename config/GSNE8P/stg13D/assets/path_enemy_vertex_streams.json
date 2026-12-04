@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_path_enemy_route_points!.data:0x264524",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_city_escape_path_enemy_route_points"
+    }
+  ]
+}

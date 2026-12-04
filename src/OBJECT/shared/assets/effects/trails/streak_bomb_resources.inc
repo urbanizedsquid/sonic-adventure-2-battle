@@ -1,0 +1,51 @@
+#include <MAIN/chunk_texture_animation.h>
+
+#include "assets/stg58D/streak_bomb_resources.inc"
+
+#define shared_enemy_bomb_models_enemy2_text shared_streak_bomb_resources_enemy2_text
+#define shared_enemy_bomb_models_enemy3_text shared_streak_bomb_resources_enemy3_text
+#define shared_enemy_bomb_models_weapon03_text shared_streak_bomb_resources_weapon03_text
+#define shared_enemy_bomb_models_texture_names_storage weapons_bed_2p_enemy_bomb_texture_names
+#define shared_enemy_bomb_models_signed_halfwords_1 weapons_bed_2p_enemy_bomb_chunk_model_01_polygon_list
+#define shared_enemy_bomb_models_cnk_normal_stream34_records_1 weapons_bed_2p_enemy_bomb_chunk_model_01_vertex_list
+#define shared_enemy_bomb_models_signed_halfwords_2 weapons_bed_2p_enemy_bomb_chunk_model_02_polygon_list
+#define shared_enemy_bomb_models_cnk_normal_stream20_records_1 weapons_bed_2p_enemy_bomb_chunk_model_02_vertex_list
+#define shared_enemy_bomb_models_signed_halfwords_3 weapons_bed_2p_enemy_bomb_chunk_model_03_polygon_list
+#define shared_enemy_bomb_models_cnk_normal_stream20_records_2 weapons_bed_2p_enemy_bomb_chunk_model_03_vertex_list
+
+#include "src/STAGE/shared/assets/enemy/actors/enemy_bomb_models.inc"
+#undef shared_enemy_bomb_models_enemy2_text
+#undef shared_enemy_bomb_models_enemy3_text
+#undef shared_enemy_bomb_models_weapon03_text
+#undef shared_enemy_bomb_models_texture_names_storage
+#undef shared_enemy_bomb_models_signed_halfwords_1
+#undef shared_enemy_bomb_models_cnk_normal_stream34_records_1
+#undef shared_enemy_bomb_models_signed_halfwords_2
+#undef shared_enemy_bomb_models_cnk_normal_stream20_records_1
+#undef shared_enemy_bomb_models_signed_halfwords_3
+#undef shared_enemy_bomb_models_cnk_normal_stream20_records_2
+#undef shared_enemy_bomb_models_signed_halfwords_4
+
+size_assert(CCL_INFO, 48);
+size_assert(ChunkMaterialAnimationGC, 36);
+
+ChunkMaterialAnimationGC enemy_bomb_resource_descriptor = {
+#include "assets/stg07D/enemy_bomb_resource_descriptor.inc"
+    enemy_bomb_resource_descriptor_fields_0(NULL, (const ChunkAnimationKeys *)&shared_enemy_bomb_models_signed_halfwords_4, NULL, NULL, NULL)
+};
+
+CCL_INFO enemy_bomb_collision_shapes_01[3] = {
+ASSET_enemy_bomb_collision_shapes_01
+};
+
+CCL_INFO enemy_bomb_collision_shapes_02[3] = {
+ASSET_enemy_bomb_collision_shapes_02
+};
+
+CCL_INFO enemy_bomb_collision_shapes_03[4] = {
+ASSET_enemy_bomb_collision_shapes_03
+};
+
+char enemy_bomb_e_bomtex_name[9] __attribute__((aligned(4))) = "E_BOMTEX";
+
+char enemy_bomb_man_tex_name[7] __attribute__((aligned(4))) = "ManTex";

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "WorldItemIconVertices!.data:0x5fb54",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_WorldItemIconVertices"
+    },
+    {
+      "symbol": "HUDItemIconTasks!.data:0x5fbb4",
+      "format": "asset:s32:2",
+      "name": "ASSET_HUDItemIconTasks"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_hint_box_overlay_models_chunk_models_1_polygon_stream!.data:0x831dc",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_lbl_36_data_831DC"
+    },
+    {
+      "symbol": "cannons_core_tails_hint_box_textures_vertex_commands!.data:0x8373c",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_cannons_core_tails_hint_box_textures_vertex_commands"
+    }
+  ]
+}

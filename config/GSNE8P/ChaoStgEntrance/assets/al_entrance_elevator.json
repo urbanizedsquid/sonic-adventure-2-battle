@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_EntranceElevatorExecutorTaskName!.data:0x3e08",
+      "format": "asset:u8:29",
+      "name": "ASSET_ALO_EntranceElevatorExecutorTaskName"
+    }
+  ]
+}

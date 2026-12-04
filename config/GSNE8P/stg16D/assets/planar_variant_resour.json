@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_dz_gyuukotu_text_1!.data:0x53f68",
+      "format": "asset:u8:12",
+      "name": "ASSET_wild_canyon_dz_gyuukotu_text_1"
+    },
+    {
+      "symbol": "wild_canyon_planar_variant_resources_collision_shapes!.data:0x548cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_wild_canyon_planar_variant_resources_collision_shapes"
+    },
+    {
+      "symbol": "wild_canyon_planar_variant_resources_signed_words!.data:0x5495c",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_planar_variant_resources_signed_words"
+    },
+    {
+      "symbol": "wild_canyon_planar_variant_resources_signed_halfwords!.data:0x53f88",
+      "format": "asset:Sint16:324",
+      "name": "ASSET_wild_canyon_planar_variant_resources_signed_halfwords"
+    },
+    {
+      "symbol": "wild_canyon_planar_variant_resources_vertex_list!.data:0x54210",
+      "format": "asset:CnkNormalStream70",
+      "name": "ASSET_wild_canyon_planar_variant_resources_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_scene_collision_shapes_01!.data:0x1456f4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cannons_core_sonic_scene_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_collision_shapes_02!.data:0x145724",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_cannons_core_sonic_scene_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_signed_word_value!.data:0x145844",
+      "format": "asset:s32",
+      "name": "ASSET_cannons_core_sonic_scene_signed_word_value"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vertices_07!.data:0x1454e0",
+      "format": "asset:Fields_R_u32_u32_A8_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_scene_vertices_07"
+    },
+    {
+      "symbol": "cannonscoresonic_block2_float_value!.data:0x145848",
+      "format": "asset:Float:2",
+      "name": "ASSET_lbl_34_data_145848"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_materials!.data:0x145564",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_sonic_scene_materials"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_positions!.data:0x1455bc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cannons_core_sonic_scene_positions"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_04!.data:0x144c14",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_05!.data:0x144d24",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_07!.data:0x14548c",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_08!.data:0x145578",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vectors!.data:0x14561c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_sonic_scene_vectors"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vertices_04!.data:0x144c48",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_sonic_scene_vertices_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vertices_05!.data:0x144d58",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_sonic_scene_vertices_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_01!.data:0x144368",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_02!.data:0x144690",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_03!.data:0x14493c",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_short_values_06!.data:0x144dbc",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_cannons_core_sonic_scene_short_values_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vertices_01!.data:0x14442c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_sonic_scene_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vertices_02!.data:0x144738",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_sonic_scene_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vertices_03!.data:0x1449e4",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_sonic_scene_vertices_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_scene_vertices_06!.data:0x145048",
+      "format": "asset:CnkDiffuseStream66",
+      "name": "ASSET_cannons_core_sonic_scene_vertices_06"
+    }
+  ]
+}

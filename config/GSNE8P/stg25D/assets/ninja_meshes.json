@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_collision_shapes!.data:0x128234",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kumi_enemy_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_10_model_polygon_list!.data:0x125120",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_10_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_6_model_polygon_list!.data:0x123e70",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_motion_1_node_1_rotation_keys!.data:0x124098",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_death_chamber_ninja_meshes_motion_1_node_1_rotation_keys"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_motion_1_node_6_position_keys!.data:0x1240c8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_death_chamber_ninja_meshes_motion_1_node_6_position_keys"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_motion_2_node_4_position_keys!.data:0x124174",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_death_chamber_ninja_meshes_motion_2_node_4_position_keys"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_motion_2_node_5_position_keys!.data:0x1241c4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_death_chamber_ninja_meshes_motion_2_node_5_position_keys"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_motion_3_node_3_rotation_keys!.data:0x126254",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_death_chamber_ninja_meshes_motion_3_node_3_rotation_keys"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_motion_3_node_6_position_keys!.data:0x126284",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_death_chamber_ninja_meshes_motion_3_node_6_position_keys"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_motion_4_node_1_position_keys!.data:0x1273dc",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_death_chamber_ninja_meshes_motion_4_node_1_position_keys"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_6!.data:0x123f2c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_6"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_9!.data:0x1251dc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_9"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_model_13_polygon_list!.data:0x1266a4",
+      "format": "asset:Sint16:650",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_model_13_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_11_model_polygon_list!.data:0x125310",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_11_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_12_model_polygon_list!.data:0x1257d4",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_12_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_13_model_polygon_list!.data:0x126360",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_13_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_1_model_polygon_list!.data:0x121c40",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_2_model_polygon_list!.data:0x122368",
+      "format": "asset:Sint16:457",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_3_model_polygon_list!.data:0x122c20",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_4_model_polygon_list!.data:0x123088",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_5_model_polygon_list!.data:0x12354c",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_7_model_polygon_list!.data:0x1242c8",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_7_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_chunk_object_8_model_polygon_list!.data:0x1249f0",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_death_chamber_ninja_meshes_chunk_object_8_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_signed_halfwords_1!.data:0x1274f4",
+      "format": "asset:Sint16:498",
+      "name": "ASSET_death_chamber_ninja_meshes_signed_halfwords_1"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_signed_halfwords_2!.data:0x127f64",
+      "format": "asset:s16:342",
+      "name": "ASSET_death_chamber_ninja_meshes_signed_halfwords_2"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_1!.data:0x121f1c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_10!.data:0x125538",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_10"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_11!.data:0x125c80",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_11"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_12!.data:0x1264b0",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_12"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_13!.data:0x126bb8",
+      "format": "asset:CnkNormalStream83",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_13"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_14!.data:0x1278d8",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_14"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_2!.data:0x1226fc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_3!.data:0x122dd4",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_4!.data:0x1232b0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_5!.data:0x12397c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_5"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_7!.data:0x1245a4",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_7"
+    },
+    {
+      "symbol": "death_chamber_ninja_meshes_vertex_list_8!.data:0x124d14",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_death_chamber_ninja_meshes_vertex_list_8"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_pressure_switch_models_collision_shapes!.data:0x139dfc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_hidden_base_pressure_switch_models_collision_shapes"
+    },
+    {
+      "symbol": "hidden_base_pressure_switch_models_unsigned_words_1!.data:0x139df0",
+      "format": "asset:u32",
+      "name": "ASSET_hidden_base_pressure_switch_models_unsigned_words_1"
+    },
+    {
+      "symbol": "hidden_base_pressure_switch_models_unsigned_words_2!.data:0x139df4",
+      "format": "asset:u32",
+      "name": "ASSET_hidden_base_pressure_switch_models_unsigned_words_2"
+    },
+    {
+      "symbol": "hidden_base_pressure_switch_models_unsigned_words_3!.data:0x139df8",
+      "format": "asset:u32",
+      "name": "ASSET_hidden_base_pressure_switch_models_unsigned_words_3"
+    },
+    {
+      "symbol": "hidden_base_pressure_switch_models_chunk_model_1_polygon_list!.data:0x138fe8",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_hidden_base_pressure_switch_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "cannons_core_knuckles_pressure_switch_models_model_02_polygon_stream!.data:0x13998c",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_lbl_38_data_D994C"
+    },
+    {
+      "symbol": "pressure_switch_chunk_model_01_vertex_commands!.data:0x1394b8",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_shared_pressure_switch_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "pressure_switch_chunk_model_02_vertex_commands!.data:0x139b4c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_pressure_switch_models_vertex_commands_copy_2"
+    }
+  ]
+}

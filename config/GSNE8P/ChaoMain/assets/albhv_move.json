@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "albhv_climb_positive_y_axis!.rodata:0x8f20",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_albhv_climb_positive_y_axis"
+    }
+  ]
+}

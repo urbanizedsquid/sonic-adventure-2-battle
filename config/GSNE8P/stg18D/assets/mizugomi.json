@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_field_point_size!.data:0x688",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_688"
+    },
+    {
+      "symbol": "dry_lagoon_mizugomi_color!.data:0x6d0",
+      "format": "asset:u32",
+      "name": "ASSET_dry_lagoon_mizugomi_color"
+    },
+    {
+      "symbol": "dry_lagoon_mizugomi_point_size!.data:0x684",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_684"
+    },
+    {
+      "symbol": "dry_lagoon_mizugomi_rotation_rate!.data:0x6bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_6BC"
+    },
+    {
+      "symbol": "dry_lagoon_reset_chance!.data:0x69c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_69C"
+    },
+    {
+      "symbol": "dry_lagoon_mizugomi_radius!.data:0x680",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_680"
+    },
+    {
+      "symbol": "dry_lagoon_reset_margin!.data:0x6a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_6A0"
+    },
+    {
+      "symbol": "dry_lagoon_mizugomi_waves!.data:0x6a4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_dry_lagoon_mizugomi_waves"
+    },
+    {
+      "symbol": "dry_lagoon_update_directional_field_float_one_1!.data:0x694",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_update_directional_field_float_one_1"
+    },
+    {
+      "symbol": "dry_lagoon_update_directional_field_float_one_2!.data:0x698",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_update_directional_field_float_one_2"
+    },
+    {
+      "symbol": "dry_lagoon_rise_variation!.data:0x68c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_68C"
+    },
+    {
+      "symbol": "dry_lagoon_rise_speed!.data:0x690",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_690"
+    }
+  ]
+}

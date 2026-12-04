@@ -1,0 +1,164 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_01_01!.data:0x5c760",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_01_01"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_09!.data:0x5dd14",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_09"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_colors_01_01!.data:0x5c5e0",
+      "format": "asset:Uint32:40",
+      "name": "ASSET_mad_space_miu_meh_models_colors_01_01"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_colors_01_02!.data:0x5d3c0",
+      "format": "asset:Uint32:231",
+      "name": "ASSET_mad_space_miu_meh_models_colors_01_02"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_01_01!.data:0x5c7c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_01_01"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_01_02!.data:0x5dd40",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_01_02"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_02_01!.data:0x5dd20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_02_01"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_02_02!.data:0x5dea0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_02_02"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_03!.data:0x5dee0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_03"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_04!.data:0x5dfa0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_04"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_05!.data:0x5e0e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_05"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_06!.data:0x5e160",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_06"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_07!.data:0x5e1e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_07"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_08!.data:0x5e2c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_08"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_display_list_09!.data:0x5e340",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_miu_meh_models_display_list_09"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_materials!.data:0x5e45c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_materials"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_01_02!.data:0x5dccc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_01_02"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_02_01!.data:0x5dc7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_02_01"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_02_02!.data:0x5dcd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_02_02"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_03!.data:0x5dcdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_03"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_04!.data:0x5dce4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_04"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_05!.data:0x5dcec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_05"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_06!.data:0x5dcf4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_06"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_07!.data:0x5dd04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_07"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_mesh_materials_08!.data:0x5dd0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_miu_meh_models_mesh_materials_08"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_normals!.data:0x5e7fc",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_mad_space_miu_meh_models_normals"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_positions_01!.data:0x5c400",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_mad_space_miu_meh_models_positions_01"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_positions_02!.data:0x5c8ec",
+      "format": "asset:NJS_POINT3:231",
+      "name": "ASSET_mad_space_miu_meh_models_positions_02"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_positions_03!.data:0x5e58c",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_mad_space_miu_meh_models_positions_03"
+    },
+    {
+      "symbol": "mad_space_mad_space_miu_meh_models_mesh_sets_polygon_indices!.data:0x5e470",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_mad_space_mad_space_miu_meh_models_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_uvs_02_01!.data:0x5c680",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_mad_space_miu_meh_models_uvs_02_01"
+    },
+    {
+      "symbol": "mad_space_miu_meh_models_uvs_02_02!.data:0x5d75c",
+      "format": "asset:NJS_TEX:312",
+      "name": "ASSET_mad_space_miu_meh_models_uvs_02_02"
+    }
+  ]
+}

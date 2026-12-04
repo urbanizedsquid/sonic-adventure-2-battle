@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_chunk_models_model_vertices!.data:0x199020",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_lbl_57_data_199020"
+    },
+    {
+      "symbol": "metal_harbor_2p_chunk_models_model_02_polygon_stream!.data:0x19943c",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_lbl_57_data_19943C"
+    },
+    {
+      "symbol": "metal_harbor_2p_chunk_models_model_02_vertex_stream!.data:0x199560",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_lbl_57_data_199560"
+    },
+    {
+      "symbol": "metal_harbor_2p_chunk_models_model_03_polygon_stream!.data:0x1996f4",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lbl_57_data_1996F4"
+    },
+    {
+      "symbol": "metal_harbor_2p_chunk_models_model_03_vertex_stream!.data:0x199830",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lbl_57_data_199830"
+    },
+    {
+      "symbol": "metal_harbor_2p_chunk_models_model_04_polygon_stream!.data:0x199a54",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lbl_57_data_199A54"
+    },
+    {
+      "symbol": "metal_harbor_2p_chunk_models_model_04_vertex_stream!.data:0x199b9c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lbl_57_data_199B9C"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_item_capsule_constants_double_constant!.rodata:0x7b0",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_eternal_engine_2p_item_capsule_constants_double_constant"
+    },
+    {
+      "symbol": "eternalengine_2p_item_capsules_float_value!.rodata:0x798",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_798"
+    },
+    {
+      "symbol": "eternalengine_2p_item_capsules_float_value_2!.rodata:0x79c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_79C"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_appearance_scale_step!.rodata:0x7a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7A0"
+    },
+    {
+      "symbol": "eternalengine_2p_item_capsules_float_value_3!.rodata:0x7a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7A4"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_capsule_constants_velocity_y!.rodata:0x7a8",
+      "format": "asset:f32",
+      "name": "ASSET_eternal_engine_2p_item_capsule_constants_velocity_y"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_collection_snow_particle_size!.rodata:0x7ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7AC"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_grant_ring5_mech_health_recovery!.rodata:0x7b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7B8"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_overlay_alpha_scale!.rodata:0x7bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7BC"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_reward_icon_y_offset!.rodata:0x7c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7C0"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_reward_icon_rotation_step!.rodata:0x7c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7C4"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_reward_icon_scale!.rodata:0x7c8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7C8"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_grant_ring10_mech_health_recovery!.rodata:0x7cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7CC"
+    },
+    {
+      "symbol": "eternal_engine_2p_item_monitor_grant_mech_hp12_mech_health_recovery!.rodata:0x7d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_56_rodata_7D0"
+    }
+  ]
+}

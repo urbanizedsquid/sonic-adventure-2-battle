@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "alShadowCaptureUpVector!.rodata:0x9b94",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_alShadowCaptureUpVector"
+    },
+    {
+      "symbol": "chao_shadow_capture_texture_offset_gain!.rodata:0x9ba8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9BA8"
+    },
+    {
+      "symbol": "chao_shadow_capture_camera_height_and_far_clip!.rodata:0x9ba0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9BA0"
+    },
+    {
+      "symbol": "chao_shadow_capture_near_clip!.rodata:0x9ba4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9BA4"
+    },
+    {
+      "symbol": "chao_trail_sine_ease_arc_degrees!.rodata:0x9b90",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9B90"
+    }
+  ]
+}

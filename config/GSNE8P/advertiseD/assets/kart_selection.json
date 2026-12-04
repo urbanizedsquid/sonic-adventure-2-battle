@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_advsng_4_adx_name_02!.data:0x9c6b0",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_advsng_4_adx_name_02"
+    },
+    {
+      "symbol": "kartSelectionCharacterOrder!.data:0x9c698",
+      "format": "asset:int:6",
+      "name": "ASSET_advertise_kart_selection_signed_word_values"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_object_meshes_chunk_object_model_polygons!.data:0x749f4",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_hot_shot_object_meshes_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_object_meshes_chunk_object_model_vertices!.data:0x74d68",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_hot_shot_object_meshes_chunk_object_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_object_meshes_chunk_model_2_polygons!.data:0x75214",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_hot_shot_object_meshes_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "hot_shot_object_meshes_chunk_model_2_vertices!.data:0x7535c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_hot_shot_object_meshes_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "hot_shot_model_resources_chunk_object_1_model_polygons!.data:0x75568",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_hot_shot_model_resources_chunk_object_1_model_polygons"
+    }
+  ]
+}

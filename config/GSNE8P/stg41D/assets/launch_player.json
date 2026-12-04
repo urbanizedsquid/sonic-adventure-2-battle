@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "WildCanyon2pDashPadDepthLimit!.rodata:0x8a0",
+      "format": "asset:f32",
+      "name": "ASSET_WildCanyon2pDashPadDepthLimit"
+    },
+    {
+      "symbol": "WildCanyon2pSceneFloatConstant_01!.rodata:0x8b0",
+      "format": "asset:f32",
+      "name": "ASSET_WildCanyon2pSceneFloatConstant_01"
+    },
+    {
+      "symbol": "WildCanyon2pSceneFloatConstant_02!.rodata:0x8b4",
+      "format": "asset:f32",
+      "name": "ASSET_WildCanyon2pSceneFloatConstant_02"
+    },
+    {
+      "symbol": "WildCanyon2pSceneVectors!.rodata:0x8a4",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_WildCanyon2pSceneVectors"
+    },
+    {
+      "symbol": "WildCanyon2pSceneFloatValues_09!.rodata:0x898",
+      "format": "asset:float:2",
+      "name": "ASSET_WildCanyon2pSceneFloatValues_09"
+    },
+    {
+      "symbol": "WildCanyon2pSceneFloatValues_10!.rodata:0x8b8",
+      "format": "asset:float:2",
+      "name": "ASSET_WildCanyon2pSceneFloatValues_10"
+    }
+  ]
+}

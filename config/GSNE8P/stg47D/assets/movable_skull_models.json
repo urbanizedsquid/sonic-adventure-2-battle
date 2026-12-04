@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_race_movable_skull_models_chunk_models_copy_polygon_commands!.data:0xcc084",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_lbl_47_data_CC084"
+    },
+    {
+      "symbol": "short_pyramid_2p_movable_skull_models_vertices!.data:0xcc4bc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_short_pyramid_2p_movable_skull_models_vertices"
+    }
+  ]
+}

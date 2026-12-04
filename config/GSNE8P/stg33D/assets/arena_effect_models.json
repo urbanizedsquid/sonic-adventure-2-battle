@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "knucklesvsrouge_arena_chunk_models_halfwords!.data:0x153d4",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_lbl_33_data_153D4"
+    },
+    {
+      "symbol": "knucklesvsrouge_arena_chunk_models_halfwords_2!.data:0x15484",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_lbl_33_data_15484"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_effect_models_vectors!.data:0x155f0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_knuckles_vs_rouge_arena_effect_models_vectors"
+    }
+  ]
+}

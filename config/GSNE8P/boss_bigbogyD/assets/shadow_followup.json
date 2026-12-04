@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "kingBoomBooSequenceCameraRadius!.rodata:0x688",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_rodata_688"
+    },
+    {
+      "symbol": "kingBoomBooSequenceCameraHeight!.rodata:0x68c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_rodata_68C"
+    },
+    {
+      "symbol": "king_boom_boo_shadow_followup_angles_1!.data:0x29a88",
+      "format": "asset:Angle:10",
+      "name": "ASSET_king_boom_boo_shadow_followup_angles_1"
+    },
+    {
+      "symbol": "king_boom_boo_shadow_followup_angles_2!.data:0x29ab0",
+      "format": "asset:Angle:12",
+      "name": "ASSET_king_boom_boo_shadow_followup_angles_2"
+    }
+  ]
+}

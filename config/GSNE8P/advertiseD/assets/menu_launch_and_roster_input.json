@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_advsng_2_adx_name_03!.data:0x9c860",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_advsng_2_adx_name_03"
+    },
+    {
+      "symbol": "advertise_advsng_4_adx_name_03!.data:0x9c850",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_advsng_4_adx_name_03"
+    },
+    {
+      "symbol": "AdvertiseMenuDemoAndAttractInputSignedWord!.data:0x9c9f0",
+      "format": "asset:s32",
+      "name": "ASSET_AdvertiseMenuDemoAndAttractInputSignedWord"
+    },
+    {
+      "symbol": "tutorialPromptVoiceIds!.data:0x9ca80",
+      "format": "asset:int:4",
+      "name": "ASSET_tutorialPromptVoiceIds"
+    },
+    {
+      "symbol": "AdvertiseMenuStatesChoiceStepValues_01!.data:0x9cac4",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_E:10",
+      "name": "ASSET_AdvertiseMenuStatesChoiceStepValues_01"
+    },
+    {
+      "symbol": "AdvertiseMenuStatesChoiceStepValues_02!.data:0x9cbb4",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_E:51",
+      "name": "ASSET_AdvertiseMenuStatesChoiceStepValues_02"
+    },
+    {
+      "symbol": "AdvertiseMenuStatesChoiceStepValues_03!.data:0x9d07c",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_E:43",
+      "name": "ASSET_AdvertiseMenuStatesChoiceStepValues_03"
+    },
+    {
+      "symbol": "AdvertiseMenuStatesChoiceStepValues_04!.data:0x9d484",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_E:54",
+      "name": "ASSET_AdvertiseMenuStatesChoiceStepValues_04"
+    },
+    {
+      "symbol": "AdvertiseMenuStatesChoiceStepValues_05!.data:0x9d994",
+      "format": "asset:Fields_R_s32_s32_s32_s32_s32_s32_E:32",
+      "name": "ASSET_AdvertiseMenuStatesChoiceStepValues_05"
+    },
+    {
+      "symbol": "advertise_advsng_5_adx_name!.data:0x9ca98",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_advsng_5_adx_name"
+    },
+    {
+      "symbol": "advertise_mh0068_name!.data:0x9ca90",
+      "format": "asset:u8:7",
+      "name": "ASSET_advertise_mh0068_name"
+    },
+    {
+      "symbol": "advertise_title_adx_name_02!.data:0x9c9bc",
+      "format": "asset:u8:10",
+      "name": "ASSET_advertise_title_adx_name_02"
+    },
+    {
+      "symbol": "advertise_title_adx_name_03!.data:0x9ca74",
+      "format": "asset:u8:10",
+      "name": "ASSET_advertise_title_adx_name_03"
+    }
+  ]
+}

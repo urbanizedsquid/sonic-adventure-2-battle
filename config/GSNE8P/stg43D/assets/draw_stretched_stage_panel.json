@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cosmicwall_display_task_lifecycle_float_value!.rodata:0x8",
+      "format": "asset:float:2",
+      "name": "ASSET_lbl_43_rodata_8"
+    }
+  ]
+}

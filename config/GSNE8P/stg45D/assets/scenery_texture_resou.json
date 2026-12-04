@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_2p_scenery_texture_collision_shapes!.data:0x2198c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sand_ocean_2p_scenery_texture_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_2p_scenery_texture_float_value!.data:0x219c0",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_2p_scenery_texture_float_value"
+    },
+    {
+      "symbol": "sand_ocean_2p_scenery_texture_signed_word!.data:0x219bc",
+      "format": "asset:s32",
+      "name": "ASSET_sand_ocean_2p_scenery_texture_signed_word"
+    }
+  ]
+}

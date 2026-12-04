@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "lightMasks!.data:0x801d52b0",
+      "format": "asset:u32:5",
+      "name": "ASSET_lightMasks"
+    }
+  ]
+}

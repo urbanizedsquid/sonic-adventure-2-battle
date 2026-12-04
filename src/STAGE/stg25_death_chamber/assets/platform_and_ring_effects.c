@@ -1,0 +1,228 @@
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+#define death_chamber_surface_particle_settings_texture_list dry_lagoon_2p_surface_particles_and_display_model_texture_list_01
+#define death_chamber_sikake_22_64_label_2 dry_lagoon_2p_platform_and_ring_effects_sikake_22_64_name
+#define death_chamber_sikake_31_128_label_2 dry_lagoon_2p_platform_and_ring_effects_sikake_31_128_name
+#define death_chamber_platform_and_ring_effects_texture_list_names dry_lagoon_2p_platform_and_ring_effects_texture_names
+#define death_chamber_platform_and_ring_effects_texture_list_names_fields_0 dry_lagoon_2p_platform_and_ring_effects_texture_names_fields_0
+#define death_chamber_platform_and_ring_effects_texture_list_names_fields_1 dry_lagoon_2p_platform_and_ring_effects_texture_names_fields_1
+#define death_chamber_platform_and_ring_effects_texture_list dry_lagoon_2p_platform_and_ring_effects_texture_list
+#define death_chamber_platform_and_ring_effects_texture_list_fields_0 dry_lagoon_2p_platform_and_ring_effects_texture_list_fields_0
+#define death_chamber_platform_and_ring_effects_chunk_model_polygon_list dry_lagoon_2p_platform_and_ring_effects_model_polygons
+#define ASSET_death_chamber_platform_and_ring_effects_chunk_model_polygon_list ASSET_dry_lagoon_2p_platform_and_ring_effects_model_polygons
+#define death_chamber_platform_and_ring_effects_vertex_list dry_lagoon_2p_platform_and_ring_effects_vertices
+#define ASSET_death_chamber_platform_and_ring_effects_vertex_list ASSET_dry_lagoon_2p_platform_and_ring_effects_vertices
+#define death_chamber_platform_and_ring_effects_chunk_model dry_lagoon_2p_platform_and_ring_effects_model
+#define death_chamber_platform_and_ring_effects_chunk_model_fields_0 dry_lagoon_2p_platform_and_ring_effects_model_fields_0
+#define death_chamber_platform_and_ring_effects_harmonics_1 dry_lagoon_2p_platform_and_ring_effects_harmonic_values_01
+#define ASSET_death_chamber_platform_and_ring_effects_harmonics_1 ASSET_dry_lagoon_2p_platform_and_ring_effects_harmonic_values_01
+#define death_chamber_platform_and_ring_effects_harmonics_2 dry_lagoon_2p_platform_and_ring_effects_harmonic_values_02
+#define ASSET_death_chamber_platform_and_ring_effects_harmonics_2 ASSET_dry_lagoon_2p_platform_and_ring_effects_harmonic_values_02
+#define death_chamber_platform_and_ring_effects_harmonics_3 dry_lagoon_2p_platform_and_ring_effects_harmonic_values_03
+#define ASSET_death_chamber_platform_and_ring_effects_harmonics_3 ASSET_dry_lagoon_2p_platform_and_ring_effects_harmonic_values_03
+#define death_chamber_platform_and_ring_effects_collision_shapes_1 dry_lagoon_2p_platform_and_ring_effects_collision_shapes_01
+#define ASSET_death_chamber_platform_and_ring_effects_collision_shapes_1 ASSET_dry_lagoon_2p_platform_and_ring_effects_collision_shapes_01
+#define death_chamber_platform_and_ring_effects_collision_shapes_2 dry_lagoon_2p_platform_and_ring_effects_collision_shapes_02
+#define ASSET_death_chamber_platform_and_ring_effects_collision_shapes_2 ASSET_dry_lagoon_2p_platform_and_ring_effects_collision_shapes_02
+#define death_chamber_emit_solid_motion_fragments_float_one_1 dry_lagoon_2p_solid_motion_fragment_base_scale
+#define ASSET_death_chamber_emit_solid_motion_fragments_float_one_1 ASSET_lbl_46_data_7301C
+#define death_chamber_emit_solid_motion_fragments_float_one_2 dry_lagoon_2p_solid_motion_fragment_random_scale
+#define ASSET_death_chamber_emit_solid_motion_fragments_float_one_2 ASSET_lbl_46_data_73020
+
+#define ASSET_lbl_25_data_E65E4 ASSET_lbl_46_data_73024
+#define death_chamber_platform_and_ring_effects_texture_names_2 dry_lagoon_2p_platform_and_ring_effects_texture_names_01
+#define death_chamber_platform_and_ring_effects_texture_names_2_fields_0 dry_lagoon_2p_platform_and_ring_effects_texture_names_01_fields_0
+#define death_chamber_platform_and_ring_effects_float_values_bank_1 ActivationGCRadiusBase
+#define ASSET_death_chamber_platform_and_ring_effects_float_values_bank_1 ASSET_ActivationGCRadiusBase
+#define death_chamber_platform_and_ring_effects_float_values_bank_2 ActivationGCRadiusFactor
+#define ASSET_death_chamber_platform_and_ring_effects_float_values_bank_2 ASSET_ActivationGCRadiusFactor
+#define death_chamber_platform_and_ring_effects_float_values_bank_3 ActivationGCWidth
+#define ASSET_death_chamber_platform_and_ring_effects_float_values_bank_3 ASSET_ActivationGCWidth
+#endif
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+#include "assets/stg46D/platform_and_ring_effects.inc"
+#else
+#include "assets/stg25D/platform_and_ring_effects.inc"
+#endif
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+/* Platform texture slots, fixture model, ring motion and activation trail settings. */
+
+typedef struct {
+    s32 frequency;
+    f32 amplitude;
+} Harmonic;
+size_assert(Harmonic, 8);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[24];
+    Uint32 end;
+} CnkNormalStream24;
+size_assert(CnkNormalStream24, 588);
+
+extern NJS_TEXLIST KDasibaTextures;
+extern NJS_TEXLIST RingGroupTextures;
+extern NJS_TEXLIST death_chamber_surface_particle_settings_texture_list;
+#include <OBJECT/ring_textures.h>
+
+#include <OBJECT/wphole.h>
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+NJS_TEXLIST *dry_lagoon_2p_platform_and_ring_effects_texture_list_table_01[3] = { &KDasibaTextures, &RingGroupTextures, NULL };
+#else
+NJS_TEXLIST *death_chamber_platform_and_ring_effects_texture_lists_1[3] = {
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_texture_lists_1.inc"
+    death_chamber_platform_and_ring_effects_texture_lists_1_fields_0(&KDasibaTextures, &RingGroupTextures),
+};
+#endif
+
+f32 KDasibaBobAmplitude =
+ASSET_KDasibaBobAmplitude
+;
+
+s32 KDasibaPhaseStep = 768;
+
+char death_chamber_sikake_22_64_label_2[13] __attribute__((aligned(8))) = "sikake_22_64";
+
+char death_chamber_sikake_31_128_label_2[14] __attribute__((aligned(4))) = "sikake_31_128";
+
+NJS_TEXNAME death_chamber_platform_and_ring_effects_texture_list_names[2] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_platform_and_ring_effects_texture_names.inc"
+#else
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_texture_list_names.inc"
+#endif
+    { death_chamber_platform_and_ring_effects_texture_list_names_fields_0(death_chamber_sikake_22_64_label_2) },
+    { death_chamber_platform_and_ring_effects_texture_list_names_fields_1(death_chamber_sikake_31_128_label_2) },
+};
+
+NJS_TEXLIST death_chamber_platform_and_ring_effects_texture_list = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_platform_and_ring_effects_texture_list.inc"
+#else
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_texture_list.inc"
+#endif
+    death_chamber_platform_and_ring_effects_texture_list_fields_0(death_chamber_platform_and_ring_effects_texture_list_names)
+};
+
+Sint16 death_chamber_platform_and_ring_effects_chunk_model_polygon_list[224] = {
+ASSET_death_chamber_platform_and_ring_effects_chunk_model_polygon_list
+};
+
+CnkNormalStream24 death_chamber_platform_and_ring_effects_vertex_list = {
+ASSET_death_chamber_platform_and_ring_effects_vertex_list
+};
+
+NJS_CNK_MODEL death_chamber_platform_and_ring_effects_chunk_model = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_platform_and_ring_effects_model.inc"
+#else
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_chunk_model.inc"
+#endif
+    death_chamber_platform_and_ring_effects_chunk_model_fields_0((Sint32*)&death_chamber_platform_and_ring_effects_vertex_list, death_chamber_platform_and_ring_effects_chunk_model_polygon_list)
+};
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+NJS_TEXLIST *dry_lagoon_2p_platform_and_ring_effects_texture_list_table_02[4] = { &dry_lagoon_2p_platform_and_ring_effects_texture_list, &RingGroupTextures, &dry_lagoon_2p_surface_particles_and_display_model_texture_list_01, NULL };
+#else
+NJS_TEXLIST *death_chamber_platform_and_ring_effects_texture_lists_2[4] = {
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_texture_lists_2.inc"
+    death_chamber_platform_and_ring_effects_texture_lists_2_fields_0(&death_chamber_platform_and_ring_effects_texture_list, &RingGroupTextures, &death_chamber_surface_particle_settings_texture_list),
+};
+#endif
+
+Harmonic death_chamber_platform_and_ring_effects_harmonics_1[3] = {
+ASSET_death_chamber_platform_and_ring_effects_harmonics_1
+};
+
+Harmonic death_chamber_platform_and_ring_effects_harmonics_2[3] = {
+ASSET_death_chamber_platform_and_ring_effects_harmonics_2
+};
+
+Harmonic death_chamber_platform_and_ring_effects_harmonics_3[3] = {
+ASSET_death_chamber_platform_and_ring_effects_harmonics_3
+};
+
+CCL_INFO death_chamber_platform_and_ring_effects_collision_shapes_1[5] = {
+ASSET_death_chamber_platform_and_ring_effects_collision_shapes_1
+};
+
+CCL_INFO death_chamber_platform_and_ring_effects_collision_shapes_2[5] = {
+ASSET_death_chamber_platform_and_ring_effects_collision_shapes_2
+};
+
+f32 death_chamber_emit_solid_motion_fragments_float_one_1 =
+ASSET_death_chamber_emit_solid_motion_fragments_float_one_1
+;
+
+f32 death_chamber_emit_solid_motion_fragments_float_one_2 =
+ASSET_death_chamber_emit_solid_motion_fragments_float_one_2
+;
+
+f32 dry_lagoon_2p_solid_motion_fragment_speed =
+ASSET_lbl_25_data_E65E4
+;
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+NJS_TEXLIST *dry_lagoon_2p_platform_and_ring_effects_texture_list_table_03[4] = { &RingChunkTextureList, &RingGinjaTextureList, &RingGroupTextures, NULL };
+#else
+NJS_TEXLIST *death_chamber_platform_and_ring_effects_texture_lists_3[4] = {
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_texture_lists_3.inc"
+    death_chamber_platform_and_ring_effects_texture_lists_3_fields_0(&RingChunkTextureList, &RingGinjaTextureList, &RingGroupTextures),
+};
+#endif
+
+char RingTriggerTaskName[5] __attribute__((aligned(4))) = "Ring";
+
+char TextureNameSikake33128[14] __attribute__((aligned(4))) = "sikake_33_128";
+
+NJS_TEXNAME death_chamber_platform_and_ring_effects_texture_names_2[1] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_platform_and_ring_effects_texture_names_01.inc"
+#else
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_texture_names_2.inc"
+#endif
+    { death_chamber_platform_and_ring_effects_texture_names_2_fields_0(TextureNameSikake33128) },
+};
+
+NJS_TEXLIST ActivationTrailGlowTextures = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+#include "assets/stg46D/ActivationTrailGlowTextures.inc"
+#else
+#include "assets/stg25D/ActivationTrailGlowTextures.inc"
+#endif
+    ActivationTrailGlowTextures_fields_0(death_chamber_platform_and_ring_effects_texture_names_2)
+};
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_ASSETS_PLATFORM_AND_RING_EFFECTS_VARIANT)
+NJS_TEXLIST *dry_lagoon_2p_platform_and_ring_effects_texture_list_table_04[4] = { &ActivationTrailGlowTextures, &RingGroupTextures, &ActivationTrailTextures, NULL };
+#else
+NJS_TEXLIST *death_chamber_platform_and_ring_effects_texture_lists_4[4] = {
+#include "assets/stg25D/death_chamber_platform_and_ring_effects_texture_lists_4.inc"
+    death_chamber_platform_and_ring_effects_texture_lists_4_fields_0(&ActivationTrailGlowTextures, &RingGroupTextures, &ActivationTrailTextures),
+};
+#endif
+
+Angle ActivationTrailGlowRate0 =
+ASSET_ActivationTrailGlowRate0
+;
+
+Angle ActivationTrailGlowRate1 =
+ASSET_ActivationTrailGlowRate1
+;
+
+f32 death_chamber_platform_and_ring_effects_float_values_bank_1 =
+ASSET_death_chamber_platform_and_ring_effects_float_values_bank_1
+;
+
+f32 death_chamber_platform_and_ring_effects_float_values_bank_2 =
+ASSET_death_chamber_platform_and_ring_effects_float_values_bank_2
+;
+
+f32 death_chamber_platform_and_ring_effects_float_values_bank_3 =
+ASSET_death_chamber_platform_and_ring_effects_float_values_bank_3
+;

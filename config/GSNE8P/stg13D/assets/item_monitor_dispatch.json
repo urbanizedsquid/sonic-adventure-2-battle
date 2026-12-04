@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollisionOffset!.data:0x2221ec",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ItemMonitorCollisionOffset"
+    }
+  ]
+}

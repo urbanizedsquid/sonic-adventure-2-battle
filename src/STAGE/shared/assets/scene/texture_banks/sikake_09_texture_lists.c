@@ -1,0 +1,113 @@
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+#define cannons_core_eggman_sikake_09_texture_lists_sikake_09_32_name cannons_core_tails_sikake_09_texture_lists_sikake_09_32_name
+#define cannons_core_eggman_sikake_09_texture_lists_01_texture_names cannons_core_tails_sikake_09_texture_lists_01_texture_names
+#define cannons_core_eggman_sikake_09_texture_lists_texture_list_01 cannons_core_tails_sikake_09_texture_lists_texture_list_01
+#define cannons_core_eggman_sikake_09_texture_lists_02_texture_names cannons_core_tails_sikake_09_texture_lists_02_texture_names
+#define cannons_core_eggman_sikake_09_texture_lists_texture_list_02 cannons_core_tails_sikake_09_texture_lists_texture_list_02
+#define cannons_core_eggman_sikake_09_texture_lists_03_texture_names cannons_core_tails_sikake_09_texture_lists_03_texture_names
+#define cannons_core_eggman_sikake_09_texture_lists_texture_list_03 cannons_core_tails_sikake_09_texture_lists_texture_list_03
+#define cannons_core_eggman_sikake_09_texture_lists_texture_list_01_fields_0 cannons_core_tails_sikake_09_texture_lists_texture_list_01_fields_0
+#define cannons_core_eggman_sikake_09_texture_lists_texture_list_02_fields_0 cannons_core_tails_sikake_09_texture_lists_texture_list_02_fields_0
+#define cannons_core_eggman_sikake_09_texture_lists_texture_list_03_fields_0 cannons_core_tails_sikake_09_texture_lists_texture_list_03_fields_0
+#define cannons_core_eggman_scene_texture_list_06 stageSparkParticleTextureList
+#define cannons_core_eggman_sikake_09_texture_lists_texture_list_table cannons_core_tails_sikake_09_texture_lists_texture_list_table
+#define cannons_core_eggman_sikake_09_texture_lists_sikake_14_32_name cannons_core_tails_sikake_model_texture_name_sikake_14_32_name
+#endif
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern char cannons_core_eggman_sikake_09_texture_lists_sikake_09_32_name[13];
+extern NJS_TEXNAME cannons_core_eggman_sikake_09_texture_lists_01_texture_names[1];
+extern NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_01;
+extern NJS_TEXNAME cannons_core_eggman_sikake_09_texture_lists_02_texture_names[1];
+extern NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_02;
+extern NJS_TEXNAME cannons_core_eggman_sikake_09_texture_lists_03_texture_names[1];
+extern NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_03;
+
+char cannons_core_eggman_sikake_09_texture_lists_sikake_09_32_name[13] __attribute__((aligned(4))) = "sikake_09_32";
+
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+NJS_TEXNAME cannons_core_tails_sikake_09_texture_lists_01_texture_names[1] = {
+#include "assets/stg36D/cannons_core_tails_sikake_09_texture_lists_01_texture_names.inc"
+    { cannons_core_tails_sikake_09_texture_lists_01_texture_names_fields_0(cannons_core_tails_sikake_09_texture_lists_sikake_09_32_name) },
+};
+#else
+NJS_TEXNAME cannons_core_eggman_sikake_09_texture_lists_01_texture_names[1] = { { cannons_core_eggman_sikake_09_texture_lists_sikake_09_32_name, 0x0u, 0x0u } };
+#endif
+
+NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_01 = {
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+#include "assets/stg36D/cannons_core_tails_sikake_09_texture_lists_texture_list_01.inc"
+#else
+#include "assets/stg35D/cannons_core_eggman_sikake_09_texture_lists_texture_list_01.inc"
+#endif
+    cannons_core_eggman_sikake_09_texture_lists_texture_list_01_fields_0(cannons_core_eggman_sikake_09_texture_lists_01_texture_names)
+};
+
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+NJS_TEXNAME cannons_core_tails_sikake_09_texture_lists_02_texture_names[1] = {
+#include "assets/stg36D/cannons_core_tails_sikake_09_texture_lists_02_texture_names.inc"
+    { cannons_core_tails_sikake_09_texture_lists_02_texture_names_fields_0(cannons_core_tails_sikake_09_texture_lists_sikake_09_32_name) },
+};
+#else
+NJS_TEXNAME cannons_core_eggman_sikake_09_texture_lists_02_texture_names[1] = { { cannons_core_eggman_sikake_09_texture_lists_sikake_09_32_name, 0x0u, 0x0u } };
+#endif
+
+NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_02 = {
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+#include "assets/stg36D/cannons_core_tails_sikake_09_texture_lists_texture_list_02.inc"
+#else
+#include "assets/stg35D/cannons_core_eggman_sikake_09_texture_lists_texture_list_02.inc"
+#endif
+    cannons_core_eggman_sikake_09_texture_lists_texture_list_02_fields_0(cannons_core_eggman_sikake_09_texture_lists_02_texture_names)
+};
+
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+NJS_TEXNAME cannons_core_tails_sikake_09_texture_lists_03_texture_names[1] = {
+#include "assets/stg36D/cannons_core_tails_sikake_09_texture_lists_03_texture_names.inc"
+    { cannons_core_tails_sikake_09_texture_lists_03_texture_names_fields_0(cannons_core_tails_sikake_09_texture_lists_sikake_09_32_name) },
+};
+#else
+NJS_TEXNAME cannons_core_eggman_sikake_09_texture_lists_03_texture_names[1] = { { cannons_core_eggman_sikake_09_texture_lists_sikake_09_32_name, 0x0u, 0x0u } };
+#endif
+
+NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_03 = {
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+#include "assets/stg36D/cannons_core_tails_sikake_09_texture_lists_texture_list_03.inc"
+#else
+#include "assets/stg35D/cannons_core_eggman_sikake_09_texture_lists_texture_list_03.inc"
+#endif
+    cannons_core_eggman_sikake_09_texture_lists_texture_list_03_fields_0(cannons_core_eggman_sikake_09_texture_lists_03_texture_names)
+};
+
+#if defined(STAGE_STG36_CANNONS_CORE_TAILS_SIKAKE_09_TEXTURE_LISTS_VARIANT)
+#else
+extern NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_01;
+extern NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_02;
+extern NJS_TEXLIST cannons_core_eggman_sikake_09_texture_lists_texture_list_03;
+#endif
+extern NJS_TEXLIST RingGroupTextures;
+extern NJS_TEXLIST cannons_core_eggman_scene_texture_list_06;
+NJS_TEXLIST *cannons_core_eggman_sikake_09_texture_lists_texture_list_table[7] = {
+    &cannons_core_eggman_sikake_09_texture_lists_texture_list_01, &cannons_core_eggman_sikake_09_texture_lists_texture_list_02, &cannons_core_eggman_sikake_09_texture_lists_texture_list_03,
+    &RingGroupTextures, &cannons_core_eggman_scene_texture_list_06, NULL, NULL,
+};
+char cannons_core_eggman_sikake_09_texture_lists_sikake_14_32_name[13] __attribute__((aligned(4))) = "sikake_14_32";

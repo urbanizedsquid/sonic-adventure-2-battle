@@ -1,0 +1,12 @@
+#include "assets/stg31D/ring_and_activation_controls.inc"
+
+/* Keep the Green Hill names for the shared ring and trail settings. */
+#define FinalRushRingAndActivationControlsTextureListPointers_01 stg31_object_texture_groups_pointer_table_02
+#define final_rush_ring_and_activation_controls_sikake_33_128_texture_name stg31_sikake_33_128_name
+#define FinalRushRingAndActivationControlsTextureNames stg31_ring_and_activation_controls_resource_storage
+#define FinalRushRingAndActivationControlsTextureListPointers_02 stg31_object_texture_groups_pointer_table_03
+#include "src/OBJECT/shared/assets/collectible/rings/ring_and_activation_controls.inc"
+
+f32 ActivationGCWidth =
+ASSET_ActivationGCWidth
+;

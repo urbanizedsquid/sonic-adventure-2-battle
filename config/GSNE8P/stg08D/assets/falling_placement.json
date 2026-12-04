@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_falling_placement_aligned_scalar_records!.rodata:0x1178",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_security_hall_falling_placement_aligned_scalar_records"
+    }
+  ]
+}

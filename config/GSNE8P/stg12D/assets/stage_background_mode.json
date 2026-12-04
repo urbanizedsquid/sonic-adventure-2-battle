@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_stage_background_models_chunk_object_model_polygons!.data:0x4f730",
+      "format": "asset:Sint16:845",
+      "name": "ASSET_weapons_bed_stage_background_models_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_stage_background_models_chunk_object_model_vertices!.data:0x4fdcc",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_weapons_bed_stage_background_models_chunk_object_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,369 @@
+{
+  "members": [
+    {
+      "symbol": "alGardenCubeStemFruitPolygons!.data:0x9e5cc",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A18_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A9_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_alGardenCubeStemFruitPolygons"
+    },
+    {
+      "symbol": "alGardenPointedBulbPolygons!.data:0x9c2dc",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_alGardenPointedBulbPolygons"
+    },
+    {
+      "symbol": "alGardenRibbedBulbPolygons!.data:0x9cae4",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_alGardenRibbedBulbPolygons"
+    },
+    {
+      "symbol": "alGardenRoundStemFruitPolygons!.data:0x9d3b4",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_alGardenRoundStemFruitPolygons"
+    },
+    {
+      "symbol": "alGardenTriangularStemFruitPolygons!.data:0x9dd04",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A7_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A14_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_alGardenTriangularStemFruitPolygons"
+    },
+    {
+      "symbol": "al_fruit_dark_root_polygons!.data:0x9cf4c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_al_fruit_dark_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_id24_root_polygons!.data:0x99b1c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_al_fruit_id24_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_maru_root_polygons!.data:0x9d85c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_al_fruit_maru_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_sikaku_root_polygons!.data:0x9eb3c",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A18_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A9_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_al_fruit_sikaku_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_grape_node17!.data:0xa3e5c",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_al_fruit_grape_node17"
+    },
+    {
+      "symbol": "alGardenCubeStemFruitVertices!.data:0x9e7e0",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A32_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_alGardenCubeStemFruitVertices"
+    },
+    {
+      "symbol": "alGardenFacetedBulbVertices!.data:0x99890",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_alGardenFacetedBulbVertices"
+    },
+    {
+      "symbol": "alGardenPointedBulbVertices!.data:0x9c474",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A22_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_alGardenPointedBulbVertices"
+    },
+    {
+      "symbol": "alGardenRibbedBulbVertices!.data:0x9cc80",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_alGardenRibbedBulbVertices"
+    },
+    {
+      "symbol": "alGardenRoundStemFruitVertices!.data:0x9d560",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_alGardenRoundStemFruitVertices"
+    },
+    {
+      "symbol": "alGardenTriangularStemFruitVertices!.data:0x9decc",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_alGardenTriangularStemFruitVertices"
+    },
+    {
+      "symbol": "al_fruit_dark_root_vertices!.data:0x9d0e8",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_al_fruit_dark_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_heart_root_polygons!.data:0x9f0ac",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_R_s16_s16_E_E_E_R_s16_A5_R_u16_R_s16_s16_E_E_E_R_s16_A24_R_u16_R_s16_s16_E_E_E_R_s16_A4_R_u16_R_s16_s16_E_E_E_R_s16_A5_R_u16_R_s16_s16_E_E_E_R_s16_A3_R_u16_R_s16_s16_E_E_E_R_s16_A4_R_u16_R_s16_s16_E_E_E_R_s16_A7_R_u16_R_s16_s16_E_E_E_Z2_E_R_u16_u16_u32_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_R_s16_s16_E_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_R_s16_s16_E_E_E_R_s16_A4_R_u16_R_s16_s16_E_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_al_fruit_heart_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_maru_root_vertices!.data:0x9da08",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A28_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_al_fruit_maru_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_sikaku_root_vertices!.data:0x9ed50",
+      "format": "asset:Fields_R_u32_u32_A32_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_al_fruit_sikaku_root_vertices"
+    },
+    {
+      "symbol": "alGardenFacetedBulbPolygons!.data:0x99748",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_alGardenFacetedBulbPolygons"
+    },
+    {
+      "symbol": "al_fruit_chao_root_polygons!.data:0x9f62c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_al_fruit_chao_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_chao_root_vertices!.data:0x9f894",
+      "format": "asset:CnkNormalStream38",
+      "name": "ASSET_al_fruit_chao_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_dark_local_root_polygons!.data:0x9ad90",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_al_fruit_dark_local_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_dark_local_root_vertices!.data:0x9aed8",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_dark_local_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_gba_a_root_polygons!.data:0xa020c",
+      "format": "asset:Sint16:230",
+      "name": "ASSET_al_fruit_gba_a_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_gba_a_root_vertices!.data:0xa03d8",
+      "format": "asset:CnkNormalStream38",
+      "name": "ASSET_al_fruit_gba_a_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_gba_b_root_polygons!.data:0xa07c4",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_al_fruit_gba_b_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_gba_b_root_vertices!.data:0xa0a14",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_al_fruit_gba_b_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_gba_c_root_polygons!.data:0xa0f38",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_al_fruit_gba_c_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_gba_c_root_vertices!.data:0xa11c4",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_al_fruit_gba_c_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_gba_d_root_polygons!.data:0xa23b0",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_al_fruit_gba_d_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_gba_d_root_vertices!.data:0xa2568",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_al_fruit_gba_d_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_gba_e_root_polygons!.data:0xa1d58",
+      "format": "asset:Sint16:250",
+      "name": "ASSET_al_fruit_gba_e_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_gba_e_root_vertices!.data:0xa1f4c",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_al_fruit_gba_e_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_gba_f_root_polygons!.data:0xa1640",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_al_fruit_gba_f_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_gba_f_root_vertices!.data:0xa18dc",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_al_fruit_gba_f_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_gba_g_root_polygons!.data:0xa2894",
+      "format": "asset:Sint16:322",
+      "name": "ASSET_al_fruit_gba_g_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_gba_g_root_vertices!.data:0xa2b18",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_al_fruit_gba_g_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_grape_root_polygons!.data:0xa4214",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_al_fruit_grape_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_grape_root_vertices!.data:0xa4294",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_al_fruit_grape_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_heart_root_vertices!.data:0x9f2a0",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_al_fruit_heart_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_hero_local_root_polygons!.data:0x9a99c",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_al_fruit_hero_local_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_hero_local_root_vertices!.data:0x9ab54",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_hero_local_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_hero_root_polygons!.data:0x9c6e0",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_al_fruit_hero_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_hero_root_vertices!.data:0x9c878",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_al_fruit_hero_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_id24_root_vertices!.data:0x99c64",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_id24_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_id25_root_polygons!.data:0x99ea0",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_al_fruit_id25_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_id25_root_vertices!.data:0x9a058",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_id25_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_id26_root_polygons!.data:0x9a294",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_al_fruit_id26_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_id26_root_vertices!.data:0x9a3dc",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_id26_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_id27_root_polygons!.data:0x9b114",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_al_fruit_id27_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_id27_root_vertices!.data:0x9b2cc",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_id27_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_id28_root_polygons!.data:0x9b8fc",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_al_fruit_id28_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_id28_root_vertices!.data:0x9baa8",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_al_fruit_id28_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_kinoko_root_polygons!.data:0xa2f64",
+      "format": "asset:Sint16:370",
+      "name": "ASSET_al_fruit_kinoko_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_kinoko_root_vertices!.data:0xa3248",
+      "format": "asset:CnkNormalStream38",
+      "name": "ASSET_al_fruit_kinoko_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_mintcandy_root_polygons!.data:0xa3634",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_al_fruit_mintcandy_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_mintcandy_root_vertices!.data:0xa38c0",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_al_fruit_mintcandy_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_morimori_root_polygons!.data:0x9b508",
+      "format": "asset:Sint16:220",
+      "name": "ASSET_al_fruit_morimori_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_morimori_root_vertices!.data:0x9b6c0",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_morimori_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_neut_local_root_polygons!.data:0x9a618",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_al_fruit_neut_local_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_neut_local_root_vertices!.data:0x9a760",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_al_fruit_neut_local_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_orikou_root_polygons!.data:0x9fc80",
+      "format": "asset:Sint16:244",
+      "name": "ASSET_al_fruit_orikou_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_orikou_root_vertices!.data:0x9fe68",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_al_fruit_orikou_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_pakupaku_root_polygons!.data:0x9bdec",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_al_fruit_pakupaku_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_pakupaku_root_vertices!.data:0x9bf98",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_al_fruit_pakupaku_root_vertices"
+    },
+    {
+      "symbol": "al_fruit_sankaku_root_polygons!.data:0x9e168",
+      "format": "asset:Sint16:228",
+      "name": "ASSET_al_fruit_sankaku_root_polygons"
+    },
+    {
+      "symbol": "al_fruit_sankaku_root_vertices!.data:0x9e330",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_al_fruit_sankaku_root_vertices"
+    },
+    {
+      "symbol": "al_nest_flower_alternate_root_polygons!.data:0x99450",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_al_nest_flower_alternate_root_polygons"
+    },
+    {
+      "symbol": "al_nest_flower_alternate_root_vertices!.data:0x9952c",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_al_nest_flower_alternate_root_vertices"
+    },
+    {
+      "symbol": "al_nest_flower_primary_root_polygons!.data:0x99158",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_al_nest_flower_primary_root_polygons"
+    },
+    {
+      "symbol": "al_nest_flower_primary_root_vertices!.data:0x99234",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_al_nest_flower_primary_root_vertices"
+    }
+  ]
+}

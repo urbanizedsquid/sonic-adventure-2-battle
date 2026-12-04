@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_wj001_small_model_geometry_meshes_1_display_list!.data:0x5f9c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_wj001_small_model_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_wj001_small_model_geometry_meshes_2_display_list!.data:0x5fa20",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_white_jungle_wj001_small_model_geometry_meshes_2_display_list"
+    }
+  ]
+}

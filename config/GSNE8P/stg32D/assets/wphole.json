@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "StageArchiveExtension!.data:0x5fa68",
+      "format": "asset:u8:5",
+      "name": "ASSET_StageArchiveExtension"
+    },
+    {
+      "symbol": "StageLanguageLetters!.data:0x5fa60",
+      "format": "asset:u8:8",
+      "name": "ASSET_StageLanguageLetters"
+    }
+  ]
+}

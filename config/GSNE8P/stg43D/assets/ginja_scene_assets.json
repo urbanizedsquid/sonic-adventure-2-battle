@@ -1,0 +1,219 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x8ac9c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x8acc4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x8acc8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x8accc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x8acd0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_01_opaque_mesh_sets_display_list!.data:0x899a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_ginja_scene_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_02_opaque_mesh_sets_display_list!.data:0x89ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_ginja_scene_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_04_materials!.data:0x8a4ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_ginja_scene_04_materials"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_model_02_mesh_sets_polygon_indices!.data:0x8a500",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_cosmic_wall_ginja_scene_model_02_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vector_keys_06!.data:0x8ac20",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_ginja_scene_vector_keys_06"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vector_keys_07!.data:0x8ac40",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_ginja_scene_vector_keys_07"
+    },
+    {
+      "symbol": "family_points_01!.data:0x8aca0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x8acac",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x8acb8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_03_opaque_mesh_sets_display_list!.data:0x8a220",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_ginja_scene_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_03_opaque_mesh_sets_display_list_01!.data:0x8a320",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_ginja_scene_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_03_opaque_mesh_sets_display_list_02!.data:0x8a380",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_cosmic_wall_ginja_scene_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_angle_keys_01!.data:0x8a7c4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cosmic_wall_ginja_scene_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_angle_keys_02!.data:0x8a874",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_angle_keys_03!.data:0x8a954",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_angle_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_angle_keys_04!.data:0x8aa34",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_angle_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_angle_keys_05!.data:0x8ab14",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_angle_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_model_02_normals!.data:0x8a638",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_cosmic_wall_ginja_scene_model_02_normals"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_model_02_positions!.data:0x8a56c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_cosmic_wall_ginja_scene_model_02_positions"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vector_keys_01!.data:0x8a764",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_cosmic_wall_ginja_scene_vector_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vector_keys_02!.data:0x8a804",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_vector_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vector_keys_03!.data:0x8a8e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_vector_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vector_keys_04!.data:0x8a9c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_vector_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vector_keys_05!.data:0x8aaa4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cosmic_wall_ginja_scene_vector_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_points_01!.data:0x89860",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cosmic_wall_ginja_scene_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vectors_01!.data:0x898a8",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_cosmic_wall_ginja_scene_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_texcoords_01!.data:0x898f0",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_cosmic_wall_ginja_scene_texcoords_01"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_ginja_materials_01!.data:0x89950",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_ginja_scene_ginja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_points_02!.data:0x89a4c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_cosmic_wall_ginja_scene_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vectors_02!.data:0x89a94",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_cosmic_wall_ginja_scene_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_texcoords_02!.data:0x89adc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_cosmic_wall_ginja_scene_texcoords_02"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_ginja_materials_02!.data:0x89b3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_ginja_scene_ginja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_points_03!.data:0x89c4c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_cosmic_wall_ginja_scene_points_03"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_vectors_03!.data:0x89dfc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_cosmic_wall_ginja_scene_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_texcoords_03!.data:0x89fac",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_cosmic_wall_ginja_scene_texcoords_03"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_ginja_materials_03!.data:0x8a1ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_ginja_scene_ginja_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_ginja_materials_04!.data:0x8a1fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_ginja_scene_ginja_materials_04"
+    },
+    {
+      "symbol": "cosmic_wall_ginja_scene_ginja_materials_05!.data:0x8a204",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_ginja_scene_ginja_materials_05"
+    }
+  ]
+}

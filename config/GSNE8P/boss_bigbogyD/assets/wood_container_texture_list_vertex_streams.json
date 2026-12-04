@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_breakable_container_models_signed_halfwords_5!.data:0x484e0",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_shared_breakable_container_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "wood_container_model_vertex_attribute_0_points!.data:0x48670",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_wood_container_texture_list_points"
+    },
+    {
+      "symbol": "wood_container_model_vertex_attribute_2_texcoords!.data:0x48730",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_wood_container_texture_list_texcoords"
+    },
+    {
+      "symbol": "wood_container_model_vertex_attribute_1_vectors!.data:0x486d0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_wood_container_texture_list_vectors"
+    },
+    {
+      "symbol": "wood_container_chunk_model_vertices!.data:0x4858c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_wood_container_texture_list_vertex_commands_1"
+    }
+  ]
+}

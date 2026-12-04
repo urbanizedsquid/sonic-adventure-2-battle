@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_golem_child_halfwords_2!.data:0x1538e0",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_golem_child_linked_mesh_polygons_polygon_stream"
+    }
+  ]
+}

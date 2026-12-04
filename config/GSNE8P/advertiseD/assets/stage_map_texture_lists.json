@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "kartMenuCourseCardX!.data:0x82d4",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_01"
+    },
+    {
+      "symbol": "kartMenuCourseCardY!.data:0x82d8",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_02"
+    },
+    {
+      "symbol": "kartMenuCourseDetailsX!.data:0x82dc",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_03"
+    },
+    {
+      "symbol": "kartMenuCourseDetailsY!.data:0x82e0",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_04"
+    },
+    {
+      "symbol": "kartMenuCourseDetailsLineStep!.data:0x82e4",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_05"
+    },
+    {
+      "symbol": "kartMenuCourseFooterX!.data:0x82e8",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_06"
+    },
+    {
+      "symbol": "kartMenuCourseFooterY!.data:0x82ec",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_07"
+    },
+    {
+      "symbol": "kartMenuCoursePromptLeftX!.data:0x82f0",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_08"
+    },
+    {
+      "symbol": "kartMenuCoursePromptY!.data:0x82f4",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_09"
+    },
+    {
+      "symbol": "kartMenuCoursePromptColumnStep!.data:0x82f8",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_10"
+    },
+    {
+      "symbol": "kartMenuBestTimeXOffset!.data:0x82fc",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_11"
+    },
+    {
+      "symbol": "kartMenuBestTimeYOffset!.data:0x8300",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_12"
+    },
+    {
+      "symbol": "kartMenuBestTimeDigitScale!.data:0x8304",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_13"
+    },
+    {
+      "symbol": "kartMenuCourseListInitialX!.data:0x8308",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_14"
+    },
+    {
+      "symbol": "kartMenuCourseListPanelX!.data:0x830c",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_15"
+    },
+    {
+      "symbol": "kartMenuCourseListStartY!.data:0x8310",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_16"
+    },
+    {
+      "symbol": "kartMenuCourseListRowStep!.data:0x8314",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_17"
+    },
+    {
+      "symbol": "kartMenuCourseListLabelYOffset!.data:0x8318",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_18"
+    },
+    {
+      "symbol": "kartMenuCourseListUpArrowY!.data:0x831c",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_19"
+    },
+    {
+      "symbol": "kartMenuCourseListDownArrowY!.data:0x8320",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_20"
+    },
+    {
+      "symbol": "kartMenuCourseDecorationLeftX!.data:0x8324",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_21"
+    },
+    {
+      "symbol": "kartMenuCourseDecorationRightX!.data:0x8328",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_22"
+    },
+    {
+      "symbol": "kartMenuCourseDecorationY!.data:0x832c",
+      "format": "asset:f32",
+      "name": "ASSET_advertise_stage_map_texture_lists_float_value_23"
+    },
+    {
+      "symbol": "kartDriverPreviewLights!.data:0x8174",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:1",
+      "name": "ASSET_advertise_stage_map_texture_lists_lighting_values"
+    },
+    {
+      "symbol": "menuDigitSpriteFrames!.data:0x8050",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:14",
+      "name": "ASSET_advertise_stage_map_texture_lists_texture_animation_values"
+    },
+    {
+      "symbol": "kartRecordCharacterIcons!.data:0x8294",
+      "format": "asset:s32:8",
+      "name": "ASSET_advertise_stage_map_texture_lists_signed_word_values_01"
+    },
+    {
+      "symbol": "kartRecordCostumeIcons!.data:0x82b4",
+      "format": "asset:s32:8",
+      "name": "ASSET_advertise_stage_map_texture_lists_signed_word_values_02"
+    },
+    {
+      "symbol": "kartCourseMessageOrigin!.data:0x8168",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_advertise_stage_map_texture_lists_vectors"
+    }
+  ]
+}

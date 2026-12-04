@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_stage_particle_texture_models_polygons!.data:0x32f48",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_short_deck_2p_stage_particle_texture_models_polygons"
+    },
+    {
+      "symbol": "short_deck_2p_stage_particle_texture_models_vertices!.data:0x33030",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_short_deck_2p_stage_particle_texture_models_vertices"
+    }
+  ]
+}

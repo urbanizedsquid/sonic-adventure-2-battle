@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_ginja_scene_assets_collision_shapes!.data:0x4c4cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_iron_gate_ginja_scene_assets_collision_shapes"
+    },
+    {
+      "symbol": "iron_gate_model_float_value_2!.data:0x4c4c8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_11_data_4C4C8"
+    },
+    {
+      "symbol": "iron_gate_model_float_value!.data:0x4c4c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_11_data_4C4C4"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_harmonic_term_records!.data:0x4c4a4",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_iron_gate_ginja_scene_assets_harmonic_term_records"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_stage_trigger_data_collision_shapes!.data:0xf8a98",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_stage_trigger_data_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_trigger_active!.data:0xf8b0e",
+      "format": "asset:s8",
+      "name": "ASSET_pyramid_cave_trigger_active"
+    },
+    {
+      "symbol": "upgrade_item_display_vertical_pulse_scale!.data:0xf8a8c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_display_vertical_pulse_scale"
+    },
+    {
+      "symbol": "upgrade_item_pickup_sound_volume_offset!.data:0xf8a78",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_pickup_sound_volume_offset"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_start_color!.data:0xf8a90",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_start_color"
+    },
+    {
+      "symbol": "upgrade_item_display_pulse_end_color!.data:0xf8a94",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_display_pulse_end_color"
+    },
+    {
+      "symbol": "pyramid_cave_trigger_actions!.data:0xf8af8",
+      "format": "asset:short:11",
+      "name": "ASSET_pyramid_cave_trigger_actions"
+    }
+  ]
+}

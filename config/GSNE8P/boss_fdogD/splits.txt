@@ -1,0 +1,962 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+boss/flying_dog/particle_texture_list.c:
+	.data       start:0x00014E40 end:0x00015038 align:8
+
+boss/flying_dog/set_object_catalog.c:
+	.data start:0x00014408 end:0x00014884 align:8
+
+
+boss/flying_dog/phase_particle_settings.c:
+	.data       start:0x00051DF8 end:0x00051F80 align:8
+
+
+
+boss/flying_dog/wood_fragment_resources.c:
+	.data       start:0x0001BCD0 end:0x0001CDE0 align:8
+
+boss/flying_dog/opacity_collision_settings.c:
+	.data       start:0x0004F650 end:0x0004F6E0 align:8
+
+boss/flying_dog/spark_particle_settings.c:
+	.data       start:0x00015288 end:0x00015318 align:8
+
+
+
+boss/flying_dog/ring_pickup_texture_names.c:
+	.data       start:0x00025FB0 end:0x00026A30 align:8
+
+boss/flying_dog/launcher_texture_names.c:
+	.data       start:0x00045B80 end:0x00049750 align:32
+
+
+
+
+boss/flying_dog/spring_head_mesh_bindings.c:
+	.data       start:0x00016280 end:0x00017470 align:32
+
+boss/flying_dog/spring_head_array_bindings.c:
+	.data       start:0x00016000 end:0x00016268 align:8
+
+
+
+boss/flying_dog/fog_modes_and_task_names.c:
+	.data       start:0x00015318 end:0x00015350 align:8
+
+
+
+
+
+boss/flying_dog/scene_mesh_bindings.c:
+	.data       start:0x00007FC0 end:0x0000B370 align:32
+
+STAGE/boss_fdog/omochao.c:
+	.data       start:0x00041B08 end:0x00041E48 align:8
+	.text       start:0x000205B8 end:0x00024CF8
+	.rodata     start:0x00000B40 end:0x00000C24
+
+boss/flying_dog/ring_particle_texture_bindings.c:
+	.data       start:0x000154E0 end:0x00015750 align:8
+
+boss/flying_dog/omochao_render_resources.c:
+	.data       start:0x000419D8 end:0x00041AE0 align:8
+
+boss/flying_dog/arena_texture_registries.c:
+	.data       start:0x00012F88 end:0x00014405
+
+
+boss/flying_dog/laser_and_light_settings.c:
+	.data       start:0x00057748 end:0x00057828 align:8
+
+
+boss/flying_dog/fragment_collapse_resources.c:
+	.data       start:0x00044258 end:0x00044300 align:8
+
+STAGE/boss_fdog/kyoko_enemy.c:
+	.text       start:0x00047B8C end:0x00049FEC
+    .text       start:0x00049FEC end:0x0004A1E0
+	.data start:0x0008CFB8 end:0x000907C4 align:8
+	.rodata     start:0x000017A8 end:0x00001868
+	.bss        start:0x00002F50 end:0x00002F54
+
+
+boss/flying_dog/chao_pipe_settings.c:
+	.data       start:0x0001A050 end:0x0001A094 align:8
+
+
+STAGE/boss_fdog/launcher_with_collision_presets.c:
+	.text       start:0x00027ADC end:0x00029740
+	.rodata     start:0x00000D08 end:0x00000DA0
+	.data       start:0x00049750 end:0x00049838 align:8
+
+
+
+STAGE/boss_fdog/ghost_enemy.c:
+	.data       start:0x00082910 end:0x0008CD58
+	.text       start:0x00044EDC end:0x00047B8C
+	.rodata     start:0x000016F0 end:0x000017A4
+	.bss        start:0x00002F48 end:0x00002F4C
+
+
+boss/flying_dog/tsuchi_yama_texture.c:
+	.data       start:0x00015A78 end:0x00015B10 align:8
+
+boss/flying_dog/activation_trail_texture.c:
+	.data       start:0x00015B10 end:0x00015B70 align:8
+
+
+
+
+
+
+
+boss/flying_dog/snow_particle_settings.c:
+	.data       start:0x000157B0 end:0x00015908 align:8
+
+boss/flying_dog/randomized_splash_particles.c:
+	.data       start:0x00015908 end:0x00015A40 align:8
+
+
+
+
+STAGE/boss_fdog/enemy_shouko.c:
+	.data start:0x0007F8A8 end:0x00082910 align:8
+	.text       start:0x0004286C end:0x00044EDC
+	.rodata     start:0x00001660 end:0x000016F0
+
+
+
+STAGE/boss_fdog/kumi_enemy.c:
+	.data       start:0x00059790 end:0x00061B9C align:8
+	.text       start:0x00038A9C end:0x0003AFE4
+	.rodata     start:0x00001368 end:0x00001404
+	.bss        start:0x00002EE0 end:0x00002EF4
+
+STAGE/boss_fdog/ai_enemy.c:
+	.text       start:0x0003D0C0 end:0x0003FB6C
+	.rodata     start:0x000014D8 end:0x000015B0
+	.data start:0x00068BD8 end:0x000787C0 align:8
+	.bss        start:0x00002F00 end:0x00002F38
+
+
+boss/flying_dog/spring_platform_settings.c:
+	.data       start:0x00054B88 end:0x00054C28 align:8
+
+
+
+
+
+
+
+boss/flying_dog/boss_controller.c:
+	.text       start:0x00000000 end:0x00004C58
+	.rodata     start:0x00000000 end:0x00000308
+	.data       start:0x00000000 end:0x000002B4 align:8
+	.bss        start:0x00000000 end:0x00000168 align:8
+
+
+boss/fdog/stage_setup.c:
+	.text       start:0x00004C58 end:0x0000507C
+	.bss        start:0x00000168 end:0x0000037C align:8
+	.data start:0x00014888 end:0x00014950 align:8
+	.rodata     start:0x00000308 end:0x00000328
+
+
+
+
+common/contact_capture_overlay.c:
+	.text       start:0x0000507C end:0x0000519C
+	.text       start:0x0000519C end:0x000064D0
+	.text       start:0x000064D0 end:0x00009008
+	.rodata     start:0x00000328 end:0x00000414
+	.data start:0x00014950 end:0x0001499C align:8
+
+boss_fdogD/assets/capture_registry_storage.c:
+	.bss        start:0x00000380 end:0x00000788 align:8
+
+STAGE/boss_fdog/region_query_with_registry.c:
+	.text       start:0x00009008 end:0x00009134
+	.rodata     start:0x00000418 end:0x00000424
+	.bss        start:0x00000788 end:0x0000078C align:8
+
+boss/flying_dog/blended_radius_draw.c:
+	.text       start:0x00009134 end:0x000091FC
+	.rodata     start:0x00000428 end:0x00000430
+
+STAGE/boss_fdog/ef_crash3d_parameters.c:
+	.text       start:0x000091FC end:0x0000A9D0
+	.rodata     start:0x00000430 end:0x00000494
+	.data       start:0x00014DD8 end:0x00014E40 align:8
+	.bss        start:0x00000798 end:0x000007A0 align:8
+
+STAGE/boss_fdog/falling_particle.c:
+	.text       start:0x0000A9D0 end:0x0000AC2C
+	.rodata     start:0x00000498 end:0x000004C0
+
+STAGE/boss_fdog/flash_effect_with_burst_hook.c:
+	.text       start:0x0000AC2C end:0x0000B1A0
+	.rodata     start:0x000004C0 end:0x000004F8
+	.data start:0x00015038 end:0x00015044 align:8
+
+common/item_icons.c:
+	.text       start:0x0000B1A0 end:0x0000BC14
+	.rodata     start:0x000004F8 end:0x00000540
+
+common/spark_particle.c:
+	.text       start:0x0000BC14 end:0x0000BF20
+	.rodata     start:0x00000540 end:0x00000568
+
+STAGE/boss_fdog/stage_fog.c:
+	.text       start:0x0000BF20 end:0x0000C648
+	.rodata     start:0x00000568 end:0x00000590
+
+boss_fdogD/assets/fog_manager_storage.c:
+	.bss        start:0x000007A0 end:0x000007B8 align:8
+
+
+STAGE/boss_fdog/ring_seed_effect.c:
+	.text       start:0x0000C648 end:0x0000CCF0
+	.rodata     start:0x00000590 end:0x000005AC
+	.bss        start:0x000007B8 end:0x000007C0 align:8
+	.data start:0x00015350 end:0x00015370 align:8
+
+
+
+STAGE/boss_fdog/flutter_particle.c:
+	.text       start:0x0000CCF0 end:0x0000D5A8
+	.rodata     start:0x000005B0 end:0x000005F8
+	.data       start:0x00015370 end:0x00015420 align:8
+
+
+
+
+STAGE/boss_fdog/static_collision_tasks.c:
+	.text       start:0x0000D5A8 end:0x0000D89C
+	.rodata     start:0x000005F8 end:0x00000600
+	.data       start:0x00015420 end:0x000154E0 align:8
+
+common/sine_particle.c:
+	.text       start:0x0000D89C end:0x0000DF04
+	.rodata     start:0x00000600 end:0x00000634
+
+common/drift_particle.c:
+	.text       start:0x0000DF04 end:0x0000E6D4
+	.rodata     start:0x00000638 end:0x00000674
+
+STAGE/boss_fdog/collision_marker.c:
+	.text       start:0x0000E6D4 end:0x0000E844
+	.data       start:0x00015750 end:0x000157B0
+
+common/snow_particle.c:
+	.text       start:0x0000E844 end:0x0000F25C
+	.rodata     start:0x00000678 end:0x000006B8
+
+common/randomized_particle.c:
+	.text       start:0x0000F25C end:0x0000F680
+	.rodata     start:0x000006B8 end:0x000006E4
+
+# request83: four-callback lifecycle and its typed texture/runtime globals.
+# Retail DATA has a 28-byte texture prefix followed immediately by runtime floats.
+# RO/BSS end alignment is implicit; no padding objects. W5 boss-full-tu-joins.
+boss_fdogD/six_point_particle.c:
+	.text       start:0x0000F680 end:0x0000FE88
+	.rodata     start:0x000006E8 end:0x0000070C
+	.data       start:0x00015A40 end:0x00015A78
+	.bss        start:0x000007C0 end:0x000007CC
+
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0000FE88 end:0x00010044
+	.rodata     start:0x00000710 end:0x00000738
+
+common/drifting_particle.c:
+	.text       start:0x00010044 end:0x000103F4
+	.rodata     start:0x00000738 end:0x00000768
+
+STAGE/boss_fdog/stage_message_files.c:
+	.text       start:0x000103F4 end:0x00010598
+	.data       start:0x00015B70 end:0x00015B80 align:8
+
+
+boss_fdogD/triple_spring.c:
+	.text       start:0x00010598 end:0x00010A34
+	.rodata     start:0x00000768 end:0x00000784
+
+STAGE/boss_fdog/dash_pad_cached_model.c:
+	.text       start:0x00010A34 end:0x00010EBC
+	.rodata     start:0x00000788 end:0x000007A4
+	.data       start:0x00017470 end:0x000174B0 align:8
+	.bss        start:0x000007D0 end:0x000007D4 align:8
+
+
+STAGE/boss_fdog/mobile_land_repeat.c:
+	.text       start:0x00010EBC end:0x00010F58
+	.text       start:0x00010F58 end:0x000113DC
+	.rodata     start:0x000007A8 end:0x000007C4
+	.data       start:0x000174B0 end:0x000181E8 align:8
+
+
+STAGE/boss_fdog/bunchin.c:
+	.text       start:0x000113DC end:0x000115D8
+	.text       start:0x000115D8 end:0x00012A34
+	.rodata     start:0x000007C8 end:0x0000080C
+	.data       start:0x000194D8 end:0x00019598 align:8
+	.bss        start:0x000007D8 end:0x000007DC align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00012A34 end:0x00012DE8
+	.rodata     start:0x00000810 end:0x00000830
+
+boss/flying_dog/iron_container.c:
+	.text       start:0x00012DE8 end:0x00013A00
+	.rodata     start:0x00000830 end:0x00000878
+	.data start:0x0001AD58 end:0x0001AD88 align:8
+	.bss        start:0x000007E0 end:0x000007E4 align:8
+
+STAGE/boss_fdog/wood_container.c:
+	.text       start:0x00013A00 end:0x00014844
+	.rodata     start:0x00000878 end:0x000008CC
+	.bss        start:0x000007E8 end:0x000007EC align:8
+
+common/ring_placement.c:
+	.text       start:0x00014844 end:0x00015194
+	.rodata     start:0x000008D0 end:0x000008E4
+
+STAGE/boss_fdog/placement_target_collision_queue.c:
+	.text       start:0x00015194 end:0x00015BB8
+	.rodata     start:0x000008E8 end:0x00000908
+	.data       start:0x0001CDE0 end:0x0001CE28 align:8
+	.bss        start:0x000007F0 end:0x00000E38 align:8
+
+
+
+
+boss/flying_dog/particle_emitter_registry.c:
+	.text       start:0x00015BB8 end:0x0001658C
+	.rodata     start:0x00000908 end:0x00000938
+	.data       start:0x0001CE28 end:0x0001CEA4
+
+
+
+
+
+
+
+
+
+
+
+OBJECT/boss_fdogD/original_data/enemy_scene_model_resources.c:
+	.data       start:0x0007ED98 end:0x0007F8A8 align:8
+
+
+
+boss_fdogD/assets/object_meshes.c:
+	.data start:0x00094578 end:0x00096828 align:8
+
+
+boss_fdogD/assets/model_resources.c:
+	.data start:0x00041E60 end:0x00044258 align:32
+
+boss_fdogD/assets/ginja_geometry.c:
+	.data start:0x0004F6E0 end:0x00051DF4 align:32
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+boss_fdogD/assets/sdk_scene_assets.c:
+	.data start:0x0001DC90 end:0x000234A8 align:8
+
+STAGE/boss_fdog/emerald.c:
+	.text       start:0x0001658C end:0x0001939C
+	.rodata     start:0x00000938 end:0x00000990
+	.bss        start:0x00000E38 end:0x00000E3C align:8
+	.data       start:0x0001D970 end:0x0001DC90 align:8
+
+
+
+STAGE/boss_fdog/goal_ring_sorted_display.c:
+	.text       start:0x0001939C end:0x0001A6B8
+	.rodata     start:0x00000990 end:0x000009E8
+	.bss        start:0x00000E40 end:0x00000E44 align:8
+	.data       start:0x000234A8 end:0x00023588 align:8
+
+STAGE/boss_fdog/rotating_platform.c:
+	.text       start:0x0001A6B8 end:0x0001B224
+	.rodata     start:0x000009E8 end:0x00000A10
+	.data       start:0x00024EF0 end:0x00024FD4 align:8
+	.bss        start:0x00000E48 end:0x00000E4C align:8
+
+STAGE/boss_fdog/ground_item_controller.c:
+	.text       start:0x0001B224 end:0x0001C14C
+	.rodata     start:0x00000A10 end:0x00000A40
+	.data start:0x00025FA0 end:0x00025FAB align:8
+
+common/item_growth_task/ground_item_controller.c:
+	.text       start:0x0001C14C end:0x0001C3CC
+	.rodata     start:0x00000A40 end:0x00000A48
+
+
+
+boss/flying_dog/item_monitor_dispatch.c:
+	.text       start:0x0001C3CC end:0x0001CF48
+	.data       start:0x00026A30 end:0x00026A58
+	.rodata     start:0x00000A48 end:0x00000A80
+
+
+STAGE/boss_fdog/floating_reward_with_grants.c:
+	.text       start:0x0001D074 end:0x0001DD44
+	.data       start:0x00026A58 end:0x000273B0
+	.rodata     start:0x00000A88 end:0x00000ACC
+
+common/floating_reward.c:
+	.text       start:0x0001CF48 end:0x0001D074
+	.rodata     start:0x00000A80 end:0x00000A84
+
+
+
+STAGE/boss_fdog/upgrade_item.c:
+	.data       start:0x0003C9A0 end:0x0003CFA0
+	.text       start:0x0001DD44 end:0x0001FE94
+	.rodata     start:0x00000AD0 end:0x00000B40
+	.bss        start:0x00000E58 end:0x00000E60 align:8
+
+boss_fdogD/assets/omochao_models.c:
+	.data       start:0x0003cfa0 end:0x000419D8 align:32
+
+
+STAGE/boss_fdog/fragment_collapse.c:
+	.text       start:0x00024CF8 end:0x000257C4
+	.rodata     start:0x00000C28 end:0x00000C70
+	.bss        start:0x00000E70 end:0x00000E78 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00025820 end:0x00027ADC
+	.rodata     start:0x00000C70 end:0x00000D08
+	.data       start:0x00044300 end:0x00045B80
+	.bss        start:0x00000E78 end:0x00000E88
+
+
+common/switch_movable.c:
+	.text       start:0x00029740 end:0x0002B1E4
+	.rodata     start:0x00000DA0 end:0x00000E30
+
+common/object_kind_shadow.c:
+	.text       start:0x0002B3F0 end:0x0002B66C
+	.rodata     start:0x00000E30 end:0x00000E4C
+
+boss/common/movable_task_lifecycle.c:
+	.text       start:0x0002B66C end:0x0002B9B8
+	.data       start:0x0004C7C0 end:0x0004C9A0 align:8
+
+
+
+
+
+
+
+STAGE/boss_fdog/savepoint.c:
+	.text       start:0x0002B9B8 end:0x0002CA48
+	.rodata     start:0x00000E50 end:0x00000E84
+	.data       start:0x0004ECB0 end:0x0004ECFC
+	.bss        start:0x00000E88 end:0x00000E8C align:8
+
+common/opacity_chunk_task/opacity_chunk.c:
+	.text       start:0x0002CA48 end:0x0002CC78
+	.rodata     start:0x00000E88 end:0x00000E8C
+
+
+boss_fdogD/soap_switch.c:
+	.text       start:0x0002CC78 end:0x0002CE64
+
+OBJECT/o_spring.c:
+	.text       start:0x0002CE64 end:0x0002DF88
+	.rodata     start:0x00000E90 end:0x00000EEC
+	.bss        start:0x00000E90 end:0x00000E94
+
+common/phase_particle.c:
+	.text       start:0x0002DF88 end:0x0002F2DC
+	.rodata     start:0x00000EF0 end:0x00000F4C
+
+boss/flying_dog/bouncing_switch_dispatch.c:
+	.text       start:0x0002F2DC end:0x0002F354
+
+
+STAGE/boss_fdog/bouncing_switch.c:
+	.text       start:0x0002F354 end:0x00030698
+	.rodata     start:0x00000F50 end:0x00000FD0
+	.data start:0x00052F28 end:0x00052F74 align:8
+
+
+common/switch_state_utilities.c:
+	.text       start:0x00030698 end:0x00030900
+
+STAGE/boss_fdog/spring_player_platform.c:
+	.text       start:0x00030900 end:0x00031E48
+	.rodata     start:0x00000FD0 end:0x00001030
+	.data       start:0x00054C28 end:0x00054C6C
+	.bss        start:0x00000E98 end:0x00000E9C align:8
+
+
+common/chunk_prop.c:
+	.text       start:0x00031E48 end:0x00031FA8
+	.rodata     start:0x00001030 end:0x00001034
+
+common/streak.c:
+	.text       start:0x00031FA8 end:0x0003255C
+	.rodata     start:0x00001038 end:0x00001060
+
+
+STAGE/boss_fdog/enemy_bomb.c:
+	.data start:0x00055E48 end:0x000560B0 align:8
+	.text       start:0x0003255C end:0x00033FD8
+	.rodata     start:0x00001060 end:0x000010F4
+	.bss        start:0x00000EA0 end:0x00000EA4 align:8
+
+STAGE/boss_fdog/attachment_projectile.c:
+	.text       start:0x00033FD8 end:0x00034F78
+	.rodata     start:0x000010F8 end:0x00001150
+	.bss        start:0x00000EA8 end:0x00000EAC align:8
+
+
+
+
+STAGE/boss_fdog/shrinking_sprite_with_texture_task.c:
+	.text       start:0x00034F78 end:0x000354E8
+	.rodata     start:0x00001150 end:0x00001190
+	.bss        start:0x00000EB0 end:0x00000EB4 align:8
+
+
+STAGE/boss_fdog/enemy_laser.c:
+	.text       start:0x00036250 end:0x00036DC0
+	.rodata     start:0x000011D8 end:0x00001210
+	.bss        start:0x00000EC0 end:0x00000EC4 align:8
+
+
+
+STAGE/boss_fdog/fade_sprite.c:
+	.text       start:0x00036DC0 end:0x0003752C
+	.rodata     start:0x00001210 end:0x000012A4
+	.bss        start:0x00000EC8 end:0x00002ED4 align:8
+
+STAGE/boss_fdog/timed_burst_texture_state.c:
+	.text       start:0x0003752C end:0x00038A9C
+	.rodata     start:0x000012A8 end:0x00001364
+	.data       start:0x00059750 end:0x0005978B
+	.bss        start:0x00002ED8 end:0x00002EDC
+
+
+
+
+
+
+
+boss/flying_dog/textured_ground_enemy.c:
+	.data start:0x000672E0 end:0x00068BD4 align:8
+	.text       start:0x0003AFE4 end:0x0003D0C0
+	.rodata     start:0x00001408 end:0x000014D8
+	.bss        start:0x00002EF8 end:0x00002F00
+
+
+
+
+
+
+STAGE/boss_fdog/golem_child.c:
+	.data       start:0x000787C0 end:0x0007ED98 align:8
+	.text       start:0x0003FB6C end:0x0004286C
+	.rodata     start:0x000015B0 end:0x00001660
+	.bss        start:0x00002F38 end:0x00002F40
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/boss_fdog/boss_gauge_config.c:
+	.text       start:0x0004A1E0 end:0x0004AB44
+	.rodata     start:0x00001868 end:0x000018D0
+	.data       start:0x00090930 end:0x00090960 align:8
+
+boss/flying_dog/camera_position.c:
+	.text       start:0x0004AB44 end:0x0004AB78
+
+boss/flying_dog/omochao_hint_spawn.c:
+	.text       start:0x0004AB78 end:0x0004AC34
+	.rodata     start:0x000018D0 end:0x000018D8
+
+common/grobo_follower.c:
+	.text       start:0x0004AC34 end:0x0004B45C
+	.rodata     start:0x000018D8 end:0x00001918
+
+boss/flying_dog/voice_sequence.c:
+	.text       start:0x0004B45C end:0x0004BC08
+	.data       start:0x00090960 end:0x00091875 align:8
+	.rodata     start:0x00001918 end:0x00001958
+
+
+
+STAGE/boss_fdog/aircraft_effect_sprite.c:
+	.text       start:0x0004BC08 end:0x0004BFB8
+	.rodata     start:0x00001958 end:0x000019B8
+
+
+boss/flying_dog/boss_aim.c:
+	.data start:0x00091878 end:0x00092170 align:8
+	.text       start:0x0004BFB8 end:0x0004C8D4
+	.rodata     start:0x000019B8 end:0x00001A38
+
+
+
+
+boss/flying_dog/grobo_effects.c:
+	.data       start:0x000925C0 end:0x00093CF5 align:8
+	.text       start:0x0004C8D4 end:0x0004E020
+	.rodata     start:0x00001A38 end:0x00001AC0
+
+STAGE/boss_fdog/grobo_attachment.c:
+	.text       start:0x0004E020 end:0x0004E4CC
+	.data start:0x00093CF8 end:0x00093D04 align:8
+
+
+
+boss/flying_dog/pursuit_effect.c:
+	.data       start:0x00093D08 end:0x00093D5C align:8
+	.text       start:0x0004E4CC end:0x0004E8CC
+	.rodata     start:0x00001AC0 end:0x00001AD8
+
+STAGE/boss_fdog/boss_joint_control.c:
+	.text       start:0x0004E8CC end:0x0004EC98
+	.rodata     start:0x00001AD8 end:0x00001AE0
+
+
+
+boss/flying_dog/endpoint_beam.c:
+	.data       start:0x00093D60 end:0x00094020 align:8
+	.text       start:0x0004EC98 end:0x0004F7A0
+	.rodata     start:0x00001AE0 end:0x00001B64
+
+STAGE/boss_fdog/grobo_beam_particles.c:
+	.text       start:0x0004F7A0 end:0x0004FD9C
+	.rodata     start:0x00001B68 end:0x00001B9C
+	.data start:0x00094020 end:0x00094034 align:8
+
+STAGE/boss_fdog/grobo_particle_placement.c:
+	.text       start:0x0004FD9C end:0x0004FFA4
+	.rodata     start:0x00001BA0 end:0x00001BB8
+	.data       start:0x00094038 end:0x00094076 align:8
+
+boss/flying_dog/grobo_collision_damage.c:
+	.text       start:0x0004FFFC end:0x00050098
+
+boss/flying_dog/particle_placement.c:
+	.text       start:0x00050098 end:0x0005021C
+	.rodata     start:0x00001BB8 end:0x00001BD8
+
+
+STAGE/boss_fdog/grobo_missile_behavior.c:
+	.text       start:0x0005021C end:0x00051518
+	.data       start:0x00094078 end:0x00094576 align:8
+	.rodata     start:0x00001BD8 end:0x00001CF8
+
+common/grobo_missile_particles.c:
+	.text       start:0x00051518 end:0x000515D4
+
+STAGE/shared/boss_collision_attachment.c:
+	.text       start:0x000515D4 end:0x000519B8
+	.rodata     start:0x00001CF8 end:0x00001D8C
+
+
+
+boss/flying_dog/glyph_display.c:
+	.text       start:0x000519B8 end:0x000527CC
+	.text       start:0x000527CC end:0x00052954
+	.rodata     start:0x00001D90 end:0x00001E68
+	.data       start:0x00096828 end:0x00096920 align:8
+
+boss/flying_dog/sound_bank_load.c:
+	.data start:0x00096920 end:0x0009692D align:8
+	.rodata start:0x00001E68 end:0x00001F10 align:8
+	.text       start:0x00052954 end:0x00052984
+
+boss_fdogD/stage_services.c:
+	.text       start:0x0001FE94 end:0x000205B8
+
+# Parent-owned collision lifecycle.
+STAGE/boss_fdog/switch_movable.c:
+	.text        start:0x0002B1E4 end:0x0002B3F0
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x000257C4 end:0x00025820
+
+
+common/grobo_collision_reset.c:
+	.text       start:0x0004FFA4 end:0x0004FFFC
+
+
+boss_fdogD/assets/huditem_icon_task.c:
+	.data       start:0x00015048 end:0x00015283 align:8
+
+boss_fdogD/assets/sikake_01_02_models.c:
+	.data       start:0x00015B80 end:0x00016000 align:8
+
+boss_fdogD/assets/bunchin_models.c:
+	.data       start:0x00018200 end:0x000194D8 align:32
+
+boss_fdogD/assets/sikake_01_15_models.c:
+	.data       start:0x00019598 end:0x0001A050 align:8
+
+boss_fdogD/assets/wood_container_texture_list.c:
+	.data       start:0x0001ADA0 end:0x0001BCD0 align:32
+
+
+boss_fdogD/assets/collectible_models.c:
+	.data       start:0x0001CEA8 end:0x0001D970 align:8
+
+boss_fdogD/assets/sikake_01_geometry.c:
+	.data       start:0x00023588 end:0x00024EB0 align:8
+
+boss_fdogD/assets/upgrade_item_model.c:
+	.data       start:0x000273B0 end:0x00028578 align:8
+
+
+
+boss_fdogD/assets/sikake_model_set.c:
+	.data       start:0x00049840 end:0x0004C6A8 align:32
+
+boss_fdogD/assets/savepoint_models.c:
+	.data       start:0x0004C9A0 end:0x0004E9E8 align:8
+
+boss_fdogD/assets/sikake_25_geometry.c:
+	.data       start:0x0004ED00 end:0x0004F648 align:8
+
+boss_fdogD/assets/sikake_01_models.c:
+	.data       start:0x00051F80 end:0x00052F28 align:8
+
+boss_fdogD/assets/spring_player_platform_texture.c:
+	.data       start:0x00052F80 end:0x00054B88 align:32
+
+boss_fdogD/assets/chunk_prop_model_table.c:
+	.data       start:0x00054C70 end:0x000551C8
+
+boss_fdogD/assets/enemy_bomb_models.c:
+	.data       start:0x000551C8 end:0x00055E48 align:8
+
+boss_fdogD/assets/enemy_bomb_enemy_bomb.c:
+	.data       start:0x000560B0 end:0x00056E28
+
+
+
+boss_fdogD/assets/timed_burst_models.c:
+	.data       start:0x00057828 end:0x00059750 align:8
+
+
+boss_fdogD/assets/flying_dog_stage_uv.c:
+	.data       start:0x00061BA0 end:0x00063508 align:8
+
+boss_fdogD/assets/stage_signed_halfwords_bank.c:
+	.data       start:0x00063508 end:0x00065390
+
+
+boss_fdogD/assets/dgg0095.c:
+	.data       start:0x00067200 end:0x000672E0 align:8
+
+
+
+boss_fdogD/assets/ggs0107.c:
+	.data       start:0x0008CD58 end:0x0008CFB8 align:8
+
+
+boss_fdogD/assets/boss_gauge_textures.c:
+	.data       start:0x000907C8 end:0x00090930 align:8
+
+
+boss_fdogD/assets/bombfire_model.c:
+	.data start:0x000149A0 end:0x00014DD4 align:8
+
+boss_fdogD/assets/savepoint_glow_program.c:
+	.data start:0x0004E9E8 end:0x0004ECB0 align:8
+
+
+boss_fdogD/assets/ground_enemy_uv_models.c:
+	.data       start:0x00065390 end:0x00067200 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+boss_fdogD/assets/iron_container_models.c:
+	.data       start:0x0001A2A0 end:0x0001AD58 align:32
+
+
+
+boss_fdogD/assets/proximity_reward_texture_and_vertex_data.c:
+	.data       start:0x00024FE0 end:0x000255C8 align:16
+
+boss_fdogD/assets/shockwave_material_and_polygon_commands.c:
+	.data       start:0x00028578 end:0x0003C9A0 align:8
+
+
+
+boss_fdogD/assets/iron_container_texture_and_vertex_data.c:
+	.data       start:0x0001A0A0 end:0x0001A288 align:16
+
+boss_fdogD/assets/arena_land_resources.c:
+	.data start:0x0000BCE0 end:0x00012F84 align:32
+
+
+boss_fdogD/assets/enemy_shot_chunk_model.c:
+	.data       start:0x00057258 end:0x00057748 align:8
+
+
+
+
+
+
+boss_fdogD/assets/proximity_reward_display_lists.c:
+	.data       start:0x000255E0 end:0x00025FA0 align:32
+
+
+
+
+
+boss_fdogD/assets/arena_mesh_draw_lists.c:
+	.data       start:0x0000B380 end:0x0000BCD8 align:32
+
+
+
+
+
+
+
+boss_fdogD/assets/switch_and_parent_collision_records.c:
+	.data start:0x0004C6A8 end:0x0004C7C0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+boss_fdogD/assets/sikake_texture_and_render_settings.c:
+	.data start:0x00024EB0 end:0x00024EF0 align:8
+
+
+
+
+
+
+
+
+
+boss_fdogD/assets/opacity_texture_registry.c:
+	.data start:0x0004F648 end:0x0004F650 align:8
+
+
+boss_fdogD/assets/grobo_beam_settings.c:
+	.data       start:0x00092170 end:0x000925C0 align:8
+
+
+
+
+
+
+
+
+boss/flying_dog/opening_ginja_child_transform.c:
+	.data       start:0x000002C0 end:0x00007FA8 align:32
+boss_fdogD/assets/omochao_task_name.c:
+	.data start:0x00041AE0 end:0x00041B07 align:8
+
+
+
+
+
+
+
+stg17D/assets/shouko_texture_state.c:
+	.bss        start:0x00002F40 end:0x00002F44
+
+
+
+
+
+
+boss_fdogD/assets/object_fog_state.c:
+	.bss        start:0x00000790 end:0x00000794 align:8
+
+
+
+
+
+
+
+
+
+
+boss_fdogD/assets/item_growth_state.c:
+	.bss        start:0x00000E50 end:0x00000E54 align:8
+
+
+boss_fdogD/assets/omochao_actor_state.c:
+	.bss        start:0x00000E60 end:0x00000E70 align:8
+
+
+
+
+
+
+
+STAGE/boss_fdog/enemy_bullet.c:
+	.bss        start:0x00000EB8 end:0x00000EBC align:8
+	.data       start:0x00056E28 end:0x00057254 align:8
+	.text       start:0x000354E8 end:0x00036250
+	.rodata     start:0x00001190 end:0x000011D4

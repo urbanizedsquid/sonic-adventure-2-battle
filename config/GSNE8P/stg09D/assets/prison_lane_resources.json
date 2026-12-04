@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_prison_lane_resources_materials_1!.data:0x4ae5c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_prison_lane_resources_materials_1"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_materials_2!.data:0x4af54",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_prison_lane_resources_materials_2"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_materials_3!.data:0x4b04c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_prison_lane_resources_materials_3"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_object_1_model_meshes_1_indices!.data:0x4ae70",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_prison_lane_prison_lane_resources_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_object_2_model_meshes_1_indices!.data:0x4af68",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_prison_lane_prison_lane_resources_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_points_1!.data:0x4ae94",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_prison_lane_prison_lane_resources_points_1"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_points_2!.data:0x4af8c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_prison_lane_prison_lane_resources_points_2"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_vectors_1!.data:0x4aec4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_prison_lane_prison_lane_resources_vectors_1"
+    },
+    {
+      "symbol": "prison_lane_prison_lane_resources_vectors_2!.data:0x4afbc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_prison_lane_prison_lane_resources_vectors_2"
+    }
+  ]
+}

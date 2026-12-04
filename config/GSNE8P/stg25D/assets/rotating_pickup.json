@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "RotatingPickupFullOpacity!.rodata:0x13f4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_RotatingPickupFullOpacity"
+    },
+    {
+      "symbol": "RotatingPickupMinimumOpacity!.rodata:0x13f0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_RotatingPickupMinimumOpacity"
+    },
+    {
+      "symbol": "RotatingPickupZero!.rodata:0x13f8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_RotatingPickupZero"
+    }
+  ]
+}

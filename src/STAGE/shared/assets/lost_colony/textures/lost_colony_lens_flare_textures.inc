@@ -1,0 +1,9 @@
+/* Bind the Stage40 lens and particle definitions to the Lost Colony readers. */
+#define FinalChaseLensFlareTexturesTextureAnimationValues lost_colony_FinalChaseLensFlareTexturesTextureAnimationValues
+#define FinalChaseLensFlareTexturesUnsignedWordValues lost_colony_ring_seed_color
+#define RingSeedDrag lost_colony_ring_seed_drag
+#define RingSeedBounce lost_colony_ring_seed_bounce
+#define RingSeedGravity lost_colony_ring_seed_gravity
+#define FinalChaseLensFlareTexturesGcFloatPhaseInitial lost_colony_lens_flare_textures_resource_payload
+#define FinalChaseSceneTextureList_09 lost_colony_phase_particle_settings_texture_lists
+#include "src/STAGE/shared/assets/effects/lighting/lens_flare_textures_bindings.inc"

@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "BurstAngularVelocityCenter!.rodata:0x9c90",
+      "format": "asset:f32",
+      "name": "ASSET_BurstAngularVelocityCenter"
+    },
+    {
+      "symbol": "BurstDegreesToAngleUnits!.rodata:0x9c80",
+      "format": "asset:f32",
+      "name": "ASSET_BurstDegreesToAngleUnits"
+    },
+    {
+      "symbol": "BurstOscillationRange!.rodata:0x9c94",
+      "format": "asset:f32",
+      "name": "ASSET_BurstOscillationRange"
+    },
+    {
+      "symbol": "BurstRandomUnitScale!.rodata:0x9c88",
+      "format": "asset:f32",
+      "name": "ASSET_BurstRandomUnitScale"
+    },
+    {
+      "symbol": "BurstSpinCenterDegrees!.rodata:0x9c8c",
+      "format": "asset:f32",
+      "name": "ASSET_BurstSpinCenterDegrees"
+    },
+    {
+      "symbol": "BurstSpinSpreadDegrees!.rodata:0x9c84",
+      "format": "asset:f32",
+      "name": "ASSET_BurstSpinSpreadDegrees"
+    },
+    {
+      "symbol": "ef_particle_burst_dust01_text!.data:0x390138",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust01_text"
+    },
+    {
+      "symbol": "ef_particle_burst_dust02_text!.data:0x390140",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust02_text"
+    },
+    {
+      "symbol": "ef_particle_burst_dust03_text!.data:0x390148",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust03_text"
+    },
+    {
+      "symbol": "ef_particle_burst_dust04_text!.data:0x390150",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust04_text"
+    },
+    {
+      "symbol": "ef_particle_burst_dust05_text!.data:0x390158",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust05_text"
+    },
+    {
+      "symbol": "ef_particle_burst_dust06_text!.data:0x390160",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust06_text"
+    },
+    {
+      "symbol": "ef_particle_burst_dust07_text!.data:0x390168",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust07_text"
+    },
+    {
+      "symbol": "ef_particle_burst_dust08_text!.data:0x390170",
+      "format": "asset:u8:7",
+      "name": "ASSET_ef_particle_burst_dust08_text"
+    }
+  ]
+}

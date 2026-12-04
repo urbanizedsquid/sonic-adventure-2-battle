@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_model_01_polygon_commands!.data:0x20508",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_01!.data:0x20700",
+      "format": "asset:CnkDiffuseStream39",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_model_02_polygon_commands!.data:0x209cc",
+      "format": "asset:Sint16:148",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_02!.data:0x20af4",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_model_03_polygon_commands!.data:0x20c50",
+      "format": "asset:Sint16:448",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_03!.data:0x20fd0",
+      "format": "asset:CnkDiffuseStream112",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_03"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_04_model_polygon_commands!.data:0x2172c",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_04!.data:0x21808",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_04"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_model_04_polygon_commands!.data:0x219e4",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_model_04_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_05!.data:0x21a98",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_05"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_06_model_polygon_commands!.data:0x21c74",
+      "format": "asset:Sint16:152",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_06!.data:0x21da4",
+      "format": "asset:CnkDiffuseStream37",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_06"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_model_05_polygon_commands!.data:0x22050",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_model_05_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_07!.data:0x2208c",
+      "format": "asset:CnkDiffuseStream6",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_07"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_model_06_polygon_commands!.data:0x22148",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_model_06_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_land_chunk_scene_vertex_commands_08!.data:0x221ac",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_cosmic_wall_land_chunk_scene_vertex_commands_08"
+    }
+  ]
+}

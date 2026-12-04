@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CaveArrowExecutorTaskName!.data:0x28",
+      "format": "asset:u8:18",
+      "name": "ASSET_CaveArrowExecutorTaskName"
+    }
+  ]
+}

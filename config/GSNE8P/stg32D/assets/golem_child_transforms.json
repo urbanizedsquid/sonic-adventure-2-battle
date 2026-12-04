@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_golem_child_angle_records!.data:0xe81d4",
+      "format": "asset:Angle:9",
+      "name": "ASSET_shared_golem_child_angle_records"
+    },
+    {
+      "symbol": "shared_golem_child_transforms_vectors!.data:0xe8168",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_shared_golem_child_transforms_vectors"
+    }
+  ]
+}

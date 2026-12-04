@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_02_opaque_mesh_sets_display_list!.data:0x20180",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_02_opaque_mesh_sets_display_list_01!.data:0x20220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_materials_01!.data:0x20110",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_materials_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_materials_02!.data:0x20160",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_materials_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_materials_03!.data:0x207c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_materials_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_materials_04!.data:0x20814",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_materials_04"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_01_vertices!.data:0x1fc28",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_01_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_03_opaque_mesh_sets_display_list!.data:0x20820",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_03_opaque_mesh_sets_display_list_01!.data:0x20960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_model_01_polygons!.data:0x1fbb0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_model_01_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_positions_01!.data:0x1feb8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_positions_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_positions_02!.data:0x202a4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_positions_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_uvs_01!.data:0x20008",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_uvs_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_uvs_02!.data:0x2061c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_uvs_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_vectors_01!.data:0x1ff60",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_vectors_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_rotating_ginja_models_vectors_02!.data:0x20460",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_knuckles_vs_rouge_rotating_ginja_models_vectors_02"
+    }
+  ]
+}

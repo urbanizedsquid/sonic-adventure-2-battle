@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "eggmanGolemGroundDelayBaseSeconds!.data:0xec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_EC"
+    },
+    {
+      "symbol": "eggmanGolemGroundDelayPerSubprogram!.data:0xe8",
+      "format": "asset:f32",
+      "name": "ASSET_eggmanGolemGroundDelayPerSubprogram"
+    },
+    {
+      "symbol": "eggmanGolemGroundDelayReductionPerLostHealth!.data:0xe4",
+      "format": "asset:f32",
+      "name": "ASSET_eggmanGolemGroundDelayReductionPerLostHealth"
+    },
+    {
+      "symbol": "eggmanGolemImpactRingInitialOuterScale!.data:0x124",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_124"
+    },
+    {
+      "symbol": "eggmanGolemImpactRingInitialOuterGrowth!.data:0x10c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_10C"
+    },
+    {
+      "symbol": "eggmanGolemImpactRingInitialInnerScale!.data:0x120",
+      "format": "asset:f32",
+      "name": "ASSET_eggmanGolemImpactRingInitialInnerScale"
+    },
+    {
+      "symbol": "eggmanGolemImpactRingInitialInnerGrowth!.data:0x110",
+      "format": "asset:f32",
+      "name": "ASSET_eggmanGolemImpactRingInitialInnerGrowth"
+    },
+    {
+      "symbol": "eggmanGolemImpactRingVerticalGrowthDivisor!.data:0x12c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_12C"
+    },
+    {
+      "symbol": "eggmanGolemImpactRingHorizontalGrowthDivisor!.data:0x128",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_128"
+    },
+    {
+      "symbol": "eggmanGolemAttackIdleBounceAmplitude!.data:0x154",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_154"
+    },
+    {
+      "symbol": "eggmanGolemAttackWarningBounceAmplitude!.data:0x158",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_158"
+    },
+    {
+      "symbol": "eggmanGolemBodyBounceInitialSpeed!.data:0x14c",
+      "format": "asset:f32",
+      "name": "ASSET_eggmanGolemBodyBounceInitialSpeed"
+    },
+    {
+      "symbol": "eggmanGolemAttackIntervalBaseSeconds!.data:0xe0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_E0"
+    },
+    {
+      "symbol": "eggmanGolemAttackIntervalPerSubprogram!.data:0xdc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_DC"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_float_one!.data:0xd8",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_eggman_shockwave_float_one"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_parameters!.rodata:0xb8",
+      "format": "asset:float:2",
+      "name": "ASSET_egg_golem_eggman_shockwave_parameters"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_1!.data:0x114",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_10!.data:0x148",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_10"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_11!.data:0x150",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_11"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_2!.data:0x118",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_3!.data:0x11c",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_3"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_4!.data:0x130",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_4"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_5!.data:0x134",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_5"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_6!.data:0x138",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_6"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_7!.data:0x13c",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_7"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_8!.data:0x140",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_8"
+    },
+    {
+      "symbol": "egg_golem_eggman_shockwave_signed_words_9!.data:0x144",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_eggman_shockwave_signed_words_9"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pDashPadDepthLimit!.rodata:0x588",
+      "format": "asset:f32",
+      "name": "ASSET_PyramidCave2pDashPadDepthLimit"
+    },
+    {
+      "symbol": "PyramidCave2pSceneFloatConstant_02!.rodata:0x598",
+      "format": "asset:f32",
+      "name": "ASSET_PyramidCave2pSceneFloatConstant_02"
+    },
+    {
+      "symbol": "PyramidCave2pSceneFloatConstant_03!.rodata:0x59c",
+      "format": "asset:f32",
+      "name": "ASSET_PyramidCave2pSceneFloatConstant_03"
+    },
+    {
+      "symbol": "PyramidCave2pSceneVectors_03!.rodata:0x58c",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_PyramidCave2pSceneVectors_03"
+    },
+    {
+      "symbol": "PyramidCave2pSceneFloatValues_03!.rodata:0x5a0",
+      "format": "asset:float:2",
+      "name": "ASSET_PyramidCave2pSceneFloatValues_03"
+    }
+  ]
+}

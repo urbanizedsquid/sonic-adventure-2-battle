@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1DefenseEffectsTextureAnimation!.rodata:0x114",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_BossLast1DefenseEffectsTextureAnimation"
+    },
+    {
+      "symbol": "BossLast1DefenseEffectsVectors!.rodata:0x168",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1DefenseEffectsVectors"
+    },
+    {
+      "symbol": "BossLast1MaterialPulseFloatValues_01!.rodata:0xe8",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1MaterialPulseFloatValues_01"
+    },
+    {
+      "symbol": "BossLast1MaterialPulseFloatValues_02!.rodata:0xec",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1MaterialPulseFloatValues_02"
+    },
+    {
+      "symbol": "biolizardDefensePulsePhaseStep!.rodata:0xf0",
+      "format": "asset:float:1",
+      "name": "ASSET_biolizardDefensePulsePhaseStep"
+    },
+    {
+      "symbol": "biolizardDefensePulsePhasePeriod!.rodata:0xf4",
+      "format": "asset:float:1",
+      "name": "ASSET_biolizardDefensePulsePhasePeriod"
+    }
+  ]
+}

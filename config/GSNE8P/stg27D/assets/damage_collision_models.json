@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_damage_collision_models_collision_shapes_1!.data:0x5c7e0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_lost_colony_damage_collision_models_collision_shapes_1"
+    },
+    {
+      "symbol": "lost_colony_damage_collision_models_collision_shapes_2!.data:0x5c810",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_lost_colony_damage_collision_models_collision_shapes_2"
+    }
+  ]
+}

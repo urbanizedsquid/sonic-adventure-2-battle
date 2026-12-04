@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "CatalogBounceAcceleration!.data:0x78b34",
+      "format": "asset:f32",
+      "name": "ASSET_CatalogBounceAcceleration"
+    },
+    {
+      "symbol": "CatalogFragmentLift!.data:0x78b40",
+      "format": "asset:f32",
+      "name": "ASSET_CatalogFragmentLift"
+    },
+    {
+      "symbol": "CatalogFragmentSpin!.data:0x78b48",
+      "format": "asset:f32",
+      "name": "ASSET_CatalogFragmentSpin"
+    },
+    {
+      "symbol": "CatalogFragmentSpread!.data:0x78b44",
+      "format": "asset:f32",
+      "name": "ASSET_CatalogFragmentSpread"
+    },
+    {
+      "symbol": "CatalogFrameLimit!.data:0x78b3c",
+      "format": "asset:s32",
+      "name": "ASSET_CatalogFrameLimit"
+    },
+    {
+      "symbol": "CatalogTiltScale!.data:0x78b38",
+      "format": "asset:f32",
+      "name": "ASSET_CatalogTiltScale"
+    },
+    {
+      "symbol": "mission_street_wind_sound_trigger_probability!.data:0x78b5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_78B5C"
+    },
+    {
+      "symbol": "mission_street_pitch_distance_limit!.data:0x78b58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_78B58"
+    },
+    {
+      "symbol": "CatalogGlowPosition!.data:0x78b4c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_CatalogGlowPosition"
+    }
+  ]
+}

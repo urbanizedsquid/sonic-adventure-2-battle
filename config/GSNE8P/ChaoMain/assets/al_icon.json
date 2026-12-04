@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ChaoIconAppearance!.data:0x2d08",
+      "format": "asset:Fields_R_A181_s32_A6_A6_A3_u8_A6_A6_A3_u8_A6_A6_A3_u8_E",
+      "name": "ASSET_ChaoIconAppearance"
+    },
+    {
+      "symbol": "FireTexFrameCount!.data:0x3158",
+      "format": "asset:u16",
+      "name": "ASSET_FireTexFrameCount"
+    }
+  ]
+}

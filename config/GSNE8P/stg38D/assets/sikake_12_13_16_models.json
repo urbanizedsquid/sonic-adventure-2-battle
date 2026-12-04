@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_sikake_prop_models_positions!.data:0xd3cf0",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_cannons_core_eggman_sikake_prop_models_positions"
+    },
+    {
+      "symbol": "cannons_core_knuckles_sikake_12_13_16_models_polygons_03!.data:0xd3c20",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_knuckles_sikake_12_13_16_models_polygons_03"
+    },
+    {
+      "symbol": "rotating_pickup_unsigned_word!.data:0xd3c54",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_rotating_pickup_unsigned_word"
+    },
+    {
+      "symbol": "cannons_core_knuckles_sikake_12_13_16_models_polygons_01!.data:0xd26ac",
+      "format": "asset:Sint16:520",
+      "name": "ASSET_cannons_core_knuckles_sikake_12_13_16_models_polygons_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_sikake_12_13_16_models_polygons_02!.data:0xd2ff8",
+      "format": "asset:Sint16:648",
+      "name": "ASSET_cannons_core_knuckles_sikake_12_13_16_models_polygons_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_sikake_12_13_16_models_vertices_01!.data:0xd2abc",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_cannons_core_knuckles_sikake_12_13_16_models_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_sikake_12_13_16_models_vertices_02!.data:0xd3508",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_cannons_core_knuckles_sikake_12_13_16_models_vertices_02"
+    }
+  ]
+}

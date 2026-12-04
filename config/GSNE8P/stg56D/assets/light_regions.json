@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_omochao_ribbon_settings_signed_word!.data:0x3c4a0",
+      "format": "asset:s32",
+      "name": "ASSET_eternal_engine_2p_omochao_ribbon_settings_signed_word"
+    },
+    {
+      "symbol": "eternal_engine_2p_omochao_ribbon_settings_positions_01!.data:0x3c488",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_2p_omochao_ribbon_settings_positions_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_omochao_ribbon_settings_positions_02!.data:0x3c494",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_2p_omochao_ribbon_settings_positions_02"
+    }
+  ]
+}

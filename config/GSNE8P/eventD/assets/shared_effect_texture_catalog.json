@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "event_shared_effect_texture_catalog_efftex_common_name!.data:0xe18",
+      "format": "asset:u8:14",
+      "name": "ASSET_event_shared_effect_texture_catalog_efftex_common_name"
+    }
+  ]
+}

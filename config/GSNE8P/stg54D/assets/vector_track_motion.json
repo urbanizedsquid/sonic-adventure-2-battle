@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_vector_track_motion_collision_shapes!.data:0x178a6c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_pyramid_cave_2p_vector_track_motion_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vector_track_motion_angle_keys!.data:0x178a00",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_vector_track_motion_angle_keys"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vector_track_motion_vectors_01!.data:0x177bc0",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_pyramid_cave_2p_vector_track_motion_vectors_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vector_track_motion_vectors_02!.data:0x178064",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_pyramid_cave_2p_vector_track_motion_vectors_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_vector_track_motion_vectors_03!.data:0x178508",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_pyramid_cave_2p_vector_track_motion_vectors_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_01!.data:0x177780",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_02!.data:0x1777a0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_03!.data:0x1777fc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_04!.data:0x17781c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_05!.data:0x177878",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_float_keys_01!.data:0x1778a8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_float_keys_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_06!.data:0x1778d8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_06"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_float_keys_02!.data:0x177908",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_float_keys_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_07!.data:0x177938",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_07"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_float_keys_03!.data:0x177968",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_float_keys_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_08!.data:0x1779ec",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_08"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_float_keys_04!.data:0x177a2c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_float_keys_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_09!.data:0x177a6c",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_09"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_float_keys_05!.data:0x177aac",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_float_keys_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_angle_keys_10!.data:0x177aec",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_angle_keys_10"
+    },
+    {
+      "symbol": "pyramid_cave_2p_motion_sequences_4_float_keys_06!.data:0x177b2c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_pyramid_cave_2p_motion_sequences_4_float_keys_06"
+    }
+  ]
+}

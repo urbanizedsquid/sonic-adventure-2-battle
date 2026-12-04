@@ -1,0 +1,1120 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+STAGE/stg26_eggquater/falling_particle.c:
+	.data       start:0x0009A8B8 end:0x0009AE60 align:8
+	.text       start:0x00016A40 end:0x00016C9C
+	.rodata     start:0x000006B0 end:0x000006D8
+
+
+stg26D/assets/expanding_projectile_resources.c:
+	.data       start:0x000E3E80 end:0x000E444B align:8
+
+
+
+
+
+
+
+
+stg26D/assets/ground_monitor_reward_models.c:
+	.data       start:0x000AB940 end:0x000AD390 align:32
+
+
+
+stg26D/assets/sikake_18_19_models.c:
+	.data       start:0x00098C40 end:0x00099A58 align:32
+
+
+stg26D/assets/mechanical_fixture_models_and_motion.c:
+	.data       start:0x0006E820 end:0x0006FB1C align:8
+
+
+stg26D/assets/sikake_25_chunk_model.c:
+	.data       start:0x000DB5E0 end:0x000DEE94 align:32
+
+stg26D/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x0009C260 end:0x0009DB9D align:32
+
+
+stg26D/assets/water_ripple_model.c:
+	.data       start:0x0009BB00 end:0x0009C207 align:8
+
+
+
+
+
+
+
+
+stg26D/assets/ninja_vertex_assets.c:
+	.data       start:0x000E9E88 end:0x000F067E align:8
+
+
+
+
+
+
+STAGE/stg26_eggquater/mizugomi.c:
+	.data       start:0x00000648 end:0x000006A0 align:8
+	.text       start:0x000004AC end:0x00000D30
+	.rodata     start:0x00000008 end:0x00000030
+
+
+
+
+
+
+stg26D/assets/scene_geometry.c:
+	.data start:0x000006A0 end:0x0004C7E4 align:32
+
+
+
+
+stg26D/assets/triangle_models.c:
+	.data start:0x0004C800 end:0x0004CE24 align:32
+
+
+
+STAGE/stg26_eggquater/object_eye.c:
+	.data       start:0x000537B8 end:0x000542EC align:8
+	.text       start:0x000016F8 end:0x000024B8
+	.rodata     start:0x00000068 end:0x000000A0
+	.bss        start:0x00000008 end:0x000000A8 align:8
+
+
+stg26D/assets/mechanical_surface_model.c:
+	.data start:0x000542F0 end:0x000545D8 align:8
+
+
+stg26D/assets/firemouth_models.c:
+	.data start:0x000545E0 end:0x000569CC align:32
+
+stg26D/assets/firepot_models.c:
+	.data       start:0x000569E0 end:0x0005A7BE align:32
+
+
+
+stg26D/assets/small_pot_model.c:
+	.data start:0x0005C0D0 end:0x0005C9C4 align:8
+
+stg26D/assets/obj11_12_models.c:
+	.data start:0x0005C9E0 end:0x0005D7EC align:32
+
+
+
+
+
+
+OBJECT/stg26D/assets/fog_rader_exec_task.c:
+	.data       start:0x00061398 end:0x00066525 align:8
+
+
+
+
+stg26D/assets/snake_firepot_models.c:
+	.data       start:0x00067A60 end:0x0006E81E align:32
+
+
+
+stg26D/assets/storage_prop_models.c:
+	.data       start:0x0006FB20 end:0x00071670 align:32
+
+
+stg26D/assets/torch_shadow_models.c:
+	.data start:0x00071680 end:0x00072438 align:32
+
+
+
+
+stg26D/assets/wall_paint_models.c:
+	.data       start:0x00078020 end:0x0008A078 align:32
+
+
+
+
+
+stg26D/assets/barrier_and_emerald_resources.c:
+	.data       start:0x0008A180 end:0x00097C6E align:8
+
+
+
+
+
+stg26D/assets/sikake_46_47_models.c:
+	.data start:0x00097C80 end:0x00097F7C align:32
+
+stg26D/assets/sikake_20_21_models.c:
+	.data       start:0x00097F80 end:0x00098C28 align:32
+
+stg26D/assets/task_light_file_strings.c:
+	.data       start:0x00099A58 end:0x00099A70
+
+stg26D/assets/contact_and_footstep_settings.c:
+	.data       start:0x00099A70 end:0x00099A98 align:8
+
+
+
+
+
+
+
+OBJECT/stg26D/assets/splash_texture_names.c:
+	.data       start:0x0009A880 end:0x0009A8B1
+
+
+
+
+
+
+stg26D/assets/explosion_textures.c:
+	.data start:0x0009AE60 end:0x0009AF08 align:8
+
+
+stg26D/assets/item_icon_textures.c:
+	.data start:0x0009AFE0 end:0x0009B1A3 align:8
+
+
+
+
+
+stg26D/assets/glint_textures.c:
+	.data start:0x0009B1A8 end:0x0009B200 align:8
+
+
+
+stg26D/assets/lens_texture_names.c:
+	.data start:0x0009B260 end:0x0009B308 align:8
+
+stg26D/assets/ring_group_textures.c:
+	.data       start:0x0009B4C0 end:0x0009B568
+
+stg26D/assets/rocket_thrust_textures.c:
+	.data start:0x0009B5D8 end:0x0009B6C0 align:8
+
+stg26D/assets/snow_textures.c:
+	.data start:0x0009B790 end:0x0009B838 align:8
+
+
+
+
+STAGE/stg26_eggquater/randomized_particle.c:
+	.data       start:0x0009B900 end:0x0009BA20 align:8
+	.text       start:0x0001AF98 end:0x0001B3BC
+	.rodata     start:0x000008B8 end:0x000008E4
+
+
+
+
+
+
+stg26D/assets/diffuse_surface_model.c:
+	.data       start:0x0009DBA0 end:0x0009DF40 align:8
+
+stg26D/assets/mobile_land_models.c:
+	.data       start:0x0009DF40 end:0x0009E8C8
+
+
+stg26D/assets/bunchin_models.c:
+	.data start:0x0009E8E0 end:0x0009FC74 align:32
+
+
+
+
+
+stg26D/assets/chao_pipe_models.c:
+	.data       start:0x000A0520 end:0x000A0FA0
+
+stg26D/assets/sikake_38_39_models.c:
+	.data       start:0x000A1000 end:0x000A27E8 align:32
+
+
+
+
+STAGE/stg26_eggquater/chunk_prop.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+	.data       start:0x00000000 end:0x00000558
+
+STAGE/stg26_eggquater/global_light_volume.c:
+	.text       start:0x00000160 end:0x000004AC
+	.data       start:0x00000558 end:0x00000641 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+
+STAGE/stg26_eggquater/pulsing_model_variant.c:
+	.text       start:0x00000D38 end:0x000010F4
+	.rodata     start:0x00000030 end:0x00000058
+
+STAGE/stg26_eggquater/o_nocolskull.c:
+	.text       start:0x000010F4 end:0x00001150
+
+STAGE/stg26_eggquater/o_coffin.c:
+	.text       start:0x00001150 end:0x000016F8
+	.rodata     start:0x00000058 end:0x00000068
+	.data start:0x0004CE40 end:0x000537B4 align:32
+
+
+
+
+STAGE/stg26_eggquater/o_fan.c:
+	.text       start:0x000024B8 end:0x00002570
+	.text       start:0x00002570 end:0x00002668
+	.rodata     start:0x000000A0 end:0x000000B8
+
+
+
+STAGE/stg26/firemouth.c:
+	.text       start:0x00002668 end:0x00002E7C
+	.rodata     start:0x000000B8 end:0x000000E8
+
+STAGE/stg26_eggquater/animated_collision_model.c:
+	.text       start:0x00002E7C end:0x00003648
+	.text       start:0x00003648 end:0x00003AC8
+	.rodata     start:0x000000E8 end:0x0000010C
+
+
+
+
+
+STAGE/stg26_eggquater/mechanical_prop.c:
+	.text       start:0x00003C30 end:0x00003DE0
+	.bss        start:0x000000C8 end:0x000000CC align:8
+	.data       start:0x0005A7C0 end:0x0005C0D0 align:8
+
+
+
+
+STAGE/stg26_eggquater/region_vertices.c:
+	.text       start:0x000046E8 end:0x00004CF0
+	.rodata     start:0x00000130 end:0x000001A0
+
+STAGE/stg26_eggquater/o_noren.c:
+	.text       start:0x00004CF0 end:0x000050C4
+	.rodata     start:0x000001A0 end:0x000001A8
+	.bss        start:0x000000D0 end:0x000000D4 align:8
+	.data start:0x0005D7F0 end:0x0005F7C4 align:8
+
+
+
+
+STAGE/stg26_eggquater/o_propeller2.c:
+	.text       start:0x000050C4 end:0x0000544C
+	.rodata     start:0x000001A8 end:0x000001B0
+	.bss        start:0x000000D8 end:0x000000DC align:8
+	.data start:0x0005F7C8 end:0x00061398 align:8
+
+
+STAGE/stg26_egg_quarters/create_patrol_robot.c:
+	.bss        start:0x000000E0 end:0x00000318 align:8
+	.text       start:0x0000544C end:0x00008668
+	.rodata     start:0x000001B0 end:0x00000234
+
+
+STAGE/stg26_eggquater/o_shaft.c:
+	.text       start:0x00008668 end:0x0000889C
+	.rodata     start:0x00000238 end:0x00000248
+
+STAGE/stg26_eggquater/snakepot.c:
+	.text       start:0x0000889C end:0x000093EC
+	.rodata     start:0x00000248 end:0x00000270
+	.bss        start:0x00000318 end:0x0000031C align:8
+
+STAGE/stg26_eggquater/o_spinner.c:
+	.text       start:0x000093EC end:0x00009620
+	.rodata     start:0x00000270 end:0x00000280
+
+STAGE/stg26_eggquater/o_store.c:
+	.text       start:0x00009620 end:0x00009954
+	.rodata     start:0x00000280 end:0x00000288
+
+STAGE/stg26/firepot.c:
+	.text       start:0x00009954 end:0x0000A00C
+	.rodata     start:0x00000288 end:0x000002B0
+
+STAGE/stg26_eggquater/o_torch.c:
+	.text       start:0x0000A00C end:0x0000A59C
+	.rodata     start:0x000002B0 end:0x000002D0
+	.bss        start:0x00000320 end:0x00000324 align:8
+
+
+STAGE/stg26_eggquater/o_treasure.c:
+	.text        start:0x0000A59C end:0x0000AB30
+	.rodata      start:0x000002D0 end:0x000002E8
+	.data       start:0x000735A0 end:0x00078020 align:32
+
+STAGE/stg26_eggquater/scaled_model_variant.c:
+	.text       start:0x0000AB30 end:0x0000AD14
+	.rodata     start:0x000002E8 end:0x000002F0
+
+STAGE/stg26_eggquater/warp_collision.c:
+	.text       start:0x0000AD14 end:0x0000AF7C
+
+STAGE/stg26_eggquater/player_motion_shutdown.c:
+	.text       start:0x0000AF7C end:0x0000B154
+	.data       start:0x0008A078 end:0x0008A0F0 align:8
+
+common/stage_entry.c:
+	.text       start:0x0000B154 end:0x0000B180
+
+STAGE/stg26_eggquater/stage.c:
+	.rodata     start:0x000002F0 end:0x000003C0 align:8
+	.text       start:0x0000B180 end:0x0000CD28
+	.bss        start:0x00000328 end:0x00000574
+	.data       start:0x00097C70 end:0x00097C7C align:8
+
+STAGE/stg26_eggquater/falling_placement.c:
+	.text       start:0x0000CD28 end:0x0000D0CC
+	.rodata     start:0x000003C0 end:0x000003E8
+
+STAGE/stg26_eggquater/iron_container_direct.c:
+	.text       start:0x0000D0CC end:0x0000DADC
+	.rodata     start:0x000003E8 end:0x00000430
+
+STAGE/stg26_egg_quarters/o_contwood.c:
+	.text       start:0x0000DADC end:0x0000E640
+	.rodata     start:0x00000430 end:0x00000488
+
+stg26D/assets/capture_registry_storage.c:
+	.bss        start:0x00000580 end:0x00000988 align:8
+
+STAGE/stg26_eggquater/task_light.c:
+	.text       start:0x0000E640 end:0x0000F860
+	.rodata     start:0x00000488 end:0x000004B0
+	.bss        start:0x00000578 end:0x0000057C align:8
+
+
+
+common/contact_capture_trail.c:
+	.text       start:0x0000FBE0 end:0x00013A4C
+	.rodata     start:0x000004B0 end:0x0000059C
+
+STAGE/stg26_eggquater/region_query.c:
+	.text       start:0x00013A4C end:0x00013B78
+	.rodata     start:0x000005A0 end:0x000005AC
+	.bss        start:0x00000988 end:0x0000098C align:8
+
+STAGE/stg26/footstep_sound.c:
+	.text       start:0x00013B78 end:0x00013F0C
+	.rodata     start:0x000005B0 end:0x000005B8
+
+STAGE/stg26_egg_quarters/big_splash.c:
+	.rodata      start:0x000005B8 end:0x00000640
+	.data        start:0x00099A98 end:0x0009A87F align:8
+	.bss         start:0x00000998 end:0x0000099C align:8
+	.text        start:0x00013F0C end:0x00013FDC
+	.text        start:0x00013FDC end:0x00014A3C
+
+STAGE/stg26_eggquater/scaled_effect_model.c:
+	.text       start:0x00014A3C end:0x00014B04
+	.rodata     start:0x00000640 end:0x00000648
+
+STAGE/stg26_eggquater/ef_crash3d.c:
+	.text       start:0x00014B04 end:0x00016A40
+	.rodata     start:0x00000648 end:0x000006AC
+	.bss        start:0x000009A0 end:0x000009A8 align:8
+
+
+STAGE/stg26_eggquater/flash_effect.c:
+	.text       start:0x00016C9C end:0x000172F8
+	.rodata     start:0x000006D8 end:0x00000710
+	.data       start:0x0009AF08 end:0x0009AF4D align:8
+
+common/item_icons.c:
+	.text       start:0x000172F8 end:0x00017D6C
+	.rodata     start:0x00000710 end:0x00000758
+
+common/spark_particle.c:
+	.text       start:0x00017D6C end:0x00018078
+	.rodata     start:0x00000758 end:0x00000780
+
+STAGE/stg26_eggquater/stage_fog.c:
+	.text       start:0x00018078 end:0x000182D4
+	.rodata     start:0x00000780 end:0x00000790
+	.bss        start:0x000009A8 end:0x000009AC align:8
+
+STAGE/stg26_eggquater/ring_seed_effect.c:
+	.text       start:0x000182D4 end:0x0001897C
+	.rodata     start:0x00000790 end:0x000007AC
+	.data       start:0x0009B308 end:0x0009B320 align:8
+	.bss        start:0x000009B0 end:0x000009B8 align:8
+
+
+
+STAGE/stg26_egg_quarters/flutter_particle.c:
+	.text       start:0x0001897C end:0x00019234
+	.rodata     start:0x000007B0 end:0x000007F8
+
+
+STAGE/stg26_eggquater/collision_volume.c:
+	.text       start:0x00019234 end:0x000195D8
+	.rodata     start:0x000007F8 end:0x00000800
+	.data       start:0x0009B3D0 end:0x0009B4C0 align:8
+
+STAGE/stg26_eggquater/sine_particle.c:
+	.text       start:0x000195D8 end:0x00019C40
+	.rodata     start:0x00000800 end:0x00000834
+	.data       start:0x0009B568 end:0x0009B5D8
+
+STAGE/stg26_eggquater/drift_particle.c:
+	.text       start:0x00019C40 end:0x0001A410
+	.rodata     start:0x00000838 end:0x00000874
+	.data       start:0x0009B6C0 end:0x0009B730 align:8
+
+STAGE/stg26_eggquater/collision_marker.c:
+	.text       start:0x0001A410 end:0x0001A580
+	.data       start:0x0009B730 end:0x0009B790 align:8
+
+STAGE/stg26_eggquater/snow_particle.c:
+	.text       start:0x0001A580 end:0x0001AF98
+	.rodata     start:0x00000878 end:0x000008B8
+	.data       start:0x0009B838 end:0x0009B8E4
+
+
+STAGE/stg26_eggquater/six_point_particle.c:
+	.text       start:0x0001B3BC end:0x0001BBC4
+	.rodata     start:0x000008E8 end:0x0000090C
+	.data       start:0x0009BA20 end:0x0009BA58 align:8
+	.bss        start:0x000009B8 end:0x000009C4 align:8
+
+STAGE/stg26_eggquater/ef_tsuchi.c:
+	.text       start:0x0001BBC4 end:0x0001BD80
+	.rodata     start:0x00000910 end:0x00000938
+	.data       start:0x0009BA58 end:0x0009BAEC align:8
+
+common/expanding_effect.c:
+	.text       start:0x0001BD80 end:0x0001C07C
+	.rodata     start:0x00000938 end:0x00000958
+
+STAGE/stg26_eggquater/wphole.c:
+	.text       start:0x0001C07C end:0x0001D0BC
+	.rodata     start:0x00000958 end:0x000009A8
+	.data       start:0x0009C208 end:0x0009C240 align:8
+
+STAGE/stg26_eggquater/stage_message_files.c:
+	.text       start:0x0001D0BC end:0x0001D3FC
+	.data       start:0x0009C240 end:0x0009C24D align:8
+
+
+
+STAGE/stg26_eggquater/launch_platform.c:
+	.text       start:0x0001D3FC end:0x0001DDBC
+	.text       start:0x0001DDBC end:0x0001E240
+	.rodata     start:0x000009A8 end:0x00000A04
+	.bss        start:0x000009C8 end:0x000009CC align:8
+	.text       start:0x0001E240 end:0x0001E43C
+
+
+
+STAGE/shared/bunchin.c:
+	.text       start:0x0001E43C end:0x0001F898
+	.rodata     start:0x00000A08 end:0x00000A4C
+	.bss        start:0x000009D0 end:0x000009D4 align:8
+
+STAGE/stg26_eggquater/chao_key.c:
+	.text       start:0x0001F898 end:0x00020358
+	.rodata     start:0x00000A50 end:0x00000A9C
+	.bss        start:0x000009D8 end:0x000009DC align:8
+	.data       start:0x0009FC78 end:0x000A0520 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00020358 end:0x0002070C
+	.rodata     start:0x00000AA0 end:0x00000AC0
+
+STAGE/stg26_eggquater/o_container_chao.c:
+	.text       start:0x0002070C end:0x0002107C
+	.rodata     start:0x00000AC0 end:0x00000B08
+	.bss        start:0x000009E0 end:0x000009E4 align:8
+
+common/ring_placement.c:
+	.text       start:0x0002107C end:0x000219CC
+	.rodata     start:0x00000B08 end:0x00000B1C
+
+
+common/placement_target.c:
+	.text       start:0x000223D0 end:0x00022DF4
+	.rodata     start:0x00000B40 end:0x00000B60
+
+
+
+STAGE/stg26_eggquater/particle_emitter.c:
+	.text       start:0x00022DF4 end:0x000237C8
+	.rodata     start:0x00000B60 end:0x00000B90
+	.data       start:0x000A2840 end:0x000A28BC align:8
+
+stg26D/assets/sikake_09_models.c:
+	.data       start:0x000A28C0 end:0x000A3704 align:8
+
+
+
+
+
+
+
+
+stg26D/assets/hint_box_fallback_message.c:
+	.data       start:0x000A9EA8 end:0x000A9EE0 align:8
+
+
+STAGE/stg26_eggquater/item_monitor.c:
+	.text       start:0x0002A730 end:0x0002B2AC
+	.text       start:0x0002B2AC end:0x0002B3D8
+	.data       start:0x000AD390 end:0x000AD3B8
+	.rodata     start:0x00000CE0 end:0x00000D1C
+
+STAGE/stg26_egg_quarters/floating_reward_with_grants.c:
+	.text       start:0x0002B3D8 end:0x0002C0A8
+	.data start:0x000AD3B8 end:0x000ADD10 align:8
+	.rodata     start:0x00000D20 end:0x00000D64
+
+
+
+
+stg26D/assets/sikake_22_31_32_models.c:
+	.data       start:0x000ADD20 end:0x000AED9D align:32
+
+
+
+
+
+
+
+stg26D/assets/upgrade_item_models.c:
+	.data start:0x000B2160 end:0x000C625E align:8
+
+STAGE/stg26_eggquater/upgrade_item.c:
+	.data       start:0x000C6260 end:0x000C6818 align:8
+	.text       start:0x000305B8 end:0x00032708
+	.rodata     start:0x00000E78 end:0x00000EE8
+	.bss        start:0x00001060 end:0x00001068 align:8
+
+
+
+
+STAGE/stg26/emerald.c:
+	.text       start:0x000237C8 end:0x000269B8
+	.text       start:0x000269B8 end:0x00026C18
+	.rodata     start:0x00000B90 end:0x00000BF8
+	.bss        start:0x00001038 end:0x0000103C align:8
+
+
+STAGE/stg26_eggquater/goal_ring.c:
+	.text       start:0x00026C18 end:0x00027F34
+	.rodata     start:0x00000BF8 end:0x00000C50
+	.bss        start:0x00001040 end:0x00001044
+	.data       start:0x000A3708 end:0x000A9000 align:8
+
+
+
+common/message_file_cache.c:
+	.text       start:0x00027F34 end:0x00027FFC
+
+STAGE/stg26_eggquater/hint_box.c:
+	.text       start:0x00027FFC end:0x00028A1C
+	.rodata     start:0x00000C50 end:0x00000C7C
+	.data start:0x000A9000 end:0x000A9EA8 align:8
+
+STAGE/stg26_egg_quarters/rotating_platform_local_state.c:
+	.text       start:0x00028A1C end:0x00029588
+	.rodata     start:0x00000C80 end:0x00000CA8
+	.data       start:0x000A9EE0 end:0x000AB92C align:8
+	.bss        start:0x00001050 end:0x00001054 align:8
+
+STAGE/stg26_eggquater/ground_item_controller.c:
+	.text       start:0x00029588 end:0x0002A730
+	.rodata     start:0x00000CA8 end:0x00000CE0
+	.bss        start:0x00001058 end:0x0000105C align:8
+
+
+
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x0002C0A8 end:0x0002CA5C
+	.rodata     start:0x00000D68 end:0x00000DB4
+
+STAGE/stg26_eggquater/kd_door.c:
+	.text       start:0x0002CA5C end:0x0002D478
+	.rodata     start:0x00000DB8 end:0x00000DF0
+
+stg26D/conditional_item.c:
+	.text       start:0x0002D478 end:0x0002D690
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002D690 end:0x0002E604
+	.rodata     start:0x00000DF0 end:0x00000E20
+
+common/conditional_spring.c:
+	.text       start:0x0002E604 end:0x0002E938
+
+STAGE/stg26_eggquater/kd_warp_hole.c:
+	.text       start:0x0002E938 end:0x0002FB54
+	.rodata     start:0x00000E20 end:0x00000E48
+
+OBJECT/shared/stage_interaction_with_model_bank/stage_interaction.c:
+	.text       start:0x0002FB54 end:0x000305B8
+	.rodata     start:0x00000E48 end:0x00000E78
+	.data       start:0x000AEE00 end:0x000B1DF0 align:32
+
+
+STAGE/stg26_egg_quarters/omochao_dialogue_and_ribbon_collision.c:
+	.text       start:0x00032708 end:0x00032E20
+	.text       start:0x00032E20 end:0x0003722C
+	.rodata     start:0x00000EE8 end:0x00000FCC
+	.data       start:0x000C6820 end:0x000CB6A4 align:32
+
+stg26D/assets/sikake_17_models.c:
+	.data       start:0x000CB6C0 end:0x000CDB60 align:32
+
+STAGE/stg26_eggquater/fragment_collapse.c:
+	.text       start:0x0003722C end:0x00037CF8
+	.rodata     start:0x00000FD0 end:0x00001018
+	.bss        start:0x00001078 end:0x00001080 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x00037D54 end:0x0003A720
+	.rodata     start:0x00001018 end:0x000010B8
+	.data       start:0x000CDB60 end:0x000CF3E0
+	.bss        start:0x00001080 end:0x00001090
+
+
+STAGE/stg26_egg_quarters/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0003A720 end:0x0003C384
+	.rodata     start:0x000010B8 end:0x00001150
+	.data       start:0x000CF3E0 end:0x000D30AC align:32
+
+
+
+
+stg26D/assets/rotating_pickup_models.c:
+	.data       start:0x000D83A0 end:0x000DB548 align:32
+
+stg26D/assets/dust_textures.c:
+	.data start:0x000DEEA0 end:0x000DEF40 align:8
+
+
+
+
+
+STAGE/stg26_egg_quarters/switch_movable.c:
+	.text       start:0x0003C384 end:0x0003E034
+	.rodata     start:0x00001150 end:0x000011E0
+	.data start:0x000D30C0 end:0x000D6040 align:32
+
+STAGE/stg26_eggquater/savepoint.c:
+	.text       start:0x0003E034 end:0x0003F0C4
+	.rodata     start:0x000011E0 end:0x00001214
+	.data       start:0x000D6040 end:0x000D839C
+	.bss        start:0x00001090 end:0x00001094 align:8
+
+STAGE/shared/hint_monitor.c:
+	.text       start:0x0003F0C4 end:0x0003F728
+	.text       start:0x0003F728 end:0x00040D58
+	.rodata     start:0x00001218 end:0x00001268
+
+STAGE/stg26_eggquater/proximity_reward.c:
+	.text       start:0x00040D58 end:0x00041754
+	.rodata     start:0x00001268 end:0x00001294
+	.data       start:0x000DB580 end:0x000DB5D8 align:8
+
+
+STAGE/stg26_eggquater/oscillating_spring.c:
+	.text       start:0x00041754 end:0x00042584
+	.rodata     start:0x00001298 end:0x000012F8
+
+common/qfabsf.c:
+	.text       start:0x00042584 end:0x000425A4
+
+STAGE/stg26/o_skull.c:
+	.text       start:0x000425A4 end:0x00042F48
+	.rodata     start:0x000012F8 end:0x00001338
+
+stg26D/soap_switch.c:
+	.text       start:0x00042F48 end:0x00043134
+
+OBJECT/o_spring.c:
+	.text       start:0x00043134 end:0x00044258
+	.rodata     start:0x00001338 end:0x00001394
+	.bss        start:0x000010A8 end:0x000010AC
+
+STAGE/stg26/smoke_effect.c:
+	.text       start:0x00044258 end:0x00046010
+	.rodata     start:0x00001398 end:0x0000142C
+	.data       start:0x000DEF40 end:0x000DF0A6 align:8
+
+
+
+
+
+STAGE/stg26_eggquater/bouncing_switch.c:
+	.text       start:0x00046010 end:0x000460A4
+	.text       start:0x000460A4 end:0x0004611C
+	.text       start:0x0004611C end:0x00047854
+	.rodata     start:0x00001430 end:0x000014B8
+
+STAGE/stg26_eggquater/spring_player_platform.c:
+	.text       start:0x00047854 end:0x00048D9C
+	.rodata     start:0x000014B8 end:0x00001518
+	.data       start:0x000E0100 end:0x000E1DEC align:32
+	.bss        start:0x000010B0 end:0x000010B4 align:8
+
+
+
+
+
+
+STAGE/shared/player_reward_trigger.c:
+	.text       start:0x00048D9C end:0x00049050
+	.text       start:0x00049050 end:0x00049054
+	.rodata     start:0x00001518 end:0x00001520
+
+
+STAGE/stg26_eggquater/streak_with_task_name.c:
+	.text       start:0x00049054 end:0x00049608
+	.rodata     start:0x00001520 end:0x00001548
+	.data       start:0x000E1DF0 end:0x000E1DFD align:8
+
+
+STAGE/stg26_eggquater/enemy_bomb.c:
+	.text       start:0x00049608 end:0x0004B084
+	.rodata     start:0x00001548 end:0x000015DC
+	.data       start:0x000E1E00 end:0x000E2CFF align:8
+	.bss        start:0x000010B8 end:0x000010BC align:8
+
+STAGE/stg26_eggquater/attachment_projectile.c:
+	.text       start:0x0004B084 end:0x0004C024
+	.rodata     start:0x000015E0 end:0x00001638
+	.data       start:0x000E2D00 end:0x000E3E5D align:8
+	.bss        start:0x000010C0 end:0x000010C4 align:8
+
+
+
+
+STAGE/stg26_eggquater/shrinking_sprite_with_texture_task.c:
+	.text       start:0x0004C024 end:0x0004C594
+	.rodata     start:0x00001638 end:0x00001678
+	.bss        start:0x000010C8 end:0x000010CC align:8
+
+STAGE/shared/enemy_bullet_with_task_names/enemy_bullet_with_cache.c:
+	.text       start:0x0004C594 end:0x0004D2FC
+	.rodata     start:0x00001678 end:0x000016C0
+	.bss        start:0x000010D0 end:0x000010D4 align:8
+	.data       start:0x000E3E60 end:0x000E3E7C
+
+STAGE/stg26/enemy_laser.c:
+	.text       start:0x0004D2FC end:0x0004DE6C
+	.rodata     start:0x000016C0 end:0x000016F8
+	.bss        start:0x000010D8 end:0x000010DC align:8
+
+
+STAGE/stg26_egg_quarters/enemy_light.c:
+	.text       start:0x0004DE6C end:0x0004E5D8
+	.rodata     start:0x000016F8 end:0x0000178C
+	.bss        start:0x000010E0 end:0x000030EC align:8
+
+
+STAGE/stg26_egg_quarters/timed_burst.c:
+	.text       start:0x0004E5D8 end:0x0004FB48
+	.rodata     start:0x00001790 end:0x0000184C
+	.data       start:0x000E4450 end:0x000E63B3 align:8
+	.bss        start:0x000030F0 end:0x000030F4 align:8
+
+
+
+OBJECT/shared/animated_enemy/with_texture_state/animated_enemy.c:
+	.text       start:0x0004FB48 end:0x00050964
+	.rodata     start:0x00001850 end:0x00001898
+	.data       start:0x000E82A0 end:0x000E82BC
+	.bss        start:0x000030F8 end:0x000030FC align:8
+
+
+
+stg26D/assets/ground_enemy_variant_one.c:
+	.data       start:0x000F06D0 end:0x000F76C7 align:8
+
+
+
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x00050964 end:0x00052EAC
+	.rodata     start:0x00001898 end:0x00001934
+	.data       start:0x000F0680 end:0x000F06CC align:8
+	.bss        start:0x00003100 end:0x00003114 align:8
+
+
+
+STAGE/shared/textured_ground_enemy_with_texture_state/textured_ground_enemy_local_state.c:
+	.text       start:0x00052EAC end:0x00054F88
+	.rodata     start:0x00001938 end:0x00001A08
+	.data       start:0x000F76C8 end:0x000F7704
+	.bss        start:0x00003118 end:0x00003120 align:8
+
+
+
+
+
+
+
+OBJECT/shared/ghost_enemy/ghost_enemy.c:
+	.text       start:0x00054F88 end:0x00057C38
+	.rodata     start:0x00001A08 end:0x00001ABC
+	.data       start:0x000F7708 end:0x00101B50 align:8
+	.bss        start:0x00003120 end:0x00003124 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/egg_quarters/e1000_enemy.c:
+	.text       start:0x00057C38 end:0x000595D0
+	.rodata     start:0x00001AC0 end:0x00001B30
+	.data       start:0x00101B50 end:0x00107110 align:8
+
+
+STAGE/stg26_eggquater/e_saru.c:
+	.text       start:0x000595D0 end:0x0005AAA4
+	.rodata     start:0x00001B30 end:0x00001BC0
+	.data       start:0x00107110 end:0x0010D3D5
+
+
+STAGE/stg26_egg_quarters/kyoko_enemy.c:
+	.text        start:0x0005AAA4 end:0x0005CF04
+	.rodata      start:0x00001BC0 end:0x00001C80
+	.data        start:0x0010D3D8 end:0x00110E44 align:8
+	.bss         start:0x00003198 end:0x0000319C align:8
+
+
+STAGE/stg26/lighting.c:
+	.text       start:0x0000F860 end:0x0000FBE0
+
+
+STAGE/stg26/model_draw.c:
+	.text       start:0x00003DE0 end:0x000046E8
+	.rodata     start:0x00000110 end:0x00000130
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg26_eggquater/stage_render_resources.c:
+	.text       start:0x000219CC end:0x000223D0
+	.rodata     start:0x00000B20 end:0x00000B40
+	.bss        start:0x000009E8 end:0x000009EC align:8
+
+# Parent-owned collision lifecycle.
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00037CF8 end:0x00037D54
+
+STAGE/stg26_eggquater/torch_light.c:
+	.text       start:0x00003AC8 end:0x00003C30
+
+
+stg26D/assets/phasing_enemy_models.c:
+	.data       start:0x000E63B8 end:0x000E8228 align:8
+
+stg26D/assets/radical_highway_kumi_models.c:
+	.data       start:0x000E82C0 end:0x000E9E48 align:8
+
+STAGE/stg26_eggquater/fabsf.c:
+	.text       start:0x00000D30 end:0x00000D38
+
+
+
+stg26D/assets/egg_quarters_upgrade_item_uv_and_polygon.c:
+	.data       start:0x000B1DF0 end:0x000B2160 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg26D/assets/scene_clip_model_resources.c:
+	.data start:0x00072438 end:0x00073584 align:8
+
+
+
+stg26D/assets/flutter_particle_styles.c:
+	.data       start:0x0009B320 end:0x0009B3CC align:8
+
+
+
+
+
+
+
+stg26D/assets/dust_chunk_model.c:
+	.data       start:0x000DF0A8 end:0x000E00FC align:8
+
+
+
+
+
+
+stg26D/assets/npc_billboard_vertices.c:
+	.data       start:0x00066528 end:0x00067A48 align:8
+
+
+
+
+
+
+
+
+
+
+
+stg26D/assets/rotating_pickup_hint_settings.c:
+	.data       start:0x000DB548 end:0x000DB57F align:8
+
+
+
+
+
+
+
+stg26D/assets/flash_hook_vectors.c:
+	.data       start:0x0009AF50 end:0x0009AFDD align:8
+
+stg26D/assets/spark_and_fog_runtime.c:
+	.data       start:0x0009B200 end:0x0009B25F align:8
+
+
+
+
+
+stg26D/assets/placement_target_settings.c:
+	.data       start:0x000A27E8 end:0x000A283C align:8
+
+
+stg26D/assets/activation_trail_glow_settings.c:
+	.data       start:0x000AEDA0 end:0x000AEDE8 align:8
+
+
+
+stg26D/assets/animated_enemy_runtime.c:
+	.data       start:0x000E8228 end:0x000E829F align:8
+
+stg26D/assets/bomber_texture_list.c:
+	.data       start:0x000E9E48 end:0x000E9E88 align:8
+
+
+
+
+
+
+stg26D/assets/barrier_texture_names.c:
+	.data       start:0x0008A0F0 end:0x0008A17E align:8
+
+
+
+
+
+
+
+stg26D/assets/chao_pipe_settings.c:
+	.data       start:0x000A0FA0 end:0x000A0FE4 align:8
+
+
+
+
+
+
+
+
+
+
+stg26D/assets/placement_registry_with_trigger_state.c:
+	.bss        start:0x000009F0 end:0x00001038 align:8
+
+
+stg26D/assets/object_fog_state.c:
+	.bss        start:0x00000990 end:0x00000994 align:8
+
+
+
+
+
+stg26D/assets/hint_box_message_state.c:
+	.bss        start:0x00001048 end:0x0000104C align:8
+
+
+
+
+
+
+stg26D/assets/stage_dialogue_state.c:
+	.bss        start:0x00001068 end:0x00001078 align:8
+
+
+
+stg26D/assets/hint_message_cycle_state.c:
+	.bss        start:0x00001098 end:0x000010A8 align:8
+
+
+
+
+
+
+
+
+
+stg26D/assets/region_contacts_state.c:
+	.bss        start:0x000000A8 end:0x000000C8 align:8
+
+
+
+stg26D/assets/enemy_display_state.c:
+	.bss        start:0x00003128 end:0x00003194 align:8
+
+
+
+
+
+
+
+
+
+
+stg26D/assets/splash_surface_texture_names.c:
+	.data       start:0x0009B8E8 end:0x0009B8FF align:8
+
+stg26D/assets/water_column_texture_name.c:
+	.data       start:0x0009BAF0 end:0x0009BAFE align:8
+
+
+stg26D/assets/dust_texture_name.c:
+	.data       start:0x000DEE98 end:0x000DEE9F align:8

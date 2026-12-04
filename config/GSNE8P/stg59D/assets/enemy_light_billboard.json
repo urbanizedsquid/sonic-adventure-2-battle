@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_enemy_light_billboard_texture_animation!.data:0xf9934",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_death_chamber_2p_enemy_light_billboard_texture_animation"
+    }
+  ]
+}

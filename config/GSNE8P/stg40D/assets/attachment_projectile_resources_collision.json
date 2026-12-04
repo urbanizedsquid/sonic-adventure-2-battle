@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "finalchase_attachment_projectile_data!.data:0xc4a54",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_attachment_projectile_resources_collision_texture"
+    },
+    {
+      "symbol": "shared_attachment_projectile_collision_shapes!.data:0xc49c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_attachment_projectile_resources_collision_collision"
+    },
+    {
+      "symbol": "final_chase_shared_attachment_projectile_model_polygons!.data:0xc4740",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_attachment_projectile_resources_collision_signed"
+    },
+    {
+      "symbol": "shared_attachment_projectile_model_vertices!.data:0xc4808",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_attachment_projectile_resources_collision_vertex_stream"
+    }
+  ]
+}

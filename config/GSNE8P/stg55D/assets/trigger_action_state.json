@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_trigger_action_state_signed_byte!.data:0x4d0ce",
+      "format": "asset:s8",
+      "name": "ASSET_lost_colony_2p_trigger_action_state_signed_byte"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrade_item_registry_halfwords!.data:0x4d0b8",
+      "format": "asset:s16:11",
+      "name": "ASSET_lbl_55_data_4D0B8"
+    }
+  ]
+}

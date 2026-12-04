@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseCharacterMenuDrawAdObjectMenuDrawParameters!.data:0x2047ac",
+      "format": "asset:Fields_R_R_R_f32_f32_f32_E_A2_R_f32_f32_f32_E_A2_R_f32_f32_f32_E_A2_R_f32_f32_f32_E_A3_R_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_E_A3_u32_R_R_f32_f32_f32_E_R_f32_f32_f32_E_A2_R_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_E_A15_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_A15_A3_f32_R_f32_f32_f32_f32_f32_f32_f32_f32_E_R_f32_f32_f32_f32_f32_f32_f32_f32_E_A2_R_f32_f32_f32_E_R_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_f32_A2_R_f32_f32_f32_E_R_f32_f32_f32_E_A2_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_E_A2_R_f32_f32_f32_E_f32_f32_E_E",
+      "name": "ASSET_AdvertiseCharacterMenuDrawAdObjectMenuDrawParameters"
+    },
+    {
+      "symbol": "AdvertiseCharacterMenuDrawAdObjectMenuTextures!.data:0x204cbc",
+      "format": "asset:Fields_R_A4_s32_E:15",
+      "name": "ASSET_AdvertiseCharacterMenuDrawAdObjectMenuTextures"
+    },
+    {
+      "symbol": "AdvertiseCharacterMenuDrawPoints!.data:0x204c78",
+      "format": "asset:Fields_R_f32_f32_E",
+      "name": "ASSET_AdvertiseCharacterMenuDrawPoints"
+    },
+    {
+      "symbol": "AdvertiseCharacterMenuDrawSignedWord!.data:0x204c68",
+      "format": "asset:s32",
+      "name": "ASSET_AdvertiseCharacterMenuDrawSignedWord"
+    },
+    {
+      "symbol": "advertise_batadv_player_name!.data:0x204db8",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_batadv_player_name"
+    },
+    {
+      "symbol": "advertise_battle_aexec_name!.data:0x204dac",
+      "format": "asset:u8:12",
+      "name": "ASSET_advertise_battle_aexec_name"
+    },
+    {
+      "symbol": "AdvertiseCharacterMenuDrawPositions_01!.data:0x2043f8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_AdvertiseCharacterMenuDrawPositions_01"
+    },
+    {
+      "symbol": "AdvertiseCharacterMenuDrawPositions_02!.data:0x204c6c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_AdvertiseCharacterMenuDrawPositions_02"
+    },
+    {
+      "symbol": "AdvertiseCharacterMenuDrawSignedWordValues_01!.data:0x204404",
+      "format": "asset:int:7",
+      "name": "ASSET_AdvertiseCharacterMenuDrawSignedWordValues_01"
+    },
+    {
+      "symbol": "AdvertiseCharacterMenuDrawSignedWordValues_02!.data:0x204c80",
+      "format": "asset:int:15",
+      "name": "ASSET_AdvertiseCharacterMenuDrawSignedWordValues_02"
+    }
+  ]
+}

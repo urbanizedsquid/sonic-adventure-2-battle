@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_spring_chunk_model_collision_shapes!.data:0xd05fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_short_pyramid_2p_spring_chunk_model_collision_shapes"
+    },
+    {
+      "symbol": "short_pyramid_2p_spring_chunk_model_model_01_vertices!.data:0xcfcb8",
+      "format": "asset:Fields_R_u32_u16_u16_A50_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_short_pyramid_2p_spring_chunk_model_model_01_vertices"
+    },
+    {
+      "symbol": "short_pyramid_2p_spring_chunk_model_model_02_vertices!.data:0xd034c",
+      "format": "asset:Fields_R_u32_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_short_pyramid_2p_spring_chunk_model_model_02_vertices"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_1_11!.data:0xd05f0",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_47_data_D05F0"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_2_11!.data:0xd05f4",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_47_data_D05F4"
+    },
+    {
+      "symbol": "security_hall_launcher_attachment_geometry_unsigned_words_3_11!.data:0xd05f8",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_47_data_D05F8"
+    },
+    {
+      "symbol": "short_pyramid_2p_spring_chunk_model_model_01_polygons!.data:0xcf7e8",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_short_pyramid_2p_spring_chunk_model_model_01_polygons"
+    },
+    {
+      "symbol": "short_pyramid_2p_spring_chunk_model_model_02_polygons!.data:0xd018c",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_short_pyramid_2p_spring_chunk_model_model_02_polygons"
+    }
+  ]
+}

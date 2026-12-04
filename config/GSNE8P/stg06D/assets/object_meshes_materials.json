@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_object_meshes_ginja_materials_copy!.data:0x9b6c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_object_meshes_ginja_materials_copy"
+    },
+    {
+      "symbol": "shared_object_meshes_points_copy!.data:0x9a404",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_shared_object_meshes_points_copy"
+    },
+    {
+      "symbol": "shared_object_meshes_texcoords_copy!.data:0x9b244",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_shared_object_meshes_texcoords_copy"
+    },
+    {
+      "symbol": "shared_object_meshes_vectors_copy!.data:0x9ab24",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_shared_object_meshes_vectors_copy"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_rotating_pickup_models_ginja_materials_1!.data:0x94084",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_rotating_pickup_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_rotating_pickup_models_ginja_materials_2!.data:0x94de8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_rotating_pickup_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_rotating_pickup_models_ginja_materials_3!.data:0x951c0",
+      "format": "asset:GJS_MATERIAL:9",
+      "name": "ASSET_shared_rotating_pickup_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_rotating_pickup_models_signed_halfwords_3!.data:0x937e0",
+      "format": "asset:Sint16:25",
+      "name": "ASSET_shared_rotating_pickup_models_signed_halfwords_3"
+    }
+  ]
+}

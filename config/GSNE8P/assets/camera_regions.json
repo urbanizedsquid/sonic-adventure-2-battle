@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cameraPathFrameFormat!.sdata2:0x803b0078",
+      "format": "asset:u8:4",
+      "name": "ASSET_cameraPathFrameFormat"
+    },
+    {
+      "symbol": "cameraRegionCrossingPlane!.data:0x801cbc28",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_cameraRegionCrossingPlane"
+    }
+  ]
+}

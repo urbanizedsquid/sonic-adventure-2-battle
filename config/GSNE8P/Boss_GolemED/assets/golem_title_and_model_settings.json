@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_golem_title_and_model_settings_glyph_records_2!.data:0x3a00",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_Z2_E:9",
+      "name": "ASSET_egg_golem_eggman_golem_title_and_model_settings_glyph_records_2"
+    },
+    {
+      "symbol": "eggmanGolemFirstArmAttackCollisionExtentB!.data:0x3afc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3AFC"
+    },
+    {
+      "symbol": "eggmanGolemFirstArmAttackCollisionExtentA!.data:0x3af8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3AF8"
+    },
+    {
+      "symbol": "eggmanGolemCenterImpactJointOffsetY!.data:0x3b18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B18"
+    },
+    {
+      "symbol": "eggmanGolemFirstArmJointOffsetX!.data:0x3ae8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3AE8"
+    },
+    {
+      "symbol": "eggmanGolemCenterImpactJointOffsetZ!.data:0x3b1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B1C"
+    },
+    {
+      "symbol": "eggmanGolemSecondArmJointOffsetX!.data:0x3b00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B00"
+    },
+    {
+      "symbol": "eggmanGolemFirstArmJointOffsetY!.data:0x3aec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3AEC"
+    },
+    {
+      "symbol": "eggmanGolemSecondArmJointOffsetY!.data:0x3b04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B04"
+    },
+    {
+      "symbol": "eggmanGolemSecondArmAttackCollisionExtentB!.data:0x3b14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B14"
+    },
+    {
+      "symbol": "eggmanGolemSecondArmAttackCollisionExtentA!.data:0x3b10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B10"
+    },
+    {
+      "symbol": "eggmanGolemFirstArmBaseCollisionExtentB!.data:0x3af4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3AF4"
+    },
+    {
+      "symbol": "eggmanGolemSecondArmBaseCollisionExtentB!.data:0x3b0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B0C"
+    },
+    {
+      "symbol": "eggmanGolemFirstArmBaseCollisionExtentA!.data:0x3af0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3AF0"
+    },
+    {
+      "symbol": "eggmanGolemSecondArmBaseCollisionExtentA!.data:0x3b08",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B08"
+    },
+    {
+      "symbol": "eggmanGolemCenterImpactCollisionExtentA!.data:0x3b20",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_88_data_3B20"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_title_and_model_settings_parameters!.data:0x3b6c",
+      "format": "asset:f32:9",
+      "name": "ASSET_egg_golem_eggman_golem_title_and_model_settings_parameters"
+    }
+  ]
+}

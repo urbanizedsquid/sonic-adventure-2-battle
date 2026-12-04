@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_ginja_scene_01_opaque_mesh_sets_display_list_01!.data:0xf60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_ginja_scene_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_01_transparent_mesh_sets_display_list!.data:0x1020",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_ginja_scene_01_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_01_opaque_mesh_sets_display_list!.data:0xe80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_ginja_scene_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_ginja_materials_01!.data:0xfc0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_ginja_scene_ginja_materials_01"
+    }
+  ]
+}

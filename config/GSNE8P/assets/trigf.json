@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "__four_over_pi_m1!.data:0x801d3090",
+      "format": "asset:f32:4",
+      "name": "ASSET___four_over_pi_m1"
+    },
+    {
+      "symbol": "tmp_float!.rodata:0x80176988",
+      "format": "asset:f32:4",
+      "name": "ASSET_tmp_float"
+    }
+  ]
+}

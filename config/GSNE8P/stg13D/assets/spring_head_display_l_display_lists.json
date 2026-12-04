@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_1_1_display_list!.data:0x20fb20",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_1_2_display_list!.data:0x20fbe0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_1_3_display_list!.data:0x20fc40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_1_4_display_list!.data:0x20fc80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_1_4_display_list"
+    }
+  ]
+}

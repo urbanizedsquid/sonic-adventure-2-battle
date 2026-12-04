@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_variant_one_signed_halfwords_8!.data:0xf0770",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_shared_ground_enemy_variant_one_signed_halfwords_8"
+    }
+  ]
+}

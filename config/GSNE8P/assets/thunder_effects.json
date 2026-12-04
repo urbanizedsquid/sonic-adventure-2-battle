@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "thunderBranchRandomThreshold!.sdata2:0x803aff94",
+      "format": "asset:f32",
+      "name": "ASSET_thunderBranchRandomThreshold"
+    },
+    {
+      "symbol": "thunderBranchSpanScale!.sdata2:0x803aff98",
+      "format": "asset:f32",
+      "name": "ASSET_thunderBranchSpanScale"
+    },
+    {
+      "symbol": "thunderFlashSecondaryScale!.sdata2:0x803aff8c",
+      "format": "asset:f32",
+      "name": "ASSET_thunderFlashSecondaryScale"
+    },
+    {
+      "symbol": "thunderFlashScale!.sdata2:0x803aff88",
+      "format": "asset:f32",
+      "name": "ASSET_thunderFlashScale"
+    },
+    {
+      "symbol": "effect_thunder_executor_float_one!.sdata2:0x803aff90",
+      "format": "asset:f32",
+      "name": "ASSET_effect_thunder_executor_float_one"
+    },
+    {
+      "symbol": "thunder_effects_effectthunderexecutor_text!.rodata:0x801752b8",
+      "format": "asset:u8:22",
+      "name": "ASSET_thunder_effects_effectthunderexecutor_text"
+    },
+    {
+      "symbol": "thunder_effects_effectthunderlightexecutor_text!.rodata:0x801752d0",
+      "format": "asset:u8:27",
+      "name": "ASSET_thunder_effects_effectthunderlightexecutor_text"
+    }
+  ]
+}

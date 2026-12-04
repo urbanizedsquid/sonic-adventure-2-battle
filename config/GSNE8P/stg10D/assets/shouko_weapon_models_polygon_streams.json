@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_shouko_weapon_models_chunk_model_polygon_list!.data:0x1c3538",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_metal_harbor_shouko_weapon_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "metal_harbor_shouko_weapon_models_chunk_model_vertices!.data:0x1c35d8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_metal_harbor_shouko_weapon_models_chunk_model_vertices"
+    }
+  ]
+}

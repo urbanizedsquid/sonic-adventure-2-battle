@@ -1,0 +1,28 @@
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#include "OBJECT/ef_crash3D.h"
+#include "common/model_render_info.h"
+
+size_assert(ExplosionPiece_t, 32);
+
+extern NJS_TEXLIST ModelDisplayTextures;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_1;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_2;
+extern NJS_TEXLIST shared_sikake_38_39_models_texture_lists_3;
+
+#include <common/chao_key.h>
+
+NJS_TEXLIST *mission_street_sikake_38_39_models_texture_lists[6] = {
+#include "assets/stg17D/mission_street_sikake_38_39_models_texture_lists.inc"
+    mission_street_sikake_38_39_models_texture_lists_fields_0(&ModelDisplayTextures, &shared_sikake_38_39_models_texture_lists_1, &shared_sikake_38_39_models_texture_lists_2, &shared_sikake_38_39_models_texture_lists_3, &chaoKeyTextures),
+};
+
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_1;
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_2;
+extern NJS_CNK_MODEL shared_sikake_38_39_models_chunk_models_3;
+
+ExplosionPiece_t mission_street_sikake_38_39_models_explosion_pieces[9] = {
+#include "assets/stg17D/mission_street_sikake_38_39_models_explosion_pieces.inc"
+mission_street_sikake_38_39_models_explosion_pieces_fields_0(&shared_sikake_38_39_models_texture_lists_1, &shared_sikake_38_39_models_chunk_models_1, &shared_sikake_38_39_models_texture_lists_1, &shared_sikake_38_39_models_chunk_models_1, &shared_sikake_38_39_models_texture_lists_1, &shared_sikake_38_39_models_chunk_models_1, &shared_sikake_38_39_models_texture_lists_2, &shared_sikake_38_39_models_chunk_models_2, &shared_sikake_38_39_models_texture_lists_1, &shared_sikake_38_39_models_chunk_models_1, &shared_sikake_38_39_models_texture_lists_2, &shared_sikake_38_39_models_chunk_models_2, &shared_sikake_38_39_models_texture_lists_2, &shared_sikake_38_39_models_chunk_models_2, &shared_sikake_38_39_models_texture_lists_1, &shared_sikake_38_39_models_chunk_models_1, &shared_sikake_38_39_models_texture_lists_3, &shared_sikake_38_39_models_chunk_models_3)
+};
+

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_miu_panel_models_opaque_mesh_sets_display_list!.data:0xd000",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_2p_miu_panel_models_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_miu_panel_models_opaque_mesh_sets_display_list_01!.data:0xd080",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_miu_panel_models_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_miu_panel_models_opaque_mesh_sets_mesh_materials!.data:0xcfa0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_miu_panel_models_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_miu_panel_models_opaque_mesh_sets_mesh_materials_01!.data:0xcff0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_miu_panel_models_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_miu_panel_models_vertex_arrays_colors_01!.data:0xce0c",
+      "format": "asset:Uint32:33",
+      "name": "ASSET_mad_space_2p_miu_panel_models_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_miu_panel_models_vertex_arrays_positions!.data:0xcc80",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_mad_space_2p_miu_panel_models_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_miu_panel_models_vertex_arrays_uvs_02!.data:0xce90",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_mad_space_2p_miu_panel_models_vertex_arrays_uvs_02"
+    }
+  ]
+}

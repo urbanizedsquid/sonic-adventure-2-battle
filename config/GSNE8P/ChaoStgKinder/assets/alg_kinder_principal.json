@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkinderAlgKinderPrincipalMenuRectangleValues_01!.rodata:0x3414",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:9",
+      "name": "ASSET_ChaostgkinderAlgKinderPrincipalMenuRectangleValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderPrincipalMenuRectangleValues_02!.rodata:0x34a4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderPrincipalMenuRectangleValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderPrincipalMenuRectangleValues_03!.rodata:0x34b4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:7",
+      "name": "ASSET_ChaostgkinderAlgKinderPrincipalMenuRectangleValues_03"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderPrincipalFloatValues!.rodata:0x353c",
+      "format": "asset:f32:3",
+      "name": "ASSET_ChaostgkinderAlgKinderPrincipalFloatValues"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderPrincipalSignedShortValues!.rodata:0x3168",
+      "format": "asset:s16:40",
+      "name": "ASSET_ChaostgkinderAlgKinderPrincipalSignedShortValues"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderPrincipalSignedWordValues!.rodata:0x3318",
+      "format": "asset:s32:2",
+      "name": "ASSET_ChaostgkinderAlgKinderPrincipalSignedWordValues"
+    }
+  ]
+}

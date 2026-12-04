@@ -1,0 +1,157 @@
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#define sky_rail_solid_motion_model_texture_list iron_gate_solid_motion_model_texture_list
+#define sky_rail_f066_model iron_gate_f066_model
+#define sky_rail_dust_textures_texture_lists iron_gate_dust_textures_texture_list_bank
+#define sky_rail_solid_motion_model_texture_lists_1 iron_gate_solid_motion_model_texture_lists
+#define sky_rail_solid_motion_model_texture_lists_1_fields_0 iron_gate_solid_motion_model_texture_lists_fields_0
+#define sky_rail_solid_motion_model_harmonics_1 iron_gate_solid_motion_model_harmonics_1
+#define ASSET_sky_rail_solid_motion_model_harmonics_1 ASSET_iron_gate_solid_motion_model_harmonics_1
+#define sky_rail_solid_motion_model_harmonics_2 iron_gate_solid_motion_model_harmonics_2
+#define ASSET_sky_rail_solid_motion_model_harmonics_2 ASSET_iron_gate_solid_motion_model_harmonics_2
+#define sky_rail_solid_motion_model_harmonics_3 iron_gate_solid_motion_model_harmonics_3
+#define ASSET_sky_rail_solid_motion_model_harmonics_3 ASSET_iron_gate_solid_motion_model_harmonics_3
+#define sky_rail_solid_motion_model_collision_shapes_1 iron_gate_solid_motion_model_collision_shapes_1
+#define ASSET_sky_rail_solid_motion_model_collision_shapes_1 ASSET_iron_gate_solid_motion_model_collision_shapes_1
+#define sky_rail_solid_motion_model_collision_shapes_2 iron_gate_solid_motion_model_collision_shapes_2
+#define ASSET_sky_rail_solid_motion_model_collision_shapes_2 ASSET_iron_gate_solid_motion_model_collision_shapes_2
+#define sky_rail_emit_solid_motion_fragments_float_one_2 iron_gate_emit_solid_motion_fragments_float_one_2
+#define ASSET_sky_rail_emit_solid_motion_fragments_float_one_2 ASSET_iron_gate_emit_solid_motion_fragments_float_one_2
+#define sky_rail_kd_door_fragment_forward_velocity iron_gate_door_dust_base_speed
+#define ASSET_lbl_6_data_7DA24 ASSET_lbl_11_data_73C84
+#define sky_rail_solid_motion_model_texture_lists_2 iron_gate_sikake_effect_settings_texture_lists
+#define sky_rail_solid_motion_model_texture_lists_2_fields_0 iron_gate_sikake_effect_settings_073c80_texture_lists_fields_0
+#define sky_rail_sikake_33_textures_texture_lists iron_gate_sikake_33_textures_texture_lists
+#define sky_rail_sikake_33_textures_texture_lists_fields_0 iron_gate_sikake_33_textures_texture_lists_fields_0
+#endif
+
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg11D/solid_motion_model.inc"
+#else
+#include "assets/stg06D/solid_motion_model.inc"
+#endif
+
+/* Keep the symbol names used by Stage06 readers. */
+#define F066Textures sky_rail_solid_motion_model_texture_list
+#define F066Model sky_rail_f066_model
+#include "src/OBJECT/shared/assets/scene/fixture_models/solid_motion_model.inc"
+
+
+extern NJS_TEXLIST sky_rail_solid_motion_model_texture_list;
+extern NJS_TEXLIST RingGroupTextures;
+extern NJS_TEXLIST sky_rail_dust_textures_texture_lists;
+
+NJS_TEXLIST *sky_rail_solid_motion_model_texture_lists_1[4] = {
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg11D/iron_gate_solid_motion_model_texture_lists.inc"
+#else
+#include "assets/stg06D/sky_rail_solid_motion_model_texture_lists_1.inc"
+#endif
+    sky_rail_solid_motion_model_texture_lists_1_fields_0(&sky_rail_solid_motion_model_texture_list, &RingGroupTextures, &sky_rail_dust_textures_texture_lists),
+};
+
+typedef struct Harmonic {
+    int frequency;
+    float amplitude;
+} Harmonic;
+size_assert(Harmonic, 8);
+
+Harmonic sky_rail_solid_motion_model_harmonics_1[3] = {
+ASSET_sky_rail_solid_motion_model_harmonics_1
+};
+
+Harmonic sky_rail_solid_motion_model_harmonics_2[3] = {
+ASSET_sky_rail_solid_motion_model_harmonics_2
+};
+
+Harmonic sky_rail_solid_motion_model_harmonics_3[3] = {
+ASSET_sky_rail_solid_motion_model_harmonics_3
+};
+
+CCL_INFO sky_rail_solid_motion_model_collision_shapes_1[5] = {
+ASSET_sky_rail_solid_motion_model_collision_shapes_1
+};
+
+CCL_INFO sky_rail_solid_motion_model_collision_shapes_2[5] = {
+ASSET_sky_rail_solid_motion_model_collision_shapes_2
+};
+
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+f32 iron_gate_emit_solid_motion_fragments_float_one_1 =
+ASSET_iron_gate_emit_solid_motion_fragments_float_one_1
+;
+
+#include "assets/stg11D/solid_motion_model_part_02.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#else
+
+#endif
+#include <OBJECT/ring_textures.h>
+
+extern NJS_TEXLIST RingGroupTextures;
+
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#else
+f32 sky_rail_emit_solid_motion_fragments_float_one_1 =
+ASSET_sky_rail_emit_solid_motion_fragments_float_one_1
+;
+#endif
+f32 sky_rail_emit_solid_motion_fragments_float_one_2 =
+ASSET_sky_rail_emit_solid_motion_fragments_float_one_2
+;
+f32 sky_rail_kd_door_fragment_forward_velocity =
+ASSET_lbl_6_data_7DA24
+;
+
+NJS_TEXLIST *sky_rail_solid_motion_model_texture_lists_2[4] = {
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg11D/iron_gate_sikake_effect_settings_073c80_texture_lists.inc"
+#else
+#include "assets/stg06D/sky_rail_solid_motion_model_texture_lists_2.inc"
+#endif
+    sky_rail_solid_motion_model_texture_lists_2_fields_0(&RingChunkTextureList, &RingGinjaTextureList, &RingGroupTextures),
+};
+
+char RingTriggerTaskName[5] __attribute__((aligned(4))) = "Ring";
+
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg11D/sikake_33_textures.inc"
+#else
+#include "assets/stg06D/sikake_33_textures.inc"
+#endif
+
+/* Keep the shared data definitions and append the Stage06 records. */
+#include "src/STAGE/shared/assets/scene/texture_banks/sikake_33_textures.inc"
+
+extern NJS_TEXLIST RingGroupTextures;
+extern NJS_TEXLIST ActivationTrailTextures;
+
+NJS_TEXLIST *sky_rail_sikake_33_textures_texture_lists[4] = {
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+#include "assets/stg11D/iron_gate_sikake_33_textures_texture_lists.inc"
+#else
+#include "assets/stg06D/sky_rail_sikake_33_textures_texture_lists.inc"
+#endif
+    sky_rail_sikake_33_textures_texture_lists_fields_0(&ActivationTrailGlowTextures, &RingGroupTextures, &ActivationTrailTextures),
+};
+
+Angle ActivationTrailGlowRate0 =
+ASSET_ActivationTrailGlowRate0
+;
+#if defined(STAGE_STG11_IRON_GATE_ASSETS_SOLID_MOTION_MODEL_VARIANT)
+Angle ActivationTrailGlowRate1 =
+ASSET_ActivationTrailGlowRate1
+;
+
+f32 ActivationGCRadiusBase =
+ASSET_iron_gate_sikake_33_textures_float_10
+;
+f32 ActivationGCRadiusFactor =
+ASSET_iron_gate_activation_gcexecutor_float_four
+;
+f32 ActivationGCWidth =
+ASSET_iron_gate_activation_gcexecutor_float_0_4
+;
+#else
+
+#endif

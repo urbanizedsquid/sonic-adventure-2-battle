@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_chunk_strip_model_signed_halfwords!.data:0xcda74",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_egg_golem_eggman_chunk_strip_model_signed_halfwords"
+    },
+    {
+      "symbol": "egg_golem_eggman_chunk_strip_model_vertex_commands!.data:0xcdadc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_egg_golem_eggman_chunk_strip_model_vertex_commands"
+    }
+  ]
+}

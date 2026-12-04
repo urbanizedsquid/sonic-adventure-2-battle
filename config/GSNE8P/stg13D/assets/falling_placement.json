@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_object_solid_box_exec_float_half!.rodata:0x1300",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_object_solid_box_exec_float_half"
+    }
+  ]
+}

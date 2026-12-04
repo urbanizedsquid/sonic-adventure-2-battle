@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "stg58_com_obj_dmy_se_name!.data:0x22428",
+      "format": "asset:u8:12",
+      "name": "ASSET_stg58_com_obj_dmy_se_name"
+    }
+  ]
+}

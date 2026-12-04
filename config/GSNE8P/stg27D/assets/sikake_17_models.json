@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_sikake_17_models_geometry_materials_2!.data:0x9f7d4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_lost_colony_sikake_17_models_geometry_materials_2"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_64_label_2!.data:0x9e4a0",
+      "format": "asset:u8:13",
+      "name": "ASSET_lost_colony_sikake_17_64_label_2"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_geometry_materials_1!.data:0x9f784",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_sikake_17_models_geometry_materials_1"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_chunk_model_1_polygon_list!.data:0x9fcf8",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_lost_colony_sikake_17_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_chunk_model_2_polygon_list!.data:0x9ff78",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_lost_colony_sikake_17_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_chunk_model_3_polygon_list!.data:0xa02c8",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lost_colony_sikake_17_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_geometry_meshes_1_display_list!.data:0x9f7e0",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_lost_colony_sikake_17_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_geometry_meshes_2_display_list!.data:0x9fa80",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_lost_colony_sikake_17_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_points!.data:0x9e4c4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_lost_colony_sikake_17_models_points"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_textures!.data:0x9f304",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_lost_colony_sikake_17_models_textures"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_vectors!.data:0x9ebe4",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_lost_colony_sikake_17_models_vectors"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_vertex_list_1!.data:0x9fdd8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_lost_colony_sikake_17_models_vertex_list_1"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_vertex_list_2!.data:0xa0098",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_lost_colony_sikake_17_models_vertex_list_2"
+    },
+    {
+      "symbol": "lost_colony_sikake_17_models_vertex_list_3!.data:0xa04fc",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_lost_colony_sikake_17_models_vertex_list_3"
+    }
+  ]
+}

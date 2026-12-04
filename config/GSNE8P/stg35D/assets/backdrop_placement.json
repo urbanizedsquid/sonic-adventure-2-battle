@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_backdrop_placement_positions!.data:0x592b0",
+      "format": "asset:NJS_POINT3:7",
+      "name": "ASSET_cannons_core_eggman_backdrop_placement_positions"
+    },
+    {
+      "symbol": "cannonscoreeggman_debris_and_prop_word_values!.data:0x59304",
+      "format": "asset:s32:7",
+      "name": "ASSET_lbl_35_data_59304"
+    }
+  ]
+}

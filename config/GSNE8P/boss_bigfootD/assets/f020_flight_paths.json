@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_path_bomber_paths_stage_path_angle_point_gc_records_1!.data:0xb3138",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:60",
+      "name": "ASSET_big_foot_path_bomber_paths_stage_path_angle_point_gc_records_1"
+    },
+    {
+      "symbol": "big_foot_path_bomber_paths_stage_path_angle_point_gc_records_2!.data:0xb35f8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_big_foot_path_bomber_paths_stage_path_angle_point_gc_records_2"
+    }
+  ]
+}

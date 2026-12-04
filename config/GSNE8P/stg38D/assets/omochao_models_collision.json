@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_omochao_models_mhsys_name!.data:0xc5564",
+      "format": "asset:u8:6",
+      "name": "ASSET_cannons_core_knuckles_omochao_models_mhsys_name"
+    },
+    {
+      "symbol": "cannons_core_knuckles_omochao_models_sikake_24_64_name!.data:0xc5478",
+      "format": "asset:u8:13",
+      "name": "ASSET_cannons_core_knuckles_omochao_models_sikake_24_64_name"
+    },
+    {
+      "symbol": "omochao_collision_shapes_01!.data:0xc55ac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_collision_shapes_01"
+    },
+    {
+      "symbol": "omochao_collision_shapes_02!.data:0xc560c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_collision_shapes_02"
+    },
+    {
+      "symbol": "omochao_collision_shapes_03!.data:0xc566c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_collision_shapes_03"
+    },
+    {
+      "symbol": "omochao_collision_shapes_04!.data:0xc569c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_collision_shapes_04"
+    },
+    {
+      "symbol": "omochao_float_01!.data:0xc544c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_01"
+    },
+    {
+      "symbol": "omochao_float_02!.data:0xc5450",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_02"
+    },
+    {
+      "symbol": "omochao_float_03!.data:0xc5454",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_03"
+    },
+    {
+      "symbol": "omochao_float_04!.data:0xc5468",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_04"
+    },
+    {
+      "symbol": "omochao_float_05!.data:0xc546c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_05"
+    },
+    {
+      "symbol": "omochao_float_06!.data:0xc5470",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_06"
+    },
+    {
+      "symbol": "omochao_float_07!.data:0xc5474",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_07"
+    },
+    {
+      "symbol": "omochao_float_08!.data:0xc557c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_08"
+    },
+    {
+      "symbol": "omochao_float_09!.data:0xc55a8",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_float_09"
+    },
+    {
+      "symbol": "omochao_unsigned_word_01!.data:0xc5458",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_unsigned_word_01"
+    },
+    {
+      "symbol": "omochao_unsigned_word_02!.data:0xc545c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_unsigned_word_02"
+    },
+    {
+      "symbol": "omochao_unsigned_word_03!.data:0xc5460",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_unsigned_word_03"
+    },
+    {
+      "symbol": "omochao_unsigned_word_04!.data:0xc5464",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_unsigned_word_04"
+    },
+    {
+      "symbol": "omochao_unsigned_word_05!.data:0xc56cc",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_unsigned_word_05"
+    },
+    {
+      "symbol": "omochao_signed_word_03!.data:0xc556c",
+      "format": "asset:Sint32:2",
+      "name": "ASSET_omochao_signed_word_03"
+    }
+  ]
+}

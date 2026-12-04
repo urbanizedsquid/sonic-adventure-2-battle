@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_01_model_polygon_commands!.data:0x55160",
+      "format": "asset:Sint16:290",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_01_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_vertex_commands_01!.data:0x553a4",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_02_model_polygon_commands!.data:0x55680",
+      "format": "asset:Sint16:382",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_02_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_vertex_commands_02!.data:0x5597c",
+      "format": "asset:CnkDiffuseStream54",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_vertex_commands_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_03_model_polygon_commands!.data:0x55d38",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_03_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_vertex_commands_03!.data:0x55e48",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_vertex_commands_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_04_model_polygon_commands!.data:0x55f64",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_04_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_vertex_commands_04!.data:0x5606c",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_vertex_commands_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_05_model_polygon_commands!.data:0x56248",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_05_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_vertex_commands_05!.data:0x562dc",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_vertex_commands_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_06_model_polygon_commands!.data:0x563a8",
+      "format": "asset:Sint16:400",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_06_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_vertex_commands_06!.data:0x566c8",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_vertex_commands_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_angle_keys_01!.data:0x56ac4",
+      "format": "asset:NJS_MKEY_A:98",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_angle_keys_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_angle_keys_02!.data:0x570e4",
+      "format": "asset:NJS_MKEY_A:100",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_angle_keys_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_oil_derrick_motion_angle_keys_03!.data:0x57724",
+      "format": "asset:NJS_MKEY_A:100",
+      "name": "ASSET_short_pyramid_2p_oil_derrick_motion_angle_keys_03"
+    }
+  ]
+}

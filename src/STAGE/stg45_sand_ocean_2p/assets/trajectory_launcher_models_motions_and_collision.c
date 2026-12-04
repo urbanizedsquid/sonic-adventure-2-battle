@@ -1,0 +1,250 @@
+#include "assets/stg45D/f004_models.inc"
+
+#define highway_trajectory_launcher_with_collision_presets_points sandocean_2p_trajectory_launcher_models_motions_and_collisi_data
+#define highway_trajectory_launcher_with_collision_presets_vectors sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_2
+#define highway_trajectory_launcher_with_collision_presets_texture_coordinates sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_3
+#define highway_trajectory_launcher_with_collision_presets_vertex_arrays sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_4
+#define highway_trajectory_launcher_with_collision_presets_materials sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_5
+#define boss_fdog_launcher_texture_names_bytes sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_6
+#define highway_trajectory_launcher_with_collision_presets_mesh_sets sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_7
+#define highway_trajectory_launcher_with_collision_presets_ginja_model sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_8
+#define highway_trajectory_launcher_with_collision_presets_ginja_object sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_9
+#define highway_trajectory_launcher_with_collision_presets_points_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_10
+#define highway_trajectory_launcher_with_collision_presets_vectors_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_11
+#define highway_trajectory_launcher_with_collision_presets_texture_coordinates_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_12
+#define highway_trajectory_launcher_with_collision_presets_vertex_arrays_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_13
+#define highway_trajectory_launcher_with_collision_presets_materials_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_14
+#define boss_fdog_launcher_texture_names_bytes_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_15
+#define highway_trajectory_launcher_with_collision_presets_mesh_sets_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_16
+#define highway_trajectory_launcher_with_collision_presets_ginja_model_2 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_17
+#define trajectoryLauncherChildObject sandocean_2p_trajectory_launcher_models_motions_and_collisi_ginja_object
+#define highway_trajectory_launcher_with_collision_presets_points_3 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_18
+#define highway_trajectory_launcher_with_collision_presets_vectors_3 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_19
+#define highway_trajectory_launcher_with_collision_presets_texture_coordinates_3 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_20
+#define highway_trajectory_launcher_with_collision_presets_vertex_arrays_3 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_21
+#define highway_trajectory_launcher_with_collision_presets_materials_3 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_22
+#define highway_trajectory_launcher_with_collision_presets_materials_4 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_23
+#define highway_trajectory_launcher_with_collision_presets_materials_5 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_24
+#define boss_fdog_launcher_texture_names_bytes_3 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_25
+#define boss_fdog_launcher_texture_names_bytes_4 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_26
+#define boss_fdog_launcher_texture_names_bytes_5 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_27
+#define highway_trajectory_launcher_with_collision_presets_mesh_sets_3 sandocean_2p_trajectory_launcher_models_motions_and_collisi_data_28
+#define trajectoryLauncherRootGinjaModel sandocean_2p_trajectory_launcher_models_motions_and_collisi_ginja_model
+
+#include "src/STAGE/shared/assets/platform/launchers/trajectory_launcher_model_bank.inc"
+
+/* Model records following the native F004 resource bank. */
+
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_TEXLIST sand_ocean_2p_placement_motion_settings_texture_list;
+extern char green_forest_sikake_02_128_texture_name[14];
+extern char green_forest_sikake_03_64_texture_name[13];
+extern NJS_TEXLIST family_texture_list_01;
+extern GJS_OBJECT sandocean_2p_trajectory_launcher_models_motions_and_collisi_ginja_object;
+extern GJS_MODEL sandocean_2p_trajectory_launcher_models_motions_and_collisi_ginja_model;
+extern GJS_OBJECT family_object_01;
+extern NJS_TEXNAME sand_ocean_2p_models_texture_names[2];
+extern NJS_TEXLIST family_texture_list_02;
+extern NJS_MATERIAL sand_ocean_2p_models_model_materials[1];
+extern Sint16 sand_ocean_2p_f004_models_mesh_sets_polygon_indices[42];
+extern NJS_MESHSET_GC24 sand_ocean_2p_models_model_mesh_sets;
+extern NJS_POINT3 sand_ocean_2p_models_model_points[17];
+extern NJS_VECTOR sand_ocean_2p_models_model_normals[17];
+extern NJS_MODEL sand_ocean_2p_models_model;
+extern NJS_OBJECT family_object_02;
+extern NJS_MKEY_F sand_ocean_2p_models_vector_keys_01[6];
+extern NJS_MKEY_A sand_ocean_2p_models_angle_keys_01[4];
+extern NJS_MKEY_F sand_ocean_2p_models_vector_keys_02[7];
+extern NJS_MKEY_A sand_ocean_2p_models_angle_keys_02[7];
+extern NJS_MKEY_F sand_ocean_2p_models_vector_keys_03[7];
+extern NJS_MKEY_A sand_ocean_2p_models_angle_keys_03[7];
+extern NJS_MKEY_F sand_ocean_2p_models_vector_keys_04[7];
+extern NJS_MKEY_A sand_ocean_2p_models_angle_keys_04[7];
+extern NJS_MKEY_F sand_ocean_2p_models_vector_keys_05[7];
+extern NJS_MKEY_A sand_ocean_2p_models_angle_keys_05[7];
+extern NJS_MDATA2 sand_ocean_2p_models_motion_tracks_01[9];
+extern NJS_MOTION family_motion_01;
+extern NJS_MKEY_F sand_ocean_2p_models_vector_keys_06[2];
+extern NJS_MKEY_F sand_ocean_2p_models_vector_keys_07[2];
+extern NJS_MDATA2 sand_ocean_2p_models_motion_tracks_02[3];
+extern NJS_MOTION family_motion_02;
+extern Float trajectory_launcher_child_travel_limit_y;
+extern NJS_POINT3 family_points_01[1];
+extern NJS_POINT3 family_points_02[1];
+extern NJS_POINT3 family_vectors[1];
+extern Float trajectory_launcher_drift_particle_velocity_jitter;
+extern Float trajectory_launcher_drift_particle_floor_y_offset;
+extern Float trajectory_launcher_drift_particle_base_size;
+extern Float trajectory_launcher_drift_particle_size_variation;
+extern NJS_TEXLIST* sand_ocean_2p_models_texture_list_table[5];
+extern CCL_INFO family_collision_shapes[2];
+#include <MAIN/particle_textures_api.h>
+
+GJS_OBJECT family_object_01 = {
+#include "assets/stg45D/family_object_01.inc"
+    family_object_01_fields_0(&sandocean_2p_trajectory_launcher_models_motions_and_collisi_ginja_model, &sandocean_2p_trajectory_launcher_models_motions_and_collisi_ginja_object, NULL)
+};
+
+NJS_TEXNAME sand_ocean_2p_models_texture_names[2] = {
+#include "assets/stg45D/sand_ocean_2p_f004_models_texture_names.inc"
+    { sand_ocean_2p_f004_models_texture_names_fields_0(green_forest_sikake_02_128_texture_name) },
+    { sand_ocean_2p_f004_models_texture_names_fields_1(green_forest_sikake_03_64_texture_name) },
+};
+
+NJS_TEXLIST family_texture_list_02 = {
+#include "assets/stg45D/family_texture_list_02.inc"
+    family_texture_list_02_fields_0(sand_ocean_2p_models_texture_names)
+};
+
+NJS_MATERIAL sand_ocean_2p_models_model_materials[1] = {
+ASSET_lbl_45_data_378AC
+};
+
+Sint16 sand_ocean_2p_f004_models_mesh_sets_polygon_indices[42] = {
+ASSET_sand_ocean_2p_f004_models_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 sand_ocean_2p_models_model_mesh_sets = {
+#include "assets/stg45D/sand_ocean_2p_f004_models_mesh_sets.inc"
+    sand_ocean_2p_f004_models_mesh_sets_fields_0(sand_ocean_2p_f004_models_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL)
+};
+
+NJS_POINT3 sand_ocean_2p_models_model_points[17] = {
+ASSET_lbl_45_data_3792C
+};
+
+NJS_VECTOR sand_ocean_2p_models_model_normals[17] = {
+ASSET_lbl_45_data_379F8
+};
+
+NJS_MODEL sand_ocean_2p_models_model = {
+#include "assets/stg45D/sand_ocean_2p_f004_models_model.inc"
+    sand_ocean_2p_f004_models_model_fields_0(sand_ocean_2p_models_model_points, sand_ocean_2p_models_model_normals, (NJS_MESHSET*)&sand_ocean_2p_models_model_mesh_sets, sand_ocean_2p_models_model_materials)
+};
+
+NJS_OBJECT family_object_02 = {
+#include "assets/stg45D/family_object_02.inc"
+    family_object_02_fields_0(&sand_ocean_2p_models_model, NULL, NULL)
+};
+
+NJS_MKEY_F sand_ocean_2p_models_vector_keys_01[6] = {
+ASSET_sand_ocean_2p_models_vector_keys_01
+};
+
+NJS_MKEY_A sand_ocean_2p_models_angle_keys_01[4] = {
+ASSET_sand_ocean_2p_models_angle_keys_01
+};
+
+NJS_MKEY_F sand_ocean_2p_models_vector_keys_02[7] = {
+ASSET_sand_ocean_2p_models_vector_keys_02
+};
+
+NJS_MKEY_A sand_ocean_2p_models_angle_keys_02[7] = {
+ASSET_sand_ocean_2p_models_angle_keys_02
+};
+
+NJS_MKEY_F sand_ocean_2p_models_vector_keys_03[7] = {
+ASSET_sand_ocean_2p_models_vector_keys_03
+};
+
+NJS_MKEY_A sand_ocean_2p_models_angle_keys_03[7] = {
+ASSET_sand_ocean_2p_models_angle_keys_03
+};
+
+NJS_MKEY_F sand_ocean_2p_models_vector_keys_04[7] = {
+ASSET_sand_ocean_2p_models_vector_keys_04
+};
+
+NJS_MKEY_A sand_ocean_2p_models_angle_keys_04[7] = {
+ASSET_sand_ocean_2p_models_angle_keys_04
+};
+
+NJS_MKEY_F sand_ocean_2p_models_vector_keys_05[7] = {
+ASSET_sand_ocean_2p_models_vector_keys_05
+};
+
+NJS_MKEY_A sand_ocean_2p_models_angle_keys_05[7] = {
+ASSET_sand_ocean_2p_models_angle_keys_05
+};
+
+NJS_MDATA2 sand_ocean_2p_models_motion_tracks_01[9] = {
+#include "assets/stg45D/sand_ocean_2p_f004_models_motion_tracks_01.inc"
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_0(NULL, NULL) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_1(sand_ocean_2p_models_vector_keys_01, NULL) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_2(NULL, NULL) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_3(NULL, sand_ocean_2p_models_angle_keys_01) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_4(NULL, NULL) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_5(sand_ocean_2p_models_vector_keys_02, sand_ocean_2p_models_angle_keys_02) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_6(sand_ocean_2p_models_vector_keys_03, sand_ocean_2p_models_angle_keys_03) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_7(sand_ocean_2p_models_vector_keys_04, sand_ocean_2p_models_angle_keys_04) },
+    { sand_ocean_2p_f004_models_motion_tracks_01_fields_8(sand_ocean_2p_models_vector_keys_05, sand_ocean_2p_models_angle_keys_05) },
+};
+
+NJS_MOTION family_motion_01 = {
+#include "assets/stg45D/family_motion_01.inc"
+    family_motion_01_fields_0(sand_ocean_2p_models_motion_tracks_01)
+};
+
+NJS_MKEY_F sand_ocean_2p_models_vector_keys_06[2] = {
+ASSET_sand_ocean_2p_models_vector_keys_06
+};
+
+NJS_MKEY_F sand_ocean_2p_models_vector_keys_07[2] = {
+ASSET_sand_ocean_2p_models_vector_keys_07
+};
+
+NJS_MDATA2 sand_ocean_2p_models_motion_tracks_02[3] = {
+#include "assets/stg45D/sand_ocean_2p_f004_models_motion_tracks_02.inc"
+    { sand_ocean_2p_f004_models_motion_tracks_02_fields_0(NULL, NULL) },
+    { sand_ocean_2p_f004_models_motion_tracks_02_fields_1(sand_ocean_2p_models_vector_keys_06, NULL) },
+    { sand_ocean_2p_f004_models_motion_tracks_02_fields_2(sand_ocean_2p_models_vector_keys_07, NULL) },
+};
+
+NJS_MOTION family_motion_02 = {
+#include "assets/stg45D/family_motion_02.inc"
+    family_motion_02_fields_0(sand_ocean_2p_models_motion_tracks_02)
+};
+
+Float trajectory_launcher_child_travel_limit_y =
+ASSET_trajectory_launcher_child_travel_limit_y
+;
+
+NJS_POINT3 family_points_01[1] = {
+ASSET_family_points_01
+};
+
+NJS_POINT3 family_points_02[1] = {
+ASSET_family_points_02
+};
+
+NJS_POINT3 family_vectors[1] = {
+ASSET_family_vectors
+};
+
+Float trajectory_launcher_drift_particle_velocity_jitter =
+ASSET_trajectory_launcher_drift_particle_velocity_jitter
+;
+
+Float trajectory_launcher_drift_particle_floor_y_offset =
+ASSET_trajectory_launcher_drift_particle_floor_y_offset
+;
+
+Float trajectory_launcher_drift_particle_base_size =
+ASSET_trajectory_launcher_drift_particle_base_size
+;
+
+Float trajectory_launcher_drift_particle_size_variation =
+ASSET_trajectory_launcher_drift_particle_size_variation
+;
+
+NJS_TEXLIST* sand_ocean_2p_models_texture_list_table[5] = { &family_texture_list_01, &family_texture_list_02, &sand_ocean_2p_placement_motion_settings_texture_list, &al_fast_animated_particle_textures, NULL };
+
+CCL_INFO family_collision_shapes[2] = {
+ASSET_family_collision_shapes
+};

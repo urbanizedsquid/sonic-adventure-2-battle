@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_upgrade_item_models_uvprogram_one_strip32!.data:0x145e08",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_pyramid_cave_2p_upgrade_item_models_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "grind_race_upgrade_item_chunk_model_01_polygons!.data:0x144c64",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_lbl_54_data_144C64"
+    },
+    {
+      "symbol": "pyramid_cave_2p_upgrade_item_models_vertex_commands_01!.data:0x145194",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_pyramid_cave_2p_upgrade_item_models_vertex_commands_01"
+    },
+    {
+      "symbol": "grind_race_upgrade_item_chunk_model_02_polygons!.data:0x14595c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_54_data_14595C"
+    },
+    {
+      "symbol": "pyramid_cave_2p_upgrade_item_models_vertex_commands_02!.data:0x145990",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pyramid_cave_2p_upgrade_item_models_vertex_commands_02"
+    },
+    {
+      "symbol": "grind_race_upgrade_item_chunk_model_03_polygons!.data:0x145a38",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_lbl_54_data_145A38"
+    },
+    {
+      "symbol": "pyramid_cave_2p_upgrade_item_models_vertex_commands_03!.data:0x145b14",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_pyramid_cave_2p_upgrade_item_models_vertex_commands_03"
+    }
+  ]
+}

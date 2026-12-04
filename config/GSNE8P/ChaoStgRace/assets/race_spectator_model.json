@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgraceRaceSpectatorModelFloatValues_01!.rodata:0x3f0",
+      "format": "asset:f32:1",
+      "name": "ASSET_ChaostgraceRaceSpectatorModelFloatValues_01"
+    },
+    {
+      "symbol": "ChaostgraceRaceSpectatorModelFloatValues_02!.rodata:0x3f4",
+      "format": "asset:f32:1",
+      "name": "ASSET_ChaostgraceRaceSpectatorModelFloatValues_02"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_texture_models_vertices!.data:0xe243c",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_texture_models_vertices"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chain_enemy_texture_models_polygons!.data:0xe20cc",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_knuckles_chain_enemy_texture_models_polygons"
+    }
+  ]
+}

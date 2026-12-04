@@ -1,0 +1,639 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01!.data:0x630a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_01!.data:0x63500",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_06!.data:0x66a80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_02!.data:0x634a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_02_01!.data:0x63560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_02_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_02_04!.data:0x66ac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_02_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_05_01!.data:0x64d00",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_05_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_06_01!.data:0x65160",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_06_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_09!.data:0x666a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_09"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_10!.data:0x66a20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_10"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_13!.data:0x681e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_13"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_14!.data:0x68640",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_14"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01!.data:0x6304c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_01!.data:0x63494",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_02!.data:0x63dcc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_03!.data:0x64730",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_04!.data:0x65660",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_05!.data:0x660e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_06!.data:0x66a14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_07!.data:0x672dc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_09!.data:0x68b40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_09"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_10!.data:0x69554",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_10"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_02!.data:0x63444",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_03!.data:0x63d7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_04!.data:0x646e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_05!.data:0x64c98",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_06!.data:0x6510c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_07!.data:0x65610",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_08!.data:0x66090",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_09!.data:0x66634",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_09"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_10!.data:0x669c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_10"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_11!.data:0x6728c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_11"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_13!.data:0x68178",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_13"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_14!.data:0x685ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_14"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_15!.data:0x68af0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_15"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_16!.data:0x69504",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_16"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_01!.data:0x62f78",
+      "format": "asset:Uint32:15",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_02!.data:0x632e0",
+      "format": "asset:Uint32:31",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_03!.data:0x639c0",
+      "format": "asset:Uint32:79",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_04!.data:0x643c4",
+      "format": "asset:Uint32:66",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_05!.data:0x64afc",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_06!.data:0x64f94",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_07!.data:0x65448",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_08!.data:0x65c70",
+      "format": "asset:Uint32:95",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_09!.data:0x66560",
+      "format": "asset:Uint32:15",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_09"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_10!.data:0x66898",
+      "format": "asset:Uint32:25",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_10"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_11!.data:0x66ef0",
+      "format": "asset:Uint32:75",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_11"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_12!.data:0x678a8",
+      "format": "asset:Uint32:65",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_12"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_13!.data:0x67fdc",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_13"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_14!.data:0x68474",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_14"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_15!.data:0x68928",
+      "format": "asset:Uint32:37",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_15"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_colors_01_16!.data:0x69120",
+      "format": "asset:Uint32:91",
+      "name": "ASSET_green_hill_ginja_geometry_colors_01_16"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_02!.data:0x63e80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_03!.data:0x64800",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_04!.data:0x65760",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_05!.data:0x661a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_07!.data:0x673a0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_08!.data:0x67ce0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_09!.data:0x68c40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_09"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_01_10!.data:0x69600",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_01_10"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_02_02!.data:0x63ea0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_02_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_02_03!.data:0x661c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_02_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_02_05!.data:0x696a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_02_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_03!.data:0x63de0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_03_01!.data:0x661e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_03_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_03_02!.data:0x696e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_03_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_04!.data:0x64740",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_04_01!.data:0x66280",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_04_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_04_02!.data:0x69760",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_04_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_05_02!.data:0x662c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_05_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_06_02!.data:0x66340",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_06_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_07!.data:0x65680",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_08!.data:0x66100",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_11!.data:0x67300",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_11"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_12!.data:0x67c20",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_12"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_15!.data:0x68b60",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_15"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_display_list_16!.data:0x69560",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_ginja_geometry_display_list_16"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_01_08!.data:0x67c18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_01_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_mesh_materials_12!.data:0x67bc8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_ginja_geometry_mesh_materials_12"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_01!.data:0x610c8",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_02!.data:0x614a4",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_03!.data:0x61704",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_04!.data:0x61b08",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_05!.data:0x61dc0",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_06!.data:0x62030",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_07!.data:0x62258",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_polygons_08!.data:0x625a0",
+      "format": "asset:Sint16:434",
+      "name": "ASSET_green_hill_ginja_geometry_polygons_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_01!.data:0x62ec4",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_green_hill_ginja_geometry_positions_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_02!.data:0x6316c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_green_hill_ginja_geometry_positions_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_03!.data:0x6360c",
+      "format": "asset:NJS_POINT3:79",
+      "name": "ASSET_green_hill_ginja_geometry_positions_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_04!.data:0x640ac",
+      "format": "asset:NJS_POINT3:66",
+      "name": "ASSET_green_hill_ginja_geometry_positions_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_05!.data:0x6497c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_green_hill_ginja_geometry_positions_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_06!.data:0x64e2c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_green_hill_ginja_geometry_positions_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_07!.data:0x6528c",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_green_hill_ginja_geometry_positions_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_08!.data:0x657fc",
+      "format": "asset:NJS_POINT3:95",
+      "name": "ASSET_green_hill_ginja_geometry_positions_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_09!.data:0x664ac",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_green_hill_ginja_geometry_positions_09"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_10!.data:0x6676c",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_green_hill_ginja_geometry_positions_10"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_11!.data:0x66b6c",
+      "format": "asset:NJS_POINT3:75",
+      "name": "ASSET_green_hill_ginja_geometry_positions_11"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_12!.data:0x6759c",
+      "format": "asset:NJS_POINT3:65",
+      "name": "ASSET_green_hill_ginja_geometry_positions_12"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_13!.data:0x67e5c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_green_hill_ginja_geometry_positions_13"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_14!.data:0x6830c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_green_hill_ginja_geometry_positions_14"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_15!.data:0x6876c",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_green_hill_ginja_geometry_positions_15"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_positions_16!.data:0x68cdc",
+      "format": "asset:NJS_POINT3:91",
+      "name": "ASSET_green_hill_ginja_geometry_positions_16"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_01!.data:0x62fb4",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_02!.data:0x6335c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_03!.data:0x63afc",
+      "format": "asset:NJS_TEX:144",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_04!.data:0x644cc",
+      "format": "asset:NJS_TEX:117",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_05!.data:0x64b7c",
+      "format": "asset:NJS_TEX:55",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_06!.data:0x6500c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_07!.data:0x654dc",
+      "format": "asset:NJS_TEX:61",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_08!.data:0x65dec",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_08"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_09!.data:0x6659c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_09"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_10!.data:0x668fc",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_10"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_11!.data:0x6701c",
+      "format": "asset:NJS_TEX:140",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_11"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_12!.data:0x679ac",
+      "format": "asset:NJS_TEX:119",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_12"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_13!.data:0x6805c",
+      "format": "asset:NJS_TEX:55",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_13"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_14!.data:0x684ec",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_14"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_15!.data:0x689bc",
+      "format": "asset:NJS_TEX:61",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_15"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_uvs_02_16!.data:0x6928c",
+      "format": "asset:NJS_TEX:142",
+      "name": "ASSET_green_hill_ginja_geometry_uvs_02_16"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_01!.data:0x61208",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_01"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_02!.data:0x61558",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_02"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_03!.data:0x6184c",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_03"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_04!.data:0x61be4",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_04"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_05!.data:0x61e84",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_05"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_06!.data:0x620dc",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_06"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_07!.data:0x62364",
+      "format": "asset:CnkDiffuseStream30",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_07"
+    },
+    {
+      "symbol": "green_hill_ginja_geometry_vertices_08!.data:0x62904",
+      "format": "asset:CnkDiffuseStream84",
+      "name": "ASSET_green_hill_ginja_geometry_vertices_08"
+    }
+  ]
+}

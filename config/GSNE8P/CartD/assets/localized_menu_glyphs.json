@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CartLocalizedMenuGlyphsFloatValues!.rodata:0x370",
+      "format": "asset:float:2",
+      "name": "ASSET_CartLocalizedMenuGlyphsFloatValues"
+    }
+  ]
+}

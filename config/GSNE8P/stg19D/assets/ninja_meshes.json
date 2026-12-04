@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_materials_1!.data:0xd8bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_materials_1"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_materials_2!.data:0xd90c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_materials_2"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_materials_3!.data:0xda00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_materials_3"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_materials_4!.data:0xda50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_materials_4"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_materials_5!.data:0xe4ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_materials_5"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_materials_6!.data:0xe5d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_materials_6"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_materials_7!.data:0xe620",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_materials_7"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_meshes_1_1_display_list!.data:0xd920",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_meshes_1_2_display_list!.data:0xd9a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_meshes_3_1_display_list!.data:0xe500",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_meshes_2_1_display_list!.data:0xda60",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_meshes_2_2_display_list!.data:0xdb80",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_meshes_4_1_display_list!.data:0xe640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_meshes_4_2_display_list!.data:0xe680",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_model_1_vertex_arrays_2_components!.data:0xd3d8",
+      "format": "asset:Uint32:124",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_geometry_model_2_vertex_arrays_2_components!.data:0xe11c",
+      "format": "asset:Uint32:89",
+      "name": "ASSET_sonic_shadow_ninja_meshes_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_points_1!.data:0xce08",
+      "format": "asset:NJS_POINT3:124",
+      "name": "ASSET_sonic_shadow_ninja_meshes_points_1"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_points_2!.data:0xdcf0",
+      "format": "asset:NJS_POINT3:89",
+      "name": "ASSET_sonic_shadow_ninja_meshes_points_2"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_textures_1!.data:0xd5c8",
+      "format": "asset:NJS_TEX:173",
+      "name": "ASSET_sonic_shadow_ninja_meshes_textures_1"
+    },
+    {
+      "symbol": "sonic_shadow_ninja_meshes_textures_2!.data:0xe280",
+      "format": "asset:NJS_TEX:123",
+      "name": "ASSET_sonic_shadow_ninja_meshes_textures_2"
+    }
+  ]
+}

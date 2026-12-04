@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_02_display_list!.data:0x1134a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_10"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_1_mesh_entry_00_display_list!.data:0x112ac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_6"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_2_mesh_entry_00_display_list!.data:0x112cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_7"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_00_display_list!.data:0x113340",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_8"
+    },
+    {
+      "symbol": "shared_launcher_with_collision_presets_mesh_sets_3_mesh_entry_01_display_list!.data:0x113440",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_scene_assets_display_list_copy_9"
+    }
+  ]
+}

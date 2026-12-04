@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "CartCoursePieceIndicesCharacters_01!.data:0x2ee140",
+      "format": "asset:s8:321",
+      "name": "ASSET_CartCoursePieceIndicesCharacters_01"
+    },
+    {
+      "symbol": "CartCoursePieceIndicesCharacters_02!.data:0x2ee284",
+      "format": "asset:s8:369",
+      "name": "ASSET_CartCoursePieceIndicesCharacters_02"
+    },
+    {
+      "symbol": "CartCoursePieceIndicesCharacters_03!.data:0x2ee3f8",
+      "format": "asset:s8:88",
+      "name": "ASSET_CartCoursePieceIndicesCharacters_03"
+    },
+    {
+      "symbol": "CartCoursePieceIndicesCharacters_04!.data:0x2ee450",
+      "format": "asset:s8:112",
+      "name": "ASSET_CartCoursePieceIndicesCharacters_04"
+    },
+    {
+      "symbol": "CartCoursePieceIndicesCharacters_05!.data:0x2ee4c0",
+      "format": "asset:s8:123",
+      "name": "ASSET_CartCoursePieceIndicesCharacters_05"
+    }
+  ]
+}

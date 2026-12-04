@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_chunk_mesh_and_model_chunk_model_polygon_list!.data:0xfe7f8",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_egg_golem_chunk_mesh_and_model_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_chunk_mesh_and_model_vertex_list!.data:0xfe8d8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_egg_golem_chunk_mesh_and_model_vertex_list"
+    }
+  ]
+}

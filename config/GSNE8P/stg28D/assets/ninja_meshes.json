@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_ninja_meshes_lights!.data:0x988f8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_pyramid_cave_ninja_meshes_lights"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_vertex_list_3!.data:0x984f8",
+      "format": "asset:Fields_R_u32_u32_A44_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_pyramid_cave_ninja_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "pyramid_cave_swing_launcher_collision_height!.data:0x988f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_988F4"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_chunk_model_4_polygon_list!.data:0x9872c",
+      "format": "asset:Sint16:33",
+      "name": "ASSET_pyramid_cave_ninja_meshes_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_chunk_model_1_polygon_list!.data:0x97028",
+      "format": "asset:Sint16:167",
+      "name": "ASSET_pyramid_cave_ninja_meshes_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_chunk_model_2_polygon_list!.data:0x974cc",
+      "format": "asset:Sint16:713",
+      "name": "ASSET_pyramid_cave_ninja_meshes_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_chunk_model_3_polygon_list!.data:0x982f4",
+      "format": "asset:Sint16:257",
+      "name": "ASSET_pyramid_cave_ninja_meshes_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_vertex_list_1!.data:0x97178",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_pyramid_cave_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_vertex_list_2!.data:0x97a60",
+      "format": "asset:CnkNormalStream90",
+      "name": "ASSET_pyramid_cave_ninja_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "pyramid_cave_ninja_meshes_vertex_list_4!.data:0x98770",
+      "format": "asset:CnkDiffuseStream22",
+      "name": "ASSET_pyramid_cave_ninja_meshes_vertex_list_4"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+char egg_quarters_bombfire_text_1[9] __attribute__((aligned(4))) = "bombfire";
+char egg_quarters_itemp_10ring_label_1[13] __attribute__((aligned(4))) = "itemp_10ring";
+char egg_quarters_itemp_1up_label[10] __attribute__((aligned(4))) = "itemp_1up";
+char egg_quarters_itemp_1up2_label[11] __attribute__((aligned(4))) = "itemp_1up2";
+char egg_quarters_itemp_1up3_label[11] __attribute__((aligned(4))) = "itemp_1up3";
+char egg_quarters_itemp_1up4_label[11] __attribute__((aligned(4))) = "itemp_1up4";
+char egg_quarters_itemp_1up5_label[11] __attribute__((aligned(4))) = "itemp_1up5";
+char egg_quarters_itemp_1up6_label[11] __attribute__((aligned(4))) = "itemp_1up6";
+char egg_quarters_itemp_20ring_label[13] __attribute__((aligned(4))) = "itemp_20ring";
+char egg_quarters_itemp_5ring_label[12] __attribute__((aligned(4))) = "itemp_5ring";
+char egg_quarters_itemp_barrier_text[14] __attribute__((aligned(4))) = "itemp_barrier";

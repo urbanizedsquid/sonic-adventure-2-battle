@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_01_model_polygon_commands!.data:0x26dd8",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_mechanical_scene_models_vertex_commands_01!.data:0x26f3c",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_death_chamber_2p_mechanical_scene_models_vertex_commands_01"
+    }
+  ]
+}

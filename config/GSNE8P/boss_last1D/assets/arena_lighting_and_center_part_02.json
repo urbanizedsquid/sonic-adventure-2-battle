@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_arena_routes_and_archive_names_stage_path_angle_point_gc_values_01!.data:0xaba70",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_boss_last1_arena_routes_and_archive_names_stage_path_angle_point_gc_values_01"
+    },
+    {
+      "symbol": "boss_last1_arena_routes_and_archive_names_stage_path_angle_point_gc_values_02!.data:0xabb5c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_boss_last1_arena_routes_and_archive_names_stage_path_angle_point_gc_values_02"
+    }
+  ]
+}

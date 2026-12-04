@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_pressure_switch_texture_and_dust_model_polygons!.data:0xcf62c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_short_pyramid_2p_pressure_switch_texture_and_dust_model_polygons"
+    },
+    {
+      "symbol": "short_pyramid_2p_pressure_switch_texture_and_dust_vertices!.data:0xcf6ec",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_short_pyramid_2p_pressure_switch_texture_and_dust_vertices"
+    }
+  ]
+}

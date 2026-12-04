@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_model_vertex_arrays_2_components!.data:0x4fbec",
+      "format": "asset:Uint32:173",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_vertices_points!.data:0x4f3d0",
+      "format": "asset:NJS_POINT3:173",
+      "name": "ASSET_sky_rail_miu_scenery_vertices_points"
+    }
+  ]
+}

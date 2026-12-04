@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_early_stage_material_animation_stage_uv_program!.data:0x8248",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A26_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_E",
+      "name": "ASSET_boss_last1_early_stage_material_animation_stage_uv_program"
+    },
+    {
+      "symbol": "biolizardProjectileAnimationFrameStep!.data:0x8360",
+      "format": "asset:f32:10",
+      "name": "ASSET_lbl_86_data_8360"
+    },
+    {
+      "symbol": "biolizardProjectileTargetHeights!.data:0x83d0",
+      "format": "asset:f32:2",
+      "name": "ASSET_lbl_86_data_83D0"
+    },
+    {
+      "symbol": "biolizardSplashPower!.data:0x83d8",
+      "format": "asset:f32:1",
+      "name": "ASSET_lbl_86_data_83D8"
+    },
+    {
+      "symbol": "biolizardSplashSize!.data:0x83dc",
+      "format": "asset:f32:1",
+      "name": "ASSET_lbl_86_data_83DC"
+    }
+  ]
+}

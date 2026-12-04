@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_background_chunk_model_03_panel_five_strip_uv_program!.data:0x43b3c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A4_A2_s16_E_R_s16_s16_A4_A2_s16_E_R_s16_s16_A4_A2_s16_E_R_s16_s16_A4_A2_s16_E_R_s16_s16_A4_A2_s16_E_E",
+      "name": "ASSET_cannons_core_eggman_background_chunk_model_03_panel_five_strip_uv_program"
+    },
+    {
+      "symbol": "cannons_core_eggman_background_chunk_model_03_vertex_commands!.data:0x43a60",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_eggman_background_chunk_model_03_vertex_commands"
+    }
+  ]
+}

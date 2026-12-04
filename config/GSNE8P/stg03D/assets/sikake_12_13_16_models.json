@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_01_display_list_00!.data:0x11b0a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_1"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_display_list_00!.data:0x11be00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_3"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_display_list_01!.data:0x11bea0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_4"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_display_list_03!.data:0x11c060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_6"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_display_list_04!.data:0x11c0a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_7"
+    },
+    {
+      "symbol": "sikake_12_13_16_pickup_mesh_group_02_display_list_05!.data:0x11c140",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_sikake_12_13_16_models_display_list_copy_8"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_treasure_hint_entry_records!.data:0x43fac",
+      "format": "asset:Fields_R_s8_s8_A3_s16_E:149",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_treasure_hint_entry_records"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_materials!.data:0x45548",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_object_model_meshes_1_indices!.data:0x4555c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_points_1!.data:0x43ae8",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_points_1"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_points_2!.data:0x43bf4",
+      "format": "asset:NJS_POINT3:5",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_points_2"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_points_3!.data:0x43c40",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_points_3"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_points_5!.data:0x43ed0",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_points_5"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_points_6!.data:0x45580",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_points_6"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_vectors!.data:0x455b0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_vectors"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_chunk_model_1_polygon_list!.data:0x44540",
+      "format": "asset:Sint16:730",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_chunk_model_2_polygon_list!.data:0x450ec",
+      "format": "asset:Sint16:108",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_chunk_model_3_polygon_list!.data:0x4530c",
+      "format": "asset:Sint16:108",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_points_4!.data:0x43d4c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_points_4"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_vertex_list_1!.data:0x44af4",
+      "format": "asset:CnkDiffuseStream92",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_vertex_list_1"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_vertex_list_2!.data:0x451c4",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_vertex_list_2"
+    },
+    {
+      "symbol": "pumpkin_hill_pumpkin_hill_paths_and_scenery_vertex_list_3!.data:0x453e4",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_pumpkin_hill_pumpkin_hill_paths_and_scenery_vertex_list_3"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_stage_resource_mechanix_uvkeys_records_bank_1!.data:0x96660",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A4_R_s16_s16_E_E",
+      "name": "ASSET_death_chamber_stage_resource_mechanix_uvkeys_records_bank_1"
+    }
+  ]
+}

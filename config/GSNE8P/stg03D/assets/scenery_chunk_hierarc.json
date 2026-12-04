@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_scenery_chunk_hierarchy_chunk_object_2!.data:0xc48a4",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_green_forest_scenery_chunk_hierarchy_chunk_object_2"
+    },
+    {
+      "symbol": "green_forest_vine_speed_increment!.data:0xc4870",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C4870"
+    },
+    {
+      "symbol": "green_forest_roltuta_speed_bend_scale!.data:0xc4874",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C4874"
+    },
+    {
+      "symbol": "green_forest_roltuta_acceleration_bend_scale!.data:0xc4878",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_data_C4878"
+    },
+    {
+      "symbol": "green_forest_chunk_model_hierarchy_chunk_object_1_model_polygon_list!.data:0xc48dc",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_green_forest_chunk_model_hierarchy_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "green_forest_scenery_chunk_hierarchy_points!.data:0xc4858",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_green_forest_scenery_chunk_hierarchy_points"
+    },
+    {
+      "symbol": "green_forest_scenery_chunk_hierarchy_chunk_model_polygon_list!.data:0xc4668",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_green_forest_scenery_chunk_hierarchy_chunk_model_polygon_list"
+    }
+  ]
+}

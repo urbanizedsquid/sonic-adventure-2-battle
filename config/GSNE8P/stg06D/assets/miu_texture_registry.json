@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_miu_scenery_materials_geometry_materials_1!.data:0x50f08",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sky_rail_miu_scenery_materials_geometry_materials_1"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_materials_geometry_materials_2!.data:0x50f58",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_materials_geometry_materials_2"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_materials_geometry_materials_3!.data:0x50f60",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_materials_geometry_materials_3"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_materials_points!.data:0x50a88",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_sky_rail_miu_scenery_materials_points"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_materials_textures!.data:0x50dc8",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_sky_rail_miu_scenery_materials_textures"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_meshes_geometry_object_1_model_vertex_arrays_2_components!.data:0x50cf8",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_sky_rail_miu_scenery_meshes_geometry_object_1_model_vertex_arrays_2_components"
+    }
+  ]
+}

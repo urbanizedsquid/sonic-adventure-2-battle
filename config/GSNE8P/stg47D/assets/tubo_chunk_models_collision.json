@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_breakable_prop_collision_shapes!.data:0x5ff94",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_pyramid_2p_breakable_prop_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_race_breakable_prop_shatter_debris_speed!.data:0x5ffd0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_5FFD0"
+    },
+    {
+      "symbol": "pyramid_race_breakable_prop_shatter_debris_dispersion!.data:0x5ffd4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_5FFD4"
+    },
+    {
+      "symbol": "pyramid_race_breakable_prop_shatter_y!.data:0x5ffd8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_47_data_5FFD8"
+    },
+    {
+      "symbol": "short_pyramid_2p_breakable_prop_signed_word!.data:0x5ffc4",
+      "format": "asset:s32",
+      "name": "ASSET_short_pyramid_2p_breakable_prop_signed_word"
+    }
+  ]
+}

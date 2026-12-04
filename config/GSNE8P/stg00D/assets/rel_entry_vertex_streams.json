@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_stage_path_tables_route_points_1!.data:0x13758",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:3",
+      "name": "ASSET_basic_test_stage_path_tables_route_points_1"
+    },
+    {
+      "symbol": "basic_test_stage_path_tables_route_points_2!.data:0x137a4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:3",
+      "name": "ASSET_basic_test_stage_path_tables_route_points_2"
+    },
+    {
+      "symbol": "basic_test_stage_path_tables_route_points_3!.data:0x137f0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:59",
+      "name": "ASSET_basic_test_stage_path_tables_route_points_3"
+    }
+  ]
+}

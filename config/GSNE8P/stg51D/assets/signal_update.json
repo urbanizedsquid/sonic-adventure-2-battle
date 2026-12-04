@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ShortDeck2pSceneFloatValues_01!.rodata:0x168",
+      "format": "asset:float:1",
+      "name": "ASSET_ShortDeck2pSceneFloatValues_01"
+    },
+    {
+      "symbol": "ShortDeck2pSceneFloatValues_02!.rodata:0x16c",
+      "format": "asset:float:1",
+      "name": "ASSET_ShortDeck2pSceneFloatValues_02"
+    }
+  ]
+}

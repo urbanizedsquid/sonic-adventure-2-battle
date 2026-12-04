@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_chunk_diffuse_model_model_polygon_commands!.data:0x8ca34",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_short_pyramid_2p_chunk_diffuse_model_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_chunk_diffuse_model_vertex_commands!.data:0x8ca9c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_short_pyramid_2p_chunk_diffuse_model_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+#if defined(SA2B_STAGE_06)
+#define PLACEMENT_TARGET_SETTINGS_ASSET "assets/stg06D/placement_target_models.inc"
+#define PLACEMENT_TARGET_TEXTURE_LISTS_ASSET "assets/stg06D/sky_rail_placement_target_models_texture_list_table.inc"
+#define PLACEMENT_TARGET_GINJA_ASSET "assets/stg06D/PlacementTargetGinjaModels.inc"
+#define PLACEMENT_TARGET_CHUNK_MODELS "src/OBJECT/shared/assets/terrain/placement/placement_target_chunk_models.inc"
+#define PlacementTargetExtraTextures shared_placement_target_texture_list
+#define PlacementTargetTextureLists sky_rail_placement_target_models_texture_list_table
+#define PlacementTargetTextureListsFields sky_rail_placement_target_models_texture_list_table_fields_0
+#elif defined(SA2B_STAGE_11)
+#define PLACEMENT_TARGET_SETTINGS_ASSET "assets/stg11D/placement_target_models.inc"
+#define PLACEMENT_TARGET_TEXTURE_LISTS_ASSET "assets/stg11D/iron_gate_placement_target_models_texture_lists.inc"
+#define PLACEMENT_TARGET_GINJA_ASSET "assets/stg11D/PlacementTargetGinjaModels.inc"
+#define PLACEMENT_TARGET_CHUNK_MODELS "src/OBJECT/shared/assets/terrain/placement/placement_target_chunk_models.inc"
+#define PlacementTargetExtraTextures shared_placement_target_texture_list
+#define PlacementTargetTextureLists iron_gate_placement_target_models_texture_lists
+#define PlacementTargetTextureListsFields iron_gate_placement_target_models_texture_lists_fields_0
+#elif defined(SA2B_STAGE_22)
+#define PLACEMENT_TARGET_SETTINGS_ASSET "assets/stg22D/placement_target_models.inc"
+#define PLACEMENT_TARGET_TEXTURE_LISTS_ASSET "assets/stg22D/crazy_gadget_placement_target_models_texture_lists.inc"
+#define PLACEMENT_TARGET_GINJA_ASSET "assets/stg22D/PlacementTargetGinjaModels.inc"
+#define PLACEMENT_TARGET_CHUNK_MODELS "src/OBJECT/shared/assets/iron_gate_2p/collision/iron_gate_2p_placement_target_models.inc"
+#define PlacementTargetExtraTextures shared_placement_target_models_texture_lists_2
+#define PlacementTargetTextureLists crazy_gadget_placement_target_models_texture_lists
+#define PlacementTargetTextureListsFields crazy_gadget_placement_target_models_texture_lists_fields_0
+#else
+#define PLACEMENT_TARGET_SETTINGS_ASSET "assets/stg14D/placement_target_models.inc"
+#define PLACEMENT_TARGET_TEXTURE_LISTS_ASSET "assets/stg14D/radical_highway_placement_target_models_texture_lists.inc"
+#define PLACEMENT_TARGET_GINJA_ASSET "assets/stg14D/PlacementTargetGinjaModels.inc"
+#define PLACEMENT_TARGET_CHUNK_MODELS "src/OBJECT/shared/assets/iron_gate_2p/collision/iron_gate_2p_placement_target_models.inc"
+#define PlacementTargetExtraTextures shared_placement_target_models_texture_lists_2
+#define PlacementTargetTextureLists radical_highway_placement_target_models_texture_lists
+#define PlacementTargetTextureListsFields radical_highway_placement_target_models_texture_lists_fields_0
+#endif
+
+#include PLACEMENT_TARGET_SETTINGS_ASSET
+#include PLACEMENT_TARGET_CHUNK_MODELS
+
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "common/model_render_info.h"
+
+size_assert(CCL_INFO, 48);
+
+NJS_TEXLIST *PlacementTargetTextureLists[5] = {
+#include PLACEMENT_TARGET_TEXTURE_LISTS_ASSET
+    PlacementTargetTextureListsFields(&PlacementTargetBaseTextures, &PlacementTargetFlareTextures, &PlacementTargetAccentTextures, &PlacementTargetExtraTextures),
+};
+
+ModelRenderInfo PlacementTargetGinjaModels = {
+#include PLACEMENT_TARGET_GINJA_ASSET
+    PlacementTargetGinjaModels_fields_0(&PlacementTargetBaseTextures, NULL)
+};
+
+CCL_INFO PlacementTargetCollision = {
+ASSET_PlacementTargetCollision
+};
+
+NJS_POINT3 PlacementTargetFlarePoint = {
+ASSET_PlacementTargetFlarePoint
+};
+f32 PlacementTargetFlareSize =
+ASSET_PlacementTargetFlareSize
+;
+f32 PlacementTargetFlareOffset =
+ASSET_PlacementTargetFlareOffset
+;

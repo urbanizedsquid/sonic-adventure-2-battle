@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "MiuBasicGinjaMeshSet1Entry0DisplayList!.data:0x4dd20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_miu_ginja_basic_models_display_list_copy_1"
+    },
+    {
+      "symbol": "MiuBasicGinjaMeshSet1Entry1DisplayList!.data:0x4dd40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_miu_ginja_basic_models_display_list_copy_2"
+    },
+    {
+      "symbol": "MiuBasicGinjaMeshSet1Entry2DisplayList!.data:0x4ddc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_miu_ginja_basic_models_display_list_copy_3"
+    },
+    {
+      "symbol": "MiuBasicGinjaMeshSet1Entry3DisplayList!.data:0x4de00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_miu_ginja_basic_models_display_list_copy_4"
+    },
+    {
+      "symbol": "MiuBasicGinjaMeshSet1Entry4DisplayList!.data:0x4dea0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_miu_ginja_basic_models_display_list_copy_5"
+    },
+    {
+      "symbol": "shared_miu_ginja_basic_models_points_2!.data:0x4dfcc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_shared_miu_ginja_basic_models_points_2"
+    },
+    {
+      "symbol": "shared_miu_ginja_basic_models_texcoords_2!.data:0x4e0ec",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_miu_ginja_basic_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_miu_ginja_basic_models_vectors_2!.data:0x4e05c",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_shared_miu_ginja_basic_models_vectors_2"
+    }
+  ]
+}

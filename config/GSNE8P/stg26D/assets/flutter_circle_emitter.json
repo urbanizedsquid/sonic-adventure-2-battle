@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_flutter_circle_emitter_vector_records_1!.rodata:0x7e0",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_egg_quarters_flutter_circle_emitter_vector_records_1"
+    },
+    {
+      "symbol": "egg_quarters_flutter_circle_emitter_vector_records_2!.rodata:0x7ec",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_egg_quarters_flutter_circle_emitter_vector_records_2"
+    }
+  ]
+}

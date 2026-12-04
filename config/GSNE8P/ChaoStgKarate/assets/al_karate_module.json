@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "AL_KarateMasterTaskName!.data:0xb10",
+      "format": "asset:u8:16",
+      "name": "ASSET_AL_KarateMasterTaskName"
+    },
+    {
+      "symbol": "ChaoStgKarateEpilogMessage!.data:0xb20",
+      "format": "asset:u8:22",
+      "name": "ASSET_ChaoStgKarateEpilogMessage"
+    },
+    {
+      "symbol": "ChaoStgKaratePrologMessage!.data:0xaf8",
+      "format": "asset:u8:22",
+      "name": "ASSET_ChaoStgKaratePrologMessage"
+    }
+  ]
+}

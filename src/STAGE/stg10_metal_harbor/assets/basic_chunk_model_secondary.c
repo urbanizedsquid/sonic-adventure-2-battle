@@ -1,0 +1,389 @@
+#include "assets/stg10D/basic_chunk_model_secondary.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24)==24)?1:-1];
+extern char metal_harbor_miu128_mh001_label_2[13];
+extern char metal_harbor_miu128_mh003_label_1[13];
+extern char metal_harbor_miu64_mh005_label_1[12];
+extern char metal_harbor_pr64_15_label_2[8];
+extern char metal_harbor_pr64_3_label_2[7];
+extern char metal_harbor_pr_kage32_label_2[10];
+extern NJS_TEXNAME metal_harbor_basic_chunk_model_secondary_texture_names[6];
+extern NJS_TEXLIST shared_basic_chunk_model_secondary_texture_list;
+extern NJS_POINT3 metal_harbor_basic_chunk_model_secondary_vertex_arrays_1_components[100];
+extern Uint32 metal_harbor_basic_chunk_model_secondary_vertex_arrays_2_components[100];
+extern NJS_TEX metal_harbor_basic_chunk_model_secondary_vertex_arrays_3_components[118];
+extern GJS_ARRAY metal_harbor_basic_chunk_model_secondary_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_materials[1];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_materials[1];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_materials[1];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_materials[1];
+extern Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_display_list[64];
+extern Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_display_list[64];
+extern Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_display_list[32];
+extern Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_display_list[96];
+extern Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_display_list[256];
+extern GJS_MESHSET metal_harbor_basic_chunk_model_secondary_geometry_meshes_1[5];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_materials[10];
+extern Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_display_list[32];
+extern GJS_MESHSET metal_harbor_basic_chunk_model_secondary_geometry_meshes_2[1];
+extern GJS_MODEL shared_basic_chunk_model_secondary_ginja_models_copy;
+extern NJS_MATERIAL metal_harbor_basic_chunk_model_secondary_ninja_materials[1];
+extern Sint16 metal_harbor_basic_chunk_model_secondary_object_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_basic_chunk_model_secondary_object_model_meshes[1];
+extern NJS_POINT3 metal_harbor_basic_chunk_model_secondary_object_model_points[8];
+extern NJS_VECTOR metal_harbor_basic_chunk_model_secondary_object_model_normals[8];
+extern NJS_MODEL metal_harbor_basic_chunk_model_secondary_object_model;
+extern NJS_OBJECT metal_harbor_basic_chunk_model_secondary_object;
+
+char metal_harbor_miu128_mh001_label_2[13] __attribute__((aligned(4))) = "miu128_mh001";
+
+char metal_harbor_miu128_mh003_label_1[13] __attribute__((aligned(4))) = "miu128_mh003";
+
+char metal_harbor_miu64_mh005_label_1[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char metal_harbor_pr64_15_label_2[8] __attribute__((aligned(4))) = "pr64_15";
+
+char metal_harbor_pr64_3_label_2[7] __attribute__((aligned(4))) = "pr64_3";
+
+char metal_harbor_pr_kage32_label_2[10] __attribute__((aligned(4))) = "pr_kage32";
+
+NJS_TEXNAME metal_harbor_basic_chunk_model_secondary_texture_names[6] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_secondary_texture_names.inc"
+    { metal_harbor_basic_chunk_model_secondary_texture_names_fields_0(metal_harbor_miu128_mh001_label_2) },
+    { metal_harbor_basic_chunk_model_secondary_texture_names_fields_1(metal_harbor_miu128_mh003_label_1) },
+    { metal_harbor_basic_chunk_model_secondary_texture_names_fields_2(metal_harbor_miu64_mh005_label_1) },
+    { metal_harbor_basic_chunk_model_secondary_texture_names_fields_3(metal_harbor_pr64_15_label_2) },
+    { metal_harbor_basic_chunk_model_secondary_texture_names_fields_4(metal_harbor_pr64_3_label_2) },
+    { metal_harbor_basic_chunk_model_secondary_texture_names_fields_5(metal_harbor_pr_kage32_label_2) },
+};
+
+NJS_TEXLIST shared_basic_chunk_model_secondary_texture_list = {
+#include "assets/stg10D/shared_basic_chunk_model_secondary_texture_lists_copy.inc"
+    shared_basic_chunk_model_secondary_texture_lists_copy_fields_0(metal_harbor_basic_chunk_model_secondary_texture_names)
+};
+
+NJS_POINT3 metal_harbor_basic_chunk_model_secondary_vertex_arrays_1_components[100] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_basic_chunk_model_secondary_vertex_arrays_2_components[100] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_basic_chunk_model_secondary_vertex_arrays_3_components[118] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_basic_chunk_model_secondary_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_secondary_vertex_arrays.inc"
+    { metal_harbor_basic_chunk_model_secondary_vertex_arrays_fields_0(metal_harbor_basic_chunk_model_secondary_vertex_arrays_1_components) },
+    { metal_harbor_basic_chunk_model_secondary_vertex_arrays_fields_1(metal_harbor_basic_chunk_model_secondary_vertex_arrays_2_components) },
+    { metal_harbor_basic_chunk_model_secondary_vertex_arrays_fields_2(metal_harbor_basic_chunk_model_secondary_vertex_arrays_3_components) },
+    { metal_harbor_basic_chunk_model_secondary_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_materials[10] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_materials
+};
+
+Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_display_list[256] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_display_list
+};
+
+GJS_MESHSET metal_harbor_basic_chunk_model_secondary_geometry_meshes_1[5] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_secondary_geometry_meshes_1.inc"
+    { metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_fields_0(metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_materials, metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_1_display_list) },
+    { metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_fields_1(metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_materials, metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_2_display_list) },
+    { metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_fields_2(metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_materials, metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_3_display_list) },
+    { metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_fields_3(metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_materials, metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_4_display_list) },
+    { metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_fields_4(metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_materials, metal_harbor_basic_chunk_model_secondary_geometry_meshes_1_5_display_list) },
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_materials[10] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_materials
+};
+
+Uint8 metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET metal_harbor_basic_chunk_model_secondary_geometry_meshes_2[1] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_secondary_geometry_meshes_2.inc"
+    { metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_fields_0(metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_materials, metal_harbor_basic_chunk_model_secondary_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL shared_basic_chunk_model_secondary_ginja_models_copy = {
+#include "assets/stg10D/shared_basic_chunk_model_secondary_ginja_models_copy.inc"
+    shared_basic_chunk_model_secondary_ginja_models_copy_fields_0(metal_harbor_basic_chunk_model_secondary_vertex_arrays, NULL, metal_harbor_basic_chunk_model_secondary_geometry_meshes_1, metal_harbor_basic_chunk_model_secondary_geometry_meshes_2)
+};
+
+NJS_MATERIAL metal_harbor_basic_chunk_model_secondary_ninja_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_ninja_materials
+};
+
+Sint16 metal_harbor_basic_chunk_model_secondary_object_model_meshes_1_indices[20] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 metal_harbor_basic_chunk_model_secondary_object_model_meshes[1] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_secondary_obj_t_model_meshes.inc"
+metal_harbor_basic_chunk_model_secondary_obj_t_model_meshes_fields_0(metal_harbor_basic_chunk_model_secondary_object_model_meshes_1_indices)
+};
+
+NJS_POINT3 metal_harbor_basic_chunk_model_secondary_object_model_points[8] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_object_model_points
+};
+
+NJS_VECTOR metal_harbor_basic_chunk_model_secondary_object_model_normals[8] = {
+ASSET_metal_harbor_basic_chunk_model_secondary_object_model_normals
+};
+
+NJS_MODEL metal_harbor_basic_chunk_model_secondary_object_model = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_secondary_object_model.inc"
+    metal_harbor_basic_chunk_model_secondary_object_model_fields_0(metal_harbor_basic_chunk_model_secondary_object_model_points, metal_harbor_basic_chunk_model_secondary_object_model_normals, (NJS_MESHSET*)&metal_harbor_basic_chunk_model_secondary_object_model_meshes, metal_harbor_basic_chunk_model_secondary_ninja_materials)
+};
+
+NJS_OBJECT metal_harbor_basic_chunk_model_secondary_object = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_secondary_object.inc"
+    metal_harbor_basic_chunk_model_secondary_object_fields_0(&metal_harbor_basic_chunk_model_secondary_object_model, NULL, NULL)
+};
+
+#include "assets/stg10D/sliding_platform_reso.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njtexture.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_TEXLIST shared_basic_chunk_model_secondary_texture_list;
+
+NJS_TEXLIST *metal_harbor_sliding_platform_resources_texture_lists[2] = {
+#include "assets/stg10D/metal_harbor_sliding_platform_resources_texture_lists.inc"
+    metal_harbor_sliding_platform_resources_texture_lists_fields_0(&shared_basic_chunk_model_secondary_texture_list),
+};
+
+CCL_INFO metal_harbor_sliding_platform_resources_collision_shapes = {
+ASSET_metal_harbor_sliding_platform_resources_collision_shapes
+};
+
+#include "assets/stg10D/harbor_ginja_and_basi.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+char metal_harbor_miu128_mh003_label_2[13] __attribute__((aligned(4))) = "miu128_mh003";
+
+char metal_harbor_miu64_mh005_label_2[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char metal_harbor_miu64_mh010_label_1[12] __attribute__((aligned(4))) = "miu64_mh010";
+
+char metal_harbor_pr128_7_label_2[8] __attribute__((aligned(4))) = "pr128_7";
+
+char metal_harbor_pr256_2_label_2[8] __attribute__((aligned(4))) = "pr256_2";
+
+char metal_harbor_pr64_17_label_2[8] __attribute__((aligned(4))) = "pr64_17";
+
+char metal_harbor_pr64_3_label_3[7] __attribute__((aligned(4))) = "pr64_3";
+
+NJS_TEXNAME metal_harbor_harbor_ginja_and_basic_models_texture_names[7] = {
+#include "assets/stg10D/metal_harbor_harbor_ginja_and_basic_models_texture_names.inc"
+    { metal_harbor_harbor_ginja_and_basic_models_texture_names_fields_0(metal_harbor_miu128_mh003_label_2) },
+    { metal_harbor_harbor_ginja_and_basic_models_texture_names_fields_1(metal_harbor_miu64_mh005_label_2) },
+    { metal_harbor_harbor_ginja_and_basic_models_texture_names_fields_2(metal_harbor_miu64_mh010_label_1) },
+    { metal_harbor_harbor_ginja_and_basic_models_texture_names_fields_3(metal_harbor_pr128_7_label_2) },
+    { metal_harbor_harbor_ginja_and_basic_models_texture_names_fields_4(metal_harbor_pr256_2_label_2) },
+    { metal_harbor_harbor_ginja_and_basic_models_texture_names_fields_5(metal_harbor_pr64_17_label_2) },
+    { metal_harbor_harbor_ginja_and_basic_models_texture_names_fields_6(metal_harbor_pr64_3_label_3) },
+};
+
+NJS_TEXLIST shared_harbor_ginja_and_basic_model_texture_list = {
+#include "assets/stg10D/shared_harbor_ginja_and_basic_models_texture_lists_copy.inc"
+    shared_harbor_ginja_and_basic_models_texture_lists_copy_fields_0(metal_harbor_harbor_ginja_and_basic_models_texture_names)
+};
+
+NJS_POINT3 metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_1_components[169] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_2_components[169] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_3_components[204] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_harbor_ginja_and_basic_models_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_harbor_ginja_and_basic_models_vertex_arrays.inc"
+    { metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_fields_0(metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_1_components) },
+    { metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_fields_1(metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_2_components) },
+    { metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_fields_2(metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_3_components) },
+    { metal_harbor_harbor_ginja_and_basic_models_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_materials[10] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_materials
+};
+
+GJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_materials[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_materials
+};
+
+GJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_materials[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_materials
+};
+
+GJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_materials[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_materials
+};
+
+GJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_materials[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_materials
+};
+
+GJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_materials[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_materials
+};
+
+GJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_materials[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_materials
+};
+
+Uint8 metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_display_list
+};
+
+Uint8 metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_display_list
+};
+
+Uint8 metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_display_list[320] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_display_list
+};
+
+Uint8 metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_display_list
+};
+
+Uint8 metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_display_list
+};
+
+Uint8 metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_display_list
+};
+
+Uint8 metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_display_list
+};
+
+GJS_MESHSET metal_harbor_harbor_ginja_and_basic_models_geometry_meshes[7] = {
+#include "assets/stg10D/metal_harbor_harbor_ginja_and_basic_models_geometry_meshes.inc"
+    { metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_fields_0(metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_materials, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_1_display_list) },
+    { metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_fields_1(metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_materials, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_2_display_list) },
+    { metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_fields_2(metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_materials, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_3_display_list) },
+    { metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_fields_3(metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_materials, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_4_display_list) },
+    { metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_fields_4(metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_materials, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_5_display_list) },
+    { metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_fields_5(metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_materials, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_6_display_list) },
+    { metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_fields_6(metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_materials, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes_7_display_list) },
+};
+
+GJS_MODEL shared_harbor_ginja_and_basic_models_ginja_models_copy = {
+#include "assets/stg10D/shared_harbor_ginja_and_basic_models_ginja_models_copy.inc"
+    shared_harbor_ginja_and_basic_models_ginja_models_copy_fields_0(metal_harbor_harbor_ginja_and_basic_models_vertex_arrays, NULL, metal_harbor_harbor_ginja_and_basic_models_geometry_meshes, NULL)
+};
+
+NJS_MATERIAL metal_harbor_harbor_ginja_and_basic_models_ninja_materials[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_ninja_materials
+};
+
+Sint16 metal_harbor_harbor_ginja_and_basic_models_object_model_meshes_1_indices[34] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 metal_harbor_harbor_ginja_and_basic_models_object_model_meshes[1] = {
+#include "assets/stg10D/metal_harbor_harbor_ginja_and_basic_models_o_t_model_meshes.inc"
+metal_harbor_harbor_ginja_and_basic_models_o_t_model_meshes_fields_0(metal_harbor_harbor_ginja_and_basic_models_object_model_meshes_1_indices)
+};
+
+NJS_POINT3 metal_harbor_harbor_ginja_and_basic_models_object_model_points[16] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_object_model_points
+};
+
+NJS_VECTOR metal_harbor_harbor_ginja_and_basic_models_object_model_normals[16] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_object_model_normals
+};
+
+NJS_MODEL metal_harbor_harbor_ginja_and_basic_models_object_model = {
+#include "assets/stg10D/metal_harbor_harbor_ginja_and_basic_models_object_model.inc"
+    metal_harbor_harbor_ginja_and_basic_models_object_model_fields_0(metal_harbor_harbor_ginja_and_basic_models_object_model_points, metal_harbor_harbor_ginja_and_basic_models_object_model_normals, (NJS_MESHSET*)&metal_harbor_harbor_ginja_and_basic_models_object_model_meshes, metal_harbor_harbor_ginja_and_basic_models_ninja_materials)
+};
+
+NJS_OBJECT metal_harbor_harbor_ginja_and_basic_models_object = {
+#include "assets/stg10D/metal_harbor_harbor_ginja_and_basic_models_object.inc"
+    metal_harbor_harbor_ginja_and_basic_models_object_fields_0(&metal_harbor_harbor_ginja_and_basic_models_object_model, NULL, NULL)
+};
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+NJS_TEXLIST *metal_harbor_harbor_ginja_and_basic_models_texture_lists[2] = {
+#include "assets/stg10D/metal_harbor_harbor_ginja_and_basic_models_texture_lists.inc"
+    metal_harbor_harbor_ginja_and_basic_models_texture_lists_fields_0(&shared_harbor_ginja_and_basic_model_texture_list),
+};
+
+CCL_INFO metal_harbor_harbor_ginja_and_basic_models_collision_shapes[1] = {
+ASSET_metal_harbor_harbor_ginja_and_basic_models_collision_shapes
+};

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "enemyParticleAngularVelocityOffsetDegrees!.sdata2:0x803b07ac",
+      "format": "asset:f32",
+      "name": "ASSET_enemyParticleAngularVelocityOffsetDegrees"
+    },
+    {
+      "symbol": "enemyParticleAngularVelocityRangeDegrees!.sdata2:0x803b07a8",
+      "format": "asset:f32",
+      "name": "ASSET_enemyParticleAngularVelocityRangeDegrees"
+    },
+    {
+      "symbol": "particleOscillationPhaseRange!.sdata2:0x803b07b0",
+      "format": "asset:f32",
+      "name": "ASSET_particleOscillationPhaseRange"
+    },
+    {
+      "symbol": "alParticleAngularVelocityOffsetDegrees!.sdata2:0x803b07a0",
+      "format": "asset:f32",
+      "name": "ASSET_alParticleAngularVelocityOffsetDegrees"
+    },
+    {
+      "symbol": "alParticleAngularVelocityRangeDegrees!.sdata2:0x803b079c",
+      "format": "asset:f32",
+      "name": "ASSET_alParticleAngularVelocityRangeDegrees"
+    },
+    {
+      "symbol": "particleInitialAngleOffsetDegrees!.sdata2:0x803b0798",
+      "format": "asset:f32",
+      "name": "ASSET_particleInitialAngleOffsetDegrees"
+    },
+    {
+      "symbol": "particleInitialAngleRangeDegrees!.sdata2:0x803b0790",
+      "format": "asset:f32",
+      "name": "ASSET_particleInitialAngleRangeDegrees"
+    },
+    {
+      "symbol": "particleEmittersRandomSampleScale!.sdata2:0x803b0794",
+      "format": "asset:f32",
+      "name": "ASSET_particle_emitters_float_one_over_32768"
+    },
+    {
+      "symbol": "particle_emitters_float_zero!.sdata2:0x803b07a4",
+      "format": "asset:f32",
+      "name": "ASSET_particle_emitters_float_zero"
+    }
+  ]
+}

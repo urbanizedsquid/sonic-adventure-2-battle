@@ -1,0 +1,234 @@
+#if !defined(FRAGMENT_COLLAPSE_COLLISION_SETTINGS)
+#include "assets/stg49D/render_objects.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[15];
+    Uint32 end;
+} CnkNormalStream15;
+size_assert(CnkNormalStream15,372);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[21];
+    Uint32 end;
+} CnkNormalStream21;
+size_assert(CnkNormalStream21,516);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[37];
+    Uint32 end;
+} CnkNormalStream37;
+size_assert(CnkNormalStream37,900);
+extern char aquatic_mine_2p_render_objects_sikake_17_64_texture_name[13];
+extern NJS_TEXNAME aquatic_mine_2p_render_objects_texture_names_01[1];
+extern NJS_TEXLIST FragmentCollapseTextures;
+extern NJS_POINT3 aquatic_mine_2p_render_objects_positions[152];
+extern NJS_VECTOR aquatic_mine_2p_render_objects_normals_01[152];
+extern NJS_TEX aquatic_mine_2p_render_objects_uvs_02[272];
+extern GJS_ARRAY aquatic_mine_2p_render_objects_vertex_arrays[4];
+extern GJS_MATERIAL aquatic_mine_2p_render_objects_mesh_materials[10];
+extern GJS_MATERIAL aquatic_mine_2p_render_objects_mesh_materials_01[1];
+extern Uint8 aquatic_mine_2p_render_objects_display_list[672];
+extern Uint8 aquatic_mine_2p_render_objects_display_list_01[544];
+extern GJS_MESHSET aquatic_mine_2p_render_objects_mesh_sets[2];
+extern GJS_MODEL FragmentCollapseModel;
+extern NJS_TEXNAME aquatic_mine_2p_render_objects_texture_descriptors_01[1];
+extern NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_01;
+extern Sint16 aquatic_mine_2p_render_objects_polygons_01[111];
+extern CnkNormalStream15 aquatic_mine_2p_render_objects_vertices_01;
+extern NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_01;
+extern NJS_TEXNAME aquatic_mine_2p_render_objects_texture_descriptors_02[1];
+extern NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_02;
+extern Sint16 aquatic_mine_2p_render_objects_polygons_02[143];
+extern CnkNormalStream21 aquatic_mine_2p_render_objects_vertices_02;
+extern NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_02;
+extern NJS_TEXNAME aquatic_mine_2p_render_objects_texture_descriptors_03[1];
+extern NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_03;
+extern Sint16 aquatic_mine_2p_render_objects_polygons_03[281];
+extern CnkNormalStream37 aquatic_mine_2p_render_objects_vertices_03;
+extern NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_03;
+
+char aquatic_mine_2p_render_objects_sikake_17_64_texture_name[13] __attribute__((aligned(4))) = "sikake_17_64";
+
+NJS_TEXNAME aquatic_mine_2p_render_objects_texture_names_01[1] = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_texture_names_01.inc"
+    { aquatic_mine_2p_render_objects_texture_names_01_fields_0(aquatic_mine_2p_render_objects_sikake_17_64_texture_name) },
+};
+
+NJS_TEXLIST FragmentCollapseTextures = {
+#include "assets/stg49D/FragmentCollapseTextures.inc"
+    FragmentCollapseTextures_fields_0(aquatic_mine_2p_render_objects_texture_names_01)
+};
+
+NJS_POINT3 aquatic_mine_2p_render_objects_positions[152] = {
+ASSET_aquatic_mine_2p_render_objects_positions
+};
+
+NJS_VECTOR aquatic_mine_2p_render_objects_normals_01[152] = {
+ASSET_aquatic_mine_2p_render_objects_normals_01
+};
+
+NJS_TEX aquatic_mine_2p_render_objects_uvs_02[272] = {
+ASSET_aquatic_mine_2p_render_objects_uvs_02
+};
+
+GJS_ARRAY aquatic_mine_2p_render_objects_vertex_arrays[4] = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_vertex_arrays.inc"
+    { aquatic_mine_2p_render_objects_vertex_arrays_fields_0(aquatic_mine_2p_render_objects_positions) },
+    { aquatic_mine_2p_render_objects_vertex_arrays_fields_1(aquatic_mine_2p_render_objects_normals_01) },
+    { aquatic_mine_2p_render_objects_vertex_arrays_fields_2(aquatic_mine_2p_render_objects_uvs_02) },
+    { aquatic_mine_2p_render_objects_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL aquatic_mine_2p_render_objects_mesh_materials[10] = {
+ASSET_aquatic_mine_2p_render_objects_mesh_materials
+};
+
+GJS_MATERIAL aquatic_mine_2p_render_objects_mesh_materials_01[1] = {
+ASSET_aquatic_mine_2p_render_objects_mesh_materials_01
+};
+
+Uint8 aquatic_mine_2p_render_objects_display_list[672] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_render_objects_display_list
+};
+
+Uint8 aquatic_mine_2p_render_objects_display_list_01[544] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_2p_render_objects_display_list_01
+};
+
+GJS_MESHSET aquatic_mine_2p_render_objects_mesh_sets[2] = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_mesh_sets.inc"
+    { aquatic_mine_2p_render_objects_mesh_sets_fields_0(aquatic_mine_2p_render_objects_mesh_materials, aquatic_mine_2p_render_objects_display_list) },
+    { aquatic_mine_2p_render_objects_mesh_sets_fields_1(aquatic_mine_2p_render_objects_mesh_materials_01, aquatic_mine_2p_render_objects_display_list_01) },
+};
+
+GJS_MODEL FragmentCollapseModel = {
+#include "assets/stg49D/FragmentCollapseModel.inc"
+    FragmentCollapseModel_fields_0(aquatic_mine_2p_render_objects_vertex_arrays, NULL, aquatic_mine_2p_render_objects_mesh_sets, NULL)
+};
+
+NJS_TEXNAME aquatic_mine_2p_render_objects_texture_descriptors_01[1] = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_texture_descriptors_01.inc"
+    { aquatic_mine_2p_render_objects_texture_descriptors_01_fields_0(aquatic_mine_2p_render_objects_sikake_17_64_texture_name) },
+};
+
+NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_01 = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_texture_list_01.inc"
+    aquatic_mine_2p_render_objects_texture_list_01_fields_0(aquatic_mine_2p_render_objects_texture_descriptors_01)
+};
+
+Sint16 aquatic_mine_2p_render_objects_polygons_01[111] = {
+ASSET_aquatic_mine_2p_render_objects_polygons_01
+};
+
+CnkNormalStream15 aquatic_mine_2p_render_objects_vertices_01 = {
+ASSET_aquatic_mine_2p_render_objects_vertices_01
+};
+
+NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_01 = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_model_01.inc"
+    aquatic_mine_2p_render_objects_model_01_fields_0((Sint32*)&aquatic_mine_2p_render_objects_vertices_01, aquatic_mine_2p_render_objects_polygons_01)
+};
+
+NJS_TEXNAME aquatic_mine_2p_render_objects_texture_descriptors_02[1] = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_texture_descriptors_02.inc"
+    { aquatic_mine_2p_render_objects_texture_descriptors_02_fields_0(aquatic_mine_2p_render_objects_sikake_17_64_texture_name) },
+};
+
+NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_02 = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_texture_list_02.inc"
+    aquatic_mine_2p_render_objects_texture_list_02_fields_0(aquatic_mine_2p_render_objects_texture_descriptors_02)
+};
+
+Sint16 aquatic_mine_2p_render_objects_polygons_02[143] = {
+ASSET_aquatic_mine_2p_render_objects_polygons_02
+};
+
+CnkNormalStream21 aquatic_mine_2p_render_objects_vertices_02 = {
+ASSET_aquatic_mine_2p_render_objects_vertices_02
+};
+
+NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_02 = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_model_02.inc"
+    aquatic_mine_2p_render_objects_model_02_fields_0((Sint32*)&aquatic_mine_2p_render_objects_vertices_02, aquatic_mine_2p_render_objects_polygons_02)
+};
+
+NJS_TEXNAME aquatic_mine_2p_render_objects_texture_descriptors_03[1] = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_texture_descriptors_03.inc"
+    { aquatic_mine_2p_render_objects_texture_descriptors_03_fields_0(aquatic_mine_2p_render_objects_sikake_17_64_texture_name) },
+};
+
+NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_03 = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_texture_list_03.inc"
+    aquatic_mine_2p_render_objects_texture_list_03_fields_0(aquatic_mine_2p_render_objects_texture_descriptors_03)
+};
+
+Sint16 aquatic_mine_2p_render_objects_polygons_03[281] = {
+ASSET_aquatic_mine_2p_render_objects_polygons_03
+};
+
+CnkNormalStream37 aquatic_mine_2p_render_objects_vertices_03 = {
+ASSET_aquatic_mine_2p_render_objects_vertices_03
+};
+
+NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_03 = {
+#include "assets/stg49D/aquatic_mine_2p_render_objects_model_03.inc"
+    aquatic_mine_2p_render_objects_model_03_fields_0((Sint32*)&aquatic_mine_2p_render_objects_vertices_03, aquatic_mine_2p_render_objects_polygons_03)
+};
+#else
+#include "assets/stg49D/fragment_collapse.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#include "common/fragment_collapse.h"
+
+extern NJS_TEXLIST FragmentCollapseTextures;
+extern NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_01;
+extern NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_01;
+extern NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_02;
+extern NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_02;
+extern NJS_TEXLIST aquatic_mine_2p_render_objects_texture_list_03;
+extern NJS_CNK_MODEL aquatic_mine_2p_render_objects_model_03;
+
+NJS_TEXLIST *AquaticMine2pFragmentCollapseRuntimeRecordsTextureListPointers[5] = { &FragmentCollapseTextures, &aquatic_mine_2p_render_objects_texture_list_01, &aquatic_mine_2p_render_objects_texture_list_02, &aquatic_mine_2p_render_objects_texture_list_03, NULL };
+
+FragmentCollapseSpec fragmentCollapseSpecs[3] = {
+#include "assets/stg49D/F030_specs.inc"
+    { F030_specs_fields_0(&aquatic_mine_2p_render_objects_texture_list_01, &aquatic_mine_2p_render_objects_model_01) },
+    { F030_specs_fields_1(&aquatic_mine_2p_render_objects_texture_list_02, &aquatic_mine_2p_render_objects_model_02) },
+    { F030_specs_fields_2(&aquatic_mine_2p_render_objects_texture_list_03, &aquatic_mine_2p_render_objects_model_03) },
+};
+
+FragmentCollapseRenderInfo fragmentCollapseVisuals[4] = {
+#include "assets/stg49D/F030_visuals.inc"
+    { F030_visuals_fields_0(&FragmentCollapseTextures, 0) },
+    { F030_visuals_fields_1(&aquatic_mine_2p_render_objects_texture_list_01, 0) },
+    { F030_visuals_fields_2(&aquatic_mine_2p_render_objects_texture_list_02, 0) },
+    { F030_visuals_fields_3(&aquatic_mine_2p_render_objects_texture_list_03, 0) },
+};
+
+CCL_INFO fragmentCollapseCollisionShapes[1] = {
+ASSET_fragmentCollapseCollisionShapes
+};
+#endif

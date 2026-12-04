@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "chaoPettingReactionVoiceChance!.rodata:0x9010",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9010"
+    },
+    {
+      "symbol": "albhv_be_petted_float_half!.rodata:0x900c",
+      "format": "asset:f32",
+      "name": "ASSET_albhv_be_petted_float_half"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0x3b1e8",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x3b1e0",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x3b1dc",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x3b1e4",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "RingSeedBounce!.data:0x3b764",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x3b760",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x3b768",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "SnowParticleColor!.data:0x3bce8",
+      "format": "asset:u32",
+      "name": "ASSET_SnowParticleColor"
+    },
+    {
+      "symbol": "WorldItemIconVertices!.data:0x3b614",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_WorldItemIconVertices"
+    },
+    {
+      "symbol": "collisionCylinderInfo!.data:0x3b868",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_collisionCylinderInfo"
+    },
+    {
+      "symbol": "collisionRectangleInfo!.data:0x3b898",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_collisionRectangleInfo"
+    },
+    {
+      "symbol": "collisionSphereInfo!.data:0x3b838",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_collisionSphereInfo"
+    },
+    {
+      "symbol": "collisionWallCircleInfo!.data:0x3b8f8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_collisionWallCircleInfo"
+    },
+    {
+      "symbol": "collisionWallInfo!.data:0x3b8c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_collisionWallInfo"
+    },
+    {
+      "symbol": "shared_bombfire_model_unsigned_words!.data:0x3b1cc",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_model_unsigned_words"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0x3b438",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x3b444",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashHookDataRecord"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0x3b720",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_FogGCDensityModes"
+    },
+    {
+      "symbol": "pool_quest_ring_seed_color!.data:0x3b758",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_lbl_49_data_3B758"
+    },
+    {
+      "symbol": "pool_quest_bombfire_model_chunk_models_polygon_commands!.data:0x3adc0",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_lbl_49_data_3ADC0"
+    },
+    {
+      "symbol": "aquatic_mine_2p_stage_particle_and_hud_vertices!.data:0x3aea8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_aquatic_mine_2p_stage_particle_and_hud_vertices"
+    }
+  ]
+}

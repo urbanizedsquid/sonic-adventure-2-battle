@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_path_count!.data:0x7a044",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_path_count"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_signed_halfwords!.data:0x795cc",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_signed_halfwords"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_vertex_commands!.data:0x7971c",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_vertex_commands"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_polygons_1!.data:0x79b60",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_polygons_1"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_vertices_1!.data:0x79ba8",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_vertices_1"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_polygons_2!.data:0x79cec",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_polygons_2"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_vertices_2!.data:0x79d3c",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_vertices_2"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_polygons_3!.data:0x79eb0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_polygons_3"
+    },
+    {
+      "symbol": "sand_ocean_sikake_09_chunk_models_vertices_3!.data:0x79ef8",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_sand_ocean_sikake_09_chunk_models_vertices_3"
+    }
+  ]
+}

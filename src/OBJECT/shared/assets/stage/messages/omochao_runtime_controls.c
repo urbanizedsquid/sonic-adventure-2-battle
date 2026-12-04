@@ -1,0 +1,43 @@
+#include "assets/stg09D/omochao_runtime_controls.inc"
+
+#include "OBJECT/chunk_geometry.h"
+
+Float omochao_fallback_dialogue_follow_boost_progress_threshold =
+ASSET_omochao_fallback_dialogue_follow_boost_progress_threshold
+;
+
+Float omochao_fallback_dialogue_follow_acceleration_damping =
+ASSET_omochao_fallback_dialogue_follow_acceleration_damping
+;
+
+Sint32 omochao_fallback_dialogue_signed_word_01 =
+ASSET_omochao_fallback_dialogue_signed_word_01
+;
+
+Sint32 omochao_fallback_dialogue_signed_word_02 =
+ASSET_omochao_fallback_dialogue_signed_word_02
+;
+
+Sint32 omochao_fallback_dialogue_signed_word_03 =
+ASSET_omochao_fallback_dialogue_signed_word_03
+;
+
+Sint32 omochao_fallback_dialogue_signed_word_04 =
+ASSET_omochao_fallback_dialogue_signed_word_04
+;
+
+Float omochao_fallback_dialogue_scale_growth_step =
+ASSET_omochao_fallback_dialogue_scale_growth_step
+;
+
+Float omochao_fallback_dialogue_scale_shrink_step =
+ASSET_omochao_fallback_dialogue_scale_shrink_step
+;
+
+Float omochao_fallback_dialogue_animation_speed_step =
+ASSET_omochao_fallback_dialogue_animation_speed_step
+;
+
+Float omochao_fallback_dialogue_animation_speed_scale =
+ASSET_omochao_fallback_dialogue_animation_speed_scale
+;

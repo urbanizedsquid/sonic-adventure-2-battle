@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_kumi_linked_meshes_01_sibling_2_model_polygons!.data:0xdd5f8",
+      "format": "asset:Sint16:458",
+      "name": "ASSET_path_bomber_variant_meshes_polygon_streams"
+    },
+    {
+      "symbol": "mad_space_kumi_linked_meshes_01_sibling_2_model_vertices!.data:0xdd98c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_path_bomber_variant_meshes_polygon_streams_vertex_stream"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "jungle_surface_display_float_value!.rodata:0x10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_rodata_10"
+    },
+    {
+      "symbol": "green_forest_jungle_surface_range_out!.rodata:0x8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_rodata_8"
+    },
+    {
+      "symbol": "green_forest_lifecycle_radius_threshold!.rodata:0xc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_3_rodata_C"
+    },
+    {
+      "symbol": "green_forest_toboku_init_float_three!.rodata:0x14",
+      "format": "asset:f32",
+      "name": "ASSET_green_forest_toboku_init_float_three"
+    }
+  ]
+}

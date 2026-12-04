@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_omochao_hint_spawn_float_values_2!.rodata:0x20c0",
+      "format": "asset:float:2",
+      "name": "ASSET_shared_omochao_hint_spawn_float_values_2"
+    }
+  ]
+}

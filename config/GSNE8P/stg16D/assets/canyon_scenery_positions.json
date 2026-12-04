@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lbl_16_rodata_3A0!.rodata:0x3a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_rodata_3A0"
+    },
+    {
+      "symbol": "lbl_16_rodata_3A4!.rodata:0x3a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_rodata_3A4"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_kumi_linked_meshes_polygons_01!.data:0xde318",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_mad_space_kumi_linked_meshes_polygons_01"
+    },
+    {
+      "symbol": "mad_space_kumi_linked_meshes_polygons_02!.data:0xde7dc",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_mad_space_kumi_linked_meshes_polygons_02"
+    },
+    {
+      "symbol": "mad_space_kumi_linked_meshes_vertices_01!.data:0xde540",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_kumi_linked_meshes_vertices_01"
+    },
+    {
+      "symbol": "mad_space_kumi_linked_meshes_vertices_02!.data:0xdec0c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_mad_space_kumi_linked_meshes_vertices_02"
+    }
+  ]
+}

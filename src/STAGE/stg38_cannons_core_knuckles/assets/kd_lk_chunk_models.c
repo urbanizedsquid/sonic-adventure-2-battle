@@ -1,0 +1,963 @@
+#include "assets/stg38D/kd_lk_chunk_models.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+#include <STAGE/stage_texture_binding.h>
+typedef struct {
+    Uint16 count;
+    Uint16 countPadding;
+    OBJ_ITEMENTRY *entries;
+} StageItemTableGC;
+typedef char CheckSize_StageItemTableGC[(sizeof(StageItemTableGC)==8)?1:-1];
+typedef struct {
+    Uint32 flags;
+    void *entries;
+} StagePlayerRegion;
+typedef char CheckSize_StagePlayerRegion[(sizeof(StagePlayerRegion)==8)?1:-1];
+typedef struct {Sint32 axis[3];} StageAxisMap;
+typedef char CheckSize_StageAxisMap[(sizeof(StageAxisMap)==12)?1:-1];
+typedef struct {
+    Uint32 bindingWord;
+    NJS_TEXLIST *textures;
+    Uint32 runtime8;
+    void *drawModel;
+} SpringAssetBinding;
+typedef char CheckSize_SpringAssetBinding[(sizeof(SpringAssetBinding)==16)?1:-1];
+typedef struct {
+    Uint32 flags;
+    NJS_TEXLIST *textures;
+    Uint32 runtime8;
+    void *clip;
+} ClipTextureBinding;
+typedef char CheckSize_ClipTextureBinding[(sizeof(ClipTextureBinding)==16)?1:-1];
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+#include "OBJECT/chunk_geometry.h"
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24)==24)?1:-1];
+typedef struct {
+    Uint32 packed;
+    NJS_POINT3 **slot;
+} CONTROL_SLOT;
+typedef char CheckSize_CONTROL_SLOT[(sizeof(CONTROL_SLOT)==8)?1:-1];
+typedef struct {
+    NJS_TEXLIST *list;
+    Uint32 reserved;
+} TextureListReference;
+typedef char CheckSize_TextureListReference[(sizeof(TextureListReference)==8)?1:-1];
+
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex)==16)?1:-1];
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[6];
+    Uint32 end;
+} CnkDiffuseStream6;
+typedef char CheckSize_CnkDiffuseStream6[(sizeof(CnkDiffuseStream6)==108)?1:-1];
+extern char VibSlightName[14];
+extern char cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un114_texture_name[12];
+extern NJS_TEXNAME cannons_core_knuckles_kd_lk_chunk_models_01_texture_names[1];
+extern NJS_TEXLIST cannons_core_knuckles_kd_lk_chunk_models_texture_list_01;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_01_model_polygons[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_01_vertices;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_01_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_01;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_02_model_polygons[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_02_vertices;
+
+char VibSlightName[14] __attribute__((aligned(4))) = "VibSlightExec";
+
+char cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un114_texture_name[12] __attribute__((aligned(4))) = "kd_lk_un114";
+
+NJS_TEXNAME cannons_core_knuckles_kd_lk_chunk_models_01_texture_names[1] = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_01_texture_names.inc"
+    { cannons_core_knuckles_kd_lk_chunk_models_01_texture_names_fields_0(cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un114_texture_name) },
+};
+
+NJS_TEXLIST cannons_core_knuckles_kd_lk_chunk_models_texture_list_01 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_texture_list_01.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_texture_list_01_fields_0(cannons_core_knuckles_kd_lk_chunk_models_01_texture_names)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_01_model_polygons[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_01_model_polygons
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_01_vertices = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_01_vertices
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_01_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_01_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_01_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_01_vertices, cannons_core_knuckles_kd_lk_chunk_models_01_model_polygons)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_01 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_01.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_01_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_01_model, NULL, NULL)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_02_model_polygons[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_02_model_polygons
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_02_vertices = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_02_vertices
+};
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[30];
+    Uint32 end;
+} CnkDiffuseStream30;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[48];
+    Uint32 end;
+} CnkDiffuseStream48;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[20];
+    Uint32 end;
+} CnkDiffuseStream20;
+
+typedef char CheckSize_CnkDiffuseStream30[(sizeof(CnkDiffuseStream30)==492)?1:-1];
+typedef char CheckSize_CnkDiffuseStream48[(sizeof(CnkDiffuseStream48)==780)?1:-1];
+typedef char CheckSize_CnkDiffuseStream20[(sizeof(CnkDiffuseStream20)==332)?1:-1];
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_10_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_10;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_11_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_09;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_11_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_11;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_12_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_10;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_12_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_12;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_13;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_14_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_11;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_14_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_14;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_15_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_12;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_15_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_15;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_16_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_13;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_16_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_16;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_17_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_14;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_17_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_17;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_18_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_15;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_18_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_18;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_19_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_16;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_19_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_19;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_20_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_17;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_20_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_20;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_21_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_18;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_21_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_21;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_22_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_19;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_22_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_22;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_23_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_20;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_23_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_23;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_24_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_21;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_24_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_24;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_25_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_22;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_25_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_25;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_26;
+extern char cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un207_texture_name[12];
+extern NJS_TEXNAME cannons_core_knuckles_kd_lk_chunk_models_02_texture_names[1];
+extern NJS_TEXLIST cannons_core_knuckles_kd_lk_chunk_models_texture_list_02;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_27_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_23;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_27_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_27;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_28_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_24;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_28_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_28;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_29;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_30_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_25;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_30_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_30;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_31_model_polygon_commands[274];
+extern CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_26;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_31_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_31;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_32;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_33_model_polygon_commands[318];
+extern CnkDiffuseStream48 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_27;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_33_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_33;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_34;
+extern char cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un111_name[12];
+extern NJS_TEXNAME cannons_core_knuckles_kd_lk_chunk_models_03_texture_names[1];
+extern NJS_TEXLIST cannons_core_knuckles_kd_lk_chunk_models_texture_list_03;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_35_model_polygon_commands[78];
+extern CnkDiffuseStream20 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_28;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_35_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_35;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_36;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_02_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_02;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_03_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_01;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_03_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_03;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_04_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_02;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_04_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_04;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_05_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_03;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_05_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_05;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_06_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_04;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_06_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_06;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_07_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_05;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_07_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_07;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_08_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_06;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_08_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_08;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_09_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_07;
+extern NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_09_model;
+extern NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_09;
+extern Sint16 cannons_core_knuckles_kd_lk_chunk_models_10_model_polygon_commands[32];
+extern CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_08;
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_02_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_02_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_02_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_02_vertices, cannons_core_knuckles_kd_lk_chunk_models_02_model_polygons)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_02 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_02.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_02_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_02_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_01)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_03_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_03_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_01 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_03_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_03_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_03_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_01, cannons_core_knuckles_kd_lk_chunk_models_03_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_03 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_03.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_03_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_03_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_02)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_04_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_04_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_02 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_04_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_04_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_04_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_02, cannons_core_knuckles_kd_lk_chunk_models_04_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_04 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_04.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_04_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_04_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_03)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_05_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_05_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_03 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_05_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_05_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_05_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_03, cannons_core_knuckles_kd_lk_chunk_models_05_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_05 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_05.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_05_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_05_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_04)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_06_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_06_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_04 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_06_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_06_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_06_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_04, cannons_core_knuckles_kd_lk_chunk_models_06_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_06 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_06.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_06_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_06_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_05)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_07_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_07_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_05 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_07_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_07_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_07_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_05, cannons_core_knuckles_kd_lk_chunk_models_07_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_07 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_07.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_07_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_07_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_06)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_08_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_08_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_06 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_06
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_08_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_08_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_08_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_06, cannons_core_knuckles_kd_lk_chunk_models_08_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_08 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_08.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_08_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_08_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_07)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_09_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_09_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_07 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_07
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_09_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_09_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_09_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_07, cannons_core_knuckles_kd_lk_chunk_models_09_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_09 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_09.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_09_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_09_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_08)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_10_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_10_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_08 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_08
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_10_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_10_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_10_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_08, cannons_core_knuckles_kd_lk_chunk_models_10_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_10 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_10.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_10_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_10_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_09)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_11_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_11_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_09 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_09
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_11_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_11_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_11_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_09, cannons_core_knuckles_kd_lk_chunk_models_11_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_11 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_11.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_11_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_11_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_10)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_12_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_12_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_10 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_10
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_12_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_12_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_12_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_10, cannons_core_knuckles_kd_lk_chunk_models_12_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_12 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_12.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_12_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_12_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_11)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_13 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_13.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_13_fields_0(NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_12, NULL)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_14_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_14_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_11 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_11
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_14_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_14_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_14_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_11, cannons_core_knuckles_kd_lk_chunk_models_14_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_14 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_14.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_14_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_14_model, NULL, NULL)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_15_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_15_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_12 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_12
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_15_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_15_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_15_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_12, cannons_core_knuckles_kd_lk_chunk_models_15_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_15 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_15.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_15_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_15_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_14)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_16_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_16_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_13 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_13
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_16_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_16_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_16_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_13, cannons_core_knuckles_kd_lk_chunk_models_16_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_16 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_16.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_16_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_16_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_15)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_17_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_17_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_14 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_14
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_17_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_17_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_17_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_14, cannons_core_knuckles_kd_lk_chunk_models_17_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_17 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_17.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_17_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_17_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_16)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_18_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_18_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_15 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_15
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_18_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_18_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_18_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_15, cannons_core_knuckles_kd_lk_chunk_models_18_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_18 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_18.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_18_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_18_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_17)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_19_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_19_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_16 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_16
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_19_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_19_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_19_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_16, cannons_core_knuckles_kd_lk_chunk_models_19_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_19 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_19.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_19_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_19_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_18)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_20_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_20_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_17 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_17
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_20_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_20_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_20_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_17, cannons_core_knuckles_kd_lk_chunk_models_20_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_20 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_20.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_20_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_20_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_19)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_21_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_21_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_18 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_18
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_21_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_21_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_21_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_18, cannons_core_knuckles_kd_lk_chunk_models_21_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_21 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_21.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_21_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_21_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_20)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_22_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_22_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_19 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_19
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_22_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_22_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_22_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_19, cannons_core_knuckles_kd_lk_chunk_models_22_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_22 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_22.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_22_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_22_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_21)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_23_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_23_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_20 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_20
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_23_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_23_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_23_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_20, cannons_core_knuckles_kd_lk_chunk_models_23_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_23 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_23.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_23_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_23_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_22)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_24_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_24_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_21 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_21
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_24_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_24_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_24_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_21, cannons_core_knuckles_kd_lk_chunk_models_24_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_24 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_24.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_24_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_24_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_23)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_25_model_polygon_commands[32] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_25_model_polygon_commands
+};
+
+CnkDiffuseStream6 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_22 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_22
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_25_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_25_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_25_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_22, cannons_core_knuckles_kd_lk_chunk_models_25_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_25 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_25.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_25_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_25_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_24)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_26 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_26.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_26_fields_0(NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_25, NULL)
+};
+
+char cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un207_texture_name[12] __attribute__((aligned(4))) = "kd_lk_un207";
+
+NJS_TEXNAME cannons_core_knuckles_kd_lk_chunk_models_02_texture_names[1] = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_02_texture_names.inc"
+    { cannons_core_knuckles_kd_lk_chunk_models_02_texture_names_fields_0(cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un207_texture_name) },
+};
+
+NJS_TEXLIST cannons_core_knuckles_kd_lk_chunk_models_texture_list_02 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_texture_list_02.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_texture_list_02_fields_0(cannons_core_knuckles_kd_lk_chunk_models_02_texture_names)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_27_model_polygon_commands[274] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_27_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_23 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_23
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_27_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_27_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_27_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_23, cannons_core_knuckles_kd_lk_chunk_models_27_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_27 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_27.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_27_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_27_model, NULL, NULL)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_28_model_polygon_commands[274] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_28_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_24 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_24
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_28_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_28_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_28_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_24, cannons_core_knuckles_kd_lk_chunk_models_28_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_28 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_28.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_28_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_28_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_27)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_29 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_29.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_29_fields_0(NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_28, NULL)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_30_model_polygon_commands[274] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_30_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_25 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_25
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_30_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_30_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_30_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_25, cannons_core_knuckles_kd_lk_chunk_models_30_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_30 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_30.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_30_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_30_model, NULL, NULL)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_31_model_polygon_commands[274] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_31_model_polygon_commands
+};
+
+CnkDiffuseStream30 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_26 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_26
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_31_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_31_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_31_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_26, cannons_core_knuckles_kd_lk_chunk_models_31_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_31 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_31.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_31_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_31_model, NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_30)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_32 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_32.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_32_fields_0(NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_31, NULL)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_33_model_polygon_commands[318] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_33_model_polygon_commands
+};
+
+CnkDiffuseStream48 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_27 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_27
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_33_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_33_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_33_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_27, cannons_core_knuckles_kd_lk_chunk_models_33_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_33 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_33.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_33_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_33_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_34 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_34.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_34_fields_0(NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_33, NULL)
+};
+
+char cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un111_name[12] __attribute__((aligned(4))) = "kd_lk_un111";
+
+NJS_TEXNAME cannons_core_knuckles_kd_lk_chunk_models_03_texture_names[1] = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_03_texture_names.inc"
+    { cannons_core_knuckles_kd_lk_chunk_models_03_texture_names_fields_0(cannons_core_knuckles_kd_lk_chunk_models_kd_lk_un111_name) },
+};
+
+NJS_TEXLIST cannons_core_knuckles_kd_lk_chunk_models_texture_list_03 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_texture_list_03.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_texture_list_03_fields_0(cannons_core_knuckles_kd_lk_chunk_models_03_texture_names)
+};
+
+Sint16 cannons_core_knuckles_kd_lk_chunk_models_35_model_polygon_commands[78] = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_35_model_polygon_commands
+};
+
+CnkDiffuseStream20 cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_28 = {
+ASSET_cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_28
+};
+
+NJS_CNK_MODEL cannons_core_knuckles_kd_lk_chunk_models_35_model = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_35_model.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_35_model_fields_0((Sint32*)&cannons_core_knuckles_kd_lk_chunk_models_vertex_commands_28, cannons_core_knuckles_kd_lk_chunk_models_35_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_35 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_35.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_35_fields_0(&cannons_core_knuckles_kd_lk_chunk_models_35_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT cannons_core_knuckles_kd_lk_chunk_models_object_36 = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_object_36.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_object_36_fields_0(NULL, &cannons_core_knuckles_kd_lk_chunk_models_object_35, NULL)
+};
+
+#undef GX_PRIMITIVE
+#undef GX_INDEX3
+
+/* SDK scene geometry and resource records, in original order. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#define CNK_CACHE_POLYGONS(slot) (NJD_CB_CP|((slot)<<8))
+#define CNK_COLOR(a,r,g,b) (Sint16)(((g)<<8)|(b)), (Sint16)(((a)<<8)|(r))
+#define CNK_COMMAND_ALIGN 0
+#define CNK_DRAW_CACHED_POLYGONS(slot) (NJD_CB_DP|((slot)<<8))
+#define CNK_INDEX_UV(index,u,v) (index), (u), (v)
+#define CNK_MATERIAL(type,blend,halfwords) ((type)|(blend)), (halfwords)
+#define CNK_STRIPS(type,state,halfwords,count) ((type)|(state)), (halfwords), (count)
+#define CNK_STRIP_LENGTH(count,reverse) ((reverse)?-(count):(count))
+#define CNK_TEXTURE(state,filter,sample,id) (NJD_CT_TID|(state)), ((filter)|(sample)|(id))
+#define CNK_VERTEX_HEADER(type, flags, count, stride) ((type) | (flags) | ((1u+(count)*(stride))<<16))
+#define CNK_VERTEX_RANGE(count, first) (((count)<<16)|(first))
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_01[2];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_01[2];
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_02[90];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_02[48];
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_03[134];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_03[2];
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_04[135];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_04[32];
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_05[134];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_05[2];
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_06[90];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_06[48];
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_07[93];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_07[2];
+extern NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_08[159];
+extern NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_08[2];
+extern NJS_MDATA3 cannons_core_knuckles_kd_lk_chunk_models_motion_tracks[8];
+extern NJS_MOTION cannons_core_knuckles_kd_lk_chunk_models_motion;
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_01[2] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_01
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_01[2] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_01
+};
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_02[90] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_02
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_02[48] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_02
+};
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_03[134] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_03
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_03[2] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_03
+};
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_04[135] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_04
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_04[32] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_04
+};
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_05[134] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_05
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_05[2] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_05
+};
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_06[90] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_06
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_06[48] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_06
+};
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_07[93] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_07
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_07[2] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_07
+};
+
+NJS_MKEY_F cannons_core_knuckles_vertex_float_keys_08[159] = {
+ASSET_cannons_core_knuckles_vertex_float_keys_08
+};
+
+NJS_MKEY_A cannons_core_knuckles_vertex_angle_keys_08[2] = {
+ASSET_cannons_core_knuckles_vertex_angle_keys_08
+};
+
+NJS_MDATA3 cannons_core_knuckles_kd_lk_chunk_models_motion_tracks[8] = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_motion_tracks.inc"
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_0(cannons_core_knuckles_vertex_float_keys_01, cannons_core_knuckles_vertex_angle_keys_01, NULL) },
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_1(cannons_core_knuckles_vertex_float_keys_02, cannons_core_knuckles_vertex_angle_keys_02, NULL) },
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_2(cannons_core_knuckles_vertex_float_keys_03, cannons_core_knuckles_vertex_angle_keys_03, NULL) },
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_3(cannons_core_knuckles_vertex_float_keys_04, cannons_core_knuckles_vertex_angle_keys_04, NULL) },
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_4(cannons_core_knuckles_vertex_float_keys_05, cannons_core_knuckles_vertex_angle_keys_05, NULL) },
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_5(cannons_core_knuckles_vertex_float_keys_06, cannons_core_knuckles_vertex_angle_keys_06, NULL) },
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_6(cannons_core_knuckles_vertex_float_keys_07, cannons_core_knuckles_vertex_angle_keys_07, NULL) },
+    { cannons_core_knuckles_kd_lk_chunk_models_motion_tracks_fields_7(cannons_core_knuckles_vertex_float_keys_08, cannons_core_knuckles_vertex_angle_keys_08, NULL) },
+};
+
+NJS_MOTION cannons_core_knuckles_kd_lk_chunk_models_motion = {
+#include "assets/stg38D/cannons_core_knuckles_kd_lk_chunk_models_motion.inc"
+    cannons_core_knuckles_kd_lk_chunk_models_motion_fields_0(cannons_core_knuckles_kd_lk_chunk_models_motion_tracks)
+};
+
+char cannons_core_knuckles_water_scene_kd_lk_un113_texture_name[12] __attribute__((aligned(4))) = "kd_lk_un113";

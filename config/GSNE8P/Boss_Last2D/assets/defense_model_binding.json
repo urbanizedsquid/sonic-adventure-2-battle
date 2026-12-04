@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last2_defense_vertex_motion_vectors_01!.data:0x40620",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_boss_last2_defense_vertex_motion_vectors_01"
+    },
+    {
+      "symbol": "boss_last2_defense_vertex_motion_vectors_02!.data:0x40800",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_boss_last2_defense_vertex_motion_vectors_02"
+    },
+    {
+      "symbol": "boss_last2_defense_vertex_motion_vectors_03!.data:0x409e0",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_boss_last2_defense_vertex_motion_vectors_03"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0xe6634",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0xe6638",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0xe5f34",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "dry_lagoon_2p_solid_motion_fragment_speed!.data:0xe65e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_E65E4"
+    },
+    {
+      "symbol": "death_chamber_emit_solid_motion_fragments_float_one_1!.data:0xe65dc",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "death_chamber_emit_solid_motion_fragments_float_one_2!.data:0xe65e0",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_collision_shapes_1!.data:0xe63fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_collision_shapes_1"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_collision_shapes_2!.data:0xe64ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_collision_shapes_2"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_float_values_bank_1!.data:0xe663c",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_float_values_bank_1"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_float_values_bank_2!.data:0xe6640",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_float_values_bank_2"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_float_values_bank_3!.data:0xe6644",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_float_values_bank_3"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_harmonics_1!.data:0xe63b4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_harmonics_1"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_harmonics_2!.data:0xe63cc",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_harmonics_2"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_harmonics_3!.data:0xe63e4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_harmonics_3"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_chunk_model_polygon_list!.data:0xe5f80",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_platform_and_ring_effects_vertex_list!.data:0xe6140",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_platform_and_ring_effects_vertex_list"
+    }
+  ]
+}

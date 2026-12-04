@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdRingParticleSeedFloatValue_01!.data:0x5eaf8",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdRingParticleSeedFloatValue_01"
+    },
+    {
+      "symbol": "MeteorHerdRingParticleSeedFloatValue_02!.data:0x5eafc",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdRingParticleSeedFloatValue_02"
+    },
+    {
+      "symbol": "MeteorHerdRingParticleSeedFloatValue_03!.data:0x5eb00",
+      "format": "asset:f32",
+      "name": "ASSET_MeteorHerdRingParticleSeedFloatValue_03"
+    },
+    {
+      "symbol": "RingSeedTaskName!.data:0x5eb04",
+      "format": "asset:u8:12",
+      "name": "ASSET_RingSeedTaskName"
+    },
+    {
+      "symbol": "MeteorHerdRingParticleSeedUnsignedWordValues!.data:0x5eaf0",
+      "format": "asset:u32:2",
+      "name": "ASSET_MeteorHerdRingParticleSeedUnsignedWordValues"
+    }
+  ]
+}

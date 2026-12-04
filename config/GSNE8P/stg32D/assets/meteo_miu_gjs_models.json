@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_collision_shapes!.data:0x3ea54",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_collision_shapes"
+    },
+    {
+      "symbol": "meteor_herd_object_fence_disp_blend_start_color!.data:0x3ea84",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_32_data_3EA84"
+    },
+    {
+      "symbol": "meteor_herd_object_fence_disp_blend_end_color!.data:0x3ea88",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_32_data_3EA88"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_points_01!.data:0x3dc4c",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_points_01"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_unsigned_words_01!.data:0x3dd6c",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_unsigned_words_01"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_texcoords_01!.data:0x3ddcc",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_texcoords_01"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_ginja_materials_01!.data:0x3de84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_ginja_materials_01"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_byte_stream_01!.data:0x3dee0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_byte_stream_01"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_points_02!.data:0x3dfcc",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_points_02"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_unsigned_words_02!.data:0x3e3d4",
+      "format": "asset:Uint32:86",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_unsigned_words_02"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_texcoords_02!.data:0x3e52c",
+      "format": "asset:NJS_TEX:110",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_texcoords_02"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_ginja_materials_02!.data:0x3e724",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_ginja_materials_02"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_ginja_materials_03!.data:0x3e774",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_ginja_materials_03"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_ginja_materials_04!.data:0x3e77c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_ginja_materials_04"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_byte_stream_02!.data:0x3e7a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_byte_stream_02"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_byte_stream_03!.data:0x3e800",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_byte_stream_03"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_byte_stream_04!.data:0x3e8e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_byte_stream_04"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_ginja_materials_05!.data:0x3e950",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_ginja_materials_05"
+    },
+    {
+      "symbol": "meteor_herd_meteo_miu_gjs_models_byte_stream_05!.data:0x3e9a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_meteo_miu_gjs_models_byte_stream_05"
+    }
+  ]
+}

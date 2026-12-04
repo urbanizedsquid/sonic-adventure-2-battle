@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_chunk_model_polygon_list!.data:0x53bf4",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_35_data_53BF4"
+    },
+    {
+      "symbol": "cannons_core_eggman_secondary_scene_chunk_model_vertex_commands!.data:0x53c44",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_eggman_secondary_scene_chunk_model_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_ghost_vector_motion_vectors!.data:0x1391a0",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_death_chamber_ghost_vector_motion_vectors"
+    },
+    {
+      "symbol": "shared_enemy_variant_motion_resources_vectors_1!.data:0x138858",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_shared_enemy_variant_motion_resources_vectors_1"
+    },
+    {
+      "symbol": "shared_enemy_variant_motion_resources_vectors_2!.data:0x138cfc",
+      "format": "asset:NJS_VECTOR:99",
+      "name": "ASSET_shared_enemy_variant_motion_resources_vectors_2"
+    }
+  ]
+}

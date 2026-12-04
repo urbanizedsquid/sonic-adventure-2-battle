@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_path_enemy_damage_model4_polygon_commands!.data:0xc6acc",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_40_data_C6ACC"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_model5_polygon_commands!.data:0xc713c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lbl_40_data_C713C"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_model6_polygon_commands!.data:0xc7b98",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_40_data_C7B98"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_model0_polygon_commands!.data:0xc82ec",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_lbl_40_data_C82EC"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_model1_polygon_commands!.data:0xc8d74",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_40_data_C8D74"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_model2_polygon_commands!.data:0xc91dc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_lbl_40_data_C91DC"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_model3_polygon_commands!.data:0xc9aa4",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lbl_40_data_C9AA4"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_vertices_01!.data:0xc6d98",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_final_chase_path_enemy_damage_vertices_01"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_vertices_02!.data:0xc762c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_final_chase_path_enemy_damage_vertices_02"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_vertices_03!.data:0xc7e68",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_final_chase_path_enemy_damage_vertices_03"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_vertices_04!.data:0xc87f0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_final_chase_path_enemy_damage_vertices_04"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_vertices_05!.data:0xc8f28",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_final_chase_path_enemy_damage_vertices_05"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_vertices_06!.data:0xc9580",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_final_chase_path_enemy_damage_vertices_06"
+    },
+    {
+      "symbol": "final_chase_path_enemy_damage_vertices_07!.data:0xc9d74",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_final_chase_path_enemy_damage_vertices_07"
+    }
+  ]
+}

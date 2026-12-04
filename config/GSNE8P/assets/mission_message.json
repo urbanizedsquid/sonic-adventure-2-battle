@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "extraMissionArchivePrefix!.rodata:0x80174300",
+      "format": "asset:u8:11",
+      "name": "ASSET_extraMissionArchivePrefix"
+    },
+    {
+      "symbol": "missionArchiveEnglish!.sdata2:0x803aed5c",
+      "format": "asset:u8:2",
+      "name": "ASSET_missionArchiveEnglish"
+    },
+    {
+      "symbol": "missionArchiveExtension!.sdata2:0x803aedcc",
+      "format": "asset:u8:5",
+      "name": "ASSET_missionArchiveExtension"
+    },
+    {
+      "symbol": "missionArchiveFrench!.sdata2:0x803aed60",
+      "format": "asset:u8:2",
+      "name": "ASSET_missionArchiveFrench"
+    },
+    {
+      "symbol": "missionArchiveGerman!.sdata2:0x803aed68",
+      "format": "asset:u8:2",
+      "name": "ASSET_missionArchiveGerman"
+    },
+    {
+      "symbol": "missionArchiveJapanese!.sdata2:0x803aed58",
+      "format": "asset:u8:2",
+      "name": "ASSET_missionArchiveJapanese"
+    },
+    {
+      "symbol": "missionArchivePrefix!.sdata2:0x803aedc4",
+      "format": "asset:u8:8",
+      "name": "ASSET_missionArchivePrefix"
+    },
+    {
+      "symbol": "missionArchiveSpanish!.sdata2:0x803aed64",
+      "format": "asset:u8:2",
+      "name": "ASSET_missionArchiveSpanish"
+    },
+    {
+      "symbol": "missionMessageTaskName!.rodata:0x801742e0",
+      "format": "asset:u8:32",
+      "name": "ASSET_missionMessageTaskName"
+    },
+    {
+      "symbol": "missionWindowTaskName!.rodata:0x801742d0",
+      "format": "asset:u8:14",
+      "name": "ASSET_missionWindowTaskName"
+    }
+  ]
+}

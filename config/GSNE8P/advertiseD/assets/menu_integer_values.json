@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "versusRosterSlotsByCategory!.data:0x9c370",
+      "format": "asset:int:84",
+      "name": "ASSET_versusRosterSlotsByCategory"
+    },
+    {
+      "symbol": "versusRandomCharactersByCategory!.data:0x9c4c0",
+      "format": "asset:int:16",
+      "name": "ASSET_versusRandomCharactersByCategory"
+    },
+    {
+      "symbol": "versusSpeedStagePresets!.data:0x9c500",
+      "format": "asset:int:4",
+      "name": "ASSET_versusSpeedStagePresets"
+    },
+    {
+      "symbol": "versusTreasureStagePresets!.data:0x9c510",
+      "format": "asset:int:4",
+      "name": "ASSET_versusTreasureStagePresets"
+    },
+    {
+      "symbol": "versusWalkerStagePresets!.data:0x9c520",
+      "format": "asset:int:4",
+      "name": "ASSET_versusWalkerStagePresets"
+    }
+  ]
+}

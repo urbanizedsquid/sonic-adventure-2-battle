@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_stage_prop_texture_and_parts_materials_01!.data:0x579c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hidden_base_2p_stage_prop_texture_and_parts_materials_01"
+    },
+    {
+      "symbol": "hidden_base_2p_stage_prop_texture_and_parts_materials_02!.data:0x57a14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_stage_prop_texture_and_parts_materials_02"
+    },
+    {
+      "symbol": "hidden_base_2p_environment_mapped_prop_vertex_arrays_normals_01!.data:0x57804",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_hidden_base_2p_environment_mapped_prop_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "hidden_base_2p_environment_mapped_prop_vertex_arrays_positions!.data:0x576e4",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_hidden_base_2p_environment_mapped_prop_vertex_arrays_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_environment_mapped_prop_vertex_arrays_uvs_02!.data:0x57924",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_hidden_base_2p_environment_mapped_prop_vertex_arrays_uvs_02"
+    }
+  ]
+}

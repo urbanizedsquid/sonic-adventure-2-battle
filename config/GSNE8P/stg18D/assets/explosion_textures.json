@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FlashBurstHookData!.data:0xd37b8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    }
+  ]
+}

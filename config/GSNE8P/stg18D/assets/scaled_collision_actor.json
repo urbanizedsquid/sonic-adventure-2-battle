@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "ScaledActorShapes!.data:0x92dec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_ScaledActorShapes"
+    },
+    {
+      "symbol": "dry_lagoon_scaled_collision_actor_model_meshes_1_indices!.data:0x92d00",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_dry_lagoon_scaled_collision_actor_model_meshes_1_indices"
+    },
+    {
+      "symbol": "dry_lagoon_scaled_collision_actor_points!.data:0x92d24",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_dry_lagoon_scaled_collision_actor_points"
+    },
+    {
+      "symbol": "dry_lagoon_scaled_collision_actor_vectors!.data:0x92d54",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_dry_lagoon_scaled_collision_actor_vectors"
+    }
+  ]
+}

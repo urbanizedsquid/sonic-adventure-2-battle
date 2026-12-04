@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "BunchinPulseStep!.data:0x7e670",
+      "format": "asset:s32",
+      "name": "ASSET_BunchinPulseStep"
+    }
+  ]
+}

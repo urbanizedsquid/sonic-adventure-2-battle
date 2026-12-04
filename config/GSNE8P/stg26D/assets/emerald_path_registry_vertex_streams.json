@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "Bgtex26ArchiveName!.data:0x97a24",
+      "format": "asset:u8:8",
+      "name": "ASSET_Bgtex26ArchiveName"
+    },
+    {
+      "symbol": "egg_quarters_background_and_subprogram_resources_lights!.data:0x97b4c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_egg_quarters_background_and_subprogram_resources_lights"
+    },
+    {
+      "symbol": "eggquater_barrier_and_emerald_float_value_3!.data:0x97bb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_97BB8"
+    },
+    {
+      "symbol": "eggquater_barrier_and_emerald_float_value_2!.data:0x97bb4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_97BB4"
+    },
+    {
+      "symbol": "eggquater_barrier_and_emerald_float_value!.data:0x97bb0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_97BB0"
+    },
+    {
+      "symbol": "egg_quarters_bg_exec_float_one!.data:0x97bac",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_bg_exec_float_one"
+    },
+    {
+      "symbol": "egg_quarters_background_and_subprogram_resources_ninja_materials!.data:0x97a44",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_background_and_subprogram_resources_ninja_materials"
+    },
+    {
+      "symbol": "egg_quarters_background_and_subprogram_resources_object_model_meshes_indices!.data:0x97a58",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_egg_quarters_background_and_subprogram_resources_object_model_meshes_indices"
+    },
+    {
+      "symbol": "egg_quarters_background_and_subprogram_resources_object_model_points!.data:0x97a7c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_egg_quarters_background_and_subprogram_resources_object_model_points"
+    },
+    {
+      "symbol": "egg_quarters_background_and_subprogram_resources_object_model_normals!.data:0x97aac",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_egg_quarters_background_and_subprogram_resources_object_model_normals"
+    }
+  ]
+}

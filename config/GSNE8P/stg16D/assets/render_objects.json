@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_render_objects_chunk_model_1_polygon_list!.data:0xc1d78",
+      "format": "asset:Sint16:111",
+      "name": "ASSET_wild_canyon_render_objects_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_geometry_materials_1!.data:0xc1804",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_render_objects_geometry_materials_1"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_geometry_materials_2!.data:0xc1854",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_render_objects_geometry_materials_2"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_chunk_model_2_polygon_list!.data:0xc1ff8",
+      "format": "asset:Sint16:143",
+      "name": "ASSET_wild_canyon_render_objects_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_chunk_model_3_polygon_list!.data:0xc2348",
+      "format": "asset:Sint16:281",
+      "name": "ASSET_wild_canyon_render_objects_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_geometry_meshes_1_display_list!.data:0xc1860",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_wild_canyon_render_objects_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_geometry_meshes_2_display_list!.data:0xc1b00",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_wild_canyon_render_objects_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_points!.data:0xc0544",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_wild_canyon_render_objects_points"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_textures!.data:0xc1384",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_wild_canyon_render_objects_textures"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_vectors!.data:0xc0c64",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_wild_canyon_render_objects_vectors"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_vertex_list_1!.data:0xc1e58",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_wild_canyon_render_objects_vertex_list_1"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_vertex_list_2!.data:0xc2118",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_wild_canyon_render_objects_vertex_list_2"
+    },
+    {
+      "symbol": "wild_canyon_render_objects_vertex_list_3!.data:0xc257c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_wild_canyon_render_objects_vertex_list_3"
+    }
+  ]
+}

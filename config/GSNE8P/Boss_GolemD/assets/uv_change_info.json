@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_ginja_scene_assets_chunk_object_1_model_polygon_list!.data:0x1c8c",
+      "format": "asset:Sint16:1444",
+      "name": "ASSET_egg_golem_ginja_scene_assets_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_uv_change_info_vertex_list!.data:0x27d4",
+      "format": "asset:CnkNormalStream164",
+      "name": "ASSET_egg_golem_uv_change_info_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "al_bank12_d_garden_sounds!.rodata:0x7d08",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:9",
+      "name": "ASSET_al_bank12_d_garden_sounds"
+    },
+    {
+      "symbol": "al_bank12_h_garden_sounds!.rodata:0x7cb8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:9",
+      "name": "ASSET_al_bank12_h_garden_sounds"
+    },
+    {
+      "symbol": "al_bank12_karate_sounds!.rodata:0x7e08",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:5",
+      "name": "ASSET_al_bank12_karate_sounds"
+    },
+    {
+      "symbol": "al_bank12_kinder_sounds!.rodata:0x7d58",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:2",
+      "name": "ASSET_al_bank12_kinder_sounds"
+    },
+    {
+      "symbol": "al_bank12_n_garden_sounds!.rodata:0x7c90",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:4",
+      "name": "ASSET_al_bank12_n_garden_sounds"
+    },
+    {
+      "symbol": "al_bank12_r_ent_sounds!.rodata:0x7d70",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:4",
+      "name": "ASSET_al_bank12_r_ent_sounds"
+    },
+    {
+      "symbol": "al_bank12_race_sounds!.rodata:0x7d98",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:13",
+      "name": "ASSET_al_bank12_race_sounds"
+    },
+    {
+      "symbol": "al_chao_sound_slot1_sounds!.rodata:0x7500",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:51",
+      "name": "ASSET_al_chao_sound_slot1_sounds"
+    },
+    {
+      "symbol": "al_chao_sound_slot4_sounds!.rodata:0x76a0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:27",
+      "name": "ASSET_al_chao_sound_slot4_sounds"
+    },
+    {
+      "symbol": "al_chao_sound_slot6_sounds!.rodata:0x7780",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:161",
+      "name": "ASSET_al_chao_sound_slot6_sounds"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_ggs0225_short_values!.data:0xe1e58",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cannons_core_sonic_ggs0225_short_values"
+    }
+  ]
+}

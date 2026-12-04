@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_security_hall_setup_tables_materials!.data:0x520ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_security_hall_security_hall_setup_tables_materials"
+    },
+    {
+      "symbol": "security_hall_security_hall_setup_tables_points!.data:0x520e4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_security_hall_security_hall_setup_tables_points"
+    },
+    {
+      "symbol": "security_hall_security_hall_setup_tables_vectors!.data:0x52114",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_security_hall_security_hall_setup_tables_vectors"
+    }
+  ]
+}

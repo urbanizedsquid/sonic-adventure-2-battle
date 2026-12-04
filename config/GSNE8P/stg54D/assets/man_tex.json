@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pSceneFloatValues_04!.rodata:0x1020",
+      "format": "asset:float:1",
+      "name": "ASSET_PyramidCave2pSceneFloatValues_04"
+    },
+    {
+      "symbol": "PyramidCave2pSceneFloatValues_05!.rodata:0x1050",
+      "format": "asset:float:2",
+      "name": "ASSET_PyramidCave2pSceneFloatValues_05"
+    }
+  ]
+}

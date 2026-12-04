@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_ninja_materials!.data:0x1d680",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_01_model_mesh_sets_polygon_indices!.data:0x1d694",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_01_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_points_01!.data:0x1d724",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_points_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_vectors!.data:0x1d85c",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_vectors"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_points_02!.data:0x1da74",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_points_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_unsigned_words_01!.data:0x1dae0",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_unsigned_words_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_texcoords_01!.data:0x1db04",
+      "format": "asset:NJS_TEX:9",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_texcoords_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_ginja_materials_01!.data:0x1db68",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_ginja_materials_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_byte_stream_01!.data:0x1dbc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_byte_stream_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_points_03!.data:0x1dc4c",
+      "format": "asset:NJS_POINT3:147",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_points_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_unsigned_words_02!.data:0x1e330",
+      "format": "asset:Uint32:147",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_unsigned_words_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_texcoords_02!.data:0x1e57c",
+      "format": "asset:NJS_TEX:236",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_texcoords_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_ginja_materials_02!.data:0x1e96c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_ginja_materials_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_ginja_materials_03!.data:0x1e9bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_ginja_materials_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_ginja_materials_04!.data:0x1e9c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_ginja_materials_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_byte_stream_02!.data:0x1e9e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_byte_stream_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_byte_stream_03!.data:0x1ea20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_byte_stream_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_byte_stream_04!.data:0x1ea40",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_byte_stream_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_byte_stream_05!.data:0x1ec60",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_byte_stream_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_ginja_materials_05!.data:0x1ede0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_ginja_materials_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_ginja_model_assembly_byte_stream_06!.data:0x1ee40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_2p_ginja_model_assembly_byte_stream_06"
+    }
+  ]
+}

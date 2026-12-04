@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "FlashManagerDefaultGround!.rodata:0x8b4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerDefaultGround"
+    },
+    {
+      "symbol": "FlashManagerHorizontalCenter!.rodata:0x8ac",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerHorizontalCenter"
+    },
+    {
+      "symbol": "FlashManagerPhaseLimit!.rodata:0x8a0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerPhaseLimit"
+    },
+    {
+      "symbol": "FlashManagerPhaseStep!.rodata:0x89c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerPhaseStep"
+    },
+    {
+      "symbol": "FlashManagerVelocityRange!.rodata:0x8a8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerVelocityRange"
+    },
+    {
+      "symbol": "FlashManagerVelocityScale!.rodata:0x8a4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerVelocityScale"
+    },
+    {
+      "symbol": "FlashManagerVerticalCenter!.rodata:0x8b0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashManagerVerticalCenter"
+    },
+    {
+      "symbol": "FlashParticleAngleScale!.rodata:0x880",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashParticleAngleScale"
+    },
+    {
+      "symbol": "FlashParticleRandomScale!.rodata:0x888",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashParticleRandomScale"
+    },
+    {
+      "symbol": "FlashParticleTurnDegrees!.rodata:0x884",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_FlashParticleTurnDegrees"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0x46050",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashCountHookData!.data:0x4605c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashCountHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x46068",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashHookDataRecord"
+    }
+  ]
+}

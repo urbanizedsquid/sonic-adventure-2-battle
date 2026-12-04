@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_player_effect_spawn_parameters!.rodata:0x20d8",
+      "format": "asset:float:2",
+      "name": "ASSET_king_boom_boo_player_effect_spawn_parameters"
+    }
+  ]
+}

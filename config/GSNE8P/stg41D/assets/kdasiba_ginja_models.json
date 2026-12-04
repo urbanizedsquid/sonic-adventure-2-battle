@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_materials_01!.data:0x7a4f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_materials_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_materials_02!.data:0x7a540",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_materials_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_materials_03!.data:0x7a548",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_materials_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_mesh_sets_display_list!.data:0x7a560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_mesh_sets_display_list"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_mesh_sets_display_list_01!.data:0x7a5a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_mesh_sets_display_list_02!.data:0x7a5e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_positions!.data:0x7a290",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_positions"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_uvs!.data:0x7a410",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_uvs"
+    },
+    {
+      "symbol": "wild_canyon_2p_kdasiba_ginja_models_vectors!.data:0x7a350",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_wild_canyon_2p_kdasiba_ginja_models_vectors"
+    }
+  ]
+}

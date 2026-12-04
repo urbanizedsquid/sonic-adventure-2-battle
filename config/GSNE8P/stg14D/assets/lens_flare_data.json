@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "gLensFlareDefinitions!.data:0xc27ac",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "radical_highway_lens01_label_2!.data:0xc2640",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_lens01_label_2"
+    },
+    {
+      "symbol": "radical_highway_lens02_label_2!.data:0xc2648",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_lens02_label_2"
+    },
+    {
+      "symbol": "radical_highway_lens03_label_2!.data:0xc2650",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_lens03_label_2"
+    },
+    {
+      "symbol": "radical_highway_lens04_label_2!.data:0xc2658",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_lens04_label_2"
+    },
+    {
+      "symbol": "radical_highway_lens05_label_2!.data:0xc2660",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_lens05_label_2"
+    },
+    {
+      "symbol": "radical_highway_lens06_label_2!.data:0xc2668",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_lens06_label_2"
+    },
+    {
+      "symbol": "radical_highway_lens07_label_2!.data:0xc2670",
+      "format": "asset:u8:7",
+      "name": "ASSET_radical_highway_lens07_label_2"
+    },
+    {
+      "symbol": "radical_highway_lens_flare_data_texture_animation!.data:0xc26ec",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_radical_highway_lens_flare_data_texture_animation"
+    },
+    {
+      "symbol": "radical_highway_panlight_text_2!.data:0xc2678",
+      "format": "asset:u8:9",
+      "name": "ASSET_radical_highway_panlight_text_2"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_expanding_models_signed_halfwords!.data:0xb0aec",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_shared_expanding_models_signed_halfwords"
+    },
+    {
+      "symbol": "shared_expanding_models_cnk_normal_stream48_records!.data:0xb0ca0",
+      "format": "asset:CnkNormalStream48",
+      "name": "ASSET_shared_expanding_models_cnk_normal_stream48_records"
+    }
+  ]
+}

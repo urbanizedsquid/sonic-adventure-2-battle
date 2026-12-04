@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_arena_mesh_and_child_bindings_geometry_meshes_1_display_list!.data:0xb380",
+      "format": "asset:u8:192",
+      "name": "ASSET_flying_dog_arena_mesh_and_child_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "flying_dog_arena_mesh_and_child_bindings_geometry_meshes_2_display_list!.data:0xb440",
+      "format": "asset:u8:512",
+      "name": "ASSET_flying_dog_arena_mesh_and_child_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "flying_dog_arena_mesh_and_child_bindings_geometry_meshes_3_display_list!.data:0xb640",
+      "format": "asset:u8:192",
+      "name": "ASSET_flying_dog_arena_mesh_and_child_bindings_geometry_meshes_3_display_list"
+    }
+  ]
+}

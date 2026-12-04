@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_vertex_models_chunk_object_1_model_polygon_list!.data:0xeff00",
+      "format": "asset:Sint16:119",
+      "name": "ASSET_mission_street_vertex_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "mission_street_vertex_models_chunk_model_4_polygon_list!.data:0xf0f88",
+      "format": "asset:Sint16:303",
+      "name": "ASSET_mission_street_vertex_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "mission_street_vertex_models_chunk_object_2_model_polygon_list!.data:0xf0154",
+      "format": "asset:Sint16:297",
+      "name": "ASSET_mission_street_vertex_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "mission_street_vertex_models_chunk_object_3_model_polygon_list!.data:0xf0704",
+      "format": "asset:Sint16:419",
+      "name": "ASSET_mission_street_vertex_models_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "mission_street_vertex_models_vertex_list_1!.data:0xefff0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_mission_street_vertex_models_vertex_list_1"
+    },
+    {
+      "symbol": "mission_street_vertex_models_vertex_list_2!.data:0xf03a8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_mission_street_vertex_models_vertex_list_2"
+    },
+    {
+      "symbol": "mission_street_vertex_models_vertex_list_3!.data:0xf0a4c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_mission_street_vertex_models_vertex_list_3"
+    },
+    {
+      "symbol": "mission_street_vertex_models_vertex_list_4!.data:0xf11e8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_mission_street_vertex_models_vertex_list_4"
+    }
+  ]
+}

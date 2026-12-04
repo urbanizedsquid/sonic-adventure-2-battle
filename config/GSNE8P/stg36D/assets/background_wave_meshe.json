@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_background_wave_meshes_wave_uv_program!.data:0x44d50",
+      "format": "asset:Fields_R_s16_s16_A5_R_s16_s16_A4_R_s16_s16_E_E_E",
+      "name": "ASSET_cannons_core_tails_background_wave_meshes_wave_uv_program"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_meshes_01_model_polygons",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_cannons_core_tails_background_wave_meshes_01_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_meshes_01_model_vertices",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_cannons_core_tails_background_wave_meshes_01_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_meshes_02_model_polygons",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_cannons_core_tails_background_wave_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_meshes_02_model_vertices",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_tails_background_wave_meshes_02_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_meshes_03_model_polygons",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_cannons_core_tails_background_wave_meshes_03_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_tails_background_wave_meshes_03_model_vertices",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_tails_background_wave_meshes_03_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+#if defined(GROUND_ENEMY_MODELS_AND_MOTIONS_VARIANT_STG09_PRISON_LANE)
+/** Prison Lane ground enemy variants with their animation models and shared runtime behavior. */
+#define egg_quarters_ground_enemy_variant_one_uv_program prison_lane_ground_enemy_variant_one_resource_payload
+#include "src/OBJECT/shared/assets/egg_quarters/egg_quarters_variant_one_uv_resources.inc"
+#endif
+
+#include "assets/Boss_GolemED/ground_enemy_models_and_motions.inc"
+
+#include "OBJECT/chunk_normal_stream14.h"
+#include "OBJECT/chunk_geometry.h"
+#include "OBJECT/ground_enemy_chunk_streams.h"
+#include "OBJECT/kumi_chunk_streams.h"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[25];
+    Uint32 end;
+} CnkNormalStream25;
+#include <STAGE/stg30_final_rush/patrol_shooter_geometry.h>
+typedef char CheckSize_CnkNormalStream25[(sizeof(CnkNormalStream25)==612)?1:-1];
+typedef char CheckSize_CnkNormalStream22[(sizeof(CnkNormalStream22)==540)?1:-1];
+extern Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_1[246];
+extern CnkNormalStream25 shared_ground_enemy_models_and_motions_cnk_normal_stream25_records;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_1;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_1;
+extern NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_1;
+extern Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_2[166];
+extern CnkNormalStream24 shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_1;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_2;
+extern NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_2;
+extern Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_3[162];
+extern CnkNormalStream22 shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_1;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_3;
+extern NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_3;
+extern Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_4[224];
+extern CnkNormalStream24 shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_2;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_4;
+extern NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_4;
+extern Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_5[204];
+extern CnkNormalStream22 shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_2;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_5;
+extern NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_5;
+extern Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_6[120];
+extern CnkNormalStream14 shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_1;
+extern NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_6;
+extern NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_6;
+extern Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_7[184];
+extern CnkNormalStream28 shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_1;
+extern NJS_CNK_MODEL textured_ground_enemy_chunk_model_02;
+extern NJS_CNK_OBJECT textured_ground_enemy_chunk_object_02;
+extern NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_1[5];
+extern NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_2[5];
+extern NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_3[5];
+extern NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_4[5];
+extern NJS_MKEY_A shared_ground_enemy_models_and_motions_angle_keys_1[5];
+extern NJS_MDATA2 shared_ground_enemy_models_and_motions_motion_tracks_1[7];
+extern NJS_MOTION shared_ground_enemy_models_and_motions_motions_1;
+extern NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_5[2];
+extern NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_6[2];
+extern NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_7[2];
+extern NJS_MDATA2 shared_ground_enemy_models_and_motions_motion_tracks_2[7];
+extern NJS_MOTION shared_ground_enemy_models_and_motions_motions_2;
+
+Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_1[246] = {
+ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_1
+};
+
+CnkNormalStream25 shared_ground_enemy_models_and_motions_cnk_normal_stream25_records = {
+ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream25_records
+};
+
+NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_1 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_models_1.inc"
+    shared_ground_enemy_models_and_motions_chunk_models_1_fields_0((Sint32*)&shared_ground_enemy_models_and_motions_cnk_normal_stream25_records, shared_ground_enemy_models_and_motions_signed_halfwords_1)
+};
+
+NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_1 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_objects_1.inc"
+    shared_ground_enemy_models_and_motions_chunk_objects_1_fields_0(&shared_ground_enemy_models_and_motions_chunk_models_1, NULL, NULL)
+};
+
+Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_2[166] = {
+ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_2
+};
+
+CnkNormalStream24 shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_1 = {
+ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_1
+};
+
+NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_2 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_models_2.inc"
+    shared_ground_enemy_models_and_motions_chunk_models_2_fields_0((Sint32*)&shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_1, shared_ground_enemy_models_and_motions_signed_halfwords_2)
+};
+
+NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_2 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_objects_2.inc"
+    shared_ground_enemy_models_and_motions_chunk_objects_2_fields_0(&shared_ground_enemy_models_and_motions_chunk_models_2, NULL, NULL)
+};
+
+Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_3[162] = {
+ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_3
+};
+
+CnkNormalStream22 shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_1 = {
+ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_1
+};
+
+NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_3 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_models_3.inc"
+    shared_ground_enemy_models_and_motions_chunk_models_3_fields_0((Sint32*)&shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_1, shared_ground_enemy_models_and_motions_signed_halfwords_3)
+};
+
+NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_3 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_objects_3.inc"
+    shared_ground_enemy_models_and_motions_chunk_objects_3_fields_0(&shared_ground_enemy_models_and_motions_chunk_models_3, &shared_ground_enemy_models_and_motions_chunk_objects_2, &shared_ground_enemy_models_and_motions_chunk_objects_1)
+};
+
+Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_4[224] = {
+ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_4
+};
+
+CnkNormalStream24 shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_2 = {
+ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_2
+};
+
+NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_4 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_models_4.inc"
+    shared_ground_enemy_models_and_motions_chunk_models_4_fields_0((Sint32*)&shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_2, shared_ground_enemy_models_and_motions_signed_halfwords_4)
+};
+
+NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_4 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_objects_4.inc"
+    shared_ground_enemy_models_and_motions_chunk_objects_4_fields_0(&shared_ground_enemy_models_and_motions_chunk_models_4, NULL, &shared_ground_enemy_models_and_motions_chunk_objects_3)
+};
+
+Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_5[204] = {
+ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_5
+};
+
+CnkNormalStream22 shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_2 = {
+ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_2
+};
+
+NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_5 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_models_5.inc"
+    shared_ground_enemy_models_and_motions_chunk_models_5_fields_0((Sint32*)&shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_2, shared_ground_enemy_models_and_motions_signed_halfwords_5)
+};
+
+NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_5 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_objects_5.inc"
+    shared_ground_enemy_models_and_motions_chunk_objects_5_fields_0(&shared_ground_enemy_models_and_motions_chunk_models_5, NULL, NULL)
+};
+
+Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_6[120] = {
+ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_6
+};
+
+CnkNormalStream14 shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_1 = {
+ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_1
+};
+
+NJS_CNK_MODEL shared_ground_enemy_models_and_motions_chunk_models_6 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_models_6.inc"
+    shared_ground_enemy_models_and_motions_chunk_models_6_fields_0((Sint32*)&shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_1, shared_ground_enemy_models_and_motions_signed_halfwords_6)
+};
+
+NJS_CNK_OBJECT shared_ground_enemy_models_and_motions_chunk_objects_6 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_chunk_objects_6.inc"
+    shared_ground_enemy_models_and_motions_chunk_objects_6_fields_0(&shared_ground_enemy_models_and_motions_chunk_models_6, &shared_ground_enemy_models_and_motions_chunk_objects_5, &shared_ground_enemy_models_and_motions_chunk_objects_4)
+};
+
+Sint16 shared_ground_enemy_models_and_motions_signed_halfwords_7[184] = {
+ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_7
+};
+
+CnkNormalStream28 shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_1 = {
+ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_1
+};
+
+NJS_CNK_MODEL textured_ground_enemy_chunk_model_02 = {
+#include "assets/Boss_GolemED/textured_ground_enemy_chunk_model_02.inc"
+    textured_ground_enemy_chunk_model_02_fields_0((Sint32*)&shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_1, shared_ground_enemy_models_and_motions_signed_halfwords_7)
+};
+
+NJS_CNK_OBJECT textured_ground_enemy_chunk_object_02 = {
+#include "assets/Boss_GolemED/textured_ground_enemy_chunk_object_02.inc"
+    textured_ground_enemy_chunk_object_02_fields_0(&textured_ground_enemy_chunk_model_02, &shared_ground_enemy_models_and_motions_chunk_objects_6, NULL)
+};
+
+NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_1[5] = {
+ASSET_shared_ground_enemy_models_and_motions_float_keys_1
+};
+
+NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_2[5] = {
+ASSET_shared_ground_enemy_models_and_motions_float_keys_2
+};
+
+NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_3[5] = {
+ASSET_shared_ground_enemy_models_and_motions_float_keys_3
+};
+
+NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_4[5] = {
+ASSET_shared_ground_enemy_models_and_motions_float_keys_4
+};
+
+NJS_MKEY_A shared_ground_enemy_models_and_motions_angle_keys_1[5] = {
+ASSET_shared_ground_enemy_models_and_motions_angle_keys_1
+};
+
+NJS_MDATA2 shared_ground_enemy_models_and_motions_motion_tracks_1[7] = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_motion_tracks_1.inc"
+    { shared_ground_enemy_models_and_motions_motion_tracks_1_fields_0(NULL, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_1_fields_1(shared_ground_enemy_models_and_motions_float_keys_1, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_1_fields_2(NULL, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_1_fields_3(shared_ground_enemy_models_and_motions_float_keys_2, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_1_fields_4(shared_ground_enemy_models_and_motions_float_keys_3, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_1_fields_5(NULL, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_1_fields_6(shared_ground_enemy_models_and_motions_float_keys_4, shared_ground_enemy_models_and_motions_angle_keys_1) },
+};
+
+NJS_MOTION shared_ground_enemy_models_and_motions_motions_1 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_motions_1.inc"
+    shared_ground_enemy_models_and_motions_motions_1_fields_0(shared_ground_enemy_models_and_motions_motion_tracks_1)
+};
+
+NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_5[2] = {
+ASSET_shared_ground_enemy_models_and_motions_float_keys_5
+};
+
+NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_6[2] = {
+ASSET_shared_ground_enemy_models_and_motions_float_keys_6
+};
+
+NJS_MKEY_F shared_ground_enemy_models_and_motions_float_keys_7[2] = {
+ASSET_shared_ground_enemy_models_and_motions_float_keys_7
+};
+
+NJS_MDATA2 shared_ground_enemy_models_and_motions_motion_tracks_2[7] = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_motion_tracks_2.inc"
+    { shared_ground_enemy_models_and_motions_motion_tracks_2_fields_0(NULL, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_2_fields_1(shared_ground_enemy_models_and_motions_float_keys_5, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_2_fields_2(NULL, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_2_fields_3(shared_ground_enemy_models_and_motions_float_keys_6, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_2_fields_4(shared_ground_enemy_models_and_motions_float_keys_7, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_2_fields_5(NULL, NULL) },
+    { shared_ground_enemy_models_and_motions_motion_tracks_2_fields_6(NULL, NULL) },
+};
+
+NJS_MOTION shared_ground_enemy_models_and_motions_motions_2 = {
+#include "assets/Boss_GolemED/shared_ground_enemy_models_and_motions_motions_2.inc"
+    shared_ground_enemy_models_and_motions_motions_2_fields_0(shared_ground_enemy_models_and_motions_motion_tracks_2)
+};
+
+#if defined(GROUND_ENEMY_MODELS_AND_MOTIONS_VARIANT_STG09_PRISON_LANE)
+#include "src/STAGE/stg09_prison_lane/assets/ground_enemy_models_and_motions.inc"
+#endif

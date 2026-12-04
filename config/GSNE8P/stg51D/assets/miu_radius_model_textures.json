@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_mesh_materials!.data:0x183fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_mesh_materials_01!.data:0x1844c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_01_vertex_arrays_colors_01!.data:0x1834c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_01_vertex_arrays_positions!.data:0x182bc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_01_vertex_arrays_uvs_02!.data:0x1837c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_01_vertex_arrays_uvs_02"
+    }
+  ]
+}

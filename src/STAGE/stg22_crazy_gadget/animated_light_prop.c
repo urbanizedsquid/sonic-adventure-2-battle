@@ -1,0 +1,792 @@
+/** Crazy Gadget background lights with intermittent changes in brightness. */
+#include "assets/stg22D/animated_light_models.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njtexture.h"
+
+size_assert(GJS_ARRAY, 16);
+size_assert(GJS_MESHSET, 16);
+size_assert(GJS_MODEL, 36);
+size_assert(GJS_OBJECT, 56);
+size_assert(NJS_TEXNAME, 12);
+size_assert(NJS_TEXLIST, 8);
+
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+char crazy_gadget_miu32_cg006_label_1[12] __attribute__((aligned(4))) = "miu32_cg006";
+
+char crazy_gadget_miu64_cg022_label_2[12] __attribute__((aligned(4))) = "miu64_cg022";
+
+NJS_TEXNAME crazy_gadget_animated_light_models_texture_list_1_names[2] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_1_names.inc"
+    { crazy_gadget_animated_light_models_texture_list_1_names_fields_0(crazy_gadget_miu32_cg006_label_1) },
+    { crazy_gadget_animated_light_models_texture_list_1_names_fields_1(crazy_gadget_miu64_cg022_label_2) },
+};
+
+NJS_TEXLIST crazy_gadget_animated_light_models_texture_list_1 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_1.inc"
+    crazy_gadget_animated_light_models_texture_list_1_fields_0(crazy_gadget_animated_light_models_texture_list_1_names)
+};
+
+char crazy_gadget_miu64_cg023_label_2[12] __attribute__((aligned(4))) = "miu64_cg023";
+
+NJS_TEXNAME crazy_gadget_animated_light_models_texture_list_2_names[2] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_2_names.inc"
+    { crazy_gadget_animated_light_models_texture_list_2_names_fields_0(crazy_gadget_miu32_cg006_label_1) },
+    { crazy_gadget_animated_light_models_texture_list_2_names_fields_1(crazy_gadget_miu64_cg023_label_2) },
+};
+
+NJS_TEXLIST crazy_gadget_animated_light_models_texture_list_2 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_2.inc"
+    crazy_gadget_animated_light_models_texture_list_2_fields_0(crazy_gadget_animated_light_models_texture_list_2_names)
+};
+
+char crazy_gadget_miu64_cg024_label_2[12] __attribute__((aligned(4))) = "miu64_cg024";
+
+NJS_TEXNAME crazy_gadget_animated_light_models_texture_list_3_names[2] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_3_names.inc"
+    { crazy_gadget_animated_light_models_texture_list_3_names_fields_0(crazy_gadget_miu32_cg006_label_1) },
+    { crazy_gadget_animated_light_models_texture_list_3_names_fields_1(crazy_gadget_miu64_cg024_label_2) },
+};
+
+NJS_TEXLIST crazy_gadget_animated_light_models_texture_list_3 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_3.inc"
+    crazy_gadget_animated_light_models_texture_list_3_fields_0(crazy_gadget_animated_light_models_texture_list_3_names)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_1[4] = {
+ASSET_crazy_gadget_animated_light_models_points_1
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_1_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_1[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_1
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_1_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_1_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_1, crazy_gadget_animated_light_models_geometry_object_1_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_1),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_1[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_1
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_1[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_1.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_1_fields_0(crazy_gadget_animated_light_models_geometry_materials_1, crazy_gadget_animated_light_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_1_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_1_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_1_model_fields_0(crazy_gadget_animated_light_models_geometry_object_1_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_1)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_1 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_1.inc"
+    crazy_gadget_animated_light_models_geometry_object_1_fields_0(&crazy_gadget_animated_light_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_2[4] = {
+ASSET_crazy_gadget_animated_light_models_points_2
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_2_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_2[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_2
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_2_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_2_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_2, crazy_gadget_animated_light_models_geometry_object_2_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_2),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_2[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_2
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_2[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_2.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_2_fields_0(crazy_gadget_animated_light_models_geometry_materials_2, crazy_gadget_animated_light_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_2_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_2_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_2_model_fields_0(crazy_gadget_animated_light_models_geometry_object_2_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_2)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_2 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_2.inc"
+    crazy_gadget_animated_light_models_geometry_object_2_fields_0(&crazy_gadget_animated_light_models_geometry_object_2_model, NULL, &crazy_gadget_animated_light_models_geometry_object_1)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_3[4] = {
+ASSET_crazy_gadget_animated_light_models_points_3
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_3_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_3[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_3
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_3_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_3_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_3, crazy_gadget_animated_light_models_geometry_object_3_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_3),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_3[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_3
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_3[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_3.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_3_fields_0(crazy_gadget_animated_light_models_geometry_materials_3, crazy_gadget_animated_light_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_3_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_3_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_3_model_fields_0(crazy_gadget_animated_light_models_geometry_object_3_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_3)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_3 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_3.inc"
+    crazy_gadget_animated_light_models_geometry_object_3_fields_0(&crazy_gadget_animated_light_models_geometry_object_3_model, NULL, &crazy_gadget_animated_light_models_geometry_object_2)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_4[4] = {
+ASSET_crazy_gadget_animated_light_models_points_4
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_4_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_4[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_4
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_4_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_4_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_4, crazy_gadget_animated_light_models_geometry_object_4_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_4),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_4[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_4
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_4_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_4[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_4.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_4_fields_0(crazy_gadget_animated_light_models_geometry_materials_4, crazy_gadget_animated_light_models_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_4_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_4_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_4_model_fields_0(crazy_gadget_animated_light_models_geometry_object_4_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_4)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_4 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_4.inc"
+    crazy_gadget_animated_light_models_geometry_object_4_fields_0(&crazy_gadget_animated_light_models_geometry_object_4_model, NULL, &crazy_gadget_animated_light_models_geometry_object_3)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_5[24] = {
+ASSET_crazy_gadget_animated_light_models_points_5
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_5_model_vertex_arrays_2_components[24] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_5[24] = {
+ASSET_crazy_gadget_animated_light_models_textures_5
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_5_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_5_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_5, crazy_gadget_animated_light_models_geometry_object_5_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_5),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_5[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_5
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_5_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_5[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_5.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_5_fields_0(crazy_gadget_animated_light_models_geometry_materials_5, crazy_gadget_animated_light_models_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_5_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_5_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_5_model_fields_0(crazy_gadget_animated_light_models_geometry_object_5_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_5)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_5 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_5.inc"
+    crazy_gadget_animated_light_models_geometry_object_5_fields_0(&crazy_gadget_animated_light_models_geometry_object_5_model, &crazy_gadget_animated_light_models_geometry_object_4, NULL)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_6[4] = {
+ASSET_crazy_gadget_animated_light_models_points_6
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_6_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_6_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_6[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_6
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_6_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_6_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_6_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_6, crazy_gadget_animated_light_models_geometry_object_6_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_6),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_6[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_6
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_6_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_6_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_6[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_6.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_6_fields_0(crazy_gadget_animated_light_models_geometry_materials_6, crazy_gadget_animated_light_models_geometry_meshes_6_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_6_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_6_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_6_model_fields_0(crazy_gadget_animated_light_models_geometry_object_6_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_6)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_6 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_6.inc"
+    crazy_gadget_animated_light_models_geometry_object_6_fields_0(&crazy_gadget_animated_light_models_geometry_object_6_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_7[4] = {
+ASSET_crazy_gadget_animated_light_models_points_7
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_7_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_7[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_7
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_7_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_7_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_7, crazy_gadget_animated_light_models_geometry_object_7_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_7),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_7[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_7
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_7_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_7_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_7[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_7.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_7_fields_0(crazy_gadget_animated_light_models_geometry_materials_7, crazy_gadget_animated_light_models_geometry_meshes_7_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_7_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_7_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_7_model_fields_0(crazy_gadget_animated_light_models_geometry_object_7_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_7)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_7 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_7.inc"
+    crazy_gadget_animated_light_models_geometry_object_7_fields_0(&crazy_gadget_animated_light_models_geometry_object_7_model, NULL, &crazy_gadget_animated_light_models_geometry_object_6)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_8[8] = {
+ASSET_crazy_gadget_animated_light_models_points_8
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_8_model_vertex_arrays_2_components[8] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_8_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_8[8] = {
+ASSET_crazy_gadget_animated_light_models_textures_8
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_8_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_8_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_8_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_8, crazy_gadget_animated_light_models_geometry_object_8_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_8),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_8[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_8
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_8_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_8_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_8[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_8.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_8_fields_0(crazy_gadget_animated_light_models_geometry_materials_8, crazy_gadget_animated_light_models_geometry_meshes_8_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_8_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_8_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_8_model_fields_0(crazy_gadget_animated_light_models_geometry_object_8_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_8)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_8 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_8.inc"
+    crazy_gadget_animated_light_models_geometry_object_8_fields_0(&crazy_gadget_animated_light_models_geometry_object_8_model, &crazy_gadget_animated_light_models_geometry_object_7, NULL)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_9[4] = {
+ASSET_crazy_gadget_animated_light_models_points_9
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_9_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_9_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_9[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_9
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_9_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget/animated_light_models_geometry_object_9_model_vertex_arrays.inc"
+    animated_light_models_geometry_object_9_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_9, crazy_gadget_animated_light_models_geometry_object_9_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_9),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_9[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_9
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_9_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_9_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_9[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_9.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_9_fields_0(crazy_gadget_animated_light_models_geometry_materials_9, crazy_gadget_animated_light_models_geometry_meshes_9_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_9_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_9_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_9_model_fields_0(crazy_gadget_animated_light_models_geometry_object_9_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_9)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_9 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_9.inc"
+    crazy_gadget_animated_light_models_geometry_object_9_fields_0(&crazy_gadget_animated_light_models_geometry_object_9_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_10[4] = {
+ASSET_crazy_gadget_animated_light_models_points_10
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_10_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_10_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_10[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_10
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_10_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_animated/light_models_geometry_object_10_model_vertex_arrays.inc"
+    light_models_geometry_object_10_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_10, crazy_gadget_animated_light_models_geometry_object_10_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_10),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_10[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_10
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_10_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_10_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_10[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_10.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_10_fields_0(crazy_gadget_animated_light_models_geometry_materials_10, crazy_gadget_animated_light_models_geometry_meshes_10_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_10_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_10_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_10_model_fields_0(crazy_gadget_animated_light_models_geometry_object_10_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_10)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_10 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_10.inc"
+    crazy_gadget_animated_light_models_geometry_object_10_fields_0(&crazy_gadget_animated_light_models_geometry_object_10_model, NULL, &crazy_gadget_animated_light_models_geometry_object_9)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_11[8] = {
+ASSET_crazy_gadget_animated_light_models_points_11
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_11_model_vertex_arrays_2_components[8] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_11_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_11[8] = {
+ASSET_crazy_gadget_animated_light_models_textures_11
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_animated/light_models_geometry_object_11_model_vertex_arrays.inc"
+    light_models_geometry_object_11_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_11, crazy_gadget_animated_light_models_geometry_object_11_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_11),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_11[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_11
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_11_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_11_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_11[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_11.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_11_fields_0(crazy_gadget_animated_light_models_geometry_materials_11, crazy_gadget_animated_light_models_geometry_meshes_11_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_11_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_11_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_11_model_fields_0(crazy_gadget_animated_light_models_geometry_object_11_model_vertex_arrays, NULL, NULL, crazy_gadget_animated_light_models_geometry_meshes_11)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_11 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_11.inc"
+    crazy_gadget_animated_light_models_geometry_object_11_fields_0(&crazy_gadget_animated_light_models_geometry_object_11_model, &crazy_gadget_animated_light_models_geometry_object_10, NULL)
+};
+
+char crazy_gadget_miu32_cg007_label_2[12] __attribute__((aligned(4))) = "miu32_cg007";
+
+NJS_TEXNAME crazy_gadget_animated_light_models_texture_list_4_names[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_4_names.inc"
+    { crazy_gadget_animated_light_models_texture_list_4_names_fields_0(crazy_gadget_miu32_cg007_label_2) },
+};
+
+NJS_TEXLIST crazy_gadget_animated_light_models_texture_list_4 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_list_4.inc"
+    crazy_gadget_animated_light_models_texture_list_4_fields_0(crazy_gadget_animated_light_models_texture_list_4_names)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_12[4] = {
+ASSET_crazy_gadget_animated_light_models_points_12
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_12_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_12_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_12[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_12
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_12_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_animated/light_models_geometry_object_12_model_vertex_arrays.inc"
+    light_models_geometry_object_12_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_12, crazy_gadget_animated_light_models_geometry_object_12_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_12),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_12[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_12
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_12_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_12_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_12[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_12.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_12_fields_0(crazy_gadget_animated_light_models_geometry_materials_12, crazy_gadget_animated_light_models_geometry_meshes_12_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_12_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_12_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_12_model_fields_0(crazy_gadget_animated_light_models_geometry_object_12_model_vertex_arrays, NULL, crazy_gadget_animated_light_models_geometry_meshes_12, NULL)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_12 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_12.inc"
+    crazy_gadget_animated_light_models_geometry_object_12_fields_0(&crazy_gadget_animated_light_models_geometry_object_12_model, NULL, NULL)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_13[4] = {
+ASSET_crazy_gadget_animated_light_models_points_13
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_13_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_13_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_13[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_13
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_13_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_animated/light_models_geometry_object_13_model_vertex_arrays.inc"
+    light_models_geometry_object_13_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_13, crazy_gadget_animated_light_models_geometry_object_13_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_13),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_13[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_13
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_13_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_13_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_13[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_13.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_13_fields_0(crazy_gadget_animated_light_models_geometry_materials_13, crazy_gadget_animated_light_models_geometry_meshes_13_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_13_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_13_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_13_model_fields_0(crazy_gadget_animated_light_models_geometry_object_13_model_vertex_arrays, NULL, crazy_gadget_animated_light_models_geometry_meshes_13, NULL)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_13 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_13.inc"
+    crazy_gadget_animated_light_models_geometry_object_13_fields_0(&crazy_gadget_animated_light_models_geometry_object_13_model, NULL, &crazy_gadget_animated_light_models_geometry_object_12)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_14[4] = {
+ASSET_crazy_gadget_animated_light_models_points_14
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_14_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_14_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_14[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_14
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_14_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_animated/light_models_geometry_object_14_model_vertex_arrays.inc"
+    light_models_geometry_object_14_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_14, crazy_gadget_animated_light_models_geometry_object_14_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_14),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_14[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_14
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_14_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_14_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_14[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_14.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_14_fields_0(crazy_gadget_animated_light_models_geometry_materials_14, crazy_gadget_animated_light_models_geometry_meshes_14_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_14_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_14_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_14_model_fields_0(crazy_gadget_animated_light_models_geometry_object_14_model_vertex_arrays, NULL, crazy_gadget_animated_light_models_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_14 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_14.inc"
+    crazy_gadget_animated_light_models_geometry_object_14_fields_0(&crazy_gadget_animated_light_models_geometry_object_14_model, NULL, &crazy_gadget_animated_light_models_geometry_object_13)
+};
+
+NJS_POINT3 crazy_gadget_animated_light_models_points_15[4] = {
+ASSET_crazy_gadget_animated_light_models_points_15
+};
+
+Uint32 crazy_gadget_animated_light_models_geometry_object_15_model_vertex_arrays_2_components[4] = {
+ASSET_crazy_gadget_animated_light_models_geometry_object_15_model_vertex_arrays_2_components
+};
+
+NJS_TEX crazy_gadget_animated_light_models_textures_15[4] = {
+ASSET_crazy_gadget_animated_light_models_textures_15
+};
+
+GJS_ARRAY crazy_gadget_animated_light_models_geometry_object_15_model_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_animated/light_models_geometry_object_15_model_vertex_arrays.inc"
+    light_models_geometry_object_15_model_vertex_arrays_fields_0(crazy_gadget_animated_light_models_points_15, crazy_gadget_animated_light_models_geometry_object_15_model_vertex_arrays_2_components, crazy_gadget_animated_light_models_textures_15),
+};
+
+GJS_MATERIAL crazy_gadget_animated_light_models_geometry_materials_15[10] = {
+ASSET_crazy_gadget_animated_light_models_geometry_materials_15
+};
+
+Uint8 crazy_gadget_animated_light_models_geometry_meshes_15_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_crazy_gadget_animated_light_models_geometry_meshes_15_1_display_list
+};
+
+GJS_MESHSET crazy_gadget_animated_light_models_geometry_meshes_15[1] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_meshes_15.inc"
+    { crazy_gadget_animated_light_models_geometry_meshes_15_fields_0(crazy_gadget_animated_light_models_geometry_materials_15, crazy_gadget_animated_light_models_geometry_meshes_15_1_display_list) },
+};
+
+GJS_MODEL crazy_gadget_animated_light_models_geometry_object_15_model = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_15_model.inc"
+    crazy_gadget_animated_light_models_geometry_object_15_model_fields_0(crazy_gadget_animated_light_models_geometry_object_15_model_vertex_arrays, NULL, crazy_gadget_animated_light_models_geometry_meshes_15, NULL)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_15 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_15.inc"
+    crazy_gadget_animated_light_models_geometry_object_15_fields_0(&crazy_gadget_animated_light_models_geometry_object_15_model, NULL, &crazy_gadget_animated_light_models_geometry_object_14)
+};
+
+GJS_OBJECT crazy_gadget_animated_light_models_geometry_object_16 = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_geometry_object_16.inc"
+    crazy_gadget_animated_light_models_geometry_object_16_fields_0(NULL, &crazy_gadget_animated_light_models_geometry_object_15, NULL)
+};
+
+NJS_TEXLIST *crazy_gadget_animated_light_models_texture_lists[5] = {
+#include "assets/stg22D/crazy_gadget_animated_light_models_texture_lists.inc"
+    crazy_gadget_animated_light_models_texture_lists_fields_0(&crazy_gadget_animated_light_models_texture_list_1, &crazy_gadget_animated_light_models_texture_list_2, &crazy_gadget_animated_light_models_texture_list_3, &crazy_gadget_animated_light_models_texture_list_4),
+};
+
+GJS_OBJECT *crazy_gadget_animated_light_models_geometry_objects[4] = {
+    &crazy_gadget_animated_light_models_geometry_object_5, &crazy_gadget_animated_light_models_geometry_object_8, &crazy_gadget_animated_light_models_geometry_object_11, &crazy_gadget_animated_light_models_geometry_object_16,
+};
+
+s32 crazy_gadget_animated_light_models_signed_words[4] = {
+ASSET_crazy_gadget_animated_light_models_signed_words
+};
+
+#include "assets/stg22D/animated_light_prop.inc"
+
+#include <common/range_gated_prop.h>
+#include <common/animated_model_display.h>
+#include <samt/sonic/player.h>
+#include <samt/core.h>
+
+extern s32 crazy_gadget_animated_light_prop_signed_words;
+extern s32 crazy_gadget_animated_light_models_signed_words[];
+extern GJS_OBJECT *crazy_gadget_animated_light_models_geometry_objects[];
+extern NJS_TEXLIST *crazy_gadget_animated_light_models_texture_lists[];
+extern NJS_TEXLIST crazy_gadget_animated_light_models_texture_list_4;
+
+void late_DrawModelColor(GJS_MODEL *model, u32 color);
+
+u32 InterpolatePackedColors(u32 first, u32 second, f32 amount);
+
+void AnimatedLightDestroy(task *tp);
+
+void AnimatedLightExec(task *tp);
+
+void AnimatedLightDisp(task *tp);
+
+s32 crazy_gadget_animated_light_prop_signed_words =
+ASSET_crazy_gadget_animated_light_prop_signed_words
+;
+
+void ObjectLightBcde(task *tp)
+{
+    InitializeRangeGatedProp(tp, AnimatedLightDisp, AnimatedLightExec, AnimatedLightDestroy);
+}
+
+void AnimatedLightDestroy(task *tp)
+{
+}
+
+/** Keeps the placed light variant and periodically picks a new animation state. */
+void AnimatedLightExec(task *tp)
+{
+    taskwk *work = tp->twp;
+
+    if (!CheckRangeOut(tp)) {
+        work->smode = work->scl.x;
+        if (work->smode < 0)
+            work->smode = 0;
+        if (work->smode > 3)
+            work->smode = 3;
+        if (work->wtimer > crazy_gadget_animated_light_prop_signed_words) {
+            work->wtimer = 0;
+            work->btimer = (u8)((s32)(100.0f * (0.000030517578125f * (f32)rand())) % 3);
+        } else {
+            work->wtimer++;
+        }
+    }
+}
+
+void AnimatedLightDisp(task *tp)
+{
+    taskwk *work = tp->twp;
+    GJS_OBJECT *object = crazy_gadget_animated_light_models_geometry_objects[work->smode];
+    GJS_OBJECT *child;
+    s32 active;
+    s32 phase;
+    s32 i;
+    s32 count;
+
+    njPushMatrixEx();
+    njTranslateEx(&work->pos);
+    njRotateEx(&work->ang, 0);
+    if (object->model) {
+        njSetTexture(crazy_gadget_animated_light_models_texture_lists[work->btimer]);
+        late_DrawModel(object->model);
+    } else {
+        njSetTexture(&crazy_gadget_animated_light_models_texture_list_4);
+    }
+    if ((child = object->child) != NULL) {
+        count = crazy_gadget_animated_light_models_signed_words[work->smode];
+        phase = (u32)sa2GameState.stageFrameCount % (count * 30);
+        active = count - 1 - phase / 30;
+        phase %= 30;
+        for (i = 0; i < count && child; child = child->sibling, i++) {
+            f32 alpha;
+
+            if (i == active) {
+                if (phase < 8)
+                    alpha = (f32)phase / 8.0f;
+                else
+                    alpha = 1.0f;
+            } else if (i == (active + 1) % count) {
+                if (phase < 8)
+                    alpha = (f32)(8 - phase) / 8.0f;
+                else
+                    alpha = 0.0f;
+            } else {
+                alpha = 0.0f;
+            }
+            if (alpha > 0.001f)
+                late_DrawModelColor(child->model,
+                                    InterpolatePackedColors(0xFF000000, 0xFFFFFFFF, alpha));
+        }
+    }
+    njPopMatrixEx();
+}

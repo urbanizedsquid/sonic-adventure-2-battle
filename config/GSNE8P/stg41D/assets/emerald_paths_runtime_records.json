@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_upper_positional_ambience_volume!.data:0x64798",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_64798"
+    },
+    {
+      "symbol": "wild_canyon_2p_lower_positional_ambience_volume!.data:0x6479c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_6479C"
+    },
+    {
+      "symbol": "wild_canyon_2p_upper_ambience_near_volume!.data:0x647a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_647A0"
+    },
+    {
+      "symbol": "wild_canyon_2p_lower_ambience_near_volume!.data:0x647a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_647A4"
+    },
+    {
+      "symbol": "wild_canyon_2p_ambience_attenuation_far_distance!.data:0x647a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_647A8"
+    },
+    {
+      "symbol": "wild_canyon_2p_ambience_attenuation_near_distance!.data:0x647ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_647AC"
+    },
+    {
+      "symbol": "wild_canyon_2p_lower_floor_ambience_volume!.data:0x647b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_647B0"
+    },
+    {
+      "symbol": "wild_canyon_2p_player_height_ambience_volume!.data:0x647b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_647B4"
+    },
+    {
+      "symbol": "wild_canyon_2p_upper_aux_ambience_volume!.data:0x647b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_41_data_647B8"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_10!.data:0x647bc",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_10"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_11!.data:0x647c0",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_11"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_12!.data:0x647c4",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_12"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_13!.data:0x647c8",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_13"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_14!.data:0x647cc",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_14"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_15!.data:0x647d0",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_15"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_16!.data:0x647d4",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_16"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_17!.data:0x647d8",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_17"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_18!.data:0x647dc",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_18"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_19!.data:0x647e0",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_19"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_20!.data:0x647e4",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_20"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_21!.data:0x647e8",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_21"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_22!.data:0x647ec",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_22"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_float_value_23!.data:0x647f0",
+      "format": "asset:f32",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_float_value_23"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_treasure_hint_entry_values!.data:0x640d4",
+      "format": "asset:Fields_R_s8_s8_A3_s16_E:149",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_treasure_hint_entry_values"
+    },
+    {
+      "symbol": "captureContactDirection!.data:0x64850",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_captureContactDirection"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_02_materials!.data:0x645b4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_02_materials"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_02_normals!.data:0x6461c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_02_normals"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_02_positions!.data:0x645ec",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_02_positions"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_model_face_indices!.data:0x645c8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_41_data_645C8"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_01_vertices!.data:0x63ef0",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_01_vertices"
+    },
+    {
+      "symbol": "wild_canyon_2p_background_and_runtime_tables_polygons!.data:0x63e38",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_wild_canyon_2p_background_and_runtime_tables_polygons"
+    }
+  ]
+}

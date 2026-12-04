@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_stage_light_and_surface_settings_lights!.data:0x45f10",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_aquatic_mine_stage_light_and_surface_settings_lights"
+    },
+    {
+      "symbol": "aquatic_mine_stage_light_and_surface_settings_land_light_palette!.data:0x45f68",
+      "format": "asset:Fields_R_R_u32_E_u32_E:5",
+      "name": "ASSET_aquatic_mine_stage_light_and_surface_settings_land_light_palette"
+    },
+    {
+      "symbol": "aquatic_mine_stage_light_and_surface_settings_points_1!.data:0x45f90",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_aquatic_mine_stage_light_and_surface_settings_points_1"
+    },
+    {
+      "symbol": "aquatic_mine_stage_light_and_surface_settings_points_2!.data:0x45f9c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_aquatic_mine_stage_light_and_surface_settings_points_2"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_e_1000_tex_texture_name!.data:0xc47b0",
+      "format": "asset:u8:10",
+      "name": "ASSET_basic_test_e_1000_tex_texture_name"
+    },
+    {
+      "symbol": "basic_test_man_tex_texture_name_3!.data:0xc47bc",
+      "format": "asset:u8:7",
+      "name": "ASSET_basic_test_man_tex_texture_name_3"
+    }
+  ]
+}

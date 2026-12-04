@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_vertex_arrays_colors_01!.data:0x1cf74",
+      "format": "asset:Uint32:29",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_display_list!.data:0x1d140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_vertex_arrays_positions!.data:0x1ce18",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_display_list_01!.data:0x1d1a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_display_list_02!.data:0x1d1e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_mesh_materials_02!.data:0x1d120",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_mesh_materials!.data:0x1d0c8",
+      "format": "asset:Fields_R_u8_Z3_u32_E:10",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_mesh_materials_01!.data:0x1d118",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_01_vertex_arrays_uvs_02!.data:0x1cfe8",
+      "format": "asset:Fields_R_s16_s16_E:40",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_02_materials!.data:0x1d294",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_02_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_02_normals!.data:0x1d35c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_02_normals"
+    },
+    {
+      "symbol": "aquatic_mine_2p_suimen_scene_geometry_02_positions!.data:0x1d2fc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_aquatic_mine_2p_suimen_scene_geometry_02_positions"
+    },
+    {
+      "symbol": "mine_2p_suimen_scene_geometry_model_mesh_sets_polygon_indices!.data:0x1d2a8",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_mine_2p_suimen_scene_geometry_model_mesh_sets_polygon_indices"
+    }
+  ]
+}

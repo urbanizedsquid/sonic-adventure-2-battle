@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bouncing_switch_unsigned_words_1!.data:0xb9330",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bouncing_switch_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_bouncing_switch_unsigned_words_2!.data:0xb9334",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bouncing_switch_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_bouncing_switch_unsigned_words_3!.data:0xb9338",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bouncing_switch_unsigned_words_3"
+    }
+  ]
+}

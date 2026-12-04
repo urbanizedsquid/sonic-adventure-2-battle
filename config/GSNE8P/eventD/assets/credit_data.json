@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CreditAlternatePictureCues!.data:0x426c",
+      "format": "asset:Fields_R_s32_s32_E:50",
+      "name": "ASSET_CreditAlternatePictureCues"
+    },
+    {
+      "symbol": "CreditPrimaryPictureCues!.data:0x4124",
+      "format": "asset:Fields_R_s32_s32_E:41",
+      "name": "ASSET_CreditPrimaryPictureCues"
+    }
+  ]
+}

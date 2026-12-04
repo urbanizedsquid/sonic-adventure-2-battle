@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "emerald_directional_tint_model_0_polygon_list!.data:0x71b88",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_1_polygon_list!.data:0x71d14",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_2_polygon_list!.data:0x71ed8",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_3"
+    }
+  ]
+}

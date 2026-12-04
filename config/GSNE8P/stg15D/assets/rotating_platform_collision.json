@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "rotating_platform_collision_shapes!.data:0x486f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_rotating_platform_collision_shapes"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_01_128_label_2!.data:0x46d88",
+      "format": "asset:u8:14",
+      "name": "ASSET_weapons_bed_2p_sikake_01_128_label_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_01_128_label_3!.data:0x48018",
+      "format": "asset:u8:14",
+      "name": "ASSET_weapons_bed_2p_sikake_01_128_label_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_04_64_label_3!.data:0x46d98",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_04_64_label_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_04_64_label_4!.data:0x48028",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_04_64_label_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_rotating_platform_models_signed_halfwords_2!.data:0x48058",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_weapons_bed_2p_rotating_platform_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_rotating_platform_models_signed_words_2!.data:0x48090",
+      "format": "asset:Sint32:39",
+      "name": "ASSET_weapons_bed_2p_rotating_platform_models_signed_words_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_rotating_platform_models_signed_halfwords_1!.data:0x46dc8",
+      "format": "asset:Sint16:898",
+      "name": "ASSET_weapons_bed_2p_rotating_platform_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_rotating_platform_models_signed_halfwords_3!.data:0x48144",
+      "format": "asset:Sint16:352",
+      "name": "ASSET_weapons_bed_2p_rotating_platform_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_rotating_platform_models_signed_words_1!.data:0x474cc",
+      "format": "asset:Sint32:717",
+      "name": "ASSET_weapons_bed_2p_rotating_platform_models_signed_words_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_rotating_platform_models_signed_words_3!.data:0x48404",
+      "format": "asset:Sint32:165",
+      "name": "ASSET_weapons_bed_2p_rotating_platform_models_signed_words_3"
+    }
+  ]
+}

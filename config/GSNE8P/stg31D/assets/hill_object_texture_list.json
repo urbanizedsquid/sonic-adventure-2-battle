@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_rock_model_01_opaque_mesh_sets_mesh_materials!.data:0x79bb4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_rock_model_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "green_hill_rock_texture_list_colors_01!.data:0x798b8",
+      "format": "asset:Uint32:61",
+      "name": "ASSET_green_hill_rock_texture_list_colors_01"
+    },
+    {
+      "symbol": "green_hill_rock_texture_list_positions!.data:0x795dc",
+      "format": "asset:NJS_POINT3:61",
+      "name": "ASSET_green_hill_rock_texture_list_positions"
+    },
+    {
+      "symbol": "green_hill_rock_texture_list_uvs_02!.data:0x799ac",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_green_hill_rock_texture_list_uvs_02"
+    }
+  ]
+}

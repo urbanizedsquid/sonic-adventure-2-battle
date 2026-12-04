@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_scene_motion_keys_vectors_01!.data:0x74500",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_2p_scene_motion_keys_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_scene_motion_keys_vectors_02!.data:0x74830",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_2p_scene_motion_keys_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_scene_motion_keys_vectors_03!.data:0x74b60",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_2p_scene_motion_keys_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_scene_motion_keys_vectors_04!.data:0x74e90",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cosmic_wall_2p_scene_motion_keys_vectors_04"
+    }
+  ]
+}

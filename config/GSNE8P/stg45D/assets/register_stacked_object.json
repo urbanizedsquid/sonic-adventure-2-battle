@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "SandOcean2pSceneDoubleConstant_01!.rodata:0x180",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_SandOcean2pSceneDoubleConstant_01"
+    },
+    {
+      "symbol": "SandOcean2pSceneDoubleConstant_02!.rodata:0x188",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_SandOcean2pSceneDoubleConstant_02"
+    },
+    {
+      "symbol": "SandOcean2pSceneFloatConstant_01!.rodata:0x160",
+      "format": "asset:f32",
+      "name": "ASSET_SandOcean2pSceneFloatConstant_01"
+    },
+    {
+      "symbol": "SandOcean2pSceneFloatConstant_02!.rodata:0x164",
+      "format": "asset:f32",
+      "name": "ASSET_SandOcean2pSceneFloatConstant_02"
+    },
+    {
+      "symbol": "SandOcean2pSceneFloatConstant_03!.rodata:0x168",
+      "format": "asset:f32",
+      "name": "ASSET_SandOcean2pSceneFloatConstant_03"
+    },
+    {
+      "symbol": "SandOcean2pSceneFloatConstant_04!.rodata:0x16c",
+      "format": "asset:f32",
+      "name": "ASSET_SandOcean2pSceneFloatConstant_04"
+    },
+    {
+      "symbol": "SandOcean2pSceneFloatConstant_05!.rodata:0x170",
+      "format": "asset:f32",
+      "name": "ASSET_SandOcean2pSceneFloatConstant_05"
+    },
+    {
+      "symbol": "SandOcean2pSceneFloatConstant_06!.rodata:0x190",
+      "format": "asset:f32",
+      "name": "ASSET_SandOcean2pSceneFloatConstant_06"
+    }
+  ]
+}

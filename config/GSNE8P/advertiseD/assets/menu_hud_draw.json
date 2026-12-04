@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "menuHudIconTargets!.data:0x7331c",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_s32_E:8",
+      "name": "ASSET_advertise_menu_hud_draw_hud_icon_target_values"
+    },
+    {
+      "symbol": "menuHudBorderTileCounts!.data:0x7339c",
+      "format": "asset:Fields_R_s16_s16_E:3",
+      "name": "ASSET_advertise_menu_hud_draw_hud_menu_border_values"
+    }
+  ]
+}

@@ -1,0 +1,1259 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_1!.data:0x92670",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_1!.data:0x92768",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_2!.data:0x928cc",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_2!.data:0x92aac",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_3!.data:0x92d18",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_3!.data:0x92e60",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_4!.data:0x92fdc",
+      "format": "asset:Sint16:288",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_4!.data:0x9321c",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_5!.data:0x93590",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_5!.data:0x9364c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_6!.data:0x937f8",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_6!.data:0x93914",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_7!.data:0x93a90",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_7!.data:0x93b88",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_8!.data:0x93cec",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_8!.data:0x93ecc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_9!.data:0x94138",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_9!.data:0x94280",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_10!.data:0x943fc",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_10!.data:0x945e8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_11!.data:0x949ec",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_11!.data:0x94afc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_12!.data:0x94c78",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_12"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_12!.data:0x94e70",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_12"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_13!.data:0x951b4",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_13"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_13!.data:0x95528",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_13"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_polygons_14!.data:0x959d4",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_polygons_14"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_vertices_14!.data:0x95b1c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_weapons_bed_2p_golem_vertices_14"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_13_model_polygons!.data:0x95d28",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_13_model_vertices!.data:0x95e20",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_14_model_polygons!.data:0x95f84",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_14_model_vertices!.data:0x96164",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_15_model_polygons!.data:0x963d0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_15_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_15_model_vertices!.data:0x96518",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_15_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_16_model_polygons!.data:0x96694",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_16_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_16_model_vertices!.data:0x967cc",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_16_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_17_model_polygons!.data:0x96a20",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_17_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_17_model_vertices!.data:0x96b68",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_17_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_18_model_polygons!.data:0x96dec",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_18_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_18_model_vertices!.data:0x96f08",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_18_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_19_model_polygons!.data:0x97084",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_19_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_19_model_vertices!.data:0x9717c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_19_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_20_model_polygons!.data:0x972e0",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_20_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_20_model_vertices!.data:0x974c0",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_20_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_21_model_polygons!.data:0x9772c",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_21_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_21_model_vertices!.data:0x97874",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_21_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_22_model_polygons!.data:0x979f0",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_22_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_22_model_vertices!.data:0x97bdc",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_22_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_23_model_polygons!.data:0x97fe0",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_23_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_23_model_vertices!.data:0x980f0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_23_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_26_polygons!.data:0x9826c",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_26_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_26_vertices!.data:0x98464",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_26_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_24_model_polygons!.data:0x987a8",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_24_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_24_model_vertices!.data:0x98b1c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_24_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_28_polygons!.data:0x98fc8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_28_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_28_vertices!.data:0x99110",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_28_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_25_model_polygons!.data:0x9931c",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_25_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_25_model_vertices!.data:0x99414",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_25_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_26_model_polygons!.data:0x99578",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_26_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_26_model_vertices!.data:0x99758",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_26_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_27_model_polygons!.data:0x999c4",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_27_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_27_model_vertices!.data:0x99b0c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_27_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_28_model_polygons!.data:0x99c88",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_28_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_28_model_vertices!.data:0x99dc0",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_28_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_29_model_polygons!.data:0x9a014",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_29_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_29_model_vertices!.data:0x9a15c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_29_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_30_model_polygons!.data:0x9a3e0",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_30_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_30_model_vertices!.data:0x9a4fc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_30_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_31_model_polygons!.data:0x9a678",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_31_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_31_model_vertices!.data:0x9a770",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_31_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_32_model_polygons!.data:0x9a8d4",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_32_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_32_model_vertices!.data:0x9aab4",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_32_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_33_model_polygons!.data:0x9ad20",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_33_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_33_model_vertices!.data:0x9ae68",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_33_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_34_model_polygons!.data:0x9afe4",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_34_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_34_model_vertices!.data:0x9b11c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_34_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_35_model_polygons!.data:0x9b3a0",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_35_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_35_model_vertices!.data:0x9b4b0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_35_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_40_polygons!.data:0x9b62c",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_40_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_40_vertices!.data:0x9b824",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_40_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_36_model_polygons!.data:0x9bb68",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_36_model_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_object_36_model_vertices!.data:0x9bedc",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_object_36_model_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_42_polygons!.data:0x9c388",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_42_polygons"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_chunk_model_42_vertices!.data:0x9c4d0",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_weapons_bed_2p_golem_chunk_model_42_vertices"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_1!.data:0x9c6dc",
+      "format": "asset:NJS_MKEY_F:14",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_1!.data:0x9c7bc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_2!.data:0x9c89c",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_2!.data:0x9c90c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_3!.data:0x9c9ec",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_4!.data:0x9cacc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_5!.data:0x9cbac",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_6!.data:0x9cc7c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_7!.data:0x9cd5c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_8!.data:0x9ce3c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_9!.data:0x9cf1c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_10!.data:0x9cffc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_11!.data:0x9d0cc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_3!.data:0x9d298",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_12!.data:0x9d318",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_12"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_13!.data:0x9d398",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_13"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_14!.data:0x9d418",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_14"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_15!.data:0x9d498",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_15"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_16!.data:0x9d518",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_16"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_17!.data:0x9d598",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_17"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_18!.data:0x9d618",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_18"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_19!.data:0x9d698",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_19"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_4!.data:0x9d718",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_20!.data:0x9d798",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_20"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_21!.data:0x9d818",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_21"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_22!.data:0x9d898",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_22"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_23!.data:0x9da04",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_23"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_5!.data:0x9da94",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_24!.data:0x9db24",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_24"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_25!.data:0x9dbb4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_25"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_26!.data:0x9dc44",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_26"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_27!.data:0x9dcd4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_27"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_28!.data:0x9dd64",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_28"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_29!.data:0x9ddf4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_29"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_30!.data:0x9de84",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_30"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_6!.data:0x9df14",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_31!.data:0x9dfa4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_31"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_32!.data:0x9e034",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_32"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_33!.data:0x9e0c4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_33"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_34!.data:0x9e240",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_34"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_7!.data:0x9e270",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_35!.data:0x9e2a0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_35"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_36!.data:0x9e2d0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_36"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_37!.data:0x9e300",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_37"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_38!.data:0x9e330",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_38"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_39!.data:0x9e360",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_39"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_40!.data:0x9e390",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_40"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_8!.data:0x9e4ac",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_41!.data:0x9e55c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_41"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_9!.data:0x9e60c",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_10!.data:0x9e6ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_42!.data:0x9e6cc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_42"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_43!.data:0x9e77c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_43"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_44!.data:0x9e82c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_44"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_45!.data:0x9e8dc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_45"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_46!.data:0x9e98c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_46"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_47!.data:0x9ea3c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_47"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_48!.data:0x9eaec",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_48"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_11!.data:0x9eb9c",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_12!.data:0x9ec3c",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_12"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_49!.data:0x9ecec",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_49"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_50!.data:0x9ed9c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_50"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_51!.data:0x9ee4c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_51"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_13!.data:0x9efe8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_13"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_52!.data:0x9f008",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_52"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_14!.data:0x9f028",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_14"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_53!.data:0x9f048",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_53"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_54!.data:0x9f068",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_54"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_55!.data:0x9f088",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_55"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_56!.data:0x9f0a8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_56"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_57!.data:0x9f0c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_57"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_58!.data:0x9f0e8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_58"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_59!.data:0x9f108",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_59"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_15!.data:0x9f128",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_15"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_60!.data:0x9f148",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_60"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_61!.data:0x9f168",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_61"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_62!.data:0x9f188",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_62"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_16!.data:0x9f294",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_16"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_63!.data:0x9f2e4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_63"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_17!.data:0x9f334",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_17"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_18!.data:0x9f384",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_18"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_64!.data:0x9f3a4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_64"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_65!.data:0x9f3f4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_65"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_66!.data:0x9f444",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_66"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_67!.data:0x9f494",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_67"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_68!.data:0x9f4e4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_68"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_69!.data:0x9f534",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_69"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_70!.data:0x9f584",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_70"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_71!.data:0x9f5d4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_71"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_72!.data:0x9f624",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_72"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_73!.data:0x9f674",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_73"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_19!.data:0x9f7b0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_19"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_74!.data:0x9f7f0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_74"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_20!.data:0x9f830",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_20"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_75!.data:0x9f870",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_75"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_76!.data:0x9f8b0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_76"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_77!.data:0x9f8f0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_77"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_78!.data:0x9f930",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_78"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_79!.data:0x9f970",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_79"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_80!.data:0x9f9b0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_80"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_81!.data:0x9f9f0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_81"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_82!.data:0x9fa30",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_82"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_83!.data:0x9fa70",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_83"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_84!.data:0x9fab0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_84"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_21!.data:0x9fbdc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_21"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_85!.data:0x9fc5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_85"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_22!.data:0x9fcdc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_22"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_86!.data:0x9fcfc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_86"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_87!.data:0x9fd7c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_87"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_88!.data:0x9fdfc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_88"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_89!.data:0x9fe7c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_89"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_90!.data:0x9fefc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_90"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_91!.data:0x9ff7c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_91"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_92!.data:0x9fffc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_92"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_93!.data:0xa007c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_93"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_94!.data:0xa00fc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_94"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_95!.data:0xa017c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_95"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_23!.data:0xa02e8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_23"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_96!.data:0xa0328",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_96"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_24!.data:0xa0368",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_24"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_97!.data:0xa03a8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_97"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_98!.data:0xa03e8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_98"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_99!.data:0xa0428",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_99"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_100!.data:0xa0468",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_100"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_101!.data:0xa04a8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_101"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_102!.data:0xa04e8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_102"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_103!.data:0xa0528",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_103"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_104!.data:0xa0568",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_104"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_25!.data:0xa0694",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_25"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_105!.data:0xa0764",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_105"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_26!.data:0xa0834",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_26"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_106!.data:0xa0904",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_106"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_107!.data:0xa09d4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_107"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_108!.data:0xa0aa4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_108"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_109!.data:0xa0b74",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_109"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_110!.data:0xa0c44",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_110"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_111!.data:0xa0d14",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_111"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_112!.data:0xa0de4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_112"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_27!.data:0xa0eb4",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_27"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_113!.data:0xa0ee4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_113"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_114!.data:0xa0fb4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_114"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_115!.data:0xa1084",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_115"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_28!.data:0xa1240",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_28"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_116!.data:0xa12d0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_116"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_29!.data:0xa1360",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_29"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_117!.data:0xa13f0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_117"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_118!.data:0xa1480",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_118"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_119!.data:0xa1510",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_119"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_120!.data:0xa15a0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_120"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_121!.data:0xa1630",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_121"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_122!.data:0xa16c0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_122"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_123!.data:0xa1750",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_123"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_30!.data:0xa17e0",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_30"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_124!.data:0xa1870",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_124"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_125!.data:0xa1900",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_125"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_126!.data:0xa1990",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_126"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_31!.data:0xa1b0c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_31"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_127!.data:0xa1b5c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_127"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_float_keys_32!.data:0xa1bac",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_weapons_bed_2p_golem_float_keys_32"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_128!.data:0xa1bfc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_128"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_129!.data:0xa1c4c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_129"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_130!.data:0xa1c9c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_130"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_131!.data:0xa1cec",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_131"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_132!.data:0xa1d3c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_132"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_133!.data:0xa1d8c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_133"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_134!.data:0xa1ddc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_134"
+    },
+    {
+      "symbol": "weapons_bed_2p_golem_angle_keys_135!.data:0xa1e2c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_weapons_bed_2p_golem_angle_keys_135"
+    }
+  ]
+}

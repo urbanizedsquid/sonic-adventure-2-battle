@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_materials_5!.data:0x50250",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_materials_5"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_materials_1!.data:0x501e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_materials_1"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_materials_2!.data:0x50238",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_materials_2"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_materials_3!.data:0x50240",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_materials_3"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_materials_4!.data:0x50248",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_materials_4"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_materials!.data:0x50634",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_materials"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_model_meshes_1_indices!.data:0x50648",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_meshes_1_display_list!.data:0x50260",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_meshes_2_display_list!.data:0x503c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_meshes_3_display_list!.data:0x50440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_meshes_4_display_list!.data:0x50480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_geometry_meshes_5_display_list!.data:0x504e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_points!.data:0x506b0",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_points"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_textures!.data:0x4fea0",
+      "format": "asset:NJS_TEX:194",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_textures"
+    },
+    {
+      "symbol": "sky_rail_miu_scenery_draw_data_vectors!.data:0x50800",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_sky_rail_miu_scenery_draw_data_vectors"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_arm_lifecycle_parameters!.rodata:0xa08",
+      "format": "asset:f32:2",
+      "name": "ASSET_egg_golem_arm_lifecycle_parameters"
+    },
+    {
+      "symbol": "egg_golem_arm_lifecycle_float_zero!.rodata:0x9f4",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_arm_lifecycle_float_zero"
+    }
+  ]
+}

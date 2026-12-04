@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_placement_target_models_model_polygon_commands!.data:0x66ce0",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_meteor_herd_placement_target_models_model_polygon_commands"
+    },
+    {
+      "symbol": "meteor_herd_placement_target_models_vertex_commands_01!.data:0x66f80",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_meteor_herd_placement_target_models_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_placement_target_accent_model_polygons!.data:0x676d4",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_lbl_32_data_676D4"
+    },
+    {
+      "symbol": "meteor_herd_placement_target_models_vertex_commands_02!.data:0x678e4",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_meteor_herd_placement_target_models_vertex_commands_02"
+    }
+  ]
+}

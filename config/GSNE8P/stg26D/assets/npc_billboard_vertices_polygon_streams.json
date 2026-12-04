@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_chunk_object_1_model_polygons!.data:0x665b0",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_chunk_object_1_model_vertices!.data:0x66714",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_chunk_object_2_model_polygons!.data:0x66910",
+      "format": "asset:Sint16:122",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_chunk_object_2_model_vertices!.data:0x66a04",
+      "format": "asset:CnkDiffuseStream19",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_chunk_object_3_model_polygons!.data:0x66b90",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_chunk_object_3_model_vertices!.data:0x66c00",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_float_keys_1!.data:0x66d54",
+      "format": "asset:NJS_MKEY_F:100",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_float_keys_1"
+    },
+    {
+      "symbol": "egg_quarters_diffuse_models_and_motion_float_keys_2!.data:0x67394",
+      "format": "asset:NJS_MKEY_F:100",
+      "name": "ASSET_egg_quarters_diffuse_models_and_motion_float_keys_2"
+    }
+  ]
+}

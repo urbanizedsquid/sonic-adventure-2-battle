@@ -1,0 +1,464 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_1!.data:0x7a68",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream22_records_1!.data:0x7b20",
+      "format": "asset:CnkDiffuseStream22",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream22_records_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_2!.data:0x7cb8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_1!.data:0x7d70",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_3!.data:0x7f28",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_2!.data:0x7fe0",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_4!.data:0x8198",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream22_records_2!.data:0x8250",
+      "format": "asset:CnkDiffuseStream22",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream22_records_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_5!.data:0x83e8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_3!.data:0x84a0",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_6!.data:0x8658",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_4!.data:0x8710",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_4"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_7!.data:0x88c8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_5!.data:0x8980",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_5"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_8!.data:0x8b38",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_6!.data:0x8bf0",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_6"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_9!.data:0x8da8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_7!.data:0x8e60",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_7"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_10!.data:0x9018",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_8!.data:0x90d0",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_8"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_11!.data:0x9288",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_9!.data:0x9340",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_9"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_12!.data:0x94f8",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_12"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_cnk_diffuse_stream24_records_10!.data:0x95b0",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_ceiling_door_models_cnk_diffuse_stream24_records_10"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_1!.data:0x9778",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ceiling_door_models_points_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_1!.data:0x9838",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_1!.data:0x9878",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_1!.data:0x9928",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_2!.data:0x9978",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_1!.data:0x99a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ceiling_door_models_bytes_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_2!.data:0x9a20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_2!.data:0x9a98",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ceiling_door_models_points_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_2!.data:0x9b58",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_2!.data:0x9b98",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_3!.data:0x9c48",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_4!.data:0x9c98",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_3!.data:0x9cc0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ceiling_door_models_bytes_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_4!.data:0x9d40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_4"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_3!.data:0x9db8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ceiling_door_models_points_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_3!.data:0x9e78",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_3!.data:0x9eb8",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_5!.data:0x9f68",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_6!.data:0x9fb8",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_5!.data:0x9fe0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ceiling_door_models_bytes_5"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_6!.data:0xa060",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_6"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_4!.data:0xa0d8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_ceiling_door_models_points_4"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_4!.data:0xa198",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_4"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_4!.data:0xa1d8",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_4"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_7!.data:0xa288",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_8!.data:0xa2d8",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_8"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_7!.data:0xa300",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_ceiling_door_models_bytes_7"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_8!.data:0xa380",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_8"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_5!.data:0xa3f8",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_shared_ceiling_door_models_points_5"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_5!.data:0xa560",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_5"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_5!.data:0xa5d8",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_5"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_9!.data:0xa698",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_10!.data:0xa6e8",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_10"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_9!.data:0xa720",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ceiling_door_models_bytes_9"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_10!.data:0xa7c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_10"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_6!.data:0xa838",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_shared_ceiling_door_models_points_6"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_6!.data:0xa9a0",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_6"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_6!.data:0xaa18",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_6"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_11!.data:0xaad8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_11"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_12!.data:0xab28",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_12"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_11!.data:0xab60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ceiling_door_models_bytes_11"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_12!.data:0xac00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_12"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_7!.data:0xac78",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_shared_ceiling_door_models_points_7"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_7!.data:0xadf8",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_7"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_7!.data:0xae78",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_7"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_13!.data:0xaf38",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_13"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_14!.data:0xaf88",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_14"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_13!.data:0xafc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ceiling_door_models_bytes_13"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_14!.data:0xb060",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_14"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_8!.data:0xb0d8",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_shared_ceiling_door_models_points_8"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_unsigned_words_8!.data:0xb228",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_shared_ceiling_door_models_unsigned_words_8"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_texture_coords_8!.data:0xb298",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_shared_ceiling_door_models_texture_coords_8"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_15!.data:0xb358",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_15"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ginja_materials_16!.data:0xb3a8",
+      "format": "asset:GJS_MATERIAL:4",
+      "name": "ASSET_shared_ceiling_door_models_ginja_materials_16"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_15!.data:0xb3e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ceiling_door_models_bytes_15"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_bytes_16!.data:0xb480",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_ceiling_door_models_bytes_16"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ninja_materials_1!.data:0xb4e4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_ceiling_door_models_ninja_materials_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_13!.data:0xb4f8",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_13"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_9!.data:0xb548",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ceiling_door_models_points_9"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_vectors_1!.data:0xb5a8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_ceiling_door_models_vectors_1"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ninja_materials_2!.data:0xb668",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_ceiling_door_models_ninja_materials_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_14!.data:0xb67c",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_14"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_10!.data:0xb6cc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ceiling_door_models_points_10"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_vectors_2!.data:0xb72c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_ceiling_door_models_vectors_2"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_ninja_materials_3!.data:0xb7ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_ceiling_door_models_ninja_materials_3"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_signed_halfwords_15!.data:0xb800",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_shared_ceiling_door_models_signed_halfwords_15"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_points_11!.data:0xb850",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_ceiling_door_models_points_11"
+    },
+    {
+      "symbol": "shared_ceiling_door_models_vectors_3!.data:0xb8b0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_ceiling_door_models_vectors_3"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_timed_score_table_and_active_flag_signed_byte!.data:0x8ca8e",
+      "format": "asset:s8",
+      "name": "ASSET_mad_space_timed_score_table_and_active_flag_signed_byte"
+    },
+    {
+      "symbol": "madspace_services_halfwords!.data:0x8ca78",
+      "format": "asset:s16:11",
+      "name": "ASSET_lbl_44_data_8CA78"
+    }
+  ]
+}

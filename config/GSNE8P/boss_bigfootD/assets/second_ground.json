@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_second_ground_enemy_material_animation_uv_program!.data:0x96490",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_big_foot_second_ground_enemy_material_animation_uv_program"
+    },
+    {
+      "symbol": "shared_ground_enemy_variant_three_chunk_models_1_polygon_commands!.data:0x9652c",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_shared_ground_enemy_variant_three_chunk_models_1_polygon_commands"
+    }
+  ]
+}

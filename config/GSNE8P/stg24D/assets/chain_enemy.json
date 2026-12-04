@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_collision_shapes_10!.data:0xf5994",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_chain_enemy_collision_shapes_10"
+    },
+    {
+      "symbol": "chain_enemy_e_chaostex_name_02!.data:0xf5900",
+      "format": "asset:u8:11",
+      "name": "ASSET_chain_enemy_e_chaostex_name_02"
+    },
+    {
+      "symbol": "chain_enemy_man_tex_name_02!.data:0xf590c",
+      "format": "asset:u8:7",
+      "name": "ASSET_chain_enemy_man_tex_name_02"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_route_paths_route_1_points!.data:0xf59c4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_eternal_engine_chain_enemy_route_paths_route_1_points"
+    }
+  ]
+}

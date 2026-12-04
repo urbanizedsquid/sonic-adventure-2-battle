@@ -1,0 +1,37 @@
+#include "assets/stg03D/omochao_models_part_02.inc"
+
+#include "src/OBJECT/shared/assets/scene/prop_geometry/omochao_models.inc"
+
+f32 omochao_fallback_dialogue_follow_boost_acceleration_step =
+ASSET_omochao_fallback_dialogue_follow_boost_acceleration_step
+;
+f32 omochao_fallback_dialogue_follow_boost_progress_threshold =
+ASSET_omochao_fallback_dialogue_follow_boost_progress_threshold
+;
+f32 omochao_fallback_dialogue_follow_acceleration_damping =
+ASSET_omochao_fallback_dialogue_follow_acceleration_damping
+;
+s32 omochao_fallback_dialogue_signed_word_01 =
+ASSET_omochao_fallback_dialogue_signed_word_01
+;
+s32 omochao_fallback_dialogue_signed_word_02 =
+ASSET_omochao_fallback_dialogue_signed_word_02
+;
+s32 omochao_fallback_dialogue_signed_word_03 =
+ASSET_omochao_fallback_dialogue_signed_word_03
+;
+s32 omochao_fallback_dialogue_signed_word_04 =
+ASSET_omochao_fallback_dialogue_signed_word_04
+;
+f32 omochao_fallback_dialogue_scale_growth_step =
+ASSET_omochao_fallback_dialogue_scale_growth_step
+;
+f32 omochao_fallback_dialogue_scale_shrink_step =
+ASSET_omochao_fallback_dialogue_scale_shrink_step
+;
+f32 omochao_fallback_dialogue_animation_speed_step =
+ASSET_omochao_fallback_dialogue_animation_speed_step
+;
+f32 omochao_fallback_dialogue_animation_speed_scale =
+ASSET_omochao_fallback_dialogue_animation_speed_scale
+;

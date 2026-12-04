@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_stacked_layer_initial_collision_shapes!.data:0xc7a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hidden_base_2p_consumer_assets_collision_shapes_01"
+    },
+    {
+      "symbol": "hidden_base_2p_placement_target_child_collision_shapes!.data:0xc7d8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_hidden_base_2p_consumer_assets_collision_shapes_02"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_debris_speed!.data:0xc798",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_consumer_assets_float_value_01"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_debris_dispersion!.data:0xc79c",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_consumer_assets_float_value_02"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_break_particle_size!.data:0xc7a0",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_consumer_assets_float_value_03"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_particle_height_offset!.data:0xc7a4",
+      "format": "asset:f32",
+      "name": "ASSET_hidden_base_2p_consumer_assets_float_value_04"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_break_sound_volume!.data:0xc780",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_2p_consumer_assets_signed_word_01"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_wall_piece_break_sound_volume!.data:0xc784",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_2p_consumer_assets_signed_word_02"
+    },
+    {
+      "symbol": "hidden_base_2p_stacked_layer_landing_sound_volume!.data:0xc788",
+      "format": "asset:s32",
+      "name": "ASSET_hidden_base_2p_consumer_assets_signed_word_03"
+    },
+    {
+      "symbol": "stacked_layer_particle_base_speed!.data:0xc760",
+      "format": "asset:f32",
+      "name": "ASSET_stacked_layer_particle_base_speed"
+    },
+    {
+      "symbol": "stacked_layer_particle_speed_range!.data:0xc764",
+      "format": "asset:f32",
+      "name": "ASSET_stacked_layer_particle_speed_range"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_float_value!.data:0xc774",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83F8C"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_float_value_2!.data:0xc778",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_23_data_83F90"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_angle!.data:0xc77c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_23_data_83F94"
+    },
+    {
+      "symbol": "hiddenbase_stacked_layer_root_vectors!.data:0xc768",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_shared_consumer_assets_c7_d8_vectors_copy"
+    }
+  ]
+}

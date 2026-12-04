@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_retract_fixture_bob_float_value!.data:0xf12c",
+      "format": "asset:f32",
+      "name": "ASSET_lost_colony_2p_retract_fixture_bob_float_value"
+    },
+    {
+      "symbol": "lost_colony_2p_retract_fixture_bob_signed_word!.data:0xf128",
+      "format": "asset:s32",
+      "name": "ASSET_lost_colony_2p_retract_fixture_bob_signed_word"
+    }
+  ]
+}

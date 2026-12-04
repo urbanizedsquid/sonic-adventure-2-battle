@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x36f38",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_model_sequences_signed_halfwords_1!.data:0x365ac",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_eggman_tails_2_ground_monitor_model_sequences_signed_halfwords_1"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_model_sequences_signed_halfwords_2!.data:0x36938",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_eggman_tails_2_ground_monitor_model_sequences_signed_halfwords_2"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_model_sequences_signed_halfwords_3!.data:0x36c10",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_eggman_tails_2_ground_monitor_model_sequences_signed_halfwords_3"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_model_sequences_vertex_list_1!.data:0x36644",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_eggman_tails_2_ground_monitor_model_sequences_vertex_list_1"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_model_sequences_vertex_list_2!.data:0x36a9c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_eggman_tails_2_ground_monitor_model_sequences_vertex_list_2"
+    },
+    {
+      "symbol": "eggman_tails_2_ground_monitor_model_sequences_vertex_list_3!.data:0x36dc4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_eggman_tails_2_ground_monitor_model_sequences_vertex_list_3"
+    }
+  ]
+}

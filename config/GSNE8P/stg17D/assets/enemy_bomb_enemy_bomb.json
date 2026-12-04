@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bomb_attachment_assets_signed_halfwords_1!.data:0xcd48c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_shared_bomb_attachment_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_bomb_attachment_assets_signed_halfwords_2!.data:0xcd6cc",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_shared_bomb_attachment_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_bomb_attachment_assets_signed_halfwords_3!.data:0xcdc38",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_shared_bomb_attachment_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "attachment_gc_collapse_model_vertices!.data:0xcd914",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_shared_enemy_bomb_mesh_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_bomb_attachment_assets_resource_payload_7!.data:0xcdf04",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_shared_enemy_bomb_mesh_vertex_commands_3"
+    }
+  ]
+}

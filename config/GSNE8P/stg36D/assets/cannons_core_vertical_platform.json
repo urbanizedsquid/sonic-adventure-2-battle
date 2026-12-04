@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_model_01_polygon_commands!.data:0x67de0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_vertex_commands_01!.data:0x67e14",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_model_02_polygon_commands!.data:0x67e78",
+      "format": "asset:Sint16:320",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_vertex_commands_02!.data:0x680f8",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_model_03_polygon_commands!.data:0x68414",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_vertex_commands_03!.data:0x686a0",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_model_04_polygon_commands!.data:0x689c4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_poison_models_vertex_commands_04!.data:0x689f8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_miu_poison_models_vertex_commands_04"
+    }
+  ]
+}

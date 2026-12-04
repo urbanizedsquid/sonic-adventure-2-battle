@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_biribiri_crackle_activation_distance!.data:0x3c04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_3C04"
+    },
+    {
+      "symbol": "death_chamber_2p_biribiri_crackle_sound_volume!.data:0x3c00",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_3C00"
+    }
+  ]
+}

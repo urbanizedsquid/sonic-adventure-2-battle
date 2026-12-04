@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_collectible_models_resource_payload!.data:0x7f374",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_lbl_4_data_7F374"
+    },
+    {
+      "symbol": "cosmic_wall_collectible_models_vertex_commands_01!.data:0x7f4c4",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_cosmic_wall_collectible_models_vertex_commands_01"
+    }
+  ]
+}

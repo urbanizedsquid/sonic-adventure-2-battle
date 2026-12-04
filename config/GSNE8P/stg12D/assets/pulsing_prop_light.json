@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "PulsePropColorStart!.data:0x4151c",
+      "format": "asset:u32",
+      "name": "ASSET_PulsePropColorStart"
+    },
+    {
+      "symbol": "PulsePropPhaseStep!.data:0x41518",
+      "format": "asset:s32",
+      "name": "ASSET_PulsePropPhaseStep"
+    }
+  ]
+}

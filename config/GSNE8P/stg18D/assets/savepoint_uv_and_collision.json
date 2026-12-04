@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_savepoint_uv_and_collision_signed_halfwords!.data:0x113548",
+      "format": "asset:s16:308",
+      "name": "ASSET_dry_lagoon_savepoint_uv_and_collision_signed_halfwords"
+    }
+  ]
+}

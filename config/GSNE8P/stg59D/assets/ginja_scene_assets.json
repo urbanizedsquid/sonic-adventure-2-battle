@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_ginja_scene_short_values_01!.data:0xf1064",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_mad_space_ginja_scene_short_values_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vertices_01!.data:0xf11b8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_mad_space_ginja_scene_vertices_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_short_values_02!.data:0xf13ac",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_mad_space_ginja_scene_short_values_02"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vertices_02!.data:0xf149c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mad_space_ginja_scene_vertices_02"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_short_values_03!.data:0xf1678",
+      "format": "asset:Sint16:280",
+      "name": "ASSET_mad_space_ginja_scene_short_values_03"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vertices_03!.data:0xf18a8",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_mad_space_ginja_scene_vertices_03"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_short_values_04!.data:0xf1a7c",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_mad_space_ginja_scene_short_values_04"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vertices_04!.data:0xf1c28",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_mad_space_ginja_scene_vertices_04"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_short_values_05!.data:0xf1e34",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_mad_space_ginja_scene_short_values_05"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vertices_05!.data:0xf1f24",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mad_space_ginja_scene_vertices_05"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_short_values_06!.data:0xf2100",
+      "format": "asset:Sint16:214",
+      "name": "ASSET_mad_space_ginja_scene_short_values_06"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vertices_06!.data:0xf22ac",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_mad_space_ginja_scene_vertices_06"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_positions_01!.data:0xf2420",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_mad_space_ginja_scene_positions_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vectors_01_01!.data:0xf24ec",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_mad_space_ginja_scene_vectors_01_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_uvs_01!.data:0xf25b8",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_mad_space_ginja_scene_uvs_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_materials_01!.data:0xf26b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_ginja_scene_materials_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_positions_02!.data:0xf287c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_mad_space_ginja_scene_positions_02"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vectors_02_01!.data:0xf293c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_mad_space_ginja_scene_vectors_02_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_uvs_02!.data:0xf29fc",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_mad_space_ginja_scene_uvs_02"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_materials_03!.data:0xf2abc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_ginja_scene_materials_03"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_positions_03!.data:0xf2c2c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_mad_space_ginja_scene_positions_03"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vectors_03_01!.data:0xf2d04",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_mad_space_ginja_scene_vectors_03_01"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_uvs_03!.data:0xf2ddc",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_mad_space_ginja_scene_uvs_03"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_materials_04!.data:0xf2f5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_ginja_scene_materials_04"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_positions_04!.data:0xf3134",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_mad_space_ginja_scene_positions_04"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vectors_04!.data:0xf320c",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_mad_space_ginja_scene_vectors_04"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_uvs_04!.data:0xf32e4",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_mad_space_ginja_scene_uvs_04"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_materials_05!.data:0xf3414",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_ginja_scene_materials_05"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_materials_06!.data:0xf3464",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_ginja_scene_materials_06"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_positions_05!.data:0xf361c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_mad_space_ginja_scene_positions_05"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vectors_05!.data:0xf36dc",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_mad_space_ginja_scene_vectors_05"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_uvs_05!.data:0xf379c",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_mad_space_ginja_scene_uvs_05"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_materials_07!.data:0xf385c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_ginja_scene_materials_07"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_positions_06!.data:0xf39cc",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_mad_space_ginja_scene_positions_06"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_vectors_06!.data:0xf3a74",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_mad_space_ginja_scene_vectors_06"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_uvs_06!.data:0xf3b1c",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_mad_space_ginja_scene_uvs_06"
+    },
+    {
+      "symbol": "mad_space_ginja_scene_materials_08!.data:0xf3c4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_ginja_scene_materials_08"
+    }
+  ]
+}

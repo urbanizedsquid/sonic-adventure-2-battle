@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_weapons_bed_panel_assets_geometry_materials_1!.data:0x46a5c",
+      "format": "asset:Fields_R_u8_Z3_u32_E:10",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_panel_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_weapons_bed_panel_assets_geometry_materials_5!.data:0x472b4",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_panel_assets_geometry_materials_5"
+    },
+    {
+      "symbol": "weapons_bed_weapons_bed_panel_assets_geometry_materials_6!.data:0x474a0",
+      "format": "asset:Fields_R_u8_Z3_u32_E:10",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_panel_assets_geometry_materials_6"
+    }
+  ]
+}

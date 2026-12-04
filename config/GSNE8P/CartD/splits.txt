@@ -1,0 +1,279 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+CartD/hazard_state.c:
+	.bss        start:0x00000000 end:0x000191CA align:8
+
+
+CartD/track_storage.c:
+	.bss        start:0x00024D80 end:0x00036D84
+
+
+CartD/cart_stage_startup.c:
+	.data       start:0x00000000 end:0x0000369B align:8
+
+
+CartD/assets/course_runtime_geometry.c:
+	.data       start:0x00003E00 end:0x000FDF6C align:32
+
+
+
+CartD/assets/diffuse_geometry.c:
+	.data       start:0x001FFBF8 end:0x00208134
+
+CartD/assets/racer_models.c:
+	.data       start:0x00208138 end:0x002EC188
+
+
+
+
+
+CartD/assets/rectangle_collision.c:
+	.data       start:0x002ED400 end:0x002EDA13
+
+
+
+CartD/assets/ring_textures.c:
+	.data       start:0x002EE668 end:0x002EE710
+
+CartD/assets/rocket_thrust.c:
+	.data       start:0x002EE748 end:0x002EF28C
+
+CartD/assets/sikake_05_geometry.c:
+	.data       start:0x002EF2A0 end:0x002EF69C align:32
+
+CartD/assets/dust_textures.c:
+	.data       start:0x002EF6A0 end:0x002EF748
+
+
+CartD/course_archive.c:
+	.text       start:0x00000000 end:0x000009AC
+	.rodata     start:0x00000000 end:0x00000160
+	.bss        start:0x000191E0 end:0x00021418 align:32
+
+
+
+
+
+CartD/course_mesh_transform.c:
+	.text       start:0x000009AC end:0x00000D00
+	.rodata     start:0x00000160 end:0x00000188
+
+
+CartD/race_counters.c:
+	.bss        start:0x00024D70 end:0x00024D7C align:8
+
+CartD/race_scene_setup.c:
+	.text       start:0x00000D00 end:0x000017E8
+	.bss        start:0x00021418 end:0x0002141C align:8
+	.rodata     start:0x00000188 end:0x000001C0
+	.data       start:0x000036A0 end:0x000036BC
+
+
+
+CartD/camera_range.c:
+	.text       start:0x000017E8 end:0x0000190C
+	.rodata     start:0x000001C0 end:0x000001C8
+
+
+STAGE/kart/cart_actor.c:
+	.text       start:0x0000190C end:0x000063BC
+	.rodata     start:0x000001C8 end:0x000002A8
+	.data       start:0x000036C0 end:0x00003DE0 align:8
+	.bss        start:0x000224A0 end:0x000224A4
+
+
+
+
+
+CartD/course_tasks.c:
+	.text       start:0x000063BC end:0x00006A30
+	.data       start:0x00003DE0 end:0x00003E00
+	.rodata     start:0x000002A8 end:0x000002B8
+	.bss        start:0x000224A8 end:0x000224AC
+
+
+CartD/barrier_task.c:
+	.text       start:0x00006A30 end:0x000070E4
+	.bss        start:0x000224B0 end:0x00024D5C
+	.rodata     start:0x000002B8 end:0x000002D0
+
+
+CartD/course_land_setup.c:
+	.text       start:0x000070E4 end:0x00007578
+	.rodata     start:0x000002D0 end:0x000002F0
+
+
+
+
+
+CartD/tracking_hazard.c:
+	.text       start:0x00007578 end:0x00008084
+	.rodata     start:0x000002F0 end:0x00000330
+
+
+
+CartD/start_finish_gate.c:
+	.text       start:0x00008084 end:0x000094F4
+	.data       start:0x002EC188 end:0x002EC1BD
+	.bss        start:0x00036D88 end:0x00036DB8
+	.rodata     start:0x00000330 end:0x00000354
+
+CartD/sort_course_indices.c:
+	.text       start:0x000094F4 end:0x00009718
+
+CartD/race_flow.c:
+	.text       start:0x00009718 end:0x0000A004
+	.data       start:0x002EC1C0 end:0x002ED30B align:8
+	.bss        start:0x00036DB8 end:0x0003CE04 align:8
+	.rodata     start:0x00000358 end:0x00000370 align:8
+
+
+
+CartD/localized_menu_glyphs.c:
+	.text       start:0x0000A004 end:0x0000A7B4
+	.rodata     start:0x00000370 end:0x000003B4
+	.data       start:0x002ED310 end:0x002ED368
+
+
+
+CartD/course_effect_task.c:
+	.text       start:0x0000A7B4 end:0x0000AC40
+	.rodata     start:0x000003B8 end:0x000003E0
+	.data       start:0x002ED368 end:0x002ED3A5
+
+
+
+CartD/course_scene_callbacks.c:
+	.text       start:0x0000AC40 end:0x0000B014
+	.rodata     start:0x000003E0 end:0x000003EC
+	.data       start:0x002ED3A8 end:0x002ED3D8
+
+
+CartD/race_event_display.c:
+	.text       start:0x0000B014 end:0x0000B5CC
+	.rodata     start:0x000003F0 end:0x00000400 align:8
+	.data       start:0x002ED3D8 end:0x002ED400 align:8
+
+CartD/o_gate2.c:
+	.text       start:0x0000B5CC end:0x0000B834
+	.rodata     start:0x00000400 end:0x00000404
+
+CartD/course_object_callbacks.c:
+	.text       start:0x0000B834 end:0x0000BC98
+	.rodata     start:0x00000408 end:0x00000410 align:8
+
+
+
+CartD/collision_force_task.c:
+	.text       start:0x0000BC98 end:0x0000C004
+	.rodata     start:0x00000410 end:0x00000420
+	.data       start:0x002EDA18 end:0x002EDB78
+
+
+CartD/scaled_course_object.c:
+	.text       start:0x0000C004 end:0x0000C168
+	.rodata     start:0x00000420 end:0x00000428
+
+
+
+CartD/course_part_animation.c:
+	.text       start:0x0000C168 end:0x0000C390
+	.rodata     start:0x00000428 end:0x00000438
+
+
+CartD/race_result.c:
+	.text       start:0x0000C390 end:0x0000D968
+	.rodata     start:0x00000438 end:0x0000047C
+	.data       start:0x002EDE90 end:0x002EE13C align:8
+
+
+
+CartD/course_gate_runtime.c:
+	.text       start:0x0000D968 end:0x0000E2E4
+	.rodata     start:0x00000480 end:0x000004B0 align:8
+	.bss        start:0x0003CE20 end:0x0003D04C align:8
+	.data       start:0x002EE140 end:0x002EE564 align:8
+
+
+
+common/trails.c:
+	.text       start:0x0000E2E4 end:0x0000EEC0
+	.rodata     start:0x000004B0 end:0x000004BC
+
+
+CartD/stage_fog.c:
+	.text       start:0x0000EEC0 end:0x0000F5E8
+	.rodata     start:0x000004C0 end:0x000004E8
+	.data       start:0x002EE570 end:0x002EE5A3 align:16
+
+
+
+CartD/float_phase_particle.c:
+	.text       start:0x0000F8DC end:0x0000FC10
+	.rodata     start:0x000004F0 end:0x00000520
+	.data       start:0x002EE710 end:0x002EE748 align:8
+
+
+common/stage_loaded_render/stage_resources.c:
+	.text       start:0x0000FC10 end:0x00010614
+	.rodata     start:0x00000520 end:0x00000540
+
+
+STAGE/kart/asset_payload_load.c:
+	.text       start:0x00010F1C end:0x00011110
+
+STAGE/kart/asset_load_request.c:
+	.text       start:0x00011110 end:0x00011148
+
+CartD/light_volume.c:
+	.text       start:0x00010614 end:0x00010F1C
+	.rodata     start:0x00000540 end:0x00000570
+	.data       start:0x002EF748 end:0x002EF780 align:8
+
+CartD/cart_barrier_resources.c:
+	.data       start:0x000FDF70 end:0x000FE001 align:8
+
+
+CartD/assets/course_positions.c:
+	.data       start:0x000FE008 end:0x001FFBF1 align:8
+
+# Complete task callback lifecycle.
+CartD/static_collision_tasks.c:
+	.text       start:0x0000F5E8 end:0x0000F8DC
+	.rodata     start:0x000004E8 end:0x000004F0
+	.data       start:0x002EE5A8 end:0x002EE668 align:8
+
+CartD/driver_work.c:
+	.bss        start:0x00021420 end:0x000224A0 align:8
+
+
+
+CartD/assets/race_hud_records.c:
+	.data       start:0x002EDB78 end:0x002EDE90 align:8
+
+
+
+
+
+
+
+
+CartD/race_goal_flag.c:
+	.bss        start:0x00024D60 end:0x00024D64 align:8
+
+CartD/course_background_height.c:
+	.bss        start:0x00024D68 end:0x00024D6C align:8
+
+
+CartD/gate_voice_index.c:
+	.bss        start:0x0003CE18 end:0x0003CE1C align:8
+
+CartD/race_event_model_state.c:
+	.bss        start:0x0003CE08 end:0x0003CE14 align:8

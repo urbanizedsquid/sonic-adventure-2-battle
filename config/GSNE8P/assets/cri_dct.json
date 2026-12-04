@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cri_dct_double_zero!.sdata2:0x803b1388",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_cri_dct_double_zero"
+    },
+    {
+      "symbol": "cri_dct_float_half!.sdata2:0x803b1390",
+      "format": "asset:f32",
+      "name": "ASSET_cri_dct_float_half"
+    },
+    {
+      "symbol": "mpeg_init_sparse_dct_basis_double_one!.sdata2:0x803b1398",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_mpeg_init_sparse_dct_basis_double_one"
+    },
+    {
+      "symbol": "mpegPairedDctCoefficients!.data:0x801dd718",
+      "format": "asset:f32:12",
+      "name": "ASSET_mpegPairedDctCoefficients"
+    }
+  ]
+}

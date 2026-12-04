@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_blended_radius_chunk_first_color!.data:0x7435c",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_36_data_7435C"
+    },
+    {
+      "symbol": "cannons_core_tails_blended_radius_chunk_second_color!.data:0x74360",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_36_data_74360"
+    }
+  ]
+}

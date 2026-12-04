@@ -1,0 +1,3 @@
+const NJS_POINT3 flying_dog_grobo_particle_placement_points = {
+ASSET_flying_dog_grobo_particle_placement_points
+};

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_timed_burst_initial_model_polygons!.data:0xc4ac8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_final_chase_timed_burst_initial_model_polygons"
+    },
+    {
+      "symbol": "final_chase_timed_burst_initial_model_vertices!.data:0xc4cf4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_final_chase_timed_burst_initial_model_vertices"
+    }
+  ]
+}

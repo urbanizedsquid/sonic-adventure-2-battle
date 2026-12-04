@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_object_meshes_vector_keys!.data:0x104b5c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_death_chamber_2p_object_meshes_vector_keys"
+    },
+    {
+      "symbol": "death_chamber_2p_object_meshes_01_vertices!.data:0x103c30",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_death_chamber_2p_object_meshes_01_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_object_meshes_02_vertices!.data:0x104338",
+      "format": "asset:CnkNormalStream83",
+      "name": "ASSET_death_chamber_2p_object_meshes_02_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_object_meshes_model_02_polygons!.data:0x103e24",
+      "format": "asset:Sint16:649",
+      "name": "ASSET_death_chamber_2p_object_meshes_model_02_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_object_meshes_model_polygons!.data:0x103ae0",
+      "format": "asset:Sint16:167",
+      "name": "ASSET_death_chamber_2p_object_meshes_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_kumi_enemy_chunk_model_polygon_commands!.data:0x104c74",
+      "format": "asset:Sint16:498",
+      "name": "ASSET_lbl_59_data_104C74"
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_gun_models_angle_keys!.data:0xf6b24",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_final_chase_gun_models_angle_keys"
+    },
+    {
+      "symbol": "final_chase_gun_models_vector_keys!.data:0xf6b54",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_final_chase_gun_models_vector_keys"
+    },
+    {
+      "symbol": "final_chase_f003_gun_models_06_model_polygon_commands!.data:0xf6c30",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_final_chase_f003_gun_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "final_chase_gun_models_vertices_01!.data:0xf5394",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_final_chase_gun_models_vertices_01"
+    },
+    {
+      "symbol": "final_chase_gun_models_vertices_02!.data:0xf5938",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_final_chase_gun_models_vertices_02"
+    },
+    {
+      "symbol": "final_chase_gun_models_vertices_03!.data:0xf5d3c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_final_chase_gun_models_vertices_03"
+    },
+    {
+      "symbol": "final_chase_gun_models_vertices_04!.data:0xf6408",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_final_chase_gun_models_vertices_04"
+    },
+    {
+      "symbol": "final_chase_gun_models_vertices_05!.data:0xf69b8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_final_chase_gun_models_vertices_05"
+    },
+    {
+      "symbol": "final_chase_gun_models_vertices_06!.data:0xf6f0c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_final_chase_gun_models_vertices_06"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xf5fd8",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xf68fc",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xf50b8",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xf57e0",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xf5b14",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    }
+  ]
+}

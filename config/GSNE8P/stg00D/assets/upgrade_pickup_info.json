@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_trigger_active!.data:0x3c0b6",
+      "format": "asset:s8",
+      "name": "ASSET_basic_test_trigger_active"
+    },
+    {
+      "symbol": "basic_test_trigger_actions!.data:0x3c0a0",
+      "format": "asset:s16:11",
+      "name": "ASSET_basic_test_trigger_actions"
+    },
+    {
+      "symbol": "basic_test_upgrade_pickup_info_signed_words!.data:0x3c0c4",
+      "format": "asset:s32:2",
+      "name": "ASSET_basic_test_upgrade_pickup_info_signed_words"
+    }
+  ]
+}

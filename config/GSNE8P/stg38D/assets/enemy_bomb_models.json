@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_enemy_bomb_chunk_model_01_polygon_commands!.data:0xdbb68",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_38_data_DBB68"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_bomb_models_vertex_commands_01!.data:0xdbd9c",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_cannons_core_knuckles_enemy_bomb_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_bomb_chunk_model_02_polygon_commands!.data:0xdc0f0",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_38_data_DC0F0"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_bomb_models_vertex_commands_02!.data:0xdc23c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_knuckles_enemy_bomb_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_bomb_chunk_model_03_polygon_commands!.data:0xdc440",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_38_data_DC440"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_bomb_models_vertex_commands_03!.data:0xdc58c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_cannons_core_knuckles_enemy_bomb_models_vertex_commands_03"
+    }
+  ]
+}

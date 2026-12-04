@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_ggc0153_model_vertices!.data:0x12dbfc",
+      "format": "asset:Fields_R_u32_u16_u16_A21_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_cannons_core_knuckles_ggc0153_model_vertices"
+    }
+  ]
+}

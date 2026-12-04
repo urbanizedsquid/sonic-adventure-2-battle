@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "BigSplashPolygonMaterial!.data:0x99b70",
+      "format": "asset:Fields_R_u16_u16_u32_u32_u16_s16_A84_s16_E",
+      "name": "ASSET_BigSplashPolygonMaterial"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_chunk_model_vertices!.data:0x99c28",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_chunk_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_1!.data:0x99ec4",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_1"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_2!.data:0x99fe4",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_2"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_3!.data:0x9a104",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_3"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_4!.data:0x9a224",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_4"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_5!.data:0x9a344",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_5"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_6!.data:0x9a464",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_6"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_7!.data:0x9a584",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_7"
+    },
+    {
+      "symbol": "egg_quarters_big_splash_models_and_motion_vectors_8!.data:0x9a6a4",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_egg_quarters_big_splash_models_and_motion_vectors_8"
+    }
+  ]
+}

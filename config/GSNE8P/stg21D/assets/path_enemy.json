@@ -1,0 +1,364 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_route_points!.data:0xc5dcc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_route_points"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_list!.data:0xc579c",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_list"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_1!.data:0xbcb54",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_1!.data:0xbce20",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_1"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_2!.data:0xbd1c4",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_2!.data:0xbd6b4",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_2"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_3!.data:0xbdc20",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_3!.data:0xbdef0",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_3"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_4!.data:0xbe374",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_4"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_4!.data:0xbe878",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_4"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_5!.data:0xbedfc",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_5"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_5!.data:0xbefb0",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_5"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_6!.data:0xbf264",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_6"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_6!.data:0xbf608",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_6"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_7!.data:0xbfb2c",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_7"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_7!.data:0xbfdfc",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_7"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_8!.data:0xc0280",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_8"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_8!.data:0xc034c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_8"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_9!.data:0xc04c8",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_9"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_9!.data:0xc0604",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_9"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_10!.data:0xc0828",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_10"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_10!.data:0xc0970",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_10"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_11!.data:0xc0b94",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_11"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_11!.data:0xc0c60",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_11"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_12!.data:0xc0ddc",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_12"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_12!.data:0xc10a0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_12"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_13!.data:0xc151c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_13"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_13!.data:0xc1590",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_13"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_14!.data:0xc167c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_14"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_14!.data:0xc16f0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_14"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_15!.data:0xc17dc",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_15"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_15!.data:0xc1aa0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_15"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_16!.data:0xc1f1c",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_16"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_16!.data:0xc1fa0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_16"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_17!.data:0xc211c",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_17"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_17!.data:0xc22bc",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_17"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_18!.data:0xc24f8",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_18"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_18!.data:0xc2874",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_18"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_19!.data:0xc2cd8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_19"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_19!.data:0xc2da4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_19"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_20!.data:0xc2f20",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_20"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_20!.data:0xc305c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_20"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_21!.data:0xc3280",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_21"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_21!.data:0xc33c8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_21"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_22!.data:0xc35ec",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_22"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_22!.data:0xc36b8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_22"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_23!.data:0xc3834",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_23"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_23!.data:0xc3af8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_23"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_24!.data:0xc3f74",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_24"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_24!.data:0xc4238",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_24"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_25!.data:0xc46b4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_25"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_25!.data:0xc4728",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_25"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_26!.data:0xc4814",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_26"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_26!.data:0xc4888",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_26"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_27!.data:0xc4974",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_27"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_27!.data:0xc49f8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_27"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_28!.data:0xc4b74",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_28"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_28!.data:0xc4d14",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_28"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_signed_halfwords_29!.data:0xc4f50",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_signed_halfwords_29"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_vertex_commands_29!.data:0xc52cc",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_vertex_commands_29"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_chunk_model_polygons!.data:0xc5730",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_chunk_model_polygons"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_1!.data:0xc5870",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_1"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_2!.data:0xc58ec",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_2"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_3!.data:0xc593c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_3"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_4!.data:0xc598c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_4"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_5!.data:0xc5a38",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_5"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_6!.data:0xc5ad4",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_6"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_7!.data:0xc5b14",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_7"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_8!.data:0xc5b54",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_8"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_9!.data:0xc5c50",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_9"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_10!.data:0xc5c90",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_10"
+    },
+    {
+      "symbol": "sand_ocean_sdk_scene_assets_float_keys_11!.data:0xc5cd0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_sand_ocean_sdk_scene_assets_float_keys_11"
+    }
+  ]
+}

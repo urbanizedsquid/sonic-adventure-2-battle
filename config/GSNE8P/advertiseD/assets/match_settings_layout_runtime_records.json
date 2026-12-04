@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_match_settings_layout_match_menu_draw!.data:0x204f0c",
+      "format": "asset:Fields_R_f32_f32_f32_s32_s32_E",
+      "name": "ASSET_advertise_match_settings_layout_match_menu_draw"
+    },
+    {
+      "symbol": "advertise_match_settings_layout_match_menu_layout!.data:0x204de0",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_E_R_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_E_R_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_f32_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_E_A3_R_f32_f32_f32_E_A3_f32_E",
+      "name": "ASSET_advertise_match_settings_layout_match_menu_layout"
+    }
+  ]
+}

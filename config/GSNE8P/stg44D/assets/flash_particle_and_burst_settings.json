@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_itemp_10ring_texture_name!.data:0x5f990",
+      "format": "asset:u8:13",
+      "name": "ASSET_mad_space_scene_itemp_10ring_texture_name"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0x5f978",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x5f984",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashHookDataRecord"
+    }
+  ]
+}

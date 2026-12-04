@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_lens_flare_continuation_unsigned_words!.data:0x13e1f0",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_metal_harbor_2p_lens_flare_continuation_unsigned_words"
+    }
+  ]
+}

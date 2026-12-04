@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_object_meshes_angle_keys!.data:0xec204",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_tails_object_meshes_angle_keys"
+    },
+    {
+      "symbol": "cannons_core_tails_object_meshes_vector_keys!.data:0xec234",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_cannons_core_tails_object_meshes_vector_keys"
+    }
+  ]
+}

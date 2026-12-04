@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "gcaxDefaultMidiTempoBpm!.sdata2:0x803b1308",
+      "format": "asset:f32",
+      "name": "ASSET_gcaxDefaultMidiTempoBpm"
+    }
+  ]
+}

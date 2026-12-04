@@ -1,0 +1,9 @@
+const f32 CannonsCoreRougeBlock2FloatConstant_01 =
+ASSET_CannonsCoreRougeBlock2FloatConstant_01
+;
+const f32 CannonsCoreRougeBlock2FloatConstant_02 =
+ASSET_CannonsCoreRougeBlock2FloatConstant_02
+;
+const f32 CannonsCoreRougeBlock2FloatConstant_03 =
+ASSET_CannonsCoreRougeBlock2FloatConstant_03
+;

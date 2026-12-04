@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_sikake_02_06_models_chunk_model_2_polygon_list!.data:0x38bb0",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_weapons_bed_2p_sikake_02_06_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_02_06_models_chunk_model_1_polygon_list!.data:0x3859c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_weapons_bed_2p_sikake_02_06_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_02_06_models_vertex_list_1!.data:0x38838",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_weapons_bed_2p_sikake_02_06_models_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_02_06_models_vertex_list_2!.data:0x38c08",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_weapons_bed_2p_sikake_02_06_models_vertex_list_2"
+    }
+  ]
+}

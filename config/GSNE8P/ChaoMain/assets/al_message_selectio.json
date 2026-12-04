@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "alMessageChoiceDepth!.rodata:0x6278",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageChoiceDepth"
+    },
+    {
+      "symbol": "alMessageChoiceRightCapUEnd!.rodata:0x6290",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageChoiceRightCapUEnd"
+    },
+    {
+      "symbol": "alMessageChoiceTextDepth!.rodata:0x62b0",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageChoiceTextDepth"
+    },
+    {
+      "symbol": "alMessageFirstChoiceInactiveVEnd!.rodata:0x6288",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageFirstChoiceInactiveVEnd"
+    },
+    {
+      "symbol": "alMessageFirstChoiceInactiveVStart!.rodata:0x6284",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageFirstChoiceInactiveVStart"
+    },
+    {
+      "symbol": "alMessageFirstChoiceTextY!.rodata:0x62ac",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageFirstChoiceTextY"
+    },
+    {
+      "symbol": "alMessageSecondChoiceBottom!.rodata:0x6298",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageSecondChoiceBottom"
+    },
+    {
+      "symbol": "alMessageSecondChoiceSelectedVStart!.rodata:0x629c",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageSecondChoiceSelectedVStart"
+    },
+    {
+      "symbol": "alMessageSecondChoiceTextY!.rodata:0x62b4",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageSecondChoiceTextY"
+    },
+    {
+      "symbol": "alMessageSecondChoiceTop!.rodata:0x6294",
+      "format": "asset:f32",
+      "name": "ASSET_alMessageSecondChoiceTop"
+    }
+  ]
+}

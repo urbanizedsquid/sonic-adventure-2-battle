@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_transform_motion_vectors_01!.data:0x109f34",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_transform_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_transform_motion_vectors_02!.data:0x10a264",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_transform_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_transform_motion_vectors_03!.data:0x10a594",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_transform_motion_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_transform_motion_vectors_04!.data:0x10a8c4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_transform_motion_vectors_04"
+    }
+  ]
+}

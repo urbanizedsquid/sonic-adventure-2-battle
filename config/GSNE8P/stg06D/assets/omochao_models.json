@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject01ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x97900",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_23"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject03ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x981a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05SiblingModelTransparentMeshsetsMeshset0DisplayList!.data:0x98920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_omochao_models_display_list_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject05ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x98be0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_omochao_models_display_list_copy_28"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject07ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x99960",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_omochao_models_display_list_copy_32"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x99e00",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_shared_omochao_models_display_list_copy_33"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset0Materials!.data:0x99324",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_29"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset1Materials!.data:0x99374",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_shared_omochao_models_ginja_materials_copy_30"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject02ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x97d60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_omochao_models_display_list_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject04ModelOpaqueMeshsetsMeshset0DisplayList!.data:0x98600",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_omochao_models_display_list_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelOpaqueMeshsetsMeshset1DisplayList!.data:0x99420",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_omochao_models_display_list_copy_30"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelVertexArraysAttribute0Positions!.data:0x98cac",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_shared_omochao_models_points_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelVertexArraysAttribute0Positions!.data:0x99a6c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_shared_omochao_models_points_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject01ModelPolygonList!.data:0x9559c",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_19"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject02ModelPolygonList!.data:0x958c4",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_20"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject03ModelPolygonList!.data:0x95c50",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_21"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject04ModelPolygonList!.data:0x95f78",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_22"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject07ModelPolygonList!.data:0x966d8",
+      "format": "asset:Sint16:548",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject08ModelPolygonList!.data:0x96f3c",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject09ModelPolygonList!.data:0x97244",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_shared_omochao_models_polygon_list_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelVertexArraysAttribute2Texcoords!.data:0x9906c",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_shared_omochao_models_texcoords_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject06ModelVertexArraysAttribute1Normals!.data:0x98e8c",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_shared_omochao_models_vectors_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueGinjaObject08ModelVertexArraysAttribute1Normals!.data:0x99b74",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_shared_omochao_models_vectors_copy_27"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject01ModelVertexCommands!.data:0x95718",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_19"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject02ModelVertexCommands!.data:0x95a74",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_20"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject03ModelVertexCommands!.data:0x95dcc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_21"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject04ModelVertexCommands!.data:0x96128",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_22"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject06ModelVertexCommands!.data:0x96574",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_24"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject07ModelVertexCommands!.data:0x96b20",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_25"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject08ModelVertexCommands!.data:0x97050",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_26"
+    },
+    {
+      "symbol": "OmochaoFallbackDialogueChunkObject09ModelVertexCommands!.data:0x973c8",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_omochao_models_vertex_commands_copy_27"
+    }
+  ]
+}

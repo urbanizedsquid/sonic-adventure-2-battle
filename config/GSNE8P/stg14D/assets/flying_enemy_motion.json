@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_0_position_keys!.data:0x12330c",
+      "format": "asset:NJS_MKEY_F:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_0_rotation_keys!.data:0x1233ec",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_0_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_11_rotation_keys!.data:0x123b4c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_11_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_12_rotation_keys!.data:0x123c2c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_12_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_13_rotation_keys!.data:0x123cfc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_13_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_1_position_keys!.data:0x1234cc",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_3_rotation_keys!.data:0x12353c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_3_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_4_rotation_keys!.data:0x12361c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_4_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_5_rotation_keys!.data:0x1236fc",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_5_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_6_rotation_keys!.data:0x1237dc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_6_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_7_rotation_keys!.data:0x1238ac",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_7_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_8_rotation_keys!.data:0x12398c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_8_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_node_9_rotation_keys!.data:0x123a6c",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_radical_highway_flying_enemy_motion_node_9_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_flying_enemy_motion_vertex_list!.data:0x123100",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_radical_highway_flying_enemy_motion_vertex_list"
+    }
+  ]
+}

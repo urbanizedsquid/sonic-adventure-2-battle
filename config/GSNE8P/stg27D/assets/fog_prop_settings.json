@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_fog_prop_settings_vec3_records!.data:0x56c20",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_lost_colony_fog_prop_settings_vec3_records"
+    },
+    {
+      "symbol": "lostcolony_miu_prop_models_float_value!.data:0x56c14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_27_data_56C14"
+    },
+    {
+      "symbol": "lost_colony_bridge_fragment_random_spin_range_degrees!.data:0x56c18",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_27_data_56C18"
+    },
+    {
+      "symbol": "lost_colony_object_bridge_dyna_exec_float_two!.data:0x56c1c",
+      "format": "asset:f32",
+      "name": "ASSET_lost_colony_object_bridge_dyna_exec_float_two"
+    }
+  ]
+}

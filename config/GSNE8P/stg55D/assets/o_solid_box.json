@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "LostColony2pSceneAlignedScalar!.rodata:0x1228",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_LostColony2pSceneAlignedScalar"
+    }
+  ]
+}

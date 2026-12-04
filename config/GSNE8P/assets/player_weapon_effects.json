@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "create_walker_beam_collision_shapes!.data:0x801c95b8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_create_walker_beam_collision_shapes"
+    },
+    {
+      "symbol": "walkerGaugeStandardHealthLimit!.sdata2:0x803afce4",
+      "format": "asset:f32",
+      "name": "ASSET_walkerGaugeStandardHealthLimit"
+    },
+    {
+      "symbol": "init_walker_beam_chain_segment_collision_shapes!.data:0x801c94f8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_init_walker_beam_chain_segment_collision_shapes"
+    },
+    {
+      "symbol": "walkerJetParticleScaleRange!.sdata2:0x803afce0",
+      "format": "asset:f32",
+      "name": "ASSET_walkerJetParticleScaleRange"
+    },
+    {
+      "symbol": "player_weapon_effects_exec_text!.sdata2:0x803afc68",
+      "format": "asset:u8:5",
+      "name": "ASSET_player_weapon_effects_exec_text"
+    },
+    {
+      "symbol": "walkerProjectileCollisionInfo!.data:0x801c8be4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_walkerProjectileCollisionInfo"
+    },
+    {
+      "symbol": "walker_projectile_delay_exec_collision_shapes!.data:0x801c95e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_walker_projectile_delay_exec_collision_shapes"
+    },
+    {
+      "symbol": "weaponHorizontalRange!.sdata:0x803ad530",
+      "format": "asset:f32",
+      "name": "ASSET_weaponHorizontalRange"
+    },
+    {
+      "symbol": "walker_charge_line_palette!.data:0x801c8c14",
+      "format": "asset:NJS_COLOR:5",
+      "name": "ASSET_walker_charge_line_palette"
+    },
+    {
+      "symbol": "walkerProjectileArenaBoundsOrigin!.data:0x801c9618",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_walker_projectile_arena_exec_y_offset_minus_50"
+    }
+  ]
+}

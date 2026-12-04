@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_1_polygons!.data:0x9a604",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_1_vertices!.data:0x9a6b4",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_2_polygons!.data:0x9a838",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_2_vertices!.data:0x9a8e8",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_3_polygons!.data:0x9aa7c",
+      "format": "asset:Sint16:242",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_3_vertices!.data:0x9ac60",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_4_polygons!.data:0x9af98",
+      "format": "asset:Sint16:242",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_chunk_model_4_vertices!.data:0x9b17c",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_pyramid_cave_doorkey_models_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_ninja_materials!.data:0x9b4a0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_doorkey_models_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_object_model_meshes_1_indices!.data:0x9b4b4",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_pyramid_cave_doorkey_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_object_model_points!.data:0x9b4f8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pyramid_cave_doorkey_models_object_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_doorkey_models_object_model_normals!.data:0x9b558",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_pyramid_cave_doorkey_models_object_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,904 @@
+{
+  "members": [
+    {
+      "symbol": "playerNotePlayerOnePolygons!.data:0x801a0ca4",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u32_u16_R_s16_A5_u16_E_R_s16_A10_u16_E_R_s16_A13_u16_E_E_u16_Z2_E",
+      "name": "ASSET_playerNotePlayerOnePolygons"
+    },
+    {
+      "symbol": "playerNotePlayerTwoPolygons!.data:0x801a0f94",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u32_u16_R_s16_A10_u16_E_R_s16_A5_u16_E_R_s16_A13_u16_E_E_u16_Z2_E",
+      "name": "ASSET_playerNotePlayerTwoPolygons"
+    },
+    {
+      "symbol": "player_note_emitter_root_polygons!.data:0x801a0bb0",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u32_u16_R_s16_A3_u16_E_R_s16_A8_u16_E_R_s16_A3_u16_E_E_u16_Z2_E",
+      "name": "ASSET_player_note_emitter_root_polygons"
+    },
+    {
+      "symbol": "player_note_emitter_root_vertices!.data:0x801a0be8",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_player_note_emitter_root_vertices"
+    },
+    {
+      "symbol": "amy_pose_effect_node1_vertices!.data:0x801a8a3c",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_amy_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "amy_pose_effect_node2_vertices!.data:0x801a8300",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_amy_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "amy_pose_effect_root_vertices!.data:0x801a8fa0",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_amy_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_node1_vertices!.data:0x801aa83c",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_chaoWalker_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_node2_vertices!.data:0x801aa1bc",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_chaoWalker_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_root_vertices!.data:0x801aaf20",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_chaoWalker_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "chaos_pose_effect_node1_vertices!.data:0x801a987c",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_chaos_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "chaos_pose_effect_node2_vertices!.data:0x801a91fc",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_chaos_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "chaos_pose_effect_root_vertices!.data:0x801a9f60",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_chaos_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_node1_vertices!.data:0x801ab97c",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_darkWalker_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_node2_vertices!.data:0x801ab240",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_darkWalker_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_root_vertices!.data:0x801abee0",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_darkWalker_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_node1_vertices!.data:0x801ac93c",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_eggWalker_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_node2_vertices!.data:0x801ac200",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_eggWalker_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_root_vertices!.data:0x801acea0",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_eggWalker_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "knuckles_pose_effect_node1_vertices!.data:0x801ad8fc",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_knuckles_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "knuckles_pose_effect_node2_vertices!.data:0x801ad1c0",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_knuckles_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "knuckles_pose_effect_root_vertices!.data:0x801ade60",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_knuckles_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "rouge_pose_effect_node1_vertices!.data:0x801ae73c",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_rouge_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "rouge_pose_effect_node2_vertices!.data:0x801ae0bc",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_rouge_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "rouge_pose_effect_root_vertices!.data:0x801aee20",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_rouge_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "shadow_pose_effect_node1_vertices!.data:0x801af87c",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_shadow_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "shadow_pose_effect_node2_vertices!.data:0x801af140",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_shadow_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "shadow_pose_effect_root_vertices!.data:0x801afde0",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_shadow_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "sonic_pose_effect_node1_vertices!.data:0x801b06bc",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_sonic_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "sonic_pose_effect_node2_vertices!.data:0x801b003c",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_sonic_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "sonic_pose_effect_root_vertices!.data:0x801b0da0",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_sonic_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_node1_vertices!.data:0x801b263c",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_tailsWalker_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_node2_vertices!.data:0x801b1fbc",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_tailsWalker_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_root_vertices!.data:0x801b2d20",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_tailsWalker_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "tikal_pose_effect_node1_vertices!.data:0x801b167c",
+      "format": "asset:Fields_R_u32_u32_A96_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_tikal_pose_effect_node1_vertices"
+    },
+    {
+      "symbol": "tikal_pose_effect_node2_vertices!.data:0x801b0ffc",
+      "format": "asset:Fields_R_u32_u32_A72_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_tikal_pose_effect_node2_vertices"
+    },
+    {
+      "symbol": "tikal_pose_effect_root_vertices!.data:0x801b1d60",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_u32_E_E_u32_E",
+      "name": "ASSET_tikal_pose_effect_root_vertices"
+    },
+    {
+      "symbol": "start_player_chao_pet_collision_shapes!.data:0x801a2c58",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_start_player_chao_pet_collision_shapes"
+    },
+    {
+      "symbol": "amy_pose_effect_node1_polygons!.data:0x801a895c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_amy_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "amy_pose_effect_root_polygons!.data:0x801a8f18",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_amy_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_node2_polygons!.data:0x801aa0dc",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_chaoWalker_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_root_polygons!.data:0x801aae98",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_chaoWalker_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "chaos_pose_effect_node2_polygons!.data:0x801a911c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_chaos_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "chaos_pose_effect_root_polygons!.data:0x801a9ed8",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_chaos_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_node1_polygons!.data:0x801ab89c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_darkWalker_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_root_polygons!.data:0x801abe58",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_darkWalker_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_node1_polygons!.data:0x801ac85c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_eggWalker_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_root_polygons!.data:0x801ace18",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_eggWalker_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "knuckles_pose_effect_node1_polygons!.data:0x801ad81c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_knuckles_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "knuckles_pose_effect_root_polygons!.data:0x801addd8",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_knuckles_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "rouge_pose_effect_node2_polygons!.data:0x801adfdc",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_rouge_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "rouge_pose_effect_root_polygons!.data:0x801aed98",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_rouge_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "shadow_pose_effect_node1_polygons!.data:0x801af79c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_shadow_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "shadow_pose_effect_root_polygons!.data:0x801afd58",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_shadow_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "sonic_pose_effect_node2_polygons!.data:0x801aff5c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_sonic_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "sonic_pose_effect_root_polygons!.data:0x801b0d18",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_sonic_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_node2_polygons!.data:0x801b1edc",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_tailsWalker_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_root_polygons!.data:0x801b2c98",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_tailsWalker_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "tikal_pose_effect_node2_polygons!.data:0x801b0f1c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_tikal_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "tikal_pose_effect_root_polygons!.data:0x801b1cd8",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_tikal_pose_effect_root_polygons"
+    },
+    {
+      "symbol": "twoPlayerStartActions!.data:0x801b3034",
+      "format": "asset:s32:17",
+      "name": "ASSET_twoPlayerStartActions"
+    },
+    {
+      "symbol": "amy_pose_effect_node2_polygons!.data:0x801a815c",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_amy_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_node1_polygons!.data:0x801aa698",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_chaoWalker_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "chaos_pose_effect_node1_polygons!.data:0x801a96d8",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_chaos_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_node2_polygons!.data:0x801ab09c",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_darkWalker_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_node2_polygons!.data:0x801ac05c",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_eggWalker_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "knuckles_pose_effect_node2_polygons!.data:0x801ad01c",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_knuckles_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "playerFluteBaseCharacterSevenPositionKeys!.data:0x801a1aa0",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_playerFluteBaseCharacterSevenPositionKeys"
+    },
+    {
+      "symbol": "playerFluteBaseCharacterSevenRotationKeys!.data:0x801a1ea0",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_playerFluteBaseCharacterSevenRotationKeys"
+    },
+    {
+      "symbol": "playerFluteBaseCharacterSixPositionKeys!.data:0x801a22bc",
+      "format": "asset:NJS_MKEY_F:52",
+      "name": "ASSET_playerFluteBaseCharacterSixPositionKeys"
+    },
+    {
+      "symbol": "playerFluteBaseCharacterSixRotationKeys!.data:0x801a25fc",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_playerFluteBaseCharacterSixRotationKeys"
+    },
+    {
+      "symbol": "playerFluteDefaultPositionKeys!.data:0x801a1284",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_playerFluteDefaultPositionKeys"
+    },
+    {
+      "symbol": "playerFluteDefaultRotationKeys!.data:0x801a1684",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_playerFluteDefaultRotationKeys"
+    },
+    {
+      "symbol": "playerNotePlayerOneVertices!.data:0x801a0cf8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_playerNotePlayerOneVertices"
+    },
+    {
+      "symbol": "playerNotePlayerTwoVertices!.data:0x801a0fe8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_playerNotePlayerTwoVertices"
+    },
+    {
+      "symbol": "rouge_pose_effect_node1_polygons!.data:0x801ae598",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_rouge_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "shadow_pose_effect_node2_polygons!.data:0x801aef9c",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_shadow_pose_effect_node2_polygons"
+    },
+    {
+      "symbol": "sonic_pose_effect_node1_polygons!.data:0x801b0518",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_sonic_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_node1_polygons!.data:0x801b2498",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_tailsWalker_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "tikal_pose_effect_node1_polygons!.data:0x801b14d8",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_tikal_pose_effect_node1_polygons"
+    },
+    {
+      "symbol": "amy_pose_effect_node1_position_keys!.data:0x801a2c88",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_amy_pose_effect_node1_position_keys"
+    },
+    {
+      "symbol": "amy_pose_effect_node2_rotation_keys!.data:0x801a3088",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_amy_pose_effect_node2_rotation_keys"
+    },
+    {
+      "symbol": "chaos_pose_effect_node1_rotation_keys!.data:0x801a34c4",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_chaos_pose_effect_node1_rotation_keys"
+    },
+    {
+      "symbol": "chaos_pose_effect_node2_position_keys!.data:0x801a38c4",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_chaos_pose_effect_node2_position_keys"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_node1_rotation_keys!.data:0x801a3d00",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_chaoWalker_pose_effect_node1_rotation_keys"
+    },
+    {
+      "symbol": "chaoWalker_pose_effect_node2_position_keys!.data:0x801a4100",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_chaoWalker_pose_effect_node2_position_keys"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_node1_position_keys!.data:0x801a453c",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_darkWalker_pose_effect_node1_position_keys"
+    },
+    {
+      "symbol": "darkWalker_pose_effect_node2_rotation_keys!.data:0x801a493c",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_darkWalker_pose_effect_node2_rotation_keys"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_node1_position_keys!.data:0x801a4d78",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_eggWalker_pose_effect_node1_position_keys"
+    },
+    {
+      "symbol": "eggWalker_pose_effect_node2_rotation_keys!.data:0x801a5178",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_eggWalker_pose_effect_node2_rotation_keys"
+    },
+    {
+      "symbol": "knuckles_pose_effect_node1_position_keys!.data:0x801a55b4",
+      "format": "asset:NJS_MKEY_F:32",
+      "name": "ASSET_knuckles_pose_effect_node1_position_keys"
+    },
+    {
+      "symbol": "knuckles_pose_effect_node2_rotation_keys!.data:0x801a57b4",
+      "format": "asset:NJS_MKEY_A:32",
+      "name": "ASSET_knuckles_pose_effect_node2_rotation_keys"
+    },
+    {
+      "symbol": "rouge_pose_effect_node1_rotation_keys!.data:0x801a59f0",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_rouge_pose_effect_node1_rotation_keys"
+    },
+    {
+      "symbol": "rouge_pose_effect_node2_position_keys!.data:0x801a5df0",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_rouge_pose_effect_node2_position_keys"
+    },
+    {
+      "symbol": "shadow_pose_effect_node1_position_keys!.data:0x801a622c",
+      "format": "asset:NJS_MKEY_F:50",
+      "name": "ASSET_shadow_pose_effect_node1_position_keys"
+    },
+    {
+      "symbol": "shadow_pose_effect_node2_rotation_keys!.data:0x801a654c",
+      "format": "asset:NJS_MKEY_A:50",
+      "name": "ASSET_shadow_pose_effect_node2_rotation_keys"
+    },
+    {
+      "symbol": "sonic_pose_effect_node1_rotation_keys!.data:0x801a68a8",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_sonic_pose_effect_node1_rotation_keys"
+    },
+    {
+      "symbol": "sonic_pose_effect_node2_position_keys!.data:0x801a6ca8",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_sonic_pose_effect_node2_position_keys"
+    },
+    {
+      "symbol": "tikal_pose_effect_node1_rotation_keys!.data:0x801a70e4",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_tikal_pose_effect_node1_rotation_keys"
+    },
+    {
+      "symbol": "tikal_pose_effect_node2_position_keys!.data:0x801a74e4",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_tikal_pose_effect_node2_position_keys"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_node1_rotation_keys!.data:0x801a7920",
+      "format": "asset:NJS_MKEY_A:64",
+      "name": "ASSET_tailsWalker_pose_effect_node1_rotation_keys"
+    },
+    {
+      "symbol": "tailsWalker_pose_effect_node2_position_keys!.data:0x801a7d20",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_tailsWalker_pose_effect_node2_position_keys"
+    },
+    {
+      "symbol": "playerPoseCameraTracks!.data:0x80197400",
+      "format": "asset:NJS_MKEY_F:33",
+      "name": "ASSET_playerPoseCameraTracks"
+    },
+    {
+      "symbol": "playerEggWalkerTargetKeys!.data:0x80197610",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_playerEggWalkerTargetKeys"
+    },
+    {
+      "symbol": "playerEggWalkerRollKeys!.data:0x801976e0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerEggWalkerRollKeys"
+    },
+    {
+      "symbol": "playerEggWalkerViewAngleKeys!.data:0x801976f0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerEggWalkerViewAngleKeys"
+    },
+    {
+      "symbol": "playerKnucklesPositionKeys!.data:0x8019772c",
+      "format": "asset:NJS_MKEY_F:33",
+      "name": "ASSET_playerKnucklesPositionKeys"
+    },
+    {
+      "symbol": "playerKnucklesTargetKeys!.data:0x8019793c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_playerKnucklesTargetKeys"
+    },
+    {
+      "symbol": "playerKnucklesRollKeys!.data:0x8019795c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerKnucklesRollKeys"
+    },
+    {
+      "symbol": "playerKnucklesViewAngleKeys!.data:0x8019796c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerKnucklesViewAngleKeys"
+    },
+    {
+      "symbol": "playerRougePositionKeys!.data:0x801979a8",
+      "format": "asset:NJS_MKEY_F:25",
+      "name": "ASSET_playerRougePositionKeys"
+    },
+    {
+      "symbol": "playerRougeTargetKeys!.data:0x80197b38",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_playerRougeTargetKeys"
+    },
+    {
+      "symbol": "playerRougeRollKeys!.data:0x80197b58",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerRougeRollKeys"
+    },
+    {
+      "symbol": "playerRougeViewAngleKeys!.data:0x80197b68",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerRougeViewAngleKeys"
+    },
+    {
+      "symbol": "playerShadowPositionKeys!.data:0x80197ba4",
+      "format": "asset:NJS_MKEY_F:49",
+      "name": "ASSET_playerShadowPositionKeys"
+    },
+    {
+      "symbol": "playerShadowTargetKeys!.data:0x80197eb4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_playerShadowTargetKeys"
+    },
+    {
+      "symbol": "playerShadowRollKeys!.data:0x80197ed4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerShadowRollKeys"
+    },
+    {
+      "symbol": "playerShadowViewAngleKeys!.data:0x80197ee4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerShadowViewAngleKeys"
+    },
+    {
+      "symbol": "playerSonicPositionKeys!.data:0x80197f20",
+      "format": "asset:NJS_MKEY_F:37",
+      "name": "ASSET_playerSonicPositionKeys"
+    },
+    {
+      "symbol": "playerSonicTargetKeys!.data:0x80198170",
+      "format": "asset:NJS_MKEY_F:22",
+      "name": "ASSET_playerSonicTargetKeys"
+    },
+    {
+      "symbol": "playerSonicRollKeys!.data:0x801982d0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerSonicRollKeys"
+    },
+    {
+      "symbol": "playerSonicViewAngleKeys!.data:0x801982e0",
+      "format": "asset:NJS_MKEY_A1:22",
+      "name": "ASSET_playerSonicViewAngleKeys"
+    },
+    {
+      "symbol": "playerTailsWalkerPositionKeys!.data:0x801983bc",
+      "format": "asset:NJS_MKEY_F:25",
+      "name": "ASSET_playerTailsWalkerPositionKeys"
+    },
+    {
+      "symbol": "playerTailsWalkerTargetKeys!.data:0x8019854c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_playerTailsWalkerTargetKeys"
+    },
+    {
+      "symbol": "playerTailsWalkerRollKeys!.data:0x8019856c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerTailsWalkerRollKeys"
+    },
+    {
+      "symbol": "playerTailsWalkerViewAngleKeys!.data:0x8019857c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerTailsWalkerViewAngleKeys"
+    },
+    {
+      "symbol": "playerAmyPositionKeys!.data:0x801985b8",
+      "format": "asset:NJS_MKEY_F:61",
+      "name": "ASSET_playerAmyPositionKeys"
+    },
+    {
+      "symbol": "playerAmyTargetKeys!.data:0x80198988",
+      "format": "asset:NJS_MKEY_F:57",
+      "name": "ASSET_playerAmyTargetKeys"
+    },
+    {
+      "symbol": "playerAmyRollKeys!.data:0x80198d18",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerAmyRollKeys"
+    },
+    {
+      "symbol": "playerAmyViewAngleKeys!.data:0x80198d28",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerAmyViewAngleKeys"
+    },
+    {
+      "symbol": "playerTikalPositionKeys!.data:0x80198d64",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_playerTikalPositionKeys"
+    },
+    {
+      "symbol": "playerTikalTargetKeys!.data:0x80199164",
+      "format": "asset:NJS_MKEY_F:43",
+      "name": "ASSET_playerTikalTargetKeys"
+    },
+    {
+      "symbol": "playerTikalRollKeys!.data:0x80199414",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerTikalRollKeys"
+    },
+    {
+      "symbol": "playerTikalViewAngleKeys!.data:0x80199424",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerTikalViewAngleKeys"
+    },
+    {
+      "symbol": "playerChaosPositionKeys!.data:0x80199460",
+      "format": "asset:NJS_MKEY_F:65",
+      "name": "ASSET_playerChaosPositionKeys"
+    },
+    {
+      "symbol": "playerChaosTargetKeys!.data:0x80199870",
+      "format": "asset:NJS_MKEY_F:64",
+      "name": "ASSET_playerChaosTargetKeys"
+    },
+    {
+      "symbol": "playerChaosRollKeys!.data:0x80199c70",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerChaosRollKeys"
+    },
+    {
+      "symbol": "playerChaosViewAngleKeys!.data:0x80199c80",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_playerChaosViewAngleKeys"
+    },
+    {
+      "symbol": "eggWalkerAndDarkWalkerResultCameraPositionKeys!.data:0x80199cbc",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_eggWalkerAndDarkWalkerResultCameraPositionKeys"
+    },
+    {
+      "symbol": "eggWalkerAndDarkWalkerResultCameraTargetKeys!.data:0x8019a43c",
+      "format": "asset:NJS_MKEY_F:119",
+      "name": "ASSET_eggWalkerAndDarkWalkerResultCameraTargetKeys"
+    },
+    {
+      "symbol": "eggWalkerAndDarkWalkerResultCameraRollKeys!.data:0x8019abac",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_eggWalkerAndDarkWalkerResultCameraRollKeys"
+    },
+    {
+      "symbol": "eggWalkerAndDarkWalkerResultCameraAngleKeys!.data:0x8019abbc",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_eggWalkerAndDarkWalkerResultCameraAngleKeys"
+    },
+    {
+      "symbol": "knucklesResultCameraPositionKeys!.data:0x8019abf8",
+      "format": "asset:NJS_MKEY_F:119",
+      "name": "ASSET_knucklesResultCameraPositionKeys"
+    },
+    {
+      "symbol": "knucklesResultCameraTargetKeys!.data:0x8019b368",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_knucklesResultCameraTargetKeys"
+    },
+    {
+      "symbol": "knucklesResultCameraRollKeys!.data:0x8019b388",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_knucklesResultCameraRollKeys"
+    },
+    {
+      "symbol": "knucklesResultCameraAngleKeys!.data:0x8019b398",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_knucklesResultCameraAngleKeys"
+    },
+    {
+      "symbol": "rougeResultCameraPositionKeys!.data:0x8019b3d4",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_rougeResultCameraPositionKeys"
+    },
+    {
+      "symbol": "rougeResultCameraTargetKeys!.data:0x8019bb54",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_rougeResultCameraTargetKeys"
+    },
+    {
+      "symbol": "rougeResultCameraRollKeys!.data:0x8019bb74",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_rougeResultCameraRollKeys"
+    },
+    {
+      "symbol": "rougeResultCameraAngleKeys!.data:0x8019bb84",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_rougeResultCameraAngleKeys"
+    },
+    {
+      "symbol": "shadowResultCameraPositionKeys!.data:0x8019bbc0",
+      "format": "asset:NJS_MKEY_F:91",
+      "name": "ASSET_shadowResultCameraPositionKeys"
+    },
+    {
+      "symbol": "shadowResultCameraTargetKeys!.data:0x8019c170",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shadowResultCameraTargetKeys"
+    },
+    {
+      "symbol": "shadowResultCameraRollKeys!.data:0x8019c190",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shadowResultCameraRollKeys"
+    },
+    {
+      "symbol": "shadowResultCameraAngleKeys!.data:0x8019c1a0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_shadowResultCameraAngleKeys"
+    },
+    {
+      "symbol": "sonicResultCameraPositionKeys!.data:0x8019c1dc",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_sonicResultCameraPositionKeys"
+    },
+    {
+      "symbol": "sonicResultCameraTargetKeys!.data:0x8019c95c",
+      "format": "asset:NJS_MKEY_F:62",
+      "name": "ASSET_sonicResultCameraTargetKeys"
+    },
+    {
+      "symbol": "sonicResultCameraRollKeys!.data:0x8019cd3c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_sonicResultCameraRollKeys"
+    },
+    {
+      "symbol": "sonicResultCameraAngleKeys!.data:0x8019cd4c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_sonicResultCameraAngleKeys"
+    },
+    {
+      "symbol": "tailsWalkerResultCameraPositionKeys!.data:0x8019cd88",
+      "format": "asset:NJS_MKEY_F:110",
+      "name": "ASSET_tailsWalkerResultCameraPositionKeys"
+    },
+    {
+      "symbol": "tailsWalkerResultCameraTargetKeys!.data:0x8019d468",
+      "format": "asset:NJS_MKEY_F:105",
+      "name": "ASSET_tailsWalkerResultCameraTargetKeys"
+    },
+    {
+      "symbol": "tailsWalkerResultCameraRollKeys!.data:0x8019daf8",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tailsWalkerResultCameraRollKeys"
+    },
+    {
+      "symbol": "tailsWalkerResultCameraAngleKeys!.data:0x8019db08",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tailsWalkerResultCameraAngleKeys"
+    },
+    {
+      "symbol": "metalSonicResultCameraPositionKeys!.data:0x8019db44",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_metalSonicResultCameraPositionKeys"
+    },
+    {
+      "symbol": "metalSonicResultCameraTargetKeys!.data:0x8019e2c4",
+      "format": "asset:NJS_MKEY_F:111",
+      "name": "ASSET_metalSonicResultCameraTargetKeys"
+    },
+    {
+      "symbol": "metalSonicResultCameraRollKeys!.data:0x8019e9b4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_metalSonicResultCameraRollKeys"
+    },
+    {
+      "symbol": "metalSonicResultCameraAngleKeys!.data:0x8019e9c4",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_metalSonicResultCameraAngleKeys"
+    },
+    {
+      "symbol": "amyResultCameraPositionKeys!.data:0x8019ea00",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_amyResultCameraPositionKeys"
+    },
+    {
+      "symbol": "amyResultCameraTargetKeys!.data:0x8019ea20",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_amyResultCameraTargetKeys"
+    },
+    {
+      "symbol": "chaoWalkerResultCameraPositionKeys!.data:0x8019ea5c",
+      "format": "asset:NJS_MKEY_F:41",
+      "name": "ASSET_chaoWalkerResultCameraPositionKeys"
+    },
+    {
+      "symbol": "chaoWalkerResultCameraTargetKeys!.data:0x8019ecec",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_chaoWalkerResultCameraTargetKeys"
+    },
+    {
+      "symbol": "chaoWalkerResultCameraRollKeys!.data:0x8019ed0c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_chaoWalkerResultCameraRollKeys"
+    },
+    {
+      "symbol": "chaoWalkerResultCameraAngleKeys!.data:0x8019ed1c",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_chaoWalkerResultCameraAngleKeys"
+    },
+    {
+      "symbol": "tikalResultCameraPositionKeys!.data:0x8019ed58",
+      "format": "asset:NJS_MKEY_F:120",
+      "name": "ASSET_tikalResultCameraPositionKeys"
+    },
+    {
+      "symbol": "tikalResultCameraTargetKeys!.data:0x8019f4d8",
+      "format": "asset:NJS_MKEY_F:118",
+      "name": "ASSET_tikalResultCameraTargetKeys"
+    },
+    {
+      "symbol": "tikalResultCameraRollKeys!.data:0x8019fc38",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tikalResultCameraRollKeys"
+    },
+    {
+      "symbol": "tikalResultCameraAngleKeys!.data:0x8019fc48",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_tikalResultCameraAngleKeys"
+    },
+    {
+      "symbol": "chaosResultCameraPositionKeys!.data:0x8019fc84",
+      "format": "asset:NJS_MKEY_F:119",
+      "name": "ASSET_chaosResultCameraPositionKeys"
+    },
+    {
+      "symbol": "chaosResultCameraTargetKeys!.data:0x801a03f4",
+      "format": "asset:NJS_MKEY_F:119",
+      "name": "ASSET_chaosResultCameraTargetKeys"
+    },
+    {
+      "symbol": "chaosResultCameraRollKeys!.data:0x801a0b64",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_chaosResultCameraRollKeys"
+    },
+    {
+      "symbol": "chaosResultCameraAngleKeys!.data:0x801a0b74",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_chaosResultCameraAngleKeys"
+    }
+  ]
+}

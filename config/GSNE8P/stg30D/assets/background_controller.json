@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FinalRushSoundTableSeTblValues!.rodata:0x1d0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:11",
+      "name": "ASSET_FinalRushSoundTableSeTblValues"
+    }
+  ]
+}

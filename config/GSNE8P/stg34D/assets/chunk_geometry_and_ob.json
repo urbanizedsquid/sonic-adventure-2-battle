@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_chunk_model_graph_01_model_vertices!.data:0x1b3e64",
+      "format": "asset:Fields_R_u32_u16_u16_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u16_u16_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_chunk_model_graph_01_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_object_08!.data:0x1b3e28",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_object_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_03_model_vertices!.data:0x1b26c8",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_03_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_04_model_vertices!.data:0x1b2a3c",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_04_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_05_model_vertices!.data:0x1b2e90",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_05_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_07_model_vertices!.data:0x1b32ac",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_07_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_model_graph_01_model_polygons!.data:0x1b3e60",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_cannons_core_sonic_chunk_model_graph_01_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_angle_keys_01!.data:0x1b3894",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_angle_keys_02!.data:0x1b3954",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_angle_keys_03!.data:0x1b3a14",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_angle_keys_04!.data:0x1b3ad4",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_angle_keys_05!.data:0x1b3b94",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_chunk_geometry_and_objects_angle_keys_06!.data:0x1b3c54",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cannons_core_sonic_chunk_geometry_and_objects_angle_keys_06"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_10!.data:0x1b34f0",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_chain_enemy_signed_halfword_10"
+    }
+  ]
+}

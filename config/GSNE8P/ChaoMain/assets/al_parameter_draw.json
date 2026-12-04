@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "alCompareBarBackgroundColor!.rodata:0x6568",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alCompareBarBackgroundColor"
+    },
+    {
+      "symbol": "alCompareBarBlue!.rodata:0x6558",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alCompareBarBlue"
+    },
+    {
+      "symbol": "alCompareBarGray!.rodata:0x655c",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alCompareBarGray"
+    },
+    {
+      "symbol": "alCompareBarRed!.rodata:0x6564",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alCompareBarRed"
+    },
+    {
+      "symbol": "alCompareBarYellow!.rodata:0x6560",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alCompareBarYellow"
+    }
+  ]
+}

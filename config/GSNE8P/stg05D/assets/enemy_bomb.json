@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0x9099c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0x90a2c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0x90abc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    },
+    {
+      "symbol": "pumpkin_hill_enemy_bomb_uv_program!.data:0x90928",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A18_R_s16_s16_E_E_E",
+      "name": "ASSET_pumpkin_hill_enemy_bomb_uv_program"
+    }
+  ]
+}

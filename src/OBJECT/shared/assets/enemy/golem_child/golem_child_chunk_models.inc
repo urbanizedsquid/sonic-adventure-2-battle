@@ -1,0 +1,47 @@
+#include "assets/stg17D/golem_child_chunk_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+
+#include <OBJECT/golem_child_geometry.h>
+
+extern NJS_CNK_OBJECT mission_street_golem_child_linked_sibling_model_chunk_object;
+extern Sint16 final_rush_golem_child_halfwords_2[420];
+extern CnkNormalStream52 mission_street_golem_child_chunk_models_vertex_list_1;
+extern NJS_CNK_MODEL mission_street_golem_child_chunk_models_chunk_object_model;
+extern NJS_CNK_OBJECT mission_street_golem_child_chunk_models_chunk_object;
+extern Sint16 mission_street_golem_child_chunk_models_chunk_model_2_polygon_list[304];
+extern CnkNormalStream39 mission_street_golem_child_chunk_models_vertex_list_2;
+extern NJS_CNK_MODEL mission_street_golem_child_chunk_models_chunk_model_2;
+extern NJS_CNK_OBJECT golem_child_chunk_object_02;
+
+CnkNormalStream52 mission_street_golem_child_chunk_models_vertex_list_1 = {
+ASSET_mission_street_golem_child_chunk_models_vertex_list_1
+};
+
+NJS_CNK_MODEL mission_street_golem_child_chunk_models_chunk_object_model = {
+#include "assets/stg17D/mission_street_golem_child_chunk_models_chunk_object_model.inc"
+    mission_street_golem_child_chunk_models_chunk_object_model_fields_0((Sint32*)&mission_street_golem_child_chunk_models_vertex_list_1, final_rush_golem_child_halfwords_2)
+};
+
+NJS_CNK_OBJECT mission_street_golem_child_chunk_models_chunk_object = {
+#include "assets/stg17D/mission_street_golem_child_chunk_models_chunk_object.inc"
+    mission_street_golem_child_chunk_models_chunk_object_fields_0(&mission_street_golem_child_chunk_models_chunk_object_model, NULL, &mission_street_golem_child_linked_sibling_model_chunk_object)
+};
+
+Sint16 mission_street_golem_child_chunk_models_chunk_model_2_polygon_list[304] = {
+ASSET_mission_street_golem_child_chunk_models_chunk_model_2_polygon_list
+};
+
+CnkNormalStream39 mission_street_golem_child_chunk_models_vertex_list_2 = {
+ASSET_mission_street_golem_child_chunk_models_vertex_list_2
+};
+
+NJS_CNK_MODEL mission_street_golem_child_chunk_models_chunk_model_2 = {
+#include "assets/stg17D/mission_street_golem_child_chunk_models_chunk_model_2.inc"
+    mission_street_golem_child_chunk_models_chunk_model_2_fields_0((Sint32*)&mission_street_golem_child_chunk_models_vertex_list_2, mission_street_golem_child_chunk_models_chunk_model_2_polygon_list)
+};
+
+NJS_CNK_OBJECT golem_child_chunk_object_02 = {
+#include "assets/stg17D/golem_child_chunk_object_02.inc"
+    golem_child_chunk_object_02_fields_0(&mission_street_golem_child_chunk_models_chunk_model_2, &mission_street_golem_child_chunk_models_chunk_object, NULL)
+};

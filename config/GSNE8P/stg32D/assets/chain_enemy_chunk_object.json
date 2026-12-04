@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_shape!.data:0xc222c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_object_shape"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_shape_01!.data:0xc22ec",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_object_shape_01"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_shape_03!.data:0xc228c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_object_shape_03"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_shape_09!.data:0xc234c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_object_shape_09"
+    }
+  ]
+}

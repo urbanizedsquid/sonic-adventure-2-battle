@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_1!.data:0x182b4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_182B4"
+    },
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_2!.data:0x182b8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_182B8"
+    },
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_3!.data:0x182bc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_182BC"
+    },
+    {
+      "symbol": "death_chamber_two_layer_stage_renderer_signed_words_4!.data:0x182c0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_182C0"
+    },
+    {
+      "symbol": "death_chamber_2p_positive_x_surface_model_model_polygon_commands!.data:0x181e8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_2p_positive_x_surface_model_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_positive_x_surface_model_vertex_commands!.data:0x1821c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_2p_positive_x_surface_model_vertex_commands"
+    }
+  ]
+}

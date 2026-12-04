@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "playerDefaultViewportLayouts!.data:0x801cc060",
+      "format": "asset:Fields_R_R_f32_f32_f32_f32_f32_f32_f32_f32_E_u32_E:4",
+      "name": "ASSET_playerDefaultViewportLayouts"
+    },
+    {
+      "symbol": "playerIndexedViewportLayouts!.data:0x801cbe20",
+      "format": "asset:Fields_R_R_f32_f32_f32_f32_f32_f32_f32_f32_E_u32_E:16",
+      "name": "ASSET_playerIndexedViewportLayouts"
+    }
+  ]
+}

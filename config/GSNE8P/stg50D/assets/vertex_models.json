@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_chunk_models_02_model_polygons!.data:0xb2d60",
+      "format": "asset:Sint16:165",
+      "name": "ASSET_mad_space_2p_chunk_models_02_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_chunk_models_05_model_polygons!.data:0xb3954",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_mad_space_2p_chunk_models_05_model_polygons"
+    }
+  ]
+}

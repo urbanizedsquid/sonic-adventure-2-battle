@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_item_monitor_models_chunk_model_1_polygon_list!.data:0x8936c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_white_jungle_item_monitor_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "white_jungle_item_monitor_models_chunk_model_2_polygon_list!.data:0x896f8",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_white_jungle_item_monitor_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "white_jungle_item_monitor_models_chunk_model_3_polygon_list!.data:0x899d0",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_white_jungle_item_monitor_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "white_jungle_item_monitor_models_vertex_list_1!.data:0x89404",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_white_jungle_item_monitor_models_vertex_list_1"
+    },
+    {
+      "symbol": "white_jungle_item_monitor_models_vertex_list_2!.data:0x8985c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_white_jungle_item_monitor_models_vertex_list_2"
+    },
+    {
+      "symbol": "white_jungle_item_monitor_models_vertex_list_3!.data:0x89b84",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_white_jungle_item_monitor_models_vertex_list_3"
+    }
+  ]
+}

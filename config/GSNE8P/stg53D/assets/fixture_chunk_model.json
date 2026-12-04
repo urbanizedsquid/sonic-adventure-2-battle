@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_blended_radius_chunk_first_color!.data:0x22ec4",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_53_data_22EC4"
+    },
+    {
+      "symbol": "cosmic_wall_2p_blended_radius_chunk_end_color!.data:0x22ec8",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_53_data_22EC8"
+    },
+    {
+      "symbol": "cosmic_wall_2p_fixture_chunk_model_polygon_list!.data:0x22ab8",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_lbl_53_data_22AB8"
+    },
+    {
+      "symbol": "cosmic_wall_2p_fixture_chunk_model_vertex_commands!.data:0x22ba0",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cosmic_wall_2p_fixture_chunk_model_vertex_commands"
+    }
+  ]
+}

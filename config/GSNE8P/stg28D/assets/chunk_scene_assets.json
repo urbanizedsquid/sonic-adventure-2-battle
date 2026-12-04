@@ -1,0 +1,699 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_10_model_polygon_list!.data:0x121880",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_10_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_2_model_polygon_list!.data:0x120788",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_5_model_polygon_list!.data:0x120db0",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_7_model_polygon_list!.data:0x121258",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_7_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_10!.data:0x1218e0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_10"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_2!.data:0x1207d4",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_2"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_5!.data:0x120e10",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_5"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_7!.data:0x1212a4",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_7"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_11_model_polygon_list!.data:0x1219cc",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_11_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_12_model_polygon_list!.data:0x121b5c",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_12_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_13_model_polygon_list!.data:0x121da8",
+      "format": "asset:Sint16:430",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_13_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_14_model_polygon_list!.data:0x122700",
+      "format": "asset:Sint16:936",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_14_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_15_model_polygon_list!.data:0x1256dc",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_15_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_1_model_polygon_list!.data:0x12042c",
+      "format": "asset:Sint16:192",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_3_model_polygon_list!.data:0x120890",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_4_model_polygon_list!.data:0x120b94",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_6_model_polygon_list!.data:0x120efc",
+      "format": "asset:Sint16:192",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_8_model_polygon_list!.data:0x121360",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_8_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_chunk_object_9_model_polygon_list!.data:0x121664",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_chunk_object_9_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_0_position_keys!.data:0x1237ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_10_rotation_keys!.data:0x1238cc",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_11_rotation_keys!.data:0x1238ec",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_12_rotation_keys!.data:0x12390c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_13_rotation_keys!.data:0x12392c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_1_position_keys!.data:0x1237cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_2_rotation_keys!.data:0x1237ec",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_4_rotation_keys!.data:0x12380c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_5_rotation_keys!.data:0x12382c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_6_rotation_keys!.data:0x12384c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_7_rotation_keys!.data:0x12386c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_8_rotation_keys!.data:0x12388c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_1_node_9_rotation_keys!.data:0x1238ac",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_1_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_0_position_keys!.data:0x123a38",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_0_rotation_keys!.data:0x123aa8",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_0_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_10_rotation_keys!.data:0x123e98",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_11_rotation_keys!.data:0x123f08",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_12_rotation_keys!.data:0x123f78",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_13_rotation_keys!.data:0x123fe8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_1_position_keys!.data:0x123b18",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_2_rotation_keys!.data:0x123b88",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_4_rotation_keys!.data:0x123bf8",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_5_rotation_keys!.data:0x123c68",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_6_rotation_keys!.data:0x123cd8",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_7_rotation_keys!.data:0x123d48",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_8_rotation_keys!.data:0x123db8",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_2_node_9_rotation_keys!.data:0x123e28",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_2_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_0_position_keys!.data:0x124124",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_0_rotation_keys!.data:0x124144",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_0_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_10_rotation_keys!.data:0x124264",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_11_rotation_keys!.data:0x124284",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_12_rotation_keys!.data:0x1242a4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_13_rotation_keys!.data:0x1242c4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_1_position_keys!.data:0x124164",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_2_rotation_keys!.data:0x124184",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_4_rotation_keys!.data:0x1241a4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_5_rotation_keys!.data:0x1241c4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_6_rotation_keys!.data:0x1241e4",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_7_rotation_keys!.data:0x124204",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_8_rotation_keys!.data:0x124224",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_3_node_9_rotation_keys!.data:0x124244",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_3_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_0_position_keys!.data:0x1243d0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_0_rotation_keys!.data:0x1243f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_0_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_10_rotation_keys!.data:0x124510",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_11_rotation_keys!.data:0x124530",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_12_rotation_keys!.data:0x124550",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_13_rotation_keys!.data:0x124570",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_1_position_keys!.data:0x124410",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_2_rotation_keys!.data:0x124430",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_4_rotation_keys!.data:0x124450",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_5_rotation_keys!.data:0x124470",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_6_rotation_keys!.data:0x124490",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_7_rotation_keys!.data:0x1244b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_8_rotation_keys!.data:0x1244d0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_4_node_9_rotation_keys!.data:0x1244f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_4_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_0_position_keys!.data:0x12467c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_0_rotation_keys!.data:0x1246ac",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_0_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_10_rotation_keys!.data:0x12485c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_11_rotation_keys!.data:0x12488c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_12_rotation_keys!.data:0x1248bc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_13_rotation_keys!.data:0x1248ec",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_1_position_keys!.data:0x1246dc",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_2_rotation_keys!.data:0x12470c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_4_rotation_keys!.data:0x12473c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_5_rotation_keys!.data:0x12476c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_6_rotation_keys!.data:0x12479c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_7_rotation_keys!.data:0x1247cc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_8_rotation_keys!.data:0x1247fc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_5_node_9_rotation_keys!.data:0x12482c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_5_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_0_position_keys!.data:0x124a08",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_10_rotation_keys!.data:0x124bb8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_11_rotation_keys!.data:0x124be8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_12_rotation_keys!.data:0x124c18",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_13_rotation_keys!.data:0x124c48",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_1_position_keys!.data:0x124a38",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_2_rotation_keys!.data:0x124a68",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_4_rotation_keys!.data:0x124a98",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_5_rotation_keys!.data:0x124ac8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_6_rotation_keys!.data:0x124af8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_7_rotation_keys!.data:0x124b28",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_8_rotation_keys!.data:0x124b58",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_6_node_9_rotation_keys!.data:0x124b88",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_6_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_0_position_keys!.data:0x124d64",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_10_rotation_keys!.data:0x124f14",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_11_rotation_keys!.data:0x124f44",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_12_rotation_keys!.data:0x124f74",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_13_rotation_keys!.data:0x124fa4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_1_position_keys!.data:0x124d94",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_2_rotation_keys!.data:0x124dc4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_4_rotation_keys!.data:0x124df4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_5_rotation_keys!.data:0x124e24",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_6_rotation_keys!.data:0x124e54",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_7_rotation_keys!.data:0x124e84",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_8_rotation_keys!.data:0x124eb4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_7_node_9_rotation_keys!.data:0x124ee4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_7_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_0_position_keys!.data:0x1250c0",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_0_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_0_rotation_keys!.data:0x125120",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_0_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_10_rotation_keys!.data:0x125470",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_10_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_11_rotation_keys!.data:0x1254d0",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_11_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_12_rotation_keys!.data:0x125530",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_12_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_13_rotation_keys!.data:0x125590",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_13_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_1_position_keys!.data:0x125180",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_1_position_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_2_rotation_keys!.data:0x1251e0",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_2_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_4_rotation_keys!.data:0x125240",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_4_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_5_rotation_keys!.data:0x1252a0",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_5_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_6_rotation_keys!.data:0x125300",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_6_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_7_rotation_keys!.data:0x125360",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_7_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_8_rotation_keys!.data:0x1253c0",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_8_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_motion_8_node_9_rotation_keys!.data:0x125410",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_motion_8_node_9_rotation_keys"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_1!.data:0x1205ac",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_1"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_11!.data:0x121a40",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_11"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_12!.data:0x121c5c",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_12"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_13!.data:0x122104",
+      "format": "asset:CnkNormalStream60",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_13"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_14!.data:0x122e50",
+      "format": "asset:CnkNormalStream96",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_14"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_15!.data:0x125734",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_15"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_3!.data:0x120a00",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_3"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_4!.data:0x120c64",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_4"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_6!.data:0x12107c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_6"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_8!.data:0x1214d0",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_8"
+    },
+    {
+      "symbol": "pyramid_cave_chunk_scene_assets_vertex_list_9!.data:0x121734",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_pyramid_cave_chunk_scene_assets_vertex_list_9"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "chaoApproachWalkAccelerationScale!.rodata:0x8bf8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8BF8"
+    },
+    {
+      "symbol": "chaoApproachWalkMotionSpeed!.rodata:0x8c04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8C04"
+    },
+    {
+      "symbol": "chaoTurnMotionSpeed!.rodata:0x8c14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8C14"
+    },
+    {
+      "symbol": "chaoApproachArrivalDistance!.rodata:0x8c00",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8C00"
+    },
+    {
+      "symbol": "albhv_common_float_half!.rodata:0x8c0c",
+      "format": "asset:f32",
+      "name": "ASSET_albhv_common_float_half"
+    },
+    {
+      "symbol": "chaoCommonBehaviorRandUnitScale!.rodata:0x8c08",
+      "format": "asset:f32",
+      "name": "ASSET_chaoCommonBehaviorRandUnitScale"
+    },
+    {
+      "symbol": "albhv_common_float_zero!.rodata:0x8bfc",
+      "format": "asset:f32",
+      "name": "ASSET_albhv_common_float_zero"
+    },
+    {
+      "symbol": "chaoTouchBrakeFactor!.rodata:0x8bf4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8BF4"
+    },
+    {
+      "symbol": "chaoTouchFieldForwardOffset!.rodata:0x8be8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8BE8"
+    },
+    {
+      "symbol": "chaoTouchFieldRadius!.rodata:0x8bf0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8BF0"
+    },
+    {
+      "symbol": "albhv_touch_float_one!.rodata:0x8bec",
+      "format": "asset:f32",
+      "name": "ASSET_albhv_touch_float_one"
+    },
+    {
+      "symbol": "chaoWalkingTurnDurationRange!.rodata:0x8c10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8C10"
+    }
+  ]
+}

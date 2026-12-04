@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_25_geometry_signed_halfwords!.data:0x109a84",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_shared_sikake_25_geometry_signed_halfwords"
+    },
+    {
+      "symbol": "shared_sikake_25_geometry_cnk_normal_stream51_records!.data:0x109ebc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_shared_sikake_25_geometry_cnk_normal_stream51_records"
+    }
+  ]
+}

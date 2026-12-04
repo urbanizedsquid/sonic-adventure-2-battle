@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "SandCollision!.data:0x48998",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SandCollision"
+    },
+    {
+      "symbol": "SandFrameStep!.data:0x489c8",
+      "format": "asset:f32",
+      "name": "ASSET_SandFrameStep"
+    }
+  ]
+}

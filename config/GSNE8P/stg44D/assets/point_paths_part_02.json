@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_point_paths_path_table_01!.data:0x3e880",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:37",
+      "name": "ASSET_mad_space_point_paths_path_table_01"
+    },
+    {
+      "symbol": "mad_space_point_paths_path_table_02!.data:0x3eb74",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:37",
+      "name": "ASSET_mad_space_point_paths_path_table_02"
+    },
+    {
+      "symbol": "mad_space_point_paths_path_table_03!.data:0x3ee68",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_mad_space_point_paths_path_table_03"
+    },
+    {
+      "symbol": "mad_space_point_paths_treasure_hint_entry_values!.data:0x4123c",
+      "format": "asset:Fields_R_s8_s8_A3_s16_E:149",
+      "name": "ASSET_mad_space_point_paths_treasure_hint_entry_values"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_01!.data:0x3f06c",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_mad_space_point_paths_positions_01"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_02!.data:0x3f628",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_mad_space_point_paths_positions_02"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_03!.data:0x3f89c",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_mad_space_point_paths_positions_03"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_04!.data:0x3fa98",
+      "format": "asset:NJS_POINT3:161",
+      "name": "ASSET_mad_space_point_paths_positions_04"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_05!.data:0x40234",
+      "format": "asset:NJS_POINT3:161",
+      "name": "ASSET_mad_space_point_paths_positions_05"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_06!.data:0x409d0",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_mad_space_point_paths_positions_06"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_07!.data:0x40bcc",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_mad_space_point_paths_positions_07"
+    },
+    {
+      "symbol": "mad_space_point_paths_positions_08!.data:0x40e40",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_mad_space_point_paths_positions_08"
+    }
+  ]
+}

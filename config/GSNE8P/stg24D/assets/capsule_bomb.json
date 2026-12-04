@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "BlastGrowthRate!.data:0x554d0",
+      "format": "asset:f32",
+      "name": "ASSET_BlastGrowthRate"
+    },
+    {
+      "symbol": "eternalengine_capsule_bomb_float_value_2!.data:0x554d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_554D8"
+    },
+    {
+      "symbol": "eternalengine_capsule_bomb_float_value!.data:0x554d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_554D4"
+    }
+  ]
+}

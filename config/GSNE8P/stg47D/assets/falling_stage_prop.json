@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ShortPyramid2pFallingStagePropAlignedScalar!.rodata:0x1210",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_ShortPyramid2pFallingStagePropAlignedScalar"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWallLensFlareTexturesTextureAnimationValues!.data:0x51744",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_CosmicWallLensFlareTexturesTextureAnimationValues"
+    },
+    {
+      "symbol": "RingSeedBounce!.data:0x51934",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x51930",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x51938",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x51804",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "CosmicWallLensFlareTexturesUnsignedWordValues!.data:0x51928",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_CosmicWallLensFlareTexturesUnsignedWordValues"
+    }
+  ]
+}

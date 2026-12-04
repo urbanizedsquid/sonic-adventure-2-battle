@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "chao_growtree_scale_spring_and_leaf_shadow_gain!.rodata:0x8698",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8698"
+    },
+    {
+      "symbol": "chao_growtree_scale_damping_and_shadow_z_offset!.rodata:0x869c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_869C"
+    },
+    {
+      "symbol": "chao_growtree_fruit_swing_gain_and_drop_growth_gate!.rodata:0x86b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86B4"
+    },
+    {
+      "symbol": "chao_growtree_sway_angle_scale!.rodata:0x86b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86B0"
+    },
+    {
+      "symbol": "chao_growtree_seed_draw_scale_and_fruit_y_offset!.rodata:0x8680",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8680"
+    },
+    {
+      "symbol": "chao_growtree_shadow_height_offset!.rodata:0x8688",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8688"
+    },
+    {
+      "symbol": "chao_growtree_trunk_shadow_horizontal_scale!.rodata:0x868c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_868C"
+    },
+    {
+      "symbol": "al_growtree_growth_parameters_float_two!.rodata:0x8690",
+      "format": "asset:f32",
+      "name": "ASSET_al_growtree_growth_parameters_float_two"
+    },
+    {
+      "symbol": "al_growtree_growth_parameters_float_zero!.rodata:0x8684",
+      "format": "asset:f32",
+      "name": "ASSET_al_growtree_growth_parameters_float_zero"
+    },
+    {
+      "symbol": "chao_growtree_outer_leaf_shadow_x_scale!.rodata:0x86a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86A4"
+    },
+    {
+      "symbol": "chao_growtree_leaf_shadow_depth_base_4!.rodata:0x86ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86AC"
+    },
+    {
+      "symbol": "chao_growtree_leaf_shadow_depth_base_2!.rodata:0x86a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86A0"
+    },
+    {
+      "symbol": "chao_growtree_leaf_shadow_depth_base_1!.rodata:0x8694",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8694"
+    },
+    {
+      "symbol": "chao_growtree_leaf_shadow_depth_base_3!.rodata:0x86a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86A8"
+    },
+    {
+      "symbol": "chao_growtree_fruit_draw_sway_gain!.rodata:0x86b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86B8"
+    },
+    {
+      "symbol": "chao_growtree_touch_radians_to_angle_units!.rodata:0x86c8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_lbl_60_rodata_86C8"
+    },
+    {
+      "symbol": "chao_growtree_thirsty_sapling_growth_step!.rodata:0x86c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86C0"
+    },
+    {
+      "symbol": "chao_growtree_watered_sapling_growth_step!.rodata:0x86bc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86BC"
+    },
+    {
+      "symbol": "chao_growtree_roll_gain_and_leaf_width_cap!.rodata:0x86c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86C4"
+    }
+  ]
+}

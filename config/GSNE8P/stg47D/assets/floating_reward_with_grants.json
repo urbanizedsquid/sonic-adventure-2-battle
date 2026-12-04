@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardPolygons!.data:0x9dedc",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_short_pyramid_2p_floating_reward_model_signed_short_values"
+    },
+    {
+      "symbol": "FloatingRewardVertices!.data:0x9e2b0",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_short_pyramid_2p_floating_reward_model_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_platform_z_geometry_materials_1!.data:0x17360",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_platform_z_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_platform_z_geometry_materials_2!.data:0x173b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_platform_z_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_platform_z_points!.data:0x16d10",
+      "format": "asset:NJS_POINT3:74",
+      "name": "ASSET_eggman_tails_platform_z_points"
+    },
+    {
+      "symbol": "eggman_tails_platform_z_textures!.data:0x171b0",
+      "format": "asset:NJS_TEX:92",
+      "name": "ASSET_eggman_tails_platform_z_textures"
+    },
+    {
+      "symbol": "eggman_tails_vertical_platform_geometry_object_1_model_vertex_arrays_2_components!.data:0x17088",
+      "format": "asset:Uint32:74",
+      "name": "ASSET_eggman_tails_vertical_platform_geometry_object_1_model_vertex_arrays_2_components"
+    }
+  ]
+}

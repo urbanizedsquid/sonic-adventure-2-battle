@@ -1,0 +1,1941 @@
+#ifdef STAGE_21_SAKU_CHUNK_MODEL_PAIR_BINDINGS
+#include "assets/stg21D/kd_so_mixed_scene_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[8];
+    Uint32 end;
+} CnkDiffuseStream8;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream8[(sizeof(CnkDiffuseStream8) == 140) ? 1 : -1];
+extern char sand_ocean_kd_so_hasira3_label_2[14];
+extern char sand_ocean_kd_so_hasira5_label_2[14];
+extern char sand_ocean_kd_so_kabe2_label_2[12];
+extern NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_1_names[3];
+extern NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_1;
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_1_components[24];
+extern Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_2_components[24];
+extern NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_3_components[36];
+extern GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_materials[2];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_materials[1];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_display_list[32];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_display_list[96];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_display_list[96];
+extern GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1[3];
+extern GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_1;
+extern NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_2_names[3];
+extern NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_2;
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_1_components[24];
+extern Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_2_components[24];
+extern NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_3_components[36];
+extern GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_materials[10];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_materials[2];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_materials[1];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_display_list[32];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_display_list[96];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_display_list[96];
+extern GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2[3];
+extern GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_2;
+extern NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_3_names[3];
+extern NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_3;
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_1_components[24];
+extern Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_2_components[24];
+extern NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_3_components[36];
+extern GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_materials[10];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_materials[2];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_materials[1];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_display_list[32];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_display_list[96];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_display_list[96];
+extern GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3[3];
+extern GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_3;
+extern char sand_ocean_kd_so_other1_label_1[13];
+extern NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_4_names[3];
+extern NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_4;
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_1_components[24];
+extern Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_2_components[24];
+extern NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_3_components[36];
+extern GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_materials[10];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_materials[2];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_materials[1];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_display_list[32];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_display_list[96];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_display_list[96];
+extern GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4[3];
+extern GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_4;
+extern NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_5_names[3];
+extern NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_5;
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_1_components[24];
+extern Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_2_components[24];
+extern NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_3_components[36];
+extern GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_materials[10];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_materials[2];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_materials[1];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_display_list[32];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_display_list[96];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_display_list[96];
+extern GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5[3];
+extern GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_5;
+extern NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_6_names[3];
+extern NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_6;
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_1_components[24];
+extern Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_2_components[24];
+extern NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_3_components[36];
+extern GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays[4];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_materials[10];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_materials[2];
+extern GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_materials[1];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_display_list[32];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_display_list[96];
+extern Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_display_list[96];
+extern GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6[3];
+extern GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_6;
+extern char sand_ocean_kd_so_kage1_label_1[12];
+extern NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_7_names[4];
+extern NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_7;
+extern Sint16 sand_ocean_kd_so_mixed_scene_models_polygons[52];
+extern CnkDiffuseStream8 sand_ocean_kd_so_mixed_scene_models_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_mixed_scene_models_chunk_model;
+extern NJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_ninja_materials_1[1];
+extern Sint16 sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes[1];
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_object_1_model_points[8];
+extern NJS_VECTOR sand_ocean_kd_so_mixed_scene_models_object_1_model_normals[8];
+extern NJS_MODEL sand_ocean_kd_so_mixed_scene_models_object_1_model;
+extern NJS_OBJECT sand_ocean_kd_so_mixed_scene_models_object_1;
+extern NJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_ninja_materials_2[1];
+extern Sint16 sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes[1];
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_object_2_model_points[8];
+extern NJS_VECTOR sand_ocean_kd_so_mixed_scene_models_object_2_model_normals[8];
+extern NJS_MODEL sand_ocean_kd_so_mixed_scene_models_object_2_model;
+extern NJS_OBJECT sand_ocean_kd_so_mixed_scene_models_object_2;
+extern NJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_ninja_materials_3[1];
+extern Sint16 sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes[1];
+extern NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_object_3_model_points[8];
+extern NJS_VECTOR sand_ocean_kd_so_mixed_scene_models_object_3_model_normals[8];
+extern NJS_MODEL sand_ocean_kd_so_mixed_scene_models_object_3_model;
+extern NJS_OBJECT sand_ocean_kd_so_mixed_scene_models_object_3;
+
+char sand_ocean_kd_so_hasira3_label_2[14] __attribute__((aligned(4))) = "kd_so_hasira3";
+
+char sand_ocean_kd_so_hasira5_label_2[14] __attribute__((aligned(4))) = "kd_so_hasira5";
+
+char sand_ocean_kd_so_kabe2_label_2[12] __attribute__((aligned(4))) = "kd_so_kabe2";
+
+NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_1_names[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_1_names.inc"
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_1_names_fields_0(sand_ocean_kd_so_hasira3_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_1_names_fields_1(sand_ocean_kd_so_hasira5_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_1_names_fields_2(sand_ocean_kd_so_kabe2_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_1 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_1.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_list_1_fields_0(sand_ocean_kd_so_mixed_scene_models_texture_list_1_names)
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/kd_so_mixed_scene_models_geometry_model_1_vertex_arrays.inc"
+    kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_1_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_2_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_materials[10] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_materials[2] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_materials[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_materials
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_display_list
+};
+
+GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1.inc"
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_fields_1(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_fields_2(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_1 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_model_1.inc"
+    sand_ocean_kd_so_mixed_scene_models_geometry_model_1_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays, NULL, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1, NULL)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_2_names[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_2_names.inc"
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_2_names_fields_0(sand_ocean_kd_so_hasira3_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_2_names_fields_1(sand_ocean_kd_so_hasira5_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_2_names_fields_2(sand_ocean_kd_so_kabe2_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_2 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_2.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_list_2_fields_0(sand_ocean_kd_so_mixed_scene_models_texture_list_2_names)
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/kd_so_mixed_scene_models_geometry_model_2_vertex_arrays.inc"
+    kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_1_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_2_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_materials[10] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_materials[2] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_materials[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_materials
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_display_list
+};
+
+GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2.inc"
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_fields_1(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_fields_2(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_2 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_model_2.inc"
+    sand_ocean_kd_so_mixed_scene_models_geometry_model_2_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays, NULL, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2, NULL)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_3_names[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_3_names.inc"
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_3_names_fields_0(sand_ocean_kd_so_hasira3_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_3_names_fields_1(sand_ocean_kd_so_hasira5_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_3_names_fields_2(sand_ocean_kd_so_kabe2_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_3 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_3.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_list_3_fields_0(sand_ocean_kd_so_mixed_scene_models_texture_list_3_names)
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/kd_so_mixed_scene_models_geometry_model_3_vertex_arrays.inc"
+    kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_1_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_2_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_materials[10] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_materials[2] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_materials[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_materials
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_display_list
+};
+
+GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3.inc"
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_fields_1(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_fields_2(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_3 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_model_3.inc"
+    sand_ocean_kd_so_mixed_scene_models_geometry_model_3_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays, NULL, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3, NULL)
+};
+
+char sand_ocean_kd_so_other1_label_1[13] __attribute__((aligned(4))) = "kd_so_other1";
+
+NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_4_names[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_4_names.inc"
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_4_names_fields_0(sand_ocean_kd_so_hasira5_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_4_names_fields_1(sand_ocean_kd_so_kabe2_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_4_names_fields_2(sand_ocean_kd_so_other1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_4 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_4.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_list_4_fields_0(sand_ocean_kd_so_mixed_scene_models_texture_list_4_names)
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/kd_so_mixed_scene_models_geometry_model_4_vertex_arrays.inc"
+    kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_1_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_2_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_materials[10] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_materials[2] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_materials[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_materials
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_display_list
+};
+
+GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4.inc"
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_fields_1(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_fields_2(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_4 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_model_4.inc"
+    sand_ocean_kd_so_mixed_scene_models_geometry_model_4_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays, NULL, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4, NULL)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_5_names[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_5_names.inc"
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_5_names_fields_0(sand_ocean_kd_so_hasira5_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_5_names_fields_1(sand_ocean_kd_so_kabe2_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_5_names_fields_2(sand_ocean_kd_so_other1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_5 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_5.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_list_5_fields_0(sand_ocean_kd_so_mixed_scene_models_texture_list_5_names)
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/kd_so_mixed_scene_models_geometry_model_5_vertex_arrays.inc"
+    kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_1_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_2_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_materials[10] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_materials[2] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_materials[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_materials
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_display_list
+};
+
+GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5.inc"
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_fields_1(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_fields_2(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_5 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_model_5.inc"
+    sand_ocean_kd_so_mixed_scene_models_geometry_model_5_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays, NULL, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5, NULL)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_6_names[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_6_names.inc"
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_6_names_fields_0(sand_ocean_kd_so_hasira5_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_6_names_fields_1(sand_ocean_kd_so_kabe2_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_6_names_fields_2(sand_ocean_kd_so_other1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_6 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_6.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_list_6_fields_0(sand_ocean_kd_so_mixed_scene_models_texture_list_6_names)
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_1_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_1_components
+};
+
+Uint32 sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_2_components[24] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_2_components
+};
+
+NJS_TEX sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_3_components[36] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_3_components
+};
+
+GJS_ARRAY sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays[4] = {
+#include "assets/stg21D/sand_ocean/kd_so_mixed_scene_models_geometry_model_6_vertex_arrays.inc"
+    kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_1_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_2_components, sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_materials[10] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_materials[2] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_materials
+};
+
+GJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_materials[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_materials
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_display_list
+};
+
+Uint8 sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_display_list
+};
+
+GJS_MESHSET sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6[3] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6.inc"
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_fields_1(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_display_list) },
+    { sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_fields_2(sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_materials, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_display_list) },
+};
+
+GJS_MODEL sand_ocean_kd_so_mixed_scene_models_geometry_model_6 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_geometry_model_6.inc"
+    sand_ocean_kd_so_mixed_scene_models_geometry_model_6_fields_0(sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays, NULL, sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6, NULL)
+};
+
+char sand_ocean_kd_so_kage1_label_1[12] __attribute__((aligned(4))) = "kd_so_kage1";
+
+NJS_TEXNAME sand_ocean_kd_so_mixed_scene_models_texture_list_7_names[4] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_7_names.inc"
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_7_names_fields_0(sand_ocean_kd_so_hasira3_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_7_names_fields_1(sand_ocean_kd_so_hasira5_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_7_names_fields_2(sand_ocean_kd_so_kabe2_label_2) },
+    { sand_ocean_kd_so_mixed_scene_models_texture_list_7_names_fields_3(sand_ocean_kd_so_kage1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_mixed_scene_models_texture_list_7 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_list_7.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_list_7_fields_0(sand_ocean_kd_so_mixed_scene_models_texture_list_7_names)
+};
+
+Sint16 sand_ocean_kd_so_mixed_scene_models_polygons[52] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_mixed_scene_models_vertices = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_mixed_scene_models_chunk_model = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_chunk_model.inc"
+    sand_ocean_kd_so_mixed_scene_models_chunk_model_fields_0((Sint32*)&sand_ocean_kd_so_mixed_scene_models_vertices, sand_ocean_kd_so_mixed_scene_models_polygons)
+};
+
+NJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_ninja_materials_1[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_ninja_materials_1
+};
+
+Sint16 sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes_1_indices[16] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes.inc"
+    { sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes_fields_0(sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_object_1_model_points[8] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_1_model_points
+};
+
+NJS_VECTOR sand_ocean_kd_so_mixed_scene_models_object_1_model_normals[8] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_1_model_normals
+};
+
+NJS_MODEL sand_ocean_kd_so_mixed_scene_models_object_1_model = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_1_model.inc"
+    sand_ocean_kd_so_mixed_scene_models_object_1_model_fields_0(sand_ocean_kd_so_mixed_scene_models_object_1_model_points, sand_ocean_kd_so_mixed_scene_models_object_1_model_normals, (NJS_MESHSET*)&sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes, sand_ocean_kd_so_mixed_scene_models_ninja_materials_1)
+};
+
+NJS_OBJECT sand_ocean_kd_so_mixed_scene_models_object_1 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_1.inc"
+    sand_ocean_kd_so_mixed_scene_models_object_1_fields_0(&sand_ocean_kd_so_mixed_scene_models_object_1_model, NULL, NULL)
+};
+
+NJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_ninja_materials_2[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_ninja_materials_2
+};
+
+Sint16 sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes_1_indices[16] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes.inc"
+    { sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes_fields_0(sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_object_2_model_points[8] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_2_model_points
+};
+
+NJS_VECTOR sand_ocean_kd_so_mixed_scene_models_object_2_model_normals[8] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_2_model_normals
+};
+
+NJS_MODEL sand_ocean_kd_so_mixed_scene_models_object_2_model = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_2_model.inc"
+    sand_ocean_kd_so_mixed_scene_models_object_2_model_fields_0(sand_ocean_kd_so_mixed_scene_models_object_2_model_points, sand_ocean_kd_so_mixed_scene_models_object_2_model_normals, (NJS_MESHSET*)&sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes, sand_ocean_kd_so_mixed_scene_models_ninja_materials_2)
+};
+
+NJS_OBJECT sand_ocean_kd_so_mixed_scene_models_object_2 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_2.inc"
+    sand_ocean_kd_so_mixed_scene_models_object_2_fields_0(&sand_ocean_kd_so_mixed_scene_models_object_2_model, NULL, NULL)
+};
+
+NJS_MATERIAL sand_ocean_kd_so_mixed_scene_models_ninja_materials_3[1] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_ninja_materials_3
+};
+
+Sint16 sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes_1_indices[16] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes.inc"
+    { sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes_fields_0(sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 sand_ocean_kd_so_mixed_scene_models_object_3_model_points[8] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_3_model_points
+};
+
+NJS_VECTOR sand_ocean_kd_so_mixed_scene_models_object_3_model_normals[8] = {
+ASSET_sand_ocean_kd_so_mixed_scene_models_object_3_model_normals
+};
+
+NJS_MODEL sand_ocean_kd_so_mixed_scene_models_object_3_model = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_3_model.inc"
+    sand_ocean_kd_so_mixed_scene_models_object_3_model_fields_0(sand_ocean_kd_so_mixed_scene_models_object_3_model_points, sand_ocean_kd_so_mixed_scene_models_object_3_model_normals, (NJS_MESHSET*)&sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes, sand_ocean_kd_so_mixed_scene_models_ninja_materials_3)
+};
+
+NJS_OBJECT sand_ocean_kd_so_mixed_scene_models_object_3 = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_object_3.inc"
+    sand_ocean_kd_so_mixed_scene_models_object_3_fields_0(&sand_ocean_kd_so_mixed_scene_models_object_3_model, NULL, NULL)
+};
+
+GJS_MODEL *const sand_ocean_oscillating_platform_surfaces[6] = {
+    &sand_ocean_kd_so_mixed_scene_models_geometry_model_4, &sand_ocean_kd_so_mixed_scene_models_geometry_model_5, &sand_ocean_kd_so_mixed_scene_models_geometry_model_6,
+    &sand_ocean_kd_so_mixed_scene_models_geometry_model_1, &sand_ocean_kd_so_mixed_scene_models_geometry_model_2, &sand_ocean_kd_so_mixed_scene_models_geometry_model_3,
+};
+
+NJS_TEXLIST *sand_ocean_kd_so_mixed_scene_models_texture_lists[8] = {
+#include "assets/stg21D/sand_ocean_kd_so_mixed_scene_models_texture_lists.inc"
+    sand_ocean_kd_so_mixed_scene_models_texture_lists_fields_0(&sand_ocean_kd_so_mixed_scene_models_texture_list_4, &sand_ocean_kd_so_mixed_scene_models_texture_list_5, &sand_ocean_kd_so_mixed_scene_models_texture_list_6, &sand_ocean_kd_so_mixed_scene_models_texture_list_1, &sand_ocean_kd_so_mixed_scene_models_texture_list_2, &sand_ocean_kd_so_mixed_scene_models_texture_list_3, &sand_ocean_kd_so_mixed_scene_models_texture_list_7),
+};
+
+NJS_OBJECT *sand_ocean_kd_so_mixed_scene_models_objects[6] = {
+    &sand_ocean_kd_so_mixed_scene_models_object_1, &sand_ocean_kd_so_mixed_scene_models_object_2, &sand_ocean_kd_so_mixed_scene_models_object_3,
+    &sand_ocean_kd_so_mixed_scene_models_object_1, &sand_ocean_kd_so_mixed_scene_models_object_2, &sand_ocean_kd_so_mixed_scene_models_object_3,
+};
+
+#include "assets/stg21D/kd_so_bakuha_models.inc"
+
+
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream8[(sizeof(CnkDiffuseStream8) == 140) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream4[(sizeof(CnkDiffuseStream4) == 76) ? 1 : -1];
+extern char sand_ocean_kd_so_hasira1_label_2[14];
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_1_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_1;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_1_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_1_vertices;
+extern char sand_ocean_kd_so_hasira1_label_2[14];
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_1;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_2_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_2;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_2_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_2_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_2;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_3_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_3;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_3_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_3_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_3;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_4_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_4;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_4_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_4_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_4;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_5_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_5;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_5_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_5_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_5;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_6_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_6;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_6_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_6_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_6;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_7_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_7;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_7_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_7_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_7;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_8_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_8;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_8_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_8_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_8;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_9_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_9;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_9_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_9_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_9;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_10_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_10;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_10_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_10_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_10;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_11_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_11;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_11_polygons[44];
+extern CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_11_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_11;
+extern char sand_ocean_kd_so_bakuha1_label_1[14];
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_12_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_12;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_12_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_12_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_12;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_13_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_13;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_13_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_13_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_13;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_14_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_14;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_14_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_14_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_14;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_15_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_15;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_15_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_15_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_15;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_16_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_16;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_16_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_16_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_16;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_17_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_17;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_17_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_17_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_17;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_18_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_18;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_18_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_18_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_18;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_19_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_19;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_19_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_19_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_19;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_20_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_20;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_20_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_20_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_20;
+extern NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_21_names[1];
+extern NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_21;
+extern Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_21_polygons[26];
+extern CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_21_vertices;
+extern NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_21;
+
+char sand_ocean_kd_so_hasira1_label_2[14] __attribute__((aligned(4))) = "kd_so_hasira1";
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_1_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_1_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_1_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_1 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_1.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_1_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_1_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_1_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_1_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_1_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_1_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_1 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_1.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_1_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_1_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_1_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_2_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_2_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_2_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_2 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_2.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_2_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_2_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_2_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_2_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_2_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_2 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_2.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_2_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_2_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_2_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_3_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_3_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_3_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_3 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_3.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_3_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_3_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_3_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_3_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_3_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_3_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_3 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_3.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_3_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_3_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_3_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_4_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_4_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_4_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_4 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_4.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_4_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_4_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_4_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_4_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_4_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_4_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_4 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_4.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_4_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_4_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_4_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_5_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_5_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_5_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_5 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_5.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_5_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_5_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_5_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_5_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_5_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_5_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_5 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_5.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_5_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_5_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_5_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_6_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_6_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_6_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_6 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_6.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_6_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_6_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_6_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_6_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_6_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_6_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_6 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_6.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_6_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_6_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_6_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_7_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_7_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_7_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_7 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_7.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_7_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_7_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_7_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_7_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_7_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_7_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_7 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_7.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_7_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_7_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_7_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_8_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_8_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_8_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_8 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_8.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_8_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_8_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_8_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_8_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_8_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_8_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_8 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_8.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_8_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_8_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_8_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_9_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_9_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_9_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_9 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_9.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_9_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_9_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_9_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_9_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_9_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_9_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_9 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_9.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_9_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_9_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_9_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_10_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_10_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_10_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_10 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_10.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_10_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_10_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_10_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_10_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_10_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_10_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_10 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_10.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_10_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_10_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_10_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_11_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_11_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_11_names_fields_0(sand_ocean_kd_so_hasira1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_11 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_11.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_11_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_11_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_11_polygons[44] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_11_polygons
+};
+
+CnkDiffuseStream8 sand_ocean_kd_so_bakuha_models_chunk_model_11_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_11_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_11 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_11.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_11_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_11_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_11_polygons)
+};
+
+char sand_ocean_kd_so_bakuha1_label_1[14] __attribute__((aligned(4))) = "kd_so_bakuha1";
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_12_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_12_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_12_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_12 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_12.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_12_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_12_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_12_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_12_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_12_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_12_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_12 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_12.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_12_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_12_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_12_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_13_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_13_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_13_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_13 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_13.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_13_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_13_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_13_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_13_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_13_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_13_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_13 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_13.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_13_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_13_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_13_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_14_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_14_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_14_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_14 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_14.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_14_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_14_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_14_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_14_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_14_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_14_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_14 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_14.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_14_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_14_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_14_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_15_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_15_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_15_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_15 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_15.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_15_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_15_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_15_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_15_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_15_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_15_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_15 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_15.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_15_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_15_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_15_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_16_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_16_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_16_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_16 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_16.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_16_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_16_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_16_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_16_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_16_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_16_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_16 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_16.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_16_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_16_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_16_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_17_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_17_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_17_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_17 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_17.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_17_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_17_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_17_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_17_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_17_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_17_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_17 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_17.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_17_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_17_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_17_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_18_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_18_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_18_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_18 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_18.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_18_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_18_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_18_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_18_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_18_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_18_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_18 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_18.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_18_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_18_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_18_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_19_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_19_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_19_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_19 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_19.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_19_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_19_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_19_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_19_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_19_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_19_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_19 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_19.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_19_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_19_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_19_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_20_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_20_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_20_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_20 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_20.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_20_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_20_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_20_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_20_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_20_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_20_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_20 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_20.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_20_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_20_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_20_polygons)
+};
+
+NJS_TEXNAME sand_ocean_kd_so_bakuha_models_texture_list_21_names[1] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_21_names.inc"
+    { sand_ocean_kd_so_bakuha_models_texture_list_21_names_fields_0(sand_ocean_kd_so_bakuha1_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_kd_so_bakuha_models_texture_list_21 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_list_21.inc"
+    sand_ocean_kd_so_bakuha_models_texture_list_21_fields_0(sand_ocean_kd_so_bakuha_models_texture_list_21_names)
+};
+
+Sint16 sand_ocean_kd_so_bakuha_models_chunk_model_21_polygons[26] = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_21_polygons
+};
+
+CnkDiffuseStream4 sand_ocean_kd_so_bakuha_models_chunk_model_21_vertices = {
+ASSET_sand_ocean_kd_so_bakuha_models_chunk_model_21_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_kd_so_bakuha_models_chunk_model_21 = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_chunk_model_21.inc"
+    sand_ocean_kd_so_bakuha_models_chunk_model_21_fields_0((Sint32*)&sand_ocean_kd_so_bakuha_models_chunk_model_21_vertices, sand_ocean_kd_so_bakuha_models_chunk_model_21_polygons)
+};
+
+NJS_CNK_MODEL *sand_ocean_kd_so_bakuha_models_chunk_model_table_1[11] = {
+    &sand_ocean_kd_so_bakuha_models_chunk_model_1, &sand_ocean_kd_so_bakuha_models_chunk_model_2, &sand_ocean_kd_so_bakuha_models_chunk_model_3,
+    &sand_ocean_kd_so_bakuha_models_chunk_model_4, &sand_ocean_kd_so_bakuha_models_chunk_model_5, &sand_ocean_kd_so_bakuha_models_chunk_model_6,
+    &sand_ocean_kd_so_bakuha_models_chunk_model_7, &sand_ocean_kd_so_bakuha_models_chunk_model_8, &sand_ocean_kd_so_bakuha_models_chunk_model_9,
+    &sand_ocean_kd_so_bakuha_models_chunk_model_10, &sand_ocean_kd_so_bakuha_models_chunk_model_11,
+};
+
+NJS_TEXLIST *sand_ocean_kd_so_bakuha_models_texture_lists_1[12] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_lists_1.inc"
+    sand_ocean_kd_so_bakuha_models_texture_lists_1_fields_0(&sand_ocean_kd_so_bakuha_models_texture_list_1, &sand_ocean_kd_so_bakuha_models_texture_list_2, &sand_ocean_kd_so_bakuha_models_texture_list_3, &sand_ocean_kd_so_bakuha_models_texture_list_4, &sand_ocean_kd_so_bakuha_models_texture_list_5, &sand_ocean_kd_so_bakuha_models_texture_list_6, &sand_ocean_kd_so_bakuha_models_texture_list_7, &sand_ocean_kd_so_bakuha_models_texture_list_8, &sand_ocean_kd_so_bakuha_models_texture_list_9, &sand_ocean_kd_so_bakuha_models_texture_list_10, &sand_ocean_kd_so_bakuha_models_texture_list_11),
+};
+
+NJS_CNK_MODEL *sand_ocean_kd_so_bakuha_models_chunk_model_table_2[10] = {
+    &sand_ocean_kd_so_bakuha_models_chunk_model_12, &sand_ocean_kd_so_bakuha_models_chunk_model_13, &sand_ocean_kd_so_bakuha_models_chunk_model_14,
+    &sand_ocean_kd_so_bakuha_models_chunk_model_15, &sand_ocean_kd_so_bakuha_models_chunk_model_16, &sand_ocean_kd_so_bakuha_models_chunk_model_17,
+    &sand_ocean_kd_so_bakuha_models_chunk_model_18, &sand_ocean_kd_so_bakuha_models_chunk_model_19, &sand_ocean_kd_so_bakuha_models_chunk_model_20,
+    &sand_ocean_kd_so_bakuha_models_chunk_model_21,
+};
+
+NJS_TEXLIST *sand_ocean_kd_so_bakuha_models_texture_lists_2[13] = {
+#include "assets/stg21D/sand_ocean_kd_so_bakuha_models_texture_lists_2.inc"
+    sand_ocean_kd_so_bakuha_models_texture_lists_2_fields_0(&sand_ocean_kd_so_bakuha_models_texture_list_12, &sand_ocean_kd_so_bakuha_models_texture_list_13, &sand_ocean_kd_so_bakuha_models_texture_list_14, &sand_ocean_kd_so_bakuha_models_texture_list_15, &sand_ocean_kd_so_bakuha_models_texture_list_16, &sand_ocean_kd_so_bakuha_models_texture_list_17, &sand_ocean_kd_so_bakuha_models_texture_list_18, &sand_ocean_kd_so_bakuha_models_texture_list_19, &sand_ocean_kd_so_bakuha_models_texture_list_20, &sand_ocean_kd_so_bakuha_models_texture_list_21),
+};
+
+#include "assets/stg21D/asiba_diffuse_models_polygon_streams.inc"
+
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[28];
+    Uint32 end;
+} CnkDiffuseStream28;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[127];
+    Uint32 end;
+} CnkDiffuseStream127;
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream28[(sizeof(CnkDiffuseStream28) == 460) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream127[(sizeof(CnkDiffuseStream127) == 2044) ? 1 : -1];
+extern char sand_ocean_kd_so_asiba1_label[13];
+extern char sand_ocean_kd_so_asiba3_label[13];
+extern NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_1_names[2];
+extern NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_1;
+extern Sint16 sand_ocean_asiba_diffuse_models_chunk_model_1_polygons[166];
+extern CnkDiffuseStream28 sand_ocean_asiba_diffuse_models_chunk_model_1_vertices;
+extern NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_1;
+extern char sand_ocean_kd_so_asiba2_label[13];
+extern char sand_ocean_kd_so_asiba4_label[13];
+extern NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_2_names[3];
+extern NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_2;
+extern Sint16 sand_ocean_asiba_diffuse_models_chunk_model_2_polygons[492];
+extern CnkDiffuseStream127 sand_ocean_asiba_diffuse_models_chunk_model_2_vertices;
+extern NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_2;
+
+char sand_ocean_kd_so_asiba1_label[13] __attribute__((aligned(4))) = "kd_so_asiba1";
+
+char sand_ocean_kd_so_asiba3_label[13] __attribute__((aligned(4))) = "kd_so_asiba3";
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_1_names[2] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_1_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_1_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+    { sand_ocean_asiba_diffuse_models_texture_list_1_names_fields_1(sand_ocean_kd_so_asiba3_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_1 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_1.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_1_fields_0(sand_ocean_asiba_diffuse_models_texture_list_1_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_1_polygons[166] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_1_polygons
+};
+
+CnkDiffuseStream28 sand_ocean_asiba_diffuse_models_chunk_model_1_vertices = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_1_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_1 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_1.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_1_fields_0((Sint32*)&sand_ocean_asiba_diffuse_models_chunk_model_1_vertices, sand_ocean_asiba_diffuse_models_chunk_model_1_polygons)
+};
+
+char sand_ocean_kd_so_asiba2_label[13] __attribute__((aligned(4))) = "kd_so_asiba2";
+
+char sand_ocean_kd_so_asiba4_label[13] __attribute__((aligned(4))) = "kd_so_asiba4";
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_2_names[3] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_2_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_2_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+    { sand_ocean_asiba_diffuse_models_texture_list_2_names_fields_1(sand_ocean_kd_so_asiba2_label) },
+    { sand_ocean_asiba_diffuse_models_texture_list_2_names_fields_2(sand_ocean_kd_so_asiba4_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_2 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_2.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_2_fields_0(sand_ocean_asiba_diffuse_models_texture_list_2_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_2_polygons[492] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_2_polygons
+};
+
+CnkDiffuseStream127 sand_ocean_asiba_diffuse_models_chunk_model_2_vertices = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_2_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_2 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_2.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_2_fields_0((Sint32*)&sand_ocean_asiba_diffuse_models_chunk_model_2_vertices, sand_ocean_asiba_diffuse_models_chunk_model_2_polygons)
+};
+
+#include "OBJECT/ef_crash3D.h"
+
+size_assert(NJS_CNK_MODEL, 24);
+size_assert(NJS_TEXNAME, 12);
+size_assert(NJS_TEXLIST, 8);
+
+extern char sand_ocean_kd_so_asiba1_label[13];
+extern char sand_ocean_kd_so_asiba3_label[13];
+extern char sand_ocean_kd_so_asiba2_label[13];
+extern char sand_ocean_kd_so_asiba4_label[13];
+
+size_assert(CnkDiffuseStream4, 76);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[7];
+    Uint32 end;
+} CnkDiffuseStream7;
+size_assert(CnkDiffuseStream7, 124);
+
+size_assert(CnkDiffuseStream8, 140);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[10];
+    Uint32 end;
+} CnkDiffuseStream10;
+size_assert(CnkDiffuseStream10, 172);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[16];
+    Uint32 end;
+} CnkDiffuseStream16;
+size_assert(CnkDiffuseStream16, 268);
+
+size_assert(CnkDiffuseStream28, 460);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[128];
+    Uint32 end;
+} CnkDiffuseStream128;
+size_assert(CnkDiffuseStream128, 2060);
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_3_names[2] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_3_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_3_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+    { sand_ocean_asiba_diffuse_models_texture_list_3_names_fields_1(sand_ocean_kd_so_asiba3_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_3 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_3.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_3_fields_0(sand_ocean_asiba_diffuse_models_texture_list_3_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_3_polygon_list[166] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_3_polygon_list
+};
+
+CnkDiffuseStream28 sand_ocean_asiba_diffuse_models_vertex_list_1 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_1
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_3 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_3.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_3_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_1, sand_ocean_asiba_diffuse_models_chunk_model_3_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_4_names[3] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_4_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_4_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+    { sand_ocean_asiba_diffuse_models_texture_list_4_names_fields_1(sand_ocean_kd_so_asiba2_label) },
+    { sand_ocean_asiba_diffuse_models_texture_list_4_names_fields_2(sand_ocean_kd_so_asiba4_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_4 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_4.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_4_fields_0(sand_ocean_asiba_diffuse_models_texture_list_4_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_4_polygon_list[500] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_4_polygon_list
+};
+
+CnkDiffuseStream128 sand_ocean_asiba_diffuse_models_vertex_list_2 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_2
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_4 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_4.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_4_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_2, sand_ocean_asiba_diffuse_models_chunk_model_4_polygon_list)
+};
+
+char sand_ocean_kd_so_kage3_label_1[12] __attribute__((aligned(4))) = "kd_so_kage3";
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_5_names[1] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_5_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_5_names_fields_0(sand_ocean_kd_so_kage3_label_1) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_5 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_5.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_5_fields_0(sand_ocean_asiba_diffuse_models_texture_list_5_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_5_polygon_list[26] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_5_polygon_list
+};
+
+CnkDiffuseStream4 sand_ocean_asiba_diffuse_models_vertex_list_3 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_3
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_5 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_5.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_5_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_3, sand_ocean_asiba_diffuse_models_chunk_model_5_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_6_names[1] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_6_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_6_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_6 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_6.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_6_fields_0(sand_ocean_asiba_diffuse_models_texture_list_6_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_6_polygon_list[94] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_6_polygon_list
+};
+
+CnkDiffuseStream16 sand_ocean_asiba_diffuse_models_vertex_list_4 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_4
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_6 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_6.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_6_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_4, sand_ocean_asiba_diffuse_models_chunk_model_6_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_7_names[2] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_7_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_7_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+    { sand_ocean_asiba_diffuse_models_texture_list_7_names_fields_1(sand_ocean_kd_so_asiba3_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_7 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_7.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_7_fields_0(sand_ocean_asiba_diffuse_models_texture_list_7_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_7_polygon_list[50] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_7_polygon_list
+};
+
+CnkDiffuseStream10 sand_ocean_asiba_diffuse_models_vertex_list_5 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_5
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_7 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_7.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_7_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_5, sand_ocean_asiba_diffuse_models_chunk_model_7_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_8_names[1] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_8_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_8_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_8 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_8.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_8_fields_0(sand_ocean_asiba_diffuse_models_texture_list_8_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_8_polygon_list[36] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_8_polygon_list
+};
+
+CnkDiffuseStream7 sand_ocean_asiba_diffuse_models_vertex_list_6 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_6
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_8 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_8.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_8_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_6, sand_ocean_asiba_diffuse_models_chunk_model_8_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_9_names[1] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_9_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_9_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_9 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_9.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_9_fields_0(sand_ocean_asiba_diffuse_models_texture_list_9_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_9_polygon_list[46] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_9_polygon_list
+};
+
+CnkDiffuseStream8 sand_ocean_asiba_diffuse_models_vertex_list_7 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_7
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_9 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_9.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_9_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_7, sand_ocean_asiba_diffuse_models_chunk_model_9_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_10_names[1] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_10_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_10_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_10 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_10.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_10_fields_0(sand_ocean_asiba_diffuse_models_texture_list_10_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_10_polygon_list[42] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_10_polygon_list
+};
+
+CnkDiffuseStream7 sand_ocean_asiba_diffuse_models_vertex_list_8 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_8
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_10 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_10.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_10_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_8, sand_ocean_asiba_diffuse_models_chunk_model_10_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_11_names[1] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_11_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_11_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_11 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_11.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_11_fields_0(sand_ocean_asiba_diffuse_models_texture_list_11_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_11_polygon_list[38] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_11_polygon_list
+};
+
+CnkDiffuseStream8 sand_ocean_asiba_diffuse_models_vertex_list_9 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_9
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_11 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_11.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_11_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_9, sand_ocean_asiba_diffuse_models_chunk_model_11_polygon_list)
+};
+
+NJS_TEXNAME sand_ocean_asiba_diffuse_models_texture_list_12_names[1] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_12_names.inc"
+    { sand_ocean_asiba_diffuse_models_texture_list_12_names_fields_0(sand_ocean_kd_so_asiba1_label) },
+};
+
+NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_12 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_list_12.inc"
+    sand_ocean_asiba_diffuse_models_texture_list_12_fields_0(sand_ocean_asiba_diffuse_models_texture_list_12_names)
+};
+
+Sint16 sand_ocean_asiba_diffuse_models_chunk_model_12_polygon_list[46] = {
+ASSET_sand_ocean_asiba_diffuse_models_chunk_model_12_polygon_list
+};
+
+CnkDiffuseStream8 sand_ocean_asiba_diffuse_models_vertex_list_10 = {
+ASSET_sand_ocean_asiba_diffuse_models_vertex_list_10
+};
+
+NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_12 = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_chunk_model_12.inc"
+    sand_ocean_asiba_diffuse_models_chunk_model_12_fields_0((Sint32 *)&sand_ocean_asiba_diffuse_models_vertex_list_10, sand_ocean_asiba_diffuse_models_chunk_model_12_polygon_list)
+};
+
+extern NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_1;
+extern NJS_CNK_MODEL sand_ocean_asiba_diffuse_models_chunk_model_2;
+extern NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_1;
+extern NJS_TEXLIST sand_ocean_asiba_diffuse_models_texture_list_2;
+
+NJS_CNK_MODEL *sand_ocean_asiba_diffuse_models_chunk_model_table_1[2] = { &sand_ocean_asiba_diffuse_models_chunk_model_1, &sand_ocean_asiba_diffuse_models_chunk_model_3 };
+NJS_CNK_MODEL *sand_ocean_asiba_diffuse_models_chunk_model_table_2[2] = { &sand_ocean_asiba_diffuse_models_chunk_model_2, &sand_ocean_asiba_diffuse_models_chunk_model_4 };
+NJS_TEXLIST *sand_ocean_asiba_diffuse_models_texture_lists_1[2] = { &sand_ocean_asiba_diffuse_models_texture_list_1, &sand_ocean_asiba_diffuse_models_texture_list_3 };
+NJS_TEXLIST *sand_ocean_asiba_diffuse_models_texture_lists_2[2] = { &sand_ocean_asiba_diffuse_models_texture_list_2, &sand_ocean_asiba_diffuse_models_texture_list_4 };
+
+size_assert(ExplosionPiece_t, 32);
+
+ExplosionPiece_t sand_ocean_asiba_diffuse_models_explosion_pieces[7] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_explosion_pieces.inc"
+sand_ocean_asiba_diffuse_models_explosion_pieces_fields_0(&sand_ocean_asiba_diffuse_models_texture_list_6, &sand_ocean_asiba_diffuse_models_chunk_model_6, &sand_ocean_asiba_diffuse_models_texture_list_7, &sand_ocean_asiba_diffuse_models_chunk_model_7, &sand_ocean_asiba_diffuse_models_texture_list_8, &sand_ocean_asiba_diffuse_models_chunk_model_8, &sand_ocean_asiba_diffuse_models_texture_list_9, &sand_ocean_asiba_diffuse_models_chunk_model_9, &sand_ocean_asiba_diffuse_models_texture_list_10, &sand_ocean_asiba_diffuse_models_chunk_model_10, &sand_ocean_asiba_diffuse_models_texture_list_11, &sand_ocean_asiba_diffuse_models_chunk_model_11, &sand_ocean_asiba_diffuse_models_texture_list_12, &sand_ocean_asiba_diffuse_models_chunk_model_12)
+};
+
+NJS_TEXLIST *sand_ocean_asiba_diffuse_models_texture_lists_3[13] = {
+#include "assets/stg21D/sand_ocean_asiba_diffuse_models_texture_lists_3.inc"
+    sand_ocean_asiba_diffuse_models_texture_lists_3_fields_0(&sand_ocean_asiba_diffuse_models_texture_list_1, &sand_ocean_asiba_diffuse_models_texture_list_3, &sand_ocean_asiba_diffuse_models_texture_list_2, &sand_ocean_asiba_diffuse_models_texture_list_4, &sand_ocean_asiba_diffuse_models_texture_list_5, &sand_ocean_asiba_diffuse_models_texture_list_6, &sand_ocean_asiba_diffuse_models_texture_list_7, &sand_ocean_asiba_diffuse_models_texture_list_8, &sand_ocean_asiba_diffuse_models_texture_list_9, &sand_ocean_asiba_diffuse_models_texture_list_10, &sand_ocean_asiba_diffuse_models_texture_list_11, &sand_ocean_asiba_diffuse_models_texture_list_12),
+};
+
+#include "assets/stg21D/asiba_diffuse_models.inc"
+
+#include "samt/sonic/task/taskexec.h"
+#include "common/model_render_info.h"
+
+CCL_INFO sand_ocean_stage_collision_shapes_1[1] = {
+ASSET_sand_ocean_stage_collision_shapes_1
+};
+
+CCL_INFO sand_ocean_stage_collision_shapes_2[1] = {
+ASSET_sand_ocean_stage_collision_shapes_2
+};
+
+f32 sand_ocean_platform_speed_rebound_factor =
+ASSET_lbl_21_data_42C08
+;
+s32 sand_ocean_o_dai_signed_words_1 = 0xFFE08080u;
+s32 sand_ocean_o_dai_signed_words_2 = 0xFFF0C0C0u;
+s32 sand_ocean_o_dai_signed_words_3 = 0xFFA0A0A0u;
+u32 sand_ocean_o_dai_unsigned_words =
+ASSET_sand_ocean_o_dai_unsigned_words
+;
+f32 sandocean_fence_models_and_collision_float_value =
+ASSET_lbl_21_data_42C1C
+;
+f32 sandocean_fence_models_and_collision_float_value_2 =
+ASSET_lbl_21_data_42C20
+;
+f32 sand_ocean_stacked_layer_update_float_one =
+ASSET_sand_ocean_stacked_layer_update_float_one
+;
+NJS_VECTOR sand_ocean_stage_resources_vectors = {
+ASSET_sand_ocean_stage_resources_vectors
+};
+f32 sand_ocean_stacked_layer_update_position_y_step =
+ASSET_sand_ocean_stacked_layer_update_position_y_step
+;
+f32 sandocean_fence_models_and_collision_float_value_3 =
+ASSET_lbl_21_data_42C38
+;
+s32 sand_ocean_o_dai_signed_words_4 =
+ASSET_sand_ocean_o_dai_signed_words_4
+;
+s32 sand_ocean_o_dai_signed_words_5 =
+ASSET_sand_ocean_o_dai_signed_words_5
+;
+s32 sand_ocean_o_dai_signed_words_6 =
+ASSET_sand_ocean_o_dai_signed_words_6
+;
+s32 sand_ocean_o_dai_signed_words_7 =
+ASSET_sand_ocean_o_dai_signed_words_7
+;
+
+void DaiWaitForDrop(task *tp);
+void DaiLayerFall(task *tp);
+void StackedLayerSettle(task *tp);
+
+task_exec sand_ocean_stage_resources_task_callbacks[3] = { DaiWaitForDrop, DaiLayerFall, StackedLayerSettle };
+f32 sandocean_fence_models_and_collision_float_value_4 =
+ASSET_lbl_21_data_42C58
+;
+s32 sand_ocean_o_dai_signed_words_8 =
+ASSET_sand_ocean_o_dai_signed_words_8
+;
+f32 sandocean_fence_models_and_collision_float_value_5 =
+ASSET_lbl_21_data_42C60
+;
+f32 sandocean_fence_models_and_collision_float_value_6 =
+ASSET_lbl_21_data_42C64
+;
+f32 sandocean_fence_models_and_collision_float_value_7 =
+ASSET_lbl_21_data_42C68
+;
+
+CCL_INFO sand_ocean_stage_collision_shapes_3 = {
+ASSET_sand_ocean_stage_collision_shapes_3
+};
+
+extern NJS_TEXLIST sand_ocean_placement_target_models_texture_list_1;
+extern NJS_TEXLIST sand_ocean_placement_target_models_texture_list_4;
+extern NJS_TEXLIST sand_ocean_placement_target_models_texture_list_3;
+extern NJS_TEXLIST sand_ocean_placement_target_models_texture_list_2;
+
+NJS_TEXLIST *sandocean_fence_models_and_collision_texture_list_pointers[5] ATTRIBUTE_ALIGN(8) = {
+#include "assets/stg21D/sand_ocean_sand_ocean_texture_lists_resource_payload.inc"
+    sand_ocean_sand_ocean_texture_lists_resource_payload_fields_0(&sand_ocean_placement_target_models_texture_list_1, &sand_ocean_placement_target_models_texture_list_4, &sand_ocean_placement_target_models_texture_list_3, &sand_ocean_placement_target_models_texture_list_2),
+};
+ModelRenderInfo sand_ocean_stage_resources_model_render_info = {
+#include "assets/stg21D/sand_ocean_stage_resources_model_render_info.inc"
+    sand_ocean_stage_resources_model_render_info_fields_0(&sand_ocean_placement_target_models_texture_list_1, NULL)
+};
+
+CCL_INFO sand_ocean_stage_collision_shapes_4 = {
+ASSET_sand_ocean_stage_collision_shapes_4
+};
+
+NJS_POINT3 sand_ocean_stage_points_1 = {
+ASSET_sand_ocean_stage_points_1
+};
+f32 sandocean_fence_models_and_collision_float_value_8 =
+ASSET_lbl_21_data_42D00
+;
+f32 sand_ocean_placement_target_projected_depth_limit =
+ASSET_lbl_21_data_42D04
+;
+#endif
+
+#ifdef STAGE_45_SAKU_CHUNK_MODEL_PAIR_BINDINGS
+#define sand_ocean_kd_so_saku1_label_1 stg45_kd_so_saku1_name
+#define sand_ocean_saku_chunk_model_pair_texture_list_1_names sand_ocean_2p_saku_chunk_model_pair_texture_list_1_names
+#define sand_ocean_saku_chunk_model_pair_texture_list_1 sand_ocean_2p_saku_chunk_model_pair_texture_list_1
+#define sand_ocean_saku_chunk_model_pair_polygons_1 sand_ocean_2p_saku_chunk_model_pair_polygons_1
+#define sand_ocean_saku_chunk_model_pair_vertices_1 sand_ocean_2p_saku_chunk_model_pair_vertices_1
+#define sand_ocean_saku_chunk_model_pair_chunk_model_1 sand_ocean_2p_saku_chunk_model_pair_chunk_model_1
+#define sand_ocean_saku_chunk_model_pair_texture_list_2_names sand_ocean_2p_saku_chunk_model_pair_texture_list_2_names
+#define sand_ocean_saku_chunk_model_pair_texture_list_2 sand_ocean_2p_saku_chunk_model_pair_texture_list_2
+#define sand_ocean_saku_chunk_model_pair_polygons_2 sand_ocean_2p_saku_chunk_model_pair_polygons_2
+#define sand_ocean_saku_chunk_model_pair_vertices_2 sand_ocean_2p_saku_chunk_model_pair_vertices_2
+#define sand_ocean_saku_chunk_model_pair_chunk_model_2 sand_ocean_2p_saku_chunk_model_pair_chunk_model_2
+#endif
+
+#include "src/STAGE/shared/assets/scene/fixture_models/saku_chunk_model_pair.inc"
+
+#ifdef STAGE_21_SAKU_CHUNK_MODEL_PAIR_BINDINGS
+
+NJS_CNK_MODEL *shared_saku_chunk_model_pair_runtime_pointer_1[2] = { &sand_ocean_saku_chunk_model_pair_chunk_model_1, &sand_ocean_saku_chunk_model_pair_chunk_model_2 };
+NJS_TEXLIST *shared_saku_chunk_model_pair_runtime_pointer_2[3] = {
+#include "assets/stg21D/shared_saku_chunk_model_pair_runtime_pointer_2.inc"
+    shared_saku_chunk_model_pair_runtime_pointer_2_fields_0(&sand_ocean_saku_chunk_model_pair_texture_list_1, &sand_ocean_saku_chunk_model_pair_texture_list_2),
+};
+
+#include "assets/stg21D/sand_ocean_fence_collision.inc"
+
+
+CCL_INFO shared_sand_ocean_fence_collision_collision_shapes = {
+ASSET_shared_sand_ocean_fence_collision_collision_shapes
+};
+
+#include "assets/stg21D/saku_chunk_model.inc"
+
+
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+
+#include "OBJECT/chunk_geometry.h"
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[487];
+    Uint32 end;
+} CnkDiffuseStream487;
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream487[(sizeof(CnkDiffuseStream487) == 7804) ? 1 : -1];
+extern char sand_ocean_kd_so_saku1_label_2[12];
+extern NJS_TEXNAME sand_ocean_saku_chunk_model_texture_list_names[1];
+extern NJS_TEXLIST sand_ocean_saku_chunk_model_texture_list;
+extern Sint16 sand_ocean_saku_chunk_model_polygons[1726];
+extern CnkDiffuseStream487 sand_ocean_saku_chunk_model_vertices;
+extern NJS_CNK_MODEL sand_ocean_saku_chunk_model;
+
+char sand_ocean_kd_so_saku1_label_2[12] __attribute__((aligned(4))) = "kd_so_saku1";
+
+NJS_TEXNAME sand_ocean_saku_chunk_model_texture_list_names[1] = {
+#include "assets/stg21D/sand_ocean_saku_chunk_model_texture_list_names.inc"
+    { sand_ocean_saku_chunk_model_texture_list_names_fields_0(sand_ocean_kd_so_saku1_label_2) },
+};
+
+NJS_TEXLIST sand_ocean_saku_chunk_model_texture_list = {
+#include "assets/stg21D/sand_ocean_saku_chunk_model_texture_list.inc"
+    sand_ocean_saku_chunk_model_texture_list_fields_0(sand_ocean_saku_chunk_model_texture_list_names)
+};
+
+Sint16 sand_ocean_saku_chunk_model_polygons[1726] = {
+ASSET_sand_ocean_saku_chunk_model_polygons
+};
+
+CnkDiffuseStream487 sand_ocean_saku_chunk_model_vertices = {
+ASSET_sand_ocean_saku_chunk_model_vertices
+};
+
+NJS_CNK_MODEL sand_ocean_saku_chunk_model = {
+#include "assets/stg21D/sand_ocean_saku_chunk_model.inc"
+    sand_ocean_saku_chunk_model_fields_0((Sint32*)&sand_ocean_saku_chunk_model_vertices, sand_ocean_saku_chunk_model_polygons)
+};
+
+NJS_CNK_MODEL *sand_ocean_saku_chunk_model_chunk_model_table[1] = { &sand_ocean_saku_chunk_model };
+NJS_TEXLIST *sand_ocean_saku_chunk_model_texture_lists[2] = {
+#include "assets/stg21D/sand_ocean_saku_chunk_model_texture_lists.inc"
+    sand_ocean_saku_chunk_model_texture_lists_fields_0(&sand_ocean_saku_chunk_model_texture_list),
+};
+
+CCL_INFO sand_ocean_saku_chunk_model_collision_shapes[2] = {
+ASSET_sand_ocean_saku_chunk_model_collision_shapes
+};
+
+char sand_ocean_kd_so_hasira5_label_3[14] __attribute__((aligned(8))) = "kd_so_hasira5";
+#endif
+
+#ifdef STAGE_45_SAKU_CHUNK_MODEL_PAIR_BINDINGS
+
+NJS_CNK_MODEL *sand_ocean_2p_saku_chunk_model_pair_model_table[2] = {
+    &sand_ocean_2p_saku_chunk_model_pair_chunk_model_1, &sand_ocean_2p_saku_chunk_model_pair_chunk_model_2
+};
+
+NJS_TEXLIST *sand_ocean_2p_saku_chunk_model_pair_texture_list_table[3] = {
+#include "assets/stg45D/sand_ocean_2p_saku_chunk_model_pair_texture_list_table.inc"
+    sand_ocean_2p_saku_chunk_model_pair_texture_list_table_fields_0(&sand_ocean_2p_saku_chunk_model_pair_texture_list_1, &sand_ocean_2p_saku_chunk_model_pair_texture_list_2),
+};
+
+#include "assets/stg45D/fence_collision.inc"
+
+#include <samt/core.h>
+#include <samt/sonic/c_colli/ccl_info.h>
+
+CCL_INFO sand_ocean_2p_fence_collision_collision_shapes = {
+ASSET_sand_ocean_2p_fence_collision_collision_shapes
+};
+#endif

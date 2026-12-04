@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdSceneSignedWordValues_01!.data:0x351d4",
+      "format": "asset:int:1",
+      "name": "ASSET_MeteorHerdSceneSignedWordValues_01"
+    },
+    {
+      "symbol": "MeteorHerdSceneSignedWordValues_02!.data:0x351d8",
+      "format": "asset:int:1",
+      "name": "ASSET_MeteorHerdSceneSignedWordValues_02"
+    }
+  ]
+}

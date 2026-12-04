@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_pressure_switch_and_collision_collision_shapes!.data:0x8ee9c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_aquatic_mine_pressure_switch_and_collision_collision_shapes"
+    },
+    {
+      "symbol": "aquatic_mine_pressure_switch_and_collision_unsigned_words_1!.data:0x8ee90",
+      "format": "asset:u32",
+      "name": "ASSET_aquatic_mine_pressure_switch_and_collision_unsigned_words_1"
+    },
+    {
+      "symbol": "aquatic_mine_pressure_switch_and_collision_unsigned_words_2!.data:0x8ee94",
+      "format": "asset:u32",
+      "name": "ASSET_aquatic_mine_pressure_switch_and_collision_unsigned_words_2"
+    },
+    {
+      "symbol": "aquatic_mine_pressure_switch_and_collision_unsigned_words_3!.data:0x8ee98",
+      "format": "asset:u32",
+      "name": "ASSET_aquatic_mine_pressure_switch_and_collision_unsigned_words_3"
+    }
+  ]
+}

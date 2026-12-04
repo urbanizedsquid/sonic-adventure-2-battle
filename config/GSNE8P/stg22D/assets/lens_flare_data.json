@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_lens01_label_2!.data:0xc4ad0",
+      "format": "asset:u8:7",
+      "name": "ASSET_crazy_gadget_lens01_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_lens02_label_2!.data:0xc4ad8",
+      "format": "asset:u8:7",
+      "name": "ASSET_crazy_gadget_lens02_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_lens03_label_2!.data:0xc4ae0",
+      "format": "asset:u8:7",
+      "name": "ASSET_crazy_gadget_lens03_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_lens04_label_2!.data:0xc4ae8",
+      "format": "asset:u8:7",
+      "name": "ASSET_crazy_gadget_lens04_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_lens05_label_2!.data:0xc4af0",
+      "format": "asset:u8:7",
+      "name": "ASSET_crazy_gadget_lens05_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_lens06_label_2!.data:0xc4af8",
+      "format": "asset:u8:7",
+      "name": "ASSET_crazy_gadget_lens06_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_lens07_label_2!.data:0xc4b00",
+      "format": "asset:u8:7",
+      "name": "ASSET_crazy_gadget_lens07_label_2"
+    },
+    {
+      "symbol": "crazy_gadget_lens_flare_data_texture_animation!.data:0xc4b7c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_crazy_gadget_lens_flare_data_texture_animation"
+    },
+    {
+      "symbol": "crazy_gadget_panlight_text_2!.data:0xc4b08",
+      "format": "asset:u8:9",
+      "name": "ASSET_crazy_gadget_panlight_text_2"
+    },
+    {
+      "symbol": "crazy_gadget_ring_seed_gravity!.data:0xc4d70",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_data_C4D70"
+    },
+    {
+      "symbol": "crazy_gadget_ring_seed_bounce!.data:0xc4d6c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_data_C4D6C"
+    },
+    {
+      "symbol": "crazy_gadget_ring_seed_drag!.data:0xc4d68",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_22_data_C4D68"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0xc4c3c",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "crazy_gadget_ring_seed_color!.data:0xc4d60",
+      "format": "asset:u32:2",
+      "name": "ASSET_crazy_gadget_ring_seed_color"
+    }
+  ]
+}

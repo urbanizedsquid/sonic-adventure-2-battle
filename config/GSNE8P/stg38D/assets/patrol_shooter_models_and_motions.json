@@ -1,0 +1,1259 @@
+{
+  "members": [
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_01_model_polygon_commands!.data:0x1155c8",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_01!.data:0x1156c0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_01"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_02_model_polygon_commands!.data:0x115824",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_02!.data:0x115a04",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_02"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_03_model_polygon_commands!.data:0x115c70",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_03!.data:0x115db8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_03"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_04_model_polygon_commands!.data:0x115f34",
+      "format": "asset:Sint16:288",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_04!.data:0x116174",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_04"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_05_model_polygon_commands!.data:0x1164e8",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_05!.data:0x1165a4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_05"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_06_model_polygon_commands!.data:0x116750",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_06!.data:0x11686c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_06"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_07_model_polygon_commands!.data:0x1169e8",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_07!.data:0x116ae0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_07"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_08_model_polygon_commands!.data:0x116c44",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_08_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_08!.data:0x116e24",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_08"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_09_model_polygon_commands!.data:0x117090",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_09_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_09!.data:0x1171d8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_09"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_10_model_polygon_commands!.data:0x117354",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_10_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_10!.data:0x117540",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_10"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_11_model_polygon_commands!.data:0x117944",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_11_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_11!.data:0x117a54",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_11"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_model_12_polygon_commands!.data:0x117bd0",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_model_12_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_12!.data:0x117dc8",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_12"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_12_model_polygon_commands!.data:0x11810c",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_12_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_13!.data:0x118480",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_13"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_model_14_polygon_commands!.data:0x11892c",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_model_14_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_14!.data:0x118a74",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_14"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_13_model_polygon_commands!.data:0x118c80",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_13_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_15!.data:0x118d78",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_15"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_14_model_polygon_commands!.data:0x118edc",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_14_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_16!.data:0x1190bc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_16"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_15_model_polygon_commands!.data:0x119328",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_15_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_17!.data:0x119470",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_17"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_16_model_polygon_commands!.data:0x1195ec",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_16_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_18!.data:0x119724",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_18"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_17_model_polygon_commands!.data:0x119978",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_17_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_19!.data:0x119ac0",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_19"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_18_model_polygon_commands!.data:0x119d44",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_18_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_20!.data:0x119e60",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_20"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_19_model_polygon_commands!.data:0x119fdc",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_19_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_21!.data:0x11a0d4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_21"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_20_model_polygon_commands!.data:0x11a238",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_20_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_22!.data:0x11a418",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_22"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_21_model_polygon_commands!.data:0x11a684",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_21_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_23!.data:0x11a7cc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_23"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_22_model_polygon_commands!.data:0x11a948",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_22_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_24!.data:0x11ab34",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_24"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_23_model_polygon_commands!.data:0x11af38",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_23_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_25!.data:0x11b048",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_25"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_model_26_polygon_commands!.data:0x11b1c4",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_model_26_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_26!.data:0x11b3bc",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_26"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_24_model_polygon_commands!.data:0x11b700",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_24_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_27!.data:0x11ba74",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_27"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_model_28_polygon_commands!.data:0x11bf20",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_model_28_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_28!.data:0x11c068",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_28"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_25_model_polygon_commands!.data:0x11c274",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_25_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_29!.data:0x11c36c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_29"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_26_model_polygon_commands!.data:0x11c4d0",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_26_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_30!.data:0x11c6b0",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_30"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_27_model_polygon_commands!.data:0x11c91c",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_27_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_31!.data:0x11ca64",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_31"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_28_model_polygon_commands!.data:0x11cbe0",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_28_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_32!.data:0x11cd18",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_32"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_29_model_polygon_commands!.data:0x11cf6c",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_29_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_33!.data:0x11d0b4",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_33"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_30_model_polygon_commands!.data:0x11d338",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_30_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_34!.data:0x11d454",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_34"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_31_model_polygon_commands!.data:0x11d5d0",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_31_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_35!.data:0x11d6c8",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_35"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_32_model_polygon_commands!.data:0x11d82c",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_32_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_36!.data:0x11da0c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_36"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_33_model_polygon_commands!.data:0x11dc78",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_33_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_37!.data:0x11ddc0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_37"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_34_model_polygon_commands!.data:0x11df3c",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_34_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_38!.data:0x11e074",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_38"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_35_model_polygon_commands!.data:0x11e2f8",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_35_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_39!.data:0x11e408",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_39"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_model_40_polygon_commands!.data:0x11e584",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_model_40_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_40!.data:0x11e77c",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_40"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_36_model_polygon_commands!.data:0x11eac0",
+      "format": "asset:Sint16:442",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_36_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_41!.data:0x11ee34",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_41"
+    },
+    {
+      "symbol": "core_knuckles_patrol_shooter_models_and_motions_model_42_polygon_commands!.data:0x11f2e0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_core_knuckles_patrol_shooter_models_and_motions_model_42_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_42!.data:0x11f428",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_vertex_commands_42"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_01!.data:0x11f634",
+      "format": "asset:NJS_MKEY_F:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_01!.data:0x11f714",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_02!.data:0x11f7f4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_02!.data:0x11f864",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_02"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_03!.data:0x11f944",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_04!.data:0x11fa24",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_05!.data:0x11fb04",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_06!.data:0x11fbd4",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_07!.data:0x11fcb4",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_07"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_08!.data:0x11fd94",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_08"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_09!.data:0x11fe74",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_09"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_10!.data:0x11ff54",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_10"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_11!.data:0x120024",
+      "format": "asset:NJS_MKEY_A:14",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_11"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_03!.data:0x1201f0",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_03"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_12!.data:0x120270",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_12"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_13!.data:0x1202f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_13"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_14!.data:0x120370",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_14"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_15!.data:0x1203f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_15"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_16!.data:0x120470",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_16"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_17!.data:0x1204f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_17"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_18!.data:0x120570",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_18"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_19!.data:0x1205f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_19"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_04!.data:0x120670",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_04"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_20!.data:0x1206f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_20"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_21!.data:0x120770",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_21"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_22!.data:0x1207f0",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_22"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_23!.data:0x12095c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_23"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_05!.data:0x1209ec",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_05"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_24!.data:0x120a7c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_24"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_25!.data:0x120b0c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_25"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_26!.data:0x120b9c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_26"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_27!.data:0x120c2c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_27"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_28!.data:0x120cbc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_28"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_29!.data:0x120d4c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_29"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_30!.data:0x120ddc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_30"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_06!.data:0x120e6c",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_06"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_31!.data:0x120efc",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_31"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_32!.data:0x120f8c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_32"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_33!.data:0x12101c",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_33"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_34!.data:0x121198",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_34"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_07!.data:0x1211c8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_07"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_35!.data:0x1211f8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_35"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_36!.data:0x121228",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_36"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_37!.data:0x121258",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_37"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_38!.data:0x121288",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_38"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_39!.data:0x1212b8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_39"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_40!.data:0x1212e8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_40"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_08!.data:0x121404",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_08"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_41!.data:0x1214b4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_41"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_09!.data:0x121564",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_09"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_10!.data:0x121604",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_10"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_42!.data:0x121624",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_42"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_43!.data:0x1216d4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_43"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_44!.data:0x121784",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_44"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_45!.data:0x121834",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_45"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_46!.data:0x1218e4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_46"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_47!.data:0x121994",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_47"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_48!.data:0x121a44",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_48"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_11!.data:0x121af4",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_11"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_12!.data:0x121b94",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_12"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_49!.data:0x121c44",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_49"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_50!.data:0x121cf4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_50"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_51!.data:0x121da4",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_51"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_13!.data:0x121f40",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_13"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_52!.data:0x121f60",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_52"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_14!.data:0x121f80",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_14"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_53!.data:0x121fa0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_53"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_54!.data:0x121fc0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_54"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_55!.data:0x121fe0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_55"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_56!.data:0x122000",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_56"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_57!.data:0x122020",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_57"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_58!.data:0x122040",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_58"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_59!.data:0x122060",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_59"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_15!.data:0x122080",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_15"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_60!.data:0x1220a0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_60"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_61!.data:0x1220c0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_61"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_62!.data:0x1220e0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_62"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_16!.data:0x1221ec",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_16"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_63!.data:0x12223c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_63"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_17!.data:0x12228c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_17"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_18!.data:0x1222dc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_18"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_64!.data:0x1222fc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_64"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_65!.data:0x12234c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_65"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_66!.data:0x12239c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_66"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_67!.data:0x1223ec",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_67"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_68!.data:0x12243c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_68"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_69!.data:0x12248c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_69"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_70!.data:0x1224dc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_70"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_71!.data:0x12252c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_71"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_72!.data:0x12257c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_72"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_73!.data:0x1225cc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_73"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_19!.data:0x122708",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_19"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_74!.data:0x122748",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_74"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_20!.data:0x122788",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_20"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_75!.data:0x1227c8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_75"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_76!.data:0x122808",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_76"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_77!.data:0x122848",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_77"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_78!.data:0x122888",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_78"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_79!.data:0x1228c8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_79"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_80!.data:0x122908",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_80"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_81!.data:0x122948",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_81"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_82!.data:0x122988",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_82"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_83!.data:0x1229c8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_83"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_84!.data:0x122a08",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_84"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_21!.data:0x122b34",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_21"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_85!.data:0x122bb4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_85"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_22!.data:0x122c34",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_22"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_86!.data:0x122c54",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_86"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_87!.data:0x122cd4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_87"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_88!.data:0x122d54",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_88"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_89!.data:0x122dd4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_89"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_90!.data:0x122e54",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_90"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_91!.data:0x122ed4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_91"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_92!.data:0x122f54",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_92"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_93!.data:0x122fd4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_93"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_94!.data:0x123054",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_94"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_95!.data:0x1230d4",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_95"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_23!.data:0x123240",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_23"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_96!.data:0x123280",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_96"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_24!.data:0x1232c0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_24"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_97!.data:0x123300",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_97"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_98!.data:0x123340",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_98"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_99!.data:0x123380",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_99"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_100!.data:0x1233c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_100"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_101!.data:0x123400",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_101"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_102!.data:0x123440",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_102"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_103!.data:0x123480",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_103"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_104!.data:0x1234c0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_104"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_25!.data:0x1235ec",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_25"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_105!.data:0x1236bc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_105"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_26!.data:0x12378c",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_26"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_106!.data:0x12385c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_106"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_107!.data:0x12392c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_107"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_108!.data:0x1239fc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_108"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_109!.data:0x123acc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_109"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_110!.data:0x123b9c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_110"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_111!.data:0x123c6c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_111"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_112!.data:0x123d3c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_112"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_27!.data:0x123e0c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_27"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_113!.data:0x123e3c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_113"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_114!.data:0x123f0c",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_114"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_115!.data:0x123fdc",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_115"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_28!.data:0x124198",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_28"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_116!.data:0x124228",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_116"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_29!.data:0x1242b8",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_29"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_117!.data:0x124348",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_117"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_118!.data:0x1243d8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_118"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_119!.data:0x124468",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_119"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_120!.data:0x1244f8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_120"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_121!.data:0x124588",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_121"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_122!.data:0x124618",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_122"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_123!.data:0x1246a8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_123"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_30!.data:0x124738",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_30"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_124!.data:0x1247c8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_124"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_125!.data:0x124858",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_125"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_126!.data:0x1248e8",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_126"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_31!.data:0x124a64",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_31"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_127!.data:0x124ab4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_127"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_32!.data:0x124b04",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_float_keys_32"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_128!.data:0x124b54",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_128"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_129!.data:0x124ba4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_129"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_130!.data:0x124bf4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_130"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_131!.data:0x124c44",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_131"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_132!.data:0x124c94",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_132"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_133!.data:0x124ce4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_133"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_134!.data:0x124d34",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_134"
+    },
+    {
+      "symbol": "cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_135!.data:0x124d84",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_knuckles_patrol_shooter_models_and_motions_angle_keys_135"
+    }
+  ]
+}

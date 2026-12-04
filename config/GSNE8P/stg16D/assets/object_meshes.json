@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_object_meshes_chunk_object_6_model_polygon_list!.data:0xe1710",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_wild_canyon_object_meshes_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_vertex_list_6!.data:0xe17cc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_wild_canyon_object_meshes_vertex_list_6"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_chunk_object_1_model_polygon_list!.data:0xdf4e0",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_wild_canyon_object_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_chunk_object_2_model_polygon_list!.data:0xdfc08",
+      "format": "asset:Sint16:457",
+      "name": "ASSET_wild_canyon_object_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_chunk_object_3_model_polygon_list!.data:0xe04c0",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_wild_canyon_object_meshes_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_chunk_object_4_model_polygon_list!.data:0xe0928",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_wild_canyon_object_meshes_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_chunk_object_5_model_polygon_list!.data:0xe0dec",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_wild_canyon_object_meshes_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_vertex_list_1!.data:0xdf7bc",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_wild_canyon_object_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_vertex_list_2!.data:0xdff9c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_wild_canyon_object_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_vertex_list_3!.data:0xe0674",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_wild_canyon_object_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_vertex_list_4!.data:0xe0b50",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_wild_canyon_object_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "wild_canyon_object_meshes_vertex_list_5!.data:0xe121c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_wild_canyon_object_meshes_vertex_list_5"
+    }
+  ]
+}

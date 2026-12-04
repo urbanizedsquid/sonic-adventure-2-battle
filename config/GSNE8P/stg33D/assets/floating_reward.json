@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ItemRewardChoices!.data:0x21f50",
+      "format": "asset:s8:12",
+      "name": "ASSET_ItemRewardChoices"
+    }
+  ]
+}

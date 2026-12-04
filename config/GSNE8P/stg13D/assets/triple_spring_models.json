@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_08_geometry_vertex_arrays_1_1_components!.data:0x20f498",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_city_escape_sikake_08_geometry_vertex_arrays_1_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_vertex_arrays_1_2_components!.data:0x20f69c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_city_escape_sikake_08_geometry_vertex_arrays_1_2_components"
+    }
+  ]
+}

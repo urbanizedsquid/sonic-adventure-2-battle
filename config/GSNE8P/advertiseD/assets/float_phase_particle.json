@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "Dust01TextureName!.data:0x20b4d8",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust01TextureName"
+    },
+    {
+      "symbol": "Dust02TextureName!.data:0x20b4e0",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust02TextureName"
+    },
+    {
+      "symbol": "Dust03TextureName!.data:0x20b4e8",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust03TextureName"
+    },
+    {
+      "symbol": "Dust04TextureName!.data:0x20b4f0",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust04TextureName"
+    },
+    {
+      "symbol": "Dust05TextureName!.data:0x20b4f8",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust05TextureName"
+    },
+    {
+      "symbol": "Dust06TextureName!.data:0x20b500",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust06TextureName"
+    },
+    {
+      "symbol": "Dust07TextureName!.data:0x20b508",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust07TextureName"
+    },
+    {
+      "symbol": "Dust08TextureName!.data:0x20b510",
+      "format": "asset:u8:7",
+      "name": "ASSET_Dust08TextureName"
+    }
+  ]
+}

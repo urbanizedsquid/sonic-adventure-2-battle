@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_fire_breath_runtime_settings_angles_1!.data:0x29b38",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_fire_breath_runtime_settings_angles_1"
+    },
+    {
+      "symbol": "king_boom_boo_fire_breath_runtime_settings_angles_2!.data:0x29b88",
+      "format": "asset:s32",
+      "name": "ASSET_king_boom_boo_fire_breath_runtime_settings_angles_2"
+    },
+    {
+      "symbol": "king_boom_boo_fire_breath_runtime_settings_float_values_1!.data:0x29b10",
+      "format": "asset:f32:10",
+      "name": "ASSET_king_boom_boo_fire_breath_runtime_settings_float_values_1"
+    },
+    {
+      "symbol": "king_boom_boo_fire_breath_runtime_settings_float_values_2!.data:0x29b8c",
+      "format": "asset:f32:5",
+      "name": "ASSET_king_boom_boo_fire_breath_runtime_settings_float_values_2"
+    }
+  ]
+}

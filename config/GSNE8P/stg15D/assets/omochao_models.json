@@ -1,0 +1,459 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_01!.data:0x6822c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_02!.data:0x6828c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_03!.data:0x682ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_04!.data:0x6831c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_acceleration_step!.data:0x680cc",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_acceleration_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_progress_threshold!.data:0x680d0",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_progress_threshold"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_acceleration_damping!.data:0x680d4",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_acceleration_damping"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_growth_step!.data:0x680e8",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_growth_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_shrink_step!.data:0x680ec",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_shrink_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_step!.data:0x680f0",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_scale!.data:0x680f4",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_scale"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_position_y_offset!.data:0x681fc",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_position_y_offset"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_takeoff_vertical_impulse!.data:0x68228",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_takeoff_vertical_impulse"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_01!.data:0x680d8",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_02!.data:0x680dc",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_03!.data:0x680e0",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_04!.data:0x680e4",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_10!.data:0x6834c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_mhsys_text!.data:0x681e4",
+      "format": "asset:u8:6",
+      "name": "ASSET_weapons_bed_2p_mhsys_text"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_24_64_label_3!.data:0x680f8",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_24_64_label_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_34_64_label_2!.data:0x636c0",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_34_64_label_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_35_32_label_2!.data:0x636d0",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_35_32_label_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_41_32_label_2!.data:0x636e0",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_41_32_label_2"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_07!.data:0x681ec",
+      "format": "asset:Sint32:2",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_07"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_1!.data:0x65a1c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_10!.data:0x67a80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_11!.data:0x67f20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_2!.data:0x65e84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_3!.data:0x662b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_4!.data:0x66724",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_5!.data:0x66a44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_6!.data:0x66cfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_7!.data:0x674a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_8!.data:0x674f4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_materials_9!.data:0x67504",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_materials_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_1_1_display_list!.data:0x65a80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_3_1_display_list!.data:0x66320",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_5_1_display_list!.data:0x66aa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_6_1_display_list!.data:0x66d60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_8_1_display_list!.data:0x67ae0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_9_1_display_list!.data:0x67f80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_1_polygon_list!.data:0x6371c",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_2_polygon_list!.data:0x63a44",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_3_polygon_list!.data:0x63dd0",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_4_polygon_list!.data:0x640f8",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_5_polygon_list!.data:0x64484",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_6_polygon_list!.data:0x6462c",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_7_polygon_list!.data:0x64858",
+      "format": "asset:Sint16:548",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_7_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_8_polygon_list!.data:0x650bc",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_8_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_chunk_model_9_polygon_list!.data:0x653c4",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_weapons_bed_2p_omochao_models_chunk_model_9_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_2_1_display_list!.data:0x65ee0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_4_1_display_list!.data:0x66780",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_7_1_display_list!.data:0x67520",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_7_2_display_list!.data:0x675a0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_geometry_meshes_7_3_display_list!.data:0x676e0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_weapons_bed_2p_omochao_models_geometry_meshes_7_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_1!.data:0x657b4",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_2!.data:0x65bcc",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_3!.data:0x6604c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_4!.data:0x6646c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_5!.data:0x668ec",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_6!.data:0x66b4c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_7!.data:0x66e2c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_8!.data:0x6780c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_points_9!.data:0x67bec",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_weapons_bed_2p_omochao_models_points_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_1!.data:0x65904",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_2!.data:0x65d4c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_3!.data:0x6619c",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_4!.data:0x665ec",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_5!.data:0x669dc",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_6!.data:0x66c54",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_7!.data:0x671ec",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_8!.data:0x679a4",
+      "format": "asset:NJS_TEX:39",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_textures_9!.data:0x67dfc",
+      "format": "asset:NJS_TEX:57",
+      "name": "ASSET_weapons_bed_2p_omochao_models_textures_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_1!.data:0x6585c",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_2!.data:0x65c8c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_3!.data:0x660f4",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_4!.data:0x6652c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_5!.data:0x66964",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_6!.data:0x66bd0",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_7!.data:0x6700c",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_8!.data:0x678d8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vectors_9!.data:0x67cf4",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vectors_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_1!.data:0x63898",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_2!.data:0x63bf4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_3!.data:0x63f4c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_4!.data:0x642a8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_5!.data:0x644e0",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_6!.data:0x646f4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_7!.data:0x64ca0",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_8!.data:0x651d0",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_omochao_models_vertex_list_9!.data:0x65548",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_weapons_bed_2p_omochao_models_vertex_list_9"
+    }
+  ]
+}

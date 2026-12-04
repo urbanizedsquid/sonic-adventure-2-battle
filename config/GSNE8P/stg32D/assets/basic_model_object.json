@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_miss_particle_base_size!.data:0x5d950",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D950"
+    },
+    {
+      "symbol": "meteor_herd_miss_particle_size_variation!.data:0x5d954",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D954"
+    },
+    {
+      "symbol": "meteor_herd_falling_meteor_vertical_velocity!.data:0x5d958",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D958"
+    },
+    {
+      "symbol": "meteor_herd_falling_meteor_lateral_speed_limit!.data:0x5d95c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D95C"
+    },
+    {
+      "symbol": "meteor_herd_falling_meteor_spawn_base_x_offset!.data:0x5d960",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D960"
+    },
+    {
+      "symbol": "meteor_herd_falling_meteor_spawn_x_offset_variation!.data:0x5d964",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D964"
+    },
+    {
+      "symbol": "meteor_herd_falling_meteor_spawn_y_offset!.data:0x5d968",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D968"
+    },
+    {
+      "symbol": "meteor_herd_falling_meteor_lifetime_distance!.data:0x5d96c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D96C"
+    },
+    {
+      "symbol": "meteor_herd_land_collision_layer_height!.data:0x5d970",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_32_data_5D970"
+    },
+    {
+      "symbol": "meteor_herd_basic_model_object_lighting_values!.data:0x5d89c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_meteor_herd_basic_model_object_lighting_values"
+    },
+    {
+      "symbol": "meteorherd_wind_volume_halfwords_2!.data:0x5d994",
+      "format": "asset:s16:60",
+      "name": "ASSET_lbl_32_data_5D994"
+    },
+    {
+      "symbol": "meteorherd_wind_volume_halfwords_3!.data:0x5da30",
+      "format": "asset:s16:46",
+      "name": "ASSET_lbl_32_data_5DA30"
+    },
+    {
+      "symbol": "meteorherd_wind_volume_halfwords_4!.data:0x5dab0",
+      "format": "asset:s16:58",
+      "name": "ASSET_lbl_32_data_5DAB0"
+    },
+    {
+      "symbol": "meteorherd_wind_volume_halfwords!.data:0x5d740",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_lbl_32_data_5D740"
+    },
+    {
+      "symbol": "meteor_herd_basic_model_object_points!.data:0x5d76c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_meteor_herd_basic_model_object_points"
+    },
+    {
+      "symbol": "meteor_herd_basic_model_object_vectors!.data:0x5d7cc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_meteor_herd_basic_model_object_vectors"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_stage_paths_points_1!.data:0x8ec20",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_egg_quarters_stage_paths_points_1"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_10!.data:0x910ec",
+      "format": "asset:NJS_POINT3:129",
+      "name": "ASSET_egg_quarters_stage_paths_points_10"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_11!.data:0x91708",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_egg_quarters_stage_paths_points_11"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_12!.data:0x91904",
+      "format": "asset:NJS_POINT3:151",
+      "name": "ASSET_egg_quarters_stage_paths_points_12"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_13!.data:0x92028",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_egg_quarters_stage_paths_points_13"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_14!.data:0x9229c",
+      "format": "asset:NJS_POINT3:101",
+      "name": "ASSET_egg_quarters_stage_paths_points_14"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_15!.data:0x92768",
+      "format": "asset:NJS_POINT3:201",
+      "name": "ASSET_egg_quarters_stage_paths_points_15"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_16!.data:0x930e4",
+      "format": "asset:NJS_POINT3:241",
+      "name": "ASSET_egg_quarters_stage_paths_points_16"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_2!.data:0x8f1dc",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_egg_quarters_stage_paths_points_2"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_3!.data:0x8f450",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_egg_quarters_stage_paths_points_3"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_4!.data:0x8f64c",
+      "format": "asset:NJS_POINT3:161",
+      "name": "ASSET_egg_quarters_stage_paths_points_4"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_5!.data:0x8fde8",
+      "format": "asset:NJS_POINT3:161",
+      "name": "ASSET_egg_quarters_stage_paths_points_5"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_6!.data:0x90584",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_egg_quarters_stage_paths_points_6"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_7!.data:0x90780",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_egg_quarters_stage_paths_points_7"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_8!.data:0x909f4",
+      "format": "asset:NJS_POINT3:81",
+      "name": "ASSET_egg_quarters_stage_paths_points_8"
+    },
+    {
+      "symbol": "egg_quarters_stage_paths_points_9!.data:0x90dd0",
+      "format": "asset:NJS_POINT3:65",
+      "name": "ASSET_egg_quarters_stage_paths_points_9"
+    }
+  ]
+}

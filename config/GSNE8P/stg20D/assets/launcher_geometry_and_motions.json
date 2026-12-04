@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0x4eda8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x4ed5c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x4ed84",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x4ed88",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x4ed8c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x4ed90",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_float_keys_6!.data:0x4ece0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_float_keys_6"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_float_keys_7!.data:0x4ed00",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_float_keys_7"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_materials_1!.data:0x4dbfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_materials_2!.data:0x4e26c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_materials_3!.data:0x4e2bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_materials_3"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_materials_4!.data:0x4e2c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_materials_4"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_meshes_1_1_display_list!.data:0x4da60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_meshes_2_1_display_list!.data:0x4dc60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_materials!.data:0x4e5ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_materials"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_model_meshes_1_indices!.data:0x4e5c0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_points_1!.data:0x4db0c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_points_1"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_textures_1!.data:0x4db9c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_textures_1"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_vectors_1!.data:0x4db54",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_vectors_1"
+    },
+    {
+      "symbol": "family_points_01!.data:0x4ed60",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x4ed6c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x4ed78",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_angle_keys_1!.data:0x4e884",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_angle_keys_1"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_angle_keys_2!.data:0x4e934",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_angle_keys_2"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_angle_keys_3!.data:0x4ea14",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_angle_keys_3"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_angle_keys_4!.data:0x4eaf4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_angle_keys_4"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_angle_keys_5!.data:0x4ebd4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_angle_keys_5"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_float_keys_1!.data:0x4e824",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_float_keys_1"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_float_keys_2!.data:0x4e8c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_float_keys_2"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_float_keys_3!.data:0x4e9a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_float_keys_3"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_float_keys_4!.data:0x4ea84",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_float_keys_4"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_float_keys_5!.data:0x4eb64",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_float_keys_5"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_meshes_3_1_display_list!.data:0x4e2e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_meshes_3_2_display_list!.data:0x4e3e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_geometry_meshes_3_3_display_list!.data:0x4e440",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_points_2!.data:0x4dd0c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_points_2"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_points_3!.data:0x4e62c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_points_3"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_textures_2!.data:0x4e06c",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_textures_2"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_vectors_2!.data:0x4debc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_vectors_2"
+    },
+    {
+      "symbol": "eggman_tails_launcher_geometry_and_motions_vectors_3!.data:0x4e6f8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_eggman_tails_launcher_geometry_and_motions_vectors_3"
+    }
+  ]
+}

@@ -1,0 +1,203 @@
+#include "OBJECT/chain_enemy_geometry.h"
+
+#include "assets/stg35D/chain_enemy_transform_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include <OBJECT/chunk_geometry.h>
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[68];
+    Uint32 end;
+} CnkNormalStream68;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex) == 24) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream43[(sizeof(CnkNormalStream43) == 1044) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream55[(sizeof(CnkNormalStream55) == 1332) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream36[(sizeof(CnkNormalStream36) == 876) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream11[(sizeof(CnkNormalStream11) == 276) ? 1 : -1];
+typedef char CheckSize_CnkNormalStream68[(sizeof(CnkNormalStream68) == 1644) ? 1 : -1];
+extern Sint16 cannons_core_eggman_chain_enemy_transform_models_01_model_polygon_commands[440];
+extern CnkNormalStream43 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_01;
+extern NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_01_model;
+extern NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_01;
+extern Sint16 cannons_core_eggman_chain_enemy_transform_models_02_model_polygon_commands[494];
+extern CnkNormalStream55 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_02;
+extern NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_02_model;
+extern NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_02;
+extern Sint16 cannons_core_eggman_chain_enemy_transform_models_03_model_polygon_commands[308];
+extern CnkNormalStream36 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_03;
+extern NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_03_model;
+extern NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_03;
+extern Sint16 cannons_core_eggman_chain_enemy_transform_models_04_model_polygon_commands[114];
+extern CnkNormalStream11 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_04;
+extern NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_04_model;
+extern NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_04;
+extern Sint16 chain_enemy_signed_halfword_17[554];
+extern CnkNormalStream68 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_05;
+extern NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_model_05;
+extern NJS_CNK_OBJECT chain_enemy_chunk_object_32;
+extern NJS_MKEY_A cannons_core_eggman_chain_enemy_transform_models_angle_keys_01[3];
+extern NJS_MKEY_A cannons_core_eggman_chain_enemy_transform_models_angle_keys_02[3];
+extern NJS_MKEY_A cannons_core_eggman_chain_enemy_transform_models_angle_keys_03[3];
+extern NJS_MDATA2 cannons_core_eggman_chain_enemy_transform_models_motion_tracks[5];
+extern NJS_MOTION cannons_core_eggman_chain_enemy_transform_models_motion;
+
+Sint16 cannons_core_eggman_chain_enemy_transform_models_01_model_polygon_commands[440] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_01_model_polygon_commands
+};
+
+CnkNormalStream43 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_01 = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_01_model = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_01_model.inc"
+    cannons_core_eggman_chain_enemy_transform_models_01_model_fields_0((Sint32*)&cannons_core_eggman_chain_enemy_transform_models_vertex_commands_01, cannons_core_eggman_chain_enemy_transform_models_01_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_01 = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_object_01.inc"
+    cannons_core_eggman_chain_enemy_transform_models_object_01_fields_0(&cannons_core_eggman_chain_enemy_transform_models_01_model, NULL, NULL)
+};
+
+Sint16 cannons_core_eggman_chain_enemy_transform_models_02_model_polygon_commands[494] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_02_model_polygon_commands
+};
+
+CnkNormalStream55 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_02 = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_02_model = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_02_model.inc"
+    cannons_core_eggman_chain_enemy_transform_models_02_model_fields_0((Sint32*)&cannons_core_eggman_chain_enemy_transform_models_vertex_commands_02, cannons_core_eggman_chain_enemy_transform_models_02_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_02 = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_object_02.inc"
+    cannons_core_eggman_chain_enemy_transform_models_object_02_fields_0(&cannons_core_eggman_chain_enemy_transform_models_02_model, &cannons_core_eggman_chain_enemy_transform_models_object_01, NULL)
+};
+
+Sint16 cannons_core_eggman_chain_enemy_transform_models_03_model_polygon_commands[308] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_03_model_polygon_commands
+};
+
+CnkNormalStream36 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_03 = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_03_model = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_03_model.inc"
+    cannons_core_eggman_chain_enemy_transform_models_03_model_fields_0((Sint32*)&cannons_core_eggman_chain_enemy_transform_models_vertex_commands_03, cannons_core_eggman_chain_enemy_transform_models_03_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_03 = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_object_03.inc"
+    cannons_core_eggman_chain_enemy_transform_models_object_03_fields_0(&cannons_core_eggman_chain_enemy_transform_models_03_model, NULL, &cannons_core_eggman_chain_enemy_transform_models_object_02)
+};
+
+Sint16 cannons_core_eggman_chain_enemy_transform_models_04_model_polygon_commands[114] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_04_model_polygon_commands
+};
+
+CnkNormalStream11 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_04 = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_04_model = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_04_model.inc"
+    cannons_core_eggman_chain_enemy_transform_models_04_model_fields_0((Sint32*)&cannons_core_eggman_chain_enemy_transform_models_vertex_commands_04, cannons_core_eggman_chain_enemy_transform_models_04_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT cannons_core_eggman_chain_enemy_transform_models_object_04 = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_object_04.inc"
+    cannons_core_eggman_chain_enemy_transform_models_object_04_fields_0(&cannons_core_eggman_chain_enemy_transform_models_04_model, &cannons_core_eggman_chain_enemy_transform_models_object_03, NULL)
+};
+
+Sint16 chain_enemy_signed_halfword_17[554] = {
+ASSET_chain_enemy_signed_halfword_17
+};
+
+CnkNormalStream68 cannons_core_eggman_chain_enemy_transform_models_vertex_commands_05 = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL cannons_core_eggman_chain_enemy_transform_models_model_05 = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_model_05.inc"
+    cannons_core_eggman_chain_enemy_transform_models_model_05_fields_0((Sint32*)&cannons_core_eggman_chain_enemy_transform_models_vertex_commands_05, chain_enemy_signed_halfword_17)
+};
+
+NJS_CNK_OBJECT chain_enemy_chunk_object_32 = {
+#include "assets/stg35D/chain_enemy_chunk_object_32.inc"
+    chain_enemy_chunk_object_32_fields_0(&cannons_core_eggman_chain_enemy_transform_models_model_05, &cannons_core_eggman_chain_enemy_transform_models_object_04, NULL)
+};
+
+NJS_MKEY_A cannons_core_eggman_chain_enemy_transform_models_angle_keys_01[3] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_angle_keys_01
+};
+
+NJS_MKEY_A cannons_core_eggman_chain_enemy_transform_models_angle_keys_02[3] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_angle_keys_02
+};
+
+NJS_MKEY_A cannons_core_eggman_chain_enemy_transform_models_angle_keys_03[3] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_angle_keys_03
+};
+
+NJS_MDATA2 cannons_core_eggman_chain_enemy_transform_models_motion_tracks[5] = {
+#include "assets/stg35D/cannons/core_eggman_chain_enemy_transform_models_motion_tracks.inc"
+    core_eggman_chain_enemy_transform_models_motion_tracks_fields_0(cannons_core_eggman_chain_enemy_transform_models_angle_keys_01, cannons_core_eggman_chain_enemy_transform_models_angle_keys_02, cannons_core_eggman_chain_enemy_transform_models_angle_keys_03),
+};
+
+NJS_MOTION cannons_core_eggman_chain_enemy_transform_models_motion = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_motion.inc"
+    cannons_core_eggman_chain_enemy_transform_models_motion_fields_0(cannons_core_eggman_chain_enemy_transform_models_motion_tracks)
+};
+
+NJS_VECTOR cannons_core_eggman_chain_enemy_transform_models_vectors_01[68] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vectors_01
+};
+
+NJS_VECTOR cannons_core_eggman_chain_enemy_transform_models_vectors_02[68] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vectors_02
+};
+
+NJS_VECTOR cannons_core_eggman_chain_enemy_transform_models_vectors_03[68] = {
+ASSET_cannons_core_eggman_chain_enemy_transform_models_vectors_03
+};
+
+NJS_MKEY_P cannons_core_eggman_chain_enemy_transform_models_shape_keys[3] = {
+#include "assets/stg35D/cannons_core_eggman_chain_enemy_transform_models_shape_keys.inc"
+    { cannons_core_eggman_chain_enemy_transform_models_shape_keys_fields_0(cannons_core_eggman_chain_enemy_transform_models_vectors_01) },
+    { cannons_core_eggman_chain_enemy_transform_models_shape_keys_fields_1(cannons_core_eggman_chain_enemy_transform_models_vectors_02) },
+    { cannons_core_eggman_chain_enemy_transform_models_shape_keys_fields_2(cannons_core_eggman_chain_enemy_transform_models_vectors_03) },
+};
+
+NJS_MDATA2 cannons_core_eggman_chain_enemy_transform_models_motion_tracks_02[5] = {
+#include "assets/stg35D/cannons/core_eggman_chain_enemy_transform_models_motion_tracks_02.inc"
+    core_eggman_chain_enemy_transform_models_motion_tracks_02_fields_0(cannons_core_eggman_chain_enemy_transform_models_shape_keys),
+};
+
+NJS_MOTION chain_enemy_motion_16 = {
+#include "assets/stg35D/chain_enemy_motion_16.inc"
+    chain_enemy_motion_16_fields_0(cannons_core_eggman_chain_enemy_transform_models_motion_tracks_02)
+};

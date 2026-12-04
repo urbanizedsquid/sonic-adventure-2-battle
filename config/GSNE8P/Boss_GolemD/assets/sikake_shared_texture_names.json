@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_sikake_shared_texture_names_geometry_materials_3!.data:0xd12a0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_egg_golem_sikake_shared_texture_names_geometry_materials_3"
+    },
+    {
+      "symbol": "egg_golem_sikake_shared_texture_names_geometry_materials_1!.data:0xd1248",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_golem_sikake_shared_texture_names_geometry_materials_1"
+    },
+    {
+      "symbol": "egg_golem_sikake_shared_texture_names_geometry_materials_2!.data:0xd1298",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_golem_sikake_shared_texture_names_geometry_materials_2"
+    },
+    {
+      "symbol": "egg_golem_sikake_shared_texture_names_points!.data:0xd0c38",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_egg_golem_sikake_shared_texture_names_points"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0xd1040",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_egg_golem_sikake_shared_texture_names_textures"
+    },
+    {
+      "symbol": "egg_golem_sikake_shared_texture_names_vectors!.data:0xd0e3c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_egg_golem_sikake_shared_texture_names_vectors"
+    },
+    {
+      "symbol": "egg_golem_spring_head_mesh_bindings_geometry_meshes_1_display_list!.data:0xd12c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_egg_golem_spring_head_mesh_bindings_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_golem_spring_head_mesh_bindings_geometry_meshes_2_display_list!.data:0xd1380",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_egg_golem_spring_head_mesh_bindings_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "egg_golem_spring_head_mesh_bindings_geometry_meshes_3_display_list!.data:0xd13e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_golem_spring_head_mesh_bindings_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "egg_golem_spring_head_mesh_bindings_geometry_meshes_4_display_list!.data:0xd1420",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_egg_golem_spring_head_mesh_bindings_geometry_meshes_4_display_list"
+    }
+  ]
+}

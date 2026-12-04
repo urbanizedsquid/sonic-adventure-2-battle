@@ -1,0 +1,51 @@
+#include "assets/Boss_GolemD/title_and_texture_registry.inc"
+
+#include <common/title_text.h>
+
+Glyph egg_golem_title_and_texture_registry_glyph_records_1[12] = {
+ASSET_egg_golem_title_and_texture_registry_glyph_records_1
+};
+
+Glyph egg_golem_title_and_texture_registry_glyph_records_2[9] = {
+ASSET_egg_golem_title_and_texture_registry_glyph_records_2
+};
+
+extern Glyph egg_golem_title_and_texture_registry_glyph_records_2[9];
+
+extern Glyph egg_golem_title_and_texture_registry_glyph_records_1[12];
+
+extern NJS_TEXLIST egg_golem_ninja_meshes_texture_list_2;
+
+extern NJS_TEXLIST egg_golem_uv_change_info_texture_list;
+
+extern NJS_TEXLIST egg_golem_ninja_meshes_texture_list_3;
+
+extern NJS_TEXLIST egg_golem_ninja_meshes_texture_list_4;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_2;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_3;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_4;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_5;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_6;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_7;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_8;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_9;
+
+extern NJS_TEXLIST egg_golem_ginja_scene_assets_texture_list_1;
+
+TextData egg_golem_title_and_texture_registry_text_data_records = {
+#include "assets/Boss_GolemD/egg_golem_title_and_texture_registry_text_data_records.inc"
+    egg_golem_title_and_texture_registry_text_data_records_fields_0(egg_golem_title_and_texture_registry_glyph_records_2, egg_golem_title_and_texture_registry_glyph_records_1, &egg_golem_ninja_meshes_texture_list_2)
+};
+
+NJS_TEXLIST *egg_golem_title_and_texture_registry_texture_lists[] = {
+#include "assets/Boss_GolemD/egg_golem_title_and_texture_registry_texture_lists.inc"
+    egg_golem_title_and_texture_registry_texture_lists_fields_0(&egg_golem_uv_change_info_texture_list, &egg_golem_ninja_meshes_texture_list_3, &egg_golem_ninja_meshes_texture_list_4, &egg_golem_ginja_scene_assets_texture_list_2, &egg_golem_ginja_scene_assets_texture_list_3, &egg_golem_ginja_scene_assets_texture_list_4, &egg_golem_ginja_scene_assets_texture_list_5, &egg_golem_ginja_scene_assets_texture_list_6, &egg_golem_ginja_scene_assets_texture_list_7, &egg_golem_ginja_scene_assets_texture_list_8, &egg_golem_ginja_scene_assets_texture_list_9, &egg_golem_ginja_scene_assets_texture_list_1),
+};

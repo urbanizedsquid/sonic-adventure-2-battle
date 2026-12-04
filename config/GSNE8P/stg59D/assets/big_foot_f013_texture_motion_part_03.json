@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_2p_kyoko_enemy_data_6!.data:0x121464",
+      "format": "asset:Fields_R_u32_u16_u16_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_big_foot_f013_texture_motion_part_03_vertex_stream"
+    },
+    {
+      "symbol": "deathchamber_2p_kyoko_enemy_halfwords_5!.data:0x1213e0",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_big_foot_f013_texture_motion_part_03_polygon_stream"
+    }
+  ]
+}

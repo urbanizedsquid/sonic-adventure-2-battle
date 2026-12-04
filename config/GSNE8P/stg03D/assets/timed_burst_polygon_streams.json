@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_bombfire_model_chunk_model_polygons!.data:0x124c10",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_green_forest_bombfire_model_chunk_model_polygons"
+    },
+    {
+      "symbol": "green_forest_bombfire_model_chunk_model_vertices!.data:0x124e3c",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_green_forest_bombfire_model_chunk_model_vertices"
+    }
+  ]
+}

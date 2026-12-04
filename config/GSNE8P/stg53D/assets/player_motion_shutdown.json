@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_float_keys_01!.data:0x21d38",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_float_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_float_keys_02!.data:0x21e38",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_float_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_01!.data:0x21e58",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_02!.data:0x21e78",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_03!.data:0x21f78",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_04!.data:0x22078",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_05!.data:0x22098",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_06!.data:0x22198",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_07!.data:0x22298",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_08!.data:0x222b8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_08"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_09!.data:0x222d8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_09"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_10!.data:0x222f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_10"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_11!.data:0x223f8",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_11"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_12!.data:0x224b8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_12"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_13!.data:0x224d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_13"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_14!.data:0x225d8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_14"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_15!.data:0x226d8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_15"
+    },
+    {
+      "symbol": "cosmic_wall_2p_prop_animation_angle_keys_16!.data:0x226f8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_cosmic_wall_2p_prop_animation_angle_keys_16"
+    }
+  ]
+}

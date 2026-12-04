@@ -1,0 +1,33 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_2p_enemy_laser_halfwords!.data:0xa3540",
+      "format": "asset:Sint16:170",
+      "name": "DRY_LAGOON_PROJECTILE_POLYGONS"
+    },
+    {
+      "symbol": "dry_lagoon_2p_expanding_projectile_models_vertices!.data:0xa3694",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "DRY_LAGOON_PROJECTILE_VERTICES"
+    },
+    {
+      "symbol": "EnemyLaserFlightChunkModel!.data:0xa3790",
+      "format": "asset:Fields_R_ref_ref_A3_f32_f32_E",
+      "name": "dry_lagoon_expanding_projectile_model",
+      "references": [
+        {
+          "offset": 0,
+          "target": "dry_lagoon_2p_expanding_projectile_models_vertices!.data:0xa3694",
+          "addend": 0,
+          "field": "vertices"
+        },
+        {
+          "offset": 4,
+          "target": "drylagoon_2p_enemy_laser_halfwords!.data:0xa3540",
+          "addend": 0,
+          "field": "polygons"
+        }
+      ]
+    }
+  ]
+}

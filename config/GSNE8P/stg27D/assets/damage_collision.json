@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "DmgColExecTaskName!.data:0x5c8bc",
+      "format": "asset:u8:11",
+      "name": "ASSET_DmgColExecTaskName"
+    },
+    {
+      "symbol": "lost_colony_dmg_col_exec_scl_x_increment!.data:0x5c8b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_27_data_5C8B0"
+    },
+    {
+      "symbol": "lost_colony_damage_collision_delayed_shake_speed!.data:0x5c8b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_27_data_5C8B8"
+    },
+    {
+      "symbol": "lost_colony_damage_collision_initial_shake_speed!.data:0x5c8b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_27_data_5C8B4"
+    }
+  ]
+}

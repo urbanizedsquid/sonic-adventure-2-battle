@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_mesh_sets_display_list!.data:0x18b60",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_mesh_sets_display_list"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_mesh_sets_display_list_01!.data:0x18e00",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_points!.data:0x17844",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_points"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_vectors!.data:0x17f64",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_vectors"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_texcoords!.data:0x18684",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_texcoords"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_ginja_materials_01!.data:0x18b04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_ginja_materials_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_ginja_materials_02!.data:0x18b54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_ginja_materials_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_model_01_polygon_commands!.data:0x19078",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_model_01_polygon_commands"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_vertex_commands_01!.data:0x19158",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_model_02_polygon_commands!.data:0x192f8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_model_02_polygon_commands"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_vertex_commands_02!.data:0x19418",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_model_03_polygon_commands!.data:0x19648",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_model_03_polygon_commands"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_ginja_scene_vertex_commands_03!.data:0x1987c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_sonic_vs_shadow_final_ginja_scene_vertex_commands_03"
+    }
+  ]
+}

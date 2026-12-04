@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_stage_trigger_collision_and_scores_characters!.data:0x7e4ee",
+      "format": "asset:s8",
+      "name": "ASSET_cosmic_wall_stage_trigger_collision_and_scores_characters"
+    },
+    {
+      "symbol": "cosmic_wall_stage_trigger_collision_and_scores_collision_shapes!.data:0x7e478",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_cosmic_wall_stage_trigger_collision_and_scores_collision_shapes"
+    },
+    {
+      "symbol": "cosmic_wall_trigger_actions!.data:0x7e4d8",
+      "format": "asset:short:11",
+      "name": "ASSET_lbl_43_data_7E4D8"
+    }
+  ]
+}

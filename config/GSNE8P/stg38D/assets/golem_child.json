@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_golem_child_model_parts_polygons_01!.data:0x127ee0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_knuckles_golem_child_model_parts_polygons_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_golem_child_linked_models_01_model_polygons!.data:0x12a940",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_knuckles_golem_child_linked_models_01_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_knuckles_golem_child_variant_models_polygons_01!.data:0x126528",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_knuckles_golem_child_variant_models_polygons_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_golem_child_models_polygons_01!.data:0x126ff8",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_cannons_core_knuckles_golem_child_models_polygons_01"
+    },
+    {
+      "symbol": "cannons_core_knuckles_golem_child_models_aaafc_polygons_01!.data:0x128f68",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_knuckles_golem_child_models_aaafc_polygons_01"
+    }
+  ]
+}

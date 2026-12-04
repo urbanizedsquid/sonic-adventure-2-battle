@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_weighted_chunk_hierarchy_chunk_model_4_vertex_list!.data:0xc444c",
+      "format": "asset:Fields_R_u32_u32_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_green_forest_weighted_chunk_hierarchy_chunk_model_4_vertex_list"
+    },
+    {
+      "symbol": "green_forest_weighted_chunk_hierarchy_chunk_object_2_model_vertex_list!.data:0xc3fd8",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_green_forest_weighted_chunk_hierarchy_chunk_object_2_model_vertex_list"
+    },
+    {
+      "symbol": "green_forest_weighted_chunk_hierarchy_chunk_object_3_model_vertex_list!.data:0xc4138",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_green_forest_weighted_chunk_hierarchy_chunk_object_3_model_vertex_list"
+    },
+    {
+      "symbol": "green_forest_weighted_chunk_hierarchy_chunk_object_4_model_vertex_list!.data:0xc4298",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_green_forest_weighted_chunk_hierarchy_chunk_object_4_model_vertex_list"
+    }
+  ]
+}

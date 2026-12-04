@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_chunk_models_angle_keys!.data:0x1039d4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_death_chamber_2p_chunk_models_angle_keys"
+    },
+    {
+      "symbol": "death_chamber_2p_chunk_models_vector_keys!.data:0x103a04",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_death_chamber_2p_chunk_models_vector_keys"
+    }
+  ]
+}

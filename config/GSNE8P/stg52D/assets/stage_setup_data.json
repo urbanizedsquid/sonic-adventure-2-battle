@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_stage_setup_land_palette_row_values!.data:0x17b220",
+      "format": "asset:Fields_R_u32_u32_E:10",
+      "name": "ASSET_short_city_2p_stage_setup_land_palette_row_values"
+    },
+    {
+      "symbol": "short_city_2p_stage_setup_positions_01!.data:0x17b270",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_short_city_2p_stage_setup_positions_01"
+    },
+    {
+      "symbol": "short_city_2p_stage_setup_positions_02!.data:0x17b27c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_short_city_2p_stage_setup_positions_02"
+    }
+  ]
+}

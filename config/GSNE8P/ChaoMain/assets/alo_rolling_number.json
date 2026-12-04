@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "alo_rolling_number_disp_float_0_00390625!.rodata:0x88ec",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_float_values"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_44140625!.rodata:0x88b4",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_44140625"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_56640625!.rodata:0x88ac",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_56640625"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_74609375!.rodata:0x88b8",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_74609375"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_80859375!.rodata:0x88b0",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_80859375"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_81640625!.rodata:0x88c4",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_81640625"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_87109375!.rodata:0x88c8",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_87109375"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_87890625!.rodata:0x88cc",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_87890625"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_99!.rodata:0x88bc",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_99"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_0_99609375!.rodata:0x88d0",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_0_99609375"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_172!.rodata:0x88c0",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_172"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_20!.rodata:0x88d4",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_20"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_22!.rodata:0x88e4",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_22"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_3!.rodata:0x88e8",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_3"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_31!.rodata:0x88dc",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_31"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_32!.rodata:0x88a8",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_32"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_9!.rodata:0x88d8",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_9"
+    },
+    {
+      "symbol": "alo_rolling_number_disp_float_one!.rodata:0x88e0",
+      "format": "asset:f32",
+      "name": "ASSET_alo_rolling_number_disp_float_one"
+    },
+    {
+      "symbol": "chaoRollingNumberPanelWidth!.rodata:0x8894",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8894"
+    },
+    {
+      "symbol": "chaoRollingNumberPanelHeight!.rodata:0x8898",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8898"
+    },
+    {
+      "symbol": "alo_rolling_number_ftaskexec_text!.rodata:0x889c",
+      "format": "asset:u8:10",
+      "name": "ASSET_alo_rolling_number_ftaskexec_text"
+    },
+    {
+      "symbol": "chaoRollingNumberCenterAnchorInset!.rodata:0x8890",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8890"
+    }
+  ]
+}

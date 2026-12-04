@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_polygons!.data:0xc208c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_object_polygons"
+    },
+    {
+      "symbol": "meteor_herd_chain_enemy_chunk_object_vertices!.data:0xc20f4",
+      "format": "asset:Fields_R_R_u32_u16_u16_A8_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_meteor_herd_chain_enemy_chunk_object_vertices"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_01!.data:0x1b5530",
+      "format": "asset:Fields_R_R_u32_u32_A7_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_02!.data:0x1b578c",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_03!.data:0x1b5a90",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_04!.data:0x1b5cec",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_05!.data:0x1b5f48",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_06!.data:0x1b61a4",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_07!.data:0x1b6358",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_08!.data:0x1b673c",
+      "format": "asset:Fields_R_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_08"
+    }
+  ]
+}

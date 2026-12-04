@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_object_meshes_model_vertices!.data:0x1b6f8c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A43_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices!.data:0x1b77cc",
+      "format": "asset:Fields_R_R_u32_u16_u16_A55_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_model_polygons!.data:0x1b6c1c",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_sonic_object_meshes_model_polygons"
+    }
+  ]
+}

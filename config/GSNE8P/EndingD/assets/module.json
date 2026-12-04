@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CreditDarkMusic!.data:0x28",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditDarkMusic"
+    },
+    {
+      "symbol": "CreditHeroMusic!.data:0x18",
+      "format": "asset:u8:13",
+      "name": "ASSET_CreditHeroMusic"
+    }
+  ]
+}

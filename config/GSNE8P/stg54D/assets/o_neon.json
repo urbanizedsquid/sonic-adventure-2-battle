@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pSceneDoubleConstant_01!.rodata:0x128",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_PyramidCave2pSceneDoubleConstant_01"
+    },
+    {
+      "symbol": "PyramidCave2pSceneDoubleConstant_02!.rodata:0x130",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_PyramidCave2pSceneDoubleConstant_02"
+    },
+    {
+      "symbol": "PyramidCave2pSceneFloatPairConstant!.rodata:0x138",
+      "format": "asset:Fields_R_A2_f32_E",
+      "name": "ASSET_PyramidCave2pSceneFloatPairConstant"
+    },
+    {
+      "symbol": "stg54_read_only_float_constant_storage_01!.rodata:0x118",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_stg54_read_only_float_constant_storage_01"
+    },
+    {
+      "symbol": "stg54_read_only_float_constant_storage_02!.rodata:0x11c",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_stg54_read_only_float_constant_storage_02"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_arena_runtime_settings_unsigned_words_1!.data:0xacf1c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_arena_runtime_settings_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_arena_runtime_settings_unsigned_words_2!.data:0xacf20",
+      "format": "asset:u32",
+      "name": "ASSET_shared_arena_runtime_settings_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_arena_runtime_settings_chunk_models_polygon_commands!.data:0xacb10",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_shared_arena_runtime_settings_chunk_models_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_bombfire_model_vertices!.data:0xacbf8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_boss_last1_bombfire_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#define shared_breakable_container_models_sikake_18_128_text final_rush_breakable_container_models_sikake_18_128_texture_name
+#define shared_breakable_container_models_sikake_19_128_text final_rush_breakable_container_models_sikake_19_128_texture_name
+#define shared_breakable_container_models_texture_names_1 final_rush_breakable_container_models_texture_names_01
+#define shared_breakable_container_models_signed_halfwords_1 final_rush_wood_container_chunk_model_polygon_commands
+#define shared_breakable_container_models_cnk_normal_stream8_records final_rush_breakable_container_models_vertex_commands_01
+#define shared_breakable_container_models_points final_rush_breakable_container_models_points
+#define shared_breakable_container_models_vectors final_rush_breakable_container_models_vectors
+#define shared_breakable_container_models_texture_coords final_rush_breakable_container_models_texcoords
+#define shared_breakable_container_models_vertex_arrays final_rush_breakable_container_models_vertex_arrays
+#define shared_breakable_container_models_ginja_materials_1 final_rush_breakable_container_models_ginja_materials_01
+#define shared_breakable_container_models_ginja_materials_2 final_rush_breakable_container_models_ginja_materials_02
+#define shared_breakable_container_models_bytes_1 final_rush_breakable_container_models_byte_stream_01
+#define shared_breakable_container_models_bytes_2 final_rush_breakable_container_models_byte_stream_02
+#define shared_breakable_container_models_mesh_sets final_rush_breakable_container_models_mesh_sets
+#define shared_breakable_container_models_texture_names_2 final_rush_breakable_container_models_texture_descriptors_01
+#define shared_breakable_container_models_texture_list_1 final_rush_breakable_container_models_texture_list_01
+#define shared_breakable_container_models_signed_halfwords_2 final_rush_breakable_container_models_model_01_polygon_commands
+#define shared_breakable_container_models_cnk_normal_stream26_records final_rush_breakable_container_models_vertex_commands_02
+#define shared_breakable_container_models_chunk_model_1 final_rush_breakable_container_models_model_01
+#define shared_breakable_container_models_texture_names_3 final_rush_breakable_container_models_texture_descriptors_02
+#define shared_breakable_container_models_texture_list_2 final_rush_breakable_container_models_texture_list_02
+#define shared_breakable_container_models_signed_halfwords_3 final_rush_breakable_container_models_model_02_polygon_commands
+#define shared_breakable_container_models_cnk_normal_stream16_records final_rush_breakable_container_models_vertex_commands_03
+#define shared_breakable_container_models_chunk_model_2 final_rush_breakable_container_models_model_02
+#define shared_breakable_container_models_texture_names_4 final_rush_breakable_container_models_texture_descriptors_03
+#define shared_breakable_container_models_texture_list_3 final_rush_breakable_container_models_texture_list_03
+#define shared_breakable_container_models_signed_halfwords_4 final_rush_breakable_container_models_model_03_polygon_commands
+#define shared_breakable_container_models_cnk_normal_stream22_records final_rush_breakable_container_models_vertex_commands_04
+#define shared_breakable_container_models_chunk_model_3 final_rush_breakable_container_models_model_03
+#define shared_breakable_container_models_texture_names_1_fields_0 final_rush_breakable_container_models_texture_names_01_fields_0
+#define shared_breakable_container_models_texture_names_1_fields_1 final_rush_breakable_container_models_texture_names_01_fields_1
+#define ASSET_shared_breakable_container_models_signed_halfwords_1 ASSET_lbl_30_data_C4F60
+#define ASSET_shared_breakable_container_models_cnk_normal_stream8_records ASSET_final_rush_breakable_container_models_vertex_commands_01
+#define ASSET_shared_breakable_container_models_points ASSET_final_rush_breakable_container_models_points
+#define ASSET_shared_breakable_container_models_vectors ASSET_final_rush_breakable_container_models_vectors
+#define ASSET_shared_breakable_container_models_texture_coords ASSET_final_rush_breakable_container_models_texcoords
+#define shared_breakable_container_models_vertex_arrays_fields_0 final_rush_breakable_container_models_vertex_arrays_fields_0
+#define shared_breakable_container_models_vertex_arrays_fields_1 final_rush_breakable_container_models_vertex_arrays_fields_1
+#define shared_breakable_container_models_vertex_arrays_fields_2 final_rush_breakable_container_models_vertex_arrays_fields_2
+#define shared_breakable_container_models_vertex_arrays_fields_3 final_rush_breakable_container_models_vertex_arrays_fields_3
+#define ASSET_shared_breakable_container_models_ginja_materials_1 ASSET_final_rush_breakable_container_models_ginja_materials_01
+#define ASSET_shared_breakable_container_models_ginja_materials_2 ASSET_final_rush_breakable_container_models_ginja_materials_02
+#define ASSET_shared_breakable_container_models_bytes_1 ASSET_final_rush_breakable_container_models_byte_stream_01
+#define ASSET_shared_breakable_container_models_bytes_2 ASSET_final_rush_breakable_container_models_byte_stream_02
+#define shared_breakable_container_models_mesh_sets_fields_0 final_rush_breakable_container_models_mesh_sets_fields_0
+#define shared_breakable_container_models_mesh_sets_fields_1 final_rush_breakable_container_models_mesh_sets_fields_1
+#define shared_breakable_container_models_texture_list_1_fields_0 final_rush_breakable_container_models_texture_list_01_fields_0
+#define ASSET_shared_breakable_container_models_signed_halfwords_2 ASSET_final_rush_breakable_container_models_model_01_polygon_commands
+#define ASSET_shared_breakable_container_models_cnk_normal_stream26_records ASSET_final_rush_breakable_container_models_vertex_commands_02
+#define shared_breakable_container_models_chunk_model_1_fields_0 final_rush_breakable_container_models_model_01_fields_0
+#define shared_breakable_container_models_texture_list_2_fields_0 final_rush_breakable_container_models_texture_list_02_fields_0
+#define ASSET_shared_breakable_container_models_signed_halfwords_3 ASSET_final_rush_breakable_container_models_model_02_polygon_commands
+#define ASSET_shared_breakable_container_models_cnk_normal_stream16_records ASSET_final_rush_breakable_container_models_vertex_commands_03
+#define shared_breakable_container_models_chunk_model_2_fields_0 final_rush_breakable_container_models_model_02_fields_0
+#define shared_breakable_container_models_texture_list_3_fields_0 final_rush_breakable_container_models_texture_list_03_fields_0
+#define ASSET_shared_breakable_container_models_signed_halfwords_4 ASSET_final_rush_breakable_container_models_model_03_polygon_commands
+#define ASSET_shared_breakable_container_models_cnk_normal_stream22_records ASSET_final_rush_breakable_container_models_vertex_commands_04
+#define shared_breakable_container_models_chunk_model_3_fields_0 final_rush_breakable_container_models_model_03_fields_0
+#endif
+
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/breakable_container_models.inc"
+#else
+#include "assets/stg03D/breakable_container_models.inc"
+#endif
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "OBJECT/chunk_geometry.h"
+#else
+#include <OBJECT/chunk_geometry.h>
+#endif
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[26];
+    Uint32 end;
+} CnkNormalStream26;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[16];
+    Uint32 end;
+} CnkNormalStream16;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[22];
+    Uint32 end;
+} CnkNormalStream22;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkNormalStream8[(sizeof(CnkNormalStream8)==204)?1:-1];
+typedef char CheckSize_CnkNormalStream26[(sizeof(CnkNormalStream26)==636)?1:-1];
+typedef char CheckSize_CnkNormalStream16[(sizeof(CnkNormalStream16)==396)?1:-1];
+typedef char CheckSize_CnkNormalStream22[(sizeof(CnkNormalStream22)==540)?1:-1];
+extern char shared_breakable_container_models_sikake_18_128_text[14];
+extern char shared_breakable_container_models_sikake_19_128_text[14];
+extern NJS_TEXNAME shared_breakable_container_models_texture_names_1[2];
+extern NJS_TEXLIST wood_container_texture_list;
+extern Sint16 shared_breakable_container_models_signed_halfwords_1[86];
+extern CnkNormalStream8 shared_breakable_container_models_cnk_normal_stream8_records;
+extern NJS_CNK_MODEL wood_container_chunk_model;
+extern NJS_POINT3 shared_breakable_container_models_points[8];
+extern NJS_VECTOR shared_breakable_container_models_vectors[8];
+extern NJS_TEX shared_breakable_container_models_texture_coords[20];
+extern GJS_ARRAY shared_breakable_container_models_vertex_arrays[4];
+extern GJS_MATERIAL shared_breakable_container_models_ginja_materials_1[10];
+extern GJS_MATERIAL shared_breakable_container_models_ginja_materials_2[1];
+extern Uint8 shared_breakable_container_models_bytes_1[32];
+extern Uint8 shared_breakable_container_models_bytes_2[96];
+extern GJS_MESHSET shared_breakable_container_models_mesh_sets[2];
+extern GJS_MODEL wood_container_model;
+extern NJS_TEXNAME shared_breakable_container_models_texture_names_2[1];
+extern NJS_TEXLIST shared_breakable_container_models_texture_list_1;
+extern Sint16 shared_breakable_container_models_signed_halfwords_2[216];
+extern CnkNormalStream26 shared_breakable_container_models_cnk_normal_stream26_records;
+extern NJS_CNK_MODEL shared_breakable_container_models_chunk_model_1;
+extern NJS_TEXNAME shared_breakable_container_models_texture_names_3[1];
+extern NJS_TEXLIST shared_breakable_container_models_texture_list_2;
+extern Sint16 shared_breakable_container_models_signed_halfwords_3[132];
+extern CnkNormalStream16 shared_breakable_container_models_cnk_normal_stream16_records;
+extern NJS_CNK_MODEL shared_breakable_container_models_chunk_model_2;
+extern NJS_TEXNAME shared_breakable_container_models_texture_names_4[1];
+extern NJS_TEXLIST shared_breakable_container_models_texture_list_3;
+extern Sint16 shared_breakable_container_models_signed_halfwords_4[198];
+extern CnkNormalStream22 shared_breakable_container_models_cnk_normal_stream22_records;
+extern NJS_CNK_MODEL shared_breakable_container_models_chunk_model_3;
+
+char shared_breakable_container_models_sikake_18_128_text[14] __attribute__((aligned(4))) = "sikake_18_128";
+
+char shared_breakable_container_models_sikake_19_128_text[14] __attribute__((aligned(4))) = "sikake_19_128";
+
+NJS_TEXNAME shared_breakable_container_models_texture_names_1[2] = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_texture_names_01.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_texture_names_1.inc"
+#endif
+    { shared_breakable_container_models_texture_names_1_fields_0(shared_breakable_container_models_sikake_18_128_text) },
+    { shared_breakable_container_models_texture_names_1_fields_1(shared_breakable_container_models_sikake_19_128_text) },
+};
+
+NJS_TEXLIST wood_container_texture_list = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/wood_container_texture_list.inc"
+#else
+#include "assets/Boss_GolemED/wood_container_texture_list.inc"
+#endif
+    wood_container_texture_list_fields_0(shared_breakable_container_models_texture_names_1)
+};
+
+Sint16 shared_breakable_container_models_signed_halfwords_1[86] = {
+ASSET_shared_breakable_container_models_signed_halfwords_1
+};
+
+CnkNormalStream8 shared_breakable_container_models_cnk_normal_stream8_records = {
+ASSET_shared_breakable_container_models_cnk_normal_stream8_records
+};
+
+NJS_CNK_MODEL wood_container_chunk_model = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/wood_container_chunk_model.inc"
+#else
+#include "assets/Boss_GolemED/wood_container_chunk_model.inc"
+#endif
+    wood_container_chunk_model_fields_0((Sint32*)&shared_breakable_container_models_cnk_normal_stream8_records, shared_breakable_container_models_signed_halfwords_1)
+};
+
+NJS_POINT3 shared_breakable_container_models_points[8] = {
+ASSET_shared_breakable_container_models_points
+};
+
+NJS_VECTOR shared_breakable_container_models_vectors[8] = {
+ASSET_shared_breakable_container_models_vectors
+};
+
+NJS_TEX shared_breakable_container_models_texture_coords[20] = {
+ASSET_shared_breakable_container_models_texture_coords
+};
+
+GJS_ARRAY shared_breakable_container_models_vertex_arrays[4] = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_vertex_arrays.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_vertex_arrays.inc"
+#endif
+    { shared_breakable_container_models_vertex_arrays_fields_0(shared_breakable_container_models_points) },
+    { shared_breakable_container_models_vertex_arrays_fields_1(shared_breakable_container_models_vectors) },
+    { shared_breakable_container_models_vertex_arrays_fields_2(shared_breakable_container_models_texture_coords) },
+    { shared_breakable_container_models_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL shared_breakable_container_models_ginja_materials_1[10] = {
+ASSET_shared_breakable_container_models_ginja_materials_1
+};
+
+GJS_MATERIAL shared_breakable_container_models_ginja_materials_2[1] = {
+ASSET_shared_breakable_container_models_ginja_materials_2
+};
+
+Uint8 shared_breakable_container_models_bytes_1[32] __attribute__((aligned(32))) = {
+ASSET_shared_breakable_container_models_bytes_1
+};
+
+Uint8 shared_breakable_container_models_bytes_2[96] __attribute__((aligned(32))) = {
+ASSET_shared_breakable_container_models_bytes_2
+};
+
+GJS_MESHSET shared_breakable_container_models_mesh_sets[2] = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_mesh_sets.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_mesh_sets.inc"
+#endif
+    { shared_breakable_container_models_mesh_sets_fields_0(shared_breakable_container_models_ginja_materials_1, shared_breakable_container_models_bytes_1) },
+    { shared_breakable_container_models_mesh_sets_fields_1(shared_breakable_container_models_ginja_materials_2, shared_breakable_container_models_bytes_2) },
+};
+
+GJS_MODEL wood_container_model = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/wood_container_model.inc"
+#else
+#include "assets/Boss_GolemED/wood_container_model.inc"
+#endif
+    wood_container_model_fields_0(shared_breakable_container_models_vertex_arrays, NULL, shared_breakable_container_models_mesh_sets, NULL)
+};
+
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+NJS_TEXNAME final_rush_breakable_container_models_texture_descriptors_01[1] = { { final_rush_breakable_container_models_sikake_18_128_texture_name, 0x0u, 0x0u } };
+#else
+NJS_TEXNAME shared_breakable_container_models_texture_names_2[1] = {
+#include "assets/Boss_GolemED/shared_breakable_container_models_texture_names_2.inc"
+    { shared_breakable_container_models_texture_names_2_fields_0(shared_breakable_container_models_sikake_18_128_text) },
+};
+#endif
+
+NJS_TEXLIST shared_breakable_container_models_texture_list_1 = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_texture_list_01.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_texture_list_1.inc"
+#endif
+    shared_breakable_container_models_texture_list_1_fields_0(shared_breakable_container_models_texture_names_2)
+};
+
+Sint16 shared_breakable_container_models_signed_halfwords_2[216] = {
+ASSET_shared_breakable_container_models_signed_halfwords_2
+};
+
+CnkNormalStream26 shared_breakable_container_models_cnk_normal_stream26_records = {
+ASSET_shared_breakable_container_models_cnk_normal_stream26_records
+};
+
+NJS_CNK_MODEL shared_breakable_container_models_chunk_model_1 = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_model_01.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_chunk_model_1.inc"
+#endif
+    shared_breakable_container_models_chunk_model_1_fields_0((Sint32*)&shared_breakable_container_models_cnk_normal_stream26_records, shared_breakable_container_models_signed_halfwords_2)
+};
+
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+NJS_TEXNAME final_rush_breakable_container_models_texture_descriptors_02[1] = { { final_rush_breakable_container_models_sikake_18_128_texture_name, 0x0u, 0x0u } };
+#else
+NJS_TEXNAME shared_breakable_container_models_texture_names_3[1] = {
+#include "assets/Boss_GolemED/shared_breakable_container_models_texture_names_3.inc"
+    { shared_breakable_container_models_texture_names_3_fields_0(shared_breakable_container_models_sikake_18_128_text) },
+};
+#endif
+
+NJS_TEXLIST shared_breakable_container_models_texture_list_2 = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_texture_list_02.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_texture_list_2.inc"
+#endif
+    shared_breakable_container_models_texture_list_2_fields_0(shared_breakable_container_models_texture_names_3)
+};
+
+Sint16 shared_breakable_container_models_signed_halfwords_3[132] = {
+ASSET_shared_breakable_container_models_signed_halfwords_3
+};
+
+CnkNormalStream16 shared_breakable_container_models_cnk_normal_stream16_records = {
+ASSET_shared_breakable_container_models_cnk_normal_stream16_records
+};
+
+NJS_CNK_MODEL shared_breakable_container_models_chunk_model_2 = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_model_02.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_chunk_model_2.inc"
+#endif
+    shared_breakable_container_models_chunk_model_2_fields_0((Sint32*)&shared_breakable_container_models_cnk_normal_stream16_records, shared_breakable_container_models_signed_halfwords_3)
+};
+
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+NJS_TEXNAME final_rush_breakable_container_models_texture_descriptors_03[1] = { { final_rush_breakable_container_models_sikake_18_128_texture_name, 0x0u, 0x0u } };
+#else
+NJS_TEXNAME shared_breakable_container_models_texture_names_4[1] = {
+#include "assets/Boss_GolemED/shared_breakable_container_models_texture_names_4.inc"
+    { shared_breakable_container_models_texture_names_4_fields_0(shared_breakable_container_models_sikake_18_128_text) },
+};
+#endif
+
+NJS_TEXLIST shared_breakable_container_models_texture_list_3 = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_texture_list_03.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_texture_list_3.inc"
+#endif
+    shared_breakable_container_models_texture_list_3_fields_0(shared_breakable_container_models_texture_names_4)
+};
+
+Sint16 shared_breakable_container_models_signed_halfwords_4[198] = {
+ASSET_shared_breakable_container_models_signed_halfwords_4
+};
+
+CnkNormalStream22 shared_breakable_container_models_cnk_normal_stream22_records = {
+ASSET_shared_breakable_container_models_cnk_normal_stream22_records
+};
+
+NJS_CNK_MODEL shared_breakable_container_models_chunk_model_3 = {
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "assets/stg30D/final_rush_breakable_container_models_model_03.inc"
+#else
+#include "assets/Boss_GolemED/shared_breakable_container_models_chunk_model_3.inc"
+#endif
+    shared_breakable_container_models_chunk_model_3_fields_0((Sint32*)&shared_breakable_container_models_cnk_normal_stream22_records, shared_breakable_container_models_signed_halfwords_4)
+};
+#if defined(STAGE_STG30_FINAL_RUSH_ASSETS_BREAKABLE_CONTAINER_MODELS_VARIANT)
+#include "src/OBJECT/shared/assets/mechanisms/props/breakable_container_resource_data.inc"
+#else
+
+#endif

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "SignEndBobAmplitude!.data:0x3ab0c",
+      "format": "asset:f32",
+      "name": "ASSET_SignEndBobAmplitude"
+    },
+    {
+      "symbol": "SignEndBobSpeed!.data:0x3ab10",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndBobSpeed"
+    },
+    {
+      "symbol": "SignEndCollision!.data:0x3aad4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SignEndCollision"
+    },
+    {
+      "symbol": "SignEndColorA!.data:0x3ab04",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndColorA"
+    },
+    {
+      "symbol": "SignEndColorB!.data:0x3ab08",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndColorB"
+    },
+    {
+      "symbol": "SignEndPulseSpeed!.data:0x3ab14",
+      "format": "asset:u32",
+      "name": "ASSET_SignEndPulseSpeed"
+    }
+  ]
+}

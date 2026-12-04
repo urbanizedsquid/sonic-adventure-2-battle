@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_chain_enemy_mesh_vertices!.data:0xd9944",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_final_chase_chain_enemy_mesh_vertices"
+    },
+    {
+      "symbol": "final_chase_chain_enemy_mesh_polygons!.data:0xd95d4",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_final_chase_chain_enemy_mesh_polygons"
+    }
+  ]
+}

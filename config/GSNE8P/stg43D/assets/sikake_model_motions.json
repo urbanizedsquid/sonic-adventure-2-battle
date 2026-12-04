@@ -1,0 +1,409 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_collision_shapes!.data:0x60b88",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_collision_shapes"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_trail_scale!.data:0x60bf0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_60BF0"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_particle_speed!.data:0x60bf4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_60BF4"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_particle_rise!.data:0x60bf8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_60BF8"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_rise_step!.data:0x60c04",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_60C04"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_idle_animation_step!.data:0x60c08",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_60C08"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_active_animation_step!.data:0x60c0c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_60C0C"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_idle_rotation_step!.data:0x60be8",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_43_data_60BE8"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_active_rotation_step!.data:0x60bec",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_43_data_60BEC"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_pulse_on_frames!.data:0x60bfc",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_43_data_60BFC"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_pulse_period!.data:0x60c00",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_43_data_60C00"
+    },
+    {
+      "symbol": "cosmic_wall_goal_ring_callback_angle!.data:0x60c4c",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_43_data_60C4C"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vectors_01!.data:0x60c10",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vectors_02!.data:0x60c1c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vectors_03!.data:0x60c28",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vectors_04!.data:0x60c34",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vectors_04"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vectors_05!.data:0x60c40",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vectors_05"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vectors_06!.data:0x60c50",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vectors_06"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vectors_07!.data:0x60c5c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vectors_07"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_model_01_polygon_commands!.data:0x5b3b0",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_01!.data:0x5b680",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_01"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_model_02_polygon_commands!.data:0x5c3a0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_02!.data:0x5c3f0",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_02"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_model_03_polygon_commands!.data:0x5c4e8",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_03!.data:0x5c538",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_03"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_01_model_polygon_commands!.data:0x5c694",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_04!.data:0x5c79c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_04"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_02_model_polygon_commands!.data:0x5c978",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_05!.data:0x5ca78",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_05"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_03_model_polygon_commands!.data:0x5cc24",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_06!.data:0x5cd30",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_06"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_04_model_polygon_commands!.data:0x5cedc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_07!.data:0x5cf9c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_07"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_05_model_polygon_commands!.data:0x5d100",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_08!.data:0x5d208",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_08"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_06_model_polygon_commands!.data:0x5d3e4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_09!.data:0x5d418",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_09"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_07_model_polygon_commands!.data:0x5d4d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_10!.data:0x5d508",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_10"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_08_model_polygon_commands!.data:0x5d5c4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_08_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_11!.data:0x5d874",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_11"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_09_model_polygon_commands!.data:0x5dc78",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_09_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_12!.data:0x5ddec",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_12"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_float_keys_01!.data:0x5e070",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_float_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_01!.data:0x5e090",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_02!.data:0x5e0b0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_03!.data:0x5e150",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_03"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_04!.data:0x5e1f0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_04"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_05!.data:0x5e290",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_05"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_06!.data:0x5e330",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_06"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_07!.data:0x5e3d0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_07"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_08!.data:0x5e3f0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_08"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_09!.data:0x5e410",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_09"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_10_model_polygon_commands!.data:0x5e594",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_10_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_13!.data:0x5e69c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_13"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_11_model_polygon_commands!.data:0x5e878",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_11_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_14!.data:0x5e978",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_14"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_12_model_polygon_commands!.data:0x5eb24",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_12_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_15!.data:0x5ec30",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_15"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_13_model_polygon_commands!.data:0x5eddc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_13_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_16!.data:0x5ee9c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_16"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_14_model_polygon_commands!.data:0x5f000",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_14_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_17!.data:0x5f108",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_17"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_15_model_polygon_commands!.data:0x5f2e4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_15_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_18!.data:0x5f318",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_18"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_16_model_polygon_commands!.data:0x5f3d4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_16_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_19!.data:0x5f408",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_19"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_17_model_polygon_commands!.data:0x5f4c4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_17_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_20!.data:0x5f774",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_20"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_18_model_polygon_commands!.data:0x5fb78",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_18_model_polygon_commands"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_vertex_commands_21!.data:0x5fcec",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_vertex_commands_21"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_float_keys_02!.data:0x5ff70",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_float_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_10!.data:0x600b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_10"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_11!.data:0x600d0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_11"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_12!.data:0x60210",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_12"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_13!.data:0x60350",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_13"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_14!.data:0x60490",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_14"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_15!.data:0x605d0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_15"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_16!.data:0x60710",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_16"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_17!.data:0x60850",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_17"
+    },
+    {
+      "symbol": "cosmic_wall_sikake_model_motions_angle_keys_18!.data:0x60990",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_cosmic_wall_sikake_model_motions_angle_keys_18"
+    }
+  ]
+}

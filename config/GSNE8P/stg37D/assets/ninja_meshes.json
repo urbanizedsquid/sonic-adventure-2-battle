@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_04_model_polygons!.data:0xf2b48",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_04_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_01_vertices!.data:0xf1760",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_01_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_02_model_polygons!.data:0xf1bc4",
+      "format": "asset:Sint16:493",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_02_vertices!.data:0xf1fa0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_02_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_03_model_polygons!.data:0xf2524",
+      "format": "asset:Sint16:307",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_03_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_03_vertices!.data:0xf278c",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_03_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_04_vertices!.data:0xf2c2c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_04_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_ninja_meshes_01_model_polygon_commands!.data:0xf13f0",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_rouge_ninja_meshes_01_model_polygon_commands"
+    }
+  ]
+}

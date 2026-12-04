@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x120950",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x120a88",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x120bc0",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_1_1_materials!.data:0x120d30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_1_2_materials!.data:0x120d80",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_1_1_display_list!.data:0x120da0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_1_2_display_list!.data:0x120ea0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x120f7c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x120fc4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x12100c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_2_1_materials!.data:0x12107c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_2_1_display_list!.data:0x1210e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_model_3_vertex_arrays_1_components!.data:0x12118c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_model_3_vertex_arrays_2_components!.data:0x121594",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_model_3_vertex_arrays_3_components!.data:0x12199c",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_1_materials!.data:0x121dcc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_2_materials!.data:0x121e1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_3_materials!.data:0x121e24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "green_forest_spring_platform_models_geometry_meshes_3_4_materials!.data:0x121e2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_forest_spring_platform_models_geometry_meshes_3_4_materials"
+    }
+  ]
+}

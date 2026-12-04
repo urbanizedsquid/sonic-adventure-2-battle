@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "MetalHarbor2pStageLandPalette!.data:0x13c42c",
+      "format": "asset:Fields_R_u32_u32_E:14",
+      "name": "ASSET_MetalHarbor2pStageLandPalette"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_speed_base!.data:0x13c52c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_57_data_13C52C"
+    },
+    {
+      "symbol": "metal_harbor_2p_stage_speed_variation!.data:0x13c530",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_57_data_13C530"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_object_model_lighting_values!.data:0x13c3d4",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_metal_harbor_2p_basic_object_model_lighting_values"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_object_model_positions_01!.data:0x13c49c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_metal_harbor_2p_basic_object_model_positions_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_object_model_positions_02!.data:0x13c4a8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_metal_harbor_2p_basic_object_model_positions_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_object_model_model_mesh_sets_polygon_indices!.data:0x13c2e0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_metal_harbor_2p_basic_object_model_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_object_model_points!.data:0x13c304",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_metal_harbor_2p_basic_object_model_points"
+    },
+    {
+      "symbol": "metal_harbor_2p_basic_object_model_vectors!.data:0x13c334",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_metal_harbor_2p_basic_object_model_vectors"
+    }
+  ]
+}

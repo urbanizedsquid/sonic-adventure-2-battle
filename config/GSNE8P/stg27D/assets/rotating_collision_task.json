@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_rotating_collision_task_parameters!.rodata:0x140",
+      "format": "asset:float:2",
+      "name": "ASSET_lost_colony_rotating_collision_task_parameters"
+    }
+  ]
+}

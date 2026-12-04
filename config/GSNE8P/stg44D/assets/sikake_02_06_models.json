@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceSikake0206ModelsCollisionShapes!.data:0x620c0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_MadSpaceSikake0206ModelsCollisionShapes"
+    },
+    {
+      "symbol": "MadSpaceSikake0206ModelsUvprogram41164c427f4c!.data:0x6205c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A10_R_s16_s16_E_E_E",
+      "name": "ASSET_MadSpaceSikake0206ModelsUvprogram41164c427f4c"
+    }
+  ]
+}

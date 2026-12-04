@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "shared_interaction_models_points!.data:0xefbf8",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_shared_interaction_models_points"
+    },
+    {
+      "symbol": "shared_interaction_models_vectors!.data:0xf01f8",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_shared_interaction_models_vectors"
+    },
+    {
+      "symbol": "shared_interaction_models_texture_coords!.data:0xf07f8",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_shared_interaction_models_texture_coords"
+    },
+    {
+      "symbol": "shared_interaction_models_ginja_materials_1_storage!.data:0xf0c68",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_interaction_models_ginja_materials_1_storage"
+    },
+    {
+      "symbol": "shared_interaction_models_ginja_materials_2_storage!.data:0xf0cb8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_interaction_models_ginja_materials_2_storage"
+    },
+    {
+      "symbol": "shared_interaction_models_ginja_materials_3_storage!.data:0xf0cc0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_interaction_models_ginja_materials_3_storage"
+    },
+    {
+      "symbol": "shared_interaction_models_ginja_materials_4_storage!.data:0xf0cc8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_shared_interaction_models_ginja_materials_4_storage"
+    },
+    {
+      "symbol": "shared_interaction_models_ginja_materials_5_storage!.data:0xf0cd8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_interaction_models_ginja_materials_5_storage"
+    }
+  ]
+}

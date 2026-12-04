@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_model_resources_collision_shapes!.data:0x4c4a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_weapons_bed_model_resources_collision_shapes"
+    },
+    {
+      "symbol": "weapons_bed_moving_platform_bounce_gravity_step!.data:0x4c4dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_4C4DC"
+    },
+    {
+      "symbol": "weapons_bed_moving_platform_bounce_tilt_amplitude!.data:0x4c4e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_4C4E4"
+    },
+    {
+      "symbol": "weapons_bed_moving_platform_bounce_restitution!.data:0x4c4e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_4C4E0"
+    },
+    {
+      "symbol": "weapons_bed_moving_breakable_platform_velocity_multiplier!.data:0x4c4e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_4C4E8"
+    },
+    {
+      "symbol": "weapons_bed_moving_platform_roller_turn_per_unit!.data:0x4c4a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_4C4A4"
+    },
+    {
+      "symbol": "weapons_bed_moving_breakable_platform_exec_float_two_2!.data:0x4c4d8",
+      "format": "asset:f32",
+      "name": "ASSET_weapons_bed_moving_breakable_platform_exec_float_two_2"
+    }
+  ]
+}

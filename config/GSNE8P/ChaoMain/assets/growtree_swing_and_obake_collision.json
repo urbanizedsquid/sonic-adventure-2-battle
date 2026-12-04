@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "alTreeFruitDropGrowthThreshold!.rodata:0x86e0",
+      "format": "asset:f32",
+      "name": "ASSET_alTreeFruitDropGrowthThreshold"
+    },
+    {
+      "symbol": "alTreeFruitGrowthStep!.rodata:0x86dc",
+      "format": "asset:f32",
+      "name": "ASSET_alTreeFruitGrowthStep"
+    },
+    {
+      "symbol": "alTreeFruitRandomDropChance!.rodata:0x86e4",
+      "format": "asset:f32",
+      "name": "ASSET_alTreeFruitRandomDropChance"
+    },
+    {
+      "symbol": "alTreeFruitTargetGrowthStep!.rodata:0x86d8",
+      "format": "asset:f32",
+      "name": "ASSET_alTreeFruitTargetGrowthStep"
+    },
+    {
+      "symbol": "chao_growtree_dropped_fruit_degrees_to_angle_units!.rodata:0x86f8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_growtree_swing_and_obake_collision_collision_shapes"
+    },
+    {
+      "symbol": "chao_growtree_dropped_fruit_horizontal_kick!.rodata:0x86ec",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86EC"
+    },
+    {
+      "symbol": "chao_growtree_swing_release_threshold!.rodata:0x86d0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86D0"
+    },
+    {
+      "symbol": "chao_growtree_leaf_width_swing_gain!.rodata:0x870c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_870C"
+    },
+    {
+      "symbol": "chao_growtree_swing_engagement_threshold!.rodata:0x86d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86D4"
+    },
+    {
+      "symbol": "chao_growtree_fruit_width_decay!.rodata:0x8708",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8708"
+    },
+    {
+      "symbol": "chao_growtree_fruit_width_cap!.rodata:0x8704",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8704"
+    },
+    {
+      "symbol": "chao_growtree_dropped_fruit_heading_range_degrees!.rodata:0x8700",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_8700"
+    },
+    {
+      "symbol": "alo_grow_tree_executor_float_half!.rodata:0x86f0",
+      "format": "asset:f32",
+      "name": "ASSET_alo_grow_tree_executor_float_half"
+    },
+    {
+      "symbol": "alo_grow_tree_executor_float_minus_one!.rodata:0x86f4",
+      "format": "asset:f32",
+      "name": "ASSET_alo_grow_tree_executor_float_minus_one"
+    },
+    {
+      "symbol": "alo_obake_head_create_collision_shapes!.rodata:0x8718",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_alo_obake_head_create_collision_shapes"
+    },
+    {
+      "symbol": "chao_growtree_initial_fruit_growth_random_range!.rodata:0x86e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_86E8"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_path_enemy_routes_collision_shapes!.data:0xc7368",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_sand_ocean_path_enemy_routes_collision_shapes"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_1!.data:0xc5f30",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_shared_path_enemy_routes_route_points_1"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_10!.data:0xc7050",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_shared_path_enemy_routes_route_points_10"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_11!.data:0xc713c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_shared_path_enemy_routes_route_points_11"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_2!.data:0xc6044",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_shared_path_enemy_routes_route_points_2"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_3!.data:0xc6270",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_shared_path_enemy_routes_route_points_3"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_4!.data:0xc63c0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_shared_path_enemy_routes_route_points_4"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_5!.data:0xc690c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_shared_path_enemy_routes_route_points_5"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_6!.data:0xc6b9c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_shared_path_enemy_routes_route_points_6"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_7!.data:0xc6bfc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_shared_path_enemy_routes_route_points_7"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_8!.data:0xc6ce8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_shared_path_enemy_routes_route_points_8"
+    },
+    {
+      "symbol": "shared_path_enemy_routes_route_points_9!.data:0xc6eec",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_shared_path_enemy_routes_route_points_9"
+    }
+  ]
+}

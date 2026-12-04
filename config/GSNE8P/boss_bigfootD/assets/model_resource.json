@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_model_resources_chunk_object_1_model_polygon_list!.data:0xb7420",
+      "format": "asset:Sint16:79",
+      "name": "ASSET_big_foot_model_resources_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "big_foot_model_resources_chunk_object_2_model_polygon_list!.data:0xb7684",
+      "format": "asset:Sint16:79",
+      "name": "ASSET_big_foot_model_resources_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "big_foot_model_resources_chunk_object_4_model_polygon_list!.data:0xb8990",
+      "format": "asset:Sint16:75",
+      "name": "ASSET_big_foot_model_resources_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "big_foot_model_resources_chunk_object_5_model_polygon_list!.data:0xb8bec",
+      "format": "asset:Sint16:75",
+      "name": "ASSET_big_foot_model_resources_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "big_foot_model_resources_chunk_model_6_polygon_list!.data:0xb8e48",
+      "format": "asset:Sint16:887",
+      "name": "ASSET_big_foot_model_resources_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "big_foot_model_resources_chunk_object_3_model_polygon_list!.data:0xb78e8",
+      "format": "asset:Sint16:873",
+      "name": "ASSET_big_foot_model_resources_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "big_foot_model_resources_vertex_list_1!.data:0xb74c0",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_big_foot_model_resources_vertex_list_1"
+    },
+    {
+      "symbol": "big_foot_model_resources_vertex_list_2!.data:0xb7724",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_big_foot_model_resources_vertex_list_2"
+    },
+    {
+      "symbol": "big_foot_model_resources_vertex_list_3!.data:0xb7fbc",
+      "format": "asset:CnkNormalStream101",
+      "name": "ASSET_big_foot_model_resources_vertex_list_3"
+    },
+    {
+      "symbol": "big_foot_model_resources_vertex_list_4!.data:0xb8a28",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_big_foot_model_resources_vertex_list_4"
+    },
+    {
+      "symbol": "big_foot_model_resources_vertex_list_5!.data:0xb8c84",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_big_foot_model_resources_vertex_list_5"
+    },
+    {
+      "symbol": "big_foot_model_resources_vertex_list_6!.data:0xb9538",
+      "format": "asset:CnkNormalStream99",
+      "name": "ASSET_big_foot_model_resources_vertex_list_6"
+    }
+  ]
+}

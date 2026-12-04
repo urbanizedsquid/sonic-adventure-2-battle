@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "CosmicWall2pSavepointModelsSignedShortValues_01!.data:0x5faa4",
+      "format": "asset:Sint16:396",
+      "name": "ASSET_CosmicWall2pSavepointModelsSignedShortValues_01"
+    },
+    {
+      "symbol": "CosmicWall2pSavepointModelsSignedShortValues_02!.data:0x60238",
+      "format": "asset:Sint16:396",
+      "name": "ASSET_CosmicWall2pSavepointModelsSignedShortValues_02"
+    },
+    {
+      "symbol": "CosmicWall2pSavepointModelsSignedShortValues_03!.data:0x609cc",
+      "format": "asset:Sint16:846",
+      "name": "ASSET_CosmicWall2pSavepointModelsSignedShortValues_03"
+    },
+    {
+      "symbol": "CosmicWall2pSavepointModelsVertices_01!.data:0x5fdbc",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_CosmicWall2pSavepointModelsVertices_01"
+    },
+    {
+      "symbol": "CosmicWall2pSavepointModelsVertices_02!.data:0x60550",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_CosmicWall2pSavepointModelsVertices_02"
+    },
+    {
+      "symbol": "CosmicWall2pSavepointModelsVertices_03!.data:0x61068",
+      "format": "asset:CnkNormalStream82",
+      "name": "ASSET_CosmicWall2pSavepointModelsVertices_03"
+    }
+  ]
+}

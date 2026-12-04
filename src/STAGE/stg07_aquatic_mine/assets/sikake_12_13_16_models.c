@@ -1,0 +1,714 @@
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#define aquatic_mine_sikake_01_128_label_7 dry_lagoon_2p_sikake_12_13_16_models_sikake_01_128_name
+#define aquatic_mine_sikake_02_128_label_4 dry_lagoon_2p_sikake_12_13_16_models_sikake_02_128_name
+#define aquatic_mine_sikake_03_64_label_3 TextureNameSikake0364
+#define aquatic_mine_sikake_04_64_label_6 TextureNameSikake0464
+#define aquatic_mine_sikake_12_64_label_2 TextureNameSikake1264
+#define aquatic_mine_sikake_13_64_label_2 TextureNameSikake1364
+#define aquatic_mine_sikake_16_64_label_2 TextureNameSikake1664
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01
+#define aquatic_mine_sikake_12_13_16_models_chunk_object_model_polygon_list dry_lagoon_2p_sikake_12_13_16_models_01_model_polygons
+#define aquatic_mine_sikake_12_13_16_models_vertex_list_1 dry_lagoon_2p_sikake_12_13_16_models_01_vertices
+#define aquatic_mine_sikake_12_13_16_models_chunk_object_model dry_lagoon_2p_sikake_12_13_16_models_01_model
+#define aquatic_mine_sikake_12_13_16_models_chunk_object dry_lagoon_2p_sikake_12_13_16_models_object_01
+#define aquatic_mine_sikake_12_13_16_models_chunk_model_2_polygon_list dry_lagoon_2p_sikake_12_13_16_models_model_01_polygons
+#define aquatic_mine_sikake_12_13_16_models_vertex_list_2 dry_lagoon_2p_sikake_12_13_16_models_02_vertices
+#define aquatic_mine_sikake_12_13_16_models_chunk_model_2 dry_lagoon_2p_sikake_12_13_16_models_model_01
+#define aquatic_mine_sikake_12_13_16_models_texture_names_2 dry_lagoon_2p_sikake_12_13_16_models_texture_names_02
+#define aquatic_mine_sikake_12_13_16_models_chunk_model_3_polygon_list dry_lagoon_2p_sikake_12_13_16_models_model_02_polygons
+#define aquatic_mine_sikake_12_13_16_models_chunk_model_3 dry_lagoon_2p_sikake_12_13_16_models_model_02
+#define aquatic_mine_sikake_12_13_16_models_points_1 dry_lagoon_2p_sikake_12_13_16_models_positions_01
+#define aquatic_mine_sikake_12_13_16_models_vectors_1 dry_lagoon_2p_sikake_12_13_16_models_vectors_01
+#define aquatic_mine_sikake_12_13_16_models_textures_1 dry_lagoon_2p_sikake_12_13_16_models_uvs_01
+#define aquatic_mine_sikake_12_13_16_models_geometry_object_model_vertex_arrays dry_lagoon_2p_sikake_12_13_16_models_04_vertex_arrays
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_1 dry_lagoon_2p_sikake_12_13_16_models_materials_01
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_2 dry_lagoon_2p_sikake_12_13_16_models_materials_02
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_1_display_list dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets_display_list
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_2_display_list dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets_display_list_01
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_1 dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets
+#define aquatic_mine_sikake_12_13_16_models_geometry_object_model dry_lagoon_2p_sikake_12_13_16_models_02_model
+#define aquatic_mine_sikake_12_13_16_models_geometry_object dry_lagoon_2p_sikake_12_13_16_models_object_02
+#define aquatic_mine_sikake_12_13_16_models_points_2 dry_lagoon_2p_sikake_12_13_16_models_positions_02
+#define aquatic_mine_sikake_12_13_16_models_vectors_2 dry_lagoon_2p_sikake_12_13_16_models_vectors_02
+#define aquatic_mine_sikake_12_13_16_models_textures_2 dry_lagoon_2p_sikake_12_13_16_models_uvs_02
+#define aquatic_mine_sikake_12_13_16_models_geometry_model_2_vertex_arrays dry_lagoon_2p_sikake_12_13_16_models_05_vertex_arrays
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_3 dry_lagoon_2p_sikake_12_13_16_models_materials_03
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_4 dry_lagoon_2p_sikake_12_13_16_models_materials_04
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_5 dry_lagoon_2p_sikake_12_13_16_models_materials_05
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_6 dry_lagoon_2p_sikake_12_13_16_models_materials_06
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_7 dry_lagoon_2p_sikake_12_13_16_models_materials_07
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_8 dry_lagoon_2p_sikake_12_13_16_models_materials_08
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_1_display_list dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_2_display_list dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_01
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_3_display_list dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_02
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_4_display_list dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_03
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_5_display_list dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_04
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_6_display_list dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_05
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2 dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets
+#define aquatic_mine_sikake_12_13_16_models_geometry_materials_9 dry_lagoon_2p_sikake_12_13_16_models_materials_09
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_1_display_list dry_lagoon_2p_sikake_12_13_16_models_05_transparent_mesh_sets_display_list
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_3 dry_lagoon_2p_sikake_12_13_16_models_05_transparent_mesh_sets
+#define aquatic_mine_sikake_12_13_16_models_geometry_model_2 dry_lagoon_2p_sikake_12_13_16_models_model_03
+#define ASSET_aquatic_mine_sikake_01_128_label_7 ASSET_dry_lagoon_2p_sikake_12_13_16_models_sikake_01_128_name
+#define ASSET_aquatic_mine_sikake_02_128_label_4 ASSET_dry_lagoon_2p_sikake_12_13_16_models_sikake_02_128_name
+#define ASSET_aquatic_mine_sikake_03_64_label_3 ASSET_TextureNameSikake0364
+#define ASSET_aquatic_mine_sikake_04_64_label_6 ASSET_TextureNameSikake0464
+#define ASSET_aquatic_mine_sikake_12_64_label_2 ASSET_TextureNameSikake1264
+#define ASSET_aquatic_mine_sikake_13_64_label_2 ASSET_TextureNameSikake1364
+#define ASSET_aquatic_mine_sikake_16_64_label_2 ASSET_TextureNameSikake1664
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_0 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01_fields_0
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_1 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01_fields_1
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_2 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01_fields_2
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_3 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01_fields_3
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_4 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01_fields_4
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_5 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01_fields_5
+#define aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_6 dry_lagoon_2p_sikake_12_13_16_models_texture_names_01_fields_6
+#define ASSET_aquatic_mine_sikake_12_13_16_models_chunk_object_model_polygon_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_01_model_polygons
+#define ASSET_aquatic_mine_sikake_12_13_16_models_vertex_list_1 ASSET_dry_lagoon_2p_sikake_12_13_16_models_01_vertices
+#define aquatic_mine_sikake_12_13_16_models_chunk_object_model_fields_0 dry_lagoon_2p_sikake_12_13_16_models_01_model_fields_0
+#define aquatic_mine_sikake_12_13_16_models_chunk_object_fields_0 dry_lagoon_2p_sikake_12_13_16_models_object_01_fields_0
+#define ASSET_aquatic_mine_sikake_12_13_16_models_chunk_model_2_polygon_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_model_01_polygons
+#define ASSET_aquatic_mine_sikake_12_13_16_models_vertex_list_2 ASSET_dry_lagoon_2p_sikake_12_13_16_models_02_vertices
+#define aquatic_mine_sikake_12_13_16_models_chunk_model_2_fields_0 dry_lagoon_2p_sikake_12_13_16_models_model_01_fields_0
+#define aquatic_mine_sikake_12_13_16_models_texture_names_2_fields_0 dry_lagoon_2p_sikake_12_13_16_models_texture_names_02_fields_0
+#define ASSET_aquatic_mine_sikake_12_13_16_models_chunk_model_3_polygon_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_model_02_polygons
+#define aquatic_mine_sikake_12_13_16_models_chunk_model_3_fields_0 dry_lagoon_2p_sikake_12_13_16_models_model_02_fields_0
+#define ASSET_aquatic_mine_sikake_12_13_16_models_points_1 ASSET_dry_lagoon_2p_sikake_12_13_16_models_positions_01
+#define ASSET_aquatic_mine_sikake_12_13_16_models_vectors_1 ASSET_dry_lagoon_2p_sikake_12_13_16_models_vectors_01
+#define ASSET_aquatic_mine_sikake_12_13_16_models_textures_1 ASSET_dry_lagoon_2p_sikake_12_13_16_models_uvs_01
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_1 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_01
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_2 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_02
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_1_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets_display_list
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_2_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets_display_list_01
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_fields_0 dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets_fields_0
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_fields_1 dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets_fields_1
+#define aquatic_mine_sikake_12_13_16_models_geometry_object_model_fields_0 dry_lagoon_2p_sikake_12_13_16_models_02_model_fields_0
+#define aquatic_mine_sikake_12_13_16_models_geometry_object_fields_0 dry_lagoon_2p_sikake_12_13_16_models_object_02_fields_0
+#define ASSET_aquatic_mine_sikake_12_13_16_models_points_2 ASSET_dry_lagoon_2p_sikake_12_13_16_models_positions_02
+#define ASSET_aquatic_mine_sikake_12_13_16_models_vectors_2 ASSET_dry_lagoon_2p_sikake_12_13_16_models_vectors_02
+#define ASSET_aquatic_mine_sikake_12_13_16_models_textures_2 ASSET_dry_lagoon_2p_sikake_12_13_16_models_uvs_02
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_3 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_03
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_4 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_04
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_5 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_05
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_6 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_06
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_7 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_07
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_8 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_08
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_1_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_2_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_01
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_3_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_02
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_4_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_03
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_5_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_04
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_6_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_display_list_05
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_0 dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_fields_0
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_1 dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_fields_1
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_2 dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_fields_2
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_3 dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_fields_3
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_4 dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_fields_4
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_5 dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets_fields_5
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_9 ASSET_dry_lagoon_2p_sikake_12_13_16_models_materials_09
+#define ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_1_display_list ASSET_dry_lagoon_2p_sikake_12_13_16_models_05_transparent_mesh_sets_display_list
+#define aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_fields_0 lagoon_2p_sikake_12_13_16_models_05_transparent_mesh_sets_fields_0
+#define aquatic_mine_sikake_12_13_16_models_geometry_model_2_fields_0 dry_lagoon_2p_sikake_12_13_16_models_model_03_fields_0
+#define aquatic_mine_sikake_12_13_16_models_texture_lists dry_lagoon_2p_sikake_12_13_16_models_texture_list_table
+#define aquatic_mine_sikake_12_13_16_models_texture_lists_fields_0 dry_lagoon_2p_sikake_12_13_16_models_texture_list_table_fields_0
+#define ProximityRewardGrantAction5 ProximityRewardIgnoreAction5
+#endif
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/sikake_12_13_16_models.inc"
+#else
+#include "assets/stg07D/sikake_12_13_16_models.inc"
+#endif
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include <OBJECT/chunk_geometry.h>
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[52];
+    Uint32 end;
+} CnkNormalStream52;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[71];
+    Uint32 end;
+} CnkNormalStream71;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+typedef char CheckSize_CnkNormalVertex[(sizeof(CnkNormalVertex)==24)?1:-1];
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex)==16)?1:-1];
+typedef char CheckSize_CnkNormalStream52[(sizeof(CnkNormalStream52)==1260)?1:-1];
+typedef char CheckSize_CnkNormalStream71[(sizeof(CnkNormalStream71)==1716)?1:-1];
+typedef char CheckSize_CnkDiffuseStream4[(sizeof(CnkDiffuseStream4)==76)?1:-1];
+extern char aquatic_mine_sikake_01_128_label_7[14];
+extern char aquatic_mine_sikake_02_128_label_4[14];
+extern char aquatic_mine_sikake_03_64_label_3[13];
+extern char aquatic_mine_sikake_04_64_label_6[13];
+extern char aquatic_mine_sikake_12_64_label_2[13];
+extern char aquatic_mine_sikake_13_64_label_2[13];
+extern char aquatic_mine_sikake_16_64_label_2[13];
+extern NJS_TEXNAME aquatic_mine_sikake_12_13_16_models_texture_names_1[7];
+extern NJS_TEXLIST rotating_pickup_texture_list_01;
+extern Sint16 aquatic_mine_sikake_12_13_16_models_chunk_object_model_polygon_list[520];
+extern CnkNormalStream52 aquatic_mine_sikake_12_13_16_models_vertex_list_1;
+extern NJS_CNK_MODEL aquatic_mine_sikake_12_13_16_models_chunk_object_model;
+extern NJS_CNK_OBJECT aquatic_mine_sikake_12_13_16_models_chunk_object;
+extern Sint16 aquatic_mine_sikake_12_13_16_models_chunk_model_2_polygon_list[648];
+extern CnkNormalStream71 aquatic_mine_sikake_12_13_16_models_vertex_list_2;
+extern NJS_CNK_MODEL aquatic_mine_sikake_12_13_16_models_chunk_model_2;
+extern NJS_CNK_OBJECT rotating_pickup_chunk_object_01;
+extern NJS_TEXNAME aquatic_mine_sikake_12_13_16_models_texture_names_2[1];
+extern NJS_TEXLIST rotating_pickup_texture_list_02;
+extern Sint16 aquatic_mine_sikake_12_13_16_models_chunk_model_3_polygon_list[26];
+extern CnkDiffuseStream4 rotating_pickup_unsigned_word;
+extern NJS_CNK_MODEL aquatic_mine_sikake_12_13_16_models_chunk_model_3;
+extern NJS_CNK_OBJECT rotating_pickup_chunk_object_02;
+extern NJS_POINT3 aquatic_mine_sikake_12_13_16_models_points_1[52];
+extern NJS_VECTOR aquatic_mine_sikake_12_13_16_models_vectors_1[52];
+extern NJS_TEX aquatic_mine_sikake_12_13_16_models_textures_1[153];
+extern GJS_ARRAY aquatic_mine_sikake_12_13_16_models_geometry_object_model_vertex_arrays[4];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_1[10];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_2[1];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_1_display_list[64];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_2_display_list[608];
+extern GJS_MESHSET aquatic_mine_sikake_12_13_16_models_geometry_meshes_1[2];
+extern GJS_MODEL aquatic_mine_sikake_12_13_16_models_geometry_object_model;
+extern GJS_OBJECT aquatic_mine_sikake_12_13_16_models_geometry_object;
+extern NJS_POINT3 aquatic_mine_sikake_12_13_16_models_points_2[71];
+extern NJS_VECTOR aquatic_mine_sikake_12_13_16_models_vectors_2[71];
+extern NJS_TEX aquatic_mine_sikake_12_13_16_models_textures_2[181];
+extern GJS_ARRAY aquatic_mine_sikake_12_13_16_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_3[10];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_4[1];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_5[1];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_6[1];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_7[1];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_8[1];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_1_display_list[160];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_2_display_list[192];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_3_display_list[256];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_4_display_list[64];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_5_display_list[160];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_6_display_list[32];
+extern GJS_MESHSET aquatic_mine_sikake_12_13_16_models_geometry_meshes_2[6];
+extern GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_9[9];
+extern Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_1_display_list[32];
+extern GJS_MESHSET aquatic_mine_sikake_12_13_16_models_geometry_meshes_3[1];
+extern GJS_MODEL aquatic_mine_sikake_12_13_16_models_geometry_model_2;
+extern GJS_OBJECT rotating_pickup_object;
+
+/* String. */
+char aquatic_mine_sikake_01_128_label_7[14] = {
+ASSET_aquatic_mine_sikake_01_128_label_7
+};
+
+/* String. */
+char aquatic_mine_sikake_02_128_label_4[14] = {
+ASSET_aquatic_mine_sikake_02_128_label_4
+};
+
+/* String. */
+char aquatic_mine_sikake_03_64_label_3[13] = {
+ASSET_aquatic_mine_sikake_03_64_label_3
+};
+
+/* String. */
+char aquatic_mine_sikake_04_64_label_6[13] = {
+ASSET_aquatic_mine_sikake_04_64_label_6
+};
+
+/* String. */
+char aquatic_mine_sikake_12_64_label_2[13] = {
+ASSET_aquatic_mine_sikake_12_64_label_2
+};
+
+/* String. */
+char aquatic_mine_sikake_13_64_label_2[13] = {
+ASSET_aquatic_mine_sikake_13_64_label_2
+};
+
+/* String. */
+char aquatic_mine_sikake_16_64_label_2[13] = {
+ASSET_aquatic_mine_sikake_16_64_label_2
+};
+
+/* Texture names. */
+NJS_TEXNAME aquatic_mine_sikake_12_13_16_models_texture_names_1[7] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_texture_names_01.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_texture_names_1.inc"
+#endif
+    { aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_0(aquatic_mine_sikake_01_128_label_7) },
+    { aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_1(aquatic_mine_sikake_02_128_label_4) },
+    { aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_2(aquatic_mine_sikake_03_64_label_3) },
+    { aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_3(aquatic_mine_sikake_04_64_label_6) },
+    { aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_4(aquatic_mine_sikake_12_64_label_2) },
+    { aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_5(aquatic_mine_sikake_13_64_label_2) },
+    { aquatic_mine_sikake_12_13_16_models_texture_names_1_fields_6(aquatic_mine_sikake_16_64_label_2) },
+};
+
+/* Texture list. */
+NJS_TEXLIST rotating_pickup_texture_list_01 = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/rotating_pickup_texture_list_01.inc"
+#else
+#include "assets/stg07D/rotating_pickup_texture_list_01.inc"
+#endif
+    rotating_pickup_texture_list_01_fields_0(aquatic_mine_sikake_12_13_16_models_texture_names_1)
+};
+
+/* Chunk polygons. */
+Sint16 aquatic_mine_sikake_12_13_16_models_chunk_object_model_polygon_list[520] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_chunk_object_model_polygon_list
+};
+
+/* Chunk vertices. */
+CnkNormalStream52 aquatic_mine_sikake_12_13_16_models_vertex_list_1 = {
+ASSET_aquatic_mine_sikake_12_13_16_models_vertex_list_1
+};
+
+/* Model. */
+NJS_CNK_MODEL aquatic_mine_sikake_12_13_16_models_chunk_object_model = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_01_model.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_chunk_object_model.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_chunk_object_model_fields_0((Sint32*)&aquatic_mine_sikake_12_13_16_models_vertex_list_1, aquatic_mine_sikake_12_13_16_models_chunk_object_model_polygon_list)
+};
+
+/* Object. */
+NJS_CNK_OBJECT aquatic_mine_sikake_12_13_16_models_chunk_object = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_object_01.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_chunk_object.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_chunk_object_fields_0(&aquatic_mine_sikake_12_13_16_models_chunk_object_model, NULL, NULL)
+};
+
+/* Chunk polygons. */
+Sint16 aquatic_mine_sikake_12_13_16_models_chunk_model_2_polygon_list[648] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_chunk_model_2_polygon_list
+};
+
+/* Chunk vertices. */
+CnkNormalStream71 aquatic_mine_sikake_12_13_16_models_vertex_list_2 = {
+ASSET_aquatic_mine_sikake_12_13_16_models_vertex_list_2
+};
+
+/* Model. */
+NJS_CNK_MODEL aquatic_mine_sikake_12_13_16_models_chunk_model_2 = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_model_01.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_chunk_model_2.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_chunk_model_2_fields_0((Sint32*)&aquatic_mine_sikake_12_13_16_models_vertex_list_2, aquatic_mine_sikake_12_13_16_models_chunk_model_2_polygon_list)
+};
+
+/* Object. */
+NJS_CNK_OBJECT rotating_pickup_chunk_object_01 = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/rotating_pickup_chunk_object_01.inc"
+#else
+#include "assets/stg07D/rotating_pickup_chunk_object_01.inc"
+#endif
+    rotating_pickup_chunk_object_01_fields_0(&aquatic_mine_sikake_12_13_16_models_chunk_model_2, &aquatic_mine_sikake_12_13_16_models_chunk_object, NULL)
+};
+
+/* Texture names. */
+NJS_TEXNAME aquatic_mine_sikake_12_13_16_models_texture_names_2[1] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_texture_names_02.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_texture_names_2.inc"
+#endif
+    { aquatic_mine_sikake_12_13_16_models_texture_names_2_fields_0(aquatic_mine_sikake_13_64_label_2) },
+};
+
+/* Texture list. */
+NJS_TEXLIST rotating_pickup_texture_list_02 = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/rotating_pickup_texture_list_02.inc"
+#else
+#include "assets/stg07D/rotating_pickup_texture_list_02.inc"
+#endif
+    rotating_pickup_texture_list_02_fields_0(aquatic_mine_sikake_12_13_16_models_texture_names_2)
+};
+
+/* Chunk polygons. */
+Sint16 aquatic_mine_sikake_12_13_16_models_chunk_model_3_polygon_list[26] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_chunk_model_3_polygon_list
+};
+
+/* Chunk vertices. */
+CnkDiffuseStream4 rotating_pickup_unsigned_word = {
+ASSET_rotating_pickup_unsigned_word
+};
+
+/* Model. */
+NJS_CNK_MODEL aquatic_mine_sikake_12_13_16_models_chunk_model_3 = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_model_02.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_chunk_model_3.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_chunk_model_3_fields_0((Sint32*)&rotating_pickup_unsigned_word, aquatic_mine_sikake_12_13_16_models_chunk_model_3_polygon_list)
+};
+
+/* Object. */
+NJS_CNK_OBJECT rotating_pickup_chunk_object_02 = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/rotating_pickup_chunk_object_02.inc"
+#else
+#include "assets/stg07D/rotating_pickup_chunk_object_02.inc"
+#endif
+    rotating_pickup_chunk_object_02_fields_0(&aquatic_mine_sikake_12_13_16_models_chunk_model_3, NULL, NULL)
+};
+
+/* Positions. */
+NJS_POINT3 aquatic_mine_sikake_12_13_16_models_points_1[52] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_points_1
+};
+
+/* Normals. */
+NJS_VECTOR aquatic_mine_sikake_12_13_16_models_vectors_1[52] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_vectors_1
+};
+
+/* Uv. */
+NJS_TEX aquatic_mine_sikake_12_13_16_models_textures_1[153] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_textures_1
+};
+
+/* Attribute array. */
+GJS_ARRAY aquatic_mine_sikake_12_13_16_models_geometry_object_model_vertex_arrays[4] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_04_vertex_arrays.inc"
+#else
+#include "assets/stg07D/aquatic_mine/sikake_12_13_16_models_geometry_object_model_vertex_arrays.inc"
+#endif
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+    { dry_lagoon_2p_sikake_12_13_16_models_04_vertex_arrays_fields_0(dry_lagoon_2p_sikake_12_13_16_models_positions_01) },
+    { dry_lagoon_2p_sikake_12_13_16_models_04_vertex_arrays_fields_1(dry_lagoon_2p_sikake_12_13_16_models_vectors_01) },
+    { dry_lagoon_2p_sikake_12_13_16_models_04_vertex_arrays_fields_2(dry_lagoon_2p_sikake_12_13_16_models_uvs_01) },
+    { dry_lagoon_2p_sikake_12_13_16_models_04_vertex_arrays_fields_3(NULL) },
+#else
+    sikake_12_13_16_models_geometry_object_model_vertex_arrays_fields_0(aquatic_mine_sikake_12_13_16_models_points_1, aquatic_mine_sikake_12_13_16_models_vectors_1, aquatic_mine_sikake_12_13_16_models_textures_1),
+#endif
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_1[10] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_1
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_2[1] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_2
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_1_display_list
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_2_display_list[608] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_2_display_list
+};
+
+/* Meshsets. */
+GJS_MESHSET aquatic_mine_sikake_12_13_16_models_geometry_meshes_1[2] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_04_opaque_mesh_sets.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_geometry_meshes_1.inc"
+#endif
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_fields_0(aquatic_mine_sikake_12_13_16_models_geometry_materials_1, aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_1_display_list) },
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_fields_1(aquatic_mine_sikake_12_13_16_models_geometry_materials_2, aquatic_mine_sikake_12_13_16_models_geometry_meshes_1_2_display_list) },
+};
+
+/* Model. */
+GJS_MODEL aquatic_mine_sikake_12_13_16_models_geometry_object_model = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_02_model.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_geometry_object_model.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_geometry_object_model_fields_0(aquatic_mine_sikake_12_13_16_models_geometry_object_model_vertex_arrays, NULL, aquatic_mine_sikake_12_13_16_models_geometry_meshes_1, NULL)
+};
+
+/* Object. */
+GJS_OBJECT aquatic_mine_sikake_12_13_16_models_geometry_object = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_object_02.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_geometry_object.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_geometry_object_fields_0(&aquatic_mine_sikake_12_13_16_models_geometry_object_model, NULL, NULL)
+};
+
+/* Positions. */
+NJS_POINT3 aquatic_mine_sikake_12_13_16_models_points_2[71] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_points_2
+};
+
+/* Normals. */
+NJS_VECTOR aquatic_mine_sikake_12_13_16_models_vectors_2[71] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_vectors_2
+};
+
+/* Uv. */
+NJS_TEX aquatic_mine_sikake_12_13_16_models_textures_2[181] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_textures_2
+};
+
+/* Attribute array. */
+GJS_ARRAY aquatic_mine_sikake_12_13_16_models_geometry_model_2_vertex_arrays[4] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_05_vertex_arrays.inc"
+#else
+#include "assets/stg07D/aquatic/mine_sikake_12_13_16_models_geometry_model_2_vertex_arrays.inc"
+#endif
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+    { dry_lagoon_2p_sikake_12_13_16_models_05_vertex_arrays_fields_0(dry_lagoon_2p_sikake_12_13_16_models_positions_02) },
+    { dry_lagoon_2p_sikake_12_13_16_models_05_vertex_arrays_fields_1(dry_lagoon_2p_sikake_12_13_16_models_vectors_02) },
+    { dry_lagoon_2p_sikake_12_13_16_models_05_vertex_arrays_fields_2(dry_lagoon_2p_sikake_12_13_16_models_uvs_02) },
+    { dry_lagoon_2p_sikake_12_13_16_models_05_vertex_arrays_fields_3(NULL) },
+#else
+    mine_sikake_12_13_16_models_geometry_model_2_vertex_arrays_fields_0(aquatic_mine_sikake_12_13_16_models_points_2, aquatic_mine_sikake_12_13_16_models_vectors_2, aquatic_mine_sikake_12_13_16_models_textures_2),
+#endif
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_3[10] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_3
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_4[1] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_4
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_5[1] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_5
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_6[1] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_6
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_7[1] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_7
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_8[1] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_8
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_1_display_list
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_2_display_list
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_3_display_list[256] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_3_display_list
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_4_display_list
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_5_display_list[160] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_5_display_list
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_6_display_list
+};
+
+/* Meshsets. */
+GJS_MESHSET aquatic_mine_sikake_12_13_16_models_geometry_meshes_2[6] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_05_opaque_mesh_sets.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_geometry_meshes_2.inc"
+#endif
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_0(aquatic_mine_sikake_12_13_16_models_geometry_materials_3, aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_1_display_list) },
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_1(aquatic_mine_sikake_12_13_16_models_geometry_materials_4, aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_2_display_list) },
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_2(aquatic_mine_sikake_12_13_16_models_geometry_materials_5, aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_3_display_list) },
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_3(aquatic_mine_sikake_12_13_16_models_geometry_materials_6, aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_4_display_list) },
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_4(aquatic_mine_sikake_12_13_16_models_geometry_materials_7, aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_5_display_list) },
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_fields_5(aquatic_mine_sikake_12_13_16_models_geometry_materials_8, aquatic_mine_sikake_12_13_16_models_geometry_meshes_2_6_display_list) },
+};
+
+/* Materials. */
+GJS_MATERIAL aquatic_mine_sikake_12_13_16_models_geometry_materials_9[9] = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_materials_9
+};
+
+/* Gx displaylist. */
+Uint8 aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_1_display_list
+};
+
+/* Meshsets. */
+GJS_MESHSET aquatic_mine_sikake_12_13_16_models_geometry_meshes_3[1] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry/lagoon_2p_sikake_12_13_16_models_05_transparent_mesh_sets.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_geometry_meshes_3.inc"
+#endif
+    { aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_fields_0(aquatic_mine_sikake_12_13_16_models_geometry_materials_9, aquatic_mine_sikake_12_13_16_models_geometry_meshes_3_1_display_list) },
+};
+
+/* Model. */
+GJS_MODEL aquatic_mine_sikake_12_13_16_models_geometry_model_2 = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_model_03.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_geometry_model_2.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_geometry_model_2_fields_0(aquatic_mine_sikake_12_13_16_models_geometry_model_2_vertex_arrays, NULL, aquatic_mine_sikake_12_13_16_models_geometry_meshes_2, aquatic_mine_sikake_12_13_16_models_geometry_meshes_3)
+};
+
+/* Object. */
+GJS_OBJECT rotating_pickup_object = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/rotating_pickup_object.inc"
+#else
+#include "assets/stg07D/rotating_pickup_object.inc"
+#endif
+    rotating_pickup_object_fields_0(&aquatic_mine_sikake_12_13_16_models_geometry_model_2, &aquatic_mine_sikake_12_13_16_models_geometry_object, NULL)
+};
+
+#include "common/model_render_info.h"
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "common/proximity_reward.h"
+#else
+
+#endif
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_TEXLIST rotating_pickup_texture_list_01;
+extern NJS_TEXLIST rotating_pickup_texture_list_02;
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+extern void ProximityRewardGrantBarrier(task *, s32);
+extern void ProximityRewardGrantGrowth(task *, s32);
+extern void ProximityRewardIgnoreAction5(task *, s32);
+extern void ProximityRewardGrantThunderBarrier(task *, s32);
+extern void ProximityRewardGrantNone(task *, s32);
+extern void ProximityRewardGrantInvincibility(task *, s32);
+#else
+
+#endif
+NJS_TEXLIST *aquatic_mine_sikake_12_13_16_models_texture_lists[3] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/dry_lagoon_2p_sikake_12_13_16_models_texture_list_table.inc"
+#else
+#include "assets/stg07D/aquatic_mine_sikake_12_13_16_models_texture_lists.inc"
+#endif
+    aquatic_mine_sikake_12_13_16_models_texture_lists_fields_0(&rotating_pickup_texture_list_01, &rotating_pickup_texture_list_02),
+};
+
+ModelRenderInfo rotating_pickup_full_opacity_render_models[3] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/rotating_pickup_word_values_01.inc"
+#else
+#include "assets/stg07D/rotating_pickup_word_values_01.inc"
+#endif
+    { rotating_pickup_word_values_01_fields_0(&rotating_pickup_texture_list_01, NULL) },
+    { rotating_pickup_word_values_01_fields_1(&rotating_pickup_texture_list_01, NULL) },
+    { rotating_pickup_word_values_01_fields_2(&rotating_pickup_texture_list_02, NULL) },
+};
+
+ModelRenderInfo rotating_pickup_minimum_opacity_render_models[3] = {
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#include "assets/stg46D/rotating_pickup_word_values_02.inc"
+#else
+#include "assets/stg07D/rotating_pickup_word_values_02.inc"
+#endif
+    { rotating_pickup_word_values_02_fields_0(&rotating_pickup_texture_list_01, NULL) },
+    { rotating_pickup_word_values_02_fields_1(&rotating_pickup_texture_list_01, NULL) },
+    { rotating_pickup_word_values_02_fields_2(&rotating_pickup_texture_list_02, NULL) },
+};
+
+CCL_INFO rotating_pickup_collision_shapes[1] = {
+ASSET_rotating_pickup_collision_shapes
+};
+
+char *HINT_MESSAGES[3] = { NULL, NULL, NULL };
+
+char HINT_TIMER_TASK_NAME[17] __attribute__((aligned(4))) = "SearchBoxManExec";
+
+char HINT_MESSAGE_TASK_NAME[14] __attribute__((aligned(4))) = "PauseHintExec";
+
+char rotating_pickup_no_text_name[7] __attribute__((aligned(4))) = "NoText";
+
+#if defined(STAGE_STG46_DRY_LAGOON_2P_SIKAKE_12_13_16_MODELS_VARIANT)
+#else
+#include "common/proximity_reward.h"
+
+void ProximityRewardGrantBarrier(task *, s32);
+void ProximityRewardGrantGrowth(task *, s32);
+void ProximityRewardGrantAction5(task *, s32);
+void ProximityRewardGrantThunderBarrier(task *, s32);
+void ProximityRewardGrantNone(task *, s32);
+void ProximityRewardGrantInvincibility(task *, s32);
+#endif
+
+ProximityRewardAction ProximityRewardActions[11] = {
+    { 8, ProximityRewardGrantSpecial },
+    { 2, ProximityRewardGrantRing5 },
+    { 10, ProximityRewardGrantLife },
+    { 0, ProximityRewardGrantRing10 },
+    { 1, ProximityRewardGrantRing20 },
+    { 3, ProximityRewardGrantBarrier },
+    { 4, ProximityRewardGrantGrowth },
+    { 5, ProximityRewardGrantAction5 },
+    { 6, ProximityRewardGrantThunderBarrier },
+    { 7, ProximityRewardGrantNone },
+    { 9, ProximityRewardGrantInvincibility },
+};

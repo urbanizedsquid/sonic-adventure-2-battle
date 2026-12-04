@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_vertex_commands!.data:0x25c80",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_vertex_commands"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_ninja_materials_01!.data:0x25f44",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_ninja_materials_01"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_box_helpers_halfwords!.data:0x25f94",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lbl_53_data_25F94"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_box_helpers_halfwords_2!.data:0x26008",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_53_data_26008"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_box_helpers_halfwords_3!.data:0x26014",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_lbl_53_data_26014"
+    },
+    {
+      "symbol": "cosmicwall_2p_model_box_helpers_halfwords_4!.data:0x26030",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_53_data_26030"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_texcoords_01!.data:0x2603c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_texcoords_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_texcoords_02!.data:0x260f4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_texcoords_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_texcoords_03!.data:0x26104",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_texcoords_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_texcoords_04!.data:0x2612c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_texcoords_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_points_01!.data:0x2619c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_vectors_01!.data:0x262d4",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_ninja_materials_02!.data:0x2646c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_ninja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_mesh_sets_02_polygon_indices!.data:0x26480",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_texcoords_05!.data:0x264a0",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_texcoords_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_points_02!.data:0x264e8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_mobile_land_meshes_vectors_02!.data:0x26548",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_2p_mobile_land_meshes_vectors_02"
+    }
+  ]
+}

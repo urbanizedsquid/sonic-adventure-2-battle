@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_object_ce_truck_exec_float_two!.rodata:0x2a0",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_object_ce_truck_exec_float_two"
+    }
+  ]
+}

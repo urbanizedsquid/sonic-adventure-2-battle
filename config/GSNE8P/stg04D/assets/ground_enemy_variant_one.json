@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_uv_program!.data:0xd5d14",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_uv_program"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_1_model_polygons!.data:0xd44e8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_1_model_vertices!.data:0xd4634",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_2_model_polygons!.data:0xd48d0",
+      "format": "asset:Sint16:174",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_2_model_vertices!.data:0xd4a2c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_3_model_polygons!.data:0xd4c98",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_3_model_vertices!.data:0xd4e58",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_4_model_polygons!.data:0xd50f4",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_4_model_vertices!.data:0xd528c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_5_model_polygons!.data:0xd54f8",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_chunk_object_5_model_vertices!.data:0xd5600",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_signed_halfwords!.data:0xd57dc",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_signed_halfwords"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_vertex_commands!.data:0xd594c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_vertex_commands"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_float_keys_1!.data:0xd5c48",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_float_keys_1"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_float_keys_2!.data:0xd5c68",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_float_keys_2"
+    },
+    {
+      "symbol": "white_jungle_ground_enemy_variant_one_float_keys_3!.data:0xd5c88",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_white_jungle_ground_enemy_variant_one_float_keys_3"
+    }
+  ]
+}

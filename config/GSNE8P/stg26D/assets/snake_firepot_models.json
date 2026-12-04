@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "eggquater_snake_firepot_models_float_value!.data:0x6e7e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_6E7E4"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_collision_shapes!.data:0x6e750",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_quarters_snake_firepot_models_collision_shapes"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_signed_words!.data:0x6e7e0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_snake_firepot_models_signed_words"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_points!.data:0x6e780",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_egg_quarters_snake_firepot_models_points"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_model_vertex_arrays_1_components!.data:0x67b10",
+      "format": "asset:NJS_POINT3:617",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_model_vertex_arrays_2_components!.data:0x697fc",
+      "format": "asset:Uint32:617",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_model_vertex_arrays_3_components!.data:0x6a1a0",
+      "format": "asset:NJS_TEX:1094",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_1_materials!.data:0x6b2f8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_2_materials!.data:0x6b348",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_3_materials!.data:0x6b350",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_4_materials!.data:0x6b358",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_4_materials"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_5_materials!.data:0x6b360",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_5_materials"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_1_display_list!.data:0x6b380",
+      "format": "asset:Uint8:6624",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_2_display_list!.data:0x6cd60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_3_display_list!.data:0x6ce00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_4_display_list!.data:0x6ce80",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_geometry_meshes_5_display_list!.data:0x6cfc0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_egg_quarters_snake_firepot_models_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_chunk_model_polygons!.data:0x6d294",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_egg_quarters_snake_firepot_models_chunk_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_chunk_model_vertices!.data:0x6d2c8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_egg_quarters_snake_firepot_models_chunk_model_vertices"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_ninja_materials_1!.data:0x6d32c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_snake_firepot_models_ninja_materials_1"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_object_1_model_meshes_1_indices!.data:0x6d340",
+      "format": "asset:Sint16:504",
+      "name": "ASSET_egg_quarters_snake_firepot_models_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_object_1_model_points!.data:0x6d748",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_egg_quarters_snake_firepot_models_object_1_model_points"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_object_1_model_normals!.data:0x6de68",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_egg_quarters_snake_firepot_models_object_1_model_normals"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_ninja_materials_2!.data:0x6e5e8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_snake_firepot_models_ninja_materials_2"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_object_2_model_meshes_1_indices!.data:0x6e5fc",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_egg_quarters_snake_firepot_models_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_object_2_model_points!.data:0x6e628",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_egg_quarters_snake_firepot_models_object_2_model_points"
+    },
+    {
+      "symbol": "egg_quarters_snake_firepot_models_object_2_model_normals!.data:0x6e688",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_egg_quarters_snake_firepot_models_object_2_model_normals"
+    }
+  ]
+}

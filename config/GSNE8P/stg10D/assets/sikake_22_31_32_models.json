@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_vertex_arrays_1_components!.data:0x16fdf0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_vertex_arrays_2_components!.data:0x16feb0",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_vertex_arrays_3_components!.data:0x16ff70",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_geometry_meshes_1_materials!.data:0x170050",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_geometry_meshes_2_materials!.data:0x1700a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_geometry_meshes_3_materials!.data:0x1700a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_geometry_meshes_1_display_list!.data:0x1700c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_geometry_meshes_2_display_list!.data:0x170100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_geometry_meshes_3_display_list!.data:0x170140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_signed_halfwords!.data:0x170220",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_signed_halfwords"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_vertex_commands!.data:0x170354",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_vertex_commands"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_ninja_materials!.data:0x1704f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_model_meshes_1_indices!.data:0x17050c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_model_points!.data:0x170588",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_model_points"
+    },
+    {
+      "symbol": "metal_harbor_sikake_22_31_32_models_model_normals!.data:0x170648",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_metal_harbor_sikake_22_31_32_models_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "animated_enemy_signed_halfword_01!.data:0x1316e0",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_animated_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "shared_phasing_enemy_models_cnk_normal_stream42_records!.data:0x131a18",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_phasing_enemy_models_cnk_normal_stream42_records"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_02!.data:0x131e64",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_animated_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "shared_phasing_enemy_models_cnk_normal_stream16_records!.data:0x131fd4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_phasing_enemy_models_cnk_normal_stream16_records"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_03!.data:0x1321b0",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_animated_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "shared_phasing_enemy_models_cnk_normal_stream24_records!.data:0x1323d8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_phasing_enemy_models_cnk_normal_stream24_records"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_04!.data:0x132674",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_animated_enemy_signed_halfword_04"
+    },
+    {
+      "symbol": "shared_phasing_enemy_models_cnk_normal_stream49_records!.data:0x132aa4",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_shared_phasing_enemy_models_cnk_normal_stream49_records"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_05!.data:0x132f98",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_animated_enemy_signed_halfword_05"
+    },
+    {
+      "symbol": "shared_phasing_enemy_models_cnk_normal_stream9_records!.data:0x133054",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_phasing_enemy_models_cnk_normal_stream9_records"
+    },
+    {
+      "symbol": "shared_phasing_enemy_models_angle_keys!.data:0x1331c0",
+      "format": "asset:NJS_MKEY_A:23",
+      "name": "ASSET_shared_phasing_enemy_models_angle_keys"
+    },
+    {
+      "symbol": "shared_phasing_enemy_models_float_keys!.data:0x133330",
+      "format": "asset:NJS_MKEY_F:23",
+      "name": "ASSET_shared_phasing_enemy_models_float_keys"
+    }
+  ]
+}

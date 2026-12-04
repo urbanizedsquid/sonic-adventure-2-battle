@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "BouncingSwitchPulsingChunkModel_polygon_list!.data:0xeabe0",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_ginja_and_particle_settings_polygon_list_2"
+    },
+    {
+      "symbol": "BouncingSwitchBaseChunkModel_polygon_list!.data:0xeb584",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_ginja_and_particle_settings_polygon_list_3"
+    },
+    {
+      "symbol": "bouncing_switch_pulsing_chunk_model_vertices!.data:0xeb0b0",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_ginja_and_particle_settings_vertex_commands_2"
+    },
+    {
+      "symbol": "bouncing_switch_base_chunk_model_vertices!.data:0xeb744",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_ginja_and_particle_settings_vertex_commands_3"
+    }
+  ]
+}

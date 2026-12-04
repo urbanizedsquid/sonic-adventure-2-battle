@@ -1,0 +1,20 @@
+#include "assets/stg07D/pressure_switch_and_collision.inc"
+
+#include "common/pressure_point_registry.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+NJS_POINT3 *PressureSwitchPositions[16] = { NULL };
+
+Uint32 aquatic_mine_pressure_switch_and_collision_unsigned_words_1 =
+ASSET_aquatic_mine_pressure_switch_and_collision_unsigned_words_1
+;
+Uint32 aquatic_mine_pressure_switch_and_collision_unsigned_words_2 =
+ASSET_aquatic_mine_pressure_switch_and_collision_unsigned_words_2
+;
+Uint32 aquatic_mine_pressure_switch_and_collision_unsigned_words_3 =
+ASSET_aquatic_mine_pressure_switch_and_collision_unsigned_words_3
+;
+
+CCL_INFO aquatic_mine_pressure_switch_and_collision_collision_shapes[2] = {
+ASSET_aquatic_mine_pressure_switch_and_collision_collision_shapes
+};

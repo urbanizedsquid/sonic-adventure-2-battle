@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_menu_help_and_bindings_title_menu_opacity!.data:0x4d0",
+      "format": "asset:Fields_R_f32_A5_f32_f32_E",
+      "name": "ASSET_advertise_menu_help_and_bindings_title_menu_opacity"
+    },
+    {
+      "symbol": "advertise_menu_help_and_bindings_parameters!.data:0x540",
+      "format": "asset:Float:2",
+      "name": "ASSET_advertise_menu_help_and_bindings_parameters"
+    },
+    {
+      "symbol": "advertise_menu_help_and_bindings_positions_01!.data:0x4f8",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_advertise_menu_help_and_bindings_positions_01"
+    },
+    {
+      "symbol": "advertise_menu_help_and_bindings_positions_02!.data:0x51c",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_advertise_menu_help_and_bindings_positions_02"
+    },
+    {
+      "symbol": "advertise_menu_help_and_bindings_vectors!.data:0x4ec",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_advertise_menu_help_and_bindings_vectors"
+    }
+  ]
+}

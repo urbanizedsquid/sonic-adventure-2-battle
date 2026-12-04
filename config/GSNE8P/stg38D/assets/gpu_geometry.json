@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_byte_values_09!.data:0xd5660",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_byte_values_09"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_01!.data:0xd4474",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_02!.data:0xd44c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_03!.data:0xd51b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_04!.data:0xd5208",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_05!.data:0xd5210",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_06!.data:0xd5218",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_07!.data:0xd5220",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_08!.data:0xd5228",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_08"
+    },
+    {
+      "symbol": "cannons_core_eggman_gpu_geometry_materials_09!.data:0xd5600",
+      "format": "asset:GJS_MATERIAL:9",
+      "name": "ASSET_cannons_core_eggman_gpu_geometry_materials_09"
+    }
+  ]
+}

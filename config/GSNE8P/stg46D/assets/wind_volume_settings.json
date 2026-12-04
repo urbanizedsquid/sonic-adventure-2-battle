@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_2p_wind_volume_float_value!.data:0x23298",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_46_data_23298"
+    },
+    {
+      "symbol": "dry_lagoon_2p_wind_sound_attenuation_range!.data:0x232a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_46_data_232A4"
+    },
+    {
+      "symbol": "dry_lagoon_object_wind_exec_float_three_quarters!.data:0x232a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_46_data_232A8"
+    },
+    {
+      "symbol": "dry_lagoon_object_wind_float_half!.data:0x232ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_46_data_232AC"
+    },
+    {
+      "symbol": "dry_lagoon_object_wind_exec_float_two_2!.data:0x232b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_46_data_232B0"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_2!.data:0x2329c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_2329C"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_3!.data:0x232a0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_232A0"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_4!.data:0x232b4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_232B4"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_5!.data:0x232b8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_232B8"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_6!.data:0x232bc",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_232BC"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_7!.data:0x232c0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_232C0"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_8!.data:0x232c4",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_232C4"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_9!.data:0x232c8",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_232C8"
+    }
+  ]
+}

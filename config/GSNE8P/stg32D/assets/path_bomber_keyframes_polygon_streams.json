@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_kumi_linked_model_bank_01_sibling_chunk_object_sibling_model_polygon_stream!.data:0xdbb38",
+      "format": "asset:Sint16:458",
+      "name": "ASSET_path_bomber_keyframes_polygon_streams"
+    },
+    {
+      "symbol": "meteor_herd_kumi_linked_model_bank_01_sibling_chunk_object_sibling_model_vertex_stream!.data:0xdbecc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_path_bomber_keyframes_polygon_streams_vertex_stream"
+    }
+  ]
+}

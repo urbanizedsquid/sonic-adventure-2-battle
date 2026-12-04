@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "ALO_TVExecutorTaskName!.rodata:0x9818",
+      "format": "asset:u8:15",
+      "name": "ASSET_ALO_TVExecutorTaskName"
+    },
+    {
+      "symbol": "alo_tv_executor_display_float_one!.rodata:0x982c",
+      "format": "asset:f32",
+      "name": "ASSET_alo_tv_executor_display_float_one"
+    },
+    {
+      "symbol": "alo_tv_models_chao_g_tv_cartoon_adx_text!.rodata:0x9868",
+      "format": "asset:u8:22",
+      "name": "ASSET_alo_tv_models_chao_g_tv_cartoon_adx_text"
+    },
+    {
+      "symbol": "alo_tv_models_chao_g_tv_drama_adx_text!.rodata:0x9884",
+      "format": "asset:u8:20",
+      "name": "ASSET_alo_tv_models_chao_g_tv_drama_adx_text"
+    },
+    {
+      "symbol": "alo_tv_models_chao_g_tv_sports_adx_text!.rodata:0x984c",
+      "format": "asset:u8:21",
+      "name": "ASSET_alo_tv_models_chao_g_tv_sports_adx_text"
+    },
+    {
+      "symbol": "chao_tv_cull_radius_and_viewing_distance_range!.rodata:0x9828",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9828"
+    },
+    {
+      "symbol": "alo_tvcreate_at_collision_shapes!.rodata:0x97e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_alo_tvcreate_at_collision_shapes"
+    },
+    {
+      "symbol": "tvAnimationSpread!.rodata:0x9898",
+      "format": "asset:f32",
+      "name": "ASSET_tvAnimationSpread"
+    },
+    {
+      "symbol": "tvCartoonThreshold!.rodata:0x9864",
+      "format": "asset:f32",
+      "name": "ASSET_tvCartoonThreshold"
+    },
+    {
+      "symbol": "tvDepthScale!.rodata:0x9840",
+      "format": "asset:f32",
+      "name": "ASSET_tvDepthScale"
+    },
+    {
+      "symbol": "tvDisplayLift!.rodata:0x9838",
+      "format": "asset:f32",
+      "name": "ASSET_tvDisplayLift"
+    },
+    {
+      "symbol": "tvDramaThreshold!.rodata:0x9880",
+      "format": "asset:f32",
+      "name": "ASSET_tvDramaThreshold"
+    },
+    {
+      "symbol": "tvDrawDrop!.rodata:0x9834",
+      "format": "asset:f32",
+      "name": "ASSET_tvDrawDrop"
+    },
+    {
+      "symbol": "tvFieldRadius!.rodata:0x989c",
+      "format": "asset:f32",
+      "name": "ASSET_tvFieldRadius"
+    },
+    {
+      "symbol": "tvOrigin!.rodata:0x9830",
+      "format": "asset:f32",
+      "name": "ASSET_tvOrigin"
+    },
+    {
+      "symbol": "tvRandomScale!.rodata:0x9844",
+      "format": "asset:f32",
+      "name": "ASSET_tvRandomScale"
+    },
+    {
+      "symbol": "tvSportsThreshold!.rodata:0x9848",
+      "format": "asset:f32",
+      "name": "ASSET_tvSportsThreshold"
+    },
+    {
+      "symbol": "tvWidthScale!.rodata:0x983c",
+      "format": "asset:f32",
+      "name": "ASSET_tvWidthScale"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_roadblock_trail_settings_points!.data:0xa5530",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_radical_highway_roadblock_trail_settings_points"
+    }
+  ]
+}

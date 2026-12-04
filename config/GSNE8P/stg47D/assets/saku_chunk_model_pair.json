@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sand_ocean_fence_collision_collision_shapes!.data:0x8e40",
+      "format": "asset:Fields_R_u8_u8_u8_u8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_R_s32_s32_s32_E_E",
+      "name": "ASSET_shared_sand_ocean_fence_collision_collision_shapes"
+    },
+    {
+      "symbol": "short_pyramid_2p_saku_chunk_model_pair_model_01_polygon_commands!.data:0x7f28",
+      "format": "asset:Sint16:294",
+      "name": "ASSET_short_pyramid_2p_saku_chunk_model_pair_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_saku_chunk_model_pair_vertex_commands_01!.data:0x8174",
+      "format": "asset:CnkDiffuseStream79",
+      "name": "ASSET_short_pyramid_2p_saku_chunk_model_pair_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_saku_chunk_model_pair_model_02_polygon_commands!.data:0x869c",
+      "format": "asset:Sint16:294",
+      "name": "ASSET_short_pyramid_2p_saku_chunk_model_pair_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_saku_chunk_model_pair_vertex_commands_02!.data:0x88e8",
+      "format": "asset:CnkDiffuseStream82",
+      "name": "ASSET_short_pyramid_2p_saku_chunk_model_pair_vertex_commands_02"
+    }
+  ]
+}

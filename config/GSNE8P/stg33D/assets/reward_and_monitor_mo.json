@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x21538",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_reward_and_monitor_models_collision_shapes_01!.data:0x20a10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_knuckles_vs_rouge_reward_and_monitor_models_collision_shapes_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_reward_and_monitor_models_collision_shapes_02!.data:0x20a70",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_knuckles_vs_rouge_reward_and_monitor_models_collision_shapes_02"
+    },
+    {
+      "symbol": "stg33_exp_man_exec_name!.data:0x20b40",
+      "format": "asset:u8:11",
+      "name": "ASSET_stg33_exp_man_exec_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_item_monitor_model2_polygons!.data:0x20bac",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_33_data_20BAC"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_item_monitor_model1_polygons!.data:0x20f38",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_33_data_20F38"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_item_monitor_model0_polygons!.data:0x21210",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_33_data_21210"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_reward_and_monitor_models_vertices_01!.data:0x20c44",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_knuckles_vs_rouge_reward_and_monitor_models_vertices_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_reward_and_monitor_models_vertices_02!.data:0x2109c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_knuckles_vs_rouge_reward_and_monitor_models_vertices_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_reward_and_monitor_models_vertices_03!.data:0x213c4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_knuckles_vs_rouge_reward_and_monitor_models_vertices_03"
+    }
+  ]
+}

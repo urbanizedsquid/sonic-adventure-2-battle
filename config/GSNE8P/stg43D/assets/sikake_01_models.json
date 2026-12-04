@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_01_models_signed_halfwords_2!.data:0x96900",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_shared_sikake_01_models_signed_halfwords_2"
+    }
+  ]
+}

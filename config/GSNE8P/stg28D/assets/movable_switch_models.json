@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_object_1_model_polygons!.data:0x10541c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_object_1_model_vertices!.data:0x1054d4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_object_2_model_polygons!.data:0x105608",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_object_2_model_vertices!.data:0x1056c0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_object_3_model_polygons!.data:0x1057f4",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_object_3_model_vertices!.data:0x1058ac",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_model_4_polygons!.data:0x1059e0",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_model_4_vertices!.data:0x105fd0",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_float_keys_1!.data:0x10674c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_movable_switch_models_float_keys_1"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_float_keys_2!.data:0x1067cc",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_movable_switch_models_float_keys_2"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_float_keys_3!.data:0x10684c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_pyramid_cave_movable_switch_models_float_keys_3"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_signed_halfwords!.data:0x10692c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_pyramid_cave_movable_switch_models_signed_halfwords"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_vertex_commands!.data:0x1069e8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_pyramid_cave_movable_switch_models_vertex_commands"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_model_5_polygons!.data:0x106b24",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_chunk_model_5_vertices!.data:0x106c78",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_pyramid_cave_movable_switch_models_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_float_keys_4!.data:0x106e6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_movable_switch_models_float_keys_4"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_float_keys_5!.data:0x106e8c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pyramid_cave_movable_switch_models_float_keys_5"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x106f18",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x106f60",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x106fa8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_1_1_materials!.data:0x107008",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_1_1_display_list!.data:0x107060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x10710c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x107154",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x10719c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_2_1_materials!.data:0x1071fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_2_1_display_list!.data:0x107260",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_model_3_vertex_arrays_1_components!.data:0x10730c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_model_3_vertex_arrays_2_components!.data:0x1075dc",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_model_3_vertex_arrays_3_components!.data:0x1078ac",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_3_1_materials!.data:0x107b78",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_3_2_materials!.data:0x107bc8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_3_3_materials!.data:0x107bd0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_3_1_display_list!.data:0x107be0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_3_2_display_list!.data:0x107c40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_geometry_meshes_3_3_display_list!.data:0x107d40",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_pyramid_cave_movable_switch_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_ninja_materials!.data:0x107f6c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_movable_switch_models_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_model_meshes_1_indices!.data:0x107f80",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_pyramid_cave_movable_switch_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_model_points!.data:0x108018",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_pyramid_cave_movable_switch_models_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_movable_switch_models_model_normals!.data:0x1080f0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_pyramid_cave_movable_switch_models_model_normals"
+    }
+  ]
+}

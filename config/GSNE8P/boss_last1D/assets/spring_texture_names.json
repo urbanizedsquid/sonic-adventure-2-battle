@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_spring_head_mesh_bindings_mesh_materials!.data:0xaec88",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_boss_last1_spring_head_mesh_bindings_mesh_materials"
+    },
+    {
+      "symbol": "boss_last1_spring_head_mesh_bindings_mesh_materials_01!.data:0xaecd8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_boss_last1_spring_head_mesh_bindings_mesh_materials_01"
+    },
+    {
+      "symbol": "boss_last1_spring_head_mesh_bindings_mesh_materials_03!.data:0xaece0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_boss_last1_spring_head_mesh_bindings_mesh_materials_03"
+    },
+    {
+      "symbol": "boss_last1_spring_head_mesh_bindings_display_list!.data:0xaed00",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_boss_last1_spring_head_mesh_bindings_display_list"
+    },
+    {
+      "symbol": "boss_last1_spring_head_mesh_bindings_display_list_01!.data:0xaedc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_boss_last1_spring_head_mesh_bindings_display_list_01"
+    },
+    {
+      "symbol": "boss_last1_spring_head_mesh_bindings_display_list_02!.data:0xaee20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_boss_last1_spring_head_mesh_bindings_display_list_02"
+    },
+    {
+      "symbol": "boss_last1_spring_head_mesh_bindings_display_list_03!.data:0xaee60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_boss_last1_spring_head_mesh_bindings_display_list_03"
+    },
+    {
+      "symbol": "boss_last1_spring_texture_names_positions!.data:0xae678",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_boss_last1_spring_texture_names_positions"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0xaea80",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_boss_last1_spring_texture_names_uvs"
+    },
+    {
+      "symbol": "boss_last1_spring_texture_names_vectors!.data:0xae87c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_boss_last1_spring_texture_names_vectors"
+    }
+  ]
+}

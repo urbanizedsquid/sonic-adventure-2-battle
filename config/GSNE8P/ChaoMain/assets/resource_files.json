@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "resource_files_jefsg_text!.rodata:0x6174",
+      "format": "asset:u8:6",
+      "name": "ASSET_resource_files_jefsg_text"
+    }
+  ]
+}

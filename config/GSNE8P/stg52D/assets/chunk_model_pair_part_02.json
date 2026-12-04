@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "downtown_race_enemy_bomb_chunk_model_01_polygon_commands!.data:0x1c41a0",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_lbl_52_data_1C41A0"
+    },
+    {
+      "symbol": "short_city_2p_enemy_bomb_models_vertex_commands_01!.data:0x1c43d4",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_short_city_2p_enemy_bomb_models_vertex_commands_01"
+    },
+    {
+      "symbol": "downtown_race_enemy_bomb_chunk_model_02_polygon_commands!.data:0x1c4728",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_52_data_1C4728"
+    },
+    {
+      "symbol": "short_city_2p_enemy_bomb_models_vertex_commands_02!.data:0x1c4874",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_short_city_2p_enemy_bomb_models_vertex_commands_02"
+    },
+    {
+      "symbol": "downtown_race_enemy_bomb_chunk_model_03_polygon_commands!.data:0x1c4a78",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_52_data_1C4A78"
+    },
+    {
+      "symbol": "short_city_2p_enemy_bomb_models_vertex_commands_03!.data:0x1c4bc4",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_short_city_2p_enemy_bomb_models_vertex_commands_03"
+    }
+  ]
+}

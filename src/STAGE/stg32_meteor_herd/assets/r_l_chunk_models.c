@@ -1,0 +1,1131 @@
+#include "assets/stg32D/r_l_chunk_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+typedef struct {
+    NJS_POINT3 position;
+    Uint32 diffuse;
+} CnkDiffuseVertex;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[4];
+    Uint32 end;
+} CnkDiffuseStream4;
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[6];
+    Uint32 end;
+} CnkDiffuseStream6;
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex) == 16) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream4[(sizeof(CnkDiffuseStream4) == 76) ? 1 : -1];
+typedef char CheckSize_CnkDiffuseStream6[(sizeof(CnkDiffuseStream6) == 108) ? 1 : -1];
+extern char meteor_herd_r_l_chunk_models_r_l_texture_name[4];
+extern NJS_TEXNAME Landtx32MaTextureNames[1];
+extern NJS_TEXNAME Landtx32MaTextureNames[1];
+extern NJS_TEXLIST Landtx32MaTextures;
+extern Sint16 meteor_herd_r_l_chunk_models_model_01_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_01;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_model_01;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_01;
+extern Sint16 meteor_herd_r_l_chunk_models_02_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_02;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_02_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_02;
+extern Sint16 meteor_herd_r_l_chunk_models_03_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_03;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_03_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_03;
+extern Sint16 meteor_herd_r_l_chunk_models_04_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_04;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_04_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_04;
+extern Sint16 meteor_herd_r_l_chunk_models_05_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_05;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_05_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_05;
+extern Sint16 meteor_herd_r_l_chunk_models_06_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_06;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_06_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_06;
+extern Sint16 meteor_herd_r_l_chunk_models_07_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_07;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_07_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_07;
+extern Sint16 meteor_herd_r_l_chunk_models_08_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_08;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_08_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_08;
+extern Sint16 meteor_herd_r_l_chunk_models_09_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_09;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_09_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_09;
+extern Sint16 meteor_herd_r_l_chunk_models_10_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_10;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_10_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_10;
+extern Sint16 meteor_herd_r_l_chunk_models_11_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_11;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_11_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_11;
+extern Sint16 meteor_herd_r_l_chunk_models_12_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_12;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_12_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_12;
+extern Sint16 meteor_herd_r_l_chunk_models_13_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_13;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_13_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_13;
+extern Sint16 meteor_herd_r_l_chunk_models_14_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_14;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_14_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_14;
+extern Sint16 meteor_herd_r_l_chunk_models_15_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_15;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_15_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_15;
+extern Sint16 meteor_herd_r_l_chunk_models_16_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_16;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_16_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_16;
+extern Sint16 meteor_herd_r_l_chunk_models_17_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_17;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_17_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_17;
+extern Sint16 meteor_herd_r_l_chunk_models_18_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_18;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_18_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_18;
+extern Sint16 meteor_herd_r_l_chunk_models_19_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_19;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_19_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_19;
+extern Sint16 meteor_herd_r_l_chunk_models_20_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_20;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_20_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_20;
+extern Sint16 meteor_herd_r_l_chunk_models_21_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_21;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_21_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_21;
+extern Sint16 meteor_herd_r_l_chunk_models_22_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_22;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_22_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_22;
+extern Sint16 meteor_herd_r_l_chunk_models_23_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_23;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_23_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_23;
+extern Sint16 meteor_herd_r_l_chunk_models_24_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_24;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_24_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_24;
+extern Sint16 meteor_herd_r_l_chunk_models_25_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_25;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_25_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_25;
+extern Sint16 meteor_herd_r_l_chunk_models_26_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_26;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_26_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_26;
+extern Sint16 meteor_herd_r_l_chunk_models_27_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_27;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_27_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_27;
+extern Sint16 meteor_herd_r_l_chunk_models_28_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_28;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_28_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_28;
+extern Sint16 meteor_herd_r_l_chunk_models_29_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_29;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_29_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_29;
+extern Sint16 meteor_herd_r_l_chunk_models_30_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_30;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_30_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_30;
+extern Sint16 meteor_herd_r_l_chunk_models_31_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_31;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_31_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_31;
+extern Sint16 meteor_herd_r_l_chunk_models_32_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_32;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_32_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_32;
+extern Sint16 meteor_herd_r_l_chunk_models_33_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_33;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_33_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_33;
+extern Sint16 meteor_herd_r_l_chunk_models_34_model_polygon_commands[32];
+extern CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_34;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_34_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_34;
+extern Sint16 meteor_herd_r_l_chunk_models_35_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_35;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_35_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_35;
+extern Sint16 meteor_herd_r_l_chunk_models_36_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_36;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_36_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_36;
+extern Sint16 meteor_herd_r_l_chunk_models_37_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_37;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_37_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_37;
+extern Sint16 meteor_herd_r_l_chunk_models_38_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_38;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_38_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_38;
+extern Sint16 meteor_herd_r_l_chunk_models_39_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_39;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_39_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_39;
+extern Sint16 meteor_herd_r_l_chunk_models_40_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_40;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_40_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_40;
+extern Sint16 meteor_herd_r_l_chunk_models_41_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_41;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_41_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_41;
+extern Sint16 meteor_herd_r_l_chunk_models_42_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_42;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_42_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_42;
+extern Sint16 meteor_herd_r_l_chunk_models_43_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_43;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_43_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_43;
+extern Sint16 meteor_herd_r_l_chunk_models_44_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_44;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_44_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_44;
+extern Sint16 meteor_herd_r_l_chunk_models_45_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_45;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_45_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_45;
+extern Sint16 meteor_herd_r_l_chunk_models_46_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_46;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_46_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_46;
+extern Sint16 meteor_herd_r_l_chunk_models_47_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_47;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_47_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_47;
+extern Sint16 meteor_herd_r_l_chunk_models_48_model_polygon_commands[26];
+extern CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_48;
+extern NJS_CNK_MODEL meteor_herd_r_l_chunk_models_48_model;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_48;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_49;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_50;
+extern NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_51;
+
+char meteor_herd_r_l_chunk_models_r_l_texture_name[4] __attribute__((aligned(4))) = "r_l";
+
+NJS_TEXNAME Landtx32MaTextureNames[1] = {
+#include "assets/stg32D/Landtx32MaTextureNames.inc"
+    { Landtx32MaTextureNames_fields_0(meteor_herd_r_l_chunk_models_r_l_texture_name) },
+};
+
+NJS_TEXLIST Landtx32MaTextures = {
+#include "assets/stg32D/Landtx32MaTextures.inc"
+    Landtx32MaTextures_fields_0(Landtx32MaTextureNames)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_model_01_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_model_01_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_01 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_01
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_model_01 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_model_01.inc"
+    meteor_herd_r_l_chunk_models_model_01_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_01, meteor_herd_r_l_chunk_models_model_01_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_01 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_01.inc"
+    meteor_herd_r_l_chunk_models_object_01_fields_0(&meteor_herd_r_l_chunk_models_model_01, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_02_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_02_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_02 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_02
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_02_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_02_model.inc"
+    meteor_herd_r_l_chunk_models_02_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_02, meteor_herd_r_l_chunk_models_02_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_02 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_02.inc"
+    meteor_herd_r_l_chunk_models_object_02_fields_0(&meteor_herd_r_l_chunk_models_02_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_03_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_03_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_03 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_03
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_03_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_03_model.inc"
+    meteor_herd_r_l_chunk_models_03_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_03, meteor_herd_r_l_chunk_models_03_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_03 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_03.inc"
+    meteor_herd_r_l_chunk_models_object_03_fields_0(&meteor_herd_r_l_chunk_models_03_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_04_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_04_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_04 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_04
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_04_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_04_model.inc"
+    meteor_herd_r_l_chunk_models_04_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_04, meteor_herd_r_l_chunk_models_04_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_04 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_04.inc"
+    meteor_herd_r_l_chunk_models_object_04_fields_0(&meteor_herd_r_l_chunk_models_04_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_05_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_05_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_05 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_05
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_05_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_05_model.inc"
+    meteor_herd_r_l_chunk_models_05_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_05, meteor_herd_r_l_chunk_models_05_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_05 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_05.inc"
+    meteor_herd_r_l_chunk_models_object_05_fields_0(&meteor_herd_r_l_chunk_models_05_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_06_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_06_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_06 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_06
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_06_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_06_model.inc"
+    meteor_herd_r_l_chunk_models_06_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_06, meteor_herd_r_l_chunk_models_06_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_06 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_06.inc"
+    meteor_herd_r_l_chunk_models_object_06_fields_0(&meteor_herd_r_l_chunk_models_06_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_07_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_07_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_07 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_07
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_07_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_07_model.inc"
+    meteor_herd_r_l_chunk_models_07_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_07, meteor_herd_r_l_chunk_models_07_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_07 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_07.inc"
+    meteor_herd_r_l_chunk_models_object_07_fields_0(&meteor_herd_r_l_chunk_models_07_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_08_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_08_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_08 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_08
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_08_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_08_model.inc"
+    meteor_herd_r_l_chunk_models_08_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_08, meteor_herd_r_l_chunk_models_08_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_08 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_08.inc"
+    meteor_herd_r_l_chunk_models_object_08_fields_0(&meteor_herd_r_l_chunk_models_08_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_09_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_09_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_09 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_09
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_09_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_09_model.inc"
+    meteor_herd_r_l_chunk_models_09_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_09, meteor_herd_r_l_chunk_models_09_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_09 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_09.inc"
+    meteor_herd_r_l_chunk_models_object_09_fields_0(&meteor_herd_r_l_chunk_models_09_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_10_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_10_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_10 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_10
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_10_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_10_model.inc"
+    meteor_herd_r_l_chunk_models_10_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_10, meteor_herd_r_l_chunk_models_10_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_10 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_10.inc"
+    meteor_herd_r_l_chunk_models_object_10_fields_0(&meteor_herd_r_l_chunk_models_10_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_11_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_11_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_11 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_11
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_11_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_11_model.inc"
+    meteor_herd_r_l_chunk_models_11_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_11, meteor_herd_r_l_chunk_models_11_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_11 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_11.inc"
+    meteor_herd_r_l_chunk_models_object_11_fields_0(&meteor_herd_r_l_chunk_models_11_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_12_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_12_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_12 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_12
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_12_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_12_model.inc"
+    meteor_herd_r_l_chunk_models_12_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_12, meteor_herd_r_l_chunk_models_12_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_12 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_12.inc"
+    meteor_herd_r_l_chunk_models_object_12_fields_0(&meteor_herd_r_l_chunk_models_12_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_13_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_13_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_13 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_13
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_13_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_13_model.inc"
+    meteor_herd_r_l_chunk_models_13_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_13, meteor_herd_r_l_chunk_models_13_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_13 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_13.inc"
+    meteor_herd_r_l_chunk_models_object_13_fields_0(&meteor_herd_r_l_chunk_models_13_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_14_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_14_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_14 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_14
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_14_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_14_model.inc"
+    meteor_herd_r_l_chunk_models_14_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_14, meteor_herd_r_l_chunk_models_14_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_14 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_14.inc"
+    meteor_herd_r_l_chunk_models_object_14_fields_0(&meteor_herd_r_l_chunk_models_14_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_15_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_15_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_15 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_15
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_15_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_15_model.inc"
+    meteor_herd_r_l_chunk_models_15_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_15, meteor_herd_r_l_chunk_models_15_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_15 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_15.inc"
+    meteor_herd_r_l_chunk_models_object_15_fields_0(&meteor_herd_r_l_chunk_models_15_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_16_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_16_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_16 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_16
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_16_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_16_model.inc"
+    meteor_herd_r_l_chunk_models_16_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_16, meteor_herd_r_l_chunk_models_16_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_16 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_16.inc"
+    meteor_herd_r_l_chunk_models_object_16_fields_0(&meteor_herd_r_l_chunk_models_16_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_17_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_17_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_17 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_17
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_17_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_17_model.inc"
+    meteor_herd_r_l_chunk_models_17_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_17, meteor_herd_r_l_chunk_models_17_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_17 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_17.inc"
+    meteor_herd_r_l_chunk_models_object_17_fields_0(&meteor_herd_r_l_chunk_models_17_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_18_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_18_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_18 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_18
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_18_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_18_model.inc"
+    meteor_herd_r_l_chunk_models_18_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_18, meteor_herd_r_l_chunk_models_18_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_18 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_18.inc"
+    meteor_herd_r_l_chunk_models_object_18_fields_0(&meteor_herd_r_l_chunk_models_18_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_19_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_19_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_19 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_19
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_19_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_19_model.inc"
+    meteor_herd_r_l_chunk_models_19_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_19, meteor_herd_r_l_chunk_models_19_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_19 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_19.inc"
+    meteor_herd_r_l_chunk_models_object_19_fields_0(&meteor_herd_r_l_chunk_models_19_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_20_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_20_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_20 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_20
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_20_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_20_model.inc"
+    meteor_herd_r_l_chunk_models_20_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_20, meteor_herd_r_l_chunk_models_20_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_20 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_20.inc"
+    meteor_herd_r_l_chunk_models_object_20_fields_0(&meteor_herd_r_l_chunk_models_20_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_21_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_21_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_21 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_21
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_21_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_21_model.inc"
+    meteor_herd_r_l_chunk_models_21_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_21, meteor_herd_r_l_chunk_models_21_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_21 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_21.inc"
+    meteor_herd_r_l_chunk_models_object_21_fields_0(&meteor_herd_r_l_chunk_models_21_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_22_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_22_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_22 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_22
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_22_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_22_model.inc"
+    meteor_herd_r_l_chunk_models_22_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_22, meteor_herd_r_l_chunk_models_22_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_22 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_22.inc"
+    meteor_herd_r_l_chunk_models_object_22_fields_0(&meteor_herd_r_l_chunk_models_22_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_23_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_23_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_23 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_23
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_23_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_23_model.inc"
+    meteor_herd_r_l_chunk_models_23_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_23, meteor_herd_r_l_chunk_models_23_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_23 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_23.inc"
+    meteor_herd_r_l_chunk_models_object_23_fields_0(&meteor_herd_r_l_chunk_models_23_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_24_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_24_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_24 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_24
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_24_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_24_model.inc"
+    meteor_herd_r_l_chunk_models_24_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_24, meteor_herd_r_l_chunk_models_24_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_24 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_24.inc"
+    meteor_herd_r_l_chunk_models_object_24_fields_0(&meteor_herd_r_l_chunk_models_24_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_25_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_25_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_25 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_25
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_25_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_25_model.inc"
+    meteor_herd_r_l_chunk_models_25_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_25, meteor_herd_r_l_chunk_models_25_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_25 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_25.inc"
+    meteor_herd_r_l_chunk_models_object_25_fields_0(&meteor_herd_r_l_chunk_models_25_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_26_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_26_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_26 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_26
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_26_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_26_model.inc"
+    meteor_herd_r_l_chunk_models_26_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_26, meteor_herd_r_l_chunk_models_26_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_26 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_26.inc"
+    meteor_herd_r_l_chunk_models_object_26_fields_0(&meteor_herd_r_l_chunk_models_26_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_27_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_27_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_27 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_27
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_27_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_27_model.inc"
+    meteor_herd_r_l_chunk_models_27_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_27, meteor_herd_r_l_chunk_models_27_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_27 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_27.inc"
+    meteor_herd_r_l_chunk_models_object_27_fields_0(&meteor_herd_r_l_chunk_models_27_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_28_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_28_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_28 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_28
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_28_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_28_model.inc"
+    meteor_herd_r_l_chunk_models_28_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_28, meteor_herd_r_l_chunk_models_28_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_28 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_28.inc"
+    meteor_herd_r_l_chunk_models_object_28_fields_0(&meteor_herd_r_l_chunk_models_28_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_29_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_29_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_29 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_29
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_29_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_29_model.inc"
+    meteor_herd_r_l_chunk_models_29_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_29, meteor_herd_r_l_chunk_models_29_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_29 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_29.inc"
+    meteor_herd_r_l_chunk_models_object_29_fields_0(&meteor_herd_r_l_chunk_models_29_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_30_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_30_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_30 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_30
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_30_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_30_model.inc"
+    meteor_herd_r_l_chunk_models_30_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_30, meteor_herd_r_l_chunk_models_30_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_30 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_30.inc"
+    meteor_herd_r_l_chunk_models_object_30_fields_0(&meteor_herd_r_l_chunk_models_30_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_31_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_31_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_31 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_31
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_31_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_31_model.inc"
+    meteor_herd_r_l_chunk_models_31_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_31, meteor_herd_r_l_chunk_models_31_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_31 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_31.inc"
+    meteor_herd_r_l_chunk_models_object_31_fields_0(&meteor_herd_r_l_chunk_models_31_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_32_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_32_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_32 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_32
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_32_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_32_model.inc"
+    meteor_herd_r_l_chunk_models_32_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_32, meteor_herd_r_l_chunk_models_32_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_32 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_32.inc"
+    meteor_herd_r_l_chunk_models_object_32_fields_0(&meteor_herd_r_l_chunk_models_32_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_33_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_33_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_33 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_33
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_33_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_33_model.inc"
+    meteor_herd_r_l_chunk_models_33_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_33, meteor_herd_r_l_chunk_models_33_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_33 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_33.inc"
+    meteor_herd_r_l_chunk_models_object_33_fields_0(&meteor_herd_r_l_chunk_models_33_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_34_model_polygon_commands[32] = {
+ASSET_meteor_herd_r_l_chunk_models_34_model_polygon_commands
+};
+
+CnkDiffuseStream6 meteor_herd_r_l_chunk_models_vertex_commands_34 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_34
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_34_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_34_model.inc"
+    meteor_herd_r_l_chunk_models_34_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_34, meteor_herd_r_l_chunk_models_34_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_34 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_34.inc"
+    meteor_herd_r_l_chunk_models_object_34_fields_0(&meteor_herd_r_l_chunk_models_34_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_35_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_35_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_35 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_35
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_35_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_35_model.inc"
+    meteor_herd_r_l_chunk_models_35_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_35, meteor_herd_r_l_chunk_models_35_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_35 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_35.inc"
+    meteor_herd_r_l_chunk_models_object_35_fields_0(&meteor_herd_r_l_chunk_models_35_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_36_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_36_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_36 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_36
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_36_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_36_model.inc"
+    meteor_herd_r_l_chunk_models_36_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_36, meteor_herd_r_l_chunk_models_36_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_36 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_36.inc"
+    meteor_herd_r_l_chunk_models_object_36_fields_0(&meteor_herd_r_l_chunk_models_36_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_37_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_37_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_37 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_37
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_37_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_37_model.inc"
+    meteor_herd_r_l_chunk_models_37_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_37, meteor_herd_r_l_chunk_models_37_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_37 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_37.inc"
+    meteor_herd_r_l_chunk_models_object_37_fields_0(&meteor_herd_r_l_chunk_models_37_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_38_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_38_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_38 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_38
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_38_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_38_model.inc"
+    meteor_herd_r_l_chunk_models_38_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_38, meteor_herd_r_l_chunk_models_38_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_38 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_38.inc"
+    meteor_herd_r_l_chunk_models_object_38_fields_0(&meteor_herd_r_l_chunk_models_38_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_39_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_39_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_39 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_39
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_39_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_39_model.inc"
+    meteor_herd_r_l_chunk_models_39_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_39, meteor_herd_r_l_chunk_models_39_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_39 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_39.inc"
+    meteor_herd_r_l_chunk_models_object_39_fields_0(&meteor_herd_r_l_chunk_models_39_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_40_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_40_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_40 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_40
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_40_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_40_model.inc"
+    meteor_herd_r_l_chunk_models_40_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_40, meteor_herd_r_l_chunk_models_40_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_40 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_40.inc"
+    meteor_herd_r_l_chunk_models_object_40_fields_0(&meteor_herd_r_l_chunk_models_40_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_41_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_41_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_41 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_41
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_41_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_41_model.inc"
+    meteor_herd_r_l_chunk_models_41_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_41, meteor_herd_r_l_chunk_models_41_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_41 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_41.inc"
+    meteor_herd_r_l_chunk_models_object_41_fields_0(&meteor_herd_r_l_chunk_models_41_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_42_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_42_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_42 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_42
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_42_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_42_model.inc"
+    meteor_herd_r_l_chunk_models_42_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_42, meteor_herd_r_l_chunk_models_42_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_42 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_42.inc"
+    meteor_herd_r_l_chunk_models_object_42_fields_0(&meteor_herd_r_l_chunk_models_42_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_43_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_43_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_43 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_43
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_43_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_43_model.inc"
+    meteor_herd_r_l_chunk_models_43_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_43, meteor_herd_r_l_chunk_models_43_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_43 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_43.inc"
+    meteor_herd_r_l_chunk_models_object_43_fields_0(&meteor_herd_r_l_chunk_models_43_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_44_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_44_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_44 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_44
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_44_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_44_model.inc"
+    meteor_herd_r_l_chunk_models_44_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_44, meteor_herd_r_l_chunk_models_44_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_44 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_44.inc"
+    meteor_herd_r_l_chunk_models_object_44_fields_0(&meteor_herd_r_l_chunk_models_44_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_45_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_45_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_45 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_45
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_45_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_45_model.inc"
+    meteor_herd_r_l_chunk_models_45_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_45, meteor_herd_r_l_chunk_models_45_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_45 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_45.inc"
+    meteor_herd_r_l_chunk_models_object_45_fields_0(&meteor_herd_r_l_chunk_models_45_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_46_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_46_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_46 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_46
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_46_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_46_model.inc"
+    meteor_herd_r_l_chunk_models_46_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_46, meteor_herd_r_l_chunk_models_46_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_46 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_46.inc"
+    meteor_herd_r_l_chunk_models_object_46_fields_0(&meteor_herd_r_l_chunk_models_46_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_47_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_47_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_47 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_47
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_47_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_47_model.inc"
+    meteor_herd_r_l_chunk_models_47_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_47, meteor_herd_r_l_chunk_models_47_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_47 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_47.inc"
+    meteor_herd_r_l_chunk_models_object_47_fields_0(&meteor_herd_r_l_chunk_models_47_model, NULL, NULL)
+};
+
+Sint16 meteor_herd_r_l_chunk_models_48_model_polygon_commands[26] = {
+ASSET_meteor_herd_r_l_chunk_models_48_model_polygon_commands
+};
+
+CnkDiffuseStream4 meteor_herd_r_l_chunk_models_vertex_commands_48 = {
+ASSET_meteor_herd_r_l_chunk_models_vertex_commands_48
+};
+
+NJS_CNK_MODEL meteor_herd_r_l_chunk_models_48_model = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_48_model.inc"
+    meteor_herd_r_l_chunk_models_48_model_fields_0((Sint32*)&meteor_herd_r_l_chunk_models_vertex_commands_48, meteor_herd_r_l_chunk_models_48_model_polygon_commands)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_48 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_48.inc"
+    meteor_herd_r_l_chunk_models_object_48_fields_0(&meteor_herd_r_l_chunk_models_48_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_49 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_49.inc"
+    meteor_herd_r_l_chunk_models_object_49_fields_0(&meteor_herd_r_l_chunk_models_model_01, NULL, NULL)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_50 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_50.inc"
+    meteor_herd_r_l_chunk_models_object_50_fields_0(&meteor_herd_r_l_chunk_models_model_01, NULL, NULL)
+};
+
+NJS_CNK_OBJECT meteor_herd_r_l_chunk_models_object_51 = {
+#include "assets/stg32D/meteor_herd_r_l_chunk_models_object_51.inc"
+    meteor_herd_r_l_chunk_models_object_51_fields_0(&meteor_herd_r_l_chunk_models_model_01, NULL, NULL)
+};

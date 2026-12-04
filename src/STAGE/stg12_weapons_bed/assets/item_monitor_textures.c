@@ -1,0 +1,96 @@
+#if defined(BOSS_BOSS_GOLEMEGGMAN_ITEM_MONITOR_TEXTURES_VARIANT)
+#define ASSET_weapons_bed_item_monitor_runtime_data_collision_shapes ASSET_shared_item_monitor_runtime_data_collision_shapes_copy
+#define ItemMonitorGrantSpecial ItemMonitorGrantSpeedUp
+#define ProximityRewardGrantBarrier GroundMonitorGiveBarrierAndScore
+#define ProximityRewardGrantInvincibility GroundMonitorGiveInvincibilityAndScore
+#define ProximityRewardGrantThunderBarrier GroundMonitorGiveThunderBarrierAndScore
+#define weapons_bed_item_monitor_model0 item_monitor_chunk_model_00
+#define weapons_bed_item_monitor_model1 item_monitor_chunk_model_01
+#define weapons_bed_item_monitor_model2 item_monitor_chunk_model_02
+#define weapons_bed_item_monitor_resources_texture_names egg_golem_eggman_item_monitor_resources_texture_names
+#define weapons_bed_item_monitor_resources_vertex_list_1 egg_golem_eggman_item_monitor_resources_vertex_list_1
+#define weapons_bed_item_monitor_resources_vertex_list_2 egg_golem_eggman_item_monitor_resources_vertex_list_2
+#define weapons_bed_item_monitor_resources_vertex_list_3 egg_golem_eggman_item_monitor_resources_vertex_list_3
+#define weapons_bed_item_monitor_runtime_data_collision_shapes shared_item_monitor_runtime_data_collision_shapes_copy
+#define weapons_bed_item_monitor_runtime_data_reward_records shared_item_monitor_runtime_data_reward_records
+#define weapons_bed_item_monitor_runtime_data_texture_lists egg_golem_eggman_item_monitor_runtime_data_texture_lists
+#define weapons_bed_item_monitor_runtime_data_texture_lists_fields_0 egg_golem_eggman_item_monitor_runtime_data_texture_lists_fields_0
+#define weapons_bed_item_monitor_textures itemMonitorBodyTextureList
+#define weapons_bed_item_monitor_textures_resource_payload_1 egg_golem_eggman_item_monitor_textures_resource_payload_1
+#define weapons_bed_item_monitor_textures_resource_payload_2 egg_golem_eggman_item_monitor_textures_resource_payload_2
+#define weapons_bed_item_monitor_textures_resource_payload_3 egg_golem_eggman_item_monitor_textures_resource_payload_3
+#define weapons_bed_itemp_10ring_label_2 egg_golem_eggman_itemp_10ring_label_3
+#define weapons_bed_sikake_01_128_label_4 egg_golem_eggman_sikake_01_128_label_8
+#define weapons_bed_sikake_04_64_label_4 egg_golem_eggman_sikake_04_64_label_6
+#define weapons_bed_snow_particle_texture_resources_texture_list shared_snow_textures_texture_lists_2
+#endif
+
+/* Stage12 bindings for the shared monitor models. */
+#define radical_highway_itemp_10ring_label_2 weapons_bed_itemp_10ring_label_2
+#define radical_highway_sikake_01_128_label_3 weapons_bed_sikake_01_128_label_4
+#define radical_highway_sikake_04_64_label_2 weapons_bed_sikake_04_64_label_4
+#define radical_highway_item_monitor_resources_texture_names weapons_bed_item_monitor_resources_texture_names
+#define ItemMonitorTextures weapons_bed_item_monitor_textures
+#define radical_highway_item_monitor_resources_signed_halfwords_1 weapons_bed_item_monitor_textures_resource_payload_1
+#define radical_highway_item_monitor_resources_vertex_list_1 weapons_bed_item_monitor_resources_vertex_list_1
+#define ItemMonitorModel2 weapons_bed_item_monitor_model2
+#define radical_highway_item_monitor_resources_signed_halfwords_2 weapons_bed_item_monitor_textures_resource_payload_2
+#define radical_highway_item_monitor_resources_vertex_list_2 weapons_bed_item_monitor_resources_vertex_list_2
+#define ItemMonitorModel1 weapons_bed_item_monitor_model1
+#define radical_highway_item_monitor_resources_signed_halfwords_3 weapons_bed_item_monitor_textures_resource_payload_3
+#define radical_highway_item_monitor_resources_vertex_list_3 weapons_bed_item_monitor_resources_vertex_list_3
+#define ItemMonitorModel0 weapons_bed_item_monitor_model0
+
+#define ITEM_MONITOR_MODELS_ONLY
+#include "src/OBJECT/shared/assets/collectible/monitors/item_monitor_resources.inc"
+
+#if defined(BOSS_BOSS_GOLEMEGGMAN_ITEM_MONITOR_TEXTURES_VARIANT)
+#include "assets/Boss_GolemED/item_monitor_ru.inc"
+#else
+#include "assets/stg12D/item_monitor_textures.inc"
+#endif
+
+#include "common/item_monitor.h"
+
+extern NJS_TEXLIST weapons_bed_item_monitor_textures;
+extern NJS_TEXLIST HUDItemIconTextures;
+extern NJS_TEXLIST weapons_bed_snow_particle_texture_resources_texture_list;
+
+void ItemMonitorGrantSpecial(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void ItemMonitorGrantRing5(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void ItemMonitorGrantLife(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void ItemMonitorGrantRing10(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void ItemMonitorGrantRing20(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void ProximityRewardGrantBarrier(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void GroundMonitorGrantGrowth(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void GroundMonitorGrantMechHP12(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void ProximityRewardGrantThunderBarrier(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void GroundMonitorGrantNone(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+void ProximityRewardGrantInvincibility(ItemMonitorRewardOwner *tp, ItemMonitorRewardPlayer player);
+
+CCL_INFO weapons_bed_item_monitor_runtime_data_collision_shapes = {
+ASSET_weapons_bed_item_monitor_runtime_data_collision_shapes
+};
+
+NJS_TEXLIST *weapons_bed_item_monitor_runtime_data_texture_lists[4] = {
+#if defined(BOSS_BOSS_GOLEMEGGMAN_ITEM_MONITOR_TEXTURES_VARIANT)
+#include "assets/Boss_GolemED/egg_golem_eggman_item_monitor_runtime_data_texture_lists.inc"
+#else
+#include "assets/stg12D/weapons_bed_item_monitor_runtime_data_texture_lists.inc"
+#endif
+    weapons_bed_item_monitor_runtime_data_texture_lists_fields_0(&weapons_bed_item_monitor_textures, &HUDItemIconTextures, &weapons_bed_snow_particle_texture_resources_texture_list),
+};
+
+Reward weapons_bed_item_monitor_runtime_data_reward_records[11] = {
+    { 8, ItemMonitorGrantSpecial },
+    { 2, ItemMonitorGrantRing5 },
+    { 10, ItemMonitorGrantLife },
+    { 0, ItemMonitorGrantRing10 },
+    { 1, ItemMonitorGrantRing20 },
+    { 3, ProximityRewardGrantBarrier },
+    { 4, GroundMonitorGrantGrowth },
+    { 5, GroundMonitorGrantMechHP12 },
+    { 6, ProximityRewardGrantThunderBarrier },
+    { 7, GroundMonitorGrantNone },
+    { 9, ProximityRewardGrantInvincibility },
+};

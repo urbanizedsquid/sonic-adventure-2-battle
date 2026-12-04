@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_vertex_arrays_1_components!.data:0xdffd0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_vertex_arrays_2_components!.data:0xe0090",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_vertex_arrays_3_components!.data:0xe0150",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_geometry_meshes_1_materials!.data:0xe0230",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_geometry_meshes_2_materials!.data:0xe0280",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_geometry_meshes_3_materials!.data:0xe0288",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_geometry_meshes_1_display_list!.data:0xe02a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_geometry_meshes_2_display_list!.data:0xe02e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_geometry_meshes_3_display_list!.data:0xe0320",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_signed_halfwords!.data:0xe0400",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_signed_halfwords"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_vertex_commands!.data:0xe0534",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_vertex_commands"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_ninja_materials!.data:0xe06d8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_model_meshes_1_indices!.data:0xe06ec",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_model_points!.data:0xe0768",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_sikake_22_31_32_models_model_normals!.data:0xe0828",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_pyramid_cave_sikake_22_31_32_models_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_golem_limb_dispatch_and_transforms_points_1!.data:0xbac58",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_egg_golem_eggman_golem_limb_dispatch_and_transforms_points_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_limb_dispatch_and_transforms_points_2!.data:0xbac7c",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_egg_golem_eggman_golem_limb_dispatch_and_transforms_points_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_limb_dispatch_and_transforms_points_3!.data:0xbacac",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_egg_golem_eggman_golem_limb_dispatch_and_transforms_points_3"
+    }
+  ]
+}

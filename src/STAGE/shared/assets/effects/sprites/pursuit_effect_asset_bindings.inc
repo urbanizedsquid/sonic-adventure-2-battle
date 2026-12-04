@@ -1,0 +1,21 @@
+#if defined(PURSUIT_EFFECT_VARIANT_BOSS_FLYINGDOG)
+#include "src/OBJECT/shared/assets/effects/sprites/pursuit_effect_settings.inc"
+
+
+
+
+#define PursuitNeutralColor flying_dog_pursuit_effect_display_float_zero
+#define PursuitEffectAnimation flying_dog_pursuit_effect_texture_animation
+#define PursuitEffectSprite flying_dog_pursuit_effect_sprite
+#define PursuitEffectTextureList flying_dog_object_meshes_texture_list_1
+#elif defined(PURSUIT_EFFECT_VARIANT_BOSS_HOTSHOT)
+#include "src/OBJECT/shared/assets/effects/sprites/pursuit_effect_settings.inc"
+
+#define PursuitMotionDrag PursuitMotionDrag_2
+#define PursuitHitRadiusScale PursuitHitRadiusScale_2
+#define PursuitOpacityCutoff PursuitOpacityCutoff_2
+#define PursuitNeutralColor hot_shot_pursuit_effect_display_float_zero
+#define PursuitEffectAnimation hot_shot_pursuit_effect_texture_animation
+#define PursuitEffectSprite hot_shot_pursuit_effect_sprite
+#define PursuitEffectTextureList hot_shot_grobo_missile_and_beam_models_texture_list
+#endif

@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_01!.rodata:0xb8",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_01"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_02!.rodata:0xbc",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_02"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_03!.rodata:0xc0",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_03"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_04!.rodata:0xc4",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_04"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_05!.rodata:0xc8",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_05"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_06!.rodata:0xcc",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_06"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_07!.rodata:0xd0",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_07"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_08!.rodata:0xd4",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_08"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_09!.rodata:0xd8",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_09"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_10!.rodata:0xdc",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_10"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_11!.rodata:0xe0",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_11"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_12!.rodata:0xe4",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_12"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_13!.rodata:0xe8",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_13"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_14!.rodata:0x14c",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_14"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeFloatConstant_15!.rodata:0x154",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeFloatConstant_15"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeVectors_01!.rodata:0x88",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeVectors_01"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeVectors_02!.rodata:0x94",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeVectors_02"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeVectors_03!.rodata:0xa0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeVectors_03"
+    },
+    {
+      "symbol": "EternalEngine2pStageObjectRuntimeVectors_04!.rodata:0xac",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_EternalEngine2pStageObjectRuntimeVectors_04"
+    }
+  ]
+}

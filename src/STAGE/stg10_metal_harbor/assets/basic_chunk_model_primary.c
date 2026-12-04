@@ -1,0 +1,587 @@
+#include "assets/stg10D/basic_chunk_model_primary.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24)==24)?1:-1];
+extern char metal_harbor_miu128_mh001_label_3[13];
+extern char metal_harbor_miu64_mh005_label_3[12];
+extern char metal_harbor_miu64_mh010_label_2[12];
+extern char metal_harbor_pr64_15_label_3[8];
+extern char metal_harbor_pr64_3_label_4[7];
+extern char metal_harbor_pr_kage32_label_3[10];
+extern NJS_TEXNAME metal_harbor_basic_chunk_model_primary_texture_names[6];
+extern NJS_TEXLIST shared_basic_chunk_model_primary_texture_list;
+extern NJS_POINT3 metal_harbor_basic_chunk_model_primary_vertex_arrays_1_components[88];
+extern Uint32 metal_harbor_basic_chunk_model_primary_vertex_arrays_2_components[88];
+extern NJS_TEX metal_harbor_basic_chunk_model_primary_vertex_arrays_3_components[108];
+extern GJS_ARRAY metal_harbor_basic_chunk_model_primary_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_materials[1];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_materials[1];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_materials[1];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_materials[1];
+extern Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_display_list[64];
+extern Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_display_list[64];
+extern Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_display_list[32];
+extern Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_display_list[256];
+extern Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_display_list[64];
+extern GJS_MESHSET metal_harbor_basic_chunk_model_primary_geometry_meshes_1[5];
+extern GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_materials[10];
+extern Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_display_list[32];
+extern GJS_MESHSET metal_harbor_basic_chunk_model_primary_geometry_meshes_2[1];
+extern GJS_MODEL shared_basic_chunk_model_primary_ginja_models_copy;
+extern NJS_MATERIAL metal_harbor_basic_chunk_model_primary_ninja_materials[1];
+extern Sint16 metal_harbor_basic_chunk_model_primary_object_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_basic_chunk_model_primary_object_model_meshes[1];
+extern NJS_POINT3 metal_harbor_basic_chunk_model_primary_object_model_points[8];
+extern NJS_VECTOR metal_harbor_basic_chunk_model_primary_object_model_normals[8];
+extern NJS_MODEL metal_harbor_basic_chunk_model_primary_object_model;
+extern NJS_OBJECT metal_harbor_basic_chunk_model_primary_object;
+
+char metal_harbor_miu128_mh001_label_3[13] __attribute__((aligned(4))) = "miu128_mh001";
+
+char metal_harbor_miu64_mh005_label_3[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char metal_harbor_miu64_mh010_label_2[12] __attribute__((aligned(4))) = "miu64_mh010";
+
+char metal_harbor_pr64_15_label_3[8] __attribute__((aligned(4))) = "pr64_15";
+
+char metal_harbor_pr64_3_label_4[7] __attribute__((aligned(4))) = "pr64_3";
+
+char metal_harbor_pr_kage32_label_3[10] __attribute__((aligned(4))) = "pr_kage32";
+
+NJS_TEXNAME metal_harbor_basic_chunk_model_primary_texture_names[6] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_primary_texture_names.inc"
+    { metal_harbor_basic_chunk_model_primary_texture_names_fields_0(metal_harbor_miu128_mh001_label_3) },
+    { metal_harbor_basic_chunk_model_primary_texture_names_fields_1(metal_harbor_miu64_mh005_label_3) },
+    { metal_harbor_basic_chunk_model_primary_texture_names_fields_2(metal_harbor_miu64_mh010_label_2) },
+    { metal_harbor_basic_chunk_model_primary_texture_names_fields_3(metal_harbor_pr64_15_label_3) },
+    { metal_harbor_basic_chunk_model_primary_texture_names_fields_4(metal_harbor_pr64_3_label_4) },
+    { metal_harbor_basic_chunk_model_primary_texture_names_fields_5(metal_harbor_pr_kage32_label_3) },
+};
+
+NJS_TEXLIST shared_basic_chunk_model_primary_texture_list = {
+#include "assets/stg10D/shared_basic_chunk_model_primary_texture_lists_copy.inc"
+    shared_basic_chunk_model_primary_texture_lists_copy_fields_0(metal_harbor_basic_chunk_model_primary_texture_names)
+};
+
+NJS_POINT3 metal_harbor_basic_chunk_model_primary_vertex_arrays_1_components[88] = {
+ASSET_metal_harbor_basic_chunk_model_primary_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_basic_chunk_model_primary_vertex_arrays_2_components[88] = {
+ASSET_metal_harbor_basic_chunk_model_primary_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_basic_chunk_model_primary_vertex_arrays_3_components[108] = {
+ASSET_metal_harbor_basic_chunk_model_primary_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_basic_chunk_model_primary_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_primary_vertex_arrays.inc"
+    { metal_harbor_basic_chunk_model_primary_vertex_arrays_fields_0(metal_harbor_basic_chunk_model_primary_vertex_arrays_1_components) },
+    { metal_harbor_basic_chunk_model_primary_vertex_arrays_fields_1(metal_harbor_basic_chunk_model_primary_vertex_arrays_2_components) },
+    { metal_harbor_basic_chunk_model_primary_vertex_arrays_fields_2(metal_harbor_basic_chunk_model_primary_vertex_arrays_3_components) },
+    { metal_harbor_basic_chunk_model_primary_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_materials[10] = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_materials
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_materials
+};
+
+Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_display_list[256] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_display_list
+};
+
+Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_display_list
+};
+
+GJS_MESHSET metal_harbor_basic_chunk_model_primary_geometry_meshes_1[5] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_primary_geometry_meshes_1.inc"
+    { metal_harbor_basic_chunk_model_primary_geometry_meshes_1_fields_0(metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_materials, metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_display_list) },
+    { metal_harbor_basic_chunk_model_primary_geometry_meshes_1_fields_1(metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_materials, metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_display_list) },
+    { metal_harbor_basic_chunk_model_primary_geometry_meshes_1_fields_2(metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_materials, metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_display_list) },
+    { metal_harbor_basic_chunk_model_primary_geometry_meshes_1_fields_3(metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_materials, metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_display_list) },
+    { metal_harbor_basic_chunk_model_primary_geometry_meshes_1_fields_4(metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_materials, metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_display_list) },
+};
+
+GJS_MATERIAL metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_materials[10] = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_materials
+};
+
+Uint8 metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET metal_harbor_basic_chunk_model_primary_geometry_meshes_2[1] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_primary_geometry_meshes_2.inc"
+    { metal_harbor_basic_chunk_model_primary_geometry_meshes_2_fields_0(metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_materials, metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL shared_basic_chunk_model_primary_ginja_models_copy = {
+#include "assets/stg10D/shared_basic_chunk_model_primary_ginja_models_copy.inc"
+    shared_basic_chunk_model_primary_ginja_models_copy_fields_0(metal_harbor_basic_chunk_model_primary_vertex_arrays, NULL, metal_harbor_basic_chunk_model_primary_geometry_meshes_1, metal_harbor_basic_chunk_model_primary_geometry_meshes_2)
+};
+
+NJS_MATERIAL metal_harbor_basic_chunk_model_primary_ninja_materials[1] = {
+ASSET_metal_harbor_basic_chunk_model_primary_ninja_materials
+};
+
+Sint16 metal_harbor_basic_chunk_model_primary_object_model_meshes_1_indices[20] = {
+ASSET_metal_harbor_basic_chunk_model_primary_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 metal_harbor_basic_chunk_model_primary_object_model_meshes[1] = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_primary_object_model_meshes.inc"
+    { metal_harbor_basic_chunk_model_primary_object_model_meshes_fields_0(metal_harbor_basic_chunk_model_primary_object_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 metal_harbor_basic_chunk_model_primary_object_model_points[8] = {
+ASSET_metal_harbor_basic_chunk_model_primary_object_model_points
+};
+
+NJS_VECTOR metal_harbor_basic_chunk_model_primary_object_model_normals[8] = {
+ASSET_metal_harbor_basic_chunk_model_primary_object_model_normals
+};
+
+NJS_MODEL metal_harbor_basic_chunk_model_primary_object_model = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_primary_object_model.inc"
+    metal_harbor_basic_chunk_model_primary_object_model_fields_0(metal_harbor_basic_chunk_model_primary_object_model_points, metal_harbor_basic_chunk_model_primary_object_model_normals, (NJS_MESHSET*)&metal_harbor_basic_chunk_model_primary_object_model_meshes, metal_harbor_basic_chunk_model_primary_ninja_materials)
+};
+
+NJS_OBJECT metal_harbor_basic_chunk_model_primary_object = {
+#include "assets/stg10D/metal_harbor_basic_chunk_model_primary_object.inc"
+    metal_harbor_basic_chunk_model_primary_object_fields_0(&metal_harbor_basic_chunk_model_primary_object_model, NULL, NULL)
+};
+
+#include "assets/stg10D/hard_stop_sliding_pla.inc"
+
+#include "samt/core.h"
+#include "samt/ninja/njtexture.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+
+extern NJS_TEXLIST shared_basic_chunk_model_primary_texture_list;
+
+NJS_TEXLIST *metal_harbor_hard_stop_sliding_platform_resources_texture_lists[2] = { &shared_basic_chunk_model_primary_texture_list, NULL };
+
+CCL_INFO metal_harbor_hard_stop_sliding_platform_resources_collision_shapes = {
+ASSET_metal_harbor_hard_stop_sliding_platform_resources_collision_shapes
+};
+
+#include "assets/stg10D/animated_scene_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern char metal_harbor_miu64_mh009_label_1[12];
+extern NJS_TEXNAME metal_harbor_animated_scene_models_texture_list_names[1];
+extern NJS_TEXLIST metal_harbor_animated_scene_models_texture_list;
+extern NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_1_1_materials[10];
+extern Uint8 metal_harbor_animated_scene_models_geometry_meshes_1_1_display_list[32];
+extern GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_1[1];
+extern GJS_MODEL metal_harbor_animated_scene_models_geometry_object_1_model;
+extern GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_1;
+extern NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_2_1_materials[10];
+extern Uint8 metal_harbor_animated_scene_models_geometry_meshes_2_1_display_list[32];
+extern GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_2[1];
+extern GJS_MODEL metal_harbor_animated_scene_models_geometry_object_2_model;
+extern GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_2;
+extern NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_3_1_materials[10];
+extern Uint8 metal_harbor_animated_scene_models_geometry_meshes_3_1_display_list[32];
+extern GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_3[1];
+extern GJS_MODEL metal_harbor_animated_scene_models_geometry_object_3_model;
+extern GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_3;
+extern NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_4_1_materials[10];
+extern Uint8 metal_harbor_animated_scene_models_geometry_meshes_4_1_display_list[32];
+extern GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_4[1];
+extern GJS_MODEL metal_harbor_animated_scene_models_geometry_object_4_model;
+extern GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_4;
+extern NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_1_components[22];
+extern Uint32 metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_2_components[22];
+extern NJS_TEX metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_3_components[51];
+extern GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_5_1_materials[10];
+extern Uint8 metal_harbor_animated_scene_models_geometry_meshes_5_1_display_list[192];
+extern GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_5[1];
+extern GJS_MODEL metal_harbor_animated_scene_models_geometry_object_5_model;
+extern GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_5;
+extern NJS_MKEY_F metal_harbor_animated_scene_models_float_keys[2];
+extern NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_1[2];
+extern NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_2[10];
+extern NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_3[10];
+extern NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_4[10];
+extern NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_5[10];
+extern NJS_MDATA2 metal_harbor_animated_scene_models_motion_tracks[5];
+extern NJS_MOTION metal_harbor_animated_scene_models_motion;
+
+char metal_harbor_miu64_mh009_label_1[12] __attribute__((aligned(4))) = "miu64_mh009";
+
+NJS_TEXNAME metal_harbor_animated_scene_models_texture_list_names[1] = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_texture_list_names.inc"
+    { metal_harbor_animated_scene_models_texture_list_names_fields_0(metal_harbor_miu64_mh009_label_1) },
+};
+
+NJS_TEXLIST metal_harbor_animated_scene_models_texture_list = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_texture_list.inc"
+    metal_harbor_animated_scene_models_texture_list_fields_0(metal_harbor_animated_scene_models_texture_list_names)
+};
+
+NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_1_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_2_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_3_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor/animated_scene_models_geometry_object_1_model_vertex_arrays.inc"
+    animated_scene_models_geometry_object_1_model_vertex_arrays_fields_0(metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_1_components, metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_2_components, metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_1_1_materials[10] = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_1_1_materials
+};
+
+Uint8 metal_harbor_animated_scene_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_1[1] = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_meshes_1.inc"
+    { metal_harbor_animated_scene_models_geometry_meshes_1_fields_0(metal_harbor_animated_scene_models_geometry_meshes_1_1_materials, metal_harbor_animated_scene_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_animated_scene_models_geometry_object_1_model = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_1_model.inc"
+    metal_harbor_animated_scene_models_geometry_object_1_model_fields_0(metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays, NULL, metal_harbor_animated_scene_models_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_1 = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_1.inc"
+    metal_harbor_animated_scene_models_geometry_object_1_fields_0(&metal_harbor_animated_scene_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_1_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_2_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_3_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor/animated_scene_models_geometry_object_2_model_vertex_arrays.inc"
+    animated_scene_models_geometry_object_2_model_vertex_arrays_fields_0(metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_1_components, metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_2_components, metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_2_1_materials[10] = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_2_1_materials
+};
+
+Uint8 metal_harbor_animated_scene_models_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_2[1] = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_meshes_2.inc"
+    { metal_harbor_animated_scene_models_geometry_meshes_2_fields_0(metal_harbor_animated_scene_models_geometry_meshes_2_1_materials, metal_harbor_animated_scene_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_animated_scene_models_geometry_object_2_model = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_2_model.inc"
+    metal_harbor_animated_scene_models_geometry_object_2_model_fields_0(metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays, NULL, metal_harbor_animated_scene_models_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_2 = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_2.inc"
+    metal_harbor_animated_scene_models_geometry_object_2_fields_0(&metal_harbor_animated_scene_models_geometry_object_2_model, &metal_harbor_animated_scene_models_geometry_object_1, NULL)
+};
+
+NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_1_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_2_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_3_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor/animated_scene_models_geometry_object_3_model_vertex_arrays.inc"
+    animated_scene_models_geometry_object_3_model_vertex_arrays_fields_0(metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_1_components, metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_2_components, metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_3_1_materials[10] = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_3_1_materials
+};
+
+Uint8 metal_harbor_animated_scene_models_geometry_meshes_3_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_3[1] = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_meshes_3.inc"
+    { metal_harbor_animated_scene_models_geometry_meshes_3_fields_0(metal_harbor_animated_scene_models_geometry_meshes_3_1_materials, metal_harbor_animated_scene_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_animated_scene_models_geometry_object_3_model = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_3_model.inc"
+    metal_harbor_animated_scene_models_geometry_object_3_model_fields_0(metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays, NULL, metal_harbor_animated_scene_models_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_3 = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_3.inc"
+    metal_harbor_animated_scene_models_geometry_object_3_fields_0(&metal_harbor_animated_scene_models_geometry_object_3_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_1_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_2_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_3_components[4] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor/animated_scene_models_geometry_object_4_model_vertex_arrays.inc"
+    animated_scene_models_geometry_object_4_model_vertex_arrays_fields_0(metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_1_components, metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_2_components, metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_4_1_materials[10] = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_4_1_materials
+};
+
+Uint8 metal_harbor_animated_scene_models_geometry_meshes_4_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_4[1] = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_meshes_4.inc"
+    { metal_harbor_animated_scene_models_geometry_meshes_4_fields_0(metal_harbor_animated_scene_models_geometry_meshes_4_1_materials, metal_harbor_animated_scene_models_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_animated_scene_models_geometry_object_4_model = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_4_model.inc"
+    metal_harbor_animated_scene_models_geometry_object_4_model_fields_0(metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays, NULL, metal_harbor_animated_scene_models_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_4 = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_4.inc"
+    metal_harbor_animated_scene_models_geometry_object_4_fields_0(&metal_harbor_animated_scene_models_geometry_object_4_model, &metal_harbor_animated_scene_models_geometry_object_3, &metal_harbor_animated_scene_models_geometry_object_2)
+};
+
+NJS_POINT3 metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_1_components[22] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_2_components[22] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_3_components[51] = {
+ASSET_metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor/animated_scene_models_geometry_object_5_model_vertex_arrays.inc"
+    animated_scene_models_geometry_object_5_model_vertex_arrays_fields_0(metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_1_components, metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_2_components, metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL metal_harbor_animated_scene_models_geometry_meshes_5_1_materials[10] = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_5_1_materials
+};
+
+Uint8 metal_harbor_animated_scene_models_geometry_meshes_5_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_animated_scene_models_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET metal_harbor_animated_scene_models_geometry_meshes_5[1] = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_meshes_5.inc"
+    { metal_harbor_animated_scene_models_geometry_meshes_5_fields_0(metal_harbor_animated_scene_models_geometry_meshes_5_1_materials, metal_harbor_animated_scene_models_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_animated_scene_models_geometry_object_5_model = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_5_model.inc"
+    metal_harbor_animated_scene_models_geometry_object_5_model_fields_0(metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays, NULL, metal_harbor_animated_scene_models_geometry_meshes_5, NULL)
+};
+
+GJS_OBJECT metal_harbor_animated_scene_models_geometry_object_5 = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_geometry_object_5.inc"
+    metal_harbor_animated_scene_models_geometry_object_5_fields_0(&metal_harbor_animated_scene_models_geometry_object_5_model, &metal_harbor_animated_scene_models_geometry_object_4, NULL)
+};
+
+NJS_MKEY_F metal_harbor_animated_scene_models_float_keys[2] = {
+ASSET_metal_harbor_animated_scene_models_float_keys
+};
+
+NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_1[2] = {
+ASSET_metal_harbor_animated_scene_models_angle_keys_1
+};
+
+NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_2[10] = {
+ASSET_metal_harbor_animated_scene_models_angle_keys_2
+};
+
+NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_3[10] = {
+ASSET_metal_harbor_animated_scene_models_angle_keys_3
+};
+
+NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_4[10] = {
+ASSET_metal_harbor_animated_scene_models_angle_keys_4
+};
+
+NJS_MKEY_A metal_harbor_animated_scene_models_angle_keys_5[10] = {
+ASSET_metal_harbor_animated_scene_models_angle_keys_5
+};
+
+NJS_MDATA2 metal_harbor_animated_scene_models_motion_tracks[5] = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_motion_tracks.inc"
+    { metal_harbor_animated_scene_models_motion_tracks_fields_0(metal_harbor_animated_scene_models_float_keys, metal_harbor_animated_scene_models_angle_keys_1) },
+    { metal_harbor_animated_scene_models_motion_tracks_fields_1(NULL, metal_harbor_animated_scene_models_angle_keys_2) },
+    { metal_harbor_animated_scene_models_motion_tracks_fields_2(NULL, metal_harbor_animated_scene_models_angle_keys_3) },
+    { metal_harbor_animated_scene_models_motion_tracks_fields_3(NULL, metal_harbor_animated_scene_models_angle_keys_4) },
+    { metal_harbor_animated_scene_models_motion_tracks_fields_4(NULL, metal_harbor_animated_scene_models_angle_keys_5) },
+};
+
+NJS_MOTION metal_harbor_animated_scene_models_motion = {
+#include "assets/stg10D/metal_harbor_animated_scene_models_motion.inc"
+    metal_harbor_animated_scene_models_motion_fields_0(metal_harbor_animated_scene_models_motion_tracks)
+};
+
+#include "assets/stg10D/school_motion_setting.inc"
+
+#include "common/school_motion.h"
+
+f32 shared_school_motion_settings_float_values_1 =
+ASSET_shared_school_motion_settings_float_values_1
+;
+f32 shared_school_motion_settings_float_values_2 =
+ASSET_shared_school_motion_settings_float_values_2
+;
+f32 shared_school_motion_settings_float_values_3 =
+ASSET_shared_school_motion_settings_float_values_3
+;
+f32 shared_school_motion_settings_float_values_4 =
+ASSET_shared_school_motion_settings_float_values_4
+;
+f32 shared_school_motion_settings_float_values_5 =
+ASSET_shared_school_motion_settings_float_values_5
+;
+f32 shared_school_motion_settings_float_values_6 =
+ASSET_shared_school_motion_settings_float_values_6
+;
+f32 shared_school_motion_settings_float_values_7 =
+ASSET_shared_school_motion_settings_float_values_7
+;
+f32 shared_school_motion_settings_float_values_8 =
+ASSET_shared_school_motion_settings_float_values_8
+;
+f32 shared_school_motion_settings_float_values_9 =
+ASSET_shared_school_motion_settings_float_values_9
+;
+
+#include "samt/ninja/njtexture.h"
+
+extern NJS_TEXLIST metal_harbor_animated_scene_models_texture_list;
+
+NJS_TEXLIST *metal_harbor_school_motion_settings_texture_lists[2] = {
+#include "assets/stg10D/metal_harbor_school_motion_settings_texture_lists.inc"
+    metal_harbor_school_motion_settings_texture_lists_fields_0(&metal_harbor_animated_scene_models_texture_list),
+};

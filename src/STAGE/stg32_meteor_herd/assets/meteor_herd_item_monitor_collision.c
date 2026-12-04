@@ -1,0 +1,30 @@
+/* Stage32 bindings for the shared item monitor models. */
+#define prison_lane_itemp_10ring_label_2 meteor_herd_ring_item_texture_name_itemp_10ring_name
+#define prison_lane_sikake_01_128_label_5 stg32_sikake_01_128_name_02
+#define prison_lane_sikake_04_64_label_3 stg32_sikake_04_64_name_02
+#define prison_lane_sikake_01_04_models_texture_names meteor_herd_sikake_01_04_models_texture_names
+#define ItemMonitorTextures MeteorHerdItemMonitorTextures
+#define prison_lane_sikake_01_04_models_signed_halfwords_1 meteor_herd_item_monitor_model2_polygon_stream
+#define prison_lane_sikake_01_04_models_vertex_list_1 meteor_herd_sikake_01_04_models_vertex_list_1
+#define ItemMonitorModel2 MeteorHerdItemMonitorModel2
+#define prison_lane_sikake_01_04_models_signed_halfwords_2 meteor_herd_item_monitor_model1_polygon_stream
+#define prison_lane_sikake_01_04_models_vertex_list_2 meteor_herd_sikake_01_04_models_vertex_list_2
+#define ItemMonitorModel1 MeteorHerdItemMonitorModel1
+#define prison_lane_sikake_01_04_models_signed_halfwords_3 meteor_herd_item_monitor_model0_polygon_stream
+#define prison_lane_sikake_01_04_models_vertex_list_3 meteor_herd_sikake_01_04_models_vertex_list_3
+#define ItemMonitorModel0 MeteorHerdItemMonitorModel0
+
+#include <src/STAGE/shared/assets/scene/fixture_models/sikake_01_04_models.inc>
+
+#include "assets/stg32D/meteor_herd_item_monitor_collision.inc"
+
+#include <samt/core.h>
+#include <samt/sonic/c_colli/ccl_info.h>
+
+CCL_INFO MeteorHerdItemMonitorCollision[1] = {
+ASSET_MeteorHerdItemMonitorCollision
+};
+
+size_assert(CCL_INFO, 0x30);
+
+#include "src/OBJECT/shared/assets/collectible/monitors/item_monitor_actions.inc"

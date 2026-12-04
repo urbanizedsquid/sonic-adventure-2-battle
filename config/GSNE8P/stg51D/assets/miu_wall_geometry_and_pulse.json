@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_collision_shapes!.data:0x19ef4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_collision_shapes"
+    },
+    {
+      "symbol": "shortdeck_2p_o_signal_float_value!.data:0x19f24",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_19F24"
+    },
+    {
+      "symbol": "deck_race_signal_tilt_scale!.data:0x19f28",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_19F28"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_display_list!.data:0x19420",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_01_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials!.data:0x19bb4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_01!.data:0x19c04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_02!.data:0x19c0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_03!.data:0x19c14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_display_list!.data:0x19e60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_mesh_materials!.data:0x19e00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list!.data:0x19c20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_01!.data:0x19c40",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_02!.data:0x19d20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_03!.data:0x19d80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_colors_01!.data:0x198b4",
+      "format": "asset:Uint32:86",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_positions!.data:0x194ac",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_uvs_02!.data:0x19a0c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_short_deck_2p_miu_wall_geometry_and_pulse_02_vertex_arrays_uvs_02"
+    }
+  ]
+}

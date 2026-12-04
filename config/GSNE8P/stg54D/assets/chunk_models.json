@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "pipe_colli_info!.data:0x13a974",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pipe_colli_info"
+    },
+    {
+      "symbol": "pipe_src_point!.data:0x13a960",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_pipe_src_point"
+    },
+    {
+      "symbol": "grind_race_pipe_model_polygon_stream!.data:0x139ee8",
+      "format": "asset:Sint16:553",
+      "name": "ASSET_lbl_54_data_139EE8"
+    },
+    {
+      "symbol": "pyramid_cave_2p_chunk_models_vertices!.data:0x13a33c",
+      "format": "asset:CnkNormalStream64",
+      "name": "ASSET_pyramid_cave_2p_chunk_models_vertices"
+    }
+  ]
+}

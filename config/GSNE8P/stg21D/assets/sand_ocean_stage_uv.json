@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_stage_resources_uv_program_1!.data:0x88a50",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_sand_ocean_stage_resources_uv_program_1"
+    },
+    {
+      "symbol": "sand_ocean_upgrade_item_models_chunk_object_1_model_polygon_list!.data:0x88afc",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_sand_ocean_upgrade_item_models_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

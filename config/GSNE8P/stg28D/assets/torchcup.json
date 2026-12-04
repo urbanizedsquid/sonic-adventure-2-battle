@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_torchcup_chunk_model_polygons!.data:0xae728",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_torchcup_chunk_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_torchcup_chunk_model_vertices!.data:0xae75c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_torchcup_chunk_model_vertices"
+    }
+  ]
+}

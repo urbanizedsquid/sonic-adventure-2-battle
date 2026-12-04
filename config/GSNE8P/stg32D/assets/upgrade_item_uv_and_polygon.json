@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_upgrade_item_uv_and_polygon_uvprogram_one_strip32!.data:0x772b0",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_meteor_herd_upgrade_item_uv_and_polygon_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "meteor_herd_upgrade_item_models_01_model_polygons!.data:0x7735c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_meteor_herd_upgrade_item_models_01_model_polygons"
+    }
+  ]
+}

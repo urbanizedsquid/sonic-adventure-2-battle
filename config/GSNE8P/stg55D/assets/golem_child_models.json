@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_golem_child_runtime_models_vectors!.data:0x8e188",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_lost_colony_2p_golem_child_runtime_models_vectors"
+    },
+    {
+      "symbol": "lost_colony_2p_golem_child_runtime_models_angles!.data:0x8e1f4",
+      "format": "asset:Angle:9",
+      "name": "ASSET_lost_colony_2p_golem_child_runtime_models_angles"
+    },
+    {
+      "symbol": "golem_child_points!.data:0x8e22c",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_golem_child_points"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_spring_head_models_geometry_materials_1!.data:0x440d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_king_boom_boo_spring_head_models_geometry_materials_1"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_geometry_materials_2!.data:0x44124",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_spring_head_models_geometry_materials_2"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_geometry_materials_3!.data:0x4412c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_king_boom_boo_spring_head_models_geometry_materials_3"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_bytes_1!.data:0x44140",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_king_boom_boo_spring_head_models_bytes_1"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_bytes_2!.data:0x44260",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_king_boom_boo_spring_head_models_bytes_2"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_bytes_3!.data:0x442c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_king_boom_boo_spring_head_models_bytes_3"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_points!.data:0x43bc4",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_king_boom_boo_spring_head_models_points"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_textures!.data:0x43f54",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_king_boom_boo_spring_head_models_textures"
+    },
+    {
+      "symbol": "king_boom_boo_spring_head_models_vectors!.data:0x43d8c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_king_boom_boo_spring_head_models_vectors"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_scenery_texture_and_chunk_models_signed_halfwords!.data:0x8d114",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_mission_street_scenery_texture_and_chunk_models_signed_halfwords"
+    },
+    {
+      "symbol": "mission_street_scenery_texture_and_chunk_models_vertex_list!.data:0x8d264",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_mission_street_scenery_texture_and_chunk_models_vertex_list"
+    }
+  ]
+}

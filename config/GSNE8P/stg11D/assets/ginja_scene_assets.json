@@ -1,0 +1,239 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_2_1_display_list!.data:0x49f00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_3_1_display_list!.data:0x4a1c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_4_1_display_list!.data:0x4a280",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_6_1_display_list!.data:0x4c1a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_10_display_list!.data:0x4bf80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_10_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_11_display_list!.data:0x4bfc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_11_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_12_display_list!.data:0x4c060",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_12_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_1_display_list!.data:0x4b9e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_2_display_list!.data:0x4ba20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_3_display_list!.data:0x4bac0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_3_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_4_display_list!.data:0x4bb60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_4_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_5_display_list!.data:0x4bc20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_5_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_6_display_list!.data:0x4bc60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_6_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_7_display_list!.data:0x4bd20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_7_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_8_display_list!.data:0x4bd80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_8_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_1_1_display_list!.data:0x49d60",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_9_display_list!.data:0x4bda0",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_9_display_list"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components!.data:0x49828",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components!.data:0x499d8",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components!.data:0x49b88",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_1_1_materials!.data:0x49d08",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_2_1_materials!.data:0x49eb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components!.data:0x49fac",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components!.data:0x4a03c",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components!.data:0x4a0cc",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_3_1_materials!.data:0x4a16c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_4_1_materials!.data:0x4a230",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components!.data:0x4a30c",
+      "format": "asset:NJS_POINT3:177",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components!.data:0x4ab58",
+      "format": "asset:NJS_VECTOR:177",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components!.data:0x4b3a4",
+      "format": "asset:NJS_TEX:329",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_1_materials!.data:0x4b908",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_2_materials!.data:0x4b958",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_2_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_3_materials!.data:0x4b960",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_3_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_4_materials!.data:0x4b968",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_4_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_5_materials!.data:0x4b970",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_5_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_6_materials!.data:0x4b978",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_6_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_7_materials!.data:0x4b980",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_7_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_8_materials!.data:0x4b988",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_8_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_9_materials!.data:0x4b998",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_9_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_10_materials!.data:0x4b9b0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_10_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_11_materials!.data:0x4b9c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_11_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_5_12_materials!.data:0x4b9c8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_5_12_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_geometry_meshes_6_1_materials!.data:0x4c140",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_ginja_scene_assets_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_ninja_materials!.data:0x4c22c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_ginja_scene_assets_ninja_materials"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_object_model_meshes_1_indices!.data:0x4c240",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_iron_gate_ginja_scene_assets_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_object_model_points!.data:0x4c2a4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_iron_gate_ginja_scene_assets_object_model_points"
+    },
+    {
+      "symbol": "iron_gate_ginja_scene_assets_object_model_normals!.data:0x4c364",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_iron_gate_ginja_scene_assets_object_model_normals"
+    }
+  ]
+}

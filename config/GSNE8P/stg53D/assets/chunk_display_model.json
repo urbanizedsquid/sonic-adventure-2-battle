@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_chunk_display_model_collision_shapes!.data:0x65ba4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_cosmic_wall_2p_chunk_display_model_collision_shapes"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_display_model_polygons!.data:0x65a10",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_53_data_65A10"
+    },
+    {
+      "symbol": "cosmic_wall_2p_chunk_display_model_vertex_commands!.data:0x65ab8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_cosmic_wall_2p_chunk_display_model_vertex_commands"
+    }
+  ]
+}

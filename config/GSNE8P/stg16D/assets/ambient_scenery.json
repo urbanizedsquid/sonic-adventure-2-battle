@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_10!.data:0x8d12c",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_10"
+    },
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_3!.data:0x8d108",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_3"
+    },
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_4!.data:0x8d10c",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_4"
+    },
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_5!.data:0x8d110",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_5"
+    },
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_6!.data:0x8d114",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_6"
+    },
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_7!.data:0x8d120",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_7"
+    },
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_8!.data:0x8d124",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_8"
+    },
+    {
+      "symbol": "wild_canyon_ambient_scenery_signed_words_9!.data:0x8d128",
+      "format": "asset:s32",
+      "name": "ASSET_wild_canyon_ambient_scenery_signed_words_9"
+    },
+    {
+      "symbol": "wild_canyon_ambient_sound_far_fade_distance!.data:0x8d118",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D118"
+    },
+    {
+      "symbol": "wild_canyon_ambient_sound_near_fade_distance!.data:0x8d11c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_16_data_8D11C"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0xefb54",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    }
+  ]
+}

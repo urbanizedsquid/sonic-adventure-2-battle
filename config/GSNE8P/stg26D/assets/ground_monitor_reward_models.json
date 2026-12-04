@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "GroundMonitorActiveCollision!.data:0xac7d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorActiveCollision"
+    },
+    {
+      "symbol": "GroundMonitorBrokenCollision!.data:0xac830",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorBrokenCollision"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_signed_halfwords!.data:0xab970",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_signed_halfwords"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_vertex_commands!.data:0xab9e8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_vertex_commands"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_vertex_arrays_1_1_components!.data:0xabc78",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_1_components"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_vertex_arrays_1_2_components!.data:0xabd20",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_2_components"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_vertex_arrays_1_3_components!.data:0xabdc8",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_1_3_components"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_materials!.data:0xabed0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_materials!.data:0xabf20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_display_list!.data:0xabf40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_display_list!.data:0xabfe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_vertex_arrays_2_1_components!.data:0xac064",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_1_components"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_vertex_arrays_2_2_components!.data:0xac220",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_vertex_arrays_2_3_components!.data:0xac3dc",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_vertex_arrays_2_3_components"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_materials!.data:0xac584",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_materials!.data:0xac5d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_display_list!.data:0xac5e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_display_list!.data:0xac720",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_ground_monitor_reward_models_geometry_meshes_2_2_display_list"
+    }
+  ]
+}

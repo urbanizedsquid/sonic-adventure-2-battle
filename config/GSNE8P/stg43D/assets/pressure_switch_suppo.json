@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_sikake_01_models_signed_halfwords_1!.data:0x96744",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_shared_sikake_01_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_sikake_01_models_cnk_normal_stream9_records!.data:0x96804",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_sikake_01_models_cnk_normal_stream9_records"
+    }
+  ]
+}

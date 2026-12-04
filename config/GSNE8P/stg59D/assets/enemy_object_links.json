@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_enemy_object_links_angle_keys!.data:0x101818",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_death_chamber_2p_enemy_object_links_angle_keys"
+    },
+    {
+      "symbol": "death_chamber_2p_enemy_object_links_vector_keys_01!.data:0x101848",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_death_chamber_2p_enemy_object_links_vector_keys_01"
+    },
+    {
+      "symbol": "death_chamber_2p_enemy_object_links_vector_keys_02!.data:0x1018f4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_death_chamber_2p_enemy_object_links_vector_keys_02"
+    },
+    {
+      "symbol": "death_chamber_2p_enemy_object_links_vector_keys_03!.data:0x101944",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_death_chamber_2p_enemy_object_links_vector_keys_03"
+    }
+  ]
+}

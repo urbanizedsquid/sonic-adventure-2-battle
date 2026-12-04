@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x16f398",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "metal_harbor_harbor_monitor_models_signed_halfwords_1!.data:0x16ea0c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_metal_harbor_harbor_monitor_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "metal_harbor_harbor_monitor_models_vertex_commands_1!.data:0x16eaa4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_metal_harbor_harbor_monitor_models_vertex_commands_1"
+    },
+    {
+      "symbol": "metal_harbor_harbor_monitor_models_signed_halfwords_2!.data:0x16ed98",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_metal_harbor_harbor_monitor_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "metal_harbor_harbor_monitor_models_vertex_commands_2!.data:0x16eefc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_metal_harbor_harbor_monitor_models_vertex_commands_2"
+    },
+    {
+      "symbol": "metal_harbor_harbor_monitor_models_signed_halfwords_3!.data:0x16f070",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_metal_harbor_harbor_monitor_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "metal_harbor_harbor_monitor_models_vertex_commands_3!.data:0x16f224",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_metal_harbor_harbor_monitor_models_vertex_commands_3"
+    }
+  ]
+}

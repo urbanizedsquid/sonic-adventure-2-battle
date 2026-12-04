@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_enemy_laser_flight_chunk_model_polygon_commands!.data:0xf93b8",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_expanding_projectile_secondary_model_mesh_01_signed_short_values"
+    },
+    {
+      "symbol": "death_chamber_2p_enemy_laser_flight_chunk_model_vertex_commands!.data:0xf950c",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_expanding_projectile_secondary_model_mesh_01_vertices"
+    }
+  ]
+}

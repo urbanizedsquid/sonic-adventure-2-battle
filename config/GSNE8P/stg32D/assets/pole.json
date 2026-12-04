@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdPoleFloatValues_01!.rodata:0x270",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdPoleFloatValues_01"
+    },
+    {
+      "symbol": "MeteorHerdPoleFloatValues_02!.rodata:0x274",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdPoleFloatValues_02"
+    }
+  ]
+}

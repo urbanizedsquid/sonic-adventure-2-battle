@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_floor_panel_material_animation_model_uv_program!.data:0x111540",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_R_s16_s16_E_E_E",
+      "name": "ASSET_boss_last1_floor_panel_material_animation_model_uv_program"
+    },
+    {
+      "symbol": "boss_last1_scene_polygons_01_01!.data:0x1115a4",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_boss_last1_scene_polygons_01_01"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mwsfdsub_block_bytes!.sdata:0x803ad770",
+      "format": "asset:s32",
+      "name": "ASSET_mwsfdsub_block_bytes"
+    },
+    {
+      "symbol": "mwsfdsub_e20010703_c_mw_ply_create_sofdec_create_error_text!.rodata:0x8017a05c",
+      "format": "asset:u8:43",
+      "name": "ASSET_mwsfdsub_e20010703_c_mw_ply_create_sofdec_create_error_text"
+    },
+    {
+      "symbol": "mwsfdsub_e20010703_d_mw_ply_create_sofdec_set_errcb_text!.rodata:0x8017a088",
+      "format": "asset:u8:40",
+      "name": "ASSET_mwsfdsub_e20010703_d_mw_ply_create_sofdec_set_errcb_text"
+    },
+    {
+      "symbol": "mwsfdsub_e2011_not_enough_work_byte_format!.rodata:0x8017a038",
+      "format": "asset:u8:33",
+      "name": "ASSET_mwsfdsub_e2011_not_enough_work_byte_format"
+    }
+  ]
+}

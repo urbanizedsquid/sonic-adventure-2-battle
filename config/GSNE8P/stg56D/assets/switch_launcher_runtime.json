@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_falling_placement_and_collision_collision_shapes_01!.data:0x473b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eternal_engine_2p_falling_placement_and_collision_collision_shapes_01"
+    },
+    {
+      "symbol": "eternal_engine_2p_falling_placement_and_collision_collision_shapes_02!.data:0x475b4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eternal_engine_2p_falling_placement_and_collision_collision_shapes_02"
+    },
+    {
+      "symbol": "eternal_engine_2p_falling_placement_and_collision_model_polygon_commands!.data:0x47420",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_eternal_engine_2p_falling_placement_and_collision_model_polygon_commands"
+    },
+    {
+      "symbol": "eternal_engine_2p_falling_placement_vertex_commands!.data:0x474c8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_eternal_engine_2p_falling_placement_vertex_commands"
+    }
+  ]
+}

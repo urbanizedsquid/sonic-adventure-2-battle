@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "GroundMonitorActiveCollision!.data:0xc17b0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorActiveCollision"
+    },
+    {
+      "symbol": "GroundMonitorBrokenCollision!.data:0xc1810",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorBrokenCollision"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_materials_01!.data:0xc0eb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_materials_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_materials_02!.data:0xc0f00",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_materials_02"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_materials_03!.data:0xc1564",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_materials_03"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_materials_04!.data:0xc15b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_materials_04"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_mesh_sets_01_display_list!.data:0xc0f20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_mesh_sets_01_display_list"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_mesh_sets_01_display_list_01!.data:0xc0fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_mesh_sets_01_display_list_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_mesh_sets_02_display_list!.data:0xc15c0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_mesh_sets_02_display_list"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_mesh_sets_02_display_list_01!.data:0xc1700",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_mesh_sets_02_display_list_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_positions_01!.data:0xc0c58",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_positions_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_positions_02!.data:0xc1044",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_positions_02"
+    },
+    {
+      "symbol": "death_chamber_2p_proximity_reward_model_polygons!.data:0xc0950",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_59_data_C0950"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_uvs_01!.data:0xc0da8",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_uvs_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_uvs_02!.data:0xc13bc",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_uvs_02"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_vectors_01!.data:0xc0d00",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_vectors_01"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_vectors_02!.data:0xc1200",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_vectors_02"
+    },
+    {
+      "symbol": "death_chamber_2p_ring_reward_models_vertices!.data:0xc09c8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_death_chamber_2p_ring_reward_models_vertices"
+    }
+  ]
+}

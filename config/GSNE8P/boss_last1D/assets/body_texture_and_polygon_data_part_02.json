@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_biolizard_character_motion_keys_njs_mkey_a1_values_01!.data:0x92490",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_boss_last1_biolizard_character_motion_keys_njs_mkey_a1_values_01"
+    },
+    {
+      "symbol": "boss_last1_biolizard_character_motion_keys_njs_mkey_a1_values_02!.data:0x924a0",
+      "format": "asset:NJS_MKEY_A1:2",
+      "name": "ASSET_boss_last1_biolizard_character_motion_keys_njs_mkey_a1_values_02"
+    },
+    {
+      "symbol": "boss_last1_biolizard_character_motion_keys_vector_keys!.data:0x92020",
+      "format": "asset:NJS_MKEY_F:71",
+      "name": "ASSET_boss_last1_biolizard_character_motion_keys_vector_keys"
+    }
+  ]
+}

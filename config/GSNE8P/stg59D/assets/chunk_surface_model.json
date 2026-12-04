@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_chunk_surface_model_model_polygon_commands!.data:0xb2b94",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_death_chamber_2p_chunk_surface_model_model_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_chunk_surface_model_vertex_commands!.data:0xb2bfc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_death_chamber_2p_chunk_surface_model_vertex_commands"
+    },
+    {
+      "symbol": "deathchamber_2p_model_box_helpers_data!.data:0xb2ca0",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_lbl_59_data_B2CA0"
+    }
+  ]
+}

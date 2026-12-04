@@ -1,0 +1,189 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_sikake_01_128_label_7!.data:0x75240",
+      "format": "asset:u8:14",
+      "name": "ASSET_weapons_bed_2p_sikake_01_128_label_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_02_128_label_5!.data:0x75250",
+      "format": "asset:u8:14",
+      "name": "ASSET_weapons_bed_2p_sikake_02_128_label_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_03_64_label_4!.data:0x75260",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_03_64_label_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_04_64_label_6!.data:0x75270",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_04_64_label_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_64_label_3!.data:0x75280",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_12_64_label_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_13_64_label_2!.data:0x75290",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_13_64_label_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_16_64_label_2!.data:0x752a0",
+      "format": "asset:u8:13",
+      "name": "ASSET_weapons_bed_2p_sikake_16_64_label_2"
+    },
+    {
+      "symbol": "rotating_pickup_unsigned_word!.data:0x768b4",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_rotating_pickup_unsigned_word"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_chunk_model_3_polygon_list!.data:0x76880",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_1!.data:0x770d4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_2!.data:0x77124",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_3!.data:0x77e18",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_4!.data:0x77e68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_5!.data:0x77e70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_6!.data:0x77e78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_7!.data:0x77e80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_8!.data:0x77e88",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_materials_9!.data:0x78260",
+      "format": "asset:GJS_MATERIAL:9",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_materials_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_3_1_display_list!.data:0x782c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_chunk_model_2_polygon_list!.data:0x75c58",
+      "format": "asset:Sint16:648",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_chunk_object_model_polygon_list!.data:0x7530c",
+      "format": "asset:Sint16:520",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_1_1_display_list!.data:0x77140",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_1_2_display_list!.data:0x77180",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_1_display_list!.data:0x77ea0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_2_display_list!.data:0x77f40",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_3_display_list!.data:0x78000",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_4_display_list!.data:0x78100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_5_display_list!.data:0x78140",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_5_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_6_display_list!.data:0x781e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_geometry_meshes_2_6_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_points_1!.data:0x76950",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_points_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_points_2!.data:0x7745c",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_points_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_textures_1!.data:0x76e30",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_textures_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_textures_2!.data:0x77b04",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_textures_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_vectors_1!.data:0x76bc0",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_vectors_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_vectors_2!.data:0x777b0",
+      "format": "asset:NJS_VECTOR:71",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_vectors_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_vertex_list_1!.data:0x7571c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_sikake_12_13_16_models_vertex_list_2!.data:0x76168",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_weapons_bed_2p_sikake_12_13_16_models_vertex_list_2"
+    }
+  ]
+}

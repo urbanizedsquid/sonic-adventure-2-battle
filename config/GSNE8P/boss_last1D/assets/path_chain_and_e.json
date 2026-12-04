@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "biolizardChildEffectBobAmplitude!.data:0x88a0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_86_data_88A0"
+    },
+    {
+      "symbol": "biolizardChildHomingBezierRateScale!.data:0x88a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_86_data_88A4"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_path_table_01!.data:0x83e0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:19",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_path_table_01"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_path_table_02!.data:0x856c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:19",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_path_table_02"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_path_table_03!.data:0x86f8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_path_table_03"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_path_table_04!.data:0x8758",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_path_table_04"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_path_table_05!.data:0x87b8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_path_table_05"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_path_table_06!.data:0x8818",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_path_table_06"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_signed_short_01!.data:0x8898",
+      "format": "asset:s16",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_signed_short_01"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_signed_short_02!.data:0x889a",
+      "format": "asset:s16",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_signed_short_02"
+    },
+    {
+      "symbol": "boss_last1_path_chain_and_emission_settings_signed_word!.data:0x889c",
+      "format": "asset:s32",
+      "name": "ASSET_boss_last1_path_chain_and_emission_settings_signed_word"
+    },
+    {
+      "symbol": "biolizardAlternatePoolProgressLimits!.data:0x88a8",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_86_data_88A8"
+    }
+  ]
+}

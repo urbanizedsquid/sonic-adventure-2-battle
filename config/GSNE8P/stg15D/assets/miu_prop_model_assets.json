@@ -1,0 +1,569 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_1!.data:0x2f8c4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_12!.data:0x311d0",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_12"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_18!.data:0x31c2c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_18"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_19!.data:0x31e80",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_19"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_2!.data:0x2faac",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_24!.data:0x324ac",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_24"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_27!.data:0x33dc4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_27"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_29!.data:0x3414c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_29"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_3!.data:0x2fd6c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_32!.data:0x34728",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_32"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_4!.data:0x301cc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_4"
+    },
+    {
+      "symbol": "AnimatedModelAngularSpeed!.data:0x349dc",
+      "format": "asset:f32",
+      "name": "ASSET_AnimatedModelAngularSpeed"
+    },
+    {
+      "symbol": "animated_fixture_root_collision_shapes!.data:0x34918",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_animated_fixture_collision_collision_shapes_copy_1"
+    },
+    {
+      "symbol": "animated_fixture_object_child_collision_shape!.data:0x34978",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_animated_fixture_collision_collision_shapes_copy_2"
+    },
+    {
+      "symbol": "animated_fixture_yaw_child_collision_shape!.data:0x349a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_animated_fixture_collision_collision_shapes_copy_3"
+    },
+    {
+      "symbol": "weapons_bed_o_signl_float_value!.data:0x349d8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_48A18"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_collision_shapes!.data:0x334c4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_collision_shapes"
+    },
+    {
+      "symbol": "weapons_bed_2p_pulse_prop_color_start!.data:0x303dc",
+      "format": "asset:u32",
+      "name": "ASSET_weapons_bed_2p_pulse_prop_color_start"
+    },
+    {
+      "symbol": "weapons_bed_2p_pulse_prop_phase_step!.data:0x303d8",
+      "format": "asset:s32",
+      "name": "ASSET_weapons_bed_2p_pulse_prop_phase_step"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_10!.data:0x311c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_11!.data:0x311c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_13!.data:0x31bbc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_13"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_14!.data:0x31c0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_14"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_15!.data:0x31c14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_15"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_16!.data:0x31c1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_16"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_17!.data:0x31c24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_17"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_20!.data:0x32444",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_20"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_21!.data:0x32494",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_21"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_22!.data:0x3249c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_22"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_23!.data:0x324a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_23"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_25!.data:0x32670",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_25"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_26!.data:0x33d74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_26"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_28!.data:0x340fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_28"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_30!.data:0x346d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_30"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_31!.data:0x34720",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_31"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_5!.data:0x304f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_7!.data:0x31160",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_8!.data:0x311b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_materials_9!.data:0x311b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_materials_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_11_1_display_list!.data:0x326c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_13_1_display_list!.data:0x34160",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_13_2_display_list!.data:0x34180",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_13_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_1_1_display_list!.data:0x2f920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_2_1_display_list!.data:0x2fb00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_3_1_display_list!.data:0x2fdc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_5_1_display_list!.data:0x30540",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_6_1_display_list!.data:0x30780",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_9_1_display_list!.data:0x31ee0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_model_11_vertex_arrays_2_components!.data:0x3407c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_model_11_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_object_1_model_vertex_arrays_2_components!.data:0x2f864",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_object_2_model_vertex_arrays_2_components!.data:0x2fa0c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_1!.data:0x2f834",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_11!.data:0x3401c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_2!.data:0x2f9ac",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_5!.data:0x30438",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_1!.data:0x2f874",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_11!.data:0x3409c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_11"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_2!.data:0x2fa2c",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_5!.data:0x30498",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_5"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_vertex_arrays_1_2_components!.data:0x30480",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_vertex_arrays_1_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_chunk_model_1_polygon_list!.data:0x3274c",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_chunk_model_2_polygon_list!.data:0x32d00",
+      "format": "asset:Sint16:192",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_chunk_model_3_polygon_list!.data:0x3319c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_1_display_list!.data:0x324c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_2_display_list!.data:0x32520",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_3_display_list!.data:0x325a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_4_display_list!.data:0x325e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_4_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_5_display_list!.data:0x32600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_10_5_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_12_1_display_list!.data:0x33de0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_12_2_display_list!.data:0x33e00",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_12_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_14_1_display_list!.data:0x34740",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_14_2_display_list!.data:0x347a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_14_3_display_list!.data:0x34800",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_14_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_4_1_display_list!.data:0x30220",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_1_display_list!.data:0x311e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_2_display_list!.data:0x31240",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_3_display_list!.data:0x31300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_4_display_list!.data:0x31340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_4_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_5_display_list!.data:0x313a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_5_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_6_display_list!.data:0x31420",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_7_6_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_1_display_list!.data:0x31c40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_2_display_list!.data:0x31c80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_3_display_list!.data:0x31ce0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_4_display_list!.data:0x31d60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_4_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_5_display_list!.data:0x31da0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_5_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_6_display_list!.data:0x31dc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_meshes_8_6_display_list"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_model_10_vertex_arrays_2_components!.data:0x33a60",
+      "format": "asset:Uint32:87",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_model_10_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_model_12_vertex_arrays_2_components!.data:0x344b0",
+      "format": "asset:Uint32:55",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_model_12_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_object_3_model_vertex_arrays_2_components!.data:0x2fcac",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_object_4_model_vertex_arrays_2_components!.data:0x3000c",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_object_6_model_vertex_arrays_2_components!.data:0x30d98",
+      "format": "asset:Uint32:89",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_geometry_object_7_model_vertex_arrays_2_components!.data:0x318ac",
+      "format": "asset:Uint32:76",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_10!.data:0x3364c",
+      "format": "asset:NJS_POINT3:87",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_12!.data:0x3421c",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_12"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_3!.data:0x2fbec",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_4!.data:0x2fe8c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_6!.data:0x305cc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_7!.data:0x3096c",
+      "format": "asset:NJS_POINT3:89",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_8!.data:0x3151c",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_points_9!.data:0x31fbc",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_points_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_10!.data:0x33bbc",
+      "format": "asset:NJS_TEX:94",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_10"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_12!.data:0x3458c",
+      "format": "asset:NJS_TEX:65",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_12"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_3!.data:0x2fcec",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_3"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_4!.data:0x3008c",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_4"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_6!.data:0x3068c",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_6"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_7!.data:0x30efc",
+      "format": "asset:NJS_TEX:137",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_7"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_8!.data:0x319dc",
+      "format": "asset:NJS_TEX:104",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_8"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_textures_9!.data:0x322ec",
+      "format": "asset:NJS_TEX:70",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_textures_9"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_vertex_arrays_2_2_components!.data:0x3065c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_vertex_arrays_3_2_components!.data:0x32220",
+      "format": "asset:Uint32:51",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_vertex_arrays_3_2_components"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_vertex_list_1!.data:0x329a0",
+      "format": "asset:CnkDiffuseStream49",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_vertex_list_2!.data:0x32e80",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_vertex_list_2"
+    },
+    {
+      "symbol": "weapons_bed_2p_miu_prop_model_assets_vertex_list_3!.data:0x332c8",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_weapons_bed_2p_miu_prop_model_assets_vertex_list_3"
+    }
+  ]
+}

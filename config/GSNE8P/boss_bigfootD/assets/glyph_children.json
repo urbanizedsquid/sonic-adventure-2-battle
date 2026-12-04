@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ChildGlyphMetrics!.data:0xc3db8",
+      "format": "asset:Fields_R_u8_Z3_f32_E:20",
+      "name": "ASSET_ChildGlyphMetrics"
+    }
+  ]
+}

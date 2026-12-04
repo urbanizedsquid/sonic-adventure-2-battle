@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_side_models_model_02_vertices!.data:0x121f64",
+      "format": "asset:Fields_R_u32_u16_u16_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_side_models_model_02_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_side_models_model_vertices!.data:0x121ca8",
+      "format": "asset:Fields_R_u32_u16_u16_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_eggman_side_models_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_eggman_f020_side_models_model_02_polygon_commands!.data:0x121e84",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_cannons_core_eggman_f020_side_models_model_02_polygon_commands"
+    }
+  ]
+}

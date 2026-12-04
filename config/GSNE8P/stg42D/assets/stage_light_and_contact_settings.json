@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "StageLightFileSuffix!.data:0xd0e8",
+      "format": "asset:u8:8",
+      "name": "ASSET_StageLightFileSuffix"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_stage_light_and_contact_settings_vectors!.data:0xd0f0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sonic_vs_shadow_final_stage_light_and_contact_settings_vectors"
+    }
+  ]
+}

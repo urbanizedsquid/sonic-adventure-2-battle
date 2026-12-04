@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "EmeraldPickupCollision!.data:0x94144",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_EmeraldPickupCollision"
+    },
+    {
+      "symbol": "emerald_path_count!.data:0x93eec",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_path_count"
+    },
+    {
+      "symbol": "emerald_signed_word_02!.data:0x94134",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_signed_word_02"
+    },
+    {
+      "symbol": "emerald_unsigned_word!.data:0x94130",
+      "format": "asset:u32",
+      "name": "ASSET_emerald_unsigned_word"
+    },
+    {
+      "symbol": "emerald_points!.data:0x94174",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_emerald_points"
+    },
+    {
+      "symbol": "pyramid_race_emerald_chunk_model_polygons!.data:0x93474",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_lbl_47_data_93474"
+    },
+    {
+      "symbol": "short_pyramid_2p_collectible_models_vertex_commands_01!.data:0x935c4",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_short_pyramid_2p_collectible_models_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_collectible_models_model_01_polygon_commands!.data:0x93a08",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_short_pyramid_2p_collectible_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_collectible_models_vertex_commands_02!.data:0x93a50",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_short_pyramid_2p_collectible_models_vertex_commands_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_collectible_models_model_02_polygon_commands!.data:0x93b94",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_short_pyramid_2p_collectible_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_collectible_models_vertex_commands_03!.data:0x93be4",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_short_pyramid_2p_collectible_models_vertex_commands_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_collectible_models_model_03_polygon_commands!.data:0x93d58",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_short_pyramid_2p_collectible_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_collectible_models_vertex_commands_04!.data:0x93da0",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_short_pyramid_2p_collectible_models_vertex_commands_04"
+    }
+  ]
+}

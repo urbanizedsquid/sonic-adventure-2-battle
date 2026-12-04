@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "alLobby0DKEpilogMessage!.rodata:0x18",
+      "format": "asset:u8:24",
+      "name": "ASSET_alLobby0DKEpilogMessage"
+    },
+    {
+      "symbol": "alLobby0DKPrologMessage!.rodata:0x0",
+      "format": "asset:u8:24",
+      "name": "ASSET_alLobby0DKPrologMessage"
+    }
+  ]
+}

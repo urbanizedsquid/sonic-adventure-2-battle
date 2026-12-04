@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_global_light_player_hits!.data:0xcfb20",
+      "format": "asset:s32:2",
+      "name": "ASSET_pyramid_cave_global_light_player_hits"
+    },
+    {
+      "symbol": "pyramid_cave_global_light_previous_hits!.data:0xcfb28",
+      "format": "asset:s32:2",
+      "name": "ASSET_pyramid_cave_global_light_previous_hits"
+    }
+  ]
+}

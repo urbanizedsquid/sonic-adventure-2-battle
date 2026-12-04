@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_vectors_01!.data:0xcc4fc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_vectors_02!.data:0xcc55c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_vectors_03!.data:0xcc5bc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_vectors_04!.data:0xcc61c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cannons_core_tails_chain_enemy_motion_vectors_04"
+    }
+  ]
+}

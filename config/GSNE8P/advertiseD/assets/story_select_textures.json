@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "StoryCsolTextureName!.data:0x4a48",
+      "format": "asset:u8:29",
+      "name": "ASSET_StoryCsolTextureName"
+    },
+    {
+      "symbol": "StoryDarkAllTextureName!.data:0x4a68",
+      "format": "asset:u8:29",
+      "name": "ASSET_StoryDarkAllTextureName"
+    },
+    {
+      "symbol": "StoryHeroAllTextureName!.data:0x4a88",
+      "format": "asset:u8:29",
+      "name": "ASSET_StoryHeroAllTextureName"
+    },
+    {
+      "symbol": "StoryLastAllTextureName!.data:0x4aa8",
+      "format": "asset:u8:29",
+      "name": "ASSET_StoryLastAllTextureName"
+    },
+    {
+      "symbol": "StorySelectBg0TextureName!.data:0x4ac8",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg0TextureName"
+    },
+    {
+      "symbol": "StorySelectBg1TextureName!.data:0x4ae8",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg1TextureName"
+    },
+    {
+      "symbol": "StorySelectBg2TextureName!.data:0x4b08",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg2TextureName"
+    },
+    {
+      "symbol": "StorySelectBg3TextureName!.data:0x4b28",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg3TextureName"
+    },
+    {
+      "symbol": "StorySelectBg4TextureName!.data:0x4b48",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg4TextureName"
+    },
+    {
+      "symbol": "StorySelectBg5TextureName!.data:0x4b68",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg5TextureName"
+    },
+    {
+      "symbol": "StorySelectBg6TextureName!.data:0x4b88",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg6TextureName"
+    },
+    {
+      "symbol": "StorySelectBg7TextureName!.data:0x4ba8",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectBg7TextureName"
+    },
+    {
+      "symbol": "StorySelectTitleTextureName!.data:0x4bc8",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectTitleTextureName"
+    },
+    {
+      "symbol": "StorySelectYajirusiTextureName!.data:0x4be8",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySelectYajirusiTextureName"
+    },
+    {
+      "symbol": "StorySshotDarkTextureName!.data:0x4c08",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySshotDarkTextureName"
+    },
+    {
+      "symbol": "StorySshotHeroTextureName!.data:0x4c28",
+      "format": "asset:u8:29",
+      "name": "ASSET_StorySshotHeroTextureName"
+    },
+    {
+      "symbol": "advertise_story_select_textures_texture_animation_values!.data:0x4d10",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:45",
+      "name": "ASSET_advertise_story_select_textures_texture_animation_values"
+    }
+  ]
+}

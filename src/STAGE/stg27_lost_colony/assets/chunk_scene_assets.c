@@ -1,0 +1,909 @@
+#include "assets/stg27D/chunk_scene_assets.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+
+/* Ninja scene models, vertex commands, and their typed resources. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[12];
+    Uint32 end;
+} CnkDiffuseStream12;
+size_assert(CnkDiffuseStream12,204);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[38];
+    Uint32 end;
+} CnkDiffuseStream38;
+size_assert(CnkDiffuseStream38,620);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[5];
+    Uint32 end;
+} CnkDiffuseStream5;
+size_assert(CnkDiffuseStream5,92);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[6];
+    Uint32 end;
+} CnkDiffuseStream6;
+size_assert(CnkDiffuseStream6,108);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[8];
+    Uint32 end;
+} CnkDiffuseStream8;
+size_assert(CnkDiffuseStream8,140);
+extern char lost_colony_miu256_lc001_label_1[13];
+extern NJS_TEXNAME lost_colony_chunk_scene_assets_texture_list_names[1];
+extern NJS_TEXLIST lost_colony_chunk_scene_assets_texture_list;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_1_polygon_list[66];
+extern CnkDiffuseStream8 lost_colony_chunk_scene_assets_vertex_list_1;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_1;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_1;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_2_polygon_list[54];
+extern CnkDiffuseStream5 lost_colony_chunk_scene_assets_vertex_list_2;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_2;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_2;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_3_polygon_list[78];
+extern CnkDiffuseStream12 lost_colony_chunk_scene_assets_vertex_list_3;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_3;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_3;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_4_polygon_list[32];
+extern CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_4;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_4;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_4;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_5_polygon_list[66];
+extern CnkDiffuseStream8 lost_colony_chunk_scene_assets_vertex_list_5;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_5;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_5;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_object_6_model_polygon_list[32];
+extern CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_6;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_6_model;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_6;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_object_7_model_polygon_list[32];
+extern CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_7;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_7_model;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_7;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_8_polygon_list[32];
+extern CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_8;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_8;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_8;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_object_9_model_polygon_list[32];
+extern CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_9;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_9_model;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_9;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_10_polygon_list[52];
+extern CnkDiffuseStream8 lost_colony_chunk_scene_assets_vertex_list_10;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_10;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_10;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_model_11_polygon_list[70];
+extern CnkDiffuseStream12 lost_colony_chunk_scene_assets_vertex_list_11;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_11;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_11;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_12;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_13;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_14;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_15;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_16;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_17;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_18;
+extern Sint16 lost_colony_chunk_scene_assets_chunk_object_19_model_polygon_list[202];
+extern CnkDiffuseStream38 lost_colony_chunk_scene_assets_vertex_list_12;
+extern NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_19_model;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_19;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_20;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_21;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_22;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_23;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_24;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_25;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_26;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_27;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_28;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_29;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_30;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_31;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_32;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_33;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_34;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_35;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_36;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_37;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_38;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_39;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_40;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_41;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_42;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_43;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_44;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_45;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_46;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_47;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_48;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_49;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_50;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_51;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_52;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_53;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_54;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_55;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_56;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_57;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_58;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_59;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_60;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_61;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_62;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_63;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_64;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_65;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_66;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_67;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_68;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_69;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_70;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_71;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_72;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_73;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_74;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_75;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_76;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_77;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_78;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_79;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_80;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_81;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_82;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_83;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_84;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_85;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_86;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_87;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_88;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_89;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_90;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_91;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_92;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_93;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_94;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_95;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_96;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_97;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_98;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_99;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_100;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_101;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_102;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_103;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_104;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_105;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_106;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_107;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_108;
+extern NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_109;
+
+char lost_colony_miu256_lc001_label_1[13] __attribute__((aligned(4))) = "miu256_lc001";
+
+NJS_TEXNAME lost_colony_chunk_scene_assets_texture_list_names[1] = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_texture_list_names.inc"
+    { lost_colony_chunk_scene_assets_texture_list_names_fields_0(lost_colony_miu256_lc001_label_1) },
+};
+
+NJS_TEXLIST lost_colony_chunk_scene_assets_texture_list = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_texture_list.inc"
+    lost_colony_chunk_scene_assets_texture_list_fields_0(lost_colony_chunk_scene_assets_texture_list_names)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_1_polygon_list[66] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_1_polygon_list
+};
+
+CnkDiffuseStream8 lost_colony_chunk_scene_assets_vertex_list_1 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_1
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_1 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_1.inc"
+    lost_colony_chunk_scene_assets_chunk_model_1_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_1, lost_colony_chunk_scene_assets_chunk_model_1_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_1 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_1.inc"
+    lost_colony_chunk_scene_assets_chunk_object_1_fields_0(&lost_colony_chunk_scene_assets_chunk_model_1, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_2_polygon_list[54] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_2_polygon_list
+};
+
+CnkDiffuseStream5 lost_colony_chunk_scene_assets_vertex_list_2 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_2
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_2 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_2.inc"
+    lost_colony_chunk_scene_assets_chunk_model_2_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_2, lost_colony_chunk_scene_assets_chunk_model_2_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_2 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_2.inc"
+    lost_colony_chunk_scene_assets_chunk_object_2_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_3_polygon_list[78] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_3_polygon_list
+};
+
+CnkDiffuseStream12 lost_colony_chunk_scene_assets_vertex_list_3 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_3
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_3 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_3.inc"
+    lost_colony_chunk_scene_assets_chunk_model_3_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_3, lost_colony_chunk_scene_assets_chunk_model_3_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_3 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_3.inc"
+    lost_colony_chunk_scene_assets_chunk_object_3_fields_0(&lost_colony_chunk_scene_assets_chunk_model_3, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_4_polygon_list[32] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_4_polygon_list
+};
+
+CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_4 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_4
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_4 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_4.inc"
+    lost_colony_chunk_scene_assets_chunk_model_4_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_4, lost_colony_chunk_scene_assets_chunk_model_4_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_4 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_4.inc"
+    lost_colony_chunk_scene_assets_chunk_object_4_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_5_polygon_list[66] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_5_polygon_list
+};
+
+CnkDiffuseStream8 lost_colony_chunk_scene_assets_vertex_list_5 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_5
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_5 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_5.inc"
+    lost_colony_chunk_scene_assets_chunk_model_5_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_5, lost_colony_chunk_scene_assets_chunk_model_5_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_5 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_5.inc"
+    lost_colony_chunk_scene_assets_chunk_object_5_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_object_6_model_polygon_list[32] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_object_6_model_polygon_list
+};
+
+CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_6 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_6
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_6_model = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_6_model.inc"
+    lost_colony_chunk_scene_assets_chunk_object_6_model_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_6, lost_colony_chunk_scene_assets_chunk_object_6_model_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_6 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_6.inc"
+    lost_colony_chunk_scene_assets_chunk_object_6_fields_0(&lost_colony_chunk_scene_assets_chunk_object_6_model, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_object_7_model_polygon_list[32] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_object_7_model_polygon_list
+};
+
+CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_7 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_7
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_7_model = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_7_model.inc"
+    lost_colony_chunk_scene_assets_chunk_object_7_model_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_7, lost_colony_chunk_scene_assets_chunk_object_7_model_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_7 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_7.inc"
+    lost_colony_chunk_scene_assets_chunk_object_7_fields_0(&lost_colony_chunk_scene_assets_chunk_object_7_model, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_8_polygon_list[32] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_8_polygon_list
+};
+
+CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_8 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_8
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_8 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_8.inc"
+    lost_colony_chunk_scene_assets_chunk_model_8_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_8, lost_colony_chunk_scene_assets_chunk_model_8_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_8 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_8.inc"
+    lost_colony_chunk_scene_assets_chunk_object_8_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_object_9_model_polygon_list[32] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_object_9_model_polygon_list
+};
+
+CnkDiffuseStream6 lost_colony_chunk_scene_assets_vertex_list_9 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_9
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_9_model = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_9_model.inc"
+    lost_colony_chunk_scene_assets_chunk_object_9_model_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_9, lost_colony_chunk_scene_assets_chunk_object_9_model_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_9 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_9.inc"
+    lost_colony_chunk_scene_assets_chunk_object_9_fields_0(&lost_colony_chunk_scene_assets_chunk_object_9_model, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_10_polygon_list[52] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_10_polygon_list
+};
+
+CnkDiffuseStream8 lost_colony_chunk_scene_assets_vertex_list_10 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_10
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_10 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_10.inc"
+    lost_colony_chunk_scene_assets_chunk_model_10_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_10, lost_colony_chunk_scene_assets_chunk_model_10_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_10 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_10.inc"
+    lost_colony_chunk_scene_assets_chunk_object_10_fields_0(&lost_colony_chunk_scene_assets_chunk_model_10, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_model_11_polygon_list[70] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_model_11_polygon_list
+};
+
+CnkDiffuseStream12 lost_colony_chunk_scene_assets_vertex_list_11 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_11
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_model_11 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_model_11.inc"
+    lost_colony_chunk_scene_assets_chunk_model_11_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_11, lost_colony_chunk_scene_assets_chunk_model_11_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_11 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_11.inc"
+    lost_colony_chunk_scene_assets_chunk_object_11_fields_0(&lost_colony_chunk_scene_assets_chunk_model_11, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_12 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_12.inc"
+    lost_colony_chunk_scene_assets_chunk_object_12_fields_0(&lost_colony_chunk_scene_assets_chunk_model_11, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_13 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_13.inc"
+    lost_colony_chunk_scene_assets_chunk_object_13_fields_0(&lost_colony_chunk_scene_assets_chunk_model_11, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_14 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_14.inc"
+    lost_colony_chunk_scene_assets_chunk_object_14_fields_0(&lost_colony_chunk_scene_assets_chunk_model_10, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_15 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_15.inc"
+    lost_colony_chunk_scene_assets_chunk_object_15_fields_0(&lost_colony_chunk_scene_assets_chunk_model_10, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_16 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_16.inc"
+    lost_colony_chunk_scene_assets_chunk_object_16_fields_0(&lost_colony_chunk_scene_assets_chunk_model_10, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_17 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_17.inc"
+    lost_colony_chunk_scene_assets_chunk_object_17_fields_0(&lost_colony_chunk_scene_assets_chunk_model_10, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_18 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_18.inc"
+    lost_colony_chunk_scene_assets_chunk_object_18_fields_0(&lost_colony_chunk_scene_assets_chunk_model_10, NULL, NULL)
+};
+
+Sint16 lost_colony_chunk_scene_assets_chunk_object_19_model_polygon_list[202] = {
+ASSET_lost_colony_chunk_scene_assets_chunk_object_19_model_polygon_list
+};
+
+CnkDiffuseStream38 lost_colony_chunk_scene_assets_vertex_list_12 = {
+ASSET_lost_colony_chunk_scene_assets_vertex_list_12
+};
+
+NJS_CNK_MODEL lost_colony_chunk_scene_assets_chunk_object_19_model = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_19_model.inc"
+    lost_colony_chunk_scene_assets_chunk_object_19_model_fields_0((Sint32*)&lost_colony_chunk_scene_assets_vertex_list_12, lost_colony_chunk_scene_assets_chunk_object_19_model_polygon_list)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_19 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_19.inc"
+    lost_colony_chunk_scene_assets_chunk_object_19_fields_0(&lost_colony_chunk_scene_assets_chunk_object_19_model, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_20 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_20.inc"
+    lost_colony_chunk_scene_assets_chunk_object_20_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_21 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_21.inc"
+    lost_colony_chunk_scene_assets_chunk_object_21_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_22 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_22.inc"
+    lost_colony_chunk_scene_assets_chunk_object_22_fields_0(&lost_colony_chunk_scene_assets_chunk_model_1, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_23 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_23.inc"
+    lost_colony_chunk_scene_assets_chunk_object_23_fields_0(&lost_colony_chunk_scene_assets_chunk_model_1, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_24 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_24.inc"
+    lost_colony_chunk_scene_assets_chunk_object_24_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_25 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_25.inc"
+    lost_colony_chunk_scene_assets_chunk_object_25_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_26 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_26.inc"
+    lost_colony_chunk_scene_assets_chunk_object_26_fields_0(&lost_colony_chunk_scene_assets_chunk_model_1, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_27 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_27.inc"
+    lost_colony_chunk_scene_assets_chunk_object_27_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_28 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_28.inc"
+    lost_colony_chunk_scene_assets_chunk_object_28_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_29 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_29.inc"
+    lost_colony_chunk_scene_assets_chunk_object_29_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_30 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_30.inc"
+    lost_colony_chunk_scene_assets_chunk_object_30_fields_0(&lost_colony_chunk_scene_assets_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_31 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_31.inc"
+    lost_colony_chunk_scene_assets_chunk_object_31_fields_0(&lost_colony_chunk_scene_assets_chunk_model_3, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_32 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_32.inc"
+    lost_colony_chunk_scene_assets_chunk_object_32_fields_0(&lost_colony_chunk_scene_assets_chunk_model_1, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_33 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_33.inc"
+    lost_colony_chunk_scene_assets_chunk_object_33_fields_0(&lost_colony_chunk_scene_assets_chunk_model_1, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_34 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_34.inc"
+    lost_colony_chunk_scene_assets_chunk_object_34_fields_0(&lost_colony_chunk_scene_assets_chunk_model_1, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_35 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_35.inc"
+    lost_colony_chunk_scene_assets_chunk_object_35_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_36 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_36.inc"
+    lost_colony_chunk_scene_assets_chunk_object_36_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_37 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_37.inc"
+    lost_colony_chunk_scene_assets_chunk_object_37_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_38 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_38.inc"
+    lost_colony_chunk_scene_assets_chunk_object_38_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_39 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_39.inc"
+    lost_colony_chunk_scene_assets_chunk_object_39_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_40 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_40.inc"
+    lost_colony_chunk_scene_assets_chunk_object_40_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_41 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_41.inc"
+    lost_colony_chunk_scene_assets_chunk_object_41_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_42 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_42.inc"
+    lost_colony_chunk_scene_assets_chunk_object_42_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_43 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_43.inc"
+    lost_colony_chunk_scene_assets_chunk_object_43_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_44 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_44.inc"
+    lost_colony_chunk_scene_assets_chunk_object_44_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_45 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_45.inc"
+    lost_colony_chunk_scene_assets_chunk_object_45_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_46 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_46.inc"
+    lost_colony_chunk_scene_assets_chunk_object_46_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_47 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_47.inc"
+    lost_colony_chunk_scene_assets_chunk_object_47_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_48 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_48.inc"
+    lost_colony_chunk_scene_assets_chunk_object_48_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_49 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_49.inc"
+    lost_colony_chunk_scene_assets_chunk_object_49_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_50 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_50.inc"
+    lost_colony_chunk_scene_assets_chunk_object_50_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_51 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_51.inc"
+    lost_colony_chunk_scene_assets_chunk_object_51_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_52 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_52.inc"
+    lost_colony_chunk_scene_assets_chunk_object_52_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_53 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_53.inc"
+    lost_colony_chunk_scene_assets_chunk_object_53_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_54 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_54.inc"
+    lost_colony_chunk_scene_assets_chunk_object_54_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_55 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_55.inc"
+    lost_colony_chunk_scene_assets_chunk_object_55_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_56 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_56.inc"
+    lost_colony_chunk_scene_assets_chunk_object_56_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_57 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_57.inc"
+    lost_colony_chunk_scene_assets_chunk_object_57_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_58 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_58.inc"
+    lost_colony_chunk_scene_assets_chunk_object_58_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_59 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_59.inc"
+    lost_colony_chunk_scene_assets_chunk_object_59_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_60 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_60.inc"
+    lost_colony_chunk_scene_assets_chunk_object_60_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_61 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_61.inc"
+    lost_colony_chunk_scene_assets_chunk_object_61_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_62 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_62.inc"
+    lost_colony_chunk_scene_assets_chunk_object_62_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_63 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_63.inc"
+    lost_colony_chunk_scene_assets_chunk_object_63_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_64 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_64.inc"
+    lost_colony_chunk_scene_assets_chunk_object_64_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_65 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_65.inc"
+    lost_colony_chunk_scene_assets_chunk_object_65_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_66 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_66.inc"
+    lost_colony_chunk_scene_assets_chunk_object_66_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_67 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_67.inc"
+    lost_colony_chunk_scene_assets_chunk_object_67_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_68 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_68.inc"
+    lost_colony_chunk_scene_assets_chunk_object_68_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_69 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_69.inc"
+    lost_colony_chunk_scene_assets_chunk_object_69_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_70 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_70.inc"
+    lost_colony_chunk_scene_assets_chunk_object_70_fields_0(&lost_colony_chunk_scene_assets_chunk_model_8, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_71 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_71.inc"
+    lost_colony_chunk_scene_assets_chunk_object_71_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_72 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_72.inc"
+    lost_colony_chunk_scene_assets_chunk_object_72_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_73 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_73.inc"
+    lost_colony_chunk_scene_assets_chunk_object_73_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_74 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_74.inc"
+    lost_colony_chunk_scene_assets_chunk_object_74_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_75 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_75.inc"
+    lost_colony_chunk_scene_assets_chunk_object_75_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_76 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_76.inc"
+    lost_colony_chunk_scene_assets_chunk_object_76_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_77 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_77.inc"
+    lost_colony_chunk_scene_assets_chunk_object_77_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_78 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_78.inc"
+    lost_colony_chunk_scene_assets_chunk_object_78_fields_0(&lost_colony_chunk_scene_assets_chunk_model_2, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_79 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_79.inc"
+    lost_colony_chunk_scene_assets_chunk_object_79_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_80 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_80.inc"
+    lost_colony_chunk_scene_assets_chunk_object_80_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_81 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_81.inc"
+    lost_colony_chunk_scene_assets_chunk_object_81_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_82 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_82.inc"
+    lost_colony_chunk_scene_assets_chunk_object_82_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_83 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_83.inc"
+    lost_colony_chunk_scene_assets_chunk_object_83_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_84 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_84.inc"
+    lost_colony_chunk_scene_assets_chunk_object_84_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_85 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_85.inc"
+    lost_colony_chunk_scene_assets_chunk_object_85_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_86 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_86.inc"
+    lost_colony_chunk_scene_assets_chunk_object_86_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_87 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_87.inc"
+    lost_colony_chunk_scene_assets_chunk_object_87_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_88 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_88.inc"
+    lost_colony_chunk_scene_assets_chunk_object_88_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_89 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_89.inc"
+    lost_colony_chunk_scene_assets_chunk_object_89_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_90 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_90.inc"
+    lost_colony_chunk_scene_assets_chunk_object_90_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_91 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_91.inc"
+    lost_colony_chunk_scene_assets_chunk_object_91_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_92 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_92.inc"
+    lost_colony_chunk_scene_assets_chunk_object_92_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_93 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_93.inc"
+    lost_colony_chunk_scene_assets_chunk_object_93_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_94 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_94.inc"
+    lost_colony_chunk_scene_assets_chunk_object_94_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_95 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_95.inc"
+    lost_colony_chunk_scene_assets_chunk_object_95_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_96 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_96.inc"
+    lost_colony_chunk_scene_assets_chunk_object_96_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_97 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_97.inc"
+    lost_colony_chunk_scene_assets_chunk_object_97_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_98 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_98.inc"
+    lost_colony_chunk_scene_assets_chunk_object_98_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_99 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_99.inc"
+    lost_colony_chunk_scene_assets_chunk_object_99_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_100 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_100.inc"
+    lost_colony_chunk_scene_assets_chunk_object_100_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_101 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_101.inc"
+    lost_colony_chunk_scene_assets_chunk_object_101_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_102 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_102.inc"
+    lost_colony_chunk_scene_assets_chunk_object_102_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_103 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_103.inc"
+    lost_colony_chunk_scene_assets_chunk_object_103_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_104 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_104.inc"
+    lost_colony_chunk_scene_assets_chunk_object_104_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_105 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_105.inc"
+    lost_colony_chunk_scene_assets_chunk_object_105_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_106 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_106.inc"
+    lost_colony_chunk_scene_assets_chunk_object_106_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_107 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_107.inc"
+    lost_colony_chunk_scene_assets_chunk_object_107_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_108 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_108.inc"
+    lost_colony_chunk_scene_assets_chunk_object_108_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_109 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_109.inc"
+    lost_colony_chunk_scene_assets_chunk_object_109_fields_0(&lost_colony_chunk_scene_assets_chunk_model_4, NULL, NULL)
+};
+
+NJS_CNK_OBJECT lost_colony_chunk_scene_assets_chunk_object_110 = {
+#include "assets/stg27D/lost_colony_chunk_scene_assets_chunk_object_110.inc"
+    lost_colony_chunk_scene_assets_chunk_object_110_fields_0(&lost_colony_chunk_scene_assets_chunk_model_5)
+};

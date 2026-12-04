@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_8_model_polygons!.data:0x10477c",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_composite_enemy_models_chunk_object_8_model_vertices!.data:0x104a84",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_eternal_engine_composite_enemy_models_chunk_object_8_model_vertices"
+    }
+  ]
+}

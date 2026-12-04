@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "shared_motion_model_01_vertices!.data:0x54110",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_541_f8_records!.data:0x541f8",
+      "format": "asset:Fields_R_u32_u32_A4_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_f8_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_5440_c_records!.data:0x5440c",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_c_records_03"
+    },
+    {
+      "symbol": "shared_motion_model_04_vertices!.data:0x54614",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_08"
+    },
+    {
+      "symbol": "shared_motion_model_05_vertices!.data:0x54720",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_03"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_5482_c_records!.data:0x5482c",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_c_records_02"
+    },
+    {
+      "symbol": "shared_motion_model_07_vertices!.data:0x54938",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_07"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_54_a44_records!.data:0x54a44",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_a44_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_54_af4_records!.data:0x54af4",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_af4_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_54_b98_records!.data:0x54b98",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_b98_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_54_c48_records!.data:0x54c48",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_c48_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_54_d54_records!.data:0x54d54",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_d54_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_54_e60_records!.data:0x54e60",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_e60_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_54_f6_c_records!.data:0x54f6c",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_f6_c_records"
+    },
+    {
+      "symbol": "shared_motion_model_15_vertices!.data:0x55078",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_09"
+    },
+    {
+      "symbol": "shared_motion_model_16_vertices!.data:0x55184",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_06"
+    },
+    {
+      "symbol": "shared_motion_model_17_vertices!.data:0x55290",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_02"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_5539_c_records!.data:0x5539c",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_c_records"
+    },
+    {
+      "symbol": "shared_chunk_motion_resources_stream_lbl_4_data_554_a8_records!.data:0x554a8",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_a8_records"
+    },
+    {
+      "symbol": "shared_motion_model_20_vertices!.data:0x55558",
+      "format": "asset:Fields_R_u32_u32_A3_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_04"
+    },
+    {
+      "symbol": "shared_motion_model_21_vertices!.data:0x55608",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_shared_chunk_motion_resources_stream_records_05"
+    }
+  ]
+}

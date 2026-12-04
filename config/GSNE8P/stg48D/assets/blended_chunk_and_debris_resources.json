@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "BlendedRadiusChunkFirstColor!.data:0x100084",
+      "format": "asset:u32",
+      "name": "ASSET_BlendedRadiusChunkFirstColor"
+    },
+    {
+      "symbol": "BlendedRadiusChunkSecondColor!.data:0x100088",
+      "format": "asset:u32",
+      "name": "ASSET_BlendedRadiusChunkSecondColor"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x100098",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x100094",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x10009c",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "BlendedRadiusChunkModel_polygon_commands!.data:0xffc78",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_BlendedRadiusChunkModel_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_blended_chunk_and_debris_vertices!.data:0xffd60",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_hidden_base_2p_blended_chunk_and_debris_vertices"
+    }
+  ]
+}

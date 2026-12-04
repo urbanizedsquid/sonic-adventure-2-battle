@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_bullet_gc_model_polygons!.data:0x1886a4",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_57_data_1886A4"
+    },
+    {
+      "symbol": "metal_harbor_2p_attachment_projectile_vertex_commands!.data:0x18874c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_metal_harbor_2p_attachment_projectile_vertex_commands"
+    }
+  ]
+}

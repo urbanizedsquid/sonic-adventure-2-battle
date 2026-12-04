@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_2p_wave_distance_falloff!.data:0x15b84",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_15_data_15B84"
+    },
+    {
+      "symbol": "weapons_bed_2p_wave_height_limit!.data:0x15b8c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_15_data_15B8C"
+    },
+    {
+      "symbol": "weapons_bed_2p_wave_travel_time_scale!.data:0x15b80",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_15_data_15B80"
+    },
+    {
+      "symbol": "weapons_bed_2p_wave_color_scroll_period!.data:0x15b88",
+      "format": "asset:s32",
+      "name": "ASSET_weapons_bed_2p_wave_color_scroll_period"
+    }
+  ]
+}

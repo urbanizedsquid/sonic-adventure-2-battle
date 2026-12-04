@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_golem_collision_shapes!.data:0x3b90",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_eggman_golem_collision_shapes"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_collision_shapes_1!.rodata:0x878",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_eggman_golem_collision_shapes_1"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_collision_shapes_2!.rodata:0x8a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_eggman_golem_collision_shapes_2"
+    },
+    {
+      "symbol": "egg_golem_eggman_golem_collision_shapes_3!.rodata:0x8d8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_golem_eggman_golem_collision_shapes_3"
+    }
+  ]
+}

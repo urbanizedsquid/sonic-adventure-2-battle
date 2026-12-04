@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_opacity_chunk_model_signed_halfwords!.data:0x7fe24",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_big_foot_opacity_chunk_model_signed_halfwords"
+    },
+    {
+      "symbol": "big_foot_opacity_chunk_model_vertex_list!.data:0x8025c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_big_foot_opacity_chunk_model_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "AiEnemyModelSlot0PolygonList!.data:0x132e40",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_1"
+    },
+    {
+      "symbol": "AiEnemyModelSlot10PolygonList!.data:0x134bcc",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_10"
+    },
+    {
+      "symbol": "AiEnemyModelSlot11PolygonList!.data:0x1351bc",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_11"
+    },
+    {
+      "symbol": "AiEnemyModelSlot12PolygonList!.data:0x135448",
+      "format": "asset:Sint16:252",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_12"
+    },
+    {
+      "symbol": "AiEnemyModelSlot1PolygonList!.data:0x13309c",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_2"
+    },
+    {
+      "symbol": "AiEnemyModelSlot2PolygonList!.data:0x1334e8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_3"
+    },
+    {
+      "symbol": "AiEnemyModelSlot3PolygonList!.data:0x1337ac",
+      "format": "asset:Sint16:288",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_4"
+    },
+    {
+      "symbol": "AiEnemyModelSlot4PolygonList!.data:0x133d60",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_5"
+    },
+    {
+      "symbol": "AiEnemyModelSlot5PolygonList!.data:0x133fc8",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_6"
+    },
+    {
+      "symbol": "AiEnemyModelSlot6PolygonList!.data:0x134260",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_7"
+    },
+    {
+      "symbol": "AiEnemyModelSlot7PolygonList!.data:0x1344bc",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_8"
+    },
+    {
+      "symbol": "AiEnemyModelSlot8PolygonList!.data:0x134908",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_copy_9"
+    },
+    {
+      "symbol": "AiEnemyModelSlot0VertexCommands!.data:0x132f38",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "AiEnemyModelSlot10VertexCommands!.data:0x134db8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_10"
+    },
+    {
+      "symbol": "AiEnemyModelSlot11VertexCommands!.data:0x1352cc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_11"
+    },
+    {
+      "symbol": "AiEnemyModelSlot12VertexCommands!.data:0x135640",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_12"
+    },
+    {
+      "symbol": "AiEnemyModelSlot1VertexCommands!.data:0x13327c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "AiEnemyModelSlot2VertexCommands!.data:0x133630",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_3"
+    },
+    {
+      "symbol": "AiEnemyModelSlot3VertexCommands!.data:0x1339ec",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_4"
+    },
+    {
+      "symbol": "AiEnemyModelSlot4VertexCommands!.data:0x133e1c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_5"
+    },
+    {
+      "symbol": "AiEnemyModelSlot5VertexCommands!.data:0x1340e4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_6"
+    },
+    {
+      "symbol": "AiEnemyModelSlot6VertexCommands!.data:0x134358",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_7"
+    },
+    {
+      "symbol": "AiEnemyModelSlot7VertexCommands!.data:0x13469c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_8"
+    },
+    {
+      "symbol": "AiEnemyModelSlot8VertexCommands!.data:0x134a50",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_copy_9"
+    }
+  ]
+}

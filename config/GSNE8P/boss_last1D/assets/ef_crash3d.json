@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0xacf38",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    }
+  ]
+}

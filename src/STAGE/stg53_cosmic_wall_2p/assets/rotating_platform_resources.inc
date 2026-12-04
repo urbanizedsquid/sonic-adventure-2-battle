@@ -1,0 +1,9 @@
+#include "assets/stg53D/rotating_platform_state.inc"
+
+#define radical_highway_rotating_platform_state_texture_lists stg53_cosmic_wall2p_stage_texture_archive_tables_texture_list_pointers_02_pointer_table_03
+#define radical_highway_dust_textures_texture_lists cosmic_wall_2p_bunchin_models_texture_list
+#include "src/OBJECT/shared/assets/radical_highway/radical_highway_platform_state.inc"
+
+NJS_VECTOR rotating_platform_vectors_02 = {
+ASSET_rotating_platform_vectors_02
+};

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_third_ground_enemy_material_animation_uv_program!.data:0x97e18",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_big_foot_third_ground_enemy_material_animation_uv_program"
+    },
+    {
+      "symbol": "shared_third_ground_enemy_material_animation_vertices_copy!.data:0x98064",
+      "format": "asset:Fields_R_u32_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shared_third_ground_enemy_material_animation_vertices_copy"
+    },
+    {
+      "symbol": "enemy_variant_four_chunk_models_1_polygon_commands!.data:0x97f04",
+      "format": "asset:Sint16:176",
+      "name": "ASSET_enemy_variant_four_chunk_models_1_polygon_commands"
+    }
+  ]
+}

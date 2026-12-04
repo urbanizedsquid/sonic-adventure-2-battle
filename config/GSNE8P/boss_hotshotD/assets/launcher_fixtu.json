@@ -1,0 +1,179 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_materials!.data:0x5220c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_materials"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_object_1_model_vertex_arrays_1_components!.data:0x51580",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_object_1_model_vertex_arrays_2_components!.data:0x515c8",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_object_1_model_vertex_arrays_3_components!.data:0x51610",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_1_1_materials!.data:0x51670",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_1_1_display_list!.data:0x516c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_object_2_model_vertex_arrays_1_components!.data:0x5176c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_object_2_model_vertex_arrays_2_components!.data:0x517b4",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_object_2_model_vertex_arrays_3_components!.data:0x517fc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_2_1_materials!.data:0x5185c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_2_1_display_list!.data:0x518c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_model_3_vertex_arrays_1_components!.data:0x5196c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_model_3_vertex_arrays_2_components!.data:0x51b1c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_model_3_vertex_arrays_3_components!.data:0x51ccc",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_3_1_materials!.data:0x51ecc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_3_2_materials!.data:0x51f1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_3_3_materials!.data:0x51f24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_3_1_display_list!.data:0x51f40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_3_2_display_list!.data:0x52040",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_geometry_meshes_3_3_display_list!.data:0x520a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_model_meshes_1_indices!.data:0x52220",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_model_meshes_1_indices"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_model_points!.data:0x5228c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_model_points"
+    },
+    {
+      "symbol": "hot_shot_launcher_fixture_and_motions_model_normals!.data:0x52358",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_hot_shot_launcher_fixture_and_motions_model_normals"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_float_keys_1!.data:0x52484",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_float_keys_1"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_angle_keys_1!.data:0x524e4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_angle_keys_1"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_float_keys_2!.data:0x52524",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_float_keys_2"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_angle_keys_2!.data:0x52594",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_angle_keys_2"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_float_keys_3!.data:0x52604",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_float_keys_3"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_angle_keys_3!.data:0x52674",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_angle_keys_3"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_float_keys_4!.data:0x526e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_float_keys_4"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_angle_keys_4!.data:0x52754",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_angle_keys_4"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_float_keys_5!.data:0x527c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_float_keys_5"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_angle_keys_5!.data:0x52834",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_angle_keys_5"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_float_keys_6!.data:0x52940",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_float_keys_6"
+    },
+    {
+      "symbol": "hot_shot_f004_launcher_fixture_float_keys_7!.data:0x52960",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_hot_shot_f004_launcher_fixture_float_keys_7"
+    }
+  ]
+}

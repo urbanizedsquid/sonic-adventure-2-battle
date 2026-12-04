@@ -1,0 +1,432 @@
+#include "assets/stg09D/ginja_ig013_ig015_models.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+size_assert(NJS_MESHSET_GC24, 24);
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern char prison_lane_miu64_ig006_label_3[12];
+extern char prison_lane_miu64_ig007_label_2[12];
+extern char prison_lane_miu64_ig013_label_1[12];
+extern char prison_lane_miu64_ig015_label_1[12];
+extern char prison_lane_miu64_ig016_label_2[12];
+extern char prison_lane_pr128_7_label_4[8];
+extern NJS_TEXNAME prison_lane_ginja_ig013_ig015_models_texture_list_1_names[6];
+extern NJS_TEXLIST prison_lane_ginja_ig013_ig015_models_texture_list_1;
+extern NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_1[82];
+extern Uint32 prison_lane_ginja_ig013_ig015_models_geometry_model_1_vertex_arrays_2_components[82];
+extern NJS_TEX prison_lane_ginja_ig013_ig015_models_textures_1[96];
+extern GJS_ARRAY prison_lane_ginja_ig013_ig015_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_1[10];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_2[1];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_3[1];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_4[1];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_5[1];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_1_display_list[32];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_2_display_list[64];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_3_display_list[96];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_4_display_list[32];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_5_display_list[256];
+extern GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_1[5];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_6[10];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_2_1_display_list[32];
+extern GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_2[1];
+extern GJS_MODEL prison_lane_ginja_ig013_ig015_models_geometry_model_1;
+extern char prison_lane_miu64_ig002_label_3[12];
+extern char prison_lane_pr128_5_label_2[8];
+extern NJS_TEXNAME prison_lane_ginja_ig013_ig015_models_texture_list_2_names[4];
+extern NJS_TEXLIST prison_lane_ginja_ig013_ig015_models_texture_list_2;
+extern NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_2[107];
+extern Uint32 prison_lane_ginja_ig013_ig015_models_geometry_model_2_vertex_arrays_2_components[107];
+extern NJS_TEX prison_lane_ginja_ig013_ig015_models_textures_2[120];
+extern GJS_ARRAY prison_lane_ginja_ig013_ig015_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_7[10];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_8[1];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_9[1];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_10[1];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_1_display_list[96];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_2_display_list[224];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_3_display_list[32];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_4_display_list[224];
+extern GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_3[4];
+extern GJS_MODEL prison_lane_ginja_ig013_ig015_models_geometry_model_2;
+extern char prison_lane_pr128_26_label_2[9];
+extern char prison_lane_pr128_4_label_2[8];
+extern NJS_TEXNAME prison_lane_ginja_ig013_ig015_models_texture_list_3_names[3];
+extern NJS_TEXLIST prison_lane_ginja_ig013_ig015_models_texture_list_3;
+extern NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_3[20];
+extern Uint32 prison_lane_ginja_ig013_ig015_models_geometry_object_model_vertex_arrays_2_components[20];
+extern NJS_TEX prison_lane_ginja_ig013_ig015_models_textures_3[40];
+extern GJS_ARRAY prison_lane_ginja_ig013_ig015_models_geometry_object_model_vertex_arrays[4];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_11[10];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_12[1];
+extern GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_13[1];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_1_display_list[64];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_2_display_list[96];
+extern Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_3_display_list[96];
+extern GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_4[3];
+extern GJS_MODEL prison_lane_ginja_ig013_ig015_models_geometry_object_model;
+extern GJS_OBJECT prison_lane_ginja_ig013_ig015_models_geometry_object;
+extern NJS_MATERIAL prison_lane_ginja_ig013_ig015_models_materials[1];
+extern Sint16 prison_lane_ginja_ig013_ig015_models_object_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 prison_lane_ginja_ig013_ig015_models_object_model_meshes[1];
+extern NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_4[8];
+extern NJS_VECTOR prison_lane_ginja_ig013_ig015_models_vectors[8];
+extern NJS_MODEL prison_lane_ginja_ig013_ig015_models_object_model;
+extern NJS_OBJECT prison_lane_ginja_ig013_ig015_models_object;
+
+char prison_lane_miu64_ig006_label_3[12] __attribute__((aligned(4))) = "miu64_ig006";
+
+char prison_lane_miu64_ig007_label_2[12] __attribute__((aligned(4))) = "miu64_ig007";
+
+char prison_lane_miu64_ig013_label_1[12] __attribute__((aligned(4))) = "miu64_ig013";
+
+char prison_lane_miu64_ig015_label_1[12] __attribute__((aligned(4))) = "miu64_ig015";
+
+char prison_lane_miu64_ig016_label_2[12] __attribute__((aligned(4))) = "miu64_ig016";
+
+char prison_lane_pr128_7_label_4[8] __attribute__((aligned(4))) = "pr128_7";
+
+NJS_TEXNAME prison_lane_ginja_ig013_ig015_models_texture_list_1_names[6] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_texture_list_1_names.inc"
+    { prison_lane_ginja_ig013_ig015_models_texture_list_1_names_fields_0(prison_lane_miu64_ig006_label_3) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_1_names_fields_1(prison_lane_miu64_ig007_label_2) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_1_names_fields_2(prison_lane_miu64_ig013_label_1) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_1_names_fields_3(prison_lane_miu64_ig015_label_1) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_1_names_fields_4(prison_lane_miu64_ig016_label_2) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_1_names_fields_5(prison_lane_pr128_7_label_4) },
+};
+
+NJS_TEXLIST prison_lane_ginja_ig013_ig015_models_texture_list_1 = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_texture_list_1.inc"
+    prison_lane_ginja_ig013_ig015_models_texture_list_1_fields_0(prison_lane_ginja_ig013_ig015_models_texture_list_1_names)
+};
+
+NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_1[82] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_points_1
+};
+
+Uint32 prison_lane_ginja_ig013_ig015_models_geometry_model_1_vertex_arrays_2_components[82] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_ginja_ig013_ig015_models_textures_1[96] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_textures_1
+};
+
+GJS_ARRAY prison_lane_ginja_ig013_ig015_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/ginja_ig013_ig015_models_geometry_model_1_vertex_arrays.inc"
+    ginja_ig013_ig015_models_geometry_model_1_vertex_arrays_fields_0(prison_lane_ginja_ig013_ig015_models_points_1, prison_lane_ginja_ig013_ig015_models_geometry_model_1_vertex_arrays_2_components, prison_lane_ginja_ig013_ig015_models_textures_1),
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_1[10] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_1
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_2[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_2
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_3[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_3
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_4[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_4
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_5[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_5
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_2_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_3_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_4_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_5_display_list[256] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_5_display_list
+};
+
+GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_1[5] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_meshes_1.inc"
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_fields_0(prison_lane_ginja_ig013_ig015_models_geometry_materials_1, prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_1_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_fields_1(prison_lane_ginja_ig013_ig015_models_geometry_materials_2, prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_2_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_fields_2(prison_lane_ginja_ig013_ig015_models_geometry_materials_3, prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_3_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_fields_3(prison_lane_ginja_ig013_ig015_models_geometry_materials_4, prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_4_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_fields_4(prison_lane_ginja_ig013_ig015_models_geometry_materials_5, prison_lane_ginja_ig013_ig015_models_geometry_meshes_1_5_display_list) },
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_6[10] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_6
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_2[1] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_meshes_2.inc"
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_2_fields_0(prison_lane_ginja_ig013_ig015_models_geometry_materials_6, prison_lane_ginja_ig013_ig015_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL prison_lane_ginja_ig013_ig015_models_geometry_model_1 = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_model_1.inc"
+    prison_lane_ginja_ig013_ig015_models_geometry_model_1_fields_0(prison_lane_ginja_ig013_ig015_models_geometry_model_1_vertex_arrays, NULL, prison_lane_ginja_ig013_ig015_models_geometry_meshes_1, prison_lane_ginja_ig013_ig015_models_geometry_meshes_2)
+};
+
+char prison_lane_miu64_ig002_label_3[12] __attribute__((aligned(4))) = "miu64_ig002";
+
+char prison_lane_pr128_5_label_2[8] __attribute__((aligned(4))) = "pr128_5";
+
+NJS_TEXNAME prison_lane_ginja_ig013_ig015_models_texture_list_2_names[4] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_texture_list_2_names.inc"
+    { prison_lane_ginja_ig013_ig015_models_texture_list_2_names_fields_0(prison_lane_miu64_ig002_label_3) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_2_names_fields_1(prison_lane_miu64_ig006_label_3) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_2_names_fields_2(prison_lane_miu64_ig016_label_2) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_2_names_fields_3(prison_lane_pr128_5_label_2) },
+};
+
+NJS_TEXLIST prison_lane_ginja_ig013_ig015_models_texture_list_2 = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_texture_list_2.inc"
+    prison_lane_ginja_ig013_ig015_models_texture_list_2_fields_0(prison_lane_ginja_ig013_ig015_models_texture_list_2_names)
+};
+
+NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_2[107] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_points_2
+};
+
+Uint32 prison_lane_ginja_ig013_ig015_models_geometry_model_2_vertex_arrays_2_components[107] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_ginja_ig013_ig015_models_textures_2[120] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_textures_2
+};
+
+GJS_ARRAY prison_lane_ginja_ig013_ig015_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane/ginja_ig013_ig015_models_geometry_model_2_vertex_arrays.inc"
+    ginja_ig013_ig015_models_geometry_model_2_vertex_arrays_fields_0(prison_lane_ginja_ig013_ig015_models_points_2, prison_lane_ginja_ig013_ig015_models_geometry_model_2_vertex_arrays_2_components, prison_lane_ginja_ig013_ig015_models_textures_2),
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_7[10] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_7
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_8[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_8
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_9[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_9
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_10[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_10
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_1_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_2_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_3_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_4_display_list
+};
+
+GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_3[4] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_meshes_3.inc"
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_fields_0(prison_lane_ginja_ig013_ig015_models_geometry_materials_7, prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_1_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_fields_1(prison_lane_ginja_ig013_ig015_models_geometry_materials_8, prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_2_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_fields_2(prison_lane_ginja_ig013_ig015_models_geometry_materials_9, prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_3_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_fields_3(prison_lane_ginja_ig013_ig015_models_geometry_materials_10, prison_lane_ginja_ig013_ig015_models_geometry_meshes_3_4_display_list) },
+};
+
+GJS_MODEL prison_lane_ginja_ig013_ig015_models_geometry_model_2 = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_model_2.inc"
+    prison_lane_ginja_ig013_ig015_models_geometry_model_2_fields_0(prison_lane_ginja_ig013_ig015_models_geometry_model_2_vertex_arrays, NULL, prison_lane_ginja_ig013_ig015_models_geometry_meshes_3, NULL)
+};
+
+char prison_lane_pr128_26_label_2[9] __attribute__((aligned(4))) = "pr128_26";
+
+char prison_lane_pr128_4_label_2[8] __attribute__((aligned(4))) = "pr128_4";
+
+NJS_TEXNAME prison_lane_ginja_ig013_ig015_models_texture_list_3_names[3] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_texture_list_3_names.inc"
+    { prison_lane_ginja_ig013_ig015_models_texture_list_3_names_fields_0(prison_lane_miu64_ig002_label_3) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_3_names_fields_1(prison_lane_pr128_26_label_2) },
+    { prison_lane_ginja_ig013_ig015_models_texture_list_3_names_fields_2(prison_lane_pr128_4_label_2) },
+};
+
+NJS_TEXLIST prison_lane_ginja_ig013_ig015_models_texture_list_3 = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_texture_list_3.inc"
+    prison_lane_ginja_ig013_ig015_models_texture_list_3_fields_0(prison_lane_ginja_ig013_ig015_models_texture_list_3_names)
+};
+
+NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_3[20] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_points_3
+};
+
+Uint32 prison_lane_ginja_ig013_ig015_models_geometry_object_model_vertex_arrays_2_components[20] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_object_model_vertex_arrays_2_components
+};
+
+NJS_TEX prison_lane_ginja_ig013_ig015_models_textures_3[40] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_textures_3
+};
+
+GJS_ARRAY prison_lane_ginja_ig013_ig015_models_geometry_object_model_vertex_arrays[4] = {
+#include "assets/stg09D/prison_lane_ginja/ig013_ig015_models_geometry_object_model_vertex_arrays.inc"
+    ig013_ig015_models_geometry_object_model_vertex_arrays_fields_0(prison_lane_ginja_ig013_ig015_models_points_3, prison_lane_ginja_ig013_ig015_models_geometry_object_model_vertex_arrays_2_components, prison_lane_ginja_ig013_ig015_models_textures_3),
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_11[10] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_11
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_12[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_12
+};
+
+GJS_MATERIAL prison_lane_ginja_ig013_ig015_models_geometry_materials_13[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_materials_13
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_1_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_2_display_list
+};
+
+Uint8 prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_3_display_list
+};
+
+GJS_MESHSET prison_lane_ginja_ig013_ig015_models_geometry_meshes_4[3] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_meshes_4.inc"
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_fields_0(prison_lane_ginja_ig013_ig015_models_geometry_materials_11, prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_1_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_fields_1(prison_lane_ginja_ig013_ig015_models_geometry_materials_12, prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_2_display_list) },
+    { prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_fields_2(prison_lane_ginja_ig013_ig015_models_geometry_materials_13, prison_lane_ginja_ig013_ig015_models_geometry_meshes_4_3_display_list) },
+};
+
+GJS_MODEL prison_lane_ginja_ig013_ig015_models_geometry_object_model = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_object_model.inc"
+    prison_lane_ginja_ig013_ig015_models_geometry_object_model_fields_0(prison_lane_ginja_ig013_ig015_models_geometry_object_model_vertex_arrays, NULL, prison_lane_ginja_ig013_ig015_models_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT prison_lane_ginja_ig013_ig015_models_geometry_object = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_geometry_object.inc"
+    prison_lane_ginja_ig013_ig015_models_geometry_object_fields_0(&prison_lane_ginja_ig013_ig015_models_geometry_object_model, NULL, NULL)
+};
+
+NJS_MATERIAL prison_lane_ginja_ig013_ig015_models_materials[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_materials
+};
+
+Sint16 prison_lane_ginja_ig013_ig015_models_object_model_meshes_1_indices[20] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_object_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 prison_lane_ginja_ig013_ig015_models_object_model_meshes[1] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_object_model_meshes.inc"
+    { prison_lane_ginja_ig013_ig015_models_object_model_meshes_fields_0(prison_lane_ginja_ig013_ig015_models_object_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 prison_lane_ginja_ig013_ig015_models_points_4[8] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_points_4
+};
+
+NJS_VECTOR prison_lane_ginja_ig013_ig015_models_vectors[8] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_vectors
+};
+
+NJS_MODEL prison_lane_ginja_ig013_ig015_models_object_model = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_object_model.inc"
+    prison_lane_ginja_ig013_ig015_models_object_model_fields_0(prison_lane_ginja_ig013_ig015_models_points_4, prison_lane_ginja_ig013_ig015_models_vectors, (NJS_MESHSET*)&prison_lane_ginja_ig013_ig015_models_object_model_meshes, prison_lane_ginja_ig013_ig015_models_materials)
+};
+
+NJS_OBJECT prison_lane_ginja_ig013_ig015_models_object = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_object.inc"
+    prison_lane_ginja_ig013_ig015_models_object_fields_0(&prison_lane_ginja_ig013_ig015_models_object_model, NULL, NULL)
+};
+
+NJS_TEXLIST *prison_lane_ginja_ig013_ig015_models_texture_lists[] = {
+#include "assets/stg09D/prison_lane_ginja_ig013_ig015_models_texture_lists.inc"
+    prison_lane_ginja_ig013_ig015_models_texture_lists_fields_0(&prison_lane_ginja_ig013_ig015_models_texture_list_1, &prison_lane_ginja_ig013_ig015_models_texture_list_2, &prison_lane_ginja_ig013_ig015_models_texture_list_3),
+};
+
+s32 prison_lane_ginja_ig013_ig015_models_signed_words_1 =
+ASSET_prison_lane_ginja_ig013_ig015_models_signed_words_1
+;
+f32 prison_lane_fence_mode1_vertical_wave_amplitude =
+ASSET_lbl_9_data_3C534
+;
+f32 prison_lane_fence_mode1_horizontal_wave_amplitude =
+ASSET_lbl_9_data_3C538
+;
+s32 prison_lane_ginja_ig013_ig015_models_signed_words_2 =
+ASSET_prison_lane_ginja_ig013_ig015_models_signed_words_2
+;
+f32 prison_lane_fence_mode2_vertical_wave_amplitude =
+ASSET_lbl_9_data_3C540
+;
+f32 prison_lane_fence_mode2_x_wave_amplitude =
+ASSET_lbl_9_data_3C544
+;
+f32 prison_lane_goal_fence_animated_display_float_minus_zero =
+ASSET_prison_lane_goal_fence_animated_display_float_minus_zero
+;
+
+CCL_INFO prison_lane_ginja_ig013_ig015_models_collision_shapes_1[1] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_collision_shapes_1
+};
+
+CCL_INFO prison_lane_ginja_ig013_ig015_models_collision_shapes_2[3] = {
+ASSET_prison_lane_ginja_ig013_ig015_models_collision_shapes_2
+};

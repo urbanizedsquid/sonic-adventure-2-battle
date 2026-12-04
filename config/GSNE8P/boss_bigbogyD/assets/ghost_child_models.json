@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_obake01_label!.data:0xb0d58",
+      "format": "asset:u8:8",
+      "name": "ASSET_king_boom_boo_obake01_label"
+    },
+    {
+      "symbol": "king_boom_boo_obake02_label!.data:0xb0d60",
+      "format": "asset:u8:8",
+      "name": "ASSET_king_boom_boo_obake02_label"
+    },
+    {
+      "symbol": "king_boom_boo_obake_eye01_label!.data:0xb0d68",
+      "format": "asset:u8:12",
+      "name": "ASSET_king_boom_boo_obake_eye01_label"
+    },
+    {
+      "symbol": "king_boom_boo_ghost_child_models_chunk_object_2_model_polygon_list!.data:0xb0d74",
+      "format": "asset:Sint16:1175",
+      "name": "ASSET_king_boom_boo_ghost_child_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "king_boom_boo_ghost_child_models_vertex_list!.data:0xb16a4",
+      "format": "asset:CnkNormalStream140",
+      "name": "ASSET_king_boom_boo_ghost_child_models_vertex_list"
+    }
+  ]
+}

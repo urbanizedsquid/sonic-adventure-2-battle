@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "coalmine_module_float_value!.rodata:0x278",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_278"
+    },
+    {
+      "symbol": "aquatic_mine_aquatic_mine_init_float_one!.rodata:0x274",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_aquatic_mine_init_float_one"
+    },
+    {
+      "symbol": "aquatic_mine_aquatic_mine_init_float_zero!.rodata:0x270",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_aquatic_mine_init_float_zero"
+    },
+    {
+      "symbol": "aquatic_mine_ambient_sound_probability!.rodata:0x280",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_280"
+    },
+    {
+      "symbol": "aquatic_mine_ambient_sound_vertical_offset_spread!.rodata:0x28c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_28C"
+    },
+    {
+      "symbol": "aquatic_mine_ambient_sound_horizontal_offset_spread!.rodata:0x284",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_284"
+    },
+    {
+      "symbol": "aquatic_mine_ambient_water_sound_random_unit!.rodata:0x27c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_rodata_27C"
+    },
+    {
+      "symbol": "aquatic_mine_bg_exec_float_half!.rodata:0x288",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_bg_exec_float_half"
+    }
+  ]
+}

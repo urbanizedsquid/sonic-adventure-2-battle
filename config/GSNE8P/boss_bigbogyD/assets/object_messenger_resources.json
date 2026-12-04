@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_signed_word_06!.data:0x6f520",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_signed_word_06"
+    }
+  ]
+}

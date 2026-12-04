@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0xefb5c",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCRadiusBase"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0xefb60",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCRadiusFactor"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0xefb64",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCWidth"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0xefb58",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    }
+  ]
+}

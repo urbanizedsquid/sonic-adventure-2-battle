@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_collision_shapes!.data:0x18814",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_collision_shapes"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_display_list!.data:0x18460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_display_list_01!.data:0x184a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_01_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_02_vertices!.data:0x18604",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_02_vertices"
+    },
+    {
+      "symbol": "short_deck_2p_miu_collision_model_bank_polygons!.data:0x18550",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_short_deck_2p_miu_collision_model_bank_polygons"
+    }
+  ]
+}

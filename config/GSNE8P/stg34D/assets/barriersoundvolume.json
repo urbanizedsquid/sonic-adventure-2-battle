@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "BarrierSoundVolume!.data:0x146f50",
+      "format": "asset:s32",
+      "name": "ASSET_BarrierSoundVolume"
+    }
+  ]
+}

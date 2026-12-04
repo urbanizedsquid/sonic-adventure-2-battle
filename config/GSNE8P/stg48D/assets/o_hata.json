@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "HiddenBase2pSceneFloatValues!.rodata:0x218",
+      "format": "asset:float:2",
+      "name": "ASSET_HiddenBase2pSceneFloatValues"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_ginja_and_chunk_scenery_models_chunk_models_1_polygon_list!.data:0x86d18",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_lbl_12_data_86D18"
+    },
+    {
+      "symbol": "weapons_bed_ginja_and_chunk_scenery_models_chunk_models_2_polygon_list!.data:0x86f98",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_lbl_12_data_86F98"
+    },
+    {
+      "symbol": "weapons_bed_fragment_collapse_bytes_1!.data:0x86800",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_lbl_12_data_86800"
+    },
+    {
+      "symbol": "weapons_bed_fragment_collapse_bytes_2!.data:0x86aa0",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_lbl_12_data_86AA0"
+    },
+    {
+      "symbol": "weapons_bed_fragment_collapse_vertex_commands_1!.data:0x86df8",
+      "format": "asset:Fields_R_u32_u32_A15_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_weapons_bed_fragment_collapse_vertex_commands_1"
+    },
+    {
+      "symbol": "weapons_bed_fragment_collapse_vertex_commands_2!.data:0x870b8",
+      "format": "asset:Fields_R_u32_u32_A21_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_weapons_bed_fragment_collapse_vertex_commands_2"
+    }
+  ]
+}

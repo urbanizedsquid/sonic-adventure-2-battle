@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "stageMapPanelVerticalOffset!.data:0x6d78",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_6D78"
+    },
+    {
+      "symbol": "stageMapSplashBrightness!.data:0x6e14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_6E14"
+    },
+    {
+      "symbol": "advertise_panel_defaults_and_points_njs_point2_i_values!.data:0x6e1c",
+      "format": "asset:Fields_R_s16_s16_E:18",
+      "name": "ASSET_advertise_panel_defaults_and_points_njs_point2_i_values"
+    },
+    {
+      "symbol": "advertise_panel_defaults_and_points_panel_defaults!.data:0x6d7c",
+      "format": "asset:Fields_R_f32_s32_f32_f32_s32_A33_s32_E",
+      "name": "ASSET_advertise_panel_defaults_and_points_panel_defaults"
+    },
+    {
+      "symbol": "advertise_panel_defaults_and_points_stage_map_entry_values!.data:0x6e64",
+      "format": "asset:Fields_R_s32_s32_s32_s32_E:33",
+      "name": "ASSET_advertise_panel_defaults_and_points_stage_map_entry_values"
+    },
+    {
+      "symbol": "advertise_panel_defaults_and_points_unsigned_word!.data:0x6e18",
+      "format": "asset:u32",
+      "name": "ASSET_advertise_panel_defaults_and_points_unsigned_word"
+    },
+    {
+      "symbol": "stageMapEntryTypeIcons!.data:0x7074",
+      "format": "asset:s32:11",
+      "name": "ASSET_lbl_91_data_7074"
+    }
+  ]
+}

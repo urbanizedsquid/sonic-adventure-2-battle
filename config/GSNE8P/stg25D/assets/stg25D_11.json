@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_fire_pot_constants_float_value!.rodata:0x1dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_rodata_1DC"
+    },
+    {
+      "symbol": "deathchamber_fire_pot_constants_float_value_2!.rodata:0x1e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_rodata_1E0"
+    },
+    {
+      "symbol": "death_chamber_stg25_d_11_float_one!.rodata:0x1d8",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_stg25_d_11_float_one"
+    }
+  ]
+}

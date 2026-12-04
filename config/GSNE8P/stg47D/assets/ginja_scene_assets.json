@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_f004_motion_materials!.data:0xc32ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_f004_motion_materials"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_01_opaque_mesh_sets_display_list!.data:0xc27a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_02_opaque_mesh_sets_display_list!.data:0xc29a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_03_opaque_mesh_sets_display_list!.data:0xc3020",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_03_opaque_mesh_sets_display_list_01!.data:0xc3120",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_03_opaque_mesh_sets_display_list_02!.data:0xc3180",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_points_01!.data:0xc2660",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_points_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_vectors_01!.data:0xc26a8",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_vectors_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_texcoords_01!.data:0xc26f0",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_texcoords_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_ginja_materials_01!.data:0xc2750",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_ginja_materials_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_points_02!.data:0xc284c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_points_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_vectors_02!.data:0xc2894",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_vectors_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_texcoords_02!.data:0xc28dc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_texcoords_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_ginja_materials_02!.data:0xc293c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_ginja_materials_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_points_03!.data:0xc2a4c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_points_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_vectors_03!.data:0xc2bfc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_vectors_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_texcoords_03!.data:0xc2dac",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_texcoords_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_ginja_materials_03!.data:0xc2fac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_ginja_materials_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_ginja_materials_04!.data:0xc2ffc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_ginja_materials_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_ginja_scene_ginja_materials_05!.data:0xc3004",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_pyramid_2p_ginja_scene_ginja_materials_05"
+    }
+  ]
+}

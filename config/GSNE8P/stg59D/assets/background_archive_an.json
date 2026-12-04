@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_background_archive_and_death_plane_materials!.data:0xae81c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_death_chamber_2p_background_archive_and_death_plane_materials"
+    },
+    {
+      "symbol": "death_chamber_2p_background_archive_and_death_plane_normals!.data:0xae884",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_death_chamber_2p_background_archive_and_death_plane_normals"
+    },
+    {
+      "symbol": "death_chamber_2p_background_archive_and_death_plane_positions!.data:0xae854",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_death_chamber_2p_background_archive_and_death_plane_positions"
+    },
+    {
+      "symbol": "death_chamber_2p_background_archive_and_death_plane_model_face_indices!.data:0xae830",
+      "format": "asset:Sint16:5",
+      "name": "ASSET_lbl_59_data_AE830"
+    }
+  ]
+}

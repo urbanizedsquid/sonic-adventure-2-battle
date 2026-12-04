@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "AL_KinderPMessageExecTaskName!.rodata:0x2cbc",
+      "format": "asset:u8:22",
+      "name": "ASSET_AL_KinderPMessageExecTaskName"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderMessageCharacters_07!.rodata:0x2cf0",
+      "format": "asset:u8:2",
+      "name": "ASSET_ChaostgkinderAlgKinderMessageCharacters_07"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderMessageFloatConstant_01!.rodata:0x2cd4",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlgKinderMessageFloatConstant_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderMessageFloatConstant_02!.rodata:0x2cd8",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlgKinderMessageFloatConstant_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderMessageFloatConstant_03!.rodata:0x2cdc",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlgKinderMessageFloatConstant_03"
+    },
+    {
+      "symbol": "KinderPrimaryMessageIndexTable!.data:0x890",
+      "format": "asset:Fields_R_s16_s16_E:148",
+      "name": "ASSET_KinderPrimaryMessageIndexTable"
+    },
+    {
+      "symbol": "chao_stg_kinder_al_kinder_create_pmessage_float_two!.rodata:0x2ce0",
+      "format": "asset:f32",
+      "name": "ASSET_chao_stg_kinder_al_kinder_create_pmessage_float_two"
+    },
+    {
+      "symbol": "chao_stg_kinder_e_name!.rodata:0x2b44",
+      "format": "asset:u8:3",
+      "name": "ASSET_chao_stg_kinder_e_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_f_name!.rodata:0x2b48",
+      "format": "asset:u8:3",
+      "name": "ASSET_chao_stg_kinder_f_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_g_name!.rodata:0x2b50",
+      "format": "asset:u8:3",
+      "name": "ASSET_chao_stg_kinder_g_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_j_name!.rodata:0x2b40",
+      "format": "asset:u8:3",
+      "name": "ASSET_chao_stg_kinder_j_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_s_name!.rodata:0x2b4c",
+      "format": "asset:u8:3",
+      "name": "ASSET_chao_stg_kinder_s_name"
+    }
+  ]
+}

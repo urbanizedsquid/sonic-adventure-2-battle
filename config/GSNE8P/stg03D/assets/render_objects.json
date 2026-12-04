@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "shared_render_objects_ginja_materials_1!.data:0xd584",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_render_objects_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_10!.data:0xe76c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_10"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_11!.data:0xe774",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_11"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_2!.data:0xd5d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_3!.data:0xd5dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_4!.data:0xdb94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_render_objects_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_5!.data:0xdbe4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_5"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_6!.data:0xdbec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_6"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_7!.data:0xe70c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_render_objects_ginja_materials_7"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_8!.data:0xe75c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_8"
+    },
+    {
+      "symbol": "shared_render_objects_ginja_materials_9!.data:0xe764",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ginja_materials_9"
+    },
+    {
+      "symbol": "shared_render_objects_ninja_materials_1!.data:0xd774",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ninja_materials_1"
+    },
+    {
+      "symbol": "shared_render_objects_ninja_materials_2!.data:0xdd74",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ninja_materials_2"
+    },
+    {
+      "symbol": "shared_render_objects_ninja_materials_3!.data:0xeac4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_render_objects_ninja_materials_3"
+    },
+    {
+      "symbol": "shared_render_objects_points_2!.data:0xd7d0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_render_objects_points_2"
+    },
+    {
+      "symbol": "shared_render_objects_points_4!.data:0xddcc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_render_objects_points_4"
+    },
+    {
+      "symbol": "shared_render_objects_signed_halfwords_1!.data:0xd788",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_shared_render_objects_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_render_objects_signed_halfwords_2!.data:0xdd88",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_shared_render_objects_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_render_objects_signed_halfwords_3!.data:0xead8",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_shared_render_objects_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_render_objects_vectors_1!.data:0xd830",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_render_objects_vectors_1"
+    },
+    {
+      "symbol": "shared_render_objects_vectors_2!.data:0xde2c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_render_objects_vectors_2"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_1!.data:0xd600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_render_objects_bytes_1"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_10!.data:0xe980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_render_objects_bytes_10"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_11!.data:0xe9c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_render_objects_bytes_11"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_12!.data:0xea20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_render_objects_bytes_12"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_2!.data:0xd620",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_render_objects_bytes_2"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_3!.data:0xd6c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_render_objects_bytes_3"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_4!.data:0xdc00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_render_objects_bytes_4"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_5!.data:0xdc20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_render_objects_bytes_5"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_6!.data:0xdcc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_render_objects_bytes_6"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_7!.data:0xe780",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_render_objects_bytes_7"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_8!.data:0xe800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_render_objects_bytes_8"
+    },
+    {
+      "symbol": "shared_render_objects_points_1!.data:0xd314",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_shared_render_objects_points_1"
+    },
+    {
+      "symbol": "shared_render_objects_points_3!.data:0xd91c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_shared_render_objects_points_3"
+    },
+    {
+      "symbol": "shared_render_objects_points_6!.data:0xeb2c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_shared_render_objects_points_6"
+    },
+    {
+      "symbol": "shared_render_objects_texcoords_1!.data:0xd454",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_shared_render_objects_texcoords_1"
+    },
+    {
+      "symbol": "shared_render_objects_texcoords_2!.data:0xda5c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_shared_render_objects_texcoords_2"
+    },
+    {
+      "symbol": "shared_render_objects_unsigned_words_1!.data:0xd404",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_shared_render_objects_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_render_objects_unsigned_words_2!.data:0xda0c",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_shared_render_objects_unsigned_words_2"
+    },
+    {
+      "symbol": "shared_render_objects_vectors_3!.data:0xebbc",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_shared_render_objects_vectors_3"
+    },
+    {
+      "symbol": "shared_render_objects_bytes_9!.data:0xe860",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_shared_render_objects_bytes_9"
+    },
+    {
+      "symbol": "shared_render_objects_points_5!.data:0xdf34",
+      "format": "asset:NJS_POINT3:82",
+      "name": "ASSET_shared_render_objects_points_5"
+    },
+    {
+      "symbol": "shared_render_objects_texcoords_3!.data:0xe454",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_shared_render_objects_texcoords_3"
+    },
+    {
+      "symbol": "shared_render_objects_unsigned_words_3!.data:0xe30c",
+      "format": "asset:Uint32:82",
+      "name": "ASSET_shared_render_objects_unsigned_words_3"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_stone_prop_models_02_materials!.data:0x489c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_stone_prop_models_02_materials"
+    },
+    {
+      "symbol": "dry_lagoon_2p_stone_prop_models_model_mesh_sets_polygon_indices!.data:0x48b0",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_dry_lagoon_2p_stone_prop_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_stone_prop_models_01_vertices!.data:0x45f8",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_dry_lagoon_2p_stone_prop_models_01_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_stone_prop_models_02_normals!.data:0x49c4",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_dry_lagoon_2p_stone_prop_models_02_normals"
+    },
+    {
+      "symbol": "dry_lagoon_2p_stone_prop_models_02_positions!.data:0x4934",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_dry_lagoon_2p_stone_prop_models_02_positions"
+    },
+    {
+      "symbol": "dry_lagoon_2p_stone_prop_models_polygons!.data:0x4494",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_dry_lagoon_2p_stone_prop_models_polygons"
+    }
+  ]
+}

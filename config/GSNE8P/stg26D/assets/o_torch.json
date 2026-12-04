@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "eggquater_o_torch_float_value!.rodata:0x2b0",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_26_rodata_2B0"
+    },
+    {
+      "symbol": "eggquater_o_torch_float_value_2!.rodata:0x2b4",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_26_rodata_2B4"
+    },
+    {
+      "symbol": "egg_quarters_torch_translation_constants!.rodata:0x2c8",
+      "format": "asset:float:2",
+      "name": "ASSET_egg_quarters_torch_translation_constants"
+    }
+  ]
+}

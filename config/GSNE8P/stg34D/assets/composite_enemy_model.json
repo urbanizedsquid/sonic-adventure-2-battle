@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_01_model_polygon_commands!.data:0x1e5980",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_01!.data:0x1e5a64",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_model_01_polygon_commands!.data:0x1e5b98",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_02!.data:0x1e5df8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_02_model_polygon_commands!.data:0x1e61fc",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_03!.data:0x1e62ec",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_03_model_polygon_commands!.data:0x1e6450",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_04!.data:0x1e6534",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_04_model_polygon_commands!.data:0x1e6668",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_05!.data:0x1e69b0",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_model_02_polygon_commands!.data:0x1e6eec",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_06!.data:0x1e714c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_05_model_polygon_commands!.data:0x1e7550",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_07!.data:0x1e7640",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_06_model_polygon_commands!.data:0x1e77a4",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_08!.data:0x1e79f8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_07_model_polygon_commands!.data:0x1e7d54",
+      "format": "asset:Sint16:420",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_09!.data:0x1e809c",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_09"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_model_03_polygon_commands!.data:0x1e85d8",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_10!.data:0x1e8838",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_10"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_08_model_polygon_commands!.data:0x1e8c3c",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_08_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_11!.data:0x1e8f44",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_11"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_09_model_polygon_commands!.data:0x1e9390",
+      "format": "asset:Sint16:702",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_09_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_12!.data:0x1e990c",
+      "format": "asset:CnkNormalStream67",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_12"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_10_model_polygon_commands!.data:0x1e9fb0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_10_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_13!.data:0x1ea0a0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_13"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_11_model_polygon_commands!.data:0x1ea204",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_11_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_14!.data:0x1ea2e8",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_14"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_model_04_polygon_commands!.data:0x1ea41c",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_sonic_composite_enemy_models_vertex_commands_15!.data:0x1ea67c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_cannons_core_sonic_composite_enemy_models_vertex_commands_15"
+    }
+  ]
+}

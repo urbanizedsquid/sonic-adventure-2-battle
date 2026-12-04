@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_wall_models_chunk_model_polygons!.data:0x88d3c",
+      "format": "asset:Sint16:320",
+      "name": "ASSET_pyramid_cave_wall_models_chunk_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_wall_models_chunk_model_vertices!.data:0x88fbc",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_pyramid_cave_wall_models_chunk_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_wall_models_ninja_materials!.data:0x893a0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_wall_models_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_wall_models_object_model_meshes_1_indices!.data:0x893b4",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_pyramid_cave_wall_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_wall_models_object_model_points!.data:0x89450",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_pyramid_cave_wall_models_object_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_wall_models_object_model_normals!.data:0x89510",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_pyramid_cave_wall_models_object_model_normals"
+    }
+  ]
+}

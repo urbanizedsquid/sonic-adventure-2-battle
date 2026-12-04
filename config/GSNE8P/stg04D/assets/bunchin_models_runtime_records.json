@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_5!.data:0x796a0",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_bunchin_models_cnk_normal_stream34_records!.data:0x79834",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_shared_bunchin_models_cnk_normal_stream34_records"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_6!.data:0x79b9c",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_bunchin_models_cnk_normal_stream24_records!.data:0x79c4c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_bunchin_models_cnk_normal_stream24_records"
+    },
+    {
+      "symbol": "shared_bunchin_models_points_1_storage!.data:0x79eb0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_shared_bunchin_models_points_1_storage"
+    },
+    {
+      "symbol": "shared_bunchin_models_vectors_1_storage!.data:0x79fd0",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_shared_bunchin_models_vectors_1_storage"
+    },
+    {
+      "symbol": "shared_bunchin_models_ginja_materials!.data:0x7a120",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_shared_bunchin_models_ginja_materials"
+    },
+    {
+      "symbol": "shared_bunchin_models_bytes!.data:0x7a160",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_bunchin_models_bytes"
+    },
+    {
+      "symbol": "shared_bunchin_models_ninja_materials_storage!.data:0x7a234",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_bunchin_models_ninja_materials_storage"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_7!.data:0x7a248",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_bunchin_models_points_2_storage!.data:0x7a28c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_bunchin_models_points_2_storage"
+    },
+    {
+      "symbol": "shared_bunchin_models_vectors_2_storage!.data:0x7a2ec",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_bunchin_models_vectors_2_storage"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_8!.data:0x7a3d0",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_bunchin_models_cnk_diffuse_stream36_records!.data:0x7a62c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_shared_bunchin_models_cnk_diffuse_stream36_records"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_9!.data:0x7a890",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_bunchin_models_cnk_diffuse_stream4_records!.data:0x7a8b0",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_shared_bunchin_models_cnk_diffuse_stream4_records"
+    }
+  ]
+}

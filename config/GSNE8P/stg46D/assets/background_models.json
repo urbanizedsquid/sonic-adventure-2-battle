@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_background_models_float_value!.data:0x5818c",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_2p_background_models_float_value"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_lighting_values!.data:0x5809c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_dry_lagoon_2p_background_models_lighting_values"
+    },
+    {
+      "symbol": "drylagoon_2p_texture_and_set_catalog_word_values!.data:0x58184",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_58184"
+    },
+    {
+      "symbol": "dry_lagoon_2p_bg3_exec_minimum!.data:0x58188",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_46_data_58188"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_05_materials!.data:0x57f94",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_2p_background_models_05_materials"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_05_normals!.data:0x57ffc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_dry_lagoon_2p_background_models_05_normals"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_05_positions!.data:0x57fcc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_dry_lagoon_2p_background_models_05_positions"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_model_mesh_sets_polygon_indices!.data:0x57fa8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_dry_lagoon_2p_background_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_01_vertices!.data:0x56f50",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_dry_lagoon_2p_background_models_01_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_02_vertices!.data:0x573d4",
+      "format": "asset:CnkDiffuseStream49",
+      "name": "ASSET_dry_lagoon_2p_background_models_02_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_03_vertices!.data:0x579d8",
+      "format": "asset:CnkDiffuseStream49",
+      "name": "ASSET_dry_lagoon_2p_background_models_03_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_04_vertices!.data:0x57e1c",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_dry_lagoon_2p_background_models_04_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_model_01_polygons!.data:0x56de4",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_dry_lagoon_2p_background_models_model_01_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_model_02_polygons!.data:0x57118",
+      "format": "asset:Sint16:350",
+      "name": "ASSET_dry_lagoon_2p_background_models_model_02_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_model_03_polygons!.data:0x5771c",
+      "format": "asset:Sint16:350",
+      "name": "ASSET_dry_lagoon_2p_background_models_model_03_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_background_models_model_04_polygons!.data:0x57d2c",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_dry_lagoon_2p_background_models_model_04_polygons"
+    }
+  ]
+}

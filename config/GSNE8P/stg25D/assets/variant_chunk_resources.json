@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_chunk_rotation_motion_chunk_object_child_sibling_model_polygon_list!.data:0xa6878",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_death_chamber_chunk_rotation_motion_chunk_object_child_sibling_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_chunk_rotation_motion_chunk_object_child_sibling_model_vertex_list!.data:0xa68ac",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_death_chamber_chunk_rotation_motion_chunk_object_child_sibling_model_vertex_list"
+    },
+    {
+      "symbol": "death_chamber_chunk_rotation_motion_chunk_object_child_model_polygon_list!.data:0xa6948",
+      "format": "asset:Sint16:430",
+      "name": "ASSET_death_chamber_chunk_rotation_motion_chunk_object_child_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_chunk_rotation_motion_chunk_object_child_model_vertex_list!.data:0xa6ca4",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_death_chamber_chunk_rotation_motion_chunk_object_child_model_vertex_list"
+    }
+  ]
+}

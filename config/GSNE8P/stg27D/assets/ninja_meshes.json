@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_ninja_meshes_chunk_object_6_model_polygon_list!.data:0xcff60",
+      "format": "asset:Sint16:119",
+      "name": "ASSET_lost_colony_ninja_meshes_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_chunk_object_1_model_polygon_list!.data:0xceac8",
+      "format": "asset:Sint16:245",
+      "name": "ASSET_lost_colony_ninja_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_chunk_object_2_model_polygon_list!.data:0xcef68",
+      "format": "asset:Sint16:165",
+      "name": "ASSET_lost_colony_ninja_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_chunk_object_3_model_polygon_list!.data:0xcf350",
+      "format": "asset:Sint16:161",
+      "name": "ASSET_lost_colony_ninja_meshes_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_chunk_object_4_model_polygon_list!.data:0xcf700",
+      "format": "asset:Sint16:223",
+      "name": "ASSET_lost_colony_ninja_meshes_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_chunk_object_5_model_polygon_list!.data:0xcfb5c",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_lost_colony_ninja_meshes_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_signed_halfwords!.data:0xd01fc",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_lost_colony_ninja_meshes_signed_halfwords"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_vertex_list_1!.data:0xcecb4",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_lost_colony_ninja_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_vertex_list_2!.data:0xcf0b4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_ninja_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_vertex_list_3!.data:0xcf494",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_lost_colony_ninja_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_vertex_list_4!.data:0xcf8c0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_ninja_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_vertex_list_5!.data:0xcfcf4",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_lost_colony_ninja_meshes_vertex_list_5"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_vertex_list_6!.data:0xd0050",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_lost_colony_ninja_meshes_vertex_list_6"
+    },
+    {
+      "symbol": "lost_colony_ninja_meshes_vertex_list_7!.data:0xd036c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_lost_colony_ninja_meshes_vertex_list_7"
+    }
+  ]
+}

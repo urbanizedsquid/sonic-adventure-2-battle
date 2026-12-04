@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_vertex_models_geometry_materials_1!.data:0x28a78",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sonic_shadow_vertex_models_geometry_materials_1"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_geometry_materials_2!.data:0x28ac8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_vertex_models_geometry_materials_2"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_geometry_materials_3!.data:0x28ad0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_vertex_models_geometry_materials_3"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_geometry_materials_4!.data:0x28ad8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_vertex_models_geometry_materials_4"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_geometry_materials_5!.data:0x28ae0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sonic_shadow_vertex_models_geometry_materials_5"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_geometry_meshes_1_display_list!.data:0x27da0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_sonic_shadow_vertex_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_geometry_meshes_2_display_list!.data:0x27de0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_sonic_shadow_vertex_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_points!.data:0x280bc",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_sonic_shadow_vertex_models_points"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_textures!.data:0x28764",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_sonic_shadow_vertex_models_textures"
+    },
+    {
+      "symbol": "sonic_shadow_vertex_models_vectors!.data:0x28410",
+      "format": "asset:NJS_VECTOR:71",
+      "name": "ASSET_sonic_shadow_vertex_models_vectors"
+    }
+  ]
+}

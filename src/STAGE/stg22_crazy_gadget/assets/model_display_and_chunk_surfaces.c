@@ -1,0 +1,205 @@
+#include "assets/stg03D/sikake_38_39_models.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[8];
+    Uint32 end;
+} CnkNormalStream8;
+size_assert(CnkNormalStream8, 204);
+
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkNormalVertex vertices[4];
+    Uint32 end;
+} CnkNormalStream4;
+size_assert(CnkNormalStream4, 108);
+
+char TextureNameSikake38128[14];
+extern char TextureNameSikake39128[14];
+extern NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_names_1[2];
+extern NJS_TEXLIST ModelDisplayTextures;
+extern NJS_POINT3 crazy_gadget_model_display_and_chunk_surfaces_points[8];
+extern NJS_VECTOR crazy_gadget_model_display_and_chunk_surfaces_vectors[8];
+extern NJS_TEX crazy_gadget_model_display_and_chunk_surfaces_textures[20];
+extern GJS_ARRAY crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays[4];
+extern GJS_MATERIAL crazy_gadget_model_display_and_chunk_surfaces_geometry_materials_1[10];
+extern GJS_MATERIAL crazy_gadget_model_display_and_chunk_surfaces_geometry_materials_2[1];
+extern Uint8 crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes_1_display_list[32];
+extern Uint8 crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes_2_display_list[96];
+extern GJS_MESHSET crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes[2];
+extern GJS_MODEL ModelDisplayModel;
+extern NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_list_1_names[2];
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_1;
+extern Sint16 crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1_polygon_list[76];
+extern CnkNormalStream8 crazy_gadget_model_display_and_chunk_surfaces_vertex_list_1;
+extern NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1;
+extern NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_list_2_names[1];
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_2;
+extern Sint16 crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2_polygon_list[26];
+extern CnkNormalStream4 crazy_gadget_model_display_and_chunk_surfaces_vertex_list_2;
+extern NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2;
+extern NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_list_3_names[1];
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_3;
+extern Sint16 crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3_polygon_list[26];
+extern CnkNormalStream4 crazy_gadget_model_display_and_chunk_surfaces_vertex_list_3;
+extern NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3;
+
+char TextureNameSikake38128[14] __attribute__((aligned(4))) = "sikake_38_128";
+
+char TextureNameSikake39128[14] __attribute__((aligned(4))) = "sikake_39_128";
+
+NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_names_1[2] = { { TextureNameSikake38128, 0x0u, 0x0u }, { TextureNameSikake39128, 0x0u, 0x0u } };
+
+NJS_TEXLIST ModelDisplayTextures = {
+#include "assets/stg22D/ModelDisplayTextures.inc"
+    ModelDisplayTextures_fields_0(crazy_gadget_model_display_and_chunk_surfaces_texture_names_1)
+};
+
+NJS_POINT3 crazy_gadget_model_display_and_chunk_surfaces_points[8] = {
+ASSET_shared_sikake_38_39_models_points_1
+};
+
+NJS_VECTOR crazy_gadget_model_display_and_chunk_surfaces_vectors[8] = {
+ASSET_shared_sikake_38_39_models_vectors_1
+};
+
+NJS_TEX crazy_gadget_model_display_and_chunk_surfaces_textures[20] = {
+ASSET_shared_sikake_38_39_models_texture_coords_1
+};
+
+GJS_ARRAY crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays[4] = {
+#include "assets/stg22D/crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays.inc"
+    { crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays_fields_0(crazy_gadget_model_display_and_chunk_surfaces_points) },
+    { crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays_fields_1(crazy_gadget_model_display_and_chunk_surfaces_vectors) },
+    { crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays_fields_2(crazy_gadget_model_display_and_chunk_surfaces_textures) },
+    { crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL crazy_gadget_model_display_and_chunk_surfaces_geometry_materials_1[10] = {
+ASSET_shared_sikake_38_39_models_ginja_materials_1
+};
+
+GJS_MATERIAL crazy_gadget_model_display_and_chunk_surfaces_geometry_materials_2[1] = {
+ASSET_shared_sikake_38_39_models_ginja_materials_1_group_2
+};
+
+Uint8 crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_shared_sikake_38_39_models_bytes_1
+};
+
+Uint8 crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_shared_sikake_38_39_models_bytes_2
+};
+
+GJS_MESHSET crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes[2] = {
+#include "assets/stg22D/crazy/gadget_model_display_and_chunk_surfaces_geometry_meshes.inc"
+    { gadget_model_display_and_chunk_surfaces_geometry_meshes_fields_0(crazy_gadget_model_display_and_chunk_surfaces_geometry_materials_1, crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes_1_display_list) },
+    { gadget_model_display_and_chunk_surfaces_geometry_meshes_fields_1(crazy_gadget_model_display_and_chunk_surfaces_geometry_materials_2, crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes_2_display_list) },
+};
+
+GJS_MODEL ModelDisplayModel = {
+#include "assets/stg22D/ModelDisplayModel.inc"
+    ModelDisplayModel_fields_0(crazy_gadget_model_display_and_chunk_surfaces_vertex_arrays, NULL, crazy_gadget_model_display_and_chunk_surfaces_geometry_meshes, NULL)
+};
+
+NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_list_1_names[2] = { { TextureNameSikake38128, 0x0u, 0x0u }, { TextureNameSikake39128, 0x0u, 0x0u } };
+
+NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_1 = { crazy_gadget_model_display_and_chunk_surfaces_texture_list_1_names, 2 };
+
+Sint16 crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1_polygon_list[76] = {
+ASSET_shared_sikake_38_39_models_signed_halfwords_1
+};
+
+CnkNormalStream8 crazy_gadget_model_display_and_chunk_surfaces_vertex_list_1 = {
+ASSET_shared_sikake_38_39_models_cnk_normal_stream8_records_1
+};
+
+NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1 = {
+#include "assets/stg22D/crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1.inc"
+    crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1_fields_0((Sint32*)&crazy_gadget_model_display_and_chunk_surfaces_vertex_list_1, crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1_polygon_list)
+};
+
+NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_list_2_names[1] = { { TextureNameSikake38128, 0x0u, 0x0u } };
+
+NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_2 = { crazy_gadget_model_display_and_chunk_surfaces_texture_list_2_names, 1 };
+
+Sint16 crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2_polygon_list[26] = {
+ASSET_shared_sikake_38_39_models_signed_halfwords_2
+};
+
+CnkNormalStream4 crazy_gadget_model_display_and_chunk_surfaces_vertex_list_2 = {
+ASSET_shared_sikake_38_39_models_cnk_normal_stream4_records_1
+};
+
+NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2 = {
+#include "assets/stg22D/crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2.inc"
+    crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2_fields_0((Sint32*)&crazy_gadget_model_display_and_chunk_surfaces_vertex_list_2, crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2_polygon_list)
+};
+
+NJS_TEXNAME crazy_gadget_model_display_and_chunk_surfaces_texture_list_3_names[1] = { { TextureNameSikake39128, 0x0u, 0x0u } };
+
+NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_3 = { crazy_gadget_model_display_and_chunk_surfaces_texture_list_3_names, 1 };
+
+Sint16 crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3_polygon_list[26] = {
+ASSET_shared_sikake_38_39_models_signed_halfwords_3
+};
+
+CnkNormalStream4 crazy_gadget_model_display_and_chunk_surfaces_vertex_list_3 = {
+ASSET_shared_sikake_38_39_models_cnk_normal_stream4_records_2
+};
+
+NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3 = {
+#include "assets/stg22D/crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3.inc"
+    crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3_fields_0((Sint32*)&crazy_gadget_model_display_and_chunk_surfaces_vertex_list_3, crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3_polygon_list)
+};
+
+#include <samt/core.h>
+#include <samt/ninja/njtexture.h>
+
+extern NJS_TEXLIST ModelDisplayTextures;
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_1;
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_2;
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_3;
+#include <common/chao_key.h>
+
+NJS_TEXLIST *crazy_gadget_model_display_texture_lists[6] = {
+#include "assets/stg22D/crazy_gadget_model_display_texture_lists.inc"
+    crazy_gadget_model_display_texture_lists_fields_0(&ModelDisplayTextures, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_1, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_2, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_3, &chaoKeyTextures),
+};
+
+#include "OBJECT/debris_piece_gc.h"
+#include "common/model_render_info.h"
+#include "samt/ninja/gjmodel.h"
+
+extern NJS_TEXLIST ModelDisplayTextures;
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_1;
+extern NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1;
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_2;
+extern NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2;
+extern NJS_TEXLIST crazy_gadget_model_display_and_chunk_surfaces_texture_list_3;
+extern NJS_CNK_MODEL crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3;
+
+DebrisPiece crazy_gadget_breakable_debris_and_model_cache_debris_pieces[9] = {
+#include "assets/stg22D/crazy_gadget_breakable_debris_and_model_cache_debris_pieces.inc"
+crazy_gadget_breakable_debris_and_model_cache_debris_pieces_fields_0(&crazy_gadget_model_display_and_chunk_surfaces_texture_list_1, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_1, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_1, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_2, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_1, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_2, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_2, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_2, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_1, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_1, &crazy_gadget_model_display_and_chunk_surfaces_texture_list_3, &crazy_gadget_model_display_and_chunk_surfaces_chunk_model_3)
+};
+
+ModelRenderInfo ModelDisplayCache[3] = {
+#include "assets/stg22D/ModelDisplayCache.inc"
+    { ModelDisplayCache_fields_0(&ModelDisplayTextures, NULL) },
+    { ModelDisplayCache_fields_1(&crazy_gadget_model_display_and_chunk_surfaces_texture_list_1, NULL) },
+    { ModelDisplayCache_fields_2(&crazy_gadget_model_display_and_chunk_surfaces_texture_list_2, NULL) },
+};
+
+#include "assets/stg22D/model_display_and_chunk_surfaces.inc"
+
+#include <samt/core.h>
+#include <samt/sonic/c_colli/ccl_info.h>
+CCL_INFO crazy_gadget_chao_container_collision_collision_shapes = {
+ASSET_crazy_gadget_chao_container_collision_collision_shapes
+};

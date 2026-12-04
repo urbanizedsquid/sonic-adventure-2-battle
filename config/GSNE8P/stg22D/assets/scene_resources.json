@@ -1,0 +1,419 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_1!.data:0x116904",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_1"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_10!.data:0x117a24",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_10"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_11!.data:0x117b88",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_11"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_12!.data:0x117c74",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_12"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_2!.data:0x116a68",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:13",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_2"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_3!.data:0x116b7c",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_3"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_4!.data:0x116da8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_4"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_5!.data:0x116ef8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:67",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_5"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_6!.data:0x117444",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:32",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_6"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_7!.data:0x1176d4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_7"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_8!.data:0x117734",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_8"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_angle_route_points_9!.data:0x117820",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:25",
+      "name": "ASSET_crazy_gadget_scene_resources_angle_route_points_9"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_list!.data:0x1162d4",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_list"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_1!.data:0x10d68c",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_1!.data:0x10d958",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_2!.data:0x10dcfc",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_2!.data:0x10e1ec",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_3!.data:0x10e758",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_3!.data:0x10ea28",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_3"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_4!.data:0x10eeac",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_4"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_4!.data:0x10f3b0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_4"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_5!.data:0x10f934",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_5"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_5!.data:0x10fae8",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_5"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_6!.data:0x10fd9c",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_6"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_6!.data:0x110140",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_6"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_7!.data:0x110664",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_7"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_7!.data:0x110934",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_7"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_8!.data:0x110db8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_8"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_8!.data:0x110e84",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_8"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_9!.data:0x111000",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_9"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_9!.data:0x11113c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_9"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_10!.data:0x111360",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_10"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_10!.data:0x1114a8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_10"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_11!.data:0x1116cc",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_11"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_11!.data:0x111798",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_11"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_12!.data:0x111914",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_12"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_12!.data:0x111bd8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_12"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_13!.data:0x112054",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_13"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_13!.data:0x1120c8",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_13"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_14!.data:0x1121b4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_14"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_14!.data:0x112228",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_14"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_15!.data:0x112314",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_15"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_15!.data:0x1125d8",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_15"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_16!.data:0x112a54",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_16"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_16!.data:0x112ad8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_16"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_17!.data:0x112c54",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_17"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_17!.data:0x112df4",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_17"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_18!.data:0x113030",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_18"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_18!.data:0x1133ac",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_18"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_19!.data:0x113810",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_19"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_19!.data:0x1138dc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_19"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_20!.data:0x113a58",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_20"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_20!.data:0x113b94",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_20"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_21!.data:0x113db8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_21"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_21!.data:0x113f00",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_21"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_22!.data:0x114124",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_22"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_22!.data:0x1141f0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_22"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_23!.data:0x11436c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_23"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_23!.data:0x114630",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_23"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_24!.data:0x114aac",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_24"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_24!.data:0x114d70",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_24"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_25!.data:0x1151ec",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_25"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_25!.data:0x115260",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_25"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_26!.data:0x11534c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_26"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_26!.data:0x1153c0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_26"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_27!.data:0x1154ac",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_27"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_27!.data:0x115530",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_27"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_28!.data:0x1156ac",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_28"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_28!.data:0x11584c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_28"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_signed_halfwords_29!.data:0x115a88",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_crazy_gadget_scene_resources_signed_halfwords_29"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_vertex_commands_29!.data:0x115e04",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_crazy_gadget_scene_resources_vertex_commands_29"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_chunk_model_polygons!.data:0x116268",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_crazy_gadget_scene_resources_chunk_model_polygons"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_1!.data:0x1163a8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_1"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_2!.data:0x116424",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_2"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_3!.data:0x116474",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_3"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_4!.data:0x1164c4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_4"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_5!.data:0x116570",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_5"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_6!.data:0x11660c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_6"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_7!.data:0x11664c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_7"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_8!.data:0x11668c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_8"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_9!.data:0x116788",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_9"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_10!.data:0x1167c8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_10"
+    },
+    {
+      "symbol": "crazy_gadget_scene_resources_float_keys_11!.data:0x116808",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_crazy_gadget_scene_resources_float_keys_11"
+    }
+  ]
+}

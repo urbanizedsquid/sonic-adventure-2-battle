@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_emit_solid_motion_fragments_float_0_2!.data:0x8b784",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_emit_solid_motion_fragments_float_0_2"
+    },
+    {
+      "symbol": "white_jungle_emit_solid_motion_fragments_float_one_1!.data:0x8b77c",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "white_jungle_emit_solid_motion_fragments_float_one_2!.data:0x8b780",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_31_model_collision_shapes_1!.data:0x8b59c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_white_jungle_sikake_31_model_collision_shapes_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_31_model_collision_shapes_2!.data:0x8b68c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_white_jungle_sikake_31_model_collision_shapes_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_31_model_harmonics_1!.data:0x8b554",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_white_jungle_sikake_31_model_harmonics_1"
+    },
+    {
+      "symbol": "white_jungle_sikake_31_model_harmonics_2!.data:0x8b56c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_white_jungle_sikake_31_model_harmonics_2"
+    },
+    {
+      "symbol": "white_jungle_sikake_31_model_harmonics_3!.data:0x8b584",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_white_jungle_sikake_31_model_harmonics_3"
+    },
+    {
+      "symbol": "white_jungle_sikake_31_model_chunk_model_polygon_list!.data:0x8b120",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_white_jungle_sikake_31_model_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "white_jungle_sikake_31_model_vertex_list!.data:0x8b2e0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_white_jungle_sikake_31_model_vertex_list"
+    }
+  ]
+}

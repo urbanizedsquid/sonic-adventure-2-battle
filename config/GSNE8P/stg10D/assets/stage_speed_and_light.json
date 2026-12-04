@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_stage_speed_variation!.data:0x159a34",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_159A34"
+    },
+    {
+      "symbol": "metal_harbor_stage_speed_base!.data:0x159a30",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_10_data_159A30"
+    },
+    {
+      "symbol": "LightingZoneContact!.data:0x159a38",
+      "format": "asset:s32:2",
+      "name": "ASSET_LightingZoneContact"
+    },
+    {
+      "symbol": "LightingZoneWasContact!.data:0x159a40",
+      "format": "asset:s32:2",
+      "name": "ASSET_LightingZoneWasContact"
+    }
+  ]
+}

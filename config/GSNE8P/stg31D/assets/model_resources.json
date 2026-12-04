@@ -1,0 +1,364 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_model_display_list_03_02!.data:0x7f780",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_model_display_list_03_02"
+    },
+    {
+      "symbol": "green_hill_model_display_list_04!.data:0x7fc40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_model_display_list_04"
+    },
+    {
+      "symbol": "green_hill_model_display_list_05!.data:0x80100",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_model_display_list_05"
+    },
+    {
+      "symbol": "green_hill_model_display_list_06!.data:0x805c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_green_hill_model_display_list_06"
+    },
+    {
+      "symbol": "green_hill_model_display_list_07!.data:0x808e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_07"
+    },
+    {
+      "symbol": "green_hill_model_display_list_08!.data:0x80be0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_08"
+    },
+    {
+      "symbol": "green_hill_model_display_list_09!.data:0x80ee0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_09"
+    },
+    {
+      "symbol": "green_hill_model_display_list_10!.data:0x811e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_10"
+    },
+    {
+      "symbol": "green_hill_model_display_list_11!.data:0x814e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_11"
+    },
+    {
+      "symbol": "green_hill_model_display_list_12!.data:0x817e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_12"
+    },
+    {
+      "symbol": "green_hill_model_display_list_13!.data:0x81ae0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_13"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_01_01!.data:0x7e894",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_01_01"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_01_02!.data:0x7e8e4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_green_hill_model_mesh_materials_01_02"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_02_01!.data:0x7e8f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_green_hill_model_mesh_materials_02_01"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_02_02!.data:0x7f208",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_02_02"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_03_01!.data:0x7e8fc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_green_hill_model_mesh_materials_03_01"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_03_02!.data:0x7f718",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_03_02"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_04!.data:0x7fbd8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_04"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_05!.data:0x80098",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_05"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_06!.data:0x80558",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_06"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_07!.data:0x80880",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_07"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_08!.data:0x80b80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_08"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_09!.data:0x80e80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_09"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_10!.data:0x81180",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_10"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_11!.data:0x81480",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_11"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_12!.data:0x81780",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_12"
+    },
+    {
+      "symbol": "green_hill_model_mesh_materials_13!.data:0x81a80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_green_hill_model_mesh_materials_13"
+    },
+    {
+      "symbol": "green_hill_stage_basic_model_cluster_01_model_materials!.data:0x81c2c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_green_hill_stage_basic_model_cluster_01_model_materials"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_01!.data:0x7e0f4",
+      "format": "asset:Uint32:146",
+      "name": "ASSET_green_hill_model_colors_01_01"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_02!.data:0x7f070",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_green_hill_model_colors_01_02"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_03!.data:0x7f5a8",
+      "format": "asset:Uint32:38",
+      "name": "ASSET_green_hill_model_colors_01_03"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_04!.data:0x7fa68",
+      "format": "asset:Uint32:38",
+      "name": "ASSET_green_hill_model_colors_01_04"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_05!.data:0x7ff28",
+      "format": "asset:Uint32:38",
+      "name": "ASSET_green_hill_model_colors_01_05"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_06!.data:0x803e8",
+      "format": "asset:Uint32:38",
+      "name": "ASSET_green_hill_model_colors_01_06"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_07!.data:0x807a0",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_green_hill_model_colors_01_07"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_08!.data:0x80aa0",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_green_hill_model_colors_01_08"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_09!.data:0x80da0",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_green_hill_model_colors_01_09"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_10!.data:0x810a0",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_green_hill_model_colors_01_10"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_11!.data:0x813a0",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_green_hill_model_colors_01_11"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_12!.data:0x816a0",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_green_hill_model_colors_01_12"
+    },
+    {
+      "symbol": "green_hill_model_colors_01_13!.data:0x819a0",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_green_hill_model_colors_01_13"
+    },
+    {
+      "symbol": "green_hill_model_display_list_01_01!.data:0x7e920",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_01_01"
+    },
+    {
+      "symbol": "green_hill_model_display_list_01_02!.data:0x7e9a0",
+      "format": "asset:Uint8:736",
+      "name": "ASSET_green_hill_model_display_list_01_02"
+    },
+    {
+      "symbol": "green_hill_model_display_list_02_01!.data:0x7ec80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_green_hill_model_display_list_02_01"
+    },
+    {
+      "symbol": "green_hill_model_display_list_02_02!.data:0x7f260",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_green_hill_model_display_list_02_02"
+    },
+    {
+      "symbol": "green_hill_model_display_list_03_01!.data:0x7ed00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_green_hill_model_display_list_03_01"
+    },
+    {
+      "symbol": "green_hill_model_positions_01!.data:0x7da1c",
+      "format": "asset:NJS_POINT3:146",
+      "name": "ASSET_green_hill_model_positions_01"
+    },
+    {
+      "symbol": "green_hill_model_positions_02!.data:0x7eef0",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_green_hill_model_positions_02"
+    },
+    {
+      "symbol": "green_hill_model_positions_03!.data:0x7f3e0",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_green_hill_model_positions_03"
+    },
+    {
+      "symbol": "green_hill_model_positions_04!.data:0x7f8a0",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_green_hill_model_positions_04"
+    },
+    {
+      "symbol": "green_hill_model_positions_05!.data:0x7fd60",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_green_hill_model_positions_05"
+    },
+    {
+      "symbol": "green_hill_model_positions_06!.data:0x80220",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_green_hill_model_positions_06"
+    },
+    {
+      "symbol": "green_hill_model_positions_07!.data:0x806e0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_hill_model_positions_07"
+    },
+    {
+      "symbol": "green_hill_model_positions_08!.data:0x809e0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_hill_model_positions_08"
+    },
+    {
+      "symbol": "green_hill_model_positions_09!.data:0x80ce0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_hill_model_positions_09"
+    },
+    {
+      "symbol": "green_hill_model_positions_10!.data:0x80fe0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_hill_model_positions_10"
+    },
+    {
+      "symbol": "green_hill_model_positions_11!.data:0x812e0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_hill_model_positions_11"
+    },
+    {
+      "symbol": "green_hill_model_positions_12!.data:0x815e0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_hill_model_positions_12"
+    },
+    {
+      "symbol": "green_hill_model_positions_13!.data:0x818e0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_green_hill_model_positions_13"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_01!.data:0x7e33c",
+      "format": "asset:NJS_TEX:326",
+      "name": "ASSET_green_hill_model_uvs_02_01"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_02!.data:0x7f0f0",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_green_hill_model_uvs_02_02"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_03!.data:0x7f640",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_green_hill_model_uvs_02_03"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_04!.data:0x7fb00",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_green_hill_model_uvs_02_04"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_05!.data:0x7ffc0",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_green_hill_model_uvs_02_05"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_06!.data:0x80480",
+      "format": "asset:NJS_TEX:38",
+      "name": "ASSET_green_hill_model_uvs_02_06"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_07!.data:0x807e0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_green_hill_model_uvs_02_07"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_08!.data:0x80ae0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_green_hill_model_uvs_02_08"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_09!.data:0x80de0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_green_hill_model_uvs_02_09"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_10!.data:0x810e0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_green_hill_model_uvs_02_10"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_11!.data:0x813e0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_green_hill_model_uvs_02_11"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_12!.data:0x816e0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_green_hill_model_uvs_02_12"
+    },
+    {
+      "symbol": "green_hill_model_uvs_02_13!.data:0x819e0",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_green_hill_model_uvs_02_13"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "adxstmFileSlotBase!.sdata:0x803ad744",
+      "format": "asset:s32",
+      "name": "ASSET_adxstmFileSlotBase"
+    },
+    {
+      "symbol": "adxstmFileSlotCount!.sdata:0x803ad748",
+      "format": "asset:s32",
+      "name": "ASSET_adxstmFileSlotCount"
+    },
+    {
+      "symbol": "adxstmRealtimeSlotCount!.sdata:0x803ad740",
+      "format": "asset:s32",
+      "name": "ASSET_adxstmRealtimeSlotCount"
+    }
+  ]
+}

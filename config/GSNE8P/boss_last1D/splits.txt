@@ -1,0 +1,960 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+
+
+boss_last1D/assets/ginja_geometry.c:
+	.data start:0x000E8160 end:0x000EA874 align:32
+
+boss_last1D/assets/ginja_scene_assets.c:
+	.data start:0x000948E0 end:0x000AA064 align:32
+
+
+boss_last1D/assets/body_texture_and_polygon_data.c:
+	.data       start:0x00008BA0 end:0x0009253D align:8
+
+
+
+# Ninja model, motion, and resource definitions.
+
+boss_last1D/assets/vertex_resources.c:
+	.data start:0x000B6720 end:0x000BBF28 align:8
+
+
+
+
+
+
+
+
+
+
+
+OBJECT/boss_last1D/assets/crash_fragment_flame_textures.c:
+	.data       start:0x000ACF80 end:0x000AD060
+
+OBJECT/boss_last1D/assets/boss_last1.c:
+	.data       start:0x000AD060 end:0x000AD188 align:8
+
+boss_last1D/assets/kiran_textures.c:
+	.data       start:0x000AD3D8 end:0x000AD430
+
+
+
+OBJECT/boss_last1D/assets/boss_last1_ring_texture.c:
+	.data start:0x000AD888 end:0x000AD930 align:8
+
+OBJECT/boss_last1D/assets/rocket_thrust_texture_names.c:
+	.data       start:0x000AD9A0 end:0x000ADA88
+
+boss_last1D/assets/snow_textures.c:
+	.data       start:0x000ADB58 end:0x000ADC00
+
+
+OBJECT/boss_last1D/assets/boss_last1_scene_texture.c:
+	.data       start:0x000ADCB0 end:0x000ADDE8 align:8
+
+OBJECT/boss_last1D/assets/boss_last1_scene_texture_list.c:
+	.data       start:0x000ADE20 end:0x000ADEB8 align:8
+
+OBJECT/boss_last1D/assets/boss_last1_platform_material_animation.c:
+	.data       start:0x000AFF30 end:0x000B0C68 align:8
+
+
+
+OBJECT/boss_last1D/assets/sikake_texture_and_display_model.c:
+	.data       start:0x000B2B20 end:0x000B3760 align:32
+
+OBJECT/boss_last1D/assets/wood_container_texture_list.c:
+	.data       start:0x000B3820 end:0x000B4750 align:32
+
+boss/biolizard/particle_pulse_collision.c:
+	.text       start:0x00000000 end:0x00000808
+	.rodata     start:0x00000000 end:0x00000048
+	.data       start:0x00000000 end:0x00000060 align:8
+
+
+
+
+
+STAGE/boss_last1/camera.c:
+	.text       start:0x00000808 end:0x00002194
+	.rodata     start:0x00000048 end:0x000000C8
+	.data       start:0x00000060 end:0x000001A7 align:8
+	.bss        start:0x00000000 end:0x00000010 align:8
+
+
+
+boss_last1D/hud_item_texture_registry.c:
+	.data       start:0x000AD198 end:0x000AD3D3 align:8
+
+
+
+
+
+STAGE/boss_last1/ghost_enemy.c:
+	.text       start:0x0004FD88 end:0x00052A38
+	.rodata     start:0x00001DF0 end:0x00001EA4
+	.data       start:0x0011B390 end:0x001257D8
+	.bss        start:0x00003048 end:0x0000304C align:8
+
+boss/biolizard/activation_trail_texture.c:
+	.data       start:0x000AE580 end:0x000AE5E0 align:8
+
+
+
+
+
+
+STAGE/boss_last1/kyoko_enemy.c:
+	.data start:0x001257D8 end:0x00129244 align:8
+	.text       start:0x00052A38 end:0x00054E98
+	.rodata     start:0x00001EA8 end:0x00001F68
+	.bss        start:0x00003050 end:0x00003054 align:8
+
+
+STAGE/boss_last1/omochao.c:
+	.data       start:0x000DA588 end:0x000DA8C8 align:8
+	.text       start:0x0002B464 end:0x0002FBA4
+	.rodata     start:0x00001240 end:0x00001324
+
+
+boss_last1D/assets/omochao_ginja_models.c:
+	.data       start:0x000D7DE0 end:0x000DA560 align:32
+
+
+boss/biolizard/lens_flare_textures.c:
+	.data       start:0x000AD468 end:0x000AD6F8 align:8
+
+boss/biolizard/spring_texture_names.c:
+	.data       start:0x000AE600 end:0x000AFEF0 align:32
+
+
+
+
+boss/biolizard/ring_pickup_texture_names.c:
+	.data       start:0x000BEA30 end:0x000BF4B0 align:8
+
+boss/biolizard/omochao_texture_names.c:
+	.data       start:0x000D5A20 end:0x000D7DCC align:8
+
+boss/biolizard/launcher_texture_names.c:
+	.data       start:0x000DE600 end:0x000DE8E8 align:32
+
+
+
+
+
+
+
+
+
+
+boss/biolizard/laser_and_light_settings.c:
+	.data       start:0x000F01C8 end:0x000F02A8 align:8
+
+boss/biolizard/wood_fragment_resources.c:
+	.data       start:0x000B4750 end:0x000B5860 align:8
+
+boss_last1D/assets/capture_registry_storage.c:
+	.bss        start:0x00000490 end:0x00000898 align:8
+
+
+boss/biolizard/opacity_collision_settings.c:
+	.data       start:0x000E80D0 end:0x000E8160 align:8
+
+
+boss/biolizard/chao_pipe_settings.c:
+	.data       start:0x000B2AD0 end:0x000B2B14 align:8
+
+
+STAGE/boss_last1/launcher_with_collision_presets.c:
+	.text       start:0x00032988 end:0x000345EC
+	.rodata     start:0x00001408 end:0x000014A0
+	.data       start:0x000E21D0 end:0x000E22B8 align:8
+
+
+
+boss/biolizard/movable_switch_settings.c:
+	.data       start:0x000E5128 end:0x000E51E0 align:8
+
+
+
+
+
+STAGE/boss_last1/kumi_enemy.c:
+	.data       start:0x000F2210 end:0x000FA61C
+	.text       start:0x00043948 end:0x00045E90
+	.rodata     start:0x00001A68 end:0x00001B04
+	.bss        start:0x00002FE0 end:0x00002FF4 align:8
+
+
+stg17D/assets/timed_burst_texture_state.c:
+	.bss        start:0x00002FD8 end:0x00002FDC align:8
+
+
+
+
+
+stg17D/assets/shouko_texture_state.c:
+	.bss        start:0x00003040 end:0x00003044 align:8
+
+
+
+
+
+boss/biolizard/spring_platform_settings.c:
+	.data       start:0x000ED608 end:0x000ED6A8 align:8
+
+
+
+boss/biolizard/placement_target_settings.c:
+	.data       start:0x000B5860 end:0x000B58A8 align:8
+
+
+
+boss/biolizard/model_tree_cleanup.c:
+	.text       start:0x00002194 end:0x00002C70 align:4
+	.bss        start:0x00000010 end:0x0000024C align:8
+	.rodata     start:0x000000C8 end:0x000000E8
+	.data       start:0x000001A8 end:0x000003E8 align:8
+
+
+
+
+
+
+
+boss/biolizard/defense_effects.c:
+	.text       start:0x00002C70 end:0x00003678
+	.rodata     start:0x000000E8 end:0x00000180
+	.bss        start:0x00000250 end:0x00000254 align:8
+	.data       start:0x000003E8 end:0x00000FA0
+
+
+boss/biolizard/path_sprite_tasks.c:
+	.text       start:0x00003678 end:0x00003798
+	.rodata     start:0x00000180 end:0x00000184
+	.data       start:0x00000FA0 end:0x000081B0 align:8
+
+
+boss/biolizard/breath_attack.c:
+	.text       start:0x00003798 end:0x00004218
+	.rodata     start:0x00000188 end:0x000001D8
+
+boss/biolizard/path_sprite.c:
+	.text       start:0x00004218 end:0x0000481C
+	.rodata     start:0x000001D8 end:0x00000220
+
+STAGE/boss_last1/attack_projectile.c:
+	.text       start:0x0000481C end:0x00006370
+	.rodata     start:0x00000220 end:0x00000298
+
+boss/biolizard/splash_trigger.c:
+	.text       start:0x00006370 end:0x000065A8
+	.rodata     start:0x00000298 end:0x000002A8
+
+boss/biolizard/path_angle_interaction.c:
+	.text       start:0x000065A8 end:0x00006850
+	.text       start:0x00006850 end:0x00006858
+	.rodata     start:0x000002A8 end:0x000002C0
+
+
+
+boss/biolizard/path_triggers.c:
+	.text       start:0x00006858 end:0x00006E7C
+	.bss        start:0x00000258 end:0x00000260
+	.rodata     start:0x000002C0 end:0x000002FC
+
+
+
+boss/biolizard/child_effects.c:
+	.text       start:0x00006E7C end:0x00009F58
+	.rodata     start:0x00000300 end:0x000003D0
+	.data       start:0x000081B0 end:0x00008B38 align:8
+	.bss        start:0x00000260 end:0x00000464 align:8
+
+boss/biolizard/arena_position.c:
+	.text       start:0x00009F58 end:0x0000A6DC
+	.rodata     start:0x000003D0 end:0x000003E4
+	.data start:0x00008B38 end:0x00008B9B align:8
+	.bss        start:0x00000468 end:0x0000046C align:8
+
+
+
+
+STAGE/boss_last1/arena_surface.c:
+	.text       start:0x0000A6DC end:0x0000AF24
+	.rodata     start:0x000003E8 end:0x00000410
+	.bss        start:0x00000470 end:0x00000474 align:8
+
+
+boss/biolizard/boss_controller.c:
+	.text       start:0x0000AF24 end:0x0000E858
+	.rodata     start:0x00000410 end:0x000008A0
+	.data       start:0x00092540 end:0x000948D0 align:8
+	.bss        start:0x00000478 end:0x00000482 align:8
+
+
+
+
+
+
+boss_last1D/module.c:
+	.data       start:0x000AA068 end:0x000AB9A4 align:8
+	.text       start:0x0000E858 end:0x0000EDD4
+	.rodata start:0x000008A0 end:0x00000960 align:8
+	.bss        start:0x00000488 end:0x0000048C align:8
+
+
+
+STAGE/boss_last1/light_file.c:
+	.text       start:0x0000EDD4 end:0x0000F034
+	.data       start:0x000ABCB8 end:0x000ABCC0
+
+boss/boss_biolizard/contact_shadow_query.c:
+	.text       start:0x0000F034 end:0x0000F154
+	.text       start:0x0000F154 end:0x00012F20
+	.rodata     start:0x00000960 end:0x00000A4C
+	.data start:0x000ABCC0 end:0x000ABCCC align:8
+
+
+STAGE/boss_last1/region_query_with_registry.c:
+	.text       start:0x00012F20 end:0x0001304C
+	.rodata     start:0x00000A50 end:0x00000A5C
+	.bss        start:0x00000898 end:0x0000089C align:8
+
+common/stage_particle_advance.c:
+	.text       start:0x0001304C end:0x0001311C
+
+common/big_splash.c:
+	.text       start:0x0001311C end:0x00013B7C
+	.rodata     start:0x00000A60 end:0x00000AE8
+
+boss/biolizard/blended_radius_draw.c:
+	.text       start:0x00013B7C end:0x00013C44
+	.rodata     start:0x00000AE8 end:0x00000AF0
+
+STAGE/boss_last1/ef_crash3d.c:
+	.text       start:0x00013C44 end:0x00015418
+	.rodata     start:0x00000AF0 end:0x00000B54
+	.data       start:0x000ACF28 end:0x000ACF80 align:8
+	.bss        start:0x000008B0 end:0x000008B8 align:8
+
+STAGE/boss_last1/falling_particle.c:
+	.text       start:0x00015418 end:0x00015674
+	.rodata     start:0x00000B58 end:0x00000B80
+
+STAGE/boss_last1/flash_effect_with_burst_hook.c:
+	.text       start:0x00015674 end:0x00015BE8
+	.rodata     start:0x00000B80 end:0x00000BB8
+	.data start:0x000AD188 end:0x000AD194 align:8
+
+common/item_icons.c:
+	.text       start:0x00015BE8 end:0x0001665C
+	.rodata     start:0x00000BB8 end:0x00000C00
+
+STAGE/boss_last1/spark_particle.c:
+	.text       start:0x0001665C end:0x00016968
+	.rodata     start:0x00000C00 end:0x00000C28
+	.data       start:0x000AD430 end:0x000AD468 align:8
+
+common/lens_flare.c:
+	.text       start:0x00016968 end:0x000171F8
+	.rodata     start:0x00000C28 end:0x00000C6C
+
+STAGE/boss_last1/ring_seed_effect.c:
+	.text       start:0x000171F8 end:0x000178A0
+	.rodata     start:0x00000C70 end:0x00000C8C
+	.bss        start:0x000008B8 end:0x000008C0 align:8
+	.data start:0x000AD6F8 end:0x000AD718 align:8
+
+
+# request83: flutter lifecycle and radial emitter; exact code/RO; styles stay external.
+
+STAGE/boss_last1/flutter_particle.c:
+	.text       start:0x000178A0 end:0x00018158
+	.rodata     start:0x00000C90 end:0x00000CD8
+	.data       start:0x000AD718 end:0x000AD7C8 align:8
+
+
+
+
+STAGE/boss_last1/static_collision_tasks.c:
+	.text       start:0x00018158 end:0x0001844C
+	.rodata     start:0x00000CD8 end:0x00000CE0
+	.data       start:0x000AD7C8 end:0x000AD888
+
+STAGE/boss_last1/sine_particle.c:
+	.text       start:0x0001844C end:0x00018AB4
+	.rodata     start:0x00000CE0 end:0x00000D14
+	.data       start:0x000AD930 end:0x000AD9A0 align:8
+
+STAGE/boss_last1/drift_particle.c:
+	.text       start:0x00018AB4 end:0x00019284
+	.rodata     start:0x00000D18 end:0x00000D54
+	.data       start:0x000ADA88 end:0x000ADAF8 align:8
+
+STAGE/boss_last1/collision_marker.c:
+	.text       start:0x00019284 end:0x000193F4
+	.data       start:0x000ADAF8 end:0x000ADB58
+
+STAGE/boss_last1/snow_particle.c:
+	.text       start:0x000193F4 end:0x00019E0C
+	.rodata     start:0x00000D58 end:0x00000D98
+	.data       start:0x000ADC00 end:0x000ADCB0 align:8
+
+common/randomized_particle.c:
+	.text       start:0x00019E0C end:0x0001A230
+	.rodata     start:0x00000D98 end:0x00000DC4
+
+# request83: four-callback lifecycle and its typed texture/runtime globals.
+# Retail DATA has a 28-byte texture prefix followed immediately by runtime floats.
+# RO/BSS end alignment is implicit; no padding objects. W5 boss-full-tu-joins.
+boss_last1D/six_point_particle.c:
+	.text       start:0x0001A230 end:0x0001AA38
+	.rodata     start:0x00000DC8 end:0x00000DEC
+	.data       start:0x000ADDE8 end:0x000ADE20
+	.bss        start:0x000008C0 end:0x000008CC
+
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001AA38 end:0x0001ABF4
+	.rodata     start:0x00000DF0 end:0x00000E18
+
+common/expanding_effect.c:
+	.text       start:0x0001ABF4 end:0x0001AEF0
+	.rodata     start:0x00000E18 end:0x00000E38
+
+common/drifting_particle.c:
+	.text       start:0x0001AEF0 end:0x0001B2A0
+	.rodata     start:0x00000E38 end:0x00000E68
+
+STAGE/boss_last1/stage_message_files.c:
+	.text       start:0x0001B2A0 end:0x0001B444
+	.data start:0x000AE5E0 end:0x000AE5ED align:8
+
+
+boss_last1D/triple_spring.c:
+	.text       start:0x0001B444 end:0x0001B8E0
+	.rodata     start:0x00000E68 end:0x00000E84
+
+STAGE/boss_last1/dash_pad_cached_model.c:
+	.text       start:0x0001B8E0 end:0x0001BD68
+	.rodata     start:0x00000E88 end:0x00000EA4
+	.data       start:0x000AFEF0 end:0x000AFF30 align:8
+	.bss        start:0x000008D0 end:0x000008D4 align:8
+
+boss/common/mobile_land_repeat.c:
+	.text       start:0x0001BD68 end:0x0001BE04
+	.text       start:0x0001BE04 end:0x0001C288
+	.rodata     start:0x00000EA8 end:0x00000EC4
+
+
+
+STAGE/boss_last1/bunchin.c:
+	.text       start:0x0001C288 end:0x0001C484
+	.text       start:0x0001C484 end:0x0001D8E0
+	.rodata     start:0x00000EC8 end:0x00000F0C
+	.data       start:0x000B1F58 end:0x000B2018 align:8
+	.bss        start:0x000008D8 end:0x000008DC align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001D8E0 end:0x0001DC94
+	.rodata     start:0x00000F10 end:0x00000F30
+
+boss/biolizard/iron_container.c:
+	.text       start:0x0001DC94 end:0x0001E8AC
+	.rodata     start:0x00000F30 end:0x00000F78
+	.data       start:0x000B3760 end:0x000B3808 align:8
+	.bss        start:0x000008E0 end:0x000008E4 align:8
+
+STAGE/boss_last1/wood_container.c:
+	.text       start:0x0001E8AC end:0x0001F6F0
+	.rodata     start:0x00000F78 end:0x00000FCC
+	.bss        start:0x000008E8 end:0x000008EC align:8
+
+common/ring_placement.c:
+	.text       start:0x0001F6F0 end:0x00020040
+	.rodata     start:0x00000FD0 end:0x00000FE4
+
+common/placement_target.c:
+	.text       start:0x00020040 end:0x00020A64
+	.rodata     start:0x00000FE8 end:0x00001008
+
+
+
+boss/biolizard/particle_emitter_registry.c:
+	.text       start:0x00020A64 end:0x00021438
+	.rodata     start:0x00001008 end:0x00001038
+	.data       start:0x000B58A8 end:0x000B5924
+
+
+
+
+
+OBJECT/boss_last1D/assets/boss_last1_scene_sikake_texture.c:
+	.data       start:0x000BC008 end:0x000BD970 align:8
+
+
+OBJECT/boss_last1D/assets/upgrade_item_texture_list.c:
+	.data       start:0x000BFE30 end:0x000D5A20 align:8
+
+
+STAGE/boss_last1/emerald.c:
+	.text       start:0x00021438 end:0x00024248
+	.rodata     start:0x00001038 end:0x00001090
+	.data       start:0x000B5928 end:0x000B671D align:8
+	.bss        start:0x00000F38 end:0x00000F3C align:8
+
+
+
+STAGE/boss_last1/goal_ring_sorted_display.c:
+	.text       start:0x00024248 end:0x00025564
+	.rodata     start:0x00001090 end:0x000010E8
+	.bss        start:0x00000F40 end:0x00000F44 align:8
+	.data       start:0x000BBF28 end:0x000BC008 align:8
+
+STAGE/boss_last1/rotating_platform.c:
+	.text       start:0x00025564 end:0x000260D0
+	.rodata     start:0x000010E8 end:0x00001110
+	.data       start:0x000BD970 end:0x000BDA54
+	.bss        start:0x00000F48 end:0x00000F4C align:8
+
+STAGE/boss_last1/ground_item_controller.c:
+	.text       start:0x000260D0 end:0x00026FF8
+	.rodata     start:0x00001110 end:0x00001140
+	.data start:0x000BEA20 end:0x000BEA2B align:8
+
+common/item_growth_task/ground_item_controller.c:
+	.text       start:0x00026FF8 end:0x00027278
+	.rodata     start:0x00001140 end:0x00001148
+
+
+
+boss/biolizard/item_monitor_dispatch.c:
+	.text       start:0x00027278 end:0x00027DF4
+	.data       start:0x000BF4B0 end:0x000BF4D8
+	.rodata     start:0x00001148 end:0x00001180
+
+
+STAGE/boss_last1/floating_reward_with_grants.c:
+	.text       start:0x00027F20 end:0x00028BF0
+	.data       start:0x000BF4D8 end:0x000BFE30
+	.rodata     start:0x00001188 end:0x000011CC
+
+common/floating_reward.c:
+	.text       start:0x00027DF4 end:0x00027F20
+	.rodata     start:0x00001180 end:0x00001184
+
+
+
+STAGE/boss_last1/upgrade_item.c:
+	.text       start:0x00028BF0 end:0x0002AD40
+	.rodata     start:0x000011D0 end:0x00001240
+
+
+OBJECT/boss_last1D/assets/boss_last1_scene_vertex.c:
+	.data       start:0x000DA8E0 end:0x000DCD80 align:32
+
+STAGE/boss_last1/fragment_collapse.c:
+	.text       start:0x0002FBA4 end:0x00030670
+	.rodata     start:0x00001328 end:0x00001370
+	.bss        start:0x00000F70 end:0x00000F78 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x000306CC end:0x00032988
+	.rodata     start:0x00001370 end:0x00001408
+	.data       start:0x000DCD80 end:0x000DE600
+	.bss        start:0x00000F78 end:0x00000F88
+
+
+OBJECT/boss_last1D/assets/switch_movable_texture_list.c:
+	.data       start:0x000E22C0 end:0x000E5128 align:32
+
+
+OBJECT/boss_last1D/assets/opacity_chunk_signed_halfwords.c:
+	.data       start:0x000E7780 end:0x000E80C8
+
+OBJECT/boss_last1D/assets/phase_particle_fading_style.c:
+	.data       start:0x000EA878 end:0x000EAA00 align:8
+
+OBJECT/boss_last1D/assets/ginja_and_particle_settings.c:
+	.data       start:0x000EAA00 end:0x000EB9A8
+
+OBJECT/boss_last1D/assets/spring_player_platform_texture.c:
+	.data       start:0x000EBA00 end:0x000ED608 align:32
+
+common/switch_movable.c:
+	.text       start:0x000345EC end:0x00036090
+	.rodata     start:0x000014A0 end:0x00001530
+
+common/object_kind_shadow.c:
+	.text       start:0x0003629C end:0x00036518
+	.rodata     start:0x00001530 end:0x0000154C
+
+boss/common/movable_task_lifecycle.c:
+	.text       start:0x00036518 end:0x00036864
+	.data       start:0x000E5240 end:0x000E5420 align:8
+
+
+
+
+
+
+
+STAGE/boss_last1/savepoint.c:
+	.text       start:0x00036864 end:0x000378F4
+	.rodata     start:0x00001550 end:0x00001584
+	.data       start:0x000E7730 end:0x000E777C
+	.bss        start:0x00000F88 end:0x00000F90 align:8
+
+common/opacity_chunk_task/opacity_chunk.c:
+	.text       start:0x000378F4 end:0x00037B24
+	.rodata     start:0x00001588 end:0x0000158C
+
+
+boss_last1D/soap_switch.c:
+	.text       start:0x00037B24 end:0x00037D10
+
+
+OBJECT/o_spring.c:
+	.text       start:0x00037D10 end:0x00038E34
+	.rodata     start:0x00001590 end:0x000015EC
+	.bss        start:0x00000F90 end:0x00000F94
+
+common/phase_particle.c:
+	.text       start:0x00038E34 end:0x0003A188
+	.rodata     start:0x000015F0 end:0x0000164C
+
+boss/biolizard/bouncing_switch_dispatch.c:
+	.text       start:0x0003A188 end:0x0003A200 align:4
+
+
+STAGE/boss_last1/bouncing_switch.c:
+	.text       start:0x0003A200 end:0x0003B544
+	.rodata     start:0x00001650 end:0x000016D0
+	.data start:0x000EB9A8 end:0x000EB9F4 align:8
+
+
+common/switch_state_utilities.c:
+	.text       start:0x0003B544 end:0x0003B7AC
+
+STAGE/boss_last1/spring_player_platform.c:
+	.text       start:0x0003B7AC end:0x0003CCF4
+	.rodata     start:0x000016D0 end:0x00001730
+	.data       start:0x000ED6A8 end:0x000ED6EC
+	.bss        start:0x00000F98 end:0x00000F9C align:8
+
+OBJECT/boss_last1D/assets/boss_last1_scene_vertices.c:
+	.data       start:0x000ED6F0 end:0x000EDA40
+
+
+STAGE/boss_last1/attachment_projectile.c:
+	.data       start:0x000EEB50 end:0x000EF968 align:8
+	.bss        start:0x00000FA8 end:0x00000FAC align:8
+	.text       start:0x0003EE84 end:0x0003FE24
+	.rodata     start:0x000017F8 end:0x00001850
+
+
+OBJECT/boss_last1D/assets/boss_last1_bombfire.c:
+	.data       start:0x000F02A8 end:0x000F21D0 align:8
+
+
+common/chunk_prop.c:
+	.text       start:0x0003CCF4 end:0x0003CE54
+	.rodata     start:0x00001730 end:0x00001734
+
+common/streak.c:
+	.text       start:0x0003CE54 end:0x0003D408
+	.rodata     start:0x00001738 end:0x00001760
+
+
+STAGE/boss_last1/enemy_bomb.c:
+	.data       start:0x000EDC60 end:0x000EEB50
+	.text       start:0x0003D408 end:0x0003EE84
+	.rodata     start:0x00001760 end:0x000017F4
+	.bss        start:0x00000FA0 end:0x00000FA4 align:8
+
+
+
+
+
+STAGE/boss_last1/shrinking_sprite_with_texture_task.c:
+	.text       start:0x0003FE24 end:0x00040394
+	.rodata     start:0x00001850 end:0x00001890
+	.bss        start:0x00000FB0 end:0x00000FB4 align:8
+
+STAGE/boss_last1/enemy_bullet.c:
+	.text       start:0x00040394 end:0x000410FC
+	.rodata     start:0x00001890 end:0x000018D4
+	.data start:0x000EF968 end:0x000EFCD4 align:8
+	.bss        start:0x00000FB8 end:0x00000FBC align:8
+
+STAGE/boss_last1/enemy_laser.c:
+	.text       start:0x000410FC end:0x00041C6C
+	.rodata     start:0x000018D8 end:0x00001910
+	.bss        start:0x00000FC0 end:0x00000FC4 align:8
+
+
+
+STAGE/boss_last1/fade_sprite.c:
+	.text       start:0x00041C6C end:0x000423D8
+	.rodata     start:0x00001910 end:0x000019A4
+	.bss        start:0x00000FC8 end:0x00002FD4 align:8
+
+STAGE/shared/timed_burst_with_spawn.c:
+	.text       start:0x000423D8 end:0x0004381C
+	.rodata     start:0x000019A8 end:0x00001A64
+	.data       start:0x000F21D0 end:0x000F21F8
+	.text       start:0x0004381C end:0x00043948
+
+
+
+
+
+
+
+
+
+
+
+boss/biolizard/textured_ground_enemy.c:
+	.data       start:0x000FBF88 end:0x00101654 align:8
+	.text       start:0x00045E90 end:0x00047F6C
+	.rodata     start:0x00001B08 end:0x00001BD8
+	.bss        start:0x00002FF8 end:0x00003000 align:8
+
+OBJECT/boss_last1D/assets/boss_last1_scene.c:
+	.data       start:0x00101658 end:0x001111D8 align:8
+
+boss_last1D/assets/enemy_ai_texture_name.c:
+	.data       start:0x001111D8 end:0x001111E0
+
+
+STAGE/boss_last1/ai_enemy.c:
+	.text       start:0x00047F6C end:0x0004AA18
+	.rodata     start:0x00001BD8 end:0x00001CB0
+	.data start:0x001111E0 end:0x00111240 align:8
+	.bss        start:0x00003000 end:0x00003038 align:8
+
+
+
+
+
+
+
+
+
+STAGE/boss_last1/golem_child.c:
+	.data       start:0x00111240 end:0x00117818
+	.bss        start:0x00003038 end:0x00003040 align:8
+	.text       start:0x0004AA18 end:0x0004D718
+	.rodata     start:0x00001CB0 end:0x00001D60
+
+
+
+
+
+
+
+
+
+OBJECT/boss_last1D/assets/boss_last1_boss_hud_texture.c:
+	.data start:0x00129248 end:0x001293B0 align:8
+
+STAGE/boss_last1/boss_gauge_config.c:
+	.text       start:0x00055084 end:0x000559E8
+	.rodata     start:0x00001F68 end:0x00001FD0
+	.data       start:0x001293B0 end:0x001293E0 align:8
+
+boss/biolizard/vector_add_adapter.c:
+	.text       start:0x000559E8 end:0x00055A18
+
+boss/biolizard/omochao_hint_spawn.c:
+	.text       start:0x00055A18 end:0x00055AD4
+	.rodata     start:0x00001FD0 end:0x00001FD8
+
+STAGE/boss_last1/boss_title.c:
+	.text       start:0x00055AD4 end:0x000571DC
+	.rodata     start:0x00001FD8 end:0x000020C4
+	.bss        start:0x00003058 end:0x00003060 align:8
+	.data start:0x001293E0 end:0x001293EE align:8
+
+boss_last1D/stage_services.c:
+	.text       start:0x0002AD40 end:0x0002B464
+
+# Parent-owned collision lifecycle.
+STAGE/boss_last1/switch_movable.c:
+	.text        start:0x00036090 end:0x0003629C
+	.data       start:0x000E51E0 end:0x000E5240
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00030670 end:0x000306CC
+
+boss/biolizard/boss_auxiliary_setup.c:
+	.text       start:0x00054E98 end:0x00054F78 align:4
+	.text       start:0x00054F78 end:0x00055084 align:4
+
+
+
+boss_last1D/assets/sikake_01_15_models.c:
+	.data start:0x000B2018 end:0x000B2AD0 align:8
+
+
+boss_last1D/assets/savepoint_models.c:
+	.data start:0x000E5420 end:0x000E7730 align:8
+
+boss_last1D/assets/bunchin_models.c:
+	.data start:0x000B0C80 end:0x000B1F58 align:32
+
+boss_last1D/assets/trajectory_launcher_models.c:
+	.data start:0x000E0DA0 end:0x000E21D0 align:32
+
+boss_last1D/assets/ground_enemy_variant_one.c:
+	.data start:0x000FA620 end:0x000FBF88 align:8
+
+
+stg17D/assets/placement_registry_with_trigger_state.c:
+	.bss        start:0x000008F0 end:0x00000F38 align:8
+
+
+
+
+
+
+
+
+boss_last1D/assets/big_splash_resources.c:
+	.data       start:0x000ABCD0 end:0x000ACAE9
+
+boss_last1D/assets/bombfire_model.c:
+	.data start:0x000ACAF0 end:0x000ACF24 align:8
+
+
+
+
+
+
+
+
+boss_last1D/assets/proximity_reward_base_models.c:
+	.data       start:0x000BDA60 end:0x000BEA20 align:32
+
+
+
+boss_last1D/assets/chunk_model_group.c:
+	.data       start:0x000EDA40 end:0x000EDC5F align:8
+
+
+
+
+
+boss_last1D/assets/enemy_shot_meshes.c:
+	.data       start:0x000EFCD8 end:0x000F01C8 align:8
+
+
+
+
+
+boss_last1D/assets/bubble_ripple_model.c:
+	.data start:0x000ADEB8 end:0x000AE57E align:8
+
+boss_last1D/assets/arena_lighting_and_center.c:
+	.data       start:0x000AB9A8 end:0x000ABCB2 align:8
+
+
+
+boss_last1D/assets/motion_chunk_root.c:
+	.data start:0x000DE8E8 end:0x000E0DA0 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+boss_last1D/assets/big_splash_state.c:
+	.bss        start:0x000008A8 end:0x000008AC align:8
+
+
+
+
+
+
+
+
+
+boss_last1D/assets/opacity_texture_registry.c:
+	.data start:0x000E80C8 end:0x000E80D0 align:8
+
+
+STAGE/boss_last1/enemy_shouko.c:
+	.data       start:0x00117818 end:0x0011B390 align:8
+	.text       start:0x0004D718 end:0x0004FD88
+	.rodata     start:0x00001D60 end:0x00001DF0
+
+
+
+
+
+
+
+boss_last1D/assets/timed_burst_texture_names.c:
+	.data start:0x000F21F8 end:0x000F220B align:8
+
+
+
+
+
+
+
+boss_last1D/assets/omochao_task_name.c:
+	.data start:0x000DA560 end:0x000DA587 align:8
+
+
+
+boss_last1D/assets/object_fog_state.c:
+	.bss        start:0x000008A0 end:0x000008A4 align:8
+
+
+
+
+boss_last1D/assets/item_growth_state.c:
+	.bss        start:0x00000F50 end:0x00000F54 align:8
+
+boss_last1D/assets/upgrade_item_effect_state.c:
+	.bss        start:0x00000F58 end:0x00000F60 align:8
+
+boss_last1D/assets/omochao_actor_state.c:
+	.bss        start:0x00000F60 end:0x00000F70 align:8

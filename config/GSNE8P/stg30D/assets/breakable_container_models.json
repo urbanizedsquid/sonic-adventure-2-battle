@@ -1,0 +1,79 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_wood_container_chunk_model_polygon_commands!.data:0xc4f60",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_lbl_30_data_C4F60"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_vertex_commands_01!.data:0xc500c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_final_rush_breakable_container_models_vertex_commands_01"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_points!.data:0xc50f0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_breakable_container_models_points"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_vectors!.data:0xc5150",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_final_rush_breakable_container_models_vectors"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_texcoords!.data:0xc51b0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_final_rush_breakable_container_models_texcoords"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_ginja_materials_01!.data:0xc5240",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_breakable_container_models_ginja_materials_01"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_ginja_materials_02!.data:0xc5290",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_breakable_container_models_ginja_materials_02"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_byte_stream_01!.data:0xc52a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_final_rush_breakable_container_models_byte_stream_01"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_byte_stream_02!.data:0xc52c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_breakable_container_models_byte_stream_02"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_model_01_polygon_commands!.data:0xc5378",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_final_rush_breakable_container_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_vertex_commands_02!.data:0xc5528",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_final_rush_breakable_container_models_vertex_commands_02"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_model_02_polygon_commands!.data:0xc57d0",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_final_rush_breakable_container_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_vertex_commands_03!.data:0xc58d8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_final_rush_breakable_container_models_vertex_commands_03"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_model_03_polygon_commands!.data:0xc5a90",
+      "format": "asset:Sint16:198",
+      "name": "ASSET_final_rush_breakable_container_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "final_rush_breakable_container_models_vertex_commands_04!.data:0xc5c1c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_final_rush_breakable_container_models_vertex_commands_04"
+    }
+  ]
+}

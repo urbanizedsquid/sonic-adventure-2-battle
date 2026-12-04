@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_upgrade_item_model_upgrade_uv_program!.data:0x69a50",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_cosmic_wall_upgrade_item_model_upgrade_uv_program"
+    },
+    {
+      "symbol": "cosmic_wall_upgrade_item_chunk_model_01_polygons!.data:0x688ac",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_lbl_43_data_688AC"
+    },
+    {
+      "symbol": "cosmic_wall_upgrade_item_model_vertex_commands!.data:0x68ddc",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_cosmic_wall_upgrade_item_model_vertex_commands"
+    },
+    {
+      "symbol": "cosmic_wall_upgrade_item_chunk_model_02_polygons!.data:0x695a4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_43_data_695A4"
+    },
+    {
+      "symbol": "cosmic_wall_upgrade_geometry_vertex_commands_01!.data:0x695d8",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cosmic_wall_upgrade_geometry_vertex_commands_01"
+    },
+    {
+      "symbol": "cosmic_wall_upgrade_item_chunk_model_03_polygons!.data:0x69680",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_lbl_43_data_69680"
+    },
+    {
+      "symbol": "cosmic_wall_upgrade_geometry_vertex_commands_02!.data:0x6975c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_cosmic_wall_upgrade_geometry_vertex_commands_02"
+    }
+  ]
+}

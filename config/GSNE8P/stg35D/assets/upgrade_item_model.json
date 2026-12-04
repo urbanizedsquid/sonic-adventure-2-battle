@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_upgrade_item_model_upgrade_item_uv_program!.data:0x96e90",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A32_R_s16_s16_E_E",
+      "name": "ASSET_cannons_core_eggman_upgrade_item_model_upgrade_item_uv_program"
+    },
+    {
+      "symbol": "cannons_core_eggman_upgrade_item_chunk_model_01_polygons!.data:0x95cec",
+      "format": "asset:Sint16:664",
+      "name": "ASSET_lbl_35_data_95CEC"
+    },
+    {
+      "symbol": "cannons_core_eggman_upgrade_item_model_vertex_commands!.data:0x9621c",
+      "format": "asset:CnkNormalStream80",
+      "name": "ASSET_cannons_core_eggman_upgrade_item_model_vertex_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_upgrade_item_chunk_model_02_polygons!.data:0x969e4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_lbl_35_data_969E4"
+    },
+    {
+      "symbol": "cannons_core_eggman_sikake_23_24_models_vertex_commands_01!.data:0x96a18",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_cannons_core_eggman_sikake_23_24_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_upgrade_item_chunk_model_03_polygons!.data:0x96ac0",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_lbl_35_data_96AC0"
+    },
+    {
+      "symbol": "cannons_core_eggman_sikake_23_24_models_vertex_commands_02!.data:0x96b9c",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_cannons_core_eggman_sikake_23_24_models_vertex_commands_02"
+    }
+  ]
+}

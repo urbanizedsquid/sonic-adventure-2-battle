@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_ginja_sikake_01_15_models_collision_shapes!.data:0x6a31c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_sky_rail_ginja_sikake_01_15_models_collision_shapes"
+    },
+    {
+      "symbol": "sky_rail_update_triple_spring_float_0_95!.data:0x6a354",
+      "format": "asset:f32",
+      "name": "ASSET_sky_rail_update_triple_spring_float_0_95"
+    },
+    {
+      "symbol": "sky_rail_update_triple_spring_float_one!.data:0x6a350",
+      "format": "asset:f32",
+      "name": "ASSET_sky_rail_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "sky_rail_update_triple_spring_float_quarter!.data:0x6a34c",
+      "format": "asset:f32",
+      "name": "ASSET_sky_rail_update_triple_spring_float_quarter"
+    }
+  ]
+}

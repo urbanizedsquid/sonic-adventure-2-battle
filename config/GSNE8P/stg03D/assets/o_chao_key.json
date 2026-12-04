@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_o_chao_key_parameters!.rodata:0xae8",
+      "format": "asset:float:2",
+      "name": "ASSET_green_forest_o_chao_key_parameters"
+    }
+  ]
+}

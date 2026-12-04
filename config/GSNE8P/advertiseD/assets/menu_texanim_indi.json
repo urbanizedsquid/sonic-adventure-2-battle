@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "AdEmblemMiniTextureName!.data:0x7ff0",
+      "format": "asset:u8:29",
+      "name": "ASSET_AdEmblemMiniTextureName"
+    },
+    {
+      "symbol": "FileselectSuujiTextureName!.data:0x8010",
+      "format": "asset:u8:29",
+      "name": "ASSET_FileselectSuujiTextureName"
+    },
+    {
+      "symbol": "advertise_menu_texanim_indices_advsharedata_name!.data:0x7fe0",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_menu_texanim_indices_advsharedata_name"
+    },
+    {
+      "symbol": "advertise_menu_texanim_indices_advsharedataexec_name!.data:0x7fcc",
+      "format": "asset:u8:17",
+      "name": "ASSET_advertise_menu_texanim_indices_advsharedataexec_name"
+    },
+    {
+      "symbol": "advertise_menu_texanim_indices_int_value!.data:0x7fc8",
+      "format": "asset:Fields_R_s32_E",
+      "name": "ASSET_advertise_menu_texanim_indices_int_value"
+    },
+    {
+      "symbol": "advertise_menu_texanim_indices_texture_animation_values!.data:0x77a8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:104",
+      "name": "ASSET_advertise_menu_texanim_indices_texture_animation_values"
+    }
+  ]
+}

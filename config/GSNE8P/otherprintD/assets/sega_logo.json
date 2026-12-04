@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "BetaSegalogoLTextureName!.data:0x38",
+      "format": "asset:u8:29",
+      "name": "ASSET_BetaSegalogoLTextureName"
+    },
+    {
+      "symbol": "BetaSegalogoUsLTextureName!.data:0x58",
+      "format": "asset:u8:29",
+      "name": "ASSET_BetaSegalogoUsLTextureName"
+    },
+    {
+      "symbol": "BetaTeamlogoLTextureName!.data:0x78",
+      "format": "asset:u8:29",
+      "name": "ASSET_BetaTeamlogoLTextureName"
+    },
+    {
+      "symbol": "TentoAlert00TextureName!.data:0x98",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert00TextureName"
+    },
+    {
+      "symbol": "TentoAlert01TextureName!.data:0xb8",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert01TextureName"
+    },
+    {
+      "symbol": "TentoAlert02TextureName!.data:0xd8",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert02TextureName"
+    },
+    {
+      "symbol": "TentoAlert03TextureName!.data:0xf8",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert03TextureName"
+    },
+    {
+      "symbol": "TentoAlert04TextureName!.data:0x118",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert04TextureName"
+    },
+    {
+      "symbol": "TentoAlert05TextureName!.data:0x138",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert05TextureName"
+    },
+    {
+      "symbol": "TentoAlert06TextureName!.data:0x158",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert06TextureName"
+    },
+    {
+      "symbol": "TentoAlert07TextureName!.data:0x178",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoAlert07TextureName"
+    },
+    {
+      "symbol": "TitleLicensedTextureName!.data:0x198",
+      "format": "asset:u8:29",
+      "name": "ASSET_TitleLicensedTextureName"
+    },
+    {
+      "symbol": "segaLogoArchiveName!.data:0x368",
+      "format": "asset:u8:9",
+      "name": "ASSET_segaLogoArchiveName"
+    },
+    {
+      "symbol": "segaLogoSpriteFrames!.data:0x250",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:4",
+      "name": "ASSET_segaLogoSpriteFrames"
+    },
+    {
+      "symbol": "segaLogoTaskName!.data:0x374",
+      "format": "asset:u8:13",
+      "name": "ASSET_segaLogoTaskName"
+    },
+    {
+      "symbol": "staffRollArchiveName!.data:0x384",
+      "format": "asset:u8:10",
+      "name": "ASSET_staffRollArchiveName"
+    }
+  ]
+}

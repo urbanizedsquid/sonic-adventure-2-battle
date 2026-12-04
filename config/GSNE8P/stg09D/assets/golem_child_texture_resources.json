@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_golem_child_texture_resources_signed_halfwords_2!.data:0xc4340",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_prison_lane_golem_child_texture_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "prison_lane_golem_child_texture_resources_signed_halfwords_1!.data:0xc40cc",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_prison_lane_golem_child_texture_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "prison_lane_golem_child_texture_resources_vertex_list!.data:0xc41cc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_prison_lane_golem_child_texture_resources_vertex_list"
+    }
+  ]
+}

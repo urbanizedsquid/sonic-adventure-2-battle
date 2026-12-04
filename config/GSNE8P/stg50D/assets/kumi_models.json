@@ -1,0 +1,229 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xa9ab8",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xaa3dc",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xa8b98",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xa92c0",
+      "format": "asset:Sint16:171",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xa95f4",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_1!.data:0xaa710",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_10!.data:0xadde0",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_11!.data:0xae2a4",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_12!.data:0xaee30",
+      "format": "asset:Sint16:167",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_12"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_13!.data:0xaf174",
+      "format": "asset:Sint16:649",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_13"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_2!.data:0xaae38",
+      "format": "asset:Sint16:457",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_3!.data:0xab6f0",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_4!.data:0xabb58",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_5!.data:0xac01c",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_6!.data:0xac940",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_7!.data:0xacd98",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_8!.data:0xad4c0",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_kumi_models_signed_halfwords_9!.data:0xadbf0",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_shared_kumi_models_signed_halfwords_9"
+    },
+    {
+      "symbol": "shared_kumi_models_angle_keys_1!.data:0xaa604",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kumi_models_angle_keys_1"
+    },
+    {
+      "symbol": "shared_kumi_models_angle_keys_2!.data:0xacb68",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kumi_models_angle_keys_2"
+    },
+    {
+      "symbol": "shared_kumi_models_angle_keys_3!.data:0xaed24",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_kumi_models_angle_keys_3"
+    },
+    {
+      "symbol": "shared_kumi_models_float_keys_1!.data:0xaa634",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_models_float_keys_1"
+    },
+    {
+      "symbol": "shared_kumi_models_float_keys_2!.data:0xacb98",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_models_float_keys_2"
+    },
+    {
+      "symbol": "shared_kumi_models_float_keys_3!.data:0xacc44",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_kumi_models_float_keys_3"
+    },
+    {
+      "symbol": "shared_kumi_models_float_keys_4!.data:0xacc94",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_kumi_models_float_keys_4"
+    },
+    {
+      "symbol": "shared_kumi_models_float_keys_5!.data:0xaed54",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_models_float_keys_5"
+    },
+    {
+      "symbol": "shared_kumi_models_float_keys_6!.data:0xafeac",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_kumi_models_float_keys_6"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_11!.data:0xac9fc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_kumi_models_vertex_commands_11"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_14!.data:0xadcac",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_kumi_models_vertex_commands_14"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_5!.data:0xaa498",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_kumi_models_vertex_commands_5"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_1!.data:0xa8e74",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_kumi_models_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_10!.data:0xac44c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_shared_kumi_models_vertex_commands_10"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_12!.data:0xad074",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_kumi_models_vertex_commands_12"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_13!.data:0xad7e4",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_kumi_models_vertex_commands_13"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_15!.data:0xae008",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_kumi_models_vertex_commands_15"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_16!.data:0xae750",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_shared_kumi_models_vertex_commands_16"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_17!.data:0xaef80",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_kumi_models_vertex_commands_17"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_18!.data:0xaf688",
+      "format": "asset:CnkNormalStream83",
+      "name": "ASSET_shared_kumi_models_vertex_commands_18"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_2!.data:0xa9418",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_shared_kumi_models_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_3!.data:0xa981c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_kumi_models_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_4!.data:0xa9ee8",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_shared_kumi_models_vertex_commands_4"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_6!.data:0xaa9ec",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_kumi_models_vertex_commands_6"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_7!.data:0xab1cc",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_shared_kumi_models_vertex_commands_7"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_8!.data:0xab8a4",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_shared_kumi_models_vertex_commands_8"
+    },
+    {
+      "symbol": "shared_kumi_models_vertex_commands_9!.data:0xabd80",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_kumi_models_vertex_commands_9"
+    }
+  ]
+}

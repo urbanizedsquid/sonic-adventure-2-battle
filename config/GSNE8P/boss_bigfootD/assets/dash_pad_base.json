@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_dash_pad_base_models_uv_program!.data:0x4841c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A10_R_s16_s16_E_E_E",
+      "name": "ASSET_big_foot_dash_pad_base_models_uv_program"
+    },
+    {
+      "symbol": "big_foot_dash_pad_base_models_signed_halfwords_1!.data:0x47c9c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_big_foot_dash_pad_base_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "big_foot_dash_pad_base_models_signed_halfwords_2!.data:0x482b0",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_big_foot_dash_pad_base_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "big_foot_dash_pad_base_models_vertex_list_1!.data:0x47f38",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_big_foot_dash_pad_base_models_vertex_list_1"
+    },
+    {
+      "symbol": "big_foot_dash_pad_base_models_vertex_list_2!.data:0x48308",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_big_foot_dash_pad_base_models_vertex_list_2"
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_basic_model_bank_background_uv_program_one_strip!.data:0x50b04",
+      "format": "asset:Fields_R_s16_s16_A1_R_s16_s16_A6_A2_s16_E_E",
+      "name": "ASSET_cosmic_wall_basic_model_bank_background_uv_program_one_strip"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_background_uv_program_two_strips!.data:0x50b48",
+      "format": "asset:Fields_R_s16_s16_A2_R_s16_s16_A6_A2_s16_E_E",
+      "name": "ASSET_cosmic_wall_basic_model_bank_background_uv_program_two_strips"
+    },
+    {
+      "symbol": "cosmicwall_background_float_value!.data:0x50c58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_50C58"
+    },
+    {
+      "symbol": "cosmicwall_background_float_value_2!.data:0x50c5c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_50C5C"
+    },
+    {
+      "symbol": "cosmicwall_background_float_value_3!.data:0x50c70",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_50C70"
+    },
+    {
+      "symbol": "cosmicwall_background_float_value_4!.data:0x50c74",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_50C74"
+    },
+    {
+      "symbol": "cosmicwall_background_float_value_5!.data:0x50c78",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_50C78"
+    },
+    {
+      "symbol": "cosmic_wall_draw_background_scale_xyz!.data:0x50c7c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_43_data_50C7C"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_land_palette_row_values!.data:0x50a08",
+      "format": "asset:Fields_R_u32_u32_E:14",
+      "name": "ASSET_cosmic_wall_basic_model_bank_land_palette_row_values"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_lighting_values!.data:0x509b0",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_cosmic_wall_basic_model_bank_lighting_values"
+    },
+    {
+      "symbol": "cosmicwall_background_word_values!.data:0x50c50",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_43_data_50C50"
+    },
+    {
+      "symbol": "cosmicwall_background_word_values_2!.data:0x50c54",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_43_data_50C54"
+    },
+    {
+      "symbol": "cosmicwall_background_word_values_3!.data:0x50c60",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_43_data_50C60"
+    },
+    {
+      "symbol": "cosmicwall_background_word_values_4!.data:0x50c64",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_43_data_50C64"
+    },
+    {
+      "symbol": "cosmicwall_background_word_values_5!.data:0x50c68",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_43_data_50C68"
+    },
+    {
+      "symbol": "cosmicwall_background_word_values_6!.data:0x50c6c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_43_data_50C6C"
+    },
+    {
+      "symbol": "cosmic_wall_bg_exec_blend_start_color!.data:0x50c48",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_43_data_50C48"
+    },
+    {
+      "symbol": "cosmic_wall_bg_exec_blend_end_color!.data:0x50c4c",
+      "format": "asset:u32",
+      "name": "ASSET_lbl_43_data_50C4C"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_positions_01!.data:0x50a78",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_cosmic_wall_basic_model_bank_positions_01"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_positions_02!.data:0x50a84",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_cosmic_wall_basic_model_bank_positions_02"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_01!.data:0x4f7d8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_01_model_mesh_sets_polygon_indices!.data:0x4f7ec",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_cosmic_wall_basic_model_bank_01_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_01!.data:0x4f818",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_01!.data:0x4f878",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_02!.data:0x4f938",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_02_model_mesh_sets_polygon_indices!.data:0x4f94c",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_cosmic_wall_basic_model_bank_02_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_02!.data:0x4f978",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_02!.data:0x4f9d8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_02"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_03!.data:0x4fa98",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_03_model_mesh_sets_polygon_indices!.data:0x4faac",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_03_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_03!.data:0x4fad0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_03"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_03!.data:0x4fb00",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_03"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_04!.data:0x4fb90",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_04"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_04_model_mesh_sets_polygon_indices!.data:0x4fba4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_04_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_04!.data:0x4fbc8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_04"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_04!.data:0x4fbf8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_04"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_05!.data:0x4fc88",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_05"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_05_model_mesh_sets_polygon_indices!.data:0x4fc9c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_05_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_05!.data:0x4fcc0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_05"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_05!.data:0x4fcf0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_05"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_06!.data:0x4fd80",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_06"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_06_model_mesh_sets_polygon_indices!.data:0x4fd94",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_06_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_06!.data:0x4fdb8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_06"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_06!.data:0x4fde8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_06"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_07!.data:0x4fe78",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_07"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_07_model_mesh_sets_polygon_indices!.data:0x4fe8c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_07_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_07!.data:0x4feb0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_07"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_07!.data:0x4fee0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_07"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_08!.data:0x4ff70",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_08"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_08_model_mesh_sets_polygon_indices!.data:0x4ff84",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_08_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_08!.data:0x4ffa8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_08"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_08!.data:0x4ffd8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_08"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_09!.data:0x50068",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_09"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_09_model_mesh_sets_polygon_indices!.data:0x5007c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_09_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_09!.data:0x500a0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_09"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_09!.data:0x500d0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_09"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_10!.data:0x50160",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_10"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_10_model_mesh_sets_polygon_indices!.data:0x50174",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_10_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_10!.data:0x50198",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_10"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_10!.data:0x501c8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_10"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_11!.data:0x50258",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_11"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_11_model_mesh_sets_polygon_indices!.data:0x5026c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_11_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_11!.data:0x50290",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_11"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_11!.data:0x502c0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_11"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_12!.data:0x50350",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_12"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_12_model_mesh_sets_polygon_indices!.data:0x50364",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_12_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_12!.data:0x50388",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_12"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_12!.data:0x503b8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_12"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_13!.data:0x50448",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_13"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_13_model_mesh_sets_polygon_indices!.data:0x5045c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_13_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_13!.data:0x50480",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_13"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_13!.data:0x504b0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_13"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_14!.data:0x50540",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_14"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_14_model_mesh_sets_polygon_indices!.data:0x50554",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_14_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_14!.data:0x50578",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_14"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_14!.data:0x505a8",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_14"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_15!.data:0x50638",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_15"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_15_model_mesh_sets_polygon_indices!.data:0x5064c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_15_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_15!.data:0x50670",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_15"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_15!.data:0x506a0",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_15"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_16!.data:0x50730",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_16"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_16_model_mesh_sets_polygon_indices!.data:0x50744",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_16_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_16!.data:0x50768",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_16"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_16!.data:0x50798",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_16"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_ninja_materials_17!.data:0x50828",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_basic_model_bank_ninja_materials_17"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_17_model_mesh_sets_polygon_indices!.data:0x5083c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_cosmic_wall_basic_model_bank_17_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_points_17!.data:0x50860",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_points_17"
+    },
+    {
+      "symbol": "cosmic_wall_basic_model_bank_vectors_17!.data:0x50890",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cosmic_wall_basic_model_bank_vectors_17"
+    }
+  ]
+}

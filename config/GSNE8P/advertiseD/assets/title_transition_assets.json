@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "Sa2bJpLogoaTextureName!.data:0x5f20",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bJpLogoaTextureName"
+    },
+    {
+      "symbol": "Sa2bTitleEffect1TextureName!.data:0x6000",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitleEffect1TextureName"
+    },
+    {
+      "symbol": "Sa2bTitleEffect2TextureName!.data:0x6020",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitleEffect2TextureName"
+    },
+    {
+      "symbol": "Sa2bTitleEffect3TextureName!.data:0x6040",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitleEffect3TextureName"
+    },
+    {
+      "symbol": "Sa2bTitlebackATextureName!.data:0x5f40",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitlebackATextureName"
+    },
+    {
+      "symbol": "Sa2bTitlebackBTextureName!.data:0x5f60",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitlebackBTextureName"
+    },
+    {
+      "symbol": "Sa2bTitlebackCTextureName!.data:0x5f80",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitlebackCTextureName"
+    },
+    {
+      "symbol": "Sa2bTitlebackDTextureName!.data:0x5fa0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitlebackDTextureName"
+    },
+    {
+      "symbol": "Sa2bTitlebackETextureName!.data:0x5fc0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitlebackETextureName"
+    },
+    {
+      "symbol": "Sa2bTitlebackFTextureName!.data:0x5fe0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Sa2bTitlebackFTextureName"
+    },
+    {
+      "symbol": "advertise_title_transition_alphatitle_e_name!.data:0x5ec4",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_title_transition_alphatitle_e_name"
+    },
+    {
+      "symbol": "advertise_title_transition_alphatitle_name!.data:0x5ed4",
+      "format": "asset:u8:11",
+      "name": "ASSET_advertise_title_transition_alphatitle_name"
+    },
+    {
+      "symbol": "advertise_title_transition_alphatitleexec_name!.data:0x5eb4",
+      "format": "asset:u8:15",
+      "name": "ASSET_advertise_title_transition_alphatitleexec_name"
+    },
+    {
+      "symbol": "advertise_title_transition_icon_placement16_values_01!.data:0x655c",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_s32_E:5",
+      "name": "ASSET_advertise_title_transition_icon_placement16_values_01"
+    },
+    {
+      "symbol": "advertise_title_transition_icon_placement16_values_02!.data:0x65ac",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_s32_E:4",
+      "name": "ASSET_advertise_title_transition_icon_placement16_values_02"
+    },
+    {
+      "symbol": "advertise_title_transition_icon_placement16_values_03!.data:0x65ec",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_s32_E:3",
+      "name": "ASSET_advertise_title_transition_icon_placement16_values_03"
+    },
+    {
+      "symbol": "advertise_title_transition_icon_placement16_values_04!.data:0x661c",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_s32_E:4",
+      "name": "ASSET_advertise_title_transition_icon_placement16_values_04"
+    },
+    {
+      "symbol": "advertise_title_transition_texture_animation_values!.data:0x60f8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:12",
+      "name": "ASSET_advertise_title_transition_texture_animation_values"
+    },
+    {
+      "symbol": "advertise_title_transition_texture_names_texture_name!.data:0x5ee0",
+      "format": "asset:u8:29",
+      "name": "ASSET_advertise_title_transition_texture_names_texture_name"
+    },
+    {
+      "symbol": "advertise_title_transition_texture_names_texture_name_01!.data:0x5f00",
+      "format": "asset:u8:29",
+      "name": "ASSET_advertise_title_transition_texture_names_texture_name_01"
+    },
+    {
+      "symbol": "advertise_title_transition_transition_parameters164!.data:0x5df0",
+      "format": "asset:Fields_R_A5_R_f32_f32_f32_E_A6_R_f32_f32_f32_E_A2_R_f32_f32_f32_E_s32_f32_E",
+      "name": "ASSET_advertise_title_transition_transition_parameters164"
+    },
+    {
+      "symbol": "advertise_title_transition_transition_state24!.data:0x5e94",
+      "format": "asset:Fields_R_f32_s32_s32_s32_f32_f32_E",
+      "name": "ASSET_advertise_title_transition_transition_state24"
+    },
+    {
+      "symbol": "advertise_title_transition_parameters!.data:0x5eac",
+      "format": "asset:float:2",
+      "name": "ASSET_advertise_title_transition_parameters"
+    }
+  ]
+}

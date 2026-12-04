@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_01!.rodata:0x60",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_01"
+    },
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_02!.rodata:0x64",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_02"
+    },
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_03!.rodata:0x68",
+      "format": "asset:float:2",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_03"
+    },
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_04!.rodata:0x70",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_04"
+    },
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_05!.rodata:0x74",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_05"
+    },
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_06!.rodata:0x78",
+      "format": "asset:float:2",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_06"
+    }
+  ]
+}

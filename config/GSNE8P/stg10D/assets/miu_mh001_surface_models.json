@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_collision_shapes!.data:0x8b924",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_collision_shapes"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_1_components!.data:0x8afc4",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_2_components!.data:0x8b0e4",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_3_components!.data:0x8b144",
+      "format": "asset:NJS_TEX:27",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_materials!.data:0x8b1f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_display_list!.data:0x8b240",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_1_components!.data:0x8b2e8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_2_components!.data:0x8b390",
+      "format": "asset:Uint32:14",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_3_components!.data:0x8b3c8",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_materials!.data:0x8b448",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_display_list!.data:0x8b4a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_1_components!.data:0x8b528",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_2_components!.data:0x8b618",
+      "format": "asset:Uint32:20",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_3_components!.data:0x8b668",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_object_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_materials!.data:0x8b6f8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_display_list!.data:0x8b760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_miu_mh001_surface_models_geometry_meshes_3_1_display_list"
+    }
+  ]
+}

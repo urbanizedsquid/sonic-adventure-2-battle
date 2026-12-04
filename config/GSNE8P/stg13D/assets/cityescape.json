@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_cityescape_lights!.data:0x202228",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_city_escape_cityescape_lights"
+    }
+  ]
+}

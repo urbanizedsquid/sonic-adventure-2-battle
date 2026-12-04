@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "white_jungle_triple_spring_models_collision_shapes!.data:0x7809c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_white_jungle_triple_spring_models_collision_shapes"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_damping!.data:0x780d4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_4_data_780D4"
+    },
+    {
+      "symbol": "white_jungle_update_triple_spring_float_one!.data:0x780d0",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "white_jungle_update_triple_spring_float_quarter!.data:0x780cc",
+      "format": "asset:f32",
+      "name": "ASSET_white_jungle_update_triple_spring_float_quarter"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_materials_1!.data:0x77668",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_materials_1"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_materials_2!.data:0x776b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_materials_2"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_materials_3!.data:0x776c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_materials_3"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_materials_4!.data:0x77e34",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_materials_4"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_materials_5!.data:0x77e84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_materials_5"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_materials_6!.data:0x77e8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_materials_6"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_meshes_1_1_display_list!.data:0x776e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_meshes_1_2_display_list!.data:0x777a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_meshes_1_3_display_list!.data:0x77800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_meshes_1_4_display_list!.data:0x77840",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_meshes_2_1_display_list!.data:0x77ea0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_meshes_2_2_display_list!.data:0x77fc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_geometry_meshes_2_3_display_list!.data:0x78020",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_white_jungle_triple_spring_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_points_1!.data:0x77058",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_white_jungle_triple_spring_models_points_1"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_points_2!.data:0x77924",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_white_jungle_triple_spring_models_points_2"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x77460",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_white_jungle_triple_spring_models_textures_1"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_textures_2!.data:0x77cb4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_white_jungle_triple_spring_models_textures_2"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_vectors_1!.data:0x7725c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_white_jungle_triple_spring_models_vectors_1"
+    },
+    {
+      "symbol": "white_jungle_triple_spring_models_vectors_2!.data:0x77aec",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_white_jungle_triple_spring_models_vectors_2"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_01_model_polygons!.data:0x435d0",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_01_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_01_vertices!.data:0x43728",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_01_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_02_model_polygons!.data:0x43904",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_02_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_02_vertices!.data:0x439ec",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_02_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_03_model_polygons!.data:0x43be8",
+      "format": "asset:Sint16:236",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_03_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_03_vertices!.data:0x43dc0",
+      "format": "asset:CnkDiffuseStream50",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_03_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_04_model_polygons!.data:0x4413c",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_04_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_04_vertices!.data:0x442a8",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_04_vertices"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_05_model_polygons!.data:0x44494",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_05_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_water_surface_models_05_vertices!.data:0x44520",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_dry_lagoon_2p_water_surface_models_05_vertices"
+    }
+  ]
+}

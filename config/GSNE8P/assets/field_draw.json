@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "fieldDebugBoxPolygons!.data:0x801838cc",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_u16_u16_u16_A21_s16_u16_Z2_E",
+      "name": "ASSET_fieldDebugBoxPolygons"
+    },
+    {
+      "symbol": "fieldDebugCylinderPolygons!.data:0x80183a24",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_u16_u16_u16_A51_s16_u16_Z2_E",
+      "name": "ASSET_fieldDebugCylinderPolygons"
+    },
+    {
+      "symbol": "fieldDebugSlot0Polygons!.data:0x80183730",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_u16_u16_u16_A31_s16_u16_Z2_E",
+      "name": "ASSET_fieldDebugSlot0Polygons"
+    },
+    {
+      "symbol": "fieldDebugSlot3Polygons!.data:0x80183ca8",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_u16_u16_u16_A5_s16_u16_Z2_E",
+      "name": "ASSET_fieldDebugSlot3Polygons"
+    },
+    {
+      "symbol": "fieldDebugSlot5Polygons!.data:0x80184d18",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_u16_u16_u16_A153_s16_u16_Z2_E",
+      "name": "ASSET_fieldDebugSlot5Polygons"
+    },
+    {
+      "symbol": "fieldDebugSlot6Polygons!.data:0x801854b8",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_u16_u16_u16_A57_s16_u16_Z2_E",
+      "name": "ASSET_fieldDebugSlot6Polygons"
+    },
+    {
+      "symbol": "fieldDebugSpherePolygons!.data:0x80183d80",
+      "format": "asset:Fields_R_R_u16_u16_u32_E_u16_u16_u16_A333_s16_u16_Z2_E",
+      "name": "ASSET_fieldDebugSpherePolygons"
+    },
+    {
+      "symbol": "fieldMarkerMaterialClear!.sdata2:0x803ae770",
+      "format": "asset:f32",
+      "name": "ASSET_fieldMarkerMaterialClear"
+    },
+    {
+      "symbol": "fieldMarkerMaterialRgb!.sdata2:0x803ae76c",
+      "format": "asset:f32",
+      "name": "ASSET_fieldMarkerMaterialRgb"
+    },
+    {
+      "symbol": "fieldDebugCylinderVertices!.data:0x80183a9c",
+      "format": "asset:Fields_R_u32_u32_A18_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_fieldDebugCylinderVertices"
+    },
+    {
+      "symbol": "fieldDebugSlot0Vertices!.data:0x80183780",
+      "format": "asset:Fields_R_u32_u32_A10_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_fieldDebugSlot0Vertices"
+    },
+    {
+      "symbol": "fieldDebugSlot5Vertices!.data:0x80184e5c",
+      "format": "asset:Fields_R_u32_u32_A64_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_fieldDebugSlot5Vertices"
+    },
+    {
+      "symbol": "fieldDebugSlot6Vertices!.data:0x8018553c",
+      "format": "asset:Fields_R_u32_u32_A25_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_fieldDebugSlot6Vertices"
+    },
+    {
+      "symbol": "fieldDebugSphereVertices!.data:0x8018402c",
+      "format": "asset:Fields_R_u32_u32_A134_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_fieldDebugSphereVertices"
+    },
+    {
+      "symbol": "field_normal_stream4!.data:0x80183cc4",
+      "format": "asset:Fields_R_u32_u32_A4_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_field_normal_stream4"
+    },
+    {
+      "symbol": "field_normal_stream8!.data:0x80183908",
+      "format": "asset:Fields_R_u32_u32_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_field_normal_stream8"
+    }
+  ]
+}

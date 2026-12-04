@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_iron_container_models_chunk_model_1_polygon_list!.data:0x9bc38",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_sky_rail_iron_container_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "sky_rail_iron_container_models_chunk_model_2_polygon_list!.data:0x9beb8",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_sky_rail_iron_container_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "sky_rail_iron_container_models_vertex_list_1!.data:0x9bd18",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_sky_rail_iron_container_models_vertex_list_1"
+    },
+    {
+      "symbol": "sky_rail_iron_container_models_vertex_list_2!.data:0x9bfd8",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_sky_rail_iron_container_models_vertex_list_2"
+    }
+  ]
+}

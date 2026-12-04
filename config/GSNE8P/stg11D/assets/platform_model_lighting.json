@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_stage_light_parameters_lights!.data:0x5d810",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_iron_gate_stage_light_parameters_lights"
+    }
+  ]
+}

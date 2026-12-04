@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_emerald_chunk_model_polygons!.data:0x82ff4",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_lbl_40_data_82FF4"
+    },
+    {
+      "symbol": "final_chase_collectible_texture_model_vertices!.data:0x83144",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_final_chase_collectible_texture_model_vertices"
+    }
+  ]
+}

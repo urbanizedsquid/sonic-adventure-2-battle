@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "SpringCollision!.data:0x21edc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_SpringCollision"
+    },
+    {
+      "symbol": "SpringDamping!.data:0x21f14",
+      "format": "asset:f32",
+      "name": "ASSET_SpringDamping"
+    },
+    {
+      "symbol": "SpringImpulse!.data:0x21f10",
+      "format": "asset:f32",
+      "name": "ASSET_SpringImpulse"
+    },
+    {
+      "symbol": "SpringStiffness!.data:0x21f0c",
+      "format": "asset:f32",
+      "name": "ASSET_SpringStiffness"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_collision_shapes!.data:0x22720",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_collision_shapes"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x212a0",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_texcoords_01"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_ginja_materials_01!.data:0x214a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_ginja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_ginja_materials_02!.data:0x214f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_ginja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_ginja_materials_03!.data:0x21500",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_ginja_materials_03"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_byte_stream_01!.data:0x21520",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_byte_stream_01"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_byte_stream_02!.data:0x215e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_byte_stream_02"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_byte_stream_03!.data:0x21640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_byte_stream_03"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_byte_stream_04!.data:0x21680",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_byte_stream_04"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_points!.data:0x21764",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_points"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_vectors!.data:0x2192c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_vectors"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_texcoords_02!.data:0x21af4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_texcoords_02"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_ginja_materials_04!.data:0x21c74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_ginja_materials_04"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_ginja_materials_05!.data:0x21cc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_ginja_materials_05"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_ginja_materials_06!.data:0x21ccc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_ginja_materials_06"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_byte_stream_05!.data:0x21ce0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_byte_stream_05"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_byte_stream_06!.data:0x21e00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_byte_stream_06"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_byte_stream_07!.data:0x21e60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_byte_stream_07"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_model_01_polygon_commands!.data:0x21f3c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_vertex_commands_01!.data:0x221d8",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_model_02_polygon_commands!.data:0x22550",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_vertex_commands_02!.data:0x225a8",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_spring_sikake_models_uv_program_strips!.data:0x226bc",
+      "format": "asset:UVProgramStrips10",
+      "name": "ASSET_lost_colony_2p_spring_sikake_models_uv_program_strips"
+    }
+  ]
+}

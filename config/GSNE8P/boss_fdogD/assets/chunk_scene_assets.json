@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_scene_assets_polygon_list_5!.data:0x4778c",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_shared_chunk_scene_assets_polygon_list_5"
+    },
+    {
+      "symbol": "shared_chunk_scene_assets_vertex_commands_6!.data:0x4782c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_shared_chunk_scene_assets_vertex_commands_6"
+    }
+  ]
+}

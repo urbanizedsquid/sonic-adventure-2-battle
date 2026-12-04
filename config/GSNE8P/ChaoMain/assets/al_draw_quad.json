@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "alQuadMaterialColor!.data:0x38e7a0",
+      "format": "asset:Fields_R_u8_u8_u8_u8_E",
+      "name": "ASSET_alQuadMaterialColor"
+    },
+    {
+      "symbol": "chaoQuadDepthClearBottomExtent!.rodata:0x98e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_98E0"
+    },
+    {
+      "symbol": "chaoQuadDepthClearLeftExtent!.rodata:0x98dc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_98DC"
+    },
+    {
+      "symbol": "chaoQuadAtlasUvUnitScale!.rodata:0x98ec",
+      "format": "asset:f32",
+      "name": "ASSET_al_draw_quad_float_values"
+    },
+    {
+      "symbol": "al_draw_quad_float_one!.rodata:0x98e8",
+      "format": "asset:f32",
+      "name": "ASSET_al_draw_quad_float_one"
+    },
+    {
+      "symbol": "al_draw_quad_float_zero!.rodata:0x98e4",
+      "format": "asset:f32",
+      "name": "ASSET_al_draw_quad_float_zero"
+    },
+    {
+      "symbol": "al_draw_texture_quad_work_float_half!.rodata:0x98f0",
+      "format": "asset:f32",
+      "name": "ASSET_al_draw_texture_quad_work_float_half"
+    },
+    {
+      "symbol": "alQuadProjectionClipDistances!.data:0x38e7a4",
+      "format": "asset:f32:9",
+      "name": "ASSET_alQuadProjectionClipDistances"
+    }
+  ]
+}

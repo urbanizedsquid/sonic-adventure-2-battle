@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_chunk_normal_geometry_signed_halfwords!.data:0xfedc8",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_shared_chunk_normal_geometry_signed_halfwords"
+    },
+    {
+      "symbol": "shared_chunk_normal_geometry_cnk_normal_stream37_records!.data:0xfeffc",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_chunk_normal_geometry_cnk_normal_stream37_records"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_vertex_model_01_polygon_commands!.data:0x289c",
+      "format": "asset:Sint16:918",
+      "name": "ASSET_wild_canyon_2p_vertex_model_01_polygon_commands"
+    },
+    {
+      "symbol": "wild_canyon_2p_vertex_vertex_commands_01!.data:0x2fc8",
+      "format": "asset:CnkNormalStream191",
+      "name": "ASSET_wild_canyon_2p_vertex_vertex_commands_01"
+    },
+    {
+      "symbol": "wild_canyon_2p_vertex_model_02_polygon_commands!.data:0x4238",
+      "format": "asset:Sint16:122",
+      "name": "ASSET_wild_canyon_2p_vertex_model_02_polygon_commands"
+    },
+    {
+      "symbol": "wild_canyon_2p_vertex_vertex_commands_02!.data:0x432c",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_wild_canyon_2p_vertex_vertex_commands_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_vertex_model_03_polygon_commands!.data:0x44bc",
+      "format": "asset:Sint16:918",
+      "name": "ASSET_wild_canyon_2p_vertex_model_03_polygon_commands"
+    },
+    {
+      "symbol": "wild_canyon_2p_vertex_vertex_commands_03!.data:0x4be8",
+      "format": "asset:CnkDiffuseStream190",
+      "name": "ASSET_wild_canyon_2p_vertex_vertex_commands_03"
+    },
+    {
+      "symbol": "wild_canyon_2p_vertex_model_04_polygon_commands!.data:0x580c",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_wild_canyon_2p_vertex_model_04_polygon_commands"
+    },
+    {
+      "symbol": "wild_canyon_2p_vertex_vertex_commands_04!.data:0x58dc",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_wild_canyon_2p_vertex_vertex_commands_04"
+    }
+  ]
+}

@@ -1,0 +1,5699 @@
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_73 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_73.inc"
+    radical_highway_sdk_scene_assets_geometry_model_73_fields_0(radical_highway_sdk_scene_assets_geometry_model_73_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_73, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_73 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_73.inc"
+    radical_highway_sdk_scene_assets_geometry_object_73_fields_0(&radical_highway_sdk_scene_assets_geometry_model_73, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_1_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_2_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_3_components[16] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_74_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_74_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_74_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_74_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_74_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_74_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_74_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_74_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_74_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_74_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_74[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_74.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_74_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_74_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_74_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_74_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_74_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_74_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_74 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_74.inc"
+    radical_highway_sdk_scene_assets_geometry_model_74_fields_0(radical_highway_sdk_scene_assets_geometry_model_74_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_74, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_74 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_74.inc"
+    radical_highway_sdk_scene_assets_geometry_object_74_fields_0(&radical_highway_sdk_scene_assets_geometry_model_74, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_1_components[486] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_2_components[486] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_3_components[678] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_75_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_75_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_5_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_8_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_8_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_9_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_9_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_75_10_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_10_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_3_display_list[576] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_5_display_list[2656] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_7_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_8_display_list[320] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_8_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_9_display_list[480] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_9_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_75_10_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_75_10_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_75[10] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_75.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_75_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_75_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_75_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_3(NULL, radical_highway_sdk_scene_assets_geometry_meshes_75_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_75_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_75_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_6(NULL, radical_highway_sdk_scene_assets_geometry_meshes_75_7_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_7(radical_highway_sdk_scene_assets_geometry_meshes_75_8_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_8_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_8(radical_highway_sdk_scene_assets_geometry_meshes_75_9_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_9_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_75_fields_9(radical_highway_sdk_scene_assets_geometry_meshes_75_10_materials, radical_highway_sdk_scene_assets_geometry_meshes_75_10_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_75 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_75.inc"
+    radical_highway_sdk_scene_assets_geometry_model_75_fields_0(radical_highway_sdk_scene_assets_geometry_model_75_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_75, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_75 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_75.inc"
+    radical_highway_sdk_scene_assets_geometry_object_75_fields_0(&radical_highway_sdk_scene_assets_geometry_model_75, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_1_components[40] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_2_components[40] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_3_components[60] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_76_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_76_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_76_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_76_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_76_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_76_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_76_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_76_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_76[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_76.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_76_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_76_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_76_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_76_fields_1(NULL, radical_highway_sdk_scene_assets_geometry_meshes_76_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_76 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_76.inc"
+    radical_highway_sdk_scene_assets_geometry_model_76_fields_0(radical_highway_sdk_scene_assets_geometry_model_76_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_76, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_76 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_76.inc"
+    radical_highway_sdk_scene_assets_geometry_object_76_fields_0(&radical_highway_sdk_scene_assets_geometry_model_76, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_1_components[118] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_2_components[118] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_3_components[262] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_77_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_77_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_77_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_77_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_77_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_77_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_77_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_77_6_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_77_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_7_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_77_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_77_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_77_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_77_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_77_5_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_77_6_display_list[256] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_77_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_77_7_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_77[7] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_77.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_77_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_77_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_77_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_77_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_77_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_77_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_77_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_77_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_77_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_77_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_77_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_77_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_77_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_77_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_77_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_77_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_77_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_77_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_77_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_77_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_77_7_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_77 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_77.inc"
+    radical_highway_sdk_scene_assets_geometry_model_77_fields_0(radical_highway_sdk_scene_assets_geometry_model_77_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_77, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_77 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_77.inc"
+    radical_highway_sdk_scene_assets_geometry_object_77_fields_0(&radical_highway_sdk_scene_assets_geometry_model_77, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_1_components[80] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_2_components[80] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_3_components[146] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_78_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_78_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_78_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_78_2_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_78_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_78_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_78_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_78_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_7_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_78_9_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_9_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_7_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_8_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_8_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_78_9_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_78_9_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_78[9] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_78.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_78_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_78_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_78_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_78_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_78_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_78_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_3(NULL, radical_highway_sdk_scene_assets_geometry_meshes_78_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_78_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_78_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_78_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_78_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_78_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_78_7_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_7(NULL, radical_highway_sdk_scene_assets_geometry_meshes_78_8_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_78_fields_8(radical_highway_sdk_scene_assets_geometry_meshes_78_9_materials, radical_highway_sdk_scene_assets_geometry_meshes_78_9_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_78_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_78_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_78_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_78_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_78, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_78 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_78.inc"
+    radical_highway_sdk_scene_assets_geometry_object_78_fields_0(&radical_highway_sdk_scene_assets_geometry_object_78_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_1_components[60] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_2_components[60] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_3_components[72] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_79_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_79_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_79_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_79_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_79_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_79_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_79_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_79_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_79_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_79_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_79[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_79.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_79_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_79_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_79_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_79_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_79_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_79_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_79 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_79.inc"
+    radical_highway_sdk_scene_assets_geometry_model_79_fields_0(radical_highway_sdk_scene_assets_geometry_model_79_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_79, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_79 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_79.inc"
+    radical_highway_sdk_scene_assets_geometry_object_79_fields_0(&radical_highway_sdk_scene_assets_geometry_model_79, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_1_components[22] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_2_components[22] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_3_components[30] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_80_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_80_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_80_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_80_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_80_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_80_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_80_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_80_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_80_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_80_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_80_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_80[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_80.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_80_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_80_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_80_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_80_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_80_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_80_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_80_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_80_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_80_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_80_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_80_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_80_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_80 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_80.inc"
+    radical_highway_sdk_scene_assets_geometry_model_80_fields_0(radical_highway_sdk_scene_assets_geometry_model_80_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_80, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_80 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_80.inc"
+    radical_highway_sdk_scene_assets_geometry_object_80_fields_0(&radical_highway_sdk_scene_assets_geometry_model_80, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_1_components[112] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_2_components[112] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_3_components[152] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_81_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_81_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_81_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_81_2_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_81_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_81_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_81_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_81_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_81_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_81_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_81_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_81[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_81.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_81_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_81_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_81_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_81_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_81_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_81_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_81_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_81_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_81_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_81_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_81_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_81_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_81_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_81_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_81_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_81_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_81, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_81 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_81.inc"
+    radical_highway_sdk_scene_assets_geometry_object_81_fields_0(&radical_highway_sdk_scene_assets_geometry_object_81_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_1_components[48] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_2_components[48] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_3_components[66] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_82_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_82_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_82_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_82_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_82_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_82_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_82_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_82_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_82_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_82_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_82_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_82_3_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_82[3] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_82.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_82_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_82_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_82_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_82_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_82_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_82_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_82_fields_2(NULL, radical_highway_sdk_scene_assets_geometry_meshes_82_3_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_82_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_82_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_82_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_82_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_82, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_82 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_82.inc"
+    radical_highway_sdk_scene_assets_geometry_object_82_fields_0(&radical_highway_sdk_scene_assets_geometry_object_82_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_1_components[26] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_2_components[26] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_3_components[56] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_83_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_83_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_83_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_83_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_83_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_83_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_83_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_83_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_83_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_83_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_83[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_83.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_83_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_83_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_83_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_83_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_83_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_83_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_83 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_83.inc"
+    radical_highway_sdk_scene_assets_geometry_model_83_fields_0(radical_highway_sdk_scene_assets_geometry_model_83_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_83, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_83 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_83.inc"
+    radical_highway_sdk_scene_assets_geometry_object_83_fields_0(&radical_highway_sdk_scene_assets_geometry_model_83, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_1_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_2_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_3_components[56] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_84_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_84_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_84_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_84_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_84_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_84_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_84_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_84_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_84_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_84_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_84[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_84.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_84_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_84_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_84_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_84_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_84_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_84_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_84_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_84_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_84_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_84_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_84, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_84 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_84.inc"
+    radical_highway_sdk_scene_assets_geometry_object_84_fields_0(&radical_highway_sdk_scene_assets_geometry_object_84_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_1_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_2_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_3_components[96] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_85_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_85_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_85_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_85_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_85_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_85_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_85_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_85_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_85_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_85_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_85[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_85.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_85_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_85_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_85_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_85_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_85_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_85_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_85_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_85_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_85_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_85_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_85, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_85 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_85.inc"
+    radical_highway_sdk_scene_assets_geometry_object_85_fields_0(&radical_highway_sdk_scene_assets_geometry_object_85_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_1_components[27] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_2_components[27] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_3_components[42] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_86_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_86_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_86_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_86_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_86_2_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_86_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_86_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_86_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_86_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_86_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_86[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_86.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_86_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_86_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_86_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_86_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_86_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_86_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_86 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_86.inc"
+    radical_highway_sdk_scene_assets_geometry_model_86_fields_0(radical_highway_sdk_scene_assets_geometry_model_86_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_86, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_86 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_86.inc"
+    radical_highway_sdk_scene_assets_geometry_object_86_fields_0(&radical_highway_sdk_scene_assets_geometry_model_86, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_1_components[34] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_2_components[34] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_3_components[52] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_87_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_87_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_87_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_87_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_87_2_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_87_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_87_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_87_3_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_87_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_87_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_87_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_87_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_87_3_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_87_3_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_87[3] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_87.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_87_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_87_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_87_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_87_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_87_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_87_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_87_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_87_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_87_3_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_87 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_87.inc"
+    radical_highway_sdk_scene_assets_geometry_model_87_fields_0(radical_highway_sdk_scene_assets_geometry_model_87_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_87, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_87 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_87.inc"
+    radical_highway_sdk_scene_assets_geometry_object_87_fields_0(&radical_highway_sdk_scene_assets_geometry_model_87, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_1_components[207] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_2_components[207] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_3_components[364] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_88_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_88_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_1_materials[7] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_2_materials[7] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_7_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_8_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_8_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_88_9_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_9_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_2_display_list[320] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_5_display_list[352] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_7_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_8_display_list[384] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_8_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_88_9_display_list[384] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_88_9_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_88[9] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_88.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_88_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_88_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_88_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_88_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_88_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_88_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_88_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_7_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_7(radical_highway_sdk_scene_assets_geometry_meshes_88_8_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_8_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_88_fields_8(radical_highway_sdk_scene_assets_geometry_meshes_88_9_materials, radical_highway_sdk_scene_assets_geometry_meshes_88_9_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_88 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_88.inc"
+    radical_highway_sdk_scene_assets_geometry_model_88_fields_0(radical_highway_sdk_scene_assets_geometry_model_88_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_88, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_88 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_88.inc"
+    radical_highway_sdk_scene_assets_geometry_object_88_fields_0(&radical_highway_sdk_scene_assets_geometry_model_88, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_1_components[28] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_2_components[28] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_3_components[48] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_89_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_89_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_89_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_89_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_89_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_89_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_89[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_89.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_89_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_89_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_89_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_89 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_89.inc"
+    radical_highway_sdk_scene_assets_geometry_model_89_fields_0(radical_highway_sdk_scene_assets_geometry_model_89_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_89, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_89 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_89.inc"
+    radical_highway_sdk_scene_assets_geometry_object_89_fields_0(&radical_highway_sdk_scene_assets_geometry_model_89, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_1_components[87] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_2_components[87] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_3_components[152] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_90_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_90_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_90_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_90_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_90_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_90_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_90_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_90_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_6_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_90_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_90_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_90_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_90_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_90_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_90_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_90_6_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_90[6] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_90.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_90_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_90_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_90_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_90_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_90_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_90_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_90_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_90_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_90_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_90_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_90_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_90_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_90_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_90_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_90_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_90_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_90_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_90_6_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_90 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_90.inc"
+    radical_highway_sdk_scene_assets_geometry_model_90_fields_0(radical_highway_sdk_scene_assets_geometry_model_90_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_90, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_90 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_90.inc"
+    radical_highway_sdk_scene_assets_geometry_object_90_fields_0(&radical_highway_sdk_scene_assets_geometry_model_90, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_1_components[46] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_2_components[46] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_3_components[86] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_91_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_91_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_91_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_91_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_91_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_91_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_91_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_91_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_6_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_91_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_91_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_91_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_91_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_91_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_91_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_91_6_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_91[6] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_91.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_91_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_91_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_91_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_91_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_91_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_91_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_91_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_91_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_91_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_91_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_91_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_91_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_91_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_91_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_91_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_91_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_91_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_91_6_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_91 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_91.inc"
+    radical_highway_sdk_scene_assets_geometry_model_91_fields_0(radical_highway_sdk_scene_assets_geometry_model_91_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_91, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_91 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_91.inc"
+    radical_highway_sdk_scene_assets_geometry_object_91_fields_0(&radical_highway_sdk_scene_assets_geometry_model_91, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_1_components[48] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_2_components[48] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_3_components[78] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_92_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_92_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_92_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_92_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_92_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_92_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_92_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_5_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_92_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_92_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_92_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_92_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_92_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_92_5_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_92[5] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_92.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_92_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_92_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_92_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_92_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_92_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_92_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_92_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_92_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_92_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_92_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_92_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_92_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_92_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_92_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_92_5_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_92 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_92.inc"
+    radical_highway_sdk_scene_assets_geometry_model_92_fields_0(radical_highway_sdk_scene_assets_geometry_model_92_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_92, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_92 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_92.inc"
+    radical_highway_sdk_scene_assets_geometry_object_92_fields_0(&radical_highway_sdk_scene_assets_geometry_model_92, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_1_components[26] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_2_components[26] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_3_components[26] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_93_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_93_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_93_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_93_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_93_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_93_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_93[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_93.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_93_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_93_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_93_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_93 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_93.inc"
+    radical_highway_sdk_scene_assets_geometry_model_93_fields_0(radical_highway_sdk_scene_assets_geometry_model_93_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_93, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_93 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_93.inc"
+    radical_highway_sdk_scene_assets_geometry_object_93_fields_0(&radical_highway_sdk_scene_assets_geometry_model_93, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_1_components[118] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_2_components[118] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_3_components[262] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_94_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_94_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_94_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_94_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_94_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_94_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_94_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_94_6_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_94_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_7_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_94_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_94_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_94_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_94_4_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_94_5_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_94_6_display_list[256] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_94_7_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_94_7_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_94[7] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_94.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_94_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_94_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_94_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_94_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_94_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_94_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_94_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_94_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_94_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_94_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_94_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_94_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_94_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_94_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_94_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_94_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_94_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_94_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_94_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_94_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_94_7_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_94 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_94.inc"
+    radical_highway_sdk_scene_assets_geometry_model_94_fields_0(radical_highway_sdk_scene_assets_geometry_model_94_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_94, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_94 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_94.inc"
+    radical_highway_sdk_scene_assets_geometry_object_94_fields_0(&radical_highway_sdk_scene_assets_geometry_model_94, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_1_components[16] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_2_components[16] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_3_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_95_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_95_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_95_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_95_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_95_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_95_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_95_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_95_3_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_95_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_95_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_95_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_95_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_95_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_95_3_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_95[3] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_95.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_95_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_95_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_95_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_95_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_95_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_95_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_95_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_95_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_95_3_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_95 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_95.inc"
+    radical_highway_sdk_scene_assets_geometry_model_95_fields_0(radical_highway_sdk_scene_assets_geometry_model_95_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_95, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_95 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_95.inc"
+    radical_highway_sdk_scene_assets_geometry_object_95_fields_0(&radical_highway_sdk_scene_assets_geometry_model_95, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_1_components[48] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_2_components[48] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_3_components[96] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_96_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_96_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_96_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_96_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_96_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_96_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_96_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_96_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_96_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_96_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_96_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_96[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_96.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_96_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_96_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_96_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_96_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_96_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_96_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_96_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_96_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_96_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_96_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_96_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_96_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_96 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_96.inc"
+    radical_highway_sdk_scene_assets_geometry_model_96_fields_0(radical_highway_sdk_scene_assets_geometry_model_96_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_96, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_96 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_96.inc"
+    radical_highway_sdk_scene_assets_geometry_object_96_fields_0(&radical_highway_sdk_scene_assets_geometry_model_96, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_1_components[36] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_2_components[36] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_3_components[72] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_97_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_97_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_97_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_97_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_97_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_97_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_97_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_97_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_97_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_97_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_97[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_97.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_97_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_97_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_97_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_97_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_97_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_97_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_97 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_97.inc"
+    radical_highway_sdk_scene_assets_geometry_model_97_fields_0(radical_highway_sdk_scene_assets_geometry_model_97_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_97, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_97 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_97.inc"
+    radical_highway_sdk_scene_assets_geometry_object_97_fields_0(&radical_highway_sdk_scene_assets_geometry_model_97, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_1_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_2_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_3_components[16] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_98_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_98_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_98_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_98_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_98_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_98_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_98_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_98_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_98_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_98_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_98_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_98_3_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_98[3] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_98.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_98_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_98_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_98_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_98_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_98_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_98_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_98_fields_2(NULL, radical_highway_sdk_scene_assets_geometry_meshes_98_3_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_98 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_98.inc"
+    radical_highway_sdk_scene_assets_geometry_model_98_fields_0(radical_highway_sdk_scene_assets_geometry_model_98_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_98, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_98 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_98.inc"
+    radical_highway_sdk_scene_assets_geometry_object_98_fields_0(&radical_highway_sdk_scene_assets_geometry_model_98, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_1_components[108] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_2_components[108] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_3_components[152] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_99_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_99_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_99_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_99_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_99_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_99_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_99_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_99_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_6_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_99_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_99_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_99_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_99_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_99_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_99_6_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_99_6_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_99[6] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_99.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_99_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_99_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_99_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_99_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_99_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_99_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_99_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_99_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_99_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_99_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_99_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_99_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_99_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_99_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_99_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_99_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_99_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_99_6_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_99_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_99_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_99_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_99_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_99, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_99 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_99.inc"
+    radical_highway_sdk_scene_assets_geometry_object_99_fields_0(&radical_highway_sdk_scene_assets_geometry_object_99_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_1_components[24] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_2_components[24] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_3_components[36] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_100_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_100_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_100_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_100_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_100_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_100_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_100_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_100_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_6_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_100_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_100_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_100_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_100_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_100_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_100_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_100_6_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_100[6] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_100.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_100_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_100_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_100_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_100_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_100_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_100_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_100_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_100_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_100_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_100_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_100_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_100_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_100_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_100_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_100_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_100_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_100_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_100_6_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_100 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_100.inc"
+    radical_highway_sdk_scene_assets_geometry_model_100_fields_0(radical_highway_sdk_scene_assets_geometry_model_100_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_100, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_100 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_100.inc"
+    radical_highway_sdk_scene_assets_geometry_object_100_fields_0(&radical_highway_sdk_scene_assets_geometry_model_100, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_1_components[17] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_2_components[17] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_3_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_101_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_101_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_101_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_101_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_101_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_101_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_101_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_101_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_101_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_101_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_101_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_101[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_101.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_101_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_101_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_101_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_101_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_101_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_101_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_101_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_101_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_101_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_101_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_101_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_101_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_101_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_101_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_101_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_101_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_101, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_101 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_101.inc"
+    radical_highway_sdk_scene_assets_geometry_object_101_fields_0(&radical_highway_sdk_scene_assets_geometry_object_101_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_1_components[81] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_2_components[81] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_3_components[148] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_102_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_102_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_102_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_102_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_102_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_102_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_102_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_102_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_102_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_7_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_6_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_7_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_7_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_102_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_102_8_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_102[8] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_102.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_102_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_102_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_102_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_102_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_102_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_102_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_102_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_102_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_102_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_102_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_102_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_102_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_102_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_102_7_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_102_fields_7(NULL, radical_highway_sdk_scene_assets_geometry_meshes_102_8_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_102_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_102_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_102_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_102_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_102, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_102 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_102.inc"
+    radical_highway_sdk_scene_assets_geometry_object_102_fields_0(&radical_highway_sdk_scene_assets_geometry_object_102_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_1_components[18] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_2_components[18] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_3_components[30] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_103_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_103_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_103_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_103_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_103_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_103_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_103_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_103_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_103_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_103_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_103_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_103[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_103.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_103_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_103_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_103_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_103_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_103_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_103_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_103_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_103_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_103_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_103_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_103_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_103_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_103_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_103_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_103_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_103_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_103, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_103 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_103.inc"
+    radical_highway_sdk_scene_assets_geometry_object_103_fields_0(&radical_highway_sdk_scene_assets_geometry_object_103_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_1_components[18] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_2_components[18] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_3_components[30] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_104_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_104_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_104_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_104_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_104_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_104_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_104_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_104_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_104_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_104_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_104_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_104[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_104.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_104_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_104_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_104_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_104_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_104_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_104_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_104_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_104_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_104_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_104_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_104_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_104_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_104_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_104_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_104_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_104_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_104, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_104 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_104.inc"
+    radical_highway_sdk_scene_assets_geometry_object_104_fields_0(&radical_highway_sdk_scene_assets_geometry_object_104_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_1_components[33] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_2_components[33] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_3_components[62] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_105_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_105_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_105_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_105_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_105_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_105_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_105_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_5_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_105_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_105_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_105_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_105_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_105_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_105_5_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_105[5] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_105.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_105_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_105_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_105_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_105_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_105_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_105_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_105_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_105_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_105_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_105_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_105_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_105_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_105_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_105_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_105_5_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_105_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_105_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_105_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_105_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_105, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_105 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_105.inc"
+    radical_highway_sdk_scene_assets_geometry_object_105_fields_0(&radical_highway_sdk_scene_assets_geometry_object_105_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_1_components[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_2_components[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_3_components[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_106_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_106_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_106_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_106_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_106_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_106_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_106[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_106.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_106_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_106_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_106_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_106_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_106_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_106_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_106_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_106, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_106 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_106.inc"
+    radical_highway_sdk_scene_assets_geometry_object_106_fields_0(&radical_highway_sdk_scene_assets_geometry_object_106_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_1_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_2_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_3_components[12] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_107_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_107_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_107_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_107_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_107_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_107_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_107[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_107.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_107_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_107_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_107_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_107 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_107.inc"
+    radical_highway_sdk_scene_assets_geometry_model_107_fields_0(radical_highway_sdk_scene_assets_geometry_model_107_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_107, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_107 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_107.inc"
+    radical_highway_sdk_scene_assets_geometry_object_107_fields_0(&radical_highway_sdk_scene_assets_geometry_model_107, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_1_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_2_components[32] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_3_components[50] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_108_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_108_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_108_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_108_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_108_1_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_108_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_108[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_108.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_108_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_108_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_108_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_108 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_108.inc"
+    radical_highway_sdk_scene_assets_geometry_model_108_fields_0(radical_highway_sdk_scene_assets_geometry_model_108_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_108, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_108 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_108.inc"
+    radical_highway_sdk_scene_assets_geometry_object_108_fields_0(&radical_highway_sdk_scene_assets_geometry_model_108, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_1_components[88] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_2_components[88] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_3_components[102] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_109_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_109_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_109_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_109_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_109_1_display_list[448] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_109_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_109[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_109.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_109_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_109_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_109_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_109 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_109.inc"
+    radical_highway_sdk_scene_assets_geometry_model_109_fields_0(radical_highway_sdk_scene_assets_geometry_model_109_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_109, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_109 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_109.inc"
+    radical_highway_sdk_scene_assets_geometry_object_109_fields_0(&radical_highway_sdk_scene_assets_geometry_model_109, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_1_components[16] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_2_components[16] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_3_components[18] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_110_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_110_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_110_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_110_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_110_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_110_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_110[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_110.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_110_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_110_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_110_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_110 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_110.inc"
+    radical_highway_sdk_scene_assets_geometry_model_110_fields_0(radical_highway_sdk_scene_assets_geometry_model_110_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_110, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_110 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_110.inc"
+    radical_highway_sdk_scene_assets_geometry_object_110_fields_0(&radical_highway_sdk_scene_assets_geometry_model_110, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_1_components[64] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_2_components[64] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_3_components[122] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_111_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_111_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_111_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_111_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_111_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_111_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_111_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_111_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_111_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_111_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_111_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_111[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_111.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_111_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_111_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_111_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_111_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_111_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_111_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_111_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_111_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_111_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_111_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_111_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_111_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_111_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_111_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_111_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_111_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_111, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_111 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_111.inc"
+    radical_highway_sdk_scene_assets_geometry_object_111_fields_0(&radical_highway_sdk_scene_assets_geometry_object_111_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_1_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_2_components[8] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_3_components[12] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_112_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_112_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_112_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_112_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_112_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_112_2_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_112_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_112_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_112_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_112_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_112[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_112.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_112_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_112_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_112_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_112_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_112_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_112_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_112 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_112.inc"
+    radical_highway_sdk_scene_assets_geometry_model_112_fields_0(radical_highway_sdk_scene_assets_geometry_model_112_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_112, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_112 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_112.inc"
+    radical_highway_sdk_scene_assets_geometry_object_112_fields_0(&radical_highway_sdk_scene_assets_geometry_model_112, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_1_components[36] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_2_components[36] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_3_components[36] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_113_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_113_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_113_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_113_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_113_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_113_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_113_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_113_2_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_113[2] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_113.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_113_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_113_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_113_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_113_fields_1(NULL, radical_highway_sdk_scene_assets_geometry_meshes_113_2_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_113 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_113.inc"
+    radical_highway_sdk_scene_assets_geometry_model_113_fields_0(radical_highway_sdk_scene_assets_geometry_model_113_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_113, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_113 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_113.inc"
+    radical_highway_sdk_scene_assets_geometry_object_113_fields_0(&radical_highway_sdk_scene_assets_geometry_model_113, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_1_components[71] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_2_components[71] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_3_components[134] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_114_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_114_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_114_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_114_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_114_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_114_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_114_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_114_3_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_114_1_display_list[352] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_114_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_114_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_114_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_114_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_114_3_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_114[3] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_114.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_114_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_114_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_114_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_114_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_114_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_114_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_114_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_114_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_114_3_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_114 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_114.inc"
+    radical_highway_sdk_scene_assets_geometry_model_114_fields_0(radical_highway_sdk_scene_assets_geometry_model_114_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_114, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_114 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_114.inc"
+    radical_highway_sdk_scene_assets_geometry_object_114_fields_0(&radical_highway_sdk_scene_assets_geometry_model_114, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_1_components[176] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_2_components[176] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_3_components[270] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_115_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_115_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_115_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_115_2_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_115_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_115_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_115_5_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_5_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_115_1_display_list[544] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_115_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_115_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_115_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_115_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_115_5_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_115[5] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_115.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_115_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_115_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_115_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_115_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_115_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_115_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_115_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_115_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_115_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_115_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_115_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_115_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_115_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_115_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_115_5_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_115 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_115.inc"
+    radical_highway_sdk_scene_assets_geometry_model_115_fields_0(radical_highway_sdk_scene_assets_geometry_model_115_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_115, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_115 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_115.inc"
+    radical_highway_sdk_scene_assets_geometry_object_115_fields_0(&radical_highway_sdk_scene_assets_geometry_model_115, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_1_components[53] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_2_components[53] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_3_components[72] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_116_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_116_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_116_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_116_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_116_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_116_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_116_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_116_3_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_116_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_116_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_116_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_116_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_116_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_116_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_116_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_116_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_116[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_116.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_116_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_116_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_116_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_116_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_116_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_116_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_116_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_116_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_116_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_116_fields_3(NULL, radical_highway_sdk_scene_assets_geometry_meshes_116_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_116_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_116_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_116_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_116_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_116, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_116 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_116.inc"
+    radical_highway_sdk_scene_assets_geometry_object_116_fields_0(&radical_highway_sdk_scene_assets_geometry_object_116_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_1_components[152] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_2_components[152] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_3_components[298] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_117_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_117_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_117_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_117_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_117_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_117_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_117_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_117_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_117_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_117_4_display_list[384] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_117_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_117[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_117.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_117_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_117_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_117_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_117_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_117_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_117_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_117_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_117_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_117_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_117_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_117_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_117_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_117_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_117_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_117_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_117_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_117, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_117 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_117.inc"
+    radical_highway_sdk_scene_assets_geometry_object_117_fields_0(&radical_highway_sdk_scene_assets_geometry_object_117_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_1_components[106] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_2_components[106] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_3_components[156] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_118_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_118_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_118_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_118_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_118_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_118_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_7_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_118_8_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_8_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_118_9_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_9_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_118_10_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_10_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_7_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_8_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_9_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_9_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_118_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_118_10_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_118[10] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_118.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_118_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_118_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_118_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_118_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_2(NULL, radical_highway_sdk_scene_assets_geometry_meshes_118_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_3(NULL, radical_highway_sdk_scene_assets_geometry_meshes_118_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_118_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_118_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_5(NULL, radical_highway_sdk_scene_assets_geometry_meshes_118_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_118_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_118_7_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_7(radical_highway_sdk_scene_assets_geometry_meshes_118_8_materials, radical_highway_sdk_scene_assets_geometry_meshes_118_8_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_8(radical_highway_sdk_scene_assets_geometry_meshes_118_9_materials, radical_highway_sdk_scene_assets_geometry_meshes_118_9_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_118_fields_9(radical_highway_sdk_scene_assets_geometry_meshes_118_10_materials, radical_highway_sdk_scene_assets_geometry_meshes_118_10_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_118_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_118_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_118_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_118_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_118, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_118 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_118.inc"
+    radical_highway_sdk_scene_assets_geometry_object_118_fields_0(&radical_highway_sdk_scene_assets_geometry_object_118_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_1_components[53] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_2_components[53] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_3_components[72] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_119_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_119_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_119_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_119_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_119_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_119_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_119_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_119_3_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_119_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_119_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_119_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_119_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_119_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_119_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_119_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_119_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_119[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_119.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_119_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_119_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_119_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_119_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_119_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_119_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_119_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_119_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_119_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_119_fields_3(NULL, radical_highway_sdk_scene_assets_geometry_meshes_119_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_119_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_119_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_119_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_119_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_119, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_119 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_119.inc"
+    radical_highway_sdk_scene_assets_geometry_object_119_fields_0(&radical_highway_sdk_scene_assets_geometry_object_119_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_1_components[106] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_2_components[106] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_3_components[156] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_120_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_120_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_120_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_120_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_120_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_120_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_7_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_120_8_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_8_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_120_9_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_9_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_120_10_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_10_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_7_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_8_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_8_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_9_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_9_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_120_10_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_120_10_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_120[10] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_120.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_120_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_120_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_120_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_120_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_2(NULL, radical_highway_sdk_scene_assets_geometry_meshes_120_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_3(NULL, radical_highway_sdk_scene_assets_geometry_meshes_120_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_120_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_120_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_5(NULL, radical_highway_sdk_scene_assets_geometry_meshes_120_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_120_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_120_7_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_7(radical_highway_sdk_scene_assets_geometry_meshes_120_8_materials, radical_highway_sdk_scene_assets_geometry_meshes_120_8_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_8(radical_highway_sdk_scene_assets_geometry_meshes_120_9_materials, radical_highway_sdk_scene_assets_geometry_meshes_120_9_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_120_fields_9(radical_highway_sdk_scene_assets_geometry_meshes_120_10_materials, radical_highway_sdk_scene_assets_geometry_meshes_120_10_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_120_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_120_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_120_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_120_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_120, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_120 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_120.inc"
+    radical_highway_sdk_scene_assets_geometry_object_120_fields_0(&radical_highway_sdk_scene_assets_geometry_object_120_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_1_components[152] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_2_components[152] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_3_components[298] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_121_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_121_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_121_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_121_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_121_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_121_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_4_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_121_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_121_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_121_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_121_4_display_list[384] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_121_4_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_121[4] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_121.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_121_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_121_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_121_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_121_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_121_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_121_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_121_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_121_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_121_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_121_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_121_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_121_4_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_121_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_121_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_121_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_121_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_121, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_121 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_121.inc"
+    radical_highway_sdk_scene_assets_geometry_object_121_fields_0(&radical_highway_sdk_scene_assets_geometry_object_121_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_1_components[247] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_2_components[247] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_3_components[392] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_122_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_122_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_122_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_122_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_122_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_122_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_122_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_122_6_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_122_7_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_7_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_122_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_122_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_122_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_122_4_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_122_5_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_122_6_display_list[800] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_122_7_display_list[544] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_122_7_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_122[7] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_122.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_122_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_122_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_122_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_122_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_122_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_122_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_122_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_122_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_122_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_122_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_122_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_122_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_122_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_122_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_122_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_122_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_122_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_122_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_122_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_122_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_122_7_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_122_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_122_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_122_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_122_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_122, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_122 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_122.inc"
+    radical_highway_sdk_scene_assets_geometry_object_122_fields_0(&radical_highway_sdk_scene_assets_geometry_object_122_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_1_components[240] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_2_components[240] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_3_components[358] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_123_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_123_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_3_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_4_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_4_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_5_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_5_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_6_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_6_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_7_materials[2] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_7_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_123_8_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_8_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_2_display_list[480] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_3_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_4_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_5_display_list[128] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_5_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_6_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_6_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_7_display_list[512] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_7_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_123_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_123_8_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_123[8] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_123.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_123_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_123_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_123_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_3_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_3(radical_highway_sdk_scene_assets_geometry_meshes_123_4_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_4_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_4(radical_highway_sdk_scene_assets_geometry_meshes_123_5_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_5_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_5(radical_highway_sdk_scene_assets_geometry_meshes_123_6_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_6_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_6(radical_highway_sdk_scene_assets_geometry_meshes_123_7_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_7_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_123_fields_7(radical_highway_sdk_scene_assets_geometry_meshes_123_8_materials, radical_highway_sdk_scene_assets_geometry_meshes_123_8_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_123_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_123_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_123_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_123_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_123, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_123 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_123.inc"
+    radical_highway_sdk_scene_assets_geometry_object_123_fields_0(&radical_highway_sdk_scene_assets_geometry_object_123_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_1_components[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_2_components[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_3_components[12] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays[4] = {
+#include "assets/stg14D/radical_highway/sdk_scene_assets_geometry_object_124_model_vertex_arrays.inc"
+    sdk_scene_assets_geometry_object_124_model_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_124_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_124_1_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_124_2_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_124_2_materials
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_124_3_materials[1] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_124_3_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_124_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_124_1_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_124_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_124_2_display_list
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_124_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_124_3_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_124[3] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_124.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_124_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_124_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_124_1_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_124_fields_1(radical_highway_sdk_scene_assets_geometry_meshes_124_2_materials, radical_highway_sdk_scene_assets_geometry_meshes_124_2_display_list) },
+    { radical_highway_sdk_scene_assets_geometry_meshes_124_fields_2(radical_highway_sdk_scene_assets_geometry_meshes_124_3_materials, radical_highway_sdk_scene_assets_geometry_meshes_124_3_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_object_124_model = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_124_model.inc"
+    radical_highway_sdk_scene_assets_geometry_object_124_model_fields_0(radical_highway_sdk_scene_assets_geometry_object_124_model_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_124, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_124 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_124.inc"
+    radical_highway_sdk_scene_assets_geometry_object_124_fields_0(&radical_highway_sdk_scene_assets_geometry_object_124_model, NULL, NULL)
+};
+
+NJS_POINT3 radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_1_components[12] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_1_components
+};
+
+Uint32 radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_2_components[12] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_2_components
+};
+
+NJS_TEX radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_3_components[22] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_3_components
+};
+
+GJS_ARRAY radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays[4] = {
+#include "assets/stg14D/radical/highway_sdk_scene_assets_geometry_model_125_vertex_arrays.inc"
+    highway_sdk_scene_assets_geometry_model_125_vertex_arrays_fields_0(radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_1_components, radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_2_components, radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL radical_highway_sdk_scene_assets_geometry_meshes_125_1_materials[10] = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_125_1_materials
+};
+
+Uint8 radical_highway_sdk_scene_assets_geometry_meshes_125_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_radical_highway_sdk_scene_assets_geometry_meshes_125_1_display_list
+};
+
+GJS_MESHSET radical_highway_sdk_scene_assets_geometry_meshes_125[1] = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_meshes_125.inc"
+    { radical_highway_sdk_scene_assets_geometry_meshes_125_fields_0(radical_highway_sdk_scene_assets_geometry_meshes_125_1_materials, radical_highway_sdk_scene_assets_geometry_meshes_125_1_display_list) },
+};
+
+GJS_MODEL radical_highway_sdk_scene_assets_geometry_model_125 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_model_125.inc"
+    radical_highway_sdk_scene_assets_geometry_model_125_fields_0(radical_highway_sdk_scene_assets_geometry_model_125_vertex_arrays, NULL, radical_highway_sdk_scene_assets_geometry_meshes_125, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_125 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_125.inc"
+    radical_highway_sdk_scene_assets_geometry_object_125_fields_0(&radical_highway_sdk_scene_assets_geometry_model_125, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_210 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_210.inc"
+    radical_highway_sdk_scene_assets_object_210_fields_0(&radical_highway_sdk_scene_assets_model_1, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_211 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_211.inc"
+    radical_highway_sdk_scene_assets_object_211_fields_0(&radical_highway_sdk_scene_assets_model_1, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_212 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_212.inc"
+    radical_highway_sdk_scene_assets_object_212_fields_0(&radical_highway_sdk_scene_assets_model_1, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_213 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_213.inc"
+    radical_highway_sdk_scene_assets_object_213_fields_0(&radical_highway_sdk_scene_assets_model_1, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_214 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_214.inc"
+    radical_highway_sdk_scene_assets_object_214_fields_0(&radical_highway_sdk_scene_assets_model_1, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_215 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_215.inc"
+    radical_highway_sdk_scene_assets_object_215_fields_0(&radical_highway_sdk_scene_assets_model_2, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_216 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_216.inc"
+    radical_highway_sdk_scene_assets_object_216_fields_0(&radical_highway_sdk_scene_assets_model_3, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_217 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_217.inc"
+    radical_highway_sdk_scene_assets_object_217_fields_0(&radical_highway_sdk_scene_assets_model_5, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_218 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_218.inc"
+    radical_highway_sdk_scene_assets_object_218_fields_0(&radical_highway_sdk_scene_assets_model_5, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_219 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_219.inc"
+    radical_highway_sdk_scene_assets_object_219_fields_0(&radical_highway_sdk_scene_assets_model_5, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_220 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_220.inc"
+    radical_highway_sdk_scene_assets_object_220_fields_0(&radical_highway_sdk_scene_assets_model_6, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_221 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_221.inc"
+    radical_highway_sdk_scene_assets_object_221_fields_0(&radical_highway_sdk_scene_assets_model_15, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_222 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_222.inc"
+    radical_highway_sdk_scene_assets_object_222_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_223 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_223.inc"
+    radical_highway_sdk_scene_assets_object_223_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_224 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_224.inc"
+    radical_highway_sdk_scene_assets_object_224_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_225 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_225.inc"
+    radical_highway_sdk_scene_assets_object_225_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_226 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_226.inc"
+    radical_highway_sdk_scene_assets_object_226_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_227 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_227.inc"
+    radical_highway_sdk_scene_assets_object_227_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_228 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_228.inc"
+    radical_highway_sdk_scene_assets_object_228_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_229 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_229.inc"
+    radical_highway_sdk_scene_assets_object_229_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_230 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_230.inc"
+    radical_highway_sdk_scene_assets_object_230_fields_0(&radical_highway_sdk_scene_assets_model_23, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_231 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_231.inc"
+    radical_highway_sdk_scene_assets_object_231_fields_0(&radical_highway_sdk_scene_assets_model_26, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_232 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_232.inc"
+    radical_highway_sdk_scene_assets_object_232_fields_0(&radical_highway_sdk_scene_assets_model_26, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_233 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_233.inc"
+    radical_highway_sdk_scene_assets_object_233_fields_0(&radical_highway_sdk_scene_assets_model_26, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_234 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_234.inc"
+    radical_highway_sdk_scene_assets_object_234_fields_0(&radical_highway_sdk_scene_assets_model_26, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_235 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_235.inc"
+    radical_highway_sdk_scene_assets_object_235_fields_0(&radical_highway_sdk_scene_assets_model_26, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_236 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_236.inc"
+    radical_highway_sdk_scene_assets_object_236_fields_0(&radical_highway_sdk_scene_assets_model_26, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_237 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_237.inc"
+    radical_highway_sdk_scene_assets_object_237_fields_0(&radical_highway_sdk_scene_assets_model_27, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_238 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_238.inc"
+    radical_highway_sdk_scene_assets_object_238_fields_0(&radical_highway_sdk_scene_assets_model_27, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_239 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_239.inc"
+    radical_highway_sdk_scene_assets_object_239_fields_0(&radical_highway_sdk_scene_assets_model_27, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_240 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_240.inc"
+    radical_highway_sdk_scene_assets_object_240_fields_0(&radical_highway_sdk_scene_assets_model_27, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_241 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_241.inc"
+    radical_highway_sdk_scene_assets_object_241_fields_0(&radical_highway_sdk_scene_assets_model_28, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_242 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_242.inc"
+    radical_highway_sdk_scene_assets_object_242_fields_0(&radical_highway_sdk_scene_assets_model_28, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_243 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_243.inc"
+    radical_highway_sdk_scene_assets_object_243_fields_0(&radical_highway_sdk_scene_assets_model_28, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_244 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_244.inc"
+    radical_highway_sdk_scene_assets_object_244_fields_0(&radical_highway_sdk_scene_assets_model_28, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_245 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_245.inc"
+    radical_highway_sdk_scene_assets_object_245_fields_0(&radical_highway_sdk_scene_assets_model_28, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_246 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_246.inc"
+    radical_highway_sdk_scene_assets_object_246_fields_0(&radical_highway_sdk_scene_assets_model_29, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_247 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_247.inc"
+    radical_highway_sdk_scene_assets_object_247_fields_0(&radical_highway_sdk_scene_assets_model_29, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_248 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_248.inc"
+    radical_highway_sdk_scene_assets_object_248_fields_0(&radical_highway_sdk_scene_assets_model_29, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_249 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_249.inc"
+    radical_highway_sdk_scene_assets_object_249_fields_0(&radical_highway_sdk_scene_assets_model_29, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_250 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_250.inc"
+    radical_highway_sdk_scene_assets_object_250_fields_0(&radical_highway_sdk_scene_assets_model_34, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_251 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_251.inc"
+    radical_highway_sdk_scene_assets_object_251_fields_0(&radical_highway_sdk_scene_assets_model_35, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_252 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_252.inc"
+    radical_highway_sdk_scene_assets_object_252_fields_0(&radical_highway_sdk_scene_assets_model_43, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_253 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_253.inc"
+    radical_highway_sdk_scene_assets_object_253_fields_0(&radical_highway_sdk_scene_assets_model_46, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_254 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_254.inc"
+    radical_highway_sdk_scene_assets_object_254_fields_0(&radical_highway_sdk_scene_assets_model_46, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_255 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_255.inc"
+    radical_highway_sdk_scene_assets_object_255_fields_0(&radical_highway_sdk_scene_assets_model_47, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_256 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_256.inc"
+    radical_highway_sdk_scene_assets_object_256_fields_0(&radical_highway_sdk_scene_assets_model_47, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_257 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_257.inc"
+    radical_highway_sdk_scene_assets_object_257_fields_0(&radical_highway_sdk_scene_assets_model_47, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_258 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_258.inc"
+    radical_highway_sdk_scene_assets_object_258_fields_0(&radical_highway_sdk_scene_assets_model_49, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_259 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_259.inc"
+    radical_highway_sdk_scene_assets_object_259_fields_0(&radical_highway_sdk_scene_assets_model_53, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_260 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_260.inc"
+    radical_highway_sdk_scene_assets_object_260_fields_0(&radical_highway_sdk_scene_assets_model_53, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_261 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_261.inc"
+    radical_highway_sdk_scene_assets_object_261_fields_0(&radical_highway_sdk_scene_assets_model_53, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_262 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_262.inc"
+    radical_highway_sdk_scene_assets_object_262_fields_0(&radical_highway_sdk_scene_assets_model_55, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_263 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_263.inc"
+    radical_highway_sdk_scene_assets_object_263_fields_0(&radical_highway_sdk_scene_assets_model_56, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_264 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_264.inc"
+    radical_highway_sdk_scene_assets_object_264_fields_0(&radical_highway_sdk_scene_assets_model_56, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_265 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_265.inc"
+    radical_highway_sdk_scene_assets_object_265_fields_0(&radical_highway_sdk_scene_assets_model_57, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_266 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_266.inc"
+    radical_highway_sdk_scene_assets_object_266_fields_0(&radical_highway_sdk_scene_assets_model_58, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_267 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_267.inc"
+    radical_highway_sdk_scene_assets_object_267_fields_0(&radical_highway_sdk_scene_assets_model_60, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_268 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_268.inc"
+    radical_highway_sdk_scene_assets_object_268_fields_0(&radical_highway_sdk_scene_assets_model_61, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_269 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_269.inc"
+    radical_highway_sdk_scene_assets_object_269_fields_0(&radical_highway_sdk_scene_assets_model_65, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_270 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_270.inc"
+    radical_highway_sdk_scene_assets_object_270_fields_0(&radical_highway_sdk_scene_assets_model_68, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_271 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_271.inc"
+    radical_highway_sdk_scene_assets_object_271_fields_0(&radical_highway_sdk_scene_assets_model_68, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_272 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_272.inc"
+    radical_highway_sdk_scene_assets_object_272_fields_0(&radical_highway_sdk_scene_assets_model_68, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_273 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_273.inc"
+    radical_highway_sdk_scene_assets_object_273_fields_0(&radical_highway_sdk_scene_assets_model_68, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_274 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_274.inc"
+    radical_highway_sdk_scene_assets_object_274_fields_0(&radical_highway_sdk_scene_assets_model_68, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_275 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_275.inc"
+    radical_highway_sdk_scene_assets_object_275_fields_0(&radical_highway_sdk_scene_assets_model_69, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_276 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_276.inc"
+    radical_highway_sdk_scene_assets_object_276_fields_0(&radical_highway_sdk_scene_assets_model_69, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_277 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_277.inc"
+    radical_highway_sdk_scene_assets_object_277_fields_0(&radical_highway_sdk_scene_assets_model_69, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_278 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_278.inc"
+    radical_highway_sdk_scene_assets_object_278_fields_0(&radical_highway_sdk_scene_assets_model_70, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_279 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_279.inc"
+    radical_highway_sdk_scene_assets_object_279_fields_0(&radical_highway_sdk_scene_assets_model_71, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_280 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_280.inc"
+    radical_highway_sdk_scene_assets_object_280_fields_0(&radical_highway_sdk_scene_assets_model_71, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_281 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_281.inc"
+    radical_highway_sdk_scene_assets_object_281_fields_0(&radical_highway_sdk_scene_assets_model_72, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_282 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_282.inc"
+    radical_highway_sdk_scene_assets_object_282_fields_0(&radical_highway_sdk_scene_assets_model_72, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_283 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_283.inc"
+    radical_highway_sdk_scene_assets_object_283_fields_0(&radical_highway_sdk_scene_assets_model_75, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_284 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_284.inc"
+    radical_highway_sdk_scene_assets_object_284_fields_0(&radical_highway_sdk_scene_assets_model_79, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_285 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_285.inc"
+    radical_highway_sdk_scene_assets_object_285_fields_0(&radical_highway_sdk_scene_assets_model_82, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_286 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_286.inc"
+    radical_highway_sdk_scene_assets_object_286_fields_0(&radical_highway_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_287 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_287.inc"
+    radical_highway_sdk_scene_assets_object_287_fields_0(&radical_highway_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_288 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_288.inc"
+    radical_highway_sdk_scene_assets_object_288_fields_0(&radical_highway_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_289 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_289.inc"
+    radical_highway_sdk_scene_assets_object_289_fields_0(&radical_highway_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_290 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_290.inc"
+    radical_highway_sdk_scene_assets_object_290_fields_0(&radical_highway_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_291 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_291.inc"
+    radical_highway_sdk_scene_assets_object_291_fields_0(&radical_highway_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_292 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_292.inc"
+    radical_highway_sdk_scene_assets_object_292_fields_0(&radical_highway_sdk_scene_assets_model_85, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_293 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_293.inc"
+    radical_highway_sdk_scene_assets_object_293_fields_0(&radical_highway_sdk_scene_assets_model_86, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_294 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_294.inc"
+    radical_highway_sdk_scene_assets_object_294_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_295 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_295.inc"
+    radical_highway_sdk_scene_assets_object_295_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_296 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_296.inc"
+    radical_highway_sdk_scene_assets_object_296_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_297 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_297.inc"
+    radical_highway_sdk_scene_assets_object_297_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_298 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_298.inc"
+    radical_highway_sdk_scene_assets_object_298_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_299 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_299.inc"
+    radical_highway_sdk_scene_assets_object_299_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_300 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_300.inc"
+    radical_highway_sdk_scene_assets_object_300_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_301 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_301.inc"
+    radical_highway_sdk_scene_assets_object_301_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_302 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_302.inc"
+    radical_highway_sdk_scene_assets_object_302_fields_0(&radical_highway_sdk_scene_assets_model_87, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_303 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_303.inc"
+    radical_highway_sdk_scene_assets_object_303_fields_0(&radical_highway_sdk_scene_assets_model_88, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_304 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_304.inc"
+    radical_highway_sdk_scene_assets_object_304_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_305 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_305.inc"
+    radical_highway_sdk_scene_assets_object_305_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_306 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_306.inc"
+    radical_highway_sdk_scene_assets_object_306_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_307 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_307.inc"
+    radical_highway_sdk_scene_assets_object_307_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_308 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_308.inc"
+    radical_highway_sdk_scene_assets_object_308_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_309 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_309.inc"
+    radical_highway_sdk_scene_assets_object_309_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_310 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_310.inc"
+    radical_highway_sdk_scene_assets_object_310_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_311 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_311.inc"
+    radical_highway_sdk_scene_assets_object_311_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_312 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_312.inc"
+    radical_highway_sdk_scene_assets_object_312_fields_0(&radical_highway_sdk_scene_assets_model_89, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_313 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_313.inc"
+    radical_highway_sdk_scene_assets_object_313_fields_0(&radical_highway_sdk_scene_assets_model_92, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_314 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_314.inc"
+    radical_highway_sdk_scene_assets_object_314_fields_0(&radical_highway_sdk_scene_assets_model_104, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_315 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_315.inc"
+    radical_highway_sdk_scene_assets_object_315_fields_0(&radical_highway_sdk_scene_assets_model_104, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_316 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_316.inc"
+    radical_highway_sdk_scene_assets_object_316_fields_0(&radical_highway_sdk_scene_assets_model_106, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_317 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_317.inc"
+    radical_highway_sdk_scene_assets_object_317_fields_0(&radical_highway_sdk_scene_assets_model_106, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_318 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_318.inc"
+    radical_highway_sdk_scene_assets_object_318_fields_0(&radical_highway_sdk_scene_assets_model_106, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_319 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_319.inc"
+    radical_highway_sdk_scene_assets_object_319_fields_0(&radical_highway_sdk_scene_assets_model_106, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_320 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_320.inc"
+    radical_highway_sdk_scene_assets_object_320_fields_0(&radical_highway_sdk_scene_assets_model_106, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_321 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_321.inc"
+    radical_highway_sdk_scene_assets_object_321_fields_0(&radical_highway_sdk_scene_assets_model_106, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_322 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_322.inc"
+    radical_highway_sdk_scene_assets_object_322_fields_0(&radical_highway_sdk_scene_assets_model_107, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_323 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_323.inc"
+    radical_highway_sdk_scene_assets_object_323_fields_0(&radical_highway_sdk_scene_assets_model_107, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_324 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_324.inc"
+    radical_highway_sdk_scene_assets_object_324_fields_0(&radical_highway_sdk_scene_assets_model_108, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_325 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_325.inc"
+    radical_highway_sdk_scene_assets_object_325_fields_0(&radical_highway_sdk_scene_assets_model_109, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_326 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_326.inc"
+    radical_highway_sdk_scene_assets_object_326_fields_0(&radical_highway_sdk_scene_assets_model_109, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_327 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_327.inc"
+    radical_highway_sdk_scene_assets_object_327_fields_0(&radical_highway_sdk_scene_assets_model_109, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_328 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_328.inc"
+    radical_highway_sdk_scene_assets_object_328_fields_0(&radical_highway_sdk_scene_assets_model_109, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_329 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_329.inc"
+    radical_highway_sdk_scene_assets_object_329_fields_0(&radical_highway_sdk_scene_assets_model_110, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_330 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_330.inc"
+    radical_highway_sdk_scene_assets_object_330_fields_0(&radical_highway_sdk_scene_assets_model_110, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_331 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_331.inc"
+    radical_highway_sdk_scene_assets_object_331_fields_0(&radical_highway_sdk_scene_assets_model_110, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_332 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_332.inc"
+    radical_highway_sdk_scene_assets_object_332_fields_0(&radical_highway_sdk_scene_assets_model_110, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_333 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_333.inc"
+    radical_highway_sdk_scene_assets_object_333_fields_0(&radical_highway_sdk_scene_assets_model_110, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_334 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_334.inc"
+    radical_highway_sdk_scene_assets_object_334_fields_0(&radical_highway_sdk_scene_assets_model_116, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_335 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_335.inc"
+    radical_highway_sdk_scene_assets_object_335_fields_0(&radical_highway_sdk_scene_assets_model_116, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_336 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_336.inc"
+    radical_highway_sdk_scene_assets_object_336_fields_0(&radical_highway_sdk_scene_assets_model_117, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_337 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_337.inc"
+    radical_highway_sdk_scene_assets_object_337_fields_0(&radical_highway_sdk_scene_assets_model_117, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_338 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_338.inc"
+    radical_highway_sdk_scene_assets_object_338_fields_0(&radical_highway_sdk_scene_assets_model_117, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_339 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_339.inc"
+    radical_highway_sdk_scene_assets_object_339_fields_0(&radical_highway_sdk_scene_assets_model_117, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_340 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_340.inc"
+    radical_highway_sdk_scene_assets_object_340_fields_0(&radical_highway_sdk_scene_assets_model_117, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_341 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_341.inc"
+    radical_highway_sdk_scene_assets_object_341_fields_0(&radical_highway_sdk_scene_assets_model_117, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_342 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_342.inc"
+    radical_highway_sdk_scene_assets_object_342_fields_0(&radical_highway_sdk_scene_assets_model_118, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_343 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_343.inc"
+    radical_highway_sdk_scene_assets_object_343_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_344 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_344.inc"
+    radical_highway_sdk_scene_assets_object_344_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_345 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_345.inc"
+    radical_highway_sdk_scene_assets_object_345_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_346 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_346.inc"
+    radical_highway_sdk_scene_assets_object_346_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_347 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_347.inc"
+    radical_highway_sdk_scene_assets_object_347_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_348 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_348.inc"
+    radical_highway_sdk_scene_assets_object_348_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_349 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_349.inc"
+    radical_highway_sdk_scene_assets_object_349_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_350 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_350.inc"
+    radical_highway_sdk_scene_assets_object_350_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_351 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_351.inc"
+    radical_highway_sdk_scene_assets_object_351_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_352 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_352.inc"
+    radical_highway_sdk_scene_assets_object_352_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_353 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_353.inc"
+    radical_highway_sdk_scene_assets_object_353_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_354 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_354.inc"
+    radical_highway_sdk_scene_assets_object_354_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_355 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_355.inc"
+    radical_highway_sdk_scene_assets_object_355_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_356 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_356.inc"
+    radical_highway_sdk_scene_assets_object_356_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_357 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_357.inc"
+    radical_highway_sdk_scene_assets_object_357_fields_0(&radical_highway_sdk_scene_assets_model_120, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_358 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_358.inc"
+    radical_highway_sdk_scene_assets_object_358_fields_0(&radical_highway_sdk_scene_assets_model_121, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_359 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_359.inc"
+    radical_highway_sdk_scene_assets_object_359_fields_0(&radical_highway_sdk_scene_assets_model_123, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_360 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_360.inc"
+    radical_highway_sdk_scene_assets_object_360_fields_0(&radical_highway_sdk_scene_assets_model_123, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_361 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_361.inc"
+    radical_highway_sdk_scene_assets_object_361_fields_0(&radical_highway_sdk_scene_assets_model_125, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_362 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_362.inc"
+    radical_highway_sdk_scene_assets_object_362_fields_0(&radical_highway_sdk_scene_assets_model_130, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_363 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_363.inc"
+    radical_highway_sdk_scene_assets_object_363_fields_0(&radical_highway_sdk_scene_assets_model_134, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_364 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_364.inc"
+    radical_highway_sdk_scene_assets_object_364_fields_0(&radical_highway_sdk_scene_assets_model_134, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_365 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_365.inc"
+    radical_highway_sdk_scene_assets_object_365_fields_0(&radical_highway_sdk_scene_assets_model_141, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_366 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_366.inc"
+    radical_highway_sdk_scene_assets_object_366_fields_0(&radical_highway_sdk_scene_assets_model_143, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_367 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_367.inc"
+    radical_highway_sdk_scene_assets_object_367_fields_0(&radical_highway_sdk_scene_assets_model_143, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_368 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_368.inc"
+    radical_highway_sdk_scene_assets_object_368_fields_0(&radical_highway_sdk_scene_assets_model_143, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_369 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_369.inc"
+    radical_highway_sdk_scene_assets_object_369_fields_0(&radical_highway_sdk_scene_assets_model_154, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_370 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_370.inc"
+    radical_highway_sdk_scene_assets_object_370_fields_0(&radical_highway_sdk_scene_assets_model_155, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_371 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_371.inc"
+    radical_highway_sdk_scene_assets_object_371_fields_0(&radical_highway_sdk_scene_assets_model_155, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_372 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_372.inc"
+    radical_highway_sdk_scene_assets_object_372_fields_0(&radical_highway_sdk_scene_assets_model_155, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_373 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_373.inc"
+    radical_highway_sdk_scene_assets_object_373_fields_0(&radical_highway_sdk_scene_assets_model_156, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_374 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_374.inc"
+    radical_highway_sdk_scene_assets_object_374_fields_0(&radical_highway_sdk_scene_assets_model_156, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_375 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_375.inc"
+    radical_highway_sdk_scene_assets_object_375_fields_0(&radical_highway_sdk_scene_assets_model_157, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_376 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_376.inc"
+    radical_highway_sdk_scene_assets_object_376_fields_0(&radical_highway_sdk_scene_assets_model_158, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_377 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_377.inc"
+    radical_highway_sdk_scene_assets_object_377_fields_0(&radical_highway_sdk_scene_assets_model_159, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_378 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_378.inc"
+    radical_highway_sdk_scene_assets_object_378_fields_0(&radical_highway_sdk_scene_assets_model_160, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_379 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_379.inc"
+    radical_highway_sdk_scene_assets_object_379_fields_0(&radical_highway_sdk_scene_assets_model_163, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_380 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_380.inc"
+    radical_highway_sdk_scene_assets_object_380_fields_0(&radical_highway_sdk_scene_assets_model_164, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_381 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_381.inc"
+    radical_highway_sdk_scene_assets_object_381_fields_0(&radical_highway_sdk_scene_assets_model_164, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_382 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_382.inc"
+    radical_highway_sdk_scene_assets_object_382_fields_0(&radical_highway_sdk_scene_assets_model_164, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_383 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_383.inc"
+    radical_highway_sdk_scene_assets_object_383_fields_0(&radical_highway_sdk_scene_assets_model_164, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_384 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_384.inc"
+    radical_highway_sdk_scene_assets_object_384_fields_0(&radical_highway_sdk_scene_assets_model_166, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_385 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_385.inc"
+    radical_highway_sdk_scene_assets_object_385_fields_0(&radical_highway_sdk_scene_assets_model_167, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_386 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_386.inc"
+    radical_highway_sdk_scene_assets_object_386_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_387 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_387.inc"
+    radical_highway_sdk_scene_assets_object_387_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_388 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_388.inc"
+    radical_highway_sdk_scene_assets_object_388_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_389 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_389.inc"
+    radical_highway_sdk_scene_assets_object_389_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_390 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_390.inc"
+    radical_highway_sdk_scene_assets_object_390_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_391 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_391.inc"
+    radical_highway_sdk_scene_assets_object_391_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_392 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_392.inc"
+    radical_highway_sdk_scene_assets_object_392_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_393 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_393.inc"
+    radical_highway_sdk_scene_assets_object_393_fields_0(&radical_highway_sdk_scene_assets_model_168, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_394 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_394.inc"
+    radical_highway_sdk_scene_assets_object_394_fields_0(&radical_highway_sdk_scene_assets_model_169, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_395 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_395.inc"
+    radical_highway_sdk_scene_assets_object_395_fields_0(&radical_highway_sdk_scene_assets_model_170, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_396 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_396.inc"
+    radical_highway_sdk_scene_assets_object_396_fields_0(&radical_highway_sdk_scene_assets_model_180, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_397 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_397.inc"
+    radical_highway_sdk_scene_assets_object_397_fields_0(&radical_highway_sdk_scene_assets_model_181, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_398 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_398.inc"
+    radical_highway_sdk_scene_assets_object_398_fields_0(&radical_highway_sdk_scene_assets_model_181, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_399 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_399.inc"
+    radical_highway_sdk_scene_assets_object_399_fields_0(&radical_highway_sdk_scene_assets_model_181, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_400 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_400.inc"
+    radical_highway_sdk_scene_assets_object_400_fields_0(&radical_highway_sdk_scene_assets_model_181, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_401 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_401.inc"
+    radical_highway_sdk_scene_assets_object_401_fields_0(&radical_highway_sdk_scene_assets_model_181, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_402 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_402.inc"
+    radical_highway_sdk_scene_assets_object_402_fields_0(&radical_highway_sdk_scene_assets_model_183, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_403 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_403.inc"
+    radical_highway_sdk_scene_assets_object_403_fields_0(&radical_highway_sdk_scene_assets_model_183, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_404 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_404.inc"
+    radical_highway_sdk_scene_assets_object_404_fields_0(&radical_highway_sdk_scene_assets_model_183, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_405 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_405.inc"
+    radical_highway_sdk_scene_assets_object_405_fields_0(&radical_highway_sdk_scene_assets_model_184, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_406 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_406.inc"
+    radical_highway_sdk_scene_assets_object_406_fields_0(&radical_highway_sdk_scene_assets_model_185, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_407 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_407.inc"
+    radical_highway_sdk_scene_assets_object_407_fields_0(&radical_highway_sdk_scene_assets_model_185, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_408 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_408.inc"
+    radical_highway_sdk_scene_assets_object_408_fields_0(&radical_highway_sdk_scene_assets_model_186, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_409 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_409.inc"
+    radical_highway_sdk_scene_assets_object_409_fields_0(&radical_highway_sdk_scene_assets_model_186, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_410 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_410.inc"
+    radical_highway_sdk_scene_assets_object_410_fields_0(&radical_highway_sdk_scene_assets_model_189, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_411 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_411.inc"
+    radical_highway_sdk_scene_assets_object_411_fields_0(&radical_highway_sdk_scene_assets_model_192, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_412 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_412.inc"
+    radical_highway_sdk_scene_assets_object_412_fields_0(&radical_highway_sdk_scene_assets_model_192, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_413 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_413.inc"
+    radical_highway_sdk_scene_assets_object_413_fields_0(&radical_highway_sdk_scene_assets_model_193, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_414 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_414.inc"
+    radical_highway_sdk_scene_assets_object_414_fields_0(&radical_highway_sdk_scene_assets_model_193, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_415 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_415.inc"
+    radical_highway_sdk_scene_assets_object_415_fields_0(&radical_highway_sdk_scene_assets_model_193, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_416 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_416.inc"
+    radical_highway_sdk_scene_assets_object_416_fields_0(&radical_highway_sdk_scene_assets_model_193, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_417 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_417.inc"
+    radical_highway_sdk_scene_assets_object_417_fields_0(&radical_highway_sdk_scene_assets_model_193, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_418 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_418.inc"
+    radical_highway_sdk_scene_assets_object_418_fields_0(&radical_highway_sdk_scene_assets_model_195, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_419 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_419.inc"
+    radical_highway_sdk_scene_assets_object_419_fields_0(&radical_highway_sdk_scene_assets_model_197, NULL, NULL)
+};
+
+NJS_OBJECT radical_highway_sdk_scene_assets_object_420 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_object_420.inc"
+    radical_highway_sdk_scene_assets_object_420_fields_0(&radical_highway_sdk_scene_assets_model_208, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_126 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_126.inc"
+    radical_highway_sdk_scene_assets_geometry_object_126_fields_0(&radical_highway_sdk_scene_assets_geometry_model_14, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_127 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_127.inc"
+    radical_highway_sdk_scene_assets_geometry_object_127_fields_0(&radical_highway_sdk_scene_assets_geometry_model_2, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_128 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_128.inc"
+    radical_highway_sdk_scene_assets_geometry_object_128_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_129 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_129.inc"
+    radical_highway_sdk_scene_assets_geometry_object_129_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_130 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_130.inc"
+    radical_highway_sdk_scene_assets_geometry_object_130_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_131 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_131.inc"
+    radical_highway_sdk_scene_assets_geometry_object_131_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_132 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_132.inc"
+    radical_highway_sdk_scene_assets_geometry_object_132_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_133 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_133.inc"
+    radical_highway_sdk_scene_assets_geometry_object_133_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_134 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_134.inc"
+    radical_highway_sdk_scene_assets_geometry_object_134_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_135 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_135.inc"
+    radical_highway_sdk_scene_assets_geometry_object_135_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_136 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_136.inc"
+    radical_highway_sdk_scene_assets_geometry_object_136_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_137 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_137.inc"
+    radical_highway_sdk_scene_assets_geometry_object_137_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_138 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_138.inc"
+    radical_highway_sdk_scene_assets_geometry_object_138_fields_0(&radical_highway_sdk_scene_assets_geometry_model_7, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_139 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_139.inc"
+    radical_highway_sdk_scene_assets_geometry_object_139_fields_0(&radical_highway_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_140 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_140.inc"
+    radical_highway_sdk_scene_assets_geometry_object_140_fields_0(&radical_highway_sdk_scene_assets_geometry_model_8, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_141 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_141.inc"
+    radical_highway_sdk_scene_assets_geometry_object_141_fields_0(&radical_highway_sdk_scene_assets_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_142 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_142.inc"
+    radical_highway_sdk_scene_assets_geometry_object_142_fields_0(&radical_highway_sdk_scene_assets_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_143 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_143.inc"
+    radical_highway_sdk_scene_assets_geometry_object_143_fields_0(&radical_highway_sdk_scene_assets_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_144 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_144.inc"
+    radical_highway_sdk_scene_assets_geometry_object_144_fields_0(&radical_highway_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_145 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_145.inc"
+    radical_highway_sdk_scene_assets_geometry_object_145_fields_0(&radical_highway_sdk_scene_assets_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_146 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_146.inc"
+    radical_highway_sdk_scene_assets_geometry_object_146_fields_0(&radical_highway_sdk_scene_assets_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_147 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_147.inc"
+    radical_highway_sdk_scene_assets_geometry_object_147_fields_0(&radical_highway_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_148 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_148.inc"
+    radical_highway_sdk_scene_assets_geometry_object_148_fields_0(&radical_highway_sdk_scene_assets_geometry_model_10, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_149 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_149.inc"
+    radical_highway_sdk_scene_assets_geometry_object_149_fields_0(&radical_highway_sdk_scene_assets_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_150 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_150.inc"
+    radical_highway_sdk_scene_assets_geometry_object_150_fields_0(&radical_highway_sdk_scene_assets_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_151 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_151.inc"
+    radical_highway_sdk_scene_assets_geometry_object_151_fields_0(&radical_highway_sdk_scene_assets_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_152 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_152.inc"
+    radical_highway_sdk_scene_assets_geometry_object_152_fields_0(&radical_highway_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_153 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_153.inc"
+    radical_highway_sdk_scene_assets_geometry_object_153_fields_0(&radical_highway_sdk_scene_assets_geometry_model_11, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_154 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_154.inc"
+    radical_highway_sdk_scene_assets_geometry_object_154_fields_0(&radical_highway_sdk_scene_assets_geometry_model_5, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_155 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_155.inc"
+    radical_highway_sdk_scene_assets_geometry_object_155_fields_0(&radical_highway_sdk_scene_assets_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_156 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_156.inc"
+    radical_highway_sdk_scene_assets_geometry_object_156_fields_0(&radical_highway_sdk_scene_assets_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_157 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_157.inc"
+    radical_highway_sdk_scene_assets_geometry_object_157_fields_0(&radical_highway_sdk_scene_assets_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_158 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_158.inc"
+    radical_highway_sdk_scene_assets_geometry_object_158_fields_0(&radical_highway_sdk_scene_assets_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_159 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_159.inc"
+    radical_highway_sdk_scene_assets_geometry_object_159_fields_0(&radical_highway_sdk_scene_assets_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_160 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_160.inc"
+    radical_highway_sdk_scene_assets_geometry_object_160_fields_0(&radical_highway_sdk_scene_assets_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_161 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_161.inc"
+    radical_highway_sdk_scene_assets_geometry_object_161_fields_0(&radical_highway_sdk_scene_assets_geometry_model_12, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_162 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_162.inc"
+    radical_highway_sdk_scene_assets_geometry_object_162_fields_0(&radical_highway_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_163 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_163.inc"
+    radical_highway_sdk_scene_assets_geometry_object_163_fields_0(&radical_highway_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_164 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_164.inc"
+    radical_highway_sdk_scene_assets_geometry_object_164_fields_0(&radical_highway_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_165 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_165.inc"
+    radical_highway_sdk_scene_assets_geometry_object_165_fields_0(&radical_highway_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_166 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_166.inc"
+    radical_highway_sdk_scene_assets_geometry_object_166_fields_0(&radical_highway_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_167 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_167.inc"
+    radical_highway_sdk_scene_assets_geometry_object_167_fields_0(&radical_highway_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_168 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_168.inc"
+    radical_highway_sdk_scene_assets_geometry_object_168_fields_0(&radical_highway_sdk_scene_assets_geometry_model_13, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_169 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_169.inc"
+    radical_highway_sdk_scene_assets_geometry_object_169_fields_0(&radical_highway_sdk_scene_assets_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_170 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_170.inc"
+    radical_highway_sdk_scene_assets_geometry_object_170_fields_0(&radical_highway_sdk_scene_assets_geometry_model_16, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_171 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_171.inc"
+    radical_highway_sdk_scene_assets_geometry_object_171_fields_0(&radical_highway_sdk_scene_assets_geometry_model_47, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_172 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_172.inc"
+    radical_highway_sdk_scene_assets_geometry_object_172_fields_0(&radical_highway_sdk_scene_assets_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_173 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_173.inc"
+    radical_highway_sdk_scene_assets_geometry_object_173_fields_0(&radical_highway_sdk_scene_assets_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_174 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_174.inc"
+    radical_highway_sdk_scene_assets_geometry_object_174_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_175 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_175.inc"
+    radical_highway_sdk_scene_assets_geometry_object_175_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_176 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_176.inc"
+    radical_highway_sdk_scene_assets_geometry_object_176_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_177 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_177.inc"
+    radical_highway_sdk_scene_assets_geometry_object_177_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_178 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_178.inc"
+    radical_highway_sdk_scene_assets_geometry_object_178_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_179 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_179.inc"
+    radical_highway_sdk_scene_assets_geometry_object_179_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_180 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_180.inc"
+    radical_highway_sdk_scene_assets_geometry_object_180_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_181 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_181.inc"
+    radical_highway_sdk_scene_assets_geometry_object_181_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_182 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_182.inc"
+    radical_highway_sdk_scene_assets_geometry_object_182_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_183 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_183.inc"
+    radical_highway_sdk_scene_assets_geometry_object_183_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_184 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_184.inc"
+    radical_highway_sdk_scene_assets_geometry_object_184_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_185 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_185.inc"
+    radical_highway_sdk_scene_assets_geometry_object_185_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_186 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_186.inc"
+    radical_highway_sdk_scene_assets_geometry_object_186_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_187 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_187.inc"
+    radical_highway_sdk_scene_assets_geometry_object_187_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_188 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_188.inc"
+    radical_highway_sdk_scene_assets_geometry_object_188_fields_0(&radical_highway_sdk_scene_assets_geometry_model_30, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_189 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_189.inc"
+    radical_highway_sdk_scene_assets_geometry_object_189_fields_0(&radical_highway_sdk_scene_assets_geometry_model_31, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_190 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_190.inc"
+    radical_highway_sdk_scene_assets_geometry_object_190_fields_0(&radical_highway_sdk_scene_assets_geometry_model_88, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_191 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_191.inc"
+    radical_highway_sdk_scene_assets_geometry_object_191_fields_0(&radical_highway_sdk_scene_assets_geometry_model_88, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_192 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_192.inc"
+    radical_highway_sdk_scene_assets_geometry_object_192_fields_0(&radical_highway_sdk_scene_assets_geometry_model_89, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_193 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_193.inc"
+    radical_highway_sdk_scene_assets_geometry_object_193_fields_0(&radical_highway_sdk_scene_assets_geometry_model_89, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_194 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_194.inc"
+    radical_highway_sdk_scene_assets_geometry_object_194_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_195 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_195.inc"
+    radical_highway_sdk_scene_assets_geometry_object_195_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_196 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_196.inc"
+    radical_highway_sdk_scene_assets_geometry_object_196_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_197 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_197.inc"
+    radical_highway_sdk_scene_assets_geometry_object_197_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_198 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_198.inc"
+    radical_highway_sdk_scene_assets_geometry_object_198_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_199 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_199.inc"
+    radical_highway_sdk_scene_assets_geometry_object_199_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_200 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_200.inc"
+    radical_highway_sdk_scene_assets_geometry_object_200_fields_0(&radical_highway_sdk_scene_assets_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_201 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_201.inc"
+    radical_highway_sdk_scene_assets_geometry_object_201_fields_0(&radical_highway_sdk_scene_assets_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_202 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_202.inc"
+    radical_highway_sdk_scene_assets_geometry_object_202_fields_0(&radical_highway_sdk_scene_assets_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_203 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_203.inc"
+    radical_highway_sdk_scene_assets_geometry_object_203_fields_0(&radical_highway_sdk_scene_assets_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_204 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_204.inc"
+    radical_highway_sdk_scene_assets_geometry_object_204_fields_0(&radical_highway_sdk_scene_assets_geometry_model_41, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_205 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_205.inc"
+    radical_highway_sdk_scene_assets_geometry_object_205_fields_0(&radical_highway_sdk_scene_assets_geometry_model_41, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_206 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_206.inc"
+    radical_highway_sdk_scene_assets_geometry_object_206_fields_0(&radical_highway_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_207 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_207.inc"
+    radical_highway_sdk_scene_assets_geometry_object_207_fields_0(&radical_highway_sdk_scene_assets_geometry_model_43, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_208 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_208.inc"
+    radical_highway_sdk_scene_assets_geometry_object_208_fields_0(&radical_highway_sdk_scene_assets_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_209 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_209.inc"
+    radical_highway_sdk_scene_assets_geometry_object_209_fields_0(&radical_highway_sdk_scene_assets_geometry_model_29, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_210 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_210.inc"
+    radical_highway_sdk_scene_assets_geometry_object_210_fields_0(&radical_highway_sdk_scene_assets_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_211 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_211.inc"
+    radical_highway_sdk_scene_assets_geometry_object_211_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_212 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_212.inc"
+    radical_highway_sdk_scene_assets_geometry_object_212_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_213 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_213.inc"
+    radical_highway_sdk_scene_assets_geometry_object_213_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_214 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_214.inc"
+    radical_highway_sdk_scene_assets_geometry_object_214_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_215 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_215.inc"
+    radical_highway_sdk_scene_assets_geometry_object_215_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_216 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_216.inc"
+    radical_highway_sdk_scene_assets_geometry_object_216_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_217 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_217.inc"
+    radical_highway_sdk_scene_assets_geometry_object_217_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_218 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_218.inc"
+    radical_highway_sdk_scene_assets_geometry_object_218_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_219 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_219.inc"
+    radical_highway_sdk_scene_assets_geometry_object_219_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_220 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_220.inc"
+    radical_highway_sdk_scene_assets_geometry_object_220_fields_0(&radical_highway_sdk_scene_assets_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_221 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_221.inc"
+    radical_highway_sdk_scene_assets_geometry_object_221_fields_0(&radical_highway_sdk_scene_assets_geometry_model_4, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_222 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_222.inc"
+    radical_highway_sdk_scene_assets_geometry_object_222_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_223 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_223.inc"
+    radical_highway_sdk_scene_assets_geometry_object_223_fields_0(&radical_highway_sdk_scene_assets_geometry_model_49, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_224 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_224.inc"
+    radical_highway_sdk_scene_assets_geometry_object_224_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_225 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_225.inc"
+    radical_highway_sdk_scene_assets_geometry_object_225_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_226 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_226.inc"
+    radical_highway_sdk_scene_assets_geometry_object_226_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_227 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_227.inc"
+    radical_highway_sdk_scene_assets_geometry_object_227_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_228 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_228.inc"
+    radical_highway_sdk_scene_assets_geometry_object_228_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_229 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_229.inc"
+    radical_highway_sdk_scene_assets_geometry_object_229_fields_0(&radical_highway_sdk_scene_assets_geometry_model_47, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_230 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_230.inc"
+    radical_highway_sdk_scene_assets_geometry_object_230_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_231 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_231.inc"
+    radical_highway_sdk_scene_assets_geometry_object_231_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_232 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_232.inc"
+    radical_highway_sdk_scene_assets_geometry_object_232_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_233 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_233.inc"
+    radical_highway_sdk_scene_assets_geometry_object_233_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_234 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_234.inc"
+    radical_highway_sdk_scene_assets_geometry_object_234_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_235 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_235.inc"
+    radical_highway_sdk_scene_assets_geometry_object_235_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_236 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_236.inc"
+    radical_highway_sdk_scene_assets_geometry_object_236_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_237 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_237.inc"
+    radical_highway_sdk_scene_assets_geometry_object_237_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_238 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_238.inc"
+    radical_highway_sdk_scene_assets_geometry_object_238_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_239 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_239.inc"
+    radical_highway_sdk_scene_assets_geometry_object_239_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_240 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_240.inc"
+    radical_highway_sdk_scene_assets_geometry_object_240_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_241 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_241.inc"
+    radical_highway_sdk_scene_assets_geometry_object_241_fields_0(&radical_highway_sdk_scene_assets_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_242 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_242.inc"
+    radical_highway_sdk_scene_assets_geometry_object_242_fields_0(&radical_highway_sdk_scene_assets_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_243 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_243.inc"
+    radical_highway_sdk_scene_assets_geometry_object_243_fields_0(&radical_highway_sdk_scene_assets_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_244 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_244.inc"
+    radical_highway_sdk_scene_assets_geometry_object_244_fields_0(&radical_highway_sdk_scene_assets_geometry_model_48, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_245 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_245.inc"
+    radical_highway_sdk_scene_assets_geometry_object_245_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_246 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_246.inc"
+    radical_highway_sdk_scene_assets_geometry_object_246_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_247 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_247.inc"
+    radical_highway_sdk_scene_assets_geometry_object_247_fields_0(&radical_highway_sdk_scene_assets_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_248 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_248.inc"
+    radical_highway_sdk_scene_assets_geometry_object_248_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_249 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_249.inc"
+    radical_highway_sdk_scene_assets_geometry_object_249_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_250 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_250.inc"
+    radical_highway_sdk_scene_assets_geometry_object_250_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_251 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_251.inc"
+    radical_highway_sdk_scene_assets_geometry_object_251_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_252 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_252.inc"
+    radical_highway_sdk_scene_assets_geometry_object_252_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_253 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_253.inc"
+    radical_highway_sdk_scene_assets_geometry_object_253_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_254 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_254.inc"
+    radical_highway_sdk_scene_assets_geometry_object_254_fields_0(&radical_highway_sdk_scene_assets_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_255 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_255.inc"
+    radical_highway_sdk_scene_assets_geometry_object_255_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_256 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_256.inc"
+    radical_highway_sdk_scene_assets_geometry_object_256_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_257 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_257.inc"
+    radical_highway_sdk_scene_assets_geometry_object_257_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_258 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_258.inc"
+    radical_highway_sdk_scene_assets_geometry_object_258_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_259 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_259.inc"
+    radical_highway_sdk_scene_assets_geometry_object_259_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_260 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_260.inc"
+    radical_highway_sdk_scene_assets_geometry_object_260_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_261 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_261.inc"
+    radical_highway_sdk_scene_assets_geometry_object_261_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_262 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_262.inc"
+    radical_highway_sdk_scene_assets_geometry_object_262_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_263 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_263.inc"
+    radical_highway_sdk_scene_assets_geometry_object_263_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_264 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_264.inc"
+    radical_highway_sdk_scene_assets_geometry_object_264_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_265 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_265.inc"
+    radical_highway_sdk_scene_assets_geometry_object_265_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_266 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_266.inc"
+    radical_highway_sdk_scene_assets_geometry_object_266_fields_0(&radical_highway_sdk_scene_assets_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_267 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_267.inc"
+    radical_highway_sdk_scene_assets_geometry_object_267_fields_0(&radical_highway_sdk_scene_assets_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_268 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_268.inc"
+    radical_highway_sdk_scene_assets_geometry_object_268_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_269 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_269.inc"
+    radical_highway_sdk_scene_assets_geometry_object_269_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_270 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_270.inc"
+    radical_highway_sdk_scene_assets_geometry_object_270_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_271 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_271.inc"
+    radical_highway_sdk_scene_assets_geometry_object_271_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_272 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_272.inc"
+    radical_highway_sdk_scene_assets_geometry_object_272_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_273 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_273.inc"
+    radical_highway_sdk_scene_assets_geometry_object_273_fields_0(&radical_highway_sdk_scene_assets_geometry_model_62, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_274 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_274.inc"
+    radical_highway_sdk_scene_assets_geometry_object_274_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_275 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_275.inc"
+    radical_highway_sdk_scene_assets_geometry_object_275_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_276 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_276.inc"
+    radical_highway_sdk_scene_assets_geometry_object_276_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_277 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_277.inc"
+    radical_highway_sdk_scene_assets_geometry_object_277_fields_0(&radical_highway_sdk_scene_assets_geometry_model_65, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_278 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_278.inc"
+    radical_highway_sdk_scene_assets_geometry_object_278_fields_0(&radical_highway_sdk_scene_assets_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_279 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_279.inc"
+    radical_highway_sdk_scene_assets_geometry_object_279_fields_0(&radical_highway_sdk_scene_assets_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_280 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_280.inc"
+    radical_highway_sdk_scene_assets_geometry_object_280_fields_0(&radical_highway_sdk_scene_assets_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_281 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_281.inc"
+    radical_highway_sdk_scene_assets_geometry_object_281_fields_0(&radical_highway_sdk_scene_assets_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_282 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_282.inc"
+    radical_highway_sdk_scene_assets_geometry_object_282_fields_0(&radical_highway_sdk_scene_assets_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_283 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_283.inc"
+    radical_highway_sdk_scene_assets_geometry_object_283_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_284 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_284.inc"
+    radical_highway_sdk_scene_assets_geometry_object_284_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_285 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_285.inc"
+    radical_highway_sdk_scene_assets_geometry_object_285_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_286 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_286.inc"
+    radical_highway_sdk_scene_assets_geometry_object_286_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_287 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_287.inc"
+    radical_highway_sdk_scene_assets_geometry_object_287_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_288 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_288.inc"
+    radical_highway_sdk_scene_assets_geometry_object_288_fields_0(&radical_highway_sdk_scene_assets_geometry_model_74, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_289 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_289.inc"
+    radical_highway_sdk_scene_assets_geometry_object_289_fields_0(&radical_highway_sdk_scene_assets_geometry_model_74, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_290 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_290.inc"
+    radical_highway_sdk_scene_assets_geometry_object_290_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_291 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_291.inc"
+    radical_highway_sdk_scene_assets_geometry_object_291_fields_0(&radical_highway_sdk_scene_assets_geometry_model_77, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_292 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_292.inc"
+    radical_highway_sdk_scene_assets_geometry_object_292_fields_0(&radical_highway_sdk_scene_assets_geometry_model_77, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_293 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_293.inc"
+    radical_highway_sdk_scene_assets_geometry_object_293_fields_0(&radical_highway_sdk_scene_assets_geometry_model_77, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_294 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_294.inc"
+    radical_highway_sdk_scene_assets_geometry_object_294_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_295 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_295.inc"
+    radical_highway_sdk_scene_assets_geometry_object_295_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_296 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_296.inc"
+    radical_highway_sdk_scene_assets_geometry_object_296_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_297 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_297.inc"
+    radical_highway_sdk_scene_assets_geometry_object_297_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_298 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_298.inc"
+    radical_highway_sdk_scene_assets_geometry_object_298_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_299 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_299.inc"
+    radical_highway_sdk_scene_assets_geometry_object_299_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_300 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_300.inc"
+    radical_highway_sdk_scene_assets_geometry_object_300_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_301 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_301.inc"
+    radical_highway_sdk_scene_assets_geometry_object_301_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_302 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_302.inc"
+    radical_highway_sdk_scene_assets_geometry_object_302_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_303 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_303.inc"
+    radical_highway_sdk_scene_assets_geometry_object_303_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_304 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_304.inc"
+    radical_highway_sdk_scene_assets_geometry_object_304_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_305 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_305.inc"
+    radical_highway_sdk_scene_assets_geometry_object_305_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_306 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_306.inc"
+    radical_highway_sdk_scene_assets_geometry_object_306_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_307 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_307.inc"
+    radical_highway_sdk_scene_assets_geometry_object_307_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_308 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_308.inc"
+    radical_highway_sdk_scene_assets_geometry_object_308_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_309 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_309.inc"
+    radical_highway_sdk_scene_assets_geometry_object_309_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_310 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_310.inc"
+    radical_highway_sdk_scene_assets_geometry_object_310_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_311 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_311.inc"
+    radical_highway_sdk_scene_assets_geometry_object_311_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_312 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_312.inc"
+    radical_highway_sdk_scene_assets_geometry_object_312_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_313 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_313.inc"
+    radical_highway_sdk_scene_assets_geometry_object_313_fields_0(&radical_highway_sdk_scene_assets_geometry_model_23, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_314 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_314.inc"
+    radical_highway_sdk_scene_assets_geometry_object_314_fields_0(&radical_highway_sdk_scene_assets_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_315 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_315.inc"
+    radical_highway_sdk_scene_assets_geometry_object_315_fields_0(&radical_highway_sdk_scene_assets_geometry_model_26, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_316 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_316.inc"
+    radical_highway_sdk_scene_assets_geometry_object_316_fields_0(&radical_highway_sdk_scene_assets_geometry_model_51, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_317 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_317.inc"
+    radical_highway_sdk_scene_assets_geometry_object_317_fields_0(&radical_highway_sdk_scene_assets_geometry_model_29, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_318 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_318.inc"
+    radical_highway_sdk_scene_assets_geometry_object_318_fields_0(&radical_highway_sdk_scene_assets_geometry_model_88, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_319 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_319.inc"
+    radical_highway_sdk_scene_assets_geometry_object_319_fields_0(&radical_highway_sdk_scene_assets_geometry_model_88, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_320 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_320.inc"
+    radical_highway_sdk_scene_assets_geometry_object_320_fields_0(&radical_highway_sdk_scene_assets_geometry_model_25, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_321 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_321.inc"
+    radical_highway_sdk_scene_assets_geometry_object_321_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_322 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_322.inc"
+    radical_highway_sdk_scene_assets_geometry_object_322_fields_0(&radical_highway_sdk_scene_assets_geometry_model_89, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_323 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_323.inc"
+    radical_highway_sdk_scene_assets_geometry_object_323_fields_0(&radical_highway_sdk_scene_assets_geometry_model_89, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_324 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_324.inc"
+    radical_highway_sdk_scene_assets_geometry_object_324_fields_0(&radical_highway_sdk_scene_assets_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_325 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_325.inc"
+    radical_highway_sdk_scene_assets_geometry_object_325_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_326 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_326.inc"
+    radical_highway_sdk_scene_assets_geometry_object_326_fields_0(&radical_highway_sdk_scene_assets_geometry_model_39, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_327 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_327.inc"
+    radical_highway_sdk_scene_assets_geometry_object_327_fields_0(&radical_highway_sdk_scene_assets_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_328 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_328.inc"
+    radical_highway_sdk_scene_assets_geometry_object_328_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_329 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_329.inc"
+    radical_highway_sdk_scene_assets_geometry_object_329_fields_0(&radical_highway_sdk_scene_assets_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_330 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_330.inc"
+    radical_highway_sdk_scene_assets_geometry_object_330_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_331 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_331.inc"
+    radical_highway_sdk_scene_assets_geometry_object_331_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_332 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_332.inc"
+    radical_highway_sdk_scene_assets_geometry_object_332_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_333 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_333.inc"
+    radical_highway_sdk_scene_assets_geometry_object_333_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_334 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_334.inc"
+    radical_highway_sdk_scene_assets_geometry_object_334_fields_0(&radical_highway_sdk_scene_assets_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_335 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_335.inc"
+    radical_highway_sdk_scene_assets_geometry_object_335_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_336 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_336.inc"
+    radical_highway_sdk_scene_assets_geometry_object_336_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_337 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_337.inc"
+    radical_highway_sdk_scene_assets_geometry_object_337_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_338 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_338.inc"
+    radical_highway_sdk_scene_assets_geometry_object_338_fields_0(&radical_highway_sdk_scene_assets_geometry_model_21, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_339 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_339.inc"
+    radical_highway_sdk_scene_assets_geometry_object_339_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_340 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_340.inc"
+    radical_highway_sdk_scene_assets_geometry_object_340_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_341 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_341.inc"
+    radical_highway_sdk_scene_assets_geometry_object_341_fields_0(&radical_highway_sdk_scene_assets_geometry_model_67, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_342 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_342.inc"
+    radical_highway_sdk_scene_assets_geometry_object_342_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_343 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_343.inc"
+    radical_highway_sdk_scene_assets_geometry_object_343_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_344 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_344.inc"
+    radical_highway_sdk_scene_assets_geometry_object_344_fields_0(&radical_highway_sdk_scene_assets_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_345 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_345.inc"
+    radical_highway_sdk_scene_assets_geometry_object_345_fields_0(&radical_highway_sdk_scene_assets_geometry_model_68, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_346 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_346.inc"
+    radical_highway_sdk_scene_assets_geometry_object_346_fields_0(&radical_highway_sdk_scene_assets_geometry_model_83, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_347 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_347.inc"
+    radical_highway_sdk_scene_assets_geometry_object_347_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_348 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_348.inc"
+    radical_highway_sdk_scene_assets_geometry_object_348_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_349 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_349.inc"
+    radical_highway_sdk_scene_assets_geometry_object_349_fields_0(&radical_highway_sdk_scene_assets_geometry_model_63, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_350 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_350.inc"
+    radical_highway_sdk_scene_assets_geometry_object_350_fields_0(&radical_highway_sdk_scene_assets_geometry_model_86, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_351 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_351.inc"
+    radical_highway_sdk_scene_assets_geometry_object_351_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_352 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_352.inc"
+    radical_highway_sdk_scene_assets_geometry_object_352_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_353 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_353.inc"
+    radical_highway_sdk_scene_assets_geometry_object_353_fields_0(&radical_highway_sdk_scene_assets_geometry_model_69, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_354 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_354.inc"
+    radical_highway_sdk_scene_assets_geometry_object_354_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_355 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_355.inc"
+    radical_highway_sdk_scene_assets_geometry_object_355_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_356 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_356.inc"
+    radical_highway_sdk_scene_assets_geometry_object_356_fields_0(&radical_highway_sdk_scene_assets_geometry_model_70, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_357 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_357.inc"
+    radical_highway_sdk_scene_assets_geometry_object_357_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};
+
+GJS_OBJECT radical_highway_sdk_scene_assets_geometry_object_358 = {
+#include "assets/stg14D/radical_highway_sdk_scene_assets_geometry_object_358.inc"
+    radical_highway_sdk_scene_assets_geometry_object_358_fields_0(&radical_highway_sdk_scene_assets_geometry_model_71, NULL, NULL)
+};

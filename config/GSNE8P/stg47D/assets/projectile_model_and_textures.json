@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_race_enemy_laser_flight_chunk_model_polygon_commands!.data:0xd43e0",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_lbl_47_data_D43E0"
+    },
+    {
+      "symbol": "short_pyramid_2p_projectile_model_vertex_commands_01!.data:0xd4534",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_short_pyramid_2p_projectile_model_vertex_commands_01"
+    },
+    {
+      "symbol": "pyramid_race_enemy_laser_spawn_chunk_model_polygon_commands!.data:0xd4648",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_lbl_47_data_D4648"
+    },
+    {
+      "symbol": "short_pyramid_2p_projectile_model_vertex_commands_02!.data:0xd4710",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_short_pyramid_2p_projectile_model_vertex_commands_02"
+    }
+  ]
+}

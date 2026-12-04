@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_miu_prison_models_collision_shapes!.data:0x38f68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_prison_lane_miu_prison_models_collision_shapes"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_materials_1!.data:0x38bb8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_materials_1"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_materials_2!.data:0x38c08",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_materials_2"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_materials_3!.data:0x38c10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_materials_3"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_materials_4!.data:0x38c18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_materials_4"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_meshes_1_display_list!.data:0x38c20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_meshes_2_display_list!.data:0x38c80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_meshes_3_display_list!.data:0x38d60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_meshes_4_display_list!.data:0x38da0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_geometry_object_model_vertex_arrays_2_components!.data:0x38774",
+      "format": "asset:Uint32:121",
+      "name": "ASSET_prison_lane_miu_prison_models_geometry_object_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_points!.data:0x381c8",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_prison_lane_miu_prison_models_points"
+    },
+    {
+      "symbol": "prison_lane_miu_prison_models_textures!.data:0x38958",
+      "format": "asset:NJS_TEX:136",
+      "name": "ASSET_prison_lane_miu_prison_models_textures"
+    }
+  ]
+}

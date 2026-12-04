@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "MizugomiColor!.data:0x69c",
+      "format": "asset:u32",
+      "name": "ASSET_MizugomiColor"
+    },
+    {
+      "symbol": "MizugomiPointSize!.data:0x66c",
+      "format": "asset:f32",
+      "name": "ASSET_MizugomiPointSize"
+    },
+    {
+      "symbol": "MizugomiRadius!.data:0x668",
+      "format": "asset:f32",
+      "name": "ASSET_MizugomiRadius"
+    },
+    {
+      "symbol": "MizugomiRotationRate!.data:0x688",
+      "format": "asset:f32",
+      "name": "ASSET_MizugomiRotationRate"
+    },
+    {
+      "symbol": "MizugomiWaves!.data:0x670",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_MizugomiWaves"
+    }
+  ]
+}

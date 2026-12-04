@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0xaeb14",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0xaeb18",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "cannons_core_rouge_solid_motion_model_collision_shapes_01!.data:0xae8dc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_cannons_core_rouge_solid_motion_model_collision_shapes_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_solid_motion_model_collision_shapes_02!.data:0xae9cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_cannons_core_rouge_solid_motion_model_collision_shapes_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_kd_door_fragment_scale!.data:0xaeabc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_AEABC"
+    },
+    {
+      "symbol": "cannons_core_rouge_kd_door_fragment_spread!.data:0xaeac0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_AEAC0"
+    },
+    {
+      "symbol": "cannons_core_rouge_kd_door_fragment_velocity!.data:0xaeac4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_37_data_AEAC4"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0xaeb1c",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_rouge_solid_motion_model_float_value_04"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0xaeb20",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_rouge_solid_motion_model_float_value_05"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0xaeb24",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_rouge_solid_motion_model_float_value_06"
+    }
+  ]
+}

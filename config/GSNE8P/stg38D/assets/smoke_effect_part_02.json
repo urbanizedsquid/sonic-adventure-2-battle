@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesDataSemanticRemaining000d8fa8000d9478SignedShortValues!.data:0xd8fa8",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_CannonsCoreKnucklesDataSemanticRemaining000d8fa8000d9478SignedShortValues"
+    }
+  ]
+}

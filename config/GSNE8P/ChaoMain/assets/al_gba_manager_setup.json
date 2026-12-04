@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "AL_GBAManagerExecutorTaskName!.rodata:0xec0",
+      "format": "asset:u8:22",
+      "name": "ASSET_AL_GBAManagerExecutorTaskName"
+    },
+    {
+      "symbol": "chaoGbaResidentSelectionIndexScale!.rodata:0xeb8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_EB8"
+    }
+  ]
+}

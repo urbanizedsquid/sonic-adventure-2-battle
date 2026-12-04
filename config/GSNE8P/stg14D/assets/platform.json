@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_platform_tilt_angular_acceleration!.data:0xa9edc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_A9EDC"
+    },
+    {
+      "symbol": "radical_highway_platform_tilt_restitution!.data:0xa9ee4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_A9EE4"
+    },
+    {
+      "symbol": "radical_highway_platform_tilt_settle_damping!.data:0xa9ee0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_A9EE0"
+    },
+    {
+      "symbol": "radical_highway_platform_tilt_settle_threshold!.data:0xa9ed8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_14_data_A9ED8"
+    },
+    {
+      "symbol": "radical_highway_object_slane_exec_float_two_1!.data:0xa9fc8",
+      "format": "asset:f32",
+      "name": "ASSET_radical_highway_object_slane_exec_float_two_1"
+    },
+    {
+      "symbol": "radical_highway_object_slane_exec_float_two_2!.data:0xa9fcc",
+      "format": "asset:f32",
+      "name": "ASSET_radical_highway_object_slane_exec_float_two_2"
+    },
+    {
+      "symbol": "radical_highway_platform_collision_shapes!.data:0xa9f68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_radical_highway_platform_collision_shapes"
+    },
+    {
+      "symbol": "radical_highway_platform_stage14_harmonic_records_1!.data:0xa9ee8",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_radical_highway_platform_stage14_harmonic_records_1"
+    },
+    {
+      "symbol": "radical_highway_platform_stage14_harmonic_records_2!.data:0xa9f08",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_radical_highway_platform_stage14_harmonic_records_2"
+    },
+    {
+      "symbol": "radical_highway_platform_stage14_harmonic_records_3!.data:0xa9f28",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_radical_highway_platform_stage14_harmonic_records_3"
+    },
+    {
+      "symbol": "radical_highway_platform_stage14_harmonic_records_4!.data:0xa9f48",
+      "format": "asset:Fields_R_s32_f32_E:4",
+      "name": "ASSET_radical_highway_platform_stage14_harmonic_records_4"
+    }
+  ]
+}

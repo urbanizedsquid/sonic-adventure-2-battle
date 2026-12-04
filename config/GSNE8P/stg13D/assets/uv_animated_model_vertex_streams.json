@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_basic_chunk_model_set_chunk_model_vertices!.data:0x211100",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_city_escape_basic_chunk_model_set_chunk_model_vertices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_ninja_materials_1!.data:0x2113c4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_city_escape_basic_chunk_model_set_ninja_materials_1"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_1_indices!.data:0x211414",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_2_indices!.data:0x211488",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_2_indices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_3_indices!.data:0x211494",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_3_indices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_4_indices!.data:0x2114b0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_4_indices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_1_texcoords!.data:0x2114bc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_1_texcoords"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_2_texcoords!.data:0x211574",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_2_texcoords"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_3_texcoords!.data:0x211584",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_3_texcoords"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_meshes_4_texcoords!.data:0x2115ac",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_meshes_4_texcoords"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_points!.data:0x21161c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_points"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_1_model_normals!.data:0x211754",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_1_model_normals"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_ninja_materials_2!.data:0x2118ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_city_escape_basic_chunk_model_set_ninja_materials_2"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_2_model_meshes_1_indices!.data:0x211900",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_2_model_meshes_1_texcoords!.data:0x211920",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_2_model_meshes_1_texcoords"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_2_model_points!.data:0x211968",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_2_model_points"
+    },
+    {
+      "symbol": "city_escape_basic_chunk_model_set_object_2_model_normals!.data:0x2119c8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_city_escape_basic_chunk_model_set_object_2_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pItemMonitorCollision!.data:0x144058",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_PyramidCave2pItemMonitorCollision"
+    },
+    {
+      "symbol": "shared_sikake_01_04_assets_signed_halfwords_1!.data:0x1436cc",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_shared_sikake_01_04_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_sikake_01_04_assets_cnk_normal_stream30_records!.data:0x143764",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_shared_sikake_01_04_assets_cnk_normal_stream30_records"
+    },
+    {
+      "symbol": "shared_sikake_01_04_assets_signed_halfwords_2!.data:0x143a58",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_shared_sikake_01_04_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_sikake_01_04_assets_cnk_normal_stream14_records_1!.data:0x143bbc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_sikake_01_04_assets_cnk_normal_stream14_records_1"
+    },
+    {
+      "symbol": "shared_sikake_01_04_assets_signed_halfwords_3!.data:0x143d30",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_shared_sikake_01_04_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_sikake_01_04_assets_cnk_normal_stream14_records_2!.data:0x143ee4",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_sikake_01_04_assets_cnk_normal_stream14_records_2"
+    }
+  ]
+}

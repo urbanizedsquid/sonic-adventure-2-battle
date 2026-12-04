@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_kumi_enemy_chunk_object_02_child_object_model_polygon_stream!.data:0xdf100",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_path_bomber_variant_meshes_part_02_polygon_stream"
+    },
+    {
+      "symbol": "mad_space_kumi_enemy_chunk_object_02_child_object_model_vertex_stream!.data:0xdf1bc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_path_bomber_variant_meshes_part_02_vertex_stream"
+    }
+  ]
+}

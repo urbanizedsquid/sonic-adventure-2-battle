@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_ground_enemy_models_angle_keys!.data:0x14f01c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_hidden_base_2p_ground_enemy_models_angle_keys"
+    },
+    {
+      "symbol": "hidden_base_2p_ground_enemy_models_vector_keys!.data:0x14f04c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_hidden_base_2p_ground_enemy_models_vector_keys"
+    },
+    {
+      "symbol": "hidden_base_2p_ground_enemy_models_01_vertices!.data:0x14d88c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_hidden_base_2p_ground_enemy_models_01_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_ground_enemy_models_02_vertices!.data:0x14de30",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_hidden_base_2p_ground_enemy_models_02_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_ground_enemy_models_03_vertices!.data:0x14e234",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_hidden_base_2p_ground_enemy_models_03_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_ground_enemy_models_04_vertices!.data:0x14e900",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_hidden_base_2p_ground_enemy_models_04_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_ground_enemy_models_05_vertices!.data:0x14eeb0",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_hidden_base_2p_ground_enemy_models_05_vertices"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0x14e4d0",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0x14edf4",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0x14d5b0",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0x14dcd8",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0x14e00c",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_palmetto_models_geometry_materials_1!.data:0x91d40",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_dry_lagoon_palmetto_models_geometry_materials_1"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_geometry_materials_2!.data:0x91d90",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_palmetto_models_geometry_materials_2"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_geometry_materials_3!.data:0x91d98",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_dry_lagoon_palmetto_models_geometry_materials_3"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_materials!.data:0x92474",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_dry_lagoon_palmetto_models_materials"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_object_model_meshes_1_indices!.data:0x92488",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_dry_lagoon_palmetto_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_geometry_meshes_1_display_list!.data:0x91dc0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_dry_lagoon_palmetto_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_geometry_meshes_2_display_list!.data:0x91e80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_dry_lagoon_palmetto_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_geometry_meshes_3_display_list!.data:0x91f60",
+      "format": "asset:Uint8:1216",
+      "name": "ASSET_dry_lagoon_palmetto_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_geometry_model_vertex_arrays_2_components!.data:0x914d8",
+      "format": "asset:Uint32:214",
+      "name": "ASSET_dry_lagoon_palmetto_models_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_points_1!.data:0x90ad0",
+      "format": "asset:NJS_POINT3:214",
+      "name": "ASSET_dry_lagoon_palmetto_models_points_1"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_points_2!.data:0x9252c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_dry_lagoon_palmetto_models_points_2"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_textures!.data:0x91830",
+      "format": "asset:NJS_TEX:308",
+      "name": "ASSET_dry_lagoon_palmetto_models_textures"
+    },
+    {
+      "symbol": "dry_lagoon_palmetto_models_vectors!.data:0x92694",
+      "format": "asset:NJS_VECTOR:30",
+      "name": "ASSET_dry_lagoon_palmetto_models_vectors"
+    }
+  ]
+}

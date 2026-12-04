@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_01!.data:0x1ad4f0",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_02!.data:0x1ad604",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_03!.data:0x1ad830",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_04!.data:0x1ad980",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_05!.data:0x1adecc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_06!.data:0x1ae15c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_07!.data:0x1ae1bc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_08!.data:0x1ae2a8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_08"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_09!.data:0x1ae4ac",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_09"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_10!.data:0x1ae610",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_10"
+    },
+    {
+      "symbol": "cannons_core_sonic_path_enemy_routes_path_table_11!.data:0x1ae6fc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_cannons_core_sonic_path_enemy_routes_path_table_11"
+    },
+    {
+      "symbol": "shared_scene_collision_shapes_collision_shapes_copy!.data:0x1ae928",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_shared_scene_collision_shapes_collision_shapes_copy"
+    }
+  ]
+}

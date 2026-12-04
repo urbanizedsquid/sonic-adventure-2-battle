@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_pyramid_eye_model_chunk_model_polygons!.data:0x9ea04",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_pyramid_cave_pyramid_eye_model_chunk_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_pyramid_eye_model_chunk_model_vertices!.data:0x9ea94",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_pyramid_cave_pyramid_eye_model_chunk_model_vertices"
+    }
+  ]
+}

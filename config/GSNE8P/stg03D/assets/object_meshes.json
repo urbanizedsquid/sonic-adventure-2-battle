@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_object_meshes_chunk_object_1_model_polygon_list!.data:0x13ba48",
+      "format": "asset:Sint16:165",
+      "name": "ASSET_green_forest_object_meshes_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "green_forest_object_meshes_chunk_object_2_model_polygon_list!.data:0x13be30",
+      "format": "asset:Sint16:173",
+      "name": "ASSET_green_forest_object_meshes_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "green_forest_object_meshes_chunk_object_3_model_polygon_list!.data:0x13c1f8",
+      "format": "asset:Sint16:223",
+      "name": "ASSET_green_forest_object_meshes_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "green_forest_object_meshes_chunk_object_4_model_polygon_list!.data:0x13c654",
+      "format": "asset:Sint16:203",
+      "name": "ASSET_green_forest_object_meshes_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "green_forest_object_meshes_chunk_object_5_model_polygon_list!.data:0x13ca58",
+      "format": "asset:Sint16:131",
+      "name": "ASSET_green_forest_object_meshes_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "green_forest_object_meshes_signed_halfwords!.data:0x13cd3c",
+      "format": "asset:Sint16:183",
+      "name": "ASSET_green_forest_object_meshes_signed_halfwords"
+    },
+    {
+      "symbol": "green_forest_object_meshes_vertex_list_1!.data:0x13bb94",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_green_forest_object_meshes_vertex_list_1"
+    },
+    {
+      "symbol": "green_forest_object_meshes_vertex_list_2!.data:0x13bf8c",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_green_forest_object_meshes_vertex_list_2"
+    },
+    {
+      "symbol": "green_forest_object_meshes_vertex_list_3!.data:0x13c3b8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_green_forest_object_meshes_vertex_list_3"
+    },
+    {
+      "symbol": "green_forest_object_meshes_vertex_list_4!.data:0x13c7ec",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_green_forest_object_meshes_vertex_list_4"
+    },
+    {
+      "symbol": "green_forest_object_meshes_vertex_list_5!.data:0x13cb60",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_green_forest_object_meshes_vertex_list_5"
+    },
+    {
+      "symbol": "green_forest_object_meshes_vertex_list_6!.data:0x13ceac",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_green_forest_object_meshes_vertex_list_6"
+    }
+  ]
+}

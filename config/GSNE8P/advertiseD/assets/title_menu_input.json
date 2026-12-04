@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "niseTitleAttractStages!.data:0x398",
+      "format": "asset:Fields_R_s32_s32_E:6",
+      "name": "ASSET_niseTitleAttractStages"
+    },
+    {
+      "symbol": "niseTitleQuickMatchPresets!.data:0x428",
+      "format": "asset:Fields_R_s32_s32_s32_s32_E:2",
+      "name": "ASSET_niseTitleQuickMatchPresets"
+    },
+    {
+      "symbol": "advertise_advsng_1_adx_name_01!.data:0x454",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_advsng_1_adx_name_01"
+    },
+    {
+      "symbol": "advertise_advsng_2_adx_name_01!.data:0x464",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_advsng_2_adx_name_01"
+    },
+    {
+      "symbol": "advertise_title_adx_name_01!.data:0x448",
+      "format": "asset:u8:10",
+      "name": "ASSET_advertise_title_adx_name_01"
+    }
+  ]
+}

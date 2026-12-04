@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_bunchin_top_chunk_model_polygons!.data:0x62140",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_lbl_32_data_62140"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_vertex_commands_01!.data:0x622d4",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_meteor_herd_bunchin_models_vertex_commands_01"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_frame_chunk_model_polygons!.data:0x6263c",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_lbl_32_data_6263C"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_vertex_commands_02!.data:0x626ec",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_meteor_herd_bunchin_models_vertex_commands_02"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_points_01!.data:0x62950",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_meteor_herd_bunchin_models_points_01"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_vectors_01!.data:0x62a70",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_meteor_herd_bunchin_models_vectors_01"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_ginja_materials!.data:0x62bc0",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_meteor_herd_bunchin_models_ginja_materials"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_byte_stream!.data:0x62c00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_meteor_herd_bunchin_models_byte_stream"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_ninja_materials!.data:0x62cd4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_bunchin_models_ninja_materials"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_model_mesh_sets_polygon_indices!.data:0x62ce8",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_meteor_herd_bunchin_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_points_02!.data:0x62d2c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_meteor_herd_bunchin_models_points_02"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_vectors_02!.data:0x62d8c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_meteor_herd_bunchin_models_vectors_02"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_lower_surface_model_polygons!.data:0x62e70",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_lbl_32_data_62E70"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_vertex_commands_03!.data:0x630cc",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_meteor_herd_bunchin_models_vertex_commands_03"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_upper_surface_model_polygons!.data:0x63330",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_lbl_32_data_63330"
+    },
+    {
+      "symbol": "meteor_herd_bunchin_models_vertex_commands_04!.data:0x63350",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_meteor_herd_bunchin_models_vertex_commands_04"
+    }
+  ]
+}

@@ -1,0 +1,874 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_vertex_model_01_polygon_commands!.data:0xc76b4",
+      "format": "asset:Sint16:530",
+      "name": "ASSET_hidden_base_2p_vertex_model_01_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_01!.data:0xc7ad8",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_01"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_02_polygon_commands!.data:0xc80dc",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_02_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_02!.data:0xc8544",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_02"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_03_polygon_commands!.data:0xc8b48",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_03_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_03!.data:0xc8f24",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_03"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_04_polygon_commands!.data:0xc9528",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_hidden_base_2p_vertex_model_04_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_04!.data:0xc9958",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_04"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_05_polygon_commands!.data:0xc9f5c",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_hidden_base_2p_vertex_model_05_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_05!.data:0xca3e0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_05"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_06_polygon_commands!.data:0xca9e4",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_06_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_06!.data:0xcadc0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_06"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_07_polygon_commands!.data:0xcb3c4",
+      "format": "asset:Sint16:550",
+      "name": "ASSET_hidden_base_2p_vertex_model_07_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_07!.data:0xcb810",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_07"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_08_polygon_commands!.data:0xcbe14",
+      "format": "asset:Sint16:592",
+      "name": "ASSET_hidden_base_2p_vertex_model_08_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_08!.data:0xcc2b4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_08"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_09_polygon_commands!.data:0xcc8b8",
+      "format": "asset:Sint16:544",
+      "name": "ASSET_hidden_base_2p_vertex_model_09_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_09!.data:0xcccf8",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_09"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_10_polygon_commands!.data:0xcd2fc",
+      "format": "asset:Sint16:516",
+      "name": "ASSET_hidden_base_2p_vertex_model_10_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_10!.data:0xcd704",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_10"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_11_polygon_commands!.data:0xcdd08",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_11_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_11!.data:0xce170",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_11"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_12_polygon_commands!.data:0xce774",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_hidden_base_2p_vertex_model_12_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_12!.data:0xceb6c",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_12"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_13_polygon_commands!.data:0xcf170",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_13_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_13!.data:0xcf54c",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_13"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_14_polygon_commands!.data:0xcfb50",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_hidden_base_2p_vertex_model_14_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_14!.data:0xcffd4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_14"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_15_polygon_commands!.data:0xd05d8",
+      "format": "asset:Sint16:572",
+      "name": "ASSET_hidden_base_2p_vertex_model_15_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_15!.data:0xd0a50",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_15"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_16_polygon_commands!.data:0xd1054",
+      "format": "asset:Sint16:614",
+      "name": "ASSET_hidden_base_2p_vertex_model_16_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_16!.data:0xd1520",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_16"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_17_polygon_commands!.data:0xd1b24",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_17_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_17!.data:0xd1f00",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_17"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_18_polygon_commands!.data:0xd2504",
+      "format": "asset:Sint16:530",
+      "name": "ASSET_hidden_base_2p_vertex_model_18_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_18!.data:0xd2928",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_18"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_19_polygon_commands!.data:0xd2f2c",
+      "format": "asset:Sint16:592",
+      "name": "ASSET_hidden_base_2p_vertex_model_19_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_19!.data:0xd33cc",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_19"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_20_polygon_commands!.data:0xd39d0",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_20_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_20!.data:0xd3dac",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_20"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_21_polygon_commands!.data:0xd43b0",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_hidden_base_2p_vertex_model_21_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_21!.data:0xd4834",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_21"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_22_polygon_commands!.data:0xd4e38",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_hidden_base_2p_vertex_model_22_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_22!.data:0xd52bc",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_22"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_23_polygon_commands!.data:0xd58c0",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_23_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_23!.data:0xd5d28",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_23"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_24_polygon_commands!.data:0xd632c",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_24_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_24!.data:0xd67c0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_24"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_25_polygon_commands!.data:0xd6dc4",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_25_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_25!.data:0xd7220",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_25"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_26_polygon_commands!.data:0xd7824",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_hidden_base_2p_vertex_model_26_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_26!.data:0xd7c54",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_26"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_27_polygon_commands!.data:0xd8258",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_27_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_27!.data:0xd86c0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_27"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_28_polygon_commands!.data:0xd8cc4",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_28_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_28!.data:0xd9120",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_28"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_29_polygon_commands!.data:0xd9724",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_29_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_29!.data:0xd9b80",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_29"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_30_polygon_commands!.data:0xda184",
+      "format": "asset:Sint16:592",
+      "name": "ASSET_hidden_base_2p_vertex_model_30_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_30!.data:0xda624",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_30"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_31_polygon_commands!.data:0xdac28",
+      "format": "asset:Sint16:502",
+      "name": "ASSET_hidden_base_2p_vertex_model_31_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_31!.data:0xdb014",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_31"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_32_polygon_commands!.data:0xdb618",
+      "format": "asset:Sint16:600",
+      "name": "ASSET_hidden_base_2p_vertex_model_32_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_32!.data:0xdbac8",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_32"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_33_polygon_commands!.data:0xdc0cc",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_33_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_33!.data:0xdc4a8",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_33"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_34_polygon_commands!.data:0xdcaac",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_34_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_34!.data:0xdcf14",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_34"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_35_polygon_commands!.data:0xdd518",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_35_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_35!.data:0xdd8f4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_35"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_36_polygon_commands!.data:0xddef8",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_36_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_36!.data:0xde354",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_36"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_37_polygon_commands!.data:0xde958",
+      "format": "asset:Sint16:572",
+      "name": "ASSET_hidden_base_2p_vertex_model_37_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_37!.data:0xdedd0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_37"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_38_polygon_commands!.data:0xdf3d4",
+      "format": "asset:Sint16:530",
+      "name": "ASSET_hidden_base_2p_vertex_model_38_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_38!.data:0xdf7f8",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_38"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_39_polygon_commands!.data:0xdfdfc",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_39_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_39!.data:0xe0258",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_39"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_40_polygon_commands!.data:0xe085c",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_40_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_40!.data:0xe0cc4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_40"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_41_polygon_commands!.data:0xe12c8",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_41_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_41!.data:0xe1730",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_41"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_42_polygon_commands!.data:0xe1d34",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_42_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_42!.data:0xe2110",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_42"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_43_polygon_commands!.data:0xe2714",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_43_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_43!.data:0xe2ba8",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_43"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_44_polygon_commands!.data:0xe31ac",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_44_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_44!.data:0xe3614",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_44"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_45_polygon_commands!.data:0xe3c18",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_hidden_base_2p_vertex_model_45_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_45!.data:0xe4048",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_45"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_46_polygon_commands!.data:0xe464c",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_hidden_base_2p_vertex_model_46_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_46!.data:0xe4ad0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_46"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_47_polygon_commands!.data:0xe50d4",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_47_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_47!.data:0xe5530",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_47"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_48_polygon_commands!.data:0xe5b34",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_hidden_base_2p_vertex_model_48_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_48!.data:0xe5f64",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_48"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_49_polygon_commands!.data:0xe6568",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_hidden_base_2p_vertex_model_49_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_49!.data:0xe69ec",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_49"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_50_polygon_commands!.data:0xe6ff0",
+      "format": "asset:Sint16:592",
+      "name": "ASSET_hidden_base_2p_vertex_model_50_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_50!.data:0xe7490",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_50"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_51_polygon_commands!.data:0xe7a94",
+      "format": "asset:Sint16:592",
+      "name": "ASSET_hidden_base_2p_vertex_model_51_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_51!.data:0xe7f34",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_51"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_52_polygon_commands!.data:0xe8538",
+      "format": "asset:Sint16:530",
+      "name": "ASSET_hidden_base_2p_vertex_model_52_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_52!.data:0xe895c",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_52"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_53_polygon_commands!.data:0xe8f60",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_53_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_53!.data:0xe93bc",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_53"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_54_polygon_commands!.data:0xe99c0",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_hidden_base_2p_vertex_model_54_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_54!.data:0xe9df0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_54"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_55_polygon_commands!.data:0xea3f4",
+      "format": "asset:Sint16:516",
+      "name": "ASSET_hidden_base_2p_vertex_model_55_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_55!.data:0xea7fc",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_55"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_56_polygon_commands!.data:0xeae00",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_56_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_56!.data:0xeb1dc",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_56"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_57_polygon_commands!.data:0xeb7e0",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_57_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_57!.data:0xebc48",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_57"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_58_polygon_commands!.data:0xec24c",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_58_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_58!.data:0xec6e0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_58"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_59_polygon_commands!.data:0xecce4",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_59_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_59!.data:0xed178",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_59"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_60_polygon_commands!.data:0xed77c",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_60_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_60!.data:0xedbe4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_60"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_61_polygon_commands!.data:0xee1e8",
+      "format": "asset:Sint16:502",
+      "name": "ASSET_hidden_base_2p_vertex_model_61_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_61!.data:0xee5d4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_61"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_62_polygon_commands!.data:0xeebd8",
+      "format": "asset:Sint16:550",
+      "name": "ASSET_hidden_base_2p_vertex_model_62_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_62!.data:0xef024",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_62"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_63_polygon_commands!.data:0xef628",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_63_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_63!.data:0xefa04",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_63"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_64_polygon_commands!.data:0xf0008",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_64_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_64!.data:0xf03e4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_64"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_65_polygon_commands!.data:0xf09e8",
+      "format": "asset:Sint16:550",
+      "name": "ASSET_hidden_base_2p_vertex_model_65_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_65!.data:0xf0e34",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_65"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_66_polygon_commands!.data:0xf1438",
+      "format": "asset:Sint16:502",
+      "name": "ASSET_hidden_base_2p_vertex_model_66_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_66!.data:0xf1824",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_66"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_67_polygon_commands!.data:0xf1e28",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_67_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_67!.data:0xf2284",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_67"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_68_polygon_commands!.data:0xf2888",
+      "format": "asset:Sint16:592",
+      "name": "ASSET_hidden_base_2p_vertex_model_68_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_68!.data:0xf2d28",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_68"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_69_polygon_commands!.data:0xf332c",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_69_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_69!.data:0xf3788",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_69"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_70_polygon_commands!.data:0xf3d8c",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_70_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_70!.data:0xf41f4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_70"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_71_polygon_commands!.data:0xf47f8",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_71_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_71!.data:0xf4c8c",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_71"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_72_polygon_commands!.data:0xf5290",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_72_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_72!.data:0xf5724",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_72"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_73_polygon_commands!.data:0xf5d28",
+      "format": "asset:Sint16:550",
+      "name": "ASSET_hidden_base_2p_vertex_model_73_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_73!.data:0xf6174",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_73"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_74_polygon_commands!.data:0xf6778",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_74_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_74!.data:0xf6c0c",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_74"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_75_polygon_commands!.data:0xf7210",
+      "format": "asset:Sint16:572",
+      "name": "ASSET_hidden_base_2p_vertex_model_75_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_75!.data:0xf7688",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_75"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_76_polygon_commands!.data:0xf7c8c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_hidden_base_2p_vertex_model_76_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_76!.data:0xf80bc",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_76"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_77_polygon_commands!.data:0xf86c0",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_77_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_77!.data:0xf8b1c",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_77"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_78_polygon_commands!.data:0xf9120",
+      "format": "asset:Sint16:592",
+      "name": "ASSET_hidden_base_2p_vertex_model_78_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_78!.data:0xf95c0",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_78"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_79_polygon_commands!.data:0xf9bc4",
+      "format": "asset:Sint16:578",
+      "name": "ASSET_hidden_base_2p_vertex_model_79_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_79!.data:0xfa048",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_79"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_80_polygon_commands!.data:0xfa64c",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_80_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_80!.data:0xfaaa8",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_80"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_81_polygon_commands!.data:0xfb0ac",
+      "format": "asset:Sint16:564",
+      "name": "ASSET_hidden_base_2p_vertex_model_81_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_81!.data:0xfb514",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_81"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_82_polygon_commands!.data:0xfbb18",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_82_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_82!.data:0xfbfac",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_82"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_83_polygon_commands!.data:0xfc5b0",
+      "format": "asset:Sint16:558",
+      "name": "ASSET_hidden_base_2p_vertex_model_83_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_83!.data:0xfca0c",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_83"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_84_polygon_commands!.data:0xfd010",
+      "format": "asset:Sint16:586",
+      "name": "ASSET_hidden_base_2p_vertex_model_84_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_84!.data:0xfd4a4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_84"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_85_polygon_commands!.data:0xfdaa8",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_hidden_base_2p_vertex_model_85_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_85!.data:0xfde84",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_85"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_86_polygon_commands!.data:0xfe488",
+      "format": "asset:Sint16:502",
+      "name": "ASSET_hidden_base_2p_vertex_model_86_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_86!.data:0xfe874",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_86"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_model_87_polygon_commands!.data:0xfee78",
+      "format": "asset:Sint16:550",
+      "name": "ASSET_hidden_base_2p_vertex_model_87_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_vertex_vertex_commands_87!.data:0xff2c4",
+      "format": "asset:CnkDiffuseStream94",
+      "name": "ASSET_hidden_base_2p_vertex_vertex_commands_87"
+    }
+  ]
+}

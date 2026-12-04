@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreSonicElevatorPillarFloatValues_01!.rodata:0x2a8",
+      "format": "asset:float:1",
+      "name": "ASSET_CannonsCoreSonicElevatorPillarFloatValues_01"
+    },
+    {
+      "symbol": "CannonsCoreSonicElevatorPillarFloatValues_02!.rodata:0x2ac",
+      "format": "asset:float:1",
+      "name": "ASSET_CannonsCoreSonicElevatorPillarFloatValues_02"
+    }
+  ]
+}

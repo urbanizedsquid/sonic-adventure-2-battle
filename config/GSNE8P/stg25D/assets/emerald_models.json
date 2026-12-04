@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_emerald_models_signed_words!.data:0xdabe4",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_emerald_models_signed_words"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_0_polygon_list!.data:0xda700",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_1_polygon_list!.data:0xda88c",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_2_polygon_list!.data:0xdaa50",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_polygon_list_copy_3"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_0_vertex_commands!.data:0xda748",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_1_vertex_commands!.data:0xda8dc",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "emerald_directional_tint_model_2_vertex_commands!.data:0xdaa98",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_shared_enemy_texture_and_chunk_models_vertex_commands_copy_3"
+    }
+  ]
+}

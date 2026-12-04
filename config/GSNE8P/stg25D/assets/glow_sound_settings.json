@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "GlowSoundRadius!.data:0xab884",
+      "format": "asset:f32",
+      "name": "ASSET_GlowSoundRadius"
+    },
+    {
+      "symbol": "GlowSoundVolume!.data:0xab880",
+      "format": "asset:s32",
+      "name": "ASSET_GlowSoundVolume"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pool_quest_enemy_bullet_trail_chunk_model_polygon_commands!.data:0x86158",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_49_data_86158"
+    },
+    {
+      "symbol": "aquatic_mine_2p_projectile_collision_and_models_vertices!.data:0x861a8",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_aquatic_mine_2p_projectile_collision_and_models_vertices"
+    }
+  ]
+}

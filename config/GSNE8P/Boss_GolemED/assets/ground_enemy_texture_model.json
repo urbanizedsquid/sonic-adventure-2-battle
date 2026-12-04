@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_variant_models_chunk_object_1_model_polygons!.data:0x116670",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_variant_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "egg_golem_eggman_ground_enemy_variant_models_chunk_object_1_model_vertices!.data:0x1167bc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_egg_golem_eggman_ground_enemy_variant_models_chunk_object_1_model_vertices"
+    }
+  ]
+}

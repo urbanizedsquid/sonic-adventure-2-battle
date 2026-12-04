@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_obake_angle_keys_8!.data:0x8bad4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_flying_dog_obake_angle_keys_8"
+    },
+    {
+      "symbol": "flying_dog_obake_float_keys_4!.data:0x8bb14",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_flying_dog_obake_float_keys_4"
+    },
+    {
+      "symbol": "flying_dog_obake_angle_keys_9!.data:0x8bb54",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_flying_dog_obake_angle_keys_9"
+    },
+    {
+      "symbol": "flying_dog_obake_float_keys_5!.data:0x8bb94",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_flying_dog_obake_float_keys_5"
+    },
+    {
+      "symbol": "flying_dog_obake_angle_keys_10!.data:0x8bbd4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_flying_dog_obake_angle_keys_10"
+    },
+    {
+      "symbol": "flying_dog_obake_float_keys_6!.data:0x8bc14",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_flying_dog_obake_float_keys_6"
+    }
+  ]
+}

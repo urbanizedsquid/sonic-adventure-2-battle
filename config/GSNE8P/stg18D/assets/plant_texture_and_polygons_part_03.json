@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_stage_vectors_2!.data:0x670ac",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_stage_vectors_2"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vertex_commands_34!.data:0x665a0",
+      "format": "asset:CnkDiffuseStream171",
+      "name": "ASSET_dry_lagoon_stage_vertex_commands_34"
+    }
+  ]
+}

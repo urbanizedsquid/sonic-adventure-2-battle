@@ -1,0 +1,314 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_hill_scene_resources_signed_halfwords_1!.data:0x50e78",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_pumpkin_hill_scene_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_vertex_commands_1!.data:0x51148",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_pumpkin_hill_scene_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_signed_halfwords_2!.data:0x51e68",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pumpkin_hill_scene_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_vertex_commands_2!.data:0x51eb8",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_pumpkin_hill_scene_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_signed_halfwords_3!.data:0x51fb0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_pumpkin_hill_scene_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_vertex_commands_3!.data:0x52000",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_pumpkin_hill_scene_resources_vertex_commands_3"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_1_model_polygons!.data:0x5215c",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_1_model_vertices!.data:0x52264",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_2_model_polygons!.data:0x52440",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_2_model_vertices!.data:0x52540",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_3_model_polygons!.data:0x526ec",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_3_model_vertices!.data:0x527f8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_4_model_polygons!.data:0x529a4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_4_model_vertices!.data:0x52a64",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_5_model_polygons!.data:0x52bc8",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_5_model_vertices!.data:0x52cd0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_6_model_polygons!.data:0x52eac",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_6_model_vertices!.data:0x52ee0",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_7_model_polygons!.data:0x52f9c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_7_model_vertices!.data:0x52fd0",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_8_polygons!.data:0x5308c",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_8_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_8_vertices!.data:0x5333c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_8_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_9_polygons!.data:0x53740",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_9_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_9_vertices!.data:0x538b4",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_9_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_float_keys_1!.data:0x53b38",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_pumpkin_hill_scene_resources_float_keys_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_1!.data:0x53b58",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_1"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_2!.data:0x53b78",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_3!.data:0x53c18",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_3"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_4!.data:0x53cb8",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_4"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_5!.data:0x53d58",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_5"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_6!.data:0x53df8",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_6"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_7!.data:0x53e98",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_7"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_8!.data:0x53eb8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_8"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_9!.data:0x53ed8",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_9"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_8_model_polygons!.data:0x5405c",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_8_model_vertices!.data:0x54164",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_9_model_polygons!.data:0x54340",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_9_model_vertices!.data:0x54440",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_10_model_polygons!.data:0x545ec",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_10_model_vertices!.data:0x546f8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_11_model_polygons!.data:0x548a4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_11_model_vertices!.data:0x54964",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_12_model_polygons!.data:0x54ac8",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_12_model_vertices!.data:0x54bd0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_13_model_polygons!.data:0x54dac",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_13_model_vertices!.data:0x54de0",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_14_model_polygons!.data:0x54e9c",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_object_14_model_vertices!.data:0x54ed0",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_17_polygons!.data:0x54f8c",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_17_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_17_vertices!.data:0x5523c",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_17_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_18_polygons!.data:0x55640",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_18_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_chunk_model_18_vertices!.data:0x557b4",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_pumpkin_hill_scene_resources_chunk_model_18_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_float_keys_2!.data:0x55a38",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_float_keys_2"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_10!.data:0x55b78",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_10"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_11!.data:0x55b98",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_11"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_12!.data:0x55cd8",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_12"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_13!.data:0x55e18",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_13"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_14!.data:0x55f58",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_14"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_15!.data:0x56098",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_15"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_16!.data:0x561d8",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_16"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_17!.data:0x56318",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_17"
+    },
+    {
+      "symbol": "pumpkin_hill_scene_resources_angle_keys_18!.data:0x56458",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_pumpkin_hill_scene_resources_angle_keys_18"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_shouko_03_chunk_model_vertices!.data:0x1c0398",
+      "format": "asset:Fields_R_u32_u32_A25_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_lbl_10_data_1C0398"
+    },
+    {
+      "symbol": "metalharbor_enemy_shouko_halfwords!.data:0x1bd2e4",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_lbl_10_data_1BD2E4"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_4_model_polygons!.data:0x1bdde0",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_lbl_10_data_1BDDE0"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_3_model_polygons!.data:0x1be09c",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_lbl_10_data_1BE09C"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_2_model_polygons!.data:0x1be358",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_lbl_10_data_1BE358"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_model_polygons!.data:0x1be874",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_lbl_10_data_1BE874"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_model_polygons!.data:0x1bebfc",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_lbl_10_data_1BEBFC"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_chunk_object_01_model_polygons!.data:0x1bf118",
+      "format": "asset:Sint16:758",
+      "name": "ASSET_lbl_10_data_1BF118"
+    },
+    {
+      "symbol": "enemy_shouko_02_chunk_polygon_list!.data:0x1bfe80",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_10_data_1BFE80"
+    },
+    {
+      "symbol": "enemy_shouko_03_chunk_polygon_list!.data:0x1c0278",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_lbl_10_data_1C0278"
+    },
+    {
+      "symbol": "metalharbor_enemy_shouko_data!.data:0x1bd6dc",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_lbl_10_data_1BD6DC"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_4_model_vertices!.data:0x1bdec0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_10_data_1BDEC0"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_3_model_vertices!.data:0x1be17c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_10_data_1BE17C"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_2_model_vertices!.data:0x1be5a8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_lbl_10_data_1BE5A8"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_sibling_model_vertices!.data:0x1be9c0",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_lbl_10_data_1BE9C0"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_01_child_model_vertices!.data:0x1bee4c",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_lbl_10_data_1BEE4C"
+    },
+    {
+      "symbol": "metal_harbor_enemy_shouko_chunk_object_01_model_vertices!.data:0x1bf704",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_lbl_10_data_1BF704"
+    },
+    {
+      "symbol": "enemy_shouko_02_chunk_model_vertices!.data:0x1bffac",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_lbl_10_data_1BFFAC"
+    }
+  ]
+}

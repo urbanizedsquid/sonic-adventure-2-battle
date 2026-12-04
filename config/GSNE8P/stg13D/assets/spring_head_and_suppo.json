@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_08_geometry_vertex_arrays_2_1_components!.data:0x20fd64",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_city_escape_sikake_08_geometry_vertex_arrays_2_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_vertex_arrays_2_2_components!.data:0x20ff2c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_city_escape_sikake_08_geometry_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_vertex_arrays_2_3_components!.data:0x2100f4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_city_escape_sikake_08_geometry_vertex_arrays_2_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_2_1_materials!.data:0x210274",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_2_2_materials!.data:0x2102c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_2_3_materials!.data:0x2102cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_2_3_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_2_1_display_list!.data:0x2102e0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_2_2_display_list!.data:0x210400",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_08_geometry_meshes_2_3_display_list!.data:0x210460",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_city_escape_sikake_08_geometry_meshes_2_3_display_list"
+    }
+  ]
+}

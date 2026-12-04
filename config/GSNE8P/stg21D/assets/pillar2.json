@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_sand_ocean_pillar_collision_collision_shapes!.data:0x59590",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_sand_ocean_sand_ocean_pillar_collision_collision_shapes"
+    }
+  ]
+}

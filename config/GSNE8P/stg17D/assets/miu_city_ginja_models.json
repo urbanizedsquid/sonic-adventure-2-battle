@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_miu_city_ginja_models_collision_shapes!.data:0x7e734",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_mission_street_miu_city_ginja_models_collision_shapes"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_materials_1!.data:0x7e304",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_materials_1"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_materials_2!.data:0x7e3d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_materials_2"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_materials_3!.data:0x7e61c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_materials_3"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_meshes_1_1_display_list!.data:0x7e360",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_meshes_2_1_display_list!.data:0x7e420",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_meshes_2_2_display_list!.data:0x7e480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_meshes_3_1_display_list!.data:0x7e680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x7e59c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_points_2!.data:0x7e53c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mission_street_miu_city_ginja_models_points_2"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_textures_2!.data:0x7e5bc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mission_street_miu_city_ginja_models_textures_2"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x7e140",
+      "format": "asset:Uint32:41",
+      "name": "ASSET_mission_street_miu_city_ginja_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_points_1!.data:0x7df54",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_mission_street_miu_city_ginja_models_points_1"
+    },
+    {
+      "symbol": "mission_street_miu_city_ginja_models_textures_1!.data:0x7e1e4",
+      "format": "asset:NJS_TEX:56",
+      "name": "ASSET_mission_street_miu_city_ginja_models_textures_1"
+    }
+  ]
+}

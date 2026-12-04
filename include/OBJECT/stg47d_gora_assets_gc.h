@@ -1,0 +1,27 @@
+#ifndef STG47D_GORA_ASSETS_GC_H
+#define STG47D_GORA_ASSETS_GC_H
+#include <samt/core.h>
+#include <samt/ninja/njmotion.h>
+#include <samt/ninja/njtexture.h>
+
+extern char shared_gora_texture_and_polygon_data_gora2_texture_name[6];
+extern char shared_gora_texture_and_polygon_data_g_eye_texture_name[6];
+extern char shared_gora_texture_and_polygon_data_uni1_texture_name[5];
+extern char short_pyramid_2p_gora_motion_gora1_texture_name[6];
+extern char short_pyramid_2p_gora_motion_f_ball_texture_name[7];
+extern char short_pyramid_2p_gora_motion_pupuru1_texture_name[8];
+extern char short_pyramid_2p_gora_motion_pupuru2_texture_name[8];
+extern char short_pyramid_2p_gora_motion_pupuru3_texture_name[8];
+extern char short_pyramid_2p_gora_motion_pupuru4_texture_name[8];
+extern char short_pyramid_2p_gora_motion_pupuru5_texture_name[8];
+extern char short_pyramid_2p_gora_motion_pupuru6_texture_name[8];
+extern char short_pyramid_2p_gora_motion_pupuru7_texture_name[8];
+extern char short_pyramid_2p_gora_motion_pupuru8_texture_name[8];
+extern NJS_TEXNAME shared_gora_texture_and_polygon_data_texture_names_copy[3];
+extern NJS_TEXLIST shared_stg47_d_f4_a00_texture_list;
+extern NJS_MKEY_A short_pyramid_2p_gora_motion_angle_keys[4];
+extern NJS_MDATA2 short_pyramid_2p_gora_motion_motion_tracks[1];
+extern NJS_MOTION short_pyramid_2p_gora_motion_motion;
+extern NJS_TEXNAME short_pyramid_2p_gora_motion_texture_descriptors[12];
+extern NJS_TEXLIST short_pyramid_2p_gora_motion_texture_list;
+#endif

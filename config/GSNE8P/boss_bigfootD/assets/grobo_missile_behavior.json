@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "GroboMissileTrailColors!.rodata:0x1f28",
+      "format": "asset:Fields_R_A17_u32_E",
+      "name": "ASSET_GroboMissileTrailColors"
+    },
+    {
+      "symbol": "GroboMissileTrailVertices!.rodata:0x1ea8",
+      "format": "asset:Fields_R_A8_R_f32_f32_f32_u32_E_E",
+      "name": "ASSET_GroboMissileTrailVertices"
+    },
+    {
+      "symbol": "GroboMissileLaunchDirection!.rodata:0x1e80",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_GroboMissileLaunchDirection"
+    }
+  ]
+}

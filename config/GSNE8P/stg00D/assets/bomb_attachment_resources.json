@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_bomb_attachment_resources_collision_shapes!.data:0x510a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_basic_test_bomb_attachment_resources_collision_shapes"
+    },
+    {
+      "symbol": "basic_test_bomb_attachment_resources_polygons_1!.data:0x5036c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_basic_test_bomb_attachment_resources_polygons_1"
+    },
+    {
+      "symbol": "basic_test_bomb_attachment_resources_vertices_1!.data:0x50498",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_basic_test_bomb_attachment_resources_vertices_1"
+    },
+    {
+      "symbol": "basic_test_bomb_attachment_resources_polygons_2!.data:0x505ac",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_basic_test_bomb_attachment_resources_polygons_2"
+    },
+    {
+      "symbol": "basic_test_bomb_attachment_resources_vertices_2!.data:0x507f4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_basic_test_bomb_attachment_resources_vertices_2"
+    },
+    {
+      "symbol": "basic_test_bomb_attachment_resources_polygons_3!.data:0x50b18",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_basic_test_bomb_attachment_resources_polygons_3"
+    },
+    {
+      "symbol": "basic_test_bomb_attachment_resources_vertices_3!.data:0x50de4",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_basic_test_bomb_attachment_resources_vertices_3"
+    }
+  ]
+}

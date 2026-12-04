@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_enemy_bomb_models_signed_halfwords!.data:0x94c88",
+      "format": "asset:s16:40",
+      "name": "ASSET_prison_lane_enemy_bomb_models_signed_halfwords"
+    }
+  ]
+}

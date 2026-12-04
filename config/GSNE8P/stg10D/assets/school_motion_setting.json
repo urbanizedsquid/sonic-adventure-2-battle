@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "shared_school_motion_settings_float_values_1!.data:0x8f788",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_1"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_2!.data:0x8f78c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_2"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_3!.data:0x8f790",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_3"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_4!.data:0x8f794",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_4"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_5!.data:0x8f798",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_5"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_6!.data:0x8f79c",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_6"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_7!.data:0x8f7a0",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_7"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_8!.data:0x8f7a4",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_8"
+    },
+    {
+      "symbol": "shared_school_motion_settings_float_values_9!.data:0x8f7a8",
+      "format": "asset:f32",
+      "name": "ASSET_shared_school_motion_settings_float_values_9"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_miu_chunk_scene_model_polygon_stream!.data:0xb438",
+      "format": "asset:Sint16:742",
+      "name": "ASSET_lbl_58_data_B438"
+    },
+    {
+      "symbol": "shared_miu_chunk_mesh_vertex_commands!.data:0xba04",
+      "format": "asset:CnkDiffuseStream147",
+      "name": "ASSET_shared_miu_chunk_mesh_vertex_commands"
+    }
+  ]
+}

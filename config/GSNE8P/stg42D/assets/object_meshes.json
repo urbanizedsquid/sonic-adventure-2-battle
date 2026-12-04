@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_vs_shadow_2_item_monitor_model2_polygons!.data:0x11f0c",
+      "format": "asset:Sint16:75",
+      "name": "ASSET_lbl_42_data_11F0C"
+    },
+    {
+      "symbol": "sonic_vs_shadow_2_item_monitor_model1_polygons!.data:0x12298",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_42_data_12298"
+    },
+    {
+      "symbol": "sonic_vs_shadow_2_item_monitor_model0_polygons!.data:0x12570",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_lbl_42_data_12570"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_object_meshes_vertices_01!.data:0x11fa4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_sonic_vs_shadow_final_object_meshes_vertices_01"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_object_meshes_vertices_02!.data:0x123fc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sonic_vs_shadow_final_object_meshes_vertices_02"
+    },
+    {
+      "symbol": "sonic_vs_shadow_final_object_meshes_vertices_03!.data:0x12724",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sonic_vs_shadow_final_object_meshes_vertices_03"
+    }
+  ]
+}

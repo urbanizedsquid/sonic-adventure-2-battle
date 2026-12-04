@@ -1,0 +1,4 @@
+#define iron_gate_ring_seed_drag aquatic_mine_ring_seed_drag
+#define iron_gate_ring_seed_bounce aquatic_mine_ring_seed_bounce
+#define iron_gate_ring_seed_gravity aquatic_mine_ring_seed_gravity
+#include "src/OBJECT/shared/assets/collectible/rings/ring_seed_settings.inc"

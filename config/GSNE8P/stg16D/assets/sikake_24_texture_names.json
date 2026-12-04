@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_position_y_offset!.data:0xc01bc",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_position_y_offset"
+    },
+    {
+      "symbol": "wild_canyon_mhsys_text!.data:0xc01a4",
+      "format": "asset:u8:6",
+      "name": "ASSET_wild_canyon_mhsys_text"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_07!.data:0xc01ac",
+      "format": "asset:Sint32:2",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_07"
+    }
+  ]
+}

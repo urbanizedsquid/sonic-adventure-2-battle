@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_flying_enemy_linked_models_vertex_commands!.data:0xbdd3c",
+      "format": "asset:Fields_R_u32_u32_A46_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_radical_highway_flying_enemy_linked_models_vertex_commands"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_6!.data:0xbc4d8",
+      "format": "asset:Sint16:123",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_6"
+    },
+    {
+      "symbol": "prison_lane_flying_enemy_motion_chunk_model_polygon_list!.data:0xbe1e8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_flying_enemy_models_polygon_stream"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream11_records!.data:0xbc5d0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream11_records"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream12_records_1!.data:0xbb96c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_1"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream12_records_2!.data:0xbc35c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_2"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream12_records_3!.data:0xbccc8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_3"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream12_records_4!.data:0xbd310",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream12_records_4"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream21_records!.data:0xbbc20",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream21_records"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream22_records_1!.data:0xbb5b8",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream22_records_1"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream22_records_2!.data:0xbc914",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream22_records_2"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream23_records_1!.data:0xbbfbc",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream23_records_1"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream23_records_2!.data:0xbcf7c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream23_records_2"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_cnk_normal_stream31_records!.data:0xbd684",
+      "format": "asset:CnkNormalStream31",
+      "name": "ASSET_shared_flying_enemy_models_cnk_normal_stream31_records"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_1!.data:0xbb3d8",
+      "format": "asset:Sint16:239",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_10!.data:0xbd200",
+      "format": "asset:Sint16:135",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_10"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_11!.data:0xbd48c",
+      "format": "asset:Sint16:251",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_11"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_2!.data:0xbb824",
+      "format": "asset:Sint16:163",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_3!.data:0xbbae8",
+      "format": "asset:Sint16:155",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_4!.data:0xbbe74",
+      "format": "asset:Sint16:163",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_5!.data:0xbc240",
+      "format": "asset:Sint16:141",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_7!.data:0xbc734",
+      "format": "asset:Sint16:239",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_8!.data:0xbcb80",
+      "format": "asset:Sint16:163",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_8"
+    },
+    {
+      "symbol": "shared_flying_enemy_models_signed_halfwords_9!.data:0xbce44",
+      "format": "asset:Sint16:155",
+      "name": "ASSET_shared_flying_enemy_models_signed_halfwords_9"
+    }
+  ]
+}

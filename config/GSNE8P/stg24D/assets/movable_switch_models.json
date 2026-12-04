@@ -1,0 +1,204 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_object_1_model_polygons!.data:0xb4f5c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_object_1_model_vertices!.data:0xb5014",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_object_2_model_polygons!.data:0xb5148",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_object_2_model_vertices!.data:0xb5200",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_object_3_model_polygons!.data:0xb5334",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_object_3_model_vertices!.data:0xb53ec",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_model_4_polygons!.data:0xb5520",
+      "format": "asset:Sint16:760",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_model_4_vertices!.data:0xb5b10",
+      "format": "asset:CnkNormalStream76",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_float_keys_1!.data:0xb628c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_eternal_engine_movable_switch_models_float_keys_1"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_float_keys_2!.data:0xb630c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_eternal_engine_movable_switch_models_float_keys_2"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_float_keys_3!.data:0xb638c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_eternal_engine_movable_switch_models_float_keys_3"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_signed_halfwords!.data:0xb646c",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_eternal_engine_movable_switch_models_signed_halfwords"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_vertex_commands!.data:0xb6528",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_eternal_engine_movable_switch_models_vertex_commands"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_model_5_polygons!.data:0xb6664",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_chunk_model_5_vertices!.data:0xb67b8",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_eternal_engine_movable_switch_models_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_float_keys_4!.data:0xb69ac",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_eternal_engine_movable_switch_models_float_keys_4"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_float_keys_5!.data:0xb69cc",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_eternal_engine_movable_switch_models_float_keys_5"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_object_1_model_vertex_arrays_1_components!.data:0xb6a58",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_object_1_model_vertex_arrays_2_components!.data:0xb6aa0",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_object_1_model_vertex_arrays_3_components!.data:0xb6ae8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_1_1_materials!.data:0xb6b48",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_1_1_display_list!.data:0xb6ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_object_2_model_vertex_arrays_1_components!.data:0xb6c4c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_object_2_model_vertex_arrays_2_components!.data:0xb6c94",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_object_2_model_vertex_arrays_3_components!.data:0xb6cdc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_2_1_materials!.data:0xb6d3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_2_1_display_list!.data:0xb6da0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_model_3_vertex_arrays_1_components!.data:0xb6e4c",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_model_3_vertex_arrays_2_components!.data:0xb711c",
+      "format": "asset:NJS_VECTOR:60",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_model_3_vertex_arrays_3_components!.data:0xb73ec",
+      "format": "asset:NJS_TEX:163",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_3_1_materials!.data:0xb76b8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_3_2_materials!.data:0xb7708",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_3_3_materials!.data:0xb7710",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_3_1_display_list!.data:0xb7720",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_3_2_display_list!.data:0xb7780",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_geometry_meshes_3_3_display_list!.data:0xb7880",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_eternal_engine_movable_switch_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_ninja_materials!.data:0xb7aac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_movable_switch_models_ninja_materials"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_model_meshes_1_indices!.data:0xb7ac0",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_eternal_engine_movable_switch_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_model_points!.data:0xb7b58",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_eternal_engine_movable_switch_models_model_points"
+    },
+    {
+      "symbol": "eternal_engine_movable_switch_models_model_normals!.data:0xb7c30",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_eternal_engine_movable_switch_models_model_normals"
+    }
+  ]
+}

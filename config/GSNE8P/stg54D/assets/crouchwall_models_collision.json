@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_translucent_barrier_collision_shapes!.data:0xd4d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_pyramid_cave_2p_translucent_barrier_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_2p_translucent_barrier_float_value!.data:0xd504",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_2p_translucent_barrier_float_value"
+    },
+    {
+      "symbol": "pyramid_cave_2p_translucent_barrier_signed_word!.data:0xd500",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_2p_translucent_barrier_signed_word"
+    }
+  ]
+}

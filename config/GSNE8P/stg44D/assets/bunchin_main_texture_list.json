@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "BunchinBounceDamping!.data:0x64124",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0x6412c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0x641bc",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0x641c4",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0x641c0",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0x64120",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0x6411c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0x641cc",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinPulseStep!.data:0x641d0",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinPulseStep"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0x64118",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0x64128",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0x641c8",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    },
+    {
+      "symbol": "mad_space_scene_32_materials!.data:0x63a14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_scene_32_materials"
+    },
+    {
+      "symbol": "mad_space_scene_materials_66!.data:0x63900",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_mad_space_scene_materials_66"
+    },
+    {
+      "symbol": "mad_space_scene_mesh_sets_display_list!.data:0x63940",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_scene_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_scene_model_11_normals!.data:0x63acc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mad_space_scene_model_11_normals"
+    },
+    {
+      "symbol": "mad_space_scene_model_11_positions!.data:0x63a6c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_scene_model_11_positions"
+    },
+    {
+      "symbol": "mad_space_scene_model_11_mesh_sets_polygon_indices!.data:0x63a28",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_mad_space_scene_model_11_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "BunchinUpperSurfaceModel_polygon_commands!.data:0x64070",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_BunchinUpperSurfaceModel_polygon_commands"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_04!.data:0x64090",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_mad_space_scene_vertices_04"
+    },
+    {
+      "symbol": "BunchinTopChunkModel_polygon_commands!.data:0x62e80",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_BunchinTopChunkModel_polygon_commands"
+    },
+    {
+      "symbol": "BunchinFrameChunkModel_polygon_commands!.data:0x6337c",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_BunchinFrameChunkModel_polygon_commands"
+    },
+    {
+      "symbol": "BunchinLowerSurfaceModel_polygon_commands!.data:0x63bb0",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_BunchinLowerSurfaceModel_polygon_commands"
+    },
+    {
+      "symbol": "mad_space_scene_vertex_arrays_normals_01!.data:0x637b0",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_mad_space_scene_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_scene_vertex_arrays_positions!.data:0x63690",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_mad_space_scene_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_01!.data:0x63014",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_mad_space_scene_vertices_01"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_02!.data:0x6342c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_scene_vertices_02"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_03!.data:0x63e0c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_mad_space_scene_vertices_03"
+    }
+  ]
+}

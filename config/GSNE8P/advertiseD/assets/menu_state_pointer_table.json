@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_menu_icon_defaults_hud_icon_target_values!.data:0x9e0a0",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_s32_E:3",
+      "name": "ASSET_advertise_menu_icon_defaults_hud_icon_target_values"
+    },
+    {
+      "symbol": "advertise_menu_icon_defaults_tvsetting_name!.data:0x9e0e0",
+      "format": "asset:u8:10",
+      "name": "ASSET_advertise_menu_icon_defaults_tvsetting_name"
+    },
+    {
+      "symbol": "advertise_menu_icon_defaults_tvsettingexec_name!.data:0x9e0d0",
+      "format": "asset:u8:14",
+      "name": "ASSET_advertise_menu_icon_defaults_tvsettingexec_name"
+    }
+  ]
+}

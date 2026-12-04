@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_sikake_12_13_16_models_04_vertex_arrays_normals_01!.data:0x7bfe0",
+      "format": "asset:NJS_VECTOR:52",
+      "name": "ASSET_aquatic_mine_2p_sikake_12_13_16_models_04_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_12_13_16_models_04_vertex_arrays_positions!.data:0x7bd70",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_aquatic_mine_2p_sikake_12_13_16_models_04_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_12_13_16_models_04_vertex_arrays_uvs_02!.data:0x7c250",
+      "format": "asset:NJS_TEX:153",
+      "name": "ASSET_aquatic_mine_2p_sikake_12_13_16_models_04_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_12_13_16_models_05_vertex_arrays_normals_01!.data:0x7cbd0",
+      "format": "asset:NJS_VECTOR:71",
+      "name": "ASSET_aquatic_mine_2p_sikake_12_13_16_models_05_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_12_13_16_models_05_vertex_arrays_positions!.data:0x7c87c",
+      "format": "asset:NJS_POINT3:71",
+      "name": "ASSET_aquatic_mine_2p_sikake_12_13_16_models_05_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_sikake_12_13_16_models_05_vertex_arrays_uvs_02!.data:0x7cf24",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_aquatic_mine_2p_sikake_12_13_16_models_05_vertex_arrays_uvs_02"
+    }
+  ]
+}

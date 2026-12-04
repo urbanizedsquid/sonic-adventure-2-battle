@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_mesh_materials!.data:0xcf00",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_mesh_materials"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_points_01!.data:0xcc40",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_points_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_unsigned_words_01!.data:0xcdc0",
+      "format": "asset:Uint32:32",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_unsigned_words_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_texcoords_01!.data:0xce40",
+      "format": "asset:NJS_TEX:32",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_texcoords_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_byte_stream_01!.data:0xcf60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_byte_stream_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_points_02!.data:0xd06c",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_points_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_unsigned_words_02!.data:0xd48c",
+      "format": "asset:Uint32:88",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_unsigned_words_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_texcoords_02!.data:0xd5ec",
+      "format": "asset:NJS_TEX:116",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_texcoords_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_ginja_materials_01!.data:0xd7fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_ginja_materials_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_byte_stream_02!.data:0xd860",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_byte_stream_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_byte_stream_03!.data:0xd960",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_byte_stream_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_points_03!.data:0xdabc",
+      "format": "asset:NJS_POINT3:52",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_points_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_unsigned_words_03!.data:0xdd2c",
+      "format": "asset:Uint32:52",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_unsigned_words_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_texcoords_03!.data:0xddfc",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_texcoords_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_ginja_materials_02!.data:0xdffc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_ginja_materials_02"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_ginja_materials_03!.data:0xe04c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_ginja_materials_03"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_byte_stream_04!.data:0xe060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_byte_stream_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_byte_stream_05!.data:0xe0a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_byte_stream_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_byte_stream_06!.data:0xe140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_byte_stream_06"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_byte_stream_07!.data:0xe1a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_byte_stream_07"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_ninja_materials_01!.data:0xe2dc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_ninja_materials_01"
+    },
+    {
+      "symbol": "cosmic_2p_meteor_scenery_models_mesh_sets_01_polygon_indices!.data:0xe2f0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_cosmic_2p_meteor_scenery_models_mesh_sets_01_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_points_04!.data:0xe350",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_points_04"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_vectors_01!.data:0xe410",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_vectors_01"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_ninja_materials_02!.data:0xe530",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_ninja_materials_02"
+    },
+    {
+      "symbol": "cosmic_2p_meteor_scenery_models_mesh_sets_02_polygon_indices!.data:0xe544",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_cosmic_2p_meteor_scenery_models_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_points_05!.data:0xe588",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_points_05"
+    },
+    {
+      "symbol": "cosmic_wall_2p_meteor_scenery_models_vectors_02!.data:0xe5e8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_cosmic_wall_2p_meteor_scenery_models_vectors_02"
+    }
+  ]
+}

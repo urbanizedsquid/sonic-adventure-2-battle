@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_ground_enemy_motion_uv_program!.data:0x68924",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_R_s16_s16_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_flying_dog_ground_enemy_motion_uv_program"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_node_1_position_keys!.data:0x68878",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_flying_dog_ground_enemy_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_node_2_position_keys!.data:0x68898",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_flying_dog_ground_enemy_motion_node_2_position_keys"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_chunk_object_2_model_polygon_list!.data:0x6748c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_flying_dog_ground_enemy_motion_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_chunk_object_3_model_polygon_list!.data:0x67a54",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_flying_dog_ground_enemy_motion_chunk_object_3_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_chunk_object_4_model_polygon_list!.data:0x67d34",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_flying_dog_ground_enemy_motion_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_signed_halfwords!.data:0x6840c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_flying_dog_ground_enemy_motion_signed_halfwords"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_vertex_list_1!.data:0x672e0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_flying_dog_ground_enemy_motion_vertex_list_1"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_vertex_list_2!.data:0x67728",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_flying_dog_ground_enemy_motion_vertex_list_2"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_vertex_list_3!.data:0x67b58",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_flying_dog_ground_enemy_motion_vertex_list_3"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_vertex_list_4!.data:0x67f90",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_flying_dog_ground_enemy_motion_vertex_list_4"
+    },
+    {
+      "symbol": "flying_dog_ground_enemy_motion_vertex_list_5!.data:0x6857c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_flying_dog_ground_enemy_motion_vertex_list_5"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "FallingPlacementCollision!.data:0x142d44",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_FallingPlacementCollision"
+    },
+    {
+      "symbol": "MovableObjectCollisions!.data:0x142a50",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_MovableObjectCollisions"
+    },
+    {
+      "symbol": "MovableObjectStaticCollision!.data:0x142ae0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_MovableObjectStaticCollision"
+    },
+    {
+      "symbol": "rotating_pickup_collision_shapes!.data:0x142098",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_rotating_pickup_collision_shapes"
+    },
+    {
+      "symbol": "shared_chunk_display_collision_collision_shapes_copy!.data:0x142b10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_shared_chunk_display_collision_collision_shapes_copy"
+    },
+    {
+      "symbol": "hidden_base_2p_sikake_12_13_16_models_polygons!.data:0x142bb0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_hidden_base_2p_sikake_12_13_16_models_polygons"
+    },
+    {
+      "symbol": "MovableObjectModel_polygon_commands!.data:0x142124",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_MovableObjectModel_polygon_commands"
+    },
+    {
+      "symbol": "hidden_base_2p_sikake_12_13_16_models_vertices!.data:0x142c58",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_hidden_base_2p_sikake_12_13_16_models_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_sikake_12_13_16_models_vertices_01!.data:0x14255c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_hidden_base_2p_sikake_12_13_16_models_vertices_01"
+    }
+  ]
+}

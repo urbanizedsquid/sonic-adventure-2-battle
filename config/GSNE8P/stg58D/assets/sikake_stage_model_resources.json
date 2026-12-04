@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0x37fd4",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0x37fd8",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_points_01!.data:0x37650",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_points_01"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_vectors_01!.data:0x37710",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_vectors_01"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_texcoords!.data:0x377d0",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_texcoords"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_ginja_materials_01!.data:0x378b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_ginja_materials_01"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_ginja_materials_02!.data:0x37900",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_ginja_materials_02"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_ginja_materials_03!.data:0x37908",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_ginja_materials_03"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_byte_stream_01!.data:0x37920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_byte_stream_01"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_byte_stream_02!.data:0x37960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_byte_stream_02"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_byte_stream_03!.data:0x379a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_byte_stream_03"
+    },
+    {
+      "symbol": "iron_gate_2p_k_dasiba_chunk_model_polygons!.data:0x37a80",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_lbl_58_data_37A80"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_vertex_commands!.data:0x37bb4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_vertex_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_ninja_materials!.data:0x37d58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_ninja_materials"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_model_mesh_sets_polygon_indices!.data:0x37d6c",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_points_02!.data:0x37de8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_points_02"
+    },
+    {
+      "symbol": "iron_gate_2p_sikake_stage_model_vectors_02!.data:0x37ea8",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_iron_gate_2p_sikake_stage_model_vectors_02"
+    }
+  ]
+}

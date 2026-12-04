@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "FlareSize!.data:0x612e0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_612E0"
+    },
+    {
+      "symbol": "mission_street_flare_rotation_scale!.data:0x612e8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_612E8"
+    },
+    {
+      "symbol": "mission_street_flare_color!.data:0x612e4",
+      "format": "asset:u32",
+      "name": "ASSET_mission_street_flare_color"
+    }
+  ]
+}

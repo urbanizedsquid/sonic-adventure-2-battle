@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_pressure_switch_model_polygons_02!.data:0xa5fc4",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_mad_space_pressure_switch_model_polygons_02"
+    },
+    {
+      "symbol": "mad_space_pressure_switch_model_vertices_01!.data:0xa5af0",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_mad_space_pressure_switch_model_vertices_01"
+    },
+    {
+      "symbol": "mad_space_pressure_switch_model_vertices_02!.data:0xa6184",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_pressure_switch_model_vertices_02"
+    }
+  ]
+}

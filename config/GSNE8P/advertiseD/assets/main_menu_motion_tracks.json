@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "mainMenuItemLayerDepthStep!.rodata:0x2c0",
+      "format": "asset:f32",
+      "name": "ASSET_mainMenuItemLayerDepthStep"
+    },
+    {
+      "symbol": "mainMenuFirstGroupItemDepth!.rodata:0x2c4",
+      "format": "asset:f32",
+      "name": "ASSET_mainMenuFirstGroupItemDepth"
+    },
+    {
+      "symbol": "mainMenuRemainingGroupItemDepth!.rodata:0x2c8",
+      "format": "asset:f32",
+      "name": "ASSET_mainMenuRemainingGroupItemDepth"
+    },
+    {
+      "symbol": "AdvertiseMainMenuFloatConstant_04!.rodata:0x2cc",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseMainMenuFloatConstant_04"
+    },
+    {
+      "symbol": "mainMenuPathProjectionDepth!.rodata:0x2d0",
+      "format": "asset:f32",
+      "name": "ASSET_mainMenuPathProjectionDepth"
+    },
+    {
+      "symbol": "mainMenuPathProjectionRadius!.rodata:0x2d4",
+      "format": "asset:f32",
+      "name": "ASSET_mainMenuPathProjectionRadius"
+    },
+    {
+      "symbol": "mainMenuSelectionInterpolationEndTime!.rodata:0x2d8",
+      "format": "asset:f32",
+      "name": "ASSET_mainMenuSelectionInterpolationEndTime"
+    },
+    {
+      "symbol": "AdvertiseMainMenuTextureAnimationValues!.data:0x6828",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:68",
+      "name": "ASSET_AdvertiseMainMenuTextureAnimationValues"
+    },
+    {
+      "symbol": "Emenu01TextureName!.data:0x66c0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Emenu01TextureName"
+    },
+    {
+      "symbol": "Emenu02TextureName!.data:0x66e0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Emenu02TextureName"
+    },
+    {
+      "symbol": "Emenu03TextureName!.data:0x6700",
+      "format": "asset:u8:29",
+      "name": "ASSET_Emenu03TextureName"
+    },
+    {
+      "symbol": "Jmenu01TextureName!.data:0x6720",
+      "format": "asset:u8:29",
+      "name": "ASSET_Jmenu01TextureName"
+    },
+    {
+      "symbol": "Jmenu02TextureName!.data:0x6740",
+      "format": "asset:u8:29",
+      "name": "ASSET_Jmenu02TextureName"
+    },
+    {
+      "symbol": "Jmenu03TextureName!.data:0x6760",
+      "format": "asset:u8:29",
+      "name": "ASSET_Jmenu03TextureName"
+    },
+    {
+      "symbol": "MainmenuButtonTextureName!.data:0x6780",
+      "format": "asset:u8:29",
+      "name": "ASSET_MainmenuButtonTextureName"
+    },
+    {
+      "symbol": "SiyouHukaTextureName!.data:0x67a0",
+      "format": "asset:u8:29",
+      "name": "ASSET_SiyouHukaTextureName"
+    }
+  ]
+}

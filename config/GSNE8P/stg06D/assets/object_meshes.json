@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "KumiEnemyObject03Child3PolygonList!.data:0xc6ab8",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_3"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child3VertexCommands!.data:0xc6b74",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_3"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child6PolygonList!.data:0xc5c60",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_1"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child5PolygonList!.data:0xc6388",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_2"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child2PolygonList!.data:0xc6ca8",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_4"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child1PolygonList!.data:0xc716c",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_shared_object_meshes_polygon_list_copy_5"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child6VertexCommands!.data:0xc5f3c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child5VertexCommands!.data:0xc66ac",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child2VertexCommands!.data:0xc6ed0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_4"
+    },
+    {
+      "symbol": "KumiEnemyObject03Child1VertexCommands!.data:0xc7618",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_shared_object_meshes_vertex_commands_copy_5"
+    }
+  ]
+}

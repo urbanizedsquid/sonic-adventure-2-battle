@@ -1,0 +1,48 @@
+/** Rouge's Cannon's Core vertical block with moving collision. */
+#include "assets/stg37D/block2.inc"
+
+
+
+/* Original CCL_Init consumers supply these exact table pointers/counts.
+ * The original callee allocates and copies count*48 bytes. Every descriptor
+ * member is preserved through the SDK CCL_INFO declaration. */
+#include "sa2b_types.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include <stddef.h>
+
+CCL_INFO CannonsCoreRougeBlock2CollisionShapes_01[1] = {
+ASSET_CannonsCoreRougeBlock2CollisionShapes_01
+};
+CCL_INFO CannonsCoreRougeBlock2CollisionShapes_02[6] = {
+ASSET_CannonsCoreRougeBlock2CollisionShapes_02
+};
+
+#include <STAGE/stg37_cannons_core_rouge_stage_runtime_private.h>
+
+#define BLOCK_ROOT_OBJECT cannons_core_rouge_poison_texture_lists_object_pointer
+#define BLOCK_PRIMARY_COLLISION CannonsCoreRougeBlock2CollisionShapes_01
+#define BLOCK_SECONDARY_COLLISION CannonsCoreRougeBlock2CollisionShapes_02
+
+#define BLOCK_MOTION_SOUND_RANGE CannonsCoreRougeBlock2FloatValue
+#define BLOCK_MOTION_SOUND CannonsCoreRougeBlock2SignedWord
+#define BLOCK_LOWER_TEXTURES cannons_core_rouge_poison_texture_lists_texture_list_01
+#define BLOCK_UPPER_TEXTURES cannons_core_rouge_poison_texture_lists_texture_list_02
+#define BLOCK_DETAIL_TEXTURES cannons_core_rouge_poison_texture_lists_texture_list_table
+#define BLOCK_DRAW_SCALED_CHUNK DrawStageChunkAtScale
+#define BLOCK_LOWER_MODEL cannons_core_rouge_poison_texture_lists_model_02
+#define BLOCK_UPPER_MODEL cannons_core_rouge_poison_texture_lists_model_03
+#define BLOCK_DETAIL_MODEL cannons_core_rouge_poison_texture_lists_model_pointer
+#define BLOCK_VISIBLE_LEFT_MODEL cannons_core_rouge_render_objects_model_03
+#define BLOCK_VISIBLE_RIGHT_MODEL cannons_core_rouge_render_objects_model_02
+#define BLOCK_VISIBLE_TOP_MODEL cannons_core_rouge_render_objects_model_07
+#define BLOCK_PANEL_MODEL cannons_core_rouge_poison_texture_lists_model_01
+#define BLOCK_GLOW_MODEL cannons_core_rouge_poison_texture_lists_model_04
+
+extern const f32 CannonsCoreRougeBlock2FloatConstant_01;
+extern const f32 CannonsCoreRougeBlock2FloatConstant_02;
+extern const f32 CannonsCoreRougeBlock2FloatConstant_03;
+
+#define VERTICAL_BLOCK_FADE_FRACTION CannonsCoreRougeBlock2FloatConstant_02
+#define VERTICAL_BLOCK_HOLD_FRACTION CannonsCoreRougeBlock2FloatConstant_01
+#define VERTICAL_BLOCK_MAX_OPACITY CannonsCoreRougeBlock2FloatConstant_03
+#define VERTICAL_BLOCK_TEXTURE_WORD 7

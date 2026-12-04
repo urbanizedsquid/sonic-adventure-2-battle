@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mainMenuTextureArchive!.data:0x66b4",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_main_menu_mainmenu_name"
+    },
+    {
+      "symbol": "mainMenuTaskName!.data:0x66a4",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_main_menu_mainmenuexec_name"
+    },
+    {
+      "symbol": "mainMenuSelectionMotionStart!.data:0x6698",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_advertise_main_menu_vectors"
+    }
+  ]
+}

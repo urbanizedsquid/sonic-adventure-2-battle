@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_2_vertex_models_signed_halfwords!.data:0x33b68",
+      "format": "asset:Sint16:897",
+      "name": "ASSET_eggman_tails_2_vertex_models_signed_halfwords"
+    },
+    {
+      "symbol": "eggman_tails_2_vertex_models_vertex_list!.data:0x3426c",
+      "format": "asset:CnkNormalStream119",
+      "name": "ASSET_eggman_tails_2_vertex_models_vertex_list"
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_1!.data:0xc1644",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_1"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_10!.data:0xc2764",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:17",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_10"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_11!.data:0xc28c8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_11"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_12!.data:0xc29b4",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_12"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_2!.data:0xc17a8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:13",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_2"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_3!.data:0xc18bc",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:27",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_3"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_4!.data:0xc1ae8",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:16",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_4"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_5!.data:0xc1c38",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:67",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_5"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_6!.data:0xc2184",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:32",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_6"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_7!.data:0xc2414",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_7"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_8!.data:0xc2474",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:11",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_8"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_angle_route_points_9!.data:0xc2560",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:25",
+      "name": "ASSET_lost_colony_scene_resources_angle_route_points_9"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_list!.data:0xc1014",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_lost_colony_scene_resources_vertex_list"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_1!.data:0xb83cc",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_1!.data:0xb8698",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_2!.data:0xb8a3c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_2!.data:0xb8f2c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_3!.data:0xb9498",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_3!.data:0xb9768",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_3"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_4!.data:0xb9bec",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_4"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_4!.data:0xba0f0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_4"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_5!.data:0xba674",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_5"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_5!.data:0xba828",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_5"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_6!.data:0xbaadc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_6"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_6!.data:0xbae80",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_6"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_7!.data:0xbb3a4",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_7"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_7!.data:0xbb674",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_7"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_8!.data:0xbbaf8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_8"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_8!.data:0xbbbc4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_8"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_9!.data:0xbbd40",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_9"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_9!.data:0xbbe7c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_9"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_10!.data:0xbc0a0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_10"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_10!.data:0xbc1e8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_10"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_11!.data:0xbc40c",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_11"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_11!.data:0xbc4d8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_11"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_12!.data:0xbc654",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_12"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_12!.data:0xbc918",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_12"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_13!.data:0xbcd94",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_13"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_13!.data:0xbce08",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_13"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_14!.data:0xbcef4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_14"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_14!.data:0xbcf68",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_14"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_15!.data:0xbd054",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_15"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_15!.data:0xbd318",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_15"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_16!.data:0xbd794",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_16"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_16!.data:0xbd818",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_16"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_17!.data:0xbd994",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_17"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_17!.data:0xbdb34",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_17"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_18!.data:0xbdd70",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_18"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_18!.data:0xbe0ec",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_18"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_19!.data:0xbe550",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_19"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_19!.data:0xbe61c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_19"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_20!.data:0xbe798",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_20"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_20!.data:0xbe8d4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_20"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_21!.data:0xbeaf8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_21"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_21!.data:0xbec40",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_21"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_22!.data:0xbee64",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_22"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_22!.data:0xbef30",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_22"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_23!.data:0xbf0ac",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_23"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_23!.data:0xbf370",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_23"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_24!.data:0xbf7ec",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_24"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_24!.data:0xbfab0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_24"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_25!.data:0xbff2c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_25"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_25!.data:0xbffa0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_25"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_26!.data:0xc008c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_26"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_26!.data:0xc0100",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_26"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_27!.data:0xc01ec",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_27"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_27!.data:0xc0270",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_27"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_28!.data:0xc03ec",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_28"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_28!.data:0xc058c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_28"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_signed_halfwords_29!.data:0xc07c8",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_lost_colony_scene_resources_signed_halfwords_29"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_vertex_commands_29!.data:0xc0b44",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_lost_colony_scene_resources_vertex_commands_29"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_chunk_model_polygons!.data:0xc0fa8",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_lost_colony_scene_resources_chunk_model_polygons"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_1!.data:0xc10e8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_1"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_2!.data:0xc1164",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_2"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_3!.data:0xc11b4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_3"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_4!.data:0xc1204",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_4"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_5!.data:0xc12b0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_5"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_6!.data:0xc134c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_6"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_7!.data:0xc138c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_7"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_8!.data:0xc13cc",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_8"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_9!.data:0xc14c8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_9"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_10!.data:0xc1508",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_10"
+    },
+    {
+      "symbol": "lost_colony_scene_resources_float_keys_11!.data:0xc1548",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_lost_colony_scene_resources_float_keys_11"
+    }
+  ]
+}

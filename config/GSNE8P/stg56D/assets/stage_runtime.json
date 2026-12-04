@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "EternalEngine2pStageRuntimeFloatConstant_01!.rodata:0x3d0",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageRuntimeFloatConstant_01"
+    },
+    {
+      "symbol": "EternalEngine2pStageRuntimeFloatConstant_02!.rodata:0x3d4",
+      "format": "asset:f32",
+      "name": "ASSET_EternalEngine2pStageRuntimeFloatConstant_02"
+    },
+    {
+      "symbol": "EternalEngine2pStageRuntimeVectors_01!.rodata:0x3b8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_EternalEngine2pStageRuntimeVectors_01"
+    },
+    {
+      "symbol": "EternalEngine2pStageRuntimeVectors_02!.rodata:0x3c4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_EternalEngine2pStageRuntimeVectors_02"
+    }
+  ]
+}

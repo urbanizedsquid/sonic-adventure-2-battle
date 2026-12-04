@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_basic_chunk_model_set_chunk_model_polygon_list!.data:0x210f24",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_R_u16_u16_u16_E_A3_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_A2_R_s16_A3_R_u16_A2_s16_E_E_A2_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_R_u16_u16_u16_E_A2_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_R_u16_u16_u16_E_A2_R_s16_A4_R_u16_A2_s16_E_E_u16_E_u16_Z2_E",
+      "name": "ASSET_city_escape_basic_chunk_model_set_chunk_model_polygon_list"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_ground_enemy_model_motion_node_1_position_keys!.data:0xc4f4c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_ground_enemy_model_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "iron_gate_ground_enemy_model_motion_node_3_position_keys!.data:0xc4f6c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_iron_gate_ground_enemy_model_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "iron_gate_ground_enemy_model_motion_vertex_list!.data:0xc4c50",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_iron_gate_ground_enemy_model_motion_vertex_list"
+    },
+    {
+      "symbol": "groundEnemyVariantPolygonCommands!.data:0xc4ae0",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_ground_enemy_variant_three_signed_halfwords_02"
+    }
+  ]
+}

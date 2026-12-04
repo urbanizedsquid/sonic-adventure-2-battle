@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_vertex_models_chunk_object_4_model_polygon_list!.data:0x115ec0",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_radical_highway_vertex_models_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_motion_node_3_rotation_keys!.data:0x116ff4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_radical_highway_vertex_models_motion_node_3_rotation_keys"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_motion_node_6_position_keys!.data:0x117024",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_radical_highway_vertex_models_motion_node_6_position_keys"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_vertex_list_3!.data:0x115f7c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_radical_highway_vertex_models_vertex_list_3"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_chunk_object_1_model_polygon_list!.data:0x115068",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_radical_highway_vertex_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_chunk_object_2_model_polygon_list!.data:0x115790",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_radical_highway_vertex_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_chunk_object_5_model_polygon_list!.data:0x1160b0",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_radical_highway_vertex_models_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_chunk_object_6_model_polygon_list!.data:0x116574",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_radical_highway_vertex_models_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_vertex_list_1!.data:0x115344",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_radical_highway_vertex_models_vertex_list_1"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_vertex_list_2!.data:0x115ab4",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_radical_highway_vertex_models_vertex_list_2"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_vertex_list_4!.data:0x1162d8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_radical_highway_vertex_models_vertex_list_4"
+    },
+    {
+      "symbol": "radical_highway_vertex_models_vertex_list_5!.data:0x116a20",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_radical_highway_vertex_models_vertex_list_5"
+    }
+  ]
+}

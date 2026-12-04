@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_dash_pad_default_speed!.rodata:0x35c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_2_rodata_35C"
+    },
+    {
+      "symbol": "basic_test_object_kasoku_float_zero!.rodata:0x358",
+      "format": "asset:f32",
+      "name": "ASSET_basic_test_object_kasoku_float_zero"
+    },
+    {
+      "symbol": "basictest_particle_spawn_float_value!.rodata:0x348",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_2_rodata_348"
+    },
+    {
+      "symbol": "basic_test_particle_spawn_vec3_records!.rodata:0x34c",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_basic_test_particle_spawn_vec3_records"
+    },
+    {
+      "symbol": "basic_test_particle_spawn_float_values_1!.rodata:0x340",
+      "format": "asset:float:2",
+      "name": "ASSET_basic_test_particle_spawn_float_values_1"
+    },
+    {
+      "symbol": "basic_test_particle_spawn_float_values_2!.rodata:0x360",
+      "format": "asset:float:2",
+      "name": "ASSET_basic_test_particle_spawn_float_values_2"
+    }
+  ]
+}

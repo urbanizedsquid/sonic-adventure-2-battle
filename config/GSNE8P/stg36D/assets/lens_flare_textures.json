@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_lens_flare_textures_texture_animation_values!.data:0x74994",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_cannons_core_tails_lens_flare_textures_texture_animation_values"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x74a54",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    }
+  ]
+}

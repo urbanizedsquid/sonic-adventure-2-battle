@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_01_model_polygon_commands!.data:0x16c970",
+      "format": "asset:Sint16:412",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_vertex_commands_01!.data:0x16cca8",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_vertex_commands_01"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_02_model_polygon_commands!.data:0x16d0f4",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_vertex_commands_02!.data:0x16d264",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_03_model_polygon_commands!.data:0x16d440",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_vertex_commands_03!.data:0x16d668",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_vertex_commands_03"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_04_model_polygon_commands!.data:0x16d904",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_vertex_commands_04!.data:0x16dd34",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_vertex_commands_04"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_05_model_polygon_commands!.data:0x16e228",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_vertex_commands_05!.data:0x16e2e4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_vertex_commands_05"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_angle_keys!.data:0x16e450",
+      "format": "asset:NJS_MKEY_A:23",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_angle_keys"
+    },
+    {
+      "symbol": "pyramid_cave_2p_goldk_models_float_keys!.data:0x16e5c0",
+      "format": "asset:NJS_MKEY_F:23",
+      "name": "ASSET_pyramid_cave_2p_goldk_models_float_keys"
+    }
+  ]
+}

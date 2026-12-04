@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_miu_effect_settings_float_value!.data:0x68bcc",
+      "format": "asset:f32",
+      "name": "ASSET_cannons_core_tails_miu_effect_settings_float_value"
+    },
+    {
+      "symbol": "cannons_core_tails_miu_effect_settings_signed_word!.data:0x68bc8",
+      "format": "asset:s32",
+      "name": "ASSET_cannons_core_tails_miu_effect_settings_signed_word"
+    }
+  ]
+}

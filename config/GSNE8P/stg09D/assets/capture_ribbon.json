@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "ContactSoundDelay!.rodata:0x444",
+      "format": "asset:f32",
+      "name": "ASSET_ContactSoundDelay"
+    },
+    {
+      "symbol": "prison_lane_stg09_d_19_signed_words!.data:0x4b2bc",
+      "format": "asset:s32:5",
+      "name": "ASSET_prison_lane_stg09_d_19_signed_words"
+    },
+    {
+      "symbol": "prison_lane_stg09_d_19_vectors!.data:0x4b2b0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_prison_lane_stg09_d_19_vectors"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_object_1_model_vertex_arrays_2_components!.data:0x2e4dc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_breakable_gate_right_geometry_materials_1!.data:0x2e55c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_breakable_gate_right_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_breakable_gate_right_geometry_materials_2!.data:0x2e5ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_breakable_gate_right_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_breakable_gate_right_points!.data:0x2e47c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_breakable_gate_right_points"
+    },
+    {
+      "symbol": "eggman_tails_breakable_gate_right_textures!.data:0x2e4fc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eggman_tails_breakable_gate_right_textures"
+    }
+  ]
+}

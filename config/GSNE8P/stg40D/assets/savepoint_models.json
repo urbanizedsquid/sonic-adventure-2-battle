@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_savepoint_models_savepoint_glow_uv_program!.data:0xb8788",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A2_A10_R_s16_s16_E_E_R_s16_s16_A2_A9_R_s16_s16_E_E_R_s16_s16_A2_A4_R_s16_s16_E_E_R_s16_s16_A2_A7_R_s16_s16_E_E_R_s16_s16_A2_A20_R_s16_s16_E_E_R_s16_s16_A2_A3_R_s16_s16_E_E_R_s16_s16_A2_A8_R_s16_s16_E_E_R_s16_s16_A2_A5_R_s16_s16_E_E_R_s16_s16_A2_A6_R_s16_s16_E_E_E",
+      "name": "ASSET_final_chase_savepoint_models_savepoint_glow_uv_program"
+    },
+    {
+      "symbol": "final_chase_savepoint_models_savepoint_uv_program!.data:0xb84fc",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A2_A10_R_s16_s16_E_E_R_s16_s16_A2_A6_R_s16_s16_E_E_R_s16_s16_A2_A3_R_s16_s16_E_E_R_s16_s16_A2_A8_R_s16_s16_E_E_R_s16_s16_A2_A4_R_s16_s16_E_E_R_s16_s16_A2_A5_R_s16_s16_E_E_R_s16_s16_A2_A20_R_s16_s16_E_E_R_s16_s16_A2_A9_R_s16_s16_E_E_R_s16_s16_A2_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_final_chase_savepoint_models_savepoint_uv_program"
+    },
+    {
+      "symbol": "shared_chunk_model_and_texture_data_collision_shapes!.data:0xb8a14",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_chunk_model_and_texture_data_collision_shapes"
+    },
+    {
+      "symbol": "SavepointTimeNumberScale!.data:0xb8a44",
+      "format": "asset:f32",
+      "name": "ASSET_SavepointTimeNumberScale"
+    },
+    {
+      "symbol": "SavepointTimeSeparatorXStep!.data:0xb8a48",
+      "format": "asset:f32",
+      "name": "ASSET_SavepointTimeSeparatorXStep"
+    },
+    {
+      "symbol": "SavepointTimeSecondNumberXStep!.data:0xb8a4c",
+      "format": "asset:f32",
+      "name": "ASSET_SavepointTimeSecondNumberXStep"
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_01_model_polygon_commands!.data:0x1140",
+      "format": "asset:Sint16:974",
+      "name": "ASSET_boss_last1_scene_01_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_01!.data:0x18dc",
+      "format": "asset:CnkNormalStream134",
+      "name": "ASSET_boss_last1_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "boss_last1_scene_02_model_polygon_commands!.data:0x25c8",
+      "format": "asset:Sint16:346",
+      "name": "ASSET_boss_last1_scene_02_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_02!.data:0x287c",
+      "format": "asset:CnkNormalStream134",
+      "name": "ASSET_boss_last1_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "boss_last1_scene_03_model_polygon_commands!.data:0x3568",
+      "format": "asset:Sint16:1002",
+      "name": "ASSET_boss_last1_scene_03_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_03!.data:0x3d3c",
+      "format": "asset:CnkNormalStream134",
+      "name": "ASSET_boss_last1_scene_vertex_commands_03"
+    },
+    {
+      "symbol": "biolizardFirstSceneRootRotationKeys!.data:0x4b20",
+      "format": "asset:NJS_MKEY_A:29",
+      "name": "ASSET_lbl_86_data_4B20"
+    },
+    {
+      "symbol": "biolizardFirstSceneChildRotationKeys!.data:0x4cf0",
+      "format": "asset:NJS_MKEY_A:29",
+      "name": "ASSET_lbl_86_data_4CF0"
+    },
+    {
+      "symbol": "boss_last1_scene_04_model_polygon_commands!.data:0x4eec",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_boss_last1_scene_04_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_04!.data:0x4f20",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_boss_last1_scene_vertex_commands_04"
+    },
+    {
+      "symbol": "boss_last1_scene_05_model_polygon_commands!.data:0x4fdc",
+      "format": "asset:Sint16:206",
+      "name": "ASSET_boss_last1_scene_05_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_05!.data:0x5178",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_boss_last1_scene_vertex_commands_05"
+    },
+    {
+      "symbol": "biolizardSecondSceneRootRotationKeys!.data:0x5444",
+      "format": "asset:NJS_MKEY_A:29",
+      "name": "ASSET_lbl_86_data_5444"
+    },
+    {
+      "symbol": "boss_last1_scene_06_model_polygon_commands!.data:0x5630",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_boss_last1_scene_06_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_06!.data:0x5774",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_boss_last1_scene_vertex_commands_06"
+    },
+    {
+      "symbol": "boss_last1_scene_07_model_polygon_commands!.data:0x5d40",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_boss_last1_scene_07_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_07!.data:0x5fa0",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_boss_last1_scene_vertex_commands_07"
+    },
+    {
+      "symbol": "boss_last1_scene_08_model_polygon_commands!.data:0x632c",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_boss_last1_scene_08_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_08!.data:0x6388",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_scene_vertex_commands_08"
+    },
+    {
+      "symbol": "boss_last1_scene_09_model_polygon_commands!.data:0x6564",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_boss_last1_scene_09_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_09!.data:0x664c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_scene_vertex_commands_09"
+    },
+    {
+      "symbol": "boss_last1_scene_10_model_polygon_commands!.data:0x6828",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_boss_last1_scene_10_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_10!.data:0x68ec",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_boss_last1_scene_vertex_commands_10"
+    },
+    {
+      "symbol": "boss_last1_scene_11_model_polygon_commands!.data:0x6c48",
+      "format": "asset:Sint16:200",
+      "name": "ASSET_boss_last1_scene_11_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_11!.data:0x6dd8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_boss_last1_scene_vertex_commands_11"
+    },
+    {
+      "symbol": "boss_last1_scene_12_model_polygon_commands!.data:0x70a4",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_boss_last1_scene_12_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_12!.data:0x7154",
+      "format": "asset:CnkNormalStream33",
+      "name": "ASSET_boss_last1_scene_vertex_commands_12"
+    },
+    {
+      "symbol": "boss_last1_scene_13_model_polygon_commands!.data:0x74c8",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_boss_last1_scene_13_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_13!.data:0x7550",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_scene_vertex_commands_13"
+    },
+    {
+      "symbol": "boss_last1_scene_float_keys!.data:0x772c",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_boss_last1_scene_float_keys"
+    },
+    {
+      "symbol": "boss_last1_scene_14_model_polygon_commands!.data:0x77b8",
+      "format": "asset:Sint16:160",
+      "name": "ASSET_boss_last1_scene_14_model_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_14!.data:0x78f8",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_boss_last1_scene_vertex_commands_14"
+    },
+    {
+      "symbol": "boss_last1_scene_model_01_polygon_commands!.data:0x7ec4",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_boss_last1_scene_model_01_polygon_commands"
+    },
+    {
+      "symbol": "boss_last1_scene_vertex_commands_15!.data:0x7ffc",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_boss_last1_scene_vertex_commands_15"
+    }
+  ]
+}

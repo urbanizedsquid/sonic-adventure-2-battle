@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "path_managepath_text!.rodata:0x801744f8",
+      "format": "asset:u8:11",
+      "name": "ASSET_path_managepath_text"
+    }
+  ]
+}

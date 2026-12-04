@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_bsspec_f6_label!.data:0x9e4c4",
+      "format": "asset:u8:10",
+      "name": "ASSET_hot_shot_bsspec_f6_label"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_model_1_polygons!.data:0x9da7c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_model_1_vertices!.data:0x9dbec",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_polygons!.data:0x9df78",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_vertices!.data:0x9dfc0",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_polygons!.data:0x9e13c",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_vertices!.data:0x9e184",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_polygons!.data:0x9e300",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_vertices!.data:0x9e348",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_hot_shot_grobo_missile_and_beam_models_chunk_object_3_model_vertices"
+    }
+  ]
+}

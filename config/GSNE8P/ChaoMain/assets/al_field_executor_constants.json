@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "FieldDebugTintAlpha!.rodata:0xda4",
+      "format": "asset:f32",
+      "name": "ASSET_FieldDebugTintAlpha"
+    }
+  ]
+}

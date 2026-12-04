@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_vertex_models_chunk_object_4_model_polygon_list!.data:0xaa0b8",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_prison_lane_vertex_models_chunk_object_4_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_motion_node_3_rotation_keys!.data:0xab1ec",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_prison_lane_vertex_models_motion_node_3_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_motion_node_6_position_keys!.data:0xab21c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_prison_lane_vertex_models_motion_node_6_position_keys"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_vertex_list_3!.data:0xaa174",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_prison_lane_vertex_models_vertex_list_3"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_chunk_object_1_model_polygon_list!.data:0xa9260",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_prison_lane_vertex_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_chunk_object_2_model_polygon_list!.data:0xa9988",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_prison_lane_vertex_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_chunk_object_5_model_polygon_list!.data:0xaa2a8",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_prison_lane_vertex_models_chunk_object_5_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_chunk_object_6_model_polygon_list!.data:0xaa76c",
+      "format": "asset:Sint16:597",
+      "name": "ASSET_prison_lane_vertex_models_chunk_object_6_model_polygon_list"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_vertex_list_1!.data:0xa953c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_prison_lane_vertex_models_vertex_list_1"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_vertex_list_2!.data:0xa9cac",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_prison_lane_vertex_models_vertex_list_2"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_vertex_list_4!.data:0xaa4d0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_prison_lane_vertex_models_vertex_list_4"
+    },
+    {
+      "symbol": "prison_lane_vertex_models_vertex_list_5!.data:0xaac18",
+      "format": "asset:CnkNormalStream56",
+      "name": "ASSET_prison_lane_vertex_models_vertex_list_5"
+    }
+  ]
+}

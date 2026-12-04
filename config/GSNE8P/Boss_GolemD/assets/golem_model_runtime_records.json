@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_arm_action_settings_signed_words_1!.data:0xb9cb0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_arm_action_settings_signed_words_1"
+    },
+    {
+      "symbol": "egg_golem_arm_action_settings_signed_words_2!.data:0xb9cb4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_arm_action_settings_signed_words_2"
+    },
+    {
+      "symbol": "egg_golem_golem_create_arm_platforms_position_y!.data:0xb9cac",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_arm_platforms_position_y"
+    },
+    {
+      "symbol": "egg_golem_golem_create_arm_platforms_position_z!.data:0xb9ca4",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_arm_platforms_position_z"
+    },
+    {
+      "symbol": "egg_golem_golem_create_arm_platforms_position_x!.data:0xb9ca8",
+      "format": "asset:f32",
+      "name": "ASSET_egg_golem_golem_create_arm_platforms_position_x"
+    },
+    {
+      "symbol": "golemFirstArmPlatformDepth!.data:0xb9ca0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_B9CA0"
+    },
+    {
+      "symbol": "golemThirdArmPlatformScale!.data:0xb9c9c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_B9C9C"
+    },
+    {
+      "symbol": "golemFirstArmPlatformScale!.data:0xb9c94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_B9C94"
+    },
+    {
+      "symbol": "golemSecondArmPlatformScale!.data:0xb9c98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_B9C98"
+    },
+    {
+      "symbol": "golemArmEndpointOffsetZ!.data:0xb9c90",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_data_B9C90"
+    },
+    {
+      "symbol": "egg_golem_arm_action_settings_parameters!.data:0xb9c84",
+      "format": "asset:f32:3",
+      "name": "ASSET_egg_golem_arm_action_settings_parameters"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_emerald_chunk_model_polygons!.data:0x109514",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_lbl_48_data_109514"
+    },
+    {
+      "symbol": "hidden_base_2p_scene_vertices!.data:0x109664",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_hidden_base_2p_scene_vertices"
+    }
+  ]
+}

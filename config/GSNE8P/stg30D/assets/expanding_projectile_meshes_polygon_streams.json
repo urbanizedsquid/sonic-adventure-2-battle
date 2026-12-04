@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_expanding_projectile_meshes_polygon_list!.data:0x108e98",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_shared_expanding_projectile_meshes_polygon_list"
+    },
+    {
+      "symbol": "shared_expanding_projectile_meshes_vertex_commands!.data:0x108fec",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_shared_expanding_projectile_meshes_vertex_commands"
+    }
+  ]
+}

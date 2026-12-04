@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0x598c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x5987c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x598a4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x598a8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x598ac",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x598b0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_points_01!.data:0x58440",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_points_01"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_vectors_01!.data:0x58488",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_vectors_01"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_texcoords_01!.data:0x584d0",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_texcoords_01"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_ginja_materials_01!.data:0x58530",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_ginja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_byte_stream_01!.data:0x58580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_byte_stream_01"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_points_02!.data:0x5862c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_points_02"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_vectors_02!.data:0x58674",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_vectors_02"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_texcoords_02!.data:0x586bc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_texcoords_02"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_ginja_materials_02!.data:0x5871c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_ginja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_byte_stream_02!.data:0x58780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_byte_stream_02"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_points_03!.data:0x5882c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_points_03"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_vectors_03!.data:0x589dc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_vectors_03"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_texcoords_03!.data:0x58b8c",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_texcoords_03"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_ginja_materials_03!.data:0x58d8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_ginja_materials_03"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_ginja_materials_04!.data:0x58ddc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_ginja_materials_04"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_ginja_materials_05!.data:0x58de4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_ginja_materials_05"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_byte_stream_03!.data:0x58e00",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_byte_stream_03"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_byte_stream_04!.data:0x58f00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_byte_stream_04"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_byte_stream_05!.data:0x58f60",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_byte_stream_05"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_ninja_materials!.data:0x590cc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_ninja_materials"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_model_04_face_indices!.data:0x590e0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_lbl_55_data_590E0"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_points_04!.data:0x5914c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_points_04"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_vectors_04!.data:0x59218",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_vectors_04"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_float_keys_01!.data:0x59344",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_float_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_angle_keys_01!.data:0x593a4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_angle_keys_01"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_float_keys_02!.data:0x593e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_float_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_angle_keys_02!.data:0x59454",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_angle_keys_02"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_float_keys_03!.data:0x594c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_float_keys_03"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_angle_keys_03!.data:0x59534",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_angle_keys_03"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_float_keys_04!.data:0x595a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_float_keys_04"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_angle_keys_04!.data:0x59614",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_angle_keys_04"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_float_keys_05!.data:0x59684",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_float_keys_05"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_angle_keys_05!.data:0x596f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_angle_keys_05"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_float_keys_06!.data:0x59800",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_float_keys_06"
+    },
+    {
+      "symbol": "lost_colony_2p_launcher_geometry_and_motions_float_keys_07!.data:0x59820",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lost_colony_2p_launcher_geometry_and_motions_float_keys_07"
+    },
+    {
+      "symbol": "family_points_01!.data:0x59880",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x5988c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x59898",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    }
+  ]
+}

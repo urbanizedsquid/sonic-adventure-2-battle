@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_lens_gcflares!.data:0x8dca4",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_wild_canyon_lens_gcflares"
+    },
+    {
+      "symbol": "wild_canyon_lens_texture_resources_texture_animation!.data:0x8dbe4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_wild_canyon_lens_texture_resources_texture_animation"
+    }
+  ]
+}

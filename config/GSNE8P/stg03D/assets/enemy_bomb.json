@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_enemy_bomb_signed_halfwords_1!.data:0x1225e8",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_green_forest_enemy_bomb_signed_halfwords_1"
+    },
+    {
+      "symbol": "green_forest_enemy_bomb_models_vertex_commands_1!.data:0x12281c",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_green_forest_enemy_bomb_models_vertex_commands_1"
+    },
+    {
+      "symbol": "green_forest_enemy_bomb_signed_halfwords_2!.data:0x122b70",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_green_forest_enemy_bomb_signed_halfwords_2"
+    },
+    {
+      "symbol": "green_forest_enemy_bomb_models_vertex_commands_2!.data:0x122cbc",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_green_forest_enemy_bomb_models_vertex_commands_2"
+    },
+    {
+      "symbol": "green_forest_enemy_bomb_signed_halfwords_3!.data:0x122ec0",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_green_forest_enemy_bomb_signed_halfwords_3"
+    },
+    {
+      "symbol": "green_forest_enemy_bomb_models_vertex_commands_3!.data:0x12300c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_green_forest_enemy_bomb_models_vertex_commands_3"
+    }
+  ]
+}

@@ -1,0 +1,1118 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+chao/al_character_scale.c:
+	.text       start:0x00000000 end:0x000000F8
+	.rodata     start:0x00000000 end:0x00000010
+	.data       start:0x00000000 end:0x00000030
+
+chao/resources/al_parameter_textures.c:
+	.data       start:0x00000030 end:0x000003B4 align:8
+
+chao/al_behavior.c:
+	.text       start:0x000000F8 end:0x00000A24
+	.rodata     start:0x00000010 end:0x00000014
+
+chao/al_buyobuyo_translate.c:
+	.text       start:0x00000A24 end:0x00001B7C
+	.rodata     start:0x00000018 end:0x000000B8
+	.data       start:0x000003B8 end:0x00000440
+	.bss        start:0x00000000 end:0x00000060
+
+
+
+chao/original/buyobuyo_geometry_state.c:
+	.bss        start:0x00000060 end:0x00001890 align:8
+
+ChaoMain/assets/buyo_parameters.c:
+	.data       start:0x00000440 end:0x00000800 align:8
+
+chao/al_camera.c:
+	.text       start:0x00001B7C end:0x0000256C
+	.rodata     start:0x000000B8 end:0x000001A8
+	.data       start:0x00000800 end:0x00000814 align:8
+	.bss        start:0x00001890 end:0x00001CFC align:8
+
+
+
+chao/al_chao_info.c:
+	.text       start:0x0000256C end:0x00003500
+	.rodata     start:0x000001A8 end:0x000001E8
+	.data       start:0x00000818 end:0x00000A78 align:8
+	.bss        start:0x00001D00 end:0x00003DC8 align:8
+
+chao/al_collision.c:
+	.text       start:0x00003500 end:0x0000392C
+	.rodata     start:0x000001E8 end:0x00000210 align:8
+	.bss        start:0x00003DC8 end:0x00003DD0 align:8
+
+chao/al_confirmload.c:
+	.text       start:0x0000392C end:0x00004740
+	.data       start:0x00000A78 end:0x00000AC0
+	.bss        start:0x00003DD0 end:0x00003DD8
+
+chao/load_messages.c:
+	.rodata     start:0x00000210 end:0x0000039C
+
+chao/al_confirmsave.c:
+	.text       start:0x00004740 end:0x00005A3C
+	.data       start:0x00000AC0 end:0x00000B30
+	.bss        start:0x00003DD8 end:0x00003DE8
+
+chao/save_messages.c:
+	.rodata     start:0x000003A0 end:0x00000610
+
+
+chao/al_control.c:
+	.bss        start:0x00003DE8 end:0x00003DEC align:8
+	.text       start:0x00005A3C end:0x00005BAC
+
+chao/al_crc32.c:
+	.text       start:0x00005BAC end:0x00005D10
+	.rodata     start:0x00000610 end:0x00000A10
+
+chao/al_deform_position_scales.c:
+	.rodata     start:0x00000A10 end:0x00000A20
+
+chao/deform_neutral_epsilon.c:
+	.rodata     start:0x00000A20 end:0x00000A28 align:8
+
+chao/al_deform_interpolation_scales.c:
+	.rodata     start:0x00000A28 end:0x00000A38
+
+chao/al_deform.c:
+	.text       start:0x00005D10 end:0x00007B30
+	.data       start:0x00000B30 end:0x00000B80
+     .bss        start:0x00003DF0 end:0x00003E68 align:8
+
+
+
+
+chao/al_draw.c:
+	.text       start:0x00007B30 end:0x00008F20
+	.rodata     start:0x00000A38 end:0x00000AC0 align:8
+	.data       start:0x00000B80 end:0x00000DDC align:8
+	.bss        start:0x00003E68 end:0x00003E74 align:8
+
+chao/al_egg.c:
+	.text       start:0x00008F20 end:0x0000A7E8
+	.rodata     start:0x00000AC0 end:0x00000C04
+	.data       start:0x00000DE0 end:0x00002724 align:8
+
+chao/al_emotion.c:
+	.text       start:0x0000A7E8 end:0x0000A9AC
+
+chao/al_face.c:
+	.text       start:0x0000A9AC end:0x0000B324
+	.rodata     start:0x00000C08 end:0x00000C98
+
+chao/al_field.c:
+	.rodata     start:0x00000C98 end:0x00000D90 align:8
+	.data       start:0x00002728 end:0x00002864 align:8
+	.text       start:0x0000B324 end:0x0000C1F8
+
+chao/al_field_executor_constants.c:
+	.rodata     start:0x00000D90 end:0x00000DA8 align:8
+
+chao/al_neut_garden_startup_stub.c:
+	.text       start:0x0000C1F8 end:0x0000C1FC
+
+
+chao/al_garden_info.c:
+	.bss        start:0x00003E80 end:0x0001D364 align:32
+	.data       start:0x00002868 end:0x000029E0 align:8
+	.text       start:0x0000C1FC end:0x0000DFD8
+	.rodata     start:0x00000DA8 end:0x00000E08 align:8
+
+chao/resources/al_gba_download_image.c:
+	.data       start:0x000BDB40 end:0x000E3798 align:8
+
+chao/al_gba_transfer.c:
+	.text       start:0x0000DFD8 end:0x0000E950
+	.rodata     start:0x00000E08 end:0x00000E18 align:8
+
+chao/al_gba_chao.c:
+	.rodata     start:0x00000E18 end:0x00000E98 align:8
+	.text       start:0x0000E950 end:0x0000EC5C
+	.data       start:0x000029E0 end:0x00002A18 align:8
+
+
+chao/al_gba_manager.c:
+	.rodata     start:0x00000E98 end:0x00000EB0
+	.text       start:0x0000EC5C end:0x0000F628
+
+
+
+
+chao/al_gba_manager_setup.c:
+	.bss        start:0x0001D368 end:0x0001D36C align:8
+	.rodata     start:0x00000EB8 end:0x00000EEC align:8
+	.text       start:0x0000FEC8 end:0x0000FF60
+
+chao/al_gene.c:
+	.text       start:0x0000FF60 end:0x000127A0
+	.rodata     start:0x00000EF0 end:0x00000F70
+	.data       start:0x00002A18 end:0x00002A4F
+
+
+chao/al_minimal_models.c:
+	.data       start:0x00006FE0 end:0x0003F868
+
+
+
+
+
+
+
+
+chao/resources/al_item_shop_catalog.c:
+	.rodata     start:0x00001090 end:0x00001D00
+
+chao/al_hold.c:
+	.rodata     start:0x00000F70 end:0x00000F90 align:8
+	.text       start:0x000127A0 end:0x00012B08
+
+
+chao/al_icon.c:
+	.text       start:0x00012B08 end:0x00014C48
+	.rodata     start:0x00000F90 end:0x00001068
+	.data       start:0x00002A50 end:0x00003214 align:8
+
+chao/al_intention.c:
+	.text       start:0x00014C48 end:0x00015968
+	.rodata     start:0x00001068 end:0x00001090 align:8
+	.bss        start:0x0001D370 end:0x0001D372 align:8
+
+chao/item_resources.c:
+	.text       start:0x00015CA8 end:0x00015D0C
+
+chao/al_doctor_personality.c:
+	.text       start:0x00015E44 end:0x000160D8
+	.rodata     start:0x00001D28 end:0x00001D38
+
+chao/al_knowledge.c:
+	.text       start:0x000160D8 end:0x000169B4
+
+chao/al_garden_map.c:
+	.text       start:0x00016C64 end:0x00016DD4
+	.data       start:0x00003218 end:0x00006E18 align:8
+	.bss        start:0x0001D3F8 end:0x0002D438 align:8
+
+chao/al_item_icon.c:
+	.rodata     start:0x00001D10 end:0x00001D28 align:8
+
+chao/al_garden_map_lookup.c:
+	.text       start:0x000169B4 end:0x00016C64
+	.rodata     start:0x00001D38 end:0x00001D60
+
+
+chao/resources/al_memory_card_icons.c:
+	.rodata     start:0x00001DE0 end:0x00005BE0
+
+chao/al_minimal_launch_tuning.c:
+	.rodata     start:0x00005D80 end:0x00005E6C align:8
+
+
+OBJECT/integrate_01a14057/next_numeric/ChaoMain/misc_original_constants_middle.c:
+	.rodata     start:0x00005ED8 end:0x00005EF0
+
+
+
+
+
+chao/al_message_window_scale.c:
+	.rodata     start:0x00006200 end:0x00006210
+
+chao/al_material.c:
+	.text       start:0x00016DD4 end:0x00017CC4 align:4
+	.rodata     start:0x00001D60 end:0x00001DE0 align:8
+	.data       start:0x00006E18 end:0x00006E38 align:8
+
+
+chao/memory_card_io.c:
+	.data       start:0x00006E38 end:0x00006ED0 align:8
+	.rodata     start:0x00005BE0 end:0x00005C98 align:8
+	.text       start:0x00017CC4 end:0x00018674
+
+chao/memory_card.c:
+	.data       start:0x00006ED0 end:0x00006ED4 align:8
+	.rodata     start:0x00005C98 end:0x00005D36 align:8
+	.text       start:0x00018674 end:0x00018A1C
+
+
+chao/message_resource_path.c:
+	.bss        start:0x000374B0 end:0x000374B4 align:8
+	.rodata     start:0x00005D60 end:0x00005D80 align:8
+	.data       start:0x00006ED8 end:0x00006EEC align:8
+	.text       start:0x00018B50 end:0x00018CE4
+
+chao/al_minimal.c:
+	.text       start:0x00018CE4 end:0x00019C70
+	.rodata     start:0x00005E70 end:0x00005ED8 align:8
+	.data       start:0x00006EF0 end:0x00006FDC align:8
+
+
+chao/al_misc.c:
+	.text       start:0x00019C70 end:0x0001AE88
+	.rodata     start:0x00005EF0 end:0x00005F38 align:8
+	.data       start:0x0003F868 end:0x0003F86C align:8
+
+chao/module_loader.c:
+	.rodata     start:0x00005F38 end:0x00005FA0 align:8
+	.bss        start:0x000374B8 end:0x000374F0 align:8
+	.text       start:0x0001AE88 end:0x0001B39C
+
+
+chao/al_motion.c:
+	.text       start:0x0001B39C end:0x0001B590
+	.data       start:0x0003F870 end:0x00043C78 align:8
+
+chao/al_font_lifetime.c:
+	.text       start:0x0001B590 end:0x0001B618
+
+chao/al_font.c:
+	.text       start:0x0001B618 end:0x0001CCB0
+	.rodata     start:0x00005FA0 end:0x00006168 align:8
+	.data       start:0x00043C78 end:0x00043C9C align:8
+	.bss        start:0x000374F0 end:0x000386BC align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+chao/stage_texture_registry.c:
+	.bss        start:0x00042418 end:0x00044418
+
+
+chao/resource_files.c:
+	.rodata     start:0x00006168 end:0x0000617A align:8
+	.text       start:0x0001CCB0 end:0x0001CD20
+
+
+chao/al_message_controller.c:
+	.text       start:0x0001CD20 end:0x0001D278
+	.bss        start:0x000386C0 end:0x0003872C align:8
+
+chao/al_message_controller_draw.c:
+	.rodata     start:0x00006180 end:0x000061E0 align:8
+	.text       start:0x0001D278 end:0x0001D58C
+
+chao/text_encoding.c:
+	.rodata     start:0x000061E0 end:0x00006200 align:8
+	.text       start:0x0001D58C end:0x0001D778
+
+
+chao/al_message_window_uv_scale.c:
+	.rodata     start:0x00006270 end:0x000062B8 align:8
+
+
+
+
+
+chao/al_world_control_parameters.c:
+	.rodata     start:0x000081E0 end:0x00008248 align:8
+
+
+
+
+chao/al_growtree_collision_parameters.c:
+	.rodata     start:0x00008478 end:0x00008670 align:8
+
+
+chao/message_window_task_name.c:
+	.rodata     start:0x00006230 end:0x00006270 align:8
+
+chao/message_window_task.c:
+	.text       start:0x0001E324 end:0x0001ED2C
+	.rodata     start:0x000062B8 end:0x000062C0
+	.bss        start:0x00038730 end:0x0003877C align:8
+
+
+chao/al_message_quad.c:
+	.text       start:0x0001ED2C end:0x0001EDA4
+	.rodata     start:0x000062C0 end:0x000062C8 align:8
+
+
+chao/al_message_motion.c:
+	.text       start:0x0001EDA4 end:0x0001F0D0
+	.rodata     start:0x000062C8 end:0x00006304
+
+chao/palette_archive_data.c:
+	.rodata     start:0x00006308 end:0x000064EC align:8
+
+
+chao/al_palette.c:
+	.bss        start:0x00038780 end:0x0003A4CC align:8
+	.rodata     start:0x000064F0 end:0x00006528 align:8
+	.text       start:0x0001F0D0 end:0x0001FCF4
+	.data       start:0x00043CA0 end:0x00043E1C align:8
+
+
+
+
+
+
+chao/al_animal_part_models.c:
+	.data       start:0x00043F60 end:0x0008F590 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+chao/al_garden_object_models.c:
+	.data       start:0x00099158 end:0x000A4530
+
+
+
+
+
+
+
+
+
+
+
+chao/al_garden_plant_models.c:
+	.data       start:0x000BB3F8 end:0x000BDA38
+
+
+
+
+
+chao/al_parameter_fukidasi.c:
+	.bss        start:0x0003A4D8 end:0x0003A4DC align:8
+	.text       start:0x00021ED8 end:0x00022DC4
+	.rodata     start:0x000065F8 end:0x000066B0 align:8
+	.data       start:0x00043EB0 end:0x00043EDC align:8
+
+ChaoMain/assets/growth_parameters.c:
+	.rodata     start:0x000066B0 end:0x00006A84 align:8
+
+
+chao/al_runtime.c:
+	.data       start:0x00043EE0 end:0x00043F60 align:8
+	.text       start:0x00022DC4 end:0x00024798
+	.rodata     start:0x00006A88 end:0x00006AC4 align:8
+	.bss        start:0x0003A4E0 end:0x0003A4E4 align:8
+
+chao/al_race_course.c:
+	.text       start:0x00024798 end:0x00024E40
+	.data       start:0x000939C0 end:0x00093E98 align:8
+	.bss        start:0x0003A4E8 end:0x0003E740 align:8
+
+
+chao/al_race_roster.c:
+	.text       start:0x00024E40 end:0x000263E8
+	.rodata     start:0x000074B0 end:0x00007E38 align:8
+	.data       start:0x00093E98 end:0x00097020 align:8
+	.bss        start:0x0003E740 end:0x00041F40 align:8
+
+chao/race_random_parameters.c:
+	.rodata     start:0x000074A8 end:0x000074B0 align:8
+
+chao/al_race_opponent.c:
+	.text       start:0x000263E8 end:0x00027058
+	.data       start:0x00097020 end:0x0009729C align:8
+	.bss        start:0x00041F40 end:0x00041F48 align:8
+
+chao/al_shape_copy.c:
+	.text       start:0x00027058 end:0x000275B4
+	.rodata     start:0x00007E38 end:0x00007E50 align:8
+
+
+
+chao/al_sound.c:
+	.rodata     start:0x00007E50 end:0x00008125 align:8
+	.text       start:0x000275B4 end:0x000277FC
+	.data       start:0x000972A0 end:0x000972D0 align:8
+
+
+chao/al_stage_module.c:
+	.text       start:0x000277FC end:0x00028D10
+	.data       start:0x000972D0 end:0x00097388 align:8
+	.bss        start:0x00041F48 end:0x00041F84 align:8
+
+
+
+chao/water_manager_task_label.c:
+	.rodata     start:0x000081C8 end:0x000081E0 align:8
+
+chao/al_texanim.c:
+	.text       start:0x00028D10 end:0x00029344
+	.rodata     start:0x000081A0 end:0x000081C8
+
+chao/resources/al_garden_texture_lists.c:
+	.rodata     start:0x00008128 end:0x0000819C align:8
+	.data       start:0x00097388 end:0x00099114 align:8
+	.bss        start:0x00041F88 end:0x00042418 align:8
+
+
+
+
+
+chao/resources/al_animal_part_lookup.c:
+	.data       start:0x0008F590 end:0x0008FE3C align:8
+
+
+chao/al_world.c:
+	.rodata     start:0x00008248 end:0x00008250
+	.data       start:0x00099118 end:0x00099120 align:8
+	.text       start:0x00029344 end:0x00029FB8
+	.bss        start:0x00044418 end:0x00050AB0
+
+chao/alo_chaosdrive.c:
+	.rodata     start:0x00008250 end:0x00008340 align:8
+	.data       start:0x00099120 end:0x00099158 align:8
+	.text       start:0x00029FB8 end:0x0002AC88
+
+ChaoMain/fabsf.c:
+	.text       start:0x0002AC88 end:0x0002AC90
+
+chao/al_nest_flower.c:
+	.text       start:0x0002AC90 end:0x0002B1A8
+	.rodata     start:0x00008340 end:0x00008378 align:8
+
+chao/alo_fruit.c:
+	.text       start:0x0002B1A8 end:0x0002BE40
+	.rodata     start:0x00008378 end:0x00008474 align:8
+
+chao/alo_growtree.c:
+	.data       start:0x000A4530 end:0x000B6470
+	.text       start:0x0002BE40 end:0x0002E3A4
+	.rodata     start:0x00008670 end:0x00008680
+	.bss        start:0x00050AB0 end:0x00050AC0
+
+chao/al_growtree_growth_parameters.c:
+	.rodata     start:0x00008680 end:0x000086D0
+
+chao/growtree_swing_and_obake_collision.c:
+	.rodata     start:0x000086D0 end:0x000087A8 align:8
+
+
+chao/alo_odekake_machine_motion_tuning.c:
+	.rodata     start:0x00008800 end:0x00008888 align:8
+
+
+chao/chao_task_constants.c:
+	.rodata     start:0x00008AA0 end:0x00008AE8 align:8
+
+chao/alo_obake_head.c:
+	.text       start:0x0002E3A4 end:0x0002ED98
+	.rodata     start:0x000087A8 end:0x000087FC
+	.data       start:0x000B6470 end:0x000B64B4 align:8
+
+chao/alo_odekake_machine.c:
+	.text       start:0x0002ED98 end:0x0002FDD8
+	.rodata     start:0x00008888 end:0x00008890 align:8
+	.data       start:0x000B64B8 end:0x000BB3F8 align:8
+	.bss        start:0x00050AC0 end:0x00050AD0 align:8
+
+chao/alo_rolling_number.c:
+	.bss        start:0x00050AD0 end:0x00050B00 align:8
+	.text       start:0x0002FDD8 end:0x00030864
+	.rodata     start:0x00008890 end:0x00008900 align:8
+
+
+chao/alo_seed_quad.c:
+	.rodata     start:0x00008900 end:0x00008904 align:8
+	.text       start:0x00030864 end:0x000308DC
+
+chao/alo_seed.c:
+	.rodata     start:0x00008908 end:0x000089E4 align:8
+	.text       start:0x000308DC end:0x00031104
+
+chao/al_stage_title.c:
+	.bss        start:0x00050B00 end:0x00050B08 align:8
+	.rodata     start:0x000089E8 end:0x00008A6C align:8
+	.text       start:0x00031104 end:0x000313E0
+    .data       start:0x000BDA38 end:0x000BDA50 align:8
+
+chao/chao.c:
+	.rodata     start:0x00008A70 end:0x00008AA0 align:8
+	.text       start:0x000313E0 end:0x00031CC8
+	.data       start:0x000BDA50 end:0x000BDB40 align:8
+
+chao/al_behavior/albhv_anger.c:
+	.text       start:0x00031CC8 end:0x00032964
+	.rodata     start:0x00008AE8 end:0x00008AF0
+
+chao/al_behavior/anger_scoring_constants.c:
+	.rodata     start:0x00008AF0 end:0x00008B08 align:8
+
+chao/al_behavior/albhv_art.c:
+	.text       start:0x00032964 end:0x00033388
+	.rodata     start:0x00008B08 end:0x00008BA0
+	.data       start:0x000E3798 end:0x000E3860 align:8
+	.bss        start:0x00050B08 end:0x00050B0C align:8
+
+# Original capture TU: same text and RO8BA0..8BE8 in Original splits.
+# All76retail RELreferences into these72bytes come from33388..33FA8; no outsideimports.
+# Actual vector/float pool includes the8B conversion bias; all payload bytes preserved.
+chao/al_behavior/albhv_capture.c:
+	.text       start:0x00033388 end:0x00033FA8
+	.rodata     start:0x00008BA0 end:0x00008BE8
+
+
+chao/al_behavior/albhv_common.c:
+	.text       start:0x00033FA8 end:0x000349B0
+	.rodata     start:0x00008BE8 end:0x00008C24 align:8
+
+chao/al_behavior/albhv_dakko.c:
+	.text       start:0x000349B0 end:0x000355E8
+	.rodata     start:0x00008C28 end:0x00008C80
+
+chao/al_behavior/albhv_damage.c:
+	.text       start:0x000355E8 end:0x000362EC
+	.rodata     start:0x00008C80 end:0x00008CC0
+
+chao/al_behavior/albhv_dance.c:
+	.text       start:0x000362EC end:0x000371C8
+	.rodata     start:0x00008CC0 end:0x00008D14
+	.data       start:0x000E3860 end:0x000E3878
+
+chao/al_behavior/albhv_food.c:
+	.text       start:0x000371C8 end:0x00038408
+	.rodata     start:0x00008D18 end:0x00008D58
+	.data       start:0x000E3878 end:0x000E38B0
+
+chao/al_behavior/albhv_fear.c:
+	.text       start:0x00038408 end:0x00038BE0
+	.rodata     start:0x00008D58 end:0x00008D90
+
+chao/al_behavior/albhv_hima.c:
+	.text       start:0x00038BE0 end:0x00038EB8
+	.rodata     start:0x00008D90 end:0x00008DB8
+
+chao/al_behavior/albhv_hungry.c:
+	.text       start:0x00038EB8 end:0x00039A10
+	.rodata     start:0x00008DB8 end:0x00008DF4
+
+chao/al_behavior/albhv_illness.c:
+	.text       start:0x00039A10 end:0x0003AABC
+	.rodata     start:0x00008DF8 end:0x00008E2C
+	.data       start:0x000E38B0 end:0x000E38C8
+
+chao/al_behavior/albhv_life.c:
+	.text       start:0x0003AABC end:0x0003B8DC
+	.rodata     start:0x00008E30 end:0x00008EC0
+	.data       start:0x000E38C8 end:0x000E38E4
+
+chao/al_behavior/albhv_minimal.c:
+	.text       start:0x0003B8DC end:0x0003CDDC
+	.rodata     start:0x00008EC0 end:0x00008F20
+	.data       start:0x000E38E8 end:0x000E3940
+
+chao/al_behavior/albhv_move.c:
+	.text       start:0x0003CDDC end:0x0003DFC0
+	.rodata     start:0x00008F20 end:0x00008FC0
+
+chao/al_behavior/albhv_music.c:
+	.text       start:0x0003DFC0 end:0x0003FBD0
+	.rodata     start:0x00008FC0 end:0x00009008
+	.data       start:0x000E3940 end:0x000E8720 align:8
+
+chao/touch_reaction_parameters.c:
+	.rodata     start:0x00009008 end:0x00009018 align:8
+
+chao/al_behavior/albhv_touch.c:
+	.text       start:0x0003FBD0 end:0x00040130
+	.rodata     start:0x00009018 end:0x00009020
+
+chao/al_behavior/albhv_breeding.c:
+	.text       start:0x00040130 end:0x00040A68
+	.rodata     start:0x00009020 end:0x00009058 align:8
+	.data       start:0x000E8720 end:0x000E873C
+
+chao/al_behavior/breeding_and_hold_timing.c:
+	.rodata     start:0x00009058 end:0x00009070 align:8
+
+chao/al_behavior/albhv_hold.c:
+	.text       start:0x00040A68 end:0x00040FFC
+	.rodata     start:0x00009070 end:0x00009078
+
+
+
+chao/al_behavior/albhv_lonely.c:
+	.text       start:0x00040FFC end:0x00041478
+	.rodata     start:0x00009078 end:0x000090A4
+
+chao/al_player_social.c:
+	.text       start:0x00041478 end:0x00041A7C
+	.rodata     start:0x000090A8 end:0x000090B0
+
+chao/al_behavior/albhv_greeting.c:
+	.text       start:0x00041A7C end:0x00041BA4
+	.rodata     start:0x000090B0 end:0x000090B4
+
+chao/al_behavior/albhv_pleasure.c:
+	.text       start:0x00041BA4 end:0x0004213C
+	.rodata     start:0x000090B8 end:0x000090EC
+
+chao/al_behavior/albhv_rest.c:
+	.text       start:0x00042308 end:0x00042770
+	.rodata     start:0x000090F0 end:0x00009120 align:8
+
+chao/al_behavior/albhv_seed.c:
+	.text       start:0x00042770 end:0x000438CC
+	.rodata     start:0x00009120 end:0x00009180
+	.data       start:0x000E8740 end:0x000E8780 align:8
+
+chao/al_behavior/sing_field_parameters.c:
+	.rodata     start:0x00009180 end:0x00009198 align:8
+
+chao/singing_duration_scale.c:
+	.rodata     start:0x000091C8 end:0x000091CC align:8
+
+chao/al_behavior/albhv_sing.c:
+	.text       start:0x000438CC end:0x00045468
+	.rodata     start:0x00009198 end:0x000091A0 align:8
+	.data       start:0x000E8780 end:0x000E87C0 align:8
+
+chao/al_behavior/sing_reaction_parameters.c:
+	.rodata     start:0x000091A0 end:0x000091C8 align:8
+
+chao/al_behavior/albhv_sleep.c:
+	.text       start:0x00045468 end:0x00046D74
+	.rodata     start:0x000091D0 end:0x00009238
+	.data       start:0x000E87C0 end:0x000E8828
+
+
+
+
+
+
+chao/al_behavior/albhv_sorrow.c:
+	.text       start:0x00046D74 end:0x00047830
+	.rodata     start:0x00009238 end:0x00009270
+
+chao/al_behavior/albhv_think.c:
+	.text       start:0x00047830 end:0x00047A50
+	.rodata     start:0x00009270 end:0x00009280 align:8
+
+chao/al_behavior/albhv_think_thresholds.c:
+	.rodata     start:0x00009280 end:0x00009298
+
+chao/al_behavior/albhv_swim.c:
+	.text       start:0x00047A50 end:0x00048AEC
+	.rodata     start:0x00009298 end:0x00009320
+
+chao/al_behavior/albhv_thirsty.c:
+	.text       start:0x00048AEC end:0x00048BC4
+	.rodata     start:0x00009320 end:0x00009330
+
+chao/al_jump_launch.c:
+	.text       start:0x00048BC4 end:0x00048CF0
+
+chao/jump_motion_parameters.c:
+	.rodata     start:0x00009330 end:0x0000933C align:8
+
+
+chao/al_behavior/albhv_stoy.c:
+	.text       start:0x00048CF0 end:0x0004A16C
+	.rodata     start:0x00009340 end:0x000093D8 align:8
+	.data       start:0x000E8828 end:0x000F05C8 align:8
+
+chao/al_behavior/albhv_play.c:
+	.text       start:0x0004A16C end:0x0004B5C0
+	.rodata     start:0x000093D8 end:0x00009420
+	.data       start:0x000F05C8 end:0x000F05EC
+
+chao/al_behavior/albhv_walk.c:
+	.text       start:0x0004B5C0 end:0x0004BE88
+	.rodata     start:0x00009420 end:0x00009470
+
+chao/al_minimal_walk.c:
+	.text       start:0x0004BE88 end:0x0004CB00
+	.rodata     start:0x00009470 end:0x000094C8
+	.data       start:0x000F05F0 end:0x000F066C
+
+chao/models/al_chao_model_and_motion_bank.c:
+	.data       start:0x000F0670 end:0x00389150 align:8
+
+
+
+
+chao/resources/al_common_texture_lists.c:
+	.data       start:0x0008FE40 end:0x000939C0 align:8
+	.rodata     start:0x00006AC8 end:0x000074A8 align:8
+
+
+chao/al_move_distance.c:
+	.rodata     start:0x000094C8 end:0x000094CC align:8
+	.text       start:0x0004CB00 end:0x0004CB4C
+
+chao/alo_ball.c:
+	.text       start:0x0004CB4C end:0x0004D848
+	.rodata     start:0x000094D0 end:0x00009608
+	.bss        start:0x00050B18 end:0x00050B1C align:8
+
+
+chao/alo_box.c:
+	.bss        start:0x00050B20 end:0x00050B28 align:8
+	.text       start:0x0004D848 end:0x0004DF98
+	.rodata     start:0x00009608 end:0x00009698 align:8
+
+chao/alo_horse.c:
+	.data       start:0x00389150 end:0x003891E8 align:8
+	.text       start:0x0004DF98 end:0x0004E394
+	.rodata     start:0x00009698 end:0x000096F8
+
+
+chao/alo_radio.c:
+	.rodata     start:0x000096F8 end:0x00009740 align:8
+	.bss        start:0x00050B28 end:0x00050B30 align:8
+	.text       start:0x0004E394 end:0x0004E460
+
+chao/alo_radio_executor.c:
+	.text       start:0x0004E460 end:0x0004EA68
+	.rodata     start:0x00009740 end:0x000097E8 align:8
+	.data       start:0x003891E8 end:0x00389CF0 align:8
+
+chao/models/alo_tv_models.c:
+	.rodata     start:0x000097E8 end:0x000098A0 align:8
+
+chao/alo_tv.c:
+	.text       start:0x0004EA68 end:0x0004F400
+	.rodata     start:0x000098A0 end:0x000098B8 align:8
+	.data       start:0x00389CF0 end:0x0038E7A0 align:8
+	.bss        start:0x00050B30 end:0x00050B34 align:8
+
+chao/al_draw_quad.c:
+	.data       start:0x0038E7A0 end:0x0038E7C8 align:8
+	.text       start:0x0004F400 end:0x00050500
+	.rodata     start:0x000098B8 end:0x000098F8 align:8
+	.bss        start:0x00050B38 end:0x00050B3C align:8
+
+
+chao/ball_status.c:
+	.bss        start:0x00050B10 end:0x00050B18 align:8
+
+
+
+
+chao/ch_chunk.c:
+	.text       start:0x00050500 end:0x00051B8C
+	.rodata     start:0x000098F8 end:0x0000991C align:8
+	.bss        start:0x00050B40 end:0x00050C70 align:8
+
+
+chao/chunk_render_flag.c:
+	.bss        start:0x00050C70 end:0x00050C74 align:8
+
+chao/original/ch_chunk_draw.c:
+	.text       start:0x00051B8C end:0x00052278
+
+chao/ch_random.c:
+	.text       start:0x00052278 end:0x00052324
+	.rodata     start:0x00009920 end:0x00009938
+	.data       start:0x0038E7C8 end:0x0038E7CC
+
+
+
+chao/independent/entry_glyphs.c:
+	.data       start:0x0038F2B8 end:0x0038F51C
+
+
+chao/ch_motion_material.c:
+	.data       start:0x0038E7D0 end:0x0038E808 align:8
+	.text       start:0x00052324 end:0x00052864
+	.rodata     start:0x00009938 end:0x00009940
+
+
+
+chao/al_behavior/albhv_posture.c:
+	.text       start:0x0004213C end:0x00042308
+
+
+chao/al_select_menu.c:
+	.bss        start:0x00050C78 end:0x00050C90 align:8
+	.text       start:0x00052864 end:0x00052EA8
+	.rodata     start:0x00009940 end:0x000099A4 align:8
+	.data       start:0x0038E808 end:0x0038E840 align:8
+
+chao/al_select_menu_grid.c:
+	.text       start:0x00054464 end:0x00055B20
+	.rodata     start:0x000099A8 end:0x00009A90 align:8
+	.data       start:0x0038E840 end:0x0038ECC8 align:8
+	.bss        start:0x00050C90 end:0x00050C94 align:8
+
+chao/parameter_window_display_constants.c:
+	.rodata     start:0x00009A90 end:0x00009B04 align:8
+
+chao/al_chao_param_window.c:
+	.text       start:0x00055B20 end:0x00056B64
+	.rodata     start:0x00009B08 end:0x00009B2C
+	.data       start:0x0038ECC8 end:0x0038F2B8 align:8
+	.bss        start:0x00050C98 end:0x00050C9C align:8
+
+
+chao/al_select_entry_create.c:
+	.rodata     start:0x00009B30 end:0x00009B40 align:8
+	.text       start:0x00056B64 end:0x00056C40
+
+chao/al_select_entry.c:
+	.rodata     start:0x00009B40 end:0x00009B58 align:8
+	.text       start:0x00056C40 end:0x00056F64
+
+chao/original/select_entry_chao.c:
+	.text       start:0x00056F64 end:0x00057108
+	.rodata     start:0x00009B58 end:0x00009B64
+
+chao/ef_trail_projection_parameters.c:
+	.rodata     start:0x00009B90 end:0x00009BB0
+
+chao/al_select_input.c:
+	.rodata     start:0x00009B68 end:0x00009B6E align:8
+	.bss        start:0x00050CA0 end:0x00050CD0 align:8
+	.text       start:0x00057108 end:0x000572B8
+
+chao/trails.c:
+	.text       start:0x000572B8 end:0x00057E94
+	.rodata     start:0x00009B70 end:0x00009B90
+
+chao/al_shadow_capture.c:
+	.text       start:0x00057E94 end:0x0005836C
+	.rodata     start:0x00009BB0 end:0x00009BB8 align:8
+
+chao/al_falling_particle.c:
+	.data       start:0x0038F520 end:0x0038F628 align:8
+	.text       start:0x0005836C end:0x000585C8
+	.rodata     start:0x00009BB8 end:0x00009BE0 align:8
+
+chao/al_particles.c:
+	.text       start:0x000585C8 end:0x000588D4
+	.rodata     start:0x00009BE0 end:0x00009C08
+	.data       start:0x0038F628 end:0x0038F6B8
+
+chao/original/al_collision_resize.c:
+	.text       start:0x000588D4 end:0x00058BC8
+	.rodata     start:0x00009C08 end:0x00009C0C
+	.data       start:0x0038F6B8 end:0x0038F778
+
+
+chao/al_particle_burst_parameters.c:
+	.rodata     start:0x00009CB0 end:0x00009CC0
+
+chao/al_particle_spray.c:
+	.data       start:0x0038F778 end:0x0038F878 align:8
+	.text       start:0x00058BC8 end:0x00058E60
+	.rodata     start:0x00009C10 end:0x00009C30
+
+chao/spray_frame_range.c:
+	.rodata     start:0x00009C30 end:0x00009C34 align:8
+
+chao/al_particle_drift.c:
+	.data       start:0x0038F878 end:0x0038F90C align:8
+	.text       start:0x00058E60 end:0x0005901C
+	.rodata     start:0x00009C38 end:0x00009C60
+
+chao/models/ef_water_ripple_model.c:
+	.data       start:0x0038F910 end:0x0038FFD6 align:8
+
+
+chao/ef_waterripple.c:
+	.text       start:0x0005901C end:0x00059318
+	.rodata     start:0x00009C60 end:0x00009C80
+
+chao/models/al_shadow_model.c:
+	.data       start:0x0038FFE0 end:0x00390134 align:32
+
+chao/ef_particle_burst.c:
+	.data       start:0x00390138 end:0x00390218 align:8
+	.text       start:0x00059318 end:0x00059890
+	.rodata     start:0x00009C80 end:0x00009CB0 align:8
+
+chao/al_select_menu_input.c:
+	.text       start:0x00052EA8 end:0x00054464
+
+chao/message_window_geometry.c:
+	.rodata     start:0x00006210 end:0x00006220 align:8
+
+chao/al_message_window.c:
+	.rodata     start:0x00006220 end:0x00006230
+	.text       start:0x0001D778 end:0x0001E324
+
+chao/al_gba_save.c:
+	.text       start:0x0000F628 end:0x0000FEC8
+	.rodata     start:0x00000EB0 end:0x00000EB8 align:8
+
+chao/al_parameter_draw.c:
+	.text       start:0x0001FCF4 end:0x00021ED8
+	.rodata     start:0x00006528 end:0x000065F8 align:8
+	.data       start:0x00043E20 end:0x00043EAC align:8
+	.bss        start:0x0003A4D0 end:0x0003A4D8 align:8
+
+chao/al_classroom_chao.c:
+	.text       start:0x00015D0C end:0x00015E44
+
+
+chao/al_item_icon_task.c:
+	.text       start:0x00015968 end:0x00015CA8
+	.rodata     start:0x00001D00 end:0x00001D10 align:8
+	.bss        start:0x0001D378 end:0x0001D3F4 align:8
+
+
+chao/al_memory_card_data.c:
+	.rodata     start:0x00005D38 end:0x00005D5E align:8
+	.text       start:0x00018A1C end:0x00018B50
+	.bss        start:0x0002D440 end:0x000374B0 align:32

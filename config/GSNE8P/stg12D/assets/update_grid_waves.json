@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "golemBossZero!.rodata:0x4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_87_rodata_810"
+    },
+    {
+      "symbol": "weapons_bed_wave_distance_falloff!.data:0x4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_4"
+    },
+    {
+      "symbol": "weapons_bed_wave_height_limit!.data:0xc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_C"
+    },
+    {
+      "symbol": "weapons_bed_draw_grid_wave_mesh_float_half!.rodata:0xc",
+      "format": "asset:f32",
+      "name": "ASSET_weapons_bed_draw_grid_wave_mesh_float_half"
+    },
+    {
+      "symbol": "weapons_bed_draw_grid_wave_mesh_float_one!.rodata:0x8",
+      "format": "asset:f32",
+      "name": "ASSET_weapons_bed_draw_grid_wave_mesh_float_one"
+    },
+    {
+      "symbol": "weapons_bed_wave_travel_time_scale!.data:0x0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_data_0"
+    },
+    {
+      "symbol": "weapons_bed_grid_wave_duration_base!.rodata:0x0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_12_rodata_0"
+    },
+    {
+      "symbol": "weapons_bed_wave_color_scroll_period!.data:0x8",
+      "format": "asset:s32",
+      "name": "ASSET_weapons_bed_wave_color_scroll_period"
+    }
+  ]
+}

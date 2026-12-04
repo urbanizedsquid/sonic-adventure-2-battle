@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_scenery_ginja_models_opaque_mesh_sets_display_list!.data:0x741e0",
+      "format": "asset:Fields_R_u8_u8_u8_A78_R_u8_u8_u8_E_A19_u8_E",
+      "name": "ASSET_mad_space_2p_scenery_ginja_models_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_scenery_ginja_models_opaque_mesh_sets_display_list_01!.data:0x742e0",
+      "format": "asset:Fields_R_u8_u8_u8_A30_R_u8_u8_u8_E_A3_u8_E",
+      "name": "ASSET_mad_space_2p_scenery_ginja_models_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_scenery_ginja_models_opaque_mesh_sets_mesh_materials!.data:0x74170",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_scenery_ginja_models_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_scenery_ginja_models_opaque_mesh_sets_mesh_materials_01!.data:0x741c0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_mad_space_2p_scenery_ginja_models_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_scenery_ginja_models_vertex_arrays_normals_01!.data:0x73ec8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_mad_space_2p_scenery_ginja_models_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_scenery_ginja_models_vertex_arrays_positions!.data:0x73d90",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_mad_space_2p_scenery_ginja_models_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_scenery_ginja_models_vertex_arrays_uvs_02!.data:0x74000",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_mad_space_2p_scenery_ginja_models_vertex_arrays_uvs_02"
+    }
+  ]
+}

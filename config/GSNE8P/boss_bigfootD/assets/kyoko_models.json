@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "KyokoEnemyChunkModel12PolygonList!.data:0xbde58",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_R_u32_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u32_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A6_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_23"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel13PolygonList!.data:0xbe4d4",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_24"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel14PolygonList!.data:0xbe78c",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A10_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_25"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel15PolygonList!.data:0xbeaec",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A8_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_26"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel16PolygonList!.data:0xbee58",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_27"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel17PolygonList!.data:0xbefb8",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_28"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel18PolygonList!.data:0xbf118",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A14_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A14_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_29"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel19PolygonList!.data:0xbf858",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A14_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A14_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_Z2_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_30"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel20PolygonList!.data:0xbff98",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A6_R_u16_A2_s16_E_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_31"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel21PolygonList!.data:0xc0198",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A4_R_u16_A2_s16_E_E_R_s16_A3_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_32"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel22PolygonList!.data:0xc0598",
+      "format": "asset:Fields_R_R_u32_R_u32_E_R_u32_E_R_u32_E_E_R_u16_u16_E_R_u32_u16_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_R_s16_A5_R_u16_A2_s16_E_E_Z2_E_u16_Z2_E",
+      "name": "ASSET_shared_kyoko_models_polygon_list_copy_33"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel12VertexCommands!.data:0xbe0b8",
+      "format": "asset:Fields_R_u32_u16_u16_A40_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_23"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel13VertexCommands!.data:0xbe5f8",
+      "format": "asset:Fields_R_u32_u16_u16_A13_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_24"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel14VertexCommands!.data:0xbe8c8",
+      "format": "asset:Fields_R_u32_u16_u16_A19_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_25"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel15VertexCommands!.data:0xbec34",
+      "format": "asset:Fields_R_u32_u16_u16_A19_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_26"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel16VertexCommands!.data:0xbeecc",
+      "format": "asset:Fields_R_u32_u16_u16_A6_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_27"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel17VertexCommands!.data:0xbf02c",
+      "format": "asset:Fields_R_u32_u16_u16_A6_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_28"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel18VertexCommands!.data:0xbf3dc",
+      "format": "asset:Fields_R_u32_u16_u16_A44_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_29"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel19VertexCommands!.data:0xbfb1c",
+      "format": "asset:Fields_R_u32_u16_u16_A44_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_30"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel20VertexCommands!.data:0xc001c",
+      "format": "asset:Fields_R_u32_u16_u16_A12_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_31"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel21VertexCommands!.data:0xc0344",
+      "format": "asset:Fields_R_u32_u16_u16_A21_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_32"
+    },
+    {
+      "symbol": "KyokoEnemyChunkModel22VertexCommands!.data:0xc0638",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_A3_f32_A3_f32_E_u32_E",
+      "name": "ASSET_shared_kyoko_models_vertices_copy_33"
+    }
+  ]
+}

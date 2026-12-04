@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_vertex_arrays_1_components!.data:0x8ddf4",
+      "format": "asset:NJS_POINT3:88",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_vertex_arrays_2_components!.data:0x8e214",
+      "format": "asset:Uint32:88",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_vertex_arrays_3_components!.data:0x8e374",
+      "format": "asset:NJS_TEX:108",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_materials!.data:0x8e564",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_materials!.data:0x8e5b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_materials!.data:0x8e5bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_materials!.data:0x8e5c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_materials"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_materials!.data:0x8e5cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_materials"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_display_list!.data:0x8e5e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_display_list!.data:0x8e620",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_display_list!.data:0x8e660",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_display_list!.data:0x8e680",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_display_list!.data:0x8e780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_1_5_display_list"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_materials!.data:0x8e810",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_display_list!.data:0x8e860",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_ninja_materials!.data:0x8e8b4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_object_model_meshes_1_indices!.data:0x8e8c8",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_object_model_points!.data:0x8e908",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_object_model_points"
+    },
+    {
+      "symbol": "metal_harbor_basic_chunk_model_primary_object_model_normals!.data:0x8e968",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_metal_harbor_basic_chunk_model_primary_object_model_normals"
+    }
+  ]
+}

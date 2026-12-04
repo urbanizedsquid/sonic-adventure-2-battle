@@ -1,0 +1,279 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_collision_shapes!.data:0x45844",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_collision_shapes"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_signed_words!.data:0x45904",
+      "format": "asset:s32",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_signed_words"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_1!.data:0x434e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_1"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_10!.data:0x43f9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_10"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_11!.data:0x43fa4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_11"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_12!.data:0x43fac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_12"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_13!.data:0x44200",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_13"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_14!.data:0x447c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_14"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_15!.data:0x44814",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_15"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_16!.data:0x4481c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_16"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_17!.data:0x44824",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_17"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_18!.data:0x4482c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_18"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_19!.data:0x449f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_19"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_2!.data:0x43530",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_2"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_3!.data:0x43538",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_3"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_4!.data:0x43540",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_4"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_5!.data:0x43548",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_5"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_6!.data:0x43550",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_6"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_7!.data:0x43f3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_7"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_8!.data:0x43f8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_8"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_materials_9!.data:0x43f94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_materials_9"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_3_1_display_list!.data:0x44260",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_5_1_display_list!.data:0x44a40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_chunk_model_1_polygon_list!.data:0x44acc",
+      "format": "asset:Sint16:298",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_chunk_model_2_polygon_list!.data:0x45080",
+      "format": "asset:Sint16:192",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_chunk_model_3_polygon_list!.data:0x4551c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_1_1_display_list!.data:0x43560",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_1_2_display_list!.data:0x435c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_1_3_display_list!.data:0x43680",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_1_4_display_list!.data:0x436c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_1_5_display_list!.data:0x43720",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_1_5_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_1_6_display_list!.data:0x437a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_1_6_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_2_1_display_list!.data:0x43fc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_2_2_display_list!.data:0x44000",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_2_3_display_list!.data:0x44060",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_2_4_display_list!.data:0x440e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_2_5_display_list!.data:0x44120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_2_5_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_2_6_display_list!.data:0x44140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_2_6_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_4_1_display_list!.data:0x44840",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_4_2_display_list!.data:0x448a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_4_3_display_list!.data:0x44920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_4_4_display_list!.data:0x44960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_4_4_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_meshes_4_5_display_list!.data:0x44980",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_meshes_4_5_display_list"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_object_1_model_vertex_arrays_2_components!.data:0x43118",
+      "format": "asset:Uint32:89",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_geometry_object_2_model_vertex_arrays_2_components!.data:0x43c2c",
+      "format": "asset:Uint32:76",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_points_1!.data:0x42cec",
+      "format": "asset:NJS_POINT3:89",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_points_1"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_points_2!.data:0x4389c",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_points_2"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_points_3!.data:0x4433c",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_points_3"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_textures_1!.data:0x4327c",
+      "format": "asset:NJS_TEX:137",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_textures_1"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_textures_2!.data:0x43d5c",
+      "format": "asset:NJS_TEX:104",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_textures_2"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_textures_3!.data:0x4466c",
+      "format": "asset:NJS_TEX:70",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_textures_3"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_vertex_arrays_2_components!.data:0x445a0",
+      "format": "asset:Uint32:51",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_vertex_list_1!.data:0x44d20",
+      "format": "asset:CnkDiffuseStream49",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_vertex_list_1"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_vertex_list_2!.data:0x45200",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_vertex_list_2"
+    },
+    {
+      "symbol": "weapons_bed_prop_model_texture_bank_vertex_list_3!.data:0x45648",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_weapons_bed_prop_model_texture_bank_vertex_list_3"
+    }
+  ]
+}

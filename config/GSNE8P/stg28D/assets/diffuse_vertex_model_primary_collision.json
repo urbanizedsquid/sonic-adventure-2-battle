@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_animated_collision_model_data_collision_shapes!.data:0xaa644",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:8",
+      "name": "ASSET_pyramid_cave_animated_collision_model_data_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_animated_collision_model_data_signed_words!.data:0xaa7c4",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_animated_collision_model_data_signed_words"
+    },
+    {
+      "symbol": "pyramid_cave_snake_dish_trigger_sound_max_distance!.data:0xaa7c8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_AA7C8"
+    },
+    {
+      "symbol": "pyramid_cave_animated_collision_model_data_chunk_model_polygon_list!.data:0xa934c",
+      "format": "asset:Sint16:1182",
+      "name": "ASSET_pyramid_cave_animated_collision_model_data_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_animated_collision_model_data_vertex_list!.data:0xa9c88",
+      "format": "asset:CnkDiffuseStream152",
+      "name": "ASSET_pyramid_cave_animated_collision_model_data_vertex_list"
+    }
+  ]
+}

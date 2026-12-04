@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "GroundShadowScale!.data:0x25990",
+      "format": "asset:f32",
+      "name": "ASSET_GroundShadowScale"
+    }
+  ]
+}

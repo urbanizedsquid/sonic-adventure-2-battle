@@ -1,0 +1,4760 @@
+GJS_OBJECT death_chamber_render_objects_geometry_object_171 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_171.inc"
+    death_chamber_render_objects_geometry_object_171_fields_0(&death_chamber_render_objects_geometry_object_171_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_308[40] = {
+ASSET_death_chamber_render_objects_points_308
+};
+
+Uint32 death_chamber_render_objects_geometry_object_172_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_172_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_172[70] = {
+ASSET_death_chamber_render_objects_textures_172
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_172_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_172_model_vertex_arrays.inc"
+    render_objects_geometry_object_172_model_vertex_arrays_fields_0(death_chamber_render_objects_points_308, death_chamber_render_objects_geometry_object_172_model_vertex_arrays_2_components, death_chamber_render_objects_textures_172),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_425[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_425
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_426[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_426
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_175_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_175_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_175_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_175_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_175[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_175.inc"
+    { death_chamber_render_objects_geometry_meshes_175_fields_0(death_chamber_render_objects_geometry_materials_425, death_chamber_render_objects_geometry_meshes_175_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_175_fields_1(death_chamber_render_objects_geometry_materials_426, death_chamber_render_objects_geometry_meshes_175_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_172_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_172_model.inc"
+    death_chamber_render_objects_geometry_object_172_model_fields_0(death_chamber_render_objects_geometry_object_172_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_175, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_172 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_172.inc"
+    death_chamber_render_objects_geometry_object_172_fields_0(&death_chamber_render_objects_geometry_object_172_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_309[31] = {
+ASSET_death_chamber_render_objects_points_309
+};
+
+Uint32 death_chamber_render_objects_geometry_object_173_model_vertex_arrays_2_components[31] = {
+ASSET_death_chamber_render_objects_geometry_object_173_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_173[54] = {
+ASSET_death_chamber_render_objects_textures_173
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_173_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_173_model_vertex_arrays.inc"
+    render_objects_geometry_object_173_model_vertex_arrays_fields_0(death_chamber_render_objects_points_309, death_chamber_render_objects_geometry_object_173_model_vertex_arrays_2_components, death_chamber_render_objects_textures_173),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_427[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_427
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_428[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_428
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_176_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_176_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_176_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_176_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_176[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_176.inc"
+    { death_chamber_render_objects_geometry_meshes_176_fields_0(death_chamber_render_objects_geometry_materials_427, death_chamber_render_objects_geometry_meshes_176_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_176_fields_1(death_chamber_render_objects_geometry_materials_428, death_chamber_render_objects_geometry_meshes_176_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_173_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_173_model.inc"
+    death_chamber_render_objects_geometry_object_173_model_fields_0(death_chamber_render_objects_geometry_object_173_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_176, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_173 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_173.inc"
+    death_chamber_render_objects_geometry_object_173_fields_0(&death_chamber_render_objects_geometry_object_173_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_310[26] = {
+ASSET_death_chamber_render_objects_points_310
+};
+
+Uint32 death_chamber_render_objects_geometry_object_174_model_vertex_arrays_2_components[26] = {
+ASSET_death_chamber_render_objects_geometry_object_174_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_174[32] = {
+ASSET_death_chamber_render_objects_textures_174
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_174_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_174_model_vertex_arrays.inc"
+    render_objects_geometry_object_174_model_vertex_arrays_fields_0(death_chamber_render_objects_points_310, death_chamber_render_objects_geometry_object_174_model_vertex_arrays_2_components, death_chamber_render_objects_textures_174),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_429[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_429
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_430[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_430
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_177_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_177_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_177_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_177_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_177[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_177.inc"
+    { death_chamber_render_objects_geometry_meshes_177_fields_0(death_chamber_render_objects_geometry_materials_429, death_chamber_render_objects_geometry_meshes_177_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_177_fields_1(death_chamber_render_objects_geometry_materials_430, death_chamber_render_objects_geometry_meshes_177_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_174_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_174_model.inc"
+    death_chamber_render_objects_geometry_object_174_model_fields_0(death_chamber_render_objects_geometry_object_174_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_177, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_174 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_174.inc"
+    death_chamber_render_objects_geometry_object_174_fields_0(&death_chamber_render_objects_geometry_object_174_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_311[30] = {
+ASSET_death_chamber_render_objects_points_311
+};
+
+Uint32 death_chamber_render_objects_geometry_object_175_model_vertex_arrays_2_components[30] = {
+ASSET_death_chamber_render_objects_geometry_object_175_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_175[48] = {
+ASSET_death_chamber_render_objects_textures_175
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_175_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_175_model_vertex_arrays.inc"
+    render_objects_geometry_object_175_model_vertex_arrays_fields_0(death_chamber_render_objects_points_311, death_chamber_render_objects_geometry_object_175_model_vertex_arrays_2_components, death_chamber_render_objects_textures_175),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_431[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_431
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_432[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_432
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_178_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_178_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_178_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_178_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_178[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_178.inc"
+    { death_chamber_render_objects_geometry_meshes_178_fields_0(death_chamber_render_objects_geometry_materials_431, death_chamber_render_objects_geometry_meshes_178_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_178_fields_1(death_chamber_render_objects_geometry_materials_432, death_chamber_render_objects_geometry_meshes_178_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_175_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_175_model.inc"
+    death_chamber_render_objects_geometry_object_175_model_fields_0(death_chamber_render_objects_geometry_object_175_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_178, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_175 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_175.inc"
+    death_chamber_render_objects_geometry_object_175_fields_0(&death_chamber_render_objects_geometry_object_175_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_312[17] = {
+ASSET_death_chamber_render_objects_points_312
+};
+
+Uint32 death_chamber_render_objects_geometry_object_176_model_vertex_arrays_2_components[17] = {
+ASSET_death_chamber_render_objects_geometry_object_176_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_176[36] = {
+ASSET_death_chamber_render_objects_textures_176
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_176_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_176_model_vertex_arrays.inc"
+    render_objects_geometry_object_176_model_vertex_arrays_fields_0(death_chamber_render_objects_points_312, death_chamber_render_objects_geometry_object_176_model_vertex_arrays_2_components, death_chamber_render_objects_textures_176),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_433[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_433
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_434[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_434
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_179_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_179_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_179_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_179_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_179[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_179.inc"
+    { death_chamber_render_objects_geometry_meshes_179_fields_0(death_chamber_render_objects_geometry_materials_433, death_chamber_render_objects_geometry_meshes_179_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_179_fields_1(death_chamber_render_objects_geometry_materials_434, death_chamber_render_objects_geometry_meshes_179_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_176_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_176_model.inc"
+    death_chamber_render_objects_geometry_object_176_model_fields_0(death_chamber_render_objects_geometry_object_176_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_179, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_176 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_176.inc"
+    death_chamber_render_objects_geometry_object_176_fields_0(&death_chamber_render_objects_geometry_object_176_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_313[43] = {
+ASSET_death_chamber_render_objects_points_313
+};
+
+Uint32 death_chamber_render_objects_geometry_object_177_model_vertex_arrays_2_components[43] = {
+ASSET_death_chamber_render_objects_geometry_object_177_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_177[93] = {
+ASSET_death_chamber_render_objects_textures_177
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_177_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_177_model_vertex_arrays.inc"
+    render_objects_geometry_object_177_model_vertex_arrays_fields_0(death_chamber_render_objects_points_313, death_chamber_render_objects_geometry_object_177_model_vertex_arrays_2_components, death_chamber_render_objects_textures_177),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_435[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_435
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_436[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_436
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_437[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_437
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_438[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_438
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_180_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_180_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_180_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_180_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_180_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_180_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_180_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_180_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_180[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_180.inc"
+    { death_chamber_render_objects_geometry_meshes_180_fields_0(death_chamber_render_objects_geometry_materials_435, death_chamber_render_objects_geometry_meshes_180_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_180_fields_1(death_chamber_render_objects_geometry_materials_436, death_chamber_render_objects_geometry_meshes_180_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_180_fields_2(death_chamber_render_objects_geometry_materials_437, death_chamber_render_objects_geometry_meshes_180_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_180_fields_3(death_chamber_render_objects_geometry_materials_438, death_chamber_render_objects_geometry_meshes_180_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_177_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_177_model.inc"
+    death_chamber_render_objects_geometry_object_177_model_fields_0(death_chamber_render_objects_geometry_object_177_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_180, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_177 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_177.inc"
+    death_chamber_render_objects_geometry_object_177_fields_0(&death_chamber_render_objects_geometry_object_177_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_314[114] = {
+ASSET_death_chamber_render_objects_points_314
+};
+
+Uint32 death_chamber_render_objects_geometry_object_178_model_vertex_arrays_2_components[114] = {
+ASSET_death_chamber_render_objects_geometry_object_178_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_178[224] = {
+ASSET_death_chamber_render_objects_textures_178
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_178_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_178_model_vertex_arrays.inc"
+    render_objects_geometry_object_178_model_vertex_arrays_fields_0(death_chamber_render_objects_points_314, death_chamber_render_objects_geometry_object_178_model_vertex_arrays_2_components, death_chamber_render_objects_textures_178),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_439[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_439
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_440[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_440
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_441[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_441
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_442[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_442
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_181_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_181_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_181_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_181_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_181_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_181_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_181_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_181_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_181[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_181.inc"
+    { death_chamber_render_objects_geometry_meshes_181_fields_0(death_chamber_render_objects_geometry_materials_439, death_chamber_render_objects_geometry_meshes_181_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_181_fields_1(death_chamber_render_objects_geometry_materials_440, death_chamber_render_objects_geometry_meshes_181_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_181_fields_2(death_chamber_render_objects_geometry_materials_441, death_chamber_render_objects_geometry_meshes_181_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_181_fields_3(death_chamber_render_objects_geometry_materials_442, death_chamber_render_objects_geometry_meshes_181_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_178_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_178_model.inc"
+    death_chamber_render_objects_geometry_object_178_model_fields_0(death_chamber_render_objects_geometry_object_178_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_181, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_178 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_178.inc"
+    death_chamber_render_objects_geometry_object_178_fields_0(&death_chamber_render_objects_geometry_object_178_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_315[40] = {
+ASSET_death_chamber_render_objects_points_315
+};
+
+Uint32 death_chamber_render_objects_geometry_object_179_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_179_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_179[76] = {
+ASSET_death_chamber_render_objects_textures_179
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_179_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_179_model_vertex_arrays.inc"
+    render_objects_geometry_object_179_model_vertex_arrays_fields_0(death_chamber_render_objects_points_315, death_chamber_render_objects_geometry_object_179_model_vertex_arrays_2_components, death_chamber_render_objects_textures_179),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_443[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_443
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_444[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_444
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_182_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_182_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_182_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_182_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_182[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_182.inc"
+    { death_chamber_render_objects_geometry_meshes_182_fields_0(death_chamber_render_objects_geometry_materials_443, death_chamber_render_objects_geometry_meshes_182_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_182_fields_1(death_chamber_render_objects_geometry_materials_444, death_chamber_render_objects_geometry_meshes_182_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_179_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_179_model.inc"
+    death_chamber_render_objects_geometry_object_179_model_fields_0(death_chamber_render_objects_geometry_object_179_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_182, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_179 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_179.inc"
+    death_chamber_render_objects_geometry_object_179_fields_0(&death_chamber_render_objects_geometry_object_179_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_316[19] = {
+ASSET_death_chamber_render_objects_points_316
+};
+
+Uint32 death_chamber_render_objects_geometry_object_180_model_vertex_arrays_2_components[19] = {
+ASSET_death_chamber_render_objects_geometry_object_180_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_180[24] = {
+ASSET_death_chamber_render_objects_textures_180
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_180_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_180_model_vertex_arrays.inc"
+    render_objects_geometry_object_180_model_vertex_arrays_fields_0(death_chamber_render_objects_points_316, death_chamber_render_objects_geometry_object_180_model_vertex_arrays_2_components, death_chamber_render_objects_textures_180),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_445[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_445
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_183_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_183_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_183[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_183.inc"
+    { death_chamber_render_objects_geometry_meshes_183_fields_0(death_chamber_render_objects_geometry_materials_445, death_chamber_render_objects_geometry_meshes_183_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_180_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_180_model.inc"
+    death_chamber_render_objects_geometry_object_180_model_fields_0(death_chamber_render_objects_geometry_object_180_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_183, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_180 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_180.inc"
+    death_chamber_render_objects_geometry_object_180_fields_0(&death_chamber_render_objects_geometry_object_180_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_317[16] = {
+ASSET_death_chamber_render_objects_points_317
+};
+
+Uint32 death_chamber_render_objects_geometry_object_181_model_vertex_arrays_2_components[16] = {
+ASSET_death_chamber_render_objects_geometry_object_181_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_181[18] = {
+ASSET_death_chamber_render_objects_textures_181
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_181_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_181_model_vertex_arrays.inc"
+    render_objects_geometry_object_181_model_vertex_arrays_fields_0(death_chamber_render_objects_points_317, death_chamber_render_objects_geometry_object_181_model_vertex_arrays_2_components, death_chamber_render_objects_textures_181),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_446[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_446
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_184_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_184_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_184[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_184.inc"
+    { death_chamber_render_objects_geometry_meshes_184_fields_0(death_chamber_render_objects_geometry_materials_446, death_chamber_render_objects_geometry_meshes_184_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_181_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_181_model.inc"
+    death_chamber_render_objects_geometry_object_181_model_fields_0(death_chamber_render_objects_geometry_object_181_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_184, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_181 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_181.inc"
+    death_chamber_render_objects_geometry_object_181_fields_0(&death_chamber_render_objects_geometry_object_181_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_318[20] = {
+ASSET_death_chamber_render_objects_points_318
+};
+
+Uint32 death_chamber_render_objects_geometry_object_182_model_vertex_arrays_2_components[20] = {
+ASSET_death_chamber_render_objects_geometry_object_182_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_182[42] = {
+ASSET_death_chamber_render_objects_textures_182
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_182_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_182_model_vertex_arrays.inc"
+    render_objects_geometry_object_182_model_vertex_arrays_fields_0(death_chamber_render_objects_points_318, death_chamber_render_objects_geometry_object_182_model_vertex_arrays_2_components, death_chamber_render_objects_textures_182),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_447[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_447
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_448[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_448
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_185_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_185_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_185_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_185_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_185[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_185.inc"
+    { death_chamber_render_objects_geometry_meshes_185_fields_0(death_chamber_render_objects_geometry_materials_447, death_chamber_render_objects_geometry_meshes_185_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_185_fields_1(death_chamber_render_objects_geometry_materials_448, death_chamber_render_objects_geometry_meshes_185_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_182_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_182_model.inc"
+    death_chamber_render_objects_geometry_object_182_model_fields_0(death_chamber_render_objects_geometry_object_182_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_185, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_182 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_182.inc"
+    death_chamber_render_objects_geometry_object_182_fields_0(&death_chamber_render_objects_geometry_object_182_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_319[62] = {
+ASSET_death_chamber_render_objects_points_319
+};
+
+Uint32 death_chamber_render_objects_geometry_object_183_model_vertex_arrays_2_components[62] = {
+ASSET_death_chamber_render_objects_geometry_object_183_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_183[114] = {
+ASSET_death_chamber_render_objects_textures_183
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_183_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_183_model_vertex_arrays.inc"
+    render_objects_geometry_object_183_model_vertex_arrays_fields_0(death_chamber_render_objects_points_319, death_chamber_render_objects_geometry_object_183_model_vertex_arrays_2_components, death_chamber_render_objects_textures_183),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_449[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_449
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_450[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_450
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_451[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_451
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_452[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_452
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_186_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_186_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_186_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_186_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_186_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_186_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_186_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_186_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_186[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_186.inc"
+    { death_chamber_render_objects_geometry_meshes_186_fields_0(death_chamber_render_objects_geometry_materials_449, death_chamber_render_objects_geometry_meshes_186_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_186_fields_1(death_chamber_render_objects_geometry_materials_450, death_chamber_render_objects_geometry_meshes_186_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_186_fields_2(death_chamber_render_objects_geometry_materials_451, death_chamber_render_objects_geometry_meshes_186_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_186_fields_3(death_chamber_render_objects_geometry_materials_452, death_chamber_render_objects_geometry_meshes_186_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_183_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_183_model.inc"
+    death_chamber_render_objects_geometry_object_183_model_fields_0(death_chamber_render_objects_geometry_object_183_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_186, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_183 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_183.inc"
+    death_chamber_render_objects_geometry_object_183_fields_0(&death_chamber_render_objects_geometry_object_183_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_320[22] = {
+ASSET_death_chamber_render_objects_points_320
+};
+
+Uint32 death_chamber_render_objects_geometry_model_184_vertex_arrays_2_components[22] = {
+ASSET_death_chamber_render_objects_geometry_model_184_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_184[64] = {
+ASSET_death_chamber_render_objects_textures_184
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_model_184_vertex_arrays[4] = {
+#include "assets/stg25D/death/chamber_render_objects_geometry_model_184_vertex_arrays.inc"
+    chamber_render_objects_geometry_model_184_vertex_arrays_fields_0(death_chamber_render_objects_points_320, death_chamber_render_objects_geometry_model_184_vertex_arrays_2_components, death_chamber_render_objects_textures_184),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_453[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_453
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_454[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_454
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_455[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_455
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_187_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_187_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_187_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_187_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_187_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_187_3_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_187[3] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_187.inc"
+    { death_chamber_render_objects_geometry_meshes_187_fields_0(death_chamber_render_objects_geometry_materials_453, death_chamber_render_objects_geometry_meshes_187_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_187_fields_1(death_chamber_render_objects_geometry_materials_454, death_chamber_render_objects_geometry_meshes_187_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_187_fields_2(death_chamber_render_objects_geometry_materials_455, death_chamber_render_objects_geometry_meshes_187_3_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_model_184 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_model_184.inc"
+    death_chamber_render_objects_geometry_model_184_fields_0(death_chamber_render_objects_geometry_model_184_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_187, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_184 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_184.inc"
+    death_chamber_render_objects_geometry_object_184_fields_0(&death_chamber_render_objects_geometry_model_184, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_321[58] = {
+ASSET_death_chamber_render_objects_points_321
+};
+
+Uint32 death_chamber_render_objects_geometry_object_185_model_vertex_arrays_2_components[58] = {
+ASSET_death_chamber_render_objects_geometry_object_185_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_185[68] = {
+ASSET_death_chamber_render_objects_textures_185
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_185_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_185_model_vertex_arrays.inc"
+    render_objects_geometry_object_185_model_vertex_arrays_fields_0(death_chamber_render_objects_points_321, death_chamber_render_objects_geometry_object_185_model_vertex_arrays_2_components, death_chamber_render_objects_textures_185),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_456[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_456
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_457[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_457
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_458[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_458
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_188_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_188_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_188_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_188_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_188_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_188_3_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_188[3] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_188.inc"
+    { death_chamber_render_objects_geometry_meshes_188_fields_0(death_chamber_render_objects_geometry_materials_456, death_chamber_render_objects_geometry_meshes_188_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_188_fields_1(death_chamber_render_objects_geometry_materials_457, death_chamber_render_objects_geometry_meshes_188_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_188_fields_2(death_chamber_render_objects_geometry_materials_458, death_chamber_render_objects_geometry_meshes_188_3_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_185_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_185_model.inc"
+    death_chamber_render_objects_geometry_object_185_model_fields_0(death_chamber_render_objects_geometry_object_185_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_188, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_185 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_185.inc"
+    death_chamber_render_objects_geometry_object_185_fields_0(&death_chamber_render_objects_geometry_object_185_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_322[48] = {
+ASSET_death_chamber_render_objects_points_322
+};
+
+Uint32 death_chamber_render_objects_geometry_object_186_model_vertex_arrays_2_components[48] = {
+ASSET_death_chamber_render_objects_geometry_object_186_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_186[58] = {
+ASSET_death_chamber_render_objects_textures_186
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_186_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_186_model_vertex_arrays.inc"
+    render_objects_geometry_object_186_model_vertex_arrays_fields_0(death_chamber_render_objects_points_322, death_chamber_render_objects_geometry_object_186_model_vertex_arrays_2_components, death_chamber_render_objects_textures_186),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_459[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_459
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_460[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_460
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_461[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_461
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_189_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_189_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_189_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_189_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_189_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_189_3_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_189[3] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_189.inc"
+    { death_chamber_render_objects_geometry_meshes_189_fields_0(death_chamber_render_objects_geometry_materials_459, death_chamber_render_objects_geometry_meshes_189_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_189_fields_1(death_chamber_render_objects_geometry_materials_460, death_chamber_render_objects_geometry_meshes_189_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_189_fields_2(death_chamber_render_objects_geometry_materials_461, death_chamber_render_objects_geometry_meshes_189_3_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_186_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_186_model.inc"
+    death_chamber_render_objects_geometry_object_186_model_fields_0(death_chamber_render_objects_geometry_object_186_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_189, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_186 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_186.inc"
+    death_chamber_render_objects_geometry_object_186_fields_0(&death_chamber_render_objects_geometry_object_186_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_323[10] = {
+ASSET_death_chamber_render_objects_points_323
+};
+
+Uint32 death_chamber_render_objects_geometry_object_187_model_vertex_arrays_2_components[10] = {
+ASSET_death_chamber_render_objects_geometry_object_187_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_187[16] = {
+ASSET_death_chamber_render_objects_textures_187
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_187_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_187_model_vertex_arrays.inc"
+    render_objects_geometry_object_187_model_vertex_arrays_fields_0(death_chamber_render_objects_points_323, death_chamber_render_objects_geometry_object_187_model_vertex_arrays_2_components, death_chamber_render_objects_textures_187),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_462[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_462
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_463[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_463
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_190_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_190_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_190_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_190_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_190[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_190.inc"
+    { death_chamber_render_objects_geometry_meshes_190_fields_0(death_chamber_render_objects_geometry_materials_462, death_chamber_render_objects_geometry_meshes_190_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_190_fields_1(death_chamber_render_objects_geometry_materials_463, death_chamber_render_objects_geometry_meshes_190_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_187_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_187_model.inc"
+    death_chamber_render_objects_geometry_object_187_model_fields_0(death_chamber_render_objects_geometry_object_187_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_190, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_187 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_187.inc"
+    death_chamber_render_objects_geometry_object_187_fields_0(&death_chamber_render_objects_geometry_object_187_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_324[4] = {
+ASSET_death_chamber_render_objects_points_324
+};
+
+Uint32 death_chamber_render_objects_geometry_object_188_model_vertex_arrays_2_components[4] = {
+ASSET_death_chamber_render_objects_geometry_object_188_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_188[4] = {
+ASSET_death_chamber_render_objects_textures_188
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_188_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_188_model_vertex_arrays.inc"
+    render_objects_geometry_object_188_model_vertex_arrays_fields_0(death_chamber_render_objects_points_324, death_chamber_render_objects_geometry_object_188_model_vertex_arrays_2_components, death_chamber_render_objects_textures_188),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_464[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_464
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_191_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_191_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_191[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_191.inc"
+    { death_chamber_render_objects_geometry_meshes_191_fields_0(death_chamber_render_objects_geometry_materials_464, death_chamber_render_objects_geometry_meshes_191_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_188_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_188_model.inc"
+    death_chamber_render_objects_geometry_object_188_model_fields_0(death_chamber_render_objects_geometry_object_188_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_191, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_188 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_188.inc"
+    death_chamber_render_objects_geometry_object_188_fields_0(&death_chamber_render_objects_geometry_object_188_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_325[8] = {
+ASSET_death_chamber_render_objects_points_325
+};
+
+Uint32 death_chamber_render_objects_geometry_object_189_model_vertex_arrays_2_components[8] = {
+ASSET_death_chamber_render_objects_geometry_object_189_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_189[12] = {
+ASSET_death_chamber_render_objects_textures_189
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_189_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_189_model_vertex_arrays.inc"
+    render_objects_geometry_object_189_model_vertex_arrays_fields_0(death_chamber_render_objects_points_325, death_chamber_render_objects_geometry_object_189_model_vertex_arrays_2_components, death_chamber_render_objects_textures_189),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_465[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_465
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_192_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_192_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_192[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_192.inc"
+    { death_chamber_render_objects_geometry_meshes_192_fields_0(death_chamber_render_objects_geometry_materials_465, death_chamber_render_objects_geometry_meshes_192_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_189_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_189_model.inc"
+    death_chamber_render_objects_geometry_object_189_model_fields_0(death_chamber_render_objects_geometry_object_189_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_192, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_189 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_189.inc"
+    death_chamber_render_objects_geometry_object_189_fields_0(&death_chamber_render_objects_geometry_object_189_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_326[26] = {
+ASSET_death_chamber_render_objects_points_326
+};
+
+Uint32 death_chamber_render_objects_geometry_object_190_model_vertex_arrays_2_components[26] = {
+ASSET_death_chamber_render_objects_geometry_object_190_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_190[38] = {
+ASSET_death_chamber_render_objects_textures_190
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_190_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_190_model_vertex_arrays.inc"
+    render_objects_geometry_object_190_model_vertex_arrays_fields_0(death_chamber_render_objects_points_326, death_chamber_render_objects_geometry_object_190_model_vertex_arrays_2_components, death_chamber_render_objects_textures_190),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_466[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_466
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_467[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_467
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_193_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_193_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_193_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_193_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_193[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_193.inc"
+    { death_chamber_render_objects_geometry_meshes_193_fields_0(death_chamber_render_objects_geometry_materials_466, death_chamber_render_objects_geometry_meshes_193_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_193_fields_1(death_chamber_render_objects_geometry_materials_467, death_chamber_render_objects_geometry_meshes_193_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_190_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_190_model.inc"
+    death_chamber_render_objects_geometry_object_190_model_fields_0(death_chamber_render_objects_geometry_object_190_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_193, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_190 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_190.inc"
+    death_chamber_render_objects_geometry_object_190_fields_0(&death_chamber_render_objects_geometry_object_190_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_327[4] = {
+ASSET_death_chamber_render_objects_points_327
+};
+
+Uint32 death_chamber_render_objects_geometry_object_191_model_vertex_arrays_2_components[4] = {
+ASSET_death_chamber_render_objects_geometry_object_191_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_191[4] = {
+ASSET_death_chamber_render_objects_textures_191
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_191_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_191_model_vertex_arrays.inc"
+    render_objects_geometry_object_191_model_vertex_arrays_fields_0(death_chamber_render_objects_points_327, death_chamber_render_objects_geometry_object_191_model_vertex_arrays_2_components, death_chamber_render_objects_textures_191),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_468[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_468
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_194_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_194_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_194[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_194.inc"
+    { death_chamber_render_objects_geometry_meshes_194_fields_0(death_chamber_render_objects_geometry_materials_468, death_chamber_render_objects_geometry_meshes_194_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_191_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_191_model.inc"
+    death_chamber_render_objects_geometry_object_191_model_fields_0(death_chamber_render_objects_geometry_object_191_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_194, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_191 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_191.inc"
+    death_chamber_render_objects_geometry_object_191_fields_0(&death_chamber_render_objects_geometry_object_191_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_328[4] = {
+ASSET_death_chamber_render_objects_points_328
+};
+
+Uint32 death_chamber_render_objects_geometry_object_192_model_vertex_arrays_2_components[4] = {
+ASSET_death_chamber_render_objects_geometry_object_192_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_192[4] = {
+ASSET_death_chamber_render_objects_textures_192
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_192_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_192_model_vertex_arrays.inc"
+    render_objects_geometry_object_192_model_vertex_arrays_fields_0(death_chamber_render_objects_points_328, death_chamber_render_objects_geometry_object_192_model_vertex_arrays_2_components, death_chamber_render_objects_textures_192),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_469[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_469
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_195_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_195_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_195[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_195.inc"
+    { death_chamber_render_objects_geometry_meshes_195_fields_0(death_chamber_render_objects_geometry_materials_469, death_chamber_render_objects_geometry_meshes_195_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_192_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_192_model.inc"
+    death_chamber_render_objects_geometry_object_192_model_fields_0(death_chamber_render_objects_geometry_object_192_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_195, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_192 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_192.inc"
+    death_chamber_render_objects_geometry_object_192_fields_0(&death_chamber_render_objects_geometry_object_192_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_329[23] = {
+ASSET_death_chamber_render_objects_points_329
+};
+
+Uint32 death_chamber_render_objects_geometry_object_193_model_vertex_arrays_2_components[23] = {
+ASSET_death_chamber_render_objects_geometry_object_193_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_193[44] = {
+ASSET_death_chamber_render_objects_textures_193
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_193_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_193_model_vertex_arrays.inc"
+    render_objects_geometry_object_193_model_vertex_arrays_fields_0(death_chamber_render_objects_points_329, death_chamber_render_objects_geometry_object_193_model_vertex_arrays_2_components, death_chamber_render_objects_textures_193),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_470[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_470
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_196_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_196_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_196[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_196.inc"
+    { death_chamber_render_objects_geometry_meshes_196_fields_0(death_chamber_render_objects_geometry_materials_470, death_chamber_render_objects_geometry_meshes_196_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_193_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_193_model.inc"
+    death_chamber_render_objects_geometry_object_193_model_fields_0(death_chamber_render_objects_geometry_object_193_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_196, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_193 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_193.inc"
+    death_chamber_render_objects_geometry_object_193_fields_0(&death_chamber_render_objects_geometry_object_193_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_330[18] = {
+ASSET_death_chamber_render_objects_points_330
+};
+
+Uint32 death_chamber_render_objects_geometry_object_194_model_vertex_arrays_2_components[18] = {
+ASSET_death_chamber_render_objects_geometry_object_194_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_194[34] = {
+ASSET_death_chamber_render_objects_textures_194
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_194_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_194_model_vertex_arrays.inc"
+    render_objects_geometry_object_194_model_vertex_arrays_fields_0(death_chamber_render_objects_points_330, death_chamber_render_objects_geometry_object_194_model_vertex_arrays_2_components, death_chamber_render_objects_textures_194),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_471[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_471
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_197_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_197_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_197[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_197.inc"
+    { death_chamber_render_objects_geometry_meshes_197_fields_0(death_chamber_render_objects_geometry_materials_471, death_chamber_render_objects_geometry_meshes_197_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_194_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_194_model.inc"
+    death_chamber_render_objects_geometry_object_194_model_fields_0(death_chamber_render_objects_geometry_object_194_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_197, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_194 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_194.inc"
+    death_chamber_render_objects_geometry_object_194_fields_0(&death_chamber_render_objects_geometry_object_194_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_331[4] = {
+ASSET_death_chamber_render_objects_points_331
+};
+
+Uint32 death_chamber_render_objects_geometry_object_195_model_vertex_arrays_2_components[4] = {
+ASSET_death_chamber_render_objects_geometry_object_195_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_195[4] = {
+ASSET_death_chamber_render_objects_textures_195
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_195_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_195_model_vertex_arrays.inc"
+    render_objects_geometry_object_195_model_vertex_arrays_fields_0(death_chamber_render_objects_points_331, death_chamber_render_objects_geometry_object_195_model_vertex_arrays_2_components, death_chamber_render_objects_textures_195),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_472[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_472
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_198_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_198_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_198[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_198.inc"
+    { death_chamber_render_objects_geometry_meshes_198_fields_0(death_chamber_render_objects_geometry_materials_472, death_chamber_render_objects_geometry_meshes_198_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_195_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_195_model.inc"
+    death_chamber_render_objects_geometry_object_195_model_fields_0(death_chamber_render_objects_geometry_object_195_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_198, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_195 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_195.inc"
+    death_chamber_render_objects_geometry_object_195_fields_0(&death_chamber_render_objects_geometry_object_195_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_332[13] = {
+ASSET_death_chamber_render_objects_points_332
+};
+
+Uint32 death_chamber_render_objects_geometry_object_196_model_vertex_arrays_2_components[13] = {
+ASSET_death_chamber_render_objects_geometry_object_196_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_196[21] = {
+ASSET_death_chamber_render_objects_textures_196
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_196_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_196_model_vertex_arrays.inc"
+    render_objects_geometry_object_196_model_vertex_arrays_fields_0(death_chamber_render_objects_points_332, death_chamber_render_objects_geometry_object_196_model_vertex_arrays_2_components, death_chamber_render_objects_textures_196),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_473[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_473
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_199_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_199_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_199[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_199.inc"
+    { death_chamber_render_objects_geometry_meshes_199_fields_0(death_chamber_render_objects_geometry_materials_473, death_chamber_render_objects_geometry_meshes_199_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_196_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_196_model.inc"
+    death_chamber_render_objects_geometry_object_196_model_fields_0(death_chamber_render_objects_geometry_object_196_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_199, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_196 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_196.inc"
+    death_chamber_render_objects_geometry_object_196_fields_0(&death_chamber_render_objects_geometry_object_196_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_333[10] = {
+ASSET_death_chamber_render_objects_points_333
+};
+
+Uint32 death_chamber_render_objects_geometry_model_197_vertex_arrays_2_components[10] = {
+ASSET_death_chamber_render_objects_geometry_model_197_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_197[18] = {
+ASSET_death_chamber_render_objects_textures_197
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_model_197_vertex_arrays[4] = {
+#include "assets/stg25D/death/chamber_render_objects_geometry_model_197_vertex_arrays.inc"
+    chamber_render_objects_geometry_model_197_vertex_arrays_fields_0(death_chamber_render_objects_points_333, death_chamber_render_objects_geometry_model_197_vertex_arrays_2_components, death_chamber_render_objects_textures_197),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_474[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_474
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_200_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_200_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_200[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_200.inc"
+    { death_chamber_render_objects_geometry_meshes_200_fields_0(death_chamber_render_objects_geometry_materials_474, death_chamber_render_objects_geometry_meshes_200_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_model_197 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_model_197.inc"
+    death_chamber_render_objects_geometry_model_197_fields_0(death_chamber_render_objects_geometry_model_197_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_200, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_197 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_197.inc"
+    death_chamber_render_objects_geometry_object_197_fields_0(&death_chamber_render_objects_geometry_model_197, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_334[6] = {
+ASSET_death_chamber_render_objects_points_334
+};
+
+Uint32 death_chamber_render_objects_geometry_model_198_vertex_arrays_2_components[6] = {
+ASSET_death_chamber_render_objects_geometry_model_198_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_198[8] = {
+ASSET_death_chamber_render_objects_textures_198
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_model_198_vertex_arrays[4] = {
+#include "assets/stg25D/death/chamber_render_objects_geometry_model_198_vertex_arrays.inc"
+    chamber_render_objects_geometry_model_198_vertex_arrays_fields_0(death_chamber_render_objects_points_334, death_chamber_render_objects_geometry_model_198_vertex_arrays_2_components, death_chamber_render_objects_textures_198),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_475[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_475
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_201_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_201_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_201[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_201.inc"
+    { death_chamber_render_objects_geometry_meshes_201_fields_0(death_chamber_render_objects_geometry_materials_475, death_chamber_render_objects_geometry_meshes_201_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_model_198 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_model_198.inc"
+    death_chamber_render_objects_geometry_model_198_fields_0(death_chamber_render_objects_geometry_model_198_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_201, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_198 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_198.inc"
+    death_chamber_render_objects_geometry_object_198_fields_0(&death_chamber_render_objects_geometry_model_198, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_335[10] = {
+ASSET_death_chamber_render_objects_points_335
+};
+
+Uint32 death_chamber_render_objects_geometry_model_199_vertex_arrays_2_components[10] = {
+ASSET_death_chamber_render_objects_geometry_model_199_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_199[12] = {
+ASSET_death_chamber_render_objects_textures_199
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_model_199_vertex_arrays[4] = {
+#include "assets/stg25D/death/chamber_render_objects_geometry_model_199_vertex_arrays.inc"
+    chamber_render_objects_geometry_model_199_vertex_arrays_fields_0(death_chamber_render_objects_points_335, death_chamber_render_objects_geometry_model_199_vertex_arrays_2_components, death_chamber_render_objects_textures_199),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_476[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_476
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_477[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_477
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_202_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_202_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_202_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_202_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_202[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_202.inc"
+    { death_chamber_render_objects_geometry_meshes_202_fields_0(death_chamber_render_objects_geometry_materials_476, death_chamber_render_objects_geometry_meshes_202_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_202_fields_1(death_chamber_render_objects_geometry_materials_477, death_chamber_render_objects_geometry_meshes_202_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_model_199 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_model_199.inc"
+    death_chamber_render_objects_geometry_model_199_fields_0(death_chamber_render_objects_geometry_model_199_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_202, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_199 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_199.inc"
+    death_chamber_render_objects_geometry_object_199_fields_0(&death_chamber_render_objects_geometry_model_199, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_336[36] = {
+ASSET_death_chamber_render_objects_points_336
+};
+
+Uint32 death_chamber_render_objects_geometry_object_200_model_vertex_arrays_2_components[36] = {
+ASSET_death_chamber_render_objects_geometry_object_200_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_200[52] = {
+ASSET_death_chamber_render_objects_textures_200
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_200_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_200_model_vertex_arrays.inc"
+    render_objects_geometry_object_200_model_vertex_arrays_fields_0(death_chamber_render_objects_points_336, death_chamber_render_objects_geometry_object_200_model_vertex_arrays_2_components, death_chamber_render_objects_textures_200),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_478[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_478
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_479[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_479
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_480[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_480
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_203_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_203_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_203_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_203_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_203_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_203_3_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_203[3] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_203.inc"
+    { death_chamber_render_objects_geometry_meshes_203_fields_0(death_chamber_render_objects_geometry_materials_478, death_chamber_render_objects_geometry_meshes_203_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_203_fields_1(death_chamber_render_objects_geometry_materials_479, death_chamber_render_objects_geometry_meshes_203_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_203_fields_2(death_chamber_render_objects_geometry_materials_480, death_chamber_render_objects_geometry_meshes_203_3_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_200_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_200_model.inc"
+    death_chamber_render_objects_geometry_object_200_model_fields_0(death_chamber_render_objects_geometry_object_200_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_203, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_200 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_200.inc"
+    death_chamber_render_objects_geometry_object_200_fields_0(&death_chamber_render_objects_geometry_object_200_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_337[4] = {
+ASSET_death_chamber_render_objects_points_337
+};
+
+Uint32 death_chamber_render_objects_geometry_object_201_model_vertex_arrays_2_components[4] = {
+ASSET_death_chamber_render_objects_geometry_object_201_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_201[4] = {
+ASSET_death_chamber_render_objects_textures_201
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_201_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_201_model_vertex_arrays.inc"
+    render_objects_geometry_object_201_model_vertex_arrays_fields_0(death_chamber_render_objects_points_337, death_chamber_render_objects_geometry_object_201_model_vertex_arrays_2_components, death_chamber_render_objects_textures_201),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_481[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_481
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_204_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_204_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_204[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_204.inc"
+    { death_chamber_render_objects_geometry_meshes_204_fields_0(death_chamber_render_objects_geometry_materials_481, death_chamber_render_objects_geometry_meshes_204_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_201_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_201_model.inc"
+    death_chamber_render_objects_geometry_object_201_model_fields_0(death_chamber_render_objects_geometry_object_201_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_204, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_201 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_201.inc"
+    death_chamber_render_objects_geometry_object_201_fields_0(&death_chamber_render_objects_geometry_object_201_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_338[26] = {
+ASSET_death_chamber_render_objects_points_338
+};
+
+Uint32 death_chamber_render_objects_geometry_object_202_model_vertex_arrays_2_components[26] = {
+ASSET_death_chamber_render_objects_geometry_object_202_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_202[50] = {
+ASSET_death_chamber_render_objects_textures_202
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_202_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_202_model_vertex_arrays.inc"
+    render_objects_geometry_object_202_model_vertex_arrays_fields_0(death_chamber_render_objects_points_338, death_chamber_render_objects_geometry_object_202_model_vertex_arrays_2_components, death_chamber_render_objects_textures_202),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_482[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_482
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_483[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_483
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_205_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_205_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_205_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_205_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_205[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_205.inc"
+    { death_chamber_render_objects_geometry_meshes_205_fields_0(death_chamber_render_objects_geometry_materials_482, death_chamber_render_objects_geometry_meshes_205_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_205_fields_1(death_chamber_render_objects_geometry_materials_483, death_chamber_render_objects_geometry_meshes_205_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_202_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_202_model.inc"
+    death_chamber_render_objects_geometry_object_202_model_fields_0(death_chamber_render_objects_geometry_object_202_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_205, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_202 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_202.inc"
+    death_chamber_render_objects_geometry_object_202_fields_0(&death_chamber_render_objects_geometry_object_202_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_339[8] = {
+ASSET_death_chamber_render_objects_points_339
+};
+
+Uint32 death_chamber_render_objects_geometry_object_203_model_vertex_arrays_2_components[8] = {
+ASSET_death_chamber_render_objects_geometry_object_203_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_203[8] = {
+ASSET_death_chamber_render_objects_textures_203
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_203_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_203_model_vertex_arrays.inc"
+    render_objects_geometry_object_203_model_vertex_arrays_fields_0(death_chamber_render_objects_points_339, death_chamber_render_objects_geometry_object_203_model_vertex_arrays_2_components, death_chamber_render_objects_textures_203),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_484[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_484
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_206_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_206_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_206[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_206.inc"
+    { death_chamber_render_objects_geometry_meshes_206_fields_0(death_chamber_render_objects_geometry_materials_484, death_chamber_render_objects_geometry_meshes_206_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_203_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_203_model.inc"
+    death_chamber_render_objects_geometry_object_203_model_fields_0(death_chamber_render_objects_geometry_object_203_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_206, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_203 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_203.inc"
+    death_chamber_render_objects_geometry_object_203_fields_0(&death_chamber_render_objects_geometry_object_203_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_340[4] = {
+ASSET_death_chamber_render_objects_points_340
+};
+
+Uint32 death_chamber_render_objects_geometry_object_204_model_vertex_arrays_2_components[4] = {
+ASSET_death_chamber_render_objects_geometry_object_204_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_204[4] = {
+ASSET_death_chamber_render_objects_textures_204
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_204_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_204_model_vertex_arrays.inc"
+    render_objects_geometry_object_204_model_vertex_arrays_fields_0(death_chamber_render_objects_points_340, death_chamber_render_objects_geometry_object_204_model_vertex_arrays_2_components, death_chamber_render_objects_textures_204),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_485[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_485
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_207_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_207_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_207[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_207.inc"
+    { death_chamber_render_objects_geometry_meshes_207_fields_0(death_chamber_render_objects_geometry_materials_485, death_chamber_render_objects_geometry_meshes_207_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_204_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_204_model.inc"
+    death_chamber_render_objects_geometry_object_204_model_fields_0(death_chamber_render_objects_geometry_object_204_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_207, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_204 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_204.inc"
+    death_chamber_render_objects_geometry_object_204_fields_0(&death_chamber_render_objects_geometry_object_204_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_341[41] = {
+ASSET_death_chamber_render_objects_points_341
+};
+
+Uint32 death_chamber_render_objects_geometry_object_205_model_vertex_arrays_2_components[41] = {
+ASSET_death_chamber_render_objects_geometry_object_205_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_205[68] = {
+ASSET_death_chamber_render_objects_textures_205
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_205_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_205_model_vertex_arrays.inc"
+    render_objects_geometry_object_205_model_vertex_arrays_fields_0(death_chamber_render_objects_points_341, death_chamber_render_objects_geometry_object_205_model_vertex_arrays_2_components, death_chamber_render_objects_textures_205),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_486[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_486
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_487[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_487
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_208_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_208_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_208_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_208_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_208[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_208.inc"
+    { death_chamber_render_objects_geometry_meshes_208_fields_0(death_chamber_render_objects_geometry_materials_486, death_chamber_render_objects_geometry_meshes_208_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_208_fields_1(death_chamber_render_objects_geometry_materials_487, death_chamber_render_objects_geometry_meshes_208_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_205_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_205_model.inc"
+    death_chamber_render_objects_geometry_object_205_model_fields_0(death_chamber_render_objects_geometry_object_205_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_208, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_205 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_205.inc"
+    death_chamber_render_objects_geometry_object_205_fields_0(&death_chamber_render_objects_geometry_object_205_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_342[65] = {
+ASSET_death_chamber_render_objects_points_342
+};
+
+Uint32 death_chamber_render_objects_geometry_object_206_model_vertex_arrays_2_components[65] = {
+ASSET_death_chamber_render_objects_geometry_object_206_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_206[138] = {
+ASSET_death_chamber_render_objects_textures_206
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_206_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_206_model_vertex_arrays.inc"
+    render_objects_geometry_object_206_model_vertex_arrays_fields_0(death_chamber_render_objects_points_342, death_chamber_render_objects_geometry_object_206_model_vertex_arrays_2_components, death_chamber_render_objects_textures_206),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_488[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_488
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_489[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_489
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_490[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_490
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_491[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_491
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_209_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_209_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_209_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_209_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_209_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_209_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_209_4_display_list[352] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_209_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_209[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_209.inc"
+    { death_chamber_render_objects_geometry_meshes_209_fields_0(death_chamber_render_objects_geometry_materials_488, death_chamber_render_objects_geometry_meshes_209_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_209_fields_1(death_chamber_render_objects_geometry_materials_489, death_chamber_render_objects_geometry_meshes_209_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_209_fields_2(death_chamber_render_objects_geometry_materials_490, death_chamber_render_objects_geometry_meshes_209_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_209_fields_3(death_chamber_render_objects_geometry_materials_491, death_chamber_render_objects_geometry_meshes_209_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_206_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_206_model.inc"
+    death_chamber_render_objects_geometry_object_206_model_fields_0(death_chamber_render_objects_geometry_object_206_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_209, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_206 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_206.inc"
+    death_chamber_render_objects_geometry_object_206_fields_0(&death_chamber_render_objects_geometry_object_206_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_343[139] = {
+ASSET_death_chamber_render_objects_points_343
+};
+
+Uint32 death_chamber_render_objects_geometry_object_207_model_vertex_arrays_2_components[139] = {
+ASSET_death_chamber_render_objects_geometry_object_207_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_207[255] = {
+ASSET_death_chamber_render_objects_textures_207
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_207_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_207_model_vertex_arrays.inc"
+    render_objects_geometry_object_207_model_vertex_arrays_fields_0(death_chamber_render_objects_points_343, death_chamber_render_objects_geometry_object_207_model_vertex_arrays_2_components, death_chamber_render_objects_textures_207),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_492[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_492
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_493[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_493
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_494[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_494
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_495[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_495
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_496[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_496
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_497[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_497
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_498[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_498
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_210_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_210_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_210_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_210_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_210_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_210_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_210_4_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_210_4_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_210_5_display_list[288] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_210_5_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_210_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_210_6_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_210_7_display_list[256] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_210_7_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_210[7] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_210.inc"
+    { death_chamber_render_objects_geometry_meshes_210_fields_0(death_chamber_render_objects_geometry_materials_492, death_chamber_render_objects_geometry_meshes_210_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_210_fields_1(death_chamber_render_objects_geometry_materials_493, death_chamber_render_objects_geometry_meshes_210_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_210_fields_2(death_chamber_render_objects_geometry_materials_494, death_chamber_render_objects_geometry_meshes_210_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_210_fields_3(death_chamber_render_objects_geometry_materials_495, death_chamber_render_objects_geometry_meshes_210_4_display_list) },
+    { death_chamber_render_objects_geometry_meshes_210_fields_4(death_chamber_render_objects_geometry_materials_496, death_chamber_render_objects_geometry_meshes_210_5_display_list) },
+    { death_chamber_render_objects_geometry_meshes_210_fields_5(death_chamber_render_objects_geometry_materials_497, death_chamber_render_objects_geometry_meshes_210_6_display_list) },
+    { death_chamber_render_objects_geometry_meshes_210_fields_6(death_chamber_render_objects_geometry_materials_498, death_chamber_render_objects_geometry_meshes_210_7_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_207_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_207_model.inc"
+    death_chamber_render_objects_geometry_object_207_model_fields_0(death_chamber_render_objects_geometry_object_207_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_210, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_207 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_207.inc"
+    death_chamber_render_objects_geometry_object_207_fields_0(&death_chamber_render_objects_geometry_object_207_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_344[40] = {
+ASSET_death_chamber_render_objects_points_344
+};
+
+Uint32 death_chamber_render_objects_geometry_object_208_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_208_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_208[66] = {
+ASSET_death_chamber_render_objects_textures_208
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_208_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_208_model_vertex_arrays.inc"
+    render_objects_geometry_object_208_model_vertex_arrays_fields_0(death_chamber_render_objects_points_344, death_chamber_render_objects_geometry_object_208_model_vertex_arrays_2_components, death_chamber_render_objects_textures_208),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_499[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_499
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_500[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_500
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_211_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_211_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_211_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_211_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_211[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_211.inc"
+    { death_chamber_render_objects_geometry_meshes_211_fields_0(death_chamber_render_objects_geometry_materials_499, death_chamber_render_objects_geometry_meshes_211_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_211_fields_1(death_chamber_render_objects_geometry_materials_500, death_chamber_render_objects_geometry_meshes_211_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_208_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_208_model.inc"
+    death_chamber_render_objects_geometry_object_208_model_fields_0(death_chamber_render_objects_geometry_object_208_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_211, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_208 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_208.inc"
+    death_chamber_render_objects_geometry_object_208_fields_0(&death_chamber_render_objects_geometry_object_208_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_345[40] = {
+ASSET_death_chamber_render_objects_points_345
+};
+
+Uint32 death_chamber_render_objects_geometry_object_209_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_209_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_209[68] = {
+ASSET_death_chamber_render_objects_textures_209
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_209_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_209_model_vertex_arrays.inc"
+    render_objects_geometry_object_209_model_vertex_arrays_fields_0(death_chamber_render_objects_points_345, death_chamber_render_objects_geometry_object_209_model_vertex_arrays_2_components, death_chamber_render_objects_textures_209),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_501[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_501
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_502[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_502
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_212_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_212_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_212_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_212_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_212[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_212.inc"
+    { death_chamber_render_objects_geometry_meshes_212_fields_0(death_chamber_render_objects_geometry_materials_501, death_chamber_render_objects_geometry_meshes_212_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_212_fields_1(death_chamber_render_objects_geometry_materials_502, death_chamber_render_objects_geometry_meshes_212_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_209_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_209_model.inc"
+    death_chamber_render_objects_geometry_object_209_model_fields_0(death_chamber_render_objects_geometry_object_209_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_212, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_209 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_209.inc"
+    death_chamber_render_objects_geometry_object_209_fields_0(&death_chamber_render_objects_geometry_object_209_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_346[40] = {
+ASSET_death_chamber_render_objects_points_346
+};
+
+Uint32 death_chamber_render_objects_geometry_object_210_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_210_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_210[66] = {
+ASSET_death_chamber_render_objects_textures_210
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_210_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_210_model_vertex_arrays.inc"
+    render_objects_geometry_object_210_model_vertex_arrays_fields_0(death_chamber_render_objects_points_346, death_chamber_render_objects_geometry_object_210_model_vertex_arrays_2_components, death_chamber_render_objects_textures_210),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_503[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_503
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_504[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_504
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_213_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_213_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_213_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_213_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_213[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_213.inc"
+    { death_chamber_render_objects_geometry_meshes_213_fields_0(death_chamber_render_objects_geometry_materials_503, death_chamber_render_objects_geometry_meshes_213_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_213_fields_1(death_chamber_render_objects_geometry_materials_504, death_chamber_render_objects_geometry_meshes_213_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_210_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_210_model.inc"
+    death_chamber_render_objects_geometry_object_210_model_fields_0(death_chamber_render_objects_geometry_object_210_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_213, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_210 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_210.inc"
+    death_chamber_render_objects_geometry_object_210_fields_0(&death_chamber_render_objects_geometry_object_210_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_347[49] = {
+ASSET_death_chamber_render_objects_points_347
+};
+
+Uint32 death_chamber_render_objects_geometry_object_211_model_vertex_arrays_2_components[49] = {
+ASSET_death_chamber_render_objects_geometry_object_211_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_211[106] = {
+ASSET_death_chamber_render_objects_textures_211
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_211_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_211_model_vertex_arrays.inc"
+    render_objects_geometry_object_211_model_vertex_arrays_fields_0(death_chamber_render_objects_points_347, death_chamber_render_objects_geometry_object_211_model_vertex_arrays_2_components, death_chamber_render_objects_textures_211),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_505[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_505
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_506[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_506
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_214_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_214_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_214_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_214_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_214[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_214.inc"
+    { death_chamber_render_objects_geometry_meshes_214_fields_0(death_chamber_render_objects_geometry_materials_505, death_chamber_render_objects_geometry_meshes_214_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_214_fields_1(death_chamber_render_objects_geometry_materials_506, death_chamber_render_objects_geometry_meshes_214_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_211_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_211_model.inc"
+    death_chamber_render_objects_geometry_object_211_model_fields_0(death_chamber_render_objects_geometry_object_211_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_214, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_211 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_211.inc"
+    death_chamber_render_objects_geometry_object_211_fields_0(&death_chamber_render_objects_geometry_object_211_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_348[91] = {
+ASSET_death_chamber_render_objects_points_348
+};
+
+Uint32 death_chamber_render_objects_geometry_object_212_model_vertex_arrays_2_components[91] = {
+ASSET_death_chamber_render_objects_geometry_object_212_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_212[138] = {
+ASSET_death_chamber_render_objects_textures_212
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_212_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_212_model_vertex_arrays.inc"
+    render_objects_geometry_object_212_model_vertex_arrays_fields_0(death_chamber_render_objects_points_348, death_chamber_render_objects_geometry_object_212_model_vertex_arrays_2_components, death_chamber_render_objects_textures_212),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_507[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_507
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_508[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_508
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_509[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_509
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_510[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_510
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_511[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_511
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_215_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_215_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_215_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_215_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_215_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_215_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_215_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_215_4_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_215_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_215_5_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_215[5] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_215.inc"
+    { death_chamber_render_objects_geometry_meshes_215_fields_0(death_chamber_render_objects_geometry_materials_507, death_chamber_render_objects_geometry_meshes_215_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_215_fields_1(death_chamber_render_objects_geometry_materials_508, death_chamber_render_objects_geometry_meshes_215_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_215_fields_2(death_chamber_render_objects_geometry_materials_509, death_chamber_render_objects_geometry_meshes_215_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_215_fields_3(death_chamber_render_objects_geometry_materials_510, death_chamber_render_objects_geometry_meshes_215_4_display_list) },
+    { death_chamber_render_objects_geometry_meshes_215_fields_4(death_chamber_render_objects_geometry_materials_511, death_chamber_render_objects_geometry_meshes_215_5_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_212_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_212_model.inc"
+    death_chamber_render_objects_geometry_object_212_model_fields_0(death_chamber_render_objects_geometry_object_212_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_215, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_212 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_212.inc"
+    death_chamber_render_objects_geometry_object_212_fields_0(&death_chamber_render_objects_geometry_object_212_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_349[37] = {
+ASSET_death_chamber_render_objects_points_349
+};
+
+Uint32 death_chamber_render_objects_geometry_object_213_model_vertex_arrays_2_components[37] = {
+ASSET_death_chamber_render_objects_geometry_object_213_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_213[54] = {
+ASSET_death_chamber_render_objects_textures_213
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_213_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_213_model_vertex_arrays.inc"
+    render_objects_geometry_object_213_model_vertex_arrays_fields_0(death_chamber_render_objects_points_349, death_chamber_render_objects_geometry_object_213_model_vertex_arrays_2_components, death_chamber_render_objects_textures_213),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_512[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_512
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_513[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_513
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_216_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_216_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_216_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_216_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_216[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_216.inc"
+    { death_chamber_render_objects_geometry_meshes_216_fields_0(death_chamber_render_objects_geometry_materials_512, death_chamber_render_objects_geometry_meshes_216_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_216_fields_1(death_chamber_render_objects_geometry_materials_513, death_chamber_render_objects_geometry_meshes_216_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_213_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_213_model.inc"
+    death_chamber_render_objects_geometry_object_213_model_fields_0(death_chamber_render_objects_geometry_object_213_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_216, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_213 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_213.inc"
+    death_chamber_render_objects_geometry_object_213_fields_0(&death_chamber_render_objects_geometry_object_213_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_350[42] = {
+ASSET_death_chamber_render_objects_points_350
+};
+
+Uint32 death_chamber_render_objects_geometry_object_214_model_vertex_arrays_2_components[42] = {
+ASSET_death_chamber_render_objects_geometry_object_214_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_214[66] = {
+ASSET_death_chamber_render_objects_textures_214
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_214_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_214_model_vertex_arrays.inc"
+    render_objects_geometry_object_214_model_vertex_arrays_fields_0(death_chamber_render_objects_points_350, death_chamber_render_objects_geometry_object_214_model_vertex_arrays_2_components, death_chamber_render_objects_textures_214),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_514[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_514
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_515[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_515
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_217_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_217_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_217_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_217_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_217[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_217.inc"
+    { death_chamber_render_objects_geometry_meshes_217_fields_0(death_chamber_render_objects_geometry_materials_514, death_chamber_render_objects_geometry_meshes_217_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_217_fields_1(death_chamber_render_objects_geometry_materials_515, death_chamber_render_objects_geometry_meshes_217_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_214_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_214_model.inc"
+    death_chamber_render_objects_geometry_object_214_model_fields_0(death_chamber_render_objects_geometry_object_214_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_217, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_214 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_214.inc"
+    death_chamber_render_objects_geometry_object_214_fields_0(&death_chamber_render_objects_geometry_object_214_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_351[40] = {
+ASSET_death_chamber_render_objects_points_351
+};
+
+Uint32 death_chamber_render_objects_geometry_object_215_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_215_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_215[68] = {
+ASSET_death_chamber_render_objects_textures_215
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_215_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_215_model_vertex_arrays.inc"
+    render_objects_geometry_object_215_model_vertex_arrays_fields_0(death_chamber_render_objects_points_351, death_chamber_render_objects_geometry_object_215_model_vertex_arrays_2_components, death_chamber_render_objects_textures_215),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_516[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_516
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_517[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_517
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_218_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_218_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_218_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_218_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_218[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_218.inc"
+    { death_chamber_render_objects_geometry_meshes_218_fields_0(death_chamber_render_objects_geometry_materials_516, death_chamber_render_objects_geometry_meshes_218_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_218_fields_1(death_chamber_render_objects_geometry_materials_517, death_chamber_render_objects_geometry_meshes_218_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_215_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_215_model.inc"
+    death_chamber_render_objects_geometry_object_215_model_fields_0(death_chamber_render_objects_geometry_object_215_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_218, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_215 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_215.inc"
+    death_chamber_render_objects_geometry_object_215_fields_0(&death_chamber_render_objects_geometry_object_215_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_352[30] = {
+ASSET_death_chamber_render_objects_points_352
+};
+
+Uint32 death_chamber_render_objects_geometry_object_216_model_vertex_arrays_2_components[30] = {
+ASSET_death_chamber_render_objects_geometry_object_216_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_216[50] = {
+ASSET_death_chamber_render_objects_textures_216
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_216_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_216_model_vertex_arrays.inc"
+    render_objects_geometry_object_216_model_vertex_arrays_fields_0(death_chamber_render_objects_points_352, death_chamber_render_objects_geometry_object_216_model_vertex_arrays_2_components, death_chamber_render_objects_textures_216),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_518[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_518
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_519[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_519
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_219_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_219_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_219_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_219_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_219[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_219.inc"
+    { death_chamber_render_objects_geometry_meshes_219_fields_0(death_chamber_render_objects_geometry_materials_518, death_chamber_render_objects_geometry_meshes_219_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_219_fields_1(death_chamber_render_objects_geometry_materials_519, death_chamber_render_objects_geometry_meshes_219_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_216_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_216_model.inc"
+    death_chamber_render_objects_geometry_object_216_model_fields_0(death_chamber_render_objects_geometry_object_216_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_219, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_216 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_216.inc"
+    death_chamber_render_objects_geometry_object_216_fields_0(&death_chamber_render_objects_geometry_object_216_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_353[24] = {
+ASSET_death_chamber_render_objects_points_353
+};
+
+Uint32 death_chamber_render_objects_geometry_object_217_model_vertex_arrays_2_components[24] = {
+ASSET_death_chamber_render_objects_geometry_object_217_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_217[32] = {
+ASSET_death_chamber_render_objects_textures_217
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_217_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_217_model_vertex_arrays.inc"
+    render_objects_geometry_object_217_model_vertex_arrays_fields_0(death_chamber_render_objects_points_353, death_chamber_render_objects_geometry_object_217_model_vertex_arrays_2_components, death_chamber_render_objects_textures_217),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_520[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_520
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_521[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_521
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_220_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_220_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_220_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_220_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_220[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_220.inc"
+    { death_chamber_render_objects_geometry_meshes_220_fields_0(death_chamber_render_objects_geometry_materials_520, death_chamber_render_objects_geometry_meshes_220_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_220_fields_1(death_chamber_render_objects_geometry_materials_521, death_chamber_render_objects_geometry_meshes_220_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_217_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_217_model.inc"
+    death_chamber_render_objects_geometry_object_217_model_fields_0(death_chamber_render_objects_geometry_object_217_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_220, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_217 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_217.inc"
+    death_chamber_render_objects_geometry_object_217_fields_0(&death_chamber_render_objects_geometry_object_217_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_354[30] = {
+ASSET_death_chamber_render_objects_points_354
+};
+
+Uint32 death_chamber_render_objects_geometry_object_218_model_vertex_arrays_2_components[30] = {
+ASSET_death_chamber_render_objects_geometry_object_218_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_218[50] = {
+ASSET_death_chamber_render_objects_textures_218
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_218_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_218_model_vertex_arrays.inc"
+    render_objects_geometry_object_218_model_vertex_arrays_fields_0(death_chamber_render_objects_points_354, death_chamber_render_objects_geometry_object_218_model_vertex_arrays_2_components, death_chamber_render_objects_textures_218),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_522[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_522
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_523[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_523
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_221_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_221_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_221_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_221_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_221[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_221.inc"
+    { death_chamber_render_objects_geometry_meshes_221_fields_0(death_chamber_render_objects_geometry_materials_522, death_chamber_render_objects_geometry_meshes_221_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_221_fields_1(death_chamber_render_objects_geometry_materials_523, death_chamber_render_objects_geometry_meshes_221_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_218_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_218_model.inc"
+    death_chamber_render_objects_geometry_object_218_model_fields_0(death_chamber_render_objects_geometry_object_218_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_221, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_218 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_218.inc"
+    death_chamber_render_objects_geometry_object_218_fields_0(&death_chamber_render_objects_geometry_object_218_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_355[17] = {
+ASSET_death_chamber_render_objects_points_355
+};
+
+Uint32 death_chamber_render_objects_geometry_object_219_model_vertex_arrays_2_components[17] = {
+ASSET_death_chamber_render_objects_geometry_object_219_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_219[36] = {
+ASSET_death_chamber_render_objects_textures_219
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_219_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_219_model_vertex_arrays.inc"
+    render_objects_geometry_object_219_model_vertex_arrays_fields_0(death_chamber_render_objects_points_355, death_chamber_render_objects_geometry_object_219_model_vertex_arrays_2_components, death_chamber_render_objects_textures_219),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_524[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_524
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_525[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_525
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_222_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_222_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_222_2_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_222_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_222[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_222.inc"
+    { death_chamber_render_objects_geometry_meshes_222_fields_0(death_chamber_render_objects_geometry_materials_524, death_chamber_render_objects_geometry_meshes_222_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_222_fields_1(death_chamber_render_objects_geometry_materials_525, death_chamber_render_objects_geometry_meshes_222_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_219_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_219_model.inc"
+    death_chamber_render_objects_geometry_object_219_model_fields_0(death_chamber_render_objects_geometry_object_219_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_222, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_219 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_219.inc"
+    death_chamber_render_objects_geometry_object_219_fields_0(&death_chamber_render_objects_geometry_object_219_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_356[20] = {
+ASSET_death_chamber_render_objects_points_356
+};
+
+Uint32 death_chamber_render_objects_geometry_object_220_model_vertex_arrays_2_components[20] = {
+ASSET_death_chamber_render_objects_geometry_object_220_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_220[39] = {
+ASSET_death_chamber_render_objects_textures_220
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_220_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_220_model_vertex_arrays.inc"
+    render_objects_geometry_object_220_model_vertex_arrays_fields_0(death_chamber_render_objects_points_356, death_chamber_render_objects_geometry_object_220_model_vertex_arrays_2_components, death_chamber_render_objects_textures_220),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_526[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_526
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_527[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_527
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_528[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_528
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_529[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_529
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_223_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_223_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_223_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_223_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_223_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_223_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_223_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_223_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_223[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_223.inc"
+    { death_chamber_render_objects_geometry_meshes_223_fields_0(death_chamber_render_objects_geometry_materials_526, death_chamber_render_objects_geometry_meshes_223_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_223_fields_1(death_chamber_render_objects_geometry_materials_527, death_chamber_render_objects_geometry_meshes_223_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_223_fields_2(death_chamber_render_objects_geometry_materials_528, death_chamber_render_objects_geometry_meshes_223_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_223_fields_3(death_chamber_render_objects_geometry_materials_529, death_chamber_render_objects_geometry_meshes_223_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_220_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_220_model.inc"
+    death_chamber_render_objects_geometry_object_220_model_fields_0(death_chamber_render_objects_geometry_object_220_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_223, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_220 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_220.inc"
+    death_chamber_render_objects_geometry_object_220_fields_0(&death_chamber_render_objects_geometry_object_220_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_357[26] = {
+ASSET_death_chamber_render_objects_points_357
+};
+
+Uint32 death_chamber_render_objects_geometry_object_221_model_vertex_arrays_2_components[26] = {
+ASSET_death_chamber_render_objects_geometry_object_221_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_221[52] = {
+ASSET_death_chamber_render_objects_textures_221
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_221_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_221_model_vertex_arrays.inc"
+    render_objects_geometry_object_221_model_vertex_arrays_fields_0(death_chamber_render_objects_points_357, death_chamber_render_objects_geometry_object_221_model_vertex_arrays_2_components, death_chamber_render_objects_textures_221),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_530[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_530
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_531[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_531
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_532[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_532
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_533[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_533
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_224_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_224_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_224_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_224_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_224_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_224_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_224_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_224_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_224[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_224.inc"
+    { death_chamber_render_objects_geometry_meshes_224_fields_0(death_chamber_render_objects_geometry_materials_530, death_chamber_render_objects_geometry_meshes_224_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_224_fields_1(death_chamber_render_objects_geometry_materials_531, death_chamber_render_objects_geometry_meshes_224_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_224_fields_2(death_chamber_render_objects_geometry_materials_532, death_chamber_render_objects_geometry_meshes_224_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_224_fields_3(death_chamber_render_objects_geometry_materials_533, death_chamber_render_objects_geometry_meshes_224_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_221_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_221_model.inc"
+    death_chamber_render_objects_geometry_object_221_model_fields_0(death_chamber_render_objects_geometry_object_221_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_224, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_221 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_221.inc"
+    death_chamber_render_objects_geometry_object_221_fields_0(&death_chamber_render_objects_geometry_object_221_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_358[13] = {
+ASSET_death_chamber_render_objects_points_358
+};
+
+Uint32 death_chamber_render_objects_geometry_object_222_model_vertex_arrays_2_components[13] = {
+ASSET_death_chamber_render_objects_geometry_object_222_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_222[18] = {
+ASSET_death_chamber_render_objects_textures_222
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_222_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_222_model_vertex_arrays.inc"
+    render_objects_geometry_object_222_model_vertex_arrays_fields_0(death_chamber_render_objects_points_358, death_chamber_render_objects_geometry_object_222_model_vertex_arrays_2_components, death_chamber_render_objects_textures_222),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_534[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_534
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_225_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_225_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_225[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_225.inc"
+    { death_chamber_render_objects_geometry_meshes_225_fields_0(death_chamber_render_objects_geometry_materials_534, death_chamber_render_objects_geometry_meshes_225_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_222_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_222_model.inc"
+    death_chamber_render_objects_geometry_object_222_model_fields_0(death_chamber_render_objects_geometry_object_222_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_225, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_222 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_222.inc"
+    death_chamber_render_objects_geometry_object_222_fields_0(&death_chamber_render_objects_geometry_object_222_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_359[127] = {
+ASSET_death_chamber_render_objects_points_359
+};
+
+Uint32 death_chamber_render_objects_geometry_object_223_model_vertex_arrays_2_components[127] = {
+ASSET_death_chamber_render_objects_geometry_object_223_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_223[316] = {
+ASSET_death_chamber_render_objects_textures_223
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_223_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_223_model_vertex_arrays.inc"
+    render_objects_geometry_object_223_model_vertex_arrays_fields_0(death_chamber_render_objects_points_359, death_chamber_render_objects_geometry_object_223_model_vertex_arrays_2_components, death_chamber_render_objects_textures_223),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_535[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_535
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_226_1_display_list[1472] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_226_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_226[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_226.inc"
+    { death_chamber_render_objects_geometry_meshes_226_fields_0(death_chamber_render_objects_geometry_materials_535, death_chamber_render_objects_geometry_meshes_226_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_223_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_223_model.inc"
+    death_chamber_render_objects_geometry_object_223_model_fields_0(death_chamber_render_objects_geometry_object_223_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_226, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_223 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_223.inc"
+    death_chamber_render_objects_geometry_object_223_fields_0(&death_chamber_render_objects_geometry_object_223_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_360[111] = {
+ASSET_death_chamber_render_objects_points_360
+};
+
+Uint32 death_chamber_render_objects_geometry_object_224_model_vertex_arrays_2_components[111] = {
+ASSET_death_chamber_render_objects_geometry_object_224_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_224[222] = {
+ASSET_death_chamber_render_objects_textures_224
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_224_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_224_model_vertex_arrays.inc"
+    render_objects_geometry_object_224_model_vertex_arrays_fields_0(death_chamber_render_objects_points_360, death_chamber_render_objects_geometry_object_224_model_vertex_arrays_2_components, death_chamber_render_objects_textures_224),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_536[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_536
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_537[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_537
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_538[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_538
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_539[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_539
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_227_1_display_list[512] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_227_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_227_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_227_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_227_3_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_227_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_227_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_227_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_227[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_227.inc"
+    { death_chamber_render_objects_geometry_meshes_227_fields_0(death_chamber_render_objects_geometry_materials_536, death_chamber_render_objects_geometry_meshes_227_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_227_fields_1(death_chamber_render_objects_geometry_materials_537, death_chamber_render_objects_geometry_meshes_227_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_227_fields_2(death_chamber_render_objects_geometry_materials_538, death_chamber_render_objects_geometry_meshes_227_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_227_fields_3(death_chamber_render_objects_geometry_materials_539, death_chamber_render_objects_geometry_meshes_227_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_224_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_224_model.inc"
+    death_chamber_render_objects_geometry_object_224_model_fields_0(death_chamber_render_objects_geometry_object_224_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_227, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_224 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_224.inc"
+    death_chamber_render_objects_geometry_object_224_fields_0(&death_chamber_render_objects_geometry_object_224_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_361[40] = {
+ASSET_death_chamber_render_objects_points_361
+};
+
+Uint32 death_chamber_render_objects_geometry_object_225_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_225_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_225[74] = {
+ASSET_death_chamber_render_objects_textures_225
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_225_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_225_model_vertex_arrays.inc"
+    render_objects_geometry_object_225_model_vertex_arrays_fields_0(death_chamber_render_objects_points_361, death_chamber_render_objects_geometry_object_225_model_vertex_arrays_2_components, death_chamber_render_objects_textures_225),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_540[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_540
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_541[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_541
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_228_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_228_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_228_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_228_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_228[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_228.inc"
+    { death_chamber_render_objects_geometry_meshes_228_fields_0(death_chamber_render_objects_geometry_materials_540, death_chamber_render_objects_geometry_meshes_228_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_228_fields_1(death_chamber_render_objects_geometry_materials_541, death_chamber_render_objects_geometry_meshes_228_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_225_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_225_model.inc"
+    death_chamber_render_objects_geometry_object_225_model_fields_0(death_chamber_render_objects_geometry_object_225_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_228, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_225 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_225.inc"
+    death_chamber_render_objects_geometry_object_225_fields_0(&death_chamber_render_objects_geometry_object_225_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_362[20] = {
+ASSET_death_chamber_render_objects_points_362
+};
+
+Uint32 death_chamber_render_objects_geometry_object_226_model_vertex_arrays_2_components[20] = {
+ASSET_death_chamber_render_objects_geometry_object_226_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_226[28] = {
+ASSET_death_chamber_render_objects_textures_226
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_226_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_226_model_vertex_arrays.inc"
+    render_objects_geometry_object_226_model_vertex_arrays_fields_0(death_chamber_render_objects_points_362, death_chamber_render_objects_geometry_object_226_model_vertex_arrays_2_components, death_chamber_render_objects_textures_226),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_542[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_542
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_229_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_229_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_229[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_229.inc"
+    { death_chamber_render_objects_geometry_meshes_229_fields_0(death_chamber_render_objects_geometry_materials_542, death_chamber_render_objects_geometry_meshes_229_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_226_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_226_model.inc"
+    death_chamber_render_objects_geometry_object_226_model_fields_0(death_chamber_render_objects_geometry_object_226_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_229, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_226 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_226.inc"
+    death_chamber_render_objects_geometry_object_226_fields_0(&death_chamber_render_objects_geometry_object_226_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_363[18] = {
+ASSET_death_chamber_render_objects_points_363
+};
+
+Uint32 death_chamber_render_objects_geometry_object_227_model_vertex_arrays_2_components[18] = {
+ASSET_death_chamber_render_objects_geometry_object_227_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_227[18] = {
+ASSET_death_chamber_render_objects_textures_227
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_227_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_227_model_vertex_arrays.inc"
+    render_objects_geometry_object_227_model_vertex_arrays_fields_0(death_chamber_render_objects_points_363, death_chamber_render_objects_geometry_object_227_model_vertex_arrays_2_components, death_chamber_render_objects_textures_227),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_543[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_543
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_230_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_230_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_230[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_230.inc"
+    { death_chamber_render_objects_geometry_meshes_230_fields_0(death_chamber_render_objects_geometry_materials_543, death_chamber_render_objects_geometry_meshes_230_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_227_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_227_model.inc"
+    death_chamber_render_objects_geometry_object_227_model_fields_0(death_chamber_render_objects_geometry_object_227_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_230, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_227 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_227.inc"
+    death_chamber_render_objects_geometry_object_227_fields_0(&death_chamber_render_objects_geometry_object_227_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_364[20] = {
+ASSET_death_chamber_render_objects_points_364
+};
+
+Uint32 death_chamber_render_objects_geometry_object_228_model_vertex_arrays_2_components[20] = {
+ASSET_death_chamber_render_objects_geometry_object_228_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_228[42] = {
+ASSET_death_chamber_render_objects_textures_228
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_228_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_228_model_vertex_arrays.inc"
+    render_objects_geometry_object_228_model_vertex_arrays_fields_0(death_chamber_render_objects_points_364, death_chamber_render_objects_geometry_object_228_model_vertex_arrays_2_components, death_chamber_render_objects_textures_228),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_544[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_544
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_545[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_545
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_231_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_231_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_231_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_231_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_231[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_231.inc"
+    { death_chamber_render_objects_geometry_meshes_231_fields_0(death_chamber_render_objects_geometry_materials_544, death_chamber_render_objects_geometry_meshes_231_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_231_fields_1(death_chamber_render_objects_geometry_materials_545, death_chamber_render_objects_geometry_meshes_231_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_228_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_228_model.inc"
+    death_chamber_render_objects_geometry_object_228_model_fields_0(death_chamber_render_objects_geometry_object_228_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_231, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_228 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_228.inc"
+    death_chamber_render_objects_geometry_object_228_fields_0(&death_chamber_render_objects_geometry_object_228_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_365[66] = {
+ASSET_death_chamber_render_objects_points_365
+};
+
+Uint32 death_chamber_render_objects_geometry_object_229_model_vertex_arrays_2_components[66] = {
+ASSET_death_chamber_render_objects_geometry_object_229_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_229[122] = {
+ASSET_death_chamber_render_objects_textures_229
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_229_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_229_model_vertex_arrays.inc"
+    render_objects_geometry_object_229_model_vertex_arrays_fields_0(death_chamber_render_objects_points_365, death_chamber_render_objects_geometry_object_229_model_vertex_arrays_2_components, death_chamber_render_objects_textures_229),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_546[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_546
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_547[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_547
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_548[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_548
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_549[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_549
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_232_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_232_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_232_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_232_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_232_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_232_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_232_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_232_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_232[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_232.inc"
+    { death_chamber_render_objects_geometry_meshes_232_fields_0(death_chamber_render_objects_geometry_materials_546, death_chamber_render_objects_geometry_meshes_232_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_232_fields_1(death_chamber_render_objects_geometry_materials_547, death_chamber_render_objects_geometry_meshes_232_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_232_fields_2(death_chamber_render_objects_geometry_materials_548, death_chamber_render_objects_geometry_meshes_232_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_232_fields_3(death_chamber_render_objects_geometry_materials_549, death_chamber_render_objects_geometry_meshes_232_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_229_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_229_model.inc"
+    death_chamber_render_objects_geometry_object_229_model_fields_0(death_chamber_render_objects_geometry_object_229_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_232, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_229 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_229.inc"
+    death_chamber_render_objects_geometry_object_229_fields_0(&death_chamber_render_objects_geometry_object_229_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_366[96] = {
+ASSET_death_chamber_render_objects_points_366
+};
+
+Uint32 death_chamber_render_objects_geometry_object_230_model_vertex_arrays_2_components[96] = {
+ASSET_death_chamber_render_objects_geometry_object_230_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_230[204] = {
+ASSET_death_chamber_render_objects_textures_230
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_230_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_230_model_vertex_arrays.inc"
+    render_objects_geometry_object_230_model_vertex_arrays_fields_0(death_chamber_render_objects_points_366, death_chamber_render_objects_geometry_object_230_model_vertex_arrays_2_components, death_chamber_render_objects_textures_230),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_550[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_550
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_233_1_display_list[736] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_233_1_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_233[1] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_233.inc"
+    { death_chamber_render_objects_geometry_meshes_233_fields_0(death_chamber_render_objects_geometry_materials_550, death_chamber_render_objects_geometry_meshes_233_1_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_230_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_230_model.inc"
+    death_chamber_render_objects_geometry_object_230_model_fields_0(death_chamber_render_objects_geometry_object_230_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_233, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_230 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_230.inc"
+    death_chamber_render_objects_geometry_object_230_fields_0(&death_chamber_render_objects_geometry_object_230_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_367[29] = {
+ASSET_death_chamber_render_objects_points_367
+};
+
+Uint32 death_chamber_render_objects_geometry_object_231_model_vertex_arrays_2_components[29] = {
+ASSET_death_chamber_render_objects_geometry_object_231_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_231[47] = {
+ASSET_death_chamber_render_objects_textures_231
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_231_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_231_model_vertex_arrays.inc"
+    render_objects_geometry_object_231_model_vertex_arrays_fields_0(death_chamber_render_objects_points_367, death_chamber_render_objects_geometry_object_231_model_vertex_arrays_2_components, death_chamber_render_objects_textures_231),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_551[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_551
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_552[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_552
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_234_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_234_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_234_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_234_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_234[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_234.inc"
+    { death_chamber_render_objects_geometry_meshes_234_fields_0(death_chamber_render_objects_geometry_materials_551, death_chamber_render_objects_geometry_meshes_234_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_234_fields_1(death_chamber_render_objects_geometry_materials_552, death_chamber_render_objects_geometry_meshes_234_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_231_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_231_model.inc"
+    death_chamber_render_objects_geometry_object_231_model_fields_0(death_chamber_render_objects_geometry_object_231_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_234, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_231 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_231.inc"
+    death_chamber_render_objects_geometry_object_231_fields_0(&death_chamber_render_objects_geometry_object_231_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_368[31] = {
+ASSET_death_chamber_render_objects_points_368
+};
+
+Uint32 death_chamber_render_objects_geometry_object_232_model_vertex_arrays_2_components[31] = {
+ASSET_death_chamber_render_objects_geometry_object_232_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_232[70] = {
+ASSET_death_chamber_render_objects_textures_232
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_232_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_232_model_vertex_arrays.inc"
+    render_objects_geometry_object_232_model_vertex_arrays_fields_0(death_chamber_render_objects_points_368, death_chamber_render_objects_geometry_object_232_model_vertex_arrays_2_components, death_chamber_render_objects_textures_232),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_553[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_553
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_554[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_554
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_555[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_555
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_235_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_235_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_235_2_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_235_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_235_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_235_3_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_235[3] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_235.inc"
+    { death_chamber_render_objects_geometry_meshes_235_fields_0(death_chamber_render_objects_geometry_materials_553, death_chamber_render_objects_geometry_meshes_235_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_235_fields_1(death_chamber_render_objects_geometry_materials_554, death_chamber_render_objects_geometry_meshes_235_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_235_fields_2(death_chamber_render_objects_geometry_materials_555, death_chamber_render_objects_geometry_meshes_235_3_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_232_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_232_model.inc"
+    death_chamber_render_objects_geometry_object_232_model_fields_0(death_chamber_render_objects_geometry_object_232_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_235, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_232 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_232.inc"
+    death_chamber_render_objects_geometry_object_232_fields_0(&death_chamber_render_objects_geometry_object_232_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_369[22] = {
+ASSET_death_chamber_render_objects_points_369
+};
+
+Uint32 death_chamber_render_objects_geometry_model_233_vertex_arrays_2_components[22] = {
+ASSET_death_chamber_render_objects_geometry_model_233_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_233[58] = {
+ASSET_death_chamber_render_objects_textures_233
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_model_233_vertex_arrays[4] = {
+#include "assets/stg25D/death/chamber_render_objects_geometry_model_233_vertex_arrays.inc"
+    chamber_render_objects_geometry_model_233_vertex_arrays_fields_0(death_chamber_render_objects_points_369, death_chamber_render_objects_geometry_model_233_vertex_arrays_2_components, death_chamber_render_objects_textures_233),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_556[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_556
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_557[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_557
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_236_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_236_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_236_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_236_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_236[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_236.inc"
+    { death_chamber_render_objects_geometry_meshes_236_fields_0(death_chamber_render_objects_geometry_materials_556, death_chamber_render_objects_geometry_meshes_236_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_236_fields_1(death_chamber_render_objects_geometry_materials_557, death_chamber_render_objects_geometry_meshes_236_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_model_233 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_model_233.inc"
+    death_chamber_render_objects_geometry_model_233_fields_0(death_chamber_render_objects_geometry_model_233_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_236, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_233 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_233.inc"
+    death_chamber_render_objects_geometry_object_233_fields_0(&death_chamber_render_objects_geometry_model_233, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_370[42] = {
+ASSET_death_chamber_render_objects_points_370
+};
+
+Uint32 death_chamber_render_objects_geometry_model_234_vertex_arrays_2_components[42] = {
+ASSET_death_chamber_render_objects_geometry_model_234_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_234[82] = {
+ASSET_death_chamber_render_objects_textures_234
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_model_234_vertex_arrays[4] = {
+#include "assets/stg25D/death/chamber_render_objects_geometry_model_234_vertex_arrays.inc"
+    chamber_render_objects_geometry_model_234_vertex_arrays_fields_0(death_chamber_render_objects_points_370, death_chamber_render_objects_geometry_model_234_vertex_arrays_2_components, death_chamber_render_objects_textures_234),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_558[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_558
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_559[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_559
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_237_1_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_237_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_237_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_237_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_237[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_237.inc"
+    { death_chamber_render_objects_geometry_meshes_237_fields_0(death_chamber_render_objects_geometry_materials_558, death_chamber_render_objects_geometry_meshes_237_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_237_fields_1(death_chamber_render_objects_geometry_materials_559, death_chamber_render_objects_geometry_meshes_237_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_model_234 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_model_234.inc"
+    death_chamber_render_objects_geometry_model_234_fields_0(death_chamber_render_objects_geometry_model_234_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_237, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_234 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_234.inc"
+    death_chamber_render_objects_geometry_object_234_fields_0(&death_chamber_render_objects_geometry_model_234, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_371[33] = {
+ASSET_death_chamber_render_objects_points_371
+};
+
+Uint32 death_chamber_render_objects_geometry_model_235_vertex_arrays_2_components[33] = {
+ASSET_death_chamber_render_objects_geometry_model_235_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_235[86] = {
+ASSET_death_chamber_render_objects_textures_235
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_model_235_vertex_arrays[4] = {
+#include "assets/stg25D/death/chamber_render_objects_geometry_model_235_vertex_arrays.inc"
+    chamber_render_objects_geometry_model_235_vertex_arrays_fields_0(death_chamber_render_objects_points_371, death_chamber_render_objects_geometry_model_235_vertex_arrays_2_components, death_chamber_render_objects_textures_235),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_560[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_560
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_561[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_561
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_238_1_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_238_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_238_2_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_238_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_238[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_238.inc"
+    { death_chamber_render_objects_geometry_meshes_238_fields_0(death_chamber_render_objects_geometry_materials_560, death_chamber_render_objects_geometry_meshes_238_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_238_fields_1(death_chamber_render_objects_geometry_materials_561, death_chamber_render_objects_geometry_meshes_238_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_model_235 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_model_235.inc"
+    death_chamber_render_objects_geometry_model_235_fields_0(death_chamber_render_objects_geometry_model_235_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_238, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_235 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_235.inc"
+    death_chamber_render_objects_geometry_object_235_fields_0(&death_chamber_render_objects_geometry_model_235, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_372[56] = {
+ASSET_death_chamber_render_objects_points_372
+};
+
+Uint32 death_chamber_render_objects_geometry_object_236_model_vertex_arrays_2_components[56] = {
+ASSET_death_chamber_render_objects_geometry_object_236_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_236[64] = {
+ASSET_death_chamber_render_objects_textures_236
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_236_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_236_model_vertex_arrays.inc"
+    render_objects_geometry_object_236_model_vertex_arrays_fields_0(death_chamber_render_objects_points_372, death_chamber_render_objects_geometry_object_236_model_vertex_arrays_2_components, death_chamber_render_objects_textures_236),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_562[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_562
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_563[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_563
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_564[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_564
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_239_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_239_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_239_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_239_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_239_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_239_3_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_239[3] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_239.inc"
+    { death_chamber_render_objects_geometry_meshes_239_fields_0(death_chamber_render_objects_geometry_materials_562, death_chamber_render_objects_geometry_meshes_239_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_239_fields_1(death_chamber_render_objects_geometry_materials_563, death_chamber_render_objects_geometry_meshes_239_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_239_fields_2(death_chamber_render_objects_geometry_materials_564, death_chamber_render_objects_geometry_meshes_239_3_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_236_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_236_model.inc"
+    death_chamber_render_objects_geometry_object_236_model_fields_0(death_chamber_render_objects_geometry_object_236_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_239, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_236 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_236.inc"
+    death_chamber_render_objects_geometry_object_236_fields_0(&death_chamber_render_objects_geometry_object_236_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_373[50] = {
+ASSET_death_chamber_render_objects_points_373
+};
+
+Uint32 death_chamber_render_objects_geometry_object_237_model_vertex_arrays_2_components[50] = {
+ASSET_death_chamber_render_objects_geometry_object_237_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_237[58] = {
+ASSET_death_chamber_render_objects_textures_237
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_237_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_237_model_vertex_arrays.inc"
+    render_objects_geometry_object_237_model_vertex_arrays_fields_0(death_chamber_render_objects_points_373, death_chamber_render_objects_geometry_object_237_model_vertex_arrays_2_components, death_chamber_render_objects_textures_237),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_565[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_565
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_566[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_566
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_567[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_567
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_240_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_240_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_240_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_240_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_240_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_240_3_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_240[3] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_240.inc"
+    { death_chamber_render_objects_geometry_meshes_240_fields_0(death_chamber_render_objects_geometry_materials_565, death_chamber_render_objects_geometry_meshes_240_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_240_fields_1(death_chamber_render_objects_geometry_materials_566, death_chamber_render_objects_geometry_meshes_240_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_240_fields_2(death_chamber_render_objects_geometry_materials_567, death_chamber_render_objects_geometry_meshes_240_3_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_237_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_237_model.inc"
+    death_chamber_render_objects_geometry_object_237_model_fields_0(death_chamber_render_objects_geometry_object_237_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_240, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_237 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_237.inc"
+    death_chamber_render_objects_geometry_object_237_fields_0(&death_chamber_render_objects_geometry_object_237_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_374[74] = {
+ASSET_death_chamber_render_objects_points_374
+};
+
+Uint32 death_chamber_render_objects_geometry_object_238_model_vertex_arrays_2_components[74] = {
+ASSET_death_chamber_render_objects_geometry_object_238_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_238[144] = {
+ASSET_death_chamber_render_objects_textures_238
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_238_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_238_model_vertex_arrays.inc"
+    render_objects_geometry_object_238_model_vertex_arrays_fields_0(death_chamber_render_objects_points_374, death_chamber_render_objects_geometry_object_238_model_vertex_arrays_2_components, death_chamber_render_objects_textures_238),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_568[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_568
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_569[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_569
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_570[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_570
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_571[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_571
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_241_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_241_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_241_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_241_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_241_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_241_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_241_4_display_list[352] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_241_4_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_241[4] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_241.inc"
+    { death_chamber_render_objects_geometry_meshes_241_fields_0(death_chamber_render_objects_geometry_materials_568, death_chamber_render_objects_geometry_meshes_241_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_241_fields_1(death_chamber_render_objects_geometry_materials_569, death_chamber_render_objects_geometry_meshes_241_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_241_fields_2(death_chamber_render_objects_geometry_materials_570, death_chamber_render_objects_geometry_meshes_241_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_241_fields_3(death_chamber_render_objects_geometry_materials_571, death_chamber_render_objects_geometry_meshes_241_4_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_238_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_238_model.inc"
+    death_chamber_render_objects_geometry_object_238_model_fields_0(death_chamber_render_objects_geometry_object_238_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_241, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_238 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_238.inc"
+    death_chamber_render_objects_geometry_object_238_fields_0(&death_chamber_render_objects_geometry_object_238_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_375[130] = {
+ASSET_death_chamber_render_objects_points_375
+};
+
+Uint32 death_chamber_render_objects_geometry_object_239_model_vertex_arrays_2_components[130] = {
+ASSET_death_chamber_render_objects_geometry_object_239_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_239[237] = {
+ASSET_death_chamber_render_objects_textures_239
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_239_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_239_model_vertex_arrays.inc"
+    render_objects_geometry_object_239_model_vertex_arrays_fields_0(death_chamber_render_objects_points_375, death_chamber_render_objects_geometry_object_239_model_vertex_arrays_2_components, death_chamber_render_objects_textures_239),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_572[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_572
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_573[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_573
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_574[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_574
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_575[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_575
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_576[2] = {
+ASSET_death_chamber_render_objects_geometry_materials_576
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_577[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_577
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_242_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_242_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_242_2_display_list[224] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_242_2_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_242_3_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_242_3_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_242_4_display_list[192] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_242_4_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_242_5_display_list[224] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_242_5_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_242_6_display_list[128] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_242_6_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_242[6] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_242.inc"
+    { death_chamber_render_objects_geometry_meshes_242_fields_0(death_chamber_render_objects_geometry_materials_572, death_chamber_render_objects_geometry_meshes_242_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_242_fields_1(death_chamber_render_objects_geometry_materials_573, death_chamber_render_objects_geometry_meshes_242_2_display_list) },
+    { death_chamber_render_objects_geometry_meshes_242_fields_2(death_chamber_render_objects_geometry_materials_574, death_chamber_render_objects_geometry_meshes_242_3_display_list) },
+    { death_chamber_render_objects_geometry_meshes_242_fields_3(death_chamber_render_objects_geometry_materials_575, death_chamber_render_objects_geometry_meshes_242_4_display_list) },
+    { death_chamber_render_objects_geometry_meshes_242_fields_4(death_chamber_render_objects_geometry_materials_576, death_chamber_render_objects_geometry_meshes_242_5_display_list) },
+    { death_chamber_render_objects_geometry_meshes_242_fields_5(death_chamber_render_objects_geometry_materials_577, death_chamber_render_objects_geometry_meshes_242_6_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_239_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_239_model.inc"
+    death_chamber_render_objects_geometry_object_239_model_fields_0(death_chamber_render_objects_geometry_object_239_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_242, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_239 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_239.inc"
+    death_chamber_render_objects_geometry_object_239_fields_0(&death_chamber_render_objects_geometry_object_239_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_376[40] = {
+ASSET_death_chamber_render_objects_points_376
+};
+
+Uint32 death_chamber_render_objects_geometry_object_240_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_240_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_240[66] = {
+ASSET_death_chamber_render_objects_textures_240
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_240_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_240_model_vertex_arrays.inc"
+    render_objects_geometry_object_240_model_vertex_arrays_fields_0(death_chamber_render_objects_points_376, death_chamber_render_objects_geometry_object_240_model_vertex_arrays_2_components, death_chamber_render_objects_textures_240),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_578[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_578
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_579[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_579
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_243_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_243_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_243_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_243_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_243[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_243.inc"
+    { death_chamber_render_objects_geometry_meshes_243_fields_0(death_chamber_render_objects_geometry_materials_578, death_chamber_render_objects_geometry_meshes_243_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_243_fields_1(death_chamber_render_objects_geometry_materials_579, death_chamber_render_objects_geometry_meshes_243_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_240_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_240_model.inc"
+    death_chamber_render_objects_geometry_object_240_model_fields_0(death_chamber_render_objects_geometry_object_240_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_243, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_240 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_240.inc"
+    death_chamber_render_objects_geometry_object_240_fields_0(&death_chamber_render_objects_geometry_object_240_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_377[40] = {
+ASSET_death_chamber_render_objects_points_377
+};
+
+Uint32 death_chamber_render_objects_geometry_object_241_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_241_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_241[68] = {
+ASSET_death_chamber_render_objects_textures_241
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_241_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_241_model_vertex_arrays.inc"
+    render_objects_geometry_object_241_model_vertex_arrays_fields_0(death_chamber_render_objects_points_377, death_chamber_render_objects_geometry_object_241_model_vertex_arrays_2_components, death_chamber_render_objects_textures_241),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_580[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_580
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_581[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_581
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_244_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_244_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_244_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_244_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_244[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_244.inc"
+    { death_chamber_render_objects_geometry_meshes_244_fields_0(death_chamber_render_objects_geometry_materials_580, death_chamber_render_objects_geometry_meshes_244_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_244_fields_1(death_chamber_render_objects_geometry_materials_581, death_chamber_render_objects_geometry_meshes_244_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_241_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_241_model.inc"
+    death_chamber_render_objects_geometry_object_241_model_fields_0(death_chamber_render_objects_geometry_object_241_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_244, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_241 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_241.inc"
+    death_chamber_render_objects_geometry_object_241_fields_0(&death_chamber_render_objects_geometry_object_241_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_378[40] = {
+ASSET_death_chamber_render_objects_points_378
+};
+
+Uint32 death_chamber_render_objects_geometry_object_242_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_242_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_242[66] = {
+ASSET_death_chamber_render_objects_textures_242
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_242_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_242_model_vertex_arrays.inc"
+    render_objects_geometry_object_242_model_vertex_arrays_fields_0(death_chamber_render_objects_points_378, death_chamber_render_objects_geometry_object_242_model_vertex_arrays_2_components, death_chamber_render_objects_textures_242),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_582[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_582
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_583[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_583
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_245_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_245_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_245_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_245_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_245[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_245.inc"
+    { death_chamber_render_objects_geometry_meshes_245_fields_0(death_chamber_render_objects_geometry_materials_582, death_chamber_render_objects_geometry_meshes_245_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_245_fields_1(death_chamber_render_objects_geometry_materials_583, death_chamber_render_objects_geometry_meshes_245_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_242_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_242_model.inc"
+    death_chamber_render_objects_geometry_object_242_model_fields_0(death_chamber_render_objects_geometry_object_242_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_245, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_242 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_242.inc"
+    death_chamber_render_objects_geometry_object_242_fields_0(&death_chamber_render_objects_geometry_object_242_model, NULL, NULL)
+};
+
+NJS_POINT3 death_chamber_render_objects_points_379[40] = {
+ASSET_death_chamber_render_objects_points_379
+};
+
+Uint32 death_chamber_render_objects_geometry_object_243_model_vertex_arrays_2_components[40] = {
+ASSET_death_chamber_render_objects_geometry_object_243_model_vertex_arrays_2_components
+};
+
+NJS_TEX death_chamber_render_objects_textures_243[66] = {
+ASSET_death_chamber_render_objects_textures_243
+};
+
+GJS_ARRAY death_chamber_render_objects_geometry_object_243_model_vertex_arrays[4] = {
+#include "assets/stg25D/death_chamber/render_objects_geometry_object_243_model_vertex_arrays.inc"
+    render_objects_geometry_object_243_model_vertex_arrays_fields_0(death_chamber_render_objects_points_379, death_chamber_render_objects_geometry_object_243_model_vertex_arrays_2_components, death_chamber_render_objects_textures_243),
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_584[10] = {
+ASSET_death_chamber_render_objects_geometry_materials_584
+};
+
+GJS_MATERIAL death_chamber_render_objects_geometry_materials_585[1] = {
+ASSET_death_chamber_render_objects_geometry_materials_585
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_246_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_246_1_display_list
+};
+
+Uint8 death_chamber_render_objects_geometry_meshes_246_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_death_chamber_render_objects_geometry_meshes_246_2_display_list
+};
+
+GJS_MESHSET death_chamber_render_objects_geometry_meshes_246[2] = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_meshes_246.inc"
+    { death_chamber_render_objects_geometry_meshes_246_fields_0(death_chamber_render_objects_geometry_materials_584, death_chamber_render_objects_geometry_meshes_246_1_display_list) },
+    { death_chamber_render_objects_geometry_meshes_246_fields_1(death_chamber_render_objects_geometry_materials_585, death_chamber_render_objects_geometry_meshes_246_2_display_list) },
+};
+
+GJS_MODEL death_chamber_render_objects_geometry_object_243_model = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_243_model.inc"
+    death_chamber_render_objects_geometry_object_243_model_fields_0(death_chamber_render_objects_geometry_object_243_model_vertex_arrays, NULL, death_chamber_render_objects_geometry_meshes_246, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_243 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_243.inc"
+    death_chamber_render_objects_geometry_object_243_fields_0(&death_chamber_render_objects_geometry_object_243_model, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_137 = {
+#include "assets/stg25D/death_chamber_render_objects_object_137.inc"
+    death_chamber_render_objects_object_137_fields_0(&death_chamber_render_objects_model_35, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_138 = {
+#include "assets/stg25D/death_chamber_render_objects_object_138.inc"
+    death_chamber_render_objects_object_138_fields_0(&death_chamber_render_objects_model_35, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_139 = {
+#include "assets/stg25D/death_chamber_render_objects_object_139.inc"
+    death_chamber_render_objects_object_139_fields_0(&death_chamber_render_objects_model_53, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_140 = {
+#include "assets/stg25D/death_chamber_render_objects_object_140.inc"
+    death_chamber_render_objects_object_140_fields_0(&death_chamber_render_objects_model_53, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_141 = {
+#include "assets/stg25D/death_chamber_render_objects_object_141.inc"
+    death_chamber_render_objects_object_141_fields_0(&death_chamber_render_objects_model_5, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_142 = {
+#include "assets/stg25D/death_chamber_render_objects_object_142.inc"
+    death_chamber_render_objects_object_142_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_143 = {
+#include "assets/stg25D/death_chamber_render_objects_object_143.inc"
+    death_chamber_render_objects_object_143_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_144 = {
+#include "assets/stg25D/death_chamber_render_objects_object_144.inc"
+    death_chamber_render_objects_object_144_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_145 = {
+#include "assets/stg25D/death_chamber_render_objects_object_145.inc"
+    death_chamber_render_objects_object_145_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_146 = {
+#include "assets/stg25D/death_chamber_render_objects_object_146.inc"
+    death_chamber_render_objects_object_146_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_147 = {
+#include "assets/stg25D/death_chamber_render_objects_object_147.inc"
+    death_chamber_render_objects_object_147_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_148 = {
+#include "assets/stg25D/death_chamber_render_objects_object_148.inc"
+    death_chamber_render_objects_object_148_fields_0(&death_chamber_render_objects_model_9, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_149 = {
+#include "assets/stg25D/death_chamber_render_objects_object_149.inc"
+    death_chamber_render_objects_object_149_fields_0(&death_chamber_render_objects_model_10, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_150 = {
+#include "assets/stg25D/death_chamber_render_objects_object_150.inc"
+    death_chamber_render_objects_object_150_fields_0(&death_chamber_render_objects_model_92, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_151 = {
+#include "assets/stg25D/death_chamber_render_objects_object_151.inc"
+    death_chamber_render_objects_object_151_fields_0(&death_chamber_render_objects_model_92, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_152 = {
+#include "assets/stg25D/death_chamber_render_objects_object_152.inc"
+    death_chamber_render_objects_object_152_fields_0(&death_chamber_render_objects_model_130, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_153 = {
+#include "assets/stg25D/death_chamber_render_objects_object_153.inc"
+    death_chamber_render_objects_object_153_fields_0(&death_chamber_render_objects_model_130, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_154 = {
+#include "assets/stg25D/death_chamber_render_objects_object_154.inc"
+    death_chamber_render_objects_object_154_fields_0(&death_chamber_render_objects_model_15, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_155 = {
+#include "assets/stg25D/death_chamber_render_objects_object_155.inc"
+    death_chamber_render_objects_object_155_fields_0(&death_chamber_render_objects_model_111, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_156 = {
+#include "assets/stg25D/death_chamber_render_objects_object_156.inc"
+    death_chamber_render_objects_object_156_fields_0(&death_chamber_render_objects_model_21, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_157 = {
+#include "assets/stg25D/death_chamber_render_objects_object_157.inc"
+    death_chamber_render_objects_object_157_fields_0(&death_chamber_render_objects_model_35, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_158 = {
+#include "assets/stg25D/death_chamber_render_objects_object_158.inc"
+    death_chamber_render_objects_object_158_fields_0(&death_chamber_render_objects_model_35, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_159 = {
+#include "assets/stg25D/death_chamber_render_objects_object_159.inc"
+    death_chamber_render_objects_object_159_fields_0(&death_chamber_render_objects_model_40, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_160 = {
+#include "assets/stg25D/death_chamber_render_objects_object_160.inc"
+    death_chamber_render_objects_object_160_fields_0(&death_chamber_render_objects_model_42, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_161 = {
+#include "assets/stg25D/death_chamber_render_objects_object_161.inc"
+    death_chamber_render_objects_object_161_fields_0(&death_chamber_render_objects_model_42, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_162 = {
+#include "assets/stg25D/death_chamber_render_objects_object_162.inc"
+    death_chamber_render_objects_object_162_fields_0(&death_chamber_render_objects_model_42, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_163 = {
+#include "assets/stg25D/death_chamber_render_objects_object_163.inc"
+    death_chamber_render_objects_object_163_fields_0(&death_chamber_render_objects_model_42, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_164 = {
+#include "assets/stg25D/death_chamber_render_objects_object_164.inc"
+    death_chamber_render_objects_object_164_fields_0(&death_chamber_render_objects_model_42, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_165 = {
+#include "assets/stg25D/death_chamber_render_objects_object_165.inc"
+    death_chamber_render_objects_object_165_fields_0(&death_chamber_render_objects_model_43, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_166 = {
+#include "assets/stg25D/death_chamber_render_objects_object_166.inc"
+    death_chamber_render_objects_object_166_fields_0(&death_chamber_render_objects_model_43, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_167 = {
+#include "assets/stg25D/death_chamber_render_objects_object_167.inc"
+    death_chamber_render_objects_object_167_fields_0(&death_chamber_render_objects_model_44, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_168 = {
+#include "assets/stg25D/death_chamber_render_objects_object_168.inc"
+    death_chamber_render_objects_object_168_fields_0(&death_chamber_render_objects_model_44, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_169 = {
+#include "assets/stg25D/death_chamber_render_objects_object_169.inc"
+    death_chamber_render_objects_object_169_fields_0(&death_chamber_render_objects_model_44, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_170 = {
+#include "assets/stg25D/death_chamber_render_objects_object_170.inc"
+    death_chamber_render_objects_object_170_fields_0(&death_chamber_render_objects_model_44, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_171 = {
+#include "assets/stg25D/death_chamber_render_objects_object_171.inc"
+    death_chamber_render_objects_object_171_fields_0(&death_chamber_render_objects_model_44, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_172 = {
+#include "assets/stg25D/death_chamber_render_objects_object_172.inc"
+    death_chamber_render_objects_object_172_fields_0(&death_chamber_render_objects_model_51, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_173 = {
+#include "assets/stg25D/death_chamber_render_objects_object_173.inc"
+    death_chamber_render_objects_object_173_fields_0(&death_chamber_render_objects_model_51, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_174 = {
+#include "assets/stg25D/death_chamber_render_objects_object_174.inc"
+    death_chamber_render_objects_object_174_fields_0(&death_chamber_render_objects_model_52, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_175 = {
+#include "assets/stg25D/death_chamber_render_objects_object_175.inc"
+    death_chamber_render_objects_object_175_fields_0(&death_chamber_render_objects_model_52, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_176 = {
+#include "assets/stg25D/death_chamber_render_objects_object_176.inc"
+    death_chamber_render_objects_object_176_fields_0(&death_chamber_render_objects_model_53, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_177 = {
+#include "assets/stg25D/death_chamber_render_objects_object_177.inc"
+    death_chamber_render_objects_object_177_fields_0(&death_chamber_render_objects_model_53, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_178 = {
+#include "assets/stg25D/death_chamber_render_objects_object_178.inc"
+    death_chamber_render_objects_object_178_fields_0(&death_chamber_render_objects_model_53, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_179 = {
+#include "assets/stg25D/death_chamber_render_objects_object_179.inc"
+    death_chamber_render_objects_object_179_fields_0(&death_chamber_render_objects_model_54, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_180 = {
+#include "assets/stg25D/death_chamber_render_objects_object_180.inc"
+    death_chamber_render_objects_object_180_fields_0(&death_chamber_render_objects_model_54, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_181 = {
+#include "assets/stg25D/death_chamber_render_objects_object_181.inc"
+    death_chamber_render_objects_object_181_fields_0(&death_chamber_render_objects_model_54, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_182 = {
+#include "assets/stg25D/death_chamber_render_objects_object_182.inc"
+    death_chamber_render_objects_object_182_fields_0(&death_chamber_render_objects_model_120, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_183 = {
+#include "assets/stg25D/death_chamber_render_objects_object_183.inc"
+    death_chamber_render_objects_object_183_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_184 = {
+#include "assets/stg25D/death_chamber_render_objects_object_184.inc"
+    death_chamber_render_objects_object_184_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_185 = {
+#include "assets/stg25D/death_chamber_render_objects_object_185.inc"
+    death_chamber_render_objects_object_185_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_186 = {
+#include "assets/stg25D/death_chamber_render_objects_object_186.inc"
+    death_chamber_render_objects_object_186_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_187 = {
+#include "assets/stg25D/death_chamber_render_objects_object_187.inc"
+    death_chamber_render_objects_object_187_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_188 = {
+#include "assets/stg25D/death_chamber_render_objects_object_188.inc"
+    death_chamber_render_objects_object_188_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_189 = {
+#include "assets/stg25D/death_chamber_render_objects_object_189.inc"
+    death_chamber_render_objects_object_189_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_190 = {
+#include "assets/stg25D/death_chamber_render_objects_object_190.inc"
+    death_chamber_render_objects_object_190_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_191 = {
+#include "assets/stg25D/death_chamber_render_objects_object_191.inc"
+    death_chamber_render_objects_object_191_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_192 = {
+#include "assets/stg25D/death_chamber_render_objects_object_192.inc"
+    death_chamber_render_objects_object_192_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_193 = {
+#include "assets/stg25D/death_chamber_render_objects_object_193.inc"
+    death_chamber_render_objects_object_193_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_194 = {
+#include "assets/stg25D/death_chamber_render_objects_object_194.inc"
+    death_chamber_render_objects_object_194_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_195 = {
+#include "assets/stg25D/death_chamber_render_objects_object_195.inc"
+    death_chamber_render_objects_object_195_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_196 = {
+#include "assets/stg25D/death_chamber_render_objects_object_196.inc"
+    death_chamber_render_objects_object_196_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_197 = {
+#include "assets/stg25D/death_chamber_render_objects_object_197.inc"
+    death_chamber_render_objects_object_197_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_198 = {
+#include "assets/stg25D/death_chamber_render_objects_object_198.inc"
+    death_chamber_render_objects_object_198_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_199 = {
+#include "assets/stg25D/death_chamber_render_objects_object_199.inc"
+    death_chamber_render_objects_object_199_fields_0(&death_chamber_render_objects_model_57, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_200 = {
+#include "assets/stg25D/death_chamber_render_objects_object_200.inc"
+    death_chamber_render_objects_object_200_fields_0(&death_chamber_render_objects_model_57, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_201 = {
+#include "assets/stg25D/death_chamber_render_objects_object_201.inc"
+    death_chamber_render_objects_object_201_fields_0(&death_chamber_render_objects_model_57, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_202 = {
+#include "assets/stg25D/death_chamber_render_objects_object_202.inc"
+    death_chamber_render_objects_object_202_fields_0(&death_chamber_render_objects_model_60, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_203 = {
+#include "assets/stg25D/death_chamber_render_objects_object_203.inc"
+    death_chamber_render_objects_object_203_fields_0(&death_chamber_render_objects_model_60, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_204 = {
+#include "assets/stg25D/death_chamber_render_objects_object_204.inc"
+    death_chamber_render_objects_object_204_fields_0(&death_chamber_render_objects_model_60, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_205 = {
+#include "assets/stg25D/death_chamber_render_objects_object_205.inc"
+    death_chamber_render_objects_object_205_fields_0(&death_chamber_render_objects_model_61, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_206 = {
+#include "assets/stg25D/death_chamber_render_objects_object_206.inc"
+    death_chamber_render_objects_object_206_fields_0(&death_chamber_render_objects_model_61, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_207 = {
+#include "assets/stg25D/death_chamber_render_objects_object_207.inc"
+    death_chamber_render_objects_object_207_fields_0(&death_chamber_render_objects_model_66, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_208 = {
+#include "assets/stg25D/death_chamber_render_objects_object_208.inc"
+    death_chamber_render_objects_object_208_fields_0(&death_chamber_render_objects_model_66, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_209 = {
+#include "assets/stg25D/death_chamber_render_objects_object_209.inc"
+    death_chamber_render_objects_object_209_fields_0(&death_chamber_render_objects_model_66, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_210 = {
+#include "assets/stg25D/death_chamber_render_objects_object_210.inc"
+    death_chamber_render_objects_object_210_fields_0(&death_chamber_render_objects_model_68, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_211 = {
+#include "assets/stg25D/death_chamber_render_objects_object_211.inc"
+    death_chamber_render_objects_object_211_fields_0(&death_chamber_render_objects_model_69, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_212 = {
+#include "assets/stg25D/death_chamber_render_objects_object_212.inc"
+    death_chamber_render_objects_object_212_fields_0(&death_chamber_render_objects_model_70, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_213 = {
+#include "assets/stg25D/death_chamber_render_objects_object_213.inc"
+    death_chamber_render_objects_object_213_fields_0(&death_chamber_render_objects_model_81, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_214 = {
+#include "assets/stg25D/death_chamber_render_objects_object_214.inc"
+    death_chamber_render_objects_object_214_fields_0(&death_chamber_render_objects_model_90, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_215 = {
+#include "assets/stg25D/death_chamber_render_objects_object_215.inc"
+    death_chamber_render_objects_object_215_fields_0(&death_chamber_render_objects_model_91, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_216 = {
+#include "assets/stg25D/death_chamber_render_objects_object_216.inc"
+    death_chamber_render_objects_object_216_fields_0(&death_chamber_render_objects_model_92, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_217 = {
+#include "assets/stg25D/death_chamber_render_objects_object_217.inc"
+    death_chamber_render_objects_object_217_fields_0(&death_chamber_render_objects_model_92, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_218 = {
+#include "assets/stg25D/death_chamber_render_objects_object_218.inc"
+    death_chamber_render_objects_object_218_fields_0(&death_chamber_render_objects_model_122, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_219 = {
+#include "assets/stg25D/death_chamber_render_objects_object_219.inc"
+    death_chamber_render_objects_object_219_fields_0(&death_chamber_render_objects_model_124, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_220 = {
+#include "assets/stg25D/death_chamber_render_objects_object_220.inc"
+    death_chamber_render_objects_object_220_fields_0(&death_chamber_render_objects_model_124, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_221 = {
+#include "assets/stg25D/death_chamber_render_objects_object_221.inc"
+    death_chamber_render_objects_object_221_fields_0(&death_chamber_render_objects_model_128, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_222 = {
+#include "assets/stg25D/death_chamber_render_objects_object_222.inc"
+    death_chamber_render_objects_object_222_fields_0(&death_chamber_render_objects_model_128, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_223 = {
+#include "assets/stg25D/death_chamber_render_objects_object_223.inc"
+    death_chamber_render_objects_object_223_fields_0(&death_chamber_render_objects_model_129, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_224 = {
+#include "assets/stg25D/death_chamber_render_objects_object_224.inc"
+    death_chamber_render_objects_object_224_fields_0(&death_chamber_render_objects_model_129, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_225 = {
+#include "assets/stg25D/death_chamber_render_objects_object_225.inc"
+    death_chamber_render_objects_object_225_fields_0(&death_chamber_render_objects_model_130, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_226 = {
+#include "assets/stg25D/death_chamber_render_objects_object_226.inc"
+    death_chamber_render_objects_object_226_fields_0(&death_chamber_render_objects_model_130, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_227 = {
+#include "assets/stg25D/death_chamber_render_objects_object_227.inc"
+    death_chamber_render_objects_object_227_fields_0(&death_chamber_render_objects_model_130, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_228 = {
+#include "assets/stg25D/death_chamber_render_objects_object_228.inc"
+    death_chamber_render_objects_object_228_fields_0(&death_chamber_render_objects_model_131, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_229 = {
+#include "assets/stg25D/death_chamber_render_objects_object_229.inc"
+    death_chamber_render_objects_object_229_fields_0(&death_chamber_render_objects_model_131, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_230 = {
+#include "assets/stg25D/death_chamber_render_objects_object_230.inc"
+    death_chamber_render_objects_object_230_fields_0(&death_chamber_render_objects_model_131, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_231 = {
+#include "assets/stg25D/death_chamber_render_objects_object_231.inc"
+    death_chamber_render_objects_object_231_fields_0(&death_chamber_render_objects_model_132, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_232 = {
+#include "assets/stg25D/death_chamber_render_objects_object_232.inc"
+    death_chamber_render_objects_object_232_fields_0(&death_chamber_render_objects_model_132, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_233 = {
+#include "assets/stg25D/death_chamber_render_objects_object_233.inc"
+    death_chamber_render_objects_object_233_fields_0(&death_chamber_render_objects_model_132, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_234 = {
+#include "assets/stg25D/death_chamber_render_objects_object_234.inc"
+    death_chamber_render_objects_object_234_fields_0(&death_chamber_render_objects_model_98, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_235 = {
+#include "assets/stg25D/death_chamber_render_objects_object_235.inc"
+    death_chamber_render_objects_object_235_fields_0(&death_chamber_render_objects_model_98, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_236 = {
+#include "assets/stg25D/death_chamber_render_objects_object_236.inc"
+    death_chamber_render_objects_object_236_fields_0(&death_chamber_render_objects_model_98, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_237 = {
+#include "assets/stg25D/death_chamber_render_objects_object_237.inc"
+    death_chamber_render_objects_object_237_fields_0(&death_chamber_render_objects_model_99, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_238 = {
+#include "assets/stg25D/death_chamber_render_objects_object_238.inc"
+    death_chamber_render_objects_object_238_fields_0(&death_chamber_render_objects_model_99, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_239 = {
+#include "assets/stg25D/death_chamber_render_objects_object_239.inc"
+    death_chamber_render_objects_object_239_fields_0(&death_chamber_render_objects_model_99, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_240 = {
+#include "assets/stg25D/death_chamber_render_objects_object_240.inc"
+    death_chamber_render_objects_object_240_fields_0(&death_chamber_render_objects_model_100, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_241 = {
+#include "assets/stg25D/death_chamber_render_objects_object_241.inc"
+    death_chamber_render_objects_object_241_fields_0(&death_chamber_render_objects_model_100, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_242 = {
+#include "assets/stg25D/death_chamber_render_objects_object_242.inc"
+    death_chamber_render_objects_object_242_fields_0(&death_chamber_render_objects_model_100, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_243 = {
+#include "assets/stg25D/death_chamber_render_objects_object_243.inc"
+    death_chamber_render_objects_object_243_fields_0(&death_chamber_render_objects_model_105, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_244 = {
+#include "assets/stg25D/death_chamber_render_objects_object_244.inc"
+    death_chamber_render_objects_object_244_fields_0(&death_chamber_render_objects_model_106, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_245 = {
+#include "assets/stg25D/death_chamber_render_objects_object_245.inc"
+    death_chamber_render_objects_object_245_fields_0(&death_chamber_render_objects_model_106, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_246 = {
+#include "assets/stg25D/death_chamber_render_objects_object_246.inc"
+    death_chamber_render_objects_object_246_fields_0(&death_chamber_render_objects_model_108, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_247 = {
+#include "assets/stg25D/death_chamber_render_objects_object_247.inc"
+    death_chamber_render_objects_object_247_fields_0(&death_chamber_render_objects_model_109, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_248 = {
+#include "assets/stg25D/death_chamber_render_objects_object_248.inc"
+    death_chamber_render_objects_object_248_fields_0(&death_chamber_render_objects_model_110, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_249 = {
+#include "assets/stg25D/death_chamber_render_objects_object_249.inc"
+    death_chamber_render_objects_object_249_fields_0(&death_chamber_render_objects_model_113, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_250 = {
+#include "assets/stg25D/death_chamber_render_objects_object_250.inc"
+    death_chamber_render_objects_object_250_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_251 = {
+#include "assets/stg25D/death_chamber_render_objects_object_251.inc"
+    death_chamber_render_objects_object_251_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+NJS_OBJECT death_chamber_render_objects_object_252 = {
+#include "assets/stg25D/death_chamber_render_objects_object_252.inc"
+    death_chamber_render_objects_object_252_fields_0(&death_chamber_render_objects_model_121, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_244 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_244.inc"
+    death_chamber_render_objects_geometry_object_244_fields_0(&death_chamber_render_objects_geometry_model_150, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_245 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_245.inc"
+    death_chamber_render_objects_geometry_object_245_fields_0(&death_chamber_render_objects_geometry_model_1, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_246 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_246.inc"
+    death_chamber_render_objects_geometry_object_246_fields_0(&death_chamber_render_objects_geometry_model_110, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_247 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_247.inc"
+    death_chamber_render_objects_geometry_object_247_fields_0(&death_chamber_render_objects_geometry_model_3, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_248 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_248.inc"
+    death_chamber_render_objects_geometry_object_248_fields_0(&death_chamber_render_objects_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_249 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_249.inc"
+    death_chamber_render_objects_geometry_object_249_fields_0(&death_chamber_render_objects_geometry_model_9, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_250 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_250.inc"
+    death_chamber_render_objects_geometry_object_250_fields_0(&death_chamber_render_objects_geometry_model_34, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_251 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_251.inc"
+    death_chamber_render_objects_geometry_object_251_fields_0(&death_chamber_render_objects_geometry_model_35, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_252 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_252.inc"
+    death_chamber_render_objects_geometry_object_252_fields_0(&death_chamber_render_objects_geometry_model_36, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_253 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_253.inc"
+    death_chamber_render_objects_geometry_object_253_fields_0(&death_chamber_render_objects_geometry_model_159, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_254 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_254.inc"
+    death_chamber_render_objects_geometry_object_254_fields_0(&death_chamber_render_objects_geometry_model_184, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_255 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_255.inc"
+    death_chamber_render_objects_geometry_object_255_fields_0(&death_chamber_render_objects_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_256 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_256.inc"
+    death_chamber_render_objects_geometry_object_256_fields_0(&death_chamber_render_objects_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_257 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_257.inc"
+    death_chamber_render_objects_geometry_object_257_fields_0(&death_chamber_render_objects_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_258 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_258.inc"
+    death_chamber_render_objects_geometry_object_258_fields_0(&death_chamber_render_objects_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_259 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_259.inc"
+    death_chamber_render_objects_geometry_object_259_fields_0(&death_chamber_render_objects_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_260 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_260.inc"
+    death_chamber_render_objects_geometry_object_260_fields_0(&death_chamber_render_objects_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_261 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_261.inc"
+    death_chamber_render_objects_geometry_object_261_fields_0(&death_chamber_render_objects_geometry_model_18, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_262 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_262.inc"
+    death_chamber_render_objects_geometry_object_262_fields_0(&death_chamber_render_objects_geometry_model_19, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_263 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_263.inc"
+    death_chamber_render_objects_geometry_object_263_fields_0(&death_chamber_render_objects_geometry_model_19, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_264 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_264.inc"
+    death_chamber_render_objects_geometry_object_264_fields_0(&death_chamber_render_objects_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_265 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_265.inc"
+    death_chamber_render_objects_geometry_object_265_fields_0(&death_chamber_render_objects_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_266 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_266.inc"
+    death_chamber_render_objects_geometry_object_266_fields_0(&death_chamber_render_objects_geometry_model_20, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_267 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_267.inc"
+    death_chamber_render_objects_geometry_object_267_fields_0(&death_chamber_render_objects_geometry_model_54, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_268 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_268.inc"
+    death_chamber_render_objects_geometry_object_268_fields_0(&death_chamber_render_objects_geometry_model_55, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_269 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_269.inc"
+    death_chamber_render_objects_geometry_object_269_fields_0(&death_chamber_render_objects_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_270 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_270.inc"
+    death_chamber_render_objects_geometry_object_270_fields_0(&death_chamber_render_objects_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_271 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_271.inc"
+    death_chamber_render_objects_geometry_object_271_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_272 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_272.inc"
+    death_chamber_render_objects_geometry_object_272_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_273 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_273.inc"
+    death_chamber_render_objects_geometry_object_273_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_274 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_274.inc"
+    death_chamber_render_objects_geometry_object_274_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_275 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_275.inc"
+    death_chamber_render_objects_geometry_object_275_fields_0(&death_chamber_render_objects_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_276 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_276.inc"
+    death_chamber_render_objects_geometry_object_276_fields_0(&death_chamber_render_objects_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_277 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_277.inc"
+    death_chamber_render_objects_geometry_object_277_fields_0(&death_chamber_render_objects_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_278 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_278.inc"
+    death_chamber_render_objects_geometry_object_278_fields_0(&death_chamber_render_objects_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_279 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_279.inc"
+    death_chamber_render_objects_geometry_object_279_fields_0(&death_chamber_render_objects_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_280 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_280.inc"
+    death_chamber_render_objects_geometry_object_280_fields_0(&death_chamber_render_objects_geometry_model_59, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_281 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_281.inc"
+    death_chamber_render_objects_geometry_object_281_fields_0(&death_chamber_render_objects_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_282 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_282.inc"
+    death_chamber_render_objects_geometry_object_282_fields_0(&death_chamber_render_objects_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_283 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_283.inc"
+    death_chamber_render_objects_geometry_object_283_fields_0(&death_chamber_render_objects_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_284 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_284.inc"
+    death_chamber_render_objects_geometry_object_284_fields_0(&death_chamber_render_objects_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_285 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_285.inc"
+    death_chamber_render_objects_geometry_object_285_fields_0(&death_chamber_render_objects_geometry_model_197, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_286 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_286.inc"
+    death_chamber_render_objects_geometry_object_286_fields_0(&death_chamber_render_objects_geometry_model_198, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_287 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_287.inc"
+    death_chamber_render_objects_geometry_object_287_fields_0(&death_chamber_render_objects_geometry_model_199, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_288 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_288.inc"
+    death_chamber_render_objects_geometry_object_288_fields_0(&death_chamber_render_objects_geometry_model_27, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_289 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_289.inc"
+    death_chamber_render_objects_geometry_object_289_fields_0(&death_chamber_render_objects_geometry_model_28, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_290 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_290.inc"
+    death_chamber_render_objects_geometry_object_290_fields_0(&death_chamber_render_objects_geometry_model_29, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_291 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_291.inc"
+    death_chamber_render_objects_geometry_object_291_fields_0(&death_chamber_render_objects_geometry_model_32, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_292 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_292.inc"
+    death_chamber_render_objects_geometry_object_292_fields_0(&death_chamber_render_objects_geometry_model_33, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_293 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_293.inc"
+    death_chamber_render_objects_geometry_object_293_fields_0(&death_chamber_render_objects_geometry_model_41, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_294 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_294.inc"
+    death_chamber_render_objects_geometry_object_294_fields_0(&death_chamber_render_objects_geometry_model_164, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_295 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_295.inc"
+    death_chamber_render_objects_geometry_object_295_fields_0(&death_chamber_render_objects_geometry_model_165, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_296 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_296.inc"
+    death_chamber_render_objects_geometry_object_296_fields_0(&death_chamber_render_objects_geometry_model_166, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_297 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_297.inc"
+    death_chamber_render_objects_geometry_object_297_fields_0(&death_chamber_render_objects_geometry_model_167, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_298 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_298.inc"
+    death_chamber_render_objects_geometry_object_298_fields_0(&death_chamber_render_objects_geometry_model_233, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_299 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_299.inc"
+    death_chamber_render_objects_geometry_object_299_fields_0(&death_chamber_render_objects_geometry_model_234, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_300 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_300.inc"
+    death_chamber_render_objects_geometry_object_300_fields_0(&death_chamber_render_objects_geometry_model_235, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_301 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_301.inc"
+    death_chamber_render_objects_geometry_object_301_fields_0(&death_chamber_render_objects_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_302 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_302.inc"
+    death_chamber_render_objects_geometry_object_302_fields_0(&death_chamber_render_objects_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_303 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_303.inc"
+    death_chamber_render_objects_geometry_object_303_fields_0(&death_chamber_render_objects_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_304 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_304.inc"
+    death_chamber_render_objects_geometry_object_304_fields_0(&death_chamber_render_objects_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_305 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_305.inc"
+    death_chamber_render_objects_geometry_object_305_fields_0(&death_chamber_render_objects_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_306 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_306.inc"
+    death_chamber_render_objects_geometry_object_306_fields_0(&death_chamber_render_objects_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_307 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_307.inc"
+    death_chamber_render_objects_geometry_object_307_fields_0(&death_chamber_render_objects_geometry_model_44, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_308 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_308.inc"
+    death_chamber_render_objects_geometry_object_308_fields_0(&death_chamber_render_objects_geometry_model_45, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_309 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_309.inc"
+    death_chamber_render_objects_geometry_object_309_fields_0(&death_chamber_render_objects_geometry_model_45, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_310 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_310.inc"
+    death_chamber_render_objects_geometry_object_310_fields_0(&death_chamber_render_objects_geometry_model_45, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_311 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_311.inc"
+    death_chamber_render_objects_geometry_object_311_fields_0(&death_chamber_render_objects_geometry_model_47, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_312 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_312.inc"
+    death_chamber_render_objects_geometry_object_312_fields_0(&death_chamber_render_objects_geometry_model_47, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_313 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_313.inc"
+    death_chamber_render_objects_geometry_object_313_fields_0(&death_chamber_render_objects_geometry_model_47, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_314 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_314.inc"
+    death_chamber_render_objects_geometry_object_314_fields_0(&death_chamber_render_objects_geometry_model_49, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_315 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_315.inc"
+    death_chamber_render_objects_geometry_object_315_fields_0(&death_chamber_render_objects_geometry_model_52, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_316 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_316.inc"
+    death_chamber_render_objects_geometry_object_316_fields_0(&death_chamber_render_objects_geometry_model_53, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_317 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_317.inc"
+    death_chamber_render_objects_geometry_object_317_fields_0(&death_chamber_render_objects_geometry_model_56, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_318 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_318.inc"
+    death_chamber_render_objects_geometry_object_318_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_319 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_319.inc"
+    death_chamber_render_objects_geometry_object_319_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_320 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_320.inc"
+    death_chamber_render_objects_geometry_object_320_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_321 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_321.inc"
+    death_chamber_render_objects_geometry_object_321_fields_0(&death_chamber_render_objects_geometry_model_57, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_322 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_322.inc"
+    death_chamber_render_objects_geometry_object_322_fields_0(&death_chamber_render_objects_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_323 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_323.inc"
+    death_chamber_render_objects_geometry_object_323_fields_0(&death_chamber_render_objects_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_324 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_324.inc"
+    death_chamber_render_objects_geometry_object_324_fields_0(&death_chamber_render_objects_geometry_model_58, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_325 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_325.inc"
+    death_chamber_render_objects_geometry_object_325_fields_0(&death_chamber_render_objects_geometry_model_60, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_326 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_326.inc"
+    death_chamber_render_objects_geometry_object_326_fields_0(&death_chamber_render_objects_geometry_model_61, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_327 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_327.inc"
+    death_chamber_render_objects_geometry_object_327_fields_0(&death_chamber_render_objects_geometry_model_72, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_328 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_328.inc"
+    death_chamber_render_objects_geometry_object_328_fields_0(&death_chamber_render_objects_geometry_model_77, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_329 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_329.inc"
+    death_chamber_render_objects_geometry_object_329_fields_0(&death_chamber_render_objects_geometry_model_77, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_330 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_330.inc"
+    death_chamber_render_objects_geometry_object_330_fields_0(&death_chamber_render_objects_geometry_model_77, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_331 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_331.inc"
+    death_chamber_render_objects_geometry_object_331_fields_0(&death_chamber_render_objects_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_332 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_332.inc"
+    death_chamber_render_objects_geometry_object_332_fields_0(&death_chamber_render_objects_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_333 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_333.inc"
+    death_chamber_render_objects_geometry_object_333_fields_0(&death_chamber_render_objects_geometry_model_84, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_334 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_334.inc"
+    death_chamber_render_objects_geometry_object_334_fields_0(&death_chamber_render_objects_geometry_model_110, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_335 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_335.inc"
+    death_chamber_render_objects_geometry_object_335_fields_0(&death_chamber_render_objects_geometry_model_134, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_336 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_336.inc"
+    death_chamber_render_objects_geometry_object_336_fields_0(&death_chamber_render_objects_geometry_model_134, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_337 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_337.inc"
+    death_chamber_render_objects_geometry_object_337_fields_0(&death_chamber_render_objects_geometry_model_136, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_338 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_338.inc"
+    death_chamber_render_objects_geometry_object_338_fields_0(&death_chamber_render_objects_geometry_model_136, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_339 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_339.inc"
+    death_chamber_render_objects_geometry_object_339_fields_0(&death_chamber_render_objects_geometry_model_136, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_340 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_340.inc"
+    death_chamber_render_objects_geometry_object_340_fields_0(&death_chamber_render_objects_geometry_model_155, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_341 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_341.inc"
+    death_chamber_render_objects_geometry_object_341_fields_0(&death_chamber_render_objects_geometry_model_156, NULL, NULL)
+};
+
+GJS_OBJECT death_chamber_render_objects_geometry_object_342 = {
+#include "assets/stg25D/death_chamber_render_objects_geometry_object_342.inc"
+    death_chamber_render_objects_geometry_object_342_fields_0(&death_chamber_render_objects_geometry_model_159, NULL, NULL)
+};

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bombfire_model_unsigned_words!.data:0x2b374",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_model_unsigned_words"
+    },
+    {
+      "symbol": "shared_bombfire_blend_end_color!.data:0x2b378",
+      "format": "asset:u32:2",
+      "name": "ASSET_shared_bombfire_blend_end_color"
+    }
+  ]
+}

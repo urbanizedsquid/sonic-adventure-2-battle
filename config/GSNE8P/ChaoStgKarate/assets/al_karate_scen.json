@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "KarateCommonEffectArchiveName!.data:0xad8",
+      "format": "asset:u8:14",
+      "name": "ASSET_KarateCommonEffectArchiveName"
+    },
+    {
+      "symbol": "KarateSceneLights!.data:0xa68",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:3",
+      "name": "ASSET_KarateSceneLights"
+    }
+  ]
+}

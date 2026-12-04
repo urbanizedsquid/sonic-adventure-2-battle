@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_01!.data:0x91d28",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_02_01!.data:0x925dc",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_02_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_02_02!.data:0x9327c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_02_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_colors_01_01!.data:0x91ca8",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_final_rush_bobbing_variant_models_colors_01_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_colors_01_03!.data:0x92950",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_final_rush_bobbing_variant_models_colors_01_03"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_01!.data:0x91d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_03!.data:0x92a20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_03"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_01_01!.data:0x925d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_01_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_01_02!.data:0x93274",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_01_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_02!.data:0x92584",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_03!.data:0x929d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_03"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_mesh_materials_04!.data:0x93224",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_final_rush_bobbing_variant_models_mesh_materials_04"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_positions_01!.data:0x91c48",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_bobbing_variant_models_positions_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_positions_03!.data:0x928f0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_final_rush_bobbing_variant_models_positions_03"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_uvs_02_01!.data:0x91cc8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_final_rush_bobbing_variant_models_uvs_02_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_uvs_02_03!.data:0x92970",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_final_rush_bobbing_variant_models_uvs_02_03"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_colors_01_02!.data:0x921fc",
+      "format": "asset:Uint32:84",
+      "name": "ASSET_final_rush_bobbing_variant_models_colors_01_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_colors_01_04!.data:0x92e9c",
+      "format": "asset:Uint32:84",
+      "name": "ASSET_final_rush_bobbing_variant_models_colors_01_04"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_01_01!.data:0x92700",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_01_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_01_02!.data:0x933a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_01_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_02!.data:0x92600",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_02_01!.data:0x927c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_02_01"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_02_02!.data:0x93460",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_02_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_display_list_04!.data:0x932a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_final_rush_bobbing_variant_models_display_list_04"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_positions_02!.data:0x91e0c",
+      "format": "asset:NJS_POINT3:84",
+      "name": "ASSET_final_rush_bobbing_variant_models_positions_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_positions_04!.data:0x92aac",
+      "format": "asset:NJS_POINT3:84",
+      "name": "ASSET_final_rush_bobbing_variant_models_positions_04"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_uvs_02_02!.data:0x9234c",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_final_rush_bobbing_variant_models_uvs_02_02"
+    },
+    {
+      "symbol": "final_rush_bobbing_variant_models_uvs_02_04!.data:0x92fec",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_final_rush_bobbing_variant_models_uvs_02_04"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_bounded_golem_child_01_child_chunk_object_model_vertex_stream!.data:0x101bd4",
+      "format": "asset:Fields_R_u32_u16_u16_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_golem_child_spawn_transforms_vertex_streams"
+    },
+    {
+      "symbol": "mad_space_bounded_golem_child_01_child_chunk_object_model_polygon_stream!.data:0x101af0",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_golem_child_spawn_transforms_vertex_streams_polygon"
+    }
+  ]
+}

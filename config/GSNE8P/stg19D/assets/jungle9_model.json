@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_jungle9_model_collision_shapes!.data:0x1687c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_sonic_shadow_jungle9_model_collision_shapes"
+    },
+    {
+      "symbol": "sonic_shadow_jungle9_model_vectors!.data:0x168b0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_sonic_shadow_jungle9_model_vectors"
+    }
+  ]
+}

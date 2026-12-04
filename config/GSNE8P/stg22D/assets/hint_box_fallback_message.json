@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "hintBoxMessageCount!.data:0xd4718",
+      "format": "asset:s32",
+      "name": "ASSET_hintBoxMessageCount"
+    }
+  ]
+}

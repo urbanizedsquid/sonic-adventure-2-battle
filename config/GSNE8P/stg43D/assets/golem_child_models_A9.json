@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "stg43_golem_child_model_bank_cnk_normal_stream52_payload_01!.data:0xd7d78",
+      "format": "asset:CnkNormalStream52",
+      "name": "ASSET_stg43_golem_child_model_bank_cnk_normal_stream52_payload_01"
+    },
+    {
+      "symbol": "cosmic_wall_golem_child_models_chunk_models_8_polygon_stream!.data:0xd82b4",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_lbl_43_data_D82B4"
+    },
+    {
+      "symbol": "stg43_golem_child_model_bank_cnk_normal_stream39_payload_02!.data:0xd8514",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_stg43_golem_child_model_bank_cnk_normal_stream39_payload_02"
+    }
+  ]
+}

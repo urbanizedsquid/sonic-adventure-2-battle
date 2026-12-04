@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1ModelMotionFloatValues!.rodata:0xc8",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1ModelMotionFloatValues"
+    }
+  ]
+}

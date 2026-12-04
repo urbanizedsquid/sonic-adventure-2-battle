@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ItemGrowthTaskName!.data:0x71dc0",
+      "format": "asset:u8:11",
+      "name": "ASSET_ItemGrowthTaskName"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_sikake_25_chunk_model_polygons!.data:0xdb604",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_egg_quarters_sikake_25_chunk_model_polygons"
+    },
+    {
+      "symbol": "egg_quarters_sikake_25_chunk_model_vertices!.data:0xdba3c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_egg_quarters_sikake_25_chunk_model_vertices"
+    }
+  ]
+}

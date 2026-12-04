@@ -1,0 +1,86 @@
+#if defined(INTERACTION_MODEL_MESHES_IRON_GATE_SCOPED_BINDINGS)
+#define hidden_base_interaction_mesh_bank_1_01_display_list hidden_base_interaction_mesh_bank_1_01_display_list_2
+#define hidden_base_interaction_mesh_bank_1_02_display_list hidden_base_interaction_mesh_bank_1_02_display_list_2
+#define hidden_base_interaction_mesh_bank_1_03_display_list hidden_base_interaction_mesh_bank_1_03_display_list_2
+#define hidden_base_interaction_mesh_bank_1_04_display_list hidden_base_interaction_mesh_bank_1_04_display_list_2
+#define hidden_base_interaction_mesh_bank_1_05_display_list hidden_base_interaction_mesh_bank_1_05_display_list_2
+
+#define hidden_base_interaction_model_meshes_ninja_materials_bank hidden_base_interaction_model_meshes_ninja_materials_bank_2
+#define hidden_base_interaction_model_meshes_signed_halfwords_bank hidden_base_interaction_model_meshes_signed_halfwords_bank_2
+
+#define hidden_base_interaction_model_meshes_points_bank hidden_base_interaction_model_meshes_points_bank_2
+#define hidden_base_interaction_model_meshes_vectors_bank hidden_base_interaction_model_meshes_vectors_bank_2
+#define hidden_base_interaction_model_meshes_models_bank iron_gate_interaction_data
+#endif
+
+#include "assets/stg03D/stage_interaction.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+
+extern GJS_ARRAY shared_vertex_models_vertex_arrays_bank[4];
+extern GJS_MATERIAL shared_vertex_models_ginja_materials_bank_1[10];
+extern GJS_MATERIAL shared_vertex_models_ginja_materials_bank_2[1];
+extern GJS_MATERIAL shared_vertex_models_ginja_materials_bank_3[1];
+extern GJS_MATERIAL shared_vertex_models_ginja_materials_bank_4[2];
+extern GJS_MATERIAL shared_vertex_models_ginja_materials_bank_5[1];
+
+Uint8 hidden_base_interaction_mesh_bank_1_01_display_list[224] __attribute__((aligned(32))) = {
+ASSET_shared_interaction_models_bytes_bank_1
+};
+
+Uint8 hidden_base_interaction_mesh_bank_1_02_display_list[448] __attribute__((aligned(32))) = {
+ASSET_shared_interaction_models_bytes_bank_2
+};
+
+Uint8 hidden_base_interaction_mesh_bank_1_03_display_list[160] __attribute__((aligned(32))) = {
+ASSET_shared_interaction_models_bytes_bank_3
+};
+
+Uint8 hidden_base_interaction_mesh_bank_1_04_display_list[320] __attribute__((aligned(32))) = {
+ASSET_shared_interaction_models_bytes_bank_4
+};
+
+Uint8 hidden_base_interaction_mesh_bank_1_05_display_list[96] __attribute__((aligned(32))) = {
+ASSET_shared_interaction_models_bytes_bank_5
+};
+
+GJS_MESHSET hidden_base_interaction_model_meshes_mesh_sets_bank_1[5] = {
+#include "assets/stg23D/hidden_base_interaction_model_meshes_mesh_sets_bank_1.inc"
+    { hidden_base_interaction_model_meshes_mesh_sets_bank_1_fields_0(shared_vertex_models_ginja_materials_bank_1, hidden_base_interaction_mesh_bank_1_01_display_list) },
+    { hidden_base_interaction_model_meshes_mesh_sets_bank_1_fields_1(shared_vertex_models_ginja_materials_bank_2, hidden_base_interaction_mesh_bank_1_02_display_list) },
+    { hidden_base_interaction_model_meshes_mesh_sets_bank_1_fields_2(shared_vertex_models_ginja_materials_bank_3, hidden_base_interaction_mesh_bank_1_03_display_list) },
+    { hidden_base_interaction_model_meshes_mesh_sets_bank_1_fields_3(shared_vertex_models_ginja_materials_bank_4, hidden_base_interaction_mesh_bank_1_04_display_list) },
+    { hidden_base_interaction_model_meshes_mesh_sets_bank_1_fields_4(shared_vertex_models_ginja_materials_bank_5, hidden_base_interaction_mesh_bank_1_05_display_list) },
+};
+
+GJS_MODEL InteractionGCModel = {
+#include "assets/stg23D/InteractionGCModel.inc"
+    InteractionGCModel_fields_0(shared_vertex_models_vertex_arrays_bank, NULL, hidden_base_interaction_model_meshes_mesh_sets_bank_1, NULL)
+};
+
+NJS_MATERIAL hidden_base_interaction_model_meshes_ninja_materials_bank[1] = {
+ASSET_shared_interaction_models_ninja_materials_bank
+};
+
+Sint16 hidden_base_interaction_model_meshes_signed_halfwords_bank[136] = {
+ASSET_shared_interaction_models_signed_halfwords_bank
+};
+
+NJS_MESHSET_GC24 hidden_base_interaction_model_meshes_mesh_sets_bank_2[1] = {
+#include "assets/stg23D/hidden_base_interaction_model_meshes_mesh_sets_bank_2.inc"
+    { hidden_base_interaction_model_meshes_mesh_sets_bank_2_fields_0(hidden_base_interaction_model_meshes_signed_halfwords_bank, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 hidden_base_interaction_model_meshes_points_bank[56] = {
+ASSET_shared_interaction_models_points_bank
+};
+
+NJS_VECTOR hidden_base_interaction_model_meshes_vectors_bank[56] = {
+ASSET_shared_interaction_models_vectors_bank
+};
+
+NJS_MODEL hidden_base_interaction_model_meshes_models_bank = {
+#include "assets/stg23D/hidden_base_interaction_model_meshes_models_bank.inc"
+    hidden_base_interaction_model_meshes_models_bank_fields_0(hidden_base_interaction_model_meshes_points_bank, hidden_base_interaction_model_meshes_vectors_bank, (NJS_MESHSET*)&hidden_base_interaction_model_meshes_mesh_sets_bank_2, hidden_base_interaction_model_meshes_ninja_materials_bank)
+};

@@ -1,0 +1,93 @@
+#include "assets/stg13D/model_resources.inc"
+
+#include "src/OBJECT/shared/assets/scene/models/ginja_models.inc"
+#include <OBJECT/chunk_geometry.h>
+#include <samt/ninja/gjmodel.h>
+
+extern GJS_MODEL family_01_root_ginja_model;
+extern GJS_OBJECT family_01_child_object;
+extern char green_forest_sikake_02_128_texture_name[];
+extern char green_forest_sikake_03_64_texture_name[];
+extern NJS_TEXNAME city_escape_model_resources_texture_names[2];
+
+GJS_OBJECT family_object_01 = {
+#include "assets/stg13D/f/amily_object_01.inc"
+    amily_object_01_fields_0(&family_01_root_ginja_model, &family_01_child_object)
+};
+
+NJS_TEXNAME city_escape_model_resources_texture_names[2] = {
+#include "assets/stg13D/city_escape_model_resources_texture_names.inc"
+    { city_escape_model_resources_texture_names_fields_0(green_forest_sikake_02_128_texture_name) },
+    { city_escape_model_resources_texture_names_fields_1(green_forest_sikake_03_64_texture_name) },
+};
+
+NJS_TEXLIST family_texture_list_02 = {
+#include "assets/stg13D/family_texture_list_02.inc"
+    family_texture_list_02_fields_0(city_escape_model_resources_texture_names)
+};
+
+NJS_MATERIAL city_escape_model_resources_materials[1] = {
+ASSET_city_escape_model_resources_materials
+};
+
+
+/* The animated launcher body uses the Weapons Bed model and motions. */
+#define weapons_bed_model_resources_materials city_escape_model_resources_materials
+#define weapons_bed_f004_basic_model_and_motions_model_meshes_1_indices city_escape_launcher_model_and_motions_resource_payload_1
+#define weapons_bed_f004_basic_model_and_motions_model_meshes city_escape_launcher_model_and_motions_resource_payload_2
+#define weapons_bed_f004_basic_model_and_motions_points city_escape_launcher_model_and_motions_resource_payload_3
+#define weapons_bed_f004_basic_model_and_motions_vectors city_escape_launcher_model_and_motions_resource_payload_4
+#define weapons_bed_f004_basic_model_and_motions_model city_escape_launcher_model_and_motions_resource_payload_5
+#define weapons_bed_f004_basic_model_and_motions_float_keys_1 city_escape_launcher_model_and_motions_resource_payload_6
+#define weapons_bed_f004_basic_model_and_motions_angle_keys_1 city_escape_launcher_model_and_motions_resource_payload_7
+#define weapons_bed_f004_basic_model_and_motions_float_keys_2 city_escape_launcher_model_and_motions_resource_payload_8
+#define weapons_bed_f004_basic_model_and_motions_angle_keys_2 city_escape_launcher_model_and_motions_resource_payload_9
+#define weapons_bed_f004_basic_model_and_motions_float_keys_3 city_escape_launcher_model_and_motions_resource_payload_10
+#define weapons_bed_f004_basic_model_and_motions_angle_keys_3 city_escape_launcher_model_and_motions_resource_payload_11
+#define weapons_bed_f004_basic_model_and_motions_float_keys_4 city_escape_launcher_model_and_motions_resource_payload_12
+#define weapons_bed_f004_basic_model_and_motions_angle_keys_4 city_escape_launcher_model_and_motions_resource_payload_13
+#define weapons_bed_f004_basic_model_and_motions_float_keys_5 city_escape_launcher_model_and_motions_resource_payload_14
+#define weapons_bed_f004_basic_model_and_motions_angle_keys_5 city_escape_launcher_model_and_motions_resource_payload_15
+#define weapons_bed_f004_basic_model_and_motions_motion_tracks_1 city_escape_launcher_model_and_motions_resource_payload_16
+#define weapons_bed_f004_basic_model_and_motions_float_keys_6 city_escape_launcher_model_and_motions_resource_payload_17
+#define weapons_bed_f004_basic_model_and_motions_float_keys_7 city_escape_launcher_model_and_motions_resource_payload_18
+#define weapons_bed_f004_basic_model_and_motions_motion_tracks_2 city_escape_launcher_model_and_motions_resource_payload_19
+#include "src/OBJECT/shared/assets/weapons_bed/motion/weapons_bed_launcher_model_and_motions.inc"
+
+#include "assets/stg13D/f004_transform_settings.inc"
+
+#include <common/trajectory_launcher_types.h>
+
+NJS_POINT3 family_points_01 = {
+ASSET_family_points_01
+};
+NJS_POINT3 family_points_02 = {
+ASSET_family_points_02
+};
+
+#include "assets/stg13D/f004_transform_settings_part_02.inc"
+
+
+extern NJS_TEXLIST RocketThrustTextureList;
+#include <MAIN/particle_textures_api.h>
+
+NJS_VECTOR family_vectors = {
+ASSET_family_vectors
+};
+f32 trajectory_launcher_drift_particle_velocity_jitter =
+ASSET_trajectory_launcher_drift_particle_velocity_jitter
+;
+f32 trajectory_launcher_drift_particle_floor_y_offset =
+ASSET_trajectory_launcher_drift_particle_floor_y_offset
+;
+f32 trajectory_launcher_drift_particle_base_size =
+ASSET_trajectory_launcher_drift_particle_base_size
+;
+f32 trajectory_launcher_drift_particle_size_variation =
+ASSET_trajectory_launcher_drift_particle_size_variation
+;
+
+NJS_TEXLIST *city_escape_launcher_runtime_settings_texture_lists[5] = {
+#include "assets/stg13D/city_escape_launcher_runtime_settings_texture_lists.inc"
+    city_escape_launcher_runtime_settings_texture_lists_fields_0(&family_texture_list_01, &family_texture_list_02, &RocketThrustTextureList, &al_fast_animated_particle_textures),
+};

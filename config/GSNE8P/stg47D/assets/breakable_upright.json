@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ShortPyramid2pBreakableUprightSignedWord!.data:0x5ab68",
+      "format": "asset:s32",
+      "name": "ASSET_ShortPyramid2pBreakableUprightSignedWord"
+    },
+    {
+      "symbol": "UprightCollisionInfo!.data:0x5ab38",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_UprightCollisionInfo"
+    }
+  ]
+}

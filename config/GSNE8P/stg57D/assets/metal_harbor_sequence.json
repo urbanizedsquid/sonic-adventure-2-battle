@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_metal_harbor_sequence_stage57_camera_key_values_01!.data:0x131c8",
+      "format": "asset:Fields_R_s32_f32_f32_u32_u32_R_f32_f32_f32_E_R_f32_f32_f32_E_E:4",
+      "name": "ASSET_metal_harbor_2p_metal_harbor_sequence_stage57_camera_key_values_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_metal_harbor_sequence_stage57_camera_key_values_02!.data:0x13278",
+      "format": "asset:Fields_R_s32_f32_f32_u32_u32_R_f32_f32_f32_E_R_f32_f32_f32_E_E:1",
+      "name": "ASSET_metal_harbor_2p_metal_harbor_sequence_stage57_camera_key_values_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_metal_harbor_sequence_angles!.data:0x131c0",
+      "format": "asset:s32",
+      "name": "ASSET_metal_harbor_2p_metal_harbor_sequence_angles"
+    },
+    {
+      "symbol": "metal_harbor_2p_rocket_orbit_camera_target_rise_rate!.data:0x131c4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_57_data_131C4"
+    },
+    {
+      "symbol": "metal_harbor_2p_rocket_keyed_camera_player_sample_height_offset!.data:0x132a4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_57_data_132A4"
+    },
+    {
+      "symbol": "metal_harbor_2p_rocket_exhaust_particle_floor_minimum_y!.data:0x132a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_57_data_132A8"
+    },
+    {
+      "symbol": "metal_harbor_2p_metal_harbor_sequence_vectors_01!.data:0x131a8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_metal_harbor_2p_metal_harbor_sequence_vectors_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_metal_harbor_sequence_vectors_02!.data:0x131b4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_metal_harbor_2p_metal_harbor_sequence_vectors_02"
+    }
+  ]
+}

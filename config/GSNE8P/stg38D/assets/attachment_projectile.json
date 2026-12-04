@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesAttachmentProjectileCollisionShapes!.data:0xdd770",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_CannonsCoreKnucklesAttachmentProjectileCollisionShapes"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesAttachmentProjectileModel_01_polygon_commands!.data:0xdca34",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_CannonsCoreKnucklesAttachmentProjectileModel_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_chunk_model_trio_vertex_commands_01!.data:0xdcb60",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_cannons_core_knuckles_enemy_chunk_model_trio_vertex_commands_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesAttachmentProjectileModel_02_polygon_commands!.data:0xdcc74",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_CannonsCoreKnucklesAttachmentProjectileModel_02_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_chunk_model_trio_vertex_commands_02!.data:0xdcebc",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_knuckles_enemy_chunk_model_trio_vertex_commands_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesAttachmentProjectileModel_03_polygon_commands!.data:0xdd1e0",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_CannonsCoreKnucklesAttachmentProjectileModel_03_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_enemy_chunk_model_trio_vertex_commands_03!.data:0xdd4ac",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_cannons_core_knuckles_enemy_chunk_model_trio_vertex_commands_03"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_torch_float_values_1!.rodata:0x3a0",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_torch_float_values_1"
+    },
+    {
+      "symbol": "shared_torch_float_values_2!.rodata:0x3a4",
+      "format": "asset:float:1",
+      "name": "ASSET_shared_torch_float_values_2"
+    }
+  ]
+}

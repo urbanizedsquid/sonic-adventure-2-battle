@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpace2pDashPadDepthLimit!.rodata:0x820",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpace2pDashPadDepthLimit"
+    },
+    {
+      "symbol": "MadSpace2pSceneFloatConstant_01!.rodata:0x830",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpace2pSceneFloatConstant_01"
+    },
+    {
+      "symbol": "MadSpace2pSceneFloatConstant_02!.rodata:0x834",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpace2pSceneFloatConstant_02"
+    },
+    {
+      "symbol": "MadSpace2pSceneVectors!.rodata:0x824",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_MadSpace2pSceneVectors"
+    },
+    {
+      "symbol": "MadSpace2pSceneFloatValues_17!.rodata:0x838",
+      "format": "asset:float:2",
+      "name": "ASSET_MadSpace2pSceneFloatValues_17"
+    }
+  ]
+}

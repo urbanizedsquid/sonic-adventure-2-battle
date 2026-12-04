@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentAxisMap!.data:0x75b28",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_debrisFragmentAxisMap"
+    },
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0x75b20",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0x75b1c",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0x75b24",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    },
+    {
+      "symbol": "shared_bombfire_blend_end_color!.data:0x75b10",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_blend_end_color"
+    },
+    {
+      "symbol": "shared_bombfire_model_unsigned_words!.data:0x75b0c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_bombfire_model_unsigned_words"
+    },
+    {
+      "symbol": "white_jungle_bombfire_model_signed_halfwords!.data:0x75700",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_white_jungle_bombfire_model_signed_halfwords"
+    },
+    {
+      "symbol": "white_jungle_bombfire_model_vertex_list!.data:0x757e8",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_white_jungle_bombfire_model_vertex_list"
+    }
+  ]
+}

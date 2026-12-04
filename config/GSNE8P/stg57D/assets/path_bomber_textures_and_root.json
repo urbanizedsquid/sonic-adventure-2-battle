@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_path_bomber_textures_and_root_model_polygon_commands!.data:0x1952ac",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_metal_harbor_2p_path_bomber_textures_and_root_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_path_bomber_textures_and_root_vertex_commands!.data:0x1956a4",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_metal_harbor_2p_path_bomber_textures_and_root_vertex_commands"
+    }
+  ]
+}

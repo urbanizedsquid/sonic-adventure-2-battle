@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_1_components!.data:0x78070",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_2_components!.data:0x781c0",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_3_components!.data:0x78230",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_1_1_materials!.data:0x782e8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_1_1_display_list!.data:0x78340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_2_1_materials!.data:0x783b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_2_1_display_list!.data:0x78400",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_1_components!.data:0x784ac",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_2_components!.data:0x785fc",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_3_components!.data:0x7866c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_3_1_materials!.data:0x78724",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_3_1_display_list!.data:0x78780",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_4_1_materials!.data:0x787f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_4_1_display_list!.data:0x78840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_1_components!.data:0x788f0",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_2_components!.data:0x78a40",
+      "format": "asset:Uint32:28",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_3_components!.data:0x78ab0",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_5_1_materials!.data:0x78b68",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_5_1_display_list!.data:0x78bc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_6_1_materials!.data:0x78c30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_wall_paint_models_geometry_meshes_6_1_display_list!.data:0x78c80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_wall_paint_models_geometry_meshes_6_1_display_list"
+    }
+  ]
+}

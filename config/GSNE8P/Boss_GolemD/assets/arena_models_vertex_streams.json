@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_arena_models_vertex_arrays_1_components!.data:0xbec08",
+      "format": "asset:NJS_POINT3:138",
+      "name": "ASSET_egg_golem_arena_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_golem_arena_models_vertex_arrays_2_components!.data:0xbf280",
+      "format": "asset:Uint32:138",
+      "name": "ASSET_egg_golem_arena_models_vertex_arrays_2_components"
+    }
+  ]
+}

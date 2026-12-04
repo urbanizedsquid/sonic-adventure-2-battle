@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "bounded_golem_child_01_chunk_polygon_list!.data:0x101d08",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_golem_child_spawn_transforms_polygon_streams"
+    },
+    {
+      "symbol": "bounded_golem_child_01_chunk_model_vertices!.data:0x101f34",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_golem_child_spawn_transforms_polygon_streams_vertex"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_platform_model_and_object_1_model_meshes_1_indices!.data:0x5d51c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_iron_gate_platform_model_and_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_2_model_meshes_1_indices!.data:0x5d614",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_iron_gate_platform_model_and_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_3_model_meshes_1_indices!.data:0x5d70c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_iron_gate_platform_model_and_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_materials_1!.data:0x5d508",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_platform_model_and_object_materials_1"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_materials_2!.data:0x5d600",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_platform_model_and_object_materials_2"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_materials_3!.data:0x5d6f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_iron_gate_platform_model_and_object_materials_3"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_points_1!.data:0x5d540",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_iron_gate_platform_model_and_object_points_1"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_points_2!.data:0x5d638",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_iron_gate_platform_model_and_object_points_2"
+    },
+    {
+      "symbol": "iron_gate_platform_model_and_object_points_3!.data:0x5d730",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_iron_gate_platform_model_and_object_points_3"
+    }
+  ]
+}

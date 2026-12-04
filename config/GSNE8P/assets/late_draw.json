@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "late_draw_eptaskexec_text!.rodata:0x80174350",
+      "format": "asset:u8:11",
+      "name": "ASSET_late_draw_eptaskexec_text"
+    },
+    {
+      "symbol": "landShadowSelectionTopMargin!.sdata:0x803ad404",
+      "format": "asset:f32",
+      "name": "ASSET_landShadowSelectionTopMargin"
+    },
+    {
+      "symbol": "late_draw_particlecoretask_text!.rodata:0x8017435c",
+      "format": "asset:u8:17",
+      "name": "ASSET_late_draw_particlecoretask_text"
+    },
+    {
+      "symbol": "late_particle_modulation_color!.sdata:0x803ad400",
+      "format": "asset:u32",
+      "name": "ASSET_late_particle_modulation_color"
+    },
+    {
+      "symbol": "late_draw_particles_positive_z_axis!.data:0x80196500",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_late_draw_particles_positive_z_axis"
+    }
+  ]
+}

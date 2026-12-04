@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_vertex_models_geometry_materials_1!.data:0x48b24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_vertex_models_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_vertex_models_geometry_materials_2!.data:0x48b74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_vertex_models_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_vertex_models_points!.data:0x47864",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_eggman_tails_vertex_models_points"
+    },
+    {
+      "symbol": "eggman_tails_vertex_models_textures!.data:0x486a4",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_eggman_tails_vertex_models_textures"
+    },
+    {
+      "symbol": "eggman_tails_vertex_models_vectors!.data:0x47f84",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_eggman_tails_vertex_models_vectors"
+    }
+  ]
+}

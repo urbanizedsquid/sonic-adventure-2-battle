@@ -1,0 +1,49 @@
+#if defined(LAUNCH_PLATFORM_LOAD_BINDINGS)
+#include "assets/stg28D/speed_booster.inc"
+#define LAUNCH_PLATFORM_SPRING_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_COLLISION_ARRAY
+#define LAUNCH_PLATFORM_OWNS_CACHE
+#define SpringZero pyramid_cave_speed_booster_float_values_1
+#define SpringCollision pyramid_cave_ginja_geometry_collision_shapes_1
+#define SpringTextures pyramid_cave_ginja_geometry_texture_list_1
+#define SpringBase pyramid_cave_ginja_geometry_model_2
+#define SpringHead pyramid_cave_ginja_geometry_model_1
+#define SpringImpulse pyramid_cave_update_triple_spring_float_one
+#define SpringDamping pyramid_cave_spring_damping
+#define SpringStiffness pyramid_cave_update_triple_spring_float_quarter
+#define DashPadPassesDepth CapturePointPassesDepth
+#define DashPadAnimatedModel pyramid_cave_ginja_geometry_chunk_model_2
+#define DashPadMaterialAnimation pyramid_cave_ginja_geometry_chunk_material_animation
+#define DashPadAnimatedTexture pyramid_cave_ginja_geometry_texture_list_3
+#define DashPadBaseTexture pyramid_cave_ginja_geometry_texture_list_2
+#define DashPadBaseModel pyramid_cave_ginja_geometry_chunk_model_1
+#define DashPadCachedModel pyramid_cave_ginja_geometry_model_render_info
+#define DashPadCollision pyramid_cave_ginja_geometry_collision_shapes_2
+#define DashPadUseCachedModel pyramid_cave_speed_booster_signed_words
+#define DashPadDepthLimit pyramid_cave_dash_pad_depth_limit
+#define DashPadZeroVelocity pyramid_cave_speed_booster_vec3_records
+#define DashPadZero pyramid_cave_dash_pad_update_float_zero
+#define DashPadDefaultSpeed pyramid_cave_dash_pad_default_speed
+#define DashPadDefaultCooldown pyramid_cave_speed_booster_float_values_2
+#elif defined(LAUNCH_PLATFORM_LOAD_SPRING_TUNING)
+const float pyramid_cave_speed_booster_float_values_1[2] = {
+ASSET_pyramid_cave_speed_booster_float_values_1
+};
+#else
+const float pyramid_cave_dash_pad_depth_limit =
+ASSET_lbl_28_rodata_BD0
+;
+const Vec3 pyramid_cave_speed_booster_vec3_records = {
+ASSET_pyramid_cave_speed_booster_vec3_records
+};
+const float pyramid_cave_dash_pad_update_float_zero =
+ASSET_pyramid_cave_dash_pad_update_float_zero
+;
+const float pyramid_cave_dash_pad_default_speed =
+ASSET_lbl_28_rodata_BE4
+;
+/* Preserve the original eight-byte constant and its zero tail. */
+const float pyramid_cave_speed_booster_float_values_2[2] = {
+ASSET_pyramid_cave_speed_booster_float_values_2
+};
+#endif

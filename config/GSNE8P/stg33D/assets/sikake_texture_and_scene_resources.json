@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_01_opaque_mesh_sets_display_list!.data:0x36040",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_01_vertex_arrays_normals_01!.data:0x35f24",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_01_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_object_meshes_01_vertex_arrays_positions!.data:0x35edc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_knuckles_vs_rouge_object_meshes_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_materials_01!.data:0x35c90",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_materials_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_materials_02!.data:0x35ce0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_materials_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_materials_03!.data:0x35fdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_materials_03"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_uvs_02!.data:0x35f6c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_uvs_02"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_opaque_mesh_sets_display_list!.data:0x35d00",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_opaque_mesh_sets_display_list_01!.data:0x35e00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_uvs_01!.data:0x35b20",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_uvs_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_vertex_arrays_normals_01!.data:0x359e8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_sikake_texture_and_scene_vertex_arrays_positions!.data:0x358b0",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_knuckles_vs_rouge_sikake_texture_and_scene_vertex_arrays_positions"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_stage_track_paths_points_2!.data:0xb0694",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_crazy_gadget_stage_track_paths_points_2"
+    },
+    {
+      "symbol": "crazy_gadget_stage_track_paths_points_1!.data:0xb03a8",
+      "format": "asset:NJS_POINT3:61",
+      "name": "ASSET_crazy_gadget_stage_track_paths_points_1"
+    },
+    {
+      "symbol": "crazy_gadget_stage_track_paths_points_3!.data:0xb06d4",
+      "format": "asset:NJS_POINT3:61",
+      "name": "ASSET_crazy_gadget_stage_track_paths_points_3"
+    }
+  ]
+}

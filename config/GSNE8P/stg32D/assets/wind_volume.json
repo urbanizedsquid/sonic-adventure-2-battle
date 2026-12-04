@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "meteorherd_wind_volume_halfwords_5!.data:0x5db48",
+      "format": "asset:s16:82",
+      "name": "ASSET_lbl_32_data_5DB48"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "SharedPlatformGinjaMeshSet1Entry0DisplayList!.data:0x11bcc0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_1"
+    },
+    {
+      "symbol": "SharedPlatformGinjaMeshSet3Entry0DisplayList!.data:0x11cd60",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_4"
+    },
+    {
+      "symbol": "SharedPlatformGinjaMeshSet3Entry1DisplayList!.data:0x11cea0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_5"
+    },
+    {
+      "symbol": "SharedPlatformGinjaMeshSet3Entry4DisplayList!.data:0x11d060",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_spring_player_platform_texture_display_list_copy_8"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_child_2_model_vertex_attribute_0_points!.data:0x11b870",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_spring_player_platform_texture_points_1"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_model_vertex_attribute_0_points!.data:0x11c0ac",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_spring_player_platform_texture_points_3"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_child_2_model_vertex_attribute_2_texcoords!.data:0x11bae0",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_spring_player_platform_texture_texcoords_1"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_model_vertex_attribute_2_texcoords!.data:0x11c8bc",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_spring_player_platform_texture_texcoords_3"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_child_2_model_vertex_attribute_1_vectors!.data:0x11b9a8",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_spring_player_platform_texture_vectors_1"
+    },
+    {
+      "symbol": "spring_player_platform_object_01_model_vertex_attribute_1_vectors!.data:0x11c4b4",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_spring_player_platform_texture_vectors_3"
+    }
+  ]
+}

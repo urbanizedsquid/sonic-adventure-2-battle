@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_basic_model_trio_ninja_materials_1!.data:0x201f20",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_city_escape_basic_model_trio_ninja_materials_1"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_1_model_meshes_1_indices!.data:0x201f34",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_city_escape_basic_model_trio_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_1_model_points!.data:0x201f58",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_city_escape_basic_model_trio_object_1_model_points"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_1_model_normals!.data:0x201f88",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_city_escape_basic_model_trio_object_1_model_normals"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_ninja_materials_2!.data:0x202018",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_city_escape_basic_model_trio_ninja_materials_2"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_2_model_meshes_1_indices!.data:0x20202c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_city_escape_basic_model_trio_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_2_model_points!.data:0x202050",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_city_escape_basic_model_trio_object_2_model_points"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_2_model_normals!.data:0x202080",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_city_escape_basic_model_trio_object_2_model_normals"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_ninja_materials_3!.data:0x202110",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_city_escape_basic_model_trio_ninja_materials_3"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_3_model_meshes_1_indices!.data:0x202124",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_city_escape_basic_model_trio_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_3_model_points!.data:0x202148",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_city_escape_basic_model_trio_object_3_model_points"
+    },
+    {
+      "symbol": "city_escape_basic_model_trio_object_3_model_normals!.data:0x202178",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_city_escape_basic_model_trio_object_3_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_minitsubo_model_model_polygons!.data:0x192b0",
+      "format": "asset:Sint16:598",
+      "name": "ASSET_dry_lagoon_2p_minitsubo_model_model_polygons"
+    },
+    {
+      "symbol": "dry_lagoon_2p_minitsubo_model_vertices!.data:0x1975c",
+      "format": "asset:CnkDiffuseStream72",
+      "name": "ASSET_dry_lagoon_2p_minitsubo_model_vertices"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "GroundMonitorActiveCollision!.data:0x33010",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorActiveCollision"
+    },
+    {
+      "symbol": "GroundMonitorBrokenCollision!.data:0x33070",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_GroundMonitorBrokenCollision"
+    },
+    {
+      "symbol": "lost_colony_2p_proximity_reward_model_polygons!.data:0x321b0",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_55_data_321B0"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_vertex_commands!.data:0x32228",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_vertex_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_points_01!.data:0x324b8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_points_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_vectors_01!.data:0x32560",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_vectors_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_texcoords_01!.data:0x32608",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_texcoords_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_ginja_materials_01!.data:0x32710",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_ginja_materials_02!.data:0x32760",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_byte_stream_01!.data:0x32780",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_01"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_byte_stream_02!.data:0x32820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_points_02!.data:0x328a4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_points_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_vectors_02!.data:0x32a60",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_vectors_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_texcoords_02!.data:0x32c1c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_texcoords_02"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_ginja_materials_03!.data:0x32dc4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_ginja_materials_04!.data:0x32e14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_ginja_materials_04"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_byte_stream_03!.data:0x32e20",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_03"
+    },
+    {
+      "symbol": "lost_colony_2p_ground_monitor_reward_models_byte_stream_04!.data:0x32f60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_2p_ground_monitor_reward_models_byte_stream_04"
+    }
+  ]
+}

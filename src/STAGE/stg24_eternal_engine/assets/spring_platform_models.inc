@@ -1,0 +1,379 @@
+#include "assets/stg24D/spring_platform_models.inc"
+
+#include <samt/core.h>
+#include <sa2b_types.h>
+#include <samt/ninja/njdraw.h>
+#include <samt/ninja/njchunk.h>
+#include <samt/ninja/njmotion.h>
+#include <samt/ninja/gjmodel.h>
+#include <samt/ninja/njbasic.h>
+#include <samt/sonic/task.h>
+#include <samt/sonic/c_colli/ccl_info.h>
+#include <samt/sonic/uvcng.h>
+#include <samt/sonic/land.h>
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include <samt/sonic/set.h>
+#include <samt/sonic/texture.h>
+#include <samt/sonic/light.h>
+#include <samt/sonic/path.h>
+#include <OBJECT/debris_piece_canonical_types.h>
+#include <OBJECT/particle_gc_phase_local.h>
+#include <stddef.h>
+
+#include "OBJECT/chunk_geometry.h"
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+extern char eternal_engine_sikake_02_128_label_6[14];
+extern char eternal_engine_sikake_03_64_label_5[13];
+extern char eternal_engine_sikake_06_64_label_3[13];
+extern char eternal_engine_sikake_11_64_label_3[13];
+extern char eternal_engine_sikake_17_64_label_3[13];
+extern char eternal_engine_sikake_21_128_label_3[14];
+extern NJS_TEXNAME eternal_engine_spring_platform_models_texture_names[6];
+#include <common/spring_player_platform.h>
+extern NJS_POINT3 eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components[26];
+extern NJS_VECTOR eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components[26];
+extern NJS_TEX eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components[76];
+extern GJS_ARRAY eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_1_2_materials[2];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_1_1_display_list[256];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_1_2_display_list[96];
+extern GJS_MESHSET eternal_engine_spring_platform_models_geometry_meshes_1[2];
+extern GJS_MODEL eternal_engine_spring_platform_models_geometry_object_1_model;
+extern GJS_OBJECT eternal_engine_spring_platform_models_geometry_object_1;
+extern NJS_POINT3 eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components[6];
+extern NJS_VECTOR eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components[6];
+extern NJS_TEX eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components[12];
+extern GJS_ARRAY eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_2_1_materials[10];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_2_1_display_list[64];
+extern GJS_MESHSET eternal_engine_spring_platform_models_geometry_meshes_2[1];
+extern GJS_MODEL eternal_engine_spring_platform_models_geometry_object_2_model;
+extern GJS_OBJECT eternal_engine_spring_platform_models_geometry_object_2;
+extern NJS_POINT3 eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_1_components[86];
+extern NJS_VECTOR eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_2_components[86];
+extern NJS_TEX eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_3_components[252];
+extern GJS_ARRAY eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_1_materials[10];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_2_materials[1];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_3_materials[1];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_4_materials[1];
+extern GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_5_materials[1];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_1_display_list[320];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_2_display_list[352];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_3_display_list[32];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_4_display_list[64];
+extern Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_5_display_list[320];
+extern GJS_MESHSET eternal_engine_spring_platform_models_geometry_meshes_3[5];
+extern GJS_MODEL eternal_engine_spring_platform_models_geometry_model_3;
+
+extern NJS_MATERIAL eternal_engine_spring_platform_models_ninja_materials[1];
+extern Sint16 eternal_engine_spring_platform_models_model_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 eternal_engine_spring_platform_models_model_meshes[1];
+extern NJS_POINT3 eternal_engine_spring_platform_models_model_points[8];
+extern NJS_VECTOR eternal_engine_spring_platform_models_model_normals[8];
+extern NJS_MODEL eternal_engine_spring_platform_models_model;
+
+char eternal_engine_sikake_02_128_label_6[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char eternal_engine_sikake_03_64_label_5[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+char eternal_engine_sikake_06_64_label_3[13] __attribute__((aligned(4))) = "sikake_06_64";
+
+char eternal_engine_sikake_11_64_label_3[13] __attribute__((aligned(4))) = "sikake_11_64";
+
+char eternal_engine_sikake_17_64_label_3[13] __attribute__((aligned(4))) = "sikake_17_64";
+
+char eternal_engine_sikake_21_128_label_3[14] __attribute__((aligned(4))) = "sikake_21_128";
+
+NJS_TEXNAME eternal_engine_spring_platform_models_texture_names[6] = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_texture_names.inc"
+    { eternal_engine_spring_platform_models_texture_names_fields_0(eternal_engine_sikake_02_128_label_6) },
+    { eternal_engine_spring_platform_models_texture_names_fields_1(eternal_engine_sikake_03_64_label_5) },
+    { eternal_engine_spring_platform_models_texture_names_fields_2(eternal_engine_sikake_06_64_label_3) },
+    { eternal_engine_spring_platform_models_texture_names_fields_3(eternal_engine_sikake_11_64_label_3) },
+    { eternal_engine_spring_platform_models_texture_names_fields_4(eternal_engine_sikake_17_64_label_3) },
+    { eternal_engine_spring_platform_models_texture_names_fields_5(eternal_engine_sikake_21_128_label_3) },
+};
+
+NJS_TEXLIST spring_player_platform_texture_list = {
+#include "assets/stg24D/spring_player_platform_texture_list.inc"
+    spring_player_platform_texture_list_fields_0(eternal_engine_spring_platform_models_texture_names)
+};
+
+NJS_POINT3 eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components[26] = {
+ASSET_eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components[26] = {
+ASSET_eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components[76] = {
+ASSET_eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg24D/eternal_engine_spring_p/latform_models_geometry_object_1_model_vertex_arrays.inc"
+    latform_models_geometry_object_1_model_vertex_arrays_fields_0(eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components, eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components, eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_1_1_materials[10] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_1_2_materials[2] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_2_materials
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_1_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_1_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET eternal_engine_spring_platform_models_geometry_meshes_1[2] = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_geometry_meshes_1.inc"
+    { eternal_engine_spring_platform_models_geometry_meshes_1_fields_0(eternal_engine_spring_platform_models_geometry_meshes_1_1_materials, eternal_engine_spring_platform_models_geometry_meshes_1_1_display_list) },
+    { eternal_engine_spring_platform_models_geometry_meshes_1_fields_1(eternal_engine_spring_platform_models_geometry_meshes_1_2_materials, eternal_engine_spring_platform_models_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MODEL eternal_engine_spring_platform_models_geometry_object_1_model = {
+#include "assets/stg24D/eternal/engine_spring_platform_models_geometry_object_1_model.inc"
+    engine_spring_platform_models_geometry_object_1_model_fields_0(eternal_engine_spring_platform_models_geometry_object_1_model_vertex_arrays, eternal_engine_spring_platform_models_geometry_meshes_1)
+};
+
+GJS_OBJECT eternal_engine_spring_platform_models_geometry_object_1 = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_geometry_object_1.inc"
+    eternal_engine_spring_platform_models_geometry_object_1_fields_0(&eternal_engine_spring_platform_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components[6] = {
+ASSET_eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components[6] = {
+ASSET_eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components[12] = {
+ASSET_eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg24D/eternal_engine_spring_p/latform_models_geometry_object_2_model_vertex_arrays.inc"
+    latform_models_geometry_object_2_model_vertex_arrays_fields_0(eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components, eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components, eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_2_1_materials[10] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_2_1_materials
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET eternal_engine_spring_platform_models_geometry_meshes_2[1] = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_geometry_meshes_2.inc"
+    { eternal_engine_spring_platform_models_geometry_meshes_2_fields_0(eternal_engine_spring_platform_models_geometry_meshes_2_1_materials, eternal_engine_spring_platform_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL eternal_engine_spring_platform_models_geometry_object_2_model = {
+#include "assets/stg24D/eternal/engine_spring_platform_models_geometry_object_2_model.inc"
+    engine_spring_platform_models_geometry_object_2_model_fields_0(eternal_engine_spring_platform_models_geometry_object_2_model_vertex_arrays, eternal_engine_spring_platform_models_geometry_meshes_2)
+};
+
+GJS_OBJECT eternal_engine_spring_platform_models_geometry_object_2 = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_geometry_object_2.inc"
+    eternal_engine_spring_platform_models_geometry_object_2_fields_0(&eternal_engine_spring_platform_models_geometry_object_2_model, &eternal_engine_spring_platform_models_geometry_object_1, NULL)
+};
+
+NJS_POINT3 eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_1_components[86] = {
+ASSET_eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_1_components
+};
+
+NJS_VECTOR eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_2_components[86] = {
+ASSET_eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_3_components[252] = {
+ASSET_eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg24D/eternal_e/ngine_spring_platform_models_geometry_model_3_vertex_arrays.inc"
+    ngine_spring_platform_models_geometry_model_3_vertex_arrays_fields_0(eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_1_components, eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_2_components, eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_1_materials[10] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_1_materials
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_2_materials[1] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_2_materials
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_3_materials[1] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_3_materials
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_4_materials[1] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_4_materials
+};
+
+GJS_MATERIAL eternal_engine_spring_platform_models_geometry_meshes_3_5_materials[1] = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_5_materials
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_1_display_list
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_2_display_list[352] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_2_display_list
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_3_display_list
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_4_display_list
+};
+
+Uint8 eternal_engine_spring_platform_models_geometry_meshes_3_5_display_list[320] __attribute__((aligned(32))) = {
+ASSET_eternal_engine_spring_platform_models_geometry_meshes_3_5_display_list
+};
+
+GJS_MESHSET eternal_engine_spring_platform_models_geometry_meshes_3[5] = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_geometry_meshes_3.inc"
+    { eternal_engine_spring_platform_models_geometry_meshes_3_fields_0(eternal_engine_spring_platform_models_geometry_meshes_3_1_materials, eternal_engine_spring_platform_models_geometry_meshes_3_1_display_list) },
+    { eternal_engine_spring_platform_models_geometry_meshes_3_fields_1(eternal_engine_spring_platform_models_geometry_meshes_3_2_materials, eternal_engine_spring_platform_models_geometry_meshes_3_2_display_list) },
+    { eternal_engine_spring_platform_models_geometry_meshes_3_fields_2(eternal_engine_spring_platform_models_geometry_meshes_3_3_materials, eternal_engine_spring_platform_models_geometry_meshes_3_3_display_list) },
+    { eternal_engine_spring_platform_models_geometry_meshes_3_fields_3(eternal_engine_spring_platform_models_geometry_meshes_3_4_materials, eternal_engine_spring_platform_models_geometry_meshes_3_4_display_list) },
+    { eternal_engine_spring_platform_models_geometry_meshes_3_fields_4(eternal_engine_spring_platform_models_geometry_meshes_3_5_materials, eternal_engine_spring_platform_models_geometry_meshes_3_5_display_list) },
+};
+
+GJS_MODEL eternal_engine_spring_platform_models_geometry_model_3 = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_geometry_model_3.inc"
+    eternal_engine_spring_platform_models_geometry_model_3_fields_0(eternal_engine_spring_platform_models_geometry_model_3_vertex_arrays, NULL, eternal_engine_spring_platform_models_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT spring_player_platform_object_01 = {
+#include "assets/stg24D/spring_player_platform_object_01.inc"
+    spring_player_platform_object_01_fields_0(&eternal_engine_spring_platform_models_geometry_model_3, &eternal_engine_spring_platform_models_geometry_object_2, NULL)
+};
+
+NJS_MATERIAL eternal_engine_spring_platform_models_ninja_materials[1] = {
+ASSET_eternal_engine_spring_platform_models_ninja_materials
+};
+
+Sint16 eternal_engine_spring_platform_models_model_meshes_1_indices[24] = {
+ASSET_eternal_engine_spring_platform_models_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 eternal_engine_spring_platform_models_model_meshes[1] = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_model_meshes.inc"
+    { eternal_engine_spring_platform_models_model_meshes_fields_0(eternal_engine_spring_platform_models_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 eternal_engine_spring_platform_models_model_points[8] = {
+ASSET_eternal_engine_spring_platform_models_model_points
+};
+
+NJS_VECTOR eternal_engine_spring_platform_models_model_normals[8] = {
+ASSET_eternal_engine_spring_platform_models_model_normals
+};
+
+NJS_MODEL eternal_engine_spring_platform_models_model = {
+#include "assets/stg24D/eternal_engine_spring_platform_models_model.inc"
+    eternal_engine_spring_platform_models_model_fields_0(eternal_engine_spring_platform_models_model_points, eternal_engine_spring_platform_models_model_normals, (NJS_MESHSET*)&eternal_engine_spring_platform_models_model_meshes, eternal_engine_spring_platform_models_ninja_materials)
+};
+
+NJS_OBJECT spring_player_platform_object_02 = {
+#include "assets/stg24D/spring_player_platform_object_02.inc"
+    spring_player_platform_object_02_fields_0(&eternal_engine_spring_platform_models_model, NULL, NULL)
+};
+
+#include "assets/stg24D/spring_platform_runti.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/njmotion.h"
+
+#include "samt/sonic/c_colli/ccl_info.h"
+
+#include "common/spring_player_platform.h"
+
+f32 spring_player_platform_rider_y_offset_character_0 =
+ASSET_spring_player_platform_rider_y_offset_character_0
+;
+
+f32 spring_player_platform_rider_y_offset_character_1 =
+ASSET_spring_player_platform_rider_y_offset_character_1
+;
+
+f32 spring_player_platform_rider_y_offset_character_4 =
+ASSET_spring_player_platform_rider_y_offset_character_4
+;
+
+f32 spring_player_platform_rider_y_offset_character_5 =
+ASSET_spring_player_platform_rider_y_offset_character_5
+;
+
+f32 spring_player_platform_rider_y_offset_character_7 =
+ASSET_spring_player_platform_rider_y_offset_character_7
+;
+
+f32 spring_player_platform_rider_y_offset_character_6 =
+ASSET_spring_player_platform_rider_y_offset_character_6
+;
+
+f32 spring_player_platform_rider_y_offset_character_8 =
+ASSET_spring_player_platform_rider_y_offset_character_8
+;
+
+f32 spring_player_platform_rider_y_offset_character_12 =
+ASSET_spring_player_platform_rider_y_offset_character_12
+;
+
+f32 spring_player_platform_rider_y_offset_character_15 =
+ASSET_spring_player_platform_rider_y_offset_character_15
+;
+
+f32 spring_player_platform_rider_y_offset_character_16 =
+ASSET_spring_player_platform_rider_y_offset_character_16
+;
+
+f32 spring_player_platform_rider_y_offset_character_14 =
+ASSET_spring_player_platform_rider_y_offset_character_14
+;
+
+f32 spring_player_platform_rider_y_offset_character_13 =
+ASSET_spring_player_platform_rider_y_offset_character_13
+;
+
+NJS_TEXLIST *eternal_engine_spring_platform_runtime_records_texture_lists[2] = { &spring_player_platform_texture_list, NULL };
+
+SPRING_PLATFORM_MODEL spring_player_platform_render_bindings[3] = {
+#include "assets/stg24D/spring_player_platform_word_values.inc"
+    { spring_player_platform_word_values_fields_0(&spring_player_platform_texture_list, NULL) },
+    { spring_player_platform_word_values_fields_1(&spring_player_platform_texture_list, NULL) },
+    { spring_player_platform_word_values_fields_2(&spring_player_platform_texture_list, NULL) },
+};
+
+CCL_INFO spring_player_platform_collision_shapes = {
+ASSET_spring_player_platform_collision_shapes
+};
+
+f32 spring_player_platform_max_vertical_speed =
+ASSET_spring_player_platform_max_vertical_speed
+;
+
+f32 spring_player_platform_vertical_acceleration_scale =
+ASSET_spring_player_platform_vertical_acceleration_scale
+;

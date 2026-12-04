@@ -1,0 +1,8 @@
+/* Keep the Stage06 bindings for the shared provider. */
+#define egg_golem_sikake_04_geometry_texture_list ItemMonitorTextures
+#define egg_golem_sikake_04_geometry_chunk_model_1 ItemMonitorModel2
+#define egg_golem_sikake_04_geometry_chunk_model_2 ItemMonitorModel1
+#define egg_golem_sikake_04_geometry_chunk_model_3 ItemMonitorModel0
+#define egg_golem_sikake_04_geometry_collision_shapes ItemMonitorCollision
+#define egg_golem_itemp_10ring_label_2 sky_rail_itemp_10ring_label_2
+#include "src/OBJECT/shared/assets/terrain/geometry/sikake_04_geometry.inc"

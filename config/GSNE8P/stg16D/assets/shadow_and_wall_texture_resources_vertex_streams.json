@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_stone_joint_model_meshes_1_indices!.data:0x74160",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_stone_joint_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_stone_joint_model_points!.data:0x741a0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_wild_canyon_stone_joint_model_points"
+    },
+    {
+      "symbol": "wild_canyon_stone_joint_model_vectors!.data:0x74200",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_wild_canyon_stone_joint_model_vectors"
+    }
+  ]
+}

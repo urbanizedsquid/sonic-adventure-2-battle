@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_angles!.data:0xa673c",
+      "format": "asset:s32",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_angles"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_collision_shapes!.data:0xa6704",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_collision_shapes"
+    },
+    {
+      "symbol": "crazy_gadget_object_poison_exec_float_one!.data:0xa6734",
+      "format": "asset:f32",
+      "name": "ASSET_crazy_gadget_object_poison_exec_float_one"
+    },
+    {
+      "symbol": "crazy_gadget_object_poison_exec_float_three!.data:0xa6738",
+      "format": "asset:f32",
+      "name": "ASSET_crazy_gadget_object_poison_exec_float_three"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_chunk_model_4_polygon_list!.data:0xa6578",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_chunk_object_2_model_polygon_list!.data:0xa5da8",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_chunk_object_2_model_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_vertex_list_2!.data:0xa5ddc",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_vertex_list_2"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_vertex_list_4!.data:0xa65c0",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_vertex_list_4"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_chunk_model_3_polygon_list!.data:0xa5ea4",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_chunk_object_1_model_polygon_list!.data:0xa55ec",
+      "format": "asset:Sint16:392",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_chunk_object_1_model_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_vertex_list_1!.data:0xa58fc",
+      "format": "asset:CnkDiffuseStream69",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_vertex_list_1"
+    },
+    {
+      "symbol": "crazy_gadget_miu_and_poison_models_vertex_list_3!.data:0xa6180",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_crazy_gadget_miu_and_poison_models_vertex_list_3"
+    }
+  ]
+}

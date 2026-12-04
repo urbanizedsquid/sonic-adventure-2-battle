@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "Mission2pHammerFloatConstant!.rodata:0x2b8",
+      "format": "asset:f32",
+      "name": "ASSET_Mission2pHammerFloatConstant"
+    },
+    {
+      "symbol": "Mission2pHammerFloatValues_01!.rodata:0x298",
+      "format": "asset:f32:1",
+      "name": "ASSET_Mission2pHammerFloatValues_01"
+    },
+    {
+      "symbol": "Mission2pHammerFloatValues_02!.rodata:0x2b0",
+      "format": "asset:f32:1",
+      "name": "ASSET_Mission2pHammerFloatValues_02"
+    },
+    {
+      "symbol": "Mission2pHammerFloatValues_03!.rodata:0x2b4",
+      "format": "asset:f32:1",
+      "name": "ASSET_Mission2pHammerFloatValues_03"
+    }
+  ]
+}

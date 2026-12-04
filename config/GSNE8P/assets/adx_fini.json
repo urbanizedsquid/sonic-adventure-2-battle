@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "adxfVersion!.rodata:0x80178948",
+      "format": "asset:u8:46",
+      "name": "ASSET_adxfVersion"
+    }
+  ]
+}

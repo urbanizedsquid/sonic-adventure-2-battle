@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesBlock2FloatConstant_01!.rodata:0x21c",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesBlock2FloatConstant_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesBlock2FloatConstant_02!.rodata:0x220",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesBlock2FloatConstant_02"
+    }
+  ]
+}

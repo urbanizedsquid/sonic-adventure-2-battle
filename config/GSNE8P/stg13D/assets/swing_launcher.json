@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "shared_cylinder_collision_collision_shapes_copy!.data:0x13b258",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_cylinder_collision_collision_shapes_copy"
+    },
+    {
+      "symbol": "shared_swing_launcher_unsigned_words_1!.data:0x13b2b8",
+      "format": "asset:u32",
+      "name": "ASSET_shared_swing_launcher_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_swing_launcher_unsigned_words_2!.data:0x13b2bc",
+      "format": "asset:u32",
+      "name": "ASSET_shared_swing_launcher_unsigned_words_2"
+    },
+    {
+      "symbol": "swing_launcher_held_local_point!.data:0x13b288",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_1"
+    },
+    {
+      "symbol": "shared_swing_launcher_points_copy_2!.data:0x13b294",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_2"
+    },
+    {
+      "symbol": "shared_swing_launcher_points_copy_3!.data:0x13b2a0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_3"
+    },
+    {
+      "symbol": "swing_launcher_final_launch_phase_point!.data:0x13b2ac",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_shared_swing_launcher_points_copy_4"
+    }
+  ]
+}

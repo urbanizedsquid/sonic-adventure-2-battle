@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_electric_hazard_collision_range!.data:0x85ff8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_85FF8"
+    }
+  ]
+}

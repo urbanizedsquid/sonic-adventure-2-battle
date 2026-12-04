@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ironGate2pKumiGuardChildVertices!.data:0x73288",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_lbl_58_data_73288"
+    },
+    {
+      "symbol": "ironGate2pKumiGuardChildRotationKeys!.data:0x733f4",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_lbl_58_data_733F4"
+    },
+    {
+      "symbol": "ironGate2pKumiGuardFourthSiblingPositionKeys!.data:0x73424",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_lbl_58_data_73424"
+    },
+    {
+      "symbol": "ironGate2pKumiGuardFourthSiblingVertices!.data:0x71c64",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_lbl_58_data_71C64"
+    },
+    {
+      "symbol": "ironGate2pKumiGuardThirdSiblingVertices!.data:0x72208",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_58_data_72208"
+    },
+    {
+      "symbol": "ironGate2pKumiGuardSecondSiblingVertices!.data:0x7260c",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lbl_58_data_7260C"
+    },
+    {
+      "symbol": "ironGate2pKumiGuardFirstSiblingVertices!.data:0x72cd8",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_lbl_58_data_72CD8"
+    }
+  ]
+}

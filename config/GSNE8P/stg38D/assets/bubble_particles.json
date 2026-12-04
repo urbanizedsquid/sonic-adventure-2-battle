@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "BubbleGCChildQuad!.data:0x97b60",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_BubbleGCChildQuad"
+    },
+    {
+      "symbol": "BubbleGCClearColor!.data:0x97ab8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_E",
+      "name": "ASSET_BubbleGCClearColor"
+    },
+    {
+      "symbol": "BubbleGCCollisionTemplate!.data:0x97ad0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_BubbleGCCollisionTemplate"
+    },
+    {
+      "symbol": "BubbleGCPoolQuad!.data:0x97b00",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_BubbleGCPoolQuad"
+    },
+    {
+      "symbol": "BubbleGCWhiteColor!.data:0x97aa8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_E",
+      "name": "ASSET_BubbleGCWhiteColor"
+    }
+  ]
+}

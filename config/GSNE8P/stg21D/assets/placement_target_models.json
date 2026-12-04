@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_placement_target_models_chunk_object_model_polygons!.data:0x78500",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_sand_ocean_placement_target_models_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "sand_ocean_placement_target_models_chunk_object_model_vertices!.data:0x787a0",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_sand_ocean_placement_target_models_chunk_object_model_vertices"
+    },
+    {
+      "symbol": "sand_ocean_placement_target_models_chunk_model_2_polygons!.data:0x78ef4",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_sand_ocean_placement_target_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "sand_ocean_placement_target_models_chunk_model_2_vertices!.data:0x79104",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_sand_ocean_placement_target_models_chunk_model_2_vertices"
+    }
+  ]
+}

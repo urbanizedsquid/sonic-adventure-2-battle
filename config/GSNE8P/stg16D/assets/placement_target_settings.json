@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "PlacementTargetFlareSize!.data:0x968fc",
+      "format": "asset:f32",
+      "name": "ASSET_PlacementTargetFlareSize"
+    }
+  ]
+}

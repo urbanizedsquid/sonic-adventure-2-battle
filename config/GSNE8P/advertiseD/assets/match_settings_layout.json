@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "matchSettingsTextureArchive!.data:0x20518c",
+      "format": "asset:u8:8",
+      "name": "ASSET_advertise_match_settings_layout_battleb_name"
+    },
+    {
+      "symbol": "matchSettingsTaskName!.data:0x205180",
+      "format": "asset:u8:12",
+      "name": "ASSET_advertise_match_settings_layout_battlebexec_name"
+    },
+    {
+      "symbol": "matchSettingsLocalizedFrames!.data:0x205170",
+      "format": "asset:Sint32:4",
+      "name": "ASSET_advertise_match_settings_layout_signed_word_values"
+    }
+  ]
+}

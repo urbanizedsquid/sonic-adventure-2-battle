@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_trajectory_launcher_scene_child2_polygon_list!.data:0x8a3ec",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_shared_trajectory_launcher_model_polygon_list_copy_5"
+    },
+    {
+      "symbol": "shared_trajectory_launcher_scene_child2_vertex_commands!.data:0x8a48c",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_shared_trajectory_launcher_model_vertex_commands_copy_6"
+    }
+  ]
+}

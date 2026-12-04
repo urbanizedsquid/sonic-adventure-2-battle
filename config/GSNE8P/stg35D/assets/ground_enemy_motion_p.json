@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_01_model_polygon_commands!.data:0x1057d8",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_01!.data:0x1059c4",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_02_model_polygon_commands!.data:0x105c78",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_02!.data:0x105dc4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_03_model_polygon_commands!.data:0x106060",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_03!.data:0x1061a4",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_04_model_polygon_commands!.data:0x106410",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_04!.data:0x1065d0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_05_model_polygon_commands!.data:0x10686c",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_05!.data:0x106a04",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_06_model_polygon_commands!.data:0x106c70",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_06!.data:0x106d60",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_textured_ground_enemy_chunk_model_02_polygon_commands!.data:0x106f0c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lbl_35_data_106F0C"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_07!.data:0x10707c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_vertex_commands_07"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_float_keys_01!.data:0x107378",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_float_keys_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_float_keys_02!.data:0x1073c8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_float_keys_02"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_float_keys_03!.data:0x107418",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_float_keys_03"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_float_keys_04!.data:0x107468",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_float_keys_04"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_angle_keys!.data:0x1074b8",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_angle_keys"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_float_keys_05!.data:0x107584",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_float_keys_05"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_float_keys_06!.data:0x1075a4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_float_keys_06"
+    },
+    {
+      "symbol": "cannons_core_eggman_ground_enemy_motion_pair_float_keys_07!.data:0x1075c4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_cannons_core_eggman_ground_enemy_motion_pair_float_keys_07"
+    }
+  ]
+}

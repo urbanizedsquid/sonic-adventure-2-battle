@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "GreenHillRouteControllerFloatValue!.data:0x7b658",
+      "format": "asset:f32",
+      "name": "ASSET_GreenHillRouteControllerFloatValue"
+    }
+  ]
+}

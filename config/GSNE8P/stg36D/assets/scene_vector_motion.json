@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_dz_cc_64walight_name!.data:0x4bc5c",
+      "format": "asset:u8:16",
+      "name": "ASSET_cannons_core_tails_dz_cc_64walight_name"
+    }
+  ]
+}

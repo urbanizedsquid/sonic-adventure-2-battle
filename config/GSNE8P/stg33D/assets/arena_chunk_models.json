@@ -1,0 +1,229 @@
+{
+  "members": [
+    {
+      "symbol": "Bgtex33ArchiveName!.data:0x15318",
+      "format": "asset:u8:8",
+      "name": "ASSET_Bgtex33ArchiveName"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_et64_3_name!.data:0xa628",
+      "format": "asset:u8:7",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_et64_3_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_lighting_values!.data:0x15330",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_lighting_values"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_meteo128_3_name!.data:0xa630",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_meteo128_3_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space128_17_name!.data:0xa63c",
+      "format": "asset:u8:12",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space128_17_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space128_2_name!.data:0xa648",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space128_2_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space128_3_name!.data:0xa654",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space128_3_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space128_4_name!.data:0xa660",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space128_4_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space128_7_name!.data:0xa66c",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space128_7_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space128_9_name!.data:0xa678",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space128_9_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space256_1_name!.data:0xa684",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space256_1_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space256_7_name!.data:0xa690",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space256_7_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space32_4_name!.data:0xa69c",
+      "format": "asset:u8:10",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space32_4_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space32_7_name!.data:0xa6a8",
+      "format": "asset:u8:10",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space32_7_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space512_1_name!.data:0xa6b4",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space512_1_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space512_2_name!.data:0xa6c0",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space512_2_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space64_18_name!.data:0xa6cc",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space64_18_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space64_19_name!.data:0xa6d8",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space64_19_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space64_20_name!.data:0xa6e4",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space64_20_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_space64_9_name!.data:0xa6f0",
+      "format": "asset:u8:10",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_space64_9_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_spacenbg128_name!.data:0xa6fc",
+      "format": "asset:u8:12",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_spacenbg128_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_spacenbg64_name!.data:0xa708",
+      "format": "asset:u8:11",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_spacenbg64_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger001_name!.data:0xa714",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger001_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger002_name!.data:0xa724",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger002_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger003_name!.data:0xa734",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger003_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger004_name!.data:0xa744",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger004_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger005_name!.data:0xa754",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger005_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger006_name!.data:0xa764",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger006_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger007_name!.data:0xa774",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger007_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger008_name!.data:0xa784",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger008_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger009_name!.data:0xa794",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger009_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger010_name!.data:0xa7a4",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger010_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger011_name!.data:0xa7b4",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger011_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger012_name!.data:0xa7c4",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger012_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_tx_danger013_name!.data:0xa7d4",
+      "format": "asset:u8:13",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_tx_danger013_name"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_05_model_polygons!.data:0x1522c",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_05_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_05_vertices!.data:0x1525c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_05_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_01_model_polygons!.data:0xa98c",
+      "format": "asset:Sint16:834",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_01_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_01_vertices!.data:0xb010",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_01_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_02_model_polygons!.data:0xb7ac",
+      "format": "asset:Sint16:836",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_02_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_02_vertices!.data:0xbe34",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_02_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_03_model_polygons!.data:0xc684",
+      "format": "asset:Sint16:4052",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_03_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_03_vertices!.data:0xe62c",
+      "format": "asset:CnkDiffuseStream944",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_03_vertices"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_04_model_polygons!.data:0x1219c",
+      "format": "asset:Sint16:2768",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_04_model_polygons"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_arena_chunk_models_04_vertices!.data:0x1373c",
+      "format": "asset:CnkDiffuseStream415",
+      "name": "ASSET_knuckles_vs_rouge_arena_chunk_models_04_vertices"
+    }
+  ]
+}

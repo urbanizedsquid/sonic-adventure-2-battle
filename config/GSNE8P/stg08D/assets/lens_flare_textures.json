@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x52ef4",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "security_hall_lens_flare_textures_texture_animation!.data:0x52e34",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_security_hall_lens_flare_textures_texture_animation"
+    },
+    {
+      "symbol": "security_hall_ring_seed_gravity!.data:0x53028",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_53028"
+    },
+    {
+      "symbol": "security_hall_ring_seed_bounce!.data:0x53024",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_53024"
+    },
+    {
+      "symbol": "security_hall_ring_seed_drag!.data:0x53020",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_53020"
+    },
+    {
+      "symbol": "security_hall_ring_seed_color!.data:0x53018",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_security_hall_ring_seed_color"
+    }
+  ]
+}

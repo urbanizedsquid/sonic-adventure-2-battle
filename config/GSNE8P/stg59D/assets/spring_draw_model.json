@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_spring_draw_model_collision_shapes!.data:0x258fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_death_chamber_2p_spring_draw_model_collision_shapes"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_motion_draw_pair_material_alpha!.data:0x2595c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_2595C"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_motion_draw_mode_animation_material_alpha!.data:0x25960",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_25960"
+    },
+    {
+      "symbol": "deathchamber_2p_spring_motion_execute_float_value!.data:0x25984",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_25984"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_draw_model_model_polygons!.data:0x25710",
+      "format": "asset:Fields_R_R_u16_u16_u32_u32_E_R_u16_u16_E_R_u16_u16_u16_A2_R_s16_A3_R_u16_R_s16_s16_E_E_E_R_s16_A5_R_u16_R_s16_s16_E_E_E_R_s16_A3_R_u16_R_s16_s16_E_E_E_u16_E_u16_Z2_E",
+      "name": "ASSET_death_chamber_2p_spring_draw_model_model_polygons"
+    },
+    {
+      "symbol": "deathchamber_2p_spring_motion_execute_word_values!.data:0x25978",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_25978"
+    },
+    {
+      "symbol": "deathchamber_2p_spring_motion_execute_word_values_2!.data:0x2597c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_2597C"
+    },
+    {
+      "symbol": "deathchamber_2p_spring_motion_execute_word_values_3!.data:0x25980",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_25980"
+    },
+    {
+      "symbol": "death_chamber_2p_spring_draw_model_vertices!.data:0x25788",
+      "format": "asset:Fields_R_u32_u16_u16_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_death_chamber_2p_spring_draw_model_vertices"
+    }
+  ]
+}

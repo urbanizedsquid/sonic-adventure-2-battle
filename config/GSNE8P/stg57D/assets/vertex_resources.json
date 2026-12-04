@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_vertex_01_model_polygon_commands!.data:0xaca4",
+      "format": "asset:Sint16:316",
+      "name": "ASSET_metal_harbor_2p_vertex_01_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_vertex_commands_01!.data:0xaf1c",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_2p_vertex_vertex_commands_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_02_model_polygon_commands!.data:0xb3c8",
+      "format": "asset:Sint16:316",
+      "name": "ASSET_metal_harbor_2p_vertex_02_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_vertex_commands_02!.data:0xb640",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_2p_vertex_vertex_commands_02"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_03_model_polygon_commands!.data:0xbaec",
+      "format": "asset:Sint16:988",
+      "name": "ASSET_metal_harbor_2p_vertex_03_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_vertex_commands_03!.data:0xc2a4",
+      "format": "asset:CnkNormalStream146",
+      "name": "ASSET_metal_harbor_2p_vertex_vertex_commands_03"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_04_model_polygon_commands!.data:0xd14c",
+      "format": "asset:Sint16:310",
+      "name": "ASSET_metal_harbor_2p_vertex_04_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_vertex_commands_04!.data:0xd3b8",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_2p_vertex_vertex_commands_04"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_05_model_polygon_commands!.data:0xd864",
+      "format": "asset:Sint16:316",
+      "name": "ASSET_metal_harbor_2p_vertex_05_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_vertex_commands_05!.data:0xdadc",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_metal_harbor_2p_vertex_vertex_commands_05"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_06_model_polygon_commands!.data:0xdf88",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_metal_harbor_2p_vertex_06_model_polygon_commands"
+    },
+    {
+      "symbol": "metal_harbor_2p_vertex_vertex_commands_06!.data:0xec7c",
+      "format": "asset:CnkNormalStream146",
+      "name": "ASSET_metal_harbor_2p_vertex_vertex_commands_06"
+    }
+  ]
+}

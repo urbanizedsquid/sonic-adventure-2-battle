@@ -1,0 +1,134 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_land_palette_row_records!.data:0x79614",
+      "format": "asset:Fields_R_u32_u32_E:13",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_land_palette_row_records"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_lights!.data:0x795bc",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_lights"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_materials_1!.data:0x78fe4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_materials_1"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_materials_2!.data:0x790dc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_materials_2"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_materials_3!.data:0x791d4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_materials_3"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_materials_4!.data:0x79334",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_materials_4"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_materials_5!.data:0x79494",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_materials_5"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_object_1_model_meshes_1_indices!.data:0x78ff8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_object_2_model_meshes_1_indices!.data:0x790f0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_object_3_model_meshes_1_indices!.data:0x791e8",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_object_4_model_meshes_1_indices!.data:0x79348",
+      "format": "asset:Sint16:10",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_object_5_model_meshes_1_indices!.data:0x794a8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_object_5_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_1!.data:0x7901c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_1"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_2!.data:0x79114",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_2"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_3!.data:0x79214",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_3"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_4!.data:0x79374",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_4"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_5!.data:0x794cc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_5"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_6!.data:0x7967c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_6"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_7!.data:0x79688",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_7"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_8!.data:0x79700",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_8"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_points_9!.data:0x7970c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_points_9"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_vectors_1!.data:0x7904c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_vectors_1"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_vectors_2!.data:0x79144",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_vectors_2"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_vectors_3!.data:0x79274",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_vectors_3"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_vectors_4!.data:0x793d4",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_vectors_4"
+    },
+    {
+      "symbol": "eternal_engine_stage_runtime_geometry_vectors_5!.data:0x794fc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_eternal_engine_stage_runtime_geometry_vectors_5"
+    }
+  ]
+}

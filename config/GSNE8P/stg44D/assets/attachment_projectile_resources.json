@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_bullet_gc_model_polygons!.data:0xaa424",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_44_data_AA424"
+    },
+    {
+      "symbol": "mad_space_attachment_projectile_vertices!.data:0xaa4cc",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_mad_space_attachment_projectile_vertices"
+    }
+  ]
+}

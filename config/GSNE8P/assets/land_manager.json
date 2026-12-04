@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "landCollisionClip!.sdata:0x803ad390",
+      "format": "asset:f32",
+      "name": "ASSET_landCollisionClip"
+    },
+    {
+      "symbol": "landCollisionEnabled!.sdata:0x803ad398",
+      "format": "asset:s32",
+      "name": "ASSET_landCollisionEnabled"
+    },
+    {
+      "symbol": "landDrawEnabled!.sdata:0x803ad394",
+      "format": "asset:s32",
+      "name": "ASSET_landDrawEnabled"
+    },
+    {
+      "symbol": "landManagerTaskName!.rodata:0x801741a0",
+      "format": "asset:u8:12",
+      "name": "ASSET_landManagerTaskName"
+    },
+    {
+      "symbol": "landMaskBitsPerPixel!.sdata:0x803ad39c",
+      "format": "asset:u32",
+      "name": "ASSET_landMaskBitsPerPixel"
+    },
+    {
+      "symbol": "landMaskCellDepth!.sdata:0x803ad3a4",
+      "format": "asset:f32",
+      "name": "ASSET_landMaskCellDepth"
+    },
+    {
+      "symbol": "landMaskCellWidth!.sdata:0x803ad3a0",
+      "format": "asset:f32",
+      "name": "ASSET_landMaskCellWidth"
+    }
+  ]
+}

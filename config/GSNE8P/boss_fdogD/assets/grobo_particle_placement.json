@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_grobo_particle_placement_points!.rodata:0x1ba0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_flying_dog_grobo_particle_placement_points"
+    },
+    {
+      "symbol": "flying_dog_grobo_tex_texture_name!.data:0x9406c",
+      "format": "asset:u8:10",
+      "name": "ASSET_flying_dog_grobo_tex_texture_name"
+    }
+  ]
+}

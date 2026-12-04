@@ -1,0 +1,1018 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+stg17D/assets/shouko_texture_state.c:
+	.bss        start:0x000030C8 end:0x000030CC align:8
+
+
+
+stg57D/assets/miu_surface_texture_registration.c:
+	.data       start:0x00001900 end:0x00001908 align:8
+
+
+# Shared stage resource lifecycle and command processing.
+
+
+stg57D/assets/pressure_switch_models.c:
+	.data       start:0x001838A0 end:0x00184714 align:8
+
+stg57D/assets/emerald_model_resources.c:
+	.data       start:0x001474C8 end:0x0014DBA8 align:8
+
+
+
+
+stg57D/assets/stage_chunk_display_models.c:
+	.data       start:0x00180AE8 end:0x00180E14 align:8
+
+
+
+
+stg57D/assets/expanding_projectile_resources.c:
+	.data       start:0x00188C60 end:0x00188FC3 align:8
+
+
+
+stg57D/assets/spring_sikake_models.c:
+	.data       start:0x0013F180 end:0x00140ABD align:32
+
+stg57D/assets/sikake_31_32_models.c:
+	.data       start:0x001528C0 end:0x00152D20 align:32
+
+
+stg57D/assets/metal_harbor_flight_and_uv_assets.c:
+	.data       start:0x001875E8 end:0x00188020 align:8
+
+
+
+
+stg57D/assets/miu_mh001_mh003_models.c:
+	.data       start:0x00002320 end:0x000046DC align:32
+
+
+stg57D/assets/miu_mh001_mh010_models.c:
+	.data       start:0x000046E0 end:0x00006134 align:32
+
+
+
+
+
+stg57D/assets/ginja_model_assembly.c:
+	.data       start:0x0001D680 end:0x0001EF14 align:32
+
+stg57D/assets/ginja_basic_models.c:
+	.data       start:0x0001EF20 end:0x0001F6A4 align:32
+
+stg57D/assets/ginja_stage_props.c:
+	.data       start:0x0001F6C0 end:0x00020A84 align:32
+
+stg57D/assets/a800_miu128_mh001_label.c:
+	.data       start:0x00001180 end:0x00001900
+
+STAGE/stg57_metalharbor_2p/assets/map_surface_models.c:
+	.data       start:0x00020AA0 end:0x00022A98 align:32
+
+
+stg57D/assets/ring_group_textures.c:
+	.data       start:0x0013E3B0 end:0x0013E458
+
+stg57D/assets/activation_trail_minimum_speed.c:
+	.data       start:0x0013EA18 end:0x0013F12F align:8
+
+
+
+
+
+STAGE/stg57_metalharbor_2p/assets/ginja_ring_and_sikake_models.c:
+	.data       start:0x001504E0 end:0x00151370 align:32
+
+stg57D/assets/kdasiba_models.c:
+	.data       start:0x00152D20 end:0x0015327C align:8
+
+stg57D/assets/solid_motion_model.c:
+	.data       start:0x00153280 end:0x00153988 align:8
+
+
+
+
+
+
+
+stg57D/assets/ginja_platform_meshes.c:
+	.data       start:0x00184720 end:0x00186360 align:32
+
+
+
+stg57D/assets/radical_highway_kumi_models.c:
+	.data       start:0x0018CE38 end:0x0018E9C0 align:8
+
+
+
+
+OBJECT/shared/stage_render_resources_with_state/stage_render_resources.c:
+	.text       start:0x0002183C end:0x00022240
+	.rodata     start:0x00000B20 end:0x00000B40
+	.bss        start:0x00000998 end:0x0000099C align:8
+
+
+
+
+
+
+STAGE/stg57_metal_harbor_2p/ambient_particles.c:
+	.text       start:0x00000000 end:0x000013DC
+	.rodata     start:0x00000000 end:0x00000068
+	.data       start:0x00000000 end:0x00001180 align:8
+
+
+STAGE/stg57_metalharbor_2p/metal_harbor_water.c:
+	.text       start:0x000013DC end:0x00001AD4
+	.rodata     start:0x00000068 end:0x00000080
+	.bss        start:0x00000000 end:0x0000007C align:8
+
+STAGE/stg57_metalharbor_2p/player_animation_attachment.c:
+	.text       start:0x00001AD4 end:0x00001F2C
+	.rodata     start:0x00000080 end:0x00000084
+
+STAGE/stg57_metalharbor_2p/boab_placement.c:
+	.text       start:0x00001F2C end:0x00002040
+	.text       start:0x00002040 end:0x000021D4
+	.text       start:0x000021D4 end:0x0000224C
+	.rodata     start:0x00000088 end:0x0000009C
+	.data       start:0x00001920 end:0x00002304 align:32
+
+
+
+
+
+STAGE/stg57_metalharbor_2p/sliding_platform.c:
+	.text       start:0x00002414 end:0x00002CB8
+	.rodata     start:0x000000A8 end:0x000000CC
+
+STAGE/stg57_metalharbor_2p/sliding_platform_display.c:
+	.text       start:0x00002CB8 end:0x00002D4C
+
+STAGE/stg57_metalharbor_2p/sliding_platform_lateral.c:
+	.text       start:0x00002D4C end:0x000035F0
+	.text       start:0x000035F0 end:0x000036AC
+	.rodata     start:0x000000D0 end:0x000000F4
+
+
+STAGE/stg57_metalharbor_2p/sliding_platform_hard_stop.c:
+	.text       start:0x000036AC end:0x00003DF4
+	.rodata     start:0x000000F8 end:0x00000114
+
+STAGE/stg57_metalharbor_2p/hard_stop_platform_display.c:
+	.text       start:0x00003DF4 end:0x00003E78
+
+common/school_motion.c:
+	.text       start:0x00003E78 end:0x0000516C
+	.rodata     start:0x00000118 end:0x00000190
+
+STAGE/stg57_metalharbor_2p/school_renderer.c:
+	.text       start:0x0000516C end:0x00005278
+	.rodata     start:0x00000190 end:0x00000194
+
+STAGE/stg57_metalharbor_2p/cover_setup.c:
+	.text       start:0x00005278 end:0x000052C8
+
+STAGE/stg57_metalharbor_2p/collision_prop_init.c:
+	.text       start:0x000052C8 end:0x000053F0
+
+STAGE/stg57_metal_harbor_2p/mizugomi_evaluate_waves.c:
+	.text       start:0x000053F0 end:0x00008464
+	.rodata     start:0x00000198 end:0x00000260
+	.data       start:0x0000ABA0 end:0x00013300 align:32
+
+
+STAGE/stg57_metal_harbor_2p/trigger_mobile_land_initialize.c:
+	.text       start:0x00008464 end:0x00008AE0
+	.rodata     start:0x00000260 end:0x00000270
+	.data       start:0x00013300 end:0x0001C9D4 align:32
+	.bss        start:0x000000B8 end:0x000004FC align:8
+
+
+
+STAGE/stg57_metalharbor_2p/rader.c:
+	.text       start:0x00008AE0 end:0x00008C40
+	.text       start:0x00008C40 end:0x00008DE8
+	.data       start:0x0001C9E0 end:0x0001D664 align:32
+
+
+STAGE/stg57_metal_harbor_2p/blinking_child_model.c:
+	.text       start:0x00008DE8 end:0x00008F40
+	.text       start:0x00008F40 end:0x00009210
+	.rodata     start:0x00000270 end:0x00000288
+
+
+STAGE/stg57_metalharbor_2p/world_object_activation/blinking_world_object_activation.c:
+	.text       start:0x00009210 end:0x0000961C
+	.rodata     start:0x00000288 end:0x00000298
+
+STAGE/stg57_metalharbor_2p/blinking_world_object_activation.c:
+	.text       start:0x0000961C end:0x00009A00
+	.rodata     start:0x00000298 end:0x000002AC
+
+common/rolling_stage_mobile.c:
+	.text       start:0x00009A00 end:0x0000A3B0
+	.rodata     start:0x000002B0 end:0x000002D4
+
+STAGE/stg57/player_motion_lifecycle.c:
+	.text       start:0x0000A3B0 end:0x0000A640
+	.data       start:0x00022AD8 end:0x000CAF24 align:8
+
+common/stage_entry.c:
+	.text       start:0x0000A640 end:0x0000A66C
+
+STAGE/stg57_metalharbor_2p/stage_sequence_lifecycle.c:
+	.text       start:0x0000A66C end:0x0000AF80
+	.rodata     start:0x000002D8 end:0x00000378 align:8
+	.data       start:0x00137000 end:0x00138B6F align:8
+
+STAGE/stg57_metalharbor_2p/environment_destroy.c:
+	.text       start:0x0000AF80 end:0x0000AF94
+
+STAGE/stg57_metal_harbor_2p/bg_exec_disp.c:
+	.text       start:0x0000AF94 end:0x0000B240
+	.rodata     start:0x00000378 end:0x00000380
+
+STAGE/stg57/collision_lighting_zone.c:
+	.text       start:0x0000B240 end:0x0000B5F4
+	.bss        start:0x00000500 end:0x00000504 align:8
+
+STAGE/stg57/light_file.c:
+	.text       start:0x0000B5F4 end:0x0000B854
+	.data start:0x0013C630 end:0x0013C638 align:8
+
+STAGE/stg57/contact_shadow_query_with_weak_fabs.c:
+	.text       start:0x0000B854 end:0x0000B97C
+
+STAGE/stg57_metal_harbor_2p/contact_resolve_ceiling.c:
+	.text       start:0x0000B97C end:0x00010670
+	.rodata     start:0x00000380 end:0x00000484
+	.data       start:0x0013C638 end:0x0013C774 align:8
+
+STAGE/stg57_metalharbor_2p/region_query.c:
+	.text       start:0x00010670 end:0x0001079C
+	.rodata     start:0x00000488 end:0x00000494
+	.bss        start:0x00000910 end:0x00000914 align:8
+
+STAGE/stg57/footstep_sound.c:
+	.text       start:0x0001079C end:0x00010B30
+	.rodata     start:0x00000498 end:0x000004A0
+
+common/stage_particle_advance.c:
+	.text       start:0x00010B30 end:0x00010C00
+
+STAGE/stg57_metal_harbor_2p/big_splash.c:
+	.text       start:0x00010C00 end:0x00011660
+	.rodata     start:0x000004A0 end:0x00000528
+	.data       start:0x0013C778 end:0x0013D5A9 align:8
+	.bss        start:0x00000920 end:0x00000924 align:8
+
+STAGE/stg57_metalharbor_2p/scaled_effect_model.c:
+	.text       start:0x00011660 end:0x00011728
+	.rodata     start:0x00000528 end:0x00000530
+
+common/ef_crash3d_with_radius/ef_crash3d.c:
+	.text       start:0x00011728 end:0x00013DF4
+	.rodata     start:0x00000530 end:0x0000059C
+	.bss        start:0x00000928 end:0x00000930 align:8
+
+common/falling_particle.c:
+	.text       start:0x00013DF4 end:0x00014050
+	.rodata     start:0x000005A0 end:0x000005C8
+
+common/flash_effect_core/flash_effect.c:
+	.text       start:0x00014050 end:0x000145C4
+	.rodata     start:0x000005C8 end:0x00000600
+
+common/item_icons.c:
+	.text       start:0x000145C4 end:0x00015038
+	.rodata     start:0x00000600 end:0x00000648
+
+STAGE/stg57_metal_harbor_2p/spark_particle.c:
+	.text       start:0x00015038 end:0x00015344
+	.rodata     start:0x00000648 end:0x00000670
+	.data       start:0x0013DE98 end:0x0013DF28 align:8
+
+STAGE/stg57_metal_harbor_2p/objects/stage_fog.c:
+	.text       start:0x00015344 end:0x00015A94
+	.rodata     start:0x00000670 end:0x00000698
+	.data       start:0x0013DF28 end:0x0013DF5B align:8
+	.bss        start:0x00000930 end:0x00000948 align:8
+
+
+common/lens_flare.c:
+	.text       start:0x00015A94 end:0x00016324
+	.rodata     start:0x00000698 end:0x000006DC
+
+STAGE/stg57_metalharbor_2p/ring_seed_effect.c:
+	.text       start:0x00016324 end:0x000169CC
+	.rodata     start:0x000006E0 end:0x000006FC
+	.bss        start:0x00000948 end:0x00000950 align:8
+
+STAGE/stg57_metal_harbor_2p/flutter_particle.c:
+	.text       start:0x000169CC end:0x00017284
+	.rodata     start:0x00000700 end:0x00000748
+
+
+common/collision_volume.c:
+	.text       start:0x00017284 end:0x00017628
+	.rodata     start:0x00000748 end:0x00000750
+
+common/sine_particle.c:
+	.text       start:0x00017628 end:0x00017C90
+	.rodata     start:0x00000750 end:0x00000784
+
+STAGE/stg57_metal_harbor_2p/create_drift_particle.c:
+	.bss        start:0x00000950 end:0x00000954
+	.text       start:0x00017C90 end:0x000189C0
+	.rodata     start:0x00000788 end:0x000007D8
+	.data       start:0x0013E458 end:0x0013E658 align:8
+
+STAGE/stg57/collision_marker.c:
+	.text       start:0x000189C0 end:0x00018B30
+	.data       start:0x0013E658 end:0x0013E6B8
+
+common/snow_particle.c:
+	.text       start:0x00018B30 end:0x00019548
+	.rodata     start:0x000007D8 end:0x00000818
+
+common/randomized_particle.c:
+	.text       start:0x00019548 end:0x0001996C
+	.rodata     start:0x00000818 end:0x00000844
+
+STAGE/stg57_metal_harbor_2p/six_point_particle.c:
+	.text       start:0x0001996C end:0x0001A174
+	.rodata     start:0x00000848 end:0x00000870
+	.bss        start:0x00000958 end:0x00000964 align:8
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001A174 end:0x0001A330
+	.rodata     start:0x00000870 end:0x00000898
+
+common/expanding_effect.c:
+	.text       start:0x0001A330 end:0x0001A62C
+	.rodata     start:0x00000898 end:0x000008B8
+
+STAGE/stg57_metal_harbor_2p/wphole.c:
+	.text       start:0x0001A62C end:0x0001B66C
+	.rodata     start:0x000008B8 end:0x00000908
+	.data       start:0x0013F130 end:0x0013F168 align:8
+
+STAGE/shared/archive_keys/stage_message_files.c:
+	.text       start:0x0001B66C end:0x0001B810
+	.data       start:0x0013F168 end:0x0013F175 align:8
+
+
+stg57D/triple_spring.c:
+	.text       start:0x0001B810 end:0x0001BCAC
+	.rodata     start:0x00000908 end:0x00000924
+
+STAGE/stg57_metal_harbor_2p/dash_pad_draw_chunk.c:
+	.bss        start:0x00000968 end:0x0000096C
+	.text       start:0x0001BCAC end:0x0001C1D0
+	.rodata     start:0x00000928 end:0x00000948
+
+common/mobile_land_repeat.c:
+	.text       start:0x0001C1D0 end:0x0001C654
+	.rodata     start:0x00000948 end:0x00000964
+
+
+STAGE/stg57_metal_harbor_2p/model_box_helpers.c:
+	.text       start:0x0001C654 end:0x0001C850
+	.data       start:0x00140AC0 end:0x001417E8 align:8
+
+STAGE/stg57_metal_harbor_2p/bunchin_platform.c:
+	.text       start:0x0001C850 end:0x0001DCAC
+	.rodata     start:0x00000968 end:0x000009AC
+	.data       start:0x00141800 end:0x00142B94 align:32
+	.bss        start:0x00000970 end:0x00000974 align:8
+
+STAGE/stg57_metal_harbor_2p/chao_key.c:
+	.text       start:0x0001DCAC end:0x0001E76C
+	.rodata     start:0x000009B0 end:0x000009FC
+	.bss        start:0x00000978 end:0x0000097C align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001E76C end:0x0001EB20
+	.rodata     start:0x00000A00 end:0x00000A20
+
+STAGE/stg57_metal_harbor_2p/o_chao_container.c:
+	.text       start:0x0001EB20 end:0x0001F3A4
+	.text       start:0x0001F3A4 end:0x0001F490
+	.bss        start:0x00000980 end:0x00000984
+	.rodata     start:0x00000A20 end:0x00000A68
+	.data       start:0x00143F20 end:0x001446B0 align:32
+
+STAGE/stg57_metal_harbor_2p/iron_container.c:
+	.text       start:0x0001F490 end:0x000200A8
+	.rodata     start:0x00000A68 end:0x00000AB0
+	.bss        start:0x00000988 end:0x0000098C align:8
+	.data       start:0x001446C0 end:0x001453A8 align:32
+
+STAGE/stg57_metal_harbor_2p/wood_container.c:
+	.text       start:0x000200A8 end:0x00020EEC
+	.rodata     start:0x00000AB0 end:0x00000B04
+	.bss        start:0x00000990 end:0x00000994 align:8
+	.data       start:0x001453C0 end:0x00146398 align:32
+
+STAGE/stg57_metal_harbor_2p/ring_placement.c:
+	.text       start:0x00020EEC end:0x0002183C
+	.rodata     start:0x00000B08 end:0x00000B1C
+	.data       start:0x00146398 end:0x0014639D align:8
+
+
+STAGE/stg57_metal_harbor_2p/placement_target.c:
+	.text       start:0x00022240 end:0x00022C64
+	.rodata     start:0x00000B40 end:0x00000B60
+	.data       start:0x001473F0 end:0x00147444 align:8
+	.bss        start:0x000009A0 end:0x00000FE8 align:8
+
+
+
+STAGE/stg57_metalharbor_2p/particle_emitter.c:
+	.text       start:0x00022C64 end:0x00023638
+	.rodata     start:0x00000B60 end:0x00000B90
+	.data       start:0x00147448 end:0x001474C4 align:8
+
+STAGE/stg57_metal_harbor_2p/emerald.c:
+	.text       start:0x00023638 end:0x00026448
+	.rodata     start:0x00000B90 end:0x00000BE8
+	.bss        start:0x00000FE8 end:0x00000FEC align:8
+
+
+STAGE/stg57_metal_harbor_2p/goal_ring_task.c:
+	.text       start:0x00026448 end:0x00027764
+	.rodata     start:0x00000BE8 end:0x00000C40
+	.bss        start:0x00000FF0 end:0x00000FF4 align:8
+
+
+STAGE/stg57_metal_harbor_2p/hint_box.c:
+	.text       start:0x00027764 end:0x00028184
+	.rodata     start:0x00000C40 end:0x00000C6C
+	.data       start:0x0014EA50 end:0x0014EA88 align:8
+	.bss        start:0x00000FF8 end:0x00000FFC align:8
+
+STAGE/stg57_metal_harbor_2p/rotating_platform.c:
+	.text       start:0x00028184 end:0x00028CF0
+	.rodata     start:0x00000C70 end:0x00000C98
+	.data       start:0x001503F0 end:0x001504D4
+	.bss        start:0x00001000 end:0x00001004 align:8
+
+STAGE/stg57_metal_harbor_2p/ground_item_controller.c:
+	.text       start:0x00028CF0 end:0x00029E98
+	.rodata     start:0x00000C98 end:0x00000CD0
+	.bss        start:0x00001008 end:0x0000100C align:8
+	.data start:0x001514A0 end:0x001514AB align:8
+
+
+
+
+STAGE/stg57_metal_harbor_2p/item_monitor.c:
+	.text       start:0x00029E98 end:0x0002AA14
+	.text       start:0x0002AA14 end:0x0002AB40
+	.data       start:0x001514B0 end:0x00151F58 align:8
+	.rodata     start:0x00000CD0 end:0x00000D0C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x0002AB40 end:0x0002B810
+	.data       start:0x00151F58 end:0x001528B0
+	.rodata     start:0x00000D10 end:0x00000D54
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x0002B810 end:0x0002C1C4
+	.rodata     start:0x00000D58 end:0x00000DA4
+
+common/triggered_solid_motion.c:
+	.text       start:0x0002C1C4 end:0x0002CBE0
+	.rodata     start:0x00000DA8 end:0x00000DDC
+
+stg57D/conditional_item.c:
+	.text       start:0x0002CBE0 end:0x0002CDF8
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002CDF8 end:0x0002DD6C
+	.rodata     start:0x00000DE0 end:0x00000E10
+
+common/conditional_spring.c:
+	.text       start:0x0002DD6C end:0x0002E0A0
+
+common/activation_field.c:
+	.text       start:0x0002E0A0 end:0x0002F2BC
+	.rodata     start:0x00000E10 end:0x00000E38
+
+STAGE/stg57_metal_harbor_2p/stage_interaction.c:
+	.text       start:0x0002F2BC end:0x0002FD20
+	.rodata     start:0x00000E38 end:0x00000E68
+	.data       start:0x001539A0 end:0x001557C8 align:32
+
+STAGE/stg57_metal_harbor_2p/upgrade_item.c:
+	.text       start:0x0002FD20 end:0x00031E70
+	.rodata     start:0x00000E68 end:0x00000ED8
+	.data       start:0x001557C8 end:0x0016ADB6 align:8
+	.bss        start:0x00001010 end:0x00001018 align:8
+
+STAGE/stg57_metal_harbor_2p/omochao_fallback_dialogue.c:
+	.text       start:0x00032888 end:0x00036C94
+	.rodata     start:0x00000ED8 end:0x00000FBC
+	.data       start:0x0016B440 end:0x001702C4 align:32
+
+STAGE/stg57_metal_harbor_2p/fragment_collapse.c:
+	.data       start:0x00171620 end:0x00172780 align:32
+	.text       start:0x00036C94 end:0x00037760
+	.rodata     start:0x00000FC0 end:0x00001008
+	.bss        start:0x00001028 end:0x00001030 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x000377BC end:0x00039A78
+	.rodata     start:0x00001008 end:0x000010A0
+	.data       start:0x00172780 end:0x00174000
+	.bss        start:0x00001030 end:0x00001040
+
+
+common/range_task_idle.c:
+	.text       start:0x00039A78 end:0x00039AA0
+
+STAGE/stg57_metal_harbor_2p/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00039AA0 end:0x0003B704
+	.rodata     start:0x000010A0 end:0x00001138
+	.data       start:0x00174000 end:0x00177CCC align:32
+
+STAGE/stg57_metal_harbor_2p/switch_movable.c:
+	.text       start:0x0003B704 end:0x0003D3B4
+	.rodata     start:0x00001138 end:0x000011C8
+	.data       start:0x00177CE0 end:0x0017AC60 align:32
+
+STAGE/stg57_metal_harbor_2p/savepoint.c:
+	.text       start:0x0003D3B4 end:0x0003E444
+	.rodata     start:0x000011C8 end:0x000011FC
+	.data       start:0x0017AC60 end:0x0017CFBC
+	.bss        start:0x00001040 end:0x00001044 align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0003EAA8 end:0x0003FF54
+	.rodata     start:0x00001200 end:0x00001250
+
+STAGE/stg57_metalharbor_2p/o_skull.c:
+	.text       start:0x0003FF74 end:0x000407AC
+	.rodata     start:0x00001250 end:0x00001288
+
+stg57D/soap_switch.c:
+	.text       start:0x000407AC end:0x00040998
+
+STAGE/stg57_metal_harbor_2p/o_solid_box.c:
+	.text       start:0x00040998 end:0x00040CD0
+	.rodata     start:0x00001288 end:0x000012B0
+
+
+common/chunk_model_display.c:
+	.text       start:0x00040CD0 end:0x00040D3C
+
+STAGE/stg57_metal_harbor_2p/o_spring.c:
+	.text       start:0x00040D3C end:0x00041E60
+	.rodata     start:0x000012B0 end:0x0000130C
+	.bss        start:0x00001058 end:0x0000105C
+	.data       start:0x00180E20 end:0x001838A0 align:32
+
+common/phase_particle.c:
+	.text       start:0x00041E60 end:0x000431B4
+	.rodata     start:0x00001310 end:0x0000136C
+
+common/pressure_point_registry.c:
+	.text       start:0x000431B4 end:0x00043248
+
+STAGE/stg57_metalharbor_2p/bouncing_switch_dispatch.c:
+	.text       start:0x00043248 end:0x000432C0
+
+
+STAGE/stg57_metalharbor_2p/bouncing_switch.c:
+	.text       start:0x000432C0 end:0x000449F8
+	.rodata     start:0x00001370 end:0x000013F8
+
+STAGE/stg57_metal_harbor_2p/spring_player_platform.c:
+	.text       start:0x000449F8 end:0x00045F40
+	.rodata     start:0x000013F8 end:0x00001458
+	.data       start:0x00186360 end:0x0018640C align:8
+	.bss        start:0x00001060 end:0x00001064 align:8
+
+common/player_reward_trigger.c:
+	.text       start:0x00045FC8 end:0x000461F4
+	.rodata     start:0x00001458 end:0x00001460
+
+
+common/streak.c:
+	.text       start:0x00046358 end:0x0004690C
+	.rodata     start:0x00001468 end:0x00001490
+
+
+STAGE/stg57_metal_harbor_2p/enemy_bomb.c:
+	.text       start:0x0004690C end:0x00048388
+	.rodata     start:0x00001490 end:0x00001524
+	.bss        start:0x00001068 end:0x0000106C align:8
+
+STAGE/stg57_metal_harbor_2p/attachment_projectile.c:
+	.text       start:0x00048388 end:0x00049328
+	.rodata     start:0x00001528 end:0x00001580
+	.bss        start:0x00001070 end:0x00001074 align:8
+
+
+
+STAGE/shared/shrinking_sprite_with_texture_owner/shrinking_sprite.c:
+	.text       start:0x00049328 end:0x00049898
+	.rodata     start:0x00001580 end:0x000015C0
+	.bss        start:0x00001078 end:0x0000107C align:8
+
+STAGE/stg57_metal_harbor_2p/enemy_bullet.c:
+	.text       start:0x00049898 end:0x0004A600
+	.rodata     start:0x000015C0 end:0x00001604
+	.bss        start:0x00001080 end:0x00001084 align:8
+
+STAGE/stg57/enemy_laser.c:
+	.text       start:0x0004A600 end:0x0004B170
+	.rodata     start:0x00001608 end:0x00001640
+	.bss        start:0x00001088 end:0x0000108C align:8
+
+
+STAGE/stg57_metal_harbor_2p/fade_sprite_with_queue.c:
+	.text       start:0x0004B170 end:0x0004B780
+	.rodata     start:0x00001640 end:0x000016D4
+	.bss        start:0x00001090 end:0x00003098 align:8
+
+common/enemy_light/enemy_light_with_texture_task.c:
+	.text       start:0x0004B780 end:0x0004B8DC
+	.bss        start:0x00003098 end:0x0000309C align:8
+
+STAGE/stg57_metal_harbor_2p/timed_burst_with_spawn.c:
+	.text       start:0x0004B8DC end:0x0004CD20
+	.text       start:0x0004CD20 end:0x0004CE4C
+	.rodata     start:0x000016D8 end:0x00001794
+	.data       start:0x00188FC8 end:0x0018AF2B align:8
+	.bss        start:0x000030A0 end:0x000030A4 align:8
+
+
+
+OBJECT/shared/animated_enemy/texture_task/animated_enemy.c:
+	.text       start:0x0004CE4C end:0x0004CE88
+	.text       start:0x0004CE88 end:0x0004DC68
+	.rodata     start:0x00001798 end:0x000017E0
+	.data       start:0x0018CE18 end:0x0018CE34
+	.bss        start:0x000030A8 end:0x000030AC align:8
+
+
+
+
+STAGE/stg57_metal_harbor_2p/enemy_shouko.c:
+	.text       start:0x000501EC end:0x0005285C
+	.rodata     start:0x00001880 end:0x00001910
+	.data       start:0x00195248 end:0x00198DBC align:8
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_00001C80_text.c; complete allocated sections retained.
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_000023BC_text.c; complete allocated sections retained.
+STAGE/stg57_metalharbor_2p/bcol.c:
+	.text       start:0x0000224C end:0x00002414
+	.rodata     start:0x000000A0 end:0x000000A4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_00008ED8_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_0001C134_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_0003FF54_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x0003FF54 end:0x0003FF74
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_00045F40_text.c; complete allocated sections retained.
+STAGE/stg57_metal_harbor_2p/o_wsmmls.c:
+	.text        start:0x00045F40 end:0x00045FC8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_0004DC68_text.c; complete allocated sections retained.
+STAGE/stg57_metal_harbor_2p/kumi_enemy.c:
+	.text       start:0x0004DC68 end:0x000501B0
+	.rodata     start:0x000017E0 end:0x0000187C
+	.data       start:0x001951F8 end:0x00195244 align:8
+	.bss        start:0x000030B0 end:0x000030C4 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_000501B0_text.c; complete allocated sections retained.
+stg47D/common/shouko_texture_cleanup.c:
+	.text        start:0x000501B0 end:0x000501EC
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg57D/auto_00_0005285C_text.c; complete allocated sections retained.
+STAGE/stg57_metal_harbor_2p/kyoko_actor.c:
+	.text       start:0x0005285C end:0x00054CBC
+	.rodata     start:0x00001910 end:0x000019D0
+	.data       start:0x00198DC0 end:0x0019C82C align:8
+	.bss        start:0x000030D0 end:0x000030D4 align:8
+
+# Original unit src/OBJECT/stg57D/assets/data100_74CC0.c; typed stock Raw and final PLF exports exact.
+stg57D/assets/ginja_scene_assets.c:
+	.data       start:0x000CAF40 end:0x00136FFC align:32
+
+
+
+# Original unit src/OBJECT/stg57D/assets/data100_26760.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_59E90.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_22AD8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_188020.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_186410.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_140AC0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13C7A0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13E6C0.c; typed stock Raw and final PLF exports exact.
+stg57D/assets/snow_textures.c:
+	.data       start:0x0013E6B8 end:0x0013E760 align:8
+
+# Original unit src/OBJECT/stg57D/assets/data100_12AB8.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_17AC00.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13DEA0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_1387F0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_1885C8.c; typed stock Raw and final PLF exports exact.
+stg57D/assets/bullet_trail_model.c:
+	.data       start:0x00188020 end:0x00188C60 align:8
+
+# Original unit src/OBJECT/stg57D/assets/data100_13E980.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13C790.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13C630.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13DE98.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13E6B8.c; typed stock Raw and final PLF exports exact.
+
+
+# Original unit src/OBJECT/stg57D/assets/data100_D70.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0412.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0436.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0439.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0113.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_BC780.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_19BFC0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13C2E0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13C610.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_13C778.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_1514A0.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggm0146.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0415.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggs0416.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0401.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_geometry/ggc0397.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_deep_geometry/dgg0438.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0114.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/bulk_tiny_geometry/tgg0115.c; typed stock Raw and final PLF exports exact.
+
+# Original unit src/OBJECT/stg57D/assets/data100_140BE0.c; typed stock Raw and final PLF exports exact.
+
+
+
+# Native Original aligned word neighbour; no Source or matching credit.
+# Native Original aligned word neighbour; no Source or matching credit.
+STAGE/stg57_metalharbor_2p/stage_services.c:
+	.text       start:0x00031E70 end:0x00032888
+
+common/message_cycle.c:
+	.text       start:0x0003E444 end:0x0003EAA8
+
+
+
+
+stg57D/assets/model_resources.c:
+	.data start:0x00006140 end:0x0000AB94 align:32
+
+
+
+
+
+
+stg57D/assets/ninja_meshes.c:
+	.data       start:0x0013A440 end:0x0013C629 align:8
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00037760 end:0x000377BC
+
+STAGE/stg57_metalharbor_2p/reward_trigger_display_hook.c:
+	.text       start:0x000461F4 end:0x000461F8
+
+STAGE/stg57_metalharbor_2p/chunk_prop.c:
+	.text       start:0x000461F8 end:0x00046358
+	.rodata     start:0x00001460 end:0x00001464
+	.data       start:0x00186410 end:0x00186968 align:8
+
+STAGE/stg57_metalharbor_2p/assets/bombfire_model.c:
+	.data       start:0x0013D5B0 end:0x0013DC54 align:8
+
+STAGE/stg57_metalharbor_2p/assets/item_icon_textures.c:
+	.data       start:0x0013DC58 end:0x0013DE93 align:8
+
+STAGE/stg57_metalharbor_2p/assets/lens_flare_textures.c:
+	.data       start:0x0013DF60 end:0x0013E3B0 align:8
+
+
+STAGE/stg57_metalharbor_2p/assets/chao_key_models.c:
+	.data       start:0x00142B98 end:0x00143398 align:8
+
+STAGE/stg57_metalharbor_2p/assets/chao_pipe_model.c:
+	.data       start:0x001433E8 end:0x00143EC0
+
+
+STAGE/stg57_metalharbor_2p/assets/placement_target_chunk_models.c:
+	.data       start:0x001463A0 end:0x001473F0 align:8
+
+
+STAGE/stg57_metalharbor_2p/assets/hint_box_textures.c:
+	.data       start:0x0014DBA8 end:0x0014E8E0 align:8
+
+STAGE/stg57_metalharbor_2p/assets/sikake_01_geometry.c:
+	.data       start:0x0014EA88 end:0x001503B0 align:8
+
+
+
+
+STAGE/stg57_metalharbor_2p/assets/object_meshes.c:
+	.data       start:0x001702E0 end:0x0017161C align:32
+
+
+
+STAGE/stg57_metalharbor_2p/assets/sikake_12_13_16_models.c:
+	.data       start:0x0017CFC0 end:0x0018019F align:32
+
+STAGE/stg57_metalharbor_2p/assets/sikake_25_chunk_geometry.c:
+	.data       start:0x001801A0 end:0x00180AE8 align:8
+
+STAGE/stg57_metalharbor_2p/assets/enemy_bomb_models.c:
+	.data       start:0x00186968 end:0x001875E8 align:8
+
+
+STAGE/stg57_metalharbor_2p/assets/phasing_enemy_models.c:
+	.data       start:0x0018AF30 end:0x0018CDA0 align:8
+
+
+
+
+
+
+
+
+stg57D/assets/object_dispatch_table.c:
+	.data       start:0x00138B70 end:0x0013A43E align:8
+
+
+stg57D/assets/snow_and_splash_particle_styles.c:
+	.data       start:0x0013E760 end:0x0013EA14 align:8
+
+
+stg57D/assets/hint_box_overlay_models.c:
+	.data       start:0x0014E8E0 end:0x0014EA50 align:8
+
+stg57D/assets/ground_monitor_runtime_records.c:
+	.data       start:0x00151370 end:0x001514A0 align:8
+
+stg57D/assets/upgrade_item_registry.c:
+	.data       start:0x0016ADB8 end:0x0016B42F align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg57D/assets/animated_enemy_runtime.c:
+	.data       start:0x0018CDA0 end:0x0018CE17 align:8
+
+
+
+
+stg57D/assets/rolling_mobile_settings.c:
+	.data       start:0x00022A98 end:0x00022AD4 align:8
+
+
+stg57D/assets/chao_key_runtime_controls.c:
+	.data       start:0x00143398 end:0x001433E8 align:8
+
+stg57D/assets/chao_pipe_settings.c:
+	.data       start:0x00143EC0 end:0x00143F04 align:8
+
+
+stg57D/assets/rotating_platform_texture_entries.c:
+	.data       start:0x001503B0 end:0x001503F0 align:8
+
+
+
+stg57D/assets/bomber_texture_list.c:
+	.data       start:0x0018E9C0 end:0x0018EA00 align:8
+
+stg57D/assets/kumi_enemy_variant_models_motions_and_textures.c:
+	.data       start:0x0018EA00 end:0x001951F6 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+stg57D/assets/attachment_matrix.c:
+	.bss        start:0x00000080 end:0x000000B4 align:8
+
+
+
+
+
+stg57D/assets/capture_registry_storage.c:
+	.bss        start:0x00000508 end:0x00000910 align:8
+
+
+stg57D/assets/object_fog_state.c:
+	.bss        start:0x00000918 end:0x0000091C align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00001018 end:0x00001028 align:8
+
+
+
+stg19D/assets/hint_message_cycle_state.c:
+	.bss        start:0x00001048 end:0x00001058 align:8

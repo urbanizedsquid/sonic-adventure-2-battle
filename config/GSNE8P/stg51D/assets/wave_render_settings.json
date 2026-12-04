@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shortdeck_2p_short_deck_update_water_waves_float_value!.data:0x0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_0"
+    },
+    {
+      "symbol": "shortdeck_2p_short_deck_update_water_waves_float_value_2!.data:0x4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_4"
+    },
+    {
+      "symbol": "shortdeck_2p_short_deck_update_water_waves_float_value_3!.data:0xc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_51_data_C"
+    },
+    {
+      "symbol": "wave_render_settings_signed_word!.data:0x8",
+      "format": "asset:s32",
+      "name": "ASSET_wave_render_settings_signed_word"
+    }
+  ]
+}

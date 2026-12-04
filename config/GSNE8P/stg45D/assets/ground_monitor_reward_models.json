@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x300f8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "sand_ocean_2p_ground_monitor_reward_models_collision_shapes_01!.data:0x2f5d0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_sand_ocean_2p_ground_monitor_reward_models_collision_shapes_01"
+    },
+    {
+      "symbol": "sand_ocean_2p_ground_monitor_reward_models_collision_shapes_02!.data:0x2f630",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_sand_ocean_2p_ground_monitor_reward_models_collision_shapes_02"
+    },
+    {
+      "symbol": "sand_ocean_2p_ground_monitor_reward_models_expmanexec_name!.data:0x2f700",
+      "format": "asset:u8:11",
+      "name": "ASSET_sand_ocean_2p_ground_monitor_reward_models_expmanexec_name"
+    },
+    {
+      "symbol": "sand_ocean_2p_item_monitor_model2_polygons!.data:0x2f76c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_lbl_45_data_2F76C"
+    },
+    {
+      "symbol": "sand_ocean_2p_item_monitor_model1_polygons!.data:0x2faf8",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_45_data_2FAF8"
+    },
+    {
+      "symbol": "sand_ocean_2p_item_monitor_model0_polygons!.data:0x2fdd0",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_45_data_2FDD0"
+    },
+    {
+      "symbol": "sand_ocean_2p_ground_monitor_reward_models_vertices_01!.data:0x2f804",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_sand_ocean_2p_ground_monitor_reward_models_vertices_01"
+    },
+    {
+      "symbol": "sand_ocean_2p_ground_monitor_reward_models_vertices_02!.data:0x2fc5c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sand_ocean_2p_ground_monitor_reward_models_vertices_02"
+    },
+    {
+      "symbol": "sand_ocean_2p_ground_monitor_reward_models_vertices_03!.data:0x2ff84",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_sand_ocean_2p_ground_monitor_reward_models_vertices_03"
+    }
+  ]
+}

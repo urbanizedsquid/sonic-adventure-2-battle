@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x10ec10",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x10ed48",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x10ee80",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_1_1_materials!.data:0x10eff0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_1_2_materials!.data:0x10f040",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_1_1_display_list!.data:0x10f060",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_1_2_display_list!.data:0x10f160",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x10f23c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x10f284",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x10f2cc",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_2_1_materials!.data:0x10f33c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_2_1_display_list!.data:0x10f3a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_model_3_vertex_arrays_1_components!.data:0x10f44c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_model_3_vertex_arrays_2_components!.data:0x10f854",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_model_3_vertex_arrays_3_components!.data:0x10fc5c",
+      "format": "asset:NJS_TEX:252",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_1_materials!.data:0x11008c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_2_materials!.data:0x1100dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_3_materials!.data:0x1100e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_4_materials!.data:0x1100ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_4_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_5_materials!.data:0x1100f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_5_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_1_display_list!.data:0x110100",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_2_display_list!.data:0x110240",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_3_display_list!.data:0x1103a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_4_display_list!.data:0x1103c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_4_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_geometry_meshes_3_5_display_list!.data:0x110400",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_pyramid_cave_spring_platform_models_geometry_meshes_3_5_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_ninja_materials!.data:0x1105ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_spring_platform_models_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_model_meshes_1_indices!.data:0x110600",
+      "format": "asset:Sint16:24",
+      "name": "ASSET_pyramid_cave_spring_platform_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_model_points!.data:0x110648",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pyramid_cave_spring_platform_models_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_spring_platform_models_model_normals!.data:0x1106a8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_pyramid_cave_spring_platform_models_model_normals"
+    }
+  ]
+}

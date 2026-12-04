@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_ring_seed_color!.data:0x42a48",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_king_boom_boo_ring_seed_color"
+    },
+    {
+      "symbol": "kingBoomBooRingSeedGravity!.data:0x42a58",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_42A58"
+    },
+    {
+      "symbol": "kingBoomBooRingSeedBounce!.data:0x42a54",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_42A54"
+    },
+    {
+      "symbol": "kingBoomBooRingSeedDrag!.data:0x42a50",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_85_data_42A50"
+    }
+  ]
+}

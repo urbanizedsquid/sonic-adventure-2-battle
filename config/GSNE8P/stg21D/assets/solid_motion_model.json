@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_kd_door_fragment_velocity!.data:0x859e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_21_data_859E4"
+    },
+    {
+      "symbol": "sand_ocean_emit_solid_motion_fragments_float_one_1!.data:0x859dc",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_emit_solid_motion_fragments_float_one_1"
+    },
+    {
+      "symbol": "sand_ocean_emit_solid_motion_fragments_float_one_2!.data:0x859e0",
+      "format": "asset:f32",
+      "name": "ASSET_sand_ocean_emit_solid_motion_fragments_float_one_2"
+    },
+    {
+      "symbol": "sand_ocean_solid_motion_model_collision_shapes_1!.data:0x857fc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_sand_ocean_solid_motion_model_collision_shapes_1"
+    },
+    {
+      "symbol": "sand_ocean_solid_motion_model_collision_shapes_2!.data:0x858ec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_sand_ocean_solid_motion_model_collision_shapes_2"
+    },
+    {
+      "symbol": "sand_ocean_solid_motion_model_harmonics_1!.data:0x857b4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_sand_ocean_solid_motion_model_harmonics_1"
+    },
+    {
+      "symbol": "sand_ocean_solid_motion_model_harmonics_2!.data:0x857cc",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_sand_ocean_solid_motion_model_harmonics_2"
+    },
+    {
+      "symbol": "sand_ocean_solid_motion_model_harmonics_3!.data:0x857e4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_sand_ocean_solid_motion_model_harmonics_3"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "HINT_MESSAGE_TASK_NAME!.data:0x250428",
+      "format": "asset:u8:14",
+      "name": "ASSET_HINT_MESSAGE_TASK_NAME"
+    },
+    {
+      "symbol": "HINT_TIMER_TASK_NAME!.data:0x250414",
+      "format": "asset:u8:17",
+      "name": "ASSET_HINT_TIMER_TASK_NAME"
+    },
+    {
+      "symbol": "city_escape_rotating_pickup_opacity_marker!.rodata:0x1258",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_rodata_1258"
+    }
+  ]
+}

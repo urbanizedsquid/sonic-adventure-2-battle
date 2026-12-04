@@ -1,0 +1,1439 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_geometry_materials!.data:0xfadc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_geometry_materials"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_1!.data:0x4dc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_1"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_1_meshes_1_indices!.data:0x4f0",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_1_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_1_points!.data:0x588",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_1_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_2!.data:0x750",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_2"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_2_model_meshes_1_indices!.data:0x764",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_2_model_points!.data:0x7c4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_2_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_3!.data:0x8e4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_3"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_3_meshes_1_indices!.data:0x8f8",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_3_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_3_points!.data:0x990",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_3_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_4!.data:0xb58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_4"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_4_model_meshes_1_indices!.data:0xb6c",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_4_model_points!.data:0xc68",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_4_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_5!.data:0xf68",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_5"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_5_model_meshes_1_indices!.data:0xf7c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_5_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_5_model_points!.data:0xfa0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_5_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_6!.data:0x1030",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_6"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_6_model_meshes_1_indices!.data:0x1044",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_6_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_6_model_points!.data:0x1068",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_6_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_7!.data:0x10f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_7"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_7_model_meshes_1_indices!.data:0x110c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_7_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_7_model_points!.data:0x1130",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_7_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_8!.data:0x11c0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_8"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_8_model_meshes_1_indices!.data:0x11d4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_8_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_8_model_points!.data:0x11f8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_8_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_9!.data:0x1288",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_9"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_9_model_meshes_1_indices!.data:0x129c",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_9_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_9_model_points!.data:0x1320",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_9_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_10!.data:0x14b8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_10"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_10_model_meshes_1_indices!.data:0x14cc",
+      "format": "asset:Sint16:62",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_10_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_10_model_points!.data:0x1560",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_10_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_11!.data:0x171c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_11"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_11_model_meshes_1_indices!.data:0x1730",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_11_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_11_model_points!.data:0x17bc",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_11_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_12!.data:0x1984",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_12"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_12_model_meshes_1_indices!.data:0x1998",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_12_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_12_model_points!.data:0x1a20",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_12_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_13!.data:0x1bd0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_13"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_13_model_meshes_1_indices!.data:0x1be4",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_13_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_13_model_points!.data:0x1ce0",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_13_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_14!.data:0x1f50",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_14"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_14_model_meshes_1_indices!.data:0x1f64",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_14_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_14_model_points!.data:0x1fd8",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_14_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_15!.data:0x2128",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_15"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_15_model_meshes_1_indices!.data:0x213c",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_15_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_15_model_points!.data:0x21d8",
+      "format": "asset:NJS_POINT3:29",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_15_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_16!.data:0x2394",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_16"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_16_model_meshes_1_indices!.data:0x23a8",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_16_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_16_model_points!.data:0x2438",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_16_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_17!.data:0x25c4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_17"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_17_model_meshes_1_indices!.data:0x25d8",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_17_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_17_model_points!.data:0x2664",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_17_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_18!.data:0x27f0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_18"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_18_model_meshes_1_indices!.data:0x2804",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_18_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_18_model_points!.data:0x2888",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_18_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_19!.data:0x29e4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_19"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_19_model_meshes_1_indices!.data:0x29f8",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_19_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_19_model_points!.data:0x2a74",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_19_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_20!.data:0x2bd0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_20"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_20_model_meshes_1_indices!.data:0x2be4",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_20_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_20_model_points!.data:0x2c3c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_20_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_21!.data:0x2d68",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_21"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_21_model_meshes_1_indices!.data:0x2d7c",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_21_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_21_model_points!.data:0x2dd4",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_21_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_22!.data:0x2f00",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_22"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_22_model_meshes_1_indices!.data:0x2f14",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_22_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_22_model_points!.data:0x2f68",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_22_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_23!.data:0x3070",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_23"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_23_model_meshes_1_indices!.data:0x3084",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_23_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_23_model_points!.data:0x30d8",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_23_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_24!.data:0x31e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_24"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_24_model_meshes_1_indices!.data:0x31f4",
+      "format": "asset:Sint16:72",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_24_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_24_model_points!.data:0x329c",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_24_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_25!.data:0x3494",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_25"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_25_model_meshes_1_indices!.data:0x34a8",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_25_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_25_model_points!.data:0x354c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_25_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_26!.data:0x36e4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_26"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_26_model_meshes_1_indices!.data:0x36f8",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_26_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_26_model_points!.data:0x3778",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_26_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_27!.data:0x3904",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_27"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_27_model_meshes_1_indices!.data:0x3918",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_27_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_27_model_points!.data:0x39f0",
+      "format": "asset:NJS_POINT3:39",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_27_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_28!.data:0x3c24",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_28"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_28_model_meshes_1_indices!.data:0x3c38",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_28_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_28_model_points!.data:0x3cbc",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_28_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_29!.data:0x3e30",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_29"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_29_model_meshes_1_indices!.data:0x3e44",
+      "format": "asset:Sint16:64",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_29_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_29_model_points!.data:0x3edc",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_29_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_30!.data:0x40b0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_30"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_30_model_meshes_1_indices!.data:0x40c4",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_30_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_30_model_points!.data:0x4154",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_30_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_31!.data:0x4328",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_31"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_31_model_meshes_1_indices!.data:0x433c",
+      "format": "asset:Sint16:106",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_31_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_31_model_points!.data:0x4428",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_31_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_32!.data:0x46c8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_32"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_32_model_meshes_1_indices!.data:0x46dc",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_32_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_32_model_points!.data:0x47bc",
+      "format": "asset:NJS_POINT3:46",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_32_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_33!.data:0x4a44",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_33"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_33_model_meshes_1_indices!.data:0x4a58",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_33_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_33_model_points!.data:0x4ab8",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_33_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_34!.data:0x4c08",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_34"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_34_model_meshes_1_indices!.data:0x4c1c",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_34_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_34_model_points!.data:0x4c7c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_34_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_35!.data:0x4dcc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_35"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_35_model_meshes_1_indices!.data:0x4de0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_35_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_35_model_points!.data:0x4ea0",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_35_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_36!.data:0x5110",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_36"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_36_model_meshes_1_indices!.data:0x5124",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_36_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_36_model_points!.data:0x5290",
+      "format": "asset:NJS_POINT3:70",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_36_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_37!.data:0x5638",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_37"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_37_model_meshes_1_indices!.data:0x564c",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_37_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_37_model_points!.data:0x5730",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_37_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_38!.data:0x59d0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_38"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_38_model_meshes_1_indices!.data:0x59e4",
+      "format": "asset:Sint16:108",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_38_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_38_model_points!.data:0x5ad4",
+      "format": "asset:NJS_POINT3:42",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_38_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_39!.data:0x5d2c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_39"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_39_model_meshes_1_indices!.data:0x5d40",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_39_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_39_model_points!.data:0x5e04",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_39_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_40!.data:0x6050",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_40"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_40_model_meshes_1_indices!.data:0x6064",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_40_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_40_model_points!.data:0x6128",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_40_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_41!.data:0x6374",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_41"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_41_model_meshes_1_indices!.data:0x6388",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_41_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_41_model_points!.data:0x644c",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_41_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_42!.data:0x6674",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_42"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_42_model_meshes_1_indices!.data:0x6688",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_42_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_42_model_points!.data:0x6700",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_42_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_43!.data:0x6874",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_43"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_43_model_meshes_1_indices!.data:0x6888",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_43_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_43_model_points!.data:0x6900",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_43_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_44!.data:0x6a74",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_44"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_44_model_meshes_1_indices!.data:0x6a88",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_44_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_44_model_points!.data:0x6b6c",
+      "format": "asset:NJS_POINT3:80",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_44_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_45!.data:0x6f8c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_45"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_45_model_meshes_1_indices!.data:0x6fa0",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_45_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_45_model_points!.data:0x7094",
+      "format": "asset:NJS_POINT3:53",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_45_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_46!.data:0x7370",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_46"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_46_model_meshes_1_indices!.data:0x7384",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_46_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_46_model_points!.data:0x7408",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_46_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_47!.data:0x7600",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_47"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_47_model_meshes_1_indices!.data:0x7614",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_47_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_47_model_points!.data:0x7694",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_47_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_48!.data:0x7874",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_48"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_48_model_meshes_1_indices!.data:0x7888",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_48_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_48_model_points!.data:0x7908",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_48_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_49!.data:0x7ae8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_49"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_49_meshes_1_indices!.data:0x7afc",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_49_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_49_points!.data:0x7b80",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_49_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_50!.data:0x7d90",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_50"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_50_meshes_1_indices!.data:0x7da4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_50_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_50_points!.data:0x7dc8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_50_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_51!.data:0x7e58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_51"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_51_model_meshes_1_indices!.data:0x7e6c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_51_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_51_model_points!.data:0x7e90",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_51_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_52!.data:0x7f20",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_52"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_52_meshes_1_indices!.data:0x7f34",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_52_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_52_points!.data:0x7f80",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_52_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_53!.data:0x8070",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_53"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_53_meshes_1_indices!.data:0x8084",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_53_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_53_points!.data:0x80d0",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_53_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_54!.data:0x81c0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_54"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_54_model_meshes_1_indices!.data:0x81d4",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_54_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_54_model_points!.data:0x8230",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_54_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_55!.data:0x83e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_55"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_55_model_meshes_1_indices!.data:0x83f4",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_55_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_55_model_points!.data:0x846c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_55_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_56!.data:0x867c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_56"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_56_model_meshes_1_indices!.data:0x8690",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_56_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_56_model_points!.data:0x8708",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_56_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_57!.data:0x8918",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_57"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_57_model_meshes_1_indices!.data:0x892c",
+      "format": "asset:Sint16:254",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_57_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_57_model_points!.data:0x8b40",
+      "format": "asset:NJS_POINT3:114",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_57_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_58!.data:0x90f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_58"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_58_model_meshes_1_indices!.data:0x910c",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_58_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_58_model_points!.data:0x9310",
+      "format": "asset:NJS_POINT3:110",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_58_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_59!.data:0x9898",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_59"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_59_model_meshes_1_indices!.data:0x98ac",
+      "format": "asset:Sint16:250",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_59_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_59_model_points!.data:0x9ab8",
+      "format": "asset:NJS_POINT3:109",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_59_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_60!.data:0xa034",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_60"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_60_model_meshes_1_indices!.data:0xa048",
+      "format": "asset:Sint16:248",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_60_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_60_model_points!.data:0xa250",
+      "format": "asset:NJS_POINT3:113",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_60_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_61!.data:0xa7fc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_61"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_61_model_meshes_1_indices!.data:0xa810",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_61_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_61_model_points!.data:0xa878",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_61_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_62!.data:0xaa58",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_62"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_62_model_meshes_1_indices!.data:0xaa6c",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_62_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_62_model_points!.data:0xaab0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_62_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_63!.data:0xabd0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_63"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_63_model_meshes_1_indices!.data:0xabe4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_63_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_63_model_points!.data:0xac30",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_63_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_64!.data:0xad80",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_64"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_64_model_meshes_1_indices!.data:0xad94",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_64_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_64_model_points!.data:0xade0",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_64_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_65!.data:0xaf30",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_65"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_65_model_meshes_1_indices!.data:0xaf44",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_65_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_65_model_points!.data:0xaf90",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_65_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_66!.data:0xb0e0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_66"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_66_model_meshes_1_indices!.data:0xb0f4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_66_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_66_model_points!.data:0xb140",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_66_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_67!.data:0xb290",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_67"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_67_model_meshes_1_indices!.data:0xb2a4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_67_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_67_model_points!.data:0xb2f0",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_67_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_68!.data:0xb440",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_68"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_68_model_meshes_1_indices!.data:0xb454",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_68_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_68_model_points!.data:0xb4a0",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_68_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_69!.data:0xb5f0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_69"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_69_model_meshes_1_indices!.data:0xb604",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_69_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_69_model_points!.data:0xb68c",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_69_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_70!.data:0xb8fc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_70"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_70_model_meshes_1_indices!.data:0xb910",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_70_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_70_model_points!.data:0xb998",
+      "format": "asset:NJS_POINT3:44",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_70_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_71!.data:0xbc08",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_71"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_71_model_meshes_1_indices!.data:0xbc1c",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_71_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_71_model_points!.data:0xbc5c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_71_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_72!.data:0xbd7c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_72"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_72_model_meshes_1_indices!.data:0xbd90",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_72_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_72_model_points!.data:0xbdd0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_72_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_73!.data:0xbef0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_73"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_73_model_meshes_1_indices!.data:0xbf04",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_73_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_73_model_points!.data:0xbf44",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_73_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_74!.data:0xc064",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_74"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_74_model_meshes_1_indices!.data:0xc078",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_74_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_74_model_points!.data:0xc0c4",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_74_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_75!.data:0xc214",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_75"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_75_model_meshes_1_indices!.data:0xc228",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_75_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_75_model_points!.data:0xc26c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_75_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_76!.data:0xc3a4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_76"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_76_model_meshes_1_indices!.data:0xc3b8",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_76_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_76_model_points!.data:0xc430",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_76_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_77!.data:0xc640",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_77"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_77_model_meshes_1_indices!.data:0xc654",
+      "format": "asset:Sint16:48",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_77_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_77_model_points!.data:0xc6cc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_77_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_78!.data:0xc8dc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_78"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_78_model_meshes_1_indices!.data:0xc8f0",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_78_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_78_model_points!.data:0xc970",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_78_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_79!.data:0xcbb0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_79"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_79_model_meshes_1_indices!.data:0xcbc4",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_79_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_79_model_points!.data:0xcbfc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_79_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_80!.data:0xccec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_80"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_80_model_meshes_1_indices!.data:0xcd00",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_80_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_80_model_points!.data:0xcd40",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_80_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_81!.data:0xce60",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_81"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_81_model_meshes_1_indices!.data:0xce74",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_81_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_81_model_points!.data:0xceb4",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_81_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_82!.data:0xcfd4",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_82"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_82_model_meshes_1_indices!.data:0xcfe8",
+      "format": "asset:Sint16:104",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_82_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_82_model_points!.data:0xd0d0",
+      "format": "asset:NJS_POINT3:82",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_82_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_83!.data:0xd508",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_83"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_83_meshes_1_indices!.data:0xd51c",
+      "format": "asset:Sint16:234",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_83_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_model_83_points!.data:0xd708",
+      "format": "asset:NJS_POINT3:106",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_model_83_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_84!.data:0xdc60",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_84"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_84_model_meshes_1_indices!.data:0xdc74",
+      "format": "asset:Sint16:260",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_84_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_84_model_points!.data:0xde94",
+      "format": "asset:NJS_POINT3:118",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_84_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_85!.data:0xe47c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_85"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_85_model_meshes_1_indices!.data:0xe490",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_85_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_85_model_points!.data:0xe4f8",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_85_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_86!.data:0xe6d8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_86"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_86_model_meshes_1_indices!.data:0xe6ec",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_86_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_86_model_points!.data:0xe710",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_86_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_87!.data:0xe7a0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_87"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_87_model_meshes_1_indices!.data:0xe7b4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_87_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_87_model_points!.data:0xe7d8",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_87_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_88!.data:0xe868",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_88"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_88_model_meshes_1_indices!.data:0xe87c",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_88_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_88_model_points!.data:0xe8a0",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_88_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_89!.data:0xe930",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_89"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_89_model_meshes_1_indices!.data:0xe944",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_89_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_89_model_points!.data:0xe990",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_89_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_90!.data:0xeae0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_90"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_90_model_meshes_1_indices!.data:0xeaf4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_90_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_90_model_points!.data:0xeb40",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_90_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_91!.data:0xec90",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_91"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_91_model_meshes_1_indices!.data:0xeca4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_91_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_91_model_points!.data:0xecf0",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_91_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_92!.data:0xee40",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_92"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_92_model_meshes_1_indices!.data:0xee54",
+      "format": "asset:Sint16:74",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_92_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_92_model_points!.data:0xef00",
+      "format": "asset:NJS_POINT3:60",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_92_model_points"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_ninja_materials_93!.data:0xf230",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_ninja_materials_93"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_93_model_meshes_1_indices!.data:0xf244",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_93_model_meshes_1_indices"
+    },
+    {
+      "symbol": "wild_canyon_sdk_scene_assets_object_93_model_points!.data:0xf284",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_wild_canyon_sdk_scene_assets_object_93_model_points"
+    },
+    {
+      "symbol": "wild_canyon_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components!.data:0xf374",
+      "format": "asset:NJS_POINT3:72",
+      "name": "ASSET_wild_canyon_ginja_scene_assets_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "wild_canyon_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components!.data:0xf6d4",
+      "format": "asset:Uint32:72",
+      "name": "ASSET_wild_canyon_ginja_scene_assets_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "wild_canyon_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components!.data:0xf7f4",
+      "format": "asset:NJS_TEX:138",
+      "name": "ASSET_wild_canyon_ginja_scene_assets_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "wild_canyon_ginja_scene_assets_geometry_meshes_1_1_materials!.data:0xfa5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_wild_canyon_ginja_scene_assets_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "wild_canyon_ginja_scene_assets_geometry_meshes_1_2_materials!.data:0xfaac",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_wild_canyon_ginja_scene_assets_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "wild_canyon_ginja_scene_assets_geometry_meshes_1_3_materials!.data:0xfabc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_wild_canyon_ginja_scene_assets_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "wild_canyon_ginja_scene_assets_geometry_meshes_1_4_materials!.data:0xfacc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_wild_canyon_ginja_scene_assets_geometry_meshes_1_4_materials"
+    }
+  ]
+}

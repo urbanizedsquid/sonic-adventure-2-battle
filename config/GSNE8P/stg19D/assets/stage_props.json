@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "sonic_shadow_stage_props_constant_storage!.rodata:0x1c8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:10",
+      "name": "ASSET_sonic_shadow_stage_props_constant_storage"
+    }
+  ]
+}

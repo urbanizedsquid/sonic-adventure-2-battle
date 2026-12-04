@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "EmeraldPickupCollision!.data:0x404e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_EmeraldPickupCollision"
+    },
+    {
+      "symbol": "emerald_collision_shapes!.data:0x40548",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_emerald_collision_shapes"
+    },
+    {
+      "symbol": "emerald_signed_word_02!.data:0x404d4",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_signed_word_02"
+    },
+    {
+      "symbol": "emerald_unsigned_word!.data:0x404d0",
+      "format": "asset:s32",
+      "name": "ASSET_emerald_unsigned_word"
+    },
+    {
+      "symbol": "emerald_points!.data:0x40514",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_emerald_points"
+    }
+  ]
+}

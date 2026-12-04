@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_modmod_cnk_position_stream14_records_bank!.data:0x824e4",
+      "format": "asset:Fields_R_u32_u32_A14_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_shared_modmod_cnk_position_stream14_records_bank"
+    },
+    {
+      "symbol": "shared_modmod_cnk_position_stream8_records_bank!.data:0x823c4",
+      "format": "asset:Fields_R_u32_u32_A8_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_shared_modmod_cnk_position_stream8_records_bank"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ShortPyramid2pSceneFloatValues_02!.rodata:0x1970",
+      "format": "asset:float:1",
+      "name": "ASSET_ShortPyramid2pSceneFloatValues_02"
+    },
+    {
+      "symbol": "ShortPyramid2pSceneFloatValues_03!.rodata:0x19a0",
+      "format": "asset:float:2",
+      "name": "ASSET_ShortPyramid2pSceneFloatValues_03"
+    }
+  ]
+}

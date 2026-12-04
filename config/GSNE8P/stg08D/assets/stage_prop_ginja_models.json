@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_sikake_uv_keys_records!.data:0x5519c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_A2_s16_E",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_sikake_uv_keys_records"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_collision_shapes_1!.data:0x549bc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_collision_shapes_1"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_collision_shapes_2!.data:0x55200",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_collision_shapes_2"
+    },
+    {
+      "symbol": "security_hall_spring_damping!.data:0x549f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_8_data_549F4"
+    },
+    {
+      "symbol": "security_hall_update_triple_spring_float_one!.data:0x549f0",
+      "format": "asset:f32",
+      "name": "ASSET_security_hall_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "security_hall_update_triple_spring_float_quarter!.data:0x549ec",
+      "format": "asset:f32",
+      "name": "ASSET_security_hall_update_triple_spring_float_quarter"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_materials_1!.data:0x53f88",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_materials_1"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_materials_2!.data:0x53fd8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_materials_2"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_materials_3!.data:0x53fe0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_materials_3"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_materials_4!.data:0x54754",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_materials_4"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_materials_5!.data:0x547a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_materials_5"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_materials_6!.data:0x547ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_materials_6"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_chunk_model_1_polygon_list!.data:0x54a1c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_chunk_model_2_polygon_list!.data:0x55030",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_meshes_1_1_display_list!.data:0x54000",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_meshes_1_2_display_list!.data:0x540c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_meshes_1_3_display_list!.data:0x54120",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_meshes_1_4_display_list!.data:0x54160",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_meshes_2_1_display_list!.data:0x547c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_meshes_2_2_display_list!.data:0x548e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_geometry_meshes_2_3_display_list!.data:0x54940",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_points_1!.data:0x53978",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_points_1"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_points_2!.data:0x54244",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_points_2"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x53d80",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_textures_1"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_textures_2!.data:0x545d4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_textures_2"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_vectors_1!.data:0x53b7c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_vectors_1"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_vectors_2!.data:0x5440c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_vectors_2"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_vertex_list_1!.data:0x54cb8",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_vertex_list_1"
+    },
+    {
+      "symbol": "security_hall_stage_prop_ginja_models_vertex_list_2!.data:0x55088",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_security_hall_stage_prop_ginja_models_vertex_list_2"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_chunk_vertex_model_arena_uv_program_records!.data:0xcf384",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A11_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_E",
+      "name": "ASSET_egg_golem_chunk_vertex_model_arena_uv_program_records"
+    },
+    {
+      "symbol": "egg_golem_chunk_vertex_model_chunk_object_model_polygon_list!.data:0xcf4a4",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_egg_golem_chunk_vertex_model_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "egg_golem_chunk_vertex_model_vertex_list_1!.data:0xcf0e0",
+      "format": "asset:CnkDiffuseStream40",
+      "name": "ASSET_egg_golem_chunk_vertex_model_vertex_list_1"
+    },
+    {
+      "symbol": "egg_golem_chunk_vertex_model_vertex_list_2!.data:0xcf5d8",
+      "format": "asset:CnkDiffuseStream25",
+      "name": "ASSET_egg_golem_chunk_vertex_model_vertex_list_2"
+    }
+  ]
+}

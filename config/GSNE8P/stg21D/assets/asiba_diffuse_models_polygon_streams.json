@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_10_polygon_list!.data:0x42774",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_10_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_11_polygon_list!.data:0x42870",
+      "format": "asset:Sint16:38",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_11_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_12_polygon_list!.data:0x42974",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_12_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_5_polygon_list!.data:0x42188",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_8_polygon_list!.data:0x42570",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_8_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_9_polygon_list!.data:0x42660",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_9_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_10!.data:0x429d0",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_10"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_3!.data:0x421bc",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_3"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_6!.data:0x425b8",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_6"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_7!.data:0x426bc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_7"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_8!.data:0x427c8",
+      "format": "asset:CnkDiffuseStream7",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_8"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_9!.data:0x428bc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_9"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_3_polygon_list!.data:0x41200",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_4_polygon_list!.data:0x4155c",
+      "format": "asset:Sint16:500",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_6_polygon_list!.data:0x42234",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_7_polygon_list!.data:0x42434",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_7_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_1!.data:0x4134c",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_1"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_2!.data:0x41944",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_2"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_4!.data:0x422f0",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_4"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_vertex_list_5!.data:0x42498",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_vertex_list_5"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_1_polygons!.data:0x40278",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_1_vertices!.data:0x403c4",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_2_polygons!.data:0x405f4",
+      "format": "asset:Sint16:492",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "sand_ocean_asiba_diffuse_models_chunk_model_2_vertices!.data:0x409cc",
+      "format": "asset:CnkDiffuseStream127",
+      "name": "ASSET_sand_ocean_asiba_diffuse_models_chunk_model_2_vertices"
+    }
+  ]
+}

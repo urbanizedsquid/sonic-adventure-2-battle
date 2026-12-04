@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "adx_fs_e9040822_adxf_null_adxf_stop_text!.rodata:0x80178b38",
+      "format": "asset:u8:36",
+      "name": "ASSET_adx_fs_e9040822_adxf_null_adxf_stop_text"
+    },
+    {
+      "symbol": "adx_fs_e9081901_illigal_parameter_fname_null_adxf_open_text!.rodata:0x80178d08",
+      "format": "asset:u8:50",
+      "name": "ASSET_adx_fs_e9081901_illigal_parameter_fname_null_adxf_open_text"
+    },
+    {
+      "symbol": "adx_fs_afs_text!.sdata2:0x803b11b0",
+      "format": "asset:u8:4",
+      "name": "ASSET_adx_fs_afs_text"
+    }
+  ]
+}

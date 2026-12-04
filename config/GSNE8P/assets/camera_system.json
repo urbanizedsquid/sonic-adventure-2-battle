@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "collect_camera_collision_volumes_float_one!.sdata2:0x803b00f8",
+      "format": "asset:f32",
+      "name": "ASSET_collect_camera_collision_volumes_float_one"
+    },
+    {
+      "symbol": "cameraReciprocalSqrtCorrection!.sdata2:0x803b00f0",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_cameraReciprocalSqrtCorrection"
+    },
+    {
+      "symbol": "intersect_camera_line_sphere_double_half!.sdata2:0x803b00e8",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_intersect_camera_line_sphere_double_half"
+    },
+    {
+      "symbol": "main_angle_pair_table!.data:0x801cbc40",
+      "format": "asset:Fields_R_s32_s32_E:60",
+      "name": "ASSET_main_angle_pair_table"
+    }
+  ]
+}

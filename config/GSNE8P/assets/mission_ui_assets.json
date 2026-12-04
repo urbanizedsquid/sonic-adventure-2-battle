@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "missionTextureEggman!.sdata2:0x803af480",
+      "format": "asset:u8:3",
+      "name": "ASSET_missionTextureEggman"
+    },
+    {
+      "symbol": "missionTextureKnuckles!.sdata2:0x803af470",
+      "format": "asset:u8:3",
+      "name": "ASSET_missionTextureKnuckles"
+    },
+    {
+      "symbol": "missionTextureRouge!.sdata2:0x803af47c",
+      "format": "asset:u8:3",
+      "name": "ASSET_missionTextureRouge"
+    },
+    {
+      "symbol": "missionTextureShadow!.sdata2:0x803af478",
+      "format": "asset:u8:3",
+      "name": "ASSET_missionTextureShadow"
+    },
+    {
+      "symbol": "missionTextureSonic!.sdata2:0x803af46c",
+      "format": "asset:u8:3",
+      "name": "ASSET_missionTextureSonic"
+    },
+    {
+      "symbol": "missionTextureTails!.sdata2:0x803af474",
+      "format": "asset:u8:3",
+      "name": "ASSET_missionTextureTails"
+    },
+    {
+      "symbol": "stageTitleNumberFormat!.sdata2:0x803af458",
+      "format": "asset:u8:5",
+      "name": "ASSET_stageTitleNumberFormat"
+    },
+    {
+      "symbol": "stage_title_path_number_36!.sdata2:0x803af460",
+      "format": "asset:u8:3",
+      "name": "ASSET_stage_title_path_number_36"
+    },
+    {
+      "symbol": "stage_title_path_number_70!.sdata2:0x803af468",
+      "format": "asset:u8:3",
+      "name": "ASSET_stage_title_path_number_70"
+    },
+    {
+      "symbol": "stage_title_path_number_71!.sdata2:0x803af464",
+      "format": "asset:u8:3",
+      "name": "ASSET_stage_title_path_number_71"
+    }
+  ]
+}

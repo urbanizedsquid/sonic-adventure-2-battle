@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_shouko_collision_shapes_03!.data:0x1589f8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_enemy_shouko_collision_shapes_03"
+    },
+    {
+      "symbol": "enemy_shouko_points!.data:0x158a30",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_enemy_shouko_points"
+    },
+    {
+      "symbol": "enemy_shouko_unsigned_word!.data:0x158a28",
+      "format": "asset:u32:2",
+      "name": "ASSET_enemy_shouko_unsigned_word"
+    }
+  ]
+}

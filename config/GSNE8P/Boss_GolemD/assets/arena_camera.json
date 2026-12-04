@@ -1,0 +1,184 @@
+{
+  "members": [
+    {
+      "symbol": "CloseFollowDistance!.data:0x45c",
+      "format": "asset:f32",
+      "name": "ASSET_CloseFollowDistance"
+    },
+    {
+      "symbol": "CloseFollowHeightScale!.data:0x458",
+      "format": "asset:f32",
+      "name": "ASSET_CloseFollowHeightScale"
+    },
+    {
+      "symbol": "CloseFollowRadius!.data:0x454",
+      "format": "asset:f32",
+      "name": "ASSET_CloseFollowRadius"
+    },
+    {
+      "symbol": "CloseGroundDistance!.data:0x3cc",
+      "format": "asset:f32",
+      "name": "ASSET_CloseGroundDistance"
+    },
+    {
+      "symbol": "CloseGroundOffset!.data:0x3c8",
+      "format": "asset:f32",
+      "name": "ASSET_CloseGroundOffset"
+    },
+    {
+      "symbol": "ExplosionDistance!.data:0x460",
+      "format": "asset:f32",
+      "name": "ASSET_ExplosionDistance"
+    },
+    {
+      "symbol": "ExplosionHeight!.data:0x464",
+      "format": "asset:f32",
+      "name": "ASSET_ExplosionHeight"
+    },
+    {
+      "symbol": "ExplosionPitch!.data:0x468",
+      "format": "asset:s32",
+      "name": "ASSET_ExplosionPitch"
+    },
+    {
+      "symbol": "ExplosionYaw!.data:0x46c",
+      "format": "asset:s32",
+      "name": "ASSET_ExplosionYaw"
+    },
+    {
+      "symbol": "FollowDistance!.data:0x450",
+      "format": "asset:f32",
+      "name": "ASSET_FollowDistance"
+    },
+    {
+      "symbol": "FollowHeightScale!.data:0x3e0",
+      "format": "asset:f32",
+      "name": "ASSET_FollowHeightScale"
+    },
+    {
+      "symbol": "FollowRadius!.data:0x3dc",
+      "format": "asset:f32",
+      "name": "ASSET_FollowRadius"
+    },
+    {
+      "symbol": "GroundBlend!.data:0x43c",
+      "format": "asset:f32",
+      "name": "ASSET_GroundBlend"
+    },
+    {
+      "symbol": "GroundDistance!.data:0x3c0",
+      "format": "asset:f32",
+      "name": "ASSET_GroundDistance"
+    },
+    {
+      "symbol": "GroundOffset!.data:0x3bc",
+      "format": "asset:f32",
+      "name": "ASSET_GroundOffset"
+    },
+    {
+      "symbol": "GroundPitch!.data:0x3b8",
+      "format": "asset:s32",
+      "name": "ASSET_GroundPitch"
+    },
+    {
+      "symbol": "ImpactBlend!.data:0x448",
+      "format": "asset:f32",
+      "name": "ASSET_ImpactBlend"
+    },
+    {
+      "symbol": "ImpactDistance!.data:0x444",
+      "format": "asset:f32",
+      "name": "ASSET_ImpactDistance"
+    },
+    {
+      "symbol": "ImpactDistanceScale!.data:0x440",
+      "format": "asset:f32",
+      "name": "ASSET_ImpactDistanceScale"
+    },
+    {
+      "symbol": "ImpactMinDistance!.data:0x44c",
+      "format": "asset:f32",
+      "name": "ASSET_ImpactMinDistance"
+    },
+    {
+      "symbol": "ImpactPitch!.data:0x3c4",
+      "format": "asset:s32",
+      "name": "ASSET_ImpactPitch"
+    },
+    {
+      "symbol": "ImpactThreshold!.data:0x3e4",
+      "format": "asset:f32",
+      "name": "ASSET_ImpactThreshold"
+    },
+    {
+      "symbol": "OrbitFirstDistance!.data:0x3d4",
+      "format": "asset:f32",
+      "name": "ASSET_OrbitFirstDistance"
+    },
+    {
+      "symbol": "OrbitHeight!.data:0x3d0",
+      "format": "asset:f32",
+      "name": "ASSET_OrbitHeight"
+    },
+    {
+      "symbol": "OrbitRotation!.data:0x438",
+      "format": "asset:s32",
+      "name": "ASSET_OrbitRotation"
+    },
+    {
+      "symbol": "OrbitSecondDistance!.data:0x3d8",
+      "format": "asset:f32",
+      "name": "ASSET_OrbitSecondDistance"
+    },
+    {
+      "symbol": "OrbitSpeed!.data:0x430",
+      "format": "asset:f32",
+      "name": "ASSET_OrbitSpeed"
+    },
+    {
+      "symbol": "OrbitYawOffset!.data:0x434",
+      "format": "asset:s32",
+      "name": "ASSET_OrbitYawOffset"
+    },
+    {
+      "symbol": "PlayerHeightDistance!.data:0x48c",
+      "format": "asset:f32",
+      "name": "ASSET_PlayerHeightDistance"
+    },
+    {
+      "symbol": "RadialDistance!.data:0x478",
+      "format": "asset:f32",
+      "name": "ASSET_RadialDistance"
+    },
+    {
+      "symbol": "RadialFarDistance!.data:0x488",
+      "format": "asset:f32",
+      "name": "ASSET_RadialFarDistance"
+    },
+    {
+      "symbol": "RadialFarRadius!.data:0x480",
+      "format": "asset:f32",
+      "name": "ASSET_RadialFarRadius"
+    },
+    {
+      "symbol": "RadialHeight!.data:0x474",
+      "format": "asset:f32",
+      "name": "ASSET_RadialHeight"
+    },
+    {
+      "symbol": "RadialNearDistance!.data:0x484",
+      "format": "asset:f32",
+      "name": "ASSET_RadialNearDistance"
+    },
+    {
+      "symbol": "RadialNearRadius!.data:0x47c",
+      "format": "asset:f32",
+      "name": "ASSET_RadialNearRadius"
+    },
+    {
+      "symbol": "RadialPitch!.data:0x470",
+      "format": "asset:s32",
+      "name": "ASSET_RadialPitch"
+    }
+  ]
+}

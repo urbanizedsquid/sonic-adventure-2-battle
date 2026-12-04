@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "RunTriggeredAnimationHeightFactor!.data:0x148f8",
+      "format": "asset:f32",
+      "name": "ASSET_RunTriggeredAnimationHeightFactor"
+    },
+    {
+      "symbol": "RunTriggeredAnimationRadiusFactor!.data:0x148fc",
+      "format": "asset:f32",
+      "name": "ASSET_RunTriggeredAnimationRadiusFactor"
+    },
+    {
+      "symbol": "RunTriggeredAnimationSoundVolume!.data:0x14900",
+      "format": "asset:s32",
+      "name": "ASSET_RunTriggeredAnimationSoundVolume"
+    },
+    {
+      "symbol": "dry_lagoon_2p_chunk_scene_shape_keys_shape_01!.data:0x11040",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_chunk_scene_shape_keys_shape_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_chunk_scene_shape_keys_shape_02!.data:0x11844",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_chunk_scene_shape_keys_shape_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_chunk_scene_shape_keys_shape_03!.data:0x12048",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_chunk_scene_shape_keys_shape_03"
+    },
+    {
+      "symbol": "dry_lagoon_2p_chunk_scene_shape_keys_shape_04!.data:0x1284c",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_chunk_scene_shape_keys_shape_04"
+    },
+    {
+      "symbol": "dry_lagoon_2p_chunk_scene_shape_keys_shape_05!.data:0x13050",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_chunk_scene_shape_keys_shape_05"
+    },
+    {
+      "symbol": "dry_lagoon_2p_chunk_scene_shape_keys_shape_06!.data:0x13854",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_chunk_scene_shape_keys_shape_06"
+    },
+    {
+      "symbol": "dry_lagoon_2p_chunk_scene_shape_keys_shape_07!.data:0x14058",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_2p_chunk_scene_shape_keys_shape_07"
+    }
+  ]
+}

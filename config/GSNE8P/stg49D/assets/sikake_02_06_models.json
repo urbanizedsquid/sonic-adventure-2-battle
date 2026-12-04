@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "AquaticMine2pSikake0206ModelsCollisionShapes!.data:0x3dfc0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_AquaticMine2pSikake0206ModelsCollisionShapes"
+    },
+    {
+      "symbol": "AquaticMine2pSikake0206ModelsSikakeUvKeys!.data:0x3df5c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_A10_R_s16_s16_E_E",
+      "name": "ASSET_AquaticMine2pSikake0206ModelsSikakeUvKeys"
+    }
+  ]
+}

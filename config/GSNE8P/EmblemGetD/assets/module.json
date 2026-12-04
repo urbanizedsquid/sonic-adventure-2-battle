@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "congratulationsSpriteFrames!.data:0x1450",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_congratulationsSpriteFrames"
+    }
+  ]
+}

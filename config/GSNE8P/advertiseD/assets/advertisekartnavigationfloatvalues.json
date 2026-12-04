@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseKartNavigationFloatValues!.rodata:0x828",
+      "format": "asset:f32:2",
+      "name": "ASSET_AdvertiseKartNavigationFloatValues"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkinderClassroomAlParameterColor!.rodata:0xe98",
+      "format": "asset:Fields_R_u32_E",
+      "name": "ASSET_ChaostgkinderClassroomAlParameterColor"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomCharacters_08!.rodata:0xfb8",
+      "format": "asset:u8:2",
+      "name": "ASSET_ChaostgkinderClassroomCharacters_08"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomFloatConstant_02!.rodata:0xee8",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderClassroomFloatConstant_02"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomFloatConstant_18!.rodata:0xf28",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderClassroomFloatConstant_18"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomFloatConstant_24!.rodata:0xf40",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderClassroomFloatConstant_24"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomTextureAnimationValues!.data:0x49c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:15",
+      "name": "ASSET_ChaostgkinderClassroomTextureAnimationValues"
+    },
+    {
+      "symbol": "kindergartenLessonLayoutCenterFactor!.rodata:0xee4",
+      "format": "asset:f32",
+      "name": "ASSET_kindergartenLessonLayoutCenterFactor"
+    },
+    {
+      "symbol": "chao_stg_kinder_al_kinder_lesson_roster_display_float_eight!.rodata:0xf48",
+      "format": "asset:f32",
+      "name": "ASSET_chao_stg_kinder_al_kinder_lesson_roster_display_float_eight"
+    },
+    {
+      "symbol": "chao_stg_kinder_al_kinder_lesson_row_display_float_two!.rodata:0xef0",
+      "format": "asset:f32",
+      "name": "ASSET_chao_stg_kinder_al_kinder_lesson_row_display_float_two"
+    },
+    {
+      "symbol": "chao_stg_kinder_chao_k_m_adx_name!.rodata:0xfbc",
+      "format": "asset:u8:13",
+      "name": "ASSET_chao_stg_kinder_chao_k_m_adx_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_chao_k_sing_dark1_adx_name!.rodata:0xe18",
+      "format": "asset:u8:22",
+      "name": "ASSET_chao_stg_kinder_chao_k_sing_dark1_adx_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_chao_k_sing_dark2_adx_name!.rodata:0xe30",
+      "format": "asset:u8:22",
+      "name": "ASSET_chao_stg_kinder_chao_k_sing_dark2_adx_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_chao_k_sing_dark3_adx_name!.rodata:0xe48",
+      "format": "asset:u8:22",
+      "name": "ASSET_chao_stg_kinder_chao_k_sing_dark3_adx_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_chao_k_sing_hero1_adx_name!.rodata:0xdd0",
+      "format": "asset:u8:22",
+      "name": "ASSET_chao_stg_kinder_chao_k_sing_hero1_adx_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_chao_k_sing_hero2_adx_name!.rodata:0xde8",
+      "format": "asset:u8:22",
+      "name": "ASSET_chao_stg_kinder_chao_k_sing_hero2_adx_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_chao_k_sing_hero3_adx_name!.rodata:0xe00",
+      "format": "asset:u8:22",
+      "name": "ASSET_chao_stg_kinder_chao_k_sing_hero3_adx_name"
+    },
+    {
+      "symbol": "chao_stg_kinder_exit_name_01!.rodata:0xfb0",
+      "format": "asset:u8:5",
+      "name": "ASSET_chao_stg_kinder_exit_name_01"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomPositions_01!.data:0x5fc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_ChaostgkinderClassroomPositions_01"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomPositions_02!.rodata:0xe8c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_ChaostgkinderClassroomPositions_02"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomSignedWordValues_01!.data:0x41c",
+      "format": "asset:s32:21",
+      "name": "ASSET_ChaostgkinderClassroomSignedWordValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderClassroomSignedWordValues_02!.data:0x5c8",
+      "format": "asset:s32:13",
+      "name": "ASSET_ChaostgkinderClassroomSignedWordValues_02"
+    }
+  ]
+}

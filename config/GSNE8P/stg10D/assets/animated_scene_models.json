@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x8ea80",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x8eab0",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x8eac0",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_1_1_materials!.data:0x8eb10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_1_1_display_list!.data:0x8eb60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x8ebec",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x8ec1c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x8ec2c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_2_1_materials!.data:0x8ec7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_2_1_display_list!.data:0x8ece0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_1_components!.data:0x8ed6c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_2_components!.data:0x8ed9c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_3_components!.data:0x8edac",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_3_1_materials!.data:0x8edfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_3_1_display_list!.data:0x8ee60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_1_components!.data:0x8eeec",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_2_components!.data:0x8ef1c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_3_components!.data:0x8ef2c",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_4_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_4_1_materials!.data:0x8ef7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_4_1_display_list!.data:0x8efe0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_1_components!.data:0x8f06c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_2_components!.data:0x8f174",
+      "format": "asset:Uint32:22",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_3_components!.data:0x8f1cc",
+      "format": "asset:NJS_TEX:51",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_object_5_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_5_1_materials!.data:0x8f2d8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_geometry_meshes_5_1_display_list!.data:0x8f340",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_metal_harbor_animated_scene_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_float_keys!.data:0x8f46c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_animated_scene_models_float_keys"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_angle_keys_1!.data:0x8f48c",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_metal_harbor_animated_scene_models_angle_keys_1"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_angle_keys_2!.data:0x8f4ac",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_angle_keys_2"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_angle_keys_3!.data:0x8f54c",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_angle_keys_3"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_angle_keys_4!.data:0x8f5ec",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_angle_keys_4"
+    },
+    {
+      "symbol": "metal_harbor_animated_scene_models_angle_keys_5!.data:0x8f68c",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_metal_harbor_animated_scene_models_angle_keys_5"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_vectors_1!.data:0xecdb4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_vectors_1"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_vectors_2!.data:0xed0e4",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_vectors_2"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_vectors_3!.data:0xed414",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_vectors_3"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_1!.data:0xe8940",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_1"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_2!.data:0xe8a50",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_2"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_3!.data:0xe8b60",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_3"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_4!.data:0xe8c70",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_4"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_5!.data:0xe8d80",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_5"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_6!.data:0xe8e90",
+      "format": "asset:NJS_MKEY_A:17",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_6"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_14!.data:0xe905c",
+      "format": "asset:Sint16:438",
+      "name": "ASSET_chain_enemy_signed_halfword_14"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_vertex_commands_1!.data:0xe93c8",
+      "format": "asset:CnkDiffuseStream72",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_vertex_commands_1"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_15!.data:0xe98a4",
+      "format": "asset:Sint16:430",
+      "name": "ASSET_chain_enemy_signed_halfword_15"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_vertex_commands_2!.data:0xe9c00",
+      "format": "asset:CnkDiffuseStream74",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_vertex_commands_2"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_16!.data:0xea0c4",
+      "format": "asset:Sint16:456",
+      "name": "ASSET_chain_enemy_signed_halfword_16"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_vertex_commands_3!.data:0xea454",
+      "format": "asset:CnkDiffuseStream58",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_vertex_commands_3"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_1_model_polygons!.data:0xea818",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_1_model_vertices!.data:0xeab88",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_2_model_polygons!.data:0xeafec",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_2_model_vertices!.data:0xeb3c8",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_3_model_polygons!.data:0xeb94c",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_3_model_vertices!.data:0xebbb4",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_4_model_polygons!.data:0xebf70",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_object_4_model_vertices!.data:0xec054",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_17!.data:0xec1b8",
+      "format": "asset:Sint16:554",
+      "name": "ASSET_chain_enemy_signed_halfword_17"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_chunk_model_5_vertices!.data:0xec60c",
+      "format": "asset:CnkNormalStream68",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_7!.data:0xeccc8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_7"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_8!.data:0xeccf8",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_8"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_fragment_models_angle_keys_9!.data:0xecd28",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_eternal_engine_chain_enemy_fragment_models_angle_keys_9"
+    }
+  ]
+}

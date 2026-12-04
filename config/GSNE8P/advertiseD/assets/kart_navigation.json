@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "kartNavigationMessageOrigin!.data:0x9c6f8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_advertise_kart_navigation_vectors"
+    }
+  ]
+}

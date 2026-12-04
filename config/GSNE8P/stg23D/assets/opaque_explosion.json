@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "BurstCount!.data:0xf3304",
+      "format": "asset:s32",
+      "name": "ASSET_BurstCount"
+    },
+    {
+      "symbol": "BurstRise!.data:0xf32f8",
+      "format": "asset:f32",
+      "name": "ASSET_BurstRise"
+    },
+    {
+      "symbol": "BurstSize!.data:0xf3300",
+      "format": "asset:f32",
+      "name": "ASSET_BurstSize"
+    },
+    {
+      "symbol": "FirstBurstTime!.data:0xf32f0",
+      "format": "asset:f32",
+      "name": "ASSET_FirstBurstTime"
+    },
+    {
+      "symbol": "OuterRatio!.data:0xf32d0",
+      "format": "asset:f32",
+      "name": "ASSET_OuterRatio"
+    },
+    {
+      "symbol": "SecondBurstTime!.data:0xf32f4",
+      "format": "asset:f32",
+      "name": "ASSET_SecondBurstTime"
+    },
+    {
+      "symbol": "SpeedFactor!.data:0xf32fc",
+      "format": "asset:f32",
+      "name": "ASSET_SpeedFactor"
+    }
+  ]
+}

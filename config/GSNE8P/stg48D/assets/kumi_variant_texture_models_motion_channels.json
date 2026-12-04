@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_object_meshes_cnk_normal_vertex_list66!.data:0x154dc0",
+      "format": "asset:Fields_R_u32_u16_u16_A66_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_hidden_base_2p_object_meshes_cnk_normal_vertex_list66"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_uv_strip_program14!.data:0x15544c",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A17_R_s16_s16_E_E_R_s16_s16_A30_R_s16_s16_E_E_R_s16_s16_A10_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A17_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A11_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A4_R_s16_s16_E_E_R_s16_s16_A11_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_E",
+      "name": "ASSET_hidden_base_2p_object_meshes_uv_strip_program14"
+    },
+    {
+      "symbol": "kumi_enemy_collision_shapes!.data:0x15571c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kumi_enemy_collision_shapes"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_angle_keys!.data:0x15373c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_hidden_base_2p_object_meshes_angle_keys"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_vector_keys_01!.data:0x15376c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_hidden_base_2p_object_meshes_vector_keys_01"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_vector_keys_02!.data:0x1548c4",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_hidden_base_2p_object_meshes_vector_keys_02"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_01_vertices!.data:0x153998",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_hidden_base_2p_object_meshes_01_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_02_vertices!.data:0x1540a0",
+      "format": "asset:CnkNormalStream83",
+      "name": "ASSET_hidden_base_2p_object_meshes_02_vertices"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_model_polygons!.data:0x153848",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_hidden_base_2p_object_meshes_model_polygons"
+    },
+    {
+      "symbol": "hidden_base_2p_object_meshes_polygons!.data:0x153b8c",
+      "format": "asset:Sint16:650",
+      "name": "ASSET_hidden_base_2p_object_meshes_polygons"
+    },
+    {
+      "symbol": "hidden_base_2p_kumi_enemy_chunk_model_polygon_commands!.data:0x1549dc",
+      "format": "asset:Sint16:498",
+      "name": "ASSET_lbl_48_data_1549DC"
+    }
+  ]
+}

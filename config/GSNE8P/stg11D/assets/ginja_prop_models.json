@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_prop_models_ginja_materials_1!.data:0x4c7e8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_shared_ginja_prop_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_ginja_materials_3!.data:0x4d11c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z28_E",
+      "name": "ASSET_shared_ginja_prop_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_ginja_materials_4!.data:0x4d300",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_shared_ginja_prop_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_mesh_sets_1_mesh_entry_00_display_list!.data:0x4c840",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_ginja_prop_models_display_list_copy_1"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_mesh_sets_3_mesh_entry_00_display_list!.data:0x4d360",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_prop_models_display_list_copy_4"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_ginja_materials_2!.data:0x4d0cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_prop_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_components_1!.data:0x4c6fc",
+      "format": "asset:Uint32:21",
+      "name": "ASSET_shared_ginja_prop_models_components_1"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_mesh_sets_2_mesh_entry_01_display_list!.data:0x4d240",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_prop_models_display_list_copy_3"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_points_1!.data:0x4c600",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_shared_ginja_prop_models_points_1"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_texcoords_1!.data:0x4c750",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_shared_ginja_prop_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_components_2!.data:0x4cd74",
+      "format": "asset:Uint32:94",
+      "name": "ASSET_shared_ginja_prop_models_components_2"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_mesh_sets_2_mesh_entry_00_display_list!.data:0x4d140",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_ginja_prop_models_display_list_copy_2"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_points_2!.data:0x4c90c",
+      "format": "asset:NJS_POINT3:94",
+      "name": "ASSET_shared_ginja_prop_models_points_2"
+    },
+    {
+      "symbol": "shared_ginja_prop_models_texcoords_2!.data:0x4ceec",
+      "format": "asset:NJS_TEX:104",
+      "name": "ASSET_shared_ginja_prop_models_texcoords_2"
+    }
+  ]
+}

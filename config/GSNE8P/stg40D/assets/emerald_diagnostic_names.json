@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_hint_box_overlay_models_polygons_02!.data:0x8a424",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_final_chase_hint_box_overlay_models_polygons_02"
+    },
+    {
+      "symbol": "hintBoxModelVertices!.data:0x8a458",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_hintBoxModelVertices"
+    }
+  ]
+}

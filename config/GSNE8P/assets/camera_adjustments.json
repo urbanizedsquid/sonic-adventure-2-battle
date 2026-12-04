@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "camera_apply_relative_adjustment_float_one!.sdata2:0x803b0468",
+      "format": "asset:f32",
+      "name": "ASSET_camera_apply_relative_adjustment_float_one"
+    }
+  ]
+}

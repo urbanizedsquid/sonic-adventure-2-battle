@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "AL_MinimalExecutorTaskName!.rodata:0x5e78",
+      "format": "asset:u8:19",
+      "name": "ASSET_AL_MinimalExecutorTaskName"
+    },
+    {
+      "symbol": "al_calc_water_action_float_two!.rodata:0x5ed0",
+      "format": "asset:f32",
+      "name": "ASSET_al_calc_water_action_float_two"
+    },
+    {
+      "symbol": "chaoSmallAnimalFloorBounce!.rodata:0x5e98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E98"
+    },
+    {
+      "symbol": "chaoSmallAnimalBounceFriction!.rodata:0x5e9c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E9C"
+    },
+    {
+      "symbol": "chaoSmallAnimalHeldRadius!.rodata:0x5ea8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5EA8"
+    },
+    {
+      "symbol": "chaoSmallAnimalCollisionTop!.rodata:0x5e90",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E90"
+    },
+    {
+      "symbol": "chaoSmallAnimalHeldRotationBase!.rodata:0x5ea0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5EA0"
+    },
+    {
+      "symbol": "chaoSmallAnimalGravity!.rodata:0x5e8c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E8C"
+    },
+    {
+      "symbol": "chaoSmallAnimalCollisionBottom!.rodata:0x5e94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5E94"
+    },
+    {
+      "symbol": "chaoSmallAnimalHeldOffset!.rodata:0x5ea4",
+      "format": "asset:f32",
+      "name": "ASSET_chaoSmallAnimalHeldOffset"
+    },
+    {
+      "symbol": "chaoSmallAnimalModifierShadowHitOffsetY!.rodata:0x5ec8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5EC8"
+    },
+    {
+      "symbol": "chaoSmallAnimalCullRadius!.rodata:0x5eb4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5EB4"
+    },
+    {
+      "symbol": "chaoSmallAnimalAlternateModelOffsetY!.rodata:0x5ebc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5EBC"
+    },
+    {
+      "symbol": "al_minimal_displayer_float_minus_one!.rodata:0x5ec0",
+      "format": "asset:f32",
+      "name": "ASSET_al_minimal_displayer_float_minus_one"
+    },
+    {
+      "symbol": "al_minimal_displayer_float_one!.rodata:0x5eb0",
+      "format": "asset:f32",
+      "name": "ASSET_al_minimal_displayer_float_one"
+    },
+    {
+      "symbol": "al_minimal_displayer_float_two!.rodata:0x5eb8",
+      "format": "asset:f32",
+      "name": "ASSET_al_minimal_displayer_float_two"
+    },
+    {
+      "symbol": "al_minimal_displayer_float_zero!.rodata:0x5ec4",
+      "format": "asset:f32",
+      "name": "ASSET_al_minimal_displayer_float_zero"
+    },
+    {
+      "symbol": "chaoSmallAnimalShadowRadius!.rodata:0x5eac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5EAC"
+    },
+    {
+      "symbol": "al_minimal_float_one!.rodata:0x5ed4",
+      "format": "asset:f32",
+      "name": "ASSET_al_minimal_float_one"
+    },
+    {
+      "symbol": "chaoSmallAnimalReleaseHorizontalSpeedScale!.rodata:0x5ecc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_5ECC"
+    }
+  ]
+}

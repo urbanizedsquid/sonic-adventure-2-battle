@@ -1,0 +1,54 @@
+#ifndef STAGE_STG22_CHAIN_CONTEXT_H
+#define STAGE_STG22_CHAIN_CONTEXT_H
+#include <common/chain_enemy_declarations.h>
+#include <common/chain_enemy_stage_declarations.h>
+size_assert(EnemyWork,0x210);
+size_assert(EnemyAnimation,0x30);
+size_assert(ChainShapeWork,0x22C);
+size_assert(ChainFragment,0x50);
+size_assert(NJS_POINT3,12);
+size_assert(Angle3,12);
+size_assert(NJS_CNK_OBJECT,0x38);
+size_assert(CCL_INFO,0x30);
+size_assert(task,0x50);
+size_assert(taskwk,0x30);
+static_assert(OFFSET_OF(NJS_POINT3,x)==0);
+static_assert(OFFSET_OF(NJS_POINT3,y)==4);
+static_assert(OFFSET_OF(NJS_POINT3,z)==8);
+static_assert(OFFSET_OF(Angle3,x)==0);
+static_assert(OFFSET_OF(Angle3,y)==4);
+static_assert(OFFSET_OF(Angle3,z)==8);
+static_assert(OFFSET_OF(NJS_CNK_OBJECT,pos)==8);
+static_assert(OFFSET_OF(NJS_CNK_OBJECT,ang)==0x14);
+static_assert(OFFSET_OF(ChainFragment,frame)==0);
+static_assert(OFFSET_OF(ChainFragment,object)==4);
+static_assert(OFFSET_OF(ChainFragment,velocity)==0x3C);
+static_assert(OFFSET_OF(ChainFragment,direction)==0x48);
+static_assert(OFFSET_OF(ChainFragment,value4C)==0x4C);
+static_assert(OFFSET_OF(ChainShapeWork,maximumX)==4);
+static_assert(OFFSET_OF(ChainShapeWork,minimumX)==8);
+static_assert(OFFSET_OF(ChainShapeWork,maximumZ)==0xC);
+static_assert(OFFSET_OF(ChainShapeWork,minimumZ)==0x10);
+static_assert(OFFSET_OF(EnemyWork,activationDelay)==0x48);
+static_assert(OFFSET_OF(EnemyWork,homePosition)+OFFSET_OF(NJS_POINT3,y)==0x5C);
+static_assert(OFFSET_OF(EnemyWork,animation)+OFFSET_OF(EnemyAnimation,frame)==0x1E0);
+static_assert(OFFSET_OF(EnemyWork,animation)+OFFSET_OF(EnemyAnimation,motion)==0x1F2);
+static_assert(OFFSET_OF(EnemyWork,animation)+OFFSET_OF(EnemyAnimation,request)==0x1F3);
+static_assert(OFFSET_OF(task,ptp)==8);
+static_assert(OFFSET_OF(task,exec)==0x10);
+static_assert(OFFSET_OF(task,twp)==0x34);
+static_assert(OFFSET_OF(task,mwp)==0x38);
+static_assert(OFFSET_OF(task,awp)==0x40);
+static_assert(OFFSET_OF(taskwk,mode)==0);
+static_assert(OFFSET_OF(taskwk,smode)==1);
+static_assert(OFFSET_OF(taskwk,flag)==4);
+static_assert(OFFSET_OF(taskwk,wtimer)==6);
+static_assert(OFFSET_OF(taskwk,ang)==8);
+static_assert(OFFSET_OF(taskwk,pos)==0x14);
+static_assert(OFFSET_OF(taskwk,scl)==0x20);
+static_assert(OFFSET_OF(taskwk,cwp)==0x2C);
+static_assert(OFFSET_OF(colliwk,info)==0xC);
+static_assert(OFFSET_OF(CCL_INFO,center)==8);
+static_assert(OFFSET_OF(CCL_INFO,push)==2);
+static_assert(OFFSET_OF(Sa2GameState,timeStopMask)==0x37);
+#endif

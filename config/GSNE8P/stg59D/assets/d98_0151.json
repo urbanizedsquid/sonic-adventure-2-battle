@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_fire_pot_sound_activation_distance!.data:0x14b94",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_59_data_14B94"
+    },
+    {
+      "symbol": "death_chamber_2p_fire_pot_sound_volume!.data:0x14b90",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_14B90"
+    },
+    {
+      "symbol": "death_chamber_2p_lion_head_model_points!.data:0x14c28",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_death_chamber_2p_lion_head_model_points"
+    },
+    {
+      "symbol": "death_chamber_2p_lion_head_model_unsigned_words!.data:0x14d90",
+      "format": "asset:Uint32:30",
+      "name": "ASSET_death_chamber_2p_lion_head_model_unsigned_words"
+    },
+    {
+      "symbol": "death_chamber_2p_lion_head_model_texcoords!.data:0x14e08",
+      "format": "asset:NJS_TEX:76",
+      "name": "ASSET_death_chamber_2p_lion_head_model_texcoords"
+    },
+    {
+      "symbol": "death_chamber_2p_lion_head_model_ginja_materials!.data:0x14f78",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_death_chamber_2p_lion_head_model_ginja_materials"
+    }
+  ]
+}

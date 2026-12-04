@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "shared_mobile_land_models_indices_1!.data:0xdd354",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_shared_mobile_land_models_indices_1"
+    },
+    {
+      "symbol": "shared_mobile_land_models_indices_2!.data:0xdd3c8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_mobile_land_models_indices_2"
+    },
+    {
+      "symbol": "shared_mobile_land_models_indices_3!.data:0xdd3d4",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_shared_mobile_land_models_indices_3"
+    },
+    {
+      "symbol": "shared_mobile_land_models_indices_4!.data:0xdd3f0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_mobile_land_models_indices_4"
+    },
+    {
+      "symbol": "shared_mobile_land_models_ninja_materials_1!.data:0xdd304",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_shared_mobile_land_models_ninja_materials_1"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texcoords_1!.data:0xdd3fc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_shared_mobile_land_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texcoords_2!.data:0xdd4b4",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_mobile_land_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texcoords_3!.data:0xdd4c4",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_shared_mobile_land_models_texcoords_3"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texcoords_4!.data:0xdd4ec",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_mobile_land_models_texcoords_4"
+    }
+  ]
+}

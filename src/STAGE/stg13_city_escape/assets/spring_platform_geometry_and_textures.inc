@@ -1,0 +1,306 @@
+#include "assets/stg13D/spring_platform_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24)==24)?1:-1];
+extern char city_escape_sikake_02_128_label_9[14];
+extern char city_escape_sikake_03_64_label_6[13];
+extern char city_escape_sikake_06_64_label_4[13];
+extern char city_escape_sikake_11_64_label_4[13];
+extern char city_escape_sikake_17_64_label_3[13];
+extern char city_escape_sikake_21_128_label_2[14];
+extern NJS_TEXNAME city_escape_spring_platform_models_texture_names[6];
+#include <common/spring_player_platform.h>
+extern NJS_POINT3 city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components[26];
+extern NJS_VECTOR city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components[26];
+extern NJS_TEX city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components[76];
+extern GJS_ARRAY city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_1_1_materials[10];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_1_2_materials[2];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_1_1_display_list[256];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_1_2_display_list[96];
+extern GJS_MESHSET city_escape_spring_platform_models_geometry_meshes_1[2];
+extern GJS_MODEL city_escape_spring_platform_models_geometry_object_1_model;
+extern GJS_OBJECT city_escape_spring_platform_models_geometry_object_1;
+extern NJS_POINT3 city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components[6];
+extern NJS_VECTOR city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components[6];
+extern NJS_TEX city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components[12];
+extern GJS_ARRAY city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_2_1_materials[10];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_2_1_display_list[64];
+extern GJS_MESHSET city_escape_spring_platform_models_geometry_meshes_2[1];
+extern GJS_MODEL city_escape_spring_platform_models_geometry_object_2_model;
+extern GJS_OBJECT city_escape_spring_platform_models_geometry_object_2;
+extern NJS_POINT3 city_escape_spring_platform_models_geometry_model_3_vertex_arrays_1_components[86];
+extern NJS_VECTOR city_escape_spring_platform_models_geometry_model_3_vertex_arrays_2_components[86];
+extern NJS_TEX city_escape_spring_platform_models_geometry_model_3_vertex_arrays_3_components[252];
+extern GJS_ARRAY city_escape_spring_platform_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_1_materials[10];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_2_materials[1];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_3_materials[1];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_4_materials[1];
+extern GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_5_materials[1];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_3_1_display_list[320];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_3_2_display_list[352];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_3_3_display_list[32];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_3_4_display_list[64];
+extern Uint8 city_escape_spring_platform_models_geometry_meshes_3_5_display_list[320];
+extern GJS_MESHSET city_escape_spring_platform_models_geometry_meshes_3[5];
+extern GJS_MODEL city_escape_spring_platform_models_geometry_model_3;
+
+extern NJS_MATERIAL city_escape_spring_platform_models_ninja_materials[1];
+extern Sint16 city_escape_spring_platform_models_model_meshes_1_indices[24];
+extern NJS_MESHSET_GC24 city_escape_spring_platform_models_model_meshes[1];
+extern NJS_POINT3 city_escape_spring_platform_models_model_points[8];
+extern NJS_VECTOR city_escape_spring_platform_models_model_normals[8];
+extern NJS_MODEL city_escape_spring_platform_models_model;
+
+char city_escape_sikake_02_128_label_9[14] __attribute__((aligned(4))) = "sikake_02_128";
+
+char city_escape_sikake_03_64_label_6[13] __attribute__((aligned(4))) = "sikake_03_64";
+
+char city_escape_sikake_06_64_label_4[13] __attribute__((aligned(4))) = "sikake_06_64";
+
+char city_escape_sikake_11_64_label_4[13] __attribute__((aligned(4))) = "sikake_11_64";
+
+char city_escape_sikake_17_64_label_3[13] __attribute__((aligned(4))) = "sikake_17_64";
+
+char city_escape_sikake_21_128_label_2[14] __attribute__((aligned(4))) = "sikake_21_128";
+
+NJS_TEXNAME city_escape_spring_platform_models_texture_names[6] = {
+#include "assets/stg13D/city_escape_spring_platform_models_texture_names.inc"
+    { city_escape_spring_platform_models_texture_names_fields_0(city_escape_sikake_02_128_label_9) },
+    { city_escape_spring_platform_models_texture_names_fields_1(city_escape_sikake_03_64_label_6) },
+    { city_escape_spring_platform_models_texture_names_fields_2(city_escape_sikake_06_64_label_4) },
+    { city_escape_spring_platform_models_texture_names_fields_3(city_escape_sikake_11_64_label_4) },
+    { city_escape_spring_platform_models_texture_names_fields_4(city_escape_sikake_17_64_label_3) },
+    { city_escape_spring_platform_models_texture_names_fields_5(city_escape_sikake_21_128_label_2) },
+};
+
+NJS_TEXLIST spring_player_platform_texture_list = {
+#include "assets/stg13D/spring_player_platform_texture_list.inc"
+    spring_player_platform_texture_list_fields_0(city_escape_spring_platform_models_texture_names)
+};
+
+NJS_POINT3 city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components[26] = {
+ASSET_city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components[26] = {
+ASSET_city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components[76] = {
+ASSET_city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape_s/pring_platform_models_geometry_object_1_model_vertex_arrays.inc"
+    pring_platform_models_geometry_object_1_model_vertex_arrays_fields_0(city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_1_components, city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_2_components, city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_1_1_materials[10] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_1_1_materials
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_1_2_materials[2] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_1_2_materials
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_1_1_display_list[256] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_1_1_display_list
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_1_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_1_2_display_list
+};
+
+GJS_MESHSET city_escape_spring_platform_models_geometry_meshes_1[2] = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_meshes_1.inc"
+    { city_escape_spring_platform_models_geometry_meshes_1_fields_0(city_escape_spring_platform_models_geometry_meshes_1_1_materials, city_escape_spring_platform_models_geometry_meshes_1_1_display_list) },
+    { city_escape_spring_platform_models_geometry_meshes_1_fields_1(city_escape_spring_platform_models_geometry_meshes_1_2_materials, city_escape_spring_platform_models_geometry_meshes_1_2_display_list) },
+};
+
+GJS_MODEL city_escape_spring_platform_models_geometry_object_1_model = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_object_1_model.inc"
+    city_escape_spring_platform_models_geometry_object_1_model_fields_0(city_escape_spring_platform_models_geometry_object_1_model_vertex_arrays, NULL, city_escape_spring_platform_models_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT city_escape_spring_platform_models_geometry_object_1 = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_object_1.inc"
+    city_escape_spring_platform_models_geometry_object_1_fields_0(&city_escape_spring_platform_models_geometry_object_1_model, NULL, NULL)
+};
+
+NJS_POINT3 city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components[6] = {
+ASSET_city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components[6] = {
+ASSET_city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components[12] = {
+ASSET_city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape_s/pring_platform_models_geometry_object_2_model_vertex_arrays.inc"
+    pring_platform_models_geometry_object_2_model_vertex_arrays_fields_0(city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_1_components, city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_2_components, city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_2_1_materials[10] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_2_1_materials
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET city_escape_spring_platform_models_geometry_meshes_2[1] = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_meshes_2.inc"
+    { city_escape_spring_platform_models_geometry_meshes_2_fields_0(city_escape_spring_platform_models_geometry_meshes_2_1_materials, city_escape_spring_platform_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL city_escape_spring_platform_models_geometry_object_2_model = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_object_2_model.inc"
+    city_escape_spring_platform_models_geometry_object_2_model_fields_0(city_escape_spring_platform_models_geometry_object_2_model_vertex_arrays, NULL, city_escape_spring_platform_models_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT city_escape_spring_platform_models_geometry_object_2 = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_object_2.inc"
+    city_escape_spring_platform_models_geometry_object_2_fields_0(&city_escape_spring_platform_models_geometry_object_2_model, &city_escape_spring_platform_models_geometry_object_1, NULL)
+};
+
+NJS_POINT3 city_escape_spring_platform_models_geometry_model_3_vertex_arrays_1_components[86] = {
+ASSET_city_escape_spring_platform_models_geometry_model_3_vertex_arrays_1_components
+};
+
+NJS_VECTOR city_escape_spring_platform_models_geometry_model_3_vertex_arrays_2_components[86] = {
+ASSET_city_escape_spring_platform_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX city_escape_spring_platform_models_geometry_model_3_vertex_arrays_3_components[252] = {
+ASSET_city_escape_spring_platform_models_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY city_escape_spring_platform_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg13D/city_escape/spring_platform_models_geometry_model_3_vertex_arrays.inc"
+    spring_platform_models_geometry_model_3_vertex_arrays_fields_0(city_escape_spring_platform_models_geometry_model_3_vertex_arrays_1_components, city_escape_spring_platform_models_geometry_model_3_vertex_arrays_2_components, city_escape_spring_platform_models_geometry_model_3_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_1_materials[10] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_1_materials
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_2_materials[1] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_2_materials
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_3_materials[1] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_3_materials
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_4_materials[1] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_4_materials
+};
+
+GJS_MATERIAL city_escape_spring_platform_models_geometry_meshes_3_5_materials[1] = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_5_materials
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_3_1_display_list[320] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_1_display_list
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_3_2_display_list[352] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_2_display_list
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_3_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_3_display_list
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_3_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_4_display_list
+};
+
+Uint8 city_escape_spring_platform_models_geometry_meshes_3_5_display_list[320] __attribute__((aligned(32))) = {
+ASSET_city_escape_spring_platform_models_geometry_meshes_3_5_display_list
+};
+
+GJS_MESHSET city_escape_spring_platform_models_geometry_meshes_3[5] = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_meshes_3.inc"
+    { city_escape_spring_platform_models_geometry_meshes_3_fields_0(city_escape_spring_platform_models_geometry_meshes_3_1_materials, city_escape_spring_platform_models_geometry_meshes_3_1_display_list) },
+    { city_escape_spring_platform_models_geometry_meshes_3_fields_1(city_escape_spring_platform_models_geometry_meshes_3_2_materials, city_escape_spring_platform_models_geometry_meshes_3_2_display_list) },
+    { city_escape_spring_platform_models_geometry_meshes_3_fields_2(city_escape_spring_platform_models_geometry_meshes_3_3_materials, city_escape_spring_platform_models_geometry_meshes_3_3_display_list) },
+    { city_escape_spring_platform_models_geometry_meshes_3_fields_3(city_escape_spring_platform_models_geometry_meshes_3_4_materials, city_escape_spring_platform_models_geometry_meshes_3_4_display_list) },
+    { city_escape_spring_platform_models_geometry_meshes_3_fields_4(city_escape_spring_platform_models_geometry_meshes_3_5_materials, city_escape_spring_platform_models_geometry_meshes_3_5_display_list) },
+};
+
+GJS_MODEL city_escape_spring_platform_models_geometry_model_3 = {
+#include "assets/stg13D/city_escape_spring_platform_models_geometry_model_3.inc"
+    city_escape_spring_platform_models_geometry_model_3_fields_0(city_escape_spring_platform_models_geometry_model_3_vertex_arrays, NULL, city_escape_spring_platform_models_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT spring_player_platform_object_01 = {
+#include "assets/stg13D/spring_player_platform_object_01.inc"
+    spring_player_platform_object_01_fields_0(&city_escape_spring_platform_models_geometry_model_3, &city_escape_spring_platform_models_geometry_object_2, NULL)
+};
+
+NJS_MATERIAL city_escape_spring_platform_models_ninja_materials[1] = {
+ASSET_city_escape_spring_platform_models_ninja_materials
+};
+
+Sint16 city_escape_spring_platform_models_model_meshes_1_indices[24] = {
+ASSET_city_escape_spring_platform_models_model_meshes_1_indices
+};
+
+NJS_MESHSET_GC24 city_escape_spring_platform_models_model_meshes[1] = {
+#include "assets/stg13D/city_escape_spring_platform_models_model_meshes.inc"
+    { city_escape_spring_platform_models_model_meshes_fields_0(city_escape_spring_platform_models_model_meshes_1_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 city_escape_spring_platform_models_model_points[8] = {
+ASSET_city_escape_spring_platform_models_model_points
+};
+
+NJS_VECTOR city_escape_spring_platform_models_model_normals[8] = {
+ASSET_city_escape_spring_platform_models_model_normals
+};
+
+NJS_MODEL city_escape_spring_platform_models_model = {
+#include "assets/stg13D/city_escape_spring_platform_models_model.inc"
+    city_escape_spring_platform_models_model_fields_0(city_escape_spring_platform_models_model_points, city_escape_spring_platform_models_model_normals, (NJS_MESHSET*)&city_escape_spring_platform_models_model_meshes, city_escape_spring_platform_models_ninja_materials)
+};
+
+NJS_OBJECT spring_player_platform_object_02 = {
+#include "assets/stg13D/spring_player_platform_object_02.inc"
+    spring_player_platform_object_02_fields_0(&city_escape_spring_platform_models_model, NULL, NULL)
+};

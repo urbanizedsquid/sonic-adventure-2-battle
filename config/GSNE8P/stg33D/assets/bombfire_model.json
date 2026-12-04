@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "FlashBurstHookData!.data:0x15c98",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x15ca4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashHookDataRecord"
+    },
+    {
+      "symbol": "shared_bombfire_blend_end_color!.data:0x15a30",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_shared_bombfire_blend_end_color"
+    }
+  ]
+}

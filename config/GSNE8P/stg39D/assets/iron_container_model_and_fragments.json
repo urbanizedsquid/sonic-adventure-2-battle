@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_mesh_sets_display_list!.data:0x4e960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_mesh_sets_display_list_01!.data:0x4e980",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_01_vertices!.data:0x4eb64",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_01_vertices"
+    },
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_02_vertices!.data:0x4ee94",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_02_vertices"
+    },
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_03_vertices!.data:0x4f1cc",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_03_vertices"
+    },
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_model_01_polygons!.data:0x4ea38",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_model_01_polygons"
+    },
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_model_02_polygons!.data:0x4ed28",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_model_02_polygons"
+    },
+    {
+      "symbol": "mission_2p_iron_container_model_and_fragments_model_03_polygons!.data:0x4f094",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_mission_2p_iron_container_model_and_fragments_model_03_polygons"
+    }
+  ]
+}

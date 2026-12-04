@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_angle_keyframes_angle_keys!.data:0x100640",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_rouge_angle_keyframes_angle_keys"
+    },
+    {
+      "symbol": "cannons_core_rouge_angle_keyframes_vectors_01!.data:0x1006cc",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_angle_keyframes_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_angle_keyframes_vectors_02!.data:0x1009fc",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_angle_keyframes_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_angle_keyframes_vectors_03!.data:0x100d2c",
+      "format": "asset:NJS_VECTOR:68",
+      "name": "ASSET_cannons_core_rouge_angle_keyframes_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_chain_enemy_angle_keys!.data:0x100610",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_cannons_core_rouge_chain_enemy_angle_keys"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "PursuitEffectParameters!.data:0x93d08",
+      "format": "asset:f32:8",
+      "name": "ASSET_PursuitEffectParameters"
+    }
+  ]
+}

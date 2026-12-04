@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_blended_radius_draw_parameters!.rodata:0xcf0",
+      "format": "asset:float:2",
+      "name": "ASSET_egg_golem_blended_radius_draw_parameters"
+    }
+  ]
+}

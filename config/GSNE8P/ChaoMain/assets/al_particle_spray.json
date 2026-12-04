@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "chao_splash_particle_angle_scale!.rodata:0x9c10",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9C10"
+    },
+    {
+      "symbol": "chao_splash_initial_angle_random_center!.rodata:0x9c1c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9C1C"
+    },
+    {
+      "symbol": "chao_splash_initial_angle_random_range!.rodata:0x9c14",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_9C14"
+    },
+    {
+      "symbol": "chaoSplashAngularVelocityRandomRange!.rodata:0x9c20",
+      "format": "asset:f32",
+      "name": "ASSET_chaoSplashAngularVelocityRandomRange"
+    },
+    {
+      "symbol": "al_create_splash_particle_float_one_over_32768!.rodata:0x9c18",
+      "format": "asset:f32",
+      "name": "ASSET_al_create_splash_particle_float_one_over_32768"
+    },
+    {
+      "symbol": "chaoSplashAngularVelocityRandomCenter!.rodata:0x9c24",
+      "format": "asset:f32",
+      "name": "ASSET_chaoSplashAngularVelocityRandomCenter"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a01_text!.data:0x38f778",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a01_text"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a02_text!.data:0x38f784",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a02_text"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a03_text!.data:0x38f790",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a03_text"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a04_text!.data:0x38f79c",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a04_text"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a05_text!.data:0x38f7a8",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a05_text"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a06_text!.data:0x38f7b4",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a06_text"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a07_text!.data:0x38f7c0",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a07_text"
+    },
+    {
+      "symbol": "al_particle_spray_splash_a08_text!.data:0x38f7cc",
+      "format": "asset:u8:11",
+      "name": "ASSET_al_particle_spray_splash_a08_text"
+    }
+  ]
+}

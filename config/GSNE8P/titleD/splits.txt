@@ -1,0 +1,52 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+
+title/sequence.c:
+	.text       start:0x00000000 end:0x00001A80
+	.data       start:0x000013F8 end:0x00002157 align:8
+	.bss        start:0x00000000 end:0x0000001C align:8
+
+title/title_display.c:
+	.text       start:0x00001A80 end:0x00005718
+	.rodata     start:0x00000000 end:0x00000058
+	.data       start:0x00002158 end:0x00003830 align:8
+
+title/screens.c:
+	.text       start:0x00005718 end:0x00005B60
+	.data       start:0x00003830 end:0x00003BCC align:8
+
+
+# Complete task callback lifecycle.
+
+title/static_collision_tasks.c:
+	.text       start:0x00005B60 end:0x00005E54
+	.rodata     start:0x00000058 end:0x0000005C
+	.data       start:0x00003BD0 end:0x00003C90 align:8
+
+
+
+
+
+
+
+
+title/startup_textures.c:
+	.data       start:0x00000000 end:0x00000965 align:8
+
+
+title/sonic_stage_choices.c:
+	.data       start:0x00000968 end:0x00000B7F align:8
+
+
+
+
+
+title/character_stage_choices.c:
+	.data       start:0x00000B80 end:0x000013F8 align:8

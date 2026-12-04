@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_2p_kumi_third_variant_model_polygon_commands!.data:0x7eb18",
+      "format": "asset:Sint16:167",
+      "name": "ASSET_lost_colony_2p_kumi_third_variant_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_kumi_third_variant_vertex_commands_01!.data:0x7ec68",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_lost_colony_2p_kumi_third_variant_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_kumi_third_variant_model_02_polygon_commands!.data:0x7ee5c",
+      "format": "asset:Sint16:649",
+      "name": "ASSET_lost_colony_2p_kumi_third_variant_model_02_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_kumi_third_variant_vertex_commands_02!.data:0x7f370",
+      "format": "asset:CnkNormalStream83",
+      "name": "ASSET_lost_colony_2p_kumi_third_variant_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_kumi_third_variant_float_keys!.data:0x7fb94",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_lost_colony_2p_kumi_third_variant_float_keys"
+    }
+  ]
+}

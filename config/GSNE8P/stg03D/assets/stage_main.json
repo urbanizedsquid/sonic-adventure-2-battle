@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_stage_main_constant_storage!.rodata:0x230",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:10",
+      "name": "ASSET_green_forest_stage_main_constant_storage"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "LightBarGlowColor!.data:0x8e0ec",
+      "format": "asset:u32",
+      "name": "ASSET_LightBarGlowColor"
+    },
+    {
+      "symbol": "LightBarSpeed!.data:0x8e0e8",
+      "format": "asset:s32",
+      "name": "ASSET_LightBarSpeed"
+    }
+  ]
+}

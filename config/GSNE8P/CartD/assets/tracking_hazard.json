@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "CartTrackingHazardFloatValues_02!.rodata:0x31c",
+      "format": "asset:float:1",
+      "name": "ASSET_CartTrackingHazardFloatValues_02"
+    }
+  ]
+}

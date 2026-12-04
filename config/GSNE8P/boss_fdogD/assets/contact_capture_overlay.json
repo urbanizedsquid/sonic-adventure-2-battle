@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "captureContactOverlayVertices!.data:0x1495c",
+      "format": "asset:Fields_R_f32_f32_f32_u32_E:4",
+      "name": "ASSET_captureContactOverlayVertices"
+    },
+    {
+      "symbol": "captureContactDirection!.data:0x14950",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_captureContactDirection"
+    }
+  ]
+}

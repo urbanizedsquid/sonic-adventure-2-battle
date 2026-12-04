@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "matchSettingsVisibleListX!.rodata:0x980",
+      "format": "asset:f32",
+      "name": "ASSET_matchSettingsVisibleListX"
+    },
+    {
+      "symbol": "AdvertiseMatchSettingsFloatConstant_02!.rodata:0x984",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseMatchSettingsFloatConstant_02"
+    },
+    {
+      "symbol": "AdvertiseMatchSettingsFloatConstant_03!.rodata:0x988",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseMatchSettingsFloatConstant_03"
+    },
+    {
+      "symbol": "matchSettingsHeaderWidthScale!.rodata:0x98c",
+      "format": "asset:f32",
+      "name": "ASSET_matchSettingsHeaderWidthScale"
+    },
+    {
+      "symbol": "AdvertiseMatchSettingsFloatConstant_05!.rodata:0x990",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseMatchSettingsFloatConstant_05"
+    },
+    {
+      "symbol": "matchSettingsChoiceWidthScale!.rodata:0x994",
+      "format": "asset:f32",
+      "name": "ASSET_matchSettingsChoiceWidthScale"
+    },
+    {
+      "symbol": "matchSettingsListSlideStep!.rodata:0x998",
+      "format": "asset:f32",
+      "name": "ASSET_matchSettingsListSlideStep"
+    },
+    {
+      "symbol": "matchSettingsReverseExitListX!.rodata:0x99c",
+      "format": "asset:f32",
+      "name": "ASSET_matchSettingsReverseExitListX"
+    },
+    {
+      "symbol": "matchSettingsExitListX!.rodata:0x9a0",
+      "format": "asset:f32",
+      "name": "ASSET_matchSettingsExitListX"
+    },
+    {
+      "symbol": "matchSettingsOverlayFadeStep!.rodata:0x9a4",
+      "format": "asset:f32",
+      "name": "ASSET_matchSettingsOverlayFadeStep"
+    },
+    {
+      "symbol": "AdvertiseMatchSettingsTextureAnimationValues!.data:0x205b98",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:117",
+      "name": "ASSET_AdvertiseMatchSettingsTextureAnimationValues"
+    }
+  ]
+}

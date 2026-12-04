@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_01!.data:0x3cc60",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_01"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_02!.data:0x3cc64",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_02"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_03!.data:0x3cc68",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_03"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_04!.data:0x3cc6c",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_04"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_05!.data:0x3cc70",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_05"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_06!.data:0x3cc74",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_06"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_07!.data:0x3cc78",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_07"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_08!.data:0x3cc7c",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_08"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_09!.data:0x3cc80",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_09"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiSceneControlsFloatValue_10!.data:0x3cc9c",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiSceneControlsFloatValue_10"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesMizugomiWaves!.data:0x3cc84",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_CannonsCoreKnucklesMizugomiWaves"
+    }
+  ]
+}

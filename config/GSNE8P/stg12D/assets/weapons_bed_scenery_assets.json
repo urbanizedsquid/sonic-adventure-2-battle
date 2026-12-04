@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "weapons_bed_weapons_bed_scenery_assets_geometry_materials_10!.data:0x42a04",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_scenery_assets_geometry_materials_10"
+    },
+    {
+      "symbol": "weapons_bed_weapons_bed_scenery_assets_geometry_materials_7!.data:0x421a8",
+      "format": "asset:Fields_R_u8_Z3_u32_E:1",
+      "name": "ASSET_weapons_bed_2p_weapons_bed_scenery_assets_geometry_materials_7"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_glyph_display_glyph_step_records_1!.data:0x9f628",
+      "format": "asset:Uint8:28",
+      "name": "ASSET_hot_shot_glyph_display_glyph_step_records_1"
+    },
+    {
+      "symbol": "hot_shot_glyph_display_glyph_step_records_2!.data:0x9f644",
+      "format": "asset:Uint8:28",
+      "name": "ASSET_hot_shot_glyph_display_glyph_step_records_2"
+    },
+    {
+      "symbol": "hot_shot_glyph_display_glyph_step_records_3!.data:0x9f660",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_hot_shot_glyph_display_glyph_step_records_3"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "BossGaugeGCConfig!.data:0x4f518",
+      "format": "asset:f32:6",
+      "name": "ASSET_BossGaugeGCConfig"
+    }
+  ]
+}

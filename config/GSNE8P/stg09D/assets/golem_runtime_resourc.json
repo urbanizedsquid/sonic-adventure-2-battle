@@ -1,0 +1,774 @@
+{
+  "members": [
+    {
+      "symbol": "shared_vertex_resources_float_keys_1!.data:0xbf0f8",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_vertex_resources_float_keys_1"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_1!.data:0xbf178",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_1"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_2!.data:0xbf1f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_2"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_3!.data:0xbf278",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_3"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_4!.data:0xbf2f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_4"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_5!.data:0xbf378",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_5"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_6!.data:0xbf3f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_6"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_7!.data:0xbf478",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_7"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_8!.data:0xbf4f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_8"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_2!.data:0xbf578",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_vertex_resources_float_keys_2"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_9!.data:0xbf5f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_9"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_10!.data:0xbf678",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_10"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_11!.data:0xbf6f8",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_11"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_12!.data:0xbf864",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_12"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_3!.data:0xbf8f4",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_vertex_resources_float_keys_3"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_13!.data:0xbf984",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_13"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_14!.data:0xbfa14",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_14"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_15!.data:0xbfaa4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_15"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_16!.data:0xbfb34",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_16"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_17!.data:0xbfbc4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_17"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_18!.data:0xbfc54",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_18"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_19!.data:0xbfce4",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_19"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_4!.data:0xbfd74",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_vertex_resources_float_keys_4"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_20!.data:0xbfe04",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_20"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_21!.data:0xbfe94",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_21"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_22!.data:0xbff24",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_22"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_23!.data:0xc00a0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_vertex_resources_angle_keys_23"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_5!.data:0xc00d0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_vertex_resources_float_keys_5"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_24!.data:0xc0100",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_vertex_resources_angle_keys_24"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_25!.data:0xc0130",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_vertex_resources_angle_keys_25"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_26!.data:0xc0160",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_vertex_resources_angle_keys_26"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_27!.data:0xc0190",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_vertex_resources_angle_keys_27"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_28!.data:0xc01c0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_vertex_resources_angle_keys_28"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_29!.data:0xc01f0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_shared_vertex_resources_angle_keys_29"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_6!.data:0xc030c",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_shared_vertex_resources_float_keys_6"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_30!.data:0xc03bc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_30"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_7!.data:0xc046c",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_shared_vertex_resources_float_keys_7"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_8!.data:0xc050c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_vertex_resources_float_keys_8"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_31!.data:0xc052c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_31"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_32!.data:0xc05dc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_32"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_33!.data:0xc068c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_33"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_34!.data:0xc073c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_34"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_35!.data:0xc07ec",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_35"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_36!.data:0xc089c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_36"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_37!.data:0xc094c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_37"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_9!.data:0xc09fc",
+      "format": "asset:NJS_MKEY_F:10",
+      "name": "ASSET_shared_vertex_resources_float_keys_9"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_10!.data:0xc0a9c",
+      "format": "asset:NJS_MKEY_F:11",
+      "name": "ASSET_shared_vertex_resources_float_keys_10"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_38!.data:0xc0b4c",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_38"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_39!.data:0xc0bfc",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_39"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_40!.data:0xc0cac",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_shared_vertex_resources_angle_keys_40"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_11!.data:0xc0e48",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_vertex_resources_float_keys_11"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_41!.data:0xc0e68",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_41"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_12!.data:0xc0e88",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_vertex_resources_float_keys_12"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_42!.data:0xc0ea8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_42"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_43!.data:0xc0ec8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_43"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_44!.data:0xc0ee8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_44"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_45!.data:0xc0f08",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_45"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_46!.data:0xc0f28",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_46"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_47!.data:0xc0f48",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_47"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_48!.data:0xc0f68",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_48"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_13!.data:0xc0f88",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_vertex_resources_float_keys_13"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_49!.data:0xc0fa8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_49"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_50!.data:0xc0fc8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_50"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_51!.data:0xc0fe8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_shared_vertex_resources_angle_keys_51"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_14!.data:0xc10f4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_vertex_resources_float_keys_14"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_52!.data:0xc1144",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_52"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_15!.data:0xc1194",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_vertex_resources_float_keys_15"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_16!.data:0xc11e4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_vertex_resources_float_keys_16"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_53!.data:0xc1204",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_53"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_54!.data:0xc1254",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_54"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_55!.data:0xc12a4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_55"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_56!.data:0xc12f4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_56"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_57!.data:0xc1344",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_57"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_58!.data:0xc1394",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_58"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_59!.data:0xc13e4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_59"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_60!.data:0xc1434",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_60"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_61!.data:0xc1484",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_61"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_62!.data:0xc14d4",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_62"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_17!.data:0xc1610",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_vertex_resources_float_keys_17"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_63!.data:0xc1650",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_63"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_18!.data:0xc1690",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_vertex_resources_float_keys_18"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_64!.data:0xc16d0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_64"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_65!.data:0xc1710",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_65"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_66!.data:0xc1750",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_66"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_67!.data:0xc1790",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_67"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_68!.data:0xc17d0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_68"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_69!.data:0xc1810",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_69"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_70!.data:0xc1850",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_70"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_71!.data:0xc1890",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_71"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_72!.data:0xc18d0",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_72"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_73!.data:0xc1910",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_73"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_19!.data:0xc1a3c",
+      "format": "asset:NJS_MKEY_F:8",
+      "name": "ASSET_shared_vertex_resources_float_keys_19"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_74!.data:0xc1abc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_74"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_20!.data:0xc1b3c",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_vertex_resources_float_keys_20"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_75!.data:0xc1b5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_75"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_76!.data:0xc1bdc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_76"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_77!.data:0xc1c5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_77"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_78!.data:0xc1cdc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_78"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_79!.data:0xc1d5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_79"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_80!.data:0xc1ddc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_80"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_81!.data:0xc1e5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_81"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_82!.data:0xc1edc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_82"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_83!.data:0xc1f5c",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_83"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_84!.data:0xc1fdc",
+      "format": "asset:NJS_MKEY_A:8",
+      "name": "ASSET_shared_vertex_resources_angle_keys_84"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_21!.data:0xc2148",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_vertex_resources_float_keys_21"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_85!.data:0xc2188",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_85"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_22!.data:0xc21c8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_shared_vertex_resources_float_keys_22"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_86!.data:0xc2208",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_86"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_87!.data:0xc2248",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_87"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_88!.data:0xc2288",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_88"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_89!.data:0xc22c8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_89"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_90!.data:0xc2308",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_90"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_91!.data:0xc2348",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_91"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_92!.data:0xc2388",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_92"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_93!.data:0xc23c8",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_shared_vertex_resources_angle_keys_93"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_23!.data:0xc24f4",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_shared_vertex_resources_float_keys_23"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_94!.data:0xc25c4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_94"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_24!.data:0xc2694",
+      "format": "asset:NJS_MKEY_F:13",
+      "name": "ASSET_shared_vertex_resources_float_keys_24"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_95!.data:0xc2764",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_95"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_96!.data:0xc2834",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_96"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_97!.data:0xc2904",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_97"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_98!.data:0xc29d4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_98"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_99!.data:0xc2aa4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_99"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_100!.data:0xc2b74",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_100"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_101!.data:0xc2c44",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_101"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_25!.data:0xc2d14",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_shared_vertex_resources_float_keys_25"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_102!.data:0xc2d44",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_102"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_103!.data:0xc2e14",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_103"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_104!.data:0xc2ee4",
+      "format": "asset:NJS_MKEY_A:13",
+      "name": "ASSET_shared_vertex_resources_angle_keys_104"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_26!.data:0xc30a0",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_vertex_resources_float_keys_26"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_105!.data:0xc3130",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_105"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_27!.data:0xc31c0",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_vertex_resources_float_keys_27"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_106!.data:0xc3250",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_106"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_107!.data:0xc32e0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_107"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_108!.data:0xc3370",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_108"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_109!.data:0xc3400",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_109"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_110!.data:0xc3490",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_110"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_111!.data:0xc3520",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_111"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_112!.data:0xc35b0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_112"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_28!.data:0xc3640",
+      "format": "asset:NJS_MKEY_F:9",
+      "name": "ASSET_shared_vertex_resources_float_keys_28"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_113!.data:0xc36d0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_113"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_114!.data:0xc3760",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_114"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_115!.data:0xc37f0",
+      "format": "asset:NJS_MKEY_A:9",
+      "name": "ASSET_shared_vertex_resources_angle_keys_115"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_29!.data:0xc396c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_vertex_resources_float_keys_29"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_116!.data:0xc39bc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_116"
+    },
+    {
+      "symbol": "shared_vertex_resources_float_keys_30!.data:0xc3a0c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_vertex_resources_float_keys_30"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_117!.data:0xc3a5c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_117"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_118!.data:0xc3aac",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_118"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_119!.data:0xc3afc",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_119"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_120!.data:0xc3b4c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_120"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_121!.data:0xc3b9c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_121"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_122!.data:0xc3bec",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_122"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_123!.data:0xc3c3c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_123"
+    },
+    {
+      "symbol": "shared_vertex_resources_angle_keys_124!.data:0xc3c8c",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_vertex_resources_angle_keys_124"
+    }
+  ]
+}

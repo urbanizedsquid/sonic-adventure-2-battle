@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "stg42_title_text_records_glyphs_01!.data:0x110",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_Z2_E:5",
+      "name": "ASSET_stg42_title_text_records_glyphs_01"
+    },
+    {
+      "symbol": "stg42_title_text_records_glyphs_02!.data:0x160",
+      "format": "asset:Fields_R_u32_s16_s16_u16_s16_s16_Z2_E:6",
+      "name": "ASSET_stg42_title_text_records_glyphs_02"
+    }
+  ]
+}

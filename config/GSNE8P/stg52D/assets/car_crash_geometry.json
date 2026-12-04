@@ -1,0 +1,3449 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_car_crash_geometry_car_harmonic_values_01!.data:0x354e0",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_short_city_2p_car_crash_geometry_car_harmonic_values_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_car_harmonic_values_02!.data:0x354f8",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_short_city_2p_car_crash_geometry_car_harmonic_values_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_car_harmonic_values_03!.data:0x35510",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_short_city_2p_car_crash_geometry_car_harmonic_values_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_collision_shapes_01!.data:0x3475c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_short_city_2p_car_crash_geometry_collision_shapes_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_collision_shapes_02!.data:0x3478c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_short_city_2p_car_crash_geometry_collision_shapes_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_collision_shapes_03!.data:0x3484c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_short_city_2p_car_crash_geometry_collision_shapes_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_collision_shapes_04!.data:0x3490c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:6",
+      "name": "ASSET_short_city_2p_car_crash_geometry_collision_shapes_04"
+    },
+    {
+      "symbol": "downtown_race_car_gravity!.data:0x346fc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_346FC"
+    },
+    {
+      "symbol": "downtown_race_car_ground_penetration_response!.data:0x34700",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_34700"
+    },
+    {
+      "symbol": "downtown_race_car_ground_rebound_scale!.data:0x34704",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_34704"
+    },
+    {
+      "symbol": "downtown_race_car_vertical_drag!.data:0x34708",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_34708"
+    },
+    {
+      "symbol": "downtown_race_car_fragment_velocity_scale!.data:0x34710",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_34710"
+    },
+    {
+      "symbol": "downtown_race_car_fragment_base_aim_scale!.data:0x34714",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_34714"
+    },
+    {
+      "symbol": "downtown_race_car_fragment_vertical_speed_bias!.data:0x34718",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_34718"
+    },
+    {
+      "symbol": "downtown_race_car_fragment_random_vertical_speed_scale!.data:0x3471c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_3471C"
+    },
+    {
+      "symbol": "downtown_race_car_fragment_random_offset_scale!.data:0x34720",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_52_data_34720"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_10!.data:0x34724",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_10"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_11!.data:0x34728",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_11"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_12!.data:0x3472c",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_12"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_13!.data:0x34730",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_13"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_14!.data:0x34734",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_14"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_15!.data:0x34738",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_15"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_16!.data:0x3473c",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_16"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_17!.data:0x34740",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_17"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_18!.data:0x34744",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_18"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_19!.data:0x34748",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_19"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_20!.data:0x3474c",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_20"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_21!.data:0x35534",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_21"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_22!.data:0x35538",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_22"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_23!.data:0x3553c",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_23"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_24!.data:0x35540",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_24"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_25!.data:0x35544",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_25"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_26!.data:0x3556c",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_26"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_27!.data:0x35574",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_27"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_28!.data:0x35578",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_28"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_29!.data:0x3557c",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_29"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_30!.data:0x35580",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_30"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_float_value_31!.data:0x35584",
+      "format": "asset:f32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_float_value_31"
+    },
+    {
+      "symbol": "downtown_race_car_fragment_count!.data:0x3470c",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_52_data_3470C"
+    },
+    {
+      "symbol": "downtown_race_car_ground_contact_sound_volume!.data:0x34750",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_52_data_34750"
+    },
+    {
+      "symbol": "downtown_race_car_collision_sound_volume!.data:0x34754",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_52_data_34754"
+    },
+    {
+      "symbol": "downtown_race_car_crash_landing_sound_base_volume!.data:0x34758",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_52_data_34758"
+    },
+    {
+      "symbol": "downtown_race_car_crash_ground_tilt_threshold!.data:0x35568",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_52_data_35568"
+    },
+    {
+      "symbol": "downtown_race_car_crash_angle_error_threshold!.data:0x35570",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_52_data_35570"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_01!.data:0x3307c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_06!.data:0x33d8c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_06"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_10!.data:0x34444",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_10"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_11!.data:0x344e4",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_11"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_12!.data:0x3459c",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_12"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_13!.data:0x34660",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_13"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_vectors_01!.data:0x35528",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_short_city_2p_car_crash_geometry_vectors_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_vectors_02!.data:0x35548",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_short_city_2p_car_crash_geometry_vectors_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_02!.data:0x330f8",
+      "format": "asset:NJS_POINT3:67",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_03!.data:0x3342c",
+      "format": "asset:NJS_POINT3:102",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_04!.data:0x33904",
+      "format": "asset:NJS_POINT3:59",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_04"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_05!.data:0x33bd8",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_05"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_07!.data:0x33e14",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_07"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_08!.data:0x34088",
+      "format": "asset:NJS_POINT3:55",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_08"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_positions_09!.data:0x3432c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_short_city_2p_car_crash_geometry_positions_09"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_01!.data:0x8280",
+      "format": "asset:NJS_POINT3:76",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_vectors!.data:0x8610",
+      "format": "asset:NJS_VECTOR:76",
+      "name": "ASSET_short_city_2p_car_crash_geometry_vectors"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_01!.data:0x89d0",
+      "format": "asset:GJS_MATERIAL:7",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_01!.data:0x8a20",
+      "format": "asset:Uint8:416",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_02!.data:0x8cf4",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_01!.data:0x8d54",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_01!.data:0x8d74",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_01"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_02!.data:0x8dd4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_02!.data:0x8e40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_03!.data:0x8eec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_02!.data:0x8f4c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_02!.data:0x8f6c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_02"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_03!.data:0x8fcc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_03!.data:0x9020",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_04!.data:0x90cc",
+      "format": "asset:NJS_POINT3:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_04"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_03!.data:0x9954",
+      "format": "asset:Uint32:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_03!.data:0x9c2c",
+      "format": "asset:NJS_TEX:284",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_03"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_04!.data:0xa0dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_04"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_05!.data:0xa12c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_05"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_06!.data:0xa134",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_06"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_07!.data:0xa13c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_07"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_08!.data:0xa144",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_08"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_09!.data:0xa14c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_09"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_10!.data:0xa15c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_10"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_11!.data:0xa164",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_11"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_04!.data:0xa180",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_04"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_05!.data:0xa220",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_05"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_06!.data:0xa320",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_06"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_07!.data:0xa3c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_07"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_08!.data:0xa400",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_08"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_09!.data:0xa4e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_09"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_10!.data:0xa5e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_10"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_11!.data:0xa620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_11"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_05!.data:0xa800",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_05"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_04!.data:0xa860",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_04"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_04!.data:0xa880",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_04"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_12!.data:0xa8e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_12"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_12!.data:0xa940",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_12"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_06!.data:0xa9ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_06"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_05!.data:0xaa4c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_05"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_05!.data:0xaa6c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_05"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_13!.data:0xaacc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_13"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_13!.data:0xab20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_13"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_07!.data:0xabcc",
+      "format": "asset:NJS_POINT3:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_07"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_06!.data:0xb3ac",
+      "format": "asset:Uint32:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_06"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_06!.data:0xb64c",
+      "format": "asset:NJS_TEX:280",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_06"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_14!.data:0xbaec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_14"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_15!.data:0xbb3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_15"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_16!.data:0xbb44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_16"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_17!.data:0xbb4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_17"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_18!.data:0xbb54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_18"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_19!.data:0xbb5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_19"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_20!.data:0xbb64",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_20"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_14!.data:0xbb80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_14"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_15!.data:0xbbe0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_15"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_16!.data:0xbc40",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_16"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_17!.data:0xbd60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_17"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_18!.data:0xbd80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_18"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_19!.data:0xbe20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_19"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_20!.data:0xbf00",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_20"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_08!.data:0xc1d0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_08"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_07!.data:0xc230",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_07"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_07!.data:0xc250",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_07"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_21!.data:0xc2b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_21"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_21!.data:0xc300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_21"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_09!.data:0xc3ac",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_09"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_08!.data:0xc40c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_08"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_08!.data:0xc42c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_08"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_22!.data:0xc48c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_22"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_22!.data:0xc4e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_22"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_10!.data:0xc58c",
+      "format": "asset:NJS_POINT3:166",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_10"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_09!.data:0xcd54",
+      "format": "asset:Uint32:166",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_09"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_09!.data:0xcfec",
+      "format": "asset:NJS_TEX:274",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_09"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_23!.data:0xd474",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_23"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_24!.data:0xd4c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_24"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_25!.data:0xd4cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_25"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_26!.data:0xd4d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_26"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_27!.data:0xd4dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_27"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_28!.data:0xd4e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_28"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_29!.data:0xd4ec",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_29"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_23!.data:0xd500",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_23"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_24!.data:0xd560",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_24"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_25!.data:0xd5c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_25"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_26!.data:0xd6e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_26"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_27!.data:0xd700",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_27"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_28!.data:0xd7a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_28"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_29!.data:0xd880",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_29"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_11!.data:0xdb5c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_11"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_10!.data:0xdbbc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_10"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_10!.data:0xdbdc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_10"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_30!.data:0xdc3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_30"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_30!.data:0xdca0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_30"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_12!.data:0xdd4c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_12"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_11!.data:0xddac",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_11"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_11!.data:0xddcc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_11"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_31!.data:0xde2c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_31"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_31!.data:0xde80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_31"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_13!.data:0xdf2c",
+      "format": "asset:NJS_POINT3:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_13"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_12!.data:0xe874",
+      "format": "asset:Uint32:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_12"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_12!.data:0xeb8c",
+      "format": "asset:NJS_TEX:284",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_12"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_32!.data:0xf03c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_32"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_33!.data:0xf08c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_33"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_34!.data:0xf094",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_34"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_35!.data:0xf09c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_35"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_36!.data:0xf0a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_36"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_37!.data:0xf0ac",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_37"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_38!.data:0xf0bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_38"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_32!.data:0xf0e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_32"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_33!.data:0xf1c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_33"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_34!.data:0xf280",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_34"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_35!.data:0xf2c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_35"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_36!.data:0xf320",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_36"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_37!.data:0xf400",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_37"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_38!.data:0xf540",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_38"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_39!.data:0xf5f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_39"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_39!.data:0xf640",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_39"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_14!.data:0xf788",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_14"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_13!.data:0xf7e8",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_13"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_13!.data:0xf808",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_13"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_40!.data:0xf868",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_40"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_40!.data:0xf8c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_40"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_15!.data:0xf96c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_15"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_14!.data:0xf9cc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_14"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_14!.data:0xf9ec",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_14"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_41!.data:0xfa4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_41"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_41!.data:0xfaa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_41"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_16!.data:0xfb4c",
+      "format": "asset:NJS_POINT3:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_16"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_15!.data:0x1032c",
+      "format": "asset:Uint32:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_15"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_15!.data:0x105cc",
+      "format": "asset:NJS_TEX:280",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_15"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_42!.data:0x10a6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_42"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_43!.data:0x10abc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_43"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_44!.data:0x10ac4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_44"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_45!.data:0x10acc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_45"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_46!.data:0x10ad4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_46"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_47!.data:0x10adc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_47"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_48!.data:0x10ae4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_48"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_49!.data:0x10aec",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_49"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_42!.data:0x10b00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_42"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_43!.data:0x10b40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_43"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_44!.data:0x10be0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_44"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_45!.data:0x10c80",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_45"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_46!.data:0x10da0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_46"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_47!.data:0x10e20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_47"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_48!.data:0x10e80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_48"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_49!.data:0x10f20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_49"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_17!.data:0x11168",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_17"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_16!.data:0x111c8",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_16"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_16!.data:0x111e8",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_16"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_50!.data:0x11248",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_50"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_50!.data:0x112a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_50"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_18!.data:0x1134c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_18"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_17!.data:0x113ac",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_17"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_17!.data:0x113cc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_17"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_51!.data:0x1142c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_51"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_51!.data:0x11480",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_51"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_19!.data:0x1152c",
+      "format": "asset:NJS_POINT3:170",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_19"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_18!.data:0x11d24",
+      "format": "asset:Uint32:170",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_18"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_18!.data:0x11fcc",
+      "format": "asset:NJS_TEX:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_18"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_52!.data:0x1240c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_52"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_53!.data:0x1245c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_53"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_54!.data:0x12464",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_54"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_55!.data:0x1246c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_55"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_56!.data:0x12474",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_56"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_57!.data:0x1247c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_57"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_52!.data:0x124a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_52"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_53!.data:0x12580",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_53"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_54!.data:0x12620",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_54"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_55!.data:0x126c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_55"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_56!.data:0x127e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_56"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_57!.data:0x12820",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_57"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_20!.data:0x12a04",
+      "format": "asset:NJS_POINT3:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_20"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_19!.data:0x1334c",
+      "format": "asset:Uint32:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_19"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_19!.data:0x13664",
+      "format": "asset:NJS_TEX:300",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_19"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_58!.data:0x13b54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_58"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_59!.data:0x13ba4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_59"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_60!.data:0x13bac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_60"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_61!.data:0x13bb4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_61"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_62!.data:0x13bbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_62"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_63!.data:0x13bc4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_63"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_64!.data:0x13bd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_64"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_65!.data:0x13bdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_65"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_58!.data:0x13c00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_58"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_59!.data:0x13ca0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_59"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_60!.data:0x13da0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_60"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_61!.data:0x13e80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_61"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_62!.data:0x13f20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_62"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_63!.data:0x14000",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_63"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_64!.data:0x14060",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_64"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_65!.data:0x140a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_65"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_66!.data:0x14160",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_66"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_66!.data:0x141c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_66"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_21!.data:0x14314",
+      "format": "asset:NJS_POINT3:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_21"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_20!.data:0x14bb4",
+      "format": "asset:Uint32:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_20"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_20!.data:0x14e94",
+      "format": "asset:NJS_TEX:294",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_20"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_67!.data:0x1536c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_67"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_68!.data:0x153bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_68"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_69!.data:0x153c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_69"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_70!.data:0x153cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_70"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_71!.data:0x153d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_71"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_72!.data:0x153dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_72"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_73!.data:0x153e4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_73"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_67!.data:0x15400",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_67"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_68!.data:0x15500",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_68"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_69!.data:0x15620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_69"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_70!.data:0x15680",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_70"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_71!.data:0x156e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_71"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_72!.data:0x157c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_72"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_73!.data:0x157e0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_73"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_74!.data:0x15910",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_74"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_74!.data:0x15960",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_74"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_22!.data:0x15ab4",
+      "format": "asset:NJS_POINT3:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_22"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_21!.data:0x1633c",
+      "format": "asset:Uint32:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_21"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_21!.data:0x16614",
+      "format": "asset:NJS_TEX:290",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_21"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_75!.data:0x16adc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_75"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_76!.data:0x16b2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_76"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_77!.data:0x16b34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_77"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_78!.data:0x16b3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_78"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_79!.data:0x16b44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_79"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_80!.data:0x16b4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_80"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_81!.data:0x16b54",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_81"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_75!.data:0x16b80",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_75"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_76!.data:0x16ca0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_76"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_77!.data:0x16dc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_77"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_78!.data:0x16e20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_78"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_79!.data:0x16e80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_79"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_80!.data:0x16f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_80"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_81!.data:0x16f80",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_81"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_82!.data:0x170b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_82"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_82!.data:0x17100",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_82"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_23!.data:0x17254",
+      "format": "asset:NJS_POINT3:214",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_23"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_22!.data:0x17c5c",
+      "format": "asset:Uint32:214",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_22"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_22!.data:0x17fb4",
+      "format": "asset:NJS_TEX:300",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_22"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_83!.data:0x184a4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_83"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_84!.data:0x184f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_84"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_85!.data:0x184fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_85"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_86!.data:0x18504",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_86"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_87!.data:0x1850c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_87"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_88!.data:0x18514",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_88"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_89!.data:0x18524",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_89"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_83!.data:0x18540",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_83"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_84!.data:0x18640",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_84"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_85!.data:0x18740",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_85"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_86!.data:0x18800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_86"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_87!.data:0x18840",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_87"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_88!.data:0x188a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_88"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_89!.data:0x189c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_89"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_90!.data:0x18a70",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_90"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_90!.data:0x18ac0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_90"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_24!.data:0x18c20",
+      "format": "asset:NJS_POINT3:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_24"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_23!.data:0x194c0",
+      "format": "asset:Uint32:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_23"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_23!.data:0x197a0",
+      "format": "asset:NJS_TEX:296",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_23"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_91!.data:0x19c80",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_91"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_92!.data:0x19cd0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_92"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_93!.data:0x19cd8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_93"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_94!.data:0x19ce0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_94"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_95!.data:0x19ce8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_95"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_96!.data:0x19cf0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_96"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_97!.data:0x19cf8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_97"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_98!.data:0x19d00",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_98"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_91!.data:0x19d20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_91"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_92!.data:0x19d60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_92"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_93!.data:0x19e00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_93"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_94!.data:0x19ea0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_94"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_95!.data:0x19fc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_95"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_96!.data:0x1a060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_96"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_97!.data:0x1a0c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_97"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_98!.data:0x1a140",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_98"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_99!.data:0x1a280",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_99"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_99!.data:0x1a2e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_99"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_25!.data:0x1a428",
+      "format": "asset:NJS_POINT3:186",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_25"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_24!.data:0x1ace0",
+      "format": "asset:Uint32:186",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_24"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_24!.data:0x1afc8",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_24"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_100!.data:0x1b448",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_100"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_101!.data:0x1b498",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_101"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_102!.data:0x1b4a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_102"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_103!.data:0x1b4a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_103"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_104!.data:0x1b4b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_104"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_105!.data:0x1b4b8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_105"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_100!.data:0x1b4e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_100"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_101!.data:0x1b5c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_101"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_102!.data:0x1b660",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_102"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_103!.data:0x1b700",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_103"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_104!.data:0x1b820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_104"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_105!.data:0x1b860",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_105"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_106!.data:0x1b980",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_106"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_106!.data:0x1b9e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_106"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_26!.data:0x1bc28",
+      "format": "asset:NJS_POINT3:319",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_26"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_25!.data:0x1cb1c",
+      "format": "asset:Uint32:319",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_25"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_25!.data:0x1d018",
+      "format": "asset:NJS_TEX:361",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_25"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_107!.data:0x1d5fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_107"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_108!.data:0x1d64c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_108"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_109!.data:0x1d654",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_109"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_110!.data:0x1d65c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_110"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_111!.data:0x1d664",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_111"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_112!.data:0x1d66c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_112"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_113!.data:0x1d674",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_113"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_114!.data:0x1d67c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_114"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_115!.data:0x1d68c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_115"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_116!.data:0x1d694",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_116"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_117!.data:0x1d69c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_117"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_118!.data:0x1d6a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_118"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_119!.data:0x1d6ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_119"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_107!.data:0x1d6c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_107"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_108!.data:0x1d740",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_108"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_109!.data:0x1d7c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_109"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_110!.data:0x1d8a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_110"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_111!.data:0x1d940",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_111"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_112!.data:0x1db20",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_112"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_113!.data:0x1dc20",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_113"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_114!.data:0x1de20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_114"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_115!.data:0x1dec0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_115"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_116!.data:0x1df40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_116"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_117!.data:0x1dfc0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_117"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_118!.data:0x1e060",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_118"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_119!.data:0x1e0c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_119"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_120!.data:0x1e230",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_120"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_120!.data:0x1e280",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_120"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_27!.data:0x1e38c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_27"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_26!.data:0x1e3ec",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_26"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_26!.data:0x1e40c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_26"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_121!.data:0x1e46c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_121"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_121!.data:0x1e4c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_121"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_28!.data:0x1e56c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_28"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_27!.data:0x1e5cc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_27"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_27!.data:0x1e5ec",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_27"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_122!.data:0x1e64c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_122"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_122!.data:0x1e6a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_122"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_29!.data:0x1e74c",
+      "format": "asset:NJS_POINT3:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_29"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_28!.data:0x1efd4",
+      "format": "asset:Uint32:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_28"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_28!.data:0x1f2ac",
+      "format": "asset:NJS_TEX:284",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_28"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_123!.data:0x1f75c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_123"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_124!.data:0x1f7ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_124"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_125!.data:0x1f7b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_125"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_126!.data:0x1f7bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_126"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_127!.data:0x1f7c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_127"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_128!.data:0x1f7cc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_128"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_129!.data:0x1f7dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_129"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_130!.data:0x1f7e4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_130"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_123!.data:0x1f800",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_123"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_124!.data:0x1f8a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_124"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_125!.data:0x1f9a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_125"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_126!.data:0x1fa40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_126"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_127!.data:0x1fa80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_127"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_128!.data:0x1fb60",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_128"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_129!.data:0x1fc60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_129"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_130!.data:0x1fca0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_130"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_30!.data:0x1fddc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_30"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_29!.data:0x1fe3c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_29"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_29!.data:0x1fe5c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_29"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_131!.data:0x1febc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_131"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_131!.data:0x1ff20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_131"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_31!.data:0x1ffcc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_31"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_30!.data:0x2002c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_30"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_30!.data:0x2004c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_30"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_132!.data:0x200ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_132"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_132!.data:0x20100",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_132"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_32!.data:0x201ac",
+      "format": "asset:NJS_POINT3:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_32"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_31!.data:0x2098c",
+      "format": "asset:Uint32:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_31"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_31!.data:0x20c2c",
+      "format": "asset:NJS_TEX:280",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_31"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_133!.data:0x210cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_133"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_134!.data:0x2111c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_134"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_135!.data:0x21124",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_135"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_136!.data:0x2112c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_136"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_137!.data:0x21134",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_137"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_138!.data:0x2113c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_138"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_139!.data:0x21144",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_139"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_133!.data:0x21160",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_133"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_134!.data:0x211c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_134"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_135!.data:0x21220",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_135"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_136!.data:0x21340",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_136"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_137!.data:0x21360",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_137"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_138!.data:0x21400",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_138"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_139!.data:0x214e0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_139"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_33!.data:0x2170c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_33"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_32!.data:0x2176c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_32"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_32!.data:0x2178c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_32"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_140!.data:0x217ec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_140"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_140!.data:0x21840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_140"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_34!.data:0x218ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_34"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_33!.data:0x2194c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_33"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_33!.data:0x2196c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_33"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_141!.data:0x219cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_141"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_141!.data:0x21a20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_141"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_35!.data:0x21acc",
+      "format": "asset:NJS_POINT3:166",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_35"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_34!.data:0x22294",
+      "format": "asset:Uint32:166",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_34"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_34!.data:0x2252c",
+      "format": "asset:NJS_TEX:274",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_34"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_142!.data:0x229b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_142"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_143!.data:0x22a04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_143"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_144!.data:0x22a0c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_144"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_145!.data:0x22a14",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_145"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_146!.data:0x22a1c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_146"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_147!.data:0x22a24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_147"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_148!.data:0x22a2c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_148"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_142!.data:0x22a40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_142"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_143!.data:0x22aa0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_143"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_144!.data:0x22b00",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_144"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_145!.data:0x22c20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_145"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_146!.data:0x22c40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_146"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_147!.data:0x22ce0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_147"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_148!.data:0x22dc0",
+      "format": "asset:Uint8:352",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_148"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_36!.data:0x22fec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_36"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_35!.data:0x2304c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_35"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_35!.data:0x2306c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_35"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_149!.data:0x230cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_149"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_149!.data:0x23120",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_149"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_37!.data:0x231cc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_37"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_36!.data:0x2322c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_36"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_36!.data:0x2324c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_36"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_150!.data:0x232ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_150"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_150!.data:0x23300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_150"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_38!.data:0x233ac",
+      "format": "asset:NJS_POINT3:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_38"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_37!.data:0x23cf4",
+      "format": "asset:Uint32:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_37"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_37!.data:0x2400c",
+      "format": "asset:NJS_TEX:284",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_37"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_151!.data:0x244bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_151"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_152!.data:0x2450c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_152"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_153!.data:0x24514",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_153"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_154!.data:0x2451c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_154"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_155!.data:0x24524",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_155"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_156!.data:0x2452c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_156"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_157!.data:0x24534",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_157"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_158!.data:0x24544",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_158"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_151!.data:0x24560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_151"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_152!.data:0x24580",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_152"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_153!.data:0x24660",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_153"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_154!.data:0x24720",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_154"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_155!.data:0x24760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_155"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_156!.data:0x247c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_156"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_157!.data:0x248a0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_157"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_158!.data:0x249e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_158"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_39!.data:0x24afc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_39"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_38!.data:0x24b5c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_38"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_38!.data:0x24b7c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_38"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_159!.data:0x24bdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_159"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_159!.data:0x24c40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_159"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_40!.data:0x24cec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_40"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_39!.data:0x24d4c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_39"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_39!.data:0x24d6c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_39"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_160!.data:0x24dcc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_160"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_160!.data:0x24e20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_160"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_41!.data:0x24ecc",
+      "format": "asset:NJS_POINT3:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_41"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_40!.data:0x256ac",
+      "format": "asset:Uint32:168",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_40"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_40!.data:0x2594c",
+      "format": "asset:NJS_TEX:280",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_40"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_161!.data:0x25dec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_161"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_162!.data:0x25e3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_162"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_163!.data:0x25e44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_163"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_164!.data:0x25e4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_164"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_165!.data:0x25e54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_165"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_166!.data:0x25e5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_166"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_167!.data:0x25e64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_167"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_168!.data:0x25e6c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_168"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_161!.data:0x25e80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_161"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_162!.data:0x25ec0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_162"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_163!.data:0x25f60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_163"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_164!.data:0x26000",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_164"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_165!.data:0x26120",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_165"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_166!.data:0x261a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_166"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_167!.data:0x26200",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_167"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_168!.data:0x262a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_168"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_42!.data:0x2645c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_42"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_41!.data:0x264bc",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_41"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_41!.data:0x264dc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_41"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_169!.data:0x2653c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_169"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_169!.data:0x265a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_169"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_43!.data:0x2664c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_43"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_42!.data:0x266ac",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_42"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_42!.data:0x266cc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_42"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_170!.data:0x2672c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_170"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_170!.data:0x26780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_170"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_44!.data:0x2682c",
+      "format": "asset:NJS_POINT3:170",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_44"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_43!.data:0x27024",
+      "format": "asset:Uint32:170",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_43"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_43!.data:0x272cc",
+      "format": "asset:NJS_TEX:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_43"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_171!.data:0x2770c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_171"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_172!.data:0x2775c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_172"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_173!.data:0x27764",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_173"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_174!.data:0x2776c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_174"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_175!.data:0x27774",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_175"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_176!.data:0x2777c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_176"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_171!.data:0x277a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_171"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_172!.data:0x27880",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_172"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_173!.data:0x27920",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_173"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_174!.data:0x279c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_174"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_175!.data:0x27ae0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_175"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_176!.data:0x27b20",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_176"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_45!.data:0x27c9c",
+      "format": "asset:NJS_POINT3:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_45"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_44!.data:0x285e4",
+      "format": "asset:Uint32:198",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_44"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_44!.data:0x288fc",
+      "format": "asset:NJS_TEX:300",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_44"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_177!.data:0x28dec",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_177"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_178!.data:0x28e3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_178"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_179!.data:0x28e44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_179"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_180!.data:0x28e4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_180"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_181!.data:0x28e54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_181"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_182!.data:0x28e5c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_182"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_183!.data:0x28e6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_183"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_184!.data:0x28e74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_184"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_185!.data:0x28e7c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_185"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_177!.data:0x28ea0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_177"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_178!.data:0x28f40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_178"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_179!.data:0x29040",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_179"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_180!.data:0x29120",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_180"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_181!.data:0x291c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_181"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_182!.data:0x292a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_182"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_183!.data:0x29300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_183"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_184!.data:0x29340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_184"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_185!.data:0x29380",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_185"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_46!.data:0x294ec",
+      "format": "asset:NJS_POINT3:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_46"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_45!.data:0x29d8c",
+      "format": "asset:Uint32:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_45"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_45!.data:0x2a06c",
+      "format": "asset:NJS_TEX:294",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_45"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_186!.data:0x2a544",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_186"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_187!.data:0x2a594",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_187"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_188!.data:0x2a59c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_188"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_189!.data:0x2a5a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_189"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_190!.data:0x2a5ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_190"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_191!.data:0x2a5b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_191"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_192!.data:0x2a5bc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_192"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_193!.data:0x2a5cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_193"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_186!.data:0x2a5e0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_186"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_187!.data:0x2a6e0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_187"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_188!.data:0x2a800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_188"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_189!.data:0x2a860",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_189"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_190!.data:0x2a8c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_190"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_191!.data:0x2a9a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_191"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_192!.data:0x2a9c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_192"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_193!.data:0x2aa80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_193"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_47!.data:0x2abdc",
+      "format": "asset:NJS_POINT3:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_47"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_46!.data:0x2b464",
+      "format": "asset:Uint32:182",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_46"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_46!.data:0x2b73c",
+      "format": "asset:NJS_TEX:290",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_46"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_194!.data:0x2bc04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_194"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_195!.data:0x2bc54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_195"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_196!.data:0x2bc5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_196"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_197!.data:0x2bc64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_197"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_198!.data:0x2bc6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_198"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_199!.data:0x2bc74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_199"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_200!.data:0x2bc7c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_200"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_201!.data:0x2bc8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_201"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_194!.data:0x2bca0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_194"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_195!.data:0x2bdc0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_195"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_196!.data:0x2bee0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_196"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_197!.data:0x2bf40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_197"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_198!.data:0x2bfa0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_198"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_199!.data:0x2c080",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_199"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_200!.data:0x2c0a0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_200"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_201!.data:0x2c160",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_201"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_48!.data:0x2c2bc",
+      "format": "asset:NJS_POINT3:214",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_48"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_47!.data:0x2ccc4",
+      "format": "asset:Uint32:214",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_47"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_47!.data:0x2d01c",
+      "format": "asset:NJS_TEX:300",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_47"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_202!.data:0x2d50c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_202"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_203!.data:0x2d55c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_203"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_204!.data:0x2d564",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_204"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_205!.data:0x2d56c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_205"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_206!.data:0x2d574",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_206"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_207!.data:0x2d57c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_207"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_208!.data:0x2d584",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_208"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_209!.data:0x2d594",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_209"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_202!.data:0x2d5a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_202"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_203!.data:0x2d600",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_203"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_204!.data:0x2d700",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_204"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_205!.data:0x2d800",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_205"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_206!.data:0x2d8c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_206"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_207!.data:0x2d900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_207"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_208!.data:0x2d960",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_208"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_209!.data:0x2da80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_209"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_49!.data:0x2db9c",
+      "format": "asset:NJS_POINT3:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_49"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_48!.data:0x2e43c",
+      "format": "asset:Uint32:184",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_48"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_48!.data:0x2e71c",
+      "format": "asset:NJS_TEX:296",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_48"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_210!.data:0x2ebfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_210"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_211!.data:0x2ec4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_211"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_212!.data:0x2ec54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_212"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_213!.data:0x2ec5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_213"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_214!.data:0x2ec64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_214"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_215!.data:0x2ec6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_215"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_216!.data:0x2ec74",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_216"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_217!.data:0x2ec7c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_217"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_218!.data:0x2ec8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_218"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_210!.data:0x2eca0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_210"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_211!.data:0x2ece0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_211"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_212!.data:0x2ed80",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_212"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_213!.data:0x2ee20",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_213"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_214!.data:0x2ef40",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_214"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_215!.data:0x2efe0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_215"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_216!.data:0x2f040",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_216"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_217!.data:0x2f0c0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_217"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_218!.data:0x2f180",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_218"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_50!.data:0x2f2ec",
+      "format": "asset:NJS_POINT3:186",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_50"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_49!.data:0x2fba4",
+      "format": "asset:Uint32:186",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_49"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_49!.data:0x2fe8c",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_49"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_219!.data:0x3030c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_219"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_220!.data:0x3035c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_220"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_221!.data:0x30364",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_221"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_222!.data:0x3036c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_222"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_223!.data:0x30374",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_223"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_224!.data:0x3037c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_224"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_225!.data:0x3038c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_225"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_219!.data:0x303a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_219"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_220!.data:0x30480",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_220"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_221!.data:0x30520",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_221"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_222!.data:0x305c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_222"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_223!.data:0x306e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_223"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_224!.data:0x30720",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_224"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_225!.data:0x307e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_225"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_points_51!.data:0x3092c",
+      "format": "asset:NJS_POINT3:319",
+      "name": "ASSET_short_city_2p_car_crash_geometry_points_51"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_unsigned_words_50!.data:0x31820",
+      "format": "asset:Uint32:319",
+      "name": "ASSET_short_city_2p_car_crash_geometry_unsigned_words_50"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_texcoords_50!.data:0x31d1c",
+      "format": "asset:NJS_TEX:361",
+      "name": "ASSET_short_city_2p_car_crash_geometry_texcoords_50"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_226!.data:0x32300",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_226"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_227!.data:0x32350",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_227"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_228!.data:0x32358",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_228"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_229!.data:0x32360",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_229"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_230!.data:0x32368",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_230"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_231!.data:0x32370",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_231"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_232!.data:0x32378",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_232"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_233!.data:0x32380",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_233"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_234!.data:0x32390",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_234"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_235!.data:0x32398",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_235"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_236!.data:0x323a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_236"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_237!.data:0x323a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_237"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_238!.data:0x323b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_238"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_ginja_materials_239!.data:0x323b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_car_crash_geometry_ginja_materials_239"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_226!.data:0x323c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_226"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_227!.data:0x32440",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_227"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_228!.data:0x324c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_228"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_229!.data:0x32540",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_229"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_230!.data:0x32620",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_230"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_231!.data:0x326c0",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_231"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_232!.data:0x328a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_232"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_233!.data:0x329a0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_233"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_234!.data:0x32c00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_234"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_235!.data:0x32ca0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_235"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_236!.data:0x32d20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_236"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_237!.data:0x32da0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_237"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_238!.data:0x32e40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_238"
+    },
+    {
+      "symbol": "short_city_2p_car_crash_geometry_byte_stream_239!.data:0x32ea0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_car_crash_geometry_byte_stream_239"
+    }
+  ]
+}

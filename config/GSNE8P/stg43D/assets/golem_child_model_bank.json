@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_golem_child_spawn_transforms_angles!.data:0xdc0ec",
+      "format": "asset:Angle:9",
+      "name": "ASSET_cosmic_wall_golem_child_spawn_transforms_angles"
+    },
+    {
+      "symbol": "cosmic_wall_golem_child_spawn_transforms_vectors!.data:0xdc080",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_cosmic_wall_golem_child_spawn_transforms_vectors"
+    },
+    {
+      "symbol": "golem_child_points!.data:0xdc124",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_golem_child_points"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "StageDeviceGinjaMeshSet1Entry0DisplayList!.data:0x58ac0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_1"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet1Entry1DisplayList!.data:0x58b40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_2"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet1Entry2DisplayList!.data:0x58b60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_3"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet1Entry3DisplayList!.data:0x58ba0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_4"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet1Entry4DisplayList!.data:0x58c00",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_5"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet2Entry0DisplayList!.data:0x592a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_6"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet2Entry1DisplayList!.data:0x59340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_7"
+    },
+    {
+      "symbol": "StageDeviceGinjaMeshSet2Entry2DisplayList!.data:0x59380",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_device_model_resources_display_list_copy_8"
+    },
+    {
+      "symbol": "shared_device_model_resources_polygon_list_1!.data:0x594ec",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_shared_device_model_resources_polygon_list_1"
+    }
+  ]
+}

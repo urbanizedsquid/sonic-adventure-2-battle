@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_golem_child_alternate_meshes_polygons_02!.data:0xfe7cc",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_mad_space_golem_child_alternate_meshes_polygons_02"
+    },
+    {
+      "symbol": "mad_space_golem_child_alternate_meshes_vertices_01!.data:0xfe3c8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_mad_space_golem_child_alternate_meshes_vertices_01"
+    },
+    {
+      "symbol": "mad_space_golem_child_alternate_meshes_vertices_02!.data:0xfead4",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_mad_space_golem_child_alternate_meshes_vertices_02"
+    }
+  ]
+}

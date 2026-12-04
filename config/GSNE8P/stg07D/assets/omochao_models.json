@@ -1,0 +1,459 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_mhsys_text!.data:0x79724",
+      "format": "asset:u8:6",
+      "name": "ASSET_aquatic_mine_mhsys_text"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_24_64_label_2!.data:0x79638",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_24_64_label_2"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_34_64_label_2!.data:0x74c00",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_34_64_label_2"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_35_32_label_2!.data:0x74c10",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_35_32_label_2"
+    },
+    {
+      "symbol": "aquatic_mine_sikake_41_32_label_2!.data:0x74c20",
+      "format": "asset:u8:13",
+      "name": "ASSET_aquatic_mine_sikake_41_32_label_2"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_01!.data:0x7976c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_02!.data:0x797cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_03!.data:0x7982c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_collision_shapes_04!.data:0x7985c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_omochao_fallback_dialogue_collision_shapes_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_acceleration_step!.data:0x7960c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_acceleration_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_boost_progress_threshold!.data:0x79610",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_boost_progress_threshold"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_follow_acceleration_damping!.data:0x79614",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_follow_acceleration_damping"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_growth_step!.data:0x79628",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_growth_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_scale_shrink_step!.data:0x7962c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_scale_shrink_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_step!.data:0x79630",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_step"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_animation_speed_scale!.data:0x79634",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_animation_speed_scale"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_position_y_offset!.data:0x7973c",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_position_y_offset"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_takeoff_vertical_impulse!.data:0x79768",
+      "format": "asset:f32",
+      "name": "ASSET_omochao_fallback_dialogue_takeoff_vertical_impulse"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_01!.data:0x79618",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_02!.data:0x7961c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_02"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_03!.data:0x79620",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_03"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_04!.data:0x79624",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_04"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_10!.data:0x7988c",
+      "format": "asset:s32",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_10"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_1!.data:0x76f5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_10!.data:0x78fc0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_10"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_11!.data:0x79460",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_11"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_2!.data:0x773c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_3!.data:0x777f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_3"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_4!.data:0x77c64",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_4"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_5!.data:0x77f84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_5"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_6!.data:0x7823c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_6"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_7!.data:0x789e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_7"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_8!.data:0x78a34",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_8"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_materials_9!.data:0x78a44",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_materials_9"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_1_1_display_list!.data:0x76fc0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_3_1_display_list!.data:0x77860",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_5_1_display_list!.data:0x77fe0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_6_1_display_list!.data:0x782a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_8_1_display_list!.data:0x79020",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_9_1_display_list!.data:0x794c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_signed_word_07!.data:0x7972c",
+      "format": "asset:Sint32:2",
+      "name": "ASSET_omochao_fallback_dialogue_signed_word_07"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_1_polygon_list!.data:0x74c5c",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_2_polygon_list!.data:0x74f84",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_3_polygon_list!.data:0x75310",
+      "format": "asset:Sint16:190",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_4_polygon_list!.data:0x75638",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_4_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_5_polygon_list!.data:0x759c4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_6_polygon_list!.data:0x75b6c",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_6_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_7_polygon_list!.data:0x75d98",
+      "format": "asset:Sint16:548",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_7_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_8_polygon_list!.data:0x765fc",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_8_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_chunk_model_9_polygon_list!.data:0x76904",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_aquatic_mine_omochao_models_chunk_model_9_polygon_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_2_1_display_list!.data:0x77420",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_4_1_display_list!.data:0x77cc0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_7_1_display_list!.data:0x78a60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_7_2_display_list!.data:0x78ae0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_geometry_meshes_7_3_display_list!.data:0x78c20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_aquatic_mine_omochao_models_geometry_meshes_7_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_1!.data:0x76cf4",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_omochao_models_points_1"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_2!.data:0x7710c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_omochao_models_points_2"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_3!.data:0x7758c",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_aquatic_mine_omochao_models_points_3"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_4!.data:0x779ac",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_aquatic_mine_omochao_models_points_4"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_5!.data:0x77e2c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_aquatic_mine_omochao_models_points_5"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_6!.data:0x7808c",
+      "format": "asset:NJS_POINT3:11",
+      "name": "ASSET_aquatic_mine_omochao_models_points_6"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_7!.data:0x7836c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_aquatic_mine_omochao_models_points_7"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_8!.data:0x78d4c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_aquatic_mine_omochao_models_points_8"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_points_9!.data:0x7912c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_aquatic_mine_omochao_models_points_9"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_1!.data:0x76e44",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_1"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_2!.data:0x7728c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_2"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_3!.data:0x776dc",
+      "format": "asset:NJS_TEX:54",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_3"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_4!.data:0x77b2c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_4"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_5!.data:0x77f1c",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_5"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_6!.data:0x78194",
+      "format": "asset:NJS_TEX:26",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_6"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_7!.data:0x7872c",
+      "format": "asset:NJS_TEX:158",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_7"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_8!.data:0x78ee4",
+      "format": "asset:NJS_TEX:39",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_8"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_textures_9!.data:0x7933c",
+      "format": "asset:NJS_TEX:57",
+      "name": "ASSET_aquatic_mine_omochao_models_textures_9"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_1!.data:0x76d9c",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_1"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_2!.data:0x771cc",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_2"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_3!.data:0x77634",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_3"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_4!.data:0x77a6c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_4"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_5!.data:0x77ea4",
+      "format": "asset:NJS_VECTOR:10",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_5"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_6!.data:0x78110",
+      "format": "asset:NJS_VECTOR:11",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_6"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_7!.data:0x7854c",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_7"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_8!.data:0x78e18",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_8"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vectors_9!.data:0x79234",
+      "format": "asset:NJS_VECTOR:22",
+      "name": "ASSET_aquatic_mine_omochao_models_vectors_9"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_1!.data:0x74dd8",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_1"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_2!.data:0x75134",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_2"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_3!.data:0x7548c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_3"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_4!.data:0x757e8",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_4"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_5!.data:0x75a20",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_5"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_6!.data:0x75c34",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_6"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_7!.data:0x761e0",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_7"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_8!.data:0x76710",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_8"
+    },
+    {
+      "symbol": "aquatic_mine_omochao_models_vertex_list_9!.data:0x76a88",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_aquatic_mine_omochao_models_vertex_list_9"
+    }
+  ]
+}

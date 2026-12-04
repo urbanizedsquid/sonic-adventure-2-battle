@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_12!.rodata:0x238",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_12"
+    },
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_13!.rodata:0x23c",
+      "format": "asset:float:1",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_13"
+    },
+    {
+      "symbol": "DryLagoon2pSceneFloatValues_14!.rodata:0x240",
+      "format": "asset:float:2",
+      "name": "ASSET_DryLagoon2pSceneFloatValues_14"
+    }
+  ]
+}

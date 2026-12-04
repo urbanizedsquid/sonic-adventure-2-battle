@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "short_deck_2p_ninja_vertex_collision_shapes_01!.data:0x320a4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_short_deck_2p_ninja_vertex_collision_shapes_01"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_collision_shapes_02!.data:0x320d4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_short_deck_2p_ninja_vertex_collision_shapes_02"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_lighting_values!.data:0x31fd8",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_short_deck_2p_ninja_vertex_lighting_values"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_03_materials!.data:0x31ed0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_short_deck_2p_ninja_vertex_03_materials"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_03_normals!.data:0x31f38",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_short_deck_2p_ninja_vertex_03_normals"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_03_positions!.data:0x31f08",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_short_deck_2p_ninja_vertex_03_positions"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_03_model_mesh_sets_polygon_indices!.data:0x31ee4",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_short_deck_2p_ninja_vertex_03_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_vectors!.data:0x32098",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_short_deck_2p_ninja_vertex_vectors"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_01_model_polygons!.data:0x301ec",
+      "format": "asset:Sint16:684",
+      "name": "ASSET_short_deck_2p_ninja_vertex_01_model_polygons"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_01_vertices!.data:0x30744",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_short_deck_2p_ninja_vertex_01_vertices"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_02_model_polygons!.data:0x30f64",
+      "format": "asset:Sint16:824",
+      "name": "ASSET_short_deck_2p_ninja_vertex_02_model_polygons"
+    },
+    {
+      "symbol": "short_deck_2p_ninja_vertex_02_vertices!.data:0x315d4",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_short_deck_2p_ninja_vertex_02_vertices"
+    }
+  ]
+}

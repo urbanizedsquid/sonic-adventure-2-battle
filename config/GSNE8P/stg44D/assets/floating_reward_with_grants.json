@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FloatingRewardPolygons!.data:0x735dc",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_MadSpaceSceneSignedShortValues"
+    },
+    {
+      "symbol": "FloatingRewardVertices!.data:0x739b0",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_MadSpaceSceneVertices"
+    }
+  ]
+}

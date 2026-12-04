@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_gora_chunk_mesh_02_model_polygons!.data:0xf6068",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_short_pyramid_2p_gora_chunk_mesh_02_model_polygons"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_chunk_mesh_02_vertices!.data:0xf6184",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_short_pyramid_2p_gora_chunk_mesh_02_vertices"
+    },
+    {
+      "symbol": "short_pyramid_2p_gora_chunk_mesh_vertex_commands!.data:0xf5b38",
+      "format": "asset:CnkNormalStream38",
+      "name": "ASSET_short_pyramid_2p_gora_chunk_mesh_vertex_commands"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last2_ring_model_model_vertices!.data:0x47978",
+      "format": "asset:Fields_R_u32_u32_A32_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_boss_last2_ring_model_model_vertices"
+    },
+    {
+      "symbol": "boss_last2_ring_model_model_polygons!.data:0x478d8",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_boss_last2_ring_model_model_polygons"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_geometry_materials_3!.data:0x987a8",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z16_E",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_geometry_materials_3"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_geometry_materials_1!.data:0x98750",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_geometry_materials_1"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_geometry_materials_2!.data:0x987a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_geometry_materials_2"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_geometry_meshes_1_display_list!.data:0x987c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_geometry_meshes_2_display_list!.data:0x98800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_geometry_meshes_3_display_list!.data:0x98840",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures!.data:0x98670",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_points!.data:0x984f0",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_points"
+    },
+    {
+      "symbol": "mission_street_kdasiba_model_and_textures_vectors!.data:0x985b0",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_mission_street_kdasiba_model_and_textures_vectors"
+    }
+  ]
+}

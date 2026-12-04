@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_object_meshes_collision_shapes!.data:0xd2bec",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_green_hill_object_meshes_collision_shapes"
+    },
+    {
+      "symbol": "green_hill_object_meshes_01_model_polygons!.data:0xd1484",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_green_hill_object_meshes_01_model_polygons"
+    },
+    {
+      "symbol": "green_hill_object_meshes_02_model_polygons!.data:0xd1704",
+      "format": "asset:Sint16:95",
+      "name": "ASSET_green_hill_object_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "green_hill_object_meshes_02_vertices!.data:0xd17c4",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_green_hill_object_meshes_02_vertices"
+    },
+    {
+      "symbol": "green_hill_object_meshes_angle_keys_01!.data:0xd2b40",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_green_hill_object_meshes_angle_keys_01"
+    },
+    {
+      "symbol": "green_hill_object_meshes_angle_keys_02!.data:0xd2b70",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_green_hill_object_meshes_angle_keys_02"
+    },
+    {
+      "symbol": "green_hill_object_meshes_01_vertices!.data:0xd1540",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_green_hill_object_meshes_01_vertices"
+    },
+    {
+      "symbol": "green_hill_object_meshes_03_model_polygons!.data:0xd18c8",
+      "format": "asset:Sint16:359",
+      "name": "ASSET_green_hill_object_meshes_03_model_polygons"
+    },
+    {
+      "symbol": "green_hill_object_meshes_03_vertices!.data:0xd1b98",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_green_hill_object_meshes_03_vertices"
+    },
+    {
+      "symbol": "green_hill_object_meshes_04_model_polygons!.data:0xd2164",
+      "format": "asset:Sint16:483",
+      "name": "ASSET_green_hill_object_meshes_04_model_polygons"
+    },
+    {
+      "symbol": "green_hill_object_meshes_04_vertices!.data:0xd252c",
+      "format": "asset:CnkNormalStream61",
+      "name": "ASSET_green_hill_object_meshes_04_vertices"
+    }
+  ]
+}

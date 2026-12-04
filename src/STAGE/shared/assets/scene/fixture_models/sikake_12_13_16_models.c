@@ -1,0 +1,16 @@
+#if defined(SA2B_STAGE_31)
+#define ROTATING_PICKUP_TEXTURE_LISTS_ASSET "assets/stg31D/green_hill_sikake_12_13_16_models_texture_list_table.inc"
+#define RotatingPickupTextureListsFields green_hill_sikake_12_13_16_models_texture_list_table_fields_0
+#define RotatingPickupTextureLists green_hill_sikake_12_13_16_models_texture_list_table
+#else
+#define ROTATING_PICKUP_TEXTURE_LISTS_ASSET "assets/stg16D/wild_canyon_sikake_12_13_16_models_texture_lists.inc"
+#define RotatingPickupTextureListsFields wild_canyon_sikake_12_13_16_models_texture_lists_fields_0
+#define RotatingPickupTextureLists wild_canyon_sikake_12_13_16_models_texture_lists
+#endif
+
+#include "src/STAGE/shared/assets/scene/fixture_models/sikake_12_13_16_models.inc"
+
+NJS_TEXLIST *RotatingPickupTextureLists[3] = {
+#include ROTATING_PICKUP_TEXTURE_LISTS_ASSET
+    RotatingPickupTextureListsFields(&rotating_pickup_texture_list_01, &rotating_pickup_texture_list_02),
+};

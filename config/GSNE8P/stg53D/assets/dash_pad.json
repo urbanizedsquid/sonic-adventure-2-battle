@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "DashPadDefaultSpeed!.rodata:0x72c",
+      "format": "asset:f32",
+      "name": "ASSET_DashPadDefaultSpeed"
+    },
+    {
+      "symbol": "DashPadDepthLimit!.rodata:0x718",
+      "format": "asset:f32",
+      "name": "ASSET_DashPadDepthLimit"
+    },
+    {
+      "symbol": "DashPadZero!.rodata:0x728",
+      "format": "asset:f32",
+      "name": "ASSET_DashPadZero"
+    },
+    {
+      "symbol": "DashPadDefaultCooldown!.rodata:0x730",
+      "format": "asset:float:1",
+      "name": "ASSET_DashPadDefaultCooldown"
+    },
+    {
+      "symbol": "DashPadZeroVelocity!.rodata:0x71c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_DashPadZeroVelocity"
+    }
+  ]
+}

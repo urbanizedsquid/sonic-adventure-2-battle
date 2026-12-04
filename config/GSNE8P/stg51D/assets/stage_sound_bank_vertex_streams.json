@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "TextureNamePr12815!.data:0x1ef90",
+      "format": "asset:u8:9",
+      "name": "ASSET_TextureNamePr12815"
+    },
+    {
+      "symbol": "TextureNamePr12816!.data:0x1ef9c",
+      "format": "asset:u8:9",
+      "name": "ASSET_TextureNamePr12816"
+    },
+    {
+      "symbol": "TextureNamePr12817!.data:0x1efa8",
+      "format": "asset:u8:9",
+      "name": "ASSET_TextureNamePr12817"
+    },
+    {
+      "symbol": "TextureNamePr12821!.data:0x1efc0",
+      "format": "asset:u8:9",
+      "name": "ASSET_TextureNamePr12821"
+    },
+    {
+      "symbol": "TextureNamePr12822!.data:0x1efcc",
+      "format": "asset:u8:9",
+      "name": "ASSET_TextureNamePr12822"
+    },
+    {
+      "symbol": "short_deck_2p_background_texture_registry_pr128_12_name!.data:0x1ef78",
+      "format": "asset:u8:9",
+      "name": "ASSET_short_deck_2p_background_texture_registry_pr128_12_name"
+    },
+    {
+      "symbol": "short_deck_2p_background_texture_registry_pr128_14_name!.data:0x1ef84",
+      "format": "asset:u8:9",
+      "name": "ASSET_short_deck_2p_background_texture_registry_pr128_14_name"
+    },
+    {
+      "symbol": "short_deck_2p_background_texture_registry_pr128_20_name!.data:0x1efb4",
+      "format": "asset:u8:9",
+      "name": "ASSET_short_deck_2p_background_texture_registry_pr128_20_name"
+    },
+    {
+      "symbol": "short_deck_2p_ginja_scene_01_opaque_mesh_sets_mesh_materials!.data:0x1f3d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_deck_2p_ginja_scene_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "short_deck_2p_ginja_scene_01_vertex_arrays_colors_01!.data:0x1f320",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_short_deck_2p_ginja_scene_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "short_deck_2p_ginja_scene_01_vertex_arrays_positions!.data:0x1f290",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_short_deck_2p_ginja_scene_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "short_deck_2p_ginja_scene_01_vertex_arrays_uvs_02!.data:0x1f350",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_short_deck_2p_ginja_scene_01_vertex_arrays_uvs_02"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_1!.data:0x9a4a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_1"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_2!.data:0x9a4f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_2"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_3!.data:0x9a500",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_3"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_4!.data:0x9a508",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_4"
+    },
+    {
+      "symbol": "shared_vertex_models_ginja_materials_bank_5!.data:0x9a518",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_vertex_models_ginja_materials_bank_5"
+    },
+    {
+      "symbol": "shared_vertex_models_points_copy!.data:0x99438",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_shared_vertex_models_points_copy"
+    },
+    {
+      "symbol": "shared_vertex_models_texcoords_copy!.data:0x9a038",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_shared_vertex_models_texcoords_copy"
+    },
+    {
+      "symbol": "shared_vertex_models_vectors_copy!.data:0x99a38",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_shared_vertex_models_vectors_copy"
+    }
+  ]
+}

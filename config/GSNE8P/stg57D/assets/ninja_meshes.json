@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_ninja_meshes_01_model_polygons!.data:0x13a61c",
+      "format": "asset:Sint16:683",
+      "name": "ASSET_metal_harbor_2p_ninja_meshes_01_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_2p_ninja_meshes_01_vertices!.data:0x13ab74",
+      "format": "asset:CnkDiffuseStream121",
+      "name": "ASSET_metal_harbor_2p_ninja_meshes_01_vertices"
+    },
+    {
+      "symbol": "metal_harbor_2p_ninja_meshes_02_model_polygons!.data:0x13b394",
+      "format": "asset:Sint16:831",
+      "name": "ASSET_metal_harbor_2p_ninja_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "metal_harbor_2p_ninja_meshes_02_vertices!.data:0x13ba14",
+      "format": "asset:CnkDiffuseStream114",
+      "name": "ASSET_metal_harbor_2p_ninja_meshes_02_vertices"
+    }
+  ]
+}

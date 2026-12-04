@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpacePressureSwitchPositionsCollisionShapes!.data:0xa6434",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_MadSpacePressureSwitchPositionsCollisionShapes"
+    },
+    {
+      "symbol": "MadSpacePressureSwitchPositionsUnsignedWord_01!.data:0xa6428",
+      "format": "asset:u32",
+      "name": "ASSET_MadSpacePressureSwitchPositionsUnsignedWord_01"
+    },
+    {
+      "symbol": "MadSpacePressureSwitchPositionsUnsignedWord_02!.data:0xa642c",
+      "format": "asset:u32",
+      "name": "ASSET_MadSpacePressureSwitchPositionsUnsignedWord_02"
+    },
+    {
+      "symbol": "MadSpacePressureSwitchPositionsUnsignedWord_03!.data:0xa6430",
+      "format": "asset:u32",
+      "name": "ASSET_MadSpacePressureSwitchPositionsUnsignedWord_03"
+    }
+  ]
+}

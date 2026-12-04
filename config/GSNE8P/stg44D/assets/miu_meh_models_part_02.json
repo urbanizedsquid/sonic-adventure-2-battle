@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceMiuMehModelsUnsignedWord_01!.data:0x5ead4",
+      "format": "asset:u32",
+      "name": "ASSET_MadSpaceMiuMehModelsUnsignedWord_01"
+    },
+    {
+      "symbol": "MadSpaceMiuMehModelsUnsignedWord_02!.data:0x5ead8",
+      "format": "asset:u32",
+      "name": "ASSET_MadSpaceMiuMehModelsUnsignedWord_02"
+    }
+  ]
+}

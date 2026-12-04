@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_scene_stage43_platform_path_point_values_01!.data:0x40a00",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:94",
+      "name": "ASSET_cosmic_wall_scene_stage43_platform_path_point_values_01"
+    },
+    {
+      "symbol": "cosmic_wall_scene_stage43_platform_path_point_values_02!.data:0x41168",
+      "format": "asset:Fields_R_s16_s16_f32_R_f32_f32_f32_E_E:99",
+      "name": "ASSET_cosmic_wall_scene_stage43_platform_path_point_values_02"
+    }
+  ]
+}

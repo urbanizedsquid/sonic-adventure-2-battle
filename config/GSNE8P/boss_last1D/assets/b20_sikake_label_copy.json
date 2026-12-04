@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_scene_model_04_01_opaque_meshes_0_display_list!.data:0xb2d20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_data100_b2_b20_display_list_copy_1"
+    },
+    {
+      "symbol": "boss_last1_scene_model_04_01_opaque_meshes_1_display_list!.data:0xb2d40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_data100_b2_b20_display_list_copy_2"
+    },
+    {
+      "symbol": "boss_last1_scene_model_04_01_opaque_meshes_0_materials!.data:0xb2cb0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_86_data_B2CB0"
+    },
+    {
+      "symbol": "boss_last1_sikake_texture_and_display_model_halfwords!.data:0xb2df8",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_86_data_B2DF8"
+    },
+    {
+      "symbol": "boss_last1_sikake_texture_and_display_model_halfwords_2!.data:0xb30e8",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_lbl_86_data_B30E8"
+    },
+    {
+      "symbol": "boss_last1_sikake_texture_and_display_model_halfwords_3!.data:0xb3454",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_lbl_86_data_B3454"
+    },
+    {
+      "symbol": "boss_last1_sikake_texture_and_display_model_data!.data:0xb2f24",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_86_data_B2F24"
+    },
+    {
+      "symbol": "boss_last1_sikake_texture_and_display_model_data_2!.data:0xb3254",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lbl_86_data_B3254"
+    },
+    {
+      "symbol": "boss_last1_sikake_texture_and_display_model_data_3!.data:0xb358c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_lbl_86_data_B358C"
+    },
+    {
+      "symbol": "boss_last1_scene_model_04_01_vertex_attribute_0_points!.data:0xb2b60",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_lbl_86_data_B2B60"
+    },
+    {
+      "symbol": "boss_last1_scene_model_04_01_vertex_attribute_2_texcoords!.data:0xb2c20",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_lbl_86_data_B2C20"
+    },
+    {
+      "symbol": "boss_last1_scene_model_04_01_vertex_attribute_1_vectors!.data:0xb2bc0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_lbl_86_data_B2BC0"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cosmic_wall_angle_keyframes_01_model_vertices!.data:0xb7bdc",
+      "format": "asset:Fields_R_R_u32_u16_u16_A43_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cosmic_wall_angle_keyframes_01_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_02_model_vertices!.data:0xb8c08",
+      "format": "asset:Fields_R_R_u32_u16_u16_A36_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cosmic_wall_angle_keyframes_02_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_model_vertices!.data:0xb841c",
+      "format": "asset:Fields_R_R_u32_u16_u16_A55_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cosmic_wall_angle_keyframes_model_vertices"
+    },
+    {
+      "symbol": "cosmic_wall_weighted_chunk_models_01_model_polygon_commands!.data:0xb8fc4",
+      "format": "asset:Sint16:113",
+      "name": "ASSET_lbl_43_data_B8FC4"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_01_model_polygons!.data:0xb786c",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cosmic_wall_angle_keyframes_01_model_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_02_model_polygons!.data:0xb89a0",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_cosmic_wall_angle_keyframes_02_model_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_angle_keys_01!.data:0xb7700",
+      "format": "asset:NJS_MKEY_A:6",
+      "name": "ASSET_cosmic_wall_angle_keyframes_angle_keys_01"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_angle_keys_02!.data:0xb7760",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cosmic_wall_angle_keyframes_angle_keys_02"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_model_polygons!.data:0xb8040",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_cosmic_wall_angle_keyframes_model_polygons"
+    },
+    {
+      "symbol": "cosmic_wall_angle_keyframes_angle_keys!.data:0xb7650",
+      "format": "asset:NJS_MKEY_A:11",
+      "name": "ASSET_cosmic_wall_angle_keyframes_angle_keys"
+    }
+  ]
+}

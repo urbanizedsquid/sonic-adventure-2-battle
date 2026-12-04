@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_interaction_models_vertex_arrays_1_components!.data:0x170f18",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_metal_harbor_interaction_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_vertex_arrays_2_components!.data:0x171518",
+      "format": "asset:NJS_VECTOR:128",
+      "name": "ASSET_metal_harbor_interaction_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_vertex_arrays_3_components!.data:0x171b18",
+      "format": "asset:NJS_TEX:268",
+      "name": "ASSET_metal_harbor_interaction_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_1_materials!.data:0x171f88",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_2_materials!.data:0x171fd8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_3_materials!.data:0x171fe0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_3_materials"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_4_materials!.data:0x171fe8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_4_materials"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_5_materials!.data:0x171ff8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_5_materials"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_1_display_list!.data:0x172000",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_2_display_list!.data:0x1720e0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_3_display_list!.data:0x1722a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_3_display_list"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_4_display_list!.data:0x172340",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_4_display_list"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_geometry_meshes_5_display_list!.data:0x172480",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_metal_harbor_interaction_models_geometry_meshes_5_display_list"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_ninja_materials!.data:0x172554",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_metal_harbor_interaction_models_ninja_materials"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_model_meshes_1_indices!.data:0x172568",
+      "format": "asset:Sint16:136",
+      "name": "ASSET_metal_harbor_interaction_models_model_meshes_1_indices"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_model_points!.data:0x172690",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_metal_harbor_interaction_models_model_points"
+    },
+    {
+      "symbol": "metal_harbor_interaction_models_model_normals!.data:0x172930",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_metal_harbor_interaction_models_model_normals"
+    }
+  ]
+}

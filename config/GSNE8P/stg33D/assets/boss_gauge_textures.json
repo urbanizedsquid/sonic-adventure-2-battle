@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "BossGaugeGCTaskName!.data:0x39b30",
+      "format": "asset:u8:19",
+      "name": "ASSET_BossGaugeGCTaskName"
+    },
+    {
+      "symbol": "BossGaugeGCConfig!.data:0x39b18",
+      "format": "asset:f32:6",
+      "name": "ASSET_BossGaugeGCConfig"
+    }
+  ]
+}

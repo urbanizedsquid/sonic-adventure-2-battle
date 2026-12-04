@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_phasing_enemy_damage_models_chunk_object_1_model_vertices!.data:0x1b3cb0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_metal_harbor_phasing_enemy_damage_models_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "animated_enemy_signed_halfword_04!.data:0x1b3f4c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_animated_enemy_signed_halfword_04"
+    },
+    {
+      "symbol": "metal_harbor_phasing_enemy_damage_models_chunk_object_2_model_vertices!.data:0x1b437c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_metal_harbor_phasing_enemy_damage_models_chunk_object_2_model_vertices"
+    }
+  ]
+}

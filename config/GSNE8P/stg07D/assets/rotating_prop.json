@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_rotating_prop_collision_shapes!.data:0x2612c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_aquatic_mine_rotating_prop_collision_shapes"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_prop_signed_words!.data:0x26128",
+      "format": "asset:s32",
+      "name": "ASSET_aquatic_mine_rotating_prop_signed_words"
+    }
+  ]
+}

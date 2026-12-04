@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_fallback_dialogue_vectors_01!.data:0xefe08",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_fallback_dialogue_vectors_01"
+    },
+    {
+      "symbol": "omochao_fallback_dialogue_vectors_02!.data:0xefe14",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_fallback_dialogue_vectors_02"
+    }
+  ]
+}

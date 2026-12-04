@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "ItemMonitorCollision!.data:0x4a198",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ItemMonitorCollision"
+    },
+    {
+      "symbol": "shared_item_monitor_resources_signed_halfwords_2!.data:0x49b98",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_shared_item_monitor_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_item_monitor_resources_signed_halfwords_3!.data:0x49e70",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_shared_item_monitor_resources_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_item_monitor_resources_vertex_commands_1!.data:0x498a4",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_shared_item_monitor_resources_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_item_monitor_resources_vertex_commands_2!.data:0x49cfc",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_item_monitor_resources_vertex_commands_2"
+    },
+    {
+      "symbol": "shared_item_monitor_resources_vertex_commands_3!.data:0x4a024",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_item_monitor_resources_vertex_commands_3"
+    },
+    {
+      "symbol": "shared_item_monitor_resources_signed_halfwords_1!.data:0x4980c",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_shared_item_monitor_resources_signed_halfwords_1"
+    }
+  ]
+}

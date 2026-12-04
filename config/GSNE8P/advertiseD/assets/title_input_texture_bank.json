@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_title_input_texture_bank_texture_animation_values!.data:0x218",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:19",
+      "name": "ASSET_advertise_title_input_texture_bank_texture_animation_values"
+    },
+    {
+      "symbol": "Adv2Title00TextureName!.data:0x0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title00TextureName"
+    },
+    {
+      "symbol": "Adv2Title01TextureName!.data:0x20",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title01TextureName"
+    },
+    {
+      "symbol": "Adv2Title02TextureName!.data:0x40",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title02TextureName"
+    },
+    {
+      "symbol": "Adv2Title03TextureName!.data:0x60",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title03TextureName"
+    },
+    {
+      "symbol": "Adv2Title04TextureName!.data:0x80",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title04TextureName"
+    },
+    {
+      "symbol": "Adv2Title05TextureName!.data:0xa0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title05TextureName"
+    },
+    {
+      "symbol": "Adv2Title06TextureName!.data:0xc0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title06TextureName"
+    },
+    {
+      "symbol": "Adv2Title07TextureName!.data:0xe0",
+      "format": "asset:u8:29",
+      "name": "ASSET_Adv2Title07TextureName"
+    },
+    {
+      "symbol": "ModeselectAllTextureName!.data:0x100",
+      "format": "asset:u8:29",
+      "name": "ASSET_ModeselectAllTextureName"
+    },
+    {
+      "symbol": "ModeselectCsolTextureName!.data:0x120",
+      "format": "asset:u8:29",
+      "name": "ASSET_ModeselectCsolTextureName"
+    },
+    {
+      "symbol": "TentoMenuTextureName!.data:0x140",
+      "format": "asset:u8:29",
+      "name": "ASSET_TentoMenuTextureName"
+    },
+    {
+      "symbol": "TitlePartsTextureName!.data:0x160",
+      "format": "asset:u8:29",
+      "name": "ASSET_TitlePartsTextureName"
+    }
+  ]
+}

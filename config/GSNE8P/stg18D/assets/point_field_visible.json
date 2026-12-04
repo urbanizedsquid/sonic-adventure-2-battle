@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_point_field_exclusion_min_height!.rodata:0x48",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_18_rodata_48"
+    },
+    {
+      "symbol": "dry_lagoon_point_field_exclusion_z_boundary!.rodata:0x44",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_18_rodata_44"
+    },
+    {
+      "symbol": "dry_lagoon_point_field_second_exclusion_min_x!.rodata:0x4c",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_18_rodata_4C"
+    },
+    {
+      "symbol": "dry_lagoon_point_field_exclusion_max_x!.rodata:0x3c",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_18_rodata_3C"
+    },
+    {
+      "symbol": "dry_lagoon_point_field_first_exclusion_min_z!.rodata:0x40",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_18_rodata_40"
+    },
+    {
+      "symbol": "dry_lagoon_point_field_first_exclusion_min_x!.rodata:0x38",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_18_rodata_38"
+    },
+    {
+      "symbol": "dry_lagoon_point_field_visibility_bounds!.rodata:0x50",
+      "format": "asset:float:2",
+      "name": "ASSET_dry_lagoon_point_field_visibility_bounds"
+    }
+  ]
+}

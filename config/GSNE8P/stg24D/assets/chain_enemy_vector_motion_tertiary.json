@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chain_enemy_vector_motion_tertiary_vertex_list!.data:0xde274",
+      "format": "asset:Fields_R_u32_u16_u16_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_vector_motion_tertiary_vertex_list"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_action_chunk_model_polygon_list!.data:0xde20c",
+      "format": "asset:Sint16:51",
+      "name": "ASSET_eternal_engine_chain_enemy_action_chunk_model_polygon_list"
+    }
+  ]
+}

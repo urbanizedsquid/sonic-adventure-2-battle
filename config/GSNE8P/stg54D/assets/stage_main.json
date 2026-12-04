@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2p54PrologEpilogCollisionShapes!.data:0x1c688",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_PyramidCave2p54PrologEpilogCollisionShapes"
+    },
+    {
+      "symbol": "PyramidCave2pStageMainSeTblValues!.rodata:0x1a8",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:15",
+      "name": "ASSET_PyramidCave2pStageMainSeTblValues"
+    },
+    {
+      "symbol": "PyramidCave2pGlobalLightPlayerHits!.data:0x1c678",
+      "format": "asset:s32:2",
+      "name": "ASSET_PyramidCave2pGlobalLightPlayerHits"
+    },
+    {
+      "symbol": "PyramidCave2pGlobalLightPreviousHits!.data:0x1c680",
+      "format": "asset:s32:2",
+      "name": "ASSET_PyramidCave2pGlobalLightPreviousHits"
+    }
+  ]
+}

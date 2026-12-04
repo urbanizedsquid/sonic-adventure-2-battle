@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_kyoko_chunk_models_chunk_model_2_vertex_list!.data:0x8d4f8",
+      "format": "asset:Fields_R_u32_u32_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_flying_dog_kyoko_chunk_models_chunk_model_2_vertex_list"
+    },
+    {
+      "symbol": "flying_dog_kyoko_chunk_models_chunk_model_3_vertex_list!.data:0x8d7c8",
+      "format": "asset:Fields_R_u32_u32_A19_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_flying_dog_kyoko_chunk_models_chunk_model_3_vertex_list"
+    },
+    {
+      "symbol": "flying_dog_kyoko_chunk_models_chunk_model_4_vertex_list!.data:0x8db34",
+      "format": "asset:Fields_R_u32_u32_A19_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_flying_dog_kyoko_chunk_models_chunk_model_4_vertex_list"
+    },
+    {
+      "symbol": "flying_dog_kyoko_chunk_models_chunk_object_model_vertex_list!.data:0x8cfb8",
+      "format": "asset:Fields_R_u32_u32_A40_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_flying_dog_kyoko_chunk_models_chunk_object_model_vertex_list"
+    },
+    {
+      "symbol": "flying_dog_kyoko_chunk_models_chunk_model_2_polygon_list!.data:0x8d3d4",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_flying_dog_kyoko_chunk_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_kyoko_chunk_models_chunk_model_3_polygon_list!.data:0x8d68c",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_flying_dog_kyoko_chunk_models_chunk_model_3_polygon_list"
+    },
+    {
+      "symbol": "flying_dog_kyoko_chunk_models_chunk_model_4_polygon_list!.data:0x8d9ec",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_flying_dog_kyoko_chunk_models_chunk_model_4_polygon_list"
+    }
+  ]
+}

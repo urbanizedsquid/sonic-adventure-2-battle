@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_grobo_effects_collision_shapes!.data:0x93c88",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_flying_dog_grobo_effects_collision_shapes"
+    },
+    {
+      "symbol": "flying_dog_grobo_explosion_settings!.data:0x93c60",
+      "format": "asset:f32:10",
+      "name": "ASSET_flying_dog_grobo_explosion_settings"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "members": [
+    {
+      "symbol": "shared_bunchin_mesh_materials!.data:0x15b980",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z8_E",
+      "name": "ASSET_shared_bunchin_mesh_materials"
+    },
+    {
+      "symbol": "BunchinBounceDamping!.data:0x15c1a4",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinBounceDamping"
+    },
+    {
+      "symbol": "BunchinCollisionInfo!.data:0x15c1ac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_BunchinCollisionInfo"
+    },
+    {
+      "symbol": "BunchinDustDensity!.data:0x15c23c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustDensity"
+    },
+    {
+      "symbol": "BunchinDustSize!.data:0x15c244",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSize"
+    },
+    {
+      "symbol": "BunchinDustSpeed!.data:0x15c240",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinDustSpeed"
+    },
+    {
+      "symbol": "BunchinFallDamping!.data:0x15c1a0",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinFallDamping"
+    },
+    {
+      "symbol": "BunchinGravity!.data:0x15c19c",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinGravity"
+    },
+    {
+      "symbol": "BunchinImpactVolume!.data:0x15c24c",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinImpactVolume"
+    },
+    {
+      "symbol": "BunchinPulseStep!.data:0x15c250",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinPulseStep"
+    },
+    {
+      "symbol": "BunchinRiseSpeed!.data:0x15c198",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinRiseSpeed"
+    },
+    {
+      "symbol": "BunchinSpringStrength!.data:0x15c1a8",
+      "format": "asset:f32",
+      "name": "ASSET_BunchinSpringStrength"
+    },
+    {
+      "symbol": "BunchinWaitFrames!.data:0x15c248",
+      "format": "asset:u32",
+      "name": "ASSET_BunchinWaitFrames"
+    },
+    {
+      "symbol": "BunchinShadowGinjaDisplayList!.data:0x15b9c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_bunchin_models_display_list_copy_2"
+    },
+    {
+      "symbol": "shared_bunchin_models_indices_copy!.data:0x15baa8",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_shared_bunchin_models_indices_copy"
+    },
+    {
+      "symbol": "shared_bunchin_models_ninja_materials_copy!.data:0x15ba94",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_bunchin_models_ninja_materials_copy"
+    },
+    {
+      "symbol": "BunchinMobileBasicPoints!.data:0x15baec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_bunchin_models_points_copy_2"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_4!.data:0x15c0f0",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "BunchinMobileBasicNormals!.data:0x15bb4c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_bunchin_models_vectors_copy_2"
+    },
+    {
+      "symbol": "BunchinUpperSurfaceVertexCommands!.data:0x15c110",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_copy_4"
+    },
+    {
+      "symbol": "BunchinShadowGinjaPoints!.data:0x15b710",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_shared_bunchin_models_points_copy_1"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_1!.data:0x15af00",
+      "format": "asset:Sint16:202",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_2!.data:0x15b3fc",
+      "format": "asset:Sint16:88",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_bunchin_models_signed_halfwords_3!.data:0x15bc30",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_shared_bunchin_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "BunchinShadowGinjaNormals!.data:0x15b830",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_shared_bunchin_models_vectors_copy_1"
+    },
+    {
+      "symbol": "BunchinTopVertexCommands!.data:0x15b094",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "BunchinFrameVertexCommands!.data:0x15b4ac",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "BunchinLowerSurfaceVertexCommands!.data:0x15be8c",
+      "format": "asset:CnkDiffuseStream36",
+      "name": "ASSET_shared_bunchin_models_vertex_commands_copy_3"
+    }
+  ]
+}

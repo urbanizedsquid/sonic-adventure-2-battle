@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_kumi_motion_angle_keys!.data:0xab9a0",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_dry_lagoon_2p_kumi_motion_angle_keys"
+    },
+    {
+      "symbol": "dry_lagoon_2p_kumi_motion_vector_keys_01!.data:0xab9d0",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_dry_lagoon_2p_kumi_motion_vector_keys_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_kumi_motion_vector_keys_02!.data:0xaba7c",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_dry_lagoon_2p_kumi_motion_vector_keys_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_kumi_motion_vector_keys_03!.data:0xabacc",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_dry_lagoon_2p_kumi_motion_vector_keys_03"
+    }
+  ]
+}

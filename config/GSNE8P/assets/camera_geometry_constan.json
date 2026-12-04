@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cameraAxisEdgeTolerance!.sdata2:0x803b0040",
+      "format": "asset:f32",
+      "name": "ASSET_cameraAxisEdgeTolerance"
+    },
+    {
+      "symbol": "cameraPolygonSeparation!.sdata2:0x803b0048",
+      "format": "asset:f32",
+      "name": "ASSET_cameraPolygonSeparation"
+    },
+    {
+      "symbol": "cameraProjectedEdgeSlopeTolerance!.sdata2:0x803b0044",
+      "format": "asset:f32",
+      "name": "ASSET_cameraProjectedEdgeSlopeTolerance"
+    },
+    {
+      "symbol": "cameraTriangleSegmentMidpointWeight!.sdata2:0x803b003c",
+      "format": "asset:f32",
+      "name": "ASSET_check_camera_triangle_contact_point_float_half"
+    },
+    {
+      "symbol": "cameraTriangleInitialNearestDistanceSquared!.sdata2:0x803b0038",
+      "format": "asset:f32",
+      "name": "ASSET_cameraTriangleInitialNearestDistanceSquared"
+    }
+  ]
+}

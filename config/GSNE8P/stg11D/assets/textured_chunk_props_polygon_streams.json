@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "shared_textured_chunk_props_polygon_list_1!.data:0x577f4",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_shared_textured_chunk_props_polygon_list_1"
+    },
+    {
+      "symbol": "shared_textured_chunk_props_polygon_list_2!.data:0x57ab0",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_shared_textured_chunk_props_polygon_list_2"
+    },
+    {
+      "symbol": "shared_textured_chunk_props_vertex_commands_1!.data:0x578d4",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_shared_textured_chunk_props_vertex_commands_1"
+    },
+    {
+      "symbol": "shared_textured_chunk_props_vertex_commands_2!.data:0x57d60",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_shared_textured_chunk_props_vertex_commands_2"
+    }
+  ]
+}

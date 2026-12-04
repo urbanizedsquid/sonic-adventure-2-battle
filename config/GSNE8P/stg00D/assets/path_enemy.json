@@ -1,0 +1,359 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_list!.data:0x5c714",
+      "format": "asset:Fields_R_u32_u32_A10_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_list"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_1!.data:0x53acc",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_1!.data:0x53d98",
+      "format": "asset:CnkNormalStream35",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_1"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_2!.data:0x5413c",
+      "format": "asset:Sint16:632",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_2!.data:0x5462c",
+      "format": "asset:CnkNormalStream54",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_2"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_3!.data:0x54b98",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_3!.data:0x54e68",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_3"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_4!.data:0x552ec",
+      "format": "asset:Sint16:642",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_4"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_4!.data:0x557f0",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_4"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_5!.data:0x55d74",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_5"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_5!.data:0x55f28",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_5"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_6!.data:0x561dc",
+      "format": "asset:Sint16:466",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_6"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_6!.data:0x56580",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_6"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_7!.data:0x56aa4",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_7"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_7!.data:0x56d74",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_7"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_8!.data:0x571f8",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_8"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_8!.data:0x572c4",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_8"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_9!.data:0x57440",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_9"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_9!.data:0x5757c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_9"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_10!.data:0x577a0",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_10"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_10!.data:0x578e8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_10"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_11!.data:0x57b0c",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_11"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_11!.data:0x57bd8",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_11"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_12!.data:0x57d54",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_12"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_12!.data:0x58018",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_12"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_13!.data:0x58494",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_13"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_13!.data:0x58508",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_13"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_14!.data:0x585f4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_14"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_14!.data:0x58668",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_14"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_15!.data:0x58754",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_15"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_15!.data:0x58a18",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_15"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_16!.data:0x58e94",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_16"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_16!.data:0x58f18",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_16"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_17!.data:0x59094",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_17"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_17!.data:0x59234",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_17"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_18!.data:0x59470",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_18"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_18!.data:0x597ec",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_18"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_19!.data:0x59c50",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_19"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_19!.data:0x59d1c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_19"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_20!.data:0x59e98",
+      "format": "asset:Sint16:158",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_20"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_20!.data:0x59fd4",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_20"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_21!.data:0x5a1f8",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_21"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_21!.data:0x5a340",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_21"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_22!.data:0x5a564",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_22"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_22!.data:0x5a630",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_22"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_23!.data:0x5a7ac",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_23"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_23!.data:0x5aa70",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_23"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_24!.data:0x5aeec",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_24"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_24!.data:0x5b1b0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_24"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_25!.data:0x5b62c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_25"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_25!.data:0x5b6a0",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_25"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_26!.data:0x5b78c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_26"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_26!.data:0x5b800",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_26"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_27!.data:0x5b8ec",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_27"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_27!.data:0x5b970",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_27"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_28!.data:0x5baec",
+      "format": "asset:Sint16:208",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_28"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_28!.data:0x5bc8c",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_28"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_signed_halfwords_29!.data:0x5bec8",
+      "format": "asset:Sint16:446",
+      "name": "ASSET_basic_test_sdk_scene_assets_signed_halfwords_29"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_vertex_commands_29!.data:0x5c244",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_basic_test_sdk_scene_assets_vertex_commands_29"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_chunk_model_polygons!.data:0x5c6a8",
+      "format": "asset:Sint16:54",
+      "name": "ASSET_basic_test_sdk_scene_assets_chunk_model_polygons"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_1!.data:0x5c7e8",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_1"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_2!.data:0x5c864",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_2"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_3!.data:0x5c8b4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_3"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_4!.data:0x5c904",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_4"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_5!.data:0x5c9b0",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_5"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_6!.data:0x5ca4c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_6"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_7!.data:0x5ca8c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_7"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_8!.data:0x5cacc",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_8"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_9!.data:0x5cbc8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_9"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_10!.data:0x5cc08",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_10"
+    },
+    {
+      "symbol": "basic_test_sdk_scene_assets_float_keys_11!.data:0x5cc48",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_basic_test_sdk_scene_assets_float_keys_11"
+    }
+  ]
+}

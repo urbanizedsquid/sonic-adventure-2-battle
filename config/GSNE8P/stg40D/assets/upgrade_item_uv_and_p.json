@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_upgrade_item_uv_and_polygon_uvprogram_one_strip32!.data:0x92470",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A32_R_s16_s16_E_E_E",
+      "name": "ASSET_final_chase_upgrade_item_uv_and_polygon_uvprogram_one_strip32"
+    },
+    {
+      "symbol": "final_chase_normal_chunk_bank_01_model_polygons!.data:0x9251c",
+      "format": "asset:Sint16:354",
+      "name": "ASSET_final_chase_normal_chunk_bank_01_model_polygons"
+    }
+  ]
+}

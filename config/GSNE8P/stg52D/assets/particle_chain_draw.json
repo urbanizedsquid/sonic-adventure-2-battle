@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "ParticleChainOpacityScale!.rodata:0x15f4",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pParticleChainOpacity"
+    },
+    {
+      "symbol": "ParticleChainPointSize!.rodata:0x15f0",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pParticleChainSize"
+    }
+  ]
+}

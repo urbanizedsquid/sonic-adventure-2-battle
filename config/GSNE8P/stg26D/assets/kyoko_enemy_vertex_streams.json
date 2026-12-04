@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eggquater_kyoko_enemy_halfwords_5!.data:0x10f518",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_kyoko_enemy_vertex_streams_polygon_stream"
+    },
+    {
+      "symbol": "eggquater_kyoko_enemy_data_5!.data:0x10f59c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_kyoko_enemy_vertex_streams"
+    }
+  ]
+}

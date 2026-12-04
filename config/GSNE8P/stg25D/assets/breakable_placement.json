@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_break_mikoshi_position_y_step!.rodata:0x254",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_break_mikoshi_position_y_step"
+    },
+    {
+      "symbol": "death_chamber_break_mikoshi_float_one!.rodata:0x25c",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_break_mikoshi_float_one"
+    },
+    {
+      "symbol": "death_chamber_break_mikoshi_float_zero!.rodata:0x258",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_break_mikoshi_float_zero"
+    },
+    {
+      "symbol": "death_chamber_object_mikoshi_position_y_step!.rodata:0x250",
+      "format": "asset:f32",
+      "name": "ASSET_death_chamber_object_mikoshi_position_y_step"
+    }
+  ]
+}

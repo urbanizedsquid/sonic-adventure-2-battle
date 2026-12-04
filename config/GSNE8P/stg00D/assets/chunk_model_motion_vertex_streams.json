@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_chunk_model_motion_vertices_1!.data:0x951c0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_basic_test_chunk_model_motion_vertices_1"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_polygons_1!.data:0x9536c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_basic_test_chunk_model_motion_polygons_1"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_vertices_2!.data:0x95608",
+      "format": "asset:CnkNormalStream30",
+      "name": "ASSET_basic_test_chunk_model_motion_vertices_2"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_polygons_2!.data:0x95934",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_basic_test_chunk_model_motion_polygons_2"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_vertices_3!.data:0x95a38",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_basic_test_chunk_model_motion_vertices_3"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_polygons_3!.data:0x95c14",
+      "format": "asset:Sint16:302",
+      "name": "ASSET_basic_test_chunk_model_motion_polygons_3"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_vertices_4!.data:0x95e70",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_basic_test_chunk_model_motion_vertices_4"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_signed_halfwords!.data:0x962ec",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_basic_test_chunk_model_motion_signed_halfwords"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_vertex_commands!.data:0x9645c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_basic_test_chunk_model_motion_vertex_commands"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_float_keys_1!.data:0x96758",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_chunk_model_motion_float_keys_1"
+    },
+    {
+      "symbol": "basic_test_chunk_model_motion_float_keys_2!.data:0x96778",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_basic_test_chunk_model_motion_float_keys_2"
+    }
+  ]
+}

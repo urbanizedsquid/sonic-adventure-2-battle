@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_savepoint_models_uv_program!.data:0x1132bc",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A2_A10_R_s16_s16_E_E_R_s16_s16_A2_A6_R_s16_s16_E_E_R_s16_s16_A2_A3_R_s16_s16_E_E_R_s16_s16_A2_A8_R_s16_s16_E_E_R_s16_s16_A2_A4_R_s16_s16_E_E_R_s16_s16_A2_A5_R_s16_s16_E_E_R_s16_s16_A2_A20_R_s16_s16_E_E_R_s16_s16_A2_A9_R_s16_s16_E_E_R_s16_s16_A2_A7_R_s16_s16_E_E_E",
+      "name": "ASSET_dry_lagoon_savepoint_models_uv_program"
+    },
+    {
+      "symbol": "savepoint_counterrotating_model_polygon_list!.data:0x111524",
+      "format": "asset:Sint16:396",
+      "name": "ASSET_shared_savepoint_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "savepoint_rotating_model_polygon_list!.data:0x111cb8",
+      "format": "asset:Sint16:396",
+      "name": "ASSET_shared_savepoint_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "savepoint_fixed_model_polygon_list!.data:0x11244c",
+      "format": "asset:Sint16:846",
+      "name": "ASSET_shared_savepoint_models_polygon_list_copy_3"
+    },
+    {
+      "symbol": "savepoint_counterrotating_model_vertex_commands!.data:0x11183c",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_shared_savepoint_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "savepoint_rotating_model_vertex_commands!.data:0x111fd0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_shared_savepoint_models_vertex_commands_copy_2"
+    },
+    {
+      "symbol": "savepoint_fixed_model_vertex_commands!.data:0x112ae8",
+      "format": "asset:CnkNormalStream82",
+      "name": "ASSET_shared_savepoint_models_vertex_commands_copy_3"
+    }
+  ]
+}

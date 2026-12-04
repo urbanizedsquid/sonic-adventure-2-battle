@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_expanding_projectile_meshes_model_polygon_commands!.data:0xaa778",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_final_rush_expanding_projectile_meshes_model_polygon_commands"
+    },
+    {
+      "symbol": "mad_space_expanding_projectile_meshes_vertices!.data:0xaa8cc",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_mad_space_expanding_projectile_meshes_vertices"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shared_enemy_bullet_float_values_2!.rodata:0x15a8",
+      "format": "asset:float:2",
+      "name": "ASSET_shared_enemy_bullet_float_values_2"
+    }
+  ]
+}

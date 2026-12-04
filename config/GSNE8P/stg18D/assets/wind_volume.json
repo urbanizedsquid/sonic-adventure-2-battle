@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_wind_volume_float_value!.data:0x9ba98",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_9BA98"
+    },
+    {
+      "symbol": "dry_lagoon_wind_sound_attenuation_range!.data:0x9baa4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_9BAA4"
+    },
+    {
+      "symbol": "dry_lagoon_object_wind_exec_float_three_quarters!.data:0x9baa8",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_object_wind_exec_float_three_quarters"
+    },
+    {
+      "symbol": "dry_lagoon_object_wind_exec_float_two_2!.data:0x9bab0",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_object_wind_exec_float_two_2"
+    },
+    {
+      "symbol": "dry_lagoon_object_wind_float_half!.data:0x9baac",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_object_wind_float_half"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_2!.data:0x9ba9c",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_2"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_3!.data:0x9baa0",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_3"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_4!.data:0x9bab4",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_4"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_5!.data:0x9bab8",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_5"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_6!.data:0x9babc",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_6"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_7!.data:0x9bac0",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_7"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_8!.data:0x9bac4",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_8"
+    },
+    {
+      "symbol": "dry_lagoon_wind_volume_signed_words_9!.data:0x9bac8",
+      "format": "asset:s32",
+      "name": "ASSET_dry_lagoon_wind_volume_signed_words_9"
+    }
+  ]
+}

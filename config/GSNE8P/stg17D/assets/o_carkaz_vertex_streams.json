@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "car_wreck_gravity!.data:0x5f640",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F640"
+    },
+    {
+      "symbol": "car_wreck_random_spin_y_scale!.data:0x5f5f8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F5F8"
+    },
+    {
+      "symbol": "car_wreck_upright_bounce_spin_damping!.data:0x5f67c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F67C"
+    },
+    {
+      "symbol": "car_wreck_inverted_contact_spin_damping!.data:0x5f678",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F678"
+    },
+    {
+      "symbol": "mission_street_car_wreck_ground_contact_spin_damping!.data:0x5f674",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F674"
+    },
+    {
+      "symbol": "car_wreck_random_spin_x_scale!.data:0x5f5f4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F5F4"
+    },
+    {
+      "symbol": "car_wreck_random_spin_z_scale!.data:0x5f5fc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F5FC"
+    },
+    {
+      "symbol": "car_wreck_upright_bounce_spin_divisor!.data:0x5f670",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F670"
+    },
+    {
+      "symbol": "car_wreck_inverted_contact_angle_divisor!.data:0x5f664",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F664"
+    },
+    {
+      "symbol": "car_wreck_inverted_contact_spin_divisor!.data:0x5f668",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F668"
+    },
+    {
+      "symbol": "car_wreck_upright_bounce_angle_divisor!.data:0x5f66c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F66C"
+    },
+    {
+      "symbol": "mission_street_object_car_crash_exec_text!.data:0x5f650",
+      "format": "asset:u8:19",
+      "name": "ASSET_mission_street_object_car_crash_exec_text"
+    },
+    {
+      "symbol": "mission_o_carkaz_float_value!.data:0x5f600",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_17_data_5F600"
+    },
+    {
+      "symbol": "mission_street_breakable_box_catalog_points_1!.data:0x5f610",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_mission_street_breakable_box_catalog_points_1"
+    },
+    {
+      "symbol": "mission_street_breakable_box_catalog_points_2!.data:0x5f628",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_mission_street_breakable_box_catalog_points_2"
+    },
+    {
+      "symbol": "mission_street_breakable_box_catalog_vectors_1!.data:0x5f5e8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_mission_street_breakable_box_catalog_vectors_1"
+    },
+    {
+      "symbol": "mission_street_breakable_box_catalog_vectors_2!.data:0x5f604",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_mission_street_breakable_box_catalog_vectors_2"
+    },
+    {
+      "symbol": "mission_street_breakable_box_catalog_vectors_3!.data:0x5f644",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_mission_street_breakable_box_catalog_vectors_3"
+    }
+  ]
+}

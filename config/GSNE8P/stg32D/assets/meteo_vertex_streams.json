@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_scene_vertices_10!.data:0x41a98",
+      "format": "asset:Fields_R_u32_u32_A11_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_meteor_herd_scene_vertices_10"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_10!.data:0x41a20",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_meteor_herd_scene_polygons_10"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_01!.data:0x3f910",
+      "format": "asset:Sint16:340",
+      "name": "ASSET_meteor_herd_scene_polygons_01"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_02!.data:0x3feec",
+      "format": "asset:Sint16:346",
+      "name": "ASSET_meteor_herd_scene_polygons_02"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_03!.data:0x4051c",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_meteor_herd_scene_polygons_03"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_04!.data:0x407b8",
+      "format": "asset:Sint16:138",
+      "name": "ASSET_meteor_herd_scene_polygons_04"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_05!.data:0x40a74",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_meteor_herd_scene_polygons_05"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_06!.data:0x40c9c",
+      "format": "asset:Sint16:256",
+      "name": "ASSET_meteor_herd_scene_polygons_06"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_07!.data:0x410bc",
+      "format": "asset:Sint16:320",
+      "name": "ASSET_meteor_herd_scene_polygons_07"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_08!.data:0x41628",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_meteor_herd_scene_polygons_08"
+    },
+    {
+      "symbol": "meteor_herd_scene_polygons_09!.data:0x4187c",
+      "format": "asset:Sint16:92",
+      "name": "ASSET_meteor_herd_scene_polygons_09"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_01!.data:0x3fbb8",
+      "format": "asset:CnkNormalStream29",
+      "name": "ASSET_meteor_herd_scene_vertices_01"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_02!.data:0x401a0",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_meteor_herd_scene_vertices_02"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_03!.data:0x4061c",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_meteor_herd_scene_vertices_03"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_04!.data:0x408cc",
+      "format": "asset:CnkNormalStream13",
+      "name": "ASSET_meteor_herd_scene_vertices_04"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_05!.data:0x40b2c",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_meteor_herd_scene_vertices_05"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_06!.data:0x40e9c",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_meteor_herd_scene_vertices_06"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_07!.data:0x4133c",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_meteor_herd_scene_vertices_07"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_08!.data:0x41710",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_meteor_herd_scene_vertices_08"
+    },
+    {
+      "symbol": "meteor_herd_scene_vertices_09!.data:0x41934",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_meteor_herd_scene_vertices_09"
+    }
+  ]
+}

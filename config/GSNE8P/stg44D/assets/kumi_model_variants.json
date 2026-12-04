@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_kumi_model_variants_polygons!.data:0xdf558",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_mad_space_kumi_model_variants_polygons"
+    },
+    {
+      "symbol": "mad_space_kumi_model_variants_vertices!.data:0xdf834",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_mad_space_kumi_model_variants_vertices"
+    }
+  ]
+}

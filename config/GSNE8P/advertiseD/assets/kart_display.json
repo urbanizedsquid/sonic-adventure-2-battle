@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "advertise_cart_data_name!.data:0x8438",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_cart_data_name"
+    },
+    {
+      "symbol": "advertise_kart_ex_model_name!.data:0x842c",
+      "format": "asset:u8:12",
+      "name": "ASSET_advertise_kart_ex_model_name"
+    },
+    {
+      "symbol": "kartRecordWinBadgeX!.data:0x833c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_833C"
+    },
+    {
+      "symbol": "kartRecordWinBadgeY!.data:0x8340",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_8340"
+    },
+    {
+      "symbol": "kartRecordWinBadgeGlyphScale!.data:0x8344",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_8344"
+    },
+    {
+      "symbol": "kartDriverPreviewCameraY!.data:0x83a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_83A8"
+    },
+    {
+      "symbol": "kartDriverPreviewCameraZ!.data:0x83ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_83AC"
+    },
+    {
+      "symbol": "kartDriverPreviewModelY!.data:0x83b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_83B0"
+    },
+    {
+      "symbol": "kartDriverIconSpacing!.data:0x83b4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_91_data_83B4"
+    },
+    {
+      "symbol": "advertise_kart_menu_layout_and_lighting_lighting_values!.data:0x8348",
+      "format": "asset:Fields_R_s32_s32_E:4",
+      "name": "ASSET_advertise_kart_menu_layout_and_lighting_lighting_values"
+    },
+    {
+      "symbol": "advertise_kart_menu_layout_and_lighting_render_rect_values!.data:0x8368",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_advertise_kart_menu_layout_and_lighting_render_rect_values"
+    },
+    {
+      "symbol": "advertise_kart_race_exec_name!.data:0x8410",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_kart_race_exec_name"
+    },
+    {
+      "symbol": "advertise_kart_race_name!.data:0x8420",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_kart_race_name"
+    },
+    {
+      "symbol": "advertise_kart_menu_layout_and_lighting_vectors!.data:0x8330",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_advertise_kart_menu_layout_and_lighting_vectors"
+    }
+  ]
+}

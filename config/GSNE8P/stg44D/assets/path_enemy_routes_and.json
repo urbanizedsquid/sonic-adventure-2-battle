@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_01!.data:0xb5fe4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_01"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_02!.data:0xb6148",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_02"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_03!.data:0xb625c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_03"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_04!.data:0xb6488",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_04"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_05!.data:0xb65d8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_05"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_06!.data:0xb6b24",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_06"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_07!.data:0xb6db4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_07"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_08!.data:0xb6e14",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_08"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_09!.data:0xb6f00",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_09"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_10!.data:0xb7104",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_10"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_11!.data:0xb7268",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_11"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_path_table_12!.data:0xb7354",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_path_table_12"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_01!.data:0xb5a88",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_01"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_02!.data:0xb5b04",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_02"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_03!.data:0xb5b54",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_03"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_04!.data:0xb5ba4",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_04"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_05!.data:0xb5c50",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_05"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_06!.data:0xb5cec",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_06"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_07!.data:0xb5d2c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_07"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_08!.data:0xb5d6c",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_08"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_09!.data:0xb5e68",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_09"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_10!.data:0xb5ea8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_10"
+    },
+    {
+      "symbol": "mad_space_path_enemy_routes_and_motions_vector_keys_11!.data:0xb5ee8",
+      "format": "asset:NJS_MKEY_F:4",
+      "name": "ASSET_mad_space_path_enemy_routes_and_motions_vector_keys_11"
+    }
+  ]
+}

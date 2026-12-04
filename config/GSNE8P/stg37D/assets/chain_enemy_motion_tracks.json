@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_motion_vectors!.data:0x106ee8",
+      "format": "asset:NJS_VECTOR:66",
+      "name": "ASSET_cannons_core_sonic_motion_vectors"
+    }
+  ]
+}

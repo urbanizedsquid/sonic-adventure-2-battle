@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_siren_degrees_to_angle_units!.rodata:0x230",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_9_rodata_230"
+    },
+    {
+      "symbol": "prison_lane_siren_random_angle_range_degrees!.rodata:0x234",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_9_rodata_234"
+    },
+    {
+      "symbol": "prison_lane_siren_random_unit!.rodata:0x238",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_9_rodata_238"
+    }
+  ]
+}

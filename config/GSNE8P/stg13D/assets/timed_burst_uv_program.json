@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_timed_burst_uv_program!.data:0x25acf4",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A14_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A26_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A3_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A3_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A26_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A4_A2_s16_E_R_s16_s16_A4_A2_s16_E_R_s16_s16_A14_A2_s16_E_R_s16_s16_A5_A2_s16_E_E",
+      "name": "ASSET_TIMED_BURST_UV_PROGRAM"
+    }
+  ]
+}

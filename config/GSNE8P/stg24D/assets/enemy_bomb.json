@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_enemy_bomb_signed_halfwords_1!.data:0xc3be0",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_eternal_engine_enemy_bomb_signed_halfwords_1"
+    },
+    {
+      "symbol": "eternal_engine_enemy_bomb_models_vertex_commands_1!.data:0xc3e14",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_eternal_engine_enemy_bomb_models_vertex_commands_1"
+    },
+    {
+      "symbol": "eternal_engine_enemy_bomb_signed_halfwords_2!.data:0xc4168",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_eternal_engine_enemy_bomb_signed_halfwords_2"
+    },
+    {
+      "symbol": "eternal_engine_enemy_bomb_models_vertex_commands_2!.data:0xc42b4",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_eternal_engine_enemy_bomb_models_vertex_commands_2"
+    },
+    {
+      "symbol": "eternal_engine_enemy_bomb_signed_halfwords_3!.data:0xc44b8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_eternal_engine_enemy_bomb_signed_halfwords_3"
+    },
+    {
+      "symbol": "eternal_engine_enemy_bomb_models_vertex_commands_3!.data:0xc4604",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_eternal_engine_enemy_bomb_models_vertex_commands_3"
+    }
+  ]
+}

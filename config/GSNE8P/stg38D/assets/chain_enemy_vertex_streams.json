@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_chain_enemy_route_points!.data:0x103bf4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_cannons_core_eggman_chain_enemy_route_points"
+    },
+    {
+      "symbol": "chain_enemy_collision_shapes_10!.data:0x103bc4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_chain_enemy_collision_shapes_10"
+    },
+    {
+      "symbol": "chain_enemy_e_chaostex_name_02!.data:0x103b30",
+      "format": "asset:u8:11",
+      "name": "ASSET_chain_enemy_e_chaostex_name_02"
+    },
+    {
+      "symbol": "chain_enemy_man_tex_name_02!.data:0x103b3c",
+      "format": "asset:u8:7",
+      "name": "ASSET_chain_enemy_man_tex_name_02"
+    }
+  ]
+}

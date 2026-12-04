@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "MeteorHerdMovingModelFloatValues_01!.rodata:0x80",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdMovingModelFloatValues_01"
+    },
+    {
+      "symbol": "MeteorHerdMovingModelFloatValues_02!.rodata:0x84",
+      "format": "asset:float:1",
+      "name": "ASSET_MeteorHerdMovingModelFloatValues_02"
+    },
+    {
+      "symbol": "MeteorHerdMovingModelFloatValues_03!.rodata:0x88",
+      "format": "asset:float:2",
+      "name": "ASSET_MeteorHerdMovingModelFloatValues_03"
+    }
+  ]
+}

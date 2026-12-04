@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "setname_ring!.data:0xcbdec",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_ring"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "__float_huge!.data:0x801d308c",
+      "format": "asset:s32:1",
+      "name": "ASSET___float_huge"
+    },
+    {
+      "symbol": "__float_nan!.data:0x801d3088",
+      "format": "asset:s32:1",
+      "name": "ASSET___float_nan"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_proximity_reward_model_polygons!.data:0x70e30",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_lbl_32_data_70E30"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_vertex_commands!.data:0x70ea8",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_vertex_commands"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_points_01!.data:0x71138",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_points_01"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_vectors_01!.data:0x711e0",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_vectors_01"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_texcoords_01!.data:0x71288",
+      "format": "asset:NJS_TEX:50",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_texcoords_01"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_ginja_materials_01!.data:0x71390",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_ginja_materials_01"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_ginja_materials_02!.data:0x713e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_ginja_materials_02"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_byte_stream_01!.data:0x71400",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_byte_stream_01"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_byte_stream_02!.data:0x714a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_byte_stream_02"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_points_02!.data:0x71524",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_points_02"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_vectors_02!.data:0x716e0",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_vectors_02"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_texcoords_02!.data:0x7189c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_texcoords_02"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_ginja_materials_03!.data:0x71a44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_ginja_materials_03"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_ginja_materials_04!.data:0x71a94",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_ginja_materials_04"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_byte_stream_03!.data:0x71aa0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_byte_stream_03"
+    },
+    {
+      "symbol": "meteor_herd_ground_monitor_reward_models_byte_stream_04!.data:0x71be0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_meteor_herd_ground_monitor_reward_models_byte_stream_04"
+    }
+  ]
+}

@@ -1,0 +1,194 @@
+{
+  "members": [
+    {
+      "symbol": "ShortCity2pSceneCollisionShapes_01!.data:0x46df0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_ShortCity2pSceneCollisionShapes_01"
+    },
+    {
+      "symbol": "ShortCity2pSceneCollisionShapes_02!.data:0x46e50",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ShortCity2pSceneCollisionShapes_02"
+    },
+    {
+      "symbol": "ShortCity2pSceneCollisionShapes_03!.data:0x46e80",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_ShortCity2pSceneCollisionShapes_03"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatConstant_01!.rodata:0x2a0",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatConstant_01"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_02!.data:0x46d88",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_02"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_03!.data:0x46d8c",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_03"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_04!.data:0x46d9c",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_04"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_05!.data:0x46da0",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_05"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_06!.data:0x46da4",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_06"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_07!.data:0x46da8",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_07"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_08!.data:0x46dac",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_08"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_09!.data:0x46db0",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_09"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_10!.data:0x46db4",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_10"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_11!.data:0x46db8",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_11"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_12!.data:0x46dbc",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_12"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_13!.data:0x46dc0",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_13"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_14!.data:0x46dc4",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_14"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_15!.data:0x46dc8",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_15"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_16!.data:0x46dcc",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_16"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_17!.data:0x46dd0",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_17"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_18!.data:0x46dd4",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_18"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_19!.data:0x46dd8",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_19"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_20!.data:0x46ddc",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_20"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_21!.data:0x46de0",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_21"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_22!.data:0x46de4",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_22"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_23!.data:0x46de8",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_23"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_24!.data:0x46dec",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_24"
+    },
+    {
+      "symbol": "ShortCity2pSceneFloatValue_25!.data:0x46f48",
+      "format": "asset:f32",
+      "name": "ASSET_ShortCity2pSceneFloatValue_25"
+    },
+    {
+      "symbol": "ShortCity2pSceneHarmonicValues_01!.data:0x46ee8",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_ShortCity2pSceneHarmonicValues_01"
+    },
+    {
+      "symbol": "ShortCity2pSceneHarmonicValues_02!.data:0x46f00",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_ShortCity2pSceneHarmonicValues_02"
+    },
+    {
+      "symbol": "ShortCity2pSceneHarmonicValues_03!.data:0x46f18",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_ShortCity2pSceneHarmonicValues_03"
+    },
+    {
+      "symbol": "ShortCity2pSceneSignedWordValue_01!.data:0x46d90",
+      "format": "asset:s32",
+      "name": "ASSET_ShortCity2pSceneSignedWordValue_01"
+    },
+    {
+      "symbol": "ShortCity2pSceneSignedWordValue_02!.data:0x46d94",
+      "format": "asset:s32",
+      "name": "ASSET_ShortCity2pSceneSignedWordValue_02"
+    },
+    {
+      "symbol": "ShortCity2pSceneSignedWordValue_03!.data:0x46d98",
+      "format": "asset:s32",
+      "name": "ASSET_ShortCity2pSceneSignedWordValue_03"
+    },
+    {
+      "symbol": "ShortCity2pScenePositions!.data:0x46f4c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_ShortCity2pScenePositions"
+    },
+    {
+      "symbol": "ShortCity2pSceneVectors_01!.data:0x46ed4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ShortCity2pSceneVectors_01"
+    },
+    {
+      "symbol": "ShortCity2pSceneVectors_02!.data:0x46f30",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ShortCity2pSceneVectors_02"
+    },
+    {
+      "symbol": "ShortCity2pSceneVectors_03!.data:0x46f3c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_ShortCity2pSceneVectors_03"
+    }
+  ]
+}

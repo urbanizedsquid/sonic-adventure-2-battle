@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "shortcity_2p_savepoint_halfwords!.data:0x1ba1dc",
+      "format": "asset:s16:308",
+      "name": "ASSET_lbl_52_data_1BA1DC"
+    }
+  ]
+}

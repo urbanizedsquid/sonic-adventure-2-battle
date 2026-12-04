@@ -1,0 +1,149 @@
+{
+  "members": [
+    {
+      "symbol": "pumpkin_vertex_float_value!.data:0x36c88",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_5_data_36C88"
+    },
+    {
+      "symbol": "pumpkin_vertex_float_value_2!.data:0x36d64",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_5_data_36D64"
+    },
+    {
+      "symbol": "pumpkin_hill_route_platform_move_float_three!.data:0x36d6c",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_route_platform_move_float_three"
+    },
+    {
+      "symbol": "pumpkin_hill_route_platform_move_float_two_2!.data:0x36d68",
+      "format": "asset:f32",
+      "name": "ASSET_pumpkin_hill_route_platform_move_float_two_2"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_collision_shapes_1!.data:0x36cbc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pumpkin_hill_vertex_resources_collision_shapes_1"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_collision_shapes_2!.data:0x36d1c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pumpkin_hill_vertex_resources_collision_shapes_2"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_collision_shapes_3!.data:0x374e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_pumpkin_hill_vertex_resources_collision_shapes_3"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_word_data!.data:0x36d98",
+      "format": "asset:u32",
+      "name": "ASSET_pumpkin_hill_vertex_resources_word_data"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_points_5!.data:0x36c8c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_pumpkin_hill_vertex_resources_points_5"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_points_6!.data:0x36d4c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_pumpkin_hill_vertex_resources_points_6"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_points_7!.data:0x36d58",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_pumpkin_hill_vertex_resources_points_7"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_model_5_polygon_list!.data:0x36df0",
+      "format": "asset:Sint16:476",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_model_5_polygon_list"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_points_1!.data:0x3621c",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_pumpkin_hill_vertex_resources_points_1"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_points_2!.data:0x3640c",
+      "format": "asset:NJS_POINT3:70",
+      "name": "ASSET_pumpkin_hill_vertex_resources_points_2"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_points_3!.data:0x36764",
+      "format": "asset:NJS_POINT3:80",
+      "name": "ASSET_pumpkin_hill_vertex_resources_points_3"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_points_4!.data:0x36b34",
+      "format": "asset:NJS_POINT3:27",
+      "name": "ASSET_pumpkin_hill_vertex_resources_points_4"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_vertex_list!.data:0x371a8",
+      "format": "asset:CnkDiffuseStream49",
+      "name": "ASSET_pumpkin_hill_vertex_resources_vertex_list"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_1_model_polygons!.data:0x32dd8",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_1_model_vertices!.data:0x32fe4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_2_model_polygons!.data:0x33340",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_2_model_vertices!.data:0x33400",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_3_model_polygons!.data:0x335dc",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_3_model_vertices!.data:0x336e0",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_4_model_polygons!.data:0x3385c",
+      "format": "asset:Sint16:1884",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_chunk_object_4_model_vertices!.data:0x34714",
+      "format": "asset:CnkNormalStream264",
+      "name": "ASSET_pumpkin_hill_vertex_resources_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_ninja_materials!.data:0x36030",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pumpkin_hill_vertex_resources_ninja_materials"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_object_model_meshes_1_indices!.data:0x36044",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_pumpkin_hill_vertex_resources_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_object_model_points!.data:0x3609c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_pumpkin_hill_vertex_resources_object_model_points"
+    },
+    {
+      "symbol": "pumpkin_hill_vertex_resources_object_model_normals!.data:0x3612c",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_pumpkin_hill_vertex_resources_object_model_normals"
+    }
+  ]
+}

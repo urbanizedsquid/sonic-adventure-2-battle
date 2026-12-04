@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_collision_object_sound_and_shadow_signed_words!.data:0x896c8",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_collision_object_sound_and_shadow_signed_words"
+    },
+    {
+      "symbol": "pyramid_cave_awning_sound_max_distance!.data:0x896cc",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_28_data_896CC"
+    }
+  ]
+}

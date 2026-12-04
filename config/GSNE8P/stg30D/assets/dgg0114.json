@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_dgg0114_01_vertices!.data:0x13d8dc",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_final_rush_dgg0114_01_vertices"
+    },
+    {
+      "symbol": "final_rush_dgg0114_angle_keys!.data:0x13da48",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_final_rush_dgg0114_angle_keys"
+    },
+    {
+      "symbol": "final_rush_dgg0114_vector_keys_01!.data:0x13da78",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_final_rush_dgg0114_vector_keys_01"
+    },
+    {
+      "symbol": "final_rush_dgg0114_vector_keys_02!.data:0x13db24",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_final_rush_dgg0114_vector_keys_02"
+    },
+    {
+      "symbol": "final_rush_dgg0114_vector_keys_03!.data:0x13db74",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_final_rush_dgg0114_vector_keys_03"
+    },
+    {
+      "symbol": "final_rush_dgg0114_02_model_polygons!.data:0x13dc78",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_final_rush_dgg0114_02_model_polygons"
+    },
+    {
+      "symbol": "final_rush_dgg0114_02_vertices!.data:0x13df54",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_final_rush_dgg0114_02_vertices"
+    }
+  ]
+}

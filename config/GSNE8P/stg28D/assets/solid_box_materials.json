@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_collision_shapes!.data:0xbb34c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_geometry_materials_1!.data:0xbb210",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_geometry_materials_1"
+    },
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_geometry_materials_2!.data:0xbb260",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_geometry_materials_2"
+    },
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_geometry_meshes_1_display_list!.data:0xbb280",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_geometry_meshes_2_display_list!.data:0xbb2a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_points!.data:0xbb0c0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_points"
+    },
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_textures!.data:0xbb180",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_textures"
+    },
+    {
+      "symbol": "pyramid_cave_texture_and_transform_motions_vectors!.data:0xbb120",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_pyramid_cave_texture_and_transform_motions_vectors"
+    }
+  ]
+}

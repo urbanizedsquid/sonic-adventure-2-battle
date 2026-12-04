@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "RingSeedBounce!.data:0x6549c",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedBounce"
+    },
+    {
+      "symbol": "RingSeedDrag!.data:0x65498",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedDrag"
+    },
+    {
+      "symbol": "RingSeedGravity!.data:0x654a0",
+      "format": "asset:f32",
+      "name": "ASSET_RingSeedGravity"
+    },
+    {
+      "symbol": "WildCanyon2pGLensFlareDefinitions!.data:0x65384",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_WildCanyon2pGLensFlareDefinitions"
+    },
+    {
+      "symbol": "WildCanyon2pItemIconTexturesTextureAnimationValues!.data:0x652c4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_WildCanyon2pItemIconTexturesTextureAnimationValues"
+    },
+    {
+      "symbol": "WorldItemIconVertices!.data:0x650d4",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_u32_E:4",
+      "name": "ASSET_WorldItemIconVertices"
+    },
+    {
+      "symbol": "FogGCDensityModes!.data:0x651e0",
+      "format": "asset:Sint32:6",
+      "name": "ASSET_FogGCDensityModes"
+    },
+    {
+      "symbol": "WildCanyon2pItemIconTexturesUnsignedWordValues!.data:0x65490",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_WildCanyon2pItemIconTexturesUnsignedWordValues"
+    }
+  ]
+}

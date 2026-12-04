@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_texture_models_model_polygon_commands!.data:0x10e5b8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_texture_models_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_texture_models_vertex_commands!.data:0x10e704",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_cannons_core_knuckles_ground_enemy_texture_models_vertex_commands"
+    }
+  ]
+}

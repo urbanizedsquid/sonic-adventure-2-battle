@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "mpegEmptyBPictureCodeTable!.data:0x801dd768",
+      "format": "asset:s16:36",
+      "name": "ASSET_mpegEmptyBPictureCodeTable"
+    }
+  ]
+}

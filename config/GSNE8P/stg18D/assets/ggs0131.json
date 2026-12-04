@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_ggs0131_vertex_list!.data:0x12861c",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_dry_lagoon_ggs0131_vertex_list"
+    },
+    {
+      "symbol": "crazy_gadget_linked_chunk_model_branches_chunk_object_1_model_polygon_list!.data:0x1282f8",
+      "format": "asset:Sint16:402",
+      "name": "ASSET_lbl_22_data_1405A0"
+    }
+  ]
+}

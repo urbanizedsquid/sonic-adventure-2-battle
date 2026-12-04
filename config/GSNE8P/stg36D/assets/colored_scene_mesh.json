@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_colored_dz_cc_skrew32_name!.data:0x4683c",
+      "format": "asset:u8:14",
+      "name": "ASSET_cannons_core_tails_colored_dz_cc_skrew32_name"
+    },
+    {
+      "symbol": "cannons_core_tails_colored_dz_cc_spinner64_name!.data:0x4684c",
+      "format": "asset:u8:16",
+      "name": "ASSET_cannons_core_tails_colored_dz_cc_spinner64_name"
+    },
+    {
+      "symbol": "cannons_core_tails_colored_scene_mesh_model_polygons",
+      "format": "asset:Sint16:1094",
+      "name": "ASSET_cannons_core_tails_colored_scene_mesh_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_tails_background_chunk_model_pair_01_model_polygons",
+      "format": "asset:Sint16:1094",
+      "name": "ASSET_cannons_core_tails_background_chunk_model_pair_01_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_tails_colored_scene_mesh_vertex_commands!.data:0x47108",
+      "format": "asset:CnkDiffuseStream247",
+      "name": "ASSET_cannons_core_tails_colored_scene_mesh_vertex_commands"
+    }
+  ]
+}

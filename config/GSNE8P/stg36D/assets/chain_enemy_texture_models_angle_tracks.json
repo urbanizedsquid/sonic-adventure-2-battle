@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_chain_enemy_chunk_object_20_child_9!.data:0xc5290",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_chunk_object_19_child_5_model_vertex_stream!.data:0xc3b30",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_vertex_stream"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_chunk_object_19_child_4_model_vertex_stream!.data:0xc3ea4",
+      "format": "asset:Fields_R_u32_u32_A16_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_vertex_stream_02"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_chunk_object_19_child_3_model_vertex_stream!.data:0xc42f8",
+      "format": "asset:Fields_R_u32_u32_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_vertex_stream_03"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_chunk_object_19_child_model_vertex_stream!.data:0xc4714",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_vertex_stream_04"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_chunk_object_20_child_8_model_vertex_stream!.data:0xc52cc",
+      "format": "asset:Fields_R_u32_u16_u16_A8_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u16_u16_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_vertex_stream_05"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_chunk_object_20_child_8_model_polygon_stream!.data:0xc52c8",
+      "format": "asset:Sint16:2",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_polygon_stream"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_angle_keys_01!.data:0xc4cfc",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_02"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_angle_keys_02!.data:0xc4dbc",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_03"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_angle_keys_03!.data:0xc4e7c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_04"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_angle_keys_04!.data:0xc4f3c",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_05"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_angle_keys_05!.data:0xc4ffc",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_06"
+    },
+    {
+      "symbol": "cannons_core_tails_chain_enemy_motion_angle_keys_06!.data:0xc50bc",
+      "format": "asset:NJS_MKEY_A:12",
+      "name": "ASSET_chain_enemy_texture_models_angle_tracks_07"
+    },
+    {
+      "symbol": "chain_enemy_signed_halfword_10!.data:0xc4958",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_chain_enemy_signed_halfword_10"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x42814",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x42818",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "KDasibaBobAmplitude!.data:0x42114",
+      "format": "asset:f32",
+      "name": "ASSET_KDasibaBobAmplitude"
+    },
+    {
+      "symbol": "KDasibaPhaseStep!.data:0x42118",
+      "format": "asset:s32",
+      "name": "ASSET_KDasibaPhaseStep"
+    },
+    {
+      "symbol": "KDDoorVerticalCollision!.data:0x425dc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_collision_shapes_01"
+    },
+    {
+      "symbol": "KDDoorHorizontalCollision!.data:0x426cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_collision_shapes_02"
+    },
+    {
+      "symbol": "KDDoorFragmentBaseScale!.data:0x427bc",
+      "format": "asset:f32",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_01"
+    },
+    {
+      "symbol": "KDDoorFragmentRandomScale!.data:0x427c0",
+      "format": "asset:f32",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_02"
+    },
+    {
+      "symbol": "KDDoorFragmentSpeed!.data:0x427c4",
+      "format": "asset:f32",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_03"
+    },
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x4281c",
+      "format": "asset:f32",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_04"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x42820",
+      "format": "asset:f32",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_05"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x42824",
+      "format": "asset:f32",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_float_value_06"
+    },
+    {
+      "symbol": "KDDoorPrimaryShakeTerms!.data:0x42594",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_harmonic_values_01"
+    },
+    {
+      "symbol": "KDDoorSecondaryShakeTerms!.data:0x425ac",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_harmonic_values_02"
+    },
+    {
+      "symbol": "KDDoorShakeTermsZ!.data:0x425c4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_harmonic_values_03"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_display_list!.data:0x41a60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_display_list_01!.data:0x41aa0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_display_list_02!.data:0x41ae0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_mesh_materials!.data:0x419f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_01!.data:0x41a40",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_02!.data:0x41a48",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_mesh_materials_02"
+    },
+    {
+      "symbol": "shared_sikake_fixture_and_solid_models_indices_copy!.data:0x41eac",
+      "format": "asset:Sint16:50",
+      "name": "ASSET_shared_sikake_fixture_and_solid_models_indices_copy"
+    },
+    {
+      "symbol": "shared_sikake_fixture_and_solid_models_ninja_materials_copy!.data:0x41e98",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_sikake_fixture_and_solid_models_ninja_materials_copy"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_normals_01!.data:0x41850",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_polygons!.data:0x42160",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_positions!.data:0x41790",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_positions"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_uvs_02!.data:0x41910",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_fixture_and_solid_models_vertices!.data:0x42320",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_sikake_fixture_and_solid_models_vertices"
+    },
+    {
+      "symbol": "shared_kdasiba_models_signed_halfwords!.data:0x41bc0",
+      "format": "asset:Sint16:154",
+      "name": "ASSET_shared_kdasiba_models_signed_halfwords"
+    },
+    {
+      "symbol": "shared_sikake_fixture_and_solid_models_points_copy!.data:0x41f28",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_shared_sikake_fixture_and_solid_models_points_copy"
+    },
+    {
+      "symbol": "shared_sikake_fixture_and_solid_models_vectors_copy!.data:0x41fe8",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_shared_sikake_fixture_and_solid_models_vectors_copy"
+    },
+    {
+      "symbol": "KDasibaChunkModel_vertices!.data:0x41cf4",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lbl_50_data_41CF4"
+    }
+  ]
+}

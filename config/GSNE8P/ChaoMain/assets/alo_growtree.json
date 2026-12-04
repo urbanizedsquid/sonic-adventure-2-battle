@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "alGrowTreeRetainedZeroPair!.data:0xb63d0",
+      "format": "asset:s32:2",
+      "name": "ASSET_alGrowTreeRetainedZeroPair"
+    },
+    {
+      "symbol": "al_grow_tree_counts!.data:0xb6414",
+      "format": "asset:s32:2",
+      "name": "ASSET_al_grow_tree_counts"
+    },
+    {
+      "symbol": "al_tree_fruit_phase_offsets!.data:0xb6404",
+      "format": "asset:Angle:4",
+      "name": "ASSET_al_tree_fruit_phase_offsets"
+    },
+    {
+      "symbol": "al_tree_leaf_phase_offsets!.data:0xb63d8",
+      "format": "asset:Angle:11",
+      "name": "ASSET_al_tree_leaf_phase_offsets"
+    }
+  ]
+}

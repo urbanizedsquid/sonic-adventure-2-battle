@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "kumi_enemy_collision_shapes!.data:0xf047c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_kumi_enemy_collision_shapes"
+    },
+    {
+      "symbol": "egg_quarters_kumi_enemy_chunk_model_vertex_commands!.data:0xefb20",
+      "format": "asset:CnkNormalStream66",
+      "name": "ASSET_lbl_26_data_EFB20"
+    },
+    {
+      "symbol": "egg_quarters_stage_resource_signed_halfwords_bank_19!.data:0xf01ac",
+      "format": "asset:s16:342",
+      "name": "ASSET_egg_quarters_stage_resource_signed_halfwords_bank_19"
+    }
+  ]
+}

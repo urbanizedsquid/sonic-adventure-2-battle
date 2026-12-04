@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "fragmentCollapseCollisionShapes!.data:0x615f0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_fragmentCollapseCollisionShapes"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_mesh_materials!.data:0x60464",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_render_objects_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_mesh_materials_01!.data:0x604b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_render_objects_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_polygons_01!.data:0x609d8",
+      "format": "asset:Sint16:111",
+      "name": "ASSET_mad_space_2p_render_objects_polygons_01"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_01_vertices!.data:0x60ab8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_mad_space_2p_render_objects_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_02_vertices!.data:0x60d78",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_mad_space_2p_render_objects_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_03_vertices!.data:0x611dc",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_mad_space_2p_render_objects_03_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_display_list!.data:0x604c0",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_mad_space_2p_render_objects_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_display_list_01!.data:0x60760",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_mad_space_2p_render_objects_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_normals_01!.data:0x5f8c4",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_mad_space_2p_render_objects_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_polygons_02!.data:0x60c58",
+      "format": "asset:Sint16:143",
+      "name": "ASSET_mad_space_2p_render_objects_polygons_02"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_polygons_03!.data:0x60fa8",
+      "format": "asset:Sint16:281",
+      "name": "ASSET_mad_space_2p_render_objects_polygons_03"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_positions!.data:0x5f1a4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_mad_space_2p_render_objects_positions"
+    },
+    {
+      "symbol": "mad_space_2p_render_objects_uvs_02!.data:0x5ffe4",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_mad_space_2p_render_objects_uvs_02"
+    }
+  ]
+}

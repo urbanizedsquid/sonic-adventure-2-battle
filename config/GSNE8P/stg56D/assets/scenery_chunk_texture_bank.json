@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_2p_scenery_chunk_texture_bank_polygons!.data:0x3299c",
+      "format": "asset:Sint16:688",
+      "name": "ASSET_eternal_engine_2p_scenery_chunk_texture_bank_polygons"
+    },
+    {
+      "symbol": "eternal_engine_2p_scenery_chunk_texture_bank_vertices!.data:0x32efc",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_eternal_engine_2p_scenery_chunk_texture_bank_vertices"
+    }
+  ]
+}

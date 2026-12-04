@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_transform_motion_single_float_keys!.data:0xa13f8",
+      "format": "asset:NJS_MKEY_F:60",
+      "name": "ASSET_pyramid_cave_transform_motion_single_float_keys"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_primary_vectors_1!.data:0xa0ea8",
+      "format": "asset:NJS_VECTOR:25",
+      "name": "ASSET_pyramid_cave_vector_morph_primary_vectors_1"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_primary_vectors_2!.data:0xa0fd4",
+      "format": "asset:NJS_VECTOR:25",
+      "name": "ASSET_pyramid_cave_vector_morph_primary_vectors_2"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_primary_vectors_3!.data:0xa1100",
+      "format": "asset:NJS_VECTOR:25",
+      "name": "ASSET_pyramid_cave_vector_morph_primary_vectors_3"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_primary_chunk_object_model_polygons!.data:0xa1288",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_pyramid_cave_vector_morph_primary_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_vector_morph_primary_chunk_object_model_vertices!.data:0xa130c",
+      "format": "asset:CnkNormalStream6",
+      "name": "ASSET_pyramid_cave_vector_morph_primary_chunk_object_model_vertices"
+    }
+  ]
+}

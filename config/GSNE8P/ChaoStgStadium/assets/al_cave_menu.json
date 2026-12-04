@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "AL_CaveMenuMasterTaskName!.data:0x4e0",
+      "format": "asset:u8:18",
+      "name": "ASSET_AL_CaveMenuMasterTaskName"
+    },
+    {
+      "symbol": "CaveMenuBackButtonY!.rodata:0x6c",
+      "format": "asset:f32",
+      "name": "ASSET_CaveMenuBackButtonY"
+    },
+    {
+      "symbol": "CaveMenuCenterX!.rodata:0x68",
+      "format": "asset:f32",
+      "name": "ASSET_CaveMenuCenterX"
+    },
+    {
+      "symbol": "CaveMenuFirstArrowY!.rodata:0x74",
+      "format": "asset:f32",
+      "name": "ASSET_CaveMenuFirstArrowY"
+    },
+    {
+      "symbol": "CaveMenuWelcomePanelY!.rodata:0x70",
+      "format": "asset:f32",
+      "name": "ASSET_CaveMenuWelcomePanelY"
+    },
+    {
+      "symbol": "CaveMenuSecondArrowY!.rodata:0x78",
+      "format": "asset:f32:1",
+      "name": "ASSET_CaveMenuSecondArrowY"
+    }
+  ]
+}

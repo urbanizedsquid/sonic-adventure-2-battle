@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_1!.data:0x1b18c8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:13",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_1"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_10!.data:0x1b29e8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_10"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_11!.data:0x1b2ad4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_11"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_2!.data:0x1b19dc",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:27",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_2"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_3!.data:0x1b1c08",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:16",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_3"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_4!.data:0x1b1d58",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:67",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_4"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_5!.data:0x1b22a4",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:32",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_5"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_6!.data:0x1b2534",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:4",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_6"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_7!.data:0x1b2594",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:11",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_7"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_8!.data:0x1b2680",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:25",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_8"
+    },
+    {
+      "symbol": "metal_harbor_path_enemy_routes_route_points_9!.data:0x1b2884",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:17",
+      "name": "ASSET_metal_harbor_path_enemy_routes_route_points_9"
+    }
+  ]
+}

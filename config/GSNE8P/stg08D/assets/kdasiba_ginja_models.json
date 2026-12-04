@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "security_hall_kdasiba_ginja_models_geometry_meshes_1_display_list!.data:0x673a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_security_hall_kdasiba_ginja_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "security_hall_kdasiba_ginja_models_geometry_meshes_2_display_list!.data:0x673e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_security_hall_kdasiba_ginja_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "security_hall_kdasiba_ginja_models_geometry_meshes_3_display_list!.data:0x67420",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_security_hall_kdasiba_ginja_models_geometry_meshes_3_display_list"
+    }
+  ]
+}

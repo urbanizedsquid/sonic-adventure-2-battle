@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_model_01_polygon_commands!.data:0x8bc38",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_vertex_commands_01!.data:0x8c070",
+      "format": "asset:CnkDiffuseStream61",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_01_model_polygon_commands!.data:0x8c4ec",
+      "format": "asset:Sint16:1012",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_vertex_commands_02!.data:0x8ccd4",
+      "format": "asset:CnkDiffuseStream162",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_02_model_polygon_commands!.data:0x8d750",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_vertex_commands_03!.data:0x8d784",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_03_model_polygon_commands!.data:0x8d820",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_vertex_commands_04!.data:0x8d854",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_04_model_polygon_commands!.data:0x8d8f0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_vertex_commands_05!.data:0x8d924",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_05_model_polygon_commands!.data:0x8d9f0",
+      "format": "asset:Sint16:236",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_vertex_commands_06!.data:0x8dbc8",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_vertex_commands_06"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_06_model_polygon_commands!.data:0x8dee4",
+      "format": "asset:Sint16:236",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_06_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_time_switch_models_vertex_commands_07!.data:0x8e0bc",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_rouge_time_switch_models_vertex_commands_07"
+    }
+  ]
+}

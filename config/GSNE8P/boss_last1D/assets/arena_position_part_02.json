@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_efftex2_bosslast1_name!.data:0x8b4c",
+      "format": "asset:u8:18",
+      "name": "ASSET_boss_last1_efftex2_bosslast1_name"
+    },
+    {
+      "symbol": "boss_last1_efftex_bosslast1_name!.data:0x8b38",
+      "format": "asset:u8:17",
+      "name": "ASSET_boss_last1_efftex_bosslast1_name"
+    },
+    {
+      "symbol": "boss_last1_modeltex_bosslast1_name!.data:0x8b60",
+      "format": "asset:u8:19",
+      "name": "ASSET_boss_last1_modeltex_bosslast1_name"
+    },
+    {
+      "symbol": "boss_last1_titletex_bosslast1_name!.data:0x8b88",
+      "format": "asset:u8:19",
+      "name": "ASSET_boss_last1_titletex_bosslast1_name"
+    },
+    {
+      "symbol": "boss_last1_watertex_bosslast1_name!.data:0x8b74",
+      "format": "asset:u8:19",
+      "name": "ASSET_boss_last1_watertex_bosslast1_name"
+    }
+  ]
+}

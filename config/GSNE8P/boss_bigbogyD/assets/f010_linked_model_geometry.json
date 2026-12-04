@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "king_boom_boo_linked_model_geometry_vertex_list_1!.data:0x9cdf0",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_king_boom_boo_linked_model_geometry_vertex_list_1"
+    },
+    {
+      "symbol": "king_boom_boo_linked_model_geometry_vertex_list_2!.data:0x9d0f4",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_king_boom_boo_linked_model_geometry_vertex_list_2"
+    },
+    {
+      "symbol": "king_boom_boo_render_objects_chunk_object_1_model_polygon_list!.data:0x9cffc",
+      "format": "asset:Sint16:124",
+      "name": "ASSET_king_boom_boo_render_objects_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

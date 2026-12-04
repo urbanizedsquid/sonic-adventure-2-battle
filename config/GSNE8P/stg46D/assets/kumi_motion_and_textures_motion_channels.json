@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_object_meshes_sikake_01_128_name!.data:0xadc38",
+      "format": "asset:u8:14",
+      "name": "ASSET_dry_lagoon_2p_object_meshes_sikake_01_128_name"
+    },
+    {
+      "symbol": "dry_lagoon_2p_object_meshes_angle_keys!.data:0xadb5c",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_dry_lagoon_2p_object_meshes_angle_keys"
+    },
+    {
+      "symbol": "dry_lagoon_2p_object_meshes_vector_keys!.data:0xadb8c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_dry_lagoon_2p_object_meshes_vector_keys"
+    }
+  ]
+}

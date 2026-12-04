@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationTrailDecay!.data:0x691ec",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailDecay"
+    },
+    {
+      "symbol": "ActivationTrailRotateX!.data:0x691f4",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateX"
+    },
+    {
+      "symbol": "ActivationTrailRotateY!.data:0x691f0",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateY"
+    },
+    {
+      "symbol": "ActivationTrailRotateZ!.data:0x691f8",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailRotateZ"
+    },
+    {
+      "symbol": "ActivationTrailSizeDecay!.data:0x691fc",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationTrailSizeDecay"
+    }
+  ]
+}

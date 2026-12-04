@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_item_monitor_model1_polygons!.data:0x972b8",
+      "format": "asset:Sint16:178",
+      "name": "ASSET_lbl_31_data_972B8"
+    },
+    {
+      "symbol": "green_hill_item_monitor_model0_polygons!.data:0x97590",
+      "format": "asset:Sint16:218",
+      "name": "ASSET_lbl_31_data_97590"
+    },
+    {
+      "symbol": "green_hill_item_monitor_model_vertices_01!.data:0x9741c",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_green_hill_item_monitor_model_vertices_01"
+    },
+    {
+      "symbol": "green_hill_item_monitor_model_vertices_02!.data:0x97744",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_green_hill_item_monitor_model_vertices_02"
+    }
+  ]
+}

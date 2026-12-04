@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_kumi_linked_models_polygons_02!.data:0xf853c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_final_chase_kumi_linked_models_polygons_02"
+    },
+    {
+      "symbol": "final_chase_kumi_linked_models_vertices_01!.data:0xf82a0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_final_chase_kumi_linked_models_vertices_01"
+    },
+    {
+      "symbol": "final_chase_kumi_linked_models_vertices_02!.data:0xf896c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_final_chase_kumi_linked_models_vertices_02"
+    }
+  ]
+}

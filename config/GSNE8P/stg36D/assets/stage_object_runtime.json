@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_stage_object_collision_settings_vectors!.data:0x73ec0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_cannons_core_tails_stage_object_collision_settings_vectors"
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseStageMapFloatValue_01!.data:0x70a0",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseStageMapFloatValue_01"
+    },
+    {
+      "symbol": "AdvertiseStageMapFloatValue_02!.data:0x70a4",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseStageMapFloatValue_02"
+    },
+    {
+      "symbol": "stageMapMissionClearMarkScale!.data:0x70c0",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapMissionClearMarkScale"
+    },
+    {
+      "symbol": "stageMapStageNameOffsetX!.data:0x70c4",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapStageNameOffsetX"
+    },
+    {
+      "symbol": "stageMapStageNameOffsetY!.data:0x70c8",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapStageNameOffsetY"
+    },
+    {
+      "symbol": "stageMapChaoEmblemRowSpacing!.data:0x70cc",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapChaoEmblemRowSpacing"
+    },
+    {
+      "symbol": "stageMapChaoEmblemHeadingOffsetX!.data:0x70d0",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapChaoEmblemHeadingOffsetX"
+    },
+    {
+      "symbol": "stageMapChaoEmblemHeadingOffsetY!.data:0x70d4",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapChaoEmblemHeadingOffsetY"
+    },
+    {
+      "symbol": "stageMapRecordPanelTextOffsetX!.data:0x70d8",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordPanelTextOffsetX"
+    },
+    {
+      "symbol": "stageMapRecordPanelTextOffsetY!.data:0x70dc",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordPanelTextOffsetY"
+    },
+    {
+      "symbol": "stageMapRecordNextRowOffsetX!.data:0x70e0",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordNextRowOffsetX"
+    },
+    {
+      "symbol": "stageMapRecordRowSpacingY!.data:0x70e4",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordRowSpacingY"
+    },
+    {
+      "symbol": "stageMapRecordLabelSeparatorOffsetX!.data:0x70e8",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordLabelSeparatorOffsetX"
+    },
+    {
+      "symbol": "stageMapRecordTimeOffsetX!.data:0x70ec",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordTimeOffsetX"
+    },
+    {
+      "symbol": "stageMapRecordNextValueOffsetY!.data:0x70f0",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordNextValueOffsetY"
+    },
+    {
+      "symbol": "stageMapRecordNextValueOffsetX!.data:0x70f4",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordNextValueOffsetX"
+    },
+    {
+      "symbol": "stageMapRecordTimeOffsetY!.data:0x70f8",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordTimeOffsetY"
+    },
+    {
+      "symbol": "AdvertiseStageMapFloatValue_18!.data:0x70fc",
+      "format": "asset:f32",
+      "name": "ASSET_AdvertiseStageMapFloatValue_18"
+    },
+    {
+      "symbol": "stageMapRecordNumberScale!.data:0x7100",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordNumberScale"
+    },
+    {
+      "symbol": "stageMapRecordTimeScale!.data:0x7104",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapRecordTimeScale"
+    },
+    {
+      "symbol": "stageMapMissionCursorOffsetX!.data:0x7108",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapMissionCursorOffsetX"
+    },
+    {
+      "symbol": "stageMapMissionCursorOffsetY!.data:0x710c",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapMissionCursorOffsetY"
+    },
+    {
+      "symbol": "stageMapMissionCursorSpacingX!.data:0x7110",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapMissionCursorSpacingX"
+    },
+    {
+      "symbol": "stageMapMissionCursorScale!.data:0x7114",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapMissionCursorScale"
+    },
+    {
+      "symbol": "stageMapChaoMissionEmblemOffsetY!.data:0x7118",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapChaoMissionEmblemOffsetY"
+    },
+    {
+      "symbol": "stageMapChaoMissionChoiceOffsetX!.data:0x711c",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapChaoMissionChoiceOffsetX"
+    },
+    {
+      "symbol": "stageMapChaoMissionChoiceSpacingX!.data:0x7120",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapChaoMissionChoiceSpacingX"
+    },
+    {
+      "symbol": "stageMapChaoMissionChoiceScale!.data:0x7124",
+      "format": "asset:f32",
+      "name": "ASSET_stageMapChaoMissionChoiceScale"
+    },
+    {
+      "symbol": "AdvertiseStageMapPanelHintLayout!.data:0x7140",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_R_f32_f32_f32_E_R_f32_f32_f32_E_f32_R_f32_f32_f32_E_R_f32_f32_f32_E_E",
+      "name": "ASSET_AdvertiseStageMapPanelHintLayout"
+    },
+    {
+      "symbol": "AdvertiseStageMapPanelQuad!.rodata:0x3d0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E",
+      "name": "ASSET_AdvertiseStageMapPanelQuad"
+    },
+    {
+      "symbol": "advertise_stage_map_bg_name!.data:0x719c",
+      "format": "asset:u8:11",
+      "name": "ASSET_advertise_stage_map_bg_name"
+    },
+    {
+      "symbol": "advertise_stage_map_exec_name!.data:0x7180",
+      "format": "asset:u8:13",
+      "name": "ASSET_advertise_stage_map_exec_name"
+    },
+    {
+      "symbol": "advertise_stage_map_name!.data:0x7190",
+      "format": "asset:u8:9",
+      "name": "ASSET_advertise_stage_map_name"
+    },
+    {
+      "symbol": "stageMapRankSpriteFrames!.data:0x70a8",
+      "format": "asset:s32:6",
+      "name": "ASSET_stageMapRankSpriteFrames"
+    },
+    {
+      "symbol": "stageMapChaoMissionChoiceSpriteFrames!.data:0x7128",
+      "format": "asset:s32:6",
+      "name": "ASSET_stageMapChaoMissionChoiceSpriteFrames"
+    },
+    {
+      "symbol": "stageMapStageNameSpriteFrames!.rodata:0x2e0",
+      "format": "asset:s32:60",
+      "name": "ASSET_stageMapStageNameSpriteFrames"
+    }
+  ]
+}

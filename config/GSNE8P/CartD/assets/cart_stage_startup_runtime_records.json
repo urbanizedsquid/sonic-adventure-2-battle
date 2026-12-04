@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cart_background_task_bgexec_name!.data:0x3694",
+      "format": "asset:u8:7",
+      "name": "ASSET_cart_background_task_bgexec_name"
+    },
+    {
+      "symbol": "cart_background_task_float_value!.data:0x3690",
+      "format": "asset:f32",
+      "name": "ASSET_cart_background_task_float_value"
+    },
+    {
+      "symbol": "cart_background_task_signed_word!.data:0x368c",
+      "format": "asset:s32",
+      "name": "ASSET_cart_background_task_signed_word"
+    },
+    {
+      "symbol": "cart_background_task_unsigned_word!.data:0x3688",
+      "format": "asset:u32",
+      "name": "ASSET_cart_background_task_unsigned_word"
+    }
+  ]
+}

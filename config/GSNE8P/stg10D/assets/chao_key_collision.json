@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "chaoKeyCollisionShape!.data:0x1608a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_chaoKeyCollisionShape"
+    },
+    {
+      "symbol": "chaoKeyCollectionDestination!.data:0x1608d8",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_E",
+      "name": "ASSET_chaoKeyCollectionDestination"
+    },
+    {
+      "symbol": "chaoKeyDisplayPitch!.data:0x1608a4",
+      "format": "asset:s32",
+      "name": "ASSET_chaoKeyDisplayPitch"
+    },
+    {
+      "symbol": "chaoKeyCollectionScale!.data:0x1608e4",
+      "format": "asset:f32",
+      "name": "ASSET_chaoKeyCollectionScale"
+    },
+    {
+      "symbol": "chaoKeyYawStep!.data:0x1608a0",
+      "format": "asset:s32",
+      "name": "ASSET_chaoKeyYawStep"
+    }
+  ]
+}

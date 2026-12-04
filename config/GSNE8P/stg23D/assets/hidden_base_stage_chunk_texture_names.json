@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_stage_resource_cnk_diffuse_vertex_list59_records_bank!.data:0xd51b0",
+      "format": "asset:Fields_R_u32_u16_u16_A59_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_hidden_base_stage_resource_cnk_diffuse_vertex_list59_records_bank"
+    },
+    {
+      "symbol": "hidden_base_stage_resources_uv_program_2!.data:0xd55bc",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A12_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A3_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A8_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_R_s16_s16_A5_R_s16_s16_E_E_R_s16_s16_A6_R_s16_s16_E_E_E",
+      "name": "ASSET_hidden_base_stage_resources_uv_program_2"
+    },
+    {
+      "symbol": "hidden_base_stage_resource_signed_halfwords_bank_11!.data:0xd4f8c",
+      "format": "asset:Sint16:274",
+      "name": "ASSET_hidden_base_stage_resource_signed_halfwords_bank_11"
+    }
+  ]
+}

@@ -1,0 +1,454 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_break_fragment_dispersion!.data:0x537ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_537AC"
+    },
+    {
+      "symbol": "egg_quarters_break_fragment_launch_speed!.data:0x537a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_537A8"
+    },
+    {
+      "symbol": "egg_quarters_break_coffin_float_quarter!.data:0x537b0",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_break_coffin_float_quarter"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_collision_shapes!.data:0x5376c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_egg_quarters_o_coffin_collision_shapes"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_signed_words!.data:0x5379c",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_o_coffin_signed_words"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_1_vertex_arrays_1_components!.data:0x4cea8",
+      "format": "asset:NJS_POINT3:112",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_1_vertex_arrays_2_components!.data:0x4d3e8",
+      "format": "asset:Uint32:112",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_1_vertex_arrays_3_components!.data:0x4d5a8",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_1_1_materials!.data:0x4d7e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_1_2_materials!.data:0x4d830",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_1_3_materials!.data:0x4d838",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_1_1_display_list!.data:0x4d840",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_1_2_display_list!.data:0x4d960",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_1_3_display_list!.data:0x4d9a0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_2_vertex_arrays_1_components!.data:0x4db00",
+      "format": "asset:NJS_POINT3:112",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_2_vertex_arrays_2_components!.data:0x4e040",
+      "format": "asset:Uint32:112",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_2_vertex_arrays_3_components!.data:0x4e200",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_2_1_materials!.data:0x4e438",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_2_2_materials!.data:0x4e488",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_2_3_materials!.data:0x4e490",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_2_3_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_2_1_display_list!.data:0x4e4a0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_2_2_display_list!.data:0x4e5c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_2_3_display_list!.data:0x4e600",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_3_vertex_arrays_1_components!.data:0x4e760",
+      "format": "asset:NJS_POINT3:108",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_3_vertex_arrays_2_components!.data:0x4ec70",
+      "format": "asset:Uint32:108",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_model_3_vertex_arrays_3_components!.data:0x4ee20",
+      "format": "asset:NJS_TEX:126",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_3_1_materials!.data:0x4f058",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_3_2_materials!.data:0x4f0a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_3_3_materials!.data:0x4f0b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_3_1_display_list!.data:0x4f0c0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_3_2_display_list!.data:0x4f1e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_geometry_meshes_3_3_display_list!.data:0x4f220",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_egg_quarters_o_coffin_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_1_polygons!.data:0x4f380",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_1_vertices!.data:0x4f540",
+      "format": "asset:CnkDiffuseStream53",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_2_polygons!.data:0x4f8b4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_2_vertices!.data:0x4f928",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_3_polygons!.data:0x4f9dc",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_3_vertices!.data:0x4fa50",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_4_polygons!.data:0x4fb04",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_4_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_4_vertices!.data:0x4fb78",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_4_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_5_polygons!.data:0x4fc2c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_5_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_5_vertices!.data:0x4fca0",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_5_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_6_polygons!.data:0x4fd54",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_6_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_6_vertices!.data:0x4fe3c",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_6_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_7_polygons!.data:0x50000",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_7_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_7_vertices!.data:0x500e8",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_7_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_8_polygons!.data:0x502ac",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_8_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_8_vertices!.data:0x50394",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_8_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_9_polygons!.data:0x50558",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_9_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_9_vertices!.data:0x50640",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_9_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_10_polygons!.data:0x50830",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_10_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_10_vertices!.data:0x509f0",
+      "format": "asset:CnkDiffuseStream53",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_10_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_11_polygons!.data:0x50d64",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_11_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_11_vertices!.data:0x50dd8",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_11_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_12_polygons!.data:0x50e8c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_12_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_12_vertices!.data:0x50f00",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_12_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_13_polygons!.data:0x50fb4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_13_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_13_vertices!.data:0x51028",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_13_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_14_polygons!.data:0x510dc",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_14_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_14_vertices!.data:0x51150",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_14_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_15_polygons!.data:0x51204",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_15_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_15_vertices!.data:0x512ec",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_15_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_16_polygons!.data:0x514b0",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_16_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_16_vertices!.data:0x51598",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_16_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_17_polygons!.data:0x5175c",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_17_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_17_vertices!.data:0x51844",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_17_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_18_polygons!.data:0x51a08",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_18_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_18_vertices!.data:0x51af0",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_18_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_19_polygons!.data:0x51ce0",
+      "format": "asset:Sint16:232",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_19_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_19_vertices!.data:0x51eb0",
+      "format": "asset:CnkDiffuseStream54",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_19_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_20_polygons!.data:0x52234",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_20_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_20_vertices!.data:0x522a8",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_20_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_21_polygons!.data:0x5235c",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_21_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_21_vertices!.data:0x523d0",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_21_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_22_polygons!.data:0x52484",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_22_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_22_vertices!.data:0x524f8",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_22_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_23_polygons!.data:0x525ac",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_23_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_23_vertices!.data:0x52620",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_23_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_24_polygons!.data:0x526d4",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_24_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_24_vertices!.data:0x527bc",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_24_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_25_polygons!.data:0x52980",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_25_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_25_vertices!.data:0x52a68",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_25_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_26_polygons!.data:0x52c2c",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_26_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_26_vertices!.data:0x52d14",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_26_vertices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_27_polygons!.data:0x52ed8",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_27_polygons"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_chunk_model_27_vertices!.data:0x52fc0",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_egg_quarters_o_coffin_chunk_model_27_vertices"
+    },
+    {
+      "symbol": "egg_quarters_coffin_models_ninja_materials!.data:0x53184",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_egg_quarters_coffin_models_ninja_materials"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_object_model_meshes_1_indices!.data:0x53198",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_egg_quarters_o_coffin_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_object_model_points!.data:0x53224",
+      "format": "asset:NJS_POINT3:14",
+      "name": "ASSET_egg_quarters_o_coffin_object_model_points"
+    },
+    {
+      "symbol": "egg_quarters_o_coffin_object_model_normals!.data:0x532cc",
+      "format": "asset:NJS_VECTOR:14",
+      "name": "ASSET_egg_quarters_o_coffin_object_model_normals"
+    }
+  ]
+}

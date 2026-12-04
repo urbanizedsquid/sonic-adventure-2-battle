@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_collision_shapes!.data:0x1c84c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_collision_shapes"
+    },
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_geometry_model_vertex_arrays_1_components!.data:0x1c038",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_geometry_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_geometry_model_vertex_arrays_2_components!.data:0x1c2d8",
+      "format": "asset:Uint32:56",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_geometry_model_vertex_arrays_3_components!.data:0x1c3b8",
+      "format": "asset:NJS_TEX:111",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_geometry_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_1_materials!.data:0x1c5b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_2_materials!.data:0x1c604",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_1_display_list!.data:0x1c620",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_2_display_list!.data:0x1c720",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_miu_texture_and_ginja_model_geometry_meshes_2_display_list"
+    }
+  ]
+}

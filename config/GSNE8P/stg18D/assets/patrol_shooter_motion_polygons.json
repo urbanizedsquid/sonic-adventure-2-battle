@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "patrolShooterModeFivePolygonCommands!.data:0x13cb58",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_patrol_shooter_motion_polygons_polygon_stream"
+    }
+  ]
+}

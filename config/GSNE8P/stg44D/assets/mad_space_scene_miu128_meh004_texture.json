@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_display_list_01_35!.data:0x33b20",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_scene_display_list_01_35"
+    },
+    {
+      "symbol": "mad_space_scene_display_list_45!.data:0x33aa0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_mad_space_scene_display_list_45"
+    },
+    {
+      "symbol": "mad_space_scene_mesh_materials_01_35!.data:0x33a90",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_scene_mesh_materials_01_35"
+    },
+    {
+      "symbol": "mad_space_scene_mesh_materials_45!.data:0x33a40",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_scene_mesh_materials_45"
+    },
+    {
+      "symbol": "mad_space_scene_colors_01_41!.data:0x338ac",
+      "format": "asset:Uint32:33",
+      "name": "ASSET_mad_space_scene_colors_01_41"
+    },
+    {
+      "symbol": "mad_space_scene_positions_66!.data:0x33720",
+      "format": "asset:NJS_POINT3:33",
+      "name": "ASSET_mad_space_scene_positions_66"
+    },
+    {
+      "symbol": "mad_space_scene_uvs_02_41!.data:0x33930",
+      "format": "asset:NJS_TEX:52",
+      "name": "ASSET_mad_space_scene_uvs_02_41"
+    }
+  ]
+}

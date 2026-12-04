@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "debrisFragmentBaseLifetime!.data:0xcfe58",
+      "format": "asset:s32",
+      "name": "ASSET_debrisFragmentBaseLifetime"
+    },
+    {
+      "symbol": "debrisFragmentDrag!.data:0xcfe50",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentDrag"
+    },
+    {
+      "symbol": "debrisFragmentGravity!.data:0xcfe54",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentGravity"
+    },
+    {
+      "symbol": "debrisFragmentLifetimeVariation!.data:0xcfe5c",
+      "format": "asset:f32",
+      "name": "ASSET_debrisFragmentLifetimeVariation"
+    }
+  ]
+}

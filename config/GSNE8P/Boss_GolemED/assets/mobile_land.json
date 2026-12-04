@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "shared_mobile_land_models_cnk_normal_stream28_records!.data:0xcde00",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_mobile_land_models_cnk_normal_stream28_records"
+    },
+    {
+      "symbol": "shared_mobile_land_models_ninja_materials_2_storage!.data:0xce5ec",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_shared_mobile_land_models_ninja_materials_2_storage"
+    },
+    {
+      "symbol": "shared_mobile_land_models_points_1_storage!.data:0xce31c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_shared_mobile_land_models_points_1_storage"
+    },
+    {
+      "symbol": "shared_mobile_land_models_points_2_storage!.data:0xce668",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_shared_mobile_land_models_points_2_storage"
+    },
+    {
+      "symbol": "shared_mobile_land_models_signed_halfwords_5!.data:0xce600",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_shared_mobile_land_models_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texture_coords_5!.data:0xce620",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_shared_mobile_land_models_texture_coords_5"
+    },
+    {
+      "symbol": "shared_mobile_land_models_vectors_1_storage!.data:0xce454",
+      "format": "asset:NJS_VECTOR:26",
+      "name": "ASSET_shared_mobile_land_models_vectors_1_storage"
+    },
+    {
+      "symbol": "shared_mobile_land_models_vectors_2_storage!.data:0xce6c8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_shared_mobile_land_models_vectors_2_storage"
+    },
+    {
+      "symbol": "shared_mobile_land_models_ninja_materials_1_storage!.data:0xce0c4",
+      "format": "asset:NJS_MATERIAL:4",
+      "name": "ASSET_shared_mobile_land_models_ninja_materials_1_storage"
+    },
+    {
+      "symbol": "shared_mobile_land_models_signed_halfwords_1!.data:0xce114",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_shared_mobile_land_models_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_mobile_land_models_signed_halfwords_2!.data:0xce188",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_mobile_land_models_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_mobile_land_models_signed_halfwords_3!.data:0xce194",
+      "format": "asset:Sint16:14",
+      "name": "ASSET_shared_mobile_land_models_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_mobile_land_models_signed_halfwords_4!.data:0xce1b0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_shared_mobile_land_models_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texture_coords_1!.data:0xce1bc",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_shared_mobile_land_models_texture_coords_1"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texture_coords_2!.data:0xce274",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_mobile_land_models_texture_coords_2"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texture_coords_3!.data:0xce284",
+      "format": "asset:NJS_TEX:10",
+      "name": "ASSET_shared_mobile_land_models_texture_coords_3"
+    },
+    {
+      "symbol": "shared_mobile_land_models_texture_coords_4!.data:0xce2ac",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_shared_mobile_land_models_texture_coords_4"
+    }
+  ]
+}

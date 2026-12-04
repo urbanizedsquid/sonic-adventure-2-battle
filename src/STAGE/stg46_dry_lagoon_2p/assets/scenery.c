@@ -1,0 +1,6509 @@
+#include "assets/stg46D/scenery.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} NJS_MESHSET_GC24;
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24) == 24) ? 1 : -1];
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position,normal,uv) position,normal,uv
+extern char dry_lagoon_2p_dz_balconymoji_tile_name[20];
+extern char dry_lagoon_2p_dz_dl_palmetto128_name[18];
+extern char dry_lagoon_2p_dz_dl_palmettotree128_name[22];
+extern char dry_lagoon_2p_dz_iron_box_name[12];
+extern char dry_lagoon_2p_dz_iron_box2_name[13];
+extern char dry_lagoon_2p_dz_iron_boxeye_name[15];
+extern char dry_lagoon_2p_dz_pharaoh_wall_name[16];
+extern char dry_lagoon_2p_dz_pharaohmanface_name[18];
+extern char dry_lagoon_2p_dz_pharaohsit_name[14];
+extern char dry_lagoon_2p_dz_swallpaint_name[14];
+extern char dry_lagoon_2p_kd_dl_dai1_name[11];
+extern char dry_lagoon_2p_kd_dl_gc001_name[12];
+extern char dry_lagoon_2p_kd_dl_gc002_name[12];
+extern char dry_lagoon_2p_kd_dl_gc203_name[12];
+extern char dry_lagoon_2p_kd_dl_gc204_name[12];
+extern char dry_lagoon_2p_kd_dl_hasira1_vq_name[17];
+extern char dry_lagoon_2p_kd_dl_hasira2_vq_name[17];
+extern char dry_lagoon_2p_kd_dl_hasira3_vq_name[17];
+extern char dry_lagoon_2p_kd_dl_hasira4_vq_name[17];
+extern char dry_lagoon_2p_kd_dl_ido2_vq_name[14];
+extern char dry_lagoon_2p_kd_dl_ido4_vq_name[14];
+extern char dry_lagoon_2p_kd_dl_kabe1_name[12];
+extern char dry_lagoon_2p_kd_dl_kabe3_vq_name[15];
+extern char dry_lagoon_2p_kd_dl_kabe4_vq_name[15];
+extern char dry_lagoon_2p_kd_dl_kabe5_vq_name[15];
+extern char dry_lagoon_2p_kd_dl_kabe6_vq_name[15];
+extern char dry_lagoon_2p_kd_dl_kusa1_name[12];
+extern char dry_lagoon_2p_kd_dl_kusa2_name[12];
+extern char dry_lagoon_2p_kd_dl_sekihi1_name[14];
+extern char dry_lagoon_2p_kd_dl_sekihi2_vq_name[17];
+extern char dry_lagoon_2p_kd_dl_sekihi3_name[14];
+extern char dry_lagoon_2p_kd_dl_yuka1_vq_name[15];
+extern char dry_lagoon_2p_kd_nde_hasira3_vq_name[18];
+extern char dry_lagoon_2p_dz_dl_palmetto_leaf128_name[23];
+extern NJS_TEXNAME dry_lagoon_2p_scenery_texture_names[34];
+extern NJS_TEXLIST dry_lagoon_2p_scenery_texture_list;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_01[8];
+extern Uint32 dry_lagoon_2p_scenery_01_vertex_arrays_colors_01[8];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_01[12];
+extern GJS_ARRAY dry_lagoon_2p_scenery_01_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_01[10];
+extern Uint8 dry_lagoon_2p_scenery_01_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_01_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_01_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_01;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_02[6];
+extern Uint32 dry_lagoon_2p_scenery_02_vertex_arrays_colors_01[6];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_02[8];
+extern GJS_ARRAY dry_lagoon_2p_scenery_02_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_02[10];
+extern Uint8 dry_lagoon_2p_scenery_02_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_02_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_02_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_02;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_03[62];
+extern Uint32 dry_lagoon_2p_scenery_03_vertex_arrays_colors_01[62];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_03[106];
+extern GJS_ARRAY dry_lagoon_2p_scenery_03_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_03[10];
+extern Uint8 dry_lagoon_2p_scenery_03_opaque_mesh_sets_display_list[384];
+extern GJS_MESHSET dry_lagoon_2p_scenery_03_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_03_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_03;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_04[10];
+extern Uint32 dry_lagoon_2p_scenery_04_vertex_arrays_colors_01[10];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_04[16];
+extern GJS_ARRAY dry_lagoon_2p_scenery_04_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_04[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_05[1];
+extern Uint8 dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_04_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_04_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_04;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_05[56];
+extern Uint32 dry_lagoon_2p_scenery_05_vertex_arrays_colors_01[56];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_05[130];
+extern GJS_ARRAY dry_lagoon_2p_scenery_05_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_06[10];
+extern Uint8 dry_lagoon_2p_scenery_05_opaque_mesh_sets_display_list[448];
+extern GJS_MESHSET dry_lagoon_2p_scenery_05_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_05_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_05;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_06[36];
+extern Uint32 dry_lagoon_2p_scenery_06_vertex_arrays_colors_01[36];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_06[56];
+extern GJS_ARRAY dry_lagoon_2p_scenery_06_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_07[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_08[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_09[1];
+extern Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_01[96];
+extern Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_02[64];
+extern Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_03[64];
+extern Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_04[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_06_opaque_mesh_sets[5];
+extern GJS_MODEL dry_lagoon_2p_scenery_06_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_06;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_07[8];
+extern Uint32 dry_lagoon_2p_scenery_07_vertex_arrays_colors_01[8];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_07[10];
+extern GJS_ARRAY dry_lagoon_2p_scenery_07_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_10[10];
+extern Uint8 dry_lagoon_2p_scenery_07_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_07_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_07_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_07;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_08[31];
+extern Uint32 dry_lagoon_2p_scenery_08_vertex_arrays_colors_01[31];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_08[46];
+extern GJS_ARRAY dry_lagoon_2p_scenery_08_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_11[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_12[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_13[1];
+extern Uint8 dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list[128];
+extern Uint8 dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_02[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_08_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_08_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_08;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_09[33];
+extern Uint32 dry_lagoon_2p_scenery_09_vertex_arrays_colors_01[33];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_09[70];
+extern GJS_ARRAY dry_lagoon_2p_scenery_09_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_14[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_15[1];
+extern Uint8 dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list[160];
+extern Uint8 dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list_01[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_09_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_09_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_09;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_10[53];
+extern Uint32 dry_lagoon_2p_scenery_10_vertex_arrays_colors_01[53];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_10[101];
+extern GJS_ARRAY dry_lagoon_2p_scenery_10_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_16[10];
+extern Uint8 dry_lagoon_2p_scenery_10_opaque_mesh_sets_display_list[384];
+extern GJS_MESHSET dry_lagoon_2p_scenery_10_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_10_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_10;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_11[25];
+extern Uint32 dry_lagoon_2p_scenery_11_vertex_arrays_colors_01[25];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_11[39];
+extern GJS_ARRAY dry_lagoon_2p_scenery_11_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_17[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_18[1];
+extern Uint8 dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list[128];
+extern Uint8 dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_11_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_11_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_11;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_12[13];
+extern Uint32 dry_lagoon_2p_scenery_12_vertex_arrays_colors_01[13];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_12[20];
+extern GJS_ARRAY dry_lagoon_2p_scenery_12_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_19[10];
+extern Uint8 dry_lagoon_2p_scenery_12_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_12_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_12_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_12;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_13[27];
+extern Uint32 dry_lagoon_2p_scenery_13_vertex_arrays_colors_01[27];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_13[36];
+extern GJS_ARRAY dry_lagoon_2p_scenery_13_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_20[10];
+extern Uint8 dry_lagoon_2p_scenery_13_transparent_mesh_sets_display_list[160];
+extern GJS_MESHSET dry_lagoon_2p_scenery_13_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_13_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_13;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_14[14];
+extern Uint32 dry_lagoon_2p_scenery_14_vertex_arrays_colors_01[14];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_14[16];
+extern GJS_ARRAY dry_lagoon_2p_scenery_14_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_21[10];
+extern Uint8 dry_lagoon_2p_scenery_14_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_14_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_14_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_14;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_15[21];
+extern Uint32 dry_lagoon_2p_scenery_15_vertex_arrays_colors_01[21];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_15[22];
+extern GJS_ARRAY dry_lagoon_2p_scenery_15_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_22[10];
+extern Uint8 dry_lagoon_2p_scenery_15_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_15_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_15_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_15;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_16[15];
+extern Uint32 dry_lagoon_2p_scenery_16_vertex_arrays_colors_01[15];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_16[22];
+extern GJS_ARRAY dry_lagoon_2p_scenery_16_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_23[10];
+extern Uint8 dry_lagoon_2p_scenery_16_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_16_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_16_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_16;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_17[20];
+extern Uint32 dry_lagoon_2p_scenery_17_vertex_arrays_colors_01[20];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_17[28];
+extern GJS_ARRAY dry_lagoon_2p_scenery_17_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_24[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_25[1];
+extern Uint8 dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list[96];
+extern Uint8 dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_17_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_17_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_17;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_18[20];
+extern Uint32 dry_lagoon_2p_scenery_18_vertex_arrays_colors_01[20];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_18[28];
+extern GJS_ARRAY dry_lagoon_2p_scenery_18_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_26[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_27[1];
+extern Uint8 dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list[96];
+extern Uint8 dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_18_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_18_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_18;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_19[16];
+extern Uint32 dry_lagoon_2p_scenery_19_vertex_arrays_colors_01[16];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_19[18];
+extern GJS_ARRAY dry_lagoon_2p_scenery_19_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_28[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_29[1];
+extern Uint8 dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_19_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_19_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_19;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_20[36];
+extern Uint32 dry_lagoon_2p_scenery_20_vertex_arrays_colors_01[36];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_20[50];
+extern GJS_ARRAY dry_lagoon_2p_scenery_20_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_30[10];
+extern Uint8 dry_lagoon_2p_scenery_20_transparent_mesh_sets_display_list[192];
+extern GJS_MESHSET dry_lagoon_2p_scenery_20_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_20_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_20;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_21[26];
+extern Uint32 dry_lagoon_2p_scenery_21_vertex_arrays_colors_01[26];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_21[44];
+extern GJS_ARRAY dry_lagoon_2p_scenery_21_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_31[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_32[1];
+extern Uint8 dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list[192];
+extern Uint8 dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_21_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_21_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_21;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_22[37];
+extern Uint32 dry_lagoon_2p_scenery_22_vertex_arrays_colors_01[37];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_22[47];
+extern GJS_ARRAY dry_lagoon_2p_scenery_22_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_33[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_34[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_35[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_36[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_37[2];
+extern Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_02[64];
+extern Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_03[32];
+extern Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_04[32];
+extern Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_05[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_22_opaque_mesh_sets[6];
+extern GJS_MODEL dry_lagoon_2p_scenery_22_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_22;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_23[12];
+extern Uint32 dry_lagoon_2p_scenery_23_vertex_arrays_colors_01[12];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_23[16];
+extern GJS_ARRAY dry_lagoon_2p_scenery_23_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_38[10];
+extern Uint8 dry_lagoon_2p_scenery_23_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_23_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_23_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_23;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_24[28];
+extern Uint32 dry_lagoon_2p_scenery_24_vertex_arrays_colors_01[28];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_24[44];
+extern GJS_ARRAY dry_lagoon_2p_scenery_24_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_39[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_40[1];
+extern Uint8 dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list[192];
+extern Uint8 dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_24_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_24_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_24;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_25[38];
+extern Uint32 dry_lagoon_2p_scenery_25_vertex_arrays_colors_01[38];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_25[51];
+extern GJS_ARRAY dry_lagoon_2p_scenery_25_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_41[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_42[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_43[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_44[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_45[2];
+extern Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_02[64];
+extern Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_03[32];
+extern Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_04[32];
+extern Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_05[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_25_opaque_mesh_sets[6];
+extern GJS_MODEL dry_lagoon_2p_scenery_25_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_25;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_26[24];
+extern Uint32 dry_lagoon_2p_scenery_26_vertex_arrays_colors_01[24];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_26[44];
+extern GJS_ARRAY dry_lagoon_2p_scenery_26_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_46[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_47[1];
+extern Uint8 dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list[192];
+extern Uint8 dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_26_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_26_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_26;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_27[36];
+extern Uint32 dry_lagoon_2p_scenery_27_vertex_arrays_colors_01[36];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_27[51];
+extern GJS_ARRAY dry_lagoon_2p_scenery_27_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_48[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_49[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_50[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_51[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_52[2];
+extern Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_01[96];
+extern Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_02[64];
+extern Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_03[32];
+extern Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_04[32];
+extern Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_05[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_27_opaque_mesh_sets[6];
+extern GJS_MODEL dry_lagoon_2p_scenery_27_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_27;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_28[37];
+extern Uint32 dry_lagoon_2p_scenery_28_vertex_arrays_colors_01[37];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_28[47];
+extern GJS_ARRAY dry_lagoon_2p_scenery_28_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_53[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_54[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_55[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_56[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_57[2];
+extern Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_02[64];
+extern Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_03[32];
+extern Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_04[32];
+extern Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_05[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_28_opaque_mesh_sets[6];
+extern GJS_MODEL dry_lagoon_2p_scenery_28_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_28;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_29[26];
+extern Uint32 dry_lagoon_2p_scenery_29_vertex_arrays_colors_01[26];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_29[42];
+extern GJS_ARRAY dry_lagoon_2p_scenery_29_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_58[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_59[1];
+extern Uint8 dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list[160];
+extern Uint8 dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_29_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_29_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_29;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_30[35];
+extern Uint32 dry_lagoon_2p_scenery_30_vertex_arrays_colors_01[35];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_30[45];
+extern GJS_ARRAY dry_lagoon_2p_scenery_30_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_60[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_61[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_62[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_63[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_64[2];
+extern Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_02[64];
+extern Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_03[32];
+extern Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_04[32];
+extern Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_05[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_30_opaque_mesh_sets[6];
+extern GJS_MODEL dry_lagoon_2p_scenery_30_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_30;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_31[110];
+extern Uint32 dry_lagoon_2p_scenery_31_vertex_arrays_colors_01[110];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_31[214];
+extern GJS_ARRAY dry_lagoon_2p_scenery_31_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_65[10];
+extern Uint8 dry_lagoon_2p_scenery_31_opaque_mesh_sets_display_list[768];
+extern GJS_MESHSET dry_lagoon_2p_scenery_31_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_31_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_31;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_32[200];
+extern Uint32 dry_lagoon_2p_scenery_32_vertex_arrays_colors_01[200];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_32[412];
+extern GJS_ARRAY dry_lagoon_2p_scenery_32_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_66[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_67[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_68[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_69[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_70[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_71[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_72[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_73[2];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list[512];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_01[384];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_02[96];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_03[128];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_04[128];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_05[128];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_06[320];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_07[192];
+extern Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_08[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_32_opaque_mesh_sets[9];
+extern GJS_MODEL dry_lagoon_2p_scenery_32_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_32;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_33[59];
+extern Uint32 dry_lagoon_2p_scenery_33_vertex_arrays_colors_01[59];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_33[100];
+extern GJS_ARRAY dry_lagoon_2p_scenery_33_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_74[10];
+extern Uint8 dry_lagoon_2p_scenery_33_opaque_mesh_sets_display_list[352];
+extern GJS_MESHSET dry_lagoon_2p_scenery_33_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_33_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_33;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_34[57];
+extern Uint32 dry_lagoon_2p_scenery_34_vertex_arrays_colors_01[57];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_34[126];
+extern GJS_ARRAY dry_lagoon_2p_scenery_34_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_75[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_76[2];
+extern Uint8 dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list[224];
+extern Uint8 dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list_01[256];
+extern GJS_MESHSET dry_lagoon_2p_scenery_34_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_34_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_34;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_35[38];
+extern Uint32 dry_lagoon_2p_scenery_35_vertex_arrays_colors_01[38];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_35[48];
+extern GJS_ARRAY dry_lagoon_2p_scenery_35_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_77[10];
+extern Uint8 dry_lagoon_2p_scenery_35_transparent_mesh_sets_display_list[192];
+extern GJS_MESHSET dry_lagoon_2p_scenery_35_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_35_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_35;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_36[14];
+extern Uint32 dry_lagoon_2p_scenery_36_vertex_arrays_colors_01[14];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_36[14];
+extern GJS_ARRAY dry_lagoon_2p_scenery_36_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_78[10];
+extern Uint8 dry_lagoon_2p_scenery_36_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_36_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_36_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_36;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_37[11];
+extern Uint32 dry_lagoon_2p_scenery_37_vertex_arrays_colors_01[11];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_37[15];
+extern GJS_ARRAY dry_lagoon_2p_scenery_37_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_79[10];
+extern Uint8 dry_lagoon_2p_scenery_37_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_37_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_37_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_37;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_38[15];
+extern Uint32 dry_lagoon_2p_scenery_38_vertex_arrays_colors_01[15];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_38[22];
+extern GJS_ARRAY dry_lagoon_2p_scenery_38_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_80[10];
+extern Uint8 dry_lagoon_2p_scenery_38_transparent_mesh_sets_display_list[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_38_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_38_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_38;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_39[12];
+extern Uint32 dry_lagoon_2p_scenery_39_vertex_arrays_colors_01[12];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_39[12];
+extern GJS_ARRAY dry_lagoon_2p_scenery_39_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_81[10];
+extern Uint8 dry_lagoon_2p_scenery_39_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_39_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_39_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_39;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_40[60];
+extern Uint32 dry_lagoon_2p_scenery_40_vertex_arrays_colors_01[60];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_40[152];
+extern GJS_ARRAY dry_lagoon_2p_scenery_40_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_82[10];
+extern Uint8 dry_lagoon_2p_scenery_40_opaque_mesh_sets_display_list[544];
+extern GJS_MESHSET dry_lagoon_2p_scenery_40_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_model_01;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_40;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_41[62];
+extern Uint32 dry_lagoon_2p_scenery_41_vertex_arrays_colors_01[62];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_41[148];
+extern GJS_ARRAY dry_lagoon_2p_scenery_41_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_83[10];
+extern Uint8 dry_lagoon_2p_scenery_41_opaque_mesh_sets_display_list[544];
+extern GJS_MESHSET dry_lagoon_2p_scenery_41_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_41_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_41;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_42[49];
+extern Uint32 dry_lagoon_2p_scenery_42_vertex_arrays_colors_01[49];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_42[91];
+extern GJS_ARRAY dry_lagoon_2p_scenery_42_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_84[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_85[2];
+extern Uint8 dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list[128];
+extern Uint8 dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list_01[224];
+extern GJS_MESHSET dry_lagoon_2p_scenery_42_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_42_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_42;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_43[47];
+extern Uint32 dry_lagoon_2p_scenery_43_vertex_arrays_colors_01[47];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_43[90];
+extern GJS_ARRAY dry_lagoon_2p_scenery_43_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_86[10];
+extern Uint8 dry_lagoon_2p_scenery_43_opaque_mesh_sets_display_list[352];
+extern GJS_MESHSET dry_lagoon_2p_scenery_43_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_43_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_43;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_44[42];
+extern Uint32 dry_lagoon_2p_scenery_44_vertex_arrays_colors_01[42];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_44[68];
+extern GJS_ARRAY dry_lagoon_2p_scenery_44_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_87[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_88[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_89[1];
+extern Uint8 dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list[32];
+extern Uint8 dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_02[192];
+extern GJS_MESHSET dry_lagoon_2p_scenery_44_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_model_02;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_44;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_45[41];
+extern Uint32 dry_lagoon_2p_scenery_45_vertex_arrays_colors_01[41];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_45[80];
+extern GJS_ARRAY dry_lagoon_2p_scenery_45_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_90[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_91[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_92[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_93[1];
+extern Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list[32];
+extern Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_02[128];
+extern Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_03[128];
+extern GJS_MESHSET dry_lagoon_2p_scenery_45_opaque_mesh_sets[4];
+extern GJS_MODEL dry_lagoon_2p_scenery_45_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_45;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_46[41];
+extern Uint32 dry_lagoon_2p_scenery_46_vertex_arrays_colors_01[41];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_46[80];
+extern GJS_ARRAY dry_lagoon_2p_scenery_46_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_94[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_95[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_96[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_97[1];
+extern Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list[32];
+extern Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_02[128];
+extern Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_03[128];
+extern GJS_MESHSET dry_lagoon_2p_scenery_46_opaque_mesh_sets[4];
+extern GJS_MODEL dry_lagoon_2p_scenery_46_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_46;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_47[40];
+extern Uint32 dry_lagoon_2p_scenery_47_vertex_arrays_colors_01[40];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_47[70];
+extern GJS_ARRAY dry_lagoon_2p_scenery_47_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_98[10];
+extern Uint8 dry_lagoon_2p_scenery_47_opaque_mesh_sets_display_list[288];
+extern GJS_MESHSET dry_lagoon_2p_scenery_47_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_47_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_47;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_48[23];
+extern Uint32 dry_lagoon_2p_scenery_48_vertex_arrays_colors_01[23];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_48[41];
+extern GJS_ARRAY dry_lagoon_2p_scenery_48_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_99[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_100[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_101[1];
+extern Uint8 dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list[96];
+extern Uint8 dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_02[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_48_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_48_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_48;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_49[23];
+extern Uint32 dry_lagoon_2p_scenery_49_vertex_arrays_colors_01[23];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_49[41];
+extern GJS_ARRAY dry_lagoon_2p_scenery_49_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_102[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_103[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_104[1];
+extern Uint8 dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list[96];
+extern Uint8 dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_02[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_49_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_49_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_49;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_50[8];
+extern Uint32 dry_lagoon_2p_scenery_50_vertex_arrays_colors_01[8];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_50[10];
+extern GJS_ARRAY dry_lagoon_2p_scenery_50_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_105[10];
+extern Uint8 dry_lagoon_2p_scenery_50_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_50_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_50_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_50;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_51[12];
+extern Uint32 dry_lagoon_2p_scenery_51_vertex_arrays_colors_01[12];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_51[12];
+extern GJS_ARRAY dry_lagoon_2p_scenery_51_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_106[10];
+extern Uint8 dry_lagoon_2p_scenery_51_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_51_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_51_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_51;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_52[48];
+extern Uint32 dry_lagoon_2p_scenery_52_vertex_arrays_colors_01[48];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_52[80];
+extern GJS_ARRAY dry_lagoon_2p_scenery_52_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_107[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_108[1];
+extern Uint8 dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list[224];
+extern Uint8 dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list_01[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_52_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_52_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_52;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_53[14];
+extern Uint32 dry_lagoon_2p_scenery_53_vertex_arrays_colors_01[14];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_53[16];
+extern GJS_ARRAY dry_lagoon_2p_scenery_53_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_109[10];
+extern Uint8 dry_lagoon_2p_scenery_53_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_53_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_53_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_53;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_54[14];
+extern Uint32 dry_lagoon_2p_scenery_54_vertex_arrays_colors_01[14];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_54[14];
+extern GJS_ARRAY dry_lagoon_2p_scenery_54_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_110[10];
+extern Uint8 dry_lagoon_2p_scenery_54_transparent_mesh_sets_display_list[64];
+extern GJS_MESHSET dry_lagoon_2p_scenery_54_transparent_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_54_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_54;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_55[92];
+extern Uint32 dry_lagoon_2p_scenery_55_vertex_arrays_colors_01[92];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_55[150];
+extern GJS_ARRAY dry_lagoon_2p_scenery_55_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_111[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_112[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_113[1];
+extern Uint8 dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list[160];
+extern Uint8 dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_01[128];
+extern Uint8 dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_02[288];
+extern GJS_MESHSET dry_lagoon_2p_scenery_55_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_55_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_55;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_56[13];
+extern Uint32 dry_lagoon_2p_scenery_56_vertex_arrays_colors_01[13];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_56[26];
+extern GJS_ARRAY dry_lagoon_2p_scenery_56_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_114[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_115[1];
+extern Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_01[32];
+extern Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_02[32];
+extern Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_03[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_56_opaque_mesh_sets[4];
+extern GJS_MODEL dry_lagoon_2p_scenery_56_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_56;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_57[10];
+extern Uint32 dry_lagoon_2p_scenery_57_vertex_arrays_colors_01[10];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_57[16];
+extern GJS_ARRAY dry_lagoon_2p_scenery_57_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_116[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_117[1];
+extern Uint8 dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_57_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_57_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_57;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_58[5];
+extern Uint32 dry_lagoon_2p_scenery_58_vertex_arrays_colors_01[5];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_58[5];
+extern GJS_ARRAY dry_lagoon_2p_scenery_58_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_118[10];
+extern Uint8 dry_lagoon_2p_scenery_58_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_58_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_58_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_58;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_59[5];
+extern Uint32 dry_lagoon_2p_scenery_59_vertex_arrays_colors_01[5];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_59[5];
+extern GJS_ARRAY dry_lagoon_2p_scenery_59_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_119[10];
+extern Uint8 dry_lagoon_2p_scenery_59_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_59_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_59_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_59;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_60[10];
+extern Uint32 dry_lagoon_2p_scenery_60_vertex_arrays_colors_01[10];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_60[16];
+extern GJS_ARRAY dry_lagoon_2p_scenery_60_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_120[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_121[1];
+extern Uint8 dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_60_opaque_mesh_sets[2];
+extern GJS_MODEL dry_lagoon_2p_scenery_60_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_60;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_61[5];
+extern Uint32 dry_lagoon_2p_scenery_61_vertex_arrays_colors_01[5];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_61[5];
+extern GJS_ARRAY dry_lagoon_2p_scenery_61_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_122[10];
+extern Uint8 dry_lagoon_2p_scenery_61_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_61_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_61_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_61;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_62[5];
+extern Uint32 dry_lagoon_2p_scenery_62_vertex_arrays_colors_01[5];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_62[5];
+extern GJS_ARRAY dry_lagoon_2p_scenery_62_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_123[10];
+extern Uint8 dry_lagoon_2p_scenery_62_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_62_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_62_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_62;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_63[5];
+extern Uint32 dry_lagoon_2p_scenery_63_vertex_arrays_colors_01[5];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_63[5];
+extern GJS_ARRAY dry_lagoon_2p_scenery_63_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_124[10];
+extern Uint8 dry_lagoon_2p_scenery_63_opaque_mesh_sets_display_list[32];
+extern GJS_MESHSET dry_lagoon_2p_scenery_63_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_63_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_63;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_64[13];
+extern Uint32 dry_lagoon_2p_scenery_64_vertex_arrays_colors_01[13];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_64[22];
+extern GJS_ARRAY dry_lagoon_2p_scenery_64_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_125[10];
+extern Uint8 dry_lagoon_2p_scenery_64_opaque_mesh_sets_display_list[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_64_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_64_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_64;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_65[203];
+extern Uint32 dry_lagoon_2p_scenery_65_vertex_arrays_colors_01[203];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_65[292];
+extern GJS_ARRAY dry_lagoon_2p_scenery_65_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_126[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_127[1];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_128[2];
+extern Uint8 dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list[192];
+extern Uint8 dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_01[192];
+extern Uint8 dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_02[1216];
+extern GJS_MESHSET dry_lagoon_2p_scenery_65_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_65_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_65;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_66[95];
+extern Uint32 dry_lagoon_2p_scenery_66_vertex_arrays_colors_01[95];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_66[181];
+extern GJS_ARRAY dry_lagoon_2p_scenery_66_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_129[10];
+extern Uint8 dry_lagoon_2p_scenery_66_opaque_mesh_sets_display_list[640];
+extern GJS_MESHSET dry_lagoon_2p_scenery_66_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_66_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_66;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_67[12];
+extern Uint32 dry_lagoon_2p_scenery_67_vertex_arrays_colors_01[12];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_67[24];
+extern GJS_ARRAY dry_lagoon_2p_scenery_67_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_130[10];
+extern Uint8 dry_lagoon_2p_scenery_67_opaque_mesh_sets_display_list[96];
+extern GJS_MESHSET dry_lagoon_2p_scenery_67_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_67_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_67;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_68[12];
+extern Uint32 dry_lagoon_2p_scenery_68_vertex_arrays_colors_01[12];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_68[24];
+extern GJS_ARRAY dry_lagoon_2p_scenery_68_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_131[10];
+extern Uint8 dry_lagoon_2p_scenery_68_opaque_mesh_sets_display_list[128];
+extern GJS_MESHSET dry_lagoon_2p_scenery_68_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_68_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_68;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_69[38];
+extern Uint32 dry_lagoon_2p_scenery_69_vertex_arrays_colors_01[38];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_69[64];
+extern GJS_ARRAY dry_lagoon_2p_scenery_69_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_132[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_133[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_134[1];
+extern Uint8 dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_01[128];
+extern Uint8 dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_02[128];
+extern GJS_MESHSET dry_lagoon_2p_scenery_69_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_model_03;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_69;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_70[31];
+extern Uint32 dry_lagoon_2p_scenery_70_vertex_arrays_colors_01[31];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_70[48];
+extern GJS_ARRAY dry_lagoon_2p_scenery_70_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_135[10];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_136[2];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_137[1];
+extern Uint8 dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list[64];
+extern Uint8 dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_01[64];
+extern Uint8 dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_02[128];
+extern GJS_MESHSET dry_lagoon_2p_scenery_70_opaque_mesh_sets[3];
+extern GJS_MODEL dry_lagoon_2p_scenery_model_04;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_70;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_71[28];
+extern Uint32 dry_lagoon_2p_scenery_71_vertex_arrays_colors_01[28];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_71[50];
+extern GJS_ARRAY dry_lagoon_2p_scenery_71_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_138[10];
+extern Uint8 dry_lagoon_2p_scenery_71_opaque_mesh_sets_display_list[192];
+extern GJS_MESHSET dry_lagoon_2p_scenery_71_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_71_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_71;
+extern NJS_POINT3 dry_lagoon_2p_scenery_positions_72[29];
+extern Uint32 dry_lagoon_2p_scenery_72_vertex_arrays_colors_01[29];
+extern NJS_TEX dry_lagoon_2p_scenery_uvs_72[53];
+extern GJS_ARRAY dry_lagoon_2p_scenery_72_vertex_arrays[4];
+extern GJS_MATERIAL dry_lagoon_2p_scenery_materials_139[10];
+extern Uint8 dry_lagoon_2p_scenery_72_opaque_mesh_sets_display_list[192];
+extern GJS_MESHSET dry_lagoon_2p_scenery_72_opaque_mesh_sets[1];
+extern GJS_MODEL dry_lagoon_2p_scenery_72_model;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_72;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_73_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_73_model_mesh_sets_polygon_indices[16];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_73_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_73_positions[12];
+extern NJS_MODEL dry_lagoon_2p_scenery_73_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_73;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_74_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_74_model_mesh_sets_polygon_indices[18];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_74_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_74_positions[9];
+extern NJS_MODEL dry_lagoon_2p_scenery_74_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_74;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_75_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_75_model_mesh_sets_polygon_indices[36];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_75_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_75_positions[16];
+extern NJS_MODEL dry_lagoon_2p_scenery_75_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_75;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_76_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_76_model_mesh_sets_polygon_indices[270];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_76_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_76_positions[124];
+extern NJS_MODEL dry_lagoon_2p_scenery_76_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_76;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_77_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_77_model_mesh_sets_polygon_indices[24];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_77_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_77_positions[20];
+extern NJS_MODEL dry_lagoon_2p_scenery_77_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_77;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_78_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_78_model_mesh_sets_polygon_indices[12];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_78_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_78_positions[7];
+extern NJS_MODEL dry_lagoon_2p_scenery_78_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_78;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_79_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_79_model_mesh_sets_polygon_indices[26];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_79_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_79_positions[20];
+extern NJS_MODEL dry_lagoon_2p_scenery_79_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_79;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_80_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_80_model_mesh_sets_polygon_indices[26];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_80_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_80_positions[20];
+extern NJS_MODEL dry_lagoon_2p_scenery_80_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_80;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_81_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_81_model_mesh_sets_polygon_indices[52];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_81_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_81_positions[40];
+extern NJS_MODEL dry_lagoon_2p_scenery_81_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_81;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_82_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_82_model_mesh_sets_polygon_indices[52];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_82_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_82_positions[40];
+extern NJS_MODEL dry_lagoon_2p_scenery_82_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_82;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_83_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_83_model_mesh_sets_polygon_indices[52];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_83_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_83_positions[40];
+extern NJS_MODEL dry_lagoon_2p_scenery_83_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_83;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_84_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_84_model_mesh_sets_polygon_indices[52];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_84_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_84_positions[40];
+extern NJS_MODEL dry_lagoon_2p_scenery_84_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_84;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_85_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_85_model_mesh_sets_polygon_indices[52];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_85_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_85_positions[40];
+extern NJS_MODEL dry_lagoon_2p_scenery_85_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_85;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_86_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_86_model_mesh_sets_polygon_indices[62];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_86_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_86_positions[24];
+extern NJS_MODEL dry_lagoon_2p_scenery_86_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_86;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_87_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_87_model_mesh_sets_polygon_indices[38];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_87_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_87_positions[18];
+extern NJS_MODEL dry_lagoon_2p_scenery_87_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_87;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_88_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_model_05_mesh_sets_polygon_indices[28];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_model_05_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_88_positions[12];
+extern NJS_MODEL dry_lagoon_2p_scenery_model_05;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_88;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_89_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_89_model_mesh_sets_polygon_indices[28];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_89_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_89_positions[12];
+extern NJS_MODEL dry_lagoon_2p_scenery_89_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_89;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_90_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_90_model_mesh_sets_polygon_indices[28];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_90_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_90_positions[12];
+extern NJS_MODEL dry_lagoon_2p_scenery_90_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_90;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_91_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_91_model_mesh_sets_polygon_indices[58];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_91_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_91_positions[22];
+extern NJS_MODEL dry_lagoon_2p_scenery_91_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_91;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_92_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_92_model_mesh_sets_polygon_indices[6];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_92_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_92_positions[4];
+extern NJS_MODEL dry_lagoon_2p_scenery_92_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_92;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_93_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_93_model_mesh_sets_polygon_indices[116];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_93_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_93_positions[46];
+extern NJS_MODEL dry_lagoon_2p_scenery_93_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_93;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_94_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_94_model_mesh_sets_polygon_indices[42];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_94_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_94_positions[26];
+extern NJS_MODEL dry_lagoon_2p_scenery_94_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_94;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_95_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_95_model_mesh_sets_polygon_indices[48];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_95_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_95_positions[30];
+extern NJS_MODEL dry_lagoon_2p_scenery_95_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_95;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_96_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_96_model_mesh_sets_polygon_indices[46];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_96_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_96_positions[26];
+extern NJS_MODEL dry_lagoon_2p_scenery_96_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_96;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_97_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_97_model_mesh_sets_polygon_indices[48];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_97_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_97_positions[24];
+extern NJS_MODEL dry_lagoon_2p_scenery_97_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_97;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_98_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_98_model_mesh_sets_polygon_indices[48];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_98_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_98_positions[24];
+extern NJS_MODEL dry_lagoon_2p_scenery_98_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_98;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_99_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_99_model_mesh_sets_polygon_indices[30];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_99_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_99_positions[16];
+extern NJS_MODEL dry_lagoon_2p_scenery_99_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_99;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_100_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_100_model_mesh_sets_polygon_indices[48];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_100_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_100_positions[24];
+extern NJS_MODEL dry_lagoon_2p_scenery_100_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_100;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_101_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_101_model_mesh_sets_polygon_indices[134];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_101_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_101_positions[58];
+extern NJS_MODEL dry_lagoon_2p_scenery_101_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_101;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_102_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_102_model_mesh_sets_polygon_indices[118];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_102_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_102_positions[52];
+extern NJS_MODEL dry_lagoon_2p_scenery_102_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_102;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_103_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_103_model_mesh_sets_polygon_indices[30];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_103_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_103_positions[24];
+extern NJS_MODEL dry_lagoon_2p_scenery_103_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_103;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_104_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_104_model_mesh_sets_polygon_indices[16];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_104_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_104_positions[12];
+extern NJS_MODEL dry_lagoon_2p_scenery_104_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_104;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_105_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_105_model_mesh_sets_polygon_indices[104];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_105_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_105_positions[42];
+extern NJS_MODEL dry_lagoon_2p_scenery_105_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_105;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_106_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_106_model_mesh_sets_polygon_indices[98];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_106_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_106_positions[42];
+extern NJS_MODEL dry_lagoon_2p_scenery_106_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_106;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_107_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_107_model_mesh_sets_polygon_indices[98];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_107_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_107_positions[42];
+extern NJS_MODEL dry_lagoon_2p_scenery_107_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_107;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_108_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_108_model_mesh_sets_polygon_indices[220];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_108_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_108_positions[93];
+extern NJS_MODEL dry_lagoon_2p_scenery_108_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_108;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_109_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_109_model_mesh_sets_polygon_indices[54];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_109_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_109_positions[23];
+extern NJS_MODEL dry_lagoon_2p_scenery_109_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_109;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_110_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_110_model_mesh_sets_polygon_indices[54];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_110_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_110_positions[25];
+extern NJS_MODEL dry_lagoon_2p_scenery_110_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_110;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_111_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_111_model_mesh_sets_polygon_indices[44];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_111_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_111_positions[20];
+extern NJS_MODEL dry_lagoon_2p_scenery_111_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_111;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_112_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_112_model_mesh_sets_polygon_indices[40];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_112_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_112_positions[20];
+extern NJS_MODEL dry_lagoon_2p_scenery_112_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_112;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_113_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_113_model_mesh_sets_polygon_indices[50];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_113_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_113_positions[26];
+extern NJS_MODEL dry_lagoon_2p_scenery_113_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_113;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_114_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_114_model_mesh_sets_polygon_indices[76];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_114_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_114_positions[31];
+extern NJS_MODEL dry_lagoon_2p_scenery_114_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_114;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_115_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_115_model_mesh_sets_polygon_indices[36];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_115_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_115_positions[16];
+extern NJS_MODEL dry_lagoon_2p_scenery_115_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_115;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_116_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_116_model_mesh_sets_polygon_indices[102];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_116_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_116_positions[49];
+extern NJS_MODEL dry_lagoon_2p_scenery_116_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_116;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_117_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_117_model_mesh_sets_polygon_indices[30];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_117_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_117_positions[18];
+extern NJS_MODEL dry_lagoon_2p_scenery_117_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_117;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_118_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_118_model_mesh_sets_polygon_indices[30];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_118_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_118_positions[18];
+extern NJS_MODEL dry_lagoon_2p_scenery_118_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_118;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_119_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_119_model_mesh_sets_polygon_indices[30];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_119_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_119_positions[18];
+extern NJS_MODEL dry_lagoon_2p_scenery_119_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_119;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_120_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_120_model_mesh_sets_polygon_indices[30];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_120_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_120_positions[18];
+extern NJS_MODEL dry_lagoon_2p_scenery_120_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_120;
+extern NJS_MATERIAL dry_lagoon_2p_scenery_121_materials[1];
+extern Sint16 dry_lagoon_2p_scenery_121_model_mesh_sets_polygon_indices[42];
+extern NJS_MESHSET_GC24 dry_lagoon_2p_scenery_121_model_mesh_sets[1];
+extern NJS_POINT3 dry_lagoon_2p_scenery_121_positions[20];
+extern NJS_MODEL dry_lagoon_2p_scenery_121_model;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_121;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_122;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_123;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_124;
+extern GJS_OBJECT dry_lagoon_2p_scenery_object_125;
+extern NJS_OBJECT dry_lagoon_2p_scenery_object_126;
+extern OBJ_LANDENTRY dry_lagoon_2p_scenery_land_entries[126];
+extern char dry_lagoon_2p_landtx46_name[9];
+extern OBJ_LANDTABLE dry_lagoon_2p_scenery_land_table;
+
+char dry_lagoon_2p_dz_balconymoji_tile_name[20] __attribute__((aligned(4))) = "dz_balconymoji_tile";
+
+char dry_lagoon_2p_dz_dl_palmetto128_name[18] __attribute__((aligned(4))) = "dz_dl_palmetto128";
+
+char dry_lagoon_2p_dz_dl_palmettotree128_name[22] __attribute__((aligned(4))) = "dz_dl_palmettotree128";
+
+char dry_lagoon_2p_dz_iron_box_name[12] __attribute__((aligned(4))) = "dz_iron_box";
+
+char dry_lagoon_2p_dz_iron_box2_name[13] __attribute__((aligned(4))) = "dz_iron_box2";
+
+char dry_lagoon_2p_dz_iron_boxeye_name[15] __attribute__((aligned(4))) = "dz_iron_boxeye";
+
+char dry_lagoon_2p_dz_pharaoh_wall_name[16] __attribute__((aligned(4))) = "dz_pharaoh_wall";
+
+char dry_lagoon_2p_dz_pharaohmanface_name[18] __attribute__((aligned(4))) = "dz_pharaohmanface";
+
+char dry_lagoon_2p_dz_pharaohsit_name[14] __attribute__((aligned(4))) = "dz_pharaohsit";
+
+char dry_lagoon_2p_dz_swallpaint_name[14] __attribute__((aligned(4))) = "dz_swallpaint";
+
+char dry_lagoon_2p_kd_dl_dai1_name[11] __attribute__((aligned(4))) = "kd_dl_dai1";
+
+char dry_lagoon_2p_kd_dl_gc001_name[12] __attribute__((aligned(4))) = "kd_dl_gc001";
+
+char dry_lagoon_2p_kd_dl_gc002_name[12] __attribute__((aligned(4))) = "kd_dl_gc002";
+
+char dry_lagoon_2p_kd_dl_gc203_name[12] __attribute__((aligned(4))) = "kd_dl_gc203";
+
+char dry_lagoon_2p_kd_dl_gc204_name[12] __attribute__((aligned(4))) = "kd_dl_gc204";
+
+char dry_lagoon_2p_kd_dl_hasira1_vq_name[17] __attribute__((aligned(4))) = "kd_dl_hasira1_vq";
+
+char dry_lagoon_2p_kd_dl_hasira2_vq_name[17] __attribute__((aligned(4))) = "kd_dl_hasira2_vq";
+
+char dry_lagoon_2p_kd_dl_hasira3_vq_name[17] __attribute__((aligned(4))) = "kd_dl_hasira3_vq";
+
+char dry_lagoon_2p_kd_dl_hasira4_vq_name[17] __attribute__((aligned(4))) = "kd_dl_hasira4_vq";
+
+char dry_lagoon_2p_kd_dl_ido2_vq_name[14] __attribute__((aligned(4))) = "kd_dl_ido2_vq";
+
+char dry_lagoon_2p_kd_dl_ido4_vq_name[14] __attribute__((aligned(4))) = "kd_dl_ido4_vq";
+
+char dry_lagoon_2p_kd_dl_kabe1_name[12] __attribute__((aligned(4))) = "kd_dl_kabe1";
+
+char dry_lagoon_2p_kd_dl_kabe3_vq_name[15] __attribute__((aligned(4))) = "kd_dl_kabe3_vq";
+
+char dry_lagoon_2p_kd_dl_kabe4_vq_name[15] __attribute__((aligned(4))) = "kd_dl_kabe4_vq";
+
+char dry_lagoon_2p_kd_dl_kabe5_vq_name[15] __attribute__((aligned(4))) = "kd_dl_kabe5_vq";
+
+char dry_lagoon_2p_kd_dl_kabe6_vq_name[15] __attribute__((aligned(4))) = "kd_dl_kabe6_vq";
+
+char dry_lagoon_2p_kd_dl_kusa1_name[12] __attribute__((aligned(4))) = "kd_dl_kusa1";
+
+char dry_lagoon_2p_kd_dl_kusa2_name[12] __attribute__((aligned(4))) = "kd_dl_kusa2";
+
+char dry_lagoon_2p_kd_dl_sekihi1_name[14] __attribute__((aligned(4))) = "kd_dl_sekihi1";
+
+char dry_lagoon_2p_kd_dl_sekihi2_vq_name[17] __attribute__((aligned(4))) = "kd_dl_sekihi2_vq";
+
+char dry_lagoon_2p_kd_dl_sekihi3_name[14] __attribute__((aligned(4))) = "kd_dl_sekihi3";
+
+char dry_lagoon_2p_kd_dl_yuka1_vq_name[15] __attribute__((aligned(4))) = "kd_dl_yuka1_vq";
+
+char dry_lagoon_2p_kd_nde_hasira3_vq_name[18] __attribute__((aligned(4))) = "kd_nde_hasira3_vq";
+
+char dry_lagoon_2p_dz_dl_palmetto_leaf128_name[23] __attribute__((aligned(4))) = "dz_dl_palmetto_leaf128";
+
+NJS_TEXNAME dry_lagoon_2p_scenery_texture_names[34] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_texture_names.inc"
+    { dry_lagoon_2p_scenery_texture_names_fields_0(dry_lagoon_2p_dz_balconymoji_tile_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_1(dry_lagoon_2p_dz_dl_palmetto128_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_2(dry_lagoon_2p_dz_dl_palmettotree128_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_3(dry_lagoon_2p_dz_iron_box_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_4(dry_lagoon_2p_dz_iron_box2_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_5(dry_lagoon_2p_dz_iron_boxeye_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_6(dry_lagoon_2p_dz_pharaoh_wall_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_7(dry_lagoon_2p_dz_pharaohmanface_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_8(dry_lagoon_2p_dz_pharaohsit_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_9(dry_lagoon_2p_dz_swallpaint_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_10(dry_lagoon_2p_kd_dl_dai1_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_11(dry_lagoon_2p_kd_dl_gc001_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_12(dry_lagoon_2p_kd_dl_gc002_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_13(dry_lagoon_2p_kd_dl_gc203_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_14(dry_lagoon_2p_kd_dl_gc204_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_15(dry_lagoon_2p_kd_dl_hasira1_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_16(dry_lagoon_2p_kd_dl_hasira2_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_17(dry_lagoon_2p_kd_dl_hasira3_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_18(dry_lagoon_2p_kd_dl_hasira4_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_19(dry_lagoon_2p_kd_dl_ido2_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_20(dry_lagoon_2p_kd_dl_ido4_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_21(dry_lagoon_2p_kd_dl_kabe1_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_22(dry_lagoon_2p_kd_dl_kabe3_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_23(dry_lagoon_2p_kd_dl_kabe4_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_24(dry_lagoon_2p_kd_dl_kabe5_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_25(dry_lagoon_2p_kd_dl_kabe6_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_26(dry_lagoon_2p_kd_dl_kusa1_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_27(dry_lagoon_2p_kd_dl_kusa2_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_28(dry_lagoon_2p_kd_dl_sekihi1_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_29(dry_lagoon_2p_kd_dl_sekihi2_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_30(dry_lagoon_2p_kd_dl_sekihi3_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_31(dry_lagoon_2p_kd_dl_yuka1_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_32(dry_lagoon_2p_kd_nde_hasira3_vq_name) },
+    { dry_lagoon_2p_scenery_texture_names_fields_33(dry_lagoon_2p_dz_dl_palmetto_leaf128_name) },
+};
+
+NJS_TEXLIST dry_lagoon_2p_scenery_texture_list = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_texture_list.inc"
+    dry_lagoon_2p_scenery_texture_list_fields_0(dry_lagoon_2p_scenery_texture_names)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_01[8] = {
+ASSET_dry_lagoon_2p_scenery_positions_01
+};
+
+Uint32 dry_lagoon_2p_scenery_01_vertex_arrays_colors_01[8] = {
+ASSET_dry_lagoon_2p_scenery_01_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_01[12] = {
+ASSET_dry_lagoon_2p_scenery_uvs_01
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_01_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_01_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_01_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_01) },
+    { dry_lagoon_2p_scenery_01_vertex_arrays_fields_1(dry_lagoon_2p_scenery_01_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_01_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_01) },
+    { dry_lagoon_2p_scenery_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_01[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_01
+};
+
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+Uint8 dry_lagoon_2p_scenery_01_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_01_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_01_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_01_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_01_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_01, dry_lagoon_2p_scenery_01_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_01_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_01_model.inc"
+    dry_lagoon_2p_scenery_01_model_fields_0(dry_lagoon_2p_scenery_01_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_01_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_01 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_01.inc"
+    dry_lagoon_2p_scenery_object_01_fields_0(&dry_lagoon_2p_scenery_01_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_02[6] = {
+ASSET_dry_lagoon_2p_scenery_positions_02
+};
+
+Uint32 dry_lagoon_2p_scenery_02_vertex_arrays_colors_01[6] = {
+ASSET_dry_lagoon_2p_scenery_02_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_02[8] = {
+ASSET_dry_lagoon_2p_scenery_uvs_02
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_02_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_02_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_02_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_02) },
+    { dry_lagoon_2p_scenery_02_vertex_arrays_fields_1(dry_lagoon_2p_scenery_02_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_02_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_02) },
+    { dry_lagoon_2p_scenery_02_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_02[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_02
+};
+
+Uint8 dry_lagoon_2p_scenery_02_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_02_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_02_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_02_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_02_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_02, dry_lagoon_2p_scenery_02_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_02_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_02_model.inc"
+    dry_lagoon_2p_scenery_02_model_fields_0(dry_lagoon_2p_scenery_02_vertex_arrays, NULL, dry_lagoon_2p_scenery_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_02 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_02.inc"
+    dry_lagoon_2p_scenery_object_02_fields_0(&dry_lagoon_2p_scenery_02_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_03[62] = {
+ASSET_dry_lagoon_2p_scenery_positions_03
+};
+
+Uint32 dry_lagoon_2p_scenery_03_vertex_arrays_colors_01[62] = {
+ASSET_dry_lagoon_2p_scenery_03_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_03[106] = {
+ASSET_dry_lagoon_2p_scenery_uvs_03
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_03_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_03_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_03_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_03) },
+    { dry_lagoon_2p_scenery_03_vertex_arrays_fields_1(dry_lagoon_2p_scenery_03_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_03_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_03) },
+    { dry_lagoon_2p_scenery_03_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_03[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_03
+};
+
+Uint8 dry_lagoon_2p_scenery_03_opaque_mesh_sets_display_list[384] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_03_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_03_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_03_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_03_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_03, dry_lagoon_2p_scenery_03_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_03_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_03_model.inc"
+    dry_lagoon_2p_scenery_03_model_fields_0(dry_lagoon_2p_scenery_03_vertex_arrays, NULL, dry_lagoon_2p_scenery_03_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_03 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_03.inc"
+    dry_lagoon_2p_scenery_object_03_fields_0(&dry_lagoon_2p_scenery_03_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_04[10] = {
+ASSET_dry_lagoon_2p_scenery_positions_04
+};
+
+Uint32 dry_lagoon_2p_scenery_04_vertex_arrays_colors_01[10] = {
+ASSET_dry_lagoon_2p_scenery_04_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_04[16] = {
+ASSET_dry_lagoon_2p_scenery_uvs_04
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_04_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_04_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_04_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_04) },
+    { dry_lagoon_2p_scenery_04_vertex_arrays_fields_1(dry_lagoon_2p_scenery_04_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_04_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_04) },
+    { dry_lagoon_2p_scenery_04_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_04[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_04
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_05[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_05
+};
+
+Uint8 dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_04_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_04_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_04_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_04, dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_04_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_05, dry_lagoon_2p_scenery_04_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_04_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_04_model.inc"
+    dry_lagoon_2p_scenery_04_model_fields_0(dry_lagoon_2p_scenery_04_vertex_arrays, NULL, dry_lagoon_2p_scenery_04_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_04 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_04.inc"
+    dry_lagoon_2p_scenery_object_04_fields_0(&dry_lagoon_2p_scenery_04_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_05[56] = {
+ASSET_dry_lagoon_2p_scenery_positions_05
+};
+
+Uint32 dry_lagoon_2p_scenery_05_vertex_arrays_colors_01[56] = {
+ASSET_dry_lagoon_2p_scenery_05_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_05[130] = {
+ASSET_dry_lagoon_2p_scenery_uvs_05
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_05_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_05_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_05_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_05) },
+    { dry_lagoon_2p_scenery_05_vertex_arrays_fields_1(dry_lagoon_2p_scenery_05_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_05_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_05) },
+    { dry_lagoon_2p_scenery_05_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_06[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_06
+};
+
+Uint8 dry_lagoon_2p_scenery_05_opaque_mesh_sets_display_list[448] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_05_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_05_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_05_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_05_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_06, dry_lagoon_2p_scenery_05_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_05_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_05_model.inc"
+    dry_lagoon_2p_scenery_05_model_fields_0(dry_lagoon_2p_scenery_05_vertex_arrays, NULL, dry_lagoon_2p_scenery_05_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_05 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_05.inc"
+    dry_lagoon_2p_scenery_object_05_fields_0(&dry_lagoon_2p_scenery_05_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_06[36] = {
+ASSET_dry_lagoon_2p_scenery_positions_06
+};
+
+Uint32 dry_lagoon_2p_scenery_06_vertex_arrays_colors_01[36] = {
+ASSET_dry_lagoon_2p_scenery_06_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_06[56] = {
+ASSET_dry_lagoon_2p_scenery_uvs_06
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_06_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_06_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_06_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_06) },
+    { dry_lagoon_2p_scenery_06_vertex_arrays_fields_1(dry_lagoon_2p_scenery_06_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_06_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_06) },
+    { dry_lagoon_2p_scenery_06_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_07[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_07
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_08[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_08
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_09[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_09
+};
+
+Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_03[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_03
+};
+
+Uint8 dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_04
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_06_opaque_mesh_sets[5] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_06_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_06_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_07, dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_06_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_08, dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_06_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_09, dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_06_opaque_mesh_sets_fields_3(NULL, dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_03) },
+    { dry_lagoon_2p_scenery_06_opaque_mesh_sets_fields_4(NULL, dry_lagoon_2p_scenery_06_opaque_mesh_sets_display_list_04) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_06_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_06_model.inc"
+    dry_lagoon_2p_scenery_06_model_fields_0(dry_lagoon_2p_scenery_06_vertex_arrays, NULL, dry_lagoon_2p_scenery_06_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_06 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_06.inc"
+    dry_lagoon_2p_scenery_object_06_fields_0(&dry_lagoon_2p_scenery_06_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_07[8] = {
+ASSET_dry_lagoon_2p_scenery_positions_07
+};
+
+Uint32 dry_lagoon_2p_scenery_07_vertex_arrays_colors_01[8] = {
+ASSET_dry_lagoon_2p_scenery_07_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_07[10] = {
+ASSET_dry_lagoon_2p_scenery_uvs_07
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_07_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_07_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_07_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_07) },
+    { dry_lagoon_2p_scenery_07_vertex_arrays_fields_1(dry_lagoon_2p_scenery_07_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_07_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_07) },
+    { dry_lagoon_2p_scenery_07_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_10[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_10
+};
+
+Uint8 dry_lagoon_2p_scenery_07_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_07_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_07_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_07_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_07_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_10, dry_lagoon_2p_scenery_07_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_07_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_07_model.inc"
+    dry_lagoon_2p_scenery_07_model_fields_0(dry_lagoon_2p_scenery_07_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_07_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_07 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_07.inc"
+    dry_lagoon_2p_scenery_object_07_fields_0(&dry_lagoon_2p_scenery_07_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_08[31] = {
+ASSET_dry_lagoon_2p_scenery_positions_08
+};
+
+Uint32 dry_lagoon_2p_scenery_08_vertex_arrays_colors_01[31] = {
+ASSET_dry_lagoon_2p_scenery_08_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_08[46] = {
+ASSET_dry_lagoon_2p_scenery_uvs_08
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_08_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_08_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_08_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_08) },
+    { dry_lagoon_2p_scenery_08_vertex_arrays_fields_1(dry_lagoon_2p_scenery_08_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_08_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_08) },
+    { dry_lagoon_2p_scenery_08_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_11[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_11
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_12[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_12
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_13[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_13
+};
+
+Uint8 dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_08_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_08_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_08_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_11, dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_08_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_12, dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_08_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_13, dry_lagoon_2p_scenery_08_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_08_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_08_model.inc"
+    dry_lagoon_2p_scenery_08_model_fields_0(dry_lagoon_2p_scenery_08_vertex_arrays, NULL, dry_lagoon_2p_scenery_08_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_08 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_08.inc"
+    dry_lagoon_2p_scenery_object_08_fields_0(&dry_lagoon_2p_scenery_08_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_09[33] = {
+ASSET_dry_lagoon_2p_scenery_positions_09
+};
+
+Uint32 dry_lagoon_2p_scenery_09_vertex_arrays_colors_01[33] = {
+ASSET_dry_lagoon_2p_scenery_09_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_09[70] = {
+ASSET_dry_lagoon_2p_scenery_uvs_09
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_09_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_09_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_09_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_09) },
+    { dry_lagoon_2p_scenery_09_vertex_arrays_fields_1(dry_lagoon_2p_scenery_09_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_09_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_09) },
+    { dry_lagoon_2p_scenery_09_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_14[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_14
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_15[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_15
+};
+
+Uint8 dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list[160] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_09_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_09_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_09_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_14, dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_09_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_15, dry_lagoon_2p_scenery_09_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_09_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_09_model.inc"
+    dry_lagoon_2p_scenery_09_model_fields_0(dry_lagoon_2p_scenery_09_vertex_arrays, NULL, dry_lagoon_2p_scenery_09_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_09 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_09.inc"
+    dry_lagoon_2p_scenery_object_09_fields_0(&dry_lagoon_2p_scenery_09_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_10[53] = {
+ASSET_dry_lagoon_2p_scenery_positions_10
+};
+
+Uint32 dry_lagoon_2p_scenery_10_vertex_arrays_colors_01[53] = {
+ASSET_dry_lagoon_2p_scenery_10_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_10[101] = {
+ASSET_dry_lagoon_2p_scenery_uvs_10
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_10_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_10_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_10_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_10) },
+    { dry_lagoon_2p_scenery_10_vertex_arrays_fields_1(dry_lagoon_2p_scenery_10_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_10_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_10) },
+    { dry_lagoon_2p_scenery_10_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_16[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_16
+};
+
+Uint8 dry_lagoon_2p_scenery_10_opaque_mesh_sets_display_list[384] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_10_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_10_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_10_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_10_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_16, dry_lagoon_2p_scenery_10_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_10_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_10_model.inc"
+    dry_lagoon_2p_scenery_10_model_fields_0(dry_lagoon_2p_scenery_10_vertex_arrays, NULL, dry_lagoon_2p_scenery_10_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_10 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_10.inc"
+    dry_lagoon_2p_scenery_object_10_fields_0(&dry_lagoon_2p_scenery_10_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_11[25] = {
+ASSET_dry_lagoon_2p_scenery_positions_11
+};
+
+Uint32 dry_lagoon_2p_scenery_11_vertex_arrays_colors_01[25] = {
+ASSET_dry_lagoon_2p_scenery_11_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_11[39] = {
+ASSET_dry_lagoon_2p_scenery_uvs_11
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_11_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_11_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_11_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_11) },
+    { dry_lagoon_2p_scenery_11_vertex_arrays_fields_1(dry_lagoon_2p_scenery_11_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_11_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_11) },
+    { dry_lagoon_2p_scenery_11_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_17[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_17
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_18[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_18
+};
+
+Uint8 dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_11_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_11_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_11_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_17, dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_11_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_18, dry_lagoon_2p_scenery_11_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_11_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_11_model.inc"
+    dry_lagoon_2p_scenery_11_model_fields_0(dry_lagoon_2p_scenery_11_vertex_arrays, NULL, dry_lagoon_2p_scenery_11_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_11 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_11.inc"
+    dry_lagoon_2p_scenery_object_11_fields_0(&dry_lagoon_2p_scenery_11_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_12[13] = {
+ASSET_dry_lagoon_2p_scenery_positions_12
+};
+
+Uint32 dry_lagoon_2p_scenery_12_vertex_arrays_colors_01[13] = {
+ASSET_dry_lagoon_2p_scenery_12_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_12[20] = {
+ASSET_dry_lagoon_2p_scenery_uvs_12
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_12_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_12_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_12_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_12) },
+    { dry_lagoon_2p_scenery_12_vertex_arrays_fields_1(dry_lagoon_2p_scenery_12_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_12_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_12) },
+    { dry_lagoon_2p_scenery_12_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_19[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_19
+};
+
+Uint8 dry_lagoon_2p_scenery_12_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_12_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_12_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_12_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_12_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_19, dry_lagoon_2p_scenery_12_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_12_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_12_model.inc"
+    dry_lagoon_2p_scenery_12_model_fields_0(dry_lagoon_2p_scenery_12_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_12_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_12 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_12.inc"
+    dry_lagoon_2p_scenery_object_12_fields_0(&dry_lagoon_2p_scenery_12_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_13[27] = {
+ASSET_dry_lagoon_2p_scenery_positions_13
+};
+
+Uint32 dry_lagoon_2p_scenery_13_vertex_arrays_colors_01[27] = {
+ASSET_dry_lagoon_2p_scenery_13_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_13[36] = {
+ASSET_dry_lagoon_2p_scenery_uvs_13
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_13_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_13_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_13_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_13) },
+    { dry_lagoon_2p_scenery_13_vertex_arrays_fields_1(dry_lagoon_2p_scenery_13_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_13_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_13) },
+    { dry_lagoon_2p_scenery_13_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_20[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_20
+};
+
+Uint8 dry_lagoon_2p_scenery_13_transparent_mesh_sets_display_list[160] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_13_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_13_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_13_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_13_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_20, dry_lagoon_2p_scenery_13_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_13_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_13_model.inc"
+    dry_lagoon_2p_scenery_13_model_fields_0(dry_lagoon_2p_scenery_13_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_13_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_13 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_13.inc"
+    dry_lagoon_2p_scenery_object_13_fields_0(&dry_lagoon_2p_scenery_13_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_14[14] = {
+ASSET_dry_lagoon_2p_scenery_positions_14
+};
+
+Uint32 dry_lagoon_2p_scenery_14_vertex_arrays_colors_01[14] = {
+ASSET_dry_lagoon_2p_scenery_14_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_14[16] = {
+ASSET_dry_lagoon_2p_scenery_uvs_14
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_14_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_14_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_14_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_14) },
+    { dry_lagoon_2p_scenery_14_vertex_arrays_fields_1(dry_lagoon_2p_scenery_14_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_14_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_14) },
+    { dry_lagoon_2p_scenery_14_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_21[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_21
+};
+
+Uint8 dry_lagoon_2p_scenery_14_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_14_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_14_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_14_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_14_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_21, dry_lagoon_2p_scenery_14_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_14_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_14_model.inc"
+    dry_lagoon_2p_scenery_14_model_fields_0(dry_lagoon_2p_scenery_14_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_14_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_14 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_14.inc"
+    dry_lagoon_2p_scenery_object_14_fields_0(&dry_lagoon_2p_scenery_14_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_15[21] = {
+ASSET_dry_lagoon_2p_scenery_positions_15
+};
+
+Uint32 dry_lagoon_2p_scenery_15_vertex_arrays_colors_01[21] = {
+ASSET_dry_lagoon_2p_scenery_15_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_15[22] = {
+ASSET_dry_lagoon_2p_scenery_uvs_15
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_15_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_15_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_15_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_15) },
+    { dry_lagoon_2p_scenery_15_vertex_arrays_fields_1(dry_lagoon_2p_scenery_15_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_15_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_15) },
+    { dry_lagoon_2p_scenery_15_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_22[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_22
+};
+
+Uint8 dry_lagoon_2p_scenery_15_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_15_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_15_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_15_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_15_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_22, dry_lagoon_2p_scenery_15_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_15_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_15_model.inc"
+    dry_lagoon_2p_scenery_15_model_fields_0(dry_lagoon_2p_scenery_15_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_15_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_15 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_15.inc"
+    dry_lagoon_2p_scenery_object_15_fields_0(&dry_lagoon_2p_scenery_15_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_16[15] = {
+ASSET_dry_lagoon_2p_scenery_positions_16
+};
+
+Uint32 dry_lagoon_2p_scenery_16_vertex_arrays_colors_01[15] = {
+ASSET_dry_lagoon_2p_scenery_16_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_16[22] = {
+ASSET_dry_lagoon_2p_scenery_uvs_16
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_16_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_16_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_16_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_16) },
+    { dry_lagoon_2p_scenery_16_vertex_arrays_fields_1(dry_lagoon_2p_scenery_16_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_16_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_16) },
+    { dry_lagoon_2p_scenery_16_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_23[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_23
+};
+
+Uint8 dry_lagoon_2p_scenery_16_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_16_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_16_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_16_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_16_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_23, dry_lagoon_2p_scenery_16_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_16_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_16_model.inc"
+    dry_lagoon_2p_scenery_16_model_fields_0(dry_lagoon_2p_scenery_16_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_16_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_16 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_16.inc"
+    dry_lagoon_2p_scenery_object_16_fields_0(&dry_lagoon_2p_scenery_16_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_17[20] = {
+ASSET_dry_lagoon_2p_scenery_positions_17
+};
+
+Uint32 dry_lagoon_2p_scenery_17_vertex_arrays_colors_01[20] = {
+ASSET_dry_lagoon_2p_scenery_17_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_17[28] = {
+ASSET_dry_lagoon_2p_scenery_uvs_17
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_17_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_17_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_17_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_17) },
+    { dry_lagoon_2p_scenery_17_vertex_arrays_fields_1(dry_lagoon_2p_scenery_17_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_17_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_17) },
+    { dry_lagoon_2p_scenery_17_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_24[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_24
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_25[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_25
+};
+
+Uint8 dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_17_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_17_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_17_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_24, dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_17_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_25, dry_lagoon_2p_scenery_17_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_17_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_17_model.inc"
+    dry_lagoon_2p_scenery_17_model_fields_0(dry_lagoon_2p_scenery_17_vertex_arrays, NULL, dry_lagoon_2p_scenery_17_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_17 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_17.inc"
+    dry_lagoon_2p_scenery_object_17_fields_0(&dry_lagoon_2p_scenery_17_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_18[20] = {
+ASSET_dry_lagoon_2p_scenery_positions_18
+};
+
+Uint32 dry_lagoon_2p_scenery_18_vertex_arrays_colors_01[20] = {
+ASSET_dry_lagoon_2p_scenery_18_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_18[28] = {
+ASSET_dry_lagoon_2p_scenery_uvs_18
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_18_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_18_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_18_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_18) },
+    { dry_lagoon_2p_scenery_18_vertex_arrays_fields_1(dry_lagoon_2p_scenery_18_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_18_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_18) },
+    { dry_lagoon_2p_scenery_18_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_26[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_26
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_27[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_27
+};
+
+Uint8 dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_18_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_18_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_18_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_26, dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_18_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_27, dry_lagoon_2p_scenery_18_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_18_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_18_model.inc"
+    dry_lagoon_2p_scenery_18_model_fields_0(dry_lagoon_2p_scenery_18_vertex_arrays, NULL, dry_lagoon_2p_scenery_18_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_18 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_18.inc"
+    dry_lagoon_2p_scenery_object_18_fields_0(&dry_lagoon_2p_scenery_18_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_19[16] = {
+ASSET_dry_lagoon_2p_scenery_positions_19
+};
+
+Uint32 dry_lagoon_2p_scenery_19_vertex_arrays_colors_01[16] = {
+ASSET_dry_lagoon_2p_scenery_19_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_19[18] = {
+ASSET_dry_lagoon_2p_scenery_uvs_19
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_19_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_19_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_19_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_19) },
+    { dry_lagoon_2p_scenery_19_vertex_arrays_fields_1(dry_lagoon_2p_scenery_19_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_19_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_19) },
+    { dry_lagoon_2p_scenery_19_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_28[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_28
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_29[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_29
+};
+
+Uint8 dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_19_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_19_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_19_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_28, dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_19_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_29, dry_lagoon_2p_scenery_19_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_19_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_19_model.inc"
+    dry_lagoon_2p_scenery_19_model_fields_0(dry_lagoon_2p_scenery_19_vertex_arrays, NULL, dry_lagoon_2p_scenery_19_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_19 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_19.inc"
+    dry_lagoon_2p_scenery_object_19_fields_0(&dry_lagoon_2p_scenery_19_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_20[36] = {
+ASSET_dry_lagoon_2p_scenery_positions_20
+};
+
+Uint32 dry_lagoon_2p_scenery_20_vertex_arrays_colors_01[36] = {
+ASSET_dry_lagoon_2p_scenery_20_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_20[50] = {
+ASSET_dry_lagoon_2p_scenery_uvs_20
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_20_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_20_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_20_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_20) },
+    { dry_lagoon_2p_scenery_20_vertex_arrays_fields_1(dry_lagoon_2p_scenery_20_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_20_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_20) },
+    { dry_lagoon_2p_scenery_20_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_30[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_30
+};
+
+Uint8 dry_lagoon_2p_scenery_20_transparent_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_20_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_20_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_20_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_20_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_30, dry_lagoon_2p_scenery_20_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_20_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_20_model.inc"
+    dry_lagoon_2p_scenery_20_model_fields_0(dry_lagoon_2p_scenery_20_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_20_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_20 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_20.inc"
+    dry_lagoon_2p_scenery_object_20_fields_0(&dry_lagoon_2p_scenery_20_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_21[26] = {
+ASSET_dry_lagoon_2p_scenery_positions_21
+};
+
+Uint32 dry_lagoon_2p_scenery_21_vertex_arrays_colors_01[26] = {
+ASSET_dry_lagoon_2p_scenery_21_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_21[44] = {
+ASSET_dry_lagoon_2p_scenery_uvs_21
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_21_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_21_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_21_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_21) },
+    { dry_lagoon_2p_scenery_21_vertex_arrays_fields_1(dry_lagoon_2p_scenery_21_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_21_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_21) },
+    { dry_lagoon_2p_scenery_21_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_31[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_31
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_32[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_32
+};
+
+Uint8 dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_21_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_21_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_21_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_31, dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_21_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_32, dry_lagoon_2p_scenery_21_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_21_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_21_model.inc"
+    dry_lagoon_2p_scenery_21_model_fields_0(dry_lagoon_2p_scenery_21_vertex_arrays, NULL, dry_lagoon_2p_scenery_21_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_21 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_21.inc"
+    dry_lagoon_2p_scenery_object_21_fields_0(&dry_lagoon_2p_scenery_21_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_22[37] = {
+ASSET_dry_lagoon_2p_scenery_positions_22
+};
+
+Uint32 dry_lagoon_2p_scenery_22_vertex_arrays_colors_01[37] = {
+ASSET_dry_lagoon_2p_scenery_22_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_22[47] = {
+ASSET_dry_lagoon_2p_scenery_uvs_22
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_22_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_22_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_22_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_22) },
+    { dry_lagoon_2p_scenery_22_vertex_arrays_fields_1(dry_lagoon_2p_scenery_22_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_22_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_22) },
+    { dry_lagoon_2p_scenery_22_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_33[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_33
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_34[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_34
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_35[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_35
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_36[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_36
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_37[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_37
+};
+
+Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_03
+};
+
+Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_04
+};
+
+Uint8 dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_05[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_05
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_22_opaque_mesh_sets[6] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_22_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_22_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_33, dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_22_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_34, dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_22_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_35, dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_22_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_36, dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_03) },
+    { dry_lagoon_2p_scenery_22_opaque_mesh_sets_fields_4(dry_lagoon_2p_scenery_materials_37, dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_04) },
+    { dry_lagoon_2p_scenery_22_opaque_mesh_sets_fields_5(NULL, dry_lagoon_2p_scenery_22_opaque_mesh_sets_display_list_05) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_22_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_22_model.inc"
+    dry_lagoon_2p_scenery_22_model_fields_0(dry_lagoon_2p_scenery_22_vertex_arrays, NULL, dry_lagoon_2p_scenery_22_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_22 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_22.inc"
+    dry_lagoon_2p_scenery_object_22_fields_0(&dry_lagoon_2p_scenery_22_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_23[12] = {
+ASSET_dry_lagoon_2p_scenery_positions_23
+};
+
+Uint32 dry_lagoon_2p_scenery_23_vertex_arrays_colors_01[12] = {
+ASSET_dry_lagoon_2p_scenery_23_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_23[16] = {
+ASSET_dry_lagoon_2p_scenery_uvs_23
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_23_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_23_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_23_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_23) },
+    { dry_lagoon_2p_scenery_23_vertex_arrays_fields_1(dry_lagoon_2p_scenery_23_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_23_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_23) },
+    { dry_lagoon_2p_scenery_23_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_38[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_38
+};
+
+Uint8 dry_lagoon_2p_scenery_23_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_23_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_23_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_23_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_23_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_38, dry_lagoon_2p_scenery_23_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_23_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_23_model.inc"
+    dry_lagoon_2p_scenery_23_model_fields_0(dry_lagoon_2p_scenery_23_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_23_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_23 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_23.inc"
+    dry_lagoon_2p_scenery_object_23_fields_0(&dry_lagoon_2p_scenery_23_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_24[28] = {
+ASSET_dry_lagoon_2p_scenery_positions_24
+};
+
+Uint32 dry_lagoon_2p_scenery_24_vertex_arrays_colors_01[28] = {
+ASSET_dry_lagoon_2p_scenery_24_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_24[44] = {
+ASSET_dry_lagoon_2p_scenery_uvs_24
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_24_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_24_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_24_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_24) },
+    { dry_lagoon_2p_scenery_24_vertex_arrays_fields_1(dry_lagoon_2p_scenery_24_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_24_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_24) },
+    { dry_lagoon_2p_scenery_24_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_39[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_39
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_40[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_40
+};
+
+Uint8 dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_24_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_24_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_24_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_39, dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_24_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_40, dry_lagoon_2p_scenery_24_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_24_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_24_model.inc"
+    dry_lagoon_2p_scenery_24_model_fields_0(dry_lagoon_2p_scenery_24_vertex_arrays, NULL, dry_lagoon_2p_scenery_24_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_24 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_24.inc"
+    dry_lagoon_2p_scenery_object_24_fields_0(&dry_lagoon_2p_scenery_24_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_25[38] = {
+ASSET_dry_lagoon_2p_scenery_positions_25
+};
+
+Uint32 dry_lagoon_2p_scenery_25_vertex_arrays_colors_01[38] = {
+ASSET_dry_lagoon_2p_scenery_25_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_25[51] = {
+ASSET_dry_lagoon_2p_scenery_uvs_25
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_25_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_25_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_25_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_25) },
+    { dry_lagoon_2p_scenery_25_vertex_arrays_fields_1(dry_lagoon_2p_scenery_25_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_25_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_25) },
+    { dry_lagoon_2p_scenery_25_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_41[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_41
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_42[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_42
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_43[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_43
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_44[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_44
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_45[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_45
+};
+
+Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_03
+};
+
+Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_04
+};
+
+Uint8 dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_05[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_05
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_25_opaque_mesh_sets[6] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_25_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_25_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_41, dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_25_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_42, dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_25_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_43, dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_25_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_44, dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_03) },
+    { dry_lagoon_2p_scenery_25_opaque_mesh_sets_fields_4(dry_lagoon_2p_scenery_materials_45, dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_04) },
+    { dry_lagoon_2p_scenery_25_opaque_mesh_sets_fields_5(NULL, dry_lagoon_2p_scenery_25_opaque_mesh_sets_display_list_05) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_25_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_25_model.inc"
+    dry_lagoon_2p_scenery_25_model_fields_0(dry_lagoon_2p_scenery_25_vertex_arrays, NULL, dry_lagoon_2p_scenery_25_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_25 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_25.inc"
+    dry_lagoon_2p_scenery_object_25_fields_0(&dry_lagoon_2p_scenery_25_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_26[24] = {
+ASSET_dry_lagoon_2p_scenery_positions_26
+};
+
+Uint32 dry_lagoon_2p_scenery_26_vertex_arrays_colors_01[24] = {
+ASSET_dry_lagoon_2p_scenery_26_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_26[44] = {
+ASSET_dry_lagoon_2p_scenery_uvs_26
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_26_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_26_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_26_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_26) },
+    { dry_lagoon_2p_scenery_26_vertex_arrays_fields_1(dry_lagoon_2p_scenery_26_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_26_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_26) },
+    { dry_lagoon_2p_scenery_26_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_46[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_46
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_47[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_47
+};
+
+Uint8 dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_26_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_26_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_26_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_46, dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_26_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_47, dry_lagoon_2p_scenery_26_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_26_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_26_model.inc"
+    dry_lagoon_2p_scenery_26_model_fields_0(dry_lagoon_2p_scenery_26_vertex_arrays, NULL, dry_lagoon_2p_scenery_26_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_26 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_26.inc"
+    dry_lagoon_2p_scenery_object_26_fields_0(&dry_lagoon_2p_scenery_26_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_27[36] = {
+ASSET_dry_lagoon_2p_scenery_positions_27
+};
+
+Uint32 dry_lagoon_2p_scenery_27_vertex_arrays_colors_01[36] = {
+ASSET_dry_lagoon_2p_scenery_27_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_27[51] = {
+ASSET_dry_lagoon_2p_scenery_uvs_27
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_27_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_27_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_27_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_27) },
+    { dry_lagoon_2p_scenery_27_vertex_arrays_fields_1(dry_lagoon_2p_scenery_27_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_27_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_27) },
+    { dry_lagoon_2p_scenery_27_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_48[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_48
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_49[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_49
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_50[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_50
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_51[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_51
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_52[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_52
+};
+
+Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_03
+};
+
+Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_04
+};
+
+Uint8 dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_05[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_05
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_27_opaque_mesh_sets[6] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_27_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_27_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_48, dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_27_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_49, dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_27_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_50, dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_27_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_51, dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_03) },
+    { dry_lagoon_2p_scenery_27_opaque_mesh_sets_fields_4(dry_lagoon_2p_scenery_materials_52, dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_04) },
+    { dry_lagoon_2p_scenery_27_opaque_mesh_sets_fields_5(NULL, dry_lagoon_2p_scenery_27_opaque_mesh_sets_display_list_05) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_27_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_27_model.inc"
+    dry_lagoon_2p_scenery_27_model_fields_0(dry_lagoon_2p_scenery_27_vertex_arrays, NULL, dry_lagoon_2p_scenery_27_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_27 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_27.inc"
+    dry_lagoon_2p_scenery_object_27_fields_0(&dry_lagoon_2p_scenery_27_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_28[37] = {
+ASSET_dry_lagoon_2p_scenery_positions_28
+};
+
+Uint32 dry_lagoon_2p_scenery_28_vertex_arrays_colors_01[37] = {
+ASSET_dry_lagoon_2p_scenery_28_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_28[47] = {
+ASSET_dry_lagoon_2p_scenery_uvs_28
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_28_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_28_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_28_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_28) },
+    { dry_lagoon_2p_scenery_28_vertex_arrays_fields_1(dry_lagoon_2p_scenery_28_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_28_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_28) },
+    { dry_lagoon_2p_scenery_28_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_53[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_53
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_54[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_54
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_55[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_55
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_56[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_56
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_57[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_57
+};
+
+Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_03
+};
+
+Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_04
+};
+
+Uint8 dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_05[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_05
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_28_opaque_mesh_sets[6] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_28_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_28_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_53, dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_28_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_54, dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_28_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_55, dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_28_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_56, dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_03) },
+    { dry_lagoon_2p_scenery_28_opaque_mesh_sets_fields_4(dry_lagoon_2p_scenery_materials_57, dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_04) },
+    { dry_lagoon_2p_scenery_28_opaque_mesh_sets_fields_5(NULL, dry_lagoon_2p_scenery_28_opaque_mesh_sets_display_list_05) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_28_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_28_model.inc"
+    dry_lagoon_2p_scenery_28_model_fields_0(dry_lagoon_2p_scenery_28_vertex_arrays, NULL, dry_lagoon_2p_scenery_28_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_28 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_28.inc"
+    dry_lagoon_2p_scenery_object_28_fields_0(&dry_lagoon_2p_scenery_28_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_29[26] = {
+ASSET_dry_lagoon_2p_scenery_positions_29
+};
+
+Uint32 dry_lagoon_2p_scenery_29_vertex_arrays_colors_01[26] = {
+ASSET_dry_lagoon_2p_scenery_29_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_29[42] = {
+ASSET_dry_lagoon_2p_scenery_uvs_29
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_29_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_29_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_29_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_29) },
+    { dry_lagoon_2p_scenery_29_vertex_arrays_fields_1(dry_lagoon_2p_scenery_29_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_29_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_29) },
+    { dry_lagoon_2p_scenery_29_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_58[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_58
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_59[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_59
+};
+
+Uint8 dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list[160] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_29_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_29_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_29_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_58, dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_29_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_59, dry_lagoon_2p_scenery_29_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_29_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_29_model.inc"
+    dry_lagoon_2p_scenery_29_model_fields_0(dry_lagoon_2p_scenery_29_vertex_arrays, NULL, dry_lagoon_2p_scenery_29_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_29 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_29.inc"
+    dry_lagoon_2p_scenery_object_29_fields_0(&dry_lagoon_2p_scenery_29_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_30[35] = {
+ASSET_dry_lagoon_2p_scenery_positions_30
+};
+
+Uint32 dry_lagoon_2p_scenery_30_vertex_arrays_colors_01[35] = {
+ASSET_dry_lagoon_2p_scenery_30_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_30[45] = {
+ASSET_dry_lagoon_2p_scenery_uvs_30
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_30_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_30_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_30_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_30) },
+    { dry_lagoon_2p_scenery_30_vertex_arrays_fields_1(dry_lagoon_2p_scenery_30_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_30_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_30) },
+    { dry_lagoon_2p_scenery_30_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_60[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_60
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_61[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_61
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_62[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_62
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_63[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_63
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_64[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_64
+};
+
+Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_02[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_03
+};
+
+Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_04
+};
+
+Uint8 dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_05[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_05
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_30_opaque_mesh_sets[6] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_30_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_30_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_60, dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_30_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_61, dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_30_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_62, dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_30_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_63, dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_03) },
+    { dry_lagoon_2p_scenery_30_opaque_mesh_sets_fields_4(dry_lagoon_2p_scenery_materials_64, dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_04) },
+    { dry_lagoon_2p_scenery_30_opaque_mesh_sets_fields_5(NULL, dry_lagoon_2p_scenery_30_opaque_mesh_sets_display_list_05) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_30_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_30_model.inc"
+    dry_lagoon_2p_scenery_30_model_fields_0(dry_lagoon_2p_scenery_30_vertex_arrays, NULL, dry_lagoon_2p_scenery_30_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_30 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_30.inc"
+    dry_lagoon_2p_scenery_object_30_fields_0(&dry_lagoon_2p_scenery_30_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_31[110] = {
+ASSET_dry_lagoon_2p_scenery_positions_31
+};
+
+Uint32 dry_lagoon_2p_scenery_31_vertex_arrays_colors_01[110] = {
+ASSET_dry_lagoon_2p_scenery_31_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_31[214] = {
+ASSET_dry_lagoon_2p_scenery_uvs_31
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_31_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_31_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_31_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_31) },
+    { dry_lagoon_2p_scenery_31_vertex_arrays_fields_1(dry_lagoon_2p_scenery_31_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_31_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_31) },
+    { dry_lagoon_2p_scenery_31_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_65[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_65
+};
+
+Uint8 dry_lagoon_2p_scenery_31_opaque_mesh_sets_display_list[768] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_31_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_31_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_31_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_31_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_65, dry_lagoon_2p_scenery_31_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_31_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_31_model.inc"
+    dry_lagoon_2p_scenery_31_model_fields_0(dry_lagoon_2p_scenery_31_vertex_arrays, NULL, dry_lagoon_2p_scenery_31_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_31 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_31.inc"
+    dry_lagoon_2p_scenery_object_31_fields_0(&dry_lagoon_2p_scenery_31_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_32[200] = {
+ASSET_dry_lagoon_2p_scenery_positions_32
+};
+
+Uint32 dry_lagoon_2p_scenery_32_vertex_arrays_colors_01[200] = {
+ASSET_dry_lagoon_2p_scenery_32_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_32[412] = {
+ASSET_dry_lagoon_2p_scenery_uvs_32
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_32_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_32_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_32_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_32) },
+    { dry_lagoon_2p_scenery_32_vertex_arrays_fields_1(dry_lagoon_2p_scenery_32_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_32_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_32) },
+    { dry_lagoon_2p_scenery_32_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_66[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_66
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_67[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_67
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_68[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_68
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_69[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_69
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_70[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_70
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_71[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_71
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_72[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_72
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_73[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_73
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list[512] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_01[384] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_01
+};
+
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_03[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_03
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_04[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_04
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_05[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_05
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_06[320] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_06
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_07[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_07
+};
+
+Uint8 dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_08[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_08
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_32_opaque_mesh_sets[9] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_32_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_66, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_67, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_68, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_69, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_03) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_4(dry_lagoon_2p_scenery_materials_70, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_04) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_5(NULL, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_05) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_6(dry_lagoon_2p_scenery_materials_71, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_06) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_7(dry_lagoon_2p_scenery_materials_72, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_07) },
+    { dry_lagoon_2p_scenery_32_opaque_mesh_sets_fields_8(dry_lagoon_2p_scenery_materials_73, dry_lagoon_2p_scenery_32_opaque_mesh_sets_display_list_08) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_32_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_32_model.inc"
+    dry_lagoon_2p_scenery_32_model_fields_0(dry_lagoon_2p_scenery_32_vertex_arrays, NULL, dry_lagoon_2p_scenery_32_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_32 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_32.inc"
+    dry_lagoon_2p_scenery_object_32_fields_0(&dry_lagoon_2p_scenery_32_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_33[59] = {
+ASSET_dry_lagoon_2p_scenery_positions_33
+};
+
+Uint32 dry_lagoon_2p_scenery_33_vertex_arrays_colors_01[59] = {
+ASSET_dry_lagoon_2p_scenery_33_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_33[100] = {
+ASSET_dry_lagoon_2p_scenery_uvs_33
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_33_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_33_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_33_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_33) },
+    { dry_lagoon_2p_scenery_33_vertex_arrays_fields_1(dry_lagoon_2p_scenery_33_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_33_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_33) },
+    { dry_lagoon_2p_scenery_33_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_74[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_74
+};
+
+Uint8 dry_lagoon_2p_scenery_33_opaque_mesh_sets_display_list[352] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_33_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_33_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_33_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_33_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_74, dry_lagoon_2p_scenery_33_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_33_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_33_model.inc"
+    dry_lagoon_2p_scenery_33_model_fields_0(dry_lagoon_2p_scenery_33_vertex_arrays, NULL, dry_lagoon_2p_scenery_33_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_33 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_33.inc"
+    dry_lagoon_2p_scenery_object_33_fields_0(&dry_lagoon_2p_scenery_33_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_34[57] = {
+ASSET_dry_lagoon_2p_scenery_positions_34
+};
+
+Uint32 dry_lagoon_2p_scenery_34_vertex_arrays_colors_01[57] = {
+ASSET_dry_lagoon_2p_scenery_34_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_34[126] = {
+ASSET_dry_lagoon_2p_scenery_uvs_34
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_34_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_34_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_34_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_34) },
+    { dry_lagoon_2p_scenery_34_vertex_arrays_fields_1(dry_lagoon_2p_scenery_34_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_34_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_34) },
+    { dry_lagoon_2p_scenery_34_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_75[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_75
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_76[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_76
+};
+
+Uint8 dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list[224] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list_01[256] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_34_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_34_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_34_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_75, dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_34_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_76, dry_lagoon_2p_scenery_34_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_34_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_34_model.inc"
+    dry_lagoon_2p_scenery_34_model_fields_0(dry_lagoon_2p_scenery_34_vertex_arrays, NULL, dry_lagoon_2p_scenery_34_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_34 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_34.inc"
+    dry_lagoon_2p_scenery_object_34_fields_0(&dry_lagoon_2p_scenery_34_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_35[38] = {
+ASSET_dry_lagoon_2p_scenery_positions_35
+};
+
+Uint32 dry_lagoon_2p_scenery_35_vertex_arrays_colors_01[38] = {
+ASSET_dry_lagoon_2p_scenery_35_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_35[48] = {
+ASSET_dry_lagoon_2p_scenery_uvs_35
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_35_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_35_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_35_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_35) },
+    { dry_lagoon_2p_scenery_35_vertex_arrays_fields_1(dry_lagoon_2p_scenery_35_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_35_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_35) },
+    { dry_lagoon_2p_scenery_35_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_77[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_77
+};
+
+Uint8 dry_lagoon_2p_scenery_35_transparent_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_35_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_35_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_35_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_35_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_77, dry_lagoon_2p_scenery_35_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_35_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_35_model.inc"
+    dry_lagoon_2p_scenery_35_model_fields_0(dry_lagoon_2p_scenery_35_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_35_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_35 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_35.inc"
+    dry_lagoon_2p_scenery_object_35_fields_0(&dry_lagoon_2p_scenery_35_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_36[14] = {
+ASSET_dry_lagoon_2p_scenery_positions_36
+};
+
+Uint32 dry_lagoon_2p_scenery_36_vertex_arrays_colors_01[14] = {
+ASSET_dry_lagoon_2p_scenery_36_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_36[14] = {
+ASSET_dry_lagoon_2p_scenery_uvs_36
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_36_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_36_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_36_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_36) },
+    { dry_lagoon_2p_scenery_36_vertex_arrays_fields_1(dry_lagoon_2p_scenery_36_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_36_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_36) },
+    { dry_lagoon_2p_scenery_36_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_78[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_78
+};
+
+Uint8 dry_lagoon_2p_scenery_36_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_36_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_36_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_36_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_36_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_78, dry_lagoon_2p_scenery_36_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_36_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_36_model.inc"
+    dry_lagoon_2p_scenery_36_model_fields_0(dry_lagoon_2p_scenery_36_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_36_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_36 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_36.inc"
+    dry_lagoon_2p_scenery_object_36_fields_0(&dry_lagoon_2p_scenery_36_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_37[11] = {
+ASSET_dry_lagoon_2p_scenery_positions_37
+};
+
+Uint32 dry_lagoon_2p_scenery_37_vertex_arrays_colors_01[11] = {
+ASSET_dry_lagoon_2p_scenery_37_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_37[15] = {
+ASSET_dry_lagoon_2p_scenery_uvs_37
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_37_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_37_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_37_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_37) },
+    { dry_lagoon_2p_scenery_37_vertex_arrays_fields_1(dry_lagoon_2p_scenery_37_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_37_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_37) },
+    { dry_lagoon_2p_scenery_37_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_79[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_79
+};
+
+Uint8 dry_lagoon_2p_scenery_37_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_37_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_37_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_37_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_37_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_79, dry_lagoon_2p_scenery_37_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_37_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_37_model.inc"
+    dry_lagoon_2p_scenery_37_model_fields_0(dry_lagoon_2p_scenery_37_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_37_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_37 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_37.inc"
+    dry_lagoon_2p_scenery_object_37_fields_0(&dry_lagoon_2p_scenery_37_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_38[15] = {
+ASSET_dry_lagoon_2p_scenery_positions_38
+};
+
+Uint32 dry_lagoon_2p_scenery_38_vertex_arrays_colors_01[15] = {
+ASSET_dry_lagoon_2p_scenery_38_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_38[22] = {
+ASSET_dry_lagoon_2p_scenery_uvs_38
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_38_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_38_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_38_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_38) },
+    { dry_lagoon_2p_scenery_38_vertex_arrays_fields_1(dry_lagoon_2p_scenery_38_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_38_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_38) },
+    { dry_lagoon_2p_scenery_38_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_80[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_80
+};
+
+Uint8 dry_lagoon_2p_scenery_38_transparent_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_38_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_38_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_38_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_38_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_80, dry_lagoon_2p_scenery_38_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_38_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_38_model.inc"
+    dry_lagoon_2p_scenery_38_model_fields_0(dry_lagoon_2p_scenery_38_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_38_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_38 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_38.inc"
+    dry_lagoon_2p_scenery_object_38_fields_0(&dry_lagoon_2p_scenery_38_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_39[12] = {
+ASSET_dry_lagoon_2p_scenery_positions_39
+};
+
+Uint32 dry_lagoon_2p_scenery_39_vertex_arrays_colors_01[12] = {
+ASSET_dry_lagoon_2p_scenery_39_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_39[12] = {
+ASSET_dry_lagoon_2p_scenery_uvs_39
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_39_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_39_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_39_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_39) },
+    { dry_lagoon_2p_scenery_39_vertex_arrays_fields_1(dry_lagoon_2p_scenery_39_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_39_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_39) },
+    { dry_lagoon_2p_scenery_39_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_81[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_81
+};
+
+Uint8 dry_lagoon_2p_scenery_39_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_39_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_39_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_39_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_39_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_81, dry_lagoon_2p_scenery_39_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_39_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_39_model.inc"
+    dry_lagoon_2p_scenery_39_model_fields_0(dry_lagoon_2p_scenery_39_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_39_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_39 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_39.inc"
+    dry_lagoon_2p_scenery_object_39_fields_0(&dry_lagoon_2p_scenery_39_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_40[60] = {
+ASSET_dry_lagoon_2p_scenery_positions_40
+};
+
+Uint32 dry_lagoon_2p_scenery_40_vertex_arrays_colors_01[60] = {
+ASSET_dry_lagoon_2p_scenery_40_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_40[152] = {
+ASSET_dry_lagoon_2p_scenery_uvs_40
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_40_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_40_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_40_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_40) },
+    { dry_lagoon_2p_scenery_40_vertex_arrays_fields_1(dry_lagoon_2p_scenery_40_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_40_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_40) },
+    { dry_lagoon_2p_scenery_40_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_82[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_82
+};
+
+Uint8 dry_lagoon_2p_scenery_40_opaque_mesh_sets_display_list[544] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_40_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_40_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_40_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_40_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_82, dry_lagoon_2p_scenery_40_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_model_01 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_model_01.inc"
+    dry_lagoon_2p_scenery_model_01_fields_0(dry_lagoon_2p_scenery_40_vertex_arrays, NULL, dry_lagoon_2p_scenery_40_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_40 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_40.inc"
+    dry_lagoon_2p_scenery_object_40_fields_0(&dry_lagoon_2p_scenery_model_01, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_41[62] = {
+ASSET_dry_lagoon_2p_scenery_positions_41
+};
+
+Uint32 dry_lagoon_2p_scenery_41_vertex_arrays_colors_01[62] = {
+ASSET_dry_lagoon_2p_scenery_41_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_41[148] = {
+ASSET_dry_lagoon_2p_scenery_uvs_41
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_41_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_41_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_41_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_41) },
+    { dry_lagoon_2p_scenery_41_vertex_arrays_fields_1(dry_lagoon_2p_scenery_41_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_41_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_41) },
+    { dry_lagoon_2p_scenery_41_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_83[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_83
+};
+
+Uint8 dry_lagoon_2p_scenery_41_opaque_mesh_sets_display_list[544] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_41_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_41_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_41_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_41_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_83, dry_lagoon_2p_scenery_41_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_41_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_41_model.inc"
+    dry_lagoon_2p_scenery_41_model_fields_0(dry_lagoon_2p_scenery_41_vertex_arrays, NULL, dry_lagoon_2p_scenery_41_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_41 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_41.inc"
+    dry_lagoon_2p_scenery_object_41_fields_0(&dry_lagoon_2p_scenery_41_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_42[49] = {
+ASSET_dry_lagoon_2p_scenery_positions_42
+};
+
+Uint32 dry_lagoon_2p_scenery_42_vertex_arrays_colors_01[49] = {
+ASSET_dry_lagoon_2p_scenery_42_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_42[91] = {
+ASSET_dry_lagoon_2p_scenery_uvs_42
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_42_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_42_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_42_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_42) },
+    { dry_lagoon_2p_scenery_42_vertex_arrays_fields_1(dry_lagoon_2p_scenery_42_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_42_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_42) },
+    { dry_lagoon_2p_scenery_42_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_84[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_84
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_85[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_85
+};
+
+Uint8 dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list_01[224] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_42_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_42_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_42_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_84, dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_42_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_85, dry_lagoon_2p_scenery_42_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_42_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_42_model.inc"
+    dry_lagoon_2p_scenery_42_model_fields_0(dry_lagoon_2p_scenery_42_vertex_arrays, NULL, dry_lagoon_2p_scenery_42_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_42 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_42.inc"
+    dry_lagoon_2p_scenery_object_42_fields_0(&dry_lagoon_2p_scenery_42_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_43[47] = {
+ASSET_dry_lagoon_2p_scenery_positions_43
+};
+
+Uint32 dry_lagoon_2p_scenery_43_vertex_arrays_colors_01[47] = {
+ASSET_dry_lagoon_2p_scenery_43_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_43[90] = {
+ASSET_dry_lagoon_2p_scenery_uvs_43
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_43_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_43_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_43_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_43) },
+    { dry_lagoon_2p_scenery_43_vertex_arrays_fields_1(dry_lagoon_2p_scenery_43_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_43_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_43) },
+    { dry_lagoon_2p_scenery_43_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_86[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_86
+};
+
+Uint8 dry_lagoon_2p_scenery_43_opaque_mesh_sets_display_list[352] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_43_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_43_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_43_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_43_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_86, dry_lagoon_2p_scenery_43_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_43_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_43_model.inc"
+    dry_lagoon_2p_scenery_43_model_fields_0(dry_lagoon_2p_scenery_43_vertex_arrays, NULL, dry_lagoon_2p_scenery_43_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_43 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_43.inc"
+    dry_lagoon_2p_scenery_object_43_fields_0(&dry_lagoon_2p_scenery_43_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_44[42] = {
+ASSET_dry_lagoon_2p_scenery_positions_44
+};
+
+Uint32 dry_lagoon_2p_scenery_44_vertex_arrays_colors_01[42] = {
+ASSET_dry_lagoon_2p_scenery_44_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_44[68] = {
+ASSET_dry_lagoon_2p_scenery_uvs_44
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_44_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_44_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_44_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_44) },
+    { dry_lagoon_2p_scenery_44_vertex_arrays_fields_1(dry_lagoon_2p_scenery_44_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_44_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_44) },
+    { dry_lagoon_2p_scenery_44_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_87[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_87
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_88[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_88
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_89[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_89
+};
+
+Uint8 dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_02[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_44_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_44_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_44_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_87, dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_44_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_88, dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_44_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_89, dry_lagoon_2p_scenery_44_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_model_02 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_model_02.inc"
+    dry_lagoon_2p_scenery_model_02_fields_0(dry_lagoon_2p_scenery_44_vertex_arrays, NULL, dry_lagoon_2p_scenery_44_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_44 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_44.inc"
+    dry_lagoon_2p_scenery_object_44_fields_0(&dry_lagoon_2p_scenery_model_02, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_45[41] = {
+ASSET_dry_lagoon_2p_scenery_positions_45
+};
+
+Uint32 dry_lagoon_2p_scenery_45_vertex_arrays_colors_01[41] = {
+ASSET_dry_lagoon_2p_scenery_45_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_45[80] = {
+ASSET_dry_lagoon_2p_scenery_uvs_45
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_45_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_45_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_45_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_45) },
+    { dry_lagoon_2p_scenery_45_vertex_arrays_fields_1(dry_lagoon_2p_scenery_45_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_45_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_45) },
+    { dry_lagoon_2p_scenery_45_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_90[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_90
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_91[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_91
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_92[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_92
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_93[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_93
+};
+
+Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_02[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_03[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_45_opaque_mesh_sets[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_45_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_45_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_90, dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_45_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_91, dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_45_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_92, dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_45_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_93, dry_lagoon_2p_scenery_45_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_45_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_45_model.inc"
+    dry_lagoon_2p_scenery_45_model_fields_0(dry_lagoon_2p_scenery_45_vertex_arrays, NULL, dry_lagoon_2p_scenery_45_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_45 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_45.inc"
+    dry_lagoon_2p_scenery_object_45_fields_0(&dry_lagoon_2p_scenery_45_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_46[41] = {
+ASSET_dry_lagoon_2p_scenery_positions_46
+};
+
+Uint32 dry_lagoon_2p_scenery_46_vertex_arrays_colors_01[41] = {
+ASSET_dry_lagoon_2p_scenery_46_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_46[80] = {
+ASSET_dry_lagoon_2p_scenery_uvs_46
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_46_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_46_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_46_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_46) },
+    { dry_lagoon_2p_scenery_46_vertex_arrays_fields_1(dry_lagoon_2p_scenery_46_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_46_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_46) },
+    { dry_lagoon_2p_scenery_46_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_94[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_94
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_95[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_95
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_96[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_96
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_97[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_97
+};
+
+Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_02[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_03[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_46_opaque_mesh_sets[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_46_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_46_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_94, dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_46_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_95, dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_46_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_96, dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_46_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_97, dry_lagoon_2p_scenery_46_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_46_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_46_model.inc"
+    dry_lagoon_2p_scenery_46_model_fields_0(dry_lagoon_2p_scenery_46_vertex_arrays, NULL, dry_lagoon_2p_scenery_46_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_46 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_46.inc"
+    dry_lagoon_2p_scenery_object_46_fields_0(&dry_lagoon_2p_scenery_46_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_47[40] = {
+ASSET_dry_lagoon_2p_scenery_positions_47
+};
+
+Uint32 dry_lagoon_2p_scenery_47_vertex_arrays_colors_01[40] = {
+ASSET_dry_lagoon_2p_scenery_47_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_47[70] = {
+ASSET_dry_lagoon_2p_scenery_uvs_47
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_47_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_47_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_47_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_47) },
+    { dry_lagoon_2p_scenery_47_vertex_arrays_fields_1(dry_lagoon_2p_scenery_47_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_47_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_47) },
+    { dry_lagoon_2p_scenery_47_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_98[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_98
+};
+
+Uint8 dry_lagoon_2p_scenery_47_opaque_mesh_sets_display_list[288] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_47_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_47_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_47_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_47_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_98, dry_lagoon_2p_scenery_47_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_47_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_47_model.inc"
+    dry_lagoon_2p_scenery_47_model_fields_0(dry_lagoon_2p_scenery_47_vertex_arrays, NULL, dry_lagoon_2p_scenery_47_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_47 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_47.inc"
+    dry_lagoon_2p_scenery_object_47_fields_0(&dry_lagoon_2p_scenery_47_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_48[23] = {
+ASSET_dry_lagoon_2p_scenery_positions_48
+};
+
+Uint32 dry_lagoon_2p_scenery_48_vertex_arrays_colors_01[23] = {
+ASSET_dry_lagoon_2p_scenery_48_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_48[41] = {
+ASSET_dry_lagoon_2p_scenery_uvs_48
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_48_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_48_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_48_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_48) },
+    { dry_lagoon_2p_scenery_48_vertex_arrays_fields_1(dry_lagoon_2p_scenery_48_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_48_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_48) },
+    { dry_lagoon_2p_scenery_48_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_99[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_99
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_100[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_100
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_101[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_101
+};
+
+Uint8 dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_48_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_48_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_48_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_99, dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_48_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_100, dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_48_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_101, dry_lagoon_2p_scenery_48_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_48_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_48_model.inc"
+    dry_lagoon_2p_scenery_48_model_fields_0(dry_lagoon_2p_scenery_48_vertex_arrays, NULL, dry_lagoon_2p_scenery_48_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_48 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_48.inc"
+    dry_lagoon_2p_scenery_object_48_fields_0(&dry_lagoon_2p_scenery_48_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_49[23] = {
+ASSET_dry_lagoon_2p_scenery_positions_49
+};
+
+Uint32 dry_lagoon_2p_scenery_49_vertex_arrays_colors_01[23] = {
+ASSET_dry_lagoon_2p_scenery_49_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_49[41] = {
+ASSET_dry_lagoon_2p_scenery_uvs_49
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_49_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_49_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_49_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_49) },
+    { dry_lagoon_2p_scenery_49_vertex_arrays_fields_1(dry_lagoon_2p_scenery_49_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_49_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_49) },
+    { dry_lagoon_2p_scenery_49_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_102[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_102
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_103[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_103
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_104[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_104
+};
+
+Uint8 dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_49_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_49_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_49_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_102, dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_49_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_103, dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_49_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_104, dry_lagoon_2p_scenery_49_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_49_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_49_model.inc"
+    dry_lagoon_2p_scenery_49_model_fields_0(dry_lagoon_2p_scenery_49_vertex_arrays, NULL, dry_lagoon_2p_scenery_49_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_49 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_49.inc"
+    dry_lagoon_2p_scenery_object_49_fields_0(&dry_lagoon_2p_scenery_49_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_50[8] = {
+ASSET_dry_lagoon_2p_scenery_positions_50
+};
+
+Uint32 dry_lagoon_2p_scenery_50_vertex_arrays_colors_01[8] = {
+ASSET_dry_lagoon_2p_scenery_50_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_50[10] = {
+ASSET_dry_lagoon_2p_scenery_uvs_50
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_50_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_50_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_50_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_50) },
+    { dry_lagoon_2p_scenery_50_vertex_arrays_fields_1(dry_lagoon_2p_scenery_50_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_50_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_50) },
+    { dry_lagoon_2p_scenery_50_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_105[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_105
+};
+
+Uint8 dry_lagoon_2p_scenery_50_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_50_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_50_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_50_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_50_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_105, dry_lagoon_2p_scenery_50_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_50_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_50_model.inc"
+    dry_lagoon_2p_scenery_50_model_fields_0(dry_lagoon_2p_scenery_50_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_50_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_50 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_50.inc"
+    dry_lagoon_2p_scenery_object_50_fields_0(&dry_lagoon_2p_scenery_50_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_51[12] = {
+ASSET_dry_lagoon_2p_scenery_positions_51
+};
+
+Uint32 dry_lagoon_2p_scenery_51_vertex_arrays_colors_01[12] = {
+ASSET_dry_lagoon_2p_scenery_51_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_51[12] = {
+ASSET_dry_lagoon_2p_scenery_uvs_51
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_51_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_51_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_51_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_51) },
+    { dry_lagoon_2p_scenery_51_vertex_arrays_fields_1(dry_lagoon_2p_scenery_51_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_51_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_51) },
+    { dry_lagoon_2p_scenery_51_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_106[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_106
+};
+
+Uint8 dry_lagoon_2p_scenery_51_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_51_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_51_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_51_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_51_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_106, dry_lagoon_2p_scenery_51_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_51_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_51_model.inc"
+    dry_lagoon_2p_scenery_51_model_fields_0(dry_lagoon_2p_scenery_51_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_51_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_51 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_51.inc"
+    dry_lagoon_2p_scenery_object_51_fields_0(&dry_lagoon_2p_scenery_51_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_52[48] = {
+ASSET_dry_lagoon_2p_scenery_positions_52
+};
+
+Uint32 dry_lagoon_2p_scenery_52_vertex_arrays_colors_01[48] = {
+ASSET_dry_lagoon_2p_scenery_52_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_52[80] = {
+ASSET_dry_lagoon_2p_scenery_uvs_52
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_52_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_52_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_52_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_52) },
+    { dry_lagoon_2p_scenery_52_vertex_arrays_fields_1(dry_lagoon_2p_scenery_52_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_52_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_52) },
+    { dry_lagoon_2p_scenery_52_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_107[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_107
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_108[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_108
+};
+
+Uint8 dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list[224] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_52_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_52_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_52_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_107, dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_52_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_108, dry_lagoon_2p_scenery_52_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_52_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_52_model.inc"
+    dry_lagoon_2p_scenery_52_model_fields_0(dry_lagoon_2p_scenery_52_vertex_arrays, NULL, dry_lagoon_2p_scenery_52_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_52 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_52.inc"
+    dry_lagoon_2p_scenery_object_52_fields_0(&dry_lagoon_2p_scenery_52_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_53[14] = {
+ASSET_dry_lagoon_2p_scenery_positions_53
+};
+
+Uint32 dry_lagoon_2p_scenery_53_vertex_arrays_colors_01[14] = {
+ASSET_dry_lagoon_2p_scenery_53_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_53[16] = {
+ASSET_dry_lagoon_2p_scenery_uvs_53
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_53_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_53_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_53_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_53) },
+    { dry_lagoon_2p_scenery_53_vertex_arrays_fields_1(dry_lagoon_2p_scenery_53_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_53_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_53) },
+    { dry_lagoon_2p_scenery_53_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_109[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_109
+};
+
+Uint8 dry_lagoon_2p_scenery_53_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_53_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_53_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_53_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_53_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_109, dry_lagoon_2p_scenery_53_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_53_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_53_model.inc"
+    dry_lagoon_2p_scenery_53_model_fields_0(dry_lagoon_2p_scenery_53_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_53_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_53 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_53.inc"
+    dry_lagoon_2p_scenery_object_53_fields_0(&dry_lagoon_2p_scenery_53_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_54[14] = {
+ASSET_dry_lagoon_2p_scenery_positions_54
+};
+
+Uint32 dry_lagoon_2p_scenery_54_vertex_arrays_colors_01[14] = {
+ASSET_dry_lagoon_2p_scenery_54_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_54[14] = {
+ASSET_dry_lagoon_2p_scenery_uvs_54
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_54_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_54_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_54_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_54) },
+    { dry_lagoon_2p_scenery_54_vertex_arrays_fields_1(dry_lagoon_2p_scenery_54_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_54_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_54) },
+    { dry_lagoon_2p_scenery_54_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_110[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_110
+};
+
+Uint8 dry_lagoon_2p_scenery_54_transparent_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_54_transparent_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_54_transparent_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_54_transparent_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_54_transparent_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_110, dry_lagoon_2p_scenery_54_transparent_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_54_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_54_model.inc"
+    dry_lagoon_2p_scenery_54_model_fields_0(dry_lagoon_2p_scenery_54_vertex_arrays, NULL, NULL, dry_lagoon_2p_scenery_54_transparent_mesh_sets)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_54 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_54.inc"
+    dry_lagoon_2p_scenery_object_54_fields_0(&dry_lagoon_2p_scenery_54_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_55[92] = {
+ASSET_dry_lagoon_2p_scenery_positions_55
+};
+
+Uint32 dry_lagoon_2p_scenery_55_vertex_arrays_colors_01[92] = {
+ASSET_dry_lagoon_2p_scenery_55_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_55[150] = {
+ASSET_dry_lagoon_2p_scenery_uvs_55
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_55_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_55_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_55_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_55) },
+    { dry_lagoon_2p_scenery_55_vertex_arrays_fields_1(dry_lagoon_2p_scenery_55_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_55_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_55) },
+    { dry_lagoon_2p_scenery_55_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_111[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_111
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_112[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_112
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_113[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_113
+};
+
+Uint8 dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list[160] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_02[288] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_55_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_55_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_55_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_111, dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_55_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_112, dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_55_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_113, dry_lagoon_2p_scenery_55_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_55_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_55_model.inc"
+    dry_lagoon_2p_scenery_55_model_fields_0(dry_lagoon_2p_scenery_55_vertex_arrays, NULL, dry_lagoon_2p_scenery_55_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_55 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_55.inc"
+    dry_lagoon_2p_scenery_object_55_fields_0(&dry_lagoon_2p_scenery_55_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_56[13] = {
+ASSET_dry_lagoon_2p_scenery_positions_56
+};
+
+Uint32 dry_lagoon_2p_scenery_56_vertex_arrays_colors_01[13] = {
+ASSET_dry_lagoon_2p_scenery_56_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_56[26] = {
+ASSET_dry_lagoon_2p_scenery_uvs_56
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_56_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_56_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_56_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_56) },
+    { dry_lagoon_2p_scenery_56_vertex_arrays_fields_1(dry_lagoon_2p_scenery_56_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_56_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_56) },
+    { dry_lagoon_2p_scenery_56_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_114[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_114
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_115[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_115
+};
+
+Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_02
+};
+
+Uint8 dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_03[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_03
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_56_opaque_mesh_sets[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_56_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_56_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_114, dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_56_opaque_mesh_sets_fields_1(NULL, dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_56_opaque_mesh_sets_fields_2(NULL, dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_02) },
+    { dry_lagoon_2p_scenery_56_opaque_mesh_sets_fields_3(dry_lagoon_2p_scenery_materials_115, dry_lagoon_2p_scenery_56_opaque_mesh_sets_display_list_03) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_56_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_56_model.inc"
+    dry_lagoon_2p_scenery_56_model_fields_0(dry_lagoon_2p_scenery_56_vertex_arrays, NULL, dry_lagoon_2p_scenery_56_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_56 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_56.inc"
+    dry_lagoon_2p_scenery_object_56_fields_0(&dry_lagoon_2p_scenery_56_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_57[10] = {
+ASSET_dry_lagoon_2p_scenery_positions_57
+};
+
+Uint32 dry_lagoon_2p_scenery_57_vertex_arrays_colors_01[10] = {
+ASSET_dry_lagoon_2p_scenery_57_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_57[16] = {
+ASSET_dry_lagoon_2p_scenery_uvs_57
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_57_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_57_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_57_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_57) },
+    { dry_lagoon_2p_scenery_57_vertex_arrays_fields_1(dry_lagoon_2p_scenery_57_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_57_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_57) },
+    { dry_lagoon_2p_scenery_57_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_116[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_116
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_117[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_117
+};
+
+Uint8 dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_57_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_57_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_57_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_116, dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_57_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_117, dry_lagoon_2p_scenery_57_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_57_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_57_model.inc"
+    dry_lagoon_2p_scenery_57_model_fields_0(dry_lagoon_2p_scenery_57_vertex_arrays, NULL, dry_lagoon_2p_scenery_57_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_57 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_57.inc"
+    dry_lagoon_2p_scenery_object_57_fields_0(&dry_lagoon_2p_scenery_57_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_58[5] = {
+ASSET_dry_lagoon_2p_scenery_positions_58
+};
+
+Uint32 dry_lagoon_2p_scenery_58_vertex_arrays_colors_01[5] = {
+ASSET_dry_lagoon_2p_scenery_58_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_58[5] = {
+ASSET_dry_lagoon_2p_scenery_uvs_58
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_58_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_58_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_58_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_58) },
+    { dry_lagoon_2p_scenery_58_vertex_arrays_fields_1(dry_lagoon_2p_scenery_58_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_58_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_58) },
+    { dry_lagoon_2p_scenery_58_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_118[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_118
+};
+
+Uint8 dry_lagoon_2p_scenery_58_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_58_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_58_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_58_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_58_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_118, dry_lagoon_2p_scenery_58_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_58_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_58_model.inc"
+    dry_lagoon_2p_scenery_58_model_fields_0(dry_lagoon_2p_scenery_58_vertex_arrays, NULL, dry_lagoon_2p_scenery_58_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_58 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_58.inc"
+    dry_lagoon_2p_scenery_object_58_fields_0(&dry_lagoon_2p_scenery_58_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_59[5] = {
+ASSET_dry_lagoon_2p_scenery_positions_59
+};
+
+Uint32 dry_lagoon_2p_scenery_59_vertex_arrays_colors_01[5] = {
+ASSET_dry_lagoon_2p_scenery_59_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_59[5] = {
+ASSET_dry_lagoon_2p_scenery_uvs_59
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_59_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_59_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_59_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_59) },
+    { dry_lagoon_2p_scenery_59_vertex_arrays_fields_1(dry_lagoon_2p_scenery_59_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_59_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_59) },
+    { dry_lagoon_2p_scenery_59_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_119[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_119
+};
+
+Uint8 dry_lagoon_2p_scenery_59_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_59_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_59_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_59_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_59_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_119, dry_lagoon_2p_scenery_59_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_59_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_59_model.inc"
+    dry_lagoon_2p_scenery_59_model_fields_0(dry_lagoon_2p_scenery_59_vertex_arrays, NULL, dry_lagoon_2p_scenery_59_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_59 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_59.inc"
+    dry_lagoon_2p_scenery_object_59_fields_0(&dry_lagoon_2p_scenery_59_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_60[10] = {
+ASSET_dry_lagoon_2p_scenery_positions_60
+};
+
+Uint32 dry_lagoon_2p_scenery_60_vertex_arrays_colors_01[10] = {
+ASSET_dry_lagoon_2p_scenery_60_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_60[16] = {
+ASSET_dry_lagoon_2p_scenery_uvs_60
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_60_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_60_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_60_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_60) },
+    { dry_lagoon_2p_scenery_60_vertex_arrays_fields_1(dry_lagoon_2p_scenery_60_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_60_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_60) },
+    { dry_lagoon_2p_scenery_60_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_120[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_120
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_121[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_121
+};
+
+Uint8 dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_60_opaque_mesh_sets[2] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_60_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_60_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_120, dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_60_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_121, dry_lagoon_2p_scenery_60_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_60_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_60_model.inc"
+    dry_lagoon_2p_scenery_60_model_fields_0(dry_lagoon_2p_scenery_60_vertex_arrays, NULL, dry_lagoon_2p_scenery_60_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_60 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_60.inc"
+    dry_lagoon_2p_scenery_object_60_fields_0(&dry_lagoon_2p_scenery_60_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_61[5] = {
+ASSET_dry_lagoon_2p_scenery_positions_61
+};
+
+Uint32 dry_lagoon_2p_scenery_61_vertex_arrays_colors_01[5] = {
+ASSET_dry_lagoon_2p_scenery_61_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_61[5] = {
+ASSET_dry_lagoon_2p_scenery_uvs_61
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_61_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_61_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_61_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_61) },
+    { dry_lagoon_2p_scenery_61_vertex_arrays_fields_1(dry_lagoon_2p_scenery_61_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_61_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_61) },
+    { dry_lagoon_2p_scenery_61_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_122[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_122
+};
+
+Uint8 dry_lagoon_2p_scenery_61_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_61_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_61_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_61_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_61_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_122, dry_lagoon_2p_scenery_61_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_61_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_61_model.inc"
+    dry_lagoon_2p_scenery_61_model_fields_0(dry_lagoon_2p_scenery_61_vertex_arrays, NULL, dry_lagoon_2p_scenery_61_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_61 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_61.inc"
+    dry_lagoon_2p_scenery_object_61_fields_0(&dry_lagoon_2p_scenery_61_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_62[5] = {
+ASSET_dry_lagoon_2p_scenery_positions_62
+};
+
+Uint32 dry_lagoon_2p_scenery_62_vertex_arrays_colors_01[5] = {
+ASSET_dry_lagoon_2p_scenery_62_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_62[5] = {
+ASSET_dry_lagoon_2p_scenery_uvs_62
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_62_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_62_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_62_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_62) },
+    { dry_lagoon_2p_scenery_62_vertex_arrays_fields_1(dry_lagoon_2p_scenery_62_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_62_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_62) },
+    { dry_lagoon_2p_scenery_62_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_123[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_123
+};
+
+Uint8 dry_lagoon_2p_scenery_62_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_62_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_62_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_62_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_62_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_123, dry_lagoon_2p_scenery_62_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_62_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_62_model.inc"
+    dry_lagoon_2p_scenery_62_model_fields_0(dry_lagoon_2p_scenery_62_vertex_arrays, NULL, dry_lagoon_2p_scenery_62_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_62 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_62.inc"
+    dry_lagoon_2p_scenery_object_62_fields_0(&dry_lagoon_2p_scenery_62_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_63[5] = {
+ASSET_dry_lagoon_2p_scenery_positions_63
+};
+
+Uint32 dry_lagoon_2p_scenery_63_vertex_arrays_colors_01[5] = {
+ASSET_dry_lagoon_2p_scenery_63_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_63[5] = {
+ASSET_dry_lagoon_2p_scenery_uvs_63
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_63_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_63_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_63_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_63) },
+    { dry_lagoon_2p_scenery_63_vertex_arrays_fields_1(dry_lagoon_2p_scenery_63_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_63_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_63) },
+    { dry_lagoon_2p_scenery_63_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_124[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_124
+};
+
+Uint8 dry_lagoon_2p_scenery_63_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_63_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_63_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_63_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_63_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_124, dry_lagoon_2p_scenery_63_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_63_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_63_model.inc"
+    dry_lagoon_2p_scenery_63_model_fields_0(dry_lagoon_2p_scenery_63_vertex_arrays, NULL, dry_lagoon_2p_scenery_63_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_63 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_63.inc"
+    dry_lagoon_2p_scenery_object_63_fields_0(&dry_lagoon_2p_scenery_63_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_64[13] = {
+ASSET_dry_lagoon_2p_scenery_positions_64
+};
+
+Uint32 dry_lagoon_2p_scenery_64_vertex_arrays_colors_01[13] = {
+ASSET_dry_lagoon_2p_scenery_64_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_64[22] = {
+ASSET_dry_lagoon_2p_scenery_uvs_64
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_64_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_64_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_64_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_64) },
+    { dry_lagoon_2p_scenery_64_vertex_arrays_fields_1(dry_lagoon_2p_scenery_64_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_64_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_64) },
+    { dry_lagoon_2p_scenery_64_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_125[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_125
+};
+
+Uint8 dry_lagoon_2p_scenery_64_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_64_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_64_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_64_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_64_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_125, dry_lagoon_2p_scenery_64_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_64_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_64_model.inc"
+    dry_lagoon_2p_scenery_64_model_fields_0(dry_lagoon_2p_scenery_64_vertex_arrays, NULL, dry_lagoon_2p_scenery_64_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_64 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_64.inc"
+    dry_lagoon_2p_scenery_object_64_fields_0(&dry_lagoon_2p_scenery_64_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_65[203] = {
+ASSET_dry_lagoon_2p_scenery_positions_65
+};
+
+Uint32 dry_lagoon_2p_scenery_65_vertex_arrays_colors_01[203] = {
+ASSET_dry_lagoon_2p_scenery_65_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_65[292] = {
+ASSET_dry_lagoon_2p_scenery_uvs_65
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_65_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_65_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_65_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_65) },
+    { dry_lagoon_2p_scenery_65_vertex_arrays_fields_1(dry_lagoon_2p_scenery_65_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_65_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_65) },
+    { dry_lagoon_2p_scenery_65_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_126[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_126
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_127[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_127
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_128[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_128
+};
+
+Uint8 dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_01[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_02[1216] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_65_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_65_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_65_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_126, dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_65_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_127, dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_65_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_128, dry_lagoon_2p_scenery_65_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_65_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_65_model.inc"
+    dry_lagoon_2p_scenery_65_model_fields_0(dry_lagoon_2p_scenery_65_vertex_arrays, NULL, dry_lagoon_2p_scenery_65_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_65 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_65.inc"
+    dry_lagoon_2p_scenery_object_65_fields_0(&dry_lagoon_2p_scenery_65_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_66[95] = {
+ASSET_dry_lagoon_2p_scenery_positions_66
+};
+
+Uint32 dry_lagoon_2p_scenery_66_vertex_arrays_colors_01[95] = {
+ASSET_dry_lagoon_2p_scenery_66_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_66[181] = {
+ASSET_dry_lagoon_2p_scenery_uvs_66
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_66_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_66_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_66_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_66) },
+    { dry_lagoon_2p_scenery_66_vertex_arrays_fields_1(dry_lagoon_2p_scenery_66_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_66_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_66) },
+    { dry_lagoon_2p_scenery_66_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_129[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_129
+};
+
+Uint8 dry_lagoon_2p_scenery_66_opaque_mesh_sets_display_list[640] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_66_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_66_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_66_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_66_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_129, dry_lagoon_2p_scenery_66_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_66_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_66_model.inc"
+    dry_lagoon_2p_scenery_66_model_fields_0(dry_lagoon_2p_scenery_66_vertex_arrays, NULL, dry_lagoon_2p_scenery_66_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_66 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_66.inc"
+    dry_lagoon_2p_scenery_object_66_fields_0(&dry_lagoon_2p_scenery_66_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_67[12] = {
+ASSET_dry_lagoon_2p_scenery_positions_67
+};
+
+Uint32 dry_lagoon_2p_scenery_67_vertex_arrays_colors_01[12] = {
+ASSET_dry_lagoon_2p_scenery_67_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_67[24] = {
+ASSET_dry_lagoon_2p_scenery_uvs_67
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_67_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_67_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_67_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_67) },
+    { dry_lagoon_2p_scenery_67_vertex_arrays_fields_1(dry_lagoon_2p_scenery_67_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_67_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_67) },
+    { dry_lagoon_2p_scenery_67_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_130[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_130
+};
+
+Uint8 dry_lagoon_2p_scenery_67_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_67_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_67_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_67_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_67_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_130, dry_lagoon_2p_scenery_67_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_67_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_67_model.inc"
+    dry_lagoon_2p_scenery_67_model_fields_0(dry_lagoon_2p_scenery_67_vertex_arrays, NULL, dry_lagoon_2p_scenery_67_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_67 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_67.inc"
+    dry_lagoon_2p_scenery_object_67_fields_0(&dry_lagoon_2p_scenery_67_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_68[12] = {
+ASSET_dry_lagoon_2p_scenery_positions_68
+};
+
+Uint32 dry_lagoon_2p_scenery_68_vertex_arrays_colors_01[12] = {
+ASSET_dry_lagoon_2p_scenery_68_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_68[24] = {
+ASSET_dry_lagoon_2p_scenery_uvs_68
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_68_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_68_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_68_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_68) },
+    { dry_lagoon_2p_scenery_68_vertex_arrays_fields_1(dry_lagoon_2p_scenery_68_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_68_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_68) },
+    { dry_lagoon_2p_scenery_68_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_131[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_131
+};
+
+Uint8 dry_lagoon_2p_scenery_68_opaque_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_68_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_68_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_68_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_68_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_131, dry_lagoon_2p_scenery_68_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_68_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_68_model.inc"
+    dry_lagoon_2p_scenery_68_model_fields_0(dry_lagoon_2p_scenery_68_vertex_arrays, NULL, dry_lagoon_2p_scenery_68_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_68 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_68.inc"
+    dry_lagoon_2p_scenery_object_68_fields_0(&dry_lagoon_2p_scenery_68_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_69[38] = {
+ASSET_dry_lagoon_2p_scenery_positions_69
+};
+
+Uint32 dry_lagoon_2p_scenery_69_vertex_arrays_colors_01[38] = {
+ASSET_dry_lagoon_2p_scenery_69_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_69[64] = {
+ASSET_dry_lagoon_2p_scenery_uvs_69
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_69_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_69_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_69_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_69) },
+    { dry_lagoon_2p_scenery_69_vertex_arrays_fields_1(dry_lagoon_2p_scenery_69_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_69_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_69) },
+    { dry_lagoon_2p_scenery_69_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_132[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_132
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_133[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_133
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_134[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_134
+};
+
+Uint8 dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_02[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_69_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_69_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_69_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_132, dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_69_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_133, dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_69_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_134, dry_lagoon_2p_scenery_69_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_model_03 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_model_03.inc"
+    dry_lagoon_2p_scenery_model_03_fields_0(dry_lagoon_2p_scenery_69_vertex_arrays, NULL, dry_lagoon_2p_scenery_69_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_69 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_69.inc"
+    dry_lagoon_2p_scenery_object_69_fields_0(&dry_lagoon_2p_scenery_model_03, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_70[31] = {
+ASSET_dry_lagoon_2p_scenery_positions_70
+};
+
+Uint32 dry_lagoon_2p_scenery_70_vertex_arrays_colors_01[31] = {
+ASSET_dry_lagoon_2p_scenery_70_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_70[48] = {
+ASSET_dry_lagoon_2p_scenery_uvs_70
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_70_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_70_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_70_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_70) },
+    { dry_lagoon_2p_scenery_70_vertex_arrays_fields_1(dry_lagoon_2p_scenery_70_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_70_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_70) },
+    { dry_lagoon_2p_scenery_70_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_135[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_135
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_136[2] = {
+ASSET_dry_lagoon_2p_scenery_materials_136
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_137[1] = {
+ASSET_dry_lagoon_2p_scenery_materials_137
+};
+
+Uint8 dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list
+};
+
+Uint8 dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_01
+};
+
+Uint8 dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_02[128] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_70_opaque_mesh_sets[3] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_70_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_70_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_135, dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list) },
+    { dry_lagoon_2p_scenery_70_opaque_mesh_sets_fields_1(dry_lagoon_2p_scenery_materials_136, dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_01) },
+    { dry_lagoon_2p_scenery_70_opaque_mesh_sets_fields_2(dry_lagoon_2p_scenery_materials_137, dry_lagoon_2p_scenery_70_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_model_04 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_model_04.inc"
+    dry_lagoon_2p_scenery_model_04_fields_0(dry_lagoon_2p_scenery_70_vertex_arrays, NULL, dry_lagoon_2p_scenery_70_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_70 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_70.inc"
+    dry_lagoon_2p_scenery_object_70_fields_0(&dry_lagoon_2p_scenery_model_04, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_71[28] = {
+ASSET_dry_lagoon_2p_scenery_positions_71
+};
+
+Uint32 dry_lagoon_2p_scenery_71_vertex_arrays_colors_01[28] = {
+ASSET_dry_lagoon_2p_scenery_71_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_71[50] = {
+ASSET_dry_lagoon_2p_scenery_uvs_71
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_71_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_71_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_71_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_71) },
+    { dry_lagoon_2p_scenery_71_vertex_arrays_fields_1(dry_lagoon_2p_scenery_71_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_71_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_71) },
+    { dry_lagoon_2p_scenery_71_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_138[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_138
+};
+
+Uint8 dry_lagoon_2p_scenery_71_opaque_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_71_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_71_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_71_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_71_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_138, dry_lagoon_2p_scenery_71_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_71_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_71_model.inc"
+    dry_lagoon_2p_scenery_71_model_fields_0(dry_lagoon_2p_scenery_71_vertex_arrays, NULL, dry_lagoon_2p_scenery_71_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_71 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_71.inc"
+    dry_lagoon_2p_scenery_object_71_fields_0(&dry_lagoon_2p_scenery_71_model, NULL, NULL)
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_positions_72[29] = {
+ASSET_dry_lagoon_2p_scenery_positions_72
+};
+
+Uint32 dry_lagoon_2p_scenery_72_vertex_arrays_colors_01[29] = {
+ASSET_dry_lagoon_2p_scenery_72_vertex_arrays_colors_01
+};
+
+NJS_TEX dry_lagoon_2p_scenery_uvs_72[53] = {
+ASSET_dry_lagoon_2p_scenery_uvs_72
+};
+
+GJS_ARRAY dry_lagoon_2p_scenery_72_vertex_arrays[4] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_72_vertex_arrays.inc"
+    { dry_lagoon_2p_scenery_72_vertex_arrays_fields_0(dry_lagoon_2p_scenery_positions_72) },
+    { dry_lagoon_2p_scenery_72_vertex_arrays_fields_1(dry_lagoon_2p_scenery_72_vertex_arrays_colors_01) },
+    { dry_lagoon_2p_scenery_72_vertex_arrays_fields_2(dry_lagoon_2p_scenery_uvs_72) },
+    { dry_lagoon_2p_scenery_72_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL dry_lagoon_2p_scenery_materials_139[10] = {
+ASSET_dry_lagoon_2p_scenery_materials_139
+};
+
+Uint8 dry_lagoon_2p_scenery_72_opaque_mesh_sets_display_list[192] __attribute__((aligned(32))) = {
+ASSET_dry_lagoon_2p_scenery_72_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET dry_lagoon_2p_scenery_72_opaque_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_72_opaque_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_72_opaque_mesh_sets_fields_0(dry_lagoon_2p_scenery_materials_139, dry_lagoon_2p_scenery_72_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL dry_lagoon_2p_scenery_72_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_72_model.inc"
+    dry_lagoon_2p_scenery_72_model_fields_0(dry_lagoon_2p_scenery_72_vertex_arrays, NULL, dry_lagoon_2p_scenery_72_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_72 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_72.inc"
+    dry_lagoon_2p_scenery_object_72_fields_0(&dry_lagoon_2p_scenery_72_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_73_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_73_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_73_model_mesh_sets_polygon_indices[16] = {
+ASSET_dry_lagoon_2p_scenery_73_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_73_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_73_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_73_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_73_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_73_positions[12] = {
+ASSET_dry_lagoon_2p_scenery_73_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_73_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_73_model.inc"
+    dry_lagoon_2p_scenery_73_model_fields_0(dry_lagoon_2p_scenery_73_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_73_model_mesh_sets, dry_lagoon_2p_scenery_73_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_73 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_73.inc"
+    dry_lagoon_2p_scenery_object_73_fields_0(&dry_lagoon_2p_scenery_73_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_74_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_74_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_74_model_mesh_sets_polygon_indices[18] = {
+ASSET_dry_lagoon_2p_scenery_74_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_74_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_74_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_74_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_74_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_74_positions[9] = {
+ASSET_dry_lagoon_2p_scenery_74_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_74_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_74_model.inc"
+    dry_lagoon_2p_scenery_74_model_fields_0(dry_lagoon_2p_scenery_74_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_74_model_mesh_sets, dry_lagoon_2p_scenery_74_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_74 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_74.inc"
+    dry_lagoon_2p_scenery_object_74_fields_0(&dry_lagoon_2p_scenery_74_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_75_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_75_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_75_model_mesh_sets_polygon_indices[36] = {
+ASSET_dry_lagoon_2p_scenery_75_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_75_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_75_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_75_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_75_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_75_positions[16] = {
+ASSET_dry_lagoon_2p_scenery_75_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_75_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_75_model.inc"
+    dry_lagoon_2p_scenery_75_model_fields_0(dry_lagoon_2p_scenery_75_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_75_model_mesh_sets, dry_lagoon_2p_scenery_75_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_75 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_75.inc"
+    dry_lagoon_2p_scenery_object_75_fields_0(&dry_lagoon_2p_scenery_75_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_76_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_76_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_76_model_mesh_sets_polygon_indices[270] = {
+ASSET_dry_lagoon_2p_scenery_76_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_76_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_76_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_76_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_76_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_76_positions[124] = {
+ASSET_dry_lagoon_2p_scenery_76_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_76_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_76_model.inc"
+    dry_lagoon_2p_scenery_76_model_fields_0(dry_lagoon_2p_scenery_76_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_76_model_mesh_sets, dry_lagoon_2p_scenery_76_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_76 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_76.inc"
+    dry_lagoon_2p_scenery_object_76_fields_0(&dry_lagoon_2p_scenery_76_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_77_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_77_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_77_model_mesh_sets_polygon_indices[24] = {
+ASSET_dry_lagoon_2p_scenery_77_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_77_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_77_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_77_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_77_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_77_positions[20] = {
+ASSET_dry_lagoon_2p_scenery_77_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_77_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_77_model.inc"
+    dry_lagoon_2p_scenery_77_model_fields_0(dry_lagoon_2p_scenery_77_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_77_model_mesh_sets, dry_lagoon_2p_scenery_77_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_77 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_77.inc"
+    dry_lagoon_2p_scenery_object_77_fields_0(&dry_lagoon_2p_scenery_77_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_78_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_78_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_78_model_mesh_sets_polygon_indices[12] = {
+ASSET_dry_lagoon_2p_scenery_78_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_78_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_78_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_78_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_78_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_78_positions[7] = {
+ASSET_dry_lagoon_2p_scenery_78_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_78_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_78_model.inc"
+    dry_lagoon_2p_scenery_78_model_fields_0(dry_lagoon_2p_scenery_78_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_78_model_mesh_sets, dry_lagoon_2p_scenery_78_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_78 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_78.inc"
+    dry_lagoon_2p_scenery_object_78_fields_0(&dry_lagoon_2p_scenery_78_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_79_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_79_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_79_model_mesh_sets_polygon_indices[26] = {
+ASSET_dry_lagoon_2p_scenery_79_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_79_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_79_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_79_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_79_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_79_positions[20] = {
+ASSET_dry_lagoon_2p_scenery_79_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_79_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_79_model.inc"
+    dry_lagoon_2p_scenery_79_model_fields_0(dry_lagoon_2p_scenery_79_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_79_model_mesh_sets, dry_lagoon_2p_scenery_79_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_79 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_79.inc"
+    dry_lagoon_2p_scenery_object_79_fields_0(&dry_lagoon_2p_scenery_79_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_80_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_80_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_80_model_mesh_sets_polygon_indices[26] = {
+ASSET_dry_lagoon_2p_scenery_80_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_80_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_80_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_80_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_80_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_80_positions[20] = {
+ASSET_dry_lagoon_2p_scenery_80_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_80_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_80_model.inc"
+    dry_lagoon_2p_scenery_80_model_fields_0(dry_lagoon_2p_scenery_80_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_80_model_mesh_sets, dry_lagoon_2p_scenery_80_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_80 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_80.inc"
+    dry_lagoon_2p_scenery_object_80_fields_0(&dry_lagoon_2p_scenery_80_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_81_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_81_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_81_model_mesh_sets_polygon_indices[52] = {
+ASSET_dry_lagoon_2p_scenery_81_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_81_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_81_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_81_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_81_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_81_positions[40] = {
+ASSET_dry_lagoon_2p_scenery_81_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_81_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_81_model.inc"
+    dry_lagoon_2p_scenery_81_model_fields_0(dry_lagoon_2p_scenery_81_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_81_model_mesh_sets, dry_lagoon_2p_scenery_81_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_81 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_81.inc"
+    dry_lagoon_2p_scenery_object_81_fields_0(&dry_lagoon_2p_scenery_81_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_82_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_82_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_82_model_mesh_sets_polygon_indices[52] = {
+ASSET_dry_lagoon_2p_scenery_82_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_82_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_82_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_82_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_82_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_82_positions[40] = {
+ASSET_dry_lagoon_2p_scenery_82_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_82_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_82_model.inc"
+    dry_lagoon_2p_scenery_82_model_fields_0(dry_lagoon_2p_scenery_82_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_82_model_mesh_sets, dry_lagoon_2p_scenery_82_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_82 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_82.inc"
+    dry_lagoon_2p_scenery_object_82_fields_0(&dry_lagoon_2p_scenery_82_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_83_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_83_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_83_model_mesh_sets_polygon_indices[52] = {
+ASSET_dry_lagoon_2p_scenery_83_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_83_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_83_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_83_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_83_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_83_positions[40] = {
+ASSET_dry_lagoon_2p_scenery_83_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_83_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_83_model.inc"
+    dry_lagoon_2p_scenery_83_model_fields_0(dry_lagoon_2p_scenery_83_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_83_model_mesh_sets, dry_lagoon_2p_scenery_83_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_83 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_83.inc"
+    dry_lagoon_2p_scenery_object_83_fields_0(&dry_lagoon_2p_scenery_83_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_84_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_84_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_84_model_mesh_sets_polygon_indices[52] = {
+ASSET_dry_lagoon_2p_scenery_84_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_84_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_84_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_84_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_84_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_84_positions[40] = {
+ASSET_dry_lagoon_2p_scenery_84_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_84_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_84_model.inc"
+    dry_lagoon_2p_scenery_84_model_fields_0(dry_lagoon_2p_scenery_84_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_84_model_mesh_sets, dry_lagoon_2p_scenery_84_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_84 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_84.inc"
+    dry_lagoon_2p_scenery_object_84_fields_0(&dry_lagoon_2p_scenery_84_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_85_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_85_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_85_model_mesh_sets_polygon_indices[52] = {
+ASSET_dry_lagoon_2p_scenery_85_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_85_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_85_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_85_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_85_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_85_positions[40] = {
+ASSET_dry_lagoon_2p_scenery_85_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_85_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_85_model.inc"
+    dry_lagoon_2p_scenery_85_model_fields_0(dry_lagoon_2p_scenery_85_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_85_model_mesh_sets, dry_lagoon_2p_scenery_85_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_85 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_85.inc"
+    dry_lagoon_2p_scenery_object_85_fields_0(&dry_lagoon_2p_scenery_85_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_86_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_86_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_86_model_mesh_sets_polygon_indices[62] = {
+ASSET_dry_lagoon_2p_scenery_86_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_86_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_86_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_86_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_86_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_86_positions[24] = {
+ASSET_dry_lagoon_2p_scenery_86_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_86_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_86_model.inc"
+    dry_lagoon_2p_scenery_86_model_fields_0(dry_lagoon_2p_scenery_86_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_86_model_mesh_sets, dry_lagoon_2p_scenery_86_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_86 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_86.inc"
+    dry_lagoon_2p_scenery_object_86_fields_0(&dry_lagoon_2p_scenery_86_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_87_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_87_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_87_model_mesh_sets_polygon_indices[38] = {
+ASSET_dry_lagoon_2p_scenery_87_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_87_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_87_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_87_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_87_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_87_positions[18] = {
+ASSET_dry_lagoon_2p_scenery_87_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_87_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_87_model.inc"
+    dry_lagoon_2p_scenery_87_model_fields_0(dry_lagoon_2p_scenery_87_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_87_model_mesh_sets, dry_lagoon_2p_scenery_87_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_87 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_87.inc"
+    dry_lagoon_2p_scenery_object_87_fields_0(&dry_lagoon_2p_scenery_87_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_88_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_88_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_model_05_mesh_sets_polygon_indices[28] = {
+ASSET_dry_lagoon_2p_scenery_model_05_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_model_05_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_model_05_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_model_05_mesh_sets_fields_0(dry_lagoon_2p_scenery_model_05_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_88_positions[12] = {
+ASSET_dry_lagoon_2p_scenery_88_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_model_05 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_model_05.inc"
+    dry_lagoon_2p_scenery_model_05_fields_0(dry_lagoon_2p_scenery_88_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_model_05_mesh_sets, dry_lagoon_2p_scenery_88_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_88 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_88.inc"
+    dry_lagoon_2p_scenery_object_88_fields_0(&dry_lagoon_2p_scenery_model_05, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_89_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_89_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_89_model_mesh_sets_polygon_indices[28] = {
+ASSET_dry_lagoon_2p_scenery_89_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_89_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_89_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_89_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_89_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_89_positions[12] = {
+ASSET_dry_lagoon_2p_scenery_89_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_89_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_89_model.inc"
+    dry_lagoon_2p_scenery_89_model_fields_0(dry_lagoon_2p_scenery_89_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_89_model_mesh_sets, dry_lagoon_2p_scenery_89_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_89 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_89.inc"
+    dry_lagoon_2p_scenery_object_89_fields_0(&dry_lagoon_2p_scenery_89_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_90_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_90_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_90_model_mesh_sets_polygon_indices[28] = {
+ASSET_dry_lagoon_2p_scenery_90_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_90_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_90_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_90_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_90_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_90_positions[12] = {
+ASSET_dry_lagoon_2p_scenery_90_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_90_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_90_model.inc"
+    dry_lagoon_2p_scenery_90_model_fields_0(dry_lagoon_2p_scenery_90_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_90_model_mesh_sets, dry_lagoon_2p_scenery_90_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_90 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_90.inc"
+    dry_lagoon_2p_scenery_object_90_fields_0(&dry_lagoon_2p_scenery_90_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_91_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_91_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_91_model_mesh_sets_polygon_indices[58] = {
+ASSET_dry_lagoon_2p_scenery_91_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_91_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_91_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_91_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_91_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_91_positions[22] = {
+ASSET_dry_lagoon_2p_scenery_91_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_91_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_91_model.inc"
+    dry_lagoon_2p_scenery_91_model_fields_0(dry_lagoon_2p_scenery_91_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_91_model_mesh_sets, dry_lagoon_2p_scenery_91_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_91 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_91.inc"
+    dry_lagoon_2p_scenery_object_91_fields_0(&dry_lagoon_2p_scenery_91_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_92_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_92_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_92_model_mesh_sets_polygon_indices[6] = {
+ASSET_dry_lagoon_2p_scenery_92_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_92_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_92_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_92_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_92_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_92_positions[4] = {
+ASSET_dry_lagoon_2p_scenery_92_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_92_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_92_model.inc"
+    dry_lagoon_2p_scenery_92_model_fields_0(dry_lagoon_2p_scenery_92_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_92_model_mesh_sets, dry_lagoon_2p_scenery_92_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_92 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_92.inc"
+    dry_lagoon_2p_scenery_object_92_fields_0(&dry_lagoon_2p_scenery_92_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_93_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_93_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_93_model_mesh_sets_polygon_indices[116] = {
+ASSET_dry_lagoon_2p_scenery_93_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_93_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_93_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_93_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_93_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_93_positions[46] = {
+ASSET_dry_lagoon_2p_scenery_93_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_93_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_93_model.inc"
+    dry_lagoon_2p_scenery_93_model_fields_0(dry_lagoon_2p_scenery_93_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_93_model_mesh_sets, dry_lagoon_2p_scenery_93_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_93 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_93.inc"
+    dry_lagoon_2p_scenery_object_93_fields_0(&dry_lagoon_2p_scenery_93_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_94_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_94_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_94_model_mesh_sets_polygon_indices[42] = {
+ASSET_dry_lagoon_2p_scenery_94_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_94_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_94_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_94_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_94_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_94_positions[26] = {
+ASSET_dry_lagoon_2p_scenery_94_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_94_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_94_model.inc"
+    dry_lagoon_2p_scenery_94_model_fields_0(dry_lagoon_2p_scenery_94_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_94_model_mesh_sets, dry_lagoon_2p_scenery_94_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_94 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_94.inc"
+    dry_lagoon_2p_scenery_object_94_fields_0(&dry_lagoon_2p_scenery_94_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_95_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_95_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_95_model_mesh_sets_polygon_indices[48] = {
+ASSET_dry_lagoon_2p_scenery_95_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_95_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_95_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_95_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_95_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_95_positions[30] = {
+ASSET_dry_lagoon_2p_scenery_95_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_95_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_95_model.inc"
+    dry_lagoon_2p_scenery_95_model_fields_0(dry_lagoon_2p_scenery_95_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_95_model_mesh_sets, dry_lagoon_2p_scenery_95_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_95 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_95.inc"
+    dry_lagoon_2p_scenery_object_95_fields_0(&dry_lagoon_2p_scenery_95_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_96_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_96_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_96_model_mesh_sets_polygon_indices[46] = {
+ASSET_dry_lagoon_2p_scenery_96_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_96_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_96_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_96_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_96_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_96_positions[26] = {
+ASSET_dry_lagoon_2p_scenery_96_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_96_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_96_model.inc"
+    dry_lagoon_2p_scenery_96_model_fields_0(dry_lagoon_2p_scenery_96_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_96_model_mesh_sets, dry_lagoon_2p_scenery_96_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_96 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_96.inc"
+    dry_lagoon_2p_scenery_object_96_fields_0(&dry_lagoon_2p_scenery_96_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_97_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_97_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_97_model_mesh_sets_polygon_indices[48] = {
+ASSET_dry_lagoon_2p_scenery_97_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_97_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_97_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_97_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_97_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_97_positions[24] = {
+ASSET_dry_lagoon_2p_scenery_97_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_97_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_97_model.inc"
+    dry_lagoon_2p_scenery_97_model_fields_0(dry_lagoon_2p_scenery_97_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_97_model_mesh_sets, dry_lagoon_2p_scenery_97_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_97 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_97.inc"
+    dry_lagoon_2p_scenery_object_97_fields_0(&dry_lagoon_2p_scenery_97_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_98_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_98_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_98_model_mesh_sets_polygon_indices[48] = {
+ASSET_dry_lagoon_2p_scenery_98_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_98_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_98_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_98_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_98_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_98_positions[24] = {
+ASSET_dry_lagoon_2p_scenery_98_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_98_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_98_model.inc"
+    dry_lagoon_2p_scenery_98_model_fields_0(dry_lagoon_2p_scenery_98_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_98_model_mesh_sets, dry_lagoon_2p_scenery_98_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_98 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_98.inc"
+    dry_lagoon_2p_scenery_object_98_fields_0(&dry_lagoon_2p_scenery_98_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_99_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_99_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_99_model_mesh_sets_polygon_indices[30] = {
+ASSET_dry_lagoon_2p_scenery_99_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_99_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_99_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_99_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_99_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_99_positions[16] = {
+ASSET_dry_lagoon_2p_scenery_99_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_99_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_99_model.inc"
+    dry_lagoon_2p_scenery_99_model_fields_0(dry_lagoon_2p_scenery_99_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_99_model_mesh_sets, dry_lagoon_2p_scenery_99_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_99 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_99.inc"
+    dry_lagoon_2p_scenery_object_99_fields_0(&dry_lagoon_2p_scenery_99_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_100_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_100_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_100_model_mesh_sets_polygon_indices[48] = {
+ASSET_dry_lagoon_2p_scenery_100_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_100_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_100_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_100_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_100_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_100_positions[24] = {
+ASSET_dry_lagoon_2p_scenery_100_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_100_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_100_model.inc"
+    dry_lagoon_2p_scenery_100_model_fields_0(dry_lagoon_2p_scenery_100_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_100_model_mesh_sets, dry_lagoon_2p_scenery_100_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_100 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_100.inc"
+    dry_lagoon_2p_scenery_object_100_fields_0(&dry_lagoon_2p_scenery_100_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_101_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_101_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_101_model_mesh_sets_polygon_indices[134] = {
+ASSET_dry_lagoon_2p_scenery_101_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_101_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_101_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_101_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_101_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_101_positions[58] = {
+ASSET_dry_lagoon_2p_scenery_101_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_101_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_101_model.inc"
+    dry_lagoon_2p_scenery_101_model_fields_0(dry_lagoon_2p_scenery_101_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_101_model_mesh_sets, dry_lagoon_2p_scenery_101_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_101 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_101.inc"
+    dry_lagoon_2p_scenery_object_101_fields_0(&dry_lagoon_2p_scenery_101_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_102_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_102_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_102_model_mesh_sets_polygon_indices[118] = {
+ASSET_dry_lagoon_2p_scenery_102_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_102_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_102_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_102_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_102_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_102_positions[52] = {
+ASSET_dry_lagoon_2p_scenery_102_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_102_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_102_model.inc"
+    dry_lagoon_2p_scenery_102_model_fields_0(dry_lagoon_2p_scenery_102_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_102_model_mesh_sets, dry_lagoon_2p_scenery_102_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_102 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_102.inc"
+    dry_lagoon_2p_scenery_object_102_fields_0(&dry_lagoon_2p_scenery_102_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_103_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_103_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_103_model_mesh_sets_polygon_indices[30] = {
+ASSET_dry_lagoon_2p_scenery_103_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_103_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_103_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_103_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_103_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_103_positions[24] = {
+ASSET_dry_lagoon_2p_scenery_103_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_103_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_103_model.inc"
+    dry_lagoon_2p_scenery_103_model_fields_0(dry_lagoon_2p_scenery_103_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_103_model_mesh_sets, dry_lagoon_2p_scenery_103_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_103 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_103.inc"
+    dry_lagoon_2p_scenery_object_103_fields_0(&dry_lagoon_2p_scenery_103_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_104_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_104_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_104_model_mesh_sets_polygon_indices[16] = {
+ASSET_dry_lagoon_2p_scenery_104_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_104_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_104_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_104_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_104_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_104_positions[12] = {
+ASSET_dry_lagoon_2p_scenery_104_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_104_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_104_model.inc"
+    dry_lagoon_2p_scenery_104_model_fields_0(dry_lagoon_2p_scenery_104_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_104_model_mesh_sets, dry_lagoon_2p_scenery_104_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_104 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_104.inc"
+    dry_lagoon_2p_scenery_object_104_fields_0(&dry_lagoon_2p_scenery_104_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_105_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_105_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_105_model_mesh_sets_polygon_indices[104] = {
+ASSET_dry_lagoon_2p_scenery_105_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_105_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_105_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_105_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_105_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_105_positions[42] = {
+ASSET_dry_lagoon_2p_scenery_105_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_105_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_105_model.inc"
+    dry_lagoon_2p_scenery_105_model_fields_0(dry_lagoon_2p_scenery_105_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_105_model_mesh_sets, dry_lagoon_2p_scenery_105_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_105 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_105.inc"
+    dry_lagoon_2p_scenery_object_105_fields_0(&dry_lagoon_2p_scenery_105_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_106_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_106_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_106_model_mesh_sets_polygon_indices[98] = {
+ASSET_dry_lagoon_2p_scenery_106_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_106_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_106_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_106_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_106_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_106_positions[42] = {
+ASSET_dry_lagoon_2p_scenery_106_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_106_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_106_model.inc"
+    dry_lagoon_2p_scenery_106_model_fields_0(dry_lagoon_2p_scenery_106_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_106_model_mesh_sets, dry_lagoon_2p_scenery_106_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_106 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_106.inc"
+    dry_lagoon_2p_scenery_object_106_fields_0(&dry_lagoon_2p_scenery_106_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_107_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_107_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_107_model_mesh_sets_polygon_indices[98] = {
+ASSET_dry_lagoon_2p_scenery_107_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_107_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_107_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_107_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_107_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_107_positions[42] = {
+ASSET_dry_lagoon_2p_scenery_107_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_107_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_107_model.inc"
+    dry_lagoon_2p_scenery_107_model_fields_0(dry_lagoon_2p_scenery_107_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_107_model_mesh_sets, dry_lagoon_2p_scenery_107_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_107 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_107.inc"
+    dry_lagoon_2p_scenery_object_107_fields_0(&dry_lagoon_2p_scenery_107_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_108_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_108_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_108_model_mesh_sets_polygon_indices[220] = {
+ASSET_dry_lagoon_2p_scenery_108_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_108_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_108_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_108_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_108_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_108_positions[93] = {
+ASSET_dry_lagoon_2p_scenery_108_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_108_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_108_model.inc"
+    dry_lagoon_2p_scenery_108_model_fields_0(dry_lagoon_2p_scenery_108_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_108_model_mesh_sets, dry_lagoon_2p_scenery_108_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_108 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_108.inc"
+    dry_lagoon_2p_scenery_object_108_fields_0(&dry_lagoon_2p_scenery_108_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_109_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_109_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_109_model_mesh_sets_polygon_indices[54] = {
+ASSET_dry_lagoon_2p_scenery_109_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_109_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_109_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_109_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_109_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_109_positions[23] = {
+ASSET_dry_lagoon_2p_scenery_109_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_109_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_109_model.inc"
+    dry_lagoon_2p_scenery_109_model_fields_0(dry_lagoon_2p_scenery_109_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_109_model_mesh_sets, dry_lagoon_2p_scenery_109_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_109 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_109.inc"
+    dry_lagoon_2p_scenery_object_109_fields_0(&dry_lagoon_2p_scenery_109_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_110_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_110_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_110_model_mesh_sets_polygon_indices[54] = {
+ASSET_dry_lagoon_2p_scenery_110_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_110_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_110_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_110_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_110_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_110_positions[25] = {
+ASSET_dry_lagoon_2p_scenery_110_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_110_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_110_model.inc"
+    dry_lagoon_2p_scenery_110_model_fields_0(dry_lagoon_2p_scenery_110_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_110_model_mesh_sets, dry_lagoon_2p_scenery_110_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_110 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_110.inc"
+    dry_lagoon_2p_scenery_object_110_fields_0(&dry_lagoon_2p_scenery_110_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_111_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_111_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_111_model_mesh_sets_polygon_indices[44] = {
+ASSET_dry_lagoon_2p_scenery_111_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_111_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_111_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_111_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_111_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_111_positions[20] = {
+ASSET_dry_lagoon_2p_scenery_111_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_111_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_111_model.inc"
+    dry_lagoon_2p_scenery_111_model_fields_0(dry_lagoon_2p_scenery_111_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_111_model_mesh_sets, dry_lagoon_2p_scenery_111_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_111 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_111.inc"
+    dry_lagoon_2p_scenery_object_111_fields_0(&dry_lagoon_2p_scenery_111_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_112_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_112_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_112_model_mesh_sets_polygon_indices[40] = {
+ASSET_dry_lagoon_2p_scenery_112_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_112_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_112_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_112_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_112_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_112_positions[20] = {
+ASSET_dry_lagoon_2p_scenery_112_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_112_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_112_model.inc"
+    dry_lagoon_2p_scenery_112_model_fields_0(dry_lagoon_2p_scenery_112_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_112_model_mesh_sets, dry_lagoon_2p_scenery_112_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_112 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_112.inc"
+    dry_lagoon_2p_scenery_object_112_fields_0(&dry_lagoon_2p_scenery_112_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_113_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_113_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_113_model_mesh_sets_polygon_indices[50] = {
+ASSET_dry_lagoon_2p_scenery_113_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_113_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_113_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_113_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_113_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_113_positions[26] = {
+ASSET_dry_lagoon_2p_scenery_113_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_113_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_113_model.inc"
+    dry_lagoon_2p_scenery_113_model_fields_0(dry_lagoon_2p_scenery_113_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_113_model_mesh_sets, dry_lagoon_2p_scenery_113_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_113 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_113.inc"
+    dry_lagoon_2p_scenery_object_113_fields_0(&dry_lagoon_2p_scenery_113_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_114_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_114_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_114_model_mesh_sets_polygon_indices[76] = {
+ASSET_dry_lagoon_2p_scenery_114_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_114_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_114_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_114_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_114_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_114_positions[31] = {
+ASSET_dry_lagoon_2p_scenery_114_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_114_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_114_model.inc"
+    dry_lagoon_2p_scenery_114_model_fields_0(dry_lagoon_2p_scenery_114_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_114_model_mesh_sets, dry_lagoon_2p_scenery_114_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_114 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_114.inc"
+    dry_lagoon_2p_scenery_object_114_fields_0(&dry_lagoon_2p_scenery_114_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_115_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_115_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_115_model_mesh_sets_polygon_indices[36] = {
+ASSET_dry_lagoon_2p_scenery_115_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_115_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_115_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_115_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_115_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_115_positions[16] = {
+ASSET_dry_lagoon_2p_scenery_115_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_115_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_115_model.inc"
+    dry_lagoon_2p_scenery_115_model_fields_0(dry_lagoon_2p_scenery_115_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_115_model_mesh_sets, dry_lagoon_2p_scenery_115_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_115 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_115.inc"
+    dry_lagoon_2p_scenery_object_115_fields_0(&dry_lagoon_2p_scenery_115_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_116_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_116_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_116_model_mesh_sets_polygon_indices[102] = {
+ASSET_dry_lagoon_2p_scenery_116_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_116_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_116_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_116_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_116_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_116_positions[49] = {
+ASSET_dry_lagoon_2p_scenery_116_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_116_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_116_model.inc"
+    dry_lagoon_2p_scenery_116_model_fields_0(dry_lagoon_2p_scenery_116_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_116_model_mesh_sets, dry_lagoon_2p_scenery_116_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_116 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_116.inc"
+    dry_lagoon_2p_scenery_object_116_fields_0(&dry_lagoon_2p_scenery_116_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_117_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_117_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_117_model_mesh_sets_polygon_indices[30] = {
+ASSET_dry_lagoon_2p_scenery_117_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_117_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_117_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_117_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_117_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_117_positions[18] = {
+ASSET_dry_lagoon_2p_scenery_117_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_117_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_117_model.inc"
+    dry_lagoon_2p_scenery_117_model_fields_0(dry_lagoon_2p_scenery_117_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_117_model_mesh_sets, dry_lagoon_2p_scenery_117_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_117 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_117.inc"
+    dry_lagoon_2p_scenery_object_117_fields_0(&dry_lagoon_2p_scenery_117_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_118_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_118_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_118_model_mesh_sets_polygon_indices[30] = {
+ASSET_dry_lagoon_2p_scenery_118_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_118_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_118_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_118_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_118_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_118_positions[18] = {
+ASSET_dry_lagoon_2p_scenery_118_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_118_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_118_model.inc"
+    dry_lagoon_2p_scenery_118_model_fields_0(dry_lagoon_2p_scenery_118_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_118_model_mesh_sets, dry_lagoon_2p_scenery_118_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_118 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_118.inc"
+    dry_lagoon_2p_scenery_object_118_fields_0(&dry_lagoon_2p_scenery_118_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_119_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_119_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_119_model_mesh_sets_polygon_indices[30] = {
+ASSET_dry_lagoon_2p_scenery_119_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_119_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_119_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_119_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_119_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_119_positions[18] = {
+ASSET_dry_lagoon_2p_scenery_119_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_119_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_119_model.inc"
+    dry_lagoon_2p_scenery_119_model_fields_0(dry_lagoon_2p_scenery_119_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_119_model_mesh_sets, dry_lagoon_2p_scenery_119_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_119 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_119.inc"
+    dry_lagoon_2p_scenery_object_119_fields_0(&dry_lagoon_2p_scenery_119_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_120_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_120_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_120_model_mesh_sets_polygon_indices[30] = {
+ASSET_dry_lagoon_2p_scenery_120_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_120_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_120_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_120_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_120_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_120_positions[18] = {
+ASSET_dry_lagoon_2p_scenery_120_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_120_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_120_model.inc"
+    dry_lagoon_2p_scenery_120_model_fields_0(dry_lagoon_2p_scenery_120_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_120_model_mesh_sets, dry_lagoon_2p_scenery_120_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_120 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_120.inc"
+    dry_lagoon_2p_scenery_object_120_fields_0(&dry_lagoon_2p_scenery_120_model, NULL, NULL)
+};
+
+NJS_MATERIAL dry_lagoon_2p_scenery_121_materials[1] = {
+ASSET_dry_lagoon_2p_scenery_121_materials
+};
+
+Sint16 dry_lagoon_2p_scenery_121_model_mesh_sets_polygon_indices[42] = {
+ASSET_dry_lagoon_2p_scenery_121_model_mesh_sets_polygon_indices
+};
+
+NJS_MESHSET_GC24 dry_lagoon_2p_scenery_121_model_mesh_sets[1] = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_121_model_mesh_sets.inc"
+    { dry_lagoon_2p_scenery_121_model_mesh_sets_fields_0(dry_lagoon_2p_scenery_121_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL) },
+};
+
+NJS_POINT3 dry_lagoon_2p_scenery_121_positions[20] = {
+ASSET_dry_lagoon_2p_scenery_121_positions
+};
+
+NJS_MODEL dry_lagoon_2p_scenery_121_model = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_121_model.inc"
+    dry_lagoon_2p_scenery_121_model_fields_0(dry_lagoon_2p_scenery_121_positions, NULL, (NJS_MESHSET*)&dry_lagoon_2p_scenery_121_model_mesh_sets, dry_lagoon_2p_scenery_121_materials)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_121 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_121.inc"
+    dry_lagoon_2p_scenery_object_121_fields_0(&dry_lagoon_2p_scenery_121_model, NULL, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_122 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_122.inc"
+    dry_lagoon_2p_scenery_object_122_fields_0(&dry_lagoon_2p_scenery_model_01, NULL, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_123 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_123.inc"
+    dry_lagoon_2p_scenery_object_123_fields_0(&dry_lagoon_2p_scenery_model_03, NULL, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_124 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_124.inc"
+    dry_lagoon_2p_scenery_object_124_fields_0(&dry_lagoon_2p_scenery_model_04, NULL, NULL)
+};
+
+GJS_OBJECT dry_lagoon_2p_scenery_object_125 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_125.inc"
+    dry_lagoon_2p_scenery_object_125_fields_0(&dry_lagoon_2p_scenery_model_02, NULL, NULL)
+};
+
+NJS_OBJECT dry_lagoon_2p_scenery_object_126 = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_object_126.inc"
+    dry_lagoon_2p_scenery_object_126_fields_0(&dry_lagoon_2p_scenery_model_05, NULL, NULL)
+};
+
+OBJ_LANDENTRY dry_lagoon_2p_scenery_land_entries[126] __attribute__((aligned(8))) = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_land_entries.inc"
+    { dry_lagoon_2p_scenery_land_entries_fields_0(&dry_lagoon_2p_scenery_object_125, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_1(&dry_lagoon_2p_scenery_object_72, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_2(&dry_lagoon_2p_scenery_object_71, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_3(&dry_lagoon_2p_scenery_object_70, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_4(&dry_lagoon_2p_scenery_object_124, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_5(&dry_lagoon_2p_scenery_object_69, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_6(&dry_lagoon_2p_scenery_object_123, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_7(&dry_lagoon_2p_scenery_object_68, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_8(&dry_lagoon_2p_scenery_object_67, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_9(&dry_lagoon_2p_scenery_object_66, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_10(&dry_lagoon_2p_scenery_object_65, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_11(&dry_lagoon_2p_scenery_object_64, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_12(&dry_lagoon_2p_scenery_object_63, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_13(&dry_lagoon_2p_scenery_object_62, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_14(&dry_lagoon_2p_scenery_object_61, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_15(&dry_lagoon_2p_scenery_object_60, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_16(&dry_lagoon_2p_scenery_object_59, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_17(&dry_lagoon_2p_scenery_object_58, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_18(&dry_lagoon_2p_scenery_object_57, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_19(&dry_lagoon_2p_scenery_object_56, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_20(&dry_lagoon_2p_scenery_object_55, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_21(&dry_lagoon_2p_scenery_object_54, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_22(&dry_lagoon_2p_scenery_object_53, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_23(&dry_lagoon_2p_scenery_object_52, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_24(&dry_lagoon_2p_scenery_object_51, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_25(&dry_lagoon_2p_scenery_object_50, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_26(&dry_lagoon_2p_scenery_object_49, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_27(&dry_lagoon_2p_scenery_object_48, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_28(&dry_lagoon_2p_scenery_object_47, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_29(&dry_lagoon_2p_scenery_object_46, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_30(&dry_lagoon_2p_scenery_object_45, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_31(&dry_lagoon_2p_scenery_object_44, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_32(&dry_lagoon_2p_scenery_object_43, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_33(&dry_lagoon_2p_scenery_object_42, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_34(&dry_lagoon_2p_scenery_object_41, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_35(&dry_lagoon_2p_scenery_object_40, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_36(&dry_lagoon_2p_scenery_object_122, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_37(&dry_lagoon_2p_scenery_object_39, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_38(&dry_lagoon_2p_scenery_object_38, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_39(&dry_lagoon_2p_scenery_object_37, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_40(&dry_lagoon_2p_scenery_object_36, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_41(&dry_lagoon_2p_scenery_object_35, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_42(&dry_lagoon_2p_scenery_object_34, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_43(&dry_lagoon_2p_scenery_object_33, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_44(&dry_lagoon_2p_scenery_object_32, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_45(&dry_lagoon_2p_scenery_object_31, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_46(&dry_lagoon_2p_scenery_object_30, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_47(&dry_lagoon_2p_scenery_object_29, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_48(&dry_lagoon_2p_scenery_object_28, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_49(&dry_lagoon_2p_scenery_object_27, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_50(&dry_lagoon_2p_scenery_object_26, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_51(&dry_lagoon_2p_scenery_object_25, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_52(&dry_lagoon_2p_scenery_object_24, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_53(&dry_lagoon_2p_scenery_object_23, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_54(&dry_lagoon_2p_scenery_object_22, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_55(&dry_lagoon_2p_scenery_object_21, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_56(&dry_lagoon_2p_scenery_object_20, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_57(&dry_lagoon_2p_scenery_object_19, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_58(&dry_lagoon_2p_scenery_object_18, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_59(&dry_lagoon_2p_scenery_object_17, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_60(&dry_lagoon_2p_scenery_object_16, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_61(&dry_lagoon_2p_scenery_object_15, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_62(&dry_lagoon_2p_scenery_object_14, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_63(&dry_lagoon_2p_scenery_object_13, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_64(&dry_lagoon_2p_scenery_object_12, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_65(&dry_lagoon_2p_scenery_object_11, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_66(&dry_lagoon_2p_scenery_object_10, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_67(&dry_lagoon_2p_scenery_object_09, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_68(&dry_lagoon_2p_scenery_object_08, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_69(&dry_lagoon_2p_scenery_object_07, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_70(&dry_lagoon_2p_scenery_object_06, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_71(&dry_lagoon_2p_scenery_object_05, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_72(&dry_lagoon_2p_scenery_object_04, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_73(&dry_lagoon_2p_scenery_object_03, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_74(&dry_lagoon_2p_scenery_object_02, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_75(&dry_lagoon_2p_scenery_object_01, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_76(&dry_lagoon_2p_scenery_object_73, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_77(&dry_lagoon_2p_scenery_object_74, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_78(&dry_lagoon_2p_scenery_object_75, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_79(&dry_lagoon_2p_scenery_object_76, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_80(&dry_lagoon_2p_scenery_object_77, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_81(&dry_lagoon_2p_scenery_object_78, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_82(&dry_lagoon_2p_scenery_object_79, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_83(&dry_lagoon_2p_scenery_object_80, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_84(&dry_lagoon_2p_scenery_object_81, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_85(&dry_lagoon_2p_scenery_object_82, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_86(&dry_lagoon_2p_scenery_object_83, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_87(&dry_lagoon_2p_scenery_object_84, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_88(&dry_lagoon_2p_scenery_object_85, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_89(&dry_lagoon_2p_scenery_object_86, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_90(&dry_lagoon_2p_scenery_object_87, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_91(&dry_lagoon_2p_scenery_object_126, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_92(&dry_lagoon_2p_scenery_object_88, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_93(&dry_lagoon_2p_scenery_object_89, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_94(&dry_lagoon_2p_scenery_object_90, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_95(&dry_lagoon_2p_scenery_object_91, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_96(&dry_lagoon_2p_scenery_object_92, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_97(&dry_lagoon_2p_scenery_object_93, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_98(&dry_lagoon_2p_scenery_object_94, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_99(&dry_lagoon_2p_scenery_object_95, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_100(&dry_lagoon_2p_scenery_object_96, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_101(&dry_lagoon_2p_scenery_object_97, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_102(&dry_lagoon_2p_scenery_object_98, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_103(&dry_lagoon_2p_scenery_object_99, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_104(&dry_lagoon_2p_scenery_object_100, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_105(&dry_lagoon_2p_scenery_object_101, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_106(&dry_lagoon_2p_scenery_object_102, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_107(&dry_lagoon_2p_scenery_object_103, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_108(&dry_lagoon_2p_scenery_object_104, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_109(&dry_lagoon_2p_scenery_object_105, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_110(&dry_lagoon_2p_scenery_object_106, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_111(&dry_lagoon_2p_scenery_object_107, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_112(&dry_lagoon_2p_scenery_object_108, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_113(&dry_lagoon_2p_scenery_object_109, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_114(&dry_lagoon_2p_scenery_object_110, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_115(&dry_lagoon_2p_scenery_object_111, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_116(&dry_lagoon_2p_scenery_object_112, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_117(&dry_lagoon_2p_scenery_object_113, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_118(&dry_lagoon_2p_scenery_object_114, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_119(&dry_lagoon_2p_scenery_object_115, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_120(&dry_lagoon_2p_scenery_object_116, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_121(&dry_lagoon_2p_scenery_object_117, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_122(&dry_lagoon_2p_scenery_object_118, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_123(&dry_lagoon_2p_scenery_object_119, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_124(&dry_lagoon_2p_scenery_object_120, NULL) },
+    { dry_lagoon_2p_scenery_land_entries_fields_125(&dry_lagoon_2p_scenery_object_121, NULL) },
+};
+
+char dry_lagoon_2p_landtx46_name[9] __attribute__((aligned(4))) = "landtx46";
+
+OBJ_LANDTABLE dry_lagoon_2p_scenery_land_table = {
+#include "assets/stg46D/dry_lagoon_2p_scenery_land_table.inc"
+    dry_lagoon_2p_scenery_land_table_fields_0(dry_lagoon_2p_scenery_land_entries, NULL, dry_lagoon_2p_landtx46_name, &dry_lagoon_2p_scenery_texture_list)
+};

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_fire_pot_sound_settings_signed_words!.data:0x93150",
+      "format": "asset:s32",
+      "name": "ASSET_death_chamber_fire_pot_sound_settings_signed_words"
+    },
+    {
+      "symbol": "death_chamber_fire_pot_sound_range!.data:0x93154",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_25_data_93154"
+    }
+  ]
+}

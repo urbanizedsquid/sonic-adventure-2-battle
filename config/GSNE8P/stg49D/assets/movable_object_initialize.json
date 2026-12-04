@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "AquaticMine2pMovableObjectBounce!.rodata:0x12e4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AquaticMine2pMovableObjectBounce"
+    },
+    {
+      "symbol": "AquaticMine2pMovableObjectDrag!.rodata:0x12e0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AquaticMine2pMovableObjectDrag"
+    },
+    {
+      "symbol": "AquaticMine2pMovableObjectFadeRadius!.rodata:0x12f0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AquaticMine2pMovableObjectFadeRadius"
+    },
+    {
+      "symbol": "AquaticMine2pMovableObjectFadeThreshold!.rodata:0x12f4",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AquaticMine2pMovableObjectFadeThreshold"
+    },
+    {
+      "symbol": "AquaticMine2pMovableObjectRandomScale!.rodata:0x12d0",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AquaticMine2pMovableObjectRandomScale"
+    },
+    {
+      "symbol": "AquaticMine2pMovableObjectRewardChance!.rodata:0x12e8",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AquaticMine2pMovableObjectRewardChance"
+    },
+    {
+      "symbol": "AquaticMine2pMovableObjectRewardHeight!.rodata:0x12ec",
+      "format": "asset:Fields_R_f32_E",
+      "name": "ASSET_AquaticMine2pMovableObjectRewardHeight"
+    },
+    {
+      "symbol": "AquaticMine2pSceneAlignedScalar!.rodata:0x12f8",
+      "format": "asset:Fields_R_f32_Z4_E",
+      "name": "ASSET_AquaticMine2pSceneAlignedScalar"
+    }
+  ]
+}

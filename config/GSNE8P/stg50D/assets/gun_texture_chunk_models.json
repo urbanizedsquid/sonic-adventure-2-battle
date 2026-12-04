@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_gun_texture_chunk_models_model_polygons!.data:0xb0ff8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_mad_space_2p_gun_texture_chunk_models_model_polygons"
+    },
+    {
+      "symbol": "mad_space_2p_gun_texture_chunk_models_vertices!.data:0xb1144",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_gun_texture_chunk_models_vertices"
+    }
+  ]
+}

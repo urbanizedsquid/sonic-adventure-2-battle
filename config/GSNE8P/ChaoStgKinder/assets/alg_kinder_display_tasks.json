@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkinderAlgKinderDisplayTasksFloatConstant_01!.rodata:0x3748",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlgKinderDisplayTasksFloatConstant_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDisplayTasksFloatConstant_03!.rodata:0x3750",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlgKinderDisplayTasksFloatConstant_03"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDisplayTasksFloatConstant_04!.rodata:0x3754",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlgKinderDisplayTasksFloatConstant_04"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDisplayTasksFloatConstant_05!.rodata:0x3758",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgkinderAlgKinderDisplayTasksFloatConstant_05"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderDisplayTasksTextureAnimationValues!.data:0x444f0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:28",
+      "name": "ASSET_ChaostgkinderAlgKinderDisplayTasksTextureAnimationValues"
+    }
+  ]
+}

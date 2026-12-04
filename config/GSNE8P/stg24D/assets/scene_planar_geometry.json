@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "shared_crazy_gadget_prop_geometry_signed_words!.data:0x7a1c4",
+      "format": "asset:s32",
+      "name": "ASSET_shared_crazy_gadget_prop_geometry_signed_words"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_materials_1!.data:0x7a05c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_materials_1"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_materials_2!.data:0x7a0ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_materials_2"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_meshes_1_1_display_list!.data:0x79e60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_meshes_2_1_display_list!.data:0x7a0c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_meshes_2_2_display_list!.data:0x7a120",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_model_2_vertex_arrays_2_components!.data:0x79f9c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_points!.data:0x79f0c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_points"
+    },
+    {
+      "symbol": "eternal_engine_scene_planar_geometry_textures!.data:0x79fcc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_eternal_engine_scene_planar_geometry_textures"
+    }
+  ]
+}

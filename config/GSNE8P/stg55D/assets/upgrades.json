@@ -1,0 +1,344 @@
+{
+  "members": [
+    {
+      "symbol": "upgrade_item_collision_shapes!.data:0x4c8e4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_upgrade_item_collision_shapes"
+    },
+    {
+      "symbol": "upgrade_item_animated_billboard_size!.data:0x4c9f4",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_animated_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_pickup_glow_y_offset!.data:0x4c9fc",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_pickup_glow_y_offset"
+    },
+    {
+      "symbol": "upgrade_item_particle_velocity_jitter!.data:0x4ca00",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_particle_velocity_jitter"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_initial_size!.data:0x4ca04",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_fast_growing_particle_initial_size!.data:0x4ca08",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_fast_growing_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_indexed_particle_initial_size!.data:0x4ca0c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_indexed_particle_initial_size"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_base_y_velocity!.data:0x4ca10",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_base_y_velocity"
+    },
+    {
+      "symbol": "upgrade_item_orbit_center_billboard_size!.data:0x4ca20",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_orbit_center_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_orbiting_billboard_size!.data:0x4ca24",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_orbiting_billboard_size"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_radius_z!.data:0x4ca2c",
+      "format": "asset:f32",
+      "name": "ASSET_upgrade_item_sprite_orbit_radius_z"
+    },
+    {
+      "symbol": "upgrade_item_animated_billboard_color!.data:0x4c9f8",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_animated_billboard_color"
+    },
+    {
+      "symbol": "upgrade_item_orbit_center_billboard_color!.data:0x4ca28",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_orbit_center_billboard_color"
+    },
+    {
+      "symbol": "upgrade_item_orbiting_sprite_count!.data:0x4ca30",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_orbiting_sprite_count"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_pitch_rate!.data:0x4ca34",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_pitch_rate"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_yaw_rate!.data:0x4ca38",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_yaw_rate"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_pitch_spacing!.data:0x4ca3c",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_pitch_spacing"
+    },
+    {
+      "symbol": "upgrade_item_sprite_orbit_yaw_spacing!.data:0x4ca40",
+      "format": "asset:s32",
+      "name": "ASSET_upgrade_item_sprite_orbit_yaw_spacing"
+    },
+    {
+      "symbol": "upgrade_item_slow_growing_particle_interval!.data:0x4ca14",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_slow_growing_particle_interval"
+    },
+    {
+      "symbol": "upgrade_item_fast_growing_particle_interval!.data:0x4ca18",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_fast_growing_particle_interval"
+    },
+    {
+      "symbol": "upgrade_item_indexed_particle_interval!.data:0x4ca1c",
+      "format": "asset:u32",
+      "name": "ASSET_upgrade_item_indexed_particle_interval"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_01!.data:0x389a0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_01"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_02_model_polygon_commands!.data:0x38e1c",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_lost_colony_2p_upgrades_02_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_02!.data:0x39db0",
+      "format": "asset:CnkNormalStream232",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_02"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_03_model_polygon_commands!.data:0x3b3cc",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_lost_colony_2p_upgrades_03_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_03!.data:0x3b428",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_03"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_04_model_polygon_commands!.data:0x3b52c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lost_colony_2p_upgrades_04_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_04!.data:0x3b69c",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_04"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_05_model_polygon_commands!.data:0x3b8c0",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_lost_colony_2p_upgrades_05_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_05!.data:0x3bc14",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_05"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_06_model_polygon_commands!.data:0x3c018",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_lost_colony_2p_upgrades_06_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_06!.data:0x3c074",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_06"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_07_model_polygon_commands!.data:0x3c178",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_lost_colony_2p_upgrades_07_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_07!.data:0x3c2e8",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_07"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_08_model_polygon_commands!.data:0x3c50c",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_lost_colony_2p_upgrades_08_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_08!.data:0x3d200",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_08"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_09_model_polygon_commands!.data:0x3e42c",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_lost_colony_2p_upgrades_09_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_09!.data:0x3ea24",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_09"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_10_model_polygon_commands!.data:0x3f440",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_lost_colony_2p_upgrades_10_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_10!.data:0x3fb18",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_10"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_11_model_polygon_commands!.data:0x405dc",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_lost_colony_2p_upgrades_11_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_11!.data:0x406dc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_11"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_12_model_polygon_commands!.data:0x40978",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_lost_colony_2p_upgrades_12_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_12!.data:0x40f70",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_12"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_13_model_polygon_commands!.data:0x418fc",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_lost_colony_2p_upgrades_13_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_13!.data:0x41fec",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_13"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_14_model_polygon_commands!.data:0x42a08",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_lost_colony_2p_upgrades_14_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_14!.data:0x42e20",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_14"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_15_model_polygon_commands!.data:0x435b4",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_lost_colony_2p_upgrades_15_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_15!.data:0x43a88",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_15"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_16_model_polygon_commands!.data:0x4424c",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_lost_colony_2p_upgrades_16_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_16!.data:0x443a0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_16"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_17_model_polygon_commands!.data:0x4463c",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_lost_colony_2p_upgrades_17_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_17!.data:0x44e68",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_17"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_18_model_polygon_commands!.data:0x45af4",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_lost_colony_2p_upgrades_18_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_18!.data:0x462b0",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_18"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_19_model_polygon_commands!.data:0x46aec",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_lost_colony_2p_upgrades_19_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_19!.data:0x46cf0",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_19"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_20_model_polygon_commands!.data:0x472bc",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_lost_colony_2p_upgrades_20_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_20!.data:0x4746c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_20"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_21_model_polygon_commands!.data:0x47648",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_lost_colony_2p_upgrades_21_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_21!.data:0x477c0",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_21"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_22_model_polygon_commands!.data:0x47bdc",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_lost_colony_2p_upgrades_22_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_22!.data:0x47de8",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_22"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_23_model_polygon_commands!.data:0x480b4",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_lost_colony_2p_upgrades_23_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_23!.data:0x48be4",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_23"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_24_model_polygon_commands!.data:0x4a140",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_lost_colony_2p_upgrades_24_model_polygon_commands"
+    },
+    {
+      "symbol": "lost_colony_2p_upgrades_vertex_commands_24!.data:0x4adb0",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_lost_colony_2p_upgrades_vertex_commands_24"
+    }
+  ]
+}

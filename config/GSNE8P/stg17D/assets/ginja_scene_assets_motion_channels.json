@@ -1,0 +1,129 @@
+{
+  "members": [
+    {
+      "symbol": "family_collision_shapes!.data:0xbd828",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xbd7dc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xbd804",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xbd808",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xbd80c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xbd810",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0xbd7e0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xbd7ec",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xbd7f8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_float_keys_6!.data:0xbd760",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mission_street_ginja_scene_assets_float_keys_6"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_float_keys_7!.data:0xbd780",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_mission_street_ginja_scene_assets_float_keys_7"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_materials!.data:0xbd02c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mission_street_ginja_scene_assets_materials"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_signed_halfwords!.data:0xbd040",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_mission_street_ginja_scene_assets_signed_halfwords"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_angle_keys_1!.data:0xbd304",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_mission_street_ginja_scene_assets_angle_keys_1"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_angle_keys_2!.data:0xbd3b4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_angle_keys_2"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_angle_keys_3!.data:0xbd494",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_angle_keys_3"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_angle_keys_4!.data:0xbd574",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_angle_keys_4"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_angle_keys_5!.data:0xbd654",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_angle_keys_5"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_float_keys_1!.data:0xbd2a4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_mission_street_ginja_scene_assets_float_keys_1"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_float_keys_2!.data:0xbd344",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_float_keys_2"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_float_keys_3!.data:0xbd424",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_float_keys_3"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_float_keys_4!.data:0xbd504",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_float_keys_4"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_float_keys_5!.data:0xbd5e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_mission_street_ginja_scene_assets_float_keys_5"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_points!.data:0xbd0ac",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_mission_street_ginja_scene_assets_points"
+    },
+    {
+      "symbol": "mission_street_ginja_scene_assets_vectors_2!.data:0xbd178",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_mission_street_ginja_scene_assets_vectors_2"
+    }
+  ]
+}

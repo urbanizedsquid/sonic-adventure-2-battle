@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "AL_StadiumMasterTaskName!.data:0x590",
+      "format": "asset:u8:17",
+      "name": "ASSET_AL_StadiumMasterTaskName"
+    },
+    {
+      "symbol": "CaveMenuEnglishTextureArchive!.data:0x5e4",
+      "format": "asset:u8:20",
+      "name": "ASSET_CaveMenuEnglishTextureArchive"
+    },
+    {
+      "symbol": "CaveMenuJapaneseTextureArchive!.data:0x5d0",
+      "format": "asset:u8:20",
+      "name": "ASSET_CaveMenuJapaneseTextureArchive"
+    },
+    {
+      "symbol": "CaveOmochaoExecTaskName!.data:0x2e4c",
+      "format": "asset:u8:16",
+      "name": "ASSET_CaveOmochaoExecTaskName"
+    },
+    {
+      "symbol": "ChaoStgStadiumEpilogMessage!.data:0x5a4",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoStgStadiumEpilogMessage"
+    },
+    {
+      "symbol": "ChaoStgStadiumPrologMessage!.data:0x578",
+      "format": "asset:u8:23",
+      "name": "ASSET_ChaoStgStadiumPrologMessage"
+    },
+    {
+      "symbol": "StadiumObjectTextureArchive!.data:0x5bc",
+      "format": "asset:u8:19",
+      "name": "ASSET_StadiumObjectTextureArchive"
+    },
+    {
+      "symbol": "StadiumSceneLights!.data:0x538",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_StadiumSceneLights"
+    },
+    {
+      "symbol": "WelcomeTaskName!.data:0x528",
+      "format": "asset:u8:16",
+      "name": "ASSET_WelcomeTaskName"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_10!.data:0x618",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_10"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_10!.data:0x64c",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_10"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao!.data:0x2264",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_polygon_stream_al_cave_omochao"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_01!.data:0x201c",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_01"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_02!.data:0x1dc4",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_02"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_03!.data:0x1580",
+      "format": "asset:Sint16:492",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_03"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_04!.data:0x1210",
+      "format": "asset:Sint16:210",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_04"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_05!.data:0xf90",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_05"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_07!.data:0x9a0",
+      "format": "asset:Sint16:382",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_07"
+    },
+    {
+      "symbol": "polygon_stream_al_cave_omochao_node_08!.data:0x720",
+      "format": "asset:Sint16:146",
+      "name": "ASSET_polygon_stream_al_cave_omochao_node_08"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao!.data:0x23dc",
+      "format": "asset:CnkDiffuseStream23",
+      "name": "ASSET_vertex_stream_al_cave_omochao"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_01!.data:0x2138",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_01"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_02!.data:0x1ef0",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_02"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_03!.data:0x1958",
+      "format": "asset:CnkDiffuseStream65",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_03"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_04!.data:0x13b4",
+      "format": "asset:CnkDiffuseStream23",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_04"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_05!.data:0x10b4",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_05"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_07!.data:0xc9c",
+      "format": "asset:CnkDiffuseStream38",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_07"
+    },
+    {
+      "symbol": "vertex_stream_al_cave_omochao_node_08!.data:0x844",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_vertex_stream_al_cave_omochao_node_08"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_attachment_animated_child_model_polygons!.data:0x11a4",
+      "format": "asset:Sint16:240",
+      "name": "ASSET_lbl_10_data_8A824"
+    },
+    {
+      "symbol": "metal_harbor_attachment_animated_child_model_vertices!.data:0x1384",
+      "format": "asset:CnkDiffuseStream57",
+      "name": "ASSET_lbl_10_data_8AA04"
+    }
+  ]
+}

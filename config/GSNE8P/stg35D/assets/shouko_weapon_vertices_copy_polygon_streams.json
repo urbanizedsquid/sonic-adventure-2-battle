@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_kyoko_enemy_chunk_object_6_child_model_vertex_stream!.data:0x126da4",
+      "format": "asset:Fields_R_u32_u16_u16_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shouko_weapon_vertices_copy_polygon_streams_vertex_stream"
+    },
+    {
+      "symbol": "cannons_core_eggman_kyoko_enemy_chunk_object_6_child_model_polygon_stream!.data:0x126d20",
+      "format": "asset:Sint16:66",
+      "name": "ASSET_shouko_weapon_vertices_copy_polygon_streams"
+    }
+  ]
+}

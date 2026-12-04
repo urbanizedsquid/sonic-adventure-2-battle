@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "egg_quarters_camera_lower_rect_height!.rodata:0x158",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_158"
+    },
+    {
+      "symbol": "egg_quarters_camera_lower_rect_max_x!.rodata:0x150",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_150"
+    },
+    {
+      "symbol": "egg_quarters_camera_lower_rect_min_z!.rodata:0x154",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_154"
+    },
+    {
+      "symbol": "egg_quarters_camera_rects_z_boundary!.rodata:0x144",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_144"
+    },
+    {
+      "symbol": "egg_quarters_camera_upper_rect_max_z!.rodata:0x148",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_148"
+    },
+    {
+      "symbol": "egg_quarters_camera_upper_rect_max_x_and_height!.rodata:0x134",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_134"
+    },
+    {
+      "symbol": "egg_quarters_camera_lower_rect_min_x!.rodata:0x14c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_14C"
+    },
+    {
+      "symbol": "egg_quarters_camera_outside_rects_height!.rodata:0x15c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_15C"
+    },
+    {
+      "symbol": "egg_quarters_camera_upper_rect_min_x!.rodata:0x140",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_140"
+    },
+    {
+      "symbol": "egg_quarters_patrol_region_middle_z_boundary!.rodata:0x17c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_17C"
+    },
+    {
+      "symbol": "egg_quarters_patrol_region_far_z_boundary!.rodata:0x178",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_178"
+    },
+    {
+      "symbol": "egg_quarters_far_model_distance!.rodata:0x160",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_160"
+    },
+    {
+      "symbol": "egg_quarters_patrol_region_inner_right_x_boundary!.rodata:0x194",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_194"
+    },
+    {
+      "symbol": "egg_quarters_near_model_distance!.rodata:0x168",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_168"
+    },
+    {
+      "symbol": "egg_quarters_patrol_center_region_z_boundary!.rodata:0x198",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_198"
+    },
+    {
+      "symbol": "egg_quarters_patrol_region_outer_right_x_boundary!.rodata:0x188",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_188"
+    },
+    {
+      "symbol": "egg_quarters_patrol_side_regions_z_boundary!.rodata:0x190",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_190"
+    },
+    {
+      "symbol": "egg_quarters_patrol_middle_region_left_x_boundary!.rodata:0x180",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_180"
+    },
+    {
+      "symbol": "egg_quarters_patrol_region_inner_left_x_boundary!.rodata:0x18c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_18C"
+    },
+    {
+      "symbol": "egg_quarters_patrol_region_outer_left_x_boundary!.rodata:0x184",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_184"
+    },
+    {
+      "symbol": "egg_quarters_water_visibility_projection_half_angle!.rodata:0x174",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_174"
+    },
+    {
+      "symbol": "egg_quarters_region_vertices_height_threshold!.rodata:0x164",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_164"
+    },
+    {
+      "symbol": "egg_quarters_water_visibility_projection_half_height!.rodata:0x13c",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_13C"
+    },
+    {
+      "symbol": "egg_quarters_water_visibility_projection_half_width!.rodata:0x138",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_138"
+    },
+    {
+      "symbol": "egg_quarters_water_visibility_probe_depth!.rodata:0x170",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_rodata_170"
+    },
+    {
+      "symbol": "egg_quarters_region_vertices_float_three!.rodata:0x16c",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_region_vertices_float_three"
+    },
+    {
+      "symbol": "egg_quarters_transform_region_vertices_float_zero!.rodata:0x130",
+      "format": "asset:f32",
+      "name": "ASSET_egg_quarters_transform_region_vertices_float_zero"
+    }
+  ]
+}

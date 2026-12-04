@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_floating_reward_polygons!.data:0x8751c",
+      "format": "asset:Sint16:490",
+      "name": "ASSET_lbl_36_data_8751C"
+    },
+    {
+      "symbol": "cannons_core_tails_floating_reward_model_vertex_commands!.data:0x878f0",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_cannons_core_tails_floating_reward_model_vertex_commands"
+    }
+  ]
+}

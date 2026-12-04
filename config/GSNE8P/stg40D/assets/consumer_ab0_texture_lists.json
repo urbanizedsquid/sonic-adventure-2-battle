@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "final_chase_mobile_land_animated_chunk_model_polygons!.data:0x7c5b4",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_lbl_40_data_7C5B4"
+    },
+    {
+      "symbol": "final_chase_scene_vertices_01_01!.data:0x7c61c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_final_chase_scene_vertices_01_01"
+    }
+  ]
+}

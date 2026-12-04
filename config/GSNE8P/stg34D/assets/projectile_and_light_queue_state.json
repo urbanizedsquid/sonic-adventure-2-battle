@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_dust_textures_model_polygons!.data:0x19cd5c",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_cannons_core_sonic_dust_textures_model_polygons"
+    },
+    {
+      "symbol": "cannons_core_sonic_dust_textures_vertices!.data:0x19ce1c",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_cannons_core_sonic_dust_textures_vertices"
+    }
+  ]
+}

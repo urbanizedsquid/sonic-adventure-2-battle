@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_saku_shadow_models_model_01_polygon_commands!.data:0xe098",
+      "format": "asset:Sint16:76",
+      "name": "ASSET_short_pyramid_2p_saku_shadow_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_saku_shadow_models_vertex_commands_01!.data:0xe130",
+      "format": "asset:CnkDiffuseStream12",
+      "name": "ASSET_short_pyramid_2p_saku_shadow_models_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_saku_shadow_models_model_02_polygon_commands!.data:0xe228",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_short_pyramid_2p_saku_shadow_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_saku_shadow_models_vertex_commands_02!.data:0xe29c",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_short_pyramid_2p_saku_shadow_models_vertex_commands_02"
+    }
+  ]
+}

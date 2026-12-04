@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_background_texture_chunk_model_vectors_01!.data:0x466e4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_background_texture_chunk_model_vectors_01"
+    },
+    {
+      "symbol": "cannons_core_tails_background_texture_chunk_model_vectors_02!.data:0x46714",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_background_texture_chunk_model_vectors_02"
+    },
+    {
+      "symbol": "cannons_core_tails_background_texture_chunk_model_vectors_03!.data:0x46744",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_background_texture_chunk_model_vectors_03"
+    },
+    {
+      "symbol": "cannons_core_tails_background_texture_chunk_model_vectors_04!.data:0x46774",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_background_texture_chunk_model_vectors_04"
+    },
+    {
+      "symbol": "cannons_core_tails_background_texture_chunk_model_vectors_05!.data:0x467a4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_tails_background_texture_chunk_model_vectors_05"
+    },
+    {
+      "symbol": "cannons_core_tails_background_texture_chunk_model_model_polygon_commands!.data:0x46614",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_tails_background_texture_chunk_model_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_background_texture_chunk_model_vertex_commands!.data:0x46648",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_tails_background_texture_chunk_model_vertex_commands"
+    }
+  ]
+}

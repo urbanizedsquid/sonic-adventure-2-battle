@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "dash_pad_base_polygon_list!.data:0x6a37c",
+      "format": "asset:Sint16:334",
+      "name": "ASSET_shared_sikake_02_06_models_polygon_list_copy_1"
+    },
+    {
+      "symbol": "dash_pad_animated_polygon_list!.data:0x6a990",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_shared_sikake_02_06_models_polygon_list_copy_2"
+    },
+    {
+      "symbol": "dash_pad_base_vertex_commands!.data:0x6a618",
+      "format": "asset:CnkNormalStream34",
+      "name": "ASSET_shared_sikake_02_06_models_vertex_commands_copy_1"
+    },
+    {
+      "symbol": "dash_pad_animated_vertex_commands!.data:0x6a9e8",
+      "format": "asset:CnkNormalStream10",
+      "name": "ASSET_shared_sikake_02_06_models_vertex_commands_copy_2"
+    }
+  ]
+}

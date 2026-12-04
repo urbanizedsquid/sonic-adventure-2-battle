@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "chain_enemy_27_chunk_model_polygons!.data:0xe6340",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_stage_polygon_stream"
+    }
+  ]
+}

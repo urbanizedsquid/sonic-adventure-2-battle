@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_composite_chunk_models_signed_halfwords!.data:0xc9e44",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_mission_street_composite_chunk_models_signed_halfwords"
+    },
+    {
+      "symbol": "mission_street_composite_chunk_models_vertex_commands_1!.data:0xc9970",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_mission_street_composite_chunk_models_vertex_commands_1"
+    },
+    {
+      "symbol": "mission_street_composite_chunk_models_vertex_commands_2!.data:0xca004",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mission_street_composite_chunk_models_vertex_commands_2"
+    }
+  ]
+}

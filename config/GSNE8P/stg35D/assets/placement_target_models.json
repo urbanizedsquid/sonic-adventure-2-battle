@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_placement_target_models_model_polygon_commands!.data:0x87660",
+      "format": "asset:Sint16:336",
+      "name": "ASSET_cannons_core_eggman_placement_target_models_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_eggman_placement_target_models_vertex_commands_01!.data:0x87900",
+      "format": "asset:CnkNormalStream72",
+      "name": "ASSET_cannons_core_eggman_placement_target_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_eggman_placement_target_accent_model_polygons!.data:0x88054",
+      "format": "asset:Sint16:264",
+      "name": "ASSET_lbl_35_data_88054"
+    },
+    {
+      "symbol": "cannons_core_eggman_placement_target_models_vertex_commands_02!.data:0x88264",
+      "format": "asset:CnkDiffuseStream60",
+      "name": "ASSET_cannons_core_eggman_placement_target_models_vertex_commands_02"
+    }
+  ]
+}

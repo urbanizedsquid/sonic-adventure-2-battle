@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "SpriteQueueTemplate!.rodata:0x12e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_f32_f32_f32_u32_E_E",
+      "name": "ASSET_SpriteQueueTemplate"
+    },
+    {
+      "symbol": "SpriteQueueScale0!.rodata:0x1340",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale0"
+    },
+    {
+      "symbol": "SpriteQueueScale1!.rodata:0x1344",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale1"
+    },
+    {
+      "symbol": "SpriteQueueScale2!.rodata:0x1348",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale2"
+    },
+    {
+      "symbol": "SpriteQueueScale3!.rodata:0x134c",
+      "format": "asset:f32:1",
+      "name": "ASSET_SpriteQueueScale3"
+    }
+  ]
+}

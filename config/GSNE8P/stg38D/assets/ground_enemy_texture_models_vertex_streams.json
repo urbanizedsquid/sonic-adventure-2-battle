@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_ground_enemy_model_vertex_commands!.data:0x10eafc",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_ground_enemy_texture_models_vertex_streams"
+    }
+  ]
+}

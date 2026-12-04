@@ -1,0 +1,319 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_06_vertices!.data:0x139f4",
+      "format": "asset:Fields_R_u32_u32_A20_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_06_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_07_vertices!.data:0x13bf4",
+      "format": "asset:Fields_R_u32_u32_A16_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_07_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_float_value!.data:0x13d10",
+      "format": "asset:f32",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_float_value"
+    },
+    {
+      "symbol": "LightPositions!.data:0x13d48",
+      "format": "asset:NJS_POINT3:2",
+      "name": "ASSET_LightPositions"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_01_opaque_mesh_sets_display_list!.data:0x10300",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_01_opaque_mesh_sets_mesh_materials!.data:0x10298",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_01_vertex_arrays_colors_01!.data:0x10218",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_01_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_01_vertex_arrays_positions!.data:0x101b8",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_01_vertex_arrays_uvs_02!.data:0x10238",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials!.data:0x11944",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_01!.data:0x11994",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_02!.data:0x1199c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_03!.data:0x119a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_04!.data:0x119ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_04"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_05!.data:0x119b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_05"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_06!.data:0x119bc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_06"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_07!.data:0x119cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_07"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_08!.data:0x119d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_08"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_09!.data:0x119dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_mesh_materials_09"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_transparent_mesh_sets_display_list!.data:0x12260",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_transparent_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_transparent_mesh_sets_mesh_materials!.data:0x12200",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_transparent_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials!.data:0x12e84",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_01!.data:0x12ed4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_02!.data:0x12edc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_03!.data:0x12ee4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_03"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_04!.data:0x12eec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_04"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_05!.data:0x12ef4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_05"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_06!.data:0x12efc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_06"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_07!.data:0x12f04",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_mesh_materials_07"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_04_materials!.data:0x1337c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_04_materials"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_05_materials!.data:0x13798",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_05_materials"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_05_normals!.data:0x13850",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_05_normals"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_05_positions!.data:0x137f0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_05_positions"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_polygons_01!.data:0x13910",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_polygons_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_polygons_02!.data:0x13b40",
+      "format": "asset:Sint16:90",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_polygons_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_mesh_sets_01_polygon_indices!.data:0x13390",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_mesh_sets_01_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_mesh_sets_02_polygon_indices!.data:0x137ac",
+      "format": "asset:Sint16:22",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_mesh_sets_02_polygon_indices"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list!.data:0x11a00",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_01!.data:0x11ae0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_02!.data:0x11b00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_03!.data:0x11b40",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_04!.data:0x11c40",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_05!.data:0x11e00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_06!.data:0x11e20",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_07!.data:0x12020",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_08!.data:0x12040",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_08"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_09!.data:0x12120",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_opaque_mesh_sets_display_list_09"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_vertex_arrays_colors_01!.data:0x10f34",
+      "format": "asset:Uint32:246",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_vertex_arrays_positions!.data:0x103ac",
+      "format": "asset:NJS_POINT3:246",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_02_vertex_arrays_uvs_02!.data:0x1130c",
+      "format": "asset:NJS_TEX:382",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_02_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list!.data:0x12f20",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_01!.data:0x13000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_02!.data:0x13040",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_03!.data:0x130e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_03"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_04!.data:0x13120",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_04"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_05!.data:0x13160",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_05"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_06!.data:0x131c0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_06"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_07!.data:0x13260",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_opaque_mesh_sets_display_list_07"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_vertex_arrays_colors_01!.data:0x129a0",
+      "format": "asset:Uint32:123",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_vertex_arrays_colors_01"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_vertex_arrays_positions!.data:0x123dc",
+      "format": "asset:NJS_POINT3:123",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_vertex_arrays_positions"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_03_vertex_arrays_uvs_02!.data:0x12b8c",
+      "format": "asset:NJS_TEX:174",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_03_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_04_normals!.data:0x135d0",
+      "format": "asset:NJS_VECTOR:30",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_04_normals"
+    },
+    {
+      "symbol": "mad_space_2p_madspace_route_geometry_04_positions!.data:0x13468",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_mad_space_2p_madspace_route_geometry_04_positions"
+    }
+  ]
+}

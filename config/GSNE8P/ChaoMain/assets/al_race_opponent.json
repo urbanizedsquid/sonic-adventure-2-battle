@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "alRaceOpponentPartLookup!.data:0x97260",
+      "format": "asset:int:15",
+      "name": "ASSET_alRaceOpponentPartLookup"
+    }
+  ]
+}

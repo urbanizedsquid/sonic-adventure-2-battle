@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "GlowSpriteFirstColor!.data:0x615e4",
+      "format": "asset:u32",
+      "name": "ASSET_GlowSpriteFirstColor"
+    },
+    {
+      "symbol": "GlowSpriteScale!.data:0x615e0",
+      "format": "asset:f32",
+      "name": "ASSET_GlowSpriteScale"
+    },
+    {
+      "symbol": "GlowSpriteSecondColor!.data:0x615e8",
+      "format": "asset:u32",
+      "name": "ASSET_GlowSpriteSecondColor"
+    },
+    {
+      "symbol": "mission_street_rh007_model_signed_words!.data:0x61604",
+      "format": "asset:s32",
+      "name": "ASSET_mission_street_rh007_model_signed_words"
+    },
+    {
+      "symbol": "GlowSpritePosition!.data:0x615f8",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_GlowSpritePosition"
+    },
+    {
+      "symbol": "mission_street_rh007_model_geometry_materials!.data:0x614c8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mission_street_rh007_model_geometry_materials"
+    },
+    {
+      "symbol": "mission_street_rh007_model_geometry_meshes_1_display_list!.data:0x61520",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mission_street_rh007_model_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "mission_street_rh007_model_points_2!.data:0x615ec",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_mission_street_rh007_model_points_2"
+    },
+    {
+      "symbol": "mission_street_rh007_model_geometry_model_vertex_arrays_2_components!.data:0x613ec",
+      "format": "asset:Uint32:17",
+      "name": "ASSET_mission_street_rh007_model_geometry_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "mission_street_rh007_model_points_1!.data:0x61320",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_mission_street_rh007_model_points_1"
+    },
+    {
+      "symbol": "mission_street_rh007_model_textures!.data:0x61430",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_mission_street_rh007_model_textures"
+    }
+  ]
+}

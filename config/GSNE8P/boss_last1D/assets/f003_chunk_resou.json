@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_chunk_angle_keys!.data:0xf3ccc",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_boss_last1_chunk_angle_keys"
+    },
+    {
+      "symbol": "boss_last1_chunk_vector_keys!.data:0xf3cfc",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_boss_last1_chunk_vector_keys"
+    },
+    {
+      "symbol": "boss_last1_chunk_01_vertices!.data:0xf253c",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_boss_last1_chunk_01_vertices"
+    },
+    {
+      "symbol": "boss_last1_chunk_02_vertices!.data:0xf2ae0",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_boss_last1_chunk_02_vertices"
+    },
+    {
+      "symbol": "boss_last1_chunk_03_vertices!.data:0xf2ee4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_boss_last1_chunk_03_vertices"
+    },
+    {
+      "symbol": "boss_last1_chunk_04_vertices!.data:0xf35b0",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_boss_last1_chunk_04_vertices"
+    },
+    {
+      "symbol": "boss_last1_chunk_05_vertices!.data:0xf3b60",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_boss_last1_chunk_05_vertices"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_01!.data:0xf3180",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_kumi_enemy_halfword_values_01"
+    },
+    {
+      "symbol": "kumi_enemy_halfword_values_02!.data:0xf3aa4",
+      "format": "asset:Sint16:94",
+      "name": "ASSET_kumi_enemy_halfword_values_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_01!.data:0xf2260",
+      "format": "asset:Sint16:366",
+      "name": "ASSET_kumi_enemy_signed_halfword_01"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_02!.data:0xf2988",
+      "format": "asset:Sint16:172",
+      "name": "ASSET_kumi_enemy_signed_halfword_02"
+    },
+    {
+      "symbol": "kumi_enemy_signed_halfword_03!.data:0xf2cbc",
+      "format": "asset:Sint16:276",
+      "name": "ASSET_kumi_enemy_signed_halfword_03"
+    }
+  ]
+}

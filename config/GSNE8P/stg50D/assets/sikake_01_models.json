@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_sikake_01_models_01_vertices!.data:0x72d64",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_mad_space_2p_sikake_01_models_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_01_models_02_vertices!.data:0x73330",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_mad_space_2p_sikake_01_models_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_01_models_03_vertices!.data:0x739c4",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_mad_space_2p_sikake_01_models_03_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_01_models_polygons_01!.data:0x72ca4",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_mad_space_2p_sikake_01_models_polygons_01"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_01_models_polygons_02!.data:0x72e60",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_mad_space_2p_sikake_01_models_polygons_02"
+    },
+    {
+      "symbol": "mad_space_2p_sikake_01_models_polygons_03!.data:0x73804",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_mad_space_2p_sikake_01_models_polygons_03"
+    }
+  ]
+}

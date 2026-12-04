@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "al_move_holding_object_float_half!.rodata:0xf74",
+      "format": "asset:f32",
+      "name": "ASSET_al_move_holding_object_float_half"
+    },
+    {
+      "symbol": "chaoHeldObjectPositionFollowRatio!.rodata:0xf70",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_60_rodata_F70"
+    },
+    {
+      "symbol": "chaoHeldObjectSqrtRefinementThree!.rodata:0xf88",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_lbl_60_rodata_F88"
+    },
+    {
+      "symbol": "sqrtf_double_half!.rodata:0xf80",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_sqrtf_double_half"
+    },
+    {
+      "symbol": "sqrtf_float_zero!.rodata:0xf78",
+      "format": "asset:f32",
+      "name": "ASSET_sqrtf_float_zero"
+    }
+  ]
+}

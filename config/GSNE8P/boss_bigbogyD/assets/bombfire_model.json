@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_arena_runtime_settings_unsigned_words_1!.data:0x4226c",
+      "format": "asset:u32",
+      "name": "ASSET_shared_arena_runtime_settings_unsigned_words_1"
+    },
+    {
+      "symbol": "shared_arena_runtime_settings_unsigned_words_2!.data:0x42270",
+      "format": "asset:u32",
+      "name": "ASSET_shared_arena_runtime_settings_unsigned_words_2"
+    }
+  ]
+}

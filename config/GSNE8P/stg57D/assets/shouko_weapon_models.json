@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_shouko_weapon_models_vertex_commands_01!.data:0x19b5a0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_metal_harbor_2p_shouko_weapon_models_vertex_commands_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_shouko_weapon_models_vertex_commands_02!.data:0x19b978",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_metal_harbor_2p_shouko_weapon_models_vertex_commands_02"
+    }
+  ]
+}

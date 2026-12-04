@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_19_child_8_model_vertex_list!.data:0xd52b4",
+      "format": "asset:Fields_R_R_u32_u16_u16_A36_R_A3_f32_A3_f32_E_E_R_u32_u16_u16_A2_R_A3_f32_A3_f32_u32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_vertex_stream"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_weighted_geometry_vertex_list!.data:0xd4a50",
+      "format": "asset:Fields_R_u32_u16_u16_A55_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u16_u16_A4_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_eternal_engine_chain_enemy_weighted_geometry_vertex_list"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_weighted_geometry_chunk_model_1_polygon_list!.data:0xd4670",
+      "format": "asset:Sint16:496",
+      "name": "ASSET_eternal_engine_chain_enemy_weighted_geometry_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_weighted_chunk_model_polygon_commands!.data:0xd504c",
+      "format": "asset:Sint16:307",
+      "name": "ASSET_chain_enemy_weighted_geometry_polygon_stream"
+    }
+  ]
+}

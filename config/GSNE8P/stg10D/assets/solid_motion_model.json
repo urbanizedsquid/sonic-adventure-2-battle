@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "ActivationGCRadiusBase!.data:0x170e7c",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCRadiusBase"
+    },
+    {
+      "symbol": "ActivationGCRadiusFactor!.data:0x170e80",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCRadiusFactor"
+    },
+    {
+      "symbol": "ActivationGCWidth!.data:0x170e84",
+      "format": "asset:f32",
+      "name": "ASSET_ActivationGCWidth"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate0!.data:0x170e74",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate0"
+    },
+    {
+      "symbol": "ActivationTrailGlowRate1!.data:0x170e78",
+      "format": "asset:s32",
+      "name": "ASSET_ActivationTrailGlowRate1"
+    },
+    {
+      "symbol": "F066FragmentBaseScale!.data:0x170e1c",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentBaseScale"
+    },
+    {
+      "symbol": "F066FragmentRandomScale!.data:0x170e20",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentRandomScale"
+    },
+    {
+      "symbol": "F066FragmentSpeed!.data:0x170e24",
+      "format": "asset:f32",
+      "name": "ASSET_F066FragmentSpeed"
+    },
+    {
+      "symbol": "F066HorizontalCollision!.data:0x170d2c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_F066HorizontalCollision"
+    },
+    {
+      "symbol": "F066ShakeFirst!.data:0x170bf4",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeFirst"
+    },
+    {
+      "symbol": "F066ShakeSecond!.data:0x170c0c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeSecond"
+    },
+    {
+      "symbol": "F066ShakeZ!.data:0x170c24",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_F066ShakeZ"
+    },
+    {
+      "symbol": "F066VerticalCollision!.data:0x170c3c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:5",
+      "name": "ASSET_F066VerticalCollision"
+    }
+  ]
+}

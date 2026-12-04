@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_sasa_height_factor!.data:0x990c0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_18_data_990C0"
+    },
+    {
+      "symbol": "dry_lagoon_sasa_contains_player_float_four!.data:0x990c4",
+      "format": "asset:f32",
+      "name": "ASSET_dry_lagoon_sasa_contains_player_float_four"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_13!.data:0x97360",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_stage_vectors_13"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_14!.data:0x97780",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_stage_vectors_14"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_15!.data:0x97ba0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_stage_vectors_15"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_16!.data:0x97fc0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_stage_vectors_16"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_17!.data:0x983e0",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_stage_vectors_17"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_18!.data:0x98800",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_stage_vectors_18"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_19!.data:0x98c20",
+      "format": "asset:NJS_VECTOR:88",
+      "name": "ASSET_dry_lagoon_stage_vectors_19"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "members": [
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_9!.data:0xd8810",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_models"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_8_model_vertex_list!.data:0xd8848",
+      "format": "asset:Fields_R_u32_u32_A7_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_7_model_vertex_list!.data:0xd8aa4",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_02"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_6_model_vertex_list!.data:0xd8da8",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_03"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_5_model_vertex_list!.data:0xd9004",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_04"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_4_model_vertex_list!.data:0xd9260",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_05"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_3_model_vertex_list!.data:0xd94bc",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_06"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_2_model_vertex_list!.data:0xd9670",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_07"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_21_child_model_vertex_list!.data:0xd9a54",
+      "format": "asset:Fields_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_08"
+    },
+    {
+      "symbol": "eternalengine_chain_enemy_data!.data:0xda2a4",
+      "format": "asset:Fields_R_u32_u16_u16_A43_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_09"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_7_model_vertex_list!.data:0xd73f0",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_10"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_6_model_vertex_list!.data:0xd76f4",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_11"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_5_model_vertex_list!.data:0xd7950",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_12"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_4_model_vertex_list!.data:0xd7bac",
+      "format": "asset:Fields_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_13"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_3_model_vertex_list!.data:0xd7e08",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_14"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_2_model_vertex_list!.data:0xd7fbc",
+      "format": "asset:Fields_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_15"
+    },
+    {
+      "symbol": "eternal_engine_chain_enemy_chunk_object_20_child_model_vertex_list!.data:0xd83a0",
+      "format": "asset:Fields_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_u32_A9_R_R_f32_f32_f32_E_R_f32_f32_f32_E_s16_u16_E_u32_E",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_vertex_stream_16"
+    },
+    {
+      "symbol": "eternalengine_chain_enemy_halfwords!.data:0xd9f34",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_chain_enemy_weighted_geometry_texture_names_polygon"
+    }
+  ]
+}

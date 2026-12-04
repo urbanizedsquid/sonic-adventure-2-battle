@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sky_rail_stage_main_sound_table!.rodata:0x200",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:6",
+      "name": "ASSET_sky_rail_stage_main_sound_table"
+    },
+    {
+      "symbol": "sky_rail_scenery_chunk_model_67428_chunk_model_polygon_commands!.data:0x67428",
+      "format": "asset:Sint16:62",
+      "name": "ASSET_stage_main_mesh_01_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "sky_rail_scenery_chunk_model_67428_vertex_list!.data:0x674a4",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_stage_main_mesh_01_vertex_list"
+    }
+  ]
+}

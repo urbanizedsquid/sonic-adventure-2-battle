@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_bouncing_switch_models_chunk_model_1_vertex_list!.data:0xb5e38",
+      "format": "asset:Fields_R_u32_u16_u16_A50_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_sand_ocean_bouncing_switch_models_chunk_model_1_vertex_list"
+    },
+    {
+      "symbol": "sand_ocean_bouncing_switch_models_chunk_model_2_vertex_list!.data:0xb64cc",
+      "format": "asset:Fields_R_u32_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_sand_ocean_bouncing_switch_models_chunk_model_2_vertex_list"
+    },
+    {
+      "symbol": "sand_ocean_bouncing_switch_models_chunk_model_1_polygon_list!.data:0xb5968",
+      "format": "asset:Sint16:616",
+      "name": "ASSET_sand_ocean_bouncing_switch_models_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "sand_ocean_bouncing_switch_models_chunk_model_2_polygon_list!.data:0xb630c",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_sand_ocean_bouncing_switch_models_chunk_model_2_polygon_list"
+    }
+  ]
+}

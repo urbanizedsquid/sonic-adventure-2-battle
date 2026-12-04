@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "mission_2p_object_meshes_polygons!.data:0x65688",
+      "format": "asset:Sint16:277",
+      "name": "ASSET_mission_2p_object_meshes_polygons"
+    },
+    {
+      "symbol": "mission_street_2p_timed_burst_model_polygon_commands!.data:0x65bd8",
+      "format": "asset:Sint16:829",
+      "name": "ASSET_lbl_39_data_65BD8"
+    },
+    {
+      "symbol": "mission_2p_object_meshes_vertices!.data:0x658b4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_mission_2p_object_meshes_vertices"
+    },
+    {
+      "symbol": "mission_2p_object_meshes_vertices_02!.data:0x66254",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_mission_2p_object_meshes_vertices_02"
+    }
+  ]
+}

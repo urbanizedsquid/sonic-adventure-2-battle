@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_collision_shapes!.data:0xabeac",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_signed_words!.data:0xabf0c",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_signed_words"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_chunk_model_1_polygon_list!.data:0xaa7d0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_parameters!.data:0xabf10",
+      "format": "asset:f32:2",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_parameters"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_vertex_list_1!.data:0xaa804",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_vertex_list_1"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_chunk_model_2_polygon_list!.data:0xaa8b4",
+      "format": "asset:Sint16:852",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_materials!.data:0xab920",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_materials"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_object_model_meshes_1_indices!.data:0xab934",
+      "format": "asset:Sint16:116",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_points!.data:0xabba4",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_points"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_textures!.data:0xaba1c",
+      "format": "asset:NJS_TEX:92",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_textures"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_vectors!.data:0xabcf4",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_vectors"
+    },
+    {
+      "symbol": "pyramid_cave_animated_effect_model_data_vertex_list_2!.data:0xaaf5c",
+      "format": "asset:CnkDiffuseStream154",
+      "name": "ASSET_pyramid_cave_animated_effect_model_data_vertex_list_2"
+    }
+  ]
+}

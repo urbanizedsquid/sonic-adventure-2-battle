@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "alo_odekake_machine_collision_shapes!.data:0xbb18c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:9",
+      "name": "ASSET_alo_odekake_machine_collision_shapes"
+    },
+    {
+      "symbol": "alOdekakeMachineIndexGroups!.data:0xbb390",
+      "format": "asset:u16:9",
+      "name": "ASSET_alOdekakeMachineIndexGroups"
+    },
+    {
+      "symbol": "al_odekake_machine_button_root_polygons!.data:0xb64b8",
+      "format": "asset:Sint16:114",
+      "name": "ASSET_al_odekake_machine_button_root_polygons"
+    },
+    {
+      "symbol": "al_odekake_machine_button_root_vertices!.data:0xb659c",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_al_odekake_machine_button_root_vertices"
+    },
+    {
+      "symbol": "al_odekake_machine_cover_root_polygons!.data:0xb6850",
+      "format": "asset:Sint16:70",
+      "name": "ASSET_al_odekake_machine_cover_root_polygons"
+    },
+    {
+      "symbol": "al_odekake_machine_cover_root_vertices!.data:0xb68dc",
+      "format": "asset:CnkNormalStream12",
+      "name": "ASSET_al_odekake_machine_cover_root_vertices"
+    },
+    {
+      "symbol": "al_odekake_machine_common_node1_polygons!.data:0xb6a58",
+      "format": "asset:Sint16:304",
+      "name": "ASSET_al_odekake_machine_common_node1_polygons"
+    },
+    {
+      "symbol": "al_odekake_machine_common_node1_vertices!.data:0xb6cb8",
+      "format": "asset:CnkNormalStream50",
+      "name": "ASSET_al_odekake_machine_common_node1_vertices"
+    },
+    {
+      "symbol": "al_odekake_machine_common_root_polygons!.data:0xb71c4",
+      "format": "asset:Sint16:1716",
+      "name": "ASSET_al_odekake_machine_common_root_polygons"
+    },
+    {
+      "symbol": "al_odekake_machine_common_root_vertices!.data:0xb7f2c",
+      "format": "asset:CnkNormalStream377",
+      "name": "ASSET_al_odekake_machine_common_root_vertices"
+    },
+    {
+      "symbol": "al_odekake_port_slot2_root_polygons!.data:0xba2e0",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_al_odekake_port_slot2_root_polygons"
+    },
+    {
+      "symbol": "al_odekake_port_slot2_root_vertices!.data:0xba530",
+      "format": "asset:CnkNormalStream128",
+      "name": "ASSET_al_odekake_port_slot2_root_vertices"
+    }
+  ]
+}

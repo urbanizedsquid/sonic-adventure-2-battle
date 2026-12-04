@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_01_vertices!.data:0x8ae14",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_01_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_04_vertices!.data:0x8b9f8",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_04_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_model_01_polygons!.data:0x8ade0",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_model_01_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_model_04_polygons!.data:0x8b9c4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_model_04_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_02_vertices!.data:0x8b0f8",
+      "format": "asset:CnkDiffuseStream44",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_02_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_03_vertices!.data:0x8b6a0",
+      "format": "asset:CnkDiffuseStream48",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_03_vertices"
+    },
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_model_02_polygons!.data:0x8ae78",
+      "format": "asset:Sint16:320",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_model_02_polygons"
+    },
+    {
+      "symbol": "cannons_core_rouge_poison_texture_lists_model_03_polygons!.data:0x8b414",
+      "format": "asset:Sint16:326",
+      "name": "ASSET_cannons_core_rouge_poison_texture_lists_model_03_polygons"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_path_table_01!.data:0x859d8",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:9",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_path_table_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_path_table_02!.data:0x85a9c",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:9",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_path_table_02"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_01_materials!.data:0x85b94",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_01_materials"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_01_normals!.data:0x85bfc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_01_normals"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_01_positions!.data:0x85bcc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_01_positions"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_02_materials!.data:0x85c8c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_02_materials"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_02_normals!.data:0x85cf4",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_02_normals"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_02_positions!.data:0x85cc4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_cannons_core_rouge_stage_paths_and_environment_02_positions"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_01_model_face_indices!.data:0x85ba8",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_37_data_85BA8"
+    },
+    {
+      "symbol": "cannons_core_rouge_stage_paths_and_environment_02_model_face_indices!.data:0x85ca0",
+      "format": "asset:Sint16:6",
+      "name": "ASSET_lbl_37_data_85CA0"
+    }
+  ]
+}

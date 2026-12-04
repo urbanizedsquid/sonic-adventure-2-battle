@@ -1,0 +1,159 @@
+{
+  "members": [
+    {
+      "symbol": "AdvertiseOptionsMenuVectors!.rodata:0xd8",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_AdvertiseOptionsMenuVectors"
+    },
+    {
+      "symbol": "OptNewbtnTextureName!.data:0xa30",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptNewbtnTextureName"
+    },
+    {
+      "symbol": "OptNewmojiAllTextureName!.data:0xa50",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptNewmojiAllTextureName"
+    },
+    {
+      "symbol": "OptThemeOffAmTextureName!.data:0xa70",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffAmTextureName"
+    },
+    {
+      "symbol": "OptThemeOffChTextureName!.data:0xa90",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffChTextureName"
+    },
+    {
+      "symbol": "OptThemeOffDefTextureName!.data:0xab0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffDefTextureName"
+    },
+    {
+      "symbol": "OptThemeOffEgTextureName!.data:0xad0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffEgTextureName"
+    },
+    {
+      "symbol": "OptThemeOffKnTextureName!.data:0xaf0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffKnTextureName"
+    },
+    {
+      "symbol": "OptThemeOffMaTextureName!.data:0xb10",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffMaTextureName"
+    },
+    {
+      "symbol": "OptThemeOffRgTextureName!.data:0xb30",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffRgTextureName"
+    },
+    {
+      "symbol": "OptThemeOffSdTextureName!.data:0xb50",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffSdTextureName"
+    },
+    {
+      "symbol": "OptThemeOffSeTextureName!.data:0xb70",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffSeTextureName"
+    },
+    {
+      "symbol": "OptThemeOffSnTextureName!.data:0xb90",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffSnTextureName"
+    },
+    {
+      "symbol": "OptThemeOffTlTextureName!.data:0xbb0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOffTlTextureName"
+    },
+    {
+      "symbol": "OptThemeOnAmTextureName!.data:0xbd0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnAmTextureName"
+    },
+    {
+      "symbol": "OptThemeOnChTextureName!.data:0xbf0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnChTextureName"
+    },
+    {
+      "symbol": "OptThemeOnDefTextureName!.data:0xc10",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnDefTextureName"
+    },
+    {
+      "symbol": "OptThemeOnEgTextureName!.data:0xc30",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnEgTextureName"
+    },
+    {
+      "symbol": "OptThemeOnKnTextureName!.data:0xc50",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnKnTextureName"
+    },
+    {
+      "symbol": "OptThemeOnMaTextureName!.data:0xc70",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnMaTextureName"
+    },
+    {
+      "symbol": "OptThemeOnRgTextureName!.data:0xc90",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnRgTextureName"
+    },
+    {
+      "symbol": "OptThemeOnSdTextureName!.data:0xcb0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnSdTextureName"
+    },
+    {
+      "symbol": "OptThemeOnSeTextureName!.data:0xcd0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnSeTextureName"
+    },
+    {
+      "symbol": "OptThemeOnSnTextureName!.data:0xcf0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnSnTextureName"
+    },
+    {
+      "symbol": "OptThemeOnTlTextureName!.data:0xd10",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptThemeOnTlTextureName"
+    },
+    {
+      "symbol": "OptionsButtonMaruITextureName!.data:0x990",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptionsButtonMaruITextureName"
+    },
+    {
+      "symbol": "OptionsButtonMaruTextureName!.data:0x970",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptionsButtonMaruTextureName"
+    },
+    {
+      "symbol": "OptionsIcon01TextureName!.data:0x9b0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptionsIcon01TextureName"
+    },
+    {
+      "symbol": "OptionsIcon02TextureName!.data:0x9d0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptionsIcon02TextureName"
+    },
+    {
+      "symbol": "OptionsTitleTextureName!.data:0x9f0",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptionsTitleTextureName"
+    },
+    {
+      "symbol": "OptionsYajirusiTextureName!.data:0xa10",
+      "format": "asset:u8:29",
+      "name": "ASSET_OptionsYajirusiTextureName"
+    }
+  ]
+}

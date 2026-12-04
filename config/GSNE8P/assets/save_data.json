@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "save_data_sonic2b_d01_text!.data:0x801b33d8",
+      "format": "asset:u8:13",
+      "name": "ASSET_save_data_sonic2b_d01_text"
+    },
+    {
+      "symbol": "save_data_sonic2b_d_02d_format!.rodata:0x801744d8",
+      "format": "asset:u8:15",
+      "name": "ASSET_save_data_sonic2b_d_02d_format"
+    },
+    {
+      "symbol": "save_data_sonic2b_s01_text!.data:0x801b33c8",
+      "format": "asset:u8:13",
+      "name": "ASSET_save_data_sonic2b_s01_text"
+    },
+    {
+      "symbol": "save_data_sonic2b_s_02d_format!.rodata:0x801744e8",
+      "format": "asset:u8:15",
+      "name": "ASSET_save_data_sonic2b_s_02d_format"
+    },
+    {
+      "symbol": "emblemStageRecordIndices!.data:0x801b33e8",
+      "format": "asset:s32:29",
+      "name": "ASSET_emblemStageRecordIndices"
+    },
+    {
+      "symbol": "newSaveUnlockedMusicTracks!.data:0x801b345c",
+      "format": "asset:s32:14",
+      "name": "ASSET_newSaveUnlockedMusicTracks"
+    }
+  ]
+}

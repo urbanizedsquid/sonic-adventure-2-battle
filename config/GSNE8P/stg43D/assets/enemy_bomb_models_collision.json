@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0x9a104",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0x9a194",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0x9a224",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    },
+    {
+      "symbol": "shared_attachment_bullet_assets_collision_shapes!.data:0x9a664",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_shared_attachment_bullet_assets_collision_shapes"
+    },
+    {
+      "symbol": "cosmic_wall_enemy_bullet_trail_chunk_model_polygon_commands!.data:0x9a540",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_43_data_9A540"
+    },
+    {
+      "symbol": "cosmic_wall_bomb_and_jet_effects_uvprogram_strips18!.data:0x9a090",
+      "format": "asset:UVProgramStrips18",
+      "name": "ASSET_cosmic_wall_bomb_and_jet_effects_uvprogram_strips18"
+    },
+    {
+      "symbol": "cosmic_wall_bomb_and_jet_effects_vertices_02!.data:0x9a590",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_cosmic_wall_bomb_and_jet_effects_vertices_02"
+    },
+    {
+      "symbol": "cosmic_wall_enemy_bullet_core_chunk_model_polygon_commands!.data:0x9a36c",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_43_data_9A36C"
+    },
+    {
+      "symbol": "cosmic_wall_bomb_and_jet_effects_vertices_01!.data:0x9a414",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_cosmic_wall_bomb_and_jet_effects_vertices_01"
+    }
+  ]
+}

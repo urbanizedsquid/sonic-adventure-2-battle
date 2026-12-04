@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CannonsCoreKnucklesStageSwitchTexturesFloatValue!.data:0x860f4",
+      "format": "asset:f32",
+      "name": "ASSET_CannonsCoreKnucklesStageSwitchTexturesFloatValue"
+    },
+    {
+      "symbol": "CannonsCoreKnucklesStageSwitchTexturesUnsignedWord!.data:0x860f0",
+      "format": "asset:u32",
+      "name": "ASSET_CannonsCoreKnucklesStageSwitchTexturesUnsignedWord"
+    }
+  ]
+}

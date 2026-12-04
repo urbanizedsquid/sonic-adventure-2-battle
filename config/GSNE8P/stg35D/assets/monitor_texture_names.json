@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_bombfire_name!.data:0x3fe90",
+      "format": "asset:u8:9",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_bombfire_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_10ring_name!.data:0x3fe9c",
+      "format": "asset:u8:13",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_10ring_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_1up2_name!.data:0x3feb8",
+      "format": "asset:u8:11",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up2_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_1up3_name!.data:0x3fec4",
+      "format": "asset:u8:11",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up3_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_1up4_name!.data:0x3fed0",
+      "format": "asset:u8:11",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up4_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_1up5_name!.data:0x3fedc",
+      "format": "asset:u8:11",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up5_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_1up6_name!.data:0x3fee8",
+      "format": "asset:u8:11",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up6_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_1up_name!.data:0x3feac",
+      "format": "asset:u8:10",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_1up_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_20ring_name!.data:0x3fef4",
+      "format": "asset:u8:13",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_20ring_name"
+    },
+    {
+      "symbol": "cannons_core_eggman_monitor_texture_names_itemp_5ring_name!.data:0x3ff04",
+      "format": "asset:u8:12",
+      "name": "ASSET_cannons_core_eggman_monitor_texture_names_itemp_5ring_name"
+    }
+  ]
+}

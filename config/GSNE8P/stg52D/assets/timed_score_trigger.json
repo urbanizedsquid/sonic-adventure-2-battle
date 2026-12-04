@@ -1,0 +1,239 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_01!.data:0x1944c0",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_01"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_02_model_polygon_commands!.data:0x19493c",
+      "format": "asset:Sint16:1994",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_02_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_02!.data:0x1958d0",
+      "format": "asset:CnkNormalStream232",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_02"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_03_model_polygon_commands!.data:0x196eec",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_03_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_03!.data:0x196f48",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_03"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_04_model_polygon_commands!.data:0x19704c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_04_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_04!.data:0x1971bc",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_04"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_05_model_polygon_commands!.data:0x1973e0",
+      "format": "asset:Sint16:426",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_05_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_05!.data:0x197734",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_05"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_06_model_polygon_commands!.data:0x197b38",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_06_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_06!.data:0x197b94",
+      "format": "asset:CnkNormalStream7",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_06"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_07_model_polygon_commands!.data:0x197c98",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_07_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_07!.data:0x197e08",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_07"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_08_model_polygon_commands!.data:0x19802c",
+      "format": "asset:Sint16:1658",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_08_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_08!.data:0x198d20",
+      "format": "asset:CnkNormalStream190",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_08"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_09_model_polygon_commands!.data:0x199f4c",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_09_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_09!.data:0x19a544",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_09"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_10_model_polygon_commands!.data:0x19af60",
+      "format": "asset:Sint16:876",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_10_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_10!.data:0x19b638",
+      "format": "asset:CnkNormalStream111",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_10"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_11_model_polygon_commands!.data:0x19c0fc",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_11_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_11!.data:0x19c1fc",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_11"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_12_model_polygon_commands!.data:0x19c498",
+      "format": "asset:Sint16:764",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_12_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_12!.data:0x19ca90",
+      "format": "asset:CnkNormalStream98",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_12"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_13_model_polygon_commands!.data:0x19d41c",
+      "format": "asset:Sint16:888",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_13_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_13!.data:0x19db0c",
+      "format": "asset:CnkNormalStream104",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_13"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_14_model_polygon_commands!.data:0x19e528",
+      "format": "asset:Sint16:524",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_14_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_14!.data:0x19e940",
+      "format": "asset:CnkNormalStream77",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_14"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_15_model_polygon_commands!.data:0x19f0d4",
+      "format": "asset:Sint16:618",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_15_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_15!.data:0x19f5a8",
+      "format": "asset:CnkNormalStream79",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_15"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_16_model_polygon_commands!.data:0x19fd6c",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_16_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_16!.data:0x19fec0",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_16"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_17_model_polygon_commands!.data:0x1a015c",
+      "format": "asset:Sint16:1046",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_17_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_17!.data:0x1a0988",
+      "format": "asset:CnkNormalStream130",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_17"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_18_model_polygon_commands!.data:0x1a1614",
+      "format": "asset:Sint16:990",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_18_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_18!.data:0x1a1dd0",
+      "format": "asset:CnkNormalStream84",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_18"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_19_model_polygon_commands!.data:0x1a260c",
+      "format": "asset:Sint16:258",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_19_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_19!.data:0x1a2810",
+      "format": "asset:CnkNormalStream58",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_19"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_20_model_polygon_commands!.data:0x1a2ddc",
+      "format": "asset:Sint16:216",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_20_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_20!.data:0x1a2f8c",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_20"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_21_model_polygon_commands!.data:0x1a3168",
+      "format": "asset:Sint16:188",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_21_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_21!.data:0x1a32e0",
+      "format": "asset:CnkNormalStream40",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_21"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_22_model_polygon_commands!.data:0x1a36fc",
+      "format": "asset:Sint16:262",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_22_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_22!.data:0x1a3908",
+      "format": "asset:CnkNormalStream26",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_22"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_23_model_polygon_commands!.data:0x1a3bd4",
+      "format": "asset:Sint16:1432",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_23_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_23!.data:0x1a4704",
+      "format": "asset:CnkNormalStream224",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_23"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_24_model_polygon_commands!.data:0x1a5c60",
+      "format": "asset:Sint16:1592",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_24_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_upgrade_effect_geometry_vertex_commands_24!.data:0x1a68d0",
+      "format": "asset:CnkNormalStream260",
+      "name": "ASSET_short_city_2p_upgrade_effect_geometry_vertex_commands_24"
+    }
+  ]
+}

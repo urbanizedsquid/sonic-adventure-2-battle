@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankAlParameterColor_01!.data:0x228",
+      "format": "asset:Fields_R_u32_E",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankAlParameterColor_01"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankAlParameterColor_02!.data:0x22c",
+      "format": "asset:Fields_R_u32_E",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankAlParameterColor_02"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankEntranceAtlasFrames!.data:0x158",
+      "format": "asset:Fields_R_A4_s32_A7_s32_A4_s32_A6_s32_A4_s32_E:2",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankEntranceAtlasFrames"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankFloatValue_01!.data:0x220",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankFloatValue_01"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankFloatValue_02!.data:0x224",
+      "format": "asset:f32",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankFloatValue_02"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankTextureAnimationValues!.data:0x230",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:11",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankTextureAnimationValues"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankSignedWordValues_01!.data:0x108",
+      "format": "asset:s32:12",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankSignedWordValues_01"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankSignedWordValues_02!.data:0x138",
+      "format": "asset:s32:4",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankSignedWordValues_02"
+    },
+    {
+      "symbol": "ChaostgentranceAlEntranceMenuBankSignedWordValues_03!.data:0x148",
+      "format": "asset:s32:4",
+      "name": "ASSET_ChaostgentranceAlEntranceMenuBankSignedWordValues_03"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "deathchamber_2p_enemy_uni_release_textures_halfwords!.data:0x11d000",
+      "format": "asset:Sint16:232",
+      "name": "ASSET_golem_scene_models_mesh_01_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_golem_scene_models_01_model_polygons!.data:0x11c68c",
+      "format": "asset:Sint16:142",
+      "name": "ASSET_death_chamber_2p_golem_scene_models_01_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_golem_scene_models_01_vertices!.data:0x11c7a8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_death_chamber_2p_golem_scene_models_01_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_golem_scene_models_02_model_polygons!.data:0x11c96c",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_death_chamber_2p_golem_scene_models_02_model_polygons"
+    },
+    {
+      "symbol": "death_chamber_2p_golem_scene_models_02_vertices!.data:0x11cbb4",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_death_chamber_2p_golem_scene_models_02_vertices"
+    }
+  ]
+}

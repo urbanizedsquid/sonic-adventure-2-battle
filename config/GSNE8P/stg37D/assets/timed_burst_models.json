@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_timed_burst_models_model_polygon_commands!.data:0xe2db8",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_cannons_core_rouge_timed_burst_models_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_rouge_timed_burst_models_vertex_commands_01!.data:0xe2fe4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_cannons_core_rouge_timed_burst_models_vertex_commands_01"
+    },
+    {
+      "symbol": "cannons_core_rouge_timed_burst_model_polygon_commands!.data:0xe3308",
+      "format": "asset:Sint16:830",
+      "name": "ASSET_lbl_37_data_E3308"
+    },
+    {
+      "symbol": "cannons_core_rouge_timed_burst_models_vertex_commands_02!.data:0xe3984",
+      "format": "asset:CnkNormalStream110",
+      "name": "ASSET_cannons_core_rouge_timed_burst_models_vertex_commands_02"
+    }
+  ]
+}

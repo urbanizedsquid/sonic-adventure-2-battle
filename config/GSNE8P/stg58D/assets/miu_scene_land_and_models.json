@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_angles_01!.data:0x1f83c",
+      "format": "asset:s32",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_angles_01"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_angles_02!.data:0x1f840",
+      "format": "asset:s32",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_angles_02"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_collision_shapes!.data:0x1f844",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_collision_shapes"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_01_model_polygon_commands!.data:0x1e3d0",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_01_model_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_vertex_commands_01!.data:0x1e6d8",
+      "format": "asset:CnkDiffuseStream99",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_vertex_commands_01"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_02_model_polygon_commands!.data:0x1ed64",
+      "format": "asset:Sint16:388",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_vertex_commands_02!.data:0x1f06c",
+      "format": "asset:CnkDiffuseStream99",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_vertex_commands_02"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_03_model_polygon_commands!.data:0x1f6f8",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "iron_gate_2p_miu_scene_land_and_models_vertex_commands_03!.data:0x1f750",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_iron_gate_2p_miu_scene_land_and_models_vertex_commands_03"
+    }
+  ]
+}

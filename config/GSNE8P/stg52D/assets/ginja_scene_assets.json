@@ -1,0 +1,164 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_ginja_scene_03_vertices!.data:0x148c",
+      "format": "asset:Fields_R_u32_u32_A11_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_short_city_2p_ginja_scene_03_vertices"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_08_opaque_mesh_sets_display_list!.data:0x5480",
+      "format": "asset:Uint8:576",
+      "name": "ASSET_short_city_2p_ginja_scene_08_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_09_opaque_mesh_sets_display_list!.data:0x62a0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_short_city_2p_ginja_scene_09_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_10_opaque_mesh_sets_display_list!.data:0x7100",
+      "format": "asset:Uint8:640",
+      "name": "ASSET_short_city_2p_ginja_scene_10_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_11_opaque_mesh_sets_display_list!.data:0x7f60",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_short_city_2p_ginja_scene_11_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_03_model_polygon_commands!.data:0x1124",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_short_city_2p_ginja_scene_03_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_vertex_commands_01!.data:0x11c0",
+      "format": "asset:CnkDiffuseStream28",
+      "name": "ASSET_short_city_2p_ginja_scene_vertex_commands_01"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_05_model_polygon_commands!.data:0x1414",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_short_city_2p_ginja_scene_05_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_06_model_polygon_commands!.data:0x1590",
+      "format": "asset:Sint16:532",
+      "name": "ASSET_short_city_2p_ginja_scene_06_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_vertex_commands_02!.data:0x19b8",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_short_city_2p_ginja_scene_vertex_commands_02"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_08_model_polygon_commands!.data:0x2270",
+      "format": "asset:Sint16:546",
+      "name": "ASSET_short_city_2p_ginja_scene_08_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_vertex_commands_03!.data:0x26b4",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_short_city_2p_ginja_scene_vertex_commands_03"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_10_model_polygon_commands!.data:0x2f6c",
+      "format": "asset:Sint16:554",
+      "name": "ASSET_short_city_2p_ginja_scene_10_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_vertex_commands_04!.data:0x33c0",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_short_city_2p_ginja_scene_vertex_commands_04"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_12_model_polygon_commands!.data:0x3c78",
+      "format": "asset:Sint16:546",
+      "name": "ASSET_short_city_2p_ginja_scene_12_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_vertex_commands_05!.data:0x40bc",
+      "format": "asset:CnkDiffuseStream128",
+      "name": "ASSET_short_city_2p_ginja_scene_vertex_commands_05"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_points_01!.data:0x4950",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_short_city_2p_ginja_scene_points_01"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_unsigned_words_01!.data:0x4f50",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_short_city_2p_ginja_scene_unsigned_words_01"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_texcoords_01!.data:0x5150",
+      "format": "asset:NJS_TEX:166",
+      "name": "ASSET_short_city_2p_ginja_scene_texcoords_01"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_ginja_materials_02!.data:0x5428",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_ginja_scene_ginja_materials_02"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_points_02!.data:0x5764",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_short_city_2p_ginja_scene_points_02"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_unsigned_words_02!.data:0x5d64",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_short_city_2p_ginja_scene_unsigned_words_02"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_texcoords_02!.data:0x5f64",
+      "format": "asset:NJS_TEX:170",
+      "name": "ASSET_short_city_2p_ginja_scene_texcoords_02"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_ginja_materials_03!.data:0x624c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_ginja_scene_ginja_materials_03"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_points_03!.data:0x65a4",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_short_city_2p_ginja_scene_points_03"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_unsigned_words_03!.data:0x6ba4",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_short_city_2p_ginja_scene_unsigned_words_03"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_texcoords_03!.data:0x6da4",
+      "format": "asset:NJS_TEX:172",
+      "name": "ASSET_short_city_2p_ginja_scene_texcoords_03"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_ginja_materials_04!.data:0x7094",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_ginja_scene_ginja_materials_04"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_points_04!.data:0x7424",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_short_city_2p_ginja_scene_points_04"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_unsigned_words_04!.data:0x7a24",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_short_city_2p_ginja_scene_unsigned_words_04"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_texcoords_04!.data:0x7c24",
+      "format": "asset:NJS_TEX:170",
+      "name": "ASSET_short_city_2p_ginja_scene_texcoords_04"
+    },
+    {
+      "symbol": "short_city_2p_ginja_scene_ginja_materials_05!.data:0x7f0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_ginja_scene_ginja_materials_05"
+    }
+  ]
+}

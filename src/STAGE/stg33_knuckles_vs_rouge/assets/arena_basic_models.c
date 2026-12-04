@@ -1,0 +1,1648 @@
+#include "assets/stg33D/arena_gjs_models.inc"
+
+/* Ginja scene assets. */
+#include "sa2b_types.h"
+#include "samt/ninja/gjmodel.h"
+#include <samt/ninja/njtexture.h>
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX3(position, attribute, uv) (position), (attribute), (uv)
+extern char knuckles_vs_rouge_arena_gjs_models_meteo128_10_name[12];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo128_11_name[12];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo128_3_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo128_4_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo256_1_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo256_6_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo256_8_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo32_2_name[10];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo512_1_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo64_1_name[10];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo64_6_name[10];
+extern char knuckles_vs_rouge_arena_gjs_models_miu128_cg011_name[13];
+extern char knuckles_vs_rouge_arena_gjs_models_space128_5_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_space128_6_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_space128_8_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_space64_10_name[11];
+extern char knuckles_vs_rouge_arena_gjs_models_space64_7_name[10];
+extern char knuckles_vs_rouge_arena_gjs_models_meteo64_7_name[10];
+extern NJS_TEXNAME knuckles_vs_rouge_arena_gjs_models_texture_names[18];
+extern NJS_TEXLIST knuckles_vs_rouge_arena_gjs_models_texture_list;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_01[48];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_colors_01[48];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_01[96];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_01[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_02[1];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_03[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list[96];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_01[96];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_02[96];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_03[96];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_04[96];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_05[96];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets[6];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_01_model;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_01;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_02[48];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_colors_01[48];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_02[68];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_04[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_05[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list[128];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list_01[128];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets[2];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_02_model;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_02;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_03[10];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_colors_01[10];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_03[14];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_06[10];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets[1];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_01;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_03;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_04[20];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_colors_01[20];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_04[30];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_07[10];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets_display_list[128];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets[1];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_02;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_04;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_05[30];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_colors_01[30];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_05[40];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_08[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_09[1];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_10[1];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_11[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list[64];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_01[32];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_02[32];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_03[64];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_04[32];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets[5];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_03;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_05;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_06[10];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_colors_01[10];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_06[14];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_12[10];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets_display_list[64];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets[1];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_04;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_06;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_07[18];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_colors_01[18];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_07[18];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_13[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_14[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list[32];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list_01[64];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets[2];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_05;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_07;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_08[16];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_colors_01[16];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_08[32];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_15[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_16[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list[96];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list_01[96];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets[2];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_08_model;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_08;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_09[16];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_colors_01[16];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_09[32];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_17[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_18[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list[96];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list_01[96];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets[2];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_06;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_09;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_10[24];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_colors_01[24];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_10[24];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_19[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_20[2];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_21[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list[64];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_01[32];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_02[32];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets[3];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_07;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_10;
+extern NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_11[10];
+extern Uint32 knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_colors_01[10];
+extern NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_11[12];
+extern GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays[4];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_22[10];
+extern GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_23[1];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list[64];
+extern Uint8 knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list_01[32];
+extern GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets[2];
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_08;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_11;
+
+char knuckles_vs_rouge_arena_gjs_models_meteo128_10_name[12] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo128_10_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo128_11_name[12] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo128_11_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo128_3_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo128_3_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo128_4_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo128_4_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo256_1_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo256_1_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo256_6_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo256_6_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo256_8_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo256_8_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo32_2_name[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo32_2_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo512_1_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo512_1_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo64_1_name[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo64_1_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo64_6_name[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo64_6_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_miu128_cg011_name[13] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_miu128_cg011_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_space128_5_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_space128_5_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_space128_6_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_space128_6_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_space128_8_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_space128_8_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_space64_10_name[11] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_space64_10_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_space64_7_name[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_space64_7_name
+};
+
+char knuckles_vs_rouge_arena_gjs_models_meteo64_7_name[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_meteo64_7_name
+};
+
+NJS_TEXNAME knuckles_vs_rouge_arena_gjs_models_texture_names[18] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_texture_names.inc"
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_0(knuckles_vs_rouge_arena_gjs_models_meteo128_10_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_1(knuckles_vs_rouge_arena_gjs_models_meteo128_11_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_2(knuckles_vs_rouge_arena_gjs_models_meteo128_3_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_3(knuckles_vs_rouge_arena_gjs_models_meteo128_4_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_4(knuckles_vs_rouge_arena_gjs_models_meteo256_1_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_5(knuckles_vs_rouge_arena_gjs_models_meteo256_6_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_6(knuckles_vs_rouge_arena_gjs_models_meteo256_8_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_7(knuckles_vs_rouge_arena_gjs_models_meteo32_2_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_8(knuckles_vs_rouge_arena_gjs_models_meteo512_1_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_9(knuckles_vs_rouge_arena_gjs_models_meteo64_1_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_10(knuckles_vs_rouge_arena_gjs_models_meteo64_6_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_11(knuckles_vs_rouge_arena_gjs_models_miu128_cg011_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_12(knuckles_vs_rouge_arena_gjs_models_space128_5_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_13(knuckles_vs_rouge_arena_gjs_models_space128_6_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_14(knuckles_vs_rouge_arena_gjs_models_space128_8_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_15(knuckles_vs_rouge_arena_gjs_models_space64_10_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_16(knuckles_vs_rouge_arena_gjs_models_space64_7_name) },
+    { knuckles_vs_rouge_arena_gjs_models_texture_names_fields_17(knuckles_vs_rouge_arena_gjs_models_meteo64_7_name) },
+};
+
+NJS_TEXLIST knuckles_vs_rouge_arena_gjs_models_texture_list = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_texture_list.inc"
+    knuckles_vs_rouge_arena_gjs_models_texture_list_fields_0(knuckles_vs_rouge_arena_gjs_models_texture_names)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_01[48] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_01
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_colors_01[48] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_01[96] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_01
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_01) },
+    { knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_01) },
+    { knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_01[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_01
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_02[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_02
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_03[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_03
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_01
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_02[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_02
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_03[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_03
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_04[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_04
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_05[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_05
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets[6] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_01, knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_fields_1(NULL, knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_01) },
+    { knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_fields_2(knuckles_vs_rouge_arena_gjs_models_materials_02, knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_02) },
+    { knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_fields_3(NULL, knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_03) },
+    { knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_fields_4(knuckles_vs_rouge_arena_gjs_models_materials_03, knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_04) },
+    { knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_fields_5(NULL, knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets_display_list_05) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_01_model = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_01_model.inc"
+    knuckles_vs_rouge_arena_gjs_models_01_model_fields_0(knuckles_vs_rouge_arena_gjs_models_01_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_01_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_01 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_01.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_01_fields_0(&knuckles_vs_rouge_arena_gjs_models_01_model, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_02[48] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_02
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_colors_01[48] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_02[68] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_02
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_02) },
+    { knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_02) },
+    { knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_04[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_04
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_05[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_05
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets[2] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_04, knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_fields_1(knuckles_vs_rouge_arena_gjs_models_materials_05, knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_02_model = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_02_model.inc"
+    knuckles_vs_rouge_arena_gjs_models_02_model_fields_0(knuckles_vs_rouge_arena_gjs_models_02_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_02 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_02.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_02_fields_0(&knuckles_vs_rouge_arena_gjs_models_02_model, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_03[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_03
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_colors_01[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_03[14] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_03
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_03) },
+    { knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_03) },
+    { knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_06[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_06
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets[1] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_06, knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_01 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_01.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_01_fields_0(knuckles_vs_rouge_arena_gjs_models_03_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_03_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_03 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_03.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_03_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_01, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_04[20] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_04
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_colors_01[20] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_04[30] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_04
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_04) },
+    { knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_04) },
+    { knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_07[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_07
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets_display_list[128] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets[1] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_07, knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_02 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_02.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_02_fields_0(knuckles_vs_rouge_arena_gjs_models_04_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_04_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_04 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_04.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_04_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_02, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_05[30] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_05
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_colors_01[30] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_05[40] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_05
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_05) },
+    { knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_05) },
+    { knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_08[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_08
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_09[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_09
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_10[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_10
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_11[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_11
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_01
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_02
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_03[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_03
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_04[32] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_04
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets[5] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_08, knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_fields_1(knuckles_vs_rouge_arena_gjs_models_materials_09, knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_01) },
+    { knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_fields_2(knuckles_vs_rouge_arena_gjs_models_materials_10, knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_02) },
+    { knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_fields_3(knuckles_vs_rouge_arena_gjs_models_materials_11, knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_03) },
+    { knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_fields_4(NULL, knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets_display_list_04) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_03 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_03.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_03_fields_0(knuckles_vs_rouge_arena_gjs_models_05_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_05_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_05 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_05.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_05_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_03, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_06[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_06
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_colors_01[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_06[14] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_06
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_06) },
+    { knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_06) },
+    { knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_12[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_12
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets_display_list
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets[1] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_12, knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets_display_list) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_04 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_04.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_04_fields_0(knuckles_vs_rouge_arena_gjs_models_06_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_06_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_06 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_06.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_06_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_04, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_07[18] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_07
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_colors_01[18] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_07[18] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_07
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_07) },
+    { knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_07) },
+    { knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_13[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_13
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_14[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_14
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list[32] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list_01[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets[2] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_13, knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_fields_1(knuckles_vs_rouge_arena_gjs_models_materials_14, knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_05 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_05.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_05_fields_0(knuckles_vs_rouge_arena_gjs_models_07_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_07_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_07 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_07.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_07_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_08[16] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_08
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_colors_01[16] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_08[32] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_08
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_08) },
+    { knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_08) },
+    { knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_15[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_15
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_16[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_16
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets[2] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_15, knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_fields_1(knuckles_vs_rouge_arena_gjs_models_materials_16, knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_08_model = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_08_model.inc"
+    knuckles_vs_rouge_arena_gjs_models_08_model_fields_0(knuckles_vs_rouge_arena_gjs_models_08_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_08_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_08 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_08.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_08_fields_0(&knuckles_vs_rouge_arena_gjs_models_08_model, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_09[16] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_09
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_colors_01[16] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_09[32] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_09
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_09) },
+    { knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_09) },
+    { knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_17[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_17
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_18[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_18
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list_01[96] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets[2] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_17, knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_fields_1(knuckles_vs_rouge_arena_gjs_models_materials_18, knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_06 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_06.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_06_fields_0(knuckles_vs_rouge_arena_gjs_models_09_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_09_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_09 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_09.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_09_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_06, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_10[24] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_10
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_colors_01[24] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_10[24] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_10
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_10) },
+    { knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_10) },
+    { knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_19[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_19
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_20[2] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_20
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_21[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_21
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_01
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_02[32] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_02
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets[3] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_19, knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_fields_1(knuckles_vs_rouge_arena_gjs_models_materials_20, knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_01) },
+    { knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_fields_2(knuckles_vs_rouge_arena_gjs_models_materials_21, knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets_display_list_02) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_07 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_07.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_07_fields_0(knuckles_vs_rouge_arena_gjs_models_10_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_10_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_10 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_10.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_10_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_gjs_models_positions_11[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_positions_11
+};
+
+Uint32 knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_colors_01[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_colors_01
+};
+
+NJS_TEX knuckles_vs_rouge_arena_gjs_models_uvs_11[12] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_uvs_11
+};
+
+GJS_ARRAY knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays[4] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays.inc"
+    { knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_fields_0(knuckles_vs_rouge_arena_gjs_models_positions_11) },
+    { knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_fields_1(knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_colors_01) },
+    { knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_fields_2(knuckles_vs_rouge_arena_gjs_models_uvs_11) },
+    { knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_22[10] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_22
+};
+
+GJS_MATERIAL knuckles_vs_rouge_arena_gjs_models_materials_23[1] = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_materials_23
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list[64] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list
+};
+
+Uint8 knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list_01[32] __attribute__((aligned(32))) = {
+ASSET_knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets[2] = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets.inc"
+    { knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_fields_0(knuckles_vs_rouge_arena_gjs_models_materials_22, knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list) },
+    { knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_fields_1(knuckles_vs_rouge_arena_gjs_models_materials_23, knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_08 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_model_08.inc"
+    knuckles_vs_rouge_arena_gjs_models_model_08_fields_0(knuckles_vs_rouge_arena_gjs_models_11_vertex_arrays, NULL, knuckles_vs_rouge_arena_gjs_models_11_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_11 = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_gjs_models_object_11.inc"
+    knuckles_vs_rouge_arena_gjs_models_object_11_fields_0(&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+#include "samt/ninja/njbasic.h"
+/* One actual20-byte basic material: original.689C consumed by model69C0. */
+NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_01_materials = {
+ASSET_knuckles_vs_rouge_arena_basic_models_01_materials
+};
+
+#include "assets/stg33D/arena_basic_models.inc"
+
+/* Basic models and object links following the arena Ginja bank. */
+
+#include "sa2b_types.h"
+#include "samt/ninja/njbasic.h"
+
+typedef struct {
+    Uint16 type_matId;
+    Uint16 nbMesh;
+    Sint16 *meshes;
+    Uint32 *attrs;
+    NJS_VECTOR *normals;
+    NJS_COLOR *vertcolor;
+    NJS_TEX *vertuv;
+} BasicMeshsetGC;
+extern NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_01_materials;
+extern Sint16 knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets_polygon_indices[28];
+extern BasicMeshsetGC knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets;
+extern NJS_POINT3 knuckles_vs_rouge_arena_basic_models_01_positions[16];
+extern NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_01;
+extern NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_01;
+extern NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_02_materials;
+extern Sint16 knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets_polygon_indices[22];
+extern BasicMeshsetGC knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets;
+extern NJS_POINT3 knuckles_vs_rouge_arena_basic_models_02_positions[12];
+extern NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_02;
+extern NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_02;
+extern NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_03_materials;
+extern Sint16 knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets_polygon_indices[14];
+extern BasicMeshsetGC knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets;
+extern NJS_POINT3 knuckles_vs_rouge_arena_basic_models_03_positions[9];
+extern NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_03;
+extern NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_03;
+extern NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_04_materials;
+extern Sint16 knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets_polygon_indices[14];
+extern BasicMeshsetGC knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets;
+extern NJS_POINT3 knuckles_vs_rouge_arena_basic_models_04_positions[9];
+extern NJS_MODEL knuckles_vs_rouge_arena_model_bindings_01_model;
+
+Sint16 knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets_polygon_indices[28] __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets_polygon_indices
+};
+
+BasicMeshsetGC knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets.inc"
+    knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets_fields_0(knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_basic_models_01_positions[16] __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_01_positions
+};
+
+NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_01 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_model_01.inc"
+    knuckles_vs_rouge_arena_basic_models_model_01_fields_0(knuckles_vs_rouge_arena_basic_models_01_positions, NULL, (NJS_MESHSET*)&knuckles_vs_rouge_arena_basic_models_model_01_mesh_sets, &knuckles_vs_rouge_arena_basic_models_01_materials)
+};
+
+NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_01 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_object_01.inc"
+    knuckles_vs_rouge_arena_basic_models_object_01_fields_0(&knuckles_vs_rouge_arena_basic_models_model_01, NULL, NULL)
+};
+
+NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_02_materials __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_02_materials
+};
+
+Sint16 knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets_polygon_indices[22] __attribute__((aligned(4))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets_polygon_indices
+};
+
+BasicMeshsetGC knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets.inc"
+    knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets_fields_0(knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_basic_models_02_positions[12] __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_02_positions
+};
+
+NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_02 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_model_02.inc"
+    knuckles_vs_rouge_arena_basic_models_model_02_fields_0(knuckles_vs_rouge_arena_basic_models_02_positions, NULL, (NJS_MESHSET*)&knuckles_vs_rouge_arena_basic_models_model_02_mesh_sets, &knuckles_vs_rouge_arena_basic_models_02_materials)
+};
+
+NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_02 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_object_02.inc"
+    knuckles_vs_rouge_arena_basic_models_object_02_fields_0(&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_03_materials __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_03_materials
+};
+
+Sint16 knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets_polygon_indices[14] __attribute__((aligned(4))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets_polygon_indices
+};
+
+BasicMeshsetGC knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets.inc"
+    knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets_fields_0(knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_basic_models_03_positions[9] __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_03_positions
+};
+
+NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_03 __attribute__((aligned(4))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_model_03.inc"
+    knuckles_vs_rouge_arena_basic_models_model_03_fields_0(knuckles_vs_rouge_arena_basic_models_03_positions, NULL, (NJS_MESHSET*)&knuckles_vs_rouge_arena_basic_models_model_03_mesh_sets, &knuckles_vs_rouge_arena_basic_models_03_materials)
+};
+
+NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_03 __attribute__((aligned(4))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_basic_models_object_03.inc"
+    knuckles_vs_rouge_arena_basic_models_object_03_fields_0(&knuckles_vs_rouge_arena_basic_models_model_03, NULL, NULL)
+};
+
+NJS_MATERIAL knuckles_vs_rouge_arena_basic_models_04_materials __attribute__((aligned(4))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_04_materials
+};
+
+Sint16 knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets_polygon_indices[14] __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets_polygon_indices
+};
+
+BasicMeshsetGC knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets __attribute__((aligned(4))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets.inc"
+    knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets_fields_0(knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets_polygon_indices, NULL, NULL, NULL, NULL)
+};
+
+NJS_POINT3 knuckles_vs_rouge_arena_basic_models_04_positions[9] __attribute__((aligned(4))) = {
+ASSET_knuckles_vs_rouge_arena_basic_models_04_positions
+};
+
+NJS_MODEL knuckles_vs_rouge_arena_model_bindings_01_model __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_model_bindings_01_model.inc"
+    knuckles_vs_rouge_arena_model_bindings_01_model_fields_0(knuckles_vs_rouge_arena_basic_models_04_positions, NULL, (NJS_MESHSET*)&knuckles_vs_rouge_arena_model_bindings_01_model_mesh_sets, &knuckles_vs_rouge_arena_basic_models_04_materials)
+};
+
+/* Bindings following the basic arena models. */
+
+#include "OBJECT/chunk_geometry.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/sonic/land.h"
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+
+extern NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_01;
+extern NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_02;
+extern NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_03;
+extern NJS_MODEL knuckles_vs_rouge_arena_model_bindings_01_model;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_01;
+
+NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_01 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_model_bindings_object_01.inc"
+    knuckles_vs_rouge_arena_model_bindings_object_01_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_model_bindings_01_model, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_02 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_model_bindings_object_02.inc"
+    knuckles_vs_rouge_arena_model_bindings_object_02_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_03 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_arena_model_bindings_object_03.inc"
+    knuckles_vs_rouge_arena_model_bindings_object_03_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_01, NULL, NULL)
+};
+
+#include "assets/stg33D/model_resources.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+
+/* Ginja vertex arrays, meshes, materials, objects, and GPU commands. */
+#define CNK_COLOR32(argb) (((argb)>>16)&65535),((argb)&65535)
+#define GX_PRIMITIVE(command,count) command, ((count)>>8)&255, (count)&255
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+#define GX_INDEX112(v0,v1,v2) v0,v1,((v2)>>8)&255,(v2)&255
+#define GX_INDEX11(v0,v1) v0,v1
+#define GX_INDEX221(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,v2
+#define GX_INDEX222(v0,v1,v2) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255,((v2)>>8)&255,(v2)&255
+#define GX_INDEX22(v0,v1) ((v0)>>8)&255,(v0)&255,((v1)>>8)&255,(v1)&255
+#define CNK_VERTEX_HEADER(words) (((Uint32)(words) << 16) | NJD_CV_D8)
+#define CNK_VERTEX_RANGE(count, first) (((Uint32)(count) << 16) | (first))
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[10];
+    Uint32 end;
+} CnkDiffuseStream10;
+size_assert(CnkDiffuseStream10,172);
+typedef struct {
+    Uint32 header;
+    Uint32 range;
+    CnkDiffuseVertex vertices[20];
+    Uint32 end;
+} CnkDiffuseStream20;
+size_assert(CnkDiffuseStream20,332);
+extern NJS_OBJECT knuckles_vs_rouge_model_object_01;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_02;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_03;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_04;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_05;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_06;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_07;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_08;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_09;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_10;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_11;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_12;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_13;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_14;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_15;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_16;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_17;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_18;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_19;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_20;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_21;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_22;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_23;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_24;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_25;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_26;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_27;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_28;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_29;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_30;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_31;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_32;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_33;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_34;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_35;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_36;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_37;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_38;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_39;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_40;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_41;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_42;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_43;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_44;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_45;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_46;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_47;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_48;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_49;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_50;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_51;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_52;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_53;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_54;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_55;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_56;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_57;
+extern char knuckles_vs_rouge_model_space64_6_name[10];
+extern char knuckles_vs_rouge_model_space64_20_name[11];
+extern NJS_TEXNAME Landtx33UvTextureNames[2];
+extern NJS_TEXLIST Landtx33UvTextures;
+extern Sint16 knuckles_vs_rouge_model_model_01_polygons[102];
+extern CnkDiffuseStream20 knuckles_vs_rouge_model_01_vertices;
+extern NJS_CNK_MODEL knuckles_vs_rouge_model_model_01;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_58;
+extern Sint16 knuckles_vs_rouge_model_model_02_polygons[106];
+extern CnkDiffuseStream10 knuckles_vs_rouge_model_02_vertices;
+extern NJS_CNK_MODEL knuckles_vs_rouge_model_model_02;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_59;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_60;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_61;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_62;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_63;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_64;
+extern NJS_OBJECT knuckles_vs_rouge_model_object_65;
+extern OBJ_LANDENTRY knuckles_vs_rouge_model_land_entries_01[74];
+extern char knuckles_vs_rouge_model_landtx33_name[9];
+extern OBJ_LANDTABLE knuckles_vs_rouge_model_land_table_01;
+extern OBJ_LANDENTRY knuckles_vs_rouge_model_land_entries_02[8];
+extern char knuckles_vs_rouge_model_landtx33_uv_name[12];
+extern OBJ_LANDTABLE knuckles_vs_rouge_model_land_table_02;
+extern NJS_TEXLIST knuckles_vs_rouge_arena_gjs_models_texture_list;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_01;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_02;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_01;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_03;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_02;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_04;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_03;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_05;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_04;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_06;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_05;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_07;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_08;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_06;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_09;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_07;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_10;
+extern GJS_MODEL knuckles_vs_rouge_arena_gjs_models_model_08;
+extern GJS_OBJECT knuckles_vs_rouge_arena_gjs_models_object_11;
+extern NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_01;
+extern NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_01;
+extern NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_02;
+extern NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_02;
+extern NJS_MODEL knuckles_vs_rouge_arena_basic_models_model_03;
+extern NJS_OBJECT knuckles_vs_rouge_arena_basic_models_object_03;
+extern NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_01;
+extern NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_02;
+extern NJS_OBJECT knuckles_vs_rouge_arena_model_bindings_object_03;
+
+NJS_OBJECT knuckles_vs_rouge_model_object_01 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_01.inc"
+    knuckles_vs_rouge_model_object_01_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_02 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_02.inc"
+    knuckles_vs_rouge_model_object_02_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_03 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_03.inc"
+    knuckles_vs_rouge_model_object_03_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_04 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_04.inc"
+    knuckles_vs_rouge_model_object_04_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_05 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_05.inc"
+    knuckles_vs_rouge_model_object_05_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_03, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_06 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_06.inc"
+    knuckles_vs_rouge_model_object_06_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_03, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_07 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_07.inc"
+    knuckles_vs_rouge_model_object_07_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_03, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_08 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_08.inc"
+    knuckles_vs_rouge_model_object_08_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_04, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_09 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_09.inc"
+    knuckles_vs_rouge_model_object_09_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_04, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_10 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_10.inc"
+    knuckles_vs_rouge_model_object_10_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_04, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_11 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_11.inc"
+    knuckles_vs_rouge_model_object_11_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_12 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_12.inc"
+    knuckles_vs_rouge_model_object_12_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_13 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_13.inc"
+    knuckles_vs_rouge_model_object_13_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_14 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_14.inc"
+    knuckles_vs_rouge_model_object_14_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_15 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_15.inc"
+    knuckles_vs_rouge_model_object_15_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_16 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_16.inc"
+    knuckles_vs_rouge_model_object_16_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_17 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_17.inc"
+    knuckles_vs_rouge_model_object_17_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_18 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_18.inc"
+    knuckles_vs_rouge_model_object_18_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_19 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_19.inc"
+    knuckles_vs_rouge_model_object_19_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_20 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_20.inc"
+    knuckles_vs_rouge_model_object_20_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_21 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_21.inc"
+    knuckles_vs_rouge_model_object_21_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_05, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_22 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_22.inc"
+    knuckles_vs_rouge_model_object_22_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_06, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_23 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_23.inc"
+    knuckles_vs_rouge_model_object_23_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_24 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_24.inc"
+    knuckles_vs_rouge_model_object_24_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_25 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_25.inc"
+    knuckles_vs_rouge_model_object_25_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_26 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_26.inc"
+    knuckles_vs_rouge_model_object_26_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_27 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_27.inc"
+    knuckles_vs_rouge_model_object_27_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_28 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_28.inc"
+    knuckles_vs_rouge_model_object_28_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_29 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_29.inc"
+    knuckles_vs_rouge_model_object_29_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_30 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_30.inc"
+    knuckles_vs_rouge_model_object_30_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_31 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_31.inc"
+    knuckles_vs_rouge_model_object_31_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_32 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_32.inc"
+    knuckles_vs_rouge_model_object_32_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_33 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_33.inc"
+    knuckles_vs_rouge_model_object_33_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_07, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_34 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_34.inc"
+    knuckles_vs_rouge_model_object_34_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_35 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_35.inc"
+    knuckles_vs_rouge_model_object_35_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_36 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_36.inc"
+    knuckles_vs_rouge_model_object_36_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_37 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_37.inc"
+    knuckles_vs_rouge_model_object_37_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_38 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_38.inc"
+    knuckles_vs_rouge_model_object_38_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_39 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_39.inc"
+    knuckles_vs_rouge_model_object_39_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_40 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_40.inc"
+    knuckles_vs_rouge_model_object_40_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_41 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_41.inc"
+    knuckles_vs_rouge_model_object_41_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_42 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_42.inc"
+    knuckles_vs_rouge_model_object_42_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_43 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_43.inc"
+    knuckles_vs_rouge_model_object_43_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_44 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_44.inc"
+    knuckles_vs_rouge_model_object_44_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_gjs_models_model_08, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_45 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_45.inc"
+    knuckles_vs_rouge_model_object_45_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_46 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_46.inc"
+    knuckles_vs_rouge_model_object_46_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_47 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_47.inc"
+    knuckles_vs_rouge_model_object_47_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_48 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_48.inc"
+    knuckles_vs_rouge_model_object_48_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_49 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_49.inc"
+    knuckles_vs_rouge_model_object_49_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_50 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_50.inc"
+    knuckles_vs_rouge_model_object_50_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_51 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_51.inc"
+    knuckles_vs_rouge_model_object_51_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_52 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_52.inc"
+    knuckles_vs_rouge_model_object_52_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_53 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_53.inc"
+    knuckles_vs_rouge_model_object_53_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_54 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_54.inc"
+    knuckles_vs_rouge_model_object_54_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_55 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_55.inc"
+    knuckles_vs_rouge_model_object_55_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_03, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_56 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_56.inc"
+    knuckles_vs_rouge_model_object_56_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_03, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_57 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_57.inc"
+    knuckles_vs_rouge_model_object_57_fields_0((NJS_MODEL*)&knuckles_vs_rouge_arena_basic_models_model_03, NULL, NULL)
+};
+
+char knuckles_vs_rouge_model_space64_6_name[10] __attribute__((aligned(8))) = "space64_6";
+
+char knuckles_vs_rouge_model_space64_20_name[11] __attribute__((aligned(4))) = "space64_20";
+
+NJS_TEXNAME Landtx33UvTextureNames[2] __attribute__((aligned(8))) = {
+#include "assets/stg33D/Landtx33UvTextureNames.inc"
+    { Landtx33UvTextureNames_fields_0(knuckles_vs_rouge_model_space64_6_name) },
+    { Landtx33UvTextureNames_fields_1(knuckles_vs_rouge_model_space64_20_name) },
+};
+
+NJS_TEXLIST Landtx33UvTextures __attribute__((aligned(8))) = {
+#include "assets/stg33D/Landtx33UvTextures.inc"
+    Landtx33UvTextures_fields_0(Landtx33UvTextureNames)
+};
+
+Sint16 knuckles_vs_rouge_model_model_01_polygons[102] __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_model_model_01_polygons
+};
+
+CnkDiffuseStream20 knuckles_vs_rouge_model_01_vertices = {
+ASSET_knuckles_vs_rouge_model_01_vertices
+};
+
+NJS_CNK_MODEL knuckles_vs_rouge_model_model_01 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_model_01.inc"
+    knuckles_vs_rouge_model_model_01_fields_0((Sint32*)&knuckles_vs_rouge_model_01_vertices, knuckles_vs_rouge_model_model_01_polygons)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_58 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_58.inc"
+    knuckles_vs_rouge_model_object_58_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_01, NULL, NULL)
+};
+
+Sint16 knuckles_vs_rouge_model_model_02_polygons[106] __attribute__((aligned(8))) = {
+ASSET_knuckles_vs_rouge_model_model_02_polygons
+};
+
+CnkDiffuseStream10 knuckles_vs_rouge_model_02_vertices = {
+ASSET_knuckles_vs_rouge_model_02_vertices
+};
+
+NJS_CNK_MODEL knuckles_vs_rouge_model_model_02 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_model_02.inc"
+    knuckles_vs_rouge_model_model_02_fields_0((Sint32*)&knuckles_vs_rouge_model_02_vertices, knuckles_vs_rouge_model_model_02_polygons)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_59 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_59.inc"
+    knuckles_vs_rouge_model_object_59_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_60 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_60.inc"
+    knuckles_vs_rouge_model_object_60_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_61 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_61.inc"
+    knuckles_vs_rouge_model_object_61_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_62 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_62.inc"
+    knuckles_vs_rouge_model_object_62_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_01, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_63 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_63.inc"
+    knuckles_vs_rouge_model_object_63_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_64 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_64.inc"
+    knuckles_vs_rouge_model_object_64_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_02, NULL, NULL)
+};
+
+NJS_OBJECT knuckles_vs_rouge_model_object_65 __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_object_65.inc"
+    knuckles_vs_rouge_model_object_65_fields_0((NJS_MODEL*)&knuckles_vs_rouge_model_model_02, NULL, NULL)
+};
+
+OBJ_LANDENTRY knuckles_vs_rouge_model_land_entries_01[74] __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_land_entries_01.inc"
+    { knuckles_vs_rouge_model_land_entries_01_fields_0(&knuckles_vs_rouge_model_object_44, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_1(&knuckles_vs_rouge_model_object_43, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_2(&knuckles_vs_rouge_model_object_42, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_3(&knuckles_vs_rouge_model_object_41, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_4(&knuckles_vs_rouge_model_object_40, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_5(&knuckles_vs_rouge_model_object_39, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_6(&knuckles_vs_rouge_model_object_38, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_7(&knuckles_vs_rouge_model_object_37, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_8(&knuckles_vs_rouge_model_object_36, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_9(&knuckles_vs_rouge_model_object_35, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_10(&knuckles_vs_rouge_model_object_34, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_11((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_11, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_12(&knuckles_vs_rouge_model_object_33, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_13(&knuckles_vs_rouge_model_object_32, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_14(&knuckles_vs_rouge_model_object_31, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_15(&knuckles_vs_rouge_model_object_30, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_16(&knuckles_vs_rouge_model_object_29, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_17(&knuckles_vs_rouge_model_object_28, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_18(&knuckles_vs_rouge_model_object_27, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_19(&knuckles_vs_rouge_model_object_26, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_20(&knuckles_vs_rouge_model_object_25, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_21(&knuckles_vs_rouge_model_object_24, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_22(&knuckles_vs_rouge_model_object_23, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_23((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_10, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_24(&knuckles_vs_rouge_model_object_22, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_25((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_09, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_26((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_08, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_27(&knuckles_vs_rouge_model_object_21, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_28(&knuckles_vs_rouge_model_object_20, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_29(&knuckles_vs_rouge_model_object_19, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_30(&knuckles_vs_rouge_model_object_18, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_31(&knuckles_vs_rouge_model_object_17, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_32(&knuckles_vs_rouge_model_object_16, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_33(&knuckles_vs_rouge_model_object_15, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_34(&knuckles_vs_rouge_model_object_14, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_35(&knuckles_vs_rouge_model_object_13, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_36(&knuckles_vs_rouge_model_object_12, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_37(&knuckles_vs_rouge_model_object_11, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_38((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_07, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_39(&knuckles_vs_rouge_model_object_10, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_40(&knuckles_vs_rouge_model_object_09, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_41(&knuckles_vs_rouge_model_object_08, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_42((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_06, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_43(&knuckles_vs_rouge_model_object_07, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_44(&knuckles_vs_rouge_model_object_06, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_45(&knuckles_vs_rouge_model_object_05, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_46((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_05, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_47(&knuckles_vs_rouge_model_object_04, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_48(&knuckles_vs_rouge_model_object_03, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_49(&knuckles_vs_rouge_model_object_02, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_50((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_04, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_51(&knuckles_vs_rouge_model_object_01, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_52(&knuckles_vs_rouge_arena_model_bindings_object_03, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_53(&knuckles_vs_rouge_arena_model_bindings_object_02, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_54((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_03, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_55((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_02, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_56((NJS_OBJECT *)&knuckles_vs_rouge_arena_gjs_models_object_01, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_57(&knuckles_vs_rouge_arena_basic_models_object_01, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_58(&knuckles_vs_rouge_model_object_45, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_59(&knuckles_vs_rouge_model_object_46, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_60(&knuckles_vs_rouge_model_object_47, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_61(&knuckles_vs_rouge_arena_basic_models_object_02, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_62(&knuckles_vs_rouge_model_object_48, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_63(&knuckles_vs_rouge_model_object_49, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_64(&knuckles_vs_rouge_model_object_50, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_65(&knuckles_vs_rouge_model_object_51, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_66(&knuckles_vs_rouge_model_object_52, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_67(&knuckles_vs_rouge_model_object_53, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_68(&knuckles_vs_rouge_model_object_54, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_69(&knuckles_vs_rouge_arena_basic_models_object_03, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_70(&knuckles_vs_rouge_model_object_55, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_71(&knuckles_vs_rouge_model_object_56, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_72(&knuckles_vs_rouge_model_object_57, NULL) },
+    { knuckles_vs_rouge_model_land_entries_01_fields_73(&knuckles_vs_rouge_arena_model_bindings_object_01, NULL) },
+};
+
+char knuckles_vs_rouge_model_landtx33_name[9] __attribute__((aligned(8))) = "landtx33";
+
+OBJ_LANDTABLE knuckles_vs_rouge_model_land_table_01 __attribute__((aligned(4))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_land_table_01.inc"
+    knuckles_vs_rouge_model_land_table_01_fields_0(knuckles_vs_rouge_model_land_entries_01, NULL, knuckles_vs_rouge_model_landtx33_name, &knuckles_vs_rouge_arena_gjs_models_texture_list)
+};
+
+OBJ_LANDENTRY knuckles_vs_rouge_model_land_entries_02[8] __attribute__((aligned(8))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_land_entries_02.inc"
+    { knuckles_vs_rouge_model_land_entries_02_fields_0(&knuckles_vs_rouge_model_object_65, NULL) },
+    { knuckles_vs_rouge_model_land_entries_02_fields_1(&knuckles_vs_rouge_model_object_64, NULL) },
+    { knuckles_vs_rouge_model_land_entries_02_fields_2(&knuckles_vs_rouge_model_object_63, NULL) },
+    { knuckles_vs_rouge_model_land_entries_02_fields_3(&knuckles_vs_rouge_model_object_59, NULL) },
+    { knuckles_vs_rouge_model_land_entries_02_fields_4(&knuckles_vs_rouge_model_object_62, NULL) },
+    { knuckles_vs_rouge_model_land_entries_02_fields_5(&knuckles_vs_rouge_model_object_61, NULL) },
+    { knuckles_vs_rouge_model_land_entries_02_fields_6(&knuckles_vs_rouge_model_object_60, NULL) },
+    { knuckles_vs_rouge_model_land_entries_02_fields_7(&knuckles_vs_rouge_model_object_58, NULL) },
+};
+
+char knuckles_vs_rouge_model_landtx33_uv_name[12] __attribute__((aligned(8))) = "landtx33_uv";
+
+OBJ_LANDTABLE knuckles_vs_rouge_model_land_table_02 __attribute__((aligned(4))) = {
+#include "assets/stg33D/knuckles_vs_rouge_model_land_table_02.inc"
+    knuckles_vs_rouge_model_land_table_02_fields_0(knuckles_vs_rouge_model_land_entries_02, NULL, knuckles_vs_rouge_model_landtx33_uv_name, &Landtx33UvTextures)
+};

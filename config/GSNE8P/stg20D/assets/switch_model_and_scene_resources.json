@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "OpacityChunkCollision!.data:0x52730",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_OpacityChunkCollision"
+    },
+    {
+      "symbol": "ParentCollisionInfo0!.data:0x51db0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_ParentCollisionInfo0"
+    },
+    {
+      "symbol": "ParentCollisionInfo1!.data:0x51d80",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_ParentCollisionInfo1"
+    },
+    {
+      "symbol": "eggman_tails_switch_model_and_scene_resources_collision_shapes!.data:0x52934",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eggman_tails_switch_model_and_scene_resources_collision_shapes"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_velocity_jitter!.data:0x51d70",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_velocity_jitter"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_floor_y_offset!.data:0x51d74",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_floor_y_offset"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_base_size!.data:0x51d78",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_base_size"
+    },
+    {
+      "symbol": "switch_movable_aim_particle_size_variation!.data:0x51d7c",
+      "format": "asset:f32",
+      "name": "ASSET_switch_movable_aim_particle_size_variation"
+    },
+    {
+      "symbol": "switch_movable_vectors!.data:0x51d64",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_switch_movable_vectors"
+    },
+    {
+      "symbol": "eggman_tails_switch_model_and_scene_resources_signed_halfwords_1!.data:0x51e04",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_eggman_tails_switch_model_and_scene_resources_signed_halfwords_1"
+    },
+    {
+      "symbol": "eggman_tails_switch_model_and_scene_resources_signed_halfwords_2!.data:0x527a0",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_eggman_tails_switch_model_and_scene_resources_signed_halfwords_2"
+    },
+    {
+      "symbol": "eggman_tails_switch_model_and_scene_resources_vertex_list_1!.data:0x5223c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_eggman_tails_switch_model_and_scene_resources_vertex_list_1"
+    },
+    {
+      "symbol": "eggman_tails_switch_model_and_scene_resources_vertex_list_2!.data:0x52848",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_eggman_tails_switch_model_and_scene_resources_vertex_list_2"
+    }
+  ]
+}

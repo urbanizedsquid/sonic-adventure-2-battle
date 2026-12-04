@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "shared_explosion_textures_itemp_10ring_label!.data:0x51390",
+      "format": "asset:u8:13",
+      "name": "ASSET_shared_explosion_textures_itemp_10ring_label"
+    },
+    {
+      "symbol": "FlashBurstHookData!.data:0x51378",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x51384",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_FlashHookDataRecord"
+    }
+  ]
+}

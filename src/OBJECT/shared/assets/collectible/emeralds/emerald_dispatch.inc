@@ -1,0 +1,5 @@
+/* Keep the Stage03 bindings for the shared provider. */
+#define shared_sikake_09_texture_names_texture_lists_1 shared_sikake_09_textures_texture_lists_1
+#define shared_sikake_09_texture_names_texture_lists_2 shared_sikake_09_textures_texture_lists_2
+#define green_hill_collectible_texture_model_texture_list green_forest_collectible_texture_model_texture_list
+#include "src/OBJECT/shared/assets/collectible/emeralds/emerald_style_and_dispatch.inc"

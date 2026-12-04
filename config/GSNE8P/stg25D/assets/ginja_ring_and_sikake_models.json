@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_ginja_materials_1_group_2!.data:0xe3780",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_ginja_materials_1_group_2"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_ginja_materials_2_group_2!.data:0xe3e34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_ginja_materials_2_group_2"
+    },
+    {
+      "symbol": "ProximityRewardGinjaMeshSet1Entry0DisplayList!.data:0xe37a0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_display_list_copy_1"
+    },
+    {
+      "symbol": "ProximityRewardGinjaMeshSet1Entry1DisplayList!.data:0xe3840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_display_list_copy_2"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_ginja_materials_1!.data:0xe3730",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_ginja_materials_2!.data:0xe3de4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_ginja_materials_2"
+    },
+    {
+      "symbol": "ProximityRewardGinjaMeshSet2Entry0DisplayList!.data:0xe3e40",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_display_list_copy_3"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_points_2!.data:0xe38c4",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_points_2"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_texcoords_2!.data:0xe3c3c",
+      "format": "asset:NJS_TEX:90",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_vectors_2!.data:0xe3a80",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_vectors_2"
+    },
+    {
+      "symbol": "shared_ginja_ring_and_sikake_models_vertex_commands!.data:0xe3248",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ginja_ring_and_sikake_models_vertex_commands"
+    }
+  ]
+}

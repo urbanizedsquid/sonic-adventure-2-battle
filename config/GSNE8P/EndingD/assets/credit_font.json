@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "CreditFontGlyphs!.data:0x9820",
+      "format": "asset:Fields_R_s8_Z3_s32_f32_E:109",
+      "name": "ASSET_CreditFontGlyphs"
+    },
+    {
+      "symbol": "CreditPictureFrame!.data:0x9d3c",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_CreditPictureFrame"
+    }
+  ]
+}

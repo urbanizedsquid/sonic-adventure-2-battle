@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "BoundedGolemChildRolls!.data:0xafc04",
+      "format": "asset:Angle:6",
+      "name": "ASSET_BoundedGolemChildRolls"
+    },
+    {
+      "symbol": "BoundedGolemChildScales!.data:0xafbbc",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_BoundedGolemChildScales"
+    }
+  ]
+}

@@ -1,0 +1,2214 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_100!.data:0xdaac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_100"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_101!.data:0xdab4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_101"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_102!.data:0xdabc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_102"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_103!.data:0xdac4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_103"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_104!.data:0xdacc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_104"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_105!.data:0xdad4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_105"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_106!.data:0xdadc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_106"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_107!.data:0xdae4",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_107"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_108!.data:0xe2ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_108"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_109!.data:0xe2fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_109"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_110!.data:0xe304",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_110"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_111!.data:0xebdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_111"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_112!.data:0xec2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_112"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_113!.data:0xec34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_113"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_114!.data:0xec3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_114"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_115!.data:0xec44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_115"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_116!.data:0xec4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_116"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_117!.data:0xec54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_117"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_118!.data:0xec5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_118"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_119!.data:0xec64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_119"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_120!.data:0xec6c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_120"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_121!.data:0xf49c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_121"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_122!.data:0xf4ec",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_122"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_123!.data:0xf4f4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_123"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_124!.data:0xf4fc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_124"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_125!.data:0xf504",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_125"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_126!.data:0xf97c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_126"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_127!.data:0xf9cc",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_127"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_128!.data:0x1023c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_128"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_129!.data:0x1085c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_129"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_130!.data:0x108ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_130"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_131!.data:0x108b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_131"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_132!.data:0x10b20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_132"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_133!.data:0x10b70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_133"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_14!.data:0x3484",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_14"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_15!.data:0x348c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_15"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_16!.data:0x3494",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_16"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_17!.data:0x349c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_17"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_18!.data:0x34a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_18"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_19!.data:0x411c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_19"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_20!.data:0x416c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_20"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_21!.data:0x4174",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_21"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_22!.data:0x417c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_22"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_23!.data:0x467c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_23"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_24!.data:0x46cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_24"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_25!.data:0x46d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_25"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_26!.data:0x4cd4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_26"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_27!.data:0x4d24",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_27"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_28!.data:0x4d2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_28"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_29!.data:0x4d34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_29"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_30!.data:0x4d3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_30"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_31!.data:0x4d44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_31"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_32!.data:0x4d4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_32"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_33!.data:0x513c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_33"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_34!.data:0x6524",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_34"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_35!.data:0x6ae4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_35"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_36!.data:0x6b34",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_36"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_37!.data:0x6b44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_37"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_38!.data:0x6b4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_38"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_39!.data:0x702c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_39"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_40!.data:0x707c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_40"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_41!.data:0x7084",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_41"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_42!.data:0x730c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_42"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_43!.data:0x754c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_43"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_44!.data:0x759c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_44"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_45!.data:0x75ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_45"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_46!.data:0x7a08",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_46"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_47!.data:0x7a58",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_47"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_48!.data:0x7a68",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_48"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_49!.data:0x7a70",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_49"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_50!.data:0x7a78",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_50"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_51!.data:0x7a80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_51"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_52!.data:0x807c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_52"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_53!.data:0x80cc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_53"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_54!.data:0x80d4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_54"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_55!.data:0x850c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_55"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_56!.data:0x855c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_56"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_57!.data:0x8a24",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_57"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_58!.data:0x8a74",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_58"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_59!.data:0x8a84",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_59"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_60!.data:0x8a8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_60"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_61!.data:0x90c4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_61"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_62!.data:0x9114",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_62"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_63!.data:0x9124",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_63"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_64!.data:0x97bc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_64"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_65!.data:0x980c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_65"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_66!.data:0x981c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_66"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_67!.data:0x9824",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_67"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_68!.data:0x982c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_68"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_69!.data:0x9c8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_69"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_70!.data:0x9ef8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_70"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_71!.data:0x9f48",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_71"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_72!.data:0xa1ac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_72"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_73!.data:0xa3cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_73"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_74!.data:0xa63c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_74"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_75!.data:0xa68c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_75"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_76!.data:0xa95c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_76"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_77!.data:0xabfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_77"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_78!.data:0xae9c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_78"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_79!.data:0xb174",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_79"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_80!.data:0xb1c4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_80"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_81!.data:0xb5b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_81"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_82!.data:0xb604",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_82"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_83!.data:0xb8a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_83"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_84!.data:0xb8f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_84"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_85!.data:0xb8f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_85"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_86!.data:0xbc7c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_86"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_87!.data:0xbccc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_87"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_88!.data:0xbcd4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_88"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_89!.data:0xbcdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_89"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_90!.data:0xc2cc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_90"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_91!.data:0xc31c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_91"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_92!.data:0xc324",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_92"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_93!.data:0xc32c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_93"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_94!.data:0xc334",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_94"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_95!.data:0xc33c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_95"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_96!.data:0xc344",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_96"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_97!.data:0xc844",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_97"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_98!.data:0xc894",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_98"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_materials_99!.data:0xda5c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_materials_99"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_11_1_display_list!.data:0x6b60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_11_2_display_list!.data:0x6ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_11_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_11_3_display_list!.data:0x6be0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_11_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_11_4_display_list!.data:0x6c20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_11_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_12_1_display_list!.data:0x70a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_12_2_display_list!.data:0x70e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_12_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_12_3_display_list!.data:0x7120",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_12_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_13_1_display_list!.data:0x7360",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_14_1_display_list!.data:0x75c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_14_2_display_list!.data:0x7600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_14_3_display_list!.data:0x7620",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_14_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_17_1_display_list!.data:0x8580",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_17_2_display_list!.data:0x85c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_17_3_display_list!.data:0x8600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_17_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_17_4_display_list!.data:0x8640",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_17_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_18_1_display_list!.data:0x8aa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_18_2_display_list!.data:0x8ac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_18_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_18_3_display_list!.data:0x8b00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_18_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_18_4_display_list!.data:0x8b20",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_18_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_18_5_display_list!.data:0x8b40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_18_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_1_1_display_list!.data:0x1d60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_1_1_materials!.data:0x1d04",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_1_2_display_list!.data:0x1da0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_1_2_materials!.data:0x1d54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_21_1_display_list!.data:0x9ce0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_22_1_display_list!.data:0x9f60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_22_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_22_2_display_list!.data:0x9f80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_22_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_23_1_display_list!.data:0xa200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_23_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_24_1_display_list!.data:0xa420",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_24_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_25_1_display_list!.data:0xa6a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_25_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_25_2_display_list!.data:0xa6c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_25_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_26_1_display_list!.data:0xa9c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_26_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_27_1_display_list!.data:0xac60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_27_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_28_1_display_list!.data:0xaf00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_28_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_29_1_display_list!.data:0xb1e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_29_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_29_2_display_list!.data:0xb200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_29_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_2_1_display_list!.data:0x2020",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_2_1_materials!.data:0x1fb4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_30_1_display_list!.data:0xb620",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_30_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_30_2_display_list!.data:0xb6a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_30_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_31_1_display_list!.data:0xb900",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_31_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_31_2_display_list!.data:0xb920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_31_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_31_3_display_list!.data:0xb960",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_31_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_36_1_display_list!.data:0xe320",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_36_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_36_2_display_list!.data:0xe340",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_36_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_36_3_display_list!.data:0xe360",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_36_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_39_1_display_list!.data:0xf9e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_39_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_39_2_display_list!.data:0xfa20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_39_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_3_1_display_list!.data:0x26c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_3_1_materials!.data:0x266c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_41_1_display_list!.data:0x108c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_41_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_41_2_display_list!.data:0x10900",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_41_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_41_3_display_list!.data:0x10940",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_41_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_42_1_display_list!.data:0x10b80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_42_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_42_2_display_list!.data:0x10ba0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_42_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_1_materials!.data:0x2bdc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_2_materials!.data:0x2c2c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_2_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_3_materials!.data:0x2c34",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_3_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_4_materials!.data:0x2c3c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_4_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_1_materials!.data:0x340c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_2_materials!.data:0x345c",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_2_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_3_materials!.data:0x346c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_3_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_4_materials!.data:0x3474",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_4_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_5_materials!.data:0x347c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_5_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_7_1_display_list!.data:0x46e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_7_2_display_list!.data:0x4720",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_7_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_7_3_display_list!.data:0x4760",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_7_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_9_1_display_list!.data:0x51a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_model_1_meshes_1_indices!.data:0x640",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_eggman_tails_gpu_geometry_model_1_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_model_5_meshes_1_indices!.data:0xcb0",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_eggman_tails_gpu_geometry_model_5_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_model_7_meshes_1_indices!.data:0xfc0",
+      "format": "asset:Sint16:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_model_7_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_1!.data:0x62c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_10!.data:0x168c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_10"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_11!.data:0x1874",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_11"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_12!.data:0x19f8",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_12"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_2!.data:0xa08",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_3!.data:0xb14",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_3"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_4!.data:0xc9c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_4"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_5!.data:0xdb0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_5"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_6!.data:0xfac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_6"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_7!.data:0x1090",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_7"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_8!.data:0x1334",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_8"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_ninja_materials_9!.data:0x14ac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_ninja_materials_9"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_10_model_meshes_1_indices!.data:0x14c0",
+      "format": "asset:Sint16:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_10_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_11_model_meshes_1_indices!.data:0x16a0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_11_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_12_model_meshes_1_indices!.data:0x1888",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_12_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_13_model_meshes_1_indices!.data:0x1a0c",
+      "format": "asset:Sint16:44",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_13_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_2_model_materials!.data:0x7f0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_2_model_materials"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_2_model_meshes_1_indices!.data:0x804",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_3_model_meshes_1_indices!.data:0xa1c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_4_model_meshes_1_indices!.data:0xb28",
+      "format": "asset:Sint16:30",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_4_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_6_model_meshes_1_indices!.data:0xdc4",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_6_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_8_model_meshes_1_indices!.data:0x10a4",
+      "format": "asset:Sint16:58",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_8_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_object_9_model_meshes_1_indices!.data:0x1348",
+      "format": "asset:Sint16:28",
+      "name": "ASSET_eggman_tails_gpu_geometry_object_9_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_1!.data:0x694",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_1"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_12!.data:0x18d8",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_12"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_13!.data:0x1a7c",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_13"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_14!.data:0x1bcc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_14"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_26!.data:0x71ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_26"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_3!.data:0xa54",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_3"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_37!.data:0xa2ac",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_37"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_4!.data:0xb7c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_4"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_49!.data:0xe17c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_49"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_5!.data:0xcf0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_5"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_55!.data:0x10a0c",
+      "format": "asset:NJS_POINT3:7",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_55"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_7!.data:0xfe8",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_7"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_9!.data:0x1398",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_9"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_1!.data:0x1c8c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_1"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_13!.data:0x72ac",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_13"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_24!.data:0xa36c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_24"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_36!.data:0xe23c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_36"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_42!.data:0x10ab4",
+      "format": "asset:NJS_TEX:11",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_42"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_1!.data:0x1c2c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_1"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_13!.data:0x724c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_13"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_24!.data:0xa30c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_24"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_36!.data:0xe1dc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_36"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_42!.data:0x10a60",
+      "format": "asset:NJS_VECTOR:7",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_42"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_10_1_display_list!.data:0x6580",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_10_2_display_list!.data:0x66a0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_15_1_display_list!.data:0x7aa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_15_2_display_list!.data:0x7ac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_15_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_15_3_display_list!.data:0x7b00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_15_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_15_4_display_list!.data:0x7b40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_15_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_15_5_display_list!.data:0x7b60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_15_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_15_6_display_list!.data:0x7b80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_15_6_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_16_1_display_list!.data:0x80e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_16_2_display_list!.data:0x8140",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_16_3_display_list!.data:0x81a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_16_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_16_4_display_list!.data:0x81e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_16_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_16_5_display_list!.data:0x8200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_16_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_19_1_display_list!.data:0x9140",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_19_2_display_list!.data:0x9200",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_19_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_19_3_display_list!.data:0x9240",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_19_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_20_1_display_list!.data:0x9840",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_20_2_display_list!.data:0x9860",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_20_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_20_3_display_list!.data:0x98a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_20_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_20_4_display_list!.data:0x9900",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_20_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_20_5_display_list!.data:0x9940",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_20_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_32_1_display_list!.data:0xbd00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_32_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_32_2_display_list!.data:0xbd20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_32_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_32_3_display_list!.data:0xbd60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_32_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_32_4_display_list!.data:0xbdc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_32_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_1_display_list!.data:0xc360",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_2_display_list!.data:0xc380",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_3_display_list!.data:0xc3e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_4_display_list!.data:0xc420",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_5_display_list!.data:0xc440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_6_display_list!.data:0xc480",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_6_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_7_display_list!.data:0xc4a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_7_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_33_8_display_list!.data:0xc4e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_33_8_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_34_1_display_list!.data:0xc8a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_34_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_34_2_display_list!.data:0xc8c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_34_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_34_3_display_list!.data:0xc900",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_34_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_10_display_list!.data:0xe000",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_10_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_1_display_list!.data:0xdb00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_2_display_list!.data:0xdc40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_3_display_list!.data:0xdc80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_4_display_list!.data:0xdcc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_5_display_list!.data:0xdd00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_6_display_list!.data:0xdd20",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_6_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_7_display_list!.data:0xdda0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_7_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_8_display_list!.data:0xdea0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_8_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_35_9_display_list!.data:0xdf00",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_35_9_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_10_display_list!.data:0xef20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_10_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_1_display_list!.data:0xec80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_2_display_list!.data:0xece0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_3_display_list!.data:0xed40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_4_display_list!.data:0xeda0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_5_display_list!.data:0xee00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_6_display_list!.data:0xee40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_6_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_7_display_list!.data:0xee80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_7_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_8_display_list!.data:0xeec0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_8_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_37_9_display_list!.data:0xeee0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_37_9_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_38_1_display_list!.data:0xf520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_38_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_38_2_display_list!.data:0xf560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_38_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_38_3_display_list!.data:0xf5a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_38_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_38_4_display_list!.data:0xf600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_38_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_38_5_display_list!.data:0xf640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_38_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_40_1_display_list!.data:0x102a0",
+      "format": "asset:Uint8:512",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_40_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_1_display_list!.data:0x2c60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_2_display_list!.data:0x2cc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_3_display_list!.data:0x2d00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_4_4_display_list!.data:0x2d40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_4_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_10_display_list!.data:0x36e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_10_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_11_display_list!.data:0x3720",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_11_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_1_display_list!.data:0x34c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_2_display_list!.data:0x34e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_3_display_list!.data:0x3520",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_4_display_list!.data:0x3560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_5_display_list!.data:0x35a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_6_display_list!.data:0x35e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_6_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_7_display_list!.data:0x3620",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_7_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_8_display_list!.data:0x3680",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_8_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_5_9_display_list!.data:0x36a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_5_9_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_6_1_display_list!.data:0x41a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_6_2_display_list!.data:0x42a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_6_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_6_3_display_list!.data:0x42e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_6_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_6_4_display_list!.data:0x4340",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_6_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_6_5_display_list!.data:0x4420",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_6_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_8_1_display_list!.data:0x4d60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_8_2_display_list!.data:0x4d80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_8_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_8_3_display_list!.data:0x4dc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_8_3_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_8_4_display_list!.data:0x4de0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_8_4_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_8_5_display_list!.data:0x4e00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_8_5_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_8_6_display_list!.data:0x4e60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_8_6_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_meshes_8_7_display_list!.data:0x4ec0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_meshes_8_7_display_list"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_10!.data:0x1518",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_10"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_11!.data:0x170c",
+      "format": "asset:NJS_POINT3:22",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_11"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_15!.data:0x1e3c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_15"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_16!.data:0x20ec",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_16"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_17!.data:0x280c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_17"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_18!.data:0x2dfc",
+      "format": "asset:NJS_POINT3:46",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_18"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_19!.data:0x384c",
+      "format": "asset:NJS_POINT3:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_19"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_2!.data:0x870",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_2"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_20!.data:0x452c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_20"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_21!.data:0x480c",
+      "format": "asset:NJS_POINT3:37",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_21"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_22!.data:0x4fac",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_22"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_23!.data:0x524c",
+      "format": "asset:NJS_POINT3:170",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_23"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_24!.data:0x689c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_24"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_25!.data:0x6cdc",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_25"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_27!.data:0x740c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_27"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_28!.data:0x76cc",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_28"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_29!.data:0x7c5c",
+      "format": "asset:NJS_POINT3:30",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_29"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_30!.data:0x82ec",
+      "format": "asset:NJS_POINT3:15",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_30"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_31!.data:0x86fc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_31"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_32!.data:0x8c2c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_32"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_33!.data:0x92ec",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_33"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_34!.data:0x9a4c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_34"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_35!.data:0x9dac",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_35"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_36!.data:0xa01c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_36"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_38!.data:0xa4ac",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_38"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_39!.data:0xa75c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_39"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_40!.data:0xaa6c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_40"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_41!.data:0xad0c",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_41"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_42!.data:0xafac",
+      "format": "asset:NJS_POINT3:13",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_42"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_43!.data:0xb2bc",
+      "format": "asset:NJS_POINT3:21",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_43"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_44!.data:0xb75c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_44"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_45!.data:0xba0c",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_45"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_46!.data:0xbe9c",
+      "format": "asset:NJS_POINT3:31",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_46"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_47!.data:0xc5dc",
+      "format": "asset:NJS_POINT3:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_47"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_48!.data:0xca2c",
+      "format": "asset:NJS_POINT3:120",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_48"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_50!.data:0xe40c",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_50"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_51!.data:0xf05c",
+      "format": "asset:NJS_POINT3:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_51"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_52!.data:0xf72c",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_52"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_53!.data:0xfadc",
+      "format": "asset:NJS_POINT3:56",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_53"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_54!.data:0x1050c",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_54"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_6!.data:0xe38",
+      "format": "asset:NJS_POINT3:23",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_6"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_points_8!.data:0x1130",
+      "format": "asset:NJS_POINT3:35",
+      "name": "ASSET_eggman_tails_gpu_geometry_points_8"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_10!.data:0x623c",
+      "format": "asset:NJS_TEX:170",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_10"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_11!.data:0x6a1c",
+      "format": "asset:NJS_TEX:34",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_11"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_12!.data:0x6f34",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_12"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_14!.data:0x74cc",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_14"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_15!.data:0x7924",
+      "format": "asset:NJS_TEX:41",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_15"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_16!.data:0x7f2c",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_16"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_17!.data:0x8454",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_17"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_18!.data:0x893c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_18"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_19!.data:0x8f8c",
+      "format": "asset:NJS_TEX:62",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_19"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_2!.data:0x1f14",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_2"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_20!.data:0x967c",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_20"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_21!.data:0x9bfc",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_21"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_22!.data:0x9e84",
+      "format": "asset:NJS_TEX:13",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_22"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_23!.data:0xa13c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_23"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_25!.data:0xa5cc",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_25"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_26!.data:0xa8dc",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_26"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_27!.data:0xab8c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_27"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_28!.data:0xae2c",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_28"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_29!.data:0xb0e4",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_29"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_3!.data:0x256c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_3"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_30!.data:0xb4b4",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_30"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_31!.data:0xb81c",
+      "format": "asset:NJS_TEX:17",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_31"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_32!.data:0xbb8c",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_32"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_33!.data:0xc184",
+      "format": "asset:NJS_TEX:66",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_33"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_34!.data:0xc75c",
+      "format": "asset:NJS_TEX:42",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_34"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_35!.data:0xd56c",
+      "format": "asset:NJS_TEX:300",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_35"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_37!.data:0xe94c",
+      "format": "asset:NJS_TEX:148",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_37"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_38!.data:0xf35c",
+      "format": "asset:NJS_TEX:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_38"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_39!.data:0xf8dc",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_39"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_4!.data:0x2adc",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_4"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_40!.data:0x1001c",
+      "format": "asset:NJS_TEX:120",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_40"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_41!.data:0x10764",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_41"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_5!.data:0x324c",
+      "format": "asset:NJS_TEX:96",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_5"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_6!.data:0x3e4c",
+      "format": "asset:NJS_TEX:164",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_6"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_7!.data:0x45ec",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_7"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_8!.data:0x4b84",
+      "format": "asset:NJS_TEX:68",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_8"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_textures_9!.data:0x50cc",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_textures_9"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_10!.data:0x5a44",
+      "format": "asset:NJS_VECTOR:170",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_10"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_11!.data:0x695c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_11"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_12!.data:0x6e08",
+      "format": "asset:NJS_VECTOR:25",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_12"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_14!.data:0x746c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_14"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_15!.data:0x77f8",
+      "format": "asset:NJS_VECTOR:25",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_15"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_16!.data:0x7dc4",
+      "format": "asset:NJS_VECTOR:30",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_16"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_17!.data:0x83a0",
+      "format": "asset:NJS_VECTOR:15",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_17"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_18!.data:0x881c",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_18"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_19!.data:0x8ddc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_19"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_2!.data:0x1ea8",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_2"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_20!.data:0x94b4",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_20"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_21!.data:0x9b24",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_21"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_22!.data:0x9e18",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_22"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_23!.data:0xa0ac",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_23"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_25!.data:0xa53c",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_25"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_26!.data:0xa81c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_26"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_27!.data:0xaafc",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_27"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_28!.data:0xad9c",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_28"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_29!.data:0xb048",
+      "format": "asset:NJS_VECTOR:13",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_29"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_3!.data:0x232c",
+      "format": "asset:NJS_VECTOR:48",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_3"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_30!.data:0xb3b8",
+      "format": "asset:NJS_VECTOR:21",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_30"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_31!.data:0xb7bc",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_31"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_32!.data:0xbacc",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_32"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_33!.data:0xc010",
+      "format": "asset:NJS_VECTOR:31",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_33"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_34!.data:0xc69c",
+      "format": "asset:NJS_VECTOR:16",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_34"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_35!.data:0xcfcc",
+      "format": "asset:NJS_VECTOR:120",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_35"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_37!.data:0xe6ac",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_37"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_38!.data:0xf1dc",
+      "format": "asset:NJS_VECTOR:32",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_38"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_39!.data:0xf804",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_39"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_4!.data:0x2974",
+      "format": "asset:NJS_VECTOR:30",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_4"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_40!.data:0xfd7c",
+      "format": "asset:NJS_VECTOR:56",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_40"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_41!.data:0x10638",
+      "format": "asset:NJS_VECTOR:25",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_41"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_5!.data:0x3024",
+      "format": "asset:NJS_VECTOR:46",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_5"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_6!.data:0x3b4c",
+      "format": "asset:NJS_VECTOR:64",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_6"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_7!.data:0x458c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_7"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_8!.data:0x49c8",
+      "format": "asset:NJS_VECTOR:37",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_8"
+    },
+    {
+      "symbol": "eggman_tails_gpu_geometry_vectors_9!.data:0x503c",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_eggman_tails_gpu_geometry_vectors_9"
+    }
+  ]
+}

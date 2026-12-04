@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "meteor_herd_kumi_linked_model_bank_polygons_02!.data:0xdcd1c",
+      "format": "asset:Sint16:536",
+      "name": "ASSET_meteor_herd_kumi_linked_model_bank_polygons_02"
+    },
+    {
+      "symbol": "meteor_herd_kumi_linked_model_bank_vertices_01!.data:0xdca80",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_meteor_herd_kumi_linked_model_bank_vertices_01"
+    },
+    {
+      "symbol": "meteor_herd_kumi_linked_model_bank_vertices_02!.data:0xdd14c",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_meteor_herd_kumi_linked_model_bank_vertices_02"
+    }
+  ]
+}

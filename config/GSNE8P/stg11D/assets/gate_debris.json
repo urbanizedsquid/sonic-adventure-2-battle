@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "iron_gate_gate_debris_axis_order!.data:0x5dea0",
+      "format": "asset:Fields_R_s32_s32_s32_E:6",
+      "name": "ASSET_iron_gate_gate_debris_axis_order"
+    }
+  ]
+}

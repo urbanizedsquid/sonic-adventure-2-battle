@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mission_street_golem_child_linked_chunk_models_chunk_object_model_polygon_list!.data:0xeebac",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_mission_street_golem_child_linked_chunk_models_chunk_object_model_polygon_list"
+    },
+    {
+      "symbol": "mission_street_golem_child_linked_chunk_models_vertex_list_1!.data:0xee7a8",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_mission_street_golem_child_linked_chunk_models_vertex_list_1"
+    },
+    {
+      "symbol": "mission_street_golem_child_linked_chunk_models_vertex_list_2!.data:0xeec9c",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_mission_street_golem_child_linked_chunk_models_vertex_list_2"
+    }
+  ]
+}

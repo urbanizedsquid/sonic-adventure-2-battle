@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_08_geometry_collision_shapes!.data:0x2104dc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_city_escape_sikake_08_geometry_collision_shapes"
+    },
+    {
+      "symbol": "city_escape_triple_spring_damping!.data:0x210514",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_13_data_210514"
+    },
+    {
+      "symbol": "city_escape_update_triple_spring_float_one!.data:0x210510",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "city_escape_update_triple_spring_float_quarter!.data:0x21050c",
+      "format": "asset:f32",
+      "name": "ASSET_city_escape_update_triple_spring_float_quarter"
+    }
+  ]
+}

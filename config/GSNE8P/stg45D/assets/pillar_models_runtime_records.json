@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "TaskLightControllerName!.data:0x25040",
+      "format": "asset:u8:15",
+      "name": "ASSET_TaskLightControllerName"
+    },
+    {
+      "symbol": "TorchLights!.data:0x25020",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_TorchLights"
+    }
+  ]
+}

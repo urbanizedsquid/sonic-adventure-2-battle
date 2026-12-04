@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_stage_resource_signed_halfwords_bank_24!.data:0xa3380",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_death_chamber_stage_resource_signed_halfwords_bank_24"
+    },
+    {
+      "symbol": "death_chamber_stage_vertex_commands_24!.data:0xa3480",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_death_chamber_stage_vertex_commands_24"
+    }
+  ]
+}

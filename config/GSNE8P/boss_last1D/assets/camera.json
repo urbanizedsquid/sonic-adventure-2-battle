@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1CameraVectors!.rodata:0xa0",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1CameraVectors"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ninja_meshes_vertex_commands_10!.data:0xc8550",
+      "format": "asset:CnkNormalStream83",
+      "name": "ASSET_shared_ninja_meshes_vertex_commands_10"
+    },
+    {
+      "symbol": "shared_ninja_meshes_vertex_commands_9!.data:0xc7e48",
+      "format": "asset:CnkNormalStream17",
+      "name": "ASSET_shared_ninja_meshes_vertex_commands_9"
+    }
+  ]
+}

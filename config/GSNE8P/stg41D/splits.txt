@@ -1,0 +1,768 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+
+stg41D/assets/attachment_bullet_resources.c:
+	.data       start:0x000B0788 end:0x000B0BB8 align:8
+
+stg41D/assets/placement_target_chunk_models.c:
+	.data       start:0x0006CE90 end:0x0006DFE4 align:8
+
+
+
+stg41D/assets/expanding_projectile_resources.c:
+	.data       start:0x000B0E20 end:0x000B1188 align:8
+
+
+
+
+
+
+
+
+
+stg41D/assets/monitor_and_reward_resources.c:
+	.data       start:0x000770A0 end:0x000798E0 align:32
+
+
+stg41D/assets/ring_and_switch_resources.c:
+	.data       start:0x000AB880 end:0x000AC8D4 align:8
+
+
+stg41D/assets/rotating_platform_resources.c:
+	.data       start:0x00076F78 end:0x00076FB8 align:8
+
+
+
+stg41D/assets/sikake_solid_and_effect_settings.c:
+	.data       start:0x0007AC08 end:0x0007B328 align:8
+
+
+
+
+
+
+stg41D/assets/upgrade_item_polygon_resources.c:
+	.data       start:0x0007E330 end:0x00092758 align:8
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x00027010 end:0x00027B8C
+	.text       start:0x00027B8C end:0x00027CB8
+	.data       start:0x000798E0 end:0x00079908
+	.rodata     start:0x00000C58 end:0x00000C94
+
+OBJECT/shared/stage_render_resources_with_state/stage_render_resources.c:
+	.text       start:0x0001DCE0 end:0x0001E6E4
+	.rodata     start:0x00000A98 end:0x00000AB8
+	.bss        start:0x000006E0 end:0x000006E4 align:8
+
+
+
+
+
+
+
+STAGE/stg41_wild_canyon_2p/kyoko_actor.c:
+	.text       start:0x00051FE0 end:0x00054440
+	.rodata     start:0x000019A8 end:0x00001A68
+	.data       start:0x000C4440 end:0x000C7EAC align:8
+	.bss        start:0x00002E18 end:0x00002E1C align:8
+
+STAGE/stg41_wildcanyon_2p/stage_entry.c:
+	.text        start:0x000088D8 end:0x00008904
+
+STAGE/stg41_wildcanyon_2p/animated_texture_phase.c:
+	.text       start:0x00001488 end:0x00001658
+	.rodata     start:0x00000058 end:0x00000068
+
+STAGE/stg41_wild_canyon_2p/task_light_lifecycle.c:
+	.text       start:0x00009964 end:0x00009AD8
+	.bss        start:0x00000258 end:0x0000025C align:8
+
+
+
+
+
+
+STAGE/stg41_wildcanyon_2p/global_light_volume_owned_shapes.c:
+	.text       start:0x00000000 end:0x0000034C
+	.data       start:0x00000000 end:0x00013AC0 align:8
+	.bss        start:0x00000000 end:0x00000004 align:8
+
+common/lens_flare_player_area/lens_flare.c:
+	.text       start:0x0000034C end:0x00000640
+	.rodata     start:0x00000000 end:0x00000010
+
+STAGE/stg41_wild_canyon_2p/o_board2.c:
+	.text       start:0x00000640 end:0x000009F4
+	.rodata     start:0x00000010 end:0x00000018
+
+STAGE/stg41_wildcanyon_2p/planar_board.c:
+	.text       start:0x000009FC end:0x00000AB4
+	.text       start:0x00000AB4 end:0x00000C00
+	.rodata     start:0x00000018 end:0x0000001C
+
+
+STAGE/stg41_wild_canyon_2p/o_bone.c:
+	.text       start:0x00000C00 end:0x00000EC8
+	.text       start:0x00000EC8 end:0x00000F24
+	.rodata     start:0x00000020 end:0x00000040
+
+
+
+
+STAGE/stg41_wild_canyon_2p/particle_chain.c:
+	.text       start:0x00001658 end:0x000033C4
+	.rodata     start:0x00000068 end:0x00000150
+
+STAGE/stg41_wildcanyon_2p/planar_effect_helpers.c:
+	.text       start:0x000033C4 end:0x00003C38
+	.rodata     start:0x00000150 end:0x00000188
+
+stg41D/canyon_spatial_queries.c:
+	.text       start:0x00003C38 end:0x00003E38
+	.rodata     start:0x00000188 end:0x000001A0
+
+STAGE/stg41_wildcanyon_2p/scaled_pole.c:
+	.text       start:0x00003E38 end:0x000042EC
+	.rodata     start:0x000001A0 end:0x000001B8
+
+STAGE/stg41_wildcanyon_2p/floating_breakable.c:
+	.text       start:0x000042EC end:0x00005B34
+	.rodata     start:0x000001B8 end:0x00000248
+
+STAGE/stg41_wild_canyon_2p/o_stonehead.c:
+	.text       start:0x00005B34 end:0x00006A1C
+	.rodata     start:0x00000248 end:0x00000290
+
+STAGE/stg41_wildcanyon_2p/breakable_mobile_land.c:
+	.text       start:0x00006A1C end:0x00006F98
+	.text       start:0x00006F98 end:0x000070CC
+	.rodata     start:0x00000290 end:0x000002A8
+
+
+STAGE/stg41_wildcanyon_2p/force_field.c:
+	.text       start:0x000070CC end:0x00007184
+	.text       start:0x00007184 end:0x00007F90
+	.rodata     start:0x000002A8 end:0x000002F8
+	.bss        start:0x00000008 end:0x0000000C align:8
+
+
+STAGE/stg41_wild_canyon_2p/o_warp.c:
+	.text       start:0x00007F90 end:0x000088D8
+	.rodata     start:0x000002F8 end:0x00000380 align:8
+
+
+
+
+STAGE/stg41_wildcanyon_2p/stage.c:
+	.bss        start:0x00000010 end:0x00000258 align:8
+	.text       start:0x00008904 end:0x00009964
+	.rodata     start:0x00000380 end:0x000003CC
+	.data start:0x0005FBC0 end:0x00061BDC align:8
+
+common/contact_capture_trail.c:
+	.text       start:0x0000AB94 end:0x0000EA00
+	.rodata     start:0x000003D8 end:0x000004C4
+
+STAGE/stg41_wildcanyon_2p/region_query.c:
+	.text       start:0x0000EA00 end:0x0000EB2C
+	.rodata     start:0x000004C8 end:0x000004D4
+	.bss        start:0x00000668 end:0x0000066C align:8
+
+STAGE/stg41_wildcanyon_2p/scaled_effect_model.c:
+	.text       start:0x0000EB2C end:0x0000EBF4
+	.rodata     start:0x000004D8 end:0x000004E0
+
+STAGE/stg41_wild_canyon_2p/ef_crash3d.c:
+	.text       start:0x0000EBF4 end:0x00010B30
+	.rodata     start:0x000004E0 end:0x00000544
+	.bss        start:0x00000678 end:0x00000680 align:8
+
+common/falling_particle.c:
+	.text       start:0x00010B30 end:0x00010D8C
+	.rodata     start:0x00000548 end:0x00000570
+
+common/flash_effect.c:
+	.text       start:0x00010D8C end:0x000113E8
+	.rodata     start:0x00000570 end:0x000005A8
+
+common/item_icons.c:
+	.text       start:0x000113E8 end:0x00011E5C
+	.rodata     start:0x000005A8 end:0x000005F0
+
+common/spark_particle.c:
+	.text       start:0x00011E5C end:0x00012168
+	.rodata     start:0x000005F0 end:0x00000618
+
+STAGE/stg41_wild_canyon_2p/stage_fog.c:
+	.text       start:0x00012168 end:0x00012890
+	.rodata     start:0x00000618 end:0x00000640
+	.bss        start:0x00000680 end:0x00000698 align:8
+
+
+STAGE/stg41_wild_canyon_2p/lens_gc_display.c:
+	.text       start:0x00012890 end:0x00012E88
+	.rodata     start:0x00000640 end:0x00000688
+
+STAGE/stg41_wildcanyon_2p/ring_seed_effect.c:
+	.text       start:0x00012E88 end:0x00013530
+	.rodata     start:0x00000688 end:0x000006A4
+	.bss        start:0x00000698 end:0x000006A0 align:8
+
+STAGE/stg41_wild_canyon_2p/flutter_particle.c:
+	.text       start:0x00013530 end:0x00013DE8
+	.rodata     start:0x000006A8 end:0x000006F0
+
+
+STAGE/stg41_wildcanyon_2p/collision_volume.c:
+	.text       start:0x00013DE8 end:0x0001418C
+	.rodata     start:0x000006F0 end:0x000006F8
+	.data       start:0x00065560 end:0x00065650 align:8
+
+common/sine_particle.c:
+	.text       start:0x0001418C end:0x000147F4
+	.rodata     start:0x000006F8 end:0x0000072C
+
+common/drift_particle.c:
+	.text       start:0x000147F4 end:0x00014FC4
+	.rodata     start:0x00000730 end:0x0000076C
+
+STAGE/stg41/collision_marker.c:
+	.text       start:0x00014FC4 end:0x00015134
+	.data       start:0x000658C0 end:0x00065920
+
+common/snow_particle.c:
+	.text       start:0x00015134 end:0x00015B4C
+	.rodata     start:0x00000770 end:0x000007B0
+
+common/randomized_particle.c:
+	.text       start:0x00015B4C end:0x00015F70
+	.rodata     start:0x000007B0 end:0x000007DC
+
+STAGE/shared/particles/six_point_particle.c:
+	.text       start:0x00015F70 end:0x00016778
+	.rodata     start:0x000007E0 end:0x00000808
+	.bss        start:0x000006A0 end:0x000006AC align:8
+
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00016778 end:0x00016934
+	.rodata     start:0x00000808 end:0x00000830
+
+OBJECT/wphole.c:
+	.text       start:0x00016934 end:0x00017974
+	.rodata     start:0x00000830 end:0x00000880
+
+STAGE/stg41_wild_canyon_2p/stage_message_files_with_dense_tables.c:
+	.text       start:0x00017974 end:0x00017CB4
+	.data       start:0x00065D08 end:0x00065D15 align:8
+
+
+STAGE/stg41_wild_canyon_2p/launch_player.c:
+	.bss        start:0x000006B0 end:0x000006B4 align:8
+	.text       start:0x00017CB4 end:0x000185D8
+	.rodata     start:0x00000880 end:0x000008C0
+
+
+STAGE/stg41/mobile_land_actor_update.c:
+	.text       start:0x000185D8 end:0x00018674
+
+common/mobile_land_repeat.c:
+	.text       start:0x00018674 end:0x00018AF8
+	.rodata     start:0x000008C0 end:0x000008DC
+
+
+STAGE/stg41_wildcanyon_2p/model_box_helpers.c:
+	.text       start:0x00018AF8 end:0x00018CF4
+
+STAGE/stg41_wild_canyon_2p/bunchin_platform.c:
+	.text       start:0x00018CF4 end:0x0001A150
+	.rodata     start:0x000008E0 end:0x00000924
+	.data       start:0x000683A0 end:0x00069738 align:32
+	.bss        start:0x000006B8 end:0x000006BC align:8
+
+STAGE/stg41_wild_canyon_2p/chao_key.c:
+	.text       start:0x0001A150 end:0x0001AC10
+	.rodata     start:0x00000928 end:0x00000974
+	.bss        start:0x000006C0 end:0x000006C4 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x0001AC10 end:0x0001AFC4
+	.rodata     start:0x00000978 end:0x00000998
+
+STAGE/stg41_wild_canyon_2p/o_chao_container.c:
+	.text       start:0x0001AFC4 end:0x0001B848
+	.text       start:0x0001B848 end:0x0001B934
+	.bss        start:0x000006C8 end:0x000006CC align:8
+	.rodata     start:0x00000998 end:0x000009E0
+
+STAGE/shared/containers/iron_container_with_cache_state.c:
+	.text       start:0x0001B934 end:0x0001C54C
+	.rodata     start:0x000009E0 end:0x00000A28
+	.bss        start:0x000006D0 end:0x000006D4 align:8
+
+STAGE/shared/containers/wood_container_with_state.c:
+	.text       start:0x0001C54C end:0x0001D390
+	.rodata     start:0x00000A28 end:0x00000A7C
+	.bss        start:0x000006D8 end:0x000006DC align:8
+
+common/ring_placement.c:
+	.text       start:0x0001D390 end:0x0001DCE0
+	.rodata     start:0x00000A80 end:0x00000A94
+
+
+STAGE/stg41_wild_canyon_2p/placement_target.c:
+	.text       start:0x0001E6E4 end:0x0001F108
+	.rodata     start:0x00000AB8 end:0x00000AD8
+	.bss        start:0x000006E8 end:0x00000D30 align:8
+
+
+
+STAGE/stg41_wildcanyon_2p/particle_emitter.c:
+	.text       start:0x0001F108 end:0x0001FADC
+	.rodata     start:0x00000AD8 end:0x00000B08
+	.data       start:0x0006DFE8 end:0x0006E064
+
+STAGE/stg41_wild_canyon_2p/emerald_paths.c:
+	.text       start:0x0001FADC end:0x00022C50
+	.rodata     start:0x00000B08 end:0x00000B68
+	.bss        start:0x00000D30 end:0x00000D34 align:8
+
+common/emerald_pickup/emerald.c:
+	.text       start:0x00022C50 end:0x00022EB0
+	.rodata     start:0x00000B68 end:0x00000B70
+
+STAGE/stg41_wild_canyon_2p/goal_ring_task.c:
+	.text       start:0x00022EB0 end:0x000241CC
+	.rodata     start:0x00000B70 end:0x00000BC8
+	.bss        start:0x00000D38 end:0x00000D3C align:8
+
+
+
+common/message_file_cache.c:
+	.text       start:0x000241CC end:0x00024294
+
+STAGE/stg41_wild_canyon_2p/hint_box.c:
+	.text       start:0x00024294 end:0x00024CB4
+	.rodata     start:0x00000BC8 end:0x00000BF4
+	.data       start:0x00074770 end:0x00075650 align:8
+
+STAGE/stg41_wild_canyon_2p/rotating_platform.c:
+	.text       start:0x00024CB4 end:0x00025820
+	.rodata     start:0x00000BF8 end:0x00000C20
+	.data       start:0x00076FB8 end:0x000770A0 align:8
+	.bss        start:0x00000D48 end:0x00000D4C align:8
+
+STAGE/stg41_wild_canyon_2p/ground_monitor_update.c:
+	.text       start:0x00025820 end:0x00026D90
+	.text       start:0x00026D90 end:0x00027010
+	.rodata     start:0x00000C20 end:0x00000C58
+	.bss        start:0x00000D50 end:0x00000D54 align:8
+
+
+
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x00027CB8 end:0x00028988
+	.data       start:0x00079908 end:0x0007A260
+	.rodata     start:0x00000C98 end:0x00000CDC
+
+
+
+
+STAGE/stg41_wild_canyon_2p/o_kdasiba.c:
+	.text       start:0x00028988 end:0x0002933C
+	.rodata     start:0x00000CE0 end:0x00000D2C
+	.data       start:0x0007A260 end:0x0007AC08 align:32
+
+STAGE/stg41_wild_canyon_2p/sum_solid_harmonics.c:
+	.text       start:0x0002933C end:0x00029D58
+	.rodata     start:0x00000D30 end:0x00000D68
+
+stg41D/conditional_item.c:
+	.text       start:0x00029D58 end:0x00029F70
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00029F70 end:0x0002AEE4
+	.rodata     start:0x00000D68 end:0x00000D98
+
+common/conditional_spring.c:
+	.text       start:0x0002AEE4 end:0x0002B218
+
+common/activation_field.c:
+	.text       start:0x0002B218 end:0x0002C434
+	.rodata     start:0x00000D98 end:0x00000DC0
+
+STAGE/stg41_wild_canyon_2p/stage_interaction.c:
+	.text       start:0x0002C434 end:0x0002CE98
+	.rodata     start:0x00000DC0 end:0x00000DF0
+	.data       start:0x0007B340 end:0x0007D168 align:32
+
+STAGE/stg41_wild_canyon_2p/upgrade_item.c:
+	.text       start:0x0002CE98 end:0x0002EFE8
+	.rodata     start:0x00000DF0 end:0x00000E60
+	.data       start:0x00092758 end:0x00092D58 align:8
+	.bss        start:0x00000D58 end:0x00000D60 align:8
+
+STAGE/stg41_wild_canyon_2p/omochao_fallback_dialogue.c:
+	.text       start:0x0002F700 end:0x00033B0C
+	.rodata     start:0x00000E60 end:0x00000F44
+	.data       start:0x00092D60 end:0x00097BE4 align:32
+
+STAGE/stg41_wild_canyon_2p/fragment_collapse.c:
+	.text       start:0x00033B0C end:0x000345D8
+	.rodata     start:0x00000F48 end:0x00000F90
+	.bss        start:0x00000D70 end:0x00000D78 align:8
+	.data       start:0x00097C00 end:0x0009A0A0 align:32
+
+OBJECT/o_ring.c:
+	.text       start:0x00034634 end:0x00037000
+	.rodata     start:0x00000F90 end:0x00001030
+	.data       start:0x0009A0A0 end:0x0009B920
+	.bss        start:0x00000D78 end:0x00000D88
+
+STAGE/stg41_wild_canyon_2p/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x00037000 end:0x00038C64
+	.rodata     start:0x00001030 end:0x000010C8
+	.data       start:0x0009B920 end:0x0009F5EC align:32
+
+STAGE/stg41_wild_canyon_2p/switch_movable.c:
+	.text       start:0x00038C64 end:0x0003A914
+	.rodata     start:0x000010C8 end:0x00001158
+	.data       start:0x0009F600 end:0x000A2580 align:32
+
+STAGE/stg41_wild_canyon_2p/savepoint.c:
+	.text       start:0x0003A914 end:0x0003B9A4
+	.rodata     start:0x00001158 end:0x0000118C
+	.data       start:0x000A2580 end:0x000A48DC
+	.bss        start:0x00000D88 end:0x00000D8C align:8
+
+
+STAGE/stg41_wildcanyon_2p/proximity_reward_dispatch.c:
+	.text       start:0x0003D638 end:0x0003D764
+
+STAGE/stg41_wild_canyon_2p/proximity_reward_player_grants.c:
+	.text       start:0x0003D764 end:0x0003DF48
+	.text       start:0x0003DF48 end:0x0003E034
+	.rodata     start:0x000011E0 end:0x0000120C
+
+
+STAGE/stg41_wild_canyon_2p/oscillating_spring_update.c:
+	.text       start:0x0003E034 end:0x0003EE64
+	.rodata     start:0x00001210 end:0x00001270
+
+common/qfabsf.c:
+	.text       start:0x0003EE64 end:0x0003EE84
+
+STAGE/stg41/o_skull.c:
+	.text       start:0x0003EE84 end:0x0003F828
+	.rodata     start:0x00001270 end:0x000012B0
+
+stg41D/soap_switch.c:
+	.text       start:0x0003F828 end:0x0003FA14
+
+STAGE/stg41_wild_canyon_2p/o_solid_box.c:
+	.text       start:0x0003FA14 end:0x0003FD4C
+	.rodata     start:0x000012B0 end:0x000012D8
+
+
+common/chunk_model_display.c:
+	.text       start:0x0003FD4C end:0x0003FDB8
+
+OBJECT/o_spring.c:
+	.text       start:0x0003FDB8 end:0x00040EDC
+	.rodata     start:0x000012D8 end:0x00001334
+	.bss        start:0x00000DA0 end:0x00000DA4
+
+STAGE/stg41/smoke_effect.c:
+	.text       start:0x00040EDC end:0x000431C0
+	.rodata     start:0x00001338 end:0x000013CC
+	.data       start:0x000AB5F8 end:0x000AB880 align:8
+
+common/pressure_point_registry.c:
+	.text       start:0x000431C0 end:0x00043254
+
+STAGE/stg41_wildcanyon_2p/bouncing_switch_dispatch.c:
+	.text       start:0x00043254 end:0x000432CC
+
+
+STAGE/stg41_wildcanyon_2p/bouncing_switch.c:
+	.text       start:0x000432CC end:0x00044A04
+	.rodata     start:0x000013D0 end:0x00001458
+
+STAGE/stg41_wild_canyon_2p/spring_player_platform.c:
+	.text       start:0x00044A04 end:0x00045F4C
+	.rodata     start:0x00001458 end:0x000014B8
+	.bss        start:0x00000DA8 end:0x00000DAC align:8
+	.data       start:0x000AC8E0 end:0x000AE5CC align:32
+
+
+common/streak.c:
+	.text       start:0x000460AC end:0x00046660
+	.rodata     start:0x000014C0 end:0x000014E8
+
+
+STAGE/stg41_wild_canyon_2p/enemy_bomb.c:
+	.text       start:0x00046660 end:0x000480DC
+	.rodata     start:0x000014E8 end:0x0000157C
+	.data       start:0x000AF7A8 end:0x000AFA10 align:8
+	.bss        start:0x00000DB0 end:0x00000DB4 align:8
+
+STAGE/shared/projectiles/attachment_projectile.c:
+	.text       start:0x000480DC end:0x0004907C
+	.rodata     start:0x00001580 end:0x000015D8
+	.bss        start:0x00000DB8 end:0x00000DBC align:8
+
+
+
+STAGE/shared/shrinking_sprite_with_texture_owner/shrinking_sprite.c:
+	.text       start:0x0004907C end:0x000495EC
+	.rodata     start:0x000015D8 end:0x00001618
+	.bss        start:0x00000DC0 end:0x00000DC4 align:8
+
+STAGE/stg41_wild_canyon_2p/enemy_bullet_with_cache.c:
+	.text       start:0x000495EC end:0x0004A354
+	.rodata     start:0x00001618 end:0x00001660
+	.bss        start:0x00000DC8 end:0x00000DCC align:8
+
+STAGE/stg41/enemy_laser.c:
+	.text       start:0x0004A354 end:0x0004AEC4
+	.rodata     start:0x00001660 end:0x00001698
+	.data       start:0x000B0BB8 end:0x000B0E20 align:8
+	.bss        start:0x00000DD0 end:0x00000DD4 align:8
+
+
+STAGE/stg41_wildcanyon_2p/fade_sprite.c:
+	.text       start:0x0004AEC4 end:0x0004B4D4
+	.rodata     start:0x00001698 end:0x0000172C
+	.bss        start:0x00000DD8 end:0x00002DE0 align:8
+
+common/enemy_light/enemy_light_with_texture_task.c:
+	.text       start:0x0004B4D4 end:0x0004B630
+	.bss        start:0x00002DE0 end:0x00002DE4 align:8
+
+STAGE/stg41_wild_canyon_2p/timed_burst_with_spawn.c:
+	.text       start:0x0004B630 end:0x0004CA74
+	.rodata     start:0x00001730 end:0x000017EC
+	.data       start:0x000B1188 end:0x000B30F0 align:8
+	.text       start:0x0004CA74 end:0x0004CBA0
+	.bss        start:0x00002DE8 end:0x00002DEC align:8
+
+
+
+STAGE/stg41_wild_canyon_2p/animated_enemy.c:
+	.text       start:0x0004CBA0 end:0x0004CBDC
+	.text       start:0x0004CBDC end:0x0004D9BC
+	.rodata     start:0x000017F0 end:0x00001838
+	.data       start:0x000B30F0 end:0x000B4FF4 align:8
+	.bss        start:0x00002DF0 end:0x00002DF4 align:8
+
+
+
+
+STAGE/stg41_wild_canyon_2p/kumi_enemy.c:
+	.text       start:0x0004D9BC end:0x0004FF04
+	.rodata     start:0x00001838 end:0x000018D4
+	.data       start:0x000B4FF8 end:0x000BD404 align:8
+	.bss        start:0x00002DF8 end:0x00002E0C align:8
+
+
+
+STAGE/stg41_wild_canyon_2p/textured_ground_enemy.c:
+	.text       start:0x0004FF04 end:0x00051FE0
+	.rodata     start:0x000018D8 end:0x000019A8
+	.data       start:0x000BD408 end:0x000C443C align:8
+	.bss        start:0x00002E10 end:0x00002E18 align:8
+
+
+
+STAGE/stg41/task_light_controller.c:
+	.text        start:0x00009AD8 end:0x0000AB94
+	.rodata      start:0x000003D0 end:0x000003D8
+
+STAGE/stg41_wildcanyon_2p/stage_services.c:
+	.text       start:0x0002EFE8 end:0x0002F700
+
+STAGE/stg41_wild_canyon_2p/hint_monitor.c:
+	.text       start:0x0003B9A4 end:0x0003C008
+	.text       start:0x0003C008 end:0x0003D638
+	.rodata     start:0x00001190 end:0x000011E0
+	.bss        start:0x00000D90 end:0x00000DA0 align:8
+
+
+stg41D/assets/sdk_scene_assets.c:
+	.data       start:0x00013AC0 end:0x00024920 align:8
+
+
+stg41D/assets/ginja_geometry.c:
+	.data start:0x000A87C0 end:0x000AB5F8 align:32
+
+
+
+
+
+
+
+
+stg41D/assets/ninja_meshes.c:
+	.data       start:0x00024920 end:0x0005FBC0 align:32
+
+
+
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+
+# Parent-owned collision lifecycle.
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x000345D8 end:0x00034634
+
+STAGE/stg41_wild_canyon_2p/chunk_prop.c:
+	.text       start:0x00045F4C end:0x000460AC
+	.rodata     start:0x000014B8 end:0x000014BC
+	.data       start:0x000AE5D0 end:0x000AEB28
+
+
+STAGE/stg41_wild_canyon_2p/o_fan.c:
+	.text       start:0x00000F24 end:0x0000109C
+	.text       start:0x0000109C end:0x0000136C
+	.rodata     start:0x00000040 end:0x00000058
+
+STAGE/stg41/frame_table_prop.c:
+	.text       start:0x0000136C end:0x00001488
+
+
+
+STAGE/stg41_wildcanyon_2p/assets/bombfire_model.c:
+	.data       start:0x00064860 end:0x00065560 align:8
+
+
+STAGE/stg41_wildcanyon_2p/assets/chao_key_models.c:
+	.data       start:0x00069738 end:0x00069F38 align:8
+
+STAGE/stg41_wildcanyon_2p/assets/chao_pipe_model.c:
+	.data       start:0x00069F88 end:0x0006AA60
+
+STAGE/stg41_wildcanyon_2p/assets/wood_container_texture_list.c:
+	.data       start:0x0006BF60 end:0x0006CE90 align:32
+
+
+STAGE/stg41_wildcanyon_2p/assets/sikake_09_chunk_models.c:
+	.data       start:0x0006E068 end:0x00074770 align:8
+
+
+STAGE/stg41_wildcanyon_2p/assets/sikake_01_geometry.c:
+	.data       start:0x00075650 end:0x00076F78 align:8
+
+STAGE/stg41_wildcanyon_2p/assets/upgrade_item_model.c:
+	.data       start:0x0007D168 end:0x0007E330 align:8
+
+
+
+STAGE/stg41_wildcanyon_2p/assets/enemy_bomb_models.c:
+	.data       start:0x000AEB28 end:0x000AF7A8 align:8
+
+STAGE/stg41_wildcanyon_2p/assets/enemy_bomb_enemy_bomb.c:
+	.data       start:0x000AFA10 end:0x000B0788
+
+
+
+
+
+
+
+
+
+STAGE/stg41_wildcanyon_2p/assets/sikake_12_13_16_models.c:
+	.data       start:0x000A48E0 end:0x000A87A4 align:32
+
+
+
+stg41D/assets/ring_group_textures.c:
+	.data       start:0x00065650 end:0x000656F8
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg41_wildcanyon_2p/fabsf.c:
+	.text       start:0x000009F4 end:0x000009FC
+
+
+stg41D/assets/emerald_paths.c:
+	.data       start:0x00061BE0 end:0x00064860 align:8
+
+
+stg41D/assets/ring_and_thrust_particles.c:
+	.data       start:0x000656F8 end:0x000658C0 align:8
+
+stg41D/assets/snow_and_trail_resources.c:
+	.data       start:0x00065920 end:0x00065D08 align:8
+
+
+stg41D/assets/sikake_01_02_models.c:
+	.data       start:0x00065D20 end:0x00068388 align:32
+
+
+
+stg41D/assets/chao_key_runtime_controls.c:
+	.data       start:0x00069F38 end:0x00069F88 align:8
+
+stg41D/assets/pipe_and_container_models.c:
+	.data       start:0x0006AA60 end:0x0006BF48 align:32
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/capture_registry_storage.c:
+	.bss        start:0x00000260 end:0x00000668 align:8
+
+
+stg41D/assets/object_fog_state.c:
+	.bss        start:0x00000670 end:0x00000674 align:8
+
+
+
+
+
+
+
+
+
+
+
+stg17D/assets/hint_box_message_state.c:
+	.bss        start:0x00000D40 end:0x00000D44 align:8
+
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000D60 end:0x00000D70 align:8

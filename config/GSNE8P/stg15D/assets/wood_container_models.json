@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "wood_container_collision_shapes!.data:0x3e668",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_wood_container_collision_shapes"
+    },
+    {
+      "symbol": "shared_wood_container_models_mesh_sets_mesh_entry_00_display_list!.data:0x3da40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_wood_container_models_display_list_copy_1"
+    },
+    {
+      "symbol": "shared_wood_container_models_mesh_sets_mesh_entry_01_display_list!.data:0x3da60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_wood_container_models_display_list_copy_2"
+    },
+    {
+      "symbol": "shared_wood_container_models_ginja_materials_1!.data:0x3d9e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_wood_container_models_ginja_materials_1"
+    }
+  ]
+}

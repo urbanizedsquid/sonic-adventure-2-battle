@@ -1,0 +1,1469 @@
+{
+  "members": [
+    {
+      "symbol": "eternalengine_sum_platform_harmonics_float_value!.data:0x67ed4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_24_data_67ED4"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_collision_shapes!.data:0x67e44",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_eternal_engine_eye_flame_models_collision_shapes"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_platform_harmonic_records!.data:0x67e2c",
+      "format": "asset:Fields_R_s32_f32_E:3",
+      "name": "ASSET_eternal_engine_eye_flame_models_platform_harmonic_records"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_angles!.data:0x67e08",
+      "format": "asset:Angle:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_angles"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_vectors!.data:0x67d9c",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_vectors"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_1_model_vertex_arrays_1_components!.data:0x591dc",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_1_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_1_model_vertex_arrays_2_components!.data:0x59248",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_1_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_1_model_vertex_arrays_3_components!.data:0x5926c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_1_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_1_1_materials!.data:0x592e4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_1_1_display_list!.data:0x59340",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_2_model_vertex_arrays_1_components!.data:0x593ec",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_2_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_2_model_vertex_arrays_2_components!.data:0x59458",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_2_model_vertex_arrays_3_components!.data:0x5947c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_2_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_2_1_materials!.data:0x594f4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_2_1_display_list!.data:0x59560",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_3_model_vertex_arrays_1_components!.data:0x5960c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_3_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_3_model_vertex_arrays_2_components!.data:0x59678",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_3_model_vertex_arrays_3_components!.data:0x5969c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_3_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_3_1_materials!.data:0x59714",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_3_1_display_list!.data:0x59780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_4_model_vertex_arrays_1_components!.data:0x5982c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_4_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_4_model_vertex_arrays_2_components!.data:0x59898",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_4_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_4_model_vertex_arrays_3_components!.data:0x598bc",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_4_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_4_1_materials!.data:0x59934",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_4_1_display_list!.data:0x599a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_5_model_vertex_arrays_1_components!.data:0x59a4c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_5_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_5_model_vertex_arrays_2_components!.data:0x59ab8",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_5_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_5_model_vertex_arrays_3_components!.data:0x59adc",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_5_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_5_1_materials!.data:0x59b54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_5_1_display_list!.data:0x59bc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_6_model_vertex_arrays_1_components!.data:0x59c6c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_6_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_6_model_vertex_arrays_2_components!.data:0x59cd8",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_6_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_6_model_vertex_arrays_3_components!.data:0x59cfc",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_6_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_6_1_materials!.data:0x59d74",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_6_1_display_list!.data:0x59de0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_7_model_vertex_arrays_1_components!.data:0x59e8c",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_7_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_7_model_vertex_arrays_2_components!.data:0x59ef8",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_7_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_7_model_vertex_arrays_3_components!.data:0x59f1c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_7_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_7_1_materials!.data:0x59f94",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_7_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_7_1_display_list!.data:0x5a000",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_7_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_8_model_vertex_arrays_1_components!.data:0x5a0ac",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_8_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_8_model_vertex_arrays_2_components!.data:0x5a118",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_8_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_8_model_vertex_arrays_3_components!.data:0x5a13c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_8_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_8_1_materials!.data:0x5a1b4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_8_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_8_1_display_list!.data:0x5a220",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_8_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_9_model_vertex_arrays_1_components!.data:0x5a2cc",
+      "format": "asset:NJS_POINT3:53",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_9_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_9_model_vertex_arrays_2_components!.data:0x5a548",
+      "format": "asset:Uint32:53",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_9_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_9_model_vertex_arrays_3_components!.data:0x5a61c",
+      "format": "asset:NJS_TEX:93",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_9_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_9_1_materials!.data:0x5a7d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_9_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_9_2_materials!.data:0x5a820",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_9_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_9_3_materials!.data:0x5a828",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_9_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_9_1_display_list!.data:0x5a840",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_9_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_9_2_display_list!.data:0x5a940",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_9_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_9_3_display_list!.data:0x5a980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_9_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_10_model_vertex_arrays_1_components!.data:0x5aa4c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_10_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_10_model_vertex_arrays_2_components!.data:0x5abfc",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_10_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_10_model_vertex_arrays_3_components!.data:0x5ac8c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_10_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_10_1_materials!.data:0x5ad8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_10_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_10_2_materials!.data:0x5addc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_10_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_10_3_materials!.data:0x5ade4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_10_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_10_1_display_list!.data:0x5ae00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_10_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_10_2_display_list!.data:0x5ae40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_10_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_10_3_display_list!.data:0x5ae80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_10_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_11_model_vertex_arrays_1_components!.data:0x5af6c",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_11_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_11_model_vertex_arrays_2_components!.data:0x5b404",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_11_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_11_model_vertex_arrays_3_components!.data:0x5b58c",
+      "format": "asset:NJS_TEX:177",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_11_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_1_materials!.data:0x5b890",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_2_materials!.data:0x5b8e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_3_materials!.data:0x5b8e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_4_materials!.data:0x5b8f0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_5_materials!.data:0x5b900",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_6_materials!.data:0x5b910",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_6_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_1_display_list!.data:0x5b920",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_2_display_list!.data:0x5b980",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_3_display_list!.data:0x5b9c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_4_display_list!.data:0x5ba00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_5_display_list!.data:0x5ba40",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_11_6_display_list!.data:0x5baa0",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_11_6_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_12_model_vertex_arrays_1_components!.data:0x5bd1c",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_12_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_12_model_vertex_arrays_2_components!.data:0x5c31c",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_12_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_12_model_vertex_arrays_3_components!.data:0x5c51c",
+      "format": "asset:NJS_TEX:224",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_12_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_1_materials!.data:0x5c8dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_2_materials!.data:0x5c92c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_3_materials!.data:0x5c934",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_4_materials!.data:0x5c93c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_5_materials!.data:0x5c944",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_1_display_list!.data:0x5c960",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_2_display_list!.data:0x5c9c0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_3_display_list!.data:0x5cc20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_4_display_list!.data:0x5cc60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_12_5_display_list!.data:0x5ccc0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_12_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_13_1_materials!.data:0x5cd30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_13_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_13_1_display_list!.data:0x5cd80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_13_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_13_model_vertex_arrays_1_components!.data:0x5ce0c",
+      "format": "asset:NJS_POINT3:98",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_13_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_13_model_vertex_arrays_2_components!.data:0x5d2a4",
+      "format": "asset:Uint32:98",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_13_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_13_model_vertex_arrays_3_components!.data:0x5d42c",
+      "format": "asset:NJS_TEX:177",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_13_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_1_materials!.data:0x5d730",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_2_materials!.data:0x5d780",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_3_materials!.data:0x5d788",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_4_materials!.data:0x5d790",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_5_materials!.data:0x5d7a0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_6_materials!.data:0x5d7b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_6_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_1_display_list!.data:0x5d7c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_2_display_list!.data:0x5d820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_3_display_list!.data:0x5d860",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_4_display_list!.data:0x5d8a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_5_display_list!.data:0x5d8e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_14_6_display_list!.data:0x5d940",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_14_6_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_14_model_vertex_arrays_1_components!.data:0x5dbbc",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_14_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_14_model_vertex_arrays_2_components!.data:0x5dcf4",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_14_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_14_model_vertex_arrays_3_components!.data:0x5dd5c",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_14_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_15_1_materials!.data:0x5de0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_15_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_15_1_display_list!.data:0x5de60",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_15_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_15_model_vertex_arrays_1_components!.data:0x5df4c",
+      "format": "asset:NJS_POINT3:53",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_15_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_15_model_vertex_arrays_2_components!.data:0x5e1c8",
+      "format": "asset:Uint32:53",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_15_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_15_model_vertex_arrays_3_components!.data:0x5e29c",
+      "format": "asset:NJS_TEX:93",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_15_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_16_1_materials!.data:0x5e450",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_16_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_16_2_materials!.data:0x5e4a0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_16_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_16_3_materials!.data:0x5e4a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_16_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_16_1_display_list!.data:0x5e4c0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_16_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_16_2_display_list!.data:0x5e5c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_16_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_16_3_display_list!.data:0x5e600",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_16_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_16_model_vertex_arrays_1_components!.data:0x5e6cc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_16_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_16_model_vertex_arrays_2_components!.data:0x5e87c",
+      "format": "asset:Uint32:36",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_16_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_16_model_vertex_arrays_3_components!.data:0x5e90c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_16_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_17_1_materials!.data:0x5ea0c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_17_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_17_2_materials!.data:0x5ea5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_17_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_17_3_materials!.data:0x5ea64",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_17_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_17_1_display_list!.data:0x5ea80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_17_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_17_2_display_list!.data:0x5eac0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_17_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_17_3_display_list!.data:0x5eb00",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_17_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_17_model_vertex_arrays_1_components!.data:0x5ebec",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_17_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_17_model_vertex_arrays_2_components!.data:0x5ec58",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_17_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_17_model_vertex_arrays_3_components!.data:0x5ec7c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_17_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_18_1_materials!.data:0x5ecf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_18_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_18_1_display_list!.data:0x5ed60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_18_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_18_model_vertex_arrays_1_components!.data:0x5ee0c",
+      "format": "asset:NJS_POINT3:441",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_18_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_18_model_vertex_arrays_2_components!.data:0x602b8",
+      "format": "asset:Uint32:441",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_18_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_18_model_vertex_arrays_3_components!.data:0x6099c",
+      "format": "asset:NJS_TEX:607",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_18_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_1_materials!.data:0x61358",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_2_materials!.data:0x613a8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_4_materials!.data:0x613b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_5_materials!.data:0x613b8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_6_materials!.data:0x613c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_6_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_7_materials!.data:0x613d0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_7_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_8_materials!.data:0x613d8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_8_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_9_materials!.data:0x613e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_9_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_10_materials!.data:0x613e8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_10_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_11_materials!.data:0x613f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_11_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_12_materials!.data:0x613f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_12_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_1_display_list!.data:0x61400",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_2_display_list!.data:0x61520",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_3_display_list!.data:0x615c0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_4_display_list!.data:0x616a0",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_5_display_list!.data:0x61820",
+      "format": "asset:Uint8:1408",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_6_display_list!.data:0x61da0",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_6_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_7_display_list!.data:0x61e60",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_7_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_8_display_list!.data:0x61fa0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_8_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_9_display_list!.data:0x62020",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_9_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_10_display_list!.data:0x62100",
+      "format": "asset:Uint8:800",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_10_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_11_display_list!.data:0x62420",
+      "format": "asset:Uint8:384",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_11_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_19_12_display_list!.data:0x625a0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_19_12_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_ninja_materials_1!.data:0x6273c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_ninja_materials_1"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_object_1_model_meshes_1_indices!.data:0x62750",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_eternal_engine_eye_flame_models_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_object_1_model_points!.data:0x628b8",
+      "format": "asset:NJS_POINT3:72",
+      "name": "ASSET_eternal_engine_eye_flame_models_object_1_model_points"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_object_1_model_normals!.data:0x62c18",
+      "format": "asset:NJS_VECTOR:72",
+      "name": "ASSET_eternal_engine_eye_flame_models_object_1_model_normals"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_19_model_vertex_arrays_1_components!.data:0x63034",
+      "format": "asset:NJS_POINT3:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_19_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_19_model_vertex_arrays_2_components!.data:0x63634",
+      "format": "asset:Uint32:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_19_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_19_model_vertex_arrays_3_components!.data:0x63834",
+      "format": "asset:NJS_TEX:224",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_19_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_1_materials!.data:0x63bf4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_2_materials!.data:0x63c44",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_3_materials!.data:0x63c4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_4_materials!.data:0x63c54",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_5_materials!.data:0x63c5c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_1_display_list!.data:0x63c80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_2_display_list!.data:0x63ce0",
+      "format": "asset:Uint8:608",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_3_display_list!.data:0x63f40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_4_display_list!.data:0x63f80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_20_5_display_list!.data:0x63fe0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_20_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_21_1_materials!.data:0x64050",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_21_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_21_1_display_list!.data:0x640a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_21_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_ninja_materials_2!.data:0x6412c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_ninja_materials_2"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_object_2_model_meshes_1_indices!.data:0x64140",
+      "format": "asset:Sint16:80",
+      "name": "ASSET_eternal_engine_eye_flame_models_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_object_2_model_points!.data:0x641f8",
+      "format": "asset:NJS_POINT3:40",
+      "name": "ASSET_eternal_engine_eye_flame_models_object_2_model_points"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_object_2_model_normals!.data:0x643d8",
+      "format": "asset:NJS_VECTOR:40",
+      "name": "ASSET_eternal_engine_eye_flame_models_object_2_model_normals"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_20_model_vertex_arrays_1_components!.data:0x6462c",
+      "format": "asset:NJS_POINT3:26",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_20_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_20_model_vertex_arrays_2_components!.data:0x64764",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_20_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_20_model_vertex_arrays_3_components!.data:0x647cc",
+      "format": "asset:NJS_TEX:28",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_20_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_22_1_materials!.data:0x6487c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_22_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_22_1_display_list!.data:0x648e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_22_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_21_model_vertex_arrays_1_components!.data:0x649ec",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_21_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_21_model_vertex_arrays_2_components!.data:0x64a4c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_21_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_21_model_vertex_arrays_3_components!.data:0x64a6c",
+      "format": "asset:NJS_TEX:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_21_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_23_1_materials!.data:0x64ad0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_23_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_23_2_materials!.data:0x64b20",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_23_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_23_1_display_list!.data:0x64b40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_23_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_23_2_display_list!.data:0x64b60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_23_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_22_model_vertex_arrays_1_components!.data:0x64c1c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_22_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_22_model_vertex_arrays_2_components!.data:0x64c7c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_22_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_22_model_vertex_arrays_3_components!.data:0x64c9c",
+      "format": "asset:NJS_TEX:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_22_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_24_1_materials!.data:0x64d00",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_24_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_24_2_materials!.data:0x64d50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_24_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_24_1_display_list!.data:0x64d60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_24_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_24_2_display_list!.data:0x64d80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_24_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_23_model_vertex_arrays_1_components!.data:0x64e30",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_23_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_23_model_vertex_arrays_2_components!.data:0x64f5c",
+      "format": "asset:Uint32:25",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_23_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_23_model_vertex_arrays_3_components!.data:0x64fc0",
+      "format": "asset:NJS_TEX:44",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_23_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_25_1_materials!.data:0x650b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_25_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_25_1_display_list!.data:0x65100",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_25_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_24_model_vertex_arrays_1_components!.data:0x6522c",
+      "format": "asset:NJS_POINT3:5",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_24_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_24_model_vertex_arrays_2_components!.data:0x65268",
+      "format": "asset:Uint32:5",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_24_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_24_model_vertex_arrays_3_components!.data:0x6527c",
+      "format": "asset:NJS_TEX:7",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_24_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_26_1_materials!.data:0x652d8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_26_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_26_2_materials!.data:0x65328",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_26_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_26_1_display_list!.data:0x65340",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_26_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_26_2_display_list!.data:0x65360",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_26_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_25_model_vertex_arrays_1_components!.data:0x65428",
+      "format": "asset:NJS_POINT3:34",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_25_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_25_model_vertex_arrays_2_components!.data:0x655c0",
+      "format": "asset:Uint32:34",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_25_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_25_model_vertex_arrays_3_components!.data:0x65648",
+      "format": "asset:NJS_TEX:70",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_25_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_27_1_materials!.data:0x657a0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_27_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_27_2_materials!.data:0x657f0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_27_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_27_3_materials!.data:0x657f8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_27_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_27_1_display_list!.data:0x65800",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_27_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_27_2_display_list!.data:0x65840",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_27_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_27_3_display_list!.data:0x65920",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_27_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_26_model_vertex_arrays_1_components!.data:0x659f8",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_26_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_26_model_vertex_arrays_2_components!.data:0x65a88",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_26_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_26_model_vertex_arrays_3_components!.data:0x65ab8",
+      "format": "asset:NJS_TEX:17",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_26_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_28_1_materials!.data:0x65b3c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_28_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_28_2_materials!.data:0x65b8c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_28_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_28_1_display_list!.data:0x65ba0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_28_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_28_2_display_list!.data:0x65be0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_28_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_27_model_vertex_arrays_1_components!.data:0x65c90",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_27_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_27_model_vertex_arrays_2_components!.data:0x65db0",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_27_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_27_model_vertex_arrays_3_components!.data:0x65e10",
+      "format": "asset:NJS_TEX:56",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_27_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_29_1_materials!.data:0x65f30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_29_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_29_1_display_list!.data:0x65f80",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_29_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_28_model_vertex_arrays_1_components!.data:0x66104",
+      "format": "asset:NJS_POINT3:13",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_28_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_28_model_vertex_arrays_2_components!.data:0x661a0",
+      "format": "asset:Uint32:13",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_28_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_28_model_vertex_arrays_3_components!.data:0x661d4",
+      "format": "asset:NJS_TEX:16",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_28_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_30_1_materials!.data:0x66254",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_30_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_30_2_materials!.data:0x662a4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_30_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_30_3_materials!.data:0x662ac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_30_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_30_1_display_list!.data:0x662c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_30_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_30_2_display_list!.data:0x662e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_30_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_30_3_display_list!.data:0x66300",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_30_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_31_1_materials!.data:0x66350",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_31_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_31_1_display_list!.data:0x663a0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_31_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_29_model_vertex_arrays_1_components!.data:0x66460",
+      "format": "asset:NJS_POINT3:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_29_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_29_model_vertex_arrays_2_components!.data:0x664cc",
+      "format": "asset:Uint32:9",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_29_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_29_model_vertex_arrays_3_components!.data:0x664f0",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_29_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_32_1_materials!.data:0x66568",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_32_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_32_1_display_list!.data:0x665c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_32_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_30_model_vertex_arrays_1_components!.data:0x666c4",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_30_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_30_model_vertex_arrays_2_components!.data:0x666f4",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_30_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_30_model_vertex_arrays_3_components!.data:0x66704",
+      "format": "asset:NJS_TEX:5",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_30_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_33_1_materials!.data:0x66758",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_33_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_33_1_display_list!.data:0x667c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_33_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_31_model_vertex_arrays_1_components!.data:0x6684c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_31_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_31_model_vertex_arrays_2_components!.data:0x6687c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_31_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_31_model_vertex_arrays_3_components!.data:0x6688c",
+      "format": "asset:NJS_TEX:5",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_31_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_34_1_materials!.data:0x668e0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_34_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_34_1_display_list!.data:0x66940",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_34_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_32_model_vertex_arrays_1_components!.data:0x669cc",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_32_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_32_model_vertex_arrays_2_components!.data:0x669fc",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_32_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_32_model_vertex_arrays_3_components!.data:0x66a0c",
+      "format": "asset:NJS_TEX:5",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_32_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_35_1_materials!.data:0x66a60",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_35_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_35_1_display_list!.data:0x66ac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_35_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_33_model_vertex_arrays_1_components!.data:0x66b4c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_33_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_33_model_vertex_arrays_2_components!.data:0x66b7c",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_33_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_33_model_vertex_arrays_3_components!.data:0x66b8c",
+      "format": "asset:NJS_TEX:5",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_33_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_36_1_materials!.data:0x66be0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_36_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_36_1_display_list!.data:0x66c40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_36_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_34_model_vertex_arrays_1_components!.data:0x66ccc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_34_model_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_34_model_vertex_arrays_2_components!.data:0x66d14",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_34_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_object_34_model_vertex_arrays_3_components!.data:0x66d2c",
+      "format": "asset:NJS_TEX:14",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_object_34_model_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_37_1_materials!.data:0x66da4",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_37_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_37_1_display_list!.data:0x66e00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_37_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_model_35_vertex_arrays_1_components!.data:0x66f18",
+      "format": "asset:NJS_POINT3:99",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_model_35_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_model_35_vertex_arrays_2_components!.data:0x673bc",
+      "format": "asset:Uint32:99",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_model_35_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_model_35_vertex_arrays_3_components!.data:0x67548",
+      "format": "asset:NJS_TEX:182",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_model_35_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_1_materials!.data:0x67860",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_1_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_2_materials!.data:0x678b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_2_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_3_materials!.data:0x678b8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_3_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_4_materials!.data:0x678c0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_4_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_5_materials!.data:0x678c8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_5_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_6_materials!.data:0x678d0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_6_materials"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_1_display_list!.data:0x678e0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_1_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_2_display_list!.data:0x67920",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_2_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_3_display_list!.data:0x67980",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_3_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_4_display_list!.data:0x67a20",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_4_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_5_display_list!.data:0x67ac0",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_5_display_list"
+    },
+    {
+      "symbol": "eternal_engine_eye_flame_models_geometry_meshes_38_6_display_list!.data:0x67b60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_eternal_engine_eye_flame_models_geometry_meshes_38_6_display_list"
+    }
+  ]
+}

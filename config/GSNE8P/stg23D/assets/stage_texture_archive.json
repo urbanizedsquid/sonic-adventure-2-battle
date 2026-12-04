@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "EggconttexArchiveName!.data:0xf0ac8",
+      "format": "asset:u8:11",
+      "name": "ASSET_EggconttexArchiveName"
+    },
+    {
+      "symbol": "setname_3spring!.data:0xf0b44",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_3spring"
+    },
+    {
+      "symbol": "setname_bigjump!.data:0xf0b4c",
+      "format": "asset:u8:11",
+      "name": "ASSET_setname_bigjump"
+    },
+    {
+      "symbol": "setname_emerald!.data:0xf0bbc",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_emerald"
+    },
+    {
+      "symbol": "setname_goalring!.data:0xf0bb0",
+      "format": "asset:u8:9",
+      "name": "ASSET_setname_goalring"
+    },
+    {
+      "symbol": "setname_itembox!.data:0xf0b78",
+      "format": "asset:u8:11",
+      "name": "ASSET_setname_itembox"
+    },
+    {
+      "symbol": "setname_itemboxair!.data:0xf0b84",
+      "format": "asset:u8:14",
+      "name": "ASSET_setname_itemboxair"
+    },
+    {
+      "symbol": "setname_itemboxballoon!.data:0xf0b94",
+      "format": "asset:u8:15",
+      "name": "ASSET_setname_itemboxballoon"
+    },
+    {
+      "symbol": "setname_kasoku!.data:0xf0b58",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_kasoku"
+    },
+    {
+      "symbol": "setname_levupdai!.data:0xf0ba4",
+      "format": "asset:u8:9",
+      "name": "ASSET_setname_levupdai"
+    },
+    {
+      "symbol": "setname_ori!.data:0xf0bcc",
+      "format": "asset:u8:4",
+      "name": "ASSET_setname_ori"
+    },
+    {
+      "symbol": "setname_ring!.data:0xf0b14",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_ring"
+    },
+    {
+      "symbol": "setname_ring_circle!.data:0xf0b28",
+      "format": "asset:u8:12",
+      "name": "ASSET_setname_ring_circle"
+    },
+    {
+      "symbol": "setname_ring_linear!.data:0xf0b1c",
+      "format": "asset:u8:12",
+      "name": "ASSET_setname_ring_linear"
+    },
+    {
+      "symbol": "setname_savepoint!.data:0xf0b60",
+      "format": "asset:u8:10",
+      "name": "ASSET_setname_savepoint"
+    },
+    {
+      "symbol": "setname_spra!.data:0xf0b34",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_spra"
+    },
+    {
+      "symbol": "setname_sprb!.data:0xf0b3c",
+      "format": "asset:u8:8",
+      "name": "ASSET_setname_sprb"
+    },
+    {
+      "symbol": "setname_switch!.data:0xf0b6c",
+      "format": "asset:u8:10",
+      "name": "ASSET_setname_switch"
+    },
+    {
+      "symbol": "setname_udreel!.data:0xf0bc4",
+      "format": "asset:u8:7",
+      "name": "ASSET_setname_udreel"
+    }
+  ]
+}

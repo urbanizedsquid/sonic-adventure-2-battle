@@ -1,0 +1,6 @@
+#include <include/menu/advertise/boss_attack_panel.h>
+
+BossAttackPanel advertise_boss_attack_menu_state_boss_attack_panel;
+int bossAttackRecordScrollTop[2];
+task *advertise_boss_attack_menu_state_task_pointer;
+BossAttackDraw advertise_boss_attack_menu_state_boss_attack_draw;

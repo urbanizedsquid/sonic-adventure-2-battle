@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_shouko_weapon_models_uv_program_strips!.data:0x19bdc4",
+      "format": "asset:UVProgramStrips14",
+      "name": "ASSET_metal_harbor_2p_shouko_weapon_models_uv_program_strips"
+    },
+    {
+      "symbol": "metal_harbor_2p_shouko_weapon_models_float_keys_01!.data:0x19beb4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_2p_shouko_weapon_models_float_keys_01"
+    },
+    {
+      "symbol": "metal_harbor_2p_shouko_weapon_models_float_keys_02!.data:0x19bed4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_metal_harbor_2p_shouko_weapon_models_float_keys_02"
+    }
+  ]
+}

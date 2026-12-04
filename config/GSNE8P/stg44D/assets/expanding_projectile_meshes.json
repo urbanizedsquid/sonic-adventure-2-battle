@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "final_rush_expanding_projectile_runtime_models_collision_shapes!.data:0xaac68",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_final_rush_expanding_projectile_runtime_models_collision_shapes"
+    },
+    {
+      "symbol": "mad_space_expanding_projectile_runtime_models_texture_animation!.data:0xaacf4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_mad_space_expanding_projectile_runtime_models_texture_animation"
+    },
+    {
+      "symbol": "mad_space_expanding_projectile_runtime_models_vertices!.data:0xaaaa8",
+      "format": "asset:CnkDiffuseStream24",
+      "name": "ASSET_mad_space_expanding_projectile_runtime_models_vertices"
+    }
+  ]
+}

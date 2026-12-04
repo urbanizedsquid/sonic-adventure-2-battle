@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "hidden_base_2p_stage_startup_lighting_values!.data:0xffb6c",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E:2",
+      "name": "ASSET_hidden_base_2p_stage_startup_lighting_values"
+    },
+    {
+      "symbol": "hidden_base_2p_stage_startup_materials!.data:0xffa64",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_hidden_base_2p_stage_startup_materials"
+    },
+    {
+      "symbol": "hidden_base_2p_stage_startup_normals!.data:0xffacc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_hidden_base_2p_stage_startup_normals"
+    },
+    {
+      "symbol": "hidden_base_2p_stage_startup_positions!.data:0xffa9c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_hidden_base_2p_stage_startup_positions"
+    },
+    {
+      "symbol": "hidden_base_2p_stage_startup_model_mesh_sets_polygon_indices!.data:0xffa78",
+      "format": "asset:Sint16:5",
+      "name": "ASSET_hidden_base_2p_stage_startup_model_mesh_sets_polygon_indices"
+    }
+  ]
+}

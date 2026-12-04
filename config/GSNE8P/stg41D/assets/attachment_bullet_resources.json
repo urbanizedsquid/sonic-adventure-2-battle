@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0xb0788",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "shared_attachment_bullet_assets_collision_shapes!.data:0xb0b5c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_shared_attachment_bullet_assets_collision_shapes"
+    },
+    {
+      "symbol": "wild_canyon_2p_enemy_bullet_trail_chunk_model_polygon_stream!.data:0xb0a38",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_lbl_41_data_B0A38"
+    },
+    {
+      "symbol": "wild_canyon_2p_attachment_bullet_vertices_02!.data:0xb0a88",
+      "format": "asset:CnkNormalStream5",
+      "name": "ASSET_wild_canyon_2p_attachment_bullet_vertices_02"
+    },
+    {
+      "symbol": "wild_canyon_2p_enemy_bullet_core_chunk_model_polygon_stream!.data:0xb0864",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_41_data_B0864"
+    },
+    {
+      "symbol": "wild_canyon_2p_attachment_bullet_vertices_01!.data:0xb090c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_wild_canyon_2p_attachment_bullet_vertices_01"
+    }
+  ]
+}

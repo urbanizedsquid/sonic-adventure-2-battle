@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_pot_wall_models_chunk_model_1_polygons!.data:0x93b20",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_pyramid_cave_pot_wall_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_pot_wall_models_chunk_model_1_vertices!.data:0x93b54",
+      "format": "asset:CnkDiffuseStream4",
+      "name": "ASSET_pyramid_cave_pot_wall_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_pot_wall_models_chunk_model_2_polygons!.data:0x93c30",
+      "format": "asset:Sint16:938",
+      "name": "ASSET_pyramid_cave_pot_wall_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_pot_wall_models_chunk_model_2_vertices!.data:0x94384",
+      "format": "asset:CnkDiffuseStream202",
+      "name": "ASSET_pyramid_cave_pot_wall_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_pot_wall_models_ninja_materials!.data:0x95048",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_pot_wall_models_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_pot_wall_models_object_model_meshes_1_indices!.data:0x9505c",
+      "format": "asset:Sint16:194",
+      "name": "ASSET_pyramid_cave_pot_wall_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_pot_wall_models_object_model_points!.data:0x951f8",
+      "format": "asset:NJS_POINT3:48",
+      "name": "ASSET_pyramid_cave_pot_wall_models_object_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_pot_wall_models_object_model_normals!.data:0x95438",
+      "format": "asset:NJS_VECTOR:48",
+      "name": "ASSET_pyramid_cave_pot_wall_models_object_model_normals"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "basic_test_triple_spring_models_collision_shapes!.data:0x15cfc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_basic_test_triple_spring_models_collision_shapes"
+    },
+    {
+      "symbol": "basic_test_triple_spring_velocity_damping!.data:0x15d34",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_2_data_15D34"
+    },
+    {
+      "symbol": "basic_test_update_triple_spring_float_one!.data:0x15d30",
+      "format": "asset:f32",
+      "name": "ASSET_basic_test_update_triple_spring_float_one"
+    },
+    {
+      "symbol": "basic_test_update_triple_spring_float_quarter!.data:0x15d2c",
+      "format": "asset:f32",
+      "name": "ASSET_basic_test_update_triple_spring_float_quarter"
+    }
+  ]
+}

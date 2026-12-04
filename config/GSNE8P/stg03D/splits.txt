@@ -1,0 +1,981 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+# Shared stage resource lifecycle and command processing.
+STAGE/stg03_jungle/stage_render_resources.c:
+	.text       start:0x00021624 end:0x00022028
+	.rodata     start:0x00000C10 end:0x00000C30
+	.bss        start:0x000006E0 end:0x000006E4 align:8
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg03_jungle/global_light_volume.c:
+	.text       start:0x0000C7E0 end:0x0000CA60
+	.data       start:0x000D89D0 end:0x000D8AC0 align:8
+
+STAGE/stg03_jungle/player_motion_shutdown.c:
+	.text       start:0x0000C50C end:0x0000C6E4
+	.data       start:0x000C75A8 end:0x000D831C align:8
+
+STAGE/stg03_jungle/static_chunk_stage_prop.c:
+	.text       start:0x0000C6E4 end:0x0000C7E0
+	.data       start:0x000D8320 end:0x000D89D0 align:8
+
+
+stg03D/assets/modmod_chunk_models.c:
+	.data start:0x00000000 end:0x00000560 align:8
+
+stg03D/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x000DB360 end:0x000DCC60 align:32
+
+
+STAGE/stg03/o_chao_key.c:
+	.data       start:0x000DED78 end:0x000E00A0 align:8
+	.text       start:0x0001DA94 end:0x0001E554
+	.rodata     start:0x00000AA0 end:0x00000AF0
+
+
+stg03D/assets/solid_motion_model.c:
+	.data       start:0x000EF460 end:0x000EFB58 align:8
+
+stg03D/assets/opacity_chunk_signed_halfwords.c:
+	.data start:0x0011C380 end:0x0011CCC8 align:8
+
+
+
+stg03D/assets/jungle_surface_texture_group.c:
+	.data start:0x00000C00 end:0x00000FF4 align:8
+
+stg03D/assets/miu_render_tables.c:
+	.data start:0x00001000 end:0x000013E4 align:32
+
+stg03D/assets/jungle_leaf_models.c:
+	.data start:0x0000CD20 end:0x0000D2AC align:32
+
+
+
+
+
+
+stg03D/assets/catalogue_object_names.c:
+	.data start:0x00011F18 end:0x0001203D align:8
+
+
+STAGE/stg03_jungle/item_monitor.c:
+	.data       start:0x000ED690 end:0x000EE138 align:8
+	.text       start:0x00029C80 end:0x0002A7FC
+	.rodata     start:0x00000DC0 end:0x00000DF8
+
+
+
+stg03D/assets/jungle_surface_models.c:
+	.data start:0x00000560 end:0x00000BFD align:32
+
+stg03D/assets/jungle_scene_geometry_and_textures.c:
+	.data       start:0x00015880 end:0x000AD6A4 align:32
+
+
+
+
+
+stg03D/assets/jungle_prop_geometry.c:
+	.data       start:0x000B1780 end:0x000C5A28 align:32
+
+
+
+
+STAGE/stg03_green_forest/big_splash.c:
+	.data       start:0x000D8BC8 end:0x000D99AF align:8
+	.text       start:0x00011574 end:0x00011FD4
+	.rodata     start:0x000005C0 end:0x00000648
+	.bss        start:0x00000670 end:0x00000674 align:8
+
+
+
+
+
+
+STAGE/stg03_jungle/models/bombfire_textures.c:
+	.data       start:0x000D99E8 end:0x000D9E30 align:8
+
+
+STAGE/stg03_green_forest/falling_particle.c:
+	.data       start:0x000D9E78 end:0x000D9F9E align:8
+	.text       start:0x00013FD8 end:0x00014234
+	.rodata     start:0x000006B8 end:0x000006E0
+
+stg03D/assets/explosion_textures.c:
+	.data start:0x000D9FA0 end:0x000DA038 align:8
+
+stg03D/assets/glint_textures.c:
+	.data start:0x000DA2D0 end:0x000DA328 align:8
+
+
+
+stg03D/assets/snow_textures.c:
+	.data start:0x000DA828 end:0x000DA8D0 align:8
+
+
+stg03D/assets/splash_textures.c:
+	.data start:0x000DA980 end:0x000DAA48 align:8
+
+stg03D/assets/diffuse_chunk_model.c:
+	.data start:0x000DCCA0 end:0x000DCDC0 align:8
+
+stg03D/assets/mobile_land_models.c:
+	.data       start:0x000DD040 end:0x000DD9C8
+
+stg03D/assets/breakable_container_models.c:
+	.data start:0x000E15A0 end:0x000E24D0 align:32
+
+
+
+
+
+
+
+STAGE/stg03_jungle/jungle_surface_display.c:
+	.text       start:0x00000160 end:0x000006D8
+	.rodata     start:0x00000008 end:0x00000020
+
+
+
+STAGE/stg03_jungle/jungle_scenery_display.c:
+	.text       start:0x000006D8 end:0x00000928
+	.rodata     start:0x00000020 end:0x00000024
+	.data start:0x00001400 end:0x00001570 align:32
+
+STAGE/stg03_jungle/jp_placement.c:
+	.text       start:0x00000928 end:0x00000BEC
+	.rodata     start:0x00000028 end:0x00000034
+	.data start:0x00001C40 end:0x0000CD08 align:32
+
+common/paired_display_lifecycle.c:
+	.text       start:0x00000BEC end:0x00000EA0
+	.rodata     start:0x00000038 end:0x0000003C
+
+
+STAGE/stg03_jungle/sonic_jump.c:
+	.text       start:0x00000EA0 end:0x00001F00
+	.text       start:0x00001F00 end:0x00001F8C
+	.rodata     start:0x00000040 end:0x000000A0
+
+STAGE/stg03_jungle/shoukou_entries.c:
+	.text       start:0x00001F94 end:0x00002078
+
+STAGE/stg03_jungle/oscillating_platform.c:
+	.text       start:0x00002078 end:0x00002668
+	.rodata     start:0x000000A0 end:0x000000C0
+	.data start:0x0000D2C0 end:0x0000ECD0 align:32
+
+STAGE/stg03_jungle/o_jo.c:
+	.text       start:0x00002668 end:0x00002E5C
+	.rodata     start:0x000000C0 end:0x000000E0
+	.data start:0x0000ECE0 end:0x0000FAE4 align:32
+
+STAGE/jungle/dfly.c:
+	.text       start:0x00002E5C end:0x00003484
+	.rodata     start:0x000000E0 end:0x00000110
+
+STAGE/jungle/school.c:
+	.text       start:0x00003484 end:0x00004938
+	.rodata     start:0x00000110 end:0x00000194
+	.data       start:0x00010658 end:0x0001067C align:8
+
+STAGE/stg03_jungle/hosi.c:
+	.text       start:0x00004938 end:0x00005498
+	.rodata     start:0x00000198 end:0x000001CC align:8
+	.data       start:0x00010680 end:0x000106E8 align:8
+
+STAGE/stg03_jungle/rel_entry.c:
+	.text       start:0x00005498 end:0x0000588C
+	.rodata     start:0x000001D0 end:0x000001D8
+
+
+
+STAGE/stg03_jungle/assets/land_entries.c:
+	.data start:0x000AD6A8 end:0x000B1768 align:8
+
+STAGE/stg03_jungle/stage_main.c:
+	.text       start:0x0000588C end:0x000064E8
+	.rodata     start:0x000001D8 end:0x00000288
+	.data       start:0x00012040 end:0x000127E4 align:8
+	.bss        start:0x00000038 end:0x00000248
+
+STAGE/stg03_jungle/cliff.c:
+	.text       start:0x000064E8 end:0x0000783C
+	.rodata     start:0x00000288 end:0x00000310
+
+
+STAGE/stg03_jungle/roltuta.c:
+	.text       start:0x0000783C end:0x00008820
+	.rodata     start:0x00000310 end:0x00000368
+
+STAGE/stg03_jungle/rolling_vine_lifecycle.c:
+	.text       start:0x00008820 end:0x00009A2C
+	.text       start:0x00009A2C end:0x00009A78
+	.rodata     start:0x00000368 end:0x000003C8
+	.data       start:0x000C5A28 end:0x000C5A4C align:8
+
+
+STAGE/stg03_jungle/o_bangietuta.c:
+	.text       start:0x00009A78 end:0x0000B078
+	.rodata     start:0x000003C8 end:0x00000440
+
+STAGE/stg03_jungle/o_karami.c:
+	.text       start:0x0000B078 end:0x0000C4C0
+	.text       start:0x0000C4C0 end:0x0000C50C
+	.rodata     start:0x00000440 end:0x000004B8
+
+
+
+
+STAGE/stg03_jungle/capture_ribbon.c:
+	.text       start:0x0000CEAC end:0x00010E40
+	.text       start:0x00010E40 end:0x00011378
+	.rodata     start:0x000004B8 end:0x000005AC
+	.data       start:0x000D8AC8 end:0x000D8BC4 align:8
+
+STAGE/stg03_jungle/region_query.c:
+	.text       start:0x00011378 end:0x000114A4
+	.rodata     start:0x000005B0 end:0x000005BC
+	.bss        start:0x00000660 end:0x00000664 align:8
+
+common/stage_particle_advance.c:
+	.text       start:0x000114A4 end:0x00011574
+
+
+STAGE/stg03_jungle/scaled_effect_model.c:
+	.text       start:0x00011FD4 end:0x0001209C
+	.rodata     start:0x00000648 end:0x00000650
+
+STAGE/jungle/ef_crash3d/ef_crash3d.c:
+	.text       start:0x0001209C end:0x00013FD8
+	.rodata     start:0x00000650 end:0x000006B4
+	.bss        start:0x00000678 end:0x00000680 align:8
+	.data start:0x000D9E30 end:0x000D9E78 align:8
+
+
+STAGE/stg03_jungle/flash_effect.c:
+	.text       start:0x00014234 end:0x000147A8
+	.rodata     start:0x000006E0 end:0x00000718
+	.data       start:0x000DA038 end:0x000DA08C align:8
+
+STAGE/stg03_green_forest/item_icons.c:
+	.text       start:0x000147A8 end:0x0001521C
+	.rodata     start:0x00000718 end:0x00000760
+	.data       start:0x000DA090 end:0x000DA2CB align:8
+
+STAGE/stg03_jungle/spark_particle.c:
+	.text       start:0x0001521C end:0x00015528
+	.rodata     start:0x00000760 end:0x00000788
+	.data       start:0x000DA328 end:0x000DA360
+
+STAGE/shared/fog_with_settings/stage_fog.c:
+	.text       start:0x00015528 end:0x00015C50
+	.rodata     start:0x00000788 end:0x000007B0
+	.bss        start:0x00000680 end:0x00000698 align:8
+	.data       start:0x000DA360 end:0x000DA398 align:8
+
+
+STAGE/stg03_jungle/ring_seed_effect.c:
+	.text       start:0x00015C50 end:0x000162F8
+	.rodata     start:0x000007B0 end:0x000007CC
+	.data       start:0x000DA398 end:0x000DA3B8 align:8
+	.bss        start:0x00000698 end:0x000006A0 align:8
+
+STAGE/stg03_green_forest/flutter_particle_emission.c:
+	.text       start:0x000162F8 end:0x00016BB0
+	.rodata     start:0x000007D0 end:0x00000818
+	.data start:0x000DA3B8 end:0x000DA464 align:8
+
+
+STAGE/stg03_green_forest/collision_volume.c:
+	.text       start:0x00016BB0 end:0x00016F54
+	.rodata     start:0x00000818 end:0x00000820
+	.data       start:0x000DA468 end:0x000DA558 align:8
+
+STAGE/stg03_jungle/sine_particle.c:
+	.text       start:0x00016F54 end:0x000175BC
+	.rodata     start:0x00000820 end:0x00000854
+	.data       start:0x000DA600 end:0x000DA670
+
+STAGE/stg03_green_forest/drift_particle.c:
+	.text       start:0x000175BC end:0x00017D8C
+	.rodata     start:0x00000858 end:0x00000894
+	.data       start:0x000DA680 end:0x000DA7C8 align:8
+
+STAGE/stg03/collision_marker.c:
+	.text       start:0x00017D8C end:0x00017EFC
+	.data       start:0x000DA7C8 end:0x000DA828
+
+STAGE/stg03_green_forest/snow_particle.c:
+	.text       start:0x00017EFC end:0x00018914
+	.rodata     start:0x00000898 end:0x000008D8
+	.data start:0x000DA8D0 end:0x000DA97C align:8
+
+STAGE/stg03/splash_effect.c:
+	.text       start:0x00018914 end:0x00019754
+	.rodata     start:0x000008D8 end:0x00000938
+	.data start:0x000DAA48 end:0x000DAB1C align:8
+
+STAGE/stg03_jungle/six_point_particle.c:
+	.text       start:0x00019754 end:0x00019F5C
+	.rodata     start:0x00000938 end:0x0000095C
+	.data       start:0x000DAB20 end:0x000DAB58 align:8
+	.bss        start:0x000006A0 end:0x000006AC align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x00019F5C end:0x0001A118
+	.rodata     start:0x00000960 end:0x00000988
+
+common/expanding_effect.c:
+	.text       start:0x0001A118 end:0x0001A414
+	.rodata     start:0x00000988 end:0x000009A8
+
+STAGE/stg03_green_forest/wphole.c:
+	.text       start:0x0001A414 end:0x0001B454
+	.rodata     start:0x000009A8 end:0x000009F8
+	.data start:0x000DABF0 end:0x000DB307 align:8
+
+STAGE/stg03_jungle/stage_message_files.c:
+	.text       start:0x0001B454 end:0x0001B5F8
+	.data start:0x000DB340 end:0x000DB34D align:8
+
+
+STAGE/stg03_jungle/launch_platform.c:
+	.text       start:0x0001B5F8 end:0x0001BF1C
+	.rodata     start:0x000009F8 end:0x00000A38
+	.bss        start:0x000006B0 end:0x000006B4 align:8
+	.data       start:0x000DCC60 end:0x000DCC9D align:8
+
+
+STAGE/shared/mobile_land_repeat/mobile_land_repeat.c:
+	.text       start:0x0001BF1C end:0x0001BFB8
+	.text       start:0x0001BFB8 end:0x0001C43C
+	.rodata     start:0x00000A38 end:0x00000A54
+
+
+STAGE/stg03_jungle/bunchin.c:
+	.text       start:0x0001C43C end:0x0001C638
+	.text       start:0x0001C638 end:0x0001DA94
+	.rodata     start:0x00000A58 end:0x00000A9C
+	.data       start:0x000DD9E0 end:0x000DED74 align:32
+	.bss        start:0x000006B8 end:0x000006BC align:8
+
+
+
+STAGE/stg03_green_forest/o_chaopipe.c:
+	.text       start:0x0001E554 end:0x0001E908
+	.rodata     start:0x00000AF0 end:0x00000B10
+	.data start:0x000E00A0 end:0x000E00E4 align:8
+
+STAGE/stg03_jungle/o_container_chao.c:
+	.text       start:0x0001E908 end:0x0001F278
+	.rodata     start:0x00000B10 end:0x00000B58
+	.data       start:0x000E0100 end:0x000E0890 align:32
+
+STAGE/shared/iron_container_with_resources/iron_container.c:
+	.text       start:0x0001F278 end:0x0001FE90
+	.rodata     start:0x00000B58 end:0x00000BA0
+	.bss        start:0x000006D0 end:0x000006D4 align:8
+	.data start:0x000E08A0 end:0x000E1588 align:32
+
+STAGE/stg03_jungle/wood_container.c:
+	.text       start:0x0001FE90 end:0x00020CD4
+	.rodata     start:0x00000BA0 end:0x00000BF4
+	.data start:0x000E24D0 end:0x000E2578 align:8
+	.bss        start:0x000006D8 end:0x000006DC align:8
+
+STAGE/stg03_jungle/ring_placement.c:
+	.text       start:0x00020CD4 end:0x00021624
+	.rodata     start:0x00000BF8 end:0x00000C0C
+	.data       start:0x000E2578 end:0x000E257D align:8
+
+
+STAGE/stg03_green_forest/placement_target.c:
+	.text       start:0x00022028 end:0x00022A4C
+	.rodata     start:0x00000C30 end:0x00000C50
+	.data start:0x000E2580 end:0x000E3624 align:8
+	.bss        start:0x000006E8 end:0x00000D30 align:8
+
+
+
+STAGE/stg03_jungle/particle_emitter.c:
+	.text       start:0x00022A4C end:0x00023420
+	.rodata     start:0x00000C50 end:0x00000C80
+	.data       start:0x000E3628 end:0x000E36A4
+
+STAGE/stg03_jungle/emerald.c:
+	.data       start:0x000E36A8 end:0x000E44A0 align:8
+	.text       start:0x00023420 end:0x00026230
+	.rodata     start:0x00000C80 end:0x00000CD8
+	.bss        start:0x00000D30 end:0x00000D34 align:8
+
+
+
+
+
+stg03D/assets/sikake_22_31_32_models.c:
+	.data start:0x000EEAA0 end:0x000EF448 align:32
+
+stg03D/assets/upgrade_item_model.c:
+	.data       start:0x000F19A8 end:0x000F2B70 align:8
+
+
+
+
+
+STAGE/stg03_jungle/goal_ring.c:
+	.text       start:0x00026230 end:0x0002754C
+	.rodata     start:0x00000CD8 end:0x00000D30
+	.data       start:0x000E44A0 end:0x000E9D88 align:8
+	.bss        start:0x00000D38 end:0x00000D3C align:8
+
+STAGE/stg03_jungle/hint_box.c:
+	.text       start:0x0002754C end:0x00027F6C
+	.rodata     start:0x00000D30 end:0x00000D5C
+	.data       start:0x000E9D88 end:0x000EAC68 align:8
+	.bss        start:0x00000D40 end:0x00000D44 align:8
+
+STAGE/jungle/rotating_platform/rotating_platform.c:
+	.text       start:0x00027F6C end:0x00028AD8
+	.rodata     start:0x00000D60 end:0x00000D88
+	.data       start:0x000EAC68 end:0x000EC6B4 align:8
+	.bss        start:0x00000D48 end:0x00000D4C align:8
+
+STAGE/stg03_green_forest/ground_item_controller.c:
+	.text       start:0x00028AD8 end:0x00029C80
+	.rodata     start:0x00000D88 end:0x00000DC0
+	.bss        start:0x00000D50 end:0x00000D54 align:8
+	.data start:0x000EC6C0 end:0x000ED690 align:32
+
+
+
+
+
+
+STAGE/stg03_jungle/floating_reward_with_grants.c:
+	.text       start:0x0002A928 end:0x0002B5F8
+	.data       start:0x000EE138 end:0x000EEA90
+	.rodata     start:0x00000E00 end:0x00000E44
+
+common/floating_reward.c:
+	.text       start:0x0002A7FC end:0x0002A928
+	.rodata     start:0x00000DF8 end:0x00000DFC
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x0002B5F8 end:0x0002BFAC
+	.rodata     start:0x00000E48 end:0x00000E94
+
+STAGE/stg03_jungle/kd_door.c:
+	.text       start:0x0002BFAC end:0x0002C9C8
+	.rodata     start:0x00000E98 end:0x00000ED0
+
+stg03D/conditional_item.c:
+	.text       start:0x0002C9C8 end:0x0002CBE0
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002CBE0 end:0x0002DB54
+	.rodata     start:0x00000ED0 end:0x00000F00
+
+common/conditional_spring.c:
+	.text       start:0x0002DB54 end:0x0002DE88
+
+common/activation_field.c:
+	.text       start:0x0002DE88 end:0x0002F0A4
+	.rodata     start:0x00000F00 end:0x00000F28
+
+STAGE/stg03_green_forest/stage_interaction_models_and_messages.c:
+	.text       start:0x0002F0A4 end:0x0002FB08
+	.rodata     start:0x00000F28 end:0x00000F58
+	.data start:0x000EFB80 end:0x000F19A8 align:32
+
+STAGE/stg03_green_forest/upgrade_item.c:
+	.text       start:0x0002FB08 end:0x00031C58
+	.rodata     start:0x00000F58 end:0x00000FC8
+	.bss        start:0x00000D58 end:0x00000D60 align:8
+	.data       start:0x00106C98 end:0x00107598 align:8
+
+STAGE/stg03_green_forest/omochao_fallback_dialogue.c:
+	.text       start:0x00032670 end:0x00036A7C
+	.rodata     start:0x00000FC8 end:0x000010AC
+	.data       start:0x0010C2B0 end:0x0010C4A4 align:8
+
+
+STAGE/stg03_jungle/fragment_collapse.c:
+	.text       start:0x00036A7C end:0x00037548
+	.rodata     start:0x000010B0 end:0x000010F8
+	.data start:0x0010C4C0 end:0x0010E960 align:32
+	.bss        start:0x00000D70 end:0x00000D78 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x000375A4 end:0x00039860
+	.rodata     start:0x000010F8 end:0x00001190
+	.data       start:0x0010E960 end:0x001101E0
+	.bss        start:0x00000D78 end:0x00000D88
+
+STAGE/stg03_jungle/trajectory_launcher.c:
+	.text       start:0x00039860 end:0x0003B4C4
+	.rodata     start:0x00001190 end:0x00001228
+	.data       start:0x00113E08 end:0x00113EAC align:8
+
+
+stg03D/assets/movable_switch_models.c:
+	.data start:0x00113EC0 end:0x00116D28 align:32
+
+
+stg03D/assets/dust_textures.c:
+	.data start:0x0011F720 end:0x0011F7C0 align:8
+
+
+STAGE/stg03_jungle/assets/jungle9_model.c:
+	.data start:0x00001580 end:0x00001C2C align:32
+
+
+
+STAGE/stg03_jungle/assets/ginja_scene_model_bank.c:
+	.data start:0x00112980 end:0x00113620 align:32
+
+
+STAGE/stg03_jungle/assets/ground_enemy_mode_1_assets.c:
+	.data start:0x00141008 end:0x0014299F align:8
+
+
+STAGE/stg03_jungle/assets/ring_group_textures.c:
+	.data start:0x000DA558 end:0x000DA600 align:8
+
+
+STAGE/stg03_jungle/assets/tsuchi_yama_texture.c:
+	.data start:0x000DAB58 end:0x000DABEC align:8
+
+
+STAGE/stg03_jungle/assets/ground_enemy_emitter_assets.c:
+	.data start:0x00140B20 end:0x00141008 align:8
+
+
+STAGE/stg03_jungle/assets/mobile_land_model.c:
+	.data start:0x000DCDC0 end:0x000DD040 align:8
+
+
+
+
+
+
+STAGE/stg03_jungle/assets/ginja_model_hierarchy.c:
+	.data       start:0x0000FB00 end:0x00010658 align:32
+
+STAGE/stg03_jungle/assets/item_catalog_labels_ring.c:
+	.data start:0x00011F00 end:0x00011F18 align:8
+
+
+
+STAGE/stg03_jungle/assets/splash_texture_names.c:
+	.data start:0x000D99B0 end:0x000D99E1 align:8
+
+
+
+
+
+
+STAGE/stg03_jungle/assets/last_effect_texture_archive.c:
+	.data start:0x00124B40 end:0x00124BD0 align:8
+
+
+
+
+STAGE/stg03_jungle/assets/model_uv_polygon_stream.c:
+	.data       start:0x000F2B70 end:0x00106C97 align:8
+
+STAGE/stg03_jungle/assets/switch_control_data.c:
+	.data start:0x00116D28 end:0x00116DE0 align:8
+
+STAGE/stg03_jungle/assets/hint_box_collision.c:
+	.data start:0x0011C318 end:0x0011C348 align:8
+
+
+
+
+
+STAGE/stg03_jungle/assets/sikake_01_texture_mesh.c:
+	.data start:0x001101E0 end:0x001104C8 align:32
+
+STAGE/stg03_jungle/assets/attachment_flight_and_uv_assets.c:
+	.data start:0x00123210 end:0x001234A0 align:8
+
+
+
+
+
+
+
+
+
+
+STAGE/stg03_jungle/assets/kd_platform_render_controls.c:
+	.data start:0x000EF448 end:0x000EF45C align:8
+
+STAGE/stg03_jungle/assets/activation_radius_settings.c:
+	.data start:0x000EFB58 end:0x000EFB68 align:8
+
+
+
+STAGE/stg03_jungle/assets/bomb_and_item_texture_names.c:
+	.data       start:0x000106E8 end:0x00011F00 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg03_green_forest/assets/ground_enemy_variant_textures.c:
+	.data       start:0x0013B9A8 end:0x00140B20 align:8
+
+
+
+
+
+
+STAGE/stg03_jungle/assets/activation_drifting_style.c:
+	.data start:0x000DB308 end:0x000DB340 align:8
+
+
+
+STAGE/stg03_jungle/assets/sikake24_texture.c:
+	.data       start:0x0010C058 end:0x0010C2B0 align:8
+
+STAGE/stg03_jungle/assets/weapons_bed_launcher_root.c:
+	.data start:0x001104C8 end:0x00112980 align:8
+
+STAGE/stg03_jungle/assets/chunk_motion_resources.c:
+	.data start:0x000C5A50 end:0x000C75A4 align:8
+
+STAGE/stg03_jungle/assets/sand_ocean_launcher_mesh_and_motions.c:
+	.data start:0x00113620 end:0x00113E08 align:8
+
+
+
+
+common/switch_movable.c:
+	.text       start:0x0003B4C4 end:0x0003CF68
+	.rodata     start:0x00001228 end:0x000012B8
+
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0003E868 end:0x0003FD14
+	.rodata     start:0x000012F0 end:0x00001340
+
+
+STAGE/stg03_jungle/carryable_reward_prop.c:
+	.text       start:0x0003FD14 end:0x0004056C
+	.rodata     start:0x00001340 end:0x00001378
+
+STAGE/stg03_jungle/soap_switch.c:
+	.text       start:0x0004056C end:0x00040758
+
+STAGE/stg03_jungle/falling_placement.c:
+	.text       start:0x00040758 end:0x00040AFC
+	.rodata     start:0x00001378 end:0x000013A0
+	.data       start:0x0011CCC8 end:0x0011CFF4 align:8
+
+
+
+STAGE/stg03_green_forest/o_spring.c:
+	.text       start:0x00040AFC end:0x00041C20
+	.rodata     start:0x000013A0 end:0x000013FC
+	.bss        start:0x00000DA0 end:0x00000DA4
+	.data start:0x0011D000 end:0x0011F71F align:32
+
+STAGE/stg03_green_forest/phase_particle.c:
+	.text       start:0x00041C20 end:0x00042F74
+	.rodata     start:0x00001400 end:0x0000145C
+	.data       start:0x0011F7C0 end:0x0012089C align:8
+
+STAGE/stg03_jungle/ring_group.c:
+	.text       start:0x00042F74 end:0x00043ECC
+	.rodata     start:0x00001460 end:0x0000148C
+
+common/pressure_point_registry.c:
+	.text       start:0x00043ECC end:0x00043F60
+
+
+STAGE/stg03_jungle/bouncing_switch_task.c:
+	.text       start:0x00043F60 end:0x00043FD8
+	.text       start:0x00043FD8 end:0x0004531C
+	.rodata     start:0x00001490 end:0x00001510
+
+
+
+common/switch_state_utilities.c:
+	.text       start:0x0004531C end:0x00045584
+
+
+
+
+
+
+
+
+
+STAGE/stg03_green_forest/wsmmls.c:
+	.text       start:0x00046ACC end:0x00046B54
+	.text       start:0x00046B54 end:0x00046D80
+	.text       start:0x00046D80 end:0x00046D84
+	.rodata     start:0x00001570 end:0x00001578
+
+
+STAGE/stg03_jungle/streak_with_task_name.c:
+	.text       start:0x00046D84 end:0x00047338
+	.rodata     start:0x00001578 end:0x000015A0
+	.data       start:0x00122590 end:0x001225A0 align:8
+
+
+STAGE/stg03_jungle/enemy_bomb.c:
+	.text       start:0x00047338 end:0x00048DB4
+	.rodata     start:0x000015A0 end:0x00001634
+	.data       start:0x001225A0 end:0x00123210 align:8
+	.bss        start:0x00000DB0 end:0x00000DB4 align:8
+
+STAGE/stg03_jungle/attachment_projectile.c:
+	.text       start:0x00048DB4 end:0x00049D54
+	.rodata     start:0x00001638 end:0x00001690
+	.data       start:0x001234A0 end:0x00124600 align:8
+	.bss        start:0x00000DB8 end:0x00000DBC align:8
+
+
+
+STAGE/stg03_jungle/shrinking_sprite_with_texture_task.c:
+	.text       start:0x00049D54 end:0x0004A2C4
+	.rodata     start:0x00001690 end:0x000016D0
+	.bss        start:0x00000DC0 end:0x00000DC4 align:8
+
+STAGE/stg03_jungle/enemy_bullet.c:
+	.text       start:0x0004A2C4 end:0x0004B02C
+	.rodata     start:0x000016D0 end:0x00001718
+	.data       start:0x00124600 end:0x0012461C
+
+STAGE/jungle/expanding_projectile.c:
+	.text       start:0x0004B02C end:0x0004B8A0
+	.text       start:0x0004B8A0 end:0x0004BA24
+	.rodata     start:0x00001718 end:0x00001750
+	.data       start:0x00124620 end:0x00124B40
+
+
+STAGE/jungle/enemy_light.c:
+	.text       start:0x0004BA24 end:0x0004C034
+	.rodata     start:0x00001750 end:0x000017E4
+	.bss        start:0x00000DD8 end:0x00002DE4 align:8
+	.text       start:0x0004C034 end:0x0004C190
+	.data       start:0x00124BD0 end:0x00124BF0 align:8
+
+STAGE/stg03_green_forest/timed_burst.c:
+	.text       start:0x0004C190 end:0x0004D5D4
+	.rodata     start:0x000017E8 end:0x000018A4
+	.data       start:0x00124BF0 end:0x00126B58 align:8
+	.text       start:0x0004D5D4 end:0x0004D700
+	.bss        start:0x00002DE8 end:0x00002DEC align:8
+
+
+
+
+STAGE/stg03_green_forest/path_enemy.c:
+	.text       start:0x0004D700 end:0x0004F618
+	.rodata     start:0x000018A8 end:0x00001940
+	.data       start:0x00126B58 end:0x00131690 align:8
+	.bss        start:0x00002DF0 end:0x00002DF8 align:8
+
+
+
+STAGE/stg03_green_forest/animated_enemy.c:
+	.text       start:0x0004F618 end:0x0004F654
+	.text       start:0x0004F654 end:0x00050434
+	.rodata     start:0x00001940 end:0x00001988
+	.data       start:0x00131690 end:0x00133594 align:8
+	.bss        start:0x00002DF8 end:0x00002DFC align:8
+
+stg03D/assets/enemy_num01_texture_names.c:
+	.data       start:0x00133598 end:0x00135126 align:8
+
+
+
+
+
+
+STAGE/stg03_green_forest/kumi_enemy.c:
+	.text       start:0x00050434 end:0x0005297C
+	.rodata     start:0x00001988 end:0x00001A24
+	.data       start:0x00135128 end:0x0013B9A4 align:8
+	.bss        start:0x00002E00 end:0x00002E14 align:8
+
+
+STAGE/shared/textured_ground_enemy_with_texture_state/textured_ground_enemy_local_state.c:
+	.text       start:0x0005297C end:0x00054A58
+	.rodata     start:0x00001A28 end:0x00001AF8
+	.data       start:0x001429A0 end:0x001429DC
+	.bss        start:0x00002E18 end:0x00002E20 align:8
+
+stg03D/assets/patrol_shooter_models.c:
+	.data       start:0x001429E0 end:0x0015256F align:8
+
+STAGE/shared/patrol_shooter/patrol_shooter.c:
+	.text       start:0x00054A58 end:0x00057504
+	.rodata     start:0x00001AF8 end:0x00001BD0
+	.data       start:0x00152570 end:0x001525C8
+	.bss        start:0x00002E20 end:0x00002E58 align:8
+
+STAGE/stg03_jungle/light_file.c:
+	.text       start:0x0000CA60 end:0x0000CEAC
+	.data       start:0x000D8AC0 end:0x000D8AC8
+
+STAGE/stg03_jungle/stage_services.c:
+	.text       start:0x00031C58 end:0x00032670
+	.data       start:0x00107598 end:0x0010760F align:8
+
+STAGE/stg03_green_forest/message_cycle.c:
+	.text       start:0x0003E204 end:0x0003E868
+	.data       start:0x0011C368 end:0x0011C37F align:8
+
+
+stg03D/assets/rocket_thrust_archive.c:
+	.data       start:0x000DA670 end:0x000DA67E align:8
+
+
+
+
+
+
+
+
+stg03D/assets/hint_message_bank.c:
+	.data       start:0x0011C348 end:0x0011C365 align:8
+
+
+STAGE/stg03_jungle/spring_player_platform.c:
+	.text       start:0x00045584 end:0x00046ACC
+	.rodata     start:0x00001510 end:0x00001570
+	.data       start:0x001208A0 end:0x0012258C align:32
+	.bss        start:0x00000DA8 end:0x00000DAC align:8
+
+
+
+
+stg03D/assets/swamp_region_collision.c:
+	.data       start:0x000127E8 end:0x0001453E align:8
+
+
+stg03D/assets/stage_camera_and_task_state.c:
+	.bss        start:0x00000000 end:0x00000038 align:8
+
+stg03D/assets/stage_vine_and_light_tasks.c:
+	.bss        start:0x00000248 end:0x00000254 align:8
+
+
+
+stg03D/assets/chao_key_and_model_display_state.c:
+	.bss        start:0x000006C0 end:0x000006CC align:8
+
+
+stg03D/assets/projectile_texture_and_model_cache.c:
+	.bss        start:0x00000DC8 end:0x00000DD4 align:8
+
+stg03D/assets/ninja_meshes.c:
+	.data start:0x00014540 end:0x00015872 align:8
+
+
+
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+# Parent-owned collision lifecycle.
+STAGE/stg03_jungle/switch_movable.c:
+	.text       start:0x0003CF68 end:0x0003D174
+	.data       start:0x00116DE0 end:0x00116E40 align:8
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x00037548 end:0x000375A4
+
+common/chunk_prop.c:
+	.text       start:0x00000000 end:0x00000160
+	.rodata     start:0x00000000 end:0x00000004
+
+stg03D/assets/omochao_models.c:
+	.data       start:0x00107620 end:0x0010C058 align:32
+
+stg03D/assets/sikake_12_13_16_models.c:
+	.data       start:0x001191A0 end:0x0011C318 align:32
+
+STAGE/stg03_jungle/savepoint.c:
+	.data       start:0x00116E40 end:0x0011919C align:8
+	.text       start:0x0003D174 end:0x0003E204
+	.rodata     start:0x000012B8 end:0x000012EC
+	.bss        start:0x00000D88 end:0x00000D8C align:8
+
+stg03D/fabsf.c:
+	.text       start:0x00001F8C end:0x00001F94
+
+
+
+
+stg03D/assets/capture_registry_storage.c:
+	.bss        start:0x00000258 end:0x00000660 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg03D/assets/object_fog_state.c:
+	.bss        start:0x00000668 end:0x0000066C align:8
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000D60 end:0x00000D70 align:8
+
+
+stg19D/assets/hint_message_cycle_state.c:
+	.bss        start:0x00000D90 end:0x00000DA0 align:8

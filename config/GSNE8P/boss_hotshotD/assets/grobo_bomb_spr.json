@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_grobo_bomb_sprite_and_torus_texture_animation!.data:0x9b820",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E",
+      "name": "ASSET_hot_shot_grobo_bomb_sprite_and_torus_texture_animation"
+    },
+    {
+      "symbol": "hot_shot_grobo_torus_vertices!.data:0x9b854",
+      "format": "asset:Fields_R_f32_f32_f32_u32_E:8",
+      "name": "ASSET_hot_shot_grobo_torus_vertices"
+    },
+    {
+      "symbol": "hot_shot_grobo_bomb_sprite_and_torus_unsigned_words!.data:0x9b8d4",
+      "format": "asset:Uint32:16",
+      "name": "ASSET_hot_shot_grobo_bomb_sprite_and_torus_unsigned_words"
+    }
+  ]
+}

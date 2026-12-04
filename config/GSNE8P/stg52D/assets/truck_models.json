@@ -1,0 +1,604 @@
+{
+  "members": [
+    {
+      "symbol": "short_city_2p_truck_models_points_01!.data:0x3e3d4",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_short_city_2p_truck_models_points_01"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_01!.data:0x3e524",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_short_city_2p_truck_models_vectors_01"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_01!.data:0x3e674",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_01"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_01!.data:0x3e72c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_01"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_01!.data:0x3e780",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_01"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_02!.data:0x3e7f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_02"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_02!.data:0x3e840",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_02"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_02!.data:0x3e8ec",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_short_city_2p_truck_models_points_02"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_02!.data:0x3ea3c",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_short_city_2p_truck_models_vectors_02"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_02!.data:0x3eb8c",
+      "format": "asset:NJS_TEX:30",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_02"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_03!.data:0x3ec44",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_03"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_03!.data:0x3eca0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_03"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_04!.data:0x3ed10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_04"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_04!.data:0x3ed60",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_04"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_03!.data:0x3ee0c",
+      "format": "asset:NJS_POINT3:86",
+      "name": "ASSET_short_city_2p_truck_models_points_03"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_03!.data:0x3f214",
+      "format": "asset:NJS_VECTOR:86",
+      "name": "ASSET_short_city_2p_truck_models_vectors_03"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_03!.data:0x3f61c",
+      "format": "asset:NJS_TEX:182",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_03"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_05!.data:0x3f934",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_05"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_06!.data:0x3f984",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_06"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_07!.data:0x3f99c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_07"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_08!.data:0x3f9a4",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_08"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_05!.data:0x3f9c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_05"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_06!.data:0x3fa20",
+      "format": "asset:Uint8:480",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_06"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_07!.data:0x3fc00",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_07"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_08!.data:0x3fca0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_08"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_09!.data:0x3fcc0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_09"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_09!.data:0x3fd50",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_09"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_10!.data:0x3fda0",
+      "format": "asset:GJS_MATERIAL:5",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_10"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_10!.data:0x3fde0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_10"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_11!.data:0x3fe00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_11"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_04!.data:0x3ffbc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_short_city_2p_truck_models_points_04"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_04!.data:0x400ac",
+      "format": "asset:NJS_VECTOR:20",
+      "name": "ASSET_short_city_2p_truck_models_vectors_04"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_04!.data:0x4019c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_04"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_11!.data:0x40234",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_11"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_12!.data:0x402a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_12"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_12!.data:0x402f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_12"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_13!.data:0x40340",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_13"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_05!.data:0x403cc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_short_city_2p_truck_models_points_05"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_05!.data:0x4057c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_short_city_2p_truck_models_vectors_05"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_05!.data:0x4072c",
+      "format": "asset:NJS_TEX:46",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_05"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_13!.data:0x40824",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_13"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_14!.data:0x40874",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_14"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_14!.data:0x40880",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_14"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_15!.data:0x40920",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_15"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_06!.data:0x409dc",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_short_city_2p_truck_models_points_06"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_06!.data:0x40afc",
+      "format": "asset:NJS_VECTOR:24",
+      "name": "ASSET_short_city_2p_truck_models_vectors_06"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_06!.data:0x40c1c",
+      "format": "asset:NJS_TEX:40",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_06"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_15!.data:0x40cfc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_15"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_16!.data:0x40d4c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_16"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_16!.data:0x40d60",
+      "format": "asset:Uint8:160",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_16"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_17!.data:0x40e00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_17"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_07!.data:0x40ebc",
+      "format": "asset:NJS_POINT3:20",
+      "name": "ASSET_short_city_2p_truck_models_points_07"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_07!.data:0x40fac",
+      "format": "asset:NJS_VECTOR:20",
+      "name": "ASSET_short_city_2p_truck_models_vectors_07"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_07!.data:0x4109c",
+      "format": "asset:NJS_TEX:22",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_07"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_17!.data:0x41134",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_17"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_18!.data:0x411a0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_18"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_18!.data:0x411f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_18"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_19!.data:0x41240",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_19"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_08!.data:0x412cc",
+      "format": "asset:NJS_POINT3:122",
+      "name": "ASSET_short_city_2p_truck_models_points_08"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_08!.data:0x41884",
+      "format": "asset:NJS_VECTOR:122",
+      "name": "ASSET_short_city_2p_truck_models_vectors_08"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_08!.data:0x41e3c",
+      "format": "asset:NJS_TEX:229",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_08"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_19!.data:0x42210",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_19"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_20!.data:0x42260",
+      "format": "asset:GJS_MATERIAL:3",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_20"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_21!.data:0x42278",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_21"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_20!.data:0x42280",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_20"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_21!.data:0x42300",
+      "format": "asset:Uint8:448",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_21"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_22!.data:0x424c0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_22"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_23!.data:0x42600",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_23"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_22!.data:0x42660",
+      "format": "asset:GJS_MATERIAL:9",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_22"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_23!.data:0x426a8",
+      "format": "asset:GJS_MATERIAL:6",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_23"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_24!.data:0x426e0",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_24"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_25!.data:0x42820",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_25"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_09_model_polygon_commands!.data:0x428bc",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_short_city_2p_truck_models_09_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_01!.data:0x4299c",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_01"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_10_model_polygon_commands!.data:0x42c98",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_short_city_2p_truck_models_10_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_02!.data:0x42d78",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_02"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_11_model_polygon_commands!.data:0x43074",
+      "format": "asset:Sint16:802",
+      "name": "ASSET_short_city_2p_truck_models_11_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_03!.data:0x436b8",
+      "format": "asset:CnkNormalStream86",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_03"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_12_model_polygon_commands!.data:0x43f24",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_short_city_2p_truck_models_12_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_04!.data:0x43fd0",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_04"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_13_model_polygon_commands!.data:0x4420c",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_short_city_2p_truck_models_13_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_05!.data:0x44358",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_05"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_14_model_polygon_commands!.data:0x44714",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_short_city_2p_truck_models_14_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_06!.data:0x44840",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_06"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_15_model_polygon_commands!.data:0x44adc",
+      "format": "asset:Sint16:86",
+      "name": "ASSET_short_city_2p_truck_models_15_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_07!.data:0x44b88",
+      "format": "asset:CnkNormalStream20",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_07"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_16_model_polygon_commands!.data:0x44dc4",
+      "format": "asset:Sint16:940",
+      "name": "ASSET_short_city_2p_truck_models_16_model_polygon_commands"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vertex_commands_08!.data:0x4551c",
+      "format": "asset:CnkNormalStream122",
+      "name": "ASSET_short_city_2p_truck_models_vertex_commands_08"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_09!.data:0x46114",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_short_city_2p_truck_models_points_09"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_09!.data:0x461a4",
+      "format": "asset:NJS_VECTOR:12",
+      "name": "ASSET_short_city_2p_truck_models_vectors_09"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_09!.data:0x46234",
+      "format": "asset:NJS_TEX:60",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_09"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_24!.data:0x46364",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_24"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_25!.data:0x463b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_25"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_26!.data:0x463c0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_26"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_27!.data:0x46440",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_27"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_26!.data:0x46480",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_26"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_27!.data:0x464d0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_27"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_28!.data:0x464e0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_28"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_29!.data:0x46560",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_29"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_10!.data:0x46624",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_short_city_2p_truck_models_points_10"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_10!.data:0x4666c",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_short_city_2p_truck_models_vectors_10"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_10!.data:0x466b4",
+      "format": "asset:NJS_TEX:12",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_10"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_28!.data:0x46724",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_28"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_30!.data:0x46780",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_30"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_29!.data:0x467b0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_29"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_31!.data:0x46800",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_31"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_11!.data:0x468ac",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_short_city_2p_truck_models_points_11"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_11!.data:0x468dc",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_short_city_2p_truck_models_vectors_11"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_11!.data:0x4690c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_11"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_30!.data:0x4696c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_30"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_32!.data:0x469c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_32"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_31!.data:0x469f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_31"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_33!.data:0x46a40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_33"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_points_12!.data:0x46aec",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_short_city_2p_truck_models_points_12"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_vectors_12!.data:0x46b1c",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_short_city_2p_truck_models_vectors_12"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_texcoords_12!.data:0x46b4c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_short_city_2p_truck_models_texcoords_12"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_32!.data:0x46bac",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_32"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_34!.data:0x46c00",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_34"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_ginja_materials_33!.data:0x46c30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_short_city_2p_truck_models_ginja_materials_33"
+    },
+    {
+      "symbol": "short_city_2p_truck_models_byte_stream_35!.data:0x46c80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_short_city_2p_truck_models_byte_stream_35"
+    }
+  ]
+}

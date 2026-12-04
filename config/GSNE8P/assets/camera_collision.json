@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "cameraContactDefaultRadius!.sdata2:0x803b0024",
+      "format": "asset:f32",
+      "name": "ASSET_cameraContactDefaultRadius"
+    },
+    {
+      "symbol": "cameraTraceMaxDisplacementSquared!.sdata2:0x803b0018",
+      "format": "asset:f32",
+      "name": "ASSET_cameraTraceMaxDisplacementSquared"
+    },
+    {
+      "symbol": "camera_collision_float_one!.sdata2:0x803b0020",
+      "format": "asset:f32",
+      "name": "ASSET_camera_collision_float_one"
+    },
+    {
+      "symbol": "camera_collision_float_zero!.sdata2:0x803b001c",
+      "format": "asset:f32",
+      "name": "ASSET_camera_collision_float_zero"
+    },
+    {
+      "symbol": "cameraSlideInitialReflectionScale!.sdata2:0x803b0028",
+      "format": "asset:f32",
+      "name": "ASSET_probe_slide_float_two"
+    },
+    {
+      "symbol": "cameraTraceInitialNearestDistance!.sdata2:0x803b002c",
+      "format": "asset:f32",
+      "name": "ASSET_cameraTraceInitialNearestDistance"
+    }
+  ]
+}

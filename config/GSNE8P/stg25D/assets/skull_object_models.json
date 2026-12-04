@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_skull_object_models_chunk_model_polygon_list!.data:0x112e64",
+      "format": "asset:Sint16:540",
+      "name": "ASSET_death_chamber_skull_object_models_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "death_chamber_skull_object_models_vertex_list!.data:0x11329c",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_death_chamber_skull_object_models_vertex_list"
+    }
+  ]
+}

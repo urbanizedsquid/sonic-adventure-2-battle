@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_enemy_shot_chunk_model_signed_halfwords!.data:0x57258",
+      "format": "asset:Sint16:170",
+      "name": "ASSET_flying_dog_enemy_shot_chunk_model_signed_halfwords"
+    },
+    {
+      "symbol": "flying_dog_enemy_shot_chunk_model_vertex_list!.data:0x573ac",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_flying_dog_enemy_shot_chunk_model_vertex_list"
+    }
+  ]
+}

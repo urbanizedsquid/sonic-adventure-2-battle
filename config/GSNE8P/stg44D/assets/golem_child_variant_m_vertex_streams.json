@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_golem_child_linked_meshes_polygons_01!.data:0xfd334",
+      "format": "asset:Sint16:297",
+      "name": "ASSET_mad_space_golem_child_linked_meshes_polygons_01"
+    },
+    {
+      "symbol": "mad_space_golem_child_variant_mesh_and_uv_model_polygons!.data:0xfd0e0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_mad_space_golem_child_variant_mesh_and_uv_model_polygons"
+    },
+    {
+      "symbol": "mad_space_golem_child_variant_mesh_and_uv_vertices!.data:0xfd1d0",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_mad_space_golem_child_variant_mesh_and_uv_vertices"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_1!.data:0x117f38",
+      "format": "asset:Sint16:246",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream25_records!.data:0x118124",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream25_records"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_2!.data:0x1183d8",
+      "format": "asset:Sint16:166",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_1!.data:0x118524",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_3!.data:0x1187c0",
+      "format": "asset:Sint16:162",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_3"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_1!.data:0x118904",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_4!.data:0x118b70",
+      "format": "asset:Sint16:224",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_4"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_2!.data:0x118d30",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream24_records_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_5!.data:0x118fcc",
+      "format": "asset:Sint16:204",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_5"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_2!.data:0x119164",
+      "format": "asset:CnkNormalStream22",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream22_records_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_6!.data:0x1193d0",
+      "format": "asset:Sint16:120",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_6"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_1!.data:0x1194c0",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream14_records_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_signed_halfwords_7!.data:0x11966c",
+      "format": "asset:Sint16:184",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_signed_halfwords_7"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_1!.data:0x1197dc",
+      "format": "asset:CnkNormalStream28",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_cnk_normal_stream28_records_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_1!.data:0x119ad8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_2!.data:0x119b28",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_2"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_3!.data:0x119b78",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_3"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_4!.data:0x119bc8",
+      "format": "asset:NJS_MKEY_F:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_4"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_angle_keys_1!.data:0x119c18",
+      "format": "asset:NJS_MKEY_A:5",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_angle_keys_1"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_5!.data:0x119ce4",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_5"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_6!.data:0x119d04",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_6"
+    },
+    {
+      "symbol": "shared_ground_enemy_models_and_motions_float_keys_7!.data:0x119d24",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_shared_ground_enemy_models_and_motions_float_keys_7"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_chunk_model_02_sibling_child_model_vertex_stream!.data:0x1099c8",
+      "format": "asset:Fields_R_u32_u16_u16_A24_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_ground_enemy_models_mesh_04_model_vertices"
+    },
+    {
+      "symbol": "death_chamber_2p_chunk_model_02_sibling_model_polygons!.data:0x109c64",
+      "format": "asset:Sint16:314",
+      "name": "ASSET_ground_enemy_models_mesh_05_model_polygons"
+    }
+  ]
+}

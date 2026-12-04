@@ -1,0 +1,154 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_vertex_arrays_1_2_components!.data:0x335e8",
+      "format": "asset:Uint32:90",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_vertex_arrays_1_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_vertex_arrays_2_2_components!.data:0x34034",
+      "format": "asset:Uint32:82",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_vertex_arrays_2_2_components"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_model_1_meshes_1_indices!.data:0x345f0",
+      "format": "asset:Sint16:46",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_model_1_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_model_2_meshes_1_indices!.data:0x34978",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_Z2_E",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_model_2_meshes_1_indices"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_4!.data:0x339c4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_4"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_8!.data:0x34374",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z4_E",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_8"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_1_1_display_list!.data:0x339e0",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_1_2_display_list!.data:0x33ac0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_1_3_display_list!.data:0x33ae0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_1_4_display_list!.data:0x33b60",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_1_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_2_1_display_list!.data:0x34380",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_2_2_display_list!.data:0x343a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_2_3_display_list!.data:0x34400",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_meshes_2_4_display_list!.data:0x34460",
+      "format": "asset:Uint8:224",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_meshes_2_4_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_1!.data:0x33964",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_2!.data:0x339b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_3!.data:0x339bc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_3"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_5!.data:0x34314",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_5"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_6!.data:0x34364",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_6"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_geometry_materials_7!.data:0x3436c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_geometry_materials_7"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_materials_1!.data:0x345dc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_materials_1"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_materials_2!.data:0x34964",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_materials_2"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_points_1!.data:0x331b0",
+      "format": "asset:NJS_POINT3:90",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_points_1"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_points_2!.data:0x33c5c",
+      "format": "asset:NJS_POINT3:82",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_points_2"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_points_3!.data:0x34664",
+      "format": "asset:NJS_POINT3:28",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_points_3"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_points_4!.data:0x34a54",
+      "format": "asset:NJS_POINT3:39",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_points_4"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_textures_1!.data:0x33750",
+      "format": "asset:NJS_TEX:117",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_textures_1"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_textures_2!.data:0x3417c",
+      "format": "asset:NJS_TEX:86",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_textures_2"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_vectors_1!.data:0x347b4",
+      "format": "asset:NJS_VECTOR:28",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_vectors_1"
+    },
+    {
+      "symbol": "aquatic_mine_rotating_fixture_assets_vectors_2!.data:0x34c28",
+      "format": "asset:NJS_VECTOR:39",
+      "name": "ASSET_aquatic_mine_rotating_fixture_assets_vectors_2"
+    }
+  ]
+}

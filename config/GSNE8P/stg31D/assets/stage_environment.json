@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "GreenHillFn0027e8FloatConstant_01!.rodata:0xc0",
+      "format": "asset:f32",
+      "name": "ASSET_GreenHillFn0027e8FloatConstant_01"
+    },
+    {
+      "symbol": "GreenHillFn0027e8FloatConstant_02!.rodata:0xc4",
+      "format": "asset:f32",
+      "name": "ASSET_GreenHillFn0027e8FloatConstant_02"
+    },
+    {
+      "symbol": "GreenHillFn0027e8FloatConstant_03!.rodata:0xc8",
+      "format": "asset:f32",
+      "name": "ASSET_GreenHillFn0027e8FloatConstant_03"
+    }
+  ]
+}

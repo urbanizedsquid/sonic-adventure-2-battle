@@ -1,0 +1,275 @@
+#include "assets/stg51D/axis_platform_models_and_debris.inc"
+
+#include "OBJECT/chunk_geometry.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/sonic/land.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/uvcng.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/path.h"
+#include "samt/sonic/light.h"
+#include "common/emerald_types.h"
+
+#define GX_PRIMITIVE(command, count) (command), (((count) >> 8) & 255), ((count) & 255)
+#define GX_INDEX111(v0,v1,v2) v0,v1,v2
+
+
+
+extern NJS_TEXLIST short_deck_2p_axis_platform_models_texture_list_02;
+extern NJS_CNK_MODEL short_deck_2p_axis_platform_models_model_01;
+extern NJS_TEXLIST short_deck_2p_axis_platform_models_texture_list_03;
+extern NJS_CNK_MODEL short_deck_2p_axis_platform_models_model_02;
+extern NJS_TEXLIST short_deck_2p_axis_platform_models_texture_list_04;
+extern NJS_CNK_MODEL short_deck_2p_axis_platform_models_model_03;
+
+char short_deck_2p_axis_platform_models_and_debris_miu128_wb003_name[13] __attribute__((aligned(4))) = "miu128_wb003";
+
+char short_deck_2p_axis_platform_models_and_debris_miu64_mh005_name[12] __attribute__((aligned(4))) = "miu64_mh005";
+
+char short_deck_2p_axis_platform_models_and_debris_miu64_wb004_name[12] __attribute__((aligned(4))) = "miu64_wb004";
+
+char TextureNamePr1287[8] __attribute__((aligned(4))) = "pr128_7";
+
+char short_deck_2p_axis_platform_models_and_debris_pr256_2_name[8] __attribute__((aligned(4))) = "pr256_2";
+
+char TextureNamePr6417[8] __attribute__((aligned(4))) = "pr64_17";
+
+char short_deck_2p_axis_platform_models_and_debris_pr64_3_name[7] __attribute__((aligned(4))) = "pr64_3";
+
+NJS_TEXNAME short_deck_2p_axis_platform_models_and_debris_texture_names[7] = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_texture_names.inc"
+    { short_deck_2p_axis_platform_models_and_debris_texture_names_fields_0(short_deck_2p_axis_platform_models_and_debris_miu128_wb003_name) },
+    { short_deck_2p_axis_platform_models_and_debris_texture_names_fields_1(short_deck_2p_axis_platform_models_and_debris_miu64_mh005_name) },
+    { short_deck_2p_axis_platform_models_and_debris_texture_names_fields_2(short_deck_2p_axis_platform_models_and_debris_miu64_wb004_name) },
+    { short_deck_2p_axis_platform_models_and_debris_texture_names_fields_3(TextureNamePr1287) },
+    { short_deck_2p_axis_platform_models_and_debris_texture_names_fields_4(short_deck_2p_axis_platform_models_and_debris_pr256_2_name) },
+    { short_deck_2p_axis_platform_models_and_debris_texture_names_fields_5(TextureNamePr6417) },
+    { short_deck_2p_axis_platform_models_and_debris_texture_names_fields_6(short_deck_2p_axis_platform_models_and_debris_pr64_3_name) },
+};
+
+NJS_TEXLIST short_deck_2p_axis_platform_models_and_debris_texture_list = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_texture_list.inc"
+    short_deck_2p_axis_platform_models_and_debris_texture_list_fields_0(short_deck_2p_axis_platform_models_and_debris_texture_names)
+};
+
+NJS_POINT3 short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_positions[56] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_colors_01[56] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_uvs_02[68] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays[4] = {
+#include "assets/stg51D/short/deck_2p_axis_platform_models_and_debris_01_vertex_arrays.inc"
+    deck_2p_axis_platform_models_and_debris_01_vertex_arrays_fields_0(short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_positions, short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_colors_01, short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays_uvs_02),
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials_01
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list_01[192] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list_01
+};
+
+GJS_MESHSET short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets[2] = {
+#include "assets/stg51D/short/deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets.inc"
+    { deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_fields_0(short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials, short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list) },
+    { deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_fields_1(short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_mesh_materials_01, short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets_display_list_01) },
+};
+
+GJS_MODEL short_deck_2p_axis_platform_models_and_debris_01_model = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_01_model.inc"
+    short_deck_2p_axis_platform_models_and_debris_01_model_fields_0(short_deck_2p_axis_platform_models_and_debris_01_vertex_arrays, NULL, short_deck_2p_axis_platform_models_and_debris_01_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_axis_platform_models_and_debris_object_01 = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_object_01.inc"
+    short_deck_2p_axis_platform_models_and_debris_object_01_fields_0(&short_deck_2p_axis_platform_models_and_debris_01_model, NULL, NULL)
+};
+
+NJS_POINT3 short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_positions[121] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_positions
+};
+
+Uint32 short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_colors_01[121] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_colors_01
+};
+
+NJS_TEX short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_uvs_02[150] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_uvs_02
+};
+
+GJS_ARRAY short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays[4] = {
+#include "assets/stg51D/short/deck_2p_axis_platform_models_and_debris_02_vertex_arrays.inc"
+    deck_2p_axis_platform_models_and_debris_02_vertex_arrays_fields_0(short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_positions, short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_colors_01, short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays_uvs_02),
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials[10] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_01[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_01
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_02[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_02
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_03[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_03
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_04[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_04
+};
+
+GJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_05[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_05
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list[160] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_01[128] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_01
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_02[160] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_02
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_03[96] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_03
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_04[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_04
+};
+
+Uint8 short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_05[64] __attribute__((aligned(32))) = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_05
+};
+
+GJS_MESHSET short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets[6] = {
+#include "assets/stg51D/short/deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets.inc"
+    { deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_fields_0(short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials, short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list) },
+    { deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_fields_1(short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_01, short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_01) },
+    { deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_fields_2(short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_02, short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_02) },
+    { deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_fields_3(short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_03, short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_03) },
+    { deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_fields_4(short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_04, short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_04) },
+    { deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_fields_5(short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_mesh_materials_05, short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets_display_list_05) },
+};
+
+GJS_MODEL short_deck_2p_axis_platform_models_and_debris_02_model = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_02_model.inc"
+    short_deck_2p_axis_platform_models_and_debris_02_model_fields_0(short_deck_2p_axis_platform_models_and_debris_02_vertex_arrays, NULL, short_deck_2p_axis_platform_models_and_debris_02_opaque_mesh_sets, NULL)
+};
+
+GJS_OBJECT short_deck_2p_axis_platform_models_and_debris_object_02 = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_object_02.inc"
+    short_deck_2p_axis_platform_models_and_debris_object_02_fields_0(&short_deck_2p_axis_platform_models_and_debris_02_model, &short_deck_2p_axis_platform_models_and_debris_object_01, NULL)
+};
+
+NJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_03_materials[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_03_materials
+};
+
+Sint16 short_deck_2p_axis_platform_models_and_debris_03_model_face_indices[34] = {
+ASSET_lbl_51_data_4BB0
+};
+
+NJS_MESHSET_GC24 short_deck_2p_axis_platform_models_and_debris_03_model_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debri_odel_mesh_sets.inc"
+short_deck_2p_axis_platform_models_and_debri_odel_mesh_sets_fields_0(short_deck_2p_axis_platform_models_and_debris_03_model_face_indices)
+};
+
+NJS_POINT3 short_deck_2p_axis_platform_models_and_debris_03_positions[16] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_03_positions
+};
+
+NJS_VECTOR short_deck_2p_axis_platform_models_and_debris_03_normals[16] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_03_normals
+};
+
+NJS_MODEL short_deck_2p_axis_platform_models_and_debris_03_model = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_03_model.inc"
+    short_deck_2p_axis_platform_models_and_debris_03_model_fields_0(short_deck_2p_axis_platform_models_and_debris_03_positions, short_deck_2p_axis_platform_models_and_debris_03_normals, (NJS_MESHSET*)&short_deck_2p_axis_platform_models_and_debris_03_model_mesh_sets, short_deck_2p_axis_platform_models_and_debris_03_materials)
+};
+
+NJS_OBJECT short_deck_2p_axis_platform_models_and_debris_object_03 = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_object_03.inc"
+    short_deck_2p_axis_platform_models_and_debris_object_03_fields_0(&short_deck_2p_axis_platform_models_and_debris_03_model, NULL, NULL)
+};
+
+NJS_MATERIAL short_deck_2p_axis_platform_models_and_debris_04_materials[1] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_04_materials
+};
+
+Sint16 short_deck_2p_axis_platform_models_and_debris_04_model_face_indices[14] = {
+ASSET_lbl_51_data_4E00
+};
+
+NJS_MESHSET_GC24 short_deck_2p_axis_platform_models_and_debris_04_model_mesh_sets[1] = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debr_model_mesh_sets.inc"
+short_deck_2p_axis_platform_models_and_debr_model_mesh_sets_fields_0(short_deck_2p_axis_platform_models_and_debris_04_model_face_indices)
+};
+
+NJS_POINT3 short_deck_2p_axis_platform_models_and_debris_04_positions[8] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_04_positions
+};
+
+NJS_VECTOR short_deck_2p_axis_platform_models_and_debris_04_normals[8] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_04_normals
+};
+
+NJS_MODEL short_deck_2p_axis_platform_models_and_debris_04_model = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_04_model.inc"
+    short_deck_2p_axis_platform_models_and_debris_04_model_fields_0(short_deck_2p_axis_platform_models_and_debris_04_positions, short_deck_2p_axis_platform_models_and_debris_04_normals, (NJS_MESHSET*)&short_deck_2p_axis_platform_models_and_debris_04_model_mesh_sets, short_deck_2p_axis_platform_models_and_debris_04_materials)
+};
+
+NJS_OBJECT short_deck_2p_axis_platform_models_and_debris_object_04 = {
+#include "assets/stg51D/short_deck_2p_axis_platform_models_and_debris_object_04.inc"
+    short_deck_2p_axis_platform_models_and_debris_object_04_fields_0(&short_deck_2p_axis_platform_models_and_debris_04_model, NULL, NULL)
+};
+
+NJS_TEXLIST *short_deck_2p_axis_platform_models_and_debris_texture_list_table[5] = {
+    &short_deck_2p_axis_platform_models_and_debris_texture_list,
+    &short_deck_2p_axis_platform_models_texture_list_02,
+    &short_deck_2p_axis_platform_models_texture_list_03,
+    &short_deck_2p_axis_platform_models_texture_list_04,
+    NULL,
+};
+
+CCL_INFO short_deck_2p_axis_platform_models_and_debris_collision_shapes[2] = {
+ASSET_short_deck_2p_axis_platform_models_and_debris_collision_shapes
+};
+
+#define weapons_bed_scenery_texture_resources_texture_lists_2 short_deck_2p_axis_platform_models_texture_list_02
+#define weapons_bed_scenery_texture_resources_chunk_models_1 short_deck_2p_axis_platform_models_model_01
+#define weapons_bed_scenery_texture_resources_texture_lists_3 short_deck_2p_axis_platform_models_texture_list_03
+#define weapons_bed_scenery_texture_resources_chunk_models_2 short_deck_2p_axis_platform_models_model_02
+#define weapons_bed_scenery_texture_resources_texture_lists_4 short_deck_2p_axis_platform_models_texture_list_04
+#define weapons_bed_scenery_texture_resources_chunk_models_3 short_deck_2p_axis_platform_models_model_03
+#define weapons_bed_axis_platform_debris_debris_pieces ShortDeck2pSceneExplosionPieceTValues
+
+#define AXIS_PLATFORM_TYPED_EXPLOSION_PIECES
+#include "src/OBJECT/shared/assets/platform/motion/axis_platform_debris.inc"
+#undef AXIS_PLATFORM_TYPED_EXPLOSION_PIECES

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_02_model_polygon_commands!.data:0x4b50c",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_02_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_vertex_commands_02!.data:0x4b52c",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_vertex_commands_02"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_03_model_polygon_commands!.data:0x4b5b8",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_03_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_vertex_commands_03!.data:0x4b5d8",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_vertex_commands_03"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_04_model_polygon_commands!.data:0x4b664",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_04_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_vertex_commands_04!.data:0x4b684",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_vertex_commands_04"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_05_model_polygon_commands!.data:0x4b710",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_05_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_vertex_commands_05!.data:0x4b730",
+      "format": "asset:CnkDiffuseStream3",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_vertex_commands_05"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_07_model_polygon_commands!.data:0x4b818",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_07_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_tails_scene_chunk_models_vertex_commands_06!.data:0x4b868",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_tails_scene_chunk_models_vertex_commands_06"
+    }
+  ]
+}

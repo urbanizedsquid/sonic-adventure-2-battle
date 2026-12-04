@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_colors_01_40!.data:0x2735c",
+      "format": "asset:Uint32:8",
+      "name": "ASSET_mad_space_scene_colors_01_40"
+    },
+    {
+      "symbol": "mad_space_scene_display_list_44!.data:0x27440",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_scene_display_list_44"
+    },
+    {
+      "symbol": "mad_space_scene_mesh_materials_44!.data:0x273dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_scene_mesh_materials_44"
+    },
+    {
+      "symbol": "mad_space_scene_positions_65!.data:0x272fc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_scene_positions_65"
+    },
+    {
+      "symbol": "mad_space_scene_uvs_02_40!.data:0x2737c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_mad_space_scene_uvs_02_40"
+    }
+  ]
+}

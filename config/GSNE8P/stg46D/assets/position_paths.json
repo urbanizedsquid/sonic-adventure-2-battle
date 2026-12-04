@@ -1,0 +1,49 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_2p_position_paths_treasure_hint_entry_values!.data:0x56898",
+      "format": "asset:Fields_R_s8_s8_A3_s16_E:149",
+      "name": "ASSET_dry_lagoon_2p_position_paths_treasure_hint_entry_values"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_01!.data:0x54178",
+      "format": "asset:NJS_POINT3:67",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_01"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_02!.data:0x544ac",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_02"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_03!.data:0x54a68",
+      "format": "asset:NJS_POINT3:51",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_03"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_04!.data:0x54cdc",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_04"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_05!.data:0x54ed8",
+      "format": "asset:NJS_POINT3:121",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_05"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_06!.data:0x55494",
+      "format": "asset:NJS_POINT3:41",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_06"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_07!.data:0x55690",
+      "format": "asset:NJS_POINT3:181",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_07"
+    },
+    {
+      "symbol": "dry_lagoon_2p_position_paths_positions_08!.data:0x55f1c",
+      "format": "asset:NJS_POINT3:201",
+      "name": "ASSET_dry_lagoon_2p_position_paths_positions_08"
+    }
+  ]
+}

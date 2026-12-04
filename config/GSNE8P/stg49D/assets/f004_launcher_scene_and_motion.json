@@ -1,0 +1,224 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_02_opaque_mesh_sets_mesh_materials!.data:0x7411c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_02_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_mesh_materials_02!.data:0x747e4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_mesh_materials_02"
+    },
+    {
+      "symbol": "family_collision_shapes!.data:0x752c8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_family_collision_shapes"
+    },
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0x7527c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0x752a4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0x752a8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0x752ac",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0x752b0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_01_opaque_mesh_sets_display_list!.data:0x73f80",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_01_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_01_opaque_mesh_sets_mesh_materials!.data:0x73f30",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_01_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_01_vertex_arrays_normals_01!.data:0x73e88",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_01_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_01_vertex_arrays_positions!.data:0x73e40",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_01_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_01_vertex_arrays_uvs_02!.data:0x73ed0",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_01_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_02_opaque_mesh_sets_display_list!.data:0x74180",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_02_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_02_vertex_arrays_normals_01!.data:0x74074",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_02_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_02_vertex_arrays_positions!.data:0x7402c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_02_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_02_vertex_arrays_uvs_02!.data:0x740bc",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_02_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_mesh_materials!.data:0x7478c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_mesh_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_mesh_materials_01!.data:0x747dc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_mesh_materials_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_04_materials!.data:0x74acc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_04_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_mesh_sets_polygon_indices!.data:0x74ae0",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_vector_keys_06!.data:0x75200",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_vector_keys_06"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_vector_keys_07!.data:0x75220",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_vector_keys_07"
+    },
+    {
+      "symbol": "family_points_01!.data:0x75280",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0x7528c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0x75298",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_display_list!.data:0x74800",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_display_list"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_display_list_01!.data:0x74900",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_display_list_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_display_list_02!.data:0x74960",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_opaque_mesh_sets_display_list_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_vertex_arrays_normals_01!.data:0x743dc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_vertex_arrays_normals_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_vertex_arrays_positions!.data:0x7422c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_vertex_arrays_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_03_vertex_arrays_uvs_02!.data:0x7458c",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_03_vertex_arrays_uvs_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_angle_keys_01!.data:0x74da4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_angle_keys_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_angle_keys_02!.data:0x74e54",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_angle_keys_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_angle_keys_03!.data:0x74f34",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_angle_keys_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_angle_keys_04!.data:0x75014",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_angle_keys_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_angle_keys_05!.data:0x750f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_angle_keys_05"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_normals!.data:0x74c18",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_normals"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_positions!.data:0x74b4c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_positions"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_vector_keys_01!.data:0x74d44",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_vector_keys_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_vector_keys_02!.data:0x74de4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_vector_keys_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_vector_keys_03!.data:0x74ec4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_vector_keys_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_vector_keys_04!.data:0x74fa4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_vector_keys_04"
+    },
+    {
+      "symbol": "aquatic_mine_2p_f004_launcher_scene_vector_keys_05!.data:0x75084",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_aquatic_mine_2p_f004_launcher_scene_vector_keys_05"
+    }
+  ]
+}

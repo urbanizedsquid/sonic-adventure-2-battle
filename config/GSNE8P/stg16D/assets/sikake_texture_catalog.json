@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_sikake_texture_catalog_points!.data:0x8e6b8",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_wild_canyon_sikake_texture_catalog_points"
+    },
+    {
+      "symbol": "wild_canyon_sikake_texture_catalog_vectors!.data:0x8e8bc",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_wild_canyon_sikake_texture_catalog_vectors"
+    }
+  ]
+}

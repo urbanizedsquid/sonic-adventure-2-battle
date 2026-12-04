@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "PumpkinPropFenceCollision!.data:0x3cf94",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_PumpkinPropFenceCollision"
+    },
+    {
+      "symbol": "PumpkinPropFencesCollision!.data:0x3cf34",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_PumpkinPropFencesCollision"
+    },
+    {
+      "symbol": "PumpkinPropHitImpulse!.data:0x3d084",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropHitImpulse"
+    },
+    {
+      "symbol": "PumpkinPropKakasiCollision!.data:0x3cf04",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_PumpkinPropKakasiCollision"
+    },
+    {
+      "symbol": "PumpkinPropLargePumpkinCollision!.data:0x3d054",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_PumpkinPropLargePumpkinCollision"
+    },
+    {
+      "symbol": "PumpkinPropSmallPumpkinCollision!.data:0x3d024",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_PumpkinPropSmallPumpkinCollision"
+    },
+    {
+      "symbol": "PumpkinPropSpringDamping!.data:0x3d08c",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropSpringDamping"
+    },
+    {
+      "symbol": "PumpkinPropSpringStrength!.data:0x3d088",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropSpringStrength"
+    },
+    {
+      "symbol": "PumpkinPropSwayRate!.data:0x3cde0",
+      "format": "asset:s32",
+      "name": "ASSET_PumpkinPropSwayRate"
+    },
+    {
+      "symbol": "PumpkinPropSwayScaleXZ!.data:0x3cde8",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropSwayScaleXZ"
+    },
+    {
+      "symbol": "PumpkinPropSwayScaleY!.data:0x3cde4",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropSwayScaleY"
+    },
+    {
+      "symbol": "PumpkinPropSwayStartPhaseRange!.data:0x3cdec",
+      "format": "asset:s32",
+      "name": "ASSET_PumpkinPropSwayStartPhaseRange"
+    },
+    {
+      "symbol": "PumpkinPropTimCollision!.data:0x3cea4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_PumpkinPropTimCollision"
+    },
+    {
+      "symbol": "PumpkinPropWoodDeadCollision!.data:0x3cff4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_PumpkinPropWoodDeadCollision"
+    },
+    {
+      "symbol": "PumpkinPropWoodStartPhaseRange!.data:0x3ce00",
+      "format": "asset:s32",
+      "name": "ASSET_PumpkinPropWoodStartPhaseRange"
+    },
+    {
+      "symbol": "PumpkinPropWoodSwayRate!.data:0x3cdf0",
+      "format": "asset:s32",
+      "name": "ASSET_PumpkinPropWoodSwayRate"
+    },
+    {
+      "symbol": "PumpkinPropWoodSwayScaleX!.data:0x3cdf8",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropWoodSwayScaleX"
+    },
+    {
+      "symbol": "PumpkinPropWoodSwayScaleY!.data:0x3cdf4",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropWoodSwayScaleY"
+    },
+    {
+      "symbol": "PumpkinPropWoodSwayScaleZ!.data:0x3cdfc",
+      "format": "asset:f32",
+      "name": "ASSET_PumpkinPropWoodSwayScaleZ"
+    }
+  ]
+}

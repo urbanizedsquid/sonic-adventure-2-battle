@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "lost_colony_ginja_prop_resources_ginja_materials_3!.data:0x6776c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_lost_colony_ginja_prop_resources_ginja_materials_3"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_ginja_materials_6!.data:0x67be4",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_lost_colony_ginja_prop_resources_ginja_materials_6"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_ginja_materials_7!.data:0x67e3c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z12_E",
+      "name": "ASSET_lost_colony_ginja_prop_resources_ginja_materials_7"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_bytes_1!.data:0x67780",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_ginja_prop_resources_bytes_1"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_bytes_2!.data:0x677c0",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_ginja_prop_resources_bytes_2"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_bytes_3!.data:0x67800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_ginja_prop_resources_bytes_3"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_bytes_4!.data:0x67c00",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_ginja_prop_resources_bytes_4"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_bytes_5!.data:0x67c40",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_lost_colony_ginja_prop_resources_bytes_5"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_bytes_6!.data:0x67c80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_lost_colony_ginja_prop_resources_bytes_6"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_bytes_7!.data:0x67e80",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_lost_colony_ginja_prop_resources_bytes_7"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_ginja_materials_1!.data:0x67714",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_ginja_prop_resources_ginja_materials_1"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_ginja_materials_2!.data:0x67764",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_ginja_prop_resources_ginja_materials_2"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_ginja_materials_4!.data:0x67b8c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lost_colony_ginja_prop_resources_ginja_materials_4"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_ginja_materials_5!.data:0x67bdc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lost_colony_ginja_prop_resources_ginja_materials_5"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_points_3!.data:0x67d6c",
+      "format": "asset:NJS_POINT3:10",
+      "name": "ASSET_lost_colony_ginja_prop_resources_points_3"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_unsigned_words_3!.data:0x67de4",
+      "format": "asset:Uint32:10",
+      "name": "ASSET_lost_colony_ginja_prop_resources_unsigned_words_3"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_texcoords_1!.data:0x67614",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_lost_colony_ginja_prop_resources_texcoords_1"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_texcoords_2!.data:0x67a8c",
+      "format": "asset:NJS_TEX:48",
+      "name": "ASSET_lost_colony_ginja_prop_resources_texcoords_2"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_unsigned_words_1!.data:0x675ac",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_lost_colony_ginja_prop_resources_unsigned_words_1"
+    },
+    {
+      "symbol": "lost_colony_ginja_prop_resources_unsigned_words_2!.data:0x67a24",
+      "format": "asset:Uint32:26",
+      "name": "ASSET_lost_colony_ginja_prop_resources_unsigned_words_2"
+    }
+  ]
+}

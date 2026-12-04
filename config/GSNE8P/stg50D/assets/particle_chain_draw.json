@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpace2pParticleChainOpacity!.rodata:0x1524",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpace2pParticleChainOpacity"
+    },
+    {
+      "symbol": "MadSpace2pParticleChainSize!.rodata:0x1520",
+      "format": "asset:f32",
+      "name": "ASSET_MadSpace2pParticleChainSize"
+    }
+  ]
+}

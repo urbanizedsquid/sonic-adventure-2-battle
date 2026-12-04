@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_variant_models_chunk_model_2_polygon_list!.data:0x147414",
+      "format": "asset:Sint16:164",
+      "name": "ASSET_crazy_gadget_variant_models_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "crazy_gadget_variant_models_vertex_list_1!.data:0x146f68",
+      "format": "asset:CnkNormalStream46",
+      "name": "ASSET_crazy_gadget_variant_models_vertex_list_1"
+    },
+    {
+      "symbol": "crazy_gadget_variant_models_vertex_list_2!.data:0x14755c",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_crazy_gadget_variant_models_vertex_list_2"
+    }
+  ]
+}

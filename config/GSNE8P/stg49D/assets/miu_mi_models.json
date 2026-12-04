@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_mesh_materials_01_01!.data:0x901c",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_R_u8_Z3_u32_E_Z20_E",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_mesh_materials_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_mesh_materials_03!.data:0x9b20",
+      "format": "asset:Fields_R_R_u8_Z3_u32_E_Z24_E",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_mesh_materials_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_colors_01_01!.data:0x8fbc",
+      "format": "asset:Uint32:4",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_colors_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_display_list_01_01!.data:0x9080",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_display_list_01_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_materials!.data:0x9edc",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_materials"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_mesh_materials_01_02!.data:0x9b10",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_mesh_materials_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_mesh_materials_02_01!.data:0x9ac0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_mesh_materials_02_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_mesh_materials_02_02!.data:0x9b18",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_mesh_materials_02_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_positions_01!.data:0x8f8c",
+      "format": "asset:NJS_POINT3:4",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_positions_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_mesh_sets_polygon_indices!.data:0x9ef0",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_uvs_02_01!.data:0x8fcc",
+      "format": "asset:NJS_TEX:4",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_uvs_02_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_colors_01_02!.data:0x9604",
+      "format": "asset:Uint32:106",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_colors_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_display_list_01_02!.data:0x9c00",
+      "format": "asset:Uint8:320",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_display_list_01_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_display_list_02_01!.data:0x9b40",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_display_list_02_01"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_display_list_02_02!.data:0x9d40",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_display_list_02_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_display_list_03!.data:0x9dc0",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_display_list_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_normals!.data:0xa048",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_normals"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_positions_02!.data:0x910c",
+      "format": "asset:NJS_POINT3:106",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_positions_02"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_positions_03!.data:0x9f70",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_positions_03"
+    },
+    {
+      "symbol": "aquatic_mine_2p_miu_mi_models_uvs_02_02!.data:0x97ac",
+      "format": "asset:NJS_TEX:181",
+      "name": "ASSET_aquatic_mine_2p_miu_mi_models_uvs_02_02"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_2p_iron_container_models_display_list!.data:0x33740",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_mad_space_2p_iron_container_models_display_list"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_display_list_01!.data:0x33760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_mad_space_2p_iron_container_models_display_list_01"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_mesh_materials!.data:0x336d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_mad_space_2p_iron_container_models_mesh_materials"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_mesh_materials_01!.data:0x33720",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_mad_space_2p_iron_container_models_mesh_materials_01"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_01_vertices!.data:0x33944",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_mad_space_2p_iron_container_models_01_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_02_vertices!.data:0x33c74",
+      "format": "asset:CnkNormalStream19",
+      "name": "ASSET_mad_space_2p_iron_container_models_02_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_03_vertices!.data:0x33fac",
+      "format": "asset:CnkNormalStream18",
+      "name": "ASSET_mad_space_2p_iron_container_models_03_vertices"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_normals_01!.data:0x335e0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_mad_space_2p_iron_container_models_normals_01"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_polygons_01!.data:0x33818",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_mad_space_2p_iron_container_models_polygons_01"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_polygons_02!.data:0x33b08",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_mad_space_2p_iron_container_models_polygons_02"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_polygons_03!.data:0x33e74",
+      "format": "asset:Sint16:156",
+      "name": "ASSET_mad_space_2p_iron_container_models_polygons_03"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_positions!.data:0x33580",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_mad_space_2p_iron_container_models_positions"
+    },
+    {
+      "symbol": "mad_space_2p_iron_container_models_uvs_02!.data:0x33640",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_mad_space_2p_iron_container_models_uvs_02"
+    }
+  ]
+}

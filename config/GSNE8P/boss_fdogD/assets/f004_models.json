@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "boss_fdog_launcher_texture_names_bytes!.data:0x48460",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_1"
+    },
+    {
+      "symbol": "boss_fdog_launcher_texture_names_bytes_2!.data:0x48660",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_2"
+    },
+    {
+      "symbol": "boss_fdog_launcher_texture_names_bytes_3!.data:0x48ce0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_3"
+    },
+    {
+      "symbol": "boss_fdog_launcher_texture_names_bytes_4!.data:0x48de0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_4"
+    },
+    {
+      "symbol": "boss_fdog_launcher_texture_names_bytes_5!.data:0x48e40",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_5"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_materials!.data:0x48410",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_14_data_FA870"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_materials_2!.data:0x485fc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_14_data_FAA5C"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_materials_3!.data:0x48c6c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_14_data_FB0CC"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_materials_5!.data:0x48cc4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lbl_14_data_FB124"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_materials_4!.data:0x48cbc",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_lbl_14_data_FB11C"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_points!.data:0x48320",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lbl_14_data_FA780"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_points_2!.data:0x4850c",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_lbl_14_data_FA96C"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_points_3!.data:0x4870c",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_lbl_14_data_FAB6C"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_texture_coordinates!.data:0x483b0",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_lbl_14_data_FA810"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_texture_coordinates_2!.data:0x4859c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_lbl_14_data_FA9FC"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_texture_coordinates_3!.data:0x48a6c",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_lbl_14_data_FAECC"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_vectors!.data:0x48368",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_14_data_FA7C8"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_vectors_2!.data:0x48554",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_14_data_FA9B4"
+    },
+    {
+      "symbol": "highway_trajectory_launcher_with_collision_presets_vectors_3!.data:0x488bc",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_lbl_14_data_FAD1C"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_torch_sound_range!.data:0xaeaa8",
+      "format": "asset:f32",
+      "name": "ASSET_pyramid_cave_torch_sound_range"
+    },
+    {
+      "symbol": "pyramid_cave_torch_cup_data_collision_shapes!.data:0xaea44",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_pyramid_cave_torch_cup_data_collision_shapes"
+    },
+    {
+      "symbol": "pyramid_cave_torch_sound_volume_offset!.data:0xaeaa4",
+      "format": "asset:s32",
+      "name": "ASSET_pyramid_cave_torch_sound_volume_offset"
+    },
+    {
+      "symbol": "pyramid_cave_torch_cup_data_chunk_model_polygon_list!.data:0xae7e4",
+      "format": "asset:Sint16:130",
+      "name": "ASSET_pyramid_cave_torch_cup_data_chunk_model_polygon_list"
+    },
+    {
+      "symbol": "pyramid_cave_torch_cup_data_vertex_list!.data:0xae8e8",
+      "format": "asset:CnkDiffuseStream19",
+      "name": "ASSET_pyramid_cave_torch_cup_data_vertex_list"
+    }
+  ]
+}

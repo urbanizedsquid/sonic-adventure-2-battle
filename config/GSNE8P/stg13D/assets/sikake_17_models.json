@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "city_escape_sikake_17_models_vertex_arrays_1_components!.data:0x2405a4",
+      "format": "asset:NJS_POINT3:152",
+      "name": "ASSET_city_escape_sikake_17_models_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_vertex_arrays_2_components!.data:0x240cc4",
+      "format": "asset:NJS_VECTOR:152",
+      "name": "ASSET_city_escape_sikake_17_models_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_vertex_arrays_3_components!.data:0x2413e4",
+      "format": "asset:NJS_TEX:272",
+      "name": "ASSET_city_escape_sikake_17_models_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_geometry_meshes_1_materials!.data:0x241864",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_city_escape_sikake_17_models_geometry_meshes_1_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_geometry_meshes_2_materials!.data:0x2418b4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_city_escape_sikake_17_models_geometry_meshes_2_materials"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_geometry_meshes_1_display_list!.data:0x2418c0",
+      "format": "asset:Uint8:672",
+      "name": "ASSET_city_escape_sikake_17_models_geometry_meshes_1_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_geometry_meshes_2_display_list!.data:0x241b60",
+      "format": "asset:Uint8:544",
+      "name": "ASSET_city_escape_sikake_17_models_geometry_meshes_2_display_list"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_chunk_model_1_polygons!.data:0x241dd8",
+      "format": "asset:Sint16:112",
+      "name": "ASSET_city_escape_sikake_17_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_chunk_model_1_vertices!.data:0x241eb8",
+      "format": "asset:CnkNormalStream15",
+      "name": "ASSET_city_escape_sikake_17_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_chunk_model_2_polygons!.data:0x242058",
+      "format": "asset:Sint16:144",
+      "name": "ASSET_city_escape_sikake_17_models_chunk_model_2_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_chunk_model_2_vertices!.data:0x242178",
+      "format": "asset:CnkNormalStream21",
+      "name": "ASSET_city_escape_sikake_17_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_chunk_model_3_polygons!.data:0x2423a8",
+      "format": "asset:Sint16:282",
+      "name": "ASSET_city_escape_sikake_17_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "city_escape_sikake_17_models_chunk_model_3_vertices!.data:0x2425dc",
+      "format": "asset:CnkNormalStream37",
+      "name": "ASSET_city_escape_sikake_17_models_chunk_model_3_vertices"
+    }
+  ]
+}

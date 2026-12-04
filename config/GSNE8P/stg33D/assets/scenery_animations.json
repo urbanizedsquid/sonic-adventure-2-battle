@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "OpacityChunkCollision!.data:0x31d10",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_OpacityChunkCollision"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_scenery_animations_collision_shapes!.data:0x31f14",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_knuckles_vs_rouge_scenery_animations_collision_shapes"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_chunk_display_model_polygons!.data:0x31d80",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_lbl_33_data_31D80"
+    },
+    {
+      "symbol": "knuckles_vs_rouge_scenery_animations_vertices!.data:0x31e28",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_knuckles_vs_rouge_scenery_animations_vertices"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "CartCourseObjectDrawFloatValues!.rodata:0x2b0",
+      "format": "asset:float:2",
+      "name": "ASSET_CartCourseObjectDrawFloatValues"
+    },
+    {
+      "symbol": "CartCourseTasksSignedWord!.data:0x3de0",
+      "format": "asset:s32",
+      "name": "ASSET_CartCourseTasksSignedWord"
+    },
+    {
+      "symbol": "cart_course_parts_entry_exec_name!.data:0x3de4",
+      "format": "asset:u8:21",
+      "name": "ASSET_cart_course_parts_entry_exec_name"
+    }
+  ]
+}

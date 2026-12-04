@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_2p_sikake_01_02_models_positions!.data:0x65d98",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_wild_canyon_2p_sikake_01_02_models_positions"
+    },
+    {
+      "symbol": "wild_canyon_2p_sikake_01_02_models_vectors!.data:0x65f9c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_wild_canyon_2p_sikake_01_02_models_vectors"
+    }
+  ]
+}

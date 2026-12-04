@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "green_forest_kumi_object_motion_variant_motion_node_3_rotation_keys!.data:0x139774",
+      "format": "asset:Fields_R_u32_A3_s32_E:3",
+      "name": "ASSET_green_forest_kumi_object_motion_variant_motion_node_3_rotation_keys"
+    },
+    {
+      "symbol": "green_forest_kumi_object_motion_variant_motion_node_6_position_keys!.data:0x1397a4",
+      "format": "asset:Fields_R_u32_A3_f32_E:3",
+      "name": "ASSET_green_forest_kumi_object_motion_variant_motion_node_6_position_keys"
+    }
+  ]
+}

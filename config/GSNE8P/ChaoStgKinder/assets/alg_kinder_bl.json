@@ -1,0 +1,139 @@
+{
+  "members": [
+    {
+      "symbol": "ChaostgkinderAlgKinderBlKinderEggChoiceValues!.rodata:0x990",
+      "format": "asset:Fields_R_s16_s16_A3_s8_Z1_E:10",
+      "name": "ASSET_ChaostgkinderAlgKinderBlKinderEggChoiceValues"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlKinderItemLabelValues!.rodata:0x954",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_E:6",
+      "name": "ASSET_ChaostgkinderAlgKinderBlKinderItemLabelValues"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlKinderStockChanceValues_01!.rodata:0xb58",
+      "format": "asset:Fields_R_s8_s8_E:4",
+      "name": "ASSET_ChaostgkinderAlgKinderBlKinderStockChanceValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlKinderStockChanceValues_02!.rodata:0xb6c",
+      "format": "asset:Fields_R_s8_s8_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlKinderStockChanceValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlLighting!.rodata:0xc48",
+      "format": "asset:Fields_R_f32_f32_f32_f32_f32_f32_f32_f32_E",
+      "name": "ASSET_ChaostgkinderAlgKinderBlLighting"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_01!.rodata:0x358",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:4",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_02!.rodata:0x398",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:4",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_03!.rodata:0x3d8",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_03"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_04!.rodata:0x408",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_04"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_05!.rodata:0x418",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_05"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_06!.rodata:0x448",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_06"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_07!.rodata:0x554",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_07"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_08!.rodata:0x584",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:26",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_08"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_09!.rodata:0x724",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:7",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_09"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_10!.rodata:0x794",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_10"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_11!.rodata:0x7a4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_11"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_12!.rodata:0x7b4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_12"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_13!.rodata:0x7e4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:16",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_13"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_14!.rodata:0x8e4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:7",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_14"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_15!.rodata:0x9e0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_15"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_16!.rodata:0x9f0",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_16"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_17!.rodata:0xa00",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:6",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_17"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_18!.rodata:0xa60",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_18"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlMenuRectangleValues_19!.rodata:0xa70",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_E:1",
+      "name": "ASSET_ChaostgkinderAlgKinderBlMenuRectangleValues_19"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlSignedByteValues_01!.rodata:0xb60",
+      "format": "asset:s8:4",
+      "name": "ASSET_ChaostgkinderAlgKinderBlSignedByteValues_01"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlSignedByteValues_02!.rodata:0xb64",
+      "format": "asset:s8:4",
+      "name": "ASSET_ChaostgkinderAlgKinderBlSignedByteValues_02"
+    },
+    {
+      "symbol": "ChaostgkinderAlgKinderBlSignedByteValues_03!.rodata:0xb68",
+      "format": "asset:s8:4",
+      "name": "ASSET_ChaostgkinderAlgKinderBlSignedByteValues_03"
+    }
+  ]
+}

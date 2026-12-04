@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_stg21_d_cnk_normal_vertex_list20_records!.data:0xda060",
+      "format": "asset:Fields_R_u32_u16_u16_A20_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shouko_additional_chunk_meshes_cnk_normal_vertex_list20_records"
+    },
+    {
+      "symbol": "sand_ocean_stg21_d_cnk_normal_vertex_list26_records!.data:0xda4ec",
+      "format": "asset:Fields_R_u32_u16_u16_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_shouko_additional_chunk_meshes_cnk_normal_vertex_list26_records"
+    },
+    {
+      "symbol": "sand_ocean_stg21_d_chunk_models_8_polygon_commands!.data:0xda29c",
+      "format": "asset:Sint16:296",
+      "name": "ASSET_shouko_additional_chunk_meshes_signed_halfwords"
+    }
+  ]
+}

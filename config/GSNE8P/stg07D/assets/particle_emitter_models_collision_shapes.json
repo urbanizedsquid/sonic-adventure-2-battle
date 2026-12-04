@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "aquatic_mine_create_stage_emitter_particle_float_three!.data:0x241b4",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_create_stage_emitter_particle_float_three"
+    },
+    {
+      "symbol": "aquatic_mine_jizoo_fire_particle_velocity_spread!.data:0x241b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_241B0"
+    },
+    {
+      "symbol": "aquatic_mine_jizoo_fire_particle_size_range!.data:0x241ac",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_241AC"
+    },
+    {
+      "symbol": "aquatic_mine_jizoo_fire_particle_base_size!.data:0x241a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_241A8"
+    },
+    {
+      "symbol": "aquatic_mine_jizoo_fire_vertical_scale_increment!.data:0x241b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_241B8"
+    },
+    {
+      "symbol": "aquatic_mine_jizoo_fire_emitter_growth_step!.data:0x24120",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_7_data_24120"
+    },
+    {
+      "symbol": "aquatic_mine_jizoo_fire_exec_float_half!.data:0x2411c",
+      "format": "asset:f32",
+      "name": "ASSET_aquatic_mine_jizoo_fire_exec_float_half"
+    },
+    {
+      "symbol": "aquatic_mine_particle_emitter_models_collision_shapes_1!.data:0x24130",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:2",
+      "name": "ASSET_aquatic_mine_particle_emitter_models_collision_shapes_1"
+    },
+    {
+      "symbol": "aquatic_mine_particle_emitter_models_collision_shapes_2!.data:0x241bc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_aquatic_mine_particle_emitter_models_collision_shapes_2"
+    },
+    {
+      "symbol": "aquatic_mine_particle_emitter_models_vectors_1!.data:0x24190",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_aquatic_mine_particle_emitter_models_vectors_1"
+    },
+    {
+      "symbol": "aquatic_mine_particle_emitter_models_vectors_2!.data:0x2419c",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_aquatic_mine_particle_emitter_models_vectors_2"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "members": [
+    {
+      "symbol": "KarateCameraExecTaskName!.data:0x167cc",
+      "format": "asset:u8:17",
+      "name": "ASSET_KarateCameraExecTaskName"
+    },
+    {
+      "symbol": "KarateCameraFightMaxTargetSpeed!.data:0x1678c",
+      "format": "asset:f32",
+      "name": "ASSET_KarateCameraFightMaxTargetSpeed"
+    },
+    {
+      "symbol": "KarateCameraFightMinStep!.data:0x16788",
+      "format": "asset:f32",
+      "name": "ASSET_KarateCameraFightMinStep"
+    },
+    {
+      "symbol": "KarateCameraIntroSettleStep!.data:0x16784",
+      "format": "asset:f32",
+      "name": "ASSET_KarateCameraIntroSettleStep"
+    },
+    {
+      "symbol": "KarateCameraOpeningStep!.data:0x16780",
+      "format": "asset:f32",
+      "name": "ASSET_KarateCameraOpeningStep"
+    },
+    {
+      "symbol": "KarateCameraPlacements!.data:0x16690",
+      "format": "asset:Fields_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E:10",
+      "name": "ASSET_KarateCameraPlacements"
+    },
+    {
+      "symbol": "KarateCameraResultFinalEyeStep!.data:0x16794",
+      "format": "asset:f32",
+      "name": "ASSET_KarateCameraResultFinalEyeStep"
+    },
+    {
+      "symbol": "KarateCameraResultFinalTargetStep!.data:0x16798",
+      "format": "asset:f32",
+      "name": "ASSET_KarateCameraResultFinalTargetStep"
+    },
+    {
+      "symbol": "KarateCameraResultStep!.data:0x16790",
+      "format": "asset:f32",
+      "name": "ASSET_KarateCameraResultStep"
+    },
+    {
+      "symbol": "KarateHintCameraDistance!.rodata:0x380",
+      "format": "asset:f32",
+      "name": "ASSET_KarateHintCameraDistance"
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "sonicvsshadow_jungle_model_textures_float_value!.rodata:0x1b8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_19_rodata_1B8"
+    },
+    {
+      "symbol": "sonic_shadow_jungle_model_textures_vertex_list!.data:0x16028",
+      "format": "asset:Fields_R_R_u32_u32_A26_R_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_sonic_shadow_jungle_model_textures_vertex_list"
+    },
+    {
+      "symbol": "sonic_shadow_jungle_model_textures_signed_words!.data:0x15dd8",
+      "format": "asset:Sint32:4",
+      "name": "ASSET_sonic_shadow_jungle_model_textures_signed_words"
+    },
+    {
+      "symbol": "sonic_shadow_jungle_model_textures_chunk_model_polygon_list!.data:0x15e40",
+      "format": "asset:Sint16:244",
+      "name": "ASSET_sonic_shadow_jungle_model_textures_chunk_model_polygon_list"
+    }
+  ]
+}

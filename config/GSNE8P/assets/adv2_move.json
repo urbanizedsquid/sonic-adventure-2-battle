@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "chaoMoveRadiansToAngle!.sdata2:0x803aee38",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_chaoMoveRadiansToAngle"
+    },
+    {
+      "symbol": "chaoMoveInvSqrtNewtonThree!.sdata2:0x803aee48",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_chaoMoveInvSqrtNewtonThree"
+    },
+    {
+      "symbol": "adv2_move_double_half!.sdata2:0x803aee40",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_adv2_move_double_half"
+    },
+    {
+      "symbol": "adv2WallContactAxisDotThreshold!.sdata2:0x803aee24",
+      "format": "asset:f32",
+      "name": "ASSET_adv2WallContactAxisDotThreshold"
+    },
+    {
+      "symbol": "chaoMoveWallVelocityReflectionFactor!.sdata2:0x803aee20",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveWallVelocityReflectionFactor"
+    },
+    {
+      "symbol": "adv2_move_float_one!.sdata2:0x803aee0c",
+      "format": "asset:f32",
+      "name": "ASSET_adv2_move_float_one"
+    },
+    {
+      "symbol": "adv2_move_float_zero!.sdata2:0x803aee10",
+      "format": "asset:f32",
+      "name": "ASSET_adv2_move_float_zero"
+    },
+    {
+      "symbol": "chaoMoveRestSpeedThreshold!.sdata2:0x803aee50",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveRestSpeedThreshold"
+    },
+    {
+      "symbol": "chaoMoveDefaultSideBounceAndFriction!.sdata2:0x803aee64",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveDefaultSideBounceAndFriction"
+    },
+    {
+      "symbol": "chaoMoveDefaultFloorBounce!.sdata2:0x803aee68",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveDefaultFloorBounce"
+    },
+    {
+      "symbol": "chaoMoveDefaultSideExtent!.sdata2:0x803aee58",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveDefaultSideExtent"
+    },
+    {
+      "symbol": "chaoMoveDefaultTopAndCenterOffsetY!.sdata2:0x803aee54",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveDefaultTopAndCenterOffsetY"
+    },
+    {
+      "symbol": "chaoMoveDefaultCliffHeight!.sdata2:0x803aee60",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveDefaultCliffHeight"
+    },
+    {
+      "symbol": "chaoMoveDefaultBottomExtent!.sdata2:0x803aee5c",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveDefaultBottomExtent"
+    },
+    {
+      "symbol": "chaoMoveUpperHitPositionSentinel!.sdata2:0x803aee04",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveUpperHitPositionSentinel"
+    },
+    {
+      "symbol": "chaoMoveLowerHitPositionSentinel!.sdata2:0x803aee00",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveLowerHitPositionSentinel"
+    },
+    {
+      "symbol": "chaoMoveNoWaterHeight!.sdata2:0x803aee08",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveNoWaterHeight"
+    },
+    {
+      "symbol": "chaoMoveFloorNormalYThreshold!.sdata2:0x803aee2c",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveFloorNormalYThreshold"
+    },
+    {
+      "symbol": "mov_resolve_floor_contact_float_two!.sdata2:0x803aee30",
+      "format": "asset:f32",
+      "name": "ASSET_mov_resolve_floor_contact_float_two"
+    },
+    {
+      "symbol": "chaoMoveWallDepenetrationFactor!.sdata2:0x803aee18",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveWallDepenetrationFactor"
+    },
+    {
+      "symbol": "chaoMoveMaxOppositeWallPenetration!.sdata2:0x803aee28",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveMaxOppositeWallPenetration"
+    },
+    {
+      "symbol": "chaoMoveFrontWallNormalDotThreshold!.sdata2:0x803aee1c",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveFrontWallNormalDotThreshold"
+    },
+    {
+      "symbol": "chaoMoveWallNormalLowerDotThreshold!.sdata2:0x803aee14",
+      "format": "asset:f32",
+      "name": "ASSET_chaoMoveWallNormalLowerDotThreshold"
+    },
+    {
+      "symbol": "movableWallContactAxes!.rodata:0x80174310",
+      "format": "asset:NJS_VECTOR:4",
+      "name": "ASSET_movableWallContactAxes"
+    }
+  ]
+}

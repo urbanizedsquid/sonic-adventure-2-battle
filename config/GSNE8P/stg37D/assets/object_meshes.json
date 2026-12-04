@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_rouge_object_meshes_model_vertices!.data:0xed0fc",
+      "format": "asset:Fields_R_R_u32_u16_u16_A43_R_A3_f32_A3_f32_E_E_u32_E",
+      "name": "ASSET_cannons_core_rouge_object_meshes_model_vertices"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_object_01!.data:0xeb668",
+      "format": "asset:Fields_R_u32_u32_R_f32_f32_f32_E_R_s32_s32_s32_E_R_f32_f32_f32_E_u32_u32_f32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_object_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_01!.data:0xeb6a0",
+      "format": "asset:Fields_R_R_u32_u32_A7_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_01"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_02!.data:0xeb8fc",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_02"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_03!.data:0xebc00",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_03"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_04!.data:0xebe5c",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_04"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_05!.data:0xec0b8",
+      "format": "asset:Fields_R_R_u32_u32_A12_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_05"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_06!.data:0xec314",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_06"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_07!.data:0xec4c8",
+      "format": "asset:Fields_R_R_u32_u32_A6_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_07"
+    },
+    {
+      "symbol": "cannons_core_sonic_object_meshes_vertices_08!.data:0xec8ac",
+      "format": "asset:Fields_R_R_u32_u32_A26_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_R_u32_u32_A13_R_R_f32_f32_f32_E_R_f32_f32_f32_E_u32_E_E_u32_E",
+      "name": "ASSET_cannons_core_sonic_object_meshes_vertices_08"
+    },
+    {
+      "symbol": "cannons_core_rouge_object_meshes_model_polygons!.data:0xecd8c",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_cannons_core_rouge_object_meshes_model_polygons"
+    }
+  ]
+}

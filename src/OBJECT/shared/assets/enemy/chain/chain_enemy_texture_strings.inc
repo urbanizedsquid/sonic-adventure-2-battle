@@ -1,0 +1,11 @@
+char meteor_herd_chain_enemy_texture_bank_enemy5_texture_name[7] __attribute__((aligned(4))) = "ENEMY5";
+char meteor_herd_chain_enemy_texture_bank_chaos_texture_name[6] __attribute__((aligned(4))) = "chaos";
+char meteor_herd_chain_enemy_texture_bank_chaoseye_texture_name[9] __attribute__((aligned(4))) = "chaoseye";
+char meteor_herd_chain_enemy_texture_bank_p_shadow_texture_name[9] __attribute__((aligned(4))) = "p_shadow";
+char meteor_herd_chain_enemy_texture_bank_wwa_001_texture_name[8] __attribute__((aligned(4))) = "wwA_001";
+char meteor_herd_chain_enemy_texture_bank_wwa_003_texture_name[8] __attribute__((aligned(4))) = "wwA_003";
+char meteor_herd_chain_enemy_texture_bank_wwa_005_texture_name[8] __attribute__((aligned(4))) = "wwA_005";
+char meteor_herd_chain_enemy_texture_bank_wwa_007_texture_name[8] __attribute__((aligned(4))) = "wwA_007";
+char meteor_herd_chain_enemy_texture_bank_wwa_009_texture_name[8] __attribute__((aligned(4))) = "wwA_009";
+char meteor_herd_chain_enemy_texture_bank_wwa_011_texture_name[8] __attribute__((aligned(4))) = "wwA_011";
+char meteor_herd_chain_enemy_texture_bank_wwa_013_texture_name[8] __attribute__((aligned(4))) = "wwA_013";

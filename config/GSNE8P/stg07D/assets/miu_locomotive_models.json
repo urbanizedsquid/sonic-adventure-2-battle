@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "MiTruckCollision!.data:0x290b8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_MiTruckCollision"
+    },
+    {
+      "symbol": "aquatic_mine_miu_locomotive_models_chunk_model_1_vertices!.data:0x28574",
+      "format": "asset:CnkDiffuseStream106",
+      "name": "ASSET_aquatic_mine_miu_locomotive_models_chunk_model_1_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_miu_locomotive_models_chunk_model_1_polygons!.data:0x28250",
+      "format": "asset:Sint16:401",
+      "name": "ASSET_aquatic_mine_miu_locomotive_models_chunk_model_1_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_miu_locomotive_models_chunk_model_2_vertices!.data:0x28cd4",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_aquatic_mine_miu_locomotive_models_chunk_model_2_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_miu_locomotive_models_chunk_model_3_vertices!.data:0x28ea0",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_aquatic_mine_miu_locomotive_models_chunk_model_3_vertices"
+    },
+    {
+      "symbol": "aquatic_mine_miu_locomotive_models_chunk_model_3_polygons!.data:0x28ddc",
+      "format": "asset:Sint16:97",
+      "name": "ASSET_aquatic_mine_miu_locomotive_models_chunk_model_3_polygons"
+    },
+    {
+      "symbol": "aquatic_mine_miu_locomotive_models_chunk_model_2_polygons!.data:0x28c4c",
+      "format": "asset:Sint16:67",
+      "name": "ASSET_aquatic_mine_miu_locomotive_models_chunk_model_2_polygons"
+    }
+  ]
+}

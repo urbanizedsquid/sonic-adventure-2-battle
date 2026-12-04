@@ -1,0 +1,119 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xc3a9c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xc3ac4",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xc3ac8",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xc3acc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xc3ad0",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "family_points_01!.data:0xc3aa0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xc3aac",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xc3ab8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_model_mesh_sets_polygon_indices!.data:0xc3300",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_short_pyramid_2p_f004_motion_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_points!.data:0xc336c",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_short_pyramid_2p_f004_motion_points"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_vectors!.data:0xc3438",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_short_pyramid_2p_f004_motion_vectors"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_float_keys_01!.data:0xc3564",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_short_pyramid_2p_f004_motion_float_keys_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_angle_keys_01!.data:0xc35c4",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_short_pyramid_2p_f004_motion_angle_keys_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_float_keys_02!.data:0xc3604",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_float_keys_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_angle_keys_02!.data:0xc3674",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_angle_keys_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_float_keys_03!.data:0xc36e4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_float_keys_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_angle_keys_03!.data:0xc3754",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_angle_keys_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_float_keys_04!.data:0xc37c4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_float_keys_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_angle_keys_04!.data:0xc3834",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_angle_keys_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_float_keys_05!.data:0xc38a4",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_float_keys_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_angle_keys_05!.data:0xc3914",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_short_pyramid_2p_f004_motion_angle_keys_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_float_keys_06!.data:0xc3a20",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_f004_motion_float_keys_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_f004_motion_float_keys_07!.data:0xc3a40",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_short_pyramid_2p_f004_motion_float_keys_07"
+    }
+  ]
+}

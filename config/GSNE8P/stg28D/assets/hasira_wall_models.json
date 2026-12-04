@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_hasira_wall_models_chunk_model_polygons!.data:0x89728",
+      "format": "asset:Sint16:2096",
+      "name": "ASSET_pyramid_cave_hasira_wall_models_chunk_model_polygons"
+    },
+    {
+      "symbol": "pyramid_cave_hasira_wall_models_chunk_model_vertices!.data:0x8a788",
+      "format": "asset:CnkDiffuseStream352",
+      "name": "ASSET_pyramid_cave_hasira_wall_models_chunk_model_vertices"
+    },
+    {
+      "symbol": "pyramid_cave_hasira_wall_models_ninja_materials!.data:0x8bdac",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_hasira_wall_models_ninja_materials"
+    },
+    {
+      "symbol": "pyramid_cave_hasira_wall_models_object_model_meshes_1_indices!.data:0x8bdc0",
+      "format": "asset:Sint16:20",
+      "name": "ASSET_pyramid_cave_hasira_wall_models_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_hasira_wall_models_object_model_points!.data:0x8be00",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_pyramid_cave_hasira_wall_models_object_model_points"
+    },
+    {
+      "symbol": "pyramid_cave_hasira_wall_models_object_model_normals!.data:0x8be60",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_pyramid_cave_hasira_wall_models_object_model_normals"
+    }
+  ]
+}

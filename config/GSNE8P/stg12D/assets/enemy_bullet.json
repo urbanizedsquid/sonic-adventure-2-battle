@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "expandingProjectileStartPolygonCommands!.data:0x9de40",
+      "format": "asset:Sint16:100",
+      "name": "ASSET_enemy_bullet_polygon_stream"
+    }
+  ]
+}

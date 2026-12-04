@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sofdecDrop5994!.rodata:0x8017a650",
+      "format": "asset:Fields_R_A7_s32_Z4_E",
+      "name": "ASSET_sofdecDrop5994"
+    },
+    {
+      "symbol": "sofdecDrop2997!.rodata:0x8017a634",
+      "format": "asset:int:7",
+      "name": "ASSET_sofdecDrop2997"
+    },
+    {
+      "symbol": "sofdecNominalTimeCodeFrameRates!.rodata:0x8017a610",
+      "format": "asset:int:9",
+      "name": "ASSET_sofdecNominalTimeCodeFrameRates"
+    }
+  ]
+}

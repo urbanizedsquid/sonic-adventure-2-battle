@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "death_chamber_2p_emerald_path_count!.data:0xb8364",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_B8364"
+    },
+    {
+      "symbol": "death_chamber_2p_emerald_pulse_rise_frames!.data:0xb85e0",
+      "format": "asset:s32",
+      "name": "ASSET_lbl_59_data_B85E0"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_unsigned_word!.data:0xb85dc",
+      "format": "asset:u32",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_unsigned_word"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_model_01_polygon_commands!.data:0xb78ec",
+      "format": "asset:Sint16:168",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_model_01_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_vertex_commands_01!.data:0xb7a3c",
+      "format": "asset:CnkNormalStream44",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_vertex_commands_01"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_model_02_polygon_commands!.data:0xb7e80",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_model_02_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_vertex_commands_02!.data:0xb7ec8",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_vertex_commands_02"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_model_03_polygon_commands!.data:0xb800c",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_model_03_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_vertex_commands_03!.data:0xb805c",
+      "format": "asset:CnkDiffuseStream21",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_vertex_commands_03"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_model_04_polygon_commands!.data:0xb81d0",
+      "format": "asset:Sint16:36",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_model_04_polygon_commands"
+    },
+    {
+      "symbol": "death_chamber_2p_sikake_09_models_vertex_commands_04!.data:0xb8218",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_death_chamber_2p_sikake_09_models_vertex_commands_04"
+    }
+  ]
+}

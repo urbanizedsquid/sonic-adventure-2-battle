@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_golem_rumble_duration!.data:0xc37f8",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_golem_rumble_duration"
+    },
+    {
+      "symbol": "egg_golem_golem_rumble_frequency!.data:0xc37f4",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_golem_rumble_frequency"
+    },
+    {
+      "symbol": "egg_golem_golem_rumble_intensity!.data:0xc37f0",
+      "format": "asset:s32",
+      "name": "ASSET_egg_golem_golem_rumble_intensity"
+    }
+  ]
+}

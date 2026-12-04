@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "MadSpaceSceneVectors_01!.rodata:0x6a0",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_MadSpaceSceneVectors_01"
+    },
+    {
+      "symbol": "MadSpaceSceneVectors_02!.rodata:0x6ac",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_MadSpaceSceneVectors_02"
+    }
+  ]
+}

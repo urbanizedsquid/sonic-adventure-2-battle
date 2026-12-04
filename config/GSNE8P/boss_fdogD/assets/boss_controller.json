@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "flyingDogShadowCameraHeight!.data:0x2a8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_84_data_2A8"
+    },
+    {
+      "symbol": "flyingDogShadowProjectionNear!.data:0x2b0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_84_data_2B0"
+    },
+    {
+      "symbol": "flying_dog_begin_flying_dog_shadow_texture_direction_y!.data:0x2ac",
+      "format": "asset:f32",
+      "name": "ASSET_flying_dog_begin_flying_dog_shadow_texture_direction_y"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_collision_shapes!.data:0x0",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:7",
+      "name": "ASSET_flying_dog_boss_controller_collision_shapes"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_fdog_particle_config_records!.rodata:0x280",
+      "format": "asset:Fields_R_s8_Z3_f32_f32_R_f32_f32_f32_E_E",
+      "name": "ASSET_flying_dog_boss_controller_fdog_particle_config_records"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_fdog_port_records!.data:0x238",
+      "format": "asset:Fields_R_s8_s8_E:12",
+      "name": "ASSET_flying_dog_boss_controller_fdog_port_records"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_points_1!.rodata:0x13c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_flying_dog_boss_controller_points_1"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_points_2!.rodata:0x148",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_flying_dog_boss_controller_points_2"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_points_3!.rodata:0x164",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_flying_dog_boss_controller_points_3"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_points_4!.rodata:0x228",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_flying_dog_boss_controller_points_4"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_points_5!.rodata:0x234",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_flying_dog_boss_controller_points_5"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_points_6!.rodata:0x240",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_flying_dog_boss_controller_points_6"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_points_7!.rodata:0x2d0",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_flying_dog_boss_controller_points_7"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_signed_words_1!.data:0x1f0",
+      "format": "asset:s32:9",
+      "name": "ASSET_flying_dog_boss_controller_signed_words_1"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_signed_words_2!.data:0x214",
+      "format": "asset:s32:9",
+      "name": "ASSET_flying_dog_boss_controller_signed_words_2"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_signed_words_3!.data:0x274",
+      "format": "asset:s32",
+      "name": "ASSET_flying_dog_boss_controller_signed_words_3"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_vec_records!.rodata:0x2ec",
+      "format": "asset:Fields_R_f32_f32_f32_E",
+      "name": "ASSET_flying_dog_boss_controller_vec_records"
+    },
+    {
+      "symbol": "flying_dog_boss_controller_vectors!.rodata:0x130",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_flying_dog_boss_controller_vectors"
+    },
+    {
+      "symbol": "flying_dog_boss_flying_dog_exec_text!.data:0x1dc",
+      "format": "asset:u8:18",
+      "name": "ASSET_flying_dog_boss_flying_dog_exec_text"
+    },
+    {
+      "symbol": "flyingDogInvSqrtEstimateWeight!.rodata:0x218",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_flyingDogInvSqrtEstimateWeight"
+    },
+    {
+      "symbol": "flyingDogInvSqrtNewtonBias!.rodata:0x220",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_flyingDogInvSqrtNewtonBias"
+    }
+  ]
+}

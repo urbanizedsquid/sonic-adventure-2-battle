@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "radical_highway_rotating_prop_middle_distance!.rodata:0x11c",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_14_rodata_11C"
+    },
+    {
+      "symbol": "radical_highway_rotating_prop_far_distance!.rodata:0x118",
+      "format": "asset:float:1",
+      "name": "ASSET_lbl_14_rodata_118"
+    },
+    {
+      "symbol": "radical_highway_rotating_collision_prop_parameters!.rodata:0x120",
+      "format": "asset:float:2",
+      "name": "ASSET_radical_highway_rotating_collision_prop_parameters"
+    }
+  ]
+}

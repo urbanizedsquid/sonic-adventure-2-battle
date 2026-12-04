@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_01_polygon_commands!.data:0x5844c",
+      "format": "asset:Sint16:386",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_01_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_01!.data:0x58750",
+      "format": "asset:CnkDiffuseStream51",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_01"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_01_model_polygon_commands!.data:0x58ab8",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_01_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_02!.data:0x58c24",
+      "format": "asset:CnkDiffuseStream16",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_02"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_02_polygon_commands!.data:0x58d94",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_02_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_03!.data:0x58e60",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_03"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_03_polygon_commands!.data:0x58fa4",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_03_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_04!.data:0x59070",
+      "format": "asset:CnkDiffuseStream18",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_04"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_04_polygon_commands!.data:0x591b4",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_04_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_05!.data:0x59280",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_05"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_05_polygon_commands!.data:0x593c8",
+      "format": "asset:Sint16:386",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_05_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_06!.data:0x596cc",
+      "format": "asset:CnkDiffuseStream69",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_06"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_02_model_polygon_commands!.data:0x59b54",
+      "format": "asset:Sint16:182",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_02_model_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_07!.data:0x59cc0",
+      "format": "asset:CnkDiffuseStream20",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_07"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_06_polygon_commands!.data:0x59e70",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_06_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_08!.data:0x59f3c",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_08"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_07_polygon_commands!.data:0x5a100",
+      "format": "asset:Sint16:110",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_07_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_09!.data:0x5a1dc",
+      "format": "asset:CnkDiffuseStream17",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_09"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_model_08_polygon_commands!.data:0x5a310",
+      "format": "asset:Sint16:102",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_model_08_polygon_commands"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_vertex_commands_10!.data:0x5a3dc",
+      "format": "asset:CnkDiffuseStream26",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_vertex_commands_10"
+    },
+    {
+      "symbol": "short_pyramid_2p_egg_box_base_motion_angle_keys!.data:0x5a5a0",
+      "format": "asset:NJS_MKEY_A:74",
+      "name": "ASSET_short_pyramid_2p_egg_box_base_motion_angle_keys"
+    }
+  ]
+}

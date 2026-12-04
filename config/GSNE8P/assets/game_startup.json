@@ -1,0 +1,109 @@
+{
+  "members": [
+    {
+      "symbol": "advertiseName!.rodata:0x80175718",
+      "format": "asset:u8:10",
+      "name": "ASSET_advertiseName"
+    },
+    {
+      "symbol": "emblemGetName!.rodata:0x80175724",
+      "format": "asset:u8:10",
+      "name": "ASSET_emblemGetName"
+    },
+    {
+      "symbol": "gameStartupFirstRun!.sdata:0x803ad54c",
+      "format": "asset:s32",
+      "name": "ASSET_gameStartupFirstRun"
+    },
+    {
+      "symbol": "game_startup_float_half!.sdata2:0x803b04ec",
+      "format": "asset:f32",
+      "name": "ASSET_game_startup_float_half"
+    },
+    {
+      "symbol": "game_startup_float_one!.sdata2:0x803b04fc",
+      "format": "asset:f32",
+      "name": "ASSET_game_startup_float_one"
+    },
+    {
+      "symbol": "game_startup_float_zero!.sdata2:0x803b04f4",
+      "format": "asset:f32",
+      "name": "ASSET_game_startup_float_zero"
+    },
+    {
+      "symbol": "game_startup_gcndefault_str_text!.rodata:0x80175708",
+      "format": "asset:u8:15",
+      "name": "ASSET_game_startup_gcndefault_str_text"
+    },
+    {
+      "symbol": "startupAmbientLightBlue!.sdata2:0x803b04f0",
+      "format": "asset:f32",
+      "name": "ASSET_startupAmbientLightBlue"
+    },
+    {
+      "symbol": "startupLightDirectionY!.sdata2:0x803b04f8",
+      "format": "asset:f32",
+      "name": "ASSET_init_game_hardware_float_minus_one"
+    },
+    {
+      "symbol": "startupFogScalar!.sdata2:0x803b0528",
+      "format": "asset:f32",
+      "name": "ASSET_startupFogScalar"
+    },
+    {
+      "symbol": "startupCameraCollisionPointY!.sdata2:0x803b051c",
+      "format": "asset:f32",
+      "name": "ASSET_startupCameraCollisionPointY"
+    },
+    {
+      "symbol": "startupCameraCollisionPointX!.sdata2:0x803b0518",
+      "format": "asset:f32",
+      "name": "ASSET_startupCameraCollisionPointX"
+    },
+    {
+      "symbol": "startupScreenHeight!.sdata2:0x803b0504",
+      "format": "asset:f32",
+      "name": "ASSET_startupScreenHeight"
+    },
+    {
+      "symbol": "startupScreenWidth!.sdata2:0x803b0500",
+      "format": "asset:f32",
+      "name": "ASSET_startupScreenWidth"
+    },
+    {
+      "symbol": "startupFogTableStart!.sdata2:0x803b0520",
+      "format": "asset:f32",
+      "name": "ASSET_startupFogTableStart"
+    },
+    {
+      "symbol": "startupFogTableEnd!.sdata2:0x803b0524",
+      "format": "asset:f32",
+      "name": "ASSET_startupFogTableEnd"
+    },
+    {
+      "symbol": "startupProjectionNearClip!.sdata2:0x803b0508",
+      "format": "asset:f32",
+      "name": "ASSET_startupProjectionNearClip"
+    },
+    {
+      "symbol": "startupProjectionFarClip!.sdata2:0x803b050c",
+      "format": "asset:f32",
+      "name": "ASSET_startupProjectionFarClip"
+    },
+    {
+      "symbol": "startupNinjaNearClip!.sdata2:0x803b0510",
+      "format": "asset:f32",
+      "name": "ASSET_startupNinjaNearClip"
+    },
+    {
+      "symbol": "startupNinjaFarClip!.sdata2:0x803b0514",
+      "format": "asset:f32",
+      "name": "ASSET_startupNinjaFarClip"
+    },
+    {
+      "symbol": "otherPrintName!.rodata:0x80175730",
+      "format": "asset:u8:11",
+      "name": "ASSET_otherPrintName"
+    }
+  ]
+}

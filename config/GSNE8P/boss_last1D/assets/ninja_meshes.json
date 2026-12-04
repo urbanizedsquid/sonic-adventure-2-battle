@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_ninja_meshes_angle_keys!.data:0xf83ec",
+      "format": "asset:NJS_MKEY_A:3",
+      "name": "ASSET_boss_last1_ninja_meshes_angle_keys"
+    },
+    {
+      "symbol": "boss_last1_ninja_meshes_vector_keys!.data:0xf841c",
+      "format": "asset:NJS_MKEY_F:3",
+      "name": "ASSET_boss_last1_ninja_meshes_vector_keys"
+    }
+  ]
+}

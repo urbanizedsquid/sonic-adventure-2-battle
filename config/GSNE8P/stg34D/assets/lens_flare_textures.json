@@ -1,0 +1,59 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_sonic_ring_seed_drag!.data:0x157fc0",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_157FC0"
+    },
+    {
+      "symbol": "cannons_core_sonic_ring_seed_bounce!.data:0x157fc4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_157FC4"
+    },
+    {
+      "symbol": "cannons_core_sonic_ring_seed_gravity!.data:0x157fc8",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_34_data_157FC8"
+    },
+    {
+      "symbol": "cannons_core_sonic_lens_flare_textures_texture_animation_values!.data:0x157dd4",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:8",
+      "name": "ASSET_cannons_core_sonic_lens_flare_textures_texture_animation_values"
+    },
+    {
+      "symbol": "collisionCylinderInfo!.data:0x1580b8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionCylinderInfo"
+    },
+    {
+      "symbol": "collisionRectangleInfo!.data:0x1580e8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionRectangleInfo"
+    },
+    {
+      "symbol": "collisionSphereInfo!.data:0x158088",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionSphereInfo"
+    },
+    {
+      "symbol": "collisionWallCircleInfo!.data:0x158148",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallCircleInfo"
+    },
+    {
+      "symbol": "collisionWallInfo!.data:0x158118",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E",
+      "name": "ASSET_collisionWallInfo"
+    },
+    {
+      "symbol": "gLensFlareDefinitions!.data:0x157e94",
+      "format": "asset:Fields_R_s32_f32_f32_f32_f32_f32_E:11",
+      "name": "ASSET_gLensFlareDefinitions"
+    },
+    {
+      "symbol": "cannons_core_sonic_ring_seed_color!.data:0x157fb8",
+      "format": "asset:Uint32:2",
+      "name": "ASSET_lbl_34_data_157FB8"
+    }
+  ]
+}

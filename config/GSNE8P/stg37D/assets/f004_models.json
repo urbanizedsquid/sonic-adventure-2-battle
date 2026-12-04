@@ -1,0 +1,219 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xd2d1c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xd2d44",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xd2d48",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xd2d4c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xd2d50",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "cannonscorerouge_trajectory_launcher_models_data!.data:0xd256c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_lbl_37_data_D256C"
+    },
+    {
+      "symbol": "cannons_core_rouge_family_f004_models_model_mesh_sets_polygon_indices!.data:0xd2580",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_cannons_core_rouge_family_f004_models_model_mesh_sets_polygon_indices"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_02_node_01_vector_keys!.data:0xd2ca0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_37_data_D2CA0"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_02_node_02_vector_keys!.data:0xd2cc0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_lbl_37_data_D2CC0"
+    },
+    {
+      "symbol": "family_points_01!.data:0xd2d20",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xd2d2c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xd2d38",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes!.data:0xd1a20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_6"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_2!.data:0xd1c20",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_7"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_materials!.data:0xd19d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_30_data_F63F0"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_materials_2!.data:0xd1bbc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_30_data_F65DC"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_materials!.data:0xd222c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_family_f004_models_ginja_materials_copy_3"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_materials_2!.data:0xd227c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_family_f004_models_ginja_materials_copy_4"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_materials_3!.data:0xd2284",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_family_f004_models_ginja_materials_copy_5"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_points!.data:0xd18e0",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_family_f004_models_points_copy_1"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_points_2!.data:0xd1acc",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_family_f004_models_points_copy_2"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_texture_coordinates!.data:0xd1970",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_family_f004_models_texcoords_copy_1"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_texture_coordinates_2!.data:0xd1b5c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_family_f004_models_texcoords_copy_2"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_vectors!.data:0xd1928",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_30_data_F6348"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_vectors_2!.data:0xd1b14",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_30_data_F6534"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_03_angle_keys!.data:0xd2844",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_lbl_37_data_D2844"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_05_angle_keys!.data:0xd28f4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_37_data_D28F4"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_06_angle_keys!.data:0xd29d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_37_data_D29D4"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_07_angle_keys!.data:0xd2ab4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_37_data_D2AB4"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_08_angle_keys!.data:0xd2b94",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_lbl_37_data_D2B94"
+    },
+    {
+      "symbol": "cannons_core_rouge_vectors!.data:0xd26b8",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_cannons_core_rouge_vectors"
+    },
+    {
+      "symbol": "cannons_core_rouge_points!.data:0xd25ec",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_cannons_core_rouge_points"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_01_vector_keys!.data:0xd27e4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_lbl_37_data_D27E4"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_05_vector_keys!.data:0xd2884",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_37_data_D2884"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_06_vector_keys!.data:0xd2964",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_37_data_D2964"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_07_vector_keys!.data:0xd2a44",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_37_data_D2A44"
+    },
+    {
+      "symbol": "cannons_core_rouge_trajectory_launcher_motion_01_node_08_vector_keys!.data:0xd2b24",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_lbl_37_data_D2B24"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_5!.data:0xd2400",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_10"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_3!.data:0xd22a0",
+      "format": "asset:Uint8:256",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_8"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_4!.data:0xd23a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_9"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_points_3!.data:0xd1ccc",
+      "format": "asset:NJS_POINT3:36",
+      "name": "ASSET_shared_family_f004_models_points_copy_3"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_texture_coordinates_3!.data:0xd202c",
+      "format": "asset:NJS_TEX:112",
+      "name": "ASSET_shared_family_f004_models_texcoords_copy_3"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_vectors!.data:0xd1e7c",
+      "format": "asset:NJS_VECTOR:36",
+      "name": "ASSET_shared_family_f004_models_vectors_copy_3"
+    }
+  ]
+}

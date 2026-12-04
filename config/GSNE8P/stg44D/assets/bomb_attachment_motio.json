@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_bomb_attachment_motion_and_uv_vertices!.data:0xa9738",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_mad_space_bomb_attachment_motion_and_uv_vertices"
+    },
+    {
+      "symbol": "mad_space_attachment_gc_collapse_model_polygons!.data:0xa984c",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_44_data_A984C"
+    },
+    {
+      "symbol": "mad_space_bomb_attachment_motion_and_uv_vertices_02!.data:0xa9a94",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_mad_space_bomb_attachment_motion_and_uv_vertices_02"
+    }
+  ]
+}

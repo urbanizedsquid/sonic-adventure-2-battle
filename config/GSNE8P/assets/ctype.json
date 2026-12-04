@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "__ctype_map!.rodata:0x801763b8",
+      "format": "asset:u8:256",
+      "name": "ASSET___ctype_map"
+    },
+    {
+      "symbol": "__lower_map!.rodata:0x801764b8",
+      "format": "asset:u8:256",
+      "name": "ASSET___lower_map"
+    },
+    {
+      "symbol": "__upper_map!.rodata:0x801765b8",
+      "format": "asset:u8:256",
+      "name": "ASSET___upper_map"
+    }
+  ]
+}

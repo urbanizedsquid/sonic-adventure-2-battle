@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "RunTriggeredAnimationHeightFactor!.data:0x6b168",
+      "format": "asset:f32",
+      "name": "ASSET_RunTriggeredAnimationHeightFactor"
+    },
+    {
+      "symbol": "RunTriggeredAnimationRadiusFactor!.data:0x6b16c",
+      "format": "asset:f32",
+      "name": "ASSET_RunTriggeredAnimationRadiusFactor"
+    },
+    {
+      "symbol": "RunTriggeredAnimationSoundVolume!.data:0x6b170",
+      "format": "asset:s32",
+      "name": "ASSET_RunTriggeredAnimationSoundVolume"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_3!.data:0x698c0",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_stage_vectors_3"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_4!.data:0x6a0c4",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_stage_vectors_4"
+    },
+    {
+      "symbol": "dry_lagoon_stage_vectors_5!.data:0x6a8c8",
+      "format": "asset:NJS_VECTOR:171",
+      "name": "ASSET_dry_lagoon_stage_vectors_5"
+    }
+  ]
+}

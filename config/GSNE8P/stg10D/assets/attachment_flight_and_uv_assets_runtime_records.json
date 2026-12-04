@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_attachment_flight_and_uv_assets_attachment_uv_program_records!.data:0x1a4ae8",
+      "format": "asset:UVProgramStrips18",
+      "name": "ASSET_metal_harbor_attachment_flight_and_uv_assets_attachment_uv_program_records"
+    },
+    {
+      "symbol": "metal_harbor_attachment_flight_and_uv_assets_signed_halfwords!.data:0x1a4d8c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_metal_harbor_attachment_flight_and_uv_assets_signed_halfwords"
+    },
+    {
+      "symbol": "metal_harbor_attachment_flight_and_uv_assets_vertex_commands!.data:0x1a4eb8",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_metal_harbor_attachment_flight_and_uv_assets_vertex_commands"
+    },
+    {
+      "symbol": "metal_harbor_attachment_flight_and_uv_assets_signed_halfwords_bank!.data:0x1a4fcc",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_metal_harbor_attachment_flight_and_uv_assets_signed_halfwords_bank"
+    },
+    {
+      "symbol": "metal_harbor_attachment_flight_and_uv_assets_cnk_normal_stream32_records_bank!.data:0x1a5214",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_metal_harbor_attachment_flight_and_uv_assets_cnk_normal_stream32_records_bank"
+    }
+  ]
+}

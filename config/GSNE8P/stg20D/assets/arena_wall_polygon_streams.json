@@ -1,0 +1,89 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_collision_shapes!.data:0x2e9c4",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_collision_shapes"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_materials_1!.data:0x2eaf0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_materials_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_materials_2!.data:0x2ed2c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_materials_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_meshes_1_1_display_list!.data:0x2e5c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_meshes_1_2_display_list!.data:0x2e5e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_meshes_2_1_display_list!.data:0x2eb40",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_meshes_3_1_display_list!.data:0x2ed80",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_object_2_model_vertex_arrays_2_components!.data:0x2ea80",
+      "format": "asset:Uint32:6",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_object_2_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_points_1!.data:0x2ea38",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_points_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_textures_1!.data:0x2ea98",
+      "format": "asset:NJS_TEX:6",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_textures_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_chunk_model_1_polygon_list!.data:0x2e690",
+      "format": "asset:Sint16:68",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_chunk_model_1_polygon_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_chunk_model_2_polygon_list!.data:0x2e7f0",
+      "format": "asset:Sint16:56",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_chunk_model_2_polygon_list"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_geometry_object_3_model_vertex_arrays_2_components!.data:0x2ec5c",
+      "format": "asset:Uint32:12",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_geometry_object_3_model_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_points_2!.data:0x2ebcc",
+      "format": "asset:NJS_POINT3:12",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_points_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_textures_2!.data:0x2ec8c",
+      "format": "asset:NJS_TEX:24",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_textures_2"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_vertex_list_1!.data:0x2e718",
+      "format": "asset:CnkDiffuseStream10",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_vertex_list_1"
+    },
+    {
+      "symbol": "eggman_tails_arena_wall_polygon_streams_vertex_list_2!.data:0x2e860",
+      "format": "asset:CnkDiffuseStream9",
+      "name": "ASSET_eggman_tails_arena_wall_polygon_streams_vertex_list_2"
+    }
+  ]
+}

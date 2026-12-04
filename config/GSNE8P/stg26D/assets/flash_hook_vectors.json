@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "FlashBurstHookData!.data:0x9af50",
+      "format": "asset:f32:3",
+      "name": "ASSET_FlashBurstHookData"
+    },
+    {
+      "symbol": "FlashHookDataRecord!.data:0x9af5c",
+      "format": "asset:f32:3",
+      "name": "ASSET_FlashHookDataRecord"
+    }
+  ]
+}

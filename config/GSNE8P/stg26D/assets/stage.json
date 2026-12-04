@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eggquater_float_value!.data:0x97c78",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_26_data_97C78"
+    },
+    {
+      "symbol": "egg_quarters_stage_signed_words_3!.data:0x97c70",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_stage_signed_words_3"
+    },
+    {
+      "symbol": "egg_quarters_stage_signed_words_4!.data:0x97c74",
+      "format": "asset:s32",
+      "name": "ASSET_egg_quarters_stage_signed_words_4"
+    },
+    {
+      "symbol": "egg_quarters_stage_sound_table!.rodata:0x2f0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:10",
+      "name": "ASSET_egg_quarters_stage_sound_table"
+    }
+  ]
+}

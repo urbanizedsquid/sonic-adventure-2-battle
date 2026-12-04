@@ -1,0 +1,124 @@
+{
+  "members": [
+    {
+      "symbol": "trajectory_launcher_child_travel_limit_y!.data:0xb4dfc",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_child_travel_limit_y"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_velocity_jitter!.data:0xb4e24",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_velocity_jitter"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_floor_y_offset!.data:0xb4e28",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_floor_y_offset"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_base_size!.data:0xb4e2c",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_base_size"
+    },
+    {
+      "symbol": "trajectory_launcher_drift_particle_size_variation!.data:0xb4e30",
+      "format": "asset:f32",
+      "name": "ASSET_trajectory_launcher_drift_particle_size_variation"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_float_keys_6!.data:0xb4d80",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_eternal_engine_model_resources_float_keys_6"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_float_keys_7!.data:0xb4da0",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_eternal_engine_model_resources_float_keys_7"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_materials!.data:0xb464c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_eternal_engine_model_resources_materials"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_model_meshes_1_indices!.data:0xb4660",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_eternal_engine_model_resources_model_meshes_1_indices"
+    },
+    {
+      "symbol": "family_points_01!.data:0xb4e00",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_01"
+    },
+    {
+      "symbol": "family_points_02!.data:0xb4e0c",
+      "format": "asset:NJS_POINT3",
+      "name": "ASSET_family_points_02"
+    },
+    {
+      "symbol": "family_vectors!.data:0xb4e18",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_family_vectors"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_angle_keys_1!.data:0xb4924",
+      "format": "asset:NJS_MKEY_A:4",
+      "name": "ASSET_eternal_engine_model_resources_angle_keys_1"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_angle_keys_2!.data:0xb49d4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eternal_engine_model_resources_angle_keys_2"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_angle_keys_3!.data:0xb4ab4",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eternal_engine_model_resources_angle_keys_3"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_angle_keys_4!.data:0xb4b94",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eternal_engine_model_resources_angle_keys_4"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_angle_keys_5!.data:0xb4c74",
+      "format": "asset:NJS_MKEY_A:7",
+      "name": "ASSET_eternal_engine_model_resources_angle_keys_5"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_float_keys_1!.data:0xb48c4",
+      "format": "asset:NJS_MKEY_F:6",
+      "name": "ASSET_eternal_engine_model_resources_float_keys_1"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_float_keys_2!.data:0xb4964",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eternal_engine_model_resources_float_keys_2"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_float_keys_3!.data:0xb4a44",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eternal_engine_model_resources_float_keys_3"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_float_keys_4!.data:0xb4b24",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eternal_engine_model_resources_float_keys_4"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_float_keys_5!.data:0xb4c04",
+      "format": "asset:NJS_MKEY_F:7",
+      "name": "ASSET_eternal_engine_model_resources_float_keys_5"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_points!.data:0xb46cc",
+      "format": "asset:NJS_POINT3:17",
+      "name": "ASSET_eternal_engine_model_resources_points"
+    },
+    {
+      "symbol": "eternal_engine_model_resources_vectors!.data:0xb4798",
+      "format": "asset:NJS_VECTOR:17",
+      "name": "ASSET_eternal_engine_model_resources_vectors"
+    }
+  ]
+}

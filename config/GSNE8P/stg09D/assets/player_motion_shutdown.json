@@ -1,0 +1,114 @@
+{
+  "members": [
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_10_rotation_keys!.data:0x483e8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_10_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_11_rotation_keys!.data:0x48408",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_11_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_15_rotation_keys!.data:0x48428",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_15_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_16_rotation_keys!.data:0x48448",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_16_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_17_rotation_keys!.data:0x48468",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_17_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_1_position_keys!.data:0x48248",
+      "format": "asset:NJS_MKEY_F:16",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_1_position_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_1_rotation_keys!.data:0x48348",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_1_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_20_rotation_keys!.data:0x48488",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_20_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_22_rotation_keys!.data:0x48588",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_22_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_23_rotation_keys!.data:0x485a8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_23_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_27_rotation_keys!.data:0x485c8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_27_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_28_rotation_keys!.data:0x486c8",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_28_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_29_position_keys!.data:0x487c8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_29_position_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_29_rotation_keys!.data:0x487e8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_29_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_2_position_keys!.data:0x48368",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_2_position_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_2_rotation_keys!.data:0x48388",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_2_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_30_rotation_keys!.data:0x48808",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_30_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_31_rotation_keys!.data:0x48908",
+      "format": "asset:NJS_MKEY_A:16",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_31_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_32_position_keys!.data:0x48a08",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_32_position_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_32_rotation_keys!.data:0x48a28",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_32_rotation_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_3_position_keys!.data:0x483a8",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_3_position_keys"
+    },
+    {
+      "symbol": "prison_lane_player_motion_shutdown_motion_node_9_rotation_keys!.data:0x483c8",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_prison_lane_player_motion_shutdown_motion_node_9_rotation_keys"
+    }
+  ]
+}

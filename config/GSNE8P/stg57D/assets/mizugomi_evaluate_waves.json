@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "stg57_m_harb2_adx_name!.data:0x132d8",
+      "format": "asset:u8:12",
+      "name": "ASSET_stg57_m_harb2_adx_name"
+    }
+  ]
+}

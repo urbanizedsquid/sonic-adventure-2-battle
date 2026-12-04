@@ -1,0 +1,64 @@
+{
+  "members": [
+    {
+      "symbol": "boss_last1_object_meshes_06_model_polygons!.data:0xf6008",
+      "format": "asset:Sint16:93",
+      "name": "ASSET_boss_last1_object_meshes_06_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_06_vertices!.data:0xf60c4",
+      "format": "asset:CnkNormalStream9",
+      "name": "ASSET_boss_last1_object_meshes_06_vertices"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_01_model_polygons!.data:0xf3dd8",
+      "format": "asset:Sint16:365",
+      "name": "ASSET_boss_last1_object_meshes_01_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_01_vertices!.data:0xf40b4",
+      "format": "asset:CnkNormalStream42",
+      "name": "ASSET_boss_last1_object_meshes_01_vertices"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_02_model_polygons!.data:0xf4500",
+      "format": "asset:Sint16:457",
+      "name": "ASSET_boss_last1_object_meshes_02_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_02_vertices!.data:0xf4894",
+      "format": "asset:CnkNormalStream51",
+      "name": "ASSET_boss_last1_object_meshes_02_vertices"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_03_model_polygons!.data:0xf4db8",
+      "format": "asset:Sint16:217",
+      "name": "ASSET_boss_last1_object_meshes_03_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_03_vertices!.data:0xf4f6c",
+      "format": "asset:CnkNormalStream25",
+      "name": "ASSET_boss_last1_object_meshes_03_vertices"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_04_model_polygons!.data:0xf5220",
+      "format": "asset:Sint16:275",
+      "name": "ASSET_boss_last1_object_meshes_04_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_04_vertices!.data:0xf5448",
+      "format": "asset:CnkNormalStream24",
+      "name": "ASSET_boss_last1_object_meshes_04_vertices"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_05_model_polygons!.data:0xf56e4",
+      "format": "asset:Sint16:535",
+      "name": "ASSET_boss_last1_object_meshes_05_model_polygons"
+    },
+    {
+      "symbol": "boss_last1_object_meshes_05_vertices!.data:0xf5b14",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_boss_last1_object_meshes_05_vertices"
+    }
+  ]
+}

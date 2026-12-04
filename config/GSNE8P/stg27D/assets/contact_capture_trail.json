@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "ComObjDmySeTaskName!.data:0x6bdc8",
+      "format": "asset:u8:12",
+      "name": "ASSET_ComObjDmySeTaskName"
+    }
+  ]
+}

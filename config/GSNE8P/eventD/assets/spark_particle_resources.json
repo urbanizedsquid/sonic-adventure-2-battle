@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "Kiran01TextureName!.data:0x1d58",
+      "format": "asset:u8:8",
+      "name": "ASSET_Kiran01TextureName"
+    },
+    {
+      "symbol": "Kiran02TextureName!.data:0x1d60",
+      "format": "asset:u8:8",
+      "name": "ASSET_Kiran02TextureName"
+    },
+    {
+      "symbol": "Kiran03TextureName!.data:0x1d68",
+      "format": "asset:u8:8",
+      "name": "ASSET_Kiran03TextureName"
+    },
+    {
+      "symbol": "Kiran04TextureName!.data:0x1d70",
+      "format": "asset:u8:8",
+      "name": "ASSET_Kiran04TextureName"
+    }
+  ]
+}

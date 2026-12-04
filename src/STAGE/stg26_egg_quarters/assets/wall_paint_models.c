@@ -1,0 +1,3284 @@
+#include "assets/stg26D/wall_paint_models.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern char egg_quarters_dz_eq_marukage64_label_3[17];
+extern char egg_quarters_dz_eq_wallpaint_cobra256_label_1[25];
+extern NJS_TEXNAME egg_quarters_wall_paint_models_texture_list_1_names[2];
+extern NJS_TEXLIST egg_quarters_wall_paint_models_texture_list_1;
+extern NJS_POINT3 egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_1_components[28];
+extern Uint32 egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_2_components[28];
+extern NJS_TEX egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_3_components[30];
+extern GJS_ARRAY egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_1_1_materials[10];
+extern Uint8 egg_quarters_wall_paint_models_geometry_meshes_1_1_display_list[96];
+extern GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_1[1];
+extern GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_2_1_materials[10];
+extern Uint8 egg_quarters_wall_paint_models_geometry_meshes_2_1_display_list[64];
+extern GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_2[1];
+extern GJS_MODEL egg_quarters_wall_paint_models_geometry_model_1;
+extern char egg_quarters_dz_eq_wallpaint_fish256_label_1[24];
+extern NJS_TEXNAME egg_quarters_wall_paint_models_texture_list_2_names[2];
+extern NJS_TEXLIST egg_quarters_wall_paint_models_texture_list_2;
+extern NJS_POINT3 egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_1_components[28];
+extern Uint32 egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_2_components[28];
+extern NJS_TEX egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_3_components[30];
+extern GJS_ARRAY egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_3_1_materials[10];
+extern Uint8 egg_quarters_wall_paint_models_geometry_meshes_3_1_display_list[96];
+extern GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_3[1];
+extern GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_4_1_materials[10];
+extern Uint8 egg_quarters_wall_paint_models_geometry_meshes_4_1_display_list[64];
+extern GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_4[1];
+extern GJS_MODEL egg_quarters_wall_paint_models_geometry_model_2;
+extern char egg_quarters_dz_eq_wallpaint_scorpion256_label_1[28];
+extern NJS_TEXNAME egg_quarters_wall_paint_models_texture_list_3_names[2];
+extern NJS_TEXLIST egg_quarters_wall_paint_models_texture_list_3;
+extern NJS_POINT3 egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_1_components[28];
+extern Uint32 egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_2_components[28];
+extern NJS_TEX egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_3_components[30];
+extern GJS_ARRAY egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays[4];
+extern GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_5_1_materials[10];
+extern Uint8 egg_quarters_wall_paint_models_geometry_meshes_5_1_display_list[96];
+extern GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_5[1];
+extern GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_6_1_materials[10];
+extern Uint8 egg_quarters_wall_paint_models_geometry_meshes_6_1_display_list[64];
+extern GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_6[1];
+extern GJS_MODEL egg_quarters_wall_paint_models_geometry_model_3;
+
+char egg_quarters_dz_eq_marukage64_label_3[17] __attribute__((aligned(4))) = "dz_eq_marukage64";
+
+char egg_quarters_dz_eq_wallpaint_cobra256_label_1[25] __attribute__((aligned(4))) = "dz_eq_wallpaint_cobra256";
+
+NJS_TEXNAME egg_quarters_wall_paint_models_texture_list_1_names[2] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_texture_list_1_names.inc"
+    { egg_quarters_wall_paint_models_texture_list_1_names_fields_0(egg_quarters_dz_eq_marukage64_label_3) },
+    { egg_quarters_wall_paint_models_texture_list_1_names_fields_1(egg_quarters_dz_eq_wallpaint_cobra256_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_wall_paint_models_texture_list_1 = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_texture_list_1.inc"
+    egg_quarters_wall_paint_models_texture_list_1_fields_0(egg_quarters_wall_paint_models_texture_list_1_names)
+};
+
+NJS_POINT3 egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_1_components[28] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_1_components
+};
+
+Uint32 egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_2_components[28] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_3_components[30] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_3_components
+};
+
+GJS_ARRAY egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays[4] = {
+#include "assets/stg26D/egg/quarters_wall_paint_models_geometry_model_1_vertex_arrays.inc"
+    quarters_wall_paint_models_geometry_model_1_vertex_arrays_fields_0(egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_1_components, egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_2_components, egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_1_1_materials[10] = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_1_1_materials
+};
+
+Uint8 egg_quarters_wall_paint_models_geometry_meshes_1_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_1[1] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_meshes_1.inc"
+    { egg_quarters_wall_paint_models_geometry_meshes_1_fields_0(egg_quarters_wall_paint_models_geometry_meshes_1_1_materials, egg_quarters_wall_paint_models_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_2_1_materials[10] = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_2_1_materials
+};
+
+Uint8 egg_quarters_wall_paint_models_geometry_meshes_2_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_2_1_display_list
+};
+
+GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_2[1] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_meshes_2.inc"
+    { egg_quarters_wall_paint_models_geometry_meshes_2_fields_0(egg_quarters_wall_paint_models_geometry_meshes_2_1_materials, egg_quarters_wall_paint_models_geometry_meshes_2_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_wall_paint_models_geometry_model_1 = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_model_1.inc"
+    egg_quarters_wall_paint_models_geometry_model_1_fields_0(egg_quarters_wall_paint_models_geometry_model_1_vertex_arrays, NULL, egg_quarters_wall_paint_models_geometry_meshes_1, egg_quarters_wall_paint_models_geometry_meshes_2)
+};
+
+char egg_quarters_dz_eq_wallpaint_fish256_label_1[24] __attribute__((aligned(4))) = "dz_eq_wallpaint_fish256";
+
+NJS_TEXNAME egg_quarters_wall_paint_models_texture_list_2_names[2] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_texture_list_2_names.inc"
+    { egg_quarters_wall_paint_models_texture_list_2_names_fields_0(egg_quarters_dz_eq_marukage64_label_3) },
+    { egg_quarters_wall_paint_models_texture_list_2_names_fields_1(egg_quarters_dz_eq_wallpaint_fish256_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_wall_paint_models_texture_list_2 = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_texture_list_2.inc"
+    egg_quarters_wall_paint_models_texture_list_2_fields_0(egg_quarters_wall_paint_models_texture_list_2_names)
+};
+
+NJS_POINT3 egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_1_components[28] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_1_components
+};
+
+Uint32 egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_2_components[28] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_3_components[30] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_3_components
+};
+
+GJS_ARRAY egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays[4] = {
+#include "assets/stg26D/egg/quarters_wall_paint_models_geometry_model_2_vertex_arrays.inc"
+    quarters_wall_paint_models_geometry_model_2_vertex_arrays_fields_0(egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_1_components, egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_2_components, egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_3_1_materials[10] = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_3_1_materials
+};
+
+Uint8 egg_quarters_wall_paint_models_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_3_1_display_list
+};
+
+GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_3[1] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_meshes_3.inc"
+    { egg_quarters_wall_paint_models_geometry_meshes_3_fields_0(egg_quarters_wall_paint_models_geometry_meshes_3_1_materials, egg_quarters_wall_paint_models_geometry_meshes_3_1_display_list) },
+};
+
+GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_4_1_materials[10] = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_4_1_materials
+};
+
+Uint8 egg_quarters_wall_paint_models_geometry_meshes_4_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_4_1_display_list
+};
+
+GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_4[1] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_meshes_4.inc"
+    { egg_quarters_wall_paint_models_geometry_meshes_4_fields_0(egg_quarters_wall_paint_models_geometry_meshes_4_1_materials, egg_quarters_wall_paint_models_geometry_meshes_4_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_wall_paint_models_geometry_model_2 = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_model_2.inc"
+    egg_quarters_wall_paint_models_geometry_model_2_fields_0(egg_quarters_wall_paint_models_geometry_model_2_vertex_arrays, NULL, egg_quarters_wall_paint_models_geometry_meshes_3, egg_quarters_wall_paint_models_geometry_meshes_4)
+};
+
+char egg_quarters_dz_eq_wallpaint_scorpion256_label_1[28] __attribute__((aligned(4))) = "dz_eq_wallpaint_scorpion256";
+
+NJS_TEXNAME egg_quarters_wall_paint_models_texture_list_3_names[2] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_texture_list_3_names.inc"
+    { egg_quarters_wall_paint_models_texture_list_3_names_fields_0(egg_quarters_dz_eq_marukage64_label_3) },
+    { egg_quarters_wall_paint_models_texture_list_3_names_fields_1(egg_quarters_dz_eq_wallpaint_scorpion256_label_1) },
+};
+
+NJS_TEXLIST egg_quarters_wall_paint_models_texture_list_3 = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_texture_list_3.inc"
+    egg_quarters_wall_paint_models_texture_list_3_fields_0(egg_quarters_wall_paint_models_texture_list_3_names)
+};
+
+NJS_POINT3 egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_1_components[28] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_1_components
+};
+
+Uint32 egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_2_components[28] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_3_components[30] = {
+ASSET_egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg26D/egg/quarters_wall_paint_models_geometry_model_3_vertex_arrays.inc"
+    quarters_wall_paint_models_geometry_model_3_vertex_arrays_fields_0(egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_1_components, egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_2_components, egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays_3_components),
+};
+
+GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_5_1_materials[10] = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_5_1_materials
+};
+
+Uint8 egg_quarters_wall_paint_models_geometry_meshes_5_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_5[1] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_meshes_5.inc"
+    { egg_quarters_wall_paint_models_geometry_meshes_5_fields_0(egg_quarters_wall_paint_models_geometry_meshes_5_1_materials, egg_quarters_wall_paint_models_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MATERIAL egg_quarters_wall_paint_models_geometry_meshes_6_1_materials[10] = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_6_1_materials
+};
+
+Uint8 egg_quarters_wall_paint_models_geometry_meshes_6_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_egg_quarters_wall_paint_models_geometry_meshes_6_1_display_list
+};
+
+GJS_MESHSET egg_quarters_wall_paint_models_geometry_meshes_6[1] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_meshes_6.inc"
+    { egg_quarters_wall_paint_models_geometry_meshes_6_fields_0(egg_quarters_wall_paint_models_geometry_meshes_6_1_materials, egg_quarters_wall_paint_models_geometry_meshes_6_1_display_list) },
+};
+
+GJS_MODEL egg_quarters_wall_paint_models_geometry_model_3 = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_geometry_model_3.inc"
+    egg_quarters_wall_paint_models_geometry_model_3_fields_0(egg_quarters_wall_paint_models_geometry_model_3_vertex_arrays, NULL, egg_quarters_wall_paint_models_geometry_meshes_5, egg_quarters_wall_paint_models_geometry_meshes_6)
+};
+
+GJS_MODEL *egg_quarters_wall_paint_models_ginja_model_table[3] = {
+    &egg_quarters_wall_paint_models_geometry_model_1, &egg_quarters_wall_paint_models_geometry_model_2, &egg_quarters_wall_paint_models_geometry_model_3,
+};
+
+NJS_TEXLIST *egg_quarters_wall_paint_models_texture_lists[4] = {
+#include "assets/stg26D/egg_quarters_wall_paint_models_texture_lists.inc"
+    egg_quarters_wall_paint_models_texture_lists_fields_0(&egg_quarters_wall_paint_models_texture_list_1, &egg_quarters_wall_paint_models_texture_list_2, &egg_quarters_wall_paint_models_texture_list_3),
+};
+
+#include "assets/stg26D/collision_shape.inc"
+
+/* Original CCL_Init consumers supply these exact table pointers/counts.
+ * The original callee allocates and copies count*48 bytes. Every descriptor
+ * member is preserved through the SDK CCL_INFO declaration. */
+#include "sa2b_types.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include <stddef.h>
+
+CCL_INFO egg_quarters_collision_shape_collision_shapes[1] = {
+ASSET_egg_quarters_collision_shape_collision_shapes
+};
+
+#include "samt/core.h"
+
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_1[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_2[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_3[10];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_4[14];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_5[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_6[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_7[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_8[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_9[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_10[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_11[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_12[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_13[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_14[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_15[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_16[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_17[10];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_18[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_19[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_20[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_21[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_22[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_23[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_24[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_25[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_26[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_27[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_28[16];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_1_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_1;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_1[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_29[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_30[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_31[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_32[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_33[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_34[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_35[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_36[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_37[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_38[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_39[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_40[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_41[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_42[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_43[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_44[33];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_45[24];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_46[33];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_47[28];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_48[27];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_49[33];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_50[33];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_51[30];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_52[30];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_53[33];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_54[33];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_55[33];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_56[33];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_2_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_2;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_2[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_57[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_58[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_59[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_60[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_61[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_62[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_63[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_64[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_65[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_66[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_67[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_68[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_69[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_70[5];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_71[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_72[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_73[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_74[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_75[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_76[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_77[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_78[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_79[9];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_3_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_3;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_3[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_80[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_81[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_82[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_83[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_84[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_85[6];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_86[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_87[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_88[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_89[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_90[5];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_91[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_92[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_93[5];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_94[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_95[5];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_96[5];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_97[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_98[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_99[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_100[5];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_101[5];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_102[8];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_4_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_4;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_4[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_103[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_104[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_105[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_106[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_107[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_108[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_109[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_110[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_111[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_112[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_113[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_114[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_115[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_116[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_117[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_118[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_119[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_120[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_121[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_122[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_123[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_124[4];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_5_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_5;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_5[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_125[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_126[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_127[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_128[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_129[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_130[12];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_131[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_132[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_133[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_134[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_135[12];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_136[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_137[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_138[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_139[12];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_140[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_141[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_142[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_143[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_144[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_145[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_146[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_147[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_148[16];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_6_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_6;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_6[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_149[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_150[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_151[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_152[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_153[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_154[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_155[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_156[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_157[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_158[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_159[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_160[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_161[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_162[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_163[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_164[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_165[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_166[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_167[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_168[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_169[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_170[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_171[8];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_7_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_7;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_7[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_172[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_173[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_174[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_175[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_176[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_177[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_178[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_179[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_180[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_181[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_182[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_183[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_184[7];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_185[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_186[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_187[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_188[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_189[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_190[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_191[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_192[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_193[8];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_8_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_8;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_8[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_194[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_195[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_196[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_197[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_198[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_199[7];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_200[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_201[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_202[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_203[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_204[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_205[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_206[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_207[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_208[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_209[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_210[6];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_211[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_212[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_213[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_214[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_215[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_216[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_217[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_218[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_219[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_220[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_221[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_222[8];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_9[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_223[8];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_9_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_9;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_10[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_224[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_225[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_226[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_227[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_228[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_229[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_230[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_231[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_232[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_233[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_234[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_235[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_236[3];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_237[3];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_238[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_239[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_240[8];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_11[2];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_12[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_241[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_242[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_243[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_244[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_245[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_246[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_247[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_248[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_249[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_250[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_251[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_252[8];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_13[3];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_253[8];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_10_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_10;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_14[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_254[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_255[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_256[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_257[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_258[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_259[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_260[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_261[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_262[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_263[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_264[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_265[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_266[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_267[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_268[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_269[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_270[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_271[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_272[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_273[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_274[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_275[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_276[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_277[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_278[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_279[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_280[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_281[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_282[4];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_15[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_283[4];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_11_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_11;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_16[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_284[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_285[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_286[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_287[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_288[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_289[15];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_290[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_291[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_292[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_293[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_294[15];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_295[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_296[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_297[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_298[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_299[16];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_300[7];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_301[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_302[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_303[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_304[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_305[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_306[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_307[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_308[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_309[17];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_310[14];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_311[14];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_312[17];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_17[9];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_313[17];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_12_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_12;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_18[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_314[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_315[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_316[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_317[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_318[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_319[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_320[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_321[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_322[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_323[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_324[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_325[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_326[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_327[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_328[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_329[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_330[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_331[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_332[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_333[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_334[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_335[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_336[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_337[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_338[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_339[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_340[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_341[8];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_342[8];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_19[3];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_343[8];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_13_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_13;
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_20[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_344[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_345[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_346[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_347[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_348[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_349[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_350[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_351[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_352[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_353[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_354[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_355[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_356[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_357[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_358[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_359[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_360[3];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_361[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_362[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_363[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_364[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_365[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_366[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_367[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_368[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_369[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_370[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_371[4];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_372[4];
+extern NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_21[2];
+extern NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_373[4];
+extern NJS_MDATA2 egg_quarters_collision_shape_motion_14_tracks[62];
+extern NJS_MOTION egg_quarters_collision_shape_motion_14;
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_1[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_1
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_2[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_2
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_3[10] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_3
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_4[14] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_4
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_5[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_5
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_6[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_6
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_7[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_7
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_8[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_8
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_9[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_9
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_10[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_10
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_11[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_11
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_12[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_12
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_13[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_13
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_14[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_14
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_15[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_15
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_16[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_16
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_17[10] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_17
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_18[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_18
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_19[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_19
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_20[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_20
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_21[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_21
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_22[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_22
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_23[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_23
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_24[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_24
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_25[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_25
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_26[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_26
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_27[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_27
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_28[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_28
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_1_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_1_tracks.inc"
+    { egg_quarters_collision_shape_motion_1_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_2(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_1) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_2) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_3) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_4) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_5) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_6) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_7) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_8) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_9) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_10) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_11) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_12) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_13) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_14) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_15) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_16) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_17) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_18) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_19) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_20) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_21) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_22) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_23) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_24) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_25) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_26) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_27) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_28) },
+    { egg_quarters_collision_shape_motion_1_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_1 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_1.inc"
+    egg_quarters_collision_shape_motion_1_fields_0(egg_quarters_collision_shape_motion_1_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_1[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_1
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_29[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_29
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_30[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_30
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_31[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_31
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_32[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_32
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_33[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_33
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_34[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_34
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_35[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_35
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_36[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_36
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_37[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_37
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_38[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_38
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_39[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_39
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_40[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_40
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_41[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_41
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_42[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_42
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_43[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_43
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_44[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_44
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_45[24] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_45
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_46[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_46
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_47[28] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_47
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_48[27] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_48
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_49[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_49
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_50[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_50
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_51[30] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_51
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_52[30] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_52
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_53[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_53
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_54[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_54
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_55[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_55
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_56[33] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_56
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_2_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_2_tracks.inc"
+    { egg_quarters_collision_shape_motion_2_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_1, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_29) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_30) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_31) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_32) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_33) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_34) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_35) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_36) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_37) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_38) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_39) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_40) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_41) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_42) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_43) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_44) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_45) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_46) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_47) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_48) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_49) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_50) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_51) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_52) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_53) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_54) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_55) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_56) },
+    { egg_quarters_collision_shape_motion_2_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_2 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_2.inc"
+    egg_quarters_collision_shape_motion_2_fields_0(egg_quarters_collision_shape_motion_2_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_2[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_2
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_57[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_57
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_58[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_58
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_59[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_59
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_60[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_60
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_61[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_61
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_62[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_62
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_63[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_63
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_64[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_64
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_65[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_65
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_66[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_66
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_67[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_67
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_68[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_68
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_69[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_69
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_70[5] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_70
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_71[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_71
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_72[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_72
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_73[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_73
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_74[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_74
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_75[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_75
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_76[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_76
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_77[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_77
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_78[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_78
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_79[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_79
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_3_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_3_tracks.inc"
+    { egg_quarters_collision_shape_motion_3_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_2, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_57) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_58) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_59) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_60) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_61) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_62) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_63) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_64) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_65) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_66) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_67) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_68) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_28(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_29(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_31(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_69) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_70) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_71) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_72) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_73) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_74) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_75) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_51(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_53(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_76) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_77) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_78) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_79) },
+    { egg_quarters_collision_shape_motion_3_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_3 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_3.inc"
+    egg_quarters_collision_shape_motion_3_fields_0(egg_quarters_collision_shape_motion_3_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_3[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_3
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_80[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_80
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_81[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_81
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_82[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_82
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_83[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_83
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_84[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_84
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_85[6] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_85
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_86[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_86
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_87[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_87
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_88[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_88
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_89[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_89
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_90[5] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_90
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_91[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_91
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_92[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_92
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_93[5] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_93
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_94[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_94
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_95[5] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_95
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_96[5] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_96
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_97[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_97
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_98[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_98
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_99[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_99
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_100[5] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_100
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_101[5] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_101
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_102[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_102
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_4_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_4_tracks.inc"
+    { egg_quarters_collision_shape_motion_4_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_3, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_80) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_81) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_82) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_83) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_84) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_85) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_86) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_87) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_88) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_89) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_90) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_91) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_28(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_29(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_31(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_92) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_93) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_94) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_95) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_96) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_97) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_98) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_51(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_53(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_99) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_100) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_101) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_102) },
+    { egg_quarters_collision_shape_motion_4_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_4 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_4.inc"
+    egg_quarters_collision_shape_motion_4_fields_0(egg_quarters_collision_shape_motion_4_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_4[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_4
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_103[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_103
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_104[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_104
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_105[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_105
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_106[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_106
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_107[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_107
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_108[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_108
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_109[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_109
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_110[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_110
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_111[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_111
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_112[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_112
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_113[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_113
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_114[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_114
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_115[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_115
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_116[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_116
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_117[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_117
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_118[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_118
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_119[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_119
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_120[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_120
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_121[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_121
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_122[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_122
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_123[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_123
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_124[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_124
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_5_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_5_tracks.inc"
+    { egg_quarters_collision_shape_motion_5_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_4, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_103) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_104) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_105) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_106) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_107) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_14(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_108) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_109) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_110) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_111) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_112) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_113) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_28(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_29(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_31(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_114) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_115) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_116) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_117) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_118) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_119) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_120) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_51(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_53(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_121) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_122) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_123) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_124) },
+    { egg_quarters_collision_shape_motion_5_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_5 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_5.inc"
+    egg_quarters_collision_shape_motion_5_fields_0(egg_quarters_collision_shape_motion_5_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_5[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_5
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_125[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_125
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_126[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_126
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_127[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_127
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_128[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_128
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_129[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_129
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_130[12] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_130
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_131[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_131
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_132[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_132
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_133[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_133
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_134[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_134
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_135[12] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_135
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_136[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_136
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_137[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_137
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_138[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_138
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_139[12] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_139
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_140[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_140
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_141[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_141
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_142[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_142
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_143[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_143
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_144[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_144
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_145[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_145
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_146[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_146
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_147[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_147
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_148[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_148
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_6_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_6_tracks.inc"
+    { egg_quarters_collision_shape_motion_6_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_5, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_125) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_126) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_127) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_128) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_129) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_130) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_131) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_132) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_133) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_134) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_135) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_136) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_28(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_29(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_137) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_138) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_139) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_140) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_141) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_142) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_143) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_144) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_51(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_53(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_145) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_146) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_147) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_148) },
+    { egg_quarters_collision_shape_motion_6_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_6 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_6.inc"
+    egg_quarters_collision_shape_motion_6_fields_0(egg_quarters_collision_shape_motion_6_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_6[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_6
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_149[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_149
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_150[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_150
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_151[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_151
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_152[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_152
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_153[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_153
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_154[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_154
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_155[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_155
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_156[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_156
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_157[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_157
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_158[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_158
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_159[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_159
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_160[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_160
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_161[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_161
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_162[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_162
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_163[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_163
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_164[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_164
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_165[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_165
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_166[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_166
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_167[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_167
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_168[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_168
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_169[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_169
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_170[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_170
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_171[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_171
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_7_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_7_tracks.inc"
+    { egg_quarters_collision_shape_motion_7_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_6, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_149) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_150) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_151) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_152) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_153) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_154) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_155) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_156) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_157) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_158) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_159) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_160) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_28(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_29(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_161) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_162) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_33(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_163) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_164) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_165) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_166) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_167) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_51(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_53(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_168) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_169) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_170) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_171) },
+    { egg_quarters_collision_shape_motion_7_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_7 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_7.inc"
+    egg_quarters_collision_shape_motion_7_fields_0(egg_quarters_collision_shape_motion_7_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_7[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_7
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_172[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_172
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_173[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_173
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_174[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_174
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_175[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_175
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_176[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_176
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_177[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_177
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_178[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_178
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_179[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_179
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_180[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_180
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_181[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_181
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_182[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_182
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_183[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_183
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_184[7] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_184
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_185[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_185
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_186[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_186
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_187[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_187
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_188[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_188
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_189[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_189
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_190[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_190
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_191[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_191
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_192[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_192
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_193[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_193
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_8_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_8_tracks.inc"
+    { egg_quarters_collision_shape_motion_8_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_7, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_172) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_173) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_174) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_175) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_176) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_14(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_177) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_178) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_179) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_180) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_24(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_181) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_28(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_29(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_182) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_183) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_184) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_185) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_186) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_187) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_40(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_188) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_189) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_51(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_53(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_190) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_191) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_192) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_59(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_60(NULL, egg_quarters_transform_motions_fourteen_angle_keys_193) },
+    { egg_quarters_collision_shape_motion_8_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_8 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_8.inc"
+    egg_quarters_collision_shape_motion_8_fields_0(egg_quarters_collision_shape_motion_8_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_8[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_8
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_194[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_194
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_195[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_195
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_196[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_196
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_197[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_197
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_198[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_198
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_199[7] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_199
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_200[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_200
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_201[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_201
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_202[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_202
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_203[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_203
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_204[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_204
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_205[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_205
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_206[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_206
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_207[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_207
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_208[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_208
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_209[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_209
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_210[6] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_210
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_211[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_211
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_212[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_212
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_213[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_213
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_214[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_214
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_215[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_215
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_216[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_216
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_217[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_217
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_218[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_218
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_219[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_219
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_220[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_220
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_221[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_221
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_222[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_222
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_9[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_9
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_223[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_223
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_9_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_9_tracks.inc"
+    { egg_quarters_collision_shape_motion_9_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_8, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_194) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_195) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_196) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_197) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_198) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_199) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_200) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_201) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_202) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_203) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_204) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_205) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_206) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_207) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_208) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_209) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_210) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_211) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_212) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_213) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_40(NULL, egg_quarters_transform_motions_fourteen_angle_keys_214) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_215) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_216) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_217) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_218) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_219) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_220) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_221) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_59(NULL, egg_quarters_transform_motions_fourteen_angle_keys_222) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_60(egg_quarters_transform_motions_fourteen_float_keys_9, egg_quarters_transform_motions_fourteen_angle_keys_223) },
+    { egg_quarters_collision_shape_motion_9_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_9 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_9.inc"
+    egg_quarters_collision_shape_motion_9_fields_0(egg_quarters_collision_shape_motion_9_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_10[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_10
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_224[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_224
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_225[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_225
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_226[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_226
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_227[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_227
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_228[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_228
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_229[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_229
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_230[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_230
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_231[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_231
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_232[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_232
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_233[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_233
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_234[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_234
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_235[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_235
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_236[3] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_236
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_237[3] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_237
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_238[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_238
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_239[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_239
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_240[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_240
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_11[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_11
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_12[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_12
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_241[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_241
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_242[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_242
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_243[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_243
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_244[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_244
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_245[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_245
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_246[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_246
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_247[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_247
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_248[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_248
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_249[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_249
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_250[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_250
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_251[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_251
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_252[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_252
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_13[3] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_13
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_253[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_253
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_10_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_10_tracks.inc"
+    { egg_quarters_collision_shape_motion_10_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_10, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_224) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_225) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_226) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_227) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_228) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_229) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_230) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_231) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_232) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_233) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_234) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_235) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_236) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_237) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_238) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_239) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_240) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_35(egg_quarters_transform_motions_fourteen_float_keys_11, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_36(egg_quarters_transform_motions_fourteen_float_keys_12, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_241) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_242) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_243) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_40(NULL, egg_quarters_transform_motions_fourteen_angle_keys_244) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_245) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_246) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_247) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_248) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_249) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_250) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_251) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_59(NULL, egg_quarters_transform_motions_fourteen_angle_keys_252) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_60(egg_quarters_transform_motions_fourteen_float_keys_13, egg_quarters_transform_motions_fourteen_angle_keys_253) },
+    { egg_quarters_collision_shape_motion_10_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_10 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_10.inc"
+    egg_quarters_collision_shape_motion_10_fields_0(egg_quarters_collision_shape_motion_10_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_14[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_14
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_254[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_254
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_255[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_255
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_256[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_256
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_257[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_257
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_258[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_258
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_259[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_259
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_260[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_260
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_261[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_261
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_262[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_262
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_263[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_263
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_264[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_264
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_265[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_265
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_266[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_266
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_267[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_267
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_268[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_268
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_269[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_269
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_270[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_270
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_271[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_271
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_272[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_272
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_273[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_273
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_274[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_274
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_275[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_275
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_276[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_276
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_277[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_277
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_278[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_278
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_279[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_279
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_280[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_280
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_281[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_281
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_282[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_282
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_15[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_15
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_283[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_283
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_11_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_11_tracks.inc"
+    { egg_quarters_collision_shape_motion_11_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_14, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_254) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_255) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_256) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_257) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_258) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_259) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_260) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_261) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_262) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_263) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_264) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_265) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_266) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_267) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_268) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_269) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_270) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_271) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_272) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_273) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_40(NULL, egg_quarters_transform_motions_fourteen_angle_keys_274) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_275) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_276) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_277) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_278) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_279) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_280) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_281) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_59(NULL, egg_quarters_transform_motions_fourteen_angle_keys_282) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_60(egg_quarters_transform_motions_fourteen_float_keys_15, egg_quarters_transform_motions_fourteen_angle_keys_283) },
+    { egg_quarters_collision_shape_motion_11_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_11 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_11.inc"
+    egg_quarters_collision_shape_motion_11_fields_0(egg_quarters_collision_shape_motion_11_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_16[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_16
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_284[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_284
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_285[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_285
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_286[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_286
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_287[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_287
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_288[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_288
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_289[15] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_289
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_290[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_290
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_291[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_291
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_292[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_292
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_293[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_293
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_294[15] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_294
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_295[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_295
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_296[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_296
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_297[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_297
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_298[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_298
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_299[16] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_299
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_300[7] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_300
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_301[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_301
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_302[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_302
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_303[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_303
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_304[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_304
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_305[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_305
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_306[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_306
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_307[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_307
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_308[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_308
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_309[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_309
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_310[14] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_310
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_311[14] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_311
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_312[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_312
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_17[9] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_17
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_313[17] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_313
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_12_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_12_tracks.inc"
+    { egg_quarters_collision_shape_motion_12_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_16, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_284) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_285) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_286) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_287) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_288) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_289) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_290) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_291) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_292) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_293) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_294) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_295) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_296) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_297) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_298) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_299) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_300) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_301) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_302) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_303) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_40(NULL, egg_quarters_transform_motions_fourteen_angle_keys_304) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_305) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_306) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_307) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_308) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_309) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_310) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_311) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_59(NULL, egg_quarters_transform_motions_fourteen_angle_keys_312) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_60(egg_quarters_transform_motions_fourteen_float_keys_17, egg_quarters_transform_motions_fourteen_angle_keys_313) },
+    { egg_quarters_collision_shape_motion_12_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_12 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_12.inc"
+    egg_quarters_collision_shape_motion_12_fields_0(egg_quarters_collision_shape_motion_12_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_18[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_18
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_314[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_314
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_315[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_315
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_316[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_316
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_317[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_317
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_318[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_318
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_319[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_319
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_320[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_320
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_321[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_321
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_322[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_322
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_323[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_323
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_324[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_324
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_325[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_325
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_326[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_326
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_327[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_327
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_328[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_328
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_329[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_329
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_330[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_330
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_331[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_331
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_332[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_332
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_333[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_333
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_334[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_334
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_335[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_335
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_336[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_336
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_337[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_337
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_338[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_338
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_339[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_339
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_340[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_340
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_341[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_341
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_342[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_342
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_19[3] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_19
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_343[8] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_343
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_13_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_13_tracks.inc"
+    { egg_quarters_collision_shape_motion_13_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_18, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_314) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_315) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_316) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_317) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_318) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_319) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_320) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_321) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_322) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_323) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_324) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_325) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_326) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_327) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_328) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_329) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_330) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_331) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_332) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_333) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_40(NULL, egg_quarters_transform_motions_fourteen_angle_keys_334) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_335) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_336) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_337) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_338) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_339) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_340) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_341) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_59(NULL, egg_quarters_transform_motions_fourteen_angle_keys_342) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_60(egg_quarters_transform_motions_fourteen_float_keys_19, egg_quarters_transform_motions_fourteen_angle_keys_343) },
+    { egg_quarters_collision_shape_motion_13_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_13 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_13.inc"
+    egg_quarters_collision_shape_motion_13_fields_0(egg_quarters_collision_shape_motion_13_tracks)
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_20[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_20
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_344[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_344
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_345[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_345
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_346[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_346
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_347[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_347
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_348[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_348
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_349[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_349
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_350[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_350
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_351[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_351
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_352[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_352
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_353[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_353
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_354[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_354
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_355[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_355
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_356[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_356
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_357[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_357
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_358[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_358
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_359[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_359
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_360[3] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_360
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_361[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_361
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_362[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_362
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_363[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_363
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_364[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_364
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_365[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_365
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_366[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_366
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_367[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_367
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_368[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_368
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_369[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_369
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_370[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_370
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_371[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_371
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_372[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_372
+};
+
+NJS_MKEY_F egg_quarters_transform_motions_fourteen_float_keys_21[2] = {
+ASSET_egg_quarters_transform_motions_fourteen_float_keys_21
+};
+
+NJS_MKEY_A egg_quarters_transform_motions_fourteen_angle_keys_373[4] = {
+ASSET_egg_quarters_transform_motions_fourteen_angle_keys_373
+};
+
+NJS_MDATA2 egg_quarters_collision_shape_motion_14_tracks[62] = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_14_tracks.inc"
+    { egg_quarters_collision_shape_motion_14_tracks_fields_0(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_1(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_2(egg_quarters_transform_motions_fourteen_float_keys_20, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_3(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_4(NULL, egg_quarters_transform_motions_fourteen_angle_keys_344) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_5(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_6(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_7(NULL, egg_quarters_transform_motions_fourteen_angle_keys_345) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_8(NULL, egg_quarters_transform_motions_fourteen_angle_keys_346) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_9(NULL, egg_quarters_transform_motions_fourteen_angle_keys_347) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_10(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_11(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_12(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_13(NULL, egg_quarters_transform_motions_fourteen_angle_keys_348) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_14(NULL, egg_quarters_transform_motions_fourteen_angle_keys_349) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_15(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_16(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_17(NULL, egg_quarters_transform_motions_fourteen_angle_keys_350) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_18(NULL, egg_quarters_transform_motions_fourteen_angle_keys_351) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_19(NULL, egg_quarters_transform_motions_fourteen_angle_keys_352) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_20(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_21(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_22(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_23(NULL, egg_quarters_transform_motions_fourteen_angle_keys_353) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_24(NULL, egg_quarters_transform_motions_fourteen_angle_keys_354) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_25(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_26(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_27(NULL, egg_quarters_transform_motions_fourteen_angle_keys_355) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_28(NULL, egg_quarters_transform_motions_fourteen_angle_keys_356) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_29(NULL, egg_quarters_transform_motions_fourteen_angle_keys_357) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_30(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_31(NULL, egg_quarters_transform_motions_fourteen_angle_keys_358) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_32(NULL, egg_quarters_transform_motions_fourteen_angle_keys_359) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_33(NULL, egg_quarters_transform_motions_fourteen_angle_keys_360) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_34(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_35(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_36(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_37(NULL, egg_quarters_transform_motions_fourteen_angle_keys_361) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_38(NULL, egg_quarters_transform_motions_fourteen_angle_keys_362) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_39(NULL, egg_quarters_transform_motions_fourteen_angle_keys_363) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_40(NULL, egg_quarters_transform_motions_fourteen_angle_keys_364) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_41(NULL, egg_quarters_transform_motions_fourteen_angle_keys_365) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_42(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_43(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_44(NULL, egg_quarters_transform_motions_fourteen_angle_keys_366) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_45(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_46(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_47(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_48(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_49(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_50(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_51(NULL, egg_quarters_transform_motions_fourteen_angle_keys_367) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_52(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_53(NULL, egg_quarters_transform_motions_fourteen_angle_keys_368) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_54(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_55(NULL, NULL) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_56(NULL, egg_quarters_transform_motions_fourteen_angle_keys_369) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_57(NULL, egg_quarters_transform_motions_fourteen_angle_keys_370) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_58(NULL, egg_quarters_transform_motions_fourteen_angle_keys_371) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_59(NULL, egg_quarters_transform_motions_fourteen_angle_keys_372) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_60(egg_quarters_transform_motions_fourteen_float_keys_21, egg_quarters_transform_motions_fourteen_angle_keys_373) },
+    { egg_quarters_collision_shape_motion_14_tracks_fields_61(NULL, NULL) },
+};
+
+NJS_MOTION egg_quarters_collision_shape_motion_14 = {
+#include "assets/stg26D/egg_quarters_collision_shape_motion_14.inc"
+    egg_quarters_collision_shape_motion_14_fields_0(egg_quarters_collision_shape_motion_14_tracks)
+};

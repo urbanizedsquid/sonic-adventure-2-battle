@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "dry_lagoon_linked_models_chunk_model_vertex_list!.data:0x145190",
+      "format": "asset:Fields_R_u32_u16_u16_A14_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_dry_lagoon_linked_models_chunk_model_vertex_list"
+    },
+    {
+      "symbol": "dry_lagoon_stage_resource_cnk_normal_vertex_list42_records_bank!.data:0x145568",
+      "format": "asset:Fields_R_u32_u16_u16_A42_R_R_f32_f32_f32_E_R_f32_f32_f32_E_E_u32_E",
+      "name": "ASSET_dry_lagoon_stage_resource_cnk_normal_vertex_list42_records_bank"
+    },
+    {
+      "symbol": "dry_lagoon_kyoko_models_signed_halfwords!.data:0x14533c",
+      "format": "asset:Sint16:278",
+      "name": "ASSET_dry_lagoon_kyoko_models_signed_halfwords"
+    }
+  ]
+}

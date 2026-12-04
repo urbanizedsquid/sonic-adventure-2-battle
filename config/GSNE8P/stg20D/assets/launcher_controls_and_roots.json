@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "eggman_tails_launcher_controls_and_roots_geometry_materials!.data:0x4da10",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_eggman_tails_launcher_controls_and_roots_geometry_materials"
+    },
+    {
+      "symbol": "eggman_tails_launcher_controls_and_roots_points!.data:0x4d920",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_eggman_tails_launcher_controls_and_roots_points"
+    },
+    {
+      "symbol": "eggman_tails_launcher_controls_and_roots_textures!.data:0x4d9b0",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_eggman_tails_launcher_controls_and_roots_textures"
+    },
+    {
+      "symbol": "eggman_tails_launcher_controls_and_roots_vectors!.data:0x4d968",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_eggman_tails_launcher_controls_and_roots_vectors"
+    }
+  ]
+}

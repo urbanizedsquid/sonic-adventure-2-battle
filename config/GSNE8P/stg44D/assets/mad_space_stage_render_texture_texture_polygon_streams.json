@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "mad_space_scene_polygons_23!.data:0x5edc0",
+      "format": "asset:Sint16:98",
+      "name": "ASSET_mad_space_scene_polygons_23"
+    },
+    {
+      "symbol": "mad_space_scene_vertices_23!.data:0x5ee84",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_mad_space_scene_vertices_23"
+    }
+  ]
+}

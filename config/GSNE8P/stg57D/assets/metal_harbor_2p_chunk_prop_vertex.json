@@ -1,0 +1,34 @@
+{
+  "members": [
+    {
+      "symbol": "metal_harbor_2p_scene_21_vertices!.data:0x186464",
+      "format": "asset:Fields_R_u32_u32_A8_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_metal_harbor_2p_scene_21_vertices"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_22_vertices!.data:0x186584",
+      "format": "asset:Fields_R_u32_u32_A14_R_f32_f32_f32_E_u32_E",
+      "name": "ASSET_metal_harbor_2p_scene_22_vertices"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_21_polygons!.data:0x186410",
+      "format": "asset:Sint16:42",
+      "name": "ASSET_metal_harbor_2p_scene_model_21_polygons"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_22_polygons!.data:0x1864e8",
+      "format": "asset:Sint16:78",
+      "name": "ASSET_metal_harbor_2p_scene_model_22_polygons"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_23_vertices!.data:0x186694",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_metal_harbor_2p_scene_23_vertices"
+    },
+    {
+      "symbol": "metal_harbor_2p_scene_model_23_polygons!.data:0x186650",
+      "format": "asset:Sint16:34",
+      "name": "ASSET_metal_harbor_2p_scene_model_23_polygons"
+    }
+  ]
+}

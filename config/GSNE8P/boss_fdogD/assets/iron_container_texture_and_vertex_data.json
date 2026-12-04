@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_iron_container_texture_and_vertex_data_points!.data:0x1a0e0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_flying_dog_iron_container_texture_and_vertex_data_points"
+    },
+    {
+      "symbol": "flying_dog_iron_container_texture_and_vertex_data_textures!.data:0x1a1a0",
+      "format": "asset:NJS_TEX:20",
+      "name": "ASSET_flying_dog_iron_container_texture_and_vertex_data_textures"
+    },
+    {
+      "symbol": "flying_dog_iron_container_texture_and_vertex_data_vectors!.data:0x1a140",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_flying_dog_iron_container_texture_and_vertex_data_vectors"
+    }
+  ]
+}

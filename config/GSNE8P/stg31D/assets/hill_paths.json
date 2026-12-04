@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "green_hill_hill_paths_path_table!.data:0x7d340",
+      "format": "asset:Fields_R_s16_s16_f32_f32_f32_f32_E:23",
+      "name": "ASSET_green_hill_hill_paths_path_table"
+    },
+    {
+      "symbol": "green_hill_hill_paths_positions_01!.data:0x7d51c",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_green_hill_hill_paths_positions_01"
+    },
+    {
+      "symbol": "green_hill_hill_paths_positions_02!.data:0x7d658",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_green_hill_hill_paths_positions_02"
+    },
+    {
+      "symbol": "green_hill_hill_paths_positions_03!.data:0x7d794",
+      "format": "asset:NJS_POINT3:25",
+      "name": "ASSET_green_hill_hill_paths_positions_03"
+    }
+  ]
+}

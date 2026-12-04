@@ -1,0 +1,10 @@
+#include <event/preview_playback_private.h>
+
+struct Effect;
+
+struct Effect *event_preview_camera_state_effect_values_pointer[2];
+s32 event_preview_camera_state_word_values_2;
+f32 event_preview_camera_state_float_value;
+NJS_CAMERA event_preview_camera_state_njs_camera;
+EventPreviewAssets *event_preview_camera_state_event_preview_assets_pointer;
+s32 event_preview_camera_state_word_values;

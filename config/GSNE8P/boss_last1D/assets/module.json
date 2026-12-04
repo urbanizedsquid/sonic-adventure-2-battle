@@ -1,0 +1,24 @@
+{
+  "members": [
+    {
+      "symbol": "BossLast1ModuleFloatValues_01!.rodata:0x954",
+      "format": "asset:float:1",
+      "name": "ASSET_BossLast1ModuleFloatValues_01"
+    },
+    {
+      "symbol": "BossLast1ModuleFloatValues_02!.rodata:0x958",
+      "format": "asset:float:2",
+      "name": "ASSET_BossLast1ModuleFloatValues_02"
+    },
+    {
+      "symbol": "BossLast1ModuleVectors!.rodata:0x948",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_BossLast1ModuleVectors"
+    },
+    {
+      "symbol": "boss_last1_sound_effect_table_se_tbl_values!.rodata:0x8a0",
+      "format": "asset:Fields_R_s8_s8_s8_s8_s16_s16_E:20",
+      "name": "ASSET_boss_last1_sound_effect_table_se_tbl_values"
+    }
+  ]
+}

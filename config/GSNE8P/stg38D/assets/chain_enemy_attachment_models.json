@@ -1,0 +1,74 @@
+{
+  "members": [
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_5_storage!.data:0xec5dc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_5_storage"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_6_storage!.data:0xec63c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_6_storage"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_7_storage!.data:0xec69c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_7_storage"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_8_storage!.data:0xec6fc",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_8_storage"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_signed_halfwords_4!.data:0xec7c8",
+      "format": "asset:Sint16:440",
+      "name": "ASSET_crazy_gadget_chain_enemy_signed_halfwords_4"
+    },
+    {
+      "symbol": "stg38_chunk_model_trio_cnk_normal_stream43_payload!.data:0xecb38",
+      "format": "asset:CnkNormalStream43",
+      "name": "ASSET_crazy_gadget_chain_enemy_vertex_commands_1"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_signed_halfwords_5!.data:0xecf9c",
+      "format": "asset:Sint16:494",
+      "name": "ASSET_crazy_gadget_chain_enemy_signed_halfwords_5"
+    },
+    {
+      "symbol": "stg38_chunk_model_trio_cnk_normal_stream55_payload!.data:0xed378",
+      "format": "asset:CnkNormalStream55",
+      "name": "ASSET_crazy_gadget_chain_enemy_vertex_commands_2"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_model_trio_model_polygons!.data:0xed8fc",
+      "format": "asset:Sint16:308",
+      "name": "ASSET_crazy_gadget_chain_enemy_chunk_object_28_model_polygon_list"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_model_trio_model_vertices!.data:0xedb64",
+      "format": "asset:CnkNormalStream36",
+      "name": "ASSET_crazy_gadget_chain_enemy_chunk_object_28_model_vertices"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_1_storage!.data:0xec250",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_1_storage"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_2_storage!.data:0xec2b0",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_2_storage"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_3_storage!.data:0xec310",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_3_storage"
+    },
+    {
+      "symbol": "crazy_gadget_chain_enemy_vectors_4_storage!.data:0xec370",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_crazy_gadget_chain_enemy_vectors_4_storage"
+    }
+  ]
+}

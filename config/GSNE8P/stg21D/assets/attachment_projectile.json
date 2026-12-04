@@ -1,0 +1,39 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_attachment_projectile_collision_shapes!.data:0xba130",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_sand_ocean_attachment_projectile_collision_shapes"
+    },
+    {
+      "symbol": "sand_ocean_enemy_chunk_model_trio_polygons_1!.data:0xb93f4",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_sand_ocean_enemy_chunk_model_trio_polygons_1"
+    },
+    {
+      "symbol": "sand_ocean_enemy_chunk_model_trio_vertices_1!.data:0xb9520",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_sand_ocean_enemy_chunk_model_trio_vertices_1"
+    },
+    {
+      "symbol": "sand_ocean_enemy_chunk_model_trio_polygons_2!.data:0xb9634",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_sand_ocean_enemy_chunk_model_trio_polygons_2"
+    },
+    {
+      "symbol": "sand_ocean_enemy_chunk_model_trio_vertices_2!.data:0xb987c",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_sand_ocean_enemy_chunk_model_trio_vertices_2"
+    },
+    {
+      "symbol": "sand_ocean_enemy_chunk_model_trio_polygons_3!.data:0xb9ba0",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_sand_ocean_enemy_chunk_model_trio_polygons_3"
+    },
+    {
+      "symbol": "sand_ocean_enemy_chunk_model_trio_vertices_3!.data:0xb9e6c",
+      "format": "asset:CnkDiffuseStream42",
+      "name": "ASSET_sand_ocean_enemy_chunk_model_trio_vertices_3"
+    }
+  ]
+}

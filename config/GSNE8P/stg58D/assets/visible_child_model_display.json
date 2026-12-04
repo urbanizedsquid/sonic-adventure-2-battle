@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "IronGate2pSceneFloatValues_01!.rodata:0x338",
+      "format": "asset:float:2",
+      "name": "ASSET_IronGate2pSceneFloatValues_01"
+    },
+    {
+      "symbol": "IronGate2pSceneFloatValues_03!.rodata:0x358",
+      "format": "asset:float:2",
+      "name": "ASSET_IronGate2pSceneFloatValues_03"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "members": [
+    {
+      "symbol": "bigFootFlightAndTrackingRadius!.rodata:0x1e4",
+      "format": "asset:f32",
+      "name": "ASSET_lbl_82_rodata_1E4"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "omochao_vectors_01!.data:0xc58a8",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_vectors_01"
+    },
+    {
+      "symbol": "omochao_vectors_02!.data:0xc58b4",
+      "format": "asset:NJS_VECTOR",
+      "name": "ASSET_omochao_vectors_02"
+    }
+  ]
+}

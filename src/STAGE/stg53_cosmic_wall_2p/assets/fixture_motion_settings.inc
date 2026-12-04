@@ -1,0 +1,50 @@
+#include "assets/stg53D/fixture_motion_settings.inc"
+
+#include "samt/core.h"
+
+f32 cosmic_wall_2p_debris_fragment_drag =
+ASSET_lbl_53_data_22ED0
+;
+f32 cosmic_wall_2p_debris_fragment_gravity =
+ASSET_lbl_53_data_22ED4
+;
+s32 cosmic_wall_2p_fixture_motion_settings_signed_word =
+ASSET_cosmic_wall_2p_fixture_motion_settings_signed_word
+;
+f32 cosmicwall_2p_ef_crash3d_float_value =
+ASSET_lbl_53_data_22EDC
+;
+
+s32 cosmicwall_2p_ef_crash3d_word_values[6][3] = {
+ASSET_lbl_53_data_22EE0
+};
+
+#define debrisFragmentEffectTaskName CosmicWall2pCosmicWallBombfireModelEfcrash3dexecName
+#define basic_test_flame01_label stg53_flame01_name
+#define basic_test_flame02_label stg53_flame02_name
+#define basic_test_flame03_label stg53_flame03_name
+#define basic_test_flame04_label stg53_flame04_name
+#define basic_test_flame05_label stg53_flame05_name
+#define basic_test_flame06_label stg53_flame06_name
+#define basic_test_flame07_label stg53_flame07_name
+#define basic_test_flame08_label stg53_flame08_name
+#define basic_test_flame09_label stg53_flame09_name
+#define basic_test_flame10_label stg53_flame10_name
+
+#define boss_last1_crash_fragment_flame_textures_texture_list CosmicWall2pParticleEmitterTextureList_01
+#include "src/OBJECT/shared/assets/effects/explosions/crash_fragment_flame_textures.inc"
+
+#define shared_particle_texture_list_al_particle_gc_descriptor_records FallingParticleStyle
+#define boss_last1_exp01_name stg53_exp01_name
+#define boss_last1_exp02_name stg53_exp02_name
+#define boss_last1_exp03_name stg53_exp03_name
+#define boss_last1_exp04_name stg53_exp04_name
+#define boss_last1_exp05_name stg53_exp05_name
+#define boss_last1_exp06_name stg53_exp06_name
+#define boss_last1_exp07_name stg53_exp07_name
+#define boss_last1_exp08_name stg53_exp08_name
+#define boss_last1_scene_04_texture_names stg53_falling_particle_resources_pointer_table
+#define boss_last1_scene_texture_list_04 CosmicWall2pParticleEmitterTextureList_02
+#define AdvanceFallingParticle FallingParticleUpdate
+#define boss_last1_crash_fragment_flame_textures_texture_list CosmicWall2pParticleEmitterTextureList_01
+#include "src/OBJECT/shared/assets/enemy/boss/boss_last1.inc"

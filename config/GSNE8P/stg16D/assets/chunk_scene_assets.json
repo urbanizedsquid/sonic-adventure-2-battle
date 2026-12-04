@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_chunk_scene_assets_vectors_1!.data:0x81e04",
+      "format": "asset:NJS_VECTOR:256",
+      "name": "ASSET_wild_canyon_chunk_scene_assets_vectors_1"
+    },
+    {
+      "symbol": "wild_canyon_chunk_scene_assets_vectors_2!.data:0x82a04",
+      "format": "asset:NJS_VECTOR:256",
+      "name": "ASSET_wild_canyon_chunk_scene_assets_vectors_2"
+    },
+    {
+      "symbol": "wild_canyon_chunk_scene_assets_vectors_3!.data:0x83604",
+      "format": "asset:NJS_VECTOR:256",
+      "name": "ASSET_wild_canyon_chunk_scene_assets_vectors_3"
+    },
+    {
+      "symbol": "wild_canyon_chunk_scene_assets_vectors_4!.data:0x84204",
+      "format": "asset:NJS_VECTOR:256",
+      "name": "ASSET_wild_canyon_chunk_scene_assets_vectors_4"
+    },
+    {
+      "symbol": "wild_canyon_chunk_scene_assets_vectors_5!.data:0x84e04",
+      "format": "asset:NJS_VECTOR:256",
+      "name": "ASSET_wild_canyon_chunk_scene_assets_vectors_5"
+    }
+  ]
+}

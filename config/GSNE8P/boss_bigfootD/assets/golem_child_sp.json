@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "big_foot_golem_child_spawn_and_effect_settings_angles!.data:0xafe3c",
+      "format": "asset:Angle:9",
+      "name": "ASSET_big_foot_golem_child_spawn_and_effect_settings_angles"
+    },
+    {
+      "symbol": "big_foot_golem_child_spawn_and_effect_settings_vectors!.data:0xafdd0",
+      "format": "asset:NJS_VECTOR:9",
+      "name": "ASSET_big_foot_golem_child_spawn_and_effect_settings_vectors"
+    },
+    {
+      "symbol": "golem_child_points!.data:0xafe74",
+      "format": "asset:NJS_POINT3:3",
+      "name": "ASSET_golem_child_points"
+    }
+  ]
+}

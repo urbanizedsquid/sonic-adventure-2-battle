@@ -1,0 +1,893 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:32
+	.bss        type:bss align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg58D/assets/render_objects.c:
+	.data       start:0x00002D00 end:0x0000820C align:32
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg58D/assets/model_resources.c:
+	.data start:0x00016FE0 end:0x0001E064 align:32
+
+stg58D/assets/skull_motion_collision.c:
+	.data start:0x00065848 end:0x00065910 align:8
+
+stg58D/assets/ginja_geometry.c:
+	.data       start:0x00065920 end:0x00069214 align:32
+
+stg58D/assets/sikake_12_13_16_rotating_pickup_models.c:
+	.data       start:0x00061D20 end:0x00064F00 align:32
+
+stg58D/assets/ginja_prop_models.c:
+	.data start:0x00008220 end:0x000090D4 align:32
+
+
+stg58D/assets/miu_ginja_basic_models.c:
+	.data start:0x000090E0 end:0x0000A110 align:32
+
+stg58D/assets/lift_and_camera_settings.c:
+	.data       start:0x0000A110 end:0x0000A1A4 align:8
+
+
+
+stg58D/assets/miu_chunk_mesh.c:
+	.data start:0x0000B368 end:0x0000C340 align:8
+
+
+stg58D/assets/mecha_models.c:
+	.data start:0x0000C4A0 end:0x0000CE48 align:32
+
+stg58D/assets/miu_chunk_models.c:
+	.data       start:0x0000EBF8 end:0x00012E88 align:8
+
+
+
+
+
+boss_bigfootD/assets/stage_archive_names.c:
+	.data       start:0x00023D88 end:0x00023D95 align:8
+
+stg58D/assets/activation_trail_settings.c:
+	.data start:0x00023D00 end:0x00023D88 align:8
+
+stg58D/assets/ginja_sikake_01_15_models.c:
+	.data       start:0x00023DA0 end:0x00025A80 align:32
+
+
+stg58D/assets/mobile_land_models.c:
+	.data start:0x00025A80 end:0x00026408 align:8
+
+
+stg58D/assets/chao_pipe_models.c:
+	.data       start:0x000278F8 end:0x00028C64 align:8
+
+
+
+
+
+stg58D/assets/sikake_20_21_models.c:
+	.data start:0x00029420 end:0x0002A108 align:32
+
+stg58D/assets/sikake_18_19_models.c:
+	.data       start:0x0002A120 end:0x0002C1A4 align:32
+
+stg58D/assets/patrol_shooter_textures_and_attachments.c:
+	.data       start:0x00080D80 end:0x000844B0 align:8
+
+
+# Ninja model, motion, and resource definitions.
+
+
+
+
+
+
+
+
+
+common/stage_flag_manager.c:
+	.text       start:0x00009298 end:0x00009428
+	.bss        start:0x00000018 end:0x0000001C align:8
+
+common/mecha.c:
+	.text       start:0x000053E4 end:0x0000556C
+
+STAGE/stg58_iron_gate_2p/task_light_lifecycle.c:
+	.text       start:0x0000BC24 end:0x0000BD98
+	.bss        start:0x000002D0 end:0x000002D4 align:8
+
+
+
+STAGE/stg58/stage_sound_emitter.c:
+	.text       start:0x00006FB8 end:0x000070B4
+	.bss        start:0x00000010 end:0x00000014 align:8
+
+STAGE/stg58_irongate_2p/stage_scene_hooks.c:
+	.text        start:0x00011EA0 end:0x00011EA8
+
+
+STAGE/stg58_irongate_2p/breakable_lifecycle.c:
+	.text       start:0x00000000 end:0x000000CC
+	.text       start:0x000000CC end:0x0000026C
+	.rodata     start:0x00000000 end:0x00000014
+
+
+STAGE/stg58_irongate_2p/ferry_platform.c:
+	.text       start:0x0000026C end:0x00000F58
+	.rodata     start:0x00000018 end:0x00000068
+
+STAGE/stg58_iron_gate_2p/cam_target.c:
+	.text       start:0x00000F58 end:0x000010E4
+	.text       start:0x000010E4 end:0x00001554
+	.data       start:0x00002C90 end:0x00002CF0 align:8
+	.rodata     start:0x00000068 end:0x00000090 align:8
+
+
+common/goal_and_fences.c:
+	.text       start:0x00001554 end:0x000019F8
+	.rodata     start:0x00000090 end:0x00000094
+
+STAGE/stg58_irongate_2p/rail_platform.c:
+	.text       start:0x000019F8 end:0x00002C70
+	.rodata     start:0x00000098 end:0x000000E0
+
+
+STAGE/stg58_irongate_2p/fluo.c:
+	.text       start:0x00002C70 end:0x00002F04
+	.text       start:0x00002F04 end:0x000030A0
+	.rodata     start:0x000000E0 end:0x00000110
+
+
+common/lift_platform.c:
+	.text       start:0x000030A0 end:0x00003E40
+	.rodata     start:0x00000110 end:0x00000158
+
+common/gate_camera.c:
+	.text       start:0x00003E40 end:0x00004114
+	.rodata     start:0x00000158 end:0x00000168
+
+
+
+
+
+STAGE/stg58_iron_gate_2p/o_lshelth.c:
+	.text       start:0x00004114 end:0x00004A4C
+	.bss        start:0x00000000 end:0x00000004 align:8
+	.rodata     start:0x00000168 end:0x000001B8
+	.data       start:0x0000A1A8 end:0x0000B368 align:8
+
+STAGE/stg58_iron_gate_2p/o_lsheltv.c:
+	.text       start:0x00004A4C end:0x000053E4
+	.bss        start:0x00000008 end:0x00000010 align:8
+	.rodata     start:0x000001B8 end:0x00000208
+	.data start:0x0000C340 end:0x0000C494 align:8
+
+STAGE/stg58_irongate_2p/stage_controller.c:
+	.text       start:0x0000556C end:0x00006BA8
+	.text       start:0x00006BA8 end:0x00006FB8
+	.rodata     start:0x00000208 end:0x00000280
+	.data       start:0x0000CE60 end:0x0000EBF4 align:32
+
+
+STAGE/stg58_iron_gate_2p/shelth.c:
+	.text       start:0x000070B4 end:0x00008114
+	.rodata     start:0x00000280 end:0x000002E0
+
+STAGE/stg58_iron_gate_2p/sheltv.c:
+	.text       start:0x00008114 end:0x00009298
+	.rodata     start:0x000002E0 end:0x00000338
+
+
+STAGE/stg58_irongate_2p/signa.c:
+	.text       start:0x00009428 end:0x000094C8
+
+
+
+STAGE/stg58_iron_gate_2p/visible_child_model_display.c:
+	.text       start:0x000094C8 end:0x000097B8
+	.text       start:0x000097B8 end:0x00009810
+	.rodata     start:0x00000338 end:0x00000360
+	.data       start:0x00012EA0 end:0x00013E08 align:32
+
+
+
+common/two_sided_breakable.c:
+	.text       start:0x00009810 end:0x0000A230
+	.rodata     start:0x00000360 end:0x000003B4
+	.data       start:0x00013E20 end:0x00016FD4 align:32
+
+STAGE/stg58_irongate_2p/player_motion_shutdown.c:
+	.text       start:0x0000A230 end:0x0000A408
+
+STAGE/stg58_irongate_2p/lazer.c:
+	.text       start:0x0000A408 end:0x0000ACE4
+	.bss        start:0x00000020 end:0x00000030 align:8
+	.rodata     start:0x000003B8 end:0x00000488 align:8
+	.data       start:0x0001F8D8 end:0x00022300 align:8
+
+
+STAGE/stg58_irongate_2p/stage.c:
+	.text       start:0x0000ACE4 end:0x0000BBA0
+	.text        start:0x0000BBA0 end:0x0000BC24
+	.data       start:0x00022300 end:0x00022428 align:8
+	.bss        start:0x00000030 end:0x000002CC align:8
+	.rodata     start:0x00000488 end:0x000004E4
+
+
+STAGE/stg58_irongate_2p/com_obj_dmy_se.c:
+	.text       start:0x0000CE54 end:0x00011D74
+	.rodata     start:0x000004F0 end:0x00000604
+	.data       start:0x00022428 end:0x000228F0 align:8
+
+STAGE/stg58_irongate_2p/region_query.c:
+	.text       start:0x00011D74 end:0x00011EA0
+	.rodata     start:0x00000608 end:0x00000614
+	.bss        start:0x000006E0 end:0x000006E4 align:8
+
+STAGE/stg58_irongate_2p/scaled_effect_model.c:
+	.text       start:0x00011EA8 end:0x00011F70
+	.rodata     start:0x00000618 end:0x00000620
+
+STAGE/stg58_iron_gate_2p/get_impact_normal_axis.c:
+	.bss        start:0x000006F0 end:0x000006F8 align:8
+	.text       start:0x00011F70 end:0x00014424
+	.rodata     start:0x00000620 end:0x00000684
+
+common/falling_particle.c:
+	.text       start:0x00014424 end:0x00014680
+	.rodata     start:0x00000688 end:0x000006B0
+
+common/flash_manager.c:
+	.text       start:0x00014680 end:0x00014DB4
+	.rodata     start:0x000006B0 end:0x000006E8
+
+common/item_icons.c:
+	.text       start:0x00014DB4 end:0x00015828
+	.rodata     start:0x000006E8 end:0x00000730
+
+STAGE/stg58_iron_gate_2p/spark_particle.c:
+	.text       start:0x00015828 end:0x00015B34
+	.rodata     start:0x00000730 end:0x00000758
+	.data start:0x00022DB8 end:0x00022DF0 align:8
+
+STAGE/stg58_irongate_2p/stage_fog.c:
+	.text       start:0x00015B34 end:0x0001631C
+	.rodata     start:0x00000758 end:0x00000780
+	.data start:0x00022DF0 end:0x00022E30 align:8
+	.bss        start:0x000006F8 end:0x00000710 align:8
+
+
+STAGE/stg58_irongate_2p/ring_seed_effect.c:
+	.text       start:0x0001631C end:0x000169C4
+	.rodata     start:0x00000780 end:0x0000079C
+	.data start:0x00022E30 end:0x00022E48 align:8
+	.bss        start:0x00000710 end:0x00000718 align:8
+
+STAGE/stg58_irongate_2p/smoke_particle.c:
+	.text       start:0x000169C4 end:0x000178E8
+	.rodata     start:0x000007A0 end:0x00000808
+	.data       start:0x00022E48 end:0x00022F58
+
+STAGE/stg58_irongate_2p/collision_volume.c:
+	.text       start:0x000178E8 end:0x00017C8C
+	.rodata     start:0x00000808 end:0x00000810
+	.data start:0x00022F58 end:0x00023048 align:8
+
+STAGE/shared/particles/sine_particle.c:
+	.text       start:0x00017C8C end:0x000182F4
+	.rodata     start:0x00000810 end:0x00000844
+	.data start:0x000230F0 end:0x00023160 align:8
+
+STAGE/stg58_iron_gate_2p/drift_particle.c:
+	.text       start:0x000182F4 end:0x00018AC4
+	.rodata     start:0x00000848 end:0x00000884
+	.data start:0x00023248 end:0x000232B8 align:8
+
+STAGE/stg58_iron_gate_2p/snow_particle.c:
+	.text       start:0x00018BD4 end:0x000195EC
+	.rodata     start:0x00000888 end:0x000008C8
+	.data       start:0x00023390 end:0x00023578 align:8
+
+common/randomized_particle.c:
+	.text       start:0x000195EC end:0x00019A10
+	.rodata     start:0x000008C8 end:0x000008F4
+
+STAGE/stg58_irongate_2p/six_point_particle.c:
+	.text       start:0x00019A10 end:0x0001A218
+	.rodata     start:0x000008F8 end:0x0000091C
+	.data       start:0x00023578 end:0x000235B0 align:8
+	.bss        start:0x00000718 end:0x00000724 align:8
+
+OBJECT/ef_tsuchi.c:
+	.text       start:0x0001A218 end:0x0001A3D4
+	.rodata     start:0x00000920 end:0x00000948
+
+OBJECT/wphole.c:
+	.text       start:0x0001A3D4 end:0x0001B414
+	.rodata     start:0x00000948 end:0x00000998
+
+
+
+
+
+STAGE/stg58_iron_gate_2p/launch_player.c:
+	.bss        start:0x00000728 end:0x0000072C align:8
+	.text       start:0x0001B754 end:0x0001C114
+	.rodata     start:0x00000998 end:0x000009D8
+
+common/mobile_land_repeat.c:
+	.text       start:0x0001C114 end:0x0001C598
+	.rodata     start:0x000009D8 end:0x000009F4
+
+STAGE/stg58_irongate_2p/model_animation.c:
+	.text       start:0x0001C598 end:0x0001C698
+
+STAGE/stg58_iron_gate_2p/bubble_effects.c:
+	.text       start:0x0001C698 end:0x0001E32C
+	.rodata     start:0x000009F8 end:0x00000AA8
+	.data       start:0x00023648 end:0x00023CFC align:8
+	.bss        start:0x00000730 end:0x00000734 align:8
+
+STAGE/stg58_iron_gate_2p/bunchin_platform.c:
+	.text       start:0x0001E428 end:0x0001F884
+	.rodata     start:0x00000AA8 end:0x00000AEC
+	.data       start:0x00026560 end:0x000278F8 align:32
+	.bss        start:0x00000738 end:0x0000073C align:8
+
+STAGE/stg58_iron_gate_2p/chao_key.c:
+	.text       start:0x0001F884 end:0x00020344
+	.rodata     start:0x00000AF0 end:0x00000B3C
+	.bss        start:0x00000740 end:0x00000744 align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00020344 end:0x000206F8
+	.rodata     start:0x00000B40 end:0x00000B60
+
+STAGE/stg58_iron_gate_2p/o_chao_container.c:
+	.text       start:0x000206F8 end:0x00020F7C
+	.text       start:0x00020F7C end:0x00021068
+	.bss        start:0x00000748 end:0x0000074C align:8
+	.rodata     start:0x00000B60 end:0x00000BA8
+	.data start:0x00028C80 end:0x00029410 align:32
+
+STAGE/shared/containers/iron_container_with_cache_state.c:
+	.text       start:0x00021068 end:0x00021C80
+	.rodata     start:0x00000BA8 end:0x00000BF0
+	.bss        start:0x00000750 end:0x00000754 align:8
+
+STAGE/shared/containers/wood_container_with_state.c:
+	.text       start:0x00021C80 end:0x00022AC4
+	.rodata     start:0x00000BF0 end:0x00000C44
+	.bss        start:0x00000758 end:0x0000075C align:8
+
+common/ring_placement.c:
+	.text       start:0x00022AC4 end:0x00023414
+	.rodata     start:0x00000C48 end:0x00000C5C
+
+STAGE/stg58_iron_gate_2p/placement_target.c:
+	.text       start:0x00023414 end:0x00023E38
+	.rodata     start:0x00000C60 end:0x00000C80
+	.bss        start:0x00000760 end:0x00000DA8 align:8
+
+
+
+stg58D/assets/bubble_runtime_resources.c:
+	.data start:0x00026408 end:0x00026544 align:8
+
+
+
+STAGE/stg58_irongate_2p/particle_emitter.c:
+	.text       start:0x00023E38 end:0x0002480C
+	.rodata     start:0x00000C80 end:0x00000CB0
+	.data       start:0x0002C1A8 end:0x0002C224
+
+STAGE/stg58_iron_gate_2p/emerald.c:
+	.text       start:0x0002480C end:0x0002761C
+	.rodata     start:0x00000CB0 end:0x00000D08
+	.data       start:0x0002C228 end:0x0002CFD8 align:8
+	.bss        start:0x00000DA8 end:0x00000DAC align:8
+
+
+STAGE/stg58_iron_gate_2p/goal_ring_task.c:
+	.text       start:0x0002761C end:0x00028938
+	.rodata     start:0x00000D08 end:0x00000D60
+	.bss        start:0x00000DB0 end:0x00000DB4 align:8
+
+
+
+common/message_file_cache.c:
+	.text       start:0x00028938 end:0x00028A00
+
+common/hint_box.c:
+	.text       start:0x00028A00 end:0x00029420
+	.rodata     start:0x00000D60 end:0x00000D8C
+
+STAGE/stg58_iron_gate_2p/rotating_platform.c:
+	.text       start:0x00029420 end:0x00029F8C
+	.rodata     start:0x00000D90 end:0x00000DB8
+	.bss        start:0x00000DC0 end:0x00000DC4 align:8
+
+STAGE/stg58_iron_gate_2p/ground_item_controller.c:
+	.text       start:0x00029F8C end:0x0002B134
+	.rodata     start:0x00000DB8 end:0x00000DF0
+	.bss        start:0x00000DC8 end:0x00000DCC align:8
+	.data       start:0x00036200 end:0x0003620B align:8
+
+
+
+
+
+STAGE/stg58_iron_gate_2p/item_monitor.c:
+	.text       start:0x0002B134 end:0x0002BCB0
+	.text       start:0x0002BCB0 end:0x0002BDDC
+	.data       start:0x00036210 end:0x00036CB8 align:8
+	.rodata     start:0x00000DF0 end:0x00000E2C
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x0002BDDC end:0x0002CAAC
+	.data       start:0x00036CB8 end:0x00037610
+	.rodata     start:0x00000E30 end:0x00000E74
+
+
+
+
+STAGE/stg58_iron_gate_2p/o_kdasiba.c:
+	.text       start:0x0002CAAC end:0x0002D460
+	.rodata     start:0x00000E78 end:0x00000EC4
+	.data start:0x00037620 end:0x00037FDC align:32
+
+STAGE/stg58_iron_gate_2p/sum_solid_harmonics.c:
+	.text       start:0x0002D460 end:0x0002DE7C
+	.rodata     start:0x00000EC8 end:0x00000F00
+
+stg58D/conditional_item.c:
+	.text       start:0x0002DE7C end:0x0002E094
+
+OBJECT/o_kddrng.c:
+	.text       start:0x0002E094 end:0x0002F008
+	.rodata     start:0x00000F00 end:0x00000F30
+
+common/conditional_spring.c:
+	.text       start:0x0002F008 end:0x0002F33C
+
+STAGE/stg58_iron_gate_2p/kd_warp_hole.c:
+	.text       start:0x0002F33C end:0x00030558
+	.rodata     start:0x00000F30 end:0x00000F58
+
+common/stage_interaction.c:
+	.text       start:0x00030558 end:0x00030FBC
+	.rodata     start:0x00000F58 end:0x00000F88
+
+STAGE/stg58_iron_gate_2p/upgrade_item.c:
+	.text       start:0x00030FBC end:0x0003310C
+	.rodata     start:0x00000F88 end:0x00000FF8
+	.data       start:0x00038700 end:0x00050178 align:32
+	.bss        start:0x00000DD0 end:0x00000DD8 align:8
+
+STAGE/stg58_iron_gate_2p/omochao_fallback_dialogue.c:
+	.text       start:0x00033B24 end:0x00037F30
+	.rodata     start:0x00000FF8 end:0x000010DC
+	.data       start:0x000501A0 end:0x00055024 align:32
+
+STAGE/stg58_iron_gate_2p/fragment_collapse.c:
+	.text       start:0x00037F30 end:0x000389FC
+	.rodata     start:0x000010E0 end:0x00001128
+	.bss        start:0x00000DE8 end:0x00000DF0 align:8
+	.data       start:0x00055040 end:0x000574E0 align:32
+
+
+
+OBJECT/o_ring.c:
+	.text       start:0x00038A58 end:0x0003AD14
+	.rodata     start:0x00001128 end:0x000011C0
+	.data       start:0x000574E0 end:0x00058D60
+	.bss        start:0x00000DF0 end:0x00000E00
+
+
+common/range_task_idle.c:
+	.text       start:0x0003AD14 end:0x0003AD3C
+
+common/launcher_presets/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0003AD3C end:0x0003C9A0
+	.rodata     start:0x000011C0 end:0x00001258
+	.data       start:0x0005C9E8 end:0x0005CA2C
+
+OBJECT/shared/switch_movable/switch_movable.c:
+	.text       start:0x0003C9A0 end:0x0003E650
+	.rodata     start:0x00001258 end:0x000012E8
+
+stg58D/assets/sikake_model_set.c:
+	.data       start:0x0005CA40 end:0x0005F8A8 align:32
+
+
+STAGE/stg58_iron_gate_2p/savepoint.c:
+	.text       start:0x0003E650 end:0x0003F6E0
+	.rodata     start:0x000012E8 end:0x0000131C
+	.data       start:0x0005F9C0 end:0x00061D1C align:8
+	.bss        start:0x00000E00 end:0x00000E04 align:8
+
+STAGE/shared/rotating_pickup.c:
+	.text       start:0x0003FD44 end:0x000411F0
+	.rodata     start:0x00001320 end:0x00001370
+
+STAGE/stg58_irongate_2p/o_skull.c:
+	.text       start:0x00041210 end:0x000419F0
+	.rodata     start:0x00001370 end:0x000013A8
+
+OBJECT/o_spring.c:
+	.text       start:0x000419F0 end:0x00042B14
+	.rodata     start:0x000013A8 end:0x00001404
+	.bss        start:0x00000E18 end:0x00000E1C
+
+common/phase_dust/phase_particle.c:
+	.text       start:0x00042B14 end:0x000441B0
+	.rodata     start:0x00001408 end:0x00001464
+
+STAGE/stg58_irongate_2p/bouncing_switch_dispatch.c:
+	.text       start:0x00044244 end:0x000442BC
+
+
+STAGE/stg58_irongate_2p/bouncing_switch.c:
+	.text       start:0x000442BC end:0x000459F4
+	.rodata     start:0x00001468 end:0x000014F0
+
+stg58D/assets/ginja_platform_meshes.c:
+	.data       start:0x00069220 end:0x0006AE60 align:32
+
+
+STAGE/stg58_iron_gate_2p/spring_player_platform.c:
+	.text       start:0x000459F4 end:0x00046F3C
+	.rodata     start:0x000014F0 end:0x00001550
+	.data       start:0x0006AE60 end:0x0006AF0C align:8
+	.bss        start:0x00000E20 end:0x00000E24 align:8
+
+common/player_reward_trigger.c:
+	.text       start:0x00046FC4 end:0x000471F0
+	.rodata     start:0x00001550 end:0x00001558
+
+
+common/streak.c:
+	.text       start:0x00047354 end:0x00047908
+	.rodata     start:0x00001560 end:0x00001588
+
+
+STAGE/stg58_iron_gate_2p/enemy_bomb.c:
+	.text       start:0x00047908 end:0x00049384
+	.rodata     start:0x00001588 end:0x0000161C
+	.data start:0x0006B478 end:0x0006C350 align:8
+	.bss        start:0x00000E28 end:0x00000E2C align:8
+
+STAGE/shared/projectiles/attachment_projectile.c:
+	.text       start:0x00049384 end:0x0004A324
+	.rodata     start:0x00001620 end:0x00001678
+	.bss        start:0x00000E30 end:0x00000E34 align:8
+
+
+
+STAGE/shared/shrinking_sprite_with_texture_owner/shrinking_sprite.c:
+	.text       start:0x0004A324 end:0x0004A894
+	.rodata     start:0x00001678 end:0x000016B8
+	.bss        start:0x00000E38 end:0x00000E3C align:8
+
+STAGE/stg58_iron_gate_2p/enemy_bullet.c:
+	.text       start:0x0004A894 end:0x0004B5FC
+	.rodata     start:0x000016B8 end:0x000016FC
+	.bss        start:0x00000E40 end:0x00000E44 align:8
+
+STAGE/stg58/enemy_laser.c:
+	.text       start:0x0004B5FC end:0x0004C16C
+	.rodata     start:0x00001700 end:0x00001738
+	.bss        start:0x00000E48 end:0x00000E4C align:8
+
+
+STAGE/stg58_irongate_2p/fade_sprite.c:
+	.text       start:0x0004C16C end:0x0004C77C
+	.rodata     start:0x00001738 end:0x000017CC
+	.bss        start:0x00000E50 end:0x00002E58 align:8
+
+common/enemy_light/enemy_light_with_texture_task.c:
+	.text       start:0x0004C77C end:0x0004C8D8
+	.bss        start:0x00002E58 end:0x00002E5C align:8
+
+STAGE/stg58_iron_gate_2p/timed_burst_with_spawn.c:
+	.text       start:0x0004C8D8 end:0x0004DD1C
+	.rodata     start:0x000017D0 end:0x0000188C
+	.data       start:0x0006DAC8 end:0x0006FA2B align:8
+	.text       start:0x0004DD1C end:0x0004DE48
+	.bss        start:0x00002E60 end:0x00002E64 align:8
+
+
+
+
+OBJECT/shared/animated_enemy/texture_task/animated_enemy.c:
+	.text       start:0x0004DE48 end:0x0004DE84
+	.text       start:0x0004DE84 end:0x0004EC64
+	.rodata     start:0x00001890 end:0x000018D8
+	.data       start:0x00071918 end:0x00071934
+	.bss        start:0x00002E68 end:0x00002E6C align:8
+
+stg58D/assets/phasing_enemy_models.c:
+	.data       start:0x0006FA30 end:0x00071917 align:8
+
+
+
+
+
+
+
+
+
+
+
+STAGE/stg58_iron_gate_2p/patrol_shooter_task.c:
+	.text       start:0x000532C4 end:0x00055D34
+	.rodata     start:0x00001A48 end:0x00001B20
+	.data       start:0x000844B0 end:0x00090968 align:8
+
+
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_00009688_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_0000BBA0_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_0001B414_text.c; complete allocated sections retained.
+common/stage_message_files_with_dense_tables.c:
+	.text        start:0x0001B414 end:0x0001B754
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_0001C078_text.c; complete allocated sections retained.
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_0001E328_text.c; complete allocated sections retained.
+STAGE/shared/point_in_oriented_box.c:
+	.text       start:0x0001E32C end:0x0001E428
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_000411F0_text.c; complete allocated sections retained.
+common/qfabsf.c:
+	.text        start:0x000411F0 end:0x00041210
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_000441B0_text.c; complete allocated sections retained.
+common/pressure_point_registry.c:
+	.text        start:0x000441B0 end:0x00044244
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_00046F3C_text.c; complete allocated sections retained.
+STAGE/stg58_iron_gate_2p/o_wsmmls.c:
+	.text        start:0x00046F3C end:0x00046FC4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_0004EC64_text.c; complete allocated sections retained.
+STAGE/stg58_iron_gate_2p/kumi_enemy.c:
+	.text       start:0x0004EC64 end:0x000511AC
+	.rodata     start:0x000018D8 end:0x00001974
+	.data       start:0x00071938 end:0x00079D44 align:8
+	.bss        start:0x00002E70 end:0x00002E84 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_000511AC_text.c; complete allocated sections retained.
+STAGE/stg58_iron_gate_2p/textured_ground_enemy.c:
+	.text       start:0x000511AC end:0x00053288
+	.rodata     start:0x00001978 end:0x00001A48
+	.data       start:0x00079D48 end:0x00080D7C align:8
+	.bss        start:0x00002E88 end:0x00002E90 align:8
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_00053288_text.c; complete allocated sections retained.
+common/patrol_shooter_texture_tasks.c:
+	.text        start:0x00053288 end:0x000532C4
+
+# Original unit boundary: src/OBJECT/direct_dtk/stg58D/auto_00_00055D34_text.c; complete allocated sections retained.
+STAGE/stg58_iron_gate_2p/kyoko_actor.c:
+	.text       start:0x00055D34 end:0x00058194
+	.rodata     start:0x00001B20 end:0x00001BE0
+	.data       start:0x00090968 end:0x000943D4 align:8
+	.bss        start:0x00002EC8 end:0x00002ECC align:8
+
+STAGE/stg58/task_light_controller.c:
+	.text        start:0x0000BD98 end:0x0000CE54
+	.rodata      start:0x000004E8 end:0x000004F0
+
+
+STAGE/stg58_irongate_2p/stage_services.c:
+	.data       start:0x00050178 end:0x0005018F align:8
+	.text       start:0x0003310C end:0x00033B24
+
+common/message_cycle.c:
+	.text       start:0x0003F6E0 end:0x0003FD44
+
+# Parent-owned collision lifecycle.
+
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x000389FC end:0x00038A58
+
+STAGE/stg58_irongate_2p/reward_trigger_display_hook.c:
+	.text       start:0x000471F0 end:0x000471F4
+
+common/chunk_prop.c:
+	.text       start:0x000471F4 end:0x00047354
+	.rodata     start:0x00001558 end:0x0000155C
+
+STAGE/stg58/stop_lsd_and_lockon.c:
+	.text       start:0x00018AC4 end:0x00018BD4
+	.data start:0x000232B8 end:0x000232E8 align:8
+
+
+stg58D/assets/ginja_ring_and_sikake_models.c:
+	.data start:0x00035240 end:0x000360D0 align:32
+
+
+stg58D/assets/weapons_bed_ground_monitor_runtime_assets.c:
+	.data start:0x000360D0 end:0x00036200 align:8
+
+
+
+stg58D/assets/bomb_attachment_assets.c:
+	.data start:0x0006C350 end:0x0006D0F8 align:8
+
+
+
+stg58D/assets/miu_scenery_assets.c:
+	.data start:0x00000000 end:0x00001844 align:32
+
+stg58D/assets/miu_additional_scene_resources.c:
+	.data       start:0x00001860 end:0x00002C90 align:32
+
+
+stg58D/assets/miu_scene_land_and_models.c:
+	.data start:0x0001E068 end:0x0001F8D8 align:8
+
+
+
+stg58D/assets/sikake_stage_chunk_model.c:
+	.data start:0x00037FE0 end:0x000386E8 align:8
+
+
+
+
+
+
+stg58D/assets/opacity_chunk_signed_halfwords.c:
+	.data start:0x00064F00 end:0x00065848 align:8
+
+stg58D/assets/chunk_prop_resources.c:
+	.data start:0x0006AF10 end:0x0006B478 align:8
+
+stg58D/assets/attachment_bullet_assets.c:
+	.data start:0x0006D0F8 end:0x0006D4F8 align:8
+
+stg58D/assets/expanding_projectile_resources.c:
+	.data start:0x0006D4F8 end:0x0006DAC8 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+stg58D/assets/effect_task_and_texture_names.c:
+	.data       start:0x000228F0 end:0x00022B20 align:8
+
+
+
+
+stg58D/assets/item_icon_textures.c:
+	.data start:0x00022B20 end:0x00022D60 align:8
+
+stg58D/assets/kiran_textures.c:
+	.data start:0x00022D60 end:0x00022DB8 align:8
+
+
+
+
+
+stg58D/assets/ring_group_textures.c:
+	.data start:0x00023048 end:0x000230F0 align:8
+
+
+
+stg58D/assets/rocket_thrust_textures.c:
+	.data       start:0x00023160 end:0x00023248 align:8
+
+
+
+stg58D/assets/snow_textures.c:
+	.data start:0x000232E8 end:0x00023390 align:8
+
+
+
+
+stg58D/assets/tsuchi_yama_texture.c:
+	.data start:0x000235B0 end:0x00023644 align:8
+
+
+
+
+
+
+stg58D/assets/emerald_scene_names.c:
+	.data       start:0x0002CFD8 end:0x00035234 align:8
+
+
+stg58D/assets/sikake_texture_mesh.c:
+	.data       start:0x00058D60 end:0x0005C9E8 align:32
+
+stg58D/assets/switch_launcher_runtime_records.c:
+	.data start:0x0005F8A8 end:0x0005F9C0 align:8
+
+
+
+
+
+
+
+
+
+stg58D/assets/capture_registry_storage.c:
+	.bss        start:0x000002D8 end:0x000006E0 align:8
+
+
+stg58D/assets/object_fog_state.c:
+	.bss        start:0x000006E8 end:0x000006EC align:8
+
+stg58D/patrol_shooter_state.c:
+	.bss        start:0x00002E90 end:0x00002EC8 align:8
+
+
+
+
+
+
+
+
+
+stg17D/assets/hint_box_message_state.c:
+	.bss        start:0x00000DB8 end:0x00000DBC align:8
+
+
+
+
+stg17D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000DD8 end:0x00000DE8 align:8
+
+
+
+stg19D/assets/hint_message_cycle_state.c:
+	.bss        start:0x00000E08 end:0x00000E18 align:8

@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_aircraft_effect_sprite_animation_records!.rodata:0x1bc8",
+      "format": "asset:Fields_R_u16_u16_u16_u16_u16_u16_u16_u16_u16_u16_E",
+      "name": "ASSET_hot_shot_aircraft_effect_sprite_animation_records"
+    },
+    {
+      "symbol": "hot_shot_set_grobo_close_camera_follow_float_half!.rodata:0x1c00",
+      "format": "asset:f32",
+      "name": "ASSET_hot_shot_set_grobo_close_camera_follow_float_half"
+    }
+  ]
+}

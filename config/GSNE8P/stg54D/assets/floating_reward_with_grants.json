@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "PyramidCave2pNinjaMeshesSignedShortValues!.data:0x14413c",
+      "format": "asset:Sint16:489",
+      "name": "ASSET_PyramidCave2pNinjaMeshesSignedShortValues"
+    },
+    {
+      "symbol": "PyramidCave2pNinjaMeshesVertices!.data:0x144510",
+      "format": "asset:CnkNormalStream49",
+      "name": "ASSET_PyramidCave2pNinjaMeshesVertices"
+    }
+  ]
+}

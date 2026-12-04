@@ -1,0 +1,314 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_sdk_scene_assets_signed_halfwords_1!.data:0x1dcd0",
+      "format": "asset:Sint16:360",
+      "name": "ASSET_flying_dog_sdk_scene_assets_signed_halfwords_1"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_vertex_commands_1!.data:0x1dfa0",
+      "format": "asset:CnkNormalStream137",
+      "name": "ASSET_flying_dog_sdk_scene_assets_vertex_commands_1"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_signed_halfwords_2!.data:0x1ecc0",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_flying_dog_sdk_scene_assets_signed_halfwords_2"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_vertex_commands_2!.data:0x1ed10",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_flying_dog_sdk_scene_assets_vertex_commands_2"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_signed_halfwords_3!.data:0x1ee08",
+      "format": "asset:Sint16:40",
+      "name": "ASSET_flying_dog_sdk_scene_assets_signed_halfwords_3"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_vertex_commands_3!.data:0x1ee58",
+      "format": "asset:CnkNormalStream8",
+      "name": "ASSET_flying_dog_sdk_scene_assets_vertex_commands_3"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_1_model_polygons!.data:0x1efb4",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_1_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_1_model_vertices!.data:0x1f0bc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_1_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_2_model_polygons!.data:0x1f298",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_2_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_2_model_vertices!.data:0x1f398",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_2_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_3_model_polygons!.data:0x1f544",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_3_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_3_model_vertices!.data:0x1f650",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_3_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_4_model_polygons!.data:0x1f7fc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_4_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_4_model_vertices!.data:0x1f8bc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_4_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_5_model_polygons!.data:0x1fa20",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_5_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_5_model_vertices!.data:0x1fb28",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_5_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_6_model_polygons!.data:0x1fd04",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_6_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_6_model_vertices!.data:0x1fd38",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_6_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_7_model_polygons!.data:0x1fdf4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_7_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_7_model_vertices!.data:0x1fe28",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_7_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_8_polygons!.data:0x1fee4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_8_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_8_vertices!.data:0x20194",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_8_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_9_polygons!.data:0x20598",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_9_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_9_vertices!.data:0x2070c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_9_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_float_keys_1!.data:0x20990",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_flying_dog_sdk_scene_assets_float_keys_1"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_1!.data:0x209b0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_1"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_2!.data:0x209d0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_2"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_3!.data:0x20a70",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_3"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_4!.data:0x20b10",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_4"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_5!.data:0x20bb0",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_5"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_6!.data:0x20c50",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_6"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_7!.data:0x20cf0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_7"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_8!.data:0x20d10",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_8"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_9!.data:0x20d30",
+      "format": "asset:NJS_MKEY_A:10",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_9"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_8_model_polygons!.data:0x20eb4",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_8_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_8_model_vertices!.data:0x20fbc",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_8_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_9_model_polygons!.data:0x21198",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_9_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_9_model_vertices!.data:0x21298",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_9_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_10_model_polygons!.data:0x21444",
+      "format": "asset:Sint16:134",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_10_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_10_model_vertices!.data:0x21550",
+      "format": "asset:CnkNormalStream14",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_10_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_11_model_polygons!.data:0x216fc",
+      "format": "asset:Sint16:96",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_11_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_11_model_vertices!.data:0x217bc",
+      "format": "asset:CnkNormalStream11",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_11_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_12_model_polygons!.data:0x21920",
+      "format": "asset:Sint16:132",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_12_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_12_model_vertices!.data:0x21a28",
+      "format": "asset:CnkNormalStream16",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_12_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_13_model_polygons!.data:0x21c04",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_13_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_13_model_vertices!.data:0x21c38",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_13_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_14_model_polygons!.data:0x21cf4",
+      "format": "asset:Sint16:26",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_14_model_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_object_14_model_vertices!.data:0x21d28",
+      "format": "asset:CnkNormalStream4",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_object_14_model_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_17_polygons!.data:0x21de4",
+      "format": "asset:Sint16:344",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_17_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_17_vertices!.data:0x22094",
+      "format": "asset:CnkNormalStream39",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_17_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_18_polygons!.data:0x22498",
+      "format": "asset:Sint16:186",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_18_polygons"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_chunk_model_18_vertices!.data:0x2260c",
+      "format": "asset:CnkNormalStream23",
+      "name": "ASSET_flying_dog_sdk_scene_assets_chunk_model_18_vertices"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_float_keys_2!.data:0x22890",
+      "format": "asset:NJS_MKEY_F:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_float_keys_2"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_10!.data:0x229d0",
+      "format": "asset:NJS_MKEY_A:2",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_10"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_11!.data:0x229f0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_11"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_12!.data:0x22b30",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_12"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_13!.data:0x22c70",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_13"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_14!.data:0x22db0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_14"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_15!.data:0x22ef0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_15"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_16!.data:0x23030",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_16"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_17!.data:0x23170",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_17"
+    },
+    {
+      "symbol": "flying_dog_sdk_scene_assets_angle_keys_18!.data:0x232b0",
+      "format": "asset:NJS_MKEY_A:20",
+      "name": "ASSET_flying_dog_sdk_scene_assets_angle_keys_18"
+    }
+  ]
+}

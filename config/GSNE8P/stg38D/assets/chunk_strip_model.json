@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "cannons_core_knuckles_chunk_strip_model_model_polygon_commands!.data:0x96d94",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_cannons_core_knuckles_chunk_strip_model_model_polygon_commands"
+    },
+    {
+      "symbol": "cannons_core_knuckles_chunk_strip_model_vertex_commands!.data:0x96dfc",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_cannons_core_knuckles_chunk_strip_model_vertex_commands"
+    }
+  ]
+}

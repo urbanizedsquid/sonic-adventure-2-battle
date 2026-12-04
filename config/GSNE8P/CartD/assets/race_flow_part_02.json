@@ -1,0 +1,394 @@
+{
+  "members": [
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_01!.data:0x2ec1c0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_01"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_02!.data:0x2ec200",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_02"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_03!.data:0x2ec240",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_03"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_04!.data:0x2ec280",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_04"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_05!.data:0x2ec2a0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_05"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_06!.data:0x2ec2e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_06"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_07!.data:0x2ec320",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_07"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_08!.data:0x2ec360",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_08"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_09!.data:0x2ec3a0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:4",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_09"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_10!.data:0x2ec420",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_10"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_11!.data:0x2ec440",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:3",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_11"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_12!.data:0x2ec4a0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_12"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_13!.data:0x2ec4c0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_13"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_14!.data:0x2ec4e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_14"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_15!.data:0x2ec500",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_15"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_16!.data:0x2ec520",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_16"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_17!.data:0x2ec540",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_17"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_18!.data:0x2ec580",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_18"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_19!.data:0x2ec5c0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_19"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_20!.data:0x2ec5e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_20"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_21!.data:0x2ec600",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_21"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_22!.data:0x2ec620",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_22"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_23!.data:0x2ec640",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_23"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_24!.data:0x2ec660",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_24"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_25!.data:0x2ec680",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_25"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_26!.data:0x2ec6a0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_26"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_27!.data:0x2ec6e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_27"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_28!.data:0x2ec720",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_28"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_29!.data:0x2ec740",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_29"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_30!.data:0x2ec760",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_30"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_31!.data:0x2ec7a0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_31"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_32!.data:0x2ec7e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_32"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_33!.data:0x2ec800",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_33"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_34!.data:0x2ec820",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_34"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_35!.data:0x2ec860",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_35"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_36!.data:0x2ec8a0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_36"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_37!.data:0x2ec8c0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_37"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_38!.data:0x2ec8e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_38"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_39!.data:0x2ec920",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_39"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_40!.data:0x2ec960",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_40"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_41!.data:0x2ec9a0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_41"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_42!.data:0x2ec9e0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_42"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_43!.data:0x2eca20",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_43"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_44!.data:0x2eca60",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_44"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_45!.data:0x2eca80",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_45"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_46!.data:0x2ecaa0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_46"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_47!.data:0x2ecac0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_47"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_48!.data:0x2ecae0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_48"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_49!.data:0x2ecb00",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_49"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_50!.data:0x2ecb40",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_50"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_51!.data:0x2ecb80",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_51"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_52!.data:0x2ecba0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_52"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_53!.data:0x2ecbc0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_53"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_54!.data:0x2ecbe0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_54"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_55!.data:0x2ecc00",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_55"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_56!.data:0x2ecc20",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_56"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_57!.data:0x2ecc40",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_57"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_58!.data:0x2ecc60",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_58"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_59!.data:0x2ecc80",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_59"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_60!.data:0x2ecca0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_60"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_61!.data:0x2eccc0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_61"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_62!.data:0x2ecce0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_62"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_63!.data:0x2ecd00",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_63"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_64!.data:0x2ecd20",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_64"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_65!.data:0x2ecd40",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_65"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_66!.data:0x2ecd60",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_66"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_67!.data:0x2ecda0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_67"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_68!.data:0x2ecde0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_68"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_69!.data:0x2ece20",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_69"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_70!.data:0x2ece60",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_70"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_71!.data:0x2ecea0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:2",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_71"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_72!.data:0x2ecee0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_72"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_73!.data:0x2ecf00",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_73"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_74!.data:0x2ecf20",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:4",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_74"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_75!.data:0x2ecfa0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_75"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_76!.data:0x2ecfc0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_76"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_77!.data:0x2ecfe0",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_77"
+    },
+    {
+      "symbol": "cart_track_footprints_kart_footprint_values_78!.data:0x2ed000",
+      "format": "asset:Fields_R_A4_R_f32_f32_E_E:1",
+      "name": "ASSET_cart_track_footprints_kart_footprint_values_78"
+    }
+  ]
+}

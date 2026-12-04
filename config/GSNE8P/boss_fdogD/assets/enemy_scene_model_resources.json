@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "flying_dog_enemy_scene_model_resources_vertex_list!.data:0x7f1f4",
+      "format": "asset:CnkNormalStream71",
+      "name": "ASSET_flying_dog_enemy_scene_model_resources_vertex_list"
+    },
+    {
+      "symbol": "flying_dog_ninja_meshes_chunk_object_1_model_polygon_list!.data:0x7edfc",
+      "format": "asset:Sint16:508",
+      "name": "ASSET_flying_dog_ninja_meshes_chunk_object_1_model_polygon_list"
+    }
+  ]
+}

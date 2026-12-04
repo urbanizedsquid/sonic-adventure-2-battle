@@ -1,0 +1,29 @@
+{
+  "members": [
+    {
+      "symbol": "pyramid_cave_mobile_land_template_data_materials!.data:0xaca64",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_pyramid_cave_mobile_land_template_data_materials"
+    },
+    {
+      "symbol": "pyramid_cave_mobile_land_template_data_object_model_meshes_1_indices!.data:0xaca78",
+      "format": "asset:Sint16:60",
+      "name": "ASSET_pyramid_cave_mobile_land_template_data_object_model_meshes_1_indices"
+    },
+    {
+      "symbol": "pyramid_cave_mobile_land_template_data_points!.data:0xacb08",
+      "format": "asset:NJS_POINT3:18",
+      "name": "ASSET_pyramid_cave_mobile_land_template_data_points"
+    },
+    {
+      "symbol": "pyramid_cave_mobile_land_template_data_vectors!.data:0xacbe0",
+      "format": "asset:NJS_VECTOR:18",
+      "name": "ASSET_pyramid_cave_mobile_land_template_data_vectors"
+    },
+    {
+      "symbol": "pyramid_cave_mobile_land_template_data_vertex_list!.data:0xac4a0",
+      "format": "asset:CnkDiffuseStream90",
+      "name": "ASSET_pyramid_cave_mobile_land_template_data_vertex_list"
+    }
+  ]
+}

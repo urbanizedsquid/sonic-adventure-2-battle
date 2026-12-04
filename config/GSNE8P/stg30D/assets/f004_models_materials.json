@@ -1,0 +1,69 @@
+{
+  "members": [
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes!.data:0xf6440",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_6"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_bytes_2!.data:0xf6640",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_family_f004_models_display_list_copy_7"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_materials!.data:0xf63f0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_30_data_F63F0"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_materials_2!.data:0xf65dc",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_lbl_30_data_F65DC"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_materials!.data:0xf6c4c",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_family_f004_models_ginja_materials_copy_3"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_materials_2!.data:0xf6c9c",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_family_f004_models_ginja_materials_copy_4"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_materials_3!.data:0xf6ca4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_family_f004_models_ginja_materials_copy_5"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_points!.data:0xf6300",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_family_f004_models_points_copy_1"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_points_2!.data:0xf64ec",
+      "format": "asset:NJS_POINT3:6",
+      "name": "ASSET_shared_family_f004_models_points_copy_2"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_texture_coordinates!.data:0xf6390",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_family_f004_models_texcoords_copy_1"
+    },
+    {
+      "symbol": "drylagoon_sikake_01_texture_texture_coordinates_2!.data:0xf657c",
+      "format": "asset:NJS_TEX:8",
+      "name": "ASSET_shared_family_f004_models_texcoords_copy_2"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_vectors!.data:0xf6348",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_30_data_F6348"
+    },
+    {
+      "symbol": "final_rush_launcher_with_collision_presets_vectors_2!.data:0xf6534",
+      "format": "asset:NJS_VECTOR:6",
+      "name": "ASSET_lbl_30_data_F6534"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "egg_golem_stage_effect_chunk_model_word_data_1!.data:0xcfe44",
+      "format": "asset:u32",
+      "name": "ASSET_egg_golem_stage_effect_chunk_model_word_data_1"
+    },
+    {
+      "symbol": "egg_golem_stage_effect_chunk_model_word_data_2!.data:0xcfe48",
+      "format": "asset:u32",
+      "name": "ASSET_egg_golem_stage_effect_chunk_model_word_data_2"
+    },
+    {
+      "symbol": "egg_golem_stage_effect_chunk_model_vertex_list!.data:0xcfb20",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_egg_golem_stage_effect_chunk_model_vertex_list"
+    }
+  ]
+}

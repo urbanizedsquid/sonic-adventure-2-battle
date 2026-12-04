@@ -1,0 +1,5744 @@
+char shared_diffuse_chunk_model_texture_lists_1_ecsc_s_cla_texture_name[11] __attribute__((aligned(4))) = "ecsc_s_cla";
+
+char shared_diffuse_chunk_model_texture_lists_1_ecsc_s_clb_texture_name[11] __attribute__((aligned(4))) = "ecsc_s_clb";
+
+char shared_diffuse_chunk_model_texture_lists_1_ecsc_s_clc_texture_name[11] __attribute__((aligned(4))) = "ecsc_s_clc";
+
+NJS_TEXNAME shared_diffuse_chunk_model_texture_lists_1_texture_names[3] = {
+#include "assets/stg10D/shared_diffuse_chunk_model_texture_names_copy_1.inc"
+    { shared_diffuse_chunk_model_texture_names_copy_1_fields_0(shared_diffuse_chunk_model_texture_lists_1_ecsc_s_cla_texture_name) },
+    { shared_diffuse_chunk_model_texture_names_copy_1_fields_1(shared_diffuse_chunk_model_texture_lists_1_ecsc_s_clb_texture_name) },
+    { shared_diffuse_chunk_model_texture_names_copy_1_fields_2(shared_diffuse_chunk_model_texture_lists_1_ecsc_s_clc_texture_name) },
+};
+
+NJS_TEXLIST cloud_particle_billboard_texture_list = {
+#include "assets/stg10D/shared_diffuse_chunk_model_texture_lists_copy_1.inc"
+    shared_diffuse_chunk_model_texture_lists_copy_1_fields_0(shared_diffuse_chunk_model_texture_lists_1_texture_names)
+};
+
+char shared_diffuse_chunk_model_texture_lists_2_pr128_31_texture_name[9] __attribute__((aligned(4))) = "pr128_31";
+
+NJS_TEXNAME shared_diffuse_chunk_model_texture_lists_2_texture_names[1] = {
+#include "assets/stg10D/shared_diffuse_chunk_model_texture_names_copy_2.inc"
+    { shared_diffuse_chunk_model_texture_names_copy_2_fields_0(shared_diffuse_chunk_model_texture_lists_2_pr128_31_texture_name) },
+};
+
+NJS_TEXLIST cloud_sheet_texture_list = {
+#include "assets/stg10D/shared_diffuse_chunk_model_texture_lists_copy_2.inc"
+    shared_diffuse_chunk_model_texture_lists_copy_2_fields_0(shared_diffuse_chunk_model_texture_lists_2_texture_names)
+};
+
+Sint16 shared_diffuse_chunk_model_signed_halfwords[678] = {
+ASSET_shared_diffuse_chunk_model_signed_halfwords
+};
+
+CnkDiffuseStream121 shared_diffuse_chunk_model_cnk_diffuse_stream121_records = {
+ASSET_shared_diffuse_chunk_model_cnk_diffuse_stream121_records
+};
+
+NJS_CNK_MODEL metalharbor_diffuse_chunk_model = {
+#include "assets/stg10D/shared_diffuse_chunk_model_chunk_models_copy.inc"
+    shared_diffuse_chunk_model_chunk_models_copy_fields_0((Sint32*)&shared_diffuse_chunk_model_cnk_diffuse_stream121_records, shared_diffuse_chunk_model_signed_halfwords)
+};
+
+#include "assets/stg10D/early_stage_mesh.inc"
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njdraw.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "samt/sonic/land.h"
+#include <stddef.h>
+/* PC SDK calling-convention decoration is empty for the original GC EABI. */
+#ifndef __cdecl
+#define __cdecl
+#endif
+/* Binding fields0 and8 have unknown historical roles; these are real globally addressed resource records, not padding. */
+
+/* Original GC basic mesh records are24 bytes; the later SDK extension pointer is absent. */
+
+typedef char CheckSize_CnkDiffuseVertex[(sizeof(CnkDiffuseVertex)==16)?1:-1];
+typedef char CheckSize_CnkDiffuseStream121[(sizeof(CnkDiffuseStream121)==1948)?1:-1];
+
+typedef struct {
+    Sint16 plistoff;
+    Sint16 adduvnum;
+    NJS_TEX adduvs[22];
+} UVStrip22;
+typedef char UVStrip22Layout[(
+    sizeof(UVStrip22) == 92 &&
+    offsetof(UVStrip22, plistoff) == 0 &&
+    offsetof(UVStrip22, adduvnum) == 2 &&
+    offsetof(UVStrip22, adduvs) == 4
+) ? 1 : -1];
+typedef struct {
+    Sint16 stripnum;
+    Sint16 stride;
+    UVStrip22 strip0;
+    UVStrip22 strip1;
+    UVStrip22 strip2;
+    UVStrip22 strip3;
+    UVStrip22 strip4;
+    UVStrip22 strip5;
+    UVStrip22 strip6;
+    UVStrip22 strip7;
+    UVStrip22 strip8;
+    UVStrip22 strip9;
+} UVProgramStrips22x10;
+typedef char UVProgramStrips22x10Layout[(
+    sizeof(UVProgramStrips22x10) == 924 &&
+    offsetof(UVProgramStrips22x10, stripnum) == 0 &&
+    offsetof(UVProgramStrips22x10, stride) == 2 &&
+    offsetof(UVProgramStrips22x10, strip0) == 4 &&
+    offsetof(UVProgramStrips22x10, strip1) == 96 &&
+    offsetof(UVProgramStrips22x10, strip2) == 188 &&
+    offsetof(UVProgramStrips22x10, strip3) == 280 &&
+    offsetof(UVProgramStrips22x10, strip4) == 372 &&
+    offsetof(UVProgramStrips22x10, strip5) == 464 &&
+    offsetof(UVProgramStrips22x10, strip6) == 556 &&
+    offsetof(UVProgramStrips22x10, strip7) == 648 &&
+    offsetof(UVProgramStrips22x10, strip8) == 740 &&
+    offsetof(UVProgramStrips22x10, strip9) == 832
+) ? 1 : -1];
+extern UVCHANGEINFO shared_early_stage_mesh_uv_animation;
+extern UVProgramStrips22x10 metal_harbor_early_stage_mesh_uvprogram_strips22x10_records;
+
+UVProgramStrips22x10 metal_harbor_early_stage_mesh_uvprogram_strips22x10_records = {
+ASSET_metal_harbor_early_stage_mesh_uvprogram_strips22x10_records
+};
+
+UVCHANGEINFO shared_early_stage_mesh_uv_animation = {
+#include "assets/stg10D/shared_early_stage_mesh_resource_payload.inc"
+    shared_early_stage_mesh_resource_payload_fields_0(NULL, (s16*)&metal_harbor_early_stage_mesh_uvprogram_strips22x10_records, NULL, NULL, NULL)
+};
+
+#include "assets/stg10D/ambient_particle_and.inc"
+
+#include "common/ambient_particles.h"
+#include "samt/ninja/njtexture.h"
+
+extern NJS_TEXLIST cloud_sheet_texture_list;
+extern NJS_TEXLIST cloud_particle_billboard_texture_list;
+
+f32 shared_ambient_particle_and_water_settings_float_values_1 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_1
+;
+f32 shared_ambient_particle_and_water_settings_float_values_2 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_2
+;
+f32 shared_ambient_particle_and_water_settings_float_values_3 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_3
+;
+f32 shared_ambient_particle_and_water_settings_float_values_4 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_4
+;
+f32 shared_ambient_particle_and_water_settings_float_values_5 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_5
+;
+f32 shared_ambient_particle_and_water_settings_float_values_6 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_6
+;
+u32 shared_ambient_particle_and_water_settings_unsigned_words_1 =
+ASSET_shared_ambient_particle_and_water_settings_unsigned_words_1
+;
+u32 shared_ambient_particle_and_water_settings_unsigned_words_2 =
+ASSET_shared_ambient_particle_and_water_settings_unsigned_words_2
+;
+f32 shared_ambient_particle_and_water_settings_float_values_7 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_7
+;
+f32 shared_ambient_particle_and_water_settings_float_values_8 =
+ASSET_shared_ambient_particle_and_water_settings_float_values_8
+;
+
+NJS_TEXLIST *metal_harbor_ambient_particle_and_water_settings_texture_lists[3] = { &cloud_sheet_texture_list, &cloud_particle_billboard_texture_list, NULL };
+char metalharbor_diffuse_chunk_model_text[10] __attribute__((aligned(4))) = "CloudExec";
+
+f32 metal_harbor_water_wave_travel_rate =
+ASSET_lbl_10_data_1170
+;
+f32 metal_harbor_water_wave_falloff =
+ASSET_lbl_10_data_1174
+;
+s32 metal_harbor_water_color_scroll_frames =
+ASSET_metal_harbor_water_color_scroll_frames
+;
+f32 metal_harbor_stage_camera_distance =
+ASSET_lbl_10_data_117C
+;
+
+#include "assets/stg10D/scene_geometry.inc"
+
+
+#include "samt/core.h"
+#include "sa2b_types.h"
+#include "samt/ninja/njchunk.h"
+#include "samt/ninja/njmotion.h"
+#include "samt/ninja/gjmodel.h"
+#include "samt/ninja/njbasic.h"
+#include "samt/sonic/c_colli/ccl_info.h"
+#include "OBJECT/particle_gc_phase_local.h"
+#include "samt/sonic/uvcng.h"
+#include "samt/sonic/land.h"
+
+#ifndef __cdecl
+#define __cdecl
+#endif
+#include "samt/sonic/set.h"
+#include "samt/sonic/texture.h"
+#include "samt/sonic/light.h"
+#include "samt/sonic/path.h"
+
+#include "OBJECT/chunk_geometry.h"
+typedef char CheckSize_NJS_MESHSET_GC24[(sizeof(NJS_MESHSET_GC24)==24)?1:-1];
+extern Uint32 metal_harbor_scene_geometry_model_32_vertex_arrays_2_components[16];
+extern NJS_TEX metal_harbor_scene_geometry_model_32_vertex_arrays_3_components[44];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_32_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_32_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_32_1_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_32[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_32;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_32;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_33_vertex_arrays_1_components[30];
+extern Uint32 metal_harbor_scene_geometry_model_33_vertex_arrays_2_components[30];
+extern NJS_TEX metal_harbor_scene_geometry_model_33_vertex_arrays_3_components[76];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_33_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_33_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_33_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_33_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_33_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_33_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_33_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_33_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_33_4_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_33[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_33;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_33;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_34_vertex_arrays_1_components[40];
+extern Uint32 metal_harbor_scene_geometry_model_34_vertex_arrays_2_components[40];
+extern NJS_TEX metal_harbor_scene_geometry_model_34_vertex_arrays_3_components[56];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_34_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_34_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_34_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_34_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_34_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_34_3_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_34[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_34;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_34;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_16_1_components[141];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_16_2_components[141];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_16_3_components[148];
+extern char metal_harbor_pr128_12_label_1[9];
+extern char metal_harbor_pr128_14_label_1[9];
+extern char metal_harbor_pr128_15_label_1[9];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_16[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_1_materials[7];
+extern char metal_harbor_pr128_16_label[9];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_10_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_35_11_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_1_display_list[32];
+extern char metal_harbor_pr128_17_label_1[9];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_4_display_list[64];
+extern char metal_harbor_pr128_18_label[9];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_6_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_7_display_list[96];
+extern char metal_harbor_pr128_20_label[9];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_8_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_9_display_list[160];
+extern char metal_harbor_pr128_21_label[9];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_10_display_list[96];
+extern char metal_harbor_pr128_22_label_1[9];
+extern Uint8 metal_harbor_scene_geometry_meshes_35_11_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_35[11];
+extern char metal_harbor_pr128_23_label_1[9];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_15;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_35;
+extern char metal_harbor_pr128_24_label[9];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_36_model_vertex_arrays_1_components[21];
+extern char metal_harbor_pr128_25_label[9];
+extern Uint32 metal_harbor_scene_geometry_object_36_model_vertex_arrays_2_components[21];
+extern NJS_TEX metal_harbor_scene_geometry_object_36_model_vertex_arrays_3_components[46];
+extern char metal_harbor_pr128_26_label[9];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_36_model_vertex_arrays[4];
+extern char metal_harbor_pr128_27_label_1[9];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_36_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_36_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_36_1_display_list[128];
+extern char metal_harbor_pr128_28_label_1[9];
+extern Uint8 metal_harbor_scene_geometry_meshes_36_2_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_36[2];
+extern char metal_harbor_pr128_32_label[9];
+extern GJS_MODEL metal_harbor_scene_geometry_object_36_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_36;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_17_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_17_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_17_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_17[4];
+extern char metal_harbor_pr128_33_label[9];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_37_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_37_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_37[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_16;
+extern char metal_harbor_pr128_34_label_1[9];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_37;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_18_1_components[206];
+extern char metal_harbor_pr128_35_label[9];
+extern char metal_harbor_pr128_37_label[9];
+extern char metal_harbor_pr128_5_label_1[8];
+extern char metal_harbor_pr128_6_label_1[8];
+extern char metal_harbor_pr128_7_label_1[8];
+extern char metal_harbor_pr128_8_label_1[8];
+extern char metal_harbor_pr256_2_label_1[8];
+extern char metal_harbor_pr256_5_label[8];
+extern char metal_harbor_pr256_7_label[8];
+extern char metal_harbor_pr32_1_label_1[7];
+extern char metal_harbor_pr32_2_label_1[7];
+extern char metal_harbor_pr32_3_label_1[7];
+extern char metal_harbor_pr32_4_label_1[7];
+extern char metal_harbor_pr64_1_label[7];
+extern char metal_harbor_pr64_10_label[8];
+extern char metal_harbor_pr64_11_label_1[8];
+extern char metal_harbor_pr64_12_label_1[8];
+extern char metal_harbor_pr64_14_label_1[8];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_18_2_components[206];
+extern char metal_harbor_pr64_15_label_1[8];
+extern char metal_harbor_pr64_16_label[8];
+extern char metal_harbor_pr64_17_label_1[8];
+extern char metal_harbor_pr64_18_label_1[8];
+extern char metal_harbor_pr64_19_label_1[8];
+extern char metal_harbor_pr64_20_label_1[8];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_18_3_components[252];
+extern char metal_harbor_pr64_21_label_1[8];
+extern char metal_harbor_pr64_23_label[8];
+extern char metal_harbor_pr64_3_label_1[7];
+extern char metal_harbor_pr64_9_label[7];
+extern char metal_harbor_pr_2kage32_label[11];
+extern char metal_harbor_pr_3kage32_label_1[11];
+extern char metal_harbor_pr_kage32_label_1[10];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_18[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_1_materials[7];
+extern char metal_harbor_pr128_29_label_1[9];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_11_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_14_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_15_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_16_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_38_17_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_1_display_list[32];
+extern NJS_TEXNAME metal_harbor_scene_geometry_texture_list_names[50];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_6_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_8_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_10_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_11_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_12_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_13_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_14_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_15_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_16_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_38_17_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_38[17];
+extern GJS_MODEL metal_harbor_scene_geometry_object_698_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_38;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_19_1_components[69];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_19_2_components[69];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_19_3_components[98];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_19[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_39_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_39_1_display_list[352];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_39[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_690_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_39;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_20_1_components[175];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_20_2_components[175];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_20_3_components[258];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_20[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_40_10_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_4_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_6_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_7_display_list[288];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_8_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_9_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_40_10_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_40[10];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_17;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_40;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_21_1_components[40];
+extern NJS_TEXLIST metal_harbor_scene_geometry_texture_list;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_1_1_components[18];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_21_2_components[40];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_21_3_components[50];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_21[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_41_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_41_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_41_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_41_2_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_41[2];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_18;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_41;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_22_1_components[207];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_1_2_components[18];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_22_2_components[207];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_22_3_components[246];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_1[3];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_1_1_materials[7];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_22[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_11_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_14_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_15_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_16_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_42_17_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_6_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_8_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_10_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_1_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_11_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_12_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_13_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_14_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_15_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_16_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_42_17_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_42[17];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_1[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_19;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_42;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_43_vertex_arrays_1_components[22];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_1;
+extern Uint32 metal_harbor_scene_geometry_model_43_vertex_arrays_2_components[22];
+extern NJS_TEX metal_harbor_scene_geometry_model_43_vertex_arrays_3_components[28];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_43_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_43_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_43_1_display_list[128];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_1;
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_43[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_43;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_43;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_23_1_components[11];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_23_2_components[11];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_23_3_components[15];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_23[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_44_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_44_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_44_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_44_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_44[2];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_20;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_44;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_24_1_components[37];
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_2_1_components[29];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_24_2_components[37];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_24_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_24[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_45_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_45_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_45_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_45_2_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_45[2];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_21;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_45;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_25_1_components[51];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_25_2_components[51];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_25_3_components[60];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_25[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_46_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_46_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_46_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_46_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_46_2_display_list[192];
+extern Uint8 metal_harbor_scene_geometry_meshes_46_3_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_46[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_22;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_46;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_47_vertex_arrays_1_components[36];
+extern Uint32 metal_harbor_scene_geometry_model_47_vertex_arrays_2_components[36];
+extern NJS_TEX metal_harbor_scene_geometry_model_47_vertex_arrays_3_components[40];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_47_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_47_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_47_1_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_47[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_47;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_47;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_26_1_components[51];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_26_2_components[51];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_26_3_components[40];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_26[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_48_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_48_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_48_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_48_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_48_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_48_3_display_list[96];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_2_2_components[29];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_48[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_23;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_48;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_49_model_vertex_arrays_1_components[57];
+extern Uint32 metal_harbor_scene_geometry_object_49_model_vertex_arrays_2_components[57];
+extern NJS_TEX metal_harbor_scene_geometry_object_49_model_vertex_arrays_3_components[60];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_49_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_49_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_49_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_49_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_49_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_49_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_49_3_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_49[3];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_2_3_components[36];
+extern GJS_MODEL metal_harbor_scene_geometry_object_49_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_49;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_50_vertex_arrays_1_components[44];
+extern Uint32 metal_harbor_scene_geometry_model_50_vertex_arrays_2_components[44];
+extern NJS_TEX metal_harbor_scene_geometry_model_50_vertex_arrays_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_50_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_50_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_50_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_50_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_50_2_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_50[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_50;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_50;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_51_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_51_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_51_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_51_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_51_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_51_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_51[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_51;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_51;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_27_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_27_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_27_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_27[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_52_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_52_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_52[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_24;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_52;
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_2[4];
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_28_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_28_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_28_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_28[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_53_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_53_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_53[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_25;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_53;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_54_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_54_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_54_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_54_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_54_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_54_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_54[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_54;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_54;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_55_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_55_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_55_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_55_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_55_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_55_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_55[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_55;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_55;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_56_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_56_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_model_56_vertex_arrays_3_components[18];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_56_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_56_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_56_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_56[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_56;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_56;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_57_vertex_arrays_1_components[20];
+extern Uint32 metal_harbor_scene_geometry_model_57_vertex_arrays_2_components[20];
+extern NJS_TEX metal_harbor_scene_geometry_model_57_vertex_arrays_3_components[20];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_57_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_57_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_57_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_57_1_display_list[32];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_2_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_57_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_57[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_57;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_57;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_58_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_58_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_58_vertex_arrays_3_components[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_4_materials[1];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_58_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_58_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_58_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_58[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_58;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_58;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_59_vertex_arrays_1_components[4];
+extern Uint8 metal_harbor_scene_geometry_meshes_2_1_display_list[32];
+extern Uint32 metal_harbor_scene_geometry_model_59_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_59_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_59_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_59_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_59_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_59[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_59;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_59;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_60_vertex_arrays_1_components[215];
+extern Uint8 metal_harbor_scene_geometry_meshes_2_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_2_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_2_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_2_5_display_list[64];
+extern Uint32 metal_harbor_scene_geometry_model_60_vertex_arrays_2_components[215];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_2[5];
+extern NJS_TEX metal_harbor_scene_geometry_model_60_vertex_arrays_3_components[248];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_2;
+extern GJS_ARRAY metal_harbor_scene_geometry_model_60_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_60_1_materials[10];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_2;
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_60_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_60_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_60_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_60_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_60_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_60_7_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_60_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_60_2_display_list[320];
+extern Uint8 metal_harbor_scene_geometry_meshes_60_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_60_4_display_list[288];
+extern Uint8 metal_harbor_scene_geometry_meshes_60_5_display_list[64];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_3_vertex_arrays_1_components[58];
+extern Uint8 metal_harbor_scene_geometry_meshes_60_6_display_list[192];
+extern Uint8 metal_harbor_scene_geometry_meshes_60_7_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_60[7];
+extern GJS_MODEL metal_harbor_scene_geometry_model_60;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_60;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_61_vertex_arrays_1_components[275];
+extern Uint32 metal_harbor_scene_geometry_model_61_vertex_arrays_2_components[275];
+extern NJS_TEX metal_harbor_scene_geometry_model_61_vertex_arrays_3_components[346];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_61_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_7_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_61_8_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_2_display_list[320];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_3_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_4_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_5_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_6_display_list[384];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_7_display_list[384];
+extern Uint8 metal_harbor_scene_geometry_meshes_61_8_display_list[672];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_61[8];
+extern GJS_MODEL metal_harbor_scene_geometry_model_61;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_61;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_29_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_29_2_components[12];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_29_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_29[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_62_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_62_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_62_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_62_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_62[2];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_26;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_62;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_30_1_components[63];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_30_2_components[63];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_30_3_components[72];
+extern Uint32 metal_harbor_scene_geometry_model_3_vertex_arrays_2_components[58];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_30[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_63_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_63_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_63_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_63_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_63_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_63_2_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_63_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_63_4_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_63[4];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_27;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_63;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_64_vertex_arrays_1_components[426];
+extern NJS_TEX metal_harbor_scene_geometry_model_3_vertex_arrays_3_components[60];
+extern Uint32 metal_harbor_scene_geometry_model_64_vertex_arrays_2_components[426];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_3_vertex_arrays[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_64_vertex_arrays_3_components[524];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_3_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_3_2_materials[1];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_64_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_3_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_10_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_64_11_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_3_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_2_display_list[768];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_3_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_6_display_list[320];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_8_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_9_display_list[384];
+extern Uint8 metal_harbor_scene_geometry_meshes_3_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_10_display_list[640];
+extern Uint8 metal_harbor_scene_geometry_meshes_64_11_display_list[800];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_64[11];
+extern GJS_MODEL metal_harbor_scene_geometry_model_64;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_64;
+extern Uint8 metal_harbor_scene_geometry_meshes_3_3_display_list[96];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_65_vertex_arrays_1_components[264];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_3[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_3;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_3;
+extern Uint32 metal_harbor_scene_geometry_model_65_vertex_arrays_2_components[264];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_4_model_vertex_arrays_1_components[83];
+extern NJS_TEX metal_harbor_scene_geometry_model_65_vertex_arrays_3_components[372];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_65_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_8_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_65_9_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_2_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_3_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_4_display_list[352];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_5_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_6_display_list[320];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_7_display_list[384];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_8_display_list[544];
+extern Uint8 metal_harbor_scene_geometry_meshes_65_9_display_list[512];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_65[9];
+extern GJS_MODEL metal_harbor_scene_geometry_model_65;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_65;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_66_vertex_arrays_1_components[364];
+extern Uint32 metal_harbor_scene_geometry_model_66_vertex_arrays_2_components[364];
+extern NJS_TEX metal_harbor_scene_geometry_model_66_vertex_arrays_3_components[394];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_66_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_66_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_66_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_66_4_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_66_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_66_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_66_7_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_66_1_display_list[704];
+extern Uint8 metal_harbor_scene_geometry_meshes_66_2_display_list[864];
+extern Uint8 metal_harbor_scene_geometry_meshes_66_3_display_list[192];
+extern Uint8 metal_harbor_scene_geometry_meshes_66_4_display_list[512];
+extern Uint8 metal_harbor_scene_geometry_meshes_66_5_display_list[576];
+extern Uint8 metal_harbor_scene_geometry_meshes_66_6_display_list[352];
+extern Uint32 metal_harbor_scene_geometry_object_4_model_vertex_arrays_2_components[83];
+extern Uint8 metal_harbor_scene_geometry_meshes_66_7_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_66[7];
+extern GJS_MODEL metal_harbor_scene_geometry_model_66;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_66;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_67_vertex_arrays_1_components[34];
+extern Uint32 metal_harbor_scene_geometry_model_67_vertex_arrays_2_components[34];
+extern NJS_TEX metal_harbor_scene_geometry_model_67_vertex_arrays_3_components[64];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_67_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_67_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_67_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_67_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_67_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_67_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_67_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_67_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_67_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_67_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_67_4_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_67_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_67_6_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_67[6];
+extern GJS_MODEL metal_harbor_scene_geometry_model_67;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_67;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_68_vertex_arrays_1_components[460];
+extern NJS_TEX metal_harbor_scene_geometry_object_4_model_vertex_arrays_3_components[152];
+extern Uint32 metal_harbor_scene_geometry_model_68_vertex_arrays_2_components[460];
+extern NJS_TEX metal_harbor_scene_geometry_model_68_vertex_arrays_3_components[554];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_68_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_68_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_68_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_68_3_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_68_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_68_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_68_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_68_1_display_list[192];
+extern Uint8 metal_harbor_scene_geometry_meshes_68_2_display_list[608];
+extern Uint8 metal_harbor_scene_geometry_meshes_68_3_display_list[1120];
+extern Uint8 metal_harbor_scene_geometry_meshes_68_4_display_list[352];
+extern Uint8 metal_harbor_scene_geometry_meshes_68_5_display_list[768];
+extern Uint8 metal_harbor_scene_geometry_meshes_68_6_display_list[704];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_4_model_vertex_arrays[4];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_68[6];
+extern GJS_MODEL metal_harbor_scene_geometry_model_68;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_68;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_69_vertex_arrays_1_components[65];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_1_materials[10];
+extern Uint32 metal_harbor_scene_geometry_model_69_vertex_arrays_2_components[65];
+extern NJS_TEX metal_harbor_scene_geometry_model_69_vertex_arrays_3_components[64];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_69_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_69_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_69_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_69_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_69_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_69_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_69_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_69_7_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_69_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_69_2_display_list[96];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_69_3_display_list[96];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_69_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_69_5_display_list[32];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_69_6_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_69_7_display_list[64];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_5_materials[1];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_69[7];
+extern GJS_MODEL metal_harbor_scene_geometry_model_69;
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_6_materials[1];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_69;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_70_vertex_arrays_1_components[700];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_10_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_4_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_5_display_list[64];
+extern Uint32 metal_harbor_scene_geometry_model_70_vertex_arrays_2_components[700];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_6_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_8_display_list[64];
+extern NJS_TEX metal_harbor_scene_geometry_model_70_vertex_arrays_3_components[851];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_4_10_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_4[10];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_70_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_4_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_11_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_12_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_14_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_15_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_70_16_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_2_display_list[544];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_3_display_list[1024];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_4_display_list[576];
+extern GJS_MODEL metal_harbor_scene_geometry_object_4_model;
+extern Uint8 metal_harbor_scene_geometry_meshes_70_5_display_list[1248];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_4;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_5_model_vertex_arrays_1_components[6];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_6_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_7_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_8_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_9_display_list[448];
+extern Uint32 metal_harbor_scene_geometry_object_5_model_vertex_arrays_2_components[6];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_10_display_list[448];
+extern NJS_TEX metal_harbor_scene_geometry_object_5_model_vertex_arrays_3_components[6];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_11_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_12_display_list[224];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_5_model_vertex_arrays[4];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_13_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_14_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_15_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_70_16_display_list[1056];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_5_1_materials[10];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_70[16];
+extern GJS_MODEL metal_harbor_scene_geometry_model_70;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_70;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_31_1_components[16];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_31_2_components[16];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_31_3_components[16];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_31[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_71_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_71_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_71_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_71_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_71_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_71_3_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_71[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_28;
+extern Uint8 metal_harbor_scene_geometry_meshes_5_1_display_list[32];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_71;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_72_vertex_arrays_1_components[427];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_5[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_5_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_5;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_3_1_components[28];
+extern Uint32 metal_harbor_scene_geometry_model_72_vertex_arrays_2_components[427];
+extern NJS_TEX metal_harbor_scene_geometry_model_72_vertex_arrays_3_components[564];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_3_2_components[28];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_72_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_7_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_11_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_12_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_14_materials[1];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_3_3_components[42];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_15_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_72_16_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_2_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_3_display_list[416];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_4_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_5_display_list[352];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_6_display_list[192];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_7_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_8_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_9_display_list[448];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_10_display_list[448];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_3[4];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_11_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_12_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_13_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_14_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_15_display_list[160];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_6_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_72_16_display_list[576];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_72[16];
+extern GJS_MODEL metal_harbor_scene_geometry_model_72;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_72;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_73_vertex_arrays_1_components[13];
+extern Uint32 metal_harbor_scene_geometry_model_73_vertex_arrays_2_components[13];
+extern NJS_TEX metal_harbor_scene_geometry_model_73_vertex_arrays_3_components[14];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_73_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_73_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_6_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_73_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_73_1_display_list[64];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_6_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_73_2_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_73[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_73;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_73;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_74_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_74_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_model_74_vertex_arrays_3_components[8];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_74_vertex_arrays[4];
+extern Uint8 metal_harbor_scene_geometry_meshes_6_1_display_list[64];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_74_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_74_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_74[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_74;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_74;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_32_1_components[9];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_32_2_components[9];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_32_3_components[24];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_32[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_75_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_75_1_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_75[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_29;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_75;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_76_vertex_arrays_1_components[48];
+extern Uint8 metal_harbor_scene_geometry_meshes_6_2_display_list[96];
+extern Uint32 metal_harbor_scene_geometry_model_76_vertex_arrays_2_components[48];
+extern NJS_TEX metal_harbor_scene_geometry_model_76_vertex_arrays_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_76_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_76_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_76_1_display_list[224];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_76[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_76;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_76;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_77_vertex_arrays_1_components[39];
+extern Uint8 metal_harbor_scene_geometry_meshes_6_3_display_list[32];
+extern Uint32 metal_harbor_scene_geometry_model_77_vertex_arrays_2_components[39];
+extern NJS_TEX metal_harbor_scene_geometry_model_77_vertex_arrays_3_components[48];
+extern Uint8 metal_harbor_scene_geometry_meshes_6_4_display_list[32];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_77_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_77_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_77_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_77_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_77_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_77_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_77_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_77_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_6_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_77_4_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_77[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_77;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_77;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_33_1_components[61];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_33_2_components[61];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_6[5];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_33_3_components[102];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_33[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_78_10_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_6_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_7_display_list[96];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_3;
+extern Uint8 metal_harbor_scene_geometry_meshes_78_8_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_10_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_78_11_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_78[11];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_30;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_78;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_34_1_components[94];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_6;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_7_model_vertex_arrays_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_34_2_components[94];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_34_3_components[174];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_34[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_79_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_79_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_79_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_79_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_79_1_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_79_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_79_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_79_4_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_79_5_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_79[5];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_31;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_79;
+extern Uint32 metal_harbor_scene_geometry_object_7_model_vertex_arrays_2_components[12];
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_35_1_components[16];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_35_2_components[16];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_35_3_components[20];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_35[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_80_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_80_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_80_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_80_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_80_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_80_3_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_80[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_32;
+extern NJS_TEX metal_harbor_scene_geometry_object_7_model_vertex_arrays_3_components[12];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_80;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_81_vertex_arrays_1_components[45];
+extern Uint32 metal_harbor_scene_geometry_model_81_vertex_arrays_2_components[45];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_7_model_vertex_arrays[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_81_vertex_arrays_3_components[74];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_81_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_81_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_81_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_81_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_81_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_81_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_81_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_81_7_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_81_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_81_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_81_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_81_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_81_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_81_6_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_81_7_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_81[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_7_1_materials[10];
+extern GJS_MODEL metal_harbor_scene_geometry_model_81;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_81;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_82_vertex_arrays_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_model_82_vertex_arrays_2_components[12];
+extern NJS_TEX metal_harbor_scene_geometry_model_82_vertex_arrays_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_82_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_82_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_82_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_82[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_82;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_82;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_83_vertex_arrays_1_components[170];
+extern Uint8 metal_harbor_scene_geometry_meshes_7_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_7[1];
+extern Uint32 metal_harbor_scene_geometry_model_83_vertex_arrays_2_components[170];
+extern GJS_MODEL metal_harbor_scene_geometry_object_7_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_7;
+extern NJS_TEX metal_harbor_scene_geometry_model_83_vertex_arrays_3_components[170];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_83_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_83_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_83_1_display_list[288];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_8_model_vertex_arrays_1_components[22];
+extern Uint8 metal_harbor_scene_geometry_meshes_83_2_display_list[384];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_83[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_83;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_83;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_84_vertex_arrays_1_components[23];
+extern Uint32 metal_harbor_scene_geometry_model_84_vertex_arrays_2_components[23];
+extern NJS_TEX metal_harbor_scene_geometry_model_84_vertex_arrays_3_components[28];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_84_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_84_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_84_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_84_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_84_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_84_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_84_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_84_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_84_4_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_84[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_84;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_84;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_85_vertex_arrays_1_components[31];
+extern Uint32 metal_harbor_scene_geometry_model_85_vertex_arrays_2_components[31];
+extern NJS_TEX metal_harbor_scene_geometry_model_85_vertex_arrays_3_components[46];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_85_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_85_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_85_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_85_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_85_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_85_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_85_3_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_85[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_85;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_85;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_86_vertex_arrays_1_components[13];
+extern Uint32 metal_harbor_scene_geometry_model_86_vertex_arrays_2_components[13];
+extern NJS_TEX metal_harbor_scene_geometry_model_86_vertex_arrays_3_components[14];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_86_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_86_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_86_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_86_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_86_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_86[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_86;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_86;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_87_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_87_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_model_87_vertex_arrays_3_components[8];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_87_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_87_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_87_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_87[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_87;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_87;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_36_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_object_8_model_vertex_arrays_2_components[22];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_36_2_components[12];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_36_3_components[16];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_36[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_88_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_88_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_88_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_88_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_88_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_88_3_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_88[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_33;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_88;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_37_1_components[37];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_37_2_components[37];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_37_3_components[42];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_37[4];
+extern NJS_TEX metal_harbor_scene_geometry_object_8_model_vertex_arrays_3_components[32];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_89_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_89_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_89_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_89_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_89_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_89_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_89_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_89_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_89_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_89_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_89_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_89_6_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_89[6];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_34;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_89;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_90_vertex_arrays_1_components[48];
+extern Uint32 metal_harbor_scene_geometry_model_90_vertex_arrays_2_components[48];
+extern NJS_TEX metal_harbor_scene_geometry_model_90_vertex_arrays_3_components[62];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_90_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_90_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_90_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_90_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_90_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_90_2_display_list[128];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_8_model_vertex_arrays[4];
+extern Uint8 metal_harbor_scene_geometry_meshes_90_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_90_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_90_5_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_90[5];
+extern GJS_MODEL metal_harbor_scene_geometry_model_90;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_90;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_38_1_components[22];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_38_2_components[22];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_38_3_components[30];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_38[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_91_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_91_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_91_1_display_list[64];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_91_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_91_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_91_4_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_91[4];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_35;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_91;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_92_vertex_arrays_1_components[33];
+extern Uint32 metal_harbor_scene_geometry_model_92_vertex_arrays_2_components[33];
+extern NJS_TEX metal_harbor_scene_geometry_model_92_vertex_arrays_3_components[42];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_92_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_92_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_92_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_92_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_92_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_92_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_92_2_display_list[64];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_2_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_92_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_92_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_92_5_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_92[5];
+extern GJS_MODEL metal_harbor_scene_geometry_model_92;
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_3_materials[1];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_92;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_93_vertex_arrays_1_components[52];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_8_1_display_list[64];
+extern Uint32 metal_harbor_scene_geometry_model_93_vertex_arrays_2_components[52];
+extern NJS_TEX metal_harbor_scene_geometry_model_93_vertex_arrays_3_components[66];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_93_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_93_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_93_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_93_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_8_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_93_1_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_93_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_93_3_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_93[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_93;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_93;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_94_vertex_arrays_1_components[43];
+extern Uint8 metal_harbor_scene_geometry_meshes_8_3_display_list[64];
+extern Uint32 metal_harbor_scene_geometry_model_94_vertex_arrays_2_components[43];
+extern NJS_TEX metal_harbor_scene_geometry_model_94_vertex_arrays_3_components[64];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_94_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_94_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_8_4_display_list[32];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_94_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_94_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_94_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_94_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_94_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_94_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_94_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_94_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_94_5_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_94[5];
+extern GJS_MODEL metal_harbor_scene_geometry_model_94;
+extern Uint8 metal_harbor_scene_geometry_meshes_8_5_display_list[32];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_94;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_95_vertex_arrays_1_components[34];
+extern Uint32 metal_harbor_scene_geometry_model_95_vertex_arrays_2_components[34];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_8[5];
+extern NJS_TEX metal_harbor_scene_geometry_model_95_vertex_arrays_3_components[34];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_95_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_95_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_95_1_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_95[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_95;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_95;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_96_vertex_arrays_1_components[13];
+extern Uint32 metal_harbor_scene_geometry_model_96_vertex_arrays_2_components[13];
+extern NJS_TEX metal_harbor_scene_geometry_model_96_vertex_arrays_3_components[13];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_96_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_96_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_96_2_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_96_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_96_2_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_96[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_96;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_96;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_39_1_components[30];
+extern GJS_MODEL metal_harbor_scene_geometry_object_8_model;
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_39_2_components[30];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_39_3_components[50];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_8;
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_39[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_97_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_97_1_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_97[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_763_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_97;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_98_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_98_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_model_98_vertex_arrays_3_components[8];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_98_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_98_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_98_1_display_list[32];
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_4_1_components[6];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_98[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_98;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_98;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_99_vertex_arrays_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_model_99_vertex_arrays_2_components[12];
+extern NJS_TEX metal_harbor_scene_geometry_model_99_vertex_arrays_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_99_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_99_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_99_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_99_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_99_2_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_99[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_99;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_99;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_100_vertex_arrays_1_components[16];
+extern Uint32 metal_harbor_scene_geometry_model_100_vertex_arrays_2_components[16];
+extern NJS_TEX metal_harbor_scene_geometry_model_100_vertex_arrays_3_components[16];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_100_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_100_1_materials[10];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_4_2_components[6];
+extern Uint8 metal_harbor_scene_geometry_meshes_100_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_100[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_100;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_100;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_101_vertex_arrays_1_components[54];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_4_3_components[6];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_4[4];
+extern Uint32 metal_harbor_scene_geometry_model_101_vertex_arrays_2_components[54];
+extern NJS_TEX metal_harbor_scene_geometry_model_101_vertex_arrays_3_components[90];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_101_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_101_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_101_1_display_list[288];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_9_1_materials[10];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_101[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_101;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_101;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_102_vertex_arrays_1_components[54];
+extern Uint32 metal_harbor_scene_geometry_model_102_vertex_arrays_2_components[54];
+extern NJS_TEX metal_harbor_scene_geometry_model_102_vertex_arrays_3_components[90];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_102_vertex_arrays[4];
+extern Uint8 metal_harbor_scene_geometry_meshes_9_1_display_list[32];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_102_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_102_1_display_list[288];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_102[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_102;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_102;
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_9[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_103_vertex_arrays_1_components[16];
+extern Uint32 metal_harbor_scene_geometry_model_103_vertex_arrays_2_components[16];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_4;
+extern NJS_TEX metal_harbor_scene_geometry_model_103_vertex_arrays_3_components[22];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_103_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_103_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_103_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_103_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_103_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_103[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_103;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_103;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_104_vertex_arrays_1_components[23];
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_9;
+extern Uint32 metal_harbor_scene_geometry_model_104_vertex_arrays_2_components[23];
+extern NJS_TEX metal_harbor_scene_geometry_model_104_vertex_arrays_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_104_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_104_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_104_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_104_1_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_104_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_104[2];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_10_model_vertex_arrays_1_components[10];
+extern GJS_MODEL metal_harbor_scene_geometry_model_104;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_104;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_40_1_components[15];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_40_2_components[15];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_40_3_components[19];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_40[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_105_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_105_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_105_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_105_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_105_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_105_3_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_105[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_36;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_105;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_106_vertex_arrays_1_components[38];
+extern Uint32 metal_harbor_scene_geometry_model_106_vertex_arrays_2_components[38];
+extern NJS_TEX metal_harbor_scene_geometry_model_106_vertex_arrays_3_components[60];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_106_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_106_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_106_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_106_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_106_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_106_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_106_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_106_1_display_list[32];
+extern Uint32 metal_harbor_scene_geometry_object_10_model_vertex_arrays_2_components[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_106_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_106_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_106_4_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_106_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_106_6_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_106[6];
+extern GJS_MODEL metal_harbor_scene_geometry_model_106;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_106;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_107_vertex_arrays_1_components[46];
+extern NJS_TEX metal_harbor_scene_geometry_object_10_model_vertex_arrays_3_components[11];
+extern Uint32 metal_harbor_scene_geometry_model_107_vertex_arrays_2_components[46];
+extern NJS_TEX metal_harbor_scene_geometry_model_107_vertex_arrays_3_components[68];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_10_model_vertex_arrays[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_107_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_107_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_107_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_107_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_107_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_107_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_107_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_107_8_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_6_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_107_8_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_107[8];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_10_1_materials[10];
+extern GJS_MODEL metal_harbor_scene_geometry_model_107;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_107;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_108_vertex_arrays_1_components[17];
+extern Uint32 metal_harbor_scene_geometry_model_108_vertex_arrays_2_components[17];
+extern NJS_TEX metal_harbor_scene_geometry_model_108_vertex_arrays_3_components[42];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_108_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_108_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_108_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_108_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_108_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_108_3_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_108[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_108;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_108;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_109_vertex_arrays_1_components[174];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_10_2_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_10_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_10_2_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_10[2];
+extern Uint32 metal_harbor_scene_geometry_model_109_vertex_arrays_2_components[174];
+extern GJS_MODEL metal_harbor_scene_geometry_object_10_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_10;
+extern NJS_TEX metal_harbor_scene_geometry_model_109_vertex_arrays_3_components[302];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_11_model_vertex_arrays_1_components[15];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_109_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_109_9_materials[2];
+extern Uint32 metal_harbor_scene_geometry_object_11_model_vertex_arrays_2_components[15];
+extern NJS_TEX metal_harbor_scene_geometry_object_11_model_vertex_arrays_3_components[22];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_11_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_11_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_11_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_11_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_11_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_11_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_11_4_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_11[4];
+extern GJS_MODEL metal_harbor_scene_geometry_object_11_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_11;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_5_1_components[11];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_5_2_components[11];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_5_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_5[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_12_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_12_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_12_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_12_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_12_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_12_3_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_12[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_5;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_12;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_6_1_components[152];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_6_2_components[152];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_6_3_components[160];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_6[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_13_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_13_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_13_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_13_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_13_2_display_list[384];
+extern Uint8 metal_harbor_scene_geometry_meshes_13_3_display_list[224];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_13[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_6;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_13;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_7_1_components[26];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_7_2_components[26];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_7_3_components[32];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_7[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_14_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_14_1_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_14[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_7;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_14;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_15_model_vertex_arrays_1_components[23];
+extern Uint32 metal_harbor_scene_geometry_object_15_model_vertex_arrays_2_components[23];
+extern NJS_TEX metal_harbor_scene_geometry_object_15_model_vertex_arrays_3_components[28];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_15_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_15_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_15_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_15_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_15_4_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_15[4];
+extern GJS_MODEL metal_harbor_scene_geometry_object_15_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_15;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_8_1_components[60];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_8_2_components[60];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_8_3_components[56];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_8[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_16_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_16_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_16_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_16_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_16_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_16_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_16_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_16_4_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_16[4];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_8;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_16;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_17_model_vertex_arrays_1_components[174];
+extern Uint32 metal_harbor_scene_geometry_object_17_model_vertex_arrays_2_components[174];
+extern NJS_TEX metal_harbor_scene_geometry_object_17_model_vertex_arrays_3_components[278];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_17_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_17_9_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_1_display_list[320];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_6_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_7_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_8_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_9_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_17_10_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_17[10];
+extern GJS_MODEL metal_harbor_scene_geometry_object_17_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_17;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_18_model_vertex_arrays_1_components[24];
+extern Uint32 metal_harbor_scene_geometry_object_18_model_vertex_arrays_2_components[24];
+extern NJS_TEX metal_harbor_scene_geometry_object_18_model_vertex_arrays_3_components[28];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_18_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_18_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_18_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_18_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_18_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_18_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_18_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_18_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_18_4_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_18[4];
+extern GJS_MODEL metal_harbor_scene_geometry_object_18_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_18;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_19_vertex_arrays_1_components[56];
+extern Uint32 metal_harbor_scene_geometry_model_19_vertex_arrays_2_components[56];
+extern NJS_TEX metal_harbor_scene_geometry_model_19_vertex_arrays_3_components[92];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_19_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_19_10_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_6_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_8_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_10_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_19_11_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_19[11];
+extern GJS_MODEL metal_harbor_scene_geometry_model_19;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_19;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_20_model_vertex_arrays_1_components[10];
+extern Uint32 metal_harbor_scene_geometry_object_20_model_vertex_arrays_2_components[10];
+extern NJS_TEX metal_harbor_scene_geometry_object_20_model_vertex_arrays_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_20_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_20_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_20_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_20[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_20_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_20;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_9_1_components[254];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_9_2_components[254];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_9_3_components[314];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_9[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_10_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_12_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_13_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_15_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_21_16_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_6_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_7_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_8_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_9_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_10_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_11_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_12_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_13_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_14_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_15_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_21_16_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_21[16];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_9;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_21;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_10_1_components[40];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_10_2_components[40];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_10_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_10[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_22_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_22_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_22_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_22_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_22_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_22_3_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_22[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_10;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_22;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_11_1_components[13];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_11_2_components[13];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_11_3_components[24];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_11[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_23_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_23_2_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_23_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_23_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_23_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_23_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_23_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_23_4_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_23[4];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_11;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_23;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_12_1_components[14];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_12_2_components[14];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_12_3_components[30];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_12[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_24_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_24_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_24_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_24_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_24[2];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_12;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_24;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_25_vertex_arrays_1_components[116];
+extern Uint32 metal_harbor_scene_geometry_model_25_vertex_arrays_2_components[116];
+extern NJS_TEX metal_harbor_scene_geometry_model_25_vertex_arrays_3_components[152];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_25_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_25_10_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_4_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_6_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_7_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_8_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_25_10_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_25[10];
+extern GJS_MODEL metal_harbor_scene_geometry_model_25;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_25;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_26_vertex_arrays_1_components[21];
+extern Uint32 metal_harbor_scene_geometry_model_26_vertex_arrays_2_components[21];
+extern NJS_TEX metal_harbor_scene_geometry_model_26_vertex_arrays_3_components[28];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_26_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_26_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_26_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_26_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_26_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_26_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_26_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_26_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_26_4_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_26[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_26;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_26;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_13_1_components[41];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_13_2_components[41];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_13_3_components[68];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_13[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_27_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_27_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_27_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_27_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_27_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_27_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_27_7_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_27_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_27_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_27_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_27_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_27_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_27_6_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_27_7_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_27[7];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_13;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_27;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_28_vertex_arrays_1_components[293];
+extern Uint32 metal_harbor_scene_geometry_model_28_vertex_arrays_2_components[293];
+extern NJS_TEX metal_harbor_scene_geometry_model_28_vertex_arrays_3_components[320];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_28_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_28_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_28_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_28_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_28_4_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_28_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_28_1_display_list[480];
+extern Uint8 metal_harbor_scene_geometry_meshes_28_2_display_list[608];
+extern Uint8 metal_harbor_scene_geometry_meshes_28_3_display_list[608];
+extern Uint8 metal_harbor_scene_geometry_meshes_28_4_display_list[448];
+extern Uint8 metal_harbor_scene_geometry_meshes_28_5_display_list[448];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_28[5];
+extern GJS_MODEL metal_harbor_scene_geometry_model_28;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_28;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_29_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_29_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_29_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_29_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_29_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_29_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_29[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_29;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_29;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_14_1_components[78];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_14_2_components[78];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_14_3_components[106];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_14[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_30_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_30_1_display_list[384];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_30[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_659_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_30;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_15_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_15_2_components[12];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_15_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_15[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_31_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_31_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_31_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_31_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_31[2];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_14;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_31;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_32_vertex_arrays_1_components[16];
+extern GJS_MODEL metal_harbor_scene_geometry_model_32;
+extern Uint8 metal_harbor_scene_geometry_meshes_109_1_display_list[320];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_6_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_7_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_8_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_9_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_109_10_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_109[10];
+extern GJS_MODEL metal_harbor_scene_geometry_model_109;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_109;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_110_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_110_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_model_110_vertex_arrays_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_110_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_110_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_110_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_110_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_110_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_110_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_110_3_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_110[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_110;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_110;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_111_vertex_arrays_1_components[88];
+extern Uint32 metal_harbor_scene_geometry_model_111_vertex_arrays_2_components[88];
+extern NJS_TEX metal_harbor_scene_geometry_model_111_vertex_arrays_3_components[162];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_111_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_111_10_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_2_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_4_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_6_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_8_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_111_10_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_111[10];
+extern GJS_MODEL metal_harbor_scene_geometry_model_111;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_111;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_112_vertex_arrays_1_components[52];
+extern Uint32 metal_harbor_scene_geometry_model_112_vertex_arrays_2_components[52];
+extern NJS_TEX metal_harbor_scene_geometry_model_112_vertex_arrays_3_components[70];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_112_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_112_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_112_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_112_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_112_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_112_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_112_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_112_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_112_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_112_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_112_5_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_112[5];
+extern GJS_MODEL metal_harbor_scene_geometry_model_112;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_112;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_113_vertex_arrays_1_components[36];
+extern Uint32 metal_harbor_scene_geometry_model_113_vertex_arrays_2_components[36];
+extern NJS_TEX metal_harbor_scene_geometry_model_113_vertex_arrays_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_113_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_113_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_113_1_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_113[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_113;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_113;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_114_vertex_arrays_1_components[18];
+extern Uint32 metal_harbor_scene_geometry_model_114_vertex_arrays_2_components[18];
+extern NJS_TEX metal_harbor_scene_geometry_model_114_vertex_arrays_3_components[24];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_114_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_114_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_114_2_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_114_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_114_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_114[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_114;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_114;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_115_vertex_arrays_1_components[56];
+extern Uint32 metal_harbor_scene_geometry_model_115_vertex_arrays_2_components[56];
+extern NJS_TEX metal_harbor_scene_geometry_model_115_vertex_arrays_3_components[120];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_115_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_115_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_115_1_display_list[512];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_115[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_115;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_115;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_116_vertex_arrays_1_components[32];
+extern Uint32 metal_harbor_scene_geometry_model_116_vertex_arrays_2_components[32];
+extern NJS_TEX metal_harbor_scene_geometry_model_116_vertex_arrays_3_components[50];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_116_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_116_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_116_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_116_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_116_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_116_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_116_3_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_116[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_116;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_116;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_117_vertex_arrays_1_components[7];
+extern Uint32 metal_harbor_scene_geometry_model_117_vertex_arrays_2_components[7];
+extern NJS_TEX metal_harbor_scene_geometry_model_117_vertex_arrays_3_components[11];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_117_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_117_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_117_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_117_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_117_2_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_117[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_117;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_117;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_118_model_vertex_arrays_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_object_118_model_vertex_arrays_2_components[12];
+extern NJS_TEX metal_harbor_scene_geometry_object_118_model_vertex_arrays_3_components[14];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_118_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_118_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_118_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_118[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_118_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_118;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_41_1_components[30];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_41_2_components[30];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_41_3_components[40];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_41[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_119_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_119_1_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_119[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_37;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_119;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_120_vertex_arrays_1_components[21];
+extern Uint32 metal_harbor_scene_geometry_model_120_vertex_arrays_2_components[21];
+extern NJS_TEX metal_harbor_scene_geometry_model_120_vertex_arrays_3_components[46];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_120_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_120_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_120_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_120_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_120_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_120_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_120_3_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_120[3];
+extern GJS_MODEL metal_harbor_scene_geometry_model_120;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_120;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_42_1_components[189];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_42_2_components[189];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_42_3_components[239];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_42[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_121_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_121_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_121_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_121_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_121_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_121_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_121_2_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_121_3_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_121_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_121_5_display_list[416];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_121[5];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_38;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_121;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_43_1_components[28];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_43_2_components[28];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_43_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_43[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_122_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_122_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_122_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_122_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_122_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_122_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_122_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_122_5_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_122[5];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_39;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_122;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_44_1_components[175];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_44_2_components[175];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_44_3_components[254];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_44[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_10_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_11_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_12_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_13_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_14_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_15_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_123_16_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_4_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_6_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_7_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_8_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_9_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_10_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_11_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_12_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_13_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_14_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_15_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_123_16_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_123[16];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_40;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_123;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_45_1_components[20];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_45_2_components[20];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_45_3_components[20];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_45[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_124_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_124_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_124_3_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_124_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_124_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_124_3_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_124[3];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_41;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_124;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_46_1_components[18];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_46_2_components[18];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_46_3_components[18];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_46[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_125_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_125_1_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_125[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_42;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_125;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_47_1_components[78];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_47_2_components[78];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_47_3_components[72];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_47[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_126_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_126_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_126_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_126_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_126_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_126_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_126_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_126_4_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_126[4];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_43;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_126;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_48_1_components[289];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_48_2_components[289];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_48_3_components[418];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_48[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_127_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_127_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_127_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_127_4_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_127_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_127_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_127_1_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_127_2_display_list[480];
+extern Uint8 metal_harbor_scene_geometry_meshes_127_3_display_list[480];
+extern Uint8 metal_harbor_scene_geometry_meshes_127_4_display_list[736];
+extern Uint8 metal_harbor_scene_geometry_meshes_127_5_display_list[352];
+extern Uint8 metal_harbor_scene_geometry_meshes_127_6_display_list[640];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_127[6];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_44;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_127;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_128_vertex_arrays_1_components[32];
+extern Uint32 metal_harbor_scene_geometry_model_128_vertex_arrays_2_components[32];
+extern NJS_TEX metal_harbor_scene_geometry_model_128_vertex_arrays_3_components[40];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_128_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_128_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_128_1_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_128[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_128;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_128;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_49_1_components[35];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_49_2_components[35];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_49_3_components[46];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_49[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_129_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_129_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_129_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_129_2_display_list[192];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_129[2];
+extern GJS_MODEL metal_harbor_scene_geometry_object_747_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_129;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_130_model_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_object_130_model_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_object_130_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_130_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_130_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_130_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_130[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_130_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_130;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_50_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_50_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_50_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_50[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_131_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_131_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_131[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_45;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_131;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_51_1_components[210];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_51_2_components[210];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_51_3_components[250];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_51[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_132_8_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_3_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_4_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_5_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_6_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_7_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_132_8_display_list[224];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_132[8];
+extern GJS_MODEL metal_harbor_scene_geometry_object_764_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_132;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_133_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_133_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_133_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_133_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_133_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_133_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_133[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_133;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_133;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_52_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_52_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_52_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_52[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_134_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_134_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_134[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_46;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_134;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_135_model_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_object_135_model_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_object_135_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_135_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_135_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_135_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_135[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_135_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_135;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_136_model_vertex_arrays_1_components[6];
+extern Uint32 metal_harbor_scene_geometry_object_136_model_vertex_arrays_2_components[6];
+extern NJS_TEX metal_harbor_scene_geometry_object_136_model_vertex_arrays_3_components[8];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_136_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_136_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_136_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_136[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_136_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_136;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_53_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_53_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_53_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_53[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_137_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_137_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_137[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_47;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_137;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_54_1_components[12];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_54_2_components[12];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_54_3_components[12];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_54[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_138_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_138_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_138[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_48;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_138;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_55_1_components[174];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_55_2_components[174];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_55_3_components[274];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_55[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_139_9_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_1_display_list[288];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_6_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_7_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_8_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_9_display_list[224];
+extern Uint8 metal_harbor_scene_geometry_meshes_139_10_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_139[10];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_49;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_139;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_56_1_components[14];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_56_2_components[14];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_56_3_components[14];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_56[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_140_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_140_2_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_140_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_140_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_140[2];
+extern GJS_MODEL metal_harbor_scene_geometry_object_775_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_140;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_57_1_components[16];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_57_2_components[16];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_57_3_components[18];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_57[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_141_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_141_2_materials[2];
+extern Uint8 metal_harbor_scene_geometry_meshes_141_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_141_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_141[2];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_50;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_141;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_142_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_142_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_142_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_142_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_142_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_142_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_142[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_142;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_142;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_58_1_components[11];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_58_2_components[11];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_58_3_components[17];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_58[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_143_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_143_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_143_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_143_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_143_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_143_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_143_4_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_143[4];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_51;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_143;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_59_1_components[322];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_59_2_components[322];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_59_3_components[408];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_59[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_144_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_144_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_144_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_144_4_materials[2];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_144_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_144_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_144_1_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_144_2_display_list[480];
+extern Uint8 metal_harbor_scene_geometry_meshes_144_3_display_list[512];
+extern Uint8 metal_harbor_scene_geometry_meshes_144_4_display_list[704];
+extern Uint8 metal_harbor_scene_geometry_meshes_144_5_display_list[320];
+extern Uint8 metal_harbor_scene_geometry_meshes_144_6_display_list[576];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_144[6];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_52;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_144;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_60_1_components[18];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_60_2_components[18];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_60[3];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_145_1_materials[7];
+extern Uint8 metal_harbor_scene_geometry_meshes_145_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_145[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_53;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_145;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_61_1_components[18];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_61_2_components[18];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_61[3];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_146_1_materials[7];
+extern Uint8 metal_harbor_scene_geometry_meshes_146_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_146[1];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_54;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_146;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_147_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_147_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_model_147_vertex_arrays_3_components[16];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_147_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_147_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_147_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_147_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_147_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_147[2];
+extern GJS_MODEL metal_harbor_scene_geometry_model_147;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_147;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_62_1_components[76];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_62_2_components[76];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_62_3_components[184];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_62[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_148_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_148_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_148_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_148_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_148_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_148_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_148_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_148_3_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_148_4_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_148_5_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_148_6_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_148_7_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_148[7];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_55;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_148;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_63_1_components[98];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_63_2_components[98];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_63_3_components[104];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_63[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_149_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_149_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_149_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_149_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_149_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_149_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_149_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_149_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_149_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_149_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_149_5_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_149_6_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_149[6];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_56;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_149;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_150_vertex_arrays_1_components[77];
+extern Uint32 metal_harbor_scene_geometry_model_150_vertex_arrays_2_components[77];
+extern NJS_TEX metal_harbor_scene_geometry_model_150_vertex_arrays_3_components[184];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_150_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_150_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_150_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_150_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_150_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_150_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_150_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_150_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_150_3_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_150_4_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_150_5_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_150_6_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_150_7_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_150[7];
+extern GJS_MODEL metal_harbor_scene_geometry_model_150;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_150;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_64_1_components[65];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_64_2_components[65];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_64_3_components[72];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_64[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_151_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_151_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_151_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_151_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_151_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_151_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_151_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_151_4_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_151[4];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_57;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_151;
+extern NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_65_1_components[107];
+extern Uint32 metal_harbor_scene_geometry_vertex_arrays_65_2_components[107];
+extern NJS_TEX metal_harbor_scene_geometry_vertex_arrays_65_3_components[120];
+extern GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_65[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_152_9_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_1_display_list[192];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_6_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_7_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_8_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_152_9_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_152[9];
+extern GJS_MODEL metal_harbor_scene_geometry_ginja_models_58;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_152;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_153_vertex_arrays_1_components[38];
+extern Uint32 metal_harbor_scene_geometry_model_153_vertex_arrays_2_components[38];
+extern NJS_TEX metal_harbor_scene_geometry_model_153_vertex_arrays_3_components[38];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_153_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_153_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_153_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_153_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_153_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_153_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_153_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_153_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_153_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_153_3_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_153_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_153_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_153_6_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_153[6];
+extern GJS_MODEL metal_harbor_scene_geometry_model_153;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_153;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_154_vertex_arrays_1_components[44];
+extern Uint32 metal_harbor_scene_geometry_model_154_vertex_arrays_2_components[44];
+extern NJS_TEX metal_harbor_scene_geometry_model_154_vertex_arrays_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_154_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_154_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_154_1_display_list[224];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_154[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_154;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_154;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_155_vertex_arrays_1_components[42];
+extern Uint32 metal_harbor_scene_geometry_model_155_vertex_arrays_2_components[42];
+extern NJS_TEX metal_harbor_scene_geometry_model_155_vertex_arrays_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_155_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_155_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_155_1_display_list[224];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_155[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_155;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_155;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_156_model_vertex_arrays_1_components[43];
+extern Uint32 metal_harbor_scene_geometry_object_156_model_vertex_arrays_2_components[43];
+extern NJS_TEX metal_harbor_scene_geometry_object_156_model_vertex_arrays_3_components[48];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_156_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_156_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_156_1_display_list[224];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_156[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_156_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_156;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_157_model_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_object_157_model_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_object_157_model_vertex_arrays_3_components[16];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_157_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_157_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_157_2_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_157_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_157_2_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_157[2];
+extern GJS_MODEL metal_harbor_scene_geometry_object_157_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_157;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_158_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_158_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_158_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_158_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_158_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_158_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_158[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_158;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_158;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_159_model_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_object_159_model_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_object_159_model_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_159_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_159_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_159_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_159[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_159_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_159;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_160_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_160_vertex_arrays_2_components[8];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_160_vertex_arrays[3];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_160_1_materials[7];
+extern Uint8 metal_harbor_scene_geometry_meshes_160_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_160[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_160;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_160;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_161_vertex_arrays_1_components[64];
+extern Uint32 metal_harbor_scene_geometry_model_161_vertex_arrays_2_components[64];
+extern NJS_TEX metal_harbor_scene_geometry_model_161_vertex_arrays_3_components[80];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_161_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_161_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_161_1_display_list[352];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_161[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_161;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_161;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_162_model_vertex_arrays_1_components[194];
+extern Uint32 metal_harbor_scene_geometry_object_162_model_vertex_arrays_2_components[194];
+extern NJS_TEX metal_harbor_scene_geometry_object_162_model_vertex_arrays_3_components[236];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_162_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_1_materials[7];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_2_materials[6];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_7_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_8_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_9_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_10_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_162_11_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_4_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_6_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_7_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_8_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_9_display_list[256];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_10_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_162_11_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_162[11];
+extern GJS_MODEL metal_harbor_scene_geometry_object_162_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_162;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_163_vertex_arrays_1_components[29];
+extern Uint32 metal_harbor_scene_geometry_model_163_vertex_arrays_2_components[29];
+extern NJS_TEX metal_harbor_scene_geometry_model_163_vertex_arrays_3_components[66];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_163_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_163_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_163_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_163_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_163_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_163_6_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_163_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_163_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_163_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_163_4_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_163_5_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_163_6_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_163[6];
+extern GJS_MODEL metal_harbor_scene_geometry_model_163;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_163;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_164_model_vertex_arrays_1_components[51];
+extern Uint32 metal_harbor_scene_geometry_object_164_model_vertex_arrays_2_components[51];
+extern NJS_TEX metal_harbor_scene_geometry_object_164_model_vertex_arrays_3_components[76];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_164_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_164_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_164_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_164_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_164_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_164_5_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_164_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_164_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_164_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_164_4_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_164_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_164_6_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_164[6];
+extern GJS_MODEL metal_harbor_scene_geometry_object_164_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_164;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_165_vertex_arrays_1_components[8];
+extern Uint32 metal_harbor_scene_geometry_model_165_vertex_arrays_2_components[8];
+extern NJS_TEX metal_harbor_scene_geometry_model_165_vertex_arrays_3_components[8];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_165_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_165_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_165_1_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_165[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_165;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_165;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_166_vertex_arrays_1_components[108];
+extern Uint32 metal_harbor_scene_geometry_model_166_vertex_arrays_2_components[108];
+extern NJS_TEX metal_harbor_scene_geometry_model_166_vertex_arrays_3_components[144];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_166_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_166_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_166_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_166_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_166_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_166_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_166_2_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_166_3_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_166_4_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_166[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_166;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_166;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_167_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_167_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_167_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_167_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_167_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_167_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_167[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_167;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_167;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_168_vertex_arrays_1_components[66];
+extern Uint32 metal_harbor_scene_geometry_model_168_vertex_arrays_2_components[66];
+extern NJS_TEX metal_harbor_scene_geometry_model_168_vertex_arrays_3_components[138];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_168_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_168_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_168_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_168_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_168_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_168_1_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_168_2_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_168_3_display_list[192];
+extern Uint8 metal_harbor_scene_geometry_meshes_168_4_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_168[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_168;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_168;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_169_vertex_arrays_1_components[4];
+extern Uint32 metal_harbor_scene_geometry_model_169_vertex_arrays_2_components[4];
+extern NJS_TEX metal_harbor_scene_geometry_model_169_vertex_arrays_3_components[4];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_169_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_169_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_169_1_display_list[32];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_169[1];
+extern GJS_MODEL metal_harbor_scene_geometry_model_169;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_169;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_170_vertex_arrays_1_components[23];
+extern Uint32 metal_harbor_scene_geometry_model_170_vertex_arrays_2_components[23];
+extern NJS_TEX metal_harbor_scene_geometry_model_170_vertex_arrays_3_components[68];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_170_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_170_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_170_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_170_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_170_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_170_1_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_170_2_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_170_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_170_4_display_list[128];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_170[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_170;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_170;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_171_vertex_arrays_1_components[118];
+extern Uint32 metal_harbor_scene_geometry_model_171_vertex_arrays_2_components[118];
+extern NJS_TEX metal_harbor_scene_geometry_model_171_vertex_arrays_3_components[118];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_171_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_171_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_171_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_171_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_171_4_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_171_5_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_171_6_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_171_7_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_171_1_display_list[160];
+extern Uint8 metal_harbor_scene_geometry_meshes_171_2_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_171_3_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_171_4_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_171_5_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_171_6_display_list[128];
+extern Uint8 metal_harbor_scene_geometry_meshes_171_7_display_list[160];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_171[7];
+extern GJS_MODEL metal_harbor_scene_geometry_model_171;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_171;
+extern NJS_POINT3 metal_harbor_scene_geometry_model_172_vertex_arrays_1_components[38];
+extern Uint32 metal_harbor_scene_geometry_model_172_vertex_arrays_2_components[38];
+extern NJS_TEX metal_harbor_scene_geometry_model_172_vertex_arrays_3_components[58];
+extern GJS_ARRAY metal_harbor_scene_geometry_model_172_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_172_1_materials[10];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_172_2_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_172_3_materials[1];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_172_4_materials[1];
+extern Uint8 metal_harbor_scene_geometry_meshes_172_1_display_list[64];
+extern Uint8 metal_harbor_scene_geometry_meshes_172_2_display_list[32];
+extern Uint8 metal_harbor_scene_geometry_meshes_172_3_display_list[96];
+extern Uint8 metal_harbor_scene_geometry_meshes_172_4_display_list[64];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_172[4];
+extern GJS_MODEL metal_harbor_scene_geometry_model_172;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_172;
+extern NJS_POINT3 metal_harbor_scene_geometry_object_173_model_vertex_arrays_1_components[16];
+extern Uint32 metal_harbor_scene_geometry_object_173_model_vertex_arrays_2_components[16];
+extern NJS_TEX metal_harbor_scene_geometry_object_173_model_vertex_arrays_3_components[16];
+extern GJS_ARRAY metal_harbor_scene_geometry_object_173_model_vertex_arrays[4];
+extern GJS_MATERIAL metal_harbor_scene_geometry_meshes_173_1_materials[10];
+extern Uint8 metal_harbor_scene_geometry_meshes_173_1_display_list[96];
+extern GJS_MESHSET metal_harbor_scene_geometry_meshes_173[1];
+extern GJS_MODEL metal_harbor_scene_geometry_object_173_model;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_173;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_1[1];
+extern Sint16 metal_harbor_scene_geometry_object_1_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_1_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_1[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_1;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_1;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_2[1];
+extern Sint16 metal_harbor_scene_geometry_object_2_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_2_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_2[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_2;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_2;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_3[1];
+extern Sint16 metal_harbor_scene_geometry_object_3_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_3_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_3_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_3_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_3;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_4[1];
+extern Sint16 metal_harbor_scene_geometry_model_4_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_4_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_4_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_model_4;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_4;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_5[1];
+extern Sint16 metal_harbor_scene_geometry_model_5_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_5_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_5_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_model_5;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_5;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_6[1];
+extern Sint16 metal_harbor_scene_geometry_object_6_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_6_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_3[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_3;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_6;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_7[1];
+extern Sint16 metal_harbor_scene_geometry_model_7_meshes_1_indices[90];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_7_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_7_points[60];
+extern NJS_MODEL metal_harbor_scene_geometry_model_7;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_7;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_8[1];
+extern Sint16 metal_harbor_scene_geometry_model_8_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_8_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_8_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_model_8;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_8;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_9[1];
+extern Sint16 metal_harbor_scene_geometry_object_9_model_meshes_1_indices[114];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_9_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_4[76];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_4;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_9;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_10[1];
+extern Sint16 metal_harbor_scene_geometry_model_10_meshes_1_indices[114];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_10_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_10_points[76];
+extern NJS_MODEL metal_harbor_scene_geometry_model_10;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_10;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_11[1];
+extern Sint16 metal_harbor_scene_geometry_model_11_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_11_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_11_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_model_11;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_11;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_12[1];
+extern Sint16 metal_harbor_scene_geometry_object_12_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_12_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_5[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_5;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_12;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_13[1];
+extern Sint16 metal_harbor_scene_geometry_model_13_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_13_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_6[4];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_6;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_13;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_14[1];
+extern Sint16 metal_harbor_scene_geometry_model_14_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_14_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_7[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_7;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_14;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_15[1];
+extern Sint16 metal_harbor_scene_geometry_model_15_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_15_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_15_points[20];
+extern NJS_MODEL metal_harbor_scene_geometry_model_15;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_15;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_16[1];
+extern Sint16 metal_harbor_scene_geometry_model_16_meshes_1_indices[86];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_16_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_8[68];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_8;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_16;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_17[1];
+extern Sint16 metal_harbor_scene_geometry_model_17_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_17_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_17_points[20];
+extern NJS_MODEL metal_harbor_scene_geometry_model_17;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_17;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_18[1];
+extern Sint16 metal_harbor_scene_geometry_model_18_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_18_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_18_points[34];
+extern NJS_MODEL metal_harbor_scene_geometry_model_18;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_18;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_19[1];
+extern Sint16 metal_harbor_scene_geometry_object_19_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_19_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_19_model_points[12];
+extern NJS_MODEL metal_harbor_scene_geometry_object_19_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_19;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_20[1];
+extern Sint16 metal_harbor_scene_geometry_model_20_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_20_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_20_points[4];
+extern NJS_MODEL metal_harbor_scene_geometry_model_20;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_20;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_21[1];
+extern Sint16 metal_harbor_scene_geometry_model_21_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_21_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_9[18];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_9;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_21;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_22[1];
+extern Sint16 metal_harbor_scene_geometry_object_22_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_22_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_10[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_10;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_22;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_23[1];
+extern Sint16 metal_harbor_scene_geometry_object_23_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_23_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_11[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_11;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_23;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_24[1];
+extern Sint16 metal_harbor_scene_geometry_object_24_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_24_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_12[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_12;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_24;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_25[1];
+extern Sint16 metal_harbor_scene_geometry_object_25_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_25_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_25_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_25_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_25;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_26[1];
+extern Sint16 metal_harbor_scene_geometry_object_26_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_26_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_26_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_26_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_26;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_27[1];
+extern Sint16 metal_harbor_scene_geometry_object_27_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_27_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_13[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_13;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_27;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_28[1];
+extern Sint16 metal_harbor_scene_geometry_object_28_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_28_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_28_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_28_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_28;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_29[1];
+extern Sint16 metal_harbor_scene_geometry_object_29_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_29_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_29_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_29_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_29;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_30[1];
+extern Sint16 metal_harbor_scene_geometry_model_30_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_30_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_14[12];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_14;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_30;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_31[1];
+extern Sint16 metal_harbor_scene_geometry_model_31_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_31_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_15[30];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_15;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_31;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_32[1];
+extern Sint16 metal_harbor_scene_geometry_object_32_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_32_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_32_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_32_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_32;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_33[1];
+extern Sint16 metal_harbor_scene_geometry_object_33_model_meshes_1_indices[166];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_33_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_33_model_points[112];
+extern NJS_MODEL metal_harbor_scene_geometry_object_33_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_33;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_34[1];
+extern Sint16 metal_harbor_scene_geometry_object_34_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_34_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_34_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_34_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_34;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_35[1];
+extern Sint16 metal_harbor_scene_geometry_model_35_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_35_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_16[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_16;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_35;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_36[1];
+extern Sint16 metal_harbor_scene_geometry_model_36_meshes_1_indices[166];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_36_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_36_points[112];
+extern NJS_MODEL metal_harbor_scene_geometry_model_36;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_36;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_37[1];
+extern Sint16 metal_harbor_scene_geometry_model_37_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_37_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_17[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_17;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_37;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_38[1];
+extern Sint16 metal_harbor_scene_geometry_model_38_meshes_1_indices[166];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_38_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_18[112];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_18;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_38;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_39[1];
+extern Sint16 metal_harbor_scene_geometry_model_39_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_39_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_19[32];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_19;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_39;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_40[1];
+extern Sint16 metal_harbor_scene_geometry_model_40_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_40_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_20[28];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_20;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_40;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_41[1];
+extern Sint16 metal_harbor_scene_geometry_object_41_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_41_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_21[21];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_21;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_41;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_42[1];
+extern Sint16 metal_harbor_scene_geometry_model_42_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_42_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_22[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_22;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_42;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_43[1];
+extern Sint16 metal_harbor_scene_geometry_object_43_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_43_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_43_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_43_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_43;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_44[1];
+extern Sint16 metal_harbor_scene_geometry_object_44_model_meshes_1_indices[32];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_44_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_23[18];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_23;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_44;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_45[1];
+extern Sint16 metal_harbor_scene_geometry_model_45_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_45_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_24[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_24;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_45;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_46[1];
+extern Sint16 metal_harbor_scene_geometry_object_46_model_meshes_1_indices[66];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_46_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_25[39];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_25;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_46;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_47[1];
+extern Sint16 metal_harbor_scene_geometry_object_47_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_47_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_47_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_47_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_47;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_48[1];
+extern Sint16 metal_harbor_scene_geometry_object_48_model_meshes_1_indices[166];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_48_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_26[112];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_26;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_48;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_49[1];
+extern Sint16 metal_harbor_scene_geometry_model_49_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_49_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_49_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_model_49;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_49;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_50[1];
+extern Sint16 metal_harbor_scene_geometry_object_50_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_50_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_50_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_50_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_50;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_51[1];
+extern Sint16 metal_harbor_scene_geometry_object_51_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_51_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_51_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_51_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_51;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_52[1];
+extern Sint16 metal_harbor_scene_geometry_object_52_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_52_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_27[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_27;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_52;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_53[1];
+extern Sint16 metal_harbor_scene_geometry_object_53_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_53_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_28[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_28;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_53;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_54[1];
+extern Sint16 metal_harbor_scene_geometry_object_54_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_54_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_54_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_54_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_54;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_55[1];
+extern Sint16 metal_harbor_scene_geometry_object_55_model_meshes_1_indices[62];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_55_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_55_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_55_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_55;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_56[1];
+extern Sint16 metal_harbor_scene_geometry_object_56_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_56_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_56_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_56_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_56;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_57[1];
+extern Sint16 metal_harbor_scene_geometry_object_57_model_meshes_1_indices[114];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_57_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_57_model_points[76];
+extern NJS_MODEL metal_harbor_scene_geometry_object_57_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_57;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_58[1];
+extern Sint16 metal_harbor_scene_geometry_object_58_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_58_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_58_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_58_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_58;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_59[1];
+extern Sint16 metal_harbor_scene_geometry_object_59_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_59_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_59_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_59_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_59;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_60[1];
+extern Sint16 metal_harbor_scene_geometry_object_60_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_60_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_60_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_60_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_60;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_61[1];
+extern Sint16 metal_harbor_scene_geometry_object_61_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_61_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_61_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_61_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_61;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_62[1];
+extern Sint16 metal_harbor_scene_geometry_object_62_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_62_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_29[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_29;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_62;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_63[1];
+extern Sint16 metal_harbor_scene_geometry_object_63_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_63_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_30[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_30;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_63;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_64[1];
+extern Sint16 metal_harbor_scene_geometry_object_64_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_64_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_64_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_64_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_64;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_65[1];
+extern Sint16 metal_harbor_scene_geometry_object_65_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_65_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_65_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_65_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_65;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_66[1];
+extern Sint16 metal_harbor_scene_geometry_object_66_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_66_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_66_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_66_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_66;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_67[1];
+extern Sint16 metal_harbor_scene_geometry_object_67_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_67_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_67_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_67_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_67;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_68[1];
+extern Sint16 metal_harbor_scene_geometry_object_68_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_68_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_68_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_68_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_68;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_69[1];
+extern Sint16 metal_harbor_scene_geometry_object_69_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_69_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_69_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_69_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_69;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_70[1];
+extern Sint16 metal_harbor_scene_geometry_object_70_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_70_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_70_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_70_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_70;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_71[1];
+extern Sint16 metal_harbor_scene_geometry_object_71_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_71_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_31[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_31;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_71;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_72[1];
+extern Sint16 metal_harbor_scene_geometry_object_72_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_72_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_72_model_points[12];
+extern NJS_MODEL metal_harbor_scene_geometry_object_72_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_72;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_73[1];
+extern Sint16 metal_harbor_scene_geometry_object_73_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_73_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_73_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_73_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_73;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_74[1];
+extern Sint16 metal_harbor_scene_geometry_object_74_model_meshes_1_indices[64];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_74_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_74_model_points[30];
+extern NJS_MODEL metal_harbor_scene_geometry_object_74_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_74;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_75[1];
+extern Sint16 metal_harbor_scene_geometry_model_75_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_75_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_32[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_32;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_75;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_76[1];
+extern Sint16 metal_harbor_scene_geometry_object_76_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_76_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_76_model_points[12];
+extern NJS_MODEL metal_harbor_scene_geometry_object_76_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_76;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_77[1];
+extern Sint16 metal_harbor_scene_geometry_object_77_model_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_77_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_77_model_points[34];
+extern NJS_MODEL metal_harbor_scene_geometry_object_77_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_77;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_78[1];
+extern Sint16 metal_harbor_scene_geometry_model_78_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_78_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_33[17];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_33;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_78;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_79[1];
+extern Sint16 metal_harbor_scene_geometry_model_79_meshes_1_indices[190];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_79_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_34[72];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_34;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_79;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_80[1];
+extern Sint16 metal_harbor_scene_geometry_model_80_meshes_1_indices[114];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_80_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_35[76];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_35;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_80;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_81[1];
+extern Sint16 metal_harbor_scene_geometry_object_81_model_meshes_1_indices[20];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_81_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_81_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_81_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_81;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_82[1];
+extern Sint16 metal_harbor_scene_geometry_object_82_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_82_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_82_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_82_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_82;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_83[1];
+extern Sint16 metal_harbor_scene_geometry_object_83_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_83_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_83_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_83_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_83;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_84[1];
+extern Sint16 metal_harbor_scene_geometry_object_84_model_meshes_1_indices[38];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_84_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_84_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_84_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_84;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_85[1];
+extern Sint16 metal_harbor_scene_geometry_object_85_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_85_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_85_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_85_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_85;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_86[1];
+extern Sint16 metal_harbor_scene_geometry_object_86_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_86_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_86_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_86_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_86;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_87[1];
+extern Sint16 metal_harbor_scene_geometry_object_87_model_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_87_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_87_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_87_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_87;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_88[1];
+extern Sint16 metal_harbor_scene_geometry_model_88_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_88_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_36[12];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_36;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_88;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_89[1];
+extern Sint16 metal_harbor_scene_geometry_model_89_meshes_1_indices[90];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_89_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_37[40];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_37;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_89;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_90[1];
+extern Sint16 metal_harbor_scene_geometry_object_90_model_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_90_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_90_model_points[26];
+extern NJS_MODEL metal_harbor_scene_geometry_object_90_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_90;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_91[1];
+extern Sint16 metal_harbor_scene_geometry_model_91_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_91_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_38[40];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_38;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_91;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_92[1];
+extern Sint16 metal_harbor_scene_geometry_object_92_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_92_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_92_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_92_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_92;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_93[1];
+extern Sint16 metal_harbor_scene_geometry_object_93_model_meshes_1_indices[62];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_93_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_93_model_points[38];
+extern NJS_MODEL metal_harbor_scene_geometry_object_93_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_93;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_94[1];
+extern Sint16 metal_harbor_scene_geometry_object_94_model_meshes_1_indices[114];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_94_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_94_model_points[62];
+extern NJS_MODEL metal_harbor_scene_geometry_object_94_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_94;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_95[1];
+extern Sint16 metal_harbor_scene_geometry_object_95_model_meshes_1_indices[40];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_95_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_95_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_95_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_95;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_96[1];
+extern Sint16 metal_harbor_scene_geometry_object_96_model_meshes_1_indices[104];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_96_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_96_model_points[55];
+extern NJS_MODEL metal_harbor_scene_geometry_object_96_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_96;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_97[1];
+extern Sint16 metal_harbor_scene_geometry_model_97_meshes_1_indices[34];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_97_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_39[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_39;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_97;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_98[1];
+extern Sint16 metal_harbor_scene_geometry_object_98_model_meshes_1_indices[106];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_98_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_98_model_points[53];
+extern NJS_MODEL metal_harbor_scene_geometry_object_98_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_98;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_99[1];
+extern Sint16 metal_harbor_scene_geometry_object_99_model_meshes_1_indices[16];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_99_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_99_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_99_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_99;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_100[1];
+extern Sint16 metal_harbor_scene_geometry_object_100_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_100_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_100_model_points[30];
+extern NJS_MODEL metal_harbor_scene_geometry_object_100_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_100;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_101[1];
+extern Sint16 metal_harbor_scene_geometry_object_101_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_101_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_101_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_101_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_101;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_102[1];
+extern Sint16 metal_harbor_scene_geometry_object_102_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_102_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_102_model_points[12];
+extern NJS_MODEL metal_harbor_scene_geometry_object_102_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_102;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_103[1];
+extern Sint16 metal_harbor_scene_geometry_object_103_model_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_103_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_103_model_points[4];
+extern NJS_MODEL metal_harbor_scene_geometry_object_103_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_103;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_104[1];
+extern Sint16 metal_harbor_scene_geometry_object_104_model_meshes_1_indices[62];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_104_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_104_model_points[45];
+extern NJS_MODEL metal_harbor_scene_geometry_object_104_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_104;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_105[1];
+extern Sint16 metal_harbor_scene_geometry_model_105_meshes_1_indices[64];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_105_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_40[40];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_40;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_105;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_106[1];
+extern Sint16 metal_harbor_scene_geometry_object_106_model_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_106_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_106_model_points[20];
+extern NJS_MODEL metal_harbor_scene_geometry_object_106_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_106;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_107[1];
+extern Sint16 metal_harbor_scene_geometry_object_107_model_meshes_1_indices[80];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_107_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_107_model_points[35];
+extern NJS_MODEL metal_harbor_scene_geometry_object_107_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_107;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_108[1];
+extern Sint16 metal_harbor_scene_geometry_object_108_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_108_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_108_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_108_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_108;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_109[1];
+extern Sint16 metal_harbor_scene_geometry_object_109_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_109_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_109_model_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_object_109_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_109;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_110[1];
+extern Sint16 metal_harbor_scene_geometry_object_110_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_110_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_110_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_110_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_110;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_111[1];
+extern Sint16 metal_harbor_scene_geometry_object_111_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_111_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_111_model_points[12];
+extern NJS_MODEL metal_harbor_scene_geometry_object_111_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_111;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_112[1];
+extern Sint16 metal_harbor_scene_geometry_object_112_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_112_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_112_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_112_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_112;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_113[1];
+extern Sint16 metal_harbor_scene_geometry_object_113_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_113_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_113_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_113_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_113;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_114[1];
+extern Sint16 metal_harbor_scene_geometry_object_114_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_114_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_114_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_114_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_114;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_115[1];
+extern Sint16 metal_harbor_scene_geometry_object_115_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_115_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_115_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_115_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_115;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_116[1];
+extern Sint16 metal_harbor_scene_geometry_object_116_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_116_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_116_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_116_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_116;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_117[1];
+extern Sint16 metal_harbor_scene_geometry_object_117_model_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_117_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_117_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_117_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_117;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_118[1];
+extern Sint16 metal_harbor_scene_geometry_model_118_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_118_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_118_points[32];
+extern NJS_MODEL metal_harbor_scene_geometry_model_118;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_118;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_119[1];
+extern Sint16 metal_harbor_scene_geometry_object_119_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_119_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_41[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_41;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_119;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_120[1];
+extern Sint16 metal_harbor_scene_geometry_object_120_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_120_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_120_model_points[52];
+extern NJS_MODEL metal_harbor_scene_geometry_object_120_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_120;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_121[1];
+extern Sint16 metal_harbor_scene_geometry_object_121_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_121_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_42[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_42;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_121;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_122[1];
+extern Sint16 metal_harbor_scene_geometry_model_122_meshes_1_indices[64];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_122_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_43[24];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_43;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_122;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_123[1];
+extern Sint16 metal_harbor_scene_geometry_object_123_model_meshes_1_indices[28];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_123_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_44[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_44;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_123;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_124[1];
+extern Sint16 metal_harbor_scene_geometry_object_124_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_124_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_45[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_45;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_124;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_125[1];
+extern Sint16 metal_harbor_scene_geometry_model_125_meshes_1_indices[56];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_125_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_46[40];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_46;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_125;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_126[1];
+extern Sint16 metal_harbor_scene_geometry_object_126_model_meshes_1_indices[6];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_126_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_47[4];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_47;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_126;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_127[1];
+extern Sint16 metal_harbor_scene_geometry_object_127_model_meshes_1_indices[46];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_127_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_48[24];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_48;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_127;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_128[1];
+extern Sint16 metal_harbor_scene_geometry_object_128_model_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_128_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_128_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_128_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_128;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_129[1];
+extern Sint16 metal_harbor_scene_geometry_model_129_meshes_1_indices[206];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_129_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_49[89];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_49;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_129;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_130[1];
+extern Sint16 metal_harbor_scene_geometry_model_130_meshes_1_indices[18];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_130_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_130_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_model_130;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_130;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_131[1];
+extern Sint16 metal_harbor_scene_geometry_object_131_model_meshes_1_indices[26];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_131_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_50[15];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_50;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_131;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_132[1];
+extern Sint16 metal_harbor_scene_geometry_model_132_meshes_1_indices[60];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_132_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_51[28];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_51;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_132;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_133[1];
+extern Sint16 metal_harbor_scene_geometry_object_133_model_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_133_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_133_model_points[20];
+extern NJS_MODEL metal_harbor_scene_geometry_object_133_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_133;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_134[1];
+extern Sint16 metal_harbor_scene_geometry_object_134_model_meshes_1_indices[66];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_134_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_52[28];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_52;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_134;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_135[1];
+extern Sint16 metal_harbor_scene_geometry_model_135_meshes_1_indices[140];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_135_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_135_points[80];
+extern NJS_MODEL metal_harbor_scene_geometry_model_135;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_135;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_136[1];
+extern Sint16 metal_harbor_scene_geometry_model_136_meshes_1_indices[50];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_136_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_model_136_points[16];
+extern NJS_MODEL metal_harbor_scene_geometry_model_136;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_136;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_137[1];
+extern Sint16 metal_harbor_scene_geometry_object_137_model_meshes_1_indices[36];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_137_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_53[17];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_53;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_137;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_138[1];
+extern Sint16 metal_harbor_scene_geometry_model_138_meshes_1_indices[22];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_138_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_54[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_54;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_138;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_139[1];
+extern Sint16 metal_harbor_scene_geometry_model_139_meshes_1_indices[48];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_139_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_55[16];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_55;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_139;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_140[1];
+extern Sint16 metal_harbor_scene_geometry_model_140_meshes_1_indices[12];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_140_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_56[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_56;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_140;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_141[1];
+extern Sint16 metal_harbor_scene_geometry_object_141_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_141_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_57[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_57;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_141;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_142[1];
+extern Sint16 metal_harbor_scene_geometry_object_142_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_142_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_142_model_points[52];
+extern NJS_MODEL metal_harbor_scene_geometry_object_142_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_142;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_143[1];
+extern Sint16 metal_harbor_scene_geometry_object_143_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_143_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_58[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_58;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_143;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_144[1];
+extern Sint16 metal_harbor_scene_geometry_object_144_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_144_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_59[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_59;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_144;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_145[1];
+extern Sint16 metal_harbor_scene_geometry_object_145_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_145_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_60[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_60;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_145;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_146[1];
+extern Sint16 metal_harbor_scene_geometry_object_146_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_146_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_61[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_61;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_146;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_147[1];
+extern Sint16 metal_harbor_scene_geometry_object_147_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_147_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_147_model_points[52];
+extern NJS_MODEL metal_harbor_scene_geometry_object_147_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_147;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_148[1];
+extern Sint16 metal_harbor_scene_geometry_object_148_model_meshes_1_indices[82];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_148_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_62[52];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_62;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_148;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_149[1];
+extern Sint16 metal_harbor_scene_geometry_object_149_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_149_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_63[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_63;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_149;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_150[1];
+extern Sint16 metal_harbor_scene_geometry_object_150_model_meshes_1_indices[10];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_object_150_model_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_object_150_model_points[8];
+extern NJS_MODEL metal_harbor_scene_geometry_object_150_model;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_150;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_151[1];
+extern Sint16 metal_harbor_scene_geometry_model_151_meshes_1_indices[42];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_151_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_64[17];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_64;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_151;
+extern NJS_MATERIAL metal_harbor_scene_geometry_ninja_materials_152[1];
+extern Sint16 metal_harbor_scene_geometry_model_152_meshes_1_indices[14];
+extern NJS_MESHSET_GC24 metal_harbor_scene_geometry_model_152_meshes[1];
+extern NJS_POINT3 metal_harbor_scene_geometry_points_65[8];
+extern NJS_MODEL metal_harbor_scene_geometry_ninja_models_65;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_152;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_174;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_175;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_176;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_177;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_178;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_179;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_180;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_181;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_182;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_183;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_184;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_185;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_186;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_187;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_188;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_189;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_190;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_191;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_192;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_193;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_194;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_195;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_196;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_197;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_198;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_199;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_200;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_201;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_202;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_203;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_204;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_205;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_206;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_207;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_208;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_209;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_210;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_211;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_212;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_213;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_214;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_215;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_216;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_217;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_218;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_219;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_220;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_221;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_222;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_223;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_224;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_225;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_226;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_227;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_228;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_229;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_230;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_231;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_232;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_233;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_234;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_235;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_236;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_237;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_238;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_239;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_240;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_241;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_242;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_243;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_244;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_245;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_246;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_247;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_248;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_249;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_250;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_251;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_252;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_253;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_254;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_255;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_256;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_257;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_258;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_259;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_260;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_261;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_262;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_263;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_264;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_265;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_266;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_267;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_268;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_269;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_270;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_271;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_272;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_273;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_274;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_275;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_276;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_277;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_278;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_279;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_280;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_281;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_282;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_283;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_284;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_285;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_286;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_287;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_288;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_289;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_290;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_291;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_292;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_293;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_294;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_295;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_296;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_297;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_298;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_299;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_300;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_301;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_302;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_303;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_304;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_305;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_306;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_307;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_308;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_309;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_310;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_311;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_312;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_313;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_314;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_315;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_316;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_317;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_318;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_319;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_320;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_321;
+extern GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_322;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_323;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_324;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_325;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_326;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_327;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_328;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_329;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_330;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_331;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_332;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_333;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_334;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_335;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_336;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_337;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_338;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_339;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_340;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_341;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_342;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_343;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_344;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_345;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_346;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_347;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_348;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_349;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_350;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_351;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_352;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_353;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_354;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_355;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_356;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_357;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_358;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_359;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_360;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_361;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_362;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_363;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_364;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_365;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_366;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_367;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_368;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_369;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_370;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_371;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_372;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_373;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_374;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_375;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_376;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_377;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_378;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_379;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_380;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_381;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_382;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_383;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_384;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_385;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_386;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_387;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_388;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_389;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_390;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_391;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_392;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_393;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_394;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_395;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_396;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_397;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_398;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_399;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_400;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_401;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_402;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_403;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_404;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_405;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_406;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_407;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_408;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_409;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_410;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_411;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_412;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_413;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_414;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_415;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_416;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_417;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_418;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_419;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_420;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_421;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_422;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_423;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_424;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_425;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_426;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_427;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_428;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_429;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_430;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_431;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_432;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_433;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_434;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_435;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_436;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_437;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_438;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_439;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_440;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_441;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_442;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_443;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_444;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_445;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_446;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_447;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_448;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_449;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_450;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_451;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_452;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_453;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_454;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_455;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_456;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_457;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_458;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_459;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_460;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_461;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_462;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_463;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_464;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_465;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_466;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_467;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_468;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_469;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_470;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_471;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_472;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_473;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_474;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_475;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_476;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_477;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_478;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_479;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_480;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_481;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_482;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_483;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_484;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_485;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_486;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_487;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_488;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_489;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_490;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_491;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_492;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_493;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_494;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_495;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_496;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_497;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_498;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_499;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_500;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_501;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_502;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_503;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_504;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_505;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_506;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_507;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_508;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_509;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_510;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_511;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_512;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_513;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_514;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_515;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_516;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_517;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_518;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_519;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_520;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_521;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_522;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_523;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_524;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_525;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_526;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_527;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_528;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_529;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_530;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_531;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_532;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_533;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_534;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_535;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_536;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_537;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_538;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_539;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_540;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_541;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_542;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_543;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_544;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_545;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_546;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_547;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_548;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_549;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_550;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_551;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_552;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_553;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_554;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_555;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_556;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_557;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_558;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_559;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_560;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_561;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_562;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_563;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_564;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_565;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_566;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_567;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_568;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_569;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_570;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_571;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_572;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_573;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_574;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_575;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_576;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_577;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_578;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_579;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_580;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_581;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_582;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_583;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_584;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_585;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_586;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_587;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_588;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_589;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_590;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_591;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_592;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_593;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_594;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_595;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_596;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_597;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_598;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_599;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_600;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_601;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_602;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_603;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_604;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_605;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_606;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_607;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_608;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_609;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_610;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_611;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_612;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_613;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_614;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_615;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_616;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_617;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_618;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_619;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_620;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_621;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_622;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_623;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_624;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_625;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_626;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_627;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_628;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_629;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_630;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_631;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_632;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_633;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_634;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_635;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_636;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_637;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_638;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_639;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_640;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_641;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_642;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_643;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_644;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_645;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_646;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_647;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_648;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_649;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_650;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_651;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_652;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_653;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_654;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_655;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_656;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_657;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_658;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_659;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_660;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_661;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_662;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_663;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_664;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_665;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_666;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_667;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_668;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_669;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_670;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_671;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_672;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_673;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_674;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_675;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_676;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_677;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_678;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_679;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_680;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_681;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_682;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_683;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_684;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_685;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_686;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_687;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_688;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_689;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_690;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_691;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_692;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_693;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_694;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_695;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_696;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_697;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_698;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_699;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_700;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_701;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_702;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_703;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_704;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_705;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_706;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_707;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_708;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_709;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_710;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_711;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_712;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_713;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_714;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_715;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_716;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_717;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_718;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_719;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_720;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_721;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_722;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_723;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_724;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_725;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_726;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_727;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_728;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_729;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_730;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_731;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_732;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_733;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_734;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_735;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_736;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_737;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_738;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_739;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_740;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_741;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_742;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_743;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_744;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_745;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_746;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_747;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_748;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_749;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_750;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_751;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_752;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_753;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_754;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_755;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_756;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_757;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_758;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_759;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_760;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_761;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_762;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_763;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_764;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_765;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_766;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_767;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_768;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_769;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_770;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_771;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_772;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_773;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_774;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_775;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_776;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_777;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_778;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_779;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_780;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_781;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_782;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_783;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_784;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_785;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_786;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_787;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_788;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_789;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_790;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_791;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_792;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_793;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_794;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_795;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_796;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_797;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_798;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_799;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_800;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_801;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_802;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_803;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_804;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_805;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_806;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_807;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_808;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_809;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_810;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_811;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_812;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_813;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_814;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_815;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_816;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_817;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_818;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_819;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_820;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_821;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_822;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_823;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_824;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_825;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_826;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_827;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_828;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_829;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_830;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_831;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_832;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_833;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_834;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_835;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_836;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_837;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_838;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_839;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_840;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_841;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_842;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_843;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_844;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_845;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_846;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_847;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_848;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_849;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_850;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_851;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_852;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_853;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_854;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_855;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_856;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_857;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_858;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_859;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_860;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_861;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_862;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_863;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_864;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_865;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_866;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_867;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_868;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_869;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_870;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_871;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_872;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_873;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_874;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_875;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_876;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_877;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_878;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_879;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_880;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_881;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_882;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_883;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_884;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_885;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_886;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_887;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_888;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_889;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_890;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_891;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_892;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_893;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_894;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_895;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_896;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_897;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_898;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_899;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_900;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_901;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_902;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_903;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_904;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_905;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_906;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_907;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_908;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_909;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_910;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_911;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_912;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_913;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_914;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_915;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_916;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_917;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_918;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_919;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_920;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_921;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_922;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_923;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_924;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_925;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_926;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_927;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_928;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_929;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_930;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_931;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_932;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_933;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_934;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_935;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_936;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_937;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_938;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_939;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_940;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_941;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_942;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_943;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_944;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_945;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_946;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_947;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_948;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_949;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_950;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_951;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_952;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_953;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_954;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_955;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_956;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_957;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_958;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_959;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_960;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_961;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_962;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_963;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_964;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_965;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_966;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_967;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_968;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_969;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_970;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_971;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_972;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_973;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_974;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_975;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_976;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_977;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_978;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_979;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_980;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_981;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_982;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_983;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_984;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_985;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_986;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_987;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_988;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_989;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_990;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_991;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_992;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_993;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_994;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_995;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_996;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_997;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_998;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_999;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1000;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1001;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1002;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1003;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1004;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1005;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1006;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1007;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1008;
+extern GJS_OBJECT metal_harbor_scene_geometry_object_1009;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_153;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_154;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_155;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_156;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_157;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_158;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_159;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_160;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_161;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_162;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_163;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_164;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_165;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_166;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_167;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_168;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_169;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_170;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_171;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_172;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_173;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_174;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_175;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_176;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_177;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_178;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_179;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_180;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_181;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_182;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_183;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_184;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_185;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_186;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_187;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_188;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_189;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_190;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_191;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_192;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_193;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_194;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_195;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_196;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_197;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_198;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_199;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_200;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_201;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_202;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_203;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_204;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_205;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_206;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_207;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_208;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_209;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_210;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_211;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_212;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_213;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_214;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_215;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_216;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_217;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_218;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_219;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_220;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_221;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_222;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_223;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_224;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_225;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_226;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_227;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_228;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_229;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_230;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_231;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_232;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_233;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_234;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_235;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_236;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_237;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_238;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_239;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_240;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_241;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_242;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_243;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_244;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_245;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_246;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_247;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_248;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_249;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_250;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_251;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_252;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_253;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_254;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_255;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_256;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_257;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_258;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_259;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_260;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_261;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_262;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_263;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_264;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_265;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_266;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_267;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_268;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_269;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_270;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_271;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_272;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_273;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_274;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_275;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_276;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_277;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_278;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_279;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_280;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_281;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_282;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_283;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_284;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_285;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_286;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_287;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_288;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_289;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_290;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_291;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_292;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_293;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_294;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_295;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_296;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_297;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_298;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_299;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_300;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_301;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_302;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_303;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_304;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_305;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_306;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_307;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_308;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_309;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_310;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_311;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_312;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_313;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_314;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_315;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_316;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_317;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_318;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_319;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_320;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_321;
+extern NJS_OBJECT metal_harbor_scene_geometry_objects_322;
+extern OBJ_LANDENTRY metal_harbor_scene_geometry_land_entries[1331];
+extern char metal_harbor_landtx10_label[9];
+extern OBJ_LANDTABLE metal_harbor_scene_geometry_land_table;
+
+char metal_harbor_pr128_12_label_1[9] __attribute__((aligned(4))) = "pr128_12";
+
+char metal_harbor_pr128_14_label_1[9] __attribute__((aligned(4))) = "pr128_14";
+
+char metal_harbor_pr128_15_label_1[9] __attribute__((aligned(4))) = "pr128_15";
+
+char metal_harbor_pr128_16_label[9] __attribute__((aligned(4))) = "pr128_16";
+
+char metal_harbor_pr128_17_label_1[9] __attribute__((aligned(4))) = "pr128_17";
+
+char metal_harbor_pr128_18_label[9] __attribute__((aligned(4))) = "pr128_18";
+
+char metal_harbor_pr128_20_label[9] __attribute__((aligned(4))) = "pr128_20";
+
+char metal_harbor_pr128_21_label[9] __attribute__((aligned(4))) = "pr128_21";
+
+char metal_harbor_pr128_22_label_1[9] __attribute__((aligned(4))) = "pr128_22";
+
+char metal_harbor_pr128_23_label_1[9] __attribute__((aligned(4))) = "pr128_23";
+
+char metal_harbor_pr128_24_label[9] __attribute__((aligned(4))) = "pr128_24";
+
+char metal_harbor_pr128_25_label[9] __attribute__((aligned(4))) = "pr128_25";
+
+char metal_harbor_pr128_26_label[9] __attribute__((aligned(4))) = "pr128_26";
+
+char metal_harbor_pr128_27_label_1[9] __attribute__((aligned(4))) = "pr128_27";
+
+char metal_harbor_pr128_28_label_1[9] __attribute__((aligned(4))) = "pr128_28";
+
+char metal_harbor_pr128_32_label[9] __attribute__((aligned(4))) = "pr128_32";
+
+char metal_harbor_pr128_33_label[9] __attribute__((aligned(4))) = "pr128_33";
+
+char metal_harbor_pr128_34_label_1[9] __attribute__((aligned(4))) = "pr128_34";
+
+char metal_harbor_pr128_35_label[9] __attribute__((aligned(4))) = "pr128_35";
+
+char metal_harbor_pr128_37_label[9] __attribute__((aligned(4))) = "pr128_37";
+
+char metal_harbor_pr128_5_label_1[8] __attribute__((aligned(4))) = "pr128_5";
+
+char metal_harbor_pr128_6_label_1[8] __attribute__((aligned(4))) = "pr128_6";
+
+char metal_harbor_pr128_7_label_1[8] __attribute__((aligned(4))) = "pr128_7";
+
+char metal_harbor_pr128_8_label_1[8] __attribute__((aligned(4))) = "pr128_8";
+
+char metal_harbor_pr256_2_label_1[8] __attribute__((aligned(4))) = "pr256_2";
+
+char metal_harbor_pr256_5_label[8] __attribute__((aligned(4))) = "pr256_5";
+
+char metal_harbor_pr256_7_label[8] __attribute__((aligned(4))) = "pr256_7";
+
+char metal_harbor_pr32_1_label_1[7] __attribute__((aligned(4))) = "pr32_1";
+
+char metal_harbor_pr32_2_label_1[7] __attribute__((aligned(4))) = "pr32_2";
+
+char metal_harbor_pr32_3_label_1[7] __attribute__((aligned(4))) = "pr32_3";
+
+char metal_harbor_pr32_4_label_1[7] __attribute__((aligned(4))) = "pr32_4";
+
+char metal_harbor_pr64_1_label[7] __attribute__((aligned(4))) = "pr64_1";
+
+char metal_harbor_pr64_10_label[8] __attribute__((aligned(4))) = "pr64_10";
+
+char metal_harbor_pr64_11_label_1[8] __attribute__((aligned(4))) = "pr64_11";
+
+char metal_harbor_pr64_12_label_1[8] __attribute__((aligned(4))) = "pr64_12";
+
+char metal_harbor_pr64_14_label_1[8] __attribute__((aligned(4))) = "pr64_14";
+
+char metal_harbor_pr64_15_label_1[8] __attribute__((aligned(4))) = "pr64_15";
+
+char metal_harbor_pr64_16_label[8] __attribute__((aligned(4))) = "pr64_16";
+
+char metal_harbor_pr64_17_label_1[8] __attribute__((aligned(4))) = "pr64_17";
+
+char metal_harbor_pr64_18_label_1[8] __attribute__((aligned(4))) = "pr64_18";
+
+char metal_harbor_pr64_19_label_1[8] __attribute__((aligned(4))) = "pr64_19";
+
+char metal_harbor_pr64_20_label_1[8] __attribute__((aligned(4))) = "pr64_20";
+
+char metal_harbor_pr64_21_label_1[8] __attribute__((aligned(4))) = "pr64_21";
+
+char metal_harbor_pr64_23_label[8] __attribute__((aligned(4))) = "pr64_23";
+
+char metal_harbor_pr64_3_label_1[7] __attribute__((aligned(4))) = "pr64_3";
+
+char metal_harbor_pr64_9_label[7] __attribute__((aligned(4))) = "pr64_9";
+
+char metal_harbor_pr_2kage32_label[11] __attribute__((aligned(4))) = "pr_2kage32";
+
+char metal_harbor_pr_3kage32_label_1[11] __attribute__((aligned(4))) = "pr_3kage32";
+
+char metal_harbor_pr_kage32_label_1[10] __attribute__((aligned(4))) = "pr_kage32";
+
+char metal_harbor_pr128_29_label_1[9] __attribute__((aligned(4))) = "pr128_29";
+
+NJS_TEXNAME metal_harbor_scene_geometry_texture_list_names[50] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_texture_list_names.inc"
+    { metal_harbor_scene_geometry_texture_list_names_fields_0(metal_harbor_pr128_12_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_1(metal_harbor_pr128_14_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_2(metal_harbor_pr128_15_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_3(metal_harbor_pr128_16_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_4(metal_harbor_pr128_17_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_5(metal_harbor_pr128_18_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_6(metal_harbor_pr128_20_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_7(metal_harbor_pr128_21_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_8(metal_harbor_pr128_22_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_9(metal_harbor_pr128_23_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_10(metal_harbor_pr128_24_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_11(metal_harbor_pr128_25_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_12(metal_harbor_pr128_26_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_13(metal_harbor_pr128_27_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_14(metal_harbor_pr128_28_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_15(metal_harbor_pr128_32_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_16(metal_harbor_pr128_33_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_17(metal_harbor_pr128_34_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_18(metal_harbor_pr128_35_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_19(metal_harbor_pr128_37_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_20(metal_harbor_pr128_5_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_21(metal_harbor_pr128_6_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_22(metal_harbor_pr128_7_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_23(metal_harbor_pr128_8_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_24(metal_harbor_pr256_2_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_25(metal_harbor_pr256_5_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_26(metal_harbor_pr256_7_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_27(metal_harbor_pr32_1_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_28(metal_harbor_pr32_2_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_29(metal_harbor_pr32_3_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_30(metal_harbor_pr32_4_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_31(metal_harbor_pr64_1_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_32(metal_harbor_pr64_10_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_33(metal_harbor_pr64_11_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_34(metal_harbor_pr64_12_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_35(metal_harbor_pr64_14_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_36(metal_harbor_pr64_15_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_37(metal_harbor_pr64_16_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_38(metal_harbor_pr64_17_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_39(metal_harbor_pr64_18_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_40(metal_harbor_pr64_19_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_41(metal_harbor_pr64_20_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_42(metal_harbor_pr64_21_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_43(metal_harbor_pr64_23_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_44(metal_harbor_pr64_3_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_45(metal_harbor_pr64_9_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_46(metal_harbor_pr_2kage32_label) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_47(metal_harbor_pr_3kage32_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_48(metal_harbor_pr_kage32_label_1) },
+    { metal_harbor_scene_geometry_texture_list_names_fields_49(metal_harbor_pr128_29_label_1) },
+};
+
+NJS_TEXLIST metal_harbor_scene_geometry_texture_list = {
+#include "assets/stg10D/metal_harbor_scene_geometry_texture_list.inc"
+    metal_harbor_scene_geometry_texture_list_fields_0(metal_harbor_scene_geometry_texture_list_names)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_1_1_components[18] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_1_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_vertex_arrays_1_2_components[18] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_1_2_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_1[3] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_vertex_arrays_1.inc"
+    { metal_harbor_scene_geometry_vertex_arrays_1_fields_0(metal_harbor_scene_geometry_vertex_arrays_1_1_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_1_fields_1(metal_harbor_scene_geometry_vertex_arrays_1_2_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_1_fields_2(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_1_1_materials[7] = {
+ASSET_metal_harbor_scene_geometry_meshes_1_1_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_1_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_1_1_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_1[1] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_1.inc"
+    { metal_harbor_scene_geometry_meshes_1_fields_0(metal_harbor_scene_geometry_meshes_1_1_materials, metal_harbor_scene_geometry_meshes_1_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_ginja_models_1 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_models_1.inc"
+    metal_harbor_scene_geometry_ginja_models_1_fields_0(metal_harbor_scene_geometry_vertex_arrays_1, NULL, metal_harbor_scene_geometry_meshes_1, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_1 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_1.inc"
+    metal_harbor_scene_geometry_ginja_objects_1_fields_0(&metal_harbor_scene_geometry_ginja_models_1, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_2_1_components[29] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_2_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_vertex_arrays_2_2_components[29] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_2_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_vertex_arrays_2_3_components[36] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_2_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_2[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_vertex_arrays_2.inc"
+    { metal_harbor_scene_geometry_vertex_arrays_2_fields_0(metal_harbor_scene_geometry_vertex_arrays_2_1_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_2_fields_1(metal_harbor_scene_geometry_vertex_arrays_2_2_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_2_fields_2(metal_harbor_scene_geometry_vertex_arrays_2_3_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_2_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_2_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_2_materials[2] = {
+ASSET_metal_harbor_scene_geometry_meshes_2_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_4_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_2_4_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_2_5_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_2_5_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_2_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_2_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_2_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_2_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_2_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_2_3_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_2_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_2_4_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_2_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_2_5_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_2[5] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_2.inc"
+    { metal_harbor_scene_geometry_meshes_2_fields_0(metal_harbor_scene_geometry_meshes_2_1_materials, metal_harbor_scene_geometry_meshes_2_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_2_fields_1(metal_harbor_scene_geometry_meshes_2_2_materials, metal_harbor_scene_geometry_meshes_2_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_2_fields_2(NULL, metal_harbor_scene_geometry_meshes_2_3_display_list) },
+    { metal_harbor_scene_geometry_meshes_2_fields_3(metal_harbor_scene_geometry_meshes_2_4_materials, metal_harbor_scene_geometry_meshes_2_4_display_list) },
+    { metal_harbor_scene_geometry_meshes_2_fields_4(metal_harbor_scene_geometry_meshes_2_5_materials, metal_harbor_scene_geometry_meshes_2_5_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_ginja_models_2 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_models_2.inc"
+    metal_harbor_scene_geometry_ginja_models_2_fields_0(metal_harbor_scene_geometry_vertex_arrays_2, NULL, metal_harbor_scene_geometry_meshes_2, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_2 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_2.inc"
+    metal_harbor_scene_geometry_ginja_objects_2_fields_0(&metal_harbor_scene_geometry_ginja_models_2, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_model_3_vertex_arrays_1_components[58] = {
+ASSET_metal_harbor_scene_geometry_model_3_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_model_3_vertex_arrays_2_components[58] = {
+ASSET_metal_harbor_scene_geometry_model_3_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_model_3_vertex_arrays_3_components[60] = {
+ASSET_metal_harbor_scene_geometry_model_3_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_model_3_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_model_3_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_model_3_vertex_arrays_fields_0(metal_harbor_scene_geometry_model_3_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_model_3_vertex_arrays_fields_1(metal_harbor_scene_geometry_model_3_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_model_3_vertex_arrays_fields_2(metal_harbor_scene_geometry_model_3_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_model_3_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_3_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_3_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_3_2_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_3_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_3_3_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_3_3_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_3_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_3_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_3_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_3_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_3_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_3_3_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_3[3] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_3.inc"
+    { metal_harbor_scene_geometry_meshes_3_fields_0(metal_harbor_scene_geometry_meshes_3_1_materials, metal_harbor_scene_geometry_meshes_3_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_3_fields_1(metal_harbor_scene_geometry_meshes_3_2_materials, metal_harbor_scene_geometry_meshes_3_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_3_fields_2(metal_harbor_scene_geometry_meshes_3_3_materials, metal_harbor_scene_geometry_meshes_3_3_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_model_3 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_model_3.inc"
+    metal_harbor_scene_geometry_model_3_fields_0(metal_harbor_scene_geometry_model_3_vertex_arrays, NULL, metal_harbor_scene_geometry_meshes_3, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_3 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_3.inc"
+    metal_harbor_scene_geometry_ginja_objects_3_fields_0(&metal_harbor_scene_geometry_model_3, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_object_4_model_vertex_arrays_1_components[83] = {
+ASSET_metal_harbor_scene_geometry_object_4_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_object_4_model_vertex_arrays_2_components[83] = {
+ASSET_metal_harbor_scene_geometry_object_4_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_object_4_model_vertex_arrays_3_components[152] = {
+ASSET_metal_harbor_scene_geometry_object_4_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_object_4_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_4_model_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_object_4_model_vertex_arrays_fields_0(metal_harbor_scene_geometry_object_4_model_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_object_4_model_vertex_arrays_fields_1(metal_harbor_scene_geometry_object_4_model_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_object_4_model_vertex_arrays_fields_2(metal_harbor_scene_geometry_object_4_model_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_object_4_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_2_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_3_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_3_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_4_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_4_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_5_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_5_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_6_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_6_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_7_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_7_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_8_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_8_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_9_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_9_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_4_10_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_4_10_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_1_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_2_display_list[128] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_3_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_3_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_4_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_4_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_5_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_6_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_6_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_7_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_7_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_8_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_8_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_9_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_9_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_4_10_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_4_10_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_4[10] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_4.inc"
+    { metal_harbor_scene_geometry_meshes_4_fields_0(metal_harbor_scene_geometry_meshes_4_1_materials, metal_harbor_scene_geometry_meshes_4_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_1(metal_harbor_scene_geometry_meshes_4_2_materials, metal_harbor_scene_geometry_meshes_4_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_2(metal_harbor_scene_geometry_meshes_4_3_materials, metal_harbor_scene_geometry_meshes_4_3_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_3(metal_harbor_scene_geometry_meshes_4_4_materials, metal_harbor_scene_geometry_meshes_4_4_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_4(metal_harbor_scene_geometry_meshes_4_5_materials, metal_harbor_scene_geometry_meshes_4_5_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_5(metal_harbor_scene_geometry_meshes_4_6_materials, metal_harbor_scene_geometry_meshes_4_6_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_6(metal_harbor_scene_geometry_meshes_4_7_materials, metal_harbor_scene_geometry_meshes_4_7_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_7(metal_harbor_scene_geometry_meshes_4_8_materials, metal_harbor_scene_geometry_meshes_4_8_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_8(metal_harbor_scene_geometry_meshes_4_9_materials, metal_harbor_scene_geometry_meshes_4_9_display_list) },
+    { metal_harbor_scene_geometry_meshes_4_fields_9(metal_harbor_scene_geometry_meshes_4_10_materials, metal_harbor_scene_geometry_meshes_4_10_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_object_4_model = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_4_model.inc"
+    metal_harbor_scene_geometry_object_4_model_fields_0(metal_harbor_scene_geometry_object_4_model_vertex_arrays, NULL, metal_harbor_scene_geometry_meshes_4, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_4 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_4.inc"
+    metal_harbor_scene_geometry_ginja_objects_4_fields_0(&metal_harbor_scene_geometry_object_4_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_object_5_model_vertex_arrays_1_components[6] = {
+ASSET_metal_harbor_scene_geometry_object_5_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_object_5_model_vertex_arrays_2_components[6] = {
+ASSET_metal_harbor_scene_geometry_object_5_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_object_5_model_vertex_arrays_3_components[6] = {
+ASSET_metal_harbor_scene_geometry_object_5_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_object_5_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_5_model_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_object_5_model_vertex_arrays_fields_0(metal_harbor_scene_geometry_object_5_model_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_object_5_model_vertex_arrays_fields_1(metal_harbor_scene_geometry_object_5_model_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_object_5_model_vertex_arrays_fields_2(metal_harbor_scene_geometry_object_5_model_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_object_5_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_5_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_5_1_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_5_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_5_1_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_5[1] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_5.inc"
+    { metal_harbor_scene_geometry_meshes_5_fields_0(metal_harbor_scene_geometry_meshes_5_1_materials, metal_harbor_scene_geometry_meshes_5_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_object_5_model = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_5_model.inc"
+    metal_harbor_scene_geometry_object_5_model_fields_0(metal_harbor_scene_geometry_object_5_model_vertex_arrays, NULL, NULL, metal_harbor_scene_geometry_meshes_5)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_5 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_5.inc"
+    metal_harbor_scene_geometry_ginja_objects_5_fields_0(&metal_harbor_scene_geometry_object_5_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_3_1_components[28] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_3_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_vertex_arrays_3_2_components[28] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_3_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_vertex_arrays_3_3_components[42] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_3_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_3[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_vertex_arrays_3.inc"
+    { metal_harbor_scene_geometry_vertex_arrays_3_fields_0(metal_harbor_scene_geometry_vertex_arrays_3_1_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_3_fields_1(metal_harbor_scene_geometry_vertex_arrays_3_2_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_3_fields_2(metal_harbor_scene_geometry_vertex_arrays_3_3_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_3_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_6_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_6_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_6_2_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_6_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_6_3_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_6_3_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_6_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_6_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_6_2_display_list[96] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_6_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_6_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_6_3_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_6_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_6_4_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_6_5_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_6_5_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_6[5] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_6.inc"
+    { metal_harbor_scene_geometry_meshes_6_fields_0(metal_harbor_scene_geometry_meshes_6_1_materials, metal_harbor_scene_geometry_meshes_6_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_6_fields_1(metal_harbor_scene_geometry_meshes_6_2_materials, metal_harbor_scene_geometry_meshes_6_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_6_fields_2(metal_harbor_scene_geometry_meshes_6_3_materials, metal_harbor_scene_geometry_meshes_6_3_display_list) },
+    { metal_harbor_scene_geometry_meshes_6_fields_3(NULL, metal_harbor_scene_geometry_meshes_6_4_display_list) },
+    { metal_harbor_scene_geometry_meshes_6_fields_4(NULL, metal_harbor_scene_geometry_meshes_6_5_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_ginja_models_3 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_models_3.inc"
+    metal_harbor_scene_geometry_ginja_models_3_fields_0(metal_harbor_scene_geometry_vertex_arrays_3, NULL, metal_harbor_scene_geometry_meshes_6, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_6 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_6.inc"
+    metal_harbor_scene_geometry_ginja_objects_6_fields_0(&metal_harbor_scene_geometry_ginja_models_3, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_object_7_model_vertex_arrays_1_components[12] = {
+ASSET_metal_harbor_scene_geometry_object_7_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_object_7_model_vertex_arrays_2_components[12] = {
+ASSET_metal_harbor_scene_geometry_object_7_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_object_7_model_vertex_arrays_3_components[12] = {
+ASSET_metal_harbor_scene_geometry_object_7_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_object_7_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_7_model_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_object_7_model_vertex_arrays_fields_0(metal_harbor_scene_geometry_object_7_model_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_object_7_model_vertex_arrays_fields_1(metal_harbor_scene_geometry_object_7_model_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_object_7_model_vertex_arrays_fields_2(metal_harbor_scene_geometry_object_7_model_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_object_7_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_7_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_7_1_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_7_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_7_1_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_7[1] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_7.inc"
+    { metal_harbor_scene_geometry_meshes_7_fields_0(metal_harbor_scene_geometry_meshes_7_1_materials, metal_harbor_scene_geometry_meshes_7_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_object_7_model = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_7_model.inc"
+    metal_harbor_scene_geometry_object_7_model_fields_0(metal_harbor_scene_geometry_object_7_model_vertex_arrays, NULL, NULL, metal_harbor_scene_geometry_meshes_7)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_7 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_7.inc"
+    metal_harbor_scene_geometry_ginja_objects_7_fields_0(&metal_harbor_scene_geometry_object_7_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_object_8_model_vertex_arrays_1_components[22] = {
+ASSET_metal_harbor_scene_geometry_object_8_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_object_8_model_vertex_arrays_2_components[22] = {
+ASSET_metal_harbor_scene_geometry_object_8_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_object_8_model_vertex_arrays_3_components[32] = {
+ASSET_metal_harbor_scene_geometry_object_8_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_object_8_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_8_model_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_object_8_model_vertex_arrays_fields_0(metal_harbor_scene_geometry_object_8_model_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_object_8_model_vertex_arrays_fields_1(metal_harbor_scene_geometry_object_8_model_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_object_8_model_vertex_arrays_fields_2(metal_harbor_scene_geometry_object_8_model_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_object_8_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_8_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_2_materials[2] = {
+ASSET_metal_harbor_scene_geometry_meshes_8_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_3_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_8_3_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_8_5_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_8_5_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_8_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_8_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_8_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_8_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_8_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_8_3_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_8_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_8_4_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_8_5_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_8_5_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_8[5] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_8.inc"
+    { metal_harbor_scene_geometry_meshes_8_fields_0(metal_harbor_scene_geometry_meshes_8_1_materials, metal_harbor_scene_geometry_meshes_8_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_8_fields_1(metal_harbor_scene_geometry_meshes_8_2_materials, metal_harbor_scene_geometry_meshes_8_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_8_fields_2(metal_harbor_scene_geometry_meshes_8_3_materials, metal_harbor_scene_geometry_meshes_8_3_display_list) },
+    { metal_harbor_scene_geometry_meshes_8_fields_3(NULL, metal_harbor_scene_geometry_meshes_8_4_display_list) },
+    { metal_harbor_scene_geometry_meshes_8_fields_4(metal_harbor_scene_geometry_meshes_8_5_materials, metal_harbor_scene_geometry_meshes_8_5_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_object_8_model = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_8_model.inc"
+    metal_harbor_scene_geometry_object_8_model_fields_0(metal_harbor_scene_geometry_object_8_model_vertex_arrays, NULL, metal_harbor_scene_geometry_meshes_8, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_8 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_8.inc"
+    metal_harbor_scene_geometry_ginja_objects_8_fields_0(&metal_harbor_scene_geometry_object_8_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_4_1_components[6] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_4_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_vertex_arrays_4_2_components[6] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_4_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_vertex_arrays_4_3_components[6] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_4_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_4[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_vertex_arrays_4.inc"
+    { metal_harbor_scene_geometry_vertex_arrays_4_fields_0(metal_harbor_scene_geometry_vertex_arrays_4_1_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_4_fields_1(metal_harbor_scene_geometry_vertex_arrays_4_2_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_4_fields_2(metal_harbor_scene_geometry_vertex_arrays_4_3_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_4_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_9_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_9_1_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_9_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_9_1_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_9[1] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_9.inc"
+    { metal_harbor_scene_geometry_meshes_9_fields_0(metal_harbor_scene_geometry_meshes_9_1_materials, metal_harbor_scene_geometry_meshes_9_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_ginja_models_4 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_models_4.inc"
+    metal_harbor_scene_geometry_ginja_models_4_fields_0(metal_harbor_scene_geometry_vertex_arrays_4, NULL, NULL, metal_harbor_scene_geometry_meshes_9)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_9 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_9.inc"
+    metal_harbor_scene_geometry_ginja_objects_9_fields_0(&metal_harbor_scene_geometry_ginja_models_4, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_object_10_model_vertex_arrays_1_components[10] = {
+ASSET_metal_harbor_scene_geometry_object_10_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_object_10_model_vertex_arrays_2_components[10] = {
+ASSET_metal_harbor_scene_geometry_object_10_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_object_10_model_vertex_arrays_3_components[11] = {
+ASSET_metal_harbor_scene_geometry_object_10_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_object_10_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_10_model_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_object_10_model_vertex_arrays_fields_0(metal_harbor_scene_geometry_object_10_model_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_object_10_model_vertex_arrays_fields_1(metal_harbor_scene_geometry_object_10_model_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_object_10_model_vertex_arrays_fields_2(metal_harbor_scene_geometry_object_10_model_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_object_10_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_10_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_10_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_10_2_materials[2] = {
+ASSET_metal_harbor_scene_geometry_meshes_10_2_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_10_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_10_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_10_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_10_2_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_10[2] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_10.inc"
+    { metal_harbor_scene_geometry_meshes_10_fields_0(metal_harbor_scene_geometry_meshes_10_1_materials, metal_harbor_scene_geometry_meshes_10_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_10_fields_1(metal_harbor_scene_geometry_meshes_10_2_materials, metal_harbor_scene_geometry_meshes_10_2_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_object_10_model = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_10_model.inc"
+    metal_harbor_scene_geometry_object_10_model_fields_0(metal_harbor_scene_geometry_object_10_model_vertex_arrays, NULL, metal_harbor_scene_geometry_meshes_10, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_10 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_10.inc"
+    metal_harbor_scene_geometry_ginja_objects_10_fields_0(&metal_harbor_scene_geometry_object_10_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_object_11_model_vertex_arrays_1_components[15] = {
+ASSET_metal_harbor_scene_geometry_object_11_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_object_11_model_vertex_arrays_2_components[15] = {
+ASSET_metal_harbor_scene_geometry_object_11_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_object_11_model_vertex_arrays_3_components[22] = {
+ASSET_metal_harbor_scene_geometry_object_11_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_object_11_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_11_model_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_object_11_model_vertex_arrays_fields_0(metal_harbor_scene_geometry_object_11_model_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_object_11_model_vertex_arrays_fields_1(metal_harbor_scene_geometry_object_11_model_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_object_11_model_vertex_arrays_fields_2(metal_harbor_scene_geometry_object_11_model_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_object_11_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_11_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_11_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_11_2_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_11_2_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_11_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_11_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_11_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_11_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_11_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_11_3_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_11_4_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_11_4_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_11[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_11.inc"
+    { metal_harbor_scene_geometry_meshes_11_fields_0(metal_harbor_scene_geometry_meshes_11_1_materials, metal_harbor_scene_geometry_meshes_11_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_11_fields_1(metal_harbor_scene_geometry_meshes_11_2_materials, metal_harbor_scene_geometry_meshes_11_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_11_fields_2(NULL, metal_harbor_scene_geometry_meshes_11_3_display_list) },
+    { metal_harbor_scene_geometry_meshes_11_fields_3(NULL, metal_harbor_scene_geometry_meshes_11_4_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_object_11_model = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_11_model.inc"
+    metal_harbor_scene_geometry_object_11_model_fields_0(metal_harbor_scene_geometry_object_11_model_vertex_arrays, NULL, metal_harbor_scene_geometry_meshes_11, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_11 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_11.inc"
+    metal_harbor_scene_geometry_ginja_objects_11_fields_0(&metal_harbor_scene_geometry_object_11_model, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_5_1_components[11] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_5_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_vertex_arrays_5_2_components[11] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_5_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_vertex_arrays_5_3_components[12] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_5_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_5[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_vertex_arrays_5.inc"
+    { metal_harbor_scene_geometry_vertex_arrays_5_fields_0(metal_harbor_scene_geometry_vertex_arrays_5_1_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_5_fields_1(metal_harbor_scene_geometry_vertex_arrays_5_2_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_5_fields_2(metal_harbor_scene_geometry_vertex_arrays_5_3_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_5_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_12_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_12_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_12_2_materials[2] = {
+ASSET_metal_harbor_scene_geometry_meshes_12_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_12_3_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_12_3_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_12_1_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_12_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_12_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_12_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_12_3_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_12_3_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_12[3] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_12.inc"
+    { metal_harbor_scene_geometry_meshes_12_fields_0(metal_harbor_scene_geometry_meshes_12_1_materials, metal_harbor_scene_geometry_meshes_12_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_12_fields_1(metal_harbor_scene_geometry_meshes_12_2_materials, metal_harbor_scene_geometry_meshes_12_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_12_fields_2(metal_harbor_scene_geometry_meshes_12_3_materials, metal_harbor_scene_geometry_meshes_12_3_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_ginja_models_5 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_models_5.inc"
+    metal_harbor_scene_geometry_ginja_models_5_fields_0(metal_harbor_scene_geometry_vertex_arrays_5, NULL, metal_harbor_scene_geometry_meshes_12, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_12 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_12.inc"
+    metal_harbor_scene_geometry_ginja_objects_12_fields_0(&metal_harbor_scene_geometry_ginja_models_5, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_6_1_components[152] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_6_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_vertex_arrays_6_2_components[152] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_6_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_vertex_arrays_6_3_components[160] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_6_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_6[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_vertex_arrays_6.inc"
+    { metal_harbor_scene_geometry_vertex_arrays_6_fields_0(metal_harbor_scene_geometry_vertex_arrays_6_1_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_6_fields_1(metal_harbor_scene_geometry_vertex_arrays_6_2_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_6_fields_2(metal_harbor_scene_geometry_vertex_arrays_6_3_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_6_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_13_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_13_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_13_2_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_13_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_13_3_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_13_3_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_13_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_13_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_13_2_display_list[384] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_13_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_13_3_display_list[224] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_13_3_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_13[3] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_13.inc"
+    { metal_harbor_scene_geometry_meshes_13_fields_0(metal_harbor_scene_geometry_meshes_13_1_materials, metal_harbor_scene_geometry_meshes_13_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_13_fields_1(metal_harbor_scene_geometry_meshes_13_2_materials, metal_harbor_scene_geometry_meshes_13_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_13_fields_2(metal_harbor_scene_geometry_meshes_13_3_materials, metal_harbor_scene_geometry_meshes_13_3_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_ginja_models_6 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_models_6.inc"
+    metal_harbor_scene_geometry_ginja_models_6_fields_0(metal_harbor_scene_geometry_vertex_arrays_6, NULL, metal_harbor_scene_geometry_meshes_13, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_13 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_13.inc"
+    metal_harbor_scene_geometry_ginja_objects_13_fields_0(&metal_harbor_scene_geometry_ginja_models_6, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_vertex_arrays_7_1_components[26] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_7_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_vertex_arrays_7_2_components[26] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_7_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_vertex_arrays_7_3_components[32] = {
+ASSET_metal_harbor_scene_geometry_vertex_arrays_7_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_vertex_arrays_7[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_vertex_arrays_7.inc"
+    { metal_harbor_scene_geometry_vertex_arrays_7_fields_0(metal_harbor_scene_geometry_vertex_arrays_7_1_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_7_fields_1(metal_harbor_scene_geometry_vertex_arrays_7_2_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_7_fields_2(metal_harbor_scene_geometry_vertex_arrays_7_3_components) },
+    { metal_harbor_scene_geometry_vertex_arrays_7_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_14_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_14_1_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_14_1_display_list[160] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_14_1_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_14[1] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_14.inc"
+    { metal_harbor_scene_geometry_meshes_14_fields_0(metal_harbor_scene_geometry_meshes_14_1_materials, metal_harbor_scene_geometry_meshes_14_1_display_list) },
+};
+
+GJS_MODEL metal_harbor_scene_geometry_ginja_models_7 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_models_7.inc"
+    metal_harbor_scene_geometry_ginja_models_7_fields_0(metal_harbor_scene_geometry_vertex_arrays_7, NULL, metal_harbor_scene_geometry_meshes_14, NULL)
+};
+
+GJS_OBJECT metal_harbor_scene_geometry_ginja_objects_14 = {
+#include "assets/stg10D/metal_harbor_scene_geometry_ginja_objects_14.inc"
+    metal_harbor_scene_geometry_ginja_objects_14_fields_0(&metal_harbor_scene_geometry_ginja_models_7, NULL, NULL)
+};
+
+NJS_POINT3 metal_harbor_scene_geometry_object_15_model_vertex_arrays_1_components[23] = {
+ASSET_metal_harbor_scene_geometry_object_15_model_vertex_arrays_1_components
+};
+
+Uint32 metal_harbor_scene_geometry_object_15_model_vertex_arrays_2_components[23] = {
+ASSET_metal_harbor_scene_geometry_object_15_model_vertex_arrays_2_components
+};
+
+NJS_TEX metal_harbor_scene_geometry_object_15_model_vertex_arrays_3_components[28] = {
+ASSET_metal_harbor_scene_geometry_object_15_model_vertex_arrays_3_components
+};
+
+GJS_ARRAY metal_harbor_scene_geometry_object_15_model_vertex_arrays[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_object_15_model_vertex_arrays.inc"
+    { metal_harbor_scene_geometry_object_15_model_vertex_arrays_fields_0(metal_harbor_scene_geometry_object_15_model_vertex_arrays_1_components) },
+    { metal_harbor_scene_geometry_object_15_model_vertex_arrays_fields_1(metal_harbor_scene_geometry_object_15_model_vertex_arrays_2_components) },
+    { metal_harbor_scene_geometry_object_15_model_vertex_arrays_fields_2(metal_harbor_scene_geometry_object_15_model_vertex_arrays_3_components) },
+    { metal_harbor_scene_geometry_object_15_model_vertex_arrays_fields_3(NULL) },
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_1_materials[10] = {
+ASSET_metal_harbor_scene_geometry_meshes_15_1_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_2_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_15_2_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_3_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_15_3_materials
+};
+
+GJS_MATERIAL metal_harbor_scene_geometry_meshes_15_4_materials[1] = {
+ASSET_metal_harbor_scene_geometry_meshes_15_4_materials
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_15_1_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_15_1_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_15_2_display_list[32] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_15_2_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_15_3_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_15_3_display_list
+};
+
+Uint8 metal_harbor_scene_geometry_meshes_15_4_display_list[64] __attribute__((aligned(32))) = {
+ASSET_metal_harbor_scene_geometry_meshes_15_4_display_list
+};
+
+GJS_MESHSET metal_harbor_scene_geometry_meshes_15[4] = {
+#include "assets/stg10D/metal_harbor_scene_geometry_meshes_15.inc"
+    { metal_harbor_scene_geometry_meshes_15_fields_0(metal_harbor_scene_geometry_meshes_15_1_materials, metal_harbor_scene_geometry_meshes_15_1_display_list) },
+    { metal_harbor_scene_geometry_meshes_15_fields_1(metal_harbor_scene_geometry_meshes_15_2_materials, metal_harbor_scene_geometry_meshes_15_2_display_list) },
+    { metal_harbor_scene_geometry_meshes_15_fields_2(metal_harbor_scene_geometry_meshes_15_3_materials, metal_harbor_scene_geometry_meshes_15_3_display_list) },
+    { metal_harbor_scene_geometry_meshes_15_fields_3(metal_harbor_scene_geometry_meshes_15_4_materials, metal_harbor_scene_geometry_meshes_15_4_display_list) },
+};

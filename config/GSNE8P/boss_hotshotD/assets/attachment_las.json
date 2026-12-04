@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "hot_shot_attachment_laser_resources_signed_halfwords!.data:0x60164",
+      "format": "asset:Sint16:84",
+      "name": "ASSET_hot_shot_attachment_laser_resources_signed_halfwords"
+    },
+    {
+      "symbol": "hot_shot_attachment_laser_resources_vertex_commands!.data:0x6020c",
+      "format": "asset:CnkDiffuseStream13",
+      "name": "ASSET_hot_shot_attachment_laser_resources_vertex_commands"
+    }
+  ]
+}

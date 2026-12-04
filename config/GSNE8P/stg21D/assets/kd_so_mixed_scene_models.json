@@ -1,0 +1,344 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_1_components!.data:0x3d058",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_2_components!.data:0x3d178",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_3_components!.data:0x3d1d8",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_1_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_materials!.data:0x3d2a8",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_materials!.data:0x3d2f8",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_materials!.data:0x3d308",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_display_list!.data:0x3d320",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_display_list!.data:0x3d340",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_display_list!.data:0x3d3a0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_1_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_1_components!.data:0x3d480",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_2_components!.data:0x3d5a0",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_3_components!.data:0x3d600",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_2_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_materials!.data:0x3d6d0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_materials!.data:0x3d720",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_materials!.data:0x3d730",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_display_list!.data:0x3d740",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_display_list!.data:0x3d760",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_display_list!.data:0x3d7c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_2_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_1_components!.data:0x3d8a0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_2_components!.data:0x3d9c0",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_3_components!.data:0x3da20",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_3_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_materials!.data:0x3daf0",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_materials!.data:0x3db40",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_materials!.data:0x3db50",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_display_list!.data:0x3db60",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_display_list!.data:0x3db80",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_display_list!.data:0x3dbe0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_3_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_1_components!.data:0x3dcd0",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_2_components!.data:0x3ddf0",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_3_components!.data:0x3de50",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_4_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_materials!.data:0x3df20",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_materials!.data:0x3df70",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_materials!.data:0x3df80",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_display_list!.data:0x3dfa0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_display_list!.data:0x3dfc0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_display_list!.data:0x3e020",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_4_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_1_components!.data:0x3e100",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_2_components!.data:0x3e220",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_3_components!.data:0x3e280",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_5_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_materials!.data:0x3e350",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_materials!.data:0x3e3a0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_materials!.data:0x3e3b0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_display_list!.data:0x3e3c0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_display_list!.data:0x3e3e0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_display_list!.data:0x3e440",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_5_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_1_components!.data:0x3e520",
+      "format": "asset:NJS_POINT3:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_1_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_2_components!.data:0x3e640",
+      "format": "asset:Uint32:24",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_2_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_3_components!.data:0x3e6a0",
+      "format": "asset:NJS_TEX:36",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_model_6_vertex_arrays_3_components"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_materials!.data:0x3e770",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_materials!.data:0x3e7c0",
+      "format": "asset:GJS_MATERIAL:2",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_materials!.data:0x3e7d0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_materials"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_display_list!.data:0x3e7e0",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_1_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_display_list!.data:0x3e800",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_2_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_display_list!.data:0x3e860",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_geometry_meshes_6_3_display_list"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_polygons!.data:0x3e958",
+      "format": "asset:Sint16:52",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_polygons"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_vertices!.data:0x3e9c0",
+      "format": "asset:CnkDiffuseStream8",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_vertices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_ninja_materials_1!.data:0x3ea64",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_ninja_materials_1"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes_1_indices!.data:0x3ea78",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_1_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_1_model_points!.data:0x3eab0",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_1_model_points"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_1_model_normals!.data:0x3eb10",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_1_model_normals"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_ninja_materials_2!.data:0x3ebd0",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_ninja_materials_2"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes_1_indices!.data:0x3ebe4",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_2_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_2_model_points!.data:0x3ec1c",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_2_model_points"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_2_model_normals!.data:0x3ec7c",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_2_model_normals"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_ninja_materials_3!.data:0x3ed3c",
+      "format": "asset:NJS_MATERIAL:1",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_ninja_materials_3"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes_1_indices!.data:0x3ed50",
+      "format": "asset:Sint16:16",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_3_model_meshes_1_indices"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_3_model_points!.data:0x3ed88",
+      "format": "asset:NJS_POINT3:8",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_3_model_points"
+    },
+    {
+      "symbol": "sand_ocean_kd_so_mixed_scene_models_object_3_model_normals!.data:0x3ede8",
+      "format": "asset:NJS_VECTOR:8",
+      "name": "ASSET_sand_ocean_kd_so_mixed_scene_models_object_3_model_normals"
+    }
+  ]
+}

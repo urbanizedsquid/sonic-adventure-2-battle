@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "OdekakeFarewellBgmStream!.data:0x1650",
+      "format": "asset:u8:16",
+      "name": "ASSET_OdekakeFarewellBgmStream"
+    },
+    {
+      "symbol": "OdekakeFarewellExitBgmStream!.data:0x1660",
+      "format": "asset:u8:13",
+      "name": "ASSET_OdekakeFarewellExitBgmStream"
+    }
+  ]
+}

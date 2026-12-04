@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "wild_canyon_texture_names_motion_node_0_position_keys!.data:0xefe54",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_wild_canyon_texture_names_motion_node_0_position_keys"
+    },
+    {
+      "symbol": "wild_canyon_texture_names_motion_node_3_position_keys!.data:0xefe74",
+      "format": "asset:NJS_MKEY_F:2",
+      "name": "ASSET_wild_canyon_texture_names_motion_node_3_position_keys"
+    }
+  ]
+}

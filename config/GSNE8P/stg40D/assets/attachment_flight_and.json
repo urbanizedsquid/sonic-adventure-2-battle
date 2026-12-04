@@ -1,0 +1,44 @@
+{
+  "members": [
+    {
+      "symbol": "enemy_bomb_collision_shapes_01!.data:0xc313c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_01"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_02!.data:0xc31cc",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:3",
+      "name": "ASSET_enemy_bomb_collision_shapes_02"
+    },
+    {
+      "symbol": "enemy_bomb_collision_shapes_03!.data:0xc325c",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:4",
+      "name": "ASSET_enemy_bomb_collision_shapes_03"
+    },
+    {
+      "symbol": "final_chase_attachment_flight_and_uv_attachment_uv_program!.data:0xc30c8",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A18_R_s16_s16_E_E_E",
+      "name": "ASSET_final_chase_attachment_flight_and_uv_attachment_uv_program"
+    },
+    {
+      "symbol": "final_chase_attachment_gc_flight_model_polygons!.data:0xc336c",
+      "format": "asset:Sint16:150",
+      "name": "ASSET_lbl_40_data_C336C"
+    },
+    {
+      "symbol": "final_chase_attachment_gc_collapse_model_polygon_stream!.data:0xc35ac",
+      "format": "asset:Sint16:292",
+      "name": "ASSET_lbl_40_data_C35AC"
+    },
+    {
+      "symbol": "final_chase_attachment_flight_and_uv_vertices!.data:0xc3498",
+      "format": "asset:CnkDiffuseStream15",
+      "name": "ASSET_final_chase_attachment_flight_and_uv_vertices"
+    },
+    {
+      "symbol": "final_chase_attachment_flight_and_uv_vertices_02!.data:0xc37f4",
+      "format": "asset:CnkNormalStream32",
+      "name": "ASSET_final_chase_attachment_flight_and_uv_vertices_02"
+    }
+  ]
+}

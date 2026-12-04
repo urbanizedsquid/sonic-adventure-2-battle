@@ -1,0 +1,104 @@
+{
+  "members": [
+    {
+      "symbol": "chaostgkarate_al_karate_messages_texture_animation!.data:0x2d598",
+      "format": "asset:Fields_R_s16_s16_s16_s16_s16_s16_s16_s16_s16_s16_E:3",
+      "name": "ASSET_chaostgkarate_al_karate_messages_texture_animation"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup01!.data:0x2d5d4",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67DF4"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup02!.data:0x2d5dc",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67DFC"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup03!.data:0x2d5e4",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E04"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup04!.data:0x2d5e8",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E08"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup05!.data:0x2d5ec",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E0C"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup06!.data:0x2d5f0",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E10"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup07!.data:0x2d5f4",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E14"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup08!.data:0x2d5f8",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E18"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup09!.data:0x2d5fc",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E1C"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup10!.data:0x2d600",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E20"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup11!.data:0x2d604",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E24"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup12!.data:0x2d608",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67E28"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup13!.data:0x2d610",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67E30"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup14!.data:0x2d618",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67E38"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup15!.data:0x2d620",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67E40"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup16!.data:0x2d628",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67E48"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup17!.data:0x2d630",
+      "format": "asset:s32:2",
+      "name": "ASSET_lbl_72_data_67E50"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup18!.data:0x2d638",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E58"
+    },
+    {
+      "symbol": "karateResultMessageIdsGroup19!.data:0x2d63c",
+      "format": "asset:s32:1",
+      "name": "ASSET_lbl_72_data_67E5C"
+    }
+  ]
+}

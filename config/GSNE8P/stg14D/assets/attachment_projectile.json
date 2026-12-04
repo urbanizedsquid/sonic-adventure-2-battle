@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "AttachmentGCCollision!.data:0x10c5a8",
+      "format": "asset:Fields_R_s8_u8_s8_s8_u32_R_f32_f32_f32_E_f32_f32_f32_f32_s32_s32_s32_E:1",
+      "name": "ASSET_AttachmentGCCollision"
+    },
+    {
+      "symbol": "radical_highway_attachment_gc_attached_model_vertices!.data:0x10c2e4",
+      "format": "asset:Fields_R_u16_u8_u8_u16_u16_A42_R_R_f32_f32_f32_E_u32_E_u32_E",
+      "name": "ASSET_lbl_14_data_10C2E4"
+    },
+    {
+      "symbol": "radical_highway_attachment_gc_attached_model_polygons!.data:0x10c018",
+      "format": "asset:Sint16:358",
+      "name": "ASSET_lbl_14_data_10C018"
+    }
+  ]
+}

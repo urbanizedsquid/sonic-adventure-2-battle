@@ -1,0 +1,14 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_sqrtf_double_half!.rodata:0x480",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_sand_ocean_sqrtf_double_half"
+    },
+    {
+      "symbol": "sand_ocean_sqrtf_double_three!.rodata:0x488",
+      "format": "asset:Fields_R_f64_E",
+      "name": "ASSET_sand_ocean_sqrtf_double_three"
+    }
+  ]
+}

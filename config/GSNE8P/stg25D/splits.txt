@@ -1,0 +1,1089 @@
+Sections:
+	.text       type:code align:4
+	.ctors      type:rodata align:4
+	.dtors      type:rodata align:4
+	.rodata     type:rodata align:8
+	.data       type:data align:8
+	.bss        type:bss align:8
+
+
+stg25D/assets/object_fog_state.c:
+	.bss        start:0x00000650 end:0x00000654 align:8
+
+
+
+
+
+
+stg25D/assets/hint_box_message_state.c:
+	.bss        start:0x00000D18 end:0x00000D1C align:8
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/capture_registry_storage.c:
+	.bss        start:0x00000240 end:0x00000648 align:8
+
+# Shared stage resource lifecycle and command processing.
+stg25D/assets/ginja_ring_and_sikake_models.c:
+	.data       start:0x000E31A0 end:0x000E4030 align:32
+
+
+
+
+
+
+common/stage_render_resources.c:
+	.text       start:0x00026210 end:0x00026C14
+	.rodata     start:0x00000CF8 end:0x00000D18
+
+STAGE/stg25_death_chamber/kyoko_enemy.c:
+	.text       start:0x0005FF34 end:0x00062394
+	.rodata     start:0x00001DB8 end:0x00001E78
+	.data       start:0x00141B20 end:0x0014558C align:8
+
+STAGE/stg25_deathchamber/assets/skull_object_models.c:
+	.data       start:0x00112E40 end:0x001166F4 align:32
+
+
+stg25D/assets/sdk_scene_assets.c:
+	.data       start:0x000DAF68 end:0x000E0860 align:8
+
+OBJECT/stg25D/assets/scene_render_resources.c:
+	.data       start:0x00000000 end:0x00079E24 align:32
+
+
+
+
+
+
+
+
+OBJECT/stg25D/assets/death_chamber_stage_land.c:
+	.data       start:0x00079E28 end:0x0007E894
+
+OBJECT/stg25D/assets/death_chamber_linked_stage.c:
+	.data       start:0x0007E898 end:0x0007F49C
+
+
+
+STAGE/stg25_deathchamber/assets/biribiri_models.c:
+	.data       start:0x0007F4A0 end:0x000821C4 align:8
+
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/ceiling_door_models.c:
+	.data       start:0x00086000 end:0x0008D178 align:32
+
+
+
+stg25D/assets/firemouth_models.c:
+	.data       start:0x0008D180 end:0x0008F56C align:32
+
+
+
+STAGE/stg25_deathchamber/assets/local_light_presets.c:
+	.data       start:0x00093158 end:0x000931B8 align:8
+
+STAGE/stg25_deathchamber/assets/lionhead_model.c:
+	.data       start:0x000931C0 end:0x00093790 align:32
+
+OBJECT/stg25D/assets/death_chamber_2p_map_surface.c:
+	.data       start:0x000937A0 end:0x000966C0 align:32
+
+
+
+OBJECT/stg25D/assets/death_chamber_two_layer_stage.c:
+	.data       start:0x000966C0 end:0x000968DE
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/mechanix_b_models.c:
+	.data       start:0x000968E0 end:0x00098AF0
+
+
+STAGE/stg25_deathchamber/assets/mikosi_models.c:
+	.data       start:0x00098B00 end:0x000A02E8 align:32
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg25D/assets/scorpio_and_ground_shadow_models.c:
+	.data       start:0x000A3F60 end:0x000A7BD4 align:32
+
+
+
+
+
+
+
+
+
+OBJECT/stg25D/assets/death_chamber_stage_texture_list.c:
+	.data       start:0x000A7BE0 end:0x000A9730 align:32
+
+
+stg25D/assets/torch_shadow_models.c:
+	.data       start:0x000A9740 end:0x000AA4F8 align:32
+
+
+
+
+
+
+
+
+stg25D/assets/wall_paint_models.c:
+	.data       start:0x000B0320 end:0x000B1010 align:32
+
+OBJECT/stg25D/assets/death_chamber_stage_angle.c:
+	.data       start:0x000B12E0 end:0x000C077C
+
+
+
+
+
+
+
+
+
+
+
+OBJECT/stg25D/assets/death_chamber_stage_ginja.c:
+	.data       start:0x000CF4C0 end:0x000D02D8 align:32
+
+
+OBJECT/stg25D/assets/death_chamber_stage_vertex.c:
+	.data       start:0x000D02E0 end:0x000D0F88 align:32
+
+
+stg25D/assets/sikake_46_47_models.c:
+	.data       start:0x000D0FA0 end:0x000D20F9 align:32
+
+
+
+
+
+
+OBJECT/stg25D/assets/particle_fog_and_item_textures.c:
+	.data       start:0x000D25A0 end:0x000D2C34 align:8
+
+
+
+stg25D/assets/rocket_thrust_textures.c:
+	.data       start:0x000D2E40 end:0x000D2F28
+
+
+
+
+
+
+
+stg25D/assets/sikake_02_06_models.c:
+	.data       start:0x000D4BB8 end:0x000D60F0 align:8
+
+
+
+stg25D/assets/bunchin_and_chao_key_models.c:
+	.data       start:0x000D6140 end:0x000D7D28 align:32
+
+
+
+
+
+
+
+
+stg25D/assets/chao_pipe_model.c:
+	.data       start:0x000D7D28 end:0x000D8844
+
+stg25D/assets/sikake_38_39_models.c:
+	.data       start:0x000D8860 end:0x000D8E58 align:32
+
+
+stg25D/common/mizugomi.c:
+	.text       start:0x00000000 end:0x0000094C
+	.rodata     start:0x00000000 end:0x00000028
+
+STAGE/stg25/fabsf.c:
+	.text       start:0x0000094C end:0x00000954
+
+STAGE/stg25_deathchamber/object_floor_task.c:
+	.text       start:0x00000954 end:0x000009BC
+	.text       start:0x000009BC end:0x00000EF8
+	.rodata     start:0x00000028 end:0x00000068
+
+
+STAGE/stg25_death_chamber/blend_color_toward_white.c:
+	.text       start:0x00000EF8 end:0x00001038
+	.rodata     start:0x00000068 end:0x00000078
+
+
+STAGE/stg25_deathchamber/linked_stage_nodes.c:
+	.text       start:0x000011D0 end:0x00002DA8
+	.rodata     start:0x00000078 end:0x000000D4
+
+STAGE/stg25_death_chamber/o_biribiri.c:
+	.text       start:0x00002DA8 end:0x000032F0
+	.rodata     start:0x000000D8 end:0x000000F0
+	.data       start:0x000821E0 end:0x00085FFC align:32
+
+
+
+STAGE/stg25_deathchamber/motion_controller.c:
+	.text       start:0x000032F0 end:0x000060DC
+	.text       start:0x000060DC end:0x000061A0
+	.rodata     start:0x000000F0 end:0x00000174
+
+STAGE/stg25_deathchamber/o_door_light.c:
+	.text       start:0x000061A0 end:0x00006248
+	.text       start:0x00006248 end:0x000064F0
+	.rodata     start:0x00000178 end:0x00000190
+	.bss        start:0x00000000 end:0x00000008 align:8
+
+
+STAGE/stg25_deathchamber/timed_model.c:
+	.text       start:0x000064F0 end:0x00006604
+	.text       start:0x00006604 end:0x000066A0
+	.rodata     start:0x00000190 end:0x000001A8
+
+
+
+
+STAGE/stg25_deathchamber/mouth.c:
+	.text       start:0x000066A0 end:0x00006F6C
+	.rodata     start:0x000001A8 end:0x000001D4
+
+fire_pot_constants.c:
+	.rodata     start:0x000001D8 end:0x000001E4
+
+STAGE/stg25_deathchamber/fire_pot_setup.c:
+	.text       start:0x00006F6C end:0x000076A0
+	.rodata     start:0x000001E8 end:0x000001FC align:8
+	.data       start:0x0008F580 end:0x00093158 align:32
+
+
+STAGE/stg25_deathchamber/lion_head_update.c:
+	.text       start:0x00007818 end:0x00007B54
+	.rodata     start:0x00000200 end:0x00000220 align:8
+
+common/two_layer_stage_renderer.c:
+	.text       start:0x00007B54 end:0x0000852C
+	.rodata     start:0x00000220 end:0x00000250
+
+STAGE/stg25_deathchamber/mecha_lifecycle.c:
+	.text       start:0x0000852C end:0x000085D4
+	.text       start:0x000085D4 end:0x000086A4
+
+
+STAGE/stg25_deathchamber/breakable_placement.c:
+	.text       start:0x000086A4 end:0x00008C50
+	.rodata     start:0x00000250 end:0x00000260
+
+STAGE/stg25_deathchamber/planar_effect_helpers.c:
+	.text       start:0x00008C50 end:0x000092E8
+
+STAGE/stg25_deathchamber/camera_plane.c:
+	.text       start:0x000092E8 end:0x00009834
+	.rodata     start:0x00000260 end:0x000002BC
+
+
+STAGE/stg25_deathchamber/spring_motion_execute.c:
+	.text       start:0x00009834 end:0x0000991C
+	.text       start:0x0000991C end:0x00009954
+	.text       start:0x00009954 end:0x00009AA0
+	.text       start:0x00009AA0 end:0x00009BC0
+	.text       start:0x00009BC0 end:0x00009E04
+	.text       start:0x00009E04 end:0x00009F10
+	.text       start:0x00009F10 end:0x0000B540
+	.text       start:0x0000B540 end:0x0000B5FC
+	.rodata      start:0x000002C0 end:0x00000330
+	.data        start:0x000A02E8 end:0x000A3F54 align:8
+
+common/ground_shadow.c:
+	.text       start:0x0000B5FC end:0x0000B6CC
+	.rodata     start:0x00000330 end:0x00000340
+
+STAGE/stg25_deathchamber/spring_motion_registry.c:
+	.text       start:0x0000B6CC end:0x0000B980
+	.bss        start:0x00000008 end:0x00000010 align:8
+
+STAGE/stg25_deathchamber/o_scorpion.c:
+	.text       start:0x0000B980 end:0x0000BA28
+	.text       start:0x0000BA28 end:0x0000BBE0
+	.rodata     start:0x00000340 end:0x00000348
+
+
+STAGE/stg25_deathchamber/o_shadow.c:
+	.text       start:0x0000BBE0 end:0x0000BC88
+	.text       start:0x0000BC88 end:0x0000BD9C
+	.rodata     start:0x00000348 end:0x0000034C
+
+
+STAGE/stg25_deathchamber/shaft.c:
+	.text       start:0x0000BD9C end:0x0000C028
+	.rodata     start:0x00000350 end:0x00000360
+
+STAGE/stg25_deathchamber/spinner.c:
+	.text       start:0x0000C028 end:0x0000C2B4
+	.rodata     start:0x00000360 end:0x00000370
+
+STAGE/stg25_deathchamber/store.c:
+	.text       start:0x0000C2B4 end:0x0000C610
+	.rodata     start:0x00000370 end:0x00000378
+
+STAGE/stg25_deathchamber/fire_torch.c:
+	.text       start:0x0000C610 end:0x0000CD24
+	.rodata     start:0x00000378 end:0x000003A0
+
+STAGE/stg25_deathchamber/torch.c:
+	.text       start:0x0000CD24 end:0x0000D2D4
+	.rodata     start:0x000003A0 end:0x000003C0
+	.data       start:0x000AA500 end:0x000AB888 align:32
+
+
+
+STAGE/stg25_deathchamber/mikoshi.c:
+	.text       start:0x0000D2D4 end:0x0000D8C0
+	.rodata     start:0x000003C0 end:0x000003D8
+	.data       start:0x000AB8A0 end:0x000B0310 align:32
+
+STAGE/stg25_deathchamber/o_painting.c:
+	.text       start:0x0000D8C0 end:0x0000D96C
+	.text       start:0x0000D96C end:0x0000DAD0
+	.rodata     start:0x000003D8 end:0x000003E0
+
+
+STAGE/stg25_deathchamber/player_warp.c:
+	.text       start:0x0000DAD0 end:0x0000E3EC
+	.rodata     start:0x000003E0 end:0x0000040C
+
+STAGE/stg25_deathchamber/floor_warp.c:
+	.text       start:0x0000E3EC end:0x0000ECDC
+	.rodata     start:0x00000410 end:0x0000043C
+
+STAGE/stg25/player_motion_lifecycle.c:
+	.text       start:0x0000ECDC end:0x0000EF6C
+
+STAGE/stg25_deathchamber/module.c:
+	.text       start:0x0000EF6C end:0x0000EF98
+
+STAGE/stg25_death_chamber/load_death_chamber_stage.c:
+	.text       start:0x0000EF98 end:0x00010DB4
+	.rodata     start:0x00000440 end:0x00000580 align:8
+	.bss        start:0x00000010 end:0x00000234 align:8
+	.data       start:0x000C0780 end:0x000CA454 align:8
+
+STAGE/stg25_deathchamber/pyramid_wood_container.c:
+	.text       start:0x00010DB4 end:0x00011AD4
+	.rodata     start:0x00000580 end:0x000005D4
+
+STAGE/stg25_deathchamber/pyramid_iron_container.c:
+	.text       start:0x00011AD4 end:0x000125B4
+	.rodata     start:0x000005D8 end:0x00000620
+
+STAGE/stg25_deathchamber/solid_box_lifecycle.c:
+	.text       start:0x000125B4 end:0x000129BC
+	.rodata     start:0x00000620 end:0x00000644
+
+
+STAGE/stg25_deathchamber/task_light.c:
+	.text       start:0x000129BC end:0x00013BDC
+	.rodata     start:0x00000648 end:0x00000670
+	.bss        start:0x00000238 end:0x0000023C align:8
+
+
+common/contact_capture_trail.c:
+	.text       start:0x00013F5C end:0x00017DC8
+	.rodata     start:0x00000670 end:0x0000075C
+
+STAGE/stg25_deathchamber/region_query.c:
+	.text       start:0x00017DC8 end:0x00017EF4
+	.rodata     start:0x00000760 end:0x0000076C
+	.bss        start:0x00000648 end:0x0000064C align:8
+
+STAGE/stg25_deathchamber/footstep_sound.c:
+	.text       start:0x00017EF4 end:0x00018288
+	.rodata     start:0x00000770 end:0x00000778
+
+common/stage_particle_advance.c:
+	.text       start:0x00018288 end:0x00018358
+
+common/big_splash_with_frame_state/big_splash.c:
+	.text       start:0x00018358 end:0x00018DB8
+	.rodata     start:0x00000778 end:0x00000800
+	.bss        start:0x00000658 end:0x0000065C align:8
+
+STAGE/stg25_deathchamber/scaled_effect_model.c:
+	.text       start:0x00018DB8 end:0x00018E80
+	.rodata     start:0x00000800 end:0x00000808
+
+STAGE/stg25_deathchamber/ef_crash3d.c:
+	.text       start:0x00018E80 end:0x0001ADBC
+	.rodata     start:0x00000808 end:0x0000086C
+	.bss        start:0x00000660 end:0x00000668 align:8
+
+common/falling_particle.c:
+	.text       start:0x0001ADBC end:0x0001B018
+	.rodata     start:0x00000870 end:0x00000898
+
+common/flash_effect.c:
+	.text       start:0x0001B018 end:0x0001B674
+	.rodata     start:0x00000898 end:0x000008D0
+
+common/item_icons.c:
+	.text       start:0x0001B674 end:0x0001C0E8
+	.rodata     start:0x000008D0 end:0x00000918
+
+common/spark_particle.c:
+	.text       start:0x0001C0E8 end:0x0001C3F4
+	.rodata     start:0x00000918 end:0x00000940
+
+STAGE/stg25_death_chamber/stage_fog.c:
+	.text       start:0x0001C3F4 end:0x0001CB18
+	.rodata     start:0x00000940 end:0x00000968
+	.bss        start:0x00000668 end:0x00000680
+
+STAGE/stg25_deathchamber/ring_seed_effect.c:
+	.text       start:0x0001CB18 end:0x0001D1C0
+	.rodata     start:0x00000968 end:0x00000984
+	.bss        start:0x00000680 end:0x00000688 align:8
+
+
+
+STAGE/stg25_death_chamber/flutter_particle.c:
+	.text       start:0x0001D1C0 end:0x0001DA78
+	.rodata     start:0x00000988 end:0x000009D0
+
+
+common/collision_volume.c:
+	.text       start:0x0001DA78 end:0x0001DE1C
+	.rodata     start:0x000009D0 end:0x000009D8
+
+common/sine_particle.c:
+	.text       start:0x0001DE1C end:0x0001E484
+	.rodata     start:0x000009D8 end:0x00000A0C
+
+common/drift_particle.c:
+	.text       start:0x0001E484 end:0x0001EC54
+	.rodata     start:0x00000A10 end:0x00000A4C
+
+STAGE/stg25_deathchamber/collision_marker.c:
+	.text       start:0x0001EC54 end:0x0001EDC4
+
+common/snow_particle.c:
+	.text       start:0x0001EDC4 end:0x0001F7DC
+	.rodata     start:0x00000A50 end:0x00000A90
+
+common/randomized_particle.c:
+	.text       start:0x0001F7DC end:0x0001FC00
+	.rodata     start:0x00000A90 end:0x00000ABC
+
+STAGE/stg25_deathchamber/six_point_particle.c:
+	.text       start:0x0001FC00 end:0x00020408
+	.rodata     start:0x00000AC0 end:0x00000AE4
+	.data       start:0x000D3288 end:0x000D32C0 align:8
+	.bss        start:0x00000688 end:0x00000694 align:8
+
+STAGE/stg25_deathchamber/ef_tsuchi.c:
+	.text       start:0x00020408 end:0x000205C4
+	.rodata     start:0x00000AE8 end:0x00000B10
+	.data       start:0x000D32C0 end:0x000D3354
+
+common/expanding_effect.c:
+	.text       start:0x000205C4 end:0x000208C0
+	.rodata     start:0x00000B10 end:0x00000B30
+
+OBJECT/wphole.c:
+	.text       start:0x000208C0 end:0x00021900
+	.rodata     start:0x00000B30 end:0x00000B80
+
+common/stage_message_files_with_dense_tables.c:
+	.text       start:0x00021900 end:0x00021C40
+
+
+
+STAGE/stg25_deathchamber/launch_platform.c:
+	.text       start:0x00021C40 end:0x00022600
+	.rodata     start:0x00000B80 end:0x00000BC0
+	.bss        start:0x00000698 end:0x0000069C align:8
+	.data       start:0x000D3AC0 end:0x000D4BB8 align:32
+
+
+STAGE/stg25_deathchamber/mobile_land_repeat.c:
+	.text       start:0x00022600 end:0x00022A84
+	.rodata     start:0x00000BC0 end:0x00000BDC
+	.data       start:0x000D60F0 end:0x000D6128 align:8
+
+STAGE/stg25_deathchamber/model_animation.c:
+	.text       start:0x00022A84 end:0x00022C80
+
+
+STAGE/shared/bunchin.c:
+	.text       start:0x00022C80 end:0x000240DC
+	.rodata     start:0x00000BE0 end:0x00000C24
+	.bss        start:0x000006A0 end:0x000006A4 align:8
+
+STAGE/stg25_deathchamber/chao_key.c:
+	.text       start:0x000240DC end:0x00024B9C
+	.rodata     start:0x00000C28 end:0x00000C74
+	.bss        start:0x000006A8 end:0x000006AC align:8
+
+OBJECT/o_chaopipe.c:
+	.text       start:0x00024B9C end:0x00024F50
+	.rodata     start:0x00000C78 end:0x00000C98
+
+STAGE/stg25_deathchamber/o_container_chao.c:
+	.text       start:0x00024F50 end:0x000258C0
+	.rodata     start:0x00000C98 end:0x00000CE0
+
+common/ring_placement.c:
+	.text       start:0x000258C0 end:0x00026210
+	.rodata     start:0x00000CE0 end:0x00000CF4
+
+
+STAGE/stg25_deathchamber/placement_target.c:
+	.text       start:0x00026C14 end:0x00027638
+	.rodata     start:0x00000D18 end:0x00000D38
+	.bss        start:0x000006C0 end:0x00000D08 align:8
+
+
+
+STAGE/stg25_deathchamber/particle_emitter.c:
+	.text       start:0x00027638 end:0x0002800C
+	.rodata     start:0x00000D38 end:0x00000D68
+	.data       start:0x000DA0A0 end:0x000DA11C
+
+STAGE/stg25/emerald.c:
+	.text       start:0x0002800C end:0x0002B1FC
+	.text       start:0x0002B1FC end:0x0002B45C
+	.rodata     start:0x00000D68 end:0x00000DD0
+	.bss        start:0x00000D08 end:0x00000D0C align:8
+
+
+STAGE/stg25_deathchamber/goal_ring.c:
+	.text       start:0x0002B45C end:0x0002C778
+	.rodata     start:0x00000DD0 end:0x00000E28
+	.bss        start:0x00000D10 end:0x00000D14
+
+
+common/hint_box.c:
+	.text       start:0x0002C840 end:0x0002D260
+	.rodata     start:0x00000E28 end:0x00000E54
+
+STAGE/stg25_deathchamber/rotating_platform_with_runtime_state.c:
+	.text       start:0x0002D260 end:0x0002DDCC
+	.rodata     start:0x00000E58 end:0x00000E80
+	.bss        start:0x00000D20 end:0x00000D24 align:8
+
+STAGE/stg25_deathchamber/ground_item_controller.c:
+	.text       start:0x0002DDCC end:0x0002EF74
+	.rodata     start:0x00000E80 end:0x00000EB8
+	.bss        start:0x00000D28 end:0x00000D2C align:8
+
+
+
+
+STAGE/shared/item_monitor.c:
+	.text       start:0x0002EF74 end:0x0002FAF0
+	.text       start:0x0002FAF0 end:0x0002FC1C
+	.data       start:0x000E4BF0 end:0x000E4C18
+	.rodata     start:0x00000EB8 end:0x00000EF4
+
+
+STAGE/shared/floating_reward_with_grants.c:
+	.text       start:0x0002FC1C end:0x000308EC
+	.data       start:0x000E4C18 end:0x000E5570
+	.rodata     start:0x00000EF8 end:0x00000F3C
+
+
+
+
+OBJECT/o_kdasiba.c:
+	.text       start:0x000308EC end:0x000312A0
+	.rodata     start:0x00000F40 end:0x00000F8C
+
+STAGE/stg25_death_chamber/sum_platform_harmonics.c:
+	.text       start:0x000312A0 end:0x00031CE4
+	.rodata     start:0x00000F90 end:0x00000FC8
+
+stg25D/conditional_item.c:
+	.text       start:0x00031CE4 end:0x00031EFC
+
+OBJECT/o_kddrng.c:
+	.text       start:0x00031EFC end:0x00032E70
+	.rodata     start:0x00000FC8 end:0x00000FF8
+
+common/conditional_spring.c:
+	.text       start:0x00032E70 end:0x000331A4
+
+STAGE/stg25_deathchamber/kd_warp_hole.c:
+	.text       start:0x000331A4 end:0x000343C0
+	.rodata     start:0x00000FF8 end:0x00001020
+
+common/stage_interaction.c:
+	.text       start:0x000343C0 end:0x00034E24
+	.rodata     start:0x00001020 end:0x00001050
+
+STAGE/stg25_deathchamber/upgrade_item.c:
+	.text       start:0x00034E24 end:0x00036F74
+	.rodata     start:0x00001050 end:0x000010C0
+	.data       start:0x000E8488 end:0x000FE078 align:8
+	.bss        start:0x00000D30 end:0x00000D38 align:8
+
+STAGE/stg25_death_chamber/omochao_fallback_dialogue.c:
+	.text       start:0x00036F74 end:0x0003768C
+	.text       start:0x0003768C end:0x0003BA98
+	.rodata     start:0x000010C0 end:0x000011A4
+	.data       start:0x000FE080 end:0x00102F04 align:32
+
+STAGE/stg25_deathchamber/fragment_collapse.c:
+	.text       start:0x0003BA98 end:0x0003C564
+	.rodata     start:0x000011A8 end:0x000011F0
+	.bss        start:0x00000D48 end:0x00000D50 align:8
+
+OBJECT/o_ring.c:
+	.text       start:0x0003C5C0 end:0x0003EF8C
+	.rodata     start:0x000011F0 end:0x00001290
+	.data       start:0x001053C0 end:0x00106C40
+	.bss        start:0x00000D50 end:0x00000D60
+
+STAGE/stg25_death_chamber/trajectory_launcher_with_collision_presets.c:
+	.text       start:0x0003EF8C end:0x00040BF0
+	.rodata     start:0x00001290 end:0x00001328
+	.data       start:0x00106C40 end:0x0010A90C align:32
+
+
+
+
+
+
+
+stg25D/assets/model_display_and_resource_state.c:
+	.bss        start:0x000006B0 end:0x000006BC align:8
+
+
+stg25D/assets/savepoint_and_hint_tasks.c:
+	.bss        start:0x00000D60 end:0x00000D78 align:8
+
+stg25D/assets/projectile_and_sprite_queue_state.c:
+	.bss        start:0x00000D80 end:0x00000DB8 align:8
+
+stg25D/assets/enemy_attachment_work_state.c:
+	.bss        start:0x00002DF8 end:0x00002E6C align:8
+
+
+stg25D/assets/rotating_pickup_models.c:
+	.data       start:0x0010FC00 end:0x00112E38 align:32
+
+
+
+
+
+
+
+
+STAGE/stg25_death_chamber/switch_movable.c:
+	.text       start:0x00040BF0 end:0x000428A0
+	.rodata     start:0x00001328 end:0x000013B8
+	.data       start:0x0010A920 end:0x0010D8A0 align:32
+
+STAGE/stg25_death_chamber/savepoint.c:
+	.text       start:0x000428A0 end:0x00043930
+	.rodata     start:0x000013B8 end:0x000013EC
+	.data       start:0x0010D8A0 end:0x0010FBFC
+
+STAGE/shared/hint_monitor.c:
+	.text       start:0x00043930 end:0x00043F94
+	.text       start:0x00043F94 end:0x000455C4
+	.rodata     start:0x000013F0 end:0x00001440
+
+STAGE/shared/proximity_reward.c:
+	.text       start:0x000455C4 end:0x00045ED4
+	.rodata     start:0x00001440 end:0x0000146C
+
+
+stg25D/proximity_reward_grants.c:
+	.text       start:0x00045ED4 end:0x00045FC0
+
+STAGE/stg25_deathchamber/oscillating_spring.c:
+	.text       start:0x00045FC0 end:0x00046DF0
+	.rodata     start:0x00001470 end:0x000014D0
+
+common/qfabsf.c:
+	.text       start:0x00046DF0 end:0x00046E10
+
+STAGE/stg25/o_skull.c:
+	.text       start:0x00046E10 end:0x000477B4
+	.rodata     start:0x000014D0 end:0x00001510
+
+stg25D/soap_switch.c:
+	.text       start:0x000477B4 end:0x000479A0
+
+OBJECT/o_spring.c:
+	.text       start:0x000479A0 end:0x00048AC4
+	.rodata     start:0x00001510 end:0x0000156C
+	.bss        start:0x00000D78 end:0x00000D7C
+
+
+
+
+
+
+
+STAGE/stg25/player_dust.c:
+	.text       start:0x00048AC4 end:0x0004ABC4
+	.rodata     start:0x00001570 end:0x00001604
+
+
+
+
+
+STAGE/stg25_deathchamber/bouncing_switch.c:
+	.text       start:0x0004ABC4 end:0x0004AC58
+	.text       start:0x0004AC58 end:0x0004ACD0
+	.text       start:0x0004ACD0 end:0x0004C408
+	.rodata     start:0x00001608 end:0x00001690
+
+STAGE/stg25_death_chamber/spring_player_platform.c:
+	.text       start:0x0004C408 end:0x0004D950
+	.rodata     start:0x00001690 end:0x000016F0
+	.data       start:0x00117960 end:0x0011964C align:32
+
+
+
+
+STAGE/stg25_deathchamber/assets/metal_harbor_flight_and_uv_assets.c:
+	.data       start:0x0011A828 end:0x0011B260 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+stg25D/assets/enemy_bullet_task_name.c:
+	.data       start:0x0011BC20 end:0x0011BC34
+
+
+
+
+
+
+
+STAGE/shared/player_reward_trigger.c:
+	.text       start:0x0004D950 end:0x0004DC04
+	.text       start:0x0004DC04 end:0x0004DC08
+	.rodata     start:0x000016F0 end:0x000016F8
+
+
+
+STAGE/stg25_deathchamber/streak.c:
+	.text       start:0x0004DD68 end:0x0004E31C
+	.rodata     start:0x00001700 end:0x00001728
+	.data       start:0x00119BA8 end:0x00119BB8 align:8
+
+
+STAGE/stg25_deathchamber/enemy_bomb.c:
+	.text       start:0x0004E31C end:0x0004FD98
+	.rodata     start:0x00001728 end:0x000017BC
+	.data       start:0x00119BB8 end:0x0011A828 align:8
+
+STAGE/stg25_deathchamber/attachment_projectile.c:
+	.text       start:0x0004FD98 end:0x00050D38
+	.rodata     start:0x000017C0 end:0x00001818
+	.data       start:0x0011B260 end:0x0011B890 align:8
+
+STAGE/stg25_death_chamber/shrinking_sprite.c:
+	.text       start:0x00050D38 end:0x000512A8
+	.rodata     start:0x00001818 end:0x00001858
+	.data       start:0x0011B890 end:0x0011B8C8 align:8
+
+
+
+STAGE/stg25/enemy_bullet.c:
+	.text       start:0x000512A8 end:0x00052010
+	.rodata     start:0x00001858 end:0x000018A0
+	.data       start:0x0011B8C8 end:0x0011BC1F align:8
+
+STAGE/stg25/enemy_laser.c:
+	.text       start:0x00052010 end:0x00052B80
+	.rodata     start:0x000018A0 end:0x000018D8
+
+
+OBJECT/shared/enemy_light/queue/enemy_light_sprite_queue.c:
+	.text       start:0x00052B80 end:0x000532EC
+	.rodata     start:0x000018D8 end:0x0000196C
+	.bss        start:0x00000DB8 end:0x00002DBC align:8
+
+
+STAGE/shared/timed_burst_with_dry_lagoon_models/timed_burst_texture_state.c:
+	.text       start:0x000532EC end:0x0005485C
+	.rodata     start:0x00001970 end:0x00001A2C
+	.data       start:0x0011C208 end:0x0011E16B
+	.bss        start:0x00002DC0 end:0x00002DC4 align:8
+
+
+
+OBJECT/shared/animated_enemy/with_texture_state/animated_enemy.c:
+	.text       start:0x0005485C end:0x00055678
+	.rodata     start:0x00001A30 end:0x00001A78
+	.data       start:0x00120058 end:0x00120074
+	.bss        start:0x00002DC8 end:0x00002DCC align:8
+
+
+
+stg25D/assets/ground_enemy_variant_two.c:
+	.data       start:0x00129DF0 end:0x0012BC78 align:8
+
+STAGE/stg25_deathchamber/assets/dry_lagoon_ground_enemy_variant_three.c:
+	.data       start:0x0012BC78 end:0x0012D0E8 align:8
+
+
+STAGE/stg25_deathchamber/assets/ground_enemy_variant_models.c:
+	.data       start:0x0012D0E8 end:0x0012F47F align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+OBJECT/shared/kumi_texture_tasks/kumi_enemy.c:
+	.text       start:0x00055678 end:0x00057BC0
+	.rodata     start:0x00001A78 end:0x00001B14
+	.data       start:0x00128438 end:0x00128484 align:8
+	.bss        start:0x00002DD0 end:0x00002DE4 align:8
+
+
+
+STAGE/shared/textured_ground_enemy_with_texture_state/textured_ground_enemy_local_state.c:
+	.text       start:0x00057BC0 end:0x00059C9C
+	.rodata     start:0x00001B18 end:0x00001BE8
+	.data       start:0x0012F480 end:0x0012F4BC
+	.bss        start:0x00002DE8 end:0x00002DF0 align:8
+
+
+
+
+
+
+STAGE/stg25_death_chamber/ghost_enemy.c:
+	.text        start:0x00059C9C end:0x0005C94C
+	.rodata      start:0x00001BE8 end:0x00001C9C
+	.data        start:0x0012F4C0 end:0x00139908 align:8
+	.bss         start:0x00002DF0 end:0x00002DF4 align:8
+
+
+
+
+
+
+
+
+
+
+
+
+
+STAGE/death_chamber/e1000_enemy.c:
+	.text       start:0x0005C94C end:0x0005E2E4
+	.rodata     start:0x00001CA0 end:0x00001D10
+	.data       start:0x00139908 end:0x0013EEC8 align:8
+
+
+STAGE/stg25_death_chamber/enemy_uni.c:
+	.text       start:0x0005E2E4 end:0x0005FF34
+	.rodata     start:0x00001D10 end:0x00001DB8
+	.data       start:0x0013EEC8 end:0x00141B20 align:8
+
+
+STAGE/stg25/lighting.c:
+	.text       start:0x00013BDC end:0x00013F5C
+
+
+
+
+stg25D/assets/ginja_geometry.c:
+	.data start:0x00102F20 end:0x001053C0 align:32
+
+
+stg25D/assets/model_resources.c:
+	.data start:0x000E6660 end:0x000E8488 align:32
+
+
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/gun_archive_names.c:
+	.data       start:0x00128488 end:0x0012849D align:8
+
+stg25D/assets/vertex_models.c:
+	.data       start:0x001284A0 end:0x00129DF0 align:8
+
+
+
+
+
+# Ninja model, motion, and resource definitions.
+
+
+# Parent-owned collision lifecycle.
+
+
+
+common/ring_group_binding.c:
+	.text        start:0x0003C564 end:0x0003C5C0
+
+STAGE/stg25_death_chamber/chunk_prop.c:
+	.text       start:0x0004DC08 end:0x0004DD68
+	.rodata     start:0x000016F8 end:0x000016FC
+	.data       start:0x00119650 end:0x00119BA8 align:8
+
+common/message_file_cache.c:
+    .text       start:0x0002C778 end:0x0002C840
+
+STAGE/stg25_deathchamber/stage_node_task.c:
+	.text       start:0x00001038 end:0x00001178
+	.text       start:0x00001178 end:0x000011D0
+
+
+STAGE/stg25/local_light_emitter.c:
+	.text       start:0x000076A0 end:0x00007818
+
+stg25D/assets/bombfire_model.c:
+	.data       start:0x000D2100 end:0x000D259E align:8
+
+STAGE/stg25_deathchamber/assets/sikake_09_model.c:
+	.data       start:0x000DA120 end:0x000DAF64 align:8
+
+
+stg25D/assets/eternal_engine_hint_box_textures.c:
+	.data       start:0x000E0860 end:0x000E1598 align:8
+
+stg25D/assets/sikake_01_geometry.c:
+	.data       start:0x000E1740 end:0x000E3068 align:8
+
+STAGE/stg25_deathchamber/assets/kdasiba_model_and_textures.c:
+	.data       start:0x000E5580 end:0x000E59E0 align:32
+
+stg25D/assets/kdasiba_models.c:
+	.data       start:0x000E59E0 end:0x000E5F28 align:8
+
+STAGE/stg25_deathchamber/assets/platform_and_ring_effects.c:
+	.data       start:0x000E5F28 end:0x000E6648 align:8
+
+
+
+
+
+stg25D/assets/phasing_enemy_models.c:
+	.data       start:0x0011E170 end:0x00120057 align:8
+
+stg25D/assets/kumi_models.c:
+	.data       start:0x00120078 end:0x00128436 align:8
+
+STAGE/stg25_deathchamber/assets/pressure_switch_support_model.c:
+	.data       start:0x00116908 end:0x0011795C align:8
+
+
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/expanding_projectile_models.c:
+	.data       start:0x0011BC38 end:0x0011C208 align:8
+
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/background_models.c:
+	.data       start:0x000CA458 end:0x000CF4B0 align:8
+
+
+
+
+
+
+STAGE/stg25_deathchamber/assets/ring_target_models.c:
+	.data       start:0x000D8E58 end:0x000DA09C align:8
+
+
+STAGE/stg25_deathchamber/assets/collision_and_sine_particles.c:
+	.data       start:0x000D2C38 end:0x000D2E40 align:8
+
+STAGE/stg25_deathchamber/assets/drift_particle_settings.c:
+	.data       start:0x000D2F28 end:0x000D3288 align:8
+
+
+
+
+STAGE/stg25_deathchamber/assets/ground_monitor_runtime_data.c:
+	.data       start:0x000E4030 end:0x000E4BF0 align:16
+
+STAGE/stg25_deathchamber/assets/hint_box_models.c:
+	.data       start:0x000E1598 end:0x000E1740 align:8
+
+
+STAGE/stg25_deathchamber/assets/ripple_and_trail_textures.c:
+	.data       start:0x000D3358 end:0x000D3AB5 align:8
+
+STAGE/stg25_deathchamber/assets/rotating_platform_parameters.c:
+	.data       start:0x000E3068 end:0x000E318C align:8
+
+
+
+
+STAGE/stg25_deathchamber/assets/surface_particle_settings.c:
+	.data       start:0x001166F8 end:0x00116906 align:8
+
+STAGE/stg25_deathchamber/assets/vertical_warpwall_model.c:
+	.data       start:0x000B1020 end:0x000B12DC align:32
+
+
+stg25D/assets/stage_dialogue_state.c:
+	.bss        start:0x00000D38 end:0x00000D48 align:8

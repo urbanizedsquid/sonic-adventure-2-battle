@@ -1,0 +1,99 @@
+{
+  "members": [
+    {
+      "symbol": "triple_spring_mesh_bank_01_display_list_00!.data:0x2e700",
+      "format": "asset:Uint8:192",
+      "name": "ASSET_shared_triple_spring_models_display_list_copy_1"
+    },
+    {
+      "symbol": "triple_spring_mesh_bank_01_display_list_01!.data:0x2e7c0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_triple_spring_models_display_list_copy_2"
+    },
+    {
+      "symbol": "triple_spring_mesh_bank_01_display_list_02!.data:0x2e820",
+      "format": "asset:Uint8:64",
+      "name": "ASSET_shared_triple_spring_models_display_list_copy_3"
+    },
+    {
+      "symbol": "triple_spring_mesh_bank_01_display_list_03!.data:0x2e860",
+      "format": "asset:Uint8:128",
+      "name": "ASSET_shared_triple_spring_models_display_list_copy_4"
+    },
+    {
+      "symbol": "triple_spring_mesh_bank_02_display_list_00!.data:0x2eec0",
+      "format": "asset:Uint8:288",
+      "name": "ASSET_shared_triple_spring_models_display_list_copy_5"
+    },
+    {
+      "symbol": "triple_spring_mesh_bank_02_display_list_01!.data:0x2efe0",
+      "format": "asset:Uint8:96",
+      "name": "ASSET_shared_triple_spring_models_display_list_copy_6"
+    },
+    {
+      "symbol": "triple_spring_mesh_bank_02_display_list_02!.data:0x2f040",
+      "format": "asset:Uint8:32",
+      "name": "ASSET_shared_triple_spring_models_display_list_copy_7"
+    },
+    {
+      "symbol": "shared_triple_spring_models_ginja_materials_1!.data:0x2e688",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_triple_spring_models_ginja_materials_1"
+    },
+    {
+      "symbol": "shared_triple_spring_models_ginja_materials_1_group_2!.data:0x2e6e0",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_triple_spring_models_ginja_materials_1_group_2"
+    },
+    {
+      "symbol": "shared_triple_spring_models_ginja_materials_2!.data:0x2e6d8",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_triple_spring_models_ginja_materials_2"
+    },
+    {
+      "symbol": "shared_triple_spring_models_ginja_materials_2_group_2!.data:0x2eeac",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_triple_spring_models_ginja_materials_2_group_2"
+    },
+    {
+      "symbol": "shared_triple_spring_models_ginja_materials_3!.data:0x2ee54",
+      "format": "asset:GJS_MATERIAL:10",
+      "name": "ASSET_shared_triple_spring_models_ginja_materials_3"
+    },
+    {
+      "symbol": "shared_triple_spring_models_ginja_materials_4!.data:0x2eea4",
+      "format": "asset:GJS_MATERIAL:1",
+      "name": "ASSET_shared_triple_spring_models_ginja_materials_4"
+    },
+    {
+      "symbol": "shared_triple_spring_models_points_1!.data:0x2e078",
+      "format": "asset:NJS_POINT3:43",
+      "name": "ASSET_shared_triple_spring_models_points_1"
+    },
+    {
+      "symbol": "shared_triple_spring_models_points_2!.data:0x2e944",
+      "format": "asset:NJS_POINT3:38",
+      "name": "ASSET_shared_triple_spring_models_points_2"
+    },
+    {
+      "symbol": "triple_spring_head_texcoords!.data:0x2e480",
+      "format": "asset:NJS_TEX:114",
+      "name": "ASSET_shared_triple_spring_models_texcoords_1"
+    },
+    {
+      "symbol": "shared_triple_spring_models_texcoords_2!.data:0x2ecd4",
+      "format": "asset:NJS_TEX:80",
+      "name": "ASSET_shared_triple_spring_models_texcoords_2"
+    },
+    {
+      "symbol": "shared_triple_spring_models_vectors_1!.data:0x2e27c",
+      "format": "asset:NJS_VECTOR:43",
+      "name": "ASSET_shared_triple_spring_models_vectors_1"
+    },
+    {
+      "symbol": "shared_triple_spring_models_vectors_2!.data:0x2eb0c",
+      "format": "asset:NJS_VECTOR:38",
+      "name": "ASSET_shared_triple_spring_models_vectors_2"
+    }
+  ]
+}

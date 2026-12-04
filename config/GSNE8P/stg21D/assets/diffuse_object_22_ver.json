@@ -1,0 +1,19 @@
+{
+  "members": [
+    {
+      "symbol": "sand_ocean_diffuse_object_22_vertices_secondary_diffuse_object22_uv_program_records!.data:0x5c004",
+      "format": "asset:Fields_R_s16_s16_R_s16_s16_A3_A2_s16_E_R_s16_s16_A8_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A3_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A5_A2_s16_E_R_s16_s16_A7_A2_s16_E_E",
+      "name": "ASSET_sand_ocean_diffuse_object_22_vertices_secondary_diffuse_object22_uv_program_records"
+    },
+    {
+      "symbol": "sand_ocean_diffuse_object_22_vertices_secondary_chunk_object_model_polygons!.data:0x5bd48",
+      "format": "asset:Sint16:128",
+      "name": "ASSET_sand_ocean_diffuse_object_22_vertices_secondary_chunk_object_model_polygons"
+    },
+    {
+      "symbol": "sand_ocean_diffuse_object_22_vertices_secondary_chunk_object_model_vertices!.data:0x5be48",
+      "format": "asset:CnkDiffuseStream22",
+      "name": "ASSET_sand_ocean_diffuse_object_22_vertices_secondary_chunk_object_model_vertices"
+    }
+  ]
+}
